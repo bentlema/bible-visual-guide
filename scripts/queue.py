@@ -264,6 +264,8 @@ class Queue:
         for run in runs:
             require(type(run.get("generation_calls")) is int and run["generation_calls"] == counts[run["id"]],
                     "Run count differs from the immutable attempt ledger")
+        if control.get("mode") == "parallel_test":
+            self.validate_parallel(state, len(attempts))
         for path, expected in state.get("source_integrity", {}).items():
             require(fingerprint(self.root, path)["sha256"] == expected, f"Immutable source checksum mismatch: {path}")
 
@@ -293,6 +295,169 @@ class Queue:
                 "remaining_run": max(0, control["max_generation_calls_per_run"] - per_run),
                 "day": today.isoformat(), "timezone": control["daily_timezone"]}
 
+
+    def validate_parallel(self, state, attempt_count):
+        """Additive schema-1 extension. Pilot history remains immutable."""
+        control = state["control"]
+        batch = state.get("parallel_batch")
+        require(isinstance(batch, dict), "Parallel batch missing")
+        require(re.fullmatch(r"[a-z0-9-]+", batch.get("id", "")), "Invalid batch identity")
+        workers = batch.get("workers")
+        require(workers == ["000004", "000005"], "Unknown worker pool")
+        baseline, budget = batch.get("baseline_calls"), batch.get("max_new_calls")
+        require(type(baseline) is int and type(budget) is int and baseline >= 0 and 0 <= budget <= 2,
+                "Invalid bounded test budget")
+        require(baseline <= attempt_count <= baseline + budget, "Parallel test attempt ledger exceeds its budget")
+        require(control["max_generation_calls_total"] <= baseline + budget
+                and control["max_generation_calls_per_run"] <= 1, "Parallel limits exceed the authorized test")
+        allowed = set(control["allowed_scene_ids"])
+        require(len(allowed) <= budget, "Too many allowed test scenes")
+        sequences = [s.get("production_sequence") for s in state["scenes"]]
+        require(all(isinstance(x, str) and re.fullmatch(r"VBG-\d{6}", x) for x in sequences)
+                and len(set(sequences)) == len(sequences), "Missing or duplicate production sequence")
+        for scene in state["scenes"]:
+            require(type(scene.get("ready_for_generation")) is bool, "Editorial readiness must be Boolean")
+            if scene["id"] in allowed:
+                require(scene["ready_for_generation"] and not scene.get("blocked_reason") and scene.get("prompt_path"),
+                        "Blocked or unprepared scene in test allowlist")
+        assignments = batch.get("assignments")
+        require(isinstance(assignments, dict) and set(assignments) <= set(workers), "Invalid assignments")
+        seen_scenes, seen_ids, seen_runs = set(), set(), set()
+        for worker, assignment in assignments.items():
+            sid = assignment.get("scene_id")
+            aid = assignment.get("id", "")
+            require(sid in allowed and sid not in seen_scenes, "Duplicate or unapproved assignment")
+            require(re.fullmatch(r"[a-f0-9]{32}", aid) and aid not in seen_ids, "Invalid or duplicate assignment ID")
+            require(assignment.get("batch_id") == batch["id"], "Assignment belongs to a different batch")
+            seen_scenes.add(sid)
+            seen_ids.add(aid)
+            scene = self.scene(state, sid)
+            run_id = assignment.get("run_id")
+            if run_id is None:
+                require(scene["status"] == "pending" and not scene.get("claim"), "Unclaimed assignment is not pending")
+            else:
+                require(run_id not in seen_runs, "Duplicate worker run")
+                seen_runs.add(run_id)
+                run = self.run(state, run_id)
+                claim = scene.get("claim", {})
+                require(claim.get("run_id") == run_id and claim.get("worker") == worker
+                        and claim.get("assignment_id") == aid and run.get("worker") == worker
+                        and run.get("assignment_id") == aid and run.get("batch_id") == batch["id"]
+                        and run["scene_ids"] == [sid] and scene["status"] != "pending",
+                        "Worker ownership does not match its durable assignment")
+        for scene in state["scenes"]:
+            if scene["id"] in allowed and scene["status"] != "pending":
+                require(scene["id"] in seen_scenes and scene.get("claim", {}).get("run_id") in seen_runs,
+                        "Test scene has no assigned owner")
+
+    def parallel_ready(self, state, scene):
+        return (scene["status"] == "pending" and scene["id"] in state["control"]["allowed_scene_ids"]
+                and scene.get("ready_for_generation") is True and not scene.get("blocked_reason"))
+
+    def parallel_owner(self, state, run_id, scene):
+        if state["control"].get("mode") != "parallel_test":
+            return
+        claim = scene.get("claim", {})
+        worker = claim.get("worker")
+        assignment = state["parallel_batch"]["assignments"].get(worker, {})
+        require(assignment.get("scene_id") == scene["id"] and assignment.get("run_id") == run_id
+                and assignment.get("id") == claim.get("assignment_id"),
+                "Run is not the assigned worker owner")
+
+    def assign_workers(self):
+        with self.transaction(write=True) as state:
+            control = state["control"]
+            require(control.get("mode") == "parallel_test" and control["enabled"],
+                    "Parallel production is not enabled")
+            require(not any(s["status"] == "needs_reconciliation" for s in state["scenes"]),
+                    "Reconciliation required before assigning more work")
+            published = self.publication_checker(self.root, state["repository"])
+            batch = state["parallel_batch"]
+            assignments = batch["assignments"]
+            assigned_ids = {a["scene_id"] for a in assignments.values()}
+            candidates = sorted((s for s in state["scenes"] if self.parallel_ready(state, s)
+                                 and s["id"] not in assigned_ids),
+                                key=lambda s: (s["production_sequence"], s["id"]))
+            limits = self.limits(state)
+            # Unspent assignments also occupy a slot; don't over-assign against remaining budget.
+            held = sum(not self.scene(state, a["scene_id"])["attempts"] for a in assignments.values())
+            available = max(0, min(limits["remaining_total"], limits["remaining_today"]) - held)
+            created = {}
+            for worker in batch["workers"]:
+                if worker in assignments or not candidates or available <= 0:
+                    continue
+                scene = candidates.pop(0)
+                a = {"id": uuid.uuid4().hex, "batch_id": batch["id"], "scene_id": scene["id"],
+                     "run_id": None, "assigned_at": self.now(), "source_commit": published}
+                assignments[worker] = a
+                created[worker] = a
+                available -= 1
+            return {"created": created, "assignments": assignments, "source_commit": published,
+                    "instruction": "Publish by expected-head update; no image call is authorized."}
+
+    def claim_worker(self, worker, assignment_id, run_id, kind):
+        require(kind in KINDS and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,100}", run_id or ""),
+                "Invalid run identity or kind")
+        with self.transaction(write=True) as state:
+            control = state["control"]
+            require(control.get("mode") == "parallel_test" and control["enabled"],
+                    "Parallel production is not enabled")
+            require(not any(s["status"] == "needs_reconciliation" for s in state["scenes"]),
+                    "Reconciliation required before claiming more work")
+            require(not any(r["id"] == run_id for r in state["runs"]), "Run ID already exists")
+            batch = state["parallel_batch"]
+            a = batch["assignments"].get(worker, {})
+            require(a.get("id") == assignment_id and a.get("run_id") is None,
+                    "No matching unused assignment for this worker")
+            scene = self.scene(state, a["scene_id"])
+            require(self.parallel_ready(state, scene), "Assigned scene is no longer ready")
+            limits = self.limits(state, run_id)
+            require(min(limits["remaining_total"], limits["remaining_today"], limits["remaining_run"]) > 0,
+                    "Generation-call budget exhausted")
+            published = self.publication_checker(self.root, state["repository"])
+            now = self.now()
+            a["run_id"] = run_id
+            scene["status"] = "claimed"
+            scene["claim"] = {"run_id": run_id, "worker": worker, "assignment_id": assignment_id,
+                              "claimed_at": now, "assignment_publication_commit": published}
+            state["runs"].append({"id": run_id, "kind": kind, "started_at": now, "generation_calls": 0,
+                                  "scene_ids": [scene["id"]], "worker": worker, "assignment_id": assignment_id,
+                                  "batch_id": batch["id"], "usage": {"status": "unavailable", "value": None}})
+            return {"run_id": run_id, "claimed": [scene["id"]], "assignment_id": assignment_id,
+                    "instruction": "Publish the claim before beginning its one attempt."}
+
+    def verify_dispatch(self, run_id, scene_id, dispatch_id):
+        """Read-only check of a newly published intent, not a replay or fresh authorization."""
+        with self.transaction() as state:
+            control = state["control"]
+            scene = self.scene(state, scene_id)
+            require(control.get("mode") == "parallel_test" and control["enabled"]
+                    and scene_id in control["allowed_scene_ids"], "Parallel production is paused or not allowed")
+            require(not any(s["status"] == "needs_reconciliation" for s in state["scenes"]),
+                    "Reconciliation required")
+            self.parallel_owner(state, run_id, scene)
+            require(scene["status"] == "generating" and scene.get("claim", {}).get("run_id") == run_id,
+                    "No matching in-flight scene")
+            attempt = scene["attempts"][-1]
+            require(attempt["status"] == "dispatched" and attempt["dispatch_id"] == dispatch_id
+                    and attempt["run_id"] == run_id, "Dispatch identity mismatch")
+            require(attempt["control_snapshot"] == {"repository": state["repository"], "mode": control["mode"]},
+                    "Control mode changed")
+            limits = self.limits(state, run_id)
+            zone = ZoneInfo(control["daily_timezone"])
+            require(parse_time(attempt["authorized_at"]).astimezone(zone).date() == parse_time(self.now()).astimezone(zone).date(),
+                    "Dispatch is from a different budget day; reconcile")
+            require(limits["reserved_calls_total"] <= control["max_generation_calls_total"]
+                    and limits["reserved_calls_today"] <= control["max_generation_calls_per_day"]
+                    and limits["reserved_calls_run"] <= control["max_generation_calls_per_run"],
+                    "Generation limits tightened")
+            for item in [attempt["prompt"], *attempt["inputs"]]:
+                require(fingerprint(self.root, item["path"]) == item, "Generation inputs changed")
+            published = self.publication_checker(self.root, state["repository"])
+            return {"publication_verified": True, "published_commit": published,
+                    "dispatch_id": dispatch_id, "scene_id": scene_id, "run_id": run_id,
+                    "instruction": "Only the uninterrupted worker that just published this intent may make its one call; never replay it."}
+
     def next_jobs(self, state, count=1):
         pending = sorted((scene for scene in state["scenes"] if scene["status"] == "pending"),
                          key=lambda item: (item.get("priority", 999), item["id"]))
@@ -303,11 +468,14 @@ class Queue:
             reason = state["control"].get("stop_reason", "production_disabled")
         elif any(scene["status"] == "needs_reconciliation" for scene in state["scenes"]):
             reason = "reconciliation_required"
-        elif any(scene["status"] in {"claimed", "generating"} for scene in state["scenes"]):
+        elif state["control"].get("mode") != "parallel_test" and any(scene["status"] in {"claimed", "generating"} for scene in state["scenes"]):
             reason = "another_batch_is_active"
         elif not min(limits["remaining_total"], limits["remaining_today"], limits["remaining_run"]):
             reason = "generation_limit_reached"
         eligible = [scene["id"] for scene in pending if scene["id"] in allowed]
+        if state["control"].get("mode") == "parallel_test":
+            assigned = {a["scene_id"] for a in state["parallel_batch"]["assignments"].values()}
+            eligible = [s["id"] for s in pending if self.parallel_ready(state, s) and s["id"] not in assigned]
         if reason is None and not eligible:
             reason = "no_pending_scene_in_allowlist"
         capacity = min(count, limits["remaining_total"], limits["remaining_today"], limits["remaining_run"])
@@ -319,12 +487,13 @@ class Queue:
         with self.transaction() as state:
             counts = {status: sum(scene["status"] == status for scene in state["scenes"]) for status in sorted(STATES)}
             return {"repository": state["repository"], "enabled": state["control"]["enabled"],
-                    "counts": counts, **self.next_jobs(state, count)}
+                    "counts": counts, "parallel_batch": state.get("parallel_batch"), **self.next_jobs(state, count)}
 
     def claim(self, run_id, kind, count):
         require(kind in KINDS and 0 < count, "Invalid execution kind or batch size")
         require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,100}", run_id or ""), "Use a stable, short run ID")
         with self.transaction(write=True) as state:
+            require(state["control"].get("mode") != "parallel_test", "Use assign-workers and claim-worker in parallel mode")
             require(not any(run["id"] == run_id for run in state["runs"]), "Run ID already exists; resume its records")
             jobs = self.next_jobs(state, count)
             require(bool(jobs["eligible"]), jobs["blocked_reason"] or "No eligible scenes")
@@ -344,12 +513,16 @@ class Queue:
             require(scene["status"] == "claimed" and scene["claim"]["run_id"] == run_id,
                     "Scene is not an unstarted claim owned by this run")
             require(state["control"]["enabled"] and scene_id in state["control"]["allowed_scene_ids"], "Production is not enabled for this scene")
-            require(not any(item["status"] in {"generating", "needs_reconciliation"} for item in state["scenes"]),
+            self.parallel_owner(state, run_id, scene)
+            blocked_states = {"needs_reconciliation"} if state["control"].get("mode") == "parallel_test" else {"generating", "needs_reconciliation"}
+            require(not any(item["status"] in blocked_states for item in state["scenes"]),
                     "Resolve the existing in-flight/ambiguous generation before beginning another")
             limits = self.limits(state, run_id)
             require(min(limits["remaining_total"], limits["remaining_today"], limits["remaining_run"]) > 0,
                     "Generation-call budget exhausted")
             prompt = fingerprint(self.root, prompt_file, "production")
+            if state["control"].get("mode") == "parallel_test":
+                require(prompt["path"] == scene["prompt_path"], "Use the exact assigned prompt")
             inputs = [fingerprint(self.root, scene["brief_path"])]
             inputs += [fingerprint(self.root, path, "assets") for path in scene["reference_paths"]]
             published = self.publication_checker(self.root, state["repository"])
@@ -369,6 +542,9 @@ class Queue:
             require(scene["status"] == "generating" and scene["claim"]["run_id"] == run_id,
                     "No reserved generation owned by this run")
             require(state["control"]["enabled"] and scene_id in state["control"]["allowed_scene_ids"], "Production was paused")
+            self.parallel_owner(state, run_id, scene)
+            if state["control"].get("mode") == "parallel_test":
+                require(not any(s["status"] == "needs_reconciliation" for s in state["scenes"]), "Reconciliation required")
             attempt = scene["attempts"][-1]
             require(attempt["status"] == "reserved" and not attempt.get("dispatch_id"),
                     "Attempt was already dispatched; reconcile its outcome and never authorize it again")
@@ -410,7 +586,11 @@ class Queue:
             require(attempt["run_id"] == run_id and attempt["status"] in {"dispatched", "needs_reconciliation"}
                     and attempt.get("dispatch_id") and attempt.get("authorized_at"), "Attempt has no recorded dispatch awaiting an image")
             require(fingerprint(self.root, attempt["prompt"]["path"]) == attempt["prompt"], "Saved generation prompt changed")
+            self.parallel_owner(state, run_id, scene)
             artifact = fingerprint(self.root, image, "assets/originals")
+            if state["control"].get("mode") == "parallel_test":
+                require(artifact["path"] in {f"assets/originals/{scene_id}.png", f"assets/originals/{scene_id}.jpg"},
+                        "Original must use its canonical scene filename")
             for item in attempt["inputs"]:
                 if item["path"].startswith("assets/"):
                     require(item["path"] != artifact["path"] and item["sha256"] != artifact["sha256"],
@@ -432,6 +612,8 @@ class Queue:
                     require(existing["path"] != artifact["path"] and existing["sha256"] != artifact["sha256"],
                             "Image path/bytes already assigned to a scene")
             artifact.update(image_info(self.root / artifact["path"]))
+            if state["control"].get("mode") == "parallel_test":
+                require(artifact["path"].endswith(".png") == (artifact["mime_type"] == "image/png"), "Original extension/type mismatch")
             artifact.update({"role": "generated_original", "attempt_id": attempt["id"], "saved_at": self.now()})
             if recovered_by:
                 artifact["recovered_by"] = recovered_by
@@ -461,6 +643,8 @@ class Queue:
             allowed = state["control"]["allowed_scene_ids"]
             if state["control"].get("stop_after_pilot") and allowed and all(self.scene(state, item)["status"] == "accepted" for item in allowed):
                 state["control"].update({"enabled": False, "stop_reason": "pilot_complete", "paused_at": self.now()})
+            if state["control"].get("mode") == "parallel_test" and allowed and all(self.scene(state, item)["status"] in {"accepted", "needs_revision"} for item in allowed):
+                state["control"].update({"enabled": False, "stop_reason": "parallel_test_complete" if all(self.scene(state, item)["status"] == "accepted" for item in allowed) else "parallel_test_needs_revision", "paused_at": self.now()})
             return {"scene_id": scene_id, "status": scene["status"], "review": scene["review"], "production_enabled": state["control"]["enabled"]}
 
     def block(self, run_id, scene_id, reason):
@@ -473,12 +657,16 @@ class Queue:
             scene["reconciliation"] = {"reason": reason, "recorded_at": self.now(), "run_id": run_id}
             if scene["attempts"]:
                 scene["attempts"][-1]["status"] = "needs_reconciliation"
+            if state["control"].get("mode") == "parallel_test":
+                state["control"].update({"enabled": False, "stop_reason": "reconciliation_required", "paused_at": self.now()})
             return {"scene_id": scene_id, "status": scene["status"], "generation_budget_refunded": False}
 
     def validate(self):
         with self.transaction() as state:
             for scene in state["scenes"]:
                 fingerprint(self.root, scene["brief_path"])
+                if state["control"].get("mode") == "parallel_test":
+                    fingerprint(self.root, scene["prompt_path"])
                 for path in scene["reference_paths"]:
                     fingerprint(self.root, path, "assets")
                 for attempt in scene["attempts"]:
@@ -512,6 +700,16 @@ def parser():
         commands.add_parser(name).add_argument("--count", type=int, default=1)
     commands.add_parser("validate")
     commands.add_parser("verify-publication")
+    commands.add_parser("assign-workers")
+    command = commands.add_parser("claim-worker")
+    command.add_argument("--worker", required=True, choices=["000004", "000005"])
+    command.add_argument("--assignment-id", required=True)
+    command.add_argument("--run-id", required=True)
+    command.add_argument("--kind", required=True, choices=sorted(KINDS))
+    command = commands.add_parser("verify-dispatch")
+    command.add_argument("--run-id", required=True)
+    command.add_argument("--scene", required=True)
+    command.add_argument("--dispatch-id", required=True)
     command = commands.add_parser("claim")
     command.add_argument("--run-id", required=True)
     command.add_argument("--kind", choices=sorted(KINDS), required=True)
@@ -550,6 +748,12 @@ def main():
             output = queue.validate()
         elif command == "verify-publication":
             output = queue.publication()
+        elif command == "assign-workers":
+            output = queue.assign_workers()
+        elif command == "claim-worker":
+            output = queue.claim_worker(arguments.worker, arguments.assignment_id, arguments.run_id, arguments.kind)
+        elif command == "verify-dispatch":
+            output = queue.verify_dispatch(arguments.run_id, arguments.scene, arguments.dispatch_id)
         elif command == "claim":
             output = queue.claim(arguments.run_id, arguments.kind, arguments.count)
         elif command == "begin":

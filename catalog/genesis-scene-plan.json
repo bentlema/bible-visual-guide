@@ -263,7 +263,8 @@
       "verse_end": 24,
       "title": "Jared and Enoch, whom God takes",
       "source_path": "source/genesis-chapters/05.md",
-      "status": "queued"
+      "status": "queued",
+      "production_sequence": "VBG-000001"
     },
     {
       "id": "genesis-005-v025-v027",
@@ -272,7 +273,8 @@
       "verse_end": 27,
       "title": "Methuselah's long life",
       "source_path": "source/genesis-chapters/05.md",
-      "status": "queued"
+      "status": "queued",
+      "production_sequence": "VBG-000002"
     },
     {
       "id": "genesis-005-v028-v032",
@@ -281,7 +283,8 @@
       "verse_end": 32,
       "title": "Lamech's hope, Noah, and the next family",
       "source_path": "source/genesis-chapters/05.md",
-      "status": "queued"
+      "status": "queued",
+      "production_sequence": "VBG-000003"
     },
     {
       "id": "genesis-006-v001-v004",
@@ -290,7 +293,8 @@
       "verse_end": 4,
       "title": "The sons of God, human women, and the announced limit",
       "source_path": "source/genesis-chapters/06.md",
-      "status": "queued"
+      "status": "queued",
+      "production_sequence": "VBG-000004"
     },
     {
       "id": "genesis-006-v005-v008",
@@ -299,7 +303,8 @@
       "verse_end": 8,
       "title": "Human wickedness, divine grief, judgment, and grace",
       "source_path": "source/genesis-chapters/06.md",
-      "status": "not_queued"
+      "status": "queued",
+      "production_sequence": "VBG-000005"
     },
     {
       "id": "genesis-006-v009-v012",
@@ -308,7 +313,8 @@
       "verse_end": 12,
       "title": "Noah's character and the earth's corruption",
       "source_path": "source/genesis-chapters/06.md",
-      "status": "not_queued"
+      "status": "queued",
+      "production_sequence": "VBG-000006"
     },
     {
       "id": "genesis-006-v013-v017",

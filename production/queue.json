@@ -3,19 +3,18 @@
   "repository": "bentlema/bible-visual-guide",
   "control": {
     "enabled": false,
-    "mode": "pilot",
+    "mode": "parallel_test",
     "allowed_scene_ids": [
-      "genesis-005-v018-v024",
-      "genesis-005-v025-v027",
-      "genesis-005-v028-v032"
+      "genesis-006-v005-v008",
+      "genesis-006-v009-v012"
     ],
-    "max_generation_calls_total": 3,
+    "max_generation_calls_total": 5,
     "max_generation_calls_per_run": 1,
-    "max_generation_calls_per_day": 3,
+    "max_generation_calls_per_day": 5,
     "daily_timezone": "America/Boise",
-    "stop_after_pilot": true,
-    "owner_direction": "Pause after the three-painting pilot to review quality and usage.",
-    "stop_reason": "pilot_complete",
+    "stop_after_pilot": false,
+    "owner_direction": "Owner approved a bounded two-worker test after accepting Noah. No more than two new calls, one per worker; pause after test. No recurring production.",
+    "stop_reason": "awaiting_verified_scheduler_setup",
     "paused_at": "2026-12-09T21:29:35+00:00"
   },
   "scenes": [
@@ -121,7 +120,9 @@
       "claim": {
         "run_id": "pilot-foreground-01",
         "claimed_at": "2026-12-09T17:41:48+00:00"
-      }
+      },
+      "production_sequence": "VBG-000001",
+      "ready_for_generation": false
     },
     {
       "id": "genesis-005-v025-v027",
@@ -225,7 +226,9 @@
       "claim": {
         "run_id": "pilot-bg-methuselah-02",
         "claimed_at": "2026-12-09T18:59:22+00:00"
-      }
+      },
+      "production_sequence": "VBG-000002",
+      "ready_for_generation": false
     },
     {
       "id": "genesis-005-v028-v032",
@@ -331,7 +334,9 @@
       "claim": {
         "run_id": "pilot-bg-noah-03",
         "claimed_at": "2026-12-09T19:07:56+00:00"
-      }
+      },
+      "production_sequence": "VBG-000003",
+      "ready_for_generation": false
     },
     {
       "id": "genesis-006-v001-v004",
@@ -355,7 +360,64 @@
       "artifacts": [],
       "review": null,
       "interpretive_limits": "Continuation checkpoint only: select this next unfinished passage after the pilot, but do not generate it during the three-call pilot. Before any later generation, review the source study for the preferred angelic interpretation and its stated uncertainties. Do not depict sexual activity, invented giant anatomy, demon biology or speculative mechanisms as facts. A future reviewed brief must specify how this difficult passage is represented.",
-      "caption": "Human multiplication and the sons of God — Genesis 6:1–4. Artistic illustration; appearances and setting are not specified by the passage."
+      "caption": "Human multiplication and the sons of God — Genesis 6:1–4. Artistic illustration; appearances and setting are not specified by the passage.",
+      "production_sequence": "VBG-000004",
+      "ready_for_generation": false,
+      "blocked_reason": "Selection-only: requires reviewed interpretation/scene brief before generation."
+    },
+    {
+      "id": "genesis-006-v005-v008",
+      "production_sequence": "VBG-000005",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse_start": 5,
+      "verse_end": 8,
+      "passage": "Genesis 6:5–8",
+      "title": "Wickedness, judgment, and grace",
+      "status": "pending",
+      "ready_for_generation": true,
+      "blocked_reason": null,
+      "priority": 50,
+      "brief_path": "production/scenes/genesis-006-v005-v008.md",
+      "prompt_path": "production/prompts/genesis-006-v005-v008.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg",
+        "assets/paintings/exodus-03.jpg"
+      ],
+      "attempts": [],
+      "artifacts": [],
+      "review": null,
+      "interpretive_limits": "A sober wide ancient agricultural settlement under gathering storm clouds, signs of human discord shown only as distant arguing silhouettes, with one modestly clothed man (Noah) standing apart in quiet humility and a gentle opening of light. The mood contrasts the earth's moral corruption with Noah finding grace in the eyes of the LORD. Do not show any divine face or body, physical flood waters, an ark, graphic violence, or an invented specific crime. The figures and landscape are artistic evocations, not recorded details; do not imply that the clouds themselves are God or that Noah earns grace.",
+      "caption": "Wickedness, judgment, and grace — Genesis 6:5–8. Artistic illustration; appearances and setting are not specified by the passage."
+    },
+    {
+      "id": "genesis-006-v009-v012",
+      "production_sequence": "VBG-000006",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse_start": 9,
+      "verse_end": 12,
+      "passage": "Genesis 6:9–12",
+      "title": "Noah walked with God amid corruption",
+      "status": "pending",
+      "ready_for_generation": true,
+      "blocked_reason": null,
+      "priority": 60,
+      "brief_path": "production/scenes/genesis-006-v009-v012.md",
+      "prompt_path": "production/prompts/genesis-006-v009-v012.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg",
+        "assets/paintings/exodus-03.jpg"
+      ],
+      "attempts": [],
+      "artifacts": [],
+      "review": null,
+      "interpretive_limits": "An ancient farming settlement and cultivated fields with a dignified, mature Noah in plain earth-toned clothing standing with three adult sons near a humble dwelling. Noah's sober peaceful demeanor contrasts with a tense, troubled settlement in the distant background; no graphic violence, no flood, no completed or under-construction ark, no visible divine figure. Represent the stated character of Noah and his family in a corrupt world, without suggesting sinlessness or making claims about genetics. Ages, faces, garments, dwelling and staging are illustrative.",
+      "caption": "Noah walked with God amid corruption — Genesis 6:9–12. Artistic illustration; appearances and setting are not specified by the passage."
     }
   ],
   "runs": [
@@ -401,5 +463,15 @@
   ],
   "source_integrity": {
     "source/data/TEXT-PCE.txt": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "parallel_batch": {
+    "id": "parallel-test-01",
+    "workers": [
+      "000004",
+      "000005"
+    ],
+    "baseline_calls": 3,
+    "max_new_calls": 2,
+    "assignments": {}
   }
 }

@@ -52,3 +52,7 @@ The owner chose to pause after the pilot for quality and usage review. Exact usa
 ## Pilot closure
 
 All three pilot paintings are accepted. Noah was explicitly approved by the owner after viewing the painting. All three image calls are used and production is paused. See [the current closure record](docs/PILOT-CLOSURE.md); earlier status paragraphs above describe the historical test sequence.
+
+## Reusable production test
+
+The approved two-worker framework is defined in [parallel production](docs/PARALLEL-PRODUCTION.md). The saved [numbered task prompts](production/tasks/) are reusable and read their assignments from live main. Only VBG-000005 and VBG-000006 (Genesis 6:5–8 and 6:9–12) are prepared for the bounded test. VBG-000004 remains blocked. The queue is disabled pending verified fresh-chat scheduler setup and CI; three pilot calls remain counted and the cumulative ceiling is five. No further calls or recurring production are authorized beyond this test.

@@ -142,9 +142,9 @@ def build(root, output):
                         f'<span class="book-count">{len(items)} painting{"s" if len(items) != 1 else ""}</span></summary>'
                         f'<div class="grid">{content}</div></details>')
     options = "".join(f'<option value="{esc(book)}">{esc(book)}</option>' for book in books)
-    note = "New illustrations from Genesis 5, alongside the established collection."
+    note = "New and planned subsection illustrations alongside the established collection."
     if not saved:
-        note = "Three passages from Genesis 5 are prepared for illustration. Their paintings will appear here as they are saved."
+        note = "Prepared passages will appear here as their paintings are saved."
     count = len(inherited) + saved
     docs = esc(local_url(root, output, "docs/AUTOMATION.md"))
     return f'''<!doctype html>
@@ -158,7 +158,7 @@ def build(root, output):
 <div class="field"><label for="book">Book</label><select id="book"><option value="">All books</option>{options}</select></div>
 <div class="actions"><button id="clear" type="button">Clear</button><button id="expand" type="button">Open books</button><button id="collapse" type="button">Close books</button></div></div>
 <p id="result" class="result" aria-live="polite">{count} paintings</p>
-<section id="new-work" class="new-work" aria-labelledby="new-heading"><div class="section-heading"><h2 id="new-heading">New paintings</h2><span class="eyebrow">Genesis 5</span></div>
+<section id="new-work" class="new-work" aria-labelledby="new-heading"><div class="section-heading"><h2 id="new-heading">New paintings</h2><span class="eyebrow">Subsections</span></div>
 <p class="section-note">{note}</p><div class="grid">{"".join(new_cards + pending)}</div></section>
 <section aria-label="Paintings by Bible book">{"".join(sections)}</section><p id="empty" class="empty" hidden>No paintings match this search.</p>
 <noscript><p>All paintings remain available below the book headings. Search and filter controls require JavaScript.</p></noscript></main>
