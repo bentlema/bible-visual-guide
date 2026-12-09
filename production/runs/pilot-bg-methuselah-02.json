@@ -1,0 +1,163 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "run": {
+    "id": "pilot-bg-methuselah-02",
+    "kind": "background_automation",
+    "started_at": "2026-12-09T18:59:22+00:00",
+    "generation_calls": 1,
+    "scene_ids": [
+      "genesis-005-v025-v027"
+    ],
+    "usage": {
+      "status": "unavailable",
+      "value": null
+    }
+  },
+  "scenes": [
+    {
+      "id": "genesis-005-v025-v027",
+      "status": "generated",
+      "attempts": [
+        {
+          "id": "b9f813fb782c415b9b522f9aba35e431",
+          "run_id": "pilot-bg-methuselah-02",
+          "status": "saved",
+          "reserved_at": "2026-12-09T18:59:51+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-005-v025-v027.txt",
+            "sha256": "bbd283537a04d8a4584674e90e5058e0cfa370d97c9f0b6e706321d3ae23d782",
+            "bytes": 1550
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-005-v025-v027.md",
+              "sha256": "c2fd84182b9cff65a39404c248cc2c3ffe512a3f70a870736d93caed5646f1da",
+              "bytes": 2179
+            },
+            {
+              "path": "assets/paintings/genesis-01.jpg",
+              "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+              "bytes": 588479
+            },
+            {
+              "path": "assets/paintings/genesis-03.jpg",
+              "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+              "bytes": 629691
+            },
+            {
+              "path": "assets/paintings/genesis-05.jpg",
+              "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+              "bytes": 656140
+            },
+            {
+              "path": "assets/paintings/exodus-03.jpg",
+              "sha256": "fe80281e7f6213973acc7302a1d689d846a4d83790e9b7de4e598995eb4114ee",
+              "bytes": 525071
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "pilot"
+          },
+          "claim_publication_commit": "fd7ee26aa93e5bf2bbc7e81c8c1bf4d3923eeb51",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          },
+          "authorized_at": "2026-12-09T19:00:13+00:00",
+          "dispatch_id": "5e507ab7485243f0b401be5cc377aefc",
+          "reservation_publication_commit": "0ccfcc112718e36c859ce9e939c7960922f76d4d",
+          "saved_at": "2026-12-09T19:01:22+00:00"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "assets/originals/genesis-005-v025-v027.png",
+          "sha256": "de95e89697ad52dfb9b276825cf71c45dc188f33a961ac3b19fd256443e5ae03",
+          "bytes": 3900298,
+          "mime_type": "image/png",
+          "width": 1672,
+          "height": 941,
+          "role": "generated_original",
+          "attempt_id": "b9f813fb782c415b9b522f9aba35e431",
+          "saved_at": "2026-12-09T19:01:22+00:00"
+        }
+      ],
+      "review": null,
+      "reconciliation": null
+    }
+  ],
+  "continuation": {
+    "eligible": [
+      "genesis-005-v028-v032"
+    ],
+    "blocked_reason": null,
+    "next_outside_allowlist": "genesis-006-v001-v004",
+    "limits": {
+      "reserved_calls_total": 2,
+      "reserved_calls_today": 2,
+      "reserved_calls_run": 0,
+      "remaining_total": 1,
+      "remaining_today": 1,
+      "remaining_run": 1,
+      "day": "2026-12-09",
+      "timezone": "America/Boise"
+    }
+  },
+  "reported_at": "2026-12-09T19:02:23+00:00",
+  "scheduler": {
+    "task_id": "6b19a0e0b42c81908811daddda77022b",
+    "run_id": "93cfa1a5-6360-832f-9a9c-cb9038b49c2d"
+  },
+  "source_commit": "f902543b364c4dc9b45f8d4220e6cf8c0ad85839",
+  "publication": {
+    "claim": {
+      "commit": "fd7ee26aa93e5bf2bbc7e81c8c1bf4d3923eeb51",
+      "tree": "59b22af7b359d9c62e736311ddf5487f32525676",
+      "blobs": {
+        "production/queue.json": "434b0beaf20052c5ef10725bf85730e26917292d"
+      }
+    },
+    "reservation": {
+      "commit": "0ccfcc112718e36c859ce9e939c7960922f76d4d",
+      "tree": "b98b698b0e79d049936068d75729fd6862b4a1d3",
+      "blobs": {
+        "production/queue.json": "fd1e64ec4fce835208641f7f8138f8e2a6efd505"
+      }
+    },
+    "dispatch": {
+      "commit": "4ceb10dbff734f0d120e14036623fcbeb6e7effa",
+      "tree": "8637e3291b3a7cac60e2704b96087218805def33",
+      "blobs": {
+        "production/queue.json": "b44a5bca979bf620cce11996011e4ae39b0cf175"
+      }
+    },
+    "result": {
+      "commit": "d6bfdfbbb688119443d1a41816f3fbe8a9e112e1",
+      "tree": "54ce54b588a32bd767064ddb75cab12f003701ed",
+      "blobs": {
+        "assets/originals/genesis-005-v025-v027.png": "a29c16734cd869298e7bc9b36325910afa191254",
+        "index.html": "c2ae8ca982076b38f1f7dab7a193979b504a55c2",
+        "production/queue.json": "194621ebafed7da0bc4c028ad2486b2283b025fc"
+      }
+    },
+    "result_readback_sha256": "de95e89697ad52dfb9b276825cf71c45dc188f33a961ac3b19fd256443e5ae03"
+  },
+  "image_call": {
+    "tool": "image_gen",
+    "observed_calls": 1,
+    "outcome": "success",
+    "returned_local_original": "/workspace/scratch/0a98d94aa61c/generated_images/exec-2aadaf9b-547b-4ece-b7da-9824210c17bc.png",
+    "original_transport": "Copied the tool-reported local PNG with cp, compared the copies byte for byte with cmp, and verified the GitHub base64 upload against the local Git blob SHA. No re-encoding.",
+    "output_hint_reported_local_original": true
+  },
+  "measured_usage": {
+    "status": "unavailable",
+    "credits": null,
+    "tokens": null,
+    "dollars": null
+  },
+  "review_status": "pending_independent_visual_review",
+  "blocked_reason": null
+}
