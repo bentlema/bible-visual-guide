@@ -1,0 +1,173 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "run": {
+    "id": "worker-a-df3753d5-860c-8324-8556-7afda74f7ade",
+    "kind": "background_automation",
+    "started_at": "2026-12-09T23:17:42+00:00",
+    "generation_calls": 1,
+    "scene_ids": [
+      "genesis-006-v005-v008"
+    ],
+    "worker": "000004",
+    "assignment_id": "a1091e0260d743c29b8ddb83e571aee1",
+    "batch_id": "parallel-test-01",
+    "usage": {
+      "status": "unavailable",
+      "value": null
+    }
+  },
+  "scenes": [
+    {
+      "id": "genesis-006-v005-v008",
+      "status": "generated",
+      "attempts": [
+        {
+          "id": "19e7c6d94f334ae0bdfcff3f254a0396",
+          "run_id": "worker-a-df3753d5-860c-8324-8556-7afda74f7ade",
+          "status": "saved",
+          "reserved_at": "2026-12-09T23:18:09+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-006-v005-v008.txt",
+            "sha256": "97aa48f19d1da63390cebd85b32ef821d1e2615b34fbc150d925ee4c04d86667",
+            "bytes": 1383
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-006-v005-v008.md",
+              "sha256": "3866c1d60588b84139acddb7f3fddd193646beb3eb2d82149ddeb7f8e5b6535b",
+              "bytes": 1745
+            },
+            {
+              "path": "assets/paintings/genesis-01.jpg",
+              "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+              "bytes": 588479
+            },
+            {
+              "path": "assets/paintings/genesis-03.jpg",
+              "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+              "bytes": 629691
+            },
+            {
+              "path": "assets/paintings/genesis-05.jpg",
+              "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+              "bytes": 656140
+            },
+            {
+              "path": "assets/paintings/exodus-03.jpg",
+              "sha256": "fe80281e7f6213973acc7302a1d689d846a4d83790e9b7de4e598995eb4114ee",
+              "bytes": 525071
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "parallel_test"
+          },
+          "claim_publication_commit": "b7727ac96c292448a8d7d159a6362f41109527e7",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          },
+          "authorized_at": "2026-12-09T23:18:34+00:00",
+          "dispatch_id": "daccc608d7c5459c9a6249537ff0de4e",
+          "reservation_publication_commit": "772d4dee21962b7cd0b680081e065588312ca45c",
+          "saved_at": "2026-12-09T23:20:47+00:00"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289,
+          "mime_type": "image/png",
+          "width": 1672,
+          "height": 941,
+          "role": "generated_original",
+          "attempt_id": "19e7c6d94f334ae0bdfcff3f254a0396",
+          "saved_at": "2026-12-09T23:20:47+00:00"
+        }
+      ],
+      "review": null,
+      "reconciliation": null
+    }
+  ],
+  "continuation": {
+    "eligible": [],
+    "blocked_reason": "no_pending_scene_in_allowlist",
+    "next_outside_allowlist": "genesis-006-v001-v004",
+    "limits": {
+      "reserved_calls_total": 4,
+      "reserved_calls_today": 4,
+      "reserved_calls_run": 0,
+      "remaining_total": 1,
+      "remaining_today": 1,
+      "remaining_run": 1,
+      "day": "2026-12-09",
+      "timezone": "America/Boise"
+    }
+  },
+  "reported_at": "2026-12-09T23:21:30+00:00",
+  "scheduler": {
+    "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+    "run_id": "df3753d5-860c-8324-8556-7afda74f7ade",
+    "thread_mode": "new_chat",
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "low",
+    "observed_started_at": "2026-12-09T23:15:09.610961Z"
+  },
+  "source_commit": "0b68dc432e33fb3bd8aec6fc4f996a51dc05355a",
+  "publication": {
+    "claim": {
+      "commit": "b7727ac96c292448a8d7d159a6362f41109527e7",
+      "tree": "ee1f79592b67cb0b0d15c18abc4d40d81ddb6e16",
+      "blobs": {
+        "production/queue.json": "4b58a0e9b3241f8fab3025880c973cb1ff0a4d49"
+      },
+      "readback_head": "b7727ac96c292448a8d7d159a6362f41109527e7"
+    },
+    "reserve": {
+      "commit": "772d4dee21962b7cd0b680081e065588312ca45c",
+      "tree": "dffbbab5a53f1e0df71920b9bdc99d9c8178f11b",
+      "blobs": {
+        "production/queue.json": "e3522e8c75620803e786fa707f7a938cac4e38d2"
+      },
+      "readback_head": "772d4dee21962b7cd0b680081e065588312ca45c"
+    },
+    "dispatch": {
+      "commit": "c60b4a079b0b7c5486d4feed91aec674099139ee",
+      "tree": "b3f518a4227a5406d12286f9e7511d57da4c749e",
+      "blobs": {
+        "production/queue.json": "12bd230ddf6c5ed98b89b08e2d95df63d0460eae"
+      },
+      "readback_head": "c60b4a079b0b7c5486d4feed91aec674099139ee"
+    },
+    "result": {
+      "commit": "2440067a625421f2ade0d789de2536b0fef91f4b",
+      "tree": "190b609368dfa59ba3fc3da072ba0f0ce830ee17",
+      "blobs": {
+        "assets/originals/genesis-006-v005-v008.png": "d338cda43503091b7216486d2acfa7e8911ea519",
+        "index.html": "3c6fd1c2377fbc4fbbbbcd605bf6c7e828c13f3d",
+        "production/queue.json": "40b75be0d0eb90cd4775f366b6cacbf9a0e989b8"
+      },
+      "readback_head": "2440067a625421f2ade0d789de2536b0fef91f4b"
+    },
+    "verified_dispatch_head": "c39e4baafee9519162ac270c3b694d98580d9a12",
+    "result_readback_sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b"
+  },
+  "image_call": {
+    "tool": "image_gen",
+    "observed_calls": 1,
+    "call_started_at_utc": "2026-12-09 23:19:55 UTC",
+    "outcome": "success",
+    "returned_local_original": "/workspace/scratch/6b26becf893a/generated_images/exec-247cc7e9-fad0-4bd1-8ddb-c90d0e9b6166.png",
+    "original_transport": "Exact tool-reported original file copied and compared byte for byte"
+  },
+  "measured_usage": {
+    "status": "unavailable",
+    "credits": null,
+    "tokens": null,
+    "dollars": null
+  },
+  "review_status": "pending_independent_visual_review",
+  "worker_blockers": []
+}
