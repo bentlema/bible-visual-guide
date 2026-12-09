@@ -129,7 +129,7 @@
       "verse_end": 27,
       "passage": "Genesis 5:25–27",
       "title": "Methuselah and the passing generations",
-      "status": "generating",
+      "status": "generated",
       "priority": 20,
       "brief_path": "production/scenes/genesis-005-v025-v027.md",
       "prompt_path": "production/prompts/genesis-005-v025-v027.txt",
@@ -143,7 +143,7 @@
         {
           "id": "b9f813fb782c415b9b522f9aba35e431",
           "run_id": "pilot-bg-methuselah-02",
-          "status": "dispatched",
+          "status": "saved",
           "reserved_at": "2026-12-09T18:59:51+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -189,10 +189,23 @@
           },
           "authorized_at": "2026-12-09T19:00:13+00:00",
           "dispatch_id": "5e507ab7485243f0b401be5cc377aefc",
-          "reservation_publication_commit": "0ccfcc112718e36c859ce9e939c7960922f76d4d"
+          "reservation_publication_commit": "0ccfcc112718e36c859ce9e939c7960922f76d4d",
+          "saved_at": "2026-12-09T19:01:22+00:00"
         }
       ],
-      "artifacts": [],
+      "artifacts": [
+        {
+          "path": "assets/originals/genesis-005-v025-v027.png",
+          "sha256": "de95e89697ad52dfb9b276825cf71c45dc188f33a961ac3b19fd256443e5ae03",
+          "bytes": 3900298,
+          "mime_type": "image/png",
+          "width": 1672,
+          "height": 941,
+          "role": "generated_original",
+          "attempt_id": "b9f813fb782c415b9b522f9aba35e431",
+          "saved_at": "2026-12-09T19:01:22+00:00"
+        }
+      ],
       "review": null,
       "interpretive_limits": "An elderly patriarch seated in the shade of a broad tree in a modest ancient farming settlement, with a younger adult family member and children nearby, conveying a long life across generations. Their exact faces, ages and gathering are illustrative. Use natural, restrained detail rather than supernatural aging. No flood, drowning, funeral at sea, date inscription or invented cause of death. Genesis gives Methuselah 969 years and says he died; it does not identify his cause of death.",
       "caption": "Methuselah and the passing generations — Genesis 5:25–27. Artistic illustration; appearances and setting are not specified by the passage.",
