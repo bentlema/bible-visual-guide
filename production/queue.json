@@ -372,7 +372,7 @@
       "verse_end": 8,
       "passage": "Genesis 6:5–8",
       "title": "Wickedness, judgment, and grace",
-      "status": "generating",
+      "status": "generated",
       "ready_for_generation": true,
       "blocked_reason": null,
       "priority": 50,
@@ -388,7 +388,7 @@
         {
           "id": "19e7c6d94f334ae0bdfcff3f254a0396",
           "run_id": "worker-a-df3753d5-860c-8324-8556-7afda74f7ade",
-          "status": "dispatched",
+          "status": "saved",
           "reserved_at": "2026-12-09T23:18:09+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -434,10 +434,23 @@
           },
           "authorized_at": "2026-12-09T23:18:34+00:00",
           "dispatch_id": "daccc608d7c5459c9a6249537ff0de4e",
-          "reservation_publication_commit": "772d4dee21962b7cd0b680081e065588312ca45c"
+          "reservation_publication_commit": "772d4dee21962b7cd0b680081e065588312ca45c",
+          "saved_at": "2026-12-09T23:20:47+00:00"
         }
       ],
-      "artifacts": [],
+      "artifacts": [
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289,
+          "mime_type": "image/png",
+          "width": 1672,
+          "height": 941,
+          "role": "generated_original",
+          "attempt_id": "19e7c6d94f334ae0bdfcff3f254a0396",
+          "saved_at": "2026-12-09T23:20:47+00:00"
+        }
+      ],
       "review": null,
       "interpretive_limits": "A sober wide ancient agricultural settlement under gathering storm clouds, signs of human discord shown only as distant arguing silhouettes, with one modestly clothed man (Noah) standing apart in quiet humility and a gentle opening of light. The mood contrasts the earth's moral corruption with Noah finding grace in the eyes of the LORD. Do not show any divine face or body, physical flood waters, an ark, graphic violence, or an invented specific crime. The figures and landscape are artistic evocations, not recorded details; do not imply that the clouds themselves are God or that Noah earns grace.",
       "caption": "Wickedness, judgment, and grace — Genesis 6:5–8. Artistic illustration; appearances and setting are not specified by the passage.",
