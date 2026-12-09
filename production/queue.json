@@ -25,7 +25,7 @@
       "verse_end": 24,
       "passage": "Genesis 5:18–24",
       "title": "Enoch walked with God",
-      "status": "generating",
+      "status": "generated",
       "priority": 10,
       "brief_path": "production/scenes/genesis-005-v018-v024.md",
       "prompt_path": "production/prompts/genesis-005-v018-v024.txt",
@@ -39,7 +39,7 @@
         {
           "id": "3cb42f2090b14f808f2bda1b26961f72",
           "run_id": "pilot-foreground-01",
-          "status": "dispatched",
+          "status": "saved",
           "reserved_at": "2026-12-09T17:42:12+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -85,10 +85,23 @@
           },
           "authorized_at": "2026-12-09T17:42:32+00:00",
           "dispatch_id": "8ea403a867264635aef41d99b69a0a5a",
-          "reservation_publication_commit": "59ff99caa7d8bf4bd05bb8770476423a7122df31"
+          "reservation_publication_commit": "59ff99caa7d8bf4bd05bb8770476423a7122df31",
+          "saved_at": "2026-12-09T17:43:41+00:00"
         }
       ],
-      "artifacts": [],
+      "artifacts": [
+        {
+          "path": "assets/originals/genesis-005-v018-v024.png",
+          "sha256": "d5880371554a1235f2c681c9be3115fbae0b2b5984d3b6c29c06d21fe39ed5d1",
+          "bytes": 3899810,
+          "mime_type": "image/png",
+          "width": 1672,
+          "height": 941,
+          "role": "generated_original",
+          "attempt_id": "3cb42f2090b14f808f2bda1b26961f72",
+          "saved_at": "2026-12-09T17:43:41+00:00"
+        }
+      ],
       "review": null,
       "interpretive_limits": "A mature man in plain ancient earth-toned clothing walks peacefully along a quiet path through a cultivated valley, turned toward gentle luminous dawn. The landscape and body language evoke sustained faithful fellowship with God. No visible divine body, angel, stairway, chariot, wings, levitation or specific mechanism of translation. Illustrate the stated walking with God, while leaving how God took Enoch undefined. Do not portray his death. Human appearance, clothing, terrain and time of day are artistic choices, not documented likenesses.",
       "caption": "Enoch walked with God — Genesis 5:18–24. Artistic illustration; appearances and setting are not specified by the passage.",
