@@ -1,0 +1,25 @@
+Run the next authorized Visual Bible pilot transaction for https://github.com/bentlema/bible-visual-guide.
+
+This assignment is limited to ONE built-in image-generation call for genesis-005-v028-v032 (Genesis 5:28–32, Lamech names Noah). The original three-call pilot authorization remains in force. The completed Enoch and Methuselah paintings used two calls in total. This final authorized call must demonstrate continuation from published work in another fresh background chat. Verify that both preceding paintings are accepted before claiming Noah. The queue's per-run cap is now one. Do not change any budget or control, generate another scene, retry image generation, or start recurring production.
+
+Saved scheduler task: 6b19a0e0b42c81908811daddda77022b. Use actual execution and run identifiers when exposed, not inferred identifiers. Use a new queue run ID such as pilot-bg-noah-03 and the actual background_automation kind. Do not reuse an existing run or unfinished dispatch to call the image tool again.
+
+START FROM LIVE PUBLISHED STATE
+Read live main, AGENTS.md, README.md, docs/WORKER.md, docs/PUBLISHING.md, and production/queue.json. Read the assigned scene brief, exact KJV passage, saved prompt, and actual reference paintings. Use a fresh checkout of the exact live main commit and preserve newer work. No old chat context is required. Do not change bentlema/bible-study-guide or historical paintings.
+
+Check the target scene first. If it is already generated or accepted, report the saved result and stop with zero calls. If there is any pre-existing claim, generating/uncertain attempt, or unfinished dispatch, reconcile rather than replaying generation. Stop on a pause, exhausted budget, mismatched live head, or unresolved state.
+
+TRANSACTION
+Follow the queue CLI's actual help and docs/WORKER.md: claim only this scene and publish; begin its one attempt using production/prompts/genesis-005-v028-v032.txt and publish; authorize the newly reserved attempt exactly once and publish that dispatch marker. Synchronize the local checkout to the exact connector-created commit when applicable, then run verify-publication. Publication must succeed before generation. If normal git push lacks credentials, use the supported GitHub connector's blobs, tree, commit, and expected-head update as documented; do not request a new token or switch providers.
+
+Only the same uninterrupted worker that just created and published this dispatch may call the built-in image tool once. Submit the exact saved prompt, use the actual listed reference images, and follow the image tool's instructions for displaying the result. Do not invoke an image API or alternate provider.
+
+ORIGINAL PRESERVATION TEST
+Inspect the actual returned result and its output hint. Use an actual accessible original file when returned, copying its bytes without modification. If the actual tool result instead supplies a data URL containing image bytes, preserve those exact decoded bytes without re-encoding. Do not assume that $CODEX_HOME/generated_images exists or is the output location; the earlier foreground result was saved under that run's scratch generated_images directory. A directory missing before generation does not establish the location of a new result. Never substitute a reference image, a screenshot, a thumbnail, or a recreated image.
+
+Save the exact original under assets/originals/genesis-005-v028-v032.png, or .jpg only if the actual original is JPEG. Record it through queue.py, rebuild the gallery with its pending-review label, and publish the original, queue, and gallery immediately. Verify the published tree/blob identity. Keep the saved prompt and reference fingerprints intact. Leave visual acceptance pending; a separate reviewer will inspect the exact published image after this run.
+
+If the image call fails ambiguously, tools cannot continue after it, the exact original is inaccessible, or publication cannot be completed, preserve available evidence and use the documented reconciliation state when possible. The one call remains counted. Do not retry, refund the call, reset the scene to pending, or mark it accepted. Report any saved original path or transferable output evidence needed for recovery without exposing credentials.
+
+REPORT AND STOP
+Publish a concise per-run receipt if publication is available: actual execution kind and exposed IDs, source commit, claimed scene and attempt, observed image-call count, actual output path/hash/bytes/dimensions, publication evidence, remaining total allowance, and any blocker. Record measured credits/tokens/dollars only if exposed, otherwise unavailable. Report the real tool outcome and exact original transport method; do not infer preservation from a rendered image. Stop after this one scene. Do not claim or generate Genesis 6:1–4 or any other scene. After Noah is preserved, report that the total three-call budget is exhausted; a separate coordinator will review this final image and confirm the pilot pause. Do not change this or any other schedule.

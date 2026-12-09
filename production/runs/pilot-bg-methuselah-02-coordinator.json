@@ -1,0 +1,65 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "verified_at": "2026-12-09 19:04:10 UTC",
+  "task_configuration": {
+    "id": "6b19a0e0b42c81908811daddda77022b",
+    "thread_mode": "new_chat",
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "low",
+    "default_timezone": "America/Boise",
+    "environment_selection": "inherited",
+    "environments": null
+  },
+  "actual_run": {
+    "id": "93cfa1a5-6360-832f-9a9c-cb9038b49c2d",
+    "recorded_status": "completed",
+    "scheduled_for": "2026-12-09T18:56:22Z",
+    "started_at": "2026-12-09T18:57:50.183311Z",
+    "completed_at": "2026-12-09T19:03:05.518326Z",
+    "chat_ref": {
+      "type": "chatgpt",
+      "id": "18903b4c-1eb0-8327-b468-724704fdb577"
+    }
+  },
+  "reported_result": {
+    "run_id": "93cfa1a5-6360-832f-9a9c-cb9038b49c2d",
+    "created_at": "2026-12-09T19:03:05.226721Z",
+    "scheduled_for": "2026-12-09T18:56:22Z",
+    "completed_at": "2026-12-09T19:03:05.518326Z",
+    "content_text": "Generated and published **Methuselah and the Passing Generations** (Genesis 5:25\u201327) with one built-in image call. The gallery labels the painting **Awaiting visual review**. [Published original](https://github.com/bentlema/bible-visual-guide/blob/a117d32be1b694349c64582115fef7bcef13e80b/assets/originals/genesis-005-v025-v027.png)\n\nI copied the tool\u2019s returned PNG byte for byte and verified that the published Git blob and SHA-256 match the original. The image is **1672 \u00d7 941 pixels** and **3,900,298 bytes**. Its SHA-256 is `de95e89697ad52dfb9b276825cf71c45dc188f33a961ac3b19fd256443e5ae03`.\n\nThe run stopped after Methuselah. **One of the three pilot calls remains.** Measured credits, tokens, and cost were unavailable. [Published run receipt](https://github.com/bentlema/bible-visual-guide/blob/a117d32be1b694349c64582115fef7bcef13e80b/production/runs/pilot-bg-methuselah-02.json)",
+    "content_truncated": false,
+    "chat_ref": {
+      "type": "chatgpt",
+      "id": "18903b4c-1eb0-8327-b468-724704fdb577"
+    },
+    "is_unread": true,
+    "requires_user_action": false,
+    "is_failure_message": false
+  },
+  "verification": {
+    "worker_receipt_commit": "a117d32be1b694349c64582115fef7bcef13e80b",
+    "image_commit": "d6bfdfbbb688119443d1a41816f3fbe8a9e112e1",
+    "fresh_background_run": true,
+    "exact_original_fetched_and_verified": true,
+    "sha256": "de95e89697ad52dfb9b276825cf71c45dc188f33a961ac3b19fd256443e5ae03",
+    "bytes": 3900298,
+    "width": 1672,
+    "height": 941,
+    "observed_calls_reported_by_worker": 1,
+    "remaining_total_calls": 1,
+    "measured_credits": null
+  },
+  "independent_visual_review": {
+    "reviewer": "/root/methuselah_pixel_review",
+    "decision": "accept",
+    "pixels_inspected": true,
+    "reviewed_at": "2026-12-09T19:05:08+00:00",
+    "image_sha256": "de95e89697ad52dfb9b276825cf71c45dc188f33a961ac3b19fd256443e5ae03",
+    "notes": {
+      "path": "production/reviews/genesis-005-v025-v027.md",
+      "sha256": "b8cfac71444144ac1012c6d0aaa47ff45d76bb860ea5b3f32ad71cdff25ac208",
+      "bytes": 4355
+    }
+  },
+  "verified_scene_status": "accepted"
+}
