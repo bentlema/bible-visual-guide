@@ -1,0 +1,455 @@
+{
+  "schema_version": 1,
+  "book": "Numbers",
+  "chapters": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "status": "PASS",
+  "result": "accepted-with-documented-illustrative-limits",
+  "reviewer": "/root/visual_reviewer",
+  "producer": "/root",
+  "diagram_producer": "/root/diagram_producer",
+  "reviewed": "2026-12-05",
+  "timezone": "America/Boise",
+  "content_start_commit": "5b49a18f680658a2082c7ce98318732f427e5160",
+  "coordination_commit": "f2c4372310c55b9e70b870ef9e7ba611345456b7",
+  "scope": "Independent actual visual inspection of all four final reader JPEGs and both full-size rendered SVG PNGs against the actual Numbers plans, complete four manuscripts and immutable Scripture. Corrected paintings were freshly viewed; unchanged accepted assets and rendered identities were hash-verified. Four concrete painting findings were resolved before acceptance. This is separate from structural validation and from historical editorial/source reviews.",
+  "scripture_read": [
+    "Numbers 1:1-54",
+    "Numbers 2:1-34",
+    "Numbers 3:1-51",
+    "Numbers 4:1-49",
+    "Numbers 7:1-9",
+    "Numbers 8:23-26",
+    "Numbers 10:11-36",
+    "Exodus 28:15-21",
+    "Exodus 25:10-15"
+  ],
+  "scripture_read_counts": {
+    "assigned": 188,
+    "supporting": 52,
+    "total_unique": 240
+  },
+  "artworks": [
+    {
+      "id": "numbers-01",
+      "path": "assets/paintings/numbers-01.jpg",
+      "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e",
+      "bytes": 1016652,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "status": "accepted",
+      "actual_review": "Direct view_image inspection of the full final JPEG; corrected files were reopened after tool edits. Unchanged accepted files were hash-rechecked.",
+      "findings": [
+        "Viewed original and corrected final JPEG directly. Moses and Aaron stand before twelve foreground representatives, with additional orderly adult gatherings and a modest background sanctuary. The illustration does not claim the complete census population or display readable records.",
+        "Warm ochre/olive/dusty-blue watercolor and fine pen texture on warm parchment; landscape composition, period clothing, plain standards, no caption, numbers, watermark or modern object observed.",
+        "The corrected oblique breastpiece has four discernible rows. Part of its third column remains hidden naturally by the adjacent figure; this review does not certify twelve individually visible stones or gemstone identities."
+      ],
+      "resolution": "NUM-VIS-004 resolved after the actual corrected JPEG was inspected: three-row breastpiece changed to four discernible rows while preserving partial occlusion and the census scene. No remaining visual acceptance defect observed within the stated limits.",
+      "master_identity": {
+        "relative_path": "masters/numbers-01.png",
+        "bytes": 3322184,
+        "sha256": "200bf084a1fd9a8da6e208fe354aa49fef8bdb33b11727c16779321d7f5882b1",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "scope": "Independently checked selected PNG bytes/dimensions against production record; final visual acceptance applies to reader JPEG."
+      }
+    },
+    {
+      "id": "numbers-02",
+      "path": "assets/paintings/numbers-02.jpg",
+      "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2",
+      "bytes": 1142034,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "status": "accepted",
+      "actual_review": "Direct view_image inspection of the full final JPEG; corrected files were reopened after tool edits. Unchanged accepted files were hash-rechecked.",
+      "findings": [
+        "Viewed final JPEG directly. Elevated oblique view displays four irregular separated tent groups around a distinct central sanctuary precinct. Flags are plain fabric without invented emblems or lettering.",
+        "No rigid cross-shaped outer footprint, measured frontage or census-proportional-area claim is presented. Exact direction assignments and totals are intentionally supplied by the deterministic companion diagram.",
+        "Warm natural watercolor/pen treatment and wide landscape match the plan; no modern object or generated label observed."
+      ],
+      "resolution": "No independent visual correction required. Retain the explicit artistic/no-scale caveats and use the separate diagram for exact relationships.",
+      "master_identity": {
+        "relative_path": "masters/numbers-02.png",
+        "bytes": 3731048,
+        "sha256": "871621fa057f418c5045a1bc453f11c87351c04f09ec579ab490068c075d4cd6",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "scope": "Independently checked selected PNG bytes/dimensions against production record; final visual acceptance applies to reader JPEG."
+      }
+    },
+    {
+      "id": "numbers-03",
+      "path": "assets/paintings/numbers-03.jpg",
+      "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0",
+      "bytes": 943029,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "status": "accepted",
+      "actual_review": "Direct view_image inspection of the full final JPEG; corrected files were reopened after tool edits. Unchanged accepted files were hash-rechecked.",
+      "findings": [
+        "Viewed original and corrected final JPEG directly. Moses transfers irregular unminted silver pieces beside a balance and weights to Aaron with his sons, while a father and child and other households wait nearby.",
+        "The pictured pieces and weighing equipment communicate silver by weight without a minted-coin tally or assertion that the full stated amount is visible. No human sacrifice or monetary purchase of salvation is pictured.",
+        "Corrected breastpiece visibly contains four rows of three stones. Exact gemstone/mineral/color identifications are outside this review; garments, faces, silver forms and arrangement remain artistic evocation.",
+        "Warm watercolor/pen texture, no lettering, landscape format and reverent community scene match the plan."
+      ],
+      "resolution": "NUM-VIS-001 resolved after the corrected JPEG was freshly inspected: nine-stone panel corrected to four rows of three; silver-transfer and community scene retained.",
+      "master_identity": {
+        "relative_path": "masters/numbers-03.png",
+        "bytes": 3147262,
+        "sha256": "7f2a407a8c3e5a3185d3d53fba829565354ffeaaebbb3c9181098aeefd06cddd",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "scope": "Independently checked selected PNG bytes/dimensions against production record; final visual acceptance applies to reader JPEG."
+      }
+    },
+    {
+      "id": "numbers-04",
+      "path": "assets/paintings/numbers-04.jpg",
+      "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06",
+      "bytes": 995214,
+      "dimensions": [
+        1671,
+        941
+      ],
+      "status": "accepted",
+      "actual_review": "Direct view_image inspection of the full final JPEG; corrected files were reopened after tool edits. Unchanged accepted files were hash-rechecked.",
+      "findings": [
+        "Viewed initial JPEG and both corrected versions directly. Final image presents one coherent moment after covering: the ark is entirely enclosed in opaque plain blue outer cloth; no gold trim, exposed lid, cherubim, unveiled holy furnishing or unfinished covering is visible.",
+        "Four coherent bearers carry by two continuous parallel staves at shoulder level under a separate priestly directing gesture. Hands hold staves and do not touch the wrapped body; there are no wheels or cart. Far-right bearer now has one raised supporting arm/hand and one lowered arm/hand, with no extra grip observed.",
+        "The oversized and anatomically ambiguous original load scene was simplified. Exact ark measurements or its unseen construction/rings are not certified by this artistic perspective; the depiction is consistent with a modest chest rather than a measured reconstruction.",
+        "Wide watercolor/pen landscape and natural period details match the plan; no lettering or modern object observed."
+      ],
+      "resolution": "NUM-VIS-002 and NUM-VIS-003 resolved after two successive actual edited JPEGs were inspected: plain blue covering/coherent smaller load and staves replaced the initial fringe/under-load ambiguity; a remaining extra hand on the far-right bearer was then removed and his two-arm support clarified. Final acceptance follows inspection of the final bytes, not the edit request.",
+      "master_identity": {
+        "relative_path": "masters/numbers-04.png",
+        "bytes": 3126490,
+        "sha256": "d9b57f5e2eb598a2e24db609b7d2765a95ba494a4f4e639b728382f9b57229c0",
+        "dimensions": [
+          1671,
+          941
+        ],
+        "scope": "Independently checked selected PNG bytes/dimensions against production record; final visual acceptance applies to reader JPEG."
+      }
+    }
+  ],
+  "diagrams": [
+    {
+      "filename": "numbers-camp-and-departure-order.svg",
+      "path": "assets/numbers-camp-and-departure-order.svg",
+      "sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf",
+      "bytes": 19400,
+      "render": {
+        "filename": "numbers-camp-and-departure-order.png",
+        "bytes": 615054,
+        "sha256": "47956635f6de1ed32f2d5efd578775408432d4e92d9edaab9a6fe4a94a7f75a3",
+        "dimensions": [
+          1560,
+          2280
+        ],
+        "renderer": "Inkscape PNG export; producer provenance checked against exact SVG/render hashes"
+      },
+      "review": {
+        "reviewer": "/root/visual_reviewer",
+        "reviewed": "2026-12-05",
+        "scope": "Independent actual visual inspection of the full-size rendered SVG PNG against immutable KJV, complete assigned manuscript context and actual fragment plan; legibility, clipping, labels, counts, relationships and unresolved-text qualifications.",
+        "findings": [
+          "Actual full-size rendered PNG inspected. All four equal neutral outer cards have correct tribes, directions and military totals: east Judah/Issachar/Zebulun 186,400; south Reuben/Simeon/Gad 151,450; west Ephraim/Manasseh/Benjamin 108,100; north Dan/Asher/Naphtali 157,600.",
+          "Inner assignments are correct and distinct: west Gershon, south Kohath, north Merari, east Moses/Aaron and his sons. Explicit NOT TO SCALE wording excludes measured area, frontage, invented banners and a cross-shaped outer boundary.",
+          "Numbers 2 broad-order column and Numbers 10 detailed sequence are distinct. Gershon/Merari depart before Reuben and Kohath after Reuben, ahead of Ephraim and Dan. Arrows show reading order within each labeled summary; all Levites are not forced into one block.",
+          "Numbers 10:33–36 ark-leading notice is a separate callout, without linking it into either sequence. Its unresolved relation, no second ark and no fixed distance ahead are stated explicitly.",
+          "Labels, citations, arrows, figures and qualifications are legible in the inspected final rendering; no clipping or overlap observed."
+        ],
+        "resolution": "No remaining independent visual defect observed. Producer-reported wrapping/spacing corrections were already present in the inspected final renders. Accepted at the exact SVG and render hashes shown; no offline chapter-edition rendering or complete-procession reconstruction is claimed.",
+        "asset_sha256": "9272b3dd7e5496ee3609a2a42dc497ddbc9ff7a3d6749183a6ae0d77db0348bf",
+        "render": {
+          "filename": "numbers-camp-and-departure-order.png",
+          "bytes": 615054,
+          "sha256": "47956635f6de1ed32f2d5efd578775408432d4e92d9edaab9a6fe4a94a7f75a3",
+          "dimensions": [
+            1560,
+            2280
+          ],
+          "renderer": "Inkscape PNG export; producer provenance checked against exact SVG/render hashes"
+        }
+      }
+    },
+    {
+      "filename": "numbers-levitical-service-and-counts.svg",
+      "path": "assets/numbers-levitical-service-and-counts.svg",
+      "sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b",
+      "bytes": 20627,
+      "render": {
+        "filename": "numbers-levitical-service-and-counts.png",
+        "bytes": 748168,
+        "sha256": "83ad316424de5d668317488aedcb8231edc941a1a4d557bfcc7e88e8d400f53f",
+        "dimensions": [
+          1560,
+          2245
+        ],
+        "renderer": "Inkscape PNG export; producer provenance checked against exact SVG/render hashes"
+      },
+      "review": {
+        "reviewer": "/root/visual_reviewer",
+        "reviewed": "2026-12-05",
+        "scope": "Independent actual visual inspection of the full-size rendered SVG PNG against immutable KJV, complete assigned manuscript context and actual fragment plan; legibility, clipping, labels, counts, relationships and unresolved-text qualifications.",
+        "findings": [
+          "Actual full-size rendered PNG inspected. Census purpose/eligibility/total/passages are distinct: military males age 20+ eligible for war 603,550 excluding Levites; Levitical males one month+ 22,000 stated; service ages 30–50 8,580. The infant-count versus working-duty distinction is explicit.",
+          "Family figures 7,500, 8,600 and 6,200 produce 22,300, visibly separate from the stated 22,000. The 300 difference remains unresolved and a firstborn-Levite explanation is marked inference.",
+          "Redemption arithmetic is separately correct: 22,273 minus 22,000 equals 273; 273 times 5 equals 1,365 sanctuary shekels, 20 gerahs per shekel. Silver by weight and absence of a specified minted-coin count are explicit; no household multiplier or births-since-exodus restriction is asserted.",
+          "Kohath 2,750; Gershon 2,630; Merari 3,200; sum 8,580. Priests finish covering/appointment before Kohath carries; no direct touching. Family burdens, Eleazar sanctuary oversight and Ithamar supervision of Gershon/Merari remain distinct from the general Levite category.",
+          "Numbers 4 ages 30–50 remain separate from Numbers 8 entry at 25 and post-fifty keeping-charge ministry. A five-year apprenticeship is explicitly an inference.",
+          "Tables, burden cards, equations, citations and caveats are legible in the inspected final rendering; no clipping or overlap observed."
+        ],
+        "resolution": "No remaining independent visual defect observed. Producer-reported wrapping/spacing corrections were already present in the inspected final renders. Accepted at the exact SVG and render hashes shown; no offline chapter-edition rendering or complete-procession reconstruction is claimed.",
+        "asset_sha256": "758b5fc28e78d2ff1e023a9a0343f6bf20b02a2cd21f17c60656840b6e0ee71b",
+        "render": {
+          "filename": "numbers-levitical-service-and-counts.png",
+          "bytes": 748168,
+          "sha256": "83ad316424de5d668317488aedcb8231edc941a1a4d557bfcc7e88e8d400f53f",
+          "dimensions": [
+            1560,
+            2245
+          ],
+          "renderer": "Inkscape PNG export; producer provenance checked against exact SVG/render hashes"
+        }
+      }
+    }
+  ],
+  "review_findings": [
+    {
+      "finding_id": "NUM-VIS-001",
+      "severity": "minor",
+      "path": "assets/paintings/numbers-03.jpg",
+      "issue": "Initial Aaron breastpiece visibly used three rows of three stones.",
+      "reference": "Exodus 28:17-21",
+      "status": "resolved",
+      "resolution": "NUM-VIS-001 resolved after the corrected JPEG was freshly inspected: nine-stone panel corrected to four rows of three; silver-transfer and community scene retained."
+    },
+    {
+      "finding_id": "NUM-VIS-002",
+      "severity": "major",
+      "path": "assets/paintings/numbers-04.jpg",
+      "issue": "Initial gold fringe conflicted with wholly blue outer cloth; extra obscured body and unclear stave geometry obscured a coherent carrying moment. The load also appeared disproportionately large.",
+      "reference": "Numbers 4:5-20; Numbers 7:9; Exodus 25:10-15",
+      "status": "resolved",
+      "resolution": "First edit removed fringe, extra under-load body and oversized-box ambiguity, made the blue wrapping and two continuous staves clear. A subsequent separate hand finding was not concealed."
+    },
+    {
+      "finding_id": "NUM-VIS-003",
+      "severity": "minor",
+      "path": "assets/paintings/numbers-04.jpg",
+      "issue": "First corrected version still showed an extra hand at the far-right bearer, confirmed by a diagnostic crop.",
+      "reference": "Visual anatomical coherence of Numbers 4 transport scene",
+      "status": "resolved",
+      "resolution": "Second targeted edit leaves one connected raised support on the rear stave and one lowered arm/hand; final full-frame image was freshly viewed and accepted."
+    },
+    {
+      "finding_id": "NUM-VIS-004",
+      "severity": "minor",
+      "path": "assets/paintings/numbers-01.jpg",
+      "issue": "Closer diagnostic inspection resolved earlier uncertainty: initial oblique breastpiece had only three visible rows.",
+      "reference": "Exodus 28:17-21",
+      "status": "resolved",
+      "resolution": "NUM-VIS-004 resolved after the actual corrected JPEG was inspected: three-row breastpiece changed to four discernible rows while preserving partial occlusion and the census scene. No remaining visual acceptance defect observed within the stated limits."
+    }
+  ],
+  "findings_resolved": 4,
+  "remaining_visual_acceptance_defects": [],
+  "historical_numbers_findings": {
+    "ids": [
+      "NUM-REV-006",
+      "NUM-REV-007",
+      "NUM-REV-008",
+      "NUM-REV-009",
+      "NUM-REV-010",
+      "NUM-REV-011"
+    ],
+    "all_remain": "deferred",
+    "major_still_unresolved": "NUM-REV-006",
+    "scope": "No historical finding is resolved by these illustrations. Figures, names, qualifications and source-specific next actions stay in the unchanged review/comparison/manuscripts."
+  },
+  "protected_inputs_verified": [
+    {
+      "path": "source/numbers-chapters/01.md",
+      "sha256": "b4a4af921ccdca9b81c9eb2435c2d739606863e5c0dc5c175e4c055b37313457",
+      "byte_identical_to_content_start": true
+    },
+    {
+      "path": "source/numbers-chapters/02.md",
+      "sha256": "63e7a6c0fa4d7bad0666ef5e8192ebf25d73ef4a18bad92f7c70dcd2ca3d6731",
+      "byte_identical_to_content_start": true
+    },
+    {
+      "path": "source/numbers-chapters/03.md",
+      "sha256": "633c64e2e1381d9e3dc23d007ba3712512231318fad5747f5de8336ec389a4db",
+      "byte_identical_to_content_start": true
+    },
+    {
+      "path": "source/numbers-chapters/04.md",
+      "sha256": "5b414801b74a305f0f2d5d6dd620c46aa9e90c67e8913014f199ddc46b76060a",
+      "byte_identical_to_content_start": true
+    },
+    {
+      "path": "source/data/review-numbers-01-04.json",
+      "sha256": "2289482e1f2b1a4e2bf92a9a8b0c489302e3295d6a46575d1f0232ba0569debc",
+      "byte_identical_to_content_start": true
+    },
+    {
+      "path": "source/data/comparison-numbers-01-04.json",
+      "sha256": "e8d05a5a3ea07093bd8b1caef8d7ed75568b470f811d5e92dc79bf6255668086",
+      "byte_identical_to_content_start": true
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "byte_identical_to_content_start": true
+    }
+  ],
+  "supporting_evidence": [
+    {
+      "path": "qa/visual-review/preflight.json",
+      "bytes": 10057,
+      "sha256": "2f20ca3642304c0c62526bd2196583f6889ebd3a75f0c8083f622226da41b1de"
+    },
+    {
+      "path": "qa/visual-review/initial-candidate-review.json",
+      "bytes": 5085,
+      "sha256": "1eae91dc590438153fd8d4e7d3dcb609137b8c73b11bbeec9a98641a08841725"
+    },
+    {
+      "path": "qa/visual-review/followup-candidate-review.json",
+      "bytes": 3162,
+      "sha256": "0ceedc01c0f236372845afb8c8a800ac9aa7c77d0fe1f4d937abd526815a8520"
+    },
+    {
+      "path": "qa/visual-review/numbers-01-breastpiece-inspection.png",
+      "bytes": 406040,
+      "sha256": "fccb48a69ea780f5620b6a0bb65501dcb970661a319f1ef54ba24427c97d2710"
+    },
+    {
+      "path": "qa/visual-review/numbers-04-right-bearer-inspection.png",
+      "bytes": 685133,
+      "sha256": "476d087330824c8c765717955597b50ab6b1dcd62ac19955f231705ec5331a18"
+    }
+  ],
+  "limits": [
+    "Gemstone mineral/color identification, portrait likenesses, dress archaeology, exact ark dimensions and measured camp reconstruction are not certified. Numbers01 third breastpiece column remains partly occluded.",
+    "No source-series, audio/video or new teacher comparison occurred; historical teacher claims were read as prior evidence only.",
+    "Two SVGs were rendered by the producer using Inkscape and actual matching outputs inspected. No browser asset render, HTML/PDF chapter-edition render, complete-book integration or release acceptance is claimed.",
+    "PNG selected-master bytes and dimensions were checked locally; durable-copy and retained-version restore verification are coordinator responsibilities and are not inferred from local master files.",
+    "No separate human theological approval is claimed; reviewer is a separately named independent agent.",
+    "Acceptance applies only to the exact six asset hashes recorded here. Later asset changes require review of the changed scope."
+  ],
+  "independent_report_sha256": "e3c9fa60dc7824913f2c768d8039679b4edbe22e6fb7d12de4545ddeb418c51f",
+  "private_evidence_bundle": "BSG-NUM-01-04-VISUALS-2026-12-05",
+  "production": {
+    "image_tool": "image_gen.imagegen (built-in)",
+    "image_calls": {
+      "new_generation": 4,
+      "edits": 4,
+      "total": 8
+    },
+    "underlying_model_id_or_consumption": "Not reported by image tool; none inferred.",
+    "vidiq_calls_this_milestone": 0,
+    "generator_path_on_main": "source/scripts/generate-numbers-01-04-visuals.mjs",
+    "generator_sha256": "c56472b2a986cf04f82b5515d62f8ed51111fcfd3dd7af7d3193ddf21304d8f9",
+    "generator_review": {
+      "reviewer": "/root/preservation_audit",
+      "checks": 17,
+      "status": "PASS",
+      "scope": "Implementation/CLI/isolation/reproducibility; separate from actual visual review."
+    }
+  },
+  "later_visual_dispositions": [
+    {
+      "finding_id": "NUM-REV-006",
+      "prior_severity": "major",
+      "status": "deferred",
+      "conclusion": "7,500 + 8,600 + 6,200 = 22,300; verse 39 gives 22,000. The text does not identify 300 excluded firstborn Levites. Preserve the discrepancy and the clear 22,273 − 22,000 = 273; 273 × 5 = 1,365 redemption arithmetic.",
+      "next_action": "When authorized Session 2 or handbook treatment of Numbers 3 is available, capture the exact explanation for the 300-person difference and test whether its firstborn-Levite exclusion is stated or inferred. The proposed category must not be treated as an explicitly recorded count.",
+      "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+    },
+    {
+      "finding_id": "NUM-REV-007",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "conclusion": "The womb-opening firstborn definition and one-month minimum are explicit; no demographic model is supplied. The existing manuscript correctly declines to assert a household multiplier or post-exodus-only births.",
+      "next_action": "Review a specifically identified treatment of Numbers 3:40–43, recording its assumed maternal-firstborn population, birth window, survival and census eligibility. Seek any needed demographic evidence before adopting a multiplier or births-since-exodus restriction.",
+      "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+    },
+    {
+      "finding_id": "NUM-REV-008",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "conclusion": "Deuel appears in Numbers 1:14 and 10:20; Reuel in 2:14. The shared Eliasaph/Gad context is explicit, but a reason for the difference remains unestablished.",
+      "next_action": "Review a precise explanation at Numbers 1:14/2:14 and compare Numbers 10:20. If it depends on spelling or textual witnesses, verify those witnesses separately; preserve both KJV readings.",
+      "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+    },
+    {
+      "finding_id": "NUM-REV-009",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "conclusion": "Numbers 4 uses thirty-to-fifty; Numbers 8 gives twenty-five entry and post-fifty assistance. A five-year apprenticeship remains an inference, not an explicit rule in these texts.",
+      "next_action": "Review a specific source treatment of Numbers 4’s age limits beside Numbers 8:23–26. Record whether an apprenticeship or different task assignment is an inferred harmonization and what evidence supports it.",
+      "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+    },
+    {
+      "finding_id": "NUM-REV-010",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "conclusion": "The two 603,550 statements are explicit; Exodus records silver accounting and Numbers a dated military registration. Their precise administrative relationship remains unstated.",
+      "next_action": "Review Session 1 or authorized notes on Numbers 1 with Exodus 30:11–16/38:25–28. Identify the evidence for separate counting, reused registration or another mechanism; do not invent a new collection or dated administrative process.",
+      "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+    },
+    {
+      "finding_id": "NUM-REV-011",
+      "prior_severity": "minor",
+      "status": "deferred",
+      "conclusion": "General departure ranks and the ark-leading notice are both retained. No unique reconstructed procession, second ark or measured distance is established by the reviewed material.",
+      "next_action": "Review a specific treatment of Numbers 2:17 and 10:17–21,33–36 as context for this pilot. Preserve both notices and distinguish a sequence proposal from an explicit location/distance or a second-ark claim.",
+      "visual_effect": "No source-supported reconciliation is added by this visual milestone; historical comparison/review bytes are preserved."
+    }
+  ],
+  "preservation": {
+    "archive": "Bible-Study-Guide-Numbers-01-04-private-visuals-2026-12-05.zip",
+    "bytes": 34376963,
+    "sha256": "9daadfbc871da67908cd960d5e19ff46a08b6dd88ed26f6c90a5fdde937fb274",
+    "zip_members": 38,
+    "payload_files": 35,
+    "payload_bytes": 35032781,
+    "checksum_entries": 37,
+    "crc": "PASS",
+    "membership": "PASS",
+    "payload_hashes": "PASS",
+    "checksum_list": "PASS",
+    "bundle_id": "BSG-NUM-01-04-VISUALS-2026-12-05",
+    "date": "2026-12-05",
+    "restore_completed_at_utc": "2026-12-05T13:00:41.437649+00:00",
+    "exact_retained_backing_file_and_version": true,
+    "version": 0,
+    "extracted_members_verified": 38,
+    "durable_private_copies": 1,
+    "required_independent_durable_copies": 2,
+    "second_independent_copy": "pending; no authorized independent destination available",
+    "fully_preserved": false,
+    "local_and_restored_copies_are_transient": true,
+    "historical_source_bundles_retrieved_or_modified": false
+  }
+}

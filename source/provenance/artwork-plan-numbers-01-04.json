@@ -1,0 +1,281 @@
+{
+  "style": "Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction.",
+  "artworks": [
+    {
+      "id": "numbers-01",
+      "book": "Numbers",
+      "chapter": 1,
+      "title": "Names gathered at Sinai",
+      "scene": "Moses and Aaron receive household representatives outside the tabernacle precinct while ordered groups of Israelite men assemble in the Sinai wilderness; the sanctuary stands modestly in the background.",
+      "biblical_basis": "Numbers 1:1-19",
+      "filename": "numbers-01.png",
+      "kind": "chapter",
+      "prompt": "Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction. Moses and Aaron receive household representatives outside the tabernacle precinct while ordered groups of Israelite men assemble in the Sinai wilderness; the sanctuary stands modestly in the background. Show an orderly gathering of adult men and twelve representative leaders without attempting to count every figure or reproduce the complete population. Keep any tablets or writing surfaces free of legible text. No portrait likeness or specific archaeological identification is claimed.",
+      "status": "reviewed",
+      "source_ids": [
+        "NUM-01-04-KJV"
+      ],
+      "limits": "Show an orderly gathering of adult men and twelve representative leaders without attempting to count every figure or reproduce the complete population. Keep any tablets or writing surfaces free of legible text. No portrait likeness or specific archaeological identification is claimed.",
+      "planned_reader_path": "assets/paintings/numbers-01.jpg",
+      "alt_text": "Moses and Aaron receive household representatives outside the tabernacle precinct while ordered groups of Israelite men assemble in the Sinai wilderness; the sanctuary stands modestly in the background.",
+      "caption": "Names gathered at Sinai — Numbers 1:1-19. Artistic evocation; details not stated by Scripture are illustrative.",
+      "production_scope": "Generated and independently visually reviewed at the exact recorded JPEG hash by /root/visual_reviewer on 2026-12-05; acceptance and actual findings/resolutions are in source/data/artwork-validation-numbers-01-04.json. Artistic limits remain. Private preservation is separately evidenced; no chapter-edition rendering or integration is claimed.",
+      "asset_sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e",
+      "asset_bytes": 1016652,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "generation_provenance": {
+        "tool": "image_gen.imagegen (built-in)",
+        "date": "2026-12-05",
+        "master_reference": "BSG-NUM-01-04-VISUALS-2026-12-05:masters/numbers-01.png",
+        "master_sha256": "200bf084a1fd9a8da6e208fe354aa49fef8bdb33b11727c16779321d7f5882b1",
+        "master_bytes": 3322184,
+        "original_generation_identity": "exec-5f0ee344-fcf1-44c4-9435-5ba30acc7919.png",
+        "actual_calls": 2,
+        "prompt_scope": "Existing plan normalized and clarified for production; exact request prompts and actual tool timing/identities are preserved in the incremental private bundle. Revisions correct independently observed defects.",
+        "calls": [
+          {
+            "mode": "built-in generation",
+            "revision": 0,
+            "original_generated_png": "exec-e493cd15-2a70-4582-9a5a-5198b17b6647.png",
+            "png_sha256": "21413708cd46c88d3e1ac3c523aa378602cb13350ea99e1c30e002f69da755fc",
+            "prompt_sha256": "db5c0a00f8cb2dfbe0e123f2cd1ca3739bcc792b15475dc1190c5c840a1b0d73",
+            "private_prompt_record": "generation/all-call-history.json#numbers-01-revision-0"
+          },
+          {
+            "mode": "built-in edit",
+            "revision": 1,
+            "original_generated_png": "exec-5f0ee344-fcf1-44c4-9435-5ba30acc7919.png",
+            "png_sha256": "200bf084a1fd9a8da6e208fe354aa49fef8bdb33b11727c16779321d7f5882b1",
+            "prompt_sha256": "1c7ff9bbddc87e58c4f40b344183577652536a3aa35386a85522ed37fd735642",
+            "private_prompt_record": "generation/all-call-history.json#numbers-01-revision-1",
+            "input": {
+              "format": "JPEG",
+              "sha256": "5e3d954ad0e53791135fb561bd965682d65d7cd745f4db48892d67af3466cb90",
+              "preserved_variant": "variants/numbers-01-initial.jpg"
+            }
+          }
+        ],
+        "reader_conversion": {
+          "tool": "Pillow",
+          "operation": "RGB JPEG encoding",
+          "quality": 95,
+          "subsampling": 0,
+          "optimize": true,
+          "pixel_resize_crop_or_retouch": false
+        },
+        "preservation_note": "Master bytes inventoried; retained-copy and exact-version restore results belong to the visual preservation evidence, not to this provenance field."
+      },
+      "review_record": "source/data/artwork-validation-numbers-01-04.json"
+    },
+    {
+      "id": "numbers-02",
+      "book": "Numbers",
+      "chapter": 2,
+      "title": "The camp around the tabernacle",
+      "scene": "An elevated oblique view shows groups of tents on the four sides around a distinct central sanctuary precinct, with open space separating the groups and plain standards.",
+      "biblical_basis": "Numbers 2:1-34",
+      "filename": "numbers-02.png",
+      "kind": "chapter",
+      "prompt": "Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction. An elevated oblique view shows groups of tents on the four sides around a distinct central sanctuary precinct, with open space separating the groups and plain standards. Suggest the four-sided relationship without drawing a rigid cross-shaped outer boundary. Do not make areas proportional to census totals or invent distinctive banner emblems. Compass labels and exact counts belong in the separately planned deterministic diagram, not in this painting.",
+      "status": "reviewed",
+      "source_ids": [
+        "NUM-01-04-KJV"
+      ],
+      "limits": "Suggest the four-sided relationship without drawing a rigid cross-shaped outer boundary. Do not make areas proportional to census totals or invent distinctive banner emblems. Compass labels and exact counts belong in the separately planned deterministic diagram, not in this painting.",
+      "planned_reader_path": "assets/paintings/numbers-02.jpg",
+      "alt_text": "An elevated oblique view shows groups of tents on the four sides around a distinct central sanctuary precinct, with open space separating the groups and plain standards.",
+      "caption": "The camp around the tabernacle — Numbers 2:1-34. Artistic evocation; details not stated by Scripture are illustrative.",
+      "production_scope": "Generated and independently visually reviewed at the exact recorded JPEG hash by /root/visual_reviewer on 2026-12-05; acceptance and actual findings/resolutions are in source/data/artwork-validation-numbers-01-04.json. Artistic limits remain. Private preservation is separately evidenced; no chapter-edition rendering or integration is claimed.",
+      "asset_sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2",
+      "asset_bytes": 1142034,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "generation_provenance": {
+        "tool": "image_gen.imagegen (built-in)",
+        "date": "2026-12-05",
+        "master_reference": "BSG-NUM-01-04-VISUALS-2026-12-05:masters/numbers-02.png",
+        "master_sha256": "871621fa057f418c5045a1bc453f11c87351c04f09ec579ab490068c075d4cd6",
+        "master_bytes": 3731048,
+        "original_generation_identity": "exec-c2a867c6-3b71-4437-b554-86800b18f6e0.png",
+        "actual_calls": 1,
+        "prompt_scope": "Existing plan normalized and clarified for production; exact request prompts and actual tool timing/identities are preserved in the incremental private bundle. Revisions correct independently observed defects.",
+        "calls": [
+          {
+            "mode": "built-in generation",
+            "revision": 0,
+            "original_generated_png": "exec-c2a867c6-3b71-4437-b554-86800b18f6e0.png",
+            "png_sha256": "871621fa057f418c5045a1bc453f11c87351c04f09ec579ab490068c075d4cd6",
+            "prompt_sha256": "fa81e8b6a5208e51bde1c8524c2b43331322ea56fb078fbfe42bed540637541b",
+            "private_prompt_record": "generation/all-call-history.json#numbers-02-revision-0"
+          }
+        ],
+        "reader_conversion": {
+          "tool": "Pillow",
+          "operation": "RGB JPEG encoding",
+          "quality": 95,
+          "subsampling": 0,
+          "optimize": true,
+          "pixel_resize_crop_or_retouch": false
+        },
+        "preservation_note": "Master bytes inventoried; retained-copy and exact-version restore results belong to the visual preservation evidence, not to this provenance field."
+      },
+      "review_record": "source/data/artwork-validation-numbers-01-04.json"
+    },
+    {
+      "id": "numbers-03",
+      "book": "Numbers",
+      "chapter": 3,
+      "title": "The firstborn claim acknowledged",
+      "scene": "Moses presents redemption silver by weight to Aaron and his sons beside the tabernacle precinct, with Levitical households and a father with a young firstborn child waiting respectfully nearby.",
+      "biblical_basis": "Numbers 3:40-51",
+      "filename": "numbers-03.png",
+      "kind": "chapter",
+      "prompt": "Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction. Moses presents redemption silver by weight to Aaron and his sons beside the tabernacle precinct, with Levitical households and a father with a young firstborn child waiting respectfully nearby. Focus on the commanded transfer of redemption silver and the community’s reverent response. The passage states an amount in sanctuary shekels, with twenty gerahs per shekel; do not imply a specified number of minted coins or visually certify the full amount. Do not portray human sacrifice or a monetary purchase of salvation. The forms of silver, clothing, ages, and arrangement are artistic evocation.",
+      "status": "reviewed",
+      "source_ids": [
+        "NUM-01-04-KJV"
+      ],
+      "limits": "Focus on the commanded transfer of redemption silver and the community’s reverent response. The passage states an amount in sanctuary shekels, with twenty gerahs per shekel; do not imply a specified number of minted coins or visually certify the full amount. Do not portray human sacrifice or a monetary purchase of salvation. The forms of silver, clothing, ages, and arrangement are artistic evocation.",
+      "planned_reader_path": "assets/paintings/numbers-03.jpg",
+      "alt_text": "Moses presents redemption silver by weight to Aaron and his sons beside the tabernacle precinct, with Levitical households and a father with a young firstborn child waiting respectfully nearby.",
+      "caption": "The firstborn claim acknowledged — Numbers 3:40-51. Artistic evocation; details not stated by Scripture are illustrative.",
+      "production_scope": "Generated and independently visually reviewed at the exact recorded JPEG hash by /root/visual_reviewer on 2026-12-05; acceptance and actual findings/resolutions are in source/data/artwork-validation-numbers-01-04.json. Artistic limits remain. Private preservation is separately evidenced; no chapter-edition rendering or integration is claimed.",
+      "asset_sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0",
+      "asset_bytes": 943029,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "generation_provenance": {
+        "tool": "image_gen.imagegen (built-in)",
+        "date": "2026-12-05",
+        "master_reference": "BSG-NUM-01-04-VISUALS-2026-12-05:masters/numbers-03.png",
+        "master_sha256": "7f2a407a8c3e5a3185d3d53fba829565354ffeaaebbb3c9181098aeefd06cddd",
+        "master_bytes": 3147262,
+        "original_generation_identity": "exec-2a262326-8e13-4733-bee5-c27cdfdb6019.png",
+        "actual_calls": 2,
+        "prompt_scope": "Existing plan normalized and clarified for production; exact request prompts and actual tool timing/identities are preserved in the incremental private bundle. Revisions correct independently observed defects.",
+        "calls": [
+          {
+            "mode": "built-in generation",
+            "revision": 0,
+            "original_generated_png": "exec-9ffafb3d-eaf6-4ab8-93ad-941c8dfedfc9.png",
+            "png_sha256": "3a24665bfb1e71bf92457480e574e8d76e1e259c1ec7fd3df44ab22b2852fc89",
+            "prompt_sha256": "6da307442f4953c01a235e7e417a4dda6034c74eac45587dbb51a2c1f6e4c029",
+            "private_prompt_record": "generation/all-call-history.json#numbers-03-revision-0"
+          },
+          {
+            "mode": "built-in edit",
+            "revision": 1,
+            "original_generated_png": "exec-2a262326-8e13-4733-bee5-c27cdfdb6019.png",
+            "png_sha256": "7f2a407a8c3e5a3185d3d53fba829565354ffeaaebbb3c9181098aeefd06cddd",
+            "prompt_sha256": "c16dbdcd9ea6e76101df4298b8ebb1ff8b2904e00f1bcbf9b8e4c19cf1331ef6",
+            "private_prompt_record": "generation/all-call-history.json#numbers-03-revision-1",
+            "input": {
+              "format": "PNG",
+              "sha256": "3a24665bfb1e71bf92457480e574e8d76e1e259c1ec7fd3df44ab22b2852fc89",
+              "preserved_variant": "variants/numbers-03-initial.png"
+            }
+          }
+        ],
+        "reader_conversion": {
+          "tool": "Pillow",
+          "operation": "RGB JPEG encoding",
+          "quality": 95,
+          "subsampling": 0,
+          "optimize": true,
+          "pixel_resize_crop_or_retouch": false
+        },
+        "preservation_note": "Master bytes inventoried; retained-copy and exact-version restore results belong to the visual preservation evidence, not to this provenance field."
+      },
+      "review_record": "source/data/artwork-validation-numbers-01-04.json"
+    },
+    {
+      "id": "numbers-04",
+      "book": "Numbers",
+      "chapter": 4,
+      "title": "Prepared burdens for the journey",
+      "scene": "After the priests have completed all sanctuary coverings, Kohathite bearers approach their assigned burdens under priestly direction; the ark remains completely covered with its outer blue cloth and is borne by its staves.",
+      "biblical_basis": "Numbers 4:5-20",
+      "filename": "numbers-04.png",
+      "kind": "chapter",
+      "prompt": "Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction. After the priests have completed all sanctuary coverings, Kohathite bearers approach their assigned burdens under priestly direction; the ark remains completely covered with its outer blue cloth and is borne by its staves. All coverings are complete before the bearers approach: no simultaneous unveiling or unfinished covering while carrying begins. No exposed ark lid, cherubim, or other unveiled holy object; no bearer touches the holy object directly. Distinguish priestly appointment from the bearers’ carrying. Preserve the ark’s outer blue cloth. Limit the scene to one coherent moment after covering, with other loads secondary; no wheels beneath the ark.",
+      "status": "reviewed",
+      "source_ids": [
+        "NUM-01-04-KJV"
+      ],
+      "limits": "All coverings are complete before the bearers approach: no simultaneous unveiling or unfinished covering while carrying begins. No exposed ark lid, cherubim, or other unveiled holy object; no bearer touches the holy object directly. Distinguish priestly appointment from the bearers’ carrying. Preserve the ark’s outer blue cloth. Limit the scene to one coherent moment after covering, with other loads secondary; no wheels beneath the ark.",
+      "planned_reader_path": "assets/paintings/numbers-04.jpg",
+      "alt_text": "After the priests have completed all sanctuary coverings, Kohathite bearers approach their assigned burdens under priestly direction; the ark remains completely covered with its outer blue cloth and is borne by its staves.",
+      "caption": "Prepared burdens for the journey — Numbers 4:5-20. Artistic evocation; details not stated by Scripture are illustrative.",
+      "production_scope": "Generated and independently visually reviewed at the exact recorded JPEG hash by /root/visual_reviewer on 2026-12-05; acceptance and actual findings/resolutions are in source/data/artwork-validation-numbers-01-04.json. Artistic limits remain. Private preservation is separately evidenced; no chapter-edition rendering or integration is claimed.",
+      "asset_sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06",
+      "asset_bytes": 995214,
+      "dimensions": [
+        1671,
+        941
+      ],
+      "generation_provenance": {
+        "tool": "image_gen.imagegen (built-in)",
+        "date": "2026-12-05",
+        "master_reference": "BSG-NUM-01-04-VISUALS-2026-12-05:masters/numbers-04.png",
+        "master_sha256": "d9b57f5e2eb598a2e24db609b7d2765a95ba494a4f4e639b728382f9b57229c0",
+        "master_bytes": 3126490,
+        "original_generation_identity": "exec-cceb95a8-84c3-4a28-ad39-6a892be5a1d7.png",
+        "actual_calls": 3,
+        "prompt_scope": "Existing plan normalized and clarified for production; exact request prompts and actual tool timing/identities are preserved in the incremental private bundle. Revisions correct independently observed defects.",
+        "calls": [
+          {
+            "mode": "built-in generation",
+            "revision": 0,
+            "original_generated_png": "exec-f545b404-d50d-4b20-ae2f-451bbc77d172.png",
+            "png_sha256": "3348ca77f342d2dadc3763dea89d836763e50ab026b060669b4d0145ede871ea",
+            "prompt_sha256": "9f7db9b52be0ec07eef945f6716482a6f0ccfb9c7aef0888249e9f2e4bed7f20",
+            "private_prompt_record": "generation/all-call-history.json#numbers-04-revision-0"
+          },
+          {
+            "mode": "built-in edit",
+            "revision": 1,
+            "original_generated_png": "exec-d8b4ff89-6f15-4dab-b993-90d7570e0fbc.png",
+            "png_sha256": "6e52e286bd129ebe78a4a78b619beb6fb6cf8051d6ff8396f43dd80fee791beb",
+            "prompt_sha256": "f17423584d0255296e0a4efb00b91c54366a065385ea2d2572a9b078148e3236",
+            "private_prompt_record": "generation/all-call-history.json#numbers-04-revision-1",
+            "input": {
+              "format": "PNG",
+              "sha256": "3348ca77f342d2dadc3763dea89d836763e50ab026b060669b4d0145ede871ea",
+              "preserved_variant": "variants/numbers-04-initial.png"
+            }
+          },
+          {
+            "mode": "built-in edit",
+            "revision": 2,
+            "original_generated_png": "exec-cceb95a8-84c3-4a28-ad39-6a892be5a1d7.png",
+            "png_sha256": "d9b57f5e2eb598a2e24db609b7d2765a95ba494a4f4e639b728382f9b57229c0",
+            "prompt_sha256": "5d8b90ac497ca311fdfe9c7533ef9f65a6598833d515acc237208f34e1ff6306",
+            "private_prompt_record": "generation/all-call-history.json#numbers-04-revision-2",
+            "input": {
+              "format": "JPEG",
+              "sha256": "ae379e29903b70dac6e234fbf520b95d696898eaaad71e2dd1deeafe84eb165c",
+              "preserved_variant": "variants/numbers-04-revision-1.jpg"
+            }
+          }
+        ],
+        "reader_conversion": {
+          "tool": "Pillow",
+          "operation": "RGB JPEG encoding",
+          "quality": 95,
+          "subsampling": 0,
+          "optimize": true,
+          "pixel_resize_crop_or_retouch": false
+        },
+        "preservation_note": "Master bytes inventoried; retained-copy and exact-version restore results belong to the visual preservation evidence, not to this provenance field."
+      },
+      "review_record": "source/data/artwork-validation-numbers-01-04.json"
+    }
+  ]
+}

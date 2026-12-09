@@ -1,0 +1,33 @@
+{
+  "edition": "1.3.0",
+  "date": "2026-12-04",
+  "status": "PASS",
+  "paintings_reviewed": 27,
+  "review_method": "All 27 inspected in labeled contact sheets, with full-size generated output inspection for sensitive scenes and corrections.",
+  "corrections": [
+    {
+      "chapter": 1,
+      "note": "Corrected generated bovine from female appearance to the male bull required by Leviticus 1."
+    },
+    {
+      "chapter": 7,
+      "note": "Clarified cooked lamb slices on the thanksgiving platter; removed an ambiguous whole-poultry appearance."
+    },
+    {
+      "chapter": 13,
+      "note": "Replaced inaccurate jeweled high-priest garments with ordinary priestly linen."
+    }
+  ],
+  "specific_checks": [
+    "Healthy male cattle for the prescribed bull offerings.",
+    "Plain flour without added oil or frankincense in chapter 5.",
+    "Lamb meat and bread in the chapter 7 thanksgiving scene.",
+    "Twelve stones visible in the chapter 9 high-priest illustration.",
+    "Ordinary linen garments in chapter13.",
+    "Exactly two living goats in chapter16.",
+    "Respectful non-graphic treatment of bodily conditions.",
+    "Feast-season painting labeled an artistic evocation, not a literal single-date event.",
+    "No generated lettering or labels used as factual teaching content."
+  ],
+  "limits": "Illustrations evoke the passages; the SVGs and written references carry exact ritual, calendar, and architectural information."
+}

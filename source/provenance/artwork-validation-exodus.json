@@ -1,0 +1,665 @@
+{
+  "status": "PASS",
+  "reviewed_at": "2026-12-04",
+  "paintings_reviewed": 40,
+  "coverage": {
+    "exodus_chapter_paintings": 40,
+    "passed": 40,
+    "pending_correction": 0,
+    "missing_assets": [],
+    "unreviewed_assets": [],
+    "full_resolution_inspections": [
+      12,
+      14,
+      20,
+      27,
+      30,
+      31,
+      32,
+      34,
+      37,
+      39,
+      40
+    ]
+  },
+  "methods": [
+    "Read the 40 Exodus scene specifications and style description in source/data/artwork-plan.json.",
+    "Copied each available source image byte-for-byte to a separate scratch QA snapshot before project image encoding; recorded SHA-256 hashes.",
+    "Compared all 40 images with the plan using six contact-sheet groups covering chapters 01-10, 11-20, 21-30, 31-35, 36-37, and 38-40.",
+    "Inspected selected images individually at original pixel dimensions, using the original PNG or a quality-94 JPEG inspection copy of the same dimensions.",
+    "Compared watercolor, engraved detail, parchment edges, palette, and lighting with the front-cover landscape.",
+    "Re-inspected the imagegen-corrected Exodus 39 at original pixel dimensions and confirmed twelve stones arranged in four rows of three."
+  ],
+  "review_scope": [
+    "Intended biblical subject and narrative stage",
+    "Major contradictions of explicit textual details",
+    "Obvious unwanted writing, watermarks, or modern objects",
+    "Obvious anatomical defects at the inspected scale",
+    "Consistency with the cover style"
+  ],
+  "style_result": "PASS: restrained earth colors, dusty blue distance, watercolor texture, engraved detail, and parchment presentation remain consistent with the cover.",
+  "corrections": [
+    {
+      "asset": "exodus-39",
+      "status": "VERIFIED",
+      "severity": "material",
+      "issue": "Nine breastplate stones in a clear 3-by-3 grid.",
+      "required_resolution": "Show exactly twelve distinct stones in four rows of three, or naturally fold/cover the detail so the illustration does not present an incorrect completed count.",
+      "scripture_basis": "Exodus 39:10-14",
+      "original_source_png_sha256": "b5d470323acf0c710d441a7a94510743a0a4a70e60e52e5e252bc90b8bf6015f",
+      "corrected_source_png_sha256": "e7c6502e876fde7c66baa088fbbae5f533f6dfeb7187c55d1b58dc02c9b8f669",
+      "resolution": "Imagegen corrected the breastplate to twelve distinct stones in four rows of three; the corrected PNG was copied and visually re-inspected at original dimensions."
+    }
+  ],
+  "caption_clarifications": [],
+  "limitations": [
+    "This is contact-sheet review with selected full-resolution inspections, not an exhaustive pixel-by-pixel forensic examination.",
+    "The paintings are artistic evocations, not exact archaeological, architectural, geographical, costume, or botanical reconstructions.",
+    "Perspective, overlap, partial views, and work-in-progress scenes are not treated as contradictions when they do not assert an incorrect completed count.",
+    "This record identifies the source image bytes inspected. Final JPEG encoding, asset packaging, and PDF placement are separate release checks."
+  ],
+  "unresolved_material_issues": [],
+  "images": [
+    {
+      "asset": "exodus-01",
+      "chapter": 1,
+      "scripture_basis": "Exodus 1:7–14",
+      "reviewed_source_filename": "exodus-01.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Brickmaking beside storage-city walls; no pyramid construction or graphic violence.",
+      "reviewed_source_png_sha256": "7dff1eb9f1ef1580ee9ca27b1b230b1f3051268fa868b3d07361ed6343d49d3b"
+    },
+    {
+      "asset": "exodus-02",
+      "chapter": 2,
+      "scripture_basis": "Exodus 2:1–10",
+      "reviewed_source_filename": "exodus-02.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Closed basket among Nile reeds; the child is sheltered and an older girl watches nearby.",
+      "reviewed_source_png_sha256": "1d4bdd9e1803602ed1f800ab8c59bfc63727018ec680a723a0d1f57e05716a82"
+    },
+    {
+      "asset": "exodus-03",
+      "chapter": 3,
+      "scripture_basis": "Exodus 3:1–6",
+      "reviewed_source_filename": "exodus-03.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Green thorn bush within flame; sandals set aside; no human-shaped deity.",
+      "reviewed_source_png_sha256": "f814416339fa1ab728cb3be3a147124fa10b24a13c8cc3d568b55f3b49b5bea6"
+    },
+    {
+      "asset": "exodus-04",
+      "chapter": 4,
+      "scripture_basis": "Exodus 4:18–20",
+      "reviewed_source_filename": "exodus-04.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Staff-bearing Moses and family depart beside a donkey; coherent ancient travel scene.",
+      "reviewed_source_png_sha256": "5d469bb42a8c0e17f7af4157b0b87d2a0d3563c6774f83428aa8e8e171000ac8"
+    },
+    {
+      "asset": "exodus-05",
+      "chapter": 5,
+      "scripture_basis": "Exodus 5:6–19",
+      "reviewed_source_filename": "exodus-05.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Mud-brick moulds, sparse straw, and labor convey the increased burden.",
+      "reviewed_source_png_sha256": "29c2fb6f5d3c251af0c7df01ef690ac0c453ad558b5378cb9b92aa3ad24ddc0a"
+    },
+    {
+      "asset": "exodus-06",
+      "chapter": 6,
+      "scripture_basis": "Exodus 6:2–8",
+      "reviewed_source_filename": "exodus-06.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Household and morning light provide the intended symbolic evocation of promised deliverance.",
+      "reviewed_source_png_sha256": "5194835c90d9775da29a61d28cf5cfcd421962fc76ea7acf0925499dcba2e8d1"
+    },
+    {
+      "asset": "exodus-07",
+      "chapter": 7,
+      "scripture_basis": "Exodus 7:14–21",
+      "reviewed_source_filename": "exodus-07.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Red opaque Nile, jar, and distant staff-bearing figures clearly establish the plague subject.",
+      "reviewed_source_png_sha256": "06cc988c6f9cf3bf35c9f4a0c64e6ee95246bc40f3c916d87bef01e21abb3ae2"
+    },
+    {
+      "asset": "exodus-08",
+      "chapter": 8,
+      "scripture_basis": "Exodus 8:1–6",
+      "reviewed_source_filename": "exodus-08.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Ordinary frogs in a household courtyard; no conspicuous monstrous anatomy.",
+      "reviewed_source_png_sha256": "4b7609a290d19a6678a01f08d82a7bbdfb076c845361992e7e1c556e92ffe354"
+    },
+    {
+      "asset": "exodus-09",
+      "chapter": 9,
+      "scripture_basis": "Exodus 9:18–26",
+      "reviewed_source_filename": "exodus-09.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Hail over damaged field; people and animals shelter under a roof.",
+      "reviewed_source_png_sha256": "f1587d75db321ef0a2dde9eea4f821986f95339d647cceee9c78e9bb6ebd1383"
+    },
+    {
+      "asset": "exodus-10",
+      "chapter": 10,
+      "scripture_basis": "Exodus 10:21–23",
+      "reviewed_source_filename": "exodus-10.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Dark Egyptian lane contrasted with light inside the dwelling; no modern lighting.",
+      "reviewed_source_png_sha256": "d51ef3f4d6ede9bbef0b06f34bb4771155d4442b9991291756ed929d2ba51bdf"
+    },
+    {
+      "asset": "exodus-11",
+      "chapter": 11,
+      "scripture_basis": "Exodus 11:4–8",
+      "reviewed_source_filename": "exodus-11.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Moses leaves the palace gravely; no graphic depiction of dead children.",
+      "reviewed_source_png_sha256": "5e3f9016e3aff217b510399714276fa7c2d24d21ceae73c34768d563fdec5946"
+    },
+    {
+      "asset": "exodus-12",
+      "chapter": 12,
+      "scripture_basis": "Exodus 12:7–13",
+      "reviewed_source_filename": "exodus-12.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": true,
+      "status": "PASS",
+      "findings": "Blood is visibly applied to the horizontal lintel and both vertical doorposts; no painted cross. Meal and packed belongings support the Passover scene.",
+      "reviewed_source_png_sha256": "8bbef4651fbb9e8d5dfa590128f7fa6062064120da3480a2b34e217971de3046"
+    },
+    {
+      "asset": "exodus-13",
+      "chapter": 13,
+      "scripture_basis": "Exodus 13:17–22",
+      "reviewed_source_filename": "exodus-13.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Caravan enters wilderness under a tall nonhuman pillar of cloud.",
+      "reviewed_source_png_sha256": "b1f5e894131895238e2aec4291b88f0dc0905b1f132904b204b6d47b1c76bc11"
+    },
+    {
+      "asset": "exodus-14",
+      "chapter": 14,
+      "scripture_basis": "Exodus 14:21–22",
+      "reviewed_source_filename": "exodus-14.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": true,
+      "status": "PASS",
+      "findings": "Broad dry sandy path extends between water walls on both sides; travelers are not shown fording or using stepping stones.",
+      "reviewed_source_png_sha256": "81dd7cfd9f641c464cce3da4e9dd590a51e2c84fc81ac88b55b444de61738974"
+    },
+    {
+      "asset": "exodus-15",
+      "chapter": 15,
+      "scripture_basis": "Exodus 15:20–21",
+      "reviewed_source_filename": "exodus-15.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Women with hand timbrels celebrate beside the sea; no obvious anatomy defect at contact-sheet scale.",
+      "reviewed_source_png_sha256": "14921aaa3eea493999cb4c50e29f588019e7a2b28b365eef287a8adf1a4f722e"
+    },
+    {
+      "asset": "exodus-16",
+      "chapter": 16,
+      "scripture_basis": "Exodus 16:13–18",
+      "reviewed_source_filename": "exodus-16.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Small pale grains cover the ground; gathering family and basket, without falling loaves or oversized mushrooms.",
+      "reviewed_source_png_sha256": "8167918a4b95209a1b9c69ac6bd17bc00c06a6b9d8ada6ec9faeb93dba24e349"
+    },
+    {
+      "asset": "exodus-17",
+      "chapter": 17,
+      "scripture_basis": "Exodus 17:1–7",
+      "reviewed_source_filename": "exodus-17.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Water issues from a rock; the staff is lowered and no second strike is depicted.",
+      "reviewed_source_png_sha256": "9469f96da216f7366a62ea8ad042bb583bb3fad603fc089e68c854a028032840"
+    },
+    {
+      "asset": "exodus-18",
+      "chapter": 18,
+      "scripture_basis": "Exodus 18:13–26",
+      "reviewed_source_filename": "exodus-18.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Moses and Jethro confer while smaller hearing groups are visible beyond.",
+      "reviewed_source_png_sha256": "fcac0c3f721e120b040a999ecf14b3072f5a08ec1add04024f1f66b0d41f8ebf"
+    },
+    {
+      "asset": "exodus-19",
+      "chapter": 19,
+      "scripture_basis": "Exodus 19:16–25",
+      "reviewed_source_filename": "exodus-19.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "People remain behind a marked boundary below the smoking mountain.",
+      "reviewed_source_png_sha256": "80cbf22f493011d14340bc55d124120655192b4287cb8502ea2ea80de2829f9d"
+    },
+    {
+      "asset": "exodus-20",
+      "chapter": 20,
+      "scripture_basis": "Exodus 20:18–21",
+      "reviewed_source_filename": "exodus-20.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": true,
+      "status": "PASS",
+      "findings": "Moses approaches thick darkness with a staff; no stone tablets appear.",
+      "reviewed_source_png_sha256": "40a8d15b3fe0abb45a554239508efc1978681de5df1f124beaa6fcf6ebb2e73d"
+    },
+    {
+      "asset": "exodus-21",
+      "chapter": 21,
+      "scripture_basis": "Exodus 21:1–6",
+      "reviewed_source_filename": "exodus-21.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Household doorway conversation illustrates obligations without wounds, chains, or graphic piercing.",
+      "reviewed_source_png_sha256": "6f893e166b8f00f6adcf6136d1017b64ed922630f6cfb5dad0d064004e1abd0c"
+    },
+    {
+      "asset": "exodus-22",
+      "chapter": 22,
+      "scripture_basis": "Exodus 22:25–27",
+      "reviewed_source_filename": "exodus-22.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "A cloak is returned at sunset; the figures and exchange are coherent.",
+      "reviewed_source_png_sha256": "8a38a89f2baf6e41eeacafd27c93dbaae236d6b13bbb142a2c99f05476f9bd37"
+    },
+    {
+      "asset": "exodus-23",
+      "chapter": 23,
+      "scripture_basis": "Exodus 23:10–17",
+      "reviewed_source_filename": "exodus-23.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Field, olive grove, vineyard, firstfruits, and resting donkey evoke the agrarian instructions.",
+      "reviewed_source_png_sha256": "51ea9c24ea5f7a90e627c8f29f980db91107546620a46a03be4aa19c93ec2679"
+    },
+    {
+      "asset": "exodus-24",
+      "chapter": 24,
+      "scripture_basis": "Exodus 24:4–8",
+      "reviewed_source_filename": "exodus-24.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Unhewn stone altar, rolled scroll, and basin; no false numbered pillar arrangement is asserted.",
+      "reviewed_source_png_sha256": "d20f8d2967b2e85355892c625bb423c786f8cf198c7fbb0f0896d2d8cf74819b"
+    },
+    {
+      "asset": "exodus-25",
+      "chapter": 25,
+      "scripture_basis": "Exodus 25:1–9",
+      "reviewed_source_filename": "exodus-25.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Wood, gold, colored yarn, linen, and stones appear as sanctuary materials.",
+      "reviewed_source_png_sha256": "b53d85baa4da4aa248cb4e5d8a6a2a280b49aa196dd059892baa89bc908cf636"
+    },
+    {
+      "asset": "exodus-26",
+      "chapter": 26,
+      "scripture_basis": "Exodus 26:1–14",
+      "reviewed_source_filename": "exodus-26.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Woven linen panels and supporting construction materials; not a counted technical diagram.",
+      "reviewed_source_png_sha256": "a564070d5fb3d5c1847d97db4bc0ce2120dcf5b15274fe14d727de4a876439ce"
+    },
+    {
+      "asset": "exodus-27",
+      "chapter": 27,
+      "scripture_basis": "Exodus 27:1–8",
+      "reviewed_source_filename": "exodus-27.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": true,
+      "status": "PASS",
+      "findings": "Four horns occupy the four corners of the bronze altar; no additional horns are visible.",
+      "reviewed_source_png_sha256": "7d6b705e08f8118c7367f46c89c98706411cd1e483f74795537fd25d69d0d559"
+    },
+    {
+      "asset": "exodus-28",
+      "chapter": 28,
+      "scripture_basis": "Exodus 28:31–39",
+      "reviewed_source_filename": "exodus-28.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Blue robe hem has alternating bells and pomegranate ornaments; folded turban and sash.",
+      "reviewed_source_png_sha256": "b4234370c7f0dda6f4c3546bbe2cdaa541f094225d94ee99c887615b81280c2a"
+    },
+    {
+      "asset": "exodus-29",
+      "chapter": 29,
+      "scripture_basis": "Exodus 29:1–9",
+      "reviewed_source_filename": "exodus-29.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Bread, oil vessel, linen, and basin form the intended preparation still life.",
+      "reviewed_source_png_sha256": "9683d2b27749ea6ff2c199e19768779adb2bf9bbb0fa7872b6ac51c02845dfbf"
+    },
+    {
+      "asset": "exodus-30",
+      "chapter": 30,
+      "scripture_basis": "Exodus 30:1–21",
+      "reviewed_source_filename": "exodus-30.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": true,
+      "status": "PASS",
+      "findings": "Small gold incense altar has four corner horns, with one pair partly overlapping in perspective. Smoke and exterior basin are present; no apparition.",
+      "reviewed_source_png_sha256": "516795e7de2ee719282acf2b2b54cdacb63ec5868884f56b23af42f640cd4575"
+    },
+    {
+      "asset": "exodus-31",
+      "chapter": 31,
+      "scripture_basis": "Exodus 31:1–11",
+      "reviewed_source_filename": "exodus-31.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": true,
+      "status": "PASS",
+      "findings": "Two artisans work wood and gold; the main hands and tools were checked individually. Work in progress is not presented as a measured completed breastplate diagram.",
+      "reviewed_source_png_sha256": "4994988f66269fe8bd52e7f1ba82a274bb2d0ea3d484b2821bd031361aa7116e"
+    },
+    {
+      "asset": "exodus-32",
+      "chapter": 32,
+      "scripture_basis": "Exodus 32:19–20",
+      "reviewed_source_filename": "exodus-32.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": true,
+      "status": "PASS",
+      "findings": "Two broken tablet forms and fragments in the foreground; distant calf and solemn Moses, without celebratory idol worship.",
+      "reviewed_source_png_sha256": "c869e10302c0a41a10d634eee46b0d456c4a463e308f55351a5cf1de9c3b2d08"
+    },
+    {
+      "asset": "exodus-33",
+      "chapter": 33,
+      "scripture_basis": "Exodus 33:7–11",
+      "reviewed_source_filename": "exodus-33.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Meeting tent stands apart from the main camp, with cloud at the entrance and Moses approaching.",
+      "reviewed_source_png_sha256": "b1cf4ce4dd5ec0c78d4f3aeb632de38fbce105149ea79daa73700d2b23ec2728"
+    },
+    {
+      "asset": "exodus-34",
+      "chapter": 34,
+      "scripture_basis": "Exodus 34:27–35",
+      "reviewed_source_filename": "exodus-34.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": true,
+      "status": "PASS",
+      "findings": "Exactly two tablets are carried; Moses has a gently radiant face and no horns. Veil cloth and watching people are present.",
+      "reviewed_source_png_sha256": "660c08735ff36a53feae05bbae5e3a8a3036bbac8ffe9ca081422e32754d0023"
+    },
+    {
+      "asset": "exodus-35",
+      "chapter": 35,
+      "scripture_basis": "Exodus 35:20–29",
+      "reviewed_source_filename": "exodus-35.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Families bring cloth, yarn, jewelry, and wood; no conspicuous modern objects.",
+      "reviewed_source_png_sha256": "f184abb53cbe9c1b1f312662c9fc9e8f8c5d59cacb10cf192e3e434828467ece"
+    },
+    {
+      "asset": "exodus-36",
+      "chapter": 36,
+      "scripture_basis": "Exodus 36:3–7",
+      "reviewed_source_filename": "exodus-36.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Abundant supplies and a raised open hand convey the call to stop additional giving.",
+      "reviewed_source_png_sha256": "7215378c71b4207666eb03ed47bf04bbd99db3b3ebdabeb49cf53989b39b2764"
+    },
+    {
+      "asset": "exodus-37",
+      "chapter": 37,
+      "scripture_basis": "Exodus 37:1–9",
+      "reviewed_source_filename": "exodus-37.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": true,
+      "status": "PASS",
+      "findings": "Exactly two crafted cherubim face one another with wings over the lid; ark and carrying poles are coherent. Their artistic forms are not an archaeological claim.",
+      "reviewed_source_png_sha256": "6ae55a30e722a23678c15415e2516516f83ad92e2281a685ded9a3fb0a8c7108"
+    },
+    {
+      "asset": "exodus-38",
+      "chapter": 38,
+      "scripture_basis": "Exodus 38:9–20",
+      "reviewed_source_filename": "exodus-38.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": false,
+      "status": "PASS",
+      "findings": "Linen courtyard screens and colored entrance are clear; perspective is illustrative rather than measured.",
+      "reviewed_source_png_sha256": "5d19f31da27322c5d59020d3fe495cab1e5620b52e2c08ae3cd5cdc95c8c950f"
+    },
+    {
+      "asset": "exodus-39",
+      "chapter": 39,
+      "scripture_basis": "Exodus 39:32–43",
+      "reviewed_source_filename": "exodus-39.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": true,
+      "status": "PASS",
+      "findings": "Corrected breastplate visibly has twelve distinct stones in four rows of three. The inspection scene, other garments, and sanctuary furnishings remain coherent.",
+      "reviewed_source_png_sha256": "e7c6502e876fde7c66baa088fbbae5f533f6dfeb7187c55d1b58dc02c9b8f669"
+    },
+    {
+      "asset": "exodus-40",
+      "chapter": 40,
+      "scripture_basis": "Exodus 40:34–38",
+      "reviewed_source_filename": "exodus-40.png",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "contact_sheet_reviewed": true,
+      "full_resolution_reviewed": true,
+      "status": "PASS",
+      "findings": "Dense luminous cloud envelops the sanctuary; people watch from outside, with no human-shaped deity or modern building.",
+      "reviewed_source_png_sha256": "3a9b2071ebce7c07fdf21dc52b51347bbf80c8cf821350c25096e9da9d5bcf0e"
+    }
+  ],
+  "hash_scope": "All reviewed_source_png_sha256 values identify inspected original PNG bytes, before final release JPEG encoding. They are not release-file hashes."
+}

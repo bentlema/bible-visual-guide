@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "notes": "Candidates retained without regeneration; not added to accepted gallery. Genesis5:6\u201317 exact generator original remains missing. Deuteronomy PNG reconstructed byte-exact from published parts.",
+  "artifacts": [
+    {
+      "scene_id": "genesis-005-v001-v005",
+      "path": "assets/candidates/genesis-005-v001-v005-original.png",
+      "sha256": "628000bbb83e3482b392acf2d349aa7121058977af8092b65c326f5b9911d420",
+      "bytes": 3693714,
+      "status": "existing_candidate_not_independently_accepted",
+      "source_archive": "Visual-Bible-Genesis-Checkpoint-2026-12-05.zip",
+      "source_archive_sha256": "13235c49750885aa293f2e159acdba86b2361c9f767b0933b8456cf0bae5f162",
+      "source_path": "assets/visual-bible/originals/genesis-005-v001-v005.png",
+      "do_not_regenerate": true
+    },
+    {
+      "scene_id": "genesis-005-v001-v005",
+      "path": "assets/candidates/genesis-005-v001-v005-viewing.jpg",
+      "sha256": "65063b22090abfe228054cd87a06a553634a3630363355ad11b4999d41798b58",
+      "bytes": 693794,
+      "status": "existing_candidate_not_independently_accepted",
+      "source_archive": "Visual-Bible-Genesis-Checkpoint-2026-12-05.zip",
+      "source_archive_sha256": "13235c49750885aa293f2e159acdba86b2361c9f767b0933b8456cf0bae5f162",
+      "source_path": "assets/visual-bible/paintings/genesis-005-v001-v005.jpg",
+      "do_not_regenerate": true
+    },
+    {
+      "scene_id": "genesis-005-v006-v017",
+      "path": "assets/candidates/genesis-005-v006-v017-0d8da982-viewing.jpg",
+      "sha256": "0b4f5b33607c64338484a9333c1d47fb30e96121991575de9bd1efb5394d6d49",
+      "bytes": 283544,
+      "status": "existing_candidate_not_independently_accepted",
+      "source_repository": "bentlema/bible-study-guide",
+      "source_commit": "fe4e410b89faf5182616017880c99a3a4f230ba0",
+      "do_not_regenerate": true
+    },
+    {
+      "scene_id": "deuteronomy-001-v006-v008",
+      "path": "assets/candidates/deuteronomy-001-v006-v008.png",
+      "sha256": "a79f746d4c794d3aedd5e9a729f9310a37508760570b8d45f678e8ed25eb59f3",
+      "bytes": 3775412,
+      "status": "existing_candidate_not_independently_accepted",
+      "source_repository": "bentlema/bible-study-guide",
+      "source_commit": "3e08cd942177269bb2c4f1927bed7f5117b96166",
+      "do_not_regenerate": true
+    },
+    {
+      "scene_id": "deuteronomy-001-v006-v008",
+      "path": "assets/candidates/deuteronomy-001-v006-v008.jpg",
+      "sha256": "386ea2c2e2a985623c50311c16f4ce692ec43635a53322aba629c6cad7052ec2",
+      "bytes": 735480,
+      "status": "existing_candidate_not_independently_accepted",
+      "source_repository": "bentlema/bible-study-guide",
+      "source_commit": "3e08cd942177269bb2c4f1927bed7f5117b96166",
+      "do_not_regenerate": true
+    }
+  ]
+}

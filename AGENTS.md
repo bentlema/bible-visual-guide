@@ -1,0 +1,21 @@
+# Visual Bible Guide
+
+This repository is the durable home for the Visual Bible painting workflow. The owner's goal is consistent, Scripture-grounded artwork with automatic continuation and controlled usage.
+
+## Working rules
+
+- Read `README.md`, `production/queue.json`, `docs/WORKER.md`, and the assigned scene brief before production. GitHub's current `main` is authoritative; preserve newer changes.
+- Preserve accepted artwork and existing scene IDs. Never regenerate a missing historical painting merely to fill a recovery gap. Keep recovered candidates distinct from accepted artwork.
+- Use the immutable KJV PCE source and its recorded checksum. Distinguish the passage's statements from artistic choices. Preserve the established watercolor and engraved-pen style using actual reference images.
+- Use the built-in image-generation tool. API generation requires the owner's explicit choice; never switch providers or billing paths silently.
+- Publish the job reservation and generation-attempt record before calling the image tool. Use a non-force Git push or an expected-head update. A failed publication is a stop condition, not permission to generate.
+- Honor the queue's allowlist, total call limit, per-run limit, and daily limit. Corrections count as image calls. Never retry an uncertain image-generation result automatically.
+- Save each returned original immediately, record its hash and actual generation prompt, and publish before advancing. Missing or ambiguous outputs require reconciliation.
+- Inspect actual image pixels before recording visual acceptance. Identify who performed a review and its scope honestly. Do not claim a new task or unattended execution from an active-session subagent alone.
+- Report real usage when exposed; otherwise record it as unavailable. Do not invent credit or dollar measurements.
+- Keep shared queue and gallery publication serialized. Do not force-push, reset published work, or modify the separate `bentlema/bible-study-guide` repository.
+- Maintain checkpoints so a fresh worker can continue without the old conversation. Stop when the configured pilot or production limit is reached.
+
+## Implementation
+
+Use Python's standard library for queue/state management where practical. Test state transitions, duplicate prevention, publication requirements, integrity checks, and budget enforcement. Keep image generation separate from deterministic validation and gallery building.

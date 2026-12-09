@@ -1,0 +1,65 @@
+{
+  "status": "unregistered producer-reviewed viewing copy; exact original unavailable; not canonical manifest",
+  "book": "Genesis",
+  "book_number": 1,
+  "chapter": 5,
+  "start_verse": 6,
+  "end_verse": 17,
+  "scripture": "Genesis 5:6–17",
+  "existing_section_id": null,
+  "proposed_artwork_id": "genesis-005-v006-v017",
+  "title": "Seth through Mahalaleel",
+  "reading_map_source": "source/genesis-chapters/05.md",
+  "source_commit": "4ebc535492569c82c07ab244790f2a98513c2086",
+  "scripture_blob_sha": "6d599524ddd617893056b37e66894ac87430d06d",
+  "caption": "A representative early household across generations, evoking the births, long lives and deaths recorded from Seth through Mahalaleel.",
+  "alt": "An older man watches as parents hold an infant and other adults and children gather beside simple shelters, with a tree and distant hills in warm parchment watercolor.",
+  "interpretive_limits": "No claim of an actual simultaneous gathering, exact identities, ages, costumes, dwellings, landscape or material culture; tree and older figure are artistic motifs for mortality. No verse ages represented visually.",
+  "generation": {
+    "provider": "vidIQ",
+    "model": "gpt_image_2_6",
+    "job_id": "job_0d8da982-87c1-4b0c-aa24-2cd5a63fdf71",
+    "result_filename": "3f2e0dbc-c5ea-4534-977e-1f66d6e3e071.jpeg",
+    "result_url": "https://ai-thumbnails.s3.amazonaws.com/editor/b27776e7-8a20-495f-b865-9aa3692d381f/3f2e0dbc-c5ea-4534-977e-1f66d6e3e071.jpeg",
+    "credits_reported_at_start": 12,
+    "aspect_ratio": "16:9",
+    "submitted_prompt": "Create ONE original wide 16:9 biblical illustration of GENESIS 5:6–17 ONLY: Seth through Mahalaleel, a representative multigenerational pre-Flood family setting. The text names Seth, Enos, Cainan, Mahalaleel, and the birth of Jared, with other sons and daughters, very long lives and the recurring reality of death. Show a broad scene of a small extended household of men and women of varied ages and children gathered in quiet ordinary family life outside simple early shelters, one adult holding a baby, another gently teaching a child; an older man watches; a weathered tree with a few fallen leaves subtly evokes mortality. This is symbolic of generations, not a literal documented meeting or exact ages, and not an Adam/Eve portrait. No creation, Eden, serpent, ark, flood, Enoch translation, altar or later biblical scenes. Match the attached reference images for visual style only: a traditional antique watercolor with delicate engraved pen-and-ink hatch marks, fine naturalistic drawing, warm ivory parchment with irregular painted margin, golden ochre earth, subdued olive greens, dusty blue mountain distance, luminous gentle light, restrained natural colors, soft watercolor edges, authentic paper grain. A broad landscape and figures naturally integrated into it, reverent and quiet, not photographic or digital fantasy. Simple modest ancient clothing, no modern items, no lettering, no numerals, no signatures, no borders with words. Single coherent horizontal composition, no panels.",
+    "internal_prompt": null,
+    "correction_requests": [],
+    "reference_files": [
+      {
+        "path": "assets/paintings/genesis-01.jpg",
+        "git_blob": "e7f08ff8085e80ce79e07e6f2fb44563a771e607"
+      },
+      {
+        "path": "assets/paintings/genesis-03.jpg",
+        "git_blob": "2994a384b9e2b252a7504c83f6badc614d8aef1f"
+      },
+      {
+        "path": "assets/paintings/exodus-03.jpg",
+        "git_blob": "4fd680ebfa08d16e8b8fb6c4fa6f86dff7d3cccd"
+      }
+    ]
+  },
+  "viewing_copy": {
+    "path": "assets/visual-bible/candidates/genesis/genesis-005-v006-v017-0d8da982-viewing.jpg",
+    "width": 1280,
+    "height": 720,
+    "bytes": 283544,
+    "sha256": "0b4f5b33607c64338484a9333c1d47fb30e96121991575de9bd1efb5394d6d49",
+    "git_blob": "18ff68b7248d49e293d48242d56855d0d28ede09",
+    "source": "vidIQ full viewing response; not claimed identical to original"
+  },
+  "original": {
+    "status": "generated URL returned, exact binary not recovered",
+    "sha256": null,
+    "width": null,
+    "height": null
+  },
+  "review": {
+    "producer": "passed visual inspection of 1280×720 viewing image: coherent multigenerational family, baby, teaching, older man, muted ochre/olive/blue parchment and engraved detail; no visible words or modern elements; mortality motif subtle; no off-target narrative",
+    "independent": "not performed",
+    "canonical_registration": "not performed",
+    "offline_gallery": "not built"
+  }
+}

@@ -1,0 +1,8 @@
+Use case: historical-scene
+Asset type: Visual Bible Guide subsection painting
+Scripture passage: Genesis 6:1–4
+Primary request: Continuation checkpoint only: select this next unfinished passage after the pilot, but do not generate it during the three-call pilot. Before any later generation, review the source study for the preferred angelic interpretation and its stated uncertainties. Do not depict sexual activity, invented giant anatomy, demon biology or speculative mechanisms as facts. A future reviewed brief must specify how this difficult passage is represented.
+Style/medium: Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction.
+Reference role: match the accepted paintings’ watercolor, fine engraved pen detail, parchment warmth, color restraint and wide landscape composition; do not copy their subject.
+Composition: one unified wide landscape painting, approximately 16:9, no panels.
+Constraints: no lettering, numbers, captions, signature, watermark, modern objects or printed frame. Keep uncertain appearances illustrative.

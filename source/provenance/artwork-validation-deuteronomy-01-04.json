@@ -1,0 +1,554 @@
+{
+  "schema_version": 1,
+  "book": "Deuteronomy",
+  "chapters": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "status": "PASS",
+  "result": "four-paintings-and-one-rendered-diagram-accepted",
+  "reviewer": "/root/visual_reviewer",
+  "producer": "/root",
+  "diagram_producer": "/root/diagram_producer",
+  "reviewed": "2026-12-05",
+  "timezone": "America/Boise",
+  "content_start_commit": "811a67ea0af78399434df9b20944bf410816e4c7",
+  "coordination_commit": "d90bc449a996a2abf1e4208e87f3e9b176002585",
+  "scope": "Four exact final JPEGs and one rendered deterministic SVG independently inspected against actual plans, manuscripts, historical review/comparison limitations and Scripture.",
+  "scripture_read": [
+    "Deuteronomy 1:1-46",
+    "Deuteronomy 2:1-37",
+    "Deuteronomy 3:1-29",
+    "Deuteronomy 4:1-49",
+    "Exodus 20:4-6",
+    "Numbers 14:28-35",
+    "Numbers 20:1-21",
+    "Numbers 32:20-33",
+    "Deuteronomy 30:1-10",
+    "Deuteronomy 34:1-8",
+    "Joshua 1:12-18"
+  ],
+  "scripture_read_counts": {
+    "assigned_unique_verses": 161,
+    "supporting_unique_verses": 71,
+    "total_unique_verses": 232
+  },
+  "artworks": [
+    {
+      "id": "deuteronomy-01",
+      "path": "assets/paintings/deuteronomy-01.jpg",
+      "sha256": "ba5c6ba925eb9589a068b95dbdbefb6f42181dce89c9404c73dd8879eca4135e",
+      "bytes": 1213140,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "master": {
+        "path": "masters/deuteronomy-01.png",
+        "bytes": 3832103,
+        "sha256": "97a853db420785ff88fe5f66d4e4f455f37f3a2426b3a081d094aed7627b4aa1"
+      },
+      "scripture_anchor": "Deuteronomy 1:1-8",
+      "caption": "Moses recounts the journey (Deuteronomy 1:1-8). The assembly is a biblical artistic evocation; clothing, faces, exact terrain and crowd arrangement are not documented reconstructions.",
+      "alt_text": "Moses stands before an attentive Israelite assembly on the plains of Moab, with family tents and a distant river valley, inviting the people to remember the LORD's promise.",
+      "inspection_method": "Full native JPEG pixels actually displayed with tools.view_image and visually inspected by /root/visual_reviewer. Hash/dimension checks are supporting checks, not substitutes for that inspection.",
+      "findings": [
+        "An elderly Moses stands at the left with a staff and an open addressing gesture; men, women and a child face him attentively. Family tents and a distant river valley are visible. The composition evokes the Moab address without claiming exact geography or crowd size.",
+        "Deuteronomy 1:1–8 permits the teaching subject; clothing, terrain, staff, precise gesture and group arrangement remain the plan’s illustrative choices. No visible divine form, inscription or modern object is present.",
+        "Clear speaker–audience relationship; faces and principal hands are coherent at native view. Foreground cropping reads as framing rather than missing anatomy.",
+        "Matches the declared traditional watercolor/engraved-pen treatment, warm ivory/ochre/olive/dusty-blue palette, gentle light and approximately 16:9 format; no visible lettering, watermark or modern object."
+      ],
+      "resolution": "Accepted with the exact inspected caption and alt-text limits; no correction requested by the independent reviewer.",
+      "acceptance_limit": "Applies to this exact JPEG and the inspected caption/alt-text limitations; later changed pixels or materially changed claims require renewed review."
+    },
+    {
+      "id": "deuteronomy-02",
+      "path": "assets/paintings/deuteronomy-02.jpg",
+      "sha256": "3dd7218b003f69244cda98149f13bd111d8377baec177fdeb3d4d17cb8d92663",
+      "bytes": 1198593,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "master": {
+        "path": "masters/deuteronomy-02.png",
+        "bytes": 3815195,
+        "sha256": "ca4db35a5e9400c61131a5cbc2c9e61c3151f777f7ed79ab81aae485e6648609"
+      },
+      "scripture_anchor": "Deuteronomy 2:1-7",
+      "caption": "Turning north under the LORD's command (Deuteronomy 2:1-7). The orientation is narrative, not a surveyed route. The image illustrates commanded restraint without inventing a pictured treaty, battle or completed trading event.",
+      "alt_text": "Israelite households with tents and pack animals begin moving north along a broad wilderness path, with an occupied neighboring settlement kept at a respectful distance.",
+      "inspection_method": "Full native JPEG pixels actually displayed with tools.view_image and visually inspected by /root/visual_reviewer. Hash/dimension checks are supporting checks, not substitutes for that inspection.",
+      "findings": [
+        "Households, children, laden pack animals and adults carrying goods move along an open wilderness path; tents remain at the left and a distant settlement is separate on the right hillside. No combat, negotiation, payment or transfer of supplies is pictured.",
+        "Fits the commanded movement and restraint in Deuteronomy 2:1–7. Travel direction is narrative rather than geographically verifiable, as the caption states. The distant settlement is illustrative scenery, not an asserted archaeological identification.",
+        "The moving group is clear and the settlement is sufficiently separated. Principal human and animal forms are coherent; no conspicuous anatomical defect was found.",
+        "Matches the declared traditional watercolor/engraved-pen treatment, warm ivory/ochre/olive/dusty-blue palette, gentle light and approximately 16:9 format; no visible lettering, watermark or modern object."
+      ],
+      "resolution": "Accepted with the exact inspected caption and alt-text limits; no correction requested by the independent reviewer.",
+      "acceptance_limit": "Applies to this exact JPEG and the inspected caption/alt-text limitations; later changed pixels or materially changed claims require renewed review."
+    },
+    {
+      "id": "deuteronomy-03",
+      "path": "assets/paintings/deuteronomy-03.jpg",
+      "sha256": "1cfc99df054678226ea26801aedc9f24ac594151d7d9291374124c763df1861e",
+      "bytes": 1054668,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "master": {
+        "path": "masters/deuteronomy-03.png",
+        "bytes": 3460967,
+        "sha256": "d0034dc7238014b39bb622d1a29aa620ed4e49210f157bbd26a852a86e93f1e4"
+      },
+      "scripture_anchor": "Deuteronomy 3:23-28",
+      "caption": "The commanded view from Pisgah (Deuteronomy 3:23-28). Visualizes the command to view the land; these verses do not narrate its execution. Exact viewpoint, clothing, solitude, posture and landscape are artistic choices, and no bodily depiction of God appears.",
+      "alt_text": "An artistic visualization of Moses' commanded view: an elderly Moses stands on a rocky height looking across a sunlit river valley toward distant hills, with a posture suggesting longing and sober acceptance.",
+      "inspection_method": "Full native JPEG pixels actually displayed with tools.view_image and visually inspected by /root/visual_reviewer. Hash/dimension checks are supporting checks, not substitutes for that inspection.",
+      "findings": [
+        "An elderly Moses stands at a rocky height with a staff, looking over a sunlit river valley and distant hills. One hand rests on a rock. No divine body or supernatural figure is visible.",
+        "Accepted only with the actual title, caption and alt-text qualification: this visualizes the command in Deuteronomy 3:23–28, not an execution narrated by those verses. Deuteronomy 34:1–8 was read as supporting context; it does not convert this image’s detailed viewpoint or posture into a verified reconstruction.",
+        "The figure and valley are legible, hands are coherent, and the reflective posture is within the plan’s artistic discretion. Landscape, distant people and livestock remain illustrative.",
+        "Matches the declared traditional watercolor/engraved-pen treatment, warm ivory/ochre/olive/dusty-blue palette, gentle light and approximately 16:9 format; no visible lettering, watermark or modern object."
+      ],
+      "resolution": "Accepted with the exact inspected caption and alt-text limits; no correction requested by the independent reviewer.",
+      "acceptance_limit": "Applies to this exact JPEG and the inspected caption/alt-text limitations; later changed pixels or materially changed claims require renewed review."
+    },
+    {
+      "id": "deuteronomy-04",
+      "path": "assets/paintings/deuteronomy-04.jpg",
+      "sha256": "3a39dc5abce49c8e92ff445361d04f7b4ef9bfabf383b5457ae4c1b65757116a",
+      "bytes": 1080058,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "master": {
+        "path": "masters/deuteronomy-04.png",
+        "bytes": 3525669,
+        "sha256": "4e78cd6021b20dbf27e712ef8171a286a861f4b09248f0649be77fc97f4f18f2"
+      },
+      "scripture_anchor": "Deuteronomy 4:9-14",
+      "caption": "Teach your children what the LORD has done (Deuteronomy 4:9-14). A teaching scene evokes the command to teach descendants; exact attendees and staging are artistic, with no visible divine form or image offered for worship.",
+      "alt_text": "Moses teaches gathered parents, children and elders beside an Israelite camp; attentive families and an open circle suggest the transmission of remembered words.",
+      "inspection_method": "Full native JPEG pixels actually displayed with tools.view_image and visually inspected by /root/visual_reviewer. Hash/dimension checks are supporting checks, not substitutes for that inspection.",
+      "findings": [
+        "Moses is seated at the left teaching an open group of parents, children and elders beside tents. Attentive faces and three prominently seated children communicate intergenerational instruction.",
+        "Fits the teaching/remembering theme of Deuteronomy 4:9–14. No visible divine form, idol, object offered for worship, inscription, modern object or theatrical revelation is depicted.",
+        "Open-circle arrangement and gestures clearly support teaching; foreground and background figures remain coherent. No conspicuous anatomical defect was found.",
+        "Matches the declared traditional watercolor/engraved-pen treatment, warm ivory/ochre/olive/dusty-blue palette, gentle light and approximately 16:9 format; no visible lettering, watermark or modern object."
+      ],
+      "resolution": "Accepted with the exact inspected caption and alt-text limits; no correction requested by the independent reviewer.",
+      "acceptance_limit": "Applies to this exact JPEG and the inspected caption/alt-text limitations; later changed pixels or materially changed claims require renewed review."
+    }
+  ],
+  "diagrams": [
+    {
+      "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+      "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45",
+      "bytes": 29196,
+      "render": {
+        "path": "diagram/deuteronomy-01-04-covenant-journey.png",
+        "bytes": 1039257,
+        "sha256": "282c600f446e6776dee45bdb926b796dd86879ac11cf900009b19f9e2d45b7c1",
+        "dimensions": [
+          1560,
+          2730
+        ],
+        "renderer_reported_by_producer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)"
+      },
+      "review": {
+        "reviewer": "/root/visual_reviewer",
+        "reviewed": "2026-12-05",
+        "scope": "Actual independent visual inspection of the complete Inkscape-rendered SVG at readable native resolution, plus reading of all SVG labels/accessibility text against the actual diagram plan, four complete manuscripts and declared KJV reading.",
+        "findings": [
+          "Eight historical/teaching cards in a vertical reading sequence, with left-side interval annotations, and a separately bordered warm prospective panel. No geographical image, coordinates, scale or site marker is present. Header limits arrows to selected passages rather than a complete route or scaled chronology.",
+          "Command, narrated past, promise and warning are labeled and color-differentiated; future seeking/turning is explicitly labeled CONDITION. Textual labels preserve meaning independent of color.",
+          "The prospective panel is clearly labeled conditional teaching distinct from narrated past, with substantial spacing, separate border/palette and no connecting arrow from the historical section. Its internal arrows do not date or guarantee a modern event.",
+          "Sidebar explicitly keeps the supplies/passage question qualified with Deuteronomy 2:28–29 and Numbers 20:14–21 and denies an extra treaty/sale/itinerary. Footer leaves the 4:19 distribution nuance unresolved while forbidding worship of heavenly lights.",
+          "All titles, body lines, Scripture anchors, sidebar lines, future conditions and footer text were readable in the actual native render. No observed overlap, truncation, clipped glyphs or off-canvas text. Arrows and interval brackets are visually distinguishable.",
+          "SVG title and description summarize the textual sequence and its limits; no external image is required for the diagram’s information.",
+          "Command to leave, possess the land and remember the oath to Abraham, Isaac, Jacob and their seed is retained.",
+          "Good report, refusal, exclusion of the condemned generation, entry assurances for Caleb/Joshua/children, and defeat of the presumptuous attack are stated.",
+          "Turn north, do not seize Esau’s land or fight Moab; Seir/Esau and Ar/Lot’s children are correctly paired. Purchase of food/water is identified as command, not a completed pictured sale.",
+          "The Kadesh–Zered interval closes at the crossing; completion of the sentence concerns the sentenced generation of men of war.",
+          "Placed after Zered; Ammon remains protected, with possession given to Lot’s children. No unauthorized conquest is implied.",
+          "Named kings and commissioned battle remain distinct from protected neighboring possessions; no giant height, speculative ancestry or extra biography is added.",
+          "Reuben, Gad and half Manasseh receive eastern land; their fighting men must help until brethren also receive rest/possession before returning. This retains the historical distinction corrected by DEU-REV-002.",
+          "Teaching, descendants, the command to view from Pisgah, and strengthening Joshua are retained. Explicit sentence says Deuteronomy 3:23–28 does not narrate execution.",
+          "Blue bracket links Horeb and Kadesh; sidebar says by the way of mount Seir, route statement, not every journey stage. It does not measure the full wandering.",
+          "Ochre bracket begins at the Kadesh card and ends at Zered, enclosing Seir/Moab. Sidebar explicitly says departure to crossing, includes intervening years, not an added stage after Seir/Moab.",
+          "Detached green sidebar identifies the LORD’s wilderness presence/provision and says wider summary, not a third travel leg. No bracket equates it with either other interval.",
+          "Prospective later-generation corruption and doing evil is conditional; long residence offers no exemption.",
+          "Removal, scattering, reduction and service of powerless handmade gods appear as warning consequences.",
+          "Explicitly retains all heart and all soul, finding the LORD, distress/latter days, and if-turning plus obedience to his voice.",
+          "The LORD’s mercy, not forsaking/destroying and not forgetting the sworn fathers’ covenant are retained in the national/covenant context."
+        ],
+        "resolution": "Accepted at the exact SVG and inspected-render hashes. Zero new independent visual/textual defects found. Three producer corrections were inspected in their final state and remain separately attributed.",
+        "asset_sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45",
+        "render": {
+          "path": "diagram/deuteronomy-01-04-covenant-journey.png",
+          "bytes": 1039257,
+          "sha256": "282c600f446e6776dee45bdb926b796dd86879ac11cf900009b19f9e2d45b7c1",
+          "dimensions": [
+            1560,
+            2730
+          ],
+          "renderer_reported_by_producer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)"
+        },
+        "private_review_record": "BSG-DEU-01-04-VISUALS-2026-12-05:visual-review/diagram-review.json",
+        "private_review_sha256": "eaaf6948d79f7abd13eff5656cb35292362dd0e00fb8c2343ad2611310a7ba34"
+      }
+    }
+  ],
+  "review_findings": [],
+  "independent_visual_defects_found": 0,
+  "remaining_visual_acceptance_defects": [],
+  "producer_visual_corrections": [
+    {
+      "id": "DEU-DIAGRAM-PROD-001",
+      "finding": "Historical card text sat too close to bottom borders in first render.",
+      "resolution": "Moved body baselines upward and reduced line pitch; inspected final render."
+    },
+    {
+      "id": "DEU-DIAGRAM-PROD-002",
+      "finding": "One 40-year sidebar line extended slightly beyond its card.",
+      "resolution": "Rewrapped text and enlarged sidebar card; inspected final render."
+    },
+    {
+      "id": "DEU-DIAGRAM-PROD-003",
+      "finding": "First prospective seeking summary did not explicitly include finding in 4:29.",
+      "resolution": "Added explicit if-seeking/finding and if-turning/obedience statements with anchors; inspected final render."
+    }
+  ],
+  "generator_review": {
+    "reviewer": "/root/evidence_reviewer",
+    "date": "2026-12-05",
+    "timezone": "America/Boise",
+    "scope": "Independent generator code and behavior review; no image or render acceptance claimed. Temporary probe outputs only; repository was read-only.",
+    "generator": {
+      "path": "source/scripts/generate-deuteronomy-01-04-visuals.mjs",
+      "bytes": 11313,
+      "sha256": "3473e3901b1beeedb7c8cd7dc98819226414ee33c5cc81d07b4bb70e29e85e83"
+    },
+    "asset": {
+      "path": "assets/deuteronomy-01-04-covenant-journey.svg",
+      "bytes": 29196,
+      "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45"
+    },
+    "checks": [
+      {
+        "id": "syntax",
+        "passed": true,
+        "evidence": {
+          "exit": 0
+        }
+      },
+      {
+        "id": "help-without-writes",
+        "passed": true,
+        "evidence": {
+          "exit": 0
+        }
+      },
+      {
+        "id": "invalid-arguments-fail-without-writes",
+        "passed": true,
+        "evidence": [
+          {
+            "args": [],
+            "exit": 2,
+            "no_output_created": true
+          },
+          {
+            "args": [
+              "--unknown",
+              "output"
+            ],
+            "exit": 2,
+            "no_output_created": true
+          },
+          {
+            "args": [
+              "--output-dir"
+            ],
+            "exit": 2,
+            "no_output_created": true
+          },
+          {
+            "args": [
+              "--output-dir",
+              "a",
+              "--output-dir",
+              "b"
+            ],
+            "exit": 2,
+            "no_output_created": true
+          }
+        ]
+      },
+      {
+        "id": "first-scoped-output-and-receipt",
+        "passed": true,
+        "evidence": {
+          "exit": 0,
+          "asset": {
+            "filename": "deuteronomy-01-04-covenant-journey.svg",
+            "bytes": 29196,
+            "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45"
+          }
+        }
+      },
+      {
+        "id": "second-scoped-output-and-receipt",
+        "passed": true,
+        "evidence": {
+          "exit": 0,
+          "asset": {
+            "filename": "deuteronomy-01-04-covenant-journey.svg",
+            "bytes": 29196,
+            "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45"
+          }
+        }
+      },
+      {
+        "id": "regular-output-repeated-and-unrelated-file-preserved",
+        "passed": true,
+        "evidence": {
+          "exit": 0
+        }
+      },
+      {
+        "id": "independent-runs-and-final-book-asset-byte-identical",
+        "passed": true,
+        "evidence": {
+          "sha256": "4f2e7c11e0972b9215e1d0355da9fb0221a3f63beead588ccec9534177e5ac45",
+          "bytes": 29196
+        }
+      },
+      {
+        "id": "valid-svg-and-accessible-title-description",
+        "passed": true,
+        "evidence": {
+          "viewBox": "0 0 1560 2730",
+          "role": "img"
+        }
+      },
+      {
+        "id": "svg-has-no-embedded-or-external-resource",
+        "passed": true,
+        "evidence": []
+      },
+      {
+        "id": "required-contract-labels-present",
+        "passed": true,
+        "evidence": {
+          "missing": [],
+          "scope": "Text presence against assignment; not independent Scripture or visual acceptance."
+        }
+      },
+      {
+        "id": "reject-existing-directory-without-modification",
+        "passed": true,
+        "evidence": {
+          "exit": 1
+        }
+      },
+      {
+        "id": "reject-live-symlink-with-target-unchanged",
+        "passed": true,
+        "evidence": {
+          "exit": 1
+        }
+      },
+      {
+        "id": "reject-dangling-symlink-with-target-still-absent",
+        "passed": true,
+        "evidence": {
+          "exit": 1,
+          "target_created": false
+        }
+      }
+    ],
+    "passed": 13,
+    "failed": 0,
+    "dispositions": [
+      {
+        "id": "DEU-GEN-001",
+        "status": "resolved",
+        "finding": "Initial existsSync guard treated a dangling output symlink as absent and followed it, creating its outside target.",
+        "resolution": "Final lstatSync guard detects dangling symlinks and rejects existing non-regular output paths. Independent live/dangling symlink and directory probes passed."
+      },
+      {
+        "id": "DEU-GEN-OBS-001",
+        "status": "resolved",
+        "finding": "An initial generated-file comparison differed while producer layout changes were in progress.",
+        "resolution": "No nondeterminism conclusion was drawn from that transient state. Stable final script independently reproduced the exact final SVG bytes twice and on regular-file overwrite."
+      }
+    ],
+    "limits": [
+      "No offline chapter-edition rendering was performed.",
+      "No generic validator or historical review labels were changed.",
+      "Text-presence assertions do not establish theological or visual correctness; separately named visual reviewer supplies that acceptance."
+    ]
+  },
+  "historical_deuteronomy_findings": [
+    {
+      "id": "DEU-REV-005",
+      "severity": "minor",
+      "status": "deferred",
+      "reason": "The images do not establish a supplies-only reconciliation or invent transactions; Deuteronomy 2:28–29 remains qualified beside Numbers 20:14–21."
+    },
+    {
+      "id": "DEU-REV-006",
+      "severity": "minor",
+      "status": "deferred",
+      "reason": "The teaching scene shows no divine form or image offered for worship, but does not settle the distribution nuance of Deuteronomy 4:19."
+    }
+  ],
+  "later_visual_dispositions": [
+    {
+      "finding_id": "DEU-REV-005",
+      "prior_severity": "minor",
+      "prior_status": "deferred",
+      "later_status": "deferred",
+      "source_ids": [
+        "DEU-SRC-MISSLER-CONFIDENCE"
+      ],
+      "comparison_ids": [
+        "DEU-CMP-003"
+      ],
+      "source_treatment": "Actual relevant Missler article treatment at body p50–52; selected Breaker captions do not address this question. No instructional Session 1 or handbook page was accessed.",
+      "conclusion": "The selected article discusses the peaceful proposal and supplies but does not reconcile the refused Edomite passage. Deuteronomy 2:28–29 and Numbers 20:14–21 still do not narrate every transaction; the supplies-based reading remains possible/plausible rather than proved. No treaty or precise itinerary is invented.",
+      "next_action": "When an authorized Session 1 excerpt, relevant handbook pages or another specific official treatment becomes available, compare the exact argument about supplies versus passage beside both KJV accounts. Retain the qualification unless that evidence establishes more; do not repeat unchanged failed access attempts without a new route.",
+      "visual_disposition": "Remains minor/deferred; visual production did not supply new teacher, lexical, archaeological or transaction evidence. The exact source-specific next action is retained."
+    },
+    {
+      "finding_id": "DEU-REV-006",
+      "prior_severity": "minor",
+      "prior_status": "deferred",
+      "later_status": "deferred",
+      "source_ids": [],
+      "comparison_ids": [],
+      "source_treatment": "No Deuteronomy 4:19 teaching was reviewed in the three compared selections. Session 2 instructional media and handbook pages remain unaccessed. Absence from these selections is not a claim about either teacher’s position.",
+      "conclusion": "Retain the explicit prohibition on worshiping the heavenly lights and the unresolved precise distribution nuance. No Hebrew lexical source was accessed or position inferred.",
+      "next_action": "Inspect an authorized Session 2 excerpt, relevant handbook pages or another accessible official treatment of Deuteronomy 4:19. If the wording remains disputed, separately scope a Hebrew lexical/contextual comparison using actual accessed primary resources.",
+      "visual_disposition": "Remains minor/deferred; visual production did not supply new teacher, lexical, archaeological or transaction evidence. The exact source-specific next action is retained."
+    }
+  ],
+  "protected_inputs_verified": [
+    {
+      "path": "source/deuteronomy-chapters/01.md",
+      "bytes": 11071,
+      "sha256": "34751ca1a694ca30e7bb16bc8380a674e0b2baa639a34258c465c531f6539e0b"
+    },
+    {
+      "path": "source/deuteronomy-chapters/02.md",
+      "bytes": 11815,
+      "sha256": "d839fd5233fe1a0199577bbc592b50247e0c0b7e6147a7fac030f12ed5e1caed"
+    },
+    {
+      "path": "source/deuteronomy-chapters/03.md",
+      "bytes": 10875,
+      "sha256": "ab2cba156d098a589e361e02a7562654216ede1fa03b8243140c7b1a5f44e2f1"
+    },
+    {
+      "path": "source/deuteronomy-chapters/04.md",
+      "bytes": 15429,
+      "sha256": "e7839adbbd822a8ca18c2d9b2e201a7c21d412666cf01dcc56e4a069d6f4dfdd"
+    },
+    {
+      "path": "source/data/review-deuteronomy-01-04.json",
+      "bytes": 26315,
+      "sha256": "68e6475af4ac162586dc63eb1da88f88b64d5fa92a4e5b65b806857b1b13e11d"
+    },
+    {
+      "path": "source/data/comparison-deuteronomy-01-04.json",
+      "bytes": 94767,
+      "sha256": "42c57e7beca0d1248eeba6695a5a106d6fbd30699f1004eb15fc6d514e8df142"
+    },
+    {
+      "path": "source/data/deuteronomy-audit-01-04.json",
+      "bytes": 32683,
+      "sha256": "cbd47a31ee146c15b07c43d8e9325742e2492e01cba9b35e141bd7e2a278c813"
+    },
+    {
+      "path": "source/data/research-deuteronomy-01-04.json",
+      "bytes": 9779,
+      "sha256": "4b7bc721cff47d2a9dcf81433327b3b7735b7640eab0511f4998a71adbd02e3b"
+    },
+    {
+      "path": "source/data/prophecy-deuteronomy-01-04.json",
+      "bytes": 5804,
+      "sha256": "8604380e7b9b4336e2482a4a96178e6cac46f2d0a6747be7398449417f6a5e2f"
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+    },
+    {
+      "path": "source/data/edition-config.json",
+      "bytes": 4929,
+      "sha256": "68d000e54c83dc58f4219a4c4b92bb157054e69f014a5107a68a1f1a43971054"
+    },
+    {
+      "path": "source/data/prophecy-register.json",
+      "bytes": 723860,
+      "sha256": "8957f1ad1c238a739ace157d789e3fb7c3d1f96beb53439584f3f0b8c80695c6"
+    }
+  ],
+  "independent_reports": [
+    {
+      "path": "visual-review/paintings-review.json",
+      "bytes": 14295,
+      "sha256": "f7fd93ece851f1869483c60e1b6c266d13e3e33ffadecc46211a69107c9898a4"
+    },
+    {
+      "path": "visual-review/diagram-review.json",
+      "bytes": 10732,
+      "sha256": "eaaf6948d79f7abd13eff5656cb35292362dd0e00fb8c2343ad2611310a7ba34"
+    },
+    {
+      "path": "visual-review/independent-review.json",
+      "bytes": 3804,
+      "sha256": "2a89c03a0577be7b0595b094720051c477bd5c493dd9c690118463c3d5460abd"
+    }
+  ],
+  "private_evidence_bundle": "BSG-DEU-01-04-VISUALS-2026-12-05",
+  "preservation_evidence": "Actual retained-copy and exact-version restore results are recorded separately in docs/handoffs/05-deuteronomy.md and coordinator docs/qa/deuteronomy-visuals-2026-12-05.json. This independent visual acceptance does not certify preservation.",
+  "production": {
+    "image_tool_calls": 4,
+    "generations": 4,
+    "edits": 0,
+    "jpeg_conversion": {
+      "tool": "Pillow",
+      "operation": "RGB JPEG encoding",
+      "quality": 95,
+      "subsampling": 0,
+      "optimize": true,
+      "pixel_resize_crop_or_retouch": false
+    },
+    "vidiq_calls": 0,
+    "reported_model": null,
+    "reported_image_cost": null,
+    "reported_image_credits": null,
+    "consumption_limit": "No image-tool model/cost/credit value was reported or inferred.",
+    "renderer": "Inkscape 1.4 (e7c3feb100, 2024-10-09)",
+    "offline_chapter_editions_rendered": false
+  },
+  "limits": [
+    "Exact-identity acceptance by one separately assigned AI reviewer; not human certification.",
+    "Three producer corrections are not retroactively claimed as independently discovered findings.",
+    "Historical manuscript/review/comparison bytes and deferred editorial findings are not changed or closed by this visual review.",
+    "No offline chapter-edition rendering, release validation, generation-budget/model inference or durable-copy acceptance is implied.",
+    "All four entire manuscripts, historical review, selected-source comparison and unowned book paths remain unchanged.",
+    "The three producer diagram corrections and one generator guard correction are not added to historical editorial resolved findings.",
+    "No teacher source was newly accessed; prior selected-source scope and all ten historical deferred findings across the three books remain.",
+    "Generic pilot-validator pending labels remain unchanged; this separate exact-identity inspection supplies the visual acceptance evidence.",
+    "Partial Deuteronomy remains outside edition-config.json, canonical registers and shared generated outputs; no later chapter, integration or release."
+  ]
+}

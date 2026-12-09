@@ -1,0 +1,344 @@
+{
+  "schema_version": 1,
+  "book": "Joshua",
+  "chapters": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "status": "PASS",
+  "reviewer": "/root/visual_reviewer",
+  "reviewed": "2026-12-05",
+  "reviewed_at": "2026-12-05T08:40:41.184873-07:00",
+  "timezone": "America/Boise",
+  "role": "Separately named independent visual reviewer; not the painting producer or diagram author.",
+  "coordination_start_commit": "f0b92e6ecaf165c137433f49262f3109c2aa2350",
+  "content_start_commit": "ac5e0f417804639c94a287b6aad365c18f0657b8",
+  "scope": "Actually read all four complete Joshua manuscripts, historical independent review, actual source-comparison record, actual painting/diagram plans and book handoff under current-main instructions. Actually read83 assigned and89 supporting immutable KJV verses. Inspected all four final JPEGs and the rendered SVG against those materials; independently counted twelve final Gilgal stones and both symbolic diagram sets. One rejected chapter4 candidate was also inspected and one resulting minor visual finding resolved by actual revised-image reinspection. Final captions/alts/limits read and accepted.",
+  "scripture_read": {
+    "reviewer": "/root/visual_reviewer",
+    "timezone": "America/Boise",
+    "corpus_path": "source/data/TEXT-PCE.txt",
+    "corpus_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "method": "Immutable original corpus decoded Windows-1252; all listed verses emitted in tool output and actually read by this reviewer. This scope is separate from producer, diagram author, historical reviewers and earlier source researchers.",
+    "ranges": [
+      "Joshua 1:1-18",
+      "Joshua 2:1-24",
+      "Joshua 3:1-17",
+      "Joshua 4:1-24",
+      "Numbers 4:5-15",
+      "Exodus 14:13-31",
+      "Deuteronomy 34:5-12",
+      "Hebrews 11:30-31",
+      "James 2:14-26",
+      "Exodus 20:16",
+      "Romans 3:5-8",
+      "Deuteronomy 31:1-8",
+      "Deuteronomy 31:23",
+      "Joshua 6:17",
+      "Joshua 6:22-25",
+      "Luke 22:19-20",
+      "Matthew 1:1-6",
+      "Exodus 12:1-6",
+      "Joshua 5:10-12"
+    ],
+    "assigned_verses": 83,
+    "supporting_verses": 89,
+    "total_unique_verses": 172,
+    "scope_limit": "Scripture reading for bounded visual review; not a fresh complete audit of every manuscript cross-reference or teacher-source comparison."
+  },
+  "artworks": [
+    {
+      "id": "joshua-01",
+      "path": "assets/paintings/joshua-01.jpg",
+      "bytes": 1143166,
+      "sha256": "deb7211e2ea67c2674f5eb6f7679eb0e153cb665bfe291927345e80a2b1355ed",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "status": "PASS",
+      "findings": [
+        "Joshua is a human leader among officers at an evocative Jordan-side camp; no living Moses is identified or depicted by a distinguishing prophetic role.",
+        "A closed law scroll lies beside him without visible text. No bodily depiction of God or modern object, lettering, number or watermark observed.",
+        "Traditional watercolor/engraved-pen texture, restrained warm ochre/olive/dusty-blue palette and wide format match the plan.",
+        "Final caption, alt text, scriptural anchor and limits were read and agree with the actual inspected image; artistic qualifications retained."
+      ],
+      "resolution": "Accepted exact final image and metadata; no correction required.",
+      "caption": "Courage under the word (Joshua 1:7-11). Joshua stands among Israel's officers east of the Jordan after Moses' death. The closed law scroll, camp, faces, dress and terrain are artistic choices; no legible scroll text or bodily depiction of God is shown.",
+      "alt_text": "Joshua stands among attentive officers beside a closed rolled law scroll in an evocative camp overlooking the Jordan valley; no writing is visible.",
+      "biblical_basis": "Joshua 1:7-11"
+    },
+    {
+      "id": "joshua-02",
+      "path": "assets/paintings/joshua-02.jpg",
+      "bytes": 1040867,
+      "sha256": "5fb05294f13b2481e1379dfd986b8720d3ced00565d8874a8e110013eb17b711",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "status": "PASS",
+      "findings": [
+        "Modestly clothed Rahab secures a small scarlet sign in the window; no departing/descending spies or descent rope appears.",
+        "No cross or blood symbolism is imported. The wall-house and distant hills remain evocative, without site labels.",
+        "Style and wide format match the plan; no lettering, number, watermark or modern object observed.",
+        "Final caption, alt text, scriptural anchor and limits were read and agree with the actual inspected image; artistic qualifications retained."
+      ],
+      "resolution": "Accepted exact final image and metadata; no correction required.",
+      "caption": "The scarlet rescue sign (Joshua 2:15-21). Modestly clothed Rahab secures the agreed sign after the spies have departed. The descent cord is not pictured or identified with this line; no cross or blood symbolism is implied. Architecture and hills are evocative.",
+      "alt_text": "Rahab alone at a wall-house window ties a short slender scarlet sign-line after the spies' departure, with hills beyond the city and no descending men or climbing rope.",
+      "biblical_basis": "Joshua 2:15-21"
+    },
+    {
+      "id": "joshua-03",
+      "path": "assets/paintings/joshua-03.jpg",
+      "bytes": 1128877,
+      "sha256": "a7c374622330ebea988de9d6f667a1cb7f56377d8379312071b039159515a491",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "status": "PASS",
+      "findings": [
+        "Robed priestly bearers support the ark on poles and remain on dry ground while families pass toward the far bank.",
+        "The ark is fully covered, with no exposed contents. No divine body is shown. Numbers-informed covering remains an artistic choice rather than an explicit repeated Joshua procedure.",
+        "No towering sea walls or water heap beside the crossing; the view does not prescribe a mechanism or surveyed site. Distant walled settlement and landscape require the existing evocation qualification.",
+        "Style and wide format match the plan; no lettering, number, watermark or modern object observed.",
+        "Final caption, alt text, scriptural anchor and limits were read and agree with the actual inspected image; artistic qualifications retained."
+      ],
+      "resolution": "Accepted exact final image and metadata; no correction required.",
+      "caption": "Dry passage through the Jordan (Joshua 3:14-17). Priests bearing a covered ark stand on dry ground while Israel crosses. Covering is an artistic continuity choice informed by Numbers 4:5-6,15; Joshua does not repeat that procedure. The upstream interruption is outside the pictured view; no mechanism, measured distance or exact site is asserted.",
+      "alt_text": "Linen-clothed priestly bearers stand with a fully covered ark on shoulder poles in a dry riverbed while families cross in the distance. The stopping of upstream water lies outside the scene; no water walls or exposed ark contents appear.",
+      "biblical_basis": "Joshua 3:14-17"
+    },
+    {
+      "id": "joshua-04",
+      "path": "assets/paintings/joshua-04.jpg",
+      "bytes": 895505,
+      "sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "status": "PASS",
+      "findings": [
+        "Exactly twelve independently identifiable stones counted in the actual final JPEG: three rows of four, each complete silhouette separated by open ground.",
+        "The revised stones are visibly smaller than the rejected boulders and manageable in relation to nearby adults, consistent with each representative carrying a stone on his shoulder (Joshua 4:5). No exact biblical stone dimension or mass is inferred.",
+        "Joshua addresses representatives and families beside the completed Gilgal memorial, matching the final scene/caption and Joshua 4:20-24.",
+        "The Gilgal stones remain distinct from the separate Jordan setting in Joshua 4:9; no second memorial appears in the distant river. Arrangement, sizes and landscape are identified as artistic choices.",
+        "No lettering, number, watermark, modern object, bodily depiction of God or archaeological site identification observed. Watercolor/engraved-pen style and wide format remain consistent.",
+        "Final caption, alt text, scriptural anchor and limits were read and agree with the actual inspected image; artistic qualifications retained."
+      ],
+      "resolution": "JOS-VIS-001 resolved by the targeted stone-scale image edit and actual independent reinspection/recount of this final JPEG.",
+      "caption": "The twelve stones at Gilgal (Joshua 4:19-24; carried out in Joshua 4:1-8). Joshua addresses witnesses beside the completed memorial. These stones are distinct from Joshua's separate river setting in Joshua 4:9. The arrangement, individual sizes and scenery are artistic choices, with no archaeological identification.",
+      "alt_text": "Joshua addresses representatives and families beside twelve separate manageable stones at Gilgal, arranged illustratively in three rows of four on open ground; the Jordan lies in the distance without a second visible memorial.",
+      "biblical_basis": "Joshua 4:19-24",
+      "stone_count": {
+        "count": 12,
+        "method": "Actual visual count on final1672×941 JPEG: four in rear row, four in middle row, four in foreground row; all twelve silhouettes distinct with no extra memorial stones.",
+        "approximate_centers_px": [
+          [
+            349,
+            506
+          ],
+          [
+            655,
+            506
+          ],
+          [
+            953,
+            506
+          ],
+          [
+            1267,
+            505
+          ],
+          [
+            304,
+            634
+          ],
+          [
+            645,
+            635
+          ],
+          [
+            988,
+            634
+          ],
+          [
+            1325,
+            635
+          ],
+          [
+            256,
+            796
+          ],
+          [
+            638,
+            795
+          ],
+          [
+            1014,
+            795
+          ],
+          [
+            1392,
+            795
+          ]
+        ],
+        "coordinates_note": "Approximate viewer locators document the manual count; they are not archaeological placement coordinates or an image-analysis detection claim."
+      }
+    }
+  ],
+  "diagram": {
+    "filename": "joshua-jordan-memorial-sequence.svg",
+    "path": "assets/joshua-jordan-memorial-sequence.svg",
+    "bytes": 22210,
+    "sha256": "cf472fe08b7cfdbbb04a578b709d8137aa1295a8f031cf0f55bc2719e3da23a5",
+    "status": "PASS",
+    "render": {
+      "path": "diagram/joshua-jordan-memorial-sequence.png",
+      "bytes": 667200,
+      "sha256": "bc7ad97ee68f13bbac6ea5e40c8398fa70659bfcee79c53c7f2ce59e933c8c3c",
+      "width": 1600,
+      "height": 1880
+    },
+    "scope": "Actual independent inspection of full rendered PNG and entire SVG source against Scripture, complete manuscripts and actual planned panels/inset; final fragment caption/alt/limits inspected afterward and agree.",
+    "findings": [
+      "No new diagram visual/textual defect found.",
+      "All five panels follow the selected passages with accurate priestly bearing, dry passage, upstream cessation, carried stones, commanded priest departure/returning waters and Gilgal teaching.",
+      "The unconnected river-stone inset distinguishes Joshua4:9 from stones carried out4:8 and placed at Gilgal4:20. No separate divine command for4:9 is invented.",
+      "Top notes visibly explain chapter4 repeats/expands, same national crossing, reading aid not continuous diary, no spy-dispatch or harmonized three-day timetable.",
+      "Symbol count physically inspected:12 Gilgal stones left-to-right and12 river stones in three rows of four. Both arrangements expressly count symbols rather than reconstruction.",
+      "No observed label/body text clipping or overlap at rendered1600×1880; readable hierarchy and whitespace.",
+      "No exact coordinates, mechanism, archaeological identification or end-times date inferred; first-month tenth-day note explicitly bounded.",
+      "Final diagram fragment caption and alt text accurately describe the actual five panels, two distinct sets of twelve symbols, unconnected river inset and visible interpretive limits."
+    ],
+    "resolution": "Accepted exact SVG/render and final explanatory metadata; no independent diagram defect or correction request.",
+    "visual_counts": {
+      "gilgal": 12,
+      "gilgal_method": "One row; independently counted left-to-right",
+      "jordan": 12,
+      "jordan_method": "Three rows of four; independently counted"
+    },
+    "caption": "Selected reading stages in Joshua 3-4 follow the announced sign, dry passage, stones carried out, priests' departure and returning waters, and testimony at Gilgal. A separate inset distinguishes Joshua's twelve stones in the Jordan. Joshua 4 repeats and expands the same crossing; the panel order is a reading aid, not a continuous diary chronology. Stone symbols indicate counts, not a specified physical arrangement.",
+    "alt_text": "Five numbered reading panels describe the Jordan sign, dry passage with priestly ark bearers, twelve stones carried out, the priests leaving and waters returning, and teaching at Gilgal. Twelve Gilgal stone symbols appear separately from twelve symbols in an unconnected Joshua 4:9 river inset. Visible notes retain unspecified arrangement, timing and later visibility and reject a reconstructed diary, scale map or archaeological identification."
+  },
+  "independent_visual_findings": [
+    {
+      "finding_id": "JOS-VIS-001",
+      "severity": "minor",
+      "status": "resolved",
+      "path": "assets/paintings/joshua-04.jpg",
+      "reference": "Joshua 4:5",
+      "rejected_asset_sha256": "0ab9ce4246f2f1d1caa9380f02c9771707e2c9e272bb4fa03f16e39145f0301a",
+      "issue": "Initial twelve stones read as large ground boulders, including the rear row beside adults. Perspective did not adequately support individual shoulder carrying.",
+      "resolution": "Producer performed one targeted edit reducing all twelve stones while preserving distinct silhouettes, composition and style. Reviewer actually inspected the revised final JPEG and manually recounted three rows of four; manageable scale now supports the textual carrying requirement.",
+      "accepted_asset_sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169"
+    }
+  ],
+  "finding_counts": {
+    "new_independent_visual_findings": 1,
+    "resolved": 1,
+    "open": 0,
+    "blocking": 0,
+    "new_diagram_findings": 0
+  },
+  "producer_corrections": "Diagram production history records its separate layout correction. It is not added to this reviewer’s independent finding count. This review inspects the final diagram, not its superseded producer previews.",
+  "metadata_review": {
+    "status": "PASS",
+    "identity_stage": "Actual proposed final captions/alts/limits and production metadata before mechanical changes from generated to reviewed and insertion of this review.",
+    "projection_method": "artwork records excluding status; diagram record excluding status and review; style included. Selected keys as captured in separate public-safe projection identity. UTF-8 JSON, keys sorted, compact separators, ensure_ascii false.",
+    "projection_bytes": 22834,
+    "projection_sha256": "2230be1ac491833c8021e77e4bdaf8855b274db46e9420467b8362f7206bda93",
+    "allowed_mechanical_updates": [
+      "Change painting and diagram status from generated to reviewed.",
+      "Insert this actual independent review in artwork-validation and diagram review object.",
+      "Add cross-references to completed validation/publication/preservation evidence without changing image content, captions/alts or interpretive claims."
+    ],
+    "scope_note": "Any asset change or substantive metadata change requires review of the affected content; file hashes before mechanical insertion are not final whole-record hashes."
+  },
+  "protected_inputs": [
+    {
+      "path": "source/joshua-chapters/01.md",
+      "bytes": 11363,
+      "sha256": "4c66efd922fa3b934c8fb486dc83606a4f0765bc479404d4b4e92ef0a9701089",
+      "unchanged_from_content_start": true
+    },
+    {
+      "path": "source/joshua-chapters/02.md",
+      "bytes": 12133,
+      "sha256": "76e9121822a0af51c28eba7d506707a910dd35f9e6b1e6d6a44e9f1ffce00af5",
+      "unchanged_from_content_start": true
+    },
+    {
+      "path": "source/joshua-chapters/03.md",
+      "bytes": 11951,
+      "sha256": "900be3188ddb742aecf0f1fe3cf62dee4020f0cd6fc13e30d7c0614b05058cd1",
+      "unchanged_from_content_start": true
+    },
+    {
+      "path": "source/joshua-chapters/04.md",
+      "bytes": 12309,
+      "sha256": "65bf4b567f5f2fbdb1d81faf0f12f0b6cce91d53046747aa9c7726b9179bc60c",
+      "unchanged_from_content_start": true
+    },
+    {
+      "path": "source/data/review-joshua-01-04.json",
+      "bytes": 22241,
+      "sha256": "9fd8b5ac918546d495eaad5b3797da4efed0520445d8fffd92fe13b25cf88b1f",
+      "unchanged_from_content_start": true
+    },
+    {
+      "path": "source/data/comparison-joshua-01-04.json",
+      "bytes": 119808,
+      "sha256": "af72c342ce19ddf84756b081a69437ff0e5c59001328aec87b6813b967097b1a",
+      "unchanged_from_content_start": true
+    },
+    {
+      "path": "source/data/TEXT-PCE.txt",
+      "bytes": 4492936,
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "unchanged_from_content_start": true
+    }
+  ],
+  "historical_findings": {
+    "JOS-REVIEW-005": {
+      "severity": "minor",
+      "status": "deferred",
+      "qualification": "Hebrews 11:31 and James 2:25 commend reception/sending of messengers; this visual review does not confer broader moral approval or resolve wartime-deception comparison.",
+      "next_action": "Through a newly authorized route, audibly verify the selected Breaker entries with their qualifications and inspect actual Missler Session2 or supplied handbook treatment of Joshua2:4-7 at exact locators."
+    },
+    "JOS-REVIEW-006": {
+      "severity": "minor",
+      "status": "deferred",
+      "qualification": "No exact spy-dispatch time or harmonized three-day timetable established; visual panel sequence is expressly a reading aid.",
+      "next_action": "An actually accessible session/handbook chronology must state dispatch, overlap and counting assumptions tested against KJV; retain uncertainty if evidence does not decide."
+    },
+    "other_books": "All six Numbers and both Deuteronomy deferred findings are unaffected, including major NUM-REV-006."
+  },
+  "limitations": [
+    "Independent agent visual review, not human theological approval or exhaustive historical/archaeological reconstruction.",
+    "Only listed172 unique KJV verses were newly read by this reviewer; no fresh audit of every cited reference throughout manuscript source records.",
+    "No teacher source media, transcript or original article content was newly accessed; read existing comparison evidence only. Stored source-specific limitations remain unchanged.",
+    "No new image generation or image editing by this reviewer; producer provenance is recorded separately.",
+    "Actual SVG PNG rendering was inspected, but no offline chapter HTML/browser/PDF, complete-book integration or release rendering occurred.",
+    "This review establishes visual acceptance of exact bytes, not backup sufficiency, publication success or full preservation."
+  ],
+  "conclusion": "All four exact final JPEGs and the one rendered deterministic SVG accepted with one new minor visual finding resolved and zero open visual defects.",
+  "producer": "/root",
+  "diagram_producer": "/root/diagram_author",
+  "private_review_reference": "BSG-JOS-01-04-VISUALS-2026-12-05:review/final-visual-review.json",
+  "private_review_sha256": "b28dac2b095a5dd4b64b3ce97f176a0a3210684f918edd23ccd9d9be6b85c7c2",
+  "production_call_scope": {
+    "new_generation_calls": 4,
+    "edit_calls": 1,
+    "total_image_tool_calls": 5,
+    "reported_model_identity": null,
+    "reported_cost_or_credit_consumption": null,
+    "vidiq_calls": 0
+  },
+  "preservation_note": "Original PNGs, superseded candidate, calls and review evidence are designated for the separate Joshua visual bundle. The book handoff and coordinator QA record actual save/restore results; this review alone does not establish preservation."
+}

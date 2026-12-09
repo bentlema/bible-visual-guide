@@ -1,0 +1,440 @@
+{
+  "scope": "Book-specific staging records. Not builder-compatible until recovered collection schema/IDs are reconciled. Do not create a second gallery or treat absence as zero prior subsection coverage.",
+  "starting_main": "d2ef71571dc5bf07f939b77b6b4346dbd3c9dcc1",
+  "manuscript_reference": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+  "collection_baseline_unavailable": "visual-bible/collection-01 at 5decd300fa710bf9cbf8ca39f6987da44c99cf70; neither branch, commit nor original gallery/docs/catalog found on live GitHub at inspection. Recovery workspace unavailable; Library title search yielded prompt pack only.",
+  "chapter_opening_reuse": [
+    {
+      "artwork_id": "deuteronomy-01",
+      "chapter": 1,
+      "kind": "existing accepted chapter opening",
+      "section_id": "deuteronomy-001-v001-v005",
+      "section_reuse_review": "Opening shows Moses addressing an assembly and tents in Moab; represents the setting of 1:1–5, not the narrated departure from Horeb.",
+      "review_status": "historical independent acceptance of JPEG; newly inspected by this producer against exact target subsection; no new independent review",
+      "reader_path": "assets/paintings/deuteronomy-01.jpg",
+      "reader_git_blob": "0d8884ed557bcac52b32e94ef77868ca07a82ed4",
+      "reader_sha256": "ba5c6ba925eb9589a068b95dbdbefb6f42181dce89c9404c73dd8879eca4135e",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "provenance_ref": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+        "blob": "f95f84aa6991b2104cb5fb0c4a887f5eb907349b",
+        "record": "deuteronomy-01"
+      },
+      "existing_provenance": {
+        "id": "deuteronomy-01",
+        "book": "Deuteronomy",
+        "chapter": 1,
+        "title": "Moses recounts the journey",
+        "scene": "Moses stands before an attentive Israelite assembly on the plains of Moab, with family tents and a distant river valley, inviting the people to remember the LORD's promise.",
+        "biblical_basis": "Deuteronomy 1:1-8",
+        "filename": "deuteronomy-01.png",
+        "kind": "chapter",
+        "prompt": "Use case: historical-scene\nAsset type: Deuteronomy chapter 1 opening illustration for Bible Study Guide.\nPrimary request: Moses stands before an attentive Israelite assembly on the plains of Moab, with family tents and a distant river valley, inviting the people to remember the LORD's promise.\nStyle/medium: Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction.\nFidelity limits: The assembly is a biblical artistic evocation; clothing, faces, exact terrain and crowd arrangement are not documented reconstructions.\nDo not depict God bodily. Avoid modern features, speculative exact geography, text and numbers.",
+        "status": "reviewed",
+        "source_ids": [
+          "DEU-01-04-KJV"
+        ],
+        "alt_text": "Moses stands before an attentive Israelite assembly on the plains of Moab, with family tents and a distant river valley, inviting the people to remember the LORD's promise.",
+        "caption": "Moses recounts the journey (Deuteronomy 1:1-8). The assembly is a biblical artistic evocation; clothing, faces, exact terrain and crowd arrangement are not documented reconstructions.",
+        "limits": [
+          "The assembly is a biblical artistic evocation; clothing, faces, exact terrain and crowd arrangement are not documented reconstructions."
+        ],
+        "generation_pending": false,
+        "visual_review_pending": false,
+        "master_preservation_pending": true,
+        "planned_reader_path": "assets/paintings/deuteronomy-01.jpg",
+        "asset_sha256": "ba5c6ba925eb9589a068b95dbdbefb6f42181dce89c9404c73dd8879eca4135e",
+        "asset_bytes": 1213140,
+        "dimensions": [
+          1672,
+          941
+        ],
+        "master_preservation_scope": "This flag tracks the requirement for two independently durable copies. The private bundle is separately identified; actual save/restore results and any second-copy gap are recorded in docs/handoffs/05-deuteronomy.md and main docs/qa/deuteronomy-visuals-2026-12-05.json. Generation and visual acceptance do not certify backup.",
+        "production_scope": "One built-in generation, with no image edit, resize, crop or retouch. Final JPEG independently accepted with the unchanged caption and alt text. See the separate artwork-validation record for actual inspection and historical finding limits.",
+        "generation_provenance": {
+          "tool": "image_gen.imagegen (built-in)",
+          "date": "2026-12-05",
+          "timezone": "America/Boise",
+          "master_reference": "BSG-DEU-01-04-VISUALS-2026-12-05:masters/deuteronomy-01.png",
+          "master_sha256": "97a853db420785ff88fe5f66d4e4f455f37f3a2426b3a081d094aed7627b4aa1",
+          "master_bytes": 3832103,
+          "original_generation_identity": "exec-b13499b5-b32d-477d-9d00-bce0aec40392.png",
+          "actual_calls": 1,
+          "mode": "built-in generation",
+          "image_edit_calls": 0,
+          "prompt_sha256": "bc861a0bf41af861c89031931d04567fbac808a3a073003ce1081e73d6cea34c",
+          "private_prompt_record": "generation/tool-receipts-initial.json#deuteronomy-01",
+          "prompt_scope": "The existing chapter prompt plus format/anatomy/composition clarification; exact request, returned file identity and actual call times are retained privately.",
+          "reader_conversion": {
+            "tool": "Pillow",
+            "operation": "RGB JPEG encoding",
+            "quality": 95,
+            "subsampling": 0,
+            "optimize": true,
+            "pixel_resize_crop_or_retouch": false
+          },
+          "reported_model": null,
+          "reported_cost": null,
+          "reported_credit_consumption": null,
+          "consumption_limit": "The image tool reported no model identity, cost or credit consumption. None is inferred."
+        },
+        "review_record": "source/data/artwork-validation-deuteronomy-01-04.json"
+      }
+    },
+    {
+      "artwork_id": "deuteronomy-02",
+      "chapter": 2,
+      "kind": "existing accepted chapter opening",
+      "section_id": "deuteronomy-002-v001-v007",
+      "section_reuse_review": "Families travel past an occupied neighboring settlement without combat; illustrates the recalled journey and commanded restraint, not a completed trade or surveyed route.",
+      "review_status": "historical independent acceptance of JPEG; newly inspected by this producer against exact target subsection; no new independent review",
+      "reader_path": "assets/paintings/deuteronomy-02.jpg",
+      "reader_git_blob": "b45c1744252af245e49edf5f55ad264423191a8a",
+      "reader_sha256": "3dd7218b003f69244cda98149f13bd111d8377baec177fdeb3d4d17cb8d92663",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "provenance_ref": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+        "blob": "f95f84aa6991b2104cb5fb0c4a887f5eb907349b",
+        "record": "deuteronomy-02"
+      },
+      "existing_provenance": {
+        "id": "deuteronomy-02",
+        "book": "Deuteronomy",
+        "chapter": 2,
+        "title": "Turning north under the LORD's command",
+        "scene": "Israelite households with tents and pack animals begin moving north along a broad wilderness path, with an occupied neighboring settlement kept at a respectful distance.",
+        "biblical_basis": "Deuteronomy 2:1-7",
+        "filename": "deuteronomy-02.png",
+        "kind": "chapter",
+        "prompt": "Use case: historical-scene\nAsset type: Deuteronomy chapter 2 opening illustration for Bible Study Guide.\nPrimary request: Israelite households with tents and pack animals begin moving north along a broad wilderness path, with an occupied neighboring settlement kept at a respectful distance.\nStyle/medium: Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction.\nFidelity limits: The orientation is narrative, not a surveyed route. The image illustrates commanded restraint without inventing a pictured treaty, battle or completed trading event.\nDo not depict God bodily. Avoid modern features, speculative exact geography, text and numbers.",
+        "status": "reviewed",
+        "source_ids": [
+          "DEU-01-04-KJV"
+        ],
+        "alt_text": "Israelite households with tents and pack animals begin moving north along a broad wilderness path, with an occupied neighboring settlement kept at a respectful distance.",
+        "caption": "Turning north under the LORD's command (Deuteronomy 2:1-7). The orientation is narrative, not a surveyed route. The image illustrates commanded restraint without inventing a pictured treaty, battle or completed trading event.",
+        "limits": [
+          "The orientation is narrative, not a surveyed route. The image illustrates commanded restraint without inventing a pictured treaty, battle or completed trading event."
+        ],
+        "generation_pending": false,
+        "visual_review_pending": false,
+        "master_preservation_pending": true,
+        "planned_reader_path": "assets/paintings/deuteronomy-02.jpg",
+        "asset_sha256": "3dd7218b003f69244cda98149f13bd111d8377baec177fdeb3d4d17cb8d92663",
+        "asset_bytes": 1198593,
+        "dimensions": [
+          1672,
+          941
+        ],
+        "master_preservation_scope": "This flag tracks the requirement for two independently durable copies. The private bundle is separately identified; actual save/restore results and any second-copy gap are recorded in docs/handoffs/05-deuteronomy.md and main docs/qa/deuteronomy-visuals-2026-12-05.json. Generation and visual acceptance do not certify backup.",
+        "production_scope": "One built-in generation, with no image edit, resize, crop or retouch. Final JPEG independently accepted with the unchanged caption and alt text. See the separate artwork-validation record for actual inspection and historical finding limits.",
+        "generation_provenance": {
+          "tool": "image_gen.imagegen (built-in)",
+          "date": "2026-12-05",
+          "timezone": "America/Boise",
+          "master_reference": "BSG-DEU-01-04-VISUALS-2026-12-05:masters/deuteronomy-02.png",
+          "master_sha256": "ca4db35a5e9400c61131a5cbc2c9e61c3151f777f7ed79ab81aae485e6648609",
+          "master_bytes": 3815195,
+          "original_generation_identity": "exec-79efc624-0fc9-47f7-a771-1ee46f1fffb2.png",
+          "actual_calls": 1,
+          "mode": "built-in generation",
+          "image_edit_calls": 0,
+          "prompt_sha256": "6e28d8741f0ac9dbec66b16c1dbb8562037b013df35fc12348de746439c32202",
+          "private_prompt_record": "generation/tool-receipts-initial.json#deuteronomy-02",
+          "prompt_scope": "The existing chapter prompt plus format/anatomy/composition clarification; exact request, returned file identity and actual call times are retained privately.",
+          "reader_conversion": {
+            "tool": "Pillow",
+            "operation": "RGB JPEG encoding",
+            "quality": 95,
+            "subsampling": 0,
+            "optimize": true,
+            "pixel_resize_crop_or_retouch": false
+          },
+          "reported_model": null,
+          "reported_cost": null,
+          "reported_credit_consumption": null,
+          "consumption_limit": "The image tool reported no model identity, cost or credit consumption. None is inferred."
+        },
+        "review_record": "source/data/artwork-validation-deuteronomy-01-04.json"
+      }
+    },
+    {
+      "artwork_id": "deuteronomy-03",
+      "chapter": 3,
+      "kind": "existing accepted chapter opening",
+      "section_id": "deuteronomy-003-v023-v029",
+      "section_reuse_review": "Moses looks from a height toward a river and land. Illustrative visualization of the commanded view in 3:27; 3:23–29 does not narrate actual ascent, crossing, or execution of the charge to Joshua. Caption must keep those limits.",
+      "review_status": "historical independent acceptance of JPEG; newly inspected by this producer against exact target subsection; no new independent review",
+      "reader_path": "assets/paintings/deuteronomy-03.jpg",
+      "reader_git_blob": "9bc5805d14c876c3270a00da621870ec2d303e9e",
+      "reader_sha256": "1cfc99df054678226ea26801aedc9f24ac594151d7d9291374124c763df1861e",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "provenance_ref": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+        "blob": "f95f84aa6991b2104cb5fb0c4a887f5eb907349b",
+        "record": "deuteronomy-03"
+      },
+      "existing_provenance": {
+        "id": "deuteronomy-03",
+        "book": "Deuteronomy",
+        "chapter": 3,
+        "title": "The commanded view from Pisgah",
+        "scene": "An artistic visualization of Moses' commanded view: an elderly Moses stands on a rocky height looking across a sunlit river valley toward distant hills, with a posture suggesting longing and sober acceptance.",
+        "biblical_basis": "Deuteronomy 3:23-28",
+        "filename": "deuteronomy-03.png",
+        "kind": "chapter",
+        "prompt": "Use case: historical-scene\nAsset type: Deuteronomy chapter 3 opening illustration for Bible Study Guide.\nPrimary request: An artistic visualization of Moses' commanded view: an elderly Moses stands on a rocky height looking across a sunlit river valley toward distant hills, with a posture suggesting longing and sober acceptance.\nStyle/medium: Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction.\nFidelity limits: Visualizes the command to view the land; these verses do not narrate its execution. Exact viewpoint, clothing, solitude, posture and landscape are artistic choices, and no bodily depiction of God appears.\nDo not depict God bodily. Avoid modern features, speculative exact geography, text and numbers.",
+        "status": "reviewed",
+        "source_ids": [
+          "DEU-01-04-KJV"
+        ],
+        "alt_text": "An artistic visualization of Moses' commanded view: an elderly Moses stands on a rocky height looking across a sunlit river valley toward distant hills, with a posture suggesting longing and sober acceptance.",
+        "caption": "The commanded view from Pisgah (Deuteronomy 3:23-28). Visualizes the command to view the land; these verses do not narrate its execution. Exact viewpoint, clothing, solitude, posture and landscape are artistic choices, and no bodily depiction of God appears.",
+        "limits": [
+          "Visualizes the command to view the land; these verses do not narrate its execution. Exact viewpoint, clothing, solitude, posture and landscape are artistic choices, and no bodily depiction of God appears."
+        ],
+        "generation_pending": false,
+        "visual_review_pending": false,
+        "master_preservation_pending": true,
+        "planned_reader_path": "assets/paintings/deuteronomy-03.jpg",
+        "asset_sha256": "1cfc99df054678226ea26801aedc9f24ac594151d7d9291374124c763df1861e",
+        "asset_bytes": 1054668,
+        "dimensions": [
+          1672,
+          941
+        ],
+        "master_preservation_scope": "This flag tracks the requirement for two independently durable copies. The private bundle is separately identified; actual save/restore results and any second-copy gap are recorded in docs/handoffs/05-deuteronomy.md and main docs/qa/deuteronomy-visuals-2026-12-05.json. Generation and visual acceptance do not certify backup.",
+        "production_scope": "One built-in generation, with no image edit, resize, crop or retouch. Final JPEG independently accepted with the unchanged caption and alt text. See the separate artwork-validation record for actual inspection and historical finding limits.",
+        "generation_provenance": {
+          "tool": "image_gen.imagegen (built-in)",
+          "date": "2026-12-05",
+          "timezone": "America/Boise",
+          "master_reference": "BSG-DEU-01-04-VISUALS-2026-12-05:masters/deuteronomy-03.png",
+          "master_sha256": "d0034dc7238014b39bb622d1a29aa620ed4e49210f157bbd26a852a86e93f1e4",
+          "master_bytes": 3460967,
+          "original_generation_identity": "exec-e7008471-ab23-47d4-b4d4-effdaee0f214.png",
+          "actual_calls": 1,
+          "mode": "built-in generation",
+          "image_edit_calls": 0,
+          "prompt_sha256": "e97ab96daa05c6712c86d49b225d1c25907a55148361d5e773d82167afc6d18f",
+          "private_prompt_record": "generation/tool-receipts-initial.json#deuteronomy-03",
+          "prompt_scope": "The existing chapter prompt plus format/anatomy/composition clarification; exact request, returned file identity and actual call times are retained privately.",
+          "reader_conversion": {
+            "tool": "Pillow",
+            "operation": "RGB JPEG encoding",
+            "quality": 95,
+            "subsampling": 0,
+            "optimize": true,
+            "pixel_resize_crop_or_retouch": false
+          },
+          "reported_model": null,
+          "reported_cost": null,
+          "reported_credit_consumption": null,
+          "consumption_limit": "The image tool reported no model identity, cost or credit consumption. None is inferred."
+        },
+        "review_record": "source/data/artwork-validation-deuteronomy-01-04.json"
+      }
+    },
+    {
+      "artwork_id": "deuteronomy-04",
+      "chapter": 4,
+      "kind": "existing accepted chapter opening",
+      "section_id": "deuteronomy-004-v009-v014",
+      "section_reuse_review": "Moses teaches adults and children in the camp; represents the teaching command in 4:9–14, not a direct depiction of Horeb's fire or a visible divine form.",
+      "review_status": "historical independent acceptance of JPEG; newly inspected by this producer against exact target subsection; no new independent review",
+      "reader_path": "assets/paintings/deuteronomy-04.jpg",
+      "reader_git_blob": "3e6bb5e54a7ce192a80090c8cbdb5acf8f030465",
+      "reader_sha256": "3a39dc5abce49c8e92ff445361d04f7b4ef9bfabf383b5457ae4c1b65757116a",
+      "dimensions": [
+        1672,
+        941
+      ],
+      "provenance_ref": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/data/artwork-plan-deuteronomy-01-04.json",
+        "blob": "f95f84aa6991b2104cb5fb0c4a887f5eb907349b",
+        "record": "deuteronomy-04"
+      },
+      "existing_provenance": {
+        "id": "deuteronomy-04",
+        "book": "Deuteronomy",
+        "chapter": 4,
+        "title": "Teach your children what the LORD has done",
+        "scene": "Moses teaches gathered parents, children and elders beside an Israelite camp; attentive families and an open circle suggest the transmission of remembered words.",
+        "biblical_basis": "Deuteronomy 4:9-14",
+        "filename": "deuteronomy-04.png",
+        "kind": "chapter",
+        "prompt": "Use case: historical-scene\nAsset type: Deuteronomy chapter 4 opening illustration for Bible Study Guide.\nPrimary request: Moses teaches gathered parents, children and elders beside an Israelite camp; attentive families and an open circle suggest the transmission of remembered words.\nStyle/medium: Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction.\nFidelity limits: A teaching scene evokes the command to teach descendants; exact attendees and staging are artistic, with no visible divine form or image offered for worship.\nDo not depict God bodily. Avoid modern features, speculative exact geography, text and numbers.",
+        "status": "reviewed",
+        "source_ids": [
+          "DEU-01-04-KJV"
+        ],
+        "alt_text": "Moses teaches gathered parents, children and elders beside an Israelite camp; attentive families and an open circle suggest the transmission of remembered words.",
+        "caption": "Teach your children what the LORD has done (Deuteronomy 4:9-14). A teaching scene evokes the command to teach descendants; exact attendees and staging are artistic, with no visible divine form or image offered for worship.",
+        "limits": [
+          "A teaching scene evokes the command to teach descendants; exact attendees and staging are artistic, with no visible divine form or image offered for worship."
+        ],
+        "generation_pending": false,
+        "visual_review_pending": false,
+        "master_preservation_pending": true,
+        "planned_reader_path": "assets/paintings/deuteronomy-04.jpg",
+        "asset_sha256": "3a39dc5abce49c8e92ff445361d04f7b4ef9bfabf383b5457ae4c1b65757116a",
+        "asset_bytes": 1080058,
+        "dimensions": [
+          1672,
+          941
+        ],
+        "master_preservation_scope": "This flag tracks the requirement for two independently durable copies. The private bundle is separately identified; actual save/restore results and any second-copy gap are recorded in docs/handoffs/05-deuteronomy.md and main docs/qa/deuteronomy-visuals-2026-12-05.json. Generation and visual acceptance do not certify backup.",
+        "production_scope": "One built-in generation, with no image edit, resize, crop or retouch. Final JPEG independently accepted with the unchanged caption and alt text. See the separate artwork-validation record for actual inspection and historical finding limits.",
+        "generation_provenance": {
+          "tool": "image_gen.imagegen (built-in)",
+          "date": "2026-12-05",
+          "timezone": "America/Boise",
+          "master_reference": "BSG-DEU-01-04-VISUALS-2026-12-05:masters/deuteronomy-04.png",
+          "master_sha256": "4e78cd6021b20dbf27e712ef8171a286a861f4b09248f0649be77fc97f4f18f2",
+          "master_bytes": 3525669,
+          "original_generation_identity": "exec-6ea390d3-1071-4a51-9634-d41d69a79fc1.png",
+          "actual_calls": 1,
+          "mode": "built-in generation",
+          "image_edit_calls": 0,
+          "prompt_sha256": "0df11186466d21b9accb6456062cc2248cad3f7ce6c050ce96535f630e122e73",
+          "private_prompt_record": "generation/tool-receipts-initial.json#deuteronomy-04",
+          "prompt_scope": "The existing chapter prompt plus format/anatomy/composition clarification; exact request, returned file identity and actual call times are retained privately.",
+          "reader_conversion": {
+            "tool": "Pillow",
+            "operation": "RGB JPEG encoding",
+            "quality": 95,
+            "subsampling": 0,
+            "optimize": true,
+            "pixel_resize_crop_or_retouch": false
+          },
+          "reported_model": null,
+          "reported_cost": null,
+          "reported_credit_consumption": null,
+          "consumption_limit": "The image tool reported no model identity, cost or credit consumption. None is inferred."
+        },
+        "review_record": "source/data/artwork-validation-deuteronomy-01-04.json"
+      }
+    }
+  ],
+  "new_artworks": [
+    {
+      "artwork_id": "deuteronomy-001-v006-v008",
+      "book": "Deuteronomy",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 8,
+      "scripture": "Deuteronomy 1:6–8",
+      "section_id": "deuteronomy-001-v006-v008",
+      "kind": "recalled narrative / illustrative reconstruction of departure preparations",
+      "title": "Leaving Horeb at the LORD's command",
+      "caption": "Moses recalls the LORD's command to leave Horeb and possess the land sworn to the fathers (Deuteronomy 1:6–8). Israelite households preparing to travel are an artistic visualization of the command, not a surveyed route or a record of its exact execution.",
+      "alt_text": "Moses gestures toward a desert mountain valley as Israelite families dismantle tents, load pack animals, and move along a winding wilderness path.",
+      "limits": [
+        "Moses is represented at the earlier Horeb setting, not speaking to the final assembly in Moab.",
+        "Horeb terrain, faces, clothing, people, pack animals, arrangement, timing of departure and exact route are artistic choices.",
+        "The land promise is textual; no later possession or divine bodily form is depicted."
+      ],
+      "generation": {
+        "tool": "built-in image generation",
+        "date": "2026-12-05",
+        "timezone": "America/Boise",
+        "generation_id": "aa5a99b7-4f9a-43b2-bd70-da02d4d5c851",
+        "tool_prompt_returned": "",
+        "submitted_prompt_parameter": null,
+        "actual_scene_brief": "The next painting will depict Deuteronomy 1:6–8 as a recalled event: Israel preparing to leave Horeb, with Moses (younger than in the farewell portrait) gesturing toward the wilderness route, tents being packed, and no depiction of God in human form. It will use the inspected reference palette, engraved pen detail, warm parchment, and wide watercolor composition.",
+        "limits": "Internal generated prompt not exposed by the tool; the actual scene brief is preserved, not an invented exact internal prompt.",
+        "reference_images": [
+          "assets/paintings/genesis-01.jpg",
+          "assets/paintings/genesis-03.jpg",
+          "assets/paintings/exodus-03.jpg",
+          "assets/paintings/deuteronomy-01.jpg"
+        ],
+        "review": "Producer inspected original against 1:6–8 and references; scene shows departure preparations and no text or bodily divine depiction; no independent reviewer available."
+      },
+      "reader": {
+        "path": "assets/visual-bible/paintings/deuteronomy-001-v006-v008.jpg",
+        "bytes": 735480,
+        "sha256": "386ea2c2e2a985623c50311c16f4ce692ec43635a53322aba629c6cad7052ec2",
+        "git_blob": "f1e8de125e9637bd579a6885c54190fc0074b1a1",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "conversion": "Pillow JPEG quality 88, subsampling 0, optimized progressive, no crop or resize"
+      },
+      "original": {
+        "desired_path": "assets/visual-bible/originals/deuteronomy-001-v006-v008.png",
+        "bytes": 3775412,
+        "sha256": "a79f746d4c794d3aedd5e9a729f9310a37508760570b8d45f678e8ed25eb59f3",
+        "git_blob_if_reconstructed": "b5d8d8fab5a287ca3d8995b6b80d8604c79a2308",
+        "dimensions": [
+          1672,
+          941
+        ],
+        "storage": "Two exact binary parts in Git; whole PNG upload failed at connector transport; concatenation in listed order reproduces original byte-for-byte. Full PNG retained in local batch package.",
+        "parts": [
+          {
+            "path": "assets/visual-bible/originals/deuteronomy-001-v006-v008.png.part-001",
+            "bytes": 1887708,
+            "git_blob": "2bdd06d88513a23420277d6aff362f11451ca084",
+            "sha256": "86b6ea2d9077896808297716ea397591f972127fcce106b2fc33c744c6cc997a"
+          },
+          {
+            "path": "assets/visual-bible/originals/deuteronomy-001-v006-v008.png.part-002",
+            "bytes": 1887704,
+            "git_blob": "a91a2e809b047cb9bec46a7adf56370b8d4c6d65",
+            "sha256": "3449fc0deedde2b216600e6c1f00d1428c7f0505ecaa36e6c3bd3c314c0f1094"
+          }
+        ]
+      },
+      "review_status": "producer inspected, provisional acceptance; independent review pending; gallery registration pending"
+    }
+  ],
+  "rejected_attempts": [
+    {
+      "section_id": "deuteronomy-001-v009-v018",
+      "generation_id": "ee648958-7852-457b-8384-4820cbef4279",
+      "file": "rejected/deuteronomy-001-v009-v018-attempt-01.png",
+      "sha256": "70767e0c4e9b3186ad7c046aa7489a335294308aaa2d18840344de43cd57bcac",
+      "bytes": 3839777,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "submitted_prompt_parameter": null,
+      "tool_prompt_returned": "",
+      "scene_brief": "For Deuteronomy 1:9–18, the next distinct scene is the recalled appointment of wise leaders and impartial judges: Moses charging a group of elders in a desert camp, with ordinary people and a traveler waiting to be heard. Keep the visual language of the existing paintings, and depict no specific fabricated court verdict or written labels.",
+      "reason": "Generic large assembly rather than distinct appointment of judges; rejected, not counted."
+    },
+    {
+      "section_id": "deuteronomy-001-v009-v018",
+      "generation_id": "34415c78-5661-4e86-a4ca-41e644cb2fef",
+      "file": "rejected/deuteronomy-001-v009-v018-attempt-02.png",
+      "sha256": "d00742b164bcd6cfe6b781f6f3c5f3e4a16fd36749315799305350d2628d06ee",
+      "bytes": 3705000,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "submitted_prompt_parameter": null,
+      "tool_prompt_returned": "",
+      "scene_brief": "I’ll retain it as a rejected attempt and correct the composition to a small seated council with two people bringing a dispute, rather than Moses preaching to a large crowd.",
+      "reason": "Repeated mountain overlook rather than council; rejected, not counted."
+    }
+  ],
+  "review_scope": "One producer review, no new independent review; two rejected originals kept outside gallery in local/private transport package; not claimed Git-tracked.",
+  "gallery_integration": "pending coordinator recovery and actual schema/ID checks"
+}

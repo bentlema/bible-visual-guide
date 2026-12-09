@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "reviewed_at": "2026-12-04",
+  "paintings_reviewed": 116,
+  "coverage": {
+    "book_openers": 66,
+    "genesis_chapter_paintings": 50,
+    "missing_assets": [],
+    "unreviewed_assets": []
+  },
+  "methods": [
+    "Compared every painting with artwork-plan.json using scratch-only HTML contact sheets rendered by WeasyPrint and PyMuPDF.",
+    "Inspected selected images individually at full image size, including both corrected assets and Genesis 22, 25, 27, 29, 32, 41, 48, and 49.",
+    "Compared the collection's palette, watercolor treatment, engraved detail, and parchment presentation with the cover."
+  ],
+  "review_scope": [
+    "Intended biblical subject",
+    "Major narrative contradictions",
+    "Obvious unwanted text or watermarks",
+    "Obvious anatomical defects",
+    "Visual consistency"
+  ],
+  "corrections": [
+    {
+      "asset": "book-06-joshua",
+      "status": "VERIFIED",
+      "issue": "Original crossing used stepping stones through flowing water.",
+      "resolution": "Replacement shows an unmistakably dry riverbed; final JPEG inspected.",
+      "scripture_basis": "Joshua 3:16-17"
+    },
+    {
+      "asset": "genesis-37",
+      "status": "VERIFIED",
+      "issue": "Original dream motif had too many surrounding sheaves.",
+      "resolution": "Revised painting removes all sheaves and focuses on the robe and empty cistern; final JPEG and updated metadata inspected.",
+      "scripture_basis": "Genesis 37:23-28"
+    }
+  ],
+  "caption_clarifications": [
+    {
+      "asset": "genesis-07",
+      "status": "VERIFIED",
+      "title": "The rising Flood waters",
+      "scripture_basis": "Genesis 7:17-18",
+      "reason": "Visible remaining land is appropriate to the rising-water stage, rather than the fully submerged high hills in verses 19-20."
+    }
+  ],
+  "targeted_findings": {
+    "genesis-48": "Two coherent forearms cross; each hand rests on a different bowed head. No obvious extra or fused limbs or grotesque fingers.",
+    "genesis-49": "Royal scepter, calm lion, and fruitful vine are present as the intended symbolic composition."
+  },
+  "limitations": [
+    "Contact-sheet review with selected full-image inspections; not an exhaustive pixel-by-pixel forensic examination.",
+    "Paintings are artistic evocations, not exact archaeological, architectural, botanical, or geographic reconstructions.",
+    "Symbolic compositions may combine chapter motifs; captions and Scripture anchors govern their intended scope."
+  ],
+  "unresolved_material_issues": []
+}

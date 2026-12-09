@@ -1,0 +1,2357 @@
+{
+  "schema_version": 1,
+  "scope": "Primary Genesis reading-map divisions; planning records are not completed artwork",
+  "source_repository": "bentlema/bible-study-guide",
+  "source_commit": "7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0",
+  "scenes": [
+    {
+      "id": "genesis-001-v001-v002",
+      "chapter": 1,
+      "verse_start": 1,
+      "verse_end": 2,
+      "title": "Creation announced; the earth, deep, and Spirit",
+      "source_path": "source/genesis-chapters/01.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-001-v003-v005",
+      "chapter": 1,
+      "verse_start": 3,
+      "verse_end": 5,
+      "title": "Light and the first day",
+      "source_path": "source/genesis-chapters/01.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-001-v006-v010",
+      "chapter": 1,
+      "verse_start": 6,
+      "verse_end": 10,
+      "title": "Waters divided and dry land gathered",
+      "source_path": "source/genesis-chapters/01.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-001-v011-v013",
+      "chapter": 1,
+      "verse_start": 11,
+      "verse_end": 13,
+      "title": "Plants bearing seed",
+      "source_path": "source/genesis-chapters/01.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-001-v014-v019",
+      "chapter": 1,
+      "verse_start": 14,
+      "verse_end": 19,
+      "title": "Lights appointed to govern days and seasons",
+      "source_path": "source/genesis-chapters/01.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-001-v020-v023",
+      "chapter": 1,
+      "verse_start": 20,
+      "verse_end": 23,
+      "title": "Creatures of sea and sky",
+      "source_path": "source/genesis-chapters/01.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-001-v024-v028",
+      "chapter": 1,
+      "verse_start": 24,
+      "verse_end": 28,
+      "title": "Land creatures and humanity in God's image",
+      "source_path": "source/genesis-chapters/01.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-001-v029-v031",
+      "chapter": 1,
+      "verse_start": 29,
+      "verse_end": 31,
+      "title": "Food provided and creation declared very good",
+      "source_path": "source/genesis-chapters/01.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-002-v001-v003",
+      "chapter": 2,
+      "verse_start": 1,
+      "verse_end": 3,
+      "title": "Creation completed and the seventh day blessed",
+      "source_path": "source/genesis-chapters/02.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-002-v004-v007",
+      "chapter": 2,
+      "verse_start": 4,
+      "verse_end": 7,
+      "title": "The earth and the formation of man",
+      "source_path": "source/genesis-chapters/02.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-002-v008-v014",
+      "chapter": 2,
+      "verse_start": 8,
+      "verse_end": 14,
+      "title": "Eden, its trees, and its rivers",
+      "source_path": "source/genesis-chapters/02.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-002-v015-v017",
+      "chapter": 2,
+      "verse_start": 15,
+      "verse_end": 17,
+      "title": "Work, permission, and the forbidden tree",
+      "source_path": "source/genesis-chapters/02.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-002-v018-v020",
+      "chapter": 2,
+      "verse_start": 18,
+      "verse_end": 20,
+      "title": "Humanity's need for a fitting companion",
+      "source_path": "source/genesis-chapters/02.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-002-v021-v025",
+      "chapter": 2,
+      "verse_start": 21,
+      "verse_end": 25,
+      "title": "Woman, marriage, and unashamed fellowship",
+      "source_path": "source/genesis-chapters/02.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-003-v001-v005",
+      "chapter": 3,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "The serpent challenges God's word and goodness",
+      "source_path": "source/genesis-chapters/03.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-003-v006-v007",
+      "chapter": 3,
+      "verse_start": 6,
+      "verse_end": 7,
+      "title": "Disobedience and discovered nakedness",
+      "source_path": "source/genesis-chapters/03.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-003-v008-v013",
+      "chapter": 3,
+      "verse_start": 8,
+      "verse_end": 13,
+      "title": "Hiding, questioning, and blame",
+      "source_path": "source/genesis-chapters/03.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-003-v014-v015",
+      "chapter": 3,
+      "verse_start": 14,
+      "verse_end": 15,
+      "title": "Judgment on the serpent and the seed promise",
+      "source_path": "source/genesis-chapters/03.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-003-v016-v019",
+      "chapter": 3,
+      "verse_start": 16,
+      "verse_end": 19,
+      "title": "Consequences for woman, man, and the ground",
+      "source_path": "source/genesis-chapters/03.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-003-v020-v024",
+      "chapter": 3,
+      "verse_start": 20,
+      "verse_end": 24,
+      "title": "Life named, covering supplied, and Eden closed",
+      "source_path": "source/genesis-chapters/03.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-004-v001-v005",
+      "chapter": 4,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "Two brothers and two offerings",
+      "source_path": "source/genesis-chapters/04.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-004-v006-v008",
+      "chapter": 4,
+      "verse_start": 6,
+      "verse_end": 8,
+      "title": "God's warning and Cain's murder",
+      "source_path": "source/genesis-chapters/04.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-004-v009-v016",
+      "chapter": 4,
+      "verse_start": 9,
+      "verse_end": 16,
+      "title": "Judgment, fear, and protection",
+      "source_path": "source/genesis-chapters/04.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-004-v017-v022",
+      "chapter": 4,
+      "verse_start": 17,
+      "verse_end": 22,
+      "title": "Cain's descendants and cultural development",
+      "source_path": "source/genesis-chapters/04.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-004-v023-v024",
+      "chapter": 4,
+      "verse_start": 23,
+      "verse_end": 24,
+      "title": "Lamech's boast of vengeance",
+      "source_path": "source/genesis-chapters/04.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-004-v025-v026",
+      "chapter": 4,
+      "verse_start": 25,
+      "verse_end": 26,
+      "title": "Seth, Enos, and calling upon the LORD",
+      "source_path": "source/genesis-chapters/04.md",
+      "status": "blocked_historical_art_recovery"
+    },
+    {
+      "id": "genesis-005-v001-v005",
+      "chapter": 5,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "Adam, God's image, Seth, and death",
+      "source_path": "source/genesis-chapters/05.md",
+      "status": "existing_candidate_do_not_regenerate"
+    },
+    {
+      "id": "genesis-005-v006-v017",
+      "chapter": 5,
+      "verse_start": 6,
+      "verse_end": 17,
+      "title": "Seth through Mahalaleel",
+      "source_path": "source/genesis-chapters/05.md",
+      "status": "existing_candidate_do_not_regenerate"
+    },
+    {
+      "id": "genesis-005-v018-v024",
+      "chapter": 5,
+      "verse_start": 18,
+      "verse_end": 24,
+      "title": "Jared and Enoch, whom God takes",
+      "source_path": "source/genesis-chapters/05.md",
+      "status": "queued"
+    },
+    {
+      "id": "genesis-005-v025-v027",
+      "chapter": 5,
+      "verse_start": 25,
+      "verse_end": 27,
+      "title": "Methuselah's long life",
+      "source_path": "source/genesis-chapters/05.md",
+      "status": "queued"
+    },
+    {
+      "id": "genesis-005-v028-v032",
+      "chapter": 5,
+      "verse_start": 28,
+      "verse_end": 32,
+      "title": "Lamech's hope, Noah, and the next family",
+      "source_path": "source/genesis-chapters/05.md",
+      "status": "queued"
+    },
+    {
+      "id": "genesis-006-v001-v004",
+      "chapter": 6,
+      "verse_start": 1,
+      "verse_end": 4,
+      "title": "The sons of God, human women, and the announced limit",
+      "source_path": "source/genesis-chapters/06.md",
+      "status": "queued"
+    },
+    {
+      "id": "genesis-006-v005-v008",
+      "chapter": 6,
+      "verse_start": 5,
+      "verse_end": 8,
+      "title": "Human wickedness, divine grief, judgment, and grace",
+      "source_path": "source/genesis-chapters/06.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-006-v009-v012",
+      "chapter": 6,
+      "verse_start": 9,
+      "verse_end": 12,
+      "title": "Noah's character and the earth's corruption",
+      "source_path": "source/genesis-chapters/06.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-006-v013-v017",
+      "chapter": 6,
+      "verse_start": 13,
+      "verse_end": 17,
+      "title": "The Flood announced and the ark specified",
+      "source_path": "source/genesis-chapters/06.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-006-v018-v022",
+      "chapter": 6,
+      "verse_start": 18,
+      "verse_end": 22,
+      "title": "Covenant, preservation, provision, and obedience",
+      "source_path": "source/genesis-chapters/06.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-007-v001-v005",
+      "chapter": 7,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "Entry commanded and seven days of warning",
+      "source_path": "source/genesis-chapters/07.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-007-v006-v010",
+      "chapter": 7,
+      "verse_start": 6,
+      "verse_end": 10,
+      "title": "Noah's age and the household's entrance",
+      "source_path": "source/genesis-chapters/07.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-007-v011-v016",
+      "chapter": 7,
+      "verse_start": 11,
+      "verse_end": 16,
+      "title": "The dated onset and the LORD's closing of the ark",
+      "source_path": "source/genesis-chapters/07.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-007-v017-v020",
+      "chapter": 7,
+      "verse_start": 17,
+      "verse_end": 20,
+      "title": "Rising waters and covered mountains",
+      "source_path": "source/genesis-chapters/07.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-007-v021-v024",
+      "chapter": 7,
+      "verse_start": 21,
+      "verse_end": 24,
+      "title": "The judgment's extent and the 150 days",
+      "source_path": "source/genesis-chapters/07.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-008-v001-v005",
+      "chapter": 8,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "God remembers; waters recede and the ark rests",
+      "source_path": "source/genesis-chapters/08.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-008-v006-v012",
+      "chapter": 8,
+      "verse_start": 6,
+      "verse_end": 12,
+      "title": "Raven and dove test the changing conditions",
+      "source_path": "source/genesis-chapters/08.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-008-v013-v014",
+      "chapter": 8,
+      "verse_start": 13,
+      "verse_end": 14,
+      "title": "The ground dries",
+      "source_path": "source/genesis-chapters/08.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-008-v015-v019",
+      "chapter": 8,
+      "verse_start": 15,
+      "verse_end": 19,
+      "title": "God commands departure and renewed multiplication",
+      "source_path": "source/genesis-chapters/08.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-008-v020-v022",
+      "chapter": 8,
+      "verse_start": 20,
+      "verse_end": 22,
+      "title": "Noah worships and God commits to the earth's continuing seasons",
+      "source_path": "source/genesis-chapters/08.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-009-v001-v007",
+      "chapter": 9,
+      "verse_start": 1,
+      "verse_end": 7,
+      "title": "Multiplication, food, blood, and accountability for human life",
+      "source_path": "source/genesis-chapters/09.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-009-v008-v011",
+      "chapter": 9,
+      "verse_start": 8,
+      "verse_end": 11,
+      "title": "The covenant's recipients and promise",
+      "source_path": "source/genesis-chapters/09.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-009-v012-v017",
+      "chapter": 9,
+      "verse_start": 12,
+      "verse_end": 17,
+      "title": "The bow as the enduring covenant sign",
+      "source_path": "source/genesis-chapters/09.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-009-v018-v023",
+      "chapter": 9,
+      "verse_start": 18,
+      "verse_end": 23,
+      "title": "Noah's vineyard, exposure, and his sons' responses",
+      "source_path": "source/genesis-chapters/09.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-009-v024-v027",
+      "chapter": 9,
+      "verse_start": 24,
+      "verse_end": 27,
+      "title": "The oracle concerning Canaan, Shem, and Japheth",
+      "source_path": "source/genesis-chapters/09.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-009-v028-v029",
+      "chapter": 9,
+      "verse_start": 28,
+      "verse_end": 29,
+      "title": "Noah's remaining years and death",
+      "source_path": "source/genesis-chapters/09.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-010-v001-v005",
+      "chapter": 10,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "Japheth's descendants and their lands",
+      "source_path": "source/genesis-chapters/10.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-010-v006-v014",
+      "chapter": 10,
+      "verse_start": 6,
+      "verse_end": 14,
+      "title": "Ham's descendants, Nimrod, and early kingdoms",
+      "source_path": "source/genesis-chapters/10.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-010-v015-v020",
+      "chapter": 10,
+      "verse_start": 15,
+      "verse_end": 20,
+      "title": "Canaanite peoples and their territory",
+      "source_path": "source/genesis-chapters/10.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-010-v021-v031",
+      "chapter": 10,
+      "verse_start": 21,
+      "verse_end": 31,
+      "title": "Shem's descendants, Eber, Peleg, and Joktan",
+      "source_path": "source/genesis-chapters/10.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-010-v032-v032",
+      "chapter": 10,
+      "verse_start": 32,
+      "verse_end": 32,
+      "title": "The nations summarized as Noah's family",
+      "source_path": "source/genesis-chapters/10.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-011-v001-v004",
+      "chapter": 11,
+      "verse_start": 1,
+      "verse_end": 4,
+      "title": "A common language and the proposed city and tower",
+      "source_path": "source/genesis-chapters/11.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-011-v005-v009",
+      "chapter": 11,
+      "verse_start": 5,
+      "verse_end": 9,
+      "title": "The LORD confounds speech and scatters the builders",
+      "source_path": "source/genesis-chapters/11.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-011-v010-v026",
+      "chapter": 11,
+      "verse_start": 10,
+      "verse_end": 26,
+      "title": "Shem's genealogy leads to Terah",
+      "source_path": "source/genesis-chapters/11.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-011-v027-v030",
+      "chapter": 11,
+      "verse_start": 27,
+      "verse_end": 30,
+      "title": "Abram's family and Sarai's barrenness",
+      "source_path": "source/genesis-chapters/11.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-011-v031-v032",
+      "chapter": 11,
+      "verse_start": 31,
+      "verse_end": 32,
+      "title": "Departure toward Canaan and settlement in Haran",
+      "source_path": "source/genesis-chapters/11.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-012-v001-v003",
+      "chapter": 12,
+      "verse_start": 1,
+      "verse_end": 3,
+      "title": "God's call and promises",
+      "source_path": "source/genesis-chapters/12.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-012-v004-v005",
+      "chapter": 12,
+      "verse_start": 4,
+      "verse_end": 5,
+      "title": "Abram obeys and enters Canaan",
+      "source_path": "source/genesis-chapters/12.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-012-v006-v009",
+      "chapter": 12,
+      "verse_start": 6,
+      "verse_end": 9,
+      "title": "The land promise and worship at the altars",
+      "source_path": "source/genesis-chapters/12.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-012-v010-v013",
+      "chapter": 12,
+      "verse_start": 10,
+      "verse_end": 13,
+      "title": "Famine, Egypt, and Abram's fearful plan",
+      "source_path": "source/genesis-chapters/12.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-012-v014-v020",
+      "chapter": 12,
+      "verse_start": 14,
+      "verse_end": 20,
+      "title": "Sarai taken, divine intervention, and departure",
+      "source_path": "source/genesis-chapters/12.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-013-v001-v004",
+      "chapter": 13,
+      "verse_start": 1,
+      "verse_end": 4,
+      "title": "Return from Egypt to the earlier altar",
+      "source_path": "source/genesis-chapters/13.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-013-v005-v009",
+      "chapter": 13,
+      "verse_start": 5,
+      "verse_end": 9,
+      "title": "Prosperity, limited land, and peaceful separation proposed",
+      "source_path": "source/genesis-chapters/13.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-013-v010-v013",
+      "chapter": 13,
+      "verse_start": 10,
+      "verse_end": 13,
+      "title": "Lot chooses the watered plain and moves toward Sodom",
+      "source_path": "source/genesis-chapters/13.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-013-v014-v017",
+      "chapter": 13,
+      "verse_start": 14,
+      "verse_end": 17,
+      "title": "God reaffirms land and descendants",
+      "source_path": "source/genesis-chapters/13.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-013-v018-v018",
+      "chapter": 13,
+      "verse_start": 18,
+      "verse_end": 18,
+      "title": "Abram settles near Hebron and worships",
+      "source_path": "source/genesis-chapters/13.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-014-v001-v007",
+      "chapter": 14,
+      "verse_start": 1,
+      "verse_end": 7,
+      "title": "Regional kings, rebellion, and invasion",
+      "source_path": "source/genesis-chapters/14.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-014-v008-v012",
+      "chapter": 14,
+      "verse_start": 8,
+      "verse_end": 12,
+      "title": "Defeat in the vale of Siddim and Lot's capture",
+      "source_path": "source/genesis-chapters/14.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-014-v013-v016",
+      "chapter": 14,
+      "verse_start": 13,
+      "verse_end": 16,
+      "title": "Abram and his allies recover the captives",
+      "source_path": "source/genesis-chapters/14.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-014-v017-v020",
+      "chapter": 14,
+      "verse_start": 17,
+      "verse_end": 20,
+      "title": "Melchizedek meets and blesses Abram",
+      "source_path": "source/genesis-chapters/14.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-014-v021-v024",
+      "chapter": 14,
+      "verse_start": 21,
+      "verse_end": 24,
+      "title": "Abram refuses the king of Sodom's enrichment",
+      "source_path": "source/genesis-chapters/14.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-015-v001-v001",
+      "chapter": 15,
+      "verse_start": 1,
+      "verse_end": 1,
+      "title": "God assures Abram of protection and reward",
+      "source_path": "source/genesis-chapters/15.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-015-v002-v006",
+      "chapter": 15,
+      "verse_start": 2,
+      "verse_end": 6,
+      "title": "A son is promised, and faith is counted for righteousness",
+      "source_path": "source/genesis-chapters/15.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-015-v007-v011",
+      "chapter": 15,
+      "verse_start": 7,
+      "verse_end": 11,
+      "title": "The land promise and preparation of the covenant ceremony",
+      "source_path": "source/genesis-chapters/15.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-015-v012-v016",
+      "chapter": 15,
+      "verse_start": 12,
+      "verse_end": 16,
+      "title": "Affliction, deliverance, Abram's death, and eventual return foretold",
+      "source_path": "source/genesis-chapters/15.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-015-v017-v021",
+      "chapter": 15,
+      "verse_start": 17,
+      "verse_end": 21,
+      "title": "God establishes the covenant and names the land's bounds",
+      "source_path": "source/genesis-chapters/15.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-016-v001-v003",
+      "chapter": 16,
+      "verse_start": 1,
+      "verse_end": 3,
+      "title": "Sarai proposes obtaining a child through Hagar",
+      "source_path": "source/genesis-chapters/16.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-016-v004-v006",
+      "chapter": 16,
+      "verse_start": 4,
+      "verse_end": 6,
+      "title": "Pregnancy, contempt, harsh treatment, and flight",
+      "source_path": "source/genesis-chapters/16.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-016-v007-v009",
+      "chapter": 16,
+      "verse_start": 7,
+      "verse_end": 9,
+      "title": "The angel of the LORD finds Hagar",
+      "source_path": "source/genesis-chapters/16.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-016-v010-v012",
+      "chapter": 16,
+      "verse_start": 10,
+      "verse_end": 12,
+      "title": "Descendants, a named son, and his future announced",
+      "source_path": "source/genesis-chapters/16.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-016-v013-v014",
+      "chapter": 16,
+      "verse_start": 13,
+      "verse_end": 14,
+      "title": "Hagar acknowledges the God who sees her",
+      "source_path": "source/genesis-chapters/16.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-016-v015-v016",
+      "chapter": 16,
+      "verse_start": 15,
+      "verse_end": 16,
+      "title": "Ishmael is born when Abram is eighty-six",
+      "source_path": "source/genesis-chapters/16.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-017-v001-v008",
+      "chapter": 17,
+      "verse_start": 1,
+      "verse_end": 8,
+      "title": "God's appearance, Abraham's new name, nations, kings, and land",
+      "source_path": "source/genesis-chapters/17.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-017-v009-v014",
+      "chapter": 17,
+      "verse_start": 9,
+      "verse_end": 14,
+      "title": "Circumcision established as the covenant sign",
+      "source_path": "source/genesis-chapters/17.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-017-v015-v018",
+      "chapter": 17,
+      "verse_start": 15,
+      "verse_end": 18,
+      "title": "Sarah's new name and promised son; Abraham responds",
+      "source_path": "source/genesis-chapters/17.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-017-v019-v022",
+      "chapter": 17,
+      "verse_start": 19,
+      "verse_end": 22,
+      "title": "Isaac's covenant place and Ishmael's separate blessing",
+      "source_path": "source/genesis-chapters/17.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-017-v023-v027",
+      "chapter": 17,
+      "verse_start": 23,
+      "verse_end": 27,
+      "title": "Abraham promptly circumcises his household",
+      "source_path": "source/genesis-chapters/17.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-018-v001-v008",
+      "chapter": 18,
+      "verse_start": 1,
+      "verse_end": 8,
+      "title": "The LORD appears at Mamre; Abraham welcomes three visitors.",
+      "source_path": "source/genesis-chapters/18.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-018-v009-v015",
+      "chapter": 18,
+      "verse_start": 9,
+      "verse_end": 15,
+      "title": "Sarah hears the promise of a son and laughs.",
+      "source_path": "source/genesis-chapters/18.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-018-v016-v021",
+      "chapter": 18,
+      "verse_start": 16,
+      "verse_end": 21,
+      "title": "Abraham's covenant calling and Sodom's grievous sin.",
+      "source_path": "source/genesis-chapters/18.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-018-v022-v033",
+      "chapter": 18,
+      "verse_start": 22,
+      "verse_end": 33,
+      "title": "Abraham asks whether the city will be spared for righteous inhabitants.",
+      "source_path": "source/genesis-chapters/18.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-019-v001-v011",
+      "chapter": 19,
+      "verse_start": 1,
+      "verse_end": 11,
+      "title": "The angels enter Sodom; a violent crowd surrounds Lot's house.",
+      "source_path": "source/genesis-chapters/19.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-019-v012-v022",
+      "chapter": 19,
+      "verse_start": 12,
+      "verse_end": 22,
+      "title": "Judgment is announced, Lot is urged out, and Zoar is spared.",
+      "source_path": "source/genesis-chapters/19.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-019-v023-v029",
+      "chapter": 19,
+      "verse_start": 23,
+      "verse_end": 29,
+      "title": "Sodom falls, Lot's wife looks back, and Abraham sees the destruction.",
+      "source_path": "source/genesis-chapters/19.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-019-v030-v038",
+      "chapter": 19,
+      "verse_start": 30,
+      "verse_end": 38,
+      "title": "Lot's daughters act in fear, and Moab and Ammon originate.",
+      "source_path": "source/genesis-chapters/19.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-020-v001-v002",
+      "chapter": 20,
+      "verse_start": 1,
+      "verse_end": 2,
+      "title": "Abraham identifies Sarah as his sister, and Abimelech takes her.",
+      "source_path": "source/genesis-chapters/20.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-020-v003-v007",
+      "chapter": 20,
+      "verse_start": 3,
+      "verse_end": 7,
+      "title": "God warns Abimelech in a dream and commands restoration.",
+      "source_path": "source/genesis-chapters/20.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-020-v008-v013",
+      "chapter": 20,
+      "verse_start": 8,
+      "verse_end": 13,
+      "title": "Abimelech confronts Abraham, who explains his fear and half-truth.",
+      "source_path": "source/genesis-chapters/20.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-020-v014-v018",
+      "chapter": 20,
+      "verse_start": 14,
+      "verse_end": 18,
+      "title": "Sarah is restored, Abraham intercedes, and the household is healed.",
+      "source_path": "source/genesis-chapters/20.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-021-v001-v008",
+      "chapter": 21,
+      "verse_start": 1,
+      "verse_end": 8,
+      "title": "Isaac is born, named, circumcised, and celebrated.",
+      "source_path": "source/genesis-chapters/21.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-021-v009-v014",
+      "chapter": 21,
+      "verse_start": 9,
+      "verse_end": 14,
+      "title": "Conflict in the household leads to Hagar and Ishmael's departure.",
+      "source_path": "source/genesis-chapters/21.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-021-v015-v021",
+      "chapter": 21,
+      "verse_start": 15,
+      "verse_end": 21,
+      "title": "God hears Ishmael, provides water, and renews the nation promise.",
+      "source_path": "source/genesis-chapters/21.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-021-v022-v032",
+      "chapter": 21,
+      "verse_start": 22,
+      "verse_end": 32,
+      "title": "Abraham and Abimelech make a covenant and settle a well dispute.",
+      "source_path": "source/genesis-chapters/21.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-021-v033-v034",
+      "chapter": 21,
+      "verse_start": 33,
+      "verse_end": 34,
+      "title": "Abraham worships the everlasting God at Beersheba.",
+      "source_path": "source/genesis-chapters/21.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-022-v001-v002",
+      "chapter": 22,
+      "verse_start": 1,
+      "verse_end": 2,
+      "title": "God tests Abraham concerning Isaac.",
+      "source_path": "source/genesis-chapters/22.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-022-v003-v008",
+      "chapter": 22,
+      "verse_start": 3,
+      "verse_end": 8,
+      "title": "Father and son travel to the appointed mountain.",
+      "source_path": "source/genesis-chapters/22.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-022-v009-v014",
+      "chapter": 22,
+      "verse_start": 9,
+      "verse_end": 14,
+      "title": "Isaac is bound, the sacrifice is stopped, and a ram is provided.",
+      "source_path": "source/genesis-chapters/22.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-022-v015-v019",
+      "chapter": 22,
+      "verse_start": 15,
+      "verse_end": 19,
+      "title": "The LORD confirms his promise with an oath.",
+      "source_path": "source/genesis-chapters/22.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-022-v020-v024",
+      "chapter": 22,
+      "verse_start": 20,
+      "verse_end": 24,
+      "title": "Nahor's descendants are reported, including Rebekah's family.",
+      "source_path": "source/genesis-chapters/22.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-023-v001-v002",
+      "chapter": 23,
+      "verse_start": 1,
+      "verse_end": 2,
+      "title": "Sarah dies at Hebron, and Abraham mourns.",
+      "source_path": "source/genesis-chapters/23.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-023-v003-v009",
+      "chapter": 23,
+      "verse_start": 3,
+      "verse_end": 9,
+      "title": "Abraham requests a burial possession and identifies Machpelah.",
+      "source_path": "source/genesis-chapters/23.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-023-v010-v016",
+      "chapter": 23,
+      "verse_start": 10,
+      "verse_end": 16,
+      "title": "Ephron and Abraham negotiate publicly, and silver is paid.",
+      "source_path": "source/genesis-chapters/23.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-023-v017-v020",
+      "chapter": 23,
+      "verse_start": 17,
+      "verse_end": 20,
+      "title": "The property is secured, and Sarah is buried.",
+      "source_path": "source/genesis-chapters/23.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-024-v001-v009",
+      "chapter": 24,
+      "verse_start": 1,
+      "verse_end": 9,
+      "title": "Abraham commissions his servant and safeguards Isaac's connection to Canaan.",
+      "source_path": "source/genesis-chapters/24.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-024-v010-v027",
+      "chapter": 24,
+      "verse_start": 10,
+      "verse_end": 27,
+      "title": "The servant prays at the well, meets Rebekah, and worships.",
+      "source_path": "source/genesis-chapters/24.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-024-v028-v049",
+      "chapter": 24,
+      "verse_start": 28,
+      "verse_end": 49,
+      "title": "Hospitality and the servant's detailed account of his mission.",
+      "source_path": "source/genesis-chapters/24.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-024-v050-v061",
+      "chapter": 24,
+      "verse_start": 50,
+      "verse_end": 61,
+      "title": "The family agrees, Rebekah consents, and the journey begins.",
+      "source_path": "source/genesis-chapters/24.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-024-v062-v067",
+      "chapter": 24,
+      "verse_start": 62,
+      "verse_end": 67,
+      "title": "Isaac and Rebekah meet and marry.",
+      "source_path": "source/genesis-chapters/24.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-025-v001-v006",
+      "chapter": 25,
+      "verse_start": 1,
+      "verse_end": 6,
+      "title": "Keturah's descendants and Abraham's distribution of his estate.",
+      "source_path": "source/genesis-chapters/25.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-025-v007-v011",
+      "chapter": 25,
+      "verse_start": 7,
+      "verse_end": 11,
+      "title": "Abraham dies and is buried by Isaac and Ishmael.",
+      "source_path": "source/genesis-chapters/25.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-025-v012-v018",
+      "chapter": 25,
+      "verse_start": 12,
+      "verse_end": 18,
+      "title": "Ishmael's descendants, twelve princes, and death.",
+      "source_path": "source/genesis-chapters/25.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-025-v019-v026",
+      "chapter": 25,
+      "verse_start": 19,
+      "verse_end": 26,
+      "title": "Rebekah conceives twins and receives the two-nation oracle.",
+      "source_path": "source/genesis-chapters/25.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-025-v027-v034",
+      "chapter": 25,
+      "verse_start": 27,
+      "verse_end": 34,
+      "title": "Different sons, divided parental affections, and the sale of the birthright.",
+      "source_path": "source/genesis-chapters/25.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-026-v001-v006",
+      "chapter": 26,
+      "verse_start": 1,
+      "verse_end": 6,
+      "title": "Famine and the LORD's covenant assurance to Isaac.",
+      "source_path": "source/genesis-chapters/26.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-026-v007-v011",
+      "chapter": 26,
+      "verse_start": 7,
+      "verse_end": 11,
+      "title": "Isaac's sister claim is exposed, and Rebekah is protected.",
+      "source_path": "source/genesis-chapters/26.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-026-v012-v022",
+      "chapter": 26,
+      "verse_start": 12,
+      "verse_end": 22,
+      "title": "Prosperity, envy, blocked wells, and room at Rehoboth.",
+      "source_path": "source/genesis-chapters/26.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-026-v023-v025",
+      "chapter": 26,
+      "verse_start": 23,
+      "verse_end": 25,
+      "title": "The LORD appears at Beersheba; Isaac worships.",
+      "source_path": "source/genesis-chapters/26.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-026-v026-v033",
+      "chapter": 26,
+      "verse_start": 26,
+      "verse_end": 33,
+      "title": "A peace covenant and another successful well.",
+      "source_path": "source/genesis-chapters/26.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-026-v034-v035",
+      "chapter": 26,
+      "verse_start": 34,
+      "verse_end": 35,
+      "title": "Esau's marriages bring grief to his parents.",
+      "source_path": "source/genesis-chapters/26.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-027-v001-v004",
+      "chapter": 27,
+      "verse_start": 1,
+      "verse_end": 4,
+      "title": "Isaac prepares to bless Esau.",
+      "source_path": "source/genesis-chapters/27.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-027-v005-v017",
+      "chapter": 27,
+      "verse_start": 5,
+      "verse_end": 17,
+      "title": "Rebekah arranges Jacob's deception.",
+      "source_path": "source/genesis-chapters/27.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-027-v018-v029",
+      "chapter": 27,
+      "verse_start": 18,
+      "verse_end": 29,
+      "title": "Jacob impersonates Esau and receives the blessing.",
+      "source_path": "source/genesis-chapters/27.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-027-v030-v040",
+      "chapter": 27,
+      "verse_start": 30,
+      "verse_end": 40,
+      "title": "Esau returns; Isaac confirms Jacob's blessing and speaks over Esau.",
+      "source_path": "source/genesis-chapters/27.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-027-v041-v046",
+      "chapter": 27,
+      "verse_start": 41,
+      "verse_end": 46,
+      "title": "Esau plans revenge, and Rebekah prepares Jacob's departure.",
+      "source_path": "source/genesis-chapters/27.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-028-v001-v005",
+      "chapter": 28,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "Isaac knowingly gives Jacob the blessing of Abraham and sends him to Padanaram.",
+      "source_path": "source/genesis-chapters/28.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-028-v006-v009",
+      "chapter": 28,
+      "verse_start": 6,
+      "verse_end": 9,
+      "title": "Esau responds to his parents' marriage concerns by taking another wife.",
+      "source_path": "source/genesis-chapters/28.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-028-v010-v015",
+      "chapter": 28,
+      "verse_start": 10,
+      "verse_end": 15,
+      "title": "Jacob dreams of the ladder, angels, and the LORD's promises.",
+      "source_path": "source/genesis-chapters/28.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-028-v016-v019",
+      "chapter": 28,
+      "verse_start": 16,
+      "verse_end": 19,
+      "title": "He awakens in awe and names the place Bethel.",
+      "source_path": "source/genesis-chapters/28.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-028-v020-v022",
+      "chapter": 28,
+      "verse_start": 20,
+      "verse_end": 22,
+      "title": "Jacob vows worship and a tenth in response to divine care.",
+      "source_path": "source/genesis-chapters/28.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-029-v001-v014",
+      "chapter": 29,
+      "verse_start": 1,
+      "verse_end": 14,
+      "title": "Jacob reaches the well, meets Rachel, and enters Laban's household.",
+      "source_path": "source/genesis-chapters/29.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-029-v015-v020",
+      "chapter": 29,
+      "verse_start": 15,
+      "verse_end": 20,
+      "title": "Jacob agrees to serve seven years for Rachel.",
+      "source_path": "source/genesis-chapters/29.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-029-v021-v030",
+      "chapter": 29,
+      "verse_start": 21,
+      "verse_end": 30,
+      "title": "Laban substitutes Leah and arranges a second marriage and service term.",
+      "source_path": "source/genesis-chapters/29.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-029-v031-v035",
+      "chapter": 29,
+      "verse_start": 31,
+      "verse_end": 35,
+      "title": "The LORD sees Leah's affliction; Reuben, Simeon, Levi, and Judah are born.",
+      "source_path": "source/genesis-chapters/29.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-030-v001-v013",
+      "chapter": 30,
+      "verse_start": 1,
+      "verse_end": 13,
+      "title": "Bilhah and Zilpah bear sons amid Rachel and Leah's rivalry.",
+      "source_path": "source/genesis-chapters/30.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-030-v014-v021",
+      "chapter": 30,
+      "verse_start": 14,
+      "verse_end": 21,
+      "title": "The mandrake bargain and Leah's additional children.",
+      "source_path": "source/genesis-chapters/30.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-030-v022-v024",
+      "chapter": 30,
+      "verse_start": 22,
+      "verse_end": 24,
+      "title": "God remembers Rachel, and Joseph is born.",
+      "source_path": "source/genesis-chapters/30.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-030-v025-v036",
+      "chapter": 30,
+      "verse_start": 25,
+      "verse_end": 36,
+      "title": "Jacob asks to leave and negotiates wages in livestock.",
+      "source_path": "source/genesis-chapters/30.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-030-v037-v043",
+      "chapter": 30,
+      "verse_start": 37,
+      "verse_end": 43,
+      "title": "Breeding practices and the growth of Jacob's possessions.",
+      "source_path": "source/genesis-chapters/30.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-031-v001-v016",
+      "chapter": 31,
+      "verse_start": 1,
+      "verse_end": 16,
+      "title": "Hostility grows; God commands return, and Jacob explains his decision to his wives.",
+      "source_path": "source/genesis-chapters/31.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-031-v017-v024",
+      "chapter": 31,
+      "verse_start": 17,
+      "verse_end": 24,
+      "title": "The household departs, Rachel takes images, and God warns the pursuing Laban.",
+      "source_path": "source/genesis-chapters/31.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-031-v025-v042",
+      "chapter": 31,
+      "verse_start": 25,
+      "verse_end": 42,
+      "title": "Confrontation, a search, and Jacob's account of his labor.",
+      "source_path": "source/genesis-chapters/31.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-031-v043-v055",
+      "chapter": 31,
+      "verse_start": 43,
+      "verse_end": 55,
+      "title": "A covenant, witness heap, meal, and final separation.",
+      "source_path": "source/genesis-chapters/31.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-032-v001-v008",
+      "chapter": 32,
+      "verse_start": 1,
+      "verse_end": 8,
+      "title": "Angels meet Jacob; news of Esau creates fear and defensive planning.",
+      "source_path": "source/genesis-chapters/32.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-032-v009-v012",
+      "chapter": 32,
+      "verse_start": 9,
+      "verse_end": 12,
+      "title": "Jacob prays from God's promise and confesses his unworthiness.",
+      "source_path": "source/genesis-chapters/32.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-032-v013-v021",
+      "chapter": 32,
+      "verse_start": 13,
+      "verse_end": 21,
+      "title": "Livestock gifts are arranged to precede the family.",
+      "source_path": "source/genesis-chapters/32.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-032-v022-v023",
+      "chapter": 32,
+      "verse_start": 22,
+      "verse_end": 23,
+      "title": "The household crosses the Jabbok.",
+      "source_path": "source/genesis-chapters/32.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-032-v024-v032",
+      "chapter": 32,
+      "verse_start": 24,
+      "verse_end": 32,
+      "title": "Wrestling, blessing, a new name, and a lasting limp.",
+      "source_path": "source/genesis-chapters/32.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-033-v001-v007",
+      "chapter": 33,
+      "verse_start": 1,
+      "verse_end": 7,
+      "title": "Jacob approaches Esau, and the brothers embrace.",
+      "source_path": "source/genesis-chapters/33.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-033-v008-v011",
+      "chapter": 33,
+      "verse_start": 8,
+      "verse_end": 11,
+      "title": "Esau questions the gifts, and Jacob urges him to accept.",
+      "source_path": "source/genesis-chapters/33.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-033-v012-v016",
+      "chapter": 33,
+      "verse_start": 12,
+      "verse_end": 16,
+      "title": "The brothers discuss travel and separate peacefully.",
+      "source_path": "source/genesis-chapters/33.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-033-v017-v020",
+      "chapter": 33,
+      "verse_start": 17,
+      "verse_end": 20,
+      "title": "Jacob stops at Succoth, reaches the Shechem region, buys a field, and worships.",
+      "source_path": "source/genesis-chapters/33.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-034-v001-v007",
+      "chapter": 34,
+      "verse_start": 1,
+      "verse_end": 7,
+      "title": "Dinah is violated, and Jacob's sons learn what has happened.",
+      "source_path": "source/genesis-chapters/34.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-034-v008-v012",
+      "chapter": 34,
+      "verse_start": 8,
+      "verse_end": 12,
+      "title": "Hamor and Shechem propose marriage and economic integration.",
+      "source_path": "source/genesis-chapters/34.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-034-v013-v017",
+      "chapter": 34,
+      "verse_start": 13,
+      "verse_end": 17,
+      "title": "Jacob's sons answer deceitfully with a circumcision condition.",
+      "source_path": "source/genesis-chapters/34.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-034-v018-v024",
+      "chapter": 34,
+      "verse_start": 18,
+      "verse_end": 24,
+      "title": "Hamor and Shechem persuade the city's men to comply.",
+      "source_path": "source/genesis-chapters/34.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-034-v025-v029",
+      "chapter": 34,
+      "verse_start": 25,
+      "verse_end": 29,
+      "title": "Simeon and Levi massacre the males; the household plunders the city.",
+      "source_path": "source/genesis-chapters/34.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-034-v030-v031",
+      "chapter": 34,
+      "verse_start": 30,
+      "verse_end": 31,
+      "title": "Jacob fears retaliation, and the brothers defend their grievance.",
+      "source_path": "source/genesis-chapters/34.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-035-v001-v007",
+      "chapter": 35,
+      "verse_start": 1,
+      "verse_end": 7,
+      "title": "Jacob purifies his household and returns to Bethel.",
+      "source_path": "source/genesis-chapters/35.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-035-v008-v008",
+      "chapter": 35,
+      "verse_start": 8,
+      "verse_end": 8,
+      "title": "Deborah, Rebekah's nurse, dies.",
+      "source_path": "source/genesis-chapters/35.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-035-v009-v015",
+      "chapter": 35,
+      "verse_start": 9,
+      "verse_end": 15,
+      "title": "God reaffirms Israel's name, descendants, kings, and land.",
+      "source_path": "source/genesis-chapters/35.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-035-v016-v020",
+      "chapter": 35,
+      "verse_start": 16,
+      "verse_end": 20,
+      "title": "Rachel dies while giving birth to Benjamin.",
+      "source_path": "source/genesis-chapters/35.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-035-v021-v026",
+      "chapter": 35,
+      "verse_start": 21,
+      "verse_end": 26,
+      "title": "Reuben's offense and the completed list of twelve sons.",
+      "source_path": "source/genesis-chapters/35.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-035-v027-v029",
+      "chapter": 35,
+      "verse_start": 27,
+      "verse_end": 29,
+      "title": "Isaac's life closes, and Esau and Jacob bury him.",
+      "source_path": "source/genesis-chapters/35.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-036-v001-v008",
+      "chapter": 36,
+      "verse_start": 1,
+      "verse_end": 8,
+      "title": "Esau's household and separation from Jacob.",
+      "source_path": "source/genesis-chapters/36.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-036-v009-v014",
+      "chapter": 36,
+      "verse_start": 9,
+      "verse_end": 14,
+      "title": "The principal family branches descended from Esau.",
+      "source_path": "source/genesis-chapters/36.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-036-v015-v019",
+      "chapter": 36,
+      "verse_start": 15,
+      "verse_end": 19,
+      "title": "The chiefs of Esau's descendants.",
+      "source_path": "source/genesis-chapters/36.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-036-v020-v030",
+      "chapter": 36,
+      "verse_start": 20,
+      "verse_end": 30,
+      "title": "The Horite families and chiefs in Seir.",
+      "source_path": "source/genesis-chapters/36.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-036-v031-v039",
+      "chapter": 36,
+      "verse_start": 31,
+      "verse_end": 39,
+      "title": "The kings who ruled Edom before Israel's monarchy.",
+      "source_path": "source/genesis-chapters/36.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-036-v040-v043",
+      "chapter": 36,
+      "verse_start": 40,
+      "verse_end": 43,
+      "title": "A final territorial summary of Edom's chiefs.",
+      "source_path": "source/genesis-chapters/36.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-037-v001-v004",
+      "chapter": 37,
+      "verse_start": 1,
+      "verse_end": 4,
+      "title": "Joseph at seventeen, his father's favor, and his brothers' hatred.",
+      "source_path": "source/genesis-chapters/37.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-037-v005-v011",
+      "chapter": 37,
+      "verse_start": 5,
+      "verse_end": 11,
+      "title": "Two dreams disclose coming elevation.",
+      "source_path": "source/genesis-chapters/37.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-037-v012-v017",
+      "chapter": 37,
+      "verse_start": 12,
+      "verse_end": 17,
+      "title": "Jacob sends Joseph to find the brothers.",
+      "source_path": "source/genesis-chapters/37.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-037-v018-v028",
+      "chapter": 37,
+      "verse_start": 18,
+      "verse_end": 28,
+      "title": "The plot, Reuben's intervention, and Joseph's sale.",
+      "source_path": "source/genesis-chapters/37.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-037-v029-v036",
+      "chapter": 37,
+      "verse_start": 29,
+      "verse_end": 36,
+      "title": "Reuben's distress, the bloodied coat, and Jacob's grief.",
+      "source_path": "source/genesis-chapters/37.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-038-v001-v005",
+      "chapter": 38,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "Judah's marriage and three sons.",
+      "source_path": "source/genesis-chapters/38.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-038-v006-v011",
+      "chapter": 38,
+      "verse_start": 6,
+      "verse_end": 11,
+      "title": "Er and Onan die; Tamar is promised Shelah.",
+      "source_path": "source/genesis-chapters/38.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-038-v012-v023",
+      "chapter": 38,
+      "verse_start": 12,
+      "verse_end": 23,
+      "title": "Tamar's disguise and Judah's identifying pledge.",
+      "source_path": "source/genesis-chapters/38.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-038-v024-v026",
+      "chapter": 38,
+      "verse_start": 24,
+      "verse_end": 26,
+      "title": "The evidence exposes Judah, who acknowledges his fault.",
+      "source_path": "source/genesis-chapters/38.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-038-v027-v030",
+      "chapter": 38,
+      "verse_start": 27,
+      "verse_end": 30,
+      "title": "The birth of Pharez and Zarah.",
+      "source_path": "source/genesis-chapters/38.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-039-v001-v006",
+      "chapter": 39,
+      "verse_start": 1,
+      "verse_end": 6,
+      "title": "The LORD prospers Joseph in Potiphar's household.",
+      "source_path": "source/genesis-chapters/39.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-039-v007-v012",
+      "chapter": 39,
+      "verse_start": 7,
+      "verse_end": 12,
+      "title": "Joseph refuses repeated temptation and flees.",
+      "source_path": "source/genesis-chapters/39.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-039-v013-v020",
+      "chapter": 39,
+      "verse_start": 13,
+      "verse_end": 20,
+      "title": "A false accusation leads to imprisonment.",
+      "source_path": "source/genesis-chapters/39.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-039-v021-v023",
+      "chapter": 39,
+      "verse_start": 21,
+      "verse_end": 23,
+      "title": "The LORD remains with Joseph in prison.",
+      "source_path": "source/genesis-chapters/39.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-040-v001-v004",
+      "chapter": 40,
+      "verse_start": 1,
+      "verse_end": 4,
+      "title": "The royal butler and baker enter Joseph's care.",
+      "source_path": "source/genesis-chapters/40.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-040-v005-v008",
+      "chapter": 40,
+      "verse_start": 5,
+      "verse_end": 8,
+      "title": "Their dreams and Joseph's attribution of interpretation to God.",
+      "source_path": "source/genesis-chapters/40.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-040-v009-v015",
+      "chapter": 40,
+      "verse_start": 9,
+      "verse_end": 15,
+      "title": "The butler's restoration is predicted.",
+      "source_path": "source/genesis-chapters/40.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-040-v016-v019",
+      "chapter": 40,
+      "verse_start": 16,
+      "verse_end": 19,
+      "title": "The baker's execution is predicted.",
+      "source_path": "source/genesis-chapters/40.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-040-v020-v023",
+      "chapter": 40,
+      "verse_start": 20,
+      "verse_end": 23,
+      "title": "Both predictions are fulfilled, but Joseph is forgotten.",
+      "source_path": "source/genesis-chapters/40.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-041-v001-v008",
+      "chapter": 41,
+      "verse_start": 1,
+      "verse_end": 8,
+      "title": "Pharaoh's two dreams trouble the court.",
+      "source_path": "source/genesis-chapters/41.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-041-v009-v016",
+      "chapter": 41,
+      "verse_start": 9,
+      "verse_end": 16,
+      "title": "The butler remembers, and Joseph credits God.",
+      "source_path": "source/genesis-chapters/41.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-041-v017-v032",
+      "chapter": 41,
+      "verse_start": 17,
+      "verse_end": 32,
+      "title": "Joseph explains the coming plenty and famine.",
+      "source_path": "source/genesis-chapters/41.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-041-v033-v036",
+      "chapter": 41,
+      "verse_start": 33,
+      "verse_end": 36,
+      "title": "A practical storage plan follows the revelation.",
+      "source_path": "source/genesis-chapters/41.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-041-v037-v045",
+      "chapter": 41,
+      "verse_start": 37,
+      "verse_end": 45,
+      "title": "Pharaoh gives Joseph authority and an Egyptian household.",
+      "source_path": "source/genesis-chapters/41.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-041-v046-v052",
+      "chapter": 41,
+      "verse_start": 46,
+      "verse_end": 52,
+      "title": "The plentiful years and the birth of Joseph's sons.",
+      "source_path": "source/genesis-chapters/41.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-041-v053-v057",
+      "chapter": 41,
+      "verse_start": 53,
+      "verse_end": 57,
+      "title": "The famine begins as foretold.",
+      "source_path": "source/genesis-chapters/41.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-042-v001-v005",
+      "chapter": 42,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "Ten brothers travel to Egypt while Benjamin remains home.",
+      "source_path": "source/genesis-chapters/42.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-042-v006-v017",
+      "chapter": 42,
+      "verse_start": 6,
+      "verse_end": 17,
+      "title": "They bow before an unrecognized Joseph and are tested.",
+      "source_path": "source/genesis-chapters/42.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-042-v018-v024",
+      "chapter": 42,
+      "verse_start": 18,
+      "verse_end": 24,
+      "title": "Joseph changes the terms; the brothers confess their guilt.",
+      "source_path": "source/genesis-chapters/42.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-042-v025-v028",
+      "chapter": 42,
+      "verse_start": 25,
+      "verse_end": 28,
+      "title": "Food is supplied and money restored.",
+      "source_path": "source/genesis-chapters/42.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-042-v029-v038",
+      "chapter": 42,
+      "verse_start": 29,
+      "verse_end": 38,
+      "title": "The report alarms Jacob, who refuses to send Benjamin.",
+      "source_path": "source/genesis-chapters/42.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-043-v001-v010",
+      "chapter": 43,
+      "verse_start": 1,
+      "verse_end": 10,
+      "title": "The renewed need and Judah's pledge for Benjamin.",
+      "source_path": "source/genesis-chapters/43.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-043-v011-v014",
+      "chapter": 43,
+      "verse_start": 11,
+      "verse_end": 14,
+      "title": "Jacob sends gifts, repayment money, and a prayer.",
+      "source_path": "source/genesis-chapters/43.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-043-v015-v025",
+      "chapter": 43,
+      "verse_start": 15,
+      "verse_end": 25,
+      "title": "The brothers enter Joseph's house and Simeon is released.",
+      "source_path": "source/genesis-chapters/43.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-043-v026-v030",
+      "chapter": 43,
+      "verse_start": 26,
+      "verse_end": 30,
+      "title": "They bow, and Joseph sees Benjamin.",
+      "source_path": "source/genesis-chapters/43.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-043-v031-v034",
+      "chapter": 43,
+      "verse_start": 31,
+      "verse_end": 34,
+      "title": "A carefully arranged meal exposes new questions.",
+      "source_path": "source/genesis-chapters/43.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-044-v001-v005",
+      "chapter": 44,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "Joseph arranges the concealed cup and pursuit.",
+      "source_path": "source/genesis-chapters/44.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-044-v006-v013",
+      "chapter": 44,
+      "verse_start": 6,
+      "verse_end": 13,
+      "title": "The accusation, search, and discovery in Benjamin's sack.",
+      "source_path": "source/genesis-chapters/44.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-044-v014-v017",
+      "chapter": 44,
+      "verse_start": 14,
+      "verse_end": 17,
+      "title": "The brothers return, and Joseph offers to release all but Benjamin.",
+      "source_path": "source/genesis-chapters/44.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-044-v018-v029",
+      "chapter": 44,
+      "verse_start": 18,
+      "verse_end": 29,
+      "title": "Judah recounts the father's attachment and the journey.",
+      "source_path": "source/genesis-chapters/44.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-044-v030-v034",
+      "chapter": 44,
+      "verse_start": 30,
+      "verse_end": 34,
+      "title": "Judah offers himself in Benjamin's place.",
+      "source_path": "source/genesis-chapters/44.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-045-v001-v004",
+      "chapter": 45,
+      "verse_start": 1,
+      "verse_end": 4,
+      "title": "Joseph discloses his identity to the terrified brothers.",
+      "source_path": "source/genesis-chapters/45.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-045-v005-v008",
+      "chapter": 45,
+      "verse_start": 5,
+      "verse_end": 8,
+      "title": "He interprets his suffering through God's preserving purpose.",
+      "source_path": "source/genesis-chapters/45.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-045-v009-v015",
+      "chapter": 45,
+      "verse_start": 9,
+      "verse_end": 15,
+      "title": "The remaining famine and promised family provision.",
+      "source_path": "source/genesis-chapters/45.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-045-v016-v020",
+      "chapter": 45,
+      "verse_start": 16,
+      "verse_end": 20,
+      "title": "Pharaoh promises a place and supplies transport.",
+      "source_path": "source/genesis-chapters/45.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-045-v021-v024",
+      "chapter": 45,
+      "verse_start": 21,
+      "verse_end": 24,
+      "title": "Gifts, provisions, and a warning against quarreling.",
+      "source_path": "source/genesis-chapters/45.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-045-v025-v028",
+      "chapter": 45,
+      "verse_start": 25,
+      "verse_end": 28,
+      "title": "Jacob hears that Joseph lives and resolves to go.",
+      "source_path": "source/genesis-chapters/45.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-046-v001-v004",
+      "chapter": 46,
+      "verse_start": 1,
+      "verse_end": 4,
+      "title": "At Beersheba God promises presence, growth, return, and Joseph's attendance.",
+      "source_path": "source/genesis-chapters/46.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-046-v005-v007",
+      "chapter": 46,
+      "verse_start": 5,
+      "verse_end": 7,
+      "title": "The whole household begins the move.",
+      "source_path": "source/genesis-chapters/46.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-046-v008-v025",
+      "chapter": 46,
+      "verse_start": 8,
+      "verse_end": 25,
+      "title": "The family is listed by its maternal branches.",
+      "source_path": "source/genesis-chapters/46.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-046-v026-v027",
+      "chapter": 46,
+      "verse_start": 26,
+      "verse_end": 27,
+      "title": "The numbers distinguish travelers and the larger household.",
+      "source_path": "source/genesis-chapters/46.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-046-v028-v030",
+      "chapter": 46,
+      "verse_start": 28,
+      "verse_end": 30,
+      "title": "Judah leads the way, and father and son meet.",
+      "source_path": "source/genesis-chapters/46.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-046-v031-v034",
+      "chapter": 46,
+      "verse_start": 31,
+      "verse_end": 34,
+      "title": "Joseph prepares the family for Pharaoh's questions.",
+      "source_path": "source/genesis-chapters/46.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-047-v001-v006",
+      "chapter": 47,
+      "verse_start": 1,
+      "verse_end": 6,
+      "title": "Pharaoh receives the brothers and authorizes Goshen.",
+      "source_path": "source/genesis-chapters/47.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-047-v007-v012",
+      "chapter": 47,
+      "verse_start": 7,
+      "verse_end": 12,
+      "title": "Jacob blesses Pharaoh and Joseph provides for the household.",
+      "source_path": "source/genesis-chapters/47.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-047-v013-v022",
+      "chapter": 47,
+      "verse_start": 13,
+      "verse_end": 22,
+      "title": "The famine transforms Egyptian ownership.",
+      "source_path": "source/genesis-chapters/47.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-047-v023-v026",
+      "chapter": 47,
+      "verse_start": 23,
+      "verse_end": 26,
+      "title": "Seed and a continuing fifth-part levy.",
+      "source_path": "source/genesis-chapters/47.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-047-v027-v028",
+      "chapter": 47,
+      "verse_start": 27,
+      "verse_end": 28,
+      "title": "Israel multiplies and Jacob's years are counted.",
+      "source_path": "source/genesis-chapters/47.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-047-v029-v031",
+      "chapter": 47,
+      "verse_start": 29,
+      "verse_end": 31,
+      "title": "Jacob secures the oath to bury him in Canaan.",
+      "source_path": "source/genesis-chapters/47.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-048-v001-v007",
+      "chapter": 48,
+      "verse_start": 1,
+      "verse_end": 7,
+      "title": "Jacob recalls the covenant and adopts Joseph's sons.",
+      "source_path": "source/genesis-chapters/48.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-048-v008-v014",
+      "chapter": 48,
+      "verse_start": 8,
+      "verse_end": 14,
+      "title": "Joseph presents the boys, and Jacob crosses his hands.",
+      "source_path": "source/genesis-chapters/48.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-048-v015-v016",
+      "chapter": 48,
+      "verse_start": 15,
+      "verse_end": 16,
+      "title": "Jacob invokes the God who shepherded and redeemed him.",
+      "source_path": "source/genesis-chapters/48.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-048-v017-v020",
+      "chapter": 48,
+      "verse_start": 17,
+      "verse_end": 20,
+      "title": "The younger son's greater future is deliberately announced.",
+      "source_path": "source/genesis-chapters/48.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-048-v021-v022",
+      "chapter": 48,
+      "verse_start": 21,
+      "verse_end": 22,
+      "title": "God's presence, return to the land, and Joseph's extra portion.",
+      "source_path": "source/genesis-chapters/48.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-049-v001-v002",
+      "chapter": 49,
+      "verse_start": 1,
+      "verse_end": 2,
+      "title": "Jacob gathers the sons to announce their future.",
+      "source_path": "source/genesis-chapters/49.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-049-v003-v007",
+      "chapter": 49,
+      "verse_start": 3,
+      "verse_end": 7,
+      "title": "Reuben, Simeon, and Levi: lost preeminence and scattering.",
+      "source_path": "source/genesis-chapters/49.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-049-v008-v012",
+      "chapter": 49,
+      "verse_start": 8,
+      "verse_end": 12,
+      "title": "Judah: praise, lion, scepter, and abundance.",
+      "source_path": "source/genesis-chapters/49.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-049-v013-v021",
+      "chapter": 49,
+      "verse_start": 13,
+      "verse_end": 21,
+      "title": "Zebulun through Naphtali, with Jacob's prayer for salvation.",
+      "source_path": "source/genesis-chapters/49.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-049-v022-v026",
+      "chapter": 49,
+      "verse_start": 22,
+      "verse_end": 26,
+      "title": "Joseph: fruitfulness, conflict, divine strength, and blessing.",
+      "source_path": "source/genesis-chapters/49.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-049-v027-v028",
+      "chapter": 49,
+      "verse_start": 27,
+      "verse_end": 28,
+      "title": "Benjamin and the concluding identification of the twelve tribes.",
+      "source_path": "source/genesis-chapters/49.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-049-v029-v033",
+      "chapter": 49,
+      "verse_start": 29,
+      "verse_end": 33,
+      "title": "Burial instructions and Jacob's death.",
+      "source_path": "source/genesis-chapters/49.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-050-v001-v003",
+      "chapter": 50,
+      "verse_start": 1,
+      "verse_end": 3,
+      "title": "Joseph mourns and arranges Jacob's embalming.",
+      "source_path": "source/genesis-chapters/50.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-050-v004-v014",
+      "chapter": 50,
+      "verse_start": 4,
+      "verse_end": 14,
+      "title": "The oath is honored through burial in Canaan.",
+      "source_path": "source/genesis-chapters/50.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-050-v015-v021",
+      "chapter": 50,
+      "verse_start": 15,
+      "verse_end": 21,
+      "title": "The brothers fear retaliation, and Joseph renews reassurance.",
+      "source_path": "source/genesis-chapters/50.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-050-v022-v023",
+      "chapter": 50,
+      "verse_start": 22,
+      "verse_end": 23,
+      "title": "Joseph's long life and descendants.",
+      "source_path": "source/genesis-chapters/50.md",
+      "status": "not_queued"
+    },
+    {
+      "id": "genesis-050-v024-v026",
+      "chapter": 50,
+      "verse_start": 24,
+      "verse_end": 26,
+      "title": "God's future visitation and the oath concerning Joseph's bones.",
+      "source_path": "source/genesis-chapters/50.md",
+      "status": "not_queued"
+    }
+  ]
+}

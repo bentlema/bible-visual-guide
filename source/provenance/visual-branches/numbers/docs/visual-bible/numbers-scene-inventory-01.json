@@ -1,0 +1,781 @@
+{
+  "status": "Recovery checkpoint only; not an active gallery manifest or authoritative replacement for unavailable catalog.",
+  "book": "Numbers",
+  "number": 4,
+  "chapter_count": 36,
+  "source_ref": "c98ab70e96202522ba22666b25b8ba21bd7fd738",
+  "starting_main": "d2ef71571dc5bf07f939b77b6b4346dbd3c9dcc1",
+  "corpus": {
+    "path": "source/data/TEXT-PCE.txt",
+    "git_blob": "6d599524ddd617893056b37e66894ac87430d06d",
+    "expected_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "verses": 1288,
+    "chapter_verse_counts": [
+      54,
+      34,
+      51,
+      49,
+      31,
+      27,
+      89,
+      26,
+      23,
+      36,
+      35,
+      16,
+      33,
+      45,
+      41,
+      50,
+      13,
+      32,
+      22,
+      29,
+      35,
+      41,
+      30,
+      25,
+      18,
+      65,
+      23,
+      31,
+      40,
+      16,
+      54,
+      42,
+      56,
+      29,
+      34,
+      13
+    ]
+  },
+  "mapping": {
+    "sections": 69,
+    "chapters": 8,
+    "verses": 361,
+    "validation": "Parsed exact Reading map rows from pinned source; all eight partitions contiguous, nonoverlapping, exact chapter endpoints against extracted Nu verse counts.",
+    "stable_ids": "Do not use range keys as established IDs; reconcile against recovered collection before registering.",
+    "unmapped_chapters": "9–36"
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "verses": 54,
+      "reading_map_source": "source/numbers-chapters/01.md",
+      "source_blob": "9cda7f47caff4beb66f33430dba1b00bec567d9a",
+      "sections": [
+        {
+          "range_key": "Numbers 1:1-4",
+          "start": 1,
+          "end": 4,
+          "title": "The LORD orders a census of men eligible for war and appoints its leaders.",
+          "stable_section_id": null,
+          "status": "local_producer_reviewed_candidate_pending_publication",
+          "candidate": "numbers-001-v001-v004"
+        },
+        {
+          "range_key": "Numbers 1:5-16",
+          "start": 5,
+          "end": 16,
+          "title": "Twelve named tribal representatives assist Moses and Aaron.",
+          "stable_section_id": null,
+          "status": "existing_painting_reuse_checked_pending_registration",
+          "reuse": {
+            "id": "numbers-01",
+            "blob": "38da4e549753f51764c95d4f644330511e8cda47",
+            "sha256": "4d913b11e64f99bd5505f747d75f36781b0baabd503f01cb0017471afad6b43e",
+            "reason": "Moses and Aaron addressing adult tribal representatives; not an exact portrait or figure count.",
+            "path": "assets/paintings/numbers-01.jpg",
+            "source_ref": "c98ab70e96202522ba22666b25b8ba21bd7fd738",
+            "sha256_source": "existing review record; current bytes visually inspected, Git blob identity recorded"
+          }
+        },
+        {
+          "range_key": "Numbers 1:17-19",
+          "start": 17,
+          "end": 19,
+          "title": "The congregation assembles and declares family descent as commanded.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 1:20-43",
+          "start": 20,
+          "end": 43,
+          "title": "The twelve military contingents are counted tribe by tribe.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 1:44-46",
+          "start": 44,
+          "end": 46,
+          "title": "The census records a total of 603,550 eligible men.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 1:47-53",
+          "start": 47,
+          "end": 53,
+          "title": "Levi receives a different charge: guarding, carrying, and serving the tabernacle.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 1:54-54",
+          "start": 54,
+          "end": 54,
+          "title": "Israel obeys the LORD's instructions.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "verses": 34,
+      "reading_map_source": "source/numbers-chapters/02.md",
+      "source_blob": "ba0e7d43f0ed1c929fb4526ef1c75cc8cd32a7a8",
+      "sections": [
+        {
+          "range_key": "Numbers 2:1-2",
+          "start": 1,
+          "end": 2,
+          "title": "Every household camps by its standard around the tabernacle.",
+          "stable_section_id": null,
+          "status": "existing_painting_reuse_checked_pending_registration",
+          "reuse": {
+            "id": "numbers-02",
+            "blob": "496d907c7bc2421f689067dfc45550dab3a05be0",
+            "sha256": "03f719ef8da617ec9b1f72299f7d520f252f6125fe1808b4c8deb42611196cc2",
+            "reason": "Camp groups by plain standards at a distance around the sanctuary; not a precise layout.",
+            "path": "assets/paintings/numbers-02.jpg",
+            "source_ref": "c98ab70e96202522ba22666b25b8ba21bd7fd738",
+            "sha256_source": "existing review record; current bytes visually inspected, Git blob identity recorded"
+          }
+        },
+        {
+          "range_key": "Numbers 2:3-9",
+          "start": 3,
+          "end": 9,
+          "title": "Judah, Issachar, and Zebulun camp east and set out first.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 2:10-16",
+          "start": 10,
+          "end": 16,
+          "title": "Reuben, Simeon, and Gad camp south and move second.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 2:17-17",
+          "start": 17,
+          "end": 17,
+          "title": "The tabernacle and Levitical camp occupy the midst.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 2:18-24",
+          "start": 18,
+          "end": 24,
+          "title": "Ephraim, Manasseh, and Benjamin camp west and move third.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 2:25-31",
+          "start": 25,
+          "end": 31,
+          "title": "Dan, Asher, and Naphtali camp north and move last.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 2:32-34",
+          "start": 32,
+          "end": 34,
+          "title": "The totals are confirmed, Levi remains distinct, and Israel obeys.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verses": 51,
+      "reading_map_source": "source/numbers-chapters/03.md",
+      "source_blob": "7e526d605c13b71ada9dbead979b503f18e47955",
+      "sections": [
+        {
+          "range_key": "Numbers 3:1-4",
+          "start": 1,
+          "end": 4,
+          "title": "Aaron's priestly family is identified, including the deaths of Nadab and Abihu.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 3:5-10",
+          "start": 5,
+          "end": 10,
+          "title": "The Levites are assigned to assist Aaron while the priesthood remains distinct.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 3:11-13",
+          "start": 11,
+          "end": 13,
+          "title": "The LORD takes the Levites in place of Israel's firstborn.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 3:14-20",
+          "start": 14,
+          "end": 20,
+          "title": "Levi's males from one month old are counted by their three main families.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 3:21-26",
+          "start": 21,
+          "end": 26,
+          "title": "Gershon's families camp west and care for the tent fabrics and related hangings.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 3:27-32",
+          "start": 27,
+          "end": 32,
+          "title": "Kohath's families camp south and receive the sanctuary vessels; Eleazar oversees the chiefs.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 3:33-37",
+          "start": 33,
+          "end": 37,
+          "title": "Merari's families camp north and care for the supporting structure and related equipment.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 3:38-39",
+          "start": 38,
+          "end": 39,
+          "title": "Moses and Aaron's household camp east; the stated Levitical total is 22,000.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 3:40-43",
+          "start": 40,
+          "end": 43,
+          "title": "Israel's firstborn males are counted: 22,273.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 3:44-48",
+          "start": 44,
+          "end": 48,
+          "title": "The 273 above the stated Levitical total require redemption money.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 3:49-51",
+          "start": 49,
+          "end": 51,
+          "title": "Moses collects and transfers 1,365 shekels as commanded.",
+          "stable_section_id": null,
+          "status": "existing_painting_reuse_checked_pending_registration",
+          "reuse": {
+            "id": "numbers-03",
+            "blob": "c022dbf1217e38aa1207ab97c8374e43d51de66a",
+            "sha256": "61d7ef60140d4eb04eed68c299ae58a16ed03dc697ba95f998ba27e76ebcd7d0",
+            "reason": "Moses transfers redemption silver to Aaron and sons; the picture cannot certify the quantity.",
+            "path": "assets/paintings/numbers-03.jpg",
+            "source_ref": "c98ab70e96202522ba22666b25b8ba21bd7fd738",
+            "sha256_source": "existing review record; current bytes visually inspected, Git blob identity recorded"
+          }
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "verses": 49,
+      "reading_map_source": "source/numbers-chapters/04.md",
+      "source_blob": "283d8b341b7befbf9c6e281310899a02d84475ed",
+      "sections": [
+        {
+          "range_key": "Numbers 4:1-4",
+          "start": 1,
+          "end": 4,
+          "title": "Kohath's service census counts men from thirty to fifty for the most holy things.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 4:5-14",
+          "start": 5,
+          "end": 14,
+          "title": "Aaron and his sons cover the holy furniture and equipment before transport.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 4:15-20",
+          "start": 15,
+          "end": 20,
+          "title": "Kohath carries the prepared burdens under safeguards intended to preserve life; Eleazar oversees the charge.",
+          "stable_section_id": null,
+          "status": "existing_painting_reuse_checked_pending_registration",
+          "reuse": {
+            "id": "numbers-04",
+            "blob": "5ccbe37b23d098201f84b81c89ea3ef101a0dc85",
+            "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06",
+            "reason": "Kohathites carry covered ark by staves under priestly direction after covering; no touching or unveiling.",
+            "path": "assets/paintings/numbers-04.jpg",
+            "source_ref": "c98ab70e96202522ba22666b25b8ba21bd7fd738",
+            "sha256_source": "existing review record; current bytes visually inspected, Git blob identity recorded"
+          }
+        },
+        {
+          "range_key": "Numbers 4:21-28",
+          "start": 21,
+          "end": 28,
+          "title": "Gershon's service concerns tent fabrics and hangings under Ithamar's supervision.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 4:29-33",
+          "start": 29,
+          "end": 33,
+          "title": "Merari's service concerns the supporting structure and fittings, assigned by name under Ithamar.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 4:34-37",
+          "start": 34,
+          "end": 37,
+          "title": "The Kohathite service census records 2,750 men.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 4:38-41",
+          "start": 38,
+          "end": 41,
+          "title": "The Gershonite service census records 2,630 men.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 4:42-45",
+          "start": 42,
+          "end": 45,
+          "title": "The Merarite service census records 3,200 men.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 4:46-49",
+          "start": 46,
+          "end": 49,
+          "title": "The total of 8,580 is assigned by service and burden according to the LORD's command.",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "verses": 31,
+      "reading_map_source": "source/numbers-chapters/05.md",
+      "source_blob": "7e8e859c60543d70cdf98b90885d8c5149eca838",
+      "sections": [
+        {
+          "range_key": "Numbers 5:1-4",
+          "start": 1,
+          "end": 4,
+          "title": "The LORD's presence requires a clean camp",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 5:5-8",
+          "start": 5,
+          "end": 8,
+          "title": "Confession, restitution, and atonement for trespass",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 5:9-10",
+          "start": 9,
+          "end": 10,
+          "title": "Holy gifts and the priest's portion",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 5:11-15",
+          "start": 11,
+          "end": 15,
+          "title": "An unresolved accusation and the jealousy offering",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 5:16-22",
+          "start": 16,
+          "end": 22,
+          "title": "The woman stands before the LORD under a conditional oath",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 5:23-28",
+          "start": 23,
+          "end": 28,
+          "title": "The prescribed rite and its contrasting outcomes",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 5:29-31",
+          "start": 29,
+          "end": 31,
+          "title": "The law's concluding statement of responsibility",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "verses": 27,
+      "reading_map_source": "source/numbers-chapters/06.md",
+      "source_blob": "e538244430328c8eb68d2b2dbb2a4669e9c74676",
+      "sections": [
+        {
+          "range_key": "Numbers 6:1-8",
+          "start": 1,
+          "end": 8,
+          "title": "A voluntary Nazarite vow and its three boundaries",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 6:9-12",
+          "start": 9,
+          "end": 12,
+          "title": "Sudden defilement, purification, and a renewed beginning",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 6:13-17",
+          "start": 13,
+          "end": 17,
+          "title": "Offerings at the completion of the appointed days",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 6:18-21",
+          "start": 18,
+          "end": 21,
+          "title": "The hair, the priest's portion, and the completed vow",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 6:22-27",
+          "start": 22,
+          "end": 27,
+          "title": "The LORD gives his name and blessing to Israel",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "verses": 89,
+      "reading_map_source": "source/numbers-chapters/07.md",
+      "source_blob": "bbe23293c88b0f5301365fc24436e3fe1a82a8d3",
+      "sections": [
+        {
+          "range_key": "Numbers 7:1-3",
+          "start": 1,
+          "end": 3,
+          "title": "The dedication setting and the leaders' transport gifts",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:4-9",
+          "start": 4,
+          "end": 9,
+          "title": "Wagons distributed according to Levitical service",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:10-11",
+          "start": 10,
+          "end": 11,
+          "title": "Each leader receives a day for his offering",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:12-17",
+          "start": 12,
+          "end": 17,
+          "title": "Judah's offering on the first day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:18-23",
+          "start": 18,
+          "end": 23,
+          "title": "Issachar's offering on the second day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:24-29",
+          "start": 24,
+          "end": 29,
+          "title": "Zebulun's offering on the third day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:30-35",
+          "start": 30,
+          "end": 35,
+          "title": "Reuben's offering on the fourth day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:36-41",
+          "start": 36,
+          "end": 41,
+          "title": "Simeon's offering on the fifth day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:42-47",
+          "start": 42,
+          "end": 47,
+          "title": "Gad's offering on the sixth day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:48-53",
+          "start": 48,
+          "end": 53,
+          "title": "Ephraim's offering on the seventh day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:54-59",
+          "start": 54,
+          "end": 59,
+          "title": "Manasseh's offering on the eighth day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:60-65",
+          "start": 60,
+          "end": 65,
+          "title": "Benjamin's offering on the ninth day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:66-71",
+          "start": 66,
+          "end": 71,
+          "title": "Dan's offering on the tenth day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:72-77",
+          "start": 72,
+          "end": 77,
+          "title": "Asher's offering on the eleventh day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:78-83",
+          "start": 78,
+          "end": 83,
+          "title": "Naphtali's offering on the twelfth day",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:84-88",
+          "start": 84,
+          "end": 88,
+          "title": "The combined dedication gifts",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 7:89-89",
+          "start": 89,
+          "end": 89,
+          "title": "Moses hears the voice from above the mercy seat",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "verses": 26,
+      "reading_map_source": "source/numbers-chapters/08.md",
+      "source_blob": "6af237bb5adf51bf6d6d4c856fc9d8ce391da2ad",
+      "sections": [
+        {
+          "range_key": "Numbers 8:1-4",
+          "start": 1,
+          "end": 4,
+          "title": "Aaron lights the lamps according to the revealed pattern",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 8:5-8",
+          "start": 5,
+          "end": 8,
+          "title": "The Levites are cleansed and their offerings prepared",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 8:9-13",
+          "start": 9,
+          "end": 13,
+          "title": "Israel presents the Levites, and atonement is made",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 8:14-19",
+          "start": 14,
+          "end": 19,
+          "title": "The LORD claims the Levites in place of Israel's firstborn",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 8:20-22",
+          "start": 20,
+          "end": 22,
+          "title": "The commanded cleansing and entry into service are carried out",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        },
+        {
+          "range_key": "Numbers 8:23-26",
+          "start": 23,
+          "end": 26,
+          "title": "Entry, cessation of the stated work, and continuing assistance",
+          "stable_section_id": null,
+          "status": "missing_painting"
+        }
+      ]
+    }
+  ],
+  "artwork": {
+    "chapter_openings_existing": 4,
+    "chapter_openings_required": 36,
+    "existing_reuse_checked": 4,
+    "new_locally_reviewed": 1,
+    "new_remote_binary_files": 0,
+    "independent_new_review_pending": 1,
+    "rejected_variants": 2,
+    "local_candidate": {
+      "id": "numbers-001-v001-v004",
+      "title": "The census command at Sinai",
+      "reference": "Numbers 1:1–4",
+      "caption": "Moses receives the LORD’s census command in the tabernacle at Sinai; posture, furnishings and appearance are illustrative.",
+      "alt": "Gray-haired Moses kneels inside a fabric tent looking upward, with sunlit camp and mountains beyond.",
+      "limits": "No bodily depiction of the LORD; sanctuary configuration, clothing, posture and setting are artistic evocation.",
+      "generation_id": "1ba39de1-8813-441a-93e7-e9e238f14f60",
+      "intended_brief": "Moses receiving the census command within the tabernacle, before the assembly, in the established parchment watercolor style, without depicting the LORD bodily or inventing exact sanctuary arrangement.",
+      "exact_internal_prompt": null,
+      "prompt_note": "Tool reported empty prompt metadata. Intended brief and tool-returned description retained in checkpoint bundle, not represented as hidden prompt.",
+      "original": {
+        "path": "assets/visual-bible/originals/numbers-001-v001-v004.png",
+        "sha256": "0b47a4bd137c47298a261b96ea312b990277541b49bb1eae9a154f26e1173a2d",
+        "bytes": 3465000,
+        "dimensions": [
+          1672,
+          941
+        ],
+        "git_blob_sha1": "91aa681950628635f39a613ff4b18223d7ff972a"
+      },
+      "view": {
+        "path": "assets/visual-bible/paintings/numbers-001-v001-v004.jpg",
+        "sha256": "f33a1c2f22d0fbee387deeba593d5843ea42461507006d8aa30b1594ed88e380",
+        "bytes": 702440,
+        "dimensions": [
+          1672,
+          941
+        ],
+        "git_blob_sha1": "18742041b60aec585e3afcca14f12928bd7ef0fd",
+        "conversion": "RGB JPEG quality 90, 4:4:4, optimized, no resize/crop/retouch"
+      },
+      "review": "Producer actual visual inspection against exact passage and accepted reference images. Not independently reviewed. Binary not on GitHub."
+    },
+    "rejected": [
+      {
+        "gen_id": "6ba60bc7-de9e-4c76-bb8f-f182e397842f",
+        "intended": "Numbers 1:17–19",
+        "reason": "Camp overlook instead of pedigrees",
+        "sha256": "d527ba482490437ff6a1eaa8597299919435e5475e75999efad6d242fbdd3aeb"
+      },
+      {
+        "gen_id": "bc71dd98-20f2-4622-88e0-dffd9a3a0895",
+        "intended": "Numbers 1:17–19",
+        "reason": "Montage of multiple scenes instead of individual requested painting",
+        "sha256": "5c24f5e8f6e40ce4d93f38a857c5d061f1cf86ce9c717ab2ce63dea29a2e86af"
+      }
+    ]
+  },
+  "archive": {
+    "name": "Visual-Bible-Numbers-checkpoint-01.zip",
+    "bytes": 11835385,
+    "sha256": "4305b6a3558e18ee8906b501e619d30e179ae69c6a9a61e3d8b9266394cbe47b",
+    "members": 6,
+    "verification": "Local archive created, saved to user Library, restored byte-for-byte and ZIP CRC verified. No claim of Git binary publication."
+  },
+  "next_missing": "Numbers 1:17–19",
+  "integration": "Recover full existing gallery and catalog from actual collection before registering; reconcile stable IDs and candidate file collisions. Coordinator owns shared catalogs, rebuild, and generated HTML. No new gallery or manifest activation."
+}

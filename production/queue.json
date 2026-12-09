@@ -1,0 +1,121 @@
+{
+  "schema_version": 1,
+  "repository": "bentlema/bible-visual-guide",
+  "control": {
+    "enabled": true,
+    "mode": "pilot",
+    "allowed_scene_ids": [
+      "genesis-005-v018-v024",
+      "genesis-005-v025-v027",
+      "genesis-005-v028-v032"
+    ],
+    "max_generation_calls_total": 3,
+    "max_generation_calls_per_run": 2,
+    "max_generation_calls_per_day": 3,
+    "daily_timezone": "America/Boise",
+    "stop_after_pilot": true,
+    "owner_direction": "Pause after the three-painting pilot to review quality and usage."
+  },
+  "scenes": [
+    {
+      "id": "genesis-005-v018-v024",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse_start": 18,
+      "verse_end": 24,
+      "passage": "Genesis 5:18–24",
+      "title": "Enoch walked with God",
+      "status": "pending",
+      "priority": 10,
+      "brief_path": "production/scenes/genesis-005-v018-v024.md",
+      "prompt_path": "production/prompts/genesis-005-v018-v024.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg",
+        "assets/paintings/exodus-03.jpg"
+      ],
+      "attempts": [],
+      "artifacts": [],
+      "review": null,
+      "interpretive_limits": "A mature man in plain ancient earth-toned clothing walks peacefully along a quiet path through a cultivated valley, turned toward gentle luminous dawn. The landscape and body language evoke sustained faithful fellowship with God. No visible divine body, angel, stairway, chariot, wings, levitation or specific mechanism of translation. Illustrate the stated walking with God, while leaving how God took Enoch undefined. Do not portray his death. Human appearance, clothing, terrain and time of day are artistic choices, not documented likenesses.",
+      "caption": "Enoch walked with God — Genesis 5:18–24. Artistic illustration; appearances and setting are not specified by the passage."
+    },
+    {
+      "id": "genesis-005-v025-v027",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse_start": 25,
+      "verse_end": 27,
+      "passage": "Genesis 5:25–27",
+      "title": "Methuselah and the passing generations",
+      "status": "pending",
+      "priority": 20,
+      "brief_path": "production/scenes/genesis-005-v025-v027.md",
+      "prompt_path": "production/prompts/genesis-005-v025-v027.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg",
+        "assets/paintings/exodus-03.jpg"
+      ],
+      "attempts": [],
+      "artifacts": [],
+      "review": null,
+      "interpretive_limits": "An elderly patriarch seated in the shade of a broad tree in a modest ancient farming settlement, with a younger adult family member and children nearby, conveying a long life across generations. Their exact faces, ages and gathering are illustrative. Use natural, restrained detail rather than supernatural aging. No flood, drowning, funeral at sea, date inscription or invented cause of death. Genesis gives Methuselah 969 years and says he died; it does not identify his cause of death.",
+      "caption": "Methuselah and the passing generations — Genesis 5:25–27. Artistic illustration; appearances and setting are not specified by the passage."
+    },
+    {
+      "id": "genesis-005-v028-v032",
+      "book": "Genesis",
+      "chapter": 5,
+      "verse_start": 28,
+      "verse_end": 32,
+      "passage": "Genesis 5:28–32",
+      "title": "Lamech names Noah in hope of comfort",
+      "status": "pending",
+      "priority": 30,
+      "brief_path": "production/scenes/genesis-005-v028-v032.md",
+      "prompt_path": "production/prompts/genesis-005-v028-v032.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg",
+        "assets/paintings/exodus-03.jpg"
+      ],
+      "attempts": [],
+      "artifacts": [],
+      "review": null,
+      "interpretive_limits": "A father gently holds his newborn son near the entrance of a modest ancient dwelling, with the mother resting nearby and tilled earth visible beyond. The family and worked soil evoke Lamech naming Noah in hope of comfort concerning toil and the cursed ground. This is an illustrative birth and naming scene; do not show an ark, flood, rainbow, crucifix or future adult sons as contemporaries at the birth. Avoid implying Noah removes the whole curse. Faces, dwelling and exact gestures are artistic choices.",
+      "caption": "Lamech names Noah in hope of comfort — Genesis 5:28–32. Artistic illustration; appearances and setting are not specified by the passage."
+    },
+    {
+      "id": "genesis-006-v001-v004",
+      "book": "Genesis",
+      "chapter": 6,
+      "verse_start": 1,
+      "verse_end": 4,
+      "passage": "Genesis 6:1–4",
+      "title": "Human multiplication and the sons of God",
+      "status": "pending",
+      "priority": 40,
+      "brief_path": "production/scenes/genesis-006-v001-v004.md",
+      "prompt_path": "production/prompts/genesis-006-v001-v004.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg",
+        "assets/paintings/exodus-03.jpg"
+      ],
+      "attempts": [],
+      "artifacts": [],
+      "review": null,
+      "interpretive_limits": "Continuation checkpoint only: select this next unfinished passage after the pilot, but do not generate it during the three-call pilot. Before any later generation, review the source study for the preferred angelic interpretation and its stated uncertainties. Do not depict sexual activity, invented giant anatomy, demon biology or speculative mechanisms as facts. A future reviewed brief must specify how this difficult passage is represented.",
+      "caption": "Human multiplication and the sons of God — Genesis 6:1–4. Artistic illustration; appearances and setting are not specified by the passage."
+    }
+  ],
+  "runs": [],
+  "source_integrity": {
+    "source/data/TEXT-PCE.txt": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  }
+}

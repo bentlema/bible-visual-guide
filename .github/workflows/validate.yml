@@ -1,0 +1,22 @@
+name: Validate Visual Bible
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, pinned during setup
+      - name: Test queue transitions and recovery
+        run: python3 -m unittest discover -s tests -v
+      - name: Validate scene queue
+        run: python3 scripts/queue.py validate
+      - name: Check generated offline gallery
+        run: python3 scripts/build_gallery.py --check
+      - name: Verify preserved assets and Scripture
+        run: python3 scripts/verify_collection.py

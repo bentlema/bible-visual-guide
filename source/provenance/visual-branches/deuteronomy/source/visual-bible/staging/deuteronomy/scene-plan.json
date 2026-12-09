@@ -1,0 +1,763 @@
+{
+  "book": "Deuteronomy",
+  "book_number": 5,
+  "slug": "deuteronomy",
+  "chapter_count": 34,
+  "chapter_verse_counts": [
+    46,
+    37,
+    29,
+    49,
+    33,
+    25,
+    26,
+    20,
+    29,
+    22,
+    32,
+    32,
+    18,
+    29,
+    23,
+    22,
+    20,
+    22,
+    21,
+    20,
+    23,
+    30,
+    25,
+    22,
+    19,
+    19,
+    26,
+    68,
+    29,
+    20,
+    30,
+    52,
+    29,
+    12
+  ],
+  "scope": "Exact published reading-map rows for 1–8; primary partitions structurally checked against verse counts from actual PCE corpus. Chapters 9–34 not mapped in this checkpoint. Existing catalog IDs not accessible; range IDs are provisional, not replacements.",
+  "source_corpus": {
+    "path": "source/data/TEXT-PCE.txt",
+    "git_blob": "6d599524ddd617893056b37e66894ac87430d06d",
+    "published_required_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "fresh_sha256_recalculation": false,
+    "scope": "Fetched Windows-1252 bytes via base64; checked chapter counts; manually read all 46 verses of chapter 1 plus 2:1–7, 3:23–29, 4:9–14. Other maps transcribed from published source; not a new full editorial passage audit."
+  },
+  "chapters": [
+    {
+      "chapter": 1,
+      "verse_count": 46,
+      "reading_map": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/deuteronomy-chapters/01.md",
+        "blob": "7ebfe8b6142c6cb313f8f0b4053a265dba5062f5"
+      },
+      "opening_artwork_id": "deuteronomy-01",
+      "sections": [
+        {
+          "provisional_id": "deuteronomy-001-v001-v005",
+          "chapter": 1,
+          "verse_start": 1,
+          "verse_end": 5,
+          "title": "Moses addresses Israel in Moab in the fortieth year.",
+          "division": "primary",
+          "artwork_id": "deuteronomy-01",
+          "review_status": "passage-specific producer inspection; see artwork record"
+        },
+        {
+          "provisional_id": "deuteronomy-001-v006-v008",
+          "chapter": 1,
+          "verse_start": 6,
+          "verse_end": 8,
+          "title": "The command to leave Horeb rests on the oath to the fathers.",
+          "division": "primary",
+          "artwork_id": "deuteronomy-001-v006-v008",
+          "review_status": "passage-specific producer inspection; see artwork record"
+        },
+        {
+          "provisional_id": "deuteronomy-001-v009-v018",
+          "chapter": 1,
+          "verse_start": 9,
+          "verse_end": 18,
+          "title": "A numerous people needs wise leaders and impartial judges.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-001-v019-v025",
+          "chapter": 1,
+          "verse_start": 19,
+          "verse_end": 25,
+          "title": "Israel reaches Kadesh and sends twelve men to examine the land.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-001-v026-v033",
+          "chapter": 1,
+          "verse_start": 26,
+          "verse_end": 33,
+          "title": "Fear turns into rebellion and a false accusation against God's love.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-001-v034-v040",
+          "chapter": 1,
+          "verse_start": 34,
+          "verse_end": 40,
+          "title": "The LORD excludes the unbelieving generation and identifies those who will enter.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-001-v041-v046",
+          "chapter": 1,
+          "verse_start": 41,
+          "verse_end": 46,
+          "title": "A presumptuous attack brings defeat instead of reversing the sentence.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        }
+      ]
+    },
+    {
+      "chapter": 2,
+      "verse_count": 37,
+      "reading_map": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/deuteronomy-chapters/02.md",
+        "blob": "007e17e6c465d8e4f19d1f708c902969e5678476"
+      },
+      "opening_artwork_id": "deuteronomy-02",
+      "sections": [
+        {
+          "provisional_id": "deuteronomy-002-v001-v007",
+          "chapter": 2,
+          "verse_start": 1,
+          "verse_end": 7,
+          "title": "The journey turns north, with a prohibition against taking Esau's land.",
+          "division": "primary",
+          "artwork_id": "deuteronomy-02",
+          "review_status": "passage-specific producer inspection; see artwork record"
+        },
+        {
+          "provisional_id": "deuteronomy-002-v008-v012",
+          "chapter": 2,
+          "verse_start": 8,
+          "verse_end": 12,
+          "title": "Moab's possession is protected, and earlier peoples are remembered.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-002-v013-v015",
+          "chapter": 2,
+          "verse_start": 13,
+          "verse_end": 15,
+          "title": "The crossing of Zered marks the completion of the sentence on the fighting generation.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-002-v016-v023",
+          "chapter": 2,
+          "verse_start": 16,
+          "verse_end": 23,
+          "title": "Ammon's land is also protected; accounts of earlier dispossession reinforce God's sovereignty.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-002-v024-v025",
+          "chapter": 2,
+          "verse_start": 24,
+          "verse_end": 25,
+          "title": "The LORD commands the advance against Sihon and promises to spread fear.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-002-v026-v030",
+          "chapter": 2,
+          "verse_start": 26,
+          "verse_end": 30,
+          "title": "Moses requests peaceful passage; Sihon refuses, and his hardening is attributed to the LORD.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-002-v031-v037",
+          "chapter": 2,
+          "verse_start": 31,
+          "verse_end": 37,
+          "title": "Sihon is defeated, his cities are judged, and the forbidden boundary remains respected.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        }
+      ]
+    },
+    {
+      "chapter": 3,
+      "verse_count": 29,
+      "reading_map": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/deuteronomy-chapters/03.md",
+        "blob": "9b526a56e2d697233401e358d74dde2e2ff59595"
+      },
+      "opening_artwork_id": "deuteronomy-03",
+      "sections": [
+        {
+          "provisional_id": "deuteronomy-003-v001-v007",
+          "chapter": 3,
+          "verse_start": 1,
+          "verse_end": 7,
+          "title": "The LORD gives victory over Og and the fortified cities of Bashan.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-003-v008-v011",
+          "chapter": 3,
+          "verse_start": 8,
+          "verse_end": 11,
+          "title": "The conquered territory is summarized, with a notice about Og's iron bedstead.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-003-v012-v017",
+          "chapter": 3,
+          "verse_start": 12,
+          "verse_end": 17,
+          "title": "The eastern inheritance is distributed to Reuben, Gad, and half of Manasseh.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-003-v018-v020",
+          "chapter": 3,
+          "verse_start": 18,
+          "verse_end": 20,
+          "title": "The eastern tribes must help their brothers obtain their inheritance.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-003-v021-v022",
+          "chapter": 3,
+          "verse_start": 21,
+          "verse_end": 22,
+          "title": "Joshua is encouraged by what the LORD has already done.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-003-v023-v029",
+          "chapter": 3,
+          "verse_start": 23,
+          "verse_end": 29,
+          "title": "Moses' request to cross is denied; he must view the land and strengthen Joshua.",
+          "division": "primary",
+          "artwork_id": "deuteronomy-03",
+          "review_status": "passage-specific producer inspection; see artwork record"
+        }
+      ]
+    },
+    {
+      "chapter": 4,
+      "verse_count": 49,
+      "reading_map": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/deuteronomy-chapters/04.md",
+        "blob": "ae3397f500d9736a33c03fa23531e74af3d790f4"
+      },
+      "opening_artwork_id": "deuteronomy-04",
+      "sections": [
+        {
+          "provisional_id": "deuteronomy-004-v001-v004",
+          "chapter": 4,
+          "verse_start": 1,
+          "verse_end": 4,
+          "title": "Israel must obey the given word and remember the judgment at Baalpeor.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-004-v005-v008",
+          "chapter": 4,
+          "verse_start": 5,
+          "verse_end": 8,
+          "title": "Righteous statutes and nearness to God distinguish Israel before the nations.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-004-v009-v014",
+          "chapter": 4,
+          "verse_start": 9,
+          "verse_end": 14,
+          "title": "The people must teach their children what they heard and witnessed at Horeb.",
+          "division": "primary",
+          "artwork_id": "deuteronomy-04",
+          "review_status": "passage-specific producer inspection; see artwork record"
+        },
+        {
+          "provisional_id": "deuteronomy-004-v015-v020",
+          "chapter": 4,
+          "verse_start": 15,
+          "verse_end": 20,
+          "title": "The absence of a visible form at Horeb forbids inventing images for worship.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-004-v021-v024",
+          "chapter": 4,
+          "verse_start": 21,
+          "verse_end": 24,
+          "title": "Moses' exclusion reinforces the warning against forgetting the covenant.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-004-v025-v028",
+          "chapter": 4,
+          "verse_start": 25,
+          "verse_end": 28,
+          "title": "Future idolatry will bring removal from the land and scattering among the nations.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-004-v029-v031",
+          "chapter": 4,
+          "verse_start": 29,
+          "verse_end": 31,
+          "title": "Wholehearted seeking and return meet the LORD's mercy and remembered oath.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-004-v032-v040",
+          "chapter": 4,
+          "verse_start": 32,
+          "verse_end": 40,
+          "title": "Creation, revelation, and the exodus call Israel to acknowledge the one LORD and obey.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-004-v041-v043",
+          "chapter": 4,
+          "verse_start": 41,
+          "verse_end": 43,
+          "title": "Moses appoints three cities of refuge east of Jordan.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-004-v044-v049",
+          "chapter": 4,
+          "verse_start": 44,
+          "verse_end": 49,
+          "title": "A heading for the following law discourse locates it in the setting of the eastern victories.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        }
+      ]
+    },
+    {
+      "chapter": 5,
+      "verse_count": 33,
+      "reading_map": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/deuteronomy-chapters/05.md",
+        "blob": "b0775834ab84ca9d037ec573f89d4ef5f88b4826"
+      },
+      "opening_artwork_id": null,
+      "sections": [
+        {
+          "provisional_id": "deuteronomy-005-v001-v005",
+          "chapter": 5,
+          "verse_start": 1,
+          "verse_end": 5,
+          "title": "Moses summons the living covenant people to hear, learn, keep, and do the word heard at Horeb.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-005-v006-v011",
+          "chapter": 5,
+          "verse_start": 6,
+          "verse_end": 11,
+          "title": "The Redeemer requires exclusive worship, rejects images for worship, and guards his name.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-005-v012-v015",
+          "chapter": 5,
+          "verse_start": 12,
+          "verse_end": 15,
+          "title": "Sabbath rest includes the household, servants, animals, and resident stranger, with deliverance from slavery remembered.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-005-v016-v016",
+          "chapter": 5,
+          "verse_start": 16,
+          "verse_end": 16,
+          "title": "Honoring father and mother carries a promise concerning life in the given land.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-005-v017-v021",
+          "chapter": 5,
+          "verse_start": 17,
+          "verse_end": 21,
+          "title": "Commands protect life, marriage, property, truthful witness, and the neighbor from covetous desire.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-005-v022-v027",
+          "chapter": 5,
+          "verse_start": 22,
+          "verse_end": 27,
+          "title": "The assembly hears God's voice and asks Moses to receive and transmit further instruction.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-005-v028-v031",
+          "chapter": 5,
+          "verse_start": 28,
+          "verse_end": 31,
+          "title": "The LORD approves their request while identifying the need for an enduringly obedient heart.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-005-v032-v033",
+          "chapter": 5,
+          "verse_start": 32,
+          "verse_end": 33,
+          "title": "Israel must walk in the commanded way, without turning aside, for life in the inheritance.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        }
+      ]
+    },
+    {
+      "chapter": 6,
+      "verse_count": 25,
+      "reading_map": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/deuteronomy-chapters/06.md",
+        "blob": "0c55623cc270b45fbbe3c44d50dc7b0e5d449bf5"
+      },
+      "opening_artwork_id": null,
+      "sections": [
+        {
+          "provisional_id": "deuteronomy-006-v001-v003",
+          "chapter": 6,
+          "verse_start": 1,
+          "verse_end": 3,
+          "title": "Israel and its descendants must fear, hear, and obey the LORD in the promised land.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-006-v004-v005",
+          "chapter": 6,
+          "verse_start": 4,
+          "verse_end": 5,
+          "title": "The confession of the one LORD calls for undivided love.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-006-v006-v009",
+          "chapter": 6,
+          "verse_start": 6,
+          "verse_end": 9,
+          "title": "His words must shape the heart, family instruction, daily activity, and household life.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-006-v010-v012",
+          "chapter": 6,
+          "verse_start": 10,
+          "verse_end": 12,
+          "title": "Received abundance creates a particular danger of forgetting the Redeemer.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-006-v013-v019",
+          "chapter": 6,
+          "verse_start": 13,
+          "verse_end": 19,
+          "title": "Exclusive service, refusal to test God, and obedience belong to faithful possession of the land.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-006-v020-v023",
+          "chapter": 6,
+          "verse_start": 20,
+          "verse_end": 23,
+          "title": "Parents must answer their children's questions by recounting bondage, deliverance, and the promised inheritance.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-006-v024-v025",
+          "chapter": 6,
+          "verse_start": 24,
+          "verse_end": 25,
+          "title": "The commandments are for Israel's good, and obedience is the righteous response required before God.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        }
+      ]
+    },
+    {
+      "chapter": 7,
+      "verse_count": 26,
+      "reading_map": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/deuteronomy-chapters/07.md",
+        "blob": "152d024f4367af22ccefee5165161026224400ce"
+      },
+      "opening_artwork_id": null,
+      "sections": [
+        {
+          "provisional_id": "deuteronomy-007-v001-v005",
+          "chapter": 7,
+          "verse_start": 1,
+          "verse_end": 5,
+          "title": "Israel receives a particular command concerning the nations in the land and must reject their covenants, intermarriage that leads to apostasy, and objects of worship.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-007-v006-v008",
+          "chapter": 7,
+          "verse_start": 6,
+          "verse_end": 8,
+          "title": "Election rests on the LORD's love and oath, not Israel's size or superiority.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-007-v009-v011",
+          "chapter": 7,
+          "verse_start": 9,
+          "verse_end": 11,
+          "title": "The faithful God keeps covenant and mercy while also judging those who hate him.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-007-v012-v016",
+          "chapter": 7,
+          "verse_start": 12,
+          "verse_end": 16,
+          "title": "Covenant obedience is joined to blessings of family, field, flock, and health, with a renewed warning against idolatry.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-007-v017-v021",
+          "chapter": 7,
+          "verse_start": 17,
+          "verse_end": 21,
+          "title": "Fear of stronger nations must be answered by remembering the exodus and the LORD's presence.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-007-v022-v024",
+          "chapter": 7,
+          "verse_start": 22,
+          "verse_end": 24,
+          "title": "Dispossession will occur by degrees, though the LORD promises the defeat of opposing powers.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-007-v025-v026",
+          "chapter": 7,
+          "verse_start": 25,
+          "verse_end": 26,
+          "title": "Israel must reject the precious metals and household possession of condemned idols.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        }
+      ]
+    },
+    {
+      "chapter": 8,
+      "verse_count": 20,
+      "reading_map": {
+        "commit": "21bdf2f0b7897e750ac7d85bcaa7f717f6391d79",
+        "path": "source/deuteronomy-chapters/08.md",
+        "blob": "31e35ba9daaa9baab5a4b09e4e57d372d7a41243"
+      },
+      "opening_artwork_id": null,
+      "sections": [
+        {
+          "provisional_id": "deuteronomy-008-v001-v001",
+          "chapter": 8,
+          "verse_start": 1,
+          "verse_end": 1,
+          "title": "Keeping the commandment is joined to life, increase, and possession of the sworn inheritance.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-008-v002-v006",
+          "chapter": 8,
+          "verse_start": 2,
+          "verse_end": 6,
+          "title": "Israel must remember the wilderness, humbling, testing, manna, preservation, and fatherly discipline.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-008-v007-v010",
+          "chapter": 8,
+          "verse_start": 7,
+          "verse_end": 10,
+          "title": "The good land's water, produce, and resources call for thanksgiving when the people have eaten and are full.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-008-v011-v014",
+          "chapter": 8,
+          "verse_start": 11,
+          "verse_end": 14,
+          "title": "Prosperity can lead to pride, neglected commandments, and forgetfulness of the Redeemer.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-008-v015-v018",
+          "chapter": 8,
+          "verse_start": 15,
+          "verse_end": 18,
+          "title": "Remembered wilderness provision corrects the claim that wealth comes from unaided human power.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        },
+        {
+          "provisional_id": "deuteronomy-008-v019-v020",
+          "chapter": 8,
+          "verse_start": 19,
+          "verse_end": 20,
+          "title": "Forgetting the LORD and serving other gods will bring destruction, as with the nations before Israel.",
+          "division": "primary",
+          "artwork_id": null,
+          "review_status": "not illustrated in this contribution"
+        }
+      ]
+    }
+  ],
+  "unmapped_chapters": [
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34
+  ],
+  "counts": {
+    "chapter_openings": 4,
+    "mapped_subsections": 58,
+    "passage_specific_producer_reviewed": 5,
+    "missing_mapped_subsections": 53,
+    "new_independent_reviews": 0
+  }
+}

@@ -1,0 +1,180 @@
+{
+  "book": "Joshua",
+  "scope": "Joshua 1–4: four final JPEGs independently inspected and accepted; original PNGs and actual generation/edit evidence privately preserved as separately reported.",
+  "style": "Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction.",
+  "artworks": [
+    {
+      "id": "joshua-01",
+      "book": "Joshua",
+      "chapter": 1,
+      "title": "Courage under the word",
+      "scene": "Joshua stands among Israel's officers at an encampment east of the Jordan, with a rolled written law beside him and the river landscape ahead; his posture conveys attentive readiness.",
+      "biblical_basis": "Joshua 1:7-11",
+      "filename": "joshua-01.png",
+      "kind": "chapter",
+      "prompt": "Use case: historical-scene\nAsset type: Joshua chapter 1 opening illustration for Bible Study Guide.\nPrimary request: Joshua stands among Israel's officers at an encampment east of the Jordan, with a rolled written law beside him and the river landscape ahead; his posture conveys attentive readiness.\nStyle/medium: Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction.\nScriptural and visual limits: Show a human leader under God's word, not a divine portrait. Moses is not present alive. The law scroll and camp layout are artistic evocation, not an asserted reconstruction; include no legible text.\nFinal composition requirements: use a wide landscape image approximately 16:9, with all key story details comfortably inside the edges. No bodily depiction of God, no supernatural figure in the sky. No lettering or simulated writing anywhere. Show a closed rolled law scroll, without any visible writing. Joshua is a mature bearded military leader with attentive officers; no Moses figure.",
+      "status": "reviewed",
+      "source_ids": [
+        "JOS-01-04-KJV"
+      ],
+      "caption": "Courage under the word (Joshua 1:7-11). Joshua stands among Israel's officers east of the Jordan after Moses' death. The closed law scroll, camp, faces, dress and terrain are artistic choices; no legible scroll text or bodily depiction of God is shown.",
+      "alt_text": "Joshua stands among attentive officers beside a closed rolled law scroll in an evocative camp overlooking the Jordan valley; no writing is visible.",
+      "limits": [
+        "Show a human leader under God's word, not a divine portrait. Moses is not present alive. The law scroll and camp layout are artistic evocation, not an asserted reconstruction; include no legible text."
+      ],
+      "eventual_reader_asset": "assets/paintings/joshua-01.jpg",
+      "asset_sha256": "deb7211e2ea67c2674f5eb6f7679eb0e153cb665bfe291927345e80a2b1355ed",
+      "asset_bytes": 1143166,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "generation_provenance": {
+        "tool": "image_gen.imagegen (built-in)",
+        "date": "2026-12-05",
+        "master_reference": "BSG-JOS-01-04-VISUALS-2026-12-05:masters/joshua-01.png",
+        "master_sha256": "2a0feadc53eea13d7b1becdb9640387b0701166c1543185a67cc790ef86a614d",
+        "master_bytes": 3894241,
+        "call_id": "joshua-01",
+        "mode": "generation",
+        "exact_prompt_sha256": "3824f63f494dab71a6de662b024be3770e8c5940d1b6ce4c3d7392a17de1c0db",
+        "generation_calls_for_asset": 1,
+        "image_edit_calls_for_asset": 0,
+        "conversion": "ImageMagick PNG to JPEG quality94, sampling4:4:4; no resizing, cropping or retouching",
+        "model_identity_reported": false,
+        "cost_or_credit_consumption_reported": false
+      }
+    },
+    {
+      "id": "joshua-02",
+      "book": "Joshua",
+      "chapter": 2,
+      "title": "The scarlet line in the window",
+      "scene": "Rahab, modestly clothed, secures a small scarlet line in the window of her dwelling on Jericho's wall after the spies have departed; the distant hills suggest their hiding direction.",
+      "biblical_basis": "Joshua 2:15-21",
+      "filename": "joshua-02.png",
+      "kind": "chapter",
+      "prompt": "Use case: historical-scene\nAsset type: Joshua chapter 2 opening illustration for Bible Study Guide.\nPrimary request: Rahab, modestly clothed, secures a small scarlet line in the window of her dwelling on Jericho's wall after the spies have departed; the distant hills suggest their hiding direction.\nStyle/medium: Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction.\nScriptural and visual limits: Depict the agreed rescue sign, with no cross or blood symbolism, after the spies have departed. Do not decide whether the descent cord and the scarlet line were the same physical object; the scene does not need to show the descent cord. Architecture and distant landforms remain evocative, not an excavated-site claim.\nFinal composition requirements: use a wide landscape image approximately 16:9, with all key story details comfortably inside the edges. No bodily depiction of God, no supernatural figure in the sky. No lettering or simulated writing anywhere. Rahab is the only visible person. Show a short slender scarlet sign-line being tied to the window, with a short end visible outside; no long climbing rope, no descending men, no spies in the background. No wooden cross-shaped window frame.",
+      "status": "reviewed",
+      "source_ids": [
+        "JOS-01-04-KJV"
+      ],
+      "caption": "The scarlet rescue sign (Joshua 2:15-21). Modestly clothed Rahab secures the agreed sign after the spies have departed. The descent cord is not pictured or identified with this line; no cross or blood symbolism is implied. Architecture and hills are evocative.",
+      "alt_text": "Rahab alone at a wall-house window ties a short slender scarlet sign-line after the spies' departure, with hills beyond the city and no descending men or climbing rope.",
+      "limits": [
+        "Depict the agreed rescue sign, with no cross or blood symbolism, after the spies have departed. Do not decide whether the descent cord and the scarlet line were the same physical object; the scene does not need to show the descent cord. Architecture and distant landforms remain evocative, not an excavated-site claim."
+      ],
+      "eventual_reader_asset": "assets/paintings/joshua-02.jpg",
+      "asset_sha256": "5fb05294f13b2481e1379dfd986b8720d3ced00565d8874a8e110013eb17b711",
+      "asset_bytes": 1040867,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "generation_provenance": {
+        "tool": "image_gen.imagegen (built-in)",
+        "date": "2026-12-05",
+        "master_reference": "BSG-JOS-01-04-VISUALS-2026-12-05:masters/joshua-02.png",
+        "master_sha256": "442ddfec9dde04067c41ff00d8957f070f49f455ba07344d25f0105c35c7068b",
+        "master_bytes": 3540596,
+        "call_id": "joshua-02",
+        "mode": "generation",
+        "exact_prompt_sha256": "22aa56893d9c1b1770297330d53598a35734d03f79f4cb36b8ee55e632c78fa4",
+        "generation_calls_for_asset": 1,
+        "image_edit_calls_for_asset": 0,
+        "conversion": "ImageMagick PNG to JPEG quality94, sampling4:4:4; no resizing, cropping or retouching",
+        "model_identity_reported": false,
+        "cost_or_credit_consumption_reported": false
+      }
+    },
+    {
+      "id": "joshua-03",
+      "book": "Joshua",
+      "chapter": 3,
+      "title": "Dry ground before the living God",
+      "scene": "Priests bearing the ark remain on dry ground in the Jordan while Israelite families cross; the stream is interrupted upstream and the route extends toward the Jericho side.",
+      "biblical_basis": "Joshua 3:14-17",
+      "filename": "joshua-03.png",
+      "kind": "chapter",
+      "prompt": "Use case: historical-scene\nAsset type: Joshua chapter 3 opening illustration for Bible Study Guide.\nPrimary request: Priests bearing the ark remain on dry ground in the Jordan while Israelite families cross; the stream is interrupted upstream and the route extends toward the Jericho side.\nStyle/medium: Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction.\nScriptural and visual limits: Use a covered, reverently carried ark without exposing its contents. Covering is an artistic continuity choice informed by Numbers 4:5-6 and Numbers 4:15; Joshua 3:14-17 does not repeat the covering procedure, and the scene must retain its expressly named priestly bearers. Avoid importing two symmetrical towering sea walls from the Exodus story or placing a water heap immediately beside the crossing. Do not specify a geological mechanism, precise city ruins or exact modern coordinates; details are artistic reconstruction.\nFinal composition requirements: use a wide landscape image approximately 16:9, with all key story details comfortably inside the edges. No bodily depiction of God, no supernatural figure in the sky. No lettering or simulated writing anywhere. Make the ark a fully covered portable chest with carrying poles borne reverently on the shoulders of several linen-clothed Israelite priests, who stand still in the broad dry riverbed. Keep the families crossing at a visually respectful distance in the middle distance, not touching the ark. No uncovered gold lid or exposed sacred contents. The distant upstream interruption is beyond the frame; show no dramatic water wall.",
+      "status": "reviewed",
+      "source_ids": [
+        "JOS-01-04-KJV"
+      ],
+      "caption": "Dry passage through the Jordan (Joshua 3:14-17). Priests bearing a covered ark stand on dry ground while Israel crosses. Covering is an artistic continuity choice informed by Numbers 4:5-6,15; Joshua does not repeat that procedure. The upstream interruption is outside the pictured view; no mechanism, measured distance or exact site is asserted.",
+      "alt_text": "Linen-clothed priestly bearers stand with a fully covered ark on shoulder poles in a dry riverbed while families cross in the distance. The stopping of upstream water lies outside the scene; no water walls or exposed ark contents appear.",
+      "limits": [
+        "Use a covered, reverently carried ark without exposing its contents. Covering is an artistic continuity choice informed by Numbers 4:5-6 and Numbers 4:15; Joshua 3:14-17 does not repeat the covering procedure, and the scene must retain its expressly named priestly bearers. Avoid importing two symmetrical towering sea walls from the Exodus story or placing a water heap immediately beside the crossing. Do not specify a geological mechanism, precise city ruins or exact modern coordinates; details are artistic reconstruction."
+      ],
+      "eventual_reader_asset": "assets/paintings/joshua-03.jpg",
+      "supporting_scripture": [
+        "Numbers 4:5-6",
+        "Numbers 4:15"
+      ],
+      "asset_sha256": "a7c374622330ebea988de9d6f667a1cb7f56377d8379312071b039159515a491",
+      "asset_bytes": 1128877,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "generation_provenance": {
+        "tool": "image_gen.imagegen (built-in)",
+        "date": "2026-12-05",
+        "master_reference": "BSG-JOS-01-04-VISUALS-2026-12-05:masters/joshua-03.png",
+        "master_sha256": "63a99159702e3d49ff9d6fca83f1aee8c5776888d3925505913d743720a807e0",
+        "master_bytes": 3921551,
+        "call_id": "joshua-03",
+        "mode": "generation",
+        "exact_prompt_sha256": "1150ff14a01657dbb3cbba82983ff922b27406f83aeb2727544b47492ec0925f",
+        "generation_calls_for_asset": 1,
+        "image_edit_calls_for_asset": 0,
+        "conversion": "ImageMagick PNG to JPEG quality94, sampling4:4:4; no resizing, cropping or retouching",
+        "model_identity_reported": false,
+        "cost_or_credit_consumption_reported": false
+      }
+    },
+    {
+      "id": "joshua-04",
+      "book": "Joshua",
+      "chapter": 4,
+      "title": "A memorial at Gilgal",
+      "scene": "Joshua addresses Israelite representatives and families beside twelve stones already placed at Gilgal, teaching the significance of the completed memorial.",
+      "biblical_basis": "Joshua 4:19-24",
+      "filename": "joshua-04.png",
+      "kind": "chapter",
+      "prompt": "Use case: historical-scene\nAsset type: Joshua chapter 4 opening illustration for Bible Study Guide.\nPrimary request: Joshua and representatives of Israel arrange twelve carried stones at the Gilgal camp while families observe, with the river country behind them.\nStyle/medium: Refined traditional watercolor with delicate engraved pen detail on warm ivory parchment, matching a scholarly Bible study cover. Warm ochre earth, muted olive green, dusty blue distance, luminous gentle light, painterly texture, restrained natural color. Wide landscape composition about 16:9. Beautiful sophisticated fine-art book illustration, not cartoon or glossy CGI. No lettering, no numbers, no captions, no watermark, no modern objects. Biblical artistic evocation, not an archaeological reconstruction.\nScriptural and visual limits: Show the Gilgal memorial only, not the separate river stones in the same pile. Twelve identifiable stones are the visual review target, but no image has yet been generated or counted. Do not label a modern archaeological site or present the imagined arrangement as specified by Scripture.\nFinal composition requirements: use a wide landscape image approximately 16:9, with all key story details comfortably inside the edges. No bodily depiction of God, no supernatural figure in the sky. No lettering or simulated writing anywhere. Crucial count: exactly TWELVE distinct large natural uncut memorial stones, every entire stone visibly separate from all the others, with open ground gaps. Arrange them in three gently staggered shallow rows of FOUR stones each across a broad open foreground; this is an artistic arrangement only. Do not stack, overlap or hide stones. No other loose stones, pebbles, rocks or stone piles anywhere in the foreground or background. Keep people behind the stones or outside their silhouettes. Joshua and representatives stand behind or beside the completed stones while families observe. Emphasize all twelve stones equally so an independent reviewer can count four plus four plus four. No stones being carried by people. No second memorial at the river.",
+      "status": "reviewed",
+      "source_ids": [
+        "JOS-01-04-KJV"
+      ],
+      "caption": "The twelve stones at Gilgal (Joshua 4:19-24; carried out in Joshua 4:1-8). Joshua addresses witnesses beside the completed memorial. These stones are distinct from Joshua's separate river setting in Joshua 4:9. The arrangement, individual sizes and scenery are artistic choices, with no archaeological identification.",
+      "alt_text": "Joshua addresses representatives and families beside twelve separate manageable stones at Gilgal, arranged illustratively in three rows of four on open ground; the Jordan lies in the distance without a second visible memorial.",
+      "limits": [
+        "Show the Gilgal memorial only, separate from the river setting in Joshua 4:9. Exactly twelve independently identifiable final stones must be counted by the reviewer. Their manageable shoulder-carry scale, arrangement and scenery are artistic, not biblical size or layout specifications. No archaeological identification."
+      ],
+      "eventual_reader_asset": "assets/paintings/joshua-04.jpg",
+      "asset_sha256": "9caa51e49cfbe632eb672aefd2f6fe7a644ba2a2f839d8293249c2e7ec6a9169",
+      "asset_bytes": 895505,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "generation_provenance": {
+        "tool": "image_gen.imagegen (built-in)",
+        "date": "2026-12-05",
+        "master_reference": "BSG-JOS-01-04-VISUALS-2026-12-05:masters/joshua-04.png",
+        "master_sha256": "dd79e3c5fe98c47b6d8c0b121c540ef6bd75f507a61dbeab460aae847adff214",
+        "master_bytes": 3195217,
+        "call_id": "joshua-04-edit-01",
+        "mode": "edit",
+        "exact_prompt_sha256": "c2628964dd88151270991237fe03b1c0f112523c66e7682924acedfe72dc0301",
+        "generation_calls_for_asset": 1,
+        "image_edit_calls_for_asset": 1,
+        "conversion": "ImageMagick PNG to JPEG quality94, sampling4:4:4; no resizing, cropping or retouching",
+        "model_identity_reported": false,
+        "cost_or_credit_consumption_reported": false
+      },
+      "edit_prompt": "Use case: precise-object-edit.\nAsset type: Joshua chapter 4 opening watercolor illustration for Bible Study Guide.\nEdit target: the attached original Joshua 4 painting. Revise ONLY the physical scale of the twelve memorial stones.\nThe existing painting contains exactly twelve separate stones in three staggered rows of four, but every stone is much too large for one man to carry on his shoulder (Joshua 4:5). Reduce all twelve to visibly manageable individual stones, roughly the size of a small bundled load or a man's head, low near ankle height compared with nearby adults. Do not make any stone into a large boulder. Maintain exactly twelve distinct complete stone silhouettes, in the same three rows of four, with generous open ground between them and without overlaps. Keep their positions broadly recognizable while making them much smaller relative to the unchanged people. Foreground stones may be modestly larger by perspective but still clearly manageable by one man, not torso-sized. Do not add a thirteenth stone, small pebbles, separate stone fragments, a second pile, or stones in the river. No person should be carrying an extra stone.\nKeep Joshua, the representatives, families, faces, clothing, poses, river landscape, tree, light, canvas size and warm refined watercolor/engraved-pen style unchanged. Fill the released spaces naturally with the same bare earth. No lettering, numbers, captions, watermark or modern objects. No bodily depiction of God. The arrangement and sizes are illustrative choices, not an asserted biblical specification."
+    }
+  ]
+}
