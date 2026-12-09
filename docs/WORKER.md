@@ -49,7 +49,7 @@ If the image tool returns a data URL without a local file, save those exact deco
 python3 scripts/queue.py record --run-id YOUR_RUN_ID --scene SCENE_ID --image assets/originals/SCENE_ID.png
 ```
 
-Publish the original and queue immediately, before a second generation. Obtain an actual independent pixel review against the brief and references. Save substantive notes under `production/reviews/SCENE_ID.md`, then:
+Run `python3 scripts/build_gallery.py` to include the saved image with its pending-review label, then publish the original, queue, and gallery immediately, before a second generation. Obtain an actual independent pixel review against the brief and references. Save substantive notes under `production/reviews/SCENE_ID.md`, then:
 
 ```bash
 python3 scripts/queue.py review --scene SCENE_ID --reviewer ACTUAL_REVIEWER_ID --decision accept --notes-file production/reviews/SCENE_ID.md --inspected-image

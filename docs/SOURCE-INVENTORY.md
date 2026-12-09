@@ -72,3 +72,7 @@ No repository-wide license or painting-specific license file appears in the insp
 The source [PCE provenance entry](https://raw.githubusercontent.com/bentlema/bible-study-guide/7e8e1f7ca0a569e583c6b1322b6cbfb3c459fac0/source/data/research-root.json) identifies Mark's supplied corpus and links Bible Protector's publishing-permission statement. Retain that attribution. No teacher articles, video frames, audio, logos, or private research copies are needed for this artwork import.
 
 The source includes DejaVu notices at `assets/fonts/LICENSE.txt` and `source/maps/painted-atlas-v1/fonts/LICENSE_DEJAVU`. If those fonts are copied, their notices must accompany them. Painted Atlas assets have separate source credits and are outside this painting migration.
+
+## Completed import into this repository
+
+The initial published setup preserved all 195 accepted JPEGs and the PCE corpus byte-for-byte. It also retained five recovered candidate files, totaling 9,181,944 bytes, in `catalog/recovered-candidates.json`: the Genesis 5:1–5 original PNG and viewing JPEG recovered from the saved December 5 checkpoint; the Genesis 5:6–17 viewing JPEG; and the Deuteronomy 1:6–8 original PNG reconstructed from its published parts with its viewing JPEG. These are candidates, not newly accepted artwork. The Genesis 5:6–17 original and the 26 historical Genesis 1–4 subsection originals remain unresolved.

@@ -25,7 +25,7 @@
       "verse_end": 24,
       "passage": "Genesis 5:18–24",
       "title": "Enoch walked with God",
-      "status": "pending",
+      "status": "claimed",
       "priority": 10,
       "brief_path": "production/scenes/genesis-005-v018-v024.md",
       "prompt_path": "production/prompts/genesis-005-v018-v024.txt",
@@ -39,7 +39,11 @@
       "artifacts": [],
       "review": null,
       "interpretive_limits": "A mature man in plain ancient earth-toned clothing walks peacefully along a quiet path through a cultivated valley, turned toward gentle luminous dawn. The landscape and body language evoke sustained faithful fellowship with God. No visible divine body, angel, stairway, chariot, wings, levitation or specific mechanism of translation. Illustrate the stated walking with God, while leaving how God took Enoch undefined. Do not portray his death. Human appearance, clothing, terrain and time of day are artistic choices, not documented likenesses.",
-      "caption": "Enoch walked with God — Genesis 5:18–24. Artistic illustration; appearances and setting are not specified by the passage."
+      "caption": "Enoch walked with God — Genesis 5:18–24. Artistic illustration; appearances and setting are not specified by the passage.",
+      "claim": {
+        "run_id": "pilot-foreground-01",
+        "claimed_at": "2026-12-09T17:41:48+00:00"
+      }
     },
     {
       "id": "genesis-005-v025-v027",
@@ -114,7 +118,21 @@
       "caption": "Human multiplication and the sons of God — Genesis 6:1–4. Artistic illustration; appearances and setting are not specified by the passage."
     }
   ],
-  "runs": [],
+  "runs": [
+    {
+      "id": "pilot-foreground-01",
+      "kind": "foreground",
+      "started_at": "2026-12-09T17:41:48+00:00",
+      "generation_calls": 0,
+      "scene_ids": [
+        "genesis-005-v018-v024"
+      ],
+      "usage": {
+        "status": "unavailable",
+        "value": null
+      }
+    }
+  ],
   "source_integrity": {
     "source/data/TEXT-PCE.txt": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
   }
