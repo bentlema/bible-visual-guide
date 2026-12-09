@@ -129,7 +129,7 @@
       "verse_end": 27,
       "passage": "Genesis 5:25–27",
       "title": "Methuselah and the passing generations",
-      "status": "pending",
+      "status": "claimed",
       "priority": 20,
       "brief_path": "production/scenes/genesis-005-v025-v027.md",
       "prompt_path": "production/prompts/genesis-005-v025-v027.txt",
@@ -143,7 +143,11 @@
       "artifacts": [],
       "review": null,
       "interpretive_limits": "An elderly patriarch seated in the shade of a broad tree in a modest ancient farming settlement, with a younger adult family member and children nearby, conveying a long life across generations. Their exact faces, ages and gathering are illustrative. Use natural, restrained detail rather than supernatural aging. No flood, drowning, funeral at sea, date inscription or invented cause of death. Genesis gives Methuselah 969 years and says he died; it does not identify his cause of death.",
-      "caption": "Methuselah and the passing generations — Genesis 5:25–27. Artistic illustration; appearances and setting are not specified by the passage."
+      "caption": "Methuselah and the passing generations — Genesis 5:25–27. Artistic illustration; appearances and setting are not specified by the passage.",
+      "claim": {
+        "run_id": "pilot-bg-methuselah-02",
+        "claimed_at": "2026-12-09T18:59:22+00:00"
+      }
     },
     {
       "id": "genesis-005-v028-v032",
@@ -202,6 +206,19 @@
       "generation_calls": 1,
       "scene_ids": [
         "genesis-005-v018-v024"
+      ],
+      "usage": {
+        "status": "unavailable",
+        "value": null
+      }
+    },
+    {
+      "id": "pilot-bg-methuselah-02",
+      "kind": "background_automation",
+      "started_at": "2026-12-09T18:59:22+00:00",
+      "generation_calls": 0,
+      "scene_ids": [
+        "genesis-005-v025-v027"
       ],
       "usage": {
         "status": "unavailable",
