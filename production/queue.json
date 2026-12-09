@@ -233,7 +233,7 @@
       "verse_end": 32,
       "passage": "Genesis 5:28–32",
       "title": "Lamech names Noah in hope of comfort",
-      "status": "generating",
+      "status": "generated",
       "priority": 30,
       "brief_path": "production/scenes/genesis-005-v028-v032.md",
       "prompt_path": "production/prompts/genesis-005-v028-v032.txt",
@@ -247,7 +247,7 @@
         {
           "id": "690b9985be124c4498d63a17b7d1c94e",
           "run_id": "pilot-bg-noah-03",
-          "status": "dispatched",
+          "status": "saved",
           "reserved_at": "2026-12-09T19:08:23+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -293,10 +293,23 @@
           },
           "authorized_at": "2026-12-09T19:08:36+00:00",
           "dispatch_id": "58e67a377b994fe88ddbc47503e63bff",
-          "reservation_publication_commit": "69e8afc89689945d336d0dff4f363aa9cc5d1498"
+          "reservation_publication_commit": "69e8afc89689945d336d0dff4f363aa9cc5d1498",
+          "saved_at": "2026-12-09T19:10:42+00:00"
         }
       ],
-      "artifacts": [],
+      "artifacts": [
+        {
+          "path": "assets/originals/genesis-005-v028-v032.png",
+          "sha256": "9856d04dd7459846189086c46224f5b6289ee1ae4c94783d5ad2303c915672d9",
+          "bytes": 3926992,
+          "mime_type": "image/png",
+          "width": 1672,
+          "height": 941,
+          "role": "generated_original",
+          "attempt_id": "690b9985be124c4498d63a17b7d1c94e",
+          "saved_at": "2026-12-09T19:10:42+00:00"
+        }
+      ],
       "review": null,
       "interpretive_limits": "A father gently holds his newborn son near the entrance of a modest ancient dwelling, with the mother resting nearby and tilled earth visible beyond. The family and worked soil evoke Lamech naming Noah in hope of comfort concerning toil and the cursed ground. This is an illustrative birth and naming scene; do not show an ark, flood, rainbow, crucifix or future adult sons as contemporaries at the birth. Avoid implying Noah removes the whole curse. Faces, dwelling and exact gestures are artistic choices.",
       "caption": "Lamech names Noah in hope of comfort — Genesis 5:28–32. Artistic illustration; appearances and setting are not specified by the passage.",
