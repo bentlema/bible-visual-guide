@@ -143,7 +143,7 @@
         {
           "id": "b9f813fb782c415b9b522f9aba35e431",
           "run_id": "pilot-bg-methuselah-02",
-          "status": "reserved",
+          "status": "dispatched",
           "reserved_at": "2026-12-09T18:59:51+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -186,7 +186,10 @@
           "usage": {
             "status": "unavailable",
             "value": null
-          }
+          },
+          "authorized_at": "2026-12-09T19:00:13+00:00",
+          "dispatch_id": "5e507ab7485243f0b401be5cc377aefc",
+          "reservation_publication_commit": "0ccfcc112718e36c859ce9e939c7960922f76d4d"
         }
       ],
       "artifacts": [],
