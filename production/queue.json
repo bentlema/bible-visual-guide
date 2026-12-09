@@ -372,7 +372,7 @@
       "verse_end": 8,
       "passage": "Genesis 6:5–8",
       "title": "Wickedness, judgment, and grace",
-      "status": "pending",
+      "status": "claimed",
       "ready_for_generation": true,
       "blocked_reason": null,
       "priority": 50,
@@ -388,7 +388,14 @@
       "artifacts": [],
       "review": null,
       "interpretive_limits": "A sober wide ancient agricultural settlement under gathering storm clouds, signs of human discord shown only as distant arguing silhouettes, with one modestly clothed man (Noah) standing apart in quiet humility and a gentle opening of light. The mood contrasts the earth's moral corruption with Noah finding grace in the eyes of the LORD. Do not show any divine face or body, physical flood waters, an ark, graphic violence, or an invented specific crime. The figures and landscape are artistic evocations, not recorded details; do not imply that the clouds themselves are God or that Noah earns grace.",
-      "caption": "Wickedness, judgment, and grace — Genesis 6:5–8. Artistic illustration; appearances and setting are not specified by the passage."
+      "caption": "Wickedness, judgment, and grace — Genesis 6:5–8. Artistic illustration; appearances and setting are not specified by the passage.",
+      "claim": {
+        "run_id": "worker-a-df3753d5-860c-8324-8556-7afda74f7ade",
+        "worker": "000004",
+        "assignment_id": "a1091e0260d743c29b8ddb83e571aee1",
+        "claimed_at": "2026-12-09T23:17:42+00:00",
+        "assignment_publication_commit": "0b68dc432e33fb3bd8aec6fc4f996a51dc05355a"
+      }
     },
     {
       "id": "genesis-006-v009-v012",
@@ -457,6 +464,22 @@
         "status": "unavailable",
         "value": null
       }
+    },
+    {
+      "id": "worker-a-df3753d5-860c-8324-8556-7afda74f7ade",
+      "kind": "background_automation",
+      "started_at": "2026-12-09T23:17:42+00:00",
+      "generation_calls": 0,
+      "scene_ids": [
+        "genesis-006-v005-v008"
+      ],
+      "worker": "000004",
+      "assignment_id": "a1091e0260d743c29b8ddb83e571aee1",
+      "batch_id": "parallel-test-01",
+      "usage": {
+        "status": "unavailable",
+        "value": null
+      }
     }
   ],
   "source_integrity": {
@@ -475,7 +498,7 @@
         "id": "a1091e0260d743c29b8ddb83e571aee1",
         "batch_id": "parallel-test-01",
         "scene_id": "genesis-006-v005-v008",
-        "run_id": null,
+        "run_id": "worker-a-df3753d5-860c-8324-8556-7afda74f7ade",
         "assigned_at": "2026-12-09T23:09:56+00:00",
         "source_commit": "91b0023e09d70cf412b50e2a59f8afe1ef95e641"
       },
