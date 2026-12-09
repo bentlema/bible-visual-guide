@@ -1,0 +1,154 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "batch_id": "parallel-test-01",
+  "kind": "background_automation",
+  "verified_on": "2026-12-09",
+  "source_commit": "bbb6a7dde920b011e0bfefd073d52c323885e3b8",
+  "source_tree": "d892ce2e8db8c09646a91f7dd1daeb95c4bb5c9d",
+  "scheduler": {
+    "tasks": [
+      {
+        "title": "000001 - Visual Bible - Initial Pilot",
+        "enabled": false,
+        "status_at_verification": "paused",
+        "thread_mode": "existing_chat",
+        "timezone": "America/Boise",
+        "recurring": false
+      },
+      {
+        "title": "000002 - Visual Bible - Noah Pilot",
+        "enabled": false,
+        "status_at_verification": "paused",
+        "thread_mode": "new_chat",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "low",
+        "timezone": "America/Boise",
+        "recurring": false
+      },
+      {
+        "title": "000003 - Visual Bible - Coordinator",
+        "assignment_path": "production/tasks/000003-coordinator.txt",
+        "enabled": true,
+        "status_at_verification": "active",
+        "thread_mode": "new_chat",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "low",
+        "timezone": "America/Boise",
+        "recurring": false
+      },
+      {
+        "title": "000004 - Visual Bible - Worker A",
+        "assignment_path": "production/tasks/000004-worker-a.txt",
+        "enabled": false,
+        "status_at_verification": "paused",
+        "thread_mode": "new_chat",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "low",
+        "timezone": "America/Boise",
+        "recurring": false
+      },
+      {
+        "title": "000005 - Visual Bible - Worker B",
+        "assignment_path": "production/tasks/000005-worker-b.txt",
+        "enabled": false,
+        "status_at_verification": "paused",
+        "thread_mode": "new_chat",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "low",
+        "timezone": "America/Boise",
+        "recurring": false
+      },
+      {
+        "title": "000006 - Visual Bible - Reviewer",
+        "assignment_path": "production/tasks/000006-reviewer.txt",
+        "enabled": false,
+        "status_at_verification": "paused",
+        "thread_mode": "new_chat",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "low",
+        "timezone": "America/Boise",
+        "recurring": false
+      }
+    ],
+    "coordinator_execution": {
+      "run_id": "ce75165d-b90c-832f-8ea2-230ef6fa83d5",
+      "recorded_status_at_verification": "in_progress",
+      "chat_ref_at_verification": null
+    }
+  },
+  "source_ci": {
+    "event": "push",
+    "run_id": 48411535893,
+    "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48411535893",
+    "conclusion": "success",
+    "jobs": [
+      {
+        "name": "validate",
+        "conclusion": "success",
+        "steps": [
+          {
+            "name": "Set up job",
+            "conclusion": "success"
+          },
+          {
+            "name": "Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "conclusion": "success"
+          },
+          {
+            "name": "Test queue transitions and recovery",
+            "conclusion": "success"
+          },
+          {
+            "name": "Validate scene queue",
+            "conclusion": "success"
+          },
+          {
+            "name": "Check generated offline gallery",
+            "conclusion": "success"
+          },
+          {
+            "name": "Verify preserved assets and Scripture",
+            "conclusion": "success"
+          },
+          {
+            "name": "Post Run actions/checkout@11d5960a326750d5838078e36cf38b85af677262",
+            "conclusion": "success"
+          },
+          {
+            "name": "Complete job",
+            "conclusion": "success"
+          }
+        ]
+      }
+    ]
+  },
+  "preflight": {
+    "queue_validate": "passed",
+    "verify_publication": "passed",
+    "accepted_pilot_scenes": 3,
+    "pilot_calls": 3,
+    "test_attempts": 0,
+    "worker_assignments": 0,
+    "blocked_scene": "genesis-006-v001-v004"
+  },
+  "queue_changes": {
+    "enabled": {
+      "from": false,
+      "to": true
+    },
+    "removed_fields": [
+      "stop_reason",
+      "paused_at"
+    ],
+    "previous_stop_reason": "awaiting_verified_scheduler_setup",
+    "allowed_scenes": [
+      "genesis-006-v005-v008",
+      "genesis-006-v009-v012"
+    ],
+    "max_new_calls": 2,
+    "cumulative_limit": 5,
+    "per_run_limit": 1,
+    "daily_limit": 5
+  },
+  "image_calls_this_run": 0
+}

@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "bentlema/bible-visual-guide",
   "control": {
-    "enabled": false,
+    "enabled": true,
     "mode": "parallel_test",
     "allowed_scene_ids": [
       "genesis-006-v005-v008",
@@ -13,9 +13,7 @@
     "max_generation_calls_per_day": 5,
     "daily_timezone": "America/Boise",
     "stop_after_pilot": false,
-    "owner_direction": "Owner approved a bounded two-worker test after accepting Noah. No more than two new calls, one per worker; pause after test. No recurring production.",
-    "stop_reason": "awaiting_verified_scheduler_setup",
-    "paused_at": "2026-12-09T21:29:35+00:00"
+    "owner_direction": "Owner approved a bounded two-worker test after accepting Noah. No more than two new calls, one per worker; pause after test. No recurring production."
   },
   "scenes": [
     {
