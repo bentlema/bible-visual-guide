@@ -247,7 +247,7 @@
         {
           "id": "690b9985be124c4498d63a17b7d1c94e",
           "run_id": "pilot-bg-noah-03",
-          "status": "reserved",
+          "status": "dispatched",
           "reserved_at": "2026-12-09T19:08:23+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -290,7 +290,10 @@
           "usage": {
             "status": "unavailable",
             "value": null
-          }
+          },
+          "authorized_at": "2026-12-09T19:08:36+00:00",
+          "dispatch_id": "58e67a377b994fe88ddbc47503e63bff",
+          "reservation_publication_commit": "69e8afc89689945d336d0dff4f363aa9cc5d1498"
         }
       ],
       "artifacts": [],
