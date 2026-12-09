@@ -471,7 +471,7 @@
       "verse_end": 12,
       "passage": "Genesis 6:9–12",
       "title": "Noah walked with God amid corruption",
-      "status": "pending",
+      "status": "claimed",
       "ready_for_generation": true,
       "blocked_reason": null,
       "priority": 60,
@@ -487,7 +487,14 @@
       "artifacts": [],
       "review": null,
       "interpretive_limits": "An ancient farming settlement and cultivated fields with a dignified, mature Noah in plain earth-toned clothing standing with three adult sons near a humble dwelling. Noah's sober peaceful demeanor contrasts with a tense, troubled settlement in the distant background; no graphic violence, no flood, no completed or under-construction ark, no visible divine figure. Represent the stated character of Noah and his family in a corrupt world, without suggesting sinlessness or making claims about genetics. Ages, faces, garments, dwelling and staging are illustrative.",
-      "caption": "Noah walked with God amid corruption — Genesis 6:9–12. Artistic illustration; appearances and setting are not specified by the passage."
+      "caption": "Noah walked with God amid corruption — Genesis 6:9–12. Artistic illustration; appearances and setting are not specified by the passage.",
+      "claim": {
+        "run_id": "worker-b-5da1bc60-f3a4-832f-943d-dd2de7a40432",
+        "worker": "000005",
+        "assignment_id": "e6e80fad82ae4237a99b24630f1a07e4",
+        "claimed_at": "2026-12-09T23:37:16+00:00",
+        "assignment_publication_commit": "caf97599d2d7e64fdb37497e842eed29d76d83db"
+      }
     }
   ],
   "runs": [
@@ -545,6 +552,22 @@
         "status": "unavailable",
         "value": null
       }
+    },
+    {
+      "id": "worker-b-5da1bc60-f3a4-832f-943d-dd2de7a40432",
+      "kind": "background_automation",
+      "started_at": "2026-12-09T23:37:16+00:00",
+      "generation_calls": 0,
+      "scene_ids": [
+        "genesis-006-v009-v012"
+      ],
+      "worker": "000005",
+      "assignment_id": "e6e80fad82ae4237a99b24630f1a07e4",
+      "batch_id": "parallel-test-01",
+      "usage": {
+        "status": "unavailable",
+        "value": null
+      }
     }
   ],
   "source_integrity": {
@@ -571,7 +594,7 @@
         "id": "e6e80fad82ae4237a99b24630f1a07e4",
         "batch_id": "parallel-test-01",
         "scene_id": "genesis-006-v009-v012",
-        "run_id": null,
+        "run_id": "worker-b-5da1bc60-f3a4-832f-943d-dd2de7a40432",
         "assigned_at": "2026-12-09T23:09:56+00:00",
         "source_commit": "91b0023e09d70cf412b50e2a59f8afe1ef95e641"
       }
