@@ -1,0 +1,148 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "run": {
+    "id": "pilot-foreground-01",
+    "kind": "foreground",
+    "started_at": "2026-12-09T17:41:48+00:00",
+    "generation_calls": 1,
+    "scene_ids": [
+      "genesis-005-v018-v024"
+    ],
+    "usage": {
+      "status": "unavailable",
+      "value": null
+    }
+  },
+  "scenes": [
+    {
+      "id": "genesis-005-v018-v024",
+      "status": "accepted",
+      "attempts": [
+        {
+          "id": "3cb42f2090b14f808f2bda1b26961f72",
+          "run_id": "pilot-foreground-01",
+          "status": "saved",
+          "reserved_at": "2026-12-09T17:42:12+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-005-v018-v024.txt",
+            "sha256": "2ce316c5df5aa725d5c0fd40676c71cf404fd141957bd985e4a0fdab3c8974a7",
+            "bytes": 1608
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-005-v018-v024.md",
+              "sha256": "1e75b64da2f67f7d5e3154b997c2659f791e40848276c372d1036704f3eea88d",
+              "bytes": 2512
+            },
+            {
+              "path": "assets/paintings/genesis-01.jpg",
+              "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+              "bytes": 588479
+            },
+            {
+              "path": "assets/paintings/genesis-03.jpg",
+              "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+              "bytes": 629691
+            },
+            {
+              "path": "assets/paintings/genesis-05.jpg",
+              "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+              "bytes": 656140
+            },
+            {
+              "path": "assets/paintings/exodus-03.jpg",
+              "sha256": "fe80281e7f6213973acc7302a1d689d846a4d83790e9b7de4e598995eb4114ee",
+              "bytes": 525071
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "pilot"
+          },
+          "claim_publication_commit": "11a589dd984864f2a683f0dd27d890a247a24448",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          },
+          "authorized_at": "2026-12-09T17:42:32+00:00",
+          "dispatch_id": "8ea403a867264635aef41d99b69a0a5a",
+          "reservation_publication_commit": "59ff99caa7d8bf4bd05bb8770476423a7122df31",
+          "saved_at": "2026-12-09T17:43:41+00:00"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "assets/originals/genesis-005-v018-v024.png",
+          "sha256": "d5880371554a1235f2c681c9be3115fbae0b2b5984d3b6c29c06d21fe39ed5d1",
+          "bytes": 3899810,
+          "mime_type": "image/png",
+          "width": 1672,
+          "height": 941,
+          "role": "generated_original",
+          "attempt_id": "3cb42f2090b14f808f2bda1b26961f72",
+          "saved_at": "2026-12-09T17:43:41+00:00"
+        }
+      ],
+      "review": {
+        "reviewer": "/root/visual_source_inventory",
+        "decision": "accept",
+        "pixels_inspected": true,
+        "reviewed_at": "2026-12-09T17:46:18+00:00",
+        "image_sha256": "d5880371554a1235f2c681c9be3115fbae0b2b5984d3b6c29c06d21fe39ed5d1",
+        "notes": {
+          "path": "production/reviews/genesis-005-v018-v024.md",
+          "sha256": "582bc6a14fcdbe95a46b55aa4d889790e6a7f7345bc31efd97031ea2b143b4bd",
+          "bytes": 3727
+        }
+      },
+      "reconciliation": null
+    }
+  ],
+  "continuation": {
+    "eligible": [
+      "genesis-005-v025-v027"
+    ],
+    "blocked_reason": null,
+    "next_outside_allowlist": "genesis-006-v001-v004",
+    "limits": {
+      "reserved_calls_total": 1,
+      "reserved_calls_today": 1,
+      "reserved_calls_run": 0,
+      "remaining_total": 2,
+      "remaining_today": 2,
+      "remaining_run": 2,
+      "day": "2026-12-09",
+      "timezone": "America/Boise"
+    }
+  },
+  "reported_at": "2026-12-09T17:46:18+00:00",
+  "observations": {
+    "execution_kind": "foreground",
+    "reviewer_kind": "independent active-session AI subagent",
+    "starting_commit": "dc39772b8069feb4f2cd45517cf1ddc1453766d1",
+    "dispatch_published_commit": "dfac3885d48f687f0c6f2fa6a397c6b12b9e206c",
+    "original_published_commit": "2225d60fa5f44a917d777e4e4b2bdb832205939f",
+    "actual_image_tool": "image_gen.imagegen",
+    "observed_image_calls": 1,
+    "image_result_id": "exec-6f26ebcf-872e-4424-a1b2-2d2e48abcbb9",
+    "observed_image_call_wall_seconds": 27.6,
+    "exact_original_preserved": true,
+    "generation_parameters": {
+      "transparent_background": false,
+      "reference_paths": [
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg",
+        "assets/paintings/exodus-03.jpg"
+      ]
+    },
+    "credits": null,
+    "tokens": null,
+    "dollar_cost": null,
+    "usage_note": "The tool exposed no measured credit, token, or dollar usage. Reservation counts are not billing measurements.",
+    "scheduler_task_id": null,
+    "scheduler_run_id": null,
+    "fresh_background_execution_verified": false
+  }
+}

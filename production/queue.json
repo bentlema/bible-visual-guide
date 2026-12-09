@@ -25,7 +25,7 @@
       "verse_end": 24,
       "passage": "Genesis 5:18–24",
       "title": "Enoch walked with God",
-      "status": "generated",
+      "status": "accepted",
       "priority": 10,
       "brief_path": "production/scenes/genesis-005-v018-v024.md",
       "prompt_path": "production/prompts/genesis-005-v018-v024.txt",
@@ -102,7 +102,18 @@
           "saved_at": "2026-12-09T17:43:41+00:00"
         }
       ],
-      "review": null,
+      "review": {
+        "reviewer": "/root/visual_source_inventory",
+        "decision": "accept",
+        "pixels_inspected": true,
+        "reviewed_at": "2026-12-09T17:46:18+00:00",
+        "image_sha256": "d5880371554a1235f2c681c9be3115fbae0b2b5984d3b6c29c06d21fe39ed5d1",
+        "notes": {
+          "path": "production/reviews/genesis-005-v018-v024.md",
+          "sha256": "582bc6a14fcdbe95a46b55aa4d889790e6a7f7345bc31efd97031ea2b143b4bd",
+          "bytes": 3727
+        }
+      },
       "interpretive_limits": "A mature man in plain ancient earth-toned clothing walks peacefully along a quiet path through a cultivated valley, turned toward gentle luminous dawn. The landscape and body language evoke sustained faithful fellowship with God. No visible divine body, angel, stairway, chariot, wings, levitation or specific mechanism of translation. Illustrate the stated walking with God, while leaving how God took Enoch undefined. Do not portray his death. Human appearance, clothing, terrain and time of day are artistic choices, not documented likenesses.",
       "caption": "Enoch walked with God — Genesis 5:18–24. Artistic illustration; appearances and setting are not specified by the passage.",
       "claim": {
