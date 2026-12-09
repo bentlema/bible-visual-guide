@@ -312,6 +312,10 @@ class Queue:
                 and control["max_generation_calls_per_run"] <= 1, "Parallel limits exceed the authorized test")
         allowed = set(control["allowed_scene_ids"])
         require(len(allowed) <= budget, "Too many allowed test scenes")
+        require(sum(len(s["attempts"]) for s in state["scenes"] if s["id"] not in allowed) == baseline,
+                "Historical attempt count differs from the frozen baseline")
+        require(all(len(s["attempts"]) <= 1 for s in state["scenes"] if s["id"] in allowed),
+                "Test scenes permit at most one attempt each")
         sequences = [s.get("production_sequence") for s in state["scenes"]]
         require(all(isinstance(x, str) and re.fullmatch(r"VBG-\d{6}", x) for x in sequences)
                 and len(set(sequences)) == len(sequences), "Missing or duplicate production sequence")
@@ -345,6 +349,8 @@ class Queue:
                         and run.get("assignment_id") == aid and run.get("batch_id") == batch["id"]
                         and run["scene_ids"] == [sid] and scene["status"] != "pending",
                         "Worker ownership does not match its durable assignment")
+                require(all(attempt["run_id"] == run_id for attempt in scene["attempts"]),
+                        "Attempt does not belong to the assigned worker")
         for scene in state["scenes"]:
             if scene["id"] in allowed and scene["status"] != "pending":
                 require(scene["id"] in seen_scenes and scene.get("claim", {}).get("run_id") in seen_runs,
