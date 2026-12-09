@@ -1,0 +1,168 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "run": {
+    "id": "pilot-bg-noah-03",
+    "kind": "background_automation",
+    "started_at": "2026-12-09T19:07:56+00:00",
+    "generation_calls": 1,
+    "scene_ids": [
+      "genesis-005-v028-v032"
+    ],
+    "usage": {
+      "status": "unavailable",
+      "value": null
+    }
+  },
+  "scenes": [
+    {
+      "id": "genesis-005-v028-v032",
+      "status": "generated",
+      "attempts": [
+        {
+          "id": "690b9985be124c4498d63a17b7d1c94e",
+          "run_id": "pilot-bg-noah-03",
+          "status": "saved",
+          "reserved_at": "2026-12-09T19:08:23+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-005-v028-v032.txt",
+            "sha256": "437c6b5c0a52124066cccf4f5689ffc40d6c2e07283ee6e4e72876950eeefcb2",
+            "bytes": 1569
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-005-v028-v032.md",
+              "sha256": "331e6ba82b7945cba22fedff1be9c95f2cbe917bc66f84c3c79ff3e71b7247e8",
+              "bytes": 2434
+            },
+            {
+              "path": "assets/paintings/genesis-01.jpg",
+              "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+              "bytes": 588479
+            },
+            {
+              "path": "assets/paintings/genesis-03.jpg",
+              "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+              "bytes": 629691
+            },
+            {
+              "path": "assets/paintings/genesis-05.jpg",
+              "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+              "bytes": 656140
+            },
+            {
+              "path": "assets/paintings/exodus-03.jpg",
+              "sha256": "fe80281e7f6213973acc7302a1d689d846a4d83790e9b7de4e598995eb4114ee",
+              "bytes": 525071
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "pilot"
+          },
+          "claim_publication_commit": "65fa6bee8c66068e5c9e8cece2155e0d663c9e10",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          },
+          "authorized_at": "2026-12-09T19:08:36+00:00",
+          "dispatch_id": "58e67a377b994fe88ddbc47503e63bff",
+          "reservation_publication_commit": "69e8afc89689945d336d0dff4f363aa9cc5d1498",
+          "saved_at": "2026-12-09T19:10:42+00:00"
+        }
+      ],
+      "artifacts": [
+        {
+          "path": "assets/originals/genesis-005-v028-v032.png",
+          "sha256": "9856d04dd7459846189086c46224f5b6289ee1ae4c94783d5ad2303c915672d9",
+          "bytes": 3926992,
+          "mime_type": "image/png",
+          "width": 1672,
+          "height": 941,
+          "role": "generated_original",
+          "attempt_id": "690b9985be124c4498d63a17b7d1c94e",
+          "saved_at": "2026-12-09T19:10:42+00:00"
+        }
+      ],
+      "review": null,
+      "reconciliation": null
+    }
+  ],
+  "continuation": {
+    "eligible": [],
+    "blocked_reason": "generation_limit_reached",
+    "next_outside_allowlist": "genesis-006-v001-v004",
+    "limits": {
+      "reserved_calls_total": 3,
+      "reserved_calls_today": 3,
+      "reserved_calls_run": 0,
+      "remaining_total": 0,
+      "remaining_today": 0,
+      "remaining_run": 1,
+      "day": "2026-12-09",
+      "timezone": "America/Boise"
+    }
+  },
+  "reported_at": "2026-12-09T19:11:17+00:00",
+  "scheduler": {
+    "task_id": "6b19a0e0b42c81908811daddda77022b",
+    "run_id": "25f66096-76e0-832d-981c-2c7a23885af1",
+    "thread_mode": "new_chat",
+    "recorded_status_at_lookup": "failed",
+    "chat_ref_at_lookup": null
+  },
+  "source_commit": "aa1183c7f5b0c7ca2d69e2e736e0bf221d6cf7ed",
+  "preceding_accepted_scenes": [
+    "genesis-005-v018-v024",
+    "genesis-005-v025-v027"
+  ],
+  "publication": {
+    "claim": {
+      "commit": "65fa6bee8c66068e5c9e8cece2155e0d663c9e10",
+      "tree": "7cf2ec3c43204d721929aad670e8473bac7a2bf6",
+      "blobs": {
+        "production/queue.json": "8409599d005ae80d0aaff5a78c45954542f3c025"
+      }
+    },
+    "reservation": {
+      "commit": "69e8afc89689945d336d0dff4f363aa9cc5d1498",
+      "tree": "4ad5cd00650396f72fa492824ec3426f10abe134",
+      "blobs": {
+        "production/queue.json": "f87c4201964d7d140c199422987ca16e426cc87d"
+      }
+    },
+    "dispatch": {
+      "commit": "a61af7d53c02af1fa6d4c0522973324e0eed52d3",
+      "tree": "f80cbe5e5b08390310136028f41d451f917ed16d",
+      "blobs": {
+        "production/queue.json": "5d8968696c94a6085d70f93e05c161218460905a"
+      }
+    },
+    "result": {
+      "commit": "d3a60f74958eca2abf76bf2b5f48bf22e002e9ca",
+      "tree": "750942b22ab8aa5281242d2b167a9738de34a9c5",
+      "blobs": {
+        "assets/originals/genesis-005-v028-v032.png": "a2d35e0ef7c2dcf1a64972aca5eb6e6d171157c9",
+        "index.html": "afd5e9c151c043e07a5724efc63273cec1bf1dc6",
+        "production/queue.json": "e29e5c7642ec6c4a24325cf89b8f8fc65126fd4f"
+      }
+    },
+    "result_readback_sha256": "9856d04dd7459846189086c46224f5b6289ee1ae4c94783d5ad2303c915672d9"
+  },
+  "image_call": {
+    "tool": "image_gen",
+    "observed_calls": 1,
+    "outcome": "success",
+    "returned_local_original": "/workspace/scratch/6f18d3cca4b4/generated_images/exec-c77ce7ab-014a-433d-b246-3dd9cdf2a567.png",
+    "output_hint_reported_local_original": true,
+    "original_transport": "Copied the tool-reported local PNG with cp and verified it with cmp. The tool's returned PNG data URL supplied the base64 payload for GitHub. The uploaded Git blob SHA matched the committed byte-for-byte local copy, and the fetched published blob matched the original with cmp. No re-encoding."
+  },
+  "measured_usage": {
+    "status": "unavailable",
+    "credits": null,
+    "tokens": null,
+    "dollars": null
+  },
+  "review_status": "pending_independent_visual_review",
+  "blocked_reason": null
+}
