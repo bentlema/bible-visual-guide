@@ -129,7 +129,7 @@
       "verse_end": 27,
       "passage": "Genesis 5:25–27",
       "title": "Methuselah and the passing generations",
-      "status": "claimed",
+      "status": "generating",
       "priority": 20,
       "brief_path": "production/scenes/genesis-005-v025-v027.md",
       "prompt_path": "production/prompts/genesis-005-v025-v027.txt",
@@ -139,7 +139,56 @@
         "assets/paintings/genesis-05.jpg",
         "assets/paintings/exodus-03.jpg"
       ],
-      "attempts": [],
+      "attempts": [
+        {
+          "id": "b9f813fb782c415b9b522f9aba35e431",
+          "run_id": "pilot-bg-methuselah-02",
+          "status": "reserved",
+          "reserved_at": "2026-12-09T18:59:51+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-005-v025-v027.txt",
+            "sha256": "bbd283537a04d8a4584674e90e5058e0cfa370d97c9f0b6e706321d3ae23d782",
+            "bytes": 1550
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-005-v025-v027.md",
+              "sha256": "c2fd84182b9cff65a39404c248cc2c3ffe512a3f70a870736d93caed5646f1da",
+              "bytes": 2179
+            },
+            {
+              "path": "assets/paintings/genesis-01.jpg",
+              "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+              "bytes": 588479
+            },
+            {
+              "path": "assets/paintings/genesis-03.jpg",
+              "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+              "bytes": 629691
+            },
+            {
+              "path": "assets/paintings/genesis-05.jpg",
+              "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+              "bytes": 656140
+            },
+            {
+              "path": "assets/paintings/exodus-03.jpg",
+              "sha256": "fe80281e7f6213973acc7302a1d689d846a4d83790e9b7de4e598995eb4114ee",
+              "bytes": 525071
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "pilot"
+          },
+          "claim_publication_commit": "fd7ee26aa93e5bf2bbc7e81c8c1bf4d3923eeb51",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          }
+        }
+      ],
       "artifacts": [],
       "review": null,
       "interpretive_limits": "An elderly patriarch seated in the shade of a broad tree in a modest ancient farming settlement, with a younger adult family member and children nearby, conveying a long life across generations. Their exact faces, ages and gathering are illustrative. Use natural, restrained detail rather than supernatural aging. No flood, drowning, funeral at sea, date inscription or invented cause of death. Genesis gives Methuselah 969 years and says he died; it does not identify his cause of death.",
@@ -216,7 +265,7 @@
       "id": "pilot-bg-methuselah-02",
       "kind": "background_automation",
       "started_at": "2026-12-09T18:59:22+00:00",
-      "generation_calls": 0,
+      "generation_calls": 1,
       "scene_ids": [
         "genesis-005-v025-v027"
       ],
