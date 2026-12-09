@@ -35,4 +35,10 @@ python3 scripts/verify_collection.py
 
 The Python state and gallery tools use the standard library. Image generation uses the built-in ChatGPT image tool; no API key or alternate billing provider is configured. GitHub Actions validates repository state; it does not generate images.
 
-The pilot report will distinguish foreground work, actual scheduled execution, preservation, visual review, and fresh-run continuation. Exact usage credits are recorded only when the environment exposes them.
+## Pilot status
+
+The first painting, Genesis 5:18–24, is generated, preserved, independently reviewed, and published. See [its review](production/reviews/genesis-005-v018-v024.md) and [foreground evidence](production/runs/pilot-foreground-01.json). One image-tool call was observed; measured credits were not exposed.
+
+A finite scheduler task is being tested for the remaining two scenes. Its saved configuration uses `existing_chat`; separate-chat execution is not established. The connector has no thread-mode selector, and browser access to the task settings was blocked by the browser security policy. See [the scheduler setup evidence](production/runs/scheduler-setup.json). Do not treat a saved schedule or a completed scheduler status as proof of generated and published artwork.
+
+The owner chose to pause after the pilot for quality and usage review. Exact usage credits are recorded only when the environment exposes them.
