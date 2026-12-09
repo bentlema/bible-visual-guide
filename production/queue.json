@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "bentlema/bible-visual-guide",
   "control": {
-    "enabled": true,
+    "enabled": false,
     "mode": "parallel_test",
     "allowed_scene_ids": [
       "genesis-006-v005-v008",
@@ -13,7 +13,9 @@
     "max_generation_calls_per_day": 5,
     "daily_timezone": "America/Boise",
     "stop_after_pilot": false,
-    "owner_direction": "Owner approved a bounded two-worker test after accepting Noah. No more than two new calls, one per worker; pause after test. No recurring production."
+    "owner_direction": "Owner approved a bounded two-worker test after accepting Noah. No more than two new calls, one per worker; pause after test. No recurring production.",
+    "stop_reason": "parallel_test_complete",
+    "paused_at": "2026-12-09T23:49:05+00:00"
   },
   "scenes": [
     {
@@ -482,7 +484,7 @@
       "verse_end": 12,
       "passage": "Genesis 6:9–12",
       "title": "Noah walked with God amid corruption",
-      "status": "generated",
+      "status": "accepted",
       "ready_for_generation": true,
       "blocked_reason": null,
       "priority": 60,
@@ -561,7 +563,18 @@
           "saved_at": "2026-12-09T23:40:12+00:00"
         }
       ],
-      "review": null,
+      "review": {
+        "reviewer": "Codex (000006 Visual Bible Reviewer)",
+        "decision": "accept",
+        "pixels_inspected": true,
+        "reviewed_at": "2026-12-09T23:49:05+00:00",
+        "image_sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+        "notes": {
+          "path": "production/reviews/genesis-006-v009-v012.md",
+          "sha256": "e6a654f2e68215af98c1c945786da8d14a330db3cda2fe7d3e82ec160c4e197d",
+          "bytes": 1974
+        }
+      },
       "interpretive_limits": "An ancient farming settlement and cultivated fields with a dignified, mature Noah in plain earth-toned clothing standing with three adult sons near a humble dwelling. Noah's sober peaceful demeanor contrasts with a tense, troubled settlement in the distant background; no graphic violence, no flood, no completed or under-construction ark, no visible divine figure. Represent the stated character of Noah and his family in a corrupt world, without suggesting sinlessness or making claims about genetics. Ages, faces, garments, dwelling and staging are illustrative.",
       "caption": "Noah walked with God amid corruption — Genesis 6:9–12. Artistic illustration; appearances and setting are not specified by the passage.",
       "claim": {
