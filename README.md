@@ -56,3 +56,8 @@ All three pilot paintings are accepted. Noah was explicitly approved by the owne
 ## Reusable production test
 
 The approved two-worker framework is defined in [parallel production](docs/PARALLEL-PRODUCTION.md). The saved [numbered task prompts](production/tasks/) are reusable and read their assignments from live main. Only VBG-000005 and VBG-000006 (Genesis 6:5–8 and 6:9–12) are prepared for the bounded test. VBG-000004 remains blocked. The queue is disabled pending verified fresh-chat scheduler setup and CI; three pilot calls remain counted and the cumulative ceiling is five. No further calls or recurring production are authorized beyond this test.
+
+
+## Next production trial and deferred storage decision
+
+The owner has chosen to continue using ordinary GitHub image blobs while testing scheduled generation toward 100 images/day and Genesis/Exodus completion. See [the staged GitHub-only production trial](docs/GENESIS-EXODUS-PRODUCTION-TRIAL.md) and [the storage architecture decision and research options](docs/STORAGE-ARCHITECTURE-OPTIONS.md). LFS, S3-compatible storage, billing changes and larger sustained production remain deferred. Existing bounded queue controls remain authoritative.
