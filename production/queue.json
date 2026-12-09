@@ -39,7 +39,7 @@
         {
           "id": "3cb42f2090b14f808f2bda1b26961f72",
           "run_id": "pilot-foreground-01",
-          "status": "reserved",
+          "status": "dispatched",
           "reserved_at": "2026-12-09T17:42:12+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -82,7 +82,10 @@
           "usage": {
             "status": "unavailable",
             "value": null
-          }
+          },
+          "authorized_at": "2026-12-09T17:42:32+00:00",
+          "dispatch_id": "8ea403a867264635aef41d99b69a0a5a",
+          "reservation_publication_commit": "59ff99caa7d8bf4bd05bb8770476423a7122df31"
         }
       ],
       "artifacts": [],
