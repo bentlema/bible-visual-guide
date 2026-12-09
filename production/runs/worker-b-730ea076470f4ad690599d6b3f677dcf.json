@@ -1,0 +1,49 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "run": {
+    "id": "worker-b-730ea076470f4ad690599d6b3f677dcf",
+    "kind": "background_automation",
+    "chat_thread_id": "6b19e133-de34-83e8-a834-6eb605df1088",
+    "scheduler_task_id": "6b19dd04b8408190a57e7d6e2403287e",
+    "scheduler_run_id": null,
+    "worker": "000005"
+  },
+  "reported_at": "2026-12-09T23:18:07+00:00",
+  "assignment": {
+    "id": "e6e80fad82ae4237a99b24630f1a07e4",
+    "batch_id": "parallel-test-01",
+    "scene_id": "genesis-006-v009-v012",
+    "passage": "Genesis 6:9–12",
+    "status": "unused"
+  },
+  "outcome": "stopped_before_claim",
+  "queue_snapshot": {
+    "commit": "b7727ac96c292448a8d7d159a6362f41109527e7",
+    "verified_by_queue_cli": true,
+    "enabled": true,
+    "remaining_total": 2,
+    "remaining_today": 2,
+    "remaining_run": 1
+  },
+  "blocker": {
+    "reason": "The saved Worker B assignment directs a stop if an unresolved claim or dispatch exists. Live main advanced during preflight and the verified queue recorded Worker A's unresolved claim before Worker B acquired any claim.",
+    "worker": "000004",
+    "scene_id": "genesis-006-v005-v008",
+    "run_id": "worker-a-df3753d5-860c-8324-8556-7afda74f7ade",
+    "state": "claimed"
+  },
+  "preflight": {
+    "queue_validate": true,
+    "scripture_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "exact_passage_read": true,
+    "reference_pixels_inspected": 4
+  },
+  "attempt_id": null,
+  "dispatch_id": null,
+  "observed_native_image_calls": 0,
+  "measured_usage": {
+    "status": "unavailable"
+  },
+  "original": null,
+  "result_publication": null
+}
