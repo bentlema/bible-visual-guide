@@ -471,7 +471,7 @@
       "verse_end": 12,
       "passage": "Genesis 6:9–12",
       "title": "Noah walked with God amid corruption",
-      "status": "claimed",
+      "status": "generating",
       "ready_for_generation": true,
       "blocked_reason": null,
       "priority": 60,
@@ -483,7 +483,56 @@
         "assets/paintings/genesis-05.jpg",
         "assets/paintings/exodus-03.jpg"
       ],
-      "attempts": [],
+      "attempts": [
+        {
+          "id": "df47ed7f4ede4c49a05a9d507084d314",
+          "run_id": "worker-b-5da1bc60-f3a4-832f-943d-dd2de7a40432",
+          "status": "reserved",
+          "reserved_at": "2026-12-09T23:37:49+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-006-v009-v012.txt",
+            "sha256": "e5630d03a68721030a73014d5d5333c4d9fd9a54db3ca8b44e3ce20eb3c38c93",
+            "bytes": 1347
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-006-v009-v012.md",
+              "sha256": "11c2e3918da83202c580840dba69515ee99f36b718e5ab31a8e29242e0d95afa",
+              "bytes": 1714
+            },
+            {
+              "path": "assets/paintings/genesis-01.jpg",
+              "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+              "bytes": 588479
+            },
+            {
+              "path": "assets/paintings/genesis-03.jpg",
+              "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+              "bytes": 629691
+            },
+            {
+              "path": "assets/paintings/genesis-05.jpg",
+              "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+              "bytes": 656140
+            },
+            {
+              "path": "assets/paintings/exodus-03.jpg",
+              "sha256": "fe80281e7f6213973acc7302a1d689d846a4d83790e9b7de4e598995eb4114ee",
+              "bytes": 525071
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "parallel_test"
+          },
+          "claim_publication_commit": "9b26f30968fcc672700a71fbc3351967daa1fe6a",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          }
+        }
+      ],
       "artifacts": [],
       "review": null,
       "interpretive_limits": "An ancient farming settlement and cultivated fields with a dignified, mature Noah in plain earth-toned clothing standing with three adult sons near a humble dwelling. Noah's sober peaceful demeanor contrasts with a tense, troubled settlement in the distant background; no graphic violence, no flood, no completed or under-construction ark, no visible divine figure. Represent the stated character of Noah and his family in a corrupt world, without suggesting sinlessness or making claims about genetics. Ages, faces, garments, dwelling and staging are illustrative.",
@@ -557,7 +606,7 @@
       "id": "worker-b-5da1bc60-f3a4-832f-943d-dd2de7a40432",
       "kind": "background_automation",
       "started_at": "2026-12-09T23:37:16+00:00",
-      "generation_calls": 0,
+      "generation_calls": 1,
       "scene_ids": [
         "genesis-006-v009-v012"
       ],
