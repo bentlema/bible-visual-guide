@@ -372,7 +372,7 @@
       "verse_end": 8,
       "passage": "Genesis 6:5–8",
       "title": "Wickedness, judgment, and grace",
-      "status": "generated",
+      "status": "accepted",
       "ready_for_generation": true,
       "blocked_reason": null,
       "priority": 50,
@@ -451,7 +451,18 @@
           "saved_at": "2026-12-09T23:20:47+00:00"
         }
       ],
-      "review": null,
+      "review": {
+        "reviewer": "Codex (000006 Visual Bible Reviewer)",
+        "decision": "accept",
+        "pixels_inspected": true,
+        "reviewed_at": "2026-12-09T23:47:50+00:00",
+        "image_sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+        "notes": {
+          "path": "production/reviews/genesis-006-v005-v008.md",
+          "sha256": "a1a44aca6626c6ac11344cc5d15f6a95d163828d4b2f0336b792361e94e7caa5",
+          "bytes": 1659
+        }
+      },
       "interpretive_limits": "A sober wide ancient agricultural settlement under gathering storm clouds, signs of human discord shown only as distant arguing silhouettes, with one modestly clothed man (Noah) standing apart in quiet humility and a gentle opening of light. The mood contrasts the earth's moral corruption with Noah finding grace in the eyes of the LORD. Do not show any divine face or body, physical flood waters, an ark, graphic violence, or an invented specific crime. The figures and landscape are artistic evocations, not recorded details; do not imply that the clouds themselves are God or that Noah earns grace.",
       "caption": "Wickedness, judgment, and grace — Genesis 6:5–8. Artistic illustration; appearances and setting are not specified by the passage.",
       "claim": {
