@@ -233,7 +233,7 @@
       "verse_end": 32,
       "passage": "Genesis 5:28–32",
       "title": "Lamech names Noah in hope of comfort",
-      "status": "pending",
+      "status": "claimed",
       "priority": 30,
       "brief_path": "production/scenes/genesis-005-v028-v032.md",
       "prompt_path": "production/prompts/genesis-005-v028-v032.txt",
@@ -247,7 +247,11 @@
       "artifacts": [],
       "review": null,
       "interpretive_limits": "A father gently holds his newborn son near the entrance of a modest ancient dwelling, with the mother resting nearby and tilled earth visible beyond. The family and worked soil evoke Lamech naming Noah in hope of comfort concerning toil and the cursed ground. This is an illustrative birth and naming scene; do not show an ark, flood, rainbow, crucifix or future adult sons as contemporaries at the birth. Avoid implying Noah removes the whole curse. Faces, dwelling and exact gestures are artistic choices.",
-      "caption": "Lamech names Noah in hope of comfort — Genesis 5:28–32. Artistic illustration; appearances and setting are not specified by the passage."
+      "caption": "Lamech names Noah in hope of comfort — Genesis 5:28–32. Artistic illustration; appearances and setting are not specified by the passage.",
+      "claim": {
+        "run_id": "pilot-bg-noah-03",
+        "claimed_at": "2026-12-09T19:07:56+00:00"
+      }
     },
     {
       "id": "genesis-006-v001-v004",
@@ -295,6 +299,19 @@
       "generation_calls": 1,
       "scene_ids": [
         "genesis-005-v025-v027"
+      ],
+      "usage": {
+        "status": "unavailable",
+        "value": null
+      }
+    },
+    {
+      "id": "pilot-bg-noah-03",
+      "kind": "background_automation",
+      "started_at": "2026-12-09T19:07:56+00:00",
+      "generation_calls": 0,
+      "scene_ids": [
+        "genesis-005-v028-v032"
       ],
       "usage": {
         "status": "unavailable",
