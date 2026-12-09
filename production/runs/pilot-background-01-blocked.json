@@ -1,0 +1,91 @@
+{
+  "schema_version": 1,
+  "run_id": "pilot-background-01-blocked",
+  "date": "2026-12-09",
+  "execution_kind": "background_automation",
+  "starting_source_commit": "f25140d3e01cc098eba73796f46fe9052b92345a",
+  "task_id": "Automation_d7f969d8fdcc819186d042c7ce5b5fb3",
+  "scheduler_run_id": "0bb4c43a-086c-8324-a154-4db45cfe8cc9",
+  "chat_id": null,
+  "thread_mode": "existing_chat",
+  "background_execution_verified": true,
+  "fresh_chat_execution_verified": false,
+  "status": "blocked_before_claim",
+  "tool_access": {
+    "github_connector_read": "verified",
+    "github_connector_write": "report publication attempted using Git objects and expected-head ref update; verify via subsequent readback",
+    "shell": "available",
+    "local_git_remote": "failed: Could not resolve host: github.com",
+    "built_in_image_tool": "advertised; not invoked",
+    "original_output_transport": "not established on this execution surface; built-in tool contract returns rendered image without documented original-byte transfer to repository and requires ending after generation",
+    "reference_pixel_inspection": "four approved JPEGs fetched from pinned main via base64 and visually inspected",
+    "queue_cli": "not executed: unable to obtain and synchronize a fresh Git checkout of live main; no state edits or bypass attempted"
+  },
+  "inputs": {
+    "required_docs_read": [
+      "AGENTS.md",
+      "README.md",
+      "docs/WORKER.md",
+      "docs/AUTOMATION.md",
+      "production/queue.json"
+    ],
+    "source_path": "source/data/TEXT-PCE.txt",
+    "recorded_source_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "source_verification": "Connector base64 read returned exact Genesis 5:25–32 text matching the two briefs; full SHA-256 not independently recomputed",
+    "briefs_and_prompts_read": [
+      "genesis-005-v025-v027",
+      "genesis-005-v028-v032"
+    ],
+    "reference_paths": [
+      "assets/paintings/genesis-01.jpg",
+      "assets/paintings/genesis-03.jpg",
+      "assets/paintings/genesis-05.jpg",
+      "assets/paintings/exodus-03.jpg"
+    ],
+    "reference_findings": "Warm parchment, fine engraved contours, layered ochre/olive earth and muted blue distant mountains, soft luminous light, wide composition. Preserve this style without copying reference subjects."
+  },
+  "published_queue_observed": {
+    "accepted": [
+      "genesis-005-v018-v024"
+    ],
+    "pending": [
+      "genesis-005-v025-v027",
+      "genesis-005-v028-v032"
+    ],
+    "unfinished_dispatches": 0,
+    "enabled": true,
+    "mode": "pilot",
+    "next_eligible_scene": "genesis-005-v025-v027",
+    "selection_only_after_pilot": "genesis-006-v001-v004"
+  },
+  "prior_accepted_artifact": {
+    "path": "assets/originals/genesis-005-v018-v024.png",
+    "sha256": "d5880371554a1235f2c681c9be3115fbae0b2b5984d3b6c29c06d21fe39ed5d1",
+    "bytes": 3899810,
+    "width": 1672,
+    "height": 941,
+    "review": "accepted per published queue; not newly independently reviewed"
+  },
+  "claims": [],
+  "attempts": [],
+  "new_artifacts": [],
+  "new_visual_reviews": [],
+  "gallery_changes": [],
+  "image_call_budget": {
+    "prior_reserved": 1,
+    "run_consumed": 0,
+    "total_reserved": 1,
+    "max_total": 3,
+    "remaining_total": 2,
+    "max_per_run": 2,
+    "max_per_day": 3,
+    "remaining_daily_at_read": 2
+  },
+  "usage": {
+    "status": "unavailable",
+    "value": null
+  },
+  "stop_reason": "No verified fresh local checkout of the published main commit for queue CLI and read-only dispatch checks. Original output transport also unverified. Stop before claim and do not call an alternative provider.",
+  "continuation": "Scheduled run independently read published queue and identified the next unfinished scene; fresh-chat execution and unattended image generation/preservation remain unproven.",
+  "owner_pause": "No more images or recurring production authorized by this run. Queue control remains as published because changing it without the documented CLI would bypass validation. No result commit or completion receipt for images because no image was generated."
+}
