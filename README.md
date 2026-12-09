@@ -48,3 +48,7 @@ Two pilot calls have been used and one remains. The queue's per-run limit is **o
 The [initial pilot result](docs/PILOT-RESULT.md), [first background report](production/runs/pilot-background-01-blocked.json), and [initial acceptance evidence](production/runs/pilot-acceptance-2026-12-09.json) preserve the earlier blocked outcome. The fresh-chat task was configured through the task-creation UI; the connector itself still lacks environment/thread-mode selectors.
 
 The owner chose to pause after the pilot for quality and usage review. Exact usage credits are recorded only when the environment exposes them.
+
+## Pilot closure
+
+All three pilot paintings are accepted. Noah was explicitly approved by the owner after viewing the painting. All three image calls are used and production is paused. See [the current closure record](docs/PILOT-CLOSURE.md); earlier status paragraphs above describe the historical test sequence.

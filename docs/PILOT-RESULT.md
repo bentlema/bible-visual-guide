@@ -45,3 +45,7 @@ Configure a supported task execution surface that has working Git synchronizatio
 The owner can inspect the task settings in Scheduled and provide the available environment/execution options. The connector does not expose those settings, and the browser security block prevents configuring them from this session. Once a capable environment is selected, resume only the two untouched pilot scenes under the existing three-call cap, then pause again for owner quality and usage review. Do not silently introduce API billing or start recurring production.
 
 OpenAI's [scheduled-task documentation](https://learn.chatgpt.com/docs/automations) describes standalone tasks and project execution, but that documentation is not a substitute for verifying the actual configured environment.
+
+## Final disposition
+
+The pilot subsequently completed with three accepted originals, including the owner's explicit approval of Noah. See [pilot closure](PILOT-CLOSURE.md) for the current disposition.
