@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "bentlema/bible-visual-guide",
   "control": {
-    "enabled": true,
+    "enabled": false,
     "mode": "pilot",
     "allowed_scene_ids": [
       "genesis-005-v018-v024",
@@ -14,7 +14,9 @@
     "max_generation_calls_per_day": 3,
     "daily_timezone": "America/Boise",
     "stop_after_pilot": true,
-    "owner_direction": "Pause after the three-painting pilot to review quality and usage."
+    "owner_direction": "Pause after the three-painting pilot to review quality and usage.",
+    "stop_reason": "background_environment_blocked",
+    "paused_at": "2026-12-09T17:59:03+00:00"
   },
   "scenes": [
     {

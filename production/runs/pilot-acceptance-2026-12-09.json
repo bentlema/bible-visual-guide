@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "date": "2026-12-09",
+  "status": "partial_pilot_paused_environment_blocked",
+  "foreground": {
+    "status": "passed",
+    "observed_image_calls": 1,
+    "accepted_scene": "genesis-005-v018-v024",
+    "original_commit": "2225d60fa5f44a917d777e4e4b2bdb832205939f",
+    "review_commit": "63d3b09033fc83b9ccd79ab22629b5e34c5b711e",
+    "report": "production/runs/pilot-foreground-01.json"
+  },
+  "scheduler": {
+    "task_id": "Automation_d7f969d8fdcc819186d042c7ce5b5fb3",
+    "run_id": "0bb4c43a-086c-8324-a154-4db45cfe8cc9",
+    "thread_mode": "existing_chat",
+    "is_enabled": false,
+    "schedule_status": "finished",
+    "scheduled_for": "2026-12-09T17:50:21Z",
+    "started_at": "2026-12-09T17:51:50.804822Z",
+    "completed_at": "2026-12-09T17:54:11.204157Z",
+    "recorded_status": "completed",
+    "environment_selection": "inherited",
+    "environment_details": null,
+    "report_commit": "34125f1dbfe51ef0d2c6d71aa24b539c2501772d",
+    "report": "production/runs/pilot-background-01-blocked.json",
+    "observed_image_calls": 0
+  },
+  "verified": [
+    "Foreground native image generation",
+    "Exact foreground original preservation",
+    "Independent foreground pixel review",
+    "Actual scheduled invocation",
+    "Background GitHub connector read/write",
+    "Background recognition of completed work and next scene",
+    "Published repository validation"
+  ],
+  "not_established": [
+    "Unattended native image generation and exact-original publication",
+    "Independent fresh-chat execution",
+    "Parallel painting workers",
+    "Measured credits, tokens, or dollar usage"
+  ],
+  "blockers": [
+    "Background shell could not resolve github.com for required live checkout and publication verification.",
+    "Background report describes an image-tool contract without established original-byte transport and requiring an end after generation; no image call was made.",
+    "Scheduler connector lacks environment/thread-mode selectors; browser navigation to ChatGPT settings was blocked by browser security policy."
+  ],
+  "production": {
+    "paused": true,
+    "reason": "background_environment_blocked",
+    "calls_consumed": 1,
+    "calls_remaining": 2,
+    "call_cap_total": 3,
+    "pending_scenes": [
+      "genesis-005-v025-v027",
+      "genesis-005-v028-v032"
+    ],
+    "selection_only_after_pilot": "genesis-006-v001-v004"
+  },
+  "usage": {
+    "status": "unavailable",
+    "credits": null,
+    "tokens": null,
+    "dollar_cost": null
+  },
+  "required_next_step": "Select a supported task execution environment with verified Git synchronization, built-in image generation returning transferable originals, and continuation after generation. Verify standalone/new-chat selection separately. Keep paused until configured; rerun only the two remaining pilot scenes within the unchanged three-call cap."
+}

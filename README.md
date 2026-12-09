@@ -39,6 +39,8 @@ The Python state and gallery tools use the standard library. Image generation us
 
 The first painting, Genesis 5:18–24, is generated, preserved, independently reviewed, and published. See [its review](production/reviews/genesis-005-v018-v024.md) and [foreground evidence](production/runs/pilot-foreground-01.json). One image-tool call was observed; measured credits were not exposed.
 
-A finite scheduler task is being tested for the remaining two scenes. Its saved configuration uses `existing_chat`; separate-chat execution is not established. The connector has no thread-mode selector, and browser access to the task settings was blocked by the browser security policy. See [the scheduler setup evidence](production/runs/scheduler-setup.json). Do not treat a saved schedule or a completed scheduler status as proof of generated and published artwork.
+The actual scheduled background test ran and recognized the completed painting and the next two scenes. It stopped before claiming work because its shell could not resolve GitHub for the required live checkout. Its image-tool contract also did not establish transferable original bytes and continuation after generation. No additional image calls were used. The task is disabled/finished and production is explicitly paused.
+
+See [the pilot result](docs/PILOT-RESULT.md), [background report](production/runs/pilot-background-01-blocked.json), and [acceptance evidence](production/runs/pilot-acceptance-2026-12-09.json). The saved task uses `existing_chat`; independent fresh-chat execution is not established. The connector exposes no environment/thread-mode selector, and browser navigation to ChatGPT task settings was blocked by the browser security policy.
 
 The owner chose to pause after the pilot for quality and usage review. Exact usage credits are recorded only when the environment exposes them.

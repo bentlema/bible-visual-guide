@@ -68,3 +68,9 @@ A scheduler's completed status alone does not establish acceptance. Verify the p
 Parallel workers can be considered after that proof. [Subagents consume additional model and tool work](https://learn.chatgpt.com/docs/agent-configuration/subagents.md); greater concurrency is a speed choice, not an established usage saving. [Image availability and usage depend on the execution surface and plan](https://learn.chatgpt.com/docs/image-generation.md).
 
 The bounded assignment is in `production/task-prompt.txt`. Schedule it only as a finite pilot task. Do not create an ongoing production cadence after it finishes.
+
+## Observed pilot result — December 9, 2026
+
+The foreground painting completed and was independently reviewed. One actual scheduled background run then accessed the repository, read the queue and references, recognized that first painting, selected Genesis 5:25–27 next, and published a report through the GitHub connector. It stopped before claiming a scene or making another image call: shell Git could not resolve GitHub, and its advertised image tool did not establish exact-byte transfer followed by repository publication. The scheduled task is finished/disabled and the queue is paused with `background_environment_blocked`. One of three image calls is used; two remain unspent.
+
+The image tool available in this foreground Work execution returned both exact PNG bytes and a local original path and permitted subsequent saving/publication. Do not assume a scheduled task inherits that contract. Select and verify a capable execution environment before re-enabling the queue. A connector-backed checkout implementation alone would not establish image-output transport. Preserve the live-head and original-preservation checks. See [the result and next step](PILOT-RESULT.md).
