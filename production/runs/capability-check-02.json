@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "observed_at": "2026-12-09",
+  "task": {
+    "id": "6b19a0e0b42c81908811daddda77022b",
+    "title": "Run one Visual Bible capability check for: https://github.com/bentlema/bible-vis",
+    "thread_mode": "new_chat",
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "low",
+    "environment_selection": "inherited",
+    "environments": null,
+    "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Boise:20261209T114500\nEND:VEVENT"
+  },
+  "execution": {
+    "id": "18de54d2-a0fc-8328-992f-c444b093b133",
+    "recorded_status": "completed",
+    "scheduled_for": "2026-12-09T18:45:00Z",
+    "started_at": "2026-12-09T18:46:01.634043Z",
+    "completed_at": "2026-12-09T18:47:24.821036Z",
+    "chat_ref": {
+      "type": "chatgpt",
+      "id": "d3dd5297-4ea8-8320-8d9d-dab91f4c3d2e"
+    }
+  },
+  "reported_result": "**Visual Bible capability check `BVG-CAPABILITY-CHECK-02` passed the read-only checks.** A later bounded image test still needs to prove that the native tool’s exact output can be saved and published from this environment.\n\nLive `main` was `e62530c789015bdd3b800a5f27cd42afaec15688`. The disposable checkout matched that commit and stayed clean. [Verified source commit](https://github.com/bentlema/bible-visual-guide/commit/e62530c789015bdd3b800a5f27cd42afaec15688)\n\n| Evidence | Result |\n|---|---|\n| Tested — GitHub connector | Read the assignment from live `main` and fetched the queue, `AGENTS.md`, and worker instructions at the verified commit. |\n| Tested — shell Git | Resolved live `main` independently and cloned it. `queue.py validate` passed for all four scenes. `verify-publication` confirmed the existing published commit. The local image viewer opened `assets/paintings/genesis-01.jpg` for visual inspection. |\n| Advertised — native image tool | `image_gen__imagegen` returns `image_url` and an optional `output_hint`. The display interface supports data URLs. Built-in guidance describes copying a locally saved output, and the GitHub connector offers binary blob upload and branch updates. |\n| Unknown | The tool contract provides no local-path field or byte-for-byte original guarantee. This shell had no readable `$CODEX_HOME/generated_images` directory at check time. Access to a newly generated original, continued shell and connector access after generation, and repository write permissions remain unverified. |\n| Blockers | Read-only access worked. Production readiness still depends on retrieving the exact original and verifying its published bytes. |\n\n**Pilot status.** The queue is paused with `background_environment_blocked`. Genesis 5:18–24, *Enoch walked with God*, is accepted. Genesis 5:25–27 and 5:28–32 are untouched, and Genesis 6:1–4 remains an untouched post-pilot checkpoint. [Queue at the verified commit](https://github.com/bentlema/bible-visual-guide/blob/e62530c789015bdd3b800a5f27cd42afaec15688/production/queue.json)\n\nThe execution environment exposed Git 2.56.1 and Python 3.12.16. Run, chat, and model identifiers and measured usage were unavailable. **Zero image calls were made.** Native generation, exact-original preservation, and publication of a new image remain untested. The repository, production queue, and schedules were left unchanged, and both unused pilot calls were preserved.",
+  "result_scope": "Configuration and actual scheduled result recorded. Git and local-image checks are reported by the background worker. No image generation or original-output preservation was tested.",
+  "observed_image_calls": 0,
+  "next_test": "One authorized pilot image call for genesis-005-v025-v027; preserve and publish before any further image call."
+}

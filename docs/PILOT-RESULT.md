@@ -1,6 +1,8 @@
 # Pilot result — December 9, 2026
 
-**Partial pilot complete; production paused at one accepted painting out of three.** The repository workflow and foreground production work. Unattended image generation and preservation remain blocked by the scheduled execution environment.
+**Initial result:** the pilot paused at one accepted painting out of three because of the first scheduled environment's limitations. The historical findings below describe that first test.
+
+**Follow-up:** the user configured a new-chat task with GPT-6.2 Sol and Light effort. Its December 9 read-only run successfully checked GitHub access, a fresh shell Git checkout at live main, queue validation, exact-publication verification, and local image viewing, with zero image calls. [Recorded follow-up evidence](../production/runs/capability-check-02.json). The coordinator has enabled a one-call Methuselah transaction within the unchanged three-call pilot ceiling. Actual background image generation and original preservation remain unverified until that bounded test returns and its files are checked.
 
 ## Delivered
 
