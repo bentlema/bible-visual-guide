@@ -798,7 +798,7 @@
         {
           "id": "6b065384878e4856ab657cb9ee736b08",
           "run_id": "worker-a-test03-text-v1-36512fe3-1c20-8325-bb1d-e28c099a536d",
-          "status": "reserved",
+          "status": "dispatched",
           "reserved_at": "2026-12-10T13:55:17+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -827,7 +827,10 @@
             "path": "production/editorial/genesis-007-v001-v005-text-v1-review.json",
             "sha256": "011a312f0c8be71f28200adb75aa0172418a03f75ec86b8b1eb275dc8d498d5c",
             "bytes": 2962
-          }
+          },
+          "authorized_at": "2026-12-10T13:56:52+00:00",
+          "dispatch_id": "1fe697c4ca3b41889a6950a4ede758ce",
+          "reservation_publication_commit": "7d0ea94b288217ceb4b1212ba99d043246fe9f00"
         }
       ],
       "artifacts": [],
