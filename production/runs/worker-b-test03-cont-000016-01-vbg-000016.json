@@ -1,0 +1,98 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "worker": "000005",
+  "kind": "background_automation",
+  "batch_id": "parallel-test-03",
+  "queue_run_id": "test03-cont-000016-01",
+  "assignment_id": "e52b9e3a608f4f60a94c2e0a2834cb0e",
+  "scheduler": {
+    "task_id": "6b19dd04b8408190a57e7d6e2403287e",
+    "run_id": "6bc819b0-6ddc-832a-add1-240456661aab",
+    "started_at_utc": "2026-12-10T17:11:36.227899Z",
+    "ended_at_utc": null
+  },
+  "source_main": "3039891e0362c3a92301fda15cf697058233e35a",
+  "verified_resume_commit": "f329d8f20c2483174f0eeac687b84b90ac40f026",
+  "verified_activation_commit": "c3210c37c2a11024746ca49771246871b7b9cc8a",
+  "scene": {
+    "id": "genesis-008-v013-v014",
+    "sequence": "VBG-000016",
+    "status": "pending"
+  },
+  "editorial_attestation": {
+    "path": "production/editorial/genesis-008-v013-v014-continuation-v1-review.json",
+    "sha256": "d549ec05f7416ec2f9326161cf7b5cc3a066675f11474362374d3e97323fa474",
+    "bytes": 1079
+  },
+  "reviewed_inputs": [
+    {
+      "path": "production/scenes/genesis-008-v013-v014-text-v1.md",
+      "bytes": 2427,
+      "sha256": "7ac6184898969d96af99c013eda97f1055c6dabe5cd94d08a4936c281aacb9a0"
+    },
+    {
+      "path": "production/prompts/genesis-008-v013-v014-text-v1.txt",
+      "bytes": 1051,
+      "sha256": "67bd4bf8b218b1e95eeecff198e92a41416e40920d94deac0d9fab0e8b84d9c4"
+    },
+    {
+      "path": "art-direction/scenes/genesis-008-v013-v014/v1.json",
+      "bytes": 5505,
+      "sha256": "8888749e2037e0f63e7bedc73e4c0bddc7dc280c8495c24d980c86c868b69d5c"
+    }
+  ],
+  "prior_worker_original_verified": {
+    "mime_type": "image/png",
+    "width": 1672,
+    "height": 941,
+    "sha256": "c2165171f0e9e359f23305bf74712d4431ed486f9b3da8496582f663e77c103c",
+    "bytes": 3425996,
+    "ext": "png",
+    "path": "assets/originals/genesis-008-v006-v012.png",
+    "blob": "406cf111621e04cb4c0db04847612babd9719cbe"
+  },
+  "preflight_observed_at_utc": "2026-12-10T17:14:02.563136+00:00",
+  "preflight": {
+    "native_tool": "image_gen__imagegen",
+    "original_access": "data_url",
+    "external_staging_write_and_read_verified": true,
+    "prompt_ends_with_lf": false,
+    "prompt_final_byte_hex": "2e"
+  },
+  "clock": {
+    "source": "system UTC via Python datetime",
+    "precision": "microsecond",
+    "timezone": "UTC"
+  },
+  "claim": null,
+  "reservation": null,
+  "dispatch": null,
+  "dispatch_readback": null,
+  "native_tool_calls": 0,
+  "tool_start_utc": null,
+  "tool_response_utc": null,
+  "provider_request_id": null,
+  "measured_usage": null,
+  "original": null,
+  "original_preserved_at_utc": null,
+  "artwork_result_publication": null,
+  "result": "stopped_before_claim",
+  "stop_reason": "The exact independently approved prompt ends with byte 0x2e and contains no trailing newline. Appending the required newline would change the attested prompt bytes.",
+  "call_accounting": {
+    "reserved_calls_total": 8,
+    "reserved_calls_today": 2,
+    "reserved_calls_run": 0,
+    "remaining_total": 10,
+    "remaining_today": 16,
+    "remaining_run": 1,
+    "day": "2026-12-10",
+    "timezone": "America/Boise",
+    "reserved_calls_by_this_invocation": 0
+  },
+  "untouched_later_worker_assignments": [
+    "genesis-008-v015-v019",
+    "genesis-008-v020-v022",
+    "genesis-009-v001-v007",
+    "genesis-009-v008-v011"
+  ]
+}

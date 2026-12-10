@@ -2,7 +2,7 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
-**Last verified:** 2026-12-10 10:03 MST, pre-handoff main [f329d8f20c2483174f0eeac687b84b90ac40f026](https://github.com/bentlema/bible-visual-guide/commit/f329d8f20c2483174f0eeac687b84b90ac40f026). Test 03 is active. Ten final inputs passed independent review, both first assignments are published, and two one-time worker runs plus one conditional review handoff are scheduled. No new worker result at this checkpoint.
+**Last verified:** 2026-12-10 10:28 MST, pre-handoff main [3039891e0362c3a92301fda15cf697058233e35a](https://github.com/bentlema/bible-visual-guide/commit/3039891e0362c3a92301fda15cf697058233e35a), [successful push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48600398693). Both first Test 03 continuation invocations stopped before claim on the exact prompt newline mismatch. Reconciliation is required before either slot advances.
 
 ## Resume procedure
 
@@ -29,18 +29,25 @@ Next metadata work can begin with the remaining earlier Noah original in Genesis
 - PRs [#3](https://github.com/bentlema/bible-visual-guide/pull/3), [#4](https://github.com/bentlema/bible-visual-guide/pull/4) and [#5](https://github.com/bentlema/bible-visual-guide/pull/5) merged. PR #2 remains a historical draft. Reviewer 000006 completed run `dc79a641-bc7c-8329-bff2-0be60763f814`. It verified all ten exact prompt/brief/spec sets, all 45 KJV PCE verse lines, and source, reference and profile pins. The seven unchanged prompts retained their hashes. The other three corrections cover no exposed land (000012), the eight family members by relationship (000013) and Noah and his sons receiving the message (000019). All 30 input fingerprints were checked again on integrated main.
 - Guard and author commits remain ancestors of main. Integrated main `13cf3505d4e6ecdd87e74c371c08bd745ce6a4c6` passed 45 local tests plus queue, art direction, collection and gallery checks and [push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48598445721). [Activation](https://github.com/bentlema/bible-visual-guide/commit/c3210c37c2a11024746ca49771246871b7b9cc8a) ([push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48598936805)); [Worker A assignment](https://github.com/bentlema/bible-visual-guide/commit/2d33586ba5f7f8209a9617a8b5b091816fd716fe) ([push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48599382043)); [Worker B assignment](https://github.com/bentlema/bible-visual-guide/commit/f329d8f20c2483174f0eeac687b84b90ac40f026) ([push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48599879015)). Engineering issue #1 closed as completed.
 - The earlier two pilot tool intervals were 27.3 s and 22 s without observed overlap. Provider usage and actual rendering concurrency remain unavailable. Gather fresh native intervals, receipt readbacks and bottlenecks as scenes publish.
-- Use the two matching terminal scheduler results and exact published receipts to decide each next fresh invocation. Reviewer 000006 has a bounded assignment to verify both actual terminal outcomes, inspect the saved originals, publish visual decisions, and then arrange a single existing coordinator continuation if terminal and unscheduled. Next ordered scenes after verified results are 000011 and 000017. No new owner decision required. Phase 4 remains conditional.
+- Both matching worker results are terminal. Each result timestamp follows its matching run start. On live main both target assignments remain unclaimed; both scenes are pending with empty attempts, artifacts and reviews. No referenced original exists for either scene, so there is no pixel review or observed-output metadata. The two runs used zero new reservations and made zero native calls. No native timing or provider usage was available. Both failed attempts to publish their stop evidence; the exact recovered receipts below preserve the pre-claim records. The queue CLI could not produce a normal run receipt because no queue run was claimed.
+
+| Scene / worker | Queue invocation | Scheduler run | Result created / terminal (UTC, Dec 10) | Elapsed | Stop evidence |
+|---|---|---|---|---|---|
+| VBG-000010 / 000004 | `test03-cont-000010-01` | `0a21f6e4-3be0-8323-9d19-478bc3ea5073` | 17:09:20.725574 / 17:09:20.937890 | 222.17 s | [Scene stop receipt](../production/runs/worker-a-test03-cont-000010-01-vbg-000010.json) |
+| VBG-000016 / 000005 | `test03-cont-000016-01` | `6bc819b0-6ddc-832a-add1-240456661aab` | 17:15:21.947382 / 17:15:22.184003 | 225.96 s | [Scene stop receipt](../production/runs/worker-b-test03-cont-000016-01-vbg-000016.json) and [worker stop record](../production/runs/worker-b-test03-cont-000016-01.json) |
+
+- Rechecked the brief, spec and prompt fingerprints against both editorial attestations. The approved prompt files are 1,374 and 1,051 bytes respectively and both end in period (0x2e). Appending LF changes the independently attested hashes. The next coordinator action is to reconcile the task/pilot trailing-LF instruction with the actual capability contract and exact approved bytes. Either resolve the instruction with verified support for dispatching the approved files as saved or prepare versioned prompts with the LF and obtain independent exact-byte review before resuming. Keep the original inputs and attestations. The first ordered assignments remain 000010 and 000016. No successor worker or Phase 4 has been arranged.
 
 ## Existing reusable scheduled tasks
 
-All use fresh chats. Scheduler evidence at 2026-12-10 10:03 MST. An older result cannot establish the outcome of a newer invocation.
+All use fresh chats. The coordinator continuation has exactly one occurrence, and its original prompt, model, effort and fresh-chat setting were confirmed by readback.
 
 | Task | ID | Model / effort | Verified state |
 |---|---|---|---|
-| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | gpt-6.2-astra / xhigh | Run 82478838-0ae8-832f-ba6c-e8cbed13266f in progress at readback. Its 09:50 schedule refers to the current invocation. |
-| 000004 Worker A | `6b19dccb73c08190a5c4f655a10a4de5` | gpt-6.2-sol / low | One-time 2026-12-10T10:10:00-07:00; previous run 36512fe3-1c20-8325-bb1d-e28c099a536d completed. VBG-000010 only, queue ID test03-cont-000010-01. |
-| 000005 Worker B | `6b19dd04b8408190a57e7d6e2403287e` | gpt-6.2-sol / low | One-time 2026-12-10T10:10:00-07:00; previous run 792cf9b2-fd28-832c-8e8e-50ee83486811 completed. VBG-000016 only, queue ID test03-cont-000016-01. |
-| 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | gpt-6.2-sol / xhigh | One-time 2026-12-10T10:27:00-07:00; previous run dc79a641-bc7c-8329-bff2-0be60763f814 completed. Check both new terminal outcomes, then review published pixels. |
+| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | gpt-6.2-astra / xhigh | Previous run `82478838-0ae8-832f-ba6c-e8cbed13266f` completed at 10:07:31 MST. One continuation scheduled for December 10 at 11:15 MST to reconcile both stops. |
+| 000004 Worker A | `6b19dccb73c08190a5c4f655a10a4de5` | gpt-6.2-sol / low | Finished. VBG-000010 stopped before claim. No next occurrence. |
+| 000005 Worker B | `6b19dd04b8408190a57e7d6e2403287e` | gpt-6.2-sol / low | Finished. VBG-000016 stopped before claim. No next occurrence. |
+| 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | gpt-6.2-sol / xhigh | This bounded review handoff reconciled both pre-claim stops. No additional review arranged. |
 
 ## Conditional owner authorization — Phase 4 capacity trial (2026-12-10)
 

@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "repository": "bentlema/bible-visual-guide",
+  "batch_id": "parallel-test-03",
+  "worker": "000004",
+  "kind": "background_automation",
+  "scene_id": "genesis-007-v006-v010",
+  "sequence": "VBG-000010",
+  "assignment_id": "53ac3d620a7447478e439b0d385c28c5",
+  "queue_run_id": "test03-cont-000010-01",
+  "scheduler": {
+    "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+    "run_id": "0a21f6e4-3be0-8323-9d19-478bc3ea5073",
+    "started_at_utc": "2026-12-10T17:05:38.764848Z",
+    "completed_at_utc": null
+  },
+  "source_main": "3039891e0362c3a92301fda15cf697058233e35a",
+  "activation": {
+    "commit": "c3210c37c2a11024746ca49771246871b7b9cc8a",
+    "push_ci": 48598936805
+  },
+  "resume": {
+    "commit": "2d33586ba5f7f8209a9617a8b5b091816fd716fe",
+    "push_ci": 48599382043
+  },
+  "editorial_attestation": {
+    "path": "production/editorial/genesis-007-v006-v010-continuation-v1-review.json",
+    "sha256": "e79617039f4725334e672cb915ccb837313ad4f6d9c1a8a946aa901e56785534",
+    "bytes": 1085
+  },
+  "reviewed_inputs": [
+    {
+      "path": "production/scenes/genesis-007-v006-v010-text-v1.md",
+      "bytes": 2887,
+      "sha256": "ee2527b9825c822e69d3efd347599a5560ebdfa7cec72cc14c238ff94de7ac34"
+    },
+    {
+      "path": "production/prompts/genesis-007-v006-v010-text-v1.txt",
+      "bytes": 1374,
+      "sha256": "efb6032f22f1ac0b921fafe035ba0c1c2cf28764b336598f543a3941df776560"
+    },
+    {
+      "path": "art-direction/scenes/genesis-007-v006-v010/v1.json",
+      "bytes": 5971,
+      "sha256": "bb3716c0ded8580c1c53fe4b2b3593101d52d6f1bfc7b59e5825a72eb51e3ed4"
+    }
+  ],
+  "prompt_preflight": {
+    "has_trailing_lf": false,
+    "checked_at_utc": "2026-12-10T17:08:07.275133360Z",
+    "clock_source": "GNU date -u, system realtime clock",
+    "clock_precision": "nanoseconds as printed",
+    "with_lf_appended_bytes": 1375,
+    "with_lf_appended_sha256": "18b91f725a326b994e8a978321a8c827655878a5dd5dadcef5c22ea42ee51a7e"
+  },
+  "result": "blocked_before_claim",
+  "stop_reason": "The exact reviewed prompt bytes end in a period without a trailing LF. Appending the required LF changes the attested byte count and SHA-256.",
+  "claim": null,
+  "reservation": null,
+  "dispatch": null,
+  "original": null,
+  "result_readback": null,
+  "native_tool": {
+    "name": "image_gen__imagegen",
+    "operation": "new_image",
+    "available": true,
+    "documented_original_access": "data_url",
+    "external_staging_fixture": {
+      "readback_equal": true,
+      "bytes": 3590423,
+      "sha256": "4a943eb15b85a29097a7a13f1cdd11a8b9ea57d64b1cf921dd1af8e16d16241a"
+    },
+    "observed_image_calls": 0,
+    "retries": 0,
+    "tool_start_utc": null,
+    "tool_response_utc": null,
+    "provider_call_id": null,
+    "measured_usage": null
+  },
+  "accounting_at_readback": {
+    "reserved_calls_total": 8,
+    "reserved_calls_today": 2,
+    "reserved_calls_run": 0,
+    "remaining_total": 10,
+    "remaining_today": 16,
+    "remaining_run": 1,
+    "day": "2026-12-10",
+    "timezone": "America/Boise"
+  },
+  "untouched_assignments": [
+    {
+      "id": "53ac3d620a7447478e439b0d385c28c5",
+      "batch_id": "parallel-test-03",
+      "scene_id": "genesis-007-v006-v010",
+      "run_id": null,
+      "assigned_at": "2026-12-10T04:52:14+00:00",
+      "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+    },
+    {
+      "id": "7b2c725ac63d498daf8d3805c2ea5942",
+      "batch_id": "parallel-test-03",
+      "scene_id": "genesis-007-v011-v016",
+      "run_id": null,
+      "assigned_at": "2026-12-10T04:52:14+00:00",
+      "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+    },
+    {
+      "id": "27bf68b07b8a4fc79e1a166017de605b",
+      "batch_id": "parallel-test-03",
+      "scene_id": "genesis-007-v017-v020",
+      "run_id": null,
+      "assigned_at": "2026-12-10T04:52:14+00:00",
+      "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+    },
+    {
+      "id": "84deeaf5f9e24f0ca2dc2798ec256be4",
+      "batch_id": "parallel-test-03",
+      "scene_id": "genesis-007-v021-v024",
+      "run_id": null,
+      "assigned_at": "2026-12-10T04:52:14+00:00",
+      "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+    },
+    {
+      "id": "3affe24cd43b4e36bf0612e191f35f09",
+      "batch_id": "parallel-test-03",
+      "scene_id": "genesis-008-v001-v005",
+      "run_id": null,
+      "assigned_at": "2026-12-10T04:52:14+00:00",
+      "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+    }
+  ],
+  "queue_cli_receipt": null,
+  "queue_cli_receipt_error": {
+    "error": "Unknown run; claim work first",
+    "generation_authorized": false
+  },
+  "reported_at_utc": "2026-12-10T17:08:07.276578619Z"
+}
