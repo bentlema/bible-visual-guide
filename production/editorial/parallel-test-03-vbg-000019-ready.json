@@ -1,0 +1,39 @@
+{
+  "scene_id": "genesis-009-v001-v007",
+  "decision": "ready",
+  "author": "Codex, Visual Bible coordinator editorial revision run (000003)",
+  "reviewer": "Codex, independent Visual Bible editorial re-review, Task 000006 (run 6b088f59-0de0-832f-a509-7fda47e6d0a3)",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-009-v001-v007-test03-r2.md",
+      "sha256": "3e95f2c9e863baf52edbfcd2f4efd0677814c22db271f9a99158b95a70253f1c",
+      "bytes": 3592
+    },
+    {
+      "path": "production/prompts/genesis-009-v001-v007-test03-r2.txt",
+      "sha256": "02af1339a028b495340e1c2f272b04dfd7f55af55a216d74b8e3275601f18590",
+      "bytes": 1744
+    },
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    },
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+      "bytes": 3999289
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+      "bytes": 629691
+    },
+    {
+      "path": "assets/paintings/genesis-05.jpg",
+      "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+      "bytes": 656140
+    }
+  ],
+  "notes": "The accepted Genesis 6:9–12 original shows four standing men sharing an outward gaze next to a basket and cultivated ground. Seated profile Noah, a kneeling center figure, a seated rear figure and a near three-quarter back view redirect the sightlines inward at different heights and depths. The original contributes likeness and clothing only. The passage summary attributes the blessing and commands to God, preserves the food and blood distinction and the image-of-God basis for accountability, and omits the later covenant sign."
+}

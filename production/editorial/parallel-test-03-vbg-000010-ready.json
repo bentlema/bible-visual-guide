@@ -1,0 +1,34 @@
+{
+  "scene_id": "genesis-007-v006-v010",
+  "decision": "ready",
+  "author": "Codex, Visual Bible coordinator editorial revision run (000003)",
+  "reviewer": "Codex, independent Visual Bible editorial re-review, Task 000006 (run 6b088f59-0de0-832f-a509-7fda47e6d0a3)",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-007-v006-v010-test03-r2.md",
+      "sha256": "0d5ec78eee74a5614b8a2aea81660a247a7a23238e7939fba47c06d7746a2b73",
+      "bytes": 2637
+    },
+    {
+      "path": "production/prompts/genesis-007-v006-v010-test03-r2.txt",
+      "sha256": "d32ee2d383f75e547164c772b6a50021b5e6b2484ccc1756ff71efc34186bd64",
+      "bytes": 1381
+    },
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    },
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+      "bytes": 574055
+    },
+    {
+      "path": "assets/paintings/genesis-07.jpg",
+      "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+      "bytes": 517850
+    }
+  ],
+  "notes": "The view from inside shows deliberate inward movement across an open threshold with dry ground and paired creatures, distinct from the lateral preparation, closed-door onset and outward departure. The floating hull, breakers and rain in the Genesis 7 pixels are excluded. The four-man Genesis 6 original is limited to Noah and his sons, with illustrative wives. The brief makes no separate historical boarding claim."
+}

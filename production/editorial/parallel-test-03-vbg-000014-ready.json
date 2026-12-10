@@ -1,0 +1,34 @@
+{
+  "scene_id": "genesis-008-v001-v005",
+  "decision": "ready",
+  "author": "Codex, Visual Bible coordinator editorial revision run (000003)",
+  "reviewer": "Codex, independent Visual Bible editorial re-review, Task 000006 (run 6b088f59-0de0-832f-a509-7fda47e6d0a3)",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-008-v001-v005-test03-r2.md",
+      "sha256": "203e2a79fb262be0051f6ba79fec75ca1f12ad1a1a8174ab0db2f97142ea0a10",
+      "bytes": 2859
+    },
+    {
+      "path": "production/prompts/genesis-008-v001-v005-test03-r2.txt",
+      "sha256": "b5234cea37c147c4b520a58b6beb9d763f7df7e8a1bc433f02300abc873407f7",
+      "bytes": 1536
+    },
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+      "bytes": 574055
+    },
+    {
+      "path": "assets/paintings/genesis-07.jpg",
+      "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+      "bytes": 517850
+    },
+    {
+      "path": "assets/paintings/genesis-08.jpg",
+      "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+      "bytes": 508546
+    }
+  ],
+  "notes": "The cropped hull visibly grounded against bare rock and the distant emerging ridge tips fit verse 5 after the ark rested. Water sits below the resting hull. The prompt excludes the actual Genesis 7 driving rain, breaking water and floating pose and the Genesis 8 olive-bearing dove, broad vegetated slopes and skyline. The bare recession scene differs from both the prior flood views and later dry-land observation."
+}

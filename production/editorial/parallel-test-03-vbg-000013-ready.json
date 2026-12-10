@@ -1,0 +1,39 @@
+{
+  "scene_id": "genesis-007-v021-v024",
+  "decision": "ready",
+  "author": "Codex, Visual Bible coordinator editorial revision run (000003)",
+  "reviewer": "Codex, independent Visual Bible editorial re-review, Task 000006 (run 6b088f59-0de0-832f-a509-7fda47e6d0a3)",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-007-v021-v024-test03-r2.md",
+      "sha256": "73c088626c6de4d5c88cf3db0b759d9be7b9a9b2e4588ad51f93e0b32b11a8a3",
+      "bytes": 2850
+    },
+    {
+      "path": "production/prompts/genesis-007-v021-v024-test03-r2.txt",
+      "sha256": "e2629217ad1bfc79780c9f45739d732dbf3f406705b90a4ded37960b54d36b0d",
+      "bytes": 1674
+    },
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    },
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+      "bytes": 3999289
+    },
+    {
+      "path": "assets/paintings/genesis-07.jpg",
+      "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+      "bytes": 517850
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+      "bytes": 629691
+    }
+  ],
+  "notes": "The enclosed, repeating timber ribs and occupied stalls distinguish preservation from the preceding overhead water scene and the later close sill scene. The distant opening contains only prevailing water under gray light. Genesis 3 contributes hatching and stipple to wood and shadows only. Its ground, plants and gate and the Genesis 7 storm and breakers are expressly excluded. The wives are illustrative."
+}
