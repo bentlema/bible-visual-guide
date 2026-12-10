@@ -1,0 +1,58 @@
+{
+  "scene_id": "genesis-008-v006-v012",
+  "sequence": "VBG-000015",
+  "pilot_version": 1,
+  "reviewer": "000006",
+  "reviewer_task_id": "6b19dd4a9fb48190a5c4f655a10a4de5",
+  "reviewer_run_id": "64f91512-7cfc-832f-9ae1-68f8e8bf24e7",
+  "preparation_commit": "dee9a338973803f331617d976c6ba246388c56d3",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "decision": "ready",
+  "findings": "Genesis 8:6–12: the prompt isolates the second dove return in verse 11 with one freshly plucked olive leaf and evening light. The single bird and absence of Noah’s grasp distinguish it from verse 9; the raven and final flight remain outside the frame. The sill landing, view from within, water glimpse and softened profile are staging consistent with the passage. I inspected the reference pixels. The Genesis 8 chapter painting gives receding-water blue-gray and warm evening tones but shows a broad external view, a prominent airborne dove, a multi-leaf sprig and a distant ark on the ridge. The prompt deliberately narrows those forms to a close interior sill and one small leaf. Genesis 6:9–12 supplies the gray beard, cloth wrap and russet-over-buff silhouette; Genesis 6:5–8 corroborates the sand cloth and muted earth tones. Genesis 5 supplies amber and ivory light with fine hatching. The written prompt carries these cues without needing attached images.",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-008-v006-v012-text-v1.md",
+      "sha256": "b1f578b88de1adb262fd34cdb620b7efdfe237f0f4ba808d00e60bb0119fadfa",
+      "bytes": 3685
+    },
+    {
+      "path": "production/prompts/genesis-008-v006-v012-text-v1.txt",
+      "sha256": "17a36926d196ef95e3b3974d698e037d20a55a557757b2a236b5d247f1f46128",
+      "bytes": 1505
+    },
+    {
+      "path": "production/scenes/genesis-008-v006-v012.md",
+      "sha256": "eaf54b31667ce9a2e5e0166f91065eaebfcd95a11e2df8f7c253f524c47c6fbf",
+      "bytes": 2926
+    },
+    {
+      "path": "production/prompts/genesis-008-v006-v012.txt",
+      "sha256": "5a01e3fb4e5f830dc89423e8d60f95518e049be9a8d0ab1bea33ec12de5a111f",
+      "bytes": 1371
+    },
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    },
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+      "bytes": 3999289
+    },
+    {
+      "path": "assets/paintings/genesis-08.jpg",
+      "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+      "bytes": 508546
+    },
+    {
+      "path": "assets/paintings/genesis-05.jpg",
+      "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+      "bytes": 656140
+    }
+  ],
+  "image_generation_calls": 0
+}
