@@ -2337,6 +2337,14 @@
         "source_commit": "dcf9b2cc7f70b93376c3b0e486dd57e83e208c2a",
         "recorded_at": "2026-12-10T19:32:08+00:00",
         "reason": "Worker B completed its first continuation and both receipts and the accepted original are verified. Proceed with the next ordered first attempt only."
+      },
+      {
+        "worker": "000004",
+        "assignment_id": "27bf68b07b8a4fc79e1a166017de605b",
+        "new_run_id": "test03-cont-000012-01",
+        "source_commit": "24c2abd74761f7fb85e2dca7fcd01df29a2f870a",
+        "recorded_at": "2026-12-10T21:05:56+00:00",
+        "reason": "Verified matching terminal worker A scheduler result, both receipts and accepted VBG-000011 original. Next ordered first attempt VBG-000012 only."
       }
     ]
   },
