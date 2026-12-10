@@ -1783,7 +1783,7 @@
         "sha256": "870e72fae139c0725eaca3e2a8cf4a97109f1cdd0945c7cda8444d444220f9d5",
         "bytes": 1969
       },
-      "status": "generated",
+      "status": "accepted",
       "ready_for_generation": true,
       "attempts": [
         {
@@ -1838,7 +1838,18 @@
           "saved_at": "2026-12-10T21:29:59+00:00"
         }
       ],
-      "review": null,
+      "review": {
+        "reviewer": "000006/2e506d85-9be0-8324-a859-41d41e247147",
+        "decision": "accept",
+        "pixels_inspected": true,
+        "reviewed_at": "2026-12-10T21:46:47+00:00",
+        "image_sha256": "103515ec219f88803f48135ed8595588570a18894d3b3ecad232c0afd4f1ff14",
+        "notes": {
+          "path": "production/reviews/genesis-008-v020-v022.md",
+          "sha256": "933fd91803d146cc0b20c4d45631c056d2311c4d88c0abe5c87dec6d087117e8",
+          "bytes": 2432
+        }
+      },
       "claim": {
         "run_id": "test03-cont-000018-01",
         "worker": "000005",
