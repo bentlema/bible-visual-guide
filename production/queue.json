@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "bentlema/bible-visual-guide",
   "control": {
-    "enabled": true,
+    "enabled": false,
     "mode": "parallel_test",
     "allowed_scene_ids": [
       "genesis-007-v001-v005",
@@ -22,7 +22,9 @@
     "max_generation_calls_per_run": 1,
     "max_generation_calls_per_day": 18,
     "daily_timezone": "America/Boise",
-    "stop_after_pilot": false
+    "stop_after_pilot": false,
+    "stop_reason": "reconciliation_required",
+    "paused_at": "2026-12-10T21:32:52+00:00"
   },
   "scenes": [
     {
@@ -1164,13 +1166,13 @@
         "sha256": "0de7690d3867077b87725fbd22b14a77926ebc9768ff72136f4b0247a483e4de",
         "bytes": 1861
       },
-      "status": "generating",
+      "status": "needs_reconciliation",
       "ready_for_generation": true,
       "attempts": [
         {
           "id": "82c33a24be234582aa5cc740dd78e775",
           "run_id": "test03-cont-000012-01",
-          "status": "dispatched",
+          "status": "needs_reconciliation",
           "reserved_at": "2026-12-10T21:26:00+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -1213,6 +1215,11 @@
         "assignment_id": "27bf68b07b8a4fc79e1a166017de605b",
         "claimed_at": "2026-12-10T21:22:33+00:00",
         "assignment_publication_commit": "2cf25c6f61d8a5fc9f17b78d02ddc0b6d06f1e60"
+      },
+      "reconciliation": {
+        "reason": "Stopped before the native call. The single verify-dispatch command exited successfully, but this invocation's wrapper rejected the response because it checked fields the CLI does not return. Live main advanced before recovery. Zero native calls, zero returned originals, no replay; reconcile the existing dispatch.",
+        "recorded_at": "2026-12-10T21:32:52+00:00",
+        "run_id": "test03-cont-000012-01"
       }
     },
     {
