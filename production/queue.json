@@ -2345,6 +2345,14 @@
         "source_commit": "24c2abd74761f7fb85e2dca7fcd01df29a2f870a",
         "recorded_at": "2026-12-10T21:05:56+00:00",
         "reason": "Verified matching terminal worker A scheduler result, both receipts and accepted VBG-000011 original. Next ordered first attempt VBG-000012 only."
+      },
+      {
+        "worker": "000005",
+        "assignment_id": "2184df7f06434e71a94c31240f40692e",
+        "new_run_id": "test03-cont-000018-01",
+        "source_commit": "14d00ff721c27172c7ad5acaa6669b3cbe995018",
+        "recorded_at": "2026-12-10T21:06:36+00:00",
+        "reason": "Verified terminal worker B scheduler result, both receipts and accepted VBG-000017 original. Next ordered first attempt VBG-000018 only."
       }
     ]
   },
