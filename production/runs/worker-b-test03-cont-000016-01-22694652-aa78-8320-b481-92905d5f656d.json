@@ -1,0 +1,406 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "worker": "000005",
+  "kind": "background_automation",
+  "batch_id": "parallel-test-03",
+  "queue_run_id": "test03-cont-000016-01",
+  "assignment_id": "e52b9e3a608f4f60a94c2e0a2834cb0e",
+  "scheduler": {
+    "task_id": "6b19dd04b8408190a57e7d6e2403287e",
+    "run_id": "22694652-aa78-8320-b481-92905d5f656d",
+    "started_at_utc": "2026-12-10T18:31:27.325108Z",
+    "ended_at_utc": null
+  },
+  "scene": {
+    "id": "genesis-008-v013-v014",
+    "sequence": "VBG-000016",
+    "status": "generated"
+  },
+  "source_main": "cec4e28f716c4dcc87981ce981725375ecc606d2",
+  "verified_resume_commit": "f329d8f20c2483174f0eeac687b84b90ac40f026",
+  "verified_activation_commit": "c3210c37c2a11024746ca49771246871b7b9cc8a",
+  "prior_terminal_scheduler_run_id": "6bc819b0-6ddc-832a-add1-240456661aab",
+  "editorial_attestation": {
+    "path": "production/editorial/genesis-008-v013-v014-continuation-v1-review.json",
+    "sha256": "d549ec05f7416ec2f9326161cf7b5cc3a066675f11474362374d3e97323fa474",
+    "bytes": 1079
+  },
+  "reviewed_inputs": [
+    {
+      "path": "production/scenes/genesis-008-v013-v014-text-v1.md",
+      "bytes": 2427,
+      "sha256": "7ac6184898969d96af99c013eda97f1055c6dabe5cd94d08a4936c281aacb9a0"
+    },
+    {
+      "path": "production/prompts/genesis-008-v013-v014-text-v1.txt",
+      "bytes": 1051,
+      "sha256": "67bd4bf8b218b1e95eeecff198e92a41416e40920d94deac0d9fab0e8b84d9c4"
+    },
+    {
+      "path": "art-direction/scenes/genesis-008-v013-v014/v1.json",
+      "bytes": 5505,
+      "sha256": "8888749e2037e0f63e7bedc73e4c0bddc7dc280c8495c24d980c86c868b69d5c"
+    }
+  ],
+  "preflight": {
+    "observed_at_utc": "2026-12-10T18:33:03.786581+00:00",
+    "external_staging_write_and_read_verified": true,
+    "prompt_final_byte_hex": "2e",
+    "prompt_ends_with_lf": false
+  },
+  "claim": {
+    "commit": "68d51a93f315a363fae04429c7c7657bc959e6a6",
+    "base": "cec4e28f716c4dcc87981ce981725375ecc606d2",
+    "readback_head": "68d51a93f315a363fae04429c7c7657bc959e6a6",
+    "operation_observed_utc": "2026-12-10T18:33:58.632Z",
+    "ref_response_utc": "2026-12-10T18:34:04.404Z",
+    "readback_observed_utc": "2026-12-10T18:34:15.634Z",
+    "cli": {
+      "run_id": "test03-cont-000016-01",
+      "claimed": [
+        "genesis-008-v013-v014"
+      ],
+      "assignment_id": "e52b9e3a608f4f60a94c2e0a2834cb0e",
+      "instruction": "Publish the claim before beginning its one attempt."
+    },
+    "ci": {
+      "id": 48617717187,
+      "status": "completed",
+      "conclusion": "success",
+      "observedAt": "2026-12-10T18:35:52.863Z"
+    },
+    "tries": [
+      {
+        "n": 1,
+        "base": "cec4e28f716c4dcc87981ce981725375ecc606d2",
+        "draft": "f50c94b7ddcd2c8b2f0b11bc7137de843aa61d28",
+        "sha": "68d51a93f315a363fae04429c7c7657bc959e6a6",
+        "refAt": "2026-12-10T18:34:04.404Z",
+        "readbackAt": "2026-12-10T18:34:15.634Z",
+        "decision": {
+          "try": 1,
+          "action": "published_read_back",
+          "live_head": "68d51a93f315a363fae04429c7c7657bc959e6a6",
+          "generation_authorized": false
+        },
+        "refSuccess": true,
+        "refDetails": null
+      }
+    ]
+  },
+  "reservation": {
+    "commit": "6b38f2fb4db353129f739d7ba7562a33a7d1b5d6",
+    "base": "68d51a93f315a363fae04429c7c7657bc959e6a6",
+    "readback_head": "6b38f2fb4db353129f739d7ba7562a33a7d1b5d6",
+    "operation_observed_utc": "2026-12-10T18:36:07.834Z",
+    "ref_response_utc": "2026-12-10T18:36:13.455Z",
+    "readback_observed_utc": "2026-12-10T18:36:27.258Z",
+    "cli": {
+      "scene_id": "genesis-008-v013-v014",
+      "attempt_id": "869c21b05d70471197262a7349074f4c",
+      "budget_reserved": true,
+      "next_action": "Commit and publish the attempt, then authorize. Do not call the image tool before authorize succeeds."
+    },
+    "ci": {
+      "id": 48618139985,
+      "status": "completed",
+      "conclusion": "success",
+      "observedAt": "2026-12-10T18:38:14.812Z"
+    },
+    "tries": [
+      {
+        "n": 1,
+        "base": "68d51a93f315a363fae04429c7c7657bc959e6a6",
+        "draft": "dccf2a23a4cb6e474bb6e19406425e1aea3ce70c",
+        "sha": "6b38f2fb4db353129f739d7ba7562a33a7d1b5d6",
+        "refAt": "2026-12-10T18:36:13.455Z",
+        "readbackAt": "2026-12-10T18:36:27.258Z",
+        "decision": {
+          "try": 1,
+          "action": "published_read_back",
+          "live_head": "6b38f2fb4db353129f739d7ba7562a33a7d1b5d6",
+          "generation_authorized": false
+        },
+        "refSuccess": true,
+        "refDetails": null
+      }
+    ]
+  },
+  "dispatch": {
+    "commit": "967136572470e79c47ab7d39b7262523a2037457",
+    "base": "6b38f2fb4db353129f739d7ba7562a33a7d1b5d6",
+    "readback_head": "967136572470e79c47ab7d39b7262523a2037457",
+    "operation_observed_utc": "2026-12-10T18:38:28.063Z",
+    "ref_response_utc": "2026-12-10T18:38:32.926Z",
+    "readback_observed_utc": "2026-12-10T18:38:45.162Z",
+    "cli": {
+      "dispatch_recorded": true,
+      "generation_authorized": false,
+      "scene_id": "genesis-008-v013-v014",
+      "attempt_id": "869c21b05d70471197262a7349074f4c",
+      "dispatch_id": "36bdcdf82e3c4ade8d44fb666c320b40",
+      "run_id": "test03-cont-000016-01",
+      "reservation_publication_commit": "6b38f2fb4db353129f739d7ba7562a33a7d1b5d6",
+      "prompt": {
+        "path": "production/prompts/genesis-008-v013-v014-text-v1.txt",
+        "sha256": "67bd4bf8b218b1e95eeecff198e92a41416e40920d94deac0d9fab0e8b84d9c4",
+        "bytes": 1051
+      },
+      "instruction": "Commit and publish this one-time dispatch marker, then verify-publication. Only this uninterrupted worker may make one native image call. If interrupted, reconcile; never dispatch again."
+    },
+    "ci": {
+      "id": 48618597963,
+      "status": "completed",
+      "conclusion": "success",
+      "observedAt": "2026-12-10T18:41:28.431Z"
+    },
+    "tries": [
+      {
+        "n": 1,
+        "base": "6b38f2fb4db353129f739d7ba7562a33a7d1b5d6",
+        "draft": "a632433266304993bb68897ac6cd53c72eaf85f5",
+        "sha": "967136572470e79c47ab7d39b7262523a2037457",
+        "refAt": "2026-12-10T18:38:32.926Z",
+        "readbackAt": "2026-12-10T18:38:45.162Z",
+        "decision": {
+          "try": 1,
+          "action": "published_read_back",
+          "live_head": "967136572470e79c47ab7d39b7262523a2037457",
+          "generation_authorized": false
+        },
+        "refSuccess": true,
+        "refDetails": null
+      }
+    ]
+  },
+  "dispatch_readback": {
+    "publication_verified": true,
+    "published_commit": "967136572470e79c47ab7d39b7262523a2037457",
+    "dispatch_id": "36bdcdf82e3c4ade8d44fb666c320b40",
+    "scene_id": "genesis-008-v013-v014",
+    "run_id": "test03-cont-000016-01",
+    "instruction": "Only the uninterrupted worker that just published this intent may make its one call; never replay it.",
+    "observedAt": "2026-12-10T18:41:36.506Z"
+  },
+  "native_tool": {
+    "name": "image_gen__imagegen",
+    "mode": "new_image",
+    "parameters": [
+      "prompt",
+      "transparent_background"
+    ],
+    "transparent_background": false,
+    "original_access": "data_url",
+    "observed_calls": 1
+  },
+  "tool_start_utc": "2026-12-10T18:41:36.507Z",
+  "tool_response_utc": "2026-12-10T18:41:56.552Z",
+  "tool_elapsed_seconds": 20.045,
+  "clock": {
+    "source": "JavaScript Date.toISOString",
+    "precision": "milliseconds",
+    "timezone": "UTC"
+  },
+  "tool_outcome": "returned_original",
+  "provider_request_id": null,
+  "measured_usage": null,
+  "original": {
+    "path": "assets/originals/genesis-008-v013-v014.png",
+    "mime_type": "image/png",
+    "width": 1672,
+    "height": 941,
+    "sha256": "76d7fa59349959325a0d663722a591ec6f9ba3be3062c5ae6ed2992f7fab65e5",
+    "bytes": 3549297,
+    "blob": "26ef820e74b98bb4fa02c669323fe419a1620c76"
+  },
+  "original_preserved_at_utc": "2026-12-10T18:41:58.046Z",
+  "artwork_result_publication": {
+    "commit": "3e59b15c33ecc3de691fb5e8ece281fe353bb4c7",
+    "base": "f2f322d4bd992e87e785f4ffea79028c7463f30a",
+    "readback_head": "3e59b15c33ecc3de691fb5e8ece281fe353bb4c7",
+    "operation_observed_utc": "2026-12-10T18:42:05.805Z",
+    "ref_response_utc": "2026-12-10T18:42:13.794Z",
+    "readback_observed_utc": "2026-12-10T18:42:26.402Z",
+    "cli": {
+      "scene_id": "genesis-008-v013-v014",
+      "artifact": {
+        "path": "assets/originals/genesis-008-v013-v014.png",
+        "sha256": "76d7fa59349959325a0d663722a591ec6f9ba3be3062c5ae6ed2992f7fab65e5",
+        "bytes": 3549297,
+        "mime_type": "image/png",
+        "width": 1672,
+        "height": 941,
+        "role": "generated_original",
+        "attempt_id": "869c21b05d70471197262a7349074f4c",
+        "saved_at": "2026-12-10T18:42:05+00:00"
+      },
+      "next_action": "Publish the saved original and queue, then obtain an actual visual review."
+    },
+    "ci": {
+      "id": 48619329735,
+      "status": "completed",
+      "conclusion": "success",
+      "observedAt": "2026-12-10T18:44:09.891Z"
+    },
+    "tries": [
+      {
+        "n": 1,
+        "base": "f2f322d4bd992e87e785f4ffea79028c7463f30a",
+        "draft": "cb58faa6e3e104a70c1d762833e5d20fce6416de",
+        "sha": "3e59b15c33ecc3de691fb5e8ece281fe353bb4c7",
+        "refAt": "2026-12-10T18:42:13.794Z",
+        "readbackAt": "2026-12-10T18:42:26.402Z",
+        "decision": {
+          "try": 1,
+          "action": "published_read_back",
+          "live_head": "3e59b15c33ecc3de691fb5e8ece281fe353bb4c7",
+          "generation_authorized": false
+        },
+        "refSuccess": true,
+        "refDetails": null
+      }
+    ]
+  },
+  "original_readback": {
+    "mime_type": "image/png",
+    "width": 1672,
+    "height": 941,
+    "at": "2026-12-10T18:42:26.762Z",
+    "commit": "3e59b15c33ecc3de691fb5e8ece281fe353bb4c7"
+  },
+  "result": "generated_pending_independent_review",
+  "stop_reason": "Completed this invocation’s sole authorized scene.",
+  "call_accounting": {
+    "run_reserved": 1,
+    "batch_reserved": 3,
+    "batch_max_new_calls": 12,
+    "limits": {
+      "reserved_calls_total": 9,
+      "reserved_calls_today": 3,
+      "reserved_calls_run": 1,
+      "remaining_total": 9,
+      "remaining_today": 15,
+      "remaining_run": 0,
+      "day": "2026-12-10",
+      "timezone": "America/Boise"
+    }
+  },
+  "untouched_later_worker_assignments": [
+    "genesis-008-v015-v019",
+    "genesis-008-v020-v022",
+    "genesis-009-v001-v007",
+    "genesis-009-v008-v011"
+  ],
+  "scene_receipt_path": "production/runs/worker-b-test03-cont-000016-01-22694652-aa78-8320-b481-92905d5f656d-vbg-000016.json",
+  "queue_cli_receipt": {
+    "repository": "bentlema/bible-visual-guide",
+    "run": {
+      "id": "test03-cont-000016-01",
+      "kind": "background_automation",
+      "started_at": "2026-12-10T18:33:58+00:00",
+      "generation_calls": 1,
+      "scene_ids": [
+        "genesis-008-v013-v014"
+      ],
+      "worker": "000005",
+      "assignment_id": "e52b9e3a608f4f60a94c2e0a2834cb0e",
+      "batch_id": "parallel-test-03",
+      "usage": {
+        "status": "unavailable",
+        "value": null
+      }
+    },
+    "accounting": {
+      "run_reserved": 1,
+      "batch_reserved": 3,
+      "batch_max_new_calls": 12,
+      "limits": {
+        "reserved_calls_total": 9,
+        "reserved_calls_today": 3,
+        "reserved_calls_run": 1,
+        "remaining_total": 9,
+        "remaining_today": 15,
+        "remaining_run": 0,
+        "day": "2026-12-10",
+        "timezone": "America/Boise"
+      }
+    },
+    "scenes": [
+      {
+        "id": "genesis-008-v013-v014",
+        "status": "generated",
+        "attempts": [
+          {
+            "id": "869c21b05d70471197262a7349074f4c",
+            "run_id": "test03-cont-000016-01",
+            "status": "saved",
+            "reserved_at": "2026-12-10T18:36:07+00:00",
+            "tool": "image_gen",
+            "prompt": {
+              "path": "production/prompts/genesis-008-v013-v014-text-v1.txt",
+              "sha256": "67bd4bf8b218b1e95eeecff198e92a41416e40920d94deac0d9fab0e8b84d9c4",
+              "bytes": 1051
+            },
+            "inputs": [
+              {
+                "path": "production/scenes/genesis-008-v013-v014-text-v1.md",
+                "sha256": "7ac6184898969d96af99c013eda97f1055c6dabe5cd94d08a4936c281aacb9a0",
+                "bytes": 2427
+              }
+            ],
+            "control_snapshot": {
+              "repository": "bentlema/bible-visual-guide",
+              "mode": "parallel_test"
+            },
+            "claim_publication_commit": "68d51a93f315a363fae04429c7c7657bc959e6a6",
+            "usage": {
+              "status": "unavailable",
+              "value": null
+            },
+            "request_mode": "new_text_only_v1",
+            "editorial_review": {
+              "path": "production/editorial/genesis-008-v013-v014-continuation-v1-review.json",
+              "sha256": "d549ec05f7416ec2f9326161cf7b5cc3a066675f11474362374d3e97323fa474",
+              "bytes": 1079
+            },
+            "authorized_at": "2026-12-10T18:38:23+00:00",
+            "dispatch_id": "36bdcdf82e3c4ade8d44fb666c320b40",
+            "reservation_publication_commit": "6b38f2fb4db353129f739d7ba7562a33a7d1b5d6",
+            "saved_at": "2026-12-10T18:42:05+00:00"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "assets/originals/genesis-008-v013-v014.png",
+            "sha256": "76d7fa59349959325a0d663722a591ec6f9ba3be3062c5ae6ed2992f7fab65e5",
+            "bytes": 3549297,
+            "mime_type": "image/png",
+            "width": 1672,
+            "height": 941,
+            "role": "generated_original",
+            "attempt_id": "869c21b05d70471197262a7349074f4c",
+            "saved_at": "2026-12-10T18:42:05+00:00"
+          }
+        ],
+        "review": null,
+        "reconciliation": null
+      }
+    ],
+    "continuation": {
+      "eligible": [],
+      "blocked_reason": "no_pending_scene_in_allowlist",
+      "next_outside_allowlist": "genesis-006-v001-v004",
+      "limits": {
+        "reserved_calls_total": 9,
+        "reserved_calls_today": 3,
+        "reserved_calls_run": 0,
+        "remaining_total": 9,
+        "remaining_today": 15,
+        "remaining_run": 1,
+        "day": "2026-12-10",
+        "timezone": "America/Boise"
+      }
+    },
+    "reported_at": "2026-12-10T18:44:10+00:00"
+  }
+}
