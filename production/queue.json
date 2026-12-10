@@ -730,7 +730,24 @@
     ],
     "baseline_calls": 5,
     "max_new_calls": 2,
-    "assignments": {},
+    "assignments": {
+      "000004": {
+        "id": "27200881ee0c43138862f59f59b2488c",
+        "batch_id": "parallel-test-02",
+        "scene_id": "genesis-006-v013-v017",
+        "run_id": null,
+        "assigned_at": "2026-12-10T01:43:44+00:00",
+        "source_commit": "10b8427fd9211f6c46be32708b83008987ae1669"
+      },
+      "000005": {
+        "id": "5f3c7036a8844d30bf47ce12474003b6",
+        "batch_id": "parallel-test-02",
+        "scene_id": "genesis-006-v018-v022",
+        "run_id": null,
+        "assigned_at": "2026-12-10T01:43:44+00:00",
+        "source_commit": "10b8427fd9211f6c46be32708b83008987ae1669"
+      }
+    },
     "armed_from": "937a49db7386c3fedd536787bd215e1100d81ae4",
     "armed_at": "2026-12-10T01:42:43+00:00"
   },
