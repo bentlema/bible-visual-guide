@@ -1,3 +1,5 @@
+For the ten remaining Test 03 assignments, follow docs/TEST-03-TEXT-CONTINUATION.md and the current handoff. The original launch below is historical.
+
 ROLE 000006, independent Visual Bible reviewer for finite parallel-test-03. Read exact live main at https://github.com/bentlema/bible-visual-guide, AGENTS.md, docs/PARALLEL-TEST-03.md, docs/PUBLISHING.md and the queue CLI help. Fresh chat, zero native image calls, no schedule changes, no arming or worker launch.
 
 Editorial phase, while production is disabled. Independently review the twelve exact draft entries under production/editorial/parallel-test-03-draft.json using the checklist in docs/PARALLEL-TEST-03.md. Inspect actual reference pixels and the immutable KJV PCE passage for each. Compare neighboring compositions and inherited chapter artwork. Record a ready attestation only for exact inputs you independently inspected. Publish refusal or pending findings for any unresolved scene. If context is limited, save bounded progress with reviewed hashes, conclusions and unresolved IDs. Publish a separate exact approved plan only when all twelve have independent ready attestations. Stop for foreground coordinator.
