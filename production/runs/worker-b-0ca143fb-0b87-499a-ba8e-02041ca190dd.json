@@ -1,0 +1,136 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "run": {
+    "id": "worker-b-0ca143fb-0b87-499a-ba8e-02041ca190dd",
+    "kind": "background_automation",
+    "started_at": "2026-12-10T02:00:34+00:00",
+    "generation_calls": 0,
+    "scene_ids": [
+      "genesis-006-v018-v022"
+    ],
+    "worker": "000005",
+    "assignment_id": "5f3c7036a8844d30bf47ce12474003b6",
+    "batch_id": "parallel-test-02",
+    "usage": {
+      "status": "unavailable",
+      "value": null
+    }
+  },
+  "scenes": [
+    {
+      "id": "genesis-006-v018-v022",
+      "status": "claimed",
+      "attempts": [],
+      "artifacts": [],
+      "review": null,
+      "reconciliation": null
+    }
+  ],
+  "continuation": {
+    "eligible": [],
+    "blocked_reason": "reconciliation_required",
+    "next_outside_allowlist": "genesis-006-v001-v004",
+    "limits": {
+      "reserved_calls_total": 6,
+      "reserved_calls_today": 6,
+      "reserved_calls_run": 0,
+      "remaining_total": 1,
+      "remaining_today": 1,
+      "remaining_run": 1,
+      "day": "2026-12-09",
+      "timezone": "America/Boise"
+    }
+  },
+  "reported_at": "2026-12-10T02:01:30+00:00",
+  "result": "stopped_before_reservation",
+  "role": "000005 Worker B",
+  "sequence": "VBG-000008",
+  "passage": "Genesis 6:18–22",
+  "assignment_id": "5f3c7036a8844d30bf47ce12474003b6",
+  "scheduled_execution": {
+    "kind": "background_automation",
+    "task_id": "6b19dd04b8408190a57e7d6e2403287e",
+    "scheduler_run_id": null,
+    "scheduled_for": "2026-12-10T01:56:00Z",
+    "actual_started_at_utc": null,
+    "actual_completed_at_utc": null,
+    "thread_mode": "new_chat",
+    "model": null,
+    "reasoning_effort": null
+  },
+  "source_pce_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "inspected_reference_paths": [
+    "assets/paintings/genesis-01.jpg",
+    "assets/paintings/genesis-03.jpg",
+    "assets/paintings/genesis-05.jpg",
+    "assets/paintings/exodus-03.jpg",
+    "assets/originals/genesis-006-v005-v008.png",
+    "assets/originals/genesis-006-v009-v012.png"
+  ],
+  "editorial_review": {
+    "path": "production/editorial/parallel-test-02-vbg-000008-ready.json",
+    "sha256": "d8300336d2fd36d5568f103bc14e94204be8766c9d90e5db0e92ea446e94336f",
+    "bytes": 1662
+  },
+  "clock_source": "UTC readings from JavaScript Date on the execution host; the queue records CLI transition time separately",
+  "timestamps": {
+    "claim_at_utc": "2026-12-10T02:00:34+00:00",
+    "claim_cli_observed_at_utc": "2026-12-10T02:00:34.919Z",
+    "reserved_at_utc": null,
+    "authorized_at_utc": null,
+    "verify_dispatch_at_utc": null,
+    "image_tool_started_at_utc": null,
+    "image_tool_responded_at_utc": null,
+    "original_preserved_at_utc": null,
+    "result_publication_at_utc": null,
+    "stop_state_verified_at_utc": "2026-12-10T02:01:30.515Z"
+  },
+  "publication": {
+    "claim": {
+      "commit": "7a31d09692da38832f6508d7b77a28d2c72a8ea3",
+      "base": "2b0f2db4ac2e74c03117b58f0601b233ca96d9c4",
+      "tree": "a5aded5031d0b33111a3b12cbf8dfa45777ffe31",
+      "blobs": {
+        "production/queue.json": "bba99602b77a137841533029cc625a1e3b11cb8a"
+      },
+      "readback_head": "7a31d09692da38832f6508d7b77a28d2c72a8ea3",
+      "update_response_at_utc": "2026-12-10T02:00:39.303Z",
+      "publication_verified_at_utc": "2026-12-10T02:00:45.971Z",
+      "ref_error": null
+    },
+    "reservation": null,
+    "dispatch": null,
+    "result": null,
+    "stop_state_verified_head": "a93a5c171375611d2a3320de299d81bb2c548429"
+  },
+  "image_call": {
+    "native_tool": "image_gen.imagegen",
+    "observed_calls": 0,
+    "tool_call_id": null,
+    "returned_original": null
+  },
+  "measured_usage": {
+    "status": "unavailable",
+    "credits": null,
+    "tokens": null,
+    "dollars": null
+  },
+  "limits": {
+    "reserved_calls_total": 6,
+    "reserved_calls_today": 6,
+    "reserved_calls_run": 0,
+    "remaining_total": 1,
+    "remaining_today": 1,
+    "day": "2026-12-09",
+    "timezone": "America/Boise",
+    "remaining_run_if_new_run": 1
+  },
+  "blocker": {
+    "scene_id": "genesis-006-v013-v017",
+    "status": "needs_reconciliation",
+    "reason": "The single native image-tool invocation returned a reference-path validation error: the exact approved input has six reference paths and the tool accepts at most five. No image or provider usage was returned. Preserve this dispatched attempt and its reserved budget; do not retry.",
+    "recorded_at": "2026-12-10T02:00:44+00:00",
+    "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a"
+  },
+  "overlap_observed": null
+}
