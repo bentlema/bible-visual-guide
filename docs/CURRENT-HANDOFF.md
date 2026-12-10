@@ -2,7 +2,7 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
-**Last verified:** 2026-12-10 10:28 MST, pre-handoff main [3039891e0362c3a92301fda15cf697058233e35a](https://github.com/bentlema/bible-visual-guide/commit/3039891e0362c3a92301fda15cf697058233e35a), [successful push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48600398693). Both first Test 03 continuation invocations stopped before claim on the exact prompt newline mismatch. Reconciliation is required before either slot advances.
+**Last verified:** December 10, 2026, 11:18 MST. [Pre-handoff main](https://github.com/bentlema/bible-visual-guide/commit/7666ddf44b9258f9802f688707a88ab3c84e9be4) and [successful push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48614249415). The exact-prompt instruction was corrected in [PR #6](https://github.com/bentlema/bible-visual-guide/pull/6).
 
 ## Resume procedure
 
@@ -36,18 +36,18 @@ Next metadata work can begin with the remaining earlier Noah original in Genesis
 | VBG-000010 / 000004 | `test03-cont-000010-01` | `0a21f6e4-3be0-8323-9d19-478bc3ea5073` | 17:09:20.725574 / 17:09:20.937890 | 222.17 s | [Scene stop receipt](../production/runs/worker-a-test03-cont-000010-01-vbg-000010.json) |
 | VBG-000016 / 000005 | `test03-cont-000016-01` | `6bc819b0-6ddc-832a-add1-240456661aab` | 17:15:21.947382 / 17:15:22.184003 | 225.96 s | [Scene stop receipt](../production/runs/worker-b-test03-cont-000016-01-vbg-000016.json) and [worker stop record](../production/runs/worker-b-test03-cont-000016-01.json) |
 
-- Rechecked the brief, spec and prompt fingerprints against both editorial attestations. The approved prompt files are 1,374 and 1,051 bytes respectively and both end in period (0x2e). Appending LF changes the independently attested hashes. The next coordinator action is to reconcile the task/pilot trailing-LF instruction with the actual capability contract and exact approved bytes. Either resolve the instruction with verified support for dispatching the approved files as saved or prepare versioned prompts with the LF and obtain independent exact-byte review before resuming. Keep the original inputs and attestations. The first ordered assignments remain 000010 and 000016. No successor worker or Phase 4 has been arranged.
+- Coordinator verified all ten pinned editorial receipts, all 30 input fingerprints and the actual queue capability guard. All ten saved prompts end in period (0x2e). The guard accepted each as stored and rejected each with an appended LF. The native prompt parameter is a string with no terminal-LF requirement. The ten reviewed inputs remain valid. Both previous runs stopped before claim, and each published queue run ID is still unused. The next two fresh scheduler invocations may each claim their single existing assignment, preserve the historical stop receipts and publish fresh scheduler-specific receipt filenames as documented in PR #6.
 
 ## Existing reusable scheduled tasks
 
-All use fresh chats. The coordinator continuation has exactly one occurrence, and its original prompt, model, effort and fresh-chat setting were confirmed by readback.
+All four tasks use fresh chats. The times below are December 10, America/Boise. Reviewer 000006 must match the new terminal results and published original bytes before pixel review or a further coordinator handoff.
 
 | Task | ID | Model / effort | Verified state |
 |---|---|---|---|
-| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | gpt-6.2-astra / xhigh | Previous run `82478838-0ae8-832f-ba6c-e8cbed13266f` completed at 10:07:31 MST. One continuation scheduled for December 10 at 11:15 MST to reconcile both stops. |
-| 000004 Worker A | `6b19dccb73c08190a5c4f655a10a4de5` | gpt-6.2-sol / low | Finished. VBG-000010 stopped before claim. No next occurrence. |
-| 000005 Worker B | `6b19dd04b8408190a57e7d6e2403287e` | gpt-6.2-sol / low | Finished. VBG-000016 stopped before claim. No next occurrence. |
-| 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | gpt-6.2-sol / xhigh | This bounded review handoff reconciled both pre-claim stops. No additional review arranged. |
+| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | gpt-6.2-astra / xhigh | Run `dd6bd4a0-22d4-8324-8310-f4ce3661e5e9` in progress at checkpoint. Reviewer may arrange one later coordinator run after checking terminal outcomes. |
+| 000004 Worker A | `6b19dccb73c08190a5c4f655a10a4de5` | gpt-6.2-sol / low | One fresh invocation scheduled for 11:35 MST, solely VBG-000010. Prior pre-claim stop reconciled. |
+| 000005 Worker B | `6b19dd04b8408190a57e7d6e2403287e` | gpt-6.2-sol / low | One fresh invocation scheduled for 11:35 MST, solely VBG-000016. Prior pre-claim stop reconciled. |
+| 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | gpt-6.2-sol / xhigh | One review handoff scheduled for 11:52 MST, conditional on matching terminal results and exact originals. |
 
 ## Conditional owner authorization — Phase 4 capacity trial (2026-12-10)
 
