@@ -1,4 +1,6 @@
 """Two-slot queue and real competing Git checkout tests. No image service or paid calls."""
+from contextlib import redirect_stdout
+from io import StringIO
 import hashlib
 import json
 from pathlib import Path
@@ -6,8 +8,9 @@ import shutil
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 
-from test_queue import Queue, QueueError, png
+from test_queue import MODULE, Queue, QueueError, png
 
 REPO = "bentlema/bible-visual-guide"
 A, B = "000004", "000005"
@@ -99,7 +102,18 @@ class ParallelQueueTests(unittest.TestCase):
         self.q.begin("run-b", SECOND, "production/prompt.txt")
         a = self.q.authorize("run-a", FIRST)
         b = self.q.authorize("run-b", SECOND)
-        self.assertTrue(self.q.verify_dispatch("run-a", FIRST, a["dispatch_id"])["publication_verified"])
+        # Check the worker-facing CLI JSON against this invocation's independent expectations.
+        stdout = StringIO()
+        argv = ["queue.py", "verify-dispatch", "--run-id", "run-a", "--scene", FIRST,
+                "--dispatch-id", a["dispatch_id"]]
+        with patch("sys.argv", argv), patch.object(MODULE, "Queue", return_value=self.q), redirect_stdout(stdout):
+            self.assertEqual(MODULE.main(), 0)
+        proof = json.loads(stdout.getvalue())
+        self.assertIs(proof["publication_verified"], True)
+        self.assertEqual(proof["published_commit"], "a" * 40)
+        self.assertEqual(proof["run_id"], "run-a")
+        self.assertEqual(proof["scene_id"], FIRST)
+        self.assertEqual(proof["dispatch_id"], a["dispatch_id"])
         self.assertTrue(self.q.verify_dispatch("run-b", SECOND, b["dispatch_id"])["publication_verified"])
         with self.assertRaises(QueueError):
             self.q.authorize("run-a", FIRST)
