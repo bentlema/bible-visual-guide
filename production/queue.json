@@ -4,18 +4,16 @@
   "control": {
     "enabled": false,
     "mode": "parallel_test",
+    "stop_reason": "awaiting_arm",
     "allowed_scene_ids": [
-      "genesis-006-v005-v008",
-      "genesis-006-v009-v012"
+      "genesis-006-v013-v017",
+      "genesis-006-v018-v022"
     ],
-    "max_generation_calls_total": 5,
+    "max_generation_calls_total": 7,
     "max_generation_calls_per_run": 1,
-    "max_generation_calls_per_day": 5,
+    "max_generation_calls_per_day": 7,
     "daily_timezone": "America/Boise",
-    "stop_after_pilot": false,
-    "owner_direction": "Owner approved a bounded two-worker test after accepting Noah. No more than two new calls, one per worker; pause after test. No recurring production.",
-    "stop_reason": "parallel_test_complete",
-    "paused_at": "2026-12-09T23:49:05+00:00"
+    "stop_after_pilot": false
   },
   "scenes": [
     {
@@ -584,6 +582,68 @@
         "claimed_at": "2026-12-09T23:37:16+00:00",
         "assignment_publication_commit": "caf97599d2d7e64fdb37497e842eed29d76d83db"
       }
+    },
+    {
+      "id": "genesis-006-v013-v017",
+      "chapter": 6,
+      "verse_start": 13,
+      "verse_end": 17,
+      "title": "The Flood announced and the ark specified",
+      "production_sequence": "VBG-000007",
+      "book": "Genesis",
+      "priority": 70,
+      "passage": "Genesis 6:13–17",
+      "brief_path": "production/scenes/genesis-006-v013-v017.md",
+      "prompt_path": "production/prompts/genesis-006-v013-v017.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg",
+        "assets/paintings/exodus-03.jpg",
+        "assets/originals/genesis-006-v005-v008.png",
+        "assets/originals/genesis-006-v009-v012.png"
+      ],
+      "editorial_review": {
+        "path": "production/editorial/parallel-test-02-vbg-000007-ready.json",
+        "sha256": "3057c236ce137608528b94cb79cbb84ab639f64186edef6cfeba258522951fd0",
+        "bytes": 1694
+      },
+      "status": "pending",
+      "ready_for_generation": true,
+      "attempts": [],
+      "artifacts": [],
+      "review": null
+    },
+    {
+      "id": "genesis-006-v018-v022",
+      "chapter": 6,
+      "verse_start": 18,
+      "verse_end": 22,
+      "title": "Covenant, preservation, provision, and obedience",
+      "production_sequence": "VBG-000008",
+      "book": "Genesis",
+      "priority": 80,
+      "passage": "Genesis 6:18–22",
+      "brief_path": "production/scenes/genesis-006-v018-v022.md",
+      "prompt_path": "production/prompts/genesis-006-v018-v022.txt",
+      "editorial_review": {
+        "path": "production/editorial/parallel-test-02-vbg-000008-ready.json",
+        "sha256": "d8300336d2fd36d5568f103bc14e94204be8766c9d90e5db0e92ea446e94336f",
+        "bytes": 1662
+      },
+      "reference_paths": [
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg",
+        "assets/paintings/exodus-03.jpg",
+        "assets/originals/genesis-006-v005-v008.png",
+        "assets/originals/genesis-006-v009-v012.png"
+      ],
+      "status": "pending",
+      "ready_for_generation": true,
+      "attempts": [],
+      "artifacts": [],
+      "review": null
     }
   ],
   "runs": [
@@ -663,30 +723,62 @@
     "source/data/TEXT-PCE.txt": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
   },
   "parallel_batch": {
-    "id": "parallel-test-01",
+    "id": "parallel-test-02",
+    "rollover_source": "39bde2192a08cf53456d03610e1876ee15ee89fb",
     "workers": [
       "000004",
       "000005"
     ],
-    "baseline_calls": 3,
+    "baseline_calls": 5,
     "max_new_calls": 2,
-    "assignments": {
-      "000004": {
-        "id": "a1091e0260d743c29b8ddb83e571aee1",
-        "batch_id": "parallel-test-01",
-        "scene_id": "genesis-006-v005-v008",
-        "run_id": "worker-a-df3753d5-860c-8324-8556-7afda74f7ade",
-        "assigned_at": "2026-12-09T23:09:56+00:00",
-        "source_commit": "91b0023e09d70cf412b50e2a59f8afe1ef95e641"
+    "assignments": {}
+  },
+  "archived_batches": [
+    {
+      "source_commit": "39bde2192a08cf53456d03610e1876ee15ee89fb",
+      "control": {
+        "enabled": false,
+        "mode": "parallel_test",
+        "allowed_scene_ids": [
+          "genesis-006-v005-v008",
+          "genesis-006-v009-v012"
+        ],
+        "max_generation_calls_total": 5,
+        "max_generation_calls_per_run": 1,
+        "max_generation_calls_per_day": 5,
+        "daily_timezone": "America/Boise",
+        "stop_after_pilot": false,
+        "owner_direction": "Owner approved a bounded two-worker test after accepting Noah. No more than two new calls, one per worker; pause after test. No recurring production.",
+        "stop_reason": "parallel_test_complete",
+        "paused_at": "2026-12-09T23:49:05+00:00"
       },
-      "000005": {
-        "id": "e6e80fad82ae4237a99b24630f1a07e4",
-        "batch_id": "parallel-test-01",
-        "scene_id": "genesis-006-v009-v012",
-        "run_id": "worker-b-5da1bc60-f3a4-832f-943d-dd2de7a40432",
-        "assigned_at": "2026-12-09T23:09:56+00:00",
-        "source_commit": "91b0023e09d70cf412b50e2a59f8afe1ef95e641"
+      "batch": {
+        "id": "parallel-test-01",
+        "workers": [
+          "000004",
+          "000005"
+        ],
+        "baseline_calls": 3,
+        "max_new_calls": 2,
+        "assignments": {
+          "000004": {
+            "id": "a1091e0260d743c29b8ddb83e571aee1",
+            "batch_id": "parallel-test-01",
+            "scene_id": "genesis-006-v005-v008",
+            "run_id": "worker-a-df3753d5-860c-8324-8556-7afda74f7ade",
+            "assigned_at": "2026-12-09T23:09:56+00:00",
+            "source_commit": "91b0023e09d70cf412b50e2a59f8afe1ef95e641"
+          },
+          "000005": {
+            "id": "e6e80fad82ae4237a99b24630f1a07e4",
+            "batch_id": "parallel-test-01",
+            "scene_id": "genesis-006-v009-v012",
+            "run_id": "worker-b-5da1bc60-f3a4-832f-943d-dd2de7a40432",
+            "assigned_at": "2026-12-09T23:09:56+00:00",
+            "source_commit": "91b0023e09d70cf412b50e2a59f8afe1ef95e641"
+          }
+        }
       }
     }
-  }
+  ]
 }
