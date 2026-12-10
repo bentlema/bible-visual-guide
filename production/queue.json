@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "bentlema/bible-visual-guide",
   "control": {
-    "enabled": false,
+    "enabled": true,
     "mode": "parallel_test",
     "allowed_scene_ids": [
       "genesis-007-v001-v005",
@@ -22,8 +22,7 @@
     "max_generation_calls_per_run": 1,
     "max_generation_calls_per_day": 18,
     "daily_timezone": "America/Boise",
-    "stop_after_pilot": false,
-    "stop_reason": "text_only_editorial_review"
+    "stop_after_pilot": false
   },
   "scenes": [
     {
@@ -1727,7 +1726,18 @@
     },
     "text_only_pilot": {
       "version": 1,
-      "reviews": {}
+      "reviews": {
+        "genesis-007-v001-v005": {
+          "path": "production/editorial/genesis-007-v001-v005-text-v1-review.json",
+          "sha256": "011a312f0c8be71f28200adb75aa0172418a03f75ec86b8b1eb275dc8d498d5c",
+          "bytes": 2962
+        },
+        "genesis-008-v006-v012": {
+          "path": "production/editorial/genesis-008-v006-v012-text-v1-review.json",
+          "sha256": "ab8968875821bdfde8db609774b0c60558f72cf7667ad583dc17a6a3b40aa541",
+          "bytes": 2938
+        }
+      }
     }
   },
   "archived_batches": [
