@@ -1,0 +1,143 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "batch_id": "parallel-test-03",
+  "worker": "000005",
+  "queue_run_id": "worker-b-4509f3b4dd7b43829cb42538e6db4c0d",
+  "kind": "background_automation",
+  "scheduler": {
+    "task_id": "6b19dd04b8408190a57e7d6e2403287e",
+    "run_id": "6bb6a600-7ce0-8330-b35c-ea7451d76469",
+    "started_at_utc": "2026-12-10T05:11:13.647363Z",
+    "ended_at_utc": null
+  },
+  "initial_main": "ac547cf5e6497d565ddc972500b899494c45c3b3",
+  "source_verified_at_stop": {
+    "commit": "c52c6777ab166e6e3a00860def53b26922628386",
+    "tree": "6f315797181b5dc392591d7a2a6ad4feaf5844be",
+    "verified_utc": "2026-12-10T05:18:41.834081313Z"
+  },
+  "scene": {
+    "sequence": "VBG-000015",
+    "scene_id": "genesis-008-v006-v012",
+    "assignment_id": "385813f1d8064556aa9d58267b0ef02d",
+    "status": "claimed"
+  },
+  "claim": {
+    "run_id": "worker-b-4509f3b4dd7b43829cb42538e6db4c0d",
+    "worker": "000005",
+    "assignment_id": "385813f1d8064556aa9d58267b0ef02d",
+    "claimed_at": "2026-12-10T05:14:09+00:00",
+    "assignment_publication_commit": "ac547cf5e6497d565ddc972500b899494c45c3b3",
+    "commit": "a86f2a7675026a16ea88365c8f6372c909b70206",
+    "tree": "416f93f62342bbc1e8402181a451ffbd18df1023",
+    "base": "ac547cf5e6497d565ddc972500b899494c45c3b3",
+    "live": "a86f2a7675026a16ea88365c8f6372c909b70206",
+    "publication_utc": "2026-12-10T05:15:31.790248764Z",
+    "readback_utc": "2026-12-10T05:15:43.950650100Z",
+    "files": [
+      {
+        "path": "production/queue.json",
+        "mode": "100644",
+        "type": "blob",
+        "sha": "0e67467ffad514a24bd9c0ee56f1013be951ba45"
+      }
+    ],
+    "push_ci_run": 48478161528
+  },
+  "reservation": null,
+  "unpublished_reservation_candidate": {
+    "local_commit": "0d42c98557b4b691e76a0a25d25f399493732e73",
+    "parent": "a86f2a7675026a16ea88365c8f6372c909b70206",
+    "tree": "1702bf89df2f7b6ccb1ae005070069fa5213d616",
+    "attempt_id": "a7aef052c5f24119a2a395b765523e17",
+    "published_commit": null,
+    "publication_utc": null,
+    "response": "Action failed"
+  },
+  "dispatch": null,
+  "dispatch_ref_readback": null,
+  "tool_start_utc": null,
+  "tool_response_utc": null,
+  "observed_tool_outcome": "not_invoked",
+  "clock": {
+    "source": "GNU date on the execution host, CLOCK_REALTIME wall clock",
+    "timezone": "UTC",
+    "display_precision": "nanoseconds"
+  },
+  "native_tool": {
+    "name": "image_gen__imagegen",
+    "access": "available",
+    "reference_limit": 5,
+    "original_access": "data_url",
+    "inputs": [
+      {
+        "path": "production/scenes/genesis-008-v006-v012.md",
+        "sha256": "eaf54b31667ce9a2e5e0166f91065eaebfcd95a11e2df8f7c253f524c47c6fbf",
+        "bytes": 2926
+      },
+      {
+        "path": "production/prompts/genesis-008-v006-v012.txt",
+        "sha256": "5a01e3fb4e5f830dc89423e8d60f95518e049be9a8d0ab1bea33ec12de5a111f",
+        "bytes": 1371
+      },
+      {
+        "path": "assets/originals/genesis-006-v009-v012.png",
+        "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+        "bytes": 4146489
+      },
+      {
+        "path": "assets/originals/genesis-006-v005-v008.png",
+        "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+        "bytes": 3999289
+      },
+      {
+        "path": "assets/paintings/genesis-08.jpg",
+        "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+        "bytes": 508546
+      },
+      {
+        "path": "assets/paintings/genesis-05.jpg",
+        "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+        "bytes": 656140
+      }
+    ],
+    "observed_calls": 0
+  },
+  "original_preserved_at_utc": null,
+  "result_publication": null,
+  "result_readback": null,
+  "original": {
+    "path": null,
+    "bytes": null,
+    "width": null,
+    "height": null,
+    "sha256": null,
+    "git_blob": null
+  },
+  "measured_usage": null,
+  "outcome": "stopped_before_reservation_publication",
+  "stop_reason": "The GitHub connector returned Action failed while publishing Worker B’s reservation. The exact live main readback contains Worker A’s stop receipt above the published Worker B claim and contains no reservation or dispatch for Worker B. The assignment requires stopping after failed publication.",
+  "accounting": {
+    "run_reserved": 0,
+    "batch_reserved": 0,
+    "batch_max_new_calls": 12,
+    "limits": {
+      "reserved_calls_total": 6,
+      "reserved_calls_today": 6,
+      "reserved_calls_run": 0,
+      "remaining_total": 12,
+      "remaining_today": 12,
+      "remaining_run": 6,
+      "day": "2026-12-09",
+      "timezone": "America/Boise"
+    },
+    "batch_remaining": 12
+  },
+  "untouched_assignments": [
+    "VBG-000016",
+    "VBG-000017",
+    "VBG-000018",
+    "VBG-000019",
+    "VBG-000020"
+  ]
+}
