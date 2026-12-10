@@ -1134,9 +1134,44 @@
         "sha256": "0b3d807169fdc352f21660ea73d7d5961eaab2b37e9de4490e48b26f637f2e74",
         "bytes": 1993
       },
-      "status": "claimed",
+      "status": "generating",
       "ready_for_generation": true,
-      "attempts": [],
+      "attempts": [
+        {
+          "id": "a1cf113429f44160852f503c4125d662",
+          "run_id": "worker-b-test03-text-v1-1732eb4e-e89a-4b76-95f8-3af6fdd1cd5a",
+          "status": "reserved",
+          "reserved_at": "2026-12-10T13:53:16+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-008-v006-v012-text-v1.txt",
+            "sha256": "17a36926d196ef95e3b3974d698e037d20a55a557757b2a236b5d247f1f46128",
+            "bytes": 1505
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-008-v006-v012-text-v1.md",
+              "sha256": "b1f578b88de1adb262fd34cdb620b7efdfe237f0f4ba808d00e60bb0119fadfa",
+              "bytes": 3685
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "parallel_test"
+          },
+          "claim_publication_commit": "c5bea1066f08be2fab578b8073c4d549850475b6",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          },
+          "request_mode": "new_text_only_v1",
+          "editorial_review": {
+            "path": "production/editorial/genesis-008-v006-v012-text-v1-review.json",
+            "sha256": "ab8968875821bdfde8db609774b0c60558f72cf7667ad583dc17a6a3b40aa541",
+            "bytes": 2938
+          }
+        }
+      ],
       "artifacts": [],
       "review": null,
       "claim": {
@@ -1577,7 +1612,7 @@
       "id": "worker-b-test03-text-v1-1732eb4e-e89a-4b76-95f8-3af6fdd1cd5a",
       "kind": "background_automation",
       "started_at": "2026-12-10T13:51:38+00:00",
-      "generation_calls": 0,
+      "generation_calls": 1,
       "scene_ids": [
         "genesis-008-v006-v012"
       ],
