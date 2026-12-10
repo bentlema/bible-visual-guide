@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-008-v006-v012",
+  "production_sequence": "VBG-000015",
+  "version": 1,
+  "passage": "Genesis 8:6–12",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Genesis 8:11, evening of the dove's second return",
+  "biblical_facts": "After an earlier raven flight and the first dove's empty return, the dove comes back in the evening with a plucked olive leaf; the final departure is later.",
+  "artistic_staging": "Single pale dove alights on the ark window sill with one small olive leaf; Noah inclines his head in soft half-profile, hands clear of the bird. Receding water and a distant ridge are glimpsed through the opening.",
+  "cast": [
+    {
+      "character_id": "noah",
+      "profile": "art-direction/characters/noah/v1.json",
+      "life_stage": "flood-era",
+      "chronological_age_years": {
+        "min": 600,
+        "max": 601,
+        "certainty": "bounded by Genesis 7:6 and 8:13; exact age on verse 11 not specified"
+      },
+      "apparent_age_years": null,
+      "appearance_overrides": {},
+      "action": "inclines his head to see the returning dove and olive leaf"
+    }
+  ],
+  "subjects": [
+    {
+      "subject_id": "noahs-ark",
+      "profile": "art-direction/subjects/noahs-ark/v1.json"
+    }
+  ],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "setting": "dim ark interior, honey-brown horizontal planks and squared uprights, plain open window, cool receding water",
+  "composition": "close interior view from sill height; crisp bird and leaf, softer Noah and distant ridge",
+  "lighting": "narrow strip of evening amber light; ivory feather highlights, olive/umber shadows, cool slate-blue beyond",
+  "mood": "quiet hope at a small but decisive sign",
+  "exclusions": [
+    "second bird",
+    "raven",
+    "large olive branch",
+    "exit procession",
+    "rainbow",
+    "broad exterior panorama",
+    "modern fittings"
+  ],
+  "intended_description": "A close 16:9 watercolor inside the ark, a pale dove with a single freshly plucked olive leaf in its beak sharply defined on the weathered timber sill. Noah's recognizable weathered face, silver-gray beard, sand headcloth and rust mantle appear in soft half-profile behind the bird. Honey-brown wood and muted amber evening light contrast with the cool receding water. Fine engraved pen hatching and restrained paper highlights retain the established style. Only the second return is depicted.",
+  "source_brief": {
+    "path": "production/scenes/genesis-008-v006-v012-text-v1.md",
+    "sha256": "b1f578b88de1adb262fd34cdb620b7efdfe237f0f4ba808d00e60bb0119fadfa",
+    "bytes": 3685
+  },
+  "exact_approved_prompt": {
+    "path": "production/prompts/genesis-008-v006-v012-text-v1.txt",
+    "sha256": "17a36926d196ef95e3b3974d698e037d20a55a557757b2a236b5d247f1f46128",
+    "bytes": 1505
+  },
+  "editorial_attestation": {
+    "path": "production/editorial/genesis-008-v006-v012-text-v1-review.json",
+    "sha256": "ab8968875821bdfde8db609774b0c60558f72cf7667ad583dc17a6a3b40aa541",
+    "bytes": 2938
+  },
+  "editorial_references": [
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "bytes": 4146489,
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+    },
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "bytes": 3999289,
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b"
+    },
+    {
+      "path": "assets/paintings/genesis-08.jpg",
+      "bytes": 508546,
+      "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91"
+    },
+    {
+      "path": "assets/paintings/genesis-05.jpg",
+      "bytes": 656140,
+      "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258"
+    }
+  ],
+  "output_record": "art-direction/outputs/genesis-008-v006-v012/a1cf113429f44160852f503c4125d662.json",
+  "status": "approved pilot intent; actual-output review separate"
+}
