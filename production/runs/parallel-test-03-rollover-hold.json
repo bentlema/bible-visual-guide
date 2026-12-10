@@ -1,0 +1,74 @@
+{
+  "batch_id": "parallel-test-03",
+  "disposition": "activation_stopped_at_rollover_validation",
+  "source": {
+    "commit": "b41459f07a76743426285b651e8d8e90041ce467",
+    "tree": "ae4115fdf5d1150c717a1c0caed76a98ce829d83",
+    "clean": true,
+    "full_history_commits": 78,
+    "push_ci_run": 48471981662,
+    "push_ci_conclusion": "success",
+    "unit_tests_passed": 34,
+    "check_plan_passed": true,
+    "check_editorial_passed": 12,
+    "plan": "production/editorial/parallel-test-03-approved.json",
+    "test02_archive_source": "62406cfcf8cefa0aa6ba0c97cd5744dc316aa113",
+    "accepted_originals": 5,
+    "historical_reservations": 6,
+    "unresolved_attempts": 0
+  },
+  "rollover": {
+    "commit": "2e677e26194af4a8421ed205063ceddd009d580c",
+    "tree": "29b6e9bb1a2c56d8fa64774c927b552f020b24a5",
+    "queue_blob": "c3c1505e998099f83d12c3ae8dd29336aa2c5e36",
+    "expected_parent": "b41459f07a76743426285b651e8d8e90041ce467",
+    "verified_live": true,
+    "push_ci_run": 48473982415,
+    "local_failed_check": "python3 scripts/build_gallery.py --check",
+    "diagnostic": "Gallery is missing or stale; rebuild it from current sources",
+    "cause": "The rollover added twelve scenes to the queue. Its publication omitted the corresponding generated index.html update.",
+    "push_ci_conclusion": "failure",
+    "push_ci_job": 148904921228,
+    "passed_steps": [
+      "Test queue transitions and recovery",
+      "Validate scene queue"
+    ],
+    "failed_step": "Check generated offline gallery"
+  },
+  "queue": {
+    "enabled": false,
+    "stop_reason": "awaiting_arm",
+    "worker_assignments": {},
+    "new_calls_available_by_budget": 12,
+    "lifetime_cap": 18,
+    "per_run_cap": 6,
+    "new_claims": 0,
+    "new_dispatches": 0,
+    "coordinator_native_calls": 0
+  },
+  "workers": [
+    {
+      "id": "6b19dccb73c08190a5c4f655a10a4de5",
+      "title": "000004 - Visual Bible - Worker A",
+      "thread_mode": "new_chat",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "low",
+      "schedule_status": "paused",
+      "is_enabled": false,
+      "next_run_time": null
+    },
+    {
+      "id": "6b19dd04b8408190a57e7d6e2403287e",
+      "title": "000005 - Visual Bible - Worker B",
+      "thread_mode": "new_chat",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "low",
+      "schedule_status": "paused",
+      "is_enabled": false,
+      "next_run_time": null
+    }
+  ],
+  "test03_scheduled_start": null,
+  "recovery": "Rebuild the generated gallery from the published rollover, validate it with the repository checks, publish and verify passing exact-head push CI before any later activation.",
+  "recorded_at_utc": "2026-12-10 04:43:46 UTC"
+}
