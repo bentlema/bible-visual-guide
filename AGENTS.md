@@ -27,3 +27,7 @@ For mode `parallel_test`, follow [docs/PARALLEL-PRODUCTION.md](docs/PARALLEL-PRO
 For the finite twelve-scene successor, use docs/PARALLEL-TEST-03.md and the current numbered assignments. Test 03 preparation leaves production disabled. The earlier two-call description applies to Tests 01 and 02.
 
 For the owner-approved two-scene text-only pilot within Test 03, use docs/TEST-03-TEXT-PILOT.md. The alternate briefs and prompt bytes are separately reviewed. Image references are editorial evidence only. Follow the pilot's one-scene role scope and reviewer activation instructions.
+
+## Required current handoff
+
+Read [docs/CURRENT-HANDOFF.md](docs/CURRENT-HANDOFF.md) at the beginning of every coordinator session or fresh conversation. Reconcile it with live main, the queue, CI, actual task/run results and newer decisions before resuming. The Coordinator (including a foreground agent acting in that role) owns the handoff: update it after every material milestone or authorization/scheduling change, including blocked/partial completion, and before handing off or ending a session. Follow its maintenance rule, preserving a verified timestamp, source checkpoint, evidence, live task status, outstanding decisions and next safe action. Do not infer success from a scheduled time. Publish with an expected-head non-force update. Workers keep publishing their ordinary receipts; do not create per-scene handoff gates or unnecessary recurring tasks. Preserve newer work and never reset to a historical checkpoint.
