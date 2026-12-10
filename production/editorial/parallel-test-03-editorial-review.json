@@ -1,0 +1,618 @@
+{
+  "batch_id": "parallel-test-03",
+  "phase": "pre_generation_editorial",
+  "disposition": "hold_batch_pending_revisions_and_independent_review",
+  "recorded_at_utc": "2026-12-10T03:18:41.752910+00:00",
+  "task": {
+    "repository_sequence": "000006",
+    "task_id": "6b19dd4a9fb48190a3b0ed8424844ca6",
+    "run_id": "63273cbc-0f4c-832c-8097-796358bf7b5b",
+    "scheduled_for_utc": "2026-12-10T03:16:14Z",
+    "started_at_utc": "2026-12-10T03:14:38.681026Z"
+  },
+  "baseline": {
+    "commit": "b64d0157373ef0614e5e1487661c56c1921bb7f4",
+    "tree": "a4b754ede136366fb11ef37d5d0ca24e86f2db69",
+    "full_history_commit_count": 72,
+    "clean": true,
+    "push_ci": {
+      "run_id": 48458741096,
+      "conclusion": "success"
+    },
+    "queue_blob": "2c4808168e1121dfc742e3352de9d25febf847c9"
+  },
+  "draft": {
+    "path": "production/editorial/parallel-test-03-draft.json",
+    "sha256": "53addf1b52a706eadf50dbf42b88bd6b052c4a597b5c66c4bbf7ecf40e5fc821",
+    "bytes": 21419
+  },
+  "pce": {
+    "encoding": "Windows-1252",
+    "file": {
+      "path": "source/data/TEXT-PCE.txt",
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "bytes": 4492936
+    },
+    "exact_verses_verified": 75
+  },
+  "queue_verified": {
+    "enabled": false,
+    "active_record": "parallel-test-02",
+    "test02_archived_at_checkpoint": "62406cfcf8cefa0aa6ba0c97cd5744dc316aa113",
+    "lifetime_reservations": 6,
+    "accepted_originals": 5,
+    "validation_rejections": 1,
+    "unresolved_dispatches": 0,
+    "test03_claims": 0,
+    "retained_coverage_gaps": [
+      "Genesis 6:13–17 (validation_rejected)",
+      "Genesis 6:18–22 (claim_cancelled)"
+    ],
+    "generation_block_retained": "Genesis 6:1–4"
+  },
+  "reference_inspection": {
+    "unique_listed_reference_images": 8,
+    "ordered_reference_slots": 44,
+    "method": "Decoded every exact listed source file and viewed its complete frame as a scaled review image. Confirmed exact baseline Git bytes against each reference fingerprint and accepted registry record. Compared inherited Genesis 7, 8 and 9 chapter compositions directly.",
+    "chapter_comparisons": [
+      {
+        "path": "assets/paintings/genesis-07.jpg",
+        "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+        "bytes": 517850
+      },
+      {
+        "path": "assets/paintings/genesis-08.jpg",
+        "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+        "bytes": 508546
+      },
+      {
+        "path": "assets/paintings/genesis-09.jpg",
+        "sha256": "1a49305d22d48178a593380815a103df398f68079d82ff79dc6777f4b9863073",
+        "bytes": 534233
+      }
+    ]
+  },
+  "ready": [
+    "genesis-007-v001-v005",
+    "genesis-007-v011-v016",
+    "genesis-007-v017-v020",
+    "genesis-008-v006-v012",
+    "genesis-008-v013-v014",
+    "genesis-008-v015-v019",
+    "genesis-008-v020-v022"
+  ],
+  "unapproved": [
+    "genesis-007-v006-v010",
+    "genesis-007-v021-v024",
+    "genesis-008-v001-v005",
+    "genesis-009-v001-v007",
+    "genesis-009-v008-v011"
+  ],
+  "remaining_unreviewed_scene_ids": [],
+  "reviews": [
+    {
+      "production_sequence": "VBG-000009",
+      "passage": "Genesis 7:1–5",
+      "scene_id": "genesis-007-v001-v005",
+      "decision": "ready",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-007-v001-v005.md",
+          "sha256": "945f14bdb87f419fa8b08bdf13510b56a5c5ae9724cdf67eed6392608d4d8f30",
+          "bytes": 2683
+        },
+        {
+          "path": "production/prompts/genesis-007-v001-v005.txt",
+          "sha256": "1650109605fcc2e1396eb60a3201487ab617f6587cb85e644a93915503762767",
+          "bytes": 1401
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+          "bytes": 656140
+        }
+      ],
+      "notes": "The selected animals on dry ground illustrate obedience during the seven-day warning without assigning clean categories or drawing a census. The lateral foreground gesture and receding timber side distinguish this from the actual inward threshold crossing in 000010 and the outward procession in 000017. The Genesis 6 chapter study contributes a long planked hull while the prompt excludes its unfinished state. The two Noah images supply compatible hatched ochre cloth, with the later original providing the clear gray-bearded likeness. Genesis 5 supplies quiet ochre light.",
+      "attestation": {
+        "path": "production/editorial/parallel-test-03-vbg-000009-ready.json",
+        "sha256": "f43e76317be4744194976ea0df83e9ad14b4ddca1dc9762a57ba27eabae6c30f",
+        "bytes": 2049
+      }
+    },
+    {
+      "production_sequence": "VBG-000010",
+      "passage": "Genesis 7:6–10",
+      "scene_id": "genesis-007-v006-v010",
+      "decision": "revision_required",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-007-v006-v010.md",
+          "sha256": "d3c75b67e762e29720b58741b888157c5d2998272caa622d376816a022b9df30",
+          "bytes": 2451
+        },
+        {
+          "path": "production/prompts/genesis-007-v006-v010.txt",
+          "sha256": "9504e91d4f0ab8510c00022065a6077358f8f929a6d583f6530aae86e0d22dca",
+          "bytes": 1330
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850
+        }
+      ],
+      "notes": "The inward-moving household, eight if all visible, fits 7:7–9 and differs from preparation, closure and departure. But the exact prompt assigns the completed hull AND storm palette from the Genesis 7 chapter image, which shows a floating ark in driving rain and developed breaking waves. 'Before water covers the ground' leaves those visual cues insufficiently bounded for an open-door threshold scene. Make the chapter reference hull/color only and explicitly exclude developed floodwater, breaking waves and a floating vessel from the boarding frame. This is a staging distinction and should not be treated as a claim that 7:7 and 7:13 describe historically separate boarding events. The Genesis 6:9–12 original shows Noah and three sons only. Limit its likeness guidance to those four and identify the women’s appearances as illustrative."
+    },
+    {
+      "production_sequence": "VBG-000011",
+      "passage": "Genesis 7:11–16",
+      "scene_id": "genesis-007-v011-v016",
+      "decision": "ready",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-007-v011-v016.md",
+          "sha256": "a7ba2a55e467ce5d11fbc31b165b3e841c8516888cb41923ec6b52d157069fa0",
+          "bytes": 2754
+        },
+        {
+          "path": "production/prompts/genesis-007-v011-v016.txt",
+          "sha256": "129d25206e4c5453e42ed6ef94d586e390125d1f3feb22dfd4b78132b21deb8f",
+          "bytes": 1230
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        }
+      ],
+      "notes": "The close exterior crop makes the closed side door the subject after the 7:16 action. The selected day fits 7:11 and 7:13. Rain and ground-level turbulence distinguish onset from the floating ark and developed waves of the Genesis 7 chapter painting. No visible agent, high-water waves, submerged peaks or grounding are requested. Genesis 6 and 7 inform hull construction and subdued storm treatment while Genesis 3 contributes earth marks only. Geological mechanisms and door hardware are left unspecified.",
+      "attestation": {
+        "path": "production/editorial/parallel-test-03-vbg-000011-ready.json",
+        "sha256": "bf8b4a5d53690d04be892cf35d577408ee55505e91c1025441bb3fdc2f9e4775",
+        "bytes": 1789
+      }
+    },
+    {
+      "production_sequence": "VBG-000012",
+      "passage": "Genesis 7:17–20",
+      "scene_id": "genesis-007-v017-v020",
+      "decision": "ready",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-007-v017-v020.md",
+          "sha256": "faf115b4bebea0a3cf790348dbe120d6ca74b56930cf51424eec9f7857878a16",
+          "bytes": 2291
+        },
+        {
+          "path": "production/prompts/genesis-007-v017-v020.txt",
+          "sha256": "8a52c9baffb474db8b7a90c32890f152fac0d9f6c7071ca58f79cf81655c2f70",
+          "bytes": 1199
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850
+        },
+        {
+          "path": "assets/paintings/genesis-01.jpg",
+          "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+          "bytes": 588479
+        }
+      ],
+      "notes": "The high oblique distance shows the vessel upon broad waters and holds land out of frame, consistent with the later flooded condition in 7:18–20. The tiny ark and water-only field distinguish this from the low, close hull, exposed rock and mountain silhouettes in the Genesis 7 chapter canvas and from the interior survival scene in 000013. Genesis 6 gives the timber profile, Genesis 7 gives the finished vessel, and Genesis 1 is restricted to atmosphere and pen accents. The trace on the water is staging and the prompt supplies neither the literal depth nor exposed summits.",
+      "attestation": {
+        "path": "production/editorial/parallel-test-03-vbg-000012-ready.json",
+        "sha256": "0de7690d3867077b87725fbd22b14a77926ebc9768ff72136f4b0247a483e4de",
+        "bytes": 1861
+      }
+    },
+    {
+      "production_sequence": "VBG-000013",
+      "passage": "Genesis 7:21–24",
+      "scene_id": "genesis-007-v021-v024",
+      "decision": "revision_required",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-007-v021-v024.md",
+          "sha256": "26898b2cbef46c098937f67cba7e454fe978d0a43b93f3eafa0d3ee9da3a4340",
+          "bytes": 2542
+        },
+        {
+          "path": "production/prompts/genesis-007-v021-v024.txt",
+          "sha256": "12c92fd332773c249eae3ce807603a6406fe41497e160c7680b73c53527d57d7",
+          "bytes": 1366
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        }
+      ],
+      "notes": "The interior emphasis correctly treats preservation and avoids graphic depictions of the deaths in 7:21–23. The Genesis 3 image is specifically assigned earth texture and stippled vegetation even though the entire frame is a timber interior with stalls and only gray light and water through a small opening. The reference has prominent thorny ground, vegetation and a distant Eden gate. Restrict its use to a relevant interior mark-making treatment and explicitly exclude visible ground and vegetation. The Genesis 7 chapter image supplies a rain-soaked storm and waves, but 'do not imply rain continued throughout' does not exclude importing that onset imagery into the window of the prevailing-water scene. Bound the visible exterior to the chosen water-only moment. The Noah family likeness source depicts only Noah and his sons, so any visible wives need consistent artistic staging rather than an inherited likeness claim."
+    },
+    {
+      "production_sequence": "VBG-000014",
+      "passage": "Genesis 8:1–5",
+      "scene_id": "genesis-008-v001-v005",
+      "decision": "revision_required",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-008-v001-v005.md",
+          "sha256": "89cf7eb46776902be495b43269ce1726aa513eb72c7a3ca15b19d9f809b098a0",
+          "bytes": 2593
+        },
+        {
+          "path": "production/prompts/genesis-008-v001-v005.txt",
+          "sha256": "7f1342ae483bd6fe10ae81470bfaa89f58f6240ccd4bc9bce4baad09e0aa84bc",
+          "bytes": 1270
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850
+        },
+        {
+          "path": "assets/paintings/genesis-08.jpg",
+          "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+          "bytes": 508546
+        }
+      ],
+      "notes": "The later 8:5 viewpoint, with an already-grounded ark and distant emerging ridge tips, correctly distinguishes the moment from initial grounding and avoids identifying any modern summit. The Genesis 8 reference has a conspicuous olive-bearing dove and broad exposed, vegetated slopes. The draft expressly bars the dove and borrowed skyline. However, the Genesis 7 reference is also expressly assigned its storm palette, and the prompt does not exclude that image’s driving rain or breaking surf at the hull. At this selected later moment, 8:2 has already said the rain was restrained. Limit Genesis 7 to the finished hull and subdued tones, and explicitly omit active deluge cues so the scene depicts recession."
+    },
+    {
+      "production_sequence": "VBG-000015",
+      "passage": "Genesis 8:6–12",
+      "scene_id": "genesis-008-v006-v012",
+      "decision": "ready",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-008-v006-v012.md",
+          "sha256": "eaf54b31667ce9a2e5e0166f91065eaebfcd95a11e2df8f7c253f524c47c6fbf",
+          "bytes": 2926
+        },
+        {
+          "path": "production/prompts/genesis-008-v006-v012.txt",
+          "sha256": "5a01e3fb4e5f830dc89423e8d60f95518e049be9a8d0ab1bea33ec12de5a111f",
+          "bytes": 1371
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289
+        },
+        {
+          "path": "assets/paintings/genesis-08.jpg",
+          "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+          "bytes": 508546
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+          "bytes": 656140
+        }
+      ],
+      "notes": "The one evening return in 8:11 is isolated from the first return, raven and final non-return. The sill landing is staging, and the single plucked leaf matches the line. The Genesis 8 chapter image is a broad exterior with a large flying dove and a multi-leaf sprig. The close interior angle, soft Noah profile and explicit exclusions of that panorama, a large branch, dry exit ground and rainbow create a distinct composition. The later Noah original provides the clearest face, and Genesis 5 lends the quiet warm wash.",
+      "attestation": {
+        "path": "production/editorial/parallel-test-03-vbg-000015-ready.json",
+        "sha256": "0b3d807169fdc352f21660ea73d7d5961eaab2b37e9de4490e48b26f637f2e74",
+        "bytes": 1993
+      }
+    },
+    {
+      "production_sequence": "VBG-000016",
+      "passage": "Genesis 8:13–14",
+      "scene_id": "genesis-008-v013-v014",
+      "decision": "ready",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-008-v013-v014.md",
+          "sha256": "7b211f8220495da3cda32405907de6ea8a811288f02bde4c6aee0e7b2317cbda",
+          "bytes": 2316
+        },
+        {
+          "path": "production/prompts/genesis-008-v013-v014.txt",
+          "sha256": "5ce6e72d9725b9cdfc0ccb41491a4ba6cff8f1b834e978202ca9e0726645735a",
+          "bytes": 1371
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        }
+      ],
+      "notes": "The brief preserves both dated observations but the image isolates 8:13. Over-the-shoulder attention to newly exposed ground and the lifted covering distinguishes the action from 000015’s sill and dove and 000017’s outward procession. The covering mechanism remains illustrative with hinges and pulleys excluded. Genesis 3 contributes ground marks and Genesis 6 contributes timber continuity while excluding the incomplete hull. The later Noah portrait anchors his recognizable appearance even from behind.",
+      "attestation": {
+        "path": "production/editorial/parallel-test-03-vbg-000016-ready.json",
+        "sha256": "6b024b9ec7b1ebbc1f2fe762e0a9821e2a1bae9a1c4d55041ba7d04d3e9208ac",
+        "bytes": 1984
+      }
+    },
+    {
+      "production_sequence": "VBG-000017",
+      "passage": "Genesis 8:15–19",
+      "scene_id": "genesis-008-v015-v019",
+      "decision": "ready",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-008-v015-v019.md",
+          "sha256": "005fe2967098515e9765f5f13fee5a714270a0985a3313cf0e869a274e6017af",
+          "bytes": 2609
+        },
+        {
+          "path": "production/prompts/genesis-008-v015-v019.txt",
+          "sha256": "26b587053913b81a7bebd03c12352e279cf5b192e2261fb32f419656d78c1a5c",
+          "bytes": 1399
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055
+        },
+        {
+          "path": "assets/paintings/genesis-08.jpg",
+          "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+          "bytes": 508546
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        }
+      ],
+      "notes": "The broad exterior and outward branching movement illustrate departure by kinds in 8:15–19, separated from inward threshold crossing and Noah merely looking out in 000016. The terrain at the doorway is dry and the prompt explicitly bars sacrifice, olive-bearing dove, and rainbow. The completed vessel and anonymous terrain draw on the hull and mountain references without their early construction or the chapter dove composition. Genesis 6:9–12 supports Noah, his sons and the earth-tone wardrobe. The women have no inherited likeness in that image and remain illustrative in the broad household scene.",
+      "attestation": {
+        "path": "production/editorial/parallel-test-03-vbg-000017-ready.json",
+        "sha256": "48648214491b9a2bac1cc05fc44405d8d709ab62828872e719bf6e084aa2c004",
+        "bytes": 2069
+      }
+    },
+    {
+      "production_sequence": "VBG-000018",
+      "passage": "Genesis 8:20–22",
+      "scene_id": "genesis-008-v020-v022",
+      "decision": "ready",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-008-v020-v022.md",
+          "sha256": "55395ff280f0db551e45fa11e0e8e69fee6322d780532c953455d2a13d19d0b5",
+          "bytes": 2477
+        },
+        {
+          "path": "production/prompts/genesis-008-v020-v022.txt",
+          "sha256": "f8ffc1af8dc4368b0f4959262c2d4a1152ea78e4b1756f2b2dadf1ea3c5dd529",
+          "bytes": 1280
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+          "bytes": 656140
+        }
+      ],
+      "notes": "The plain altar, embers and thin smoke identify the burnt offering in 8:20 with a non-graphic image. The draft avoids dramatizing the LORD’s inward speech, a visible deity, or the recurring cycles in 8:22 as a montage. The composition centers the altar and a single bowed figure after departure and before the close gathering in 000019. Genesis 3 and 5 supply soil texture and quiet late light, and the two Noah originals provide cloth and mature face cues without their pre-Flood settlements.",
+      "attestation": {
+        "path": "production/editorial/parallel-test-03-vbg-000018-ready.json",
+        "sha256": "870e72fae139c0725eaca3e2a8cf4a97109f1cdd0945c7cda8444d444220f9d5",
+        "bytes": 1969
+      }
+    },
+    {
+      "production_sequence": "VBG-000019",
+      "passage": "Genesis 9:1–7",
+      "scene_id": "genesis-009-v001-v007",
+      "decision": "revision_required",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-009-v001-v007.md",
+          "sha256": "a9d0816e90ac038b2c46da8245123c5c8298fc47b5822b6acae5870e44bcdfc5",
+          "bytes": 2923
+        },
+        {
+          "path": "production/prompts/genesis-009-v001-v007.txt",
+          "sha256": "e142a7b952d2c8fbce0d35d3ae1b06b4b2aabc009f99eb823a95fcf516993d8d",
+          "bytes": 1335
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+          "bytes": 656140
+        }
+      ],
+      "notes": "The briefing is faithful to blessing, food subject to the blood prohibition and accountability grounded in God’s image. The exact four-person grouping beside provisions and green herbs is still too readily reproduced from the supplied Genesis 6:9–12 original. Its dominant foreground already shows Noah and his three sons grouped with a basket of provisions and cultivated greens, looking in the same direction. 'Close' and 'No mature settlement' narrow the framing and background but leave that foreground arrangement usable as-is. Specify a visibly distinct orientation, interaction or staging geometry and expressly limit the supplied image to figure likeness and clothing rather than transposing the four-men tableau. Keep the ordinary props illustrative and the covenant sign out."
+    },
+    {
+      "production_sequence": "VBG-000020",
+      "passage": "Genesis 9:8–11",
+      "scene_id": "genesis-009-v008-v011",
+      "decision": "revision_required",
+      "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+      "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+      "inputs": [
+        {
+          "path": "production/scenes/genesis-009-v008-v011.md",
+          "sha256": "934482cab8e9b30c66486a67a733da98d4ebd2f6ec833d12a7b260beef074259",
+          "bytes": 2475
+        },
+        {
+          "path": "production/prompts/genesis-009-v008-v011.txt",
+          "sha256": "fdf3163d264a0d03cb87b7f33b59e27c98ea8abe587e470d588e3d8d9552791b",
+          "bytes": 1339
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/paintings/genesis-01.jpg",
+          "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+          "bytes": 588479
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+          "bytes": 656140
+        }
+      ],
+      "notes": "The lower animal-first viewpoint and distant human recipients distinguish 9:8–11 from the face-led 000019 and the inherited rainbow-over-vineyard landscape. The prompt appropriately omits the bow reserved for 9:12–17 and does not give descendants a literal presence. The brief’s ‘What the passage states’ instead says ‘The promise concerns a flood that would again cut off all flesh and destroy the earth.’ This omits the negative that is the promise in 9:11 and can read as a prediction of another earth-destroying flood. State both negatives plainly. The verbatim verse block and the boundaries of the image direction are correct."
+    }
+  ],
+  "checks": {
+    "verify_publication_baseline": "pass",
+    "queue_validate": "pass",
+    "draft_check_plan": "pass; generation_authorized false",
+    "attestation_validation": "Queue.check_editorial passed for each ready scene",
+    "approved_check_plan": null,
+    "gallery_check": "pass",
+    "collection_verification": "pass; 195 inherited accepted and 5 recovered candidate assets; zero remote gallery resources",
+    "unittest": "pass; 34 tests"
+  },
+  "native_image_calls": 0,
+  "approved_plan_published": false,
+  "limitations": [
+    "Five exact drafts are unapproved; each revision requires an independent review of its changed fingerprints. The complete approval plan and its check-plan are gated on twelve ready attestations.",
+    "Editorial review of existing reference pixels only. No Test 03 output exists for post-generation review.",
+    "Publication commit, exact readback and push CI are recorded in the follow-up publication receipt."
+  ]
+}

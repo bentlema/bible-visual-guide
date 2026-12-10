@@ -1,0 +1,39 @@
+{
+  "scene_id": "genesis-008-v015-v019",
+  "decision": "ready",
+  "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+  "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-008-v015-v019.md",
+      "sha256": "005fe2967098515e9765f5f13fee5a714270a0985a3313cf0e869a274e6017af",
+      "bytes": 2609
+    },
+    {
+      "path": "production/prompts/genesis-008-v015-v019.txt",
+      "sha256": "26b587053913b81a7bebd03c12352e279cf5b192e2261fb32f419656d78c1a5c",
+      "bytes": 1399
+    },
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    },
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+      "bytes": 574055
+    },
+    {
+      "path": "assets/paintings/genesis-08.jpg",
+      "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+      "bytes": 508546
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+      "bytes": 629691
+    }
+  ],
+  "notes": "The broad exterior and outward branching movement illustrate departure by kinds in 8:15–19, separated from inward threshold crossing and Noah merely looking out in 000016. The terrain at the doorway is dry and the prompt explicitly bars sacrifice, olive-bearing dove, and rainbow. The completed vessel and anonymous terrain draw on the hull and mountain references without their early construction or the chapter dove composition. Genesis 6:9–12 supports Noah, his sons and the earth-tone wardrobe. The women have no inherited likeness in that image and remain illustrative in the broad household scene."
+}

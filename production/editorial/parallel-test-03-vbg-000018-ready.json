@@ -1,0 +1,39 @@
+{
+  "scene_id": "genesis-008-v020-v022",
+  "decision": "ready",
+  "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+  "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-008-v020-v022.md",
+      "sha256": "55395ff280f0db551e45fa11e0e8e69fee6322d780532c953455d2a13d19d0b5",
+      "bytes": 2477
+    },
+    {
+      "path": "production/prompts/genesis-008-v020-v022.txt",
+      "sha256": "f8ffc1af8dc4368b0f4959262c2d4a1152ea78e4b1756f2b2dadf1ea3c5dd529",
+      "bytes": 1280
+    },
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+      "bytes": 3999289
+    },
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+      "bytes": 629691
+    },
+    {
+      "path": "assets/paintings/genesis-05.jpg",
+      "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+      "bytes": 656140
+    }
+  ],
+  "notes": "The plain altar, embers and thin smoke identify the burnt offering in 8:20 with a non-graphic image. The draft avoids dramatizing the LORD’s inward speech, a visible deity, or the recurring cycles in 8:22 as a montage. The composition centers the altar and a single bowed figure after departure and before the close gathering in 000019. Genesis 3 and 5 supply soil texture and quiet late light, and the two Noah originals provide cloth and mature face cues without their pre-Flood settlements."
+}

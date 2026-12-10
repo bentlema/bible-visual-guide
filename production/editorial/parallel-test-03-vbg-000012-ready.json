@@ -1,0 +1,34 @@
+{
+  "scene_id": "genesis-007-v017-v020",
+  "decision": "ready",
+  "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+  "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-007-v017-v020.md",
+      "sha256": "faf115b4bebea0a3cf790348dbe120d6ca74b56930cf51424eec9f7857878a16",
+      "bytes": 2291
+    },
+    {
+      "path": "production/prompts/genesis-007-v017-v020.txt",
+      "sha256": "8a52c9baffb474db8b7a90c32890f152fac0d9f6c7071ca58f79cf81655c2f70",
+      "bytes": 1199
+    },
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+      "bytes": 574055
+    },
+    {
+      "path": "assets/paintings/genesis-07.jpg",
+      "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+      "bytes": 517850
+    },
+    {
+      "path": "assets/paintings/genesis-01.jpg",
+      "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+      "bytes": 588479
+    }
+  ],
+  "notes": "The high oblique distance shows the vessel upon broad waters and holds land out of frame, consistent with the later flooded condition in 7:18–20. The tiny ark and water-only field distinguish this from the low, close hull, exposed rock and mountain silhouettes in the Genesis 7 chapter canvas and from the interior survival scene in 000013. Genesis 6 gives the timber profile, Genesis 7 gives the finished vessel, and Genesis 1 is restricted to atmosphere and pen accents. The trace on the water is staging and the prompt supplies neither the literal depth nor exposed summits."
+}

@@ -1,0 +1,39 @@
+{
+  "scene_id": "genesis-008-v013-v014",
+  "decision": "ready",
+  "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+  "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-008-v013-v014.md",
+      "sha256": "7b211f8220495da3cda32405907de6ea8a811288f02bde4c6aee0e7b2317cbda",
+      "bytes": 2316
+    },
+    {
+      "path": "production/prompts/genesis-008-v013-v014.txt",
+      "sha256": "5ce6e72d9725b9cdfc0ccb41491a4ba6cff8f1b834e978202ca9e0726645735a",
+      "bytes": 1371
+    },
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+      "bytes": 3999289
+    },
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    },
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+      "bytes": 574055
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+      "bytes": 629691
+    }
+  ],
+  "notes": "The brief preserves both dated observations but the image isolates 8:13. Over-the-shoulder attention to newly exposed ground and the lifted covering distinguishes the action from 000015’s sill and dove and 000017’s outward procession. The covering mechanism remains illustrative with hinges and pulleys excluded. Genesis 3 contributes ground marks and Genesis 6 contributes timber continuity while excluding the incomplete hull. The later Noah portrait anchors his recognizable appearance even from behind."
+}

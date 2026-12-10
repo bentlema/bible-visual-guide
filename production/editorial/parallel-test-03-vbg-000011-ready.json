@@ -1,0 +1,34 @@
+{
+  "scene_id": "genesis-007-v011-v016",
+  "decision": "ready",
+  "author": "Foreground Visual Bible coordinator (draft author recorded in Test 03 coordinator receipt; preparation commit 5741a36484f824253384e7ecb0efe824e9f1fbab lists Mark Bentley as Git author)",
+  "reviewer": "Codex, independent Visual Bible editorial reviewer, Task 000006 (run 63273cbc-0f4c-832c-8097-796358bf7b5b)",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-007-v011-v016.md",
+      "sha256": "a7ba2a55e467ce5d11fbc31b165b3e841c8516888cb41923ec6b52d157069fa0",
+      "bytes": 2754
+    },
+    {
+      "path": "production/prompts/genesis-007-v011-v016.txt",
+      "sha256": "129d25206e4c5453e42ed6ef94d586e390125d1f3feb22dfd4b78132b21deb8f",
+      "bytes": 1230
+    },
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+      "bytes": 574055
+    },
+    {
+      "path": "assets/paintings/genesis-07.jpg",
+      "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+      "bytes": 517850
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+      "bytes": 629691
+    }
+  ],
+  "notes": "The close exterior crop makes the closed side door the subject after the 7:16 action. The selected day fits 7:11 and 7:13. Rain and ground-level turbulence distinguish onset from the floating ark and developed waves of the Genesis 7 chapter painting. No visible agent, high-water waves, submerged peaks or grounding are requested. Genesis 6 and 7 inform hull construction and subdued storm treatment while Genesis 3 contributes earth marks only. Geological mechanisms and door hardware are left unspecified."
+}
