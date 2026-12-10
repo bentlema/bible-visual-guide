@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "character_id": "noah",
+  "version": 1,
+  "name": "Noah",
+  "status": "initial profile derived from approved text-v1 pilot",
+  "biblical_identity": {
+    "references": [
+      "Genesis 5:28–32",
+      "Genesis 6:8–22",
+      "Genesis 7:6",
+      "Genesis 8:13",
+      "Genesis 9:28–29"
+    ],
+    "age_anchors": [
+      {
+        "reference": "Genesis 5:32",
+        "years": 500,
+        "note": "Noah was five hundred years old; text names his sons, without specifying each birth date."
+      },
+      {
+        "reference": "Genesis 7:6",
+        "years": 600,
+        "note": "At the Flood."
+      },
+      {
+        "reference": "Genesis 8:13",
+        "years": 601,
+        "note": "The six hundredth and first year, first month, first day."
+      },
+      {
+        "reference": "Genesis 9:29",
+        "years": 950,
+        "note": "Age at death."
+      }
+    ]
+  },
+  "appearance": {
+    "basis": "artistic design derived from approved pilot prompts; Scripture does not specify these physical attributes",
+    "face": "weathered warm-brown face, prominent nose",
+    "hair": "hair concealed by a loosely wrapped sand-colored headcloth; hair length/color not established by pilot",
+    "beard": "full silver-gray beard and moustache",
+    "build": "older, sturdy man, dignified and physically capable",
+    "wardrobe": "rust-brown fringed wool mantle over a loose undyed buff tunic, simple woven waist tie, sandals",
+    "posture": "composed, deliberate"
+  },
+  "life_stages": [
+    {
+      "id": "flood-era",
+      "chronological_age_years": {
+        "min": 600,
+        "max": 601
+      },
+      "source_refs": [
+        "Genesis 7:6",
+        "Genesis 8:13"
+      ],
+      "apparent_age_years": null,
+      "visual_stage": "older, weathered, sturdy adult patriarch",
+      "notes": "Unspecified exact apparent age. Long antediluvian lifespan has no established modern-age conversion. Keep appearance consistent across the warning and dove scenes."
+    }
+  ],
+  "revision_notes": "The owner's example of long, flowing white hair is a possible future version, not an approved revision to the existing pilot."
+}
