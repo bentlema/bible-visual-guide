@@ -1,0 +1,85 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "batch_requested": "parallel-test-02",
+  "execution_kind": "background_automation",
+  "observed_at_utc": "2026-12-10T00:27:14Z",
+  "outcome": "preparation_published_rollover_blocked",
+  "baseline_main": "016469aa1b46902fc21123f9e39e4a26798b78db",
+  "preparation_main": "3632495dd3a3c0015354749415fccc6ffc64309e",
+  "preparation_tree": "4036e708cf1350ab331ab1e443653d4658277c18",
+  "push_ci": [
+    {
+      "commit": "016469aa1b46902fc21123f9e39e4a26798b78db",
+      "run_id": 48434059534,
+      "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48434059534",
+      "conclusion": "success"
+    },
+    {
+      "commit": "3632495dd3a3c0015354749415fccc6ffc64309e",
+      "run_id": 48439794129,
+      "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48439794129",
+      "conclusion": "success"
+    }
+  ],
+  "queue_blob": "b94c969002f943ed5a471c255c7d80fb7b29180c",
+  "queue_enabled": false,
+  "current_batch": "parallel-test-01",
+  "stop_reason": "parallel_test_complete",
+  "archived_batch": null,
+  "historical_assignments": {
+    "000004": "a1091e0260d743c29b8ddb83e571aee1",
+    "000005": "e6e80fad82ae4237a99b24630f1a07e4"
+  },
+  "test_02_assignments": {
+    "000004": {
+      "production_sequence": "VBG-000007",
+      "scene_id": "genesis-006-v013-v017",
+      "assignment_id": null,
+      "editorial_readiness": "independent_review_pending"
+    },
+    "000005": {
+      "production_sequence": "VBG-000008",
+      "scene_id": "genesis-006-v018-v022",
+      "assignment_id": null,
+      "editorial_readiness": "independent_review_pending"
+    }
+  },
+  "boise_budget_date": "2026-12-09",
+  "reserved_historical_calls": 5,
+  "proposed_new_calls": 2,
+  "proposed_cumulative_and_daily_ceiling": 7,
+  "proposed_per_run_ceiling": 1,
+  "current_remaining_total": 0,
+  "coordinator_image_calls": 0,
+  "worker_launches": 0,
+  "schedule_changes": 0,
+  "observed_image_tool_overlap_seconds": null,
+  "verification": [
+    {
+      "command": "python3 scripts/queue.py verify-publication",
+      "result": "publication_verified=true at the exact preparation commit"
+    },
+    {
+      "command": "python3 -m unittest discover -s tests -v",
+      "result": "Ran 31 tests in 1.935s, OK on published preparation"
+    },
+    {
+      "command": "python3 scripts/queue.py validate",
+      "result": "valid=true, scene_count=6, run_count=5, reserved_calls_total=5, reserved_calls_today=5, remaining_total=0, remaining_today=0"
+    },
+    {
+      "command": "python3 scripts/build_gallery.py --check",
+      "result": "Gallery is current"
+    },
+    {
+      "command": "python3 scripts/verify_collection.py",
+      "result": "valid=true, 195 inherited accepted assets, 5 recovered candidate assets, 261 Genesis primary scenes, 1533 verses covered once, 0 remote resource requests"
+    },
+    {
+      "command": "python3 scripts/queue.py rollover --prior-batch parallel-test-01 --batch-id parallel-test-02 --expected-head 3632495dd3a3c0015354749415fccc6ffc64309e --plan-file production/editorial/parallel-test-02-draft.json",
+      "result": "Exit 2. Independent editorial review missing for genesis-006-v013-v017. generation_authorized=false. Clean checkout and queue blob reconfirmed."
+    }
+  ],
+  "readback": "Original queue, run receipts, image reviews, assets, Scripture source and gallery match the starting commit byte-for-byte. Both draft briefs' five verse lines matched the immutable PCE source. Genesis 6:1–4 remains blocked.",
+  "limitation": "No independent editorial attestation is available for either draft. Production remains disabled. No Test 02 archive transition, arming or live assignment publication occurred."
+}
