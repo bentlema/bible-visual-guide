@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-007-v001-v005",
+  "scene_version": 1,
+  "attempt_id": "6b065384878e4856ab657cb9ee736b08",
+  "artifact": {
+    "path": "assets/originals/genesis-007-v001-v005.png",
+    "sha256": "4a943eb15b85a29097a7a13f1cdd11a8b9ea57d64b1cf921dd1af8e16d16241a",
+    "bytes": 3590423,
+    "mime_type": "image/png",
+    "width": 1672,
+    "height": 941,
+    "role": "generated_original",
+    "attempt_id": "6b065384878e4856ab657cb9ee736b08",
+    "saved_at": "2026-12-10T13:59:28+00:00"
+  },
+  "exact_prompt": {
+    "path": "production/prompts/genesis-007-v001-v005-text-v1.txt",
+    "sha256": "6f7c533d13e96cf0132e03e7b93e53ae90fb573d5adefbde9168e085080c2e36",
+    "bytes": 1576
+  },
+  "inspection_status": "pending_actual_pixel_inspection",
+  "observed_description": null,
+  "observed_cast": null,
+  "discrepancies": null,
+  "inspection": null,
+  "review_decision": null,
+  "note": "Source metadata transcribed from queue. Do not infer actual visual details from the intended prompt. Complete this record after inspecting the exact original."
+}
