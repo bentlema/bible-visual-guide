@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-009-v008-v011",
+  "production_sequence": "VBG-000020",
+  "version": 1,
+  "passage": "Genesis 9:8–11",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Wide low viewpoint among creatures; no bow until 9:12–17.",
+  "biblical_facts": "God establishes His covenant with Noah, his sons, their descendants and every living creature. All flesh shall not be cut off any more by the waters of a flood, neither shall there any more be a flood to destroy the earth.",
+  "artistic_staging": "From a wide low viewpoint among small living creatures in the foreground, show Noah and three adult sons together in the middle distance with open dry land beyond, emphasizing the human and animal recipients of the covenant rather than another flood. Noah wears his sand-colored wrapped headcloth and rust-brown fringed mantle over undyed buff tunic; if face detail is visible, his weathered warm-brown face, prominent nose and full silver-gray beard identify a sturdy older patriarch. His three adult dark-bearded sons wear modest earth-tone garments. Quiet daylight under ordinary clouds, textured bare earth with subtle natural detail. No bow (announced in verses 12–17), vineyard, figurative deity, additional generations, cultivated fields, basket, chapter-level rainbow panorama, modern objects, lettering, border, watermark or graphic violence.",
+  "cast": [
+    {
+      "character_id": "noah",
+      "profile": "art-direction/characters/noah/v1.json",
+      "life_stage": "flood-era",
+      "chronological_age_years": {
+        "context": "Flood-era chronology; exact age at this instant is unspecified."
+      },
+      "apparent_age_years": null,
+      "action": "Wide low viewpoint among creatures; no bow until 9:12–17."
+    }
+  ],
+  "visible_cast": "Noah and sons",
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/noah/v1.json",
+      "bytes": 2154,
+      "sha256": "de2614f1b90253d3e119a819a35993a4321e19c759a2040c68b6061ede233532"
+    }
+  ],
+  "setting": "Wide low viewpoint among creatures; no bow until 9:12–17.",
+  "composition": "Wide low viewpoint among creatures; no bow until 9:12–17.",
+  "lighting": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with fine brown engraved-pen accents on warm ivory paper, quiet ochre daylight, muted olive, umber and slate-blue washes, natural anatomy and atmospheric depth",
+  "mood": "assurance",
+  "exclusions": [
+    "No bow (announced in verses 12–17), vineyard, figurative deity, additional generations, cultivated fields, basket, chapter-level rainbow panorama, modern objects, lettering, border, watermark or graphic violence."
+  ],
+  "intended_description": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with fine brown engraved-pen accents on warm ivory paper, quiet ochre daylight, muted olive, umber and slate-blue washes, natural anatomy and atmospheric depth. From a wide low viewpoint among small living creatures in the foreground, show Noah and three adult sons together in the middle distance with open dry land beyond, emphasizing the human and animal recipients of the covenant rather than another flood. Noah wears his sand-colored wrapped headcloth and rust-brown fringed mantle over undyed buff tunic; if face detail is visible, his weathered warm-brown face, prominent nose and full silver-gray beard identify a sturdy older patriarch. His three adult dark-bearded sons wear modest earth-tone garments. Quiet daylight under ordinary clouds, textured bare earth with subtle natural detail. No bow (announced in verses 12–17), vineyard, figurative deity, additional generations, cultivated fields, basket, chapter-level rainbow panorama, modern objects, lettering, border, watermark or graphic violence.",
+  "source_brief": {
+    "path": "production/scenes/genesis-009-v008-v011-text-v1.md",
+    "bytes": 2733,
+    "sha256": "c4db61d356a485d6b75d0da48da6b93c3ce759641686017b54fa19a3b4d09185"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-009-v008-v011-text-v1.txt",
+    "bytes": 1095,
+    "sha256": "e4af9867ba6336db8ce74c4a7d06642f64154b7351a6ba137a4af7ab0ed9eed2"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    },
+    {
+      "path": "assets/paintings/genesis-01.jpg",
+      "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+      "bytes": 588479
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+      "bytes": 629691
+    },
+    {
+      "path": "assets/paintings/genesis-05.jpg",
+      "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+      "bytes": 656140
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

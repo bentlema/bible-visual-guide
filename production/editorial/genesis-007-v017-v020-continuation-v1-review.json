@@ -1,0 +1,25 @@
+{
+  "scene_id": "genesis-007-v017-v020",
+  "author": "000003",
+  "author_commit": "9598e987a74ace765e00e4d5a7cfe432386f0fb9",
+  "reviewer": "000006",
+  "decision": "ready",
+  "findings": "The revised prompt explicitly excludes every shoreline, bank, island, ridge and summit at every distance, with uninterrupted water to the edges. The tiny ark and movement trace are aerial staging. The brief retains the fifteen cubits of Genesis 7:20 without turning the view into a depth diagram.",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-007-v017-v020-text-v1.md",
+      "bytes": 2368,
+      "sha256": "4f4c9719cf45698bf38a36a27f405dcdc32db8bd237ac3fb615049b269b9988e"
+    },
+    {
+      "path": "production/prompts/genesis-007-v017-v020-text-v1.txt",
+      "bytes": 907,
+      "sha256": "2896203f8164d6204dc92aaafcb3779d0e9795a245068ef64772b94a39373e6c"
+    },
+    {
+      "path": "art-direction/scenes/genesis-007-v017-v020/v1.json",
+      "bytes": 4483,
+      "sha256": "2733c5264928024dc474465ed4cc6b45bb88baaefe85e0391d794108348fca88"
+    }
+  ]
+}

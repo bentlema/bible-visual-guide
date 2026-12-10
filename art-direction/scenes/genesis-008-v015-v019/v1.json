@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-008-v015-v019",
+  "production_sequence": "VBG-000017",
+  "version": 1,
+  "passage": "Genesis 8:15–19",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Dry-ground exit, movement away from ark, animals by kinds.",
+  "biblical_facts": "God commands Noah and his household to leave and bring out the living creatures so they may multiply. They depart after their kinds.",
+  "artistic_staging": "Broad side view of the completed long high-sided enclosed honey-brown ark with close-laid longitudinal timber, high blunt end, low enclosed roofline and side doorway on drained terrain. From slightly elevated dry foreground, watch its household and a few distinct animal groups spread outward from the doorway along separate paths, clearly away from the vessel. Noah is sturdy and older, weathered warm-brown face, prominent nose, full silver-gray beard and moustache, sand-colored headcloth, rust-brown fringed mantle and buff tunic. The household includes his wife, three adult dark-bearded sons and their three adult wives in modest earth-tone woven garments; no additional travelers. Animal groupings suggest kinds without taxonomy or exhaustive count. No altar, fire, rainbow, leaf-bearing dove, boarding procession, floodwater at doorway, masts, sails, visible divine figure, modern objects, lettering, border, watermark or graphic violence.",
+  "cast": [
+    {
+      "character_id": "noah",
+      "profile": "art-direction/characters/noah/v1.json",
+      "life_stage": "flood-era",
+      "chronological_age_years": {
+        "context": "Flood-era chronology; exact age at this instant is unspecified."
+      },
+      "apparent_age_years": null,
+      "action": "Dry-ground exit, movement away from ark, animals by kinds."
+    }
+  ],
+  "visible_cast": "Noah and family",
+  "subjects": [
+    {
+      "subject_id": "noahs-ark",
+      "profile": "art-direction/subjects/noahs-ark/v1.json"
+    }
+  ],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/noah/v1.json",
+      "bytes": 2154,
+      "sha256": "de2614f1b90253d3e119a819a35993a4321e19c759a2040c68b6061ede233532"
+    },
+    {
+      "path": "art-direction/subjects/noahs-ark/v1.json",
+      "bytes": 896,
+      "sha256": "58e63bcfaa4311420d4a794b3207da56caba4c0464bc5b27169f8993b0875870"
+    }
+  ],
+  "setting": "Dry-ground exit, movement away from ark, animals by kinds.",
+  "composition": "Dry-ground exit, movement away from ark, animals by kinds.",
+  "lighting": "Create one horizontal 16:9 Bible illustration in traditional transparent watercolor with fine brown engraved-pen detailing on warm ivory paper, restrained daylight, muted ochre, umber, olive and slate-blue washes, natural anatomy, textured earth and soft distant mountains",
+  "mood": "release",
+  "exclusions": [
+    "No altar, fire, rainbow, leaf-bearing dove, boarding procession, floodwater at doorway, masts, sails, visible divine figure, modern objects, lettering, border, watermark or graphic violence."
+  ],
+  "intended_description": "Create one horizontal 16:9 Bible illustration in traditional transparent watercolor with fine brown engraved-pen detailing on warm ivory paper, restrained daylight, muted ochre, umber, olive and slate-blue washes, natural anatomy, textured earth and soft distant mountains. Broad side view of the completed long high-sided enclosed honey-brown ark with close-laid longitudinal timber, high blunt end, low enclosed roofline and side doorway on drained terrain. From slightly elevated dry foreground, watch its household and a few distinct animal groups spread outward from the doorway along separate paths, clearly away from the vessel. Noah is sturdy and older, weathered warm-brown face, prominent nose, full silver-gray beard and moustache, sand-colored headcloth, rust-brown fringed mantle and buff tunic. The household includes his wife, three adult dark-bearded sons and their three adult wives in modest earth-tone woven garments; no additional travelers. Animal groupings suggest kinds without taxonomy or exhaustive count. No altar, fire, rainbow, leaf-bearing dove, boarding procession, floodwater at doorway, masts, sails, visible divine figure, modern objects, lettering, border, watermark or graphic violence.",
+  "source_brief": {
+    "path": "production/scenes/genesis-008-v015-v019-text-v1.md",
+    "bytes": 2864,
+    "sha256": "87db6edcffa4201251ed01226c3fa47e5cd8b6e594b2e081bd4a8206b586b6d6"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-008-v015-v019-text-v1.txt",
+    "bytes": 1221,
+    "sha256": "96535567885b96133f8a03ecbbd09c5660f0f9289a0d3b8a5e366f856f395e08"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "bytes": 4146489,
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+    },
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "bytes": 574055,
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+    },
+    {
+      "path": "assets/paintings/genesis-08.jpg",
+      "bytes": 508546,
+      "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91"
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "bytes": 629691,
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

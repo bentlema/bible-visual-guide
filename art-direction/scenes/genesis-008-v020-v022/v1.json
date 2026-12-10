@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-008-v020-v022",
+  "production_sequence": "VBG-000018",
+  "version": 1,
+  "passage": "Genesis 8:20–22",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Plain altar and restrained smoke; no gore or premature bow.",
+  "biblical_facts": "Noah builds an altar and offers clean beasts and birds. The LORD receives the offering and promises the ongoing cycles of seedtime, harvest, seasons, day and night while the earth remains.",
+  "artistic_staging": "Three-quarter medium composition focused on a plain altar and restrained thread of smoke. Noah stands close beside it, head bowed: a sturdy older man with weathered warm-brown face, prominent nose, full silver-gray beard and moustache, sand-colored wrapped headcloth, rust-brown fringed mantle over undyed buff tunic, woven tie and sandals if visible. Suggest a burnt offering by smoke and distant warm embers without visible carcasses or blood. One ordinary late-day setting on newly drained terrain. No split seasons, harvest montage, enthroned figure, divine glow, rainbow, modern objects, lettering, border, watermark or graphic violence.",
+  "cast": [
+    {
+      "character_id": "noah",
+      "profile": "art-direction/characters/noah/v1.json",
+      "life_stage": "flood-era",
+      "chronological_age_years": {
+        "context": "Flood-era chronology; exact age at this instant is unspecified."
+      },
+      "apparent_age_years": null,
+      "action": "Plain altar and restrained smoke; no gore or premature bow."
+    }
+  ],
+  "visible_cast": "Noah",
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/noah/v1.json",
+      "bytes": 2154,
+      "sha256": "de2614f1b90253d3e119a819a35993a4321e19c759a2040c68b6061ede233532"
+    }
+  ],
+  "setting": "Plain altar and restrained smoke; no gore or premature bow.",
+  "composition": "Plain altar and restrained smoke; no gore or premature bow.",
+  "lighting": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with delicate brown engraved-pen detailing on warm ivory paper, quiet ochre light, subdued umber and olive washes, softly receding landscape and natural anatomy",
+  "mood": "reverence",
+  "exclusions": [
+    "No split seasons, harvest montage, enthroned figure, divine glow, rainbow, modern objects, lettering, border, watermark or graphic violence."
+  ],
+  "intended_description": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with delicate brown engraved-pen detailing on warm ivory paper, quiet ochre light, subdued umber and olive washes, softly receding landscape and natural anatomy. Three-quarter medium composition focused on a plain altar and restrained thread of smoke. Noah stands close beside it, head bowed: a sturdy older man with weathered warm-brown face, prominent nose, full silver-gray beard and moustache, sand-colored wrapped headcloth, rust-brown fringed mantle over undyed buff tunic, woven tie and sandals if visible. Suggest a burnt offering by smoke and distant warm embers without visible carcasses or blood. One ordinary late-day setting on newly drained terrain. No split seasons, harvest montage, enthroned figure, divine glow, rainbow, modern objects, lettering, border, watermark or graphic violence.",
+  "source_brief": {
+    "path": "production/scenes/genesis-008-v020-v022-text-v1.md",
+    "bytes": 2489,
+    "sha256": "fd4b8110c679c4b82756e949b41dbb52f273ae0a28d6c9cb8c2bec25b4d73890"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-008-v020-v022-text-v1.txt",
+    "bytes": 885,
+    "sha256": "eb00f647cdf51a425be88941d7f9711e5a986f8227bfc31ab7d0f83a7bd2c127"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "bytes": 3999289,
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b"
+    },
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "bytes": 4146489,
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "bytes": 629691,
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91"
+    },
+    {
+      "path": "assets/paintings/genesis-05.jpg",
+      "bytes": 656140,
+      "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

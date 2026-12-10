@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-007-v021-v024",
+  "production_sequence": "VBG-000013",
+  "version": 1,
+  "passage": "Genesis 7:21–24",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Dim interior stalls, quiet endurance, water only through small opening.",
+  "biblical_facts": "All flesh on dry land perishes. Noah and those with him in the ark remain alive. The waters prevail a hundred and fifty days.",
+  "artistic_staging": "Inside the enclosed ark, Noah's household stands beside occupied stalls in a dim aisle of massive squared timber uprights and honey-brown close-laid planks; repeating structural timbers recede toward a small distant opening. Noah is sturdy and older, with a weathered warm-brown face, prominent nose, full silver-gray beard and moustache, sand-colored wrapped headcloth and rust-brown fringed mantle over an undyed buff tunic. The eight adults aboard are Noah, his wife, their three adult sons and the three sons’ wives. The sons are dark-bearded. Their families wear modest simple earth-tone woven garments; no extra passengers or child travelers. If cropped, show only the needed members of the eight-person household. Only prevailing water is visible through the opening. Quiet endurance, not an exterior disaster tableau. No dry ground, vegetation, shore, mountain tops, driving rain, lightning, onset breakers, bodies, other vessels, outside survivors, landing, calendar markings, visible divine figure, modern fittings, lettering, border, watermark or graphic violence.",
+  "cast": [
+    {
+      "character_id": "noah",
+      "profile": "art-direction/characters/noah/v1.json",
+      "life_stage": "flood-era",
+      "chronological_age_years": {
+        "context": "Flood-era chronology; exact age at this instant is unspecified."
+      },
+      "apparent_age_years": null,
+      "action": "Dim interior stalls, quiet endurance, water only through small opening."
+    }
+  ],
+  "visible_cast": "Noah, his wife, their three adult sons and the sons’ three wives. A crop may show a subset of these eight adults.",
+  "subjects": [
+    {
+      "subject_id": "noahs-ark",
+      "profile": "art-direction/subjects/noahs-ark/v1.json"
+    }
+  ],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/noah/v1.json",
+      "bytes": 2154,
+      "sha256": "de2614f1b90253d3e119a819a35993a4321e19c759a2040c68b6061ede233532"
+    },
+    {
+      "path": "art-direction/subjects/noahs-ark/v1.json",
+      "bytes": 896,
+      "sha256": "58e63bcfaa4311420d4a794b3207da56caba4c0464bc5b27169f8993b0875870"
+    }
+  ],
+  "setting": "Dim interior stalls, quiet endurance, water only through small opening.",
+  "composition": "Dim interior stalls, quiet endurance, water only through small opening.",
+  "lighting": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with fine brown engraved-pen hatching on warm ivory paper, subdued umber, ochre, olive and slate-gray washes, diffuse daylight and natural anatomy",
+  "mood": "quiet endurance",
+  "exclusions": [
+    "No dry ground, vegetation, shore, mountain tops, driving rain, lightning, onset breakers, bodies, other vessels, outside survivors, landing, calendar markings, visible divine figure, modern fittings, lettering, border, watermark or graphic violence."
+  ],
+  "intended_description": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with fine brown engraved-pen hatching on warm ivory paper, subdued umber, ochre, olive and slate-gray washes, diffuse daylight and natural anatomy. Inside the enclosed ark, Noah's household stands beside occupied stalls in a dim aisle of massive squared timber uprights and honey-brown close-laid planks; repeating structural timbers recede toward a small distant opening. Noah is sturdy and older, with a weathered warm-brown face, prominent nose, full silver-gray beard and moustache, sand-colored wrapped headcloth and rust-brown fringed mantle over an undyed buff tunic. The eight adults aboard are Noah, his wife, their three adult sons and the three sons’ wives. The sons are dark-bearded. Their families wear modest simple earth-tone woven garments; no extra passengers or child travelers. If cropped, show only the needed members of the eight-person household. Only prevailing water is visible through the opening. Quiet endurance, not an exterior disaster tableau. No dry ground, vegetation, shore, mountain tops, driving rain, lightning, onset breakers, bodies, other vessels, outside survivors, landing, calendar markings, visible divine figure, modern fittings, lettering, border, watermark or graphic violence.",
+  "source_brief": {
+    "path": "production/scenes/genesis-007-v021-v024-text-v1.md",
+    "bytes": 3230,
+    "sha256": "34323eae30c23c6b2707cc46ed5d26d5f6b8daaf8eb6d58be764d6175f6e1028"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-007-v021-v024-text-v1.txt",
+    "bytes": 1306,
+    "sha256": "d610e5f22c761125e292598e6befb7ccf20ef0975df23e8dba53218144732eb7"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    },
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+      "bytes": 3999289
+    },
+    {
+      "path": "assets/paintings/genesis-07.jpg",
+      "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+      "bytes": 517850
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+      "bytes": 629691
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

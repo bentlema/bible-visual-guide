@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-007-v006-v010",
+  "production_sequence": "VBG-000010",
+  "version": 1,
+  "passage": "Genesis 7:6–10",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Interior toward dry threshold; no floodwater, no closed door.",
+  "biblical_facts": "Noah is six hundred. His wife, sons and their wives enter with him. The creatures go in two and two, and the waters come after seven days.",
+  "artistic_staging": "From the shaded timber interior, frame Noah's adult household crossing the open side threshold toward the viewer, with a few paired animals behind them. Noah is a sturdy older man with a weathered warm-brown face, prominent nose, full silver-gray beard and moustache, sand-colored wrapped headcloth, rust-brown fringed mantle over an undyed buff tunic, woven waist tie and sandals where visible. His three sons are adult dark-bearded men in simple earth-tone garments, their wives and Noah's wife adult women in modest earth-tone woven garments; if all travelers are visible show exactly these eight adults. Distinguish faces naturally without assigning historical physical attributes. Show dry ground outside and the completed ark resting on land: long high-sided enclosed honey-brown longitudinal timber planks, squared interior uprights, blunt end and low enclosed roofline wherever visible. Exclude floodwater, driving rain, breaking waves, a floating vessel, door closing, extra passengers, masts, sails, modern objects, visible divine figure, lettering, border, watermark and graphic violence.",
+  "cast": [
+    {
+      "character_id": "noah",
+      "profile": "art-direction/characters/noah/v1.json",
+      "life_stage": "flood-era",
+      "chronological_age_years": {
+        "min": 600,
+        "max": 600,
+        "basis": "Genesis 7:6"
+      },
+      "apparent_age_years": null,
+      "action": "Interior toward dry threshold; no floodwater, no closed door."
+    }
+  ],
+  "visible_cast": "Noah + seven adult family members if fully shown",
+  "subjects": [
+    {
+      "subject_id": "noahs-ark",
+      "profile": "art-direction/subjects/noahs-ark/v1.json"
+    }
+  ],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/noah/v1.json",
+      "bytes": 2154,
+      "sha256": "de2614f1b90253d3e119a819a35993a4321e19c759a2040c68b6061ede233532"
+    },
+    {
+      "path": "art-direction/subjects/noahs-ark/v1.json",
+      "bytes": 896,
+      "sha256": "58e63bcfaa4311420d4a794b3207da56caba4c0464bc5b27169f8993b0875870"
+    }
+  ],
+  "setting": "Interior toward dry threshold; no floodwater, no closed door.",
+  "composition": "Interior toward dry threshold; no floodwater, no closed door.",
+  "lighting": "Create one horizontal 16:9 Bible illustration in traditional transparent watercolor with fine brown engraved-pen hatching on warm ivory paper, restrained natural light, muted ochre, olive, umber and slate-blue washes, natural anatomy, crisp foreground and softened distance",
+  "mood": "quiet expectation",
+  "exclusions": [
+    "Exclude floodwater, driving rain, breaking waves, a floating vessel, door closing, extra passengers, masts, sails, modern objects, visible divine figure, lettering, border, watermark and graphic violence."
+  ],
+  "intended_description": "Create one horizontal 16:9 Bible illustration in traditional transparent watercolor with fine brown engraved-pen hatching on warm ivory paper, restrained natural light, muted ochre, olive, umber and slate-blue washes, natural anatomy, crisp foreground and softened distance. From the shaded timber interior, frame Noah's adult household crossing the open side threshold toward the viewer, with a few paired animals behind them. Noah is a sturdy older man with a weathered warm-brown face, prominent nose, full silver-gray beard and moustache, sand-colored wrapped headcloth, rust-brown fringed mantle over an undyed buff tunic, woven waist tie and sandals where visible. His three sons are adult dark-bearded men in simple earth-tone garments, their wives and Noah's wife adult women in modest earth-tone woven garments; if all travelers are visible show exactly these eight adults. Distinguish faces naturally without assigning historical physical attributes. Show dry ground outside and the completed ark resting on land: long high-sided enclosed honey-brown longitudinal timber planks, squared interior uprights, blunt end and low enclosed roofline wherever visible. Exclude floodwater, driving rain, breaking waves, a floating vessel, door closing, extra passengers, masts, sails, modern objects, visible divine figure, lettering, border, watermark and graphic violence.",
+  "source_brief": {
+    "path": "production/scenes/genesis-007-v006-v010-text-v1.md",
+    "bytes": 2887,
+    "sha256": "ee2527b9825c822e69d3efd347599a5560ebdfa7cec72cc14c238ff94de7ac34"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-007-v006-v010-text-v1.txt",
+    "bytes": 1374,
+    "sha256": "efb6032f22f1ac0b921fafe035ba0c1c2cf28764b336598f543a3941df776560"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    },
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+      "bytes": 574055
+    },
+    {
+      "path": "assets/paintings/genesis-07.jpg",
+      "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+      "bytes": 517850
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

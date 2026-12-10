@@ -1,0 +1,25 @@
+{
+  "scene_id": "genesis-008-v001-v005",
+  "author": "000003",
+  "author_commit": "9598e987a74ace765e00e4d5a7cfe432386f0fb9",
+  "reviewer": "000006",
+  "decision": "ready",
+  "findings": "Genesis 8:1–5 preserves Ararat in the brief and depicts the verse 5 ridge tips after the ark is already grounded. The low rear crop and visible rock contact distinguish the resting hull from the floating ark. The recession is shown by water below the hull and mild haze, with no modern summit, broad green valley or released bird.",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-008-v001-v005-text-v1.md",
+      "bytes": 2716,
+      "sha256": "6ee0f092fabb08def5a36486f23eb1067b0a027f19203521ff640b020d6a844c"
+    },
+    {
+      "path": "production/prompts/genesis-008-v001-v005-text-v1.txt",
+      "bytes": 944,
+      "sha256": "e41f14a95d569c1627adbfb0db7ae692fe2bcb05c15605108874bdd15919301f"
+    },
+    {
+      "path": "art-direction/scenes/genesis-008-v001-v005/v1.json",
+      "bytes": 4670,
+      "sha256": "3ab091053e52a8d7e35e2f7bb935eaa2f30e3a81a3c3c86e1bde9077c149b2f2"
+    }
+  ]
+}
