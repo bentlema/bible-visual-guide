@@ -1,0 +1,71 @@
+{
+  "batch": "parallel-test-03",
+  "verified_at_utc": "2026-12-10 05:36:42 UTC",
+  "implementation": {
+    "commit": "3cc0ac7c38ba4bc804345187a8a5980636090a36",
+    "push_ci": 48480416710
+  },
+  "release": {
+    "commit": "8d174550494aae2ae29c663dd894e409f369fc42",
+    "push_ci": 48480614421,
+    "scene": "genesis-008-v006-v012",
+    "retired_assignment": "385813f1d8064556aa9d58267b0ef02d",
+    "replacement_assignment": "364b55609cd45bf8a2fff222d0479a8b"
+  },
+  "checks": {
+    "local_regressions_passed": 37,
+    "exact_published_tree_readback": true,
+    "queue_valid": true,
+    "gallery_current": true,
+    "accepted_assets_verified": 195,
+    "recovered_candidates_verified": 5
+  },
+  "accounting_at_release": {
+    "historical_reservations": 6,
+    "test03_reservations": 0,
+    "test03_dispatches": 0,
+    "test03_originals": 0,
+    "ordered_pending_assignments": 12,
+    "remaining_calls": 12,
+    "max_cumulative": 18,
+    "max_per_worker_run": 6,
+    "coordinator_native_calls": 0
+  },
+  "workers": [
+    {
+      "id": "6b19dccb73c08190a5c4f655a10a4de5",
+      "title": "000004 - Visual Bible - Worker A",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Boise:20261209T231500\nEND:VEVENT",
+      "next_run_time": "2026-12-09T23:15:00-07:00",
+      "schedule_status": "active",
+      "is_enabled": true,
+      "default_timezone": "America/Boise",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "low",
+      "thread_mode": "new_chat",
+      "prompt": "Read https://github.com/bentlema/bible-visual-guide/blob/main/production/tasks/000004-worker-a.txt on live main and execute that numbered assignment for finite parallel-test-03. Start fresh, verify the exact live repository state, and obey its scope, prerequisites, stop conditions, and evidence requirements. The repository instructions govern this run. Do not create, enable or alter schedules.",
+      "updated_at": "2026-12-10T05:36:26.057856+00:00"
+    },
+    {
+      "id": "6b19dd04b8408190a57e7d6e2403287e",
+      "title": "000005 - Visual Bible - Worker B",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Boise:20261209T231500\nEND:VEVENT",
+      "next_run_time": "2026-12-09T23:15:00-07:00",
+      "schedule_status": "active",
+      "is_enabled": true,
+      "default_timezone": "America/Boise",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "low",
+      "thread_mode": "new_chat",
+      "prompt": "Read https://github.com/bentlema/bible-visual-guide/blob/main/production/tasks/000005-worker-b.txt on live main and execute that numbered assignment for finite parallel-test-03. Start fresh, verify the exact live repository state, and obey its scope, prerequisites, stop conditions, and evidence requirements. The repository instructions govern this run. Do not create, enable or alter schedules.",
+      "updated_at": "2026-12-10T05:36:28.007098+00:00"
+    }
+  ],
+  "review": {
+    "task": "6b19dd4a9fb48190a3b0ed8424844ca6",
+    "observed_enabled": true,
+    "observed_next_run": "2026-12-10T00:28:24-07:00",
+    "changed_by_recovery": false,
+    "handoff": "After both worker invocations terminate, verify the published original blobs, byte sizes, dimensions and SHA-256 against queue and scene receipts. Review only verified outputs. If the prearranged foreground review wakes early, it must stop before review; foreground may schedule review once those conditions hold."
+  }
+}
