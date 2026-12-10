@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "bentlema/bible-visual-guide",
   "control": {
-    "enabled": false,
+    "enabled": true,
     "mode": "parallel_test",
     "allowed_scene_ids": [
       "genesis-007-v001-v005",
@@ -22,11 +22,7 @@
     "max_generation_calls_per_run": 1,
     "max_generation_calls_per_day": 18,
     "daily_timezone": "America/Boise",
-    "stop_after_pilot": false,
-    "stop_reason": "parallel_test_partial",
-    "paused_at": "2026-12-10T14:13:04+00:00",
-    "stop_detail": "Test 03 text-only pilot v1 final visual review accepted VBG-000009 and VBG-000015. The other ten assignments are unused and held for the owner decision.",
-    "stop_source": "043ef5a8e2aa46015173caa4d97d3138eed245b5"
+    "stop_after_pilot": false
   },
   "scenes": [
     {
@@ -1912,6 +1908,62 @@
           "bytes": 2938
         }
       }
+    },
+    "text_continuation": {
+      "source_commit": "13cf3505d4e6ecdd87e74c371c08bd745ce6a4c6",
+      "reviews": {
+        "genesis-007-v006-v010": {
+          "path": "production/editorial/genesis-007-v006-v010-continuation-v1-review.json",
+          "sha256": "e79617039f4725334e672cb915ccb837313ad4f6d9c1a8a946aa901e56785534",
+          "bytes": 1085
+        },
+        "genesis-007-v011-v016": {
+          "path": "production/editorial/genesis-007-v011-v016-continuation-v1-review.json",
+          "sha256": "d2d6e59c80a3172b0bf771b4ef8887f18ef569caff10dd0072b71939ea7af81b",
+          "bytes": 1053
+        },
+        "genesis-007-v017-v020": {
+          "path": "production/editorial/genesis-007-v017-v020-continuation-v1-review.json",
+          "sha256": "08b20577c0d3376840353505ac2a3ee1e82b772b71f495dce08b42ab379f6997",
+          "bytes": 1062
+        },
+        "genesis-007-v021-v024": {
+          "path": "production/editorial/genesis-007-v021-v024-continuation-v1-review.json",
+          "sha256": "69fd0b18c213dd7518e6291a712fa77861c16223935459f91726d7fc3101f045",
+          "bytes": 1064
+        },
+        "genesis-008-v001-v005": {
+          "path": "production/editorial/genesis-008-v001-v005-continuation-v1-review.json",
+          "sha256": "62b80dacc00a4176a918fce48633ac1e077de0ef158c613b32a2c1b497a3dd59",
+          "bytes": 1098
+        },
+        "genesis-008-v013-v014": {
+          "path": "production/editorial/genesis-008-v013-v014-continuation-v1-review.json",
+          "sha256": "d549ec05f7416ec2f9326161cf7b5cc3a066675f11474362374d3e97323fa474",
+          "bytes": 1079
+        },
+        "genesis-008-v015-v019": {
+          "path": "production/editorial/genesis-008-v015-v019-continuation-v1-review.json",
+          "sha256": "adfb1dceec60f58b3d73d24468ab797f71e2a513d7026b93d644e3a0c2bf456e",
+          "bytes": 1054
+        },
+        "genesis-008-v020-v022": {
+          "path": "production/editorial/genesis-008-v020-v022-continuation-v1-review.json",
+          "sha256": "67b52354649fa8fb5e320fdd42c0023b65dc110d048525c48a47d0f555e250c6",
+          "bytes": 1022
+        },
+        "genesis-009-v001-v007": {
+          "path": "production/editorial/genesis-009-v001-v007-continuation-v1-review.json",
+          "sha256": "84544c14aed2902ce4c2e8d7a04f0b59ffa6c226ab5d1a222b9260c0a624ebde",
+          "bytes": 1099
+        },
+        "genesis-009-v008-v011": {
+          "path": "production/editorial/genesis-009-v008-v011-continuation-v1-review.json",
+          "sha256": "08683bb03e27fdd91c4c62b67919eca64ed5bc8b97a6d2a13c8059c16bf133b6",
+          "bytes": 1099
+        }
+      },
+      "activated_at": "2026-12-10T16:55:50+00:00"
     }
   },
   "archived_batches": [
