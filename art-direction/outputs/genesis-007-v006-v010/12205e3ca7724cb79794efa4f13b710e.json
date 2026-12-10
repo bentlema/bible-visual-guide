@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-007-v006-v010",
+  "scene_version": 1,
+  "attempt_id": "12205e3ca7724cb79794efa4f13b710e",
+  "artifact": {
+    "path": "assets/originals/genesis-007-v006-v010.png",
+    "sha256": "3282c028a576b4d269eef9fa6d457234258bba3ff9a28f305e1390bf1f5c2c34",
+    "bytes": 3762934,
+    "mime_type": "image/png",
+    "width": 1672,
+    "height": 941,
+    "role": "generated_original",
+    "attempt_id": "12205e3ca7724cb79794efa4f13b710e",
+    "saved_at": "2026-12-10T18:49:47+00:00"
+  },
+  "exact_prompt": {
+    "path": "production/prompts/genesis-007-v006-v010-text-v1.txt",
+    "sha256": "efb6032f22f1ac0b921fafe035ba0c1c2cf28764b336598f543a3941df776560",
+    "bytes": 1374
+  },
+  "inspection_status": "inspected",
+  "observed_description": "Eight adult figures advance toward the viewer between honey-brown timbers. A broad older man in a warm rust fringed mantle, buff belted tunic and wrapped sand headcloth leads at center. An older gray-haired woman wears an olive outer wrap beside him. Three dark-bearded men and three other women form the group behind and beside them. At left, two horned cattle and two smaller deer-like animals stand in the shadow of rafters. Beyond the group at right, the complete plank-sided ark sits across exposed stony ground beneath a pale sky.",
+  "observed_cast": [
+    {
+      "character_id": "noah",
+      "appearance": "Weathered brown face, strong nose, curly silver-gray beard and moustache, pale wrapped headcloth with visible gray curls at the sides, russet fringed mantle over a loose buff tunic and a woven tie.",
+      "apparent_age_years": null
+    }
+  ],
+  "discrepancies": [
+    "The foreground timber opening is spatially disconnected from the complete ark in the background. The household and animals do not clearly enter the ark shown in the scene."
+  ],
+  "inspection": {
+    "inspector": "000006/cb531c28-a530-8321-9c1a-94720bf527f2",
+    "date": "2026-12-10",
+    "method": "Opened the exact original PNG from the artwork result commit after verifying its Git blob, SHA-256, byte size and dimensions. Compared the pixels with the pinned authored inputs, KJV PCE source and editorial reference images.",
+    "source_commit": "473f5d5f1e1b36cdfb503dd724617fbe2c33d439",
+    "artifact_sha256": "3282c028a576b4d269eef9fa6d457234258bba3ff9a28f305e1390bf1f5c2c34"
+  },
+  "review_decision": {
+    "reviewer": "000006/cb531c28-a530-8321-9c1a-94720bf527f2",
+    "decision": "needs_revision",
+    "pixels_inspected": true,
+    "reviewed_at": "2026-12-10T18:57:06+00:00",
+    "image_sha256": "3282c028a576b4d269eef9fa6d457234258bba3ff9a28f305e1390bf1f5c2c34",
+    "notes": {
+      "path": "production/reviews/genesis-007-v006-v010.md",
+      "sha256": "131fa868dd788b491adf50ded80a1b01ed387fdecb3975746d1b73af4ad2467e",
+      "bytes": 2097
+    }
+  },
+  "record_version": 1,
+  "limitations": "The group count and the two visible animal pairs can be read from the pixels. Kinship, individual names, animal sexes and numerical ages cannot be determined visually."
+}

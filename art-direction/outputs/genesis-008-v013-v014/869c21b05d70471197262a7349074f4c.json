@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-008-v013-v014",
+  "scene_version": 1,
+  "attempt_id": "869c21b05d70471197262a7349074f4c",
+  "artifact": {
+    "path": "assets/originals/genesis-008-v013-v014.png",
+    "sha256": "76d7fa59349959325a0d663722a591ec6f9ba3be3062c5ae6ed2992f7fab65e5",
+    "bytes": 3549297,
+    "mime_type": "image/png",
+    "width": 1672,
+    "height": 941,
+    "role": "generated_original",
+    "attempt_id": "869c21b05d70471197262a7349074f4c",
+    "saved_at": "2026-12-10T18:42:05+00:00"
+  },
+  "exact_prompt": {
+    "path": "production/prompts/genesis-008-v013-v014-text-v1.txt",
+    "sha256": "67bd4bf8b218b1e95eeecff198e92a41416e40920d94deac0d9fab0e8b84d9c4",
+    "bytes": 1051
+  },
+  "inspection_status": "inspected",
+  "observed_description": "Noah fills the left foreground in a close over-the-shoulder view. One raised hand grips folded coarse tan fabric along the top of a rectangular opening. Squared posts, honey-brown horizontal plank seams and a wide timber sill frame a sunlit dry plain with rocks and sparse ochre and olive tufts. Muted blue-gray hills stand below a lightly clouded sky. Fine hatching picks out cloth weave, wisps of beard, wood grain and surface texture.",
+  "observed_cast": [
+    {
+      "character_id": "noah",
+      "appearance": "Older man shown in partial profile with a prominent nose, brown weathered skin, gray hair at the ear, silver-gray beard, sand head wrap with long draped ends, rust-brown fringed mantle and buff sleeve.",
+      "apparent_age_years": null
+    }
+  ],
+  "discrepancies": [],
+  "inspection": {
+    "inspector": "000006/cb531c28-a530-8321-9c1a-94720bf527f2",
+    "date": "2026-12-10",
+    "method": "Opened the exact original PNG from the artwork result commit after verifying its Git blob, SHA-256, byte size and dimensions. Compared the pixels with the pinned authored inputs, KJV PCE source and editorial reference images.",
+    "source_commit": "3e59b15c33ecc3de691fb5e8ece281fe353bb4c7",
+    "artifact_sha256": "76d7fa59349959325a0d663722a591ec6f9ba3be3062c5ae6ed2992f7fab65e5"
+  },
+  "review_decision": {
+    "reviewer": "000006/cb531c28-a530-8321-9c1a-94720bf527f2",
+    "decision": "accept",
+    "pixels_inspected": true,
+    "reviewed_at": "2026-12-10T18:57:06+00:00",
+    "image_sha256": "76d7fa59349959325a0d663722a591ec6f9ba3be3062c5ae6ed2992f7fab65e5",
+    "notes": {
+      "path": "production/reviews/genesis-008-v013-v014.md",
+      "sha256": "69d0fd6a91559237c5d6d4bb2ae06c27a3289854a306f39f62fd211698c14bfe",
+      "bytes": 1859
+    }
+  },
+  "record_version": 1,
+  "limitations": "The fabric covering and rectangular framing are artistic interpretations. The covering attachment, precise age and calendar date are indeterminate from the pixels."
+}

@@ -916,7 +916,7 @@
         "sha256": "cedc62964579087a7a27e6ba3d15511ff6b5035047a2cd9f5355e4f11337a31a",
         "bytes": 1610
       },
-      "status": "generated",
+      "status": "needs_revision",
       "ready_for_generation": true,
       "attempts": [
         {
@@ -971,7 +971,18 @@
           "saved_at": "2026-12-10T18:49:47+00:00"
         }
       ],
-      "review": null,
+      "review": {
+        "reviewer": "000006/cb531c28-a530-8321-9c1a-94720bf527f2",
+        "decision": "needs_revision",
+        "pixels_inspected": true,
+        "reviewed_at": "2026-12-10T18:57:06+00:00",
+        "image_sha256": "3282c028a576b4d269eef9fa6d457234258bba3ff9a28f305e1390bf1f5c2c34",
+        "notes": {
+          "path": "production/reviews/genesis-007-v006-v010.md",
+          "sha256": "131fa868dd788b491adf50ded80a1b01ed387fdecb3975746d1b73af4ad2467e",
+          "bytes": 2097
+        }
+      },
       "claim": {
         "run_id": "test03-cont-000010-01",
         "worker": "000004",
@@ -1391,7 +1402,7 @@
         "sha256": "6b024b9ec7b1ebbc1f2fe762e0a9821e2a1bae9a1c4d55041ba7d04d3e9208ac",
         "bytes": 1984
       },
-      "status": "generated",
+      "status": "accepted",
       "ready_for_generation": true,
       "attempts": [
         {
@@ -1446,7 +1457,18 @@
           "saved_at": "2026-12-10T18:42:05+00:00"
         }
       ],
-      "review": null,
+      "review": {
+        "reviewer": "000006/cb531c28-a530-8321-9c1a-94720bf527f2",
+        "decision": "accept",
+        "pixels_inspected": true,
+        "reviewed_at": "2026-12-10T18:57:06+00:00",
+        "image_sha256": "76d7fa59349959325a0d663722a591ec6f9ba3be3062c5ae6ed2992f7fab65e5",
+        "notes": {
+          "path": "production/reviews/genesis-008-v013-v014.md",
+          "sha256": "69d0fd6a91559237c5d6d4bb2ae06c27a3289854a306f39f62fd211698c14bfe",
+          "bytes": 1859
+        }
+      },
       "claim": {
         "run_id": "test03-cont-000016-01",
         "worker": "000005",
