@@ -1134,11 +1134,18 @@
         "sha256": "0b3d807169fdc352f21660ea73d7d5961eaab2b37e9de4490e48b26f637f2e74",
         "bytes": 1993
       },
-      "status": "pending",
+      "status": "claimed",
       "ready_for_generation": true,
       "attempts": [],
       "artifacts": [],
-      "review": null
+      "review": null,
+      "claim": {
+        "run_id": "worker-b-4509f3b4dd7b43829cb42538e6db4c0d",
+        "worker": "000005",
+        "assignment_id": "385813f1d8064556aa9d58267b0ef02d",
+        "claimed_at": "2026-12-10T05:14:09+00:00",
+        "assignment_publication_commit": "ac547cf5e6497d565ddc972500b899494c45c3b3"
+      }
     },
     {
       "id": "genesis-008-v013-v014",
@@ -1549,6 +1556,22 @@
         "status": "unavailable",
         "value": null
       }
+    },
+    {
+      "id": "worker-b-4509f3b4dd7b43829cb42538e6db4c0d",
+      "kind": "background_automation",
+      "started_at": "2026-12-10T05:14:09+00:00",
+      "generation_calls": 0,
+      "scene_ids": [
+        "genesis-008-v006-v012"
+      ],
+      "worker": "000005",
+      "assignment_id": "385813f1d8064556aa9d58267b0ef02d",
+      "batch_id": "parallel-test-03",
+      "usage": {
+        "status": "unavailable",
+        "value": null
+      }
     }
   ],
   "source_integrity": {
@@ -1619,7 +1642,7 @@
           "id": "385813f1d8064556aa9d58267b0ef02d",
           "batch_id": "parallel-test-03",
           "scene_id": "genesis-008-v006-v012",
-          "run_id": null,
+          "run_id": "worker-b-4509f3b4dd7b43829cb42538e6db4c0d",
           "assigned_at": "2026-12-10T04:52:14+00:00",
           "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
         },
