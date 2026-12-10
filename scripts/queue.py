@@ -32,6 +32,10 @@ CLOSED_GAPS = {"validation_rejected", "claim_cancelled"}
 STATES.update(CLOSED_GAPS)
 MAX_NATIVE_REFS = 5
 TEST_03 = "parallel-test-03"
+CONFLICT_HEAD = "75578acc33017a80d5c92de005d377ca68e20d53"
+RELEASE_RUN = "worker-b-4509f3b4dd7b43829cb42538e6db4c0d"
+SCHEDULER_PROOF = "production/runs/parallel-test-03-conflict-evidence.json"
+SCHEDULER_HASH = "72c31a86c47dfd15095f4f048b77bde3b5a80ea4b3d52540854acdf0e67368fe"
 TEST_02_INCIDENT_HEAD = "cd7bbe110e30ebe7fdb7e0e62e6fe7404dc75f44"
 TEST_02_EVIDENCE = {
     "worker-a-21381f2d-52ec-8323-a80f-344e038b014a":
@@ -440,7 +444,14 @@ class Queue:
                     owned_runs.setdefault(run_id, []).append(assignment)
                 if multi and scene["status"] not in {"generated", "accepted", "needs_revision"}:
                     earlier_unsaved = True
+        release = batch.get("claim_release")
+        if release is not None:
+            require(multi, "Unexpected release ledger")
+            self.validate_release(state, release)
         for run in state["runs"]:
+            if release and run["id"] == RELEASE_RUN:
+                require(run["id"] not in owned_runs, "Released invocation cannot own work")
+                continue
             if run.get("batch_id") != batch["id"]:
                 continue
             owned = owned_runs.get(run["id"], [])
@@ -904,6 +915,67 @@ class Queue:
             self.check_editorial(scene)
         self.preflight(scene, capability_file)
 
+    def release_evidence(self):
+        scheduler = strict_json(self.root / SCHEDULER_PROOF)["b"]
+        require(scheduler["schedule_status"] == "finished" and scheduler["enabled"] is False
+                and scheduler["run"]["recorded_status"] == "completed" and scheduler["run"]["completed_at"],
+                "Former owner must have completed")
+        scene_receipt = f"production/runs/{RELEASE_RUN}-vbg-000015.json"
+        run_receipt = f"production/runs/{RELEASE_RUN}.json"
+        hashes = {SCHEDULER_PROOF: SCHEDULER_HASH,
+                  scene_receipt: "81e691415f42c60d38db08e54304a8a801439883f361cc5115fa4fbee47fb29a",
+                  run_receipt: "f3475d540623624194ebeb396f8c9161654309841a466c00699ebddb752ee945"}
+        require(all(fingerprint(self.root, path)["sha256"] == digest for path, digest in hashes.items()),
+                "Incident evidence fingerprint mismatch")
+        receipt = strict_json(self.root / scene_receipt)
+        require(scheduler["run"]["id"] == receipt["scheduler"]["run_id"]
+                and scheduler["task"] == receipt["scheduler"]["task_id"]
+                and receipt["native_tool"]["observed_calls"] == 0
+                and receipt["observed_tool_outcome"] == "not_invoked", "Scheduler and scene receipts differ")
+        return hashes
+
+    def release_history(self, source):
+        require(re.fullmatch(r"[0-9a-f]{40}", source), "Invalid release source")
+        git(self.root, "merge-base", "--is-ancestor", CONFLICT_HEAD, source)
+        git(self.root, "merge-base", "--is-ancestor", source, "HEAD")
+        path = ":production/queue.json"
+        require(git(self.root, "rev-parse", source + path) == git(self.root, "rev-parse", CONFLICT_HEAD + path),
+                "Release requires the exact incident queue")
+        before = json.loads(git(self.root, "show", source + path))
+        assignment = self.slot(before["parallel_batch"], "000005")[0]
+        scene = self.scene(before, assignment["scene_id"])
+        run = self.run(before, RELEASE_RUN)
+        require(scene["status"] == "claimed" and scene["claim"]["run_id"] == assignment["run_id"] == RELEASE_RUN
+                and not scene["attempts"] and not scene["artifacts"] and not scene.get("reconciliation")
+                and run["generation_calls"] == 0, "Claim has an attempt or uncertain ownership")
+        return {"source_commit": source, "assignment": assignment, "claim": scene["claim"], "run": run,
+                "replacement_id": uuid.uuid5(uuid.NAMESPACE_URL, source + "/" + assignment["id"]).hex,
+                "evidence": self.release_evidence(), "budget_refunded": False}
+
+    def validate_release(self, state, event):
+        require(event == self.release_history(event["source_commit"]), "Release ledger changed")
+        replacement = self.slot(state["parallel_batch"], "000005")[0]
+        require(self.run(state, RELEASE_RUN) == event["run"]
+                and replacement["id"] == event["replacement_id"]
+                and replacement["run_id"] != RELEASE_RUN
+                and all(a["id"] != event["assignment"]["id"] for a in self.assignments(state["parallel_batch"])),
+                "Retired assignment or run was reused")
+
+    def release_test03_claim(self, expected_head):
+        with self.transaction(write=True) as state:
+            head = self.require_checkpoint(state, expected_head)
+            event = self.release_history(head)
+            scene = self.scene(state, event["assignment"]["scene_id"])
+            require(not list((self.root / "assets/originals").glob(scene["id"] + ".*")),
+                    "An original already exists")
+            batch = state["parallel_batch"]
+            batch["claim_release"] = event
+            batch["assignments"]["000005"][0] = {**event["assignment"], "id": event["replacement_id"],
+                                                  "source_commit": head, "assigned_at": self.now(), "run_id": None}
+            scene.pop("claim")
+            scene["status"] = "pending"
+            return event
+
     def resume_worker(self, worker, run_id, expected_head, reason):
         require(len(reason.strip()) >= 20, "Record the concrete reason for a fresh invocation")
         require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,100}", run_id or ""), "Invalid new run ID")
@@ -1304,6 +1376,7 @@ def parser():
     command.add_argument("--batch-id", required=True)
     command.add_argument("--plan-file", required=True)
     commands.add_parser("resolve-test02").add_argument("--expected-head", required=True)
+    commands.add_parser("release-test03-claim").add_argument("--expected-head", required=True)
     command = commands.add_parser("resume-worker")
     command.add_argument("--worker", choices=WORKERS, required=True)
     command.add_argument("--run-id", required=True)
@@ -1376,6 +1449,8 @@ def main():
             output = queue.check_plan(arguments.batch_id, arguments.plan_file)
         elif command == "resolve-test02":
             output = queue.resolve_test02(arguments.expected_head)
+        elif command == "release-test03-claim":
+            output = queue.release_test03_claim(arguments.expected_head)
         elif command == "resume-worker":
             output = queue.resume_worker(arguments.worker, arguments.run_id, arguments.expected_head, arguments.reason)
         elif command == "finish-partial":

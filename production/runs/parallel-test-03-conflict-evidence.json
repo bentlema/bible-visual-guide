@@ -1,0 +1,28 @@
+{
+  "a": {
+    "task": "6b19dccb73c08190a5c4f655a10a4de5",
+    "enabled": false,
+    "schedule_status": "finished",
+    "run": {
+      "id": "62ef03dd-35ec-8329-8f0d-ab9307b87a82",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-10T05:10:00Z",
+      "started_at": "2026-12-10T05:11:12.699842Z",
+      "completed_at": "2026-12-10T05:18:34.079817Z"
+    },
+    "reported_result": "Worker A stopped before claiming Genesis 7:1\u20135 in `parallel-test-03`. Worker B advanced `main` during validation, so GitHub rejected Worker A\u2019s expected-head update. The assignment requires stopping after a failed claim publication.\n\nWorker A made **zero image calls** and spent **zero reservations**. All six Worker A scenes, `VBG-000009` through `VBG-000014`, remained pending.\n\nI published and verified the [scene and run receipts](https://github.com/bentlema/bible-visual-guide/commit/c52c6777ab166e6e3a00860def53b26922628386) on `main`. [Push CI passed](https://github.com/bentlema/bible-visual-guide/actions/runs/48478384629). The queue CLI could not issue its standard receipt because the rejected claim never registered the run."
+  },
+  "b": {
+    "task": "6b19dd04b8408190a57e7d6e2403287e",
+    "enabled": false,
+    "schedule_status": "finished",
+    "run": {
+      "id": "6bb6a600-7ce0-8330-b35c-ea7451d76469",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-10T05:10:00Z",
+      "started_at": "2026-12-10T05:11:13.647363Z",
+      "completed_at": "2026-12-10T05:20:43.647884Z"
+    },
+    "reported_result": "Worker B stopped at **VBG-000015 (Genesis 8:6\u201312)** in `parallel-test-03`. The claim was published, but the reservation update failed after Worker A\u2019s stop receipt advanced `main`. I verified that the live queue contains the claim and zero reservations or dispatches for the scene.\n\nWorker B made **zero image calls**. Its five later assignments remain untouched, and all **12 Test 03 calls** remain unspent. The published claim needs coordinator resolution before another invocation can proceed. No schedules were changed.\n\nBoth receipts were published and verified on `main`, and push CI passed. [Scene receipt](https://github.com/bentlema/bible-visual-guide/blob/75578acc33017a80d5c92de005d377ca68e20d53/production/runs/worker-b-4509f3b4dd7b43829cb42538e6db4c0d-vbg-000015.json) \u00b7 [Run receipt](https://github.com/bentlema/bible-visual-guide/blob/75578acc33017a80d5c92de005d377ca68e20d53/production/runs/worker-b-4509f3b4dd7b43829cb42538e6db4c0d.json) \u00b7 [CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48478651847)"
+  }
+}
