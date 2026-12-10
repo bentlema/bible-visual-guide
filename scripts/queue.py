@@ -58,6 +58,16 @@ TEST_02_SCENES = ["genesis-006-v013-v017", "genesis-006-v018-v022"]
 KINDS = {"foreground", "scheduled", "background_automation", "inline_automation", "subagent"}
 
 
+PILOT_SCENES = (TEST_03_SCENES[0], TEST_03_SCENES[6])
+PILOT_REVIEWER = "000006"
+
+
+def pilot_paths(scene):
+    sid = scene["id"]
+    require(sid in PILOT_SCENES, "Outside the two-scene pilot")
+    return (f"production/scenes/{sid}-text-v1.md", f"production/prompts/{sid}-text-v1.txt")
+
+
 def require(condition, message):
     if not condition:
         raise QueueError(message)
@@ -363,6 +373,19 @@ class Queue:
         baseline, budget = batch.get("baseline_calls"), batch.get("max_new_calls")
         multi = batch["id"] == TEST_03
         expected_calls, per_run = (12, 6) if multi else (2, 1)
+        pilot = batch.get("text_only_pilot")
+        if pilot is not None:
+            require(multi and pilot.get("version") == 1, "Invalid text-only pilot")
+            per_run = 1
+            reviews = pilot["reviews"]
+            require(isinstance(reviews, dict) and (not reviews or set(reviews) == set(PILOT_SCENES)),
+                    "Pilot requires both independent decisions")
+            require(reviews or not control["enabled"], "Pilot awaits independent review")
+            for sid in reviews:
+                self.check_pilot_review(self.scene(state, sid), reviews[sid])
+            for sid in TEST_03_SCENES:
+                if sid not in PILOT_SCENES:
+                    require(self.scene(state, sid)["status"] == "pending", "Outside the two-scene pilot")
         require(type(baseline) is int and type(budget) is int and baseline >= 0 and 0 <= budget <= expected_calls,
                 "Invalid bounded test budget")
         require(baseline <= attempt_count <= baseline + budget, "Parallel test attempt ledger exceeds its budget")
@@ -940,7 +963,55 @@ class Queue:
             probe.seek(0)
             require(probe.read() == b"preservation probe", "Original staging readback failed")
 
+    def pilot_inputs(self, scene):
+        brief, prompt = pilot_paths(scene)
+        return [fingerprint(self.root, brief), fingerprint(self.root, prompt), *self.editorial_inputs(scene)]
+
+    def check_pilot_review(self, scene, receipt):
+        path = f"production/editorial/{scene['id']}-text-v1-review.json"
+        require(receipt == fingerprint(self.root, path), "Pilot attestation changed")
+        review = strict_json(self.root / path)
+        require(review.get("decision") == "ready" and review.get("reviewer") == PILOT_REVIEWER
+                and review.get("scene_id") == scene["id"] and review.get("inputs") == self.pilot_inputs(scene)
+                and review.get("findings", "").strip(), "Missing independent review of exact pilot inputs")
+
+    def activate_text_pilot(self, expected_head):
+        with self.transaction(write=True) as state:
+            self.require_checkpoint(state, expected_head)
+            batch = state["parallel_batch"]
+            pilot = batch.get("text_only_pilot")
+            require(batch["id"] == TEST_03 and pilot == {"version": 1, "reviews": {}}
+                    and not state["control"]["enabled"]
+                    and state["control"].get("stop_reason") == "text_only_editorial_review"
+                    and all(a["run_id"] is None for a in self.assignments(batch)),
+                    "Only the unspent pilot awaiting editorial review can activate")
+            for sid in PILOT_SCENES:
+                receipt = fingerprint(self.root, f"production/editorial/{sid}-text-v1-review.json")
+                self.check_pilot_review(self.scene(state, sid), receipt)
+                pilot["reviews"][sid] = receipt
+            state["control"]["enabled"] = True
+            del state["control"]["stop_reason"]
+            return pilot
+
+    def text_preflight(self, scene, capability_file):
+        _, prompt = pilot_paths(scene)
+        require(capability_file is not None, "Missing text-only tool evidence")
+        evidence = strict_json(Path(capability_file))
+        require(evidence.get("access") == "available" and evidence.get("tool") == "image_gen__imagegen"
+                and evidence.get("original_access") in {"local_file", "data_url"}
+                and evidence.get("parameters") == {"prompt": (self.root / prompt).read_text(encoding="utf-8"),
+                                                   "transparent_background": False},
+                "Require native exact-original access and exact text-only parameters")
+        scratch = Path(evidence["scratch_directory"]).resolve(strict=True)
+        require(scratch.is_dir() and not scratch.is_relative_to(self.root), "Require external original staging")
+        with tempfile.TemporaryFile(dir=scratch) as probe:
+            probe.write(b"original")
+            probe.seek(0)
+            require(probe.read() == b"original", "Original staging readback failed")
+
     def worker_preflight(self, state, scene, capability_file):
+        if "text_only_pilot" in state["parallel_batch"]:
+            return self.text_preflight(scene, capability_file)
         self.reference_cap(scene)
         if state["parallel_batch"]["id"] == TEST_03:
             require(capability_file is not None, "Test 03 requires a current native-tool preflight before proceeding")
@@ -1194,17 +1265,22 @@ class Queue:
                     "Generation-call budget exhausted")
             prompt = fingerprint(self.root, prompt_file, "production")
             if state["control"].get("mode") == "parallel_test":
-                require(prompt["path"] == scene["prompt_path"], "Use the exact assigned prompt")
+                is_pilot = "text_only_pilot" in state["parallel_batch"]
+                require(prompt["path"] == (pilot_paths(scene)[1] if is_pilot else scene["prompt_path"]), "Use the exact assigned prompt")
                 self.worker_preflight(state, scene, capability_file)
             else:
                 self.reference_cap(scene)
-            inputs = [fingerprint(self.root, scene["brief_path"])]
-            inputs += [fingerprint(self.root, path, "assets") for path in scene["reference_paths"]]
+            pilot = state.get("parallel_batch", {}).get("text_only_pilot")
+            inputs = [fingerprint(self.root, pilot_paths(scene)[0] if pilot else scene["brief_path"])]
+            if not pilot:
+                inputs += [fingerprint(self.root, path, "assets") for path in scene["reference_paths"]]
             published = self.publication_checker(self.root, state["repository"])
             attempt = {"id": uuid.uuid4().hex, "run_id": run_id, "status": "reserved", "reserved_at": self.now(),
                        "tool": "image_gen", "prompt": prompt, "inputs": inputs,
                        "control_snapshot": {"repository": state["repository"], "mode": state["control"].get("mode")},
                        "claim_publication_commit": published, "usage": {"status": "unavailable", "value": None}}
+            if pilot:
+                attempt.update(request_mode="new_text_only_v1", editorial_review=pilot["reviews"][scene_id])
             scene["attempts"].append(attempt)
             scene["status"] = "generating"
             self.run(state, run_id)["generation_calls"] += 1
@@ -1408,6 +1484,7 @@ def parser():
     command = commands.add_parser("check-plan")
     command.add_argument("--batch-id", required=True)
     command.add_argument("--plan-file", required=True)
+    commands.add_parser("activate-text-pilot").add_argument("--expected-head", required=True)
     commands.add_parser("resolve-test02").add_argument("--expected-head", required=True)
     commands.add_parser("release-test03-claim").add_argument("--expected-head", required=True)
     command = commands.add_parser("resume-worker")
@@ -1480,6 +1557,8 @@ def main():
             output = queue.close_batch(arguments.batch_id, arguments.expected_head)
         elif command == "check-plan":
             output = queue.check_plan(arguments.batch_id, arguments.plan_file)
+        elif command == "activate-text-pilot":
+            output = queue.activate_text_pilot(arguments.expected_head)
         elif command == "resolve-test02":
             output = queue.resolve_test02(arguments.expected_head)
         elif command == "release-test03-claim":
