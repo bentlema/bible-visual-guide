@@ -1,0 +1,321 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "batch_id": "parallel-test-03",
+  "pilot_version": 1,
+  "worker": "000004",
+  "queue_run_id": "worker-a-test03-text-v1-36512fe3-1c20-8325-bb1d-e28c099a536d",
+  "kind": "background_automation",
+  "scheduler": {
+    "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+    "run_id": "36512fe3-1c20-8325-bb1d-e28c099a536d",
+    "started_at_utc": "2026-12-10T13:49:30.657543Z"
+  },
+  "activation_commit": "c07ebefa8f04b9e5b0d88d8f6e6ed00742e17e1c",
+  "source_main": "05a269f3bb5151028e387b1396d48ef7070386b8",
+  "editorial_attestation": {
+    "path": "production/editorial/genesis-007-v001-v005-text-v1-review.json",
+    "sha256": "011a312f0c8be71f28200adb75aa0172418a03f75ec86b8b1eb275dc8d498d5c",
+    "bytes": 2962
+  },
+  "sequence": "VBG-000009",
+  "scene_id": "genesis-007-v001-v005",
+  "assignment_id": "94c7e84919894f64819a3490040c3112",
+  "attempt_id": "6b065384878e4856ab657cb9ee736b08",
+  "dispatch_id": "1fe697c4ca3b41889a6950a4ede758ce",
+  "result": "published_pending_independent_visual_review",
+  "stop_reason": null,
+  "dispatch_verified": {
+    "publication_verified": true,
+    "published_commit": "17a0ebf858cb711e2ad22fc6b0952f5dcd33d69e",
+    "dispatch_id": "1fe697c4ca3b41889a6950a4ede758ce",
+    "scene_id": "genesis-007-v001-v005",
+    "run_id": "worker-a-test03-text-v1-36512fe3-1c20-8325-bb1d-e28c099a536d",
+    "instruction": "Only the uninterrupted worker that just published this intent may make its one call; never replay it."
+  },
+  "native_tool": {
+    "name": "image_gen__imagegen",
+    "operation": "new_image",
+    "original_access": "data_url",
+    "transport_fixture": {
+      "bytes": 3999289,
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+      "readback_equal": true
+    },
+    "observed_image_calls": 1,
+    "retries": 0,
+    "tool_start_utc": "2026-12-10T13:58:51.855585023Z",
+    "tool_response_utc": "2026-12-10T13:59:19.186223204Z",
+    "transfer": {
+      "method": "Decoded native image_url and matched tool-reported original file byte for byte",
+      "original_path_verified": true
+    },
+    "provider_call_id": null,
+    "measured_usage": {
+      "status": "unavailable"
+    }
+  },
+  "original": {
+    "path": "assets/originals/genesis-007-v001-v005.png",
+    "sha256": "4a943eb15b85a29097a7a13f1cdd11a8b9ea57d64b1cf921dd1af8e16d16241a",
+    "bytes": 3590423,
+    "external_preserved_at_utc": "2026-12-10T13:59:20.801474667Z",
+    "width": 1672,
+    "height": 941
+  },
+  "result_readback": {
+    "commit": "197f7271e11669243a7fce98c888630d8fe3e81e",
+    "sha256": "4a943eb15b85a29097a7a13f1cdd11a8b9ea57d64b1cf921dd1af8e16d16241a",
+    "bytes": 3590423,
+    "git_blob": "9b77255471a30bcdec0b4f6f5556b911c0c9ce5b",
+    "verified_at_utc": "2026-12-10T14:01:08.777977783Z"
+  },
+  "publication": {
+    "claim": {
+      "commit": "62ed28b743483777865491c859b4b46d4b5ae322",
+      "tree": "8efc24ac5bdcf2caf2aeabf1bf986a755bd90061",
+      "live_readback": "62ed28b743483777865491c859b4b46d4b5ae322",
+      "draft": "6f4f5ab399616c20fa14e2837dcf9f03ffdd6a00",
+      "base": "05a269f3bb5151028e387b1396d48ef7070386b8",
+      "ci": {
+        "commit": "62ed28b743483777865491c859b4b46d4b5ae322",
+        "workflow_run_id": 48561394776,
+        "conclusion": "success",
+        "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48561394776"
+      }
+    },
+    "reservation": {
+      "base": "ea24b0f64972c7a6aac61036f66e75e13a0a8f16",
+      "commit": "7d0ea94b288217ceb4b1212ba99d043246fe9f00",
+      "tree": "c243e2f16f9f0566e81acad65c5c04504483727a",
+      "live_readback": "7d0ea94b288217ceb4b1212ba99d043246fe9f00",
+      "draft": "efe8a8de7c781d369b882e8d86472814b61f3d2a",
+      "paths": {
+        "production/queue.json": "12d5fd9768d3bad522568a6aedde7e0002d91ae2"
+      },
+      "tries": 1,
+      "result": {
+        "scene_id": "genesis-007-v001-v005",
+        "attempt_id": "6b065384878e4856ab657cb9ee736b08",
+        "budget_reserved": true,
+        "next_action": "Commit and publish the attempt, then authorize. Do not call the image tool before authorize succeeds."
+      },
+      "ci": {
+        "commit": "7d0ea94b288217ceb4b1212ba99d043246fe9f00",
+        "workflow_run_id": 48561696684,
+        "conclusion": "success",
+        "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48561696684"
+      }
+    },
+    "dispatch": {
+      "base": "7d0ea94b288217ceb4b1212ba99d043246fe9f00",
+      "commit": "29460666cd3b384b6ca53a952cebdbaa5f910efd",
+      "tree": "064ce529390f95be48a9e8d3e845e5afb0d8e985",
+      "live_readback": "29460666cd3b384b6ca53a952cebdbaa5f910efd",
+      "draft": "2fb4c404fc3f42d0c51697a0a112895ebb62d7c0",
+      "paths": {
+        "production/queue.json": "b3e563a436945955b292190203112f4afe6643d5"
+      },
+      "tries": 1,
+      "result": {
+        "dispatch_recorded": true,
+        "generation_authorized": false,
+        "scene_id": "genesis-007-v001-v005",
+        "attempt_id": "6b065384878e4856ab657cb9ee736b08",
+        "dispatch_id": "1fe697c4ca3b41889a6950a4ede758ce",
+        "run_id": "worker-a-test03-text-v1-36512fe3-1c20-8325-bb1d-e28c099a536d",
+        "reservation_publication_commit": "7d0ea94b288217ceb4b1212ba99d043246fe9f00",
+        "prompt": {
+          "path": "production/prompts/genesis-007-v001-v005-text-v1.txt",
+          "sha256": "6f7c533d13e96cf0132e03e7b93e53ae90fb573d5adefbde9168e085080c2e36",
+          "bytes": 1576
+        },
+        "instruction": "Commit and publish this one-time dispatch marker, then verify-publication. Only this uninterrupted worker may make one native image call. If interrupted, reconcile; never dispatch again."
+      },
+      "ci": {
+        "commit": "29460666cd3b384b6ca53a952cebdbaa5f910efd",
+        "workflow_run_id": 48562006408,
+        "conclusion": "success",
+        "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48562006408"
+      }
+    },
+    "result": {
+      "base": "63317b8a8861ef1761c84aa7972e9fb3df4ebb04",
+      "commit": "197f7271e11669243a7fce98c888630d8fe3e81e",
+      "tree": "f56bc6f85c7bb27f1b24a9e7d2334048b580aded",
+      "live_readback": "197f7271e11669243a7fce98c888630d8fe3e81e",
+      "draft": "d219dfaee375508bfd7a412fc37ea76faf8b98c5",
+      "paths": {
+        "assets/originals/genesis-007-v001-v005.png": "9b77255471a30bcdec0b4f6f5556b911c0c9ce5b",
+        "index.html": "4cc90eb6f2798c277bb564ba9cb658cc9cb84710",
+        "production/queue.json": "ff837e6d490382dd38909f2daae93c010c6247a1"
+      },
+      "tries": 1,
+      "result": {
+        "scene_id": "genesis-007-v001-v005",
+        "artifact": {
+          "path": "assets/originals/genesis-007-v001-v005.png",
+          "sha256": "4a943eb15b85a29097a7a13f1cdd11a8b9ea57d64b1cf921dd1af8e16d16241a",
+          "bytes": 3590423,
+          "mime_type": "image/png",
+          "width": 1672,
+          "height": 941,
+          "role": "generated_original",
+          "attempt_id": "6b065384878e4856ab657cb9ee736b08",
+          "saved_at": "2026-12-10T13:59:28+00:00"
+        },
+        "next_action": "Publish the saved original and queue, then obtain an actual visual review."
+      },
+      "ci": {
+        "commit": "197f7271e11669243a7fce98c888630d8fe3e81e",
+        "workflow_run_id": 48562501459,
+        "conclusion": "success",
+        "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48562501459"
+      }
+    }
+  },
+  "untouched_assignments": [
+    {
+      "assignment_id": "53ac3d620a7447478e439b0d385c28c5",
+      "scene_id": "genesis-007-v006-v010",
+      "run_id": null
+    },
+    {
+      "assignment_id": "7b2c725ac63d498daf8d3805c2ea5942",
+      "scene_id": "genesis-007-v011-v016",
+      "run_id": null
+    },
+    {
+      "assignment_id": "27bf68b07b8a4fc79e1a166017de605b",
+      "scene_id": "genesis-007-v017-v020",
+      "run_id": null
+    },
+    {
+      "assignment_id": "84deeaf5f9e24f0ca2dc2798ec256be4",
+      "scene_id": "genesis-007-v021-v024",
+      "run_id": null
+    },
+    {
+      "assignment_id": "3affe24cd43b4e36bf0612e191f35f09",
+      "scene_id": "genesis-008-v001-v005",
+      "run_id": null
+    }
+  ],
+  "queue_cli_receipt": {
+    "repository": "bentlema/bible-visual-guide",
+    "run": {
+      "id": "worker-a-test03-text-v1-36512fe3-1c20-8325-bb1d-e28c099a536d",
+      "kind": "background_automation",
+      "started_at": "2026-12-10T13:53:41+00:00",
+      "generation_calls": 1,
+      "scene_ids": [
+        "genesis-007-v001-v005"
+      ],
+      "worker": "000004",
+      "assignment_id": "94c7e84919894f64819a3490040c3112",
+      "batch_id": "parallel-test-03",
+      "usage": {
+        "status": "unavailable",
+        "value": null
+      }
+    },
+    "accounting": {
+      "run_reserved": 1,
+      "batch_reserved": 2,
+      "batch_max_new_calls": 12,
+      "limits": {
+        "reserved_calls_total": 8,
+        "reserved_calls_today": 2,
+        "reserved_calls_run": 1,
+        "remaining_total": 10,
+        "remaining_today": 16,
+        "remaining_run": 0,
+        "day": "2026-12-10",
+        "timezone": "America/Boise"
+      }
+    },
+    "scenes": [
+      {
+        "id": "genesis-007-v001-v005",
+        "status": "generated",
+        "attempts": [
+          {
+            "id": "6b065384878e4856ab657cb9ee736b08",
+            "run_id": "worker-a-test03-text-v1-36512fe3-1c20-8325-bb1d-e28c099a536d",
+            "status": "saved",
+            "reserved_at": "2026-12-10T13:55:17+00:00",
+            "tool": "image_gen",
+            "prompt": {
+              "path": "production/prompts/genesis-007-v001-v005-text-v1.txt",
+              "sha256": "6f7c533d13e96cf0132e03e7b93e53ae90fb573d5adefbde9168e085080c2e36",
+              "bytes": 1576
+            },
+            "inputs": [
+              {
+                "path": "production/scenes/genesis-007-v001-v005-text-v1.md",
+                "sha256": "4e48a06fc066b44cb0ee172e69cff4f45a8f4fc4d02f9ebae88ac70db3594d89",
+                "bytes": 3406
+              }
+            ],
+            "control_snapshot": {
+              "repository": "bentlema/bible-visual-guide",
+              "mode": "parallel_test"
+            },
+            "claim_publication_commit": "ea24b0f64972c7a6aac61036f66e75e13a0a8f16",
+            "usage": {
+              "status": "unavailable",
+              "value": null
+            },
+            "request_mode": "new_text_only_v1",
+            "editorial_review": {
+              "path": "production/editorial/genesis-007-v001-v005-text-v1-review.json",
+              "sha256": "011a312f0c8be71f28200adb75aa0172418a03f75ec86b8b1eb275dc8d498d5c",
+              "bytes": 2962
+            },
+            "authorized_at": "2026-12-10T13:56:52+00:00",
+            "dispatch_id": "1fe697c4ca3b41889a6950a4ede758ce",
+            "reservation_publication_commit": "7d0ea94b288217ceb4b1212ba99d043246fe9f00",
+            "saved_at": "2026-12-10T13:59:28+00:00"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "assets/originals/genesis-007-v001-v005.png",
+            "sha256": "4a943eb15b85a29097a7a13f1cdd11a8b9ea57d64b1cf921dd1af8e16d16241a",
+            "bytes": 3590423,
+            "mime_type": "image/png",
+            "width": 1672,
+            "height": 941,
+            "role": "generated_original",
+            "attempt_id": "6b065384878e4856ab657cb9ee736b08",
+            "saved_at": "2026-12-10T13:59:28+00:00"
+          }
+        ],
+        "review": null,
+        "reconciliation": null
+      }
+    ],
+    "continuation": {
+      "eligible": [],
+      "blocked_reason": "no_pending_scene_in_allowlist",
+      "next_outside_allowlist": "genesis-006-v001-v004",
+      "limits": {
+        "reserved_calls_total": 8,
+        "reserved_calls_today": 2,
+        "reserved_calls_run": 0,
+        "remaining_total": 10,
+        "remaining_today": 16,
+        "remaining_run": 1,
+        "day": "2026-12-10",
+        "timezone": "America/Boise"
+      }
+    },
+    "reported_at": "2026-12-10T14:01:17+00:00"
+  },
+  "reported_at_utc": "2026-12-10T14:01:17.648880896Z",
+  "scene": {
+    "id": "genesis-007-v001-v005",
+    "sequence": "VBG-000009",
+    "assignment_id": "94c7e84919894f64819a3490040c3112",
+    "status": "generated"
+  }
+}
