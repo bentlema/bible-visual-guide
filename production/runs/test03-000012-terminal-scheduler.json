@@ -1,0 +1,12 @@
+{
+  "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+  "scheduler_run_id": "1c4f1186-49a8-8329-a396-d489bc2ac3dd",
+  "scheduled_for": "2026-12-10T21:14:00Z",
+  "latest_started_at": "2026-12-10T21:32:48.302656Z",
+  "recorded_status": "completed",
+  "completed_at": "2026-12-10T21:38:30.678562Z",
+  "matching_result_run_id": "1c4f1186-49a8-8329-a396-d489bc2ac3dd",
+  "result_created_at": "2026-12-10T21:38:30.276500Z",
+  "result_text": "**VBG-000012 (Genesis 7:17–20) stopped before image generation.** At 2:32:52 p.m. MST on December 10, the queue recorded that the worker’s wrapper rejected a successful dispatch verification because it expected fields the command doesn’t return. The queue is paused for reconciliation. The reservation remains recorded, zero native image calls were made, and no painting or provider usage was recorded. The dispatch was not replayed. [Published stop](https://github.com/bentlema/bible-visual-guide/commit/d8921753605176c946aadb34655520aeb9a143ab)\n\n| Record | Verified value |\n|---|---|\n| Scheduler run | `1c4f1186-49a8-8329-a396-d489bc2ac3dd` |\n| Queue run | `test03-cont-000012-01` |\n| Stop receipts | Both published and verified on `main` |\n| Push CI | Passed for the claim, reservation, dispatch, stop, and receipts |\n\nI verified that both VBG-000011 receipts and its original remain byte-for-byte intact. The original is a 1,672 × 941 PNG, 4,033,954 bytes, with SHA-256 `07613a0a728a3725fe94d90213ea092ddada0e13395357ac133e03f3b49e20cc`. [Stop receipts](https://github.com/bentlema/bible-visual-guide/commit/a575428f91d9571e0bae4c879ef7ff54a1456bd5) · [Receipt CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48653165233)",
+  "historical_provider_outcome": "unknown"
+}
