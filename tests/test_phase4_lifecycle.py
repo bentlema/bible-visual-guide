@@ -5,6 +5,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from phase4_preflight import (CORRECTION, MANIFEST, PHASE_4, REVIEWED_HEAD, REVIEW_URL, TASKS,
@@ -43,6 +44,11 @@ class TrialLifecycle(unittest.TestCase):
                            "manifest": fingerprint(root, MANIFEST), "reviewed_commit": REVIEWED_HEAD,
                            "review_url": REVIEW_URL})
             commit("Fixture editorial receipt")
+            # This fixture exercises queue transactions. The visual approval validator has
+            # its own fail-closed tests; a small committed token stands in for its receipt.
+            checked = patch("phase4_preflight.verify_likenesses", return_value=fingerprint(root, review))
+            checked.start()
+            self.addCleanup(checked.stop)
             write(release, {"platform_day_cap": 14})
             with self.assertRaises(QueueError):
                 rollover(q, git("rev-parse", "HEAD"), review, release)
