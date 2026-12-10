@@ -2,7 +2,7 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
-**Last verified:** 2026-12-10 07:35 MST. Metadata checkpoint `d1dbde8cf3740421cfa301cf186d1b281f0abbda`, tree `efb49b5b44b6efc402238067fee708d9087abdfa`. Exact Git tree readback matched and [push CI passed](https://github.com/bentlema/bible-visual-guide/actions/runs/48569361054). Reconcile subsequent work with live main.
+**Last verified:** 2026-12-10 07:45 MST coordinator session. Inspected pre-handoff main `6a10075066f65ffbb4f42aaf5422682e5d5a0e6f`, tree `7c2b3397a094583c2ffc4b8a76a75e6370c1aeff`. [Push CI passed](https://github.com/bentlema/bible-visual-guide/actions/runs/48569728099); validate job passed queue tests, queue validation, offline gallery check and preserved asset/Scripture verification. The full recursive tree was read without truncation. **Live scheduler readback blocked** (action-level HTTP 404); no schedule or queue changes made. Reconcile subsequent work with live main.
 
 ## Resume procedure
 
@@ -29,18 +29,26 @@ The coordinator directly inspected the hash-verified PNGs for VBG-000009 and VBG
 
 Next metadata work can begin with the remaining earlier Noah original in Genesis 6:5–8 and then the other generated originals. The 195 inherited paintings still need incremental indexing. Proposed appearance revisions can be previewed in text. The ten held production assignments still require the owner's decision.
 
+## Coordinator audit and production priorities
+
+- Live GitHub inventory at the inspected main: five branches (main plus four retained branches, each zero commits ahead of main); no open PRs or issues. The inherited catalog has 66 book and 129 chapter paintings; the live tree has 195 inherited JPEGs and seven new accepted PNGs (202 total). All seven accepted queue scenes match the 261-entry Genesis primary-section plan (7/261 accepted subsection coverage, not overall Bible completion). The inherited primary plan retains 26 historical recovery holds and two candidate holds; do not confuse planning statuses with live queue acceptance. The seven new originals total 26,889,297 bytes (~3.84 MB/image); the inherited JPEGs total 112,557,373 bytes.
+- Live queue has 20 scenes: seven accepted, eleven pending (ten held Test 03 assignments and blocked VBG-000004), one historical validation rejection, one cancelled claim. No claimed/generating/generated-unreviewed or ambiguous attempts. Eight cumulative reservations; two reserved on Dec 10 America/Boise date; current cumulative cap 18, daily cap 18, per-run cap one. Remaining total ten, remaining daily sixteen, but authorized additional calls zero. Actual account credits, rate allowance and provider-side concurrency are unavailable.
+- [Worker A receipt](../production/runs/worker-a-test03-text-v1-36512fe3-1c20-8325-bb1d-e28c099a536d.json) reports native request 13:58:51.856–13:59:19.186 UTC (~27.3 s), last result readback 14:01:08.778 UTC. [Worker B receipt](../production/runs/worker-b-test03-text-v1-1732eb4e-e89a-4b76-95f8-3af6fdd1cd5a.json) reports 13:56:23–13:56:45 UTC (22 s). No overlap between these observed request intervals. Two originals over ~285.8 s from earliest observed request start to last result readback gives ~25.2 published originals/hour in this short window only; no sustained daily rate inferred. Both independent review records accept the paintings and document minor continuity differences (headcloth, beard shading and composition); no fresh pixel review claimed by this coordinator.
+- Owner has designated separate Coordinator, Engineering, Art Direction and Quality Review conversations using GitHub as shared source of truth. Coordinator manages finite authorization, scheduler and handoff; Engineering handles only necessary queue/tooling blockers; Art Direction prepares versioned text-only scene inputs; Quality Review independently verifies exact inputs and published pixels. Check newer branches/receipts before assigning work. No duplicate tasks or new image calls in this audit.
+- **Next owner decision:** authorize at most ten further native text-only calls for exactly VBG-000010–000014 and VBG-000016–000020, within existing cumulative cap 18, no retries/corrections or unrelated scenes. This is a proposed expansion, not approval. After approval, first restore actual scheduler access/readback, prepare and independently review text-only inputs for these ten (old reference-attachment attestations alone are insufficient), and implement/verify only the bounded continuation guard needed for these assignments; existing pilot code permits only two text-only scenes. Reuse worker slots 000004/000005 and reviewer 000006, preserve per-run cap one unless separately authorized and validated, verify CI and readback before dispatch. Continue metadata backfill in parallel, not as a full-collection production gate. Defer storage migration, provider/billing changes, further scale and recurring production until separate owner approval and measured evidence.
+
 ## Existing reusable scheduled tasks
 
-All four use a new chat for each run, as last verified. Reuse the existing tasks; do not create duplicates. Models and thinking levels are settings to verify, not assumptions.
+All four used a new chat for each run at the prior verified checkpoint. Reuse the existing tasks; do not create duplicates. This session attempted all four saved task lookups and retried the coordinator lookup; each returned action-level HTTP 404 before invocation. Current saved settings, enabled/paused/finished state, latest run status/results and any new runs are **not independently verified**. The following is the last recorded configuration and outcome, not a live scheduler readback. Restore actual scheduler access before any scheduling mutation.
 
 | Sequence / role | Task ID | Model / thinking | Last observed state |
 |---|---|---|---|
-| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | Astra / Extra High | Metadata published and verified; run finalizing handoff |
+| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | Astra / Extra High | Metadata published and verified; prior handoff recorded run finalizing |
 | 000004 Worker A | `6b19dccb73c08190a5c4f655a10a4de5` | Sol / Light | Pilot complete |
 | 000005 Worker B | `6b19dd04b8408190a57e7d6e2403287e` | Sol / Light | Pilot complete |
 | 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | Sol / Extra High | Final pilot review complete |
 
-Worker A last run `36512fe3-1c20-8325-bb1d-e28c099a536d`; Worker B `792cf9b2-fd28-832c-8e8e-50ee83486811`; Reviewer `81a45d61-3474-8322-b8e6-70f2261c567a`. Read actual current task results before rescheduling. Original pilot tasks 000001 and 000002 are historical, not active production slots.
+Published receipt run IDs (not live scheduler status): Worker A `36512fe3-1c20-8325-bb1d-e28c099a536d`; Worker B `792cf9b2-fd28-832c-8e8e-50ee83486811` (distinct queue run suffix `1732eb4e-e89a-4b76-95f8-3af6fdd1cd5a`); Reviewer `81a45d61-3474-8322-b8e6-70f2261c567a`. Read actual current task results before rescheduling. Original pilot tasks 000001 and 000002 are historical, not active production slots.
 
 ## Durable decisions and owner priorities
 
