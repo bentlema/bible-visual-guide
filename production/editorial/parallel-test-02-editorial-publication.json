@@ -1,0 +1,43 @@
+{
+  "task_sequence": "000006",
+  "execution_kind": "background_automation",
+  "reviewer": "Codex (000006 Visual Bible independent editorial reviewer)",
+  "verified_at_utc": "2026-12-10T00:52:11+00:00",
+  "outcome": "one_ready_one_requires_revision",
+  "publication": {
+    "expected_main": "7fc3148b0f685dfce5e1c50c5e3a640cfa7ffa47",
+    "published_commit": "b5fe67b58c0d8f0c95321e46881b9fc7b61a67fe",
+    "published_tree": "1950afff5f87b2bb32f3f9023235d1c3f53f2fa9",
+    "force": false,
+    "push_ci_run_id": 48443386856,
+    "push_ci_url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48443386856",
+    "push_ci_conclusion": "success"
+  },
+  "verified_files": [
+    {
+      "path": "production/editorial/parallel-test-02-draft.json",
+      "sha256": "fff125f0edc4afd599dd18e40e5d1b52dbd51a7dc67ca3b15c4d5a0857bb3359",
+      "bytes": 1794
+    },
+    {
+      "path": "production/editorial/parallel-test-02-vbg-000008-ready.json",
+      "sha256": "d8300336d2fd36d5568f103bc14e94204be8766c9d90e5db0e92ea446e94336f",
+      "bytes": 1662
+    },
+    {
+      "path": "production/editorial/parallel-test-02-review.md",
+      "sha256": "b0181e35d8c7aad805007f261b2da3ada606ee5e1aada183ad88d3a3d0a26cd8",
+      "bytes": 6485
+    }
+  ],
+  "queue_blob": "b94c969002f943ed5a471c255c7d80fb7b29180c",
+  "current_batch": "parallel-test-01",
+  "queue_enabled": false,
+  "reserved_historical_calls": 5,
+  "unresolved_attempts": 0,
+  "test_02_worker_assignments": 0,
+  "worker_launches": 0,
+  "image_calls_this_run": 0,
+  "blocker": "VBG-000007 needs a materially distinct announcement composition and subsequent independent editorial approval.",
+  "readback": "Fetched published main, verified the exact parent and tree, matched local Git objects, and reran the clean publication check, terminal batch check and both scene editorial checks on the published checkout."
+}
