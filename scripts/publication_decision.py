@@ -19,7 +19,7 @@ def projection(root, commit, scene, worker):
     batch = state["parallel_batch"]
     if batch["id"] != "parallel-test-03":
         raise ValueError("Wrong batch")
-    return (state["control"], batch["assignments"][worker],
+    return (state["control"], batch["assignments"][worker], batch.get("correction") if worker == "000004" else None,
             [r for r in state["runs"] if r.get("worker") == worker],
             [s for s in state["scenes"] if s["id"] == scene])
 
@@ -32,8 +32,12 @@ def decide(root, draft, scene, worker, number):
     git(root, "fetch", "--quiet", "origin", live)
     git(root, "merge-base", "--is-ancestor", base, live)
     paths = git(root, "diff", "--name-only", base, draft).splitlines()
-    if not paths or any(p not in {"production/queue.json", "index.html",
-                                  f"assets/originals/{scene}.png", f"assets/originals/{scene}.jpg"}
+    state = json.loads(git(root, "show", base + ":production/queue.json"))
+    correction = state["parallel_batch"].get("correction")
+    original = f"assets/originals/{scene}"
+    if correction and scene == "genesis-007-v006-v010" and worker == correction["worker"]:
+        original += "-attempt-02"
+    if not paths or any(p not in {"production/queue.json", "index.html", original + ".png", original + ".jpg"}
                         and not re.fullmatch(r"production/runs/[a-zA-Z0-9_.-]+\.json", p) for p in paths):
         raise ValueError("Unexpected worker draft paths")
     def observed(commit):

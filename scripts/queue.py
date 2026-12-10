@@ -61,6 +61,16 @@ KINDS = {"foreground", "scheduled", "background_automation", "inline_automation"
 PILOT_SCENES = (TEST_03_SCENES[0], TEST_03_SCENES[6])
 CONTINUATION_SCENES = tuple(sid for sid in TEST_03_SCENES if sid not in PILOT_SCENES)
 PILOT_REVIEWER = "000006"
+CORRECTION_SCENE = "genesis-007-v006-v010"
+CORRECTION_BASE = "24c2abd74761f7fb85e2dca7fcd01df29a2f870a"
+CORRECTION_AUTHORITY = "3ae990879693ed562766c06735789e12e9eef1a9"
+CORRECTION_REVIEW = "https://github.com/bentlema/bible-visual-guide/pull/7#issuecomment-7599175590"
+CORRECTION_BRIEF = f"production/scenes/{CORRECTION_SCENE}-text-v2.md"
+CORRECTION_PROMPT = f"production/prompts/{CORRECTION_SCENE}-text-v2.txt"
+CORRECTION_SPEC = f"art-direction/scenes/{CORRECTION_SCENE}/v2.json"
+CORRECTION_ORIGINAL = f"assets/originals/{CORRECTION_SCENE}-attempt-02"
+CORRECTION_NOTES = f"production/reviews/{CORRECTION_SCENE}-attempt-02.md"
+
 
 
 def text_paths(scene, continuation=False):
@@ -374,6 +384,10 @@ class Queue:
         baseline, budget = batch.get("baseline_calls"), batch.get("max_new_calls")
         multi = batch["id"] == TEST_03
         expected_calls, per_run = (12, 6) if multi else (2, 1)
+        correction = batch.get("correction")
+        if correction is not None:
+            self.validate_correction(state, correction)
+            expected_calls += 1
         pilot = batch.get("text_only_pilot")
         require("text_continuation" not in batch or pilot is not None, "Continuation requires pilot history")
         if pilot is not None:
@@ -405,9 +419,9 @@ class Queue:
             require(baseline == 6 and control["allowed_scene_ids"] == TEST_03_SCENES
                     and batch.get("rollover_source"), "Test 03 requires six prior reservations and the canonical 12 scenes")
         if batch.get("rollover_source"):
-            require(budget == len(allowed) == expected_calls
+            require(budget == len(allowed) + int(correction is not None) == expected_calls
                     and control["max_generation_calls_total"] == baseline + budget
-                    and control["max_generation_calls_per_day"] == baseline + budget
+                    and control["max_generation_calls_per_day"] == baseline + len(allowed)
                     and control["max_generation_calls_per_run"] == per_run
                     and control["daily_timezone"] == "America/Boise", "Rollover controls mismatch")
             require(bool(batch.get("armed_from")) or (
@@ -419,7 +433,8 @@ class Queue:
         require(len(allowed) <= budget, "Too many allowed test scenes")
         require(sum(len(s["attempts"]) for s in state["scenes"] if s["id"] not in allowed) == baseline,
                 "Historical attempt count differs from the frozen baseline")
-        require(all(len(s["attempts"]) <= 1 for s in state["scenes"] if s["id"] in allowed),
+        require(all(len(s["attempts"]) <= (2 if correction and s["id"] == CORRECTION_SCENE else 1)
+                    for s in state["scenes"] if s["id"] in allowed),
                 "Test scenes permit at most one attempt each")
         sequences = [s.get("production_sequence") for s in state["scenes"]]
         require(all(isinstance(x, str) and re.fullmatch(r"VBG-\d{6}", x) for x in sequences)
@@ -460,6 +475,10 @@ class Queue:
                 seen_scenes.add(sid)
                 seen_ids.add(aid)
                 scene = self.scene(state, sid)
+                # The ordered first-attempt assignment always belongs to its original run.
+                if correction and sid == CORRECTION_SCENE:
+                    scene = {**scene, "claim": correction["prior_claim"], "attempts": scene["attempts"][:1],
+                             "status": "needs_revision"}
                 run_id = assignment.get("run_id")
                 if run_id is None:
                     require(scene["status"] == "pending" and not scene.get("claim"), "Unclaimed assignment is not pending")
@@ -476,6 +495,11 @@ class Queue:
                     owned_runs.setdefault(run_id, []).append(assignment)
                 if multi and scene["status"] not in {"generated", "accepted", "needs_revision"}:
                     earlier_unsaved = True
+        if correction and correction["assignment"]["run_id"]:
+            assignment = correction["assignment"]
+            require(assignment["id"] not in seen_ids and assignment["run_id"] not in owned_runs,
+                    "Correction reuses an assignment or run")
+            owned_runs[assignment["run_id"]] = [assignment]
         release = batch.get("claim_release")
         if release is not None:
             require(multi, "Unexpected release ledger")
@@ -545,7 +569,7 @@ class Queue:
         parse_time(control.get("paused_at"))
         require(set(batch["assignments"]) == set(batch["workers"]), "Terminal batch lacks both assignments")
         allowed = control["allowed_scene_ids"]
-        require(len(allowed) == batch["max_new_calls"], "Terminal batch lacks its finite allowlist")
+        require(len(allowed) + int("correction" in batch) == batch["max_new_calls"], "Terminal batch lacks its finite allowlist")
         if control["stop_reason"] == "parallel_test_incident_closed":
             self.validate_test02_closure(state)
             return
@@ -561,10 +585,11 @@ class Queue:
                 continue
             review = scene.get("review") or {}
             decision = {"accepted": "accept", "needs_revision": "needs_revision"}.get(scene["status"])
-            require(decision and len(scene["attempts"]) == len(scene["artifacts"]) == 1
+            expected = 2 if batch.get("correction") and sid == CORRECTION_SCENE else 1
+            require(decision and len(scene["attempts"]) == len(scene["artifacts"]) == expected
                     and review.get("decision") == decision and review.get("pixels_inspected") is True
-                    and review.get("reviewer") and review["reviewer"] != scene["attempts"][0]["run_id"]
-                    and scene["artifacts"][0].get("attempt_id") == scene["attempts"][0]["id"],
+                    and review.get("reviewer") and review["reviewer"] != scene["attempts"][-1]["run_id"]
+                    and scene["artifacts"][-1].get("attempt_id") == scene["attempts"][-1]["id"],
                     "Terminal scene lacks its saved attempt and independent review")
         all_accepted = all(self.scene(state, sid)["status"] == "accepted" for sid in allowed)
         expected_reason = "parallel_test_complete" if all_accepted else "parallel_test_needs_revision"
@@ -873,6 +898,9 @@ class Queue:
         claim = scene.get("claim", {})
         worker = claim.get("worker")
         assignment = next((a for a in self.slot(state["parallel_batch"], worker) if a["scene_id"] == scene["id"]), {})
+        correction = state["parallel_batch"].get("correction")
+        if correction and run_id == correction["new_run_id"]:
+            assignment = correction["assignment"]
         require(assignment.get("scene_id") == scene["id"] and assignment.get("run_id") == run_id
                 and assignment.get("id") == claim.get("assignment_id"),
                 "Run is not the assigned worker owner")
@@ -1068,13 +1096,120 @@ class Queue:
                 state["control"].pop(key, None)
             return event
 
-    def text_preflight(self, scene, capability_file, continuation=False):
-        _, prompt = text_paths(scene, continuation)
+    def correction_inputs(self):
+        paths = [CORRECTION_BRIEF, CORRECTION_PROMPT, CORRECTION_SPEC]
+        pins = [fingerprint(self.root, path) for path in paths]
+        for path in paths:
+            reviewed_blob = git(self.root, "rev-parse", f"{CORRECTION_BASE}:{path}")
+            require(git(self.root, "hash-object", "--no-filters", path) == reviewed_blob,
+                    "Corrected brief, prompt or specification differs from the reviewed bytes")
+        spec = strict_json(self.root / CORRECTION_SPEC)
+        for item in [*spec["profile_fingerprints"], *spec["editorial_references"]]:
+            require(fingerprint(self.root, item["path"]) == item, "Corrected scene dependencies changed")
+        return pins
+
+    def check_unused_correction_output(self):
+        require(not (self.root / CORRECTION_NOTES).exists() and not (self.root / CORRECTION_NOTES).is_symlink(),
+                "Correction review destination already exists")
+        require(not list((self.root / "assets/originals").glob(Path(CORRECTION_ORIGINAL).name + ".*")),
+                "A correction output already exists; reconcile before dispatch")
+
+    def correction_origin(self, state, run_id):
+        batch = state["parallel_batch"]
+        require(batch["id"] == TEST_03 and batch.get("text_continuation") and "correction" not in batch
+                and state["control"]["max_generation_calls_total"] == 18 and batch["max_new_calls"] == 12
+                and (state["control"]["enabled"] or state["control"].get("stop_reason") == "parallel_test_needs_revision")
+                and not any(a["batch"]["id"] == TEST_03 for a in state.get("archived_batches", [])),
+                "Expected active or review-paused, unarchived Test 03")
+        prior = self.scene(state, CORRECTION_SCENE)
+        reference = json.loads(git(self.root, "show", CORRECTION_BASE + ":production/queue.json"))
+        require(prior == self.scene(reference, CORRECTION_SCENE), "First attempt or decision differs")
+        claimed = {a["id"] for a in self.slot(batch, "000004") if a["run_id"]}
+        require(all(e["assignment_id"] in claimed for e in batch.get("continuations", []) if e["worker"] == "000004")
+                and not any(s["status"] in {"claimed", "generating", "needs_reconciliation"} for s in state["scenes"]),
+                "An invocation is outstanding or an attempt is unresolved")
+        require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,100}", run_id or "")
+                and not any(r["id"] == run_id for r in state["runs"])
+                and not any(e["new_run_id"] == run_id for e in batch.get("continuations", [])), "Use a fresh correction run")
+        return prior
+
+    def arm_correction(self, run_id, expected_head):
+        with self.transaction(write=True) as state:
+            head = self.require_checkpoint(state, expected_head)
+            git(self.root, "merge-base", "--is-ancestor", CORRECTION_BASE, head)
+            prior = self.correction_origin(state, run_id)
+            self.check_unused_correction_output()
+            assignment = {"id": uuid.uuid5(uuid.NAMESPACE_URL, head + "/VBG-000010/2").hex,
+                          "scene_id": CORRECTION_SCENE, "source_commit": head, "run_id": None}
+            event = {"assignment": assignment, "new_run_id": run_id, "worker": "000004",
+                     "authority": CORRECTION_AUTHORITY, "editorial_review": CORRECTION_REVIEW,
+                     "inputs": self.correction_inputs(), "prior_review": prior["review"],
+                     "prior_claim": prior["claim"], "armed_at": self.now()}
+            state["parallel_batch"].update(correction=event, max_new_calls=13)
+            state["control"].update(enabled=True, max_generation_calls_total=19)
+            for key in ("paused_at", "stop_reason"):
+                state["control"].pop(key, None)
+            return event
+
+    def validate_correction(self, state, event):
+        assignment = event["assignment"]
+        source = assignment["source_commit"]
+        git(self.root, "merge-base", "--is-ancestor", CORRECTION_BASE, source)
+        git(self.root, "merge-base", "--is-ancestor", source, "HEAD")
+        before = json.loads(git(self.root, "show", source + ":production/queue.json"))
+        prior = self.correction_origin(before, event["new_run_id"])
+        require(event["authority"] == CORRECTION_AUTHORITY and event["editorial_review"] == CORRECTION_REVIEW
+                and event["inputs"] == self.correction_inputs() and event["worker"] == "000004"
+                and assignment["scene_id"] == CORRECTION_SCENE
+                and assignment["id"] == uuid.uuid5(uuid.NAMESPACE_URL, source + "/VBG-000010/2").hex
+                and event["prior_claim"] == prior["claim"] and event["prior_review"] == prior["review"],
+                "Invalid single-correction authorization")
+        parse_time(event["armed_at"])
+        scene = self.scene(state, CORRECTION_SCENE)
+        require(scene["attempts"][:1] == prior["attempts"] and scene["artifacts"][:1] == prior["artifacts"]
+                and self.run(state, prior["claim"]["run_id"]) == self.run(before, prior["claim"]["run_id"]),
+                "First attempt, original or original run changed")
+        for item in [prior["artifacts"][0], prior["review"]["notes"]]:
+            require(fingerprint(self.root, item["path"]) == {k: item[k] for k in ("path", "bytes", "sha256")},
+                    "First original or review notes changed")
+        rid = assignment["run_id"]
+        if rid is None:
+            require(scene == prior and not any(r["id"] == event["new_run_id"] for r in state["runs"]),
+                    "Unclaimed correction already has work")
+            return
+        require(rid == event["new_run_id"] and self.run(state, rid).get("worker") == event["worker"]
+                and scene["claim"]["worker"] == event["worker"] and scene["claim"]["run_id"] == rid
+                and scene["claim"]["assignment_id"] == assignment["id"], "Correction ownership mismatch")
+        second = scene["attempts"][1:]
+        artifacts = scene["artifacts"][1:]
+        require(len(second) <= 1 and len(artifacts) <= 1, "Only one correction attempt and output allowed")
+        if second:
+            attempt = second[0]
+            require(attempt["run_id"] == rid and attempt["prompt"] == event["inputs"][1]
+                    and attempt["inputs"] == [event["inputs"][0], event["inputs"][2]]
+                    and attempt["editorial_review"] == CORRECTION_REVIEW, "Incorrect correction inputs or owner")
+        if artifacts:
+            art = artifacts[0]
+            require(second and second[0]["status"] == "saved" and art["attempt_id"] == second[0]["id"]
+                    and art["path"] in {CORRECTION_ORIGINAL + ext for ext in (".jpg", ".png")},
+                    "Correction original path or identity differs")
+        if scene["status"] in {"generated", "accepted", "needs_revision"}:
+            require(bool(artifacts), "Correction requires its own saved original")
+        if scene.get("review"):
+            review = scene["review"]
+            require(artifacts and review["image_sha256"] == artifacts[0]["sha256"]
+                    and review["notes"]["path"] == CORRECTION_NOTES and review["reviewer"].startswith("000006/"),
+                    "Correction requires separate independent review")
+
+    def text_preflight(self, scene, capability_file, continuation=False, correction=False):
+        if correction:
+            self.check_unused_correction_output()
+        prompt = CORRECTION_PROMPT if correction else text_paths(scene, continuation)[1]
         require(capability_file is not None, "Missing text-only tool evidence")
         evidence = strict_json(Path(capability_file))
         require(evidence.get("access") == "available" and evidence.get("tool") == "image_gen__imagegen"
                 and evidence.get("original_access") in {"local_file", "data_url"}
-                and evidence.get("parameters") == {"prompt": (self.root / prompt).read_text(encoding="utf-8"),
+                and evidence.get("parameters") == {"prompt": (self.root / prompt).read_bytes().decode("utf-8"),
                                                    "transparent_background": False},
                 "Require native exact-original access and exact text-only parameters")
         scratch = Path(evidence["scratch_directory"]).resolve(strict=True)
@@ -1086,7 +1221,9 @@ class Queue:
 
     def worker_preflight(self, state, scene, capability_file):
         if "text_only_pilot" in state["parallel_batch"]:
-            return self.text_preflight(scene, capability_file, "text_continuation" in state["parallel_batch"])
+            batch = state["parallel_batch"]
+            correction = scene["id"] == CORRECTION_SCENE and batch.get("correction")
+            return self.text_preflight(scene, capability_file, "text_continuation" in batch, correction)
         self.reference_cap(scene)
         if state["parallel_batch"]["id"] == TEST_03:
             require(capability_file is not None, "Test 03 requires a current native-tool preflight before proceeding")
@@ -1164,6 +1301,12 @@ class Queue:
             require(batch["id"] == TEST_03 and state["control"]["enabled"]
                     and not any(s["status"] == "needs_reconciliation" for s in state["scenes"]),
                     "Only the active, healthy finite batch may resume unstarted work")
+            correction = batch.get("correction")
+            if correction:
+                require(run_id != correction["new_run_id"], "Correction run ID is reserved")
+                if worker == correction["worker"]:
+                    require(len(self.scene(state, CORRECTION_SCENE)["artifacts"]) == 2,
+                            "Publish the outstanding correction before resuming this slot")
             slot = self.slot(batch, worker)
             completed = [a for a in slot if a["run_id"] is not None]
             pending = next((a for a in slot if a["run_id"] is None), None)
@@ -1201,12 +1344,21 @@ class Queue:
             batch = state["parallel_batch"]
             slot = self.slot(batch, worker)
             a = next((entry for entry in slot if entry["run_id"] is None), {})
+            correction = batch.get("correction")
+            is_correction = correction and assignment_id == correction["assignment"]["id"]
+            if is_correction:
+                require(worker == correction["worker"] and run_id == correction["new_run_id"]
+                        and correction["assignment"]["run_id"] is None, "Correction is owned or belongs to another invocation")
+                a = correction["assignment"]
+            elif correction and worker == correction["worker"]:
+                require(len(self.scene(state, CORRECTION_SCENE)["artifacts"]) == 2,
+                        "Correction has priority in this slot")
             require(a.get("id") == assignment_id, "No matching next unused assignment for this worker")
             scene = self.scene(state, a["scene_id"])
-            require(self.parallel_ready(state, scene), "Assigned scene is no longer ready")
+            require(is_correction or self.parallel_ready(state, scene), "Assigned scene is no longer ready")
             previous = [entry for entry in slot if entry["run_id"] is not None]
             existing = next((run for run in state["runs"] if run["id"] == run_id), None)
-            if batch["id"] == TEST_03 and previous:
+            if batch["id"] == TEST_03 and previous and not is_correction:
                 last = self.scene(state, previous[-1]["scene_id"])
                 require(last["status"] in {"generated", "accepted", "needs_revision"},
                         "Publish the prior exact original before claiming another scene")
@@ -1228,6 +1380,8 @@ class Queue:
                     "Generation-call budget exhausted")
             published = self.publication_checker(self.root, state["repository"])
             now = self.now()
+            if is_correction:
+                scene["review"] = None
             a["run_id"] = run_id
             scene["status"] = "claimed"
             scene["claim"] = {"run_id": run_id, "worker": worker, "assignment_id": assignment_id,
@@ -1342,7 +1496,12 @@ class Queue:
             extension = state.get("parallel_batch", {}).get("text_continuation")
             if state["control"].get("mode") == "parallel_test":
                 is_pilot = "text_only_pilot" in state["parallel_batch"]
-                require(prompt["path"] == (text_paths(scene, bool(extension))[1] if is_pilot else scene["prompt_path"]), "Use the exact assigned prompt")
+                correction = state["parallel_batch"].get("correction")
+                is_correction = correction and run_id == correction["new_run_id"]
+                required_prompt = text_paths(scene, bool(extension))[1] if is_pilot else scene["prompt_path"]
+                if is_correction:
+                    required_prompt = CORRECTION_PROMPT
+                require(prompt["path"] == required_prompt, "Use the exact assigned prompt")
                 self.worker_preflight(state, scene, capability_file)
             else:
                 self.reference_cap(scene)
@@ -1357,6 +1516,8 @@ class Queue:
                        "claim_publication_commit": published, "usage": {"status": "unavailable", "value": None}}
             if pilot:
                 attempt.update(request_mode="new_text_only_v1", editorial_review=(extension or pilot)["reviews"][scene_id])
+            if pilot and is_correction:
+                attempt.update(editorial_review=CORRECTION_REVIEW, inputs=[correction["inputs"][0], correction["inputs"][2]])
             scene["attempts"].append(attempt)
             scene["status"] = "generating"
             self.run(state, run_id)["generation_calls"] += 1
@@ -1411,7 +1572,7 @@ class Queue:
             allowed_states = {"generating", "needs_reconciliation"} if recovered_by else {"generating"}
             require(scene["status"] in allowed_states and scene.get("claim", {}).get("run_id") == run_id,
                     "No matching unsaved attempt; use explicit reconciliation for interrupted work")
-            require(bool(scene["attempts"]) and not scene["artifacts"], "Attempt absent or an image is already recorded")
+            require(bool(scene["attempts"]) and len(scene["attempts"]) == len(scene["artifacts"]) + 1, "Attempt absent or an image is already recorded")
             attempt = scene["attempts"][-1]
             require(attempt["run_id"] == run_id and attempt["status"] in {"dispatched", "needs_reconciliation"}
                     and attempt.get("dispatch_id") and attempt.get("authorized_at"), "Attempt has no recorded dispatch awaiting an image")
@@ -1419,7 +1580,8 @@ class Queue:
             self.parallel_owner(state, run_id, scene)
             artifact = fingerprint(self.root, image, "assets/originals")
             if state["control"].get("mode") == "parallel_test":
-                require(artifact["path"] in {f"assets/originals/{scene_id}.png", f"assets/originals/{scene_id}.jpg"},
+                base = CORRECTION_ORIGINAL if len(scene["attempts"]) == 2 else f"assets/originals/{scene_id}"
+                require(artifact["path"] in {base + ".png", base + ".jpg"},
                         "Original must use its canonical scene filename")
             for item in attempt["inputs"]:
                 if item["path"].startswith("assets/"):
@@ -1460,6 +1622,9 @@ class Queue:
             scene = self.scene(state, scene_id)
             require(scene["status"] == "generated", "Only an unreviewed, saved image may be reviewed")
             require(reviewer != scene["attempts"][-1]["run_id"], "Use an independent reviewer identity")
+            if len(scene["artifacts"]) == 2 and scene_id == CORRECTION_SCENE:
+                require(not git(self.root, "ls-tree", "HEAD", "--", CORRECTION_NOTES),
+                        "Correction review notes already published; preserve existing evidence")
             artifact = scene["artifacts"][-1]
             actual = fingerprint(self.root, artifact["path"], "assets")
             require(all(actual[key] == artifact[key] for key in ("path", "sha256", "bytes")), "Image changed after recording")
@@ -1473,7 +1638,9 @@ class Queue:
             allowed = state["control"]["allowed_scene_ids"]
             if state["control"].get("stop_after_pilot") and allowed and all(self.scene(state, item)["status"] == "accepted" for item in allowed):
                 state["control"].update({"enabled": False, "stop_reason": "pilot_complete", "paused_at": self.now()})
-            if state["control"].get("mode") == "parallel_test" and allowed and all(self.scene(state, item)["status"] in {"accepted", "needs_revision"} for item in allowed):
+            correction = state.get("parallel_batch", {}).get("correction")
+            correction_pending = correction and len(self.scene(state, CORRECTION_SCENE)["artifacts"]) < 2
+            if state["control"].get("mode") == "parallel_test" and not correction_pending and allowed and all(self.scene(state, item)["status"] in {"accepted", "needs_revision"} for item in allowed):
                 state["control"].update({"enabled": False, "stop_reason": "parallel_test_complete" if all(self.scene(state, item)["status"] == "accepted" for item in allowed) else "parallel_test_needs_revision", "paused_at": self.now()})
             return {"scene_id": scene_id, "status": scene["status"], "review": scene["review"], "production_enabled": state["control"]["enabled"]}
 
@@ -1485,7 +1652,7 @@ class Queue:
                     "Only this run's unfinished work may be blocked")
             scene["status"] = "needs_reconciliation"
             scene["reconciliation"] = {"reason": reason, "recorded_at": self.now(), "run_id": run_id}
-            if scene["attempts"]:
+            if scene["attempts"] and scene["attempts"][-1]["run_id"] == run_id:
                 scene["attempts"][-1]["status"] = "needs_reconciliation"
             if state["control"].get("mode") == "parallel_test":
                 state["control"].update({"enabled": False, "stop_reason": "reconciliation_required", "paused_at": self.now()})
@@ -1564,6 +1731,9 @@ def parser():
     commands.add_parser("activate-text-pilot").add_argument("--expected-head", required=True)
     commands.add_parser("resolve-test02").add_argument("--expected-head", required=True)
     commands.add_parser("release-test03-claim").add_argument("--expected-head", required=True)
+    command = commands.add_parser("arm-000010-correction")
+    command.add_argument("--run-id", required=True)
+    command.add_argument("--expected-head", required=True)
     command = commands.add_parser("resume-worker")
     command.add_argument("--worker", choices=WORKERS, required=True)
     command.add_argument("--run-id", required=True)
@@ -1642,6 +1812,8 @@ def main():
             output = queue.resolve_test02(arguments.expected_head)
         elif command == "release-test03-claim":
             output = queue.release_test03_claim(arguments.expected_head)
+        elif command == "arm-000010-correction":
+            output = queue.arm_correction(arguments.run_id, arguments.expected_head)
         elif command == "resume-worker":
             output = queue.resume_worker(arguments.worker, arguments.run_id, arguments.expected_head, arguments.reason)
         elif command == "finish-partial":
