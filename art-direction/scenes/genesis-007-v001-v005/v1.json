@@ -1,0 +1,89 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-007-v001-v005",
+  "production_sequence": "VBG-000009",
+  "version": 1,
+  "passage": "Genesis 7:1–5",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Genesis 7:1–5, the seven-day warning period before the rain",
+  "biblical_facts": "The LORD calls Noah and his household into the ark, directs the selection of clean and unclean animals and fowls, warns of rain after seven days, and Noah obeys.",
+  "artistic_staging": "On dry packed earth Noah calmly extends one hand to guide a pair of beasts beside the completed ark; a few fowl wait farther back. This is representative selection, not a literal animal census. Household remains outside the threshold.",
+  "cast": [
+    {
+      "character_id": "noah",
+      "profile": "art-direction/characters/noah/v1.json",
+      "life_stage": "flood-era",
+      "chronological_age_years": {
+        "min": 600,
+        "max": 600,
+        "certainty": "chronological context from Genesis 7:6; exact age on the pictured warning day is not explicitly stated"
+      },
+      "apparent_age_years": null,
+      "appearance_overrides": {},
+      "action": "quietly guiding a pair of beasts with an extended hand"
+    }
+  ],
+  "subjects": [
+    {
+      "subject_id": "noahs-ark",
+      "profile": "art-direction/subjects/noahs-ark/v1.json"
+    }
+  ],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "setting": "dry packed earth, long completed timber flank, low olive foliage, distant slate-blue ridge",
+  "composition": "ground-level lateral view, Noah near left third, ark receding diagonally, gesture as focal point",
+  "lighting": "restrained amber side light; ochre and olive washes on warm ivory paper",
+  "mood": "quiet obedience and preparation",
+  "exclusions": [
+    "rain",
+    "floodwater",
+    "visible divine figure",
+    "household crossing threshold",
+    "scaffolding",
+    "masts",
+    "sails"
+  ],
+  "intended_description": "A horizontal watercolor of a sturdy, aged Noah in a sand headcloth, rust-brown fringed mantle and buff tunic guiding selected beasts along the enormous honey-brown side of a completed ark. Dry ground, a few waiting fowl, low olive foliage and distant slate-blue hills frame the calm gesture. Transparent muted washes and engraved brown pen strokes describe timber, cloth and fur. The scene depicts preparation before rain, not the later boarding or Flood.",
+  "source_brief": {
+    "path": "production/scenes/genesis-007-v001-v005-text-v1.md",
+    "sha256": "4e48a06fc066b44cb0ee172e69cff4f45a8f4fc4d02f9ebae88ac70db3594d89",
+    "bytes": 3406
+  },
+  "exact_approved_prompt": {
+    "path": "production/prompts/genesis-007-v001-v005-text-v1.txt",
+    "sha256": "6f7c533d13e96cf0132e03e7b93e53ae90fb573d5adefbde9168e085080c2e36",
+    "bytes": 1576
+  },
+  "editorial_attestation": {
+    "path": "production/editorial/genesis-007-v001-v005-text-v1-review.json",
+    "sha256": "011a312f0c8be71f28200adb75aa0172418a03f75ec86b8b1eb275dc8d498d5c",
+    "bytes": 2962
+  },
+  "editorial_references": [
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "bytes": 3999289,
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b"
+    },
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "bytes": 4146489,
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+    },
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "bytes": 574055,
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+    },
+    {
+      "path": "assets/paintings/genesis-05.jpg",
+      "bytes": 656140,
+      "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258"
+    }
+  ],
+  "output_record": "art-direction/outputs/genesis-007-v001-v005/6b065384878e4856ab657cb9ee736b08.json",
+  "status": "approved pilot intent; actual-output review separate"
+}
