@@ -59,12 +59,13 @@ KINDS = {"foreground", "scheduled", "background_automation", "inline_automation"
 
 
 PILOT_SCENES = (TEST_03_SCENES[0], TEST_03_SCENES[6])
+CONTINUATION_SCENES = tuple(sid for sid in TEST_03_SCENES if sid not in PILOT_SCENES)
 PILOT_REVIEWER = "000006"
 
 
-def pilot_paths(scene):
+def text_paths(scene, continuation=False):
     sid = scene["id"]
-    require(sid in PILOT_SCENES, "Outside the two-scene pilot")
+    require(sid in (CONTINUATION_SCENES if continuation else PILOT_SCENES), "Outside the approved text-only scope")
     return (f"production/scenes/{sid}-text-v1.md", f"production/prompts/{sid}-text-v1.txt")
 
 
@@ -374,6 +375,7 @@ class Queue:
         multi = batch["id"] == TEST_03
         expected_calls, per_run = (12, 6) if multi else (2, 1)
         pilot = batch.get("text_only_pilot")
+        require("text_continuation" not in batch or pilot is not None, "Continuation requires pilot history")
         if pilot is not None:
             require(multi and pilot.get("version") == 1, "Invalid text-only pilot")
             per_run = 1
@@ -383,8 +385,12 @@ class Queue:
             require(reviews or not control["enabled"], "Pilot awaits independent review")
             for sid in reviews:
                 self.check_pilot_review(self.scene(state, sid), reviews[sid])
-            for sid in TEST_03_SCENES:
-                if sid not in PILOT_SCENES:
+            continuation = batch.get("text_continuation")
+            if continuation is not None:
+                require(set(reviews) == set(PILOT_SCENES), "Both pilot attestations required")
+                self.validate_text_continuation(state, continuation)
+            else:
+                for sid in CONTINUATION_SCENES:
                     require(self.scene(state, sid)["status"] == "pending", "Outside the two-scene pilot")
         require(type(baseline) is int and type(budget) is int and baseline >= 0 and 0 <= budget <= expected_calls,
                 "Invalid bounded test budget")
@@ -964,7 +970,7 @@ class Queue:
             require(probe.read() == b"preservation probe", "Original staging readback failed")
 
     def pilot_inputs(self, scene):
-        brief, prompt = pilot_paths(scene)
+        brief, prompt = text_paths(scene)
         return [fingerprint(self.root, brief), fingerprint(self.root, prompt), *self.editorial_inputs(scene)]
 
     def check_pilot_review(self, scene, receipt):
@@ -993,8 +999,77 @@ class Queue:
             del state["control"]["stop_reason"]
             return pilot
 
-    def text_preflight(self, scene, capability_file):
-        _, prompt = pilot_paths(scene)
+    def check_continuation_review(self, scene, receipt):
+        sid = scene["id"]
+        brief, prompt = text_paths(scene, True)
+        spec = f"art-direction/scenes/{sid}/v1.json"
+        path = f"production/editorial/{sid}-continuation-v1-review.json"
+        require(receipt == fingerprint(self.root, path), "Continuation review bytes changed")
+        review = strict_json(self.root / path)
+        inputs = [fingerprint(self.root, p) for p in (brief, prompt, spec)]
+        require(review.get("scene_id") == sid and review.get("decision") == "ready"
+                and review.get("reviewer") == PILOT_REVIEWER and review.get("author") == "000003"
+                and re.fullmatch(r"[0-9a-f]{40}", review.get("author_commit", ""))
+                and review.get("findings", "").strip() and review.get("inputs") == inputs,
+                "Independent decision required for exact brief, prompt and spec")
+        record = strict_json(self.root / spec)
+        require(record["scene_id"] == sid and record["production_sequence"] == scene["production_sequence"]
+                and record["candidate_prompt"] == inputs[1] and record["source_brief"] == inputs[0],
+                "Scene specification differs from reviewed inputs")
+        pins = record["profile_fingerprints"]
+        profiles = {record["style_profile"], *(c["profile"] for c in record["cast"]),
+                    *(s["profile"] for s in record["subjects"])}
+        require({pin["path"] for pin in pins} == profiles
+                and all(fingerprint(self.root, pin["path"], "art-direction") == pin for pin in pins),
+                "Reviewed profile bytes changed")
+        require(record["editorial_references"] == [fingerprint(self.root, p, "assets") for p in scene["reference_paths"]],
+                "Editorial reference bytes changed")
+
+    def validate_text_continuation(self, state, event):
+        require(set(event["reviews"]) == set(CONTINUATION_SCENES), "Exactly ten continuation reviews required")
+        source = event["source_commit"]
+        require(re.fullmatch(r"[0-9a-f]{40}", source), "Invalid activation checkpoint")
+        git(self.root, "merge-base", "--is-ancestor", source, "HEAD")
+        before = json.loads(git(self.root, "show", f"{source}:production/queue.json"))
+        self.check_continuation_origin(before)
+        require(before["parallel_batch"]["text_only_pilot"] == state["parallel_batch"]["text_only_pilot"]
+                and all(self.scene(before, sid) == self.scene(state, sid) for sid in PILOT_SCENES),
+                "Accepted pilot history changed")
+        for sid, receipt in event["reviews"].items():
+            self.check_continuation_review(self.scene(state, sid), receipt)
+
+    def check_continuation_origin(self, state):
+        batch = state["parallel_batch"]
+        require(batch["id"] == TEST_03 and "text_continuation" not in batch
+                and state["control"].get("stop_reason") == "parallel_test_partial"
+                and sum(len(s["attempts"]) for s in state["scenes"]) == 8
+                and all(self.scene(state, sid)["status"] == "accepted" for sid in PILOT_SCENES)
+                and all(self.scene(state, sid)["status"] == "pending" for sid in CONTINUATION_SCENES),
+                "Expected the paused Test 03 checkpoint with ten unused assignments")
+        self.terminal_batch(state)
+
+    def activate_text_continuation(self, expected_head):
+        with self.transaction(write=True) as state:
+            head = self.require_checkpoint(state, expected_head)
+            self.check_continuation_origin(state)
+            reviews = {sid: fingerprint(self.root, f"production/editorial/{sid}-continuation-v1-review.json")
+                       for sid in CONTINUATION_SCENES}
+            for sid, receipt in reviews.items():
+                self.check_continuation_review(self.scene(state, sid), receipt)
+                review = strict_json(self.root / receipt["path"])
+                paths = [item["path"] for item in review["inputs"]]
+                require(git(self.root, "ls-tree", "-r", head, "--", *paths)
+                        == git(self.root, "ls-tree", "-r", review["author_commit"], "--", *paths),
+                        "Published input blobs differ from the reviewed author commit")
+            event = {"source_commit": head, "reviews": reviews, "activated_at": self.now()}
+            state["parallel_batch"]["text_continuation"] = event
+            state["control"]["enabled"] = True
+            for key in ("stop_reason", "stop_detail", "stop_source", "paused_at"):
+                state["control"].pop(key, None)
+            return event
+
+    def text_preflight(self, scene, capability_file, continuation=False):
+        _, prompt = text_paths(scene, continuation)
         require(capability_file is not None, "Missing text-only tool evidence")
         evidence = strict_json(Path(capability_file))
         require(evidence.get("access") == "available" and evidence.get("tool") == "image_gen__imagegen"
@@ -1011,7 +1086,7 @@ class Queue:
 
     def worker_preflight(self, state, scene, capability_file):
         if "text_only_pilot" in state["parallel_batch"]:
-            return self.text_preflight(scene, capability_file)
+            return self.text_preflight(scene, capability_file, "text_continuation" in state["parallel_batch"])
         self.reference_cap(scene)
         if state["parallel_batch"]["id"] == TEST_03:
             require(capability_file is not None, "Test 03 requires a current native-tool preflight before proceeding")
@@ -1264,14 +1339,15 @@ class Queue:
             require(min(limits["remaining_total"], limits["remaining_today"], limits["remaining_run"]) > 0,
                     "Generation-call budget exhausted")
             prompt = fingerprint(self.root, prompt_file, "production")
+            extension = state.get("parallel_batch", {}).get("text_continuation")
             if state["control"].get("mode") == "parallel_test":
                 is_pilot = "text_only_pilot" in state["parallel_batch"]
-                require(prompt["path"] == (pilot_paths(scene)[1] if is_pilot else scene["prompt_path"]), "Use the exact assigned prompt")
+                require(prompt["path"] == (text_paths(scene, bool(extension))[1] if is_pilot else scene["prompt_path"]), "Use the exact assigned prompt")
                 self.worker_preflight(state, scene, capability_file)
             else:
                 self.reference_cap(scene)
             pilot = state.get("parallel_batch", {}).get("text_only_pilot")
-            inputs = [fingerprint(self.root, pilot_paths(scene)[0] if pilot else scene["brief_path"])]
+            inputs = [fingerprint(self.root, text_paths(scene, bool(extension))[0] if pilot else scene["brief_path"])]
             if not pilot:
                 inputs += [fingerprint(self.root, path, "assets") for path in scene["reference_paths"]]
             published = self.publication_checker(self.root, state["repository"])
@@ -1280,7 +1356,7 @@ class Queue:
                        "control_snapshot": {"repository": state["repository"], "mode": state["control"].get("mode")},
                        "claim_publication_commit": published, "usage": {"status": "unavailable", "value": None}}
             if pilot:
-                attempt.update(request_mode="new_text_only_v1", editorial_review=pilot["reviews"][scene_id])
+                attempt.update(request_mode="new_text_only_v1", editorial_review=(extension or pilot)["reviews"][scene_id])
             scene["attempts"].append(attempt)
             scene["status"] = "generating"
             self.run(state, run_id)["generation_calls"] += 1
@@ -1484,6 +1560,7 @@ def parser():
     command = commands.add_parser("check-plan")
     command.add_argument("--batch-id", required=True)
     command.add_argument("--plan-file", required=True)
+    commands.add_parser("activate-text-continuation").add_argument("--expected-head", required=True)
     commands.add_parser("activate-text-pilot").add_argument("--expected-head", required=True)
     commands.add_parser("resolve-test02").add_argument("--expected-head", required=True)
     commands.add_parser("release-test03-claim").add_argument("--expected-head", required=True)
@@ -1557,6 +1634,8 @@ def main():
             output = queue.close_batch(arguments.batch_id, arguments.expected_head)
         elif command == "check-plan":
             output = queue.check_plan(arguments.batch_id, arguments.plan_file)
+        elif command == "activate-text-continuation":
+            output = queue.activate_text_continuation(arguments.expected_head)
         elif command == "activate-text-pilot":
             output = queue.activate_text_pilot(arguments.expected_head)
         elif command == "resolve-test02":
