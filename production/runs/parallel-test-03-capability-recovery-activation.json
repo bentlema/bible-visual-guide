@@ -1,0 +1,164 @@
+{
+  "batch": "parallel-test-03",
+  "verified_at_utc": "2026-12-10 06:54:34 UTC",
+  "readback_base": "ce3f926a99123960930ff233507b119c956ff887",
+  "implementation": {
+    "commit": "be18be6c4122ed44e25e364bff15fe87b7dce60c",
+    "tree": "3ab009bf2a1462cb3fee92f128efd307f7cfa1dd",
+    "successful_push_ci": 48490835293,
+    "local_tests_passed": 37,
+    "queue_verified": true,
+    "gallery_rebuilt_and_checked": true,
+    "collection_verified": {
+      "accepted_assets": 195,
+      "recovered_candidates": 5
+    }
+  },
+  "preflight": {
+    "validator_receipt": "production/runs/worker-a-21381f2d-52ec-8323-a80f-344e038b014a.json",
+    "sha256": "a41872779bf876f26732298c70b93aa997088113659a76c518263dbe589b5fb0",
+    "tool": "image_gen__imagegen",
+    "parameter": "referenced_image_paths",
+    "historical_validator_rejected": 6,
+    "historical_validator_upper_bound": 5,
+    "current_declared_local_limit_in_stopped_runs": null,
+    "project_cap": 4,
+    "effective_rule": "Minimum of four and any current lower declared limit. Require verified current ordered local-path permission, exact inputs and transport fixture readback.",
+    "four_reference_success": "Test 01 worker-b-5da1bc60-f3a4-832f-943d-dd2de7a40432 recorded image_gen. Its four inputs and original matched the repository. Its receipt does not establish current tool identity or capacity.",
+    "prior_worker_transport": "Both stopped workers reported data_url fixture readback and zero native calls. New workers must verify their own contracts and transport. Runtime success remains untested."
+  },
+  "accounting": {
+    "queue_blob": "e15641be171fee175c720b038b5c3aaf81a6d8db",
+    "historical_reservations": 6,
+    "accepted_originals": 5,
+    "test03_reservations": 0,
+    "test03_dispatches": 0,
+    "test03_artifacts": 0,
+    "unused_ordered_assignments": {
+      "000004": [
+        "94c7e84919894f64819a3490040c3112",
+        "53ac3d620a7447478e439b0d385c28c5",
+        "7b2c725ac63d498daf8d3805c2ea5942",
+        "27bf68b07b8a4fc79e1a166017de605b",
+        "84deeaf5f9e24f0ca2dc2798ec256be4",
+        "3affe24cd43b4e36bf0612e191f35f09"
+      ],
+      "000005": [
+        "364b55609cd45bf8a2fff222d0479a8b",
+        "e52b9e3a608f4f60a94c2e0a2834cb0e",
+        "e6881a2c4d2b4cfab6d220732d86fbe5",
+        "2184df7f06434e71a94c31240f40692e",
+        "49dcb8516c8f4aa0aa41c38b5a3c9481",
+        "ecb1e8eee9bd426fb15f676b58a56483"
+      ]
+    },
+    "available_calls": 12,
+    "max_total": 18,
+    "max_daily": 18,
+    "max_per_run": 6,
+    "unresolved_attempts": 0,
+    "coordinator_image_calls": 0
+  },
+  "prior_workers": [
+    {
+      "task": "6b19dccb73c08190a5c4f655a10a4de5",
+      "schedule_status": "finished",
+      "enabled": false,
+      "terminal_run": {
+        "id": "cac1e68e-262c-832f-b660-6c9e4446f7e7",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-10T06:15:00Z",
+        "started_at": "2026-12-10T06:13:26.234434Z",
+        "completed_at": "2026-12-10T06:18:26.873024Z",
+        "chat_ref": {
+          "type": "chatgpt",
+          "id": "6180c151-7390-8327-9cb7-a7c4c7b38cb4"
+        }
+      },
+      "receipts_at": "f984796fdbd209d51cc8a161d5bc65e5e84cff2d"
+    },
+    {
+      "task": "6b19dd04b8408190a57e7d6e2403287e",
+      "schedule_status": "finished",
+      "enabled": false,
+      "terminal_run": {
+        "id": "2fb25742-a890-8322-9559-fa6000974db7",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-10T06:15:00Z",
+        "started_at": "2026-12-10T06:18:46.452660Z",
+        "completed_at": "2026-12-10T06:23:16.493890Z",
+        "chat_ref": {
+          "type": "chatgpt",
+          "id": "654f4be9-885c-832e-818c-57b3eabb1002"
+        }
+      },
+      "receipts_at": "ce3f926a99123960930ff233507b119c956ff887"
+    }
+  ],
+  "workers": [
+    {
+      "id": "6b19dccb73c08190a5c4f655a10a4de5",
+      "title": "000004 - Visual Bible - Worker A",
+      "is_enabled": true,
+      "schedule_status": "active",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Boise:20261210T001000\nEND:VEVENT",
+      "next_run_time": "2026-12-10T00:10:00-07:00",
+      "thread_mode": "new_chat",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "low",
+      "prompt": "Read https://github.com/bentlema/bible-visual-guide/blob/main/production/tasks/000004-worker-a.txt on live main and execute that numbered assignment for finite parallel-test-03. Start fresh, verify the exact live repository state, and obey its scope, prerequisites, stop conditions, and evidence requirements. The repository instructions govern this run. Do not create, enable or alter schedules.",
+      "updated_at": "2026-12-10T06:54:02.101039+00:00",
+      "last_run": {
+        "id": "cac1e68e-262c-832f-b660-6c9e4446f7e7",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-10T06:15:00Z",
+        "started_at": "2026-12-10T06:13:26.234434Z",
+        "completed_at": "2026-12-10T06:18:26.873024Z",
+        "chat_ref": {
+          "type": "chatgpt",
+          "id": "6180c151-7390-8327-9cb7-a7c4c7b38cb4"
+        }
+      },
+      "update_result": {
+        "isError": false,
+        "message": "Automation updated."
+      }
+    },
+    {
+      "id": "6b19dd04b8408190a57e7d6e2403287e",
+      "title": "000005 - Visual Bible - Worker B",
+      "is_enabled": true,
+      "schedule_status": "active",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Boise:20261210T001000\nEND:VEVENT",
+      "next_run_time": "2026-12-10T00:10:00-07:00",
+      "thread_mode": "new_chat",
+      "model": "gpt-6.2-sol",
+      "reasoning_effort": "low",
+      "prompt": "Read https://github.com/bentlema/bible-visual-guide/blob/main/production/tasks/000005-worker-b.txt on live main and execute that numbered assignment for finite parallel-test-03. Start fresh, verify the exact live repository state, and obey its scope, prerequisites, stop conditions, and evidence requirements. The repository instructions govern this run. Do not create, enable or alter schedules.",
+      "updated_at": "2026-12-10T06:54:05.499232+00:00",
+      "last_run": {
+        "id": "2fb25742-a890-8322-9559-fa6000974db7",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-10T06:15:00Z",
+        "started_at": "2026-12-10T06:18:46.452660Z",
+        "completed_at": "2026-12-10T06:23:16.493890Z",
+        "chat_ref": {
+          "type": "chatgpt",
+          "id": "654f4be9-885c-832e-818c-57b3eabb1002"
+        }
+      },
+      "update_result": {
+        "isError": false,
+        "message": "Automation updated."
+      }
+    }
+  ],
+  "reviewer": {
+    "id": "6b19dd4a9fb48190a3b0ed8424844ca6",
+    "next_run_time": "2026-12-10T01:46:35-07:00",
+    "schedule": "BEGIN:VEVENT\nDTSTART:20261210T084635Z\nEND:VEVENT",
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "xhigh",
+    "action": "Existing schedule retained. Requires terminal workers and verified new originals."
+  }
+}
