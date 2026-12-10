@@ -1,0 +1,239 @@
+{
+  "task_sequence": "000003",
+  "execution_kind": "background_automation",
+  "coordinator_run": {
+    "task_id": "6b19dc5206308190830b9d8105f9201a",
+    "thread_mode": "new_chat",
+    "id": "e906aeff-2540-8330-b815-2410f11c5221",
+    "recorded_status": "in_progress",
+    "scheduled_for": "2026-12-10T01:42:00Z",
+    "started_at": "2026-12-10T01:39:03.835975Z",
+    "completed_at": null,
+    "chat_ref": null
+  },
+  "recorded_at_utc": "2026-12-10T01:44:41Z",
+  "result": "Assignments published and validated. Workers remain paused and unclaimed.",
+  "source_main": {
+    "commit": "39bde2192a08cf53456d03610e1876ee15ee89fb",
+    "tree": "bb467c9e7e74d25176c0f26d95a557f8f7c8afaf",
+    "push_ci": {
+      "run_id": 48448426622,
+      "job_id": 148818083873,
+      "conclusion": "success",
+      "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48448426622"
+    }
+  },
+  "editorial": {
+    "review_task_sequence": "000006",
+    "review_thread_mode": "new_chat",
+    "re_review_run": {
+      "id": "1fe1a6e9-a2f4-8323-881a-81c2f80d873a",
+      "recorded_status": "completed",
+      "scheduled_for": "2026-12-10T01:23:34Z",
+      "started_at": "2026-12-10T01:21:58.708128Z",
+      "completed_at": "2026-12-10T01:27:30.346684Z",
+      "chat_ref": {
+        "type": "chatgpt",
+        "id": "f31d2f78-505c-832f-8ee9-f6919c96803f"
+      }
+    },
+    "verified_with": "Queue.check_editorial",
+    "decisions": [
+      {
+        "sequence": "VBG-000007",
+        "scene_id": "genesis-006-v013-v017",
+        "decision": "ready",
+        "ordered_inputs_verified": 8,
+        "attestation": {
+          "path": "production/editorial/parallel-test-02-vbg-000007-ready.json",
+          "sha256": "3057c236ce137608528b94cb79cbb84ab639f64186edef6cfeba258522951fd0",
+          "bytes": 1694
+        }
+      },
+      {
+        "sequence": "VBG-000008",
+        "scene_id": "genesis-006-v018-v022",
+        "decision": "ready",
+        "ordered_inputs_verified": 8,
+        "attestation": {
+          "path": "production/editorial/parallel-test-02-vbg-000008-ready.json",
+          "sha256": "d8300336d2fd36d5568f103bc14e94204be8766c9d90e5db0e92ea446e94336f",
+          "bytes": 1662
+        }
+      }
+    ],
+    "review_notes": [
+      "production/editorial/parallel-test-02-review.md",
+      "production/editorial/parallel-test-02-vbg-000007-re-review.md"
+    ]
+  },
+  "publication": {
+    "rollover": {
+      "source_commit": "39bde2192a08cf53456d03610e1876ee15ee89fb",
+      "published_commit": "937a49db7386c3fedd536787bd215e1100d81ae4",
+      "tree": "11357b8d3079d56aba90c02f8990c4454a4e926e",
+      "push_ci": {
+        "run_id": 48450515575,
+        "job_id": 148825231079,
+        "conclusion": "success",
+        "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48450515575"
+      }
+    },
+    "arm_batch": {
+      "source_commit": "937a49db7386c3fedd536787bd215e1100d81ae4",
+      "published_commit": "10b8427fd9211f6c46be32708b83008987ae1669",
+      "tree": "1522a37942de635575870f92136348425d739812",
+      "push_ci": {
+        "run_id": 48450648132,
+        "job_id": 148825679304,
+        "conclusion": "success",
+        "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48450648132"
+      }
+    },
+    "assign_workers": {
+      "source_commit": "10b8427fd9211f6c46be32708b83008987ae1669",
+      "published_commit": "108246168cdcd8ea608fc3cc7f8c8b01c01c9442",
+      "tree": "c9edf348ad360a9bd9fab63696716326c3c32338",
+      "push_ci": {
+        "run_id": 48450786221,
+        "job_id": 148826155706,
+        "conclusion": "success",
+        "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48450786221"
+      }
+    },
+    "final_queue_commit": "108246168cdcd8ea608fc3cc7f8c8b01c01c9442",
+    "force": false
+  },
+  "archive": {
+    "path": "production/queue.json",
+    "source_commit": "39bde2192a08cf53456d03610e1876ee15ee89fb",
+    "control": {
+      "enabled": false,
+      "mode": "parallel_test",
+      "allowed_scene_ids": [
+        "genesis-006-v005-v008",
+        "genesis-006-v009-v012"
+      ],
+      "max_generation_calls_total": 5,
+      "max_generation_calls_per_run": 1,
+      "max_generation_calls_per_day": 5,
+      "daily_timezone": "America/Boise",
+      "stop_after_pilot": false,
+      "owner_direction": "Owner approved a bounded two-worker test after accepting Noah. No more than two new calls, one per worker; pause after test. No recurring production.",
+      "stop_reason": "parallel_test_complete",
+      "paused_at": "2026-12-09T23:49:05+00:00"
+    },
+    "batch": {
+      "id": "parallel-test-01",
+      "workers": [
+        "000004",
+        "000005"
+      ],
+      "baseline_calls": 3,
+      "max_new_calls": 2,
+      "assignments": {
+        "000004": {
+          "id": "a1091e0260d743c29b8ddb83e571aee1",
+          "batch_id": "parallel-test-01",
+          "scene_id": "genesis-006-v005-v008",
+          "run_id": "worker-a-df3753d5-860c-8324-8556-7afda74f7ade",
+          "assigned_at": "2026-12-09T23:09:56+00:00",
+          "source_commit": "91b0023e09d70cf412b50e2a59f8afe1ef95e641"
+        },
+        "000005": {
+          "id": "e6e80fad82ae4237a99b24630f1a07e4",
+          "batch_id": "parallel-test-01",
+          "scene_id": "genesis-006-v009-v012",
+          "run_id": "worker-b-5da1bc60-f3a4-832f-943d-dd2de7a40432",
+          "assigned_at": "2026-12-09T23:09:56+00:00",
+          "source_commit": "91b0023e09d70cf412b50e2a59f8afe1ef95e641"
+        }
+      }
+    }
+  },
+  "assignments": [
+    {
+      "slot": "000004",
+      "sequence": "VBG-000007",
+      "id": "27200881ee0c43138862f59f59b2488c",
+      "batch_id": "parallel-test-02",
+      "scene_id": "genesis-006-v013-v017",
+      "run_id": null,
+      "assigned_at": "2026-12-10T01:43:44+00:00",
+      "source_commit": "10b8427fd9211f6c46be32708b83008987ae1669"
+    },
+    {
+      "slot": "000005",
+      "sequence": "VBG-000008",
+      "id": "5f3c7036a8844d30bf47ce12474003b6",
+      "batch_id": "parallel-test-02",
+      "scene_id": "genesis-006-v018-v022",
+      "run_id": null,
+      "assigned_at": "2026-12-10T01:43:44+00:00",
+      "source_commit": "10b8427fd9211f6c46be32708b83008987ae1669"
+    }
+  ],
+  "workers": [
+    {
+      "id": "6b19dccb73c08190a5c4f655a10a4de5",
+      "title": "000004 - Visual Bible - Worker A",
+      "enabled": false,
+      "status": "paused",
+      "thread_mode": "new_chat",
+      "last_run": "df3753d5-860c-8324-8556-7afda74f7ade",
+      "last_run_status": "completed"
+    },
+    {
+      "id": "6b19dd04b8408190a57e7d6e2403287e",
+      "title": "000005 - Visual Bible - Worker B",
+      "enabled": false,
+      "status": "paused",
+      "thread_mode": "new_chat",
+      "last_run": "5da1bc60-f3a4-832f-943d-dd2de7a40432",
+      "last_run_status": "completed"
+    }
+  ],
+  "queue": {
+    "enabled": true,
+    "batch_id": "parallel-test-02",
+    "blocked_scene": "genesis-006-v001-v004",
+    "unresolved_attempts": 0,
+    "historical_saved_accepted_calls": 5,
+    "new_reserved_attempts": 0,
+    "new_dispatches": 0,
+    "new_claims": 0,
+    "max_new_calls": 2,
+    "max_generation_calls_total": 7,
+    "max_generation_calls_per_day": 7,
+    "max_generation_calls_per_run": 1,
+    "limits": {
+      "reserved_calls_total": 5,
+      "reserved_calls_today": 5,
+      "reserved_calls_run": 0,
+      "remaining_total": 2,
+      "remaining_today": 2,
+      "remaining_run": 1,
+      "day": "2026-12-09",
+      "timezone": "America/Boise"
+    }
+  },
+  "validation": {
+    "exact_clean_full_history_published_checkouts": true,
+    "historical_queue_ledger_and_originals_unchanged": true,
+    "approved_inputs_unchanged": true,
+    "regression_tests_passed": 31,
+    "queue": "valid",
+    "gallery": "current",
+    "collection": {
+      "inherited_accepted_assets_verified": 195,
+      "recovered_candidates_verified": 5,
+      "genesis_primary_scenes": 261,
+      "genesis_verses_covered_once": 1533,
+      "static_remote_resource_requests": 0
+    }
+  },
+  "image_calls_this_run": 0,
+  "worker_launches": 0,
+  "schedule_changes": 0,
+  "scope": "The assignment commit is the final queue transition. This receipt is published separately to record its observed push CI. Coordinator completion time and chat reference were unavailable during this run. No visual acceptance or concurrency finding was made."
+}
