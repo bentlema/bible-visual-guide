@@ -1,0 +1,256 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "run": {
+    "id": "test03-cont-000012-01",
+    "kind": "background_automation",
+    "started_at": "2026-12-10T21:22:33+00:00",
+    "generation_calls": 1,
+    "scene_ids": [
+      "genesis-007-v017-v020"
+    ],
+    "worker": "000004",
+    "assignment_id": "27bf68b07b8a4fc79e1a166017de605b",
+    "batch_id": "parallel-test-03",
+    "usage": {
+      "status": "unavailable",
+      "value": null
+    }
+  },
+  "accounting": {
+    "run_reserved": 1,
+    "batch_reserved": 8,
+    "batch_max_new_calls": 12,
+    "limits": {
+      "reserved_calls_total": 14,
+      "reserved_calls_today": 8,
+      "reserved_calls_run": 1,
+      "remaining_total": 4,
+      "remaining_today": 10,
+      "remaining_run": 0,
+      "day": "2026-12-10",
+      "timezone": "America/Boise"
+    }
+  },
+  "scenes": [
+    {
+      "id": "genesis-007-v017-v020",
+      "status": "needs_reconciliation",
+      "attempts": [
+        {
+          "id": "82c33a24be234582aa5cc740dd78e775",
+          "run_id": "test03-cont-000012-01",
+          "status": "needs_reconciliation",
+          "reserved_at": "2026-12-10T21:26:00+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-007-v017-v020-text-v1.txt",
+            "sha256": "2896203f8164d6204dc92aaafcb3779d0e9795a245068ef64772b94a39373e6c",
+            "bytes": 907
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-007-v017-v020-text-v1.md",
+              "sha256": "4f4c9719cf45698bf38a36a27f405dcdc32db8bd237ac3fb615049b269b9988e",
+              "bytes": 2368
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "parallel_test"
+          },
+          "claim_publication_commit": "29d5d4724c4e3864be1aba3344dd82c60daf2381",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          },
+          "request_mode": "new_text_only_v1",
+          "editorial_review": {
+            "path": "production/editorial/genesis-007-v017-v020-continuation-v1-review.json",
+            "sha256": "08b20577c0d3376840353505ac2a3ee1e82b772b71f495dce08b42ab379f6997",
+            "bytes": 1062
+          },
+          "authorized_at": "2026-12-10T21:28:39+00:00",
+          "dispatch_id": "1ef33c17639a4eabb0e1df3a4c3b6bd3",
+          "reservation_publication_commit": "8c881f384d8351b7368cceaae52d4bdd527b2e50"
+        }
+      ],
+      "artifacts": [],
+      "review": null,
+      "reconciliation": {
+        "reason": "Stopped before the native call. The single verify-dispatch command exited successfully, but this invocation's wrapper rejected the response because it checked fields the CLI does not return. Live main advanced before recovery. Zero native calls, zero returned originals, no replay; reconcile the existing dispatch.",
+        "recorded_at": "2026-12-10T21:32:52+00:00",
+        "run_id": "test03-cont-000012-01"
+      }
+    }
+  ],
+  "continuation": {
+    "eligible": [],
+    "blocked_reason": "reconciliation_required",
+    "next_outside_allowlist": "genesis-006-v001-v004",
+    "limits": {
+      "reserved_calls_total": 14,
+      "reserved_calls_today": 8,
+      "reserved_calls_run": 0,
+      "remaining_total": 4,
+      "remaining_today": 10,
+      "remaining_run": 1,
+      "day": "2026-12-10",
+      "timezone": "America/Boise"
+    }
+  },
+  "reported_at": "2026-12-10T21:35:37+00:00",
+  "schema_version": 1,
+  "batch_id": "parallel-test-03",
+  "worker": "000004",
+  "kind": "background_automation",
+  "scene_id": "genesis-007-v017-v020",
+  "sequence": "VBG-000012",
+  "assignment_id": "27bf68b07b8a4fc79e1a166017de605b",
+  "queue_run_id": "test03-cont-000012-01",
+  "scheduler": {
+    "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+    "run_id": "1c4f1186-49a8-8329-a396-d489bc2ac3dd",
+    "started_at_utc": "2026-12-10T21:32:48.302656Z",
+    "completed_at_utc": null,
+    "status_at_observation": "in_progress"
+  },
+  "activation": {
+    "commit": "c3210c37c2a11024746ca49771246871b7b9cc8a",
+    "push_ci": 48598936805
+  },
+  "resume": {
+    "commit": "14d00ff721c27172c7ad5acaa6669b3cbe995018",
+    "push_ci": 48647535693
+  },
+  "previous_scheduler_run": {
+    "id": "779e047c-a204-8326-a42d-ee3f96eba9b0",
+    "recorded_status": "completed",
+    "completed_at": "2026-12-10T20:05:27.136593Z"
+  },
+  "previous_receipts": [
+    {
+      "path": "production/runs/worker-a-test03-cont-000011-01-779e047c-a204-8326-a42d-ee3f96eba9b0-vbg-000011.json",
+      "bytes": 12206,
+      "sha256": "b01c37cf5c691272965bacda72b69c2166f4ffae9e49521066d6e639c17e87f3"
+    },
+    {
+      "path": "production/runs/worker-a-test03-cont-000011-01-779e047c-a204-8326-a42d-ee3f96eba9b0.json",
+      "bytes": 15676,
+      "sha256": "1fe7169a242888a7ab90a7bbfff62501712c8998dc23e369febe7c7f7666967b"
+    }
+  ],
+  "previous_original": {
+    "path": "assets/originals/genesis-007-v011-v016.png",
+    "sha256": "07613a0a728a3725fe94d90213ea092ddada0e13395357ac133e03f3b49e20cc",
+    "bytes": 4033954,
+    "width": 1672,
+    "height": 941,
+    "git_blob": "a3a86568e02688fb4c9d41f0a6c4101a7d0ce33c"
+  },
+  "editorial_attestation": {
+    "path": "production/editorial/genesis-007-v017-v020-continuation-v1-review.json",
+    "bytes": 1062,
+    "sha256": "08b20577c0d3376840353505ac2a3ee1e82b772b71f495dce08b42ab379f6997"
+  },
+  "reviewed_inputs": [
+    {
+      "path": "production/scenes/genesis-007-v017-v020-text-v1.md",
+      "bytes": 2368,
+      "sha256": "4f4c9719cf45698bf38a36a27f405dcdc32db8bd237ac3fb615049b269b9988e"
+    },
+    {
+      "path": "production/prompts/genesis-007-v017-v020-text-v1.txt",
+      "bytes": 907,
+      "sha256": "2896203f8164d6204dc92aaafcb3779d0e9795a245068ef64772b94a39373e6c"
+    },
+    {
+      "path": "art-direction/scenes/genesis-007-v017-v020/v1.json",
+      "bytes": 4483,
+      "sha256": "2733c5264928024dc474465ed4cc6b45bb88baaefe85e0391d794108348fca88"
+    }
+  ],
+  "prompt_final_byte_hex": "2e",
+  "publication": {
+    "claim": {
+      "commit": "7a214fb8ab93b634037dec13cb77e9ae84305214",
+      "queue_recorded_at_utc": "2026-12-10T21:22:33+00:00",
+      "readback_at_utc": null,
+      "push_ci": 48650645152,
+      "action": "claim-worker"
+    },
+    "reservation": {
+      "commit": "2c4faa25d826fd1984a0dd72194beea97ef212d2",
+      "queue_recorded_at_utc": "2026-12-10T21:26:00+00:00",
+      "readback_at_utc": null,
+      "push_ci": 48651294667,
+      "action": "begin"
+    },
+    "dispatch": {
+      "commit": "be46c6a96be6f3d3acb4c088a8c29c0767ff1afb",
+      "queue_recorded_at_utc": "2026-12-10T21:28:39+00:00",
+      "readback_at_utc": null,
+      "push_ci": 48651803665,
+      "action": "authorize"
+    },
+    "stop": {
+      "commit": "d8921753605176c946aadb34655520aeb9a143ab",
+      "queue_recorded_at_utc": "2026-12-10T21:32:52+00:00",
+      "readback_at_utc": null,
+      "push_ci": 48652595434,
+      "action": "block"
+    }
+  },
+  "observed_live_state": {
+    "head": "2126e596c4258851f43d756fa0f5a7a880222ec6",
+    "observed_at_utc": "2026-12-10T21:35:37.239279+00:00"
+  },
+  "attempt_id": "82c33a24be234582aa5cc740dd78e775",
+  "dispatch_id": "1ef33c17639a4eabb0e1df3a4c3b6bd3",
+  "native_tool": {
+    "tool": "image_gen__imagegen",
+    "observed_calls": 0,
+    "started_at_utc": null,
+    "response_at_utc": null,
+    "provider_usage": null,
+    "provider_call_id": null,
+    "outcome": "no_call"
+  },
+  "original": null,
+  "result_readback": null,
+  "result": "stopped_needs_reconciliation",
+  "stop_reason": "Stopped before the native call. The single verify-dispatch command exited successfully, but this invocation's wrapper rejected the response because it checked fields the CLI does not return. Live main advanced before recovery. Zero native calls, zero returned originals, no replay; reconcile the existing dispatch.",
+  "evidence_scope": "Claim, reservation, dispatch and block were already published when receipt evidence was gathered. The block commit records zero native calls. The queue counts the existing reservation as a generation call. The dispatch was not replayed.",
+  "accounting_at_readback": {
+    "run_reserved": 1,
+    "batch_reserved": 8,
+    "batch_max_new_calls": 12,
+    "limits": {
+      "reserved_calls_total": 14,
+      "reserved_calls_today": 8,
+      "reserved_calls_run": 1,
+      "remaining_total": 4,
+      "remaining_today": 10,
+      "remaining_run": 0,
+      "day": "2026-12-10",
+      "timezone": "America/Boise"
+    }
+  },
+  "untouched_assignments": [
+    {
+      "id": "84deeaf5f9e24f0ca2dc2798ec256be4",
+      "batch_id": "parallel-test-03",
+      "scene_id": "genesis-007-v021-v024",
+      "run_id": null,
+      "assigned_at": "2026-12-10T04:52:14+00:00",
+      "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+    },
+    {
+      "id": "3affe24cd43b4e36bf0612e191f35f09",
+      "batch_id": "parallel-test-03",
+      "scene_id": "genesis-008-v001-v005",
+      "run_id": null,
+      "assigned_at": "2026-12-10T04:52:14+00:00",
+      "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+    }
+  ]
+}
