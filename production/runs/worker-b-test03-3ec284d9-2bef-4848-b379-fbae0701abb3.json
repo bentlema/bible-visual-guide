@@ -1,0 +1,197 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "batch_id": "parallel-test-03",
+  "worker": "000005",
+  "queue_run_id": "worker-b-test03-3ec284d9-2bef-4848-b379-fbae0701abb3",
+  "kind": "background_automation",
+  "scheduler": {
+    "task_id": "6b19dd04b8408190a57e7d6e2403287e",
+    "run_id": "07988050-fd10-8332-b552-4f92a4e50eac",
+    "started_at_utc": "2026-12-10T07:12:34.815766Z",
+    "ended_at_utc": null,
+    "kind": "background_automation"
+  },
+  "source_main": "807fcc5ed63dbf025455fe006b3cdb165cc1cdc7",
+  "live_state_readback": {
+    "commit": "807fcc5ed63dbf025455fe006b3cdb165cc1cdc7",
+    "tree": "3957dc8d2e793444f07f77f1520fb9e6edb9daa5",
+    "queue_blob": "e15641be171fee175c720b038b5c3aaf81a6d8db",
+    "observed_at_utc": "2026-12-10T07:15:30.107405876Z",
+    "clock_source": "GNU date -u",
+    "timezone": "UTC",
+    "precision": "nanosecond representation"
+  },
+  "stop_observed_at_utc": "2026-12-10T07:15:30.920925+00:00",
+  "result": "stopped_before_claim_conflicting_current_tool_instructions",
+  "stop_reason": "The active image_gen__imagegen contract says 'Omit both referenced_image_paths and num_last_images_to_include when generating a brand new image' and assigns referenced_image_paths to edits with local targets. VBG-000015 requires a new illustration from four ordered approved local style and continuity references. The current instructions do not permit that parameter for this request. The pinned five-path historical validator establishes a count bound only.",
+  "native_tool": {
+    "name": "image_gen__imagegen",
+    "access": "blocked_for_this_request",
+    "observed_calls": 0,
+    "current_contract": {
+      "parameter": "referenced_image_paths",
+      "ordered_local_paths_permitted": false,
+      "observation": [
+        "Omit both referenced_image_paths and num_last_images_to_include when generating a brand new image.",
+        "For edits, use referenced_image_paths when every target image has a local file path."
+      ]
+    },
+    "reference_limit": null,
+    "approved_reference_count": 4,
+    "project_cap": 4,
+    "effective_count_cap": 4,
+    "permitted_for_request": false,
+    "historical_receipt": {
+      "path": "production/runs/worker-a-21381f2d-52ec-8323-a80f-344e038b014a.json",
+      "sha256": "a41872779bf876f26732298c70b93aa997088113659a76c518263dbe589b5fb0",
+      "observed_upper_bound": 5,
+      "rejected_reference_count": 6
+    },
+    "original_access": "data_url",
+    "original_transport_contract": "Result exposes image_url and optional output_hint. Image result helper accepts data URLs and does not support HTTP(S) URLs.",
+    "transport_fixture": {
+      "path": "/workspace/scratch/21d5cc48b50b/worker-b-evidence/transport-fixture.png",
+      "reference_path": "assets/originals/genesis-006-v009-v012.png",
+      "bytes": 4146489,
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "readback_same_bytes": true,
+      "method": "Strict base64 data URL decode followed by byte-for-byte file comparison"
+    },
+    "limitation": "Fixture tests local preservation only. No native request made and no current accepted reference count or provider timing measured."
+  },
+  "checked_first_scene": {
+    "passage": "Genesis 8:6\u201312",
+    "pce_text_match": true,
+    "pce_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "editorial_review": {
+      "path": "production/editorial/parallel-test-03-vbg-000015-ready.json",
+      "sha256": "0b3d807169fdc352f21660ea73d7d5961eaab2b37e9de4490e48b26f637f2e74",
+      "bytes": 1993
+    },
+    "reviewed_input_fingerprints": [
+      {
+        "path": "production/scenes/genesis-008-v006-v012.md",
+        "bytes": 2926,
+        "sha256": "eaf54b31667ce9a2e5e0166f91065eaebfcd95a11e2df8f7c253f524c47c6fbf"
+      },
+      {
+        "path": "production/prompts/genesis-008-v006-v012.txt",
+        "bytes": 1371,
+        "sha256": "5a01e3fb4e5f830dc89423e8d60f95518e049be9a8d0ab1bea33ec12de5a111f"
+      },
+      {
+        "path": "assets/originals/genesis-006-v009-v012.png",
+        "bytes": 4146489,
+        "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+      },
+      {
+        "path": "assets/originals/genesis-006-v005-v008.png",
+        "bytes": 3999289,
+        "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b"
+      },
+      {
+        "path": "assets/paintings/genesis-08.jpg",
+        "bytes": 508546,
+        "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91"
+      },
+      {
+        "path": "assets/paintings/genesis-05.jpg",
+        "bytes": 656140,
+        "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258"
+      }
+    ],
+    "reference_pixels_inspected": [
+      "assets/originals/genesis-006-v009-v012.png",
+      "assets/originals/genesis-006-v005-v008.png",
+      "assets/paintings/genesis-08.jpg",
+      "assets/paintings/genesis-05.jpg"
+    ]
+  },
+  "claim": null,
+  "reservation": null,
+  "dispatch": null,
+  "dispatch_verified": null,
+  "tool_start_utc": null,
+  "tool_response_utc": null,
+  "tool_outcome": "not_invoked",
+  "original_preserved_at_utc": null,
+  "result_publication": null,
+  "result_readback": null,
+  "original": {
+    "path": null,
+    "bytes": null,
+    "width": null,
+    "height": null,
+    "sha256": null,
+    "blob": null
+  },
+  "measured_usage": {
+    "credits": null,
+    "tokens": null,
+    "dollars": null
+  },
+  "counters": {
+    "reserved_calls_total": 6,
+    "reserved_calls_today": 0,
+    "reserved_calls_run": 0,
+    "remaining_total": 12,
+    "remaining_today": 18,
+    "remaining_run": 6,
+    "day": "2026-12-10",
+    "timezone": "America/Boise",
+    "worker_reserved": 0,
+    "worker_calls_remaining": 6,
+    "batch_reserved": 0,
+    "batch_remaining": 12
+  },
+  "untouched_assignments": [
+    {
+      "sequence": "VBG-000015",
+      "scene_id": "genesis-008-v006-v012",
+      "assignment_id": "364b55609cd45bf8a2fff222d0479a8b",
+      "status": "pending",
+      "run_id": null
+    },
+    {
+      "sequence": "VBG-000016",
+      "scene_id": "genesis-008-v013-v014",
+      "assignment_id": "e52b9e3a608f4f60a94c2e0a2834cb0e",
+      "status": "pending",
+      "run_id": null
+    },
+    {
+      "sequence": "VBG-000017",
+      "scene_id": "genesis-008-v015-v019",
+      "assignment_id": "e6881a2c4d2b4cfab6d220732d86fbe5",
+      "status": "pending",
+      "run_id": null
+    },
+    {
+      "sequence": "VBG-000018",
+      "scene_id": "genesis-008-v020-v022",
+      "assignment_id": "2184df7f06434e71a94c31240f40692e",
+      "status": "pending",
+      "run_id": null
+    },
+    {
+      "sequence": "VBG-000019",
+      "scene_id": "genesis-009-v001-v007",
+      "assignment_id": "49dcb8516c8f4aa0aa41c38b5a3c9481",
+      "status": "pending",
+      "run_id": null
+    },
+    {
+      "sequence": "VBG-000020",
+      "scene_id": "genesis-009-v008-v011",
+      "assignment_id": "ecb1e8eee9bd426fb15f676b58a56483",
+      "status": "pending",
+      "run_id": null
+    }
+  ],
+  "queue_cli_receipt": {
+    "exit_code": 2,
+    "output": "{\"error\": \"Unknown run; claim work first\", \"generation_authorized\": false}",
+    "reason": "Preflight stop before claim. This invocation has no queue run record."
+  },
+  "scene_receipt": "production/runs/worker-b-test03-3ec284d9-2bef-4848-b379-fbae0701abb3-vbg-000015.json"
+}
