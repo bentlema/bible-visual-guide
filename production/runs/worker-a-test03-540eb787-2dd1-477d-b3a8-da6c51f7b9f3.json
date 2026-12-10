@@ -1,0 +1,159 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "batch_id": "parallel-test-03",
+  "worker": "000004",
+  "queue_run_id": "worker-a-test03-540eb787-2dd1-477d-b3a8-da6c51f7b9f3",
+  "kind": "background_automation",
+  "scheduler": {
+    "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+    "task_id_source": "Published paired recovery activation",
+    "run_id": null,
+    "started_at_utc": null,
+    "ended_at_utc": null
+  },
+  "source_main": "2b97e3dd9065a4dfdfb1ecfe0f6b7aa42cb2c51b",
+  "live_state_readback": {
+    "commit": "2b97e3dd9065a4dfdfb1ecfe0f6b7aa42cb2c51b",
+    "tree": "875144279f35c379232f18f152de1016971e96a2",
+    "observed_at_utc": "2026-12-10T06:16:15.041954+00:00"
+  },
+  "stop_observed_at_utc": "2026-12-10T06:16:15.041954+00:00",
+  "result": "stopped_before_claim_capability_unverified",
+  "stop_reason": "The active image_gen__imagegen contract exposes ordered local referenced_image_paths as an array but gives no supported count for that parameter. Its documented five-image limit applies only to num_last_images_to_include. The approved first scene requires four exact local references. Test 03 requires a directly evidenced local-reference limit before claim and forbids a capacity probe.",
+  "native_tool": {
+    "name": "image_gen__imagegen",
+    "observed_calls": 0,
+    "approved_reference_count": 4,
+    "reference_limit": null,
+    "original_access": "data_url",
+    "fixture_roundtrip_sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+  },
+  "checked_first_scene": {
+    "passage": "Genesis 7:1\u20135",
+    "pce_text_match": true,
+    "reviewed_input_fingerprints": [
+      {
+        "path": "production/scenes/genesis-007-v001-v005.md",
+        "sha256": "945f14bdb87f419fa8b08bdf13510b56a5c5ae9724cdf67eed6392608d4d8f30",
+        "bytes": 2683
+      },
+      {
+        "path": "production/prompts/genesis-007-v001-v005.txt",
+        "sha256": "1650109605fcc2e1396eb60a3201487ab617f6587cb85e644a93915503762767",
+        "bytes": 1401
+      },
+      {
+        "path": "assets/originals/genesis-006-v005-v008.png",
+        "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+        "bytes": 3999289
+      },
+      {
+        "path": "assets/originals/genesis-006-v009-v012.png",
+        "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+        "bytes": 4146489
+      },
+      {
+        "path": "assets/paintings/genesis-06.jpg",
+        "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+        "bytes": 574055
+      },
+      {
+        "path": "assets/paintings/genesis-05.jpg",
+        "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+        "bytes": 656140
+      }
+    ],
+    "reference_pixels_inspected": [
+      "assets/originals/genesis-006-v005-v008.png",
+      "assets/originals/genesis-006-v009-v012.png",
+      "assets/paintings/genesis-06.jpg",
+      "assets/paintings/genesis-05.jpg"
+    ]
+  },
+  "claim": null,
+  "reservation": null,
+  "dispatch": null,
+  "dispatch_verified": null,
+  "tool_start_utc": null,
+  "tool_response_utc": null,
+  "tool_outcome": "not_invoked",
+  "original_preserved_at_utc": null,
+  "result_publication": null,
+  "result_readback": null,
+  "original": {
+    "path": null,
+    "bytes": null,
+    "width": null,
+    "height": null,
+    "sha256": null,
+    "blob": null
+  },
+  "measured_usage": {
+    "credits": null,
+    "tokens": null,
+    "dollars": null
+  },
+  "counters": {
+    "reserved_calls_total": 6,
+    "reserved_calls_today": 6,
+    "reserved_calls_run": 0,
+    "remaining_total": 12,
+    "remaining_today": 12,
+    "remaining_run": 6,
+    "day": "2026-12-09",
+    "timezone": "America/Boise",
+    "worker_reserved": 0,
+    "worker_calls_remaining": 6,
+    "batch_reserved": 0,
+    "batch_remaining": 12
+  },
+  "untouched_assignments": [
+    {
+      "sequence": "VBG-000009",
+      "scene_id": "genesis-007-v001-v005",
+      "assignment_id": "94c7e84919894f64819a3490040c3112",
+      "status": "pending",
+      "run_id": null
+    },
+    {
+      "sequence": "VBG-000010",
+      "scene_id": "genesis-007-v006-v010",
+      "assignment_id": "53ac3d620a7447478e439b0d385c28c5",
+      "status": "pending",
+      "run_id": null
+    },
+    {
+      "sequence": "VBG-000011",
+      "scene_id": "genesis-007-v011-v016",
+      "assignment_id": "7b2c725ac63d498daf8d3805c2ea5942",
+      "status": "pending",
+      "run_id": null
+    },
+    {
+      "sequence": "VBG-000012",
+      "scene_id": "genesis-007-v017-v020",
+      "assignment_id": "27bf68b07b8a4fc79e1a166017de605b",
+      "status": "pending",
+      "run_id": null
+    },
+    {
+      "sequence": "VBG-000013",
+      "scene_id": "genesis-007-v021-v024",
+      "assignment_id": "84deeaf5f9e24f0ca2dc2798ec256be4",
+      "status": "pending",
+      "run_id": null
+    },
+    {
+      "sequence": "VBG-000014",
+      "scene_id": "genesis-008-v001-v005",
+      "assignment_id": "3affe24cd43b4e36bf0612e191f35f09",
+      "status": "pending",
+      "run_id": null
+    }
+  ],
+  "queue_cli_receipt": {
+    "available": false,
+    "exit_code": 2,
+    "diagnostic": "{\"error\": \"Unknown run; claim work first\", \"generation_authorized\": false}"
+  }
+}
