@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "character_id": "shem",
+  "version": 1,
+  "name": "Shem",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 5:32",
+      "Genesis 7:13",
+      "Genesis 9:26",
+      "Genesis 10:21–22",
+      "Genesis 11:10–11"
+    ],
+    "summary": "Son of Noah; 100 years old two years after the Flood, implying approximately 98 around the Flood depending on the event boundary; 500 additional years after Arphaxad.",
+    "source_note": "KJV PCE references; independent exact-source verification pending. Physical attributes not specified by these passages."
+  },
+  "appearance": {
+    "basis": "Artistic proposal; not a scriptural fact.",
+    "design": "Long angular face, high forehead, straight narrow nose, deep-set dark brown eyes, neatly shaped dark wavy beard tapering at chin, dark wavy hair with a high hairline; lean medium-tall build, thoughtful expression.",
+    "wardrobe": "Muted indigo-gray mantle over natural linen tunic."
+  },
+  "life_stages": [
+    {
+      "id": "flood-era",
+      "visual_stage": "Mature young-to-middle adult, visually around 30–40; no fixed age conversion.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 5:32",
+        "Genesis 7:13",
+        "Genesis 9:26",
+        "Genesis 10:21–22",
+        "Genesis 11:10–11"
+      ],
+      "notes": "Apparent range is artistic only; not a literal age conversion."
+    }
+  ],
+  "continuity_notes": "Keep long face, high forehead and tapered beard as hair silvers with later age."
+}

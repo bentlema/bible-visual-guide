@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "character_id": "hams-wife",
+  "version": 1,
+  "name": "Ham's wife",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 6:18",
+      "Genesis 7:7, 13",
+      "Genesis 8:16, 18"
+    ],
+    "summary": "Wife of Ham; unnamed, exact age and ancestry unstated.",
+    "source_note": "KJV PCE references; independent exact-source verification pending. Physical attributes not specified by these passages."
+  },
+  "appearance": {
+    "basis": "Artistic proposal; not a scriptural fact.",
+    "design": "Rounded-square face, full cheeks, softly broad nose, round brown eyes, strong straight eyebrows, dark tightly curled hair visible beneath head covering; shorter, sturdy medium build, neutral confident expression.",
+    "wardrobe": "Muted terracotta woven shawl over natural linen dress."
+  },
+  "life_stages": [
+    {
+      "id": "flood-era",
+      "visual_stage": "Adult woman, visually around 25–35; chronological age unknown.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 6:18",
+        "Genesis 7:7, 13",
+        "Genesis 8:16, 18"
+      ],
+      "notes": "Apparent range is artistic only; not a literal age conversion."
+    }
+  ],
+  "continuity_notes": "Retain rounded-square face, brows and curls with aging."
+}

@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "character_id": "ham",
+  "version": 1,
+  "name": "Ham",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 5:32",
+      "Genesis 7:13",
+      "Genesis 9:18, 22–24",
+      "Genesis 10:6"
+    ],
+    "summary": "Son of Noah and father of Canaan; exact Flood-era age unstated. Do not assign ancestry-based color symbolism or infer character from complexion.",
+    "source_note": "KJV PCE references; independent exact-source verification pending. Physical attributes not specified by these passages."
+  },
+  "appearance": {
+    "basis": "Artistic proposal; not a scriptural fact.",
+    "design": "Broad square face, strong jaw, wide straight nose, deep-set brown eyes, dense straight brows, short tightly curled dark hair and compact full dark beard with rounded outline; broad-shouldered muscular build, neutral focused expression.",
+    "wardrobe": "Muted ochre-brown mantle over undyed linen tunic."
+  },
+  "life_stages": [
+    {
+      "id": "flood-era",
+      "visual_stage": "Mature young-to-middle adult, visually around 30–40; chronological age unknown.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 5:32",
+        "Genesis 7:13",
+        "Genesis 9:18, 22–24",
+        "Genesis 10:6"
+      ],
+      "notes": "Apparent range is artistic only; not a literal age conversion."
+    }
+  ],
+  "continuity_notes": "Retain broad jaw, curl texture and rounded beard as hair silvers; complexion in same natural family range as brothers."
+}

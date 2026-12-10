@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "character_id": "japheth",
+  "version": 1,
+  "name": "Japheth",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 5:32",
+      "Genesis 7:13",
+      "Genesis 9:27",
+      "Genesis 10:2, 21"
+    ],
+    "summary": "Son of Noah; Genesis 10:21 uses the wording 'Japheth the elder' in the KJV; exact Flood-era age unstated.",
+    "source_note": "KJV PCE references; independent exact-source verification pending. Physical attributes not specified by these passages."
+  },
+  "appearance": {
+    "basis": "Artistic proposal; not a scriptural fact.",
+    "design": "Oval-oblong face, distinct slightly aquiline nose, prominent cheekbones, brown eyes, gently angled brows, thick dark loosely curled shoulder-length hair, medium-length divided-looking beard without braids; tallest of brothers as an artistic distinction, wiry broad-backed build, calm expression.",
+    "wardrobe": "Muted moss-green mantle over natural linen tunic."
+  },
+  "life_stages": [
+    {
+      "id": "flood-era",
+      "visual_stage": "Mature young-to-middle adult, visually around 35–45; chronological age unknown.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 5:32",
+        "Genesis 7:13",
+        "Genesis 9:27",
+        "Genesis 10:2, 21"
+      ],
+      "notes": "Apparent range is artistic only; not a literal age conversion."
+    }
+  ],
+  "continuity_notes": "Retain oblong face, aquiline nose and loose curls as hair silvers."
+}
