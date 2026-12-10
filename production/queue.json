@@ -607,9 +607,68 @@
         "sha256": "3057c236ce137608528b94cb79cbb84ab639f64186edef6cfeba258522951fd0",
         "bytes": 1694
       },
-      "status": "claimed",
+      "status": "generating",
       "ready_for_generation": true,
-      "attempts": [],
+      "attempts": [
+        {
+          "id": "5a90b5397e6448a5acb41d8c03c6db90",
+          "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a",
+          "status": "reserved",
+          "reserved_at": "2026-12-10T01:59:24+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-006-v013-v017.txt",
+            "sha256": "0d8d37dd312f0649121de1c47c8bdffbb2fc03c6c1a220fe7afd58a439905119",
+            "bytes": 1639
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-006-v013-v017.md",
+              "sha256": "2b4ab563d6912b8ede2ad5d2e371a1499a999a11ff9cf1c28dc0f65bcf26a5ec",
+              "bytes": 3627
+            },
+            {
+              "path": "assets/paintings/genesis-01.jpg",
+              "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+              "bytes": 588479
+            },
+            {
+              "path": "assets/paintings/genesis-03.jpg",
+              "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+              "bytes": 629691
+            },
+            {
+              "path": "assets/paintings/genesis-05.jpg",
+              "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+              "bytes": 656140
+            },
+            {
+              "path": "assets/paintings/exodus-03.jpg",
+              "sha256": "fe80281e7f6213973acc7302a1d689d846a4d83790e9b7de4e598995eb4114ee",
+              "bytes": 525071
+            },
+            {
+              "path": "assets/originals/genesis-006-v005-v008.png",
+              "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+              "bytes": 3999289
+            },
+            {
+              "path": "assets/originals/genesis-006-v009-v012.png",
+              "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+              "bytes": 4146489
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "parallel_test"
+          },
+          "claim_publication_commit": "362e0f03dffba96326ec170bc068d8e3e2139580",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          }
+        }
+      ],
       "artifacts": [],
       "review": null,
       "claim": {
@@ -728,7 +787,7 @@
       "id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a",
       "kind": "background_automation",
       "started_at": "2026-12-10T01:59:05+00:00",
-      "generation_calls": 0,
+      "generation_calls": 1,
       "scene_ids": [
         "genesis-006-v013-v017"
       ],
