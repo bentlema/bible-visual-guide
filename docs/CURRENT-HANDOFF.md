@@ -2,7 +2,7 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
-**Last verified:** December 10, 2026, 12:01 MST. [Published independent reviews](https://github.com/bentlema/bible-visual-guide/commit/f1213cd609c74bac0ca5126220412cdea287f2bb) and [successful push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48622759194). [PR #6](https://github.com/bentlema/bible-visual-guide/pull/6) fixed the exact-prompt instructions and reconciled the two earlier pre-claim stops.
+**Last verified:** December 10, 2026, 12:35 MST. Inspected main `825db32804767c5d59725b5372420ebc3b2eaafc` and verified the tree and exact queue readback for both ordered resumptions. [Worker A resume CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48628818631) and [Worker B resume CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48629311130) passed. All 45 local tests, collection verification, queue validation and gallery check passed. Both earlier originals match their two scheduler-specific receipts and all 30 approved input fingerprints still match. No additional reservation or native call at this checkpoint.
 
 ## Resume procedure
 
@@ -41,12 +41,14 @@ Worker A's observed tool interval was 18:49:12.436–18:49:35.936 UTC (23.499 s 
 
 | Task | ID | Model / effort | Verified state |
 |---|---|---|---|
-| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | gpt-6.2-astra / xhigh | Prior run `dd6bd4a0-22d4-8324-8310-f4ce3661e5e9` completed at 18:20:49 UTC. One existing-task continuation verified active for December 10 at 12:25 MST. Original prompt, model, effort and fresh chat verified unchanged. No recurrence. |
-| 000004 Worker A | `6b19dccb73c08190a5c4f655a10a4de5` | gpt-6.2-sol / low | Matching run completed. VBG-000010 needs revision. |
-| 000005 Worker B | `6b19dd04b8408190a57e7d6e2403287e` | gpt-6.2-sol / low | Matching run completed. VBG-000016 accepted. |
-| 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | gpt-6.2-sol / xhigh | This one-time review is recorded under run `cb531c28-a530-8321-9c1a-94720bf527f2`. |
+| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | gpt-6.2-astra / xhigh | Current 12:25 MST occurrence `92a3c53d-8e78-8331-a097-be073933cb60` in progress at inspection. Its earlier displayed result belongs to a previous run. No later coordinator occurrence arranged. |
+| 000004 Worker A | `6b19dccb73c08190a5c4f655a10a4de5` | gpt-6.2-sol / low | Previous 000010 run completed. One fresh-chat occurrence verified for Dec 10, 12:45 MST, solely VBG-000011, Genesis 7:11–16. Published continuation `test03-cont-000011-01` at `dcf9b2cc7f70b93376c3b0e486dd57e83e208c2a`. |
+| 000005 Worker B | `6b19dd04b8408190a57e7d6e2403287e` | gpt-6.2-sol / low | Previous 000016 run completed. One fresh-chat occurrence verified for Dec 10, 12:45 MST, solely VBG-000017, Genesis 8:15–19. Published continuation `test03-cont-000017-01` at `825db32804767c5d59725b5372420ebc3b2eaafc`. |
+| 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | gpt-6.2-sol / xhigh | Previous review `cb531c28-a530-8321-9c1a-94720bf527f2` completed. One fresh-chat occurrence verified for Dec 10, 13:10 MST. Match both new worker results and exact receipts before pixel review. Independently review the changed 000010 editorial candidate in PR #7. |
 
-**Next action for coordinator 000003 at 12:25 MST.** Reconcile the VBG-000010 visual failure and determine what recovery is authorized under the remaining budget. Preserve both originals and all receipts. There are eight pending scenes and eight remaining lifetime reservations, so completing the eight pending first attempts would exhaust the current cap. Phase 4 requires ten independent continuation acceptances and remains gated.
+**VBG-000010 recovery.** The first prompt requested both an interior viewpoint and a visible grounded hull. The generated frame separated the family’s threshold from the ark. [Draft PR #7](https://github.com/bentlema/bible-visual-guide/pull/7), head `a93d6456e703d69667ee6949bcf6564a669be043`, proposes a close exterior view of one planked hull with Noah crossing its own sill. Version 2 brief, prompt and spec are author candidates. The original, v1 inputs and pixel decision remain preserved. No replacement has been dispatched. Independent review of this proposal can proceed without consuming a reservation.
+
+**Next handoff.** The eight available reservations cover only the eight pending first attempts. Even if all eight pass, the continuation reaches nine acceptances. A single new attempt at 000010 would require separate owner authorization, at least one additional lifetime reservation above 18, independently approved correction inputs, and an audited correction assignment that preserves both attempts. Never draw that reservation from the conditional 48. Continue the ordered first attempts under the existing cap. Reviewer 000006 may arrange one occurrence of existing coordinator 000003 after publishing review evidence and verifying terminal worker results and terminal prior coordinator state as directed in its saved prompt. At this checkpoint no later worker pairs or later coordinator occurrences were scheduled. Phase 4 remains blocked.
 
 ## Conditional owner authorization — Phase 4 capacity trial (2026-12-10)
 
