@@ -12,3 +12,5 @@ The worker may use the connected GitHub plugin when a checkout can read the repo
 8. Fetch and verify the published tree and relevant files. Synchronize the local checkout to the actual remote commit. Keep a divergent local draft intact and use a fresh checkout when necessary.
 
 The Python helper only exports local Git objects. It does not authenticate, publish, call image generation, or change repository state. Never place API keys or credentials in its payloads or this repository.
+
+For every queue mutation, run `python3 scripts/build_gallery.py` before publication. Include any generated `index.html` change in the same commit as the queue change. Run the full queue regression suite, queue validation, `python3 scripts/build_gallery.py --check`, and collection verification before updating main. Verify push CI for that exact head before the next transition.
