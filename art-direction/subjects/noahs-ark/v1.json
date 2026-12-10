@@ -1,0 +1,24 @@
+{
+  "schema_version": 1,
+  "subject_id": "noahs-ark",
+  "version": 1,
+  "name": "Noah's ark",
+  "scripture_refs": [
+    "Genesis 6:14–16",
+    "Genesis 7:1",
+    "Genesis 8:6"
+  ],
+  "scriptural_dimensions_cubits": {
+    "length": 300,
+    "breadth": 50,
+    "height": 30
+  },
+  "visual_design": "Long, massive high-sided enclosed wooden structure; completed hull in warm honey-brown close-laid longitudinal planks, high blunt end, low enclosed roofline; substantial squared interior uprights, plain window.",
+  "basis": "visual interpretation from approved text-v1 pilot prompts; exterior form, wood color and joinery details are artistic choices",
+  "exclusions": [
+    "masts",
+    "sails",
+    "added superstructure"
+  ],
+  "stage_notes": "Before the rain show completed structure on dry ground; later show receding water only where appropriate. Do not impose staging from other scenes."
+}
