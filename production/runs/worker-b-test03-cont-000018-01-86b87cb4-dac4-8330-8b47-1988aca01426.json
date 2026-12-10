@@ -1,0 +1,480 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "worker": "000005",
+  "kind": "background_automation",
+  "batch_id": "parallel-test-03",
+  "queue_run_id": "test03-cont-000018-01",
+  "assignment_id": "2184df7f06434e71a94c31240f40692e",
+  "scheduler": {
+    "task_id": "6b19dd04b8408190a57e7d6e2403287e",
+    "run_id": "86b87cb4-dac4-8330-8b47-1988aca01426",
+    "started_at_utc": "2026-12-10T21:18:16.016699Z",
+    "ended_at_utc": null
+  },
+  "scene": {
+    "id": "genesis-008-v020-v022",
+    "sequence": "VBG-000018",
+    "status": "generated"
+  },
+  "source_main": "339d83b4264449f2505de256d9d484a588bc5b60",
+  "verified_resume_commit": "9998a4a0aa3c6fd924fd04af7523753fe0b43df7",
+  "verified_activation_commit": "c3210c37c2a11024746ca49771246871b7b9cc8a",
+  "exact_prompt_rule_commit": "7666ddf44b9258f9802f688707a88ab3c84e9be4",
+  "prior_terminal_scheduler_run_id": "aaf4c1c2-7848-832d-a315-804c5c1d736e",
+  "prior_receipts": [
+    {
+      "path": "production/runs/worker-b-test03-cont-000017-01-aaf4c1c2-7848-832d-a315-804c5c1d736e-vbg-000017.json",
+      "bytes": 10859,
+      "sha256": "86aca027c8afdb4a592c242b6ddab2e3ea555a58c375f18eeb55e1aa567bf996"
+    },
+    {
+      "path": "production/runs/worker-b-test03-cont-000017-01-aaf4c1c2-7848-832d-a315-804c5c1d736e.json",
+      "bytes": 14751,
+      "sha256": "357c8ebc554379bd8ac40a56cf7104acb91cb1b3e72adc0c72a7ed3bfbd766cd"
+    }
+  ],
+  "prior_original": {
+    "path": "assets/originals/genesis-008-v015-v019.png",
+    "blob": "e92866e064984a305b7db8fa5e97ec2b2a3a3689",
+    "bytes": 3800006,
+    "sha256": "0dc983756eef1ec7d09f40e586ad83d771c68677479e6c4f7e2e41e6b67d4ac1",
+    "width": 1672,
+    "height": 941,
+    "mime_type": "image/png"
+  },
+  "reviewed_inputs": [
+    {
+      "path": "production/scenes/genesis-008-v020-v022-text-v1.md",
+      "bytes": 2489,
+      "sha256": "fd4b8110c679c4b82756e949b41dbb52f273ae0a28d6c9cb8c2bec25b4d73890"
+    },
+    {
+      "path": "production/prompts/genesis-008-v020-v022-text-v1.txt",
+      "bytes": 885,
+      "sha256": "eb00f647cdf51a425be88941d7f9711e5a986f8227bfc31ab7d0f83a7bd2c127"
+    },
+    {
+      "path": "art-direction/scenes/genesis-008-v020-v022/v1.json",
+      "bytes": 4831,
+      "sha256": "6f2c8348281c8f7810d9c6e2ccb4eecb1fa06cbd7b223113e646bebbf0fb2951"
+    }
+  ],
+  "editorial_attestation": {
+    "path": "production/editorial/genesis-008-v020-v022-continuation-v1-review.json",
+    "sha256": "67b52354649fa8fb5e320fdd42c0023b65dc110d048525c48a47d0f555e250c6",
+    "bytes": 1022
+  },
+  "preflight": {
+    "external_staging_write_and_read_verified": true,
+    "prompt_final_byte_hex": "2e",
+    "prompt_ends_with_lf": false
+  },
+  "claim": {
+    "commit": "2cf25c6f61d8a5fc9f17b78d02ddc0b6d06f1e60",
+    "base": "339d83b4264449f2505de256d9d484a588bc5b60",
+    "readback_head": "2cf25c6f61d8a5fc9f17b78d02ddc0b6d06f1e60",
+    "operation_observed_utc": "2026-12-10T21:21:39.194Z",
+    "ref_response_utc": "2026-12-10T21:21:43.743Z",
+    "readback_observed_utc": "2026-12-10T21:21:56.520Z",
+    "cli": {
+      "run_id": "test03-cont-000018-01",
+      "claimed": [
+        "genesis-008-v020-v022"
+      ],
+      "assignment_id": "2184df7f06434e71a94c31240f40692e",
+      "instruction": "Publish the claim before beginning its one attempt."
+    },
+    "tries": [
+      {
+        "n": 1,
+        "base": "339d83b4264449f2505de256d9d484a588bc5b60",
+        "draft": "29f1a488c50294f54c8f4c70725f52604daeeae4",
+        "paths": [
+          {
+            "path": "production/queue.json",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "0e576dcad70bd2bb172305da3ae909d712c64380",
+            "bytes": 99215
+          }
+        ],
+        "commit": "2cf25c6f61d8a5fc9f17b78d02ddc0b6d06f1e60",
+        "response": {
+          "success": true
+        },
+        "ref_response_utc": "2026-12-10T21:21:43.743Z",
+        "decision": {
+          "try": 1,
+          "action": "published_read_back",
+          "live_head": "2cf25c6f61d8a5fc9f17b78d02ddc0b6d06f1e60",
+          "generation_authorized": false
+        },
+        "readback_observed_utc": "2026-12-10T21:21:56.520Z"
+      }
+    ],
+    "ci": {
+      "id": 48650465137,
+      "conclusion": "success",
+      "observed_at_utc": "2026-12-10T21:24:01.796Z"
+    }
+  },
+  "reservation": {
+    "commit": "29d5d4724c4e3864be1aba3344dd82c60daf2381",
+    "base": "7a214fb8ab93b634037dec13cb77e9ae84305214",
+    "readback_head": "29d5d4724c4e3864be1aba3344dd82c60daf2381",
+    "operation_observed_utc": "2026-12-10T21:24:19.691Z",
+    "ref_response_utc": "2026-12-10T21:24:24.605Z",
+    "readback_observed_utc": "2026-12-10T21:24:35.830Z",
+    "cli": {
+      "scene_id": "genesis-008-v020-v022",
+      "attempt_id": "af9552d303914d248c5cf220923fa081",
+      "budget_reserved": true,
+      "next_action": "Commit and publish the attempt, then authorize. Do not call the image tool before authorize succeeds."
+    },
+    "tries": [
+      {
+        "n": 1,
+        "base": "7a214fb8ab93b634037dec13cb77e9ae84305214",
+        "draft": "b8eff1e10ad2ab12b66b0952c53e7e99bd6449d4",
+        "paths": [
+          {
+            "path": "production/queue.json",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "e2c3d0dc6658b921da75880860c05c184a88df0c",
+            "bytes": 101305
+          }
+        ],
+        "commit": "29d5d4724c4e3864be1aba3344dd82c60daf2381",
+        "response": {
+          "success": true
+        },
+        "ref_response_utc": "2026-12-10T21:24:24.605Z",
+        "decision": {
+          "try": 1,
+          "action": "published_read_back",
+          "live_head": "29d5d4724c4e3864be1aba3344dd82c60daf2381",
+          "generation_authorized": false
+        },
+        "readback_observed_utc": "2026-12-10T21:24:35.830Z"
+      }
+    ],
+    "ci": {
+      "id": 48650969127,
+      "conclusion": "success",
+      "observed_at_utc": "2026-12-10T21:26:28.691Z"
+    }
+  },
+  "dispatch": {
+    "commit": "8c881f384d8351b7368cceaae52d4bdd527b2e50",
+    "base": "2c4faa25d826fd1984a0dd72194beea97ef212d2",
+    "readback_head": "8c881f384d8351b7368cceaae52d4bdd527b2e50",
+    "operation_observed_utc": "2026-12-10T21:26:43.604Z",
+    "ref_response_utc": "2026-12-10T21:26:48.482Z",
+    "readback_observed_utc": "2026-12-10T21:27:01.929Z",
+    "cli": {
+      "dispatch_recorded": true,
+      "generation_authorized": false,
+      "scene_id": "genesis-008-v020-v022",
+      "attempt_id": "af9552d303914d248c5cf220923fa081",
+      "dispatch_id": "5efb5623174340ce9fa9154118653a00",
+      "run_id": "test03-cont-000018-01",
+      "reservation_publication_commit": "2c4faa25d826fd1984a0dd72194beea97ef212d2",
+      "prompt": {
+        "path": "production/prompts/genesis-008-v020-v022-text-v1.txt",
+        "sha256": "eb00f647cdf51a425be88941d7f9711e5a986f8227bfc31ab7d0f83a7bd2c127",
+        "bytes": 885
+      },
+      "instruction": "Commit and publish this one-time dispatch marker, then verify-publication. Only this uninterrupted worker may make one native image call. If interrupted, reconcile; never dispatch again."
+    },
+    "tries": [
+      {
+        "n": 1,
+        "base": "2c4faa25d826fd1984a0dd72194beea97ef212d2",
+        "draft": "a6f749c0973da37121de22f72591de958e8482b1",
+        "paths": [
+          {
+            "path": "production/queue.json",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "3f0a4f867284f5e1a76f029c4cb572c223562f29",
+            "bytes": 102858
+          }
+        ],
+        "commit": "8c881f384d8351b7368cceaae52d4bdd527b2e50",
+        "response": {
+          "success": true
+        },
+        "ref_response_utc": "2026-12-10T21:26:48.482Z",
+        "decision": {
+          "try": 1,
+          "action": "published_read_back",
+          "live_head": "8c881f384d8351b7368cceaae52d4bdd527b2e50",
+          "generation_authorized": false
+        },
+        "readback_observed_utc": "2026-12-10T21:27:01.929Z"
+      }
+    ],
+    "ci": {
+      "id": 48651420537,
+      "conclusion": "success",
+      "observed_at_utc": "2026-12-10T21:29:07.470Z"
+    }
+  },
+  "dispatch_readback": {
+    "publication_verified": true,
+    "published_commit": "be46c6a96be6f3d3acb4c088a8c29c0767ff1afb",
+    "dispatch_id": "5efb5623174340ce9fa9154118653a00",
+    "scene_id": "genesis-008-v020-v022",
+    "run_id": "test03-cont-000018-01",
+    "instruction": "Only the uninterrupted worker that just published this intent may make its one call; never replay it.",
+    "observed_at_utc": "2026-12-10T21:29:22.824Z"
+  },
+  "native_tool": {
+    "name": "image_gen__imagegen",
+    "mode": "new_image",
+    "parameters": [
+      "prompt",
+      "transparent_background"
+    ],
+    "transparent_background": false,
+    "original_access": "data_url",
+    "observed_calls": 1
+  },
+  "clock": {
+    "source": "JavaScript Date.toISOString",
+    "precision": "milliseconds",
+    "timezone": "UTC"
+  },
+  "tool_start_utc": "2026-12-10T21:29:22.903Z",
+  "tool_response_utc": "2026-12-10T21:29:42.476Z",
+  "tool_elapsed_seconds": 19.573,
+  "provider_request_id": null,
+  "measured_usage": null,
+  "tool_outcome": "returned_original",
+  "original": {
+    "path": "assets/originals/genesis-008-v020-v022.png",
+    "blob": "d40eaa28c9298cc8dcd6421399dd7ade3ba18e17",
+    "bytes": 3362637,
+    "sha256": "103515ec219f88803f48135ed8595588570a18894d3b3ecad232c0afd4f1ff14",
+    "width": 1672,
+    "height": 941,
+    "mime_type": "image/png"
+  },
+  "original_preserved_at_utc": "2026-12-10T21:29:43.655Z",
+  "artwork_result_publication": {
+    "commit": "73bafe7d923e7caca4ff273834069be99d1b9564",
+    "base": "be46c6a96be6f3d3acb4c088a8c29c0767ff1afb",
+    "readback_head": "73bafe7d923e7caca4ff273834069be99d1b9564",
+    "operation_observed_utc": "2026-12-10T21:29:59.501Z",
+    "ref_response_utc": "2026-12-10T21:30:09.288Z",
+    "readback_observed_utc": "2026-12-10T21:30:20.703Z",
+    "cli": {
+      "scene_id": "genesis-008-v020-v022",
+      "artifact": {
+        "path": "assets/originals/genesis-008-v020-v022.png",
+        "sha256": "103515ec219f88803f48135ed8595588570a18894d3b3ecad232c0afd4f1ff14",
+        "bytes": 3362637,
+        "mime_type": "image/png",
+        "width": 1672,
+        "height": 941,
+        "role": "generated_original",
+        "attempt_id": "af9552d303914d248c5cf220923fa081",
+        "saved_at": "2026-12-10T21:29:59+00:00"
+      },
+      "next_action": "Publish the saved original and queue, then obtain an actual visual review."
+    },
+    "tries": [
+      {
+        "n": 1,
+        "base": "be46c6a96be6f3d3acb4c088a8c29c0767ff1afb",
+        "draft": "62bdf70d7283e367c4bbc7c49a662e81defa1803",
+        "paths": [
+          {
+            "path": "assets/originals/genesis-008-v020-v022.png",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "d40eaa28c9298cc8dcd6421399dd7ade3ba18e17",
+            "bytes": 3362637
+          },
+          {
+            "path": "index.html",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "e5249e9a759eb011bdd0e24ddf813d0d9edc554f",
+            "bytes": 184799
+          },
+          {
+            "path": "production/queue.json",
+            "mode": "100644",
+            "type": "blob",
+            "sha": "585101239104d24265851805028e859f53efeae4",
+            "bytes": 103553
+          }
+        ],
+        "commit": "73bafe7d923e7caca4ff273834069be99d1b9564",
+        "response": {
+          "success": true
+        },
+        "ref_response_utc": "2026-12-10T21:30:09.288Z",
+        "decision": {
+          "try": 1,
+          "action": "published_read_back",
+          "live_head": "73bafe7d923e7caca4ff273834069be99d1b9564",
+          "generation_authorized": false
+        },
+        "readback_observed_utc": "2026-12-10T21:30:20.703Z"
+      }
+    ],
+    "ci": {
+      "id": 48652046663,
+      "conclusion": "success",
+      "observed_at_utc": "2026-12-10T21:32:01.387Z"
+    }
+  },
+  "original_readback": {
+    "path": "assets/originals/genesis-008-v020-v022.png",
+    "blob": "d40eaa28c9298cc8dcd6421399dd7ade3ba18e17",
+    "bytes": 3362637,
+    "sha256": "103515ec219f88803f48135ed8595588570a18894d3b3ecad232c0afd4f1ff14",
+    "width": 1672,
+    "height": 941,
+    "mime_type": "image/png",
+    "commit": "c9dc40c52cec5e3c6f43a84de0824e1b7f903b23",
+    "observed_at_utc": "2026-12-10T21:32:11.570Z"
+  },
+  "reconciliation_publication": null,
+  "result": "generated_pending_independent_review",
+  "stop_reason": "Completed the sole authorized scene.",
+  "call_accounting": {
+    "run_reserved": 1,
+    "batch_reserved": 8,
+    "batch_max_new_calls": 12,
+    "limits": {
+      "reserved_calls_total": 14,
+      "reserved_calls_today": 8,
+      "reserved_calls_run": 1,
+      "remaining_total": 4,
+      "remaining_today": 10,
+      "remaining_run": 0,
+      "day": "2026-12-10",
+      "timezone": "America/Boise"
+    }
+  },
+  "untouched_later_worker_assignments": [
+    "genesis-009-v001-v007",
+    "genesis-009-v008-v011"
+  ],
+  "scene_receipt_path": "production/runs/worker-b-test03-cont-000018-01-86b87cb4-dac4-8330-8b47-1988aca01426-vbg-000018.json",
+  "queue_cli_receipt": {
+    "repository": "bentlema/bible-visual-guide",
+    "run": {
+      "id": "test03-cont-000018-01",
+      "kind": "background_automation",
+      "started_at": "2026-12-10T21:21:38+00:00",
+      "generation_calls": 1,
+      "scene_ids": [
+        "genesis-008-v020-v022"
+      ],
+      "worker": "000005",
+      "assignment_id": "2184df7f06434e71a94c31240f40692e",
+      "batch_id": "parallel-test-03",
+      "usage": {
+        "status": "unavailable",
+        "value": null
+      }
+    },
+    "accounting": {
+      "run_reserved": 1,
+      "batch_reserved": 8,
+      "batch_max_new_calls": 12,
+      "limits": {
+        "reserved_calls_total": 14,
+        "reserved_calls_today": 8,
+        "reserved_calls_run": 1,
+        "remaining_total": 4,
+        "remaining_today": 10,
+        "remaining_run": 0,
+        "day": "2026-12-10",
+        "timezone": "America/Boise"
+      }
+    },
+    "scenes": [
+      {
+        "id": "genesis-008-v020-v022",
+        "status": "generated",
+        "attempts": [
+          {
+            "id": "af9552d303914d248c5cf220923fa081",
+            "run_id": "test03-cont-000018-01",
+            "status": "saved",
+            "reserved_at": "2026-12-10T21:24:19+00:00",
+            "tool": "image_gen",
+            "prompt": {
+              "path": "production/prompts/genesis-008-v020-v022-text-v1.txt",
+              "sha256": "eb00f647cdf51a425be88941d7f9711e5a986f8227bfc31ab7d0f83a7bd2c127",
+              "bytes": 885
+            },
+            "inputs": [
+              {
+                "path": "production/scenes/genesis-008-v020-v022-text-v1.md",
+                "sha256": "fd4b8110c679c4b82756e949b41dbb52f273ae0a28d6c9cb8c2bec25b4d73890",
+                "bytes": 2489
+              }
+            ],
+            "control_snapshot": {
+              "repository": "bentlema/bible-visual-guide",
+              "mode": "parallel_test"
+            },
+            "claim_publication_commit": "7a214fb8ab93b634037dec13cb77e9ae84305214",
+            "usage": {
+              "status": "unavailable",
+              "value": null
+            },
+            "request_mode": "new_text_only_v1",
+            "editorial_review": {
+              "path": "production/editorial/genesis-008-v020-v022-continuation-v1-review.json",
+              "sha256": "67b52354649fa8fb5e320fdd42c0023b65dc110d048525c48a47d0f555e250c6",
+              "bytes": 1022
+            },
+            "authorized_at": "2026-12-10T21:26:39+00:00",
+            "dispatch_id": "5efb5623174340ce9fa9154118653a00",
+            "reservation_publication_commit": "2c4faa25d826fd1984a0dd72194beea97ef212d2",
+            "saved_at": "2026-12-10T21:29:59+00:00"
+          }
+        ],
+        "artifacts": [
+          {
+            "path": "assets/originals/genesis-008-v020-v022.png",
+            "sha256": "103515ec219f88803f48135ed8595588570a18894d3b3ecad232c0afd4f1ff14",
+            "bytes": 3362637,
+            "mime_type": "image/png",
+            "width": 1672,
+            "height": 941,
+            "role": "generated_original",
+            "attempt_id": "af9552d303914d248c5cf220923fa081",
+            "saved_at": "2026-12-10T21:29:59+00:00"
+          }
+        ],
+        "review": null,
+        "reconciliation": null
+      }
+    ],
+    "continuation": {
+      "eligible": [],
+      "blocked_reason": "no_pending_scene_in_allowlist",
+      "next_outside_allowlist": "genesis-006-v001-v004",
+      "limits": {
+        "reserved_calls_total": 14,
+        "reserved_calls_today": 8,
+        "reserved_calls_run": 0,
+        "remaining_total": 4,
+        "remaining_today": 10,
+        "remaining_run": 1,
+        "day": "2026-12-10",
+        "timezone": "America/Boise"
+      }
+    },
+    "reported_at": "2026-12-10T21:32:11+00:00"
+  }
+}
