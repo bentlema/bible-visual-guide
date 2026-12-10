@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-013-v001-v004",
+  "production_sequence": "VBG-000040",
+  "version": 1,
+  "passage": "Genesis 13:1–4",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Look over Abram's hands at the familiar earlier stone altar as he returns from Egypt and calls on the LORD.",
+  "biblical_facts": "Return from Egypt to the earlier altar.",
+  "artistic_staging": "Look over Abram's hands at the familiar earlier stone altar as he returns from Egypt and calls on the LORD. Folded tent cloth lies nearby, a suggestion of riches on the farther path; make the altar and return the focus, not the later forked trail.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Look over Abram's hands at the familiar earlier stone altar as he returns from Egypt and calls on the LORD."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 13:1–4",
+  "composition": "Look over Abram's hands at the familiar earlier stone altar as he returns from Egypt and calls on the LORD. Folded tent cloth lies nearby, a suggestion of riches on the farther path; make the altar and return the focus, not the later forked trail.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Look over Abram's hands at the familiar earlier stone altar as he returns from Egypt and calls on the LORD. Folded tent cloth lies nearby, a suggestion of riches on the farther path; make the altar and return the focus, not the later forked trail. Abram: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Mature, capable traveler, silver at temples. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-013-v001-v004-text-v1.md",
+    "bytes": 1263,
+    "sha256": "f4a5d42f24d15c26668d1f3a852aea7aebac8f4ed283527265ec71e66e51f89e"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-013-v001-v004-text-v1.txt",
+    "bytes": 809,
+    "sha256": "d77b4e6fdc360f991b7faa10738a220b417016117c158345e0877a075c443034"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-13.jpg",
+      "bytes": 579214,
+      "sha256": "15be220201bd08ba9fe7f025da015c37bd13f47315bebf78121c87c3eba71462"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

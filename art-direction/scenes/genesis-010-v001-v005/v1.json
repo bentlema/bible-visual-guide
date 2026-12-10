@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-010-v001-v005",
+  "production_sequence": "VBG-000025",
+  "version": 1,
+  "passage": "Genesis 10:1–5",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Frame several small households along a shore from low among their work, a close basket of cord and a farther landing suggesting the isles.",
+  "biblical_facts": "Japheth's descendants and their lands.",
+  "artistic_staging": "Frame several small households along a shore from low among their work, a close basket of cord and a farther landing suggesting the isles. Distinct families occupy different depths; no flags, modern boundaries, language symbols or purported ethnic portraits.",
+  "cast": [],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    }
+  ],
+  "setting": "Genesis 10:1–5",
+  "composition": "Frame several small households along a shore from low among their work, a close basket of cord and a farther landing suggesting the isles. Distinct families occupy different depths; no flags, modern boundaries, language symbols or purported ethnic portraits.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Frame several small households along a shore from low among their work, a close basket of cord and a farther landing suggesting the isles. Distinct families occupy different depths; no flags, modern boundaries, language symbols or purported ethnic portraits. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-010-v001-v005-text-v1.md",
+    "bytes": 1225,
+    "sha256": "c81ea2101471f11c9195314055398963ff12ba8a26522410bb6b01f884461779"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-010-v001-v005-text-v1.txt",
+    "bytes": 627,
+    "sha256": "30d8004339f65f5f301b1224f80c07cdbb805f9b7ff46e72b88479233a1e0560"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-10.jpg",
+      "bytes": 689088,
+      "sha256": "8ca154d85069f6055ec51f68c663b48efadadf80b5c99930f43263452e390fc0"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

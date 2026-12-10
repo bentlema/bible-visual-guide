@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-015-v007-v011",
+  "production_sequence": "VBG-000052",
+  "version": 1,
+  "passage": "Genesis 15:7–11",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Choose Abram driving descending fowls away, one arm extended, the space between the laid-out offerings beyond his body.",
+  "biblical_facts": "The land promise and preparation of the covenant ceremony.",
+  "artistic_staging": "Choose Abram driving descending fowls away, one arm extended, the space between the laid-out offerings beyond his body. Keep their forms small and non-graphic; birds used for the offering remain whole and separate from the descending scavengers.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Choose Abram driving descending fowls away, one arm extended, the space between the laid-out offerings beyond his body."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 15:7–11",
+  "composition": "Choose Abram driving descending fowls away, one arm extended, the space between the laid-out offerings beyond his body. Keep their forms small and non-graphic; birds used for the offering remain whole and separate from the descending scavengers.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Choose Abram driving descending fowls away, one arm extended, the space between the laid-out offerings beyond his body. Keep their forms small and non-graphic; birds used for the offering remain whole and separate from the descending scavengers. Abram: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Mature, capable traveler, silver at temples. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-015-v007-v011-text-v1.md",
+    "bytes": 1428,
+    "sha256": "8f75bb10db67b148cb0e265fc3b33c71fe29211745adab990796220ee1dd06a3"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-015-v007-v011-text-v1.txt",
+    "bytes": 807,
+    "sha256": "38b43a173b59078f0a285c4a2034cb6a0b806b70808facfc35efc945aedfa515"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-15.jpg",
+      "bytes": 549813,
+      "sha256": "3be006c48f47247ac34f658fdcb7ed88392c2724d62d0cee3d6cf928d86e362a"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

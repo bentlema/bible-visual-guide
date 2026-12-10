@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-010-v015-v020",
+  "production_sequence": "VBG-000027",
+  "version": 1,
+  "passage": "Genesis 10:15–20",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Show a Canaanite family paused where low coastal ground gives way to inland hills, with a second habitation barely visible.",
+  "biblical_facts": "Canaanite peoples and their territory.",
+  "artistic_staging": "Show a Canaanite family paused where low coastal ground gives way to inland hills, with a second habitation barely visible. View the land through their eyes; do not draw national frontiers, city labels or a comprehensive map.",
+  "cast": [],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    }
+  ],
+  "setting": "Genesis 10:15–20",
+  "composition": "Show a Canaanite family paused where low coastal ground gives way to inland hills, with a second habitation barely visible. View the land through their eyes; do not draw national frontiers, city labels or a comprehensive map.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Show a Canaanite family paused where low coastal ground gives way to inland hills, with a second habitation barely visible. View the land through their eyes; do not draw national frontiers, city labels or a comprehensive map. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-010-v015-v020-text-v1.md",
+    "bytes": 1282,
+    "sha256": "38c0cf238fb3ccd84a0617fc58718725093f53d6014a9a1439fcaa549143eec1"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-010-v015-v020-text-v1.txt",
+    "bytes": 594,
+    "sha256": "77fc369a3957d5138fbb035116d80a91d710873026cb86c235686c99319228e3"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-10.jpg",
+      "bytes": 689088,
+      "sha256": "8ca154d85069f6055ec51f68c663b48efadadf80b5c99930f43263452e390fc0"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

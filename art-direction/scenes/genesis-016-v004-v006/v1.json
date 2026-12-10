@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-016-v004-v006",
+  "production_sequence": "VBG-000056",
+  "version": 1,
+  "passage": "Genesis 16:4–6",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Show Hagar in flight at the edge of the camp, looking along the wilderness way with the tents receding.",
+  "biblical_facts": "Pregnancy, contempt, harsh treatment, and flight.",
+  "artistic_staging": "Show Hagar in flight at the edge of the camp, looking along the wilderness way with the tents receding. A troubled pregnant adult, she moves under her own strength. Do not depict physical abuse, its manner, or her later meeting at the fountain here.",
+  "cast": [
+    {
+      "character_id": "hagar",
+      "profile": "art-direction/characters/hagar/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Show Hagar in flight at the edge of the camp, looking along the wilderness way with the tents receding."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/hagar/v1.json",
+      "bytes": 680,
+      "sha256": "f93c92c851e196de9860107dc1a451634eefb33c75a3284590d2df15dc8450c9"
+    }
+  ],
+  "setting": "Genesis 16:4–6",
+  "composition": "Show Hagar in flight at the edge of the camp, looking along the wilderness way with the tents receding. A troubled pregnant adult, she moves under her own strength. Do not depict physical abuse, its manner, or her later meeting at the fountain here.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Show Hagar in flight at the edge of the camp, looking along the wilderness way with the tents receding. A troubled pregnant adult, she moves under her own strength. Do not depict physical abuse, its manner, or her later meeting at the fountain here. Hagar: Dark eyes, softly squared jaw, plain blue-gray headcloth and undyed sand-colored dress. Adult woman of childbearing age; exact age unspecified. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-016-v004-v006-text-v1.md",
+    "bytes": 1279,
+    "sha256": "9013ae0a7f98aed4e67062265106d39732f1ce08893285d43fcc50ee6dccd28f"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-016-v004-v006-text-v1.txt",
+    "bytes": 769,
+    "sha256": "005d5101f450797407f97cde852bca5b6de7392720065e179a971cff0d2c1c8a"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-16.jpg",
+      "bytes": 554227,
+      "sha256": "5c226c0d1c87bfe5460ae77e7c198c3a13fa999eb373e5b0868dd2017c6337a4"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

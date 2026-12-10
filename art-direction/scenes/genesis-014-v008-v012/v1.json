@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-014-v008-v012",
+  "production_sequence": "VBG-000046",
+  "version": 1,
+  "passage": "Genesis 14:8–12",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Place Lot among carried household goods and living captives being led away after the defeat.",
+  "biblical_facts": "Defeat in the vale of Siddim and Lot's capture.",
+  "artistic_staging": "Place Lot among carried household goods and living captives being led away after the defeat. Dark bitumen-rich ground recalls Siddim at a distance; keep his immediate predicament legible without wounds or dramatized torture.",
+  "cast": [
+    {
+      "character_id": "lot",
+      "profile": "art-direction/characters/lot/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Place Lot among carried household goods and living captives being led away after the defeat."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/lot/v1.json",
+      "bytes": 726,
+      "sha256": "ca0c2329a1dcfe46556d0182c0d982564076bc120afe909109a3da7e2b63c3c6"
+    }
+  ],
+  "setting": "Genesis 14:8–12",
+  "composition": "Place Lot among carried household goods and living captives being led away after the defeat. Dark bitumen-rich ground recalls Siddim at a distance; keep his immediate predicament legible without wounds or dramatized torture.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Place Lot among carried household goods and living captives being led away after the defeat. Dark bitumen-rich ground recalls Siddim at a distance; keep his immediate predicament legible without wounds or dramatized torture. Lot: Lean face, short dark beard and a muted olive overwrap. Adult nephew of Abram; exact age unspecified. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-014-v008-v012-text-v1.md",
+    "bytes": 1452,
+    "sha256": "8009e1dec9678a075a8592dc67acf103d4403402cfbe0cce94f0ecbc59997248"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-014-v008-v012-text-v1.txt",
+    "bytes": 700,
+    "sha256": "9f468e8a126bbb3a873ff248a9a841fb061b4ad9b5032e110a9b93cdd218f026"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-14.jpg",
+      "bytes": 551746,
+      "sha256": "62febe3706899ff0887a0c12b8c4636c07d0e37474371c8c364740f950691636"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

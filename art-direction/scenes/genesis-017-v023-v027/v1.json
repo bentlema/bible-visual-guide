@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-017-v023-v027",
+  "production_sequence": "VBG-000065",
+  "version": 1,
+  "passage": "Genesis 17:23–27",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Use the household gathering on that same day: adult retainers approach Abraham, with thirteen-year-old Ishmael at his side.",
+  "biblical_facts": "Abraham promptly circumcises his household.",
+  "artistic_staging": "Use the household gathering on that same day: adult retainers approach Abraham, with thirteen-year-old Ishmael at his side. All figures are fully clothed. Evoke the household's obedience through assembly, without showing a procedure, equipment or exposed skin.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": {
+        "years": 99
+      },
+      "apparent_age_years": null,
+      "action": "Use the household gathering on that same day: adult retainers approach Abraham, with thirteen-year-old Ishmael at his side."
+    },
+    {
+      "character_id": "ishmael",
+      "profile": "art-direction/characters/ishmael/v1.json",
+      "life_stage": "adolescent",
+      "chronological_age_years": {
+        "years": 13
+      },
+      "apparent_age_years": null,
+      "action": "Use the household gathering on that same day: adult retainers approach Abraham, with thirteen-year-old Ishmael at his side."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    },
+    {
+      "path": "art-direction/characters/ishmael/v1.json",
+      "bytes": 952,
+      "sha256": "122ff8e225e87140d2f27dffb2b22a8a8d6b49df4c4d3e1a678f1c2b0e624e0f"
+    }
+  ],
+  "setting": "Genesis 17:23–27",
+  "composition": "Use the household gathering on that same day: adult retainers approach Abraham, with thirteen-year-old Ishmael at his side. All figures are fully clothed. Evoke the household's obedience through assembly, without showing a procedure, equipment or exposed skin.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Use the household gathering on that same day: adult retainers approach Abraham, with thirteen-year-old Ishmael at his side. All figures are fully clothed. Evoke the household's obedience through assembly, without showing a procedure, equipment or exposed skin. Abram: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Ishmael: Brown eyes, dark hair where visible. Thirteen-year-old boy with youthful face, slender build and plain ochre tunic. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-017-v023-v027-text-v1.md",
+    "bytes": 1659,
+    "sha256": "a4a13d0f8799da9586d9732056ed1fe90255a2b8a4862da5280eb7ad826a92ef"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-017-v023-v027-text-v1.txt",
+    "bytes": 977,
+    "sha256": "ddca836728731ed50b1d6ee407971ef1abc3700ecfdb6faa4ca09dddc83acdc2"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-17.jpg",
+      "bytes": 586517,
+      "sha256": "364765b38c046b405ff097ec27e29167e16bb29031d83ce2e2408d3337c01f88"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

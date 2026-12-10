@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-018-v001-v008",
+  "production_sequence": "VBG-000066",
+  "version": 1,
+  "passage": "Genesis 18:1–8",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "View the meal from beside Abraham standing under the tree, as three travelers sit and receive the food he has brought.",
+  "biblical_facts": "The LORD appears at Mamre; Abraham welcomes three visitors.",
+  "artistic_staging": "View the meal from beside Abraham standing under the tree, as three travelers sit and receive the food he has brought. Composition centers on his attentive service rather than their distant approach or a tabletop still life. Treat the visitors as ordinary travelers without identifying divine likenesses.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "View the meal from beside Abraham standing under the tree, as three travelers sit and receive the food he has brought."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 18:1–8",
+  "composition": "View the meal from beside Abraham standing under the tree, as three travelers sit and receive the food he has brought. Composition centers on his attentive service rather than their distant approach or a tabletop still life. Treat the visitors as ordinary travelers without identifying divine likenesses.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. View the meal from beside Abraham standing under the tree, as three travelers sit and receive the food he has brought. Composition centers on his attentive service rather than their distant approach or a tabletop still life. Treat the visitors as ordinary travelers without identifying divine likenesses. Abram: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-018-v001-v008-text-v1.md",
+    "bytes": 2062,
+    "sha256": "985dd3f17886e121d89a76658454c508a06f474be651f339681245932d305c37"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-018-v001-v008-text-v1.txt",
+    "bytes": 896,
+    "sha256": "53cedd2be6cb5c393f9c5979d7cdf1f7dd7351e7789a78c6bb576b3e8f1daa6a"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-18.jpg",
+      "bytes": 561829,
+      "sha256": "bf4601b683063520821dceb8efd441be7c48ec83ac1cff1e30178b57caaac855"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

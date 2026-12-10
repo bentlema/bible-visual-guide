@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-009-v018-v023",
+  "production_sequence": "VBG-000022",
+  "version": 1,
+  "passage": "Genesis 9:18–23",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "At the dim tent flap two adult brothers step backwards together carrying a broad garment on their shoulders.",
+  "biblical_facts": "Noah's vineyard, exposure, and his sons' responses.",
+  "artistic_staging": "At the dim tent flap two adult brothers step backwards together carrying a broad garment on their shoulders. Show a glimpse of their father's covered feet; keep the interior otherwise hidden. A few vines beyond the tent place the household in its new occupation.",
+  "cast": [
+    {
+      "character_id": "noah",
+      "profile": "art-direction/characters/noah/v1.json",
+      "life_stage": null,
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At the dim tent flap two adult brothers step backwards together carrying a broad garment on their shoulders."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/noah/v1.json",
+      "bytes": 2154,
+      "sha256": "de2614f1b90253d3e119a819a35993a4321e19c759a2040c68b6061ede233532"
+    }
+  ],
+  "setting": "Genesis 9:18–23",
+  "composition": "At the dim tent flap two adult brothers step backwards together carrying a broad garment on their shoulders. Show a glimpse of their father's covered feet; keep the interior otherwise hidden. A few vines beyond the tent place the household in its new occupation.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At the dim tent flap two adult brothers step backwards together carrying a broad garment on their shoulders. Show a glimpse of their father's covered feet; keep the interior otherwise hidden. A few vines beyond the tent place the household in its new occupation. Noah has a weathered warm-brown face, a prominent nose, a full silver-gray beard, sand-colored headcloth and a rust-brown fringed mantle over a buff tunic where visible. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-009-v018-v023-text-v1.md",
+    "bytes": 1524,
+    "sha256": "bcddbb877b214f63aca5e9746e344e93eeb74982b3bc252780a62df3afb10bef"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-009-v018-v023-text-v1.txt",
+    "bytes": 801,
+    "sha256": "6d7b29059586baa37469e6c48eca8b6a06f1c0473220579327d0dd0e05fb95e6"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-09.jpg",
+      "bytes": 534233,
+      "sha256": "1a49305d22d48178a593380815a103df398f68079d82ff79dc6777f4b9863073"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

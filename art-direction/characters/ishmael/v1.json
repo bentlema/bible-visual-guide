@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "character_id": "ishmael",
+  "version": 1,
+  "name": "Ishmael",
+  "status": "proposed_for_independent_editorial_review",
+  "biblical_identity": {
+    "references": [
+      "Genesis 16:11, 15–16",
+      "17:25"
+    ]
+  },
+  "appearance": {
+    "design": "Brown eyes, dark hair where visible.",
+    "basis": "Artistic continuity choices, not physical attributes specified by the passage."
+  },
+  "life_stages": [
+    {
+      "id": "newborn",
+      "visual_stage": "Newborn infant with natural newborn proportions, wrapped in plain linen.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 16:11, 15–16",
+        "17:25"
+      ]
+    },
+    {
+      "id": "adolescent",
+      "visual_stage": "Thirteen-year-old boy with youthful face, slender build and plain ochre tunic.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 16:11, 15–16",
+        "17:25"
+      ]
+    }
+  ]
+}

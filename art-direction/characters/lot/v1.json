@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "character_id": "lot",
+  "version": 1,
+  "name": "Lot",
+  "status": "proposed_for_independent_editorial_review",
+  "biblical_identity": {
+    "references": [
+      "Genesis 11:27, 31",
+      "12:4",
+      "13:5",
+      "14:12"
+    ]
+  },
+  "appearance": {
+    "design": "Lean face, short dark beard and a muted olive overwrap.",
+    "basis": "Artistic continuity choices, not physical attributes specified by the passage."
+  },
+  "life_stages": [
+    {
+      "id": "adult",
+      "visual_stage": "Adult nephew of Abram; exact age unspecified.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 11:27, 31",
+        "12:4",
+        "13:5",
+        "14:12"
+      ]
+    }
+  ]
+}
