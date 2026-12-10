@@ -1563,7 +1563,108 @@
     ],
     "baseline_calls": 6,
     "max_new_calls": 12,
-    "assignments": {},
+    "assignments": {
+      "000004": [
+        {
+          "id": "94c7e84919894f64819a3490040c3112",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-007-v001-v005",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        },
+        {
+          "id": "53ac3d620a7447478e439b0d385c28c5",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-007-v006-v010",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        },
+        {
+          "id": "7b2c725ac63d498daf8d3805c2ea5942",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-007-v011-v016",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        },
+        {
+          "id": "27bf68b07b8a4fc79e1a166017de605b",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-007-v017-v020",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        },
+        {
+          "id": "84deeaf5f9e24f0ca2dc2798ec256be4",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-007-v021-v024",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        },
+        {
+          "id": "3affe24cd43b4e36bf0612e191f35f09",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-008-v001-v005",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        }
+      ],
+      "000005": [
+        {
+          "id": "385813f1d8064556aa9d58267b0ef02d",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-008-v006-v012",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        },
+        {
+          "id": "e52b9e3a608f4f60a94c2e0a2834cb0e",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-008-v013-v014",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        },
+        {
+          "id": "e6881a2c4d2b4cfab6d220732d86fbe5",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-008-v015-v019",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        },
+        {
+          "id": "2184df7f06434e71a94c31240f40692e",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-008-v020-v022",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        },
+        {
+          "id": "49dcb8516c8f4aa0aa41c38b5a3c9481",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-009-v001-v007",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        },
+        {
+          "id": "ecb1e8eee9bd426fb15f676b58a56483",
+          "batch_id": "parallel-test-03",
+          "scene_id": "genesis-009-v008-v011",
+          "run_id": null,
+          "assigned_at": "2026-12-10T04:52:14+00:00",
+          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+        }
+      ]
+    },
     "armed_from": "50d066389060fef5137c3b2ec72b06653b2e9992",
     "armed_at": "2026-12-10T04:50:11+00:00"
   },
