@@ -1134,18 +1134,11 @@
         "sha256": "0b3d807169fdc352f21660ea73d7d5961eaab2b37e9de4490e48b26f637f2e74",
         "bytes": 1993
       },
-      "status": "claimed",
+      "status": "pending",
       "ready_for_generation": true,
       "attempts": [],
       "artifacts": [],
-      "review": null,
-      "claim": {
-        "run_id": "worker-b-4509f3b4dd7b43829cb42538e6db4c0d",
-        "worker": "000005",
-        "assignment_id": "385813f1d8064556aa9d58267b0ef02d",
-        "claimed_at": "2026-12-10T05:14:09+00:00",
-        "assignment_publication_commit": "ac547cf5e6497d565ddc972500b899494c45c3b3"
-      }
+      "review": null
     },
     {
       "id": "genesis-008-v013-v014",
@@ -1639,12 +1632,12 @@
       ],
       "000005": [
         {
-          "id": "385813f1d8064556aa9d58267b0ef02d",
+          "id": "364b55609cd45bf8a2fff222d0479a8b",
           "batch_id": "parallel-test-03",
           "scene_id": "genesis-008-v006-v012",
-          "run_id": "worker-b-4509f3b4dd7b43829cb42538e6db4c0d",
-          "assigned_at": "2026-12-10T04:52:14+00:00",
-          "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+          "run_id": null,
+          "assigned_at": "2026-12-10T05:34:35+00:00",
+          "source_commit": "3cc0ac7c38ba4bc804345187a8a5980636090a36"
         },
         {
           "id": "e52b9e3a608f4f60a94c2e0a2834cb0e",
@@ -1689,7 +1682,48 @@
       ]
     },
     "armed_from": "50d066389060fef5137c3b2ec72b06653b2e9992",
-    "armed_at": "2026-12-10T04:50:11+00:00"
+    "armed_at": "2026-12-10T04:50:11+00:00",
+    "claim_release": {
+      "source_commit": "3cc0ac7c38ba4bc804345187a8a5980636090a36",
+      "assignment": {
+        "id": "385813f1d8064556aa9d58267b0ef02d",
+        "batch_id": "parallel-test-03",
+        "scene_id": "genesis-008-v006-v012",
+        "run_id": "worker-b-4509f3b4dd7b43829cb42538e6db4c0d",
+        "assigned_at": "2026-12-10T04:52:14+00:00",
+        "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
+      },
+      "claim": {
+        "run_id": "worker-b-4509f3b4dd7b43829cb42538e6db4c0d",
+        "worker": "000005",
+        "assignment_id": "385813f1d8064556aa9d58267b0ef02d",
+        "claimed_at": "2026-12-10T05:14:09+00:00",
+        "assignment_publication_commit": "ac547cf5e6497d565ddc972500b899494c45c3b3"
+      },
+      "run": {
+        "id": "worker-b-4509f3b4dd7b43829cb42538e6db4c0d",
+        "kind": "background_automation",
+        "started_at": "2026-12-10T05:14:09+00:00",
+        "generation_calls": 0,
+        "scene_ids": [
+          "genesis-008-v006-v012"
+        ],
+        "worker": "000005",
+        "assignment_id": "385813f1d8064556aa9d58267b0ef02d",
+        "batch_id": "parallel-test-03",
+        "usage": {
+          "status": "unavailable",
+          "value": null
+        }
+      },
+      "replacement_id": "364b55609cd45bf8a2fff222d0479a8b",
+      "evidence": {
+        "production/runs/parallel-test-03-conflict-evidence.json": "72c31a86c47dfd15095f4f048b77bde3b5a80ea4b3d52540854acdf0e67368fe",
+        "production/runs/worker-b-4509f3b4dd7b43829cb42538e6db4c0d-vbg-000015.json": "81e691415f42c60d38db08e54304a8a801439883f361cc5115fa4fbee47fb29a",
+        "production/runs/worker-b-4509f3b4dd7b43829cb42538e6db4c0d.json": "f3475d540623624194ebeb396f8c9161654309841a466c00699ebddb752ee945"
+      },
+      "budget_refunded": false
+    }
   },
   "archived_batches": [
     {
