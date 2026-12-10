@@ -1,0 +1,129 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "batch_id": "parallel-test-03",
+  "pilot_version": 1,
+  "worker": "000005",
+  "queue_run_id": "worker-b-test03-text-v1-1732eb4e-e89a-4b76-95f8-3af6fdd1cd5a",
+  "kind": "background_automation",
+  "scheduler": {
+    "task_id": "6b19dd04b8408190a57e7d6e2403287e",
+    "run_id": "792cf9b2-fd28-832c-8e8e-50ee83486811",
+    "started_at_utc": "2026-12-10T13:49:14.883413Z",
+    "ended_at_utc": null
+  },
+  "source_main": "c07ebefa8f04b9e5b0d88d8f6e6ed00742e17e1c",
+  "editorial_attestation": {
+    "path": "production/editorial/genesis-008-v006-v012-text-v1-review.json",
+    "sha256": "ab8968875821bdfde8db609774b0c60558f72cf7667ad583dc17a6a3b40aa541",
+    "bytes": 2938
+  },
+  "assignment_id": "364b55609cd45bf8a2fff222d0479a8b",
+  "claim": {
+    "run_id": "worker-b-test03-text-v1-1732eb4e-e89a-4b76-95f8-3af6fdd1cd5a",
+    "claimed": [
+      "genesis-008-v006-v012"
+    ],
+    "assignment_id": "364b55609cd45bf8a2fff222d0479a8b",
+    "instruction": "Publish the claim before beginning its one attempt."
+  },
+  "claim_publication": "c5bea1066f08be2fab578b8073c4d549850475b6",
+  "reservation": {
+    "scene_id": "genesis-008-v006-v012",
+    "attempt_id": "a1cf113429f44160852f503c4125d662",
+    "budget_reserved": true,
+    "next_action": "Commit and publish the attempt, then authorize. Do not call the image tool before authorize succeeds."
+  },
+  "reservation_publication": "05a269f3bb5151028e387b1396d48ef7070386b8",
+  "dispatch": {
+    "dispatch_recorded": true,
+    "generation_authorized": false,
+    "scene_id": "genesis-008-v006-v012",
+    "attempt_id": "a1cf113429f44160852f503c4125d662",
+    "dispatch_id": "6d3ed0f430f74970bae1d427c8a19164",
+    "run_id": "worker-b-test03-text-v1-1732eb4e-e89a-4b76-95f8-3af6fdd1cd5a",
+    "reservation_publication_commit": "62ed28b743483777865491c859b4b46d4b5ae322",
+    "prompt": {
+      "path": "production/prompts/genesis-008-v006-v012-text-v1.txt",
+      "sha256": "17a36926d196ef95e3b3974d698e037d20a55a557757b2a236b5d247f1f46128",
+      "bytes": 1505
+    },
+    "instruction": "Commit and publish this one-time dispatch marker, then verify-publication. Only this uninterrupted worker may make one native image call. If interrupted, reconcile; never dispatch again."
+  },
+  "dispatch_publication": "ea24b0f64972c7a6aac61036f66e75e13a0a8f16",
+  "dispatch_verified": {
+    "publication_verified": true,
+    "published_commit": "7d0ea94b288217ceb4b1212ba99d043246fe9f00",
+    "dispatch_id": "6d3ed0f430f74970bae1d427c8a19164",
+    "scene_id": "genesis-008-v006-v012",
+    "run_id": "worker-b-test03-text-v1-1732eb4e-e89a-4b76-95f8-3af6fdd1cd5a",
+    "instruction": "Only the uninterrupted worker that just published this intent may make its one call; never replay it."
+  },
+  "native_tool": {
+    "name": "image_gen__imagegen",
+    "mode": "new_image",
+    "parameters": [
+      "prompt",
+      "transparent_background"
+    ],
+    "transparent_background": false,
+    "prompt_sha256": "17a36926d196ef95e3b3974d698e037d20a55a557757b2a236b5d247f1f46128",
+    "declared_original_access": "data_url",
+    "transport_fixture_sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+    "observed_calls": 1,
+    "actual_original_access": "data_url"
+  },
+  "tool_start_utc": "2026-12-10 13:56:23 UTC",
+  "tool_response_utc": "2026-12-10 13:56:45 UTC",
+  "tool_outcome": "returned_original",
+  "original_preserved_at_utc": "2026-12-10 13:56:46 UTC",
+  "original": {
+    "mime_type": "image/png",
+    "width": 1672,
+    "height": 941,
+    "sha256": "c2165171f0e9e359f23305bf74712d4431ed486f9b3da8496582f663e77c103c",
+    "bytes": 3425996,
+    "ext": "png",
+    "path": "assets/originals/genesis-008-v006-v012.png",
+    "blob": "406cf111621e04cb4c0db04847612babd9719cbe"
+  },
+  "measured_usage": {
+    "credits": null,
+    "tokens": null,
+    "dollars": null
+  },
+  "provider_request_id": null,
+  "result": "generated_pending_independent_review",
+  "stop_reason": null,
+  "result_publication": "17a0ebf858cb711e2ad22fc6b0952f5dcd33d69e",
+  "result_readback": "17a0ebf858cb711e2ad22fc6b0952f5dcd33d69e",
+  "reconciliation_publication": null,
+  "verified_ci": [
+    {
+      "commit": "c5bea1066f08be2fab578b8073c4d549850475b6",
+      "id": 48561009208,
+      "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48561009208"
+    },
+    {
+      "commit": "05a269f3bb5151028e387b1396d48ef7070386b8",
+      "id": 48561316376,
+      "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48561316376"
+    },
+    {
+      "commit": "ea24b0f64972c7a6aac61036f66e75e13a0a8f16",
+      "id": 48561616149,
+      "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48561616149"
+    },
+    {
+      "commit": "17a0ebf858cb711e2ad22fc6b0952f5dcd33d69e",
+      "id": 48562093154,
+      "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48562093154"
+    }
+  ],
+  "scene": {
+    "scene_id": "genesis-008-v006-v012",
+    "sequence": "VBG-000015",
+    "assignment_id": "364b55609cd45bf8a2fff222d0479a8b",
+    "status": "generated"
+  },
+  "queue_checkpoint_before_receipts": "17a0ebf858cb711e2ad22fc6b0952f5dcd33d69e"
+}
