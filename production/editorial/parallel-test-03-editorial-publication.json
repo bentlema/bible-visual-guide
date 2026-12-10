@@ -1,0 +1,85 @@
+{
+  "batch_id": "parallel-test-03",
+  "phase": "pre_generation_editorial",
+  "task": {
+    "repository_sequence": "000006",
+    "task_id": "6b19dd4a9fb48190a3b0ed8424844ca6",
+    "run_id": "63273cbc-0f4c-832c-8097-796358bf7b5b",
+    "scheduled_for_utc": "2026-12-10T03:16:14Z",
+    "started_at_utc": "2026-12-10T03:14:38.681026Z"
+  },
+  "verified_at_utc": "2026-12-10T03:21:22.101582+00:00",
+  "baseline": {
+    "commit": "b64d0157373ef0614e5e1487661c56c1921bb7f4",
+    "tree": "a4b754ede136366fb11ef37d5d0ca24e86f2db69",
+    "full_history_commit_count": 72,
+    "clean": true,
+    "push_ci": {
+      "run_id": 48458741096,
+      "conclusion": "success"
+    },
+    "queue_blob": "2c4808168e1121dfc742e3352de9d25febf847c9"
+  },
+  "review_receipt": {
+    "path": "production/editorial/parallel-test-03-editorial-review.json",
+    "sha256": "1ca79ac22e702d1d63c6b14224dc4aa61f13323756f15c527c799405ee62681d",
+    "bytes": 33086
+  },
+  "publication": {
+    "commit": "50687263b7469148327e25c1d5ce693b637b5852",
+    "tree": "06d27e806cc5cb725665b5ce83f75c86ce0b2030",
+    "parent_and_expected_head": "b64d0157373ef0614e5e1487661c56c1921bb7f4",
+    "force": false,
+    "verified_live_main": true,
+    "changed_paths": [
+      "production/editorial/parallel-test-03-editorial-review.json",
+      "production/editorial/parallel-test-03-vbg-000009-ready.json",
+      "production/editorial/parallel-test-03-vbg-000011-ready.json",
+      "production/editorial/parallel-test-03-vbg-000012-ready.json",
+      "production/editorial/parallel-test-03-vbg-000015-ready.json",
+      "production/editorial/parallel-test-03-vbg-000016-ready.json",
+      "production/editorial/parallel-test-03-vbg-000017-ready.json",
+      "production/editorial/parallel-test-03-vbg-000018-ready.json"
+    ],
+    "exact_readback": "Full-history clean checkout. Published tree and all changed blob bytes match committed payload. Revalidated all 12 ordered input lists and all seven attestation fingerprints. Diff outside the eight new editorial files is empty.",
+    "push_ci": {
+      "run_id": 48463526486,
+      "conclusion": "success",
+      "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48463526486"
+    }
+  },
+  "verification": {
+    "verify_publication_baseline": "pass",
+    "queue_validate": "pass",
+    "draft_check_plan": "pass; generation_authorized false",
+    "attestation_validation": "Queue.check_editorial passed for each ready scene",
+    "approved_check_plan": null,
+    "gallery_check": "pass",
+    "collection_verification": "pass; 195 inherited accepted and 5 recovered candidate assets; zero remote gallery resources",
+    "unittest": "pass; 34 tests"
+  },
+  "ready_scene_ids": [
+    "genesis-007-v001-v005",
+    "genesis-007-v011-v016",
+    "genesis-007-v017-v020",
+    "genesis-008-v006-v012",
+    "genesis-008-v013-v014",
+    "genesis-008-v015-v019",
+    "genesis-008-v020-v022"
+  ],
+  "unapproved_scene_ids": [
+    "genesis-007-v006-v010",
+    "genesis-007-v021-v024",
+    "genesis-008-v001-v005",
+    "genesis-009-v001-v007",
+    "genesis-009-v008-v011"
+  ],
+  "unreviewed_scene_ids": [],
+  "limitations": [
+    "Five exact drafts are unapproved; each revision requires an independent review of its changed fingerprints. The complete approval plan and its check-plan are gated on twelve ready attestations.",
+    "Editorial review of existing reference pixels only. No Test 03 output exists for post-generation review."
+  ],
+  "approved_plan_published": false,
+  "production_enabled": false,
+  "native_image_calls": 0
+}
