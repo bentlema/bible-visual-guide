@@ -23,7 +23,7 @@
     "max_generation_calls_per_day": 18,
     "daily_timezone": "America/Boise",
     "stop_after_pilot": false,
-    "stop_reason": "reconciliation_required",
+    "stop_reason": "test03_dispatch_retired",
     "paused_at": "2026-12-10T21:32:52+00:00"
   },
   "scenes": [
@@ -1166,13 +1166,13 @@
         "sha256": "0de7690d3867077b87725fbd22b14a77926ebc9768ff72136f4b0247a483e4de",
         "bytes": 1861
       },
-      "status": "needs_reconciliation",
+      "status": "dispatch_retired",
       "ready_for_generation": true,
       "attempts": [
         {
           "id": "82c33a24be234582aa5cc740dd78e775",
           "run_id": "test03-cont-000012-01",
-          "status": "needs_reconciliation",
+          "status": "dispatch_retired",
           "reserved_at": "2026-12-10T21:26:00+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -2496,7 +2496,51 @@
         "recorded_at": "2026-12-10T21:06:36+00:00",
         "reason": "Verified terminal worker B scheduler result, both receipts and accepted VBG-000017 original. Next ordered first attempt VBG-000018 only."
       }
-    ]
+    ],
+    "retired_dispatch": {
+      "source_commit": "938f83775bec756af6ecbb80c48f1d2d78e7d9dd",
+      "evidence": [
+        {
+          "path": "production/runs/worker-a-test03-cont-000012-01-1c4f1186-49a8-8329-a396-d489bc2ac3dd-vbg-000012.json",
+          "sha256": "fae238c390e9b6c6766de445558ca05795ece3c8c3b9f9342f6c9fa3389b97fb",
+          "bytes": 5613
+        },
+        {
+          "path": "production/runs/worker-a-test03-cont-000012-01-1c4f1186-49a8-8329-a396-d489bc2ac3dd.json",
+          "sha256": "ddade4a637347dafdbff85b38224684d9e942647d53dbdfdf36507d3b6a0522d",
+          "bytes": 9091
+        },
+        {
+          "path": "production/runs/worker-a-test03-cont-000012-01-1c4f1186-49a8-8329-a396-d489bc2ac3dd-publication-readback.json",
+          "sha256": "e08e8200673f989cc79ca73caa693e9e897bc21260e5756bc270e7f115452693",
+          "bytes": 8635
+        },
+        {
+          "path": "production/runs/test03-000012-terminal-scheduler.json",
+          "sha256": "129683affbdf4723cb8075c5b6bda067097f4e632c08b23ec1ae760f4fb3054c",
+          "bytes": 1739
+        }
+      ],
+      "scene_id": "genesis-007-v017-v020",
+      "run_id": "test03-cont-000012-01",
+      "attempt_id": "82c33a24be234582aa5cc740dd78e775",
+      "dispatch_id": "1ef33c17639a4eabb0e1df3a4c3b6bd3",
+      "original_claim": {
+        "run_id": "test03-cont-000012-01",
+        "worker": "000004",
+        "assignment_id": "27bf68b07b8a4fc79e1a166017de605b",
+        "claimed_at": "2026-12-10T21:22:33+00:00",
+        "assignment_publication_commit": "2cf25c6f61d8a5fc9f17b78d02ddc0b6d06f1e60"
+      },
+      "original_stop": {
+        "reason": "Stopped before the native call. The single verify-dispatch command exited successfully, but this invocation's wrapper rejected the response because it checked fields the CLI does not return. Live main advanced before recovery. Zero native calls, zero returned originals, no replay; reconcile the existing dispatch.",
+        "recorded_at": "2026-12-10T21:32:52+00:00",
+        "run_id": "test03-cont-000012-01"
+      },
+      "reserved_calls_retained": 1,
+      "worker_reported_native_calls": 0,
+      "historical_provider_outcome": "unknown"
+    }
   },
   "archived_batches": [
     {
