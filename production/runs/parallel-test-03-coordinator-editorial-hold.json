@@ -1,0 +1,132 @@
+{
+  "batch_id": "parallel-test-03",
+  "disposition": "blocked_at_independent_editorial_gate",
+  "recorded_at_utc": "2026-12-10 03:45:27 UTC",
+  "source": {
+    "commit": "829844aeb5261734b256e928bc9dcd5909da1692",
+    "tree": "25b7d8be5ec5a6a71936fd505a493af495d23987",
+    "shallow": false,
+    "clean": true,
+    "commits": 74,
+    "preparation_commit": "b64d0157373ef0614e5e1487661c56c1921bb7f4",
+    "main_push_ci": {
+      "run_id": 48463744750,
+      "conclusion": "success",
+      "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48463744750"
+    }
+  },
+  "editorial": {
+    "task": "000006",
+    "run_id": "63273cbc-0f4c-832c-8097-796358bf7b5b",
+    "scheduler_run_status": "completed",
+    "completed_at_utc": "2026-12-10T03:23:01.254604Z",
+    "review_commit": "50687263b7469148327e25c1d5ce693b637b5852",
+    "review_receipt": "production/editorial/parallel-test-03-editorial-review.json",
+    "all_12_reviewed": true,
+    "ready_attestations_verified": [
+      "VBG-000009",
+      "VBG-000011",
+      "VBG-000012",
+      "VBG-000015",
+      "VBG-000016",
+      "VBG-000017",
+      "VBG-000018"
+    ],
+    "revision_required": [
+      {
+        "sequence": "VBG-000010",
+        "passage": "Genesis 7:6–10",
+        "finding": "Keep developed floodwater, breaking waves and a floating ark out of the boarding frame. Limit likeness guidance to Noah and his sons."
+      },
+      {
+        "sequence": "VBG-000013",
+        "passage": "Genesis 7:21–24",
+        "finding": "Limit landscape reference use to relevant interior mark-making. Exclude visible ground, vegetation and onset-storm imagery from the opening."
+      },
+      {
+        "sequence": "VBG-000014",
+        "passage": "Genesis 8:1–5",
+        "finding": "Exclude driving rain and breaking surf from the grounded ark and receding waters."
+      },
+      {
+        "sequence": "VBG-000019",
+        "passage": "Genesis 9:1–7",
+        "finding": "Distinguish the four-man composition from the existing Genesis 6:9–12 painting. Limit borrowing to likeness and clothing."
+      },
+      {
+        "sequence": "VBG-000020",
+        "passage": "Genesis 9:8–11",
+        "finding": "State both covenant negatives explicitly. A flood will never again cut off all flesh or destroy the earth."
+      }
+    ],
+    "approved_plan": "production/editorial/parallel-test-03-approved.json",
+    "approved_plan_check": {
+      "status": "blocked",
+      "cli_error": "Required file is absent: production/editorial/parallel-test-03-approved.json",
+      "generation_authorized": false
+    }
+  },
+  "checks": {
+    "verify_publication": "passed",
+    "draft_check_plan": "passed; generation_authorized false",
+    "unit_tests_passed": 34,
+    "queue_validation": "passed",
+    "gallery_check": "passed",
+    "collection_verification": "passed"
+  },
+  "queue": {
+    "blob": "2c4808168e1121dfc742e3352de9d25febf847c9",
+    "predecessor": "parallel-test-02",
+    "production_enabled": false,
+    "archived_batches": [
+      "parallel-test-01",
+      "parallel-test-02"
+    ],
+    "reserved_calls_lifetime": 6,
+    "reserved_calls_day": {
+      "timezone": "America/Boise",
+      "date": "2026-12-09",
+      "count": 6
+    },
+    "accepted_originals": 5,
+    "validation_rejections": 1,
+    "unresolved_attempts": 0,
+    "deferred_coverage": [
+      "VBG-000007",
+      "VBG-000008"
+    ],
+    "blocked_scene": "VBG-000004",
+    "rollover": false,
+    "armed": false,
+    "test_03_assignments_published": false,
+    "test_03_claims": 0,
+    "test_03_attempts": 0,
+    "authorized_new_calls": 0,
+    "planned_new_calls_ceiling": 12
+  },
+  "scheduler": {
+    "worker_a": {
+      "task": "000004",
+      "enabled": false,
+      "thread_mode": "new_chat",
+      "pending_run": false,
+      "last_run_status": "completed",
+      "assignment_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/tasks/000004-worker-a.txt"
+    },
+    "worker_b": {
+      "task": "000005",
+      "enabled": false,
+      "thread_mode": "new_chat",
+      "pending_run": false,
+      "last_run_status": "completed",
+      "assignment_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/tasks/000005-worker-b.txt"
+    },
+    "worker_saved_model": "gpt-6.2-sol",
+    "worker_saved_reasoning_effort": "low",
+    "reviewer_enabled": false,
+    "updates": 0,
+    "launch_time": null
+  },
+  "coordinator_native_image_calls": 0,
+  "limitation": "The five revised inputs require independent review and a complete approved plan before any Test 03 transition or launch."
+}
