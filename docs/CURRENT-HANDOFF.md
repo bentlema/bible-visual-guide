@@ -2,7 +2,7 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
-**Last verified:** 2026-12-10 08:32 MST coordinator session. Inspected pre-handoff main `096e4b5342fa2a47b2633ce23ddf1e268a022a7c`, tree `e1cbab4d4b69fb96f3fb560829928b5c38f6c0a7`; [push CI passed](https://github.com/bentlema/bible-visual-guide/actions/runs/48575113790). All four saved tasks have matching completed latest runs and finished schedules. Reviewer completed the new editorial review (7 proposal passes, 3 revisions, 0 final inputs ready). Queue remains paused, eight cumulative reservations and ten untouched assignments. Owner authorized troubleshooting and conditional advancement to the previously proposed 48-call capacity trial. No new image calls or worker activation in this audit.
+**Last verified:** 2026-12-10 08:32 MST coordinator session. Inspected pre-handoff main `096e4b5342fa2a47b2633ce23ddf1e268a022a7c`, tree `e1cbab4d4b69fb96f3fb560829928b5c38f6c0a7`; [push CI passed](https://github.com/bentlema/bible-visual-guide/actions/runs/48575113790). All four saved tasks have matching completed latest runs and finished schedules. Reviewer completed the new editorial review (7 proposal passes, 3 revisions, 0 final inputs ready). Queue remains paused, eight cumulative reservations and ten untouched assignments. Owner authorized troubleshooting and conditional advancement to the previously proposed 48-call capacity trial. No new image calls or worker activation in this audit. Owner authorization commit `3499116ffd168c2310112e37dafaf7c0ed278e0d` exact readback verified; [push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48581895960) in_progress at inspection. Coordinator 000003 continuation schedule verified separately below.
 
 ## Resume procedure
 
@@ -45,11 +45,11 @@ Next metadata work can begin with the remaining earlier Noah original in Genesis
 
 ## Existing reusable scheduled tasks
 
-At 08:32 MST all four tasks were verified via live status lookup: new_chat, finished schedules, disabled, matching completed latest results; no healthy active worker interrupted. Reuse these IDs and preserve model/effort. Original definition lookup returned action-level HTTP 404, alternate status lookup works. Coordinator continuation is being arranged as a bounded existing-task handoff; verify any new schedule separately.
+At 08:32 MST all four tasks were verified via live status lookup: new_chat, finished schedules, disabled, matching completed latest results; no healthy active worker interrupted. Reuse these IDs and preserve model/effort. Original definition lookup returned action-level HTTP 404, alternate status lookup works. Coordinator 000003 was subsequently rescheduled once for 08:37:19 MST (15:37:19 UTC), verified saved active/enabled, new_chat, Astra/Extra High; prompt explicitly delegates troubleshooting Phase 3 and conditional 48-call Phase 4 execution. Last recorded run still belongs to the prior metadata task; new run completion not claimed. Workers and reviewer remain finished at prior readback.
 
 | Sequence / role | Task ID | Model / thinking | Last observed state |
 |---|---|---|---|
-| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | Astra / Extra High | Finished; metadata published and verified, run `f29dcb32-458c-832d-99e2-c3cf351046c6` completed 14:37:38 UTC |
+| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | Astra / Extra High | Active; one-time continuation scheduled 08:37:19 MST; prior metadata run `f29dcb32-458c-832d-99e2-c3cf351046c6` completed 14:37:38 UTC |
 | 000004 Worker A | `6b19dccb73c08190a5c4f655a10a4de5` | Sol / Light | Finished; pilot complete |
 | 000005 Worker B | `6b19dd04b8408190a57e7d6e2403287e` | Sol / Light | Pilot complete |
 | 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | Sol / Extra High | Finished; Phase 3 proposal review completed 15:09:21 UTC; 7 pass, 3 revise, 0 final ready |
