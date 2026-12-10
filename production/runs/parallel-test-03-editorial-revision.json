@@ -1,0 +1,599 @@
+{
+  "batch_id": "parallel-test-03",
+  "disposition": "five revised draft entries published for independent re-review",
+  "recorded_at_utc": "2026-12-10T04:19:21+00:00",
+  "author": "Codex, Visual Bible coordinator editorial revision run (000003)",
+  "git_publication_identity": {
+    "local_editorial_git_author": "Codex <codex@openai.com>",
+    "published_git_author": "Mark Bentley <bentlema@yahoo.com>",
+    "authenticated_publisher": "bentlema",
+    "method": "GitHub connector, non-force ref update with the verified expected parent"
+  },
+  "owner_approved_finite_test": true,
+  "editorial_approval_pending": [
+    "VBG-000010",
+    "VBG-000013",
+    "VBG-000014",
+    "VBG-000019",
+    "VBG-000020"
+  ],
+  "generation_authorized": false,
+  "native_image_calls": 0,
+  "source": {
+    "commit": "3e9e26b2249cf610722cb779f2c9ad7b6ba3d7cb",
+    "tree": "18b865036e90fc56eb26c5377c7197c4febbb2c6",
+    "full_history_commits": 75,
+    "clean_checkout_and_live_main_verified": true,
+    "push_ci": {
+      "id": 48466815340,
+      "conclusion": "success"
+    },
+    "original_draft": {
+      "path": "production/editorial/parallel-test-03-draft.json",
+      "sha256": "53addf1b52a706eadf50dbf42b88bd6b052c4a597b5c66c4bbf7ecf40e5fc821",
+      "bytes": 21419,
+      "git_blob": "2b440ed0004d153e951975c06cabf72df4d3bc32"
+    },
+    "original_editorial_review": {
+      "path": "production/editorial/parallel-test-03-editorial-review.json",
+      "sha256": "1ca79ac22e702d1d63c6b14224dc4aa61f13323756f15c527c799405ee62681d",
+      "bytes": 33086,
+      "git_blob": "99ce579e99e90cb0aea07d58d349ed384f009983"
+    },
+    "coordinator_hold": {
+      "path": "production/runs/parallel-test-03-coordinator-editorial-hold.json",
+      "sha256": "8528f8fd00e6fa66c00de7daad4709514f1e0d780183d5b3beb7455d76a41170",
+      "bytes": 4565,
+      "git_blob": "129bdfc03f7e61a016c8f3147e34d72e733ab37c"
+    },
+    "pce": {
+      "path": "source/data/TEXT-PCE.txt",
+      "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+      "bytes": 4492936,
+      "git_blob": "6d599524ddd617893056b37e66894ac87430d06d"
+    }
+  },
+  "publication": {
+    "local_revision_commit": "dd656e77e42cd0db0ab102a77f266921e77fb278",
+    "main_revision_commit": "a067e4de1311651df347ce87337608df0386a337",
+    "tree": "df57df7e17cb66d8605cf4f7679565692c5284c5",
+    "verified_full_history_clean_readback": true,
+    "exact_local_and_published_tree_match": true,
+    "main_push_ci": {
+      "id": 48470927169,
+      "conclusion": "success",
+      "url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48470927169"
+    },
+    "revised_draft": {
+      "path": "production/editorial/parallel-test-03-revised-draft.json",
+      "sha256": "48287e48f5d6314531426dddb4223e76161a3046d702067f7d5c0da2f5861a27",
+      "bytes": 21619,
+      "git_blob": "0b984981f5e5a56530d2543a76a780b334c7fb72"
+    }
+  },
+  "checks": {
+    "queue_cli_check_plan": {
+      "canonical_ordered_scene_ids": [
+        "genesis-007-v001-v005",
+        "genesis-007-v006-v010",
+        "genesis-007-v011-v016",
+        "genesis-007-v017-v020",
+        "genesis-007-v021-v024",
+        "genesis-008-v001-v005",
+        "genesis-008-v006-v012",
+        "genesis-008-v013-v014",
+        "genesis-008-v015-v019",
+        "genesis-008-v020-v022",
+        "genesis-009-v001-v007",
+        "genesis-009-v008-v011"
+      ],
+      "draft_valid": true,
+      "generation_authorized": false
+    },
+    "queue_validation": "passed",
+    "gallery_check": "passed",
+    "collection_validation": "passed",
+    "unit_tests_passed": 34,
+    "exact_kjv_pce_verse_lines_verified_across_all_twelve": 57,
+    "historical_verse_count_note": "The prior review reports 75. The 12 canonical ranges contain 57 verse lines, and each line in both draft versions matched the Windows-1252 source exactly.",
+    "unchanged_entries_and_attestations": [
+      {
+        "sequence": "VBG-000009",
+        "scene_id": "genesis-007-v001-v005",
+        "attestation": {
+          "path": "production/editorial/parallel-test-03-vbg-000009-ready.json",
+          "sha256": "f43e76317be4744194976ea0df83e9ad14b4ddca1dc9762a57ba27eabae6c30f",
+          "bytes": 2049,
+          "git_blob": "18584e8763de1b5c005937636c5aab5b3711c9cb"
+        },
+        "check_editorial": "passed"
+      },
+      {
+        "sequence": "VBG-000011",
+        "scene_id": "genesis-007-v011-v016",
+        "attestation": {
+          "path": "production/editorial/parallel-test-03-vbg-000011-ready.json",
+          "sha256": "bf8b4a5d53690d04be892cf35d577408ee55505e91c1025441bb3fdc2f9e4775",
+          "bytes": 1789,
+          "git_blob": "3b8d2314716d1917895bfc9b7ff7383a79a485b2"
+        },
+        "check_editorial": "passed"
+      },
+      {
+        "sequence": "VBG-000012",
+        "scene_id": "genesis-007-v017-v020",
+        "attestation": {
+          "path": "production/editorial/parallel-test-03-vbg-000012-ready.json",
+          "sha256": "0de7690d3867077b87725fbd22b14a77926ebc9768ff72136f4b0247a483e4de",
+          "bytes": 1861,
+          "git_blob": "7d87ad87477d8beaebc865ba066cabe7f9fae8b5"
+        },
+        "check_editorial": "passed"
+      },
+      {
+        "sequence": "VBG-000015",
+        "scene_id": "genesis-008-v006-v012",
+        "attestation": {
+          "path": "production/editorial/parallel-test-03-vbg-000015-ready.json",
+          "sha256": "0b3d807169fdc352f21660ea73d7d5961eaab2b37e9de4490e48b26f637f2e74",
+          "bytes": 1993,
+          "git_blob": "608b15f0fa39263a7e4cc1fa39b38cae426cf84f"
+        },
+        "check_editorial": "passed"
+      },
+      {
+        "sequence": "VBG-000016",
+        "scene_id": "genesis-008-v013-v014",
+        "attestation": {
+          "path": "production/editorial/parallel-test-03-vbg-000016-ready.json",
+          "sha256": "6b024b9ec7b1ebbc1f2fe762e0a9821e2a1bae9a1c4d55041ba7d04d3e9208ac",
+          "bytes": 1984,
+          "git_blob": "71cd2c65502940fed9c356f72a9fb592081bdb6d"
+        },
+        "check_editorial": "passed"
+      },
+      {
+        "sequence": "VBG-000017",
+        "scene_id": "genesis-008-v015-v019",
+        "attestation": {
+          "path": "production/editorial/parallel-test-03-vbg-000017-ready.json",
+          "sha256": "48648214491b9a2bac1cc05fc44405d8d709ab62828872e719bf6e084aa2c004",
+          "bytes": 2069,
+          "git_blob": "e46b34621adc8612df7d1e50f57e91a7593ac93a"
+        },
+        "check_editorial": "passed"
+      },
+      {
+        "sequence": "VBG-000018",
+        "scene_id": "genesis-008-v020-v022",
+        "attestation": {
+          "path": "production/editorial/parallel-test-03-vbg-000018-ready.json",
+          "sha256": "870e72fae139c0725eaca3e2a8cf4a97109f1cdd0945c7cda8444d444220f9d5",
+          "bytes": 1969,
+          "git_blob": "022fdbcd70393b18033287207394809bbe0954ae"
+        },
+        "check_editorial": "passed"
+      }
+    ],
+    "reference_inspection": {
+      "method": "Decoded and visually inspected the full frame of all eight ordered-list source images plus Genesis 9. Compared the five revised staging directions to the original compositions and the other seven Test 03 drafts.",
+      "comparison_images": [
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289,
+          "git_blob": "d338cda43503091b7216486d2acfa7e8911ea519"
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489,
+          "git_blob": "0608ebb46f4d2bb9c2a59d741248cdb77fe637de"
+        },
+        {
+          "path": "assets/paintings/genesis-01.jpg",
+          "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+          "bytes": 588479,
+          "git_blob": "e7f08ff8085e80ce79e07e6f2fb44563a771e607"
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691,
+          "git_blob": "2994a384b9e2b252a7504c83f6badc614d8aef1f"
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+          "bytes": 656140,
+          "git_blob": "947a8bb86f9f77a5b2fc45f793e6234da875fe77"
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055,
+          "git_blob": "e8557c8b20820638c6b318af583f00311a7cd207"
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850,
+          "git_blob": "ed41a7a90d9505950ef66545a2a6b4e266de6db8"
+        },
+        {
+          "path": "assets/paintings/genesis-08.jpg",
+          "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+          "bytes": 508546,
+          "git_blob": "f8453b88f9cef39b65726801286e41192cf614aa"
+        },
+        {
+          "path": "assets/paintings/genesis-09.jpg",
+          "sha256": "1a49305d22d48178a593380815a103df398f68079d82ff79dc6777f4b9863073",
+          "bytes": 534233,
+          "git_blob": "84f72ae4d1161c78d6bd6988483dcd6a3335892a"
+        }
+      ]
+    }
+  },
+  "scenes": [
+    {
+      "sequence": "VBG-000010",
+      "scene_id": "genesis-007-v006-v010",
+      "title": "Noah's age and the household's entrance",
+      "passage": "Genesis 7:6–10",
+      "finding": "The inward-moving household, eight if all visible, fits 7:7–9 and differs from preparation, closure and departure. But the exact prompt assigns the completed hull AND storm palette from the Genesis 7 chapter image, which shows a floating ark in driving rain and developed breaking waves. 'Before water covers the ground' leaves those visual cues insufficiently bounded for an open-door threshold scene. Make the chapter reference hull/color only and explicitly exclude developed floodwater, breaking waves and a floating vessel from the boarding frame. This is a staging distinction and should not be treated as a claim that 7:7 and 7:13 describe historically separate boarding events. The Genesis 6:9–12 original shows Noah and three sons only. Limit its likeness guidance to those four and identify the women’s appearances as illustrative.",
+      "revision": "Inward movement as seen from the shaded interior through the open side threshold, with dry ground and a land-resting ark. Genesis 7 supplies finished hull and timber colors only. The men alone inherit the four-figure reference likenesses; the wives are illustrative. The scene description makes no separate-event claim about Genesis 7:7 and 7:13.",
+      "original_brief_and_prompt": [
+        {
+          "path": "production/scenes/genesis-007-v006-v010.md",
+          "sha256": "d3c75b67e762e29720b58741b888157c5d2998272caa622d376816a022b9df30",
+          "bytes": 2451,
+          "git_blob": "42cee4659174c4538b3fe61bd3fac1f683f14f4d"
+        },
+        {
+          "path": "production/prompts/genesis-007-v006-v010.txt",
+          "sha256": "9504e91d4f0ab8510c00022065a6077358f8f929a6d583f6530aae86e0d22dca",
+          "bytes": 1330,
+          "git_blob": "bfca3e12d34a4a6951f02b34dc88eea13e6f56f6"
+        }
+      ],
+      "revised_brief_and_prompt": [
+        {
+          "path": "production/scenes/genesis-007-v006-v010-test03-r2.md",
+          "sha256": "0d5ec78eee74a5614b8a2aea81660a247a7a23238e7939fba47c06d7746a2b73",
+          "bytes": 2637,
+          "git_blob": "d098c510be8b192dc2b22f1506e422212bf76d2e"
+        },
+        {
+          "path": "production/prompts/genesis-007-v006-v010-test03-r2.txt",
+          "sha256": "d32ee2d383f75e547164c772b6a50021b5e6b2484ccc1756ff71efc34186bd64",
+          "bytes": 1381,
+          "git_blob": "e4aad88d31a2885a5a847b227be3141b2a6d1c71"
+        }
+      ],
+      "exact_ordered_draft_inputs": [
+        {
+          "path": "production/scenes/genesis-007-v006-v010-test03-r2.md",
+          "sha256": "0d5ec78eee74a5614b8a2aea81660a247a7a23238e7939fba47c06d7746a2b73",
+          "bytes": 2637
+        },
+        {
+          "path": "production/prompts/genesis-007-v006-v010-test03-r2.txt",
+          "sha256": "d32ee2d383f75e547164c772b6a50021b5e6b2484ccc1756ff71efc34186bd64",
+          "bytes": 1381
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850
+        }
+      ]
+    },
+    {
+      "sequence": "VBG-000013",
+      "scene_id": "genesis-007-v021-v024",
+      "title": "The judgment's extent and the 150 days",
+      "passage": "Genesis 7:21–24",
+      "finding": "The interior emphasis correctly treats preservation and avoids graphic depictions of the deaths in 7:21–23. The Genesis 3 image is specifically assigned earth texture and stippled vegetation even though the entire frame is a timber interior with stalls and only gray light and water through a small opening. The reference has prominent thorny ground, vegetation and a distant Eden gate. Restrict its use to a relevant interior mark-making treatment and explicitly exclude visible ground and vegetation. The Genesis 7 chapter image supplies a rain-soaked storm and waves, but 'do not imply rain continued throughout' does not exclude importing that onset imagery into the window of the prevailing-water scene. Bound the visible exterior to the chosen water-only moment. The Noah family likeness source depicts only Noah and his sons, so any visible wives need consistent artistic staging rather than an inherited likeness claim.",
+      "revision": "An enclosed timber aisle and occupied stalls dominate. The distant opening shows only prevailing water under gray light. Genesis 3 supplies pen and stipple marks for interior timber and shadows. Genesis 7 contributes subdued water color, excluding onset storm and shore details. The wives are illustrative.",
+      "original_brief_and_prompt": [
+        {
+          "path": "production/scenes/genesis-007-v021-v024.md",
+          "sha256": "26898b2cbef46c098937f67cba7e454fe978d0a43b93f3eafa0d3ee9da3a4340",
+          "bytes": 2542,
+          "git_blob": "809a6022b05aa5cd9b8c516b267f060d016d6a19"
+        },
+        {
+          "path": "production/prompts/genesis-007-v021-v024.txt",
+          "sha256": "12c92fd332773c249eae3ce807603a6406fe41497e160c7680b73c53527d57d7",
+          "bytes": 1366,
+          "git_blob": "28c2d3bddc710fb6b818285db090edae0f06b13b"
+        }
+      ],
+      "revised_brief_and_prompt": [
+        {
+          "path": "production/scenes/genesis-007-v021-v024-test03-r2.md",
+          "sha256": "73c088626c6de4d5c88cf3db0b759d9be7b9a9b2e4588ad51f93e0b32b11a8a3",
+          "bytes": 2850,
+          "git_blob": "befe9a1ee809e9960395c6adf47a4f58a91f0179"
+        },
+        {
+          "path": "production/prompts/genesis-007-v021-v024-test03-r2.txt",
+          "sha256": "e2629217ad1bfc79780c9f45739d732dbf3f406705b90a4ded37960b54d36b0d",
+          "bytes": 1674,
+          "git_blob": "8ea1ba17fc92ed17ebf090a70ae9d0e67dc66679"
+        }
+      ],
+      "exact_ordered_draft_inputs": [
+        {
+          "path": "production/scenes/genesis-007-v021-v024-test03-r2.md",
+          "sha256": "73c088626c6de4d5c88cf3db0b759d9be7b9a9b2e4588ad51f93e0b32b11a8a3",
+          "bytes": 2850
+        },
+        {
+          "path": "production/prompts/genesis-007-v021-v024-test03-r2.txt",
+          "sha256": "e2629217ad1bfc79780c9f45739d732dbf3f406705b90a4ded37960b54d36b0d",
+          "bytes": 1674
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        }
+      ]
+    },
+    {
+      "sequence": "VBG-000014",
+      "scene_id": "genesis-008-v001-v005",
+      "title": "God remembers; waters recede and the ark rests",
+      "passage": "Genesis 8:1–5",
+      "finding": "The later 8:5 viewpoint, with an already-grounded ark and distant emerging ridge tips, correctly distinguishes the moment from initial grounding and avoids identifying any modern summit. The Genesis 8 reference has a conspicuous olive-bearing dove and broad exposed, vegetated slopes. The draft expressly bars the dove and borrowed skyline. However, the Genesis 7 reference is also expressly assigned its storm palette, and the prompt does not exclude that image’s driving rain or breaking surf at the hull. At this selected later moment, 8:2 has already said the rain was restrained. Limit Genesis 7 to the finished hull and subdued tones, and explicitly omit active deluge cues so the scene depicts recession.",
+      "revision": "Verse 5 framing from below and behind shows the cropped hull grounded against bare rock, with emerging ridge tips and receding water. Genesis 7 supplies finished hull and subdued colors. The prompt excludes driving rain, surf, the olive-bearing dove, a modern summit and later exposed terrain.",
+      "original_brief_and_prompt": [
+        {
+          "path": "production/scenes/genesis-008-v001-v005.md",
+          "sha256": "89cf7eb46776902be495b43269ce1726aa513eb72c7a3ca15b19d9f809b098a0",
+          "bytes": 2593,
+          "git_blob": "5ce02672486306f35c4bc3ba43c43fa64fc6d0fc"
+        },
+        {
+          "path": "production/prompts/genesis-008-v001-v005.txt",
+          "sha256": "7f1342ae483bd6fe10ae81470bfaa89f58f6240ccd4bc9bce4baad09e0aa84bc",
+          "bytes": 1270,
+          "git_blob": "19aece732175c8d6afb98bdf55ab123718206215"
+        }
+      ],
+      "revised_brief_and_prompt": [
+        {
+          "path": "production/scenes/genesis-008-v001-v005-test03-r2.md",
+          "sha256": "203e2a79fb262be0051f6ba79fec75ca1f12ad1a1a8174ab0db2f97142ea0a10",
+          "bytes": 2859,
+          "git_blob": "d9730c79cafe10a20a80ed47bd1cb0e3a610d2f7"
+        },
+        {
+          "path": "production/prompts/genesis-008-v001-v005-test03-r2.txt",
+          "sha256": "b5234cea37c147c4b520a58b6beb9d763f7df7e8a1bc433f02300abc873407f7",
+          "bytes": 1536,
+          "git_blob": "219d420088d7c88604bd488374c12be5d7a13276"
+        }
+      ],
+      "exact_ordered_draft_inputs": [
+        {
+          "path": "production/scenes/genesis-008-v001-v005-test03-r2.md",
+          "sha256": "203e2a79fb262be0051f6ba79fec75ca1f12ad1a1a8174ab0db2f97142ea0a10",
+          "bytes": 2859
+        },
+        {
+          "path": "production/prompts/genesis-008-v001-v005-test03-r2.txt",
+          "sha256": "b5234cea37c147c4b520a58b6beb9d763f7df7e8a1bc433f02300abc873407f7",
+          "bytes": 1536
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850
+        },
+        {
+          "path": "assets/paintings/genesis-08.jpg",
+          "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+          "bytes": 508546
+        }
+      ]
+    },
+    {
+      "sequence": "VBG-000019",
+      "scene_id": "genesis-009-v001-v007",
+      "title": "Multiplication, food, blood, and accountability for human life",
+      "passage": "Genesis 9:1–7",
+      "finding": "The briefing is faithful to blessing, food subject to the blood prohibition and accountability grounded in God’s image. The exact four-person grouping beside provisions and green herbs is still too readily reproduced from the supplied Genesis 6:9–12 original. Its dominant foreground already shows Noah and his three sons grouped with a basket of provisions and cultivated greens, looking in the same direction. 'Close' and 'No mature settlement' narrow the framing and background but leave that foreground arrangement usable as-is. Specify a visibly distinct orientation, interaction or staging geometry and expressly limit the supplied image to figure likeness and clothing rather than transposing the four-men tableau. Keep the ordinary props illustrative and the covenant sign out.",
+      "revision": "Seated Noah in profile faces three listening sons at staggered depths and heights in a compact asymmetric composition. The Genesis 6 original supplies only likeness and clothing. A bare setting omits the inherited basket, field and shared gaze. The brief attributes the blessing and commands to God, retains the food and blood boundaries and accountability for human life, and excludes the covenant sign from the staging.",
+      "original_brief_and_prompt": [
+        {
+          "path": "production/scenes/genesis-009-v001-v007.md",
+          "sha256": "a9d0816e90ac038b2c46da8245123c5c8298fc47b5822b6acae5870e44bcdfc5",
+          "bytes": 2923,
+          "git_blob": "4e35d324e0b6f54459e25a04eb3515e42102abe3"
+        },
+        {
+          "path": "production/prompts/genesis-009-v001-v007.txt",
+          "sha256": "e142a7b952d2c8fbce0d35d3ae1b06b4b2aabc009f99eb823a95fcf516993d8d",
+          "bytes": 1335,
+          "git_blob": "0affe43dd02fe573a5e40af4d39e9d54ea91c722"
+        }
+      ],
+      "revised_brief_and_prompt": [
+        {
+          "path": "production/scenes/genesis-009-v001-v007-test03-r2.md",
+          "sha256": "3e95f2c9e863baf52edbfcd2f4efd0677814c22db271f9a99158b95a70253f1c",
+          "bytes": 3592,
+          "git_blob": "d93212ddff434842195e58a7283938d905bf1ef2"
+        },
+        {
+          "path": "production/prompts/genesis-009-v001-v007-test03-r2.txt",
+          "sha256": "02af1339a028b495340e1c2f272b04dfd7f55af55a216d74b8e3275601f18590",
+          "bytes": 1744,
+          "git_blob": "53efa9cd7a19d88bf494f6a0c0ea2569645edd8a"
+        }
+      ],
+      "exact_ordered_draft_inputs": [
+        {
+          "path": "production/scenes/genesis-009-v001-v007-test03-r2.md",
+          "sha256": "3e95f2c9e863baf52edbfcd2f4efd0677814c22db271f9a99158b95a70253f1c",
+          "bytes": 3592
+        },
+        {
+          "path": "production/prompts/genesis-009-v001-v007-test03-r2.txt",
+          "sha256": "02af1339a028b495340e1c2f272b04dfd7f55af55a216d74b8e3275601f18590",
+          "bytes": 1744
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+          "bytes": 656140
+        }
+      ]
+    },
+    {
+      "sequence": "VBG-000020",
+      "scene_id": "genesis-009-v008-v011",
+      "title": "The covenant's recipients and promise",
+      "passage": "Genesis 9:8–11",
+      "finding": "The lower animal-first viewpoint and distant human recipients distinguish 9:8–11 from the face-led 000019 and the inherited rainbow-over-vineyard landscape. The prompt appropriately omits the bow reserved for 9:12–17 and does not give descendants a literal presence. The brief’s ‘What the passage states’ instead says ‘The promise concerns a flood that would again cut off all flesh and destroy the earth.’ This omits the negative that is the promise in 9:11 and can read as a prediction of another earth-destroying flood. State both negatives plainly. The verbatim verse block and the boundaries of the image direction are correct.",
+      "revision": "Brief and prompt explicitly state both negatives of Genesis 9:11. The low animal-first composition still emphasizes the covenant recipients and excludes the bow, vineyard and depiction of another flood.",
+      "original_brief_and_prompt": [
+        {
+          "path": "production/scenes/genesis-009-v008-v011.md",
+          "sha256": "934482cab8e9b30c66486a67a733da98d4ebd2f6ec833d12a7b260beef074259",
+          "bytes": 2475,
+          "git_blob": "7369cd44b60769a68fdc0d03cbb84ea6a5bd8fec"
+        },
+        {
+          "path": "production/prompts/genesis-009-v008-v011.txt",
+          "sha256": "fdf3163d264a0d03cb87b7f33b59e27c98ea8abe587e470d588e3d8d9552791b",
+          "bytes": 1339,
+          "git_blob": "b43d380bf2cdbfc747b1cca6308bff16e71bf267"
+        }
+      ],
+      "revised_brief_and_prompt": [
+        {
+          "path": "production/scenes/genesis-009-v008-v011-test03-r2.md",
+          "sha256": "bc55ecdd947a715c60c1eb8b4a72e0c4a5cfd0c7f50af330a286b123df4c027a",
+          "bytes": 2583,
+          "git_blob": "22f3e8875174e69c0e6cdc52b74d6526f99097d2"
+        },
+        {
+          "path": "production/prompts/genesis-009-v008-v011-test03-r2.txt",
+          "sha256": "1cd0425bb72f35b2e3dc26926f2e06cddcad1ac40c6de11e60550010b936fd4c",
+          "bytes": 1705,
+          "git_blob": "ee2f721d78f8799a2bbceef92b3403dbf3329a43"
+        }
+      ],
+      "exact_ordered_draft_inputs": [
+        {
+          "path": "production/scenes/genesis-009-v008-v011-test03-r2.md",
+          "sha256": "bc55ecdd947a715c60c1eb8b4a72e0c4a5cfd0c7f50af330a286b123df4c027a",
+          "bytes": 2583
+        },
+        {
+          "path": "production/prompts/genesis-009-v008-v011-test03-r2.txt",
+          "sha256": "1cd0425bb72f35b2e3dc26926f2e06cddcad1ac40c6de11e60550010b936fd4c",
+          "bytes": 1705
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/paintings/genesis-01.jpg",
+          "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+          "bytes": 588479
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+          "bytes": 656140
+        }
+      ]
+    }
+  ],
+  "queue": {
+    "queue_file": {
+      "path": "production/queue.json",
+      "sha256": "07e7dd9ffb233517b0d1e49f66bb1f5c86af382039e3f7edcd2698a62256f32d",
+      "bytes": 43237,
+      "git_blob": "2c4808168e1121dfc742e3352de9d25febf847c9"
+    },
+    "archived_terminal_batch": "parallel-test-02",
+    "lifetime_reservations": 6,
+    "accepted_originals": 5,
+    "unresolved_attempts": 0,
+    "test_03_armed": false,
+    "authorized_new_calls": 0,
+    "queue_mutations": 0,
+    "rollovers": 0,
+    "arm_actions": 0,
+    "assignment_actions": 0,
+    "worker_launches": 0
+  },
+  "scheduler_observation": {
+    "workers_paused_and_last_runs_completed": [
+      "000004",
+      "000005"
+    ],
+    "independent_reviewer_task": "6b19dd4a9fb48190a3b0ed8424844ca6",
+    "reviewer_paused_at_revision_preflight": true,
+    "reviewer_saved_prompt_verified_for_five_scene_re_review": true,
+    "handoff_gate": "Schedule the existing reviewer only after this receipt is published, read back and push CI passes. The reviewer handles editorial decisions and may hand off activation only after verifying all twelve approvals."
+  }
+}
