@@ -34,6 +34,11 @@
       "passage": "Genesis 6:18–22",
       "brief_path": "production/scenes/genesis-006-v018-v022.md",
       "prompt_path": "production/prompts/genesis-006-v018-v022.txt",
+      "editorial_review": {
+        "path": "production/editorial/parallel-test-02-vbg-000008-ready.json",
+        "sha256": "d8300336d2fd36d5568f103bc14e94204be8766c9d90e5db0e92ea446e94336f",
+        "bytes": 1662
+      },
       "reference_paths": [
         "assets/paintings/genesis-01.jpg",
         "assets/paintings/genesis-03.jpg",

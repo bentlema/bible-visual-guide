@@ -1,0 +1,48 @@
+{
+  "scene_id": "genesis-006-v018-v022",
+  "decision": "ready",
+  "author": "Prior Visual Bible Test 02 coordinator (preparation commit 3632495dd3a3c0015354749415fccc6ffc64309e)",
+  "reviewer": "Codex (000006 Visual Bible independent editorial reviewer)",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-006-v018-v022.md",
+      "sha256": "2bf3716cb26219687573f2ebb0d52360ebff66f04ec02116518a513d9b1c1180",
+      "bytes": 2757
+    },
+    {
+      "path": "production/prompts/genesis-006-v018-v022.txt",
+      "sha256": "6577131e5557957804d76d4a7f02472bffed539bf24d3f78ce938f0504cb78b5",
+      "bytes": 1382
+    },
+    {
+      "path": "assets/paintings/genesis-01.jpg",
+      "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+      "bytes": 588479
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+      "bytes": 629691
+    },
+    {
+      "path": "assets/paintings/genesis-05.jpg",
+      "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+      "bytes": 656140
+    },
+    {
+      "path": "assets/paintings/exodus-03.jpg",
+      "sha256": "fe80281e7f6213973acc7302a1d689d846a4d83790e9b7de4e598995eb4114ee",
+      "bytes": 525071
+    },
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+      "bytes": 3999289
+    },
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    }
+  ]
+}
