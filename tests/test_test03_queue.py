@@ -50,8 +50,13 @@ class Test03QueueTests(unittest.TestCase):
     def preflight(self, root, sid):
         q = self.queue(root)
         scene = q.scene(state(root), sid)
+        fixture = self.root / "transport-readback"
+        shutil.copyfile(root / scene["reference_paths"][0], fixture)
         spec = {"access": "available", "tool": "image_gen__imagegen", "original_access": "data_url",
-                "reference_limit": 5, "scratch_directory": str(self.root),
+                "reference_limit": None, "historical_receipt": queue_module.LOCAL_LIMIT_RECEIPT,
+                "current_contract": {"parameter": "referenced_image_paths", "ordered_local_paths_permitted": True,
+                                     "observation": "fixture contract accepts ordered local paths"},
+                "transport_fixture": str(fixture), "scratch_directory": str(self.root),
                 "inputs": q.editorial_inputs(scene),
                 "parameters": {"referenced_image_paths": [str(root / path) for path in scene["reference_paths"]],
                                "prompt": (root / scene["prompt_path"]).read_text(encoding="utf-8"),
@@ -165,11 +170,19 @@ class Test03QueueTests(unittest.TestCase):
             sid = assignments[worker][0]["scene_id"]
             rid = assignments[worker][0]["id"]
             capability = self.preflight(root, sid)
+            prior_claim_state = queue_path.read_bytes()
             for key, invalid in (("access", "blocked"), ("access", "unknown"), ("original_access", "unknown"),
-                                 ("reference_limit", 1), ("parameters", {**capability["parameters"], "size": "1080p"})):
+                                 ("reference_limit", 1), ("historical_receipt", None), ("historical_receipt", "other"),
+                                 ("current_contract", {**capability["current_contract"], "ordered_local_paths_permitted": False}),
+                                 ("current_contract", {**capability["current_contract"], "parameter": "num_last_images_to_include"}),
+                                 ("tool", "image_gen"), ("transport_fixture", str(root / "README.md")), ("parameters", {**capability["parameters"], "size": "1080p"})):
                 self.capability.write_text(json.dumps({**capability, key: invalid}))
                 with self.assertRaises(QueueError):
                     q.claim_worker(worker, rid, run_id, "background_automation", self.capability)
+            self.assertEqual(queue_path.read_bytes(), prior_claim_state)
+            self.assertEqual(q.test03_reference_cap({**capability, "reference_limit": 3}), 3)
+            with self.assertRaises(QueueError):
+                q.reference_cap({"id": sid, "reference_paths": list("abcde")}, q.test03_reference_cap(capability))
             self.preflight(root, sid)
             q.claim_worker(worker, rid, run_id, "background_automation", self.capability)
             self.publish(root)
@@ -181,6 +194,17 @@ class Test03QueueTests(unittest.TestCase):
         dispatches = {}
         for worker, run_id in (("000004", "finite-a"), ("000005", "finite-b")):
             sid = assignments[worker][0]["scene_id"]
+            spec = self.preflight(root, sid)
+            snapshot = queue_path.read_bytes()
+            self.capability.write_text(json.dumps({**spec, "reference_limit": 2}))
+            with self.assertRaises(QueueError):
+                q.begin(run_id, sid, f"production/prompts/{sid}.txt", self.capability)
+            self.assertEqual(queue_path.read_bytes(), snapshot)
+            Path(spec["transport_fixture"]).write_bytes(b"damaged transport")
+            self.capability.write_text(json.dumps(spec))
+            with self.assertRaises(QueueError):
+                q.begin(run_id, sid, f"production/prompts/{sid}.txt", self.capability)
+            self.assertEqual(queue_path.read_bytes(), snapshot)
             self.preflight(root, sid)
             q.begin(run_id, sid, f"production/prompts/{sid}.txt", self.capability)
             self.publish(root)

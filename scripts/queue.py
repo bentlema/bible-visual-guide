@@ -45,6 +45,9 @@ TEST_02_EVIDENCE = {
     "parallel-test-02-scheduler-completion":
         "fc5be655d6132dc46d29488d7ef0b4a3469c143773635b36c903f79dd2c6ab16",
 }
+TEST_03_PROJECT_CAP = 4
+LOCAL_LIMIT_RUN = "worker-a-21381f2d-52ec-8323-a80f-344e038b014a"
+LOCAL_LIMIT_RECEIPT = f"production/runs/{LOCAL_LIMIT_RUN}.json"
 TEST_03_RANGES = {7: [(1, 5), (6, 10), (11, 16), (17, 20), (21, 24)],
                   8: [(1, 5), (6, 12), (13, 14), (15, 19), (20, 22)],
                   9: [(1, 7), (8, 11)]}
@@ -880,7 +883,27 @@ class Queue:
             return {"created": created, "assignments": assignments, "source_commit": published,
                     "instruction": "Publish by expected-head update; no image call is authorized."}
 
-    def preflight(self, scene, capability_file):
+    def test03_reference_cap(self, evidence):
+        contract = evidence.get("current_contract")
+        require(isinstance(contract, dict) and contract.get("parameter") == "referenced_image_paths"
+                and contract.get("ordered_local_paths_permitted") is True
+                and isinstance(contract.get("observation"), str) and contract["observation"].strip(),
+                "Verify ordered local-path support and record the current contract")
+        require("reference_limit" in evidence, "Record the declared local limit or null")
+        declared = evidence["reference_limit"]
+        require(declared is None or (type(declared) is int and declared > 0),
+                "Invalid current local-path limit")
+        provenance = evidence.get("historical_receipt")
+        require(provenance == LOCAL_LIMIT_RECEIPT, "Missing or mismatched validator receipt")
+        require(fingerprint(self.root, provenance)["sha256"] == TEST_02_EVIDENCE[LOCAL_LIMIT_RUN],
+                "Historical validator receipt changed")
+        call = strict_json(self.root / provenance)["image_call"]
+        require(call["tool"] == evidence["tool"] and call["outcome"] == "tool_input_validation_rejected"
+                and call["error"] == "`referenced_image_paths` must contain at most 5 paths",
+                "Historical local-path validator does not match")
+        return min(TEST_03_PROJECT_CAP, declared) if declared is not None else TEST_03_PROJECT_CAP
+
+    def preflight(self, scene, capability_file, test03=False):
         self.reference_cap(scene)
         if capability_file is None:
             return
@@ -888,8 +911,11 @@ class Queue:
         require(evidence["access"] == "available" and evidence["tool"] == "image_gen__imagegen"
                 and evidence["original_access"] in {"local_file", "data_url"},
                 "Native tool access or exact original preservation is blocked or unknown")
-        maximum = evidence["reference_limit"]
-        require(type(maximum) is int and 1 <= maximum <= MAX_NATIVE_REFS, "Unverified native reference limit")
+        if test03:
+            maximum = self.test03_reference_cap(evidence)
+        else:
+            maximum = evidence["reference_limit"]
+            require(type(maximum) is int and 1 <= maximum <= MAX_NATIVE_REFS, "Unverified native reference limit")
         self.reference_cap(scene, maximum)
         params = evidence["parameters"]
         require(isinstance(params, dict) and set(params) == {"referenced_image_paths", "prompt", "transparent_background"}
@@ -902,6 +928,13 @@ class Queue:
             image_info(Path(path))
         scratch = Path(evidence["scratch_directory"]).resolve(strict=True)
         require(scratch.is_dir() and not scratch.is_relative_to(self.root), "Use writable original staging outside the checkout")
+        if test03:
+            fixture = evidence.get("transport_fixture")
+            require(isinstance(fixture, str) and fixture, "Require the original transport fixture readback")
+            staged = Path(fixture).resolve()
+            require(staged.is_relative_to(scratch) and not staged.is_relative_to(self.root)
+                    and staged.is_file() and staged.read_bytes() == Path(expected_paths[0]).read_bytes(),
+                    "Original transport fixture differs from the first approved reference")
         with tempfile.TemporaryFile(dir=scratch) as probe:
             probe.write(b"preservation probe")
             probe.seek(0)
@@ -913,7 +946,7 @@ class Queue:
             require(capability_file is not None, "Test 03 requires a current native-tool preflight before proceeding")
         if state["parallel_batch"].get("rollover_source"):
             self.check_editorial(scene)
-        self.preflight(scene, capability_file)
+        self.preflight(scene, capability_file, test03=state["parallel_batch"]["id"] == TEST_03)
 
     def release_evidence(self):
         scheduler = strict_json(self.root / SCHEDULER_PROOF)["b"]
