@@ -1973,6 +1973,14 @@
         "source_commit": "c3210c37c2a11024746ca49771246871b7b9cc8a",
         "recorded_at": "2026-12-10T16:58:03+00:00",
         "reason": "Pilot 000009 original and terminal worker receipt verified; next reviewed assignment only."
+      },
+      {
+        "worker": "000005",
+        "assignment_id": "e52b9e3a608f4f60a94c2e0a2834cb0e",
+        "new_run_id": "test03-cont-000016-01",
+        "source_commit": "2d33586ba5f7f8209a9617a8b5b091816fd716fe",
+        "recorded_at": "2026-12-10T17:00:22+00:00",
+        "reason": "Pilot 000015 original and terminal worker receipt verified; next reviewed assignment only."
       }
     ]
   },
