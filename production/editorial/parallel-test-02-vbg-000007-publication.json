@@ -1,0 +1,47 @@
+{
+  "scene_id": "genesis-006-v013-v017",
+  "production_sequence": "VBG-000007",
+  "decision": "ready",
+  "review_notes": "production/editorial/parallel-test-02-vbg-000007-re-review.md",
+  "verified_at_utc": "2026-12-10T01:26:24+00:00",
+  "publication": {
+    "expected_main": "c5f3e0823fc0e8051285946a215f9e1de554a6ff",
+    "local_validation_commit": "39a836f25e6b7a3d959d26b46626cd192c831157",
+    "published_commit": "b6c1b5ba963bf33f363597494b4328e3522ee614",
+    "published_tree": "ee43e8e5378bc6f5569ff4fee93bd581525e5612",
+    "force": false,
+    "push_ci_run_id": 48448235827,
+    "push_ci_url": "https://github.com/bentlema/bible-visual-guide/actions/runs/48448235827",
+    "push_ci_conclusion": "success"
+  },
+  "verified_files": [
+    {
+      "path": "production/editorial/parallel-test-02-draft.json",
+      "sha256": "8e2b4be539963c8f32d544d4416d3571c1f394fd4229d74d86314436736494bd",
+      "bytes": 2018
+    },
+    {
+      "path": "production/editorial/parallel-test-02-vbg-000007-ready.json",
+      "sha256": "3057c236ce137608528b94cb79cbb84ab639f64186edef6cfeba258522951fd0",
+      "bytes": 1694
+    },
+    {
+      "path": "production/editorial/parallel-test-02-vbg-000007-re-review.md",
+      "sha256": "959121757b14e106deed35af502abe0a6e4314daed4176147c4e5efda4c5aaee",
+      "bytes": 7063
+    },
+    {
+      "path": "production/editorial/parallel-test-02-vbg-000008-ready.json",
+      "sha256": "d8300336d2fd36d5568f103bc14e94204be8766c9d90e5db0e92ea446e94336f",
+      "bytes": 1662
+    }
+  ],
+  "readback": "Fetched main and verified exact parent and tree against the local validation commit. On clean published main, verify-publication, Queue.terminal_batch, the historical ledger checks, SHA-256 and exact PCE verse comparison, and Queue.check_editorial for both entries passed. All eight inputs per scene matched their reviewed checkpoints. All 31 regression tests and queue, gallery and collection checks passed again.",
+  "queue_blob": "b94c969002f943ed5a471c255c7d80fb7b29180c",
+  "current_batch": "parallel-test-01",
+  "production_enabled": false,
+  "saved_and_accepted_calls": 5,
+  "unresolved_attempts": 0,
+  "test_02_worker_assignments": 0,
+  "image_calls_this_run": 0
+}
