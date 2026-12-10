@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "style_id": "visual-bible",
+  "version": 1,
+  "basis": "approved text-v1 pilot prompts and established collection style",
+  "medium": "traditional transparent watercolor with fine brown engraved-pen hatching",
+  "surface": "warm ivory paper with restrained paper highlights",
+  "palette": [
+    "muted ochre",
+    "olive",
+    "umber",
+    "amber",
+    "slate-blue"
+  ],
+  "composition": "one horizontal 16:9 illustration, natural anatomy, quiet human scale, crisp focal details and softened distant forms",
+  "light": "restrained natural light, transparent washes",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "reference_policy": "Existing paintings are editorial evidence only for text-only generation. Do not attach reference images when the current new-image tool contract disallows them."
+}
