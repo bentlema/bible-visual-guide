@@ -916,13 +916,13 @@
         "sha256": "cedc62964579087a7a27e6ba3d15511ff6b5035047a2cd9f5355e4f11337a31a",
         "bytes": 1610
       },
-      "status": "generating",
+      "status": "generated",
       "ready_for_generation": true,
       "attempts": [
         {
           "id": "12205e3ca7724cb79794efa4f13b710e",
           "run_id": "test03-cont-000010-01",
-          "status": "dispatched",
+          "status": "saved",
           "reserved_at": "2026-12-10T18:44:40+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -954,10 +954,23 @@
           },
           "authorized_at": "2026-12-10T18:46:49+00:00",
           "dispatch_id": "46f27aa2ccf14d829f3237f89e5a1b24",
-          "reservation_publication_commit": "5e56ab0653eea4d7ddb77452ccb9ac18b63f5311"
+          "reservation_publication_commit": "5e56ab0653eea4d7ddb77452ccb9ac18b63f5311",
+          "saved_at": "2026-12-10T18:49:47+00:00"
         }
       ],
-      "artifacts": [],
+      "artifacts": [
+        {
+          "path": "assets/originals/genesis-007-v006-v010.png",
+          "sha256": "3282c028a576b4d269eef9fa6d457234258bba3ff9a28f305e1390bf1f5c2c34",
+          "bytes": 3762934,
+          "mime_type": "image/png",
+          "width": 1672,
+          "height": 941,
+          "role": "generated_original",
+          "attempt_id": "12205e3ca7724cb79794efa4f13b710e",
+          "saved_at": "2026-12-10T18:49:47+00:00"
+        }
+      ],
       "review": null,
       "claim": {
         "run_id": "test03-cont-000010-01",
