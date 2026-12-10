@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-008-v015-v019",
+  "scene_version": 1,
+  "attempt_id": "b0dc8db8a7a04fef89eecebb1e119468",
+  "artifact": {
+    "path": "assets/originals/genesis-008-v015-v019.png",
+    "sha256": "0dc983756eef1ec7d09f40e586ad83d771c68677479e6c4f7e2e41e6b67d4ac1",
+    "bytes": 3800006,
+    "mime_type": "image/png",
+    "width": 1672,
+    "height": 941,
+    "role": "generated_original",
+    "attempt_id": "b0dc8db8a7a04fef89eecebb1e119468",
+    "saved_at": "2026-12-10T19:50:50+00:00"
+  },
+  "exact_prompt": {
+    "path": "production/prompts/genesis-008-v015-v019-text-v1.txt",
+    "sha256": "96535567885b96133f8a03ecbbd09c5660f0f9289a0d3b8a5e366f856f395e08",
+    "bytes": 1221
+  },
+  "inspection_status": "inspected",
+  "observed_description": "A long high-sided ark occupies the left background, with honey-brown horizontal plank seams, a high blunt end, a low roof and one dark side doorway opening onto a short plank approach. Noah leads the foreground group toward the right; three dark-bearded men and four adult women follow, making eight visible adults. Distinct groups of zebra-like, bovine, camel-like, sheep-like, lion-like, elephant-like and deer-like animals travel rightward on separate paths across dry, rocky terrain. Blue-gray mountains and lightly washed clouds sit behind fine pen-like stone, cloth and wood textures.",
+  "observed_cast": [
+    {
+      "character_id": "noah",
+      "appearance": "Older man with weathered brown skin, prominent nose, full silver-gray beard and moustache, pale sand headcloth, rust fringed mantle, buff tunic and a staff.",
+      "apparent_age_years": null
+    }
+  ],
+  "discrepancies": [],
+  "inspection": {
+    "inspector": "000006/f27e3547-a9ac-8327-a561-1d4410e6819e",
+    "date": "2026-12-10",
+    "method": "Opened the exact original PNG at the artwork commit after checking Git blob, SHA-256, byte size and decoded dimensions. Compared the pixels with the pinned authored inputs, KJV PCE source and editorial references.",
+    "source_commit": "1c10a35f4264bc121e99a547921b809bc68d73bb",
+    "artifact_sha256": "0dc983756eef1ec7d09f40e586ad83d771c68677479e6c4f7e2e41e6b67d4ac1"
+  },
+  "review_decision": {
+    "reviewer": "000006/f27e3547-a9ac-8327-a561-1d4410e6819e",
+    "decision": "accept",
+    "pixels_inspected": true,
+    "reviewed_at": "2026-12-10T20:17:00+00:00",
+    "image_sha256": "0dc983756eef1ec7d09f40e586ad83d771c68677479e6c4f7e2e41e6b67d4ac1",
+    "notes": {
+      "path": "production/reviews/genesis-008-v015-v019.md",
+      "sha256": "d7ac95911209a29f4a3ec98f691179726a959e5bac86cb00f2f01ae2ff8d0b64",
+      "bytes": 2411
+    }
+  },
+  "record_version": 1,
+  "limitations": "Individual relationships beyond Noah are conveyed by grouping and are not independently identifiable. Exact apparent ages, species assignments and an exhaustive accounting of creatures are indeterminate. The short timber approach and the animal appearances are illustrative staging."
+}

@@ -1,0 +1,47 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-007-v011-v016",
+  "scene_version": 1,
+  "attempt_id": "c2d8ad72956f4c3b9b3218eddd8ad07a",
+  "artifact": {
+    "path": "assets/originals/genesis-007-v011-v016.png",
+    "sha256": "07613a0a728a3725fe94d90213ea092ddada0e13395357ac133e03f3b49e20cc",
+    "bytes": 4033954,
+    "mime_type": "image/png",
+    "width": 1672,
+    "height": 941,
+    "role": "generated_original",
+    "attempt_id": "c2d8ad72956f4c3b9b3218eddd8ad07a",
+    "saved_at": "2026-12-10T20:00:18+00:00"
+  },
+  "exact_prompt": {
+    "path": "production/prompts/genesis-007-v011-v016-text-v1.txt",
+    "sha256": "6934bf154c5e9a8f0fb267d3219b533f61f5fc17499bf1d52b4fb7b42f787bf9",
+    "bytes": 903
+  },
+  "inspection_status": "inspected",
+  "observed_description": "A tall closed rectangular door of vertical boards dominates the left-center of one continuous honey-brown hull. Long plank seams, a low eave and the tall blunt end recede to the right. Slanting rain cuts across a slate-gray sky and gathers in foaming ground-level runoff at the base of the hull. Rocks, tufts and exposed ochre ground remain plainly visible in the foreground. Fine brown hatching marks wood grain and stone. The frame contains no visible cast.",
+  "observed_cast": [],
+  "discrepancies": [],
+  "inspection": {
+    "inspector": "000006/f27e3547-a9ac-8327-a561-1d4410e6819e",
+    "date": "2026-12-10",
+    "method": "Opened the exact original PNG at the artwork commit after checking Git blob, SHA-256, byte size and decoded dimensions. Compared the pixels with the pinned authored inputs, KJV PCE source and editorial references.",
+    "source_commit": "4411f9f3e7a9701766fcd3eafc5640d41b20ddab",
+    "artifact_sha256": "07613a0a728a3725fe94d90213ea092ddada0e13395357ac133e03f3b49e20cc"
+  },
+  "review_decision": {
+    "reviewer": "000006/f27e3547-a9ac-8327-a561-1d4410e6819e",
+    "decision": "accept",
+    "pixels_inspected": true,
+    "reviewed_at": "2026-12-10T20:17:00+00:00",
+    "image_sha256": "07613a0a728a3725fe94d90213ea092ddada0e13395357ac133e03f3b49e20cc",
+    "notes": {
+      "path": "production/reviews/genesis-007-v011-v016.md",
+      "sha256": "278bc27cb0aaefc2caf9e7bb65257afd4fc4c9154032e0ee995ac5c575e5e3c3",
+      "bytes": 2160
+    }
+  },
+  "record_version": 1,
+  "limitations": "The paint does not establish the date, water depth, the engineering of the door or a physical mechanism for the fountains of the deep. The passage supplies those narrative details that it actually states; planking and door framing are artistic staging."
+}
