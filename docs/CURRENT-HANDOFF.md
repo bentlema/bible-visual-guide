@@ -2,7 +2,7 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
-**Last verified:** 2026-12-10 07:59 MST. Inspected pre-handoff main `2efa919264fb1be5bba92b4944191f09adddf733`, tree `532a773298693fad3aa0e69e9cfd815089cec6cb`. [Exact-head push CI passed](https://github.com/bentlema/bible-visual-guide/actions/runs/48572283528). Owner explicitly approved Phase 3 in the Coordinator conversation. Live scheduler access restored via task status lookup; all four saved tasks and matching completed run results verified. No new image call or activation yet. Reconcile newer work against live main.
+**Last verified:** 2026-12-10 08:01 MST coordinator session. Inspected pre-handoff main `8b3c3ef79cab80cd68803d1753ed5727aff68626`, tree `922ac6d0c17de2e2ccde3646b0ffbefc665d50f2`; exact approval document readback passed. [Approval commit push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48574730530) in progress at inspection; prior [main CI passed](https://github.com/bentlema/bible-visual-guide/actions/runs/48572283528). Owner explicitly approved Phase 3. All four saved tasks and their matching prior completed run results verified; reviewer now scheduled once for 08:04:10 MST, verified saved settings and next run. No new image call, queue activation or worker schedule. Reconcile newer work against live main.
 
 ## Resume procedure
 
@@ -39,20 +39,20 @@ Next metadata work can begin with the remaining earlier Noah original in Genesis
 
 ## Active role coordination (Phase 3)
 
-- [Engineering issue #1](https://github.com/bentlema/bible-visual-guide/issues/1) is the single tracked implementation of the bounded continuation guard; approval and scheduler verification prerequisites are satisfied. Engineering may implement and test on a focused branch/PR, not activate main or schedule/generate. Reuse the current issue; do not duplicate work.
-- [Art Direction draft PR #2](https://github.com/bentlema/bible-visual-guide/pull/2), inspected head `566ad78bed19806e4df61c5d5f470c7381507345`, contains candidate text-only prompts for all ten. No verified source-byte/pixel review claimed by author; reviewer must inspect actual originals and immutable KJV bytes before acceptance. Preserve the draft and author independence; finalize exact prompt/spec/brief inputs, independently review any changed bytes, and integrate only reviewed work. Do not interpret proposal as final executable inputs.
-- Reuse reviewer 000006 for a one-time zero-call editorial review of PR #2 candidate scope, with findings on GitHub. Engineering proceeds independently. Coordinator merges only reviewed work and confirms exact-head CI and final fingerprints before arming and dispatch. No duplicate task or arbitrary recurring monitor.
+- [Engineering issue #1](https://github.com/bentlema/bible-visual-guide/issues/1) is the single tracked implementation of the bounded continuation guard; approval and scheduler verification prerequisites are satisfied. Engineering issue #1 was updated to APPROVED FOR IMPLEMENTATION, with the explicit authorization link and scope. Engineering may implement and test on a focused branch/PR, not activate main or schedule/generate. Reuse the current issue; do not duplicate work. No new implementation branch or PR verified yet.
+- [Art Direction draft PR #2](https://github.com/bentlema/bible-visual-guide/pull/2), inspected head `566ad78bed19806e4df61c5d5f470c7381507345`, contains candidate text-only prompts for all ten. No verified source-byte/pixel review claimed by author; reviewer must inspect actual originals and immutable KJV bytes before acceptance. Coordinator commented on PR #2 to authorize finalization within the exact scope; preserve the draft and author independence; finalize exact prompt/spec/brief inputs, independently review any changed bytes, and integrate only reviewed work. Do not interpret proposal as final executable inputs.
+- Reviewer 000006 is scheduled once for 2026-12-10 08:04:10 MST (15:04:10 UTC) for zero-call independent editorial review of PR #2 candidate scope and any exact author-prepared final inputs, with findings on GitHub. Saved Sol/Extra High, new_chat, active, enabled and next run were read back. Last run still refers to the prior pilot; no new execution/completion claimed. Engineering proceeds independently. Coordinator merges only reviewed work and confirms exact-head CI and final fingerprints before arming and dispatch. No duplicate task or arbitrary recurring monitor.
 
 ## Existing reusable scheduled tasks
 
-All four saved tasks were verified via live status lookup at 07:59 MST, with new_chat, finished schedules, disabled, and matching completed latest results. The original definition lookup still returns action-level HTTP 404; the alternate status lookup is functional. None of these runs is in progress. Reuse existing IDs; verify any changed schedule and actual new run, not historical output.
+All four saved tasks were verified via live status lookup at 07:59 MST, with new_chat, finished schedules, disabled, and matching completed latest results. Reviewer 000006 was subsequently rescheduled and verified as active, next run 08:04:10 MST; no new run result yet. The other three remain finished at last readback. The original definition lookup still returns action-level HTTP 404; the alternate status lookup is functional. Reuse existing IDs; verify any changed schedule and actual new run, not historical output.
 
 | Sequence / role | Task ID | Model / thinking | Last observed state |
 |---|---|---|---|
 | 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | Astra / Extra High | Finished; metadata published and verified, run `f29dcb32-458c-832d-99e2-c3cf351046c6` completed 14:37:38 UTC |
 | 000004 Worker A | `6b19dccb73c08190a5c4f655a10a4de5` | Sol / Light | Finished; pilot complete |
 | 000005 Worker B | `6b19dd04b8408190a57e7d6e2403287e` | Sol / Light | Pilot complete |
-| 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | Sol / Extra High | Finished; final pilot review complete |
+| 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | Sol / Extra High | Active; one-time Phase 3 editorial review scheduled 08:04:10 MST; previous pilot review complete |
 
 Live scheduler and published receipt run IDs match: Worker A `36512fe3-1c20-8325-bb1d-e28c099a536d`; Worker B `792cf9b2-fd28-832c-8e8e-50ee83486811` (distinct queue run suffix `1732eb4e-e89a-4b76-95f8-3af6fdd1cd5a`); Reviewer `81a45d61-3474-8322-b8e6-70f2261c567a`. Read actual current task results before rescheduling. Original pilot tasks 000001 and 000002 are historical, not active production slots.
 
