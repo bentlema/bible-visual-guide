@@ -2,7 +2,7 @@
   "schema_version": 1,
   "repository": "bentlema/bible-visual-guide",
   "control": {
-    "enabled": true,
+    "enabled": false,
     "mode": "parallel_test",
     "allowed_scene_ids": [
       "genesis-006-v013-v017",
@@ -12,7 +12,9 @@
     "max_generation_calls_per_run": 1,
     "max_generation_calls_per_day": 7,
     "daily_timezone": "America/Boise",
-    "stop_after_pilot": false
+    "stop_after_pilot": false,
+    "stop_reason": "reconciliation_required",
+    "paused_at": "2026-12-10T02:00:44+00:00"
   },
   "scenes": [
     {
@@ -607,13 +609,13 @@
         "sha256": "3057c236ce137608528b94cb79cbb84ab639f64186edef6cfeba258522951fd0",
         "bytes": 1694
       },
-      "status": "generating",
+      "status": "needs_reconciliation",
       "ready_for_generation": true,
       "attempts": [
         {
           "id": "5a90b5397e6448a5acb41d8c03c6db90",
           "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a",
-          "status": "dispatched",
+          "status": "needs_reconciliation",
           "reserved_at": "2026-12-10T01:59:24+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -680,6 +682,11 @@
         "assignment_id": "27200881ee0c43138862f59f59b2488c",
         "claimed_at": "2026-12-10T01:59:05+00:00",
         "assignment_publication_commit": "b86c6c5eeb28e9bb7d50067b98d1573cc8126ce0"
+      },
+      "reconciliation": {
+        "reason": "The single native image-tool invocation returned a reference-path validation error: the exact approved input has six reference paths and the tool accepts at most five. No image or provider usage was returned. Preserve this dispatched attempt and its reserved budget; do not retry.",
+        "recorded_at": "2026-12-10T02:00:44+00:00",
+        "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a"
       }
     },
     {

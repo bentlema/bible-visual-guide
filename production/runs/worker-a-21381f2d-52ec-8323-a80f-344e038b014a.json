@@ -1,0 +1,212 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "run": {
+    "id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a",
+    "kind": "background_automation",
+    "started_at": "2026-12-10T01:59:05+00:00",
+    "generation_calls": 1,
+    "scene_ids": [
+      "genesis-006-v013-v017"
+    ],
+    "worker": "000004",
+    "assignment_id": "27200881ee0c43138862f59f59b2488c",
+    "batch_id": "parallel-test-02",
+    "usage": {
+      "status": "unavailable",
+      "value": null
+    }
+  },
+  "scenes": [
+    {
+      "id": "genesis-006-v013-v017",
+      "status": "needs_reconciliation",
+      "attempts": [
+        {
+          "id": "5a90b5397e6448a5acb41d8c03c6db90",
+          "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a",
+          "status": "needs_reconciliation",
+          "reserved_at": "2026-12-10T01:59:24+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-006-v013-v017.txt",
+            "sha256": "0d8d37dd312f0649121de1c47c8bdffbb2fc03c6c1a220fe7afd58a439905119",
+            "bytes": 1639
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-006-v013-v017.md",
+              "sha256": "2b4ab563d6912b8ede2ad5d2e371a1499a999a11ff9cf1c28dc0f65bcf26a5ec",
+              "bytes": 3627
+            },
+            {
+              "path": "assets/paintings/genesis-01.jpg",
+              "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+              "bytes": 588479
+            },
+            {
+              "path": "assets/paintings/genesis-03.jpg",
+              "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+              "bytes": 629691
+            },
+            {
+              "path": "assets/paintings/genesis-05.jpg",
+              "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+              "bytes": 656140
+            },
+            {
+              "path": "assets/paintings/exodus-03.jpg",
+              "sha256": "fe80281e7f6213973acc7302a1d689d846a4d83790e9b7de4e598995eb4114ee",
+              "bytes": 525071
+            },
+            {
+              "path": "assets/originals/genesis-006-v005-v008.png",
+              "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+              "bytes": 3999289
+            },
+            {
+              "path": "assets/originals/genesis-006-v009-v012.png",
+              "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+              "bytes": 4146489
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "parallel_test"
+          },
+          "claim_publication_commit": "362e0f03dffba96326ec170bc068d8e3e2139580",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          },
+          "authorized_at": "2026-12-10T01:59:34+00:00",
+          "dispatch_id": "570568cb181d45eebc4ce821de5f29d6",
+          "reservation_publication_commit": "677aba47b619474f01984d398a6c4a465d626e55"
+        }
+      ],
+      "artifacts": [],
+      "review": null,
+      "reconciliation": {
+        "reason": "The single native image-tool invocation returned a reference-path validation error: the exact approved input has six reference paths and the tool accepts at most five. No image or provider usage was returned. Preserve this dispatched attempt and its reserved budget; do not retry.",
+        "recorded_at": "2026-12-10T02:00:44+00:00",
+        "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a"
+      }
+    }
+  ],
+  "continuation": {
+    "eligible": [],
+    "blocked_reason": "reconciliation_required",
+    "next_outside_allowlist": "genesis-006-v001-v004",
+    "limits": {
+      "reserved_calls_total": 6,
+      "reserved_calls_today": 6,
+      "reserved_calls_run": 0,
+      "remaining_total": 1,
+      "remaining_today": 1,
+      "remaining_run": 1,
+      "day": "2026-12-09",
+      "timezone": "America/Boise"
+    }
+  },
+  "reported_at": "2026-12-10T02:00:44+00:00",
+  "worker_sequence": "000004",
+  "production_sequence": "VBG-000007",
+  "passage": "Genesis 6:13–17",
+  "scheduler": {
+    "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+    "thread_mode": "new_chat",
+    "configured_model": "gpt-6.2-sol",
+    "configured_reasoning_effort": "low",
+    "id": "21381f2d-52ec-8323-a80f-344e038b014a",
+    "recorded_status": "in_progress",
+    "scheduled_for": "2026-12-10T01:56:00Z",
+    "started_at": "2026-12-10T01:56:38.483635Z",
+    "completed_at": null,
+    "chat_ref": null
+  },
+  "source_commit": "b86c6c5eeb28e9bb7d50067b98d1573cc8126ce0",
+  "publication": {
+    "claim": {
+      "parent": "b86c6c5eeb28e9bb7d50067b98d1573cc8126ce0",
+      "commit": "362e0f03dffba96326ec170bc068d8e3e2139580",
+      "tree": "4992dc173f70da02277280bd45e9883d015ebe0f",
+      "blobs": {
+        "production/queue.json": "4c1176b169a8ff4986b0ae1ac6ae70e4065a644a"
+      },
+      "ref_response_at_utc": "2026-12-10T01:59:09.685Z",
+      "published_readback_at_utc": "2026-12-10T01:59:13.739Z",
+      "readback_main": "362e0f03dffba96326ec170bc068d8e3e2139580"
+    },
+    "reservation": {
+      "parent": "362e0f03dffba96326ec170bc068d8e3e2139580",
+      "commit": "677aba47b619474f01984d398a6c4a465d626e55",
+      "tree": "9e8ba2391f8150e0091e850435320d9ebc5287b0",
+      "blobs": {
+        "production/queue.json": "fd32be01cf0a5e5264f868b761a6a585b1be82a8"
+      },
+      "ref_response_at_utc": "2026-12-10T01:59:28.080Z",
+      "published_readback_at_utc": "2026-12-10T01:59:31.195Z",
+      "readback_main": "677aba47b619474f01984d398a6c4a465d626e55"
+    },
+    "dispatch": {
+      "parent": "677aba47b619474f01984d398a6c4a465d626e55",
+      "commit": "2b0f2db4ac2e74c03117b58f0601b233ca96d9c4",
+      "tree": "ef8440d8b3a0d6f35ba7999db95c21e0b360370c",
+      "blobs": {
+        "production/queue.json": "b8624f38a3838a5af953d77d6ca1e08829e08f74"
+      },
+      "ref_response_at_utc": "2026-12-10T01:59:41.535Z",
+      "published_readback_at_utc": "2026-12-10T01:59:46.167Z",
+      "readback_main": "2b0f2db4ac2e74c03117b58f0601b233ca96d9c4"
+    },
+    "verification": {
+      "publication_verified": true,
+      "published_commit": "2b0f2db4ac2e74c03117b58f0601b233ca96d9c4",
+      "dispatch_id": "570568cb181d45eebc4ce821de5f29d6",
+      "scene_id": "genesis-006-v013-v017",
+      "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a",
+      "instruction": "Only the uninterrupted worker that just published this intent may make its one call; never replay it.",
+      "observed_at_utc": "2026-12-10T02:00:14.188Z"
+    },
+    "original_result": null
+  },
+  "observed_at_utc": {
+    "claim_transition": "2026-12-10T01:59:05.327Z",
+    "reservation_transition": "2026-12-10T01:59:24.539Z",
+    "authorization_transition": "2026-12-10T01:59:37.779Z",
+    "block_transition": "2026-12-10T02:00:44.144Z",
+    "original_preservation": null
+  },
+  "image_call": {
+    "tool": "image_gen__imagegen",
+    "image_tool_started_at_utc": "2026-12-10T02:00:14.188Z",
+    "image_tool_responded_at_utc": "2026-12-10T02:00:14.190Z",
+    "clock_source": "UTC readings from JavaScript Date.toISOString immediately adjacent to the native tool invocation and returned validation error",
+    "reference_paths": [
+      "assets/paintings/genesis-01.jpg",
+      "assets/paintings/genesis-03.jpg",
+      "assets/paintings/genesis-05.jpg",
+      "assets/paintings/exodus-03.jpg",
+      "assets/originals/genesis-006-v005-v008.png",
+      "assets/originals/genesis-006-v009-v012.png"
+    ],
+    "outcome": "tool_input_validation_rejected",
+    "error": "`referenced_image_paths` must contain at most 5 paths",
+    "invocations_attempted": 1,
+    "provider_request_id": null,
+    "provider_render_started_at_utc": null,
+    "provider_render_ended_at_utc": null,
+    "original": null
+  },
+  "measured_usage": {
+    "status": "unavailable",
+    "credits": null,
+    "tokens": null,
+    "dollars": null
+  },
+  "blocker": "The single native image-tool invocation returned a reference-path validation error: the exact approved input has six reference paths and the tool accepts at most five. No image or provider usage was returned. Preserve this dispatched attempt and its reserved budget; do not retry.",
+  "blocked": {
+    "scene_id": "genesis-006-v013-v017",
+    "status": "needs_reconciliation",
+    "generation_budget_refunded": false
+  }
+}
