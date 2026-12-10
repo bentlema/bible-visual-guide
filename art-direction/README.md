@@ -2,7 +2,7 @@
 
 See [the accepted architecture decision](../docs/ART-DIRECTION-DECISION.md).
 
-`characters/<id>/vN.json` stores reusable appearance and age profiles; `styles/<id>/vN.json` stores collection style; `scenes/<scene-id>/vN.json` stores editable intent with pinned profile references. `outputs/<scene-id>/<attempt-id>.json` is reserved for actual-pixel descriptions and output provenance. The canonical queue still controls production; these files do not enable calls.
+`characters/<id>/vN.json` stores reusable appearance and age profiles; `styles/<id>/vN.json` stores collection style; `subjects/<id>/vN.json` stores reusable objects and places; `scenes/<scene-id>/vN.json` stores editable intent with pinned profile references. `outputs/<scene-id>/<attempt-id>.json` is reserved for actual-pixel descriptions and output provenance. The canonical queue still controls production; these files do not enable calls.
 
 All records have schema_version 1. Use stable character/scene IDs, integer versions and repository-relative references. A scene pins its character and style profile paths, names the depicted instant within its source passage, distinguishes biblical facts from artistic staging, and points to the exact approved brief/prompt and editorial review. Use null for unknown chronological age, apparent age, or observed output data, and explain uncertainty. Do not infer appearance from a prompt when recording an actual output. Each output description should include artifact path, SHA-256, bytes, attempt ID, exact prompt identity, inspection identity/date, observed description and discrepancies. Keep historical versions and images; changing a shared profile only proposes impacted scenes. Never silently regenerate or supersede an accepted artwork.
 
