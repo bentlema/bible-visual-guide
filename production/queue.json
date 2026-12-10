@@ -1964,7 +1964,17 @@
         }
       },
       "activated_at": "2026-12-10T16:55:50+00:00"
-    }
+    },
+    "continuations": [
+      {
+        "worker": "000004",
+        "assignment_id": "53ac3d620a7447478e439b0d385c28c5",
+        "new_run_id": "test03-cont-000010-01",
+        "source_commit": "c3210c37c2a11024746ca49771246871b7b9cc8a",
+        "recorded_at": "2026-12-10T16:58:03+00:00",
+        "reason": "Pilot 000009 original and terminal worker receipt verified; next reviewed assignment only."
+      }
+    ]
   },
   "archived_batches": [
     {
