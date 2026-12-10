@@ -2151,6 +2151,14 @@
         "source_commit": "2d33586ba5f7f8209a9617a8b5b091816fd716fe",
         "recorded_at": "2026-12-10T17:00:22+00:00",
         "reason": "Pilot 000015 original and terminal worker receipt verified; next reviewed assignment only."
+      },
+      {
+        "worker": "000004",
+        "assignment_id": "7b2c725ac63d498daf8d3805c2ea5942",
+        "new_run_id": "test03-cont-000011-01",
+        "source_commit": "ac81620dbc863f88f84cec40feb125057e38e581",
+        "recorded_at": "2026-12-10T19:29:33+00:00",
+        "reason": "Worker A completed its first continuation and its exact original and independent decision are published. Proceed with the next ordered first attempt only."
       }
     ]
   },
