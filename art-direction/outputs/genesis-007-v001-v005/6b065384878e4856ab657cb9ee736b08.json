@@ -19,11 +19,38 @@
     "sha256": "6f7c533d13e96cf0132e03e7b93e53ae90fb573d5adefbde9168e085080c2e36",
     "bytes": 1576
   },
-  "inspection_status": "pending_actual_pixel_inspection",
-  "observed_description": null,
-  "observed_cast": null,
-  "discrepancies": null,
-  "inspection": null,
-  "review_decision": null,
-  "note": "Source metadata transcribed from queue. Do not infer actual visual details from the intended prompt. Complete this record after inspecting the exact original."
+  "inspection_status": "inspected",
+  "observed_description": "A full-length figure at the left extends an open palm toward a cream ram and a larger tawny horned bovine, both facing right. Hooves cast shadows on dry stony earth. Smaller goats and fowl occupy the gap behind them. Several onlookers, including a child-sized figure, stand beneath the leafy canopy at far left. The hull spans nearly the entire picture, rising diagonally to a massive upright at the right edge. Its individual honey-colored planks catch the same amber light as the ground. Blue-gray hills and a mottled cream sky recede behind it. Fine brown marks pick out curls of fleece, frayed hems, plank seams and grain beneath translucent-looking ochre washes.",
+  "observed_cast": [
+    {
+      "character_id": "noah",
+      "appearance": "An older, sturdy-looking man stands squarely on sandaled feet. He has a strongly projecting nose, furrowed brow, brown sunlit cheek, full wavy silver-gray beard and moustache. Dark gray curls show around the ear and nape beneath the sand-colored cloth and dark band. The long light fabric down the back is the headcloth. His buff belted tunic has loose sleeves beneath a rust mantle with pale stripes and dangling fringe.",
+      "apparent_age_years": null
+    }
+  ],
+  "discrepancies": [
+    "The animals in front are different kinds; the image cannot establish the prescribed counts. The high crop reveals little of the roof. Some hair is visible despite the profile's concealment wording."
+  ],
+  "inspection": {
+    "inspector": "Codex, Visual Bible metadata coordinator",
+    "date": "2026-12-10",
+    "method": "Opened the hash-verified original PNG for direct pixel inspection.",
+    "source_commit": "0a8e85c4132da358920799ec205e0c9782b016c9",
+    "artifact_sha256": "4a943eb15b85a29097a7a13f1cdd11a8b9ea57d64b1cf921dd1af8e16d16241a"
+  },
+  "review_decision": {
+    "reviewer": "000006/81a45d61-3474-8322-b8e6-70f2261c567a",
+    "decision": "accept",
+    "pixels_inspected": true,
+    "reviewed_at": "2026-12-10T14:11:09+00:00",
+    "image_sha256": "4a943eb15b85a29097a7a13f1cdd11a8b9ea57d64b1cf921dd1af8e16d16241a",
+    "notes": {
+      "path": "production/reviews/genesis-007-v001-v005.md",
+      "sha256": "17a1dcbf50aba6da818d3477944160af430652eb283b740dbb8cfa578f7bd79f",
+      "bytes": 2989
+    }
+  },
+  "note": "Metadata inspection. The linked production review records the acceptance decision.",
+  "record_version": 1,
+  "limitations": "Hair visible to the nape; full length and color under the wrap are unknown. Numerical age, onlookers' identities and kinship cannot be read from the image."
 }

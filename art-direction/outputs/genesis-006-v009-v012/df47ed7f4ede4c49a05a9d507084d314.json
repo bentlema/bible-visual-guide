@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-006-v009-v012",
+  "scene_version": null,
+  "attempt_id": "df47ed7f4ede4c49a05a9d507084d314",
+  "artifact": {
+    "path": "assets/originals/genesis-006-v009-v012.png",
+    "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+    "bytes": 4146489,
+    "mime_type": "image/png",
+    "width": 1672,
+    "height": 941,
+    "role": "generated_original",
+    "attempt_id": "df47ed7f4ede4c49a05a9d507084d314",
+    "saved_at": "2026-12-09T23:40:12+00:00"
+  },
+  "exact_prompt": {
+    "path": "production/prompts/genesis-006-v009-v012.txt",
+    "sha256": "e5630d03a68721030a73014d5d5333c4d9fd9a54db3ca8b44e3ce20eb3c38c93",
+    "bytes": 1347
+  },
+  "record_version": 1,
+  "inspection_status": "inspected",
+  "observed_description": "Four bearded men stand at the left under an overhanging tree beside a rough plaster doorway and exposed roof poles. The white-bearded figure clasps a staff with both hands while his companions look across the fields. Lilies, a jar, grapes on a trellis, a basket, a hoe and cut grain fill the foreground. A fenced grain field leads toward small figures and pale hillside buildings. Warm ochre and olive washes surround cool blue mountains; cream paper shows at the irregular edge. Fine dark strokes describe straw, leaves, tunic folds and wicker.",
+  "observed_cast": [
+    {
+      "character_id": "noah",
+      "appearance": "The staff bearer reads as older than the three dark-bearded adult-looking companions. His pale wavy hair is visible around a narrow light wrap and falls to the neck, with a full white-gray beard, prominent nose and upright stance. A brown fringed mantle covers a long pale tunic above strapped sandals.",
+      "apparent_age_years": null
+    }
+  ],
+  "discrepancies": [
+    "The narrow wrap leaves considerably more hair exposed than in the two later pilots. This comparison records a continuity difference, not a change to the original review."
+  ],
+  "limitations": "Chronological and numerical apparent ages are unverified. The three companions cannot be individually named by position from these pixels.",
+  "inspection": {
+    "inspector": "Codex, Visual Bible metadata coordinator",
+    "date": "2026-12-10",
+    "method": "Opened the hash-verified original PNG for direct pixel inspection.",
+    "source_commit": "0a8e85c4132da358920799ec205e0c9782b016c9",
+    "artifact_sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+  },
+  "review_decision": {
+    "reviewer": "Codex (000006 Visual Bible Reviewer)",
+    "decision": "accept",
+    "pixels_inspected": true,
+    "reviewed_at": "2026-12-09T23:49:05+00:00",
+    "image_sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+    "notes": {
+      "path": "production/reviews/genesis-006-v009-v012.md",
+      "sha256": "e6a654f2e68215af98c1c945786da8d14a330db3cda2fe7d3e82ec160c4e197d",
+      "bytes": 1974
+    }
+  },
+  "note": "Metadata inspection. The linked production review records the acceptance decision."
+}

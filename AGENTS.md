@@ -6,10 +6,11 @@ This repository is the durable home for the Visual Bible painting workflow. The 
 
 - Read `README.md`, `production/queue.json`, `docs/WORKER.md`, and the assigned scene brief before production. GitHub's current `main` is authoritative; preserve newer changes.
 - Preserve accepted artwork and existing scene IDs. Never regenerate a missing historical painting merely to fill a recovery gap. Keep recovered candidates distinct from accepted artwork.
-- Use the immutable KJV PCE source and its recorded checksum. Distinguish the passage's statements from artistic choices. Preserve the established watercolor and engraved-pen style using actual reference images.
+- Use the immutable KJV PCE source and its recorded checksum. Distinguish the passage's statements from artistic choices. Preserve the established watercolor and engraved-pen style using actual reference images as editorial evidence. In tool modes that disallow attachments, carry the reference findings into text only.
 - Use the built-in image-generation tool. API generation requires the owner's explicit choice; never switch providers or billing paths silently.
 - Publish the job reservation and generation-attempt record before calling the image tool. Use a non-force Git push or an expected-head update. A failed publication is a stop condition, not permission to generate.
 - Honor the queue's allowlist, total call limit, per-run limit, and daily limit. Corrections count as image calls. Never retry an uncertain image-generation result automatically.
+- Follow the [editable art-direction workflow](art-direction/README.md) during existing preparation, dispatch and review. Capture intended staging and pinned profiles before generation, preserve the exact dispatched prompt bytes, and describe the hash-verified original during visual review.
 - Save each returned original immediately, record its hash and actual generation prompt, and publish before advancing. Missing or ambiguous outputs require reconciliation.
 - Inspect actual image pixels before recording visual acceptance. Identify who performed a review and its scope honestly. Do not claim a new task or unattended execution from an active-session subagent alone.
 - Report real usage when exposed; otherwise record it as unavailable. Do not invent credit or dollar measurements.

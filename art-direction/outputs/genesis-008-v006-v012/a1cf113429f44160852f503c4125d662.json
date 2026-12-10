@@ -19,11 +19,38 @@
     "sha256": "17a36926d196ef95e3b3974d698e037d20a55a557757b2a236b5d247f1f46128",
     "bytes": 1505
   },
-  "inspection_status": "pending_actual_pixel_inspection",
-  "observed_description": null,
-  "observed_cast": null,
-  "discrepancies": null,
-  "inspection": null,
-  "review_decision": null,
-  "note": "Source metadata transcribed from queue. Do not infer actual visual details from the intended prompt. Complete this record after inspecting the exact original."
+  "inspection_status": "inspected",
+  "observed_description": "A leaning man's profile and shoulder fill the left of the frame. Across a broad upright, a single ivory dove stands on pinkish feet on the rough sill, facing left. A narrow green leaf hangs diagonally from its beak against the blue water. The squared opening frames rippled water, a mountain silhouette and lavender clouds above a thin peach-gold horizon. Light picks out the bird's overlapping feathers and the chipped sill against the dark umber cabin. Fine brown hatching follows fabric, facial creases and wood grain; layered cool washes soften the distant ridge.",
+  "observed_cast": [
+    {
+      "character_id": "noah",
+      "appearance": "The man reads as elderly. A lowered brow, creased temple, prominent curved nose, gray-white moustache and a long, dense wavy beard are visible. Gray and darker curls protrude behind the ear and across the nape beneath a thick, twisted buff wrap. Broad draped shoulder in a rust-red fringed mantle over a pale stitched sleeve; hands and lower body are outside the frame.",
+      "apparent_age_years": null
+    }
+  ],
+  "discrepancies": [
+    "The profile is large and sharply drawn alongside the bird. The wrap exposes curls below its edge. The picture shows the bird already perched with both feet on the sill."
+  ],
+  "inspection": {
+    "inspector": "Codex, Visual Bible metadata coordinator",
+    "date": "2026-12-10",
+    "method": "Opened the hash-verified original PNG for direct pixel inspection.",
+    "source_commit": "0a8e85c4132da358920799ec205e0c9782b016c9",
+    "artifact_sha256": "c2165171f0e9e359f23305bf74712d4431ed486f9b3da8496582f663e77c103c"
+  },
+  "review_decision": {
+    "reviewer": "000006/81a45d61-3474-8322-b8e6-70f2261c567a",
+    "decision": "accept",
+    "pixels_inspected": true,
+    "reviewed_at": "2026-12-10T14:11:09+00:00",
+    "image_sha256": "c2165171f0e9e359f23305bf74712d4431ed486f9b3da8496582f663e77c103c",
+    "notes": {
+      "path": "production/reviews/genesis-008-v006-v012.md",
+      "sha256": "8f80142faea748f40c2d3edbd22847b32a8e64e23e7db09956a5ebc05ec3e2dc",
+      "bytes": 2914
+    }
+  },
+  "note": "Metadata inspection. The linked production review records the acceptance decision.",
+  "record_version": 1,
+  "limitations": "The visible curls reach the nape; the wrap hides total scalp hair length. Exact age and overall stature cannot be judged from this crop."
 }

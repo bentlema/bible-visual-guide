@@ -10,6 +10,8 @@ A growing collection of Scripture-grounded paintings, with a resumable productio
 - Test three new scenes: **Genesis 5:18–24, 5:25–27, and 5:28–32**.
 - Pause after the pilot for Mark's review of quality and usage. The pilot permits three image calls total, including any corrections. It does not authorize ongoing generation.
 
+Edit a scene or preview a proposed change to Noah’s appearance using the [art-direction records and commands](art-direction/README.md). The [accepted decision](docs/ART-DIRECTION-DECISION.md) explains how scene intent, the dispatched prompt and observations of the saved painting fit together.
+
 ## Production workflow
 
 The repository, rather than a conversation, holds the queue, prompts, image files, and review records. A worker claims a scene, publishes the reservation, reserves and publishes an image attempt, verifies the published attempt, generates once, saves the exact result, records its review, and publishes before selecting another scene. Uncertain results require reconciliation instead of an automatic retry.
