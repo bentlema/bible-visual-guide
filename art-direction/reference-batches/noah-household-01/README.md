@@ -1,17 +1,17 @@
-# Noah's household — reference review batch 01
+# Noah’s household — reference review batch 01
 
-Owner authorized eight individual portraits and one comparison painting on December 10, 2026. No generation has been dispatched; the originals are not yet available. This is a separate nine-call maximum; no corrections authorized. All profile designs are drafts, subject to exact-source, visual and owner review. Proposed age ranges and physical attributes are artistic choices; names and exact ages of wives are unstated. The proposed lineup follows the individual reference paintings.
+**Owner approved all eight Flood-era likenesses and family lineup in chat, including the richer color revision on December 10, 2026.** The eighteen distinct PNGs have been saved and SHA-256 checked locally; their repository binary publication is pending. No painting links until actual GitHub readback. This does not satisfy the finite-100 release gate. See [owner decisions and exact asset fingerprints](owner-decisions.json), [checksum manifest](SHA256SUMS), and [approved color direction](color-direction.md).
 
-| Character | Draft profile | Draft prompt | Painting |
-|---|---|---|---|
-| Noah | [v2](../../characters/noah/v2.json) | [prompt](prompts/noah.txt) | Not rendered |
-| Noah's wife | [v1](../../characters/noahs-wife/v1.json) | [prompt](prompts/noahs-wife.txt) | Not rendered |
-| Shem | [v1](../../characters/shem/v1.json) | [prompt](prompts/shem.txt) | Not rendered |
-| Shem's wife | [v1](../../characters/shems-wife/v1.json) | [prompt](prompts/shems-wife.txt) | Not rendered |
-| Ham | [v1](../../characters/ham/v1.json) | [prompt](prompts/ham.txt) | Not rendered |
-| Ham's wife | [v1](../../characters/hams-wife/v1.json) | [prompt](prompts/hams-wife.txt) | Not rendered |
-| Japheth | [v1](../../characters/japheth/v1.json) | [prompt](prompts/japheth.txt) | Not rendered |
-| Japheth's wife | [v1](../../characters/japheths-wife/v1.json) | [prompt](prompts/japheths-wife.txt) | Not rendered |
-| Household lineup | — | [prompt](prompts/household-lineup.txt) | Not rendered |
+| Character | Approved text version | Preferred painting |
+|---|---|---|
+| noah | [v2](../../characters/noah/v2.json) | v2, publication pending |
+| noahs-wife | [v1](../../characters/noahs-wife/v1.json) | v2, publication pending |
+| shem | [v1](../../characters/shem/v1.json) | v2, publication pending |
+| shems-wife | [v1](../../characters/shems-wife/v1.json) | v2, publication pending |
+| ham | [v1](../../characters/ham/v1.json) | v2, publication pending |
+| hams-wife | [v1](../../characters/hams-wife/v1.json) | v2, publication pending |
+| japheth | [v1](../../characters/japheth/v1.json) | v2, publication pending |
+| japheths-wife | [v1](../../characters/japheths-wife/v1.json) | v2, publication pending |
+| household-lineup | — | v2, publication pending |
 
-[Authorization and planned jobs](batch.json). No scene acceptance equals likeness approval. Do not activate the narrative test. Coordinator must coordinate reservations and verify saved native originals before presenting final approval links.
+Preserve both variants. No retroactive reservation or claimed provider usage. Coordinator to reconcile publication, independent checks and ledger; keep narrative test on hold.

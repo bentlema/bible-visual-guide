@@ -1,0 +1,228 @@
+{
+  "schema_version": 1,
+  "batch_id": "noah-household-01",
+  "date": "2026-12-10",
+  "evidence": {
+    "conversation": "Character Profile approvals",
+    "text_approval": "Okay, I have reviewed the descriptions, and approve.  Let's generate the individual paintings, and a family painting for examination.",
+    "first_appearance_approval": "That looks great.  I approve.",
+    "revision_request": "The paintings look great.  I think I would like them to pop a little more though.  More color / less washed out.",
+    "final_approval": "Beautiful!  I love it!  Approved to continue...",
+    "scope_note": "Interpret collective approval of displayed eight individually identified portraits and family comparison as approval of each listed Flood-era likeness and richer color. No other life stages or future portraits approved."
+  },
+  "profile_commit": "c776b0ab362d50c7fa36fff768e19076ab63eae0",
+  "publication_status": "owner_approved_in_chat_original_bytes_verified_locally_not_yet_published",
+  "release_eligible": false,
+  "limitations": [
+    "Generation occurred in chat before a separate repository reservation/dispatch record was published; preserve this procedural exception, do not backdate.",
+    "18 distinct PNG outputs saved and locally verified; provider usage and exact provider prompt unavailable. Do not claim exact draft prompt matches or provider call count.",
+    "Binary transfer from current runtime to GitHub unavailable; do not treat these hashes as verification of repository originals.",
+    "Independent exact KJV PCE source and release checks outstanding."
+  ],
+  "decisions": [
+    {
+      "character_id": "noah",
+      "scope": "flood-era",
+      "decision": "owner_approved",
+      "profile": {
+        "path": "art-direction/characters/noah/v2.json",
+        "git_blob_sha": "e3ab3a68214839fc57f1ae4d98899445578077e7"
+      },
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/originals/noah.png",
+        "sha256": "59fb9265afc7b561e03dc71593cc9c778833ee89157aa0ca2c1ed7520e830e18",
+        "bytes": 3579126
+      },
+      "preferred": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/noah.png",
+        "sha256": "31133f4283a4c34dda9d5cd1a8d01f939f7e636587d950721cca578c4f446c6d",
+        "bytes": 3581507
+      },
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "character_id": "noahs-wife",
+      "scope": "flood-era",
+      "decision": "owner_approved",
+      "profile": {
+        "path": "art-direction/characters/noahs-wife/v1.json",
+        "git_blob_sha": "d316dc453a34594e2b4251218fb8badb78bf2052"
+      },
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/originals/noahs-wife.png",
+        "sha256": "85e04ba56f8386ee28f9618332389000df3589f9863d3709e76fda8694b573c3",
+        "bytes": 3622072
+      },
+      "preferred": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/noahs-wife.png",
+        "sha256": "2da30248c364da965df729183ba42895c2d1c9ba7110e83244e2b9630110b85b",
+        "bytes": 3343429
+      },
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "character_id": "shem",
+      "scope": "flood-era",
+      "decision": "owner_approved",
+      "profile": {
+        "path": "art-direction/characters/shem/v1.json",
+        "git_blob_sha": "b3162723a0ba141e86d30cd8b5568f863217ccca"
+      },
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/originals/shem.png",
+        "sha256": "2c4778daddcdcdc7f7d0c6c7aec2abcf42ea58804afe3b553ed7999e7a680e60",
+        "bytes": 3644044
+      },
+      "preferred": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/shem.png",
+        "sha256": "1024c01c77cdcc72a30cc4f8cc237a99fb36dec0cbd55cd37043cc43d3dbb6c3",
+        "bytes": 3611635
+      },
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "character_id": "shems-wife",
+      "scope": "flood-era",
+      "decision": "owner_approved",
+      "profile": {
+        "path": "art-direction/characters/shems-wife/v1.json",
+        "git_blob_sha": "e6a8db67f8e9063a7dc899203d12312f98d0de58"
+      },
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/originals/shems-wife.png",
+        "sha256": "b402e4a570a3ddffce378ed494866031e6902eb6cb59765c71bde7921820ac43",
+        "bytes": 3641052
+      },
+      "preferred": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/shems-wife.png",
+        "sha256": "0257173773ac30e60f235a2bc9ed57417fcb73a5cb731621c017e68c01556097",
+        "bytes": 3607032
+      },
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "character_id": "ham",
+      "scope": "flood-era",
+      "decision": "owner_approved",
+      "profile": {
+        "path": "art-direction/characters/ham/v1.json",
+        "git_blob_sha": "240780396053eee8abfa8b26b48a4a54476981c0"
+      },
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/originals/ham.png",
+        "sha256": "ab4ee166d635fa50ab517de986b1f95cb9e8b8f702544134c485cc7fe275d173",
+        "bytes": 3487643
+      },
+      "preferred": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/ham.png",
+        "sha256": "544e114d14639a855a89a8507d09e10f25974abc4249441f68f7a741e0364c44",
+        "bytes": 3289147
+      },
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "character_id": "hams-wife",
+      "scope": "flood-era",
+      "decision": "owner_approved",
+      "profile": {
+        "path": "art-direction/characters/hams-wife/v1.json",
+        "git_blob_sha": "e246df3e776656eec71317e2db2b802d54000da9"
+      },
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/originals/hams-wife.png",
+        "sha256": "1fa06e5c3d8461f2eac842ba1d75882b3015b3334d813f772ebb3218e9c7b146",
+        "bytes": 3519641
+      },
+      "preferred": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/hams-wife.png",
+        "sha256": "061d5859e6d05f9c658e655473d291dc4f6ddc86d351dfc47ff3129bb2471688",
+        "bytes": 3512903
+      },
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "character_id": "japheth",
+      "scope": "flood-era",
+      "decision": "owner_approved",
+      "profile": {
+        "path": "art-direction/characters/japheth/v1.json",
+        "git_blob_sha": "18c7a39fcff57c672f72a5663ee7069c82c8609d"
+      },
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/originals/japheth.png",
+        "sha256": "3c6cd77b41474743d40288e06f59fedcdcecac7acf5ca9829ff568a6e2979e23",
+        "bytes": 3467559
+      },
+      "preferred": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/japheth.png",
+        "sha256": "3cf5669d27910807153ed0d4adc2c029be7f417a73137334f437886482a0df11",
+        "bytes": 3477106
+      },
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "character_id": "japheths-wife",
+      "scope": "flood-era",
+      "decision": "owner_approved",
+      "profile": {
+        "path": "art-direction/characters/japheths-wife/v1.json",
+        "git_blob_sha": "97122609d7b8b686f819dd7353525acfdf70c901"
+      },
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/originals/japheths-wife.png",
+        "sha256": "9113af6f4d1cece3cf0dbd6363ad44c06f453708ced19af97417a3367a41f919",
+        "bytes": 3470979
+      },
+      "preferred": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/japheths-wife.png",
+        "sha256": "6d4f7e89b52c763feb2e6565de718c1c168fcb97593c3205010fbf1015fb565f",
+        "bytes": 3286237
+      },
+      "dimensions": [
+        1122,
+        1402
+      ]
+    },
+    {
+      "character_id": "household-lineup",
+      "scope": "family comparison only",
+      "decision": "owner_approved",
+      "profile": null,
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/originals/household-lineup.png",
+        "sha256": "a4c8afdc1cd7cc447d4d158402171e00ecb2cf99997769fcfe1ed461f9f901e0",
+        "bytes": 3630043
+      },
+      "preferred": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/household-lineup.png",
+        "sha256": "8b79cddde417d1c1ec8ea511df2a2288c728666b93936d38f3a5c5e71a2c753c",
+        "bytes": 3667315
+      },
+      "dimensions": [
+        1672,
+        941
+      ]
+    }
+  ]
+}
