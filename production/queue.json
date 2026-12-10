@@ -792,9 +792,44 @@
         "sha256": "f43e76317be4744194976ea0df83e9ad14b4ddca1dc9762a57ba27eabae6c30f",
         "bytes": 2049
       },
-      "status": "claimed",
+      "status": "generating",
       "ready_for_generation": true,
-      "attempts": [],
+      "attempts": [
+        {
+          "id": "6b065384878e4856ab657cb9ee736b08",
+          "run_id": "worker-a-test03-text-v1-36512fe3-1c20-8325-bb1d-e28c099a536d",
+          "status": "reserved",
+          "reserved_at": "2026-12-10T13:55:17+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-007-v001-v005-text-v1.txt",
+            "sha256": "6f7c533d13e96cf0132e03e7b93e53ae90fb573d5adefbde9168e085080c2e36",
+            "bytes": 1576
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-007-v001-v005-text-v1.md",
+              "sha256": "4e48a06fc066b44cb0ee172e69cff4f45a8f4fc4d02f9ebae88ac70db3594d89",
+              "bytes": 3406
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "parallel_test"
+          },
+          "claim_publication_commit": "ea24b0f64972c7a6aac61036f66e75e13a0a8f16",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          },
+          "request_mode": "new_text_only_v1",
+          "editorial_review": {
+            "path": "production/editorial/genesis-007-v001-v005-text-v1-review.json",
+            "sha256": "011a312f0c8be71f28200adb75aa0172418a03f75ec86b8b1eb275dc8d498d5c",
+            "bytes": 2962
+          }
+        }
+      ],
       "artifacts": [],
       "review": null,
       "claim": {
@@ -1638,7 +1673,7 @@
       "id": "worker-a-test03-text-v1-36512fe3-1c20-8325-bb1d-e28c099a536d",
       "kind": "background_automation",
       "started_at": "2026-12-10T13:53:41+00:00",
-      "generation_calls": 0,
+      "generation_calls": 1,
       "scene_ids": [
         "genesis-007-v001-v005"
       ],
