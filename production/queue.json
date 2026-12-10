@@ -1170,7 +1170,7 @@
         {
           "id": "82c33a24be234582aa5cc740dd78e775",
           "run_id": "test03-cont-000012-01",
-          "status": "reserved",
+          "status": "dispatched",
           "reserved_at": "2026-12-10T21:26:00+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -1199,7 +1199,10 @@
             "path": "production/editorial/genesis-007-v017-v020-continuation-v1-review.json",
             "sha256": "08b20577c0d3376840353505ac2a3ee1e82b772b71f495dce08b42ab379f6997",
             "bytes": 1062
-          }
+          },
+          "authorized_at": "2026-12-10T21:28:39+00:00",
+          "dispatch_id": "1ef33c17639a4eabb0e1df3a4c3b6bd3",
+          "reservation_publication_commit": "8c881f384d8351b7368cceaae52d4bdd527b2e50"
         }
       ],
       "artifacts": [],
