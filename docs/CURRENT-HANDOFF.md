@@ -2,7 +2,7 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
-**Last verified:** 2026-12-10, 07:29 Mountain (America/Boise). Production and review state verified against main `0a8e85c4132da358920799ec205e0c9782b016c9`, before publishing this handoff. [Passing push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48565199298). Later commits and task executions may supersede this snapshot.
+**Last verified:** 2026-12-10 07:35 MST. Metadata checkpoint `d1dbde8cf3740421cfa301cf186d1b281f0abbda`, tree `efb49b5b44b6efc402238067fee708d9087abdfa`. Exact Git tree readback matched and [push CI passed](https://github.com/bentlema/bible-visual-guide/actions/runs/48569361054). Reconcile subsequent work with live main.
 
 ## Resume procedure
 
@@ -21,14 +21,13 @@
 - Preserve the 195 inherited accepted book/chapter paintings, historical Test 01/02 archives, blocked VBG-000004 (Genesis 6:1–4), deferred VBG-000007/000008 (Genesis 6:13–22), and historical recovery gaps. Do not regenerate missing or accepted images without authorization.
 - Published acceptance checkpoint: `0a8e85c4132da358920799ec205e0c9782b016c9`. No new image batch is authorized by this handoff.
 
-## Active work — editable art direction
+## Completed milestone — editable art direction
 
-Owner approved [ADR: versioned editable art direction](ART-DIRECTION-DECISION.md). Initial implementation was published at `570fc96d3aabcebd31a222133215758f10af7d40`.
+The [accepted decision](ART-DIRECTION-DECISION.md) and initial metadata at `570fc96d3aabcebd31a222133215758f10af7d40` now have a working [preview, impact query and validator](../scripts/art_direction.py). The [metadata guide](../art-direction/README.md) covers the production workflow, scene overrides, exact request preservation and incremental backfill.
 
-- [Metadata contract](../art-direction/README.md), [Noah profile](../art-direction/characters/noah/v1.json), [style profile](../art-direction/styles/visual-bible/v1.json), [ark profile](../art-direction/subjects/noahs-ark/v1.json), two scene specifications and two output-provenance records, [impact/validation script](../scripts/art_direction.py), and tests are published.
-- Coordinator's metadata continuation was observed **in progress**, run `f29dcb32-458c-832d-99e2-c3cf351046c6`, started 07:29:19 Mountain Dec 10 (scheduled 07:30:24). It is to complete actual-pixel output descriptions, minimal draft prompt assembly/preview, version/override/age tests, workflow integration and lightweight historical backfill planning. Zero image calls. Inspect its actual latest result before changing files or assigning duplicate work.
-- At the last snapshot, the two intended specifications existed; actual observed output descriptions were pending metadata work. The paintings themselves have passed independent visual review. Do not conflate these two statuses.
-- After metadata continuation, verify current main, results, tests and CI; show pilot paintings and findings to owner if needed; seek approval for remaining ten before activating them. Historical metadata backfill proceeds incrementally, not as a gate on image production.
+The coordinator directly inspected the hash-verified PNGs for VBG-000009 and VBG-000015 and completed both output records with observations, uncertainty and the existing independent acceptance receipts. A third observation records the earlier accepted Noah in Genesis 6:9–12, with its historical prompt and attempt. There are two indexed scene specifications and three inspected outputs. All 44 standard-library tests, metadata validation, queue validation, gallery check and collection verification passed. This milestone used zero image-generation calls.
+
+Next metadata work can begin with the remaining earlier Noah original in Genesis 6:5–8 and then the other generated originals. The 195 inherited paintings still need incremental indexing. Proposed appearance revisions can be previewed in text. The ten held production assignments still require the owner's decision.
 
 ## Existing reusable scheduled tasks
 
@@ -36,7 +35,7 @@ All four use a new chat for each run, as last verified. Reuse the existing tasks
 
 | Sequence / role | Task ID | Model / thinking | Last observed state |
 |---|---|---|---|
-| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | Astra / Extra High | Metadata continuation running |
+| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | Astra / Extra High | Metadata published and verified; run finalizing handoff |
 | 000004 Worker A | `6b19dccb73c08190a5c4f655a10a4de5` | Sol / Light | Pilot complete |
 | 000005 Worker B | `6b19dd04b8408190a57e7d6e2403287e` | Sol / Light | Pilot complete |
 | 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | Sol / Extra High | Final pilot review complete |
