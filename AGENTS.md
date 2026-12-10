@@ -17,6 +17,10 @@ This repository is the durable home for the Visual Bible painting workflow. The 
 - Keep shared queue and gallery publication serialized. Do not force-push, reset published work, or modify the separate `bentlema/bible-study-guide` repository.
 - Maintain checkpoints so a fresh worker can continue without the old conversation. Stop when the configured pilot or production limit is reached.
 
+## Character likeness approval before finite 100-image production
+
+Follow [the owner-approved character continuity gate](docs/CHARACTER-APPROVAL-GATE.md). Do not arm or dispatch the 100-image test until all depicted identifiable people in the manifest have individually owner-approved versioned visual profiles, scene pins and resolved prompts, and the validated independent review/CI and release check pass. This is a later owner prerequisite overriding earlier start-now instructions. Preserve running Test 03 work, existing originals and prior review/ledger evidence; do not generate extra reference portraits without a bounded authorization or use the 100 narrative calls for them.
+
 ## Implementation
 
 Use Python's standard library for queue/state management where practical. Test state transitions, duplicate prevention, publication requirements, integrity checks, and budget enforcement. Keep image generation separate from deterministic validation and gallery building.
