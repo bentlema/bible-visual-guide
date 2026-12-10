@@ -1,4 +1,5 @@
 """Two-slot queue and real competing Git checkout tests. No image service or paid calls."""
+import hashlib
 import json
 from pathlib import Path
 import shutil
@@ -225,6 +226,127 @@ class GitConcurrencyTests(unittest.TestCase):
     def publish(self, root):
         self.commit(root)
         self.git(root, "push", "origin", "HEAD:main")
+
+    def head(self, root):
+        return self.git(root, "rev-parse", "HEAD").stdout.strip()
+
+    def stage_editorial(self, root):
+        editorial = root / "production/editorial"
+        editorial.mkdir()
+        catalog_dir = root / "catalog"
+        catalog_dir.mkdir()
+        scenes = []
+        q = self.queue(root)
+        for n, sid in enumerate(("new-first", "new-second"), 4):
+            scene = {"id": sid, "production_sequence": f"VBG-{n:06}", "chapter": 6,
+                     "verse_start": n, "verse_end": n, "title": sid,
+                     "brief_path": f"production/scenes/{sid}.md", "prompt_path": f"production/prompts/{sid}.txt",
+                     "reference_paths": ["assets/reference.png"]}
+            for key in ("brief_path", "prompt_path"):
+                path = root / scene[key]
+                path.parent.mkdir(exist_ok=True)
+                path.write_text(f"Test-only editorial fixture for {sid}\n")
+            review_relative = f"production/editorial/{sid}.json"
+            review_path = root / review_relative
+            review_path.write_text(json.dumps({"scene_id": sid, "decision": "ready", "author": "test-author",
+                                               "reviewer": "test-reviewer", "inputs": q.editorial_inputs(scene)}))
+            raw = review_path.read_bytes()
+            scene["editorial_review"] = {"path": review_relative, "bytes": len(raw),
+                                         "sha256": hashlib.sha256(raw).hexdigest()}
+            scenes.append(scene)
+        (catalog_dir / "genesis-scene-plan.json").write_text(json.dumps({"scenes": scenes}))
+        plan = editorial / "plan.json"
+        plan.write_text(json.dumps({"batch_id": "parallel-test-91", "scenes": scenes}))
+        return plan.relative_to(root)
+
+    def test_rollover_and_archive_through_exact_published_checkpoints(self):
+        root = self.seed
+        q = self.queue(root)
+        old_head = self.head(root)
+        with self.assertRaisesRegex(QueueError, "terminal"):
+            q.close_batch("test-batch", old_head)
+        q.assign_workers()
+        self.publish(root)
+        for worker, sid, run_id, color in ((A, FIRST, "old-a", 10), (B, SECOND, "old-b", 20)):
+            claim(q, root, worker, run_id)
+            self.publish(root)
+            q.begin(run_id, sid, "production/prompt.txt")
+            self.publish(root)
+            q.authorize(run_id, sid)
+            self.publish(root)
+            record(q, root, sid, run_id, color)
+            self.publish(root)
+            review(q, root, sid)
+            self.publish(root)
+
+        plan = self.stage_editorial(root)
+        self.publish(root)
+        prior_head = self.head(root)
+        prior = state(root)
+        self.assertEqual(q.status()["limits"]["reserved_calls_today"], 2)
+        with self.assertRaisesRegex(QueueError, "expected head"):
+            q.rollover("test-batch", "parallel-test-91", old_head, plan)
+        q.rollover("test-batch", "parallel-test-91", prior_head, plan)
+        rolled = state(root)
+        self.assertFalse(rolled["control"]["enabled"])
+        self.assertEqual(rolled["archived_batches"], [{"source_commit": prior_head,
+                         "control": prior["control"], "batch": prior["parallel_batch"]}])
+        self.assertEqual(rolled["scenes"][:3], prior["scenes"])
+        self.assertEqual(rolled["runs"], prior["runs"])
+        self.assertEqual(q.status()["limits"]["remaining_today"], 2)
+        with self.assertRaises(QueueError):
+            q.arm_batch("parallel-test-91", prior_head)  # unpublished rollover
+        self.publish(root)
+        rolled_head = self.head(root)
+        stale = self.clone("stale-arm")
+        with self.assertRaisesRegex(QueueError, "explicit prepared"):
+            q.arm_batch("test-batch", rolled_head)
+        q.arm_batch("parallel-test-91", rolled_head)
+        self.publish(root)
+        with self.assertRaises(QueueError):
+            self.queue(stale).arm_batch("parallel-test-91", rolled_head)
+        fresh = self.clone("fresh-arm")
+        created = self.queue(fresh).assign_workers()["created"]
+        self.assertEqual([created[worker]["scene_id"] for worker in (A, B)], ["new-first", "new-second"])
+        self.publish(fresh)
+        root, q = fresh, self.queue(fresh)
+
+        modifications = [
+            lambda data: data["archived_batches"][0]["control"].update(max_generation_calls_total=3),
+            lambda data: data["scenes"][0]["attempts"][0].update(run_id="old-b"),
+            lambda data: data["control"].update(max_generation_calls_total=5),
+            lambda data: data["parallel_batch"]["assignments"].pop(B),
+            lambda data: data["parallel_batch"]["assignments"][A].update(id=prior["parallel_batch"]["assignments"][A]["id"]),
+            lambda data: data["scenes"][1]["attempts"][0].update(id=data["scenes"][0]["attempts"][0]["id"]),
+        ]
+        qpath = root / "production/queue.json"
+        original = qpath.read_bytes()
+        for tamper in modifications:
+            modify(root, tamper)
+            with self.assertRaises(QueueError):
+                q.validate()
+            qpath.write_bytes(original)
+
+        for worker, sid, run_id, color in ((A, "new-first", "new-a", 30), (B, "new-second", "new-b", 40)):
+            claim(q, root, worker, run_id)
+            self.publish(root)
+            q.begin(run_id, sid, f"production/prompts/{sid}.txt")
+            self.publish(root)
+            q.authorize(run_id, sid)
+            self.publish(root)
+            record(q, root, sid, run_id, color)
+            self.publish(root)
+            review(q, root, sid)
+            self.publish(root)
+        self.assertEqual(q.status()["limits"]["remaining_total"], 0)
+        self.assertFalse(q.status()["enabled"])
+        q.close_batch("parallel-test-91", self.head(root))
+        self.publish(root)
+        final = self.clone("archived-final")
+        self.assertTrue(self.queue(final).validate()["valid"])
+        self.assertEqual(len(state(final)["archived_batches"]), 2)
+        self.assertEqual((final / f"assets/originals/{FIRST}.png").read_bytes(), png(10))
+        self.assertEqual((final / "assets/originals/new-second.png").read_bytes(), png(40))
 
     def test_real_non_fast_forward_claim_and_result_conflicts(self):
         coordinator = self.clone("coordinator")

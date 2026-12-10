@@ -12,6 +12,8 @@ jobs:
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, pinned during setup
+        with:
+          fetch-depth: 0
       - name: Test queue transitions and recovery
         run: python3 -m unittest discover -s tests -v
       - name: Validate scene queue

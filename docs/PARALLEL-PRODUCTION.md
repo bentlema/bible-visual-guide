@@ -22,3 +22,6 @@ CI must pass existing regression tests and new parallel tests including competin
 
 ## Parallel peer-claim clarification (2026-12-09)
 A healthy, ownership-consistent claim, reserved attempt or active dispatch belonging to the other assigned worker is expected, not an unresolved attempt by itself. Stop for one's own previously claimed/dispatched slot, global needs_reconciliation, a stale/abandoned/ambiguous peer, paused controls or a failed CLI guard. Never replay a dispatch, never claim another worker's scene, and do not skip exact publication verification. The first test exposed this prompt ambiguity: Worker B stopped with zero calls while A had an active claim. Complete the remaining unused B assignment, review both originals and close the bounded batch before any new test. See [GitHub-only Genesis/Exodus trial](GENESIS-EXODUS-PRODUCTION-TRIAL.md) and [deferred storage options](STORAGE-ARCHITECTURE-OPTIONS.md).
+## Concurrency confirmation Test 02
+
+The follow-up uses explicit archival, rollover and arming transitions for a finite two-call batch. See [Test 02](PARALLEL-TEST-02.md) for the specific passages, editorial review gate, commands and timing evidence. Genesis 6:1–4 remains blocked.

@@ -1,0 +1,47 @@
+{
+  "batch_id": "parallel-test-02",
+  "scenes": [
+    {
+      "id": "genesis-006-v013-v017",
+      "chapter": 6,
+      "verse_start": 13,
+      "verse_end": 17,
+      "title": "The Flood announced and the ark specified",
+      "production_sequence": "VBG-000007",
+      "book": "Genesis",
+      "priority": 70,
+      "passage": "Genesis 6:13–17",
+      "brief_path": "production/scenes/genesis-006-v013-v017.md",
+      "prompt_path": "production/prompts/genesis-006-v013-v017.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg",
+        "assets/paintings/exodus-03.jpg",
+        "assets/originals/genesis-006-v005-v008.png",
+        "assets/originals/genesis-006-v009-v012.png"
+      ]
+    },
+    {
+      "id": "genesis-006-v018-v022",
+      "chapter": 6,
+      "verse_start": 18,
+      "verse_end": 22,
+      "title": "Covenant, preservation, provision, and obedience",
+      "production_sequence": "VBG-000008",
+      "book": "Genesis",
+      "priority": 80,
+      "passage": "Genesis 6:18–22",
+      "brief_path": "production/scenes/genesis-006-v018-v022.md",
+      "prompt_path": "production/prompts/genesis-006-v018-v022.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg",
+        "assets/paintings/exodus-03.jpg",
+        "assets/originals/genesis-006-v005-v008.png",
+        "assets/originals/genesis-006-v009-v012.png"
+      ]
+    }
+  ]
+}

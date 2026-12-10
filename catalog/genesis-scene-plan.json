@@ -323,7 +323,8 @@
       "verse_end": 17,
       "title": "The Flood announced and the ark specified",
       "source_path": "source/genesis-chapters/06.md",
-      "status": "not_queued"
+      "status": "not_queued",
+      "production_sequence": "VBG-000007"
     },
     {
       "id": "genesis-006-v018-v022",
@@ -332,7 +333,8 @@
       "verse_end": 22,
       "title": "Covenant, preservation, provision, and obedience",
       "source_path": "source/genesis-chapters/06.md",
-      "status": "not_queued"
+      "status": "not_queued",
+      "production_sequence": "VBG-000008"
     },
     {
       "id": "genesis-007-v001-v005",
