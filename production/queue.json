@@ -1779,7 +1779,7 @@
         {
           "id": "af9552d303914d248c5cf220923fa081",
           "run_id": "test03-cont-000018-01",
-          "status": "reserved",
+          "status": "dispatched",
           "reserved_at": "2026-12-10T21:24:19+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -1808,7 +1808,10 @@
             "path": "production/editorial/genesis-008-v020-v022-continuation-v1-review.json",
             "sha256": "67b52354649fa8fb5e320fdd42c0023b65dc110d048525c48a47d0f555e250c6",
             "bytes": 1022
-          }
+          },
+          "authorized_at": "2026-12-10T21:26:39+00:00",
+          "dispatch_id": "5efb5623174340ce9fa9154118653a00",
+          "reservation_publication_commit": "2c4faa25d826fd1984a0dd72194beea97ef212d2"
         }
       ],
       "artifacts": [],
