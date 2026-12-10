@@ -1,0 +1,25 @@
+{
+  "scene_id": "genesis-007-v011-v016",
+  "author": "000003",
+  "author_commit": "9598e987a74ace765e00e4d5a7cfe432386f0fb9",
+  "reviewer": "000006",
+  "decision": "ready",
+  "findings": "Genesis 7:11–16 retains the dated onset, the fountains and the LORD's agency in the brief. The closed side door and ground-level rain portray the onset with the household unseen, without depicting a person, a hand, or peak floodwater. The completed hull follows the pinned ark profile.",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-007-v011-v016-text-v1.md",
+      "bytes": 2760,
+      "sha256": "6476a1d133b85db28e6280d62130074b9763beffd0112acad8ee89210fa9d9f3"
+    },
+    {
+      "path": "production/prompts/genesis-007-v011-v016-text-v1.txt",
+      "bytes": 903,
+      "sha256": "6934bf154c5e9a8f0fb267d3219b533f61f5fc17499bf1d52b4fb7b42f787bf9"
+    },
+    {
+      "path": "art-direction/scenes/genesis-007-v011-v016/v1.json",
+      "bytes": 4614,
+      "sha256": "de89f8594c4c95d63cedd32aadb500df8ede6a985ed01094321f0f2da02189d9"
+    }
+  ]
+}

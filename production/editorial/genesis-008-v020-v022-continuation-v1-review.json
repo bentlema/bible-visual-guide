@@ -1,0 +1,25 @@
+{
+  "scene_id": "genesis-008-v020-v022",
+  "author": "000003",
+  "author_commit": "9598e987a74ace765e00e4d5a7cfe432386f0fb9",
+  "reviewer": "000006",
+  "decision": "ready",
+  "findings": "Genesis 8:20–22 preserves the clean beasts and fowl and God's commitment in the brief. Noah's bowed pose, plain altar, smoke and embers convey the offering in one illustrative instant, with no visible carcasses, season montage, or premature covenant bow.",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-008-v020-v022-text-v1.md",
+      "bytes": 2489,
+      "sha256": "fd4b8110c679c4b82756e949b41dbb52f273ae0a28d6c9cb8c2bec25b4d73890"
+    },
+    {
+      "path": "production/prompts/genesis-008-v020-v022-text-v1.txt",
+      "bytes": 885,
+      "sha256": "eb00f647cdf51a425be88941d7f9711e5a986f8227bfc31ab7d0f83a7bd2c127"
+    },
+    {
+      "path": "art-direction/scenes/genesis-008-v020-v022/v1.json",
+      "bytes": 4831,
+      "sha256": "6f2c8348281c8f7810d9c6e2ccb4eecb1fa06cbd7b223113e646bebbf0fb2951"
+    }
+  ]
+}

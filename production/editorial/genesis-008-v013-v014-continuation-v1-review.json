@@ -1,0 +1,25 @@
+{
+  "scene_id": "genesis-008-v013-v014",
+  "author": "000003",
+  "author_commit": "9598e987a74ace765e00e4d5a7cfe432386f0fb9",
+  "reviewer": "000006",
+  "decision": "ready",
+  "findings": "Genesis 8:13–14 keeps the first-month observation distinct from the second-month drying date. Only Noah is shown, with consistent older appearance and a displaced covering whose mechanism remains unspecified. The dry ground and overhead covering distinguish this view from the dove's window and the later exit.",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-008-v013-v014-text-v1.md",
+      "bytes": 2427,
+      "sha256": "7ac6184898969d96af99c013eda97f1055c6dabe5cd94d08a4936c281aacb9a0"
+    },
+    {
+      "path": "production/prompts/genesis-008-v013-v014-text-v1.txt",
+      "bytes": 1051,
+      "sha256": "67bd4bf8b218b1e95eeecff198e92a41416e40920d94deac0d9fab0e8b84d9c4"
+    },
+    {
+      "path": "art-direction/scenes/genesis-008-v013-v014/v1.json",
+      "bytes": 5505,
+      "sha256": "8888749e2037e0f63e7bedc73e4c0bddc7dc280c8495c24d980c86c868b69d5c"
+    }
+  ]
+}
