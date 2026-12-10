@@ -74,18 +74,18 @@
       "reading_map": "source/genesis-chapters/09.md",
       "brief": {
         "path": "production/scenes/genesis-009-v018-v023-text-v1.md",
-        "bytes": 1524,
-        "sha256": "bcddbb877b214f63aca5e9746e344e93eeb74982b3bc252780a62df3afb10bef"
+        "bytes": 1467,
+        "sha256": "60aae040bdcdb44508577951b669f0ec46c686ac2ac9c2a09273b510ff8d6338"
       },
       "scene_spec": {
         "path": "art-direction/scenes/genesis-009-v018-v023/v1.json",
-        "bytes": 3719,
-        "sha256": "6a0a56c40cc100606ab49ccb6aa6cedd554491efe942fc08c74e7740e2dde483"
+        "bytes": 4002,
+        "sha256": "453a563a60729cc579d4e6776812d250f1d2ac492ee0fdc100b138e8320276ff"
       },
       "prompt": {
         "path": "production/prompts/genesis-009-v018-v023-text-v1.txt",
-        "bytes": 801,
-        "sha256": "6d7b29059586baa37469e6c48eca8b6a06f1c0473220579327d0dd0e05fb95e6"
+        "bytes": 744,
+        "sha256": "44cc53ae51491104f81b91c687945aa0edb5e15503000d00dbfb4ef26a44ef9c"
       }
     },
     {
@@ -824,22 +824,22 @@
       "verse_start": 2,
       "verse_end": 6,
       "title": "A son is promised, and faith is counted for righteousness",
-      "pictured_moment": "Put Abram's open face in the foreground as he looks up outside; a narrow field of countless stars is enough to support the comparison.",
+      "pictured_moment": "Inside Abram's household dwelling, show him asking what God will give him while he remains childless.",
       "reading_map": "source/genesis-chapters/15.md",
       "brief": {
         "path": "production/scenes/genesis-015-v002-v006-text-v1.md",
-        "bytes": 1501,
-        "sha256": "122f37541c3356896a10a66d4019b43517597da7c516962ae903700a4d40b35e"
+        "bytes": 1693,
+        "sha256": "84d893da0f602f379ba379014e04e29b949bc880f3b0eee576feb6a15c5f4a7d"
       },
       "scene_spec": {
         "path": "art-direction/scenes/genesis-015-v002-v006/v1.json",
-        "bytes": 3772,
-        "sha256": "4684b6f990ff83053411c7add6eedd4d0bf9438f744c5e409d86f69f80cf6fc6"
+        "bytes": 4283,
+        "sha256": "da0085cd426ce34dae3351483915162f72bed8330a26b3330a7ed575e03c3f9a"
       },
       "prompt": {
         "path": "production/prompts/genesis-015-v002-v006-text-v1.txt",
-        "bytes": 811,
-        "sha256": "a28478bafa536b2b88bb756361d3c9fd9764107c851fc189cc70a4f660b163fd"
+        "bytes": 1003,
+        "sha256": "0adc81e456f99fb85972fe391dae1f3a49546b9eeef46a869ebc4c04c1abddcf"
       }
     },
     {
@@ -1006,22 +1006,22 @@
       "verse_start": 10,
       "verse_end": 12,
       "title": "Descendants, a named son, and his future announced",
-      "pictured_moment": "At the same spring, frame Hagar listening closely with a hand against her garment, the surrounding wilderness in soft focus.",
+      "pictured_moment": "Tight waist-level view at the fountain as the promise of a son named Ishmael is given.",
       "reading_map": "source/genesis-chapters/16.md",
       "brief": {
         "path": "production/scenes/genesis-016-v010-v012-text-v1.md",
-        "bytes": 1249,
-        "sha256": "72df281635767e655ef4cd3344f8d0e847dac78291e8099697a8da40fe9f4a92"
+        "bytes": 1450,
+        "sha256": "f56563113892ff205c67e48a3ef91e32946ade1a034789285461022a81b43f30"
       },
       "scene_spec": {
         "path": "art-direction/scenes/genesis-016-v010-v012/v1.json",
-        "bytes": 3658,
-        "sha256": "cec901599dded00f077861f97b771779b180b838592aaa4920c6d7bf07bdeae7"
+        "bytes": 4185,
+        "sha256": "a5014f46003ed5977cb6e096b0db382c052aed964ede3dd917eb8ad1629dc5df"
       },
       "prompt": {
         "path": "production/prompts/genesis-016-v010-v012-text-v1.txt",
-        "bytes": 755,
-        "sha256": "bec594d18f8136a4c9a946427441c36afb6e0dfbaefa00f9897ab189353e55b7"
+        "bytes": 956,
+        "sha256": "9b882dee9c411e656e60335a4163d272c3d82992dc00285f2e53d42dd98686f7"
       }
     },
     {

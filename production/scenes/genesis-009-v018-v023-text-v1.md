@@ -19,6 +19,6 @@ At the dim tent flap two adult brothers step backwards together carrying a broad
 
 ## Continuity
 
-Noah has a weathered warm-brown face, a prominent nose, a full silver-gray beard, sand-colored headcloth and a rust-brown fringed mantle over a buff tunic where visible.
+Noah remains out of view behind the cloth except for his covered feet; frame the two brothers and their garment.
 
 Chapter image for comparison: assets/paintings/genesis-09.jpg. This subsection has its own focal action. Existing artwork is an editorial reference only.

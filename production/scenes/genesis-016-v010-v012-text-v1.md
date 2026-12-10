@@ -12,7 +12,7 @@ Ge 16:12 And he will be a wild man; his hand [will be] against every man, and ev
 
 ## Depicted moment and artistic choices
 
-At the same spring, frame Hagar listening closely with a hand against her garment, the surrounding wilderness in soft focus. Her son and his descendants are still promised; do not show a grown warrior, an army, or a child already born.
+Tight waist-level view at the fountain as the promise of a son named Ishmael is given. Hagar rises from the stones, resting one hand protectively over her clothed pregnancy; her other hand releases the stone edge. Crop the distant path and the speaker entirely; glancing light on her hand and garment makes the unborn child, rather than the act of answering a visitor, the center of the frame. Keep the child and his descendants unseen.
 
 ## Continuity
 

@@ -14,6 +14,14 @@
   "artistic_staging": "At the dim tent flap two adult brothers step backwards together carrying a broad garment on their shoulders. Show a glimpse of their father's covered feet; keep the interior otherwise hidden. A few vines beyond the tent place the household in its new occupation.",
   "cast": [
     {
+      "appearance_overrides": {
+        "face": "Hidden by tent and mantle; do not show.",
+        "hair": "Not visible.",
+        "beard": "Not visible.",
+        "build": "Not visible except for the covered feet.",
+        "wardrobe": "Covered feet only; the brothers carry a garment.",
+        "posture": "Resting out of view."
+      },
       "character_id": "noah",
       "profile": "art-direction/characters/noah/v1.json",
       "life_stage": null,
@@ -48,16 +56,16 @@
     "visible divine figure",
     "graphic violence"
   ],
-  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At the dim tent flap two adult brothers step backwards together carrying a broad garment on their shoulders. Show a glimpse of their father's covered feet; keep the interior otherwise hidden. A few vines beyond the tent place the household in its new occupation. Noah has a weathered warm-brown face, a prominent nose, a full silver-gray beard, sand-colored headcloth and a rust-brown fringed mantle over a buff tunic where visible. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At the dim tent flap two adult brothers step backwards together carrying a broad garment on their shoulders. Show a glimpse of their father's covered feet; keep the interior otherwise hidden. A few vines beyond the tent place the household in its new occupation. Noah remains out of view behind the cloth except for his covered feet; frame the two brothers and their garment. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
   "source_brief": {
     "path": "production/scenes/genesis-009-v018-v023-text-v1.md",
-    "bytes": 1524,
-    "sha256": "bcddbb877b214f63aca5e9746e344e93eeb74982b3bc252780a62df3afb10bef"
+    "bytes": 1467,
+    "sha256": "60aae040bdcdb44508577951b669f0ec46c686ac2ac9c2a09273b510ff8d6338"
   },
   "candidate_prompt": {
     "path": "production/prompts/genesis-009-v018-v023-text-v1.txt",
-    "bytes": 801,
-    "sha256": "6d7b29059586baa37469e6c48eca8b6a06f1c0473220579327d0dd0e05fb95e6"
+    "bytes": 744,
+    "sha256": "44cc53ae51491104f81b91c687945aa0edb5e15503000d00dbfb4ef26a44ef9c"
   },
   "editorial_references": [
     {

@@ -14,7 +14,7 @@ Ge 15:6 And he believed in the LORD; and he counted it to him for righteousness.
 
 ## Depicted moment and artistic choices
 
-Put Abram's open face in the foreground as he looks up outside; a narrow field of countless stars is enough to support the comparison. Keep a future child absent. The emotional focus is the listener's trust, distinct from the chapter's sky panorama.
+Inside Abram's household dwelling, show him asking what God will give him while he remains childless. Place Abram in the foreground speaking into quiet space, a steward at ordinary household work beyond the doorway. Keep the steward's identity unstated; the text names Eliezer in Abram's question but does not place him at this exchange. Remain indoors before the later command to look toward heaven, with neither stars nor an altar visible.
 
 ## Continuity
 
