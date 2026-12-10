@@ -7,7 +7,7 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from capacity_likenesses import verify_likenesses
+from capacity_likenesses import ROSTER, verify_likenesses
 from queue import (CAPACITY_BATCHES, CONTINUATION_SCENES, FINAL_52, PHASE_4, TEST_03, WORKERS, Queue, QueueError, fingerprint, git,
                    parse_time, require, strict_json, within)
 
@@ -17,10 +17,6 @@ REVIEWED_MANIFEST = "d1fa8d1fce78312d38be51876d3dcfa40045a1fb5f6188ea4e507593f5c
 REVIEW_URL = "https://github.com/bentlema/bible-visual-guide/pull/10#pullrequestreview-6288380845"
 CORRECTION = "genesis-007-v006-v010"
 BOISE = ZoneInfo("America/Boise")
-
-
-SECOND_MANIFEST = "production/manifests/genesis-100-second-52-v1.json"
-SECOND_REVIEW = "production/editorial/genesis-100-second-52-v1-review.json"
 
 
 def next_batch(prior):
@@ -46,10 +42,10 @@ def planned_limits(attempts, observed_at, platform_day_cap, tranche=PHASE_4, cal
 
 
 def check_manifest(root, state, review_file, tranche=PHASE_4):
-    path = MANIFEST if tranche == PHASE_4 else SECOND_MANIFEST
-    manifest_print = fingerprint(root, path)
     review_path, _ = within(root, review_file, "production/editorial")
     review = strict_json(review_path)
+    path = review["manifest"]["path"]
+    manifest_print = fingerprint(root, path, "production/manifests")
     require(review.get("manifest") == manifest_print and review.get("decision") == "ready"
             and isinstance(review.get("author"), str) and review["author"].strip()
             and isinstance(review.get("reviewer"), str) and review["reviewer"].strip()
@@ -158,7 +154,7 @@ def closed_evidence(queue, state, review_file, platform_day_cap, now, calls_per_
     require(len(set(owners.values())) == len(owners), "Queue invocation split across scheduler occurrences")
     manifest = check_manifest(root, state, review_file, tranche)
     attempts = [attempt for s in state["scenes"] for attempt in s["attempts"]]
-    return {"status": "local_evidence_verified", "manifest": manifest, "likeness_review": likeness_review,
+    return {"status": "local_evidence_verified", "tranche": tranche, "manifest": manifest, "likeness_review": likeness_review,
             "worker_results_to_reconcile": dict(sorted(scheduler_ids.items())), "originals_and_receipts": outputs,
             "proposed_controls": planned_limits(attempts, now, platform_day_cap, tranche, calls_per_run),
             "dispatch_authorized": False}
@@ -251,13 +247,12 @@ def verify_published_evidence(root, head, report, review, release):
         require(reviewed == REVIEWED_HEAD and manifest["sha256"] == REVIEWED_MANIFEST
                 and attest.get("review_url") == REVIEW_URL, "Exact independent first-tranche review required")
     else:
-        require(manifest["path"] in {MANIFEST, SECOND_MANIFEST}
-                and (manifest["path"] == MANIFEST or review["path"] == SECOND_REVIEW)
-                and re.fullmatch(r"000006/[^/\s]+", attest["reviewer"])
+        require(re.fullmatch(r"000006/[^/\s]+", attest["reviewer"])
                 and re.fullmatch(r"https://github.com/bentlema/bible-visual-guide/pull/[0-9]+#(?:issuecomment-|pullrequestreview-)[0-9]+", attest["review_url"]),
-                "Missing independent second-tranche decision")
-        combined = strict_json(root / "production/manifests/genesis-100-v1.json")
-        require([x["manifest"] for x in combined["tranches"]] == [fingerprint(root, MANIFEST), fingerprint(root, SECOND_MANIFEST)]
+                "Missing independent decision on revised inputs")
+        combined = strict_json(root / ROSTER)
+        index = 0 if report["tranche"] == PHASE_4 else 1
+        require(combined["tranches"][index]["manifest"] == manifest
                 and combined["target_distinct_scenes"] == 100, "Manifest differs from 100-scene roster")
     require(re.fullmatch(r"[0-9a-f]{40}", reviewed), "Expected a reviewed commit SHA")
     git(root, "merge-base", "--is-ancestor", reviewed, head)
@@ -277,8 +272,6 @@ def validate_active(queue, state):
     for key in ("release", "manifest", "manifest_review", "likeness_review"):
         item = batch[key]
         require(fingerprint(root, item["path"]) == item, f"Changed Phase 4 {key}")
-    require(batch["manifest"]["path"] == (MANIFEST if batch["id"] == PHASE_4 else SECOND_MANIFEST),
-            "Active trial differs from the independently reviewed manifest")
     head = batch["prepared_from"]
     git(root, "merge-base", "--is-ancestor", head, "HEAD")
     for key in ("release", "manifest", "manifest_review", "likeness_review"):
@@ -297,7 +290,8 @@ def validate_active(queue, state):
                                release.get("calls_per_worker_run", 1))
     require(evidence["originals_and_receipts"] == batch["continuation_evidence"],
             "Predecessor original or receipt fingerprints differ from rollover")
-    require(batch["likeness_review"] == evidence["likeness_review"], "Cast approval changed after preparation")
+    require(batch["manifest"] == evidence["manifest"] and batch["likeness_review"] == evidence["likeness_review"],
+            "Scene manifest or cast approval changed after preparation")
     verify_published_evidence(root, head, evidence, batch["manifest_review"], release)
     limits = evidence["proposed_controls"]
     require(batch["baseline_calls"] == limits["baseline_calls"] and all(
