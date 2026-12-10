@@ -792,7 +792,7 @@
         "sha256": "f43e76317be4744194976ea0df83e9ad14b4ddca1dc9762a57ba27eabae6c30f",
         "bytes": 2049
       },
-      "status": "generated",
+      "status": "accepted",
       "ready_for_generation": true,
       "attempts": [
         {
@@ -847,7 +847,18 @@
           "saved_at": "2026-12-10T13:59:28+00:00"
         }
       ],
-      "review": null,
+      "review": {
+        "reviewer": "000006/81a45d61-3474-8322-b8e6-70f2261c567a",
+        "decision": "accept",
+        "pixels_inspected": true,
+        "reviewed_at": "2026-12-10T14:11:09+00:00",
+        "image_sha256": "4a943eb15b85a29097a7a13f1cdd11a8b9ea57d64b1cf921dd1af8e16d16241a",
+        "notes": {
+          "path": "production/reviews/genesis-007-v001-v005.md",
+          "sha256": "17a1dcbf50aba6da818d3477944160af430652eb283b740dbb8cfa578f7bd79f",
+          "bytes": 2989
+        }
+      },
       "claim": {
         "run_id": "worker-a-test03-text-v1-36512fe3-1c20-8325-bb1d-e28c099a536d",
         "worker": "000004",
@@ -1192,7 +1203,7 @@
         "sha256": "0b3d807169fdc352f21660ea73d7d5961eaab2b37e9de4490e48b26f637f2e74",
         "bytes": 1993
       },
-      "status": "generated",
+      "status": "accepted",
       "ready_for_generation": true,
       "attempts": [
         {
@@ -1247,7 +1258,18 @@
           "saved_at": "2026-12-10T13:57:21+00:00"
         }
       ],
-      "review": null,
+      "review": {
+        "reviewer": "000006/81a45d61-3474-8322-b8e6-70f2261c567a",
+        "decision": "accept",
+        "pixels_inspected": true,
+        "reviewed_at": "2026-12-10T14:11:09+00:00",
+        "image_sha256": "c2165171f0e9e359f23305bf74712d4431ed486f9b3da8496582f663e77c103c",
+        "notes": {
+          "path": "production/reviews/genesis-008-v006-v012.md",
+          "sha256": "8f80142faea748f40c2d3edbd22847b32a8e64e23e7db09956a5ebc05ec3e2dc",
+          "bytes": 2914
+        }
+      },
       "claim": {
         "run_id": "worker-b-test03-text-v1-1732eb4e-e89a-4b76-95f8-3af6fdd1cd5a",
         "worker": "000005",
