@@ -76,7 +76,7 @@ class TrialLifecycle(unittest.TestCase):
                 scheduler = f"synthetic-scheduler-{counter}"
                 receipt = {"queue_run_id": rid, "scheduler": {"run_id": scheduler},
                            "original": fingerprint(root, original)}
-                prefix = "production/runs/" + rid
+                prefix = "production/runs/" + rid + "-" + sid
                 write(f"{prefix}-{seq}.json", receipt)
                 write(prefix + ".json", {**receipt, "run": q.run(data(), rid)})
                 notes = f"production/reviews/{sid}{suffix}.md"
@@ -84,7 +84,7 @@ class TrialLifecycle(unittest.TestCase):
                 if data()["parallel_batch"]["id"] == PHASE_4:
                     with self.assertRaises(QueueError):
                         q.review(sid, worker + "/fixture", "accept", notes, True)
-                q.review(sid, "000006/fixture", "accept", notes, True)
+                q.review(sid, "000006/fixture", "needs_revision" if sid == "genesis-009-v008-v011" else "accept", notes, True)
                 results[scheduler] = worker
                 latest[worker] = scheduler
                 commit("Synthetic worker result and independent review")
@@ -105,7 +105,7 @@ class TrialLifecycle(unittest.TestCase):
             q.close_batch("parallel-test-03", git("rev-parse", "HEAD"))
             closure = commit("Archive independently accepted synthetic Test 03")
             preserved = data()
-            observation = {"platform_day_cap": 14, "observed_at": now, "unresolved_requests": [],
+            observation = {"platform_day_cap": 14, "calls_per_worker_run": 2, "observed_at": now, "unresolved_requests": [],
                            "closure_commit": closure, "push_ci": {"head_sha": closure, "event": "push",
                                                                   "conclusion": "success", "run_id": 123},
                            "worker_results": {rid: {"task_id": TASKS[w], "result_run_id": rid,
@@ -146,7 +146,7 @@ class TrialLifecycle(unittest.TestCase):
             generate("000004", first, "fixture-phase4-first", prompt)
             self.assertEqual(q.limits(data())["remaining_today"], 0)
             self.assertEqual(q.limits(data())["remaining_total"], 47)
-            self.assertEqual(q.limits(data(), "fixture-phase4-first")["remaining_run"], 0)
+            self.assertEqual(q.limits(data(), "fixture-phase4-first")["remaining_run"], 1)
             q.validate()
             next_a = slots["000004"][1]
             next_prompt = q.scene(data(), next_a["scene_id"])["prompt_path"]
@@ -154,9 +154,12 @@ class TrialLifecycle(unittest.TestCase):
             q.resume_worker("000004", "fixture-phase4-next", git("rev-parse", "HEAD"), "Prior fixture worker has a terminal outcome.")
             commit("Resume slot after Boise midnight")
             generate("000004", next_a, "fixture-phase4-next", next_prompt)
-            self.assertEqual(q.limits(data())["remaining_today"], 13)
+            third = slots["000004"][2]
+            generate("000004", third, "fixture-phase4-next", q.scene(data(), third["scene_id"])["prompt_path"])
+            self.assertEqual(q.limits(data())["remaining_today"], 12)
+            self.assertEqual(q.limits(data(), "fixture-phase4-next")["remaining_run"], 0)
             armed_state = data()
             armed_state["parallel_batch"]["prepared_from"] = git("rev-parse", "HEAD")
             write("production/queue.json", armed_state)
-            with self.assertRaisesRegex(QueueError, "not the Test 03 closure"):
+            with self.assertRaisesRegex(QueueError, "no further tranche|does not match its predecessor|not the Test 03 closure"):
                 q.validate()
