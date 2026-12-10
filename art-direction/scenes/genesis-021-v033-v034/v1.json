@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-021-v033-v034",
+  "production_sequence": "VBG-000082",
+  "version": 1,
+  "passage": "Genesis 21:33–34",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "At Beersheba show Abraham calling on the name of the everlasting God beside the grove he planted. Wind moves the foliage while the encampment recedes into the distance.",
+  "biblical_facts": "Abraham worships the everlasting God at Beersheba.",
+  "artistic_staging": "At Beersheba show Abraham calling on the name of the everlasting God beside the grove he planted. Wind moves the foliage while the encampment recedes into the distance.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At Beersheba show Abraham calling on the name of the everlasting God beside the grove he planted."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 21:33–34",
+  "composition": "At Beersheba show Abraham calling on the name of the everlasting God beside the grove he planted. Wind moves the foliage while the encampment recedes into the distance.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At Beersheba show Abraham calling on the name of the everlasting God beside the grove he planted. Wind moves the foliage while the encampment recedes into the distance. Abraham: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-021-v033-v034-text-v1.md",
+    "bytes": 879,
+    "sha256": "fe4d661f15aca777334a78cb1772c470775cde62c8fbe92da8414264cd2729fe"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-021-v033-v034-text-v1.txt",
+    "bytes": 763,
+    "sha256": "08b340fb08b51dbdfc147afa25c7eda7cdc7d56c2fc4b70946effa3bb294177a"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-21.jpg",
+      "bytes": 512712,
+      "sha256": "40eabdbe6cbf69e8526ed7169b4b5ffab638645e87f7ccf71d50b9d1b340f147"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

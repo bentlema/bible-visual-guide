@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-027-v030-v040",
+  "production_sequence": "VBG-000111",
+  "version": 1,
+  "passage": "Genesis 27:30–40",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Esau stands before Isaac with the food he has prepared and cries out on learning the blessing has been given. The bowl remains between them; the exchange fills the frame.",
+  "biblical_facts": "Esau returns; Isaac confirms Jacob's blessing and speaks over Esau.",
+  "artistic_staging": "Esau stands before Isaac with the food he has prepared and cries out on learning the blessing has been given. The bowl remains between them; the exchange fills the frame.",
+  "cast": [
+    {
+      "character_id": "isaac",
+      "profile": "art-direction/characters/isaac/v1.json",
+      "life_stage": "elder",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Esau stands before Isaac with the food he has prepared and cries out on learning the blessing has been given."
+    },
+    {
+      "character_id": "esau",
+      "profile": "art-direction/characters/esau/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Esau stands before Isaac with the food he has prepared and cries out on learning the blessing has been given."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/isaac/v1.json",
+      "bytes": 1374,
+      "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+    },
+    {
+      "path": "art-direction/characters/esau/v1.json",
+      "bytes": 652,
+      "sha256": "ca44ba15c7f77eb5f33dd097f37835ad665409290689a53332d0666380c1abd8"
+    }
+  ],
+  "setting": "Genesis 27:30–40",
+  "composition": "Esau stands before Isaac with the food he has prepared and cries out on learning the blessing has been given. The bowl remains between them; the exchange fills the frame.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Esau stands before Isaac with the food he has prepared and cries out on learning the blessing has been given. The bowl remains between them; the exchange fills the frame. Isaac: A long face and gentle dark eyes; a sand-coloured mantle with a narrow olive edge. Visibly old, silver beard, dim eyes and careful searching hands. Esau: Hairy forearms and a weathered russet outer garment. Adult hunter with broad shoulders and an expressive face. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-027-v030-v040-text-v1.md",
+    "bytes": 2675,
+    "sha256": "894439979ecdd2b5703972bc4a6a3e2c594455426c8d98e4ebd41f7c60664ec5"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-027-v030-v040-text-v1.txt",
+    "bytes": 812,
+    "sha256": "ce81f6de00dd089de27869efbb5d72d5b3abb37c17570d63456886ede64a5158"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-27.jpg",
+      "bytes": 553851,
+      "sha256": "c10c5616fb4b9778b845dbe2e2535e7722512dd808e55cd797486c0291c382f0"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-025-v027-v034",
+  "production_sequence": "VBG-000101",
+  "version": 1,
+  "passage": "Genesis 25:27–34",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Esau returns faint from the field as Jacob serves bread and lentil stew. Place the bowl between the exhausted hunter and his brother at the moment of exchange.",
+  "biblical_facts": "Different sons, divided parental affections, and the sale of the birthright.",
+  "artistic_staging": "Esau returns faint from the field as Jacob serves bread and lentil stew. Place the bowl between the exhausted hunter and his brother at the moment of exchange.",
+  "cast": [
+    {
+      "character_id": "jacob",
+      "profile": "art-direction/characters/jacob/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Esau returns faint from the field as Jacob serves bread and lentil stew."
+    },
+    {
+      "character_id": "esau",
+      "profile": "art-direction/characters/esau/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Esau returns faint from the field as Jacob serves bread and lentil stew."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/jacob/v1.json",
+      "bytes": 693,
+      "sha256": "189e1419e9e009f0f798cc48c412c65f0a8f9465460209da06a69db3b5c573e5"
+    },
+    {
+      "path": "art-direction/characters/esau/v1.json",
+      "bytes": 652,
+      "sha256": "ca44ba15c7f77eb5f33dd097f37835ad665409290689a53332d0666380c1abd8"
+    }
+  ],
+  "setting": "Genesis 25:27–34",
+  "composition": "Esau returns faint from the field as Jacob serves bread and lentil stew. Place the bowl between the exhausted hunter and his brother at the moment of exchange.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Esau returns faint from the field as Jacob serves bread and lentil stew. Place the bowl between the exhausted hunter and his brother at the moment of exchange. Jacob: Smooth hands, long dark brows, a plain flax tunic and muted indigo sash. Adult son of Isaac and Rebekah. Use adult proportions throughout his journey to Haran. Esau: Hairy forearms and a weathered russet outer garment. Adult hunter with broad shoulders and an expressive face. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-025-v027-v034-text-v1.md",
+    "bytes": 1641,
+    "sha256": "8832ea9daac69ad14f96b853b1b8772f2b3fb2c11ad1b4e55b36049894d772ea"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-025-v027-v034-text-v1.txt",
+    "bytes": 813,
+    "sha256": "c5e78a8d78883e81d17ed43841cc9675a00dfc267e8ac79248918ca00ea1b99c"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-25.jpg",
+      "bytes": 555878,
+      "sha256": "021083425631027eb6a6f7a18c422c91a728f8b4058efb7ada63b3e71f74a62a"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

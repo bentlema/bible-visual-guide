@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-022-v015-v019",
+  "production_sequence": "VBG-000086",
+  "version": 1,
+  "passage": "Genesis 22:15–19",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Show Abraham returning to the two young men waiting near the ass after the promise is confirmed. Compose around the waiting men rising to greet him at the foot of the hills.",
+  "biblical_facts": "The LORD confirms his promise with an oath.",
+  "artistic_staging": "Show Abraham returning to the two young men waiting near the ass after the promise is confirmed. Compose around the waiting men rising to greet him at the foot of the hills.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Show Abraham returning to the two young men waiting near the ass after the promise is confirmed."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 22:15–19",
+  "composition": "Show Abraham returning to the two young men waiting near the ass after the promise is confirmed. Compose around the waiting men rising to greet him at the foot of the hills.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Show Abraham returning to the two young men waiting near the ass after the promise is confirmed. Compose around the waiting men rising to greet him at the foot of the hills. Abraham: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-022-v015-v019-text-v1.md",
+    "bytes": 1378,
+    "sha256": "794ff197e05f1bb211d8d2985a3f135c45db8533ba91c684f05876bbc0621d9e"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-022-v015-v019-text-v1.txt",
+    "bytes": 768,
+    "sha256": "d8f78129689b64f164f6145e3bd7b7695f5f15b6dd5b5fa3e23fec525051f17b"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-22.jpg",
+      "bytes": 595742,
+      "sha256": "c2e9d013b754eb0a79d5e22d671e8234719ef150cf089d33e1f2827419069f07"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

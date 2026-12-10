@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-027-v041-v046",
+  "production_sequence": "VBG-000112",
+  "version": 1,
+  "passage": "Genesis 27:41–46",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Rebekah privately warns Jacob to flee to her brother Laban. Draw the two close in a sheltered corner of the camp, Jacob listening before setting out.",
+  "biblical_facts": "Esau plans revenge, and Rebekah prepares Jacob's departure.",
+  "artistic_staging": "Rebekah privately warns Jacob to flee to her brother Laban. Draw the two close in a sheltered corner of the camp, Jacob listening before setting out.",
+  "cast": [
+    {
+      "character_id": "rebekah",
+      "profile": "art-direction/characters/rebekah/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Rebekah privately warns Jacob to flee to her brother Laban."
+    },
+    {
+      "character_id": "jacob",
+      "profile": "art-direction/characters/jacob/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Rebekah privately warns Jacob to flee to her brother Laban."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/rebekah/v1.json",
+      "bytes": 925,
+      "sha256": "37dcff6f7a12469661cc3778e1f80c08c7fe4baf91a999d94834a0e54e4cb2ff"
+    },
+    {
+      "path": "art-direction/characters/jacob/v1.json",
+      "bytes": 693,
+      "sha256": "189e1419e9e009f0f798cc48c412c65f0a8f9465460209da06a69db3b5c573e5"
+    }
+  ],
+  "setting": "Genesis 27:41–46",
+  "composition": "Rebekah privately warns Jacob to flee to her brother Laban. Draw the two close in a sheltered corner of the camp, Jacob listening before setting out.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Rebekah privately warns Jacob to flee to her brother Laban. Draw the two close in a sheltered corner of the camp, Jacob listening before setting out. Rebekah: Dark eyes, a rounded jaw, an ochre shawl with a narrow woven stripe. Mature woman with the same brow and jaw; later scenes show years of family life. Jacob: Smooth hands, long dark brows, a plain flax tunic and muted indigo sash. Adult son of Isaac and Rebekah. Use adult proportions throughout his journey to Haran. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-027-v041-v046-text-v1.md",
+    "bytes": 1821,
+    "sha256": "9c6216a8d67d7a7bdae9fcd24b25baf30244c27009986a597120c70ebaf32dc3"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-027-v041-v046-text-v1.txt",
+    "bytes": 845,
+    "sha256": "b8250f175996a8e4e1d930fc9a24f4d7193caa04a539d90040119923c32c08a8"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-27.jpg",
+      "bytes": 553851,
+      "sha256": "c10c5616fb4b9778b845dbe2e2535e7722512dd808e55cd797486c0291c382f0"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

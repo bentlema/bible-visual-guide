@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-027-v001-v004",
+  "production_sequence": "VBG-000108",
+  "version": 1,
+  "passage": "Genesis 27:1–4",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Old Isaac, whose sight has dimmed, calls Esau and asks him to hunt. Show Esau listening with his quiver and bow at rest, still inside his father's tent.",
+  "biblical_facts": "Isaac prepares to bless Esau.",
+  "artistic_staging": "Old Isaac, whose sight has dimmed, calls Esau and asks him to hunt. Show Esau listening with his quiver and bow at rest, still inside his father's tent.",
+  "cast": [
+    {
+      "character_id": "isaac",
+      "profile": "art-direction/characters/isaac/v1.json",
+      "life_stage": "elder",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Old Isaac, whose sight has dimmed, calls Esau and asks him to hunt."
+    },
+    {
+      "character_id": "esau",
+      "profile": "art-direction/characters/esau/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Old Isaac, whose sight has dimmed, calls Esau and asks him to hunt."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/isaac/v1.json",
+      "bytes": 1374,
+      "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+    },
+    {
+      "path": "art-direction/characters/esau/v1.json",
+      "bytes": 652,
+      "sha256": "ca44ba15c7f77eb5f33dd097f37835ad665409290689a53332d0666380c1abd8"
+    }
+  ],
+  "setting": "Genesis 27:1–4",
+  "composition": "Old Isaac, whose sight has dimmed, calls Esau and asks him to hunt. Show Esau listening with his quiver and bow at rest, still inside his father's tent.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Old Isaac, whose sight has dimmed, calls Esau and asks him to hunt. Show Esau listening with his quiver and bow at rest, still inside his father's tent. Isaac: A long face and gentle dark eyes; a sand-coloured mantle with a narrow olive edge. Visibly old, silver beard, dim eyes and careful searching hands. Esau: Hairy forearms and a weathered russet outer garment. Adult hunter with broad shoulders and an expressive face. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-027-v001-v004-text-v1.md",
+    "bytes": 1242,
+    "sha256": "4bc4c1e63a8f38a87aeeea81fceb592452dd6a7f3e71f07e2828efe3188115c6"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-027-v001-v004-text-v1.txt",
+    "bytes": 794,
+    "sha256": "93bf148e93f85ff976bdc9e3b468a6533f2e8936c52d71fbd743b2f6889006e0"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-27.jpg",
+      "bytes": 553851,
+      "sha256": "c10c5616fb4b9778b845dbe2e2535e7722512dd808e55cd797486c0291c382f0"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

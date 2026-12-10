@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-020-v001-v002",
+  "production_sequence": "VBG-000074",
+  "version": 1,
+  "passage": "Genesis 20:1–2",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "At Gerar, Sarah stands with Abimelech's attendants as she is received into his household. Her age and reserve are visible. Use an open courtyard and omit any bridal ceremony.",
+  "biblical_facts": "Abraham identifies Sarah as his sister, and Abimelech takes her.",
+  "artistic_staging": "At Gerar, Sarah stands with Abimelech's attendants as she is received into his household. Her age and reserve are visible. Use an open courtyard and omit any bridal ceremony.",
+  "cast": [
+    {
+      "character_id": "sarah",
+      "profile": "art-direction/characters/sarah/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At Gerar, Sarah stands with Abimelech's attendants as she is received into his household."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/sarah/v1.json",
+      "bytes": 1032,
+      "sha256": "e8c0cd005e821a49af35c4be7262e419763a48a1088d55c52cfa2924bc653cab"
+    }
+  ],
+  "setting": "Genesis 20:1–2",
+  "composition": "At Gerar, Sarah stands with Abimelech's attendants as she is received into his household. Her age and reserve are visible. Use an open courtyard and omit any bridal ceremony.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At Gerar, Sarah stands with Abimelech's attendants as she is received into his household. Her age and reserve are visible. Use an open courtyard and omit any bridal ceremony. Sarah: Oval face, dark eyes and thick arched brows; a muted madder shawl over an undyed linen tunic. Visibly elderly, with silver at the temples and fine lines about the eyes. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-020-v001-v002-text-v1.md",
+    "bytes": 906,
+    "sha256": "9a0cfd49e02af6bddfa71e9d0e315cd6feac472016f43cdefd5bf983ff0570b7"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-020-v001-v002-text-v1.txt",
+    "bytes": 720,
+    "sha256": "ef2c3ede1eeac2d3ae712eef2b5f7f5ef90872416e6ca75b6fdaf1218b51b0ad"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-20.jpg",
+      "bytes": 568024,
+      "sha256": "6fdef8573afd1223f35d79a30f9de03d51bbe5b7cb811df8c870c0a07b737d83"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

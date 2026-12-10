@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-026-v012-v022",
+  "production_sequence": "VBG-000104",
+  "version": 1,
+  "passage": "Genesis 26:12–22",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "At Rehoboth the servants stand around the newly dug well and Isaac speaks of the room the LORD has made for them. Show fresh damp earth and space for the herds behind.",
+  "biblical_facts": "Prosperity, envy, blocked wells, and room at Rehoboth.",
+  "artistic_staging": "At Rehoboth the servants stand around the newly dug well and Isaac speaks of the room the LORD has made for them. Show fresh damp earth and space for the herds behind.",
+  "cast": [
+    {
+      "character_id": "isaac",
+      "profile": "art-direction/characters/isaac/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At Rehoboth the servants stand around the newly dug well and Isaac speaks of the room the LORD has made for them."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/isaac/v1.json",
+      "bytes": 1374,
+      "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+    }
+  ],
+  "setting": "Genesis 26:12–22",
+  "composition": "At Rehoboth the servants stand around the newly dug well and Isaac speaks of the room the LORD has made for them. Show fresh damp earth and space for the herds behind.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At Rehoboth the servants stand around the newly dug well and Isaac speaks of the room the LORD has made for them. Show fresh damp earth and space for the herds behind. Isaac: A long face and gentle dark eyes; a sand-coloured mantle with a narrow olive edge. Mature bearded man, mantle worn from travel. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-026-v012-v022-text-v1.md",
+    "bytes": 2130,
+    "sha256": "8f03a3222c3995c20054c09fcc7dde41d773eefdd6d88e1d0d9cd92e5450bf3b"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-026-v012-v022-text-v1.txt",
+    "bytes": 672,
+    "sha256": "bb813c587df5c1b3f3c988d41ebcb29a169dc1112f35bb1faf03afa992550387"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-26.jpg",
+      "bytes": 548419,
+      "sha256": "7d87bbc68bde88e77f231b478d02d61828cd167d3f3f3cd32acd7642f7b7d25b"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

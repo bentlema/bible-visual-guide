@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "character_id": "rebekah",
+  "version": 1,
+  "name": "Rebekah",
+  "status": "proposed_for_independent_editorial_review",
+  "biblical_identity": {
+    "references": [
+      "Genesis 24:15–20; 27:5–17"
+    ]
+  },
+  "appearance": {
+    "design": "Dark eyes, a rounded jaw, an ochre shawl with a narrow woven stripe.",
+    "basis": "Illustrative continuity choices except details stated in the passage."
+  },
+  "life_stages": [
+    {
+      "id": "young",
+      "visual_stage": "Young woman carrying herself with strength and purpose.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 24:15–20; 27:5–17"
+      ]
+    },
+    {
+      "id": "adult",
+      "visual_stage": "Mature woman with the same brow and jaw; later scenes show years of family life.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 24:15–20; 27:5–17"
+      ]
+    }
+  ]
+}

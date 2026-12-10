@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-029-v001-v014",
+  "production_sequence": "VBG-000118",
+  "version": 1,
+  "passage": "Genesis 29:1–14",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "At the well Jacob rolls the great stone away and waters Laban's flock. Rachel stands with the sheep she has brought; the other shepherds watch near the well.",
+  "biblical_facts": "Jacob reaches the well, meets Rachel, and enters Laban's household.",
+  "artistic_staging": "At the well Jacob rolls the great stone away and waters Laban's flock. Rachel stands with the sheep she has brought; the other shepherds watch near the well.",
+  "cast": [
+    {
+      "character_id": "jacob",
+      "profile": "art-direction/characters/jacob/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At the well Jacob rolls the great stone away and waters Laban's flock."
+    },
+    {
+      "character_id": "rachel",
+      "profile": "art-direction/characters/rachel/v1.json",
+      "life_stage": "young",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At the well Jacob rolls the great stone away and waters Laban's flock."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/jacob/v1.json",
+      "bytes": 693,
+      "sha256": "189e1419e9e009f0f798cc48c412c65f0a8f9465460209da06a69db3b5c573e5"
+    },
+    {
+      "path": "art-direction/characters/rachel/v1.json",
+      "bytes": 654,
+      "sha256": "a1e1a7c3b35adb374a43884f32495fa2f977a9bfd700d2643e26f91a0c83dda0"
+    }
+  ],
+  "setting": "Genesis 29:1–14",
+  "composition": "At the well Jacob rolls the great stone away and waters Laban's flock. Rachel stands with the sheep she has brought; the other shepherds watch near the well.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At the well Jacob rolls the great stone away and waters Laban's flock. Rachel stands with the sheep she has brought; the other shepherds watch near the well. Jacob: Smooth hands, long dark brows, a plain flax tunic and muted indigo sash. Adult son of Isaac and Rebekah. Use adult proportions throughout his journey to Haran. Rachel: Dark wavy hair under an undyed wrap, a slate-blue shepherd’s mantle. Young adult shepherdess with natural working posture. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-029-v001-v014-text-v1.md",
+    "bytes": 2797,
+    "sha256": "46b1e02994d1456a60056af38ee2b88a6eb1e51be486be41e422a5304a1a7cee"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-029-v001-v014-text-v1.txt",
+    "bytes": 827,
+    "sha256": "bb32f9dc06a6b7352f7d05a8efafd2d59cb51c7be21c497500409767c1159677"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-29.jpg",
+      "bytes": 592497,
+      "sha256": "5fd8522961e3feded8f1324ca87281b76d6895daaec0e9f0b44863e030304315"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

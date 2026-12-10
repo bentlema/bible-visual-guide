@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "character_id": "leah",
+  "version": 1,
+  "name": "Leah",
+  "status": "proposed_for_independent_editorial_review",
+  "biblical_identity": {
+    "references": [
+      "Genesis 29:16–17"
+    ]
+  },
+  "appearance": {
+    "design": "Soft eyes, warm umber shawl and a plain woven dress.",
+    "basis": "Illustrative continuity choices except details stated in the passage."
+  },
+  "life_stages": [
+    {
+      "id": "young",
+      "visual_stage": "Young adult woman, Rachel’s elder sister.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 29:16–17"
+      ]
+    }
+  ]
+}

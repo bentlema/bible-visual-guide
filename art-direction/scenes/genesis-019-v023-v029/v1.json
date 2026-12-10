@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-019-v023-v029",
+  "production_sequence": "VBG-000072",
+  "version": 1,
+  "passage": "Genesis 19:23–29",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "From the place where he had stood before the LORD, Abraham looks down on the plain in the morning. Smoke rises like smoke from a furnace. Keep the distant landscape and his still profile in view.",
+  "biblical_facts": "Sodom falls, Lot's wife looks back, and Abraham sees the destruction.",
+  "artistic_staging": "From the place where he had stood before the LORD, Abraham looks down on the plain in the morning. Smoke rises like smoke from a furnace. Keep the distant landscape and his still profile in view.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "From the place where he had stood before the LORD, Abraham looks down on the plain in the morning."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 19:23–29",
+  "composition": "From the place where he had stood before the LORD, Abraham looks down on the plain in the morning. Smoke rises like smoke from a furnace. Keep the distant landscape and his still profile in view.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. From the place where he had stood before the LORD, Abraham looks down on the plain in the morning. Smoke rises like smoke from a furnace. Keep the distant landscape and his still profile in view. Abraham: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-019-v023-v029-text-v1.md",
+    "bytes": 1603,
+    "sha256": "813d49edcd993adb73e676eb12b00419e726a714354909ae4b6829a5ab89559d"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-019-v023-v029-text-v1.txt",
+    "bytes": 790,
+    "sha256": "2d06dd61579e626a2bd471392d25bcaba02514628d8d0ef532a73af8405875cd"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-19.jpg",
+      "bytes": 511593,
+      "sha256": "74840d3603ba5eafe8cd2b57aeeb4edefceb65bab42bde22a4c9381a579be27d"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

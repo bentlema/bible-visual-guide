@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-023-v017-v020",
+  "production_sequence": "VBG-000091",
+  "version": 1,
+  "passage": "Genesis 23:17–20",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "At the field of Machpelah, frame the entrance to the burial cave and its trees as Abraham completes Sarah's burial. Keep the procession small and the body fully covered.",
+  "biblical_facts": "The property is secured, and Sarah is buried.",
+  "artistic_staging": "At the field of Machpelah, frame the entrance to the burial cave and its trees as Abraham completes Sarah's burial. Keep the procession small and the body fully covered.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At the field of Machpelah, frame the entrance to the burial cave and its trees as Abraham completes Sarah's burial."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 23:17–20",
+  "composition": "At the field of Machpelah, frame the entrance to the burial cave and its trees as Abraham completes Sarah's burial. Keep the procession small and the body fully covered.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At the field of Machpelah, frame the entrance to the burial cave and its trees as Abraham completes Sarah's burial. Keep the procession small and the body fully covered. Abraham: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-023-v017-v020-text-v1.md",
+    "bytes": 1344,
+    "sha256": "924ca2f16ed4f5942e4791772a2a87dd62a55cdf6f17c74b4a586f52258d1c3c"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-023-v017-v020-text-v1.txt",
+    "bytes": 764,
+    "sha256": "0d398ced6540fca768014919e8f079260452eff560480eb4dcb3b03fb74906eb"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-23.jpg",
+      "bytes": 588440,
+      "sha256": "817200332bcd0e51afd8c3d96f408de6f1b5e1421307c76523f5a1c74b6b4f0b"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-022-v003-v008",
+  "production_sequence": "VBG-000084",
+  "version": 1,
+  "passage": "Genesis 22:3–8",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Isaac carries the split wood uphill while Abraham walks beside him. Their faces turn toward each other as Isaac asks about the lamb; the two servants are far behind.",
+  "biblical_facts": "Father and son travel to the appointed mountain.",
+  "artistic_staging": "Isaac carries the split wood uphill while Abraham walks beside him. Their faces turn toward each other as Isaac asks about the lamb; the two servants are far behind.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Isaac carries the split wood uphill while Abraham walks beside him."
+    },
+    {
+      "character_id": "isaac",
+      "profile": "art-direction/characters/isaac/v1.json",
+      "life_stage": "youth",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Isaac carries the split wood uphill while Abraham walks beside him."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    },
+    {
+      "path": "art-direction/characters/isaac/v1.json",
+      "bytes": 1374,
+      "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+    }
+  ],
+  "setting": "Genesis 22:3–8",
+  "composition": "Isaac carries the split wood uphill while Abraham walks beside him. Their faces turn toward each other as Isaac asks about the lamb; the two servants are far behind.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Isaac carries the split wood uphill while Abraham walks beside him. Their faces turn toward each other as Isaac asks about the lamb; the two servants are far behind. Abraham: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Isaac: A long face and gentle dark eyes; a sand-coloured mantle with a narrow olive edge. Strong enough to carry firewood up the hill. His precise age is uncertain. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-022-v003-v008-text-v1.md",
+    "bytes": 1809,
+    "sha256": "f59ded26e8d4572971491c9c5e7c5e273339100d9deb6a76642afd28fb37bddc"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-022-v003-v008-text-v1.txt",
+    "bytes": 925,
+    "sha256": "88a8b43eade5532d50fa045de864cea6a95ba6ba3de4e04bdf800591be9c2dc8"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-22.jpg",
+      "bytes": 595742,
+      "sha256": "c2e9d013b754eb0a79d5e22d671e8234719ef150cf089d33e1f2827419069f07"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}
