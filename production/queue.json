@@ -1164,9 +1164,44 @@
         "sha256": "0de7690d3867077b87725fbd22b14a77926ebc9768ff72136f4b0247a483e4de",
         "bytes": 1861
       },
-      "status": "claimed",
+      "status": "generating",
       "ready_for_generation": true,
-      "attempts": [],
+      "attempts": [
+        {
+          "id": "82c33a24be234582aa5cc740dd78e775",
+          "run_id": "test03-cont-000012-01",
+          "status": "reserved",
+          "reserved_at": "2026-12-10T21:26:00+00:00",
+          "tool": "image_gen",
+          "prompt": {
+            "path": "production/prompts/genesis-007-v017-v020-text-v1.txt",
+            "sha256": "2896203f8164d6204dc92aaafcb3779d0e9795a245068ef64772b94a39373e6c",
+            "bytes": 907
+          },
+          "inputs": [
+            {
+              "path": "production/scenes/genesis-007-v017-v020-text-v1.md",
+              "sha256": "4f4c9719cf45698bf38a36a27f405dcdc32db8bd237ac3fb615049b269b9988e",
+              "bytes": 2368
+            }
+          ],
+          "control_snapshot": {
+            "repository": "bentlema/bible-visual-guide",
+            "mode": "parallel_test"
+          },
+          "claim_publication_commit": "29d5d4724c4e3864be1aba3344dd82c60daf2381",
+          "usage": {
+            "status": "unavailable",
+            "value": null
+          },
+          "request_mode": "new_text_only_v1",
+          "editorial_review": {
+            "path": "production/editorial/genesis-007-v017-v020-continuation-v1-review.json",
+            "sha256": "08b20577c0d3376840353505ac2a3ee1e82b772b71f495dce08b42ab379f6997",
+            "bytes": 1062
+          }
+        }
+      ],
       "artifacts": [],
       "review": null,
       "claim": {
@@ -2145,7 +2180,7 @@
       "id": "test03-cont-000012-01",
       "kind": "background_automation",
       "started_at": "2026-12-10T21:22:33+00:00",
-      "generation_calls": 0,
+      "generation_calls": 1,
       "scene_ids": [
         "genesis-007-v017-v020"
       ],
