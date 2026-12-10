@@ -61,3 +61,7 @@ The approved two-worker framework is defined in [parallel production](docs/PARAL
 ## Next production trial and deferred storage decision
 
 The owner has chosen to continue using ordinary GitHub image blobs while testing scheduled generation toward 100 images/day and Genesis/Exodus completion. See [the staged GitHub-only production trial](docs/GENESIS-EXODUS-PRODUCTION-TRIAL.md) and [the storage architecture decision and research options](docs/STORAGE-ARCHITECTURE-OPTIONS.md). LFS, S3-compatible storage, billing changes and larger sustained production remain deferred. Existing bounded queue controls remain authoritative.
+
+## Multi-image concurrency test preparation
+
+See [the Test 02 incident](docs/PARALLEL-TEST-02-INCIDENT.md) and the [finite Test 03 plan](docs/PARALLEL-TEST-03.md). Test 03 requires independent editorial approval and a separate foreground activation. Its twelve draft scenes add no images to the gallery.

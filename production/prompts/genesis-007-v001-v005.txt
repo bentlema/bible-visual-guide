@@ -1,0 +1,9 @@
+Create one Bible illustration for Genesis 7:1–5. Stage the warning period before the rain. In a ground-level, lateral composition Noah calmly directs a few selected animals across dry packed earth beside the completed ark. The focal point is his purposeful gesture near the foreground, with the ark's timber side a receding diagonal. A sample of animals suggests selection without claiming a census or visually identifying clean and unclean categories. Show no household threshold crossing, floodwater or rain.
+
+Single landscape painting around 16:9, traditional transparent watercolor with fine engraved-pen hatching on warm ivory paper. Keep natural textures, muted ochre, olive and slate-blue washes, and restrained light. Maintain the completed ark’s long timber silhouette wherever it appears, with no masts, sails or added superstructure. No visible divine person, lettering, watermark, border, modern objects or graphic violence.
+
+Use the references for these specific attributes.
+- `assets/originals/genesis-006-v005-v008.png` for Noah’s mature appearance and restrained robe colors.
+- `assets/originals/genesis-006-v009-v012.png` for Noah and his household’s established appearance and earth-tone garments.
+- `assets/paintings/genesis-06.jpg` for long timber hull, omitting the earlier unfinished state.
+- `assets/paintings/genesis-05.jpg` for quiet ochre light and landscape washes.

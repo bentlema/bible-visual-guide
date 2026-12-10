@@ -1,0 +1,9 @@
+Create one Bible illustration for Genesis 8:15–19. See the completed ark from a broad side angle on drained terrain. From the elevated but dry foreground, watch the household and a few distinct creatures spread outward from its doorway along separate paths, with their movement clearly away from the vessel. Small animal groupings suggest kinds without taxonomy or an exhaustive count. No altar, fire, rainbow, leaf-bearing dove, boarding procession or floodwater at the doorway.
+
+Single landscape painting around 16:9, traditional transparent watercolor with fine engraved-pen hatching on warm ivory paper. Keep natural textures, muted ochre, olive and slate-blue washes, and restrained light. Maintain the completed ark’s long timber silhouette wherever it appears, with no masts, sails or added superstructure. No visible divine person, lettering, watermark, border, modern objects or graphic violence.
+
+Use the references for these specific attributes.
+- `assets/originals/genesis-006-v009-v012.png` for Noah and his household’s established appearance and earth-tone garments.
+- `assets/paintings/genesis-06.jpg` for long timber hull, omitting the earlier unfinished state.
+- `assets/paintings/genesis-08.jpg` for washed mountain forms and receding-water tones, without copying the foreground dove or skyline.
+- `assets/paintings/genesis-03.jpg` for earth texture and stippled vegetation.

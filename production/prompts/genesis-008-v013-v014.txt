@@ -1,0 +1,9 @@
+Create one Bible illustration for Genesis 8:13–14. Choose the earlier dated observation in verse 13. Use an over-the-shoulder view from within the ark. Noah steadies an unobtrusive displaced covering at the top edge as he looks onto a placid expanse of newly exposed ground. Make ground texture, not distant water, the focal contrast. The exact covering mechanism is unspecified; omit hinges, pulleys and technical reconstruction. Nobody is outside and no birds are being released.
+
+Single landscape painting around 16:9, traditional transparent watercolor with fine engraved-pen hatching on warm ivory paper. Keep natural textures, muted ochre, olive and slate-blue washes, and restrained light. Maintain the completed ark’s long timber silhouette wherever it appears, with no masts, sails or added superstructure. No visible divine person, lettering, watermark, border, modern objects or graphic violence.
+
+Use the references for these specific attributes.
+- `assets/originals/genesis-006-v005-v008.png` for Noah’s mature appearance and restrained robe colors.
+- `assets/originals/genesis-006-v009-v012.png` for Noah and his household’s established appearance and earth-tone garments.
+- `assets/paintings/genesis-06.jpg` for long timber hull, omitting the earlier unfinished state.
+- `assets/paintings/genesis-03.jpg` for earth texture and stippled vegetation.

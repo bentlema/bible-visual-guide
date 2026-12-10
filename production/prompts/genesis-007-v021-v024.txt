@@ -1,0 +1,9 @@
+Create one Bible illustration for Genesis 7:21–24. Show preservation from within. Place Noah’s household in a low-light interior aisle beside occupied animal stalls, seen through repeating ribs and a small distant opening containing gray light and water. Focus on the enclosed community and still endurance. Do not imply rain continued throughout the hundred and fifty days. No bodies, outside survivors, second vessel, mountain landing or calendar markings.
+
+Single landscape painting around 16:9, traditional transparent watercolor with fine engraved-pen hatching on warm ivory paper. Keep natural textures, muted ochre, olive and slate-blue washes, and restrained light. Maintain the completed ark’s long timber silhouette wherever it appears, with no masts, sails or added superstructure. No visible divine person, lettering, watermark, border, modern objects or graphic violence.
+
+Use the references for these specific attributes.
+- `assets/originals/genesis-006-v009-v012.png` for Noah and his household’s established appearance and earth-tone garments.
+- `assets/originals/genesis-006-v005-v008.png` for Noah’s mature appearance and restrained robe colors.
+- `assets/paintings/genesis-07.jpg` for completed hull silhouette and storm palette, with a different viewpoint.
+- `assets/paintings/genesis-03.jpg` for earth texture and stippled vegetation.

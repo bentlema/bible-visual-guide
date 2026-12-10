@@ -26,7 +26,26 @@ class QueueError(Exception):
 
 
 STATES = {"pending", "claimed", "generating", "generated", "accepted", "needs_revision", "needs_reconciliation"}
-TERMINAL_PAUSES = {"parallel_test_complete", "parallel_test_needs_revision"}
+TERMINAL_PAUSES = {"parallel_test_complete", "parallel_test_needs_revision", "parallel_test_partial",
+                   "parallel_test_incident_closed"}
+CLOSED_GAPS = {"validation_rejected", "claim_cancelled"}
+STATES.update(CLOSED_GAPS)
+MAX_NATIVE_REFS = 5
+TEST_03 = "parallel-test-03"
+TEST_02_INCIDENT_HEAD = "cd7bbe110e30ebe7fdb7e0e62e6fe7404dc75f44"
+TEST_02_EVIDENCE = {
+    "worker-a-21381f2d-52ec-8323-a80f-344e038b014a":
+        "a41872779bf876f26732298c70b93aa997088113659a76c518263dbe589b5fb0",
+    "worker-b-0ca143fb-0b87-499a-ba8e-02041ca190dd":
+        "d00dd2405405ce82a8d37b1bd3e83c0d5dea1d88be76544e7ebe3eedfc84a3f2",
+    "parallel-test-02-scheduler-completion":
+        "fc5be655d6132dc46d29488d7ef0b4a3469c143773635b36c903f79dd2c6ab16",
+}
+TEST_03_RANGES = {7: [(1, 5), (6, 10), (11, 16), (17, 20), (21, 24)],
+                  8: [(1, 5), (6, 12), (13, 14), (15, 19), (20, 22)],
+                  9: [(1, 7), (8, 11)]}
+TEST_03_SCENES = [f"genesis-{chapter:03}-v{first:03}-v{last:03}"
+                  for chapter, ranges in TEST_03_RANGES.items() for first, last in ranges]
 WORKERS = ["000004", "000005"]
 TEST_02_SCENES = ["genesis-006-v013-v017", "genesis-006-v018-v022"]
 KINDS = {"foreground", "scheduled", "background_automation", "inline_automation", "subagent"}
@@ -236,7 +255,7 @@ class Queue:
         require(all(isinstance(item, str) and item for item in run_ids) and len(run_ids) == len(set(run_ids)),
                 "Run IDs must be unique")
         counts = {run_id: 0 for run_id in run_ids}
-        attempts = set()
+        attempts, dispatches = set(), set()
         for scene in scenes:
             require(scene.get("status") in STATES, f"Invalid scene status: {scene['id']}")
             require(isinstance(scene.get("attempts"), list) and isinstance(scene.get("artifacts"), list),
@@ -250,9 +269,12 @@ class Queue:
                 require(attempt.get("id") and attempt["id"] not in attempts, "Duplicate or absent attempt ID")
                 attempts.add(attempt["id"])
                 require(attempt.get("run_id") in counts, "Attempt references an unknown run")
-                require(attempt.get("status") in {"reserved", "dispatched", "saved", "needs_reconciliation"}, "Invalid attempt state")
+                require(attempt.get("status") in {"reserved", "dispatched", "saved", "needs_reconciliation", "validation_rejected"}, "Invalid attempt state")
                 parse_time(attempt.get("reserved_at"))
-                if attempt.get("status") in {"dispatched", "saved"}:
+                if attempt.get("dispatch_id"):
+                    require(attempt["dispatch_id"] not in dispatches, "Duplicate dispatch ID")
+                    dispatches.add(attempt["dispatch_id"])
+                if attempt.get("status") in {"dispatched", "saved", "validation_rejected"}:
                     require(re.fullmatch(r"[a-f0-9]{32}", attempt.get("dispatch_id", "")), "Attempt has no durable dispatch ID")
                     parse_time(attempt.get("authorized_at"))
                 counts[attempt["run_id"]] += 1
@@ -267,6 +289,11 @@ class Queue:
         for run in runs:
             require(type(run.get("generation_calls")) is int and run["generation_calls"] == counts[run["id"]],
                     "Run count differs from the immutable attempt ledger")
+        require(not any(s["status"] in CLOSED_GAPS or any(a["status"] == "validation_rejected"
+                        for a in s["attempts"]) for s in scenes)
+                or state.get("parallel_batch", {}).get("incident_closure")
+                or any(e["batch"].get("incident_closure") for e in state.get("archived_batches", [])),
+                "Terminal incident records require an audited closure")
         if control.get("mode") == "parallel_test":
             self.validate_parallel(state, len(attempts))
             self.validate_archives(state)
@@ -302,6 +329,22 @@ class Queue:
                 "day": today.isoformat(), "timezone": control["daily_timezone"]}
 
 
+    @staticmethod
+    def slot(batch, worker):
+        assigned = batch["assignments"].get(worker)
+        if assigned is None:
+            return []
+        return assigned if batch["id"] == TEST_03 else [assigned]
+
+    def assignments(self, batch):
+        return [a for worker in batch["workers"] for a in self.slot(batch, worker)]
+
+    @staticmethod
+    def reference_cap(scene, maximum=MAX_NATIVE_REFS):
+        paths = scene["reference_paths"]
+        require(isinstance(paths, list) and 1 <= len(paths) <= maximum
+                and all(isinstance(path, str) for path in paths) and len(paths) == len(set(paths)), f"{scene['id']} requires 1–{maximum} distinct native references")
+
     def validate_parallel(self, state, attempt_count):
         """Additive schema-1 extension. Pilot history remains immutable."""
         control = state["control"]
@@ -311,20 +354,25 @@ class Queue:
         workers = batch.get("workers")
         require(workers == WORKERS, "Unknown worker pool")
         baseline, budget = batch.get("baseline_calls"), batch.get("max_new_calls")
-        require(type(baseline) is int and type(budget) is int and baseline >= 0 and 0 <= budget <= 2,
+        multi = batch["id"] == TEST_03
+        expected_calls, per_run = (12, 6) if multi else (2, 1)
+        require(type(baseline) is int and type(budget) is int and baseline >= 0 and 0 <= budget <= expected_calls,
                 "Invalid bounded test budget")
         require(baseline <= attempt_count <= baseline + budget, "Parallel test attempt ledger exceeds its budget")
         require(control["max_generation_calls_total"] <= baseline + budget
-                and control["max_generation_calls_per_run"] <= 1, "Parallel limits exceed the authorized test")
+                and control["max_generation_calls_per_run"] <= per_run, "Parallel limits exceed the authorized test")
         allowed = set(control["allowed_scene_ids"])
         if batch["id"] == "parallel-test-02":
             require(baseline == 5 and control["allowed_scene_ids"] == TEST_02_SCENES
                     and batch.get("rollover_source"), "Test 02 must preserve five calls and use the two approved scenes")
+        if multi:
+            require(baseline == 6 and control["allowed_scene_ids"] == TEST_03_SCENES
+                    and batch.get("rollover_source"), "Test 03 requires six prior reservations and the canonical 12 scenes")
         if batch.get("rollover_source"):
-            require(budget == 2 and len(allowed) == 2
+            require(budget == len(allowed) == expected_calls
                     and control["max_generation_calls_total"] == baseline + budget
                     and control["max_generation_calls_per_day"] == baseline + budget
-                    and control["max_generation_calls_per_run"] == 1
+                    and control["max_generation_calls_per_run"] == per_run
                     and control["daily_timezone"] == "America/Boise", "Rollover controls mismatch")
             require(bool(batch.get("armed_from")) or (
                 not control["enabled"] and control.get("stop_reason") == "awaiting_arm"
@@ -347,43 +395,104 @@ class Queue:
                         "Blocked or unprepared scene in test allowlist")
                 if batch.get("rollover_source"):
                     self.check_editorial(scene)
+                if multi:
+                    self.reference_cap(scene)
+                    sequence = 9 + TEST_03_SCENES.index(scene["id"])
+                    require(scene["production_sequence"] == f"VBG-{sequence:06}", "Invalid Test 03 sequence")
         assignments = batch.get("assignments")
         require(isinstance(assignments, dict) and set(assignments) <= set(workers), "Invalid assignments")
-        seen_scenes, seen_ids, seen_runs = set(), set(), set()
         if batch.get("rollover_source"):
             require(not assignments or set(assignments) == set(workers), "Partial worker assignments")
-        for worker, assignment in assignments.items():
-            parse_time(assignment.get("assigned_at"))
-            require(re.fullmatch(r"[a-f0-9]{40}", assignment.get("source_commit", "")), "Invalid assignment checkpoint")
-            sid = assignment.get("scene_id")
-            aid = assignment.get("id", "")
-            require(sid in allowed and sid not in seen_scenes, "Duplicate or unapproved assignment")
-            require(re.fullmatch(r"[a-f0-9]{32}", aid) and aid not in seen_ids, "Invalid or duplicate assignment ID")
-            require(assignment.get("batch_id") == batch["id"], "Assignment belongs to a different batch")
-            if batch["id"] == "parallel-test-02":
-                require(sid == TEST_02_SCENES[workers.index(worker)], "Unexpected Test 02 worker scene")
-            seen_scenes.add(sid)
-            seen_ids.add(aid)
-            scene = self.scene(state, sid)
-            run_id = assignment.get("run_id")
-            if run_id is None:
-                require(scene["status"] == "pending" and not scene.get("claim"), "Unclaimed assignment is not pending")
-            else:
-                require(run_id not in seen_runs, "Duplicate worker run")
-                seen_runs.add(run_id)
-                run = self.run(state, run_id)
-                claim = scene.get("claim", {})
-                require(claim.get("run_id") == run_id and claim.get("worker") == worker
-                        and claim.get("assignment_id") == aid and run.get("worker") == worker
-                        and run.get("assignment_id") == aid and run.get("batch_id") == batch["id"]
-                        and run["scene_ids"] == [sid] and scene["status"] != "pending",
-                        "Worker ownership does not match its durable assignment")
-                require(all(attempt["run_id"] == run_id for attempt in scene["attempts"]),
-                        "Attempt does not belong to the assigned worker")
+        seen_scenes, seen_ids, owned_runs = set(), set(), {}
+        for worker in assignments:
+            if multi:
+                slot_index = workers.index(worker)
+                require(isinstance(assignments[worker], list)
+                        and [a["scene_id"] for a in assignments[worker]] == TEST_03_SCENES[6*slot_index:6*(slot_index+1)],
+                        "Test 03 slot must contain its six distinct canonical assignments")
+            earlier_unsaved = False
+            for assignment in self.slot(batch, worker):
+                sid = assignment.get("scene_id")
+                aid = assignment.get("id", "")
+                require(sid in allowed and sid not in seen_scenes, "Duplicate or unapproved assignment")
+                require(re.fullmatch(r"[a-f0-9]{32}", aid) and aid not in seen_ids, "Invalid or duplicate assignment ID")
+                require(assignment.get("batch_id") == batch["id"], "Assignment belongs to a different batch")
+                parse_time(assignment.get("assigned_at"))
+                require(re.fullmatch(r"[a-f0-9]{40}", assignment.get("source_commit", "")), "Invalid assignment checkpoint")
+                if batch["id"] == "parallel-test-02":
+                    require(sid == TEST_02_SCENES[workers.index(worker)], "Unexpected Test 02 worker scene")
+                seen_scenes.add(sid)
+                seen_ids.add(aid)
+                scene = self.scene(state, sid)
+                run_id = assignment.get("run_id")
+                if run_id is None:
+                    require(scene["status"] == "pending" and not scene.get("claim"), "Unclaimed assignment is not pending")
+                else:
+                    require(not earlier_unsaved, "Worker advanced before saving its prior original")
+                    run = self.run(state, run_id)
+                    claim = scene.get("claim", {})
+                    require(claim.get("run_id") == run_id and claim.get("worker") == worker
+                            and claim.get("assignment_id") == aid and run.get("worker") == worker
+                            and run.get("batch_id") == batch["id"] and scene["status"] != "pending",
+                            "Worker ownership does not match its durable assignment")
+                    require(all(attempt["run_id"] == run_id for attempt in scene["attempts"]),
+                            "Attempt does not belong to the assigned worker")
+                    owned_runs.setdefault(run_id, []).append(assignment)
+                if multi and scene["status"] not in {"generated", "accepted", "needs_revision"}:
+                    earlier_unsaved = True
+        for run in state["runs"]:
+            if run.get("batch_id") != batch["id"]:
+                continue
+            owned = owned_runs.get(run["id"], [])
+            require(owned and run["scene_ids"] == [a["scene_id"] for a in owned]
+                    and run["assignment_id"] == owned[0]["id"]
+                    and len(owned) <= per_run, "Run must match its durable assignments")
         for scene in state["scenes"]:
             if scene["id"] in allowed and scene["status"] != "pending":
-                require(scene["id"] in seen_scenes and scene.get("claim", {}).get("run_id") in seen_runs,
+                require(scene["id"] in seen_scenes and scene.get("claim", {}).get("run_id") in owned_runs,
                         "Test scene has no assigned owner")
+        if multi:
+            self.validate_continuations(state)
+        if batch.get("incident_closure"):
+            self.validate_test02_closure(state)
+        else:
+            require(not any(self.scene(state, sid)["status"] in CLOSED_GAPS for sid in allowed),
+                    "Incident outcomes cannot be assigned as new work")
+
+    def validate_continuations(self, state):
+        batch = state["parallel_batch"]
+        events = batch.get("continuations", [])
+        require(isinstance(events, list), "Invalid continuation ledger")
+        seen, slots = set(), set()
+        for event in events:
+            assignment = next((a for a in self.slot(batch, event["worker"]) if a["id"] == event["assignment_id"]), None)
+            require(assignment is not None and assignment["run_id"] in (None, event["new_run_id"])
+                    and event["assignment_id"] not in slots and event["new_run_id"] not in seen,
+                    "Continuation does not match a unique unstarted assignment")
+            slots.add(event["assignment_id"])
+            seen.add(event["new_run_id"])
+            git(self.root, "merge-base", "--is-ancestor", event["source_commit"], "HEAD")
+            before = json.loads(git(self.root, "show", f"{event['source_commit']}:production/queue.json"))
+            before_batch = before["parallel_batch"]
+            previous = self.slot(before_batch, event["worker"])
+            require(before_batch["id"] == TEST_03 and before["control"]["enabled"]
+                    and before_batch.get("continuations", []) == events[:len(seen)-1]
+                    and previous, "Continuation checkpoint differs")
+            next_entry = next((a for a in previous if a["run_id"] is None), {})
+            require(next_entry.get("id") == assignment["id"]
+                    and all(self.scene(before, a["scene_id"])["status"] in {"generated", "accepted", "needs_revision"}
+                            for a in previous if a["run_id"] is not None)
+                    and not any(r["id"] == event["new_run_id"] for r in before["runs"]),
+                    "Continuation checkpoint has in-flight work or is not unstarted")
+            parse_time(event["recorded_at"])
+        for worker in batch["workers"]:
+            previous_run = None
+            for assignment in self.slot(batch, worker):
+                rid = assignment["run_id"]
+                if rid and previous_run and rid != previous_run:
+                    require(any(e["assignment_id"] == assignment["id"] and e["new_run_id"] == rid for e in events),
+                            "A new invocation must use the audited continuation")
+                previous_run = rid
 
     def terminal_batch(self, state):
         control = state["control"]
@@ -393,13 +502,20 @@ class Queue:
         parse_time(control.get("paused_at"))
         require(set(batch["assignments"]) == set(batch["workers"]), "Terminal batch lacks both assignments")
         allowed = control["allowed_scene_ids"]
-        require(len(allowed) == batch["max_new_calls"] == 2, "Terminal batch lacks the two allowed scenes")
+        require(len(allowed) == batch["max_new_calls"], "Terminal batch lacks its finite allowlist")
+        if control["stop_reason"] == "parallel_test_incident_closed":
+            self.validate_test02_closure(state)
+            return
+        partial = control["stop_reason"] == "parallel_test_partial"
+        require(not partial or batch["id"] == TEST_03, "Only Test 03 may close with unstarted scenes")
         require(not any(s["status"] in {"claimed", "generating", "generated", "needs_reconciliation"}
                         for s in state["scenes"]), "Batch has unfinished scenes")
-        require(all(a["status"] == "saved" for s in state["scenes"] for a in s["attempts"]),
+        require(all(a["status"] in {"saved", "validation_rejected"} for s in state["scenes"] for a in s["attempts"]),
                 "Batch has unresolved attempts")
         for sid in allowed:
             scene = self.scene(state, sid)
+            if partial and scene["status"] == "pending":
+                continue
             review = scene.get("review") or {}
             decision = {"accepted": "accept", "needs_revision": "needs_revision"}.get(scene["status"])
             require(decision and len(scene["attempts"]) == len(scene["artifacts"]) == 1
@@ -409,7 +525,8 @@ class Queue:
                     "Terminal scene lacks its saved attempt and independent review")
         all_accepted = all(self.scene(state, sid)["status"] == "accepted" for sid in allowed)
         expected_reason = "parallel_test_complete" if all_accepted else "parallel_test_needs_revision"
-        require(control["stop_reason"] == expected_reason, "Terminal outcomes do not match the pause reason")
+        require((partial and any(self.scene(state, sid)["status"] == "pending" for sid in allowed))
+                or control["stop_reason"] == expected_reason, "Terminal outcomes do not match the pause reason")
 
     def validate_archives(self, state):
         archives = state.get("archived_batches", [])
@@ -425,7 +542,7 @@ class Queue:
                     and prepared["parallel_batch"]["rollover_source"] == active["rollover_source"]
                     and prepared["control"].get("stop_reason") == "awaiting_arm"
                     and not prepared["control"]["enabled"], "Arming lacks an exact published prepared batch")
-            mutable = {"status", "claim", "attempts", "artifacts", "review", "reconciliation"}
+            mutable = {"status", "claim", "attempts", "artifacts", "review", "reconciliation", "coverage_gap"}
             for sid in prepared["control"]["allowed_scene_ids"]:
                 before, after = self.scene(prepared, sid), self.scene(state, sid)
                 require({k: v for k, v in before.items() if k not in mutable}
@@ -450,7 +567,7 @@ class Queue:
             self.validate_parallel(snapshot, attempt_count)
             self.terminal_batch(snapshot)
             batch_id = entry["batch"]["id"]
-            assigned = {a["id"] for a in entry["batch"]["assignments"].values()}
+            assigned = {a["id"] for a in self.assignments(entry["batch"])}
             allowed = set(entry["control"]["allowed_scene_ids"])
             require(batch_id not in seen_batches and not assigned & seen_assignments and not allowed & seen_scenes,
                     "Archive reuses a batch, assignment or scene")
@@ -464,7 +581,7 @@ class Queue:
             require(active.get("rollover_source") == archives[-1]["source_commit"],
                     "Active batch is missing its predecessor")
             require(not seen_scenes.intersection(state["control"]["allowed_scene_ids"])
-                    and not seen_assignments.intersection(a["id"] for a in active["assignments"].values()),
+                    and not seen_assignments.intersection(a["id"] for a in self.assignments(active)),
                     "Active batch reuses historical scenes or assignments")
 
     def require_checkpoint(self, state, expected_head):
@@ -488,6 +605,103 @@ class Queue:
             head = self.require_checkpoint(state, expected_head)
             return self.archive_batch(state, batch_id, head)
 
+    def test02_closure(self, prior, head, closed_at):
+        require(prior["parallel_batch"]["id"] == "parallel-test-02" and not prior["control"]["enabled"]
+                and prior["control"]["stop_reason"] == "reconciliation_required", "Not the paused Test 02 incident")
+        receipts, data = {}, {}
+        for name, expected in TEST_02_EVIDENCE.items():
+            path = f"production/runs/{name}.json"
+            evidence = fingerprint(self.root, path)
+            require(evidence["sha256"] == expected, "Test 02 requires the exact independent incident evidence")
+            require(git(self.root, "rev-parse", f"{head}:{path}")
+                    == git(self.root, "hash-object", "--no-filters", str(self.root / path)),
+                    "Incident evidence must already be published")
+            receipts[name] = evidence
+            data[name] = strict_json(self.root / path)
+        scheduler = data["parallel-test-02-scheduler-completion"]["workers"]
+        outcomes = []
+        prior_states = ("needs_reconciliation", "claimed")
+        for worker, sid, old_state in zip(WORKERS, TEST_02_SCENES, prior_states):
+            scene = self.scene(prior, sid)
+            run_id = scene["claim"]["run_id"]
+            run = self.run(prior, run_id)
+            receipt = data[run_id]
+            entry = receipt["scenes"][0]
+            finished = scheduler[worker]
+            require(receipt["run"] == run and entry["id"] == sid and entry["status"] == scene["status"] == old_state
+                    and entry["attempts"] == scene["attempts"] and not entry["artifacts"] and not scene["artifacts"]
+                    and not scene["review"] and finished["is_enabled"] is False and finished["status"] == "completed"
+                    and parse_time(finished["started_at"]) <= parse_time(run["started_at"])
+                    <= parse_time(receipt["reported_at"]) <= parse_time(finished["completed_at"]) <= parse_time(closed_at),
+                    "Run, finished scheduler window, or no-output evidence differs")
+            require(not any(self.root.glob(f"assets/originals/{sid}.*")), "Possible returned original requires reconciliation")
+            call = receipt["image_call"]
+            if worker == WORKERS[0]:
+                attempt, = scene["attempts"]
+                verify = receipt["publication"]["verification"]
+                require(attempt["status"] == "needs_reconciliation" and run["generation_calls"] == 1
+                        and receipt["scheduler"]["id"] == finished["run_id"]
+                        and receipt["scheduler"]["task_id"] == finished["task_id"]
+                        and verify["dispatch_id"] == attempt["dispatch_id"] and verify["scene_id"] == sid
+                        and verify["run_id"] == run_id and verify["publication_verified"] is True
+                        and call["reference_paths"] == scene["reference_paths"] and len(call["reference_paths"]) == 6
+                        and call["outcome"] == "tool_input_validation_rejected" and call["invocations_attempted"] == 1
+                        and call["error"] == "`referenced_image_paths` must contain at most 5 paths"
+                        and all(call[k] is None for k in ("provider_request_id", "provider_render_started_at_utc",
+                                                         "provider_render_ended_at_utc", "original"))
+                        and receipt["publication"]["original_result"] is None
+                        and parse_time(attempt["authorized_at"]) <= parse_time(call["image_tool_started_at_utc"])
+                        <= parse_time(call["image_tool_responded_at_utc"]) <= parse_time(receipt["reported_at"]),
+                        "Dispatch is not a conclusive pre-provider validation rejection")
+                new_state = "validation_rejected"
+                identity = {"attempt_id": attempt["id"], "dispatch_id": attempt["dispatch_id"],
+                            "prior_attempt_state": attempt["status"], "new_attempt_state": new_state}
+            else:
+                require(not scene["attempts"] and run["generation_calls"] == call["observed_calls"] == 0
+                        and receipt["result"] == "stopped_before_reservation" and call["returned_original"] is None
+                        and receipt["scheduled_execution"]["task_id"] == finished["task_id"]
+                        and receipt["publication"]["reservation"] is None
+                        and receipt["publication"]["dispatch"] is None, "Claim may already have a reserved dispatch")
+                new_state, identity = "claim_cancelled", {}
+            outcomes.append({"scene_id": sid, "run_id": run_id, "scheduler_run_id": finished["run_id"],
+                             "prior_scene_state": old_state, "new_scene_state": new_state,
+                             "reserved_calls_retained": run["generation_calls"], **identity})
+        return {"source_commit": head, "incident_commit": TEST_02_INCIDENT_HEAD, "closed_at": closed_at,
+                "evidence": list(receipts.values()), "outcomes": outcomes, "budget_refunded": False}
+
+    def apply_test02_closure(self, state, audit):
+        for outcome in audit["outcomes"]:
+            scene = self.scene(state, outcome["scene_id"])
+            scene["status"] = outcome["new_scene_state"]
+            scene["coverage_gap"] = "deferred_recovery_no_artwork"
+            if "new_attempt_state" in outcome:
+                scene["attempts"][0]["status"] = outcome["new_attempt_state"]
+        state["parallel_batch"]["incident_closure"] = audit
+        state["control"].update(stop_reason="parallel_test_incident_closed", paused_at=audit["closed_at"])
+
+    def validate_test02_closure(self, state):
+        audit = state["parallel_batch"].get("incident_closure")
+        require(isinstance(audit, dict), "Missing incident closure audit")
+        head = audit["source_commit"]
+        require(re.fullmatch(r"[a-f0-9]{40}", head), "Invalid incident source SHA")
+        git(self.root, "merge-base", "--is-ancestor", TEST_02_INCIDENT_HEAD, head)
+        git(self.root, "merge-base", "--is-ancestor", head, "HEAD")
+        prior = json.loads(git(self.root, "show", f"{head}:production/queue.json"))
+        historical = json.loads(git(self.root, "show", f"{TEST_02_INCIDENT_HEAD}:production/queue.json"))
+        require(prior == historical, "Source queue differs from the confirmed incident ledger")
+        require(self.test02_closure(prior, head, audit["closed_at"]) == audit, "Incident audit differs from evidence")
+        self.apply_test02_closure(prior, audit)
+        require(all(state[k] == prior[k] for k in ("scenes", "runs", "control", "parallel_batch")),
+                "Terminal Test 02 ledger changed")
+
+    def resolve_test02(self, expected_head):
+        with self.transaction(write=True) as state:
+            head = self.require_checkpoint(state, expected_head)
+            require(not state["parallel_batch"].get("incident_closure"), "Test 02 incident is already closed")
+            audit = self.test02_closure(state, head, self.now())
+            self.apply_test02_closure(state, audit)
+            return audit
+
     def editorial_inputs(self, scene):
         items = [fingerprint(self.root, scene["brief_path"], "production/scenes"),
                  fingerprint(self.root, scene["prompt_path"], "production/prompts")]
@@ -505,6 +719,53 @@ class Queue:
                 and review["author"].strip().casefold() != review["reviewer"].strip().casefold()
                 and review["inputs"] == self.editorial_inputs(scene), "Missing independent review of exact editorial inputs")
 
+    def prepare_scenes(self, state, batch_id, plan_file, reviewed):
+        plan_path, _ = within(self.root, plan_file, "production/editorial")
+        plan = strict_json(plan_path)
+        count = 12 if batch_id == TEST_03 else 2
+        require(plan["batch_id"] == batch_id and len(plan["scenes"]) == count,
+                f"Plan must specify {count} scenes for the requested batch")
+        prior_ids = {scene["id"] for scene in state["scenes"]}
+        prior_sequences = {scene["production_sequence"] for scene in state["scenes"]}
+        catalog = strict_json(self.root / "catalog/genesis-scene-plan.json")
+        catalog_by_id = {entry["id"]: entry for entry in catalog["scenes"]}
+        prepared = []
+        if batch_id == TEST_03:
+            require([item["id"] for item in plan["scenes"]] == TEST_03_SCENES, "Test 03 plan is out of canonical order")
+            for file, key in (("artworks.json", "artworks"), ("recovered-candidates.json", "artifacts")):
+                for item in strict_json(self.root / "catalog" / file)[key]:
+                    prior_ids.update(value for value in (item.get("id"), item.get("scene_id")) if value)
+                    require(not any(sid in item["path"] for sid in TEST_03_SCENES), "Planned Test 03 scene already has artwork")
+        for item in plan["scenes"]:
+            sid = item["id"]
+            require(sid not in prior_ids and item["production_sequence"] not in prior_sequences,
+                    "Cannot reuse a previous scene or sequence")
+            prior_ids.add(sid)
+            prior_sequences.add(item["production_sequence"])
+            planned = catalog_by_id[sid]
+            for name in ("chapter", "verse_start", "verse_end", "production_sequence", "title"):
+                require(item[name] == planned[name], "Prepared scene differs from catalog")
+            scene = {**item, "status": "pending", "ready_for_generation": True, "attempts": [],
+                     "artifacts": [], "review": None}
+            require(not any(key in item for key in ("claim", "attempts", "artifacts", "review", "reconciliation",
+                                                    "status", "ready_for_generation", "blocked_reason", "coverage_gap")),
+                    "Editorial plan contains worker state")
+            self.reference_cap(scene)
+            if batch_id == TEST_03:
+                require(3 <= len(scene["reference_paths"]), "Test 03 requires 3–5 useful references")
+                require(not any(self.root.glob(f"assets/originals/{sid}.*")), "Test 03 has an existing original")
+                inputs = self.editorial_inputs(scene)
+                require(item.get("draft_inputs") == inputs, "Draft input fingerprints differ")
+            if reviewed:
+                self.check_editorial(scene)
+            prepared.append(scene)
+        return prepared
+
+    def check_plan(self, batch_id, plan_file):
+        with self.transaction() as state:
+            prepared = self.prepare_scenes(state, batch_id, plan_file, reviewed=False)
+            return {"draft_valid": True, "scenes": [s["id"] for s in prepared], "generation_authorized": False}
+
     def rollover(self, prior_batch, batch_id, expected_head, plan_file):
         with self.transaction(write=True) as state:
             head = self.require_checkpoint(state, expected_head)
@@ -513,27 +774,13 @@ class Queue:
             archives = state.get("archived_batches", [])
             require(re.fullmatch(r"parallel-test-\d{2,}", batch_id)
                     and batch_id != prior_batch and not any(e["batch"]["id"] == batch_id for e in archives), "Invalid or reused new batch ID")
-            plan_path, _ = within(self.root, plan_file, "production/editorial")
-            plan = strict_json(plan_path)
-            require(plan["batch_id"] == batch_id and len(plan["scenes"]) == 2, "Plan must specify two scenes for the requested batch")
-            prior_ids = {s["id"] for s in state["scenes"]}
-            catalog = strict_json(self.root / "catalog/genesis-scene-plan.json")
-            catalog_by_id = {entry["id"]: entry for entry in catalog["scenes"]}
-            prepared = []
-            for item in plan["scenes"]:
-                sid = item["id"]
-                require(sid not in prior_ids, "Cannot reuse a previous scene")
-                prior_ids.add(sid)
-                planned = catalog_by_id[sid]
-                for name in ("chapter", "verse_start", "verse_end", "production_sequence", "title"):
-                    require(item[name] == planned[name], "Prepared scene differs from catalog")
-                scene = {**item, "status": "pending", "ready_for_generation": True, "attempts": [],
-                         "artifacts": [], "review": None}
-                require(not any(key in item for key in ("claim", "attempts", "artifacts", "review", "reconciliation",
-                                                        "status", "ready_for_generation", "blocked_reason")),
-                        "Editorial plan contains worker state")
-                self.check_editorial(scene)
-                prepared.append(scene)
+            if batch_id == TEST_03:
+                require(prior_batch == "parallel-test-02" and state["parallel_batch"].get("incident_closure"),
+                        "Test 03 requires terminal Test 02 incident closure")
+            else:
+                require(prior_batch not in {"parallel-test-02", TEST_03}, "No other successor batch has been authorized")
+            prepared = self.prepare_scenes(state, batch_id, plan_file, reviewed=True)
+            budget = len(prepared)
             if not archives or archives[-1]["batch"]["id"] != prior_batch:
                 checkpoint = self.archive_batch(state, prior_batch, head)["source_commit"]
             else:
@@ -541,11 +788,11 @@ class Queue:
             baseline = self.limits(state)["reserved_calls_total"]
             state["scenes"].extend(prepared)
             state["parallel_batch"] = {"id": batch_id, "rollover_source": checkpoint, "workers": WORKERS,
-                                       "baseline_calls": baseline, "max_new_calls": 2, "assignments": {}}
+                                       "baseline_calls": baseline, "max_new_calls": budget, "assignments": {}}
             state["control"] = {"enabled": False, "mode": "parallel_test", "stop_reason": "awaiting_arm",
                                 "allowed_scene_ids": [s["id"] for s in prepared],
-                                "max_generation_calls_total": baseline + 2, "max_generation_calls_per_run": 1,
-                                "max_generation_calls_per_day": baseline + 2, "daily_timezone": "America/Boise",
+                                "max_generation_calls_total": baseline + budget, "max_generation_calls_per_run": 6 if batch_id == TEST_03 else 1,
+                                "max_generation_calls_per_day": baseline + budget, "daily_timezone": "America/Boise",
                                 "stop_after_pilot": False}
             return {"source_commit": head, "archived_source": checkpoint,
                     "batch": state["parallel_batch"], "limits": self.limits(state)}
@@ -557,14 +804,16 @@ class Queue:
             require(batch["id"] == batch_id and control.get("stop_reason") == "awaiting_arm"
                     and not control["enabled"] and not batch["assignments"] and batch.get("rollover_source"),
                     "Only the explicit prepared, paused batch may be armed")
-            require(all(s["status"] in {"pending", "accepted", "needs_revision"} for s in state["scenes"]),
+            require(all(s["status"] in {"pending", "accepted", "needs_revision"} | CLOSED_GAPS for s in state["scenes"]),
                     "Unfinished work blocks arming")
             for sid in control["allowed_scene_ids"]:
                 scene = self.scene(state, sid)
                 require(self.parallel_ready(state, scene), "Scene is not ready")
                 self.check_editorial(scene)
+                self.reference_cap(scene)
             limits = self.limits(state)
-            require(min(limits["remaining_total"], limits["remaining_today"]) == 2, "Two calls must be available")
+            require(min(limits["remaining_total"], limits["remaining_today"]) >= batch["max_new_calls"],
+                    "Full finite batch allowance must be available")
             control["enabled"] = True
             del control["stop_reason"]
             batch["armed_from"] = head
@@ -580,7 +829,7 @@ class Queue:
             return
         claim = scene.get("claim", {})
         worker = claim.get("worker")
-        assignment = state["parallel_batch"]["assignments"].get(worker, {})
+        assignment = next((a for a in self.slot(state["parallel_batch"], worker) if a["scene_id"] == scene["id"]), {})
         require(assignment.get("scene_id") == scene["id"] and assignment.get("run_id") == run_id
                 and assignment.get("id") == claim.get("assignment_id"),
                 "Run is not the assigned worker owner")
@@ -595,30 +844,101 @@ class Queue:
             published = self.publication_checker(self.root, state["repository"])
             batch = state["parallel_batch"]
             assignments = batch["assignments"]
-            assigned_ids = {a["scene_id"] for a in assignments.values()}
+            assigned_ids = {a["scene_id"] for a in self.assignments(batch)}
             candidates = sorted((s for s in state["scenes"] if self.parallel_ready(state, s)
                                  and s["id"] not in assigned_ids),
                                 key=lambda s: (s["production_sequence"], s["id"]))
             limits = self.limits(state)
             # Unspent assignments also occupy a slot; don't over-assign against remaining budget.
-            held = sum(not self.scene(state, a["scene_id"])["attempts"] for a in assignments.values())
+            held = sum(not self.scene(state, a["scene_id"])["attempts"] for a in self.assignments(batch))
             available = max(0, min(limits["remaining_total"], limits["remaining_today"]) - held)
             if batch.get("rollover_source") and not assignments:
-                require(len(candidates) == available == 2, "Both worker slots must be assignable together")
+                require(len(candidates) == available == batch["max_new_calls"], "Both worker slots must be assignable together")
             created = {}
             for worker in batch["workers"]:
                 if worker in assignments or not candidates or available <= 0:
                     continue
-                scene = candidates.pop(0)
-                a = {"id": uuid.uuid4().hex, "batch_id": batch["id"], "scene_id": scene["id"],
-                     "run_id": None, "assigned_at": self.now(), "source_commit": published}
-                assignments[worker] = a
-                created[worker] = a
-                available -= 1
+                width = 6 if batch["id"] == TEST_03 else 1
+                slot = [{"id": uuid.uuid4().hex, "batch_id": batch["id"], "scene_id": scene["id"],
+                         "run_id": None, "assigned_at": self.now(), "source_commit": published}
+                        for scene in candidates[:width]]
+                del candidates[:width]
+                assignments[worker] = slot if width > 1 else slot[0]
+                created[worker] = assignments[worker]
+                available -= width
             return {"created": created, "assignments": assignments, "source_commit": published,
                     "instruction": "Publish by expected-head update; no image call is authorized."}
 
-    def claim_worker(self, worker, assignment_id, run_id, kind):
+    def preflight(self, scene, capability_file):
+        self.reference_cap(scene)
+        if capability_file is None:
+            return
+        evidence = strict_json(Path(capability_file))
+        require(evidence["access"] == "available" and evidence["tool"] == "image_gen__imagegen"
+                and evidence["original_access"] in {"local_file", "data_url"},
+                "Native tool access or exact original preservation is blocked or unknown")
+        maximum = evidence["reference_limit"]
+        require(type(maximum) is int and 1 <= maximum <= MAX_NATIVE_REFS, "Unverified native reference limit")
+        self.reference_cap(scene, maximum)
+        params = evidence["parameters"]
+        require(isinstance(params, dict) and set(params) == {"referenced_image_paths", "prompt", "transparent_background"}
+                and params["transparent_background"] is False, "Unsupported native image parameters")
+        expected_paths = [str(within(self.root, path, "assets")[0]) for path in scene["reference_paths"]]
+        require(params["referenced_image_paths"] == expected_paths
+                and params["prompt"] == (self.root / scene["prompt_path"]).read_text(encoding="utf-8")
+                and evidence["inputs"] == self.editorial_inputs(scene), "Preflight differs from the exact reviewed inputs")
+        for path in expected_paths:
+            image_info(Path(path))
+        scratch = Path(evidence["scratch_directory"]).resolve(strict=True)
+        require(scratch.is_dir() and not scratch.is_relative_to(self.root), "Use writable original staging outside the checkout")
+        with tempfile.TemporaryFile(dir=scratch) as probe:
+            probe.write(b"preservation probe")
+            probe.seek(0)
+            require(probe.read() == b"preservation probe", "Original staging readback failed")
+
+    def worker_preflight(self, state, scene, capability_file):
+        self.reference_cap(scene)
+        if state["parallel_batch"]["id"] == TEST_03:
+            require(capability_file is not None, "Test 03 requires a current native-tool preflight before proceeding")
+        if state["parallel_batch"].get("rollover_source"):
+            self.check_editorial(scene)
+        self.preflight(scene, capability_file)
+
+    def resume_worker(self, worker, run_id, expected_head, reason):
+        require(len(reason.strip()) >= 20, "Record the concrete reason for a fresh invocation")
+        require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,100}", run_id or ""), "Invalid new run ID")
+        with self.transaction(write=True) as state:
+            head = self.require_checkpoint(state, expected_head)
+            batch = state["parallel_batch"]
+            require(batch["id"] == TEST_03 and state["control"]["enabled"]
+                    and not any(s["status"] == "needs_reconciliation" for s in state["scenes"]),
+                    "Only the active, healthy finite batch may resume unstarted work")
+            slot = self.slot(batch, worker)
+            completed = [a for a in slot if a["run_id"] is not None]
+            pending = next((a for a in slot if a["run_id"] is None), None)
+            require(completed and pending
+                    and all(self.scene(state, a["scene_id"])["status"] in {"generated", "accepted", "needs_revision"}
+                            for a in completed), "Slot lacks safely unstarted work or already has in-flight work")
+            require(not any(r["id"] == run_id for r in state["runs"]), "Use a new run ID")
+            event = {"worker": worker, "assignment_id": pending["id"], "new_run_id": run_id,
+                     "source_commit": head, "recorded_at": self.now(), "reason": reason}
+            batch.setdefault("continuations", []).append(event)
+            return event
+
+    def finish_partial(self, batch_id, expected_head, reason):
+        require(batch_id == TEST_03 and len(reason.strip()) >= 20, "Provide the finite Test 03 stop reason")
+        with self.transaction(write=True) as state:
+            head = self.require_checkpoint(state, expected_head)
+            control = state["control"]
+            require(state["parallel_batch"]["id"] == batch_id
+                    and (control["enabled"] or control.get("stop_reason") == "reconciliation_required"),
+                    "Only the current finite test may close partially")
+            state["control"].update(enabled=False, stop_reason="parallel_test_partial",
+                                    paused_at=self.now(), stop_detail=reason, stop_source=head)
+            self.terminal_batch(state)
+            return {"closed": batch_id, "source_commit": head, "production_enabled": False, "reason": reason}
+
+    def claim_worker(self, worker, assignment_id, run_id, kind, capability_file=None):
         require(kind in KINDS and re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,100}", run_id or ""),
                 "Invalid run identity or kind")
         with self.transaction(write=True) as state:
@@ -627,13 +947,31 @@ class Queue:
                     "Parallel production is not enabled")
             require(not any(s["status"] == "needs_reconciliation" for s in state["scenes"]),
                     "Reconciliation required before claiming more work")
-            require(not any(r["id"] == run_id for r in state["runs"]), "Run ID already exists")
             batch = state["parallel_batch"]
-            a = batch["assignments"].get(worker, {})
-            require(a.get("id") == assignment_id and a.get("run_id") is None,
-                    "No matching unused assignment for this worker")
+            slot = self.slot(batch, worker)
+            a = next((entry for entry in slot if entry["run_id"] is None), {})
+            require(a.get("id") == assignment_id, "No matching next unused assignment for this worker")
             scene = self.scene(state, a["scene_id"])
             require(self.parallel_ready(state, scene), "Assigned scene is no longer ready")
+            previous = [entry for entry in slot if entry["run_id"] is not None]
+            existing = next((run for run in state["runs"] if run["id"] == run_id), None)
+            if batch["id"] == TEST_03 and previous:
+                last = self.scene(state, previous[-1]["scene_id"])
+                require(last["status"] in {"generated", "accepted", "needs_revision"},
+                        "Publish the prior exact original before claiming another scene")
+                artifact = last["artifacts"][0]
+                require(fingerprint(self.root, artifact["path"], "assets")
+                        == {key: artifact[key] for key in ("path", "bytes", "sha256")}, "Prior original readback differs")
+                resumed = next((event for event in batch.get("continuations", [])
+                                if event["assignment_id"] == assignment_id), None)
+                if resumed:
+                    require(existing is None and run_id == resumed["new_run_id"], "Use the approved new invocation ID")
+                else:
+                    require(existing and previous[-1]["run_id"] == run_id and existing["kind"] == kind,
+                            "Only the current invocation or an audited new invocation may advance")
+            else:
+                require(existing is None, "Run ID already exists")
+            self.worker_preflight(state, scene, capability_file)
             limits = self.limits(state, run_id)
             require(min(limits["remaining_total"], limits["remaining_today"], limits["remaining_run"]) > 0,
                     "Generation-call budget exhausted")
@@ -643,13 +981,16 @@ class Queue:
             scene["status"] = "claimed"
             scene["claim"] = {"run_id": run_id, "worker": worker, "assignment_id": assignment_id,
                               "claimed_at": now, "assignment_publication_commit": published}
-            state["runs"].append({"id": run_id, "kind": kind, "started_at": now, "generation_calls": 0,
-                                  "scene_ids": [scene["id"]], "worker": worker, "assignment_id": assignment_id,
-                                  "batch_id": batch["id"], "usage": {"status": "unavailable", "value": None}})
+            if existing:
+                existing["scene_ids"].append(scene["id"])
+            else:
+                state["runs"].append({"id": run_id, "kind": kind, "started_at": now, "generation_calls": 0,
+                                      "scene_ids": [scene["id"]], "worker": worker, "assignment_id": assignment_id,
+                                      "batch_id": batch["id"], "usage": {"status": "unavailable", "value": None}})
             return {"run_id": run_id, "claimed": [scene["id"]], "assignment_id": assignment_id,
                     "instruction": "Publish the claim before beginning its one attempt."}
 
-    def verify_dispatch(self, run_id, scene_id, dispatch_id):
+    def verify_dispatch(self, run_id, scene_id, dispatch_id, capability_file=None):
         """Read-only check of a newly published intent, not a replay or fresh authorization."""
         with self.transaction() as state:
             control = state["control"]
@@ -661,6 +1002,7 @@ class Queue:
             self.parallel_owner(state, run_id, scene)
             require(scene["status"] == "generating" and scene.get("claim", {}).get("run_id") == run_id,
                     "No matching in-flight scene")
+            self.worker_preflight(state, scene, capability_file)
             attempt = scene["attempts"][-1]
             require(attempt["status"] == "dispatched" and attempt["dispatch_id"] == dispatch_id
                     and attempt["run_id"] == run_id, "Dispatch identity mismatch")
@@ -697,7 +1039,7 @@ class Queue:
             reason = "generation_limit_reached"
         eligible = [scene["id"] for scene in pending if scene["id"] in allowed]
         if state["control"].get("mode") == "parallel_test":
-            assigned = {a["scene_id"] for a in state["parallel_batch"]["assignments"].values()}
+            assigned = {a["scene_id"] for a in self.assignments(state["parallel_batch"])}
             eligible = [s["id"] for s in pending if self.parallel_ready(state, s) and s["id"] not in assigned]
         if reason is None and not eligible:
             reason = "no_pending_scene_in_allowlist"
@@ -720,6 +1062,8 @@ class Queue:
             require(not any(run["id"] == run_id for run in state["runs"]), "Run ID already exists; resume its records")
             jobs = self.next_jobs(state, count)
             require(bool(jobs["eligible"]), jobs["blocked_reason"] or "No eligible scenes")
+            for sid in jobs["eligible"]:
+                self.reference_cap(self.scene(state, sid))
             now = self.now()
             state["runs"].append({"id": run_id, "kind": kind, "started_at": now, "generation_calls": 0,
                                   "scene_ids": jobs["eligible"], "usage": {"status": "unavailable", "value": None}})
@@ -730,7 +1074,7 @@ class Queue:
             return {"run_id": run_id, "claimed": jobs["eligible"],
                     "next_action": "Commit and publish this claim before begin. No image call is authorized yet."}
 
-    def begin(self, run_id, scene_id, prompt_file):
+    def begin(self, run_id, scene_id, prompt_file, capability_file=None):
         with self.transaction(write=True) as state:
             scene = self.scene(state, scene_id)
             require(scene["status"] == "claimed" and scene["claim"]["run_id"] == run_id,
@@ -746,6 +1090,9 @@ class Queue:
             prompt = fingerprint(self.root, prompt_file, "production")
             if state["control"].get("mode") == "parallel_test":
                 require(prompt["path"] == scene["prompt_path"], "Use the exact assigned prompt")
+                self.worker_preflight(state, scene, capability_file)
+            else:
+                self.reference_cap(scene)
             inputs = [fingerprint(self.root, scene["brief_path"])]
             inputs += [fingerprint(self.root, path, "assets") for path in scene["reference_paths"]]
             published = self.publication_checker(self.root, state["repository"])
@@ -759,7 +1106,7 @@ class Queue:
             return {"scene_id": scene_id, "attempt_id": attempt["id"], "budget_reserved": True,
                     "next_action": "Commit and publish the attempt, then authorize. Do not call the image tool before authorize succeeds."}
 
-    def authorize(self, run_id, scene_id):
+    def authorize(self, run_id, scene_id, capability_file=None):
         with self.transaction(write=True) as state:
             scene = self.scene(state, scene_id)
             require(scene["status"] == "generating" and scene["claim"]["run_id"] == run_id,
@@ -768,6 +1115,9 @@ class Queue:
             self.parallel_owner(state, run_id, scene)
             if state["control"].get("mode") == "parallel_test":
                 require(not any(s["status"] == "needs_reconciliation" for s in state["scenes"]), "Reconciliation required")
+                self.worker_preflight(state, scene, capability_file)
+            else:
+                self.reference_cap(scene)
             attempt = scene["attempts"][-1]
             require(attempt["status"] == "reserved" and not attempt.get("dispatch_id"),
                     "Attempt was already dispatched; reconcile its outcome and never authorize it again")
@@ -920,7 +1270,16 @@ class Queue:
         with self.transaction() as state:
             run = self.run(state, run_id)
             scenes = [self.scene(state, item) for item in run["scene_ids"]]
+            if run.get("batch_id") == TEST_03:
+                batch = state["parallel_batch"]
+                limits = self.limits(state, run_id)
+                accounting = {"run_reserved": run["generation_calls"],
+                              "batch_reserved": limits["reserved_calls_total"] - batch["baseline_calls"],
+                              "batch_max_new_calls": batch["max_new_calls"], "limits": limits}
+            else:
+                accounting = None
             return {"repository": state["repository"], "run": run,
+                    **({"accounting": accounting} if accounting else {}),
                     "scenes": [{key: scene.get(key) for key in ("id", "status", "attempts", "artifacts", "review", "reconciliation")} for scene in scenes],
                     "continuation": self.next_jobs(state), "reported_at": self.now()}
 
@@ -941,12 +1300,27 @@ def parser():
         if name == "rollover":
             command.add_argument("--prior-batch", required=True)
             command.add_argument("--plan-file", required=True)
+    command = commands.add_parser("check-plan")
+    command.add_argument("--batch-id", required=True)
+    command.add_argument("--plan-file", required=True)
+    commands.add_parser("resolve-test02").add_argument("--expected-head", required=True)
+    command = commands.add_parser("resume-worker")
+    command.add_argument("--worker", choices=WORKERS, required=True)
+    command.add_argument("--run-id", required=True)
+    command.add_argument("--expected-head", required=True)
+    command.add_argument("--reason", required=True)
+    command = commands.add_parser("finish-partial")
+    command.add_argument("--batch-id", required=True)
+    command.add_argument("--expected-head", required=True)
+    command.add_argument("--reason", required=True)
     command = commands.add_parser("claim-worker")
     command.add_argument("--worker", required=True, choices=["000004", "000005"])
     command.add_argument("--assignment-id", required=True)
     command.add_argument("--run-id", required=True)
     command.add_argument("--kind", required=True, choices=sorted(KINDS))
+    command.add_argument("--capability-file")
     command = commands.add_parser("verify-dispatch")
+    command.add_argument("--capability-file")
     command.add_argument("--run-id", required=True)
     command.add_argument("--scene", required=True)
     command.add_argument("--dispatch-id", required=True)
@@ -958,6 +1332,8 @@ def parser():
         command = commands.add_parser(name)
         command.add_argument("--run-id", required=True)
         command.add_argument("--scene", required=True)
+        if name in {"begin", "authorize"}:
+            command.add_argument("--capability-file")
         if name == "begin":
             command.add_argument("--prompt-file", required=True)
         if name in {"record", "reconcile"}:
@@ -996,16 +1372,24 @@ def main():
             output = queue.arm_batch(arguments.batch_id, arguments.expected_head)
         elif command == "close-batch":
             output = queue.close_batch(arguments.batch_id, arguments.expected_head)
+        elif command == "check-plan":
+            output = queue.check_plan(arguments.batch_id, arguments.plan_file)
+        elif command == "resolve-test02":
+            output = queue.resolve_test02(arguments.expected_head)
+        elif command == "resume-worker":
+            output = queue.resume_worker(arguments.worker, arguments.run_id, arguments.expected_head, arguments.reason)
+        elif command == "finish-partial":
+            output = queue.finish_partial(arguments.batch_id, arguments.expected_head, arguments.reason)
         elif command == "claim-worker":
-            output = queue.claim_worker(arguments.worker, arguments.assignment_id, arguments.run_id, arguments.kind)
+            output = queue.claim_worker(arguments.worker, arguments.assignment_id, arguments.run_id, arguments.kind, arguments.capability_file)
         elif command == "verify-dispatch":
-            output = queue.verify_dispatch(arguments.run_id, arguments.scene, arguments.dispatch_id)
+            output = queue.verify_dispatch(arguments.run_id, arguments.scene, arguments.dispatch_id, arguments.capability_file)
         elif command == "claim":
             output = queue.claim(arguments.run_id, arguments.kind, arguments.count)
         elif command == "begin":
-            output = queue.begin(arguments.run_id, arguments.scene, arguments.prompt_file)
+            output = queue.begin(arguments.run_id, arguments.scene, arguments.prompt_file, arguments.capability_file)
         elif command == "authorize":
-            output = queue.authorize(arguments.run_id, arguments.scene)
+            output = queue.authorize(arguments.run_id, arguments.scene, arguments.capability_file)
         elif command in {"record", "reconcile"}:
             output = queue.record(arguments.run_id, arguments.scene, arguments.image, getattr(arguments, "recovered_by", None))
         elif command == "review":

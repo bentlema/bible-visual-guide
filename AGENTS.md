@@ -23,3 +23,5 @@ Use Python's standard library for queue/state management where practical. Test s
 ## Active parallel test
 
 For mode `parallel_test`, follow [docs/PARALLEL-PRODUCTION.md](docs/PARALLEL-PRODUCTION.md) instead of the historical pilot's serial assignment instructions. Use the documented new CLI commands; keep shared publication serialized. The queue starts disabled; only an explicit coordinator arming after CI and verified fresh-chat task setup can enable this two-call test. Do not hand-edit worker state or create recurring production.
+
+For the finite twelve-scene successor, use docs/PARALLEL-TEST-03.md and the current numbered assignments. Test 03 preparation leaves production disabled. The earlier two-call description applies to Tests 01 and 02.

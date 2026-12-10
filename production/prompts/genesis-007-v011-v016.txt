@@ -1,0 +1,8 @@
+Create one Bible illustration for Genesis 7:11–16. Use a close exterior crop, with the now-closed side door in the timber wall as the dominant shape. Set it at the onset through dense slanting rain and turbulent water at ground level, without a geological diagram or specific theory. The household stays inside and unseen. Render neither a person shutting the door nor a supernatural hand. Omit high-water waves, submerged peaks and any sign of a settled ark.
+
+Single landscape painting around 16:9, traditional transparent watercolor with fine engraved-pen hatching on warm ivory paper. Keep natural textures, muted ochre, olive and slate-blue washes, and restrained light. Maintain the completed ark’s long timber silhouette wherever it appears, with no masts, sails or added superstructure. No visible divine person, lettering, watermark, border, modern objects or graphic violence.
+
+Use the references for these specific attributes.
+- `assets/paintings/genesis-06.jpg` for long timber hull, omitting the earlier unfinished state.
+- `assets/paintings/genesis-07.jpg` for completed hull silhouette and storm palette, with a different viewpoint.
+- `assets/paintings/genesis-03.jpg` for earth texture and stippled vegetation.

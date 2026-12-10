@@ -1,0 +1,25 @@
+{
+  "source": "Independent scheduler run history readback",
+  "workers": {
+    "000004": {
+      "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+      "thread_mode": "new_chat",
+      "schedule_status": "finished",
+      "is_enabled": false,
+      "run_id": "21381f2d-52ec-8323-a80f-344e038b014a",
+      "status": "completed",
+      "started_at": "2026-12-10T01:56:38.483635Z",
+      "completed_at": "2026-12-10T02:01:12.017443Z"
+    },
+    "000005": {
+      "task_id": "6b19dd04b8408190a57e7d6e2403287e",
+      "thread_mode": "new_chat",
+      "schedule_status": "finished",
+      "is_enabled": false,
+      "run_id": "61a129e1-c9e4-832a-8681-cd67c4dba9bf",
+      "status": "completed",
+      "started_at": "2026-12-10T01:58:15.517877Z",
+      "completed_at": "2026-12-10T02:01:48.064404Z"
+    }
+  }
+}

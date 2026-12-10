@@ -25,3 +25,7 @@ A healthy, ownership-consistent claim, reserved attempt or active dispatch belon
 ## Concurrency confirmation Test 02
 
 The follow-up uses explicit archival, rollover and arming transitions for a finite two-call batch. See [Test 02](PARALLEL-TEST-02.md) for the specific passages, editorial review gate, commands and timing evidence. Genesis 6:1–4 remains blocked.
+
+## Finite multi-image Test 03
+
+Follow [Test 03](PARALLEL-TEST-03.md) for its disabled preparation, exact twelve-section plan, approval, two six-entry slots, and per-scene publication cycle. The earlier one-scene slot instructions describe Tests 01 and 02. The [Test 02 incident](PARALLEL-TEST-02-INCIDENT.md) preserves the two unillustrated passages and their separate terminal outcomes.

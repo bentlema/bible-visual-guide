@@ -1,0 +1,9 @@
+Create one Bible illustration for Genesis 8:6–12. Show only the evening return in verse 11. Focus on the small olive leaf held in the dove’s beak as the bird lands on the sill, viewed close from inside. Noah is recognizable in soft profile behind it, with the outside water and evening light only glimpsed through the window. No raven or second dove in this frame, huge olive branch, broad flying-dove panorama, dry exit ground or rainbow.
+
+Single landscape painting around 16:9, traditional transparent watercolor with fine engraved-pen hatching on warm ivory paper. Keep natural textures, muted ochre, olive and slate-blue washes, and restrained light. Maintain the completed ark’s long timber silhouette wherever it appears, with no masts, sails or added superstructure. No visible divine person, lettering, watermark, border, modern objects or graphic violence.
+
+Use the references for these specific attributes.
+- `assets/originals/genesis-006-v009-v012.png` for Noah and his household’s established appearance and earth-tone garments.
+- `assets/originals/genesis-006-v005-v008.png` for Noah’s mature appearance and restrained robe colors.
+- `assets/paintings/genesis-08.jpg` for washed mountain forms and receding-water tones, without copying the foreground dove or skyline.
+- `assets/paintings/genesis-05.jpg` for quiet ochre light and landscape washes.

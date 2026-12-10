@@ -174,6 +174,19 @@ class ParallelQueueTests(unittest.TestCase):
         with self.assertRaises(QueueError):
             self.q.validate()
 
+    def test_six_references_rejected_before_reservation(self):
+        self.q.assign_workers()
+        refs = ["assets/reference.png"]
+        for index in range(5):
+            path = f"assets/ref-{index}.png"
+            (self.root / path).write_bytes(png(index))
+            refs.append(path)
+        modify(self.root, lambda data: data["scenes"][0].update(reference_paths=refs))
+        with self.assertRaisesRegex(QueueError, "distinct native references"):
+            claim(self.q, self.root, A, "over-cap")
+        self.assertEqual(self.q.status()["limits"]["reserved_calls_total"], 0)
+        self.assertEqual(self.q.status()["counts"]["claimed"], 0)
+
     def test_mismatched_output_filename_rejected(self):
         self.q.assign_workers()
         claim(self.q, self.root, A, "run-a")

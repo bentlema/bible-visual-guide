@@ -1,0 +1,9 @@
+Create one Bible illustration for Genesis 9:8–11. Build a wide low viewpoint from among small living creatures in the foreground, with Noah and his three sons together in the middle distance and open dry land beyond. Composition emphasizes the human and animal recipients in the same setting. Quiet daylight and ordinary cloud cover. Omit the bow announced in verses 12–17, a vineyard, figurative deity, visible additional generations or a reprise of the chapter-level rainbow panorama.
+
+Single landscape painting around 16:9, traditional transparent watercolor with fine engraved-pen hatching on warm ivory paper. Keep natural textures, muted ochre, olive and slate-blue washes, and restrained light. Maintain the completed ark’s long timber silhouette wherever it appears, with no masts, sails or added superstructure. No visible divine person, lettering, watermark, border, modern objects or graphic violence.
+
+Use the references for these specific attributes.
+- `assets/originals/genesis-006-v009-v012.png` for Noah and his household’s established appearance and earth-tone garments.
+- `assets/paintings/genesis-01.jpg` for atmospheric depth and delicate pen accents.
+- `assets/paintings/genesis-03.jpg` for earth texture and stippled vegetation.
+- `assets/paintings/genesis-05.jpg` for quiet ochre light and landscape washes.

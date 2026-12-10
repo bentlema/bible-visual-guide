@@ -1,0 +1,8 @@
+Create one Bible illustration for Genesis 7:6–10. View from the shaded interior toward the side entrance as Noah’s household actually crosses the threshold. Use the geometry of the open doorway to frame people moving inward, with a few paired creatures behind. Render Noah, his wife, three adult sons and their wives as eight people if all are visible, with no extra travelers. Set this moment at the entrance before water covers the ground. Keep the door open, and avoid depicting the later act of closing it.
+
+Single landscape painting around 16:9, traditional transparent watercolor with fine engraved-pen hatching on warm ivory paper. Keep natural textures, muted ochre, olive and slate-blue washes, and restrained light. Maintain the completed ark’s long timber silhouette wherever it appears, with no masts, sails or added superstructure. No visible divine person, lettering, watermark, border, modern objects or graphic violence.
+
+Use the references for these specific attributes.
+- `assets/originals/genesis-006-v009-v012.png` for Noah and his household’s established appearance and earth-tone garments.
+- `assets/paintings/genesis-06.jpg` for long timber hull, omitting the earlier unfinished state.
+- `assets/paintings/genesis-07.jpg` for completed hull silhouette and storm palette, with a different viewpoint.
