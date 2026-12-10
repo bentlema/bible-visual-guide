@@ -1,0 +1,25 @@
+{
+  "scene_id": "genesis-009-v008-v011",
+  "author": "000003",
+  "author_commit": "9598e987a74ace765e00e4d5a7cfe432386f0fb9",
+  "reviewer": "000006",
+  "decision": "ready",
+  "findings": "Genesis 9:8–11 retains God speaking, Noah's descendants and the living creatures as covenant recipients, and the promise concerning destruction by flood. A low foreground among creatures separates the composition from the earlier gathering. Only Noah and his sons are shown among the human recipients, with the later bow excluded.",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-009-v008-v011-text-v1.md",
+      "bytes": 2733,
+      "sha256": "c4db61d356a485d6b75d0da48da6b93c3ce759641686017b54fa19a3b4d09185"
+    },
+    {
+      "path": "production/prompts/genesis-009-v008-v011-text-v1.txt",
+      "bytes": 1095,
+      "sha256": "e4af9867ba6336db8ce74c4a7d06642f64154b7351a6ba137a4af7ab0ed9eed2"
+    },
+    {
+      "path": "art-direction/scenes/genesis-009-v008-v011/v1.json",
+      "bytes": 5356,
+      "sha256": "19ef179d9ca4bd65fdaa7702c562a65353ab61b93dc346aefba689c733a55a79"
+    }
+  ]
+}

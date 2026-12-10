@@ -1,0 +1,25 @@
+{
+  "scene_id": "genesis-008-v015-v019",
+  "author": "000003",
+  "author_commit": "9598e987a74ace765e00e4d5a7cfe432386f0fb9",
+  "reviewer": "000006",
+  "decision": "ready",
+  "findings": "The completed ark's broad side and outward paths distinguish the departure of Genesis 8:15–19 from the entrance. The prompt accounts for the eight adults by relationship and shows suggestive animal groups by kind. The altar, covenant bow and leaf-bearing dove are outside this instant.",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-008-v015-v019-text-v1.md",
+      "bytes": 2864,
+      "sha256": "87db6edcffa4201251ed01226c3fa47e5cd8b6e594b2e081bd4a8206b586b6d6"
+    },
+    {
+      "path": "production/prompts/genesis-008-v015-v019-text-v1.txt",
+      "bytes": 1221,
+      "sha256": "96535567885b96133f8a03ecbbd09c5660f0f9289a0d3b8a5e366f856f395e08"
+    },
+    {
+      "path": "art-direction/scenes/genesis-008-v015-v019/v1.json",
+      "bytes": 5773,
+      "sha256": "d5e23dbb357dbd1e5ba190137a2b8bec5ecfa96d0b9b9b5c70783e66fe1260e0"
+    }
+  ]
+}

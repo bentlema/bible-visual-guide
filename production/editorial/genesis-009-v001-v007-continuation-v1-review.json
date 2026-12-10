@@ -1,0 +1,25 @@
+{
+  "scene_id": "genesis-009-v001-v007",
+  "author": "000003",
+  "author_commit": "9598e987a74ace765e00e4d5a7cfe432386f0fb9",
+  "reviewer": "000006",
+  "decision": "ready",
+  "findings": "The revised prompt leaves Noah's hands resting on his knees and his lips closed. Relaxed hands and varied lowered gazes stage all four men as recipients of God's words, with no convergence on Noah as a teacher. The brief preserves the subjects of Genesis 9:1–7 while the prompt excludes meal, punishment and covenant-sign imagery.",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-009-v001-v007-text-v1.md",
+      "bytes": 3868,
+      "sha256": "62e40885e95fffd7792f6ff08db7fec42f465dc721c7c01beecc24ec6c84c8c1"
+    },
+    {
+      "path": "production/prompts/genesis-009-v001-v007-text-v1.txt",
+      "bytes": 1345,
+      "sha256": "654e8a00e8e518c8d9eff4c58b151dc082eb9c695c69945a15d7065a5aa3bae1"
+    },
+    {
+      "path": "art-direction/scenes/genesis-009-v001-v007/v1.json",
+      "bytes": 6474,
+      "sha256": "9b18d1e9ed17188dbdcd6ec669ebc13277a7265af3c1b3e8e7b81602c4d38672"
+    }
+  ]
+}

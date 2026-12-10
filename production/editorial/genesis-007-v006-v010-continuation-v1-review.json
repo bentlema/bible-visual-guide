@@ -1,0 +1,25 @@
+{
+  "scene_id": "genesis-007-v006-v010",
+  "author": "000003",
+  "author_commit": "9598e987a74ace765e00e4d5a7cfe432386f0fb9",
+  "reviewer": "000006",
+  "decision": "ready",
+  "findings": "Genesis 7:6–10 keeps the open threshold and dry-ground boarding distinct from the closed-door onset. The prompt accounts for Noah, his wife, three adult sons, and their wives, with a few paired creatures and no exhaustive count. The finished timber flank and Noah's established appearance follow the pinned profiles.",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-007-v006-v010-text-v1.md",
+      "bytes": 2887,
+      "sha256": "ee2527b9825c822e69d3efd347599a5560ebdfa7cec72cc14c238ff94de7ac34"
+    },
+    {
+      "path": "production/prompts/genesis-007-v006-v010-text-v1.txt",
+      "bytes": 1374,
+      "sha256": "efb6032f22f1ac0b921fafe035ba0c1c2cf28764b336598f543a3941df776560"
+    },
+    {
+      "path": "art-direction/scenes/genesis-007-v006-v010/v1.json",
+      "bytes": 5971,
+      "sha256": "bb3716c0ded8580c1c53fe4b2b3593101d52d6f1bfc7b59e5825a72eb51e3ed4"
+    }
+  ]
+}

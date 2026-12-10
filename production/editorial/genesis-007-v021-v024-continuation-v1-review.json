@@ -1,0 +1,25 @@
+{
+  "scene_id": "genesis-007-v021-v024",
+  "author": "000003",
+  "author_commit": "9598e987a74ace765e00e4d5a7cfe432386f0fb9",
+  "reviewer": "000006",
+  "decision": "ready",
+  "findings": "The revised set names all eight adults by relationship and limits any crop to members of that household. The water-only opening and occupied stalls separate this interior from the boarding scene. The brief retains the judgment and 150 days without depicting bodies, exterior survivors, or landing.",
+  "inputs": [
+    {
+      "path": "production/scenes/genesis-007-v021-v024-text-v1.md",
+      "bytes": 3230,
+      "sha256": "34323eae30c23c6b2707cc46ed5d26d5f6b8daaf8eb6d58be764d6175f6e1028"
+    },
+    {
+      "path": "production/prompts/genesis-007-v021-v024-text-v1.txt",
+      "bytes": 1306,
+      "sha256": "d610e5f22c761125e292598e6befb7ccf20ef0975df23e8dba53218144732eb7"
+    },
+    {
+      "path": "art-direction/scenes/genesis-007-v021-v024/v1.json",
+      "bytes": 6167,
+      "sha256": "c63b35b150041bb5d426903518a90bac9b09340891a8a5763def56a70fd8e82f"
+    }
+  ]
+}
