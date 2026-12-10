@@ -1,0 +1,80 @@
+{
+  "repository": "bentlema/bible-visual-guide",
+  "batch_id": "parallel-test-03",
+  "worker": "000004",
+  "queue_run_id": "worker-a-test03-308beb75-268c-486b-b89b-6eee2e6ad31c",
+  "kind": "background_automation",
+  "scheduler": {
+    "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+    "task_id_source": "Published Test 03 activation receipt",
+    "run_id": null,
+    "started_at_utc": null,
+    "ended_at_utc": null
+  },
+  "source_main": "ac547cf5e6497d565ddc972500b899494c45c3b3",
+  "stop_observed_at_utc": "2026-12-10T05:16:25.055Z",
+  "live_state_readback": {
+    "commit": "a86f2a7675026a16ea88365c8f6372c909b70206",
+    "observed_at_utc": "2026-12-10T05:16:25.055Z",
+    "tree": "416f93f62342bbc1e8402181a451ffbd18df1023"
+  },
+  "result": "stopped_before_claim_publication",
+  "stop_reason": "The claim candidate was based on ac547cf5e6497d565ddc972500b899494c45c3b3. Worker B advanced live main before Worker A’s expected-head ref update, which returned Action failed. Live readback confirmed Worker A’s claim was not published. Repository rules require a stop after failed claim publication.",
+  "native_tool": {
+    "name": "image_gen__imagegen",
+    "observed_calls": 0,
+    "first_scene_approved_references": 4,
+    "reference_limit": 5,
+    "original_access": "data_url",
+    "fixture_roundtrip_sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+  },
+  "claim_candidate": {
+    "published": false,
+    "local_commit": "959463c703f71b7c8b2089de1af485049b978b2c",
+    "remote_commit": "a9cf16d2f7ef645fcf5ae5d29b90310bd57a5a0d",
+    "tree": "9f62ab625401cbd5720efadd78520b8672a05027",
+    "queue_blob": "6c2962dccea1b9a793a3b47e88c0f52f8fa8fb10",
+    "connector_response": "Action failed"
+  },
+  "claim": null,
+  "reservation": null,
+  "dispatch": null,
+  "dispatch_verified": null,
+  "tool_start_utc": null,
+  "tool_response_utc": null,
+  "original_preserved_at_utc": null,
+  "result_publication": null,
+  "original": {
+    "path": null,
+    "bytes": null,
+    "width": null,
+    "height": null,
+    "sha256": null
+  },
+  "measured_usage": {
+    "credits": null,
+    "tokens": null,
+    "dollars": null
+  },
+  "counters": {
+    "reserved_calls_total": 6,
+    "reserved_calls_today": 6,
+    "reserved_calls_run": 0,
+    "remaining_total": 12,
+    "remaining_today": 12,
+    "remaining_run": 6,
+    "day": "2026-12-09",
+    "timezone": "America/Boise",
+    "worker_reserved": 0,
+    "worker_calls_remaining": 6,
+    "batch_reserved": 0,
+    "batch_remaining": 12
+  },
+  "scene": {
+    "sequence": "VBG-000009",
+    "scene_id": "genesis-007-v001-v005",
+    "assignment_id": "94c7e84919894f64819a3490040c3112",
+    "status": "pending",
+    "run_id": null
+  }
+}
