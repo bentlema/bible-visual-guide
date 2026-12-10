@@ -2,7 +2,7 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
-**Last verified:** December 10, 2026, 11:58 MST. [Pre-review main](https://github.com/bentlema/bible-visual-guide/commit/08cf620d50b65f29bd2020d0d110136edfe5a8a0) and [successful push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48621365442). [PR #6](https://github.com/bentlema/bible-visual-guide/pull/6) fixed the exact-prompt instructions and reconciled the two earlier pre-claim stops.
+**Last verified:** December 10, 2026, 12:01 MST. [Published independent reviews](https://github.com/bentlema/bible-visual-guide/commit/f1213cd609c74bac0ca5126220412cdea287f2bb) and [successful push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48622759194). [PR #6](https://github.com/bentlema/bible-visual-guide/pull/6) fixed the exact-prompt instructions and reconciled the two earlier pre-claim stops.
 
 ## Resume procedure
 
@@ -41,12 +41,12 @@ Worker A's observed tool interval was 18:49:12.436–18:49:35.936 UTC (23.499 s 
 
 | Task | ID | Model / effort | Verified state |
 |---|---|---|---|
-| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | gpt-6.2-astra / xhigh | Prior run `dd6bd4a0-22d4-8324-8310-f4ce3661e5e9` completed at 18:20:49 UTC. No later run at initial verification. One fresh-chat continuation may be arranged after review publication and successful CI. |
+| 000003 Coordinator | `6b19dc5206308190830b9d8105f9201a` | gpt-6.2-astra / xhigh | Prior run `dd6bd4a0-22d4-8324-8310-f4ce3661e5e9` completed at 18:20:49 UTC. One existing-task continuation verified active for December 10 at 12:25 MST. Original prompt, model, effort and fresh chat verified unchanged. No recurrence. |
 | 000004 Worker A | `6b19dccb73c08190a5c4f655a10a4de5` | gpt-6.2-sol / low | Matching run completed. VBG-000010 needs revision. |
 | 000005 Worker B | `6b19dd04b8408190a57e7d6e2403287e` | gpt-6.2-sol / low | Matching run completed. VBG-000016 accepted. |
 | 000006 Reviewer | `6b19dd4a9fb48190a3b0ed8424844ca6` | gpt-6.2-sol / xhigh | This one-time review is recorded under run `cb531c28-a530-8321-9c1a-94720bf527f2`. |
 
-**Next action for the coordinator.** Reconcile the VBG-000010 visual failure and determine what recovery is authorized under the remaining budget. Preserve both originals and all receipts. There are eight pending scenes and eight remaining lifetime reservations, so completing the eight pending first attempts would exhaust the current cap. Phase 4 requires ten independent continuation acceptances and remains gated.
+**Next action for coordinator 000003 at 12:25 MST.** Reconcile the VBG-000010 visual failure and determine what recovery is authorized under the remaining budget. Preserve both originals and all receipts. There are eight pending scenes and eight remaining lifetime reservations, so completing the eight pending first attempts would exhaust the current cap. Phase 4 requires ten independent continuation acceptances and remains gated.
 
 ## Conditional owner authorization — Phase 4 capacity trial (2026-12-10)
 
