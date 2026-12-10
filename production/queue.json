@@ -613,7 +613,7 @@
         {
           "id": "5a90b5397e6448a5acb41d8c03c6db90",
           "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a",
-          "status": "reserved",
+          "status": "dispatched",
           "reserved_at": "2026-12-10T01:59:24+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -666,7 +666,10 @@
           "usage": {
             "status": "unavailable",
             "value": null
-          }
+          },
+          "authorized_at": "2026-12-10T01:59:34+00:00",
+          "dispatch_id": "570568cb181d45eebc4ce821de5f29d6",
+          "reservation_publication_commit": "677aba47b619474f01984d398a6c4a465d626e55"
         }
       ],
       "artifacts": [],
