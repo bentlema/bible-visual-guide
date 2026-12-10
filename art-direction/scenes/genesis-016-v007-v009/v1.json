@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-016-v007-v009",
+  "production_sequence": "VBG-000057",
+  "version": 1,
+  "passage": "Genesis 16:7–9",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "At the fountain in the wilderness on the way to Shur, show Hagar pausing to answer an unseen speaker just beyond the frame.",
+  "biblical_facts": "The angel of the LORD finds Hagar.",
+  "artistic_staging": "At the fountain in the wilderness on the way to Shur, show Hagar pausing to answer an unseen speaker just beyond the frame. Her hand remains beside the water. Show the encounter through attention and posture; avoid wings, halo or a visible divine form.",
+  "cast": [
+    {
+      "character_id": "hagar",
+      "profile": "art-direction/characters/hagar/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At the fountain in the wilderness on the way to Shur, show Hagar pausing to answer an unseen speaker just beyond the frame."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/hagar/v1.json",
+      "bytes": 680,
+      "sha256": "f93c92c851e196de9860107dc1a451634eefb33c75a3284590d2df15dc8450c9"
+    }
+  ],
+  "setting": "Genesis 16:7–9",
+  "composition": "At the fountain in the wilderness on the way to Shur, show Hagar pausing to answer an unseen speaker just beyond the frame. Her hand remains beside the water. Show the encounter through attention and posture; avoid wings, halo or a visible divine form.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At the fountain in the wilderness on the way to Shur, show Hagar pausing to answer an unseen speaker just beyond the frame. Her hand remains beside the water. Show the encounter through attention and posture; avoid wings, halo or a visible divine form. Hagar: Dark eyes, softly squared jaw, plain blue-gray headcloth and undyed sand-colored dress. Adult woman of childbearing age; exact age unspecified. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-016-v007-v009-text-v1.md",
+    "bytes": 1146,
+    "sha256": "31f0c6be6d27dc4f953a67020fb0f588fcfbd8b16fe77bea6e4135bc1cde635e"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-016-v007-v009-text-v1.txt",
+    "bytes": 772,
+    "sha256": "b1b165737e64c42767456469ddba28c5aab4079609be7441171c8d1a20004153"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-16.jpg",
+      "bytes": 554227,
+      "sha256": "5c226c0d1c87bfe5460ae77e7c198c3a13fa999eb373e5b0868dd2017c6337a4"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

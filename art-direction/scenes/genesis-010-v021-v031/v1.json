@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-010-v021-v031",
+  "production_sequence": "VBG-000028",
+  "version": 1,
+  "passage": "Genesis 10:21–31",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Place two branches of an extended household beside the same camp hearth at the foot of eastern hills.",
+  "biblical_facts": "Shem's descendants, Eber, Peleg, and Joktan.",
+  "artistic_staging": "Place two branches of an extended household beside the same camp hearth at the foot of eastern hills. Make everyday shared work the subject, evoking descent without literalizing the division in Peleg's days as a geological event.",
+  "cast": [],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    }
+  ],
+  "setting": "Genesis 10:21–31",
+  "composition": "Place two branches of an extended household beside the same camp hearth at the foot of eastern hills. Make everyday shared work the subject, evoking descent without literalizing the division in Peleg's days as a geological event.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Place two branches of an extended household beside the same camp hearth at the foot of eastern hills. Make everyday shared work the subject, evoking descent without literalizing the division in Peleg's days as a geological event. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-010-v021-v031-text-v1.md",
+    "bytes": 1632,
+    "sha256": "3581b4b200fdc40a48f508716175a93363f71a57e027dc5dcb253254be171053"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-010-v021-v031-text-v1.txt",
+    "bytes": 598,
+    "sha256": "16e97b0500e321d99876494d860f6880d2ab28b1fae932d8d29883b7dc370254"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-10.jpg",
+      "bytes": 689088,
+      "sha256": "8ca154d85069f6055ec51f68c663b48efadadf80b5c99930f43263452e390fc0"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-013-v005-v009",
+  "production_sequence": "VBG-000041",
+  "version": 1,
+  "passage": "Genesis 13:5–9",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "At a crowded watering place with sheep pressing together, show Abram addressing Lot calmly while herdsmen of the two flocks stand apart.",
+  "biblical_facts": "Prosperity, limited land, and peaceful separation proposed.",
+  "artistic_staging": "At a crowded watering place with sheep pressing together, show Abram addressing Lot calmly while herdsmen of the two flocks stand apart. Let the strained pasture explain the need to separate without inventing a physical fight.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At a crowded watering place with sheep pressing together, show Abram addressing Lot calmly while herdsmen of the two flocks stand apart."
+    },
+    {
+      "character_id": "lot",
+      "profile": "art-direction/characters/lot/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At a crowded watering place with sheep pressing together, show Abram addressing Lot calmly while herdsmen of the two flocks stand apart."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    },
+    {
+      "path": "art-direction/characters/lot/v1.json",
+      "bytes": 726,
+      "sha256": "ca0c2329a1dcfe46556d0182c0d982564076bc120afe909109a3da7e2b63c3c6"
+    }
+  ],
+  "setting": "Genesis 13:5–9",
+  "composition": "At a crowded watering place with sheep pressing together, show Abram addressing Lot calmly while herdsmen of the two flocks stand apart. Let the strained pasture explain the need to separate without inventing a physical fight.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At a crowded watering place with sheep pressing together, show Abram addressing Lot calmly while herdsmen of the two flocks stand apart. Let the strained pasture explain the need to separate without inventing a physical fight. Abram: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Mature, capable traveler, silver at temples. Lot: Lean face, short dark beard and a muted olive overwrap. Adult nephew of Abram; exact age unspecified. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-013-v005-v009-text-v1.md",
+    "bytes": 1682,
+    "sha256": "53d2ef1aef6f71e68b148a81a5e56d649ce4f3522fbacaa777a154aa9ce7e59b"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-013-v005-v009-text-v1.txt",
+    "bytes": 895,
+    "sha256": "20c3572bd3c3401ab0bcdba09e4404447b3bb7cc37369e1dae562e7704f1cab3"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-13.jpg",
+      "bytes": 579214,
+      "sha256": "15be220201bd08ba9fe7f025da015c37bd13f47315bebf78121c87c3eba71462"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

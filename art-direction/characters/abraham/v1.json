@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "character_id": "abraham",
+  "version": 1,
+  "name": "Abram / Abraham",
+  "status": "proposed_for_independent_editorial_review",
+  "biblical_identity": {
+    "references": [
+      "Genesis 12:4",
+      "16:16",
+      "17:1, 5, 24"
+    ]
+  },
+  "appearance": {
+    "design": "A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle.",
+    "basis": "Artistic continuity choices, not physical attributes specified by the passage."
+  },
+  "life_stages": [
+    {
+      "id": "adult",
+      "visual_stage": "Mature, capable traveler, silver at temples.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 12:4",
+        "16:16",
+        "17:1, 5, 24"
+      ]
+    },
+    {
+      "id": "older",
+      "visual_stage": "Recognizably the same man later in life, beard silver and face more lined.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 12:4",
+        "16:16",
+        "17:1, 5, 24"
+      ]
+    }
+  ]
+}

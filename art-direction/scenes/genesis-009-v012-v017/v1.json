@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-009-v012-v017",
+  "production_sequence": "VBG-000021",
+  "version": 1,
+  "passage": "Genesis 9:12–17",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "From just behind Noah's shoulder show the bow in a cloud still heavy with rain; his face in side light and one lifted hand anchor the near plane.",
+  "biblical_facts": "The bow as the enduring covenant sign.",
+  "artistic_staging": "From just behind Noah's shoulder show the bow in a cloud still heavy with rain; his face in side light and one lifted hand anchor the near plane. Keep the sky cropped and the ground incidental; omit the chapter painting's vineyard and vacant panorama.",
+  "cast": [
+    {
+      "character_id": "noah",
+      "profile": "art-direction/characters/noah/v1.json",
+      "life_stage": null,
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "From just behind Noah's shoulder show the bow in a cloud still heavy with rain; his face in side light and one lifted hand anchor the near plane."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/noah/v1.json",
+      "bytes": 2154,
+      "sha256": "de2614f1b90253d3e119a819a35993a4321e19c759a2040c68b6061ede233532"
+    }
+  ],
+  "setting": "Genesis 9:12–17",
+  "composition": "From just behind Noah's shoulder show the bow in a cloud still heavy with rain; his face in side light and one lifted hand anchor the near plane. Keep the sky cropped and the ground incidental; omit the chapter painting's vineyard and vacant panorama.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. From just behind Noah's shoulder show the bow in a cloud still heavy with rain; his face in side light and one lifted hand anchor the near plane. Keep the sky cropped and the ground incidental; omit the chapter painting's vineyard and vacant panorama. Noah has a weathered warm-brown face, a prominent nose, a full silver-gray beard, sand-colored headcloth and a rust-brown fringed mantle over a buff tunic where visible. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-009-v012-v017-text-v1.md",
+    "bytes": 1685,
+    "sha256": "57bf65fc7e3c824d00f03312d4e77b429a8d05ecfc39cca1b1b984b354ab8726"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-009-v012-v017-text-v1.txt",
+    "bytes": 790,
+    "sha256": "a48d308a197fc1fc05f541f55d3bfa388d7577f91c45fd57a5b9f174b390ff12"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-09.jpg",
+      "bytes": 534233,
+      "sha256": "1a49305d22d48178a593380815a103df398f68079d82ff79dc6777f4b9863073"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

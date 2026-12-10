@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-012-v001-v003",
+  "production_sequence": "VBG-000035",
+  "version": 1,
+  "passage": "Genesis 12:1–3",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Isolate Abram listening beside the entrance of his father's household, morning light reaching the floor and a road visible beyond.",
+  "biblical_facts": "God's call and promises.",
+  "artistic_staging": "Isolate Abram listening beside the entrance of his father's household, morning light reaching the floor and a road visible beyond. Portray a decision still before him; leave promises in the passage instead of showing future kings, descendants or a visible divine speaker.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Isolate Abram listening beside the entrance of his father's household, morning light reaching the floor and a road visible beyond."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 12:1–3",
+  "composition": "Isolate Abram listening beside the entrance of his father's household, morning light reaching the floor and a road visible beyond. Portray a decision still before him; leave promises in the passage instead of showing future kings, descendants or a visible divine speaker.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Isolate Abram listening beside the entrance of his father's household, morning light reaching the floor and a road visible beyond. Portray a decision still before him; leave promises in the passage instead of showing future kings, descendants or a visible divine speaker. Abram: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Mature, capable traveler, silver at temples. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-012-v001-v003-text-v1.md",
+    "bytes": 1240,
+    "sha256": "3a0c18da7fe215e0c99c268f0627555df3d5267338a677bc46683b9f7d1e7037"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-012-v001-v003-text-v1.txt",
+    "bytes": 833,
+    "sha256": "8bc4db75ae3a92499f5750b35e8877b3d758d9e4f2f2c3aeeed45626f6938feb"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-12.jpg",
+      "bytes": 612749,
+      "sha256": "b0b9ee8fce095deda3123fd87cd5b6e1a2f9ac706ed787e6604492977a81d37e"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

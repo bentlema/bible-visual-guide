@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "character_id": "sarah",
+  "version": 1,
+  "name": "Sarai / Sarah",
+  "status": "proposed_for_independent_editorial_review",
+  "biblical_identity": {
+    "references": [
+      "Genesis 11:29–30",
+      "17:15–17",
+      "18:11–12"
+    ]
+  },
+  "appearance": {
+    "design": "Oval face, dark eyes and thick arched brows; a muted madder shawl over an undyed linen tunic.",
+    "basis": "Artistic continuity choices, not physical attributes specified by the passage."
+  },
+  "life_stages": [
+    {
+      "id": "adult",
+      "visual_stage": "Mature woman with composed bearing.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 11:29–30",
+        "17:15–17",
+        "18:11–12"
+      ]
+    },
+    {
+      "id": "older",
+      "visual_stage": "Visibly elderly, with silver at the temples and fine lines about the eyes.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 11:29–30",
+        "17:15–17",
+        "18:11–12"
+      ]
+    }
+  ]
+}

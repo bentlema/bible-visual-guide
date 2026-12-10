@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-012-v006-v009",
+  "production_sequence": "VBG-000037",
+  "version": 1,
+  "passage": "Genesis 12:6–9",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "At the plain of Moreh, focus on Abram placing a stone on the altar after the promise of land to his seed.",
+  "biblical_facts": "The land promise and worship at the altars.",
+  "artistic_staging": "At the plain of Moreh, focus on Abram placing a stone on the altar after the promise of land to his seed. Set an unoccupied patch of land in the middle distance; omit later descendants and do not combine distant altar sites into one structure.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At the plain of Moreh, focus on Abram placing a stone on the altar after the promise of land to his seed."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 12:6–9",
+  "composition": "At the plain of Moreh, focus on Abram placing a stone on the altar after the promise of land to his seed. Set an unoccupied patch of land in the middle distance; omit later descendants and do not combine distant altar sites into one structure.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At the plain of Moreh, focus on Abram placing a stone on the altar after the promise of land to his seed. Set an unoccupied patch of land in the middle distance; omit later descendants and do not combine distant altar sites into one structure. Abram: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Mature, capable traveler, silver at temples. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-012-v006-v009-text-v1.md",
+    "bytes": 1393,
+    "sha256": "afe00444e23cca9b1c628e793b65d1b06932d964e3653bdb64c4ee4060df775c"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-012-v006-v009-text-v1.txt",
+    "bytes": 805,
+    "sha256": "2aa783fcae4410c748260bec093614dea343a6155a944208fbf50df448acaa68"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-12.jpg",
+      "bytes": 612749,
+      "sha256": "b0b9ee8fce095deda3123fd87cd5b6e1a2f9ac706ed787e6604492977a81d37e"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

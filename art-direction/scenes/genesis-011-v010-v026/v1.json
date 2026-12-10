@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-011-v010-v026",
+  "production_sequence": "VBG-000032",
+  "version": 1,
+  "passage": "Genesis 11:10–26",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Use a single generational portrait at a doorway, an elderly figure beside a father holding a young child as two more relatives sit beyond.",
+  "biblical_facts": "Shem's genealogy leads to Terah.",
+  "artistic_staging": "Use a single generational portrait at a doorway, an elderly figure beside a father holding a young child as two more relatives sit beyond. This illustrative family scene evokes the succession from Shem to Terah without literally gathering all generations at once.",
+  "cast": [],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    }
+  ],
+  "setting": "Genesis 11:10–26",
+  "composition": "Use a single generational portrait at a doorway, an elderly figure beside a father holding a young child as two more relatives sit beyond. This illustrative family scene evokes the succession from Shem to Terah without literally gathering all generations at once.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Use a single generational portrait at a doorway, an elderly figure beside a father holding a young child as two more relatives sit beyond. This illustrative family scene evokes the succession from Shem to Terah without literally gathering all generations at once. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-011-v010-v026-text-v1.md",
+    "bytes": 2157,
+    "sha256": "780808f50e6f22ffda86055fd2886cd7b9b10baf824159768059480ee9f6e8ad"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-011-v010-v026-text-v1.txt",
+    "bytes": 632,
+    "sha256": "61abcb873b4aef51ba28cdc4ef42e566d634742bd663b18d7228586e0da5c58a"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-11.jpg",
+      "bytes": 516696,
+      "sha256": "6a8e9e1e692e2658b047bab7dcfbbeea7677db2e094035a725baf1a35a99a483"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}
