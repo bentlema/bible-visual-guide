@@ -1731,11 +1731,18 @@
         "sha256": "870e72fae139c0725eaca3e2a8cf4a97109f1cdd0945c7cda8444d444220f9d5",
         "bytes": 1969
       },
-      "status": "pending",
+      "status": "claimed",
       "ready_for_generation": true,
       "attempts": [],
       "artifacts": [],
-      "review": null
+      "review": null,
+      "claim": {
+        "run_id": "test03-cont-000018-01",
+        "worker": "000005",
+        "assignment_id": "2184df7f06434e71a94c31240f40692e",
+        "claimed_at": "2026-12-10T21:21:38+00:00",
+        "assignment_publication_commit": "339d83b4264449f2505de256d9d484a588bc5b60"
+      }
     },
     {
       "id": "genesis-009-v001-v007",
@@ -2075,6 +2082,22 @@
         "status": "unavailable",
         "value": null
       }
+    },
+    {
+      "id": "test03-cont-000018-01",
+      "kind": "background_automation",
+      "started_at": "2026-12-10T21:21:38+00:00",
+      "generation_calls": 0,
+      "scene_ids": [
+        "genesis-008-v020-v022"
+      ],
+      "worker": "000005",
+      "assignment_id": "2184df7f06434e71a94c31240f40692e",
+      "batch_id": "parallel-test-03",
+      "usage": {
+        "status": "unavailable",
+        "value": null
+      }
     }
   ],
   "source_integrity": {
@@ -2169,7 +2192,7 @@
           "id": "2184df7f06434e71a94c31240f40692e",
           "batch_id": "parallel-test-03",
           "scene_id": "genesis-008-v020-v022",
-          "run_id": null,
+          "run_id": "test03-cont-000018-01",
           "assigned_at": "2026-12-10T04:52:14+00:00",
           "source_commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6"
         },
