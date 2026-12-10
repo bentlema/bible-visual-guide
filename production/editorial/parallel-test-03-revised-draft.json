@@ -1,0 +1,593 @@
+{
+  "batch_id": "parallel-test-03",
+  "scenes": [
+    {
+      "id": "genesis-007-v001-v005",
+      "chapter": 7,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "Entry commanded and seven days of warning",
+      "production_sequence": "VBG-000009",
+      "book": "Genesis",
+      "passage": "Genesis 7:1–5",
+      "priority": 90,
+      "brief_path": "production/scenes/genesis-007-v001-v005.md",
+      "prompt_path": "production/prompts/genesis-007-v001-v005.txt",
+      "reference_paths": [
+        "assets/originals/genesis-006-v005-v008.png",
+        "assets/originals/genesis-006-v009-v012.png",
+        "assets/paintings/genesis-06.jpg",
+        "assets/paintings/genesis-05.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-007-v001-v005.md",
+          "bytes": 2683,
+          "sha256": "945f14bdb87f419fa8b08bdf13510b56a5c5ae9724cdf67eed6392608d4d8f30"
+        },
+        {
+          "path": "production/prompts/genesis-007-v001-v005.txt",
+          "bytes": 1401,
+          "sha256": "1650109605fcc2e1396eb60a3201487ab617f6587cb85e644a93915503762767"
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "bytes": 3999289,
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b"
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "bytes": 4146489,
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "bytes": 574055,
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "bytes": 656140,
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258"
+        }
+      ]
+    },
+    {
+      "id": "genesis-007-v006-v010",
+      "chapter": 7,
+      "verse_start": 6,
+      "verse_end": 10,
+      "title": "Noah's age and the household's entrance",
+      "production_sequence": "VBG-000010",
+      "book": "Genesis",
+      "passage": "Genesis 7:6–10",
+      "priority": 100,
+      "brief_path": "production/scenes/genesis-007-v006-v010-test03-r2.md",
+      "prompt_path": "production/prompts/genesis-007-v006-v010-test03-r2.txt",
+      "reference_paths": [
+        "assets/originals/genesis-006-v009-v012.png",
+        "assets/paintings/genesis-06.jpg",
+        "assets/paintings/genesis-07.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-007-v006-v010-test03-r2.md",
+          "sha256": "0d5ec78eee74a5614b8a2aea81660a247a7a23238e7939fba47c06d7746a2b73",
+          "bytes": 2637
+        },
+        {
+          "path": "production/prompts/genesis-007-v006-v010-test03-r2.txt",
+          "sha256": "d32ee2d383f75e547164c772b6a50021b5e6b2484ccc1756ff71efc34186bd64",
+          "bytes": 1381
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850
+        }
+      ]
+    },
+    {
+      "id": "genesis-007-v011-v016",
+      "chapter": 7,
+      "verse_start": 11,
+      "verse_end": 16,
+      "title": "The dated onset and the LORD's closing of the ark",
+      "production_sequence": "VBG-000011",
+      "book": "Genesis",
+      "passage": "Genesis 7:11–16",
+      "priority": 110,
+      "brief_path": "production/scenes/genesis-007-v011-v016.md",
+      "prompt_path": "production/prompts/genesis-007-v011-v016.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-06.jpg",
+        "assets/paintings/genesis-07.jpg",
+        "assets/paintings/genesis-03.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-007-v011-v016.md",
+          "bytes": 2754,
+          "sha256": "a7ba2a55e467ce5d11fbc31b165b3e841c8516888cb41923ec6b52d157069fa0"
+        },
+        {
+          "path": "production/prompts/genesis-007-v011-v016.txt",
+          "bytes": 1230,
+          "sha256": "129d25206e4c5453e42ed6ef94d586e390125d1f3feb22dfd4b78132b21deb8f"
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "bytes": 574055,
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "bytes": 517850,
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d"
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "bytes": 629691,
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91"
+        }
+      ]
+    },
+    {
+      "id": "genesis-007-v017-v020",
+      "chapter": 7,
+      "verse_start": 17,
+      "verse_end": 20,
+      "title": "Rising waters and covered mountains",
+      "production_sequence": "VBG-000012",
+      "book": "Genesis",
+      "passage": "Genesis 7:17–20",
+      "priority": 120,
+      "brief_path": "production/scenes/genesis-007-v017-v020.md",
+      "prompt_path": "production/prompts/genesis-007-v017-v020.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-06.jpg",
+        "assets/paintings/genesis-07.jpg",
+        "assets/paintings/genesis-01.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-007-v017-v020.md",
+          "bytes": 2291,
+          "sha256": "faf115b4bebea0a3cf790348dbe120d6ca74b56930cf51424eec9f7857878a16"
+        },
+        {
+          "path": "production/prompts/genesis-007-v017-v020.txt",
+          "bytes": 1199,
+          "sha256": "8a52c9baffb474db8b7a90c32890f152fac0d9f6c7071ca58f79cf81655c2f70"
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "bytes": 574055,
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "bytes": 517850,
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d"
+        },
+        {
+          "path": "assets/paintings/genesis-01.jpg",
+          "bytes": 588479,
+          "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187"
+        }
+      ]
+    },
+    {
+      "id": "genesis-007-v021-v024",
+      "chapter": 7,
+      "verse_start": 21,
+      "verse_end": 24,
+      "title": "The judgment's extent and the 150 days",
+      "production_sequence": "VBG-000013",
+      "book": "Genesis",
+      "passage": "Genesis 7:21–24",
+      "priority": 130,
+      "brief_path": "production/scenes/genesis-007-v021-v024-test03-r2.md",
+      "prompt_path": "production/prompts/genesis-007-v021-v024-test03-r2.txt",
+      "reference_paths": [
+        "assets/originals/genesis-006-v009-v012.png",
+        "assets/originals/genesis-006-v005-v008.png",
+        "assets/paintings/genesis-07.jpg",
+        "assets/paintings/genesis-03.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-007-v021-v024-test03-r2.md",
+          "sha256": "73c088626c6de4d5c88cf3db0b759d9be7b9a9b2e4588ad51f93e0b32b11a8a3",
+          "bytes": 2850
+        },
+        {
+          "path": "production/prompts/genesis-007-v021-v024-test03-r2.txt",
+          "sha256": "e2629217ad1bfc79780c9f45739d732dbf3f406705b90a4ded37960b54d36b0d",
+          "bytes": 1674
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        }
+      ]
+    },
+    {
+      "id": "genesis-008-v001-v005",
+      "chapter": 8,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "God remembers; waters recede and the ark rests",
+      "production_sequence": "VBG-000014",
+      "book": "Genesis",
+      "passage": "Genesis 8:1–5",
+      "priority": 140,
+      "brief_path": "production/scenes/genesis-008-v001-v005-test03-r2.md",
+      "prompt_path": "production/prompts/genesis-008-v001-v005-test03-r2.txt",
+      "reference_paths": [
+        "assets/paintings/genesis-06.jpg",
+        "assets/paintings/genesis-07.jpg",
+        "assets/paintings/genesis-08.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-008-v001-v005-test03-r2.md",
+          "sha256": "203e2a79fb262be0051f6ba79fec75ca1f12ad1a1a8174ab0db2f97142ea0a10",
+          "bytes": 2859
+        },
+        {
+          "path": "production/prompts/genesis-008-v001-v005-test03-r2.txt",
+          "sha256": "b5234cea37c147c4b520a58b6beb9d763f7df7e8a1bc433f02300abc873407f7",
+          "bytes": 1536
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+          "bytes": 574055
+        },
+        {
+          "path": "assets/paintings/genesis-07.jpg",
+          "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+          "bytes": 517850
+        },
+        {
+          "path": "assets/paintings/genesis-08.jpg",
+          "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+          "bytes": 508546
+        }
+      ]
+    },
+    {
+      "id": "genesis-008-v006-v012",
+      "chapter": 8,
+      "verse_start": 6,
+      "verse_end": 12,
+      "title": "Raven and dove test the changing conditions",
+      "production_sequence": "VBG-000015",
+      "book": "Genesis",
+      "passage": "Genesis 8:6–12",
+      "priority": 150,
+      "brief_path": "production/scenes/genesis-008-v006-v012.md",
+      "prompt_path": "production/prompts/genesis-008-v006-v012.txt",
+      "reference_paths": [
+        "assets/originals/genesis-006-v009-v012.png",
+        "assets/originals/genesis-006-v005-v008.png",
+        "assets/paintings/genesis-08.jpg",
+        "assets/paintings/genesis-05.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-008-v006-v012.md",
+          "bytes": 2926,
+          "sha256": "eaf54b31667ce9a2e5e0166f91065eaebfcd95a11e2df8f7c253f524c47c6fbf"
+        },
+        {
+          "path": "production/prompts/genesis-008-v006-v012.txt",
+          "bytes": 1371,
+          "sha256": "5a01e3fb4e5f830dc89423e8d60f95518e049be9a8d0ab1bea33ec12de5a111f"
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "bytes": 4146489,
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "bytes": 3999289,
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b"
+        },
+        {
+          "path": "assets/paintings/genesis-08.jpg",
+          "bytes": 508546,
+          "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91"
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "bytes": 656140,
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258"
+        }
+      ]
+    },
+    {
+      "id": "genesis-008-v013-v014",
+      "chapter": 8,
+      "verse_start": 13,
+      "verse_end": 14,
+      "title": "The ground dries",
+      "production_sequence": "VBG-000016",
+      "book": "Genesis",
+      "passage": "Genesis 8:13–14",
+      "priority": 160,
+      "brief_path": "production/scenes/genesis-008-v013-v014.md",
+      "prompt_path": "production/prompts/genesis-008-v013-v014.txt",
+      "reference_paths": [
+        "assets/originals/genesis-006-v005-v008.png",
+        "assets/originals/genesis-006-v009-v012.png",
+        "assets/paintings/genesis-06.jpg",
+        "assets/paintings/genesis-03.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-008-v013-v014.md",
+          "bytes": 2316,
+          "sha256": "7b211f8220495da3cda32405907de6ea8a811288f02bde4c6aee0e7b2317cbda"
+        },
+        {
+          "path": "production/prompts/genesis-008-v013-v014.txt",
+          "bytes": 1371,
+          "sha256": "5ce6e72d9725b9cdfc0ccb41491a4ba6cff8f1b834e978202ca9e0726645735a"
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "bytes": 3999289,
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b"
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "bytes": 4146489,
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "bytes": 574055,
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "bytes": 629691,
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91"
+        }
+      ]
+    },
+    {
+      "id": "genesis-008-v015-v019",
+      "chapter": 8,
+      "verse_start": 15,
+      "verse_end": 19,
+      "title": "God commands departure and renewed multiplication",
+      "production_sequence": "VBG-000017",
+      "book": "Genesis",
+      "passage": "Genesis 8:15–19",
+      "priority": 170,
+      "brief_path": "production/scenes/genesis-008-v015-v019.md",
+      "prompt_path": "production/prompts/genesis-008-v015-v019.txt",
+      "reference_paths": [
+        "assets/originals/genesis-006-v009-v012.png",
+        "assets/paintings/genesis-06.jpg",
+        "assets/paintings/genesis-08.jpg",
+        "assets/paintings/genesis-03.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-008-v015-v019.md",
+          "bytes": 2609,
+          "sha256": "005fe2967098515e9765f5f13fee5a714270a0985a3313cf0e869a274e6017af"
+        },
+        {
+          "path": "production/prompts/genesis-008-v015-v019.txt",
+          "bytes": 1399,
+          "sha256": "26b587053913b81a7bebd03c12352e279cf5b192e2261fb32f419656d78c1a5c"
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "bytes": 4146489,
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+        },
+        {
+          "path": "assets/paintings/genesis-06.jpg",
+          "bytes": 574055,
+          "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+        },
+        {
+          "path": "assets/paintings/genesis-08.jpg",
+          "bytes": 508546,
+          "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91"
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "bytes": 629691,
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91"
+        }
+      ]
+    },
+    {
+      "id": "genesis-008-v020-v022",
+      "chapter": 8,
+      "verse_start": 20,
+      "verse_end": 22,
+      "title": "Noah worships and God commits to the earth's continuing seasons",
+      "production_sequence": "VBG-000018",
+      "book": "Genesis",
+      "passage": "Genesis 8:20–22",
+      "priority": 180,
+      "brief_path": "production/scenes/genesis-008-v020-v022.md",
+      "prompt_path": "production/prompts/genesis-008-v020-v022.txt",
+      "reference_paths": [
+        "assets/originals/genesis-006-v005-v008.png",
+        "assets/originals/genesis-006-v009-v012.png",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-008-v020-v022.md",
+          "bytes": 2477,
+          "sha256": "55395ff280f0db551e45fa11e0e8e69fee6322d780532c953455d2a13d19d0b5"
+        },
+        {
+          "path": "production/prompts/genesis-008-v020-v022.txt",
+          "bytes": 1280,
+          "sha256": "f8ffc1af8dc4368b0f4959262c2d4a1152ea78e4b1756f2b2dadf1ea3c5dd529"
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "bytes": 3999289,
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b"
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "bytes": 4146489,
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "bytes": 629691,
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91"
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "bytes": 656140,
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258"
+        }
+      ]
+    },
+    {
+      "id": "genesis-009-v001-v007",
+      "chapter": 9,
+      "verse_start": 1,
+      "verse_end": 7,
+      "title": "Multiplication, food, blood, and accountability for human life",
+      "production_sequence": "VBG-000019",
+      "book": "Genesis",
+      "passage": "Genesis 9:1–7",
+      "priority": 190,
+      "brief_path": "production/scenes/genesis-009-v001-v007-test03-r2.md",
+      "prompt_path": "production/prompts/genesis-009-v001-v007-test03-r2.txt",
+      "reference_paths": [
+        "assets/originals/genesis-006-v009-v012.png",
+        "assets/originals/genesis-006-v005-v008.png",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-009-v001-v007-test03-r2.md",
+          "sha256": "3e95f2c9e863baf52edbfcd2f4efd0677814c22db271f9a99158b95a70253f1c",
+          "bytes": 3592
+        },
+        {
+          "path": "production/prompts/genesis-009-v001-v007-test03-r2.txt",
+          "sha256": "02af1339a028b495340e1c2f272b04dfd7f55af55a216d74b8e3275601f18590",
+          "bytes": 1744
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/originals/genesis-006-v005-v008.png",
+          "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+          "bytes": 3999289
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+          "bytes": 656140
+        }
+      ]
+    },
+    {
+      "id": "genesis-009-v008-v011",
+      "chapter": 9,
+      "verse_start": 8,
+      "verse_end": 11,
+      "title": "The covenant's recipients and promise",
+      "production_sequence": "VBG-000020",
+      "book": "Genesis",
+      "passage": "Genesis 9:8–11",
+      "priority": 200,
+      "brief_path": "production/scenes/genesis-009-v008-v011-test03-r2.md",
+      "prompt_path": "production/prompts/genesis-009-v008-v011-test03-r2.txt",
+      "reference_paths": [
+        "assets/originals/genesis-006-v009-v012.png",
+        "assets/paintings/genesis-01.jpg",
+        "assets/paintings/genesis-03.jpg",
+        "assets/paintings/genesis-05.jpg"
+      ],
+      "draft_inputs": [
+        {
+          "path": "production/scenes/genesis-009-v008-v011-test03-r2.md",
+          "sha256": "bc55ecdd947a715c60c1eb8b4a72e0c4a5cfd0c7f50af330a286b123df4c027a",
+          "bytes": 2583
+        },
+        {
+          "path": "production/prompts/genesis-009-v008-v011-test03-r2.txt",
+          "sha256": "1cd0425bb72f35b2e3dc26926f2e06cddcad1ac40c6de11e60550010b936fd4c",
+          "bytes": 1705
+        },
+        {
+          "path": "assets/originals/genesis-006-v009-v012.png",
+          "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+          "bytes": 4146489
+        },
+        {
+          "path": "assets/paintings/genesis-01.jpg",
+          "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187",
+          "bytes": 588479
+        },
+        {
+          "path": "assets/paintings/genesis-03.jpg",
+          "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+          "bytes": 629691
+        },
+        {
+          "path": "assets/paintings/genesis-05.jpg",
+          "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+          "bytes": 656140
+        }
+      ]
+    }
+  ]
+}

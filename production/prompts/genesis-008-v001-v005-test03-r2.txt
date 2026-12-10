@@ -1,0 +1,8 @@
+Create one Bible illustration for Genesis 8:1–5. Depict the later moment of verse 5, when the mountaintops are visible and the ark has already come to rest. From below and behind, crop the still hull at one edge where it visibly rests against bare rock. Beyond it, isolated ridge tips emerge through light wind haze over receding water. Keep the water below the resting hull, with mild ripples. Exclude driving rain, storm breakers or breaking surf, an identifiable modern summit, an olive-bearing dove or any bird sent from the ark, exposed green valleys or other later landscape, people outside and date labels.
+
+Single landscape painting around 16:9, traditional transparent watercolor with fine engraved-pen hatching on warm ivory paper. Keep natural textures, muted ochre, olive and slate-blue washes, and restrained light. Maintain the completed ark’s long timber silhouette wherever it appears, with no masts, sails or added superstructure. No visible divine person, lettering, watermark, border, modern objects or graphic violence.
+
+Use the references for these specific attributes.
+- `assets/paintings/genesis-06.jpg` for long timber hull, omitting the earlier unfinished state.
+- `assets/paintings/genesis-07.jpg` only for the finished hull and subdued timber and slate tones. Exclude driving rain, breaking surf and the floating posture.
+- `assets/paintings/genesis-08.jpg` for soft washes on distant ridge tips only. Omit the dove and olive leaf, the recognizable skyline, exposed vegetated slopes and broad dry valley.

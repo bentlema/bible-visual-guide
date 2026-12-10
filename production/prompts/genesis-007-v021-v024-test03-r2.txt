@@ -1,0 +1,9 @@
+Create one Bible illustration for Genesis 7:21–24. Keep the frame inside the enclosed ark. Show Noah’s household beside occupied stalls in a dim timber aisle, with repeating ribs receding toward a small distant opening. Show only prevailing water through that opening, lit by diffuse gray daylight. Exclude visible ground, vegetation, shores, mountain tops, driving rain, lightning and onset-storm breakers. Focus on the quiet endurance of those preserved inside. Any visible wives have illustrative appearances. Exclude bodies, outside survivors, other vessels, a landing and calendar markings.
+
+Single landscape painting around 16:9, traditional transparent watercolor with fine engraved-pen hatching on warm ivory paper. Keep natural textures, muted ochre, olive and slate-blue washes, and restrained light. Maintain the completed ark’s long timber silhouette wherever it appears, with no masts, sails or added superstructure. No visible divine person, lettering, watermark, border, modern objects or graphic violence.
+
+Use the references for these specific attributes.
+- `assets/originals/genesis-006-v009-v012.png` for the likenesses and earth-tone garments of Noah and his three sons only.
+- `assets/originals/genesis-006-v005-v008.png` for Noah’s mature appearance and restrained robe colors.
+- `assets/paintings/genesis-07.jpg` only for subdued slate-gray water color visible through the opening. Omit the exterior hull view, shore vegetation, driving rain and breakers.
+- `assets/paintings/genesis-03.jpg` only for fine pen hatching and stippling on the interior timber and shadowed grain. Omit the reference landscape, ground, vegetation and distant gate.

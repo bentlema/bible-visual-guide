@@ -1,0 +1,8 @@
+Create one Bible illustration for Genesis 7:6–10. From the shaded interior, frame Noah’s household crossing the open side threshold toward the viewer, with a few paired creatures behind them. Show dry ground outside and an ark still resting on land, before developed floodwater. Exclude driving rain, rising or breaking waves, a floating vessel and the closing of the door. If all eight people are visible, show Noah, his wife, his three adult sons and their wives, with no extra travelers. The women’s appearances are illustrative.
+
+Single landscape painting around 16:9, traditional transparent watercolor with fine engraved-pen hatching on warm ivory paper. Keep natural textures, muted ochre, olive and slate-blue washes, and restrained light. Maintain the completed ark’s long timber silhouette wherever it appears, with no masts, sails or added superstructure. No visible divine person, lettering, watermark, border, modern objects or graphic violence.
+
+Use the references for these specific attributes.
+- `assets/originals/genesis-006-v009-v012.png` for the likenesses and earth-tone garments of Noah and his three sons only.
+- `assets/paintings/genesis-06.jpg` for long timber hull, omitting the earlier unfinished state.
+- `assets/paintings/genesis-07.jpg` for the finished hull silhouette and muted timber colors only. Omit its storm, waves and floating posture.
