@@ -2,9 +2,8 @@
   "schema_version": 1,
   "repository": "bentlema/bible-visual-guide",
   "control": {
-    "enabled": false,
+    "enabled": true,
     "mode": "parallel_test",
-    "stop_reason": "awaiting_arm",
     "allowed_scene_ids": [
       "genesis-006-v013-v017",
       "genesis-006-v018-v022"
@@ -731,7 +730,9 @@
     ],
     "baseline_calls": 5,
     "max_new_calls": 2,
-    "assignments": {}
+    "assignments": {},
+    "armed_from": "937a49db7386c3fedd536787bd215e1100d81ae4",
+    "armed_at": "2026-12-10T01:42:43+00:00"
   },
   "archived_batches": [
     {
