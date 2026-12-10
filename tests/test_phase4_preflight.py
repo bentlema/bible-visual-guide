@@ -60,7 +60,7 @@ class Phase4EvidenceTests(unittest.TestCase):
 
             def attest():
                 manifest.write_text(json.dumps({"scenes": rows}))
-                review.write_text(json.dumps({"reviewer": "000006", "decision": "ready",
+                review.write_text(json.dumps({"author": "author", "reviewer": "reviewer", "decision": "ready",
                                              "manifest": fingerprint(root, MANIFEST)}))
 
             state = {"scenes": []}

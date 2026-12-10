@@ -1,0 +1,1288 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "status": "authored_for_independent_review",
+  "scope": "48 new Genesis subsection first attempts after Test 03 closure, independent input review and tested rollover.",
+  "source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "scene_plan": {
+    "path": "catalog/genesis-scene-plan.json",
+    "bytes": 71867,
+    "sha256": "adb3c0d6453f0902f446ebc5f34dff7be45e033fb249de0ec92ec5b532f9a6e0"
+  },
+  "audited_checkpoint": "24c2abd74761f7fb85e2dca7fcd01df29a2f870a",
+  "coverage_sources": [
+    {
+      "path": "catalog/artworks.json",
+      "bytes": 516747,
+      "sha256": "dc63d8c7d69f922933a925034f6b49831c790046169229f04fa1939a669cac80"
+    },
+    {
+      "path": "catalog/recovered-candidates.json",
+      "bytes": 2793,
+      "sha256": "a607e55c0d2ba9b318ba94d418a3aa6e58e9373adbcefdeb6a29f6be3272bf83"
+    },
+    {
+      "path": "production/queue.json",
+      "bytes": 97600,
+      "sha256": "0ecef58a5484721e6531002d910289f3c28ef2b3b6a0833f1e48465593c41ca7"
+    }
+  ],
+  "coverage_note": "Ordered 48 currently unqueued primary sections after VBG-000020. Each has a different passage and focal action; earlier unrecovered and blocked scenes remain excluded. Chapter paintings are distinct, preserved references. Reconcile duplicate IDs, ranges and motifs with live state before activation.",
+  "new_call_limit": 48,
+  "maximum_total_if_baseline_19": 67,
+  "boise_day_limit_including_earlier_calls": 48,
+  "scenes": [
+    {
+      "id": "genesis-009-v012-v017",
+      "production_sequence": "VBG-000021",
+      "passage": "Genesis 9:12–17",
+      "chapter": 9,
+      "verse_start": 12,
+      "verse_end": 17,
+      "title": "The bow as the enduring covenant sign",
+      "pictured_moment": "From just behind Noah's shoulder show the bow in a cloud still heavy with rain; his face in side light and one lifted hand anchor the near plane.",
+      "reading_map": "source/genesis-chapters/09.md",
+      "brief": {
+        "path": "production/scenes/genesis-009-v012-v017-text-v1.md",
+        "bytes": 1685,
+        "sha256": "57bf65fc7e3c824d00f03312d4e77b429a8d05ecfc39cca1b1b984b354ab8726"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-009-v012-v017/v1.json",
+        "bytes": 3747,
+        "sha256": "2cb823fb8f11cfc2bd06a1e237b4eb5fda77b34557b7d67efb733e5c6a550020"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-009-v012-v017-text-v1.txt",
+        "bytes": 790,
+        "sha256": "a48d308a197fc1fc05f541f55d3bfa388d7577f91c45fd57a5b9f174b390ff12"
+      }
+    },
+    {
+      "id": "genesis-009-v018-v023",
+      "production_sequence": "VBG-000022",
+      "passage": "Genesis 9:18–23",
+      "chapter": 9,
+      "verse_start": 18,
+      "verse_end": 23,
+      "title": "Noah's vineyard, exposure, and his sons' responses",
+      "pictured_moment": "At the dim tent flap two adult brothers step backwards together carrying a broad garment on their shoulders.",
+      "reading_map": "source/genesis-chapters/09.md",
+      "brief": {
+        "path": "production/scenes/genesis-009-v018-v023-text-v1.md",
+        "bytes": 1467,
+        "sha256": "60aae040bdcdb44508577951b669f0ec46c686ac2ac9c2a09273b510ff8d6338"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-009-v018-v023/v1.json",
+        "bytes": 4002,
+        "sha256": "453a563a60729cc579d4e6776812d250f1d2ac492ee0fdc100b138e8320276ff"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-009-v018-v023-text-v1.txt",
+        "bytes": 744,
+        "sha256": "44cc53ae51491104f81b91c687945aa0edb5e15503000d00dbfb4ef26a44ef9c"
+      }
+    },
+    {
+      "id": "genesis-009-v024-v027",
+      "production_sequence": "VBG-000023",
+      "passage": "Genesis 9:24–27",
+      "chapter": 9,
+      "verse_start": 24,
+      "verse_end": 27,
+      "title": "The oracle concerning Canaan, Shem, and Japheth",
+      "pictured_moment": "Noah, awake and seated upright, delivers his oracle.",
+      "reading_map": "source/genesis-chapters/09.md",
+      "brief": {
+        "path": "production/scenes/genesis-009-v024-v027-text-v1.md",
+        "bytes": 1185,
+        "sha256": "6fbe1d1f8ac34317465ccf786eae480af62b44d96445e8d7de2051a7623da2c7"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-009-v024-v027/v1.json",
+        "bytes": 3586,
+        "sha256": "674d55551f82ae4c76e23f918e7c65a15ef1307a86b3a1f92c1236e40d2b6b72"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-009-v024-v027-text-v1.txt",
+        "bytes": 795,
+        "sha256": "144e82cb84b868406539dab8216e7f30023c2cc883c8ab77ae67fdbf91637c0f"
+      }
+    },
+    {
+      "id": "genesis-009-v028-v029",
+      "production_sequence": "VBG-000024",
+      "passage": "Genesis 9:28–29",
+      "chapter": 9,
+      "verse_start": 28,
+      "verse_end": 29,
+      "title": "Noah's remaining years and death",
+      "pictured_moment": "Use a quiet late-life portrait: Noah's resting hand and aged face in soft daylight, with the faint outline of worked earth beyond.",
+      "reading_map": "source/genesis-chapters/09.md",
+      "brief": {
+        "path": "production/scenes/genesis-009-v028-v029-text-v1.md",
+        "bytes": 940,
+        "sha256": "6add82cd76a966e2309bc4f51f4020c44a694b06cc4ea5a3fcc24b52341d1c88"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-009-v028-v029/v1.json",
+        "bytes": 3720,
+        "sha256": "48b3b5abb7f064a79023243f389cd6d344480825a1e12a9b8371c78fd37b77c0"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-009-v028-v029-text-v1.txt",
+        "bytes": 793,
+        "sha256": "55e204f6c591589712b0c0cc9ef12c9dc2505d5fa8afd6cdf0dcefcd37a4fe4b"
+      }
+    },
+    {
+      "id": "genesis-010-v001-v005",
+      "production_sequence": "VBG-000025",
+      "passage": "Genesis 10:1–5",
+      "chapter": 10,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "Japheth's descendants and their lands",
+      "pictured_moment": "Frame several small households along a shore from low among their work, a close basket of cord and a farther landing suggesting the isles.",
+      "reading_map": "source/genesis-chapters/10.md",
+      "brief": {
+        "path": "production/scenes/genesis-010-v001-v005-text-v1.md",
+        "bytes": 1225,
+        "sha256": "c81ea2101471f11c9195314055398963ff12ba8a26522410bb6b01f884461779"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-010-v001-v005/v1.json",
+        "bytes": 3051,
+        "sha256": "fa86ff027c2cd931752ca5bfb2e17e7dab375b313e6eab223862b612f8e96079"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-010-v001-v005-text-v1.txt",
+        "bytes": 627,
+        "sha256": "30d8004339f65f5f301b1224f80c07cdbb805f9b7ff46e72b88479233a1e0560"
+      }
+    },
+    {
+      "id": "genesis-010-v006-v014",
+      "production_sequence": "VBG-000026",
+      "passage": "Genesis 10:6–14",
+      "chapter": 10,
+      "verse_start": 6,
+      "verse_end": 14,
+      "title": "Ham's descendants, Nimrod, and early kingdoms",
+      "pictured_moment": "Choose Nimrod's identity as a mighty hunter: frame a solitary adult pausing to inspect an animal track on an open plain, with a small settlement far behind.",
+      "reading_map": "source/genesis-chapters/10.md",
+      "brief": {
+        "path": "production/scenes/genesis-010-v006-v014-text-v1.md",
+        "bytes": 1554,
+        "sha256": "67507fb6e16b9c0948ce1add35971d7922bc1d275496a5a9ae3a9e9a11774f89"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-010-v006-v014/v1.json",
+        "bytes": 3094,
+        "sha256": "6b35911c833f1eae369f56e50539bd8554dd1fa0a0237b144a1189774de6b2d6"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-010-v006-v014-text-v1.txt",
+        "bytes": 632,
+        "sha256": "58ceab46670006c9520d18adb52477a3df5632e07e4e957661ad0341c37087a7"
+      }
+    },
+    {
+      "id": "genesis-010-v015-v020",
+      "production_sequence": "VBG-000027",
+      "passage": "Genesis 10:15–20",
+      "chapter": 10,
+      "verse_start": 15,
+      "verse_end": 20,
+      "title": "Canaanite peoples and their territory",
+      "pictured_moment": "Show a Canaanite family paused where low coastal ground gives way to inland hills, with a second habitation barely visible.",
+      "reading_map": "source/genesis-chapters/10.md",
+      "brief": {
+        "path": "production/scenes/genesis-010-v015-v020-text-v1.md",
+        "bytes": 1282,
+        "sha256": "38c0cf238fb3ccd84a0617fc58718725093f53d6014a9a1439fcaa549143eec1"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-010-v015-v020/v1.json",
+        "bytes": 2941,
+        "sha256": "94064c58a66e7f1e8145b81dbf43b2b058b6364f7c31a87f9f4193b118c47fc4"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-010-v015-v020-text-v1.txt",
+        "bytes": 594,
+        "sha256": "77fc369a3957d5138fbb035116d80a91d710873026cb86c235686c99319228e3"
+      }
+    },
+    {
+      "id": "genesis-010-v021-v031",
+      "production_sequence": "VBG-000028",
+      "passage": "Genesis 10:21–31",
+      "chapter": 10,
+      "verse_start": 21,
+      "verse_end": 31,
+      "title": "Shem's descendants, Eber, Peleg, and Joktan",
+      "pictured_moment": "Place two branches of an extended household beside the same camp hearth at the foot of eastern hills.",
+      "reading_map": "source/genesis-chapters/10.md",
+      "brief": {
+        "path": "production/scenes/genesis-010-v021-v031-text-v1.md",
+        "bytes": 1632,
+        "sha256": "3581b4b200fdc40a48f508716175a93363f71a57e027dc5dcb253254be171053"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-010-v021-v031/v1.json",
+        "bytes": 2937,
+        "sha256": "b733345ee1046e3eacc76eba9ff3140418654a0915d0210c6f72c238060b3826"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-010-v021-v031-text-v1.txt",
+        "bytes": 598,
+        "sha256": "16e97b0500e321d99876494d860f6880d2ab28b1fae932d8d29883b7dc370254"
+      }
+    },
+    {
+      "id": "genesis-010-v032-v032",
+      "production_sequence": "VBG-000029",
+      "passage": "Genesis 10:32",
+      "chapter": 10,
+      "verse_start": 32,
+      "verse_end": 32,
+      "title": "The nations summarized as Noah's family",
+      "pictured_moment": "Paint a close domestic scene of an elder passing a plain shared bowl to younger relatives while a distant household packs to move.",
+      "reading_map": "source/genesis-chapters/10.md",
+      "brief": {
+        "path": "production/scenes/genesis-010-v032-v032-text-v1.md",
+        "bytes": 893,
+        "sha256": "d6fd3e2ec78e1c65fbb9a7eb0d1568d5dbebacfa6b96f772412eee5e63240e8f"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-010-v032-v032/v1.json",
+        "bytes": 3101,
+        "sha256": "301924a2a802647c80e753663c81f544c27d5e26f2431d7f66d5e2f7a2697657"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-010-v032-v032-text-v1.txt",
+        "bytes": 648,
+        "sha256": "dceebb2b3cab9702a033623951b507fadc70dc27ef55f09e5ba4848724ea6c97"
+      }
+    },
+    {
+      "id": "genesis-011-v001-v004",
+      "production_sequence": "VBG-000030",
+      "passage": "Genesis 11:1–4",
+      "chapter": 11,
+      "verse_start": 1,
+      "verse_end": 4,
+      "title": "A common language and the proposed city and tower",
+      "pictured_moment": "Show workers pressing clay into single brick molds and preparing bitumen near a kiln, before the tower dominates their horizon.",
+      "reading_map": "source/genesis-chapters/11.md",
+      "brief": {
+        "path": "production/scenes/genesis-011-v001-v004-text-v1.md",
+        "bytes": 1237,
+        "sha256": "423cb423e251e025f6e2dd80f799a1ce203284a6ab4d5047166cb739c67432f9"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-011-v001-v004/v1.json",
+        "bytes": 2989,
+        "sha256": "1060b00ca0b77f0a0cbcc810e6cb99119d9d33fc893ba1852bb41923213a16a5"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-011-v001-v004-text-v1.txt",
+        "bytes": 606,
+        "sha256": "13ac5e731a14a3505f3e629d3479be3beae24c653f6e1ab1991ea1ccf6348c50"
+      }
+    },
+    {
+      "id": "genesis-011-v005-v009",
+      "production_sequence": "VBG-000031",
+      "passage": "Genesis 11:5–9",
+      "chapter": 11,
+      "verse_start": 5,
+      "verse_end": 9,
+      "title": "The LORD confounds speech and scatters the builders",
+      "pictured_moment": "Place two builders face to face at an idle work station, their gestures failing to communicate; companions turn away with tools still laid down.",
+      "reading_map": "source/genesis-chapters/11.md",
+      "brief": {
+        "path": "production/scenes/genesis-011-v005-v009-text-v1.md",
+        "bytes": 1429,
+        "sha256": "68bdb2f17e0d1d9173fd2657c1df5f6bb352b549878f5c685b8d1f13f73c62f8"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-011-v005-v009/v1.json",
+        "bytes": 3005,
+        "sha256": "6792b31876112f912daa61631e8301d2bd673839c6559c2a338cd8e16f1117fa"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-011-v005-v009-text-v1.txt",
+        "bytes": 605,
+        "sha256": "7d51ae00adcee5c54dc450cb82a63d1f2667871eeaf54e8e1b3149d79373dde2"
+      }
+    },
+    {
+      "id": "genesis-011-v010-v026",
+      "production_sequence": "VBG-000032",
+      "passage": "Genesis 11:10–26",
+      "chapter": 11,
+      "verse_start": 10,
+      "verse_end": 26,
+      "title": "Shem's genealogy leads to Terah",
+      "pictured_moment": "Use a single generational portrait at a doorway, an elderly figure beside a father holding a young child as two more relatives sit beyond.",
+      "reading_map": "source/genesis-chapters/11.md",
+      "brief": {
+        "path": "production/scenes/genesis-011-v010-v026-text-v1.md",
+        "bytes": 2157,
+        "sha256": "780808f50e6f22ffda86055fd2886cd7b9b10baf824159768059480ee9f6e8ad"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-011-v010-v026/v1.json",
+        "bytes": 3064,
+        "sha256": "ab56e99644ec8e3d6a6b08e12bb0fb17229c12f20fd3448ff564907f9d932e11"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-011-v010-v026-text-v1.txt",
+        "bytes": 632,
+        "sha256": "61abcb873b4aef51ba28cdc4ef42e566d634742bd663b18d7228586e0da5c58a"
+      }
+    },
+    {
+      "id": "genesis-011-v027-v030",
+      "production_sequence": "VBG-000033",
+      "passage": "Genesis 11:27–30",
+      "chapter": 11,
+      "verse_start": 27,
+      "verse_end": 30,
+      "title": "Abram's family and Sarai's barrenness",
+      "pictured_moment": "At the family dwelling place an adult Abram and Sarai together, listening while kin gather in a second plane.",
+      "reading_map": "source/genesis-chapters/11.md",
+      "brief": {
+        "path": "production/scenes/genesis-011-v027-v030-text-v1.md",
+        "bytes": 1372,
+        "sha256": "11cb991e1000f6df86f955ccd82b4d75f78f7bbf8300f7022acabd8cd4645f5f"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-011-v027-v030/v1.json",
+        "bytes": 4247,
+        "sha256": "650bd0de360c8886a68f21801ea333439802e484f8ee0ea580502a2a6e9085cb"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-011-v027-v030-text-v1.txt",
+        "bytes": 914,
+        "sha256": "5082cbf74e561d5a0c5b3cf699a89c4896663902f65623cb23452b0349a76e2a"
+      }
+    },
+    {
+      "id": "genesis-011-v031-v032",
+      "production_sequence": "VBG-000034",
+      "passage": "Genesis 11:31–32",
+      "chapter": 11,
+      "verse_start": 31,
+      "verse_end": 32,
+      "title": "Departure toward Canaan and settlement in Haran",
+      "pictured_moment": "Show Terah's party halting their pack animals and unloading bundles at Haran.",
+      "reading_map": "source/genesis-chapters/11.md",
+      "brief": {
+        "path": "production/scenes/genesis-011-v031-v032-text-v1.md",
+        "bytes": 1404,
+        "sha256": "7d32bd3f8f9488d9384bf461c1396ed47e0fbd73fe9425d72850f3cfca5f86f4"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-011-v031-v032/v1.json",
+        "bytes": 4787,
+        "sha256": "b083f0a2af3daa6330c8bcd8bec35e84f20fe795620539163cf80b1e4ec80da4"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-011-v031-v032-text-v1.txt",
+        "bytes": 1038,
+        "sha256": "9b22abfe1139d53e434e76ea0f5537d830fc8f7e2f68c6ad8968ca1097fd181a"
+      }
+    },
+    {
+      "id": "genesis-012-v001-v003",
+      "production_sequence": "VBG-000035",
+      "passage": "Genesis 12:1–3",
+      "chapter": 12,
+      "verse_start": 1,
+      "verse_end": 3,
+      "title": "God's call and promises",
+      "pictured_moment": "Isolate Abram listening beside the entrance of his father's household, morning light reaching the floor and a road visible beyond.",
+      "reading_map": "source/genesis-chapters/12.md",
+      "brief": {
+        "path": "production/scenes/genesis-012-v001-v003-text-v1.md",
+        "bytes": 1240,
+        "sha256": "3a0c18da7fe215e0c99c268f0627555df3d5267338a677bc46683b9f7d1e7037"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-012-v001-v003/v1.json",
+        "bytes": 3796,
+        "sha256": "e7348ae2e143f0e47994bdfd3e6e80743962607f2e25d994eb031740851d67ff"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-012-v001-v003-text-v1.txt",
+        "bytes": 833,
+        "sha256": "8bc4db75ae3a92499f5750b35e8877b3d758d9e4f2f2c3aeeed45626f6938feb"
+      }
+    },
+    {
+      "id": "genesis-012-v004-v005",
+      "production_sequence": "VBG-000036",
+      "passage": "Genesis 12:4–5",
+      "chapter": 12,
+      "verse_start": 4,
+      "verse_end": 5,
+      "title": "Abram obeys and enters Canaan",
+      "pictured_moment": "View the departing party from the ground beside a loaded animal as Abram and Sarai lead the household into Canaan, Lot among the adults following.",
+      "reading_map": "source/genesis-chapters/12.md",
+      "brief": {
+        "path": "production/scenes/genesis-012-v004-v005-text-v1.md",
+        "bytes": 1472,
+        "sha256": "619eb6648f33d537720355e29af3b86095cb28b702ed7423cf0620b2c850f156"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-012-v004-v005/v1.json",
+        "bytes": 5168,
+        "sha256": "d7ec22e9dad929a17ab2366682a08e2884e4c925e0341b4913b73b60bce203ca"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-012-v004-v005-text-v1.txt",
+        "bytes": 1072,
+        "sha256": "10c51e448bf525190acfb2fd8d2ff6f6138dea32a228c6a3893cb8ac86dbe62f"
+      }
+    },
+    {
+      "id": "genesis-012-v006-v009",
+      "production_sequence": "VBG-000037",
+      "passage": "Genesis 12:6–9",
+      "chapter": 12,
+      "verse_start": 6,
+      "verse_end": 9,
+      "title": "The land promise and worship at the altars",
+      "pictured_moment": "At the plain of Moreh, focus on Abram placing a stone on the altar after the promise of land to his seed.",
+      "reading_map": "source/genesis-chapters/12.md",
+      "brief": {
+        "path": "production/scenes/genesis-012-v006-v009-text-v1.md",
+        "bytes": 1393,
+        "sha256": "afe00444e23cca9b1c628e793b65d1b06932d964e3653bdb64c4ee4060df775c"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-012-v006-v009/v1.json",
+        "bytes": 3681,
+        "sha256": "d1505fb240ffe64d415d3a3315440214b94e4c6f718776b3812b6d236b1cf963"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-012-v006-v009-text-v1.txt",
+        "bytes": 805,
+        "sha256": "2aa783fcae4410c748260bec093614dea343a6155a944208fbf50df448acaa68"
+      }
+    },
+    {
+      "id": "genesis-012-v010-v013",
+      "production_sequence": "VBG-000038",
+      "passage": "Genesis 12:10–13",
+      "chapter": 12,
+      "verse_start": 10,
+      "verse_end": 13,
+      "title": "Famine, Egypt, and Abram's fearful plan",
+      "pictured_moment": "At the approach to Egypt, Abram draws near Sarai to speak privately while the weary company waits behind.",
+      "reading_map": "source/genesis-chapters/12.md",
+      "brief": {
+        "path": "production/scenes/genesis-012-v010-v013-text-v1.md",
+        "bytes": 1536,
+        "sha256": "3ebf58455127eaed1f6b6d79ee6720b31fc0cce6f74d7fe421e1583cfd655983"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-012-v010-v013/v1.json",
+        "bytes": 4264,
+        "sha256": "531a56ca9f6e5f0f689302a0103b4774a9e6ba1e42b2acb0b6318750ff83a8d0"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-012-v010-v013-text-v1.txt",
+        "bytes": 923,
+        "sha256": "8eb7d9ae30ba9a01c5aaa508ab556062c82ea4cef5641a852b7ccc4ae0db6428"
+      }
+    },
+    {
+      "id": "genesis-012-v014-v020",
+      "production_sequence": "VBG-000039",
+      "passage": "Genesis 12:14–20",
+      "chapter": 12,
+      "verse_start": 14,
+      "verse_end": 20,
+      "title": "Sarai taken, divine intervention, and departure",
+      "pictured_moment": "Show Abram listening to Pharaoh's reproof in a spare audience space, Sarai visible as herself and a return route open behind her.",
+      "reading_map": "source/genesis-chapters/12.md",
+      "brief": {
+        "path": "production/scenes/genesis-012-v014-v020-text-v1.md",
+        "bytes": 1865,
+        "sha256": "49000598ca8cf7f0f66a48997aa2d51b4628855e1612d46e459a54200972ae1e"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-012-v014-v020/v1.json",
+        "bytes": 4383,
+        "sha256": "0770989bb291f76925d93434071db0c9636d66513fedcac0c07a4fbdc25bee2f"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-012-v014-v020-text-v1.txt",
+        "bytes": 936,
+        "sha256": "9071888636164664a31317ce5a1b97764ca615ecba8f30ccd8979f7d584533e2"
+      }
+    },
+    {
+      "id": "genesis-013-v001-v004",
+      "production_sequence": "VBG-000040",
+      "passage": "Genesis 13:1–4",
+      "chapter": 13,
+      "verse_start": 1,
+      "verse_end": 4,
+      "title": "Return from Egypt to the earlier altar",
+      "pictured_moment": "Look over Abram's hands at the familiar earlier stone altar as he returns from Egypt and calls on the LORD.",
+      "reading_map": "source/genesis-chapters/13.md",
+      "brief": {
+        "path": "production/scenes/genesis-013-v001-v004-text-v1.md",
+        "bytes": 1263,
+        "sha256": "f4a5d42f24d15c26668d1f3a852aea7aebac8f4ed283527265ec71e66e51f89e"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-013-v001-v004/v1.json",
+        "bytes": 3693,
+        "sha256": "1221aeb3cfff468de22b17f9da2cf92e62740a29e02c2267907e797d60d4b37a"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-013-v001-v004-text-v1.txt",
+        "bytes": 809,
+        "sha256": "d77b4e6fdc360f991b7faa10738a220b417016117c158345e0877a075c443034"
+      }
+    },
+    {
+      "id": "genesis-013-v005-v009",
+      "production_sequence": "VBG-000041",
+      "passage": "Genesis 13:5–9",
+      "chapter": 13,
+      "verse_start": 5,
+      "verse_end": 9,
+      "title": "Prosperity, limited land, and peaceful separation proposed",
+      "pictured_moment": "At a crowded watering place with sheep pressing together, show Abram addressing Lot calmly while herdsmen of the two flocks stand apart.",
+      "reading_map": "source/genesis-chapters/13.md",
+      "brief": {
+        "path": "production/scenes/genesis-013-v005-v009-text-v1.md",
+        "bytes": 1682,
+        "sha256": "53d2ef1aef6f71e68b148a81a5e56d649ce4f3522fbacaa777a154aa9ce7e59b"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-013-v005-v009/v1.json",
+        "bytes": 4341,
+        "sha256": "fffba78ba3cd369150a2d87282e069e2829c3bf4673501c2e291890209a2574d"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-013-v005-v009-text-v1.txt",
+        "bytes": 895,
+        "sha256": "20c3572bd3c3401ab0bcdba09e4404447b3bb7cc37369e1dae562e7704f1cab3"
+      }
+    },
+    {
+      "id": "genesis-013-v010-v013",
+      "production_sequence": "VBG-000042",
+      "passage": "Genesis 13:10–13",
+      "chapter": 13,
+      "verse_start": 10,
+      "verse_end": 13,
+      "title": "Lot chooses the watered plain and moves toward Sodom",
+      "pictured_moment": "Keep Lot's intent gaze in sharp foreground as he surveys the well-watered Jordan plain below, another adult holding his pack animal.",
+      "reading_map": "source/genesis-chapters/13.md",
+      "brief": {
+        "path": "production/scenes/genesis-013-v010-v013-text-v1.md",
+        "bytes": 1316,
+        "sha256": "0e8eac7c093363d35e4e9d54cbc7db116ec69cefa64060cf81a20f90e922b0fd"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-013-v010-v013/v1.json",
+        "bytes": 3632,
+        "sha256": "3bd521f73539cd8b84054a2b9fd3ac43e6d406acf3c6f41096fa160608fc1e06"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-013-v010-v013-text-v1.txt",
+        "bytes": 713,
+        "sha256": "7212bafa7186df5d6697bd7b7b3182861005d50b78a90adab069efe72d9b769f"
+      }
+    },
+    {
+      "id": "genesis-013-v014-v017",
+      "production_sequence": "VBG-000043",
+      "passage": "Genesis 13:14–17",
+      "chapter": 13,
+      "verse_start": 14,
+      "verse_end": 17,
+      "title": "God reaffirms land and descendants",
+      "pictured_moment": "View Abram from above on a bare patch of dusty ground where Lot has departed; a wide horizon opens on several sides.",
+      "reading_map": "source/genesis-chapters/13.md",
+      "brief": {
+        "path": "production/scenes/genesis-013-v014-v017-text-v1.md",
+        "bytes": 1349,
+        "sha256": "e0b32a301be75324bd3e331be56d295672f6746cbbcbe2f206b0b1f3d090c6c9"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-013-v014-v017/v1.json",
+        "bytes": 3672,
+        "sha256": "ace97d3241110ed4bdf1b09bd18b07862643e6a6eb80678c3f25926053d3371d"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-013-v014-v017-text-v1.txt",
+        "bytes": 796,
+        "sha256": "4a4074990389432908d4fbc4851b3ffa180624b6269a48f5cbbba35dc64059f2"
+      }
+    },
+    {
+      "id": "genesis-013-v018-v018",
+      "production_sequence": "VBG-000044",
+      "passage": "Genesis 13:18",
+      "chapter": 13,
+      "verse_start": 18,
+      "verse_end": 18,
+      "title": "Abram settles near Hebron and worships",
+      "pictured_moment": "Beside the plain of Mamre near Hebron, frame Abram at a newly built altar, his household unfolding tent fabric in the middle distance.",
+      "reading_map": "source/genesis-chapters/13.md",
+      "brief": {
+        "path": "production/scenes/genesis-013-v018-v018-text-v1.md",
+        "bytes": 947,
+        "sha256": "f78a4defee3a6f15c19b0e9ead23afb45472a977bfaa57a5316c15a4e8784487"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-013-v018-v018/v1.json",
+        "bytes": 3728,
+        "sha256": "9827ff5780af96b9c599315d713d9d549419e3d81f9f76afa9c3cb2b5ab973c9"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-013-v018-v018-text-v1.txt",
+        "bytes": 805,
+        "sha256": "d9b0bf7b8710150eac2f1763510ce502566c31a691c1ab1f793b3076bd69ff8e"
+      }
+    },
+    {
+      "id": "genesis-014-v001-v007",
+      "production_sequence": "VBG-000045",
+      "passage": "Genesis 14:1–7",
+      "chapter": 14,
+      "verse_start": 1,
+      "verse_end": 7,
+      "title": "Regional kings, rebellion, and invasion",
+      "pictured_moment": "Set an armed column passing beneath Mount Seir, pack animals behind and mountain dwellings far above.",
+      "reading_map": "source/genesis-chapters/14.md",
+      "brief": {
+        "path": "production/scenes/genesis-014-v001-v007-text-v1.md",
+        "bytes": 1649,
+        "sha256": "010d0cbf374b2687220b153a731f16614f7ec6d63c2be4fb0d5d98a992fef8cb"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-014-v001-v007/v1.json",
+        "bytes": 2998,
+        "sha256": "1878867e95e1627316f50e8d762a9135ad2ddf0578af36b41466555697cd3cbb"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-014-v001-v007-text-v1.txt",
+        "bytes": 621,
+        "sha256": "3e8a534c405a5a5b5284acf99d8f010eae0dd5850392d0ea16c56121076ebf4d"
+      }
+    },
+    {
+      "id": "genesis-014-v008-v012",
+      "production_sequence": "VBG-000046",
+      "passage": "Genesis 14:8–12",
+      "chapter": 14,
+      "verse_start": 8,
+      "verse_end": 12,
+      "title": "Defeat in the vale of Siddim and Lot's capture",
+      "pictured_moment": "Place Lot among carried household goods and living captives being led away after the defeat.",
+      "reading_map": "source/genesis-chapters/14.md",
+      "brief": {
+        "path": "production/scenes/genesis-014-v008-v012-text-v1.md",
+        "bytes": 1452,
+        "sha256": "8009e1dec9678a075a8592dc67acf103d4403402cfbe0cce94f0ecbc59997248"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-014-v008-v012/v1.json",
+        "bytes": 3505,
+        "sha256": "aac2d45b6bd60f56d33e29c25dab11f0b799010e96a8e2abf7fb0fbc00e8cffc"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-014-v008-v012-text-v1.txt",
+        "bytes": 700,
+        "sha256": "9f468e8a126bbb3a873ff248a9a841fb061b4ad9b5032e110a9b93cdd218f026"
+      }
+    },
+    {
+      "id": "genesis-014-v013-v016",
+      "production_sequence": "VBG-000047",
+      "passage": "Genesis 14:13–16",
+      "chapter": 14,
+      "verse_start": 13,
+      "verse_end": 16,
+      "title": "Abram and his allies recover the captives",
+      "pictured_moment": "Paint the recovered people returning in the cool light after the pursuit: Abram reaches toward Lot and other captives move back with salvaged goods.",
+      "reading_map": "source/genesis-chapters/14.md",
+      "brief": {
+        "path": "production/scenes/genesis-014-v013-v016-text-v1.md",
+        "bytes": 1606,
+        "sha256": "bc2c9eb55c79f7679d24b96b77f4bdb1d050c70b2933ce3ba0664d87cf12cf84"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-014-v013-v016/v1.json",
+        "bytes": 4442,
+        "sha256": "cdba04174dc93ef34e0635bffed095bfadedac80dc2ec22b55e30109936ef2db"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-014-v013-v016-text-v1.txt",
+        "bytes": 921,
+        "sha256": "33c4b88b2afbd3f2d8d128bbd6e5f1ec3f39d26ee62a50ae1ac06b971698f0c7"
+      }
+    },
+    {
+      "id": "genesis-014-v017-v020",
+      "production_sequence": "VBG-000048",
+      "passage": "Genesis 14:17–20",
+      "chapter": 14,
+      "verse_start": 17,
+      "verse_end": 20,
+      "title": "Melchizedek meets and blesses Abram",
+      "pictured_moment": "At human height in the valley show Melchizedek addressing Abram in blessing; bread and wine are carried at the edge of the group.",
+      "reading_map": "source/genesis-chapters/14.md",
+      "brief": {
+        "path": "production/scenes/genesis-014-v017-v020-text-v1.md",
+        "bytes": 1374,
+        "sha256": "05b2ef5ccefe7e6f0e841bc51b5e0b057697aed862edc3d0e288c0ed2bc85f34"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-014-v017-v020/v1.json",
+        "bytes": 3786,
+        "sha256": "d014b8d902811a4ed8b926e7c2bd1f9c76acbeefbf232aa4dd34f9f81ac125c1"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-014-v017-v020-text-v1.txt",
+        "bytes": 825,
+        "sha256": "80ed496f195451f0dead435191b24dd381d872caa9169720a06a1ed96b45ae2d"
+      }
+    },
+    {
+      "id": "genesis-014-v021-v024",
+      "production_sequence": "VBG-000049",
+      "passage": "Genesis 14:21–24",
+      "chapter": 14,
+      "verse_start": 21,
+      "verse_end": 24,
+      "title": "Abram refuses the king of Sodom's enrichment",
+      "pictured_moment": "Focus on Abram's raised hand as he answers the king of Sodom, a small bundle of recovered goods untouched between them.",
+      "reading_map": "source/genesis-chapters/14.md",
+      "brief": {
+        "path": "production/scenes/genesis-014-v021-v024-text-v1.md",
+        "bytes": 1365,
+        "sha256": "98b64e7f42ab6a7e3a784c3555c59cf09a60f0543c619bf6faf4829d39e308d4"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-014-v021-v024/v1.json",
+        "bytes": 3667,
+        "sha256": "76a0fc31d21e42ff4691b08c8bb6855a374eea1be05f5e06371f65d1d361b24b"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-014-v021-v024-text-v1.txt",
+        "bytes": 789,
+        "sha256": "27d58fd6c7aa5ad774ccad194d9750a55ee7f5641c0617e334c3a89594389fd0"
+      }
+    },
+    {
+      "id": "genesis-015-v001-v001",
+      "production_sequence": "VBG-000050",
+      "passage": "Genesis 15:1",
+      "chapter": 15,
+      "verse_start": 1,
+      "verse_end": 1,
+      "title": "God assures Abram of protection and reward",
+      "pictured_moment": "Frame Abram in quiet attention after the recent conflict, against the dark entry of his tent with soft dawn outside.",
+      "reading_map": "source/genesis-chapters/15.md",
+      "brief": {
+        "path": "production/scenes/genesis-015-v001-v001-text-v1.md",
+        "bytes": 956,
+        "sha256": "cae363a2f38567db6fc0c2894d9697892f5b93acbe6cdae48c5c24e4f8d1bbe2"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-015-v001-v001/v1.json",
+        "bytes": 3679,
+        "sha256": "438925e45b594004403491452acf46034e7ec1b2639793c4b4b5ebbfc6610ddc"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-015-v001-v001-text-v1.txt",
+        "bytes": 800,
+        "sha256": "43813e9bc495e166949953f5660ea2f3bf6ce5a3cde9f43564699bc96539c9d6"
+      }
+    },
+    {
+      "id": "genesis-015-v002-v006",
+      "production_sequence": "VBG-000051",
+      "passage": "Genesis 15:2–6",
+      "chapter": 15,
+      "verse_start": 2,
+      "verse_end": 6,
+      "title": "A son is promised, and faith is counted for righteousness",
+      "pictured_moment": "Inside Abram's household dwelling, show him asking what God will give him while he remains childless.",
+      "reading_map": "source/genesis-chapters/15.md",
+      "brief": {
+        "path": "production/scenes/genesis-015-v002-v006-text-v1.md",
+        "bytes": 1693,
+        "sha256": "84d893da0f602f379ba379014e04e29b949bc880f3b0eee576feb6a15c5f4a7d"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-015-v002-v006/v1.json",
+        "bytes": 4283,
+        "sha256": "da0085cd426ce34dae3351483915162f72bed8330a26b3330a7ed575e03c3f9a"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-015-v002-v006-text-v1.txt",
+        "bytes": 1003,
+        "sha256": "0adc81e456f99fb85972fe391dae1f3a49546b9eeef46a869ebc4c04c1abddcf"
+      }
+    },
+    {
+      "id": "genesis-015-v007-v011",
+      "production_sequence": "VBG-000052",
+      "passage": "Genesis 15:7–11",
+      "chapter": 15,
+      "verse_start": 7,
+      "verse_end": 11,
+      "title": "The land promise and preparation of the covenant ceremony",
+      "pictured_moment": "Choose Abram driving descending fowls away, one arm extended, the space between the laid-out offerings beyond his body.",
+      "reading_map": "source/genesis-chapters/15.md",
+      "brief": {
+        "path": "production/scenes/genesis-015-v007-v011-text-v1.md",
+        "bytes": 1428,
+        "sha256": "8f75bb10db67b148cb0e265fc3b33c71fe29211745adab990796220ee1dd06a3"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-015-v007-v011/v1.json",
+        "bytes": 3732,
+        "sha256": "6d523238b532bfa8f49821e55fbf3dce76d9d45745ff4fbe03911f5446417c38"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-015-v007-v011-text-v1.txt",
+        "bytes": 807,
+        "sha256": "38b43a173b59078f0a285c4a2034cb6a0b806b70808facfc35efc945aedfa515"
+      }
+    },
+    {
+      "id": "genesis-015-v012-v016",
+      "production_sequence": "VBG-000053",
+      "passage": "Genesis 15:12–16",
+      "chapter": 15,
+      "verse_start": 12,
+      "verse_end": 16,
+      "title": "Affliction, deliverance, Abram's death, and eventual return foretold",
+      "pictured_moment": "At sundown depict Abram fallen into deep sleep, his covered figure small beneath growing darkness bounded by an amber rim.",
+      "reading_map": "source/genesis-chapters/15.md",
+      "brief": {
+        "path": "production/scenes/genesis-015-v012-v016-text-v1.md",
+        "bytes": 1448,
+        "sha256": "6b4ba3ea629c07aad4137d6016c92cc6e5e68875deb594b41fcae969a1a38d34"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-015-v012-v016/v1.json",
+        "bytes": 3637,
+        "sha256": "039f9f0f200277bf4fd2e090c0183a0d871855bc2e4a391c5058aa19b6495d75"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-015-v012-v016-text-v1.txt",
+        "bytes": 769,
+        "sha256": "d76fa7942532daa8679d645d9f7785c25c258ffa1fb331beaaa12ceb3432d227"
+      }
+    },
+    {
+      "id": "genesis-015-v017-v021",
+      "production_sequence": "VBG-000054",
+      "passage": "Genesis 15:17–21",
+      "chapter": 15,
+      "verse_start": 17,
+      "verse_end": 21,
+      "title": "God establishes the covenant and names the land's bounds",
+      "pictured_moment": "Show a smoking furnace and a burning lamp passing in the dark space between the pieces, their light touching only a narrow strip of earth.",
+      "reading_map": "source/genesis-chapters/15.md",
+      "brief": {
+        "path": "production/scenes/genesis-015-v017-v021-text-v1.md",
+        "bytes": 1259,
+        "sha256": "55b8fd8cb8e43f1f32aac328e881e88cd155440b1c1031f24c4b4574e9396d54"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-015-v017-v021/v1.json",
+        "bytes": 3032,
+        "sha256": "a76b0333e63772268bf4746b6ae78db0b9b44ff06bf45e377d1082bf5a42e1e5"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-015-v017-v021-text-v1.txt",
+        "bytes": 613,
+        "sha256": "cf1d899728b81d486b60b9d0d89d87d92da5d9664df37e61c99ec0756ee194bb"
+      }
+    },
+    {
+      "id": "genesis-016-v001-v003",
+      "production_sequence": "VBG-000055",
+      "passage": "Genesis 16:1–3",
+      "chapter": 16,
+      "verse_start": 1,
+      "verse_end": 3,
+      "title": "Sarai proposes obtaining a child through Hagar",
+      "pictured_moment": "At the tent opening, Sarai speaks earnestly to Abram; Hagar, an adult Egyptian servant, stands nearby as a distinct person.",
+      "reading_map": "source/genesis-chapters/16.md",
+      "brief": {
+        "path": "production/scenes/genesis-016-v001-v003-text-v1.md",
+        "bytes": 1614,
+        "sha256": "04be4ef4dd30e61bdea91a70ee9d4333caeb3630aa3c321d6922f517e13b513b"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-016-v001-v003/v1.json",
+        "bytes": 5088,
+        "sha256": "52f53230a6161d5b297fe3b0eb93791b0a25a7c04acb7079d0726bbdc5fedd48"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-016-v001-v003-text-v1.txt",
+        "bytes": 1106,
+        "sha256": "4d214de7121afccd9aab655aca92736c39fe1f7ab2c6ab497baae26c912ae6be"
+      }
+    },
+    {
+      "id": "genesis-016-v004-v006",
+      "production_sequence": "VBG-000056",
+      "passage": "Genesis 16:4–6",
+      "chapter": 16,
+      "verse_start": 4,
+      "verse_end": 6,
+      "title": "Pregnancy, contempt, harsh treatment, and flight",
+      "pictured_moment": "Show Hagar in flight at the edge of the camp, looking along the wilderness way with the tents receding.",
+      "reading_map": "source/genesis-chapters/16.md",
+      "brief": {
+        "path": "production/scenes/genesis-016-v004-v006-text-v1.md",
+        "bytes": 1279,
+        "sha256": "9013ae0a7f98aed4e67062265106d39732f1ce08893285d43fcc50ee6dccd28f"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-016-v004-v006/v1.json",
+        "bytes": 3652,
+        "sha256": "2e194675aca6ed46131e75accbf10b4b42b1115ff5980e5d809267fdfdc8e5a0"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-016-v004-v006-text-v1.txt",
+        "bytes": 769,
+        "sha256": "005d5101f450797407f97cde852bca5b6de7392720065e179a971cff0d2c1c8a"
+      }
+    },
+    {
+      "id": "genesis-016-v007-v009",
+      "production_sequence": "VBG-000057",
+      "passage": "Genesis 16:7–9",
+      "chapter": 16,
+      "verse_start": 7,
+      "verse_end": 9,
+      "title": "The angel of the LORD finds Hagar",
+      "pictured_moment": "At the fountain in the wilderness on the way to Shur, show Hagar pausing to answer an unseen speaker just beyond the frame.",
+      "reading_map": "source/genesis-chapters/16.md",
+      "brief": {
+        "path": "production/scenes/genesis-016-v007-v009-text-v1.md",
+        "bytes": 1146,
+        "sha256": "31f0c6be6d27dc4f953a67020fb0f588fcfbd8b16fe77bea6e4135bc1cde635e"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-016-v007-v009/v1.json",
+        "bytes": 3686,
+        "sha256": "9798c8e12217ef6a7c1e981810dcba7dee6ae09bc3843317ba7f2b7edaa868b2"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-016-v007-v009-text-v1.txt",
+        "bytes": 772,
+        "sha256": "b1b165737e64c42767456469ddba28c5aab4079609be7441171c8d1a20004153"
+      }
+    },
+    {
+      "id": "genesis-016-v010-v012",
+      "production_sequence": "VBG-000058",
+      "passage": "Genesis 16:10–12",
+      "chapter": 16,
+      "verse_start": 10,
+      "verse_end": 12,
+      "title": "Descendants, a named son, and his future announced",
+      "pictured_moment": "Tight waist-level view at the fountain as the promise of a son named Ishmael is given.",
+      "reading_map": "source/genesis-chapters/16.md",
+      "brief": {
+        "path": "production/scenes/genesis-016-v010-v012-text-v1.md",
+        "bytes": 1450,
+        "sha256": "f56563113892ff205c67e48a3ef91e32946ade1a034789285461022a81b43f30"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-016-v010-v012/v1.json",
+        "bytes": 4185,
+        "sha256": "a5014f46003ed5977cb6e096b0db382c052aed964ede3dd917eb8ad1629dc5df"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-016-v010-v012-text-v1.txt",
+        "bytes": 956,
+        "sha256": "9b882dee9c411e656e60335a4163d272c3d82992dc00285f2e53d42dd98686f7"
+      }
+    },
+    {
+      "id": "genesis-016-v013-v014",
+      "production_sequence": "VBG-000059",
+      "passage": "Genesis 16:13–14",
+      "chapter": 16,
+      "verse_start": 13,
+      "verse_end": 14,
+      "title": "Hagar acknowledges the God who sees her",
+      "pictured_moment": "Show Hagar turning back toward the well in wonder, her lit profile mirrored faintly in the water.",
+      "reading_map": "source/genesis-chapters/16.md",
+      "brief": {
+        "path": "production/scenes/genesis-016-v013-v014-text-v1.md",
+        "bytes": 986,
+        "sha256": "f12517235750e92b0f27216e640911d60692cacaec73196419df86581a4b7b06"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-016-v013-v014/v1.json",
+        "bytes": 3544,
+        "sha256": "4470e580104fa4f1b3b6d67d87a3b2c43671f54f2e3f761077b7a255550f32ad"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-016-v013-v014-text-v1.txt",
+        "bytes": 739,
+        "sha256": "72a39bff7a180a61b22b94e43f094fb9d15aebdf471da64ea4a325a517870750"
+      }
+    },
+    {
+      "id": "genesis-016-v015-v016",
+      "production_sequence": "VBG-000060",
+      "passage": "Genesis 16:15–16",
+      "chapter": 16,
+      "verse_start": 15,
+      "verse_end": 16,
+      "title": "Ishmael is born when Abram is eighty-six",
+      "pictured_moment": "Frame Hagar holding her newborn son while Abram stands near them and names him Ishmael.",
+      "reading_map": "source/genesis-chapters/16.md",
+      "brief": {
+        "path": "production/scenes/genesis-016-v015-v016-text-v1.md",
+        "bytes": 1269,
+        "sha256": "0b97b48452b2cf63df867e2e3128964e263fda71c4d40e761836add139f168f0"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-016-v015-v016/v1.json",
+        "bytes": 4923,
+        "sha256": "f965564644f29a6d013215afba5293c3d26356aad6a1423c67ca4b3f7af40686"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-016-v015-v016-text-v1.txt",
+        "bytes": 1077,
+        "sha256": "f8902873b1fff0b0229419078e88e485cc680ac27f7e5ef4efe3e731af5cac9c"
+      }
+    },
+    {
+      "id": "genesis-017-v001-v008",
+      "production_sequence": "VBG-000061",
+      "passage": "Genesis 17:1–8",
+      "chapter": 17,
+      "verse_start": 1,
+      "verse_end": 8,
+      "title": "God's appearance, Abraham's new name, nations, kings, and land",
+      "pictured_moment": "Depict Abram fallen on his face, his hands visible against the earth as the covenant words and new name Abraham are given.",
+      "reading_map": "source/genesis-chapters/17.md",
+      "brief": {
+        "path": "production/scenes/genesis-017-v001-v008-text-v1.md",
+        "bytes": 1915,
+        "sha256": "92c42f7f5393520e2923389a27fbfa292a7aea819ace120fe74845aaba98f132"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-017-v001-v008/v1.json",
+        "bytes": 3829,
+        "sha256": "90f060000c28d71b222e11df09aa18a8290177c5275ce924d960b27079b8bada"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-017-v001-v008-text-v1.txt",
+        "bytes": 848,
+        "sha256": "22402523461af8798406dd63247360c14b5510d5002d9a71dc61e2bdec3401fc"
+      }
+    },
+    {
+      "id": "genesis-017-v009-v014",
+      "production_sequence": "VBG-000062",
+      "passage": "Genesis 17:9–14",
+      "chapter": 17,
+      "verse_start": 9,
+      "verse_end": 14,
+      "title": "Circumcision established as the covenant sign",
+      "pictured_moment": "Use a quiet portrait of Abraham listening with his household visible at the edge of camp.",
+      "reading_map": "source/genesis-chapters/17.md",
+      "brief": {
+        "path": "production/scenes/genesis-017-v009-v014-text-v1.md",
+        "bytes": 1762,
+        "sha256": "bf3ef65ec2db39bb76fd0ad9c98bdf16e8f3811a5f557681037d5f2702860f02"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-017-v009-v014/v1.json",
+        "bytes": 3651,
+        "sha256": "dc616920c9db371760be3e9b55ebd0c493cefa9a6036a7adc9c69ff7b8cf55e4"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-017-v009-v014-text-v1.txt",
+        "bytes": 824,
+        "sha256": "6b014ce804b8e87e243de7ccce428edda8b8666698123fcacce6c91cfe5d9bd6"
+      }
+    },
+    {
+      "id": "genesis-017-v015-v018",
+      "production_sequence": "VBG-000063",
+      "passage": "Genesis 17:15–18",
+      "chapter": 17,
+      "verse_start": 15,
+      "verse_end": 18,
+      "title": "Sarah's new name and promised son; Abraham responds",
+      "pictured_moment": "Depict Abraham fallen on his face laughing at the promise concerning Sarah, with his eyes creased and one hand resting in the dust.",
+      "reading_map": "source/genesis-chapters/17.md",
+      "brief": {
+        "path": "production/scenes/genesis-017-v015-v018-text-v1.md",
+        "bytes": 1412,
+        "sha256": "22b537bba602d21d49702855702cadca526af9905eac126e8681e440b6c24aa0"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-017-v015-v018/v1.json",
+        "bytes": 3800,
+        "sha256": "badcd90ed9e05dd78afd40e7f50f83b2be8c27b7b0dcb6ffba447b66915e2215"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-017-v015-v018-text-v1.txt",
+        "bytes": 843,
+        "sha256": "d44165b095b8499be31e24223aa88f37c587306af2c38f319eddc42bbe9d6040"
+      }
+    },
+    {
+      "id": "genesis-017-v019-v022",
+      "production_sequence": "VBG-000064",
+      "passage": "Genesis 17:19–22",
+      "chapter": 17,
+      "verse_start": 19,
+      "verse_end": 22,
+      "title": "Isaac's covenant place and Ishmael's separate blessing",
+      "pictured_moment": "Choose Abraham listening as the conversation ends, standing alone in the light outside his tent.",
+      "reading_map": "source/genesis-chapters/17.md",
+      "brief": {
+        "path": "production/scenes/genesis-017-v019-v022-text-v1.md",
+        "bytes": 1469,
+        "sha256": "7a0007b5348e3a49650da64eb943904e7467ce16d531c7f15362bef52b47ece4"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-017-v019-v022/v1.json",
+        "bytes": 3733,
+        "sha256": "95c4e158a72a4d0f3259bc471d6dcd41621db68f0233a202cb9f6b7f53acc0fe"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-017-v019-v022-text-v1.txt",
+        "bytes": 843,
+        "sha256": "8db6e3cbde928a3a13cfe6b87bb42cc1f6edefa1ce8d1d757eae7cd514066a15"
+      }
+    },
+    {
+      "id": "genesis-017-v023-v027",
+      "production_sequence": "VBG-000065",
+      "passage": "Genesis 17:23–27",
+      "chapter": 17,
+      "verse_start": 23,
+      "verse_end": 27,
+      "title": "Abraham promptly circumcises his household",
+      "pictured_moment": "Use the household gathering on that same day: adult retainers approach Abraham, with thirteen-year-old Ishmael at his side.",
+      "reading_map": "source/genesis-chapters/17.md",
+      "brief": {
+        "path": "production/scenes/genesis-017-v023-v027-text-v1.md",
+        "bytes": 1659,
+        "sha256": "a4a13d0f8799da9586d9732056ed1fe90255a2b8a4862da5280eb7ad826a92ef"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-017-v023-v027/v1.json",
+        "bytes": 4507,
+        "sha256": "9a3091a95113219e634bd0143075eddbcab8eaa8cf0c7ba08c9cadd9ef69e054"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-017-v023-v027-text-v1.txt",
+        "bytes": 977,
+        "sha256": "ddca836728731ed50b1d6ee407971ef1abc3700ecfdb6faa4ca09dddc83acdc2"
+      }
+    },
+    {
+      "id": "genesis-018-v001-v008",
+      "production_sequence": "VBG-000066",
+      "passage": "Genesis 18:1–8",
+      "chapter": 18,
+      "verse_start": 1,
+      "verse_end": 8,
+      "title": "The LORD appears at Mamre; Abraham welcomes three visitors.",
+      "pictured_moment": "View the meal from beside Abraham standing under the tree, as three travelers sit and receive the food he has brought.",
+      "reading_map": "source/genesis-chapters/18.md",
+      "brief": {
+        "path": "production/scenes/genesis-018-v001-v008-text-v1.md",
+        "bytes": 2062,
+        "sha256": "985dd3f17886e121d89a76658454c508a06f474be651f339681245932d305c37"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-018-v001-v008/v1.json",
+        "bytes": 3936,
+        "sha256": "8522afc90e018985e04ca6c9996764e5b677ab79580b1c2bbb1cc230f72f2204"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-018-v001-v008-text-v1.txt",
+        "bytes": 896,
+        "sha256": "53cedd2be6cb5c393f9c5979d7cdf1f7dd7351e7789a78c6bb576b3e8f1daa6a"
+      }
+    },
+    {
+      "id": "genesis-018-v009-v015",
+      "production_sequence": "VBG-000067",
+      "passage": "Genesis 18:9–15",
+      "chapter": 18,
+      "verse_start": 9,
+      "verse_end": 15,
+      "title": "Sarah hears the promise of a son and laughs.",
+      "pictured_moment": "Frame Sarah quietly listening behind the tent door, her private smile and her hand touching the textile edge.",
+      "reading_map": "source/genesis-chapters/18.md",
+      "brief": {
+        "path": "production/scenes/genesis-018-v009-v015-text-v1.md",
+        "bytes": 1693,
+        "sha256": "65135b8ee6cc0fa8cf37b63b41cb59d866daad199bff7765a1ef3f1c76bc8071"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-018-v009-v015/v1.json",
+        "bytes": 3582,
+        "sha256": "8b4070305f7ac3be735bbc145aa00d267b16ba3550f902afe49c6666fbe1cc1a"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-018-v009-v015-text-v1.txt",
+        "bytes": 759,
+        "sha256": "36cc741a52ae39ec17023ec2e542a43ebe78948f71191b26339b22178f167e9d"
+      }
+    },
+    {
+      "id": "genesis-018-v016-v021",
+      "production_sequence": "VBG-000068",
+      "passage": "Genesis 18:16–21",
+      "chapter": 18,
+      "verse_start": 16,
+      "verse_end": 21,
+      "title": "Abraham's covenant calling and Sodom's grievous sin.",
+      "pictured_moment": "Show Abraham walking with the men as they turn their gaze toward Sodom, the valley at a distance and still intact.",
+      "reading_map": "source/genesis-chapters/18.md",
+      "brief": {
+        "path": "production/scenes/genesis-018-v016-v021-text-v1.md",
+        "bytes": 1683,
+        "sha256": "291aef9b2c62a42a0febe9a69ec7e846518d5878c25af384058cfc5b9621043b"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-018-v016-v021/v1.json",
+        "bytes": 3769,
+        "sha256": "ea47c608bc03235c9dcb4d1f0dc3a780f71d28687b530d0c4fd89bb87209e8da"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-018-v016-v021-text-v1.txt",
+        "bytes": 844,
+        "sha256": "135da028717cc437e5aca5231b32934f3f2aa501809b5531131431ab923c8132"
+      }
+    }
+  ]
+}

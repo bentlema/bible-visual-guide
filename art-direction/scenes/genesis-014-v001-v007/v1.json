@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-014-v001-v007",
+  "production_sequence": "VBG-000045",
+  "version": 1,
+  "passage": "Genesis 14:1–7",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Set an armed column passing beneath Mount Seir, pack animals behind and mountain dwellings far above.",
+  "biblical_facts": "Regional kings, rebellion, and invasion.",
+  "artistic_staging": "Set an armed column passing beneath Mount Seir, pack animals behind and mountain dwellings far above. This is one episode in the invading kings' campaign; leave the named campaigns and dates to the text. No precise invented insignia or battle diagrams.",
+  "cast": [],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    }
+  ],
+  "setting": "Genesis 14:1–7",
+  "composition": "Set an armed column passing beneath Mount Seir, pack animals behind and mountain dwellings far above. This is one episode in the invading kings' campaign; leave the named campaigns and dates to the text. No precise invented insignia or battle diagrams.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Set an armed column passing beneath Mount Seir, pack animals behind and mountain dwellings far above. This is one episode in the invading kings' campaign; leave the named campaigns and dates to the text. No precise invented insignia or battle diagrams. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-014-v001-v007-text-v1.md",
+    "bytes": 1649,
+    "sha256": "010d0cbf374b2687220b153a731f16614f7ec6d63c2be4fb0d5d98a992fef8cb"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-014-v001-v007-text-v1.txt",
+    "bytes": 621,
+    "sha256": "3e8a534c405a5a5b5284acf99d8f010eae0dd5850392d0ea16c56121076ebf4d"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-14.jpg",
+      "bytes": 551746,
+      "sha256": "62febe3706899ff0887a0c12b8c4636c07d0e37474371c8c364740f950691636"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

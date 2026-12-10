@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-016-v015-v016",
+  "production_sequence": "VBG-000060",
+  "version": 1,
+  "passage": "Genesis 16:15–16",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Frame Hagar holding her newborn son while Abram stands near them and names him Ishmael.",
+  "biblical_facts": "Ishmael is born when Abram is eighty-six.",
+  "artistic_staging": "Frame Hagar holding her newborn son while Abram stands near them and names him Ishmael. Depict a wrapped infant and adult mother; Abram at eighty-six should retain his established adult facial identity. No birth scene or image of later conflict.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": {
+        "years": 86
+      },
+      "apparent_age_years": null,
+      "action": "Frame Hagar holding her newborn son while Abram stands near them and names him Ishmael."
+    },
+    {
+      "character_id": "hagar",
+      "profile": "art-direction/characters/hagar/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Frame Hagar holding her newborn son while Abram stands near them and names him Ishmael."
+    },
+    {
+      "character_id": "ishmael",
+      "profile": "art-direction/characters/ishmael/v1.json",
+      "life_stage": "newborn",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Frame Hagar holding her newborn son while Abram stands near them and names him Ishmael."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    },
+    {
+      "path": "art-direction/characters/hagar/v1.json",
+      "bytes": 680,
+      "sha256": "f93c92c851e196de9860107dc1a451634eefb33c75a3284590d2df15dc8450c9"
+    },
+    {
+      "path": "art-direction/characters/ishmael/v1.json",
+      "bytes": 952,
+      "sha256": "122ff8e225e87140d2f27dffb2b22a8a8d6b49df4c4d3e1a678f1c2b0e624e0f"
+    }
+  ],
+  "setting": "Genesis 16:15–16",
+  "composition": "Frame Hagar holding her newborn son while Abram stands near them and names him Ishmael. Depict a wrapped infant and adult mother; Abram at eighty-six should retain his established adult facial identity. No birth scene or image of later conflict.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Frame Hagar holding her newborn son while Abram stands near them and names him Ishmael. Depict a wrapped infant and adult mother; Abram at eighty-six should retain his established adult facial identity. No birth scene or image of later conflict. Abram: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Mature, capable traveler, silver at temples. Hagar: Dark eyes, softly squared jaw, plain blue-gray headcloth and undyed sand-colored dress. Adult woman of childbearing age; exact age unspecified. Ishmael: Brown eyes, dark hair where visible. Newborn infant with natural newborn proportions, wrapped in plain linen. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-016-v015-v016-text-v1.md",
+    "bytes": 1269,
+    "sha256": "0b97b48452b2cf63df867e2e3128964e263fda71c4d40e761836add139f168f0"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-016-v015-v016-text-v1.txt",
+    "bytes": 1077,
+    "sha256": "f8902873b1fff0b0229419078e88e485cc680ac27f7e5ef4efe3e731af5cac9c"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-16.jpg",
+      "bytes": 554227,
+      "sha256": "5c226c0d1c87bfe5460ae77e7c198c3a13fa999eb373e5b0868dd2017c6337a4"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

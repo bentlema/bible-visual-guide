@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-011-v005-v009",
+  "production_sequence": "VBG-000031",
+  "version": 1,
+  "passage": "Genesis 11:5–9",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Place two builders face to face at an idle work station, their gestures failing to communicate; companions turn away with tools still laid down.",
+  "biblical_facts": "The LORD confounds speech and scatters the builders.",
+  "artistic_staging": "Place two builders face to face at an idle work station, their gestures failing to communicate; companions turn away with tools still laid down. Keep the partly built wall at human scale. Omit a visible divine figure and written speech.",
+  "cast": [],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    }
+  ],
+  "setting": "Genesis 11:5–9",
+  "composition": "Place two builders face to face at an idle work station, their gestures failing to communicate; companions turn away with tools still laid down. Keep the partly built wall at human scale. Omit a visible divine figure and written speech.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Place two builders face to face at an idle work station, their gestures failing to communicate; companions turn away with tools still laid down. Keep the partly built wall at human scale. Omit a visible divine figure and written speech. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-011-v005-v009-text-v1.md",
+    "bytes": 1429,
+    "sha256": "68bdb2f17e0d1d9173fd2657c1df5f6bb352b549878f5c685b8d1f13f73c62f8"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-011-v005-v009-text-v1.txt",
+    "bytes": 605,
+    "sha256": "7d51ae00adcee5c54dc450cb82a63d1f2667871eeaf54e8e1b3149d79373dde2"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-11.jpg",
+      "bytes": 516696,
+      "sha256": "6a8e9e1e692e2658b047bab7dcfbbeea7677db2e094035a725baf1a35a99a483"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

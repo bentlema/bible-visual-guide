@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "character_id": "hagar",
+  "version": 1,
+  "name": "Hagar",
+  "status": "proposed_for_independent_editorial_review",
+  "biblical_identity": {
+    "references": [
+      "Genesis 16:1–16"
+    ]
+  },
+  "appearance": {
+    "design": "Dark eyes, softly squared jaw, plain blue-gray headcloth and undyed sand-colored dress.",
+    "basis": "Artistic continuity choices, not physical attributes specified by the passage."
+  },
+  "life_stages": [
+    {
+      "id": "adult",
+      "visual_stage": "Adult woman of childbearing age; exact age unspecified.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 16:1–16"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-012-v004-v005",
+  "production_sequence": "VBG-000036",
+  "version": 1,
+  "passage": "Genesis 12:4–5",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "View the departing party from the ground beside a loaded animal as Abram and Sarai lead the household into Canaan, Lot among the adults following.",
+  "biblical_facts": "Abram obeys and enters Canaan.",
+  "artistic_staging": "View the departing party from the ground beside a loaded animal as Abram and Sarai lead the household into Canaan, Lot among the adults following. Show movement, dust and a carried household rather than a settled tent panorama. Abram departs Haran aged seventy-five.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": {
+        "years": 75
+      },
+      "apparent_age_years": null,
+      "action": "View the departing party from the ground beside a loaded animal as Abram and Sarai lead the household into Canaan, Lot among the adults following."
+    },
+    {
+      "character_id": "sarah",
+      "profile": "art-direction/characters/sarah/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "View the departing party from the ground beside a loaded animal as Abram and Sarai lead the household into Canaan, Lot among the adults following."
+    },
+    {
+      "character_id": "lot",
+      "profile": "art-direction/characters/lot/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "View the departing party from the ground beside a loaded animal as Abram and Sarai lead the household into Canaan, Lot among the adults following."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    },
+    {
+      "path": "art-direction/characters/sarah/v1.json",
+      "bytes": 1032,
+      "sha256": "e8c0cd005e821a49af35c4be7262e419763a48a1088d55c52cfa2924bc653cab"
+    },
+    {
+      "path": "art-direction/characters/lot/v1.json",
+      "bytes": 726,
+      "sha256": "ca0c2329a1dcfe46556d0182c0d982564076bc120afe909109a3da7e2b63c3c6"
+    }
+  ],
+  "setting": "Genesis 12:4–5",
+  "composition": "View the departing party from the ground beside a loaded animal as Abram and Sarai lead the household into Canaan, Lot among the adults following. Show movement, dust and a carried household rather than a settled tent panorama. Abram departs Haran aged seventy-five.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. View the departing party from the ground beside a loaded animal as Abram and Sarai lead the household into Canaan, Lot among the adults following. Show movement, dust and a carried household rather than a settled tent panorama. Abram departs Haran aged seventy-five. Abram: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Mature, capable traveler, silver at temples. Sarai: Oval face, dark eyes and thick arched brows; a muted madder shawl over an undyed linen tunic. Mature woman with composed bearing. Lot: Lean face, short dark beard and a muted olive overwrap. Adult nephew of Abram; exact age unspecified. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-012-v004-v005-text-v1.md",
+    "bytes": 1472,
+    "sha256": "619eb6648f33d537720355e29af3b86095cb28b702ed7423cf0620b2c850f156"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-012-v004-v005-text-v1.txt",
+    "bytes": 1072,
+    "sha256": "10c51e448bf525190acfb2fd8d2ff6f6138dea32a228c6a3893cb8ac86dbe62f"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-12.jpg",
+      "bytes": 612749,
+      "sha256": "b0b9ee8fce095deda3123fd87cd5b6e1a2f9ac706ed787e6604492977a81d37e"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

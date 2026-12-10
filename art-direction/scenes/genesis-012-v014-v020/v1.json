@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-012-v014-v020",
+  "production_sequence": "VBG-000039",
+  "version": 1,
+  "passage": "Genesis 12:14–20",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Show Abram listening to Pharaoh's reproof in a spare audience space, Sarai visible as herself and a return route open behind her.",
+  "biblical_facts": "Sarai taken, divine intervention, and departure.",
+  "artistic_staging": "Show Abram listening to Pharaoh's reproof in a spare audience space, Sarai visible as herself and a return route open behind her. Render restrained body language; omit imagined medical details of the plagues and avoid depicting intimacy.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Show Abram listening to Pharaoh's reproof in a spare audience space, Sarai visible as herself and a return route open behind her."
+    },
+    {
+      "character_id": "sarah",
+      "profile": "art-direction/characters/sarah/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Show Abram listening to Pharaoh's reproof in a spare audience space, Sarai visible as herself and a return route open behind her."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    },
+    {
+      "path": "art-direction/characters/sarah/v1.json",
+      "bytes": 1032,
+      "sha256": "e8c0cd005e821a49af35c4be7262e419763a48a1088d55c52cfa2924bc653cab"
+    }
+  ],
+  "setting": "Genesis 12:14–20",
+  "composition": "Show Abram listening to Pharaoh's reproof in a spare audience space, Sarai visible as herself and a return route open behind her. Render restrained body language; omit imagined medical details of the plagues and avoid depicting intimacy.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Show Abram listening to Pharaoh's reproof in a spare audience space, Sarai visible as herself and a return route open behind her. Render restrained body language; omit imagined medical details of the plagues and avoid depicting intimacy. Abram: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Mature, capable traveler, silver at temples. Sarai: Oval face, dark eyes and thick arched brows; a muted madder shawl over an undyed linen tunic. Mature woman with composed bearing. Ancient setting and simple period clothing. No visible divine likeness, lettering, border, watermark, graphic violence or modern objects.",
+  "source_brief": {
+    "path": "production/scenes/genesis-012-v014-v020-text-v1.md",
+    "bytes": 1865,
+    "sha256": "49000598ca8cf7f0f66a48997aa2d51b4628855e1612d46e459a54200972ae1e"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-012-v014-v020-text-v1.txt",
+    "bytes": 936,
+    "sha256": "9071888636164664a31317ce5a1b97764ca615ecba8f30ccd8979f7d584533e2"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-12.jpg",
+      "bytes": 612749,
+      "sha256": "b0b9ee8fce095deda3123fd87cd5b6e1a2f9ac706ed787e6604492977a81d37e"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

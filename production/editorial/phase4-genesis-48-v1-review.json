@@ -1,0 +1,13 @@
+{
+  "author": "coordinator-assigned manifest author subagent (manifest)",
+  "reviewer": "coordinator-assigned independent editorial review subagent (editorial_review)",
+  "decision": "ready",
+  "reviewed_commit": "01b0d2781a8b22196a9d9bbecc606c8fbc0f263a",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/pull/10#pullrequestreview-6288380845",
+  "manifest": {
+    "path": "production/manifests/phase4-genesis-48-v1.json",
+    "bytes": 53444,
+    "sha256": "d1fa8d1fce78312d38be51876d3dcfa40045a1fb5f6188ea4e507593f5ccbc27"
+  },
+  "scope": "All 48 records and exact inputs. The linked decision is the independent editorial review."
+}
