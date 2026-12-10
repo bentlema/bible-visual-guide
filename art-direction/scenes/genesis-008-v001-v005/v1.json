@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-008-v001-v005",
+  "production_sequence": "VBG-000014",
+  "version": 1,
+  "passage": "Genesis 8:1–5",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Verse 5 ridge tips, already resting hull, not an emerging dry valley.",
+  "biblical_facts": "God remembers Noah and the creatures, sends a wind, and restrains the waters. The ark rests on the mountains of Ararat. The mountaintops are seen as the waters continue to decrease.",
+  "artistic_staging": "Depict verse 5: crop the long high-sided enclosed timber hull from below and behind at one edge where it visibly rests against bare rock, with water below its resting hull. Its close-laid longitudinal wooden planks, high blunt end and low enclosed roofline remain recognizable where visible. Beyond the ark, isolated ridge tips emerge over receding water; mild ripples, no broad dry valleys. No people outside, identifiable modern summit, driving rain, storm breakers, breaking surf, olive-bearing dove or any released bird, exposed green valleys, masts, sails, added superstructure, modern objects, visible divine figure, date labels, lettering, border, watermark or graphic violence.",
+  "cast": [],
+  "visible_cast": "None",
+  "subjects": [
+    {
+      "subject_id": "noahs-ark",
+      "profile": "art-direction/subjects/noahs-ark/v1.json"
+    }
+  ],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/subjects/noahs-ark/v1.json",
+      "bytes": 896,
+      "sha256": "58e63bcfaa4311420d4a794b3207da56caba4c0464bc5b27169f8993b0875870"
+    }
+  ],
+  "setting": "Verse 5 ridge tips, already resting hull, not an emerging dry valley.",
+  "composition": "Verse 5 ridge tips, already resting hull, not an emerging dry valley.",
+  "lighting": "Create one horizontal 16:9 Bible illustration in traditional transparent watercolor with fine brown engraved-pen hatching on warm ivory paper, subdued honey-brown, muted ochre, umber and slate-blue, atmospheric soft distant washes and mild natural wind haze",
+  "mood": "subsiding water",
+  "exclusions": [
+    "No people outside, identifiable modern summit, driving rain, storm breakers, breaking surf, olive-bearing dove or any released bird, exposed green valleys, masts, sails, added superstructure, modern objects, visible divine figure, date labels, lettering, border, watermark or graphic violence."
+  ],
+  "intended_description": "Create one horizontal 16:9 Bible illustration in traditional transparent watercolor with fine brown engraved-pen hatching on warm ivory paper, subdued honey-brown, muted ochre, umber and slate-blue, atmospheric soft distant washes and mild natural wind haze. Depict verse 5: crop the long high-sided enclosed timber hull from below and behind at one edge where it visibly rests against bare rock, with water below its resting hull. Its close-laid longitudinal wooden planks, high blunt end and low enclosed roofline remain recognizable where visible. Beyond the ark, isolated ridge tips emerge over receding water; mild ripples, no broad dry valleys. No people outside, identifiable modern summit, driving rain, storm breakers, breaking surf, olive-bearing dove or any released bird, exposed green valleys, masts, sails, added superstructure, modern objects, visible divine figure, date labels, lettering, border, watermark or graphic violence.",
+  "source_brief": {
+    "path": "production/scenes/genesis-008-v001-v005-text-v1.md",
+    "bytes": 2716,
+    "sha256": "6ee0f092fabb08def5a36486f23eb1067b0a027f19203521ff640b020d6a844c"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-008-v001-v005-text-v1.txt",
+    "bytes": 944,
+    "sha256": "e41f14a95d569c1627adbfb0db7ae692fe2bcb05c15605108874bdd15919301f"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46",
+      "bytes": 574055
+    },
+    {
+      "path": "assets/paintings/genesis-07.jpg",
+      "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d",
+      "bytes": 517850
+    },
+    {
+      "path": "assets/paintings/genesis-08.jpg",
+      "sha256": "98256a2cdc3da1973a8a3b4fb5d0b7acc735f2657cffb415b71afefd4c7aba91",
+      "bytes": 508546
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

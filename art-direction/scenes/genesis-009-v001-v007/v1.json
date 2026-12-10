@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-009-v001-v007",
+  "production_sequence": "VBG-000019",
+  "version": 1,
+  "passage": "Genesis 9:1–7",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Asymmetric seated-eye-level group. Four quiet listeners with resting hands, varied downward gazes and no one facing Noah as a speaker.",
+  "biblical_facts": "God blesses Noah and his sons and commands them to be fruitful, multiply and replenish the earth. The creatures will fear and dread them and are delivered into their hand. God gives every living moving thing for food, as He gave the green herb, but forbids eating flesh with its life, which is its blood. God requires an account for human lifeblood from beast and man. Whoever sheds human blood shall have his blood shed by man, for God made man in His image. God repeats the charge to multiply abundantly.",
+  "artistic_staging": "Asymmetric seated-eye-level gathering of Noah and three adult sons as recipients of God's blessing and instructions; the gathering and gestures are illustrative, not a substitute for God speaking. Noah sits in profile at left on a low stone with both hands resting quietly on his knees and lips closed, recognizable weathered warm-brown face, prominent nose, full silver-gray beard and moustache, sturdy older build, sand headcloth, rust-brown fringed mantle and buff tunic. One adult dark-bearded son kneels near center, one sits farther back with head slightly bowed and one is in near-right three-quarter back view; natural distinct faces and modest earth-tone clothing. Do not assert names based on position. Bare earth and subdued background; all four listen quietly, with varied lowered eyes and relaxed hands. No gestures of instruction or sightlines converging on Noah. No basket, laid-out provisions, shared outward gaze, cultivated green field, meal, slaughter, punishment, court, visible deity, mature settlement, covenant sign, modern objects, lettering, border, watermark or graphic violence.",
+  "cast": [
+    {
+      "character_id": "noah",
+      "profile": "art-direction/characters/noah/v1.json",
+      "life_stage": "flood-era",
+      "chronological_age_years": {
+        "context": "Flood-era chronology; exact age at this instant is unspecified."
+      },
+      "apparent_age_years": null,
+      "action": "Asymmetric seated-eye-level group. Four quiet listeners with resting hands, varied downward gazes and no one facing Noah as a speaker."
+    }
+  ],
+  "visible_cast": "Noah and sons",
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/noah/v1.json",
+      "bytes": 2154,
+      "sha256": "de2614f1b90253d3e119a819a35993a4321e19c759a2040c68b6061ede233532"
+    }
+  ],
+  "setting": "Asymmetric seated-eye-level group. Four quiet listeners with resting hands, varied downward gazes and no one facing Noah as a speaker.",
+  "composition": "Asymmetric seated-eye-level group. Four quiet listeners with resting hands, varied downward gazes and no one facing Noah as a speaker.",
+  "lighting": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with fine brown engraved-pen hatching on warm ivory paper, quiet natural ochre light and subdued umber/olive washes, natural anatomy and intimate human scale",
+  "mood": "attentive stillness",
+  "exclusions": [
+    "No basket, laid-out provisions, shared outward gaze, cultivated green field, meal, slaughter, punishment, court, visible deity, mature settlement, covenant sign, modern objects, lettering, border, watermark or graphic violence."
+  ],
+  "intended_description": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with fine brown engraved-pen hatching on warm ivory paper, quiet natural ochre light and subdued umber/olive washes, natural anatomy and intimate human scale. Asymmetric seated-eye-level gathering of Noah and three adult sons as recipients of God's blessing and instructions; the gathering and gestures are illustrative, not a substitute for God speaking. Noah sits in profile at left on a low stone with both hands resting quietly on his knees and lips closed, recognizable weathered warm-brown face, prominent nose, full silver-gray beard and moustache, sturdy older build, sand headcloth, rust-brown fringed mantle and buff tunic. One adult dark-bearded son kneels near center, one sits farther back with head slightly bowed and one is in near-right three-quarter back view; natural distinct faces and modest earth-tone clothing. Do not assert names based on position. Bare earth and subdued background; all four listen quietly, with varied lowered eyes and relaxed hands. No gestures of instruction or sightlines converging on Noah. No basket, laid-out provisions, shared outward gaze, cultivated green field, meal, slaughter, punishment, court, visible deity, mature settlement, covenant sign, modern objects, lettering, border, watermark or graphic violence.",
+  "source_brief": {
+    "path": "production/scenes/genesis-009-v001-v007-text-v1.md",
+    "bytes": 3868,
+    "sha256": "62e40885e95fffd7792f6ff08db7fec42f465dc721c7c01beecc24ec6c84c8c1"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-009-v001-v007-text-v1.txt",
+    "bytes": 1345,
+    "sha256": "654e8a00e8e518c8d9eff4c58b151dc082eb9c695c69945a15d7065a5aa3bae1"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964",
+      "bytes": 4146489
+    },
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b",
+      "bytes": 3999289
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91",
+      "bytes": 629691
+    },
+    {
+      "path": "assets/paintings/genesis-05.jpg",
+      "sha256": "78fb16b2b0aaa33d34b4da03aa6bf138b6ddc1ac7e23d7ced22cea6082afc258",
+      "bytes": 656140
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

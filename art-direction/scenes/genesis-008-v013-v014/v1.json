@@ -1,0 +1,92 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-008-v013-v014",
+  "production_sequence": "VBG-000016",
+  "version": 1,
+  "passage": "Genesis 8:13–14",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Verse 13 covering removed, dry ground seen, nobody outside.",
+  "biblical_facts": "In Noah’s six hundred and first year, first month and first day, he removes the covering and sees dry ground. The earth is dried in the second month on the twenty-seventh day.",
+  "artistic_staging": "Choose the earlier dated observation in verse 13. From within the ark over Noah's shoulder, show him steadying an unobtrusive displaced covering at the upper edge, looking across a newly exposed dry ground surface. Noah is a sturdy older adult with weathered warm-brown face, prominent nose, full silver-gray beard and moustache where visible, sand-colored wrapped headcloth and rust-brown fringed mantle over a loose undyed buff tunic. Honey-brown close-laid planks and squared uprights frame the foreground; textured exposed ground rather than water is the visual contrast. The exact covering mechanism is unspecified. No hinges, pulleys, technical reconstruction, people outside, bird release, altar, rainbow, masts, sails, modern objects, visible divine figure, lettering, border, watermark or graphic violence.",
+  "cast": [
+    {
+      "character_id": "noah",
+      "profile": "art-direction/characters/noah/v1.json",
+      "life_stage": "flood-era",
+      "chronological_age_years": {
+        "context": "Genesis 8:13 dates the observation to the six hundredth and first year."
+      },
+      "apparent_age_years": null,
+      "action": "Verse 13 covering removed, dry ground seen, nobody outside."
+    }
+  ],
+  "visible_cast": "Noah",
+  "subjects": [
+    {
+      "subject_id": "noahs-ark",
+      "profile": "art-direction/subjects/noahs-ark/v1.json"
+    }
+  ],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/noah/v1.json",
+      "bytes": 2154,
+      "sha256": "de2614f1b90253d3e119a819a35993a4321e19c759a2040c68b6061ede233532"
+    },
+    {
+      "path": "art-direction/subjects/noahs-ark/v1.json",
+      "bytes": 896,
+      "sha256": "58e63bcfaa4311420d4a794b3207da56caba4c0464bc5b27169f8993b0875870"
+    }
+  ],
+  "setting": "Verse 13 covering removed, dry ground seen, nobody outside.",
+  "composition": "Verse 13 covering removed, dry ground seen, nobody outside.",
+  "lighting": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with fine brown engraved-pen detailing on warm ivory paper, muted ochre, olive, umber and slate-blue, restrained natural light and believable proportions",
+  "mood": "quiet observation",
+  "exclusions": [
+    "No hinges, pulleys, technical reconstruction, people outside, bird release, altar, rainbow, masts, sails, modern objects, visible divine figure, lettering, border, watermark or graphic violence."
+  ],
+  "intended_description": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with fine brown engraved-pen detailing on warm ivory paper, muted ochre, olive, umber and slate-blue, restrained natural light and believable proportions. Choose the earlier dated observation in verse 13. From within the ark over Noah's shoulder, show him steadying an unobtrusive displaced covering at the upper edge, looking across a newly exposed dry ground surface. Noah is a sturdy older adult with weathered warm-brown face, prominent nose, full silver-gray beard and moustache where visible, sand-colored wrapped headcloth and rust-brown fringed mantle over a loose undyed buff tunic. Honey-brown close-laid planks and squared uprights frame the foreground; textured exposed ground rather than water is the visual contrast. The exact covering mechanism is unspecified. No hinges, pulleys, technical reconstruction, people outside, bird release, altar, rainbow, masts, sails, modern objects, visible divine figure, lettering, border, watermark or graphic violence.",
+  "source_brief": {
+    "path": "production/scenes/genesis-008-v013-v014-text-v1.md",
+    "bytes": 2427,
+    "sha256": "7ac6184898969d96af99c013eda97f1055c6dabe5cd94d08a4936c281aacb9a0"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-008-v013-v014-text-v1.txt",
+    "bytes": 1051,
+    "sha256": "67bd4bf8b218b1e95eeecff198e92a41416e40920d94deac0d9fab0e8b84d9c4"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/originals/genesis-006-v005-v008.png",
+      "bytes": 3999289,
+      "sha256": "c94cf8c4ccdeb6dfa26cfe8fb312b81adf5106b73b233232625e42f4308a628b"
+    },
+    {
+      "path": "assets/originals/genesis-006-v009-v012.png",
+      "bytes": 4146489,
+      "sha256": "b475c32d62502e6f522669fd11dbcd16100e61832eabc666f91bd095d1b0c964"
+    },
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "bytes": 574055,
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "bytes": 629691,
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

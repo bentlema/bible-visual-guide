@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-007-v011-v016",
+  "production_sequence": "VBG-000011",
+  "version": 1,
+  "passage": "Genesis 7:11–16",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Closed door close exterior, onset rain at ground level; no supernatural hand.",
+  "biblical_facts": "The onset is dated to Noah's six hundredth year, second month, seventeenth day. The fountains of the deep and windows of heaven open. The household and creatures enter, and the LORD shuts Noah in.",
+  "artistic_staging": "Tight exterior crop with the now-closed side door dominating the long high-sided enclosed honey-brown timber flank of a massive ark, its close-laid longitudinal plank seams and blunt structure consistent with a low enclosed roofline wherever seen. Dense slanting rain and turbulent water at ground level show the onset, not the later high-water stage. The household is inside and unseen. No person closing the door, supernatural hand or visible divine figure, geological diagram, specific geological theory, high-water waves, submerged peaks, settled ark on mountains, masts, sails, extra superstructure, modern objects, lettering, border, watermark or graphic violence.",
+  "cast": [],
+  "visible_cast": "None",
+  "subjects": [
+    {
+      "subject_id": "noahs-ark",
+      "profile": "art-direction/subjects/noahs-ark/v1.json"
+    }
+  ],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/subjects/noahs-ark/v1.json",
+      "bytes": 896,
+      "sha256": "58e63bcfaa4311420d4a794b3207da56caba4c0464bc5b27169f8993b0875870"
+    }
+  ],
+  "setting": "Closed door close exterior, onset rain at ground level; no supernatural hand.",
+  "composition": "Closed door close exterior, onset rain at ground level; no supernatural hand.",
+  "lighting": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with fine brown engraved-pen hatching on warm ivory paper, muted ochre, umber and slate-blue, natural timber and water texture, restrained storm light",
+  "mood": "storm onset",
+  "exclusions": [
+    "No person closing the door, supernatural hand or visible divine figure, geological diagram, specific geological theory, high-water waves, submerged peaks, settled ark on mountains, masts, sails, extra superstructure, modern objects, lettering, border, watermark or graphic violence."
+  ],
+  "intended_description": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with fine brown engraved-pen hatching on warm ivory paper, muted ochre, umber and slate-blue, natural timber and water texture, restrained storm light. Tight exterior crop with the now-closed side door dominating the long high-sided enclosed honey-brown timber flank of a massive ark, its close-laid longitudinal plank seams and blunt structure consistent with a low enclosed roofline wherever seen. Dense slanting rain and turbulent water at ground level show the onset, not the later high-water stage. The household is inside and unseen. No person closing the door, supernatural hand or visible divine figure, geological diagram, specific geological theory, high-water waves, submerged peaks, settled ark on mountains, masts, sails, extra superstructure, modern objects, lettering, border, watermark or graphic violence.",
+  "source_brief": {
+    "path": "production/scenes/genesis-007-v011-v016-text-v1.md",
+    "bytes": 2760,
+    "sha256": "6476a1d133b85db28e6280d62130074b9763beffd0112acad8ee89210fa9d9f3"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-007-v011-v016-text-v1.txt",
+    "bytes": 903,
+    "sha256": "6934bf154c5e9a8f0fb267d3219b533f61f5fc17499bf1d52b4fb7b42f787bf9"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "bytes": 574055,
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+    },
+    {
+      "path": "assets/paintings/genesis-07.jpg",
+      "bytes": 517850,
+      "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d"
+    },
+    {
+      "path": "assets/paintings/genesis-03.jpg",
+      "bytes": 629691,
+      "sha256": "669ce82526ad3d4dfe8dc48b6d145068f504aaeacf344d0b5121af9003ec0c91"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

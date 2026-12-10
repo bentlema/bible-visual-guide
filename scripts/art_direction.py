@@ -120,7 +120,13 @@ def validate(root):
         for subject in s.get("subjects", []):
             check_profile(root, subject["profile"], "subject_id", subject["subject_id"])
         check_fingerprint(root, s["scripture_source"], check_size=False)
-        for entry in [s["source_brief"], s["exact_approved_prompt"], s["editorial_attestation"], *s.get("editorial_references", [])]:
+        if s.get("status") == "authored_for_independent_review":
+            if s.get("editorial_attestation") or s.get("output_record"):
+                raise ValueError(f"Author input cannot attest review or output: {path}")
+            prompt_evidence = [s["candidate_prompt"], *s["profile_fingerprints"]]
+        else:
+            prompt_evidence = [s["exact_approved_prompt"], s["editorial_attestation"]]
+        for entry in [s["source_brief"], *prompt_evidence, *s.get("editorial_references", [])]:
             check_fingerprint(root, entry)
         if s.get("output_record"):
             out = read_json(repo_path(root, s["output_record"]))

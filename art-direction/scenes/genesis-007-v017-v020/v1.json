@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-007-v017-v020",
+  "production_sequence": "VBG-000012",
+  "version": 1,
+  "passage": "Genesis 7:17–20",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Distant high oblique view of the ark afloat, with uninterrupted water in every direction and no exposed land.",
+  "biblical_facts": "The waters increase, lift the ark, and prevail until the high hills and mountains are covered. The passage says fifteen cubits upward; the view cannot supply a visual depth measurement.",
+  "artistic_staging": "Very high oblique viewpoint over an immense expanse of water: a small completed ark offset from center, with a subtle trace of its movement. The ark is a long massive high-sided enclosed wooden structure with honey-brown longitudinal plank texture where visible, high blunt end and low enclosed roofline. Unbroken water surrounds the ark to every edge of the view. No exposed land anywhere, even at the farthest distance: no shoreline, ridge, summit, island, or bank. No people, diagram, masts, sails, added superstructure, modern objects, visible divine figure, lettering, border, watermark or graphic violence. Use aerial distance, not a close low-angle hull among waves.",
+  "cast": [],
+  "visible_cast": "None",
+  "subjects": [
+    {
+      "subject_id": "noahs-ark",
+      "profile": "art-direction/subjects/noahs-ark/v1.json"
+    }
+  ],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/subjects/noahs-ark/v1.json",
+      "bytes": 896,
+      "sha256": "58e63bcfaa4311420d4a794b3207da56caba4c0464bc5b27169f8993b0875870"
+    }
+  ],
+  "setting": "Distant high oblique view of the ark afloat, with uninterrupted water in every direction and no exposed land.",
+  "composition": "Distant high oblique view of the ark afloat, with uninterrupted water in every direction and no exposed land.",
+  "lighting": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with delicate brown engraved-pen marks, warm ivory paper, broad muted slate-blue and umber washes, atmospheric depth and restrained natural storm light",
+  "mood": "immensity",
+  "exclusions": [
+    "Use aerial distance, not a close low-angle hull among waves."
+  ],
+  "intended_description": "Create one horizontal 16:9 traditional transparent watercolor Bible illustration with delicate brown engraved-pen marks, warm ivory paper, broad muted slate-blue and umber washes, atmospheric depth and restrained natural storm light. Very high oblique viewpoint over an immense expanse of water: a small completed ark offset from center, with a subtle trace of its movement. The ark is a long massive high-sided enclosed wooden structure with honey-brown longitudinal plank texture where visible, high blunt end and low enclosed roofline. Unbroken water surrounds the ark to every edge of the view. No exposed land anywhere, even at the farthest distance: no shoreline, ridge, summit, island, or bank. No people, diagram, masts, sails, added superstructure, modern objects, visible divine figure, lettering, border, watermark or graphic violence. Use aerial distance, not a close low-angle hull among waves.",
+  "source_brief": {
+    "path": "production/scenes/genesis-007-v017-v020-text-v1.md",
+    "bytes": 2368,
+    "sha256": "4f4c9719cf45698bf38a36a27f405dcdc32db8bd237ac3fb615049b269b9988e"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-007-v017-v020-text-v1.txt",
+    "bytes": 907,
+    "sha256": "2896203f8164d6204dc92aaafcb3779d0e9795a245068ef64772b94a39373e6c"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-06.jpg",
+      "bytes": 574055,
+      "sha256": "dc5625b3c9b06bbc94b3eee78cd006f877ea65b7c97aab6b15ea13055ec64e46"
+    },
+    {
+      "path": "assets/paintings/genesis-07.jpg",
+      "bytes": 517850,
+      "sha256": "f7aa71839b2c7610869812bca7e37daa97ff9d66c3c3dddb4ec6bfee9d38870d"
+    },
+    {
+      "path": "assets/paintings/genesis-01.jpg",
+      "bytes": 588479,
+      "sha256": "5c7a5d0ff8be7d9fe53b1a5a7d4b621ecd2759b8c12638118cb32164c7378187"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}
