@@ -30,6 +30,18 @@ TERMINAL_PAUSES = {"parallel_test_complete", "parallel_test_needs_revision", "pa
                    "parallel_test_incident_closed"}
 CLOSED_GAPS = {"validation_rejected", "claim_cancelled"}
 STATES.update(CLOSED_GAPS)
+RETIRED = "dispatch_retired"
+STATES.add(RETIRED)
+RETIRED_SCENE = "genesis-007-v017-v020"
+RETIREMENT_BASE = "eb9475ecc801a2fc7c30a1bd4d543f920fee60a6"
+RETIRED_RUN = "test03-cont-000012-01"
+RETIREMENT_RECEIPT = "production/runs/worker-a-test03-cont-000012-01-1c4f1186-49a8-8329-a396-d489bc2ac3dd"
+RETIREMENT_PROOF = "production/runs/test03-000012-terminal-scheduler.json"
+RETIREMENT_PROOF_SHA = "129683affbdf4723cb8075c5b6bda067097f4e632c08b23ec1ae760f4fb3054c"
+RETIREMENT_PAUSE = "test03_dispatch_retired"
+RECOVERY_PAUSE = "test03_awaiting_000012_recovery"
+SLOT_FINISHED = {"generated", "accepted", "needs_revision", RETIRED}
+
 MAX_NATIVE_REFS = 5
 TEST_03 = "parallel-test-03"
 CONFLICT_HEAD = "75578acc33017a80d5c92de005d377ca68e20d53"
@@ -297,7 +309,7 @@ class Queue:
                 require(attempt.get("id") and attempt["id"] not in attempts, "Duplicate or absent attempt ID")
                 attempts.add(attempt["id"])
                 require(attempt.get("run_id") in counts, "Attempt references an unknown run")
-                require(attempt.get("status") in {"reserved", "dispatched", "saved", "needs_reconciliation", "validation_rejected"}, "Invalid attempt state")
+                require(attempt.get("status") in {"reserved", "dispatched", "saved", "needs_reconciliation", "validation_rejected", RETIRED}, "Invalid attempt state")
                 parse_time(attempt.get("reserved_at"))
                 if attempt.get("dispatch_id"):
                     require(attempt["dispatch_id"] not in dispatches, "Duplicate dispatch ID")
@@ -314,6 +326,12 @@ class Queue:
                 review = scene.get("review") or {}
                 require(review.get("decision") == "accept" and review.get("pixels_inspected") is True,
                         "Accepted scene has no recorded visual acceptance")
+        for scene in scenes:
+            if scene["status"] == RETIRED or any(a["status"] == RETIRED for a in scene["attempts"]):
+                require(scene["id"] == RETIRED_SCENE and (
+                    state.get("parallel_batch", {}).get("retired_dispatch")
+                    or any(e["batch"].get("retired_dispatch") for e in state.get("archived_batches", []))),
+                    "Retired dispatch lacks its exact audit record")
         for run in runs:
             require(type(run.get("generation_calls")) is int and run["generation_calls"] == counts[run["id"]],
                     "Run count differs from the immutable attempt ledger")
@@ -384,6 +402,9 @@ class Queue:
         baseline, budget = batch.get("baseline_calls"), batch.get("max_new_calls")
         multi = batch["id"] == TEST_03
         expected_calls, per_run = (12, 6) if multi else (2, 1)
+        retirement = batch.get("retired_dispatch")
+        if retirement is not None:
+            self.validate_retirement(state, retirement)
         correction = batch.get("correction")
         if correction is not None:
             self.validate_correction(state, correction)
@@ -493,7 +514,7 @@ class Queue:
                     require(all(attempt["run_id"] == run_id for attempt in scene["attempts"]),
                             "Attempt does not belong to the assigned worker")
                     owned_runs.setdefault(run_id, []).append(assignment)
-                if multi and scene["status"] not in {"generated", "accepted", "needs_revision"}:
+                if multi and scene["status"] not in SLOT_FINISHED:
                     earlier_unsaved = True
         if correction and correction["assignment"]["run_id"]:
             assignment = correction["assignment"]
@@ -542,12 +563,12 @@ class Queue:
             before = json.loads(git(self.root, "show", f"{event['source_commit']}:production/queue.json"))
             before_batch = before["parallel_batch"]
             previous = self.slot(before_batch, event["worker"])
-            require(before_batch["id"] == TEST_03 and before["control"]["enabled"]
+            require(before_batch["id"] == TEST_03 and self.may_resume_test03(before)
                     and before_batch.get("continuations", []) == events[:len(seen)-1]
                     and previous, "Continuation checkpoint differs")
             next_entry = next((a for a in previous if a["run_id"] is None), {})
             require(next_entry.get("id") == assignment["id"]
-                    and all(self.scene(before, a["scene_id"])["status"] in {"generated", "accepted", "needs_revision"}
+                    and all(self.scene(before, a["scene_id"])["status"] in SLOT_FINISHED
                             for a in previous if a["run_id"] is not None)
                     and not any(r["id"] == event["new_run_id"] for r in before["runs"]),
                     "Continuation checkpoint has in-flight work or is not unstarted")
@@ -1118,7 +1139,9 @@ class Queue:
         batch = state["parallel_batch"]
         require(batch["id"] == TEST_03 and batch.get("text_continuation") and "correction" not in batch
                 and state["control"]["max_generation_calls_total"] == 18 and batch["max_new_calls"] == 12
-                and (state["control"]["enabled"] or state["control"].get("stop_reason") == "parallel_test_needs_revision")
+                and (state["control"]["enabled"] or state["control"].get("stop_reason") == "parallel_test_needs_revision"
+                     or (state["control"].get("stop_reason") in {RETIREMENT_PAUSE, RECOVERY_PAUSE}
+                         and batch.get("retired_dispatch")))
                 and not any(a["batch"]["id"] == TEST_03 for a in state.get("archived_batches", [])),
                 "Expected active or review-paused, unarchived Test 03")
         prior = self.scene(state, CORRECTION_SCENE)
@@ -1292,13 +1315,79 @@ class Queue:
             scene["status"] = "pending"
             return event
 
+    def retirement_origin(self, source):
+        require(re.fullmatch(r"[0-9a-f]{40}", source), "Invalid retirement checkpoint")
+        git(self.root, "merge-base", "--is-ancestor", RETIREMENT_BASE, source)
+        git(self.root, "merge-base", "--is-ancestor", source, "HEAD")
+        before = json.loads(git(self.root, "show", source + ":production/queue.json"))
+        checkpoint = json.loads(git(self.root, "show", RETIREMENT_BASE + ":production/queue.json"))
+        prior = self.scene(before, RETIRED_SCENE)
+        require(before["control"] == checkpoint["control"] and before["parallel_batch"] == checkpoint["parallel_batch"]
+                and before["runs"] == checkpoint["runs"] and before["archived_batches"] == checkpoint["archived_batches"]
+                and prior == self.scene(checkpoint, RETIRED_SCENE)
+                and not any(s["status"] in {"claimed", "generating", "needs_reconciliation"}
+                            for s in before["scenes"] if s["id"] != RETIRED_SCENE),
+                "Expected the single paused Test 03 dispatch and its original ownership")
+        paths = [RETIREMENT_RECEIPT + suffix for suffix in ("-vbg-000012.json", ".json", "-publication-readback.json")]
+        for path in paths:
+            require(git(self.root, "rev-parse", RETIREMENT_BASE + ":" + path)
+                    == git(self.root, "hash-object", "--no-filters", path), "Worker stop evidence changed")
+        proof = fingerprint(self.root, RETIREMENT_PROOF)
+        require(proof["sha256"] == RETIREMENT_PROOF_SHA and
+                git(self.root, "rev-parse", source + ":" + RETIREMENT_PROOF)
+                == git(self.root, "hash-object", "--no-filters", RETIREMENT_PROOF),
+                "Matching terminal scheduler result must already be published")
+        require(not list((self.root / "assets/originals").glob(RETIRED_SCENE + ".*")),
+                "Possible first-dispatch original exists; stop for reconciliation")
+        return before, prior, [fingerprint(self.root, path) for path in paths] + [proof]
+
+    def retirement_evidence(self, source):
+        before, prior, receipts = self.retirement_origin(source)
+        attempt, = prior["attempts"]
+        record = {"source_commit": source, "evidence": receipts, "scene_id": RETIRED_SCENE,
+                  "run_id": RETIRED_RUN, "attempt_id": attempt["id"], "dispatch_id": attempt["dispatch_id"],
+                  "original_claim": prior["claim"], "original_stop": prior["reconciliation"],
+                  "reserved_calls_retained": 1, "worker_reported_native_calls": 0,
+                  "historical_provider_outcome": "unknown"}
+        return before, prior, record
+
+    def validate_retirement(self, state, event):
+        before, prior, record = self.retirement_evidence(event["source_commit"])
+        require(event == record and state["parallel_batch"]["id"] == TEST_03
+                and self.run(state, RETIRED_RUN) == self.run(before, RETIRED_RUN),
+                "Retired dispatch, spent reservation or batch changed")
+        historical_attempt = {**prior["attempts"][0], "status": RETIRED}
+        scene = self.scene(state, RETIRED_SCENE)
+        require(scene["attempts"] == [historical_attempt] and scene["claim"] == record["original_claim"]
+                and scene["reconciliation"] == record["original_stop"] and scene["status"] == RETIRED
+                and scene["review"] is None and not scene["artifacts"], "Retired dispatch or its evidence changed")
+
+    def retire_000012(self, expected_head):
+        with self.transaction(write=True) as state:
+            head = self.require_checkpoint(state, expected_head)
+            before, _, record = self.retirement_evidence(head)
+            require(state == before, "Local retirement source differs from the published queue")
+            require(not list((self.root / "assets/originals").glob(RETIRED_SCENE + "*")),
+                    "Another candidate original exists; reconcile before retirement")
+            state["parallel_batch"]["retired_dispatch"] = record
+            scene = self.scene(state, RETIRED_SCENE)
+            scene["status"] = scene["attempts"][0]["status"] = RETIRED
+            state["control"]["stop_reason"] = RETIREMENT_PAUSE
+            return record
+
+    @staticmethod
+    def may_resume_test03(state):
+        control = state["control"]
+        return control["enabled"] or (control.get("stop_reason") == RETIREMENT_PAUSE
+                                     and bool(state["parallel_batch"].get("retired_dispatch")))
+
     def resume_worker(self, worker, run_id, expected_head, reason):
         require(len(reason.strip()) >= 20, "Record the concrete reason for a fresh invocation")
         require(re.fullmatch(r"[A-Za-z0-9][A-Za-z0-9_.-]{0,100}", run_id or ""), "Invalid new run ID")
         with self.transaction(write=True) as state:
             head = self.require_checkpoint(state, expected_head)
             batch = state["parallel_batch"]
-            require(batch["id"] == TEST_03 and state["control"]["enabled"]
+            require(batch["id"] == TEST_03 and self.may_resume_test03(state)
                     and not any(s["status"] == "needs_reconciliation" for s in state["scenes"]),
                     "Only the active, healthy finite batch may resume unstarted work")
             correction = batch.get("correction")
@@ -1311,11 +1400,14 @@ class Queue:
             completed = [a for a in slot if a["run_id"] is not None]
             pending = next((a for a in slot if a["run_id"] is None), None)
             require(completed and pending
-                    and all(self.scene(state, a["scene_id"])["status"] in {"generated", "accepted", "needs_revision"}
+                    and all(self.scene(state, a["scene_id"])["status"] in SLOT_FINISHED
                             for a in completed), "Slot lacks safely unstarted work or already has in-flight work")
             require(not any(r["id"] == run_id for r in state["runs"]), "Use a new run ID")
             event = {"worker": worker, "assignment_id": pending["id"], "new_run_id": run_id,
                      "source_commit": head, "recorded_at": self.now(), "reason": reason}
+            if not state["control"]["enabled"]:
+                state["control"]["enabled"] = True
+                del state["control"]["stop_reason"], state["control"]["paused_at"]
             batch.setdefault("continuations", []).append(event)
             return event
 
@@ -1360,11 +1452,12 @@ class Queue:
             existing = next((run for run in state["runs"] if run["id"] == run_id), None)
             if batch["id"] == TEST_03 and previous and not is_correction:
                 last = self.scene(state, previous[-1]["scene_id"])
-                require(last["status"] in {"generated", "accepted", "needs_revision"},
+                require(last["status"] in SLOT_FINISHED,
                         "Publish the prior exact original before claiming another scene")
-                artifact = last["artifacts"][0]
-                require(fingerprint(self.root, artifact["path"], "assets")
-                        == {key: artifact[key] for key in ("path", "bytes", "sha256")}, "Prior original readback differs")
+                if last["status"] != RETIRED:
+                    artifact = last["artifacts"][0]
+                    require(fingerprint(self.root, artifact["path"], "assets")
+                            == {key: artifact[key] for key in ("path", "bytes", "sha256")}, "Prior original readback differs")
                 resumed = next((event for event in batch.get("continuations", [])
                                 if event["assignment_id"] == assignment_id), None)
                 if resumed:
@@ -1642,6 +1735,9 @@ class Queue:
             correction_pending = correction and len(self.scene(state, CORRECTION_SCENE)["artifacts"]) < 2
             if state["control"].get("mode") == "parallel_test" and not correction_pending and allowed and all(self.scene(state, item)["status"] in {"accepted", "needs_revision"} for item in allowed):
                 state["control"].update({"enabled": False, "stop_reason": "parallel_test_complete" if all(self.scene(state, item)["status"] == "accepted" for item in allowed) else "parallel_test_needs_revision", "paused_at": self.now()})
+            if (state.get("parallel_batch", {}).get("retired_dispatch") and not correction_pending
+                    and all(self.scene(state, sid)["status"] in {"accepted", "needs_revision", RETIRED} for sid in allowed)):
+                state["control"].update(enabled=False, stop_reason=RECOVERY_PAUSE, paused_at=self.now())
             return {"scene_id": scene_id, "status": scene["status"], "review": scene["review"], "production_enabled": state["control"]["enabled"]}
 
     def block(self, run_id, scene_id, reason):
@@ -1731,6 +1827,7 @@ def parser():
     commands.add_parser("activate-text-pilot").add_argument("--expected-head", required=True)
     commands.add_parser("resolve-test02").add_argument("--expected-head", required=True)
     commands.add_parser("release-test03-claim").add_argument("--expected-head", required=True)
+    commands.add_parser("retire-000012-dispatch").add_argument("--expected-head", required=True)
     command = commands.add_parser("arm-000010-correction")
     command.add_argument("--run-id", required=True)
     command.add_argument("--expected-head", required=True)
@@ -1812,6 +1909,8 @@ def main():
             output = queue.resolve_test02(arguments.expected_head)
         elif command == "release-test03-claim":
             output = queue.release_test03_claim(arguments.expected_head)
+        elif command == "retire-000012-dispatch":
+            output = queue.retire_000012(arguments.expected_head)
         elif command == "arm-000010-correction":
             output = queue.arm_correction(arguments.run_id, arguments.expected_head)
         elif command == "resume-worker":
