@@ -1,0 +1,142 @@
+{
+  "batch_id": "parallel-test-03",
+  "disposition": "workers_scheduled_once",
+  "source": "4c9619db636b0570d61d1f8a6cd58fbd014714c6",
+  "checkpoints": [
+    {
+      "transition": "gallery_recovery",
+      "commit": "50d066389060fef5137c3b2ec72b06653b2e9992",
+      "push_ci_run": 48474787528,
+      "conclusion": "success",
+      "regression_tests_passed": 34,
+      "queue_gallery_collection_checks": "passed"
+    },
+    {
+      "transition": "arm",
+      "commit": "c1360c3d07d5263886bf7c1f6f41b6facdfc1eb6",
+      "push_ci_run": 48475038947,
+      "conclusion": "success",
+      "regression_tests_passed": 34,
+      "queue_gallery_collection_checks": "passed"
+    },
+    {
+      "transition": "assign",
+      "commit": "4b911c95a1d573bdeeee4f1eaf6c35eba4d58c1b",
+      "push_ci_run": 48475295264,
+      "conclusion": "success",
+      "regression_tests_passed": 34,
+      "queue_gallery_collection_checks": "passed"
+    }
+  ],
+  "approved_input_sets_verified": 12,
+  "independent_attestations_verified": 12,
+  "budget": {
+    "historical_reservations": 6,
+    "new_calls": 12,
+    "cumulative_ceiling": 18,
+    "per_run": 6,
+    "new_claims": 0,
+    "new_attempts": 0,
+    "coordinator_image_calls": 0
+  },
+  "workers": [
+    {
+      "slot": "000004",
+      "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Boise:20261209T221000\nEND:VEVENT",
+      "scheduled_for": "2026-12-09T22:10:00-07:00",
+      "timezone": "America/Boise",
+      "status": "active",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "thread_mode": "new_chat",
+      "pre_activation_runs": [
+        "completed",
+        "completed"
+      ],
+      "saved_prompt": "Read https://github.com/bentlema/bible-visual-guide/blob/main/production/tasks/000004-worker-a.txt on live main and execute that numbered assignment for finite parallel-test-03. Start fresh, verify the exact live repository state, and obey its scope, prerequisites, stop conditions, and evidence requirements. The repository instructions govern this run. Do not create, enable or alter schedules.",
+      "assignments": [
+        {
+          "assignment_id": "94c7e84919894f64819a3490040c3112",
+          "scene_id": "genesis-007-v001-v005",
+          "sequence": "VBG-000009"
+        },
+        {
+          "assignment_id": "53ac3d620a7447478e439b0d385c28c5",
+          "scene_id": "genesis-007-v006-v010",
+          "sequence": "VBG-000010"
+        },
+        {
+          "assignment_id": "7b2c725ac63d498daf8d3805c2ea5942",
+          "scene_id": "genesis-007-v011-v016",
+          "sequence": "VBG-000011"
+        },
+        {
+          "assignment_id": "27bf68b07b8a4fc79e1a166017de605b",
+          "scene_id": "genesis-007-v017-v020",
+          "sequence": "VBG-000012"
+        },
+        {
+          "assignment_id": "84deeaf5f9e24f0ca2dc2798ec256be4",
+          "scene_id": "genesis-007-v021-v024",
+          "sequence": "VBG-000013"
+        },
+        {
+          "assignment_id": "3affe24cd43b4e36bf0612e191f35f09",
+          "scene_id": "genesis-008-v001-v005",
+          "sequence": "VBG-000014"
+        }
+      ]
+    },
+    {
+      "slot": "000005",
+      "task_id": "6b19dd04b8408190a57e7d6e2403287e",
+      "schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Boise:20261209T221000\nEND:VEVENT",
+      "scheduled_for": "2026-12-09T22:10:00-07:00",
+      "timezone": "America/Boise",
+      "status": "active",
+      "model": "gpt-6.2-sol",
+      "effort": "low",
+      "thread_mode": "new_chat",
+      "pre_activation_runs": [
+        "completed",
+        "completed",
+        "completed"
+      ],
+      "saved_prompt": "Read https://github.com/bentlema/bible-visual-guide/blob/main/production/tasks/000005-worker-b.txt on live main and execute that numbered assignment for finite parallel-test-03. Start fresh, verify the exact live repository state, and obey its scope, prerequisites, stop conditions, and evidence requirements. The repository instructions govern this run. Do not create, enable or alter schedules.",
+      "assignments": [
+        {
+          "assignment_id": "385813f1d8064556aa9d58267b0ef02d",
+          "scene_id": "genesis-008-v006-v012",
+          "sequence": "VBG-000015"
+        },
+        {
+          "assignment_id": "e52b9e3a608f4f60a94c2e0a2834cb0e",
+          "scene_id": "genesis-008-v013-v014",
+          "sequence": "VBG-000016"
+        },
+        {
+          "assignment_id": "e6881a2c4d2b4cfab6d220732d86fbe5",
+          "scene_id": "genesis-008-v015-v019",
+          "sequence": "VBG-000017"
+        },
+        {
+          "assignment_id": "2184df7f06434e71a94c31240f40692e",
+          "scene_id": "genesis-008-v020-v022",
+          "sequence": "VBG-000018"
+        },
+        {
+          "assignment_id": "49dcb8516c8f4aa0aa41c38b5a3c9481",
+          "scene_id": "genesis-009-v001-v007",
+          "sequence": "VBG-000019"
+        },
+        {
+          "assignment_id": "ecb1e8eee9bd426fb15f676b58a56483",
+          "scene_id": "genesis-009-v008-v011",
+          "sequence": "VBG-000020"
+        }
+      ]
+    }
+  ],
+  "limitations": "Scheduling verified. Actual starts, image calls, usage, output, and concurrency have yet to be observed. Reviewer activation and additional batches are outside this run."
+}
