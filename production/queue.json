@@ -13,8 +13,8 @@
     "max_generation_calls_per_day": 7,
     "daily_timezone": "America/Boise",
     "stop_after_pilot": false,
-    "stop_reason": "reconciliation_required",
-    "paused_at": "2026-12-10T02:00:44+00:00"
+    "stop_reason": "parallel_test_incident_closed",
+    "paused_at": "2026-12-10T02:40:47+00:00"
   },
   "scenes": [
     {
@@ -609,13 +609,13 @@
         "sha256": "3057c236ce137608528b94cb79cbb84ab639f64186edef6cfeba258522951fd0",
         "bytes": 1694
       },
-      "status": "needs_reconciliation",
+      "status": "validation_rejected",
       "ready_for_generation": true,
       "attempts": [
         {
           "id": "5a90b5397e6448a5acb41d8c03c6db90",
           "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a",
-          "status": "needs_reconciliation",
+          "status": "validation_rejected",
           "reserved_at": "2026-12-10T01:59:24+00:00",
           "tool": "image_gen",
           "prompt": {
@@ -687,7 +687,8 @@
         "reason": "The single native image-tool invocation returned a reference-path validation error: the exact approved input has six reference paths and the tool accepts at most five. No image or provider usage was returned. Preserve this dispatched attempt and its reserved budget; do not retry.",
         "recorded_at": "2026-12-10T02:00:44+00:00",
         "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a"
-      }
+      },
+      "coverage_gap": "deferred_recovery_no_artwork"
     },
     {
       "id": "genesis-006-v018-v022",
@@ -714,7 +715,7 @@
         "assets/originals/genesis-006-v005-v008.png",
         "assets/originals/genesis-006-v009-v012.png"
       ],
-      "status": "claimed",
+      "status": "claim_cancelled",
       "ready_for_generation": true,
       "attempts": [],
       "artifacts": [],
@@ -725,7 +726,8 @@
         "assignment_id": "5f3c7036a8844d30bf47ce12474003b6",
         "claimed_at": "2026-12-10T02:00:34+00:00",
         "assignment_publication_commit": "2b0f2db4ac2e74c03117b58f0601b233ca96d9c4"
-      }
+      },
+      "coverage_gap": "deferred_recovery_no_artwork"
     }
   ],
   "runs": [
@@ -864,7 +866,52 @@
       }
     },
     "armed_from": "937a49db7386c3fedd536787bd215e1100d81ae4",
-    "armed_at": "2026-12-10T01:42:43+00:00"
+    "armed_at": "2026-12-10T01:42:43+00:00",
+    "incident_closure": {
+      "source_commit": "5741a36484f824253384e7ecb0efe824e9f1fbab",
+      "incident_commit": "cd7bbe110e30ebe7fdb7e0e62e6fe7404dc75f44",
+      "closed_at": "2026-12-10T02:40:47+00:00",
+      "evidence": [
+        {
+          "path": "production/runs/worker-a-21381f2d-52ec-8323-a80f-344e038b014a.json",
+          "sha256": "a41872779bf876f26732298c70b93aa997088113659a76c518263dbe589b5fb0",
+          "bytes": 9283
+        },
+        {
+          "path": "production/runs/worker-b-0ca143fb-0b87-499a-ba8e-02041ca190dd.json",
+          "sha256": "d00dd2405405ce82a8d37b1bd3e83c0d5dea1d88be76544e7ebe3eedfc84a3f2",
+          "bytes": 4558
+        },
+        {
+          "path": "production/runs/parallel-test-02-scheduler-completion.json",
+          "sha256": "fc5be655d6132dc46d29488d7ef0b4a3469c143773635b36c903f79dd2c6ab16",
+          "bytes": 802
+        }
+      ],
+      "outcomes": [
+        {
+          "scene_id": "genesis-006-v013-v017",
+          "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a",
+          "scheduler_run_id": "21381f2d-52ec-8323-a80f-344e038b014a",
+          "prior_scene_state": "needs_reconciliation",
+          "new_scene_state": "validation_rejected",
+          "reserved_calls_retained": 1,
+          "attempt_id": "5a90b5397e6448a5acb41d8c03c6db90",
+          "dispatch_id": "570568cb181d45eebc4ce821de5f29d6",
+          "prior_attempt_state": "needs_reconciliation",
+          "new_attempt_state": "validation_rejected"
+        },
+        {
+          "scene_id": "genesis-006-v018-v022",
+          "run_id": "worker-b-0ca143fb-0b87-499a-ba8e-02041ca190dd",
+          "scheduler_run_id": "61a129e1-c9e4-832a-8681-cd67c4dba9bf",
+          "prior_scene_state": "claimed",
+          "new_scene_state": "claim_cancelled",
+          "reserved_calls_retained": 0
+        }
+      ],
+      "budget_refunded": false
+    }
   },
   "archived_batches": [
     {
