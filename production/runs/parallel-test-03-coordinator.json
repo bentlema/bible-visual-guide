@@ -1,0 +1,302 @@
+{
+  "batch": "parallel-test-03",
+  "scope": "Owner-authorized finite engineering/editorial preparation",
+  "reported_at_utc": "2026-12-10T02:43:07.548Z",
+  "result": "prepared_and_published_disabled_pending_independent_editorial_review",
+  "native_image_calls": 0,
+  "published_checkpoints": {
+    "incident": {
+      "commit": "cd7bbe110e30ebe7fdb7e0e62e6fe7404dc75f44",
+      "workflow_run_id": 48453160844,
+      "ci": "success"
+    },
+    "engineering_preparation": {
+      "commit": "5741a36484f824253384e7ecb0efe824e9f1fbab",
+      "tree": "c71ea8ab0179835117fcb8a70f6f6d18857ec391",
+      "parent": "cd7bbe110e30ebe7fdb7e0e62e6fe7404dc75f44",
+      "paths": 39,
+      "workflow_run_id": 48458327969,
+      "ci": "success"
+    },
+    "terminal_closure": {
+      "commit": "62406cfcf8cefa0aa6ba0c97cd5744dc316aa113",
+      "tree": "29302f297f4ccfa3e0b614cf91ecca32d8897a7a",
+      "parent": "5741a36484f824253384e7ecb0efe824e9f1fbab",
+      "paths": 1,
+      "workflow_run_id": 48458441447,
+      "ci": "success"
+    },
+    "archive_and_verified_preparation": {
+      "commit": "f76a967ed24eafee4eddfd7fb364a0823c46ec5f",
+      "tree": "91d50a135a62f4a84ba3957919787885e52b5608",
+      "parent": "62406cfcf8cefa0aa6ba0c97cd5744dc316aa113",
+      "paths": 1,
+      "workflow_run_id": 48458513176,
+      "ci": "success"
+    }
+  },
+  "incident": {
+    "confirmed_cause": "Six approved reference paths exceeded the native tool limit of five.",
+    "tool_invoked_at_utc": "2026-12-10T02:00:14.188Z",
+    "tool_rejected_at_utc": "2026-12-10T02:00:14.190Z",
+    "provider_request_id": null,
+    "provider_render_observed": null,
+    "billable_usage_observed": null,
+    "returned_original": null,
+    "valid_cross_worker_request_overlap_seconds": null,
+    "scheduler_overlap_seconds": 176.499566,
+    "closure": {
+      "source_commit": "5741a36484f824253384e7ecb0efe824e9f1fbab",
+      "incident_commit": "cd7bbe110e30ebe7fdb7e0e62e6fe7404dc75f44",
+      "closed_at": "2026-12-10T02:40:47+00:00",
+      "evidence": [
+        {
+          "path": "production/runs/worker-a-21381f2d-52ec-8323-a80f-344e038b014a.json",
+          "sha256": "a41872779bf876f26732298c70b93aa997088113659a76c518263dbe589b5fb0",
+          "bytes": 9283
+        },
+        {
+          "path": "production/runs/worker-b-0ca143fb-0b87-499a-ba8e-02041ca190dd.json",
+          "sha256": "d00dd2405405ce82a8d37b1bd3e83c0d5dea1d88be76544e7ebe3eedfc84a3f2",
+          "bytes": 4558
+        },
+        {
+          "path": "production/runs/parallel-test-02-scheduler-completion.json",
+          "sha256": "fc5be655d6132dc46d29488d7ef0b4a3469c143773635b36c903f79dd2c6ab16",
+          "bytes": 802
+        }
+      ],
+      "outcomes": [
+        {
+          "scene_id": "genesis-006-v013-v017",
+          "run_id": "worker-a-21381f2d-52ec-8323-a80f-344e038b014a",
+          "scheduler_run_id": "21381f2d-52ec-8323-a80f-344e038b014a",
+          "prior_scene_state": "needs_reconciliation",
+          "new_scene_state": "validation_rejected",
+          "reserved_calls_retained": 1,
+          "attempt_id": "5a90b5397e6448a5acb41d8c03c6db90",
+          "dispatch_id": "570568cb181d45eebc4ce821de5f29d6",
+          "prior_attempt_state": "needs_reconciliation",
+          "new_attempt_state": "validation_rejected"
+        },
+        {
+          "scene_id": "genesis-006-v018-v022",
+          "run_id": "worker-b-0ca143fb-0b87-499a-ba8e-02041ca190dd",
+          "scheduler_run_id": "61a129e1-c9e4-832a-8681-cd67c4dba9bf",
+          "prior_scene_state": "claimed",
+          "new_scene_state": "claim_cancelled",
+          "reserved_calls_retained": 0
+        }
+      ],
+      "budget_refunded": false
+    },
+    "archived_batches": [
+      "parallel-test-01",
+      "parallel-test-02"
+    ],
+    "deferred_art_coverage": [
+      "VBG-000007",
+      "VBG-000008"
+    ],
+    "still_blocked": "VBG-000004"
+  },
+  "published_control": {
+    "enabled": false,
+    "mode": "parallel_test",
+    "allowed_scene_ids": [
+      "genesis-006-v013-v017",
+      "genesis-006-v018-v022"
+    ],
+    "max_generation_calls_total": 7,
+    "max_generation_calls_per_run": 1,
+    "max_generation_calls_per_day": 7,
+    "daily_timezone": "America/Boise",
+    "stop_after_pilot": false,
+    "stop_reason": "parallel_test_incident_closed",
+    "paused_at": "2026-12-10T02:40:47+00:00"
+  },
+  "budgets": {
+    "prior_reserved_calls": 6,
+    "prior_saved_originals": 5,
+    "prior_validation_rejected_reservations": 1,
+    "unused_test_02_calls_at_archival": 1,
+    "new_test_03_calls_max": 12,
+    "maximum_calls_per_slot": 6,
+    "maximum_calls_per_run": 6,
+    "proposed_lifetime_max": 18,
+    "proposed_daily_max": 18,
+    "daily_timezone": "America/Boise"
+  },
+  "engineering": {
+    "schema_version": 1,
+    "new_cli": [
+      "resolve-test02",
+      "check-plan",
+      "resume-worker",
+      "finish-partial"
+    ],
+    "extended_cli": [
+      "rollover",
+      "arm-batch",
+      "close-batch",
+      "assign-workers",
+      "claim-worker",
+      "begin",
+      "authorize",
+      "verify-dispatch",
+      "receipt",
+      "validate"
+    ],
+    "controls": [
+      "Exact published-head incident and archive transitions",
+      "Exact approved reference set and runtime preflight",
+      "Two ordered six-scene slot lists with a single in-flight transaction per slot",
+      "Published exact original readback before slot advancement",
+      "Fresh resume IDs for untouched assignments from an audited live checkpoint",
+      "Independent review and explicit terminal closure"
+    ],
+    "github_publication": "Expected-head non-force updates; exact blob/tree identities verified and full history fetched",
+    "independent_clones_and_overlap": "Synthetic Git regressions exercise stale heads, overlapping healthy dispatches and safe result bookkeeping. Native request overlap has yet to be measured."
+  },
+  "verification": {
+    "published_source": "f76a967ed24eafee4eddfd7fb364a0823c46ec5f",
+    "local_unittest_passed": 34,
+    "queue_validation": "passed",
+    "draft_plan_validation": "passed",
+    "offline_gallery_check": "passed",
+    "collection_verification": "passed",
+    "verbatim_kjv_pce_blocks_verified": 12,
+    "pce_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "existing_assets_source_and_gallery_byte_identity": "Git diff against incident is empty for assets, source and index.html",
+    "preparation_workflow_note": "A CI run for this receipt's own commit occurs after publication; the tested engineering and archive tree is pinned above."
+  },
+  "editorial": {
+    "status": "pending_independent_review",
+    "draft_plan": "production/editorial/parallel-test-03-draft.json",
+    "draft_plan_sha256": "53addf1b52a706eadf50dbf42b88bd6b052c4a597b5c66c4bbf7ecf40e5fc821",
+    "approved_attestations": 0,
+    "scenes": [
+      {
+        "worker": "000004",
+        "sequence": "VBG-000009",
+        "scene_id": "genesis-007-v001-v005",
+        "passage": "Genesis 7:1–5",
+        "references": 4
+      },
+      {
+        "worker": "000004",
+        "sequence": "VBG-000010",
+        "scene_id": "genesis-007-v006-v010",
+        "passage": "Genesis 7:6–10",
+        "references": 3
+      },
+      {
+        "worker": "000004",
+        "sequence": "VBG-000011",
+        "scene_id": "genesis-007-v011-v016",
+        "passage": "Genesis 7:11–16",
+        "references": 3
+      },
+      {
+        "worker": "000004",
+        "sequence": "VBG-000012",
+        "scene_id": "genesis-007-v017-v020",
+        "passage": "Genesis 7:17–20",
+        "references": 3
+      },
+      {
+        "worker": "000004",
+        "sequence": "VBG-000013",
+        "scene_id": "genesis-007-v021-v024",
+        "passage": "Genesis 7:21–24",
+        "references": 4
+      },
+      {
+        "worker": "000004",
+        "sequence": "VBG-000014",
+        "scene_id": "genesis-008-v001-v005",
+        "passage": "Genesis 8:1–5",
+        "references": 3
+      },
+      {
+        "worker": "000005",
+        "sequence": "VBG-000015",
+        "scene_id": "genesis-008-v006-v012",
+        "passage": "Genesis 8:6–12",
+        "references": 4
+      },
+      {
+        "worker": "000005",
+        "sequence": "VBG-000016",
+        "scene_id": "genesis-008-v013-v014",
+        "passage": "Genesis 8:13–14",
+        "references": 4
+      },
+      {
+        "worker": "000005",
+        "sequence": "VBG-000017",
+        "scene_id": "genesis-008-v015-v019",
+        "passage": "Genesis 8:15–19",
+        "references": 4
+      },
+      {
+        "worker": "000005",
+        "sequence": "VBG-000018",
+        "scene_id": "genesis-008-v020-v022",
+        "passage": "Genesis 8:20–22",
+        "references": 4
+      },
+      {
+        "worker": "000005",
+        "sequence": "VBG-000019",
+        "scene_id": "genesis-009-v001-v007",
+        "passage": "Genesis 9:1–7",
+        "references": 4
+      },
+      {
+        "worker": "000005",
+        "sequence": "VBG-000020",
+        "scene_id": "genesis-009-v008-v011",
+        "passage": "Genesis 9:8–11",
+        "references": 4
+      }
+    ]
+  },
+  "existing_assignments": [
+    {
+      "title": "000005 - Visual Bible - Worker B",
+      "enabled": false,
+      "thread_mode": "new_chat",
+      "schedule_status": "paused",
+      "pinned_assignment": "https://github.com/bentlema/bible-visual-guide/blob/main/production/tasks/000005-worker-b.txt",
+      "prompt_uses_test03": true
+    },
+    {
+      "title": "000004 - Visual Bible - Worker A",
+      "enabled": false,
+      "thread_mode": "new_chat",
+      "schedule_status": "paused",
+      "pinned_assignment": "https://github.com/bentlema/bible-visual-guide/blob/main/production/tasks/000004-worker-a.txt",
+      "prompt_uses_test03": true
+    },
+    {
+      "title": "000006 - Visual Bible - Reviewer",
+      "enabled": false,
+      "thread_mode": "new_chat",
+      "schedule_status": "paused",
+      "pinned_assignment": "https://github.com/bentlema/bible-visual-guide/blob/main/production/tasks/000006-reviewer.txt",
+      "prompt_uses_test03": true
+    }
+  ],
+  "next_steps": [
+    "In the foreground, start the existing reviewer in editorial mode and obtain independently verified ready attestations for all 12 scenes.",
+    "Publish the approved plan and verify its push CI and exact live tree.",
+    "Run the published rollover command for Test 03 using the exact archived predecessor and approved plan. Publish and verify the resulting disabled head.",
+    "From exact live main and after verification, explicitly arm and publish, then assign and publish both six-scene slots.",
+    "Launch the two existing workers together, require per-scene preflight and readback, then independently review originals and close the finite test."
+  ],
+  "blockers_to_arming": [
+    "Twelve independent editorial attestations and the published approved plan are pending."
+  ],
+  "operational_limits": "Throughput at 100 or 300 published images/day and provider rendering overlap remain unverified."
+}
