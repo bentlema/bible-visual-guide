@@ -33,6 +33,8 @@ STATES.update(CLOSED_GAPS)
 MAX_NATIVE_REFS = 5
 TEST_03 = "parallel-test-03"
 PHASE_4 = "phase-4-genesis-48"
+FINAL_52 = "genesis-100-final-52"
+CAPACITY_BATCHES = {PHASE_4: 48, FINAL_52: 52}
 CONFLICT_HEAD = "75578acc33017a80d5c92de005d377ca68e20d53"
 RELEASE_RUN = "worker-b-4509f3b4dd7b43829cb42538e6db4c0d"
 SCHEDULER_PROOF = "production/runs/parallel-test-03-conflict-evidence.json"
@@ -350,7 +352,7 @@ class Queue:
         attempts = [attempt for scene in state["scenes"] for attempt in scene["attempts"]]
         total = len(attempts)
         daily = sum(parse_time(attempt.get("authorized_at", attempt["reserved_at"])).astimezone(zone).date() == today for attempt in attempts)
-        if state.get("parallel_batch", {}).get("id") == PHASE_4:
+        if state.get("parallel_batch", {}).get("id") in CAPACITY_BATCHES:
             daily = sum(any(parse_time(a[k]).astimezone(zone).date() == today
                             for k in ("reserved_at", "authorized_at") if k in a) for a in attempts)
         per_run = sum(attempt["run_id"] == run_id for attempt in attempts)
@@ -366,7 +368,7 @@ class Queue:
         assigned = batch["assignments"].get(worker)
         if assigned is None:
             return []
-        return assigned if batch["id"] in {TEST_03, PHASE_4} else [assigned]
+        return assigned if batch["id"] in {TEST_03, *CAPACITY_BATCHES} else [assigned]
 
     def assignments(self, batch):
         return [a for worker in batch["workers"] for a in self.slot(batch, worker)]
@@ -388,9 +390,10 @@ class Queue:
         baseline, budget = batch.get("baseline_calls"), batch.get("max_new_calls")
         multi = batch["id"] == TEST_03
         expected_calls, per_run = (12, 6) if multi else (2, 1)
-        phase4 = batch["id"] == PHASE_4
+        phase4 = batch["id"] in CAPACITY_BATCHES
         if phase4:
-            expected_calls, per_run = 48, 1
+            expected_calls = CAPACITY_BATCHES[batch["id"]]
+            per_run = control["max_generation_calls_per_run"]
             from phase4_preflight import validate_active
             validate_active(self, state)
         correction = batch.get("correction")
@@ -860,7 +863,7 @@ class Queue:
                 require(prior_batch == "parallel-test-02" and state["parallel_batch"].get("incident_closure"),
                         "Test 03 requires terminal Test 02 incident closure")
             else:
-                require(prior_batch not in {"parallel-test-02", TEST_03, PHASE_4}, "No other successor batch has been authorized")
+                require(prior_batch not in {"parallel-test-02", TEST_03, *CAPACITY_BATCHES}, "No other successor batch has been authorized")
             prepared = self.prepare_scenes(state, batch_id, plan_file, reviewed=True)
             budget = len(prepared)
             if not archives or archives[-1]["batch"]["id"] != prior_batch:
@@ -891,11 +894,11 @@ class Queue:
             for sid in control["allowed_scene_ids"]:
                 scene = self.scene(state, sid)
                 require(self.parallel_ready(state, scene), "Scene is not ready")
-                if batch_id != PHASE_4:
+                if batch_id not in CAPACITY_BATCHES:
                     self.check_editorial(scene)
                     self.reference_cap(scene)
             limits = self.limits(state)
-            needed_today = 1 if batch_id == PHASE_4 else batch["max_new_calls"]
+            needed_today = 1 if batch_id in CAPACITY_BATCHES else batch["max_new_calls"]
             require(limits["remaining_total"] >= batch["max_new_calls"] and limits["remaining_today"] >= needed_today,
                     "Full finite batch allowance must be available")
             control["enabled"] = True
@@ -939,12 +942,12 @@ class Queue:
             # Unspent assignments also occupy a slot; don't over-assign against remaining budget.
             held = sum(not self.scene(state, a["scene_id"])["attempts"] for a in self.assignments(batch))
             available = max(0, min(limits["remaining_total"], limits["remaining_today"]) - held)
-            if batch["id"] == PHASE_4:
+            if batch["id"] in CAPACITY_BATCHES:
                 if assignments:
                     return {"created": {}, "assignments": assignments, "source_commit": published}
                 require(len(candidates) == batch["max_new_calls"] and available > 0, "Phase 4 is not assignable")
                 for index, worker in enumerate(WORKERS):
-                    assignments[worker] = [dict(id=uuid.uuid4().hex, batch_id=PHASE_4, scene_id=s["id"],
+                    assignments[worker] = [dict(id=uuid.uuid4().hex, batch_id=batch["id"], scene_id=s["id"],
                                                 run_id=None, assigned_at=self.now(), source_commit=published)
                                            for s in candidates[index::2]]
                 return {"created": assignments, "assignments": assignments, "source_commit": published}
@@ -1245,7 +1248,7 @@ class Queue:
             require(probe.read() == b"original", "Original staging readback failed")
 
     def worker_preflight(self, state, scene, capability_file):
-        if state["parallel_batch"]["id"] == PHASE_4:
+        if state["parallel_batch"]["id"] in CAPACITY_BATCHES:
             return self.text_preflight(scene, capability_file, phase4=True)
         if "text_only_pilot" in state["parallel_batch"]:
             batch = state["parallel_batch"]
@@ -1325,7 +1328,7 @@ class Queue:
         with self.transaction(write=True) as state:
             head = self.require_checkpoint(state, expected_head)
             batch = state["parallel_batch"]
-            require(batch["id"] in {TEST_03, PHASE_4} and state["control"]["enabled"]
+            require(batch["id"] in {TEST_03, *CAPACITY_BATCHES} and state["control"]["enabled"]
                     and not any(s["status"] == "needs_reconciliation" for s in state["scenes"]),
                     "Only the active, healthy finite batch may resume unstarted work")
             correction = batch.get("correction")
@@ -1385,7 +1388,7 @@ class Queue:
             require(is_correction or self.parallel_ready(state, scene), "Assigned scene is no longer ready")
             previous = [entry for entry in slot if entry["run_id"] is not None]
             existing = next((run for run in state["runs"] if run["id"] == run_id), None)
-            if batch["id"] in {TEST_03, PHASE_4} and previous and not is_correction:
+            if batch["id"] in {TEST_03, *CAPACITY_BATCHES} and previous and not is_correction:
                 last = self.scene(state, previous[-1]["scene_id"])
                 require(last["status"] in {"generated", "accepted", "needs_revision"},
                         "Publish the prior exact original before claiming another scene")
@@ -1543,7 +1546,7 @@ class Queue:
                        "claim_publication_commit": published, "usage": {"status": "unavailable", "value": None}}
             if pilot:
                 attempt.update(request_mode="new_text_only_v1", editorial_review=(extension or pilot)["reviews"][scene_id])
-            if state.get("parallel_batch", {}).get("id") == PHASE_4:
+            if state.get("parallel_batch", {}).get("id") in CAPACITY_BATCHES:
                 attempt.update(request_mode="new_text_only_v1", editorial_review=scene["editorial_review"],
                                inputs=[fingerprint(self.root, scene["brief_path"]), scene["scene_spec"]])
             if pilot and is_correction:
@@ -1652,7 +1655,7 @@ class Queue:
             scene = self.scene(state, scene_id)
             require(scene["status"] == "generated", "Only an unreviewed, saved image may be reviewed")
             require(reviewer != scene["attempts"][-1]["run_id"], "Use an independent reviewer identity")
-            if state.get("parallel_batch", {}).get("id") == PHASE_4:
+            if state.get("parallel_batch", {}).get("id") in CAPACITY_BATCHES:
                 require(re.fullmatch(r"000006/[^/\s]+", reviewer), "Phase 4 requires its independent visual reviewer")
             if len(scene["artifacts"]) == 2 and scene_id == CORRECTION_SCENE:
                 require(not git(self.root, "ls-tree", "HEAD", "--", CORRECTION_NOTES),
@@ -1726,7 +1729,7 @@ class Queue:
         with self.transaction() as state:
             run = self.run(state, run_id)
             scenes = [self.scene(state, item) for item in run["scene_ids"]]
-            if run.get("batch_id") in {TEST_03, PHASE_4}:
+            if run.get("batch_id") in {TEST_03, *CAPACITY_BATCHES}:
                 batch = state["parallel_batch"]
                 limits = self.limits(state, run_id)
                 accounting = {"run_reserved": run["generation_calls"],

@@ -13,12 +13,22 @@ class Phase4BudgetTests(unittest.TestCase):
         self.now = "2026-12-10T23:59:00-07:00"
 
     def test_day_limit_is_inclusive_and_lower_platform_limit_wins(self):
-        for platform, expected in [(100, 35), (48, 35), (20, 7), (12, 0), (0, 0)]:
+        for platform, expected in [(None, 54), (100, 54), (48, 35), (20, 7), (12, 0), (0, 0)]:
             with self.subTest(platform=platform):
                 result = planned_limits(self.earlier + self.today, self.now, platform)
                 self.assertEqual(result["available_today"], expected)
                 self.assertEqual(result["max_generation_calls_total"], 67)
                 self.assertEqual(result["max_generation_calls_per_run"], 1)
+
+    def test_full_test_counts_each_tranche_once(self):
+        from phase4_preflight import FINAL_52, PHASE_4, TEST_03, next_batch
+        attempts = self.earlier + self.today
+        first = planned_limits(attempts, self.now, None, next_batch(TEST_03))
+        second = planned_limits(attempts + self.today[:1] * 48, self.now, None, next_batch(PHASE_4))
+        self.assertEqual((first["max_new_calls"], second["max_new_calls"]), (48, 52))
+        self.assertEqual(second["max_generation_calls_total"], len(attempts) + 100)
+        with self.assertRaises(QueueError):
+            next_batch(FINAL_52)
 
     def test_reservation_spanning_midnight_protects_both_days(self):
         self.today[0]["authorized_at"] = "2026-12-11T07:01:00Z"
@@ -27,8 +37,8 @@ class Phase4BudgetTests(unittest.TestCase):
         tomorrow = "2026-12-11T00:02:00-07:00"
         self.assertEqual(planned_limits(attempts, tomorrow, 48)["earlier_calls_on_day"], 1)
 
-    def test_wrong_baseline_and_invalid_limits_fail(self):
-        for rows, cap in [(self.earlier, 48), (self.earlier + self.today, -1), (self.earlier + self.today, True)]:
+    def test_invalid_limits_fail(self):
+        for rows, cap in [(self.earlier + self.today, -1), (self.earlier + self.today, True)]:
             with self.assertRaises(QueueError):
                 planned_limits(rows, self.now, cap)
 

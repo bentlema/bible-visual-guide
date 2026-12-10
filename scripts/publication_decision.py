@@ -17,7 +17,7 @@ def git(root, *args):
 def projection(root, commit, scene, worker):
     state = json.loads(git(root, "show", commit + ":production/queue.json"))
     batch = state["parallel_batch"]
-    if batch["id"] not in {"parallel-test-03", "phase-4-genesis-48"}:
+    if batch["id"] not in {"parallel-test-03", "phase-4-genesis-48", "genesis-100-final-52"}:
         raise ValueError("Wrong batch")
     return (state["control"], batch["assignments"][worker], batch.get("correction") if worker == "000004" else None,
             [r for r in state["runs"] if r.get("worker") == worker],

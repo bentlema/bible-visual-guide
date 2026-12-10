@@ -7,7 +7,8 @@ from datetime import datetime
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
-from queue import (CONTINUATION_SCENES, PHASE_4, TEST_03, WORKERS, Queue, QueueError, fingerprint, git,
+from capacity_likenesses import ROSTER, verify_likenesses
+from queue import (CAPACITY_BATCHES, CONTINUATION_SCENES, FINAL_52, PHASE_4, TEST_03, WORKERS, Queue, QueueError, fingerprint, git,
                    parse_time, require, strict_json, within)
 
 MANIFEST = "production/manifests/phase4-genesis-48-v1.json"
@@ -18,31 +19,39 @@ CORRECTION = "genesis-007-v006-v010"
 BOISE = ZoneInfo("America/Boise")
 
 
-def planned_limits(attempts, observed_at, platform_day_cap):
-    require(type(platform_day_cap) is int and platform_day_cap >= 0,
+def next_batch(prior):
+    require(prior in {TEST_03, PHASE_4}, "The finite 100-image test has no further tranche")
+    return PHASE_4 if prior == TEST_03 else FINAL_52
+
+
+def planned_limits(attempts, observed_at, platform_day_cap, tranche=PHASE_4, calls_per_run=1):
+    require(type(calls_per_run) is int and 1 <= calls_per_run <= 3, "Supported worker width is one to three")
+    require(platform_day_cap is None or (type(platform_day_cap) is int and platform_day_cap >= 0),
             "Platform day allowance must be a nonnegative integer")
-    require(len(attempts) == 19, "Rollover requires the confirmed 19-reservation baseline")
+    budget = CAPACITY_BATCHES[tranche]
+    total = len(attempts) + budget
     day = parse_time(observed_at).astimezone(BOISE).date()
     # If a reservation and dispatch straddle midnight, protect both Boise dates.
     used_today = sum(any(parse_time(a[k]).astimezone(BOISE).date() == day
                          for k in ("reserved_at", "authorized_at") if k in a) for a in attempts)
-    daily = min(48, platform_day_cap)
-    return {"baseline_calls": 19, "max_new_calls": 48, "max_generation_calls_total": 67,
+    daily = total if platform_day_cap is None else min(total, platform_day_cap)
+    return {"baseline_calls": len(attempts), "max_new_calls": budget, "max_generation_calls_total": total,
             "max_generation_calls_per_day": daily, "daily_timezone": "America/Boise",
-            "max_generation_calls_per_run": 1, "boise_day": day.isoformat(),
+            "max_generation_calls_per_run": calls_per_run, "boise_day": day.isoformat(),
             "earlier_calls_on_day": used_today, "available_today": max(0, daily - used_today)}
 
 
-def check_manifest(root, state, review_file):
-    manifest_print = fingerprint(root, MANIFEST)
+def check_manifest(root, state, review_file, tranche=PHASE_4):
     review_path, _ = within(root, review_file, "production/editorial")
     review = strict_json(review_path)
+    path = review["manifest"]["path"]
+    manifest_print = fingerprint(root, path, "production/manifests")
     require(review.get("manifest") == manifest_print and review.get("decision") == "ready"
             and isinstance(review.get("author"), str) and review["author"].strip()
             and isinstance(review.get("reviewer"), str) and review["reviewer"].strip()
             and review["reviewer"].strip().casefold() != review["author"].strip().casefold(),
             "An independent reviewer must attest the exact manifest bytes")
-    source = strict_json(root / MANIFEST)
+    source = strict_json(root / path)
     rows = source["scenes"]
     # These catalogs contain historical imports, not the evolving worker queue.
     # A changed catalog needs only a targeted independent overlap assessment.
@@ -51,12 +60,12 @@ def check_manifest(root, state, review_file):
             current = fingerprint(root, item["path"])
             require(current == item or current in review.get("reconciled_coverage_catalogs", []),
                     "Changed artwork coverage requires a targeted duplicate check")
-    require(len(rows) == 48, "Exactly 48 finite candidates required")
+    require(len(rows) == CAPACITY_BATCHES[tranche], "Wrong finite tranche size")
     occupied = {s["id"] for s in state["scenes"]}
     sequences = {s["production_sequence"] for s in state["scenes"]}
     catalog = {s["id"]: s for s in strict_json(root / "catalog/genesis-scene-plan.json")["scenes"]}
     previous = (0, 0)
-    for n, row in enumerate(rows, 21):
+    for n, row in enumerate(rows, 21 if tranche == PHASE_4 else 69):
         sid = row["id"]
         plan = catalog.get(sid, {})
         require(sid not in occupied and plan.get("status") == "not_queued",
@@ -73,7 +82,7 @@ def check_manifest(root, state, review_file):
     return manifest_print
 
 
-def receipt_pair(root, scene, attempt, original):
+def receipt_pair(root, scene, attempt, original, owned_run):
     """Match the published scene and run receipts without relying on next-occurrence times."""
     rows = []
     for path in (root / "production/runs").glob("*.json"):
@@ -92,8 +101,10 @@ def receipt_pair(root, scene, attempt, original):
     for path, receipt in rows:
         if f"-{scene['production_sequence'].lower()}" not in path.stem:
             run = receipt.get("run") or (receipt.get("queue_cli_receipt") or {}).get("run")
-            require(run and run["id"] == attempt["run_id"] and run["generation_calls"] == 1
-                    and run["scene_ids"] == [scene["id"]], "Worker run receipt differs")
+            # Each scene has a receipt pair with the run snapshot taken at this save.
+            end = owned_run["scene_ids"].index(scene["id"]) + 1
+            require(run and run["id"] == attempt["run_id"] and run["generation_calls"] == end
+                    and run["scene_ids"] == owned_run["scene_ids"][:end], "Worker run receipt differs")
             return next(iter(scheduler_ids)), {
                 "original": {k: original[k] for k in ("path", "bytes", "sha256")},
                 "receipts": sorted((fingerprint(root, p, "production/runs") for p, _ in rows),
@@ -107,38 +118,45 @@ def proposed_controls(root, review_file, platform_day_cap, now):
         return closed_evidence(queue, state, review_file, platform_day_cap, now)
 
 
-def closed_evidence(queue, state, review_file, platform_day_cap, now):
+def closed_evidence(queue, state, review_file, platform_day_cap, now, calls_per_run=1):
     root = queue.root
+    likeness_review = verify_likenesses(root)
     batch = state["parallel_batch"]
-    require(batch["id"] == TEST_03 and state["control"].get("stop_reason") == "parallel_test_complete",
-            "Test 03 has not closed with all paintings accepted")
+    tranche = next_batch(batch["id"])
+    require(state["control"].get("stop_reason") in {"parallel_test_complete", "parallel_test_needs_revision"},
+            "The previous worker assignments must be terminal with their outcomes recorded")
     queue.terminal_batch(state)
     require(any(a["batch"] == batch and a["control"] == state["control"]
-                for a in state.get("archived_batches", [])), "Test 03 closure archive is missing")
+                for a in state.get("archived_batches", [])), "Predecessor archive is missing")
     scheduler_ids = {}
     outputs = {}
-    for sid in CONTINUATION_SCENES:
+    owners = {}
+    previous = CONTINUATION_SCENES if tranche == PHASE_4 else state["control"]["allowed_scene_ids"]
+    for sid in previous:
         scene = queue.scene(state, sid)
         count = 2 if sid == CORRECTION else 1
-        require(scene["status"] == "accepted" and len(scene["artifacts"]) == len(scene["attempts"]) == count,
-                f"Missing accepted original or unexpected attempt count: {sid}")
+        require(scene["status"] in {"accepted", "needs_revision"} and len(scene["artifacts"]) == len(scene["attempts"]) == count,
+                f"Missing reviewed original or unexpected attempt count: {sid}")
         for attempt, artifact in zip(scene["attempts"], scene["artifacts"]):
             actual = fingerprint(root, artifact["path"], "assets/originals")
             require(all(actual[k] == artifact[k] for k in actual)
                     and attempt["id"] == artifact["attempt_id"] and attempt["status"] == "saved",
                     f"Saved artifact differs: {sid}")
-            scheduler_id, saved_evidence = receipt_pair(root, scene, attempt, artifact)
-            outputs[scheduler_id] = saved_evidence
-            require(scheduler_id not in scheduler_ids, "Scheduler invocation reused")
-            scheduler_ids[scheduler_id] = queue.run(state, attempt["run_id"])["worker"]
+            owned_run = queue.run(state, attempt["run_id"])
+            scheduler_id, saved_evidence = receipt_pair(root, scene, attempt, artifact, owned_run)
+            require(owners.setdefault(scheduler_id, owned_run["id"]) == owned_run["id"],
+                    "Scheduler occurrence does not match queue invocation")
+            outputs[attempt["id"]] = saved_evidence
+            scheduler_ids[scheduler_id] = owned_run["worker"]
         review = scene["review"]
         require(review["image_sha256"] == actual["sha256"] and review["pixels_inspected"]
                 and review["reviewer"].split("/")[0] == "000006", f"Missing reviewer acceptance: {sid}")
-    manifest = check_manifest(root, state, review_file)
+    require(len(set(owners.values())) == len(owners), "Queue invocation split across scheduler occurrences")
+    manifest = check_manifest(root, state, review_file, tranche)
     attempts = [attempt for s in state["scenes"] for attempt in s["attempts"]]
-    return {"status": "local_evidence_verified", "manifest": manifest,
+    return {"status": "local_evidence_verified", "tranche": tranche, "manifest": manifest, "likeness_review": likeness_review,
             "worker_results_to_reconcile": dict(sorted(scheduler_ids.items())), "originals_and_receipts": outputs,
-            "proposed_controls": planned_limits(attempts, now, platform_day_cap),
+            "proposed_controls": planned_limits(attempts, now, platform_day_cap, tranche, calls_per_run),
             "dispatch_authorized": False}
 
 
@@ -223,47 +241,64 @@ def verify_published_evidence(root, head, report, review, release):
              [group["original"], *group["receipts"]]]
     git(root, "diff", "--quiet", release["closure_commit"], head, "--", *files)
     attest = strict_json(root / review["path"])
-    require(attest["reviewed_commit"] == REVIEWED_HEAD and report["manifest"]["sha256"] == REVIEWED_MANIFEST
-            and attest.get("review_url") == REVIEW_URL, "Exact independent Phase 4 review required")
-    git(root, "merge-base", "--is-ancestor", REVIEWED_HEAD, head)
-    require(git(root, "rev-parse", REVIEWED_HEAD + ":" + MANIFEST) == git(root, "rev-parse", head + ":" + MANIFEST),
+    manifest = report["manifest"]
+    reviewed = attest["reviewed_commit"]
+    if manifest["path"] == MANIFEST and manifest["sha256"] == REVIEWED_MANIFEST:
+        require(reviewed == REVIEWED_HEAD and manifest["sha256"] == REVIEWED_MANIFEST
+                and attest.get("review_url") == REVIEW_URL, "Exact independent first-tranche review required")
+    else:
+        require(re.fullmatch(r"000006/[^/\s]+", attest["reviewer"])
+                and re.fullmatch(r"https://github.com/bentlema/bible-visual-guide/pull/[0-9]+#(?:issuecomment-|pullrequestreview-)[0-9]+", attest["review_url"]),
+                "Missing independent decision on revised inputs")
+        combined = strict_json(root / ROSTER)
+        index = 0 if report["tranche"] == PHASE_4 else 1
+        require(combined["tranches"][index]["manifest"] == manifest
+                and combined["target_distinct_scenes"] == 100, "Manifest differs from 100-scene roster")
+    require(re.fullmatch(r"[0-9a-f]{40}", reviewed), "Expected a reviewed commit SHA")
+    git(root, "merge-base", "--is-ancestor", reviewed, head)
+    path = manifest["path"]
+    require(git(root, "rev-parse", reviewed + ":" + path) == git(root, "rev-parse", head + ":" + path),
             "Manifest differs from reviewed commit")
+
 
 
 def validate_active(queue, state):
     batch = state["parallel_batch"]
     root = queue.root
     control = state["control"]
-    require(batch["baseline_calls"] == 19 and batch["max_new_calls"] == 48
+    require(batch["max_new_calls"] == CAPACITY_BATCHES[batch["id"]]
             and batch["workers"] == WORKERS and batch.get("release")
             and batch.get("rollover_source"), "Invalid Phase 4 baseline or audit")
-    for key in ("release", "manifest", "manifest_review"):
+    for key in ("release", "manifest", "manifest_review", "likeness_review"):
         item = batch[key]
         require(fingerprint(root, item["path"]) == item, f"Changed Phase 4 {key}")
-    require(batch["manifest"]["path"] == MANIFEST and batch["manifest"]["sha256"] == REVIEWED_MANIFEST,
-            "Active trial differs from the independently reviewed manifest")
     head = batch["prepared_from"]
     git(root, "merge-base", "--is-ancestor", head, "HEAD")
-    for key in ("release", "manifest", "manifest_review"):
+    for key in ("release", "manifest", "manifest_review", "likeness_review"):
         path = batch[key]["path"]
         require(git(root, "rev-parse", head + ":" + path) == git(root, "hash-object", "--no-filters", str(root/path)),
                 "Release evidence differs from published preparation checkpoint")
     release = strict_json(root / batch["release"]["path"])
     before = json.loads(git(root, "show", head + ":production/queue.json"))
-    require(before["parallel_batch"]["id"] == TEST_03 and before["archived_batches"][-1]["source_commit"]
-            == batch["rollover_source"], "Preparation checkpoint is not the Test 03 closure")
-    immutable_keys = ("prepared_from", "rollover_source", "release", "manifest", "manifest_review", "continuation_evidence")
+    require(next_batch(before["parallel_batch"]["id"]) == batch["id"] and before["archived_batches"][-1]["source_commit"]
+            == batch["rollover_source"], "Preparation checkpoint does not match its predecessor")
+    immutable_keys = ("prepared_from", "rollover_source", "release", "manifest", "manifest_review", "likeness_review", "continuation_evidence")
     if batch.get("armed_from"):
         disabled = json.loads(git(root, "show", batch["armed_from"] + ":production/queue.json"))["parallel_batch"]
         require(all(batch[k] == disabled[k] for k in immutable_keys), "Armed release evidence changed")
-    evidence = closed_evidence(queue, before, batch["manifest_review"]["path"], release["platform_day_cap"], release["observed_at"])
+    evidence = closed_evidence(queue, before, batch["manifest_review"]["path"], release["platform_day_cap"], release["observed_at"],
+                               release.get("calls_per_worker_run", 1))
     require(evidence["originals_and_receipts"] == batch["continuation_evidence"],
-            "Test 03 original or receipt fingerprints differ from rollover")
+            "Predecessor original or receipt fingerprints differ from rollover")
+    require(batch["manifest"] == evidence["manifest"] and batch["likeness_review"] == evidence["likeness_review"],
+            "Scene manifest or cast approval changed after preparation")
     verify_published_evidence(root, head, evidence, batch["manifest_review"], release)
-    require(control["max_generation_calls_per_day"] == min(48, release["platform_day_cap"])
-            and control["max_generation_calls_per_run"] == 1 and control["max_generation_calls_total"] == 67
-            and control["daily_timezone"] == "America/Boise", "Phase 4 limits differ from release")
-    rows = strict_json(root / MANIFEST)["scenes"]
+    limits = evidence["proposed_controls"]
+    require(batch["baseline_calls"] == limits["baseline_calls"] and all(
+        control[key] == limits[key] for key in ("max_generation_calls_per_day", "max_generation_calls_total",
+                                                "max_generation_calls_per_run", "daily_timezone")),
+        "Capacity controls differ from the observed baseline and release allowance")
+    rows = strict_json(root / batch["manifest"]["path"])["scenes"]
     require(control["allowed_scene_ids"] == [r["id"] for r in rows], "Phase 4 manifest differs from allowlist")
     for row in rows:
         scene = queue.scene(state, row["id"])
@@ -282,23 +317,27 @@ def rollover(queue, expected_head, review_file, release_file):
         head = queue.require_checkpoint(state, expected_head)
         index = fingerprint(root, release_file, "production/editorial")
         release = strict_json(root / index["path"])
-        report = closed_evidence(queue, state, review_file, release["platform_day_cap"], queue.now())
+        report = closed_evidence(queue, state, review_file, release["platform_day_cap"], queue.now(),
+                                 release.get("calls_per_worker_run", 1))
         review = fingerprint(root, review_file, "production/editorial")
         verify_published_evidence(root, head, report, review, release)
-        rows = strict_json(root / MANIFEST)["scenes"]
+        rows = strict_json(root / report["manifest"]["path"])["scenes"]
         require(all(not any((root / "assets/originals").glob(r["id"] + ".*")) for r in rows),
                 "Phase 4 candidate already has a saved original")
         state["scenes"].extend(prepare_scene(root, row, review) for row in rows)
-        state["parallel_batch"] = dict(id=PHASE_4, rollover_source=state["archived_batches"][-1]["source_commit"],
-                                       prepared_from=head, manifest=report["manifest"], manifest_review=review,
-                                       release=index, continuation_evidence=report["originals_and_receipts"],
-                                       workers=WORKERS, baseline_calls=19, max_new_calls=48, assignments={})
+        tranche = next_batch(state["parallel_batch"]["id"])
         limits = report["proposed_controls"]
+        state["parallel_batch"] = dict(id=tranche, rollover_source=state["archived_batches"][-1]["source_commit"],
+                                       prepared_from=head, manifest=report["manifest"], manifest_review=review,
+                                       likeness_review=report["likeness_review"],
+                                       release=index, continuation_evidence=report["originals_and_receipts"],
+                                       workers=WORKERS, baseline_calls=limits["baseline_calls"],
+                                       max_new_calls=limits["max_new_calls"], assignments={})
         state["control"] = {"enabled": False, "mode": "parallel_test", "stop_reason": "awaiting_arm",
                             "stop_after_pilot": False, "allowed_scene_ids": [r["id"] for r in rows],
                             **{k: limits[k] for k in ("max_generation_calls_total", "max_generation_calls_per_run",
                                                       "max_generation_calls_per_day", "daily_timezone")}}
-        return {"prepared_from": head, "batch": PHASE_4, "production_enabled": False,
+        return {"prepared_from": head, "batch": tranche, "production_enabled": False,
                 "dispatch_authorized": False, "limits": limits}
 
 
@@ -307,8 +346,8 @@ if __name__ == "__main__":
     parser.add_argument("--prepare-from", help="Exact published main SHA for a disabled rollover")
     parser.add_argument("--release", type=Path, help="Published coordinator release evidence")
     parser.add_argument("--manifest-review", required=True, type=Path)
-    parser.add_argument("--platform-day-cap", type=int, default=48,
-                        help="Total daily allowance (use 48 when no lower limit is reported)")
+    parser.add_argument("--platform-day-cap", type=int, default=None,
+                        help="Actual daily allowance, if reported")
     args = parser.parse_args()
     try:
         root = Path(__file__).resolve().parents[1]
