@@ -2159,6 +2159,14 @@
         "source_commit": "ac81620dbc863f88f84cec40feb125057e38e581",
         "recorded_at": "2026-12-10T19:29:33+00:00",
         "reason": "Worker A completed its first continuation and its exact original and independent decision are published. Proceed with the next ordered first attempt only."
+      },
+      {
+        "worker": "000005",
+        "assignment_id": "e6881a2c4d2b4cfab6d220732d86fbe5",
+        "new_run_id": "test03-cont-000017-01",
+        "source_commit": "dcf9b2cc7f70b93376c3b0e486dd57e83e208c2a",
+        "recorded_at": "2026-12-10T19:32:08+00:00",
+        "reason": "Worker B completed its first continuation and both receipts and the accepted original are verified. Proceed with the next ordered first attempt only."
       }
     ]
   },
