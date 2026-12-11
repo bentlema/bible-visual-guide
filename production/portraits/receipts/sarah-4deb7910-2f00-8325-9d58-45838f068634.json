@@ -1,0 +1,44 @@
+{
+  "person_id": "sarah",
+  "id": "92e64b5e98fe4bc5917979d07bc17b17",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "525e7bf7768ab427d748f8977e3374ca8b7e7b01",
+  "run": "4deb7910-2f00-8325-9d58-45838f068634",
+  "claimed_from": "3addf614fb429e3d46c0f5f3df17d89eeb8b04ad",
+  "reserved_at": "2026-12-11T07:51:01+00:00",
+  "reserved_from": "081ad96c90a18ab54ce444131242b13a70c6e1e5",
+  "attempt": "89161e418b2a4164a435d4dacc3521a5",
+  "prompt": {
+    "path": "production/portraits/prompts/sarah-v1.txt",
+    "bytes": 1076,
+    "sha256": "019e824fbe8be6296312e8347d452a1fe650176b2435aa20a473345c931be9a2"
+  },
+  "profile": {
+    "path": "art-direction/characters/sarah/v1.json",
+    "bytes": 1032,
+    "sha256": "e8c0cd005e821a49af35c4be7262e419763a48a1088d55c52cfa2924bc653cab"
+  },
+  "dispatch": "64a586161e1a423384d8bc0bc68f8992",
+  "authorized_at": "2026-12-11T07:54:31+00:00",
+  "reserved_head": "65c3593ed1f6017aed751f8c05e00cedbf51b3c5",
+  "proof": "9795f82552ce747e4d1892dca2ae5efae8ef2b2b73575c8c38a40dc24c475efc",
+  "original": {
+    "path": "production/portraits/originals/sarah.png",
+    "sha256": "b78af75ffedee02ea8cb46870569d544439ed414d3305e5ab7e7c8b99b36824f",
+    "bytes": 3303028
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1103,
+    "height": 1426
+  },
+  "dispatch_head": "05a12038703a8b45191ff2642d5ebd88f18208ef",
+  "saved_at": "2026-12-11T07:58:51+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Sarah. Identity in Genesis 11:29: Wife of Abram, here Sarai. Physical details below are proposed artistic choices unless the passage states them. Mature woman with composed bearing. Oval face, dark eyes and thick arched brows; a muted madder shawl over an undyed linen tunic. A long oval jaw tapering to a small rounded chin, a fine straight nose and warm olive-brown skin. Dark wavy hair gathered low beneath the shawl, with a few silver strands at the temples. Slim, upright frame. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
