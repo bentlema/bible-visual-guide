@@ -677,8 +677,10 @@
     "lots-wife": {
       "id": "bc0526099884489f82da538c3fe279eb",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "c0b1ca47a5677d3f302fff0c06fa9f8d66a9fbb0"
+      "state": "claimed",
+      "assigned_from": "c0b1ca47a5677d3f302fff0c06fa9f8d66a9fbb0",
+      "run": "29fcf557-01cc-8327-84b5-9afcd57e630a",
+      "claimed_from": "fcb329c759177898c0f51354a79bb1c66ebb6e7d"
     },
     "abimelech-abraham": {
       "id": "f8155dd8b97c4ef6803370b095c35d79",
