@@ -426,10 +426,23 @@
     "hagar": {
       "id": "7d866fb659c54e588172033368a54e32",
       "worker": "000005",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "8006e185723133cf6ab48343032e52277a1962be",
       "run": "ece636b0-95a0-8325-847b-49f89c4259a3",
-      "claimed_from": "3cd00a1793a66d9f3df43ca204d028c65301ff68"
+      "claimed_from": "3cd00a1793a66d9f3df43ca204d028c65301ff68",
+      "reserved_at": "2026-12-11T08:36:24+00:00",
+      "reserved_from": "5817b1c57b62bf3d06439c16172e56b991925856",
+      "attempt": "8f0cea2a35b04720bb92bc304da1d93d",
+      "prompt": {
+        "path": "production/portraits/prompts/hagar-v1.txt",
+        "bytes": 1084,
+        "sha256": "994a2fb0db4c156217dfd130735d85ae00e08995e56ee289077a67b89d52da77"
+      },
+      "profile": {
+        "path": "art-direction/characters/hagar/v1.json",
+        "bytes": 680,
+        "sha256": "f93c92c851e196de9860107dc1a451634eefb33c75a3284590d2df15dc8450c9"
+      }
     }
   },
   "retired_zero_call_assignments": {
