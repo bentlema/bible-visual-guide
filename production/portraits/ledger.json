@@ -512,7 +512,7 @@
     "isaac": {
       "id": "292024177f944f61837bd318ad4d0155",
       "worker": "000005",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "24014bd6cbdbec7fdea065181a3c9fd5e71959bb",
       "run": "ff24d992-39bc-832c-a862-b69f73dd4708",
       "claimed_from": "a884731eaf9587bd06d8528759727063f1ec709b",
@@ -528,7 +528,11 @@
         "path": "art-direction/characters/isaac/v1.json",
         "bytes": 1374,
         "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
-      }
+      },
+      "dispatch": "26a6eb0beeda4980a69bd5ee33d2e94b",
+      "authorized_at": "2026-12-11T09:24:51+00:00",
+      "reserved_head": "7b564237de3d0550f9cc67c125ee0d0a55437c17",
+      "proof": "e7ca369c728f59e71c63a46d4db708fe36be8300b9c1da612c5bcd8a416c31f5"
     }
   },
   "retired_zero_call_assignments": {
