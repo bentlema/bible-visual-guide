@@ -1,0 +1,886 @@
+[
+  {
+    "person_id": "adam",
+    "name": "Adam",
+    "reference": "Genesis 5:1–5",
+    "original": {
+      "path": "art-direction/reference-recovery/early-family/rich-color/adam.png",
+      "sha256": "456801d1d3a3aa9c959f6a96f277bd902dfce7cfc82dca0a2702df0b32db0c10",
+      "bytes": 3637608
+    },
+    "profile": {
+      "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+      "path": "art-direction/characters/adam/v1.json",
+      "git_blob": "27b8c8240bee4d613a834b4e32e1d250b802ecb9",
+      "sha256": "efd7197ad2bf5cdebf9b73e1fd309eef72b002c0e867e2b6ee46a34b9698bfda"
+    }
+  },
+  {
+    "person_id": "eve",
+    "name": "Eve",
+    "reference": "Genesis 3:20",
+    "original": {
+      "path": "art-direction/reference-recovery/early-family/rich-color/eve.png",
+      "sha256": "5a8f3a6b7b22dbdf20c75ce063ad1b98fadcaa0fad5e751f961012b4cc3c42ab",
+      "bytes": 3416582
+    },
+    "profile": {
+      "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+      "path": "art-direction/characters/eve/v1.json",
+      "git_blob": "20008a81bc7e63f4fffb39e0b614124d77bb33d8",
+      "sha256": "71c57783dadb9b2e7e70938ef7f7c44ca7450d09a18a5f7437dbccfc82a2c767"
+    }
+  },
+  {
+    "person_id": "cain",
+    "name": "Cain",
+    "reference": "Genesis 4:1–2",
+    "original": {
+      "path": "art-direction/reference-recovery/early-family/rich-color/cain.png",
+      "sha256": "6eef3bccc9db02993a7992b7bcc1113073daf95ea26efd1ff4c9a3454dbdfa1a",
+      "bytes": 3558187
+    },
+    "profile": {
+      "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+      "path": "art-direction/characters/cain/v1.json",
+      "git_blob": "ad7aa498e068f0901ea4c8b431c24515d86ac552",
+      "sha256": "29001f0755748070255e9bcbf2d0e18531d2073c035bbcbfa0b382de8ac05db6"
+    }
+  },
+  {
+    "person_id": "abel",
+    "name": "Abel",
+    "reference": "Genesis 4:2",
+    "original": {
+      "path": "art-direction/reference-recovery/early-family/rich-color/abel.png",
+      "sha256": "a01abd1ad6ee1c3a33d55fcdc379412f060f360fe240209324af9b839e02e0f1",
+      "bytes": 3653864
+    },
+    "profile": {
+      "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+      "path": "art-direction/characters/abel/v1.json",
+      "git_blob": "6b20e4eecbaf54ae78d84aab0c96e58c21fcb0cc",
+      "sha256": "c586a9295902fed6b235772ff47190092d82b2b7bc8e717e9757897d46aba9d7"
+    }
+  },
+  {
+    "person_id": "cains-wife",
+    "name": "Cain’s wife",
+    "reference": "Genesis 4:17",
+    "original": {
+      "path": "art-direction/reference-recovery/early-family/rich-color/cains-wife.png",
+      "sha256": "5df9556b6775226cd246541b3b1265fba3218eb3873114ff33b42462b5101ac4",
+      "bytes": 3555713
+    },
+    "profile": {
+      "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+      "path": "art-direction/characters/cains-wife/v1.json",
+      "git_blob": "1283ef53161c2aaab9f7a26722181bf3085cd865",
+      "sha256": "f2f7aa0fb4ab76944a0dfaf5a4b6afd7b82c2faf8ff100b92ba965525c8c0733"
+    }
+  },
+  {
+    "person_id": "enoch-son-of-cain",
+    "name": "Enoch, son of Cain",
+    "reference": "Genesis 4:17",
+    "original": {
+      "path": "art-direction/reference-recovery/early-family/rich-color/enoch-son-of-cain.png",
+      "sha256": "38fc5a152ecc63dd53150c7b5701a41e3f7445fc3425043fea39f4982c085dc1",
+      "bytes": 3364058
+    },
+    "profile": {
+      "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+      "path": "art-direction/characters/enoch-son-of-cain/v1.json",
+      "git_blob": "7e645539ebbf9d3d751b0cfceb13c197df0d2ec9",
+      "sha256": "33abd5faeb888651b37121ad3944d2c6fc38b50cad4afc58788b7bcde12c380b"
+    }
+  },
+  {
+    "person_id": "seth",
+    "name": "Seth",
+    "reference": "Genesis 4:25",
+    "worker": "000004",
+    "scheduler_run": "04d6c9d0-4a68-8323-a3b6-46fe4873acfa",
+    "dispatch": "a7d1b706fe3045f389f1fd7aaceb80d4",
+    "profile": {
+      "path": "art-direction/characters/seth/v1.json",
+      "bytes": 3177,
+      "sha256": "ef9a453b44aeb5881a5fb2483c4b19dcf0af2d077f00a629c70b59786149e8c8"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "c6d36052fdde56c45d3cf98fcb2bb04a1ecce19f3704d3eb73047b494919cd42",
+    "prompt": {
+      "path": "art-direction/character-priority/prompts/seth-revised-v1.txt",
+      "bytes": 1409,
+      "sha256": "b499593ab62a4159394bd148d4b7c4bf05672096ce9514ee1d6ab26486f1002e"
+    },
+    "original": {
+      "path": "production/portraits/originals/seth.png",
+      "sha256": "0b2af937bb29ad14acffaa94fe9902cd64e0dc0410f83c5061ba2f2b26d9b716",
+      "bytes": 3556340
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/seth-04d6c9d0-4a68-8323-a3b6-46fe4873acfa.json",
+      "sha256": "b73a98e4324e1173099b2c2b9858b7ac60711cd04728027f4e89c50a0af7e6a4",
+      "bytes": 2973
+    }
+  },
+  {
+    "person_id": "enos",
+    "name": "Enos",
+    "reference": "Genesis 4:26",
+    "worker": "000005",
+    "scheduler_run": "32a66d96-73bc-8327-b1a8-ce6928b71a4b",
+    "dispatch": "e59c914216134e21b9135b222691b37f",
+    "profile": {
+      "path": "art-direction/characters/enos/v1.json",
+      "bytes": 3145,
+      "sha256": "ffad08857a9a63df1a40f84e0d3e88e7f690a1bfad7e53871b3bee5ccfe64d11"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "f2fb1e22b1b234e2593a6472ae11d93b546e92eaf65d12630d44acae6c0cc746",
+    "prompt": {
+      "path": "art-direction/character-priority/prompts/enos-revised-v1.txt",
+      "bytes": 1346,
+      "sha256": "36a6fdaa8beb39e84dfb6a2d213e99fac5ce91634fd677d99cde63a65c611540"
+    },
+    "original": {
+      "path": "production/portraits/originals/enos.png",
+      "sha256": "86466d1ebca7f8e7f17610441c29b7a76fb95bb5d78d9c4001e95959e1c25562",
+      "bytes": 3401718
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/enos-32a66d96-73bc-8327-b1a8-ce6928b71a4b.json",
+      "sha256": "eb1661611658c09c00415ee9675aaecd34d3eeed8d14eaadf7ff5aa28e6ee1b9",
+      "bytes": 2910
+    }
+  },
+  {
+    "person_id": "noah",
+    "name": "Noah",
+    "reference": "Genesis 7:13",
+    "original": {
+      "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/noah.png",
+      "sha256": "31133f4283a4c34dda9d5cd1a8d01f939f7e636587d950721cca578c4f446c6d",
+      "bytes": 3581507
+    },
+    "profile": {
+      "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+      "path": "art-direction/characters/noah/v2.json",
+      "git_blob": "e3ab3a68214839fc57f1ae4d98899445578077e7",
+      "sha256": "44a13291caca7743ce8ac2babfbbce4f4a5e3f357512ef50d9daeba8b98fe462"
+    }
+  },
+  {
+    "person_id": "noahs-wife",
+    "name": "Noah’s wife",
+    "reference": "Genesis 7:13",
+    "original": {
+      "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/noahs-wife.png",
+      "sha256": "2da30248c364da965df729183ba42895c2d1c9ba7110e83244e2b9630110b85b",
+      "bytes": 3343429
+    },
+    "profile": {
+      "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+      "path": "art-direction/characters/noahs-wife/v1.json",
+      "git_blob": "d316dc453a34594e2b4251218fb8badb78bf2052",
+      "sha256": "78d2c6d57b4b67c52794cce7e2068fa31bd0770029ffa5f02bb5fe3b11f28c83"
+    }
+  },
+  {
+    "person_id": "shem",
+    "name": "Shem",
+    "reference": "Genesis 7:13",
+    "original": {
+      "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/shem.png",
+      "sha256": "1024c01c77cdcc72a30cc4f8cc237a99fb36dec0cbd55cd37043cc43d3dbb6c3",
+      "bytes": 3611635
+    },
+    "profile": {
+      "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+      "path": "art-direction/characters/shem/v1.json",
+      "git_blob": "b3162723a0ba141e86d30cd8b5568f863217ccca",
+      "sha256": "c96fe154001b2b3b7df075579a595f1746ab1f496e19fa98b20b67e71e4b0f1d"
+    }
+  },
+  {
+    "person_id": "shems-wife",
+    "name": "Shem’s wife",
+    "reference": "Genesis 7:13",
+    "original": {
+      "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/shems-wife.png",
+      "sha256": "0257173773ac30e60f235a2bc9ed57417fcb73a5cb731621c017e68c01556097",
+      "bytes": 3607032
+    },
+    "profile": {
+      "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+      "path": "art-direction/characters/shems-wife/v1.json",
+      "git_blob": "e6a8db67f8e9063a7dc899203d12312f98d0de58",
+      "sha256": "936ba85483ab77d43060cf0322653c3de4fa106a22333d9ec382f11cf8c67421"
+    }
+  },
+  {
+    "person_id": "ham",
+    "name": "Ham",
+    "reference": "Genesis 7:13",
+    "original": {
+      "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/ham.png",
+      "sha256": "544e114d14639a855a89a8507d09e10f25974abc4249441f68f7a741e0364c44",
+      "bytes": 3289147
+    },
+    "profile": {
+      "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+      "path": "art-direction/characters/ham/v1.json",
+      "git_blob": "240780396053eee8abfa8b26b48a4a54476981c0",
+      "sha256": "8492d6e4fc89f6ca7658a06e3c52f75918093ac3fa91e60d67ade40971943203"
+    }
+  },
+  {
+    "person_id": "hams-wife",
+    "name": "Ham’s wife",
+    "reference": "Genesis 7:13",
+    "original": {
+      "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/hams-wife.png",
+      "sha256": "061d5859e6d05f9c658e655473d291dc4f6ddc86d351dfc47ff3129bb2471688",
+      "bytes": 3512903
+    },
+    "profile": {
+      "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+      "path": "art-direction/characters/hams-wife/v1.json",
+      "git_blob": "e246df3e776656eec71317e2db2b802d54000da9",
+      "sha256": "b3d32a1fee9bed358787204d08e7c6f1fab39ecb159545083f52156a83918857"
+    }
+  },
+  {
+    "person_id": "japheth",
+    "name": "Japheth",
+    "reference": "Genesis 7:13",
+    "original": {
+      "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/japheth.png",
+      "sha256": "3cf5669d27910807153ed0d4adc2c029be7f417a73137334f437886482a0df11",
+      "bytes": 3477106
+    },
+    "profile": {
+      "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+      "path": "art-direction/characters/japheth/v1.json",
+      "git_blob": "18c7a39fcff57c672f72a5663ee7069c82c8609d",
+      "sha256": "252cfac08e1d41231cc937d13d738576e80e1da089aa415d42c25ad01339800b"
+    }
+  },
+  {
+    "person_id": "japheths-wife",
+    "name": "Japheth’s wife",
+    "reference": "Genesis 7:13",
+    "original": {
+      "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/japheths-wife.png",
+      "sha256": "6d4f7e89b52c763feb2e6565de718c1c168fcb97593c3205010fbf1015fb565f",
+      "bytes": 3286237
+    },
+    "profile": {
+      "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+      "path": "art-direction/characters/japheths-wife/v1.json",
+      "git_blob": "97122609d7b8b686f819dd7353525acfdf70c901",
+      "sha256": "4f185012254bddab845a03d6ca0775bdb819935a8d841aaa4b38a7e9333d39d8"
+    }
+  },
+  {
+    "person_id": "nimrod",
+    "name": "Nimrod",
+    "reference": "Genesis 10:8",
+    "worker": "000004",
+    "scheduler_run": "0c19f922-1bd0-832c-be2e-606b6f530b3f",
+    "dispatch": "641a725268ff4714afd8c775bedc48eb",
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_pointer": "/people/nimrod/profile_v1",
+    "profile_record_sha256": "601b62bf83fac24101f02c835d9b9d92641c1ba4a65a8a1b6c52d6e267b543bb",
+    "prompt": {
+      "path": "production/portraits/prompts/nimrod-v1.txt",
+      "bytes": 1311,
+      "sha256": "f940f312d3f18193bc7fcedf13c10d8212202fcd354fc13d5993a64928bfa5f8"
+    },
+    "original": {
+      "path": "production/portraits/originals/nimrod.png",
+      "sha256": "a415a08567e43cd2301bf04e79386308d11c87942e4c49ecf480f09fb3428a89",
+      "bytes": 3449931
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/nimrod-0c19f922-1bd0-832c-be2e-606b6f530b3f.json",
+      "sha256": "785cf8868cfd417f619d03995b86524b445fd039a185616e514cee24da21d597",
+      "bytes": 2874
+    }
+  },
+  {
+    "person_id": "terah",
+    "name": "Terah",
+    "reference": "Genesis 11:24",
+    "worker": "000005",
+    "scheduler_run": "d4919ca6-31e0-8326-9693-853623403be6",
+    "dispatch": "73722c7c367243e083cf14c1fbeab8b4",
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_pointer": "/people/terah/profile_v1",
+    "profile_record_sha256": "27dd6dc4a21d5e7e5e6abe88cb40ee5fa0c23f409066e30036e362de4cb8bd6c",
+    "prompt": {
+      "path": "production/portraits/prompts/terah-v1.txt",
+      "bytes": 1219,
+      "sha256": "b21da4a9aa2090028a6a80486e0e3805eef678491ee0deb875763807f682f88a"
+    },
+    "original": {
+      "path": "production/portraits/originals/terah.png",
+      "sha256": "3960c1b17d627dfc66e3f4fd6d44b2ffaa62c3060c0b3eb04919ef207c77f5dd",
+      "bytes": 3626431
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/terah-d4919ca6-31e0-8326-9693-853623403be6.json",
+      "sha256": "df2983ca26619cfde566c422ff59e6797178fd2318b9f362150ef1df5298acdb",
+      "bytes": 2779
+    }
+  },
+  {
+    "person_id": "abraham",
+    "name": "Abraham",
+    "reference": "Genesis 11:26",
+    "worker": "000004",
+    "scheduler_run": "a1e5057e-5fd8-832d-8f06-bbd28b2c723e",
+    "dispatch": "6734d76133f6488da4c9d3852ad46111",
+    "profile": {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "6e20f6bab7ef292cf2f81d94440e43c2c2bff0f7ca775bd28ff323ecbc705c8f",
+    "prompt": {
+      "path": "production/portraits/prompts/abraham-v1.txt",
+      "bytes": 1072,
+      "sha256": "c4249615c82c130ee2bad905b21fe7d4ceb4b3ca2ac389a466f11c137da79618"
+    },
+    "original": {
+      "path": "production/portraits/originals/abraham.png",
+      "sha256": "93267cb0de703d14b6f526735df0da8e80fcf57e73da9e0add8c4d93bbbe941f",
+      "bytes": 3411109
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/abraham-a1e5057e-5fd8-832d-8f06-bbd28b2c723e.json",
+      "sha256": "e2ba90ec6b4fc72648b27fccd86ba90c612ffec838039e1cc2e498f884a7ca10",
+      "bytes": 2628
+    }
+  },
+  {
+    "person_id": "sarah",
+    "name": "Sarah",
+    "reference": "Genesis 11:29",
+    "worker": "000004",
+    "scheduler_run": "4deb7910-2f00-8325-9d58-45838f068634",
+    "dispatch": "64a586161e1a423384d8bc0bc68f8992",
+    "profile": {
+      "path": "art-direction/characters/sarah/v1.json",
+      "bytes": 1032,
+      "sha256": "e8c0cd005e821a49af35c4be7262e419763a48a1088d55c52cfa2924bc653cab"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "7a47a8a4655864b8840fc04ae84b1bea063230464d60d6d4511531e7807bfe58",
+    "prompt": {
+      "path": "production/portraits/prompts/sarah-v1.txt",
+      "bytes": 1076,
+      "sha256": "019e824fbe8be6296312e8347d452a1fe650176b2435aa20a473345c931be9a2"
+    },
+    "original": {
+      "path": "production/portraits/originals/sarah.png",
+      "sha256": "b78af75ffedee02ea8cb46870569d544439ed414d3305e5ab7e7c8b99b36824f",
+      "bytes": 3303028
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/sarah-4deb7910-2f00-8325-9d58-45838f068634.json",
+      "sha256": "22a72eda800c99d69385cf2d869b71408086d8210e3b709470861dae98e18a09",
+      "bytes": 2624
+    }
+  },
+  {
+    "person_id": "bera",
+    "name": "Bera",
+    "reference": "Genesis 14:2",
+    "worker": "000005",
+    "scheduler_run": "315f99c3-b350-8326-a9ed-89cd71da0195",
+    "dispatch": "e463a177e7d440b0ae3f38b0f50c2609",
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_pointer": "/people/bera/profile_v1",
+    "profile_record_sha256": "edcc432d3a9508c9aab2c550042ae8acce762b95b74e53329db22aeda8683503",
+    "prompt": {
+      "path": "production/portraits/prompts/bera-v1.txt",
+      "bytes": 1227,
+      "sha256": "0198909a461c62069ee679fb4c8618f4fa41aa203ef5cd8011e5675448248d8a"
+    },
+    "original": {
+      "path": "production/portraits/originals/bera.png",
+      "sha256": "317e9f8bfcadf4ddf8729d6919b255fb11c1ac2ddd9fdd18af45821421247f83",
+      "bytes": 3608962
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/bera-315f99c3-b350-8326-a9ed-89cd71da0195.json",
+      "sha256": "bd1a4f34a04a623a29588ea2ef7da2de19b2b98a1e9effeeeb94228b783b78f3",
+      "bytes": 2784
+    }
+  },
+  {
+    "person_id": "melchizedek",
+    "name": "Melchizedek",
+    "reference": "Genesis 14:18",
+    "worker": "000004",
+    "scheduler_run": "8d38bb4a-245c-8332-9ee8-1888dfedf58c",
+    "dispatch": "8ec0d468965446f787f7119f5fb8a1ac",
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_pointer": "/people/melchizedek/profile_v1",
+    "profile_record_sha256": "8a791955bce9599417d26c4df179eeaa4c75f25ce7a929c25d1a51d97832dcba",
+    "prompt": {
+      "path": "production/portraits/prompts/melchizedek-v1.txt",
+      "bytes": 1347,
+      "sha256": "1dad4a43df59f775e3e9081679ace3a636a7d819147238275503e447e1b27665"
+    },
+    "original": {
+      "path": "production/portraits/originals/melchizedek.png",
+      "sha256": "cc82450ab83abbe4a2c2d71a409e36b48d224a02a0df2909b36317e87357c6c3",
+      "bytes": 3269050
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/melchizedek-8d38bb4a-245c-8332-9ee8-1888dfedf58c.json",
+      "sha256": "d44b8f11ae0778780370b499befa3c186a14ff5786fc4618fc035e63d50214d6",
+      "bytes": 2925
+    }
+  },
+  {
+    "person_id": "hagar",
+    "name": "Hagar",
+    "reference": "Genesis 16:1",
+    "worker": "000005",
+    "scheduler_run": "ece636b0-95a0-8325-847b-49f89c4259a3",
+    "dispatch": "505c4bdf712548c28ca3782fce08472e",
+    "profile": {
+      "path": "art-direction/characters/hagar/v1.json",
+      "bytes": 680,
+      "sha256": "f93c92c851e196de9860107dc1a451634eefb33c75a3284590d2df15dc8450c9"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "b87bd792be6754942510eb52f6a2bd0533689d7b90c46eb199466dd64844be92",
+    "prompt": {
+      "path": "production/portraits/prompts/hagar-v1.txt",
+      "bytes": 1084,
+      "sha256": "994a2fb0db4c156217dfd130735d85ae00e08995e56ee289077a67b89d52da77"
+    },
+    "original": {
+      "path": "production/portraits/originals/hagar.png",
+      "sha256": "e5dd38add4efaf11f0cce926855d593bd4dbdd00afb35b8ae1e211d00cf63225",
+      "bytes": 3527193
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/hagar-ece636b0-95a0-8325-847b-49f89c4259a3.json",
+      "sha256": "e2d4d05309de45830ca2c4ccba9af924526d325c6c7630a0a05565f2105ca533",
+      "bytes": 2631
+    }
+  },
+  {
+    "person_id": "ishmael",
+    "name": "Ishmael",
+    "reference": "Genesis 16:11",
+    "worker": "000004",
+    "scheduler_run": "16c2949a-6ff8-832a-8b33-45cd1078b462",
+    "dispatch": "2f67fbe8a66549b9be82ffb3f993e1a4",
+    "profile": {
+      "path": "art-direction/characters/ishmael/v1.json",
+      "bytes": 952,
+      "sha256": "122ff8e225e87140d2f27dffb2b22a8a8d6b49df4c4d3e1a678f1c2b0e624e0f"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "22f8ceb64024861144d7f27781e79c9e13ac640ba92d82a4b3979c6e71462e37",
+    "prompt": {
+      "path": "production/portraits/prompts/ishmael-v1.txt",
+      "bytes": 1041,
+      "sha256": "d883b224897a8dbf5a6cbf086055796b07ff6b1f1962b8e8a0cf34332dc14b40"
+    },
+    "original": {
+      "path": "production/portraits/originals/ishmael.png",
+      "sha256": "867517fc1603c3c8c14ad871ba1662155d78869a472fd6a965eb4ad00e7d6abe",
+      "bytes": 3349249
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/ishmael-16c2949a-6ff8-832a-8b33-45cd1078b462.json",
+      "sha256": "5c66b374255855fe033fe6771ac9ca88cf7a7e75a7a094f6479bc470438abb8f",
+      "bytes": 2596
+    }
+  },
+  {
+    "person_id": "lot",
+    "name": "Lot",
+    "reference": "Genesis 11:27",
+    "worker": "000005",
+    "scheduler_run": "d3d3795b-8c18-8331-b9db-a2a3ed74235e",
+    "dispatch": "6de5924e8e674d928f00524039d47ef4",
+    "profile": {
+      "path": "art-direction/characters/lot/v1.json",
+      "bytes": 726,
+      "sha256": "ca0c2329a1dcfe46556d0182c0d982564076bc120afe909109a3da7e2b63c3c6"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "86eec82fceee2a49232afdf9b7c87475ac6d11b5ba471938ffd83622fc20a7ef",
+    "prompt": {
+      "path": "production/portraits/prompts/lot-v1.txt",
+      "bytes": 1017,
+      "sha256": "d44a71592094b1433006762ae29f4b0e6914781a9153e39b3953bddc4b85cbc3"
+    },
+    "original": {
+      "path": "production/portraits/originals/lot.png",
+      "sha256": "c03f1b0d7c30dcd76946f09165f693a8544de3aa42d40a8a561bd3a8c415386d",
+      "bytes": 3494671
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/lot-d3d3795b-8c18-8331-b9db-a2a3ed74235e.json",
+      "sha256": "d31df4576b3431270e7268a4c5b445980cfbda7ca8bf6fb5f9164da183b0df78",
+      "bytes": 2556
+    }
+  },
+  {
+    "person_id": "lots-wife",
+    "name": "Lot's wife",
+    "reference": "Genesis 19:15",
+    "worker": "000004",
+    "scheduler_run": "29fcf557-01cc-8327-84b5-9afcd57e630a",
+    "dispatch": "0077e841ff8e429ab65e8c1f4add3764",
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_pointer": "/people/lots-wife/profile_v1",
+    "profile_record_sha256": "b7dcd1397b48f9a7d71a126575f2d65e0b7082262759dbd03df9f82ece04ea7d",
+    "prompt": {
+      "path": "production/portraits/prompts/lots-wife-v1.txt",
+      "bytes": 1330,
+      "sha256": "a0ee7e834132370cf8643dc61179d094cdde668b73c20d44a081a41dc1fc0591"
+    },
+    "original": {
+      "path": "production/portraits/originals/lots-wife.png",
+      "sha256": "9004c9adf1f2a6cd80a1395b42e8b72efe131c7b8569fa605dcbb30c9a62445e",
+      "bytes": 3559156
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/lots-wife-29fcf557-01cc-8327-84b5-9afcd57e630a.json",
+      "sha256": "a9d8e29aa390710f035447b65b912c217b9b733de133f6b385913d7cb19cbe6d",
+      "bytes": 2902
+    }
+  },
+  {
+    "person_id": "lots-elder-daughter",
+    "name": "Lot's elder daughter",
+    "reference": "Genesis 19:8",
+    "worker": "000004",
+    "scheduler_run": "0d821720-5688-832f-9fb2-c8f877a0383a",
+    "dispatch": "bb70959682844448aa3c70e4d7424b3e",
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_pointer": "/people/lots-elder-daughter/profile_v1",
+    "profile_record_sha256": "56fb9e1472e006dc0849ddbf479e1e21f42f2e6f9e413e79f50f78667434bb11",
+    "prompt": {
+      "path": "production/portraits/prompts/lots-elder-daughter-v1.txt",
+      "bytes": 1406,
+      "sha256": "fe98b041167d7cab381ccb8902701c45bcd7cafe29815e85087d0e8fbc458ed0"
+    },
+    "original": {
+      "path": "production/portraits/originals/lots-elder-daughter.png",
+      "sha256": "fe0d4e0394e20363402ff5c1a5d376e100bc1a1f29c98cd613c216ca8e30a3ac",
+      "bytes": 3521259
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/lots-elder-daughter-0d821720-5688-832f-9fb2-c8f877a0383a.json",
+      "sha256": "5a565af38e33cb7f64137337c48c1eaadf88279cb98b2f9ac5f50e06329cd64c",
+      "bytes": 3008
+    }
+  },
+  {
+    "person_id": "lots-younger-daughter",
+    "name": "Lot's younger daughter",
+    "reference": "Genesis 19:8",
+    "worker": "000005",
+    "scheduler_run": "e1ef93d6-f1dc-832a-9ddc-11201f811bb5",
+    "dispatch": "96062ab25424400d8a41174552801ce0",
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_pointer": "/people/lots-younger-daughter/profile_v1",
+    "profile_record_sha256": "1f7151611dc2c62574150c7db74a6aec8a89b6c307727819042a8500325b2d82",
+    "prompt": {
+      "path": "production/portraits/prompts/lots-younger-daughter-v1.txt",
+      "bytes": 1373,
+      "sha256": "f6a4603d89227c86ec028110ef69b5d8a8162826511bc3e8bbf9698b32b0dcd9"
+    },
+    "original": {
+      "path": "production/portraits/originals/lots-younger-daughter.png",
+      "sha256": "9c38543faecc2b0fc10cea2191f943f869980b1873c1fdff0712afbb75936c7c",
+      "bytes": 3532294
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/lots-younger-daughter-e1ef93d6-f1dc-832a-9ddc-11201f811bb5.json",
+      "sha256": "3ac002f2cb01b278619510fb9f739deb5eb1e00001d9ef27adccc472c56f33f3",
+      "bytes": 2981
+    }
+  },
+  {
+    "person_id": "abimelech-abraham",
+    "name": "Abimelech of Gerar",
+    "reference": "Genesis 20:2",
+    "worker": "000005",
+    "scheduler_run": "8b232249-3508-832e-a850-d53c99bc7f41",
+    "dispatch": "4ce51e24500b4b888ea4532342b124b6",
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_pointer": "/people/abimelech-abraham/profile_v1",
+    "profile_record_sha256": "5003e8a9d8143db7dbfe10ac4c0ba27e2f5d7f61ce70c9a48fdc461589172937",
+    "prompt": {
+      "path": "production/portraits/prompts/abimelech-abraham-v1.txt",
+      "bytes": 1317,
+      "sha256": "ddd5bfb4ab62de940c53bc2c0e32c35e879ab6440e4a43139bd56bc2e7350ae7"
+    },
+    "original": {
+      "path": "production/portraits/originals/abimelech-abraham.png",
+      "sha256": "df07db3db9b3131581954ac559a7dfd689e80fd4a889fb75ff73f15b503e45a8",
+      "bytes": 3596501
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/abimelech-abraham-8b232249-3508-832e-a850-d53c99bc7f41.json",
+      "sha256": "4aaddd26ff6b734856f086f162855af3c427a775d69da9aa5cb937e79a686386",
+      "bytes": 2913
+    }
+  },
+  {
+    "person_id": "pharaoh-abram",
+    "name": "Pharaoh in Abram's day",
+    "reference": "Genesis 12:15",
+    "worker": "000005",
+    "scheduler_run": "0da76957-41e4-8331-acfc-b9cbae709ab0",
+    "dispatch": "96c3618d43814a8ca129398774e637f5",
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_pointer": "/people/pharaoh-abram/profile_v1",
+    "profile_record_sha256": "cf08540968433652c9def75254de8692c2951de4ea5a6cc85181c1d63dfe4564",
+    "prompt": {
+      "path": "production/portraits/prompts/pharaoh-abram-v1.txt",
+      "bytes": 1366,
+      "sha256": "9207f1d75d66d620f8719bc2990ac1bd86a7a38bf0db5371217ff8a90506a9e4"
+    },
+    "original": {
+      "path": "production/portraits/originals/pharaoh-abram.png",
+      "sha256": "0c0e31ffe65eb945064a9f1bed2ff432ad3fa01adaa9db0c01d8e03c870ffae2",
+      "bytes": 3589893
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/pharaoh-abram-0da76957-41e4-8331-acfc-b9cbae709ab0.json",
+      "sha256": "5063b0740c5a1e8df4785cbfa6b53d4ec72da36bf866f176a51ef6b858db609c",
+      "bytes": 2950
+    }
+  },
+  {
+    "person_id": "rebekah",
+    "name": "Rebekah",
+    "reference": "Genesis 22:23",
+    "worker": "000004",
+    "scheduler_run": "d5e16c3c-3cd0-8329-920a-472ba4356e5d",
+    "dispatch": "2aa01bac62e84c19a95de4e069135d27",
+    "profile": {
+      "path": "art-direction/characters/rebekah/v1.json",
+      "bytes": 925,
+      "sha256": "37dcff6f7a12469661cc3778e1f80c08c7fe4baf91a999d94834a0e54e4cb2ff"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "67386a02f8ac6afb6db386a3e30668dcc1a7adfd42ede7ec8c3566339af3eb30",
+    "prompt": {
+      "path": "production/portraits/prompts/rebekah-v1.txt",
+      "bytes": 1037,
+      "sha256": "38337662e45ef9d343a6fb5c440af5cd293b909052b0fcb049dfeb7a83c87795"
+    },
+    "original": {
+      "path": "production/portraits/originals/rebekah.png",
+      "sha256": "48faa3f77fa7cfcfde89c754254408a12bc98ff769b06ac69aaf74617a35e02f",
+      "bytes": 3684239
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/rebekah-d5e16c3c-3cd0-8329-920a-472ba4356e5d.json",
+      "sha256": "79e97d27be0179efe912b1380810093b8be9bf7f4bba0e43b0c7583dceff50f9",
+      "bytes": 2592
+    }
+  },
+  {
+    "person_id": "ephron",
+    "name": "Ephron",
+    "reference": "Genesis 23:8",
+    "worker": "000005",
+    "scheduler_run": "ed6a6346-a2d4-8331-b624-b3f742788012",
+    "dispatch": "3e2c072999d84035a5da0d14de189a0c",
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_pointer": "/people/ephron/profile_v1",
+    "profile_record_sha256": "d4cdedc3e009fee6eb5b4314f60ecf0e80589d157c43baa1df43a5054e280a47",
+    "prompt": {
+      "path": "production/portraits/prompts/ephron-v1.txt",
+      "bytes": 1216,
+      "sha256": "ea737235a148327e99a39960451cdb0ca0bebb1093640959377edd31e91cd8e5"
+    },
+    "original": {
+      "path": "production/portraits/originals/ephron.png",
+      "sha256": "0fd07381d02d01351228281976f9dc19d65dec21be32a836cd3c41c79d26bbfb",
+      "bytes": 3439265
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/ephron-ed6a6346-a2d4-8331-b624-b3f742788012.json",
+      "sha256": "da46e88aac0c7c4a6533a3b70260afd4b7d1405898028eda716cae31fd36412c",
+      "bytes": 2779
+    }
+  },
+  {
+    "person_id": "rebekahs-mother",
+    "name": "Rebekah's mother",
+    "reference": "Genesis 24:28",
+    "worker": "000004",
+    "scheduler_run": "18a3da0d-fa38-8329-8111-658564440317",
+    "dispatch": "a8b4c38b705f4c338f2fa74bc6026900",
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_pointer": "/people/rebekahs-mother/profile_v1",
+    "profile_record_sha256": "39729f35a5029f9782478a4c39ca8620481f4c912d3ce59fc12cf801bdb5512d",
+    "prompt": {
+      "path": "production/portraits/prompts/rebekahs-mother-v1.txt",
+      "bytes": 1257,
+      "sha256": "46a5fcba4802a02fff66ce93ee71aaca7623e5ec209cc013e7f2554088ffea93"
+    },
+    "original": {
+      "path": "production/portraits/originals/rebekahs-mother.png",
+      "sha256": "81f53ca80fa57eb3466db7ffafdaf5593d1c621fd9ccfdc7c11980ec383d46b5",
+      "bytes": 3908780
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/rebekahs-mother-18a3da0d-fa38-8329-8111-658564440317.json",
+      "sha256": "204850a8df584ba8ca42995bc1c3b90069edceee7042c7e5fe9f28cd307bb430",
+      "bytes": 2847
+    }
+  },
+  {
+    "person_id": "laban",
+    "name": "Laban",
+    "reference": "Genesis 24:29",
+    "worker": "000005",
+    "scheduler_run": "80f89bb7-5e98-8325-ab5c-a45f39773dd4",
+    "dispatch": "4b2c4febd98d420a86b8e873e1531b01",
+    "profile": {
+      "path": "art-direction/characters/laban/v1.json",
+      "bytes": 690,
+      "sha256": "4a6863b7bb62423a5b74f7d9ec799409c2b528a8a32a1f2bc368edeb1d1931b2"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "f82bb40edcfa802c1df595a39106d51e8eade88b32ed880604e25759732003b0",
+    "prompt": {
+      "path": "production/portraits/prompts/laban-v1.txt",
+      "bytes": 1079,
+      "sha256": "230ce98069cd51747645cbc1d768c3380c3fd5df5ec0386fdc063554bf2e1e7a"
+    },
+    "original": {
+      "path": "production/portraits/originals/laban.png",
+      "sha256": "4937cbdae5e6404c9c12d501ce79ff6b150a05ae05da452aa05c995ada9f8a8f",
+      "bytes": 3517361
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/laban-80f89bb7-5e98-8325-ab5c-a45f39773dd4.json",
+      "sha256": "2a7fee7ffd1f76c33a811d1e770a8e9d07aed71177ac2736244a8d0725293c20",
+      "bytes": 2626
+    }
+  },
+  {
+    "person_id": "esau",
+    "name": "Esau",
+    "reference": "Genesis 25:25",
+    "worker": "000004",
+    "scheduler_run": "089fc6c7-3d7c-832f-869c-873ce0568a6f",
+    "dispatch": "b4e3b439915a4e4da27bc19cf0d291bf",
+    "profile": {
+      "path": "art-direction/characters/esau/v1.json",
+      "bytes": 652,
+      "sha256": "ca44ba15c7f77eb5f33dd097f37835ad665409290689a53332d0666380c1abd8"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "4310ad7d08d4a3164897aa80e4e670be57ae22474555a53ee7cb4a97bf2806ce",
+    "prompt": {
+      "path": "production/portraits/prompts/esau-v1.txt",
+      "bytes": 1053,
+      "sha256": "9aab64d1ac10c549694e0fa4a7eb5f955d0dda334093bb070f5a84f0543c4c23"
+    },
+    "original": {
+      "path": "production/portraits/originals/esau.png",
+      "sha256": "0b3d18b8e4ef883f18de2914c26eb704d9ff029012a3c022e938716a98453e95",
+      "bytes": 3597930
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/esau-089fc6c7-3d7c-832f-869c-873ce0568a6f.json",
+      "sha256": "26bda04f3d3afb5e34ccfe1f9a19b9e3bf7384927a4e03b01d2b903a4f5e98e2",
+      "bytes": 2596
+    }
+  },
+  {
+    "person_id": "jacob",
+    "name": "Jacob",
+    "reference": "Genesis 25:26",
+    "worker": "000005",
+    "scheduler_run": "a88530fc-ad28-8321-881a-2a76ef60f883",
+    "dispatch": "c9b7af04893045719ad570768fb6828a",
+    "profile": {
+      "path": "art-direction/characters/jacob/v1.json",
+      "bytes": 693,
+      "sha256": "189e1419e9e009f0f798cc48c412c65f0a8f9465460209da06a69db3b5c573e5"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "74a94d4c423d690e558f1028e8022d8025201465f2495d4772a637ca6ac98cd4",
+    "prompt": {
+      "path": "production/portraits/prompts/jacob-v1.txt",
+      "bytes": 1107,
+      "sha256": "867f7e2d364aff74e94d3d8650f379354ed0b23060c9cfeeeb953033ea9190bd"
+    },
+    "original": {
+      "path": "production/portraits/originals/jacob.png",
+      "sha256": "9c555417593a0684554f807bf478cf14d11363b4f569fe8da0c9d43e4711e934",
+      "bytes": 3576169
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/jacob-a88530fc-ad28-8321-881a-2a76ef60f883.json",
+      "sha256": "16b8aca59cecb2b941b99efa6d7294252ee5ea472d6494e2bca5ec82ad3a98da",
+      "bytes": 2654
+    }
+  }
+]
