@@ -1236,7 +1236,7 @@
     "methusael": {
       "id": "164a0fff5b2a415eb65231fdc69cf025",
       "worker": "000004",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "5439d4360c5276f229228679ab3a470d5e9a11e3",
       "run": "d17ff5d3-e668-8324-81e0-972ab48830ee",
       "claimed_from": "62114413912ba17660cb28bcb7707dd50ded18e1",
@@ -1256,7 +1256,25 @@
       "dispatch": "9452f9fa0cbf4fb2be9c27dc4dd182ff",
       "authorized_at": "2026-12-11T20:20:36+00:00",
       "reserved_head": "a62ae5f9714a6628cc08dcc14bf8e128882dfb92",
-      "proof": "8b30a36ea7988fcc11244165178892c580509ed67dde4e43c537d389c704570b"
+      "proof": "8b30a36ea7988fcc11244165178892c580509ed67dde4e43c537d389c704570b",
+      "original": {
+        "path": "production/portraits/originals/methusael.png",
+        "sha256": "237e139950f4c8859b75b7fb1fda7f4bb1d93d48918b3b2a1730636ded152ba4",
+        "bytes": 3686424
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "733e209ccd4edbd9f4e172ec2c19bd878733b63f",
+      "saved_at": "2026-12-11T20:24:59+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/methusael-d17ff5d3-e668-8324-81e0-972ab48830ee.json",
+        "sha256": "e1f6ea10856c1eba666cf876f723f87b188b46fdf78a2bf897f5c0d2388b302e",
+        "bytes": 2822
+      }
     },
     "lamech-son-of-methusael": {
       "id": "18043e8e97cd43d7bbf3943b7e1f31e5",

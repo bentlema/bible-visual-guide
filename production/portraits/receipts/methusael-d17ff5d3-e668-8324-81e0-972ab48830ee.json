@@ -1,0 +1,44 @@
+{
+  "person_id": "methusael",
+  "id": "164a0fff5b2a415eb65231fdc69cf025",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "5439d4360c5276f229228679ab3a470d5e9a11e3",
+  "run": "d17ff5d3-e668-8324-81e0-972ab48830ee",
+  "claimed_from": "62114413912ba17660cb28bcb7707dd50ded18e1",
+  "reserved_at": "2026-12-11T20:16:50+00:00",
+  "reserved_from": "071b980889a36e7b2e0e478d1ddb4155daea7826",
+  "attempt": "f4d4a433e36e4eeeaff9d97db85e5acf",
+  "prompt": {
+    "path": "production/portraits/prompts/methusael-v1.txt",
+    "bytes": 1250,
+    "sha256": "0a9f0e0ee14515d9f93866bdb81b66257028ea26dd9255408cfbf62b8f784cff"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "9452f9fa0cbf4fb2be9c27dc4dd182ff",
+  "authorized_at": "2026-12-11T20:20:36+00:00",
+  "reserved_head": "a62ae5f9714a6628cc08dcc14bf8e128882dfb92",
+  "proof": "8b30a36ea7988fcc11244165178892c580509ed67dde4e43c537d389c704570b",
+  "original": {
+    "path": "production/portraits/originals/methusael.png",
+    "sha256": "237e139950f4c8859b75b7fb1fda7f4bb1d93d48918b3b2a1730636ded152ba4",
+    "bytes": 3686424
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "733e209ccd4edbd9f4e172ec2c19bd878733b63f",
+  "saved_at": "2026-12-11T20:24:59+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Methusael. Identity in Genesis 4:18: Son of Mehujael. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: deep-set dark brown eyes beneath straight brows. Nose: short nose with a softly upturned tip. Hair: chestnut waves, distinct widow’s peak. Complexion: olive with a golden undertone. Build: broad torso, short neck. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
