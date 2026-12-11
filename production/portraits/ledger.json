@@ -57,7 +57,7 @@
     "enos": {
       "id": "fc65a0575b9d441aa6543e66c65c21a7",
       "worker": "000005",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "60f883b182fb51543627cc80189191741e1012b6",
       "run": "32a66d96-73bc-8327-b1a8-ce6928b71a4b",
       "claimed_from": "e4b58cf111472a3a04af034e6e42d779d22fd728",
@@ -77,7 +77,25 @@
       "dispatch": "e59c914216134e21b9135b222691b37f",
       "authorized_at": "2026-12-11T05:54:27+00:00",
       "reserved_head": "0609fbee46ff803a6e4f33b2229bcc08f52d8e54",
-      "proof": "69572b9775440b11bb9948a4200c0e957ba539288cc88d1ee00f299ccc3f5e58"
+      "proof": "69572b9775440b11bb9948a4200c0e957ba539288cc88d1ee00f299ccc3f5e58",
+      "original": {
+        "path": "production/portraits/originals/enos.png",
+        "sha256": "86466d1ebca7f8e7f17610441c29b7a76fb95bb5d78d9c4001e95959e1c25562",
+        "bytes": 3401718
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1123,
+        "height": 1400
+      },
+      "dispatch_head": "b197f301c56071e5a9fec364370e72de98f204ec",
+      "saved_at": "2026-12-11T05:58:28+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/enos-32a66d96-73bc-8327-b1a8-ce6928b71a4b.json",
+        "sha256": "eb1661611658c09c00415ee9675aaecd34d3eeed8d14eaadf7ff5aa28e6ee1b9",
+        "bytes": 2910
+      }
     }
   }
 }
