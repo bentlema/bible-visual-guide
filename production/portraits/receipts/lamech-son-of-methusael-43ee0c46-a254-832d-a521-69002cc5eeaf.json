@@ -1,0 +1,44 @@
+{
+  "person_id": "lamech-son-of-methusael",
+  "id": "18043e8e97cd43d7bbf3943b7e1f31e5",
+  "worker": "000005",
+  "state": "saved",
+  "assigned_from": "c3d5b1b88622e366584df22237317e03d06b294a",
+  "run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+  "claimed_from": "4ccac2702b4c8219465cb4649d102b43678bb6d3",
+  "reserved_at": "2026-12-11T20:27:27+00:00",
+  "reserved_from": "da36c65451ec0bfbc4bf95b804b87a1f364fd870",
+  "attempt": "2855427315da411787b3d0a4745c3eb5",
+  "prompt": {
+    "path": "production/portraits/prompts/lamech-son-of-methusael-v1.txt",
+    "bytes": 1331,
+    "sha256": "480d2b6fabeb13fd1910c53ffdeb8bd9601ae1502e6b7dad43705a2989214c2e"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "868ceff0bf4e4fa2a7136fe46ba41edd",
+  "authorized_at": "2026-12-11T20:30:58+00:00",
+  "reserved_head": "44fdd55378305d52665477c00eb9b08d4bf23f97",
+  "proof": "966abf59d9af4be06456984fdfe56ff2a92eae6c84329d5d0e21c7bbcb73e5ab",
+  "original": {
+    "path": "production/portraits/originals/lamech-son-of-methusael.png",
+    "sha256": "ca059d35af76a3f2761db4d4da37e67d1424fcf20523818f257a18ef456ba9a1",
+    "bytes": 3473248
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "80ea6698e653b0122424b27814e9224d39e7a52e",
+  "saved_at": "2026-12-11T20:35:00+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Lamech. Identity in Genesis 4:18: Son of Methusael. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: Long narrow lower face, projecting chin and hollow temples. Eyes: Close almond-shaped hazel-brown eyes under dense, low brows. Nose: Low nasal root, broad nostrils and a level tip. Hair: Black compact curls, hairline set high above a narrow forehead. Complexion: sun-browned tan. Build: slight frame, straight shoulders. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a clean diagonal from the ear toward the jaw angle. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
