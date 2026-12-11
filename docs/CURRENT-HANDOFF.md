@@ -2,6 +2,14 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
+## Issue 18 • December 10, 23:21 MST
+
+Reviewer 000006 completed occurrence `fb4d6e25-1580-832e-a348-d35138b0d6ca`. Both [Seth and Enos](../production/portraits/keys/early-family-revisions/README.md) are ready for Mark's individual decisions. The [independent receipt](../production/portraits/reviews/fb4d6e25-1580-832e-a348-d35138b0d6ca.json) records visual inspection and byte-for-byte key reproduction ([CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48726641642)). Enos's revised request and painting use light stubble. His v1 text specifies a tapered beard. Record Mark's choice before using his appearance in a scene.
+
+At source main `79e3ea7db1d2ebb78cf806ede68cc061a5e834c0`, 3 of 373 authorized originals are published. Together with the 14 recovered individual portraits this gives 17. Three deterministic keys are published. The census contains 409 individual profile records; the manifest checks returned 373 eligible requests and 29 cross-book pointers. Six recovered early-family individuals and two independently reviewed revisions await Mark. Eight Flood-era decisions stand.
+
+Nimrod's original and receipt are published. Worker A occurrence `0c19f922-1bd0-832c-be2e-606b6f530b3f` was still in progress at readback. Terah's ledger entry is dispatched to Worker B occurrence `d4919ca6-31e0-8326-9693-853623403be6`, also in progress. Preserve both. Reconcile their matching terminal results, compose the Nimrod/Terah key from saved originals, publish and verify CI before reusing Reviewer 000006. Next eligible identities in manifest order are Abraham and Lot. Narrative production remains held.
+
 <!-- issue18-runtime -->
 ## Current portrait production • December 10, 23:06 MST
 
