@@ -634,8 +634,10 @@
     "lots-younger-daughter": {
       "id": "9e786292f79948de90097cfadb035fe3",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "7e535393848693e4fda8218914fd4a2464487dee"
+      "state": "claimed",
+      "assigned_from": "7e535393848693e4fda8218914fd4a2464487dee",
+      "run": "e1ef93d6-f1dc-832a-9ddc-11201f811bb5",
+      "claimed_from": "61612d0aa7679aa17a2a3904eb8fce779621c980"
     },
     "lots-wife": {
       "id": "bc0526099884489f82da538c3fe279eb",
