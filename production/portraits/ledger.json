@@ -1113,10 +1113,23 @@
     "irad": {
       "id": "0a25baf606c64ef9aca75d63f662f695",
       "worker": "000005",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "09b96f162fc8f6bf41500696a2225238278a1719",
       "run": "906ed378-8674-832f-b06d-f6a2d3e54310",
-      "claimed_from": "bab72db4b19ccb14f80089bd22eaa6929e72fa93"
+      "claimed_from": "bab72db4b19ccb14f80089bd22eaa6929e72fa93",
+      "reserved_at": "2026-12-11T17:44:58+00:00",
+      "reserved_from": "fab3f213a38e8b49fd5066a18b5bfd496a079a3b",
+      "attempt": "294178de7c1b4616abefd12380120b27",
+      "prompt": {
+        "path": "production/portraits/prompts/irad-v1.txt",
+        "bytes": 1234,
+        "sha256": "c5dd93e8f122f4dfa12629373f197da71d5d607dab141b5b29dc42746453855a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      }
     }
   },
   "retired_zero_call_assignments": {
