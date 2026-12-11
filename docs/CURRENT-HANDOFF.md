@@ -4,29 +4,35 @@
 
 <!-- issue18-runtime -->
 
-## December 11 · Adah brings the published collection to 45
+## December 11 · Zillah is the 46th published portrait
 
-[45-person master key](../production/portraits/keys/overview-45/key.jpg) · [All original fingerprints in panel order](../production/portraits/keys/overview-45/members.json) · [Adah’s original, profile, exact prompt and receipt](../production/portraits/keys/adah-wife-of-lamech/README.md) · [Full-resolution labeled Adah](../production/portraits/keys/adah-wife-of-lamech/full-resolution.jpg).
+[46-person master key](../production/portraits/keys/overview-46/key.jpg) · [Ordered source fingerprints](../production/portraits/keys/overview-46/members.json) · [Zillah’s original, profile, prompt and receipt](../production/portraits/keys/zillah/README.md) · [Full-resolution labeled Zillah](../production/portraits/keys/zillah/full-resolution.jpg).
 
-| Genesis and Exodus | Count |
+| Genesis and Exodus | Verified count |
 | --- | ---: |
 | Chapters / verses inventoried | 90 / 2,746 |
 | Registry records / identified people | 421 / 387 |
-| Proposed individual profiles, including unresolved identities | 409, including 22 unresolved |
-| Finite portrait allowlist | 373 |
-| People with originals rendered and published | 45 (14 historical, 30 workers, 1 separately supplied Isaac) |
+| Proposed profiles | 409, including 22 unresolved identities |
+| Authorized first attempts | 373 |
+| People with originals rendered and published | 46 (14 historical, 31 workers, one owner-supplied Isaac) |
 | Owner-approved and independently reviewed | 35 |
-| Independently inspected likenesses awaiting Mark | 9, including Lamech with the execution caveat below |
-| Awaiting independent visual review | 1 (Adah, wife of Lamech) |
-| Identified people awaiting originals / unspent first attempts | 342 / 342 |
+| Independently inspected and awaiting Mark | 10 |
+| Awaiting first independent visual review | 1 (Zillah) |
+| Identified people awaiting originals / unspent first attempts | 341 / 341 |
 
-**Owner review.** [Jacob and Esau](../production/portraits/keys/esau-jacob/README.md), [Ahuzzath and Leah](../production/portraits/keys/ahuzzath-leah/README.md), [Irad](../production/portraits/keys/irad/README.md), [Rachel and Mehujael](../production/portraits/keys/rachel-mehujael/README.md), and [Methusael and his son Lamech](../production/portraits/keys/methusael-lamech/README.md). Revised Seth and Enos, all eight ark occupants and Isaac are among the 35 approved. Jacob’s twelve sons and Dinah have proposed profiles and prompts and still await originals. Exact historical native prompts remain unavailable for 14 recovered references.
+**Ready for Mark.** [Adah, wife of Lamech](../production/portraits/keys/adah-wife-of-lamech/full-resolution.jpg) joins [Jacob and Esau](../production/portraits/keys/esau-jacob/README.md), [Ahuzzath and Leah](../production/portraits/keys/ahuzzath-leah/README.md), [Irad](../production/portraits/keys/irad/README.md), [Rachel and Mehujael](../production/portraits/keys/rachel-mehujael/README.md), and [Methusael and his son Lamech](../production/portraits/keys/methusael-lamech/README.md). [Adah’s independent review](../production/portraits/reviews/8b1c88c2-c378-8331-bf6e-315b933b16b8.json) reproduced her keys and matched the worker receipt and terminal result. Her curls are fuller than the profile suggests. Lamech’s original and keys passed independent inspection. Worker B’s terminal report still belongs to the duplicate execution that stopped before the save. Preserve the original, receipt and spent dispatch. Keep B idle until the originating execution is reconciled.
 
-**Evidence.** At source main `21dc720f7c1d86e5c7c53bcfb7f1967a045cc24b`, the 373-entry manifest reproduced exactly, all 30 saved worker receipts matched their ledger rows, inputs and originals, all 45 original fingerprints matched, and the previous 44-person master reproduced byte for byte. The full suite passed (62 tests), the gallery matched and collection verification checked 195 accepted assets and the immutable PCE digest. The narrative queue remains disabled. The seven open PRs (#2, #9, #11, #13, #16, #17, #19) had successful workflows at their current heads.
+**Production evidence.** Worker A’s completed Zillah occurrence `2d251f20-b4e4-8323-9e87-02cf1c3e3421` reported one native call. Her 1,122 × 1,402 PNG is 3,499,797 bytes with SHA-256 `8da4654cdb71585f7e99f4d24b735c85f2c32344bd987aca4f353f26d2693f6f`. [Result push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48890986325). At `ba26a0baa97674559b7e6a84706b1f82aba7a4ee`, all 31 worker receipts matched their ledger rows, exact prompts and originals. The finite manifest reproduced exactly. The 46-person key verified all source fingerprints and reproduced the prior 45-person JPEG byte for byte. The actual narrative queue remains disabled. All seven open PR heads passed CI. Revised Seth and Enos, all eight ark occupants and Isaac are in the approved set. Jacob’s twelve sons and Dinah have profiles and prompts and await originals. Fourteen historical native prompts remain unavailable.
 
-Worker A occurrence `e62efc36-8294-832a-b8d6-dc96ac7c3daa` reported one native call. Adah’s original is 3,421,512 bytes, 1,024 × 1,536, SHA-256 `2e3bb9f4f46a6a395a55e9fa714f5af81c9e71763780d579c088f8afef127fe6`. [Published result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48880441921). [Reviewer 000006’s terminal findings](../production/portraits/reviews/4630c6a9-97a4-8326-ae06-a46c07ea87d2.json) verify Methusael and Lamech’s pixels, source bytes, transition history and comparison keys. Lamech’s saved receipt identifies Worker B occurrence 43ee0c46-a254-832d-a521-69002cc5eeaf, but its terminal report comes from a duplicate that stopped before the save. Keep the spent dispatch and original intact. Worker B remains finished and idle until the originating execution is reconciled.
+**Verified one-time starts, December 11 (Boise).** [Assignment and keys push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48896117691) passed before scheduling. Local verification passed all 62 tests, checked the offline gallery and verified 195 accepted assets and the immutable Scripture digest. At 4:18 p.m. the following existing fresh-chat slots read back active with their exact prompts, model, effort and prior occurrence preserved.
 
-**One-time schedule verified December 11 at 3:12 p.m. Boise.** Reviewer 000006 is scheduled at 3:20 p.m. for [Adah’s independent review](../production/portraits/keys/overview-45/reviewer-assignment.md), after [exact push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48886105670). Worker A 000004 is scheduled at 3:25 p.m. for Zillah, assignment `0e03095f6d0843cea2d321e28373e582` published at e3c0a90 with [passing CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48885757650). Coordinator 000003 is scheduled at 4:15 p.m. All three one-time slots read back active in fresh-chat mode with their prior model, effort and last occurrence preserved. The next coordinator should match terminal results to the actual published receipts and CI, produce Zillah’s comparison keys if saved, and continue the next eligible first attempt. Confirm any new owner decision against its exact reviewed version.
+| Time | Slot | Assignment |
+| --- | --- | --- |
+| 4:30 p.m. | Reviewer 000006, Sol / extra high | [Independent Zillah review](../production/portraits/keys/overview-46/reviewer-assignment.md). |
+| 4:35 p.m. | Worker A 000004, Sol / low | Jabal, Genesis 4:20, assignment `197b656211174c3f95c50edfa31e42f5`. The ledger shows assigned. |
+| 5:15 p.m. | Coordinator 000003, Astra / extra high | Reconcile actual terminal results and exact published bytes before advancing. |
+
+The next coordinator should verify Zillah’s independent report and, if Jabal is saved, verify his worker receipt, build his keys and assign independent review. Continue the next eligible canonical first attempt through a reconciled terminal worker slot. Preserve Worker B’s hold and any newer work.
 
 ## December 11 · 40 originals published; four likeness decisions are ready
 
