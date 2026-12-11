@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "character_id": "cain",
+  "version": 1,
+  "name": "Cain",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 4:1–17, 24–25"
+    ],
+    "summary": "Son of Adam and Eve; tiller of the ground; slew Abel; the LORD set a mark upon him to protect him from being slain; dwelt in Nod and fathered Enoch, and the text records the building of a city. No age or lifespan stated. Appearance and location of mark unknown.",
+    "age_anchors": [],
+    "source_note": "Genesis references checked against repository TEXT-PCE.txt at pinned main commit by base64 decoding the opening verses. Hebrews/Luke secondary references not independently checked in this session. Source recorded SHA-256 not recomputed in this session."
+  },
+  "appearance": {
+    "basis": "All physical traits and unstated wardrobe details are proposed artistic choices, not scriptural facts.",
+    "face": "Angular square face, low broad brow reminiscent of Adam, a slightly convex prominent nose, deep-set brown eyes, thick flat brows, wide jaw and defined chin.",
+    "hair": "Short dense dark brown curls with a slightly irregular hairline, full compact dark beard squared at jaw; no scar or mark invented.",
+    "complexion": "Medium warm olive-brown in the same natural family range as Abel and Seth.",
+    "build": "Medium-tall, robust compact frame with strong forearms and hands suited to cultivation as an artistic inference.",
+    "expression": "Neutral, serious and grounded in the reference; anger or distress only when a scene calls for it. No villain-coded anatomy.",
+    "wardrobe": "Rich umber outer wrap over plain earth-colored tunic, simple handmade construction as artistic reconstruction; no distinctive garment stated.",
+    "distinguishing_features": "Short tight curls and compact square beard contrast with Abel's longer face, soft waves and tapered beard; shared brow and family complexion."
+  },
+  "life_stages": [
+    {
+      "id": "adult-before-mark",
+      "visual_stage": "Adult cultivator at offerings, visually about 28–35; actual age unknown. Reference precedes the mark.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:1–17, 24–25"
+      ],
+      "notes": "Apparent age range is artistic; chronological age independent."
+    },
+    {
+      "id": "child",
+      "visual_stage": "Newborn at Genesis 4:1; preserve identity in age-appropriate childhood if needed.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:1"
+      ]
+    },
+    {
+      "id": "after-mark",
+      "visual_stage": "Same face and complexion. Mark exists, but form/location unknown; avoid invented permanent scar, tattoo, skin color change or symbol. Use framing where needed.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:15–16"
+      ]
+    },
+    {
+      "id": "father-city-era",
+      "visual_stage": "Adult father and city era; retain identity and age only qualitatively as passage does not supply a timeline.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:17"
+      ]
+    }
+  ],
+  "continuity_notes": "Short tight curls and compact square beard contrast with Abel's longer face, soft waves and tapered beard; shared brow and family complexion."
+}

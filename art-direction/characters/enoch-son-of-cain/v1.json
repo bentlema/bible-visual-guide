@@ -1,0 +1,53 @@
+{
+  "schema_version": 1,
+  "character_id": "enoch-son-of-cain",
+  "version": 1,
+  "name": "Enoch (son of Cain)",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 4:17–18"
+    ],
+    "summary": "Son of Cain and his unnamed wife, father of Irad. The city is called after him. Not Enoch son of Jared (Genesis 5:18–24). Exact ages and lifespan unknown.",
+    "age_anchors": [],
+    "source_note": "Genesis references checked against repository TEXT-PCE.txt at pinned main commit by base64 decoding the opening verses. Hebrews/Luke secondary references not independently checked in this session. Source recorded SHA-256 not recomputed in this session."
+  },
+  "appearance": {
+    "basis": "All physical traits and unstated wardrobe details are proposed artistic choices, not scriptural facts.",
+    "face": "Broad oval face with gently squared chin, slightly convex medium nose recalling Cain, wide-set brown eyes recalling his mother, strong gently angled eyebrows and smooth cheeks in youth.",
+    "hair": "Dark brown dense loose curls, slightly fuller on top and at temples than Cain's; no adult facial hair in childhood; adult version has a short rounded beard.",
+    "complexion": "Medium warm olive-brown in his parents' natural family range.",
+    "build": "Proportionate child build in childhood, later medium-height sturdy adult frame as artistic design.",
+    "expression": "Curious and composed, age appropriate.",
+    "wardrobe": "Rich ochre-gold simple wrap over cream tunic for reference child; no claim about actual pre-Flood fabric dyes.",
+    "distinguishing_features": "Distinct from Cain by wider-set eyes and rounded face; separate stable identity from Enoch son of Jared, who will receive a different design."
+  },
+  "life_stages": [
+    {
+      "id": "child-reference",
+      "visual_stage": "A child of approximately 7–9 apparent years for visual identity development only; Scripture mentions birth and fatherhood but does not narrate a childhood event or state his age.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:17–18"
+      ],
+      "notes": "Apparent age range is artistic; chronological age independent."
+    },
+    {
+      "id": "newborn",
+      "visual_stage": "At birth, newborn proportions, no invented narrative details.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:17"
+      ]
+    },
+    {
+      "id": "adult-father",
+      "visual_stage": "Adult at Irad's birth; visually mature adult, short rounded beard and stable wide-set eyes; chronological age unknown.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:18"
+      ]
+    }
+  ],
+  "continuity_notes": "Distinct from Cain by wider-set eyes and rounded face; separate stable identity from Enoch son of Jared, who will receive a different design."
+}

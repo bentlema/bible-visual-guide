@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "character_id": "abel",
+  "version": 1,
+  "name": "Abel",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 4:2–10, 25",
+      "Hebrews 11:4"
+    ],
+    "summary": "Son of Adam and Eve, brother of Cain; keeper of sheep; offered firstlings of his flock and their fat; killed by Cain. Exact age and lifespan unstated.",
+    "age_anchors": [],
+    "source_note": "Genesis references checked against repository TEXT-PCE.txt at pinned main commit by base64 decoding the opening verses. Hebrews/Luke secondary references not independently checked in this session. Source recorded SHA-256 not recomputed in this session."
+  },
+  "appearance": {
+    "basis": "All physical traits and unstated wardrobe details are proposed artistic choices, not scriptural facts.",
+    "face": "Long oval face, gently prominent cheekbones, straight narrower nose, almond-shaped brown eyes resembling Eve, soft curved brows, narrower jaw and gently rounded chin.",
+    "hair": "Dark brown medium-length loose waves swept back from forehead, soft tapered beard of medium length and neat moustache.",
+    "complexion": "Medium warm olive-brown in the same family range as Cain and Seth.",
+    "build": "Medium-tall, lean, strong shepherd's frame with natural proportions.",
+    "expression": "Calm, attentive and unforced; do not encode righteousness as a physical trait.",
+    "wardrobe": "Rich deep blue-green outer wrap over simple natural cream tunic, modest handcrafted appearance, possible simple wool texture as artistic reconstruction.",
+    "distinguishing_features": "Longer softer face, almond eyes, wavy hair and tapered beard contrast with Cain's broad jaw, dense curls and compact beard."
+  },
+  "life_stages": [
+    {
+      "id": "adult-shepherd",
+      "visual_stage": "Adult shepherd at offerings, visually about 23–32; age relative to Cain suggested by birth sequence, exact gap unknown.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:2–10, 25"
+      ],
+      "notes": "Apparent age range is artistic; chronological age independent."
+    },
+    {
+      "id": "newborn",
+      "visual_stage": "Newborn with natural infant proportions; no adult hair or beard.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:2"
+      ]
+    },
+    {
+      "id": "death",
+      "visual_stage": "Same adult identity as offering episode, no gratuitous injury or invented cause beyond the text.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:8–10"
+      ]
+    }
+  ],
+  "continuity_notes": "Longer softer face, almond eyes, wavy hair and tapered beard contrast with Cain's broad jaw, dense curls and compact beard."
+}
