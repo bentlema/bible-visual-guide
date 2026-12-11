@@ -851,6 +851,12 @@
       "worker": "000004",
       "state": "assigned",
       "assigned_from": "ec080cde8f345250bb1b075f8611e438e9e8cdc7"
+    },
+    "laban": {
+      "id": "bb6d2009b61e42d487e9c1e177116184",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "a8ae1f084f8eba322dfa6b03e186afd069127742"
     }
   },
   "retired_zero_call_assignments": {
