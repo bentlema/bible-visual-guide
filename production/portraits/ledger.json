@@ -1261,8 +1261,10 @@
     "lamech-son-of-methusael": {
       "id": "18043e8e97cd43d7bbf3943b7e1f31e5",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "c3d5b1b88622e366584df22237317e03d06b294a"
+      "state": "claimed",
+      "assigned_from": "c3d5b1b88622e366584df22237317e03d06b294a",
+      "run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+      "claimed_from": "4ccac2702b4c8219465cb4649d102b43678bb6d3"
     }
   },
   "retired_zero_call_assignments": {
