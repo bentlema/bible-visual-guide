@@ -720,7 +720,7 @@
     "abimelech-abraham": {
       "id": "f8155dd8b97c4ef6803370b095c35d79",
       "worker": "000005",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "aed183c2ebd413c23ba2c60e87602aa89499b5ab",
       "run": "8b232249-3508-832e-a850-d53c99bc7f41",
       "claimed_from": "b359f99199f1ce21c20d9ceef359bf4f7108dde7",
@@ -740,7 +740,25 @@
       "dispatch": "4ce51e24500b4b888ea4532342b124b6",
       "authorized_at": "2026-12-11T12:18:34+00:00",
       "reserved_head": "54460f3fa88f35a44879d6c5eed46d7d0a3f170a",
-      "proof": "779d53e26beeaab92cccb4303fdd38eb942002b9953196f440006cc8b7999cd5"
+      "proof": "779d53e26beeaab92cccb4303fdd38eb942002b9953196f440006cc8b7999cd5",
+      "original": {
+        "path": "production/portraits/originals/abimelech-abraham.png",
+        "sha256": "df07db3db9b3131581954ac559a7dfd689e80fd4a889fb75ff73f15b503e45a8",
+        "bytes": 3596501
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "b013d2336c73695796fce464bd3e11eb9f528cc6",
+      "saved_at": "2026-12-11T12:22:30+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/abimelech-abraham-8b232249-3508-832e-a850-d53c99bc7f41.json",
+        "sha256": "4aaddd26ff6b734856f086f162855af3c427a775d69da9aa5cb937e79a686386",
+        "bytes": 2913
+      }
     }
   },
   "retired_zero_call_assignments": {
