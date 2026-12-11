@@ -3,38 +3,60 @@
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
 <!-- issue18-runtime -->
-## December 11 · Both of Lot’s daughters are published
+## December 11 · Lot’s younger daughter is ready for Mark
 
-Lot’s elder daughter is the nineteenth candidate ready for Mark’s individual decision. Reviewer 000006 found her broader chin and more open amber eyes distinguish her from Lot. Their long faces and dark waves give them a family resemblance. The wrap obscures her shoulders. [Independent full-resolution review](../production/portraits/reviews/83b9038a-5fdc-8327-bdf0-f91266f635b1.json) · [Review CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48768800828)
+Reviewer 000006 inspected the younger daughter at full resolution and verified the original and three-person key. Her shorter lower face, narrower chin and blunter nose tip distinguish her from her sister. Loose curls obscure her earlobes. [Independent decision](../production/portraits/reviews/15e206c5-73cc-8325-bf1e-d24998df2956.json) · [Review CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48777221826)
 
-Worker B’s completed occurrence e1ef93d6-f1dc-832a-9ddc-11201f811bb5 reported one native call. Its younger-daughter original on main matched the receipt, exact prompt and profile. The PNG is 1,086 × 1,448 pixels and 3,532,294 bytes, SHA-256 9c38543faecc2b0fc10cea2191f943f869980b1873c1fdff0712afbb75936c7c. Full-resolution independent review is pending. [Three-person labeled key, originals, profiles, prompts and receipts](../production/portraits/keys/lot-and-daughters/README.md) · [Result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48767481398) · [Key publication](https://github.com/bentlema/bible-visual-guide/commit/aed183c2ebd413c23ba2c60e87602aa89499b5ab)
-
-| Genesis and Exodus | Verified count |
+| Genesis and Exodus | Verified |
 | --- | ---: |
-| Chapters audited / verses covered | 90 / 2,746 |
-| Registry records / individually identified candidates | 421 / 387 |
-| Proposed profiles, including 22 unresolved identifications | 409 |
-| Finite manifest after excluding 14 recovered individual originals | 373 |
-| Published individual originals, including 14 recovered and 14 worker originals | 28 |
-| Version-specific owner decisions / ready for Mark / awaiting independent review | 8 / 19 / 1 |
-| Individuals without originals / remaining eligible first attempts | 359 / 358 |
-| Labeled keys rebuilt identically from verified originals | 11 |
+| Chapters inventoried / verses covered | 90 / 2,746 |
+| Registry entries / individually identified candidates | 421 / 387 |
+| Written profiles including 22 unresolved identifications | 409 |
+| Finite requests after excluding 14 recovered individual originals | 373 |
+| Individual originals rendered and published | 30 (14 recovered + 16 worker originals) |
+| Prior owner decisions / ready for Mark / pending independent pixel review | 8 / 20 / 2 |
+| Individuals without an original / eligible first attempts remaining | 357 / 356 |
+| Labeled keys reproduced from exact originals | 13 |
 
-Coordinator f465719c-c318-832d-9a04-ab5114d8cbdd checked source main c169f3be4e474a51f7abc3ddeb9083ac14d90de1, all 14 worker receipts against originals and exact inputs, the 14 recovered originals, all 11 keys, the KJV PCE checksum, manifest compilation, three downstream terminal results and the disabled narrative queue. Open PRs #2, #9, #11, #13, #16 and #17 remain separate. Isaac’s only attempt is spent. Historical prompt bytes remain unavailable for the recovered individual originals. The eight ark decisions and the revised Seth and Enos links are in the previous checkpoint below.
+Both prior workers completed with one native call each. Lot’s wife (000004, 29fcf557-01cc-8327-84b5-9afcd57e630a) and Abimelech of Genesis 20 (000005, 8b232249-3508-832e-a850-d53c99bc7f41) are published. The coordinator verified their originals, receipts and exact inputs on main and reproduced both new keys. [Lot and his household](../production/portraits/keys/lot-household/README.md) · [Abimelech and Pharaoh](../production/portraits/keys/gerar-and-egypt/README.md) · [Worker A result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48777997880) · [Worker B result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48781776483)
 
-Lot’s wife remains eligible. Worker A occurrence a0747841-9408-832a-919d-e0de2e50c39c reported zero native calls. Its draft claim 379a4a09 was never published. Every main commit between assignment ba4dd6aa and this checkpoint’s initial source retained the unclaimed row with assignment bc0526099884489f82da538c3fe279eb. The fresh worker must claim independently under its own occurrence. Worker B’s next manifest identity is Abimelech of Genesis 20, assignment f8155dd8b97c4ef6803370b095c35d79 at [39376611](https://github.com/bentlema/bible-visual-guide/commit/3937661134b0da9308a01c483db90006c227193f).
+Coordinator e2db8066-97f4-8322-92d7-990fe367c5e7 reconciled source main 381854504fc8eae3062218259f9a5c30f989b207 with the three terminal scheduler results. The manifest recompiled, the pinned PCE checksum matched, all 16 worker originals matched their receipts and inputs, and the two recovery keys verified all 14 recovered individual originals. Isaac’s attempt remains spent. Historical prompt bytes remain unavailable for the recovered originals. The narrative queue is disabled. Open PRs #2, #9, #11, #13, #16 and #17 remain separate. [Seth and Enos](../production/portraits/keys/early-family-revisions/README.md) · [Eight ark decisions](../art-direction/reference-batches/noah-household-01/owner-decisions.json) · [Registry and exclusions](../production/portraits/README.md)
 
-The December 11 scheduler readbacks confirmed the following one-time starts (MST). All four retained their models, reasoning settings, fresh-chat mode and prior run results.
+### Individual portraits ready for Mark
 
-| Slot | Start | Assignment verified on main |
+| Person | Scripture | Original and profile | Labeled key |
+| --- | --- | --- | --- |
+| Adam | Genesis 5:1–5 | [Portrait](../art-direction/reference-recovery/early-family/rich-color/adam.png) · [Profile](https://github.com/bentlema/bible-visual-guide/blob/a851587f23349a1ee162e8141232a7ae9548507b/art-direction/characters/adam/v1.json) | [Key](../art-direction/reference-recovery/early-family-six-key.png) |
+| Eve | Genesis 3:20 | [Portrait](../art-direction/reference-recovery/early-family/rich-color/eve.png) · [Profile](https://github.com/bentlema/bible-visual-guide/blob/a851587f23349a1ee162e8141232a7ae9548507b/art-direction/characters/eve/v1.json) | [Key](../art-direction/reference-recovery/early-family-six-key.png) |
+| Cain | Genesis 4:1–2 | [Portrait](../art-direction/reference-recovery/early-family/rich-color/cain.png) · [Profile](https://github.com/bentlema/bible-visual-guide/blob/a851587f23349a1ee162e8141232a7ae9548507b/art-direction/characters/cain/v1.json) | [Key](../art-direction/reference-recovery/early-family-six-key.png) |
+| Abel | Genesis 4:2 | [Portrait](../art-direction/reference-recovery/early-family/rich-color/abel.png) · [Profile](https://github.com/bentlema/bible-visual-guide/blob/a851587f23349a1ee162e8141232a7ae9548507b/art-direction/characters/abel/v1.json) | [Key](../art-direction/reference-recovery/early-family-six-key.png) |
+| Cain’s wife | Genesis 4:17 | [Portrait](../art-direction/reference-recovery/early-family/rich-color/cains-wife.png) · [Profile](https://github.com/bentlema/bible-visual-guide/blob/a851587f23349a1ee162e8141232a7ae9548507b/art-direction/characters/cains-wife/v1.json) | [Key](../art-direction/reference-recovery/early-family-six-key.png) |
+| Enoch, son of Cain | Genesis 4:17 | [Portrait](../art-direction/reference-recovery/early-family/rich-color/enoch-son-of-cain.png) · [Profile](https://github.com/bentlema/bible-visual-guide/blob/a851587f23349a1ee162e8141232a7ae9548507b/art-direction/characters/enoch-son-of-cain/v1.json) | [Key](../art-direction/reference-recovery/early-family-six-key.png) |
+| Seth | Genesis 4:25 | [Portrait](../production/portraits/originals/seth.png) · [Profile](../art-direction/characters/seth/v1.json) | [Key](../production/portraits/keys/early-family-revisions/key-001.png) |
+| Enos | Genesis 4:26 | [Portrait](../production/portraits/originals/enos.png) · [Profile](../art-direction/characters/enos/v1.json) | [Key](../production/portraits/keys/early-family-revisions/key-001.png) |
+| Nimrod | Genesis 10:8 | [Portrait](../production/portraits/originals/nimrod.png) · [Profile](../art-direction/character-registry/genesis-v1.json) | [Key](../production/portraits/keys/nimrod-terah/key-001.png) |
+| Terah | Genesis 11:24 | [Portrait](../production/portraits/originals/terah.png) · [Profile](../art-direction/character-registry/genesis-v1.json) | [Key](../production/portraits/keys/nimrod-terah/key-001.png) |
+| Abraham | Genesis 11:26 | [Portrait](../production/portraits/originals/abraham.png) · [Profile](../art-direction/characters/abraham/v1.json) | [Key](../production/portraits/keys/abraham-lot/key-001.png) |
+| Lot | Genesis 11:27 | [Portrait](../production/portraits/originals/lot.png) · [Profile](../art-direction/characters/lot/v1.json) | [Key](../production/portraits/keys/abraham-lot/key-001.png) |
+| Pharaoh in Abram's day | Genesis 12:15 | [Portrait](../production/portraits/originals/pharaoh-abram.png) · [Profile](../art-direction/character-registry/genesis-v1.json) | [Key](../production/portraits/keys/genesis-12-ruler-and-patriarch/key-001.png) |
+| Sarah | Genesis 11:29 | [Portrait](../production/portraits/originals/sarah.png) · [Profile](../art-direction/characters/sarah/v1.json) | [Key](../production/portraits/keys/sarah-bera/key-001.png) |
+| Bera | Genesis 14:2 | [Portrait](../production/portraits/originals/bera.png) · [Profile](../art-direction/character-registry/genesis-v1.json) | [Key](../production/portraits/keys/sarah-bera/key-001.png) |
+| Melchizedek | Genesis 14:18 | [Portrait](../production/portraits/originals/melchizedek.png) · [Profile](../art-direction/character-registry/genesis-v1.json) | [Key](../production/portraits/keys/melchizedek-hagar/key-001.png) |
+| Hagar | Genesis 16:1 | [Portrait](../production/portraits/originals/hagar.png) · [Profile](../art-direction/characters/hagar/v1.json) | [Key](../production/portraits/keys/melchizedek-hagar/key-001.png) |
+| Ishmael | Genesis 16:11 | [Portrait](../production/portraits/originals/ishmael.png) · [Profile](../art-direction/characters/ishmael/v1.json) | [Key](../production/portraits/keys/hagar-ishmael/key-001.png) |
+| Lot's elder daughter | Genesis 19:8 | [Portrait](../production/portraits/originals/lots-elder-daughter.png) · [Profile](../art-direction/character-registry/genesis-v1.json) | [Key](../production/portraits/keys/lot-and-daughters/key-001.png) |
+| Lot's younger daughter | Genesis 19:8 | [Portrait](../production/portraits/originals/lots-younger-daughter.png) · [Profile](../art-direction/character-registry/genesis-v1.json) | [Key](../production/portraits/keys/lot-and-daughters/key-001.png) |
+
+### Published assignments and one-time scheduler readbacks
+
+Verified at 05:45 MST on December 11 against main 603a54dfee039eba225cc61a9670d62cd88486a0. Each existing task retained its model, reasoning setting, fresh-chat mode and prior result. Each one-time start below is a scheduler confirmation. Reconcile the actual occurrence before counting work.
+
+| Slot | December 11 start (MST) | Assignment |
 | --- | --- | --- |
-| Worker A, 000004 | 04:41:15 | Lot’s wife, same unclaimed identity and fresh occurrence. [Assignment CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48763233962) |
-| Reviewer, 000006 | 04:47:06 | Lot’s younger daughter with her sister and father. [Review brief](../production/portraits/keys/lot-and-daughters/reviewer-assignment.md) · [Key and brief CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48773947169) |
-| Worker B, 000005 | 05:04:11 | Abimelech, the king in Genesis 20. [Assignment CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48774055570) |
-| Coordinator, 000003 | 05:35:46 | Read actual occurrences, receipts, live main and exact CI before releasing fresh slots. |
-
-Verified at 04:36 MST on December 11 against main 3937661134b0da9308a01c483db90006c227193f. Confirm terminal outcomes before counting new work. Add Lot’s wife to the family key if her original is published. Preserve Isaac’s spent attempt, Sarah’s archived incident, independent decisions and narrative holds. Only Mark approves the final likenesses.
-
+| Worker A 000004 | 05:50:39 | Rebekah, assignment 0e5725a9cc004492bf23f154d825e93c. [Publication](https://github.com/bentlema/bible-visual-guide/commit/d12db5546c7eeb92cfb48001ff74bbd9d4cc88aa) · [CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48784749883) |
+| Reviewer 000006 | 05:53:48 | [Lot’s wife and Abimelech review brief](../production/portraits/keys/lot-household/reviewer-assignment.md), same publication and successful CI as Rebekah. |
+| Worker B 000005 | 06:09:56 | Ephron, assignment cd4f941023e84f399d7bb7f3f43294e0. [Publication](https://github.com/bentlema/bible-visual-guide/commit/603a54dfee039eba225cc61a9670d62cd88486a0) · [CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48784821273) |
+| Coordinator 000003 | 06:40:58 | Verify terminal receipts, exact original and input hashes, reviewer decisions and successful publication CI before reusing a terminal slot. If either worker saves its original, publish a deterministic key and arrange independent review. |
 
 ## December 11 · Ishmael ready for Mark; Lot’s elder daughter published
 
