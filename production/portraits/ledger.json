@@ -806,10 +806,23 @@
     "ephron": {
       "id": "cd4f941023e84f399d7bb7f3f43294e0",
       "worker": "000005",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "d12db5546c7eeb92cfb48001ff74bbd9d4cc88aa",
       "run": "ed6a6346-a2d4-8331-b624-b3f742788012",
-      "claimed_from": "3e54bbf4a1d5e2434d6d05fbc3c3795646b32c83"
+      "claimed_from": "3e54bbf4a1d5e2434d6d05fbc3c3795646b32c83",
+      "reserved_at": "2026-12-11T13:15:29+00:00",
+      "reserved_from": "29ecde5bbbd7463f91f287a6fa48bdbb3822af65",
+      "attempt": "65820b3aa51c4616b46fefbc5a926445",
+      "prompt": {
+        "path": "production/portraits/prompts/ephron-v1.txt",
+        "bytes": 1216,
+        "sha256": "ea737235a148327e99a39960451cdb0ca0bebb1093640959377edd31e91cd8e5"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      }
     }
   },
   "retired_zero_call_assignments": {
