@@ -1,0 +1,394 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "c6499e4e-29c0-832a-aa81-f5fe06aefa8b",
+  "review_started_at": "2026-12-11T23:26:46.313029Z",
+  "reviewed_at": "2026-12-11T23:30:44+00:00",
+  "image_generation_calls": 0,
+  "ledger_edits": 0,
+  "prior_reviewer_occurrence": {
+    "scheduler_run": "8b1c88c2-c378-8331-bf6e-315b933b16b8",
+    "recorded_status": "completed",
+    "completed_at": "2026-12-11T22:28:31.592745Z",
+    "report": {
+      "path": "production/portraits/reviews/8b1c88c2-c378-8331-bf6e-315b933b16b8.json",
+      "sha256": "35a74881df5b322a91bc622c8f2b221722bcc20b6fec71e7ff11c37b3462682e",
+      "bytes": 16446
+    },
+    "commit": "06509cdbd811e378648e78480c2ea03187e9955c",
+    "push_ci": 48888829984
+  },
+  "assignment": {
+    "path": "production/portraits/keys/overview-46/reviewer-assignment.md",
+    "sha256": "755b0018fa97eb99f482572c34e557d69f35db59644fb8bac56d66d79569f4ce",
+    "bytes": 699,
+    "commit": "ba26a0baa97674559b7e6a84706b1f82aba7a4ee",
+    "push_ci": 48896117691
+  },
+  "source_commit": "ba26a0baa97674559b7e6a84706b1f82aba7a4ee",
+  "live_main_checked": "37159a7c42e1e56d2e9ef14cbef81f441f0548fe",
+  "source_push_ci": 48896117691,
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "bytes": 4492936
+  },
+  "zillah": {
+    "person_id": "zillah",
+    "reference": "Genesis 4:19",
+    "owner_review": "pending",
+    "master_panel": 46,
+    "asset_integrity": "verified",
+    "inputs_and_receipt": {
+      "person_id": "zillah",
+      "name": "Zillah",
+      "reference": "Genesis 4:19",
+      "worker": "000004",
+      "scheduler_run": "2d251f20-b4e4-8323-9e87-02cf1c3e3421",
+      "dispatch": "324b13ee46ef456db8ec9a6ed2b80d0a",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/zillah/profile_v1",
+      "profile_record_sha256": "ea72366c3689039d40623c07d90098ebf772ef764217d0d602c6a381cac2b348",
+      "prompt": {
+        "path": "production/portraits/prompts/zillah-v1.txt",
+        "bytes": 1214,
+        "sha256": "ac0de39a87d2cfcbdfac5d9804f22e4d3abac61d78147f8529fa819b9c316c6e"
+      },
+      "original": {
+        "path": "production/portraits/originals/zillah.png",
+        "sha256": "8da4654cdb71585f7e99f4d24b735c85f2c32344bd987aca4f353f26d2693f6f",
+        "bytes": 3499797
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/zillah-2d251f20-b4e4-8323-9e87-02cf1c3e3421.json",
+        "sha256": "37ff7529c8c1f53b88661ad367cf97e274b3e9e07d8279f48808f358995a13ed",
+        "bytes": 2777
+      }
+    },
+    "original_image": {
+      "mime_type": "image/png",
+      "width": 1122,
+      "height": 1402
+    },
+    "original_git_blob_sha": "edc2453aef9ac3b737f9119fba616663530a5a56",
+    "assignment_id": "0e03095f6d0843cea2d321e28373e582",
+    "attempt": "1d6943dc75be433ba273324a6152972e",
+    "dispatch": "324b13ee46ef456db8ec9a6ed2b80d0a",
+    "recorded_times": {
+      "reserved_at": "2026-12-11T22:30:36+00:00",
+      "authorized_at": "2026-12-11T22:34:26+00:00",
+      "saved_at": "2026-12-11T22:39:03+00:00"
+    },
+    "source_ledger": {
+      "path": "production/portraits/ledger.json",
+      "sha256": "b422c689db2d7ee90d014ddfee96f2ae194497ccb2c8eebe5423215d9d9d7b9b",
+      "bytes": 61709
+    },
+    "manifest": {
+      "path": "production/portraits/manifest.json",
+      "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+      "bytes": 335154
+    },
+    "manifest_review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    },
+    "publication_chain": [
+      {
+        "transition": "assignment",
+        "commit": "e3c0a90c1b17de1ab1405af00a760adcb3b5da8c",
+        "parent": "37362323be0dc3ad942b2d71aa163a468b49be4c",
+        "commit_timestamp": "2026-12-11T15:06:23-07:00",
+        "push_ci": 48885757650,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "transition": "claim",
+        "commit": "7f53b0044275e652ac18b83296cf38737f7c54fb",
+        "parent": "06509cdbd811e378648e78480c2ea03187e9955c",
+        "commit_timestamp": "2026-12-11T15:26:27-07:00",
+        "push_ci": 48889006883,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "transition": "reservation",
+        "commit": "ddaea56bc64261686430e1ec5ec52366308c746f",
+        "parent": "7f53b0044275e652ac18b83296cf38737f7c54fb",
+        "commit_timestamp": "2026-12-11T15:30:40-07:00",
+        "push_ci": 48889650327,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "transition": "authorization",
+        "commit": "d6f7bc0a0bb6e92df6e3e7fc2a0c3f770fbcebec",
+        "parent": "ddaea56bc64261686430e1ec5ec52366308c746f",
+        "commit_timestamp": "2026-12-11T15:34:30-07:00",
+        "push_ci": 48890255998,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "transition": "saved result",
+        "commit": "b353b855c7e500f4bffa1a7f33e8e8b952783fbd",
+        "parent": "d6f7bc0a0bb6e92df6e3e7fc2a0c3f770fbcebec",
+        "commit_timestamp": "2026-12-11T15:39:18-07:00",
+        "push_ci": 48890986325,
+        "push_ci_conclusion": "success"
+      }
+    ],
+    "worker_occurrence": {
+      "task_slot": "000004",
+      "scheduler_run": "2d251f20-b4e4-8323-9e87-02cf1c3e3421",
+      "recorded_status": "completed",
+      "started_at": "2026-12-11T22:21:47.337606Z",
+      "completed_at": "2026-12-11T22:43:02.953980Z",
+      "result_created_at": "2026-12-11T22:43:02.280494Z",
+      "native_calls_reported": 1,
+      "native_call_start_reported": "2026-12-11T22:38:19.964Z",
+      "native_call_end_reported": "2026-12-11T22:38:38.266Z",
+      "native_call_duration_seconds_reported": 18.302,
+      "provider_usage": "unavailable",
+      "ownership": "The completed occurrence and the terminal result have the same UUID as the saved ledger and receipt. The result names the exact commit, paths, size, digest, dimensions and five push runs. Its reported call falls between authorization and save, within the completed occurrence. The comparison is against the published original and the worker’s account of the native return."
+    },
+    "technical_findings": [
+      "Verified the assignment, claim, reservation, dispatch and save against their actual parents, ledger state, ownership and successful push CI. The other ledger rows and top-level pins were identical across each transition. The save added the original and receipt alongside the ledger update.",
+      "Matched the manifest and its review, the Genesis registry fingerprint and canonical individual profile digest, and the exact 1,214-byte UTF-8 prompt with transparent background false. The receipt fields match the saved ledger. The same original and inputs are present at save, review assignment and inspected main. The original fully decoded as a 1,122 × 1,402 PNG."
+    ],
+    "visual_findings": {
+      "scripture_and_artistic_scope": "Genesis 4:19 identifies Zillah as one of Cain-line Lamech’s two wives alongside Adah. Genesis 4:22 identifies her as Tubalcain’s mother and names Naamah as his sister. The reference-stage age, facial features, coloring, hairstyle and clothing are artistic choices.",
+      "observed": "One unlettered adult three-quarter head-and-shoulders study. The painted face has hooded brown eyes, prominent cheekbones, a tapered angular jaw and a rounded forehead framed by abundant dark curls. An ochre woven wrap with muted reddish stripes sits over a plain light tunic. Rich pigments, warm paper, fine hatching, a quiet backdrop and clear light across the cheek and neck carry the established watercolor and engraved-pen treatment.",
+      "comparison": "Adah shares the three-quarter pose, pronounced cheekbones and dark curls. At the same scale, Zillah has heavier upper lids, a longer-looking lower face, a more angular jaw, looser curls and warmer, lighter coloring. Adah’s eyes look more open and her nasal base broader. The ochre and smoke-blue wraps reinforce a difference already visible in the faces. Lot’s younger daughter is the closest curl comparison, with rounder, more open eyes and a shorter-looking lower face. Cain’s wife has a similarly angular silhouette but a different brow and eye contour and longer, looser waves. Rebekah shares the ochre palette and has a covered, braided silhouette. The other twelve women in the master were also checked at comparable scale.",
+      "uncertainties": "The image reads more golden and copper than distinctly olive, with amber lighting affecting the impression. The brows arc visibly, the nose bridge reads more defined than low, and the nasal base is less broad than the prompt suggests. Some sections of hair read as loose ringlets or waves. The crop limits assessment of frame and leaves limb length unassessable."
+    },
+    "decision": "ready-for-owner-likeness-decision"
+  },
+  "genesis_women_comparison_sources": [
+    {
+      "panel": 2,
+      "person_id": "eve",
+      "original": {
+        "path": "art-direction/reference-recovery/early-family/rich-color/eve.png",
+        "sha256": "5a8f3a6b7b22dbdf20c75ce063ad1b98fadcaa0fad5e751f961012b4cc3c42ab",
+        "bytes": 3416582
+      }
+    },
+    {
+      "panel": 5,
+      "person_id": "cains-wife",
+      "original": {
+        "path": "art-direction/reference-recovery/early-family/rich-color/cains-wife.png",
+        "sha256": "5df9556b6775226cd246541b3b1265fba3218eb3873114ff33b42462b5101ac4",
+        "bytes": 3555713
+      }
+    },
+    {
+      "panel": 10,
+      "person_id": "noahs-wife",
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/noahs-wife.png",
+        "sha256": "2da30248c364da965df729183ba42895c2d1c9ba7110e83244e2b9630110b85b",
+        "bytes": 3343429
+      }
+    },
+    {
+      "panel": 12,
+      "person_id": "shems-wife",
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/shems-wife.png",
+        "sha256": "0257173773ac30e60f235a2bc9ed57417fcb73a5cb731621c017e68c01556097",
+        "bytes": 3607032
+      }
+    },
+    {
+      "panel": 14,
+      "person_id": "hams-wife",
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/hams-wife.png",
+        "sha256": "061d5859e6d05f9c658e655473d291dc4f6ddc86d351dfc47ff3129bb2471688",
+        "bytes": 3512903
+      }
+    },
+    {
+      "panel": 16,
+      "person_id": "japheths-wife",
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/japheths-wife.png",
+        "sha256": "6d4f7e89b52c763feb2e6565de718c1c168fcb97593c3205010fbf1015fb565f",
+        "bytes": 3286237
+      }
+    },
+    {
+      "panel": 20,
+      "person_id": "sarah",
+      "original": {
+        "path": "production/portraits/originals/sarah.png",
+        "sha256": "b78af75ffedee02ea8cb46870569d544439ed414d3305e5ab7e7c8b99b36824f",
+        "bytes": 3303028
+      }
+    },
+    {
+      "panel": 23,
+      "person_id": "hagar",
+      "original": {
+        "path": "production/portraits/originals/hagar.png",
+        "sha256": "e5dd38add4efaf11f0cce926855d593bd4dbdd00afb35b8ae1e211d00cf63225",
+        "bytes": 3527193
+      }
+    },
+    {
+      "panel": 26,
+      "person_id": "lots-wife",
+      "original": {
+        "path": "production/portraits/originals/lots-wife.png",
+        "sha256": "9004c9adf1f2a6cd80a1395b42e8b72efe131c7b8569fa605dcbb30c9a62445e",
+        "bytes": 3559156
+      }
+    },
+    {
+      "panel": 27,
+      "person_id": "lots-elder-daughter",
+      "original": {
+        "path": "production/portraits/originals/lots-elder-daughter.png",
+        "sha256": "fe0d4e0394e20363402ff5c1a5d376e100bc1a1f29c98cd613c216ca8e30a3ac",
+        "bytes": 3521259
+      }
+    },
+    {
+      "panel": 28,
+      "person_id": "lots-younger-daughter",
+      "original": {
+        "path": "production/portraits/originals/lots-younger-daughter.png",
+        "sha256": "9c38543faecc2b0fc10cea2191f943f869980b1873c1fdff0712afbb75936c7c",
+        "bytes": 3532294
+      }
+    },
+    {
+      "panel": 31,
+      "person_id": "rebekah",
+      "original": {
+        "path": "production/portraits/originals/rebekah.png",
+        "sha256": "48faa3f77fa7cfcfde89c754254408a12bc98ff769b06ac69aaf74617a35e02f",
+        "bytes": 3684239
+      }
+    },
+    {
+      "panel": 33,
+      "person_id": "rebekahs-mother",
+      "original": {
+        "path": "production/portraits/originals/rebekahs-mother.png",
+        "sha256": "81f53ca80fa57eb3466db7ffafdaf5593d1c621fd9ccfdc7c11980ec383d46b5",
+        "bytes": 3908780
+      }
+    },
+    {
+      "panel": 38,
+      "person_id": "leah",
+      "original": {
+        "path": "production/portraits/originals/leah.png",
+        "sha256": "d8b17091b43221a6704f96e5442074c55721c92c5909510976aba1f230617bcb",
+        "bytes": 3694001
+      }
+    },
+    {
+      "panel": 41,
+      "person_id": "rachel",
+      "original": {
+        "path": "production/portraits/originals/rachel.png",
+        "sha256": "508f0542799160da6ce2f30f1e966eb5ebe5740b5fc9a8d4ceabbe3226859764",
+        "bytes": 3707324
+      }
+    },
+    {
+      "panel": 45,
+      "person_id": "adah-wife-of-lamech",
+      "original": {
+        "path": "production/portraits/originals/adah-wife-of-lamech.png",
+        "sha256": "2e3bb9f4f46a6a395a55e9fa714f5af81c9e71763780d579c088f8afef127fe6",
+        "bytes": 3421512
+      }
+    },
+    {
+      "panel": 46,
+      "person_id": "zillah",
+      "original": {
+        "path": "production/portraits/originals/zillah.png",
+        "sha256": "8da4654cdb71585f7e99f4d24b735c85f2c32344bd987aca4f353f26d2693f6f",
+        "bytes": 3499797
+      }
+    }
+  ],
+  "keys": {
+    "pillow": "13.0.0",
+    "jpeg_turbo": "3.2.0",
+    "source_key_receipt": {
+      "path": "production/portraits/keys/zillah/receipt.json",
+      "sha256": "111b25b65426585898dab4a1dac625456186e193ee8bb8d0f00ccf0494923dff",
+      "bytes": 2196
+    },
+    "outputs": [
+      {
+        "path": "production/portraits/keys/zillah/key-001.png",
+        "sha256": "dc76f60914b050aa59e0ed791e210eb9ec15bfcd014abd2b777fe059f18a58a9",
+        "bytes": 218384,
+        "git_blob": "021471fc639320739ebc7f6b5b55e27e730c4b80",
+        "byte_identical": true,
+        "width": 330,
+        "height": 430,
+        "mime_type": "image/png"
+      },
+      {
+        "path": "production/portraits/keys/zillah/full-resolution.jpg",
+        "sha256": "a8dcad19bbcf3d6c0bd152905813f7b45922ec742267bb593c595941cbebf727",
+        "bytes": 991032,
+        "git_blob": "4065b1e5bfbf00da5fcb77d0a9f4ef21846b5efc",
+        "byte_identical": true,
+        "width": 1154,
+        "height": 1550,
+        "mime_type": "image/jpeg"
+      },
+      {
+        "path": "production/portraits/keys/overview-45/key.jpg",
+        "sha256": "9ac7744c2aa9c2c40be26255ef00660634ae85ac83379d72e92788d997994672",
+        "bytes": 3037092,
+        "git_blob": "cc571c41d52f8463681ef9ac76260555d363874e",
+        "byte_identical": true,
+        "width": 1980,
+        "height": 3440,
+        "mime_type": "image/jpeg"
+      },
+      {
+        "path": "production/portraits/keys/overview-46/key.jpg",
+        "sha256": "f254358051d6f8986bbd4a9dc2c23dcf2438481dc14b1f00a96b9bdcb8c8bf80",
+        "bytes": 3102649,
+        "git_blob": "bfbb5a17f714ac30734f57a84971eb81fbf2ed8f",
+        "byte_identical": true,
+        "width": 1980,
+        "height": 3440,
+        "mime_type": "image/jpeg"
+      },
+      {
+        "path": "production/portraits/keys/overview-46/members.json",
+        "sha256": "476a31770e6f623fb3992f8620f7e1268e57bcbea9ea13b8618f7aa494ae1b85",
+        "bytes": 46883,
+        "git_blob": "797ce77087735d7a751d6791308373b5f4803f5a",
+        "byte_identical": true
+      }
+    ],
+    "originals_fingerprinted": 46,
+    "prior_order_preserved_through_panel": 45,
+    "verification": "Rebuilt the individual PNG, full-resolution labeled JPEG and 46-person JPEG. Recreated members.json by appending the independently verified Zillah member to the 45 published records. All four outputs matched the pinned Git bytes. Verified all 46 source original fingerprints. The master compositor uses the historical labeled tiles for recovered portraits, whose original fingerprints were also checked. The previous 45-person master reproduced byte for byte. Visually checked both individual captions and the adjacent Adah and Zillah labels in master row 8, columns 3 and 4."
+  },
+  "worker_b_attribution_hold": {
+    "person_id": "lamech-son-of-methusael",
+    "scheduler_run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+    "prior_report": "production/portraits/reviews/8b1c88c2-c378-8331-bf6e-315b933b16b8.json",
+    "disposition": "The previous report’s attribution finding remains open. The recorded terminal result covers the duplicate execution. Preserve the spent dispatch, saved original and receipt. No Worker B reassignment or attribution decision was made in this review."
+  },
+  "owner_authority": "Mark decides each likeness. This report records pixel and provenance findings on the exact published version."
+}
