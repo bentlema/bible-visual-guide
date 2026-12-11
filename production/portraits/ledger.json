@@ -422,8 +422,10 @@
     "hagar": {
       "id": "7d866fb659c54e588172033368a54e32",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "8006e185723133cf6ab48343032e52277a1962be"
+      "state": "claimed",
+      "assigned_from": "8006e185723133cf6ab48343032e52277a1962be",
+      "run": "ece636b0-95a0-8325-847b-49f89c4259a3",
+      "claimed_from": "3cd00a1793a66d9f3df43ca204d028c65301ff68"
     }
   },
   "retired_zero_call_assignments": {
