@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "early-family-revisions",
+  "source_commit": "eef0831fd10d81a0af3434e497bf2b32552b74e5",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "a5c3e9fb13c8b4084b214c91ecedce9ab0ede2dbe8c3cc6ceb49c8a2f2751070",
+    "bytes": 4043
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "e71ea9efcd847ac33581b76581507a2fecf91da693ef6edeae345fb61110fd6d",
+      "bytes": 415182,
+      "members": [
+        {
+          "person_id": "seth",
+          "name": "Seth",
+          "reference": "Genesis 4:25",
+          "worker": "000004",
+          "scheduler_run": "04d6c9d0-4a68-8323-a3b6-46fe4873acfa",
+          "dispatch": "a7d1b706fe3045f389f1fd7aaceb80d4",
+          "profile": {
+            "path": "art-direction/characters/seth/v1.json",
+            "bytes": 3177,
+            "sha256": "ef9a453b44aeb5881a5fb2483c4b19dcf0af2d077f00a629c70b59786149e8c8"
+          },
+          "profile_pointer": "",
+          "profile_record_sha256": "c6d36052fdde56c45d3cf98fcb2bb04a1ecce19f3704d3eb73047b494919cd42",
+          "prompt": {
+            "path": "art-direction/character-priority/prompts/seth-revised-v1.txt",
+            "bytes": 1409,
+            "sha256": "b499593ab62a4159394bd148d4b7c4bf05672096ce9514ee1d6ab26486f1002e"
+          },
+          "original": {
+            "path": "production/portraits/originals/seth.png",
+            "sha256": "0b2af937bb29ad14acffaa94fe9902cd64e0dc0410f83c5061ba2f2b26d9b716",
+            "bytes": 3556340
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/seth-04d6c9d0-4a68-8323-a3b6-46fe4873acfa.json",
+            "sha256": "b73a98e4324e1173099b2c2b9858b7ac60711cd04728027f4e89c50a0af7e6a4",
+            "bytes": 2973
+          }
+        },
+        {
+          "person_id": "enos",
+          "name": "Enos",
+          "reference": "Genesis 4:26",
+          "worker": "000005",
+          "scheduler_run": "32a66d96-73bc-8327-b1a8-ce6928b71a4b",
+          "dispatch": "e59c914216134e21b9135b222691b37f",
+          "profile": {
+            "path": "art-direction/characters/enos/v1.json",
+            "bytes": 3145,
+            "sha256": "ffad08857a9a63df1a40f84e0d3e88e7f690a1bfad7e53871b3bee5ccfe64d11"
+          },
+          "profile_pointer": "",
+          "profile_record_sha256": "f2fb1e22b1b234e2593a6472ae11d93b546e92eaf65d12630d44acae6c0cc746",
+          "prompt": {
+            "path": "art-direction/character-priority/prompts/enos-revised-v1.txt",
+            "bytes": 1346,
+            "sha256": "36a6fdaa8beb39e84dfb6a2d213e99fac5ce91634fd677d99cde63a65c611540"
+          },
+          "original": {
+            "path": "production/portraits/originals/enos.png",
+            "sha256": "86466d1ebca7f8e7f17610441c29b7a76fb95bb5d78d9c4001e95959e1c25562",
+            "bytes": 3401718
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/enos-32a66d96-73bc-8327-b1a8-ce6928b71a4b.json",
+            "sha256": "eb1661611658c09c00415ee9675aaecd34d3eeed8d14eaadf7ff5aa28e6ee1b9",
+            "bytes": 2910
+          }
+        }
+      ]
+    }
+  ]
+}
