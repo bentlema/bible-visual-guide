@@ -1,0 +1,196 @@
+{
+  "source_commit": "867e2b240fe28e3d3c30504f4ad7d18e96b181fb",
+  "inputs": {
+    "ledger": {
+      "path": "production/portraits/ledger.json",
+      "sha256": "be233b08b2e1c8972c0848214ff960f08a16b85664f4699b4c2c75b5d314e8d1",
+      "bytes": 25348
+    },
+    "manifest": {
+      "path": "production/portraits/manifest.json",
+      "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+      "bytes": 335154
+    },
+    "review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    }
+  },
+  "recipe": {
+    "path": "production/portraits/keys/hagar-ishmael/receipt.json",
+    "bytes": 3484,
+    "sha256": "0bf936df512192a10e60bc6e216f94830539bc6edc23e38bec38ced0dec4a572"
+  },
+  "key": {
+    "path": "production/portraits/keys/hagar-ishmael/key-001.png",
+    "bytes": 392425,
+    "sha256": "3a89accd75ad2adcc1f73765e3dd62180f826a98afa3b4cac0d4a4aaa840b818",
+    "width": 660,
+    "height": 430,
+    "pillow": "13.0.0"
+  },
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "candidates": [
+    {
+      "person_id": "hagar",
+      "name": "Hagar",
+      "reference": "Genesis 16:1",
+      "worker": "000005",
+      "scheduler_run": "ece636b0-95a0-8325-847b-49f89c4259a3",
+      "dispatch": "505c4bdf712548c28ca3782fce08472e",
+      "profile": {
+        "path": "art-direction/characters/hagar/v1.json",
+        "bytes": 680,
+        "sha256": "f93c92c851e196de9860107dc1a451634eefb33c75a3284590d2df15dc8450c9"
+      },
+      "profile_pointer": "",
+      "profile_record_sha256": "b87bd792be6754942510eb52f6a2bd0533689d7b90c46eb199466dd64844be92",
+      "prompt": {
+        "path": "production/portraits/prompts/hagar-v1.txt",
+        "bytes": 1084,
+        "sha256": "994a2fb0db4c156217dfd130735d85ae00e08995e56ee289077a67b89d52da77"
+      },
+      "original": {
+        "path": "production/portraits/originals/hagar.png",
+        "sha256": "e5dd38add4efaf11f0cce926855d593bd4dbdd00afb35b8ae1e211d00cf63225",
+        "bytes": 3527193
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hagar-ece636b0-95a0-8325-847b-49f89c4259a3.json",
+        "sha256": "e2d4d05309de45830ca2c4ccba9af924526d325c6c7630a0a05565f2105ca533",
+        "bytes": 2631
+      },
+      "assignment_id": "7d866fb659c54e588172033368a54e32",
+      "attempt": "8f0cea2a35b04720bb92bc304da1d93d",
+      "dispatch_head": "e855e68a62d7a2817fabecbd56ee24a7df411aa2",
+      "dispatch_commit": "e855e68a62d7a2817fabecbd56ee24a7df411aa2",
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "publication_commit": "6e4c23143e202c8a2c91a1d2adac7dbfac1fadec",
+      "publication_push_ci": 48747677159,
+      "dispatch_push_ci": 48746939127,
+      "worker_terminal": {
+        "id": "ece636b0-95a0-8325-847b-49f89c4259a3",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-11T08:28:48Z",
+        "started_at": "2026-12-11T08:28:16.753003Z",
+        "completed_at": "2026-12-11T08:48:57.555087Z"
+      },
+      "historical_terminal_result": {
+        "id": "ece636b0-95a0-8325-847b-49f89c4259a3",
+        "recorded_status": "completed",
+        "started_at": "2026-12-11T08:28:16.753003Z",
+        "completed_at": "2026-12-11T08:48:57.555087Z",
+        "result_created_at": "2026-12-11T08:48:56.431371Z",
+        "image_calls_reported": 1,
+        "generation_seconds_reported": 20.422
+      },
+      "comparison_only": true,
+      "owner_review": "pending",
+      "observed": "Dark brown eyes, dark waves framing an open forehead, a broader softly squared lower face, blue-gray headcloth and sand-colored woven garment. Hagar is comparison context under the prior independent review."
+    },
+    {
+      "person_id": "ishmael",
+      "name": "Ishmael",
+      "reference": "Genesis 16:11",
+      "worker": "000004",
+      "scheduler_run": "16c2949a-6ff8-832a-8b33-45cd1078b462",
+      "dispatch": "2f67fbe8a66549b9be82ffb3f993e1a4",
+      "profile": {
+        "path": "art-direction/characters/ishmael/v1.json",
+        "bytes": 952,
+        "sha256": "122ff8e225e87140d2f27dffb2b22a8a8d6b49df4c4d3e1a678f1c2b0e624e0f"
+      },
+      "profile_pointer": "",
+      "profile_record_sha256": "22f8ceb64024861144d7f27781e79c9e13ac640ba92d82a4b3979c6e71462e37",
+      "prompt": {
+        "path": "production/portraits/prompts/ishmael-v1.txt",
+        "bytes": 1041,
+        "sha256": "d883b224897a8dbf5a6cbf086055796b07ff6b1f1962b8e8a0cf34332dc14b40"
+      },
+      "original": {
+        "path": "production/portraits/originals/ishmael.png",
+        "sha256": "867517fc1603c3c8c14ad871ba1662155d78869a472fd6a965eb4ad00e7d6abe",
+        "bytes": 3349249
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ishmael-16c2949a-6ff8-832a-8b33-45cd1078b462.json",
+        "sha256": "5c66b374255855fe033fe6771ac9ca88cf7a7e75a7a094f6479bc470438abb8f",
+        "bytes": 2596
+      },
+      "assignment_id": "a0e1003c079a465182d67b18c71a41d4",
+      "attempt": "8715f31b01f042eebc1d8330650e4333",
+      "dispatch_head": "ed0d9924900b2ae72d5422a93e42d301ef08bc7d",
+      "dispatch_commit": "7b564237de3d0550f9cc67c125ee0d0a55437c17",
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "publication_commit": "0791b7e3cdf53d6ae430efe7ea358e6e5a24ccf1",
+      "publication_push_ci": 48754285303,
+      "dispatch_push_ci": 48753625215,
+      "worker_terminal": {
+        "id": "16c2949a-6ff8-832a-8b33-45cd1078b462",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-11T09:09:54Z",
+        "started_at": "2026-12-11T09:13:04.149506Z",
+        "completed_at": "2026-12-11T09:31:04.418207Z",
+        "result_created_at": "2026-12-11T09:31:04.166932Z",
+        "image_calls_reported": 1,
+        "generation_seconds_reported": 15.831
+      },
+      "observed": "A clean-shaven adolescent in three-quarter view. Brown eyes, high cheeks, a tapered lower face, dense loose dark curls, a long slim neck and a warm copper-brown complexion. Warm daylight models the cheeks and neck. A richly ochre woven tunic has visible seams and crosshatched texture against a quiet warm paper wash. The frame contains one figure and no lettering.",
+      "deviations": [
+        "Loose front curls overlap the upper forehead, making the intended open hairline less distinct.",
+        "A slight hook in the nose is difficult to confirm at this angle. The defined lower face and long neck may read as an older teenager to some viewers.",
+        "The crop supports the slim neck but leaves overall build unverified."
+      ],
+      "decision": "ready-for-owner-likeness-review",
+      "owner_review": "pending"
+    }
+  ],
+  "schema_version": 1,
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "4669e47f-1f80-832d-aba1-1650af506e76",
+  "review_started_at": "2026-12-11T09:49:55.475742Z",
+  "reviewed_at": "2026-12-11T09:55:57+00:00",
+  "image_generation_calls": 0,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "assignment": {
+    "path": "production/portraits/keys/hagar-ishmael/reviewer-assignment.md",
+    "bytes": 571,
+    "sha256": "b9c0e711d8d11d392375bd4b8335b901aeb7e6a4281e98d8c86738fb8deb702f",
+    "commit": "846278b05a93233a7fb2ca24f4e3e5e04062403f",
+    "push_ci": 48757250301
+  },
+  "source_push_ci": 48756974356,
+  "scriptural_scope": "KJV PCE Genesis 16:1 identifies Hagar as Sarai’s Egyptian handmaid. Genesis 16:11 and 15–16 identify Hagar’s son Ishmael, and 17:25 gives his age of thirteen at circumcision. The key uses the name reference in Genesis 16:11 and shows the adolescent stage anchored by Genesis 17:25. Physical characteristics and clothing are artistic choices.",
+  "rebuilt_files_byte_identical": [
+    "README.md",
+    "receipt.json",
+    "key-001.png"
+  ],
+  "labels_in_visual_order": [
+    "Hagar · Genesis 16:1",
+    "Ishmael · Genesis 16:11"
+  ],
+  "visual_comparison": "The portraits share dark eyes, wavy or curly hair, warm brown modeling and a similar three-quarter pose. Hagar’s broader adult lower face and blue-gray headcloth distinguish her from Ishmael’s narrower youthful jaw, uncovered loose curls and ochre tunic. The family resemblance is an artistic observation.",
+  "verification": "Fully decoded and inspected both original PNGs at native resolution. Matched the exact originals, profiles, prompts and receipts to the source and result commits and matched dispatch identity and parameters against the dispatch ledger. Matched Ishmael’s completed worker result to the saved artifact and passing result CI. Hagar’s historical completed status and prior independent review corroborate her saved receipt. Rebuilt the compositor output at the receipt source commit, compared the index, receipt and key byte for byte, checked both resized original panel pixels independently, and read both labels.",
+  "prior_hagar_review": {
+    "commit": "66e896c9028a677ecaf7681d2a87f9c256ba0d9f",
+    "push_ci": 48752059112,
+    "path": "production/portraits/reviews/f6768b68-e520-8331-8c4d-fbb15a3b4b49.json"
+  },
+  "decision": "ready-for-owner-likeness-review",
+  "owner_review": "pending"
+}

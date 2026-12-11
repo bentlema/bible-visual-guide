@@ -1,0 +1,95 @@
+{
+  "fixture_head": "0cb5dfb822c10572fd5f3d4dd4b80330686cc224",
+  "fixture_ledger": {
+    "path": "production/portraits/ledger.json",
+    "bytes": 25466,
+    "sha256": "ee7ce0a4b3a4f360e280638453b5f55ef5030461571a8bf328441a32e69b1c66"
+  },
+  "incident": {
+    "path": "production/portraits/incidents/isaac-spent.json",
+    "bytes": 775,
+    "sha256": "f345f15a4a4b4c43e28887015987f6794353fada3f308582a9ac17dd4132b726"
+  },
+  "adapter": {
+    "path": "scripts/reconcile_isaac_spent.py",
+    "bytes": 2247,
+    "sha256": "e0f54e4164c6a8a39195b3dff2c4b39f6ccae5df953edd717a72d2091bbd4526"
+  },
+  "dispatch_row_sha256": "af873abda79b2a18492b1a696c1e41898ab286602ad4c1024b66b1812d0b82ee",
+  "tests": [
+    "Absent review rejects without writing the ledger",
+    "Mismatched review reviewer rejects",
+    "Mismatched review scheduler_run rejects",
+    "Mismatched review decision rejects",
+    "Mismatched review incident rejects",
+    "Mismatched review adapter rejects",
+    "Changed dispatch rejects",
+    "Existing Isaac originals rejects",
+    "Existing Isaac receipts rejects",
+    "Worker B is occupied before closure",
+    "Closure changes only Isaac, preserves full ownership history, budget timestamps, peer rows and Sarah archive bytes",
+    "Repeat reconciliation rejects",
+    "Isaac remains occupied and cannot be assigned again",
+    "Unmodified stock assignment admits the distinct identity to Worker B and preserves all other rows and archive files",
+    "Stock daily charge counts Isaac and rejects a new reservation at the limit",
+    "Control checks passed with one additional daily unit or with Isaac removed from the fixture counter; original Boise-day ledger charge 7",
+    "Closed Isaac consumes no outstanding service-capacity reservation"
+  ],
+  "sarah_archive": [
+    {
+      "path": "production/portraits/incidents/sarah-midnight-review-assignment.md",
+      "bytes": 1256,
+      "sha256": "27c036eaee5df81f749dc3cecd175dd15a74ef2a9babb19d48bb73f061a61df5"
+    },
+    {
+      "path": "production/portraits/incidents/sarah-midnight-review.json",
+      "bytes": 2674,
+      "sha256": "5e0d25eae2d5e2b1d55efcf992d9d0f8b9d316841bdcc87774fb7444f93f9cf6"
+    },
+    {
+      "path": "production/portraits/incidents/sarah-midnight.json",
+      "bytes": 1864,
+      "sha256": "0f5ae326b68e5b44e78148c17fbf29a95a9d2ab29e617d04034ef3c9a090706d"
+    }
+  ],
+  "schema_version": 1,
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "4669e47f-1f80-832d-aba1-1650af506e76",
+  "review_started_at": "2026-12-11T09:49:55.475742Z",
+  "reviewed_at": "2026-12-11T09:55:57+00:00",
+  "image_generation_calls": 0,
+  "kind": "issue-18-independent-spent-dispatch-review",
+  "assignment": {
+    "path": "production/portraits/incidents/isaac-spent-review-assignment.md",
+    "bytes": 831,
+    "sha256": "145eb7d52283f56233f0e0c16c6b4a7b52f078a807cab4dfdc895bbc70da664f",
+    "commit": "846278b05a93233a7fb2ca24f4e3e5e04062403f",
+    "push_ci": 48757250301
+  },
+  "decision": "ready-spent-no-retry",
+  "dispatch_commit": "ed0d9924900b2ae72d5422a93e42d301ef08bc7d",
+  "dispatch_push_ci": 48753855062,
+  "dispatch": "26a6eb0beeda4980a69bd5ee33d2e94b",
+  "worker": "000005",
+  "worker_terminal": {
+    "id": "ff24d992-39bc-832c-a862-b69f73dd4708",
+    "recorded_status": "completed",
+    "scheduled_for": "2026-12-11T09:12:36Z",
+    "started_at": "2026-12-11T09:15:07.481863Z",
+    "completed_at": "2026-12-11T09:29:48.482602Z",
+    "result_created_at": "2026-12-11T09:29:48.331314Z",
+    "image_calls_reported": 1,
+    "generation_seconds_reported": 17.763,
+    "reported_http_status": 400,
+    "reported_error": "moderation_blocked",
+    "reported_stage": "output",
+    "reported_request_id": "fe065f00-8317-45ef-95bf-cf63392137f7",
+    "returned_original": false
+  },
+  "findings": [
+    "Worker B’s completed result reports exactly one 17.763-second built-in call and HTTP 400 output moderation. It matches the incident’s dispatch, occurrence, request ID and absence of a returned original. The dispatch commit passed push CI and the fixture source tree contained no Isaac original or receipt.",
+    "The exact adapter closes only the pinned Isaac dispatch, keeps its reserved and authorized timestamps and complete original ownership evidence, and leaves Isaac ineligible for any further assignment. The stock checks then admit a different identity to Worker B.",
+    "Fixtures used a separate temporary directory and a historical publication callback. Production application still requires the coordinator’s live-head, terminal-review and CI readback under the published protocol."
+  ]
+}
