@@ -806,8 +806,10 @@
     "ephron": {
       "id": "cd4f941023e84f399d7bb7f3f43294e0",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "d12db5546c7eeb92cfb48001ff74bbd9d4cc88aa"
+      "state": "claimed",
+      "assigned_from": "d12db5546c7eeb92cfb48001ff74bbd9d4cc88aa",
+      "run": "ed6a6346-a2d4-8331-b624-b3f742788012",
+      "claimed_from": "3e54bbf4a1d5e2434d6d05fbc3c3795646b32c83"
     }
   },
   "retired_zero_call_assignments": {
