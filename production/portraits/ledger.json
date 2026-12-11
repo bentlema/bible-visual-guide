@@ -677,7 +677,7 @@
     "lots-wife": {
       "id": "bc0526099884489f82da538c3fe279eb",
       "worker": "000004",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "c0b1ca47a5677d3f302fff0c06fa9f8d66a9fbb0",
       "run": "29fcf557-01cc-8327-84b5-9afcd57e630a",
       "claimed_from": "fcb329c759177898c0f51354a79bb1c66ebb6e7d",
@@ -697,7 +697,25 @@
       "dispatch": "0077e841ff8e429ab65e8c1f4add3764",
       "authorized_at": "2026-12-11T11:54:17+00:00",
       "reserved_head": "616f33c19f623baea9cdb8712cebdfe17686d219",
-      "proof": "e8fc05ce90f70da2b01e894327e86cf97257b89b4186a0d13a046045d27e2eb7"
+      "proof": "e8fc05ce90f70da2b01e894327e86cf97257b89b4186a0d13a046045d27e2eb7",
+      "original": {
+        "path": "production/portraits/originals/lots-wife.png",
+        "sha256": "9004c9adf1f2a6cd80a1395b42e8b72efe131c7b8569fa605dcbb30c9a62445e",
+        "bytes": 3559156
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "f11e8c1d2fb0ad51b1459abb82000daadafca694",
+      "saved_at": "2026-12-11T11:58:17+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/lots-wife-29fcf557-01cc-8327-84b5-9afcd57e630a.json",
+        "sha256": "a9d8e29aa390710f035447b65b912c217b9b733de133f6b385913d7cb19cbe6d",
+        "bytes": 2902
+      }
     },
     "abimelech-abraham": {
       "id": "f8155dd8b97c4ef6803370b095c35d79",

@@ -1,0 +1,44 @@
+{
+  "person_id": "lots-wife",
+  "id": "bc0526099884489f82da538c3fe279eb",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "c0b1ca47a5677d3f302fff0c06fa9f8d66a9fbb0",
+  "run": "29fcf557-01cc-8327-84b5-9afcd57e630a",
+  "claimed_from": "fcb329c759177898c0f51354a79bb1c66ebb6e7d",
+  "reserved_at": "2026-12-11T11:50:37+00:00",
+  "reserved_from": "0b7bc16a5f9c5b617ffc984f912c82fde3cecdf3",
+  "attempt": "6bea6e98d1da443c891c9b2a8070ba2e",
+  "prompt": {
+    "path": "production/portraits/prompts/lots-wife-v1.txt",
+    "bytes": 1330,
+    "sha256": "a0ee7e834132370cf8643dc61179d094cdde668b73c20d44a081a41dc1fc0591"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "0077e841ff8e429ab65e8c1f4add3764",
+  "authorized_at": "2026-12-11T11:54:17+00:00",
+  "reserved_head": "616f33c19f623baea9cdb8712cebdfe17686d219",
+  "proof": "e8fc05ce90f70da2b01e894327e86cf97257b89b4186a0d13a046045d27e2eb7",
+  "original": {
+    "path": "production/portraits/originals/lots-wife.png",
+    "sha256": "9004c9adf1f2a6cd80a1395b42e8b72efe131c7b8569fa605dcbb30c9a62445e",
+    "bytes": 3559156
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "f11e8c1d2fb0ad51b1459abb82000daadafca694",
+  "saved_at": "2026-12-11T11:58:17+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Lot's wife. Identity in Genesis 19:15: Lot's wife, led from Sodom. Physical details below are proposed artistic choices unless the passage states them. Adult mother when the family is led out of Sodom. Neutral living portrait before looking back; no salt transformation in this reference. Face: Broad forehead with strongly angled cheekbones and a short, blunt chin. Eyes: deep-set dark brown eyes beneath straight brows. Nose: low bridge, broad nostrils. Hair: deep brown straight hair, angled hairline. Complexion: medium brown with copper undertones. Build: sturdy frame, thick neck. Garment: unbleached tunic, clay-red shoulder cloth. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
