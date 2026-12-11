@@ -248,6 +248,22 @@ def verify_publication(root, repository):
     return head
 
 
+def text_only_preflight(root, prompt, capability_file):
+    require(capability_file is not None, "Missing text-only tool evidence")
+    evidence = strict_json(Path(capability_file))
+    require(evidence.get("access") == "available" and evidence.get("tool") == "image_gen__imagegen"
+            and evidence.get("original_access") in {"local_file", "data_url"}
+            and evidence.get("parameters") == {"prompt": (root / prompt).read_bytes().decode("utf-8"),
+                                               "transparent_background": False},
+            "Require native exact-original access and exact text-only parameters")
+    scratch = Path(evidence["scratch_directory"]).resolve(strict=True)
+    require(scratch.is_dir() and not scratch.is_relative_to(root), "Require external original staging")
+    with tempfile.TemporaryFile(dir=scratch) as probe:
+        probe.write(b"original")
+        probe.seek(0)
+        require(probe.read() == b"original", "Original staging readback failed")
+
+
 class Queue:
     def __init__(self, root, publication_checker=verify_publication, now=timestamp):
         self.root = Path(root).resolve()
@@ -1228,19 +1244,7 @@ class Queue:
         if correction:
             self.check_unused_correction_output()
         prompt = CORRECTION_PROMPT if correction else text_paths(scene, continuation)[1]
-        require(capability_file is not None, "Missing text-only tool evidence")
-        evidence = strict_json(Path(capability_file))
-        require(evidence.get("access") == "available" and evidence.get("tool") == "image_gen__imagegen"
-                and evidence.get("original_access") in {"local_file", "data_url"}
-                and evidence.get("parameters") == {"prompt": (self.root / prompt).read_bytes().decode("utf-8"),
-                                                   "transparent_background": False},
-                "Require native exact-original access and exact text-only parameters")
-        scratch = Path(evidence["scratch_directory"]).resolve(strict=True)
-        require(scratch.is_dir() and not scratch.is_relative_to(self.root), "Require external original staging")
-        with tempfile.TemporaryFile(dir=scratch) as probe:
-            probe.write(b"original")
-            probe.seek(0)
-            require(probe.read() == b"original", "Original staging readback failed")
+        return text_only_preflight(self.root, prompt, capability_file)
 
     def worker_preflight(self, state, scene, capability_file):
         if "text_only_pilot" in state["parallel_batch"]:

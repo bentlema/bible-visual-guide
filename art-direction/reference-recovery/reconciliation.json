@@ -1,0 +1,588 @@
+{
+  "schema_version": 1,
+  "source_issue": "https://github.com/bentlema/bible-visual-guide/issues/18",
+  "noah_decision": "https://github.com/bentlema/bible-visual-guide/pull/16#issuecomment-7602832398",
+  "noah_archive_sha256": "79aab497b6af56b220174817b5a350322fb6ef3510e46e5ac2c4b25081db747a",
+  "noah_archive_library_id": "libfile_34cfd8758b848191975e69233868051e",
+  "key_generator": {
+    "file": "compose_keys.py",
+    "pillow_version": "13.0.0",
+    "font": "Pillow bundled Aileron default"
+  },
+  "batches": [
+    {
+      "id": "noah-household",
+      "key": "noah-household-key.png",
+      "columns": 4,
+      "decision": "Prior Art Direction record ties owner approval to the listed Flood-era profile blobs and rich-color SHA-256 values. Independent source and release checks are separate.",
+      "members": [
+        {
+          "character_id": "noah",
+          "name": "Noah",
+          "reference": "Genesis 7:13",
+          "observation": "Long white beard, wrapped tan headcloth, warm russet outer robe.",
+          "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/noah.png",
+          "bytes": 3581507,
+          "dimensions": [
+            1122,
+            1402
+          ],
+          "sha256": "31133f4283a4c34dda9d5cd1a8d01f939f7e636587d950721cca578c4f446c6d",
+          "profile": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/characters/noah/v2.json",
+            "git_blob": "e3ab3a68214839fc57f1ae4d98899445578077e7",
+            "sha256": "44a13291caca7743ce8ac2babfbbce4f4a5e3f357512ef50d9daeba8b98fe462"
+          },
+          "draft_prompt": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/reference-batches/noah-household-01/prompts/noah.txt",
+            "git_blob": "d532e1f77733e43be13fe37f97fb7615c9147cc6",
+            "sha256": "e87a19b2d331c22c0e379c3a6146f56ff6899afe4f29b865c2bacfb8e6a909e0"
+          },
+          "initial": {
+            "path": "art-direction/reference-batches/noah-household-01/originals/noah.png",
+            "bytes": 3579126,
+            "dimensions": [
+              1122,
+              1402
+            ],
+            "sha256": "59fb9265afc7b561e03dc71593cc9c778833ee89157aa0ca2c1ed7520e830e18"
+          }
+        },
+        {
+          "character_id": "noahs-wife",
+          "name": "Noah’s wife",
+          "reference": "Genesis 7:13",
+          "observation": "Silver-streaked hair under a wine-colored hood, long nose, fine lines.",
+          "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/noahs-wife.png",
+          "bytes": 3343429,
+          "dimensions": [
+            1122,
+            1402
+          ],
+          "sha256": "2da30248c364da965df729183ba42895c2d1c9ba7110e83244e2b9630110b85b",
+          "profile": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/characters/noahs-wife/v1.json",
+            "git_blob": "d316dc453a34594e2b4251218fb8badb78bf2052",
+            "sha256": "78d2c6d57b4b67c52794cce7e2068fa31bd0770029ffa5f02bb5fe3b11f28c83"
+          },
+          "draft_prompt": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/reference-batches/noah-household-01/prompts/noahs-wife.txt",
+            "git_blob": "b4823d4497375fc69f076bb9092ea7c55f7bb697",
+            "sha256": "cd3b6ebc190ed74fc25ca51339cd2bbe58c96a07c003df3c60c447df668d1935"
+          },
+          "initial": {
+            "path": "art-direction/reference-batches/noah-household-01/originals/noahs-wife.png",
+            "bytes": 3622072,
+            "dimensions": [
+              1122,
+              1402
+            ],
+            "sha256": "85e04ba56f8386ee28f9618332389000df3589f9863d3709e76fda8694b573c3"
+          }
+        },
+        {
+          "character_id": "shem",
+          "name": "Shem",
+          "reference": "Genesis 7:13",
+          "observation": "Dark waves swept back from the forehead, long dark beard and indigo-blue wrap.",
+          "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/shem.png",
+          "bytes": 3611635,
+          "dimensions": [
+            1122,
+            1402
+          ],
+          "sha256": "1024c01c77cdcc72a30cc4f8cc237a99fb36dec0cbd55cd37043cc43d3dbb6c3",
+          "profile": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/characters/shem/v1.json",
+            "git_blob": "b3162723a0ba141e86d30cd8b5568f863217ccca",
+            "sha256": "c96fe154001b2b3b7df075579a595f1746ab1f496e19fa98b20b67e71e4b0f1d"
+          },
+          "draft_prompt": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/reference-batches/noah-household-01/prompts/shem.txt",
+            "git_blob": "a1bab059a29ebc31661c85a4f81a290622081af9",
+            "sha256": "1102bbf3a0c27ee5056ab2cdb44e625c535d6f6cfd5f628cd9d2b87b382edb4a"
+          },
+          "initial": {
+            "path": "art-direction/reference-batches/noah-household-01/originals/shem.png",
+            "bytes": 3644044,
+            "dimensions": [
+              1122,
+              1402
+            ],
+            "sha256": "2c4778daddcdcdc7f7d0c6c7aec2abcf42ea58804afe3b553ed7999e7a680e60"
+          }
+        },
+        {
+          "character_id": "shems-wife",
+          "name": "Shem’s wife",
+          "reference": "Genesis 7:13",
+          "observation": "Long dark waves, defined brows and a teal veil edged with gold.",
+          "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/shems-wife.png",
+          "bytes": 3607032,
+          "dimensions": [
+            1122,
+            1402
+          ],
+          "sha256": "0257173773ac30e60f235a2bc9ed57417fcb73a5cb731621c017e68c01556097",
+          "profile": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/characters/shems-wife/v1.json",
+            "git_blob": "e6a8db67f8e9063a7dc899203d12312f98d0de58",
+            "sha256": "936ba85483ab77d43060cf0322653c3de4fa106a22333d9ec382f11cf8c67421"
+          },
+          "draft_prompt": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/reference-batches/noah-household-01/prompts/shems-wife.txt",
+            "git_blob": "2ac05ea35f92e50ef5b54b63ea94a268c0497322",
+            "sha256": "d138a25b6cace4f7e378f2f20c03bcdee17ef4189385352ab03ff5d2e9b0179f"
+          },
+          "initial": {
+            "path": "art-direction/reference-batches/noah-household-01/originals/shems-wife.png",
+            "bytes": 3641052,
+            "dimensions": [
+              1122,
+              1402
+            ],
+            "sha256": "b402e4a570a3ddffce378ed494866031e6902eb6cb59765c71bde7921820ac43"
+          }
+        },
+        {
+          "character_id": "ham",
+          "name": "Ham",
+          "reference": "Genesis 7:13",
+          "observation": "Short tight curls, square beard, ochre wrap and steady frontal gaze.",
+          "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/ham.png",
+          "bytes": 3289147,
+          "dimensions": [
+            1122,
+            1402
+          ],
+          "sha256": "544e114d14639a855a89a8507d09e10f25974abc4249441f68f7a741e0364c44",
+          "profile": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/characters/ham/v1.json",
+            "git_blob": "240780396053eee8abfa8b26b48a4a54476981c0",
+            "sha256": "8492d6e4fc89f6ca7658a06e3c52f75918093ac3fa91e60d67ade40971943203"
+          },
+          "draft_prompt": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/reference-batches/noah-household-01/prompts/ham.txt",
+            "git_blob": "9cbdfdb1763cc1ff38bd36c63315fc39661267f6",
+            "sha256": "b5c08ad265b10d6c2765e1aaeed2e1320bfe6fa2278487571cbe7b4fe225acdf"
+          },
+          "initial": {
+            "path": "art-direction/reference-batches/noah-household-01/originals/ham.png",
+            "bytes": 3487643,
+            "dimensions": [
+              1122,
+              1402
+            ],
+            "sha256": "ab4ee166d635fa50ab517de986b1f95cb9e8b8f702544134c485cc7fe275d173"
+          }
+        },
+        {
+          "character_id": "hams-wife",
+          "name": "Ham’s wife",
+          "reference": "Genesis 7:13",
+          "observation": "Cropped curls at the forehead, full cheeks, rust-red head covering.",
+          "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/hams-wife.png",
+          "bytes": 3512903,
+          "dimensions": [
+            1122,
+            1402
+          ],
+          "sha256": "061d5859e6d05f9c658e655473d291dc4f6ddc86d351dfc47ff3129bb2471688",
+          "profile": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/characters/hams-wife/v1.json",
+            "git_blob": "e246df3e776656eec71317e2db2b802d54000da9",
+            "sha256": "b3d32a1fee9bed358787204d08e7c6f1fab39ecb159545083f52156a83918857"
+          },
+          "draft_prompt": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/reference-batches/noah-household-01/prompts/hams-wife.txt",
+            "git_blob": "018e820ed9e953233cdd2c315ba4b71c93cc81e1",
+            "sha256": "25ed94d2e9e717a9901abecce13aaf54f3f7cb5a8868d2e99f63fcf0a438a12e"
+          },
+          "initial": {
+            "path": "art-direction/reference-batches/noah-household-01/originals/hams-wife.png",
+            "bytes": 3519641,
+            "dimensions": [
+              1122,
+              1402
+            ],
+            "sha256": "1fa06e5c3d8461f2eac842ba1d75882b3015b3334d813f772ebb3218e9c7b146"
+          }
+        },
+        {
+          "character_id": "japheth",
+          "name": "Japheth",
+          "reference": "Genesis 7:13",
+          "observation": "Shoulder-length dark waves, broad angular jaw and olive-green cloak.",
+          "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/japheth.png",
+          "bytes": 3477106,
+          "dimensions": [
+            1122,
+            1402
+          ],
+          "sha256": "3cf5669d27910807153ed0d4adc2c029be7f417a73137334f437886482a0df11",
+          "profile": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/characters/japheth/v1.json",
+            "git_blob": "18c7a39fcff57c672f72a5663ee7069c82c8609d",
+            "sha256": "252cfac08e1d41231cc937d13d738576e80e1da089aa415d42c25ad01339800b"
+          },
+          "draft_prompt": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/reference-batches/noah-household-01/prompts/japheth.txt",
+            "git_blob": "4a59fccb8430748a92233966f928a2f9b8896496",
+            "sha256": "c9f1832cf03edc32f30bc4b79b8ce1435c69f944627f8b5f552b40843b7a50c0"
+          },
+          "initial": {
+            "path": "art-direction/reference-batches/noah-household-01/originals/japheth.png",
+            "bytes": 3467559,
+            "dimensions": [
+              1122,
+              1402
+            ],
+            "sha256": "3c6cd77b41474743d40288e06f59fedcdcecac7acf5ca9829ff568a6e2979e23"
+          }
+        },
+        {
+          "character_id": "japheths-wife",
+          "name": "Japheth’s wife",
+          "reference": "Genesis 7:13",
+          "observation": "Straight center-parted dark hair, long face, and muted olive head covering.",
+          "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/japheths-wife.png",
+          "bytes": 3286237,
+          "dimensions": [
+            1122,
+            1402
+          ],
+          "sha256": "6d4f7e89b52c763feb2e6565de718c1c168fcb97593c3205010fbf1015fb565f",
+          "profile": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/characters/japheths-wife/v1.json",
+            "git_blob": "97122609d7b8b686f819dd7353525acfdf70c901",
+            "sha256": "4f185012254bddab845a03d6ca0775bdb819935a8d841aaa4b38a7e9333d39d8"
+          },
+          "draft_prompt": {
+            "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+            "path": "art-direction/reference-batches/noah-household-01/prompts/japheths-wife.txt",
+            "git_blob": "ec93cf8eefba894438c2d8440dcc3089c9f918f8",
+            "sha256": "21eac962149c6be3765c81fd35b40a0edc315c7b984e01a3e535826193435dc5"
+          },
+          "initial": {
+            "path": "art-direction/reference-batches/noah-household-01/originals/japheths-wife.png",
+            "bytes": 3470979,
+            "dimensions": [
+              1122,
+              1402
+            ],
+            "sha256": "9113af6f4d1cece3cf0dbd6363ad44c06f453708ced19af97417a3367a41f919"
+          }
+        }
+      ]
+    },
+    {
+      "id": "early-family-six",
+      "key": "early-family-six-key.png",
+      "columns": 3,
+      "decision": "Issue 18 records owner approval of eight written profiles. Verify exact text version binding separately. The six revised originals map to the six individuals using the recorded roster, original titles, visual attributes and labeled illustrations. Exact individual visual versions await owner review.",
+      "members": [
+        {
+          "character_id": "adam",
+          "name": "Adam",
+          "reference": "Genesis 5:1–5",
+          "observation": "Dark hair streaked with grey, full grey beard, staff and russet wrap; visibly older than the written post-fall apparent age.",
+          "source_name": "Weathered Shepherd in Edenic Landscape.png",
+          "source_library_id": "libfile_171853f3317881919b6c14cec7814c4c",
+          "path": "art-direction/reference-recovery/early-family/rich-color/adam.png",
+          "bytes": 3637608,
+          "dimensions": [
+            1221,
+            1289
+          ],
+          "sha256": "456801d1d3a3aa9c959f6a96f277bd902dfce7cfc82dca0a2702df0b32db0c10",
+          "profile": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/characters/adam/v1.json",
+            "git_blob": "27b8c8240bee4d613a834b4e32e1d250b802ecb9",
+            "sha256": "efd7197ad2bf5cdebf9b73e1fd309eef72b002c0e867e2b6ee46a34b9698bfda"
+          },
+          "draft_prompt": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/reference-batches/genesis-early-family-02/prompts/adam.txt",
+            "git_blob": "748d87df7e2d2d12a4006cabcc5367eb33378422",
+            "sha256": "c7ead832b890ed3c222c8f07236e846c771699064ba012f740e13ac806e4cf94"
+          }
+        },
+        {
+          "character_id": "eve",
+          "name": "Eve",
+          "reference": "Genesis 3:20",
+          "observation": "Mature face, long loose dark waves and rose wrap with flowering foliage.",
+          "source_name": "Eve in the Sunlit Garden.png",
+          "source_library_id": "libfile_20b7eee693588191af7169b679e4b37b",
+          "path": "art-direction/reference-recovery/early-family/rich-color/eve.png",
+          "bytes": 3416582,
+          "dimensions": [
+            1312,
+            1199
+          ],
+          "sha256": "5a8f3a6b7b22dbdf20c75ce063ad1b98fadcaa0fad5e751f961012b4cc3c42ab",
+          "profile": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/characters/eve/v1.json",
+            "git_blob": "20008a81bc7e63f4fffb39e0b614124d77bb33d8",
+            "sha256": "71c57783dadb9b2e7e70938ef7f7c44ca7450d09a18a5f7437dbccfc82a2c767"
+          },
+          "draft_prompt": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/reference-batches/genesis-early-family-02/prompts/eve.txt",
+            "git_blob": "29cbc33d806edbd5faf9e3c245c6c45d54a0477d",
+            "sha256": "d448f7644eb4a4e7c1e0581c0ff0337807ed9383643a74efb4859574613acc93"
+          }
+        },
+        {
+          "character_id": "cain",
+          "name": "Cain",
+          "reference": "Genesis 4:1–2",
+          "observation": "Furrowed straight brows, angular jaw and cropped beard; red wrap and a field tool.",
+          "source_name": "Cain, Keeper of the Cultivated Fields.png",
+          "source_library_id": "libfile_fcea18631df88191b3d2050cfb2ed6a6",
+          "path": "art-direction/reference-recovery/early-family/rich-color/cain.png",
+          "bytes": 3558187,
+          "dimensions": [
+            1312,
+            1199
+          ],
+          "sha256": "6eef3bccc9db02993a7992b7bcc1113073daf95ea26efd1ff4c9a3454dbdfa1a",
+          "profile": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/characters/cain/v1.json",
+            "git_blob": "ad7aa498e068f0901ea4c8b431c24515d86ac552",
+            "sha256": "29001f0755748070255e9bcbf2d0e18531d2073c035bbcbfa0b382de8ac05db6"
+          },
+          "draft_prompt": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/reference-batches/genesis-early-family-02/prompts/cain.txt",
+            "git_blob": "ca0f06e075beaeb3f44911dcb2cedd382de694f3",
+            "sha256": "e01811dfe53005fb3f872dcbb9f1ef7d3d59373181dddbc4c76c6deab2e6c678"
+          }
+        },
+        {
+          "character_id": "abel",
+          "name": "Abel",
+          "reference": "Genesis 4:2",
+          "observation": "Softer features, loose brown curls, slight smile, blue wrap, sheep and crook.",
+          "source_name": "Watercolor Shepherd in a Sunlit Valley.png",
+          "source_library_id": "libfile_5b9dcb04bce88191a18e1f7e46d6eb06",
+          "path": "art-direction/reference-recovery/early-family/rich-color/abel.png",
+          "bytes": 3653864,
+          "dimensions": [
+            1312,
+            1199
+          ],
+          "sha256": "a01abd1ad6ee1c3a33d55fcdc379412f060f360fe240209324af9b839e02e0f1",
+          "profile": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/characters/abel/v1.json",
+            "git_blob": "6b20e4eecbaf54ae78d84aab0c96e58c21fcb0cc",
+            "sha256": "c586a9295902fed6b235772ff47190092d82b2b7bc8e717e9757897d46aba9d7"
+          },
+          "draft_prompt": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/reference-batches/genesis-early-family-02/prompts/abel.txt",
+            "git_blob": "7e7f9f5ad2f931c781bc5c572a84334772c610e4",
+            "sha256": "e8edbb8782845e083bb0723cfea78f5ccdc08e41a6d7fb613380060a6fd5139c"
+          }
+        },
+        {
+          "character_id": "cains-wife",
+          "name": "Cain’s wife",
+          "reference": "Genesis 4:17",
+          "observation": "Arched brows, dark braided hair, direct expression, red wrap and loom.",
+          "source_name": "Cain’s Wife by the Loom.png",
+          "source_library_id": "libfile_2525eafdd9908191b3ef9b842e8d1cbf",
+          "path": "art-direction/reference-recovery/early-family/rich-color/cains-wife.png",
+          "bytes": 3555713,
+          "dimensions": [
+            1312,
+            1199
+          ],
+          "sha256": "5df9556b6775226cd246541b3b1265fba3218eb3873114ff33b42462b5101ac4",
+          "profile": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/characters/cains-wife/v1.json",
+            "git_blob": "1283ef53161c2aaab9f7a26722181bf3085cd865",
+            "sha256": "f2f7aa0fb4ab76944a0dfaf5a4b6afd7b82c2faf8ff100b92ba965525c8c0733"
+          },
+          "draft_prompt": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/reference-batches/genesis-early-family-02/prompts/cains-wife.txt",
+            "git_blob": "d05d5dae6cb151f2944ba0e78eef0148e4039b84",
+            "sha256": "f76b2a5b43f713869cade656728099cc99da86084353828212b4662d53371d7a"
+          }
+        },
+        {
+          "character_id": "enoch-son-of-cain",
+          "name": "Enoch, son of Cain",
+          "reference": "Genesis 4:17",
+          "observation": "Child with short reddish curls beside a stone wall and building activity; this setting is artistic.",
+          "source_name": "Enoch Amid the Ancient City Builders.png",
+          "source_library_id": "libfile_704a0813e1448191b96f947439f0260f",
+          "path": "art-direction/reference-recovery/early-family/rich-color/enoch-son-of-cain.png",
+          "bytes": 3364058,
+          "dimensions": [
+            1312,
+            1199
+          ],
+          "sha256": "38fc5a152ecc63dd53150c7b5701a41e3f7445fc3425043fea39f4982c085dc1",
+          "profile": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/characters/enoch-son-of-cain/v1.json",
+            "git_blob": "7e645539ebbf9d3d751b0cfceb13c197df0d2ec9",
+            "sha256": "33abd5faeb888651b37121ad3944d2c6fc38b50cad4afc58788b7bcde12c380b"
+          },
+          "draft_prompt": {
+            "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+            "path": "art-direction/reference-batches/genesis-early-family-02/prompts/enoch-son-of-cain.txt",
+            "git_blob": "ae569cae60d94bacb7b0af3f8b9dedd605aaaae6",
+            "sha256": "b578f57f7ed96658f0ecb1e05e2b496c3a2d028dbb525ca0656a3a1eef2b3c04"
+          }
+        }
+      ]
+    }
+  ],
+  "other_recovered": [
+    {
+      "kind": "independently illustrated comparison sheet",
+      "source_library_id": "libfile_a6af2c5b32108191b273329a510f08cf",
+      "source_name": "Biblical Portraits in Watercolor Grid.png",
+      "path": "art-direction/reference-recovery/early-family/illustrative/illustrative-grid.png",
+      "bytes": 3944996,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "23934c64c7169cadd72e652e1b690aa16a019fb1247b44ec2a13711eb3b7cc0e"
+    },
+    {
+      "kind": "independently illustrated comparison sheet",
+      "source_library_id": "libfile_abb195014b808191be44b7d8c9add7cd",
+      "source_name": "Watercolor Portraits of Genesis Ancestors.png",
+      "path": "art-direction/reference-recovery/early-family/illustrative/illustrative-ancestors.png",
+      "bytes": 3636671,
+      "dimensions": [
+        1536,
+        1024
+      ],
+      "sha256": "68714c0529ea386fbe4ec7d9825190836954d508500a80102e300b8930f9b9bd"
+    },
+    {
+      "kind": "earlier individual artwork; exact identity binding unverified",
+      "source_library_id": "libfile_5e1582d7ace881918074604f477a2438",
+      "source_name": "image-gen-1(2).png",
+      "path": "art-direction/reference-recovery/early-family/earlier/individual-1.png",
+      "bytes": 3978830,
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "ca3a30b1c941054c86764d3555f2d909b9e83fd6955ffd0a903cb58238f6254c"
+    },
+    {
+      "kind": "earlier individual artwork; exact identity binding unverified",
+      "source_library_id": "libfile_95a3ee33423c819183b10ea83c4a4ffa",
+      "source_name": "image-gen-2(2).png",
+      "path": "art-direction/reference-recovery/early-family/earlier/individual-2.png",
+      "bytes": 3853512,
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "6526cd63ef7d63b6b3ebd96b4b53f0b79e49a02e949839971a68b4b259c7e86f"
+    },
+    {
+      "kind": "earlier individual artwork; exact identity binding unverified",
+      "source_library_id": "libfile_aa95547c0d088191b19363e9eaff885b",
+      "source_name": "image-gen-3(2).png",
+      "path": "art-direction/reference-recovery/early-family/earlier/individual-3.png",
+      "bytes": 3616924,
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "f130dc388890f667c0f6114fe69768441c6ea0aae8109516c02315a4c5fc0fb1"
+    },
+    {
+      "kind": "earlier individual artwork; exact identity binding unverified",
+      "source_library_id": "libfile_764b3f25aff88191bf6d156b11d1ea19",
+      "source_name": "image-gen-5(2).png",
+      "path": "art-direction/reference-recovery/early-family/earlier/individual-5.png",
+      "bytes": 3805356,
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "8806bca54ef57fe1c3dc3378aa8419a7e8fd87c76d88c9f0d57ad435c63c13b2"
+    },
+    {
+      "kind": "earlier individual artwork; exact identity binding unverified",
+      "source_library_id": "libfile_34c082ec5cb48191b4f6bf669ab2092b",
+      "source_name": "image-gen-7(2).png",
+      "path": "art-direction/reference-recovery/early-family/earlier/individual-7.png",
+      "bytes": 4005634,
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "03a9a68112ce3fb5219c80fa4ed63ab560a192fa76bdedc6ca9031031bac9a94"
+    },
+    {
+      "kind": "earlier individual artwork; exact identity binding unverified",
+      "source_library_id": "libfile_e12dc3a3f7e48191b10f731e74de18bb",
+      "source_name": "image-gen-8(2).png",
+      "path": "art-direction/reference-recovery/early-family/earlier/individual-8.png",
+      "bytes": 3618563,
+      "dimensions": [
+        1122,
+        1402
+      ],
+      "sha256": "31efa4232cff4dfc8618aa102a0327d074044a085267b52dc603c5941ebef162"
+    },
+    {
+      "kind": "historic generated Noah household lineup",
+      "path": "art-direction/reference-batches/noah-household-01/originals/household-lineup.png",
+      "bytes": 3630043,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "a4c8afdc1cd7cc447d4d158402171e00ecb2cf99997769fcfe1ed461f9f901e0"
+    },
+    {
+      "kind": "historic generated Noah household lineup",
+      "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/household-lineup.png",
+      "bytes": 3667315,
+      "dimensions": [
+        1672,
+        941
+      ],
+      "sha256": "8b79cddde417d1c1ec8ea511df2a2288c728666b93936d38f3a5c5e71a2c753c"
+    }
+  ],
+  "gaps": [
+    "Exact image tool requests and provider usage for historical images unavailable; draft prompts only. No backdated dispatch.",
+    "Earlier files image-gen-4(2).png and image-gen-6(2).png could not be materialized. Six of eight historical first-pass individuals retained with original filenames in metadata; no original sequence inferred as proof of identity.",
+    "Seth and Enos have no revised standalone original in this batch; the two illustrative sheets include both people, but are not sources of standalone pixels."
+  ],
+  "production_effect": "Recovery only. No image calls, owner decision changes, or narrative release."
+}
