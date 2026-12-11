@@ -1,0 +1,3 @@
+# Adah, wife of Lamech · independent review
+
+Inspect Adah's original against the individual profile, pinned prompt and Genesis 4:19. Compare her face with the other Genesis women. Distinguish Scripture from artistic choices. Match the published receipt and worker occurrence e62efc36-8294-832a-b8d6-dc96ac7c3daa to the exact Adah result in 37362323be0dc3ad942b2d71aa163a468b49be4c and successful push CI 48880441921. Reproduce the small key, full-resolution label and 45-person master from their pinned originals. Report observations, hashes, and findings under the fresh Reviewer 000006 occurrence and verify publication and CI. Mark decides likenesses. Preserve Worker B’s attribution hold. Zero image calls or ledger edits.

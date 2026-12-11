@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "batch": "adah-wife-of-lamech",
+  "source_commit": "37362323be0dc3ad942b2d71aa163a468b49be4c",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "b9953074237f13504b82559ebb58b9d2347ad379bcc250a409620a7142521069",
+    "bytes": 59886
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "fca4d1b72c348aeb5f4fc55496b30263f01a7af5bdadcada80569a062421e83f",
+      "bytes": 182283,
+      "members": [
+        {
+          "person_id": "adah-wife-of-lamech",
+          "name": "Adah",
+          "reference": "Genesis 4:19",
+          "worker": "000004",
+          "scheduler_run": "e62efc36-8294-832a-b8d6-dc96ac7c3daa",
+          "dispatch": "baf83ea906cc49fda68f92ab0fa72484",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/adah-wife-of-lamech/profile_v1",
+          "profile_record_sha256": "c244decfd514fd547279ecca4888130200aa79ac26962ea4cb1eb8bea580658a",
+          "prompt": {
+            "path": "production/portraits/prompts/adah-wife-of-lamech-v1.txt",
+            "bytes": 1211,
+            "sha256": "16fb04f40357accc98c6d10ac340232bde6540f3b0b05942dc31611dd5b6b9da"
+          },
+          "original": {
+            "path": "production/portraits/originals/adah-wife-of-lamech.png",
+            "sha256": "2e3bb9f4f46a6a395a55e9fa714f5af81c9e71763780d579c088f8afef127fe6",
+            "bytes": 3421512
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/adah-wife-of-lamech-e62efc36-8294-832a-b8d6-dc96ac7c3daa.json",
+            "sha256": "4d2791837d21986c06a2033f5cfe9d62e03b2adaf8cadb341c5f3da228e35bb0",
+            "bytes": 2813
+          }
+        }
+      ]
+    }
+  ]
+}
