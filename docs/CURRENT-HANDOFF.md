@@ -3,33 +3,29 @@
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
 <!-- issue18-runtime -->
-## Current portrait production · December 11, 2026 (Mountain time)
+## December 11 · Sarah and Bera published
 
-The [registry and designs](../production/portraits/README.md) cover 90 chapters and 2,746 verses. There are 421 registry records, 409 individual profiles including 22 uncertain identities, 12 collective queries and 29 cross-book pointers. The reviewed finite allowlist has 373 requests. Seven new originals are published and 366 requests lack an original. The 14 recovered originals bring the total to **21 individual portraits**. Six deterministic labeled keys are published. Coordinator 000003 decoded all seven new full-resolution images and verified their manifest, ledger, profile, prompt and worker receipt fingerprints at the Pharaoh checkpoint.
+The complete Genesis and Exodus census covers 90 chapters and 2,746 verses. Its 421 records include 409 written profiles (22 uncertain identities) and 12 collective queries. The immutable PCE checksum and compiled manifest passed verification. Of 373 finite portrait requests, nine original images have been rendered and published. Adding 14 recovered originals gives **23 individual portraits**. Eight have recorded owner decisions, 13 await Mark's likeness decision after review, and two await independent review. There are seven labeled comparison keys, including two recovery keys. **364 authorized originals remain outstanding**, including the next two assignments.
 
-| People | Review status and materials |
+| Latest evidence | Result |
 | --- | --- |
-| Noah's eight household members | [Eight recorded owner decisions, profiles, originals and key](../art-direction/reference-recovery/README.md#noahs-household) |
-| Adam, Eve, Cain, Abel, Cain’s wife and Enoch son of Cain | [Individual owner decisions pending. Historical native prompts unavailable.](../art-direction/reference-recovery/README.md#early-genesis-family) |
-| Seth and Enos | [Two revised originals and key](../production/portraits/keys/early-family-revisions/README.md). Enos has light stubble. |
-| Nimrod and Terah | [Two originals and key](../production/portraits/keys/nimrod-terah/README.md). Nimrod has a close beard and moustache. Terah’s fuller beard obscures his tapered jaw. |
-| Abraham and Lot | [Originals, profiles, prompts, receipts and key](../production/portraits/keys/abraham-lot/README.md). [Independent reviewer decision](../production/portraits/reviews/5d59db7e-6d5c-8330-9c96-717bc96732a0.json). Both ready for individual owner review. Abraham's beard obscures his square chin. |
-| Pharaoh in Abram's day | [Original, profile, prompt, worker receipt and labeled comparison with Abraham](../production/portraits/keys/genesis-12-ruler-and-patriarch/README.md). Worker 000005 completed occurrence `0da76957-41e4-8331-acfc-b9cbae709ab0` with one native call. The original matches the terminal result, 3,589,893 bytes, SHA-256 `0c0e31ffe65eb945064a9f1bed2ff432ad3fa01adaa9db0c01d8e03c870ffae2`. [Push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48737669436). Independent review pending. |
+| [Sarah and Bera review package](../production/portraits/keys/sarah-bera/README.md) | Verified full-resolution originals, profiles, prompts and terminal receipts. Sarah's PNG is 3,303,028 bytes, Bera's is 3,608,962 bytes. Both match their completed worker results and a second checkout. Each worker made one call. Sarah's earlier zero-call incident remains archived. The comparison key reproduced byte for byte. |
+| [Pharaoh reviewer receipt](../production/portraits/reviews/11575dd5-b4b8-832b-b8ba-a3b55b8f767c.json) | Ready for Mark's decision. The reviewer found his jaw squarer and his regalia more elaborate than the profile. [Comparison with Abraham](../production/portraits/keys/genesis-12-ruler-and-patriarch/README.md). |
+| [Earlier individual portraits and decisions](../art-direction/reference-recovery/README.md) | Eight ark occupants have recorded owner decisions. Six early family originals await Mark's decision. Exact historical generation prompts remain unavailable. |
+| Other review-ready candidates | [Seth and Enos](../production/portraits/keys/early-family-revisions/README.md), [Nimrod and Terah](../production/portraits/keys/nimrod-terah/README.md), [Abraham and Lot](../production/portraits/keys/abraham-lot/README.md). |
 
-Sarah’s prior dispatch ended with a verified zero-call terminal result. Reviewer 000006 confirmed exact evidence in [the recovery decision](../production/portraits/incidents/sarah-midnight-review.json), occurrence `5d59db7e-6d5c-8330-9c96-717bc96732a0`. The coordinator ran the reviewed recovery against clean `525e7bf`. [Published archive and new Sarah assignment](https://github.com/bentlema/bible-visual-guide/commit/2bbd53f8fd251748c22c7d8f085221b297ec9ab9). [Bera assignment](https://github.com/bentlema/bible-visual-guide/commit/d506b40d9f91e751c6d5e2fd7473ddd2fb6af99e). [Pharaoh comparison key and reviewer assignment](https://github.com/bentlema/bible-visual-guide/commit/6cda9d057da39bde875bd9e892b9f6a1c9016d73).
+Coordinator 000003 verified the previous three terminal run IDs against GitHub. Sarah completed under 4deb7910-2f00-8325-9d58-45838f068634 ([push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48740801331)), Bera under 315f99c3-b350-8326-a9ed-89cd71da0195 ([push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48741094672)), and Pharaoh's review under 11575dd5-b4b8-832b-b8ba-a3b55b8f767c ([push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48739468821)). All nine new originals decoded, their inputs matched their receipts, and all five new comparison keys reproduced exactly. The narrative queue is disabled. Open PRs inspected were #2, #9, #11, #13, #16 and #17.
 
-Coordinator occurrence `13b1f27d-b7d0-8330-b1f0-d50bc8dfa5a1` verified three successful push runs ([Sarah](https://github.com/bentlema/bible-visual-guide/actions/runs/48738455405), [Bera](https://github.com/bentlema/bible-visual-guide/actions/runs/48738507542), [Pharaoh key](https://github.com/bentlema/bible-visual-guide/actions/runs/48738600906)). All four new keys rebuilt byte for byte on source `6cda9d0`. Each scheduler change was read back with the exact assignment, time and prior model, reasoning and thread settings.
+The three publications passed push CI before their slots were scheduled. Readback verified one-time fresh chats, the exact pinned assignments, original model and reasoning settings, and preserved previous results. Times below are December 11, 2026, MST.
 
-| Existing slot | Verified one-time occurrence, Dec 11 MST | Assignment |
+| Slot | Scheduled | Published assignment |
 | --- | --- | --- |
-| Worker A 000004 | 00:47:45 | Sarah, `92e64b5e98fe4bc5917979d07bc17b17` |
-| Reviewer 000006 | 00:48:35 | Independent Pharaoh pixel and key review |
-| Worker B 000005 | 00:50:18 | Bera, `52a2735551424cf4a14424d8154d9195` |
-| Coordinator 000003 | 01:09:04 | Reconcile receipts and continue finite work |
+| Reviewer 000006 | 01:25:40 | [Sarah and Bera review](../production/portraits/keys/sarah-bera/reviewer-assignment.md) · [CI 48743370760](https://github.com/bentlema/bible-visual-guide/actions/runs/48743370760) |
+| Worker A 000004 | 01:27:15 | [Melchizedek, 0a9adf13ada54691a996adcc4403cd7e](https://github.com/bentlema/bible-visual-guide/commit/8006e185723133cf6ab48343032e52277a1962be) · [CI 48743428224](https://github.com/bentlema/bible-visual-guide/actions/runs/48743428224) |
+| Worker B 000005 | 01:28:48 | [Hagar, 7d866fb659c54e588172033368a54e32](https://github.com/bentlema/bible-visual-guide/commit/c662cf9c81f499ce8e53230e0019bcd777e5f7bc) · [CI 48743486839](https://github.com/bentlema/bible-visual-guide/actions/runs/48743486839) |
+| Coordinator 000003 | 01:55:22 | Reconcile terminal results, original bytes, reviewer findings and exact push CI. |
 
-These are verified schedule readbacks. Subsequent starts, image calls and completions require their own evidence.
-
-Next coordinator should verify matching scheduler results, exact GitHub originals and push CI before advancing either slot. Build the next labeled key from the saved originals and reuse Reviewer 000006 after its terminal result. Next eligible IDs after Bera begin with Melchizedek and Hagar. Narrative queue disabled. Open PRs at inspection were #2, #9, #11, #13, #16 and #17.
+Last checked 01:21 MST against main c662cf9c81f499ce8e53230e0019bcd777e5f7bc. Coordinator occurrence 86aebb34-44b0-8324-9111-2dfa9040cef2. The new occurrences need their own run evidence before counting a call or release. After successful publication, build the next key and advance only verified terminal slots. The next unassigned manifest IDs are Ishmael and Isaac.
 
 <!-- end-issue18-runtime -->
 
