@@ -1064,7 +1064,7 @@
     "leah": {
       "id": "f949b45c75104754900ea87eb1f4d925",
       "worker": "000005",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "95d6cc458c2413072d343dc55ea8f59512e39a1b",
       "run": "b3c14f14-6468-832c-b532-8450fef0e5a7",
       "claimed_from": "a3b4602e9808351f0aed0bb228190cbf1bf7f024",
@@ -1084,7 +1084,25 @@
       "dispatch": "793cdb2f1945401e8502a0fc1f088476",
       "authorized_at": "2026-12-11T16:37:57+00:00",
       "reserved_head": "5bb8130bb7bccb00c9ce948ffdca7e710a969128",
-      "proof": "d0c3f50ecdbffc924bf815a5a0f6da361397dae0d68a339ce90fcd01fa60095c"
+      "proof": "d0c3f50ecdbffc924bf815a5a0f6da361397dae0d68a339ce90fcd01fa60095c",
+      "original": {
+        "path": "production/portraits/originals/leah.png",
+        "sha256": "d8b17091b43221a6704f96e5442074c55721c92c5909510976aba1f230617bcb",
+        "bytes": 3694001
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "df94090c990790352c52ca94ffda1325ddc0b79e",
+      "saved_at": "2026-12-11T16:42:09+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/leah-b3c14f14-6468-832c-b532-8450fef0e5a7.json",
+        "sha256": "18eec1da624a816f4c0926f0f57f7dbf8784751d51c998885219674317b8bd23",
+        "bytes": 2558
+      }
     }
   },
   "retired_zero_call_assignments": {

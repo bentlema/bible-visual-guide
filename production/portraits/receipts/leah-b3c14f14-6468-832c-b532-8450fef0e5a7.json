@@ -1,0 +1,44 @@
+{
+  "person_id": "leah",
+  "id": "f949b45c75104754900ea87eb1f4d925",
+  "worker": "000005",
+  "state": "saved",
+  "assigned_from": "95d6cc458c2413072d343dc55ea8f59512e39a1b",
+  "run": "b3c14f14-6468-832c-b532-8450fef0e5a7",
+  "claimed_from": "a3b4602e9808351f0aed0bb228190cbf1bf7f024",
+  "reserved_at": "2026-12-11T16:34:15+00:00",
+  "reserved_from": "07171327276324cc4f3e626067b3b45f388e4a13",
+  "attempt": "dfa6aa607aaf4c82a84bc775da009f52",
+  "prompt": {
+    "path": "production/portraits/prompts/leah-v1.txt",
+    "bytes": 1015,
+    "sha256": "50ec567de9273535211269856564e3d6b0131c065b6b870f4e74f7cb24bf3359"
+  },
+  "profile": {
+    "path": "art-direction/characters/leah/v1.json",
+    "bytes": 624,
+    "sha256": "3474bb37f19f6a55530f13c40d533e7202cafd04ff9996c78ef02054e10e214e"
+  },
+  "dispatch": "793cdb2f1945401e8502a0fc1f088476",
+  "authorized_at": "2026-12-11T16:37:57+00:00",
+  "reserved_head": "5bb8130bb7bccb00c9ce948ffdca7e710a969128",
+  "proof": "d0c3f50ecdbffc924bf815a5a0f6da361397dae0d68a339ce90fcd01fa60095c",
+  "original": {
+    "path": "production/portraits/originals/leah.png",
+    "sha256": "d8b17091b43221a6704f96e5442074c55721c92c5909510976aba1f230617bcb",
+    "bytes": 3694001
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "df94090c990790352c52ca94ffda1325ddc0b79e",
+  "saved_at": "2026-12-11T16:42:09+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Leah. Identity in Genesis 29:16: Daughter of Laban. Physical details below are proposed artistic choices unless the passage states them. Young adult woman, Rachel’s elder sister. Soft eyes, warm umber shawl and a plain woven dress. Soft brown eyes framed by a straight inner brow, broad smooth forehead, full rounded cheeks and an even jaw. Warm brown complexion, thick dark waves gathered low; broad, relaxed shoulders. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
