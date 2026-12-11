@@ -1408,10 +1408,23 @@
     "jabal": {
       "id": "197b656211174c3f95c50edfa31e42f5",
       "worker": "000004",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "b353b855c7e500f4bffa1a7f33e8e8b952783fbd",
       "run": "19fc3faf-e894-8330-9013-09ff0f4272ff",
-      "claimed_from": "d278404e8a9993c124069635e5ab5980b021a02f"
+      "claimed_from": "d278404e8a9993c124069635e5ab5980b021a02f",
+      "reserved_at": "2026-12-11T23:45:42+00:00",
+      "reserved_from": "36752fd4b99dbb74a5d6697be2a6ee1c764c77b0",
+      "attempt": "01128bb2ce664cf5b3d554cb2128c0fe",
+      "prompt": {
+        "path": "production/portraits/prompts/jabal-v1.txt",
+        "bytes": 1192,
+        "sha256": "06b0bf42651eb124133147b83339756ea36fcc8c72d3b6c6eef45f73875326e9"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      }
     }
   },
   "retired_zero_call_assignments": {
