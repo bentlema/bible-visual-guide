@@ -677,7 +677,7 @@
     "lots-wife": {
       "id": "bc0526099884489f82da538c3fe279eb",
       "worker": "000004",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "c0b1ca47a5677d3f302fff0c06fa9f8d66a9fbb0",
       "run": "29fcf557-01cc-8327-84b5-9afcd57e630a",
       "claimed_from": "fcb329c759177898c0f51354a79bb1c66ebb6e7d",
@@ -693,7 +693,11 @@
         "path": "art-direction/character-registry/genesis-v1.json",
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
-      }
+      },
+      "dispatch": "0077e841ff8e429ab65e8c1f4add3764",
+      "authorized_at": "2026-12-11T11:54:17+00:00",
+      "reserved_head": "616f33c19f623baea9cdb8712cebdfe17686d219",
+      "proof": "e8fc05ce90f70da2b01e894327e86cf97257b89b4186a0d13a046045d27e2eb7"
     },
     "abimelech-abraham": {
       "id": "f8155dd8b97c4ef6803370b095c35d79",
