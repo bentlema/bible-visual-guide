@@ -1152,6 +1152,12 @@
         "sha256": "52bf2c6bdb7bbf4566743aea09eb2cc049febf6c746511435554e6d84f6d68ee",
         "bytes": 2791
       }
+    },
+    "mehujael": {
+      "id": "74c298673ed144c8a8ed506ec48a9e3a",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "e2b577829fe73aed4fa0992204298928f496edaf"
     }
   },
   "retired_zero_call_assignments": {
