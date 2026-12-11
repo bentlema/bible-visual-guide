@@ -1064,8 +1064,10 @@
     "leah": {
       "id": "f949b45c75104754900ea87eb1f4d925",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "95d6cc458c2413072d343dc55ea8f59512e39a1b"
+      "state": "claimed",
+      "assigned_from": "95d6cc458c2413072d343dc55ea8f59512e39a1b",
+      "run": "b3c14f14-6468-832c-b532-8450fef0e5a7",
+      "claimed_from": "a3b4602e9808351f0aed0bb228190cbf1bf7f024"
     }
   },
   "retired_zero_call_assignments": {
