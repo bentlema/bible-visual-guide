@@ -1113,7 +1113,7 @@
     "irad": {
       "id": "0a25baf606c64ef9aca75d63f662f695",
       "worker": "000005",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "09b96f162fc8f6bf41500696a2225238278a1719",
       "run": "906ed378-8674-832f-b06d-f6a2d3e54310",
       "claimed_from": "bab72db4b19ccb14f80089bd22eaa6929e72fa93",
@@ -1133,7 +1133,25 @@
       "dispatch": "1ed7749194104a22b9b85c18fdea02dd",
       "authorized_at": "2026-12-11T17:49:01+00:00",
       "reserved_head": "0dceaa8d01b6210d3c995982c943c7c5a9decc2a",
-      "proof": "c13473e89113bcc79bd12a6f62cfa0817c7e7bfcfca652a98905f08eddf3bc3a"
+      "proof": "c13473e89113bcc79bd12a6f62cfa0817c7e7bfcfca652a98905f08eddf3bc3a",
+      "original": {
+        "path": "production/portraits/originals/irad.png",
+        "sha256": "b0f158acf9e9ce3a6c5796f421a514f96a740648b006e768f5943ea0e04a4f92",
+        "bytes": 3528457
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "203b044ecc560001f2bd7d8434b581d79210653d",
+      "saved_at": "2026-12-11T17:53:45+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/irad-906ed378-8674-832f-b06d-f6a2d3e54310.json",
+        "sha256": "52bf2c6bdb7bbf4566743aea09eb2cc049febf6c746511435554e6d84f6d68ee",
+        "bytes": 2791
+      }
     }
   },
   "retired_zero_call_assignments": {
