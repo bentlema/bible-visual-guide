@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "genesis-12-ruler-and-patriarch",
+  "source_commit": "d506b40d9f91e751c6d5e2fd7473ddd2fb6af99e",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "a132c3b7c0de403c0b89f8edc02441eb4116e413291f71af28d4a22a99bc2d94",
+    "bytes": 15362
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "a01c88ea4555552e5e8f3dcd1a363888ae73594109fa776d8b31fdc0b22d6cd1",
+      "bytes": 432266,
+      "members": [
+        {
+          "person_id": "pharaoh-abram",
+          "name": "Pharaoh in Abram's day",
+          "reference": "Genesis 12:15",
+          "worker": "000005",
+          "scheduler_run": "0da76957-41e4-8331-acfc-b9cbae709ab0",
+          "dispatch": "96c3618d43814a8ca129398774e637f5",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/pharaoh-abram/profile_v1",
+          "profile_record_sha256": "cf08540968433652c9def75254de8692c2951de4ea5a6cc85181c1d63dfe4564",
+          "prompt": {
+            "path": "production/portraits/prompts/pharaoh-abram-v1.txt",
+            "bytes": 1366,
+            "sha256": "9207f1d75d66d620f8719bc2990ac1bd86a7a38bf0db5371217ff8a90506a9e4"
+          },
+          "original": {
+            "path": "production/portraits/originals/pharaoh-abram.png",
+            "sha256": "0c0e31ffe65eb945064a9f1bed2ff432ad3fa01adaa9db0c01d8e03c870ffae2",
+            "bytes": 3589893
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/pharaoh-abram-0da76957-41e4-8331-acfc-b9cbae709ab0.json",
+            "sha256": "5063b0740c5a1e8df4785cbfa6b53d4ec72da36bf866f176a51ef6b858db609c",
+            "bytes": 2950
+          }
+        },
+        {
+          "person_id": "abraham",
+          "name": "Abraham",
+          "reference": "Genesis 11:26",
+          "worker": "000004",
+          "scheduler_run": "a1e5057e-5fd8-832d-8f06-bbd28b2c723e",
+          "dispatch": "6734d76133f6488da4c9d3852ad46111",
+          "profile": {
+            "path": "art-direction/characters/abraham/v1.json",
+            "bytes": 1062,
+            "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+          },
+          "profile_pointer": "",
+          "profile_record_sha256": "6e20f6bab7ef292cf2f81d94440e43c2c2bff0f7ca775bd28ff323ecbc705c8f",
+          "prompt": {
+            "path": "production/portraits/prompts/abraham-v1.txt",
+            "bytes": 1072,
+            "sha256": "c4249615c82c130ee2bad905b21fe7d4ceb4b3ca2ac389a466f11c137da79618"
+          },
+          "original": {
+            "path": "production/portraits/originals/abraham.png",
+            "sha256": "93267cb0de703d14b6f526735df0da8e80fcf57e73da9e0add8c4d93bbbe941f",
+            "bytes": 3411109
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/abraham-a1e5057e-5fd8-832d-8f06-bbd28b2c723e.json",
+            "sha256": "e2ba90ec6b4fc72648b27fccd86ba90c612ffec838039e1cc2e498f884a7ca10",
+            "bytes": 2628
+          }
+        }
+      ]
+    }
+  ]
+}

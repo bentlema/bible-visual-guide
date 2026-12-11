@@ -1,0 +1,3 @@
+# Independent review of Pharaoh in Abram’s day
+
+Inspect the saved Pharaoh original against his pinned profile, exact prompt and worker receipt. Corroborate Worker B’s terminal occurrence 0da76957-41e4-8331-acfc-b9cbae709ab0 and push CI 48737669436. Reproduce this comparison key byte for byte using its source commit. Abraham is the already reviewed contemporary comparison portrait. Describe actual visible distinctions, any departures, and whether Pharaoh is ready for Mark. Publish a zero-call receipt under production/portraits/reviews using your fresh reviewer UUID, then verify exact publication and push CI. Mark retains individual approval.
