@@ -487,10 +487,23 @@
     "ishmael": {
       "id": "a0e1003c079a465182d67b18c71a41d4",
       "worker": "000004",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "b6c9f007247fdc19e73877888e5865fbc3a46eb3",
       "run": "16c2949a-6ff8-832a-8b33-45cd1078b462",
-      "claimed_from": "66e896c9028a677ecaf7681d2a87f9c256ba0d9f"
+      "claimed_from": "66e896c9028a677ecaf7681d2a87f9c256ba0d9f",
+      "reserved_at": "2026-12-11T09:19:49+00:00",
+      "reserved_from": "0f8134c543aac48781135a45fa63d77855018226",
+      "attempt": "8715f31b01f042eebc1d8330650e4333",
+      "prompt": {
+        "path": "production/portraits/prompts/ishmael-v1.txt",
+        "bytes": 1041,
+        "sha256": "d883b224897a8dbf5a6cbf086055796b07ff6b1f1962b8e8a0cf34332dc14b40"
+      },
+      "profile": {
+        "path": "art-direction/characters/ishmael/v1.json",
+        "bytes": 952,
+        "sha256": "122ff8e225e87140d2f27dffb2b22a8a8d6b49df4c4d3e1a678f1c2b0e624e0f"
+      }
     },
     "isaac": {
       "id": "292024177f944f61837bd318ad4d0155",
