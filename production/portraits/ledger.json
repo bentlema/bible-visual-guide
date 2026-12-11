@@ -763,7 +763,7 @@
     "rebekah": {
       "id": "0e5725a9cc004492bf23f154d825e93c",
       "worker": "000004",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "381854504fc8eae3062218259f9a5c30f989b207",
       "run": "d5e16c3c-3cd0-8329-920a-472ba4356e5d",
       "claimed_from": "83262b01cc51f6a348f13ab0ed7ab071f6fac2c5",
@@ -779,7 +779,11 @@
         "path": "art-direction/characters/rebekah/v1.json",
         "bytes": 925,
         "sha256": "37dcff6f7a12469661cc3778e1f80c08c7fe4baf91a999d94834a0e54e4cb2ff"
-      }
+      },
+      "dispatch": "2aa01bac62e84c19a95de4e069135d27",
+      "authorized_at": "2026-12-11T13:05:21+00:00",
+      "reserved_head": "7c8a8ba29a1ebae52630da2fa25add3fcc6f51cd",
+      "proof": "97bfe446efe00c009159a3cf45545194c907b162b2c0d98f3badda582f279f50"
     },
     "ephron": {
       "id": "cd4f941023e84f399d7bb7f3f43294e0",
