@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "lot-and-elder-daughter",
+  "source_commit": "695dbbb1eb1c20ee962edf664d3537020e72e56c",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "f0f8f0d3831807e8038315b5e47c9fcdf45f4af580a7831db8aad6878cd38c27",
+    "bytes": 28700
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "1aa23bfc78cfc13b20f6c875904eea4b10939cde64756ffae8f4728fb94a63fb",
+      "bytes": 404484,
+      "members": [
+        {
+          "person_id": "lot",
+          "name": "Lot",
+          "reference": "Genesis 11:27",
+          "worker": "000005",
+          "scheduler_run": "d3d3795b-8c18-8331-b9db-a2a3ed74235e",
+          "dispatch": "6de5924e8e674d928f00524039d47ef4",
+          "profile": {
+            "path": "art-direction/characters/lot/v1.json",
+            "bytes": 726,
+            "sha256": "ca0c2329a1dcfe46556d0182c0d982564076bc120afe909109a3da7e2b63c3c6"
+          },
+          "profile_pointer": "",
+          "profile_record_sha256": "86eec82fceee2a49232afdf9b7c87475ac6d11b5ba471938ffd83622fc20a7ef",
+          "prompt": {
+            "path": "production/portraits/prompts/lot-v1.txt",
+            "bytes": 1017,
+            "sha256": "d44a71592094b1433006762ae29f4b0e6914781a9153e39b3953bddc4b85cbc3"
+          },
+          "original": {
+            "path": "production/portraits/originals/lot.png",
+            "sha256": "c03f1b0d7c30dcd76946f09165f693a8544de3aa42d40a8a561bd3a8c415386d",
+            "bytes": 3494671
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/lot-d3d3795b-8c18-8331-b9db-a2a3ed74235e.json",
+            "sha256": "d31df4576b3431270e7268a4c5b445980cfbda7ca8bf6fb5f9164da183b0df78",
+            "bytes": 2556
+          }
+        },
+        {
+          "person_id": "lots-elder-daughter",
+          "name": "Lot's elder daughter",
+          "reference": "Genesis 19:8",
+          "worker": "000004",
+          "scheduler_run": "0d821720-5688-832f-9fb2-c8f877a0383a",
+          "dispatch": "bb70959682844448aa3c70e4d7424b3e",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/lots-elder-daughter/profile_v1",
+          "profile_record_sha256": "56fb9e1472e006dc0849ddbf479e1e21f42f2e6f9e413e79f50f78667434bb11",
+          "prompt": {
+            "path": "production/portraits/prompts/lots-elder-daughter-v1.txt",
+            "bytes": 1406,
+            "sha256": "fe98b041167d7cab381ccb8902701c45bcd7cafe29815e85087d0e8fbc458ed0"
+          },
+          "original": {
+            "path": "production/portraits/originals/lots-elder-daughter.png",
+            "sha256": "fe0d4e0394e20363402ff5c1a5d376e100bc1a1f29c98cd613c216ca8e30a3ac",
+            "bytes": 3521259
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/lots-elder-daughter-0d821720-5688-832f-9fb2-c8f877a0383a.json",
+            "sha256": "5a565af38e33cb7f64137337c48c1eaadf88279cb98b2f9ac5f50e06329cd64c",
+            "bytes": 3008
+          }
+        }
+      ]
+    }
+  ]
+}
