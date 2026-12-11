@@ -1365,7 +1365,7 @@
     "zillah": {
       "id": "0e03095f6d0843cea2d321e28373e582",
       "worker": "000004",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "37362323be0dc3ad942b2d71aa163a468b49be4c",
       "run": "2d251f20-b4e4-8323-9e87-02cf1c3e3421",
       "claimed_from": "06509cdbd811e378648e78480c2ea03187e9955c",
@@ -1381,7 +1381,11 @@
         "path": "art-direction/character-registry/genesis-v1.json",
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
-      }
+      },
+      "dispatch": "324b13ee46ef456db8ec9a6ed2b80d0a",
+      "authorized_at": "2026-12-11T22:34:26+00:00",
+      "reserved_head": "ddaea56bc64261686430e1ec5ec52366308c746f",
+      "proof": "1eb70019d83673b534779638af7eaebd9cf07e5d1b6243d0cc4ddb79d113191d"
     }
   },
   "retired_zero_call_assignments": {
