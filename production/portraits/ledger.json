@@ -1322,7 +1322,7 @@
     "adah-wife-of-lamech": {
       "id": "593ec487201e47f69225396ab112f1bc",
       "worker": "000004",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "92183e7e0c84ca6ffc4b168046d0a0eaa96de983",
       "run": "e62efc36-8294-832a-b8d6-dc96ac7c3daa",
       "claimed_from": "d28171afd2871cfba6622704607010a8c52281ae",
@@ -1342,7 +1342,25 @@
       "dispatch": "baf83ea906cc49fda68f92ab0fa72484",
       "authorized_at": "2026-12-11T21:29:02+00:00",
       "reserved_head": "4e649eaacb26585871a28925d6dd2672eedd1b82",
-      "proof": "bb18a17a5806ed0fbaee82fd21028b97420aa983390d5d87ca92a198dfbbb48a"
+      "proof": "bb18a17a5806ed0fbaee82fd21028b97420aa983390d5d87ca92a198dfbbb48a",
+      "original": {
+        "path": "production/portraits/originals/adah-wife-of-lamech.png",
+        "sha256": "2e3bb9f4f46a6a395a55e9fa714f5af81c9e71763780d579c088f8afef127fe6",
+        "bytes": 3421512
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1024,
+        "height": 1536
+      },
+      "dispatch_head": "8314736eb73b0484ee10d9bdfb1d48da60d1fdf8",
+      "saved_at": "2026-12-11T21:33:27+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/adah-wife-of-lamech-e62efc36-8294-832a-b8d6-dc96ac7c3daa.json",
+        "sha256": "4d2791837d21986c06a2033f5cfe9d62e03b2adaf8cadb341c5f3da228e35bb0",
+        "bytes": 2813
+      }
     }
   },
   "retired_zero_call_assignments": {

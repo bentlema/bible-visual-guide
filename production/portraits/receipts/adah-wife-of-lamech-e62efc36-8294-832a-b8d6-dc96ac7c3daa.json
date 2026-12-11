@@ -1,0 +1,44 @@
+{
+  "person_id": "adah-wife-of-lamech",
+  "id": "593ec487201e47f69225396ab112f1bc",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "92183e7e0c84ca6ffc4b168046d0a0eaa96de983",
+  "run": "e62efc36-8294-832a-b8d6-dc96ac7c3daa",
+  "claimed_from": "d28171afd2871cfba6622704607010a8c52281ae",
+  "reserved_at": "2026-12-11T21:25:11+00:00",
+  "reserved_from": "97b1df16b40cc9b0e7e29fba0dba5d1e30a75f92",
+  "attempt": "a0e83329c2414a01bba46c05a7e28a2c",
+  "prompt": {
+    "path": "production/portraits/prompts/adah-wife-of-lamech-v1.txt",
+    "bytes": 1211,
+    "sha256": "16fb04f40357accc98c6d10ac340232bde6540f3b0b05942dc31611dd5b6b9da"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "baf83ea906cc49fda68f92ab0fa72484",
+  "authorized_at": "2026-12-11T21:29:02+00:00",
+  "reserved_head": "4e649eaacb26585871a28925d6dd2672eedd1b82",
+  "proof": "bb18a17a5806ed0fbaee82fd21028b97420aa983390d5d87ca92a198dfbbb48a",
+  "original": {
+    "path": "production/portraits/originals/adah-wife-of-lamech.png",
+    "sha256": "2e3bb9f4f46a6a395a55e9fa714f5af81c9e71763780d579c088f8afef127fe6",
+    "bytes": 3421512
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1024,
+    "height": 1536
+  },
+  "dispatch_head": "8314736eb73b0484ee10d9bdfb1d48da60d1fdf8",
+  "saved_at": "2026-12-11T21:33:27+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Adah. Identity in Genesis 4:19: Wife of Lamech of Cain's line. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: wide brown eyes, heavy inner brows. Nose: angular bridge, broad rounded base. Hair: black close curls, high forehead. Complexion: warm deep brown. Build: long-limbed, narrow frame. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
