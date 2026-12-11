@@ -1193,7 +1193,7 @@
     "mehujael": {
       "id": "74c298673ed144c8a8ed506ec48a9e3a",
       "worker": "000005",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "e2b577829fe73aed4fa0992204298928f496edaf",
       "run": "331014ff-6ce0-8330-b351-7b56ba57cdcf",
       "claimed_from": "21a0c83c6cb1ff5079de36c2dd2baa4fd7a44d2f",
@@ -1209,7 +1209,11 @@
         "path": "art-direction/character-registry/genesis-v1.json",
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
-      }
+      },
+      "dispatch": "9d6e02a68e5f488a9558f206a5722c25",
+      "authorized_at": "2026-12-11T19:08:16+00:00",
+      "reserved_head": "f142f81c410e0aa1b35d16acbf703c9d1cbdca11",
+      "proof": "b3f50d0a4e31f8a888bc7549ad4794ab482476b36ff3b4e4b62e744904eb9f73"
     }
   },
   "retired_zero_call_assignments": {
