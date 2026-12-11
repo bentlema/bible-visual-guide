@@ -1322,8 +1322,10 @@
     "adah-wife-of-lamech": {
       "id": "593ec487201e47f69225396ab112f1bc",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "92183e7e0c84ca6ffc4b168046d0a0eaa96de983"
+      "state": "claimed",
+      "assigned_from": "92183e7e0c84ca6ffc4b168046d0a0eaa96de983",
+      "run": "e62efc36-8294-832a-b8d6-dc96ac7c3daa",
+      "claimed_from": "d28171afd2871cfba6622704607010a8c52281ae"
     }
   },
   "retired_zero_call_assignments": {
