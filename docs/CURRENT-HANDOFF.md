@@ -3,6 +3,39 @@
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
 <!-- issue18-runtime -->
+## December 11 · Both of Lot’s daughters are published
+
+Lot’s elder daughter is the nineteenth candidate ready for Mark’s individual decision. Reviewer 000006 found her broader chin and more open amber eyes distinguish her from Lot. Their long faces and dark waves give them a family resemblance. The wrap obscures her shoulders. [Independent full-resolution review](../production/portraits/reviews/83b9038a-5fdc-8327-bdf0-f91266f635b1.json) · [Review CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48768800828)
+
+Worker B’s completed occurrence e1ef93d6-f1dc-832a-9ddc-11201f811bb5 reported one native call. Its younger-daughter original on main matched the receipt, exact prompt and profile. The PNG is 1,086 × 1,448 pixels and 3,532,294 bytes, SHA-256 9c38543faecc2b0fc10cea2191f943f869980b1873c1fdff0712afbb75936c7c. Full-resolution independent review is pending. [Three-person labeled key, originals, profiles, prompts and receipts](../production/portraits/keys/lot-and-daughters/README.md) · [Result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48767481398) · [Key publication](https://github.com/bentlema/bible-visual-guide/commit/aed183c2ebd413c23ba2c60e87602aa89499b5ab)
+
+| Genesis and Exodus | Verified count |
+| --- | ---: |
+| Chapters audited / verses covered | 90 / 2,746 |
+| Registry records / individually identified candidates | 421 / 387 |
+| Proposed profiles, including 22 unresolved identifications | 409 |
+| Finite manifest after excluding 14 recovered individual originals | 373 |
+| Published individual originals, including 14 recovered and 14 worker originals | 28 |
+| Version-specific owner decisions / ready for Mark / awaiting independent review | 8 / 19 / 1 |
+| Individuals without originals / remaining eligible first attempts | 359 / 358 |
+| Labeled keys rebuilt identically from verified originals | 11 |
+
+Coordinator f465719c-c318-832d-9a04-ab5114d8cbdd checked source main c169f3be4e474a51f7abc3ddeb9083ac14d90de1, all 14 worker receipts against originals and exact inputs, the 14 recovered originals, all 11 keys, the KJV PCE checksum, manifest compilation, three downstream terminal results and the disabled narrative queue. Open PRs #2, #9, #11, #13, #16 and #17 remain separate. Isaac’s only attempt is spent. Historical prompt bytes remain unavailable for the recovered individual originals. The eight ark decisions and the revised Seth and Enos links are in the previous checkpoint below.
+
+Lot’s wife remains eligible. Worker A occurrence a0747841-9408-832a-919d-e0de2e50c39c reported zero native calls. Its draft claim 379a4a09 was never published. Every main commit between assignment ba4dd6aa and this checkpoint’s initial source retained the unclaimed row with assignment bc0526099884489f82da538c3fe279eb. The fresh worker must claim independently under its own occurrence. Worker B’s next manifest identity is Abimelech of Genesis 20, assignment f8155dd8b97c4ef6803370b095c35d79 at [39376611](https://github.com/bentlema/bible-visual-guide/commit/3937661134b0da9308a01c483db90006c227193f).
+
+The December 11 scheduler readbacks confirmed the following one-time starts (MST). All four retained their models, reasoning settings, fresh-chat mode and prior run results.
+
+| Slot | Start | Assignment verified on main |
+| --- | --- | --- |
+| Worker A, 000004 | 04:41:15 | Lot’s wife, same unclaimed identity and fresh occurrence. [Assignment CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48763233962) |
+| Reviewer, 000006 | 04:47:06 | Lot’s younger daughter with her sister and father. [Review brief](../production/portraits/keys/lot-and-daughters/reviewer-assignment.md) · [Key and brief CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48773947169) |
+| Worker B, 000005 | 05:04:11 | Abimelech, the king in Genesis 20. [Assignment CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48774055570) |
+| Coordinator, 000003 | 05:35:46 | Read actual occurrences, receipts, live main and exact CI before releasing fresh slots. |
+
+Verified at 04:36 MST on December 11 against main 3937661134b0da9308a01c483db90006c227193f. Confirm terminal outcomes before counting new work. Add Lot’s wife to the family key if her original is published. Preserve Isaac’s spent attempt, Sarah’s archived incident, independent decisions and narrative holds. Only Mark approves the final likenesses.
+
+
 ## December 11 · Ishmael ready for Mark; Lot’s elder daughter published
 
 The two book audits cover all 50 Genesis chapters and all 40 Exodus chapters, totaling 2,746 verses. The registry contains 421 records, of which 387 identify individual candidates, 22 have proposed profiles with unresolved identifications and 12 are collective queries. There are 409 written profiles. The verified finite manifest contains 373 requests after 14 recovered originals were excluded. [Registry, exclusions and individual designs](../production/portraits/README.md)
