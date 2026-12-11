@@ -186,7 +186,7 @@
     "abraham": {
       "id": "09b7bbc7e81c4178a14af63bc4660588",
       "worker": "000004",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "9add25818f902e7cef83c4d79cbee74dbc9a5cba",
       "run": "a1e5057e-5fd8-832d-8f06-bbd28b2c723e",
       "claimed_from": "5da6ebbead4dcf25158f22e6f229d5b2fdc001bc",
@@ -206,7 +206,25 @@
       "dispatch": "6734d76133f6488da4c9d3852ad46111",
       "authorized_at": "2026-12-11T06:36:25+00:00",
       "reserved_head": "890a8557b43fcb8b2fac7b732c92e1d7d2fc4d93",
-      "proof": "4cfbd8b91e5484ef7310fad595c7e37ea8db6a293e55fa23dd838a1f62579ce0"
+      "proof": "4cfbd8b91e5484ef7310fad595c7e37ea8db6a293e55fa23dd838a1f62579ce0",
+      "original": {
+        "path": "production/portraits/originals/abraham.png",
+        "sha256": "93267cb0de703d14b6f526735df0da8e80fcf57e73da9e0add8c4d93bbbe941f",
+        "bytes": 3411109
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "e4b55b5dea004fe199286b951542c86c105e393a",
+      "saved_at": "2026-12-11T06:40:41+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/abraham-a1e5057e-5fd8-832d-8f06-bbd28b2c723e.json",
+        "sha256": "e2ba90ec6b4fc72648b27fccd86ba90c612ffec838039e1cc2e498f884a7ca10",
+        "bytes": 2628
+      }
     },
     "lot": {
       "id": "f5a4910df9c54fc9aafc17c342daaa0e",

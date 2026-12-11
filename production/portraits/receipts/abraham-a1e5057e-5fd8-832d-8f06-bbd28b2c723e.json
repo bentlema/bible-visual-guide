@@ -1,0 +1,44 @@
+{
+  "person_id": "abraham",
+  "id": "09b7bbc7e81c4178a14af63bc4660588",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "9add25818f902e7cef83c4d79cbee74dbc9a5cba",
+  "run": "a1e5057e-5fd8-832d-8f06-bbd28b2c723e",
+  "claimed_from": "5da6ebbead4dcf25158f22e6f229d5b2fdc001bc",
+  "reserved_at": "2026-12-11T06:32:56+00:00",
+  "reserved_from": "f1ac5b69a071f70317dc9b6d2243ae2eed17a579",
+  "attempt": "10c81003f7214cd88a3867a5d4c45779",
+  "prompt": {
+    "path": "production/portraits/prompts/abraham-v1.txt",
+    "bytes": 1072,
+    "sha256": "c4249615c82c130ee2bad905b21fe7d4ceb4b3ca2ac389a466f11c137da79618"
+  },
+  "profile": {
+    "path": "art-direction/characters/abraham/v1.json",
+    "bytes": 1062,
+    "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+  },
+  "dispatch": "6734d76133f6488da4c9d3852ad46111",
+  "authorized_at": "2026-12-11T06:36:25+00:00",
+  "reserved_head": "890a8557b43fcb8b2fac7b732c92e1d7d2fc4d93",
+  "proof": "4cfbd8b91e5484ef7310fad595c7e37ea8db6a293e55fa23dd838a1f62579ce0",
+  "original": {
+    "path": "production/portraits/originals/abraham.png",
+    "sha256": "93267cb0de703d14b6f526735df0da8e80fcf57e73da9e0add8c4d93bbbe941f",
+    "bytes": 3411109
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "e4b55b5dea004fe199286b951542c86c105e393a",
+  "saved_at": "2026-12-11T06:40:41+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Abraham. Identity in Genesis 11:26: Son of Terah. Physical details below are proposed artistic choices unless the passage states them. Mature, capable traveler, silver at temples. A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Angular lower cheeks, broad square chin, deep-set dark brown eyes, warm umber skin and sturdy shoulders. Silver threads show in dark wavy hair at the temples. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
