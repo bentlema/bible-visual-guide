@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "melchizedek-hagar",
+  "source_commit": "6e4c23143e202c8a2c91a1d2adac7dbfac1fadec",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "424d2d86576711adb1e7eafeecc74fc0429444ed0a8c86b44a72247560da7ca8",
+    "bytes": 22203
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "f40d8518b4b3853312808f132738643e0a89e589cb518b1d59fe668238a7edbd",
+      "bytes": 386283,
+      "members": [
+        {
+          "person_id": "melchizedek",
+          "name": "Melchizedek",
+          "reference": "Genesis 14:18",
+          "worker": "000004",
+          "scheduler_run": "8d38bb4a-245c-8332-9ee8-1888dfedf58c",
+          "dispatch": "8ec0d468965446f787f7119f5fb8a1ac",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/melchizedek/profile_v1",
+          "profile_record_sha256": "8a791955bce9599417d26c4df179eeaa4c75f25ce7a929c25d1a51d97832dcba",
+          "prompt": {
+            "path": "production/portraits/prompts/melchizedek-v1.txt",
+            "bytes": 1347,
+            "sha256": "1dad4a43df59f775e3e9081679ace3a636a7d819147238275503e447e1b27665"
+          },
+          "original": {
+            "path": "production/portraits/originals/melchizedek.png",
+            "sha256": "cc82450ab83abbe4a2c2d71a409e36b48d224a02a0df2909b36317e87357c6c3",
+            "bytes": 3269050
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/melchizedek-8d38bb4a-245c-8332-9ee8-1888dfedf58c.json",
+            "sha256": "d44b8f11ae0778780370b499befa3c186a14ff5786fc4618fc035e63d50214d6",
+            "bytes": 2925
+          }
+        },
+        {
+          "person_id": "hagar",
+          "name": "Hagar",
+          "reference": "Genesis 16:1",
+          "worker": "000005",
+          "scheduler_run": "ece636b0-95a0-8325-847b-49f89c4259a3",
+          "dispatch": "505c4bdf712548c28ca3782fce08472e",
+          "profile": {
+            "path": "art-direction/characters/hagar/v1.json",
+            "bytes": 680,
+            "sha256": "f93c92c851e196de9860107dc1a451634eefb33c75a3284590d2df15dc8450c9"
+          },
+          "profile_pointer": "",
+          "profile_record_sha256": "b87bd792be6754942510eb52f6a2bd0533689d7b90c46eb199466dd64844be92",
+          "prompt": {
+            "path": "production/portraits/prompts/hagar-v1.txt",
+            "bytes": 1084,
+            "sha256": "994a2fb0db4c156217dfd130735d85ae00e08995e56ee289077a67b89d52da77"
+          },
+          "original": {
+            "path": "production/portraits/originals/hagar.png",
+            "sha256": "e5dd38add4efaf11f0cce926855d593bd4dbdd00afb35b8ae1e211d00cf63225",
+            "bytes": 3527193
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/hagar-ece636b0-95a0-8325-847b-49f89c4259a3.json",
+            "sha256": "e2d4d05309de45830ca2c4ccba9af924526d325c6c7630a0a05565f2105ca533",
+            "bytes": 2631
+          }
+        }
+      ]
+    }
+  ]
+}
