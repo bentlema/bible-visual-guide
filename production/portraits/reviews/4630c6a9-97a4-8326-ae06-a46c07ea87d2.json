@@ -1,0 +1,367 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "4630c6a9-97a4-8326-ae06-a46c07ea87d2",
+  "review_started_at": "2026-12-11T21:18:17.769917Z",
+  "reviewed_at": "2026-12-11T21:22:49+00:00",
+  "image_generation_calls": 0,
+  "ledger_edits": 0,
+  "assignment": {
+    "path": "production/portraits/keys/overview-44/reviewer-assignment.md",
+    "bytes": 980,
+    "sha256": "7ffd60a78b88807ee1936dd84a811615847baa7030b3c5de7104b4f5a0aaadbb",
+    "commit": "59c0d42900f0ee69cd9b56ae53880bbf2063f098",
+    "push_ci": 48875302572
+  },
+  "source_commit": "59c0d42900f0ee69cd9b56ae53880bbf2063f098",
+  "live_main_checked": "9068de4eeb372672097bc112e485b3114c7aa3c8",
+  "source_push_ci": 48875302572,
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "methusael": {
+    "inputs_and_receipt": {
+      "person_id": "methusael",
+      "name": "Methusael",
+      "reference": "Genesis 4:18",
+      "worker": "000004",
+      "scheduler_run": "d17ff5d3-e668-8324-81e0-972ab48830ee",
+      "dispatch": "9452f9fa0cbf4fb2be9c27dc4dd182ff",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/methusael/profile_v1",
+      "profile_record_sha256": "68db31778a878e1b8f42b341f454cedb828142bae91bc873490f0fd74c52fc4f",
+      "prompt": {
+        "path": "production/portraits/prompts/methusael-v1.txt",
+        "bytes": 1250,
+        "sha256": "0a9f0e0ee14515d9f93866bdb81b66257028ea26dd9255408cfbf62b8f784cff"
+      },
+      "original": {
+        "path": "production/portraits/originals/methusael.png",
+        "sha256": "237e139950f4c8859b75b7fb1fda7f4bb1d93d48918b3b2a1730636ded152ba4",
+        "bytes": 3686424
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/methusael-d17ff5d3-e668-8324-81e0-972ab48830ee.json",
+        "sha256": "e1f6ea10856c1eba666cf876f723f87b188b46fdf78a2bf897f5c0d2388b302e",
+        "bytes": 2822
+      }
+    },
+    "original_image": {
+      "mime_type": "image/png",
+      "width": 1086,
+      "height": 1448
+    },
+    "original_git_blob_sha": "7379dab13e059d27c55cd7d1f8f1a7a95fce856d",
+    "assignment_id": "164a0fff5b2a415eb65231fdc69cf025",
+    "attempt": "f4d4a433e36e4eeeaff9d97db85e5acf",
+    "dispatch": "9452f9fa0cbf4fb2be9c27dc4dd182ff",
+    "recorded_times": {
+      "reserved_at": "2026-12-11T20:16:50+00:00",
+      "authorized_at": "2026-12-11T20:20:36+00:00",
+      "saved_at": "2026-12-11T20:24:59+00:00"
+    },
+    "person_id": "methusael",
+    "reference": "Genesis 4:18",
+    "owner_review": "pending",
+    "master_panel": 43,
+    "asset_integrity": "verified",
+    "visual_findings": {
+      "scripture_and_artistic_scope": "Genesis 4:18 identifies Methusael as the son of Mehujael and the father of Lamech. The verse supplies genealogy. The adult stage, physical traits, beard and wardrobe are artistic choices.",
+      "observed": "The head-and-shoulders study shows chestnut waves at a pronounced widow’s peak, deep dark eyes, a strong brow line, prominent cheek planes and a broad neck and shoulder silhouette. A warm golden wash and dark edging on the pale woven tunic fit the profile. Layered pigment and fine hatching distinguish skin, hair and cloth.",
+      "comparison": "Methusael shares Mehujael’s angled hairline, strong cheek contour and dark-edged flax tunic. His heavier brow, deep eye sockets, wavier hair and thicker, shorter-looking neck distinguish him from Mehujael’s wider-open amber eyes, straighter hair and longer neck. Against Lamech, the larger chestnut hair silhouette, dark irises and shorter, wider-looking lower face remain legible at small-key scale. The two share strong brows and cheekbones, and both have dense beards.",
+      "uncertainties": "The eyebrows have a slight lift. The nose is prominent in this view, and the short, softly upturned tip and concave upper bridge are subtle at best. The beard masks the exact taper of the jaw, and the shoulder crop limits assessment of torso breadth."
+    },
+    "publication_chain": [
+      {
+        "commit": "c3d5b1b88622e366584df22237317e03d06b294a",
+        "commit_timestamp": "2026-12-11T12:45:38-07:00",
+        "parent": "5439d4360c5276f229228679ab3a470d5e9a11e3",
+        "transition": "assignment",
+        "push_ci": 48861615744,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "commit": "071b980889a36e7b2e0e478d1ddb4155daea7826",
+        "commit_timestamp": "2026-12-11T13:13:36-07:00",
+        "parent": "62114413912ba17660cb28bcb7707dd50ded18e1",
+        "transition": "claim",
+        "push_ci": 48866549541,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "commit": "a62ae5f9714a6628cc08dcc14bf8e128882dfb92",
+        "commit_timestamp": "2026-12-11T13:16:54-07:00",
+        "parent": "071b980889a36e7b2e0e478d1ddb4155daea7826",
+        "transition": "reservation",
+        "push_ci": 48867136438,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "commit": "4ccac2702b4c8219465cb4649d102b43678bb6d3",
+        "commit_timestamp": "2026-12-11T13:20:40-07:00",
+        "parent": "a62ae5f9714a6628cc08dcc14bf8e128882dfb92",
+        "transition": "dispatch authorization",
+        "push_ci": 48867802231,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "commit": "da36c65451ec0bfbc4bf95b804b87a1f364fd870",
+        "commit_timestamp": "2026-12-11T13:25:06-07:00",
+        "parent": "733e209ccd4edbd9f4e172ec2c19bd878733b63f",
+        "transition": "saved result",
+        "push_ci": 48868583692,
+        "push_ci_conclusion": "success"
+      }
+    ],
+    "technical_findings": [
+      "Independently verified each first-parent transition, its declared base, preservation of all other ledger rows, and exact push CI. The save changed exactly the original, receipt and ledger.",
+      "Matched manifest, registry and individual profile record hashes, UTF-8 prompt bytes and exact receipt parameters, receipt and ledger fields, and independently decoded every original frame.",
+      "Verified the original and receipt bytes at the worker save checkpoint and the assigned review checkpoint."
+    ],
+    "decision": "ready-for-owner-likeness-decision",
+    "worker_occurrence": {
+      "task_slot": "000004",
+      "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+      "scheduler_run": "d17ff5d3-e668-8324-81e0-972ab48830ee",
+      "recorded_status": "completed",
+      "started_at": "2026-12-11T20:10:40.044694Z",
+      "completed_at": "2026-12-11T20:29:07.250410Z",
+      "result_created_at": "2026-12-11T20:29:06.863171Z",
+      "native_calls_reported": 1,
+      "native_call_start_reported": "2026-12-11T20:24:04.081Z",
+      "native_call_end_reported": "2026-12-11T20:24:25.394Z",
+      "provider_usage": "unavailable",
+      "ownership": "Terminal report identifies the saved commit and matching original fingerprint and agrees with the receipt and first-parent transition chain."
+    }
+  },
+  "lamech-son-of-methusael": {
+    "inputs_and_receipt": {
+      "person_id": "lamech-son-of-methusael",
+      "name": "Lamech",
+      "reference": "Genesis 4:18",
+      "worker": "000005",
+      "scheduler_run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+      "dispatch": "868ceff0bf4e4fa2a7136fe46ba41edd",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/lamech-son-of-methusael/profile_v1",
+      "profile_record_sha256": "7524a3cad6c1c7acc124255ce9a355a035ad5c5c7d8bab0774d8b8169b9cd7a2",
+      "prompt": {
+        "path": "production/portraits/prompts/lamech-son-of-methusael-v1.txt",
+        "bytes": 1331,
+        "sha256": "480d2b6fabeb13fd1910c53ffdeb8bd9601ae1502e6b7dad43705a2989214c2e"
+      },
+      "original": {
+        "path": "production/portraits/originals/lamech-son-of-methusael.png",
+        "sha256": "ca059d35af76a3f2761db4d4da37e67d1424fcf20523818f257a18ef456ba9a1",
+        "bytes": 3473248
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/lamech-son-of-methusael-43ee0c46-a254-832d-a521-69002cc5eeaf.json",
+        "sha256": "6c7ca21886e606ae5f91a29796fc714a116fa00863aea55a8909c7f4490538d2",
+        "bytes": 2945
+      }
+    },
+    "original_image": {
+      "mime_type": "image/png",
+      "width": 1086,
+      "height": 1448
+    },
+    "original_git_blob_sha": "96a3148e8b6e46ba8b97affad248a949f7492d7c",
+    "assignment_id": "18043e8e97cd43d7bbf3943b7e1f31e5",
+    "attempt": "2855427315da411787b3d0a4745c3eb5",
+    "dispatch": "868ceff0bf4e4fa2a7136fe46ba41edd",
+    "recorded_times": {
+      "reserved_at": "2026-12-11T20:27:27+00:00",
+      "authorized_at": "2026-12-11T20:30:58+00:00",
+      "saved_at": "2026-12-11T20:35:00+00:00"
+    },
+    "person_id": "lamech-son-of-methusael",
+    "reference": "Genesis 4:18",
+    "owner_review": "pending",
+    "master_panel": 44,
+    "asset_integrity": "verified",
+    "visual_findings": {
+      "scripture_and_artistic_scope": "Genesis 4:18 identifies this Lamech as Methusael’s son. Genesis 4:19 names his wives. The adult stage, physical traits, beard and wardrobe are artistic choices.",
+      "observed": "This adult has compact black curls, a high forehead, low dense brows, hazel-brown almond-shaped eyes, a long narrow lower-face silhouette and a slender visible neck. The nostril base is broad, the complexion sun-browned, and the oatmeal woven tunic has clear rust edging. Fine engraved-style marks and warm washes are consistent with the collection.",
+      "comparison": "Lamech’s higher exposed forehead, curls, hazel eyes, longer lower face and more furrowed brow separate him from Methusael’s peaked hairline, chestnut waves, darker eyes and wider neck. Their cheekbones and heavy brows carry a family resemblance despite the similar pose and beards. Lamech shares a visible long neck and strong lower face with Mehujael, whose straighter swept hair, more open eyes, straighter bridge and clean-shaven projecting chin remain distinctive. Hair and neck proportions help distinguish all three at key scale.",
+      "uncertainties": "The nose tip angles slightly down in this view and the low nasal root is hard to judge. The beard obscures the projecting chin and the full ear-to-jaw diagonal. The compact crop supports the impression of a slight build but leaves the frame and eye spacing approximate."
+    },
+    "publication_chain": [
+      {
+        "commit": "9b67284f99a54ef14a32f7f0b18f1281b2ba2bb4",
+        "commit_timestamp": "2026-12-11T12:46:10-07:00",
+        "parent": "c3d5b1b88622e366584df22237317e03d06b294a",
+        "transition": "assignment",
+        "push_ci": 48861706404,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "commit": "733e209ccd4edbd9f4e172ec2c19bd878733b63f",
+        "commit_timestamp": "2026-12-11T13:23:33-07:00",
+        "parent": "4ccac2702b4c8219465cb4649d102b43678bb6d3",
+        "transition": "claim",
+        "push_ci": 48868314228,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "commit": "44fdd55378305d52665477c00eb9b08d4bf23f97",
+        "commit_timestamp": "2026-12-11T13:27:30-07:00",
+        "parent": "da36c65451ec0bfbc4bf95b804b87a1f364fd870",
+        "transition": "reservation",
+        "push_ci": 48869001441,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "commit": "80ea6698e653b0122424b27814e9224d39e7a52e",
+        "commit_timestamp": "2026-12-11T13:31:01-07:00",
+        "parent": "44fdd55378305d52665477c00eb9b08d4bf23f97",
+        "transition": "dispatch authorization",
+        "push_ci": 48869630111,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "commit": "92183e7e0c84ca6ffc4b168046d0a0eaa96de983",
+        "commit_timestamp": "2026-12-11T13:35:05-07:00",
+        "parent": "80ea6698e653b0122424b27814e9224d39e7a52e",
+        "transition": "saved result",
+        "push_ci": 48870346167,
+        "push_ci_conclusion": "success"
+      }
+    ],
+    "technical_findings": [
+      "Independently verified each first-parent transition, its declared base, preservation of all other ledger rows, and exact push CI. The save changed exactly the original, receipt and ledger.",
+      "Matched manifest, registry and individual profile record hashes, UTF-8 prompt bytes and exact receipt parameters, receipt and ledger fields, and independently decoded every original frame.",
+      "Verified the original and receipt bytes at the worker save checkpoint and the assigned review checkpoint."
+    ],
+    "decision": "visual-review-complete-worker-execution-attribution-open",
+    "worker_occurrence": {
+      "task_slot": "000005",
+      "task_id": "6b19dd04b8408190a57e7d6e2403287e",
+      "scheduler_run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+      "recorded_status": "completed",
+      "started_at": "2026-12-11T20:25:53.311236Z",
+      "completed_at": "2026-12-11T20:27:55.787429Z",
+      "result_created_at": "2026-12-11T20:27:55.511691Z",
+      "native_calls_reported_by_duplicate": 0,
+      "originating_native_call_count_verified": null,
+      "provider_usage": "unavailable",
+      "ownership": "Published assignment, claim, reservation, authorization and saved receipt consistently bind this UUID. Attribution to the originating execution remains open."
+    },
+    "execution_discrepancy": {
+      "finding": "The latest terminal result for this UUID describes a duplicate execution that made zero image calls and published no changes after observing another execution’s reservation. The claim commit is timestamped 20:23:33Z, before the recorded 20:25:53.311236Z start. The reservation is recorded at 20:27:27Z. The recorded completion precedes authorization at 20:30:58Z and save at 20:35:00Z.",
+      "originating_evidence": "The published proof digest stays attached to the same dispatch through the save. The pinned adapter requires the matching consumed proof on record. This is corroborating repository evidence. The private consumed proof, originating verify-dispatch result, native call log and a terminal report tied to the saved original were unavailable in the accessible scheduler history, repository/issue evidence and conversation history search. The save workflow published no artifacts.",
+      "residual_gap": "The exact asset and its recorded run UUID are verified. The available terminal result cannot independently attest which invocation verified the dispatch, called the native tool, and saved the original. The duplicate’s zero-call result applies to that execution only.",
+      "disposition": "Preserve the saved original, receipt and spent dispatch. The existing Worker B hold remains appropriate until the originating execution can be reconciled. Visual findings are available for Mark’s individual decision."
+    }
+  },
+  "comparison_reference": {
+    "person_id": "mehujael",
+    "master_panel": 42,
+    "inputs_and_receipt": {
+      "person_id": "mehujael",
+      "name": "Mehujael",
+      "reference": "Genesis 4:18",
+      "worker": "000005",
+      "scheduler_run": "331014ff-6ce0-8330-b351-7b56ba57cdcf",
+      "dispatch": "9d6e02a68e5f488a9558f206a5722c25",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/mehujael/profile_v1",
+      "profile_record_sha256": "e4cc0767034c59bd33deb462483f162a9231876fd1cae5fcdc077cd3f4338396",
+      "prompt": {
+        "path": "production/portraits/prompts/mehujael-v1.txt",
+        "bytes": 1240,
+        "sha256": "a30c7f171b003078a6c67544b6ab513c068e0bd75d2496a98a59587aa5709b15"
+      },
+      "original": {
+        "path": "production/portraits/originals/mehujael.png",
+        "sha256": "55ace47abd0fa05afa331c0beebac3f26ebb945af17d63eec2da445bf5a959f7",
+        "bytes": 3453702
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/mehujael-331014ff-6ce0-8330-b351-7b56ba57cdcf.json",
+        "sha256": "ff687b163e777fc983586f480bca4a67e81cde1df711fdd75fd413d1e7f6de66",
+        "bytes": 2809
+      }
+    },
+    "original_image": {
+      "mime_type": "image/png",
+      "width": 1086,
+      "height": 1448
+    },
+    "original_git_blob_sha": "85e1696d6bf356107a542224cdd97ad82085506c",
+    "prior_independent_review": "production/portraits/reviews/dd7dff55-f5e8-832b-8f1c-9c6cadd5eacf.json"
+  },
+  "keys": {
+    "pillow": "13.0.0",
+    "jpeg_turbo": "3.2.0",
+    "outputs": [
+      {
+        "path": "production/portraits/keys/methusael-lamech/key-001.png",
+        "bytes": 406280,
+        "sha256": "31e1370b5c66d823dab8e5a7a649b00b5515ec98afc6ac155edcac560b788b80",
+        "git_blob": "520fe5f559397df999d2ff2efa3059822ee667af",
+        "byte_identical": true,
+        "width": 660,
+        "height": 430,
+        "mime_type": "image/png"
+      },
+      {
+        "path": "production/portraits/keys/methusael-lamech/full-resolution.jpg",
+        "bytes": 2003059,
+        "sha256": "45cc3d1a6d301377be7fdc46a94455682f6a90889cdfb59cb67bdfc3bc258ec9",
+        "git_blob": "8fe6df8991f8e093efc6f4f54727765b83d8892d",
+        "byte_identical": true,
+        "width": 2236,
+        "height": 1596,
+        "mime_type": "image/jpeg"
+      },
+      {
+        "path": "production/portraits/keys/overview-42/key.jpg",
+        "bytes": 2842151,
+        "sha256": "7e229e92b83634156b8dc14e33e509ce4750b527c48af7cbb026847fb5d70669",
+        "git_blob": "e06b8a7a8e248182e5b8c66fead8d37e3099288b",
+        "byte_identical": true,
+        "width": 1980,
+        "height": 3010,
+        "mime_type": "image/jpeg"
+      },
+      {
+        "path": "production/portraits/keys/overview-44/key.jpg",
+        "bytes": 2984371,
+        "sha256": "47a96b446cb679597418c4bf2c876a651ac1694336c59dbeeac6706e51d0217a",
+        "git_blob": "c2b52539fa7c4ee3e66b2fb1a8abc722ece547ad",
+        "byte_identical": true,
+        "width": 1980,
+        "height": 3440,
+        "mime_type": "image/jpeg"
+      },
+      {
+        "path": "production/portraits/keys/overview-44/members.json",
+        "bytes": 44472,
+        "sha256": "0ef224c93d68ed56bac3c6162c4662b2e0fa764bc162c0c8c96f00e9d70c5de0",
+        "git_blob": "d8d0473a90355d971fd54b6a92692acaaa2f6c1a",
+        "byte_identical": true
+      }
+    ],
+    "originals_fingerprinted": 44,
+    "prior_order_preserved_through_panel": 42,
+    "verification": "Re-rendered the small PNG and the full-resolution JPEG from the pinned originals. Rebuilt the 44-person master with Pillow 13.0.0, recomputing the size and SHA-256 of all 44 originals and reproducing the prior 42-person JPEG in the same build. Compared all rebuilt outputs and the ordered membership JSON byte for byte with the published Git objects. Verified the two small-key captions and left-to-right order."
+  },
+  "owner_authority": "Mark decides each likeness. This report applies to the exact fingerprints above. Prior owner decisions retain their original version bindings."
+}
