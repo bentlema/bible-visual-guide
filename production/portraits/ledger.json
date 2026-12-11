@@ -845,6 +845,12 @@
         "sha256": "da46e88aac0c7c4a6533a3b70260afd4b7d1405898028eda716cae31fd36412c",
         "bytes": 2779
       }
+    },
+    "rebekahs-mother": {
+      "id": "1505b7a8aae3497fa659f907919cead5",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "ec080cde8f345250bb1b075f8611e438e9e8cdc7"
     }
   },
   "retired_zero_call_assignments": {

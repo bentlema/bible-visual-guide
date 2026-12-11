@@ -3,6 +3,16 @@
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
 <!-- issue18-runtime -->
+
+## December 11 · Rebekah and Ephron published
+
+Source main `ec080cde8f345250bb1b075f8611e438e9e8cdc7`. The 90-chapter registry has 421 records, 387 individually identified candidates and 409 proposed profiles, including 22 unresolved identifications. The finite 373-entry manifest revalidated. There are 32 individual originals (14 recovered and 18 worker originals). Of 355 still missing, 354 retain first-attempt eligibility. Isaac’s one dispatch returned HTTP 400, output-stage moderation_blocked, with no original. His spent row remains closed. Historical native prompt bytes are unavailable for the recovered originals.
+
+Mark’s [06:15 MST decision](https://github.com/bentlema/bible-visual-guide/issues/18#issuecomment-7621665593) covers the 30 likenesses in the contemporaneous master sheet, including the eight prior Noah household decisions. [Exact image and profile version bindings](../production/portraits/keys/overview-32/owner-decisions-30.json). The reviewer completed Lot’s wife and Abimelech in [review 80871ba8](../production/portraits/reviews/80871ba8-d850-8324-a710-10119593c813.json).
+
+[32-person labeled overview](../production/portraits/keys/overview-32/key.jpg) · [Member fingerprints](../production/portraits/keys/overview-32/members.json) · [Rebekah and Ephron originals, profiles, prompts, receipts and batch key](../production/portraits/keys/rebekah-ephron/README.md). These two await independent review and Mark’s decision. Worker A and B completed one native call each. [Rebekah result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48789435008) · [Ephron result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48791547524). The narrative queue remains disabled. Prior sections below are historical.
+
+
 ## December 11 · Lot’s younger daughter is ready for Mark
 
 Reviewer 000006 inspected the younger daughter at full resolution and verified the original and three-person key. Her shorter lower face, narrower chin and blunter nose tip distinguish her from her sister. Loose curls obscure her earlobes. [Independent decision](../production/portraits/reviews/15e206c5-73cc-8325-bf1e-d24998df2956.json) · [Review CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48777221826)
