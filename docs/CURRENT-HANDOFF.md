@@ -4,6 +4,30 @@
 
 <!-- issue18-runtime -->
 
+## December 11 · 42 portraits published; Irad joins the five ready for Mark
+
+Rachel and Mehujael are panels 41 and 42 in the [master comparison](../production/portraits/keys/overview-42/key.jpg). The composer checked all 42 original fingerprints and reproduced the previous 40-person key before adding them. The [full-resolution pair](../production/portraits/keys/rachel-mehujael/full-resolution.jpg) and [source index](../production/portraits/keys/rachel-mehujael/README.md) link each portrait to its exact original, registry, prompt and receipt. The coordinator checked all 27 saved worker receipt/input sets. Rachel's terminal Worker A occurrence was `c7e7276e-61b8-8321-8086-f8f3852f9aec` ([result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48853504727)). Mehujael's terminal Worker B occurrence was `331014ff-6ce0-8330-b351-7b56ba57cdcf` ([result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48855741327)). Each returned one original in one call.
+
+| Genesis and Exodus | Verified count |
+|---|---:|
+| Chapters / verses inventoried | 90 / 2,746 |
+| Unique registry records / identifiable people | 421 / 387 |
+| Proposed individual profiles, including uncertain identities | 409, including 22 unresolved |
+| Finite portrait allowlist | 373 |
+| Individuals with an original rendered and published | 42 (14 historical, 27 worker originals, 1 owner-supplied Isaac) |
+| Approved by Mark and independently reviewed | 35 |
+| Independently reviewed and awaiting Mark | 5 |
+| Awaiting first independent visual review | 2 (Rachel and Mehujael) |
+| Individuals awaiting an original / unspent first attempts | 345 / 345 |
+
+**Likeness decisions.** [Irad](../production/portraits/keys/irad/full-resolution.jpg) passed independent review. The reviewer found his cheek hollow, nose base and beard outline distinguish him from Jacob, with part of the jaw obscured by his beard. The same [published findings](../production/portraits/reviews/6761a4e2-bdb4-8328-82f2-4ea5b5af8649.json) verify Isaac's recovery and the family and master composites. [Reviewer push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48850409549). [Jacob and Esau](../production/portraits/keys/esau-jacob/README.md) and [Ahuzzath and Leah](../production/portraits/keys/ahuzzath-leah/README.md) remain ready for individual decisions. Revised Seth and Enos and all eight ark occupants have approved references. Jacob's twelve sons and Dinah have profiles and pinned prompts and await originals. The fourteen recovered historical references lack exact native prompt bytes.
+
+**Next canonical assignments.** The adapter assigned Methusael to Worker A, `164a0fff5b2a415eb65231fdc69cf025`, in [c3d5b1b](https://github.com/bentlema/bible-visual-guide/commit/c3d5b1b88622e366584df22237317e03d06b294a). It assigned Lamech son of Methusael to Worker B, `18043e8e97cd43d7bbf3943b7e1f31e5`, in [9b67284](https://github.com/bentlema/bible-visual-guide/commit/9b67284f99a54ef14a32f7f0b18f1281b2ba2bb4). Both were read back as assigned, before reservation or dispatch. The narrative queue is disabled. All seven open PR heads had successful workflow runs. The [independent review assignment](../production/portraits/keys/overview-42/reviewer-assignment.md) asks for separate visual findings and exact key reconstruction.
+
+**Verified one-time starts, Friday December 11 (Boise).** Scheduler readbacks at 12:49 p.m. showed Reviewer 000006 active for 1:00 p.m. (Rachel and Mehujael), Worker A 000004 for 1:10 p.m. (Methusael), Worker B 000005 for 1:20 p.m. (Lamech son of Methusael), and Coordinator 000003 for 2:00 p.m. Each preserved its model, reasoning effort, fresh-chat setting and prior occurrence. The two [assignment and key checks](https://github.com/bentlema/bible-visual-guide/actions/runs/48861615744) and [Lamech assignment check](https://github.com/bentlema/bible-visual-guide/actions/runs/48861706404) passed before scheduling. Continue by matching each fresh terminal occurrence to its own result, exact published inputs, original and push CI before reassigning its slot. A scheduled worker has made no verified new call at this checkpoint.
+
+Local verification passed all 62 tests, the queue, the offline gallery, 195 accepted assets, the PCE checksum, the Isaac import verifier and byte-for-byte manifest recompilation. Source main at this checkpoint was `9b67284f99a54ef14a32f7f0b18f1281b2ba2bb4`.
+
 ## December 11 · 40 originals published; four likeness decisions are ready
 
 The [40-person master](../production/portraits/keys/overview-40/key.jpg) adds Mark’s exact approved Isaac as panel 39 and Irad as panel 40. The prior 38 panels reproduce byte for byte when encoded as the earlier master. All 40 individual source fingerprints and all 25 worker receipt/input sets were checked. [Ordered sources](../production/portraits/keys/overview-40/members.json) · [Integration commit](https://github.com/bentlema/bible-visual-guide/commit/2b068d0b6cea8da64df9ac108f3dca8d4e371a10) · [Push checks](https://github.com/bentlema/bible-visual-guide/actions/runs/48845888143).
