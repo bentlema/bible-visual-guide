@@ -4,29 +4,29 @@
 
 <!-- issue18-runtime -->
 
-## December 11 · 44 published portraits and seven likenesses ready for Mark
+## December 11 · Adah brings the published collection to 45
 
-[44-person master](../production/portraits/keys/overview-44/key.jpg) · [Ordered originals and fingerprints](../production/portraits/keys/overview-44/members.json) · [Methusael and Lamech originals, profiles, prompts and receipts](../production/portraits/keys/methusael-lamech/README.md) · [Full-resolution comparison](../production/portraits/keys/methusael-lamech/full-resolution.jpg).
+[45-person master key](../production/portraits/keys/overview-45/key.jpg) · [All original fingerprints in panel order](../production/portraits/keys/overview-45/members.json) · [Adah’s original, profile, exact prompt and receipt](../production/portraits/keys/adah-wife-of-lamech/README.md) · [Full-resolution labeled Adah](../production/portraits/keys/adah-wife-of-lamech/full-resolution.jpg).
 
 | Genesis and Exodus | Count |
 | --- | ---: |
-| Chapters and verses inventoried | 90 chapters, 2,746 verses |
-| Registry records and individually identified people | 421 records, 387 people |
-| Proposed individual profiles | 409, including 22 unresolved identities |
+| Chapters / verses inventoried | 90 / 2,746 |
+| Registry records / identified people | 421 / 387 |
+| Proposed individual profiles, including unresolved identities | 409, including 22 unresolved |
 | Finite portrait allowlist | 373 |
-| Individuals with rendered originals published on main | 44 (14 historical, 29 worker originals, 1 owner-supplied Isaac) |
-| Approved by Mark and independently reviewed | 35 |
-| Independently reviewed and awaiting Mark | 7 |
-| Published and awaiting first independent visual review | 2 |
-| People awaiting originals / unspent first attempts | 343 / 343 |
+| People with originals rendered and published | 45 (14 historical, 30 workers, 1 separately supplied Isaac) |
+| Owner-approved and independently reviewed | 35 |
+| Independently inspected likenesses awaiting Mark | 9, including Lamech with the execution caveat below |
+| Awaiting independent visual review | 1 (Adah, wife of Lamech) |
+| Identified people awaiting originals / unspent first attempts | 342 / 342 |
 
-**Owner review.** [Jacob and Esau](../production/portraits/keys/esau-jacob/README.md), [Ahuzzath and Leah](../production/portraits/keys/ahuzzath-leah/README.md), [Irad](../production/portraits/keys/irad/README.md), and now [Rachel and Mehujael](../production/portraits/keys/rachel-mehujael/README.md) are ready. The [latest independent findings](../production/portraits/reviews/dd7dff55-f5e8-832b-8f1c-9c6cadd5eacf.json) match the completed reviewer occurrence and [passing CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48864841321). Revised Seth and Enos, the eight ark occupants and the owner-supplied Isaac are included in the approved count. Jacob’s twelve sons and Dinah have profiles and prompts but await originals. Exact historical native prompt bytes remain unavailable for the fourteen recovered references.
+**Owner review.** [Jacob and Esau](../production/portraits/keys/esau-jacob/README.md), [Ahuzzath and Leah](../production/portraits/keys/ahuzzath-leah/README.md), [Irad](../production/portraits/keys/irad/README.md), [Rachel and Mehujael](../production/portraits/keys/rachel-mehujael/README.md), and [Methusael and his son Lamech](../production/portraits/keys/methusael-lamech/README.md). Revised Seth and Enos, all eight ark occupants and Isaac are among the 35 approved. Jacob’s twelve sons and Dinah have proposed profiles and prompts and still await originals. Exact historical native prompts remain unavailable for 14 recovered references.
 
-**Worker reconciliation.** Methusael’s terminal Worker A report and published receipt agree on one call, original and occurrence (d17ff5d3-e668-8324-81e0-972ab48830ee). [Result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48868583692). Lamech’s original and receipt are present in [92183e7](https://github.com/bentlema/bible-visual-guide/commit/92183e7e0c84ca6ffc4b168046d0a0eaa96de983), with [passing result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48870346167). The ledger and receipt identify Worker B occurrence 43ee0c46-a254-832d-a521-69002cc5eeaf. Its scheduler result describes a duplicate execution stopping after another execution had reserved the assignment. The scheduler recorded completion at 1:27:55 p.m. Boise, before the 1:30:58 authorization and 1:35:00 save. The final execution report matching the save remains unverified. Keep Worker B idle pending reconciliation. The saved original and spent dispatch remain attached to Lamech.
+**Evidence.** At source main `21dc720f7c1d86e5c7c53bcfb7f1967a045cc24b`, the 373-entry manifest reproduced exactly, all 30 saved worker receipts matched their ledger rows, inputs and originals, all 45 original fingerprints matched, and the previous 44-person master reproduced byte for byte. The full suite passed (62 tests), the gallery matched and collection verification checked 195 accepted assets and the immutable PCE digest. The narrative queue remains disabled. The seven open PRs (#2, #9, #11, #13, #16, #17, #19) had successful workflows at their current heads.
 
-**Coordinator verification.** At source main 59c0d42900f0ee69cd9b56ae53880bbf2063f098, all 29 worker receipt/input sets and all 44 original fingerprints checked out, the previous 42-person key reproduced byte for byte, and the 373-entry manifest recompiled exactly. All seven open PRs had successful workflows on their current heads. The narrative queue is disabled. [New reviewer brief](../production/portraits/keys/overview-44/reviewer-assignment.md) includes the ownership discrepancy and the independent visual comparisons. Worker A’s next assignment is Adah wife of Lamech (593ec487201e47f69225396ab112f1bc), published in [81a9a49](https://github.com/bentlema/bible-visual-guide/commit/81a9a49dcf24e3a9b3cc8a6569cae9dfba80a04c).
+Worker A occurrence `e62efc36-8294-832a-b8d6-dc96ac7c3daa` reported one native call. Adah’s original is 3,421,512 bytes, 1,024 × 1,536, SHA-256 `2e3bb9f4f46a6a395a55e9fa714f5af81c9e71763780d579c088f8afef127fe6`. [Published result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48880441921). [Reviewer 000006’s terminal findings](../production/portraits/reviews/4630c6a9-97a4-8326-ae06-a46c07ea87d2.json) verify Methusael and Lamech’s pixels, source bytes, transition history and comparison keys. Lamech’s saved receipt identifies Worker B occurrence 43ee0c46-a254-832d-a521-69002cc5eeaf, but its terminal report comes from a duplicate that stopped before the save. Keep the spent dispatch and original intact. Worker B remains finished and idle until the originating execution is reconciled.
 
-**Next verified one-time starts, Friday December 11, Boise time.** At 2:07 p.m., Worker A was active for 2:15 p.m. for Adah ([assignment CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48875130760)). Reviewer 000006 was active for 2:20 p.m. for the two new originals, comparison keys and Worker B discrepancy ([review assignment CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48875302572)). Coordinator 000003 was active for 3:05 p.m. Each fresh-chat slot retained its prompt scope, model, effort and previous occurrence history. Worker B remains finished with no future occurrence. These are confirmed schedules; verify actual outcomes separately. At the next checkpoint match Adah and the reviewer’s terminal results to published receipts and push CI, continue the eligible terminal slot, and resolve Worker B’s originating execution evidence before reassigning it.
+**One-time schedule verified December 11 at 3:12 p.m. Boise.** Reviewer 000006 is scheduled at 3:20 p.m. for [Adah’s independent review](../production/portraits/keys/overview-45/reviewer-assignment.md), after [exact push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48886105670). Worker A 000004 is scheduled at 3:25 p.m. for Zillah, assignment `0e03095f6d0843cea2d321e28373e582` published at e3c0a90 with [passing CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48885757650). Coordinator 000003 is scheduled at 4:15 p.m. All three one-time slots read back active in fresh-chat mode with their prior model, effort and last occurrence preserved. The next coordinator should match terminal results to the actual published receipts and CI, produce Zillah’s comparison keys if saved, and continue the next eligible first attempt. Confirm any new owner decision against its exact reviewed version.
 
 ## December 11 · 40 originals published; four likeness decisions are ready
 
