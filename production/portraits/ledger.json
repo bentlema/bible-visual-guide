@@ -401,8 +401,10 @@
     "melchizedek": {
       "id": "0a9adf13ada54691a996adcc4403cd7e",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "88b7dfe983fe1efe7995307f33fe14201e051069"
+      "state": "claimed",
+      "assigned_from": "88b7dfe983fe1efe7995307f33fe14201e051069",
+      "run": "8d38bb4a-245c-8332-9ee8-1888dfedf58c",
+      "claimed_from": "e0545d72ce79b0d977e86c775950bace36cf8767"
     },
     "hagar": {
       "id": "7d866fb659c54e588172033368a54e32",
