@@ -508,10 +508,23 @@
     "isaac": {
       "id": "292024177f944f61837bd318ad4d0155",
       "worker": "000005",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "24014bd6cbdbec7fdea065181a3c9fd5e71959bb",
       "run": "ff24d992-39bc-832c-a862-b69f73dd4708",
-      "claimed_from": "a884731eaf9587bd06d8528759727063f1ec709b"
+      "claimed_from": "a884731eaf9587bd06d8528759727063f1ec709b",
+      "reserved_at": "2026-12-11T09:21:21+00:00",
+      "reserved_from": "4f2a5e4c20e393b23cf346330dd0151b6cd63f47",
+      "attempt": "2aae14a40c31436ab0f3923f733dfe41",
+      "prompt": {
+        "path": "production/portraits/prompts/isaac-v1.txt",
+        "bytes": 1046,
+        "sha256": "f6cbf0f0754159604b00fa08e6b0e7fb2a077219648f5107ef98d286da928581"
+      },
+      "profile": {
+        "path": "art-direction/characters/isaac/v1.json",
+        "bytes": 1374,
+        "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+      }
     }
   },
   "retired_zero_call_assignments": {
