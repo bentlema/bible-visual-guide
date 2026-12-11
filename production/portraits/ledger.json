@@ -186,7 +186,7 @@
     "abraham": {
       "id": "09b7bbc7e81c4178a14af63bc4660588",
       "worker": "000004",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "9add25818f902e7cef83c4d79cbee74dbc9a5cba",
       "run": "a1e5057e-5fd8-832d-8f06-bbd28b2c723e",
       "claimed_from": "5da6ebbead4dcf25158f22e6f229d5b2fdc001bc",
@@ -202,7 +202,11 @@
         "path": "art-direction/characters/abraham/v1.json",
         "bytes": 1062,
         "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
-      }
+      },
+      "dispatch": "6734d76133f6488da4c9d3852ad46111",
+      "authorized_at": "2026-12-11T06:36:25+00:00",
+      "reserved_head": "890a8557b43fcb8b2fac7b732c92e1d7d2fc4d93",
+      "proof": "4cfbd8b91e5484ef7310fad595c7e37ea8db6a293e55fa23dd838a1f62579ce0"
     },
     "lot": {
       "id": "f5a4910df9c54fc9aafc17c342daaa0e",
