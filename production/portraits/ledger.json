@@ -1408,8 +1408,10 @@
     "jabal": {
       "id": "197b656211174c3f95c50edfa31e42f5",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "b353b855c7e500f4bffa1a7f33e8e8b952783fbd"
+      "state": "claimed",
+      "assigned_from": "b353b855c7e500f4bffa1a7f33e8e8b952783fbd",
+      "run": "19fc3faf-e894-8330-9013-09ff0f4272ff",
+      "claimed_from": "d278404e8a9993c124069635e5ab5980b021a02f"
     }
   },
   "retired_zero_call_assignments": {
