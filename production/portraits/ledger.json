@@ -849,10 +849,23 @@
     "rebekahs-mother": {
       "id": "1505b7a8aae3497fa659f907919cead5",
       "worker": "000004",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "ec080cde8f345250bb1b075f8611e438e9e8cdc7",
       "run": "18a3da0d-fa38-8329-8111-658564440317",
-      "claimed_from": "1ff1e4933b80d2d0e06b896542f34114372cdd3a"
+      "claimed_from": "1ff1e4933b80d2d0e06b896542f34114372cdd3a",
+      "reserved_at": "2026-12-11T13:55:24+00:00",
+      "reserved_from": "3df656158893e0c291761c0ac3104a939147a1c0",
+      "attempt": "ddab3b0b3bf4446e842f9fe0e19ec8e5",
+      "prompt": {
+        "path": "production/portraits/prompts/rebekahs-mother-v1.txt",
+        "bytes": 1257,
+        "sha256": "46a5fcba4802a02fff66ce93ee71aaca7623e5ec209cc013e7f2554088ffea93"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      }
     },
     "laban": {
       "id": "bb6d2009b61e42d487e9c1e177116184",
