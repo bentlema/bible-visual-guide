@@ -125,7 +125,7 @@
     "terah": {
       "id": "4cf01f7536244d049358ba83126a0dac",
       "worker": "000005",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "b9819c168c79f1c60fe75e2932792541fbef1425",
       "run": "d4919ca6-31e0-8326-9693-853623403be6",
       "claimed_from": "ec85531f604b68dd6429db622ad2bf6007ddd5b0",
@@ -141,7 +141,11 @@
         "path": "art-direction/character-registry/genesis-v1.json",
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
-      }
+      },
+      "dispatch": "73722c7c367243e083cf14c1fbeab8b4",
+      "authorized_at": "2026-12-11T06:17:40+00:00",
+      "reserved_head": "3c5190c361c6be2f5bf9210ca9ad2ed5c616de0e",
+      "proof": "4e97fcc3430e5b9e615db2d117c41307479031b934d5543a9b398ded8f5eebd8"
     }
   }
 }
