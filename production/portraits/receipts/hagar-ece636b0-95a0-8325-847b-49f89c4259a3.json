@@ -1,0 +1,44 @@
+{
+  "person_id": "hagar",
+  "id": "7d866fb659c54e588172033368a54e32",
+  "worker": "000005",
+  "state": "saved",
+  "assigned_from": "8006e185723133cf6ab48343032e52277a1962be",
+  "run": "ece636b0-95a0-8325-847b-49f89c4259a3",
+  "claimed_from": "3cd00a1793a66d9f3df43ca204d028c65301ff68",
+  "reserved_at": "2026-12-11T08:36:24+00:00",
+  "reserved_from": "5817b1c57b62bf3d06439c16172e56b991925856",
+  "attempt": "8f0cea2a35b04720bb92bc304da1d93d",
+  "prompt": {
+    "path": "production/portraits/prompts/hagar-v1.txt",
+    "bytes": 1084,
+    "sha256": "994a2fb0db4c156217dfd130735d85ae00e08995e56ee289077a67b89d52da77"
+  },
+  "profile": {
+    "path": "art-direction/characters/hagar/v1.json",
+    "bytes": 680,
+    "sha256": "f93c92c851e196de9860107dc1a451634eefb33c75a3284590d2df15dc8450c9"
+  },
+  "dispatch": "505c4bdf712548c28ca3782fce08472e",
+  "authorized_at": "2026-12-11T08:40:19+00:00",
+  "reserved_head": "9b0807f3e9480c9f75d93dd1d8b35d332bac1af6",
+  "proof": "b9fec198671d11fec1c82082042f05f27622a337d65b62e95f1380a6da6f6631",
+  "original": {
+    "path": "production/portraits/originals/hagar.png",
+    "sha256": "e5dd38add4efaf11f0cce926855d593bd4dbdd00afb35b8ae1e211d00cf63225",
+    "bytes": 3527193
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "e855e68a62d7a2817fabecbd56ee24a7df411aa2",
+  "saved_at": "2026-12-11T08:44:54+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Hagar. Identity in Genesis 16:1: Sarai's Egyptian handmaid. Physical details below are proposed artistic choices unless the passage states them. Adult woman of childbearing age; exact age unspecified. Dark eyes, softly squared jaw, plain blue-gray headcloth and undyed sand-colored dress. Deep brown eyes beneath gently slanted brows, an open forehead, short broad nose and softly squared chin. Deep umber complexion, dark tightly waved hair at the edge of the cloth, a compact sturdy frame. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
