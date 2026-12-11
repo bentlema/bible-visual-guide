@@ -1,0 +1,44 @@
+{
+  "person_id": "pharaoh-abram",
+  "id": "30eab2d4497b4d628523b339f5dbbb32",
+  "worker": "000005",
+  "state": "saved",
+  "assigned_from": "76e4c941501ffe30e17020dee72a996e9c8fab3b",
+  "run": "0da76957-41e4-8331-acfc-b9cbae709ab0",
+  "claimed_from": "540052d8070582d80e14cb53d2fa204412c069a2",
+  "reserved_at": "2026-12-11T07:28:12+00:00",
+  "reserved_from": "662578fc48851ea83f45b082b79310252c96d355",
+  "attempt": "5add530c4e704eda8091792b96e91258",
+  "prompt": {
+    "path": "production/portraits/prompts/pharaoh-abram-v1.txt",
+    "bytes": 1366,
+    "sha256": "9207f1d75d66d620f8719bc2990ac1bd86a7a38bf0db5371217ff8a90506a9e4"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "96c3618d43814a8ca129398774e637f5",
+  "authorized_at": "2026-12-11T07:31:36+00:00",
+  "reserved_head": "130b74f49e0e72ba8bd2f95e6cbd76bfcf6a6bc9",
+  "proof": "51265aa988e0a4be6e5fdfecb3ebee71d2149d258c55b005061f61a52b9d3ceb",
+  "original": {
+    "path": "production/portraits/originals/pharaoh-abram.png",
+    "sha256": "0c0e31ffe65eb945064a9f1bed2ff432ad3fa01adaa9db0c01d8e03c870ffae2",
+    "bytes": 3589893
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1199,
+    "height": 1312
+  },
+  "dispatch_head": "69f1f31143db44cad0517cd483588c4ac5b5d472",
+  "saved_at": "2026-12-11T07:35:54+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Pharaoh in Abram's day. Identity in Genesis 12:15: Egyptian king in the account of Abram and Sarai. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: Compact oval face, heavy straight brow and prominent rounded chin. Eyes: deep-set dark brown eyes beneath straight brows. Nose: high bridge, blunt tip. Hair: thick coarse black waves, even hairline. Complexion: sun-browned tan. Build: tall, sloping shoulders. Garment: Formal folded Egyptian linen and a simple broad collar. Keep distinct from the later Pharaoh; no dynastic identification. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
