@@ -1,0 +1,44 @@
+{
+  "person_id": "mehujael",
+  "id": "74c298673ed144c8a8ed506ec48a9e3a",
+  "worker": "000005",
+  "state": "saved",
+  "assigned_from": "e2b577829fe73aed4fa0992204298928f496edaf",
+  "run": "331014ff-6ce0-8330-b351-7b56ba57cdcf",
+  "claimed_from": "21a0c83c6cb1ff5079de36c2dd2baa4fd7a44d2f",
+  "reserved_at": "2026-12-11T19:04:35+00:00",
+  "reserved_from": "9ace00b6e4f6bd051dec71b2f84161417c3754b3",
+  "attempt": "c72f8c3358f042c68a8e73017adde67d",
+  "prompt": {
+    "path": "production/portraits/prompts/mehujael-v1.txt",
+    "bytes": 1240,
+    "sha256": "a30c7f171b003078a6c67544b6ab513c068e0bd75d2496a98a59587aa5709b15"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "9d6e02a68e5f488a9558f206a5722c25",
+  "authorized_at": "2026-12-11T19:08:16+00:00",
+  "reserved_head": "f142f81c410e0aa1b35d16acbf703c9d1cbdca11",
+  "proof": "b3f50d0a4e31f8a888bc7549ad4794ab482476b36ff3b4e4b62e744904eb9f73",
+  "original": {
+    "path": "production/portraits/originals/mehujael.png",
+    "sha256": "55ace47abd0fa05afa331c0beebac3f26ebb945af17d63eec2da445bf5a959f7",
+    "bytes": 3453702
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "dee1702931610f8f0efa129c2fdb7acec411cdaf",
+  "saved_at": "2026-12-11T19:12:38+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Mehujael. Identity in Genesis 4:18: Son of Irad. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: narrow face, pronounced chin. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: straight bridge, rounded tip. Hair: deep brown straight hair, angled hairline. Complexion: deep brown with red undertones. Build: medium build, long neck. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
