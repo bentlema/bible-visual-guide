@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "c315f1bb-c190-8326-9189-c259897b5328",
+  "review_started_at": "2026-12-11T08:21:13.924272Z",
+  "reviewed_at": "2026-12-11T08:24:13+00:00",
+  "image_generation_calls": 0,
+  "assignment": {
+    "commit": "88b7dfe983fe1efe7995307f33fe14201e051069",
+    "path": "production/portraits/keys/sarah-bera/reviewer-assignment.md",
+    "push_ci": 48743370760
+  },
+  "publication_base": "61cc8bc59bd317272037c39d475e083dd61b81ed",
+  "source_commit": "17ca6c43fada2e4eaa3a7d9f2792b569b1497335",
+  "source_push_ci": 48741094672,
+  "inputs": {
+    "ledger": {
+      "path": "production/portraits/ledger.json",
+      "sha256": "3952e140b92733a13e2b6968cf9eba9b7e3643cc2a4e63acc070c8a5a09f617c",
+      "bytes": 18554
+    },
+    "manifest": {
+      "path": "production/portraits/manifest.json",
+      "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+      "bytes": 335154
+    },
+    "review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    }
+  },
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "scriptural_scope": "Genesis 11:29 names Abram’s wife Sarai. Genesis 14:2 identifies Bera as king of Sodom. The facial features, apparent ages, textiles and palette are artistic choices.",
+  "recipe": {
+    "path": "production/portraits/keys/sarah-bera/receipt.json",
+    "bytes": 3501,
+    "sha256": "2428808a957f68d462538c6e08ec19ab0ed3c3eab0a7878d78aac6c741965579"
+  },
+  "key": {
+    "path": "production/portraits/keys/sarah-bera/key-001.png",
+    "bytes": 418820,
+    "sha256": "91fc827e48ff6a59946c2b9c5f0c5bb50500e0554d59d28caa4feefa2e3929a6",
+    "width": 660,
+    "height": 430,
+    "pillow": "13.0.0"
+  },
+  "rebuilt_files_byte_identical": [
+    "README.md",
+    "receipt.json",
+    "key-001.png"
+  ],
+  "labels_in_visual_order": [
+    "Sarah · Genesis 11:29",
+    "Bera · Genesis 14:2"
+  ],
+  "verification": "Fully decoded and visually inspected both exact originals. File and canonical profile-record hashes, exact UTF-8 prompts, receipt parameters, ledger rows, and matching terminal worker results were checked. Rebuilt the exact key, recipe and index with the source commit compositor. The labeled panels show the complete originals in order.",
+  "sarah_zero_call_archive": {
+    "assignment_id": "a934accae9d9420781efb61949bfa361",
+    "worker_occurrence": "14a11441-a3b0-832f-947f-44314b1bbe3f",
+    "terminal_status": "completed",
+    "terminal_completed_at": "2026-12-11T07:02:23.928312Z",
+    "worker_reported_image_calls": 0,
+    "dispatch": "62e46caf680d44db9dc4119e1455f5c9",
+    "dispatch_commit": "62ae7cc0d786eb4ea5bbe0c4a0a436713e2f54c3",
+    "dispatch_push_ci": 48732511212,
+    "dispatch_row_sha256_canonical_json": "39003b833c2dc4645d9dde2f752806e9ed24492c2742b7e2e1aca60e9abb9d73",
+    "incident": {
+      "path": "production/portraits/incidents/sarah-midnight.json",
+      "sha256": "0f5ae326b68e5b44e78148c17fbf29a95a9d2ab29e617d04034ef3c9a090706d",
+      "bytes": 1864
+    },
+    "review": {
+      "path": "production/portraits/incidents/sarah-midnight-review.json",
+      "sha256": "5e0d25eae2d5e2b1d55efcf992d9d0f8b9d316841bdcc87774fb7444f93f9cf6",
+      "bytes": 2674
+    },
+    "retired_from": "525e7bf7768ab427d748f8977e3374ca8b7e7b01",
+    "finding": "Archive row exactly matches its dispatch commit. The matching terminal occurrence stopped before generation at the Boise date rollover with unconsumed proof and no original or receipt for that occurrence. The later saved portrait has a separate assignment, occurrence and dispatch."
+  },
+  "visual_comparison": "Both paintings share a vertical three-quarter composition, warm paper, fine textile detail and rich natural pigments. Sarah’s arched brows, open gaze, narrow lower face and silver-streaked low waves contrast with Bera’s low hooded gaze, long nose, high forehead, tight curls and heavy beard. Their madder and smoke-blue garments make the key easier to scan.",
+  "candidates": [
+    {
+      "person_id": "sarah",
+      "name": "Sarah",
+      "reference": "Genesis 11:29",
+      "worker": "000004",
+      "scheduler_run": "4deb7910-2f00-8325-9d58-45838f068634",
+      "dispatch": "64a586161e1a423384d8bc0bc68f8992",
+      "profile": {
+        "path": "art-direction/characters/sarah/v1.json",
+        "bytes": 1032,
+        "sha256": "e8c0cd005e821a49af35c4be7262e419763a48a1088d55c52cfa2924bc653cab"
+      },
+      "profile_pointer": "",
+      "profile_record_sha256": "7a47a8a4655864b8840fc04ae84b1bea063230464d60d6d4511531e7807bfe58",
+      "prompt": {
+        "path": "production/portraits/prompts/sarah-v1.txt",
+        "bytes": 1076,
+        "sha256": "019e824fbe8be6296312e8347d452a1fe650176b2435aa20a473345c931be9a2"
+      },
+      "original": {
+        "path": "production/portraits/originals/sarah.png",
+        "sha256": "b78af75ffedee02ea8cb46870569d544439ed414d3305e5ab7e7c8b99b36824f",
+        "bytes": 3303028
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/sarah-4deb7910-2f00-8325-9d58-45838f068634.json",
+        "sha256": "22a72eda800c99d69385cf2d869b71408086d8210e3b709470861dae98e18a09",
+        "bytes": 2624
+      },
+      "assignment_id": "92e64b5e98fe4bc5917979d07bc17b17",
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1103,
+        "height": 1426
+      },
+      "publication_commit": "7acd761ea798929dc0d437f36dbd968eb9868e8b",
+      "publication_push_ci": 48740801331,
+      "worker_terminal": {
+        "id": "4deb7910-2f00-8325-9d58-45838f068634",
+        "recorded_status": "completed",
+        "started_at": "2026-12-11T07:45:07.807905Z",
+        "completed_at": "2026-12-11T08:02:08.414361Z",
+        "result_created_at": "2026-12-11T08:02:07.995835Z",
+        "image_calls_reported": 1,
+        "generation_seconds_reported": 49.61
+      },
+      "observed": "Composed mature woman in three-quarter view, with dark almond-shaped eyes, thick arched brows, a fine straight nose and a tapering jaw. A center part leads to dark waves gathered low under a woven madder shawl over a cream linen tunic. Warm olive-brown skin, an upright slim silhouette and quiet warm-paper background fit the adult study.",
+      "deviations": [
+        "The silver forms broad visible streaks through the temple waves, beyond the few strands specified for this adult rendering.",
+        "The chin reads a little broader and more squared at its base than the small rounded chin requested.",
+        "The madder shawl is richer and redder than the muted direction, with visible woven accent stripes."
+      ],
+      "decision": "ready-for-owner-likeness-review",
+      "owner_review": "pending"
+    },
+    {
+      "person_id": "bera",
+      "name": "Bera",
+      "reference": "Genesis 14:2",
+      "worker": "000005",
+      "scheduler_run": "315f99c3-b350-8326-a9ed-89cd71da0195",
+      "dispatch": "e463a177e7d440b0ae3f38b0f50c2609",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/bera/profile_v1",
+      "profile_record_sha256": "edcc432d3a9508c9aab2c550042ae8acce762b95b74e53329db22aeda8683503",
+      "prompt": {
+        "path": "production/portraits/prompts/bera-v1.txt",
+        "bytes": 1227,
+        "sha256": "0198909a461c62069ee679fb4c8618f4fa41aa203ef5cd8011e5675448248d8a"
+      },
+      "original": {
+        "path": "production/portraits/originals/bera.png",
+        "sha256": "317e9f8bfcadf4ddf8729d6919b255fb11c1ac2ddd9fdd18af45821421247f83",
+        "bytes": 3608962
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/bera-315f99c3-b350-8326-a9ed-89cd71da0195.json",
+        "sha256": "bd1a4f34a04a623a29588ea2ef7da2de19b2b98a1e9effeeeb94228b783b78f3",
+        "bytes": 2784
+      },
+      "assignment_id": "52a2735551424cf4a14424d8154d9195",
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1101,
+        "height": 1429
+      },
+      "publication_commit": "17ca6c43fada2e4eaa3a7d9f2792b569b1497335",
+      "publication_push_ci": 48741094672,
+      "worker_terminal": {
+        "id": "315f99c3-b350-8326-a9ed-89cd71da0195",
+        "recorded_status": "completed",
+        "started_at": "2026-12-11T07:47:12.041796Z",
+        "completed_at": "2026-12-11T08:04:23.186338Z",
+        "result_created_at": "2026-12-11T08:04:22.646636Z",
+        "image_calls_reported": 1,
+        "generation_seconds_reported": 22.9
+      },
+      "observed": "Adult with brown tight curls, exposed high forehead and temples, hooded brown eyes, nearly level heavy brows, a long nose and broad shoulders beneath a smoke-blue wrap over a plain cream tunic. Strong light and shadow define the nose and cheeks against the warm-paper background.",
+      "deviations": [
+        "A full beard and moustache are prominent artistic additions. The beard obscures the long straight jaw specified as a continuity cue, so the underlying contour cannot be assessed from this portrait.",
+        "The visible neck reads longer than the short neck requested.",
+        "The skin reads warm golden tan in this lighting, deeper than the light-olive direction."
+      ],
+      "decision": "ready-for-owner-likeness-review",
+      "owner_review": "pending"
+    }
+  ],
+  "decision": "ready-for-owner-likeness-review",
+  "owner_review": "pending",
+  "disposition": "Both exact candidates are ready for separate decisions by Mark. The deviations are recorded for those decisions, especially the obscured jaw continuity cue in Bera. Only Mark approves final likenesses."
+}
