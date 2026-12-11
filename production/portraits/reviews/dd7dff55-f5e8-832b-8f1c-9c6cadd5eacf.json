@@ -1,0 +1,284 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "dd7dff55-f5e8-832b-8f1c-9c6cadd5eacf",
+  "review_started_at": "2026-12-11T19:58:36.519160Z",
+  "reviewed_at": "2026-12-11T20:03:21+00:00",
+  "image_generation_calls": 0,
+  "ledger_edits": 0,
+  "assignment": {
+    "path": "production/portraits/keys/overview-42/reviewer-assignment.md",
+    "bytes": 716,
+    "sha256": "8caf7ff925c9d9a6486e768dd85fa05af383e0a7faf61f46df69ecf139332fb9",
+    "commit": "c3d5b1b88622e366584df22237317e03d06b294a",
+    "push_ci": 48861615744
+  },
+  "source_commit": "c3d5b1b88622e366584df22237317e03d06b294a",
+  "live_main_checked": "aae45ccd2ae7b8c6cdd032afd184a3530c260946",
+  "source_push_ci": 48861615744,
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "rachel": {
+    "decision": "ready-for-owner-likeness-decision",
+    "owner_review": "pending",
+    "person_id": "rachel",
+    "reference": "Genesis 29:16",
+    "worker_occurrence": {
+      "task_slot": "000004",
+      "task_id": "6b19dccb73c08190a5c4f655a10a4de5",
+      "scheduler_run": "c7e7276e-61b8-8321-8086-f8f3852f9aec",
+      "recorded_status": "completed",
+      "native_calls_reported": 1,
+      "started_at": "2026-12-11T18:46:32.333745Z",
+      "completed_at": "2026-12-11T19:04:20.505710Z",
+      "result_created_at": "2026-12-11T19:04:20.128507Z"
+    },
+    "publication_chain": [
+      {
+        "transition": "assignment",
+        "commit": "09b96f162fc8f6bf41500696a2225238278a1719",
+        "push_ci": 48831883314
+      },
+      {
+        "transition": "claim",
+        "commit": "4b296920264b1d0818120696360099409a93985b",
+        "push_ci": 48851500550
+      },
+      {
+        "transition": "reservation",
+        "commit": "46794f822ea409dc669b68a5fcc9de7a08a190c7",
+        "push_ci": 48852079585
+      },
+      {
+        "transition": "dispatch",
+        "commit": "75289b8d23fdb645bdf22614bd2d1449ec5ada03",
+        "push_ci": 48852794751
+      },
+      {
+        "transition": "saved result",
+        "commit": "21a0c83c6cb1ff5079de36c2dd2baa4fd7a44d2f",
+        "push_ci": 48853504727
+      }
+    ],
+    "assignment_id": "0cf393819bb84f3092f26284b005a6bc",
+    "attempt": "5d1e2adc9eac4bcb87f397dfec493920",
+    "dispatch": "3e0f8c06ca5c4e1092f0ae359e2a4da5",
+    "inputs_and_receipt": {
+      "person_id": "rachel",
+      "name": "Rachel",
+      "reference": "Genesis 29:16",
+      "worker": "000004",
+      "scheduler_run": "c7e7276e-61b8-8321-8086-f8f3852f9aec",
+      "dispatch": "3e0f8c06ca5c4e1092f0ae359e2a4da5",
+      "profile": {
+        "path": "art-direction/characters/rachel/v1.json",
+        "bytes": 654,
+        "sha256": "a1e1a7c3b35adb374a43884f32495fa2f977a9bfd700d2643e26f91a0c83dda0"
+      },
+      "profile_pointer": "",
+      "profile_record_sha256": "264e10b1bc95dd03212b7db01217a827bb4b1d90c33edd47eb032c8f288f5d38",
+      "prompt": {
+        "path": "production/portraits/prompts/rachel-v1.txt",
+        "bytes": 1038,
+        "sha256": "4c00b117082364c9c1cf432714eef7da683704b930eea071f24984d8f5210c1e"
+      },
+      "original": {
+        "path": "production/portraits/originals/rachel.png",
+        "sha256": "508f0542799160da6ce2f30f1e966eb5ebe5740b5fc9a8d4ceabbe3226859764",
+        "bytes": 3707324
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/rachel-c7e7276e-61b8-8321-8086-f8f3852f9aec.json",
+        "sha256": "f5ec656c5f51e239d3302200b1e2aaefe9f7cb0493ec08b5eb946fe36f40bcfe",
+        "bytes": 2589
+      }
+    },
+    "original_image": {
+      "mime_type": "image/png",
+      "width": 1086,
+      "height": 1448
+    },
+    "original_git_blob_sha": "a3ed442e4b3a2f3e47c70bc8a583f59e8574a2e4",
+    "family_comparison": {
+      "person_id": "leah",
+      "original": {
+        "path": "production/portraits/originals/leah.png",
+        "sha256": "d8b17091b43221a6704f96e5442074c55721c92c5909510976aba1f230617bcb",
+        "bytes": 3694001
+      },
+      "profile": {
+        "path": "art-direction/characters/leah/v1.json",
+        "bytes": 624,
+        "sha256": "3474bb37f19f6a55530f13c40d533e7202cafd04ff9996c78ef02054e10e214e"
+      },
+      "profile_pointer": ""
+    },
+    "visual_findings": {
+      "scripture_and_artistic_scope": "Genesis 29:9, 16–17 identifies Rachel as Laban’s younger daughter, keeper of his sheep, and describes her as beautiful and well favoured. The young-adult interpretation, specific facial structure, coloring and garments are artistic choices.",
+      "observed": "A young adult in three-quarter view with dark loose waves, an undyed head wrap and a slate-blue woven mantle. The high cheek plane, tapered lower face, modestly projecting chin and bright dark eyes fit the exact prompt. Warm washes and fine engraved lines define the skin and weave.",
+      "comparison": "Rachel and Leah share dark wavy hair, warm coloring, similar brows and a close three-quarter pose, which give a plausible sister resemblance. Rachel has a more tapered jaw and chin, a stronger nose contour and a more open near eye. Leah has fuller cheek and lower-face planes, a rounder chin and softer, more hooded eyes. The cream head wrap and blue mantle distinguish Rachel at a glance. The facial differences are clearest at full resolution and subtler at master-key scale.",
+      "uncertainties": "The nose hook is subtle at this angle. The shoulder wrap and tight framing limit assessment of the lean frame or working posture."
+    },
+    "master_panel": 41
+  },
+  "mehujael": {
+    "decision": "ready-for-owner-likeness-decision",
+    "owner_review": "pending",
+    "person_id": "mehujael",
+    "reference": "Genesis 4:18",
+    "worker_occurrence": {
+      "task_slot": "000005",
+      "task_id": "6b19dd04b8408190a57e7d6e2403287e",
+      "scheduler_run": "331014ff-6ce0-8330-b351-7b56ba57cdcf",
+      "recorded_status": "completed",
+      "native_calls_reported": 1,
+      "started_at": "2026-12-11T18:57:21.760061Z",
+      "completed_at": "2026-12-11T19:16:34.385215Z",
+      "result_created_at": "2026-12-11T19:16:33.187030Z"
+    },
+    "publication_chain": [
+      {
+        "transition": "assignment",
+        "commit": "f4f271486da5f8932e7afa90963c0fdd1ab68595",
+        "push_ci": 48845182197
+      },
+      {
+        "transition": "claim",
+        "commit": "9ace00b6e4f6bd051dec71b2f84161417c3754b3",
+        "push_ci": 48853570965
+      },
+      {
+        "transition": "reservation",
+        "commit": "f142f81c410e0aa1b35d16acbf703c9d1cbdca11",
+        "push_ci": 48854279347
+      },
+      {
+        "transition": "dispatch",
+        "commit": "dee1702931610f8f0efa129c2fdb7acec411cdaf",
+        "push_ci": 48854954313
+      },
+      {
+        "transition": "saved result",
+        "commit": "5439d4360c5276f229228679ab3a470d5e9a11e3",
+        "push_ci": 48855741327
+      }
+    ],
+    "assignment_id": "74c298673ed144c8a8ed506ec48a9e3a",
+    "attempt": "c72f8c3358f042c68a8e73017adde67d",
+    "dispatch": "9d6e02a68e5f488a9558f206a5722c25",
+    "inputs_and_receipt": {
+      "person_id": "mehujael",
+      "name": "Mehujael",
+      "reference": "Genesis 4:18",
+      "worker": "000005",
+      "scheduler_run": "331014ff-6ce0-8330-b351-7b56ba57cdcf",
+      "dispatch": "9d6e02a68e5f488a9558f206a5722c25",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/mehujael/profile_v1",
+      "profile_record_sha256": "e4cc0767034c59bd33deb462483f162a9231876fd1cae5fcdc077cd3f4338396",
+      "prompt": {
+        "path": "production/portraits/prompts/mehujael-v1.txt",
+        "bytes": 1240,
+        "sha256": "a30c7f171b003078a6c67544b6ab513c068e0bd75d2496a98a59587aa5709b15"
+      },
+      "original": {
+        "path": "production/portraits/originals/mehujael.png",
+        "sha256": "55ace47abd0fa05afa331c0beebac3f26ebb945af17d63eec2da445bf5a959f7",
+        "bytes": 3453702
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/mehujael-331014ff-6ce0-8330-b351-7b56ba57cdcf.json",
+        "sha256": "ff687b163e777fc983586f480bca4a67e81cde1df711fdd75fd413d1e7f6de66",
+        "bytes": 2809
+      }
+    },
+    "original_image": {
+      "mime_type": "image/png",
+      "width": 1086,
+      "height": 1448
+    },
+    "original_git_blob_sha": "85e1696d6bf356107a542224cdd97ad82085506c",
+    "family_comparison": {
+      "person_id": "irad",
+      "original": {
+        "path": "production/portraits/originals/irad.png",
+        "sha256": "b0f158acf9e9ce3a6c5796f421a514f96a740648b006e768f5943ea0e04a4f92",
+        "bytes": 3528457
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/irad/profile_v1"
+    },
+    "visual_findings": {
+      "scripture_and_artistic_scope": "Genesis 4:18 names Mehujael as Irad’s son and Methusael’s father. The adult stage, appearance and family resemblance are artistic choices. The verse gives no age or physical description.",
+      "observed": "The adult study shows straight swept dark hair with an angled hairline, warm red-brown skin, amber-brown eyes under gently arched brows, a long neck and a prominent clean-shaven chin. The pale woven tunic has a narrow dark border at the neckline. Fine hatching and layered warm washes are consistent with the reference style.",
+      "comparison": "Mehujael and Irad share an angled hairline, straight dark hair, long neck and rounded nasal tip. Mehujael has a smoother, straighter bridge, more open and apparently wider-spaced eyes, a more exposed chin and longer hair. Irad shows a sharper cheek hollow, narrower-looking eye spacing, a broader nose base and a squared beard outline. The shared traits read as family resemblance while the head shapes remain distinguishable.",
+      "uncertainties": "Mehujael’s lower face is tapered, but the pronounced chin gives the jaw some breadth. The visible cheek indentation is on the viewer’s left and appears on the subject’s right in this view. The specified left-cheek dimple when smiling is unconfirmed. Eye spacing and body build can only be assessed approximately from the crop and angle."
+    },
+    "master_panel": 42
+  },
+  "keys": {
+    "pillow": "13.0.0",
+    "outputs": [
+      {
+        "path": "production/portraits/keys/rachel-mehujael/key-001.png",
+        "bytes": 403898,
+        "sha256": "fcba02d6a40bcd84d96954efe690230826528a4e42da99f9f9d6933e5c9e37b3",
+        "byte_identical": true,
+        "mime_type": "image/png",
+        "width": 660,
+        "height": 430
+      },
+      {
+        "path": "production/portraits/keys/rachel-mehujael/full-resolution.jpg",
+        "bytes": 1894291,
+        "sha256": "d124d9f686fdfc79b52dbb60ab03d6fb9069fe47ee8cc00bb5b47bfed0e35e82",
+        "byte_identical": true,
+        "mime_type": "image/jpeg",
+        "width": 2236,
+        "height": 1596
+      },
+      {
+        "path": "production/portraits/keys/overview-40/key.jpg",
+        "bytes": 2726839,
+        "sha256": "2824c8838962dbc5329f3c60c46c096c60312ef806e44a912053a2b3f091012a",
+        "byte_identical": true,
+        "mime_type": "image/jpeg",
+        "width": 1980,
+        "height": 3010
+      },
+      {
+        "path": "production/portraits/keys/overview-42/key.jpg",
+        "bytes": 2842151,
+        "sha256": "7e229e92b83634156b8dc14e33e509ce4750b527c48af7cbb026847fb5d70669",
+        "byte_identical": true,
+        "mime_type": "image/jpeg",
+        "width": 1980,
+        "height": 3010
+      },
+      {
+        "path": "production/portraits/keys/overview-42/members.json",
+        "bytes": 42021,
+        "sha256": "b3a8d28e0f8f9aa43a5e258d670b69bb1f170143f9937c72bd69994be8df442e",
+        "byte_identical": true
+      }
+    ],
+    "originals_fingerprinted": 42,
+    "prior_order_preserved_through_panel": 40,
+    "verification": "Rebuilt the small PNG, full-resolution JPEG and 42-person JPEG with the pinned renderer and composers in a detached checkout. The master composer reproduced the 40-person JPEG before appending the two candidates. Byte-compared all three rebuilt keys and the ordered members JSON with Git blobs and checked both small-key labels and member order through the renderer inputs.",
+    "local_portrait_key_tests_passed": 2
+  },
+  "owner_authority": "Mark decides each likeness. This report applies to the exact recorded fingerprints and does not transfer any existing decision to another version."
+}
