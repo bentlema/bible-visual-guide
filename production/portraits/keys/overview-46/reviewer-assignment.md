@@ -1,0 +1,3 @@
+# Independent review of Zillah
+
+Inspect Zillah against Genesis 4:19, her proposed profile, exact prompt, and the published Genesis women, especially Adah. Match the full original, ledger, receipt, Worker A occurrence 2d251f20-b4e4-8323-9e87-02cf1c3e3421 and its terminal result at b353b855c7e500f4bffa1a7f33e8e8b952783fbd (push CI 48890986325). Reproduce the individual key, full-resolution label, 46-person master and ordered source manifest. Publish independent findings, fingerprints and any discrepancies under the fresh reviewer occurrence, then verify exact publication and push CI. Mark decides each likeness. Preserve Worker B's open execution discrepancy. Zero image calls or ledger edits.

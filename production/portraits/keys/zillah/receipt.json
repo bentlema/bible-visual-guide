@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "batch": "zillah",
+  "source_commit": "b353b855c7e500f4bffa1a7f33e8e8b952783fbd",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "b422c689db2d7ee90d014ddfee96f2ae194497ccb2c8eebe5423215d9d9d7b9b",
+    "bytes": 61709
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "dc76f60914b050aa59e0ed791e210eb9ec15bfcd014abd2b777fe059f18a58a9",
+      "bytes": 218384,
+      "members": [
+        {
+          "person_id": "zillah",
+          "name": "Zillah",
+          "reference": "Genesis 4:19",
+          "worker": "000004",
+          "scheduler_run": "2d251f20-b4e4-8323-9e87-02cf1c3e3421",
+          "dispatch": "324b13ee46ef456db8ec9a6ed2b80d0a",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/zillah/profile_v1",
+          "profile_record_sha256": "ea72366c3689039d40623c07d90098ebf772ef764217d0d602c6a381cac2b348",
+          "prompt": {
+            "path": "production/portraits/prompts/zillah-v1.txt",
+            "bytes": 1214,
+            "sha256": "ac0de39a87d2cfcbdfac5d9804f22e4d3abac61d78147f8529fa819b9c316c6e"
+          },
+          "original": {
+            "path": "production/portraits/originals/zillah.png",
+            "sha256": "8da4654cdb71585f7e99f4d24b735c85f2c32344bd987aca4f353f26d2693f6f",
+            "bytes": 3499797
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/zillah-2d251f20-b4e4-8323-9e87-02cf1c3e3421.json",
+            "sha256": "37ff7529c8c1f53b88661ad367cf97e274b3e9e07d8279f48808f358995a13ed",
+            "bytes": 2777
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1404,6 +1404,12 @@
         "sha256": "37ff7529c8c1f53b88661ad367cf97e274b3e9e07d8279f48808f358995a13ed",
         "bytes": 2777
       }
+    },
+    "jabal": {
+      "id": "197b656211174c3f95c50edfa31e42f5",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "b353b855c7e500f4bffa1a7f33e8e8b952783fbd"
     }
   },
   "retired_zero_call_assignments": {
