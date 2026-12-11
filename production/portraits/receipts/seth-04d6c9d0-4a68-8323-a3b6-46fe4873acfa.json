@@ -1,0 +1,44 @@
+{
+  "person_id": "seth",
+  "id": "b057eb66844a4e2fb973df63f1f999ce",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "b9df8e6e6e336d617e5b8ce38de430a789b3888c",
+  "run": "04d6c9d0-4a68-8323-a3b6-46fe4873acfa",
+  "claimed_from": "c9365754ff29a179a70fd5045881c8ed7ae46b50",
+  "reserved_at": "2026-12-11T05:49:27+00:00",
+  "reserved_from": "b281bfc1901d6c8d33d014a99bfbff4ccb978a2b",
+  "attempt": "052bf856cc3a48168b468492f872e7ea",
+  "prompt": {
+    "path": "art-direction/character-priority/prompts/seth-revised-v1.txt",
+    "bytes": 1409,
+    "sha256": "b499593ab62a4159394bd148d4b7c4bf05672096ce9514ee1d6ab26486f1002e"
+  },
+  "profile": {
+    "path": "art-direction/characters/seth/v1.json",
+    "bytes": 3177,
+    "sha256": "ef9a453b44aeb5881a5fb2483c4b19dcf0af2d077f00a629c70b59786149e8c8"
+  },
+  "dispatch": "a7d1b706fe3045f389f1fd7aaceb80d4",
+  "authorized_at": "2026-12-11T05:52:22+00:00",
+  "reserved_head": "0a4146fb2fd326194be588ebf522dfd224be23b6",
+  "proof": "01204af7d6fec6c68d2de65a18aeebae943d7249fe11aec7a8336589edfc50dc",
+  "original": {
+    "path": "production/portraits/originals/seth.png",
+    "sha256": "0b2af937bb29ad14acffaa94fe9902cd64e0dc0410f83c5061ba2f2b26d9b716",
+    "bytes": 3556340
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "11c4508f8a9d7f51b6ce4984be6c28dc843f1cf8",
+  "saved_at": "2026-12-11T05:56:51+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Paint a single vertical head-and-shoulders portrait of adult Seth, Adam and Eve’s son and Enos’s father, in traditional transparent watercolor with fine engraved-pen detail on warm ivory paper. Design a mature adult with a broad rectangular face, square chin with a shallow cleft, rounded lower cheeks, high cheekbones, a broad straight nose with a rounded tip, almond-shaped brown eyes and gently arched thick brows. His face should suggest the structure of his father Adam’s face without repeating Adam’s older features. Thick dark chestnut hair sweeps back in loose waves toward the nape, leaving a substantial brow visible. Give him a full, softly squared dark beard with a few lighter strokes in the lower beard. His cheeks and jaw read through the beard. Warm olive-brown complexion, broad shoulders, balanced strong frame. He wears a moss-green woven mantle over a tan tunic. Give his eyes a calm, level, attentive expression, turn his head three quarters and keep both eyes visible. Set the shoulders against a quiet, softly painted leafy background in natural daylight. Frame close enough to read the eyes and bone structure clearly. Use rich, transparent natural pigments, cool green shadows, warm reflected light and highlights in the paper. Anatomically natural, tactile, restrained. Show one person alone, with no sheep or staff, written label, lettering, border, halo or scene enactment.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}

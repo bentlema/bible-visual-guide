@@ -14,7 +14,7 @@
     "seth": {
       "id": "b057eb66844a4e2fb973df63f1f999ce",
       "worker": "000004",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "b9df8e6e6e336d617e5b8ce38de430a789b3888c",
       "run": "04d6c9d0-4a68-8323-a3b6-46fe4873acfa",
       "claimed_from": "c9365754ff29a179a70fd5045881c8ed7ae46b50",
@@ -34,7 +34,25 @@
       "dispatch": "a7d1b706fe3045f389f1fd7aaceb80d4",
       "authorized_at": "2026-12-11T05:52:22+00:00",
       "reserved_head": "0a4146fb2fd326194be588ebf522dfd224be23b6",
-      "proof": "01204af7d6fec6c68d2de65a18aeebae943d7249fe11aec7a8336589edfc50dc"
+      "proof": "01204af7d6fec6c68d2de65a18aeebae943d7249fe11aec7a8336589edfc50dc",
+      "original": {
+        "path": "production/portraits/originals/seth.png",
+        "sha256": "0b2af937bb29ad14acffaa94fe9902cd64e0dc0410f83c5061ba2f2b26d9b716",
+        "bytes": 3556340
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "11c4508f8a9d7f51b6ce4984be6c28dc843f1cf8",
+      "saved_at": "2026-12-11T05:56:51+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/seth-04d6c9d0-4a68-8323-a3b6-46fe4873acfa.json",
+        "sha256": "b73a98e4324e1173099b2c2b9858b7ac60711cd04728027f4e89c50a0af7e6a4",
+        "bytes": 2973
+      }
     },
     "enos": {
       "id": "fc65a0575b9d441aa6543e66c65c21a7",
