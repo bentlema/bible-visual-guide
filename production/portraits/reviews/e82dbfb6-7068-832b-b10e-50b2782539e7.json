@@ -1,0 +1,224 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "e82dbfb6-7068-832b-b10e-50b2782539e7",
+  "review_started_at": "2026-12-11T13:57:05.222522Z",
+  "reviewed_at": "2026-12-11T14:01:23Z",
+  "image_generation_calls": 0,
+  "assignment": {
+    "path": "production/portraits/keys/rebekah-ephron/reviewer-assignment.md",
+    "bytes": 385,
+    "sha256": "1bd02f5873d19b852d2bf18eac9bc08b6dd1eac885fe5821886999cdcf55ddfe",
+    "commit": "a8ae1f084f8eba322dfa6b03e186afd069127742",
+    "push_ci": 48794624657
+  },
+  "source_commit": "ec080cde8f345250bb1b075f8611e438e9e8cdc7",
+  "source_push_ci": 48791547524,
+  "verified_live_head": "ec5fa9774a444dd552d31b38468aa18fba816105",
+  "inputs": {
+    "ledger": {
+      "path": "production/portraits/ledger.json",
+      "sha256": "1574f3284c9646f265b1a3e81d84f8cda16c91f33a06b88ed0db382daaf24995",
+      "bytes": 37924
+    },
+    "manifest": {
+      "path": "production/portraits/manifest.json",
+      "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+      "bytes": 335154
+    },
+    "review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    }
+  },
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "keys": [
+    {
+      "batch": "rebekah-ephron",
+      "recipe": {
+        "path": "production/portraits/keys/rebekah-ephron/receipt.json",
+        "bytes": 3528,
+        "sha256": "136b1137c5a14cfa8cdcc7a6e79153c6912db983de062671e347fbfca3a4d49e"
+      },
+      "key": {
+        "path": "production/portraits/keys/rebekah-ephron/key-001.png",
+        "bytes": 412449,
+        "sha256": "9fc6a17bcaa3a687357eb99e08dceaf0a6ede2b2c5172188fc0251729cf8f2af",
+        "width": 660,
+        "height": 430
+      },
+      "pillow": "13.0.0",
+      "rebuilt_files_byte_identical": [
+        "README.md",
+        "receipt.json",
+        "key-001.png"
+      ],
+      "labels_in_visual_order": [
+        "Rebekah · Genesis 22:23",
+        "Ephron · Genesis 23:8"
+      ],
+      "full_image_tiles_matched_pixel_for_pixel": 2
+    },
+    {
+      "batch": "overview-32",
+      "key": {
+        "path": "production/portraits/keys/overview-32/key.jpg",
+        "bytes": 2223345,
+        "sha256": "41673648f7c30f21a981270c7fd4749efc7b7e35ceda4c73b5c39d2d03c9b0fd",
+        "width": 1980,
+        "height": 2580
+      },
+      "members": {
+        "path": "production/portraits/keys/overview-32/members.json",
+        "bytes": 29724,
+        "sha256": "d63b61d3fef8ee62beeb23d88f558f03d42a013d039a67985b5c39826e9793a7"
+      },
+      "verified_panel_numbers": [
+        31,
+        32
+      ],
+      "verification": "Visually checked the two complete labeled panels. Their decoded lower-row pixels match independent JPEG encoding of the verified PNG tiles across both labels and all complete scan blocks below the shared row boundary."
+    }
+  ],
+  "approved_snapshot": {
+    "binding": {
+      "path": "production/portraits/keys/overview-32/owner-decisions-30.json",
+      "bytes": 20523,
+      "sha256": "7752e14db46c417ba7761152dbe271e280b2c152622d7c1c75858618ba136f40"
+    },
+    "originals_verified": 30,
+    "historical_key_sha256": "bac1bda170cf7c704e9df83a54499a675076876cc1efe6c76e496e8cc1084095"
+  },
+  "candidates": [
+    {
+      "person_id": "rebekah",
+      "name": "Rebekah",
+      "reference": "Genesis 22:23",
+      "worker": "000004",
+      "scheduler_run": "d5e16c3c-3cd0-8329-920a-472ba4356e5d",
+      "dispatch": "2aa01bac62e84c19a95de4e069135d27",
+      "profile": {
+        "path": "art-direction/characters/rebekah/v1.json",
+        "bytes": 925,
+        "sha256": "37dcff6f7a12469661cc3778e1f80c08c7fe4baf91a999d94834a0e54e4cb2ff"
+      },
+      "profile_pointer": "",
+      "profile_record_sha256": "67386a02f8ac6afb6db386a3e30668dcc1a7adfd42ede7ec8c3566339af3eb30",
+      "prompt": {
+        "path": "production/portraits/prompts/rebekah-v1.txt",
+        "bytes": 1037,
+        "sha256": "38337662e45ef9d343a6fb5c440af5cd293b909052b0fcb049dfeb7a83c87795"
+      },
+      "original": {
+        "path": "production/portraits/originals/rebekah.png",
+        "sha256": "48faa3f77fa7cfcfde89c754254408a12bc98ff769b06ac69aaf74617a35e02f",
+        "bytes": 3684239
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/rebekah-d5e16c3c-3cd0-8329-920a-472ba4356e5d.json",
+        "sha256": "79e97d27be0179efe912b1380810093b8be9bf7f4bba0e43b0c7583dceff50f9",
+        "bytes": 2592
+      },
+      "assignment_id": "0e5725a9cc004492bf23f154d825e93c",
+      "attempt": "3ef951778cbe4aa0a3af200d923a33e5",
+      "dispatch_head": "cc00ceb5592e5bedfa82a7b6532892dee5861cdd",
+      "dispatch_push_ci": 48788578113,
+      "publication_commit": "3e54bbf4a1d5e2434d6d05fbc3c3795646b32c83",
+      "publication_push_ci": 48789435008,
+      "worker_terminal": {
+        "id": "d5e16c3c-3cd0-8329-920a-472ba4356e5d",
+        "scheduled_for": "2026-12-11T12:50:39Z",
+        "started_at": "2026-12-11T12:55:27.172830Z",
+        "completed_at": "2026-12-11T13:14:42.681647Z",
+        "recorded_status": "completed",
+        "result_run_id": "d5e16c3c-3cd0-8329-920a-472ba4356e5d",
+        "result_created_at": "2026-12-11T13:14:42.429406Z",
+        "image_calls_reported": 1,
+        "provider_usage": "unavailable"
+      },
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "observed": "A young woman in three-quarter view with a steady dark gaze, long arched brows, broad cheeks, a softly rounded chin and a largely straight nasal bridge. Copper-brown washes model the face. One long dark braid passes beside the exposed ear and falls over the near shoulder. The ochre wrap has a narrow red-and-blue woven edge and frames her head. The quiet paper wash and fine hair and cloth strokes fit the house style.",
+      "visual_comparison": "Rebekah has a broader, smoother cheek-to-chin transition and fewer age lines than the approved Sarah portrait. Compared with Hagar, her brow arches more distinctly, her nose is narrower at the base, and her chin is rounder. These features read independently of the ochre wrap and long visible braid.",
+      "deviations": [
+        "The braid falls forward over the shoulder after passing beside the ear. The shawl is draped over the head as well as the shoulders. The drape and crop limit assessment of shoulder build and parts of the hairline."
+      ],
+      "reference_stage": "Young (profile v1); Genesis 22:23 identifies Bethuel as her father. Genesis 24:15–16 supports the young-woman stage. Genesis 27 is a later family stage. The portrait assigns no numerical age.",
+      "owner_review": "pending",
+      "decision": "ready-for-owner-likeness-review"
+    },
+    {
+      "person_id": "ephron",
+      "name": "Ephron",
+      "reference": "Genesis 23:8",
+      "worker": "000005",
+      "scheduler_run": "ed6a6346-a2d4-8331-b624-b3f742788012",
+      "dispatch": "3e2c072999d84035a5da0d14de189a0c",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/ephron/profile_v1",
+      "profile_record_sha256": "d4cdedc3e009fee6eb5b4314f60ecf0e80589d157c43baa1df43a5054e280a47",
+      "prompt": {
+        "path": "production/portraits/prompts/ephron-v1.txt",
+        "bytes": 1216,
+        "sha256": "ea737235a148327e99a39960451cdb0ca0bebb1093640959377edd31e91cd8e5"
+      },
+      "original": {
+        "path": "production/portraits/originals/ephron.png",
+        "sha256": "0fd07381d02d01351228281976f9dc19d65dec21be32a836cd3c41c79d26bbfb",
+        "bytes": 3439265
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ephron-ed6a6346-a2d4-8331-b624-b3f742788012.json",
+        "sha256": "da46e88aac0c7c4a6533a3b70260afd4b7d1405898028eda716cae31fd36412c",
+        "bytes": 2779
+      },
+      "assignment_id": "cd4f941023e84f399d7bb7f3f43294e0",
+      "attempt": "65820b3aa51c4616b46fefbc5a926445",
+      "dispatch_head": "084e75ad1a458ceb817ccbad775f7965caac08cc",
+      "dispatch_push_ci": 48790795915,
+      "publication_commit": "ec080cde8f345250bb1b075f8611e438e9e8cdc7",
+      "publication_push_ci": 48791547524,
+      "worker_terminal": {
+        "id": "ed6a6346-a2d4-8331-b624-b3f742788012",
+        "scheduled_for": "2026-12-11T13:09:56Z",
+        "started_at": "2026-12-11T13:08:16.472393Z",
+        "completed_at": "2026-12-11T13:27:23.929894Z",
+        "recorded_status": "completed",
+        "result_run_id": "ed6a6346-a2d4-8331-b624-b3f742788012",
+        "result_created_at": "2026-12-11T13:27:23.033085Z",
+        "image_calls_reported": 1,
+        "provider_usage": "unavailable"
+      },
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "observed": "An adult man in three-quarter view with visible cheek planes, a high nose bridge and rounded tip, brown eyes and heavy inner brows. High temples and dense brown ringlets frame the forehead. The smoke-blue wrap over an unbleached tunic matches the design. Warm skin washes and fine hatch marks are visible in the face, hair and fabric.",
+      "visual_comparison": "Ephron and Abimelech of Gerar have a close family resemblance in their curls, strong brows, long visible necks and short beards. Ephron has a more exposed ear, a more directly engaged gaze, a narrower lower face silhouette and a lighter, less dense beard. The blue wrap makes separation easier at overview scale. Give priority to the face and gaze when judging whether this is distinct enough for continuity.",
+      "deviations": [
+        "The added close beard obscures the underlying jaw taper. The upper bridge is prominent, but its slight concavity is too subtle to establish as a family marker in this view. The warm washes limit a precise olive-tone reading, and the mantle and crop limit assessment of build and shoulder line."
+      ],
+      "reference_stage": "Adult study (registry profile v1). Genesis 23:8 names Ephron as Zohar’s son, and 23:10 places the Hittite in Abraham’s burial-land negotiation. Adult presentation is consistent with the role. Scripture supplies no numerical age or facial traits.",
+      "owner_review": "pending",
+      "decision": "ready-for-owner-likeness-review"
+    }
+  ],
+  "owner_review": "pending",
+  "verification": "Both full-size PNGs and both labeled keys were visually inspected. Both worker occurrences were terminal with matching result receipts, exact inputs, dispatches, published original bytes and successful exact push CI. Only this review record is included in the publication.",
+  "decision": "ready-for-owner-likeness-review"
+}
