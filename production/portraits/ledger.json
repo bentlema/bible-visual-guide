@@ -759,6 +759,12 @@
         "sha256": "4aaddd26ff6b734856f086f162855af3c427a775d69da9aa5cb937e79a686386",
         "bytes": 2913
       }
+    },
+    "rebekah": {
+      "id": "0e5725a9cc004492bf23f154d825e93c",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "381854504fc8eae3062218259f9a5c30f989b207"
     }
   },
   "retired_zero_call_assignments": {

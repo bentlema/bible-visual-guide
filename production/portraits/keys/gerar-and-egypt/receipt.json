@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "gerar-and-egypt",
+  "source_commit": "381854504fc8eae3062218259f9a5c30f989b207",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "cf4d411c8e0487ae08a8438b6642e49d55067965e0ffdc87d23f8e67fbdaa425",
+    "bytes": 34285
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "d0a1e6336d078fc10c420a558232e23256d8f42a0a05abc3d3161cb9e8bcbd3f",
+      "bytes": 439708,
+      "members": [
+        {
+          "person_id": "abimelech-abraham",
+          "name": "Abimelech of Gerar",
+          "reference": "Genesis 20:2",
+          "worker": "000005",
+          "scheduler_run": "8b232249-3508-832e-a850-d53c99bc7f41",
+          "dispatch": "4ce51e24500b4b888ea4532342b124b6",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/abimelech-abraham/profile_v1",
+          "profile_record_sha256": "5003e8a9d8143db7dbfe10ac4c0ba27e2f5d7f61ce70c9a48fdc461589172937",
+          "prompt": {
+            "path": "production/portraits/prompts/abimelech-abraham-v1.txt",
+            "bytes": 1317,
+            "sha256": "ddd5bfb4ab62de940c53bc2c0e32c35e879ab6440e4a43139bd56bc2e7350ae7"
+          },
+          "original": {
+            "path": "production/portraits/originals/abimelech-abraham.png",
+            "sha256": "df07db3db9b3131581954ac559a7dfd689e80fd4a889fb75ff73f15b503e45a8",
+            "bytes": 3596501
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/abimelech-abraham-8b232249-3508-832e-a850-d53c99bc7f41.json",
+            "sha256": "4aaddd26ff6b734856f086f162855af3c427a775d69da9aa5cb937e79a686386",
+            "bytes": 2913
+          }
+        },
+        {
+          "person_id": "pharaoh-abram",
+          "name": "Pharaoh in Abram's day",
+          "reference": "Genesis 12:15",
+          "worker": "000005",
+          "scheduler_run": "0da76957-41e4-8331-acfc-b9cbae709ab0",
+          "dispatch": "96c3618d43814a8ca129398774e637f5",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/pharaoh-abram/profile_v1",
+          "profile_record_sha256": "cf08540968433652c9def75254de8692c2951de4ea5a6cc85181c1d63dfe4564",
+          "prompt": {
+            "path": "production/portraits/prompts/pharaoh-abram-v1.txt",
+            "bytes": 1366,
+            "sha256": "9207f1d75d66d620f8719bc2990ac1bd86a7a38bf0db5371217ff8a90506a9e4"
+          },
+          "original": {
+            "path": "production/portraits/originals/pharaoh-abram.png",
+            "sha256": "0c0e31ffe65eb945064a9f1bed2ff432ad3fa01adaa9db0c01d8e03c870ffae2",
+            "bytes": 3589893
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/pharaoh-abram-0da76957-41e4-8331-acfc-b9cbae709ab0.json",
+            "sha256": "5063b0740c5a1e8df4785cbfa6b53d4ec72da36bf866f176a51ef6b858db609c",
+            "bytes": 2950
+          }
+        }
+      ]
+    }
+  ]
+}
