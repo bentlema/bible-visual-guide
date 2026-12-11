@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "9a90df1c-73c8-832e-a9af-fe5ae2aa7727",
+  "review_started_at": "2026-12-11T06:33:52.205221Z",
+  "reviewed_at": "2026-12-11T06:37:34Z",
+  "image_generation_calls": 0,
+  "assignment": {
+    "commit": "9b29f681770266d5f6251e3592d57354ebcb2e9f",
+    "push_ci": 48728424725
+  },
+  "packet": {
+    "commit": "55279f230a6c6db3222a137072b733045a7bc326",
+    "push_ci": 48728328847,
+    "source_commit": "342eb5e74a342cc3a873c4024fbf5867926ff725",
+    "source_push_ci": 48727988780,
+    "recipe_path": "production/portraits/keys/nimrod-terah/receipt.json",
+    "recipe_sha256": "d20d41d29c60bf1745bf706b77f91c765e5ac2689255b24e3c6a54e76dcf1f26",
+    "ledger": {
+      "path": "production/portraits/ledger.json",
+      "sha256": "e233e38a686ad9ae97e06e768deb6c27b9229e016e54d7f3b7361ee814a1dd14",
+      "bytes": 7876
+    },
+    "manifest": {
+      "path": "production/portraits/manifest.json",
+      "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+      "bytes": 335154
+    },
+    "manifest_review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    },
+    "key": {
+      "path": "production/portraits/keys/nimrod-terah/key-001.png",
+      "sha256": "cb93272b90e1cdab3167a20e39b207bf644037f80e41fb41bcabdc49e607750a",
+      "bytes": 394664,
+      "width": 660,
+      "height": 430,
+      "pillow": "13.0.0",
+      "panel_boxes_xyxy": [
+        [
+          29,
+          3,
+          300,
+          365
+        ],
+        [
+          359,
+          3,
+          630,
+          365
+        ]
+      ],
+      "label_ink_boxes_xyxy": [
+        [
+          120,
+          372,
+          211,
+          410
+        ],
+        [
+          445,
+          372,
+          545,
+          410
+        ]
+      ],
+      "labels": [
+        [
+          "Nimrod",
+          "Genesis 10:8"
+        ],
+        [
+          "Terah",
+          "Genesis 11:24"
+        ]
+      ],
+      "rebuilt_files_byte_identical": [
+        "README.md",
+        "receipt.json",
+        "key-001.png"
+      ]
+    }
+  },
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "reviewed": [
+      "Genesis 10:8–10",
+      "Genesis 11:23–27",
+      "Genesis 11:31–32"
+    ]
+  },
+  "individuals": [
+    {
+      "pins": {
+        "person_id": "nimrod",
+        "name": "Nimrod",
+        "reference": "Genesis 10:8",
+        "worker": "000004",
+        "scheduler_run": "0c19f922-1bd0-832c-be2e-606b6f530b3f",
+        "dispatch": "641a725268ff4714afd8c775bedc48eb",
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "profile_pointer": "/people/nimrod/profile_v1",
+        "profile_record_sha256": "601b62bf83fac24101f02c835d9b9d92641c1ba4a65a8a1b6c52d6e267b543bb",
+        "prompt": {
+          "path": "production/portraits/prompts/nimrod-v1.txt",
+          "bytes": 1311,
+          "sha256": "f940f312d3f18193bc7fcedf13c10d8212202fcd354fc13d5993a64928bfa5f8"
+        },
+        "original": {
+          "path": "production/portraits/originals/nimrod.png",
+          "sha256": "a415a08567e43cd2301bf04e79386308d11c87942e4c49ecf480f09fb3428a89",
+          "bytes": 3449931
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/nimrod-0c19f922-1bd0-832c-be2e-606b6f530b3f.json",
+          "sha256": "785cf8868cfd417f619d03995b86524b445fd039a185616e514cee24da21d597",
+          "bytes": 2874
+        }
+      },
+      "original_commit": "79e3ea7db1d2ebb78cf806ede68cc061a5e834c0",
+      "original_push_ci": 48727259241,
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "decoded_rgb_sha256": "e64d35d3bf92a10bfb567de6e5814977d552e98267a8de765c8b0ac4622396e2",
+      "attempt": "04a28fde7e834caaa129cb36acb299ce",
+      "dispatch": "641a725268ff4714afd8c775bedc48eb",
+      "dispatch_commit": "899bae747deb4f95ae6886b0490435f6dba171ca",
+      "verified_dispatch_head": "fc1f3cba973f63100073fb8c82f8059476587d2a",
+      "provider_usage": "unavailable",
+      "native_calls_reported": 1,
+      "generation_interval_reported_seconds": 17.626,
+      "worker_terminal": {
+        "id": "0c19f922-1bd0-832c-be2e-606b6f530b3f",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-11T06:05:09Z",
+        "started_at": "2026-12-11T06:04:32.022507Z",
+        "completed_at": "2026-12-11T06:22:07.111480Z",
+        "result_created_at": "2026-12-11T06:22:06.602699Z",
+        "reported_commit_hash_and_dimensions_match": true
+      },
+      "decision": "ready_for_owner_review",
+      "observations": [
+        "Broad forehead and lower face, compact nose with a rounded tip, dark deep-set eyes, compact brown curls and warm deep-brown complexion follow the adult study. The slight chin dimple reads through the close beard. The thick neck and shoulder silhouette suggest a muscular build; arms and reach fall outside the framing. Hair partly obscures the high-temple cue. The visible cheek-to-ear span is broad, but a familial resemblance cannot be established from this pair.",
+        "The smoke-blue woven drape, plain tan tunic, and warm paper follow the request. The blue wrap also has light woven stripes. A close beard and moustache are visible design additions that the profile and prompt leave unspecified. Rich pigment and fine hatching are visible in hair, skin and textile. No hunting action, weapon, royal regalia, lettering, border, halo or second figure appears.",
+        "Genesis 10:8–10 identifies Cush's son, his might and hunting, and the beginning of his kingdom. The body type is an artistic inference. The passage gives neither portrait age nor physical description."
+      ],
+      "owner_review_note": "Ready for Mark to judge the adult likeness. If chosen, record whether the close beard and moustache are part of the continuity design."
+    },
+    {
+      "pins": {
+        "person_id": "terah",
+        "name": "Terah",
+        "reference": "Genesis 11:24",
+        "worker": "000005",
+        "scheduler_run": "d4919ca6-31e0-8326-9693-853623403be6",
+        "dispatch": "73722c7c367243e083cf14c1fbeab8b4",
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "profile_pointer": "/people/terah/profile_v1",
+        "profile_record_sha256": "27dd6dc4a21d5e7e5e6abe88cb40ee5fa0c23f409066e30036e362de4cb8bd6c",
+        "prompt": {
+          "path": "production/portraits/prompts/terah-v1.txt",
+          "bytes": 1219,
+          "sha256": "b21da4a9aa2090028a6a80486e0e3805eef678491ee0deb875763807f682f88a"
+        },
+        "original": {
+          "path": "production/portraits/originals/terah.png",
+          "sha256": "3960c1b17d627dfc66e3f4fd6d44b2ffaa62c3060c0b3eb04919ef207c77f5dd",
+          "bytes": 3626431
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/terah-d4919ca6-31e0-8326-9693-853623403be6.json",
+          "sha256": "df2983ca26619cfde566c422ff59e6797178fd2318b9f362150ef1df5298acdb",
+          "bytes": 2779
+        }
+      },
+      "original_commit": "342eb5e74a342cc3a873c4024fbf5867926ff725",
+      "original_push_ci": 48727988780,
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "decoded_rgb_sha256": "df2866623d5c157b8a2b6e9ab05162d4d7844b2a9333a67693f57fa1dd30649b",
+      "attempt": "cc7c783b092b4a418d5faf160728c50f",
+      "dispatch": "73722c7c367243e083cf14c1fbeab8b4",
+      "dispatch_commit": "fc1f3cba973f63100073fb8c82f8059476587d2a",
+      "verified_dispatch_head": "91149f05a4d6078f14ee98eb334ce17213040e89",
+      "provider_usage": "unavailable",
+      "native_calls_reported": 1,
+      "generation_interval_reported_seconds": 17.978,
+      "worker_terminal": {
+        "id": "d4919ca6-31e0-8326-9693-853623403be6",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-11T06:06:33Z",
+        "started_at": "2026-12-11T06:08:46.069367Z",
+        "completed_at": "2026-12-11T06:27:51.809080Z",
+        "result_created_at": "2026-12-11T06:27:51.186078Z",
+        "reported_commit_hash_and_dimensions_match": true
+      },
+      "decision": "ready_for_owner_review",
+      "observations": [
+        "Pronounced cheekbones, wide brown eyes set beneath heavy inner brows, a high nasal bridge and blunt tip, and sun-browned coloring follow the adult study. Hair falls in larger dark curls and waves around a rounded silhouette. The woven cream tunic and clay-red shoulder cloth match the palette. Shoulder framing suggests breadth, while neck length is hard to assess from this turn and crop.",
+        "The full dark beard with lighter strands and moustache are design additions that the profile and prompt leave unspecified. The beard obscures the requested taper of the jaw. The visible outer ear is rounded, while the attached-lobe cue is inconclusive. A tiny pale point at the visible lobe is ambiguous at full resolution. There is no clear accessory, narrative action, halo, lettering, border or second figure.",
+        "Genesis 11:23–27 identifies Terah as Nahor's son in Serug's line and father of Abram, Nahor and Haran. Genesis 11:26 records seventy in connection with his sons and 11:32 gives 205 at death. The reference image reads as a mature adult study. Its visible age and face are artistic choices and the image is not staged as the birth, migration, or death."
+      ],
+      "owner_review_note": "Ready for Mark to judge the mature adult likeness. If chosen, record the full beard and whether the underlying tapered jaw remains a continuity requirement."
+    }
+  ],
+  "checks": [
+    "Decoded and visually inspected both exact 1086 × 1448 originals at full resolution and the labeled comparison key. Verified the original SHA-256, byte counts, dimensions and decoded RGB hashes against the pinned input and worker publication.",
+    "Reconciled both exact completed worker occurrences and terminal results to immutable worker receipts and successful push CI. Checked the individual JSON pointers and canonical profile record hashes, the exact prompt bytes and image parameters, and matched the saved receipt fields to the prior dispatched ledger entries. The call counts and intervals are reported by the workers. Provider usage is unavailable.",
+    "Rebuilt the complete key directory with the committed compositor and Pillow 13.0.0 from the detached source commit, using a read-only local source-commit guard. The index, recipe and PNG match the published bytes. Both panel rectangles independently match their full originals resized with Lanczos, and both correct identity labels sit below their respective pictures. The index links to the shared registry; the recipe carries the individual JSON pointers.",
+    "Verified the KJV PCE text checksum and read both identity passages in context. The key's verse labels identify the intended people. Both figures are adult reference studies with artist-selected facial, age, costume and complexion details."
+  ],
+  "likeness_comparison": "Both use a right-facing three-quarter view, level off-frame gaze, strong brows, dark curls, and a warm wash. At full size and in the key, Nimrod reads younger and more broad-faced, with small tight curls, a shorter rounder nose and a close beard that exposes the chin shape. Terah's brow furrows and eye creases read older, his nose is more projecting and high-bridged, and his fuller beard and larger curl pattern change the silhouette. The smoke-blue and clay-red wraps reinforce identities already distinguishable by facial structure.",
+  "scope": "Editorial candidate readiness only. Mark's individual likeness decisions remain pending."
+}
