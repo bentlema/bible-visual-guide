@@ -1,0 +1,44 @@
+{
+  "person_id": "rebekahs-mother",
+  "id": "1505b7a8aae3497fa659f907919cead5",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "ec080cde8f345250bb1b075f8611e438e9e8cdc7",
+  "run": "18a3da0d-fa38-8329-8111-658564440317",
+  "claimed_from": "1ff1e4933b80d2d0e06b896542f34114372cdd3a",
+  "reserved_at": "2026-12-11T13:55:24+00:00",
+  "reserved_from": "3df656158893e0c291761c0ac3104a939147a1c0",
+  "attempt": "ddab3b0b3bf4446e842f9fe0e19ec8e5",
+  "prompt": {
+    "path": "production/portraits/prompts/rebekahs-mother-v1.txt",
+    "bytes": 1257,
+    "sha256": "46a5fcba4802a02fff66ce93ee71aaca7623e5ec209cc013e7f2554088ffea93"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "a8b4c38b705f4c338f2fa74bc6026900",
+  "authorized_at": "2026-12-11T13:59:17+00:00",
+  "reserved_head": "7263d5d0fc446387ee8c98dcda2c62c18a4be878",
+  "proof": "a35f6b3e0fb46dcfb14041db5f72656437268b6209bea9c900095bfa63c2e906",
+  "original": {
+    "path": "production/portraits/originals/rebekahs-mother.png",
+    "sha256": "81f53ca80fa57eb3466db7ffafdaf5593d1c621fd9ccfdc7c11980ec383d46b5",
+    "bytes": 3908780
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "3e6ccbbbf5e70382055ba155cadf85d83bf5ae2b",
+  "saved_at": "2026-12-11T14:03:45+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Rebekah's mother. Identity in Genesis 24:28: Mother of Rebekah; receives gifts in 24:53. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: rectangular face, low cheekbones. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: low bridge, broad nostrils. Hair: thick coarse black waves, even hairline. Complexion: sun-browned tan. Build: slight frame, straight shoulders. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
