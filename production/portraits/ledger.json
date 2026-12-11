@@ -125,10 +125,23 @@
     "terah": {
       "id": "4cf01f7536244d049358ba83126a0dac",
       "worker": "000005",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "b9819c168c79f1c60fe75e2932792541fbef1425",
       "run": "d4919ca6-31e0-8326-9693-853623403be6",
-      "claimed_from": "ec85531f604b68dd6429db622ad2bf6007ddd5b0"
+      "claimed_from": "ec85531f604b68dd6429db622ad2bf6007ddd5b0",
+      "reserved_at": "2026-12-11T06:14:38+00:00",
+      "reserved_from": "899bae747deb4f95ae6886b0490435f6dba171ca",
+      "attempt": "cc7c783b092b4a418d5faf160728c50f",
+      "prompt": {
+        "path": "production/portraits/prompts/terah-v1.txt",
+        "bytes": 1219,
+        "sha256": "b21da4a9aa2090028a6a80486e0e3805eef678491ee0deb875763807f682f88a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      }
     }
   }
 }
