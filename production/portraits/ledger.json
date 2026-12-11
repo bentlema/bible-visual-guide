@@ -495,8 +495,10 @@
     "isaac": {
       "id": "292024177f944f61837bd318ad4d0155",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "24014bd6cbdbec7fdea065181a3c9fd5e71959bb"
+      "state": "claimed",
+      "assigned_from": "24014bd6cbdbec7fdea065181a3c9fd5e71959bb",
+      "run": "ff24d992-39bc-832c-a862-b69f73dd4708",
+      "claimed_from": "a884731eaf9587bd06d8528759727063f1ec709b"
     }
   },
   "retired_zero_call_assignments": {
