@@ -1,0 +1,263 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "4d953ae5-b800-832a-b7bd-04101a48058b",
+  "review_started_at": "2026-12-11T16:00:34.375822Z",
+  "reviewed_at": "2026-12-11T16:04:23Z",
+  "image_generation_calls": 0,
+  "candidates": [
+    {
+      "person_id": "esau",
+      "name": "Esau",
+      "reference": "Genesis 25:25",
+      "worker": "000004",
+      "scheduler_run": "089fc6c7-3d7c-832f-869c-873ce0568a6f",
+      "dispatch": "b4e3b439915a4e4da27bc19cf0d291bf",
+      "profile": {
+        "path": "art-direction/characters/esau/v1.json",
+        "bytes": 652,
+        "sha256": "ca44ba15c7f77eb5f33dd097f37835ad665409290689a53332d0666380c1abd8"
+      },
+      "profile_pointer": "",
+      "profile_record_sha256": "4310ad7d08d4a3164897aa80e4e670be57ae22474555a53ee7cb4a97bf2806ce",
+      "prompt": {
+        "path": "production/portraits/prompts/esau-v1.txt",
+        "bytes": 1053,
+        "sha256": "9aab64d1ac10c549694e0fa4a7eb5f955d0dda334093bb070f5a84f0543c4c23"
+      },
+      "original": {
+        "path": "production/portraits/originals/esau.png",
+        "sha256": "0b3d18b8e4ef883f18de2914c26eb704d9ff029012a3c022e938716a98453e95",
+        "bytes": 3597930
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/esau-089fc6c7-3d7c-832f-869c-873ce0568a6f.json",
+        "sha256": "26bda04f3d3afb5e34ccfe1f9a19b9e3bf7384927a4e03b01d2b903a4f5e98e2",
+        "bytes": 2596
+      },
+      "assignment_id": "4e4d48b1fbba4513bdc6ac996e98aeec",
+      "attempt": "f5066cf6f71048bd925b3a07c0056658",
+      "transitions": [
+        {
+          "state": "assigned",
+          "commit": "2691f9be3b699982ef8a6abb77d739546e5e1258",
+          "push_ci": 48804803391
+        },
+        {
+          "state": "claimed",
+          "commit": "95dd38784d7c7986af294b817806395b5748ebc8",
+          "push_ci": 48807709962
+        },
+        {
+          "state": "reserved",
+          "commit": "aaa8bd51e104e5a439702593299aa781d9c6811d",
+          "push_ci": 48808333535
+        },
+        {
+          "state": "dispatched",
+          "commit": "65b2592a3518cd41de218caeb8b56b45f837c0d2",
+          "push_ci": 48808989912
+        },
+        {
+          "state": "saved",
+          "commit": "6d25decd15471658b54ba7334d0ddc48100c8976",
+          "push_ci": 48809714840
+        }
+      ],
+      "worker_terminal": {
+        "id": "089fc6c7-3d7c-832f-869c-873ce0568a6f",
+        "started_at": "2026-12-11T14:52:41.831324Z",
+        "completed_at": "2026-12-11T15:10:12.290590Z",
+        "recorded_status": "completed",
+        "result_run_id": "089fc6c7-3d7c-832f-869c-873ce0568a6f",
+        "result_created_at": "2026-12-11T15:10:12.090635Z",
+        "image_calls_reported": 1
+      },
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "provider_usage": "unavailable",
+      "owner_review": "pending",
+      "decision": "ready-for-owner-likeness-review",
+      "reference_stage": "Adult hunter in Esau v1. Genesis 25:25 identifies the firstborn as red and hairy at birth, Genesis 25:27 identifies the grown Esau as a hunter and man of the field, and Genesis 27:11 retains the hairy/smooth contrast. The exact copper hair and beard color, face geometry, apparent age and clothing are design choices.",
+      "observed": "Adult man in three-quarter view with broad cheek planes, a broad nose at the base, heavy brows over warm amber-brown eyes, a thick neck and a broad upper-body silhouette. Copper-red curls and a full reddish beard frame the face. The russet cloth has a coarse woven edge, and the exposed upper chest shows visible hair. Layered ochre washes and fine hatching are visible in the skin, hair and weave.",
+      "visual_comparison": "Both brothers have heavy dark brows, closely related three-quarter poses and a sideways gaze. Esau has fuller cheeks, a wider nasal base and a thicker neck than Jacob. His heavier beard and copper curls reinforce a distinction already visible in the face.",
+      "deviations": [
+        "The beard gives the lower face a broad silhouette and conceals the anatomical shape of the intended blunt chin.",
+        "The framing excludes the forearms and hands. Visible chest hair supports the overall design, and the intended forearm hair remains unverified.",
+        "The angle makes exact eye spacing difficult to judge. The drape and crop limit assessment of actual chest depth and shoulder breadth."
+      ]
+    },
+    {
+      "person_id": "jacob",
+      "name": "Jacob",
+      "reference": "Genesis 25:26",
+      "worker": "000005",
+      "scheduler_run": "a88530fc-ad28-8321-881a-2a76ef60f883",
+      "dispatch": "c9b7af04893045719ad570768fb6828a",
+      "profile": {
+        "path": "art-direction/characters/jacob/v1.json",
+        "bytes": 693,
+        "sha256": "189e1419e9e009f0f798cc48c412c65f0a8f9465460209da06a69db3b5c573e5"
+      },
+      "profile_pointer": "",
+      "profile_record_sha256": "74a94d4c423d690e558f1028e8022d8025201465f2495d4772a637ca6ac98cd4",
+      "prompt": {
+        "path": "production/portraits/prompts/jacob-v1.txt",
+        "bytes": 1107,
+        "sha256": "867f7e2d364aff74e94d3d8650f379354ed0b23060c9cfeeeb953033ea9190bd"
+      },
+      "original": {
+        "path": "production/portraits/originals/jacob.png",
+        "sha256": "9c555417593a0684554f807bf478cf14d11363b4f569fe8da0c9d43e4711e934",
+        "bytes": 3576169
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jacob-a88530fc-ad28-8321-881a-2a76ef60f883.json",
+        "sha256": "16b8aca59cecb2b941b99efa6d7294252ee5ea472d6494e2bca5ec82ad3a98da",
+        "bytes": 2654
+      },
+      "assignment_id": "862b7d5391ad468d81abdfc5148dd893",
+      "attempt": "e02884d8c1194bdf8e552fea942ec651",
+      "transitions": [
+        {
+          "state": "assigned",
+          "commit": "3a6e8aad88669286597444033605bfb12c7b8a67",
+          "push_ci": 48804963686
+        },
+        {
+          "state": "claimed",
+          "commit": "9422908d0ffbcd69793a223f3698ee7529f4ca08",
+          "push_ci": 48811607756
+        },
+        {
+          "state": "reserved",
+          "commit": "372ab633c307fc41a05677683614724edd94378d",
+          "push_ci": 48812300318
+        },
+        {
+          "state": "dispatched",
+          "commit": "5b875af00a03e51cb6ac7b4d553acddea5f332bb",
+          "push_ci": 48812979838
+        },
+        {
+          "state": "saved",
+          "commit": "09a8dc4fba770a2ccc3888ecbf72839f9c5800a3",
+          "push_ci": 48813777638
+        }
+      ],
+      "worker_terminal": {
+        "id": "a88530fc-ad28-8321-881a-2a76ef60f883",
+        "started_at": "2026-12-11T15:13:10.891676Z",
+        "completed_at": "2026-12-11T15:31:04.164580Z",
+        "recorded_status": "completed",
+        "result_run_id": "a88530fc-ad28-8321-881a-2a76ef60f883",
+        "result_created_at": "2026-12-11T15:31:03.736992Z",
+        "image_calls_reported": 1
+      },
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1080,
+        "height": 1456
+      },
+      "provider_usage": "unavailable",
+      "owner_review": "pending",
+      "decision": "ready-for-owner-likeness-review",
+      "reference_stage": "Adult in Jacob v1, including the stage used for his journey toward Haran. Genesis 25:26 identifies the younger twin, Genesis 25:27 describes him after the twins grew up, Genesis 27:11 records his description of himself as smooth, and Genesis 28:10 identifies the journey. The profile specifies adult proportions and leaves apparent age open.",
+      "observed": "Adult man in three-quarter view with a long, tapering face, a narrower nose, long dark brows and a watchful gaze through narrower eye openings. Dark side-swept waves frame the forehead. A close dark beard suggests the jaw contour. The neckline shows a plain flax-colored tunic and indigo fabric draped from one shoulder. Warm skin washes, fine fabric marks and quiet paper texture fit the reference series.",
+      "visual_comparison": "Jacob shares Esau's strong brows and slightly turned pose. His narrower nose, longer cheek-to-jaw line, more tapered lower face and slimmer visible neck distinguish him even when the indigo drape and hair color are set aside.",
+      "deviations": [
+        "The short beard obscures the proposed subtle chin dimple, and the fine ridge in the nose is difficult to establish from the angle and highlight.",
+        "The short beard is a profile choice. The hands are outside the frame, so their smoothness cannot be checked against the design.",
+        "Indigo is visible over the shoulder. The crop prevents verifying a tied sash or the complete shoulder line."
+      ]
+    }
+  ],
+  "verified_live_head": "032c9e8f0051bdf759479d50ff36a79bd36fd42e",
+  "assignment": {
+    "path": "production/portraits/keys/esau-jacob/reviewer-assignment.md",
+    "bytes": 491,
+    "sha256": "7920608b3f101ca8632d4e1caab2d5876bb4f101ed79509e6eeb1fa446a139d7",
+    "commit": "34030a715e16b8d41ef24888a4ec3a143b813357",
+    "push_ci": 48818103333
+  },
+  "source_commit": "09a8dc4fba770a2ccc3888ecbf72839f9c5800a3",
+  "source_push_ci": 48813777638,
+  "inputs": {
+    "ledger": {
+      "path": "production/portraits/ledger.json",
+      "sha256": "1321fd435a1d226da8537c36e053963356800c46bf6e012121d734dbaceb229e",
+      "bytes": 45196
+    },
+    "manifest": {
+      "path": "production/portraits/manifest.json",
+      "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+      "bytes": 335154
+    },
+    "review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    }
+  },
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "key_reproduction": [
+    {
+      "path": "production/portraits/keys/esau-jacob/full-resolution.jpg",
+      "bytes": 2053808,
+      "sha256": "dc8139a94d372ba76c200c05a755f765490e0ac9d27bf5c0bd4a7b8d3936f4e9",
+      "width": 2236,
+      "height": 1604,
+      "recipe": {
+        "path": "production/portraits/keys/esau-jacob/compose-detail.py",
+        "bytes": 1360,
+        "sha256": "7d2cdcfcbf1f9be8a9c8e408bc8401c8950c95f9dad83c14787a2d9ccd6836a1"
+      },
+      "unscaled_original_panels_matching_before_jpeg": 2
+    },
+    {
+      "path": "production/portraits/keys/esau-jacob/key-001.png",
+      "bytes": 404283,
+      "sha256": "ac7251e99fb422ab55ab61dc395999d33bce7fbfa0e27f8ae6248ed07458ad57",
+      "width": 660,
+      "height": 430,
+      "receipt": {
+        "path": "production/portraits/keys/esau-jacob/receipt.json",
+        "bytes": 3464,
+        "sha256": "5e4e266e46f7b1f049a12d8d6b2f49bf6e9bb746daae227984f75529fdc2949f"
+      },
+      "full_image_tiles_matching_pixel_for_pixel": 2
+    },
+    {
+      "path": "production/portraits/keys/overview-36/key.jpg",
+      "bytes": 2469473,
+      "sha256": "4aee59be469d58857e63f52541d5c5c739d909451c363d94bfcd18cc4f498b31",
+      "width": 1980,
+      "height": 2580,
+      "members": {
+        "path": "production/portraits/keys/overview-36/members.json",
+        "bytes": 34344,
+        "sha256": "96dac47ad124739cc23b85cf6d93d90220d8c16903a5af42005ca9fb4bb59d8d"
+      },
+      "ordered_originals_verified": 36,
+      "prior_order_unchanged_through_panel": 34,
+      "final_verified_panels": {
+        "35": "esau",
+        "36": "jacob"
+      },
+      "encoding": "Pillow JPEG quality 93, subsampling 0"
+    }
+  ],
+  "pillow": "13.0.0",
+  "owner_review": "pending",
+  "decision": "ready-for-owner-likeness-review",
+  "verification": "Inspected both original PNGs at full resolution and inspected the comparison and final labeled master panels. Exact worker occurrences, exact resolved profiles, dispatched prompt bytes and parameters, receipts, original fingerprints and push CI passed. Reproduced the full-resolution JPEG, lossless PNG key and 36-person JPEG master byte for byte from pinned originals. Review readiness is recorded per likeness. Mark owns each final likeness decision."
+}
