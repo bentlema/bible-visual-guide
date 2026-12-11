@@ -1,0 +1,156 @@
+{
+  "source_commit": "d506b40d9f91e751c6d5e2fd7473ddd2fb6af99e",
+  "recipe": {
+    "path": "production/portraits/keys/genesis-12-ruler-and-patriarch/receipt.json",
+    "bytes": 3597,
+    "sha256": "876743342069c5d72a8f9bedf44845cef0b32ad820af3a58ff3bccb668499bef"
+  },
+  "key": {
+    "path": "production/portraits/keys/genesis-12-ruler-and-patriarch/key-001.png",
+    "bytes": 432266,
+    "sha256": "a01c88ea4555552e5e8f3dcd1a363888ae73594109fa776d8b31fdc0b22d6cd1",
+    "width": 660,
+    "height": 430,
+    "pillow": "13.0.0"
+  },
+  "rebuilt_files_byte_identical": [
+    "README.md",
+    "receipt.json",
+    "key-001.png"
+  ],
+  "inputs": {
+    "ledger": {
+      "path": "production/portraits/ledger.json",
+      "sha256": "a132c3b7c0de403c0b89f8edc02441eb4116e413291f71af28d4a22a99bc2d94",
+      "bytes": 15362
+    },
+    "manifest": {
+      "path": "production/portraits/manifest.json",
+      "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+      "bytes": 335154
+    },
+    "review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    }
+  },
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "11575dd5-b4b8-832b-b8ba-a3b55b8f767c",
+  "review_started_at": "2026-12-11T07:45:58.734510Z",
+  "reviewed_at": "2026-12-11T07:48:51+00:00",
+  "image_generation_calls": 0,
+  "assignment": {
+    "commit": "6cda9d057da39bde875bd9e892b9f6a1c9016d73",
+    "path": "production/portraits/keys/genesis-12-ruler-and-patriarch/reviewer-assignment.md",
+    "push_ci": 48738600906
+  },
+  "publication_base": "f332b9c42f8f8caf2d8e18b6e0a7a14faa138440",
+  "source_push_ci": 48738507542,
+  "verification": "Fully decoded both PNG originals with Pillow 13.0.0. Matched each exact prompt, full profile file, canonical pointed profile record, original, and worker receipt to the pinned hashes. Rebuilt the key, index and recipe with the unchanged compositor at the pinned historical source, after checking its ancestry. All three files matched the assignment commit byte for byte.",
+  "visual_comparison": "Both portraits use a similar rightward three-quarter turn, warm skin tones, heavy brows and prominent nose bridges. Pharaoh's smooth cheeks, exposed angular jaw and solid black waves distinguish the face from Abraham's lined forehead, silver temples and full gray-streaked beard even when the garments are ignored. Their different regalia, wraps and palettes reinforce the distinction.",
+  "candidates": [
+    {
+      "person_id": "pharaoh-abram",
+      "name": "Pharaoh in Abram's day",
+      "reference": "Genesis 12:15",
+      "worker": "000005",
+      "scheduler_run": "0da76957-41e4-8331-acfc-b9cbae709ab0",
+      "dispatch": "96c3618d43814a8ca129398774e637f5",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/pharaoh-abram/profile_v1",
+      "profile_record_sha256": "cf08540968433652c9def75254de8692c2951de4ea5a6cc85181c1d63dfe4564",
+      "prompt": {
+        "path": "production/portraits/prompts/pharaoh-abram-v1.txt",
+        "bytes": 1366,
+        "sha256": "9207f1d75d66d620f8719bc2990ac1bd86a7a38bf0db5371217ff8a90506a9e4"
+      },
+      "original": {
+        "path": "production/portraits/originals/pharaoh-abram.png",
+        "sha256": "0c0e31ffe65eb945064a9f1bed2ff432ad3fa01adaa9db0c01d8e03c870ffae2",
+        "bytes": 3589893
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-abram-0da76957-41e4-8331-acfc-b9cbae709ab0.json",
+        "sha256": "5063b0740c5a1e8df4785cbfa6b53d4ec72da36bf866f176a51ef6b858db609c",
+        "bytes": 2950
+      },
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1199,
+        "height": 1312
+      },
+      "publication_commit": "525e7bf7768ab427d748f8977e3374ca8b7e7b01",
+      "publication_push_ci": 48737669436,
+      "worker_terminal": {
+        "id": "0da76957-41e4-8331-acfc-b9cbae709ab0",
+        "recorded_status": "completed",
+        "completed_at": "2026-12-11T07:39:28.851631Z",
+        "result_created_at": "2026-12-11T07:39:27.767018Z",
+        "source": "Matching worker terminal result and checked-in saved receipt",
+        "image_calls": 1,
+        "generation_seconds": 27.4,
+        "corroboration": "The terminal result independently identifies the same original SHA-256, byte count, decoded dimensions, publication commit and successful push CI. The saved receipt matches the ledger assignment and dispatch and embeds the exact UTF-8 prompt and transparent_background false."
+      },
+      "observed": "Young adult-looking clean-shaven face, dark deeply set eyes, heavy near-straight brows, high nose bridge with a rounded blunt tip and thick black waves below a visible, fairly even hairline. The warm tan face and long neck sit above softly sloping, linen-draped shoulders. Folded cream linen, a blue and cream striped headcloth, and richly colored washes and fine linework are visible. The composition is a single vertical three-quarter bust with a quiet ochre and blue background.",
+      "deviations": [
+        "The pronounced lower jaw has a squarer corner and flatter chin line than the compact oval face and rounded chin described in the profile.",
+        "The gold cobra ornament and striped royal headcloth add specificity beyond the profile. The broad collar is present and more ornate than the requested simple collar, with blue, red and gold bands. These are design choices; Genesis 12:15 supplies the royal role, with no numerical age, dynasty or face and dress details. The bust does not establish height."
+      ],
+      "decision": "ready-for-owner-likeness-review",
+      "owner_review": "pending"
+    }
+  ],
+  "comparison": {
+    "person_id": "abraham",
+    "name": "Abraham",
+    "reference": "Genesis 11:26",
+    "worker": "000004",
+    "scheduler_run": "a1e5057e-5fd8-832d-8f06-bbd28b2c723e",
+    "dispatch": "6734d76133f6488da4c9d3852ad46111",
+    "profile": {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    },
+    "profile_pointer": "",
+    "profile_record_sha256": "6e20f6bab7ef292cf2f81d94440e43c2c2bff0f7ca775bd28ff323ecbc705c8f",
+    "prompt": {
+      "path": "production/portraits/prompts/abraham-v1.txt",
+      "bytes": 1072,
+      "sha256": "c4249615c82c130ee2bad905b21fe7d4ceb4b3ca2ac389a466f11c137da79618"
+    },
+    "original": {
+      "path": "production/portraits/originals/abraham.png",
+      "sha256": "93267cb0de703d14b6f526735df0da8e80fcf57e73da9e0add8c4d93bbbe941f",
+      "bytes": 3411109
+    },
+    "receipt": {
+      "path": "production/portraits/receipts/abraham-a1e5057e-5fd8-832d-8f06-bbd28b2c723e.json",
+      "sha256": "e2ba90ec6b4fc72648b27fccd86ba90c612ffec838039e1cc2e498f884a7ca10",
+      "bytes": 2628
+    },
+    "decoded_image": {
+      "mime_type": "image/png",
+      "width": 1086,
+      "height": 1448
+    },
+    "role": "Previously reviewed comparison only",
+    "prior_review": "production/portraits/reviews/5d59db7e-6d5c-8330-9c96-717bc96732a0.json"
+  },
+  "decision": "ready-for-owner-likeness-review",
+  "owner_review": "pending",
+  "disposition": "The differences from the profile are visible and documented. The likeness is distinct enough to present to Mark for an individual decision. Only Mark approves final likenesses."
+}
