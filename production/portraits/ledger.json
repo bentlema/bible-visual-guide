@@ -555,10 +555,23 @@
     "lots-elder-daughter": {
       "id": "fcb7cf9200024dadbf826505addc2964",
       "worker": "000004",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "0791b7e3cdf53d6ae430efe7ea358e6e5a24ccf1",
       "run": "0d821720-5688-832f-9fb2-c8f877a0383a",
-      "claimed_from": "c7054200fa4e9f505a7e2ba98af62ca91b4ef58f"
+      "claimed_from": "c7054200fa4e9f505a7e2ba98af62ca91b4ef58f",
+      "reserved_at": "2026-12-11T09:56:39+00:00",
+      "reserved_from": "0cb5dfb822c10572fd5f3d4dd4b80330686cc224",
+      "attempt": "ddfd5f98159f4850b893faa21407920e",
+      "prompt": {
+        "path": "production/portraits/prompts/lots-elder-daughter-v1.txt",
+        "bytes": 1406,
+        "sha256": "fe98b041167d7cab381ccb8902701c45bcd7cafe29815e85087d0e8fbc458ed0"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      }
     }
   },
   "retired_zero_call_assignments": {
