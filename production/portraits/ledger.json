@@ -931,6 +931,12 @@
         "sha256": "2a7fee7ffd1f76c33a811d1e770a8e9d07aed71177ac2736244a8d0725293c20",
         "bytes": 2626
       }
+    },
+    "esau": {
+      "id": "4e4d48b1fbba4513bdc6ac996e98aeec",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "557ecb726df2631a1bb1fa9e82b1c2ada575ed24"
     }
   },
   "retired_zero_call_assignments": {
