@@ -935,7 +935,7 @@
     "esau": {
       "id": "4e4d48b1fbba4513bdc6ac996e98aeec",
       "worker": "000004",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "557ecb726df2631a1bb1fa9e82b1c2ada575ed24",
       "run": "089fc6c7-3d7c-832f-869c-873ce0568a6f",
       "claimed_from": "2733debd0eb65f07a68da7d4078cd16bb1586bdc",
@@ -951,7 +951,11 @@
         "path": "art-direction/characters/esau/v1.json",
         "bytes": 652,
         "sha256": "ca44ba15c7f77eb5f33dd097f37835ad665409290689a53332d0666380c1abd8"
-      }
+      },
+      "dispatch": "b4e3b439915a4e4da27bc19cf0d291bf",
+      "authorized_at": "2026-12-11T15:02:28+00:00",
+      "reserved_head": "aaa8bd51e104e5a439702593299aa781d9c6811d",
+      "proof": "4d17759907e4b3f08819b465dd07cf7baee1d47f95ed89b20cc5f2df3d74af86"
     },
     "jacob": {
       "id": "862b7d5391ad468d81abdfc5148dd893",
