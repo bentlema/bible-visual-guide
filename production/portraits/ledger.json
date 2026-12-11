@@ -397,6 +397,12 @@
         "sha256": "bd1a4f34a04a623a29588ea2ef7da2de19b2b98a1e9effeeeb94228b783b78f3",
         "bytes": 2784
       }
+    },
+    "melchizedek": {
+      "id": "0a9adf13ada54691a996adcc4403cd7e",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "88b7dfe983fe1efe7995307f33fe14201e051069"
     }
   },
   "retired_zero_call_assignments": {
