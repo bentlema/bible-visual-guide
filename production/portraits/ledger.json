@@ -100,8 +100,10 @@
     "nimrod": {
       "id": "71bd9ae8a3a8467ca88676bc1c7c66c0",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "b4c32a1e586ae06fc387673c1bd796c999292abd"
+      "state": "claimed",
+      "assigned_from": "b4c32a1e586ae06fc387673c1bd796c999292abd",
+      "run": "0c19f922-1bd0-832c-be2e-606b6f530b3f",
+      "claimed_from": "a71f1c087d9ace35badbd444983ca4c8c1891058"
     },
     "terah": {
       "id": "4cf01f7536244d049358ba83126a0dac",
