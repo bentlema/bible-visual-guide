@@ -2,6 +2,12 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
+<!-- issue18-runtime -->
+## Current dispatch status • December 10, 22:10 MST
+
+Published registry, manifest and reviewer instructions at [a1dd3aa](https://github.com/bentlema/bible-visual-guide/commit/a1dd3aa2fb0903631081a9c5b615b1dd17d17d12). The full candidate tree matched GitHub on independent fetch. All 51 local tests and [exact-head push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48718218652) passed. The preceding [asset and adapter CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48717374067) also passed. Existing Reviewer 000006 has one fresh occurrence scheduled for 22:11:16 MST, with its exact assignment prompt, new-chat mode, model and reasoning settings read back. Its previous matched terminal result still belonged to 2e506d85-9be0-8324-a859-41d41e247147 at scheduling. Await the fresh result and actual receipt. Both worker slots are terminal without later occurrences. Zero new portrait calls or ledger reservations.
+<!-- end-issue18-runtime -->
+
 ## Issue 18 • Genesis and Exodus reference candidates
 
 December 10, 22:01 MST. The [recovery commit](https://github.com/bentlema/bible-visual-guide/commit/8099c81d26ce2d3a2bacac3f3645244f1fde9468) contains 32 historical PNGs and two deterministically composited keys. A full independent checkout matched all 32 to source bytes, both keys rebuilt byte-for-byte, and a second reviewer checked all 14 portrait panels against resized original pixels. [Individual images, names and source links](../art-direction/reference-recovery/README.md) · [Verification](../art-direction/reference-recovery/independent-verification.md). Exact historical native prompt bytes could not be recovered; retained earlier draft prompts are labeled. Two early generic historical files remain inaccessible. The eight Flood-era decisions are preserved under their original hashes. Mark can review the six revised early Genesis individuals. The two specifically requested standalone revisions are pending.
