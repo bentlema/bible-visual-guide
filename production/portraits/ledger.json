@@ -634,10 +634,23 @@
     "lots-younger-daughter": {
       "id": "9e786292f79948de90097cfadb035fe3",
       "worker": "000005",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "7e535393848693e4fda8218914fd4a2464487dee",
       "run": "e1ef93d6-f1dc-832a-9ddc-11201f811bb5",
-      "claimed_from": "61612d0aa7679aa17a2a3904eb8fce779621c980"
+      "claimed_from": "61612d0aa7679aa17a2a3904eb8fce779621c980",
+      "reserved_at": "2026-12-11T10:43:00+00:00",
+      "reserved_from": "8e81e2aa3d685d3827dd3ee66df736d1d9b9019d",
+      "attempt": "4b8f6c2edd3548fb973022da80beb33b",
+      "prompt": {
+        "path": "production/portraits/prompts/lots-younger-daughter-v1.txt",
+        "bytes": 1373,
+        "sha256": "f6a4603d89227c86ec028110ef69b5d8a8162826511bc3e8bbf9698b32b0dcd9"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      }
     },
     "lots-wife": {
       "id": "bc0526099884489f82da538c3fe279eb",
