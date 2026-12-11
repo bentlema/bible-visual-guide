@@ -229,10 +229,23 @@
     "lot": {
       "id": "f5a4910df9c54fc9aafc17c342daaa0e",
       "worker": "000005",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "9b29f681770266d5f6251e3592d57354ebcb2e9f",
       "run": "d3d3795b-8c18-8331-b9db-a2a3ed74235e",
-      "claimed_from": "0919f325fd14fd023978e9c350fe78d4441e2aa5"
+      "claimed_from": "0919f325fd14fd023978e9c350fe78d4441e2aa5",
+      "reserved_at": "2026-12-11T06:51:18+00:00",
+      "reserved_from": "e74f783821ddd46b413d6b95352a75c4438d4dee",
+      "attempt": "9ff60dadef4e460e8ffc2294876d6fc6",
+      "prompt": {
+        "path": "production/portraits/prompts/lot-v1.txt",
+        "bytes": 1017,
+        "sha256": "d44a71592094b1433006762ae29f4b0e6914781a9153e39b3953bddc4b85cbc3"
+      },
+      "profile": {
+        "path": "art-direction/characters/lot/v1.json",
+        "bytes": 726,
+        "sha256": "ca0c2329a1dcfe46556d0182c0d982564076bc120afe909109a3da7e2b63c3c6"
+      }
     },
     "sarah": {
       "id": "a934accae9d9420781efb61949bfa361",
