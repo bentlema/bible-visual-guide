@@ -4,6 +4,41 @@
 
 <!-- issue18-runtime -->
 
+## December 11 · Leah and Ahuzzath published; Esau and Jacob ready for Mark
+
+Worker A published Ahuzzath in occurrence `3862e143-e1b4-8321-9aa0-417b558a4169` ([push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48824701241)). Worker B published Leah in occurrence `b3c14f14-6468-832c-b532-8450fef0e5a7` ([push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48827947300)). Each terminal result reports one native call. Source main was `f202750267840dc91be620ef9ad909e4d5cb5fc4`. The coordinator checked the PCE checksum, recompiled the finite manifest, verified 38 original fingerprints, matched 24 worker receipts and reproduced the prior master byte for byte. [Full-resolution comparison](../production/portraits/keys/ahuzzath-leah/full-resolution.jpg) · [38-person master](../production/portraits/keys/overview-38/key.jpg) · [Originals, exact inputs and receipts](../production/portraits/keys/ahuzzath-leah/README.md).
+
+| Scope | Verified count |
+| --- | ---: |
+| Chapters / verses inventoried | 90 / 2,746 |
+| Registry records / individual candidates | 421 / 387 |
+| Proposed profiles, including 22 unresolved identifications | 409 |
+| Finite manifest | 373 |
+| Published individual portraits on main | 38 (14 recovered and 24 worker originals) |
+| Independently reviewed and approved by Mark on main | 34 |
+| Independently reviewed and awaiting Mark | 2 (Esau and Jacob) |
+| Published on main, awaiting independent review | 2 (Ahuzzath and Leah) |
+| Unspent first attempts | 348 |
+
+[Esau and Jacob’s independent review](../production/portraits/reviews/4d953ae5-b800-832a-b7bd-04101a48058b.json) verified both portrait receipts and their comparison keys. [Passing CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48820852084). Revised Seth and Enos and all eight ark occupants are in the 34 approved portraits on main. The 14 historical recovered portraits lack exact native prompt bytes.
+
+**Isaac** is the 39th distinct person with an exact published original across main and the recovery branch. Mark approved the supplied PNG. The coordinator decoded the 1,086 × 1,448 original and matched 3,652,784 bytes and SHA-256 `d14e6caac11842b9a22aa19d31d7cced7c53c9f07d2a28206ac7b01de0745630` at PR head `1222b451f1ba7f3029e325ed5a7768eb524821f4`. [Owner evidence](https://github.com/bentlema/bible-visual-guide/issues/18#issuecomment-7626578343) · [Draft PR #19](https://github.com/bentlema/bible-visual-guide/pull/19). Preserve the historical spent HTTP 400 dispatch and keep the owner's separate original identifiable. Following independent review, complete the guarded recovery transaction and verify family and master keys against the original before counting Isaac on main. No image call or owner upload is needed.
+
+**Jacob’s family.** The registry and finite manifest include his twelve named sons and Dinah. All thirteen have proposed profiles and pinned prompts and await first originals. The requested cumulative family trees are tracked in [issue #20](https://github.com/bentlema/bible-visual-guide/issues/20). The finite narrative release remains held; the live narrative queue is disabled. Seven open PR heads (#2, #9, #11, #13, #16, #17, #19) had successful workflow results at reconciliation.
+
+### Confirmed assignments and next action
+
+On December 11 at 10:07 MST, the coordinator re-read all four existing slots after each scheduling change. The fresh-chat settings, models, reasoning settings and previous occurrences were preserved. Each new assignment is a single scheduled occurrence. The reported times below are scheduled starts.
+
+| Slot | Mountain time | Published work |
+| --- | --- | --- |
+| Reviewer 000006 | 10:15 | [Ahuzzath, Leah and separate Isaac PR review](../production/portraits/keys/ahuzzath-leah/reviewer-assignment.md), commit 0d4e8564ca0c423f2388992e036e503a18b5e0ba, [passing push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48831818067). |
+| Worker 000004 | 10:19 | Rachel, assignment 0cf393819bb84f3092f26284b005a6bc at [09b96f1](https://github.com/bentlema/bible-visual-guide/commit/09b96f162fc8f6bf41500696a2225238278a1719), [passing push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48831883314). |
+| Worker 000005 | 10:35 | Irad, assignment 0a25baf606c64ef9aca75d63f662f695 at [7f7dbb8](https://github.com/bentlema/bible-visual-guide/commit/7f7dbb83ada4cea67650eaf906d9b0ea33306a2c), [passing push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48831945051). |
+| Coordinator 000003 | 11:10 | Reconcile actual fresh occurrences, reviewer findings and exact published results. Integrate Isaac with guarded recovery after review, refresh keys and continue eligible first attempts on terminal slots. |
+
+At ledger head 7f7dbb83ada4cea67650eaf906d9b0ea33306a2c, Rachel and Irad are assigned and still included in the 348 unspent attempts. Review the exact Esau and Jacob versions with Mark independently of upcoming work.
+
 ## December 11 · Esau and Jacob published, four more likeness approvals recorded
 
 Mark approved the four portraits in panels 31–34 of the previous overview. [Owner’s decision](https://github.com/bentlema/bible-visual-guide/issues/18#issuecomment-7625847576) · [Exact versions and original hashes](../production/portraits/keys/overview-34/owner-decisions-four.json). Independent reviews cover all four: [Rebekah and Ephron](../production/portraits/reviews/e82dbfb6-7068-832b-b10e-50b2782539e7.json) and [Rebekah’s mother and Laban](../production/portraits/reviews/c31487f3-040c-8321-a7cb-8fed8e8ee1e4.json).
