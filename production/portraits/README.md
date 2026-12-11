@@ -1,22 +1,22 @@
 # Genesis and Exodus character-reference candidates
 
-[Issue 18](https://github.com/bentlema/bible-visual-guide/issues/18) authorizes one missing individual candidate per reconciled person, including the two requested revisions. The [manifest](manifest.json) lists 371 proposed requests. This document records the input census. Actual calls and publications belong in worker receipts.
+[Issue 18](https://github.com/bentlema/bible-visual-guide/issues/18) authorizes one missing individual candidate per reconciled person, including the two requested revisions. The [manifest](manifest.json) lists 373 proposed requests. This document records the input census. Actual calls and publications belong in worker receipts.
 
 | Input census | Genesis | Additional in Exodus | Combined |
 | --- | ---: | ---: | ---: |
 | Chapters inventoried | 50 | 40 | 90 |
 | Verses covered by the book audits | 1,533 | 1,213 | 2,746 |
 | Registry entries after cross-book deduplication | 367 | 54 | 421 |
-| Individuated entries eligible by identity | 333 | 52 | 385 |
-| Other entries with a proposed profile and an unresolved identification | 22 | 2 | 24 |
+| Individuated entries eligible by identity | 335 | 52 | 387 |
+| Other entries with a proposed profile and an unresolved identification | 20 | 2 | 22 |
 | Collective-or-person queries without an individual design | 12 | 0 | 12 |
 | Individualized written profile records, including unresolved identifications | 355 | 54 | 409 |
 | Existing revised individual candidates excluded from generation | 14 | 0 | 14 |
-| Individuated entries with a proposed request | 319 | 52 | 371 |
+| Individuated entries with a proposed request | 321 | 52 | 373 |
 
 The Exodus registry also contains 29 pointers to people already counted in Genesis. The 421 are registry records, including queries and possible aliases. No total of historically distinct persons is claimed for the unresolved cases. Book notes record additional unenumerated groups and ambiguous roles that do not justify separate records or portraits.
 
-The 371 entries consist of two requested revised individual originals and 369 first-candidate requests. The first two entries pin [Seth’s proposed prompt](../../art-direction/character-priority/prompts/seth-revised-v1.txt) and [Enos’s proposed prompt](../../art-direction/character-priority/prompts/enos-revised-v1.txt). The next 24 prioritize identifiable people from the [100-scene cast audit](../../art-direction/character-registry/cast-audit.md). The remainder follow the order of their earliest cited appearance in Genesis and then Exodus. Scene cast gaps, including uncertain names or disputed wife identities, stay visible in the audit and [exclusions](exclusions.json). The proposed personnel order makes no change to the narrative queue.
+The 373 entries consist of two requested revised individual originals and 371 first-candidate requests. Rachel’s midwife (Genesis 35:16–19) and Tamar’s midwife (Genesis 38:27–30) each have a separate request keyed to the person attended and the recorded birth. The first two entries pin [Seth’s proposed prompt](../../art-direction/character-priority/prompts/seth-revised-v1.txt) and [Enos’s proposed prompt](../../art-direction/character-priority/prompts/enos-revised-v1.txt). The next 24 prioritize identifiable people from the [100-scene cast audit](../../art-direction/character-registry/cast-audit.md). The remainder follow the order of their earliest cited appearance in Genesis and then Exodus. Scene cast gaps, including uncertain names or disputed wife identities, stay visible in the audit and [exclusions](exclusions.json). The proposed personnel order makes no change to the narrative queue.
 
 ## Reviewing one person
 

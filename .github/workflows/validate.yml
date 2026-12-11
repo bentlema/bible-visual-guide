@@ -14,6 +14,8 @@ jobs:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4, pinned during setup
         with:
           fetch-depth: 0
+      - name: Install portrait image decoders
+        run: python3 -m pip install --only-binary=:all: -r requirements-portraits.txt
       - name: Test queue transitions and recovery
         run: python3 -m unittest discover -s tests -v
       - name: Validate scene queue

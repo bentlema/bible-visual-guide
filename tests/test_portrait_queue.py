@@ -1,10 +1,15 @@
 """Exercise issue 18 with isolated fixtures; no live queues, scheduled tasks, or native calls."""
 import importlib.util
+import io
+import struct
+import zlib
 import json
 from pathlib import Path
 import subprocess
 import tempfile
 import unittest
+
+from PIL import Image
 
 from test_queue import png
 
@@ -123,6 +128,53 @@ class PortraitQueueTests(unittest.TestCase):
             self.ledger.assign("seth", "000005")
         with self.assertRaises(q.QueueError):
             self.op("record", dispatch=dispatch, original=original)
+
+    def check_unreadable_original(self, data, extension):
+        self.assign()
+        self.op("claim")
+        self.op("begin")
+        dispatch = self.op("authorize")["dispatch"]
+        self.op("verify-dispatch", dispatch=dispatch)
+        source = self.tmp / "staged" / ("returned." + extension)
+        source.write_bytes(data)
+        self.assertGreater(q.image_info(source)["width"], 0)
+        initial_ledger = (self.root / module.LEDGER).read_bytes()
+        with self.assertRaisesRegex(q.QueueError, "Undecodable portrait original"):
+            self.op("record", dispatch=dispatch, original=source)
+        self.assertEqual(source.read_bytes(), data)
+        self.assertEqual((self.root / module.LEDGER).read_bytes(), initial_ledger)
+        self.assertFalse((self.root / module.BASE / "receipts").exists())
+        self.assertFalse((self.root / module.BASE / "originals").exists())
+        with self.assertRaises(q.QueueError):
+            self.op("verify-dispatch", dispatch=dispatch)
+
+    def test_rejects_crc_valid_png_with_undecodable_pixels(self):
+        template = png()
+        start = template.index(b"IDAT") - 4
+        length = struct.unpack(">I", template[start:start + 4])[0]
+        body = b"IDAT" + b"invalid compressed pixels"
+        chunk = struct.pack(">I", len(body) - 4) + body + struct.pack(">I", zlib.crc32(body))
+        self.check_unreadable_original(template[:start] + chunk + template[start + 12 + length:], "png")
+
+    def test_rejects_framed_jpeg_with_undecodable_pixels(self):
+        encoded = io.BytesIO()
+        Image.new("RGB", (8, 8), (1, 2, 3)).save(encoded, "JPEG")
+        template = encoded.getvalue()
+        # Keep SOI, frame dimensions, scan, and EOI but remove the quantization tables.
+        broken = template[:template.index(b"\xff\xdb")] + template[template.index(b"\xff\xc0"):]
+        self.check_unreadable_original(broken, "jpg")
+
+    def test_valid_jpeg_original_is_preserved_exactly(self):
+        self.assign()
+        self.op("claim")
+        self.op("begin")
+        dispatch = self.op("authorize")["dispatch"]
+        self.op("verify-dispatch", dispatch=dispatch)
+        source = self.tmp / "staged" / "result.jpg"
+        Image.new("RGB", (8, 5)).save(source, "JPEG")
+        row = self.op("record", dispatch=dispatch, original=source)
+        self.assertEqual((self.root / row["original"]["path"]).read_bytes(), source.read_bytes())
+        self.assertEqual(row["image"], {"mime_type": "image/jpeg", "width": 8, "height": 5})
 
     def test_task_identity_preflight_and_new_day(self):
         self.assign()

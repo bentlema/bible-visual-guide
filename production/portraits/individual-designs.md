@@ -190,6 +190,7 @@ Each row links the written design and the exact proposed request for one permitt
 | Jacob's third drover | Genesis 32:19 | [Profile](../../art-direction/character-registry/genesis-v1.json#L5565) | [Prompt](prompts/jacobs-third-drover-v1.txt) |
 | Hamor | Genesis 33:19 | [Profile](../../art-direction/character-registry/genesis-v1.json#L5590) | [Prompt](prompts/hamor-v1.txt) |
 | Shechem | Genesis 33:19 | [Profile](../../art-direction/character-registry/genesis-v1.json#L5615) | [Prompt](prompts/shechem-v1.txt) |
+| Rachel's midwife | Genesis 35:17 | [Profile](../../art-direction/character-registry/genesis-v1.json#L5640) | [Prompt](prompts/rachels-midwife-v1.txt) |
 | Benjamin | Genesis 35:18 | [Profile](../../art-direction/character-registry/genesis-v1.json#L5665) | [Prompt](prompts/benjamin-v1.txt) |
 | Eliphaz | Genesis 36:4 | [Profile](../../art-direction/character-registry/genesis-v1.json#L5733) | [Prompt](prompts/eliphaz-v1.txt) |
 | Reuel | Genesis 36:4 | [Profile](../../art-direction/character-registry/genesis-v1.json#L5762) | [Prompt](prompts/reuel-son-of-esau-v1.txt) |
@@ -260,6 +261,7 @@ Each row links the written design and the exact proposed request for one permitt
 | Shelah | Genesis 38:5 | [Profile](../../art-direction/character-registry/genesis-v1.json#L7561) | [Prompt](prompts/shelah-v1.txt) |
 | Tamar | Genesis 38:6 | [Profile](../../art-direction/character-registry/genesis-v1.json#L7594) | [Prompt](prompts/tamar-v1.txt) |
 | Tamar's father | Genesis 38:11 | [Profile](../../art-direction/character-registry/genesis-v1.json#L7627) | [Prompt](prompts/tamars-father-v1.txt) |
+| Tamar's midwife | Genesis 38:28 | [Profile](../../art-direction/character-registry/genesis-v1.json#L7652) | [Prompt](prompts/tamars-midwife-v1.txt) |
 | Pharez | Genesis 38:29 | [Profile](../../art-direction/character-registry/genesis-v1.json#L7677) | [Prompt](prompts/pharez-v1.txt) |
 | Zerah | Genesis 38:30 | [Profile](../../art-direction/character-registry/genesis-v1.json#L7702) | [Prompt](prompts/zerah-son-of-judah-v1.txt) |
 | Pharaoh in Joseph's day | Genesis 39:1 | [Profile](../../art-direction/character-registry/genesis-v1.json#L7733) | [Prompt](prompts/pharaoh-joseph-v1.txt) |

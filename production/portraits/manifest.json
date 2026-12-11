@@ -5,8 +5,8 @@
   "source_registry": [
     {
       "path": "art-direction/character-registry/genesis-v1.json",
-      "bytes": 454104,
-      "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
     },
     {
       "path": "art-direction/character-registry/exodus-v1.json",
@@ -29,7 +29,7 @@
       "sha256": "c3615ac6f8c4b98892842d3b8137779334da57a9e79d554e37a6a96eb83225bf"
     }
   ],
-  "total": 371,
+  "total": 373,
   "entries": [
     {
       "person_id": "seth",
@@ -84,8 +84,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/nimrod/profile_v1",
@@ -106,8 +106,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/terah/profile_v1",
@@ -194,8 +194,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/pharaoh-abram/profile_v1",
@@ -216,8 +216,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/bera/profile_v1",
@@ -238,8 +238,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/melchizedek/profile_v1",
@@ -326,8 +326,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/lots-elder-daughter/profile_v1",
@@ -348,8 +348,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/lots-younger-daughter/profile_v1",
@@ -370,8 +370,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/lots-wife/profile_v1",
@@ -392,8 +392,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/abimelech-abraham/profile_v1",
@@ -436,8 +436,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ephron/profile_v1",
@@ -458,8 +458,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/rebekahs-mother/profile_v1",
@@ -546,8 +546,8 @@
       "priority": "finite-100-cast",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ahuzzath/profile_v1",
@@ -612,8 +612,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/irad/profile_v1",
@@ -634,8 +634,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/mehujael/profile_v1",
@@ -656,8 +656,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/methusael/profile_v1",
@@ -678,17 +678,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/lamech-son-of-methusael/profile_v1",
-      "profile_record_sha256": "36a630cfd303d798e31c11be0ccaefc079daf5515fa62ac921002fbe66f37371",
+      "profile_record_sha256": "7524a3cad6c1c7acc124255ce9a355a035ad5c5c7d8bab0774d8b8169b9cd7a2",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/lamech-son-of-methusael-v1.txt",
-        "bytes": 1241,
-        "sha256": "9e2de332a290fef63dae8c7f056f8c09c98cc1e0f0c6ef505bf9c86127052457"
+        "bytes": 1331,
+        "sha256": "480d2b6fabeb13fd1910c53ffdeb8bd9601ae1502e6b7dad43705a2989214c2e"
       }
     },
     {
@@ -700,8 +700,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/adah-wife-of-lamech/profile_v1",
@@ -722,8 +722,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/zillah/profile_v1",
@@ -744,8 +744,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jabal/profile_v1",
@@ -766,8 +766,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jubal/profile_v1",
@@ -788,8 +788,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/tubalcain/profile_v1",
@@ -810,8 +810,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/naamah/profile_v1",
@@ -832,8 +832,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/cainan/profile_v1",
@@ -854,8 +854,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/mahalaleel/profile_v1",
@@ -876,8 +876,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jared/profile_v1",
@@ -898,8 +898,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/enoch-son-of-jared/profile_v1",
@@ -920,8 +920,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/methuselah/profile_v1",
@@ -942,8 +942,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/lamech-father-of-noah/profile_v1",
@@ -964,8 +964,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/canaan/profile_v1",
@@ -986,8 +986,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/gomer/profile_v1",
@@ -1008,8 +1008,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/magog/profile_v1",
@@ -1030,8 +1030,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/madai/profile_v1",
@@ -1052,8 +1052,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/javan/profile_v1",
@@ -1074,8 +1074,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/tubal/profile_v1",
@@ -1096,8 +1096,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/meshech/profile_v1",
@@ -1118,8 +1118,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/tiras/profile_v1",
@@ -1140,8 +1140,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ashkenaz/profile_v1",
@@ -1162,17 +1162,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/riphath/profile_v1",
-      "profile_record_sha256": "3d2aed78e9a9e770cd896be9d4a3c16f3263b401d53b3120f597fe9c6ca341f3",
+      "profile_record_sha256": "b6eee8d5464fdb5428e226f95ad9a121023155b4aa6d1a7ca6845a2d44ccb6b5",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/riphath-v1.txt",
-        "bytes": 1220,
-        "sha256": "62e054c8bb86b14377152361ee0214c364bed38aec9462541875f762b5e30859"
+        "bytes": 1312,
+        "sha256": "713486017e053e4daa2ef1cf868c9e952c9148895a2a26a295459c9032b2cf08"
       }
     },
     {
@@ -1184,8 +1184,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/togarmah/profile_v1",
@@ -1206,8 +1206,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/elishah/profile_v1",
@@ -1228,8 +1228,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/tarshish/profile_v1",
@@ -1250,8 +1250,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/cush/profile_v1",
@@ -1272,8 +1272,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/mizraim/profile_v1",
@@ -1294,8 +1294,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/phut/profile_v1",
@@ -1316,8 +1316,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/seba/profile_v1",
@@ -1338,8 +1338,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/havilah-son-of-cush/profile_v1",
@@ -1360,8 +1360,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/sabtah/profile_v1",
@@ -1382,8 +1382,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/raamah/profile_v1",
@@ -1404,8 +1404,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/sabtecha/profile_v1",
@@ -1426,8 +1426,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/sheba-son-of-raamah/profile_v1",
@@ -1448,8 +1448,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/dedan-son-of-raamah/profile_v1",
@@ -1470,8 +1470,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/sidon/profile_v1",
@@ -1492,8 +1492,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/heth/profile_v1",
@@ -1514,8 +1514,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/elam/profile_v1",
@@ -1536,8 +1536,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/asshur/profile_v1",
@@ -1558,8 +1558,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/arphaxad/profile_v1",
@@ -1580,8 +1580,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/lud/profile_v1",
@@ -1602,8 +1602,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/aram-son-of-shem/profile_v1",
@@ -1624,8 +1624,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/uz-son-of-aram/profile_v1",
@@ -1646,8 +1646,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hul/profile_v1",
@@ -1668,8 +1668,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/gether/profile_v1",
@@ -1690,8 +1690,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/mash/profile_v1",
@@ -1712,8 +1712,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/salah/profile_v1",
@@ -1734,8 +1734,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/eber/profile_v1",
@@ -1756,8 +1756,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/peleg/profile_v1",
@@ -1778,8 +1778,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/joktan/profile_v1",
@@ -1800,8 +1800,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/almodad/profile_v1",
@@ -1822,8 +1822,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/sheleph/profile_v1",
@@ -1844,8 +1844,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hazarmaveth/profile_v1",
@@ -1866,8 +1866,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jerah/profile_v1",
@@ -1888,8 +1888,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hadoram/profile_v1",
@@ -1910,8 +1910,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/uzal/profile_v1",
@@ -1932,8 +1932,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/diklah/profile_v1",
@@ -1954,8 +1954,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/obal/profile_v1",
@@ -1976,8 +1976,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/abimael/profile_v1",
@@ -1998,8 +1998,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/sheba-son-of-joktan/profile_v1",
@@ -2020,8 +2020,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ophir/profile_v1",
@@ -2042,8 +2042,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/havilah-son-of-joktan/profile_v1",
@@ -2064,8 +2064,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jobab-son-of-joktan/profile_v1",
@@ -2086,8 +2086,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/reu/profile_v1",
@@ -2108,8 +2108,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/serug/profile_v1",
@@ -2130,8 +2130,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/nahor-father-of-terah/profile_v1",
@@ -2152,8 +2152,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/nahor-brother-of-abraham/profile_v1",
@@ -2174,8 +2174,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/haran/profile_v1",
@@ -2196,8 +2196,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/milcah/profile_v1",
@@ -2218,8 +2218,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/iscah/profile_v1",
@@ -2240,8 +2240,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/amraphel/profile_v1",
@@ -2262,8 +2262,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/arioch/profile_v1",
@@ -2284,8 +2284,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/chedorlaomer/profile_v1",
@@ -2306,8 +2306,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/tidal/profile_v1",
@@ -2328,8 +2328,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/birsha/profile_v1",
@@ -2350,8 +2350,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shinab/profile_v1",
@@ -2372,8 +2372,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shemeber/profile_v1",
@@ -2394,8 +2394,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/king-of-bela/profile_v1",
@@ -2416,8 +2416,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/escapee-to-abram/profile_v1",
@@ -2438,8 +2438,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/mamre/profile_v1",
@@ -2460,8 +2460,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/eshcol/profile_v1",
@@ -2482,8 +2482,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/aner/profile_v1",
@@ -2504,8 +2504,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/eliezer/profile_v1",
@@ -2526,8 +2526,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/abrahams-young-cook/profile_v1",
@@ -2548,8 +2548,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/moab/profile_v1",
@@ -2570,8 +2570,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/benammi/profile_v1",
@@ -2592,8 +2592,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/sarahs-mother/profile_v1",
@@ -2614,8 +2614,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/abrahams-mother/profile_v1",
@@ -2636,8 +2636,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/abimelechs-wife/profile_v1",
@@ -2658,8 +2658,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ishmaels-wife/profile_v1",
@@ -2680,8 +2680,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/phichol-abraham/profile_v1",
@@ -2702,17 +2702,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/huz/profile_v1",
-      "profile_record_sha256": "dfce5e112e5446071ed72dba8f6e30695799802c9317641467072643a9dfed65",
+      "profile_record_sha256": "8466ee23fd1e1e6fbfaef071585ecb0206113c8462e58bf6fc4ab145c21407ff",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/huz-v1.txt",
-        "bytes": 1231,
-        "sha256": "1d81926662e0d4ac1584ab67841669d5be7bddd6702af90d6a3a4121ce1edee1"
+        "bytes": 1311,
+        "sha256": "75bf4737aac2ca3812d8ff864d2bbb7a5a7b58c2f54e37b1e6dbfc90deabb4c6"
       }
     },
     {
@@ -2724,8 +2724,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/buz/profile_v1",
@@ -2746,8 +2746,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/kemuel/profile_v1",
@@ -2768,8 +2768,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/aram-son-of-kemuel/profile_v1",
@@ -2790,8 +2790,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/chesed/profile_v1",
@@ -2812,8 +2812,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hazo/profile_v1",
@@ -2834,8 +2834,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/pildash/profile_v1",
@@ -2856,8 +2856,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jidlaph/profile_v1",
@@ -2878,17 +2878,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/bethuel/profile_v1",
-      "profile_record_sha256": "21980e61e4c6c84b298f761f998c44cd0e08f9ce7ecba2d23f71aaf6da896cac",
+      "profile_record_sha256": "52fdfcaada27ce6290eed9d2c76361c0bd2dc05c808461f1f88040f959f9869d",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/bethuel-v1.txt",
-        "bytes": 1253,
-        "sha256": "db66902a7a66d026bbea6522716f69581cb2b8261831de5d1b33bf1140e87acf"
+        "bytes": 1313,
+        "sha256": "050f310b3e491219636eac4aa2af7e0bbe8ecad521da27b0850abcf814925e8e"
       }
     },
     {
@@ -2900,8 +2900,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/reumah/profile_v1",
@@ -2922,8 +2922,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/tebah/profile_v1",
@@ -2944,8 +2944,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/gaham/profile_v1",
@@ -2966,8 +2966,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/thahash/profile_v1",
@@ -2988,8 +2988,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/maachah/profile_v1",
@@ -3010,8 +3010,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/zohar-father-of-ephron/profile_v1",
@@ -3032,8 +3032,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/deborah-rebekahs-nurse/profile_v1",
@@ -3054,8 +3054,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/keturah/profile_v1",
@@ -3076,8 +3076,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/zimran/profile_v1",
@@ -3098,8 +3098,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jokshan/profile_v1",
@@ -3120,8 +3120,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/medan/profile_v1",
@@ -3142,8 +3142,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/midian/profile_v1",
@@ -3164,8 +3164,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ishbak/profile_v1",
@@ -3186,8 +3186,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shuah-son-of-keturah/profile_v1",
@@ -3208,8 +3208,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/sheba-son-of-jokshan/profile_v1",
@@ -3230,8 +3230,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/dedan-son-of-jokshan/profile_v1",
@@ -3252,8 +3252,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ephah/profile_v1",
@@ -3274,8 +3274,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/epher/profile_v1",
@@ -3296,8 +3296,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hanoch-son-of-midian/profile_v1",
@@ -3318,8 +3318,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/abida/profile_v1",
@@ -3340,8 +3340,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/eldaah/profile_v1",
@@ -3362,8 +3362,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/nebajoth/profile_v1",
@@ -3384,8 +3384,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/kedar/profile_v1",
@@ -3406,8 +3406,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/adbeel/profile_v1",
@@ -3428,8 +3428,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/mibsam/profile_v1",
@@ -3450,8 +3450,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/mishma/profile_v1",
@@ -3472,8 +3472,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/dumah/profile_v1",
@@ -3494,8 +3494,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/massa/profile_v1",
@@ -3516,17 +3516,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hadar-son-of-ishmael/profile_v1",
-      "profile_record_sha256": "ced3ecf553592ec142d4e349bbca249fbf296cff9011ffc348251ab4b71d3e1c",
+      "profile_record_sha256": "7fb0188594db4a33bd484091176f730d20b8cccaf42abaa76d70b7e38e43233a",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/hadar-son-of-ishmael-v1.txt",
-        "bytes": 1217,
-        "sha256": "73fd736de41f1c6ec289a3d203752392a8c9d9ba921ee26d3cafd627d9cb78b1"
+        "bytes": 1281,
+        "sha256": "054cf0e5432f83469b6ecd06610150c7b3b00878f7ec28df078548b89446b5e4"
       }
     },
     {
@@ -3538,8 +3538,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/tema/profile_v1",
@@ -3560,8 +3560,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jetur/profile_v1",
@@ -3582,8 +3582,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/naphish/profile_v1",
@@ -3604,8 +3604,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/kedemah/profile_v1",
@@ -3626,8 +3626,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/beeri/profile_v1",
@@ -3648,8 +3648,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/elon-hittite/profile_v1",
@@ -3670,8 +3670,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/zilpah/profile_v1",
@@ -3692,8 +3692,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/bilhah/profile_v1",
@@ -3714,8 +3714,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/reuben/profile_v1",
@@ -3736,8 +3736,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/simeon/profile_v1",
@@ -3758,8 +3758,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/levi/profile_v1",
@@ -3780,8 +3780,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/judah/profile_v1",
@@ -3802,8 +3802,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/dan/profile_v1",
@@ -3824,8 +3824,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/naphtali/profile_v1",
@@ -3846,8 +3846,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/gad/profile_v1",
@@ -3868,8 +3868,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/asher/profile_v1",
@@ -3890,8 +3890,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/issachar/profile_v1",
@@ -3912,8 +3912,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/zebulun/profile_v1",
@@ -3934,8 +3934,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/dinah/profile_v1",
@@ -3956,8 +3956,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/joseph/profile_v1",
@@ -3978,8 +3978,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jacobs-first-drover/profile_v1",
@@ -4000,8 +4000,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jacobs-second-drover/profile_v1",
@@ -4022,8 +4022,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jacobs-third-drover/profile_v1",
@@ -4044,8 +4044,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hamor/profile_v1",
@@ -4066,8 +4066,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shechem/profile_v1",
@@ -4080,6 +4080,28 @@
       }
     },
     {
+      "person_id": "rachels-midwife",
+      "name": "Rachel's midwife",
+      "book": "Genesis",
+      "reference": "Genesis 35:17",
+      "reason": "missing-first-candidate",
+      "priority": "book-order",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_version": 1,
+      "profile_pointer": "/people/rachels-midwife/profile_v1",
+      "profile_record_sha256": "bb19a2eab15583071e80a1127c768b6f489e645772caa80c5aa33025934d0ca0",
+      "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
+      "prompt": {
+        "path": "production/portraits/prompts/rachels-midwife-v1.txt",
+        "bytes": 1431,
+        "sha256": "cddd84e6ea41d6cb9de283fa0d7e5e9cf8eccd97794eb90ccbfec4c7b5da8895"
+      }
+    },
+    {
       "person_id": "benjamin",
       "name": "Benjamin",
       "book": "Genesis",
@@ -4088,17 +4110,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/benjamin/profile_v1",
-      "profile_record_sha256": "92ab8f8d8f9dd74fa662f2683052a07ab9f15b54475b3d16ac41ca3943d0fd0e",
+      "profile_record_sha256": "ab0c0a05c68ab914378eb37987362e6ecdcd4aa01e4121c4de3fbb3f4198595b",
       "stage": "Grown son in the Egypt account; separate infant life stage at Rachel’s death (35:18). No age number supplied.",
       "prompt": {
         "path": "production/portraits/prompts/benjamin-v1.txt",
-        "bytes": 1252,
-        "sha256": "997bb456350e8dd859c4cdd902a1338127f966c3b71a961dff188a65d0bd8724"
+        "bytes": 1353,
+        "sha256": "5ce7e6881fd67e53926f0dbe838d7a1ebf4fee7adc85ec01c56d0ff1e33d6e4e"
       }
     },
     {
@@ -4110,8 +4132,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/eliphaz/profile_v1",
@@ -4132,8 +4154,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/reuel-son-of-esau/profile_v1",
@@ -4154,8 +4176,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jeush/profile_v1",
@@ -4176,8 +4198,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jaalam/profile_v1",
@@ -4198,8 +4220,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/korah-son-of-esau/profile_v1",
@@ -4220,8 +4242,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/teman/profile_v1",
@@ -4242,8 +4264,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/omar/profile_v1",
@@ -4264,8 +4286,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/zepho/profile_v1",
@@ -4286,8 +4308,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/gatam/profile_v1",
@@ -4308,8 +4330,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/kenaz/profile_v1",
@@ -4330,8 +4352,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/amalek/profile_v1",
@@ -4352,8 +4374,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/nahath/profile_v1",
@@ -4374,8 +4396,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/zerah-son-of-reuel/profile_v1",
@@ -4396,8 +4418,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shammah/profile_v1",
@@ -4418,8 +4440,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/mizzah/profile_v1",
@@ -4440,8 +4462,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/seir/profile_v1",
@@ -4462,8 +4484,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/lotan/profile_v1",
@@ -4484,8 +4506,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shobal/profile_v1",
@@ -4506,8 +4528,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/zibeon/profile_v1",
@@ -4528,8 +4550,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ezer/profile_v1",
@@ -4550,8 +4572,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/dishan/profile_v1",
@@ -4572,8 +4594,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hori/profile_v1",
@@ -4594,8 +4616,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hemam/profile_v1",
@@ -4616,8 +4638,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/alvan/profile_v1",
@@ -4638,8 +4660,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/manahath/profile_v1",
@@ -4660,8 +4682,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ebal/profile_v1",
@@ -4682,8 +4704,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shepho/profile_v1",
@@ -4704,8 +4726,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/onam/profile_v1",
@@ -4726,8 +4748,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ajah/profile_v1",
@@ -4748,8 +4770,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hemdan/profile_v1",
@@ -4770,8 +4792,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/eshban/profile_v1",
@@ -4792,8 +4814,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ithran/profile_v1",
@@ -4814,8 +4836,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/cheran/profile_v1",
@@ -4836,8 +4858,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/bilhan/profile_v1",
@@ -4858,8 +4880,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/zaavan/profile_v1",
@@ -4880,8 +4902,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/akan/profile_v1",
@@ -4902,8 +4924,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/uz-son-of-dishan/profile_v1",
@@ -4924,8 +4946,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/aran/profile_v1",
@@ -4946,8 +4968,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/bela-king-of-edom/profile_v1",
@@ -4968,8 +4990,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/beor-father-of-bela/profile_v1",
@@ -4990,8 +5012,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jobab-king-of-edom/profile_v1",
@@ -5012,8 +5034,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/husham/profile_v1",
@@ -5034,8 +5056,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hadad-son-of-bedad/profile_v1",
@@ -5056,8 +5078,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/bedad/profile_v1",
@@ -5078,8 +5100,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/samlah/profile_v1",
@@ -5100,8 +5122,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/saul-of-rehoboth/profile_v1",
@@ -5122,8 +5144,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/baalhanan/profile_v1",
@@ -5144,8 +5166,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/achbor-father-of-baalhanan/profile_v1",
@@ -5166,8 +5188,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hadar-king-of-edom/profile_v1",
@@ -5188,17 +5210,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/mehetabel/profile_v1",
-      "profile_record_sha256": "178ec13923344dc5863e034c9a71dc3fff9d8a6bf76e6264f2e1354186f2fca9",
+      "profile_record_sha256": "a563b3a9923c079494d214603e4eef0ffe37e7958f848826f7aa9af2bd918699",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/mehetabel-v1.txt",
-        "bytes": 1218,
-        "sha256": "24a15d05c8aaff01107dc19f8ec2acf7662e050d901b64a92bca829364e3484e"
+        "bytes": 1316,
+        "sha256": "cd2b9ab200ad00cdf04360a25168b13c2fa38b0342dfb26af40764f9a276c17a"
       }
     },
     {
@@ -5210,8 +5232,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/matred/profile_v1",
@@ -5232,8 +5254,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/mezahab/profile_v1",
@@ -5254,8 +5276,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/alvah/profile_v1",
@@ -5276,8 +5298,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jetheth/profile_v1",
@@ -5298,8 +5320,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/elah/profile_v1",
@@ -5320,8 +5342,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/pinon/profile_v1",
@@ -5342,8 +5364,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/mibzar/profile_v1",
@@ -5364,8 +5386,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/magdiel/profile_v1",
@@ -5386,8 +5408,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/iram/profile_v1",
@@ -5408,8 +5430,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/man-at-shechem/profile_v1",
@@ -5430,8 +5452,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/potiphar/profile_v1",
@@ -5452,8 +5474,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hirah/profile_v1",
@@ -5474,8 +5496,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shuah-father-of-judahs-wife/profile_v1",
@@ -5496,8 +5518,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/judahs-wife/profile_v1",
@@ -5518,8 +5540,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/er/profile_v1",
@@ -5540,8 +5562,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/onan/profile_v1",
@@ -5562,8 +5584,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shelah/profile_v1",
@@ -5584,8 +5606,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/tamar/profile_v1",
@@ -5606,8 +5628,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/tamars-father/profile_v1",
@@ -5620,6 +5642,28 @@
       }
     },
     {
+      "person_id": "tamars-midwife",
+      "name": "Tamar's midwife",
+      "book": "Genesis",
+      "reference": "Genesis 38:28",
+      "reason": "missing-first-candidate",
+      "priority": "book-order",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_version": 1,
+      "profile_pointer": "/people/tamars-midwife/profile_v1",
+      "profile_record_sha256": "b3122426b8103965b8e3510e61e8b8ac09a9c48887ca2fbba04dbf367ea3c018",
+      "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
+      "prompt": {
+        "path": "production/portraits/prompts/tamars-midwife-v1.txt",
+        "bytes": 1257,
+        "sha256": "3114f77b911a8bbbfb7036553a739539fd897827fe2b6d6f0588cd76f698d6e9"
+      }
+    },
+    {
       "person_id": "pharez",
       "name": "Pharez",
       "book": "Genesis",
@@ -5628,8 +5672,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/pharez/profile_v1",
@@ -5650,8 +5694,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/zerah-son-of-judah/profile_v1",
@@ -5672,8 +5716,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/pharaoh-joseph/profile_v1",
@@ -5694,8 +5738,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/potiphars-wife/profile_v1",
@@ -5716,8 +5760,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/keeper-of-josephs-prison/profile_v1",
@@ -5738,8 +5782,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/chief-butler/profile_v1",
@@ -5760,8 +5804,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/chief-baker/profile_v1",
@@ -5782,8 +5826,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/asenath/profile_v1",
@@ -5804,8 +5848,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/potipherah/profile_v1",
@@ -5826,8 +5870,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/manasseh/profile_v1",
@@ -5848,8 +5892,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ephraim/profile_v1",
@@ -5870,17 +5914,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/josephs-steward/profile_v1",
-      "profile_record_sha256": "91f43067056cea043a87fb73ef0b04b63ec1961ac8c1c45c0fe4251fb6dd864f",
+      "profile_record_sha256": "87f7f2bc604eed3978e35be08eeb1f6d98a55e97d70bef9f49ab7ab0a25ca2c1",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/josephs-steward-v1.txt",
-        "bytes": 1271,
-        "sha256": "e0a635ed29ad698e90dc58e68ff9490d5c16ad4bc3f26d4dbb56f4e9953160c2"
+        "bytes": 1339,
+        "sha256": "429fb27eb2f12bdaf07e407ccc73dd5e96e09f326180005529fdd73dd74e0cc2"
       }
     },
     {
@@ -5892,8 +5936,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hanoch-son-of-reuben/profile_v1",
@@ -5914,8 +5958,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/phallu/profile_v1",
@@ -5936,8 +5980,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hezron-son-of-reuben/profile_v1",
@@ -5958,8 +6002,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/carmi/profile_v1",
@@ -5980,8 +6024,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jemuel/profile_v1",
@@ -6002,8 +6046,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jamin/profile_v1",
@@ -6024,8 +6068,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ohad/profile_v1",
@@ -6046,8 +6090,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jachin/profile_v1",
@@ -6068,17 +6112,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/zohar-son-of-simeon/profile_v1",
-      "profile_record_sha256": "5e2d3f49feb6a29a649b79cf08d712b4ba8b06cf6e1505a59e0b8d066c283403",
+      "profile_record_sha256": "4353428a109af3f37590769a8bb72b4afaaaa5abe9c575a038ad9203e1390cd5",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/zohar-son-of-simeon-v1.txt",
-        "bytes": 1245,
-        "sha256": "6c9af51d86b51671d44c374c34d2d3cccd1061856cae0f170df7f6e7db675244"
+        "bytes": 1368,
+        "sha256": "ac82ea0e92c7863a8979de2fe764432ff7dc7d10be2d18f31612207e94d8e0cf"
       }
     },
     {
@@ -6090,8 +6134,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shaul/profile_v1",
@@ -6112,8 +6156,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shaul-mother/profile_v1",
@@ -6134,8 +6178,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/gershon/profile_v1",
@@ -6156,8 +6200,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/kohath/profile_v1",
@@ -6178,8 +6222,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/merari/profile_v1",
@@ -6200,8 +6244,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hezron-son-of-pharez/profile_v1",
@@ -6222,8 +6266,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hamul/profile_v1",
@@ -6244,8 +6288,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/tola/profile_v1",
@@ -6266,8 +6310,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/phuvah/profile_v1",
@@ -6288,17 +6332,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/job-son-of-issachar/profile_v1",
-      "profile_record_sha256": "d13d3847e96a33f014c79f58eca15be00bc73b2ba5846eaf985e4041cd7678c0",
+      "profile_record_sha256": "d95699f36ab5f91665b6b0682b656a3e1ce1258b6340f1fd89b85f427a69d1e9",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/job-son-of-issachar-v1.txt",
-        "bytes": 1211,
-        "sha256": "1f3cc00c87ae41e266fb033bd5afac4f24932520b37a539c248a0eb35181d2c3"
+        "bytes": 1326,
+        "sha256": "c21f7b13f39baa4cca0775374d315e9588270206f489947944201a6f2b4e4d17"
       }
     },
     {
@@ -6310,8 +6354,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shimron/profile_v1",
@@ -6332,8 +6376,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/sered/profile_v1",
@@ -6354,8 +6398,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/elon-son-of-zebulun/profile_v1",
@@ -6376,17 +6420,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jahleel/profile_v1",
-      "profile_record_sha256": "ddb9ba513e99320aa100537e80d9ec8cda865ccf977e7270a74fd0f4b6587688",
+      "profile_record_sha256": "7634fa3bc72974a26a2d399326ea61ff6b070873d43aec943da3bfc47d405f1b",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/jahleel-v1.txt",
-        "bytes": 1224,
-        "sha256": "16361d43b659135042984c8902429394e67e53ac47061aff110fb4be08355673"
+        "bytes": 1364,
+        "sha256": "abde5093748672881a41f1ea90b15cfa43d6028cf8b1b974ce91ec78f54be551"
       }
     },
     {
@@ -6398,8 +6442,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ziphion/profile_v1",
@@ -6420,8 +6464,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/haggi/profile_v1",
@@ -6442,8 +6486,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shuni/profile_v1",
@@ -6464,8 +6508,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ezbon/profile_v1",
@@ -6486,8 +6530,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/eri/profile_v1",
@@ -6508,8 +6552,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/arodi/profile_v1",
@@ -6530,8 +6574,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/areli/profile_v1",
@@ -6552,17 +6596,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jimnah/profile_v1",
-      "profile_record_sha256": "df31dd4492be95de5802f2b17ef21e53710abdb2724371132933a3e138d4ab45",
+      "profile_record_sha256": "cfce92976c628376fe971f2f39cab9c030181c3b7a7aa122674e32a6d0b0e4eb",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/jimnah-v1.txt",
-        "bytes": 1208,
-        "sha256": "4bccfae0bdb3b206699d3306e61ab5571d6b3754efc69c0116d5427074c04127"
+        "bytes": 1310,
+        "sha256": "b60a580ee95b182dafe942f066e7fa8777808f1dfcd90c36279c5d9ea25b7737"
       }
     },
     {
@@ -6574,8 +6618,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ishuah/profile_v1",
@@ -6596,8 +6640,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/isui/profile_v1",
@@ -6618,8 +6662,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/beriah/profile_v1",
@@ -6640,8 +6684,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/serah/profile_v1",
@@ -6662,8 +6706,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/heber-son-of-beriah/profile_v1",
@@ -6684,8 +6728,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/malchiel/profile_v1",
@@ -6706,8 +6750,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/belah/profile_v1",
@@ -6728,17 +6772,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/becher/profile_v1",
-      "profile_record_sha256": "3c9014bd0adf70a7e6cb7907c1596a6678e60ccd0e7b21e48037ac39ba1bd117",
+      "profile_record_sha256": "9af051bb115fca22cc2664d9be268c120c792d14400171ce209f4fa6e3dcb68a",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/becher-v1.txt",
-        "bytes": 1257,
-        "sha256": "5d9e47db42b11bc3156579f6d2f0dca2809094edbd8254cc6ff41bcbbb30600a"
+        "bytes": 1349,
+        "sha256": "05ae09cbc734d184855555cef7bb609a9c0c1abacfb510fd3943db8e7243a8fd"
       }
     },
     {
@@ -6750,8 +6794,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ashbel/profile_v1",
@@ -6772,8 +6816,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/gera/profile_v1",
@@ -6794,8 +6838,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/naaman/profile_v1",
@@ -6816,8 +6860,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ehi/profile_v1",
@@ -6838,8 +6882,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/rosh/profile_v1",
@@ -6860,8 +6904,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/muppim/profile_v1",
@@ -6882,8 +6926,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/huppim/profile_v1",
@@ -6904,8 +6948,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/ard/profile_v1",
@@ -6926,8 +6970,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/hushim/profile_v1",
@@ -6948,8 +6992,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jahzeel/profile_v1",
@@ -6970,17 +7014,17 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/guni/profile_v1",
-      "profile_record_sha256": "17374bc71cd43e04068351e322981c53142580c9998f01de99c508589cf12b56",
+      "profile_record_sha256": "d3ad88e4091e0df2ee69d4ec2204ee155e765ffc03b91731b248da96abb67ee3",
       "stage": "Adult study as an artistic convention; the citation supplies no numerical age for this view.",
       "prompt": {
         "path": "production/portraits/prompts/guni-v1.txt",
-        "bytes": 1222,
-        "sha256": "01168bfc8f3b655028d545efde9be34711ef974db88366b764b54d6d9d13312a"
+        "bytes": 1342,
+        "sha256": "994282f2b30eba04b446eb02fa0763f289411b7907120d4b393c2b05bc317133"
       }
     },
     {
@@ -6992,8 +7036,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/jezer/profile_v1",
@@ -7014,8 +7058,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/shillem/profile_v1",
@@ -7036,8 +7080,8 @@
       "priority": "book-order",
       "profile": {
         "path": "art-direction/character-registry/genesis-v1.json",
-        "bytes": 454104,
-        "sha256": "5523ea98acd4bff97c3f5e3eb0de8db0f5518695454df38e325d76301353f77c"
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_version": 1,
       "profile_pointer": "/people/machir/profile_v1",

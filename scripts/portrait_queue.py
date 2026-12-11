@@ -4,14 +4,16 @@ import argparse
 from contextlib import contextmanager
 import fcntl
 import hashlib
+import io
 import json
 import os
 from pathlib import Path
 import re
-import shutil
 import sys
 import uuid
 from zoneinfo import ZoneInfo
+
+from PIL import Image, ImageFile, features
 
 # Import the repository module explicitly; the standard library also has a module called queue.
 import importlib.util
@@ -28,6 +30,21 @@ REVIEW = BASE / "manifest-review.json"
 WORKERS = {"000004": "6b19dccb73c08190a5c4f655a10a4de5", "000005": "6b19dd04b8408190a57e7d6e2403287e"}
 SLUG = re.compile(r"[a-z0-9][a-z0-9-]{0,119}")
 UUID = re.compile(r"[0-9a-f]{8}(?:-[0-9a-f]{4}){3}-[0-9a-f]{12}")
+
+
+def verify_decodable_original(data, framed):
+    """Decode the exact immutable bytes to be saved, including every frame."""
+    q.require(not ImageFile.LOAD_TRUNCATED_IMAGES, "Strict image decoding is required")
+    expected_format = {"image/jpeg": "JPEG", "image/png": "PNG"}[framed["mime_type"]]
+    try:
+        with Image.open(io.BytesIO(data), formats=[expected_format]) as image:
+            q.require(image.format == expected_format and image.size == (framed["width"], framed["height"]),
+                      "Decoded type or dimensions differ from the staged original")
+            for frame in range(getattr(image, "n_frames", 1)):
+                image.seek(frame)
+                image.load()
+    except (OSError, ValueError, SyntaxError, EOFError, Image.DecompressionBombError) as exc:
+        raise q.QueueError("Undecodable portrait original; preserve external bytes and reconcile this dispatch") from exc
 
 
 class PortraitQueue:
@@ -149,6 +166,8 @@ class PortraitQueue:
             q.require(evidence["task_id"] == WORKERS[worker] and evidence["scheduler_run"] == run,
                       "Capability belongs to another task or occurrence")
             prompt = people[person]["prompt"]["path"]
+            q.require(features.check_codec("jpg") and features.check_codec("zlib")
+                      and not ImageFile.LOAD_TRUNCATED_IMAGES, "Strict JPEG and PNG decoders must be available")
             q.text_only_preflight(self.root, prompt, capability)
             scratch = Path(evidence["scratch_directory"]).resolve()
             if action != "record":
@@ -191,20 +210,24 @@ class PortraitQueue:
                 q.require(original is not None, "Provide the exact externally staged original")
                 source = Path(original).resolve(strict=True)
                 q.require(source.is_file() and source.is_relative_to(scratch), "Original must be in external staging")
+                data = source.read_bytes()
                 info = q.image_info(source)
+                verify_decodable_original(data, info)
                 extension = ".png" if info["mime_type"] == "image/png" else ".jpg"
                 output = self.file(BASE / "originals" / (person + extension))
                 receipt = self.file(BASE / "receipts" / (person + "-" + run + ".json"))
                 q.require(not output.exists() and not receipt.exists(), "Preserve existing original and receipt")
-                blob = q.git(self.root, "hash-object", "--no-filters", str(source))
+                # The Git object name, decoder and destination must all identify the same byte string.
+                header = f"blob {len(data)}\0".encode("ascii")
+                blob = hashlib.sha1(header + data).hexdigest()
                 published_blobs = q.git(self.root, "ls-tree", "-r", "--format=%(objectname)", "HEAD").splitlines()
                 q.require(blob not in published_blobs, "A previously published file cannot be a new original")
-                digest = hashlib.sha256(source.read_bytes()).hexdigest()
+                digest = hashlib.sha256(data).hexdigest()
                 q.require(all(r.get("original", {}).get("sha256") != digest for r in rows.values()),
                           "Duplicate generated original")
                 output.parent.mkdir(parents=True, exist_ok=True)
-                with output.open("xb") as target, source.open("rb") as incoming:
-                    shutil.copyfileobj(incoming, target)
+                with output.open("xb") as target:
+                    target.write(data)
                 saved = self.pin(output.relative_to(self.root))
                 q.require(saved["sha256"] == digest and q.image_info(output) == info, "Original preservation failed")
                 row.update(state="saved", original=saved, image=info, dispatch_head=head,

@@ -166,13 +166,6 @@
       "reason": "individual_with_open_identification"
     },
     {
-      "person_id": "rachels-midwife",
-      "name": "Rachel's midwife",
-      "book": "Genesis",
-      "reference": "Genesis 35:17",
-      "reason": "individual_with_open_identification"
-    },
-    {
       "person_id": "aholibamah-wife-of-esau",
       "name": "Aholibamah",
       "book": "Genesis",
@@ -219,13 +212,6 @@
       "name": "Zerah",
       "book": "Genesis",
       "reference": "Genesis 36:33",
-      "reason": "individual_with_open_identification"
-    },
-    {
-      "person_id": "tamars-midwife",
-      "name": "Tamar's midwife",
-      "book": "Genesis",
-      "reference": "Genesis 38:28",
       "reason": "individual_with_open_identification"
     },
     {
