@@ -634,7 +634,7 @@
     "lots-younger-daughter": {
       "id": "9e786292f79948de90097cfadb035fe3",
       "worker": "000005",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "7e535393848693e4fda8218914fd4a2464487dee",
       "run": "e1ef93d6-f1dc-832a-9ddc-11201f811bb5",
       "claimed_from": "61612d0aa7679aa17a2a3904eb8fce779621c980",
@@ -654,7 +654,25 @@
       "dispatch": "96062ab25424400d8a41174552801ce0",
       "authorized_at": "2026-12-11T10:46:28+00:00",
       "reserved_head": "3d26cfa66a1d00b8bb04226e0c4a6dd0bde13277",
-      "proof": "b34c75e4ac4c6456438798b8b5411d42cfc97c22a9d138d7074bbba43a7471bd"
+      "proof": "b34c75e4ac4c6456438798b8b5411d42cfc97c22a9d138d7074bbba43a7471bd",
+      "original": {
+        "path": "production/portraits/originals/lots-younger-daughter.png",
+        "sha256": "9c38543faecc2b0fc10cea2191f943f869980b1873c1fdff0712afbb75936c7c",
+        "bytes": 3532294
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "40b98958501529977c4f5794d578ab6fe134906f",
+      "saved_at": "2026-12-11T10:50:22+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/lots-younger-daughter-e1ef93d6-f1dc-832a-9ddc-11201f811bb5.json",
+        "sha256": "3ac002f2cb01b278619510fb9f739deb5eb1e00001d9ef27adccc472c56f33f3",
+        "bytes": 2981
+      }
     },
     "lots-wife": {
       "id": "bc0526099884489f82da538c3fe279eb",
