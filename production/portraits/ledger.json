@@ -1322,7 +1322,7 @@
     "adah-wife-of-lamech": {
       "id": "593ec487201e47f69225396ab112f1bc",
       "worker": "000004",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "92183e7e0c84ca6ffc4b168046d0a0eaa96de983",
       "run": "e62efc36-8294-832a-b8d6-dc96ac7c3daa",
       "claimed_from": "d28171afd2871cfba6622704607010a8c52281ae",
@@ -1338,7 +1338,11 @@
         "path": "art-direction/character-registry/genesis-v1.json",
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
-      }
+      },
+      "dispatch": "baf83ea906cc49fda68f92ab0fa72484",
+      "authorized_at": "2026-12-11T21:29:02+00:00",
+      "reserved_head": "4e649eaacb26585871a28925d6dd2672eedd1b82",
+      "proof": "bb18a17a5806ed0fbaee82fd21028b97420aa983390d5d87ca92a198dfbbb48a"
     }
   },
   "retired_zero_call_assignments": {
