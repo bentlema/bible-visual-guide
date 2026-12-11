@@ -102,6 +102,12 @@
       "worker": "000004",
       "state": "assigned",
       "assigned_from": "b4c32a1e586ae06fc387673c1bd796c999292abd"
+    },
+    "terah": {
+      "id": "4cf01f7536244d049358ba83126a0dac",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "b9819c168c79f1c60fe75e2932792541fbef1425"
     }
   }
 }
