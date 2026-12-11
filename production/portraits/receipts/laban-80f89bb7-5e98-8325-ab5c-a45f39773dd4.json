@@ -1,0 +1,44 @@
+{
+  "person_id": "laban",
+  "id": "bb6d2009b61e42d487e9c1e177116184",
+  "worker": "000005",
+  "state": "saved",
+  "assigned_from": "a8ae1f084f8eba322dfa6b03e186afd069127742",
+  "run": "80f89bb7-5e98-8325-ab5c-a45f39773dd4",
+  "claimed_from": "cc4d9168a57f2473a3fe04c3010bc52b3a2bd645",
+  "reserved_at": "2026-12-11T14:12:00+00:00",
+  "reserved_from": "e62b52ea0623e9f1b67cd0cd7f997a34da7b19e0",
+  "attempt": "c2fcf2e08ed244bd8aedc9a3d6e510dd",
+  "prompt": {
+    "path": "production/portraits/prompts/laban-v1.txt",
+    "bytes": 1079,
+    "sha256": "230ce98069cd51747645cbc1d768c3380c3fd5df5ec0386fdc063554bf2e1e7a"
+  },
+  "profile": {
+    "path": "art-direction/characters/laban/v1.json",
+    "bytes": 690,
+    "sha256": "4a6863b7bb62423a5b74f7d9ec799409c2b528a8a32a1f2bc368edeb1d1931b2"
+  },
+  "dispatch": "4b2c4febd98d420a86b8e873e1531b01",
+  "authorized_at": "2026-12-11T14:15:49+00:00",
+  "reserved_head": "cee3e723313b7ef2bae15de7fa366e17459701d9",
+  "proof": "79a61a62af2934607630e4d055034b8a33445ef17fae2fd6ac58c4020b3f5069",
+  "original": {
+    "path": "production/portraits/originals/laban.png",
+    "sha256": "4937cbdae5e6404c9c12d501ce79ff6b150a05ae05da452aa05c995ada9f8a8f",
+    "bytes": 3517361
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "9539d7cdec4d8416a39d6add6842f37f98eb0426",
+  "saved_at": "2026-12-11T14:20:10+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Laban. Identity in Genesis 24:29: Brother of Rebekah. Physical details below are proposed artistic choices unless the passage states them. Mature householder, brother to Rebekah and father to Rachel and Leah. Angular cheekbones, dark beard flecked with gray and a striped brown mantle. Rebekah’s dark eyes echoed under heavier brows, an angular cheek ridge, narrow nose bridge, broad lower jaw. Medium olive-brown skin, dark waves streaked with grey at the hairline, sturdy shoulders. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
