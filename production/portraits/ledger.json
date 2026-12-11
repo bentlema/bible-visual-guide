@@ -1107,10 +1107,23 @@
     "rachel": {
       "id": "0cf393819bb84f3092f26284b005a6bc",
       "worker": "000004",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "0d4e8564ca0c423f2388992e036e503a18b5e0ba",
       "run": "c7e7276e-61b8-8321-8086-f8f3852f9aec",
-      "claimed_from": "ed8f194bdfabef207f19a5f06e77ec15fa0c958a"
+      "claimed_from": "ed8f194bdfabef207f19a5f06e77ec15fa0c958a",
+      "reserved_at": "2026-12-11T18:52:24+00:00",
+      "reserved_from": "4b296920264b1d0818120696360099409a93985b",
+      "attempt": "5d1e2adc9eac4bcb87f397dfec493920",
+      "prompt": {
+        "path": "production/portraits/prompts/rachel-v1.txt",
+        "bytes": 1038,
+        "sha256": "4c00b117082364c9c1cf432714eef7da683704b930eea071f24984d8f5210c1e"
+      },
+      "profile": {
+        "path": "art-direction/characters/rachel/v1.json",
+        "bytes": 654,
+        "sha256": "a1e1a7c3b35adb374a43884f32495fa2f977a9bfd700d2643e26f91a0c83dda0"
+      }
     },
     "irad": {
       "id": "0a25baf606c64ef9aca75d63f662f695",
