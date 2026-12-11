@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "sarah-bera",
+  "source_commit": "17ca6c43fada2e4eaa3a7d9f2792b569b1497335",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "3952e140b92733a13e2b6968cf9eba9b7e3643cc2a4e63acc070c8a5a09f617c",
+    "bytes": 18554
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "91fc827e48ff6a59946c2b9c5f0c5bb50500e0554d59d28caa4feefa2e3929a6",
+      "bytes": 418820,
+      "members": [
+        {
+          "person_id": "sarah",
+          "name": "Sarah",
+          "reference": "Genesis 11:29",
+          "worker": "000004",
+          "scheduler_run": "4deb7910-2f00-8325-9d58-45838f068634",
+          "dispatch": "64a586161e1a423384d8bc0bc68f8992",
+          "profile": {
+            "path": "art-direction/characters/sarah/v1.json",
+            "bytes": 1032,
+            "sha256": "e8c0cd005e821a49af35c4be7262e419763a48a1088d55c52cfa2924bc653cab"
+          },
+          "profile_pointer": "",
+          "profile_record_sha256": "7a47a8a4655864b8840fc04ae84b1bea063230464d60d6d4511531e7807bfe58",
+          "prompt": {
+            "path": "production/portraits/prompts/sarah-v1.txt",
+            "bytes": 1076,
+            "sha256": "019e824fbe8be6296312e8347d452a1fe650176b2435aa20a473345c931be9a2"
+          },
+          "original": {
+            "path": "production/portraits/originals/sarah.png",
+            "sha256": "b78af75ffedee02ea8cb46870569d544439ed414d3305e5ab7e7c8b99b36824f",
+            "bytes": 3303028
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/sarah-4deb7910-2f00-8325-9d58-45838f068634.json",
+            "sha256": "22a72eda800c99d69385cf2d869b71408086d8210e3b709470861dae98e18a09",
+            "bytes": 2624
+          }
+        },
+        {
+          "person_id": "bera",
+          "name": "Bera",
+          "reference": "Genesis 14:2",
+          "worker": "000005",
+          "scheduler_run": "315f99c3-b350-8326-a9ed-89cd71da0195",
+          "dispatch": "e463a177e7d440b0ae3f38b0f50c2609",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/bera/profile_v1",
+          "profile_record_sha256": "edcc432d3a9508c9aab2c550042ae8acce762b95b74e53329db22aeda8683503",
+          "prompt": {
+            "path": "production/portraits/prompts/bera-v1.txt",
+            "bytes": 1227,
+            "sha256": "0198909a461c62069ee679fb4c8618f4fa41aa203ef5cd8011e5675448248d8a"
+          },
+          "original": {
+            "path": "production/portraits/originals/bera.png",
+            "sha256": "317e9f8bfcadf4ddf8729d6919b255fb11c1ac2ddd9fdd18af45821421247f83",
+            "bytes": 3608962
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/bera-315f99c3-b350-8326-a9ed-89cd71da0195.json",
+            "sha256": "bd1a4f34a04a623a29588ea2ef7da2de19b2b98a1e9effeeeb94228b783b78f3",
+            "bytes": 2784
+          }
+        }
+      ]
+    }
+  ]
+}
