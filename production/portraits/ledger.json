@@ -1109,6 +1109,12 @@
       "worker": "000004",
       "state": "assigned",
       "assigned_from": "0d4e8564ca0c423f2388992e036e503a18b5e0ba"
+    },
+    "irad": {
+      "id": "0a25baf606c64ef9aca75d63f662f695",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "09b96f162fc8f6bf41500696a2225238278a1719"
     }
   },
   "retired_zero_call_assignments": {
