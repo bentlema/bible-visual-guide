@@ -1,0 +1,371 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "8b1c88c2-c378-8331-bf6e-315b933b16b8",
+  "review_started_at": "2026-12-11T22:20:33.459133Z",
+  "reviewed_at": "2026-12-11T22:25:03+00:00",
+  "image_generation_calls": 0,
+  "ledger_edits": 0,
+  "prior_reviewer_occurrence": {
+    "scheduler_run": "4630c6a9-97a4-8326-ae06-a46c07ea87d2",
+    "recorded_status": "completed",
+    "completed_at": "2026-12-11T21:27:03.462312Z",
+    "report": {
+      "path": "production/portraits/reviews/4630c6a9-97a4-8326-ae06-a46c07ea87d2.json",
+      "bytes": 19335,
+      "sha256": "8b13d47f771c588369a9502cbc8f01f2de2860649af9f8fb3b5abce2bdacc60c"
+    },
+    "commit": "97b1df16b40cc9b0e7e29fba0dba5d1e30a75f92",
+    "push_ci": 48878675947
+  },
+  "assignment": {
+    "path": "production/portraits/keys/overview-45/reviewer-assignment.md",
+    "bytes": 730,
+    "sha256": "87227aaebef55761599b76d95719d48d1beca4e6bdaa02b98ae72cf4c01a582f",
+    "commit": "21dc720f7c1d86e5c7c53bcfb7f1967a045cc24b",
+    "push_ci": 48886105670
+  },
+  "source_commit": "21dc720f7c1d86e5c7c53bcfb7f1967a045cc24b",
+  "live_main_checked": "1f594fc61df21878b85ac93984596d496c0b8980",
+  "source_push_ci": 48886105670,
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "bytes": 4492936
+  },
+  "adah-wife-of-lamech": {
+    "person_id": "adah-wife-of-lamech",
+    "reference": "Genesis 4:19",
+    "owner_review": "pending",
+    "master_panel": 45,
+    "asset_integrity": "verified",
+    "inputs_and_receipt": {
+      "person_id": "adah-wife-of-lamech",
+      "name": "Adah",
+      "reference": "Genesis 4:19",
+      "worker": "000004",
+      "scheduler_run": "e62efc36-8294-832a-b8d6-dc96ac7c3daa",
+      "dispatch": "baf83ea906cc49fda68f92ab0fa72484",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/adah-wife-of-lamech/profile_v1",
+      "profile_record_sha256": "c244decfd514fd547279ecca4888130200aa79ac26962ea4cb1eb8bea580658a",
+      "prompt": {
+        "path": "production/portraits/prompts/adah-wife-of-lamech-v1.txt",
+        "bytes": 1211,
+        "sha256": "16fb04f40357accc98c6d10ac340232bde6540f3b0b05942dc31611dd5b6b9da"
+      },
+      "original": {
+        "path": "production/portraits/originals/adah-wife-of-lamech.png",
+        "sha256": "2e3bb9f4f46a6a395a55e9fa714f5af81c9e71763780d579c088f8afef127fe6",
+        "bytes": 3421512
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/adah-wife-of-lamech-e62efc36-8294-832a-b8d6-dc96ac7c3daa.json",
+        "sha256": "4d2791837d21986c06a2033f5cfe9d62e03b2adaf8cadb341c5f3da228e35bb0",
+        "bytes": 2813
+      }
+    },
+    "original_image": {
+      "mime_type": "image/png",
+      "width": 1024,
+      "height": 1536
+    },
+    "original_git_blob_sha": "b7fe9dacbb1708b1e3886402fbb5e03a7f4068d6",
+    "assignment_id": "593ec487201e47f69225396ab112f1bc",
+    "attempt": "a0e83329c2414a01bba46c05a7e28a2c",
+    "dispatch": "baf83ea906cc49fda68f92ab0fa72484",
+    "recorded_times": {
+      "reserved_at": "2026-12-11T21:25:11+00:00",
+      "authorized_at": "2026-12-11T21:29:02+00:00",
+      "saved_at": "2026-12-11T21:33:27+00:00"
+    },
+    "source_ledger": {
+      "path": "production/portraits/ledger.json",
+      "sha256": "b9953074237f13504b82559ebb58b9d2347ad379bcc250a409620a7142521069",
+      "bytes": 59886
+    },
+    "manifest": {
+      "path": "production/portraits/manifest.json",
+      "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+      "bytes": 335154
+    },
+    "manifest_review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    },
+    "publication_chain": [
+      {
+        "transition": "assignment",
+        "commit": "81a9a49dcf24e3a9b3cc8a6569cae9dfba80a04c",
+        "parent": "92183e7e0c84ca6ffc4b168046d0a0eaa96de983",
+        "commit_timestamp": "2026-12-11T14:02:54-07:00",
+        "push_ci": 48875130760,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "transition": "claim",
+        "commit": "9068de4eeb372672097bc112e485b3114c7aa3c8",
+        "parent": "d28171afd2871cfba6622704607010a8c52281ae",
+        "commit_timestamp": "2026-12-11T14:21:29-07:00",
+        "push_ci": 48878362346,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "transition": "reservation",
+        "commit": "4e649eaacb26585871a28925d6dd2672eedd1b82",
+        "parent": "97b1df16b40cc9b0e7e29fba0dba5d1e30a75f92",
+        "commit_timestamp": "2026-12-11T14:25:14-07:00",
+        "push_ci": 48879009963,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "transition": "authorization",
+        "commit": "8314736eb73b0484ee10d9bdfb1d48da60d1fdf8",
+        "parent": "4e649eaacb26585871a28925d6dd2672eedd1b82",
+        "commit_timestamp": "2026-12-11T14:29:05-07:00",
+        "push_ci": 48879651844,
+        "push_ci_conclusion": "success"
+      },
+      {
+        "transition": "saved result",
+        "commit": "37362323be0dc3ad942b2d71aa163a468b49be4c",
+        "parent": "8314736eb73b0484ee10d9bdfb1d48da60d1fdf8",
+        "commit_timestamp": "2026-12-11T14:33:37-07:00",
+        "push_ci": 48880441921,
+        "push_ci_conclusion": "success"
+      }
+    ],
+    "worker_occurrence": {
+      "task_slot": "000004",
+      "scheduler_run": "e62efc36-8294-832a-b8d6-dc96ac7c3daa",
+      "recorded_status": "completed",
+      "started_at": "2026-12-11T21:18:10.409170Z",
+      "completed_at": "2026-12-11T21:37:33.891406Z",
+      "result_created_at": "2026-12-11T21:37:33.318951Z",
+      "native_calls_reported": 1,
+      "native_call_start_reported": "2026-12-11T21:32:48.400Z",
+      "native_call_end_reported": "2026-12-11T21:33:03.540Z",
+      "native_call_duration_seconds_reported": 15.14,
+      "provider_usage": "unavailable",
+      "ownership": "The terminal result for the receipt UUID names the saved commit and exact original, prompt and receipt paths. It gives matching original size, SHA-256, PNG dimensions and exact push runs. The reported call falls after recorded authorization and before the receipt save, within the same completed occurrence."
+    },
+    "technical_findings": [
+      "Verified each transition's actual first parent, declared base, state and push CI. Each transition preserved the rest of the ledger. The saved result changed exactly the ledger, the new receipt and the original.",
+      "Matched the source ledger and manifest pins, individual profile pointer and canonical record digest, exact UTF-8 prompt and receipt parameters, original and receipt bytes at save and review, and decoded the complete PNG."
+    ],
+    "visual_findings": {
+      "scripture_and_artistic_scope": "Genesis 4:19 identifies Adah as one of Cain-line Lamech’s two wives and names Zillah as the other. Genesis 4:20–21 names Adah’s sons Jabal and Jubal. This Adah is distinct from Esau’s wife in Genesis 36:2. Adult stage, face, hair, complexion, proportions and clothing are proposed artistic choices.",
+      "observed": "An unlettered three-quarter adult study shows a high exposed forehead, thick inward brows, open brown eyes, pronounced cheek planes and an angular nose bridge over a broad rounded base. The jaw narrows below the cheekbones to a rounded chin. A smoke-blue woven wrap crosses a plain flax-colored tunic. Warm deep-brown skin, clear side-light shaping, fine hatching and a quiet warm-paper wash fit the collection.",
+      "comparison": "Ham’s wife and Hagar are the closest comparisons in complexion, brow weight and curl texture. Ham’s wife has a fuller lower face and narrower eye openings. Hagar has a shorter-looking forehead under the head covering and a more compact face. Lot’s younger daughter shares loose curls and Lot’s elder daughter shares the blue wrap. Adah’s heavier inner brows, broad nasal base and taper below pronounced cheekbones remain distinguishable in both comparisons. Eve and Cain’s wife have longer, looser waves and different brow-to-eye contours. Rachel, Leah, Rebekah and the other comparison subjects retained distinguishable facial silhouettes at the same scale.",
+      "uncertainties": "The curl texture is tight, but the mass falls well below the nape and is fuller than a literal close-cropped reading. The three-quarter angle affects apparent eye spacing and the head-and-shoulders crop leaves limb length unassessable. The visible neck and shoulder line support the narrow-frame impression."
+    },
+    "decision": "ready-for-owner-likeness-decision"
+  },
+  "genesis_women_comparison_sources": [
+    {
+      "panel": 2,
+      "person_id": "eve",
+      "original": {
+        "path": "art-direction/reference-recovery/early-family/rich-color/eve.png",
+        "sha256": "5a8f3a6b7b22dbdf20c75ce063ad1b98fadcaa0fad5e751f961012b4cc3c42ab",
+        "bytes": 3416582
+      }
+    },
+    {
+      "panel": 5,
+      "person_id": "cains-wife",
+      "original": {
+        "path": "art-direction/reference-recovery/early-family/rich-color/cains-wife.png",
+        "sha256": "5df9556b6775226cd246541b3b1265fba3218eb3873114ff33b42462b5101ac4",
+        "bytes": 3555713
+      }
+    },
+    {
+      "panel": 10,
+      "person_id": "noahs-wife",
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/noahs-wife.png",
+        "sha256": "2da30248c364da965df729183ba42895c2d1c9ba7110e83244e2b9630110b85b",
+        "bytes": 3343429
+      }
+    },
+    {
+      "panel": 12,
+      "person_id": "shems-wife",
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/shems-wife.png",
+        "sha256": "0257173773ac30e60f235a2bc9ed57417fcb73a5cb731621c017e68c01556097",
+        "bytes": 3607032
+      }
+    },
+    {
+      "panel": 14,
+      "person_id": "hams-wife",
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/hams-wife.png",
+        "sha256": "061d5859e6d05f9c658e655473d291dc4f6ddc86d351dfc47ff3129bb2471688",
+        "bytes": 3512903
+      }
+    },
+    {
+      "panel": 16,
+      "person_id": "japheths-wife",
+      "original": {
+        "path": "art-direction/reference-batches/noah-household-01/rich-color-v2/japheths-wife.png",
+        "sha256": "6d4f7e89b52c763feb2e6565de718c1c168fcb97593c3205010fbf1015fb565f",
+        "bytes": 3286237
+      }
+    },
+    {
+      "panel": 20,
+      "person_id": "sarah",
+      "original": {
+        "path": "production/portraits/originals/sarah.png",
+        "sha256": "b78af75ffedee02ea8cb46870569d544439ed414d3305e5ab7e7c8b99b36824f",
+        "bytes": 3303028
+      }
+    },
+    {
+      "panel": 23,
+      "person_id": "hagar",
+      "original": {
+        "path": "production/portraits/originals/hagar.png",
+        "sha256": "e5dd38add4efaf11f0cce926855d593bd4dbdd00afb35b8ae1e211d00cf63225",
+        "bytes": 3527193
+      }
+    },
+    {
+      "panel": 26,
+      "person_id": "lots-wife",
+      "original": {
+        "path": "production/portraits/originals/lots-wife.png",
+        "sha256": "9004c9adf1f2a6cd80a1395b42e8b72efe131c7b8569fa605dcbb30c9a62445e",
+        "bytes": 3559156
+      }
+    },
+    {
+      "panel": 27,
+      "person_id": "lots-elder-daughter",
+      "original": {
+        "path": "production/portraits/originals/lots-elder-daughter.png",
+        "sha256": "fe0d4e0394e20363402ff5c1a5d376e100bc1a1f29c98cd613c216ca8e30a3ac",
+        "bytes": 3521259
+      }
+    },
+    {
+      "panel": 28,
+      "person_id": "lots-younger-daughter",
+      "original": {
+        "path": "production/portraits/originals/lots-younger-daughter.png",
+        "sha256": "9c38543faecc2b0fc10cea2191f943f869980b1873c1fdff0712afbb75936c7c",
+        "bytes": 3532294
+      }
+    },
+    {
+      "panel": 31,
+      "person_id": "rebekah",
+      "original": {
+        "path": "production/portraits/originals/rebekah.png",
+        "sha256": "48faa3f77fa7cfcfde89c754254408a12bc98ff769b06ac69aaf74617a35e02f",
+        "bytes": 3684239
+      }
+    },
+    {
+      "panel": 33,
+      "person_id": "rebekahs-mother",
+      "original": {
+        "path": "production/portraits/originals/rebekahs-mother.png",
+        "sha256": "81f53ca80fa57eb3466db7ffafdaf5593d1c621fd9ccfdc7c11980ec383d46b5",
+        "bytes": 3908780
+      }
+    },
+    {
+      "panel": 38,
+      "person_id": "leah",
+      "original": {
+        "path": "production/portraits/originals/leah.png",
+        "sha256": "d8b17091b43221a6704f96e5442074c55721c92c5909510976aba1f230617bcb",
+        "bytes": 3694001
+      }
+    },
+    {
+      "panel": 41,
+      "person_id": "rachel",
+      "original": {
+        "path": "production/portraits/originals/rachel.png",
+        "sha256": "508f0542799160da6ce2f30f1e966eb5ebe5740b5fc9a8d4ceabbe3226859764",
+        "bytes": 3707324
+      }
+    }
+  ],
+  "keys": {
+    "pillow": "13.0.0",
+    "jpeg_turbo": "3.2.0",
+    "outputs": [
+      {
+        "path": "production/portraits/keys/adah-wife-of-lamech/key-001.png",
+        "sha256": "fca4d1b72c348aeb5f4fc55496b30263f01a7af5bdadcada80569a062421e83f",
+        "bytes": 182283,
+        "git_blob": "2f5e552047f90c3e76896efd357bf5a6162b9022",
+        "byte_identical": true,
+        "width": 330,
+        "height": 430,
+        "mime_type": "image/png"
+      },
+      {
+        "path": "production/portraits/keys/adah-wife-of-lamech/full-resolution.jpg",
+        "sha256": "68ef0a645fc94a729c7bef8e1cbd5203d744a80d4c70659f7ff5ee9f5c55ecbb",
+        "bytes": 899067,
+        "git_blob": "e1cab2868ea32ce8ce006e248b8264ee73de89aa",
+        "byte_identical": true,
+        "width": 1056,
+        "height": 1684,
+        "mime_type": "image/jpeg"
+      },
+      {
+        "path": "production/portraits/keys/overview-44/key.jpg",
+        "sha256": "47a96b446cb679597418c4bf2c876a651ac1694336c59dbeeac6706e51d0217a",
+        "bytes": 2984371,
+        "git_blob": "c2b52539fa7c4ee3e66b2fb1a8abc722ece547ad",
+        "byte_identical": true,
+        "width": 1980,
+        "height": 3440,
+        "mime_type": "image/jpeg"
+      },
+      {
+        "path": "production/portraits/keys/overview-45/key.jpg",
+        "sha256": "9ac7744c2aa9c2c40be26255ef00660634ae85ac83379d72e92788d997994672",
+        "bytes": 3037092,
+        "git_blob": "cc571c41d52f8463681ef9ac76260555d363874e",
+        "byte_identical": true,
+        "width": 1980,
+        "height": 3440,
+        "mime_type": "image/jpeg"
+      },
+      {
+        "path": "production/portraits/keys/overview-45/members.json",
+        "sha256": "c83919f2bde3f7f9a446d9270750cda1194de8d6a32c0f252e91cc5aa95dd5fd",
+        "bytes": 45709,
+        "git_blob": "4e634ba811e95f9c09fd9b6fe55acb0e479d5515",
+        "byte_identical": true
+      }
+    ],
+    "originals_fingerprinted": 45,
+    "prior_order_preserved_through_panel": 44,
+    "verification": "Re-rendered the single-portrait PNG and full-resolution JPEG from the pinned Adah original. Rebuilt the 45-person JPEG and ordered JSON from the 44-person ordered records followed by the independently matched Adah receipt member, verifying all 45 original size and SHA-256 pins. For the 14 recovered references, the published compositor uses historical labeled tiles and verifies their original fingerprints. The prior 44-person JPEG reproduced byte for byte before panel 45 was added. All three new images and the ordered JSON matched the published Git bytes. The Adah / Genesis 4:19 captions were visually checked in all three keys. Panel 45 is row 8, column 3."
+  },
+  "worker_b_attribution_hold": {
+    "person_id": "lamech-son-of-methusael",
+    "scheduler_run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+    "prior_report": "production/portraits/reviews/4630c6a9-97a4-8326-ae06-a46c07ea87d2.json",
+    "disposition": "The previous report’s attribution finding remains open. The recorded terminal result covers the duplicate execution. Preserve the spent dispatch, saved original and receipt. No Worker B reassignment or attribution decision was made in this review."
+  },
+  "owner_authority": "Mark decides each likeness. This report records pixel and provenance findings on the exact published version."
+}
