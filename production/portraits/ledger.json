@@ -1361,6 +1361,12 @@
         "sha256": "4d2791837d21986c06a2033f5cfe9d62e03b2adaf8cadb341c5f3da228e35bb0",
         "bytes": 2813
       }
+    },
+    "zillah": {
+      "id": "0e03095f6d0843cea2d321e28373e582",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "37362323be0dc3ad942b2d71aa163a468b49be4c"
     }
   },
   "retired_zero_call_assignments": {
