@@ -1238,6 +1238,12 @@
       "worker": "000004",
       "state": "assigned",
       "assigned_from": "5439d4360c5276f229228679ab3a470d5e9a11e3"
+    },
+    "lamech-son-of-methusael": {
+      "id": "18043e8e97cd43d7bbf3943b7e1f31e5",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "c3d5b1b88622e366584df22237317e03d06b294a"
     }
   },
   "retired_zero_call_assignments": {
