@@ -1,0 +1,25 @@
+{
+  "id": "a934accae9d9420781efb61949bfa361",
+  "worker": "000004",
+  "state": "dispatched",
+  "assigned_from": "8e1e574b657404a3cef9559c35fdf2ad4dbd9943",
+  "run": "14a11441-a3b0-832f-947f-44314b1bbe3f",
+  "claimed_from": "e671796ec86cda80336d53d23f291d4672928fc9",
+  "reserved_at": "2026-12-11T06:55:31+00:00",
+  "reserved_from": "afa318e34535cabfac2773ebc8e027700e9c3f01",
+  "attempt": "5a6236e9079c4f26985f9618ab38074b",
+  "prompt": {
+    "path": "production/portraits/prompts/sarah-v1.txt",
+    "bytes": 1076,
+    "sha256": "019e824fbe8be6296312e8347d452a1fe650176b2435aa20a473345c931be9a2"
+  },
+  "profile": {
+    "path": "art-direction/characters/sarah/v1.json",
+    "bytes": 1032,
+    "sha256": "e8c0cd005e821a49af35c4be7262e419763a48a1088d55c52cfa2924bc653cab"
+  },
+  "dispatch": "62e46caf680d44db9dc4119e1455f5c9",
+  "authorized_at": "2026-12-11T06:58:25+00:00",
+  "reserved_head": "95321a2910dc2a6e77bb6c194f637cee5fdb0fd6",
+  "proof": "8347563e1c367871d0e7b265099745e9a6d036459816feb347edbcb30c064721"
+}

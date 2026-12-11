@@ -1,0 +1,29 @@
+{
+  "task": "6b19dccb73c08190a5c4f655a10a4de5",
+  "last_run": {
+    "id": "14a11441-a3b0-832f-947f-44314b1bbe3f",
+    "recorded_status": "completed",
+    "scheduled_for": "2026-12-11T06:51:58Z",
+    "started_at": "2026-12-11T06:49:20.558251Z",
+    "completed_at": "2026-12-11T07:02:23.928312Z",
+    "chat_ref": {
+      "type": "chatgpt",
+      "id": "07734cd7-9418-8327-8bed-674034b4c51b"
+    }
+  },
+  "result": {
+    "run_id": "14a11441-a3b0-832f-947f-44314b1bbe3f",
+    "created_at": "2026-12-11T07:02:23.789772Z",
+    "scheduled_for": "2026-12-11T06:51:58Z",
+    "completed_at": "2026-12-11T07:02:23.928312Z",
+    "content_text": "Sarah’s reference portrait stopped before generation. I authorized the dispatch at 11:58:25 p.m. MST on December 10. Its push CI passed after midnight, and `verify-dispatch` rejected it with `Dispatch date changed`.\n\n**Native image calls: 0.** The dispatch proof is unconsumed. The live ledger still shows `dispatched`, with no original or worker receipt. The dispatch is pending reconciliation. [Dispatch commit](https://github.com/bentlema/bible-visual-guide/commit/62ae7cc0d786eb4ea5bbe0c4a0a436713e2f54c3)\n\nWorker occurrence `14a11441-a3b0-832f-947f-44314b1bbe3f` · Dispatch `62e46caf680d44db9dc4119e1455f5c9`\n\nExact push CI passed for the [assignment](https://github.com/bentlema/bible-visual-guide/actions/runs/48730905978), [claim](https://github.com/bentlema/bible-visual-guide/actions/runs/48731660866), [reservation](https://github.com/bentlema/bible-visual-guide/actions/runs/48732134608), and [dispatch](https://github.com/bentlema/bible-visual-guide/actions/runs/48732511212).",
+    "content_truncated": false,
+    "chat_ref": {
+      "type": "chatgpt",
+      "id": "07734cd7-9418-8327-8bed-674034b4c51b"
+    },
+    "is_unread": true,
+    "requires_user_action": false,
+    "is_failure_message": false
+  }
+}
