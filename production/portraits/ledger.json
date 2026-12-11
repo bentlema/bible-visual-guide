@@ -1318,6 +1318,12 @@
         "sha256": "6c7ca21886e606ae5f91a29796fc714a116fa00863aea55a8909c7f4490538d2",
         "bytes": 2945
       }
+    },
+    "adah-wife-of-lamech": {
+      "id": "593ec487201e47f69225396ab112f1bc",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "92183e7e0c84ca6ffc4b168046d0a0eaa96de983"
     }
   },
   "retired_zero_call_assignments": {
