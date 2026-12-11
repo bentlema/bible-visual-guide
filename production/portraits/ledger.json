@@ -186,8 +186,10 @@
     "abraham": {
       "id": "09b7bbc7e81c4178a14af63bc4660588",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "9add25818f902e7cef83c4d79cbee74dbc9a5cba"
+      "state": "claimed",
+      "assigned_from": "9add25818f902e7cef83c4d79cbee74dbc9a5cba",
+      "run": "a1e5057e-5fd8-832d-8f06-bbd28b2c723e",
+      "claimed_from": "5da6ebbead4dcf25158f22e6f229d5b2fdc001bc"
     },
     "lot": {
       "id": "f5a4910df9c54fc9aafc17c342daaa0e",
