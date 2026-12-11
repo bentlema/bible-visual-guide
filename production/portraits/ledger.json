@@ -100,10 +100,23 @@
     "nimrod": {
       "id": "71bd9ae8a3a8467ca88676bc1c7c66c0",
       "worker": "000004",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "b4c32a1e586ae06fc387673c1bd796c999292abd",
       "run": "0c19f922-1bd0-832c-be2e-606b6f530b3f",
-      "claimed_from": "a71f1c087d9ace35badbd444983ca4c8c1891058"
+      "claimed_from": "a71f1c087d9ace35badbd444983ca4c8c1891058",
+      "reserved_at": "2026-12-11T06:10:42+00:00",
+      "reserved_from": "3579ca1984fa1cf198cc5fcba1ec7cd79a514581",
+      "attempt": "04a28fde7e834caaa129cb36acb299ce",
+      "prompt": {
+        "path": "production/portraits/prompts/nimrod-v1.txt",
+        "bytes": 1311,
+        "sha256": "f940f312d3f18193bc7fcedf13c10d8212202fcd354fc13d5993a64928bfa5f8"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      }
     },
     "terah": {
       "id": "4cf01f7536244d049358ba83126a0dac",
