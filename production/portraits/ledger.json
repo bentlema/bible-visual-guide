@@ -318,6 +318,12 @@
         "sha256": "5063b0740c5a1e8df4785cbfa6b53d4ec72da36bf866f176a51ef6b858db609c",
         "bytes": 2950
       }
+    },
+    "bera": {
+      "id": "52a2735551424cf4a14424d8154d9195",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "2bbd53f8fd251748c22c7d8f085221b297ec9ab9"
     }
   },
   "retired_zero_call_assignments": {
