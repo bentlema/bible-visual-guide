@@ -1,0 +1,281 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "6761a4e2-bdb4-8328-82f2-4ea5b5af8649",
+  "review_started_at": "2026-12-11T18:37:56.318983Z",
+  "reviewed_at": "2026-12-11T18:42:47+00:00",
+  "image_generation_calls": 0,
+  "assignment": {
+    "path": "production/portraits/keys/overview-40/reviewer-assignment.md",
+    "bytes": 1036,
+    "sha256": "d20037b9b6b902a4cdd4091bbd1e52b2de13bee1d3258d482c678dbbb9358474",
+    "commit": "2b068d0b6cea8da64df9ac108f3dca8d4e371a10",
+    "push_ci": 48845888143
+  },
+  "source_commit": "2b068d0b6cea8da64df9ac108f3dca8d4e371a10",
+  "source_push_ci": 48845888143,
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "irad": {
+    "decision": "ready-for-owner-likeness-decision",
+    "owner_review": "pending",
+    "person_id": "irad",
+    "reference": "Genesis 4:18",
+    "worker_occurrence": {
+      "task_slot": "000005",
+      "scheduler_run": "906ed378-8674-832f-b06d-f6a2d3e54310",
+      "recorded_status": "completed",
+      "native_calls_reported": 1,
+      "started_at": "2026-12-11T17:34:27.207813Z",
+      "completed_at": "2026-12-11T17:58:00.645194Z"
+    },
+    "publication_chain": [
+      {
+        "transition": "assignment",
+        "commit": "7f7dbb83ada4cea67650eaf906d9b0ea33306a2c",
+        "push_ci": 48831945051
+      },
+      {
+        "transition": "claim",
+        "commit": "fab3f213a38e8b49fd5066a18b5bfd496a079a3b",
+        "push_ci": 48839078127
+      },
+      {
+        "transition": "reservation",
+        "commit": "0dceaa8d01b6210d3c995982c943c7c5a9decc2a",
+        "push_ci": 48839710563
+      },
+      {
+        "transition": "dispatch",
+        "commit": "203b044ecc560001f2bd7d8434b581d79210653d",
+        "push_ci": 48840442122
+      },
+      {
+        "transition": "saved result",
+        "commit": "e2b577829fe73aed4fa0992204298928f496edaf",
+        "push_ci": 48841322061
+      }
+    ],
+    "assignment_id": "0a25baf606c64ef9aca75d63f662f695",
+    "attempt": "294178de7c1b4616abefd12380120b27",
+    "dispatch": "1ed7749194104a22b9b85c18fdea02dd",
+    "inputs_and_receipt": {
+      "person_id": "irad",
+      "name": "Irad",
+      "reference": "Genesis 4:18",
+      "worker": "000005",
+      "scheduler_run": "906ed378-8674-832f-b06d-f6a2d3e54310",
+      "dispatch": "1ed7749194104a22b9b85c18fdea02dd",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/irad/profile_v1",
+      "profile_record_sha256": "33ad66a85e828f5c55d4a0fb69cd302c28c9c8bddb2d1d2da67451dbe9670e0a",
+      "prompt": {
+        "path": "production/portraits/prompts/irad-v1.txt",
+        "bytes": 1234,
+        "sha256": "c5dd93e8f122f4dfa12629373f197da71d5d607dab141b5b29dc42746453855a"
+      },
+      "original": {
+        "path": "production/portraits/originals/irad.png",
+        "sha256": "b0f158acf9e9ce3a6c5796f421a514f96a740648b006e768f5943ea0e04a4f92",
+        "bytes": 3528457
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/irad-906ed378-8674-832f-b06d-f6a2d3e54310.json",
+        "sha256": "52bf2c6bdb7bbf4566743aea09eb2cc049febf6c746511435554e6d84f6d68ee",
+        "bytes": 2791
+      }
+    },
+    "original_image": {
+      "mime_type": "image/png",
+      "width": 1086,
+      "height": 1448
+    },
+    "input_checks": [
+      "All five source rows identify the same assignment and worker. The four claimed-through-result rows bind the matched completed worker occurrence. The attempt and dispatch agree with the preserved receipt and Git parents.",
+      "Read and fingerprinted the prompt, whole registry and individual profile. The receipt parameters match the 1,234 UTF-8 prompt bytes exactly, with transparent_background false. Decoded all original pixels from the pinned PNG and matched its published size and SHA-256."
+    ],
+    "visual_findings": {
+      "scripture_and_artistic_scope": "Genesis 4:18 in the verified KJV PCE identifies Irad as Enoch’s son and Mehujael’s father. The adult stage, features, complexion, hair, clothes and suggested family resemblance are artistic choices.",
+      "observed": "Turned adult head, high angular cheek plane with a distinct hollow below it, near eye under a dark angled brow, warm umber irises, angular nasal bridge and rounded nasal base, swept mostly straight dark hair with an angled temple hairline, sun-browned complexion and a visibly long neck. The smoke-blue woven wrap over a plain light tunic and fine hatching within warm washes fit the reference style.",
+      "comparison": "Jacob is the nearest likeness risk. Both share long necks, dark brows and hair, three-quarter poses and blue wraps. Irad’s cheek plane is more sharply hollowed beneath the cheekbone, the nose base is rounder and the jaw silhouette is more squared by a fuller short beard. Jacob’s upper nose appears slimmer, the lower face tapers more distinctly, and the longer curling forelock and temple curls change the outline. Ahuzzath shows fuller cheeks, a pronounced central hairline and a more rounded nasal tip; Esau shows broader facial and neck planes, a heavier brow and prominent copper curls. Isaac adds a longer, more prominent nose and visibly older eye lines and a longer beard.",
+      "uncertainties": "The short-jaw design is partly masked by Irad’s beard. Perspective limits any exact judgment of close-set eyes or the subtle concavity at the top of the nose bridge. The visible brow reads fuller and more continuous than a strongly broken arch. The wrap masks much of the upper build."
+    },
+    "labeled_keys": [
+      {
+        "path": "production/portraits/keys/irad/key-001.png",
+        "bytes": 202164,
+        "sha256": "5974086eedee81d5eafd420851639c5d3ccece5403c51b68c2971bbe389899a8",
+        "width": 330,
+        "height": 430,
+        "byte_identical": true
+      },
+      {
+        "path": "production/portraits/keys/irad/full-resolution.jpg",
+        "bytes": 936984,
+        "sha256": "76e1bfbf30939217cecf90aaf0d2bbf6ce4930addd1918aac0e816b368c3be18",
+        "width": 1118,
+        "height": 1596,
+        "byte_identical": true
+      }
+    ],
+    "master_panel": 40
+  },
+  "isaac_integration": {
+    "decision": "passes-independent-integration-review",
+    "person_id": "isaac",
+    "reference": "Genesis 17:19",
+    "owner_decision": "approved",
+    "owner_evidence": "https://github.com/bentlema/bible-visual-guide/issues/18#issuecomment-7626578343",
+    "pr_number": 19,
+    "pr_head": "1222b451f1ba7f3029e325ed5a7768eb524821f4",
+    "pr_head_ci": 48820897115,
+    "prior_independent_review": {
+      "path": "production/portraits/reviews/af7e6f1b-4f70-832d-9747-4c66a541592a.json",
+      "bytes": 15558,
+      "sha256": "33a61b2b30a23a79066e3164326a97c367baf24f60f006c0863c5d129d709276"
+    },
+    "prior_review_push_ci": 48838444983,
+    "source_owner_record": {
+      "path": "production/portraits/incidents/isaac-owner-recovery.json",
+      "bytes": 1299,
+      "sha256": "d77e3a5a8a2c01195719fce62ac7646b8eade9e32eba47e2e5457a4af328d040"
+    },
+    "recovery_receipt": {
+      "path": "production/portraits/recoveries/isaac.json",
+      "bytes": 1791,
+      "sha256": "2935f937ce211fc7a78cf45462644a10abf58b07f7b40b5bdbe816e20bb0a8c0"
+    },
+    "original": {
+      "path": "production/portraits/originals/isaac.png",
+      "bytes": 3652784,
+      "sha256": "d14e6caac11842b9a22aa19d31d7cced7c53c9f07d2a28206ac7b01de0745630",
+      "git_blob_sha": "acdfd1bc5f538112686082c67bf3814aafcf5b51",
+      "width": 1086,
+      "height": 1448,
+      "mime_type": "image/png"
+    },
+    "profile": {
+      "path": "art-direction/characters/isaac/v1.json",
+      "bytes": 1374,
+      "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+    },
+    "reported_prompt": {
+      "path": "production/portraits/prompts/isaac-v1.txt",
+      "bytes": 1046,
+      "sha256": "f6cbf0f0754159604b00fa08e6b0e7fb2a077219648f5107ef98d286da928581"
+    },
+    "prompt_provenance": "The reported separate-conversation prompt matches the pinned v1 text. The owner’s PNG and the chat WebP are distinct assets. The recovery evidence supplies no independent worker receipt for the separate generation.",
+    "approval_binding": "Mark’s prior approval and his reported local checksum are tied to the exact PNG at PR #19 head. Git confirmed identical original and owner-record blobs at that head and the integration. The independently reviewed PNG digest and decoded dimensions match. The separate WebP rendition has a different digest. The frozen owner record describes the pre-integration state, and the separate recovery receipt records the now-integrated original.",
+    "verification": {
+      "guarded_verifier": "python3 scripts/import_isaac_recovery.py",
+      "verified_files": 5,
+      "regression_command": "python3 -m unittest discover -s tests -p test_isaac_owner_recovery.py -v",
+      "regressions_passed": [
+        "idempotence and accounting",
+        "original and owner substitution rejected",
+        "changed spent row or incident rejected",
+        "conflicting destination blocks whole import"
+      ],
+      "replay": "In an isolated checkout of the exact pre-integration parent, replayed and repeated the import with both source blobs extracted from PR #19. The verifier passed and all five resulting files matched the published bytes.",
+      "family_key": {
+        "path": "production/portraits/keys/isaac-family/full-resolution.jpg",
+        "bytes": 5950694,
+        "sha256": "166f0e8a1c9b5ca9bbe958c9bb990dc4e6adda0ad80de362dbe84c51ee3d0554",
+        "width": 3405,
+        "height": 3208,
+        "byte_identical": true
+      },
+      "family_key_receipt": {
+        "path": "production/portraits/keys/isaac-family/receipt.json",
+        "bytes": 7151,
+        "sha256": "f8233d700274b1a3a81d389ed9bf2d7838ba72e5f58d0625ce6c68c4d5f62177"
+      },
+      "family_order": [
+        "abraham",
+        "isaac",
+        "sarah",
+        "rebekah",
+        "esau",
+        "jacob"
+      ],
+      "master_panel": 39
+    },
+    "accounting": {
+      "integration_parent": "f4f271486da5f8932e7afa90963c0fdd1ab68595",
+      "ledger": {
+        "path": "production/portraits/ledger.json",
+        "bytes": 51025,
+        "sha256": "17cbe220ac2e62e8abf79429b72daa400cc07b67a262bb6791ac86dbc2e3072a"
+      },
+      "narrative_queue": {
+        "path": "production/queue.json",
+        "bytes": 106792,
+        "sha256": "21839aae9bf2839d6ec01322daae679863e58c4ac1a468131017165654f34226"
+      },
+      "ledger_and_narrative_bytes_identical": true,
+      "manifest_and_peer_rows_preserved": true,
+      "historical_state": "spent-no-original",
+      "historical_dispatch": "26a6eb0beeda4980a69bd5ee33d2e94b",
+      "historical_spent_row_sha256": "7870d466f2c6ab9b8414dab1e4b313b72d70e02e2ea2cb074c5e93dce1e05fdd",
+      "historical_dispatch_commit": "ed0d9924900b2ae72d5422a93e42d301ef08bc7d",
+      "historical_dispatch_push_ci": 48753855062,
+      "historical_assignment": "292024177f944f61837bd318ad4d0155",
+      "historical_worker_occurrence": "ff24d992-39bc-832c-a862-b69f73dd4708",
+      "historical_reserved_at": "2026-12-11T09:21:21+00:00",
+      "historical_authorized_at": "2026-12-11T09:24:51+00:00",
+      "historical_incident": {
+        "path": "production/portraits/incidents/isaac-spent.json",
+        "bytes": 775,
+        "sha256": "f345f15a4a4b4c43e28887015987f6794353fada3f308582a9ac17dd4132b726"
+      },
+      "historical_incident_review": {
+        "path": "production/portraits/incidents/isaac-spent-review.json",
+        "bytes": 4597,
+        "sha256": "b73ac622c56f09844d54eb7c1e5690b05a482b84bc64ea23d3a4ea8c0183b5a8"
+      },
+      "historical_charge": 1,
+      "historical_http_status": 400,
+      "historical_returned_original": false,
+      "native_rows_charged_before_and_after": 26,
+      "saved_native_rows": 25,
+      "assigned_unspent_rows": 2,
+      "unspent_first_attempts": 347,
+      "finding": "The terminal-dispatch snapshot exactly matches the dispatched row from Git. The closed row, reservation and authorization timestamps, historical incident and review, peer rows and original call charge survived byte for byte. Isaac remains ineligible for a new first assignment. The owner-supplied original has its own recovery receipt."
+    }
+  },
+  "shared_master_key": {
+    "prior_render": {
+      "path": "production/portraits/keys/overview-38/key.jpg",
+      "bytes": 2611852,
+      "sha256": "4a11ca868881d8bd728ae09d17e644354b01c1b101c3a34083f6e7524c96f3b2",
+      "width": 1980,
+      "height": 3010,
+      "byte_identical": true
+    },
+    "current_render": {
+      "path": "production/portraits/keys/overview-40/key.jpg",
+      "bytes": 2726839,
+      "sha256": "2824c8838962dbc5329f3c60c46c096c60312ef806e44a912053a2b3f091012a",
+      "width": 1980,
+      "height": 3010,
+      "byte_identical": true
+    },
+    "ordered_members": {
+      "path": "production/portraits/keys/overview-40/members.json",
+      "bytes": 39697,
+      "sha256": "c4271492f53124998cff69db18b79ab3dc0b4c38be6e28d69c236d0294c4706a"
+    },
+    "original_fingerprints_verified": 40,
+    "prior_order_and_sources_unchanged_through_panel": 38,
+    "verification": "Rebuilt the master locally with Pillow 13.0.0. The composer reproduced the prior 38-panel JPEG before adding Isaac and Irad, then matched the published expanded JPEG and ordered JSON byte for byte. Decoded and fingerprinted every listed original."
+  }
+}
