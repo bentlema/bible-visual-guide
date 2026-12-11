@@ -555,8 +555,10 @@
     "lots-elder-daughter": {
       "id": "fcb7cf9200024dadbf826505addc2964",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "0791b7e3cdf53d6ae430efe7ea358e6e5a24ccf1"
+      "state": "claimed",
+      "assigned_from": "0791b7e3cdf53d6ae430efe7ea358e6e5a24ccf1",
+      "run": "0d821720-5688-832f-9fb2-c8f877a0383a",
+      "claimed_from": "c7054200fa4e9f505a7e2ba98af62ca91b4ef58f"
     }
   },
   "retired_zero_call_assignments": {
