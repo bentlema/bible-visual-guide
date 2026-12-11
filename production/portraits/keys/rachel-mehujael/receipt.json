@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "rachel-mehujael",
+  "source_commit": "5439d4360c5276f229228679ab3a470d5e9a11e3",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "b26ab8c3c52e06378f70ea1586e0d90637401e5d10dd68dd8fe9a1fd97b3c5fa",
+    "bytes": 54285
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "fcba02d6a40bcd84d96954efe690230826528a4e42da99f9f9d6933e5c9e37b3",
+      "bytes": 403898,
+      "members": [
+        {
+          "person_id": "rachel",
+          "name": "Rachel",
+          "reference": "Genesis 29:16",
+          "worker": "000004",
+          "scheduler_run": "c7e7276e-61b8-8321-8086-f8f3852f9aec",
+          "dispatch": "3e0f8c06ca5c4e1092f0ae359e2a4da5",
+          "profile": {
+            "path": "art-direction/characters/rachel/v1.json",
+            "bytes": 654,
+            "sha256": "a1e1a7c3b35adb374a43884f32495fa2f977a9bfd700d2643e26f91a0c83dda0"
+          },
+          "profile_pointer": "",
+          "profile_record_sha256": "264e10b1bc95dd03212b7db01217a827bb4b1d90c33edd47eb032c8f288f5d38",
+          "prompt": {
+            "path": "production/portraits/prompts/rachel-v1.txt",
+            "bytes": 1038,
+            "sha256": "4c00b117082364c9c1cf432714eef7da683704b930eea071f24984d8f5210c1e"
+          },
+          "original": {
+            "path": "production/portraits/originals/rachel.png",
+            "sha256": "508f0542799160da6ce2f30f1e966eb5ebe5740b5fc9a8d4ceabbe3226859764",
+            "bytes": 3707324
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/rachel-c7e7276e-61b8-8321-8086-f8f3852f9aec.json",
+            "sha256": "f5ec656c5f51e239d3302200b1e2aaefe9f7cb0493ec08b5eb946fe36f40bcfe",
+            "bytes": 2589
+          }
+        },
+        {
+          "person_id": "mehujael",
+          "name": "Mehujael",
+          "reference": "Genesis 4:18",
+          "worker": "000005",
+          "scheduler_run": "331014ff-6ce0-8330-b351-7b56ba57cdcf",
+          "dispatch": "9d6e02a68e5f488a9558f206a5722c25",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/mehujael/profile_v1",
+          "profile_record_sha256": "e4cc0767034c59bd33deb462483f162a9231876fd1cae5fcdc077cd3f4338396",
+          "prompt": {
+            "path": "production/portraits/prompts/mehujael-v1.txt",
+            "bytes": 1240,
+            "sha256": "a30c7f171b003078a6c67544b6ab513c068e0bd75d2496a98a59587aa5709b15"
+          },
+          "original": {
+            "path": "production/portraits/originals/mehujael.png",
+            "sha256": "55ace47abd0fa05afa331c0beebac3f26ebb945af17d63eec2da445bf5a959f7",
+            "bytes": 3453702
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/mehujael-331014ff-6ce0-8330-b351-7b56ba57cdcf.json",
+            "sha256": "ff687b163e777fc983586f480bca4a67e81cde1df711fdd75fd413d1e7f6de66",
+            "bytes": 2809
+          }
+        }
+      ]
+    }
+  ]
+}

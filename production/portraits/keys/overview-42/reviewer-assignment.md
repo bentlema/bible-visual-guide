@@ -1,0 +1,3 @@
+# Reviewer 000006 · Rachel and Mehujael
+
+Match the Rachel and Mehujael receipts to the terminal worker occurrences and successful result commits 21a0c83 and 5439d43. Check the exact profile, prompt, original fingerprints and decoded dimensions. Inspect both full-resolution originals against the written profiles. Compare Rachel with Leah, and Mehujael with Irad, for distinguishing facial features and family resemblance. Rebuild the small key, full-resolution comparison and 42-person master and compare exact bytes. Publish findings for each person under the actual fresh reviewer occurrence on main, verify expected-head publication and push CI. Mark decides final likenesses. Zero image calls or ledger edits.

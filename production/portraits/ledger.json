@@ -1232,6 +1232,12 @@
         "sha256": "ff687b163e777fc983586f480bca4a67e81cde1df711fdd75fd413d1e7f6de66",
         "bytes": 2809
       }
+    },
+    "methusael": {
+      "id": "164a0fff5b2a415eb65231fdc69cf025",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "5439d4360c5276f229228679ab3a470d5e9a11e3"
     }
   },
   "retired_zero_call_assignments": {
