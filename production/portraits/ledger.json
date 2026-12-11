@@ -1107,8 +1107,10 @@
     "rachel": {
       "id": "0cf393819bb84f3092f26284b005a6bc",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "0d4e8564ca0c423f2388992e036e503a18b5e0ba"
+      "state": "claimed",
+      "assigned_from": "0d4e8564ca0c423f2388992e036e503a18b5e0ba",
+      "run": "c7e7276e-61b8-8321-8086-f8f3852f9aec",
+      "claimed_from": "ed8f194bdfabef207f19a5f06e77ec15fa0c958a"
     },
     "irad": {
       "id": "0a25baf606c64ef9aca75d63f662f695",
