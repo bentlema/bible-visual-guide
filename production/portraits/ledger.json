@@ -401,7 +401,7 @@
     "melchizedek": {
       "id": "0a9adf13ada54691a996adcc4403cd7e",
       "worker": "000004",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "88b7dfe983fe1efe7995307f33fe14201e051069",
       "run": "8d38bb4a-245c-8332-9ee8-1888dfedf58c",
       "claimed_from": "e0545d72ce79b0d977e86c775950bace36cf8767",
@@ -421,7 +421,25 @@
       "dispatch": "8ec0d468965446f787f7119f5fb8a1ac",
       "authorized_at": "2026-12-11T08:34:31+00:00",
       "reserved_head": "df58ddea100a646c118df1d9327dd4892ce393e5",
-      "proof": "ea2867ef65f9430d902d965057e7bc3c963dd485cb9b51827a5a19fff454cad8"
+      "proof": "ea2867ef65f9430d902d965057e7bc3c963dd485cb9b51827a5a19fff454cad8",
+      "original": {
+        "path": "production/portraits/originals/melchizedek.png",
+        "sha256": "cc82450ab83abbe4a2c2d71a409e36b48d224a02a0df2909b36317e87357c6c3",
+        "bytes": 3269050
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "c92a9cfa568cc13095562593ff2a8e7483940e51",
+      "saved_at": "2026-12-11T08:38:23+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/melchizedek-8d38bb4a-245c-8332-9ee8-1888dfedf58c.json",
+        "sha256": "d44b8f11ae0778780370b499befa3c186a14ff5786fc4618fc035e63d50214d6",
+        "bytes": 2925
+      }
     },
     "hagar": {
       "id": "7d866fb659c54e588172033368a54e32",
