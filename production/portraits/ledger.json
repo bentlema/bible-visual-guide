@@ -186,10 +186,23 @@
     "abraham": {
       "id": "09b7bbc7e81c4178a14af63bc4660588",
       "worker": "000004",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "9add25818f902e7cef83c4d79cbee74dbc9a5cba",
       "run": "a1e5057e-5fd8-832d-8f06-bbd28b2c723e",
-      "claimed_from": "5da6ebbead4dcf25158f22e6f229d5b2fdc001bc"
+      "claimed_from": "5da6ebbead4dcf25158f22e6f229d5b2fdc001bc",
+      "reserved_at": "2026-12-11T06:32:56+00:00",
+      "reserved_from": "f1ac5b69a071f70317dc9b6d2243ae2eed17a579",
+      "attempt": "10c81003f7214cd88a3867a5d4c45779",
+      "prompt": {
+        "path": "production/portraits/prompts/abraham-v1.txt",
+        "bytes": 1072,
+        "sha256": "c4249615c82c130ee2bad905b21fe7d4ceb4b3ca2ac389a466f11c137da79618"
+      },
+      "profile": {
+        "path": "art-direction/characters/abraham/v1.json",
+        "bytes": 1062,
+        "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+      }
     },
     "lot": {
       "id": "f5a4910df9c54fc9aafc17c342daaa0e",
