@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "methusael-lamech",
+  "source_commit": "81a9a49dcf24e3a9b3cc8a6569cae9dfba80a04c",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "e51ebd8a9a488911a6b5fd46dc37fb7cc97511104db220176c0bf0c46f0012af",
+    "bytes": 58214
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "31e1370b5c66d823dab8e5a7a649b00b5515ec98afc6ac155edcac560b788b80",
+      "bytes": 406280,
+      "members": [
+        {
+          "person_id": "methusael",
+          "name": "Methusael",
+          "reference": "Genesis 4:18",
+          "worker": "000004",
+          "scheduler_run": "d17ff5d3-e668-8324-81e0-972ab48830ee",
+          "dispatch": "9452f9fa0cbf4fb2be9c27dc4dd182ff",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/methusael/profile_v1",
+          "profile_record_sha256": "68db31778a878e1b8f42b341f454cedb828142bae91bc873490f0fd74c52fc4f",
+          "prompt": {
+            "path": "production/portraits/prompts/methusael-v1.txt",
+            "bytes": 1250,
+            "sha256": "0a9f0e0ee14515d9f93866bdb81b66257028ea26dd9255408cfbf62b8f784cff"
+          },
+          "original": {
+            "path": "production/portraits/originals/methusael.png",
+            "sha256": "237e139950f4c8859b75b7fb1fda7f4bb1d93d48918b3b2a1730636ded152ba4",
+            "bytes": 3686424
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/methusael-d17ff5d3-e668-8324-81e0-972ab48830ee.json",
+            "sha256": "e1f6ea10856c1eba666cf876f723f87b188b46fdf78a2bf897f5c0d2388b302e",
+            "bytes": 2822
+          }
+        },
+        {
+          "person_id": "lamech-son-of-methusael",
+          "name": "Lamech",
+          "reference": "Genesis 4:18",
+          "worker": "000005",
+          "scheduler_run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+          "dispatch": "868ceff0bf4e4fa2a7136fe46ba41edd",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/lamech-son-of-methusael/profile_v1",
+          "profile_record_sha256": "7524a3cad6c1c7acc124255ce9a355a035ad5c5c7d8bab0774d8b8169b9cd7a2",
+          "prompt": {
+            "path": "production/portraits/prompts/lamech-son-of-methusael-v1.txt",
+            "bytes": 1331,
+            "sha256": "480d2b6fabeb13fd1910c53ffdeb8bd9601ae1502e6b7dad43705a2989214c2e"
+          },
+          "original": {
+            "path": "production/portraits/originals/lamech-son-of-methusael.png",
+            "sha256": "ca059d35af76a3f2761db4d4da37e67d1424fcf20523818f257a18ef456ba9a1",
+            "bytes": 3473248
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/lamech-son-of-methusael-43ee0c46-a254-832d-a521-69002cc5eeaf.json",
+            "sha256": "6c7ca21886e606ae5f91a29796fc714a116fa00863aea55a8909c7f4490538d2",
+            "bytes": 2945
+          }
+        }
+      ]
+    }
+  ]
+}
