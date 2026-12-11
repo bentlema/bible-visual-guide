@@ -630,6 +630,12 @@
         "sha256": "5a565af38e33cb7f64137337c48c1eaadf88279cb98b2f9ac5f50e06329cd64c",
         "bytes": 3008
       }
+    },
+    "lots-younger-daughter": {
+      "id": "9e786292f79948de90097cfadb035fe3",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "7e535393848693e4fda8218914fd4a2464487dee"
     }
   },
   "retired_zero_call_assignments": {
