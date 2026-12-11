@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "af7e6f1b-4f70-832d-9747-4c66a541592a",
+  "review_started_at": "2026-12-11T17:16:14.699638Z",
+  "reviewed_at": "2026-12-11T17:37:40Z",
+  "image_generation_calls": 0,
+  "verified_live_head": "a91b65157d16b305a33206cade7204b135c7a543",
+  "assignment": {
+    "path": "production/portraits/keys/ahuzzath-leah/reviewer-assignment.md",
+    "git_blob_sha": "3d382179eda2db82938f666ab83676504477c3e4",
+    "commit": "0d4e8564ca0c423f2388992e036e503a18b5e0ba",
+    "push_ci": 48831818067
+  },
+  "source_commit": "f202750267840dc91be620ef9ad909e4d5cb5fc4",
+  "source_push_ci": 48827947300,
+  "inputs": {
+    "ledger": {
+      "path": "production/portraits/ledger.json",
+      "sha256": "b7e00416312b78eed92524578fca688745a79800fa68ebdc019059281fad68ce",
+      "bytes": 48828
+    },
+    "manifest": {
+      "path": "production/portraits/manifest.json",
+      "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+      "bytes": 335154
+    },
+    "review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    }
+  },
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "bytes": 4492936
+  },
+  "pillow": "13.0.0",
+  "candidates": [
+    {
+      "person_id": "ahuzzath",
+      "name": "Ahuzzath",
+      "reference": "Genesis 26:26",
+      "worker": "000004",
+      "scheduler_run": "3862e143-e1b4-8321-9aa0-417b558a4169",
+      "dispatch": "ad8e73b8030a4d43be535208741dce71",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/ahuzzath/profile_v1",
+      "profile_record_sha256": "cd3d0d830af728d380b80861e2166b307596ff01bdb0edde9d13aeaed7a535a2",
+      "prompt": {
+        "path": "production/portraits/prompts/ahuzzath-v1.txt",
+        "bytes": 1249,
+        "sha256": "e9f6b44d829bca9568757bb7791215a1b5a8e000ceaf5eaa42fa475acd43d29e"
+      },
+      "original": {
+        "path": "production/portraits/originals/ahuzzath.png",
+        "sha256": "add08d8e48ffbe05d62356023201995e541b350e5bf1db01f1ca6de0fe36df97",
+        "bytes": 3653716
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ahuzzath-3862e143-e1b4-8321-9aa0-417b558a4169.json",
+        "sha256": "62ee4d9f0e96f231063d7e95abe34284890ab8e372702e2dc3bc1e73b9892bd5",
+        "bytes": 2818
+      },
+      "assignment_id": "7866e44ab7c04d03a2fd0b7ecbfcb61f",
+      "attempt": "e19cc77747e24c4aa2bb76239d9e7b93",
+      "transitions": [
+        {
+          "state": "assigned",
+          "commit": "95d6cc458c2413072d343dc55ea8f59512e39a1b",
+          "push_ci": 48818198141
+        },
+        {
+          "state": "claimed",
+          "commit": "5241e2b509e17afc7036743187992d57fc96f0e4",
+          "push_ci": 48822674220
+        },
+        {
+          "state": "reserved",
+          "commit": "088085b53f29487cdd168a1b92f0b77fbec0a168",
+          "push_ci": 48823291911
+        },
+        {
+          "state": "dispatched",
+          "commit": "6b223a95c1652c79bdb3ea8bc83393dcbe801299",
+          "push_ci": 48823946819
+        },
+        {
+          "state": "saved",
+          "commit": "a3b4602e9808351f0aed0bb228190cbf1bf7f024",
+          "push_ci": 48824701241
+        }
+      ],
+      "worker_terminal": {
+        "id": "3862e143-e1b4-8321-9aa0-417b558a4169",
+        "recorded_status": "completed",
+        "started_at": "2026-12-11T16:12:01.718458Z",
+        "completed_at": "2026-12-11T16:28:15.232047Z",
+        "result_run_id": "3862e143-e1b4-8321-9aa0-417b558a4169",
+        "result_created_at": "2026-12-11T16:28:14.912103Z",
+        "image_calls_reported": 1
+      },
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "provider_usage": "unavailable",
+      "owner_review": "pending",
+      "decision": "ready-for-owner-likeness-review",
+      "reference_stage": "Genesis 26:26 identifies Ahuzzath as one of Abimelech’s friends in the party that visits Isaac. The adult stage and facial design are artistic choices.",
+      "observed": "Short broad oval above the beard, full reddish-brown cheeks, wide-set amber eyes, thick curved brows and a straight bridge that ends in a rounded tip. The pronounced widow’s peak is clear within chestnut waves. The broad upper silhouette, unbleached woven tunic and clay-red cloth carry the profile. Rich warm washes and fine pen-like hatching are visible.",
+      "continuity": "Use the widow’s peak, cheek width, eye spacing and nose bridge together. Compared with Isaac, the cheeks are fuller, the nose tip rounder and the hairline more exposed. His broad brows, three-quarter pose and red cloth are shared visual motifs in this batch of men.",
+      "obscured": [
+        "The beard covers the anatomical jaw contour and chin. Keep those provisional for other age stages.",
+        "Crop and drapery limit assessment of compact torso proportions. Hands are outside the frame."
+      ]
+    },
+    {
+      "person_id": "leah",
+      "name": "Leah",
+      "reference": "Genesis 29:16",
+      "worker": "000005",
+      "scheduler_run": "b3c14f14-6468-832c-b532-8450fef0e5a7",
+      "dispatch": "793cdb2f1945401e8502a0fc1f088476",
+      "profile": {
+        "path": "art-direction/characters/leah/v1.json",
+        "bytes": 624,
+        "sha256": "3474bb37f19f6a55530f13c40d533e7202cafd04ff9996c78ef02054e10e214e"
+      },
+      "profile_pointer": "",
+      "profile_record_sha256": "377682f2a3b5902e3f0fe45d7155f7143855d6508e7d8c3d8265fe5f633419a7",
+      "prompt": {
+        "path": "production/portraits/prompts/leah-v1.txt",
+        "bytes": 1015,
+        "sha256": "50ec567de9273535211269856564e3d6b0131c065b6b870f4e74f7cb24bf3359"
+      },
+      "original": {
+        "path": "production/portraits/originals/leah.png",
+        "sha256": "d8b17091b43221a6704f96e5442074c55721c92c5909510976aba1f230617bcb",
+        "bytes": 3694001
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/leah-b3c14f14-6468-832c-b532-8450fef0e5a7.json",
+        "sha256": "18eec1da624a816f4c0926f0f57f7dbf8784751d51c998885219674317b8bd23",
+        "bytes": 2558
+      },
+      "assignment_id": "f949b45c75104754900ea87eb1f4d925",
+      "attempt": "dfa6aa607aaf4c82a84bc775da009f52",
+      "transitions": [
+        {
+          "state": "assigned",
+          "commit": "69595c554cacb01d10acc928a8468b7c9bfd3fe8",
+          "push_ci": 48818258904
+        },
+        {
+          "state": "claimed",
+          "commit": "07171327276324cc4f3e626067b3b45f388e4a13",
+          "push_ci": 48825770038
+        },
+        {
+          "state": "reserved",
+          "commit": "5bb8130bb7bccb00c9ce948ffdca7e710a969128",
+          "push_ci": 48826459777
+        },
+        {
+          "state": "dispatched",
+          "commit": "df94090c990790352c52ca94ffda1325ddc0b79e",
+          "push_ci": 48827152557
+        },
+        {
+          "state": "saved",
+          "commit": "f202750267840dc91be620ef9ad909e4d5cb5fc4",
+          "push_ci": 48827947300
+        }
+      ],
+      "worker_terminal": {
+        "id": "b3c14f14-6468-832c-b532-8450fef0e5a7",
+        "recorded_status": "completed",
+        "started_at": "2026-12-11T16:27:05.452515Z",
+        "completed_at": "2026-12-11T16:45:43.682965Z",
+        "result_run_id": "b3c14f14-6468-832c-b532-8450fef0e5a7",
+        "result_created_at": "2026-12-11T16:45:43.292732Z",
+        "image_calls_reported": 1
+      },
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "provider_usage": "unavailable",
+      "owner_review": "pending",
+      "decision": "ready-for-owner-likeness-review",
+      "reference_stage": "Genesis 29:16–17 identifies Leah as Laban’s elder daughter and Rachel’s elder sister and describes her as tender eyed. The young-adult stage, iris color, brow, hair and garments are illustrative design choices.",
+      "observed": "Broad smooth forehead, dark center-parted waves gathered low, rounded full cheeks, an even soft jaw, warm complexion and brown eyes under nearly straight inner brows. The plain cream woven dress and warm umber-russet shawl have visible weave, with restrained striped trim. The illustration uses warm layered wash, soft modeling and fine drawn texture.",
+      "continuity": "Carry the broad forehead, rounded cheeks, level inner brow and low hair gathering into later portraits. The gentle-looking eyes are a visual interpretation of the text. Rachel’s original was outside this review, so sibling differentiation remains open.",
+      "obscured": [
+        "The hair and shawl partly hide the ears and true shoulder breadth. No hands are visible.",
+        "Exact eye spacing and far-side jaw contour are affected by the three-quarter turn."
+      ]
+    }
+  ],
+  "key_reproduction": [
+    {
+      "path": "production/portraits/keys/ahuzzath-leah/key-001.png",
+      "width": 660,
+      "height": 430,
+      "bytes": 402773,
+      "sha256": "2c3f5a7987c89ca37931004cdfb28cf1f00e2dae508db63d4832418327553e82",
+      "byte_identical": true
+    },
+    {
+      "path": "production/portraits/keys/ahuzzath-leah/full-resolution.jpg",
+      "width": 2236,
+      "height": 1596,
+      "bytes": 2072975,
+      "sha256": "575cb7f99948525cb4b2fee7ee70e93a088e2e54fda6df4e25aa82d56e952570",
+      "byte_identical": true,
+      "unscaled_original_panels_matching_before_jpeg": 2
+    },
+    {
+      "path": "production/portraits/keys/overview-38/key.jpg",
+      "width": 1980,
+      "height": 3010,
+      "bytes": 2611852,
+      "sha256": "4a11ca868881d8bd728ae09d17e644354b01c1b101c3a34083f6e7524c96f3b2",
+      "byte_identical": true,
+      "ordered_original_fingerprints_verified": 38,
+      "prior_order_unchanged_through_panel": 36,
+      "prior_master_also_byte_identical": true,
+      "final_verified_panels": {
+        "37": "ahuzzath",
+        "38": "leah"
+      },
+      "encoding": "Six columns of 330 by 430 tiles. Preserve curly apostrophes in the prior recovery labels. Pillow JPEG quality 93, subsampling 0."
+    }
+  ],
+  "isaac_recovery": {
+    "person_id": "isaac",
+    "pr_number": 19,
+    "pr_draft": true,
+    "pr_head": "1222b451f1ba7f3029e325ed5a7768eb524821f4",
+    "pr_ci": 48820897115,
+    "owner_decision": "approved",
+    "owner_evidence": "https://github.com/bentlema/bible-visual-guide/issues/18#issuecomment-7626578343",
+    "original": {
+      "path": "production/portraits/originals/isaac.png",
+      "bytes": 3652784,
+      "sha256": "d14e6caac11842b9a22aa19d31d7cced7c53c9f07d2a28206ac7b01de0745630",
+      "git_blob_sha": "acdfd1bc5f538112686082c67bf3814aafcf5b51",
+      "mime_type": "image/png",
+      "width": 1086,
+      "height": 1448
+    },
+    "profile": {
+      "path": "art-direction/characters/isaac/v1.json",
+      "bytes": 1374,
+      "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+    },
+    "reported_prompt": {
+      "path": "production/portraits/prompts/isaac-v1.txt",
+      "bytes": 1046,
+      "sha256": "f6cbf0f0754159604b00fa08e6b0e7fb2a077219648f5107ef98d286da928581"
+    },
+    "prompt_provenance": "The reported separate-conversation prompt matches the pinned v1 text. The owner’s PNG and the chat WebP are distinct assets. The recovery evidence supplies no independent worker receipt for the separate generation.",
+    "prior_attempt": {
+      "state": "spent-no-original",
+      "assignment_id": "292024177f944f61837bd318ad4d0155",
+      "scheduler_run": "ff24d992-39bc-832c-a862-b69f73dd4708",
+      "attempt": "2aae14a40c31436ab0f3923f733dfe41",
+      "dispatch": "26a6eb0beeda4980a69bd5ee33d2e94b",
+      "push_ci": 48753855062,
+      "incident": {
+        "path": "production/portraits/incidents/isaac-spent.json",
+        "sha256": "f345f15a4a4b4c43e28887015987f6794353fada3f308582a9ac17dd4132b726",
+        "bytes": 775
+      },
+      "independent_review": {
+        "path": "production/portraits/incidents/isaac-spent-review.json",
+        "sha256": "b73ac622c56f09844d54eb7c1e5690b05a482b84bc64ea23d3a4ea8c0183b5a8",
+        "bytes": 4597
+      },
+      "http_status": 400,
+      "stage": "output",
+      "returned_original": false,
+      "spent_calls": 1
+    },
+    "visual_continuity": {
+      "decision": "passes-independent-visual-continuity-review",
+      "reference_stage": "The stage is the mature adult in Isaac v1. Genesis 17:19 identifies the named son in God's promise to Abraham. The portrait’s appearance is artistic, and its middle-aged treatment is not the profile’s separate Genesis 27:1 elder stage.",
+      "observed": "Long oblong planes and prominent nose, widely spaced dark brown eyes, a narrow exposed neck, warm complexion, weathered eye lines and dark wavy hair and beard with gray accents. The sand-colored mantle has the specified narrow olive trim and is draped over the head. Warm washes, blue-gray sky and fine hatching fit the collection.",
+      "continuity": "Jacob shares a long facial axis, dark brows and dark waves. Isaac’s higher forehead, longer nose, mature eye lines and fuller beard give him a distinct silhouette. Esau has a broader cheek and neck silhouette and copper curls. Ahuzzath has fuller cheeks, a rounded nasal tip and a pronounced visible widow’s peak.",
+      "obscured": [
+        "Beard conceals the intended narrow chin and anatomical jawline. Mantle obscures some hairline and shoulder shape. Hands are outside the frame."
+      ]
+    },
+    "engineering": {
+      "decision": "hold-integration-pending-guarded-recovery-and-verification",
+      "findings": [
+        "The three-commit topic diff from 69595c554cacb01d10acc928a8468b7c9bfd3fe8 adds just the PNG and owner-recovery provenance. Exact PR CI passed, but that head contains no guarded import operation, recovery regression evidence, or Isaac family/master keys. Its topic base predates the now-published worker results and reviews.",
+        "The current adapter records native output through an owned dispatched attempt, and the worker key builder requires a saved worker row with a matching native receipt. The existing spent-closure script concerns the historical failed call. The owner portrait needs an explicitly guarded recovery path and separate provenance, or a separate guarded recovery inventory consumed by the key builder. Reusing the native record path would misattribute the portrait.",
+        "Reconcile against live main and preserve the complete spent row, terminal dispatch and incident evidence with the original accounting timestamps. Pin and decode the approved PNG and bind the exact profile, reported prompt, owner decision and independently reviewed bytes. Refuse a different existing PNG or mismatched incident; identical reapplication must be idempotent. Verify charge and assignment eligibility remain unchanged, with no changes to peer rows or narrative state.",
+        "Before counting Isaac on main, test those guards against current main, rebuild and verify exact-source Isaac family and expanded master keys, then verify the integrated tree, original and push CI through expected-head non-force publication. Coordinator reconciliation remains pending."
+      ]
+    }
+  }
+}
