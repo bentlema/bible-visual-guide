@@ -15,7 +15,8 @@ jobs:
         with:
           fetch-depth: 0
       - name: Install portrait image decoders
-        run: python3 -m pip install --only-binary=:all: -r requirements-portraits.txt
+        run: |
+          python3 -m pip install --only-binary=:all: -r requirements-portraits.txt
       - name: Test queue transitions and recovery
         run: python3 -m unittest discover -s tests -v
       - name: Validate scene queue
