@@ -978,7 +978,7 @@
     "jacob": {
       "id": "862b7d5391ad468d81abdfc5148dd893",
       "worker": "000005",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "2691f9be3b699982ef8a6abb77d739546e5e1258",
       "run": "a88530fc-ad28-8321-881a-2a76ef60f883",
       "claimed_from": "3dc1b90666d1aa4180e5dc0027c5f21f87c2605d",
@@ -998,7 +998,25 @@
       "dispatch": "c9b7af04893045719ad570768fb6828a",
       "authorized_at": "2026-12-11T15:23:25+00:00",
       "reserved_head": "372ab633c307fc41a05677683614724edd94378d",
-      "proof": "5e7cfcf47d46c931fc86bcd44bad5bf1d5dd7d5f4495b3898a7d2c8b5686bd88"
+      "proof": "5e7cfcf47d46c931fc86bcd44bad5bf1d5dd7d5f4495b3898a7d2c8b5686bd88",
+      "original": {
+        "path": "production/portraits/originals/jacob.png",
+        "sha256": "9c555417593a0684554f807bf478cf14d11363b4f569fe8da0c9d43e4711e934",
+        "bytes": 3576169
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1080,
+        "height": 1456
+      },
+      "dispatch_head": "5b875af00a03e51cb6ac7b4d553acddea5f332bb",
+      "saved_at": "2026-12-11T15:27:32+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jacob-a88530fc-ad28-8321-881a-2a76ef60f883.json",
+        "sha256": "16b8aca59cecb2b941b99efa6d7294252ee5ea472d6494e2bca5ec82ad3a98da",
+        "bytes": 2654
+      }
     }
   },
   "retired_zero_call_assignments": {
