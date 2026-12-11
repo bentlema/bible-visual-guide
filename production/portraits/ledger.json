@@ -489,6 +489,12 @@
       "worker": "000004",
       "state": "assigned",
       "assigned_from": "b6c9f007247fdc19e73877888e5865fbc3a46eb3"
+    },
+    "isaac": {
+      "id": "292024177f944f61837bd318ad4d0155",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "24014bd6cbdbec7fdea065181a3c9fd5e71959bb"
     }
   },
   "retired_zero_call_assignments": {
