@@ -10,5 +10,12 @@
     "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
     "bytes": 10390
   },
-  "assignments": {}
+  "assignments": {
+    "seth": {
+      "id": "b057eb66844a4e2fb973df63f1f999ce",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "b9df8e6e6e336d617e5b8ce38de430a789b3888c"
+    }
+  }
 }
