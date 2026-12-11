@@ -978,8 +978,10 @@
     "jacob": {
       "id": "862b7d5391ad468d81abdfc5148dd893",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "2691f9be3b699982ef8a6abb77d739546e5e1258"
+      "state": "claimed",
+      "assigned_from": "2691f9be3b699982ef8a6abb77d739546e5e1258",
+      "run": "a88530fc-ad28-8321-881a-2a76ef60f883",
+      "claimed_from": "3dc1b90666d1aa4180e5dc0027c5f21f87c2605d"
     }
   },
   "retired_zero_call_assignments": {
