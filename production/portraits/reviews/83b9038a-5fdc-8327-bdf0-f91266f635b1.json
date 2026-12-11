@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "83b9038a-5fdc-8327-bdf0-f91266f635b1",
+  "review_started_at": "2026-12-11T10:54:19.566209Z",
+  "reviewed_at": "2026-12-11T10:58:33Z",
+  "image_generation_calls": 0,
+  "assignment": {
+    "path": "production/portraits/keys/lot-and-elder-daughter/reviewer-assignment.md",
+    "bytes": 592,
+    "sha256": "bd65ceb30930e9de068884855878a494942fbc80a39d6ebbfcebb1d1c30e2caf",
+    "commit": "7e535393848693e4fda8218914fd4a2464487dee",
+    "push_ci": 48762740009
+  },
+  "source_commit": "695dbbb1eb1c20ee962edf664d3537020e72e56c",
+  "source_push_ci": 48762633658,
+  "inputs": {
+    "ledger": {
+      "path": "production/portraits/ledger.json",
+      "sha256": "f0f8f0d3831807e8038315b5e47c9fcdf45f4af580a7831db8aad6878cd38c27",
+      "bytes": 28700
+    },
+    "manifest": {
+      "path": "production/portraits/manifest.json",
+      "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+      "bytes": 335154
+    },
+    "review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    }
+  },
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "scriptural_scope": "Genesis 11:27 identifies Lot as Haran's son. In Genesis 19:8 Lot refers to two daughters. Genesis 19:31 distinguishes the firstborn from the younger, and Genesis 19:37 identifies the firstborn as Moab's mother. Scripture does not give her numerical age or describe her appearance. The adult presentation, appearance and clothing are artistic choices. Lot's individual portrait is anchored earlier, at Genesis 11:27. The key does not depict a shared moment or establish the age gap at Genesis 19.",
+  "recipe": {
+    "path": "production/portraits/keys/lot-and-elder-daughter/receipt.json",
+    "bytes": 3591,
+    "sha256": "aa687e5339bdc3b92997357923da61fa1128c7a2cb109b069443f33add3133ec"
+  },
+  "key": {
+    "path": "production/portraits/keys/lot-and-elder-daughter/key-001.png",
+    "bytes": 404484,
+    "sha256": "1aa23bfc78cfc13b20f6c875904eea4b10939cde64756ffae8f4728fb94a63fb",
+    "width": 660,
+    "height": 430,
+    "pillow": "13.0.0"
+  },
+  "rebuilt_files_byte_identical": [
+    "README.md",
+    "receipt.json",
+    "key-001.png"
+  ],
+  "labels_in_visual_order": [
+    "Lot · Genesis 11:27",
+    "Lot's elder daughter · Genesis 19:8"
+  ],
+  "candidates": [
+    {
+      "person_id": "lot",
+      "name": "Lot",
+      "reference": "Genesis 11:27",
+      "worker": "000005",
+      "scheduler_run": "d3d3795b-8c18-8331-b9db-a2a3ed74235e",
+      "dispatch": "6de5924e8e674d928f00524039d47ef4",
+      "profile": {
+        "path": "art-direction/characters/lot/v1.json",
+        "bytes": 726,
+        "sha256": "ca0c2329a1dcfe46556d0182c0d982564076bc120afe909109a3da7e2b63c3c6"
+      },
+      "profile_pointer": "",
+      "profile_record_sha256": "86eec82fceee2a49232afdf9b7c87475ac6d11b5ba471938ffd83622fc20a7ef",
+      "prompt": {
+        "path": "production/portraits/prompts/lot-v1.txt",
+        "bytes": 1017,
+        "sha256": "d44a71592094b1433006762ae29f4b0e6914781a9153e39b3953bddc4b85cbc3"
+      },
+      "original": {
+        "path": "production/portraits/originals/lot.png",
+        "sha256": "c03f1b0d7c30dcd76946f09165f693a8544de3aa42d40a8a561bd3a8c415386d",
+        "bytes": 3494671
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/lot-d3d3795b-8c18-8331-b9db-a2a3ed74235e.json",
+        "sha256": "d31df4576b3431270e7268a4c5b445980cfbda7ca8bf6fb5f9164da183b0df78",
+        "bytes": 2556
+      },
+      "comparison_only": true,
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "prior_review": {
+        "path": "production/portraits/reviews/5d59db7e-6d5c-8330-9c96-717bc96732a0.json",
+        "commit": "662578fc48851ea83f45b082b79310252c96d355",
+        "push_ci": 48736373881
+      },
+      "observed": "Lot has a long, narrow lower face, slightly hooded dark brown eyes, a pronounced angled nose bridge, loose dark curls and a short dark beard. The beard softens the view of the chin point. His olive overwrap is draped over his head.",
+      "owner_review": "pending"
+    },
+    {
+      "person_id": "lots-elder-daughter",
+      "name": "Lot's elder daughter",
+      "reference": "Genesis 19:8",
+      "worker": "000004",
+      "scheduler_run": "0d821720-5688-832f-9fb2-c8f877a0383a",
+      "dispatch": "bb70959682844448aa3c70e4d7424b3e",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/lots-elder-daughter/profile_v1",
+      "profile_record_sha256": "56fb9e1472e006dc0849ddbf479e1e21f42f2e6f9e413e79f50f78667434bb11",
+      "prompt": {
+        "path": "production/portraits/prompts/lots-elder-daughter-v1.txt",
+        "bytes": 1406,
+        "sha256": "fe98b041167d7cab381ccb8902701c45bcd7cafe29815e85087d0e8fbc458ed0"
+      },
+      "original": {
+        "path": "production/portraits/originals/lots-elder-daughter.png",
+        "sha256": "fe0d4e0394e20363402ff5c1a5d376e100bc1a1f29c98cd613c216ca8e30a3ac",
+        "bytes": 3521259
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/lots-elder-daughter-0d821720-5688-832f-9fb2-c8f877a0383a.json",
+        "sha256": "5a565af38e33cb7f64137337c48c1eaadf88279cb98b2f9ac5f50e06329cd64c",
+        "bytes": 3008
+      },
+      "assignment_id": "fcb7cf9200024dadbf826505addc2964",
+      "attempt": "ddfd5f98159f4850b893faa21407920e",
+      "dispatch_head": "d6f1bfc14900b5cf343e41f10b5319fc68134199",
+      "dispatch_push_ci": 48759405665,
+      "publication_commit": "04c7e173c6a6882fec390bdf35c071de759cecfc",
+      "publication_push_ci": 48760150903,
+      "worker_terminal": {
+        "id": "0d821720-5688-832f-9fb2-c8f877a0383a",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-11T09:53:15Z",
+        "started_at": "2026-12-11T09:49:27.318886Z",
+        "completed_at": "2026-12-11T10:08:05.389020Z",
+        "result_created_at": "2026-12-11T10:08:04.967584Z",
+        "image_calls_reported": 1,
+        "generation_seconds_reported": 17.652,
+        "provider_usage": "unavailable"
+      },
+      "decoded_image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "observed": "A single adult woman in three-quarter view. She has a long face, a gentle hollow under the near cheekbone, a broad rounded-square chin, open amber-brown eyes, and a narrow nose tip. The near brow, on the viewer's left, has a higher arch. Thick dark waves sweep across her forehead and gather at the nape. Warm olive-gold skin modeling, a smoke-blue woven wrap with narrow buff stripes, and a plain buff tunic sit against a quiet warm paper wash. Fine pen hatching defines the fabric and shaded planes. No lettering appears in the original.",
+      "deviations": [
+        "The face is modeled in three-quarter perspective. The brow-height asymmetry is visible, but its apparent size and the eye spacing depend partly on the angle. The exact side of the hair part and the intended gentle convexity of the nose bridge are less clear than the low knot and narrow nose tip.",
+        "The draped wrap and tight crop obscure the shoulder contour and torso, so the proposed broad shoulders and compact build cannot be reliably verified."
+      ],
+      "decision": "ready-for-owner-likeness-review",
+      "owner_review": "pending"
+    }
+  ],
+  "visual_comparison": "Both likenesses have long faces, dark waves and warm skin modeling. The daughter has a clean and visibly broader chin and more open amber eyes. Lot's lower face tapers beneath his beard, his darker eyes are more hooded and his nose bridge reads as more angular. The similarities are compatible with the relationship without making the two faces interchangeable. The images use different age anchors, so this comparison evaluates facial identity only.",
+  "verification": "Both native-resolution PNGs were fully decoded and visually inspected. All member file fingerprints and canonical profile record fingerprints matched. The daughter's saved receipt matched the dispatch ledger, exact UTF-8 prompt and transparent_background setting, the result commit, successful result push CI, and Worker A's completed report of one call. The pinned compositor reproduced the index, receipt and key byte for byte. Both uncropped thumbnail pixel regions independently matched their respective originals, and both labels were legible in the stated order.",
+  "decision": "ready-for-owner-likeness-review",
+  "owner_review": "pending"
+}
