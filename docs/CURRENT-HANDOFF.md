@@ -10,7 +10,22 @@ Source main `ec080cde8f345250bb1b075f8611e438e9e8cdc7`. The 90-chapter registry 
 
 Mark’s [06:15 MST decision](https://github.com/bentlema/bible-visual-guide/issues/18#issuecomment-7621665593) covers the 30 likenesses in the contemporaneous master sheet, including the eight prior Noah household decisions. [Exact image and profile version bindings](../production/portraits/keys/overview-32/owner-decisions-30.json). The reviewer completed Lot’s wife and Abimelech in [review 80871ba8](../production/portraits/reviews/80871ba8-d850-8324-a710-10119593c813.json).
 
-[32-person labeled overview](../production/portraits/keys/overview-32/key.jpg) · [Member fingerprints](../production/portraits/keys/overview-32/members.json) · [Rebekah and Ephron originals, profiles, prompts, receipts and batch key](../production/portraits/keys/rebekah-ephron/README.md). These two await independent review and Mark’s decision. Worker A and B completed one native call each. [Rebekah result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48789435008) · [Ephron result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48791547524). The narrative queue remains disabled. Prior sections below are historical.
+[32-person labeled overview](../production/portraits/keys/overview-32/key.jpg) · [Member fingerprints](../production/portraits/keys/overview-32/members.json) · [Rebekah and Ephron originals, profiles, prompts, receipts and batch key](../production/portraits/keys/rebekah-ephron/README.md). These two await independent review and Mark’s decision. Worker A and B completed one native call each. [Rebekah result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48789435008) · [Ephron result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48791547524). The narrative queue remains disabled. The 12 worker batch keys and two recovery keys rebuilt byte for byte. The 32-person master is an additional derivative. The pinned KJV PCE SHA-256 matched. Six open PRs (#2, #9, #11, #13, #16 and #17) retained their separate branches and passing head workflow results.
+
+### Confirmed one-time continuations, December 11 MST
+
+Checked at 06:46 MST against source main `d0d80b057225f6a029a70cad94f43ed1e59074cf`. Each slot retained its prior run record, model, reasoning effort and fresh-chat mode.
+
+| Existing slot | Confirmed start | Published assignment |
+| --- | --- | --- |
+| 000004 | 06:52:58 | Rebekah’s mother, 1505b7a8aae3497fa659f907919cead5. [Publication](https://github.com/bentlema/bible-visual-guide/commit/a8ae1f084f8eba322dfa6b03e186afd069127742) · [Passing CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48794624657) |
+| 000006 | 06:55:02 | [Independent review of Rebekah and Ephron](../production/portraits/keys/rebekah-ephron/reviewer-assignment.md), same publication and CI. |
+| 000005 | 07:09:57 | Laban, bb6d2009b61e42d487e9c1e177116184. [Publication](https://github.com/bentlema/bible-visual-guide/commit/d0d80b057225f6a029a70cad94f43ed1e59074cf) · [Passing CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48794722479) |
+| 000003 | 07:38:01 | Reconcile actual worker and reviewer occurrences, published bytes and CI. Add review-ready links and keys, then continue finite first attempts using terminal slots. |
+
+The published ledger had 18 saved worker originals, one spent Isaac row and two assigned rows at this checkpoint. A scheduled worker start is not evidence of a claim or native call.
+
+Prior sections below are historical.
 
 
 ## December 11 · Lot’s younger daughter is ready for Mark
