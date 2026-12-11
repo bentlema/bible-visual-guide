@@ -1365,7 +1365,7 @@
     "zillah": {
       "id": "0e03095f6d0843cea2d321e28373e582",
       "worker": "000004",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "37362323be0dc3ad942b2d71aa163a468b49be4c",
       "run": "2d251f20-b4e4-8323-9e87-02cf1c3e3421",
       "claimed_from": "06509cdbd811e378648e78480c2ea03187e9955c",
@@ -1385,7 +1385,25 @@
       "dispatch": "324b13ee46ef456db8ec9a6ed2b80d0a",
       "authorized_at": "2026-12-11T22:34:26+00:00",
       "reserved_head": "ddaea56bc64261686430e1ec5ec52366308c746f",
-      "proof": "1eb70019d83673b534779638af7eaebd9cf07e5d1b6243d0cc4ddb79d113191d"
+      "proof": "1eb70019d83673b534779638af7eaebd9cf07e5d1b6243d0cc4ddb79d113191d",
+      "original": {
+        "path": "production/portraits/originals/zillah.png",
+        "sha256": "8da4654cdb71585f7e99f4d24b735c85f2c32344bd987aca4f353f26d2693f6f",
+        "bytes": 3499797
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1122,
+        "height": 1402
+      },
+      "dispatch_head": "d6f7bc0a0bb6e92df6e3e7fc2a0c3f770fbcebec",
+      "saved_at": "2026-12-11T22:39:03+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/zillah-2d251f20-b4e4-8323-9e87-02cf1c3e3421.json",
+        "sha256": "37ff7529c8c1f53b88661ad367cf97e274b3e9e07d8279f48808f358995a13ed",
+        "bytes": 2777
+      }
     }
   },
   "retired_zero_call_assignments": {

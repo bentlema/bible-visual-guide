@@ -1,0 +1,44 @@
+{
+  "person_id": "zillah",
+  "id": "0e03095f6d0843cea2d321e28373e582",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "37362323be0dc3ad942b2d71aa163a468b49be4c",
+  "run": "2d251f20-b4e4-8323-9e87-02cf1c3e3421",
+  "claimed_from": "06509cdbd811e378648e78480c2ea03187e9955c",
+  "reserved_at": "2026-12-11T22:30:36+00:00",
+  "reserved_from": "7f53b0044275e652ac18b83296cf38737f7c54fb",
+  "attempt": "1d6943dc75be433ba273324a6152972e",
+  "prompt": {
+    "path": "production/portraits/prompts/zillah-v1.txt",
+    "bytes": 1214,
+    "sha256": "ac0de39a87d2cfcbdfac5d9804f22e4d3abac61d78147f8529fa819b9c316c6e"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "324b13ee46ef456db8ec9a6ed2b80d0a",
+  "authorized_at": "2026-12-11T22:34:26+00:00",
+  "reserved_head": "ddaea56bc64261686430e1ec5ec52366308c746f",
+  "proof": "1eb70019d83673b534779638af7eaebd9cf07e5d1b6243d0cc4ddb79d113191d",
+  "original": {
+    "path": "production/portraits/originals/zillah.png",
+    "sha256": "8da4654cdb71585f7e99f4d24b735c85f2c32344bd987aca4f353f26d2693f6f",
+    "bytes": 3499797
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1122,
+    "height": 1402
+  },
+  "dispatch_head": "d6f7bc0a0bb6e92df6e3e7fc2a0c3f770fbcebec",
+  "saved_at": "2026-12-11T22:39:03+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Zillah. Identity in Genesis 4:19: Wife of Lamech of Cain's line. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: hooded brown eyes, level brows. Nose: low bridge, broad nostrils. Hair: dense dark coils, rounded hairline. Complexion: light olive, warm undertones. Build: long-limbed, narrow frame. Garment: warm ochre outer wrap over plain cloth. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
