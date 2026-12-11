@@ -1,0 +1,44 @@
+{
+  "person_id": "terah",
+  "id": "4cf01f7536244d049358ba83126a0dac",
+  "worker": "000005",
+  "state": "saved",
+  "assigned_from": "b9819c168c79f1c60fe75e2932792541fbef1425",
+  "run": "d4919ca6-31e0-8326-9693-853623403be6",
+  "claimed_from": "ec85531f604b68dd6429db622ad2bf6007ddd5b0",
+  "reserved_at": "2026-12-11T06:14:38+00:00",
+  "reserved_from": "899bae747deb4f95ae6886b0490435f6dba171ca",
+  "attempt": "cc7c783b092b4a418d5faf160728c50f",
+  "prompt": {
+    "path": "production/portraits/prompts/terah-v1.txt",
+    "bytes": 1219,
+    "sha256": "b21da4a9aa2090028a6a80486e0e3805eef678491ee0deb875763807f682f88a"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "73722c7c367243e083cf14c1fbeab8b4",
+  "authorized_at": "2026-12-11T06:17:40+00:00",
+  "reserved_head": "3c5190c361c6be2f5bf9210ca9ad2ed5c616de0e",
+  "proof": "4e97fcc3430e5b9e615db2d117c41307479031b934d5543a9b398ded8f5eebd8",
+  "original": {
+    "path": "production/portraits/originals/terah.png",
+    "sha256": "3960c1b17d627dfc66e3f4fd6d44b2ffaa62c3060c0b3eb04919ef207c77f5dd",
+    "bytes": 3626431
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "91149f05a4d6078f14ee98eb334ce17213040e89",
+  "saved_at": "2026-12-11T06:23:13+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Terah. Identity in Genesis 11:24: Son of Nahor of Serug's line. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: wide brown eyes, heavy inner brows. Nose: high bridge, blunt tip. Hair: dense dark coils, rounded hairline. Complexion: sun-browned tan. Build: broad torso, short neck. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a rounded outer ear with a small attached lobe. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
