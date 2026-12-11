@@ -1,0 +1,44 @@
+{
+  "person_id": "rebekah",
+  "id": "0e5725a9cc004492bf23f154d825e93c",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "381854504fc8eae3062218259f9a5c30f989b207",
+  "run": "d5e16c3c-3cd0-8329-920a-472ba4356e5d",
+  "claimed_from": "83262b01cc51f6a348f13ab0ed7ab071f6fac2c5",
+  "reserved_at": "2026-12-11T13:01:26+00:00",
+  "reserved_from": "562562ba5387e8c5c592ebebcc5c7ca1e886080e",
+  "attempt": "3ef951778cbe4aa0a3af200d923a33e5",
+  "prompt": {
+    "path": "production/portraits/prompts/rebekah-v1.txt",
+    "bytes": 1037,
+    "sha256": "38337662e45ef9d343a6fb5c440af5cd293b909052b0fcb049dfeb7a83c87795"
+  },
+  "profile": {
+    "path": "art-direction/characters/rebekah/v1.json",
+    "bytes": 925,
+    "sha256": "37dcff6f7a12469661cc3778e1f80c08c7fe4baf91a999d94834a0e54e4cb2ff"
+  },
+  "dispatch": "2aa01bac62e84c19a95de4e069135d27",
+  "authorized_at": "2026-12-11T13:05:21+00:00",
+  "reserved_head": "7c8a8ba29a1ebae52630da2fa25add3fcc6f51cd",
+  "proof": "97bfe446efe00c009159a3cf45545194c907b162b2c0d98f3badda582f279f50",
+  "original": {
+    "path": "production/portraits/originals/rebekah.png",
+    "sha256": "48faa3f77fa7cfcfde89c754254408a12bc98ff769b06ac69aaf74617a35e02f",
+    "bytes": 3684239
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "cc00ceb5592e5bedfa82a7b6532892dee5861cdd",
+  "saved_at": "2026-12-11T13:10:33+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Rebekah. Identity in Genesis 22:23: Daughter of Bethuel. Physical details below are proposed artistic choices unless the passage states them. Young woman carrying herself with strength and purpose. Dark eyes, a rounded jaw, an ochre shawl with a narrow woven stripe. Wide cheeks, softly rounded chin, level dark eyes beneath long arched brows, straight nose and warm copper-brown skin. Dark plait drawn behind one ear; strong slender shoulders. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
