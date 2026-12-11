@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-sarah-recovery-review",
+  "issue": 18,
+  "decision": "ready-zero-call-recovery",
+  "reviewer": "000006",
+  "scheduler_run": "5d59db7e-6d5c-8330-9c96-717bc96732a0",
+  "image_generation_calls": 0,
+  "incident": {
+    "path": "production/portraits/incidents/sarah-midnight.json",
+    "sha256": "0f5ae326b68e5b44e78148c17fbf29a95a9d2ab29e617d04034ef3c9a090706d",
+    "bytes": 1864
+  },
+  "adapter": {
+    "path": "scripts/reconcile_sarah_midnight.py",
+    "sha256": "5dd79d4b309d89a37b7541cd2f97a8fda2b10911241d12d339c28361e30761d9",
+    "bytes": 2791
+  },
+  "assignment_commit": "d2b11efd7519ae625506e523be7fc816651ff89b",
+  "assignment_push_ci": 48735280990,
+  "fixture_source_head": "08c14a5563d7414c8773205ad0811c9d7d00bb07",
+  "observations": {
+    "worker": "000004",
+    "terminal_occurrence": "14a11441-a3b0-832f-947f-44314b1bbe3f",
+    "terminal_status": "completed",
+    "terminal_started_at": "2026-12-11T06:49:20.558251Z",
+    "terminal_completed_at": "2026-12-11T07:02:23.928312Z",
+    "worker_reported_native_calls": 0,
+    "assignment": "a934accae9d9420781efb61949bfa361",
+    "dispatch": "62e46caf680d44db9dc4119e1455f5c9",
+    "dispatch_commit": "62ae7cc0d786eb4ea5bbe0c4a0a436713e2f54c3",
+    "dispatch_authorized_at": "2026-12-11T06:58:25+00:00",
+    "dispatch_push_ci": 48732511212,
+    "dispatch_ci_job_completed_at": "2026-12-11T07:01:35Z",
+    "boise_authorized_at": "2026-12-10T23:58:25-07:00",
+    "boise_ci_job_completed_at": "2026-12-11T00:01:35-07:00",
+    "dispatch_row_sha256_canonical_json": "39003b833c2dc4645d9dde2f752806e9ed24492c2742b7e2e1aca60e9abb9d73",
+    "dispatch_row_matches_fixture_source_head": true,
+    "published_sarah_original_or_receipt_present": false,
+    "worker_reported_unconsumed_proof": true,
+    "stock_rejection": "Dispatch date changed",
+    "narrative_queue_held": true
+  },
+  "tests": [
+    "stock verify-dispatch rejects crossing the Boise date before proof consumption",
+    "same Boise day",
+    "changed incident evidence",
+    "mismatched adapter pin",
+    "retired worker occurrence cannot be the reviewer",
+    "existing originals evidence",
+    "existing receipts evidence",
+    "enabled narrative queue",
+    "single recovery archives full original row, issues a different assignment ID to the same worker, preserves peer rows and byte-identical held narrative queue",
+    "single application enforced on re-entry",
+    "stock claim rejects retired occurrence on the fresh assignment",
+    "stock claim permits an unrelated fresh fixture occurrence"
+  ],
+  "review_started_at": "2026-12-11T07:21:58.031380Z",
+  "reviewed_at": "2026-12-11T07:26:13Z"
+}
