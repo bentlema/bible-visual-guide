@@ -1365,8 +1365,10 @@
     "zillah": {
       "id": "0e03095f6d0843cea2d321e28373e582",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "37362323be0dc3ad942b2d71aa163a468b49be4c"
+      "state": "claimed",
+      "assigned_from": "37362323be0dc3ad942b2d71aa163a468b49be4c",
+      "run": "2d251f20-b4e4-8323-9e87-02cf1c3e3421",
+      "claimed_from": "06509cdbd811e378648e78480c2ea03187e9955c"
     }
   },
   "retired_zero_call_assignments": {
