@@ -231,6 +231,12 @@
       "worker": "000005",
       "state": "assigned",
       "assigned_from": "9b29f681770266d5f6251e3592d57354ebcb2e9f"
+    },
+    "sarah": {
+      "id": "a934accae9d9420781efb61949bfa361",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "8e1e574b657404a3cef9559c35fdf2ad4dbd9943"
     }
   }
 }
