@@ -765,6 +765,12 @@
       "worker": "000004",
       "state": "assigned",
       "assigned_from": "381854504fc8eae3062218259f9a5c30f989b207"
+    },
+    "ephron": {
+      "id": "cd4f941023e84f399d7bb7f3f43294e0",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "d12db5546c7eeb92cfb48001ff74bbd9d4cc88aa"
     }
   },
   "retired_zero_call_assignments": {
