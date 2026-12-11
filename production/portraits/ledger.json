@@ -636,6 +636,12 @@
       "worker": "000005",
       "state": "assigned",
       "assigned_from": "7e535393848693e4fda8218914fd4a2464487dee"
+    },
+    "lots-wife": {
+      "id": "bc0526099884489f82da538c3fe279eb",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "c0b1ca47a5677d3f302fff0c06fa9f8d66a9fbb0"
     }
   },
   "retired_zero_call_assignments": {
