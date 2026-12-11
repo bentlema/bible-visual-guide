@@ -401,7 +401,7 @@
     "melchizedek": {
       "id": "0a9adf13ada54691a996adcc4403cd7e",
       "worker": "000004",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "88b7dfe983fe1efe7995307f33fe14201e051069",
       "run": "8d38bb4a-245c-8332-9ee8-1888dfedf58c",
       "claimed_from": "e0545d72ce79b0d977e86c775950bace36cf8767",
@@ -417,7 +417,11 @@
         "path": "art-direction/character-registry/genesis-v1.json",
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
-      }
+      },
+      "dispatch": "8ec0d468965446f787f7119f5fb8a1ac",
+      "authorized_at": "2026-12-11T08:34:31+00:00",
+      "reserved_head": "df58ddea100a646c118df1d9327dd4892ce393e5",
+      "proof": "ea2867ef65f9430d902d965057e7bc3c963dd485cb9b51827a5a19fff454cad8"
     },
     "hagar": {
       "id": "7d866fb659c54e588172033368a54e32",
