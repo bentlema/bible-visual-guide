@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "hagar-ishmael",
+  "source_commit": "867e2b240fe28e3d3c30504f4ad7d18e96b181fb",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "be233b08b2e1c8972c0848214ff960f08a16b85664f4699b4c2c75b5d314e8d1",
+    "bytes": 25348
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "3a89accd75ad2adcc1f73765e3dd62180f826a98afa3b4cac0d4a4aaa840b818",
+      "bytes": 392425,
+      "members": [
+        {
+          "person_id": "hagar",
+          "name": "Hagar",
+          "reference": "Genesis 16:1",
+          "worker": "000005",
+          "scheduler_run": "ece636b0-95a0-8325-847b-49f89c4259a3",
+          "dispatch": "505c4bdf712548c28ca3782fce08472e",
+          "profile": {
+            "path": "art-direction/characters/hagar/v1.json",
+            "bytes": 680,
+            "sha256": "f93c92c851e196de9860107dc1a451634eefb33c75a3284590d2df15dc8450c9"
+          },
+          "profile_pointer": "",
+          "profile_record_sha256": "b87bd792be6754942510eb52f6a2bd0533689d7b90c46eb199466dd64844be92",
+          "prompt": {
+            "path": "production/portraits/prompts/hagar-v1.txt",
+            "bytes": 1084,
+            "sha256": "994a2fb0db4c156217dfd130735d85ae00e08995e56ee289077a67b89d52da77"
+          },
+          "original": {
+            "path": "production/portraits/originals/hagar.png",
+            "sha256": "e5dd38add4efaf11f0cce926855d593bd4dbdd00afb35b8ae1e211d00cf63225",
+            "bytes": 3527193
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/hagar-ece636b0-95a0-8325-847b-49f89c4259a3.json",
+            "sha256": "e2d4d05309de45830ca2c4ccba9af924526d325c6c7630a0a05565f2105ca533",
+            "bytes": 2631
+          }
+        },
+        {
+          "person_id": "ishmael",
+          "name": "Ishmael",
+          "reference": "Genesis 16:11",
+          "worker": "000004",
+          "scheduler_run": "16c2949a-6ff8-832a-8b33-45cd1078b462",
+          "dispatch": "2f67fbe8a66549b9be82ffb3f993e1a4",
+          "profile": {
+            "path": "art-direction/characters/ishmael/v1.json",
+            "bytes": 952,
+            "sha256": "122ff8e225e87140d2f27dffb2b22a8a8d6b49df4c4d3e1a678f1c2b0e624e0f"
+          },
+          "profile_pointer": "",
+          "profile_record_sha256": "22f8ceb64024861144d7f27781e79c9e13ac640ba92d82a4b3979c6e71462e37",
+          "prompt": {
+            "path": "production/portraits/prompts/ishmael-v1.txt",
+            "bytes": 1041,
+            "sha256": "d883b224897a8dbf5a6cbf086055796b07ff6b1f1962b8e8a0cf34332dc14b40"
+          },
+          "original": {
+            "path": "production/portraits/originals/ishmael.png",
+            "sha256": "867517fc1603c3c8c14ad871ba1662155d78869a472fd6a965eb4ad00e7d6abe",
+            "bytes": 3349249
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/ishmael-16c2949a-6ff8-832a-8b33-45cd1078b462.json",
+            "sha256": "5c66b374255855fe033fe6771ac9ca88cf7a7e75a7a094f6479bc470438abb8f",
+            "bytes": 2596
+          }
+        }
+      ]
+    }
+  ]
+}

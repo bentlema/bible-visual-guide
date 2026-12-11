@@ -1,0 +1,20 @@
+{
+  "person_id": "isaac",
+  "worker": "000005",
+  "assignment": "292024177f944f61837bd318ad4d0155",
+  "run": "ff24d992-39bc-832c-a862-b69f73dd4708",
+  "dispatch": "26a6eb0beeda4980a69bd5ee33d2e94b",
+  "dispatch_commit": "ed0d9924900b2ae72d5422a93e42d301ef08bc7d",
+  "dispatch_ci": 48753855062,
+  "call_count": 1,
+  "started_at": "2026-12-11T09:29:01.936Z",
+  "ended_at": "2026-12-11T09:29:19.699Z",
+  "http_status": 400,
+  "error": "moderation_blocked",
+  "stage": "output",
+  "request_id": "fe065f00-8317-45ef-95bf-cf63392137f7",
+  "returned_original": false,
+  "worker_result": "ff24d992-39bc-832c-a862-b69f73dd4708",
+  "row_sha256": "af873abda79b2a18492b1a696c1e41898ab286602ad4c1024b66b1812d0b82ee",
+  "decision": "Spent. No retry. No original or final image receipt."
+}
