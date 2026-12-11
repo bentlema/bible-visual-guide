@@ -1,0 +1,44 @@
+{
+  "person_id": "lots-elder-daughter",
+  "id": "fcb7cf9200024dadbf826505addc2964",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "0791b7e3cdf53d6ae430efe7ea358e6e5a24ccf1",
+  "run": "0d821720-5688-832f-9fb2-c8f877a0383a",
+  "claimed_from": "c7054200fa4e9f505a7e2ba98af62ca91b4ef58f",
+  "reserved_at": "2026-12-11T09:56:39+00:00",
+  "reserved_from": "0cb5dfb822c10572fd5f3d4dd4b80330686cc224",
+  "attempt": "ddfd5f98159f4850b893faa21407920e",
+  "prompt": {
+    "path": "production/portraits/prompts/lots-elder-daughter-v1.txt",
+    "bytes": 1406,
+    "sha256": "fe98b041167d7cab381ccb8902701c45bcd7cafe29815e85087d0e8fbc458ed0"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "bb70959682844448aa3c70e4d7424b3e",
+  "authorized_at": "2026-12-11T09:59:53+00:00",
+  "reserved_head": "d8852486b41524184f065e5cab9301b89b266bc4",
+  "proof": "a6d779113a4cb7a134e316196e9f0ed19bf071c41e11123b677398ec08727412",
+  "original": {
+    "path": "production/portraits/originals/lots-elder-daughter.png",
+    "sha256": "fe0d4e0394e20363402ff5c1a5d376e100bc1a1f29c98cd613c216ca8e30a3ac",
+    "bytes": 3521259
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "d6f1bfc14900b5cf343e41f10b5319fc68134199",
+  "saved_at": "2026-12-11T10:04:21+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Lot's elder daughter. Identity in Genesis 19:8: One of Lot's two daughters; later distinguished by birth order in 19:31–38. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: A long, slightly hollow-cheeked face with a broad chin; an arched right brow sits visibly higher than the left. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: gently convex bridge, narrow tip. Hair: Thick dark waves parted to the left, gathered in a low knot. Complexion: light olive, warm undertones. Build: compact torso, broad shoulders. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
