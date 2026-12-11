@@ -16,6 +16,12 @@
       "worker": "000004",
       "state": "assigned",
       "assigned_from": "b9df8e6e6e336d617e5b8ce38de430a789b3888c"
+    },
+    "enos": {
+      "id": "fc65a0575b9d441aa6543e66c65c21a7",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "60f883b182fb51543627cc80189191741e1012b6"
     }
   }
 }
