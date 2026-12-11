@@ -937,6 +937,12 @@
       "worker": "000004",
       "state": "assigned",
       "assigned_from": "557ecb726df2631a1bb1fa9e82b1c2ada575ed24"
+    },
+    "jacob": {
+      "id": "862b7d5391ad468d81abdfc5148dd893",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "2691f9be3b699982ef8a6abb77d739546e5e1258"
     }
   },
   "retired_zero_call_assignments": {
