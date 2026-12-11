@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "character_id": "jacob",
+  "version": 1,
+  "name": "Jacob",
+  "status": "proposed_for_independent_editorial_review",
+  "biblical_identity": {
+    "references": [
+      "Genesis 25:27; 27:11"
+    ]
+  },
+  "appearance": {
+    "design": "Smooth hands, long dark brows, a plain flax tunic and muted indigo sash.",
+    "basis": "Illustrative continuity choices except details stated in the passage."
+  },
+  "life_stages": [
+    {
+      "id": "adult",
+      "visual_stage": "Adult son of Isaac and Rebekah. Use adult proportions throughout his journey to Haran.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 25:27; 27:11"
+      ]
+    }
+  ]
+}

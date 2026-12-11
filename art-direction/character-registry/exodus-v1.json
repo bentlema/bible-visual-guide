@@ -1,0 +1,1897 @@
+{
+  "book": "Exodus",
+  "version": 1,
+  "source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "encoding": "Windows-1252",
+    "verses": 1213
+  },
+  "chapters": {
+    "1": {
+      "verses": 22,
+      "review": "Jacob/Israel, his twelve sons, new king, Shiphrah and Puah."
+    },
+    "2": {
+      "verses": 25,
+      "review": "Moses’ immediate and adoptive families, singular maid, unnamed men in the two encounters, Midian household and covenant patriarchs."
+    },
+    "3": {
+      "verses": 22,
+      "review": "Moses, Jethro, covenant fathers and return-era Pharaoh."
+    },
+    "4": {
+      "verses": 31,
+      "review": "Moses, Aaron, Jethro, Zipporah, sons, covenant fathers and Pharaoh with his firstborn."
+    },
+    "5": {
+      "verses": 23,
+      "review": "Moses, Aaron and Pharaoh; Israelite officers and Egyptian taskmasters are collective."
+    },
+    "6": {
+      "verses": 30,
+      "review": "Covenant patriarchs, Pharaoh and full Reubenite, Simeonite and Levite genealogies, including two unnamed mothers."
+    },
+    "7": {
+      "verses": 25,
+      "review": "Moses (80), Aaron (83) and Pharaoh; wise men and magicians remain collective."
+    },
+    "8": {
+      "verses": 32,
+      "review": "Moses, Aaron and Pharaoh; magicians are collective."
+    },
+    "9": {
+      "verses": 35,
+      "review": "Moses, Aaron and Pharaoh; singular examples among royal servants describe response classes."
+    },
+    "10": {
+      "verses": 29,
+      "review": "Moses, Aaron and Pharaoh; royal servants speak collectively."
+    },
+    "11": {
+      "verses": 10,
+      "review": "Moses, Aaron and Pharaoh; royal firstborn and maidservant/mill endpoint."
+    },
+    "12": {
+      "verses": 51,
+      "review": "Moses, Aaron, Pharaoh and his firstborn; captive/dungeon endpoint."
+    },
+    "13": {
+      "verses": 22,
+      "review": "Moses; Pharaoh and Joseph, whose bones Moses takes. Firstborn ordinances refer to classes."
+    },
+    "14": {
+      "verses": 31,
+      "review": "Pharaoh and Moses. The host and captains are collective."
+    },
+    "15": {
+      "verses": 27,
+      "review": "Moses, Miriam, Aaron and Pharaoh. Edom, Moab and Canaan in the song describe peoples or territory."
+    },
+    "16": {
+      "verses": 36,
+      "review": "Moses and Aaron. Congregation, rulers and Sabbath gatherers are collective."
+    },
+    "17": {
+      "verses": 16,
+      "review": "Moses, Aaron, Joshua, Hur; Amalek is the opposing people."
+    },
+    "18": {
+      "verses": 27,
+      "review": "Jethro, Moses, Zipporah, Gershom, Eliezer, Aaron and Pharaoh in recounting. Officers and judges remain groups."
+    },
+    "19": {
+      "verses": 25,
+      "review": "Moses and Aaron; house of Jacob is collective."
+    },
+    "20": {
+      "verses": 26,
+      "review": "Moses; divine speaker and generic household members in commandments."
+    },
+    "21": {
+      "verses": 36,
+      "review": "Law concerning servants, injury and restitution; case examples do not individuate historical persons."
+    },
+    "22": {
+      "verses": 31,
+      "review": "Laws concerning property, justice and worship. Hypothetical people remain generic."
+    },
+    "23": {
+      "verses": 33,
+      "review": "Laws and journey instructions; named nations, Angel and generic parties."
+    },
+    "24": {
+      "verses": 18,
+      "review": "Moses, Aaron, Nadab, Abihu, Joshua and Hur; seventy elders and young men grouped."
+    },
+    "25": {
+      "verses": 40,
+      "review": "Moses receives sanctuary instructions; cherubims described as crafted forms."
+    },
+    "26": {
+      "verses": 37,
+      "review": "Tabernacle instructions addressed in context to Moses; no newly distinguished individuals."
+    },
+    "27": {
+      "verses": 21,
+      "review": "Altar/court instructions; Aaron and his sons keep the lamp."
+    },
+    "28": {
+      "verses": 43,
+      "review": "Aaron, Nadab, Abihu, Eleazar and Ithamar named for priestly service."
+    },
+    "29": {
+      "verses": 46,
+      "review": "Aaron and his sons are the subjects of consecration instructions."
+    },
+    "30": {
+      "verses": 38,
+      "review": "Moses, Aaron and Aaron’s sons; offerings, census, altar and anointing instructions."
+    },
+    "31": {
+      "verses": 18,
+      "review": "Moses, Bezaleel, Uri, genealogical Hur, Aholiab, Ahisamach, Aaron and sons. Tribal designations distinguished."
+    },
+    "32": {
+      "verses": 35,
+      "review": "Moses, Aaron, Joshua, Abraham, Isaac and Israel/Jacob. Children of Levi are collective."
+    },
+    "33": {
+      "verses": 23,
+      "review": "Moses, Joshua son of Nun, Abraham, Isaac and Jacob."
+    },
+    "34": {
+      "verses": 35,
+      "review": "Moses and Aaron; covenant fathers and peoples as distinct contexts."
+    },
+    "35": {
+      "verses": 35,
+      "review": "Moses, Aaron, Bezaleel, Uri, Hur, Aholiab and Ahisamach; skilled women are grouped."
+    },
+    "36": {
+      "verses": 38,
+      "review": "Moses, Bezaleel, Aholiab and other wise-hearted craftspeople collectively."
+    },
+    "37": {
+      "verses": 29,
+      "review": "Bezaleel makes the ark; no separately identifiable assistant introduced."
+    },
+    "38": {
+      "verses": 31,
+      "review": "Moses, Ithamar, Aaron, Bezaleel, Uri, Hur, Aholiab and Ahisamach. Women who assemble are grouped."
+    },
+    "39": {
+      "verses": 43,
+      "review": "Moses, Aaron and sons; clothes made by workers collectively."
+    },
+    "40": {
+      "verses": 38,
+      "review": "Moses erects the tabernacle; Aaron and sons wash and are clothed/anointed in context."
+    }
+  },
+  "people": {
+    "abraham": {
+      "name": "Abraham",
+      "anchors": [
+        "Exodus 2:24",
+        "Exodus 6:3",
+        "Exodus 32:13"
+      ],
+      "aliases": [],
+      "relationships": "Covenant ancestor remembered with Jacob.",
+      "profile_ref": "genesis-v1.json#/people/abraham"
+    },
+    "isaac": {
+      "name": "Isaac",
+      "anchors": [
+        "Exodus 2:24",
+        "Exodus 6:3",
+        "Exodus 32:13"
+      ],
+      "aliases": [],
+      "relationships": "Covenant ancestor remembered with Jacob.",
+      "profile_ref": "genesis-v1.json#/people/isaac"
+    },
+    "jacob": {
+      "name": "Jacob",
+      "anchors": [
+        "Exodus 1:1",
+        "Exodus 1:5",
+        "Exodus 2:24",
+        "Exodus 32:13"
+      ],
+      "aliases": [
+        "Israel"
+      ],
+      "relationships": "Father of the twelve sons. Distinguish the individual from collective Israel.",
+      "profile_ref": "genesis-v1.json#/people/jacob"
+    },
+    "reuben": {
+      "name": "Reuben",
+      "anchors": [
+        "Exodus 1:2",
+        "Exodus 6:14"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob.",
+      "profile_ref": "genesis-v1.json#/people/reuben"
+    },
+    "simeon": {
+      "name": "Simeon",
+      "anchors": [
+        "Exodus 1:2",
+        "Exodus 6:15"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob.",
+      "profile_ref": "genesis-v1.json#/people/simeon"
+    },
+    "levi": {
+      "name": "Levi",
+      "anchors": [
+        "Exodus 1:2",
+        "Exodus 6:16"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob. Lived 137 years (6:16).",
+      "profile_ref": "genesis-v1.json#/people/levi"
+    },
+    "judah": {
+      "name": "Judah",
+      "anchors": [
+        "Exodus 1:2"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob.",
+      "profile_ref": "genesis-v1.json#/people/judah"
+    },
+    "issachar": {
+      "name": "Issachar",
+      "anchors": [
+        "Exodus 1:3"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob.",
+      "profile_ref": "genesis-v1.json#/people/issachar"
+    },
+    "zebulun": {
+      "name": "Zebulun",
+      "anchors": [
+        "Exodus 1:3"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob.",
+      "profile_ref": "genesis-v1.json#/people/zebulun"
+    },
+    "benjamin": {
+      "name": "Benjamin",
+      "anchors": [
+        "Exodus 1:3"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob.",
+      "profile_ref": "genesis-v1.json#/people/benjamin"
+    },
+    "dan": {
+      "name": "Dan",
+      "anchors": [
+        "Exodus 1:4"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob.",
+      "profile_ref": "genesis-v1.json#/people/dan"
+    },
+    "naphtali": {
+      "name": "Naphtali",
+      "anchors": [
+        "Exodus 1:4"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob.",
+      "profile_ref": "genesis-v1.json#/people/naphtali"
+    },
+    "gad": {
+      "name": "Gad",
+      "anchors": [
+        "Exodus 1:4"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob.",
+      "profile_ref": "genesis-v1.json#/people/gad"
+    },
+    "asher": {
+      "name": "Asher",
+      "anchors": [
+        "Exodus 1:4"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob.",
+      "profile_ref": "genesis-v1.json#/people/asher"
+    },
+    "joseph": {
+      "name": "Joseph",
+      "anchors": [
+        "Exodus 1:5",
+        "Exodus 1:6",
+        "Exodus 1:8",
+        "Exodus 13:19"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jacob.",
+      "profile_ref": "genesis-v1.json#/people/joseph"
+    },
+    "hanoch-son-of-reuben": {
+      "name": "Hanoch",
+      "anchors": [
+        "Exodus 6:14"
+      ],
+      "aliases": [],
+      "relationships": "Son of Reuben.",
+      "profile_ref": "genesis-v1.json#/people/hanoch-son-of-reuben"
+    },
+    "phallu": {
+      "name": "Pallu",
+      "anchors": [
+        "Exodus 6:14"
+      ],
+      "aliases": [
+        "Phallu"
+      ],
+      "relationships": "Son of Reuben.",
+      "profile_ref": "genesis-v1.json#/people/phallu"
+    },
+    "hezron-son-of-reuben": {
+      "name": "Hezron",
+      "anchors": [
+        "Exodus 6:14"
+      ],
+      "aliases": [],
+      "relationships": "Son of Reuben.",
+      "profile_ref": "genesis-v1.json#/people/hezron-son-of-reuben"
+    },
+    "carmi": {
+      "name": "Carmi",
+      "anchors": [
+        "Exodus 6:14"
+      ],
+      "aliases": [],
+      "relationships": "Son of Reuben.",
+      "profile_ref": "genesis-v1.json#/people/carmi"
+    },
+    "jemuel": {
+      "name": "Jemuel",
+      "anchors": [
+        "Exodus 6:15"
+      ],
+      "aliases": [],
+      "relationships": "Son of Simeon.",
+      "profile_ref": "genesis-v1.json#/people/jemuel"
+    },
+    "jamin": {
+      "name": "Jamin",
+      "anchors": [
+        "Exodus 6:15"
+      ],
+      "aliases": [],
+      "relationships": "Son of Simeon.",
+      "profile_ref": "genesis-v1.json#/people/jamin"
+    },
+    "ohad": {
+      "name": "Ohad",
+      "anchors": [
+        "Exodus 6:15"
+      ],
+      "aliases": [],
+      "relationships": "Son of Simeon.",
+      "profile_ref": "genesis-v1.json#/people/ohad"
+    },
+    "jachin": {
+      "name": "Jachin",
+      "anchors": [
+        "Exodus 6:15"
+      ],
+      "aliases": [],
+      "relationships": "Son of Simeon.",
+      "profile_ref": "genesis-v1.json#/people/jachin"
+    },
+    "zohar-son-of-simeon": {
+      "name": "Zohar",
+      "anchors": [
+        "Exodus 6:15"
+      ],
+      "aliases": [],
+      "relationships": "Son of Simeon.",
+      "profile_ref": "genesis-v1.json#/people/zohar-son-of-simeon"
+    },
+    "shaul": {
+      "name": "Shaul",
+      "anchors": [
+        "Exodus 6:15"
+      ],
+      "aliases": [],
+      "relationships": "Son of Simeon.",
+      "profile_ref": "genesis-v1.json#/people/shaul"
+    },
+    "gershon": {
+      "name": "Gershon",
+      "anchors": [
+        "Exodus 6:16"
+      ],
+      "aliases": [],
+      "relationships": "Son of Levi.",
+      "profile_ref": "genesis-v1.json#/people/gershon"
+    },
+    "kohath": {
+      "name": "Kohath",
+      "anchors": [
+        "Exodus 6:16",
+        "Exodus 6:18"
+      ],
+      "aliases": [],
+      "relationships": "Son of Levi. Lived 133 years (6:18).",
+      "profile_ref": "genesis-v1.json#/people/kohath"
+    },
+    "merari": {
+      "name": "Merari",
+      "anchors": [
+        "Exodus 6:16"
+      ],
+      "aliases": [],
+      "relationships": "Son of Levi.",
+      "profile_ref": "genesis-v1.json#/people/merari"
+    },
+    "shaul-mother": {
+      "name": "Mother of Shaul",
+      "anchors": [
+        "Exodus 6:15"
+      ],
+      "aliases": [],
+      "relationships": "Canaanitish woman, mother of Shaul son of Simeon.",
+      "profile_ref": "genesis-v1.json#/people/shaul-mother"
+    },
+    "pharaoh-oppression": {
+      "name": "King of Egypt who imposed the bondage",
+      "anchors": [
+        "Exodus 1:8",
+        "Exodus 1:15",
+        "Exodus 1:22",
+        "Exodus 2:15",
+        "Exodus 2:23"
+      ],
+      "aliases": [],
+      "relationships": "New king after Joseph. The king who sought Moses dies before his return. The text does not identify a dynasty or prove the same king held office throughout 1:8–2:23.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long horizontal jaw, flat-topped brow, near-set hooded eyes, short wide nose and deep chin crease.",
+          "eyes": "deep brown",
+          "complexion": "warm brown with copper undertones",
+          "hair": "dark loose waves swept back from a low hairline",
+          "apparent_stage_and_build": "Mature adult, broad seated silhouette.",
+          "clothing": "Plain bleached linen mantle, narrow bead collar.",
+          "facial_hair": "clean-shaven"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "shiphrah": {
+      "name": "Shiphrah",
+      "anchors": [
+        "Exodus 1:15",
+        "Exodus 1:17",
+        "Exodus 1:20"
+      ],
+      "aliases": [],
+      "relationships": "One of the two named midwives who preserved the boys.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long pear-shaped face, full lower cheeks, deeply creased outer eyelids, short straight brow and rounded nose-tip.",
+          "eyes": "warm hazel-brown",
+          "complexion": "muted olive-brown with golden highlights",
+          "hair": "black hair with loose waves at the nape with silver at the temples",
+          "apparent_stage_and_build": "Mature adult with solid shoulders and steady posture.",
+          "clothing": "Soft woven headcloth tied at the nape over a warm flax tunic."
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "puah": {
+      "name": "Puah",
+      "anchors": [
+        "Exodus 1:15",
+        "Exodus 1:17",
+        "Exodus 1:20"
+      ],
+      "aliases": [],
+      "relationships": "Other named midwife; her answer to the king is reported together with Shiphrah's.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "High cheekbones, tapering oval jaw, broad nasal bridge, level dark brows with an open gap.",
+          "eyes": "golden brown",
+          "complexion": "medium brown with warm olive undertones",
+          "hair": "dark close curls with a rounded hairline",
+          "apparent_stage_and_build": "Adult with a slight frame and long neck.",
+          "clothing": "Ochre woven mantle worn low behind her shoulders."
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "amram": {
+      "name": "Amram",
+      "anchors": [
+        "Exodus 2:1",
+        "Exodus 6:18",
+        "Exodus 6:20"
+      ],
+      "aliases": [],
+      "relationships": "Son of Kohath; husband of Jochebed and father of Aaron and Moses. Lived 137 years.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long nose with a low bridge, slim upper cheeks, high outer brow rising above deep eyelids.",
+          "eyes": "dark chestnut",
+          "complexion": "warm umber complexion",
+          "hair": "thick wavy black hair drawn behind the ears",
+          "apparent_stage_and_build": "Parent in the proposed reference; exact age at his sons’ births unstated.",
+          "clothing": "Unbleached linen tunic, faded umber shoulder wrap.",
+          "facial_hair": "trim beard with a narrow moustache"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "jochebed": {
+      "name": "Jochebed",
+      "anchors": [
+        "Exodus 2:1-3",
+        "Exodus 2:8-9",
+        "Exodus 6:20"
+      ],
+      "aliases": [],
+      "relationships": "Wife of Amram, sister of his father, mother of Aaron and Moses. Nurses Moses after the river rescue.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "High narrow forehead, firm rounded cheekbones, soft broad mouth and a squared chin.",
+          "eyes": "golden brown",
+          "complexion": "deep brown with warm amber highlights",
+          "hair": "dark chestnut waves with a central part",
+          "apparent_stage_and_build": "Adult mother at the river episode.",
+          "clothing": "Pale linen dress and russet headcloth loosely rolled behind the ears."
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "moses": {
+      "name": "Moses",
+      "anchors": [
+        "Exodus 2:2-3",
+        "Exodus 2:10-12",
+        "Exodus 2:21-22",
+        "Exodus 7:7",
+        "Exodus 34:29-35"
+      ],
+      "aliases": [],
+      "relationships": "Son of Amram and Jochebed; adopted by Pharaoh’s daughter; husband of Zipporah; brother of Aaron. Three months hidden. Eighty when he and Aaron spoke to Pharaoh.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "High narrow forehead over deep angular eyes, low bridge swelling toward the nose-tip, squared chin; brows heavier than Amram's.",
+          "eyes": "dark chestnut",
+          "complexion": "deep olive-brown with warm highlights",
+          "hair": "dark loose waves swept back from a low hairline, now predominantly silver-grey",
+          "apparent_stage_and_build": "Reference at age eighty, lean, visibly lined and vigorous. Preserve brow and chin at infancy, grown exile, and Sinai stages. Shining face is specific to 34:29 onward.",
+          "clothing": "Travel-worn linen tunic and plain brown wool mantle; no tablets in the neutral reference.",
+          "facial_hair": "light close beard with visible cheek planes, silver-grey through the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "miriam": {
+      "name": "Miriam",
+      "anchors": [
+        "Exodus 2:4",
+        "Exodus 2:7-8",
+        "Exodus 15:20-21"
+      ],
+      "aliases": [],
+      "relationships": "Prophetess, sister of Aaron. The watching sister in 2:4 is unnamed there. Numbers 26:59 identifies Miriam as sister to Aaron and Moses.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Deep-set observant eyes, firm squared chin like Jochebed’s, fuller brow arcs and broader upper cheeks than her brothers.",
+          "eyes": "almost black-brown",
+          "complexion": "golden brown with olive undertones",
+          "hair": "strongly curled dark hair with an even hairline with silver at the temples",
+          "apparent_stage_and_build": "Mature adult at the sea. Earlier sister stage is young enough to retain a soft jaw with matching brow line.",
+          "clothing": "Plain dyed wool wrap over linen, hair drawn clear of the face."
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "pharaoh-daughter-rescuer": {
+      "name": "Pharaoh’s daughter who adopted Moses",
+      "anchors": [
+        "Exodus 2:5-10"
+      ],
+      "aliases": [],
+      "relationships": "Sends her maid for the basket; arranges a nurse and names the child Moses. No royal personal name supplied.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad, rounded forehead, fine level brows, long upper lip over a softly cleft chin.",
+          "eyes": "amber-brown",
+          "complexion": "warm brown with copper undertones",
+          "hair": "soft chestnut curls with a slight widow’s peak",
+          "apparent_stage_and_build": "Adult; stature and exact age unspecified.",
+          "clothing": "Fine cream linen, simple collar; avoid a named dynasty’s regalia."
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "pharaoh-daughter-maid": {
+      "name": "Maid sent for Moses’ basket",
+      "anchors": [
+        "Exodus 2:5"
+      ],
+      "aliases": [],
+      "relationships": "One maid is individually commissioned by Pharaoh’s daughter from among her attendants.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Close-set large eyes, narrow temples, short nose with a lifted tip, strong rounded jaw.",
+          "eyes": "almost black-brown",
+          "complexion": "muted olive-brown with golden highlights",
+          "hair": "thick wavy black hair drawn behind the ears",
+          "apparent_stage_and_build": "Young adult of compact build, distinct from the watching sister.",
+          "clothing": "Plain short-sleeved linen shift with a muted blue sash."
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "egyptian-who-smote-hebrew": {
+      "name": "Egyptian struck down by Moses",
+      "anchors": [
+        "Exodus 2:11-12"
+      ],
+      "aliases": [],
+      "relationships": "Egyptian seen striking a Hebrew; Moses slew him. His office and name are unstated.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Low broad brow, blunt nose, markedly square chin and ears that sit low.",
+          "eyes": "amber-brown",
+          "complexion": "medium brown with warm olive undertones",
+          "hair": "short dark coils, hairline dipping gently at the temples",
+          "apparent_stage_and_build": "Adult of stocky build. Neutral expression in the reference.",
+          "clothing": "Light unpatterned linen with a corded waist; no insignia of rank.",
+          "facial_hair": "clean-shaven"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "hebrew-struck-by-egyptian": {
+      "name": "Hebrew struck by the Egyptian",
+      "anchors": [
+        "Exodus 2:11"
+      ],
+      "aliases": [],
+      "relationships": "Witnessed by Moses. No personal name, exact age or subsequent identification given.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Slender tapered face, tall nose bridge, heavy lower lids, slightly uneven brows.",
+          "eyes": "walnut brown",
+          "complexion": "warm umber complexion",
+          "hair": "dense black curls gathering at the temples",
+          "apparent_stage_and_build": "Adult, narrow sloping shoulders; no invented wound.",
+          "clothing": "Neutral sand-colored linen with a worn selvedge.",
+          "facial_hair": "trim beard with a narrow moustache"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      },
+      "identity_hold": "Possible duplicate of another individually attested encounter in this book; resolve before authorizing a separate image."
+    },
+    "hebrew-striking-fellow": {
+      "name": "Hebrew who struck his fellow",
+      "anchors": [
+        "Exodus 2:13-14"
+      ],
+      "aliases": [],
+      "relationships": "One of two striving the next day, speaks in response to Moses. Identity relative to the previous day’s Hebrew unknown.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Widest at the temples, nose bends gently toward the tip, narrow mouth, rounded chin.",
+          "eyes": "deep brown",
+          "complexion": "deep brown with warm amber highlights",
+          "hair": "strongly curled dark hair with an even hairline",
+          "apparent_stage_and_build": "Adult with a lean upright frame.",
+          "clothing": "Soft earth-red woven sash and unbleached tunic.",
+          "facial_hair": "thicker beard at the chin, cheeks closely trimmed"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "hebrew-struck-by-fellow": {
+      "name": "Hebrew struck by his fellow",
+      "anchors": [
+        "Exodus 2:13-14"
+      ],
+      "aliases": [],
+      "relationships": "Other of two striving Hebrews. No name; identity relative to the first day's encounter unknown.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Deep cheek hollows under arched cheekbones, wide spaced eyes, short broad chin.",
+          "eyes": "walnut brown",
+          "complexion": "deep olive-brown with warm highlights",
+          "hair": "black hair with loose waves at the nape",
+          "apparent_stage_and_build": "Adult with a narrow chest and relaxed upright posture.",
+          "clothing": "Undyed woven wrap over a pale linen tunic.",
+          "facial_hair": "light close beard with visible cheek planes"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "jethro": {
+      "name": "Jethro",
+      "anchors": [
+        "Exodus 2:16-21",
+        "Exodus 3:1",
+        "Exodus 18:1",
+        "Exodus 18:13-24"
+      ],
+      "aliases": [
+        "Reuel (see identity note)",
+        "Raguel (see identity note)"
+      ],
+      "relationships": "Priest of Midian and Moses’ father-in-law; called Reuel in the household introduction. See identity note.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Prominent hollow temples, curved nose bridge, long narrow chin, broad level lips.",
+          "eyes": "deep brown",
+          "complexion": "golden brown with olive undertones",
+          "hair": "dark close curls with a rounded hairline with silver at the temples",
+          "apparent_stage_and_build": "Older father with a lean build at the wilderness visit.",
+          "clothing": "Textured wool travelling mantle over linen with a plain woven belt.",
+          "facial_hair": "short full beard following the jawline, silver-grey through the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      },
+      "cross_references": [
+        "Numbers 10:29"
+      ]
+    },
+    "zipporah": {
+      "name": "Zipporah",
+      "anchors": [
+        "Exodus 2:16-22",
+        "Exodus 4:24-26",
+        "Exodus 18:2-6"
+      ],
+      "aliases": [],
+      "relationships": "Daughter in the Midianite household; wife of Moses, mother of Gershom and Eliezer.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long triangular face, a shallow dip at the root of her gently curved nose, low straight brows, softly pointed chin.",
+          "eyes": "warm hazel-brown",
+          "complexion": "warm brown with copper undertones",
+          "hair": "short dark coils, hairline dipping gently at the temples",
+          "apparent_stage_and_build": "Adult spouse and mother. Preserve her eye and chin proportions between well and later travel stages.",
+          "clothing": "Deep umber wool over muted warm linen, plain woven edging."
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "gershom": {
+      "name": "Gershom",
+      "anchors": [
+        "Exodus 2:22",
+        "Exodus 18:2-3"
+      ],
+      "aliases": [],
+      "relationships": "Son of Moses and Zipporah; name explained in connection with Moses’ sojourning.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Rounder cheeks above a small squared chin, slight dip in nose bridge like Zipporah, wide eyes beneath rounded brows.",
+          "eyes": "golden brown",
+          "complexion": "muted olive-brown with golden highlights",
+          "hair": "dark chestnut waves with a central part",
+          "apparent_stage_and_build": "Child reference as an artistic stage; newborn in 2:22. Reunion age unstated.",
+          "clothing": "Simple unbleached tunic and narrow woven belt."
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "pharaoh-exodus": {
+      "name": "Pharaoh addressed by Moses and Aaron",
+      "anchors": [
+        "Exodus 3:18-19",
+        "Exodus 5:1-2",
+        "Exodus 7:7",
+        "Exodus 12:29-31",
+        "Exodus 14:6"
+      ],
+      "aliases": [],
+      "relationships": "King during the plagues and departure, after death of earlier king at 2:23. Father of the royal firstborn.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long oval head, prominent cheek ledges, sharply descending brows, narrow upturned chin.",
+          "eyes": "warm hazel-brown",
+          "complexion": "medium brown with warm olive undertones",
+          "hair": "dark loose waves swept back from a low hairline",
+          "apparent_stage_and_build": "Adult, tall and slender; clearly distinct from the earlier royal portrait.",
+          "clothing": "Finely woven off-white linen, broad plain collar, neutral setting.",
+          "facial_hair": "clean-shaven"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "aaron": {
+      "name": "Aaron",
+      "anchors": [
+        "Exodus 4:14",
+        "Exodus 6:20",
+        "Exodus 6:23",
+        "Exodus 7:7",
+        "Exodus 28:1",
+        "Exodus 32:2-4"
+      ],
+      "aliases": [],
+      "relationships": "Son of Amram and Jochebed; brother of Moses; husband of Elisheba. Eighty-three when he and Moses spoke to Pharaoh.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad upper cheeks like Jochebed, arched rather than angled brows, longer nose bridge and more rounded chin than Moses.",
+          "eyes": "golden brown",
+          "complexion": "warm umber complexion",
+          "hair": "black hair with loose waves at the nape, now predominantly silver-grey",
+          "apparent_stage_and_build": "Reference at age eighty-three, weight in shoulders and lined lower eyelids. Distinguish pre-investiture and priestly roles.",
+          "clothing": "Plain linen robe at royal audience; reserve high-priest garments for appropriate passages.",
+          "facial_hair": "thicker beard at the chin, cheeks closely trimmed, silver-grey through the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "pharaoh-firstborn": {
+      "name": "Firstborn son of Pharaoh",
+      "anchors": [
+        "Exodus 4:23",
+        "Exodus 11:5",
+        "Exodus 12:29"
+      ],
+      "aliases": [],
+      "relationships": "Royal son distinguished by father, office and the final plague. His name and age are unstated.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Narrow upturned chin like his father, rounder wide-set eyes and smoothly arched brows.",
+          "eyes": "dark chestnut",
+          "complexion": "deep brown with warm amber highlights",
+          "hair": "soft chestnut curls with a slight widow’s peak",
+          "apparent_stage_and_build": "Young adult by artistic choice; no child-age claim. Neutral living likeness.",
+          "clothing": "Fine unadorned cream linen, no crown.",
+          "facial_hair": "clean-shaven"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "libni": {
+      "name": "Libni",
+      "anchors": [
+        "Exodus 6:17"
+      ],
+      "aliases": [],
+      "relationships": "Son of Gershon; brother of Shimi.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long oval head, projecting cheekbones, short chin and nearly straight brows.",
+          "eyes": "almost black-brown",
+          "complexion": "deep olive-brown with warm highlights",
+          "hair": "thick wavy black hair drawn behind the ears",
+          "apparent_stage_and_build": "Adult.",
+          "clothing": "Undyed linen with a narrow umber stripe.",
+          "facial_hair": "light close beard with visible cheek planes"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "shimi": {
+      "name": "Shimi",
+      "anchors": [
+        "Exodus 6:17"
+      ],
+      "aliases": [
+        "Shimei"
+      ],
+      "relationships": "Son of Gershon; brother of Libni.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Shared cheekbone height with Libni but broader jaw, rounder eyes and a concave nose bridge.",
+          "eyes": "dark chestnut",
+          "complexion": "golden brown with olive undertones",
+          "hair": "dark chestnut waves with a central part",
+          "apparent_stage_and_build": "Adult with broader shoulders than Libni.",
+          "clothing": "Weathered flax cloth with russet edging.",
+          "facial_hair": "short full beard following the jawline"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      },
+      "cross_references": [
+        "Numbers 3:18"
+      ]
+    },
+    "izhar": {
+      "name": "Izhar",
+      "anchors": [
+        "Exodus 6:18",
+        "Exodus 6:21"
+      ],
+      "aliases": [],
+      "relationships": "Son of Kohath; father of Korah, Nepheg and Zichri.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad temples above narrow chin, small close-set eyes and hooked nose-tip.",
+          "eyes": "almost black-brown",
+          "complexion": "warm brown with copper undertones",
+          "hair": "dense black curls gathering at the temples",
+          "apparent_stage_and_build": "Adult father, compact build.",
+          "clothing": "Plain clay-colored mantle over flax.",
+          "facial_hair": "wavy beard with a low cheek line"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "hebron-son-of-kohath": {
+      "name": "Hebron son of Kohath",
+      "anchors": [
+        "Exodus 6:18"
+      ],
+      "aliases": [],
+      "relationships": "Brother of Amram, Izhar and Uzziel; distinguish the man from a place-name.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long convex brow, softly bulbous nose and wide mouth with a shallow central notch.",
+          "eyes": "amber-brown",
+          "complexion": "muted olive-brown with golden highlights",
+          "hair": "strongly curled dark hair with an even hairline",
+          "apparent_stage_and_build": "Adult, lightly built.",
+          "clothing": "Pale woven shoulder cloth with a rough edge.",
+          "facial_hair": "dark short beard, rounded below the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "uzziel": {
+      "name": "Uzziel",
+      "anchors": [
+        "Exodus 6:18",
+        "Exodus 6:22"
+      ],
+      "aliases": [],
+      "relationships": "Son of Kohath; father of Mishael, Elzaphan and Zithri.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Strong near-horizontal cheekbones, rounded tip to a narrow nose, hooded eyes and heavy jaw.",
+          "eyes": "walnut brown",
+          "complexion": "medium brown with warm olive undertones",
+          "hair": "soft chestnut curls with a slight widow’s peak",
+          "apparent_stage_and_build": "Adult father with a thick neck.",
+          "clothing": "Sand-colored mantle with dark brown seam.",
+          "facial_hair": "trim beard with a narrow moustache"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "mahali": {
+      "name": "Mahali",
+      "anchors": [
+        "Exodus 6:19"
+      ],
+      "aliases": [
+        "Mahli"
+      ],
+      "relationships": "Son of Merari; brother of Mushi.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "High narrow brow, broadly flared nostrils and a cleft in a short chin.",
+          "eyes": "amber-brown",
+          "complexion": "warm umber complexion",
+          "hair": "dark close curls with a rounded hairline",
+          "apparent_stage_and_build": "Adult of average build.",
+          "clothing": "Grey-brown woven wrap over flax.",
+          "facial_hair": "thicker beard at the chin, cheeks closely trimmed"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      },
+      "cross_references": [
+        "Numbers 3:20"
+      ]
+    },
+    "mushi": {
+      "name": "Mushi",
+      "anchors": [
+        "Exodus 6:19"
+      ],
+      "aliases": [],
+      "relationships": "Son of Merari; brother of Mahali.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Shares Mahali’s high brow; wide cheeks, long upper lip and tapering chin distinguish him.",
+          "eyes": "walnut brown",
+          "complexion": "deep brown with warm amber highlights",
+          "hair": "short dark coils, hairline dipping gently at the temples",
+          "apparent_stage_and_build": "Adult with rounded shoulders.",
+          "clothing": "Deep ochre wool outer garment.",
+          "facial_hair": "light close beard with visible cheek planes"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "korah-son-of-izhar": {
+      "name": "Korah son of Izhar",
+      "anchors": [
+        "Exodus 6:21",
+        "Exodus 6:24"
+      ],
+      "aliases": [],
+      "relationships": "Son of Izhar; father of Assir, Elkanah and Abiasaph. Distinct from Genesis namesakes.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Short face with broad temples like Izhar, low-set ears, long straight nasal bridge.",
+          "eyes": "deep brown",
+          "complexion": "deep olive-brown with warm highlights",
+          "hair": "dense black curls gathering at the temples",
+          "apparent_stage_and_build": "Adult father, sturdy shoulders.",
+          "clothing": "Plain flax tunic under olive-brown wool.",
+          "facial_hair": "short full beard following the jawline"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "nepheg": {
+      "name": "Nepheg",
+      "anchors": [
+        "Exodus 6:21"
+      ],
+      "aliases": [],
+      "relationships": "Son of Izhar; brother of Korah and Zichri.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Wide nose-root, slanting deep lids, hollow cheeks beneath the family's broad temples.",
+          "eyes": "warm hazel-brown",
+          "complexion": "golden brown with olive undertones",
+          "hair": "dark loose waves swept back from a low hairline",
+          "apparent_stage_and_build": "Adult with a wiry frame.",
+          "clothing": "Neutral clay-brown drape.",
+          "facial_hair": "short full beard following the jawline"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "zichri": {
+      "name": "Zichri",
+      "anchors": [
+        "Exodus 6:21"
+      ],
+      "aliases": [],
+      "relationships": "Son of Izhar; brother of Korah and Nepheg.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad at the temples, prominent rounded chin, a slight rise in the left brow over open eyes.",
+          "eyes": "deep brown",
+          "complexion": "warm brown with copper undertones",
+          "hair": "black hair with loose waves at the nape",
+          "apparent_stage_and_build": "Adult with narrow shoulders.",
+          "clothing": "Sand linen with a faded madder hem.",
+          "facial_hair": "wavy beard with a low cheek line"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "mishael": {
+      "name": "Mishael",
+      "anchors": [
+        "Exodus 6:22"
+      ],
+      "aliases": [],
+      "relationships": "Son of Uzziel; brother of Elzaphan and Zithri.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Horizontal cheek ledges like Uzziel; triangular jaw, narrow tall nose and low brows.",
+          "eyes": "warm hazel-brown",
+          "complexion": "muted olive-brown with golden highlights",
+          "hair": "dark close curls with a rounded hairline",
+          "apparent_stage_and_build": "Adult, spare build.",
+          "clothing": "Undyed grey-brown wool over linen.",
+          "facial_hair": "dark short beard, rounded below the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "elzaphan": {
+      "name": "Elzaphan",
+      "anchors": [
+        "Exodus 6:22"
+      ],
+      "aliases": [
+        "Elizaphan"
+      ],
+      "relationships": "Son of Uzziel; brother of Mishael and Zithri.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Square lower face, lidded round eyes, prominent cheekbones and a short rounded nose.",
+          "eyes": "golden brown",
+          "complexion": "medium brown with warm olive undertones",
+          "hair": "thick wavy black hair drawn behind the ears",
+          "apparent_stage_and_build": "Adult with a broad chest.",
+          "clothing": "Warm ivory tunic and plain russet belt.",
+          "facial_hair": "trim beard with a narrow moustache"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      },
+      "cross_references": [
+        "Numbers 3:30"
+      ]
+    },
+    "zithri": {
+      "name": "Zithri",
+      "anchors": [
+        "Exodus 6:22"
+      ],
+      "aliases": [],
+      "relationships": "Son of Uzziel; brother of Mishael and Elzaphan.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long face, wide nose-root, elevated outer brows and small pointed chin below strong cheekbones.",
+          "eyes": "dark chestnut",
+          "complexion": "warm umber complexion",
+          "hair": "dark chestnut waves with a central part",
+          "apparent_stage_and_build": "Adult of slight build.",
+          "clothing": "Soft loose flax with terracotta mantle.",
+          "facial_hair": "thicker beard at the chin, cheeks closely trimmed"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "elisheba": {
+      "name": "Elisheba",
+      "anchors": [
+        "Exodus 6:23"
+      ],
+      "aliases": [],
+      "relationships": "Daughter of Amminadab, sister of Naashon, wife of Aaron; mother of four named sons.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Full high cheeks, large square-set eyes, broad smooth forehead and short round chin.",
+          "eyes": "golden brown",
+          "complexion": "deep brown with warm amber highlights",
+          "hair": "dark loose waves swept back from a low hairline",
+          "apparent_stage_and_build": "Adult mother, open upright posture.",
+          "clothing": "Warm red-brown mantle with a simple pale linen underlayer."
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "amminadab": {
+      "name": "Amminadab",
+      "anchors": [
+        "Exodus 6:23"
+      ],
+      "aliases": [],
+      "relationships": "Father of Elisheba; Naashon identified as her brother.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Rounded cranium, wide-set clear eyes like Elisheba, long philtrum and a heavy chin.",
+          "eyes": "dark chestnut",
+          "complexion": "deep olive-brown with warm highlights",
+          "hair": "strongly curled dark hair with an even hairline with silver at the temples",
+          "apparent_stage_and_build": "Mature adult father for the proposed reference.",
+          "clothing": "Dusty ochre wool and unbleached linen.",
+          "facial_hair": "short full beard following the jawline, silver-grey through the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "naashon": {
+      "name": "Naashon",
+      "anchors": [
+        "Exodus 6:23"
+      ],
+      "aliases": [
+        "Nahshon"
+      ],
+      "relationships": "Brother of Elisheba.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad forehead and full upper cheeks like his sister; longer chin and heavier lower lids.",
+          "eyes": "almost black-brown",
+          "complexion": "golden brown with olive undertones",
+          "hair": "soft chestnut curls with a slight widow’s peak",
+          "apparent_stage_and_build": "Adult with a tall, broad frame.",
+          "clothing": "Dark flax-brown tunic, quiet woven edging.",
+          "facial_hair": "wavy beard with a low cheek line"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      },
+      "cross_references": [
+        "Numbers 1:7"
+      ]
+    },
+    "nadab": {
+      "name": "Nadab",
+      "anchors": [
+        "Exodus 6:23",
+        "Exodus 24:1",
+        "Exodus 24:9",
+        "Exodus 28:1"
+      ],
+      "aliases": [],
+      "relationships": "Son of Aaron and Elisheba, named with Abihu at Sinai.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Arched Aaronic brows framing close-set eyes; narrow nose, rectangular jaw and long upper lip.",
+          "eyes": "amber-brown",
+          "complexion": "warm brown with copper undertones",
+          "hair": "thick wavy black hair drawn behind the ears",
+          "apparent_stage_and_build": "Adult, lanky silhouette in the Sinai reference.",
+          "clothing": "Plain linen before priestly investiture.",
+          "facial_hair": "dark short beard, rounded below the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "abihu": {
+      "name": "Abihu",
+      "anchors": [
+        "Exodus 6:23",
+        "Exodus 24:1",
+        "Exodus 24:9",
+        "Exodus 28:1"
+      ],
+      "aliases": [],
+      "relationships": "Son of Aaron and Elisheba; ascends with Nadab.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Soft, full cheeks inherited from Elisheba, open broad eyes, curved bridge and subtly uneven chin.",
+          "eyes": "almost black-brown",
+          "complexion": "muted olive-brown with golden highlights",
+          "hair": "short dark coils, hairline dipping gently at the temples",
+          "apparent_stage_and_build": "Adult, square-shouldered, less angular than Nadab.",
+          "clothing": "Unbleached tunic with muted wool wrap before investiture.",
+          "facial_hair": "dark short beard, rounded below the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "eleazar": {
+      "name": "Eleazar",
+      "anchors": [
+        "Exodus 6:23",
+        "Exodus 6:25",
+        "Exodus 28:1"
+      ],
+      "aliases": [],
+      "relationships": "Son of Aaron and Elisheba; husband of a daughter of Putiel and father of Phinehas.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long face, rounded jaw corners, broad upper nose, level inner brows lifting distinctly at the tips.",
+          "eyes": "amber-brown",
+          "complexion": "medium brown with warm olive undertones",
+          "hair": "dense black curls gathering at the temples",
+          "apparent_stage_and_build": "Adult father, lean build.",
+          "clothing": "Plain linen for family reference; priestly dress distinguished by passage.",
+          "facial_hair": "trim beard with a narrow moustache"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "ithamar": {
+      "name": "Ithamar",
+      "anchors": [
+        "Exodus 6:23",
+        "Exodus 28:1",
+        "Exodus 38:21"
+      ],
+      "aliases": [],
+      "relationships": "Son of Aaron and Elisheba, oversees service of Levites in tabernacle accounting.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad cheek planes with inset almond eyes, short chin with shallow dimple and prominent ears.",
+          "eyes": "walnut brown",
+          "complexion": "warm umber complexion",
+          "hair": "strongly curled dark hair with an even hairline",
+          "apparent_stage_and_build": "Adult, compact with lightly sloped shoulders.",
+          "clothing": "Clean linen with a plain woven sash.",
+          "facial_hair": "thicker beard at the chin, cheeks closely trimmed"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "assir": {
+      "name": "Assir",
+      "anchors": [
+        "Exodus 6:24"
+      ],
+      "aliases": [],
+      "relationships": "Son of Korah son of Izhar.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "The father's broad temples, high nose bridge and a gently receding chin.",
+          "eyes": "deep brown",
+          "complexion": "deep brown with warm amber highlights",
+          "hair": "black hair with loose waves at the nape",
+          "apparent_stage_and_build": "Adult with a slender profile.",
+          "clothing": "Flax weave with a dark edge.",
+          "facial_hair": "light close beard with visible cheek planes"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "elkanah-son-of-korah": {
+      "name": "Elkanah son of Korah",
+      "anchors": [
+        "Exodus 6:24"
+      ],
+      "aliases": [],
+      "relationships": "Son of Korah; distinguish later namesakes.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long and low brow ridge, widely spaced round eyes, low wide nose bridge, pronounced jaw corners.",
+          "eyes": "walnut brown",
+          "complexion": "deep olive-brown with warm highlights",
+          "hair": "dark close curls with a rounded hairline",
+          "apparent_stage_and_build": "Adult with solid shoulders.",
+          "clothing": "Warm earthen wool over linen.",
+          "facial_hair": "short full beard following the jawline"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "abiasaph": {
+      "name": "Abiasaph",
+      "anchors": [
+        "Exodus 6:24"
+      ],
+      "aliases": [
+        "Ebiasaph"
+      ],
+      "relationships": "Son of Korah son of Izhar.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Shorter face like Korah but narrow temples, curved tapering nose and strong flattened chin.",
+          "eyes": "deep brown",
+          "complexion": "golden brown with olive undertones",
+          "hair": "short dark coils, hairline dipping gently at the temples",
+          "apparent_stage_and_build": "Adult with a lean neck.",
+          "clothing": "Matte flax tunic with clay-colored mantle.",
+          "facial_hair": "wavy beard with a low cheek line"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      },
+      "cross_references": [
+        "1 Chronicles 6:37"
+      ]
+    },
+    "putiel": {
+      "name": "Putiel",
+      "anchors": [
+        "Exodus 6:25"
+      ],
+      "aliases": [],
+      "relationships": "Father of Eleazar’s unnamed wife.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long tapered brow, full downturned mouth, wide upper cheeks and small chin.",
+          "eyes": "warm hazel-brown",
+          "complexion": "warm brown with copper undertones",
+          "hair": "dark chestnut waves with a central part",
+          "apparent_stage_and_build": "Mature adult parent.",
+          "clothing": "Sandy plain-woven mantle.",
+          "facial_hair": "dark short beard, rounded below the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "putiel-daughter-wife-of-eleazar": {
+      "name": "Daughter of Putiel married to Eleazar",
+      "anchors": [
+        "Exodus 6:25"
+      ],
+      "aliases": [],
+      "relationships": "One daughter of Putiel is distinguished as Eleazar’s wife and the mother of Phinehas.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "High rounded forehead, widely spaced eyes, full mouth like her father, with a firmer oval chin.",
+          "eyes": "golden brown",
+          "complexion": "muted olive-brown with golden highlights",
+          "hair": "dark loose waves swept back from a low hairline",
+          "apparent_stage_and_build": "Adult mother, slender frame.",
+          "clothing": "Pale flax and a deep walnut shawl."
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "phinehas-son-of-eleazar": {
+      "name": "Phinehas son of Eleazar",
+      "anchors": [
+        "Exodus 6:25"
+      ],
+      "aliases": [],
+      "relationships": "Son of Eleazar and a daughter of Putiel.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Wide set to the eyelids like his mother, broader nose at the root like Eleazar, narrow jaw and defined ears.",
+          "eyes": "warm hazel-brown",
+          "complexion": "medium brown with warm olive undertones",
+          "hair": "black hair with loose waves at the nape",
+          "apparent_stage_and_build": "Young adult reference chosen for continuity; only descent and birth are mentioned here.",
+          "clothing": "Plain undyed linen, no priestly insignia in this reference.",
+          "facial_hair": "thicker beard at the chin, cheeks closely trimmed"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "joshua": {
+      "name": "Joshua",
+      "anchors": [
+        "Exodus 17:9-13",
+        "Exodus 24:13",
+        "Exodus 32:17",
+        "Exodus 33:11"
+      ],
+      "aliases": [
+        "Oshea",
+        "Jehoshua"
+      ],
+      "relationships": "Son of Nun, Moses’ minister; led men against Amalek. Called a young man in 33:11.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Flat broad nose bridge, straight dark brows, deep upper eyelid folds and sharp jaw angles.",
+          "eyes": "golden brown",
+          "complexion": "warm umber complexion",
+          "hair": "soft chestnut curls with a slight widow’s peak",
+          "apparent_stage_and_build": "Young adult with a lean, strong build at tabernacle stage.",
+          "clothing": "Practical woven tunic with unornamented belt.",
+          "facial_hair": "thicker beard at the chin, cheeks closely trimmed"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      },
+      "cross_references": [
+        "Numbers 13:8",
+        "Numbers 13:16"
+      ]
+    },
+    "hur": {
+      "name": "Hur who supported Moses",
+      "anchors": [
+        "Exodus 17:10-12",
+        "Exodus 24:14"
+      ],
+      "aliases": [],
+      "relationships": "With Aaron supports Moses’ hands at Rephidim and is named with him at Sinai. Identity relative to Bezaleel's ancestor unresolved.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Receding temples, sharply defined brow ledges, round nose-tip and broad cleft chin.",
+          "eyes": "dark chestnut",
+          "complexion": "deep brown with warm amber highlights",
+          "hair": "thick wavy black hair drawn behind the ears",
+          "apparent_stage_and_build": "Mature adult, sturdy posture.",
+          "clothing": "Dark wool shoulder mantle.",
+          "facial_hair": "light close beard with visible cheek planes"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "eliezer-son-of-moses": {
+      "name": "Eliezer son of Moses",
+      "anchors": [
+        "Exodus 18:2-4"
+      ],
+      "aliases": [],
+      "relationships": "Son of Moses and Zipporah, distinct from the Eliezer of Genesis 15:2.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Softer high brow, gently curved nose and longer chin than Gershom, with wide-set dark eyes.",
+          "eyes": "almost black-brown",
+          "complexion": "deep olive-brown with warm highlights",
+          "hair": "dark chestnut waves with a central part",
+          "apparent_stage_and_build": "Child reference as an artistic choice. His age at reunion is unstated.",
+          "clothing": "Undyed child-size tunic with pale brown edging."
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "bezaleel": {
+      "name": "Bezaleel",
+      "anchors": [
+        "Exodus 31:2-5",
+        "Exodus 35:30-33",
+        "Exodus 38:22"
+      ],
+      "aliases": [],
+      "relationships": "Son of Uri, grandson of Hur, of Judah; appointed for tabernacle craftsmanship.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long flat brow, fine deep-set eyes, aquiline nose and a sharply rounded chin.",
+          "eyes": "dark chestnut",
+          "complexion": "golden brown with olive undertones",
+          "hair": "dense black curls gathering at the temples",
+          "apparent_stage_and_build": "Adult artisan, lean shoulders, alert three-quarter gaze.",
+          "clothing": "Plain linen work tunic with a muted clay wrap.",
+          "facial_hair": "wavy beard with a low cheek line"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "uri-father-of-bezaleel": {
+      "name": "Uri father of Bezaleel",
+      "anchors": [
+        "Exodus 31:2",
+        "Exodus 35:30",
+        "Exodus 38:22"
+      ],
+      "aliases": [],
+      "relationships": "Father of Bezaleel, son of Hur.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Deep-set eyes and a high nose bridge like Bezaleel; wider lower jaw and more convex brow.",
+          "eyes": "almost black-brown",
+          "complexion": "warm brown with copper undertones",
+          "hair": "strongly curled dark hair with an even hairline",
+          "apparent_stage_and_build": "Adult father, long-necked silhouette.",
+          "clothing": "Simple woven flax with a russet selvedge.",
+          "facial_hair": "dark short beard, rounded below the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "hur-grandfather-of-bezaleel": {
+      "name": "Hur grandfather of Bezaleel",
+      "anchors": [
+        "Exodus 31:2",
+        "Exodus 35:30",
+        "Exodus 38:22"
+      ],
+      "aliases": [],
+      "relationships": "Father of Uri, ancestor of Bezaleel of Judah. Might be the Hur of 17:10–12; withhold a second painting while unresolved.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "If distinguished by independent identity review, propose short lower face, low deep eyes, thin hooked nose and high curved brows.",
+          "eyes": "amber-brown",
+          "complexion": "muted olive-brown with golden highlights",
+          "hair": "soft chestnut curls with a slight widow’s peak with silver at the temples",
+          "apparent_stage_and_build": "Older adult grandfather by artistic choice.",
+          "clothing": "Walnut wool with flax underneath.",
+          "facial_hair": "trim beard with a narrow moustache, silver-grey through the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      },
+      "identity_hold": "Possible duplicate of another individually attested encounter in this book; resolve before authorizing a separate image."
+    },
+    "aholiab": {
+      "name": "Aholiab",
+      "anchors": [
+        "Exodus 31:6",
+        "Exodus 35:34-35",
+        "Exodus 38:23"
+      ],
+      "aliases": [],
+      "relationships": "Son of Ahisamach of Dan, engraver, workman and embroiderer.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Wedge-shaped face, round high cheekbones, near-horizontal nose bridge and level tapered brows.",
+          "eyes": "walnut brown",
+          "complexion": "medium brown with warm olive undertones",
+          "hair": "dark close curls with a rounded hairline",
+          "apparent_stage_and_build": "Adult artisan of compact build.",
+          "clothing": "Plain woven tunic with a narrow dyed border.",
+          "facial_hair": "thicker beard at the chin, cheeks closely trimmed"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "ahisamach": {
+      "name": "Ahisamach",
+      "anchors": [
+        "Exodus 31:6",
+        "Exodus 35:34",
+        "Exodus 38:23"
+      ],
+      "aliases": [],
+      "relationships": "Father of Aholiab, of Dan.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad low forehead, high cheekbones like Aholiab and a longer, softly squared chin.",
+          "eyes": "amber-brown",
+          "complexion": "warm umber complexion",
+          "hair": "short dark coils, hairline dipping gently at the temples with silver at the temples",
+          "apparent_stage_and_build": "Mature adult parent with broad shoulders.",
+          "clothing": "Earth-red mantle over an undyed tunic.",
+          "facial_hair": "light close beard with visible cheek planes, silver-grey through the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    },
+    "nun-father-of-joshua": {
+      "name": "Nun father of Joshua",
+      "anchors": [
+        "Exodus 33:11"
+      ],
+      "aliases": [],
+      "relationships": "Father of Joshua; distinguish the person from the English common noun.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Heavy straight brows like Joshua, wider mouth, high bridge and a gently receding squared chin.",
+          "eyes": "walnut brown",
+          "complexion": "deep brown with warm amber highlights",
+          "hair": "dense black curls gathering at the temples with silver at the temples",
+          "apparent_stage_and_build": "Mature adult father, spare build.",
+          "clothing": "Fawn-colored woven wrap with simple tie.",
+          "facial_hair": "short full beard following the jawline, silver-grey through the chin"
+        },
+        "continuity": "Retain the facial outline, eye spacing, bridge and chin through any event-linked age progression. Use the age or relationship explicitly stated at the cited passage; the reference stage and clothing are proposed artistic choices."
+      }
+    }
+  },
+  "identity_notes": [
+    {
+      "references": [
+        "Exodus 1:8",
+        "Exodus 2:15",
+        "Exodus 2:23",
+        "Exodus 3:18-19"
+      ],
+      "decision": "Retain pre-return and exodus royal anchors separately because a king dies. The exact succession between 1:8 and 2:15 is unstated; one pre-return portrait concept, no conjectural additional monarch. Neither ruler is identified by a personal name, nor equated to the Pharaoh of Joseph."
+    },
+    {
+      "references": [
+        "Exodus 2:4-8",
+        "Exodus 15:20",
+        "Numbers 26:59"
+      ],
+      "decision": "Miriam is the documented sister. The river passage calls its watching child only his sister; no extra portrait for that anonymous role. The maid sent into the flags is a distinct person from the watching sister and the child’s nurse."
+    },
+    {
+      "references": [
+        "Exodus 2:11-14",
+        "Exodus 2:15"
+      ],
+      "decision": "Two Hebrew men are distinct on day two. Whether the first-day victim is one of those two is unknown: retain his event record, hold a separate portrait. No witness or informant is individually named or identified in the report to Pharaoh."
+    },
+    {
+      "references": [
+        "Exodus 2:16-21",
+        "Exodus 3:1",
+        "Exodus 18:1-6"
+      ],
+      "decision": "Reuel receives his daughters and gives Zipporah to Moses; Jethro is called priest of Midian and Moses’ father in law. Provisionally index Reuel under Jethro. Do not introduce another likeness without identity evidence. Of the seven daughters, only Zipporah is distinguished; the other six remain a counted group."
+    },
+    {
+      "references": [
+        "Exodus 4:20",
+        "Exodus 4:24-26",
+        "Exodus 18:2-4"
+      ],
+      "decision": "The unnamed circumcised son is a member of Moses’ family. Which of the two named sons is meant is not specified. No third son, alternate stage portrait or invented death scene."
+    },
+    {
+      "references": [
+        "Exodus 4:23",
+        "Exodus 11:5",
+        "Exodus 12:29"
+      ],
+      "decision": "The king’s firstborn is an identifiable son. The maidservant behind the mill and the captive in the dungeon and each one’s firstborn are preserved as four role mentions. These social endpoints in two totalizing statements do not establish four uniquely distinguishable historical identities; hold individualization and image allocation. No sex or child age assigned to these firstborn."
+    },
+    {
+      "references": [
+        "Exodus 17:10-12",
+        "Exodus 24:14",
+        "Exodus 31:2",
+        "Exodus 35:30",
+        "Exodus 38:22"
+      ],
+      "decision": "The man physically assisting Moses is individuated. The ancestor of Bezaleel may be the same Hur; represent his genealogical anchor separately under identity hold and withhold a second portrait."
+    },
+    {
+      "references": [
+        "Exodus 7:11",
+        "Exodus 8:19",
+        "2 Timothy 3:8"
+      ],
+      "decision": "The Egyptian magicians are not individually distinguished in Exodus. The later comparison names Jannes and Jambres as resisting Moses; no verse here assigns either an individual act. Retain this cross-book review note without creating a pair of Exodus dispatch slots."
+    },
+    {
+      "references": [
+        "Exodus 5:14-21",
+        "Exodus 9:20-21",
+        "Exodus 24:1",
+        "Exodus 24:5",
+        "Exodus 35:25-26",
+        "Exodus 38:8"
+      ],
+      "decision": "Officers, servants described by response, elders, young men, skilled women and women assembling at the tabernacle are collective. No invented spokesmen, ordinal identities or portrait jobs."
+    },
+    {
+      "references": [
+        "Exodus 3:2",
+        "Exodus 12:23",
+        "Exodus 14:19",
+        "Exodus 23:20",
+        "Exodus 25:18-20"
+      ],
+      "decision": "Divine self-revelation, the angel, the destroyer and representations of cherubims remain outside a human reference portrait roster."
+    },
+    {
+      "references": [
+        "Exodus 2:15",
+        "Exodus 6:4",
+        "Exodus 15:15",
+        "Exodus 17:8-16",
+        "Exodus 19:3",
+        "Exodus 31:2",
+        "Exodus 31:6"
+      ],
+      "decision": "Distinguish places, peoples and tribes from portraits of eponymous ancestors. Here Midian, Canaan, Edom, Moab and Amalek denote land or peoples. Context determines Jacob/Israel, Levi, Judah and Dan usage."
+    },
+    {
+      "references": [
+        "Exodus 20:10",
+        "Exodus 21:2-11",
+        "Exodus 22:1-4",
+        "Exodus 23:1-9",
+        "Exodus 30:32-33"
+      ],
+      "decision": "Second-person legal addressees, ritual examples and hypothetical individuals in case law are not individually identifiable historical actors. Do not turn each case into an extra character."
+    }
+  ]
+}

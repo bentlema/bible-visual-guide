@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "character_id": "rachel",
+  "version": 1,
+  "name": "Rachel",
+  "status": "proposed_for_independent_editorial_review",
+  "biblical_identity": {
+    "references": [
+      "Genesis 29:9–17"
+    ]
+  },
+  "appearance": {
+    "design": "Dark wavy hair under an undyed wrap, a slate-blue shepherd’s mantle.",
+    "basis": "Illustrative continuity choices except details stated in the passage."
+  },
+  "life_stages": [
+    {
+      "id": "young",
+      "visual_stage": "Young adult shepherdess with natural working posture.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 29:9–17"
+      ]
+    }
+  ]
+}

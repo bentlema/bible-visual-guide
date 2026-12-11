@@ -1,0 +1,386 @@
+{
+  "schema_version": 1,
+  "shared_genesis_ids_in_exodus": [
+    "abraham",
+    "asher",
+    "benjamin",
+    "carmi",
+    "dan",
+    "gad",
+    "gershon",
+    "hanoch-son-of-reuben",
+    "hezron-son-of-reuben",
+    "isaac",
+    "issachar",
+    "jachin",
+    "jacob",
+    "jamin",
+    "jemuel",
+    "joseph",
+    "judah",
+    "kohath",
+    "levi",
+    "merari",
+    "naphtali",
+    "ohad",
+    "phallu",
+    "reuben",
+    "shaul",
+    "shaul-mother",
+    "simeon",
+    "zebulun",
+    "zohar-son-of-simeon"
+  ],
+  "excluded_records": [
+    {
+      "person_id": "adam",
+      "name": "Adam",
+      "book": "Genesis",
+      "reference": "Genesis 2:7",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "eve",
+      "name": "Eve",
+      "book": "Genesis",
+      "reference": "Genesis 2:22",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "cain",
+      "name": "Cain",
+      "book": "Genesis",
+      "reference": "Genesis 4:1",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "abel",
+      "name": "Abel",
+      "book": "Genesis",
+      "reference": "Genesis 4:2",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "cains-wife",
+      "name": "Cain's wife",
+      "book": "Genesis",
+      "reference": "Genesis 4:17",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "enoch-son-of-cain",
+      "name": "Enoch",
+      "book": "Genesis",
+      "reference": "Genesis 4:17",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "lamech-victim",
+      "name": "Man in Lamech's speech",
+      "book": "Genesis",
+      "reference": "Genesis 4:23",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "noah",
+      "name": "Noah",
+      "book": "Genesis",
+      "reference": "Genesis 5:29",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "shem",
+      "name": "Shem",
+      "book": "Genesis",
+      "reference": "Genesis 5:32",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "ham",
+      "name": "Ham",
+      "book": "Genesis",
+      "reference": "Genesis 5:32",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "japheth",
+      "name": "Japheth",
+      "book": "Genesis",
+      "reference": "Genesis 5:32",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "noahs-wife",
+      "name": "Noah's wife",
+      "book": "Genesis",
+      "reference": "Genesis 6:18",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "shems-wife",
+      "name": "Shem's wife",
+      "book": "Genesis",
+      "reference": "Genesis 7:13",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "hams-wife",
+      "name": "Ham's wife",
+      "book": "Genesis",
+      "reference": "Genesis 7:13",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "japheths-wife",
+      "name": "Japheth's wife",
+      "book": "Genesis",
+      "reference": "Genesis 7:13",
+      "reason": "existing-revised-individual"
+    },
+    {
+      "person_id": "abrahams-eldest-servant",
+      "name": "Abraham's eldest servant",
+      "book": "Genesis",
+      "reference": "Genesis 24:2",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "judith",
+      "name": "Judith",
+      "book": "Genesis",
+      "reference": "Genesis 26:34",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "bashemath-daughter-of-elon",
+      "name": "Bashemath",
+      "book": "Genesis",
+      "reference": "Genesis 26:34",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "mahalath-daughter-of-ishmael",
+      "name": "Mahalath",
+      "book": "Genesis",
+      "reference": "Genesis 28:9",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "rachels-midwife",
+      "name": "Rachel's midwife",
+      "book": "Genesis",
+      "reference": "Genesis 35:17",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "aholibamah-wife-of-esau",
+      "name": "Aholibamah",
+      "book": "Genesis",
+      "reference": "Genesis 36:2",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "timna",
+      "name": "Timna",
+      "book": "Genesis",
+      "reference": "Genesis 36:12",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "anah-son-of-seir",
+      "name": "Anah",
+      "book": "Genesis",
+      "reference": "Genesis 36:20",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "dishon-son-of-seir",
+      "name": "Dishon",
+      "book": "Genesis",
+      "reference": "Genesis 36:21",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "anah-child-of-zibeon",
+      "name": "Anah",
+      "book": "Genesis",
+      "reference": "Genesis 36:24",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "dishon-child-of-anah",
+      "name": "Dishon",
+      "book": "Genesis",
+      "reference": "Genesis 36:25",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "zerah-of-bozrah",
+      "name": "Zerah",
+      "book": "Genesis",
+      "reference": "Genesis 36:33",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "tamars-midwife",
+      "name": "Tamar's midwife",
+      "book": "Genesis",
+      "reference": "Genesis 38:28",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "josephs-interpreter",
+      "name": "Joseph's interpreter",
+      "book": "Genesis",
+      "reference": "Genesis 42:23",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "kittim",
+      "name": "Kittim",
+      "book": "Genesis",
+      "reference": "Genesis 10:4",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "dodanim",
+      "name": "Dodanim",
+      "book": "Genesis",
+      "reference": "Genesis 10:4",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "ludim",
+      "name": "Ludim",
+      "book": "Genesis",
+      "reference": "Genesis 10:13",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "anamim",
+      "name": "Anamim",
+      "book": "Genesis",
+      "reference": "Genesis 10:13",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "lehabim",
+      "name": "Lehabim",
+      "book": "Genesis",
+      "reference": "Genesis 10:13",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "naphtuhim",
+      "name": "Naphtuhim",
+      "book": "Genesis",
+      "reference": "Genesis 10:13",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "pathrusim",
+      "name": "Pathrusim",
+      "book": "Genesis",
+      "reference": "Genesis 10:14",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "casluhim",
+      "name": "Casluhim",
+      "book": "Genesis",
+      "reference": "Genesis 10:14",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "caphtorim",
+      "name": "Caphtorim",
+      "book": "Genesis",
+      "reference": "Genesis 10:14",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "asshurim",
+      "name": "Asshurim",
+      "book": "Genesis",
+      "reference": "Genesis 25:3",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "letushim",
+      "name": "Letushim",
+      "book": "Genesis",
+      "reference": "Genesis 25:3",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "leummim",
+      "name": "Leummim",
+      "book": "Genesis",
+      "reference": "Genesis 25:3",
+      "reason": "collective_or_person_query"
+    },
+    {
+      "person_id": "abimelech-isaac",
+      "name": "Abimelech in Isaac's account",
+      "book": "Genesis",
+      "reference": "Genesis 26:1",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "phichol-isaac",
+      "name": "Phichol in Isaac's account",
+      "book": "Genesis",
+      "reference": "Genesis 26:26",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "adah-daughter-of-elon",
+      "name": "Adah",
+      "book": "Genesis",
+      "reference": "Genesis 36:2",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "bashemath-daughter-of-ishmael",
+      "name": "Bashemath",
+      "book": "Genesis",
+      "reference": "Genesis 36:3",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "korah-eliphaz-list",
+      "name": "Korah of the Eliphaz list",
+      "book": "Genesis",
+      "reference": "Genesis 36:16",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "duke-timnah",
+      "name": "Timnah",
+      "book": "Genesis",
+      "reference": "Genesis 36:40",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "duke-aholibamah",
+      "name": "Aholibamah",
+      "book": "Genesis",
+      "reference": "Genesis 36:41",
+      "reason": "individual_with_open_identification"
+    },
+    {
+      "person_id": "hebrew-struck-by-egyptian",
+      "name": "Hebrew struck by the Egyptian",
+      "book": "Exodus",
+      "reference": "Exodus 2:11",
+      "reason": "Possible duplicate of another individually attested encounter in this book; resolve before authorizing a separate image."
+    },
+    {
+      "person_id": "hur-grandfather-of-bezaleel",
+      "name": "Hur grandfather of Bezaleel",
+      "book": "Exodus",
+      "reference": "Exodus 31:2",
+      "reason": "Possible duplicate of another individually attested encounter in this book; resolve before authorizing a separate image."
+    }
+  ]
+}

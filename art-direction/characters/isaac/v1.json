@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "character_id": "isaac",
+  "version": 1,
+  "name": "Isaac",
+  "status": "proposed_for_independent_editorial_review",
+  "biblical_identity": {
+    "references": [
+      "Genesis 21:1–8; 22:6; 27:1"
+    ]
+  },
+  "appearance": {
+    "design": "A long face and gentle dark eyes; a sand-coloured mantle with a narrow olive edge.",
+    "basis": "Illustrative continuity choices except details stated in the passage."
+  },
+  "life_stages": [
+    {
+      "id": "newborn",
+      "visual_stage": "Newborn infant with natural proportions, wrapped in undyed linen.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 21:1–8; 22:6; 27:1"
+      ]
+    },
+    {
+      "id": "youth",
+      "visual_stage": "Strong enough to carry firewood up the hill. His precise age is uncertain.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 21:1–8; 22:6; 27:1"
+      ]
+    },
+    {
+      "id": "adult",
+      "visual_stage": "Mature bearded man, mantle worn from travel.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 21:1–8; 22:6; 27:1"
+      ]
+    },
+    {
+      "id": "elder",
+      "visual_stage": "Visibly old, silver beard, dim eyes and careful searching hands.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 21:1–8; 22:6; 27:1"
+      ]
+    }
+  ]
+}
