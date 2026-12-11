@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "abraham-lot",
+  "source_commit": "76e4c941501ffe30e17020dee72a996e9c8fab3b",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "44c34286a7a51e452da655e4bef8ea64ccd0d56a9b7279641711dde6c0581b62",
+    "bytes": 12424
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "fa231f12ccf42f947c1fd40b00c51c291e88c6e2e82a4f42ebc3dc111a601e24",
+      "bytes": 403768,
+      "members": [
+        {
+          "person_id": "abraham",
+          "name": "Abraham",
+          "reference": "Genesis 11:26",
+          "worker": "000004",
+          "scheduler_run": "a1e5057e-5fd8-832d-8f06-bbd28b2c723e",
+          "dispatch": "6734d76133f6488da4c9d3852ad46111",
+          "profile": {
+            "path": "art-direction/characters/abraham/v1.json",
+            "bytes": 1062,
+            "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+          },
+          "profile_pointer": "",
+          "profile_record_sha256": "6e20f6bab7ef292cf2f81d94440e43c2c2bff0f7ca775bd28ff323ecbc705c8f",
+          "prompt": {
+            "path": "production/portraits/prompts/abraham-v1.txt",
+            "bytes": 1072,
+            "sha256": "c4249615c82c130ee2bad905b21fe7d4ceb4b3ca2ac389a466f11c137da79618"
+          },
+          "original": {
+            "path": "production/portraits/originals/abraham.png",
+            "sha256": "93267cb0de703d14b6f526735df0da8e80fcf57e73da9e0add8c4d93bbbe941f",
+            "bytes": 3411109
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/abraham-a1e5057e-5fd8-832d-8f06-bbd28b2c723e.json",
+            "sha256": "e2ba90ec6b4fc72648b27fccd86ba90c612ffec838039e1cc2e498f884a7ca10",
+            "bytes": 2628
+          }
+        },
+        {
+          "person_id": "lot",
+          "name": "Lot",
+          "reference": "Genesis 11:27",
+          "worker": "000005",
+          "scheduler_run": "d3d3795b-8c18-8331-b9db-a2a3ed74235e",
+          "dispatch": "6de5924e8e674d928f00524039d47ef4",
+          "profile": {
+            "path": "art-direction/characters/lot/v1.json",
+            "bytes": 726,
+            "sha256": "ca0c2329a1dcfe46556d0182c0d982564076bc120afe909109a3da7e2b63c3c6"
+          },
+          "profile_pointer": "",
+          "profile_record_sha256": "86eec82fceee2a49232afdf9b7c87475ac6d11b5ba471938ffd83622fc20a7ef",
+          "prompt": {
+            "path": "production/portraits/prompts/lot-v1.txt",
+            "bytes": 1017,
+            "sha256": "d44a71592094b1433006762ae29f4b0e6914781a9153e39b3953bddc4b85cbc3"
+          },
+          "original": {
+            "path": "production/portraits/originals/lot.png",
+            "sha256": "c03f1b0d7c30dcd76946f09165f693a8544de3aa42d40a8a561bd3a8c415386d",
+            "bytes": 3494671
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/lot-d3d3795b-8c18-8331-b9db-a2a3ed74235e.json",
+            "sha256": "d31df4576b3431270e7268a4c5b445980cfbda7ca8bf6fb5f9164da183b0df78",
+            "bytes": 2556
+          }
+        }
+      ]
+    }
+  ]
+}

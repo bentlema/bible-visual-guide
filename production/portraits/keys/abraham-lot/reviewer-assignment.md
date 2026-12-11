@@ -1,0 +1,3 @@
+# Independent review for Abraham and Lot
+
+Reviewer 000006 should inspect both full-resolution originals, their individual profile versions, exact prompts, worker receipts and matching terminal worker results. Verify the original fingerprints, decode each file, and reproduce the labeled key byte for byte from the source commit in receipt.json using the recorded Pillow version. Describe the observed distinctions and any deviations from each profile. Publish a receipt under production/portraits/reviews bearing the actual fresh reviewer occurrence UUID. Verify publication and exact push CI. Record each candidate's readiness for Mark separately. This assignment uses zero image calls.
