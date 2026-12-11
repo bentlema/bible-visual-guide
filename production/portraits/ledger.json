@@ -100,7 +100,7 @@
     "nimrod": {
       "id": "71bd9ae8a3a8467ca88676bc1c7c66c0",
       "worker": "000004",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "b4c32a1e586ae06fc387673c1bd796c999292abd",
       "run": "0c19f922-1bd0-832c-be2e-606b6f530b3f",
       "claimed_from": "a71f1c087d9ace35badbd444983ca4c8c1891058",
@@ -120,7 +120,25 @@
       "dispatch": "641a725268ff4714afd8c775bedc48eb",
       "authorized_at": "2026-12-11T06:14:03+00:00",
       "reserved_head": "a6cf90cf6c510130ed8ba1694cfb5170a15c6e21",
-      "proof": "45d02b321e668f445aeb61c8a171ededebd8ed11ca1e24ffaf87e47e514a556f"
+      "proof": "45d02b321e668f445aeb61c8a171ededebd8ed11ca1e24ffaf87e47e514a556f",
+      "original": {
+        "path": "production/portraits/originals/nimrod.png",
+        "sha256": "a415a08567e43cd2301bf04e79386308d11c87942e4c49ecf480f09fb3428a89",
+        "bytes": 3449931
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "fc1f3cba973f63100073fb8c82f8059476587d2a",
+      "saved_at": "2026-12-11T06:18:13+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/nimrod-0c19f922-1bd0-832c-be2e-606b6f530b3f.json",
+        "sha256": "785cf8868cfd417f619d03995b86524b445fd039a185616e514cee24da21d597",
+        "bytes": 2874
+      }
     },
     "terah": {
       "id": "4cf01f7536244d049358ba83126a0dac",

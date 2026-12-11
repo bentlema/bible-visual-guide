@@ -1,0 +1,44 @@
+{
+  "person_id": "nimrod",
+  "id": "71bd9ae8a3a8467ca88676bc1c7c66c0",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "b4c32a1e586ae06fc387673c1bd796c999292abd",
+  "run": "0c19f922-1bd0-832c-be2e-606b6f530b3f",
+  "claimed_from": "a71f1c087d9ace35badbd444983ca4c8c1891058",
+  "reserved_at": "2026-12-11T06:10:42+00:00",
+  "reserved_from": "3579ca1984fa1cf198cc5fcba1ec7cd79a514581",
+  "attempt": "04a28fde7e834caaa129cb36acb299ce",
+  "prompt": {
+    "path": "production/portraits/prompts/nimrod-v1.txt",
+    "bytes": 1311,
+    "sha256": "f940f312d3f18193bc7fcedf13c10d8212202fcd354fc13d5993a64928bfa5f8"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "641a725268ff4714afd8c775bedc48eb",
+  "authorized_at": "2026-12-11T06:14:03+00:00",
+  "reserved_head": "a6cf90cf6c510130ed8ba1694cfb5170a15c6e21",
+  "proof": "45d02b321e668f445aeb61c8a171ededebd8ed11ca1e24ffaf87e47e514a556f",
+  "original": {
+    "path": "production/portraits/originals/nimrod.png",
+    "sha256": "a415a08567e43cd2301bf04e79386308d11c87942e4c49ecf480f09fb3428a89",
+    "bytes": 3449931
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "fc1f3cba973f63100073fb8c82f8059476587d2a",
+  "saved_at": "2026-12-11T06:18:13+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Nimrod. Identity in Genesis 10:8: Son of Cush, mighty on the earth. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide forehead, small cleft chin. Eyes: deep-set dark brown eyes beneath straight brows. Nose: short nose with a softly upturned tip. Hair: brown tight curls, high temples. Complexion: warm deep brown. Build: Deep-chested, muscular, long reach; a visual inference from the mighty hunter of 10:8–9. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a broad distance from the cheekbone to the ear. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
