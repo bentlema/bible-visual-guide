@@ -1,0 +1,44 @@
+{
+  "person_id": "ephron",
+  "id": "cd4f941023e84f399d7bb7f3f43294e0",
+  "worker": "000005",
+  "state": "saved",
+  "assigned_from": "d12db5546c7eeb92cfb48001ff74bbd9d4cc88aa",
+  "run": "ed6a6346-a2d4-8331-b624-b3f742788012",
+  "claimed_from": "3e54bbf4a1d5e2434d6d05fbc3c3795646b32c83",
+  "reserved_at": "2026-12-11T13:15:29+00:00",
+  "reserved_from": "29ecde5bbbd7463f91f287a6fa48bdbb3822af65",
+  "attempt": "65820b3aa51c4616b46fefbc5a926445",
+  "prompt": {
+    "path": "production/portraits/prompts/ephron-v1.txt",
+    "bytes": 1216,
+    "sha256": "ea737235a148327e99a39960451cdb0ca0bebb1093640959377edd31e91cd8e5"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "3e2c072999d84035a5da0d14de189a0c",
+  "authorized_at": "2026-12-11T13:18:50+00:00",
+  "reserved_head": "dfdf72487d9e5e618c6108f95af2b0d084d17c2b",
+  "proof": "438a1a97700b2a34337202d2ab5047b37fb728a62b3b2a2d1e2ab553642fef5c",
+  "original": {
+    "path": "production/portraits/originals/ephron.png",
+    "sha256": "0fd07381d02d01351228281976f9dc19d65dec21be32a836cd3c41c79d26bbfb",
+    "bytes": 3439265
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "084e75ad1a458ceb817ccbad775f7965caac08cc",
+  "saved_at": "2026-12-11T13:23:22+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Ephron. Identity in Genesis 23:8: Son of Zohar. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: wide brown eyes, heavy inner brows. Nose: high bridge, blunt tip. Hair: brown tight curls, high temples. Complexion: light olive, warm undertones. Build: slight frame, straight shoulders. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}

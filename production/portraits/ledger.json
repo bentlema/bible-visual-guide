@@ -806,7 +806,7 @@
     "ephron": {
       "id": "cd4f941023e84f399d7bb7f3f43294e0",
       "worker": "000005",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "d12db5546c7eeb92cfb48001ff74bbd9d4cc88aa",
       "run": "ed6a6346-a2d4-8331-b624-b3f742788012",
       "claimed_from": "3e54bbf4a1d5e2434d6d05fbc3c3795646b32c83",
@@ -826,7 +826,25 @@
       "dispatch": "3e2c072999d84035a5da0d14de189a0c",
       "authorized_at": "2026-12-11T13:18:50+00:00",
       "reserved_head": "dfdf72487d9e5e618c6108f95af2b0d084d17c2b",
-      "proof": "438a1a97700b2a34337202d2ab5047b37fb728a62b3b2a2d1e2ab553642fef5c"
+      "proof": "438a1a97700b2a34337202d2ab5047b37fb728a62b3b2a2d1e2ab553642fef5c",
+      "original": {
+        "path": "production/portraits/originals/ephron.png",
+        "sha256": "0fd07381d02d01351228281976f9dc19d65dec21be32a836cd3c41c79d26bbfb",
+        "bytes": 3439265
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "084e75ad1a458ceb817ccbad775f7965caac08cc",
+      "saved_at": "2026-12-11T13:23:22+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/ephron-ed6a6346-a2d4-8331-b624-b3f742788012.json",
+        "sha256": "da46e88aac0c7c4a6533a3b70260afd4b7d1405898028eda716cae31fd36412c",
+        "bytes": 2779
+      }
     }
   },
   "retired_zero_call_assignments": {
