@@ -1,0 +1,16 @@
+{
+  "person_id": "isaac",
+  "owner_decision": "approved",
+  "owner_quote": "I approve. Please commit it to GitHub.",
+  "date": "2026-12-11",
+  "source": "Owner downloaded directly from a separate ChatGPT conversation and re-uploaded original file; owner reports using original production prompt",
+  "filename": "Serene Portrait of Isaac in Desert Mantle.webp",
+  "sha256": "949389b84d2ea9461d06e070ed73717076fc65a809910b7dc2c306e3ec47969c",
+  "bytes": 598862,
+  "width": 1086,
+  "height": 1448,
+  "prompt": "production/portraits/prompts/isaac-v1.txt",
+  "prior_incident": "production/portraits/incidents/isaac-spent.json",
+  "status": "approved by owner; binary publication pending; independent continuity review pending",
+  "note": "Preserve prior spent dispatch. Do not regenerate or modify ledger until guarded recovery and exact binary verification. Original upload available in owner conversation; binary not yet in repository."
+}
