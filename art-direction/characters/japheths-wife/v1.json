@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "character_id": "japheths-wife",
+  "version": 1,
+  "name": "Japheth's wife",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 6:18",
+      "Genesis 7:7, 13",
+      "Genesis 8:16, 18"
+    ],
+    "summary": "Wife of Japheth; unnamed, exact age and ancestry unstated.",
+    "source_note": "KJV PCE references; independent exact-source verification pending. Physical attributes not specified by these passages."
+  },
+  "appearance": {
+    "basis": "Artistic proposal; not a scriptural fact.",
+    "design": "Long narrow face, pronounced cheekbones, gently convex nose, dark brown slightly hooded eyes, fine nearly straight brows, thick dark straight hair partly covered; tall slender frame, composed expression.",
+    "wardrobe": "Muted olive-gray woven shawl over natural linen dress."
+  },
+  "life_stages": [
+    {
+      "id": "flood-era",
+      "visual_stage": "Adult woman, visually around 30–40; chronological age unknown.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 6:18",
+        "Genesis 7:7, 13",
+        "Genesis 8:16, 18"
+      ],
+      "notes": "Apparent range is artistic only; not a literal age conversion."
+    }
+  ],
+  "continuity_notes": "Retain narrow face, eye shape and straight hair texture through aging."
+}

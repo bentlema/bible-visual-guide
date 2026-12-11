@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "character_id": "seth",
+  "version": 1,
+  "name": "Seth",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 4:25–26",
+      "Genesis 5:3–8"
+    ],
+    "summary": "Son of Adam and Eve, appointed another seed instead of Abel; Genesis 5:3 explicitly states Seth was born in Adam's likeness and image. Father of Enos at 105, died at 912.",
+    "age_anchors": [
+      {
+        "reference": "Genesis 5:6",
+        "years": 105,
+        "note": "Birth of Enos"
+      },
+      {
+        "reference": "Genesis 5:8",
+        "years": 912,
+        "note": "Death"
+      }
+    ],
+    "source_note": "Genesis references checked against repository TEXT-PCE.txt at pinned main commit by base64 decoding the opening verses. Hebrews/Luke secondary references not independently checked in this session. Source recorded SHA-256 not recomputed in this session."
+  },
+  "appearance": {
+    "basis": "All physical traits and unstated wardrobe details are proposed artistic choices, not scriptural facts.",
+    "face": "Broad rectangular face, strong squared chin with a slight cleft, straight broad nose with rounded tip and high cheekbones like Adam; slightly softer lower cheeks, brown almond-shaped eyes, more gently arched brows.",
+    "hair": "Thick chestnut-brown hair with loose waves and medium hairline, swept back and ending around the ears and nape; medium-length full beard with softly rounded square outline.",
+    "complexion": "Medium warm olive-brown like Adam and Eve.",
+    "build": "Tall, strong balanced frame with broad shoulders, slightly leaner than Adam as a design distinction.",
+    "expression": "Thoughtful, calm and attentive.",
+    "wardrobe": "Rich moss-green mantle over undyed tan tunic, simply woven appearance as artistic reconstruction.",
+    "distinguishing_features": "Most conspicuous resemblance to Adam in brow, nose and jaw, while younger facial lines, rounded beard outline and softer eyes distinguish him."
+  },
+  "life_stages": [
+    {
+      "id": "adult-father-of-enos",
+      "visual_stage": "Chronological age 105 at Enos's birth; visually about 30–40 as an artistic choice, not an age-conversion rule.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:25–26",
+        "Genesis 5:3–8"
+      ],
+      "notes": "Apparent age range is artistic; chronological age independent."
+    },
+    {
+      "id": "newborn",
+      "visual_stage": "At birth in Genesis 4:25, natural newborn proportions; father's resemblance subtle and age appropriate.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:25",
+        "Genesis 5:3"
+      ]
+    },
+    {
+      "id": "late-life",
+      "visual_stage": "Preserve Adam-like facial structure; gradually silver hair and beard, visible elderly appearance near 912 without linear age conversion.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 5:7–8"
+      ]
+    }
+  ],
+  "continuity_notes": "Most conspicuous resemblance to Adam in brow, nose and jaw, while younger facial lines, rounded beard outline and softer eyes distinguish him."
+}

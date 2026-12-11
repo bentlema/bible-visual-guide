@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "issue": 18,
+  "source_pce_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "historical_batches": [
+    {
+      "source_pull_request": 16,
+      "source_commit": "ffd1f45ad7bb38f0f1ebb48e93c903fd88f0eb41",
+      "identities": [
+        {
+          "character_id": "noah",
+          "stage": "flood-era",
+          "profile": "art-direction/characters/noah/v2.json",
+          "profile_sha256": "44a13291caca7743ce8ac2babfbbce4f4a5e3f357512ef50d9daeba8b98fe462",
+          "profile_git_blob": "e3ab3a68214839fc57f1ae4d98899445578077e7",
+          "draft_prompt": "art-direction/reference-batches/noah-household-01/prompts/noah.txt",
+          "draft_prompt_sha256": "e87a19b2d331c22c0e379c3a6146f56ff6899afe4f29b865c2bacfb8e6a909e0",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "noahs-wife",
+          "stage": "flood-era",
+          "profile": "art-direction/characters/noahs-wife/v1.json",
+          "profile_sha256": "78d2c6d57b4b67c52794cce7e2068fa31bd0770029ffa5f02bb5fe3b11f28c83",
+          "profile_git_blob": "d316dc453a34594e2b4251218fb8badb78bf2052",
+          "draft_prompt": "art-direction/reference-batches/noah-household-01/prompts/noahs-wife.txt",
+          "draft_prompt_sha256": "cd3b6ebc190ed74fc25ca51339cd2bbe58c96a07c003df3c60c447df668d1935",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "shem",
+          "stage": "flood-era",
+          "profile": "art-direction/characters/shem/v1.json",
+          "profile_sha256": "c96fe154001b2b3b7df075579a595f1746ab1f496e19fa98b20b67e71e4b0f1d",
+          "profile_git_blob": "b3162723a0ba141e86d30cd8b5568f863217ccca",
+          "draft_prompt": "art-direction/reference-batches/noah-household-01/prompts/shem.txt",
+          "draft_prompt_sha256": "1102bbf3a0c27ee5056ab2cdb44e625c535d6f6cfd5f628cd9d2b87b382edb4a",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "shems-wife",
+          "stage": "flood-era",
+          "profile": "art-direction/characters/shems-wife/v1.json",
+          "profile_sha256": "936ba85483ab77d43060cf0322653c3de4fa106a22333d9ec382f11cf8c67421",
+          "profile_git_blob": "e6a8db67f8e9063a7dc899203d12312f98d0de58",
+          "draft_prompt": "art-direction/reference-batches/noah-household-01/prompts/shems-wife.txt",
+          "draft_prompt_sha256": "d138a25b6cace4f7e378f2f20c03bcdee17ef4189385352ab03ff5d2e9b0179f",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "ham",
+          "stage": "flood-era",
+          "profile": "art-direction/characters/ham/v1.json",
+          "profile_sha256": "8492d6e4fc89f6ca7658a06e3c52f75918093ac3fa91e60d67ade40971943203",
+          "profile_git_blob": "240780396053eee8abfa8b26b48a4a54476981c0",
+          "draft_prompt": "art-direction/reference-batches/noah-household-01/prompts/ham.txt",
+          "draft_prompt_sha256": "b5c08ad265b10d6c2765e1aaeed2e1320bfe6fa2278487571cbe7b4fe225acdf",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "hams-wife",
+          "stage": "flood-era",
+          "profile": "art-direction/characters/hams-wife/v1.json",
+          "profile_sha256": "b3d32a1fee9bed358787204d08e7c6f1fab39ecb159545083f52156a83918857",
+          "profile_git_blob": "e246df3e776656eec71317e2db2b802d54000da9",
+          "draft_prompt": "art-direction/reference-batches/noah-household-01/prompts/hams-wife.txt",
+          "draft_prompt_sha256": "25ed94d2e9e717a9901abecce13aaf54f3f7cb5a8868d2e99f63fcf0a438a12e",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "japheth",
+          "stage": "flood-era",
+          "profile": "art-direction/characters/japheth/v1.json",
+          "profile_sha256": "252cfac08e1d41231cc937d13d738576e80e1da089aa415d42c25ad01339800b",
+          "profile_git_blob": "18c7a39fcff57c672f72a5663ee7069c82c8609d",
+          "draft_prompt": "art-direction/reference-batches/noah-household-01/prompts/japheth.txt",
+          "draft_prompt_sha256": "c9f1832cf03edc32f30bc4b79b8ce1435c69f944627f8b5f552b40843b7a50c0",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "japheths-wife",
+          "stage": "flood-era",
+          "profile": "art-direction/characters/japheths-wife/v1.json",
+          "profile_sha256": "4f185012254bddab845a03d6ca0775bdb819935a8d841aaa4b38a7e9333d39d8",
+          "profile_git_blob": "97122609d7b8b686f819dd7353525acfdf70c901",
+          "draft_prompt": "art-direction/reference-batches/noah-household-01/prompts/japheths-wife.txt",
+          "draft_prompt_sha256": "21eac962149c6be3765c81fd35b40a0edc315c7b984e01a3e535826193435dc5",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        }
+      ]
+    },
+    {
+      "source_pull_request": 17,
+      "source_commit": "a851587f23349a1ee162e8141232a7ae9548507b",
+      "identities": [
+        {
+          "character_id": "adam",
+          "stage": "post-fall-adult",
+          "profile": "art-direction/characters/adam/v1.json",
+          "profile_sha256": "efd7197ad2bf5cdebf9b73e1fd309eef72b002c0e867e2b6ee46a34b9698bfda",
+          "profile_git_blob": "27b8c8240bee4d613a834b4e32e1d250b802ecb9",
+          "draft_prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/adam.txt",
+          "draft_prompt_sha256": "c7ead832b890ed3c222c8f07236e846c771699064ba012f740e13ac806e4cf94",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "eve",
+          "stage": "post-fall-adult",
+          "profile": "art-direction/characters/eve/v1.json",
+          "profile_sha256": "71c57783dadb9b2e7e70938ef7f7c44ca7450d09a18a5f7437dbccfc82a2c767",
+          "profile_git_blob": "20008a81bc7e63f4fffb39e0b614124d77bb33d8",
+          "draft_prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/eve.txt",
+          "draft_prompt_sha256": "d448f7644eb4a4e7c1e0581c0ff0337807ed9383643a74efb4859574613acc93",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "cain",
+          "stage": "adult-before-mark",
+          "profile": "art-direction/characters/cain/v1.json",
+          "profile_sha256": "29001f0755748070255e9bcbf2d0e18531d2073c035bbcbfa0b382de8ac05db6",
+          "profile_git_blob": "ad7aa498e068f0901ea4c8b431c24515d86ac552",
+          "draft_prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/cain.txt",
+          "draft_prompt_sha256": "e01811dfe53005fb3f872dcbb9f1ef7d3d59373181dddbc4c76c6deab2e6c678",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "abel",
+          "stage": "adult-shepherd",
+          "profile": "art-direction/characters/abel/v1.json",
+          "profile_sha256": "c586a9295902fed6b235772ff47190092d82b2b7bc8e717e9757897d46aba9d7",
+          "profile_git_blob": "6b20e4eecbaf54ae78d84aab0c96e58c21fcb0cc",
+          "draft_prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/abel.txt",
+          "draft_prompt_sha256": "e8edbb8782845e083bb0723cfea78f5ccdc08e41a6d7fb613380060a6fd5139c",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "cains-wife",
+          "stage": "mother-of-enoch",
+          "profile": "art-direction/characters/cains-wife/v1.json",
+          "profile_sha256": "f2f7aa0fb4ab76944a0dfaf5a4b6afd7b82c2faf8ff100b92ba965525c8c0733",
+          "profile_git_blob": "1283ef53161c2aaab9f7a26722181bf3085cd865",
+          "draft_prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/cains-wife.txt",
+          "draft_prompt_sha256": "f76b2a5b43f713869cade656728099cc99da86084353828212b4662d53371d7a",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "enoch-son-of-cain",
+          "stage": "child-reference",
+          "profile": "art-direction/characters/enoch-son-of-cain/v1.json",
+          "profile_sha256": "33abd5faeb888651b37121ad3944d2c6fc38b50cad4afc58788b7bcde12c380b",
+          "profile_git_blob": "7e645539ebbf9d3d751b0cfceb13c197df0d2ec9",
+          "draft_prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/enoch-son-of-cain.txt",
+          "draft_prompt_sha256": "b578f57f7ed96658f0ecb1e05e2b496c3a2d028dbb525ca0656a3a1eef2b3c04",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "seth",
+          "stage": "adult-father-of-enos",
+          "profile": "art-direction/characters/seth/v1.json",
+          "profile_sha256": "ef9a453b44aeb5881a5fb2483c4b19dcf0af2d077f00a629c70b59786149e8c8",
+          "profile_git_blob": "86f766f188f8c3daa24f95837a03cf6e60d33d88",
+          "draft_prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/seth.txt",
+          "draft_prompt_sha256": "1b1e7018d004a2d9bc3efb6a7b3ae9bbf879d371482e050baf1a4ab2ea078e04",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        },
+        {
+          "character_id": "enos",
+          "stage": "adult-father-of-cainan",
+          "profile": "art-direction/characters/enos/v1.json",
+          "profile_sha256": "ffad08857a9a63df1a40f84e0d3e88e7f690a1bfad7e53871b3bee5ccfe64d11",
+          "profile_git_blob": "79ebc07ba79208a371c9045a44c172b7613ed729",
+          "draft_prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/enos.txt",
+          "draft_prompt_sha256": "90e738a276fd55518fe3648910bec6432890d09bbf7ac892b53e5175a9074490",
+          "historic_prompt_status": "proposed source text; historical provider dispatch bytes unavailable"
+        }
+      ]
+    }
+  ],
+  "illustrative_key_evidence": [
+    {
+      "name": "Biblical Portraits in Watercolor Grid.png",
+      "sha256": "23934c64c7169cadd72e652e1b690aa16a019fb1247b44ec2a13711eb3b7cc0e",
+      "bytes": 3944996
+    },
+    {
+      "name": "Watercolor Portraits of Genesis Ancestors.png",
+      "sha256": "68714c0529ea386fbe4ec7d9825190836954d508500a80102e300b8930f9b9bd",
+      "bytes": 3636671
+    }
+  ],
+  "proposed_revisions": [
+    {
+      "character_id": "seth",
+      "profile": "art-direction/characters/seth/v1.json",
+      "stage": "adult-father-of-enos",
+      "prompt": "art-direction/character-priority/prompts/seth-revised-v1.txt",
+      "prompt_sha256": "b499593ab62a4159394bd148d4b7c4bf05672096ce9514ee1d6ab26486f1002e",
+      "bytes": 1409,
+      "source": "Two labeled illustrative sheets and preserved written profile. Candidate prompt newly compiled, not a recovered historical dispatch.",
+      "status": "candidate_prepared_pending_guarded_dispatch_and_owner_review"
+    },
+    {
+      "character_id": "enos",
+      "profile": "art-direction/characters/enos/v1.json",
+      "stage": "adult-father-of-cainan",
+      "prompt": "art-direction/character-priority/prompts/enos-revised-v1.txt",
+      "prompt_sha256": "36a6fdaa8beb39e84dfb6a2d213e99fac5ce91634fd677d99cde63a65c611540",
+      "bytes": 1346,
+      "source": "Two labeled illustrative sheets and preserved written profile. Candidate prompt newly compiled, not a recovered historical dispatch.",
+      "status": "candidate_prepared_pending_guarded_dispatch_and_owner_review"
+    }
+  ]
+}

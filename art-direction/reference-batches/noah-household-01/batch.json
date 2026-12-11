@@ -1,0 +1,87 @@
+{
+  "schema_version": 1,
+  "batch_id": "noah-household-01",
+  "owner_authorization": {
+    "date": "2026-12-10",
+    "evidence": "In Character Profile approvals conversation, owner answered 'Yes, please provide links to GitHub assets that I may review.' to proposal for eight individual portraits and one household comparison painting.",
+    "maximum_native_image_calls": 9,
+    "corrections_authorized": 0
+  },
+  "scope": "Separate reference artwork, not narrative queue; no activation of finite 100.",
+  "status": "authorized_preparation_only_no_dispatch_yet",
+  "attempts": [],
+  "jobs": [
+    {
+      "id": "noah",
+      "version": 2,
+      "profile": "art-direction/characters/noah/v2.json",
+      "prompt": "art-direction/reference-batches/noah-household-01/prompts/noah.txt",
+      "planned_original": "art-direction/reference-batches/noah-household-01/originals/noah.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "id": "noahs-wife",
+      "version": 1,
+      "profile": "art-direction/characters/noahs-wife/v1.json",
+      "prompt": "art-direction/reference-batches/noah-household-01/prompts/noahs-wife.txt",
+      "planned_original": "art-direction/reference-batches/noah-household-01/originals/noahs-wife.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "id": "shem",
+      "version": 1,
+      "profile": "art-direction/characters/shem/v1.json",
+      "prompt": "art-direction/reference-batches/noah-household-01/prompts/shem.txt",
+      "planned_original": "art-direction/reference-batches/noah-household-01/originals/shem.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "id": "shems-wife",
+      "version": 1,
+      "profile": "art-direction/characters/shems-wife/v1.json",
+      "prompt": "art-direction/reference-batches/noah-household-01/prompts/shems-wife.txt",
+      "planned_original": "art-direction/reference-batches/noah-household-01/originals/shems-wife.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "id": "ham",
+      "version": 1,
+      "profile": "art-direction/characters/ham/v1.json",
+      "prompt": "art-direction/reference-batches/noah-household-01/prompts/ham.txt",
+      "planned_original": "art-direction/reference-batches/noah-household-01/originals/ham.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "id": "hams-wife",
+      "version": 1,
+      "profile": "art-direction/characters/hams-wife/v1.json",
+      "prompt": "art-direction/reference-batches/noah-household-01/prompts/hams-wife.txt",
+      "planned_original": "art-direction/reference-batches/noah-household-01/originals/hams-wife.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "id": "japheth",
+      "version": 1,
+      "profile": "art-direction/characters/japheth/v1.json",
+      "prompt": "art-direction/reference-batches/noah-household-01/prompts/japheth.txt",
+      "planned_original": "art-direction/reference-batches/noah-household-01/originals/japheth.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "id": "japheths-wife",
+      "version": 1,
+      "profile": "art-direction/characters/japheths-wife/v1.json",
+      "prompt": "art-direction/reference-batches/noah-household-01/prompts/japheths-wife.txt",
+      "planned_original": "art-direction/reference-batches/noah-household-01/originals/japheths-wife.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "id": "household-lineup",
+      "prompt": "art-direction/reference-batches/noah-household-01/prompts/household-lineup.txt",
+      "planned_original": "art-direction/reference-batches/noah-household-01/originals/household-lineup.png",
+      "status": "draft_not_reserved"
+    }
+  ],
+  "guard": "Coordinator must establish and verify a separate bounded reservation/attempt record and exact actual request before each native call. Save original bytes and SHA-256 immediately, verify readback, inspect pixels, preserve prior versions, never auto-retry. Stop if native original cannot be saved. No substitute provider. Lineup only after individual references saved and reconciled.",
+  "approval": "All likenesses pending; owner approves exact profile and painting version individually."
+}

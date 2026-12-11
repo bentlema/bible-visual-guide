@@ -1,0 +1,74 @@
+{
+  "schema_version": 1,
+  "character_id": "eve",
+  "version": 1,
+  "name": "Eve",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 2:21–25",
+      "Genesis 3:6–7, 13, 16, 20–21",
+      "Genesis 4:1–2, 25"
+    ],
+    "summary": "God made the woman from a rib taken from Adam; wife of Adam, mother of Cain, Abel and Seth, called Eve because she was mother of all living. Exact lifespan and age anchors not stated.",
+    "age_anchors": [],
+    "source_note": "Genesis references checked against repository TEXT-PCE.txt at pinned main commit by base64 decoding the opening verses. Hebrews/Luke secondary references not independently checked in this session. Source recorded SHA-256 not recomputed in this session."
+  },
+  "appearance": {
+    "basis": "All physical traits and unstated wardrobe details are proposed artistic choices, not scriptural facts.",
+    "face": "Oval face with softly rounded cheeks and a gently tapered chin; high cheekbones, medium straight nose with rounded tip, large almond-shaped brown eyes, softly arched dark brows.",
+    "hair": "Long thick dark brown hair with broad loose waves, center part and a rounded hairline; no fixed modern styling.",
+    "complexion": "Medium warm olive-brown with natural golden undertone; artistic, not an ancestry claim.",
+    "build": "Medium-tall, healthy strong frame, graceful upright bearing without idealized fashion-model proportions.",
+    "expression": "Thoughtful, warm and alert; neither innocence nor guilt represented by facial anatomy.",
+    "wardrobe": "Reference portrait only: simple warm reddish-brown coat of skins, modest neckline and plain tie, as artistic design for Genesis 3:21. No imposed garment before Genesis 3:7.",
+    "distinguishing_features": "Abel shares her almond eyes and cheek structure; Seth shows a subtle resemblance around eyes. Distinct from Noah's wife in age stage, cheek fullness and brow."
+  },
+  "life_stages": [
+    {
+      "id": "post-fall-adult",
+      "visual_stage": "Mature adult after expulsion, visually about 28–35; chronological age unspecified.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 2:21–25",
+        "Genesis 3:6–7, 13, 16, 20–21",
+        "Genesis 4:1–2, 25"
+      ],
+      "notes": "Apparent age range is artistic; chronological age independent."
+    },
+    {
+      "id": "creation-adult",
+      "visual_stage": "Adult as artistic reconstruction; Genesis 2:25 naked and unashamed, use non-explicit staging rather than inventing clothing.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 2:21–25"
+      ]
+    },
+    {
+      "id": "fig-leaf-stage",
+      "visual_stage": "Same face; fig-leaf aprons per Genesis 3:7; non-explicit framing.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 3:7"
+      ]
+    },
+    {
+      "id": "mother",
+      "visual_stage": "Adult mother across the births; newborns portrayed as newborns, no exact maternal age.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:1–2, 25"
+      ]
+    },
+    {
+      "id": "later-life",
+      "visual_stage": "If shown later, preserve facial structure, gradually age; lifespan and exact age unknown.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:25",
+        "Genesis 5:4"
+      ]
+    }
+  ],
+  "continuity_notes": "Abel shares her almond eyes and cheek structure; Seth shows a subtle resemblance around eyes. Distinct from Noah's wife in age stage, cheek fullness and brow."
+}

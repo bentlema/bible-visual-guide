@@ -1,0 +1,68 @@
+{
+  "schema_version": 1,
+  "character_id": "enos",
+  "version": 1,
+  "name": "Enos",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 4:26",
+      "Genesis 5:6–11",
+      "Luke 3:38"
+    ],
+    "summary": "Son of Seth, grandson of Adam and Eve; called Enos in Genesis and Luke. Genesis 4:26 records that men began to call upon the name of the LORD in the context of his birth. Father of Cainan at 90; died at 905. Do not assert that Enos individually initiated worship.",
+    "age_anchors": [
+      {
+        "reference": "Genesis 5:9",
+        "years": 90,
+        "note": "Birth of Cainan"
+      },
+      {
+        "reference": "Genesis 5:11",
+        "years": 905,
+        "note": "Death"
+      }
+    ],
+    "source_note": "Genesis references checked against repository TEXT-PCE.txt at pinned main commit by base64 decoding the opening verses. Hebrews/Luke secondary references not independently checked in this session. Source recorded SHA-256 not recomputed in this session."
+  },
+  "appearance": {
+    "basis": "All physical traits and unstated wardrobe details are proposed artistic choices, not scriptural facts.",
+    "face": "Oblong face with a high broad forehead, gently prominent cheekbones, medium straight nose with slightly rounded tip, brown deep-set eyes, softly angled brows, narrower chin than Seth.",
+    "hair": "Dark chestnut-brown slightly wavy hair with a distinct swept-side part and medium-high hairline; adult beard medium length, tapering gently at the chin.",
+    "complexion": "Medium warm olive-brown in the same family range.",
+    "build": "Medium-tall, lean sturdy frame, relaxed upright posture.",
+    "expression": "Reflective and attentive, neutral in reference portrait.",
+    "wardrobe": "Rich muted indigo-blue mantle with subdued brown edging over natural cream tunic, artistic reconstruction.",
+    "distinguishing_features": "High forehead, oblong face and narrower tapered beard distinguish him from Seth and Adam, while preserving a plausible family resemblance."
+  },
+  "life_stages": [
+    {
+      "id": "adult-father-of-cainan",
+      "visual_stage": "Chronological age 90 at Cainan's birth; visually about 28–38, artistic only.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:26",
+        "Genesis 5:6–11"
+      ],
+      "notes": "Apparent age range is artistic; chronological age independent."
+    },
+    {
+      "id": "newborn",
+      "visual_stage": "At Genesis 4:26 and 5:6, natural newborn proportions, no attributed adult act of worship.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:26",
+        "Genesis 5:6"
+      ]
+    },
+    {
+      "id": "late-life",
+      "visual_stage": "Gradually age to elderly appearance near 905; retain recognizable geometry; no exact apparent-age ratio.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 5:10–11"
+      ]
+    }
+  ],
+  "continuity_notes": "High forehead, oblong face and narrower tapered beard distinguish him from Seth and Adam, while preserving a plausible family resemblance."
+}

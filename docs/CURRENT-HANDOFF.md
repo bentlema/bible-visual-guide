@@ -2,6 +2,12 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
+## Issue 18 • reference work in progress
+
+Coordinator occurrence `a7bc3ef1-5358-8328-ace3-10faf9d88259` read live main `e91020e48a8bd5cf4ae4c5b08481216443ef0b68` and matched the terminal worker and reviewer run IDs below to their results. A, B and reviewer each had no next occurrence at the December 10 evening readback. Narrative control is disabled (`test03_dispatch_retired`); its reservations remain separate. Open PRs are #2, #9, #11, #13, #16 and #17. The current #16 and #17 head checks passed (runs 48664398082 and 48684571079). No workflow run was returned for the initial e91020e head at the first read.
+
+The two reference PRs' absent text files have been recovered at their original paths. [Noah household records](../art-direction/reference-batches/noah-household-01/README.md) and [early Genesis records](../art-direction/reference-batches/genesis-early-family-02/README.md) preserve historical text and prompt provenance. Issue #18 supplies the later eight early written approvals. Its six revised individual paintings and two illustrated sheets are distinct assets. Seth and Enos each still need their separately authorized revised individual. Prioritize hash-verification and publication of recovered originals, full-book person inventory and exact finite portrait accounting before scheduling. Nothing in this checkpoint is a new portrait dispatch or an individual visual approval.
+
 **Last verified:** December 10, 14:52 MST, source main `a81f81c1beee535fcc6dea70edd59f62891e6cfd`. This checkpoint supersedes the historical queue and scheduler table below. Four of ten continuation paintings are independently accepted, one needs revision, one stopped before generation and four remain untouched. Both pilots remain accepted. Test 03 remains paused at 14/18 lifetime, 8/18 Boise day and one reservation per invocation.
 
 **Additional profile audit:** inspected pre-update main `eb9475ecc801a2fc7c30a1bd4d543f920fee60a6` (tree `5c13c7409120e89c8ed54ffd7907324d79525df3`); the new owner prerequisite below was added after this operational checkpoint. No queue, image-call or scheduler mutation in this profile audit.

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "batch_id": "genesis-early-family-02",
+  "date": "2026-12-10",
+  "source_commit": "d6173d5aed34dce98dc0245ae0fa9bea6f145587",
+  "source_git_blob": "6d599524ddd617893056b37e66894ac87430d06d",
+  "source_recorded_sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+  "owner_request": "Yes, let's generate profiles for all of those characters, and let me review.",
+  "status": "text_draft_review",
+  "native_calls_authorized": 0,
+  "native_calls_dispatched": 0,
+  "proposed_first_attempts": 8,
+  "jobs": [
+    {
+      "character_id": "adam",
+      "profile": "art-direction/characters/adam/v1.json",
+      "prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/adam.txt",
+      "stage": "post-fall-adult",
+      "planned_original": "art-direction/reference-batches/genesis-early-family-02/originals/adam.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "character_id": "eve",
+      "profile": "art-direction/characters/eve/v1.json",
+      "prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/eve.txt",
+      "stage": "post-fall-adult",
+      "planned_original": "art-direction/reference-batches/genesis-early-family-02/originals/eve.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "character_id": "cain",
+      "profile": "art-direction/characters/cain/v1.json",
+      "prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/cain.txt",
+      "stage": "adult-before-mark",
+      "planned_original": "art-direction/reference-batches/genesis-early-family-02/originals/cain.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "character_id": "abel",
+      "profile": "art-direction/characters/abel/v1.json",
+      "prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/abel.txt",
+      "stage": "adult-shepherd",
+      "planned_original": "art-direction/reference-batches/genesis-early-family-02/originals/abel.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "character_id": "cains-wife",
+      "profile": "art-direction/characters/cains-wife/v1.json",
+      "prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/cains-wife.txt",
+      "stage": "mother-of-enoch",
+      "planned_original": "art-direction/reference-batches/genesis-early-family-02/originals/cains-wife.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "character_id": "enoch-son-of-cain",
+      "profile": "art-direction/characters/enoch-son-of-cain/v1.json",
+      "prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/enoch-son-of-cain.txt",
+      "stage": "child-reference",
+      "planned_original": "art-direction/reference-batches/genesis-early-family-02/originals/enoch-son-of-cain.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "character_id": "seth",
+      "profile": "art-direction/characters/seth/v1.json",
+      "prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/seth.txt",
+      "stage": "adult-father-of-enos",
+      "planned_original": "art-direction/reference-batches/genesis-early-family-02/originals/seth.png",
+      "status": "draft_not_reserved"
+    },
+    {
+      "character_id": "enos",
+      "profile": "art-direction/characters/enos/v1.json",
+      "prompt": "art-direction/reference-batches/genesis-early-family-02/prompts/enos.txt",
+      "stage": "adult-father-of-cainan",
+      "planned_original": "art-direction/reference-batches/genesis-early-family-02/originals/enos.png",
+      "status": "draft_not_reserved"
+    }
+  ],
+  "style_evidence": "PR #16 rich-color direction; no new scene dispatch",
+  "guard": "Before any native reference call: separate finite owner authorization, published reservation and exact dispatch, original preservation and verified GitHub publication, no auto retry. No narrative queue changes."
+}

@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "character_id": "noah",
+  "version": 2,
+  "name": "Noah",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 5:28–32",
+      "Genesis 6:8–22",
+      "Genesis 7:6–7, 13",
+      "Genesis 8:13",
+      "Genesis 9:28–29"
+    ],
+    "summary": "Husband, father of Shem, Ham and Japheth; 600 at Flood, 601 in Genesis 8:13, 950 at death.",
+    "source_note": "KJV PCE references; independent exact-source verification pending. Physical attributes not specified by these passages.",
+    "age_anchors": [
+      {
+        "reference": "Genesis 5:32",
+        "years": 500,
+        "note": "Noah's age, sons named; individual birth dates not specified."
+      },
+      {
+        "reference": "Genesis 7:6",
+        "years": 600
+      },
+      {
+        "reference": "Genesis 8:13",
+        "years": 601
+      },
+      {
+        "reference": "Genesis 9:29",
+        "years": 950
+      }
+    ]
+  },
+  "appearance": {
+    "basis": "Artistic proposal; not a scriptural fact.",
+    "design": "Weathered broad rectangular face, prominent slightly convex nose, deep-set brown eyes beneath heavy silver eyebrows, full silver-gray beard and moustache, silver-gray wavy hair visible at temples beneath loosely wrapped sand-colored headcloth; sturdy broad frame, composed expression.",
+    "wardrobe": "Rust-brown fringed wool mantle, undyed buff tunic, simple woven waist tie, sandals."
+  },
+  "life_stages": [
+    {
+      "id": "flood-era",
+      "visual_stage": "Older sturdy patriarch, visually around 65–75 as an artistic stage, not a chronological conversion.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 5:28–32",
+        "Genesis 6:8–22",
+        "Genesis 7:6–7, 13",
+        "Genesis 8:13",
+        "Genesis 9:28–29"
+      ],
+      "notes": "Apparent range is artistic only; not a literal age conversion."
+    }
+  ],
+  "continuity_notes": "Preserve v1 features; earlier adult stage gradually silvering; later post-Flood old age increasingly lined. No exact age conversion."
+}

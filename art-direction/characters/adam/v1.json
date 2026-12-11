@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "character_id": "adam",
+  "version": 1,
+  "name": "Adam",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 1:26–31",
+      "Genesis 2:7–25",
+      "Genesis 3:7–24",
+      "Genesis 4:1–2, 25",
+      "Genesis 5:1–5"
+    ],
+    "summary": "God formed the first man from the dust of the ground; husband of Eve, father of Cain, Abel, Seth and other sons and daughters. Seth was born in Adam's likeness. He was 130 when Seth was born and died at 930.",
+    "age_anchors": [
+      {
+        "reference": "Genesis 5:3",
+        "years": 130,
+        "note": "Birth of Seth"
+      },
+      {
+        "reference": "Genesis 5:5",
+        "years": 930,
+        "note": "Death"
+      }
+    ],
+    "source_note": "Genesis references checked against repository TEXT-PCE.txt at pinned main commit by base64 decoding the opening verses. Hebrews/Luke secondary references not independently checked in this session. Source recorded SHA-256 not recomputed in this session."
+  },
+  "appearance": {
+    "basis": "All physical traits and unstated wardrobe details are proposed artistic choices, not scriptural facts.",
+    "face": "Broad rectangular face with high cheekbones, straight broad nose with gently rounded tip, deep-set brown eyes, thick nearly straight eyebrows, strong squared jaw and a slightly cleft chin.",
+    "hair": "Thick dark chestnut-brown hair, softly waved, swept away from a low-to-medium hairline and reaching the nape; short full chestnut beard with a squared contour and visible cheekbones.",
+    "complexion": "Medium warm olive-brown; natural variation without implying an original modern ethnic category.",
+    "build": "Tall, sturdy athletic frame with broad shoulders, strong hands, balanced natural proportions; upright posture.",
+    "expression": "Open, attentive, dignified; expression changes with the biblical event.",
+    "wardrobe": "Reference portrait only: simple tan-brown coat of skins, minimally worked, tied with plain cord; Genesis 3:21 supports coats of skins after the fall but exact construction and color are artistic. No woven robe imposed on Eden.",
+    "distinguishing_features": "Seth shares broad brow, nose and jaw; Cain inherits brow and jaw but has shorter curl pattern; Abel shares eyes and softer cheek contour."
+  },
+  "life_stages": [
+    {
+      "id": "post-fall-adult",
+      "visual_stage": "Mature adult following the expulsion, visually about 30–35; exact chronological age at expulsion not stated. Reference clothing is post-fall.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 1:26–31",
+        "Genesis 2:7–25",
+        "Genesis 3:7–24",
+        "Genesis 4:1–2, 25",
+        "Genesis 5:1–5"
+      ],
+      "notes": "Apparent age range is artistic; chronological age independent."
+    },
+    {
+      "id": "creation-adult",
+      "visual_stage": "Created as an adult in this artistic reconstruction; mature adult face, no age conversion. Genesis 2:25 states nakedness before the fall; use non-explicit foliage, distance, framing or occlusion, not invented garments.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 2:7, 15–25"
+      ]
+    },
+    {
+      "id": "fig-leaf-stage",
+      "visual_stage": "Same adult identity; fig-leaf aprons after disobedience before coats of skins. Non-explicit staging.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 3:7–21"
+      ]
+    },
+    {
+      "id": "father-of-seth",
+      "visual_stage": "130 chronological years; still capable, subtle lines and possible first silver at temples as artistic choices.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 5:3"
+      ]
+    },
+    {
+      "id": "late-life",
+      "visual_stage": "Gradual visible maturation toward visibly elderly patriarch at 930; no linear conversion formula.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 5:4–5"
+      ]
+    }
+  ],
+  "continuity_notes": "Seth shares broad brow, nose and jaw; Cain inherits brow and jaw but has shorter curl pattern; Abel shares eyes and softer cheek contour."
+}

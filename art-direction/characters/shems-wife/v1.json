@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "character_id": "shems-wife",
+  "version": 1,
+  "name": "Shem's wife",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 6:18",
+      "Genesis 7:7, 13",
+      "Genesis 8:16, 18"
+    ],
+    "summary": "Wife of Shem; unnamed, exact age and ancestry unstated.",
+    "source_note": "KJV PCE references; independent exact-source verification pending. Physical attributes not specified by these passages."
+  },
+  "appearance": {
+    "basis": "Artistic proposal; not a scriptural fact.",
+    "design": "Heart-shaped face, gently pointed chin, straight delicate nose, dark almond-shaped eyes and full slightly arched brows, long dark wavy hair partly covered; medium height, slender frame, alert gentle expression.",
+    "wardrobe": "Muted blue-green woven shawl over undyed linen dress."
+  },
+  "life_stages": [
+    {
+      "id": "flood-era",
+      "visual_stage": "Adult woman, visually around 25–35; chronological age unknown.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 6:18",
+        "Genesis 7:7, 13",
+        "Genesis 8:16, 18"
+      ],
+      "notes": "Apparent range is artistic only; not a literal age conversion."
+    }
+  ],
+  "continuity_notes": "Retain heart-shaped facial geometry, eye shape and hair texture through age progression."
+}

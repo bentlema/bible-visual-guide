@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "character_id": "cains-wife",
+  "version": 1,
+  "name": "Cain's wife",
+  "status": "proposed_for_owner_review_not_approved",
+  "biblical_identity": {
+    "references": [
+      "Genesis 4:17"
+    ],
+    "summary": "Unnamed wife of Cain and mother of Enoch. Exact age, name and parentage unstated. Genesis 5:4 establishes Adam had other sons and daughters; an early family relationship is a possible inference, not a specified identity.",
+    "age_anchors": [],
+    "source_note": "Genesis references checked against repository TEXT-PCE.txt at pinned main commit by base64 decoding the opening verses. Hebrews/Luke secondary references not independently checked in this session. Source recorded SHA-256 not recomputed in this session."
+  },
+  "appearance": {
+    "basis": "All physical traits and unstated wardrobe details are proposed artistic choices, not scriptural facts.",
+    "face": "Soft square face, full cheeks, gently rounded nose, wide-set dark brown eyes, straight thick eyebrows, rounded chin.",
+    "hair": "Thick dark brown tightly waved hair with a side part and loose lengths beneath head covering; distinguish from Eve's broad loose waves.",
+    "complexion": "Medium warm olive-brown with subtle copper undertone; artistic only.",
+    "build": "Medium height, sturdy balanced frame, natural posture.",
+    "expression": "Composed, observant and approachable; no moral judgement by appearance.",
+    "wardrobe": "Rich muted burgundy-red shawl over a plain flax-colored dress, simple woven texture as artistic reconstruction, not a stated garment.",
+    "distinguishing_features": "Full cheeks, wide-set eyes and side-parted tight waves contrast with Eve's oval face and Abel's mother-derived eye geometry."
+  },
+  "life_stages": [
+    {
+      "id": "mother-of-enoch",
+      "visual_stage": "Adult woman near Enoch's birth, visually about 25–35; actual age unknown.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:17"
+      ],
+      "notes": "Apparent age range is artistic; chronological age independent."
+    },
+    {
+      "id": "later-life",
+      "visual_stage": "Only if needed; keep face geometry and hair texture, add signs of age without asserting lifespan.",
+      "apparent_age_years": null,
+      "source_refs": [
+        "Genesis 4:17"
+      ]
+    }
+  ],
+  "continuity_notes": "Full cheeks, wide-set eyes and side-parted tight waves contrast with Eve's oval face and Abel's mother-derived eye geometry."
+}
