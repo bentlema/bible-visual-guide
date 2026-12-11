@@ -22,8 +22,10 @@
     "enos": {
       "id": "fc65a0575b9d441aa6543e66c65c21a7",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "60f883b182fb51543627cc80189191741e1012b6"
+      "state": "claimed",
+      "assigned_from": "60f883b182fb51543627cc80189191741e1012b6",
+      "run": "32a66d96-73bc-8327-b1a8-ce6928b71a4b",
+      "claimed_from": "e4b58cf111472a3a04af034e6e42d779d22fd728"
     }
   }
 }
