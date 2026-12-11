@@ -35,10 +35,23 @@
     "enos": {
       "id": "fc65a0575b9d441aa6543e66c65c21a7",
       "worker": "000005",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "60f883b182fb51543627cc80189191741e1012b6",
       "run": "32a66d96-73bc-8327-b1a8-ce6928b71a4b",
-      "claimed_from": "e4b58cf111472a3a04af034e6e42d779d22fd728"
+      "claimed_from": "e4b58cf111472a3a04af034e6e42d779d22fd728",
+      "reserved_at": "2026-12-11T05:51:37+00:00",
+      "reserved_from": "5c3ffc1e93f43a6a34cea0e48700640511c12200",
+      "attempt": "abfe5efcaf4043eaaebc6bd7207c25c0",
+      "prompt": {
+        "path": "art-direction/character-priority/prompts/enos-revised-v1.txt",
+        "bytes": 1346,
+        "sha256": "36a6fdaa8beb39e84dfb6a2d213e99fac5ce91634fd677d99cde63a65c611540"
+      },
+      "profile": {
+        "path": "art-direction/characters/enos/v1.json",
+        "bytes": 3145,
+        "sha256": "ffad08857a9a63df1a40f84e0d3e88e7f690a1bfad7e53871b3bee5ccfe64d11"
+      }
     }
   }
 }
