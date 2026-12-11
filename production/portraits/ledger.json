@@ -14,10 +14,23 @@
     "seth": {
       "id": "b057eb66844a4e2fb973df63f1f999ce",
       "worker": "000004",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "b9df8e6e6e336d617e5b8ce38de430a789b3888c",
       "run": "04d6c9d0-4a68-8323-a3b6-46fe4873acfa",
-      "claimed_from": "c9365754ff29a179a70fd5045881c8ed7ae46b50"
+      "claimed_from": "c9365754ff29a179a70fd5045881c8ed7ae46b50",
+      "reserved_at": "2026-12-11T05:49:27+00:00",
+      "reserved_from": "b281bfc1901d6c8d33d014a99bfbff4ccb978a2b",
+      "attempt": "052bf856cc3a48168b468492f872e7ea",
+      "prompt": {
+        "path": "art-direction/character-priority/prompts/seth-revised-v1.txt",
+        "bytes": 1409,
+        "sha256": "b499593ab62a4159394bd148d4b7c4bf05672096ce9514ee1d6ab26486f1002e"
+      },
+      "profile": {
+        "path": "art-direction/characters/seth/v1.json",
+        "bytes": 3177,
+        "sha256": "ef9a453b44aeb5881a5fb2483c4b19dcf0af2d077f00a629c70b59786149e8c8"
+      }
     },
     "enos": {
       "id": "fc65a0575b9d441aa6543e66c65c21a7",
