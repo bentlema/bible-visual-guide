@@ -529,8 +529,8 @@
     },
     "isaac": {
       "id": "292024177f944f61837bd318ad4d0155",
-      "worker": "000005",
-      "state": "dispatched",
+      "worker": null,
+      "state": "spent-no-original",
       "assigned_from": "24014bd6cbdbec7fdea065181a3c9fd5e71959bb",
       "run": "ff24d992-39bc-832c-a862-b69f73dd4708",
       "claimed_from": "a884731eaf9587bd06d8528759727063f1ec709b",
@@ -550,7 +550,43 @@
       "dispatch": "26a6eb0beeda4980a69bd5ee33d2e94b",
       "authorized_at": "2026-12-11T09:24:51+00:00",
       "reserved_head": "7b564237de3d0550f9cc67c125ee0d0a55437c17",
-      "proof": "e7ca369c728f59e71c63a46d4db708fe36be8300b9c1da612c5bcd8a416c31f5"
+      "proof": "e7ca369c728f59e71c63a46d4db708fe36be8300b9c1da612c5bcd8a416c31f5",
+      "terminal_dispatch": {
+        "id": "292024177f944f61837bd318ad4d0155",
+        "worker": "000005",
+        "state": "dispatched",
+        "assigned_from": "24014bd6cbdbec7fdea065181a3c9fd5e71959bb",
+        "run": "ff24d992-39bc-832c-a862-b69f73dd4708",
+        "claimed_from": "a884731eaf9587bd06d8528759727063f1ec709b",
+        "reserved_at": "2026-12-11T09:21:21+00:00",
+        "reserved_from": "4f2a5e4c20e393b23cf346330dd0151b6cd63f47",
+        "attempt": "2aae14a40c31436ab0f3923f733dfe41",
+        "prompt": {
+          "path": "production/portraits/prompts/isaac-v1.txt",
+          "bytes": 1046,
+          "sha256": "f6cbf0f0754159604b00fa08e6b0e7fb2a077219648f5107ef98d286da928581"
+        },
+        "profile": {
+          "path": "art-direction/characters/isaac/v1.json",
+          "bytes": 1374,
+          "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+        },
+        "dispatch": "26a6eb0beeda4980a69bd5ee33d2e94b",
+        "authorized_at": "2026-12-11T09:24:51+00:00",
+        "reserved_head": "7b564237de3d0550f9cc67c125ee0d0a55437c17",
+        "proof": "e7ca369c728f59e71c63a46d4db708fe36be8300b9c1da612c5bcd8a416c31f5"
+      },
+      "incident": {
+        "path": "production/portraits/incidents/isaac-spent.json",
+        "sha256": "f345f15a4a4b4c43e28887015987f6794353fada3f308582a9ac17dd4132b726",
+        "bytes": 775
+      },
+      "independent_review": {
+        "path": "production/portraits/incidents/isaac-spent-review.json",
+        "sha256": "b73ac622c56f09844d54eb7c1e5690b05a482b84bc64ea23d3a4ea8c0183b5a8",
+        "bytes": 4597
+      },
+      "closed_from": "04c7e173c6a6882fec390bdf35c071de759cecfc"
     },
     "lots-elder-daughter": {
       "id": "fcb7cf9200024dadbf826505addc2964",
