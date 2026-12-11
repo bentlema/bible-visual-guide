@@ -1,0 +1,44 @@
+{
+  "person_id": "ahuzzath",
+  "id": "7866e44ab7c04d03a2fd0b7ecbfcb61f",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "34030a715e16b8d41ef24888a4ec3a143b813357",
+  "run": "3862e143-e1b4-8321-9aa0-417b558a4169",
+  "claimed_from": "c2d564e625e640841935ca834f34c92544acec31",
+  "reserved_at": "2026-12-11T16:17:35+00:00",
+  "reserved_from": "5241e2b509e17afc7036743187992d57fc96f0e4",
+  "attempt": "e19cc77747e24c4aa2bb76239d9e7b93",
+  "prompt": {
+    "path": "production/portraits/prompts/ahuzzath-v1.txt",
+    "bytes": 1249,
+    "sha256": "e9f6b44d829bca9568757bb7791215a1b5a8e000ceaf5eaa42fa475acd43d29e"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "ad8e73b8030a4d43be535208741dce71",
+  "authorized_at": "2026-12-11T16:21:01+00:00",
+  "reserved_head": "088085b53f29487cdd168a1b92f0b77fbec0a168",
+  "proof": "3f6b4e7d33d3af43367945317ed328f15f47910c92e5faac7c98ff8b0bd0e37c",
+  "original": {
+    "path": "production/portraits/originals/ahuzzath.png",
+    "sha256": "add08d8e48ffbe05d62356023201995e541b350e5bf1db01f1ca6de0fe36df97",
+    "bytes": 3653716
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "6b223a95c1652c79bdb3ea8bc83393dcbe801299",
+  "saved_at": "2026-12-11T16:24:53+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Ahuzzath. Identity in Genesis 26:26: Friend of Abimelech who comes to Isaac. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: short oval, full cheeks. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: straight bridge, rounded tip. Hair: chestnut waves, distinct widow’s peak. Complexion: deep brown with red undertones. Build: compact torso, broad shoulders. Garment: unbleached tunic, clay-red shoulder cloth. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}

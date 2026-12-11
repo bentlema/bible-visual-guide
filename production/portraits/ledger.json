@@ -1021,7 +1021,7 @@
     "ahuzzath": {
       "id": "7866e44ab7c04d03a2fd0b7ecbfcb61f",
       "worker": "000004",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "34030a715e16b8d41ef24888a4ec3a143b813357",
       "run": "3862e143-e1b4-8321-9aa0-417b558a4169",
       "claimed_from": "c2d564e625e640841935ca834f34c92544acec31",
@@ -1041,7 +1041,25 @@
       "dispatch": "ad8e73b8030a4d43be535208741dce71",
       "authorized_at": "2026-12-11T16:21:01+00:00",
       "reserved_head": "088085b53f29487cdd168a1b92f0b77fbec0a168",
-      "proof": "3f6b4e7d33d3af43367945317ed328f15f47910c92e5faac7c98ff8b0bd0e37c"
+      "proof": "3f6b4e7d33d3af43367945317ed328f15f47910c92e5faac7c98ff8b0bd0e37c",
+      "original": {
+        "path": "production/portraits/originals/ahuzzath.png",
+        "sha256": "add08d8e48ffbe05d62356023201995e541b350e5bf1db01f1ca6de0fe36df97",
+        "bytes": 3653716
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "6b223a95c1652c79bdb3ea8bc83393dcbe801299",
+      "saved_at": "2026-12-11T16:24:53+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/ahuzzath-3862e143-e1b4-8321-9aa0-417b558a4169.json",
+        "sha256": "62ee4d9f0e96f231063d7e95abe34284890ab8e372702e2dc3bc1e73b9892bd5",
+        "bytes": 2818
+      }
     },
     "leah": {
       "id": "f949b45c75104754900ea87eb1f4d925",
