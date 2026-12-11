@@ -551,6 +551,12 @@
       "authorized_at": "2026-12-11T09:24:51+00:00",
       "reserved_head": "7b564237de3d0550f9cc67c125ee0d0a55437c17",
       "proof": "e7ca369c728f59e71c63a46d4db708fe36be8300b9c1da612c5bcd8a416c31f5"
+    },
+    "lots-elder-daughter": {
+      "id": "fcb7cf9200024dadbf826505addc2964",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "0791b7e3cdf53d6ae430efe7ea358e6e5a24ccf1"
     }
   },
   "retired_zero_call_assignments": {
