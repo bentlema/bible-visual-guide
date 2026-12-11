@@ -121,8 +121,10 @@
     "terah": {
       "id": "4cf01f7536244d049358ba83126a0dac",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "b9819c168c79f1c60fe75e2932792541fbef1425"
+      "state": "claimed",
+      "assigned_from": "b9819c168c79f1c60fe75e2932792541fbef1425",
+      "run": "d4919ca6-31e0-8326-9693-853623403be6",
+      "claimed_from": "ec85531f604b68dd6429db622ad2bf6007ddd5b0"
     }
   }
 }
