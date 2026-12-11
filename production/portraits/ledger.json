@@ -978,7 +978,7 @@
     "jacob": {
       "id": "862b7d5391ad468d81abdfc5148dd893",
       "worker": "000005",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "2691f9be3b699982ef8a6abb77d739546e5e1258",
       "run": "a88530fc-ad28-8321-881a-2a76ef60f883",
       "claimed_from": "3dc1b90666d1aa4180e5dc0027c5f21f87c2605d",
@@ -994,7 +994,11 @@
         "path": "art-direction/characters/jacob/v1.json",
         "bytes": 693,
         "sha256": "189e1419e9e009f0f798cc48c412c65f0a8f9465460209da06a69db3b5c573e5"
-      }
+      },
+      "dispatch": "c9b7af04893045719ad570768fb6828a",
+      "authorized_at": "2026-12-11T15:23:25+00:00",
+      "reserved_head": "372ab633c307fc41a05677683614724edd94378d",
+      "proof": "5e7cfcf47d46c931fc86bcd44bad5bf1d5dd7d5f4495b3898a7d2c8b5686bd88"
     }
   },
   "retired_zero_call_assignments": {
