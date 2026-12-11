@@ -1,0 +1,44 @@
+{
+  "person_id": "rachel",
+  "id": "0cf393819bb84f3092f26284b005a6bc",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "0d4e8564ca0c423f2388992e036e503a18b5e0ba",
+  "run": "c7e7276e-61b8-8321-8086-f8f3852f9aec",
+  "claimed_from": "ed8f194bdfabef207f19a5f06e77ec15fa0c958a",
+  "reserved_at": "2026-12-11T18:52:24+00:00",
+  "reserved_from": "4b296920264b1d0818120696360099409a93985b",
+  "attempt": "5d1e2adc9eac4bcb87f397dfec493920",
+  "prompt": {
+    "path": "production/portraits/prompts/rachel-v1.txt",
+    "bytes": 1038,
+    "sha256": "4c00b117082364c9c1cf432714eef7da683704b930eea071f24984d8f5210c1e"
+  },
+  "profile": {
+    "path": "art-direction/characters/rachel/v1.json",
+    "bytes": 654,
+    "sha256": "a1e1a7c3b35adb374a43884f32495fa2f977a9bfd700d2643e26f91a0c83dda0"
+  },
+  "dispatch": "3e0f8c06ca5c4e1092f0ae359e2a4da5",
+  "authorized_at": "2026-12-11T18:56:23+00:00",
+  "reserved_head": "46794f822ea409dc669b68a5fcc9de7a08a190c7",
+  "proof": "cd7ab880d4fa78bc0d753e75a99272cdc98e5f90320fefdaa2ef16bbfd7cd8c0",
+  "original": {
+    "path": "production/portraits/originals/rachel.png",
+    "sha256": "508f0542799160da6ce2f30f1e966eb5ebe5740b5fc9a8d4ceabbe3226859764",
+    "bytes": 3707324
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "75289b8d23fdb645bdf22614bd2d1449ec5ada03",
+  "saved_at": "2026-12-11T19:00:17+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Rachel. Identity in Genesis 29:16: Daughter of Laban. Physical details below are proposed artistic choices unless the passage states them. Young adult shepherdess with natural working posture. Dark wavy hair under an undyed wrap, a slate-blue shepherd’s mantle. Narrower jaw than her sister, high cheeks, gently hooked nose, bright dark eyes under tapered brows and a small softly projecting chin. Golden-brown skin and a lean, balanced frame. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
