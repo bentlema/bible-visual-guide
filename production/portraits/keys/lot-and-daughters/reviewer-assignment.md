@@ -1,0 +1,3 @@
+# Independent review of Lot’s younger daughter
+
+Inspect the full-resolution original against the exact dispatched prompt and pinned individual profile. Inspect both sisters and their father together. Record visible family resemblance and individual facial differences, including any ambiguities. Rebuild the labeled key from the pinned source and verify all three members, original bytes, prompt, receipt and independent earlier decisions. Reconcile the younger daughter with Worker B's completed run e1ef93d6-f1dc-832a-9ddc-11201f811bb5 and result CI 48767481398. Publish observations with your actual fresh reviewer occurrence. Mark decides each likeness.
