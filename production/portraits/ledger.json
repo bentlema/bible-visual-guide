@@ -935,8 +935,10 @@
     "esau": {
       "id": "4e4d48b1fbba4513bdc6ac996e98aeec",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "557ecb726df2631a1bb1fa9e82b1c2ada575ed24"
+      "state": "claimed",
+      "assigned_from": "557ecb726df2631a1bb1fa9e82b1c2ada575ed24",
+      "run": "089fc6c7-3d7c-832f-869c-873ce0568a6f",
+      "claimed_from": "2733debd0eb65f07a68da7d4078cd16bb1586bdc"
     },
     "jacob": {
       "id": "862b7d5391ad468d81abdfc5148dd893",
