@@ -892,8 +892,10 @@
     "laban": {
       "id": "bb6d2009b61e42d487e9c1e177116184",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "a8ae1f084f8eba322dfa6b03e186afd069127742"
+      "state": "claimed",
+      "assigned_from": "a8ae1f084f8eba322dfa6b03e186afd069127742",
+      "run": "80f89bb7-5e98-8325-ab5c-a45f39773dd4",
+      "claimed_from": "cc4d9168a57f2473a3fe04c3010bc52b3a2bd645"
     }
   },
   "retired_zero_call_assignments": {
