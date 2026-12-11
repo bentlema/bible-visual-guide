@@ -763,8 +763,10 @@
     "rebekah": {
       "id": "0e5725a9cc004492bf23f154d825e93c",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "381854504fc8eae3062218259f9a5c30f989b207"
+      "state": "claimed",
+      "assigned_from": "381854504fc8eae3062218259f9a5c30f989b207",
+      "run": "d5e16c3c-3cd0-8329-920a-472ba4356e5d",
+      "claimed_from": "83262b01cc51f6a348f13ab0ed7ab071f6fac2c5"
     },
     "ephron": {
       "id": "cd4f941023e84f399d7bb7f3f43294e0",
