@@ -1,0 +1,44 @@
+{
+  "person_id": "ishmael",
+  "id": "a0e1003c079a465182d67b18c71a41d4",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "b6c9f007247fdc19e73877888e5865fbc3a46eb3",
+  "run": "16c2949a-6ff8-832a-8b33-45cd1078b462",
+  "claimed_from": "66e896c9028a677ecaf7681d2a87f9c256ba0d9f",
+  "reserved_at": "2026-12-11T09:19:49+00:00",
+  "reserved_from": "0f8134c543aac48781135a45fa63d77855018226",
+  "attempt": "8715f31b01f042eebc1d8330650e4333",
+  "prompt": {
+    "path": "production/portraits/prompts/ishmael-v1.txt",
+    "bytes": 1041,
+    "sha256": "d883b224897a8dbf5a6cbf086055796b07ff6b1f1962b8e8a0cf34332dc14b40"
+  },
+  "profile": {
+    "path": "art-direction/characters/ishmael/v1.json",
+    "bytes": 952,
+    "sha256": "122ff8e225e87140d2f27dffb2b22a8a8d6b49df4c4d3e1a678f1c2b0e624e0f"
+  },
+  "dispatch": "2f67fbe8a66549b9be82ffb3f993e1a4",
+  "authorized_at": "2026-12-11T09:23:23+00:00",
+  "reserved_head": "a1fdef91ed90b2696070055b3077d81157e9fd8b",
+  "proof": "3280c2e3ac3b75b23262f2b7f3d47731d0b76b462c23011b15d781869f4dd35e",
+  "original": {
+    "path": "production/portraits/originals/ishmael.png",
+    "sha256": "867517fc1603c3c8c14ad871ba1662155d78869a472fd6a965eb4ad00e7d6abe",
+    "bytes": 3349249
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "ed0d9924900b2ae72d5422a93e42d301ef08bc7d",
+  "saved_at": "2026-12-11T09:27:35+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Ishmael. Identity in Genesis 16:11: Son named in the word to Hagar. Physical details below are proposed artistic choices unless the passage states them. Thirteen-year-old boy with youthful face, slender build and plain ochre tunic. Brown eyes, dark hair where visible. Narrow youthful jaw, high cheeks, clear open forehead, slightly hooked nose, copper-brown skin, a long slim neck and unruly dark curls. Show an adolescent boy with no adult beard. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
