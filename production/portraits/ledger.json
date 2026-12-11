@@ -1021,7 +1021,7 @@
     "ahuzzath": {
       "id": "7866e44ab7c04d03a2fd0b7ecbfcb61f",
       "worker": "000004",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "34030a715e16b8d41ef24888a4ec3a143b813357",
       "run": "3862e143-e1b4-8321-9aa0-417b558a4169",
       "claimed_from": "c2d564e625e640841935ca834f34c92544acec31",
@@ -1037,7 +1037,11 @@
         "path": "art-direction/character-registry/genesis-v1.json",
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
-      }
+      },
+      "dispatch": "ad8e73b8030a4d43be535208741dce71",
+      "authorized_at": "2026-12-11T16:21:01+00:00",
+      "reserved_head": "088085b53f29487cdd168a1b92f0b77fbec0a168",
+      "proof": "3f6b4e7d33d3af43367945317ed328f15f47910c92e5faac7c98ff8b0bd0e37c"
     },
     "leah": {
       "id": "f949b45c75104754900ea87eb1f4d925",
