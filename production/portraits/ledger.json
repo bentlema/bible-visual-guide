@@ -96,6 +96,12 @@
         "sha256": "eb1661611658c09c00415ee9675aaecd34d3eeed8d14eaadf7ff5aa28e6ee1b9",
         "bytes": 2910
       }
+    },
+    "nimrod": {
+      "id": "71bd9ae8a3a8467ca88676bc1c7c66c0",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "b4c32a1e586ae06fc387673c1bd796c999292abd"
     }
   }
 }
