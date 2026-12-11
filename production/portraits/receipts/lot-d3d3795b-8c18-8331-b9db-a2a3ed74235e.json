@@ -1,0 +1,44 @@
+{
+  "person_id": "lot",
+  "id": "f5a4910df9c54fc9aafc17c342daaa0e",
+  "worker": "000005",
+  "state": "saved",
+  "assigned_from": "9b29f681770266d5f6251e3592d57354ebcb2e9f",
+  "run": "d3d3795b-8c18-8331-b9db-a2a3ed74235e",
+  "claimed_from": "0919f325fd14fd023978e9c350fe78d4441e2aa5",
+  "reserved_at": "2026-12-11T06:51:18+00:00",
+  "reserved_from": "e74f783821ddd46b413d6b95352a75c4438d4dee",
+  "attempt": "9ff60dadef4e460e8ffc2294876d6fc6",
+  "prompt": {
+    "path": "production/portraits/prompts/lot-v1.txt",
+    "bytes": 1017,
+    "sha256": "d44a71592094b1433006762ae29f4b0e6914781a9153e39b3953bddc4b85cbc3"
+  },
+  "profile": {
+    "path": "art-direction/characters/lot/v1.json",
+    "bytes": 726,
+    "sha256": "ca0c2329a1dcfe46556d0182c0d982564076bc120afe909109a3da7e2b63c3c6"
+  },
+  "dispatch": "6de5924e8e674d928f00524039d47ef4",
+  "authorized_at": "2026-12-11T06:54:21+00:00",
+  "reserved_head": "492a898aa3d0b9c446d4ebeb4e8517e6a93eb077",
+  "proof": "d4a0ac47254561ed20ec5c813b3a54509ea6d8e5f5d632caed4b06b28dd9d1cd",
+  "original": {
+    "path": "production/portraits/originals/lot.png",
+    "sha256": "c03f1b0d7c30dcd76946f09165f693a8544de3aa42d40a8a561bd3a8c415386d",
+    "bytes": 3494671
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "62ae7cc0d786eb4ea5bbe0c4a0a436713e2f54c3",
+  "saved_at": "2026-12-11T06:59:23+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Lot. Identity in Genesis 11:27: Son of Haran. Physical details below are proposed artistic choices unless the passage states them. Adult nephew of Abram; exact age unspecified. Lean face, short dark beard and a muted olive overwrap. A long, slender face with narrow lower cheeks, dark slightly hooded eyes, an angled nose bridge and small pointed chin. Warm tan complexion, loose dark hair at the temples and a narrow frame. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
