@@ -4,6 +4,41 @@
 
 <!-- issue18-runtime -->
 
+## December 11 · 40 originals published; four likeness decisions are ready
+
+The [40-person master](../production/portraits/keys/overview-40/key.jpg) adds Mark’s exact approved Isaac as panel 39 and Irad as panel 40. The prior 38 panels reproduce byte for byte when encoded as the earlier master. All 40 individual source fingerprints and all 25 worker receipt/input sets were checked. [Ordered sources](../production/portraits/keys/overview-40/members.json) · [Integration commit](https://github.com/bentlema/bible-visual-guide/commit/2b068d0b6cea8da64df9ac108f3dca8d4e371a10) · [Push checks](https://github.com/bentlema/bible-visual-guide/actions/runs/48845888143).
+
+| Genesis and Exodus | Count |
+| --- | ---: |
+| Inventoried chapters / verses | 90 / 2,746 |
+| Unique registry records / individually identified candidates | 421 / 387 |
+| Proposed profiles, including unresolved identifications | 409 (22 unresolved) |
+| Finite portrait allowlist | 373 |
+| Distinct people with originals rendered and published on main | 40 (14 historical recoveries, 25 worker results, 1 separate owner supply) |
+| Owner-approved with independent visual review | 35 |
+| Independently reviewed and ready for Mark | 4 |
+| Awaiting first independent visual review | 1 (Irad) |
+| People awaiting a first original / unspent authorized first attempts | 347 / 347 |
+
+**For Mark:** [Esau and Jacob](../production/portraits/keys/esau-jacob/README.md) and [Ahuzzath and Leah](../production/portraits/keys/ahuzzath-leah/README.md) await individual likeness decisions. [Independent review of Leah, Ahuzzath and the supplied Isaac](../production/portraits/reviews/af7e6f1b-4f70-832d-9747-4c66a541592a.json). Revised Seth and Enos and all eight ark occupants are among the approved references. Jacob’s twelve sons and Dinah have proposed profiles and pinned prompts; all thirteen await originals. [Cumulative family tree backlog](https://github.com/bentlema/bible-visual-guide/issues/20).
+
+**Isaac.** The [guarded import](../scripts/import_isaac_recovery.py) binds the original PNG from PR #19 to Mark’s decision and the independent visual review. SHA-256 `d14e6caac11842b9a22aa19d31d7cced7c53c9f07d2a28206ac7b01de0745630`, 3,652,784 bytes, 1,086 × 1,448. The original worker dispatch remains spent, with its prior incident and charge. The separate recovery receipt documents prompt provenance. [Exact original](../production/portraits/originals/isaac.png) · [Receipt](../production/portraits/recoveries/isaac.json) · [Six-person family comparison](../production/portraits/keys/isaac-family/full-resolution.jpg). Reviewer 000006 will check the integrated recovery and composites against the earlier visual findings. The fourteen earlier recovered references still lack exact native prompt bytes.
+
+**Irad.** Worker B occurrence `906ed378-8674-832f-b06d-f6a2d3e54310` completed with one native call. Original SHA-256 `b0f158acf9e9ce3a6c5796f421a514f96a740648b006e768f5943ea0e04a4f92`, 3,528,457 bytes, 1,086 × 1,448. [Original, profile, prompt and receipt](../production/portraits/keys/irad/README.md) · [Full-resolution labeled key](../production/portraits/keys/irad/full-resolution.jpg) · [Worker result CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48841322061).
+
+**Dispatch and next action.** Rachel’s 10:19 slot ended before claim because that occurrence lacked a managed shell. It made zero calls. The same Worker A assignment remains eligible. Worker B’s next canonical person is Mehujael. The serialized ledger shows both assigned, neither reserved. Seven open PRs (#2, #9, #11, #13, #16, #17, #19) had successful workflow runs on their exact heads. The live narrative queue is disabled.
+
+The existing one-time slots read back active on December 11 in new-chat mode, with their prior occurrences and reasoning/model settings preserved. These are scheduled start times in Boise.
+
+| Time | Existing slot | Verified assignment |
+| --- | --- | --- |
+| 11:35 a.m. | Reviewer 000006 | [Irad and Isaac integration](../production/portraits/keys/overview-40/reviewer-assignment.md) at 2b068d0; [passing push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48845888143). |
+| 11:45 a.m. | Worker A 000004 | Rachel, `0cf393819bb84f3092f26284b005a6bc` at 09b96f1; [passing push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48831883314). Fresh preclaim capability check required. |
+| Noon | Worker B 000005 | Mehujael, `74c298673ed144c8a8ed506ec48a9e3a` at f4f2714; [passing push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48845182197). |
+| 12:45 p.m. | Coordinator 000003 | Match terminal occurrences and results to receipts and exact push checks. Advance independently verified work and the next eligible first attempts. |
+
+Full-history tests passed (62), the offline gallery matched, and the collection verifier checked 195 accepted assets and the immutable PCE digest. Keep each claimed or spent attempt attached to its originating occurrence. If Rachel again stops before claim, inspect slot capability before scheduling and continue eligible work on the other slot.
+
 ## December 11 · Leah and Ahuzzath published; Esau and Jacob ready for Mark
 
 Worker A published Ahuzzath in occurrence `3862e143-e1b4-8321-9aa0-417b558a4169` ([push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48824701241)). Worker B published Leah in occurrence `b3c14f14-6468-832c-b532-8450fef0e5a7` ([push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48827947300)). Each terminal result reports one native call. Source main was `f202750267840dc91be620ef9ad909e4d5cb5fc4`. The coordinator checked the PCE checksum, recompiled the finite manifest, verified 38 original fingerprints, matched 24 worker receipts and reproduced the prior master byte for byte. [Full-resolution comparison](../production/portraits/keys/ahuzzath-leah/full-resolution.jpg) · [38-person master](../production/portraits/keys/overview-38/key.jpg) · [Originals, exact inputs and receipts](../production/portraits/keys/ahuzzath-leah/README.md).
