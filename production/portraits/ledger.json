@@ -720,10 +720,23 @@
     "abimelech-abraham": {
       "id": "f8155dd8b97c4ef6803370b095c35d79",
       "worker": "000005",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "aed183c2ebd413c23ba2c60e87602aa89499b5ab",
       "run": "8b232249-3508-832e-a850-d53c99bc7f41",
-      "claimed_from": "b359f99199f1ce21c20d9ceef359bf4f7108dde7"
+      "claimed_from": "b359f99199f1ce21c20d9ceef359bf4f7108dde7",
+      "reserved_at": "2026-12-11T12:15:03+00:00",
+      "reserved_from": "567144931c8ad38ad8a05a66b7900ded06f5e2d3",
+      "attempt": "11abeb1518664551b9f00b59e58db3e9",
+      "prompt": {
+        "path": "production/portraits/prompts/abimelech-abraham-v1.txt",
+        "bytes": 1317,
+        "sha256": "ddd5bfb4ab62de940c53bc2c0e32c35e879ab6440e4a43139bd56bc2e7350ae7"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      }
     }
   },
   "retired_zero_call_assignments": {
