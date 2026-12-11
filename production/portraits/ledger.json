@@ -229,8 +229,10 @@
     "lot": {
       "id": "f5a4910df9c54fc9aafc17c342daaa0e",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "9b29f681770266d5f6251e3592d57354ebcb2e9f"
+      "state": "claimed",
+      "assigned_from": "9b29f681770266d5f6251e3592d57354ebcb2e9f",
+      "run": "d3d3795b-8c18-8331-b9db-a2a3ed74235e",
+      "claimed_from": "0919f325fd14fd023978e9c350fe78d4441e2aa5"
     },
     "sarah": {
       "id": "a934accae9d9420781efb61949bfa361",
