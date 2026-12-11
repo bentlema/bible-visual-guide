@@ -1365,10 +1365,23 @@
     "zillah": {
       "id": "0e03095f6d0843cea2d321e28373e582",
       "worker": "000004",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "37362323be0dc3ad942b2d71aa163a468b49be4c",
       "run": "2d251f20-b4e4-8323-9e87-02cf1c3e3421",
-      "claimed_from": "06509cdbd811e378648e78480c2ea03187e9955c"
+      "claimed_from": "06509cdbd811e378648e78480c2ea03187e9955c",
+      "reserved_at": "2026-12-11T22:30:36+00:00",
+      "reserved_from": "7f53b0044275e652ac18b83296cf38737f7c54fb",
+      "attempt": "1d6943dc75be433ba273324a6152972e",
+      "prompt": {
+        "path": "production/portraits/prompts/zillah-v1.txt",
+        "bytes": 1214,
+        "sha256": "ac0de39a87d2cfcbdfac5d9804f22e4d3abac61d78147f8529fa819b9c316c6e"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      }
     }
   },
   "retired_zero_call_assignments": {
