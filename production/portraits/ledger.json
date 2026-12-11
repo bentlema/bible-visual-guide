@@ -188,6 +188,12 @@
       "worker": "000004",
       "state": "assigned",
       "assigned_from": "9add25818f902e7cef83c4d79cbee74dbc9a5cba"
+    },
+    "lot": {
+      "id": "f5a4910df9c54fc9aafc17c342daaa0e",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "9b29f681770266d5f6251e3592d57354ebcb2e9f"
     }
   }
 }
