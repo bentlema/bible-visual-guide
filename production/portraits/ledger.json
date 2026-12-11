@@ -39,7 +39,7 @@
     "enos": {
       "id": "fc65a0575b9d441aa6543e66c65c21a7",
       "worker": "000005",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "60f883b182fb51543627cc80189191741e1012b6",
       "run": "32a66d96-73bc-8327-b1a8-ce6928b71a4b",
       "claimed_from": "e4b58cf111472a3a04af034e6e42d779d22fd728",
@@ -55,7 +55,11 @@
         "path": "art-direction/characters/enos/v1.json",
         "bytes": 3145,
         "sha256": "ffad08857a9a63df1a40f84e0d3e88e7f690a1bfad7e53871b3bee5ccfe64d11"
-      }
+      },
+      "dispatch": "e59c914216134e21b9135b222691b37f",
+      "authorized_at": "2026-12-11T05:54:27+00:00",
+      "reserved_head": "0609fbee46ff803a6e4f33b2229bcc08f52d8e54",
+      "proof": "69572b9775440b11bb9948a4200c0e957ba539288cc88d1ee00f299ccc3f5e58"
     }
   }
 }
