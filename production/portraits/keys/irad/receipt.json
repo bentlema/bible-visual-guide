@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "batch": "irad",
+  "source_commit": "f4f271486da5f8932e7afa90963c0fdd1ab68595",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "17cbe220ac2e62e8abf79429b72daa400cc07b67a262bb6791ac86dbc2e3072a",
+    "bytes": 51025
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "5974086eedee81d5eafd420851639c5d3ccece5403c51b68c2971bbe389899a8",
+      "bytes": 202164,
+      "members": [
+        {
+          "person_id": "irad",
+          "name": "Irad",
+          "reference": "Genesis 4:18",
+          "worker": "000005",
+          "scheduler_run": "906ed378-8674-832f-b06d-f6a2d3e54310",
+          "dispatch": "1ed7749194104a22b9b85c18fdea02dd",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/irad/profile_v1",
+          "profile_record_sha256": "33ad66a85e828f5c55d4a0fb69cd302c28c9c8bddb2d1d2da67451dbe9670e0a",
+          "prompt": {
+            "path": "production/portraits/prompts/irad-v1.txt",
+            "bytes": 1234,
+            "sha256": "c5dd93e8f122f4dfa12629373f197da71d5d607dab141b5b29dc42746453855a"
+          },
+          "original": {
+            "path": "production/portraits/originals/irad.png",
+            "sha256": "b0f158acf9e9ce3a6c5796f421a514f96a740648b006e768f5943ea0e04a4f92",
+            "bytes": 3528457
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/irad-906ed378-8674-832f-b06d-f6a2d3e54310.json",
+            "sha256": "52bf2c6bdb7bbf4566743aea09eb2cc049febf6c746511435554e6d84f6d68ee",
+            "bytes": 2791
+          }
+        }
+      ]
+    }
+  ]
+}

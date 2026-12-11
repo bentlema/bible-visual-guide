@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "kind": "separate-owner-supplied-original",
+  "person_id": "isaac",
+  "name": "Isaac",
+  "reference": "Genesis 17:19",
+  "original": {
+    "path": "production/portraits/originals/isaac.png",
+    "bytes": 3652784,
+    "sha256": "d14e6caac11842b9a22aa19d31d7cced7c53c9f07d2a28206ac7b01de0745630"
+  },
+  "image": {
+    "width": 1086,
+    "height": 1448,
+    "mime_type": "image/png"
+  },
+  "profile": {
+    "path": "art-direction/characters/isaac/v1.json",
+    "bytes": 1374,
+    "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+  },
+  "reported_prompt": {
+    "path": "production/portraits/prompts/isaac-v1.txt",
+    "bytes": 1046,
+    "sha256": "f6cbf0f0754159604b00fa08e6b0e7fb2a077219648f5107ef98d286da928581"
+  },
+  "prompt_provenance": "The reported separate-conversation prompt matches the pinned v1 text. The owner’s PNG and the chat WebP are distinct assets. The recovery evidence supplies no independent worker receipt for the separate generation.",
+  "owner_decision": "approved",
+  "owner_evidence": "https://github.com/bentlema/bible-visual-guide/issues/18#issuecomment-7626578343",
+  "source_commit": "1222b451f1ba7f3029e325ed5a7768eb524821f4",
+  "owner_record": {
+    "path": "production/portraits/incidents/isaac-owner-recovery.json",
+    "bytes": 1299,
+    "sha256": "d77e3a5a8a2c01195719fce62ac7646b8eade9e32eba47e2e5457a4af328d040"
+  },
+  "independent_review": {
+    "path": "production/portraits/reviews/af7e6f1b-4f70-832d-9747-4c66a541592a.json",
+    "bytes": 15558,
+    "sha256": "33a61b2b30a23a79066e3164326a97c367baf24f60f006c0863c5d129d709276"
+  },
+  "historical_dispatch": "26a6eb0beeda4980a69bd5ee33d2e94b",
+  "historical_spent_row_sha256": "7870d466f2c6ab9b8414dab1e4b313b72d70e02e2ea2cb074c5e93dce1e05fdd"
+}

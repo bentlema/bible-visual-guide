@@ -1,0 +1,5 @@
+# Reviewer 000006 · Issue 18
+
+Independently verify Irad’s saved occurrence 906ed378-8674-832f-b06d-f6a2d3e54310, exact worker inputs, decoded original, receipt, assignment through result publication and CI. Inspect original pixels against the individual registry profile and distinguish artistic choices and obscured features. Check both labeled Irad keys, the ordered 40-person master, and the prior 38 panels.
+
+Verify the integrated owner-supplied Isaac against PR #19 head 1222b451f1ba7f3029e325ed5a7768eb524821f4 and the prior independent review af7e6f1b-4f70-832d-9747-4c66a541592a. Run the guarded recovery verifier and four regression tests. Check original, provenance, preserved spent charge, peer ledger and source-based reconstruction of family and master keys. Confirm Mark’s prior approval applies to these exact PNG bytes. Publish separate findings in an occurrence-specific report on main by non-force expected-head publication, then check readback and CI. Only Mark decides new likeness approvals. Zero image calls.
