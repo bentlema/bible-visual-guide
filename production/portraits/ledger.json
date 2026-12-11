@@ -1064,10 +1064,23 @@
     "leah": {
       "id": "f949b45c75104754900ea87eb1f4d925",
       "worker": "000005",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "95d6cc458c2413072d343dc55ea8f59512e39a1b",
       "run": "b3c14f14-6468-832c-b532-8450fef0e5a7",
-      "claimed_from": "a3b4602e9808351f0aed0bb228190cbf1bf7f024"
+      "claimed_from": "a3b4602e9808351f0aed0bb228190cbf1bf7f024",
+      "reserved_at": "2026-12-11T16:34:15+00:00",
+      "reserved_from": "07171327276324cc4f3e626067b3b45f388e4a13",
+      "attempt": "dfa6aa607aaf4c82a84bc775da009f52",
+      "prompt": {
+        "path": "production/portraits/prompts/leah-v1.txt",
+        "bytes": 1015,
+        "sha256": "50ec567de9273535211269856564e3d6b0131c065b6b870f4e74f7cb24bf3359"
+      },
+      "profile": {
+        "path": "art-direction/characters/leah/v1.json",
+        "bytes": 624,
+        "sha256": "3474bb37f19f6a55530f13c40d533e7202cafd04ff9996c78ef02054e10e214e"
+      }
     }
   },
   "retired_zero_call_assignments": {
