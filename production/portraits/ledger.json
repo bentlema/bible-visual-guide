@@ -483,6 +483,12 @@
         "sha256": "e2d4d05309de45830ca2c4ccba9af924526d325c6c7630a0a05565f2105ca533",
         "bytes": 2631
       }
+    },
+    "ishmael": {
+      "id": "a0e1003c079a465182d67b18c71a41d4",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "b6c9f007247fdc19e73877888e5865fbc3a46eb3"
     }
   },
   "retired_zero_call_assignments": {
