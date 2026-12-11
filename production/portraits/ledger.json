@@ -679,6 +679,12 @@
       "worker": "000004",
       "state": "assigned",
       "assigned_from": "c0b1ca47a5677d3f302fff0c06fa9f8d66a9fbb0"
+    },
+    "abimelech-abraham": {
+      "id": "f8155dd8b97c4ef6803370b095c35d79",
+      "worker": "000005",
+      "state": "assigned",
+      "assigned_from": "aed183c2ebd413c23ba2c60e87602aa89499b5ab"
     }
   },
   "retired_zero_call_assignments": {
