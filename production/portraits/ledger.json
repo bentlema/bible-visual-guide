@@ -1279,7 +1279,7 @@
     "lamech-son-of-methusael": {
       "id": "18043e8e97cd43d7bbf3943b7e1f31e5",
       "worker": "000005",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "c3d5b1b88622e366584df22237317e03d06b294a",
       "run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
       "claimed_from": "4ccac2702b4c8219465cb4649d102b43678bb6d3",
@@ -1295,7 +1295,11 @@
         "path": "art-direction/character-registry/genesis-v1.json",
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
-      }
+      },
+      "dispatch": "868ceff0bf4e4fa2a7136fe46ba41edd",
+      "authorized_at": "2026-12-11T20:30:58+00:00",
+      "reserved_head": "44fdd55378305d52665477c00eb9b08d4bf23f97",
+      "proof": "966abf59d9af4be06456984fdfe56ff2a92eae6c84329d5d0e21c7bbcb73e5ab"
     }
   },
   "retired_zero_call_assignments": {
