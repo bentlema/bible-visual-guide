@@ -487,8 +487,10 @@
     "ishmael": {
       "id": "a0e1003c079a465182d67b18c71a41d4",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "b6c9f007247fdc19e73877888e5865fbc3a46eb3"
+      "state": "claimed",
+      "assigned_from": "b6c9f007247fdc19e73877888e5865fbc3a46eb3",
+      "run": "16c2949a-6ff8-832a-8b33-45cd1078b462",
+      "claimed_from": "66e896c9028a677ecaf7681d2a87f9c256ba0d9f"
     },
     "isaac": {
       "id": "292024177f944f61837bd318ad4d0155",
