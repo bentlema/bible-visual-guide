@@ -1064,7 +1064,7 @@
     "leah": {
       "id": "f949b45c75104754900ea87eb1f4d925",
       "worker": "000005",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "95d6cc458c2413072d343dc55ea8f59512e39a1b",
       "run": "b3c14f14-6468-832c-b532-8450fef0e5a7",
       "claimed_from": "a3b4602e9808351f0aed0bb228190cbf1bf7f024",
@@ -1080,7 +1080,11 @@
         "path": "art-direction/characters/leah/v1.json",
         "bytes": 624,
         "sha256": "3474bb37f19f6a55530f13c40d533e7202cafd04ff9996c78ef02054e10e214e"
-      }
+      },
+      "dispatch": "793cdb2f1945401e8502a0fc1f088476",
+      "authorized_at": "2026-12-11T16:37:57+00:00",
+      "reserved_head": "5bb8130bb7bccb00c9ce948ffdca7e710a969128",
+      "proof": "d0c3f50ecdbffc924bf815a5a0f6da361397dae0d68a339ce90fcd01fa60095c"
     }
   },
   "retired_zero_call_assignments": {
