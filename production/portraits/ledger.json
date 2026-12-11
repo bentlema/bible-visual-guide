@@ -164,6 +164,12 @@
       "authorized_at": "2026-12-11T06:17:40+00:00",
       "reserved_head": "3c5190c361c6be2f5bf9210ca9ad2ed5c616de0e",
       "proof": "4e97fcc3430e5b9e615db2d117c41307479031b934d5543a9b398ded8f5eebd8"
+    },
+    "abraham": {
+      "id": "09b7bbc7e81c4178a14af63bc4660588",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "9add25818f902e7cef83c4d79cbee74dbc9a5cba"
     }
   }
 }
