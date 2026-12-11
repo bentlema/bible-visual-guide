@@ -720,7 +720,7 @@
     "abimelech-abraham": {
       "id": "f8155dd8b97c4ef6803370b095c35d79",
       "worker": "000005",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "aed183c2ebd413c23ba2c60e87602aa89499b5ab",
       "run": "8b232249-3508-832e-a850-d53c99bc7f41",
       "claimed_from": "b359f99199f1ce21c20d9ceef359bf4f7108dde7",
@@ -736,7 +736,11 @@
         "path": "art-direction/character-registry/genesis-v1.json",
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
-      }
+      },
+      "dispatch": "4ce51e24500b4b888ea4532342b124b6",
+      "authorized_at": "2026-12-11T12:18:34+00:00",
+      "reserved_head": "54460f3fa88f35a44879d6c5eed46d7d0a3f170a",
+      "proof": "779d53e26beeaab92cccb4303fdd38eb942002b9953196f440006cc8b7999cd5"
     }
   },
   "retired_zero_call_assignments": {
