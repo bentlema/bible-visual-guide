@@ -1408,7 +1408,7 @@
     "jabal": {
       "id": "197b656211174c3f95c50edfa31e42f5",
       "worker": "000004",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "b353b855c7e500f4bffa1a7f33e8e8b952783fbd",
       "run": "19fc3faf-e894-8330-9013-09ff0f4272ff",
       "claimed_from": "d278404e8a9993c124069635e5ab5980b021a02f",
@@ -1428,7 +1428,25 @@
       "dispatch": "aa278d1a11bc4613983c556a085a679f",
       "authorized_at": "2026-12-11T23:49:17+00:00",
       "reserved_head": "abe60a8ad70e0afc0a619ba4bc2235cc63a02343",
-      "proof": "05b1fa6db1a595019040d9e3b736b2da1375bf7575519cfe84dbf65c57bd33e6"
+      "proof": "05b1fa6db1a595019040d9e3b736b2da1375bf7575519cfe84dbf65c57bd33e6",
+      "original": {
+        "path": "production/portraits/originals/jabal.png",
+        "sha256": "3b3ac6342eed40c15ee81fa60851d9b4770ccac1193baa2cf558f21a77ef8254",
+        "bytes": 3577704
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "3c9747791cb7b1b5e332c13b502589b076467af2",
+      "saved_at": "2026-12-11T23:53:51+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jabal-19fc3faf-e894-8330-9013-09ff0f4272ff.json",
+        "sha256": "a7f5e0545c5d96b66aa888fe6e8617e50c3a034a214695757de6b719414dcb5d",
+        "bytes": 2752
+      }
     }
   },
   "retired_zero_call_assignments": {
