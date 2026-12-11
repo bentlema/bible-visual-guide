@@ -1,0 +1,204 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "fb4d6e25-1580-832e-a348-d35138b0d6ca",
+  "review_started_at": "2026-12-11T06:09:51.415795Z",
+  "reviewed_at": "2026-12-11T06:13:10Z",
+  "image_generation_calls": 0,
+  "assignment": {
+    "commit": "b9819c168c79f1c60fe75e2932792541fbef1425",
+    "push_ci": 48725095999
+  },
+  "packet": {
+    "commit": "b4c32a1e586ae06fc387673c1bd796c999292abd",
+    "push_ci": 48724894546,
+    "source_commit": "eef0831fd10d81a0af3434e497bf2b32552b74e5",
+    "recipe_path": "production/portraits/keys/early-family-revisions/receipt.json",
+    "recipe_sha256": "6f448f3168d5d942dbd5752a1a8b806662e6257d834dd9fef8bae18f5acc2377",
+    "manifest_review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    },
+    "key": {
+      "path": "production/portraits/keys/early-family-revisions/key-001.png",
+      "sha256": "e71ea9efcd847ac33581b76581507a2fecf91da693ef6edeae345fb61110fd6d",
+      "bytes": 415182,
+      "width": 660,
+      "height": 430,
+      "pillow": "13.0.0",
+      "panel_boxes_xyxy": [
+        [
+          29,
+          3,
+          300,
+          365
+        ],
+        [
+          350,
+          3,
+          640,
+          365
+        ]
+      ],
+      "label_ink_boxes_xyxy": [
+        [
+          120,
+          372,
+          211,
+          410
+        ],
+        [
+          450,
+          372,
+          541,
+          410
+        ]
+      ],
+      "labels": [
+        [
+          "Seth",
+          "Genesis 4:25"
+        ],
+        [
+          "Enos",
+          "Genesis 4:26"
+        ]
+      ]
+    }
+  },
+  "checks": [
+    "Read and visually inspected both decoded original PNGs at native resolution and the actual composite. Compared Seth to the recovered Adam candidate.",
+    "Matched each profile, prompt, original and worker receipt against its pinned SHA-256 and byte count, the key source checkout and its worker publication commit. Compared saved worker receipts with the dispatch IDs, attempt IDs, prompt/profile pins and proof in the pre-save ledger. Matched the exact UTF-8 prompts and transparent_background=false against receipt parameters.",
+    "Matched both completed worker occurrences and terminal results to exact published originals, dimensions, hashes and CI. The native call counts and timings come from the worker results. Provider usage is unavailable.",
+    "Rebuilt the complete key directory byte-for-byte with the committed compositor and Pillow 13.0.0 from detached source commit eef0831fd10d81a0af3434e497bf2b32552b74e5. Used a read-only local publication guard for this historical checkout. Both key image rectangles are pixel-identical to independently resized full originals. The visible names and verse labels are below the image rectangles. The verse labels identify the people; both paintings depict proposed adult stages.",
+    "Verified the pinned KJV PCE checksum ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5 and read Genesis 4:25–26, 5:3–11 and Luke 3:38. Chronological anchors are separate from artistic apparent ages, facial appearance and costume."
+  ],
+  "individuals": [
+    {
+      "pins": {
+        "person_id": "seth",
+        "name": "Seth",
+        "reference": "Genesis 4:25",
+        "worker": "000004",
+        "scheduler_run": "04d6c9d0-4a68-8323-a3b6-46fe4873acfa",
+        "dispatch": "a7d1b706fe3045f389f1fd7aaceb80d4",
+        "profile": {
+          "path": "art-direction/characters/seth/v1.json",
+          "bytes": 3177,
+          "sha256": "ef9a453b44aeb5881a5fb2483c4b19dcf0af2d077f00a629c70b59786149e8c8"
+        },
+        "profile_pointer": "",
+        "profile_record_sha256": "c6d36052fdde56c45d3cf98fcb2bb04a1ecce19f3704d3eb73047b494919cd42",
+        "prompt": {
+          "path": "art-direction/character-priority/prompts/seth-revised-v1.txt",
+          "bytes": 1409,
+          "sha256": "b499593ab62a4159394bd148d4b7c4bf05672096ce9514ee1d6ab26486f1002e"
+        },
+        "original": {
+          "path": "production/portraits/originals/seth.png",
+          "sha256": "0b2af937bb29ad14acffaa94fe9902cd64e0dc0410f83c5061ba2f2b26d9b716",
+          "bytes": 3556340
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/seth-04d6c9d0-4a68-8323-a3b6-46fe4873acfa.json",
+          "sha256": "b73a98e4324e1173099b2c2b9858b7ac60711cd04728027f4e89c50a0af7e6a4",
+          "bytes": 2973
+        }
+      },
+      "original_commit": "b197f301c56071e5a9fec364370e72de98f204ec",
+      "original_push_ci": 48724495657,
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "decoded_rgb_sha256": "9d87896942950f287ede64c2089610a169dc5c6ff4aec1b3c15a15dba6abee93",
+      "attempt": "052bf856cc3a48168b468492f872e7ea",
+      "dispatch": "a7d1b706fe3045f389f1fd7aaceb80d4",
+      "native_calls_reported": 1,
+      "generation_interval_reported_seconds": 40.872,
+      "provider_usage": "unavailable",
+      "worker_terminal": {
+        "id": "04d6c9d0-4a68-8323-a3b6-46fe4873acfa",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-11T05:44:34Z",
+        "started_at": "2026-12-11T05:43:56.196451Z",
+        "completed_at": "2026-12-11T06:00:16.783187Z",
+        "result_created_at": "2026-12-11T06:00:16.441531Z",
+        "reported_commit_hash_and_dimensions_match": true
+      },
+      "decision": "ready_for_owner_review",
+      "observations": [
+        "Broad lower face and shoulders, heavy arched brows over brown almond-shaped eyes, broad straight nose, and dark chestnut waves swept back. Both eyes are visible in three-quarter view with a level gaze.",
+        "Full, soft-square beard with lighter strands at the chin partly hides the proposed cleft. Moss-green woven drape, tan tunic, and dappled green leaf washes fit the requested portrait. Pigment is rich and the fabric weave and hair show fine pen-like marks.",
+        "The recovered Adam comparison (art-direction/reference-recovery/early-family/rich-color/adam.png) shares the strong brow, broad nose and face shape. Seth reads younger through smoother brow and cheeks and a darker beard. Genesis 4:25–26 and 5:3–8 distinguish Adam and Eve’s son and Enos’s father. The age 105 at the birth of Enos and age 912 at death are chronological anchors."
+      ],
+      "owner_review_note": "Ready for Mark to judge the exact adult likeness. The cleft is not separately verifiable through the beard and is not needed to distinguish this likeness."
+    },
+    {
+      "pins": {
+        "person_id": "enos",
+        "name": "Enos",
+        "reference": "Genesis 4:26",
+        "worker": "000005",
+        "scheduler_run": "32a66d96-73bc-8327-b1a8-ce6928b71a4b",
+        "dispatch": "e59c914216134e21b9135b222691b37f",
+        "profile": {
+          "path": "art-direction/characters/enos/v1.json",
+          "bytes": 3145,
+          "sha256": "ffad08857a9a63df1a40f84e0d3e88e7f690a1bfad7e53871b3bee5ccfe64d11"
+        },
+        "profile_pointer": "",
+        "profile_record_sha256": "f2fb1e22b1b234e2593a6472ae11d93b546e92eaf65d12630d44acae6c0cc746",
+        "prompt": {
+          "path": "art-direction/character-priority/prompts/enos-revised-v1.txt",
+          "bytes": 1346,
+          "sha256": "36a6fdaa8beb39e84dfb6a2d213e99fac5ce91634fd677d99cde63a65c611540"
+        },
+        "original": {
+          "path": "production/portraits/originals/enos.png",
+          "sha256": "86466d1ebca7f8e7f17610441c29b7a76fb95bb5d78d9c4001e95959e1c25562",
+          "bytes": 3401718
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/enos-32a66d96-73bc-8327-b1a8-ce6928b71a4b.json",
+          "sha256": "eb1661611658c09c00415ee9675aaecd34d3eeed8d14eaadf7ff5aa28e6ee1b9",
+          "bytes": 2910
+        }
+      },
+      "original_commit": "eef0831fd10d81a0af3434e497bf2b32552b74e5",
+      "original_push_ci": 48724689729,
+      "image": {
+        "mime_type": "image/png",
+        "width": 1123,
+        "height": 1400
+      },
+      "decoded_rgb_sha256": "e76c33755c65cfd3854eb65a38e2b906e39a9157987be945974abb5a5cdd189d",
+      "attempt": "abfe5efcaf4043eaaebc6bd7207c25c0",
+      "dispatch": "e59c914216134e21b9135b222691b37f",
+      "native_calls_reported": 1,
+      "generation_interval_reported_seconds": 22.014,
+      "provider_usage": "unavailable",
+      "worker_terminal": {
+        "id": "32a66d96-73bc-8327-b1a8-ce6928b71a4b",
+        "recorded_status": "completed",
+        "scheduled_for": "2026-12-11T05:47:02Z",
+        "started_at": "2026-12-11T05:46:24.291621Z",
+        "completed_at": "2026-12-11T06:01:52.938538Z",
+        "result_created_at": "2026-12-11T06:01:52.707013Z",
+        "reported_commit_hash_and_dimensions_match": true
+      },
+      "decision": "ready_for_owner_review",
+      "observations": [
+        "High exposed forehead, side-swept chestnut waves, deep-set brown eyes, defined cheekbones, and a relatively long face tapering into a visible jaw and chin. Both eyes are visible in three-quarter view with a slightly lifted gaze.",
+        "Light stubble along the cheeks and jaw, cream woven tunic, and an indigo drape on one shoulder. Violet and peach washes register as sky and distance, without a halo or depicted worship.",
+        "An adult son reads as younger than Seth through the smoother face, longer taper, narrower neck, and reduced beard mass. Shared eye and brow shapes and warm complexion support kinship. Genesis 4:26 and 5:6–11 and Luke 3:38 identify the intended Enos. Cainan appears only in the identity and stage context. Genesis 4:26 describes men collectively calling upon the LORD."
+      ],
+      "owner_review_note": "The image follows the revised prompt and documented direction from the earlier comparison sheets with light stubble. The pinned v1 written profile calls for a medium-length tapered beard. Mark should explicitly decide whether the light-stubble look is the continuity reference for this adult stage. If chosen, reconcile the versioned text before canonical use while preserving the historical v1 pin."
+    }
+  ],
+  "scope": "Editorial candidate readiness only. Mark’s individual likeness decisions remain pending."
+}
