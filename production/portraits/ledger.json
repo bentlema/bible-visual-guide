@@ -323,8 +323,10 @@
     "bera": {
       "id": "52a2735551424cf4a14424d8154d9195",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "2bbd53f8fd251748c22c7d8f085221b297ec9ab9"
+      "state": "claimed",
+      "assigned_from": "2bbd53f8fd251748c22c7d8f085221b297ec9ab9",
+      "run": "315f99c3-b350-8326-a9ed-89cd71da0195",
+      "claimed_from": "b5d330f09f75df91a9cd500041b3494ac31e8b8a"
     }
   },
   "retired_zero_call_assignments": {
