@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "batch": "nimrod-terah",
+  "source_commit": "342eb5e74a342cc3a873c4024fbf5867926ff725",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "e233e38a686ad9ae97e06e768deb6c27b9229e016e54d7f3b7361ee814a1dd14",
+    "bytes": 7876
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "cb93272b90e1cdab3167a20e39b207bf644037f80e41fb41bcabdc49e607750a",
+      "bytes": 394664,
+      "members": [
+        {
+          "person_id": "nimrod",
+          "name": "Nimrod",
+          "reference": "Genesis 10:8",
+          "worker": "000004",
+          "scheduler_run": "0c19f922-1bd0-832c-be2e-606b6f530b3f",
+          "dispatch": "641a725268ff4714afd8c775bedc48eb",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/nimrod/profile_v1",
+          "profile_record_sha256": "601b62bf83fac24101f02c835d9b9d92641c1ba4a65a8a1b6c52d6e267b543bb",
+          "prompt": {
+            "path": "production/portraits/prompts/nimrod-v1.txt",
+            "bytes": 1311,
+            "sha256": "f940f312d3f18193bc7fcedf13c10d8212202fcd354fc13d5993a64928bfa5f8"
+          },
+          "original": {
+            "path": "production/portraits/originals/nimrod.png",
+            "sha256": "a415a08567e43cd2301bf04e79386308d11c87942e4c49ecf480f09fb3428a89",
+            "bytes": 3449931
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/nimrod-0c19f922-1bd0-832c-be2e-606b6f530b3f.json",
+            "sha256": "785cf8868cfd417f619d03995b86524b445fd039a185616e514cee24da21d597",
+            "bytes": 2874
+          }
+        },
+        {
+          "person_id": "terah",
+          "name": "Terah",
+          "reference": "Genesis 11:24",
+          "worker": "000005",
+          "scheduler_run": "d4919ca6-31e0-8326-9693-853623403be6",
+          "dispatch": "73722c7c367243e083cf14c1fbeab8b4",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/terah/profile_v1",
+          "profile_record_sha256": "27dd6dc4a21d5e7e5e6abe88cb40ee5fa0c23f409066e30036e362de4cb8bd6c",
+          "prompt": {
+            "path": "production/portraits/prompts/terah-v1.txt",
+            "bytes": 1219,
+            "sha256": "b21da4a9aa2090028a6a80486e0e3805eef678491ee0deb875763807f682f88a"
+          },
+          "original": {
+            "path": "production/portraits/originals/terah.png",
+            "sha256": "3960c1b17d627dfc66e3f4fd6d44b2ffaa62c3060c0b3eb04919ef207c77f5dd",
+            "bytes": 3626431
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/terah-d4919ca6-31e0-8326-9693-853623403be6.json",
+            "sha256": "df2983ca26619cfde566c422ff59e6797178fd2318b9f362150ef1df5298acdb",
+            "bytes": 2779
+          }
+        }
+      ]
+    }
+  ]
+}
