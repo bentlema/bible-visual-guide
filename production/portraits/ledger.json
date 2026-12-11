@@ -1103,6 +1103,12 @@
         "sha256": "18eec1da624a816f4c0926f0f57f7dbf8784751d51c998885219674317b8bd23",
         "bytes": 2558
       }
+    },
+    "rachel": {
+      "id": "0cf393819bb84f3092f26284b005a6bc",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "0d4e8564ca0c423f2388992e036e503a18b5e0ba"
     }
   },
   "retired_zero_call_assignments": {
