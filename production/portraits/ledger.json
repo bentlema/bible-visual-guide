@@ -720,8 +720,10 @@
     "abimelech-abraham": {
       "id": "f8155dd8b97c4ef6803370b095c35d79",
       "worker": "000005",
-      "state": "assigned",
-      "assigned_from": "aed183c2ebd413c23ba2c60e87602aa89499b5ab"
+      "state": "claimed",
+      "assigned_from": "aed183c2ebd413c23ba2c60e87602aa89499b5ab",
+      "run": "8b232249-3508-832e-a850-d53c99bc7f41",
+      "claimed_from": "b359f99199f1ce21c20d9ceef359bf4f7108dde7"
     }
   },
   "retired_zero_call_assignments": {
