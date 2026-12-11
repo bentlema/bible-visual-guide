@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "56abfec9-e45c-8333-a02b-8f65eaa0c40e",
+  "decision": "changes_requested",
+  "candidate_commit": "a1dd3aa2fb0903631081a9c5b615b1dd17d17d12",
+  "candidate_push_ci": {
+    "run_id": 48718218652,
+    "conclusion": "success"
+  },
+  "publication_base": "35f23306e30481a87116416bbc2e8dd17e32b728",
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "bytes": 333292,
+    "sha256": "ac1bebe9d2c2d6690aadc6b963146fc72aea3bac0298d34161ae3b81c67cb85f"
+  },
+  "adapter": {
+    "path": "scripts/portrait_queue.py",
+    "bytes": 14392,
+    "sha256": "7077882313dae74ef2fcebf808a76f324cf67f7b6e187d0e90dd35b437737923"
+  },
+  "queue_helpers": {
+    "path": "scripts/queue.py",
+    "bytes": 126478,
+    "sha256": "9c5a51be7bdaf46f14de1276215ebf45cf2dca0c50bf9d3937893f89d6b3d030"
+  },
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "findings": [
+    {
+      "id": "PORTRAIT-18-01",
+      "scope": "Shared worker adapter, all portrait dispatches",
+      "evidence": "scripts/portrait_queue.py record uses scripts/queue.py image_info before and after copying. The helper checks PNG chunk CRCs and JPEG framing and reads dimensions without decoding pixels. In a temporary worker fixture, after claim, reserve, authorize and single-use verification, record accepted a PNG with valid chunk CRCs and an undecodable IDAT stream, set the row to saved, and wrote a receipt. Pillow load rejected the same bytes.",
+      "required_change": "Require a full pixel decode of accepted original formats before a worker marks an attempt saved. Test a structurally framed but undecodable PNG and JPEG and confirm no saved state or receipt is published. Preserve the returned original bytes and reconcile unreadable returns under the existing dispatch without a retry."
+    },
+    {
+      "id": "PORTRAIT-18-02",
+      "scope": "Fourteen Genesis manifest rows in seven pairs",
+      "affected_pairs": [
+        [
+          "lamech-son-of-methusael",
+          "jimnah"
+        ],
+        [
+          "riphath",
+          "job-son-of-issachar"
+        ],
+        [
+          "huz",
+          "benjamin"
+        ],
+        [
+          "bethuel",
+          "becher"
+        ],
+        [
+          "hadar-son-of-ishmael",
+          "guni"
+        ],
+        [
+          "mehetabel",
+          "jahleel"
+        ],
+        [
+          "josephs-steward",
+          "zohar-son-of-simeon"
+        ]
+      ],
+      "evidence": "Each pair repeats all four face, eyes, nose and hair values in profile_v1 verbatim, and those values propagate into both exact prompts. Distinct file hashes and differences in tunic, skin tone or build do not differentiate facial structure. For example, Huz and Benjamin receive the same face, eye and brow shapes, nose bridge and tip, hair texture and hairline despite belonging to separate households and generations.",
+      "required_change": "Give each pair distinguishable structural facial cues. Preserve stable identity, textual evidence and stage. Regenerate the affected exact prompts, individual profile pins and manifest. The remaining 357 candidate rows need no design changes for this finding. A repair to the shared Genesis registry changes its file fingerprint, so recalculate dependent pins even for unchanged profile records."
+    },
+    {
+      "id": "PORTRAIT-18-03",
+      "scope": "Two named-by-role omissions from the finite allowlist",
+      "affected_ids": [
+        "rachels-midwife",
+        "tamars-midwife"
+      ],
+      "evidence": "Genesis 35:16-19 and 38:27-30 independently individuate the midwives by attendant, action and event. Rachel’s midwife speaks to Rachel on the way to Ephrath. Tamar’s midwife ties the scarlet thread and speaks at the twins’ birth. Both have individualized proposed profiles, but the compiler excludes them as individual_with_open_identification. Neither row supplies a competing identity or a prior output that explains the holds. This differs from the specifically attested same-name and same-role overlaps documented elsewhere.",
+      "required_change": "Use the stable role-and-event IDs as eligible candidates, or document specific textual or recovery evidence for a hold on either row. Keep names and historical appearance unspecified by Scripture. Update the exclusions and finite manifest count after that reconciliation."
+    }
+  ],
+  "verification": {
+    "roster": "Walked both chapter audits against the checksum-verified PCE. Verified 50 Genesis chapters and 1,533 verses, 40 Exodus chapters and 1,213 verses, all 498 Genesis evidence quotations and all 159 Exodus anchors. Checked 29 shared IDs and their pointers, including Phallu/Pallu and Shaul’s mother. Verified separate Enochs, Lamechs, Hezrons and the four royal contexts. Confirmed Zarah/Zerah, Sarai/Sarah, Abram/Abraham, Jacob/Israel, Benoni/Benjamin and Zaphnathpaaneah as alternate names where documented. Kept the Isaac-era Abimelech and Phichol, second Hur, and other supported possible equivalences out of duplicate allocation. Jethro/Reuel is provisional. Collective roles and theological figures supply no additional human portrait jobs.",
+    "manifest": "Independently derived the candidate set from 421 distinct registry records under the current classifications. The recorded split is 371 manifest candidates (319 Genesis and 52 Exodus), 50 exclusions and 29 cross-book links. The manifest currently has 369 first requests and two revisions, with 14 recovered individuals excluded. Recomputed all five source fingerprints, all 371 profile-file, individual-record and exact-prompt hashes and all 371 Scripture locators. The checked-in compiler reproduced every generated file and exact prompt byte. Confirmed no prior portrait worker ledger, assignment, original or receipt on the reviewed main history. Existing first-pass generic images and sheet tiles supplied no basis for further first-attempt or revision calls.",
+    "recovery": "Loaded and decoded all 32 preserved PNGs, and matched every length, dimension and SHA-256 against the recovery record. Matched all 16 versioned early-family/Flood profiles and 16 historical draft prompt files to the pinned source commits. The draft hashes document proposals; original historical native request bytes and provider usage are unavailable. The six generic earlier images remain unbound, and early files 4(2) and 6(2) remain recovery gaps. Existing assets and the eight Flood-era decisions retain their recorded hashes.",
+    "visible_observations": "Opened both deterministic keys and both earlier illustrative sheets. The early-family key shows Adam with greying beard and russet wrap, Cain with cultivated ground and hoe, Abel with crook and sheep, Cain’s wife beside the loom, and young Enoch before construction. Noah’s banded tan headcloth and conspicuous white beard, Ham’s close curls and square beard, and Japheth’s loose longer waves read independently of their wraps. Caption text sits outside each actual original panel. The illustrative ancestor sheet’s Enoch founder and Enos worship captions are artistic-sheet artifacts and must not be reused as Scripture claims.",
+    "revisions": [
+      {
+        "person_id": "seth",
+        "assessment": "Eligible requested missing revised standalone. The two sheets agree on swept dark hair, a broad bearded face and green mantle. The proposal keeps Adam-like structure while using fuller cheeks and a darker softly squared beard. This distinguishes adult Seth from the older Adam and omits sheep and staff. Genesis 5:6 anchors Enos’s birth at Seth’s age 105. Apparent age is a design choice.",
+        "prompt": {
+          "path": "art-direction/character-priority/prompts/seth-revised-v1.txt",
+          "bytes": 1409,
+          "sha256": "b499593ab62a4159394bd148d4b7c4bf05672096ce9514ee1d6ab26486f1002e"
+        }
+      },
+      {
+        "person_id": "enos",
+        "assessment": "Eligible requested missing revised standalone. Both sheets show a narrow jaw and little facial hair. The proposed chestnut side part, narrower chin and light stubble distinguish him from Seth, with the cream and indigo colors drawn from the two sheets. Stubble explicitly varies the historical v1 medium beard for this proposal. Genesis 5:9 anchors Cainan’s birth at Enos’s age 90, and the prompt assigns him no solitary founding act of worship.",
+        "prompt": {
+          "path": "art-direction/character-priority/prompts/enos-revised-v1.txt",
+          "bytes": 1346,
+          "sha256": "36a6fdaa8beb39e84dfb6a2d213e99fac5ce91634fd677d99cde63a65c611540"
+        }
+      }
+    ],
+    "keys": [
+      {
+        "path": "art-direction/reference-recovery/noah-household-key.png",
+        "bytes": 1707912,
+        "sha256": "b49f068ae09274aa1518b7a2581d3464006d5570e0808de7f0bd69e5acd910d2"
+      },
+      {
+        "path": "art-direction/reference-recovery/early-family-six-key.png",
+        "bytes": 1314152,
+        "sha256": "da0993009433818bdb674f6781df0037212cc3765e36bffe91e9688dfc68ee1e"
+      }
+    ],
+    "key_test": "Rebuilt both keys in an empty temporary directory using Pillow 13.0.0. Both matched the published bytes. An independent crop comparison matched all 14 panels pixel-for-pixel to their proportionally resized full original.",
+    "adapter_tests": "All 51 pinned-candidate tests passed locally, along with narrative queue validation, offline gallery check and preserved collection verification. Checked out complete history and inspected the publication guard and the separate ledger paths. Isolated transaction tests exercised task/run ownership, unpublished-head rejection, one reservation and one proof consumption, save only after proof consumption, duplicate and previously published blob rejection, changed narrative hold, exact prompt and immutable inputs. Additional checks blocked a peer when reported remaining capacity covered only its outstanding reservation, blocked known daily ceiling overruns, and required verified outside usage for absolute ceilings. Actual account capacity was not available during this zero-call review. See PORTRAIT-18-01 for the original decoding failure.",
+    "isolation": "Narrative queue remains disabled with test03_dispatch_retired. At the reviewed snapshot it retained 14 booked reservations and four remaining total in its own accounting. Queue and prior acceptance receipt are byte-identical to the accepted checkpoint. The newer main commits through the publication base add handoff notes and a worker-key utility, and do not change the reviewed inputs or narrative state.",
+    "prior_terminal": {
+      "run": "2e506d85-9be0-8324-a859-41d41e247147",
+      "result": "Accepted VBG-000018",
+      "receipt": {
+        "path": "production/reviews/genesis-008-v020-v022.md",
+        "bytes": 2432,
+        "sha256": "933fd91803d146cc0b20c4d45631c056d2311c4d88c0abe5c87dec6d087117e8"
+      }
+    }
+  },
+  "disposition": "Hold activation of this exact manifest and adapter. Seth and Enos remain the first two eligible revised standalone portraits once the shared adapter is corrected and the corrected release is reviewed. The two revisions need no intermediate owner signoff on the candidate design. Unaffected text and registry work remains eligible for correction and preparation. Exact owner likeness decisions remain with Mark. No native image calls, worker assignments, queue changes, scheduling changes or narrative release were made."
+}
