@@ -35,7 +35,7 @@ def migrate(legacy, manifest):
     require(set(legacy["assignments"]) <= set(ids), "Legacy assignment outside manifest")
     allowed = {"saved", "spent-no-original", "dispatched", "assigned", "claimed", "reserved"}
     require(all(row["state"] in allowed for row in legacy["assignments"].values()), "Unknown legacy state")
-    return {"schema_version": 2, "revision": 0, "legacy": copy.deepcopy(legacy),
+    return {"schema_version": 2, "revision": 0, "last_at": None, "legacy": copy.deepcopy(legacy),
             "eligible": ids, "jobs": {}, "occurrences": [], "activation": False}
 
 
@@ -45,17 +45,20 @@ def historical_ids(legacy, key):
     return {row[key] for row in rows if key in row}
 
 
-def transaction(state, expected_revision):
+def transaction(state, expected_revision, now):
     require(state["schema_version"] == 2 and state["activation"] is False, "Prototype only")
     require(state["revision"] == expected_revision, "Stale revision")
+    require(type(now) is int and (state["last_at"] is None or now >= state["last_at"]),
+            "Invalid or regressing queue clock")
     result = copy.deepcopy(state)
+    result["last_at"] = now
     result["revision"] += 1
     return result
 
 
 def claim(state, expected_revision, worker, occurrence, token, *, limit, now, ttl):
     """Claim next identity, once per occurrence. Token must be invocation-private."""
-    s = transaction(state, expected_revision)
+    s = transaction(state, expected_revision, now)
     require(worker in {"000004", "000005"}, "Unknown worker")
     require(isinstance(occurrence, str) and occurrence, "Missing occurrence")
     require(occurrence not in s["occurrences"] and
@@ -84,7 +87,7 @@ def claim(state, expected_revision, worker, occurrence, token, *, limit, now, tt
 
 
 def advance(state, expected_revision, person, token, action, *, now, dispatch=None):
-    s = transaction(state, expected_revision)
+    s = transaction(state, expected_revision, now)
     row = s["jobs"].get(person)
     require(row is not None and hmac.compare_digest(row["fence"], digest(token)), "Wrong invocation fence")
     require(type(now) is int and now >= row["last_at"], "Invalid or regressing clock")
@@ -108,7 +111,7 @@ def advance(state, expected_revision, person, token, action, *, now, dispatch=No
 
 def prepare_record(state, expected_revision, person, token, *, now, dispatch):
     """Check late-result ownership; the artifact validator alone may set saved."""
-    s = transaction(state, expected_revision)
+    s = transaction(state, expected_revision, now)
     row = s["jobs"][person]
     require(hmac.compare_digest(row["fence"], digest(token)), "Wrong invocation fence")
     require(type(now) is int and now >= row["last_at"], "Invalid or regressing clock")
@@ -121,7 +124,7 @@ def prepare_record(state, expected_revision, person, token, *, now, dispatch):
 
 def quarantine(state, expected_revision, person, *, now):
     """Never recycle an uncertain person or erase a possible charge."""
-    s = transaction(state, expected_revision)
+    s = transaction(state, expected_revision, now)
     row = s["jobs"].get(person)
     require(row is not None and type(now) is int and now >= row["expires"], "Lease not expired")
     require(row["state"] in {"claimed", "reserved", "dispatched", "consumed"}, "Not active")

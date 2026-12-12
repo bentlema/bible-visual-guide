@@ -1,6 +1,7 @@
 """Draft-only v2 adapter for a local bare fixture repository. No native tool entry."""
 import hashlib
 import json
+import os
 from datetime import datetime
 from pathlib import Path
 import subprocess
@@ -31,6 +32,63 @@ def reviewed(queue, state):
                   and review["adapter"] == queue.pin("scripts/portrait_queue.py")
                   and review["queue_helpers"] == queue.pin("scripts/queue.py"), "Reviewed inputs changed")
     return people
+
+
+def verify_history(queue, legacy, people):
+    def pinned(pin):
+        fence.require(queue.pin(pin["path"]) == pin, "Historical evidence pin changed")
+        return q.strict_json(queue.file(pin["path"]))
+
+    def incident_review(item, key, decision):
+        incident = pinned(item["incident"])
+        review = pinned(item[key])
+        fence.require(review["incident"] == item["incident"] and review["reviewer"] == "000006"
+                      and UUID.fullmatch(review["scheduler_run"]) and review["decision"] == decision,
+                      "Historical incident review mismatch")
+        return incident, review
+
+    def row_digest(row):
+        canonical = json.dumps(row, sort_keys=True, separators=(",", ":")).encode()
+        return hashlib.sha256(canonical).hexdigest()
+
+    for person, row in legacy["assignments"].items():
+        if row["state"] == "saved":
+            verified_member(queue, person, people, legacy["assignments"])
+            verify_decodable_original(queue.file(row["original"]["path"]).read_bytes(), row["image"])
+        elif row["state"] == "spent-no-original":
+            incident, review = incident_review(row, "independent_review", "ready-spent-no-retry")
+            terminal = row["terminal_dispatch"]
+            fence.require(incident["person_id"] == person and incident["call_count"] == 1
+                          and incident["assignment"] == row["id"] == terminal["id"]
+                          and incident["run"] == row["run"] == terminal["run"]
+                          and review["dispatch"] == incident["dispatch"] == row["dispatch"] == terminal["dispatch"]
+                          and row_digest(terminal) == incident["row_sha256"] == review["dispatch_row_sha256"],
+                          "Spent dispatch evidence mismatch")
+        for key in ("profile", "prompt"):
+            if key in row:
+                fence.require(row[key] == people[person][key], "Historical assignment inputs changed")
+
+    for identity, item in legacy.get("retired_zero_call_assignments", {}).items():
+        incident, review = incident_review(item, "review", "ready-zero-call-recovery")
+        row = item["assignment"]
+        obs = review["observations"]
+        fence.require(identity == row["id"] == obs["assignment"] and row["dispatch"] == obs["dispatch"]
+                      and row["run"] == obs["terminal_occurrence"] == incident["last_run"]["id"]
+                      and obs["worker_reported_native_calls"] == 0
+                      and row_digest(row) == obs["dispatch_row_sha256_canonical_json"]
+                      and all(row[key] == people[item["person_id"]][key] for key in ("profile", "prompt")),
+                      "Retired dispatch evidence mismatch")
+
+
+# Local fixture administrator provisions this hook after creating the initial ref.
+# Direct filesystem/config writes by an administrator are outside the fixture trust boundary.
+REF_HOOK = """#!/bin/sh
+[ "$1" = prepared ] || exit 0
+while read -r old new ref; do
+    [ "$ref" = refs/heads/portrait-fixture ] || continue
+    git merge-base --is-ancestor "$old" "$new" || exit 1
+done
+"""
 
 
 def day(epoch):
@@ -74,6 +132,10 @@ class FixtureStore:
         self.clock = clock
 
     def head(self):
+        hook = Path(git(self.bare, "rev-parse", "--path-format=absolute", "--git-path",
+                        "hooks/reference-transaction"))
+        fence.require(hook.is_file() and os.access(hook, os.X_OK) and hook.read_bytes() == REF_HOOK.encode(),
+                      "Missing verified forward-only fixture hook")
         return git(self.bare, "rev-parse", REF)
 
     def publish(self, expected, change):
@@ -101,8 +163,15 @@ class FixtureStore:
 
     def migrate(self, expected):
         def change(queue, legacy):
-            reviewed(queue, legacy)
+            people = reviewed(queue, legacy)
+            verify_history(queue, legacy, people)
             state = fence.migrate(legacy, q.strict_json(queue.file(MANIFEST)))
+            now = int(self.clock())
+            for row in legacy["assignments"].values():
+                for key in ("reserved_at", "authorized_at", "saved_at"):
+                    if key in row:
+                        fence.require(q.parse_time(row[key]).timestamp() <= now, "Clock predates legacy evidence")
+            state["last_at"] = now
             state["source"] = {"head": expected, "ledger": queue.pin(LEDGER)}
             return state, []
         return self.publish(expected, change)
@@ -112,11 +181,13 @@ class FixtureStore:
         winner = self.transition(expected, "consume", worker, occurrence, token, person=person, dispatch=dispatch)
         state = json.loads(git(self.bare, "show", winner + ":" + str(LEDGER)))
         row = state["jobs"][person]
+        limits = self.capacity()
+        fence.require(self.head() == winner, "Stale consumption readback")
         now = int(self.clock())
         fence.require(row["last_at"] <= now < row["expires"], "Lease expired before fixture entry")
         fence.require(day(row["last_at"]) == day(now), "Service day changed before fixture entry")
-        check_capacity(state, now, self.capacity(), person)
-        fence.require(self.head() == winner, "Stale consumption readback")
+        check_capacity(state, now, limits, person)
+        fence.require(int(self.clock()) == now, "Capacity expired before fixture entry")
         return fake_call(row["parameters"])
 
     def transition(self, expected, action, worker, occurrence, token, *, person=None,

@@ -26,6 +26,9 @@ class StoreTests(unittest.TestCase):
         store.git(self.f.root, "-c", "user.name=Fixture", "-c", "user.email=f@example.invalid",
                   "commit", "-qm", "Reviewed fixture")
         store.git(self.f.tmp, "clone", "-q", "--bare", self.f.root, self.bare)
+        self.hook = self.bare / "hooks/reference-transaction"
+        self.hook.write_text(store.REF_HOOK)
+        self.hook.chmod(0o755)
         self.now = 1797058799
         self.cap = dict(total=1, daily=1, per_run=1, outside_total=0, outside_today=0, remaining=1)
         self.store = store.FixtureStore(self.bare, lambda: dict(self.cap, available=True, observed_at=self.now),
@@ -174,11 +177,11 @@ class StoreTests(unittest.TestCase):
         state["legacy"]["retired_zero_call_assignments"] = {
             "archived": {"person_id": "sarah", "assignment": {"run": "historic", "dispatch": "old"}}}
         with self.assertRaisesRegex(store.fence.FenceError, "Occurrence"):
-            store.fence.claim(state, 0, "000004", "historic", self.token, now=0, ttl=10, limit=1)
-        state, p = store.fence.claim(state, 0, "000004", "fresh", self.token, now=0, ttl=10, limit=1)
-        state = store.fence.advance(state, 1, p, self.token, "reserve", now=0)
+            store.fence.claim(state, 0, "000004", "historic", self.token, now=self.now, ttl=10, limit=1)
+        state, p = store.fence.claim(state, 0, "000004", "fresh", self.token, now=self.now, ttl=10, limit=1)
+        state = store.fence.advance(state, 1, p, self.token, "reserve", now=self.now)
         with self.assertRaisesRegex(store.fence.FenceError, "Dispatch reused"):
-            store.fence.advance(state, 2, p, self.token, "authorize", now=0, dispatch="old")
+            store.fence.advance(state, 2, p, self.token, "authorize", now=self.now, dispatch="old")
         state["jobs"][p].update(state="saved", charge_times=[self.now])
         for seconds, total, daily, allowed in [(0, 1, 2, False), (0, 2, 1, False), (1, 2, 1, True)]:
             now = self.now + seconds
@@ -200,7 +203,7 @@ class StoreTests(unittest.TestCase):
 
         with patch.object(store, "git", rewind), self.assertRaises(subprocess.CalledProcessError):
             self.move("claim")
-        self.assertEqual(self.store.head(), self.source)
+        self.assertEqual(self.store.head(), expected)
 
     def test_ambiguous_fixture_call_cannot_be_repeated(self):
         self.store.migrate(self.source)
@@ -230,3 +233,121 @@ class StoreTests(unittest.TestCase):
             "sha256": store.hashlib.sha256(data).hexdigest()}}}}, "jobs": {}}
         with self.assertRaisesRegex(store.fence.FenceError, "Duplicate recorded original"):
             store.record(self.f.ledger, state, {}, "seth", self.token, "dispatch", source, self.now)
+
+    def publish_source(self):
+        store.git(self.f.root, "add", ".")
+        store.git(self.f.root, "-c", "user.name=Fixture", "-c", "user.email=f@example.invalid",
+                  "commit", "-qm", "Historical fixture")
+        store.git(self.f.root, "push", "-q", self.bare, "HEAD:" + store.REF)
+        return self.store.head()
+
+    def test_daily_one_across_occurrences_and_clock_rollback(self):
+        path = "production/portraits/prompts/enos.txt"
+        self.f.put(path, b"Paint Enos.")
+        self.f.manifest["entries"].append(dict(self.f.row, person_id="enos", name="Enos",
+                                               prompt=self.f.ledger.pin(path)))
+        self.f.manifest["total"] = 2
+        self.f.put(store.MANIFEST, self.f.manifest)
+        self.f.review["manifest"] = self.f.ledger.pin(store.MANIFEST)
+        self.f.put(store.REVIEW, self.f.review)
+        legacy = self.state()
+        legacy.update(manifest=self.f.ledger.pin(store.MANIFEST), review=self.f.ledger.pin(store.REVIEW))
+        self.f.put(store.LEDGER, legacy)
+        self.cap.update(total=2, remaining=2)
+        self.store.migrate(self.publish_source())
+        self.now += 1  # Boise midnight
+        for action in ("claim", "reserve", "authorize"):
+            self.move(action)
+        calls = []
+        self.store.consume_for_fixture(self.store.head(), "000004", self.f.run_id, self.token,
+                                       "seth", "dispatch", calls.append)
+        source = self.f.tmp / "returned"
+        source.write_bytes(fixture.png())
+        self.move("record", original=source)
+        head = self.store.head()
+        for offset, error in [(-1, "regressing queue clock"), (0, "Insufficient capacity")]:
+            with self.subTest(offset=offset), patch.object(self.store, "clock", return_value=self.now + offset):
+                with patch.object(self.store, "capacity", return_value=dict(
+                        self.cap, available=True, observed_at=self.now + offset)):
+                    with self.assertRaisesRegex(store.fence.FenceError, error):
+                        self.store.transition(head, "claim", "000005", self.f.review["scheduler_run"],
+                                              store.fence.new_token())
+            self.assertEqual(head, self.store.head())
+        self.assertEqual(len(calls), 1)
+
+    def test_blocking_dependency_at_entry(self):
+        for dependency in ("capacity", "head"):
+            for seconds in (1, 300):
+                with self.subTest(dependency=dependency, seconds=seconds):
+                    test = StoreTests()
+                    self.addCleanup(test.doCleanups)
+                    test.setUp()
+                    test.store.migrate(test.source)
+                    for action in ("claim", "reserve", "authorize"):
+                        test.move(action)
+                    expected = test.store.head()
+                    original = getattr(test.store, dependency)
+                    final_read = False
+                    show = store.git
+
+                    def observe(root, *args):
+                        nonlocal final_read
+                        result = show(root, *args)
+                        if args[0] == "show":
+                            final_read = True
+                        return result
+
+                    def delayed():
+                        result = original()
+                        if final_read:
+                            test.now += seconds
+                        return result
+
+                    with patch.object(test.store, dependency, delayed), patch.object(store, "git", observe):
+                        with self.assertRaises(store.fence.FenceError):
+                            test.store.consume_for_fixture(expected, "000004", test.f.run_id, test.token,
+                                                           "seth", "dispatch", lambda _: self.fail("late entry"))
+                    self.assertEqual(test.state()["jobs"]["seth"]["state"], "consumed")
+
+    def test_migration_requires_historical_receipt(self):
+        self.f.assignment = self.f.ledger.assign("seth", "000004")["id"]
+        self.f.op("claim")
+        self.f.op("begin")
+        dispatch = self.f.op("authorize")["dispatch"]
+        self.f.op("verify-dispatch", dispatch=dispatch)
+        original = self.f.tmp / "staged" / "result"
+        original.write_bytes(fixture.png())
+        row = self.f.op("record", dispatch=dispatch, original=original)
+        self.f.ledger.file(row["receipt"]["path"]).unlink()
+        expected = self.publish_source()
+        with self.assertRaises((OSError, store.q.QueueError)):
+            self.store.migrate(expected)
+        self.assertEqual(expected, self.store.head())
+
+    def test_ref_protection_and_consumption_survive_replay(self):
+        self.hook.chmod(0o644)
+        with self.assertRaisesRegex(store.fence.FenceError, "forward-only"):
+            self.store.migrate(self.source)
+        self.hook.chmod(0o755)
+        self.store.migrate(self.source)
+        for action in ("claim", "reserve", "authorize"):
+            self.move(action)
+        auth = self.store.head()
+        calls = []
+        self.store.consume_for_fixture(auth, "000004", self.f.run_id, self.token, "seth", "dispatch", calls.append)
+        spent = self.store.head()
+        for args in [(store.REF, auth, spent), ("-d", store.REF, spent)]:
+            with self.assertRaises(subprocess.CalledProcessError):
+                store.git(self.bare, "update-ref", *args)
+        with self.assertRaises(store.fence.FenceError):
+            self.store.consume_for_fixture(auth, "000004", self.f.run_id, self.token,
+                                           "seth", "dispatch", calls.append)
+        self.assertEqual(self.store.head(), spent)
+        self.assertEqual(len(calls), 1)
+
+
+class HistoricalPreflightTests(unittest.TestCase):
+    def test_repository_v1_evidence(self):
+        queue = store.PortraitQueue(Path(__file__).resolve().parents[1])
+        legacy = store.q.strict_json(queue.file(store.LEDGER))
+        store.verify_history(queue, legacy, store.reviewed(queue, legacy))

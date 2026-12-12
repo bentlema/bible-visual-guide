@@ -21,10 +21,10 @@ class FenceTests(unittest.TestCase):
         self.s = f.migrate(self.legacy, self.manifest)
         self.a, self.b = f.new_token(), f.new_token()
 
-    def claim(self, state=None, token=None, occurrence="run", limit=3):
+    def claim(self, state=None, token=None, occurrence="run", limit=3, now=10):
         s = self.s if state is None else state
         return f.claim(s, s["revision"], "000005", occurrence, token or self.a,
-                       limit=limit, now=10, ttl=10)
+                       limit=limit, now=now, ttl=10)
 
     def step(self, s, person, action, token=None, **kw):
         return f.advance(s, s["revision"], person, token or self.a, action, now=11, **kw)
@@ -67,8 +67,8 @@ class FenceTests(unittest.TestCase):
         s = self.step(s, p, "consume", dispatch="new")
         s = f.quarantine(s, s["revision"], p, now=20)
         with self.assertRaises(f.FenceError):
-            self.claim(s, token=self.b, occurrence="run2", limit=2)
-        s, next_person = self.claim(s, token=self.b, occurrence="run2", limit=3)
+            self.claim(s, token=self.b, occurrence="run2", limit=2, now=20)
+        s, next_person = self.claim(s, token=self.b, occurrence="run2", limit=3, now=20)
         self.assertEqual(next_person, "reuben")
         with self.assertRaises(f.FenceError):
             f.prepare_record(s, s["revision"], p, self.b, now=30, dispatch="new")
