@@ -1494,8 +1494,10 @@
     "tubalcain": {
       "id": "bbd70effe3b04c0da2c29157e89a6799",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "d385dcf7b9a31c893d49f2654d246d5a9d8c1427"
+      "state": "claimed",
+      "assigned_from": "d385dcf7b9a31c893d49f2654d246d5a9d8c1427",
+      "run": "c20c1cb1-5574-8323-8e3f-afba0ed9d6ed",
+      "claimed_from": "a3386ce83f4f7ffcdc86b66b45568b7b05de08d9"
     }
   },
   "retired_zero_call_assignments": {
