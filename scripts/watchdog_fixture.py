@@ -87,6 +87,8 @@ class FakeScheduler:
 
 class Recovery:
     """Only this fixture service owns the checkpoint, recovery record and fake branch."""
+    backend = "simulated"
+
     def __init__(self, path, scheduler, clock, reference_clock):
         self.path = Path(path).resolve()
         self.scheduler = scheduler
@@ -112,6 +114,7 @@ class Recovery:
             db.execute("CREATE TRIGGER immutable_delete BEFORE DELETE ON recovery BEGIN "
                        "SELECT RAISE(ABORT,'immutable revision'); END")
             state = dict(policy.initial(), head=head, heads=[head], checkpoint_seq=-1, evidence={}, outbox={}, checkpoints={})
+            state["backend"] = cls.backend
             db.execute("INSERT INTO recovery VALUES (0,?)", (canonical(state),))
         return service
 
@@ -120,11 +123,12 @@ class Recovery:
             return json.loads(db.execute("SELECT state FROM recovery ORDER BY revision DESC LIMIT 1").fetchone()[0])
 
     @contextmanager
-    def _change(self, expected):
+    def _change(self, expected, *, checkpoint_head=None):
         with transaction(self.path) as db:
             old, raw = db.execute("SELECT revision,state FROM recovery ORDER BY revision DESC LIMIT 1").fetchone()
             require(old == expected, "Lost recovery CAS")
             state = json.loads(raw)
+            require(state.get("backend", "simulated") == self.backend, "Wrong recovery backend")
             now = self.clock()
             require(type(now) is int and abs(now - self.reference_clock()) <= 5,
                     "Trusted clocks disagree")
@@ -203,7 +207,7 @@ class Recovery:
         """Trusted fixture input from the simulated branch and ownership monitor."""
         require(isinstance(head, str) and len(head) == 40 and all(c in "0123456789abcdef" for c in head),
                 "Missing exact branch head")
-        with self._change(expected) as (s, _):
+        with self._change(expected, checkpoint_head=head) as (s, _):
             require(type(sequence) is int and sequence > s["checkpoint_seq"], "Stale checkpoint readback")
             if head != s["head"]:
                 require(head not in s["heads"], "Branch readback regressed")
@@ -304,21 +308,25 @@ class Recovery:
         require(isinstance(head, str) and len(head) == 40 and all(c in "0123456789abcdef" for c in head),
                 "Invalid successor")
         with self._change(expected) as (s, _):
-            row = s["operations"][op]
-            self._eligible(s, op)
-            attempt = row["attempts"][-1]
-            with transaction(self.scheduler.path) as db:
-                latest = self.scheduler.latest(db, attempt["binding"]["id"])
-                require(latest and latest["status"] == "running" and latest == s["evidence"].get(attempt["fence"])
-                        and not self.scheduler.revoked(db, attempt["fence"]), "Writer is no longer running")
-            require(row["action"] == "engineering" and row["phase"] == "scheduled" and row["held"]
-                    and not attempt.get("published") and head not in s["heads"]
-                    and hmac.compare_digest(row["attempts"][-1]["fence"],
-                                            hashlib.sha256(token.encode()).hexdigest()),
-                    "Writer lacks current fence")
+            attempt = self._admit_publication(s, op, token, head)
             attempt["published"] = head
             s["heads"].append(head)
             s["head"] = head
+
+    def _admit_publication(self, s, op, token, head):
+        row = s["operations"][op]
+        self._eligible(s, op)
+        attempt = row["attempts"][-1]
+        with transaction(self.scheduler.path) as db:
+            latest = self.scheduler.latest(db, attempt["binding"]["id"])
+            require(latest and latest["status"] == "running" and latest == s["evidence"].get(attempt["fence"])
+                    and not self.scheduler.revoked(db, attempt["fence"]), "Writer is no longer running")
+        require(row["action"] == "engineering" and row["phase"] == "scheduled" and row["held"]
+                and not attempt.get("published") and head not in s["heads"]
+                and hmac.compare_digest(row["attempts"][-1]["fence"],
+                                        hashlib.sha256(token.encode()).hexdigest()),
+                "Writer lacks current fence")
+        return attempt
 
     def reconcile(self, expected, op):
         """Trusted coordinator intervention. Revoke old authority before clearing the slot."""

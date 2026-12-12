@@ -1,11 +1,9 @@
 """Draft-only v2 adapter for a local bare fixture repository. No native tool entry."""
-from contextlib import contextmanager
 import hashlib
 import json
 import os
 from datetime import datetime
 from pathlib import Path
-import subprocess
 import tempfile
 import time
 import uuid
@@ -15,12 +13,9 @@ import portrait_fencing as fence
 from portrait_key import verified_member
 from portrait_queue import BASE, LEDGER, MANIFEST, REVIEW, UUID, PortraitQueue, q, verify_decodable_original
 
-REF = "refs/heads/portrait-fixture"
+from fixture_git import REF, REF_HOOK, _permit_transition, git
+
 ZONE = ZoneInfo("America/Boise")
-
-
-def git(root, *args):
-    return subprocess.check_output(["git", "-C", str(root), *map(str, args)], text=True).strip()
 
 
 def reviewed(queue, state):
@@ -85,32 +80,6 @@ def verify_history(queue, legacy, people, approved_sha256=REVIEWED_V1_SHA256):
                       and row_digest(row) == obs["dispatch_row_sha256_canonical_json"]
                       and all(row[key] == people[item["person_id"]][key] for key in ("profile", "prompt")),
                       "Retired dispatch evidence mismatch")
-
-
-# Local fixture administrator provisions this hook after creating the initial ref.
-# Direct filesystem/config writes by an administrator are outside the fixture trust boundary.
-REF_HOOK = """#!/bin/sh
-[ "$1" = prepared ] || exit 0
-while read -r old new ref; do
-    [ "$ref" = refs/heads/portrait-fixture ] || exit 1
-    [ "$(git rev-list --parents -n 1 "$new")" = "$new $old" ] || exit 1
-    permits=$(git rev-parse --git-path fixture-permits) || exit 1
-    [ -f "$permits/$old-$new" ] || exit 1
-done
-"""
-
-
-@contextmanager
-def _permit_transition(bare, old, new):
-    """Local fixture service only. Git clients cannot create bare-directory permits."""
-    permits = bare / "fixture-permits"
-    permits.mkdir(mode=0o700, exist_ok=True)
-    permit = permits / (old + "-" + new)
-    permit.touch(mode=0o600, exist_ok=False)
-    try:
-        yield
-    finally:
-        permit.unlink()
 
 
 def day(epoch):

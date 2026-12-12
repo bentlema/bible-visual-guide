@@ -2,6 +2,12 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
+## December 12 · Disposable Git publication
+
+At 12:10 p.m. Boise, draft PR #22 was at `12a9ec2a88815fff298e7d2868c173cd91014aa4`, with base `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. [Parent validation and the separate read-only review disposition](https://github.com/bentlema/bible-visual-guide/pull/22#issuecomment-7657032532) recorded 118 passing CI tests. The latest formal Reviewer 000006 submission was on the preceding SHA. Only Coordinator 000003 reported an active occurrence. A and B had finished, and C and 000008 were paused.
+
+The Git fixture now exercises a locked branch read at admission and a durable exact-child intent before publication. Eight new tests cover competing branch movement, process death on either side of the Git update, divergent recovery, privileged rollback and a late writer after fence replacement. All 26 watchdog tests passed locally. See [the protocol and restore assumptions](ISSUE-21-WATCHDOG.md#disposable-git-publication) and [PR #22](https://github.com/bentlema/bible-visual-guide/pull/22) for the published SHA, CI and independent review. The next engineering writer must resolve any findings on that SHA first. Live dispatch correlation, writer isolation, ref protection, bypass actors and restore guarantees still require evidence. Keep 000008 and C paused and A/B held.
+
 ## December 12 · Watchdog recovery fixture and scheduler verification
 
 At 10:59 Boise, main was `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. Reviewer 000006 finished and [requested changes on the exact PR parent](https://github.com/bentlema/bible-visual-guide/pull/22#pullrequestreview-6314310519), `3204151463975dd43e70f043de14d181a1735a50`. The coordinator continued on that branch. A and B were finished, C and 000008 paused. This change exercises an append-only recovery record, authenticated occurrences, counted scheduler effects, persistent retries, alert reconciliation and a fenced simulated writer. Independent working-tree probes identified stale head readbacks and cached ownership evidence. Regression tests cover both. The [scheduler capability check](ISSUE-21-WATCHDOG.md) identifies missing live dispatch correlation and writer isolation.

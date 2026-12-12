@@ -1,0 +1,186 @@
+import multiprocessing
+import os
+from pathlib import Path
+import subprocess
+import sys
+import tempfile
+import unittest
+from unittest.mock import patch
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from fixture_git import REF, REF_HOOK, _permit_transition, git
+from watchdog_fixture import Recovery, transaction
+from watchdog_git_fixture import GitRecovery
+from watchdog_policy import RecoveryError
+
+
+class GitPublicationTests(unittest.TestCase):
+    def setUp(self):
+        tmp = tempfile.TemporaryDirectory()
+        self.addCleanup(tmp.cleanup)
+        root = Path(tmp.name)
+        self.work = root / "client"
+        self.work.mkdir()
+        git(self.work, "init", "-q", "-b", "portrait-fixture")
+        git(self.work, "config", "user.name", "Fixture")
+        git(self.work, "config", "user.email", "fixture@example.invalid")
+        self.parent = self.commit("initial")
+        self.now = 10
+        self.s = GitRecovery.create(root / "private", b"fixture", lambda: self.now,
+                                    self.parent, lambda: self.now)
+        git(self.work, "clone", "-q", "--bare", "--no-local", ".", self.s.bare)
+        hook = self.s.bare / "hooks/reference-transaction"
+        hook.write_text(REF_HOOK)
+        hook.chmod(0o700)
+        self.child = self.commit("result")
+        git(self.s.bare, "fetch", "-q", self.work, self.child)
+        self.orig = self.s.original("000003", "r", 1, self.parent, "engineering")
+        self.op = self.orig["id"]
+        self.check(self.parent, 1)
+        self.observe(self.orig, "failed", 1)
+        self.now += 3600
+
+    def commit(self, value):
+        (self.work / "engineering.txt").write_text(value)
+        git(self.work, "add", "engineering.txt")
+        git(self.work, "commit", "-qm", value)
+        return git(self.work, "rev-parse", "HEAD")
+
+    def rev(self):
+        return self.s.read()["revision"]
+
+    def check(self, head, seq):
+        self.s.checkpoint(self.rev(), head, self.op, sequence=seq, backlog=True, published=False,
+                          writer_clear=True, delivery_clear=True)
+
+    def observe(self, binding, status, start):
+        receipt = self.s.scheduler.receipt(binding, "r", start, status, self.now, 1)
+        self.s.observe(self.rev(), receipt)
+
+    def writer(self):
+        token = self.s.reserve(self.rev(), self.op)
+        self.s.dispatch(self.rev(), self.op)
+        binding = self.s.read()["operations"][self.op]["attempts"][-1]["binding"]
+        self.observe(binding, "running", self.now)
+        return token
+
+    def move(self):
+        with _permit_transition(self.s.bare, self.parent, self.child):
+            git(self.s.bare, "update-ref", REF, self.child, self.parent)
+
+    def test_branch_moves_before_admission(self):
+        self.move()
+        with self.assertRaises(RecoveryError):
+            self.s.reserve(self.rev(), self.op)
+        self.check(self.child, 2)
+        with self.assertRaises(RecoveryError):
+            self.s.reserve(self.rev(), self.op)
+
+    def test_move_after_reservation_suppresses_scheduler_effect(self):
+        self.s.reserve(self.rev(), self.op)
+        self.move()
+        with self.assertRaises(RecoveryError):
+            self.s.dispatch(self.rev(), self.op)
+        with transaction(self.s.scheduler.path) as db:
+            self.assertEqual(db.execute("SELECT count(*) FROM requests").fetchone()[0], 0)
+
+    def test_ref_locked_at_admission(self):
+        eligible = self.s._eligible
+        def contend(state, op):
+            eligible(state, op)
+            with self.assertRaises(subprocess.CalledProcessError):
+                self.move()
+        with patch.object(self.s, "_eligible", contend):
+            self.s.reserve(self.rev(), self.op)
+        self.assertEqual(self.s.git_head(), self.parent)
+
+    def crash(self, after_git):
+        token = self.writer()
+        rev = self.rev()
+        def publisher():
+            original_git = git
+            def stop_after_update(root, *args):
+                answer = original_git(root, *args)
+                if args[0] == "update-ref":
+                    os._exit(75)
+                return answer
+            if after_git:
+                with patch("watchdog_git_fixture.git", stop_after_update):
+                    self.s.publish(rev, self.op, token, self.child)
+            else:
+                with patch.object(self.s, "finish", lambda _: os._exit(75)):
+                    self.s.publish(rev, self.op, token, self.child)
+        proc = multiprocessing.get_context("fork").Process(target=publisher)
+        proc.start()
+        proc.join(10)
+        self.assertEqual(proc.exitcode, 75)
+        self.s = GitRecovery(self.s.path, self.s.scheduler, lambda: self.now, lambda: self.now)
+        self.assertEqual(self.s.git_head(), self.child if after_git else self.parent)
+        self.assertEqual(self.rev(), rev + 1)
+        with self.assertRaises(RecoveryError):
+            self.check(self.s.git_head(), 2)
+        self.s.finish(self.rev())
+        attempt = self.s.read()["operations"][self.op]["attempts"][-1]
+        self.assertEqual(attempt["published"], self.s.git_head())
+        self.assertEqual(self.s.git_head(), self.child)
+        self.assertEqual(list((self.s.bare / "fixture-permits").iterdir()), [])
+        with self.assertRaises(RecoveryError):
+            self.s.finish(self.rev())
+
+    def test_crash_before_git(self):
+        self.crash(False)
+
+    def test_crash_after_git_before_sql_ack(self):
+        self.crash(True)
+
+    def test_competing_child_after_admission_holds_intent(self):
+        token = self.writer()
+        with patch.object(self.s, "finish", side_effect=TimeoutError):
+            with self.assertRaises(TimeoutError):
+                self.s.publish(self.rev(), self.op, token, self.child)
+        git(self.work, "checkout", "-q", "--detach", self.parent)
+        sibling = self.commit("independent edit")
+        git(self.s.bare, "fetch", "-q", self.work, sibling)
+        with _permit_transition(self.s.bare, self.parent, sibling):
+            git(self.s.bare, "update-ref", REF, sibling, self.parent)
+        with self.assertRaisesRegex(RecoveryError, "Divergent"):
+            self.s.finish(self.rev())
+        with self.assertRaises(RecoveryError):
+            self.check(sibling, 2)
+        self.assertEqual(self.s.git_head(), sibling)
+        self.assertEqual(self.s.read()["git_intent"]["child"], self.child)
+
+    def test_replaced_fence_on_same_head_and_alternate_backend(self):
+        old_token = self.writer()
+        old_binding = self.s.read()["operations"][self.op]["attempts"][-1]["binding"]
+        self.now += 1
+        terminal = self.s.scheduler.receipt(old_binding, "r", self.now - 1, "failed", self.now, 2)
+        self.check(self.parent, 2)
+        self.s.observe(self.rev(), terminal)
+        self.now += 7200
+        new_token = self.s.reserve(self.rev(), self.op)
+        self.s.dispatch(self.rev(), self.op)
+        new_binding = self.s.read()["operations"][self.op]["attempts"][-1]["binding"]
+        self.observe(new_binding, "running", self.now)
+        with self.assertRaises(RecoveryError):
+            self.s.publish(self.rev(), self.op, old_token, self.child)
+        simulated = Recovery(self.s.path, self.s.scheduler, lambda: self.now, lambda: self.now)
+        with self.assertRaises(RecoveryError):
+            simulated.publish(self.rev(), self.op, new_token, self.child)
+        self.s.publish(self.rev(), self.op, new_token, self.child)
+        self.assertEqual(self.s.git_head(), self.child)
+
+    def test_superseded_writer_and_privileged_restore(self):
+        token = self.writer()
+        self.move()
+        self.check(self.child, 2)
+        with self.assertRaises(RecoveryError):
+            self.s.publish(self.rev(), self.op, token, self.child)
+        with self.assertRaises(subprocess.CalledProcessError):
+            git(self.s.bare, "update-ref", REF, self.parent, self.child)
+        # An administrator can bypass hooks. The surviving DB rejects the rewind.
+        git(self.s.bare, "-c", "core.hooksPath=/dev/null", "update-ref", REF, self.parent)
+        with self.assertRaises(RecoveryError):
+            self.check(self.parent, 3)
+        with self.assertRaises(RecoveryError):
+            self.s.publish(self.rev(), self.op, token, self.child)
