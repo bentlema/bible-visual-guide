@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "batch": "jubal",
+  "source_commit": "d385dcf7b9a31c893d49f2654d246d5a9d8c1427",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "7e7808f72aa978b83c1f64925fa122c22bcc8184b0d34b87c552137d311ecf94",
+    "bytes": 65347
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "f47bd94ccc8c546be9e4001e7742d12c1a685d4acee3ca039b8a72a4a267d8a7",
+      "bytes": 201952,
+      "members": [
+        {
+          "person_id": "jubal",
+          "name": "Jubal",
+          "reference": "Genesis 4:21",
+          "worker": "000004",
+          "scheduler_run": "95a4677e-dcc4-8325-aba5-aae74408e4ff",
+          "dispatch": "0272d6eccee145488b73c9423b754925",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/jubal/profile_v1",
+          "profile_record_sha256": "57a8c032c8b9ce79d6977dc475441738b491a21a2f26ead3eddd16842db613a4",
+          "prompt": {
+            "path": "production/portraits/prompts/jubal-v1.txt",
+            "bytes": 1213,
+            "sha256": "68eb7824db9f88ab94f59758a189dd7f7d875d381a7425cd9f434e7c30cf10a4"
+          },
+          "original": {
+            "path": "production/portraits/originals/jubal.png",
+            "sha256": "5b45c93b6c522a2b7f6dbe52a36c6098c00f0d8df625620750ea559fe438ab77",
+            "bytes": 3560921
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/jubal-95a4677e-dcc4-8325-aba5-aae74408e4ff.json",
+            "sha256": "26b473d38e0bb25029a9a0e04d89d41d0a95e5d99da54c17499b443d99bc77e6",
+            "bytes": 2773
+          }
+        }
+      ]
+    }
+  ]
+}

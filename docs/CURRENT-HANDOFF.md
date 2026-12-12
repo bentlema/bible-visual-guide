@@ -4,6 +4,17 @@
 
 <!-- issue18-runtime -->
 
+## December 11 · Jubal and the 48-person master
+
+At 6:19 p.m. MST, Worker A’s completed Jubal result matched the ledger, receipt, original and exact prompt on main at d385dcf7b9a31c893d49f2654d246d5a9d8c1427. [Worker push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48908305398) · [Jubal’s original, profile, prompt and receipt](../production/portraits/keys/jubal/README.md) · [Full-resolution label](../production/portraits/keys/jubal/full-resolution.jpg) · [48-person master key](../production/portraits/keys/overview-48/key.jpg).
+
+The registry covers 90 chapters and 2,746 verses, with 421 records, 387 identified people, and 409 proposed profiles including 22 unresolved identities. The compiler reproduced the finite 373-entry allowlist. All 33 saved worker receipts passed verification. Fourteen historical originals and the owner-supplied Isaac bring the published count to 48 (12.4%); 339 identified people await originals. The previous 47-person master reproduced byte for byte. Historical native prompts remain unavailable for 14 recoveries.
+
+Mark approved the latest 13 displayed likenesses. The [individual decisions](../production/portraits/keys/overview-48/owner-decisions.json) bind his [issue comment](https://github.com/bentlema/bible-visual-guide/issues/18#issuecomment-7640833013) to exact original fingerprints and versioned inputs. All 48 published likenesses have owner approval. The [terminal Jabal review](../production/portraits/reviews/82b99489-2e28-8333-a762-9f1675db785a.json) brings the independently reviewed total to 47. Only Jubal awaits independent review. No new owner decision is due.
+
+Worker A's terminal Jubal occurrence was 95a4677e-dcc4-8325-aba5-aae74408e4ff. Worker B remains held for the conflicting Lamech reports under one UUID. The narrative queue is disabled. All seven open PR heads passed CI. The adapter assigned Tubalcain (Genesis 4:22) to Worker A, assignment bbd70effe3b04c0da2c29157e89a6799. The [reviewer assignment](../production/portraits/keys/overview-48/reviewer-assignment.md) covers Jubal and the approval fingerprints. Verify exact publication and CI before scheduling either terminal slot. Read the scheduler after each change.
+
+
 ## December 11 · Jabal is the 47th published portrait
 
 [47-person master key](../production/portraits/keys/overview-47/key.jpg) · [Ordered source fingerprints](../production/portraits/keys/overview-47/members.json) · [Jabal’s original, profile, prompt and receipt](../production/portraits/keys/jabal/README.md) · [Full-resolution labeled Jabal](../production/portraits/keys/jabal/full-resolution.jpg).

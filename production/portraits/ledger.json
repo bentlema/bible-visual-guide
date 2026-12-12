@@ -1490,6 +1490,12 @@
         "sha256": "26b473d38e0bb25029a9a0e04d89d41d0a95e5d99da54c17499b443d99bc77e6",
         "bytes": 2773
       }
+    },
+    "tubalcain": {
+      "id": "bbd70effe3b04c0da2c29157e89a6799",
+      "worker": "000004",
+      "state": "assigned",
+      "assigned_from": "d385dcf7b9a31c893d49f2654d246d5a9d8c1427"
     }
   },
   "retired_zero_call_assignments": {

@@ -1,0 +1,3 @@
+# Independent review of Jubal
+
+Match the Genesis 4:21 original, pinned profile, prompt, ledger and terminal Worker A receipt for 95a4677e-dcc4-8325-aba5-aae74408e4ff at d385dcf7b9a31c893d49f2654d246d5a9d8c1427 (push CI 48908305398). Inspect his actual pixels against the brief and the published originals of his brother Jabal and parents Adah and Lamech. Record age, differentiation and observed deviations. Verify the batch, full-resolution label, 48-person master and source manifest reproduce from exact originals. Cross-check all 13 owner decisions against issue 18 comment 7640833013. Publish independent findings under this fresh reviewer occurrence and verify exact push CI. Preserve Mark’s approval and Worker B’s outstanding discrepancy.
