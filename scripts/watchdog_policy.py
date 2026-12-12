@@ -22,7 +22,7 @@ def require(ok, message):
 
 
 def initial():
-    return {"schema_version": 1, "revision": 0, "clock": 0, "operations": {}}
+    return {"schema_version": 2, "revision": 0, "clock": 0, "operations": {}}
 
 
 def key(task, original_run, original_start, head, action):
@@ -38,7 +38,7 @@ def key(task, original_run, original_start, head, action):
 
 
 def successor(state, revision, now):
-    require(state["schema_version"] == 1 and state["revision"] == revision, "Stale state")
+    require(state["schema_version"] == 2 and state["revision"] == revision, "Stale state")
     require(type(now) is int and now >= state["clock"], "Clock rollback")
     s = copy.deepcopy(state)
     s.update(revision=revision+1, clock=now)
@@ -55,48 +55,48 @@ def observe(state, revision, now, *, task, original_run, original_start, head, a
     """
     op = key(task, original_run, original_start, head, action)
     s = successor(state, revision, now)
-    row = s["operations"].setdefault(op, {"task": task, "head": head, "action": action,
-        "original_run": original_run, "original_start": original_start, "attempts": [],
-        "phase": "waiting", "next_retry": now+HOUR, "alerted": False})
-    require(type(start) is int and start >= original_start and isinstance(run, str) and run,
+    require(type(start) is int and original_start <= start <= now and isinstance(run, str) and run,
             "Invalid current invocation")
     require(status in {"failed", "completed", "running", "overdue", "unknown"}, "Unknown status")
+    if op not in s["operations"]:
+        require(not any(r["task"] == task and
+                        ((r["original_run"], r["original_start"]) == (original_run, original_start)
+                         or any((a.get("run"), a.get("start")) == (original_run, original_start)
+                                for a in r["attempts"])) for r in s["operations"].values()),
+                "Invocation belongs to an existing lineage")
+        s["operations"][op] = dict(task=task, head=head, action=action, original_run=original_run,
+                                   original_start=original_start, attempts=[], phase="observing",
+                                   held=False, alerted=False)
+    row = s["operations"][op]
     if row["phase"] in {"done", "superseded", "blocked"}:
         return s, op
-    if current_head != head:
-        row["phase"] = "superseded"
-    elif published is True:
-        row["phase"] = "done"
-    elif row["phase"] == "intent":
-        # An intent may have reached the scheduler even if no acknowledgement survived.
+    last = row["attempts"][-1] if row["attempts"] else None
+    expected = (last.get("run"), last.get("start")) if last else (original_run, original_start)
+    clear = writer_clear is True and delivery_clear is True
+    if row["phase"] == "intent":
         row.update(phase="blocked", reason="ambiguous scheduling intent")
-    elif row["phase"] == "scheduled":
-        last = row["attempts"][-1]
-        if run != last["run"] or start != last["start"]:
-            row.update(phase="blocked", reason="unmatched invocation")
-        elif status in {"failed", "completed"} and backlog is True:
-            if writer_clear is not True or delivery_clear is not True:
-                row.update(phase="blocked", reason="writer or delivery unresolved")
-            elif len(row["attempts"]) >= MAX_RETRIES:
-                row.update(phase="blocked", reason="retry limit")
-            else:
-                row.update(phase="waiting", next_retry=now+HOUR*(2**len(row["attempts"])))
-        elif status == "completed" and backlog is False:
-            row["phase"] = "done"
-        elif status in {"overdue", "unknown"}:
-            row.update(phase="blocked", reason="unresolved execution")
-    elif run != original_run or start != original_start:
-        row.update(phase="blocked", reason="original invocation mismatch")
-    elif status in {"failed", "completed"} and backlog is True:
-        if writer_clear is not True or delivery_clear is not True:
-            row.update(phase="blocked", reason="writer or delivery unresolved")
-        # Waiting until the persisted retry time is intentional.
-    elif status == "completed" and backlog is False:
-        row["phase"] = "done"
-    elif status in {"overdue", "unknown"}:
-        row.update(phase="blocked", reason="unresolved execution")
+    elif expected != (run, start):
+        row.update(phase="blocked", reason="unmatched invocation", held=True)
+    elif not (isinstance(current_head, str) and len(current_head) == 40
+              and all(c in "0123456789abcdef" for c in current_head)
+              and type(backlog) is bool and type(published) is bool):
+        row.update(phase="blocked", reason="missing checkpoint evidence", held=True)
+    elif status in {"unknown", "overdue"} or (status != "running" and not clear):
+        row.update(phase="blocked", reason="writer or delivery unresolved", held=True)
+    elif status == "running":
+        if row["phase"] == "waiting":
+            raise RecoveryError("Terminal invocation regressed")
+        row.update(held=True)
     else:
-        row["phase"] = "observing"
+        row.update(held=False, terminal=status)
+        if current_head != head:
+            row["phase"] = "superseded"
+        elif published is True or backlog is False:
+            row["phase"] = "done"
+        elif len(row["attempts"]) >= MAX_RETRIES:
+            row.update(phase="blocked", reason="retry limit")
+        elif row["phase"] != "waiting":
+            row.update(phase="waiting", next_retry=now + HOUR * 2**len(row["attempts"]))
     return s, op
 
 
@@ -111,10 +111,10 @@ def reserve(state, revision, now, op, *, current_head, writer_clear, delivery_cl
             "Require unique fence fingerprint")
     require(not any(a["fence"] == fence for r in s["operations"].values() for a in r["attempts"]),
             "Fence reused")
-    require(not any(r is not row and r["phase"] in {"intent", "scheduled"} for r in s["operations"].values()),
+    require(not any(r is not row and r["held"] for r in s["operations"].values()),
             "Another recovery active")
     row["attempts"].append({"number": len(row["attempts"])+1, "fence": fence, "intent_at": now})
-    row["phase"] = "intent"
+    row.update(phase="intent", held=True)
     return s
 
 
@@ -124,7 +124,7 @@ def acknowledge(state, revision, now, op, *, fence, run, start):
     require(row["phase"] == "intent", "No live scheduling intent")
     a = row["attempts"][-1]
     require(a["fence"] == fence and isinstance(run, str) and run and type(start) is int
-            and start >= a["intent_at"], "Unmatched acknowledgement")
+            and a["intent_at"] <= start <= now, "Unmatched acknowledgement")
     require(not any((r["original_run"], r["original_start"]) == (run, start) or
                     any((p.get("run"), p.get("start")) == (run, start) for p in r["attempts"])
                     for r in s["operations"].values()), "Invocation already recorded")

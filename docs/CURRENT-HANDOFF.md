@@ -2,6 +2,12 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
+## December 12 · Watchdog recovery fixture and scheduler verification
+
+At 10:59 Boise, main was `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. Reviewer 000006 finished and [requested changes on the exact PR parent](https://github.com/bentlema/bible-visual-guide/pull/22#pullrequestreview-6314310519), `3204151463975dd43e70f043de14d181a1735a50`. The coordinator continued on that branch. A and B were finished, C and 000008 paused. This change exercises an append-only recovery record, authenticated occurrences, counted scheduler effects, persistent retries, alert reconciliation and a fenced simulated writer. Independent working-tree probes identified stale head readbacks and cached ownership evidence. Regression tests cover both. The [scheduler capability check](ISSUE-21-WATCHDOG.md) identifies missing live dispatch correlation and writer isolation.
+
+Use the [PR timeline](https://github.com/bentlema/bible-visual-guide/pull/22) for the published successor, exact-head CI and independent disposition. The next coordinator must reconcile the actual review result and current SHA before writing. Follow up on review findings first, then exercise the recovery authority against a protected disposable Git ref and document any live scheduler dependency that remains unsupported. Watchdog activation, image work and worker release remain on hold.
+
 ## December 12 · Fixture authority and migration baseline
 
 At 08:46 Boise the previous coordinator and Reviewer 000006 had finished. The scheduler showed no other active project writer. Main was `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. [Independent findings on the parent](https://github.com/bentlema/bible-visual-guide/pull/22#issuecomment-7653609530) identified a forward ledger rollback and an incomplete historical source. The draft fixture now accepts only exact parent/successor pairs authorized outside the Git client, on its dedicated ref. The trusted fixture service owns the bare directory and permit files. Migration requires the independently inventoried SHA-256 of the full v1 ledger before validating individual evidence. A changed historical baseline requires fresh independent inventory.
