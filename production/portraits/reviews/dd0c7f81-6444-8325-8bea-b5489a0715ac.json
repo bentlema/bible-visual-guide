@@ -1,0 +1,834 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-portrait-pixel-and-provenance-review",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "dd0c7f81-6444-8325-8bea-b5489a0715ac",
+  "review_started_at": "2026-12-12T01:31:08.418766Z",
+  "scheduled_for": "2026-12-12T01:35:00Z",
+  "reviewed_at": "2026-12-12T01:35:18+00:00",
+  "image_generation_calls": 0,
+  "ledger_edits": 0,
+  "prior_reviewer_occurrence": {
+    "scheduler_run": "82b99489-2e28-8333-a762-9f1675db785a",
+    "recorded_status": "completed",
+    "completed_at": "2026-12-12T00:34:13.133993Z",
+    "result_created_at": "2026-12-12T00:34:12.831732Z",
+    "report": {
+      "path": "production/portraits/reviews/82b99489-2e28-8333-a762-9f1675db785a.json",
+      "bytes": 15430,
+      "sha256": "95fd2a6daf91aef115dc3bd119611883672fdd551902a1ed7db8f1b87ee8dc96",
+      "commit": "6261072b2a189877d636fa49cf9fcd1e080f7236",
+      "push_ci": 48906308743
+    }
+  },
+  "source_commit": "090355f55c8e01aa08f639725cd0ed13c53be06d",
+  "live_main_checked": "6606881e5f864be79bcdb5ec3558251274724e1d",
+  "scripture": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "assignment": {
+    "path": "production/portraits/keys/overview-48/reviewer-assignment.md",
+    "bytes": 751,
+    "sha256": "e51016dccb5599e87b6b7de8709dcf34ce96d88ba8b2e1e25b444d866443aebd",
+    "commit": "090355f55c8e01aa08f639725cd0ed13c53be06d",
+    "push_ci": 48912230087
+  },
+  "jubal": {
+    "inputs_and_receipt": {
+      "person_id": "jubal",
+      "name": "Jubal",
+      "reference": "Genesis 4:21",
+      "worker": "000004",
+      "scheduler_run": "95a4677e-dcc4-8325-aba5-aae74408e4ff",
+      "dispatch": "0272d6eccee145488b73c9423b754925",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/jubal/profile_v1",
+      "profile_record_sha256": "57a8c032c8b9ce79d6977dc475441738b491a21a2f26ead3eddd16842db613a4",
+      "prompt": {
+        "path": "production/portraits/prompts/jubal-v1.txt",
+        "bytes": 1213,
+        "sha256": "68eb7824db9f88ab94f59758a189dd7f7d875d381a7425cd9f434e7c30cf10a4"
+      },
+      "original": {
+        "path": "production/portraits/originals/jubal.png",
+        "sha256": "5b45c93b6c522a2b7f6dbe52a36c6098c00f0d8df625620750ea559fe438ab77",
+        "bytes": 3560921
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jubal-95a4677e-dcc4-8325-aba5-aae74408e4ff.json",
+        "sha256": "26b473d38e0bb25029a9a0e04d89d41d0a95e5d99da54c17499b443d99bc77e6",
+        "bytes": 2773
+      }
+    },
+    "assignment_id": "0b3bd8c8331a4175a288613f99f24630",
+    "attempt": "62032c63e19b41989c20fb8a0cad52b3",
+    "dispatch": "0272d6eccee145488b73c9423b754925",
+    "master_panel": 48,
+    "asset_integrity": "verified",
+    "original_image": {
+      "mime_type": "image/png",
+      "width": 1086,
+      "height": 1448
+    },
+    "original_git_blob_sha": "ae6843047eac1ccd1d82d1b6710983a5f9401e84",
+    "recorded_times": {
+      "reserved_at": "2026-12-12T00:39:35+00:00",
+      "authorized_at": "2026-12-12T00:43:25+00:00",
+      "saved_at": "2026-12-12T00:47:06+00:00"
+    },
+    "source_ledger": {
+      "path": "production/portraits/ledger.json",
+      "sha256": "7e7808f72aa978b83c1f64925fa122c22bcc8184b0d34b87c552137d311ecf94",
+      "bytes": 65347
+    },
+    "manifest": {
+      "path": "production/portraits/manifest.json",
+      "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+      "bytes": 335154
+    },
+    "manifest_review": {
+      "path": "production/portraits/manifest-review.json",
+      "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+      "bytes": 10390
+    },
+    "publication_chain": [
+      {
+        "transition": "assignment",
+        "commit": "7694453eb216ea0b64d1bc8aef90ae4dffce597f",
+        "push_ci": 48904428343,
+        "conclusion": "success"
+      },
+      {
+        "transition": "claim",
+        "commit": "bd55ca926014fc6ba325e628a4951c6009915cdf",
+        "push_ci": 48906934245,
+        "conclusion": "success"
+      },
+      {
+        "transition": "reservation",
+        "commit": "58deea94a721cfada65067eb0db506466773273c",
+        "push_ci": 48907391644,
+        "conclusion": "success"
+      },
+      {
+        "transition": "authorization",
+        "commit": "d7d1158ad21b8b2ed715c6cdaa6429fc04b7ef3c",
+        "push_ci": 48907860152,
+        "conclusion": "success"
+      },
+      {
+        "transition": "result",
+        "commit": "d385dcf7b9a31c893d49f2654d246d5a9d8c1427",
+        "push_ci": 48908305398,
+        "conclusion": "success"
+      }
+    ],
+    "worker_a_terminal_result": {
+      "scheduler_run": "95a4677e-dcc4-8325-aba5-aae74408e4ff",
+      "status": "completed",
+      "started_at": "2026-12-12T00:32:20.523558Z",
+      "result_created_at": "2026-12-12T00:50:57.597734Z",
+      "completed_at": "2026-12-12T00:50:57.916056Z",
+      "native_calls_reported": 1,
+      "tool_seconds_reported": 15.4,
+      "call_interval_reported": "2026-12-11 5:46:37 to 5:46:53 p.m. MST, rounded endpoints",
+      "provider_usage": "unavailable",
+      "verification": "The terminal result matches the original path, PNG type and decoded dimensions, byte count, SHA-256, exact prompt path, receipt path and all five push runs. The saved row and receipt agree on occurrence, attempt, dispatch and versioned inputs. The receipt preserves the exact 1,213 UTF-8 prompt bytes and transparent_background=false. Call count and timing are Worker A reports. The Git evidence independently verifies the dispatch and saved result."
+    },
+    "visual_findings": {
+      "scripture_and_artistic_scope": "Genesis 4:18–21 identifies Cain-line Lamech, his wife Adah, Adah’s son Jabal, and Jabal’s brother Jubal, the father of those who handle the harp and organ. The passage gives no numerical age or appearance for Jubal. The adult stage and physical details are artistic choices.",
+      "observed": "One unlettered three-quarter head-and-shoulders portrait. Jubal reads as a mature adult with modest under-eye and forehead lines and far less brow furrowing than Lamech. He has a full midface, warm red-brown complexion, visibly amber-brown eyes, thick slightly arched brows, a prominent nasal bridge with a rounded tip, and a side-swept angled hairline. His pale textured tunic sits beneath a brown woven mantle. Warm paper, quiet washes, luminous facial planes, and close linework on the hair, beard, skin and cloth match the watercolor and engraved-pen direction.",
+      "family_comparison": "The brothers share a high bridge, dark swept-back hair and a full beard. Jubal is closer to frontal, with brighter amber irises, a fuller midface, redder complexion, deeper beard contour at the chin and a longer, more upright exposed neck. Jabal’s forehead reads broader and smoother, his eyes darker, his beard squarer and his gaze farther to the side. The repeated hair, beard, lighting and pose give the brothers the strongest visual resemblance in this group, so their eye and jaw differences matter at small sizes. Adah shares the warm complexion and prominent cheeks but has much tighter ringlets, a clearly tapered lower face and more open dark eyes. Lamech shares warm eyes and strong brows but has a longer, narrower face, deeper brow furrows, compact curls and a more pointed beard. The visual age read is approximate, with Jubal and Jabal in a similar mature adult band and Lamech reading older. The portraits cannot establish numerical ages or age spacing with Adah.",
+      "departures_and_uncertainties": "The profile specifies straight hair. Jubal’s dark hair has clear waves at the temple and nape. The thick beard obscures the proposed tapered chin and rounds the visible silhouette. Eye spacing and shoulder slope read broadly consistent, but the three-quarter crop limits either judgment and cannot establish height."
+    },
+    "decision": "independent-review-complete-owner-approval-verified"
+  },
+  "comparison_sources": [
+    {
+      "panel": 47,
+      "person_id": "jabal",
+      "name": "Jabal",
+      "reference": "Genesis 4:20",
+      "worker": "000004",
+      "scheduler_run": "19fc3faf-e894-8330-9013-09ff0f4272ff",
+      "dispatch": "aa278d1a11bc4613983c556a085a679f",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/jabal/profile_v1",
+      "profile_record_sha256": "333a121c286acd787e9160c293262d3df8e9ee48f74a3709c8817a4aaca5b07c",
+      "prompt": {
+        "path": "production/portraits/prompts/jabal-v1.txt",
+        "bytes": 1192,
+        "sha256": "06b0bf42651eb124133147b83339756ea36fcc8c72d3b6c6eef45f73875326e9"
+      },
+      "original": {
+        "path": "production/portraits/originals/jabal.png",
+        "sha256": "3b3ac6342eed40c15ee81fa60851d9b4770ccac1193baa2cf558f21a77ef8254",
+        "bytes": 3577704
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jabal-19fc3faf-e894-8330-9013-09ff0f4272ff.json",
+        "sha256": "a7f5e0545c5d96b66aa888fe6e8617e50c3a034a214695757de6b719414dcb5d",
+        "bytes": 2752
+      }
+    },
+    {
+      "panel": 45,
+      "person_id": "adah-wife-of-lamech",
+      "name": "Adah",
+      "reference": "Genesis 4:19",
+      "worker": "000004",
+      "scheduler_run": "e62efc36-8294-832a-b8d6-dc96ac7c3daa",
+      "dispatch": "baf83ea906cc49fda68f92ab0fa72484",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/adah-wife-of-lamech/profile_v1",
+      "profile_record_sha256": "c244decfd514fd547279ecca4888130200aa79ac26962ea4cb1eb8bea580658a",
+      "prompt": {
+        "path": "production/portraits/prompts/adah-wife-of-lamech-v1.txt",
+        "bytes": 1211,
+        "sha256": "16fb04f40357accc98c6d10ac340232bde6540f3b0b05942dc31611dd5b6b9da"
+      },
+      "original": {
+        "path": "production/portraits/originals/adah-wife-of-lamech.png",
+        "sha256": "2e3bb9f4f46a6a395a55e9fa714f5af81c9e71763780d579c088f8afef127fe6",
+        "bytes": 3421512
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/adah-wife-of-lamech-e62efc36-8294-832a-b8d6-dc96ac7c3daa.json",
+        "sha256": "4d2791837d21986c06a2033f5cfe9d62e03b2adaf8cadb341c5f3da228e35bb0",
+        "bytes": 2813
+      }
+    },
+    {
+      "panel": 44,
+      "person_id": "lamech-son-of-methusael",
+      "name": "Lamech",
+      "reference": "Genesis 4:18",
+      "worker": "000005",
+      "scheduler_run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+      "dispatch": "868ceff0bf4e4fa2a7136fe46ba41edd",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/lamech-son-of-methusael/profile_v1",
+      "profile_record_sha256": "7524a3cad6c1c7acc124255ce9a355a035ad5c5c7d8bab0774d8b8169b9cd7a2",
+      "prompt": {
+        "path": "production/portraits/prompts/lamech-son-of-methusael-v1.txt",
+        "bytes": 1331,
+        "sha256": "480d2b6fabeb13fd1910c53ffdeb8bd9601ae1502e6b7dad43705a2989214c2e"
+      },
+      "original": {
+        "path": "production/portraits/originals/lamech-son-of-methusael.png",
+        "sha256": "ca059d35af76a3f2761db4d4da37e67d1424fcf20523818f257a18ef456ba9a1",
+        "bytes": 3473248
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/lamech-son-of-methusael-43ee0c46-a254-832d-a521-69002cc5eeaf.json",
+        "sha256": "6c7ca21886e606ae5f91a29796fc714a116fa00863aea55a8909c7f4490538d2",
+        "bytes": 2945
+      }
+    }
+  ],
+  "owner_decisions": {
+    "source": {
+      "path": "production/portraits/keys/overview-48/owner-decisions.json",
+      "bytes": 16902,
+      "sha256": "97942cdaab219a3fac3f8135c40e5bb852c96145957ef72e6e98cbe3d62680bb"
+    },
+    "issue_comment": "https://github.com/bentlema/bible-visual-guide/issues/18#issuecomment-7640833013",
+    "author_login": "bentlema",
+    "created_at": "2026-12-12T01:06:35Z",
+    "owner_quote": "These all look great. I approve.",
+    "count": 13,
+    "verified": true,
+    "decisions": [
+      {
+        "panel": 35,
+        "decision": "owner_approved_likeness",
+        "person_id": "esau",
+        "name": "Esau",
+        "reference": "Genesis 25:25",
+        "worker": "000004",
+        "scheduler_run": "089fc6c7-3d7c-832f-869c-873ce0568a6f",
+        "dispatch": "b4e3b439915a4e4da27bc19cf0d291bf",
+        "profile": {
+          "path": "art-direction/characters/esau/v1.json",
+          "bytes": 652,
+          "sha256": "ca44ba15c7f77eb5f33dd097f37835ad665409290689a53332d0666380c1abd8"
+        },
+        "profile_pointer": "",
+        "profile_record_sha256": "4310ad7d08d4a3164897aa80e4e670be57ae22474555a53ee7cb4a97bf2806ce",
+        "prompt": {
+          "path": "production/portraits/prompts/esau-v1.txt",
+          "bytes": 1053,
+          "sha256": "9aab64d1ac10c549694e0fa4a7eb5f955d0dda334093bb070f5a84f0543c4c23"
+        },
+        "original": {
+          "path": "production/portraits/originals/esau.png",
+          "sha256": "0b3d18b8e4ef883f18de2914c26eb704d9ff029012a3c022e938716a98453e95",
+          "bytes": 3597930
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/esau-089fc6c7-3d7c-832f-869c-873ce0568a6f.json",
+          "sha256": "26bda04f3d3afb5e34ccfe1f9a19b9e3bf7384927a4e03b01d2b903a4f5e98e2",
+          "bytes": 2596
+        }
+      },
+      {
+        "panel": 36,
+        "decision": "owner_approved_likeness",
+        "person_id": "jacob",
+        "name": "Jacob",
+        "reference": "Genesis 25:26",
+        "worker": "000005",
+        "scheduler_run": "a88530fc-ad28-8321-881a-2a76ef60f883",
+        "dispatch": "c9b7af04893045719ad570768fb6828a",
+        "profile": {
+          "path": "art-direction/characters/jacob/v1.json",
+          "bytes": 693,
+          "sha256": "189e1419e9e009f0f798cc48c412c65f0a8f9465460209da06a69db3b5c573e5"
+        },
+        "profile_pointer": "",
+        "profile_record_sha256": "74a94d4c423d690e558f1028e8022d8025201465f2495d4772a637ca6ac98cd4",
+        "prompt": {
+          "path": "production/portraits/prompts/jacob-v1.txt",
+          "bytes": 1107,
+          "sha256": "867f7e2d364aff74e94d3d8650f379354ed0b23060c9cfeeeb953033ea9190bd"
+        },
+        "original": {
+          "path": "production/portraits/originals/jacob.png",
+          "sha256": "9c555417593a0684554f807bf478cf14d11363b4f569fe8da0c9d43e4711e934",
+          "bytes": 3576169
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/jacob-a88530fc-ad28-8321-881a-2a76ef60f883.json",
+          "sha256": "16b8aca59cecb2b941b99efa6d7294252ee5ea472d6494e2bca5ec82ad3a98da",
+          "bytes": 2654
+        }
+      },
+      {
+        "panel": 37,
+        "decision": "owner_approved_likeness",
+        "person_id": "ahuzzath",
+        "name": "Ahuzzath",
+        "reference": "Genesis 26:26",
+        "worker": "000004",
+        "scheduler_run": "3862e143-e1b4-8321-9aa0-417b558a4169",
+        "dispatch": "ad8e73b8030a4d43be535208741dce71",
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "profile_pointer": "/people/ahuzzath/profile_v1",
+        "profile_record_sha256": "cd3d0d830af728d380b80861e2166b307596ff01bdb0edde9d13aeaed7a535a2",
+        "prompt": {
+          "path": "production/portraits/prompts/ahuzzath-v1.txt",
+          "bytes": 1249,
+          "sha256": "e9f6b44d829bca9568757bb7791215a1b5a8e000ceaf5eaa42fa475acd43d29e"
+        },
+        "original": {
+          "path": "production/portraits/originals/ahuzzath.png",
+          "sha256": "add08d8e48ffbe05d62356023201995e541b350e5bf1db01f1ca6de0fe36df97",
+          "bytes": 3653716
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/ahuzzath-3862e143-e1b4-8321-9aa0-417b558a4169.json",
+          "sha256": "62ee4d9f0e96f231063d7e95abe34284890ab8e372702e2dc3bc1e73b9892bd5",
+          "bytes": 2818
+        }
+      },
+      {
+        "panel": 38,
+        "decision": "owner_approved_likeness",
+        "person_id": "leah",
+        "name": "Leah",
+        "reference": "Genesis 29:16",
+        "worker": "000005",
+        "scheduler_run": "b3c14f14-6468-832c-b532-8450fef0e5a7",
+        "dispatch": "793cdb2f1945401e8502a0fc1f088476",
+        "profile": {
+          "path": "art-direction/characters/leah/v1.json",
+          "bytes": 624,
+          "sha256": "3474bb37f19f6a55530f13c40d533e7202cafd04ff9996c78ef02054e10e214e"
+        },
+        "profile_pointer": "",
+        "profile_record_sha256": "377682f2a3b5902e3f0fe45d7155f7143855d6508e7d8c3d8265fe5f633419a7",
+        "prompt": {
+          "path": "production/portraits/prompts/leah-v1.txt",
+          "bytes": 1015,
+          "sha256": "50ec567de9273535211269856564e3d6b0131c065b6b870f4e74f7cb24bf3359"
+        },
+        "original": {
+          "path": "production/portraits/originals/leah.png",
+          "sha256": "d8b17091b43221a6704f96e5442074c55721c92c5909510976aba1f230617bcb",
+          "bytes": 3694001
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/leah-b3c14f14-6468-832c-b532-8450fef0e5a7.json",
+          "sha256": "18eec1da624a816f4c0926f0f57f7dbf8784751d51c998885219674317b8bd23",
+          "bytes": 2558
+        }
+      },
+      {
+        "panel": 41,
+        "decision": "owner_approved_likeness",
+        "person_id": "rachel",
+        "name": "Rachel",
+        "reference": "Genesis 29:16",
+        "worker": "000004",
+        "scheduler_run": "c7e7276e-61b8-8321-8086-f8f3852f9aec",
+        "dispatch": "3e0f8c06ca5c4e1092f0ae359e2a4da5",
+        "profile": {
+          "path": "art-direction/characters/rachel/v1.json",
+          "bytes": 654,
+          "sha256": "a1e1a7c3b35adb374a43884f32495fa2f977a9bfd700d2643e26f91a0c83dda0"
+        },
+        "profile_pointer": "",
+        "profile_record_sha256": "264e10b1bc95dd03212b7db01217a827bb4b1d90c33edd47eb032c8f288f5d38",
+        "prompt": {
+          "path": "production/portraits/prompts/rachel-v1.txt",
+          "bytes": 1038,
+          "sha256": "4c00b117082364c9c1cf432714eef7da683704b930eea071f24984d8f5210c1e"
+        },
+        "original": {
+          "path": "production/portraits/originals/rachel.png",
+          "sha256": "508f0542799160da6ce2f30f1e966eb5ebe5740b5fc9a8d4ceabbe3226859764",
+          "bytes": 3707324
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/rachel-c7e7276e-61b8-8321-8086-f8f3852f9aec.json",
+          "sha256": "f5ec656c5f51e239d3302200b1e2aaefe9f7cb0493ec08b5eb946fe36f40bcfe",
+          "bytes": 2589
+        }
+      },
+      {
+        "panel": 40,
+        "decision": "owner_approved_likeness",
+        "person_id": "irad",
+        "name": "Irad",
+        "reference": "Genesis 4:18",
+        "worker": "000005",
+        "scheduler_run": "906ed378-8674-832f-b06d-f6a2d3e54310",
+        "dispatch": "1ed7749194104a22b9b85c18fdea02dd",
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "profile_pointer": "/people/irad/profile_v1",
+        "profile_record_sha256": "33ad66a85e828f5c55d4a0fb69cd302c28c9c8bddb2d1d2da67451dbe9670e0a",
+        "prompt": {
+          "path": "production/portraits/prompts/irad-v1.txt",
+          "bytes": 1234,
+          "sha256": "c5dd93e8f122f4dfa12629373f197da71d5d607dab141b5b29dc42746453855a"
+        },
+        "original": {
+          "path": "production/portraits/originals/irad.png",
+          "sha256": "b0f158acf9e9ce3a6c5796f421a514f96a740648b006e768f5943ea0e04a4f92",
+          "bytes": 3528457
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/irad-906ed378-8674-832f-b06d-f6a2d3e54310.json",
+          "sha256": "52bf2c6bdb7bbf4566743aea09eb2cc049febf6c746511435554e6d84f6d68ee",
+          "bytes": 2791
+        }
+      },
+      {
+        "panel": 42,
+        "decision": "owner_approved_likeness",
+        "person_id": "mehujael",
+        "name": "Mehujael",
+        "reference": "Genesis 4:18",
+        "worker": "000005",
+        "scheduler_run": "331014ff-6ce0-8330-b351-7b56ba57cdcf",
+        "dispatch": "9d6e02a68e5f488a9558f206a5722c25",
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "profile_pointer": "/people/mehujael/profile_v1",
+        "profile_record_sha256": "e4cc0767034c59bd33deb462483f162a9231876fd1cae5fcdc077cd3f4338396",
+        "prompt": {
+          "path": "production/portraits/prompts/mehujael-v1.txt",
+          "bytes": 1240,
+          "sha256": "a30c7f171b003078a6c67544b6ab513c068e0bd75d2496a98a59587aa5709b15"
+        },
+        "original": {
+          "path": "production/portraits/originals/mehujael.png",
+          "sha256": "55ace47abd0fa05afa331c0beebac3f26ebb945af17d63eec2da445bf5a959f7",
+          "bytes": 3453702
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/mehujael-331014ff-6ce0-8330-b351-7b56ba57cdcf.json",
+          "sha256": "ff687b163e777fc983586f480bca4a67e81cde1df711fdd75fd413d1e7f6de66",
+          "bytes": 2809
+        }
+      },
+      {
+        "panel": 43,
+        "decision": "owner_approved_likeness",
+        "person_id": "methusael",
+        "name": "Methusael",
+        "reference": "Genesis 4:18",
+        "worker": "000004",
+        "scheduler_run": "d17ff5d3-e668-8324-81e0-972ab48830ee",
+        "dispatch": "9452f9fa0cbf4fb2be9c27dc4dd182ff",
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "profile_pointer": "/people/methusael/profile_v1",
+        "profile_record_sha256": "68db31778a878e1b8f42b341f454cedb828142bae91bc873490f0fd74c52fc4f",
+        "prompt": {
+          "path": "production/portraits/prompts/methusael-v1.txt",
+          "bytes": 1250,
+          "sha256": "0a9f0e0ee14515d9f93866bdb81b66257028ea26dd9255408cfbf62b8f784cff"
+        },
+        "original": {
+          "path": "production/portraits/originals/methusael.png",
+          "sha256": "237e139950f4c8859b75b7fb1fda7f4bb1d93d48918b3b2a1730636ded152ba4",
+          "bytes": 3686424
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/methusael-d17ff5d3-e668-8324-81e0-972ab48830ee.json",
+          "sha256": "e1f6ea10856c1eba666cf876f723f87b188b46fdf78a2bf897f5c0d2388b302e",
+          "bytes": 2822
+        }
+      },
+      {
+        "panel": 44,
+        "decision": "owner_approved_likeness",
+        "person_id": "lamech-son-of-methusael",
+        "name": "Lamech",
+        "reference": "Genesis 4:18",
+        "worker": "000005",
+        "scheduler_run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+        "dispatch": "868ceff0bf4e4fa2a7136fe46ba41edd",
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "profile_pointer": "/people/lamech-son-of-methusael/profile_v1",
+        "profile_record_sha256": "7524a3cad6c1c7acc124255ce9a355a035ad5c5c7d8bab0774d8b8169b9cd7a2",
+        "prompt": {
+          "path": "production/portraits/prompts/lamech-son-of-methusael-v1.txt",
+          "bytes": 1331,
+          "sha256": "480d2b6fabeb13fd1910c53ffdeb8bd9601ae1502e6b7dad43705a2989214c2e"
+        },
+        "original": {
+          "path": "production/portraits/originals/lamech-son-of-methusael.png",
+          "sha256": "ca059d35af76a3f2761db4d4da37e67d1424fcf20523818f257a18ef456ba9a1",
+          "bytes": 3473248
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/lamech-son-of-methusael-43ee0c46-a254-832d-a521-69002cc5eeaf.json",
+          "sha256": "6c7ca21886e606ae5f91a29796fc714a116fa00863aea55a8909c7f4490538d2",
+          "bytes": 2945
+        }
+      },
+      {
+        "panel": 45,
+        "decision": "owner_approved_likeness",
+        "person_id": "adah-wife-of-lamech",
+        "name": "Adah",
+        "reference": "Genesis 4:19",
+        "worker": "000004",
+        "scheduler_run": "e62efc36-8294-832a-b8d6-dc96ac7c3daa",
+        "dispatch": "baf83ea906cc49fda68f92ab0fa72484",
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "profile_pointer": "/people/adah-wife-of-lamech/profile_v1",
+        "profile_record_sha256": "c244decfd514fd547279ecca4888130200aa79ac26962ea4cb1eb8bea580658a",
+        "prompt": {
+          "path": "production/portraits/prompts/adah-wife-of-lamech-v1.txt",
+          "bytes": 1211,
+          "sha256": "16fb04f40357accc98c6d10ac340232bde6540f3b0b05942dc31611dd5b6b9da"
+        },
+        "original": {
+          "path": "production/portraits/originals/adah-wife-of-lamech.png",
+          "sha256": "2e3bb9f4f46a6a395a55e9fa714f5af81c9e71763780d579c088f8afef127fe6",
+          "bytes": 3421512
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/adah-wife-of-lamech-e62efc36-8294-832a-b8d6-dc96ac7c3daa.json",
+          "sha256": "4d2791837d21986c06a2033f5cfe9d62e03b2adaf8cadb341c5f3da228e35bb0",
+          "bytes": 2813
+        }
+      },
+      {
+        "panel": 46,
+        "decision": "owner_approved_likeness",
+        "person_id": "zillah",
+        "name": "Zillah",
+        "reference": "Genesis 4:19",
+        "worker": "000004",
+        "scheduler_run": "2d251f20-b4e4-8323-9e87-02cf1c3e3421",
+        "dispatch": "324b13ee46ef456db8ec9a6ed2b80d0a",
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "profile_pointer": "/people/zillah/profile_v1",
+        "profile_record_sha256": "ea72366c3689039d40623c07d90098ebf772ef764217d0d602c6a381cac2b348",
+        "prompt": {
+          "path": "production/portraits/prompts/zillah-v1.txt",
+          "bytes": 1214,
+          "sha256": "ac0de39a87d2cfcbdfac5d9804f22e4d3abac61d78147f8529fa819b9c316c6e"
+        },
+        "original": {
+          "path": "production/portraits/originals/zillah.png",
+          "sha256": "8da4654cdb71585f7e99f4d24b735c85f2c32344bd987aca4f353f26d2693f6f",
+          "bytes": 3499797
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/zillah-2d251f20-b4e4-8323-9e87-02cf1c3e3421.json",
+          "sha256": "37ff7529c8c1f53b88661ad367cf97e274b3e9e07d8279f48808f358995a13ed",
+          "bytes": 2777
+        }
+      },
+      {
+        "panel": 47,
+        "decision": "owner_approved_likeness",
+        "person_id": "jabal",
+        "name": "Jabal",
+        "reference": "Genesis 4:20",
+        "worker": "000004",
+        "scheduler_run": "19fc3faf-e894-8330-9013-09ff0f4272ff",
+        "dispatch": "aa278d1a11bc4613983c556a085a679f",
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "profile_pointer": "/people/jabal/profile_v1",
+        "profile_record_sha256": "333a121c286acd787e9160c293262d3df8e9ee48f74a3709c8817a4aaca5b07c",
+        "prompt": {
+          "path": "production/portraits/prompts/jabal-v1.txt",
+          "bytes": 1192,
+          "sha256": "06b0bf42651eb124133147b83339756ea36fcc8c72d3b6c6eef45f73875326e9"
+        },
+        "original": {
+          "path": "production/portraits/originals/jabal.png",
+          "sha256": "3b3ac6342eed40c15ee81fa60851d9b4770ccac1193baa2cf558f21a77ef8254",
+          "bytes": 3577704
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/jabal-19fc3faf-e894-8330-9013-09ff0f4272ff.json",
+          "sha256": "a7f5e0545c5d96b66aa888fe6e8617e50c3a034a214695757de6b719414dcb5d",
+          "bytes": 2752
+        }
+      },
+      {
+        "panel": 48,
+        "decision": "owner_approved_likeness",
+        "person_id": "jubal",
+        "name": "Jubal",
+        "reference": "Genesis 4:21",
+        "worker": "000004",
+        "scheduler_run": "95a4677e-dcc4-8325-aba5-aae74408e4ff",
+        "dispatch": "0272d6eccee145488b73c9423b754925",
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "profile_pointer": "/people/jubal/profile_v1",
+        "profile_record_sha256": "57a8c032c8b9ce79d6977dc475441738b491a21a2f26ead3eddd16842db613a4",
+        "prompt": {
+          "path": "production/portraits/prompts/jubal-v1.txt",
+          "bytes": 1213,
+          "sha256": "68eb7824db9f88ab94f59758a189dd7f7d875d381a7425cd9f434e7c30cf10a4"
+        },
+        "original": {
+          "path": "production/portraits/originals/jubal.png",
+          "sha256": "5b45c93b6c522a2b7f6dbe52a36c6098c00f0d8df625620750ea559fe438ab77",
+          "bytes": 3560921
+        },
+        "receipt": {
+          "path": "production/portraits/receipts/jubal-95a4677e-dcc4-8325-aba5-aae74408e4ff.json",
+          "sha256": "26b473d38e0bb25029a9a0e04d89d41d0a95e5d99da54c17499b443d99bc77e6",
+          "bytes": 2773
+        }
+      }
+    ],
+    "verification": "The 13 exact original paths and SHA-256 values match the issue comment in order. Each decision matches the ordered key member, saved worker row and receipt, actual original bytes, exact prompt, full profile file and canonical digest of the individual pinned profile record. The worker’s owner_review field records its generation-time pending state. Mark’s later owner record supplies the approval."
+  },
+  "keys": {
+    "pillow": "13.0.0",
+    "jpeg_turbo": "3.2.0",
+    "source_key_receipt": {
+      "path": "production/portraits/keys/jubal/receipt.json",
+      "bytes": 2189,
+      "sha256": "0218fe5ba082075193e39c8ad9a23851e0bfa86e5683344793f738bbf2e9fb61"
+    },
+    "outputs": [
+      {
+        "path": "production/portraits/keys/jubal/key-001.png",
+        "bytes": 201952,
+        "sha256": "f47bd94ccc8c546be9e4001e7742d12c1a685d4acee3ca039b8a72a4a267d8a7",
+        "git_blob": "18de82f1f28e6e811871199cffcfd110c33b84ce",
+        "byte_identical": true,
+        "width": 330,
+        "height": 430,
+        "mime_type": "image/png"
+      },
+      {
+        "path": "production/portraits/keys/jubal/full-resolution.jpg",
+        "bytes": 976589,
+        "sha256": "2b1989f3b421ca21d3d7796d486fe6c68011d52aed7763ddd7b2a8ee0452b66f",
+        "git_blob": "7cbece8df0fc844df4e7bf1780bc0119ed61305e",
+        "byte_identical": true,
+        "width": 1118,
+        "height": 1596,
+        "mime_type": "image/jpeg"
+      },
+      {
+        "path": "production/portraits/keys/overview-48/key.jpg",
+        "bytes": 3215488,
+        "sha256": "34181a1276256c8435d33dd500407006ff54868909f6f3f39cf41a2d6836c828",
+        "git_blob": "d56cfb0079bafe9b2b91a358b086f9b884a96946",
+        "byte_identical": true,
+        "width": 1980,
+        "height": 3440,
+        "mime_type": "image/jpeg"
+      },
+      {
+        "path": "production/portraits/keys/overview-48/members.json",
+        "bytes": 49219,
+        "sha256": "3e132d4046ea32d665ec2879f214e8b5d73b89f2cb954ae24202f2d8871db1d1",
+        "git_blob": "85a60f1dc733bc0930ce51a5868f3cfec353d59d",
+        "byte_identical": true
+      },
+      {
+        "path": "production/portraits/keys/overview-47/key.jpg",
+        "bytes": 3157795,
+        "sha256": "c1a108fe7d3cf14f395113d9eb272f190b7b54bbedf999ec218b176467c6e41c",
+        "git_blob": "16b89212442bf0321ef919c1212e2b73589983bc",
+        "byte_identical": true,
+        "width": 1980,
+        "height": 3440,
+        "mime_type": "image/jpeg"
+      }
+    ],
+    "historical_key_outputs": [
+      {
+        "path": "art-direction/reference-recovery/noah-household-key.png",
+        "bytes": 1707912,
+        "sha256": "b49f068ae09274aa1518b7a2581d3464006d5570e0808de7f0bd69e5acd910d2",
+        "git_blob": "6b279cfbbd557e52aa02a53bdc78ef4e53a46e1f",
+        "byte_identical": true,
+        "width": 1320,
+        "height": 860,
+        "mime_type": "image/png"
+      },
+      {
+        "path": "art-direction/reference-recovery/early-family-six-key.png",
+        "bytes": 1314152,
+        "sha256": "da0993009433818bdb674f6781df0037212cc3765e36bffe91e9688dfc68ee1e",
+        "git_blob": "6a34410a36e67313e092c4805f93c970a34a65e9",
+        "byte_identical": true,
+        "width": 990,
+        "height": 860,
+        "mime_type": "image/png"
+      }
+    ],
+    "originals_fingerprinted_and_decoded": 48,
+    "prior_order_preserved_through_panel": 47,
+    "ordered_people": [
+      "adam",
+      "eve",
+      "cain",
+      "abel",
+      "cains-wife",
+      "enoch-son-of-cain",
+      "seth",
+      "enos",
+      "noah",
+      "noahs-wife",
+      "shem",
+      "shems-wife",
+      "ham",
+      "hams-wife",
+      "japheth",
+      "japheths-wife",
+      "nimrod",
+      "terah",
+      "abraham",
+      "sarah",
+      "bera",
+      "melchizedek",
+      "hagar",
+      "ishmael",
+      "lot",
+      "lots-wife",
+      "lots-elder-daughter",
+      "lots-younger-daughter",
+      "abimelech-abraham",
+      "pharaoh-abram",
+      "rebekah",
+      "ephron",
+      "rebekahs-mother",
+      "laban",
+      "esau",
+      "jacob",
+      "ahuzzath",
+      "leah",
+      "isaac",
+      "irad",
+      "rachel",
+      "mehujael",
+      "methusael",
+      "lamech-son-of-methusael",
+      "adah-wife-of-lamech",
+      "zillah",
+      "jabal",
+      "jubal"
+    ],
+    "verification": "Rebuilt the Jubal batch PNG, the full-resolution labeled JPEG, and the 48-person master JPEG plus ordered JSON. All four outputs reproduced byte for byte against the pinned assignment and the inspected main. The 14 historical tiles were rebuilt through their original two key layouts from the fingerprinted source portraits and both historical PNGs matched exactly. The unchanged first 47 members reproduced their previous master JPEG byte for byte with the 48th tile blank.",
+    "caption_check": "I inspected the individual batch, the full-resolution caption and panel 48 in the master. Each reads Jubal, Genesis 4:21."
+  },
+  "worker_b_attribution_hold": {
+    "person_id": "lamech-son-of-methusael",
+    "scheduler_run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+    "recorded_completed_at": "2026-12-11T20:27:55.787429Z",
+    "saved_at": "2026-12-11T20:35:00+00:00",
+    "dispatch": "868ceff0bf4e4fa2a7136fe46ba41edd",
+    "disposition": "The matching terminal result reports a duplicate execution that stopped with zero calls. The subsequent saved original and receipt identify the same occurrence and a spent dispatch. The verified original is valid for the comparison, and attribution to the originating execution remains open. Preserve the discrepancy, receipt and spent dispatch.",
+    "terminal_result_verified": true,
+    "slot_finished_with_no_next_occurrence": true,
+    "terminal_result_created_at": "2026-12-11T20:27:55.511691Z"
+  },
+  "owner_authority": "Mark alone approves likenesses. This report verifies the existing owner evidence and records independent pixel and provenance findings.",
+  "local_validation": {
+    "base_commit": "6606881e5f864be79bcdb5ec3558251274724e1d",
+    "full_history_tests_passed": 62,
+    "scene_queue_validation": "passed",
+    "offline_gallery_static_check": "passed",
+    "preserved_assets_verified": 195,
+    "scripture_checksum": "passed"
+  }
+}
