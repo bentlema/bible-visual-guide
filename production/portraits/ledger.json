@@ -1494,7 +1494,7 @@
     "tubalcain": {
       "id": "bbd70effe3b04c0da2c29157e89a6799",
       "worker": "000004",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "d385dcf7b9a31c893d49f2654d246d5a9d8c1427",
       "run": "c20c1cb1-5574-8323-8e3f-afba0ed9d6ed",
       "claimed_from": "a3386ce83f4f7ffcdc86b66b45568b7b05de08d9",
@@ -1510,7 +1510,11 @@
         "path": "art-direction/character-registry/genesis-v1.json",
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
-      }
+      },
+      "dispatch": "ee38f1e43dbf4e0c8414b6f5bb41e28f",
+      "authorized_at": "2026-12-12T01:49:16+00:00",
+      "reserved_head": "d476be5e70ac72ffa4f86f1883b21d662750d460",
+      "proof": "bcb064b893fb4aa548409b758e84f91d866a7d55e18a04a6a129cb4fb7ebaef2"
     }
   },
   "retired_zero_call_assignments": {
