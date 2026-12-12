@@ -35,6 +35,18 @@ class StoreTests(unittest.TestCase):
                                         lambda: self.now)
         self.token = store.fence.new_token()
         self.source = self.store.head()
+        self.approve_fixture_history()
+
+    def approve_fixture_history(self):
+        pin = self.f.ledger.pin(store.LEDGER)["sha256"]
+        override = patch.object(store, "REVIEWED_V1_SHA256", pin)
+        override.start()
+        self.addCleanup(override.stop)
+
+    def push_fixture_source(self):
+        proposed = store.git(self.f.root, "rev-parse", "HEAD")
+        with store._permit_transition(self.bare, self.store.head(), proposed):
+            store.git(self.f.root, "push", "-q", self.bare, "HEAD:" + store.REF)
 
     def state(self):
         return json.loads(store.git(self.bare, "show", self.store.head() + ":" + str(store.LEDGER)))
@@ -59,7 +71,7 @@ class StoreTests(unittest.TestCase):
         self.f.put(fixture.module.MANIFEST, self.f.manifest)
         store.git(self.f.root, "-c", "user.name=Fixture", "-c", "user.email=f@example.invalid",
                   "commit", "-qam", "Changed manifest")
-        store.git(self.f.root, "push", self.bare, "HEAD:" + store.REF)
+        self.push_fixture_source()
         head = self.store.head()
         with self.assertRaises(store.fence.FenceError):
             self.store.migrate(head)
@@ -238,7 +250,7 @@ class StoreTests(unittest.TestCase):
         store.git(self.f.root, "add", ".")
         store.git(self.f.root, "-c", "user.name=Fixture", "-c", "user.email=f@example.invalid",
                   "commit", "-qm", "Historical fixture")
-        store.git(self.f.root, "push", "-q", self.bare, "HEAD:" + store.REF)
+        self.push_fixture_source()
         return self.store.head()
 
     def test_daily_one_across_occurrences_and_clock_rollback(self):
@@ -254,6 +266,7 @@ class StoreTests(unittest.TestCase):
         legacy.update(manifest=self.f.ledger.pin(store.MANIFEST), review=self.f.ledger.pin(store.REVIEW))
         self.f.put(store.LEDGER, legacy)
         self.cap.update(total=2, remaining=2)
+        self.approve_fixture_history()
         self.store.migrate(self.publish_source())
         self.now += 1  # Boise midnight
         for action in ("claim", "reserve", "authorize"):
@@ -318,11 +331,32 @@ class StoreTests(unittest.TestCase):
         original = self.f.tmp / "staged" / "result"
         original.write_bytes(fixture.png())
         row = self.f.op("record", dispatch=dispatch, original=original)
+        self.approve_fixture_history()
         self.f.ledger.file(row["receipt"]["path"]).unlink()
         expected = self.publish_source()
         with self.assertRaises((OSError, store.q.QueueError)):
             self.store.migrate(expected)
         self.assertEqual(expected, self.store.head())
+
+    def test_omitted_assignment_rejected_with_intact_artifacts(self):
+        self.f.assignment = self.f.ledger.assign("seth", "000004")["id"]
+        self.f.op("claim")
+        self.f.op("begin")
+        dispatch = self.f.op("authorize")["dispatch"]
+        self.f.op("verify-dispatch", dispatch=dispatch)
+        original = self.f.tmp / "staged" / "result"
+        original.write_bytes(fixture.png())
+        row = self.f.op("record", dispatch=dispatch, original=original)
+        self.approve_fixture_history()
+        legacy = store.q.strict_json(self.f.ledger.file(store.LEDGER))
+        del legacy["assignments"]["seth"]
+        self.f.put(store.LEDGER, legacy)
+        head = self.publish_source()
+        with self.assertRaisesRegex(store.fence.FenceError, "Unreviewed historical ledger"):
+            self.store.migrate(head)
+        self.assertEqual(self.store.head(), head)
+        for key in ("original", "receipt"):
+            self.assertEqual(self.f.ledger.pin(row[key]["path"]), row[key])
 
     def test_ref_protection_and_consumption_survive_replay(self):
         self.hook.chmod(0o644)
@@ -336,13 +370,19 @@ class StoreTests(unittest.TestCase):
         calls = []
         self.store.consume_for_fixture(auth, "000004", self.f.run_id, self.token, "seth", "dispatch", calls.append)
         spent = self.store.head()
-        for args in [(store.REF, auth, spent), ("-d", store.REF, spent)]:
+        before = self.state()
+        tree = store.git(self.bare, "rev-parse", auth + "^{tree}")
+        successor = store.git(self.bare, "-c", "user.name=Fixture", "-c", "user.email=f@example.invalid",
+                              "commit-tree", tree, "-p", spent, "-m", "Unauthorized replacement")
+        for args in [(store.REF, successor, spent), (store.REF, auth, spent), ("-d", store.REF, spent),
+                     ("refs/heads/unmanaged", spent)]:
             with self.assertRaises(subprocess.CalledProcessError):
                 store.git(self.bare, "update-ref", *args)
         with self.assertRaises(store.fence.FenceError):
             self.store.consume_for_fixture(auth, "000004", self.f.run_id, self.token,
                                            "seth", "dispatch", calls.append)
         self.assertEqual(self.store.head(), spent)
+        self.assertEqual(self.state(), before)
         self.assertEqual(len(calls), 1)
 
 

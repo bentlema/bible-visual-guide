@@ -1,4 +1,5 @@
 """Draft-only v2 adapter for a local bare fixture repository. No native tool entry."""
+from contextlib import contextmanager
 import hashlib
 import json
 import os
@@ -34,7 +35,13 @@ def reviewed(queue, state):
     return people
 
 
-def verify_history(queue, legacy, people):
+# Ledger bytes independently inventoried by Reviewer 000006 on main 51bf859.
+REVIEWED_V1_SHA256 = "77520aa823affdddf406557515b63ada9e649027df80252a7730312d693b3c2c"
+
+
+def verify_history(queue, legacy, people, approved_sha256=REVIEWED_V1_SHA256):
+    fence.require(queue.pin(LEDGER)["sha256"] == approved_sha256, "Unreviewed historical ledger")
+
     def pinned(pin):
         fence.require(queue.pin(pin["path"]) == pin, "Historical evidence pin changed")
         return q.strict_json(queue.file(pin["path"]))
@@ -85,10 +92,25 @@ def verify_history(queue, legacy, people):
 REF_HOOK = """#!/bin/sh
 [ "$1" = prepared ] || exit 0
 while read -r old new ref; do
-    [ "$ref" = refs/heads/portrait-fixture ] || continue
-    git merge-base --is-ancestor "$old" "$new" || exit 1
+    [ "$ref" = refs/heads/portrait-fixture ] || exit 1
+    [ "$(git rev-list --parents -n 1 "$new")" = "$new $old" ] || exit 1
+    permits=$(git rev-parse --git-path fixture-permits) || exit 1
+    [ -f "$permits/$old-$new" ] || exit 1
 done
 """
+
+
+@contextmanager
+def _permit_transition(bare, old, new):
+    """Local fixture service only. Git clients cannot create bare-directory permits."""
+    permits = bare / "fixture-permits"
+    permits.mkdir(mode=0o700, exist_ok=True)
+    permit = permits / (old + "-" + new)
+    permit.touch(mode=0o600, exist_ok=False)
+    try:
+        yield
+    finally:
+        permit.unlink()
 
 
 def day(epoch):
@@ -138,7 +160,7 @@ class FixtureStore:
                       "Missing verified forward-only fixture hook")
         return git(self.bare, "rev-parse", REF)
 
-    def publish(self, expected, change):
+    def _publish(self, expected, change):
         fence.require(self.head() == expected, "Stale fixture head")
         with tempfile.TemporaryDirectory() as tmp:
             root = Path(tmp)
@@ -157,14 +179,15 @@ class FixtureStore:
             # Each candidate has the exact expected parent and a unique commit.
             # Ambiguous acknowledgement never grants tool entry or triggers a replay.
             fence.require(git(root, "rev-parse", "HEAD^") == expected, "Unexpected proposal parent")
-            git(root, "push", "-q", "--force-with-lease=" + REF + ":" + expected, "origin", "HEAD:" + REF)
+            with _permit_transition(self.bare, expected, proposed):
+                git(root, "push", "-q", "origin", "HEAD:" + REF)
             fence.require(self.head() == proposed, "Winning transition no longer current")
             return proposed
 
     def migrate(self, expected):
         def change(queue, legacy):
             people = reviewed(queue, legacy)
-            verify_history(queue, legacy, people)
+            verify_history(queue, legacy, people, REVIEWED_V1_SHA256)
             state = fence.migrate(legacy, q.strict_json(queue.file(MANIFEST)))
             now = int(self.clock())
             for row in legacy["assignments"].values():
@@ -174,7 +197,7 @@ class FixtureStore:
             state["last_at"] = now
             state["source"] = {"head": expected, "ledger": queue.pin(LEDGER)}
             return state, []
-        return self.publish(expected, change)
+        return self._publish(expected, change)
 
     def consume_for_fixture(self, expected, worker, occurrence, token, person, dispatch, fake_call):
         """Only the caller that published consumption can cross this test seam."""
@@ -218,7 +241,7 @@ class FixtureStore:
             state = fence.advance(state, revision, person, token, action, now=now, dispatch=dispatch)
             state["jobs"][person]["charge_times"].append(now)
             return state, []
-        return self.publish(expected, change)
+        return self._publish(expected, change)
 
 
 def record(queue, state, people, person, token, dispatch, original, now):
