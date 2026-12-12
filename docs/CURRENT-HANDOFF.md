@@ -4,6 +4,16 @@
 
 <!-- issue18-runtime -->
 
+## December 11 · All 48 published portraits independently reviewed
+
+At 7:22 p.m. Boise time, the coordinator reconciled main at `1f56c21946704ba82cebcc73222d6de4aa016288` and the actual terminal records. [Jubal’s published independent review](../production/portraits/reviews/dd0c7f81-6444-8325-8bea-b5489a0715ac.json) matches Reviewer 000006’s terminal result. The reviewer reproduced all three Jubal keys and the ordered manifest, and verified the thirteen owner decisions. The coordinator decoded all 48 originals and verified their original, profile and available prompt/receipt fingerprints. [Portrait index with individual links](../production/portraits/keys/overview-48/README.md) · [Master comparison key](../production/portraits/keys/overview-48/key.jpg).
+
+All 90 chapters and 2,746 verses are inventoried. There are 421 registry records, 387 identified people and 409 proposed profiles including 22 unresolved identities. The finite manifest validates at 373 entries. The ledger has 33 saved worker portraits, one spent Isaac row (separate owner original recovered) and one outstanding Tubalcain dispatch. With 14 historical originals and Isaac, 48 of 387 people (12.4%) have published, owner-approved, independently reviewed portraits. 339 still lack originals, including Tubalcain; 338 allowlisted identities have never been assigned. No owner likeness decision is due. The narrative queue is disabled; seven open PR heads have successful CI.
+
+Worker A and Worker B have finished one-time schedules. Both terminal reports came from executions that observed another execution under the same UUID. B’s Lamech is saved and verified. A’s Tubalcain is authorized with no published original or receipt at this checkpoint. A duplicate execution’s zero-call result cannot release either slot. [Independent reconciliation assignment and evidence](../production/portraits/incidents/tubalcain-lamech-review.md). Next action is independent reconciliation, then coordinator verification against actual reviewer publication and terminal result. Neither worker has a new assignment.
+
+
+
 ## December 11 · Jubal and the 48-person master
 
 At 6:19 p.m. MST, Worker A’s completed Jubal result matched the ledger, receipt, original and exact prompt on main at d385dcf7b9a31c893d49f2654d246d5a9d8c1427. [Worker push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48908305398) · [Jubal’s original, profile, prompt and receipt](../production/portraits/keys/jubal/README.md) · [Full-resolution label](../production/portraits/keys/jubal/full-resolution.jpg) · [48-person master key](../production/portraits/keys/overview-48/key.jpg).

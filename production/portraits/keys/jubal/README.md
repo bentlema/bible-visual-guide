@@ -2,7 +2,7 @@
 
 Source commit `d385dcf7b9a31c893d49f2654d246d5a9d8c1427`.
 
-Each panel shows the full original. Mark approved this likeness on December 11. Independent visual review is pending.
+Each panel shows the full original. Mark approved this likeness on December 11. Reviewer 000006 completed the [independent visual and source review](../../reviews/dd0c7f81-6444-8325-8bea-b5489a0715ac.json).
 
 ## [Comparison key 1](key-001.png)
 
