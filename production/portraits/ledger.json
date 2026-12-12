@@ -1451,7 +1451,7 @@
     "jubal": {
       "id": "0b3bd8c8331a4175a288613f99f24630",
       "worker": "000004",
-      "state": "dispatched",
+      "state": "saved",
       "assigned_from": "cba4af6f6df3b2ec591d2f189de509e4dae96e01",
       "run": "95a4677e-dcc4-8325-aba5-aae74408e4ff",
       "claimed_from": "6261072b2a189877d636fa49cf9fcd1e080f7236",
@@ -1471,7 +1471,25 @@
       "dispatch": "0272d6eccee145488b73c9423b754925",
       "authorized_at": "2026-12-12T00:43:25+00:00",
       "reserved_head": "58deea94a721cfada65067eb0db506466773273c",
-      "proof": "0f6524a81a91a8eee4994575ee211e3e2c5999003b8ade3985a5316d55ca435e"
+      "proof": "0f6524a81a91a8eee4994575ee211e3e2c5999003b8ade3985a5316d55ca435e",
+      "original": {
+        "path": "production/portraits/originals/jubal.png",
+        "sha256": "5b45c93b6c522a2b7f6dbe52a36c6098c00f0d8df625620750ea559fe438ab77",
+        "bytes": 3560921
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "dispatch_head": "d7d1158ad21b8b2ed715c6cdaa6429fc04b7ef3c",
+      "saved_at": "2026-12-12T00:47:06+00:00",
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jubal-95a4677e-dcc4-8325-aba5-aae74408e4ff.json",
+        "sha256": "26b473d38e0bb25029a9a0e04d89d41d0a95e5d99da54c17499b443d99bc77e6",
+        "bytes": 2773
+      }
     }
   },
   "retired_zero_call_assignments": {

@@ -1,0 +1,44 @@
+{
+  "person_id": "jubal",
+  "id": "0b3bd8c8331a4175a288613f99f24630",
+  "worker": "000004",
+  "state": "saved",
+  "assigned_from": "cba4af6f6df3b2ec591d2f189de509e4dae96e01",
+  "run": "95a4677e-dcc4-8325-aba5-aae74408e4ff",
+  "claimed_from": "6261072b2a189877d636fa49cf9fcd1e080f7236",
+  "reserved_at": "2026-12-12T00:39:35+00:00",
+  "reserved_from": "bd55ca926014fc6ba325e628a4951c6009915cdf",
+  "attempt": "62032c63e19b41989c20fb8a0cad52b3",
+  "prompt": {
+    "path": "production/portraits/prompts/jubal-v1.txt",
+    "bytes": 1213,
+    "sha256": "68eb7824db9f88ab94f59758a189dd7f7d875d381a7425cd9f434e7c30cf10a4"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "dispatch": "0272d6eccee145488b73c9423b754925",
+  "authorized_at": "2026-12-12T00:43:25+00:00",
+  "reserved_head": "58deea94a721cfada65067eb0db506466773273c",
+  "proof": "0f6524a81a91a8eee4994575ee211e3e2c5999003b8ade3985a5316d55ca435e",
+  "original": {
+    "path": "production/portraits/originals/jubal.png",
+    "sha256": "5b45c93b6c522a2b7f6dbe52a36c6098c00f0d8df625620750ea559fe438ab77",
+    "bytes": 3560921
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "dispatch_head": "d7d1158ad21b8b2ed715c6cdaa6429fc04b7ef3c",
+  "saved_at": "2026-12-12T00:47:06+00:00",
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Jubal. Identity in Genesis 4:21: Brother of Jabal. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide midface, tapered chin. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: high bridge, blunt tip. Hair: deep brown straight hair, angled hairline. Complexion: deep brown with red undertones. Build: tall, sloping shoulders. Garment: pale woven tunic beneath a brown mantle. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "provider_usage": "unavailable"
+}
