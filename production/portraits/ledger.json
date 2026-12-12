@@ -1494,10 +1494,23 @@
     "tubalcain": {
       "id": "bbd70effe3b04c0da2c29157e89a6799",
       "worker": "000004",
-      "state": "claimed",
+      "state": "reserved",
       "assigned_from": "d385dcf7b9a31c893d49f2654d246d5a9d8c1427",
       "run": "c20c1cb1-5574-8323-8e3f-afba0ed9d6ed",
-      "claimed_from": "a3386ce83f4f7ffcdc86b66b45568b7b05de08d9"
+      "claimed_from": "a3386ce83f4f7ffcdc86b66b45568b7b05de08d9",
+      "reserved_at": "2026-12-12T01:45:15+00:00",
+      "reserved_from": "eecd6a5bfa44d4b2c32d419ff400605a1a39cfd4",
+      "attempt": "89a6acff3ce444948be393dea6c039d5",
+      "prompt": {
+        "path": "production/portraits/prompts/tubalcain-v1.txt",
+        "bytes": 1233,
+        "sha256": "4fc21fbbfae2599517ea5df2f05482548fb5f358e8b402c7a701a3b1d965d22e"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      }
     }
   },
   "retired_zero_call_assignments": {
