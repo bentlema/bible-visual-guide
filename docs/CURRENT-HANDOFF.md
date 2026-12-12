@@ -2,6 +2,12 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
+## December 12 · Publication admission and process-death recovery
+
+At 13:26 Boise, Coordinator 000003 was the only active scheduled project writer. The scheduler recorded Reviewer 000006 occurrence `55f72cd7-4790-8333-8a09-23b240b07c4a` completed after a later actual start at 19:23:23 UTC. Its [review](https://github.com/bentlema/bible-visual-guide/pull/22#pullrequestreview-6314898567) requested two fixes on `acd1543b12e2d9efc6da89502c3416629dd29972`. [Parent CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49015189287) passed 126 tests. A/B had finished, C and 000008 were paused.
+
+The draft now serializes scheduler revocation and terminal status with durable admission. A service-owned Git lock replaces the prepared subprocess. Disposable tests check the transaction boundary, service SIGKILL after scheduler acceptance, foreign lock preservation, same-tip restore and privileged rewind before acknowledgement. See the [fixture protocol](ISSUE-21-WATCHDOG.md#disposable-git-publication) and [PR timeline](https://github.com/bentlema/bible-visual-guide/pull/22) for successor and CI. Next reviewer should independently exercise lock ownership, scheduler ordering, restore and bypass on this successor. Live dispatch correlation, writer isolation, bypass inventory and an independently retained restore checkpoint remain open. Keep 000008 and C paused and A/B held.
+
 ## December 12 · Disposable Git publication
 
 At 12:10 p.m. Boise, draft PR #22 was at `12a9ec2a88815fff298e7d2868c173cd91014aa4`, with base `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. [Parent validation and the separate read-only review disposition](https://github.com/bentlema/bible-visual-guide/pull/22#issuecomment-7657032532) recorded 118 passing CI tests. The latest formal Reviewer 000006 submission was on the preceding SHA. Only Coordinator 000003 reported an active occurrence. A and B had finished, and C and 000008 were paused.

@@ -1,5 +1,8 @@
 import multiprocessing
 import os
+import signal
+import sqlite3
+from contextlib import contextmanager, closing
 from pathlib import Path
 import subprocess
 import sys
@@ -94,7 +97,7 @@ class GitPublicationTests(unittest.TestCase):
             self.s.reserve(self.rev(), self.op)
         self.assertEqual(self.s.git_head(), self.parent)
 
-    def crash(self, after_git):
+    def crash(self, after_git, rewind_pending=False):
         token = self.writer()
         rev = self.rev()
         def publisher():
@@ -119,7 +122,11 @@ class GitPublicationTests(unittest.TestCase):
         self.assertEqual(self.rev(), rev + 1)
         with self.assertRaises(RecoveryError):
             self.check(self.s.git_head(), 2)
+        if rewind_pending:
+            git(self.s.bare, "-c", "core.hooksPath=/dev/null", "update-ref", REF, self.parent, self.child)
         self.s.finish(self.rev())
+        with transaction(self.s.scheduler.path) as db:
+            self.assertEqual(db.execute("SELECT count(*) FROM deliveries").fetchone(), (1,))
         attempt = self.s.read()["operations"][self.op]["attempts"][-1]
         self.assertEqual(attempt["published"], self.s.git_head())
         self.assertEqual(self.s.git_head(), self.child)
@@ -132,6 +139,9 @@ class GitPublicationTests(unittest.TestCase):
 
     def test_crash_after_git_before_sql_ack(self):
         self.crash(True)
+
+    def test_privileged_rewind_before_ack_reapplies_child(self):
+        self.crash(True, rewind_pending=True)
 
     def test_competing_child_after_admission_holds_intent(self):
         token = self.writer()
@@ -184,3 +194,86 @@ class GitPublicationTests(unittest.TestCase):
             self.check(self.parent, 3)
         with self.assertRaises(RecoveryError):
             self.s.publish(self.rev(), self.op, token, self.child)
+
+    def test_revocation_before_admission(self):
+        token = self.writer()
+        attempt = self.s.read()["operations"][self.op]["attempts"][-1]
+        self.s.scheduler.revoke(attempt["fence"])
+        self.assert_denied(token)
+
+    def test_terminal_before_admission(self):
+        token = self.writer()
+        attempt = self.s.read()["operations"][self.op]["attempts"][-1]
+        self.s.scheduler.receipt(attempt["binding"], "r", self.now, "failed", self.now, 2)
+        self.assert_denied(token)
+
+    def assert_denied(self, token):
+        rev = self.rev()
+        with self.assertRaisesRegex(RecoveryError, "no longer running"):
+            self.s.publish(rev, self.op, token, self.child)
+        self.assertEqual(self.rev(), rev)
+        self.assertEqual(self.s.git_head(), self.parent)
+
+    def test_scheduler_barrier_through_recovery_commit(self):
+        token = self.writer()
+        fence = self.s.read()["operations"][self.op]["attempts"][-1]["fence"]
+        original = transaction
+
+        @contextmanager
+        def probe(path):
+            with original(path) as db:
+                yield db
+                if path == self.s.path:
+                    # Recovery row inserted, but its transaction is still open.
+                    with closing(sqlite3.connect(self.s.scheduler.path, timeout=0)) as contender:
+                        with self.assertRaisesRegex(sqlite3.OperationalError, "locked"):
+                            contender.execute("INSERT INTO revoked VALUES (?)", (fence,))
+
+        rev = self.rev()
+        with patch("watchdog_fixture.transaction", probe), patch.object(self.s, "finish"):
+            self.s.publish(rev, self.op, token, self.child)
+        self.s.scheduler.revoke(fence)
+        self.s.finish(self.rev())
+        self.assertEqual(self.s.git_head(), self.child)
+
+    def test_dead_owner_after_scheduler_effect(self):
+        self.s.reserve(self.rev(), self.op)
+        rev = self.rev()
+        accept = self.s.scheduler.accept
+
+        def stop(binding, now):
+            accept(binding, now)
+            os.kill(os.getpid(), signal.SIGKILL)
+
+        with patch.object(self.s.scheduler, "accept", stop):
+            proc = multiprocessing.get_context("fork").Process(
+                target=self.s.dispatch, args=(rev, self.op))
+            proc.start()
+            proc.join(10)
+        self.assertEqual(proc.exitcode, -signal.SIGKILL)
+        lock = self.s.bare / (REF + ".lock")
+        self.assertTrue(lock.samefile(self.s.path.parent / "engineering-ref-owner"))
+        self.assertEqual(self.rev(), rev)
+        self.s.dispatch(rev, self.op)
+        self.assertFalse(lock.exists())
+        with transaction(self.s.scheduler.path) as db:
+            for table in ("requests", "deliveries"):
+                self.assertEqual(db.execute(f"SELECT count(*) FROM {table}").fetchone(), (1,))
+
+    def test_foreign_lock_preserved(self):
+        lock = self.s.bare / (REF + ".lock")
+        lock.write_bytes(b"another writer")
+        with self.assertRaisesRegex(RecoveryError, "another owner"):
+            self.s.reserve(self.rev(), self.op)
+        self.assertEqual(lock.read_bytes(), b"another writer")
+
+    def test_restoring_recovery_only_can_duplicate_same_tip_dispatch(self):
+        backup = self.s.path.read_bytes()
+        self.s.reserve(self.rev(), self.op)
+        self.s.dispatch(self.rev(), self.op)
+        self.s.path.write_bytes(backup)
+        self.s.reserve(self.rev(), self.op)
+        self.s.dispatch(self.rev(), self.op)
+        with transaction(self.s.scheduler.path) as db:
+            self.assertEqual(db.execute("SELECT count(DISTINCT id) FROM deliveries").fetchone(), (2,))
+        self.assertEqual(self.s.git_head(), self.parent)

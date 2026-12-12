@@ -1,7 +1,7 @@
 """Engineering-only fixture. The private service directory owns a disposable bare ref."""
 import os
 import re
-import subprocess
+import fcntl
 from contextlib import contextmanager
 from pathlib import Path
 
@@ -24,24 +24,37 @@ class GitRecovery(Recovery):
         return git(self.bare, "rev-parse", "--verify", REF)
 
     @contextmanager
+    def _lock_owner(self):
+        # POSIX files-ref fixture only. A stable private inode identifies our
+        # hard link and flock proves no other service owner still holds it.
+        require(git(self.bare, "rev-parse", "--show-ref-format") == "files",
+                "Engineering fixture requires Git files ref storage")
+        marker = self.path.parent / "engineering-ref-owner"
+        lock = self.bare / (REF + ".lock")
+        with marker.open("ab") as owner:
+            fcntl.flock(owner, fcntl.LOCK_EX)
+            if lock.exists() and os.path.samestat(os.fstat(owner.fileno()), lock.lstat()):
+                lock.unlink()
+            yield marker, lock
+
+    @contextmanager
     def _change(self, expected, *, checkpoint_head=None):
-        # A prepared no-op holds Git's actual ref lock across SQLite COMMIT,
-        # including fake scheduler admission. EOF aborts it on normal exit.
-        actual = self.git_head()
-        with subprocess.Popen(["git", "-C", str(self.bare), "update-ref", "--stdin"],
-                              stdin=subprocess.PIPE, stdout=subprocess.PIPE, text=True) as guard:
+        with self._lock_owner() as (marker, lock):
             try:
-                guard.stdin.write(f"start\nupdate {REF} {actual} {actual}\nprepare\n")
-                guard.stdin.flush()
-                require(guard.stdout.readline() == "start: ok\n" and
-                        guard.stdout.readline() == "prepare: ok\n", "Could not lock engineering head")
+                os.link(marker, lock)
+            except FileExistsError:
+                require(False, "Engineering ref lock belongs to another owner")
+            try:
+                actual = self.git_head()
+                require(git(self.bare, "rev-parse", "--symbolic-full-name", REF) == REF,
+                        "Engineering fixture requires a direct ref")
                 with super()._change(expected) as (state, now):
                     require(not state.get("git_intent"), "Reconcile admitted Git publication first")
                     require((checkpoint_head or state["head"]) == actual, "Engineering ref moved")
                     yield state, now
                     require(state["head"] == actual, "Engineering ref moved")
             finally:
-                guard.stdin.close()
+                lock.unlink()
 
     def _eligible(self, state, op):
         # Includes dispatch: reject stale input before calling the fake scheduler.
@@ -58,9 +71,8 @@ class GitRecovery(Recovery):
     def publish(self, expected, op, token, head):
         """Commit admission before issuing a permit. Only finish() can clear the intent."""
         require(isinstance(head, str) and re.fullmatch("[0-9a-f]{40}", head), "Invalid Git candidate")
-        with self._change(expected) as (state, _):
+        with self._publication(expected, op, token, head) as (state, attempt):
             parent = state["head"]
-            attempt = self._admit_publication(state, op, token, head)
             require(git(self.bare, "rev-list", "--parents", "-1", head) == f"{head} {parent}",
                     "Candidate must be an exact direct child")
             require(git(self.bare, "diff-tree", "--no-commit-id", "--name-only", "-r", parent, head)
@@ -73,7 +85,7 @@ class GitRecovery(Recovery):
     def finish(self, expected):
         # Recovery CAS serializes all service permit issuers. A stopped publisher
         # may leave its exact permit on disk. Only this committed intent can reuse it.
-        with super()._change(expected) as (state, _):
+        with self._lock_owner(), super()._change(expected) as (state, _):
             intent = state.get("git_intent")
             require(intent and intent["revision"] == expected, "No matching Git intent")
             parent, child = intent["parent"], intent["child"]

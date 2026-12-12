@@ -4,7 +4,7 @@ import hmac
 import json
 import secrets
 import sqlite3
-from contextlib import contextmanager, closing
+from contextlib import contextmanager, closing, ExitStack
 from pathlib import Path
 
 import watchdog_policy as policy
@@ -307,20 +307,27 @@ class Recovery:
         """One simulated engineering write, atomic with verifying and consuming authority."""
         require(isinstance(head, str) and len(head) == 40 and all(c in "0123456789abcdef" for c in head),
                 "Invalid successor")
-        with self._change(expected) as (s, _):
-            attempt = self._admit_publication(s, op, token, head)
+        with self._publication(expected, op, token, head) as (s, attempt):
             attempt["published"] = head
             s["heads"].append(head)
             s["head"] = head
 
-    def _admit_publication(self, s, op, token, head):
+    @contextmanager
+    def _publication(self, expected, op, token, head):
+        # Acquire recovery then scheduler, as in dispatch. Keep the scheduler
+        # write barrier through recovery COMMIT, including the Git intent.
+        with ExitStack() as barrier:
+            with self._change(expected) as (state, _):
+                db = barrier.enter_context(transaction(self.scheduler.path))
+                yield state, self._admit_publication(db, state, op, token, head)
+
+    def _admit_publication(self, db, s, op, token, head):
         row = s["operations"][op]
         self._eligible(s, op)
         attempt = row["attempts"][-1]
-        with transaction(self.scheduler.path) as db:
-            latest = self.scheduler.latest(db, attempt["binding"]["id"])
-            require(latest and latest["status"] == "running" and latest == s["evidence"].get(attempt["fence"])
-                    and not self.scheduler.revoked(db, attempt["fence"]), "Writer is no longer running")
+        latest = self.scheduler.latest(db, attempt["binding"]["id"])
+        require(latest and latest["status"] == "running" and latest == s["evidence"].get(attempt["fence"])
+                and not self.scheduler.revoked(db, attempt["fence"]), "Writer is no longer running")
         require(row["action"] == "engineering" and row["phase"] == "scheduled" and row["held"]
                 and not attempt.get("published") and head not in s["heads"]
                 and hmac.compare_digest(row["attempts"][-1]["fence"],
