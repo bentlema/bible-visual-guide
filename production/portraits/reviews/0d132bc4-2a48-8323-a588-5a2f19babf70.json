@@ -1,0 +1,309 @@
+{
+  "schema_version": 1,
+  "kind": "issue-18-independent-worker-occurrence-reconciliation",
+  "issue": 18,
+  "reviewer": "000006",
+  "scheduler_run": "0d132bc4-2a48-8323-a588-5a2f19babf70",
+  "source_commit": "f138df6920ac0283cb09dc1ac00d481af62166da",
+  "assignment": {
+    "path": "production/portraits/incidents/tubalcain-lamech-review.md",
+    "bytes": 2545,
+    "sha256": "4f953e61c67444dccca6ffb97fd8e7743f13f5bf94983ba192541491f219455b",
+    "git_blob": "3567d8a2c93f2d67dc15119b93f797057c7139ae",
+    "commit": "5383e25ab604d859181bd260994614d0742c7b3e",
+    "push_ci": 48918914154
+  },
+  "reviewer_verification": {
+    "fresh_run": {
+      "id": "0d132bc4-2a48-8323-a588-5a2f19babf70",
+      "recorded_status": "in_progress",
+      "started_at": "2026-12-12T02:35:21.001070Z",
+      "scheduled_for": "2026-12-12T02:40:00Z",
+      "distinct_from_prior": true
+    },
+    "prior_terminal_jubal": {
+      "run": "dd0c7f81-6444-8325-8bea-b5489a0715ac",
+      "path": "production/portraits/reviews/dd0c7f81-6444-8325-8bea-b5489a0715ac.json",
+      "commit": "a3386ce83f4f7ffcdc86b66b45568b7b05de08d9",
+      "bytes": 36549,
+      "sha256": "e92feff966cea9f66df23799fd182b63e42b2f11bfeb42baefbf118ee238daa8",
+      "git_blob": "a6f3ad01ceaa54df77e2581c3a250463d84016d0",
+      "push_ci": 48913874030,
+      "recorded_status": "completed",
+      "scheduler_recorded_start": "2026-12-12T01:39:01.071959Z",
+      "scheduler_completed_at": "2026-12-12T01:40:36.039759Z",
+      "result_created_at": "2026-12-12T01:40:35.564031Z",
+      "result_truncated": false,
+      "verification": "The complete latest result names the immutable Jubal report and push CI. The matching completed scheduler record and exact Git object agree on the UUID. The report's internal start stamp (01:31:08.418766Z) precedes the scheduler's visible start stamp (01:39:01.071959Z). The visible terminal result authenticates the report association and does not identify individual same-UUID executions."
+    }
+  },
+  "evidence_coverage": {
+    "scheduler": "Read both saved task configurations, latest run records, complete untruncated visible result texts and all recent records returned by the scheduler. The readback exposes one record for each target UUID and has_more=true at the 25-record limit. It has no per-execution selector or archive of replaced results. A finished one-time schedule with no next occurrence does not establish that all executions under the UUID stopped at the reported completion time.",
+    "originating_evidence": "GitHub push-run creation timestamps corroborate ordering independently of Git committer timestamps. The connected scheduler exposed only the duplicate execution's output for each UUID. The browser session could not access the linked private transcript. Neither the scoped conversation search nor the saved-file searches produced originating execution evidence. No authenticated readback of the workers' private staging or tool-call telemetry was available.",
+    "late_publications": "Checked the exact main tree, first-parent history and the reachable history of advertised repository branches. Searched portrait originals, receipts and incidents for Tubalcain, including PNG, JPEG and the exact occurrence receipt, and checked open PRs and issue 18 comments for linked recovery evidence. Found the established Lamech save and no authenticated Tubalcain save, receipt or recovery publication in the inspected sources."
+  },
+  "workers": {
+    "000004": {
+      "person": "Tubalcain",
+      "decision": "hold-outstanding-dispatch",
+      "scheduler": {
+        "slot": "000004",
+        "saved_schedule": "BEGIN:VEVENT\nDTSTART;TZID=America/Boise:20261211T184000\nEND:VEVENT",
+        "enabled": false,
+        "schedule_status": "finished",
+        "next_run_time": null,
+        "thread_mode": "new_chat",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "low",
+        "last_run": {
+          "id": "c20c1cb1-5574-8323-8e3f-afba0ed9d6ed",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-12T01:40:00Z",
+          "started_at": "2026-12-12T01:55:38.468626Z",
+          "completed_at": "2026-12-12T01:56:49.729668Z"
+        },
+        "latest_result": {
+          "run_id": "c20c1cb1-5574-8323-8e3f-afba0ed9d6ed",
+          "created_at": "2026-12-12T01:56:49.412659Z",
+          "completed_at": "2026-12-12T01:56:49.729668Z",
+          "content_truncated": false,
+          "is_failure_message": false,
+          "requires_user_action": false,
+          "content_text": "Tubalcain’s portrait is still pending. I stopped because the assignment already had a published authorization, and this execution could not verify that it was the uninterrupted worker that created it. The original worker’s single-use proof was still unconsumed when I checked. I found no staged original or published receipt. [Authorization commit](https://github.com/bentlema/bible-visual-guide/commit/1f56c21946704ba82cebcc73222d6de4aa016288)\n\nI verified the pinned prompt and profile hashes, the prior Jubal result, and successful push CI for the [assignment](https://github.com/bentlema/bible-visual-guide/actions/runs/48912230087), [claim](https://github.com/bentlema/bible-visual-guide/actions/runs/48914436128), [reservation](https://github.com/bentlema/bible-visual-guide/actions/runs/48914868575), and [authorization](https://github.com/bentlema/bible-visual-guide/actions/runs/48915295245).\n\nThis execution made **0 image calls** and published no changes. There was no image-call timing or provider usage to report."
+        },
+        "history": {
+          "returned_records": 25,
+          "has_more": true,
+          "matching_records": [
+            {
+              "id": "c20c1cb1-5574-8323-8e3f-afba0ed9d6ed",
+              "recorded_status": "completed",
+              "scheduled_for": "2026-12-12T01:40:00Z",
+              "started_at": "2026-12-12T01:55:38.468626Z",
+              "completed_at": "2026-12-12T01:56:49.729668Z"
+            }
+          ]
+        },
+        "delivery_status": "unknown"
+      },
+      "ledger": {
+        "id": "bbd70effe3b04c0da2c29157e89a6799",
+        "worker": "000004",
+        "state": "dispatched",
+        "assigned_from": "d385dcf7b9a31c893d49f2654d246d5a9d8c1427",
+        "run": "c20c1cb1-5574-8323-8e3f-afba0ed9d6ed",
+        "claimed_from": "a3386ce83f4f7ffcdc86b66b45568b7b05de08d9",
+        "reserved_at": "2026-12-12T01:45:15+00:00",
+        "reserved_from": "eecd6a5bfa44d4b2c32d419ff400605a1a39cfd4",
+        "attempt": "89a6acff3ce444948be393dea6c039d5",
+        "prompt": {
+          "path": "production/portraits/prompts/tubalcain-v1.txt",
+          "bytes": 1233,
+          "sha256": "4fc21fbbfae2599517ea5df2f05482548fb5f358e8b402c7a701a3b1d965d22e"
+        },
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "dispatch": "ee38f1e43dbf4e0c8414b6f5bb41e28f",
+        "authorized_at": "2026-12-12T01:49:16+00:00",
+        "reserved_head": "d476be5e70ac72ffa4f86f1883b21d662750d460",
+        "proof": "bcb064b893fb4aa548409b758e84f91d866a7d55e18a04a6a129cb4fb7ebaef2"
+      },
+      "publication_chain": [
+        {
+          "commit": "090355f55c8e01aa08f639725cd0ed13c53be06d",
+          "state": "assigned",
+          "git_commit_time": "2026-12-11T18:21:14-07:00",
+          "push_ci": 48912230087,
+          "conclusion": "success"
+        },
+        {
+          "commit": "eecd6a5bfa44d4b2c32d419ff400605a1a39cfd4",
+          "state": "claimed",
+          "git_commit_time": "2026-12-11T18:41:17-07:00",
+          "push_ci": 48914436128,
+          "conclusion": "success",
+          "github_push_observed_at": "2026-12-12T01:41:20Z"
+        },
+        {
+          "commit": "d476be5e70ac72ffa4f86f1883b21d662750d460",
+          "state": "reserved",
+          "git_commit_time": "2026-12-11T18:45:19-07:00",
+          "push_ci": 48914868575,
+          "conclusion": "success"
+        },
+        {
+          "commit": "1f56c21946704ba82cebcc73222d6de4aa016288",
+          "state": "dispatched",
+          "git_commit_time": "2026-12-11T18:49:20-07:00",
+          "push_ci": 48915295245,
+          "conclusion": "success",
+          "github_push_observed_at": "2026-12-12T01:49:23Z"
+        }
+      ],
+      "originating_evidence": "The claim and reservation bind this UUID to the assigned row. GitHub registered the authorization push at 01:49:23Z and completed CI at 01:52:51Z, before the visible execution started at 01:55:38.468626Z on December 12 UTC. The visible execution reported zero calls and an unconsumed proof at its check. That establishes its own stop, with proof condition reported only at that observation. The published ledger has an authorization fingerprint and no evidence of proof consumption, a native tool outcome or a save.",
+      "missing": "An authenticated originating terminal result or execution trace identifying the disposition of the single-use proof, actual tool invocation and outcome. If a result exists, the exact staged original and evidence tying it to the existing assignment, UUID, attempt, dispatch and pinned inputs are also required.",
+      "coordinator": "Keep the existing reservation, dispatch and proof intact. The outstanding dispatched row blocks a new assignment in this slot under the adapter. If authenticated late Git output appears, verify the saved row, receipt, exact original bytes and strict decode, pinned prompt/profile, occurrence, dispatch and exact push CI. If the exact original only exists in private staging, the documented record path requires the matching consumed proof and originating external staging, strict decode and preservation of the exact bytes. Any other recovery requires a separately authorized guarded path. Neither recovery nor release is supported by the evidence currently available."
+    },
+    "000005": {
+      "person": "Lamech son of Methusael",
+      "decision": "saved-original-verified-originating-terminal-report-unresolved",
+      "scheduler": {
+        "slot": "000005",
+        "saved_schedule": "BEGIN:VEVENT\nDTSTART:20261211T202000Z\nEND:VEVENT",
+        "enabled": false,
+        "schedule_status": "finished",
+        "next_run_time": null,
+        "thread_mode": "new_chat",
+        "model": "gpt-6.2-sol",
+        "reasoning_effort": "low",
+        "last_run": {
+          "id": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+          "recorded_status": "completed",
+          "scheduled_for": "2026-12-11T20:20:00Z",
+          "started_at": "2026-12-11T20:25:53.311236Z",
+          "completed_at": "2026-12-11T20:27:55.787429Z"
+        },
+        "latest_result": {
+          "run_id": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+          "created_at": "2026-12-11T20:27:55.511691Z",
+          "completed_at": "2026-12-11T20:27:55.787429Z",
+          "content_truncated": false,
+          "is_failure_message": false,
+          "requires_user_action": false,
+          "content_text": "I stopped after detecting that another execution had already claimed and reserved **Lamech son of Methusael** under the same occurrence UUID, `43ee0c46-a254-832d-a521-69002cc5eeaf`. Taking over would risk a duplicate dispatch.\n\nThe assignment and claim checks passed. The reservation was published at **1:27:27 p.m. MST on December 11**, and its push CI was still running at the last check. The previous Mehujael result was confirmed terminal. [Assignment CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48861706404) · [Claim CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48868314228) · [Reservation CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48869001441)\n\nI made **zero image calls** and published no changes. The active execution’s image result and provider usage were unverified."
+        },
+        "history": {
+          "returned_records": 25,
+          "has_more": true,
+          "matching_records": [
+            {
+              "id": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+              "recorded_status": "completed",
+              "scheduled_for": "2026-12-11T20:20:00Z",
+              "started_at": "2026-12-11T20:25:53.311236Z",
+              "completed_at": "2026-12-11T20:27:55.787429Z"
+            }
+          ]
+        },
+        "delivery_status": "unknown"
+      },
+      "ledger": {
+        "id": "18043e8e97cd43d7bbf3943b7e1f31e5",
+        "worker": "000005",
+        "state": "saved",
+        "assigned_from": "c3d5b1b88622e366584df22237317e03d06b294a",
+        "run": "43ee0c46-a254-832d-a521-69002cc5eeaf",
+        "claimed_from": "4ccac2702b4c8219465cb4649d102b43678bb6d3",
+        "reserved_at": "2026-12-11T20:27:27+00:00",
+        "reserved_from": "da36c65451ec0bfbc4bf95b804b87a1f364fd870",
+        "attempt": "2855427315da411787b3d0a4745c3eb5",
+        "prompt": {
+          "path": "production/portraits/prompts/lamech-son-of-methusael-v1.txt",
+          "bytes": 1331,
+          "sha256": "480d2b6fabeb13fd1910c53ffdeb8bd9601ae1502e6b7dad43705a2989214c2e"
+        },
+        "profile": {
+          "path": "art-direction/character-registry/genesis-v1.json",
+          "bytes": 455587,
+          "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+        },
+        "dispatch": "868ceff0bf4e4fa2a7136fe46ba41edd",
+        "authorized_at": "2026-12-11T20:30:58+00:00",
+        "reserved_head": "44fdd55378305d52665477c00eb9b08d4bf23f97",
+        "proof": "966abf59d9af4be06456984fdfe56ff2a92eae6c84329d5d0e21c7bbcb73e5ab",
+        "original": {
+          "path": "production/portraits/originals/lamech-son-of-methusael.png",
+          "sha256": "ca059d35af76a3f2761db4d4da37e67d1424fcf20523818f257a18ef456ba9a1",
+          "bytes": 3473248
+        },
+        "image": {
+          "mime_type": "image/png",
+          "width": 1086,
+          "height": 1448
+        },
+        "dispatch_head": "80ea6698e653b0122424b27814e9224d39e7a52e",
+        "saved_at": "2026-12-11T20:35:00+00:00",
+        "owner_review": "pending",
+        "receipt": {
+          "path": "production/portraits/receipts/lamech-son-of-methusael-43ee0c46-a254-832d-a521-69002cc5eeaf.json",
+          "sha256": "6c7ca21886e606ae5f91a29796fc714a116fa00863aea55a8909c7f4490538d2",
+          "bytes": 2945
+        }
+      },
+      "publication_chain": [
+        {
+          "commit": "9b67284f99a54ef14a32f7f0b18f1281b2ba2bb4",
+          "state": "assigned",
+          "git_commit_time": "2026-12-11T12:46:10-07:00",
+          "push_ci": 48861706404,
+          "conclusion": "success"
+        },
+        {
+          "commit": "733e209ccd4edbd9f4e172ec2c19bd878733b63f",
+          "state": "claimed",
+          "git_commit_time": "2026-12-11T13:23:33-07:00",
+          "push_ci": 48868314228,
+          "conclusion": "success",
+          "github_push_observed_at": "2026-12-11T20:23:37Z"
+        },
+        {
+          "commit": "44fdd55378305d52665477c00eb9b08d4bf23f97",
+          "state": "reserved",
+          "git_commit_time": "2026-12-11T13:27:30-07:00",
+          "push_ci": 48869001441,
+          "conclusion": "success"
+        },
+        {
+          "commit": "80ea6698e653b0122424b27814e9224d39e7a52e",
+          "state": "dispatched",
+          "git_commit_time": "2026-12-11T13:31:01-07:00",
+          "push_ci": 48869630111,
+          "conclusion": "success",
+          "github_push_observed_at": "2026-12-11T20:31:05Z"
+        },
+        {
+          "commit": "92183e7e0c84ca6ffc4b168046d0a0eaa96de983",
+          "state": "saved",
+          "git_commit_time": "2026-12-11T13:35:05-07:00",
+          "push_ci": 48870346167,
+          "conclusion": "success",
+          "github_push_observed_at": "2026-12-11T20:35:09Z"
+        }
+      ],
+      "original": {
+        "bytes": 3473248,
+        "sha256": "ca059d35af76a3f2761db4d4da37e67d1424fcf20523818f257a18ef456ba9a1",
+        "git_blob": "96a3148e8b6e46ba8b97affad248a949f7492d7c",
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448,
+        "verification": "Verified and fully decoded from exact published bytes. The case-sensitive prompt bytes and false transparency flag match the receipt and retained inputs. The receipt and original on main are byte-identical to the save commit."
+      },
+      "receipt": {
+        "bytes": 2945,
+        "sha256": "6c7ca21886e606ae5f91a29796fc714a116fa00863aea55a8909c7f4490538d2",
+        "git_blob": "70232e8376ec48bafc137e60e6855bf70c578c54"
+      },
+      "prior_independent_review": {
+        "run": "4630c6a9-97a4-8326-ae06-a46c07ea87d2",
+        "path": "production/portraits/reviews/4630c6a9-97a4-8326-ae06-a46c07ea87d2.json",
+        "commit": "97b1df16b40cc9b0e7e29fba0dba5d1e30a75f92",
+        "bytes": 19335,
+        "sha256": "8b13d47f771c588369a9502cbc8f01f2de2860649af9f8fb3b5abce2bdacc60c",
+        "git_blob": "cb30a5dabaf0f475d46e05d2ed045fb733345ffc",
+        "push_ci": 48878675947
+      },
+      "owner_decision": "Existing issue 18 owner comment 7640833013 and the prior Jubal review bind the same original fingerprint. The historical ledger's owner_review field is preserved as recorded.",
+      "originating_evidence": "GitHub registered the claim push at 20:23:37Z, before the visible execution started at 20:25:53.311236Z on December 11 UTC. That execution reported observing the reservation, making zero calls, and publishing no changes. It completed at 20:27:55.787429Z. GitHub registered the authorization push at 20:31:05Z and the save push at 20:35:09Z, both afterward. The atomic save binds the immutable original and receipt to the same assignment, occurrence, attempt and dispatch. The adapter's record path requires a matching consumed proof. This authenticates the saved transaction at the recorded UUID while leaving the individual originating execution, call timing and provider usage unverified.",
+      "missing": "An authenticated terminal report or originating execution trace linking this UUID and dispatch to its invocation and exact save. The visible terminal output belongs to the observing execution.",
+      "coordinator": "The saved Lamech row and receipt meet the asset and row-level preconditions. The visible scheduler record is terminal, finished and has no next occurrence. The required matching originating terminal evidence is missing, so this review does not clear the operational hold. Preserve the saved transaction and its charge. The coordinator can recheck the source records and any authenticated late result against the same identifiers before a fresh, eligible assignment."
+    }
+  },
+  "image_generation_calls": 0,
+  "ledger_edits": 0,
+  "worker_schedule_changes": 0,
+  "likeness_approvals": 0
+}
