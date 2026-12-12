@@ -1451,8 +1451,10 @@
     "jubal": {
       "id": "0b3bd8c8331a4175a288613f99f24630",
       "worker": "000004",
-      "state": "assigned",
-      "assigned_from": "cba4af6f6df3b2ec591d2f189de509e4dae96e01"
+      "state": "claimed",
+      "assigned_from": "cba4af6f6df3b2ec591d2f189de509e4dae96e01",
+      "run": "95a4677e-dcc4-8325-aba5-aae74408e4ff",
+      "claimed_from": "6261072b2a189877d636fa49cf9fcd1e080f7236"
     }
   },
   "retired_zero_call_assignments": {
