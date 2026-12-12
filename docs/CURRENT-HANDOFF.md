@@ -4,6 +4,21 @@
 
 <!-- issue18-runtime -->
 
+## December 11 · Independent reconciliation complete; both worker slots held
+
+At the 8:25 p.m. Boise coordinator checkpoint, live main was `0e00519fc20042e77e386dcdd48fa517640c23d5`. Reviewer 000006’s completed occurrence `0d132bc4-2a48-8323-a588-5a2f19babf70` names the same [published findings](../production/portraits/reviews/0d132bc4-2a48-8323-a588-5a2f19babf70.json) and [successful push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48920600746). Each worker’s latest result still belongs to the execution that observed the other execution under its UUID. Both one-time worker slots finished with no next occurrence. The reviewer also finished. All seven open PR heads had successful workflow results.
+
+| Slot | Verified outcome | Evidence needed to resume |
+| --- | --- | --- |
+| A · Tubalcain | Published dispatch; no authenticated original or receipt. Its originating call outcome remains unknown. | Recover the originating execution trace for the dispatch and reconcile any returned original. Preserve the authorization and proof. |
+| B · Lamech, son of Methusael | Published original, consumed-proof save and receipt agree. The save followed the observing execution’s completion. | Recover the originating terminal report or authenticated trace linking the invocation to the saved dispatch, then verify it against the receipt. |
+
+The coordinator issued no assignment, retry or image call. Naamah remains first among 338 unassigned entries. Resume the first slot whose originating evidence is reconciled, using a new, published assignment and verified CI before scheduling. Rechecking the same two duplicate results provides no new evidence. The narrative queue remains disabled.
+
+The two book registries cover 90 chapters and 2,746 verses. The 421 registry records cover 387 identified people, with 409 proposed profiles including 22 unresolved identities. Of 373 finite manifest entries, 33 worker rows are saved, Isaac's spent row has a separately recovered original, and Tubalcain is dispatched. Including the 14 historical originals, **48 of 387 people (12.4%)** have published, independently reviewed and owner-approved portraits. 339 await published originals. Nothing new awaits owner approval. [Exact originals, profiles, available prompts and receipts](../production/portraits/keys/overview-48/README.md) · [48-person composite](../production/portraits/keys/overview-48/key.jpg).
+
+**Jacob’s household · written continuity review.** Compared face, eyes, nose, hair, build and complexion across the fifteen pending v1 designs (105 pairs). Two pairs share the same face, eye and complexion wording. For Reuben and Levi, verify the nose in three-quarter view: Reuben has a gently convex bridge and narrow tip; Levi has an angular bridge and broad rounded base. For Gad and Asher, verify Gad’s low bridge and broad nostrils against Asher’s short, softly upturned nose. Use the [prepared individual prompts](../production/portraits/keys/overview-48/README.md#jacobs-household-at-this-checkpoint) when these entries reach their turn. These are proposed artistic distinctions. Compare the actual pixels side by side during review.
+
 ## December 11 · All 48 published portraits independently reviewed
 
 At 7:22 p.m. Boise time, the coordinator reconciled main at `1f56c21946704ba82cebcc73222d6de4aa016288` and the actual terminal records. [Jubal’s published independent review](../production/portraits/reviews/dd0c7f81-6444-8325-8bea-b5489a0715ac.json) matches Reviewer 000006’s terminal result. The reviewer reproduced all three Jubal keys and the ordered manifest, and verified the thirteen owner decisions. The coordinator decoded all 48 originals and verified their original, profile and available prompt/receipt fingerprints. [Portrait index with individual links](../production/portraits/keys/overview-48/README.md) · [Master comparison key](../production/portraits/keys/overview-48/key.jpg).
