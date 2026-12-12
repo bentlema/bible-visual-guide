@@ -1451,7 +1451,7 @@
     "jubal": {
       "id": "0b3bd8c8331a4175a288613f99f24630",
       "worker": "000004",
-      "state": "reserved",
+      "state": "dispatched",
       "assigned_from": "cba4af6f6df3b2ec591d2f189de509e4dae96e01",
       "run": "95a4677e-dcc4-8325-aba5-aae74408e4ff",
       "claimed_from": "6261072b2a189877d636fa49cf9fcd1e080f7236",
@@ -1467,7 +1467,11 @@
         "path": "art-direction/character-registry/genesis-v1.json",
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
-      }
+      },
+      "dispatch": "0272d6eccee145488b73c9423b754925",
+      "authorized_at": "2026-12-12T00:43:25+00:00",
+      "reserved_head": "58deea94a721cfada65067eb0db506466773273c",
+      "proof": "0f6524a81a91a8eee4994575ee211e3e2c5999003b8ade3985a5316d55ca435e"
     }
   },
   "retired_zero_call_assignments": {
