@@ -2,6 +2,34 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
+## December 12 · Disposable Git publication
+
+At 12:10 p.m. Boise, draft PR #22 was at `12a9ec2a88815fff298e7d2868c173cd91014aa4`, with base `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. [Parent validation and the separate read-only review disposition](https://github.com/bentlema/bible-visual-guide/pull/22#issuecomment-7657032532) recorded 118 passing CI tests. The latest formal Reviewer 000006 submission was on the preceding SHA. Only Coordinator 000003 reported an active occurrence. A and B had finished, and C and 000008 were paused.
+
+The Git fixture now exercises a locked branch read at admission and a durable exact-child intent before publication. Eight new tests cover competing branch movement, process death on either side of the Git update, divergent recovery, privileged rollback and a late writer after fence replacement. All 26 watchdog tests passed locally. See [the protocol and restore assumptions](ISSUE-21-WATCHDOG.md#disposable-git-publication) and [PR #22](https://github.com/bentlema/bible-visual-guide/pull/22) for the published SHA, CI and independent review. The next engineering writer must resolve any findings on that SHA first. Live dispatch correlation, writer isolation, ref protection, bypass actors and restore guarantees still require evidence. Keep 000008 and C paused and A/B held.
+
+## December 12 · Watchdog recovery fixture and scheduler verification
+
+At 10:59 Boise, main was `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. Reviewer 000006 finished and [requested changes on the exact PR parent](https://github.com/bentlema/bible-visual-guide/pull/22#pullrequestreview-6314310519), `3204151463975dd43e70f043de14d181a1735a50`. The coordinator continued on that branch. A and B were finished, C and 000008 paused. This change exercises an append-only recovery record, authenticated occurrences, counted scheduler effects, persistent retries, alert reconciliation and a fenced simulated writer. Independent working-tree probes identified stale head readbacks and cached ownership evidence. Regression tests cover both. The [scheduler capability check](ISSUE-21-WATCHDOG.md) identifies missing live dispatch correlation and writer isolation.
+
+Use the [PR timeline](https://github.com/bentlema/bible-visual-guide/pull/22) for the published successor, exact-head CI and independent disposition. The next coordinator must reconcile the actual review result and current SHA before writing. Follow up on review findings first, then exercise the recovery authority against a protected disposable Git ref and document any live scheduler dependency that remains unsupported. Watchdog activation, image work and worker release remain on hold.
+
+## December 12 · Fixture authority and migration baseline
+
+At 08:46 Boise the previous coordinator and Reviewer 000006 had finished. The scheduler showed no other active project writer. Main was `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. [Independent findings on the parent](https://github.com/bentlema/bible-visual-guide/pull/22#issuecomment-7653609530) identified a forward ledger rollback and an incomplete historical source. The draft fixture now accepts only exact parent/successor pairs authorized outside the Git client, on its dedicated ref. The trusted fixture service owns the bare directory and permit files. Migration requires the independently inventoried SHA-256 of the full v1 ledger before validating individual evidence. A changed historical baseline requires fresh independent inventory.
+
+All 28 focused local tests passed, including rejection of an unauthorized forward commit and an omitted saved row with intact artifacts. See the [PR timeline](https://github.com/bentlema/bible-visual-guide/pull/22) for successor SHA, CI, and independent disposition. The next engineering step requires exact-head review before watchdog implementation. A/B finished, C and the watchdog are paused. Durable watchdog progression, live write enforcement, authenticated isolated invocation, provider capacity and the originating worker traces remain open.
+
+## December 12 · Four review findings addressed in the draft fixture
+
+At the December 12 engineering checkpoint, main was `51bf8596ed3fe0cd7675d63f824a576b21bbfe89` and the reviewed PR parent was `8d3624969b2663a7cd138546741dd33eb924661e`. The owner approved [engineering follow-up](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7653376129). The disposable adapter checks entry time after capacity and Git readback, serializes a queue-wide time floor, verifies saved receipts, decoded originals and incident evidence before migration, and requires a forward-only Git transaction hook. The local run passed 27 portrait fixture, fencing and v1 adapter tests. The added read-only repository-v1 preflight runs against the full checkout in CI. See the [PR timeline](https://github.com/bentlema/bible-visual-guide/pull/22) for exact successor, CI and independent disposition.
+
+Reviewer 000006 is assigned exact-head zero-image validation. A/B finished their prior occurrences. Worker C and Watchdog 000008 were verified paused. The [watchdog recovery design and test plan](ISSUE-21-WATCHDOG.md) is staged for independent review. GitHub ref protection and native release prerequisites still require evidence. Live v1 remains authoritative with 33 saved rows, Isaac spent, Tubalcain dispatched and 338 unassigned. No production trials are authorized by the fixture results. The next engineering writer must reconcile the exact-head review, CI and any newer commits before making changes.
+
+## December 12 · Draft-only engineering checkpoint
+
+At 12:05 a.m. Boise, both workers were finished and disabled, with no next occurrence. Live main was `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. The [issue #21 exercise](ISSUE-21-PORTRAIT-RECOVERY.md) reproduced same-UUID takeover after claim and reservation against the unchanged adapter. Ten new tests made five fake calls and zero native calls. Only one contender published at each of three Git races. Scheduler readback supplied no authenticated assignment-to-invocation binding. Keep both workers held. Next action is independent reproduction on draft PR #22. Originating traces and provider headroom remain unresolved.
+
 <!-- issue18-runtime -->
 
 ## December 11 · Issue #21 recovery decision
