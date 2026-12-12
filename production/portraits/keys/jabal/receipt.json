@@ -1,0 +1,60 @@
+{
+  "schema_version": 1,
+  "batch": "jabal",
+  "source_commit": "cba4af6f6df3b2ec591d2f189de509e4dae96e01",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "fc9fa831f9d2e7e017de12d82a6a37495a93159fcc14b71f9fd02a9e20e8e7c5",
+    "bytes": 63528
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "review": {
+    "path": "production/portraits/manifest-review.json",
+    "sha256": "28f98b6374678f9ccfd2cded0d72acc9f75b7c21ebd56f904c7f15c58847b612",
+    "bytes": 10390
+  },
+  "pillow": "13.0.0",
+  "pages": [
+    {
+      "file": "key-001.png",
+      "sha256": "d5273907aa3f4571b989ba774694e7a3292588cbd99b805d295e71beb601b5b0",
+      "bytes": 196979,
+      "members": [
+        {
+          "person_id": "jabal",
+          "name": "Jabal",
+          "reference": "Genesis 4:20",
+          "worker": "000004",
+          "scheduler_run": "19fc3faf-e894-8330-9013-09ff0f4272ff",
+          "dispatch": "aa278d1a11bc4613983c556a085a679f",
+          "profile": {
+            "path": "art-direction/character-registry/genesis-v1.json",
+            "bytes": 455587,
+            "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+          },
+          "profile_pointer": "/people/jabal/profile_v1",
+          "profile_record_sha256": "333a121c286acd787e9160c293262d3df8e9ee48f74a3709c8817a4aaca5b07c",
+          "prompt": {
+            "path": "production/portraits/prompts/jabal-v1.txt",
+            "bytes": 1192,
+            "sha256": "06b0bf42651eb124133147b83339756ea36fcc8c72d3b6c6eef45f73875326e9"
+          },
+          "original": {
+            "path": "production/portraits/originals/jabal.png",
+            "sha256": "3b3ac6342eed40c15ee81fa60851d9b4770ccac1193baa2cf558f21a77ef8254",
+            "bytes": 3577704
+          },
+          "receipt": {
+            "path": "production/portraits/receipts/jabal-19fc3faf-e894-8330-9013-09ff0f4272ff.json",
+            "sha256": "a7f5e0545c5d96b66aa888fe6e8617e50c3a034a214695757de6b719414dcb5d",
+            "bytes": 2752
+          }
+        }
+      ]
+    }
+  ]
+}
