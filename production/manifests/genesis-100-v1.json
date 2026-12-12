@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "target_distinct_scenes": 100,
+  "max_new_first_attempts": 100,
+  "first_sequence": "VBG-000021",
+  "last_sequence": "VBG-000120",
+  "tranches": [
+    {
+      "count": 48,
+      "manifest": {
+        "path": "production/manifests/phase4-genesis-48-v1.json",
+        "bytes": 53444,
+        "sha256": "d1fa8d1fce78312d38be51876d3dcfa40045a1fb5f6188ea4e507593f5ccbc27"
+      },
+      "independent_review": "https://github.com/bentlema/bible-visual-guide/pull/10#pullrequestreview-6288380845"
+    },
+    {
+      "count": 52,
+      "manifest": {
+        "path": "production/manifests/genesis-100-second-52-v1.json",
+        "bytes": 60209,
+        "sha256": "df6aee482ad3d7b8f81242c719c1346c409c7ce922f4b55533dce3f8f42fabeb"
+      }
+    }
+  ]
+}

@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-025-v019-v026",
+  "production_sequence": "VBG-000100",
+  "version": 1,
+  "passage": "Genesis 25:19–26",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Show Isaac entreating the LORD for Rebekah before her conception. Keep the two together in the quiet of their home; use their expressions to carry the long wait.",
+  "biblical_facts": "Rebekah conceives twins and receives the two-nation oracle.",
+  "artistic_staging": "Show Isaac entreating the LORD for Rebekah before her conception. Keep the two together in the quiet of their home; use their expressions to carry the long wait.",
+  "cast": [
+    {
+      "character_id": "isaac",
+      "profile": "art-direction/characters/isaac/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Show Isaac entreating the LORD for Rebekah before her conception."
+    },
+    {
+      "character_id": "rebekah",
+      "profile": "art-direction/characters/rebekah/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Show Isaac entreating the LORD for Rebekah before her conception."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/isaac/v1.json",
+      "bytes": 1374,
+      "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+    },
+    {
+      "path": "art-direction/characters/rebekah/v1.json",
+      "bytes": 925,
+      "sha256": "37dcff6f7a12469661cc3778e1f80c08c7fe4baf91a999d94834a0e54e4cb2ff"
+    }
+  ],
+  "setting": "Genesis 25:19–26",
+  "composition": "Show Isaac entreating the LORD for Rebekah before her conception. Keep the two together in the quiet of their home; use their expressions to carry the long wait.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Show Isaac entreating the LORD for Rebekah before her conception. Keep the two together in the quiet of their home; use their expressions to carry the long wait. Isaac: A long face and gentle dark eyes; a sand-coloured mantle with a narrow olive edge. Mature bearded man, mantle worn from travel. Rebekah: Dark eyes, a rounded jaw, an ochre shawl with a narrow woven stripe. Mature woman with the same brow and jaw; later scenes show years of family life. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-025-v019-v026-text-v1.md",
+    "bytes": 1895,
+    "sha256": "a260a2ac675faa25e901d51243e6c33bcc4e0f9512c5c6af4dd1ea390bab001e"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-025-v019-v026-text-v1.txt",
+    "bytes": 825,
+    "sha256": "fcc86e3c13948937bf71fa90d78f4b8aec61aca5d0474643f6249ffbe9d5acc8"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-25.jpg",
+      "bytes": 555878,
+      "sha256": "021083425631027eb6a6f7a18c422c91a728f8b4058efb7ada63b3e71f74a62a"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

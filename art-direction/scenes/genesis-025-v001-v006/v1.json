@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-025-v001-v006",
+  "production_sequence": "VBG-000097",
+  "version": 1,
+  "passage": "Genesis 25:1–6",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Show Abraham giving gifts to the sons whom he sends east while he still lives. Bundle goods near the departing party; avoid inventing written deeds or a throne.",
+  "biblical_facts": "Keturah's descendants and Abraham's distribution of his estate.",
+  "artistic_staging": "Show Abraham giving gifts to the sons whom he sends east while he still lives. Bundle goods near the departing party; avoid inventing written deeds or a throne.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Show Abraham giving gifts to the sons whom he sends east while he still lives."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 25:1–6",
+  "composition": "Show Abraham giving gifts to the sons whom he sends east while he still lives. Bundle goods near the departing party; avoid inventing written deeds or a throne.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Show Abraham giving gifts to the sons whom he sends east while he still lives. Bundle goods near the departing party; avoid inventing written deeds or a throne. Abraham: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-025-v001-v006-text-v1.md",
+    "bytes": 1321,
+    "sha256": "d56023ce8939e000129f5cd104a041b316cba4103710bc78a6da6b490be1e73e"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-025-v001-v006-text-v1.txt",
+    "bytes": 755,
+    "sha256": "18f317c34813b22ad36403a95a167fc09e211fd5d22029cbf01539e098df394c"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-25.jpg",
+      "bytes": 555878,
+      "sha256": "021083425631027eb6a6f7a18c422c91a728f8b4058efb7ada63b3e71f74a62a"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

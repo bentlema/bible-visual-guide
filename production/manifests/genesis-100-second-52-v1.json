@@ -1,0 +1,1381 @@
+{
+  "schema_version": 1,
+  "version": 1,
+  "status": "authored_for_independent_review",
+  "source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "scene_plan": {
+    "path": "catalog/genesis-scene-plan.json",
+    "bytes": 71867,
+    "sha256": "adb3c0d6453f0902f446ebc5f34dff7be45e033fb249de0ec92ec5b532f9a6e0"
+  },
+  "coverage_sources": [
+    {
+      "path": "catalog/artworks.json",
+      "bytes": 516747,
+      "sha256": "dc63d8c7d69f922933a925034f6b49831c790046169229f04fa1939a669cac80"
+    },
+    {
+      "path": "catalog/recovered-candidates.json",
+      "bytes": 2793,
+      "sha256": "a607e55c0d2ba9b318ba94d418a3aa6e58e9373adbcefdeb6a29f6be3272bf83"
+    }
+  ],
+  "scenes": [
+    {
+      "id": "genesis-018-v022-v033",
+      "production_sequence": "VBG-000069",
+      "passage": "Genesis 18:22–33",
+      "chapter": 18,
+      "verse_start": 22,
+      "verse_end": 33,
+      "title": "Abraham asks whether the city will be spared for righteous inhabitants.",
+      "pictured_moment": "Set Abraham alone in the foreground above the plain, his hands open in petition. The two men have gone toward Sodom. Keep the distant city intact in the late light.",
+      "reading_map": "source/genesis-chapters/18.md",
+      "brief": {
+        "path": "production/scenes/genesis-018-v022-v033-text-v1.md",
+        "bytes": 2560,
+        "sha256": "713e5d8a3521ba5096ec12bce6ebadc950c3a7c37cf6219e38a55171b9184161"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-018-v022-v033/v1.json",
+        "bytes": 3543,
+        "sha256": "c5c6832758361ec9ca76b82ba6f83f8e5c03af1f8e52b5e53224554ff8d8f3a2"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-018-v022-v033-text-v1.txt",
+        "bytes": 759,
+        "sha256": "0a9f501f6f89acb640227dae744e70c1282e6e288c88275218217fd5c339c1f8"
+      }
+    },
+    {
+      "id": "genesis-019-v001-v011",
+      "production_sequence": "VBG-000070",
+      "passage": "Genesis 19:1–11",
+      "chapter": 19,
+      "verse_start": 1,
+      "verse_end": 11,
+      "title": "The angels enter Sodom; a violent crowd surrounds Lot's house.",
+      "pictured_moment": "At evening, Lot rises from his seat by Sodom's gate and bows to two travelers who have just arrived. Use the shadow of the gate to gather the three figures. The street is still quiet.",
+      "reading_map": "source/genesis-chapters/19.md",
+      "brief": {
+        "path": "production/scenes/genesis-019-v001-v011-text-v1.md",
+        "bytes": 2419,
+        "sha256": "aaa2391a511e71e83510280c3274de56e0f1efce388c73e792d9d1b3ac3aaf1a"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-019-v001-v011/v1.json",
+        "bytes": 3497,
+        "sha256": "13d59d4768a0969c7bfed788af6bdced164daa4e55e88ab08ba944c7e00322e9"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-019-v001-v011-text-v1.txt",
+        "bytes": 660,
+        "sha256": "ed417c40c49095541dd9be7a2be86637824c410ef5d230b189d72fc1d63fab33"
+      }
+    },
+    {
+      "id": "genesis-019-v012-v022",
+      "production_sequence": "VBG-000071",
+      "passage": "Genesis 19:12–22",
+      "chapter": 19,
+      "verse_start": 12,
+      "verse_end": 22,
+      "title": "Judgment is announced, Lot is urged out, and Zoar is spared.",
+      "pictured_moment": "At daybreak the two messengers take Lot, his wife and two daughters by the hand and bring them outside the city. Show their hesitation in the backward pull of their arms.",
+      "reading_map": "source/genesis-chapters/19.md",
+      "brief": {
+        "path": "production/scenes/genesis-019-v012-v022-text-v1.md",
+        "bytes": 2491,
+        "sha256": "16dac43ec911f86c4330fc4009edc5b5c3057749fc35a38e0293053af5377dad"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-019-v012-v022/v1.json",
+        "bytes": 3457,
+        "sha256": "0e4bd2e734754512fe7d960d92381f47a3d36c753957cf375b5ce05aa583ac3c"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-019-v012-v022-text-v1.txt",
+        "bytes": 647,
+        "sha256": "2fa639ece99d372340a285efbafbd34cd47cddf42fae2c675883a265129c5700"
+      }
+    },
+    {
+      "id": "genesis-019-v023-v029",
+      "production_sequence": "VBG-000072",
+      "passage": "Genesis 19:23–29",
+      "chapter": 19,
+      "verse_start": 23,
+      "verse_end": 29,
+      "title": "Sodom falls, Lot's wife looks back, and Abraham sees the destruction.",
+      "pictured_moment": "From the place where he had stood before the LORD, Abraham looks down on the plain in the morning. Smoke rises like smoke from a furnace. Keep the distant landscape and his still profile in view.",
+      "reading_map": "source/genesis-chapters/19.md",
+      "brief": {
+        "path": "production/scenes/genesis-019-v023-v029-text-v1.md",
+        "bytes": 1603,
+        "sha256": "813d49edcd993adb73e676eb12b00419e726a714354909ae4b6829a5ab89559d"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-019-v023-v029/v1.json",
+        "bytes": 3683,
+        "sha256": "2f65098b6b6cb2a83a079563e20c9c6a1f18a5246acbb31bb88304a4df5e0c5c"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-019-v023-v029-text-v1.txt",
+        "bytes": 790,
+        "sha256": "2d06dd61579e626a2bd471392d25bcaba02514628d8d0ef532a73af8405875cd"
+      }
+    },
+    {
+      "id": "genesis-019-v030-v038",
+      "production_sequence": "VBG-000073",
+      "passage": "Genesis 19:30–38",
+      "chapter": 19,
+      "verse_start": 30,
+      "verse_end": 38,
+      "title": "Lot's daughters act in fear, and Moab and Ammon originate.",
+      "pictured_moment": "Show Lot and his two daughters living in a cave in the hill country above Zoar. Frame the daughters in quiet conversation at the entrance, the plain below them. Depict their isolation before their plan.",
+      "reading_map": "source/genesis-chapters/19.md",
+      "brief": {
+        "path": "production/scenes/genesis-019-v030-v038-text-v1.md",
+        "bytes": 1997,
+        "sha256": "c8481e05c61af2f2fd2c9c9c7d233bbcfa9957de22a94ded575b61e61b59eb52"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-019-v030-v038/v1.json",
+        "bytes": 3550,
+        "sha256": "27b41a5c35c5803092d9dcd64ec050b360ca105c75b4b30475766b84f61228f0"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-019-v030-v038-text-v1.txt",
+        "bytes": 679,
+        "sha256": "bd7fb85cf1abda4e11419d8e3c23005b95bf3294910b281afec5575a2427878d"
+      }
+    },
+    {
+      "id": "genesis-020-v001-v002",
+      "production_sequence": "VBG-000074",
+      "passage": "Genesis 20:1–2",
+      "chapter": 20,
+      "verse_start": 1,
+      "verse_end": 2,
+      "title": "Abraham identifies Sarah as his sister, and Abimelech takes her.",
+      "pictured_moment": "At Gerar, Sarah stands with Abimelech's attendants as she is received into his household. Her age and reserve are visible. Use an open courtyard and omit any bridal ceremony.",
+      "reading_map": "source/genesis-chapters/20.md",
+      "brief": {
+        "path": "production/scenes/genesis-020-v001-v002-text-v1.md",
+        "bytes": 906,
+        "sha256": "9a0cfd49e02af6bddfa71e9d0e315cd6feac472016f43cdefd5bf983ff0570b7"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-020-v001-v002/v1.json",
+        "bytes": 3525,
+        "sha256": "aa1e63c931735570dfd596ac85abab3c67707133ab981476066bf528c468dd55"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-020-v001-v002-text-v1.txt",
+        "bytes": 720,
+        "sha256": "ef2c3ede1eeac2d3ae712eef2b5f7f5ef90872416e6ca75b6fdaf1218b51b0ad"
+      }
+    },
+    {
+      "id": "genesis-020-v003-v007",
+      "production_sequence": "VBG-000075",
+      "passage": "Genesis 20:3–7",
+      "chapter": 20,
+      "verse_start": 3,
+      "verse_end": 7,
+      "title": "God warns Abimelech in a dream and commands restoration.",
+      "pictured_moment": "Show Abimelech waking after the warning in his dream, the lamplight reaching his hands as he sits up. Depict his response to the warning without giving God a physical appearance.",
+      "reading_map": "source/genesis-chapters/20.md",
+      "brief": {
+        "path": "production/scenes/genesis-020-v003-v007-text-v1.md",
+        "bytes": 1358,
+        "sha256": "2b716baae45a02297a6e692e90e51fca688067a1fc51a1ac5b5b944c7d3d1bc6"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-020-v003-v007/v1.json",
+        "bytes": 2870,
+        "sha256": "71633e530f41d77553b5cf365b4bd2dfaa55af357e5f03a353968d43b77d8d01"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-020-v003-v007-text-v1.txt",
+        "bytes": 548,
+        "sha256": "8cc15d6051108dfddf0881f7070d8ae9013c03204a04704abb33bd86ade6455f"
+      }
+    },
+    {
+      "id": "genesis-020-v008-v013",
+      "production_sequence": "VBG-000076",
+      "passage": "Genesis 20:8–13",
+      "chapter": 20,
+      "verse_start": 8,
+      "verse_end": 13,
+      "title": "Abimelech confronts Abraham, who explains his fear and half-truth.",
+      "pictured_moment": "In a courtyard at first light, Abimelech questions Abraham face to face. The king's open hand and Abraham's lowered eyes carry the exchange; the servants stand back.",
+      "reading_map": "source/genesis-chapters/20.md",
+      "brief": {
+        "path": "production/scenes/genesis-020-v008-v013-text-v1.md",
+        "bytes": 1693,
+        "sha256": "24e3cd9383e8000dc2244d69c81bd6c74523ef4a0c3ea73e89c25c57817f3a57"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-020-v008-v013/v1.json",
+        "bytes": 3532,
+        "sha256": "43ecc4658b38db12ad1b08c754f815d98dda0377934f8d078a93b53863600fcb"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-020-v008-v013-text-v1.txt",
+        "bytes": 760,
+        "sha256": "8b542c0645cb1ecea41c7fff96a4f3213e492f7fb4c29b3af3f638880c2a44b5"
+      }
+    },
+    {
+      "id": "genesis-020-v014-v018",
+      "production_sequence": "VBG-000077",
+      "passage": "Genesis 20:14–18",
+      "chapter": 20,
+      "verse_start": 14,
+      "verse_end": 18,
+      "title": "Sarah is restored, Abraham intercedes, and the household is healed.",
+      "pictured_moment": "Sarah has been returned to Abraham. Show Abraham praying for Abimelech, the king listening quietly and Sarah standing safely among her own household.",
+      "reading_map": "source/genesis-chapters/20.md",
+      "brief": {
+        "path": "production/scenes/genesis-020-v014-v018-text-v1.md",
+        "bytes": 1568,
+        "sha256": "ad4335a6c933a19a76a08b9f0110f0dfd2e49ce06299199a07e530f08b273dd8"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-020-v014-v018/v1.json",
+        "bytes": 4042,
+        "sha256": "a6479f0a28e3f257acb726e5f949667011c7e5f4df8d1a3f2207f8e32c47091e"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-020-v014-v018-text-v1.txt",
+        "bytes": 920,
+        "sha256": "fb934ce4c7609874c164d3fb6555cf70f1b688230f02f46c26bd9362349babc1"
+      }
+    },
+    {
+      "id": "genesis-021-v001-v008",
+      "production_sequence": "VBG-000078",
+      "passage": "Genesis 21:1–8",
+      "chapter": 21,
+      "verse_start": 1,
+      "verse_end": 8,
+      "title": "Isaac is born, named, circumcised, and celebrated.",
+      "pictured_moment": "Sarah cradles the newborn Isaac against her shoulder and smiles at Abraham. Anchor the scene on elderly parents with a small infant in the shade of their tent.",
+      "reading_map": "source/genesis-chapters/21.md",
+      "brief": {
+        "path": "production/scenes/genesis-021-v001-v008-text-v1.md",
+        "bytes": 1778,
+        "sha256": "e3583f9c7e766727bcb8f65e630c0408d943473816167fe921ce965aa9028533"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-021-v001-v008/v1.json",
+        "bytes": 4690,
+        "sha256": "23a4767105f38d85a242a94d9e48c3937fce6666132b9110b54a33e45fcced75"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-021-v001-v008-text-v1.txt",
+        "bytes": 1004,
+        "sha256": "31ca0a24527beac048c433680e5cdfd207fbe4fed3f35e3bdffbc55000344b41"
+      }
+    },
+    {
+      "id": "genesis-021-v009-v014",
+      "production_sequence": "VBG-000079",
+      "passage": "Genesis 21:9–14",
+      "chapter": 21,
+      "verse_start": 9,
+      "verse_end": 14,
+      "title": "Conflict in the household leads to Hagar and Ishmael's departure.",
+      "pictured_moment": "Early in the morning, Abraham gives Hagar bread and a skin of water for her departure. Ishmael walks beside his mother as a youth capable of walking on his own.",
+      "reading_map": "source/genesis-chapters/21.md",
+      "brief": {
+        "path": "production/scenes/genesis-021-v009-v014-text-v1.md",
+        "bytes": 1794,
+        "sha256": "bb0a1074cfdf9ea81865e39f87061fbdce90f90203691cee40f4cacb24a04a10"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-021-v009-v014/v1.json",
+        "bytes": 4689,
+        "sha256": "80425a6abee85ac1dfe6324d955dc623d0f18d4cc4332bfd62df7041b58e25a8"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-021-v009-v014-text-v1.txt",
+        "bytes": 952,
+        "sha256": "d967322ccb763fc4d3e6b95a7d9887212310c2c39fa91a8d33fd99ce2d6ffece"
+      }
+    },
+    {
+      "id": "genesis-021-v015-v021",
+      "production_sequence": "VBG-000080",
+      "passage": "Genesis 21:15–21",
+      "chapter": 21,
+      "verse_start": 15,
+      "verse_end": 21,
+      "title": "God hears Ishmael, provides water, and renews the nation promise.",
+      "pictured_moment": "Hagar kneels beside a well and fills the water skin before giving her exhausted son a drink. Show Ishmael as a youth in the shade, with no infant wrapping.",
+      "reading_map": "source/genesis-chapters/21.md",
+      "brief": {
+        "path": "production/scenes/genesis-021-v015-v021-text-v1.md",
+        "bytes": 1623,
+        "sha256": "ebf17ce255158c9fc697c5a14588497b1b95f01e36a4a7c9c3464ebadbab8a1b"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-021-v015-v021/v1.json",
+        "bytes": 3969,
+        "sha256": "cf8131ef0fcaf259cae668e0936ef02e9655e22757a734182681fc6eefb729d0"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-021-v015-v021-text-v1.txt",
+        "bytes": 722,
+        "sha256": "2f96af0e2b506372ed96ada48a6289ac89805991f93f206935040ca00d94f098"
+      }
+    },
+    {
+      "id": "genesis-021-v022-v032",
+      "production_sequence": "VBG-000081",
+      "passage": "Genesis 21:22–32",
+      "chapter": 21,
+      "verse_start": 22,
+      "verse_end": 32,
+      "title": "Abraham and Abimelech make a covenant and settle a well dispute.",
+      "pictured_moment": "At Beersheba Abraham sets seven ewe lambs apart from the other sheep as a witness concerning the well. Place Abimelech across from him and the well mouth beside them.",
+      "reading_map": "source/genesis-chapters/21.md",
+      "brief": {
+        "path": "production/scenes/genesis-021-v022-v032-text-v1.md",
+        "bytes": 2123,
+        "sha256": "15d36d6f974634d015d03d38138a82a2769a77f7ca2d6ee82f98347401be325f"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-021-v022-v032/v1.json",
+        "bytes": 3566,
+        "sha256": "2c07e8ccdd290cc7f8094e0b874074bb65a8abb7eb898f7bc86bd449f9edae56"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-021-v022-v032-text-v1.txt",
+        "bytes": 761,
+        "sha256": "9a8c246ca7556e7692390ce56b012820816c7ad59b40265e4f24dafa291a8b5e"
+      }
+    },
+    {
+      "id": "genesis-021-v033-v034",
+      "production_sequence": "VBG-000082",
+      "passage": "Genesis 21:33–34",
+      "chapter": 21,
+      "verse_start": 33,
+      "verse_end": 34,
+      "title": "Abraham worships the everlasting God at Beersheba.",
+      "pictured_moment": "At Beersheba show Abraham calling on the name of the everlasting God beside the grove he planted. Wind moves the foliage while the encampment recedes into the distance.",
+      "reading_map": "source/genesis-chapters/21.md",
+      "brief": {
+        "path": "production/scenes/genesis-021-v033-v034-text-v1.md",
+        "bytes": 879,
+        "sha256": "fe4d661f15aca777334a78cb1772c470775cde62c8fbe92da8414264cd2729fe"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-021-v033-v034/v1.json",
+        "bytes": 3554,
+        "sha256": "ed6c9be0534415eba37dc4ccdda5b51f8b10e890d4c5313fa9a898170b871bb6"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-021-v033-v034-text-v1.txt",
+        "bytes": 763,
+        "sha256": "08b340fb08b51dbdfc147afa25c7eda7cdc7d56c2fc4b70946effa3bb294177a"
+      }
+    },
+    {
+      "id": "genesis-022-v001-v002",
+      "production_sequence": "VBG-000083",
+      "passage": "Genesis 22:1–2",
+      "chapter": 22,
+      "verse_start": 1,
+      "verse_end": 2,
+      "title": "God tests Abraham concerning Isaac.",
+      "pictured_moment": "Show Abraham listening when God calls his name at the start of the test. Place him in a quiet space at camp before the journey. Keep the focus on his attentive answer.",
+      "reading_map": "source/genesis-chapters/22.md",
+      "brief": {
+        "path": "production/scenes/genesis-022-v001-v002-text-v1.md",
+        "bytes": 1029,
+        "sha256": "00f353427c74311a5bcc3b0442d8c44f71cd636c6c9d6d7e61fefbb7fa6c05be"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-022-v001-v002/v1.json",
+        "bytes": 3507,
+        "sha256": "8172efc7dae9dcf35d12303036f98a9cd28eb209dd9108454925cf45a1204e9c"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-022-v001-v002-text-v1.txt",
+        "bytes": 762,
+        "sha256": "2b8cbe0f6b6aaf3d44472c899112eb98c8742c70e0f5d980dc41faae5db7d3df"
+      }
+    },
+    {
+      "id": "genesis-022-v003-v008",
+      "production_sequence": "VBG-000084",
+      "passage": "Genesis 22:3–8",
+      "chapter": 22,
+      "verse_start": 3,
+      "verse_end": 8,
+      "title": "Father and son travel to the appointed mountain.",
+      "pictured_moment": "Isaac carries the split wood uphill while Abraham walks beside him. Their faces turn toward each other as Isaac asks about the lamb; the two servants are far behind.",
+      "reading_map": "source/genesis-chapters/22.md",
+      "brief": {
+        "path": "production/scenes/genesis-022-v003-v008-text-v1.md",
+        "bytes": 1809,
+        "sha256": "f59ded26e8d4572971491c9c5e7c5e273339100d9deb6a76642afd28fb37bddc"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-022-v003-v008/v1.json",
+        "bytes": 4136,
+        "sha256": "4db3062c75519c01088cf8a96503e0758799d22c484b5f241bb6d8bc2309728b"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-022-v003-v008-text-v1.txt",
+        "bytes": 925,
+        "sha256": "88a8b43eade5532d50fa045de864cea6a95ba6ba3de4e04bdf800591be9c2dc8"
+      }
+    },
+    {
+      "id": "genesis-022-v009-v014",
+      "production_sequence": "VBG-000085",
+      "passage": "Genesis 22:9–14",
+      "chapter": 22,
+      "verse_start": 9,
+      "verse_end": 14,
+      "title": "Isaac is bound, the sacrifice is stopped, and a ram is provided.",
+      "pictured_moment": "At the moment Abraham lifts his eyes, a ram is caught by its horns in a thicket. Direct Abraham's gaze toward the animal. Show Isaac safe at the altar without injury.",
+      "reading_map": "source/genesis-chapters/22.md",
+      "brief": {
+        "path": "production/scenes/genesis-022-v009-v014-text-v1.md",
+        "bytes": 1811,
+        "sha256": "5412334d12306047b4aa58ca8a02e42a0d61c6c403bedb1e692c69a7931f7678"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-022-v009-v014/v1.json",
+        "bytes": 4184,
+        "sha256": "580644810f4dfe7c44c4989e57353ee33068fdff59415953cfafbb8021c82149"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-022-v009-v014-text-v1.txt",
+        "bytes": 926,
+        "sha256": "31248ed30cb6b0c7633a73099a6b0657a665cd4b06e0e93948dbfe929880562b"
+      }
+    },
+    {
+      "id": "genesis-022-v015-v019",
+      "production_sequence": "VBG-000086",
+      "passage": "Genesis 22:15–19",
+      "chapter": 22,
+      "verse_start": 15,
+      "verse_end": 19,
+      "title": "The LORD confirms his promise with an oath.",
+      "pictured_moment": "Show Abraham returning to the two young men waiting near the ass after the promise is confirmed. Compose around the waiting men rising to greet him at the foot of the hills.",
+      "reading_map": "source/genesis-chapters/22.md",
+      "brief": {
+        "path": "production/scenes/genesis-022-v015-v019-text-v1.md",
+        "bytes": 1378,
+        "sha256": "794ff197e05f1bb211d8d2985a3f135c45db8533ba91c684f05876bbc0621d9e"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-022-v015-v019/v1.json",
+        "bytes": 3567,
+        "sha256": "3176b836a809ec243877851ea48eb640bd0cdc58e1a8fb753e9d28e7021e461c"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-022-v015-v019-text-v1.txt",
+        "bytes": 768,
+        "sha256": "d8f78129689b64f164f6145e3bd7b7695f5f15b6dd5b5fa3e23fec525051f17b"
+      }
+    },
+    {
+      "id": "genesis-022-v020-v024",
+      "production_sequence": "VBG-000087",
+      "passage": "Genesis 22:20–24",
+      "chapter": 22,
+      "verse_start": 20,
+      "verse_end": 24,
+      "title": "Nahor's descendants are reported, including Rebekah's family.",
+      "pictured_moment": "A messenger recounts the news of Nahor's family to Abraham. Frame Abraham listening at the tent opening; suggest distant kin through the traveler's dusty clothes rather than a family-tree chart.",
+      "reading_map": "source/genesis-chapters/22.md",
+      "brief": {
+        "path": "production/scenes/genesis-022-v020-v024-text-v1.md",
+        "bytes": 1238,
+        "sha256": "2b4062d3a84131b299f9fcce2fd3f2c9c7a1e3b2f5a0eafb1ff47553967cc047"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-022-v020-v024/v1.json",
+        "bytes": 3632,
+        "sha256": "38481520a6a383ff7ea78f9ab75ed71a6c84567246305438e70a0aee24b5c77b"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-022-v020-v024-text-v1.txt",
+        "bytes": 789,
+        "sha256": "e7e283346b9c4d13868d9157e90bec634510e497f596c7d1896321d90614a976"
+      }
+    },
+    {
+      "id": "genesis-023-v001-v002",
+      "production_sequence": "VBG-000088",
+      "passage": "Genesis 23:1–2",
+      "chapter": 23,
+      "verse_start": 1,
+      "verse_end": 2,
+      "title": "Sarah dies at Hebron, and Abraham mourns.",
+      "pictured_moment": "At Hebron Abraham mourns Sarah. Frame his bent figure beside her resting place, the other furnishings quiet and the cloth over her still form simple.",
+      "reading_map": "source/genesis-chapters/23.md",
+      "brief": {
+        "path": "production/scenes/genesis-023-v001-v002-text-v1.md",
+        "bytes": 915,
+        "sha256": "caa46fccbcc0cc42ca83ce53a4ecef9303d861f5b0b915aa200c88844dffb7e8"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-023-v001-v002/v1.json",
+        "bytes": 3399,
+        "sha256": "1db8de8ffff61f3a516db58b56fedfa2365495d0fa694d6c08cf8bad45896598"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-023-v001-v002-text-v1.txt",
+        "bytes": 744,
+        "sha256": "ba42751092e461e00c45e3bdc921ca4034300b54f2b917f5b6116c6c4c83eb0b"
+      }
+    },
+    {
+      "id": "genesis-023-v003-v009",
+      "production_sequence": "VBG-000089",
+      "passage": "Genesis 23:3–9",
+      "chapter": 23,
+      "verse_start": 3,
+      "verse_end": 9,
+      "title": "Abraham requests a burial possession and identifies Machpelah.",
+      "pictured_moment": "Abraham rises from mourning and bows to the children of Heth to request a burial place. Separate his solitary figure from the seated townsmen who hear his request.",
+      "reading_map": "source/genesis-chapters/23.md",
+      "brief": {
+        "path": "production/scenes/genesis-023-v003-v009-text-v1.md",
+        "bytes": 1670,
+        "sha256": "48f67b54732b09f0ded85bc77da1269991eba9618c164d65abe293d05079c905"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-023-v003-v009/v1.json",
+        "bytes": 3533,
+        "sha256": "83b352a35dfb091f9d031af02bb3cb6a8f1fa84bce26759bd3d242de058b0b6a"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-023-v003-v009-text-v1.txt",
+        "bytes": 758,
+        "sha256": "7e57228bc22de3c59900efa6b8b3d3b6e0b03787508474ae2a2b279910a90cb2"
+      }
+    },
+    {
+      "id": "genesis-023-v010-v016",
+      "production_sequence": "VBG-000090",
+      "passage": "Genesis 23:10–16",
+      "chapter": 23,
+      "verse_start": 10,
+      "verse_end": 16,
+      "title": "Ephron and Abraham negotiate publicly, and silver is paid.",
+      "pictured_moment": "At the city gate Abraham weighs out silver before Ephron and the witnesses. Focus on the balance and weighed pieces of silver; the townsmen watch the exchange.",
+      "reading_map": "source/genesis-chapters/23.md",
+      "brief": {
+        "path": "production/scenes/genesis-023-v010-v016-text-v1.md",
+        "bytes": 1767,
+        "sha256": "c853d3bccc60dc7089c11f8a48820cc25bdbc0f383c936f67056fbf411df186a"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-023-v010-v016/v1.json",
+        "bytes": 3505,
+        "sha256": "fd2877cca9698281a3fb48aa4fcc46474e021a83c5806067075dfd0336d9cab6"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-023-v010-v016-text-v1.txt",
+        "bytes": 754,
+        "sha256": "717fb098c60c457b8768fbc5a4d73a835bdc8f19ccf57bdd8df154e0221230ac"
+      }
+    },
+    {
+      "id": "genesis-023-v017-v020",
+      "production_sequence": "VBG-000091",
+      "passage": "Genesis 23:17–20",
+      "chapter": 23,
+      "verse_start": 17,
+      "verse_end": 20,
+      "title": "The property is secured, and Sarah is buried.",
+      "pictured_moment": "At the field of Machpelah, frame the entrance to the burial cave and its trees as Abraham completes Sarah's burial. Keep the procession small and the body fully covered.",
+      "reading_map": "source/genesis-chapters/23.md",
+      "brief": {
+        "path": "production/scenes/genesis-023-v017-v020-text-v1.md",
+        "bytes": 1344,
+        "sha256": "924ca2f16ed4f5942e4791772a2a87dd62a55cdf6f17c74b4a586f52258d1c3c"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-023-v017-v020/v1.json",
+        "bytes": 3572,
+        "sha256": "1c86fa0cb7b63956abc49ff43e169f945daa25c9b0d025753f1d4791f75fc3bd"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-023-v017-v020-text-v1.txt",
+        "bytes": 764,
+        "sha256": "0d398ced6540fca768014919e8f079260452eff560480eb4dcb3b03fb74906eb"
+      }
+    },
+    {
+      "id": "genesis-024-v001-v009",
+      "production_sequence": "VBG-000092",
+      "passage": "Genesis 24:1–9",
+      "chapter": 24,
+      "verse_start": 1,
+      "verse_end": 9,
+      "title": "Abraham commissions his servant and safeguards Isaac's connection to Canaan.",
+      "pictured_moment": "Elderly Abraham gives his senior servant the charge to find a wife for Isaac. Show the servant listening closely beside his master before the journey begins.",
+      "reading_map": "source/genesis-chapters/24.md",
+      "brief": {
+        "path": "production/scenes/genesis-024-v001-v009-text-v1.md",
+        "bytes": 2060,
+        "sha256": "aab56c9b1c467990a08ae9a0786facc0e8b5608faa127e3c905f8a4451f97420"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-024-v001-v009/v1.json",
+        "bytes": 3513,
+        "sha256": "72adb9661b188e30f5e63c4202817e2cf6287c76d5a3684bc28cb23e4ce4a7c0"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-024-v001-v009-text-v1.txt",
+        "bytes": 752,
+        "sha256": "42aad6cf8968e864b45544bb78ac5c763e0744eba84911275cd162c5e05662a4"
+      }
+    },
+    {
+      "id": "genesis-024-v010-v027",
+      "production_sequence": "VBG-000093",
+      "passage": "Genesis 24:10–27",
+      "chapter": 24,
+      "verse_start": 10,
+      "verse_end": 27,
+      "title": "The servant prays at the well, meets Rebekah, and worships.",
+      "pictured_moment": "At evening Rebekah tips her pitcher into the trough for the traveler's camels. Show the servant watching her work from beside the well; keep the actions physically plausible.",
+      "reading_map": "source/genesis-chapters/24.md",
+      "brief": {
+        "path": "production/scenes/genesis-024-v010-v027-text-v1.md",
+        "bytes": 3359,
+        "sha256": "beb3d918c670d8fdad0ba7602d209af19e4604a09e83175ad1873914e7f3923b"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-024-v010-v027/v1.json",
+        "bytes": 3477,
+        "sha256": "8be0f13864ee97df7eb28b3720c41accf327091e41877dc108a58c505511f4ca"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-024-v010-v027-text-v1.txt",
+        "bytes": 678,
+        "sha256": "c5de01af44dd9794136c03c215b438a11f692f637038ee65801babf067384a7f"
+      }
+    },
+    {
+      "id": "genesis-024-v028-v049",
+      "production_sequence": "VBG-000094",
+      "passage": "Genesis 24:28–49",
+      "chapter": 24,
+      "verse_start": 28,
+      "verse_end": 49,
+      "title": "Hospitality and the servant's detailed account of his mission.",
+      "pictured_moment": "In Laban's household the servant declines the food set before him until he has spoken his errand. Frame him with one hand raised above the untouched meal as the household listens.",
+      "reading_map": "source/genesis-chapters/24.md",
+      "brief": {
+        "path": "production/scenes/genesis-024-v028-v049-text-v1.md",
+        "bytes": 3910,
+        "sha256": "9f2836439590b3c50f2cc99786473339c74b91816a90f38f1b5b0d2bb79088f7"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-024-v028-v049/v1.json",
+        "bytes": 2884,
+        "sha256": "44c2495fd1288f1479bf53d547a191361dbc0af590a92e4f13810033736a2bb2"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-024-v028-v049-text-v1.txt",
+        "bytes": 549,
+        "sha256": "f56df3da213af3a468d06e3e68ef0b8c8bed173c54ea3e5aab1b90c8c6915488"
+      }
+    },
+    {
+      "id": "genesis-024-v050-v061",
+      "production_sequence": "VBG-000095",
+      "passage": "Genesis 24:50–61",
+      "chapter": 24,
+      "verse_start": 50,
+      "verse_end": 61,
+      "title": "The family agrees, Rebekah consents, and the journey begins.",
+      "pictured_moment": "When her family asks whether she will go, Rebekah answers for herself. Center her upright figure amid the seated household, with travel preparations visible outside.",
+      "reading_map": "source/genesis-chapters/24.md",
+      "brief": {
+        "path": "production/scenes/genesis-024-v050-v061-text-v1.md",
+        "bytes": 2229,
+        "sha256": "c7d315f9c098a0948d66ccfbd47c1a225ba1bdf8e11d5692da8959974f51aa1e"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-024-v050-v061/v1.json",
+        "bytes": 3434,
+        "sha256": "7ea9daac70c563afd0127decc248d591e2b388d95570adbb3fe859d045b19eea"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-024-v050-v061-text-v1.txt",
+        "bytes": 669,
+        "sha256": "0e54be81114080a73868124a66914206610687dea0f6d040779e3b074f93f229"
+      }
+    },
+    {
+      "id": "genesis-024-v062-v067",
+      "production_sequence": "VBG-000096",
+      "passage": "Genesis 24:62–67",
+      "chapter": 24,
+      "verse_start": 62,
+      "verse_end": 67,
+      "title": "Isaac and Rebekah meet and marry.",
+      "pictured_moment": "Isaac walks in the field at eventide as Rebekah sees him and takes a veil. Draw the approaching camels against the evening sky and keep the meeting ahead of the marriage.",
+      "reading_map": "source/genesis-chapters/24.md",
+      "brief": {
+        "path": "production/scenes/genesis-024-v062-v067-text-v1.md",
+        "bytes": 1495,
+        "sha256": "62695415e90d71ab85c5ae8f9981bf1a65eba6aad16160043adc4017f8b0d024"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-024-v062-v067/v1.json",
+        "bytes": 4037,
+        "sha256": "50435ac2ef7bb98424c57f51691b3d866ede66451c2b5f15717017a194d53a3a"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-024-v062-v067-text-v1.txt",
+        "bytes": 809,
+        "sha256": "722bf26d9250cbc2bf33ef4ad044d6264ce7c5581607eaf0a5263890c1950b05"
+      }
+    },
+    {
+      "id": "genesis-025-v001-v006",
+      "production_sequence": "VBG-000097",
+      "passage": "Genesis 25:1–6",
+      "chapter": 25,
+      "verse_start": 1,
+      "verse_end": 6,
+      "title": "Keturah's descendants and Abraham's distribution of his estate.",
+      "pictured_moment": "Show Abraham giving gifts to the sons whom he sends east while he still lives. Bundle goods near the departing party; avoid inventing written deeds or a throne.",
+      "reading_map": "source/genesis-chapters/25.md",
+      "brief": {
+        "path": "production/scenes/genesis-025-v001-v006-text-v1.md",
+        "bytes": 1321,
+        "sha256": "d56023ce8939e000129f5cd104a041b316cba4103710bc78a6da6b490be1e73e"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-025-v001-v006/v1.json",
+        "bytes": 3513,
+        "sha256": "560c26800b409ee6988a4ca1fab17cf31ef83d32a0e3b842d3142c4a9059e36e"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-025-v001-v006-text-v1.txt",
+        "bytes": 755,
+        "sha256": "18f317c34813b22ad36403a95a167fc09e211fd5d22029cbf01539e098df394c"
+      }
+    },
+    {
+      "id": "genesis-025-v007-v011",
+      "production_sequence": "VBG-000098",
+      "passage": "Genesis 25:7–11",
+      "chapter": 25,
+      "verse_start": 7,
+      "verse_end": 11,
+      "title": "Abraham dies and is buried by Isaac and Ishmael.",
+      "pictured_moment": "Isaac and Ishmael together bury Abraham in the cave of Machpelah. Both sons are mature men here. Show the two at the cave mouth under the trees of the purchased field.",
+      "reading_map": "source/genesis-chapters/25.md",
+      "brief": {
+        "path": "production/scenes/genesis-025-v007-v011-text-v1.md",
+        "bytes": 1293,
+        "sha256": "149a7300fac1e7b84be62af9ca9abb48dbc94d90c4561f85f715944871fa28c2"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-025-v007-v011/v1.json",
+        "bytes": 3929,
+        "sha256": "c127590c26d37e9fe526d0da553f298ddf75a55b089c829a74785c6d59b68c74"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-025-v007-v011-text-v1.txt",
+        "bytes": 718,
+        "sha256": "09575cbffb24c3357788899ccc4bb0d3ee5fdd00b05b7473b8c6f09188c3ab95"
+      }
+    },
+    {
+      "id": "genesis-025-v012-v018",
+      "production_sequence": "VBG-000099",
+      "passage": "Genesis 25:12–18",
+      "chapter": 25,
+      "verse_start": 12,
+      "verse_end": 18,
+      "title": "Ishmael's descendants, twelve princes, and death.",
+      "pictured_moment": "Show a wide encampment of Ishmael's descendants along the desert route, a cluster of separate households and leaders meeting at its center. Depict the settled lineage without a literal family tree.",
+      "reading_map": "source/genesis-chapters/25.md",
+      "brief": {
+        "path": "production/scenes/genesis-025-v012-v018-text-v1.md",
+        "bytes": 1380,
+        "sha256": "da98de0fd0a9b22cced812f4ed87efb198dd06ba5ac5510e148bc56f9e50ced3"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-025-v012-v018/v1.json",
+        "bytes": 2943,
+        "sha256": "56dc2802a395941d6e6c1a00d2d0da2884d4937decaf627972d56b923049b936"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-025-v012-v018-text-v1.txt",
+        "bytes": 567,
+        "sha256": "c7d27eab3750ac9fe5e073f589f92f26911a411f876d948a5d54fa2c836665d6"
+      }
+    },
+    {
+      "id": "genesis-025-v019-v026",
+      "production_sequence": "VBG-000100",
+      "passage": "Genesis 25:19–26",
+      "chapter": 25,
+      "verse_start": 19,
+      "verse_end": 26,
+      "title": "Rebekah conceives twins and receives the two-nation oracle.",
+      "pictured_moment": "Show Isaac entreating the LORD for Rebekah before her conception. Keep the two together in the quiet of their home; use their expressions to carry the long wait.",
+      "reading_map": "source/genesis-chapters/25.md",
+      "brief": {
+        "path": "production/scenes/genesis-025-v019-v026-text-v1.md",
+        "bytes": 1895,
+        "sha256": "a260a2ac675faa25e901d51243e6c33bcc4e0f9512c5c6af4dd1ea390bab001e"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-025-v019-v026/v1.json",
+        "bytes": 4034,
+        "sha256": "ca1aac049d58dba1d170119a0363977d741aa5fe964dc95a9c2c58b9c94049ce"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-025-v019-v026-text-v1.txt",
+        "bytes": 825,
+        "sha256": "fcc86e3c13948937bf71fa90d78f4b8aec61aca5d0474643f6249ffbe9d5acc8"
+      }
+    },
+    {
+      "id": "genesis-025-v027-v034",
+      "production_sequence": "VBG-000101",
+      "passage": "Genesis 25:27–34",
+      "chapter": 25,
+      "verse_start": 27,
+      "verse_end": 34,
+      "title": "Different sons, divided parental affections, and the sale of the birthright.",
+      "pictured_moment": "Esau returns faint from the field as Jacob serves bread and lentil stew. Place the bowl between the exhausted hunter and his brother at the moment of exchange.",
+      "reading_map": "source/genesis-chapters/25.md",
+      "brief": {
+        "path": "production/scenes/genesis-025-v027-v034-text-v1.md",
+        "bytes": 1641,
+        "sha256": "8832ea9daac69ad14f96b853b1b8772f2b3fb2c11ad1b4e55b36049894d772ea"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-025-v027-v034/v1.json",
+        "bytes": 4037,
+        "sha256": "6bb8e975d630e529b43d25c4a9826bd44c70a2300c7dda07f95954c680abdd97"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-025-v027-v034-text-v1.txt",
+        "bytes": 813,
+        "sha256": "c5e78a8d78883e81d17ed43841cc9675a00dfc267e8ac79248918ca00ea1b99c"
+      }
+    },
+    {
+      "id": "genesis-026-v001-v006",
+      "production_sequence": "VBG-000102",
+      "passage": "Genesis 26:1–6",
+      "chapter": 26,
+      "verse_start": 1,
+      "verse_end": 6,
+      "title": "Famine and the LORD's covenant assurance to Isaac.",
+      "pictured_moment": "Show Isaac dwelling at Gerar during the famine after the LORD directs him to remain in the land. A lean pasture and the newly pitched camp give the setting scale.",
+      "reading_map": "source/genesis-chapters/26.md",
+      "brief": {
+        "path": "production/scenes/genesis-026-v001-v006-text-v1.md",
+        "bytes": 1417,
+        "sha256": "015528f8f8a03c92838b9117918ecc8997d0fd8b1eb209f53e6c399f7eed9951"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-026-v001-v006/v1.json",
+        "bytes": 3430,
+        "sha256": "b7b0cd5ac56f4009736a49b69db2f327a049ba7eda478dc4a7b9053234ad2eb3"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-026-v001-v006-text-v1.txt",
+        "bytes": 667,
+        "sha256": "d6f6bbcd5a60c306033610b4f52b2b7d59a957bac296a2b3e36793841e6e16ce"
+      }
+    },
+    {
+      "id": "genesis-026-v007-v011",
+      "production_sequence": "VBG-000103",
+      "passage": "Genesis 26:7–11",
+      "chapter": 26,
+      "verse_start": 7,
+      "verse_end": 11,
+      "title": "Isaac's sister claim is exposed, and Rebekah is protected.",
+      "pictured_moment": "Abimelech looks from a window and sees Isaac showing affection to Rebekah. Depict a tender, fully clothed embrace with the king visible above the courtyard.",
+      "reading_map": "source/genesis-chapters/26.md",
+      "brief": {
+        "path": "production/scenes/genesis-026-v007-v011-text-v1.md",
+        "bytes": 1675,
+        "sha256": "d62cfac52ec0b53841a8213f455fc8c2110bafa938eef00b6624811de0d36f98"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-026-v007-v011/v1.json",
+        "bytes": 4029,
+        "sha256": "6443213e972cdfd88d7f03462074c563ba10776994bd18e9f2767890f71ffddd"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-026-v007-v011-text-v1.txt",
+        "bytes": 820,
+        "sha256": "49c93428008d837283f614908a908615785b05585059cbf0bd4b5b9bd902def3"
+      }
+    },
+    {
+      "id": "genesis-026-v012-v022",
+      "production_sequence": "VBG-000104",
+      "passage": "Genesis 26:12–22",
+      "chapter": 26,
+      "verse_start": 12,
+      "verse_end": 22,
+      "title": "Prosperity, envy, blocked wells, and room at Rehoboth.",
+      "pictured_moment": "At Rehoboth the servants stand around the newly dug well and Isaac speaks of the room the LORD has made for them. Show fresh damp earth and space for the herds behind.",
+      "reading_map": "source/genesis-chapters/26.md",
+      "brief": {
+        "path": "production/scenes/genesis-026-v012-v022-text-v1.md",
+        "bytes": 2130,
+        "sha256": "8f03a3222c3995c20054c09fcc7dde41d773eefdd6d88e1d0d9cd92e5450bf3b"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-026-v012-v022/v1.json",
+        "bytes": 3475,
+        "sha256": "b38f1884fc8ad2acea581296b78f3a8689b62b7b0cc8976306191ebf5a0255af"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-026-v012-v022-text-v1.txt",
+        "bytes": 672,
+        "sha256": "bb813c587df5c1b3f3c988d41ebcb29a169dc1112f35bb1faf03afa992550387"
+      }
+    },
+    {
+      "id": "genesis-026-v023-v025",
+      "production_sequence": "VBG-000105",
+      "passage": "Genesis 26:23–25",
+      "chapter": 26,
+      "verse_start": 23,
+      "verse_end": 25,
+      "title": "The LORD appears at Beersheba; Isaac worships.",
+      "pictured_moment": "At Beersheba Isaac calls upon the LORD beside the altar he has built. His tent stands nearby and servants begin to dig a well at a little distance.",
+      "reading_map": "source/genesis-chapters/26.md",
+      "brief": {
+        "path": "production/scenes/genesis-026-v023-v025-text-v1.md",
+        "bytes": 991,
+        "sha256": "46a3298b4190c97747c3a820a4fc0c011d120e8ca6545680f84467ae05a969c0"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-026-v023-v025/v1.json",
+        "bytes": 3342,
+        "sha256": "3eb23d80cbf3ee06fc10e7aa9cccd041a9f30bfe1915d43ff4fd8baf40cbd3c2"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-026-v023-v025-text-v1.txt",
+        "bytes": 652,
+        "sha256": "47030bd5331feed588fe96108fb1b27278855f6740ca06c3f83624c358a236d0"
+      }
+    },
+    {
+      "id": "genesis-026-v026-v033",
+      "production_sequence": "VBG-000106",
+      "passage": "Genesis 26:26–33",
+      "chapter": 26,
+      "verse_start": 26,
+      "verse_end": 33,
+      "title": "A peace covenant and another successful well.",
+      "pictured_moment": "Isaac prepares a feast for Abimelech and his companions. Seat the former opponents together, sharing the meal before they rise to swear the oath the next morning.",
+      "reading_map": "source/genesis-chapters/26.md",
+      "brief": {
+        "path": "production/scenes/genesis-026-v026-v033-text-v1.md",
+        "bytes": 1670,
+        "sha256": "570761056654e3aed64e9acf1b560f6afaea0ad5fd70e3af82929b58d671e641"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-026-v026-v033/v1.json",
+        "bytes": 3389,
+        "sha256": "eaf9e55b6256e4dd5ef3ffd993b8020d6a16379f4018e6460f3b2f98fe8fb362"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-026-v026-v033-text-v1.txt",
+        "bytes": 667,
+        "sha256": "528cd9b34f1d8ee5aadaa1d0915cb9dab041a62a9fe32f1c365e13f58b8dd446"
+      }
+    },
+    {
+      "id": "genesis-026-v034-v035",
+      "production_sequence": "VBG-000107",
+      "passage": "Genesis 26:34–35",
+      "chapter": 26,
+      "verse_start": 34,
+      "verse_end": 35,
+      "title": "Esau's marriages bring grief to his parents.",
+      "pictured_moment": "Isaac and Rebekah sit together in grief of mind after Esau's marriages. Keep their concern private and dignified, with neither bride caricatured as a villain.",
+      "reading_map": "source/genesis-chapters/26.md",
+      "brief": {
+        "path": "production/scenes/genesis-026-v034-v035-text-v1.md",
+        "bytes": 959,
+        "sha256": "78354fe8ebaa65ceb521215f2c59c2264a29c2a3233fa4cdd3efd74dc1d34a6f"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-026-v034-v035/v1.json",
+        "bytes": 4018,
+        "sha256": "60f023eb4941700ae28f0cdbd90e74675a11a70e98bee1cabea71120302506a3"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-026-v034-v035-text-v1.txt",
+        "bytes": 822,
+        "sha256": "3b8a59f653feb610d6947a36def39e32ee330eee1d4a6a5d23e9b8cb355e0ba2"
+      }
+    },
+    {
+      "id": "genesis-027-v001-v004",
+      "production_sequence": "VBG-000108",
+      "passage": "Genesis 27:1–4",
+      "chapter": 27,
+      "verse_start": 1,
+      "verse_end": 4,
+      "title": "Isaac prepares to bless Esau.",
+      "pictured_moment": "Old Isaac, whose sight has dimmed, calls Esau and asks him to hunt. Show Esau listening with his quiver and bow at rest, still inside his father's tent.",
+      "reading_map": "source/genesis-chapters/27.md",
+      "brief": {
+        "path": "production/scenes/genesis-027-v001-v004-text-v1.md",
+        "bytes": 1242,
+        "sha256": "4bc4c1e63a8f38a87aeeea81fceb592452dd6a7f3e71f07e2828efe3188115c6"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-027-v001-v004/v1.json",
+        "bytes": 3937,
+        "sha256": "99fd7845dadb9c8e959a1cecf460e1a770a9862be5791958ca07d8329df39d40"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-027-v001-v004-text-v1.txt",
+        "bytes": 794,
+        "sha256": "93bf148e93f85ff976bdc9e3b468a6533f2e8936c52d71fbd743b2f6889006e0"
+      }
+    },
+    {
+      "id": "genesis-027-v005-v017",
+      "production_sequence": "VBG-000109",
+      "passage": "Genesis 27:5–17",
+      "chapter": 27,
+      "verse_start": 5,
+      "verse_end": 17,
+      "title": "Rebekah arranges Jacob's deception.",
+      "pictured_moment": "Rebekah puts the skins of the kids upon Jacob's smooth hands before he goes in to Isaac. Keep the borrowed garment and prepared dish visible within the tent.",
+      "reading_map": "source/genesis-chapters/27.md",
+      "brief": {
+        "path": "production/scenes/genesis-027-v005-v017-text-v1.md",
+        "bytes": 2336,
+        "sha256": "49ef13a9fe4f92b693232bdeaad4c579c6dd546871a1dbabcd66ceff2c655499"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-027-v005-v017/v1.json",
+        "bytes": 4069,
+        "sha256": "055f5bea74f37099bb7e1b88a408ec183858bbdcc7c9bbc412e3b1ae20bf1782"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-027-v005-v017-text-v1.txt",
+        "bytes": 853,
+        "sha256": "9be0e15fcb2c23ad5eb5d1788e1fb0af76562f35653d121e00930d8aeaf66d02"
+      }
+    },
+    {
+      "id": "genesis-027-v018-v029",
+      "production_sequence": "VBG-000110",
+      "passage": "Genesis 27:18–29",
+      "chapter": 27,
+      "verse_start": 18,
+      "verse_end": 29,
+      "title": "Jacob impersonates Esau and receives the blessing.",
+      "pictured_moment": "Isaac reaches out to feel the covered hands of Jacob as Jacob stands close. Keep the focus on the father's search by touch and the son's uneasy stillness.",
+      "reading_map": "source/genesis-chapters/27.md",
+      "brief": {
+        "path": "production/scenes/genesis-027-v018-v029-text-v1.md",
+        "bytes": 2499,
+        "sha256": "f9f48d23156ac890cc99f25ab96d50dfecebbca17a303d77966a421ad744ce71"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-027-v018-v029/v1.json",
+        "bytes": 4039,
+        "sha256": "3fb4bd5331e36b0cfca6878a4ca63a551ff23cf1c5fc3f9d01f465c69779b8a4"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-027-v018-v029-text-v1.txt",
+        "bytes": 846,
+        "sha256": "4f439ce15cd3a32bdf07ac3da2db6108ffc0dfabcce6b02265cedb3fbc686557"
+      }
+    },
+    {
+      "id": "genesis-027-v030-v040",
+      "production_sequence": "VBG-000111",
+      "passage": "Genesis 27:30–40",
+      "chapter": 27,
+      "verse_start": 30,
+      "verse_end": 40,
+      "title": "Esau returns; Isaac confirms Jacob's blessing and speaks over Esau.",
+      "pictured_moment": "Esau stands before Isaac with the food he has prepared and cries out on learning the blessing has been given. The bowl remains between them; the exchange fills the frame.",
+      "reading_map": "source/genesis-chapters/27.md",
+      "brief": {
+        "path": "production/scenes/genesis-027-v030-v040-text-v1.md",
+        "bytes": 2675,
+        "sha256": "894439979ecdd2b5703972bc4a6a3e2c594455426c8d98e4ebd41f7c60664ec5"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-027-v030-v040/v1.json",
+        "bytes": 4135,
+        "sha256": "d696f8112b0acafc916f67ba9379ee180c1d308bc818313f1e9ce837531f8744"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-027-v030-v040-text-v1.txt",
+        "bytes": 812,
+        "sha256": "ce81f6de00dd089de27869efbb5d72d5b3abb37c17570d63456886ede64a5158"
+      }
+    },
+    {
+      "id": "genesis-027-v041-v046",
+      "production_sequence": "VBG-000112",
+      "passage": "Genesis 27:41–46",
+      "chapter": 27,
+      "verse_start": 41,
+      "verse_end": 46,
+      "title": "Esau plans revenge, and Rebekah prepares Jacob's departure.",
+      "pictured_moment": "Rebekah privately warns Jacob to flee to her brother Laban. Draw the two close in a sheltered corner of the camp, Jacob listening before setting out.",
+      "reading_map": "source/genesis-chapters/27.md",
+      "brief": {
+        "path": "production/scenes/genesis-027-v041-v046-text-v1.md",
+        "bytes": 1821,
+        "sha256": "9c6216a8d67d7a7bdae9fcd24b25baf30244c27009986a597120c70ebaf32dc3"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-027-v041-v046/v1.json",
+        "bytes": 4005,
+        "sha256": "86173b8870001a1aa27dabc787de839e11f5ad6a0ff4ea59d07c508c67ec0d79"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-027-v041-v046-text-v1.txt",
+        "bytes": 845,
+        "sha256": "b8250f175996a8e4e1d930fc9a24f4d7193caa04a539d90040119923c32c08a8"
+      }
+    },
+    {
+      "id": "genesis-028-v001-v005",
+      "production_sequence": "VBG-000113",
+      "passage": "Genesis 28:1–5",
+      "chapter": 28,
+      "verse_start": 1,
+      "verse_end": 5,
+      "title": "Isaac knowingly gives Jacob the blessing of Abraham and sends him to Padanaram.",
+      "pictured_moment": "Isaac knowingly blesses Jacob and sends him to Padanaram. Frame their faces and Isaac's open, deliberate gesture as the son receives his father's charge.",
+      "reading_map": "source/genesis-chapters/28.md",
+      "brief": {
+        "path": "production/scenes/genesis-028-v001-v005-text-v1.md",
+        "bytes": 1557,
+        "sha256": "54f6ff6ba68bf1afec1aca33561c8eee3e3cb5a4cf9053c68627bd076d51fd32"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-028-v001-v005/v1.json",
+        "bytes": 4024,
+        "sha256": "8005cf9c9258d198ff8f424781f9c9fa31b067d6170cb8caf29ff1dae7fbf7af"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-028-v001-v005-text-v1.txt",
+        "bytes": 845,
+        "sha256": "f587cb9df3514885eeb41a5886a59094aa090ef271c8d128fbbdc5ba34167f90"
+      }
+    },
+    {
+      "id": "genesis-028-v006-v009",
+      "production_sequence": "VBG-000114",
+      "passage": "Genesis 28:6–9",
+      "chapter": 28,
+      "verse_start": 6,
+      "verse_end": 9,
+      "title": "Esau responds to his parents' marriage concerns by taking another wife.",
+      "pictured_moment": "Esau goes to Ishmael's family to take Mahalath as wife after seeing the charge given to Jacob. Show a restrained household reception, with Mahalath present in her own right.",
+      "reading_map": "source/genesis-chapters/28.md",
+      "brief": {
+        "path": "production/scenes/genesis-028-v006-v009-text-v1.md",
+        "bytes": 1169,
+        "sha256": "1d072da88516d42592adb555fe64b1db3a201d103dcc895c6330c231da86f6c6"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-028-v006-v009/v1.json",
+        "bytes": 3471,
+        "sha256": "94bd10dd7848b0931e6253f4dc999c91da82eadd3604ba2ee99e563fd873452e"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-028-v006-v009-text-v1.txt",
+        "bytes": 660,
+        "sha256": "85c5a30a81f2d6cea6bbe6f7ff24134cbf075283a1fdf2bd46ebaf20bfcb8ccb"
+      }
+    },
+    {
+      "id": "genesis-028-v010-v015",
+      "production_sequence": "VBG-000115",
+      "passage": "Genesis 28:10–15",
+      "chapter": 28,
+      "verse_start": 10,
+      "verse_end": 15,
+      "title": "Jacob dreams of the ladder, angels, and the LORD's promises.",
+      "pictured_moment": "Jacob sleeps with a stone at his head. In his dream a ladder rests upon the earth and reaches heaven, angels ascending and descending along it. Leave the highest light unfigured.",
+      "reading_map": "source/genesis-chapters/28.md",
+      "brief": {
+        "path": "production/scenes/genesis-028-v010-v015-text-v1.md",
+        "bytes": 1738,
+        "sha256": "1bed2b685e44372776b44e564a513d535e1c34837a9f8acda004b69759796660"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-028-v010-v015/v1.json",
+        "bytes": 3481,
+        "sha256": "4e0be9bb7feb2455bf2e0cd10b7bce7e845a534b53b11a4e4c9c8b7c32c61b53"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-028-v010-v015-text-v1.txt",
+        "bytes": 715,
+        "sha256": "48951481c640274e013b12929e6946f3bff05638c0e038c6a2957bcfa213dd3e"
+      }
+    },
+    {
+      "id": "genesis-028-v016-v019",
+      "production_sequence": "VBG-000116",
+      "passage": "Genesis 28:16–19",
+      "chapter": 28,
+      "verse_start": 16,
+      "verse_end": 19,
+      "title": "He awakens in awe and names the place Bethel.",
+      "pictured_moment": "In the early light Jacob sets up the stone he had used and pours oil upon its top. Render the thin stream of oil and the waking landscape as he names the place Bethel.",
+      "reading_map": "source/genesis-chapters/28.md",
+      "brief": {
+        "path": "production/scenes/genesis-028-v016-v019-text-v1.md",
+        "bytes": 1166,
+        "sha256": "546bf1c856df8857e1e461310093846728578f211ae749b183c07434ee89168b"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-028-v016-v019/v1.json",
+        "bytes": 3466,
+        "sha256": "347c42c20b68f6f85cb0e12bcc3936a841c6d206c6190e66a8854bc1ea760886"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-028-v016-v019-text-v1.txt",
+        "bytes": 704,
+        "sha256": "dac06477860b6152939a13bed6d58d5cb0eb95e55a4b0d52cb3c957128cb8132"
+      }
+    },
+    {
+      "id": "genesis-028-v020-v022",
+      "production_sequence": "VBG-000117",
+      "passage": "Genesis 28:20–22",
+      "chapter": 28,
+      "verse_start": 20,
+      "verse_end": 22,
+      "title": "Jacob vows worship and a tenth in response to divine care.",
+      "pictured_moment": "Show Jacob making his vow beside the upright stone, a lone traveler seeking bread, clothing and a safe return. Set his small travel bundle against the open route ahead.",
+      "reading_map": "source/genesis-chapters/28.md",
+      "brief": {
+        "path": "production/scenes/genesis-028-v020-v022-text-v1.md",
+        "bytes": 1053,
+        "sha256": "7980975acd536136efd0a42430b7169139759d168b8dae1993fada0ad51252ec"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-028-v020-v022/v1.json",
+        "bytes": 3511,
+        "sha256": "e1b0a93fab54b6adcbcc76cf4155b0186831649be6a4511027ef9c92d15971a4"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-028-v020-v022-text-v1.txt",
+        "bytes": 705,
+        "sha256": "c5a04dfb9fe5918f63b7aa6b261043f782b839c2f3b55210c2fac053013c7ed0"
+      }
+    },
+    {
+      "id": "genesis-029-v001-v014",
+      "production_sequence": "VBG-000118",
+      "passage": "Genesis 29:1–14",
+      "chapter": 29,
+      "verse_start": 1,
+      "verse_end": 14,
+      "title": "Jacob reaches the well, meets Rachel, and enters Laban's household.",
+      "pictured_moment": "At the well Jacob rolls the great stone away and waters Laban's flock. Rachel stands with the sheep she has brought; the other shepherds watch near the well.",
+      "reading_map": "source/genesis-chapters/29.md",
+      "brief": {
+        "path": "production/scenes/genesis-029-v001-v014-text-v1.md",
+        "bytes": 2797,
+        "sha256": "46b1e02994d1456a60056af38ee2b88a6eb1e51be486be41e422a5304a1a7cee"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-029-v001-v014/v1.json",
+        "bytes": 4036,
+        "sha256": "f3cf89f898e3bc05cc62648aa0251c760a90cf98f158c23d25823c52b6370e7f"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-029-v001-v014-text-v1.txt",
+        "bytes": 827,
+        "sha256": "bb32f9dc06a6b7352f7d05a8efafd2d59cb51c7be21c497500409767c1159677"
+      }
+    },
+    {
+      "id": "genesis-029-v015-v020",
+      "production_sequence": "VBG-000119",
+      "passage": "Genesis 29:15–20",
+      "chapter": 29,
+      "verse_start": 15,
+      "verse_end": 20,
+      "title": "Jacob agrees to serve seven years for Rachel.",
+      "pictured_moment": "Jacob offers to serve Laban seven years for Rachel. Keep the conversation between the men in the foreground and Rachel within the household setting.",
+      "reading_map": "source/genesis-chapters/29.md",
+      "brief": {
+        "path": "production/scenes/genesis-029-v015-v020-text-v1.md",
+        "bytes": 1591,
+        "sha256": "498d8b64f225d6b3cabe7ced1609facea30ff23d6233d4459f9cdeb39bcde72f"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-029-v015-v020/v1.json",
+        "bytes": 4543,
+        "sha256": "8c1bcfdc0ab183fa1028cdab07519bf3f9ab7b3812b3cbff6b153a2b5c68f343"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-029-v015-v020-text-v1.txt",
+        "bytes": 972,
+        "sha256": "19e4477d43d94158d5a02d208596644b4ba48c62d6ce945b643a115a9cee38ab"
+      }
+    },
+    {
+      "id": "genesis-029-v021-v030",
+      "production_sequence": "VBG-000120",
+      "passage": "Genesis 29:21–30",
+      "chapter": 29,
+      "verse_start": 21,
+      "verse_end": 30,
+      "title": "Laban substitutes Leah and arranges a second marriage and service term.",
+      "pictured_moment": "In the morning Jacob recognizes Leah and goes to question Laban about their agreement. Show the confrontation in the household courtyard, dignifying Leah and leaving the bridal chamber private.",
+      "reading_map": "source/genesis-chapters/29.md",
+      "brief": {
+        "path": "production/scenes/genesis-029-v021-v030-text-v1.md",
+        "bytes": 2092,
+        "sha256": "288caff8fac11fb86755cbd2523a66db43f529afc1e46ef3f801184551532883"
+      },
+      "scene_spec": {
+        "path": "art-direction/scenes/genesis-029-v021-v030/v1.json",
+        "bytes": 4818,
+        "sha256": "5dd2e6b06484e0e5eca60581dee2e96e5d5f37823f2d32957bec21aa1acb840a"
+      },
+      "prompt": {
+        "path": "production/prompts/genesis-029-v021-v030-text-v1.txt",
+        "bytes": 987,
+        "sha256": "e93189dfcaee82f5f7dc43ed1dd4a07a43a97f2c131dec8251b78bd511b417e6"
+      }
+    }
+  ]
+}

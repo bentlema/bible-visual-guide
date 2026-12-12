@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-026-v026-v033",
+  "production_sequence": "VBG-000106",
+  "version": 1,
+  "passage": "Genesis 26:26–33",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Isaac prepares a feast for Abimelech and his companions. Seat the former opponents together, sharing the meal before they rise to swear the oath the next morning.",
+  "biblical_facts": "A peace covenant and another successful well.",
+  "artistic_staging": "Isaac prepares a feast for Abimelech and his companions. Seat the former opponents together, sharing the meal before they rise to swear the oath the next morning.",
+  "cast": [
+    {
+      "character_id": "isaac",
+      "profile": "art-direction/characters/isaac/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Isaac prepares a feast for Abimelech and his companions."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/isaac/v1.json",
+      "bytes": 1374,
+      "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+    }
+  ],
+  "setting": "Genesis 26:26–33",
+  "composition": "Isaac prepares a feast for Abimelech and his companions. Seat the former opponents together, sharing the meal before they rise to swear the oath the next morning.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Isaac prepares a feast for Abimelech and his companions. Seat the former opponents together, sharing the meal before they rise to swear the oath the next morning. Isaac: A long face and gentle dark eyes; a sand-coloured mantle with a narrow olive edge. Mature bearded man, mantle worn from travel. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-026-v026-v033-text-v1.md",
+    "bytes": 1670,
+    "sha256": "570761056654e3aed64e9acf1b560f6afaea0ad5fd70e3af82929b58d671e641"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-026-v026-v033-text-v1.txt",
+    "bytes": 667,
+    "sha256": "528cd9b34f1d8ee5aadaa1d0915cb9dab041a62a9fe32f1c365e13f58b8dd446"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-26.jpg",
+      "bytes": 548419,
+      "sha256": "7d87bbc68bde88e77f231b478d02d61828cd167d3f3f3cd32acd7642f7b7d25b"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

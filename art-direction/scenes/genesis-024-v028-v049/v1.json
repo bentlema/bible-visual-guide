@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-024-v028-v049",
+  "production_sequence": "VBG-000094",
+  "version": 1,
+  "passage": "Genesis 24:28–49",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "In Laban's household the servant declines the food set before him until he has spoken his errand. Frame him with one hand raised above the untouched meal as the household listens.",
+  "biblical_facts": "Hospitality and the servant's detailed account of his mission.",
+  "artistic_staging": "In Laban's household the servant declines the food set before him until he has spoken his errand. Frame him with one hand raised above the untouched meal as the household listens.",
+  "cast": [],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    }
+  ],
+  "setting": "Genesis 24:28–49",
+  "composition": "In Laban's household the servant declines the food set before him until he has spoken his errand. Frame him with one hand raised above the untouched meal as the household listens.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. In Laban's household the servant declines the food set before him until he has spoken his errand. Frame him with one hand raised above the untouched meal as the household listens. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-024-v028-v049-text-v1.md",
+    "bytes": 3910,
+    "sha256": "9f2836439590b3c50f2cc99786473339c74b91816a90f38f1b5b0d2bb79088f7"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-024-v028-v049-text-v1.txt",
+    "bytes": 549,
+    "sha256": "f56df3da213af3a468d06e3e68ef0b8c8bed173c54ea3e5aab1b90c8c6915488"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-24.jpg",
+      "bytes": 577056,
+      "sha256": "0f96a0a431a7564839c19adf0dd8433fe345b842033e816f4e255994112d955c"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

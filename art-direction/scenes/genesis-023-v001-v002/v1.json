@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-023-v001-v002",
+  "production_sequence": "VBG-000088",
+  "version": 1,
+  "passage": "Genesis 23:1–2",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "At Hebron Abraham mourns Sarah. Frame his bent figure beside her resting place, the other furnishings quiet and the cloth over her still form simple.",
+  "biblical_facts": "Sarah dies at Hebron, and Abraham mourns.",
+  "artistic_staging": "At Hebron Abraham mourns Sarah. Frame his bent figure beside her resting place, the other furnishings quiet and the cloth over her still form simple.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "At Hebron Abraham mourns Sarah."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 23:1–2",
+  "composition": "At Hebron Abraham mourns Sarah. Frame his bent figure beside her resting place, the other furnishings quiet and the cloth over her still form simple.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. At Hebron Abraham mourns Sarah. Frame his bent figure beside her resting place, the other furnishings quiet and the cloth over her still form simple. Abraham: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-023-v001-v002-text-v1.md",
+    "bytes": 915,
+    "sha256": "caa46fccbcc0cc42ca83ce53a4ecef9303d861f5b0b915aa200c88844dffb7e8"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-023-v001-v002-text-v1.txt",
+    "bytes": 744,
+    "sha256": "ba42751092e461e00c45e3bdc921ca4034300b54f2b917f5b6116c6c4c83eb0b"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-23.jpg",
+      "bytes": 588440,
+      "sha256": "817200332bcd0e51afd8c3d96f408de6f1b5e1421307c76523f5a1c74b6b4f0b"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

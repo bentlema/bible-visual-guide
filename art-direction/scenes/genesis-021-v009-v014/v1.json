@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-021-v009-v014",
+  "production_sequence": "VBG-000079",
+  "version": 1,
+  "passage": "Genesis 21:9–14",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Early in the morning, Abraham gives Hagar bread and a skin of water for her departure. Ishmael walks beside his mother as a youth capable of walking on his own.",
+  "biblical_facts": "Conflict in the household leads to Hagar and Ishmael's departure.",
+  "artistic_staging": "Early in the morning, Abraham gives Hagar bread and a skin of water for her departure. Ishmael walks beside his mother as a youth capable of walking on his own.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Early in the morning, Abraham gives Hagar bread and a skin of water for her departure."
+    },
+    {
+      "character_id": "hagar",
+      "profile": "art-direction/characters/hagar/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Early in the morning, Abraham gives Hagar bread and a skin of water for her departure."
+    },
+    {
+      "character_id": "ishmael",
+      "profile": "art-direction/characters/ishmael/v1.json",
+      "life_stage": null,
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Early in the morning, Abraham gives Hagar bread and a skin of water for her departure."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    },
+    {
+      "path": "art-direction/characters/hagar/v1.json",
+      "bytes": 680,
+      "sha256": "f93c92c851e196de9860107dc1a451634eefb33c75a3284590d2df15dc8450c9"
+    },
+    {
+      "path": "art-direction/characters/ishmael/v1.json",
+      "bytes": 952,
+      "sha256": "122ff8e225e87140d2f27dffb2b22a8a8d6b49df4c4d3e1a678f1c2b0e624e0f"
+    }
+  ],
+  "setting": "Genesis 21:9–14",
+  "composition": "Early in the morning, Abraham gives Hagar bread and a skin of water for her departure. Ishmael walks beside his mother as a youth capable of walking on his own.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Early in the morning, Abraham gives Hagar bread and a skin of water for her departure. Ishmael walks beside his mother as a youth capable of walking on his own. Abraham: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Hagar: Dark eyes, softly squared jaw, plain blue-gray headcloth and undyed sand-colored dress. Adult woman of childbearing age; exact age unspecified. Ishmael: Brown eyes, dark hair where visible. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-021-v009-v014-text-v1.md",
+    "bytes": 1794,
+    "sha256": "bb0a1074cfdf9ea81865e39f87061fbdce90f90203691cee40f4cacb24a04a10"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-021-v009-v014-text-v1.txt",
+    "bytes": 952,
+    "sha256": "d967322ccb763fc4d3e6b95a7d9887212310c2c39fa91a8d33fd99ce2d6ffece"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-21.jpg",
+      "bytes": 512712,
+      "sha256": "40eabdbe6cbf69e8526ed7169b4b5ffab638645e87f7ccf71d50b9d1b340f147"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

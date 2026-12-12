@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-021-v001-v008",
+  "production_sequence": "VBG-000078",
+  "version": 1,
+  "passage": "Genesis 21:1–8",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Sarah cradles the newborn Isaac against her shoulder and smiles at Abraham. Anchor the scene on elderly parents with a small infant in the shade of their tent.",
+  "biblical_facts": "Isaac is born, named, circumcised, and celebrated.",
+  "artistic_staging": "Sarah cradles the newborn Isaac against her shoulder and smiles at Abraham. Anchor the scene on elderly parents with a small infant in the shade of their tent.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Sarah cradles the newborn Isaac against her shoulder and smiles at Abraham."
+    },
+    {
+      "character_id": "sarah",
+      "profile": "art-direction/characters/sarah/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Sarah cradles the newborn Isaac against her shoulder and smiles at Abraham."
+    },
+    {
+      "character_id": "isaac",
+      "profile": "art-direction/characters/isaac/v1.json",
+      "life_stage": "newborn",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Sarah cradles the newborn Isaac against her shoulder and smiles at Abraham."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    },
+    {
+      "path": "art-direction/characters/sarah/v1.json",
+      "bytes": 1032,
+      "sha256": "e8c0cd005e821a49af35c4be7262e419763a48a1088d55c52cfa2924bc653cab"
+    },
+    {
+      "path": "art-direction/characters/isaac/v1.json",
+      "bytes": 1374,
+      "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+    }
+  ],
+  "setting": "Genesis 21:1–8",
+  "composition": "Sarah cradles the newborn Isaac against her shoulder and smiles at Abraham. Anchor the scene on elderly parents with a small infant in the shade of their tent.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Sarah cradles the newborn Isaac against her shoulder and smiles at Abraham. Anchor the scene on elderly parents with a small infant in the shade of their tent. Abraham: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Sarah: Oval face, dark eyes and thick arched brows; a muted madder shawl over an undyed linen tunic. Visibly elderly, with silver at the temples and fine lines about the eyes. Isaac:  Newborn infant with natural proportions, wrapped in undyed linen. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-021-v001-v008-text-v1.md",
+    "bytes": 1778,
+    "sha256": "e3583f9c7e766727bcb8f65e630c0408d943473816167fe921ce965aa9028533"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-021-v001-v008-text-v1.txt",
+    "bytes": 1004,
+    "sha256": "31ca0a24527beac048c433680e5cdfd207fbe4fed3f35e3bdffbc55000344b41"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-21.jpg",
+      "bytes": 512712,
+      "sha256": "40eabdbe6cbf69e8526ed7169b4b5ffab638645e87f7ccf71d50b9d1b340f147"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

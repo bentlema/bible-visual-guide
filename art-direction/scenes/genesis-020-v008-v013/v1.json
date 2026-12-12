@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-020-v008-v013",
+  "production_sequence": "VBG-000076",
+  "version": 1,
+  "passage": "Genesis 20:8–13",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "In a courtyard at first light, Abimelech questions Abraham face to face. The king's open hand and Abraham's lowered eyes carry the exchange; the servants stand back.",
+  "biblical_facts": "Abimelech confronts Abraham, who explains his fear and half-truth.",
+  "artistic_staging": "In a courtyard at first light, Abimelech questions Abraham face to face. The king's open hand and Abraham's lowered eyes carry the exchange; the servants stand back.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "In a courtyard at first light, Abimelech questions Abraham face to face."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 20:8–13",
+  "composition": "In a courtyard at first light, Abimelech questions Abraham face to face. The king's open hand and Abraham's lowered eyes carry the exchange; the servants stand back.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. In a courtyard at first light, Abimelech questions Abraham face to face. The king's open hand and Abraham's lowered eyes carry the exchange; the servants stand back. Abraham: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-020-v008-v013-text-v1.md",
+    "bytes": 1693,
+    "sha256": "24e3cd9383e8000dc2244d69c81bd6c74523ef4a0c3ea73e89c25c57817f3a57"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-020-v008-v013-text-v1.txt",
+    "bytes": 760,
+    "sha256": "8b542c0645cb1ecea41c7fff96a4f3213e492f7fb4c29b3af3f638880c2a44b5"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-20.jpg",
+      "bytes": 568024,
+      "sha256": "6fdef8573afd1223f35d79a30f9de03d51bbe5b7cb811df8c870c0a07b737d83"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

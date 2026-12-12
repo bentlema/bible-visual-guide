@@ -1,0 +1,70 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-022-v020-v024",
+  "production_sequence": "VBG-000087",
+  "version": 1,
+  "passage": "Genesis 22:20–24",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "A messenger recounts the news of Nahor's family to Abraham. Frame Abraham listening at the tent opening; suggest distant kin through the traveler's dusty clothes rather than a family-tree chart.",
+  "biblical_facts": "Nahor's descendants are reported, including Rebekah's family.",
+  "artistic_staging": "A messenger recounts the news of Nahor's family to Abraham. Frame Abraham listening at the tent opening; suggest distant kin through the traveler's dusty clothes rather than a family-tree chart.",
+  "cast": [
+    {
+      "character_id": "abraham",
+      "profile": "art-direction/characters/abraham/v1.json",
+      "life_stage": "older",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "A messenger recounts the news of Nahor's family to Abraham."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/abraham/v1.json",
+      "bytes": 1062,
+      "sha256": "3ba6878459cad69d90f48c8744e1c414cb62b29d52768463e3917f61122d0251"
+    }
+  ],
+  "setting": "Genesis 22:20–24",
+  "composition": "A messenger recounts the news of Nahor's family to Abraham. Frame Abraham listening at the tent opening; suggest distant kin through the traveler's dusty clothes rather than a family-tree chart.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. A messenger recounts the news of Nahor's family to Abraham. Frame Abraham listening at the tent opening; suggest distant kin through the traveler's dusty clothes rather than a family-tree chart. Abraham: A broad brow, strong nose and wavy gray-streaked beard, cream cloth wrapped about the head, buff tunic with a weathered russet-brown mantle. Recognizably the same man later in life, beard silver and face more lined. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-022-v020-v024-text-v1.md",
+    "bytes": 1238,
+    "sha256": "2b4062d3a84131b299f9fcce2fd3f2c9c7a1e3b2f5a0eafb1ff47553967cc047"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-022-v020-v024-text-v1.txt",
+    "bytes": 789,
+    "sha256": "e7e283346b9c4d13868d9157e90bec634510e497f596c7d1896321d90614a976"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-22.jpg",
+      "bytes": 595742,
+      "sha256": "c2e9d013b754eb0a79d5e22d671e8234719ef150cf089d33e1f2827419069f07"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}

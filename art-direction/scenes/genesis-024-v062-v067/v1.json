@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "scene_id": "genesis-024-v062-v067",
+  "production_sequence": "VBG-000096",
+  "version": 1,
+  "passage": "Genesis 24:62–67",
+  "scripture_source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "bytes": 4492936,
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+  },
+  "pictured_moment": "Isaac walks in the field at eventide as Rebekah sees him and takes a veil. Draw the approaching camels against the evening sky and keep the meeting ahead of the marriage.",
+  "biblical_facts": "Isaac and Rebekah meet and marry.",
+  "artistic_staging": "Isaac walks in the field at eventide as Rebekah sees him and takes a veil. Draw the approaching camels against the evening sky and keep the meeting ahead of the marriage.",
+  "cast": [
+    {
+      "character_id": "isaac",
+      "profile": "art-direction/characters/isaac/v1.json",
+      "life_stage": "adult",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Isaac walks in the field at eventide as Rebekah sees him and takes a veil."
+    },
+    {
+      "character_id": "rebekah",
+      "profile": "art-direction/characters/rebekah/v1.json",
+      "life_stage": "young",
+      "chronological_age_years": null,
+      "apparent_age_years": null,
+      "action": "Isaac walks in the field at eventide as Rebekah sees him and takes a veil."
+    }
+  ],
+  "subjects": [],
+  "style_profile": "art-direction/styles/visual-bible/v1.json",
+  "profile_fingerprints": [
+    {
+      "path": "art-direction/styles/visual-bible/v1.json",
+      "bytes": 926,
+      "sha256": "8cfdc251c28bd89dd53d047773157456b5b8f1c1fc49a43e4be1c337316d76ec"
+    },
+    {
+      "path": "art-direction/characters/isaac/v1.json",
+      "bytes": 1374,
+      "sha256": "a6c336e9b68500dc1306136ed790eac5e0d3b869e2ac35104f0b01233f2b47d8"
+    },
+    {
+      "path": "art-direction/characters/rebekah/v1.json",
+      "bytes": 925,
+      "sha256": "37dcff6f7a12469661cc3778e1f80c08c7fe4baf91a999d94834a0e54e4cb2ff"
+    }
+  ],
+  "setting": "Genesis 24:62–67",
+  "composition": "Isaac walks in the field at eventide as Rebekah sees him and takes a veil. Draw the approaching camels against the evening sky and keep the meeting ahead of the marriage.",
+  "lighting": "Natural light consistent with the depicted instant; preserve paper highlights.",
+  "mood": "Restrained, attentive treatment of the selected passage.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "visible divine figure",
+    "graphic violence"
+  ],
+  "intended_description": "Paint one horizontal 16:9 scene in traditional transparent watercolor on warm ivory paper. Use fine brown engraved-pen hatching, restrained ochre, olive, umber and slate-blue washes, softened distant forms and natural proportions. Isaac walks in the field at eventide as Rebekah sees him and takes a veil. Draw the approaching camels against the evening sky and keep the meeting ahead of the marriage. Isaac: A long face and gentle dark eyes; a sand-coloured mantle with a narrow olive edge. Mature bearded man, mantle worn from travel. Rebekah: Dark eyes, a rounded jaw, an ochre shawl with a narrow woven stripe. Young woman carrying herself with strength and purpose. Use simple period dress and local materials. No lettering, visible divine likeness, graphic violence, modern objects, border or watermark.",
+  "source_brief": {
+    "path": "production/scenes/genesis-024-v062-v067-text-v1.md",
+    "bytes": 1495,
+    "sha256": "62695415e90d71ab85c5ae8f9981bf1a65eba6aad16160043adc4017f8b0d024"
+  },
+  "candidate_prompt": {
+    "path": "production/prompts/genesis-024-v062-v067-text-v1.txt",
+    "bytes": 809,
+    "sha256": "722bf26d9250cbc2bf33ef4ad044d6264ce7c5581607eaf0a5263890c1950b05"
+  },
+  "editorial_references": [
+    {
+      "path": "assets/paintings/genesis-24.jpg",
+      "bytes": 577056,
+      "sha256": "0f96a0a431a7564839c19adf0dd8433fe345b842033e816f4e255994112d955c"
+    }
+  ],
+  "status": "authored_for_independent_review"
+}
