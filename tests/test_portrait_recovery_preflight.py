@@ -33,6 +33,25 @@ class RecoveryPreflightTests(unittest.TestCase):
         result = module.classify(self.manifest, self.ledger)
         self.assertFalse(result["slots"]["000005"]["candidate_for_independent_recovery_review"])
 
+    def test_spent_isaac_and_retired_sarah_remain_accounted_for(self):
+        self.manifest["entries"].extend({"person_id": p} for p in ("isaac", "sarah"))
+        self.manifest["total"] = len(self.manifest["entries"])
+        self.ledger["assignments"]["isaac"] = {
+            "worker": None, "state": "spent-no-original", "dispatch": "isaac-dispatch",
+        }
+        self.ledger["assignments"]["sarah"] = dict(self.ledger["assignments"]["lamech"])
+        self.ledger["retired_zero_call_assignments"] = {
+            "prior-sarah": {"person_id": "sarah", "assignment": {
+                "worker": "000004", "state": "dispatched", "id": "prior-sarah",
+            }},
+        }
+        before = copy.deepcopy(self.ledger)
+        result = module.classify(self.manifest, self.ledger)
+        self.assertEqual(result["unassigned"], ["naamah"])
+        self.assertEqual(result["slots"]["000004"]["outstanding"], ["tubalcain"])
+        self.assertFalse(result["authorization"])
+        self.assertEqual(self.ledger, before)
+
     def test_unknown_state_fails_closed(self):
         self.ledger["assignments"]["lamech"]["state"] = "mystery"
         with self.assertRaises(ValueError):

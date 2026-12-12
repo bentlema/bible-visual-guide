@@ -2,6 +2,15 @@
 
 Status: draft, no production activation. Owner approved work on issue 21 on December 11, 2026. Existing finite allowlist, budgets, image provider, narrative hold, and exact-byte/owner-review requirements remain unchanged.
 
+## December 11 review disposition and engineering sequence
+
+Reviewer 000006 explicitly rejected receipt-only release on the original PR head. Both slots are held. The first recovery proposal below is conditional and has not been adopted.
+
+1. Exercise the read-only classifier on the real manifest and ledger as well as the fixture with Isaac charged and Sarah's retired assignment archived.
+2. Demonstrate how a scheduled invocation receives an immutable assignment and occurrence before consulting mutable task settings. Capture evidence from the actual delivery interface. A caller-supplied UUID, the latest task prompt, and a lease expiry each fail to establish this binding. If the interface lacks it, record the limitation and propose a separately reviewed guarded migration.
+3. In a no-image simulation, race two invocations sharing an occurrence before claim and after claim, reservation, authorization and proof consumption. Delay an old invocation until after reassignment. Assert that only the published winner may advance, every loser stops, a late original can attach only to its own dispatch, and all prior rows, charges and archives survive. Use a counted fake provider and verify zero additional calls after an ambiguous result.
+4. Before activation, independently review those results, verify capacity for the outstanding Tubalcain dispatch plus the pilot, and obtain a fresh assignment and occurrence. Keep one first attempt per pilot. An hourly wake-up can later perform bounded pulls only within the verified per-run limits.
+
 ## Incident and first recovery
 
 The scheduler exposes one result per occurrence UUID, not one per actual invocation. Lamech's consumed-proof save and independent review establish the completed transaction, even though the visible terminal report belongs to a duplicate observer. Tubalcain has only a dispatched row; neither actual call disposition nor original is known. Never repeat that call or discard its authorization.

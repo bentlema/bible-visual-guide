@@ -12,7 +12,7 @@ def classify(manifest, ledger):
     rows = ledger["assignments"]
     if not set(rows) <= set(ids):
         raise ValueError("Ledger outside manifest")
-    states = {"assigned", "claimed", "reserved", "dispatched", "saved", "spent"}
+    states = {"assigned", "claimed", "reserved", "dispatched", "saved", "spent", "spent-no-original"}
     if any(row["state"] not in states for row in rows.values()):
         raise ValueError("Unknown ledger state")
     slots = {}
