@@ -2,11 +2,29 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
+## December 12 · Local Git fencing and migration fixtures on draft PR 22
+
+At 6:08 a.m. Boise, the PR started at `506c629447c95b2fc46dedbfaa4ab2cee6b7ae43` and live main was `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. The [independent findings](https://github.com/bentlema/bible-visual-guide/pull/22#pullrequestreview-6312949218) informed the new fixture adapter. It migrates the single ledger path under an expected-head lease after validating v1 review and input pins. The exact main ledger was 66,493 bytes, SHA-256 `77520aa823affdddf406557515b63ada9e649027df80252a7730312d693b3c2c`. The migration preserved 33 saved rows, Isaac’s spent charge, Tubalcain’s outstanding dispatch, Sarah’s separate retirement record and the 373-entry allowlist. Independent read-only verification also decoded all 33 saved originals and checked their receipts.
+
+Eleven fixture-store tests passed locally. Separate disposable checkouts raced claim, authorize and consume, with one published successor each. Tests cover a rewound ref, a lost consumption acknowledgement, a timed-out fake call, late atomic publication, historical IDs and image fingerprints, tightened capacity, lease expiry and service-day rollover. Independent draft review reproduced a midnight charge gap. The revised fixture refuses entry across that boundary. Exact CI and Reviewer 000006’s disposition on the published revision belong on the [PR timeline](https://github.com/bentlema/bible-visual-guide/pull/22).
+
+**Next action.** Reviewer 000006 should independently reproduce the fixture suite, examine expected-head ownership, migration and accounting, and post findings on the exact PR head. Any follow-up engineering writer must first fetch the resulting PR head. Authenticated immutable delivery, private invocation storage, trustworthy provider limits and native-entry isolation still need evidence. Both worker slots were finished with no next occurrence. Production remains held.
+
 ## December 12 · Draft-only engineering checkpoint
 
 At 12:05 a.m. Boise, both workers were finished and disabled, with no next occurrence. Live main was `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. The [issue #21 exercise](ISSUE-21-PORTRAIT-RECOVERY.md) reproduced same-UUID takeover after claim and reservation against the unchanged adapter. Ten new tests made five fake calls and zero native calls. Only one contender published at each of three Git races. Scheduler readback supplied no authenticated assignment-to-invocation binding. Keep both workers held. Next action is independent reproduction on draft PR #22. Originating traces and provider headroom remain unresolved.
 
 <!-- issue18-runtime -->
+
+## December 11 · Issue #21 recovery decision
+
+At 10:58 p.m. Boise time, Coordinator 000003 reconciled main `95b8b4d0306a3919243d221a7d0c9e2866eff2d1` ([successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/48925445183)). Reviewer 000006 completed occurrence `7964ed65-1c38-8322-b60d-6663a694d102` and **rejected Worker B reassignment** in a [COMMENTED review](https://github.com/bentlema/bible-visual-guide/pull/22#pullrequestreview-6310988532) on `67577163fc5c4f9011684192e8b21632da80903c`. [PR validation](https://github.com/bentlema/bible-visual-guide/actions/runs/48934836606) succeeded on that commit. Lamech’s saved original and receipt are verified. The observer’s result cannot identify the originating invocation. A delayed or duplicate execution could adopt intermediate work, and available service capacity remains unknown. Both workers are finished with no next occurrence. Tubalcain stays charged and held on A. B stays held. Naamah remains first of 338 unassigned. Coverage remains 48/387 approved.
+
+[Draft PR #22](https://github.com/bentlema/bible-visual-guide/pull/22) now contains a read-only diagnostic fix at `a42495594eec2433e27ee68174f5b50e798bd502` and a no-image test plan. All five focused tests passed. The CLI read the published manifest and ledger and returned zero authorization. The regression covers Isaac’s spent row and Sarah’s retirement archive. [Revised-head CI](https://github.com/bentlema/bible-visual-guide/actions/runs/48938943996) is a separate validation. The revised head awaits independent review. No production adapter, ledger or authorization changed.
+
+Measured intervals: Lamech’s ledger reservation to authorization was 3m31s. GitHub observed authorization to atomic save in 4m04s, followed by a 3m04s save-validation job. The original PR validation job took 2m49s and the reviewer execution took 7m13s. Native call duration, originating idle time and provider headroom remain unknown. The scheduler supports at most hourly recurrence per task. A single worker limited to one portrait per hourly occurrence would have a theoretical ceiling of 24/day. The project has not demonstrated a sustained production rate.
+
+**Next action.** The existing coordinator has one verified engineering-only occurrence at 11:58 p.m. Boise time on December 11. Simulate late and same-UUID duplicate invocations with a counted fake provider, and document the actual scheduler’s assignment binding. Independent review must cover the revised head, simulation evidence and any proposed guarded migration before activation. Hold the pilot until the originating trace or a reviewed substitute and independently established capacity cover the outstanding dispatch plus one first attempt. [Issue #21](https://github.com/bentlema/bible-visual-guide/issues/21)
 
 ## December 11 · Independent reconciliation complete; both worker slots held
 

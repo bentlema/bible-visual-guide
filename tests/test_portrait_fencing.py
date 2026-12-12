@@ -15,7 +15,7 @@ class FenceTests(unittest.TestCase):
             "tubalcain": {"worker": "000004", "state": "dispatched", "dispatch": "old"},
             "lamech": {"worker": "000005", "state": "saved"},
             "isaac": {"worker": "000005", "state": "spent-no-original"}},
-            "retired_zero_call_assignments": {"sarah": {"id": "historic"}}}
+            "retired_zero_call_assignments": {"sarah": {"assignment": {"run": "historic", "dispatch": "retired"}}}}
         self.manifest = {"total": 5, "entries": [{"person_id": p} for p in
                          ("tubalcain", "lamech", "isaac", "naamah", "reuben")]}
         self.s = f.migrate(self.legacy, self.manifest)
@@ -38,11 +38,11 @@ class FenceTests(unittest.TestCase):
         s, p = self.claim()
         self.assertEqual(p, "naamah")
         for action, kw in (("reserve", {}), ("authorize", {"dispatch": "new"}),
-                           ("consume", {"dispatch": "new"}), ("record", {"dispatch": "new", "receipt": "a"*64})):
+                           ("consume", {"dispatch": "new"})):
             with self.assertRaises(f.FenceError):
                 self.step(s, p, action, token=self.b, **kw)
             s = self.step(s, p, action, **kw)
-        self.assertEqual(s["jobs"][p]["state"], "saved")
+        self.assertEqual(s["jobs"][p]["state"], "consumed")
         with self.assertRaises(f.FenceError):
             self.step(s, p, "consume", dispatch="new")
         self.assertEqual(s["legacy"], self.legacy)
@@ -71,9 +71,9 @@ class FenceTests(unittest.TestCase):
         s, next_person = self.claim(s, token=self.b, occurrence="run2", limit=3)
         self.assertEqual(next_person, "reuben")
         with self.assertRaises(f.FenceError):
-            self.step(s, p, "record", token=self.b, dispatch="new", receipt="b"*64)
-        s = f.advance(s, s["revision"], p, self.a, "record", now=30, dispatch="new", receipt="a"*64)
-        self.assertEqual(s["jobs"][p]["state"], "saved")
+            f.prepare_record(s, s["revision"], p, self.b, now=30, dispatch="new")
+        s = f.prepare_record(s, s["revision"], p, self.a, now=30, dispatch="new")
+        self.assertEqual(s["jobs"][p]["state"], "quarantined-dispatch")
         self.assertEqual(s["legacy"], self.legacy)
 
     def test_unconsumed_quarantine_cannot_record(self):
@@ -82,4 +82,4 @@ class FenceTests(unittest.TestCase):
         s = self.step(s, p, "authorize", dispatch="new")
         s = f.quarantine(s, s["revision"], p, now=20)
         with self.assertRaises(f.FenceError):
-            f.advance(s, s["revision"], p, self.a, "record", now=30, dispatch="new", receipt="a"*64)
+            f.prepare_record(s, s["revision"], p, self.a, now=30, dispatch="new")
