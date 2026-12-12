@@ -118,6 +118,12 @@ class Recovery:
             db.execute("INSERT INTO recovery VALUES (0,?)", (canonical(state),))
         return service
 
+    def _begin_transition(self, revision, raw):
+        pass
+
+    def _seal_transition(self, revision, raw):
+        pass
+
     def read(self):
         with transaction(self.path) as db:
             return json.loads(db.execute("SELECT state FROM recovery ORDER BY revision DESC LIMIT 1").fetchone()[0])
@@ -133,8 +139,11 @@ class Recovery:
             require(type(now) is int and abs(now - self.reference_clock()) <= 5,
                     "Trusted clocks disagree")
             updated = policy.successor(state, expected, now)
+            self._begin_transition(old, raw)
             yield updated, now
-            db.execute("INSERT INTO recovery VALUES (?,?)", (old + 1, canonical(updated)))
+            successor = canonical(updated)
+            db.execute("INSERT INTO recovery VALUES (?,?)", (old + 1, successor))
+        self._seal_transition(old + 1, successor)
 
     @staticmethod
     def original(task, run, start, head, action):

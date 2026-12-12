@@ -1,12 +1,13 @@
 """Engineering-only fixture. The private service directory owns a disposable bare ref."""
 import os
+import hashlib
 import re
 import fcntl
 from contextlib import contextmanager
 from pathlib import Path
 
 from fixture_git import REF, REF_HOOK, _permit_transition, git
-from watchdog_fixture import Recovery, require
+from watchdog_fixture import Recovery, canonical, require, transaction
 
 
 class GitRecovery(Recovery):
@@ -103,3 +104,42 @@ class GitRecovery(Recovery):
             state["head"] = child
             state["heads"].append(child)
             del state["git_intent"]
+
+
+class WitnessedGitRecovery(GitRecovery):
+    """Fail-closed variant with a separately provisioned disposable witness."""
+    backend = "witnessed-disposable-git"
+
+    def attach_witness(self, path, *, provision=False):
+        path = Path(path).resolve()
+        require(not path.is_relative_to(self.path.parent), "Witness shares recovery directory")
+        if provision:
+            state = self.read()
+            require(state["backend"] == self.backend and state["revision"] == 0,
+                    "Provision witness only at genesis")
+            # Exclusive creation. An existing or damaged witness requires investigation.
+            with path.open("xb"):
+                pass
+            with transaction(path) as db:
+                db.execute("CREATE TABLE anchor (slot INTEGER PRIMARY KEY CHECK(slot=1), "
+                           "revision INTEGER NOT NULL, digest TEXT NOT NULL, pending INTEGER NOT NULL)")
+                db.execute("INSERT INTO anchor VALUES (1,0,?,0)", (self._digest(canonical(state)),))
+        self.witness = path
+
+    @staticmethod
+    def _digest(raw):
+        return hashlib.sha256(raw.encode()).hexdigest()
+
+    def _begin_transition(self, revision, raw):
+        require(hasattr(self, "witness"), "Witness required")
+        with transaction(self.witness) as db:
+            changed = db.execute("UPDATE anchor SET pending=1 WHERE slot=1 AND revision=? "
+                                 "AND digest=? AND pending=0", (revision, self._digest(raw)))
+            require(changed.rowcount == 1, "Witness mismatch or pending transition")
+
+    def _seal_transition(self, revision, raw):
+        with transaction(self.witness) as db:
+            changed = db.execute("UPDATE anchor SET revision=?, digest=?, pending=0 "
+                                 "WHERE slot=1 AND revision=? AND pending=1",
+                                 (revision, self._digest(raw), revision - 1))
+            require(changed.rowcount == 1, "Witness did not seal transition")

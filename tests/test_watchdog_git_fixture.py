@@ -13,11 +13,13 @@ from unittest.mock import patch
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 from fixture_git import REF, REF_HOOK, _permit_transition, git
 from watchdog_fixture import Recovery, transaction
-from watchdog_git_fixture import GitRecovery
+from watchdog_git_fixture import GitRecovery, WitnessedGitRecovery
 from watchdog_policy import RecoveryError
 
 
-class GitPublicationTests(unittest.TestCase):
+class GitFixtureCase(unittest.TestCase):
+    service_type = GitRecovery
+
     def setUp(self):
         tmp = tempfile.TemporaryDirectory()
         self.addCleanup(tmp.cleanup)
@@ -29,8 +31,10 @@ class GitPublicationTests(unittest.TestCase):
         git(self.work, "config", "user.email", "fixture@example.invalid")
         self.parent = self.commit("initial")
         self.now = 10
-        self.s = GitRecovery.create(root / "private", b"fixture", lambda: self.now,
+        self.s = self.service_type.create(root / "private", b"fixture", lambda: self.now,
                                     self.parent, lambda: self.now)
+        if isinstance(self.s, WitnessedGitRecovery):
+            self.s.attach_witness(root / "external-witness.db", provision=True)
         git(self.work, "clone", "-q", "--bare", "--no-local", ".", self.s.bare)
         hook = self.s.bare / "hooks/reference-transaction"
         hook.write_text(REF_HOOK)
@@ -71,6 +75,8 @@ class GitPublicationTests(unittest.TestCase):
         with _permit_transition(self.s.bare, self.parent, self.child):
             git(self.s.bare, "update-ref", REF, self.child, self.parent)
 
+
+class GitPublicationTests(GitFixtureCase):
     def test_branch_moves_before_admission(self):
         self.move()
         with self.assertRaises(RecoveryError):
@@ -277,3 +283,83 @@ class GitPublicationTests(unittest.TestCase):
         with transaction(self.s.scheduler.path) as db:
             self.assertEqual(db.execute("SELECT count(DISTINCT id) FROM deliveries").fetchone(), (2,))
         self.assertEqual(self.s.git_head(), self.parent)
+
+
+class WitnessedPublicationTests(GitFixtureCase):
+    service_type = WitnessedGitRecovery
+
+    def test_restored_service_and_scheduler_cannot_reuse_same_tip(self):
+        backup = self.s.path.read_bytes()
+        scheduler_backup = self.s.scheduler.path.read_bytes()
+        self.s.reserve(self.rev(), self.op)
+        self.s.dispatch(self.rev(), self.op)
+        self.s.path.write_bytes(backup)
+        with self.assertRaisesRegex(RecoveryError, "Witness mismatch"):
+            self.s.reserve(self.rev(), self.op)
+        with transaction(self.s.scheduler.path) as db:
+            self.assertEqual(db.execute("SELECT count(*) FROM requests").fetchone(), (1,))
+        self.s.scheduler.path.write_bytes(scheduler_backup)
+        with self.assertRaisesRegex(RecoveryError, "Witness mismatch"):
+            self.s.reserve(self.rev(), self.op)
+        self.assertEqual(self.s.git_head(), self.parent)
+
+    def test_death_after_effect_holds_on_restart(self):
+        self.s.reserve(self.rev(), self.op)
+        accept = self.s.scheduler.accept
+
+        def stop(binding, now):
+            accept(binding, now)
+            os.kill(os.getpid(), signal.SIGKILL)
+
+        with patch.object(self.s.scheduler, "accept", stop):
+            proc = multiprocessing.get_context("fork").Process(
+                target=self.s.dispatch, args=(self.rev(), self.op))
+            proc.start()
+            proc.join(10)
+        self.assertEqual(proc.exitcode, -signal.SIGKILL)
+        restarted = self.service_type(self.s.path, self.s.scheduler, self.s.clock, self.s.reference_clock)
+        restarted.attach_witness(self.s.witness)
+        with self.assertRaisesRegex(RecoveryError, "pending transition"):
+            restarted.dispatch(self.rev(), self.op)
+        with transaction(self.s.scheduler.path) as db:
+            self.assertEqual(db.execute("SELECT count(*) FROM requests").fetchone(), (1,))
+
+    def test_rewind_after_git_before_seal_cannot_reapply(self):
+        token = self.writer()
+        seal = self.s._seal_transition
+
+        def interrupt(revision, raw):
+            if self.s.git_head() == self.child:
+                raise RuntimeError("lost seal")
+            seal(revision, raw)
+
+        with patch.object(self.s, "_seal_transition", interrupt):
+            with self.assertRaisesRegex(RuntimeError, "lost seal"):
+                self.s.publish(self.rev(), self.op, token, self.child)
+        subprocess.run(["git", "-C", self.s.bare, "-c", "core.hooksPath=/dev/null",
+                        "update-ref", REF, self.parent, self.child], check=True)
+        with self.assertRaisesRegex(RecoveryError, "Witness mismatch"):
+            self.s.finish(self.rev())
+        self.assertEqual(self.s.git_head(), self.parent)
+
+    def test_privileged_rewind_before_sql_ack_holds_intent(self):
+        token = self.writer()
+
+        def die_after_update(root, *args):
+            result = git(root, *args)
+            if args[0] == "update-ref":
+                os._exit(75)
+            return result
+
+        with patch("watchdog_git_fixture.git", die_after_update):
+            proc = multiprocessing.get_context("fork").Process(
+                target=self.s.publish, args=(self.rev(), self.op, token, self.child))
+            proc.start()
+            proc.join(10)
+        self.assertEqual(proc.exitcode, 75)
+        self.assertEqual(self.s.git_head(), self.child)
+        git(self.s.bare, "-c", "core.hooksPath=/dev/null", "update-ref", REF, self.parent, self.child)
+        with self.assertRaisesRegex(RecoveryError, "pending transition"):
+            self.s.finish(self.rev())
+        self.assertEqual(self.s.git_head(), self.parent)
+        self.assertEqual(self.s.read()["git_intent"]["child"], self.child)
