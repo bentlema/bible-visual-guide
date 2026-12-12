@@ -52,3 +52,28 @@ The panel numbers match the [48-person master key](key.jpg). All 48 likenesses h
 | 46 | Zillah | Genesis 4:19 | [Original](../../originals/zillah.png) · [Profile](../../../../art-direction/character-registry/genesis-v1.json) · [Exact prompt](../../prompts/zillah-v1.txt) · [Worker receipt](../../receipts/zillah-2d251f20-b4e4-8323-9e87-02cf1c3e3421.json) |
 | 47 | Jabal | Genesis 4:20 | [Original](../../originals/jabal.png) · [Profile](../../../../art-direction/character-registry/genesis-v1.json) · [Exact prompt](../../prompts/jabal-v1.txt) · [Worker receipt](../../receipts/jabal-19fc3faf-e894-8330-9013-09ff0f4272ff.json) |
 | 48 | Jubal | Genesis 4:21 | [Original](../../originals/jubal.png) · [Profile](../../../../art-direction/character-registry/genesis-v1.json) · [Exact prompt](../../prompts/jubal-v1.txt) · [Worker receipt](../../receipts/jubal-95a4677e-dcc4-8325-aba5-aae74408e4ff.json) |
+
+## Jacob’s household at this checkpoint
+
+Jacob, Leah and Rachel have approved originals. Bilhah, Zilpah and all thirteen named children have written profiles and pinned prompts awaiting first portraits. Genesis 35:22–26 groups the twelve sons by mother. Genesis 30:21 and 34:1 identify Dinah. Genesis 37:35 also mentions daughters collectively without naming additional individuals.
+
+| Family member | Mother of the named children | Genesis reference used in the profile | Portrait or prepared prompt |
+| --- | --- | --- | --- |
+| Jacob | — | Genesis 25:26 | [Approved portrait](../../originals/jacob.png) |
+| Leah | — | Genesis 29:16 | [Approved portrait](../../originals/leah.png) |
+| Rachel | — | Genesis 29:16 | [Approved portrait](../../originals/rachel.png) |
+| Bilhah | — | Genesis 29:29 | [Prepared prompt](../../prompts/bilhah-v1.txt) |
+| Zilpah | — | Genesis 29:24 | [Prepared prompt](../../prompts/zilpah-v1.txt) |
+| Reuben | Leah | Genesis 29:32 | [Prepared prompt](../../prompts/reuben-v1.txt) |
+| Simeon | Leah | Genesis 29:33 | [Prepared prompt](../../prompts/simeon-v1.txt) |
+| Levi | Leah | Genesis 29:34 | [Prepared prompt](../../prompts/levi-v1.txt) |
+| Judah | Leah | Genesis 29:35 | [Prepared prompt](../../prompts/judah-v1.txt) |
+| Issachar | Leah | Genesis 30:18 | [Prepared prompt](../../prompts/issachar-v1.txt) |
+| Zebulun | Leah | Genesis 30:20 | [Prepared prompt](../../prompts/zebulun-v1.txt) |
+| Dinah | Leah | Genesis 30:21 | [Prepared prompt](../../prompts/dinah-v1.txt) |
+| Joseph | Rachel | Genesis 30:24 | [Prepared prompt](../../prompts/joseph-v1.txt) |
+| Benjamin | Rachel | Genesis 35:18 | [Prepared prompt](../../prompts/benjamin-v1.txt) |
+| Dan | Bilhah | Genesis 30:6 | [Prepared prompt](../../prompts/dan-v1.txt) |
+| Naphtali | Bilhah | Genesis 30:8 | [Prepared prompt](../../prompts/naphtali-v1.txt) |
+| Gad | Zilpah | Genesis 30:11 | [Prepared prompt](../../prompts/gad-v1.txt) |
+| Asher | Zilpah | Genesis 30:13 | [Prepared prompt](../../prompts/asher-v1.txt) |
