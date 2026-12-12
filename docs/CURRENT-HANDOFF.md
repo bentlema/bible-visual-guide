@@ -2,6 +2,10 @@
 
 **Purpose:** This is the living entry point for every new conversation and coordinator run. The repository is `bentlema/bible-visual-guide`, NOT `bentlema/bible-study-guide`. It is a rolling, verified checkpoint, not a replacement for the live queue or scheduler. Historical hashes are references, never reset targets.
 
+## December 12 · Draft-only engineering checkpoint
+
+At 12:05 a.m. Boise, both workers were finished and disabled, with no next occurrence. Live main was `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. The [issue #21 exercise](ISSUE-21-PORTRAIT-RECOVERY.md) reproduced same-UUID takeover after claim and reservation against the unchanged adapter. Ten new tests made five fake calls and zero native calls. Only one contender published at each of three Git races. Scheduler readback supplied no authenticated assignment-to-invocation binding. Keep both workers held. Next action is independent reproduction on draft PR #22. Originating traces and provider headroom remain unresolved.
+
 <!-- issue18-runtime -->
 
 ## December 11 · Independent reconciliation complete; both worker slots held

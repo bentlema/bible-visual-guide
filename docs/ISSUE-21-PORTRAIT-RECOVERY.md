@@ -2,6 +2,29 @@
 
 Status: draft, no production activation. Owner approved work on issue 21 on December 11, 2026. Existing finite allowlist, budgets, image provider, narrative hold, and exact-byte/owner-review requirements remain unchanged.
 
+## December 12 · Duplicate-delivery exercise
+
+**Keep A and B held.** With the unchanged v1 adapter, a second invocation using the same occurrence UUID advanced another invocation's published claim or reservation and reached the counted fake provider. A private proof protects a published dispatch when its staging directory is inaccessible to the other invocation. It does not establish who was entitled to obtain that proof.
+
+Tested draft `a42495594eec2433e27ee68174f5b50e798bd502` against the decision in [Reviewer 000006’s rejection](https://github.com/bentlema/bible-visual-guide/pull/22#pullrequestreview-6310988532). Live main read back at `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`. Reproduce with `python -m unittest discover -s tests -p 'test_portrait*.py' -v` with Pillow installed. All 21 tests passed locally in 2.345 s, including ten new characterization tests. A pass on a takeover case means the unsafe behavior was reproduced.
+
+| Delivery boundary | Observed outcome | Fake calls |
+| --- | --- | ---: |
+| Delayed old assignment after reassignment | Old assignment ID, previously used occurrence, inconsistent capability and stale checkout each rejected. The delayed actor adopting the current assignment **and** current UUID successfully published a claim. | 0 |
+| Two contenders before claim, after claim, after reservation | At each boundary both prepared a transition from the same base. A barrier released concurrent non-force pushes. Exactly one of two published at each boundary, and each stale losing checkout failed the publication check. | 0 |
+| Duplicate after origin published claim | Duplicate reserved, authorized, consumed its proof and called. | 1 |
+| Duplicate after origin published reservation | Duplicate authorized, consumed its proof and called. | 1 |
+| Duplicate after authorization, separate staging | Duplicate could not verify. Origin consumed and called. Both failed re-verification. Wrong dispatch and non-owner staging failed record. Correct late fixture bytes saved once and overwrite failed. | 1 |
+| Duplicate with readable origin staging | Duplicate consumed the origin proof. Fake provider raised an ambiguous timeout. Both subsequent verifications failed. | 1 |
+| Concurrent consumption with shared proof, then simultaneous replay | One of two verifications reached the fake on first contention. Zero of two reached it after consumption. | 1 |
+| Interruption after consumption, before provider entry | Both subsequent verifications failed. A consumed proof alone cannot distinguish zero calls from one ambiguous call. | 0 |
+
+The ten new tests counted **five fake calls**, zero native calls. All new assignments, capabilities, transitions and receipts existed only in temporary fixtures. Each test compared the 35 prior assignment rows and the retirement archive for equality after the exercise. Two checkout directories pushed to a temporary bare Git remote using the actual adapter publication check. Initial fixture preparation used the existing test helper with synthetic pins and fixed time. Network delivery, provider execution, GitHub CI timing and cross-host staging isolation were outside this experiment. The read-only classifier returned 338 unassigned, Naamah first, and authorization false.
+
+**Scheduler evidence.** Read-only task and recent-run lookups showed both workers finished, disabled, with no next occurrence. Each current task prompt names the person, assignment and Git publication. The run records expose occurrence UUID, times, status and chat reference. Each history had one visible row for its incident UUID. B’s `43ee0c46-a254-832d-a521-69002cc5eeaf` observer reported stopping at an existing reservation. A’s `c20c1cb1-5574-8323-8e3f-afba0ed9d6ed` observer reported stopping at an existing authorization. Each reported zero calls for itself. Neither readback provided a per-execution authenticated delivery containing assignment, immutable prompt version and occurrence, or a separate originating terminal result. Whether the scheduler has stronger internal records is unknown. Shared staging was a deliberate fault injection. Its accessibility across real invocations is unknown.
+
+**Independent review requested.** Reproduce the negative controls and takeover cases, verify history preservation and the scheduler evidence, and assess whether any exposed delivery contract can authenticate the invocation. Pending such evidence, pursue a separately reviewed design binding immutable delivery and a unique claimant to every transition, with isolated proof storage. Preserve Lamech and Isaac’s charges, Sarah’s retirement and Tubalcain’s unresolved dispatch. Actual service headroom remains unverified. No release or pilot follows from these tests.
+
 ## December 11 review disposition and engineering sequence
 
 Reviewer 000006 explicitly rejected receipt-only release on the original PR head. Both slots are held. The first recovery proposal below is conditional and has not been adopted.
