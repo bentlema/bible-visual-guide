@@ -1,0 +1,29 @@
+{
+  "kind": "foreground-original-import",
+  "author": "bentlema",
+  "source_url": "https://github.com/bentlema/bible-visual-guide/pull/24#issuecomment-7682970505",
+  "session": "34868c7a-1070-8333-adb1-8053a5a29379",
+  "person_id": "bilhah",
+  "attempt": "4f37d5c6f9b010aeb1790373d95c6ba6",
+  "assignment": "8b25fe6195aa5fcf8892f90166088bfb",
+  "reported_prompt": {
+    "path": "production/portraits/prompts/bilhah-v1.txt",
+    "bytes": 1230,
+    "sha256": "b41d838ea52b1be72bb6d6fd0e4e315002739df3fc9bd612e12ecf279eb62a47"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/pull/24",
+  "outcome": "original-returned",
+  "returned_at": "2026-12-13T23:15:33+00:00",
+  "source_commit": "f603dbdef85e7915337808da4acf0150fa76f69d",
+  "extension": "png",
+  "bytes": 3391314,
+  "sha256": "021d901d5628f3c5fd9aa4c0043fcd87e4efe6d87214d610b8f2b62606a53bd5",
+  "owner_decision": "accept-exact-original",
+  "owner_words": "Approve this Bilhah portrait",
+  "independent_decision": "visual-and-provenance-verified"
+}

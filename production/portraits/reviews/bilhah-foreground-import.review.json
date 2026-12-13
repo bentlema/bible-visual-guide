@@ -1,0 +1,12 @@
+{
+  "scope": "foreground-original-import",
+  "reviewer": "Independent visual and provenance reviewer on PR #24",
+  "decision": "verified",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/pull/24#issuecomment-7682414401",
+  "source": {
+    "path": "production/portraits/reviews/bilhah-foreground-import.source.json",
+    "sha256": "718d4098bd7666e122bf15eb2dd8ef8ea80a0a966402ed38aebf709d3b5646f3",
+    "bytes": 1209
+  },
+  "reviewed_scope": "Native pixels, provenance, prompt, profile, charge and CI per the cited review. Owner acceptance is separately attributed in the source record."
+}
