@@ -102,12 +102,16 @@ class GitRecovery(Recovery):
         self.finish(expected + 1)
 
     def finish(self, expected):
-        with self._lock_owner(), super()._change(expected) as (state, _):
+        def validate(state):
             intent = state.get("git_intent")
             require(intent and intent["revision"] == expected, "No matching Git intent")
+            attempt = state["operations"][intent["operation"]]["attempts"][-1]
+            require(attempt["fence"] == intent["fence"] and state["head"] == intent["parent"], "Intent mismatch")
+
+        with self._lock_owner(), super()._change(expected, validate_settlement=validate) as (state, _):
+            intent = state["git_intent"]
             parent, child = intent["parent"], intent["child"]
             attempt = state["operations"][intent["operation"]]["attempts"][-1]
-            require(attempt["fence"] == intent["fence"] and state["head"] == parent, "Intent mismatch")
             actual = self.git_head()
             require(actual in (parent, child), "Divergent Git ref: reconciliation required")
             if actual == parent:
@@ -196,12 +200,14 @@ class WitnessedGitRecovery(GitRecovery):
     def _digest(raw):
         return hashlib.sha256(raw.encode()).hexdigest()
 
+    @contextmanager
     def _begin_transition(self, revision, raw, *, scheduler_locked):
         self._verify_witness()
         with transaction(self.witness) as db:
-            changed = db.execute("UPDATE anchor SET pending=1 WHERE slot=1 AND revision=? "
-                                 "AND digest=? AND pending=0", (revision, self._digest(raw)))
-            require(changed.rowcount == 1, "Witness mismatch or pending transition")
+            seal = db.execute("SELECT revision,digest,pending FROM anchor WHERE slot=1").fetchone()
+            require(seal == (revision, self._digest(raw), 0), "Witness mismatch or pending transition")
+            yield  # Validate settlement while the recovery and witness rows are locked.
+            db.execute("UPDATE anchor SET pending=1 WHERE slot=1")
         if not scheduler_locked:
             with self.scheduler.open_store():
                 pass  # Publication already holds a corroborated scheduler transaction.

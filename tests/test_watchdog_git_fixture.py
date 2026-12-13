@@ -286,6 +286,42 @@ class GitPublicationTests(GitFixtureCase):
 class WitnessedPublicationTests(GitFixtureCase):
     service_type = WitnessedGitRecovery
 
+    def test_finish_without_intent_preserves_running_writer(self):
+        token = self.writer()
+        revision = self.rev()
+        state = self.s.read()
+        with transaction(self.s.witness) as db:
+            seal = db.execute("SELECT revision,digest,pending FROM anchor").fetchone()
+        with self.assertRaisesRegex(RecoveryError, "No matching Git intent"):
+            self.s.finish(revision)
+        with transaction(self.s.witness) as db:
+            self.assertEqual(db.execute("SELECT revision,digest,pending FROM anchor").fetchone(), seal)
+        self.assertEqual(self.s.read(), state)
+        self.assertEqual(self.s.git_head(), self.parent)
+        self.s.publish(revision, self.op, token, self.child)
+        self.assertEqual(self.s.git_head(), self.child)
+        self.assertEqual(self.s.read()["heads"], [self.parent, self.child])
+        with self.s.scheduler.open_store() as db:
+            for table in ("requests", "deliveries"):
+                self.assertEqual(db.execute(f"SELECT count(*) FROM {table}").fetchone(), (1,))
+
+    def test_lost_git_ack_holds_even_when_child_is_visible(self):
+        token = self.writer()
+
+        def lose_ack(bare, parent, child):
+            _settle_ref(bare, parent, child)
+            raise TimeoutError("ack lost")
+
+        with patch("watchdog_git_fixture._settle_ref", side_effect=lose_ack):
+            with self.assertRaises(TimeoutError):
+                self.s.publish(self.rev(), self.op, token, self.child)
+        self.assertEqual(self.s.git_head(), self.child)
+        self.assertEqual(self.s.read()["git_intent"]["child"], self.child)
+        with self.assertRaisesRegex(RecoveryError, "pending transition"):
+            self.s.finish(self.rev())
+        with transaction(self.s.witness) as db:
+            self.assertEqual(db.execute("SELECT pending FROM anchor").fetchone(), (1,))
+
     def test_late_publication_preserves_valid_replacement(self):
         expired, current = self.replace_writer()
         revision = self.rev()

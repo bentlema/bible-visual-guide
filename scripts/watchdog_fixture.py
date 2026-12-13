@@ -121,8 +121,9 @@ class Recovery:
             db.execute("INSERT INTO recovery VALUES (0,?)", (canonical(state),))
         return service
 
+    @contextmanager
     def _begin_transition(self, revision, raw, *, scheduler_locked):
-        pass
+        yield
 
     def _seal_transition(self, revision, raw):
         pass
@@ -132,7 +133,7 @@ class Recovery:
             return json.loads(db.execute("SELECT state FROM recovery ORDER BY revision DESC LIMIT 1").fetchone()[0])
 
     @contextmanager
-    def _change(self, expected, *, checkpoint_head=None, admit_publication=None):
+    def _change(self, expected, *, checkpoint_head=None, admit_publication=None, validate_settlement=None):
         with transaction(self.path) as db:
             old, raw = db.execute("SELECT revision,state FROM recovery ORDER BY revision DESC LIMIT 1").fetchone()
             require(old == expected, "Lost recovery CAS")
@@ -144,7 +145,9 @@ class Recovery:
             updated = policy.successor(state, expected, now)
             if admit_publication is not None:
                 admit_publication(updated)
-            self._begin_transition(old, raw, scheduler_locked=admit_publication is not None)
+            with self._begin_transition(old, raw, scheduler_locked=admit_publication is not None):
+                if validate_settlement is not None:
+                    validate_settlement(updated)
             yield updated, now
             successor = canonical(updated)
             db.execute("INSERT INTO recovery VALUES (?,?)", (old + 1, successor))
