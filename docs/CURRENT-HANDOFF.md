@@ -4,9 +4,9 @@
 
 <!-- issue18-runtime -->
 
-## December 13 · Foreground Bilhah draft
+## December 13 · Bilhah foreground capacity decision
 
-Coordinator reconciled live main `ac0564b1482920c5d0eebfe064ab56f07a613406` with [issue 21](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7675991131) on December 13. The [foreground implementation and import procedure](BILHAH-FOREGROUND.md) is under draft review. Disposable Git clones exercised one winning charge, stale and repeated entry, CI failure and exact-byte import. No production permit, assignment, call or original was created. Existing charges and holds still apply. The next production decision requires reviewed code on main and current attributable native headroom for Tubalcain plus Bilhah. No additional check scheduled.
+[Owner decision](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7682196959) supersedes the numerical prerequisite in historical checkpoints below. PR #23 updates the [one-use procedure](BILHAH-FOREGROUND.md). On inspection of main `ac0564b`, Bilhah was unassigned, Tubalcain remained dispatched, C and Watchdog were paused, and A/B had no successor. No new charge or original at this checkpoint. After exact successor review and CI, publish reviewed code, then use one named foreground claimant. Keep the owner packet available for a single assisted return. Batch expansion awaits a verified original and independent review.
 
 ## December 13 · Worker C first, Bilhah pending
 

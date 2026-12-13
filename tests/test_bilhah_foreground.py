@@ -134,6 +134,34 @@ class Foreground(unittest.TestCase):
         with self.assertRaises(fg.q.QueueError):
             self.claim(head=git(self.remote, "rev-parse", "main"))
 
+    def test_explicit_unknown_claim_retains_outstanding_charge(self):
+        self.envelope(fg.ADMISSION, "native-foreground-admission", dict(self.permit, provider_remaining_calls="unknown"))
+        self.base = self.publish()
+        cap = json.loads(self.cap.read_bytes())
+        self.cap.write_text(json.dumps(dict(cap, provider_remaining_calls="unknown")))
+        self.claim()
+        ledger = json.loads(git(self.remote, "show", "main:" + str(LEDGER)))
+        ledger["assignments"].pop("bilhah")
+        self.assertEqual(ledger, self.before)
+
+    def test_capacity_evidence_and_actual_limits(self):
+        key = "provider_remaining_calls"
+        live = {key: "unknown", "service_limit_reached": False}
+        rows = self.before["assignments"]
+        for permit, cap in [
+                ({}, live), ({key: None}, dict(live, provider_remaining_calls=None)),
+                ({key: "unknown"}, dict(live, service_limit_reached=True)),
+                ({key: "unknown"}, dict(live, provider_remaining_calls=0)),
+                ({key: "unknown"}, dict(live, provider_daily_limit=0, provider_other_calls_today=0)),
+                ({key: "unknown"}, dict(live, native_limit=1)),
+                ({key: "unknown", "native_limit": 2}, live),
+                ({"native_limit": 3, "reconciled_usage": 1, key: 3}, dict(live, provider_remaining_calls=3)),
+                ({key: True}, dict(live, provider_remaining_calls=True))]:
+            with self.subTest(permit=permit, cap=cap), self.assertRaises(fg.q.QueueError):
+                fg.check_capacity(self.queue, permit, cap, rows)
+        fg.check_capacity(self.queue, {"native_limit": 3, "reconciled_usage": 1},
+                          dict(live, provider_remaining_calls=2), rows)
+
     def test_import_exact_bytes_duplicate_decode_and_review(self):
         row = self.claim()
         candidate = self.tmp / "candidate"

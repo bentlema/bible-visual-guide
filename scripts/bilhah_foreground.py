@@ -81,6 +81,37 @@ def fresh(queue, permit):
               "Require current, short-lived native allowance and standby observation")
 
 
+def check_capacity(queue, permit, cap, rows):
+    q.require(cap.get("service_limit_reached") is False, "Native service restriction or uncertain status")
+    key = "provider_remaining_calls"
+    accounted = "native_limit" in permit or "reconciled_usage" in permit
+    if accounted:
+        limit, used = permit.get("native_limit"), permit.get("reconciled_usage")
+        q.require(type(limit) is int and type(used) is int and 0 <= used <= limit,
+                  "Invalid accounted native allowance")
+        remaining = limit - used
+        if key in permit:
+            q.require(type(permit[key]) is int and permit[key] == remaining, "Conflicting native counts")
+    else:
+        q.require(key in permit, "Explicit reviewed capacity observation required")
+        remaining = permit[key]
+    q.require(key in cap and type(cap[key]) is type(remaining) and cap[key] == remaining,
+              "Live and reviewed remaining allowance disagree")
+    if "native_limit" in cap or "reconciled_usage" in cap:
+        limit, used = cap.get("native_limit"), cap.get("reconciled_usage")
+        q.require(type(limit) is int and type(used) is int and 0 <= used <= limit
+                  and type(remaining) is int and limit - used == remaining,
+                  "Reported native counts require reconciliation")
+    if remaining != "unknown":
+        q.require(type(remaining) is int and remaining >= 2, "Need headroom including Tubalcain")
+    # The shared check takes None for unavailable headroom and checks reported daily limits independently.
+    for field in ("provider_daily_limit", "provider_other_calls_today"):
+        if field in permit:
+            q.require(field in cap and type(cap[field]) is type(permit[field]) and cap[field] == permit[field],
+                      "Reviewed daily evidence changed")
+    queue.check_limit({**cap, key: None if remaining == "unknown" else remaining}, rows, "authorize", {})
+
+
 def claim(queue, session, secret, capability, expected, check_ci=verified_ci):
     with queue.transition() as (ledger, people, base):
         rows = ledger["assignments"]
@@ -97,16 +128,7 @@ def claim(queue, session, secret, capability, expected, check_ci=verified_ci):
         fresh(queue, permit)
         cap = q.strict_json(capability)
         q.text_only_preflight(queue.root, entry["prompt"]["path"], capability)
-        remaining = permit.get("provider_remaining_calls")
-        if remaining is None:
-            limit, used = permit["native_limit"], permit["reconciled_usage"]
-            q.require(type(limit) is int and type(used) is int and 0 <= used <= limit,
-                      "Invalid accounted native allowance")
-            remaining = limit - used
-        q.require(type(remaining) is int and remaining >= 2 and cap["service_limit_reached"] is False
-                  and type(cap["provider_remaining_calls"]) is int and cap["provider_remaining_calls"] == remaining,
-                  "Need independently verified native headroom including Tubalcain")
-        queue.check_limit(cap, rows, "authorize", {})
+        check_capacity(queue, permit, cap, rows)
         row = dict(id=secrets.token_hex(16), attempt=secrets.token_hex(16), worker="foreground",
                    session=session, state="dispatched", authorized_at=queue.now(), assigned_from=base,
                    execution_kind="owner-supervised-foreground", admission=queue.pin(ADMISSION),
