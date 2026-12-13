@@ -8,6 +8,7 @@ import secrets
 import subprocess
 import tempfile
 import time
+from zoneinfo import ZoneInfo
 
 from portrait_queue import BASE, LEDGER, PortraitQueue, q, verify_decodable_original
 
@@ -83,6 +84,7 @@ def fresh(queue, permit):
 
 def check_capacity(queue, permit, cap, rows):
     q.require(cap.get("service_limit_reached") is False, "Native service restriction or uncertain status")
+    q.require(permit.get("service_limit_reached", False) is False, "Reviewed native restriction or uncertain status")
     key = "provider_remaining_calls"
     accounted = "native_limit" in permit or "reconciled_usage" in permit
     if accounted:
@@ -110,6 +112,18 @@ def check_capacity(queue, permit, cap, rows):
             q.require(field in cap and type(cap[field]) is type(permit[field]) and cap[field] == permit[field],
                       "Reviewed daily evidence changed")
     queue.check_limit({**cap, key: None if remaining == "unknown" else remaining}, rows, "authorize", {})
+    if cap.get("provider_daily_limit") is not None:
+        # The daily check already charged today's rows. Reserve outstanding older work too.
+        zone = ZoneInfo("America/Boise")
+        today = q.parse_time(queue.now()).astimezone(zone).date()
+        prior_outstanding = sum(
+            row["state"] in {"reserved", "dispatched"} and not any(
+                q.parse_time(row[k]).astimezone(zone).date() == today
+                for k in ("reserved_at", "authorized_at") if k in row)
+            for row in rows.values())
+        daily = {**cap, key: None, "provider_other_calls_today": cap["provider_other_calls_today"] + prior_outstanding}
+        queue.check_limit(daily, rows, "authorize", {})
+
 
 
 def claim(queue, session, secret, capability, expected, check_ci=verified_ci):

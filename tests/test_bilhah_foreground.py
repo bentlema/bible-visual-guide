@@ -148,17 +148,24 @@ class Foreground(unittest.TestCase):
         key = "provider_remaining_calls"
         live = {key: "unknown", "service_limit_reached": False}
         rows = self.before["assignments"]
+        rows["tubalcain"]["authorized_at"] = "2026-12-11T12:00:00Z"
         for permit, cap in [
                 ({}, live), ({key: None}, dict(live, provider_remaining_calls=None)),
                 ({key: "unknown"}, dict(live, service_limit_reached=True)),
                 ({key: "unknown"}, dict(live, provider_remaining_calls=0)),
                 ({key: "unknown"}, dict(live, provider_daily_limit=0, provider_other_calls_today=0)),
+                ({key: "unknown"}, dict(live, provider_daily_limit=1, provider_other_calls_today=0)),
+                ({key: "unknown", "service_limit_reached": True}, live),
                 ({key: "unknown"}, dict(live, native_limit=1)),
                 ({key: "unknown", "native_limit": 2}, live),
                 ({"native_limit": 3, "reconciled_usage": 1, key: 3}, dict(live, provider_remaining_calls=3)),
                 ({key: True}, dict(live, provider_remaining_calls=True))]:
             with self.subTest(permit=permit, cap=cap), self.assertRaises(fg.q.QueueError):
                 fg.check_capacity(self.queue, permit, cap, rows)
+        for day in ("11", "13"):
+            rows["tubalcain"]["authorized_at"] = f"2026-12-{day}T12:00:00Z"
+            fg.check_capacity(self.queue, {key: "unknown"},
+                              dict(live, provider_daily_limit=2, provider_other_calls_today=0), rows)
         fg.check_capacity(self.queue, {"native_limit": 3, "reconciled_usage": 1},
                           dict(live, provider_remaining_calls=2), rows)
 
