@@ -4,6 +4,12 @@
 
 <!-- issue18-runtime -->
 
+## December 13 · Worker C first, Bilhah pending
+
+Owner [approved C first](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7675840092). At 09:29 Boise the coordinator checked main `324e951cf8bf5c0149f2cd1b800d2a53c8ac1274`, PR #22 head `40e1acecb55a8bdfd5478ce67809f2f591c3a239` and saved tasks. C 000007 is task `6b1d4bd6df0c8190b49301d761c5b024`, paused, no run or successor. Reviewer 000006 finished. A/B finished with no next occurrence. Watchdog paused. No assignment, invocation, new charge, original or batch. The 373-person manifest has 33 saved assignments, one spent and one dispatched, with 338 unassigned. Bilhah has no row. A/B holds remain in place. A separate read-only review confirmed main permits only A/B, claim and reservation can be adopted by a duplicate sharing an occurrence, and changing the adapter would invalidate the pinned review. PR #22 does not enable C. No adapter change was deployed. Native service headroom is unreported.
+
+**Next eligible action:** Mark can supply current native capacity evidence in the foreground Coordinator chat. That chat owns Bilhah's single first-attempt admission, publication and review under the [owner packet](../production/portraits/incidents/worker-c-owner-recovery.md). The packet also supplies exact prompts and Git commands for existing originals. Lamech needs only originating evidence. Tubalcain remains recover-only. C remains idle pending a reviewed binding and admission. No generation or reviewer occurrence was scheduled. Resume batches after a verified first portrait and independent review.
+
 ## December 13 · Manual supervision and the first Jacob household pilot
 
 At 08:50 Boise, Coordinator 000003 checked production main `51bf8596ed3fe0cd7675d63f824a576b21bbfe89`, [Mark’s manual restart direction](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7675252701), and draft [PR #22](https://github.com/bentlema/bible-visual-guide/pull/22) at `40e1acecb55a8bdfd5478ce67809f2f591c3a239`. [PR validation passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49068434724). The [accepted review](https://github.com/bentlema/bible-visual-guide/pull/22#pullrequestreview-6317309912) covers disposable settlement tests. The v1 adapter on main still permits a same-UUID duplicate to take over after claim or reservation in the documented fake-provider exercise. The scheduler exposes an occurrence ID shared by the two executions. Only A and B are supported by the live adapter.
