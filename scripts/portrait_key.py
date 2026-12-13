@@ -21,6 +21,24 @@ from portrait_queue import BASE, LEDGER, MANIFEST, REPO, REVIEW, SLUG, UUID, Por
 def verified_member(queue, person, manifest, assignments):
     q.require(person in manifest and person in assignments, f"Missing assignment: {person}")
     entry, row = manifest[person], assignments[person]
+    if person == "bilhah" and row.get("execution_kind") == "owner-supervised-foreground":
+        from bilhah_foreground import ADMISSION, DECISION, RECEIPT, evidence
+        decision = evidence(queue, DECISION)
+        receipt = q.strict_json(queue.file(RECEIPT))
+        original = BASE / "originals" / ("bilhah." + decision["extension"])
+        q.require(row["state"] == "saved" and queue.pin(RECEIPT) == row["receipt"]
+                  and receipt["kind"] == "owner-supplied-foreground-original" and receipt["person_id"] == person
+                  and queue.pin(original) == receipt["original"] == row["original"]
+                  and row["original"]["sha256"] == decision["sha256"]
+                  and receipt["review"] == queue.pin(DECISION) and receipt["source_commit"] == decision["source_commit"]
+                  and receipt["claim"]["admission"] == row["admission"] == queue.pin(ADMISSION)
+                  and receipt["claim"]["attempt"] == row["attempt"] == decision["attempt"]
+                  and receipt["claim"]["id"] == row["id"] == decision["assignment"]
+                  and entry["prompt"] == row["prompt"] == decision["reported_prompt"]
+                  and entry["profile"] == row["profile"] == decision["profile"],
+                  "Foreground receipt disagrees with reviewed original or claim")
+        return {"person_id": person, **{k: entry[k] for k in ("name", "reference", "profile", "prompt")},
+                "execution_kind": row["execution_kind"], "original": row["original"], "receipt": row["receipt"]}
     q.require(row["state"] == "saved" and UUID.fullmatch(row["run"]), f"Portrait is not saved: {person}")
     original = row["original"]
     extension = {"image/jpeg": ".jpg", "image/png": ".png"}[row["image"]["mime_type"]]

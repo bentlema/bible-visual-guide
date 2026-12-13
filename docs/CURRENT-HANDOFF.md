@@ -4,6 +4,10 @@
 
 <!-- issue18-runtime -->
 
+## December 13 · Foreground Bilhah draft
+
+Coordinator reconciled live main `ac0564b1482920c5d0eebfe064ab56f07a613406` with [issue 21](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7675991131) on December 13. The [foreground implementation and import procedure](BILHAH-FOREGROUND.md) is under draft review. Disposable Git clones exercised one winning charge, stale and repeated entry, CI failure and exact-byte import. No production permit, assignment, call or original was created. Existing charges and holds still apply. The next production decision requires reviewed code on main and current attributable native headroom for Tubalcain plus Bilhah. No additional check scheduled.
+
 ## December 13 · Worker C first, Bilhah pending
 
 Owner [approved C first](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7675840092). At 09:29 Boise the coordinator checked main `324e951cf8bf5c0149f2cd1b800d2a53c8ac1274`, PR #22 head `40e1acecb55a8bdfd5478ce67809f2f591c3a239` and saved tasks. C 000007 is task `6b1d4bd6df0c8190b49301d761c5b024`, paused, no run or successor. Reviewer 000006 finished. A/B finished with no next occurrence. Watchdog paused. No assignment, invocation, new charge, original or batch. The 373-person manifest has 33 saved assignments, one spent and one dispatched, with 338 unassigned. Bilhah has no row. A/B holds remain in place. A separate read-only review confirmed main permits only A/B, claim and reservation can be adopted by a duplicate sharing an occurrence, and changing the adapter would invalidate the pinned review. PR #22 does not enable C. No adapter change was deployed. Native service headroom is unreported.
