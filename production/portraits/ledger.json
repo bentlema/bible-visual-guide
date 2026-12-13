@@ -1521,7 +1521,7 @@
       "attempt": "4f37d5c6f9b010aeb1790373d95c6ba6",
       "worker": "foreground",
       "session": "34868c7a-1070-8333-adb1-8053a5a29379",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-13T23:12:00+00:00",
       "assigned_from": "b46f23c076a0c1c061cf9236f4fd399735e3e827",
       "execution_kind": "owner-supervised-foreground",
@@ -1540,7 +1540,24 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "27ad72c65a377a7aab281efa16e0945aac23209f3ca6f4518de7f278693481da"
+      "profile_record_sha256": "27ad72c65a377a7aab281efa16e0945aac23209f3ca6f4518de7f278693481da",
+      "saved_at": "2026-12-13T23:57:31+00:00",
+      "original": {
+        "path": "production/portraits/originals/bilhah.png",
+        "sha256": "021d901d5628f3c5fd9aa4c0043fcd87e4efe6d87214d610b8f2b62606a53bd5",
+        "bytes": 3391314
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "receipt": {
+        "path": "production/portraits/recoveries/bilhah-foreground.json",
+        "sha256": "0fbf93cbcb5ce494a65403c52c6e15662b55351af484877b40e37730b0627981",
+        "bytes": 1680
+      },
+      "owner_review": "accepted-exact-original"
     }
   },
   "retired_zero_call_assignments": {

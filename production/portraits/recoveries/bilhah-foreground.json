@@ -1,0 +1,46 @@
+{
+  "kind": "owner-supplied-foreground-original",
+  "person_id": "bilhah",
+  "claim": {
+    "id": "8b25fe6195aa5fcf8892f90166088bfb",
+    "attempt": "4f37d5c6f9b010aeb1790373d95c6ba6",
+    "worker": "foreground",
+    "session": "34868c7a-1070-8333-adb1-8053a5a29379",
+    "state": "dispatched",
+    "authorized_at": "2026-12-13T23:12:00+00:00",
+    "assigned_from": "b46f23c076a0c1c061cf9236f4fd399735e3e827",
+    "execution_kind": "owner-supervised-foreground",
+    "admission": {
+      "path": "production/portraits/incidents/bilhah-foreground-admission.json",
+      "sha256": "ef8b3783068829bd90851c3aa207d30ed935dea7070a383c201146d88d373b88",
+      "bytes": 426
+    },
+    "prompt": {
+      "path": "production/portraits/prompts/bilhah-v1.txt",
+      "bytes": 1230,
+      "sha256": "b41d838ea52b1be72bb6d6fd0e4e315002739df3fc9bd612e12ecf279eb62a47"
+    },
+    "profile": {
+      "path": "art-direction/character-registry/genesis-v1.json",
+      "bytes": 455587,
+      "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+    },
+    "profile_record_sha256": "27ad72c65a377a7aab281efa16e0945aac23209f3ca6f4518de7f278693481da"
+  },
+  "review": {
+    "path": "production/portraits/reviews/bilhah-foreground-import.json",
+    "sha256": "df67973bc054c92454982bab21204e6b6b932277e2399b2207a1a239276f4f8a",
+    "bytes": 416
+  },
+  "source_commit": "f603dbdef85e7915337808da4acf0150fa76f69d",
+  "original": {
+    "path": "production/portraits/originals/bilhah.png",
+    "sha256": "021d901d5628f3c5fd9aa4c0043fcd87e4efe6d87214d610b8f2b62606a53bd5",
+    "bytes": 3391314
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  }
+}
