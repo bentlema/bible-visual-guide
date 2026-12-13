@@ -71,6 +71,16 @@ class GitFixtureCase(unittest.TestCase):
         self.observe(binding, "running", self.now)
         return token
 
+    def replace_writer(self):
+        old_token = self.writer()
+        old_binding = self.s.read()["operations"][self.op]["attempts"][-1]["binding"]
+        self.now += 1
+        terminal = self.s.scheduler.receipt(old_binding, "r", self.now - 1, "failed", self.now, 2)
+        self.check(self.parent, 2)
+        self.s.observe(self.rev(), terminal)
+        self.now += 7200
+        return old_token, self.writer()
+
     def move(self):
         _settle_ref(self.s.bare, self.parent, self.child)
 
@@ -165,17 +175,7 @@ class GitPublicationTests(GitFixtureCase):
         self.assertEqual(self.s.read()["git_intent"]["child"], self.child)
 
     def test_replaced_fence_on_same_head_and_alternate_backend(self):
-        old_token = self.writer()
-        old_binding = self.s.read()["operations"][self.op]["attempts"][-1]["binding"]
-        self.now += 1
-        terminal = self.s.scheduler.receipt(old_binding, "r", self.now - 1, "failed", self.now, 2)
-        self.check(self.parent, 2)
-        self.s.observe(self.rev(), terminal)
-        self.now += 7200
-        new_token = self.s.reserve(self.rev(), self.op)
-        self.s.dispatch(self.rev(), self.op)
-        new_binding = self.s.read()["operations"][self.op]["attempts"][-1]["binding"]
-        self.observe(new_binding, "running", self.now)
+        old_token, new_token = self.replace_writer()
         with self.assertRaises(RecoveryError):
             self.s.publish(self.rev(), self.op, old_token, self.child)
         simulated = Recovery(self.s.path, self.s.scheduler, lambda: self.now, lambda: self.now)
@@ -285,6 +285,39 @@ class GitPublicationTests(GitFixtureCase):
 
 class WitnessedPublicationTests(GitFixtureCase):
     service_type = WitnessedGitRecovery
+
+    def test_late_publication_preserves_valid_replacement(self):
+        expired, current = self.replace_writer()
+        revision = self.rev()
+        with self.assertRaisesRegex(RecoveryError, "Writer lacks current fence"):
+            self.s.publish(revision, self.op, expired, self.child)
+        self.assertEqual(self.s.git_head(), self.parent)
+        self.assertEqual(self.rev(), revision)
+        with transaction(self.s.witness) as db:
+            self.assertEqual(db.execute("SELECT revision,pending FROM anchor").fetchone(), (revision, 0))
+        self.s.publish(revision, self.op, current, self.child)
+        self.assertEqual(self.s.git_head(), self.child)
+        self.assertEqual(self.s.read()["heads"], [self.parent, self.child])
+        with self.assertRaises(RecoveryError):
+            self.s.publish(self.rev(), self.op, current, self.child)
+        with transaction(self.s.scheduler.path) as db:
+            self.assertEqual(db.execute("SELECT count(*) FROM requests").fetchone(), (2,))
+
+    def test_rejected_candidate_and_revocation_leave_witness_sealed(self):
+        token = self.writer()
+        revision = self.rev()
+        grandchild = self.commit("later")
+        git(self.s.bare, "fetch", "-q", self.work, grandchild)
+        with self.assertRaisesRegex(RecoveryError, "exact direct child"):
+            self.s.publish(revision, self.op, token, grandchild)
+        attempt = self.s.read()["operations"][self.op]["attempts"][-1]
+        self.s.scheduler.revoke(attempt["fence"])
+        with self.assertRaisesRegex(RecoveryError, "no longer running"):
+            self.s.publish(revision, self.op, token, self.child)
+        with transaction(self.s.witness) as db:
+            self.assertEqual(db.execute("SELECT revision,pending FROM anchor").fetchone(), (revision, 0))
+        self.assertEqual(self.s.git_head(), self.parent)
+        self.assertEqual(self.rev(), revision)
 
     def test_restored_service_and_scheduler_cannot_reuse_same_tip(self):
         backup = self.s.path.read_bytes()

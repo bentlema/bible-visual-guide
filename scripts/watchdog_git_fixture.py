@@ -53,7 +53,7 @@ class GitRecovery(Recovery):
             yield marker, lock
 
     @contextmanager
-    def _change(self, expected, *, checkpoint_head=None):
+    def _change(self, expected, *, checkpoint_head=None, admit_publication=None):
         with self._lock_owner() as (marker, lock):
             try:
                 os.link(marker, lock)
@@ -63,7 +63,7 @@ class GitRecovery(Recovery):
                 actual = self.git_head()
                 require(git(self.bare, "rev-parse", "--symbolic-full-name", REF) == REF,
                         "Engineering fixture requires a direct ref")
-                with super()._change(expected) as (state, now):
+                with super()._change(expected, admit_publication=admit_publication) as (state, now):
                     require(not state.get("git_intent"), "Reconcile admitted Git publication first")
                     require((checkpoint_head or state["head"]) == actual, "Engineering ref moved")
                     yield state, now
@@ -83,17 +83,21 @@ class GitRecovery(Recovery):
                 "Unverified engineering head")
         super().checkpoint(expected, head, op, **facts)
 
+    def _admit_publication(self, db, state, op, token, head):
+        super()._admit_publication(db, state, op, token, head)
+        require(not state.get("git_intent"), "Reconcile admitted Git publication first")
+        parent = state["head"]
+        require(git(self.bare, "rev-list", "--parents", "-1", head) == f"{head} {parent}",
+                "Candidate must be an exact direct child")
+        require(git(self.bare, "diff-tree", "--no-commit-id", "--name-only", "-r", parent, head)
+                == "engineering.txt" and git(self.bare, "ls-tree", head, "engineering.txt")
+                .startswith("100644 blob "), "Candidate exceeds disposable engineering scope")
+
     def publish(self, expected, op, token, head):
         """Commit admission before settlement. Only finish() can clear the intent."""
         require(isinstance(head, str) and re.fullmatch("[0-9a-f]{40}", head), "Invalid Git candidate")
         with self._publication(expected, op, token, head) as (state, attempt):
-            parent = state["head"]
-            require(git(self.bare, "rev-list", "--parents", "-1", head) == f"{head} {parent}",
-                    "Candidate must be an exact direct child")
-            require(git(self.bare, "diff-tree", "--no-commit-id", "--name-only", "-r", parent, head)
-                    == "engineering.txt" and git(self.bare, "ls-tree", head, "engineering.txt")
-                    .startswith("100644 blob "), "Candidate exceeds disposable engineering scope")
-            state["git_intent"] = dict(parent=parent, child=head, operation=op,
+            state["git_intent"] = dict(parent=state["head"], child=head, operation=op,
                                        fence=attempt["fence"], revision=expected + 1)
         self.finish(expected + 1)
 
@@ -192,14 +196,15 @@ class WitnessedGitRecovery(GitRecovery):
     def _digest(raw):
         return hashlib.sha256(raw.encode()).hexdigest()
 
-    def _begin_transition(self, revision, raw):
+    def _begin_transition(self, revision, raw, *, scheduler_locked):
         self._verify_witness()
         with transaction(self.witness) as db:
             changed = db.execute("UPDATE anchor SET pending=1 WHERE slot=1 AND revision=? "
                                  "AND digest=? AND pending=0", (revision, self._digest(raw)))
             require(changed.rowcount == 1, "Witness mismatch or pending transition")
-        with self.scheduler.open_store():
-            pass  # Corroborate effects before proceeding, including after a clean restore.
+        if not scheduler_locked:
+            with self.scheduler.open_store():
+                pass  # Publication already holds a corroborated scheduler transaction.
 
     def _seal_transition(self, revision, raw):
         self._verify_witness()

@@ -121,7 +121,7 @@ class Recovery:
             db.execute("INSERT INTO recovery VALUES (0,?)", (canonical(state),))
         return service
 
-    def _begin_transition(self, revision, raw):
+    def _begin_transition(self, revision, raw, *, scheduler_locked):
         pass
 
     def _seal_transition(self, revision, raw):
@@ -132,7 +132,7 @@ class Recovery:
             return json.loads(db.execute("SELECT state FROM recovery ORDER BY revision DESC LIMIT 1").fetchone()[0])
 
     @contextmanager
-    def _change(self, expected, *, checkpoint_head=None):
+    def _change(self, expected, *, checkpoint_head=None, admit_publication=None):
         with transaction(self.path) as db:
             old, raw = db.execute("SELECT revision,state FROM recovery ORDER BY revision DESC LIMIT 1").fetchone()
             require(old == expected, "Lost recovery CAS")
@@ -142,7 +142,9 @@ class Recovery:
             require(type(now) is int and abs(now - self.reference_clock()) <= 5,
                     "Trusted clocks disagree")
             updated = policy.successor(state, expected, now)
-            self._begin_transition(old, raw)
+            if admit_publication is not None:
+                admit_publication(updated)
+            self._begin_transition(old, raw, scheduler_locked=admit_publication is not None)
             yield updated, now
             successor = canonical(updated)
             db.execute("INSERT INTO recovery VALUES (?,?)", (old + 1, successor))
@@ -329,9 +331,12 @@ class Recovery:
         # Acquire recovery then scheduler, as in dispatch. Keep the scheduler
         # write barrier through recovery COMMIT, including the Git intent.
         with ExitStack() as barrier:
-            with self._change(expected) as (state, _):
+            def admit(state):
                 db = barrier.enter_context(self.scheduler.open_store())
-                yield state, self._admit_publication(db, state, op, token, head)
+                self._admit_publication(db, state, op, token, head)
+
+            with self._change(expected, admit_publication=admit) as (state, _):
+                yield state, state["operations"][op]["attempts"][-1]
 
     def _admit_publication(self, db, s, op, token, head):
         row = s["operations"][op]
@@ -345,7 +350,6 @@ class Recovery:
                 and hmac.compare_digest(row["attempts"][-1]["fence"],
                                         hashlib.sha256(token.encode()).hexdigest()),
                 "Writer lacks current fence")
-        return attempt
 
     def reconcile(self, expected, op):
         """Trusted coordinator intervention. Revoke old authority before clearing the slot."""
