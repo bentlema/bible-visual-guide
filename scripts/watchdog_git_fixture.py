@@ -6,8 +6,22 @@ import fcntl
 from contextlib import contextmanager
 from pathlib import Path
 
-from fixture_git import REF, REF_HOOK, _permit_transition, git
-from watchdog_fixture import Recovery, canonical, require, transaction
+from fixture_git import REF, git
+from watchdog_fixture import FakeScheduler, Recovery, canonical, require, transaction
+
+
+# The transport endpoint grants clients no ref movement, even across service death.
+REF_HOOK = """#!/bin/sh
+[ "$1" = prepared ] || exit 0
+while read -r old new ref; do
+    [ "$old" = "$new" ] || exit 1
+done
+"""
+
+
+def _settle_ref(bare, parent, child):
+    """Private local administrator command, called after durable admission."""
+    git(bare, "-c", "core.hooksPath=/dev/null", "update-ref", REF, child, parent)
 
 
 class GitRecovery(Recovery):
@@ -70,7 +84,7 @@ class GitRecovery(Recovery):
         super().checkpoint(expected, head, op, **facts)
 
     def publish(self, expected, op, token, head):
-        """Commit admission before issuing a permit. Only finish() can clear the intent."""
+        """Commit admission before settlement. Only finish() can clear the intent."""
         require(isinstance(head, str) and re.fullmatch("[0-9a-f]{40}", head), "Invalid Git candidate")
         with self._publication(expected, op, token, head) as (state, attempt):
             parent = state["head"]
@@ -84,8 +98,6 @@ class GitRecovery(Recovery):
         self.finish(expected + 1)
 
     def finish(self, expected):
-        # Recovery CAS serializes all service permit issuers. A stopped publisher
-        # may leave its exact permit on disk. Only this committed intent can reuse it.
         with self._lock_owner(), super()._change(expected) as (state, _):
             intent = state.get("git_intent")
             require(intent and intent["revision"] == expected, "No matching Git intent")
@@ -94,11 +106,8 @@ class GitRecovery(Recovery):
             require(attempt["fence"] == intent["fence"] and state["head"] == parent, "Intent mismatch")
             actual = self.git_head()
             require(actual in (parent, child), "Divergent Git ref: reconciliation required")
-            orphan = self.bare / "fixture-permits" / f"{parent}-{child}"
-            orphan.unlink(missing_ok=True)
             if actual == parent:
-                with _permit_transition(self.bare, parent, child):
-                    git(self.bare, "update-ref", REF, child, parent)
+                _settle_ref(self.bare, parent, child)
             require(self.git_head() == child, "Publication acknowledgement uncertain")
             attempt["published"] = child
             state["head"] = child
@@ -106,38 +115,94 @@ class GitRecovery(Recovery):
             del state["git_intent"]
 
 
+class WitnessedScheduler(FakeScheduler):
+    """Seal scheduler effects and external revocations in the same SQLite commit."""
+
+    def __init__(self, scheduler, witness):
+        super().__init__(scheduler.path, scheduler.secret)
+        self.witness = witness
+
+    @staticmethod
+    def fingerprint(db):
+        tables = ("requests", "deliveries", "observations", "revoked", "alerts")
+        rows = [db.execute(f"SELECT * FROM {name} ORDER BY rowid").fetchall() for name in tables]
+        return hashlib.sha256(canonical(rows).encode()).hexdigest()
+
+    @contextmanager
+    def open_store(self):
+        require(self.witness.samefile(self.witness.with_suffix(".pin")), "Scheduler witness identity changed")
+        with transaction(self.path) as db:
+            # Both durable files use SQLite rollback journals on one local filesystem.
+            db.execute("ATTACH DATABASE ? AS retained", (self.witness.as_uri() + "?mode=rw",))
+            for schema in ("main", "retained"):
+                require(db.execute(f"PRAGMA {schema}.journal_mode").fetchone() == ("delete",),
+                        "Require rollback journals")
+            before = self.fingerprint(db)
+            sealed = db.execute("SELECT digest FROM retained.scheduler_anchor WHERE slot=1").fetchone()
+            require(sealed == (before,), "Scheduler restore requires reconciliation")
+            yield db
+            after = self.fingerprint(db)
+            if before != after:
+                db.execute("UPDATE retained.scheduler_anchor SET digest=? WHERE slot=1", (after,))
+
+
 class WitnessedGitRecovery(GitRecovery):
     """Fail-closed variant with a separately provisioned disposable witness."""
     backend = "witnessed-disposable-git"
 
     def attach_witness(self, path, *, provision=False):
-        path = Path(path).resolve()
-        require(not path.is_relative_to(self.path.parent), "Witness shares recovery directory")
+        # The fixture administrator owns this sibling directory independently of
+        # both restorable stores. Recovery callers cannot select another anchor.
+        authority = self.path.parent.with_name(self.path.parent.name + ".authority")
+        fixed = authority / "witness.db"
+        require(Path(path).absolute() == fixed and not authority.is_symlink() and not fixed.is_symlink(),
+                "Unexpected witness identity")
+        path = fixed
         if provision:
             state = self.read()
             require(state["backend"] == self.backend and state["revision"] == 0,
                     "Provision witness only at genesis")
             # Exclusive creation. An existing or damaged witness requires investigation.
+            authority.mkdir(mode=0o700, exist_ok=False)
             with path.open("xb"):
                 pass
             with transaction(path) as db:
                 db.execute("CREATE TABLE anchor (slot INTEGER PRIMARY KEY CHECK(slot=1), "
                            "revision INTEGER NOT NULL, digest TEXT NOT NULL, pending INTEGER NOT NULL)")
                 db.execute("INSERT INTO anchor VALUES (1,0,?,0)", (self._digest(canonical(state)),))
+            os.link(path, path.with_suffix(".pin"))
+            scheduler_anchor = authority / "scheduler.db"
+            with scheduler_anchor.open("xb"):
+                pass
+            with transaction(scheduler_anchor) as db, transaction(self.scheduler.path) as scheduler_db:
+                digest = WitnessedScheduler.fingerprint(scheduler_db)
+                db.execute("CREATE TABLE scheduler_anchor (slot INTEGER PRIMARY KEY CHECK(slot=1), digest TEXT NOT NULL)")
+                db.execute("INSERT INTO scheduler_anchor VALUES (1,?)", (digest,))
+            os.link(scheduler_anchor, scheduler_anchor.with_suffix(".pin"))
         self.witness = path
+        self._verify_witness()
+        require(self.scheduler.path == self.path.parent / "scheduler.db", "Unexpected scheduler store")
+        self.scheduler = WitnessedScheduler(self.scheduler, authority / "scheduler.db")
+
+    def _verify_witness(self):
+        require(hasattr(self, "witness") and self.witness.is_file()
+                and self.witness.samefile(self.witness.with_suffix(".pin")), "Witness identity changed")
 
     @staticmethod
     def _digest(raw):
         return hashlib.sha256(raw.encode()).hexdigest()
 
     def _begin_transition(self, revision, raw):
-        require(hasattr(self, "witness"), "Witness required")
+        self._verify_witness()
         with transaction(self.witness) as db:
             changed = db.execute("UPDATE anchor SET pending=1 WHERE slot=1 AND revision=? "
                                  "AND digest=? AND pending=0", (revision, self._digest(raw)))
             require(changed.rowcount == 1, "Witness mismatch or pending transition")
+        with self.scheduler.open_store():
+            pass  # Corroborate effects before proceeding, including after a clean restore.
 
     def _seal_transition(self, revision, raw):
+        self._verify_witness()
         with transaction(self.witness) as db:
             changed = db.execute("UPDATE anchor SET revision=?, digest=?, pending=0 "
                                  "WHERE slot=1 AND revision=? AND pending=1",

@@ -11,9 +11,9 @@ import unittest
 from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
-from fixture_git import REF, REF_HOOK, _permit_transition, git
+from fixture_git import REF, git
 from watchdog_fixture import Recovery, transaction
-from watchdog_git_fixture import GitRecovery, WitnessedGitRecovery
+from watchdog_git_fixture import GitRecovery, WitnessedGitRecovery, REF_HOOK, _settle_ref
 from watchdog_policy import RecoveryError
 
 
@@ -34,7 +34,7 @@ class GitFixtureCase(unittest.TestCase):
         self.s = self.service_type.create(root / "private", b"fixture", lambda: self.now,
                                     self.parent, lambda: self.now)
         if isinstance(self.s, WitnessedGitRecovery):
-            self.s.attach_witness(root / "external-witness.db", provision=True)
+            self.s.attach_witness(root / "private.authority" / "witness.db", provision=True)
         git(self.work, "clone", "-q", "--bare", "--no-local", ".", self.s.bare)
         hook = self.s.bare / "hooks/reference-transaction"
         hook.write_text(REF_HOOK)
@@ -72,8 +72,7 @@ class GitFixtureCase(unittest.TestCase):
         return token
 
     def move(self):
-        with _permit_transition(self.s.bare, self.parent, self.child):
-            git(self.s.bare, "update-ref", REF, self.child, self.parent)
+        _settle_ref(self.s.bare, self.parent, self.child)
 
 
 class GitPublicationTests(GitFixtureCase):
@@ -110,7 +109,7 @@ class GitPublicationTests(GitFixtureCase):
             original_git = git
             def stop_after_update(root, *args):
                 answer = original_git(root, *args)
-                if args[0] == "update-ref":
+                if "update-ref" in args:
                     os._exit(75)
                 return answer
             if after_git:
@@ -136,7 +135,7 @@ class GitPublicationTests(GitFixtureCase):
         attempt = self.s.read()["operations"][self.op]["attempts"][-1]
         self.assertEqual(attempt["published"], self.s.git_head())
         self.assertEqual(self.s.git_head(), self.child)
-        self.assertEqual(list((self.s.bare / "fixture-permits").iterdir()), [])
+        self.assertFalse((self.s.bare / "fixture-permits").exists())
         with self.assertRaises(RecoveryError):
             self.s.finish(self.rev())
 
@@ -157,8 +156,7 @@ class GitPublicationTests(GitFixtureCase):
         git(self.work, "checkout", "-q", "--detach", self.parent)
         sibling = self.commit("independent edit")
         git(self.s.bare, "fetch", "-q", self.work, sibling)
-        with _permit_transition(self.s.bare, self.parent, sibling):
-            git(self.s.bare, "update-ref", REF, sibling, self.parent)
+        _settle_ref(self.s.bare, self.parent, sibling)
         with self.assertRaisesRegex(RecoveryError, "Divergent"):
             self.s.finish(self.rev())
         with self.assertRaises(RecoveryError):
@@ -347,7 +345,7 @@ class WitnessedPublicationTests(GitFixtureCase):
 
         def die_after_update(root, *args):
             result = git(root, *args)
-            if args[0] == "update-ref":
+            if "update-ref" in args:
                 os._exit(75)
             return result
 
@@ -363,3 +361,53 @@ class WitnessedPublicationTests(GitFixtureCase):
             self.s.finish(self.rev())
         self.assertEqual(self.s.git_head(), self.parent)
         self.assertEqual(self.s.read()["git_intent"]["child"], self.child)
+
+    def test_identity_and_clean_restore(self):
+        snapshot = self.s.path.read_bytes()
+        other = self.work / "copied-witness.db"
+        other.write_bytes(self.s.witness.read_bytes())
+        with self.assertRaisesRegex(RecoveryError, "identity"):
+            self.s.attach_witness(other)
+        self.s.path.write_bytes(snapshot)
+        self.s.reserve(self.rev(), self.op)
+
+    def test_replaced_witness_inode_holds_matching_recovery(self):
+        backup = self.work / "backup.db"
+        backup.write_bytes(self.s.witness.read_bytes())
+        backup.replace(self.s.witness)
+        with self.assertRaisesRegex(RecoveryError, "identity"):
+            self.s.reserve(self.rev(), self.op)
+
+    def test_scheduler_only_restore_loses_accepted_delivery(self):
+        self.s.reserve(self.rev(), self.op)
+        snapshot = self.s.scheduler.path.read_bytes()
+        self.s.dispatch(self.rev(), self.op)
+        self.s.scheduler.path.write_bytes(snapshot)
+        with self.assertRaisesRegex(RecoveryError, "Scheduler restore"):
+            self.s.dispatch(self.rev(), self.op)
+        with transaction(self.s.scheduler.path) as db:
+            self.assertEqual(db.execute("SELECT count(*) FROM requests").fetchone(), (0,))
+
+    def test_scheduler_restore_after_external_revocation(self):
+        token = self.writer()
+        snapshot = self.s.scheduler.path.read_bytes()
+        attempt = self.s.read()["operations"][self.op]["attempts"][-1]
+        self.s.scheduler.revoke(attempt["fence"])
+        self.s.scheduler.path.write_bytes(snapshot)
+        with self.assertRaisesRegex(RecoveryError, "Scheduler restore"):
+            self.s.publish(self.rev(), self.op, token, self.child)
+        self.assertEqual(self.s.git_head(), self.parent)
+
+    def test_client_denied_after_death_before_settlement(self):
+        token = self.writer()
+        with patch("watchdog_git_fixture._settle_ref", side_effect=lambda *_: os._exit(75)):
+            proc = multiprocessing.get_context("fork").Process(
+                target=self.s.publish, args=(self.rev(), self.op, token, self.child))
+            proc.start()
+            proc.join(10)
+        self.assertEqual(proc.exitcode, 75)
+        with self.assertRaises(subprocess.CalledProcessError):
+            git(self.work, "push", self.s.bare, "HEAD:" + REF)
+        self.assertEqual(self.s.git_head(), self.parent)
+        with self.assertRaisesRegex(RecoveryError, "pending transition"):
+            self.s.finish(self.rev())

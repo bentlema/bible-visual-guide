@@ -31,8 +31,11 @@ class FakeScheduler:
         self.path = Path(path).resolve()
         self.secret = secret
 
+    def open_store(self):
+        return transaction(self.path)
+
     def accept(self, binding, now):
-        with transaction(self.path) as db:
+        with self.open_store() as db:
             db.execute("INSERT INTO requests VALUES (?,?)", ("schedule", binding["id"]))
             require(not self.revoked(db, binding["id"]), "Dispatch revoked")
             db.execute("INSERT INTO deliveries VALUES (?,?,?) ON CONFLICT(id) DO NOTHING",
@@ -49,13 +52,13 @@ class FakeScheduler:
         return db.execute("SELECT 1 FROM revoked WHERE id=?", (identifier,)).fetchone() is not None
 
     def revoke(self, identifier):
-        with transaction(self.path) as db:
+        with self.open_store() as db:
             db.execute("INSERT OR IGNORE INTO revoked VALUES (?)", (identifier,))
 
     def receipt(self, binding, run, start, status, at, seq):
         """Trusted fixture emitter. A retry cannot emit before scheduler acceptance."""
         data = dict(binding=binding, run=run, start=start, status=status, at=at, seq=seq)
-        with transaction(self.path) as db:
+        with self.open_store() as db:
             require(not self.revoked(db, binding["id"]), "Occurrence revoked")
             if binding.get("number", 0):
                 require(self.lookup(db, binding["id"]) == binding and not self.revoked(db, binding["id"]),
@@ -80,7 +83,7 @@ class FakeScheduler:
         return hmac.digest(self.secret, canonical(data).encode(), "sha256").hex()
 
     def alert(self, identifier, payload):
-        with transaction(self.path) as db:
+        with self.open_store() as db:
             db.execute("INSERT INTO requests VALUES (?,?)", ("alert", identifier))
             db.execute("INSERT OR IGNORE INTO alerts VALUES (?,?)", (identifier, canonical(payload)))
 
@@ -158,7 +161,7 @@ class Recovery:
         with self._change(expected) as (s, now):
             require(type(data["seq"]) is int and 0 <= data["start"] <= data["at"] <= now,
                     "Invalid scheduler timestamp or sequence")
-            with transaction(self.scheduler.path) as db:
+            with self.scheduler.open_store() as db:
                 require(not self.scheduler.revoked(db, binding["id"]) and self.scheduler.latest(db, binding["id"]) == data, "Stale scheduler readback")
             row = s["operations"].get(op)
             attempts = row["attempts"] if row else []
@@ -266,7 +269,7 @@ class Recovery:
             binding = row["attempts"][-1]["binding"]
             # Reconcile first even if the caller crashed before committing local acceptance.
             try:
-                with transaction(self.scheduler.path) as db:
+                with self.scheduler.open_store() as db:
                     accepted = self.scheduler.lookup(db, binding["id"])
                 if accepted is None:
                     self.scheduler.accept(binding, now)
@@ -302,7 +305,7 @@ class Recovery:
         with self._change(expected) as (s, _):
             item = s["outbox"][identifier]
             if not item["delivered"]:
-                with transaction(self.scheduler.path) as db:
+                with self.scheduler.open_store() as db:
                     receipt = db.execute("SELECT payload FROM alerts WHERE id=?", (identifier,)).fetchone()
                 if receipt is None:
                     self.scheduler.alert(identifier, item)
@@ -327,7 +330,7 @@ class Recovery:
         # write barrier through recovery COMMIT, including the Git intent.
         with ExitStack() as barrier:
             with self._change(expected) as (state, _):
-                db = barrier.enter_context(transaction(self.scheduler.path))
+                db = barrier.enter_context(self.scheduler.open_store())
                 yield state, self._admit_publication(db, state, op, token, head)
 
     def _admit_publication(self, db, s, op, token, head):
