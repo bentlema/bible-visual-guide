@@ -305,6 +305,46 @@ class WitnessedPublicationTests(GitFixtureCase):
             for table in ("requests", "deliveries"):
                 self.assertEqual(db.execute(f"SELECT count(*) FROM {table}").fetchone(), (1,))
 
+    def check_scheduler_rollback_at_settlement(self, *, admitted):
+        scheduler = self.s.scheduler
+        before_delivery = scheduler.path.read_bytes()
+        token = self.writer()
+        if admitted:
+            with patch.object(self.s, "finish"):
+                self.s.publish(self.rev(), self.op, token, self.child)
+        state = self.s.read()
+        revision = self.rev()
+        matching = scheduler.path.read_bytes()
+        with transaction(self.s.witness) as db:
+            seal = db.execute("SELECT revision,digest,pending FROM anchor").fetchone()
+
+        scheduler.path.write_bytes(before_delivery)
+        with patch("watchdog_git_fixture._settle_ref") as settle:
+            with self.assertRaisesRegex(RecoveryError, "Scheduler restore"):
+                self.s.finish(revision)
+            settle.assert_not_called()
+        with transaction(self.s.witness) as db:
+            self.assertEqual(db.execute("SELECT revision,digest,pending FROM anchor").fetchone(), seal)
+        self.assertEqual(self.s.read(), state)
+        self.assertEqual(self.s.git_head(), self.parent)
+
+        scheduler.path.write_bytes(matching)
+        with scheduler.open_store() as db:
+            for table in ("requests", "deliveries"):
+                self.assertEqual(db.execute(f"SELECT count(*) FROM {table}").fetchone(), (1,))
+        if admitted:
+            self.s.finish(revision)
+        else:
+            self.s.publish(revision, self.op, token, self.child)
+        self.assertEqual(self.s.git_head(), self.child)
+        self.assertEqual(self.s.read()["heads"], [self.parent, self.child])
+
+    def test_scheduler_restore_precedes_missing_intent(self):
+        self.check_scheduler_rollback_at_settlement(admitted=False)
+
+    def test_scheduler_restore_preserves_admitted_settlement(self):
+        self.check_scheduler_rollback_at_settlement(admitted=True)
+
     def test_lost_git_ack_holds_even_when_child_is_visible(self):
         token = self.writer()
 

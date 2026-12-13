@@ -3,7 +3,7 @@ import os
 import hashlib
 import re
 import fcntl
-from contextlib import contextmanager
+from contextlib import contextmanager, nullcontext
 from pathlib import Path
 
 from fixture_git import REF, git
@@ -206,11 +206,10 @@ class WitnessedGitRecovery(GitRecovery):
         with transaction(self.witness) as db:
             seal = db.execute("SELECT revision,digest,pending FROM anchor WHERE slot=1").fetchone()
             require(seal == (revision, self._digest(raw), 0), "Witness mismatch or pending transition")
-            yield  # Validate settlement while the recovery and witness rows are locked.
-            db.execute("UPDATE anchor SET pending=1 WHERE slot=1")
-        if not scheduler_locked:
-            with self.scheduler.open_store():
-                pass  # Publication already holds a corroborated scheduler transaction.
+            # Publication already holds the corroborated scheduler transaction.
+            with nullcontext() if scheduler_locked else self.scheduler.open_store():
+                yield
+                db.execute("UPDATE anchor SET pending=1 WHERE slot=1")
 
     def _seal_transition(self, revision, raw):
         self._verify_witness()
