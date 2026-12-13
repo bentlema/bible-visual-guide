@@ -1,0 +1,25 @@
+{
+  "kind": "native-foreground-admission",
+  "author": "bentlema",
+  "session": "34868c7a-1070-8333-adb1-8053a5a29379",
+  "source_url": "https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7682309814",
+  "owner_decision_url": "https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7682196959",
+  "decision": "one-bilhah-first-attempt",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "77520aa823affdddf406557515b63ada9e649027df80252a7730312d693b3c2c",
+    "bytes": 66493
+  },
+  "adapter": {
+    "path": "scripts/bilhah_foreground.py",
+    "sha256": "bf4fc5ae3784a656fbeaf79e48f567b1cddb2f3030e03b9d961fa652b5e5e9ef",
+    "bytes": 13466
+  },
+  "claimant_sha256": "7a860d140c598b52a53f6d7c08f52d00e978c9f80e5c3deaa602fec5af78d3b6",
+  "standby_task": "6b1d4bd6df0c8190b49301d761c5b024",
+  "standby_status": "paused",
+  "observed_at": "2026-12-13T23:10:13+00:00",
+  "expires_at": "2026-12-13T23:25:13+00:00",
+  "provider_remaining_calls": "unknown",
+  "service_limit_reached": false
+}
