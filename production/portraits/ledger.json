@@ -6970,6 +6970,87 @@
         "sha256": "388a5207e799504c8456431cd1f0eb770a1ea5567abf7ce497a74e11d1986e1f",
         "bytes": 3088
       }
+    },
+    "ishbak": {
+      "id": "048538cde1c7f498899cd5d695eed9c8",
+      "attempt": "b869d1f89b8bf1ec40c9022d451980f7",
+      "dispatch": "335b0216a11964ea656b95a92c8639b6",
+      "worker": "foreground",
+      "session": "6bbee6f198cc4c51a9310b4945c60f60",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T23:04:06+00:00",
+      "assigned_from": "c62adc7c71d735d128f6a6b0c5f9c04a9b40643b",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-ishbak-eldaah-a/admission.json",
+        "sha256": "d4aa9ff5c86690d70523ba3c2bb9f9b8fa1ea073e9fdf71ba3ea20335d7c7b1b",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/ishbak-v1.txt",
+        "bytes": 1229,
+        "sha256": "5028012103af8443c43003634b194618a4e8697a286b5a2d2473fc61b1385098"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "ac86b75245387d3a3d0dc0bcbeac5a31249366a238df7c402e083091f62bf63c"
+    },
+    "shuah-son-of-keturah": {
+      "id": "34c5e62b2fbc25aa3d875403201b298f",
+      "attempt": "b54b4e844fc07efcc83646acbaa9c459",
+      "dispatch": "e5dff72fc19785967f8eaaad9371f867",
+      "worker": "foreground",
+      "session": "9caf4cada6364ee5abc0acf298c56679",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T23:04:06+00:00",
+      "assigned_from": "c62adc7c71d735d128f6a6b0c5f9c04a9b40643b",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-ishbak-eldaah-b/admission.json",
+        "sha256": "76a35a2e5753b1f3ccea7ac69840c01f15983a8ceafde5ad80c7d3b090352ebd",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/shuah-son-of-keturah-v1.txt",
+        "bytes": 1216,
+        "sha256": "5e59749b9178dda56ef10615f72d9b632656a1a060eaf0db25b09b9eaa0922b4"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "4140db3ced4f6c456301034076d0e23795dabc5478e6061f47c3f780e7f58596"
+    },
+    "sheba-son-of-jokshan": {
+      "id": "b85af1369989232cac78649db696f969",
+      "attempt": "e9429d442e9d2f1db04057fa505167fc",
+      "dispatch": "e93d1fa7b73d2c8a3c795a8797d3ef24",
+      "worker": "foreground",
+      "session": "81938dfd856e4338a528b0618fc203ac",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T23:04:06+00:00",
+      "assigned_from": "c62adc7c71d735d128f6a6b0c5f9c04a9b40643b",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-ishbak-eldaah-c/admission.json",
+        "sha256": "407456060aee44d811faefc826cf2067d14e32cd64a1acf4ce56182e22e4ba8e",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/sheba-son-of-jokshan-v1.txt",
+        "bytes": 1240,
+        "sha256": "c9f92871a0c99d2c9a98465cca39c600b3bb31738e4cbda330094a78b0233788"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "3b415c6edfdf0b4e1888f06d6cf9cb9482d5a21bf44b3b0dff474af8d069c34d"
     }
   },
   "retired_zero_call_assignments": {
