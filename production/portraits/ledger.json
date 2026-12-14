@@ -4225,6 +4225,33 @@
         "sha256": "15da8a2b252110f0723c36a8f040f2f2de22e1bfb549315eb3335af570590d03",
         "bytes": 3084
       }
+    },
+    "sheleph": {
+      "id": "b971520b590a75c313098301dcac85ec",
+      "attempt": "87a73cf310b53052125630acc4793f0e",
+      "dispatch": "bcc47533ab518599c1fc0af2a09ff14b",
+      "worker": "foreground",
+      "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T16:39:50+00:00",
+      "assigned_from": "230d43435312eafb3b0ca0223801e7258fb13e8a",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-eber-sheleph/admission.json",
+        "sha256": "22e18b979b4073f8838734ae2c7d41dde55309f9207e5213c2d61b7f110093e2",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/sheleph-v1.txt",
+        "bytes": 1238,
+        "sha256": "8ea000cdeaafb2f0ff511a60c4071d12e68d663ea7f57319a938980b1347dd39"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "11d04bf5d7babce3a94c73d36979db085993363ae7b17d920cb43fb2e6dcacc0"
     }
   },
   "retired_zero_call_assignments": {
