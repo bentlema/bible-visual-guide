@@ -39,11 +39,21 @@ def verified_member(queue, person, manifest, assignments):
                   "Foreground receipt disagrees with reviewed original or claim")
         return {"person_id": person, **{k: entry[k] for k in ("name", "reference", "profile", "prompt")},
                 "execution_kind": row["execution_kind"], "original": row["original"], "receipt": row["receipt"]}
-    q.require(row["state"] == "saved" and UUID.fullmatch(row["run"]), f"Portrait is not saved: {person}")
+    q.require(row["state"] == "saved", f"Portrait is not saved: {person}")
+    if row.get("execution_kind") == "jacob-household-trial":
+        from jacob_trial import ADMISSION, PEOPLE
+        q.require(person in PEOPLE and row["worker"] == "foreground" and row["session"].strip()
+                  and row["admission"] == queue.pin(ADMISSION), "Trial identity or admission differs")
+        receipt_id = row["attempt"]
+        origin = {"execution_kind": row["execution_kind"], "session": row["session"]}
+    else:
+        q.require(UUID.fullmatch(row["run"]), "Invalid scheduler occurrence")
+        receipt_id = row["run"]
+        origin = {"scheduler_run": row["run"]}
     original = row["original"]
     extension = {"image/jpeg": ".jpg", "image/png": ".png"}[row["image"]["mime_type"]]
     original_path = BASE / "originals" / (person + extension)
-    receipt_path = BASE / "receipts" / (person + "-" + row["run"] + ".json")
+    receipt_path = BASE / "receipts" / (person + "-" + receipt_id + ".json")
     q.require(queue.pin(original_path) == original and queue.pin(receipt_path) == row["receipt"],
               f"Original or receipt changed: {person}")
     q.require(q.image_info(queue.file(original_path)) == row["image"], f"Image dimensions or type changed: {person}")
@@ -55,7 +65,7 @@ def verified_member(queue, person, manifest, assignments):
     q.require(receipt["parameters"] == {"prompt": prompt, "transparent_background": False},
               f"Receipt does not identify exact prompt: {person}")
     return {"person_id": person, "name": entry["name"], "reference": entry["reference"],
-            "worker": row["worker"], "scheduler_run": row["run"], "dispatch": row["dispatch"],
+            "worker": row["worker"], **origin, "dispatch": row["dispatch"],
             "profile": entry["profile"], "profile_pointer": entry.get("profile_pointer", ""),
             "profile_record_sha256": entry.get("profile_record_sha256"), "prompt": entry["prompt"],
             "original": original, "receipt": row["receipt"]}
