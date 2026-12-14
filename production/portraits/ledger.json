@@ -2146,6 +2146,33 @@
         "sha256": "80a2a3b24837832536db804459fd4a687518a9e4eb4a75dee21791cd0dd1d492",
         "bytes": 3192
       }
+    },
+    "joseph": {
+      "id": "e9c01c4820b7cd74278c4c90ee6cea97",
+      "attempt": "d3fee1b5aefbb2145c46a1739d89df0c",
+      "dispatch": "6a443f050db13d2d9fdb60639fdc1025",
+      "worker": "foreground",
+      "session": "e24b1e13-5afe-46d0-bd67-4a8a796feefd",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T07:02:23+00:00",
+      "assigned_from": "b31d57bda947ddf66cd3e7c13d8cc41ef12f1016",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-asher-joseph/admission.json",
+        "sha256": "35bf264a474bb8c947d1992f960246f78fbc784de495b0ffbaae168ebbeb5e1d",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/joseph-v1.txt",
+        "bytes": 1601,
+        "sha256": "cca43f69345a6806c795951a1d23d4c6d66404698c5fff85e7d4d4195f2ac5d4"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "389d16ad869b7f5bfbc759a556cf37b287f33a4f963cb6b927088a52fbbe5121"
     }
   },
   "retired_zero_call_assignments": {
