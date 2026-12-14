@@ -3703,6 +3703,33 @@
         "sha256": "7dc4e67dc3097ddad7af7a4dd755ade61a76893a85bce15fdb515c9d5d0326ee",
         "bytes": 3059
       }
+    },
+    "arphaxad": {
+      "id": "ec08ca130c284b143c4bd655542567c4",
+      "attempt": "62f2dba4e352caf96bab917f5381bdb3",
+      "dispatch": "f832841ba2307fd5690c404fcc455bc1",
+      "worker": "foreground",
+      "session": "298ff8ee-3960-42ef-bb3c-355dcfffaa85",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T14:29:28+00:00",
+      "assigned_from": "fcdda316efbe49a0d3f2cde4b22cb1b5b0e624b2",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-heth-lud/admission.json",
+        "sha256": "315477b676bf136614dd409943e720a719c739097e7588daf52b94e375f828d9",
+        "bytes": 422
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/arphaxad-v1.txt",
+        "bytes": 1253,
+        "sha256": "e73ae2828e9349d8c1cc7e3e215a4b4dc185fe905f090719c99dac5f1657e410"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "e6be68922aa8b9ae3502b46e63c5f908f80d21875a1056c2a54da37db93f6de8"
     }
   },
   "retired_zero_call_assignments": {
