@@ -1,0 +1,425 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "date_boise": "2026-12-14",
+    "channel": "Direct project conversation",
+    "quote": "I approve all of those you just mentioned.",
+    "reply_to": "Ready for your review — Hazarmaveth through Diklah (last five), Obal through Nahor (ten), Haran through Shinab (nine).",
+    "review_checkpoint": "e25b007f50efb639586cf8b1ffe19dc8d1fd4a52"
+  },
+  "scope": "All listed v1 likenesses on this sheet only.",
+  "source_commit": "ee0e4ba5089772c9fe3286ef2d5311392620f43a",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/receipt.json",
+    "sha256": "2608adc3bca69b383fb928cd30996bfee7f95c0a501ae7d76577a6d9b3b64bcb",
+    "bytes": 8105
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/comparison-key.jpg",
+    "sha256": "c2a4d823fea0dc439a2a6c2eb8138a214ded2f76c8f7351374e57df4faa94a22",
+    "bytes": 9579600
+  },
+  "verified_against": "e25b007f50efb639586cf8b1ffe19dc8d1fd4a52",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "obal",
+      "name": "Obal",
+      "reference": "Genesis 10:28",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+      "dispatch": "af7694bb61d36999f0782145e78def58",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/obal/profile_v1",
+      "profile_record_sha256": "31b73b74b8633af7eef37a5aee3ff508ba2fbc0a48bf12fe883777eacbd0a32d",
+      "prompt": {
+        "path": "production/portraits/prompts/obal-v1.txt",
+        "bytes": 1235,
+        "sha256": "9976931bf127d4e88215575e2fab151ad090d910598fe0036ceec88364daa574"
+      },
+      "original": {
+        "path": "production/portraits/originals/obal.png",
+        "sha256": "966841fb7771c9fced0d51bb21fb1a0d243b23325cdab559c5bd95ddb8421880",
+        "bytes": 3394720
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/obal-58ce61c12c4e09cfb092c4ddf93c93ae.json",
+        "sha256": "17832be85645e0da5b553463ad1671f71ba49427855d3c48fcb72aa89dcbf0c8",
+        "bytes": 3110
+      },
+      "attempt": "58ce61c12c4e09cfb092c4ddf93c93ae",
+      "assignment": "42e41e2d7aaa9532bf5c8797877a6756",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/obal-key.png",
+        "sha256": "0a599a3fa5780c775e22af7708a25e90966c26aa992d870d69be1ed23e24691f",
+        "bytes": 3122749
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "abimael",
+      "name": "Abimael",
+      "reference": "Genesis 10:28",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
+      "dispatch": "2eb30d640883acc3379a4eb53088a7ce",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/abimael/profile_v1",
+      "profile_record_sha256": "778f76e34168370c688dd3f42b2743f9b9a774f849b27c63b2f40b10af3f6df0",
+      "prompt": {
+        "path": "production/portraits/prompts/abimael-v1.txt",
+        "bytes": 1243,
+        "sha256": "f3b9899dc39654d531b7d1e318f4f96c81882bdbafdf9d3ca7bd7976b53d0cc6"
+      },
+      "original": {
+        "path": "production/portraits/originals/abimael.png",
+        "sha256": "735ae9b9226c8ba9e941d4f4ad6d36671999ae2ceca6a9681080654f4a17cecb",
+        "bytes": 3378883
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/abimael-14203aa3ee30c26112d3759dbe792633.json",
+        "sha256": "f5cf01eaa0619adfdd38ece4c6aef7c72dcce0e96e6e928cd78802b7c7956def",
+        "bytes": 3127
+      },
+      "attempt": "14203aa3ee30c26112d3759dbe792633",
+      "assignment": "4a706ec3baa65d10a59ce4732c08a25f",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/abimael-key.png",
+        "sha256": "9c5a022799fac8e2f1e1aaf6c8fdaf59bc9cfff7bdd93930dc8903a5620fbfda",
+        "bytes": 3101161
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "sheba-son-of-joktan",
+      "name": "Sheba",
+      "reference": "Genesis 10:28",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+      "dispatch": "59be2a0b1ef8068dd04221375abca79d",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/sheba-son-of-joktan/profile_v1",
+      "profile_record_sha256": "1619edfbce356df875b62e519651521e6589b27c0f0b0b8e43562823fd1a19ac",
+      "prompt": {
+        "path": "production/portraits/prompts/sheba-son-of-joktan-v1.txt",
+        "bytes": 1250,
+        "sha256": "723990e0dfead35d442e0a16a1feb4db43282667299a25cda576b0fe46a15890"
+      },
+      "original": {
+        "path": "production/portraits/originals/sheba-son-of-joktan.png",
+        "sha256": "cbc00cd7c6fcc5409f0ea21a04de2ef2bee9ff4588eb4880c15b3bfb42459b52",
+        "bytes": 3472911
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/sheba-son-of-joktan-b2e049eb731ec6d1cd374d1d911a984d.json",
+        "sha256": "64a7079e3ebb91d87541f98d83e08bd201e207953447e6f2ffd9921901ec9a27",
+        "bytes": 3170
+      },
+      "attempt": "b2e049eb731ec6d1cd374d1d911a984d",
+      "assignment": "176254226b5974a58726fe58841d1879",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/sheba-son-of-joktan-key.png",
+        "sha256": "e7e330f79e82a892fd1fedd59fa183ad3bfe0bc423001f4fbe819410a6f20dd3",
+        "bytes": 3172454
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ophir",
+      "name": "Ophir",
+      "reference": "Genesis 10:29",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
+      "dispatch": "b6d3168ab6717aabda1d377e2470677c",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/ophir/profile_v1",
+      "profile_record_sha256": "cd2fe35ce4cd4a4d160e06f4801f3185ed2cc8d7f740c08132ee46054555624a",
+      "prompt": {
+        "path": "production/portraits/prompts/ophir-v1.txt",
+        "bytes": 1219,
+        "sha256": "d81df573c77ed75eb1c7fb6502e89f5de2ed607e2fae2efc4f6814df90be434d"
+      },
+      "original": {
+        "path": "production/portraits/originals/ophir.png",
+        "sha256": "c2d5cfdad31c17bb95cc3265d2fbd332dad719da7c3d7396d162d565020294e7",
+        "bytes": 3364367
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ophir-ab54daf25203b3d9efdd6a3175d3a5c5.json",
+        "sha256": "6d803aa63e391fcb3ece326ef262cf062f7b5be2d56be5833032c551799a8fe0",
+        "bytes": 3097
+      },
+      "attempt": "ab54daf25203b3d9efdd6a3175d3a5c5",
+      "assignment": "fcb8e4fdf70aa142e5afd6b0c51296a9",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/ophir-key.png",
+        "sha256": "c04487d62111a71eb34b837142bd4b43456d5274e222223c090c0f1f00de6035",
+        "bytes": 3091662
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "havilah-son-of-joktan",
+      "name": "Havilah",
+      "reference": "Genesis 10:29",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+      "dispatch": "15fcc6c6abcc8c6b45b8f8f321c95a57",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/havilah-son-of-joktan/profile_v1",
+      "profile_record_sha256": "2555c79ef26ee3817f6dfb04a4ea2ed8c08e8fc75a65b8e0bee96d99360e47ca",
+      "prompt": {
+        "path": "production/portraits/prompts/havilah-son-of-joktan-v1.txt",
+        "bytes": 1231,
+        "sha256": "d50e3e85c716594d1bdeb89e35e792a80e004cb2a7ba109ea7d762df2c93cee1"
+      },
+      "original": {
+        "path": "production/portraits/originals/havilah-son-of-joktan.png",
+        "sha256": "b0260b679b5689755caf83b1c017cd1c04ce58957d2e66c7c0ce4d18c63935f9",
+        "bytes": 3395428
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/havilah-son-of-joktan-5592681b35848dd0d12503069cde0295.json",
+        "sha256": "88baca344236f2b45cd13a4e90d578d2dba5ace0957e1101206c0274364ba5b8",
+        "bytes": 3157
+      },
+      "attempt": "5592681b35848dd0d12503069cde0295",
+      "assignment": "cc3f93b500eb72415b459a994015549b",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/havilah-son-of-joktan-key.png",
+        "sha256": "84dca2e7ba53665a40cfc19b6944aa2bd2be60d2bf67d982428e72f41644929f",
+        "bytes": 3141782
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "jobab-son-of-joktan",
+      "name": "Jobab",
+      "reference": "Genesis 10:29",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
+      "dispatch": "f694ab94edc01c5b7781b0c6b6ec8400",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/jobab-son-of-joktan/profile_v1",
+      "profile_record_sha256": "45fbbaa1ecca20afe1dfaa493d9f2b121f861774be13098e4d3469959502bfd1",
+      "prompt": {
+        "path": "production/portraits/prompts/jobab-son-of-joktan-v1.txt",
+        "bytes": 1230,
+        "sha256": "ef245fbfbebf1e82660dd897d19de644ee069021c96295d89dd8913266576b16"
+      },
+      "original": {
+        "path": "production/portraits/originals/jobab-son-of-joktan.png",
+        "sha256": "ac1706e4881e149d9f919653349da6499a598553d342306cc3a419fac700d9d7",
+        "bytes": 3524735
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jobab-son-of-joktan-210abf04b12f0c7c31c67e7e18e27d77.json",
+        "sha256": "39fa83b93bc6931a03241ff0f28ba40fd291f74d5e98a53448a67bafb40c7542",
+        "bytes": 3150
+      },
+      "attempt": "210abf04b12f0c7c31c67e7e18e27d77",
+      "assignment": "8c33b31b69c53deed73705d76daaabfa",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/jobab-son-of-joktan-key.png",
+        "sha256": "4d68d36e6ea3a077b90caa56d6b3a713c9b17ebb69174d5cec25ac106eb2365c",
+        "bytes": 3208258
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "reu",
+      "name": "Reu",
+      "reference": "Genesis 11:18",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+      "dispatch": "f67fe1a035305fbe8b6536e911fd35b0",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/reu/profile_v1",
+      "profile_record_sha256": "851fd0c7e951ac047040afaf2432800540c2ff32ec4d518a1cc93157ad810e93",
+      "prompt": {
+        "path": "production/portraits/prompts/reu-v1.txt",
+        "bytes": 1256,
+        "sha256": "5ecb2388cc4ec6de7559be52e3c538e10f1364e28c6ccaa71a214a481db9ddd0"
+      },
+      "original": {
+        "path": "production/portraits/originals/reu.png",
+        "sha256": "3662225f163a73c246a4b8a9835bfea262870e26f85d88102bb8e5aabd799c35",
+        "bytes": 3479361
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/reu-0ba9ad854ebf544b70c8e61a68f82286.json",
+        "sha256": "4405044ba0b86458d41bb532ab010035a8f68b1c8a09c9287c779464b85ee015",
+        "bytes": 3128
+      },
+      "attempt": "0ba9ad854ebf544b70c8e61a68f82286",
+      "assignment": "26229b74a98c2ba83d7fd3554d4dee1d",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/reu-key.png",
+        "sha256": "aac6195adba7f9693f56d750be6f562f40ebe936a418fada6841aa31b8c50b21",
+        "bytes": 3172301
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "serug",
+      "name": "Serug",
+      "reference": "Genesis 11:20",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
+      "dispatch": "e8220ae5adc1f2e0e38b4ad977c5c366",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/serug/profile_v1",
+      "profile_record_sha256": "321733c7f9183edfa2f6af602f1967e17505ac2b1c7fc09ab44a1665e0368054",
+      "prompt": {
+        "path": "production/portraits/prompts/serug-v1.txt",
+        "bytes": 1217,
+        "sha256": "172651b46a8519d0773b239fb19d973d66b5f53b4f59bc8429349c4fa125850e"
+      },
+      "original": {
+        "path": "production/portraits/originals/serug.png",
+        "sha256": "ac725b01515218c500f587cc29f7624c412b0b55c8714ab9beae8694489a6730",
+        "bytes": 3576630
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/serug-1debd3a6ff6d0c98f0a045a30390c326.json",
+        "sha256": "f8a0118eba503f1e3b977a2b8cca5e187955ffbdb0de8b05e03f4514ba85797d",
+        "bytes": 3095
+      },
+      "attempt": "1debd3a6ff6d0c98f0a045a30390c326",
+      "assignment": "198aa4cd15e0a02a161761feb3089d17",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/serug-key.png",
+        "sha256": "67d28a315fcb0e4c666785f70ddcba5a15103fc902a73c71b6ceec280ad3637d",
+        "bytes": 3238231
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "nahor-father-of-terah",
+      "name": "Nahor",
+      "reference": "Genesis 11:22",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+      "dispatch": "de0ae0407e177c28c1582d9b08c81342",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/nahor-father-of-terah/profile_v1",
+      "profile_record_sha256": "867fbef0c97086c49053064d7b4cc249ec381207a2c4e560c3df4a96754dca29",
+      "prompt": {
+        "path": "production/portraits/prompts/nahor-father-of-terah-v1.txt",
+        "bytes": 1249,
+        "sha256": "1d627f1b7d020bab20baa402b2342d6a6d28073ac7f7a3362d2d7cef1be03c37"
+      },
+      "original": {
+        "path": "production/portraits/originals/nahor-father-of-terah.png",
+        "sha256": "23dd55d9a335aded33810ad0a4785da08995895645b4f138c756bb9fb3deb046",
+        "bytes": 3556677
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/nahor-father-of-terah-36d0ab92a23aa6d80b290b2f41d22f44.json",
+        "sha256": "632d31f9f195894d00fd640e9d383b6333c1c9cab0a259ff08f42e6dd63d2795",
+        "bytes": 3175
+      },
+      "attempt": "36d0ab92a23aa6d80b290b2f41d22f44",
+      "assignment": "a0757e5b20c0bca313af8668720ba665",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/nahor-father-of-terah-key.png",
+        "sha256": "9b7d8777fbacf64707316e13ea7a1b153fde8cef3b6b2416efcabbc237040c05",
+        "bytes": 3178659
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "nahor-brother-of-abraham",
+      "name": "Nahor",
+      "reference": "Genesis 11:26",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
+      "dispatch": "9b7f52ccfb9bee2c75a49a198dcbd5b5",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/nahor-brother-of-abraham/profile_v1",
+      "profile_record_sha256": "5076206a0f9397e5a942ce9a6218eba668c7de84306dd314cb10fbf3f0a9d786",
+      "prompt": {
+        "path": "production/portraits/prompts/nahor-brother-of-abraham-v1.txt",
+        "bytes": 1232,
+        "sha256": "c28135f4b91604c8927282c651fcf401ee955bd085f38e8e1d569f1e2b85e177"
+      },
+      "original": {
+        "path": "production/portraits/originals/nahor-brother-of-abraham.png",
+        "sha256": "df2ef59f1ce5b6265f06d0dfff0b4c4e3649ccf8d1958ab0b11e065d8feb5293",
+        "bytes": 3635216
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/nahor-brother-of-abraham-b21ee062bdbb26760d2f8756e014a7e9.json",
+        "sha256": "1e708cd823c3e2f77222eaa9b023c565a994962530b0e6358eed8a7261ee73bb",
+        "bytes": 3167
+      },
+      "attempt": "b21ee062bdbb26760d2f8756e014a7e9",
+      "assignment": "6db6f97271e0656da3c64692f2919f02",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-obal-nahor-brother-of-abraham/nahor-brother-of-abraham-key.png",
+        "sha256": "5eb54c93b8d5e1da1e072c110aaa254266121467a0c9dfade90eec66ac51e577",
+        "bytes": 3249824
+      }
+    }
+  ]
+}

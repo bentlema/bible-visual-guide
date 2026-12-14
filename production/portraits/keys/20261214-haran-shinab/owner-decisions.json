@@ -1,0 +1,385 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "date_boise": "2026-12-14",
+    "channel": "Direct project conversation",
+    "quote": "I approve all of those you just mentioned.",
+    "reply_to": "Ready for your review — Hazarmaveth through Diklah (last five), Obal through Nahor (ten), Haran through Shinab (nine).",
+    "review_checkpoint": "e25b007f50efb639586cf8b1ffe19dc8d1fd4a52"
+  },
+  "scope": "All listed v1 likenesses on this sheet only.",
+  "source_commit": "c74f2e8913a172e7b4d053638569e6fc37abdb56",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261214-haran-shinab/receipt.json",
+    "sha256": "af87b7e6c7fe971277ece1129672afea5a2312dc6061bc11c21887d2475f0dda",
+    "bytes": 7091
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261214-haran-shinab/comparison-key.jpg",
+    "sha256": "71c074b6270d09026d575f11bfee19eeb7173394901fe6b89b4aa9e71e1141c3",
+    "bytes": 9018289
+  },
+  "verified_against": "e25b007f50efb639586cf8b1ffe19dc8d1fd4a52",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "haran",
+      "name": "Haran",
+      "reference": "Genesis 11:26",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "6c0e609a-5c7c-4b09-aa23-aa0b03d12c59",
+      "dispatch": "1308d8c4b34dd824828303173c5fd503",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/haran/profile_v1",
+      "profile_record_sha256": "5ab763a93bde06bd9a5090b5f7912408cf771b11dae84f3cd6e2d987a71aaa5d",
+      "prompt": {
+        "path": "production/portraits/prompts/haran-v1.txt",
+        "bytes": 1193,
+        "sha256": "98253fd3d0042db766089d5265e956f6341f46c419460577c011148535df4028"
+      },
+      "original": {
+        "path": "production/portraits/originals/haran.png",
+        "sha256": "a790dac54af004b18df038267336e84008680d89e059ae41f15b220284baafb2",
+        "bytes": 3501622
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/haran-ceac5eafe14293753ec5d93d93ccecd4.json",
+        "sha256": "ce5da52859a1380f57089aa99b2259f31b41fa7cce47b7a07261486026e2df2f",
+        "bytes": 3054
+      },
+      "attempt": "ceac5eafe14293753ec5d93d93ccecd4",
+      "assignment": "cb6ccbf757d56200d658ec166551b6b9",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-haran-shinab/haran-key.png",
+        "sha256": "3d5870f9e79d17c7fbdee1e7cd961c1bca4eb48fb72c5c9e485847804bde266a",
+        "bytes": 3186378
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "milcah",
+      "name": "Milcah",
+      "reference": "Genesis 11:29",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "076d3704-24f6-4566-a96f-0ca522ffe317",
+      "dispatch": "e21c7ae6f0b4df7ee3d5df98e3275a1f",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/milcah/profile_v1",
+      "profile_record_sha256": "a5a0007172271eecea7b1e3efcc578274bff7ae2fc96ebd3fd3b58f2b1308b0e",
+      "prompt": {
+        "path": "production/portraits/prompts/milcah-v1.txt",
+        "bytes": 1234,
+        "sha256": "d5cec6a6030a695f3d8bb92f42596b0a30c1f1a9410dad480b941931e161053e"
+      },
+      "original": {
+        "path": "production/portraits/originals/milcah.png",
+        "sha256": "a805a85f7cceca8eae7ee0e977647e5a8c8874c2e1d192f70dc512558e7b63ce",
+        "bytes": 3480435
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/milcah-d32c712cfd13dede7877f8d6b8f9a935.json",
+        "sha256": "0ce360217df95c1707a38291cf3f7181c755a5ebe7d10429f1435b024d3c501d",
+        "bytes": 3098
+      },
+      "attempt": "d32c712cfd13dede7877f8d6b8f9a935",
+      "assignment": "157ca78d0973a61f01d3aceae8b9dcc8",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-haran-shinab/milcah-key.png",
+        "sha256": "695a8688ade707513c833bfaaeff4173a57b93b9449ff93fe1bb505d711347c3",
+        "bytes": 3164573
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "iscah",
+      "name": "Iscah",
+      "reference": "Genesis 11:29",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "7ba3b498-4666-4369-af05-de09348c67c2",
+      "dispatch": "ef66e6b2cfd712b76a6e65cda93c221f",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/iscah/profile_v1",
+      "profile_record_sha256": "7a1cf65854e359765ee52b602c09bc3833505121f797f4795a1fa62c709672b7",
+      "prompt": {
+        "path": "production/portraits/prompts/iscah-v1.txt",
+        "bytes": 1233,
+        "sha256": "0f53f5840b93cc04555310b60e6757bbe7f6e056320ee4fba92dc60867950a15"
+      },
+      "original": {
+        "path": "production/portraits/originals/iscah.png",
+        "sha256": "c1be595bcc0a0e2c82bbd01bd69e0e96bb81d5119679e373f36671d64328829d",
+        "bytes": 3415892
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/iscah-89669da8f3cc672e1b83095f3f497787.json",
+        "sha256": "f06be8ce3ace8eb7d4e4024f0ffcfbb996603c86da4d79adfcce6ec6b744da2b",
+        "bytes": 3094
+      },
+      "attempt": "89669da8f3cc672e1b83095f3f497787",
+      "assignment": "9fc579e8aaf5dccbc58ead3917b1fef3",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-haran-shinab/iscah-key.png",
+        "sha256": "7836713c4af65b8e0817fd1c933682208358993b12036ab5de028433e9a482a6",
+        "bytes": 3137969
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "amraphel",
+      "name": "Amraphel",
+      "reference": "Genesis 14:1",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "6c0e609a-5c7c-4b09-aa23-aa0b03d12c59",
+      "dispatch": "bcb00cbb40b178f585b2ab08a7682f72",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/amraphel/profile_v1",
+      "profile_record_sha256": "f5db17895f3d00d463784e573b4874ba38b29fd9d4ac694058d6f8527a24c6e0",
+      "prompt": {
+        "path": "production/portraits/prompts/amraphel-v1.txt",
+        "bytes": 1261,
+        "sha256": "51f85094cbff3d63fadddad7c3837837b43c842138742acc85a3260d3a77d9d1"
+      },
+      "original": {
+        "path": "production/portraits/originals/amraphel.png",
+        "sha256": "0d6f3c3d75ef61af1e4a370bf50f0a451fa666d0c2a1d0d4dccff7dae877619f",
+        "bytes": 3587900
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/amraphel-32424d88bb26d41fe211fc9d0544977b.json",
+        "sha256": "6657e4bd76a04b492fc8cc1f1f19ab491b9f5c8f36b80cc655a20ecba443a8a0",
+        "bytes": 3131
+      },
+      "attempt": "32424d88bb26d41fe211fc9d0544977b",
+      "assignment": "83aae83da493c0e7d335d6d9d8847718",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-haran-shinab/amraphel-key.png",
+        "sha256": "c1f52b11deed8f72eafa2f8f9d3ccb078218e118bb62b61d3702ca943b6785e6",
+        "bytes": 3218113
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "arioch",
+      "name": "Arioch",
+      "reference": "Genesis 14:1",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "076d3704-24f6-4566-a96f-0ca522ffe317",
+      "dispatch": "82fc94c37c1c05b6f07909b6226950b0",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/arioch/profile_v1",
+      "profile_record_sha256": "bdab63ada019bccda30e020af8a28a78772b05b0d40dd01fc7af2c86c8c8c156",
+      "prompt": {
+        "path": "production/portraits/prompts/arioch-v1.txt",
+        "bytes": 1260,
+        "sha256": "c7a0f7d4d5346fba4518e3fe8e7014f268dcab20bc612e315921ccf6b0368ad7"
+      },
+      "original": {
+        "path": "production/portraits/originals/arioch.png",
+        "sha256": "e7f37257ef1db33347345271d4cd1fe62fda1fd04980517b6b6345c1711add80",
+        "bytes": 3695137
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/arioch-f8d4fd098b62980cbc71378d125aa9a3.json",
+        "sha256": "fb79b358c0a2b98bde76acb75baf8af833bbb7fea0a04b3c0b6cc94b624ed4e5",
+        "bytes": 3124
+      },
+      "attempt": "f8d4fd098b62980cbc71378d125aa9a3",
+      "assignment": "68c65fb5972c6b760ff8124531a3c0bd",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-haran-shinab/arioch-key.png",
+        "sha256": "e92fec658dcd0a894064cfe0b51d186fcaa9baff9beb82667c3918c2d5c9d5e1",
+        "bytes": 3290218
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "chedorlaomer",
+      "name": "Chedorlaomer",
+      "reference": "Genesis 14:1",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "7ba3b498-4666-4369-af05-de09348c67c2",
+      "dispatch": "d368e8ffbe8c9363c98991046825ef49",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/chedorlaomer/profile_v1",
+      "profile_record_sha256": "2cb7846577d22ba8e931482f315a52bc6b1f7452fc468b4ff01fda8bdd5c123f",
+      "prompt": {
+        "path": "production/portraits/prompts/chedorlaomer-v1.txt",
+        "bytes": 1252,
+        "sha256": "e79178129e91055fb275da0e4229aab19c888d2e609f55f546aec106c38e10ab"
+      },
+      "original": {
+        "path": "production/portraits/originals/chedorlaomer.png",
+        "sha256": "59c5893f46beb617282caa4ef3f90917303f5d5b017b61933319e4ddeed4db63",
+        "bytes": 3766199
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/chedorlaomer-e71fff422401817183d35ffc026aa976.json",
+        "sha256": "fa72e7ba8009a2adb9266a3633d65875df2a66da3ea372a2405a6443ca99ca22",
+        "bytes": 3134
+      },
+      "attempt": "e71fff422401817183d35ffc026aa976",
+      "assignment": "14091127d963568049f9aa60a7578526",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-haran-shinab/chedorlaomer-key.png",
+        "sha256": "abb5f384ff34a2e0e42dbe0206622ebf2aed44ad779aaa1184beb82429b93e7f",
+        "bytes": 3363766
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "tidal",
+      "name": "Tidal",
+      "reference": "Genesis 14:1",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "6c0e609a-5c7c-4b09-aa23-aa0b03d12c59",
+      "dispatch": "db4bfe0368d1c8be4da9d538a05fe9a9",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/tidal/profile_v1",
+      "profile_record_sha256": "c7faedf31e7d6937f5696f445a7ec541adf0543f9198796a43ff8c3015752b1f",
+      "prompt": {
+        "path": "production/portraits/prompts/tidal-v1.txt",
+        "bytes": 1252,
+        "sha256": "7a6a6d07af3cb8a6f55e7102d23fe75f50ffe1c8501e73b542729d89162b0020"
+      },
+      "original": {
+        "path": "production/portraits/originals/tidal.png",
+        "sha256": "d0956d27fc3e08e81fe2b45954451a9597414cd03009c8b2542a108cc310c457",
+        "bytes": 3617123
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/tidal-cffd4145d463bf6db57280e86d6648a0.json",
+        "sha256": "2e59981d71b81e2013c71792c0c2a7a0905ffcc002af867e647ecbd5647a76ba",
+        "bytes": 3113
+      },
+      "attempt": "cffd4145d463bf6db57280e86d6648a0",
+      "assignment": "c294071c2d3e975fbe75debc432dac73",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-haran-shinab/tidal-key.png",
+        "sha256": "a2aab658e17a1e873c50a08e9ed55306c33e232698abb2ae4f9aeb0f727a9211",
+        "bytes": 3254731
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "birsha",
+      "name": "Birsha",
+      "reference": "Genesis 14:2",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "076d3704-24f6-4566-a96f-0ca522ffe317",
+      "dispatch": "b57a33b063e1ec8f75e2aa0fc4cbd1bb",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/birsha/profile_v1",
+      "profile_record_sha256": "64770e9c8900bebcb88cca2fbf8c8568a7ca4283721dea141c229de6c459eb31",
+      "prompt": {
+        "path": "production/portraits/prompts/birsha-v1.txt",
+        "bytes": 1203,
+        "sha256": "dd5c525e62c6dd3f175e4f018fb9e89ca86eaad5da8e0f1369f3e8c28e698a61"
+      },
+      "original": {
+        "path": "production/portraits/originals/birsha.png",
+        "sha256": "fc90a694e99cf4d1fe87b385fa3c85f4f0af604bab1b59bbc5da69fbd38b4f80",
+        "bytes": 3650466
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/birsha-71ce62d5ba015a12be3a13fef826399f.json",
+        "sha256": "16c7de8d3686e0471e4590354549cb685c22f2a8d7329a5710f3c9a357336239",
+        "bytes": 3067
+      },
+      "attempt": "71ce62d5ba015a12be3a13fef826399f",
+      "assignment": "e3a06fad88ffcea5bbfa2691b796a098",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-haran-shinab/birsha-key.png",
+        "sha256": "571279e6e2baa641feecc2bd4b32e7b6570c7a3d4df327f4c076520715ddf7f3",
+        "bytes": 3335540
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "shinab",
+      "name": "Shinab",
+      "reference": "Genesis 14:2",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "7ba3b498-4666-4369-af05-de09348c67c2",
+      "dispatch": "79d9bed3194a3bb21ec31eb2298d8a68",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/shinab/profile_v1",
+      "profile_record_sha256": "d69efebac054b293f04528652686e16d12772a6109de63b9ada3f11089eadec9",
+      "prompt": {
+        "path": "production/portraits/prompts/shinab-v1.txt",
+        "bytes": 1246,
+        "sha256": "51b4bf1364f856b96c338879d283578d463784a6f09c6a95a340703ab74a61ed"
+      },
+      "original": {
+        "path": "production/portraits/originals/shinab.png",
+        "sha256": "2cc44a6252a52e736b5636adc30868205ba56d73e43d0146dd5b772c47325e3d",
+        "bytes": 3519001
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/shinab-79bbdbe666352c5d940902d59720ecdd.json",
+        "sha256": "d0bdb52ae9007280c82a22fed9d03a12de8e7f245588fe69aae775c4775c066a",
+        "bytes": 3110
+      },
+      "attempt": "79bbdbe666352c5d940902d59720ecdd",
+      "assignment": "0b37093f6c1541936ddf22694bb83dd0",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-haran-shinab/shinab-key.png",
+        "sha256": "7a00a9cc71837f214241fd846bddf6e52483db766e71848c0d6f81ec8dc21c21",
+        "bytes": 3219977
+      }
+    }
+  ]
+}

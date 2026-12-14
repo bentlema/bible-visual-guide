@@ -1,0 +1,225 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "date_boise": "2026-12-14",
+    "channel": "Direct project conversation",
+    "quote": "I approve all of those you just mentioned.",
+    "reply_to": "Ready for your review — Hazarmaveth through Diklah (last five), Obal through Nahor (ten), Haran through Shinab (nine).",
+    "review_checkpoint": "e25b007f50efb639586cf8b1ffe19dc8d1fd4a52"
+  },
+  "scope": "Last five v1 likenesses only. Eber through Sheleph already have recorded approvals.",
+  "source_commit": "70ff75fbbc384dc2066b72750c7bc510b086f0ca",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261214-eber-diklah/receipt.json",
+    "sha256": "15775bdb74cf646051cf6e400033651cb26a42a27b226425a29c2b00cdc0a03a",
+    "bytes": 7989
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261214-eber-diklah/comparison-key.jpg",
+    "sha256": "5396cc40d2f8ef90dd0006bc2e133be8086d79454d201ebe70e0d7a88b8bfcc8",
+    "bytes": 11933813
+  },
+  "verified_against": "e25b007f50efb639586cf8b1ffe19dc8d1fd4a52",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hazarmaveth",
+      "name": "Hazarmaveth",
+      "reference": "Genesis 10:26",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
+      "dispatch": "347452526ec97a871a41474a7dfff154",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/hazarmaveth/profile_v1",
+      "profile_record_sha256": "0d50cfe4ba739fe6ead56341aaed6c096cc53b766cfcaa53bccd81744b618b44",
+      "prompt": {
+        "path": "production/portraits/prompts/hazarmaveth-v1.txt",
+        "bytes": 1229,
+        "sha256": "1e901519e67d17532a0833dd85aa9770b9858342c906b822d748e5301ae62e82"
+      },
+      "original": {
+        "path": "production/portraits/originals/hazarmaveth.png",
+        "sha256": "2f165d9b5c11dd9fcac11f4ac157e4152d9e3bb14335b91e071568bc154f9ebb",
+        "bytes": 3394754
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hazarmaveth-5e686cc293b702dfa9002f5128cacea0.json",
+        "sha256": "35dfa1112bdf62dbd602f14edb7b6abdf50fd58fdc489228c0d6b1be8db0eae3",
+        "bytes": 3112
+      },
+      "attempt": "5e686cc293b702dfa9002f5128cacea0",
+      "assignment": "be40ffeecc714b147c83744575990a31",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-eber-diklah/hazarmaveth-key.png",
+        "sha256": "3fe0f4cac0869d1a18769e89ecf946bbee31958a5ac59d7f4c9b3dbb75453263",
+        "bytes": 3142060
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "jerah",
+      "name": "Jerah",
+      "reference": "Genesis 10:26",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
+      "dispatch": "a551733334fd25d45825b77913c2b671",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/jerah/profile_v1",
+      "profile_record_sha256": "3bb13992095b1affe3bcb75aac76996db262bb16c303aca05398e68608e6b36d",
+      "prompt": {
+        "path": "production/portraits/prompts/jerah-v1.txt",
+        "bytes": 1229,
+        "sha256": "7ee0edbbd48c7bd8120baee0510791795a7156064a005b947e29d66e6594bea9"
+      },
+      "original": {
+        "path": "production/portraits/originals/jerah.png",
+        "sha256": "4aca1388c445e1a47681560ab3a3e128639d34f31358f947e635db3165262d8c",
+        "bytes": 3413982
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jerah-70ec6183130e2e581f1d3cdee6e37238.json",
+        "sha256": "e34ab85595b77a3e143bf711a7e1dabb5eb3e7a2461cac629818e786d7c67b17",
+        "bytes": 3094
+      },
+      "attempt": "70ec6183130e2e581f1d3cdee6e37238",
+      "assignment": "f506211c2df5da37416848a201812fc1",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-eber-diklah/jerah-key.png",
+        "sha256": "64e0276d868d9c31f77a48ee14db2741497c5e8a54a1382b4e6fe1c34ac9361f",
+        "bytes": 3085543
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hadoram",
+      "name": "Hadoram",
+      "reference": "Genesis 10:27",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
+      "dispatch": "1e879537b3e16a9b10331c3bd1198e53",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/hadoram/profile_v1",
+      "profile_record_sha256": "9d83527b9e1298c406cd5275f78a61b6908a64bc3d6f15e091558788527be2c3",
+      "prompt": {
+        "path": "production/portraits/prompts/hadoram-v1.txt",
+        "bytes": 1219,
+        "sha256": "d7d5aa7807bdb4117dba6c6a3bec6926f250fe547efa388f6cc51fbcf2fc9ab6"
+      },
+      "original": {
+        "path": "production/portraits/originals/hadoram.png",
+        "sha256": "90acc2db5bcda81d94539860068f3c997faf54bab66dffe724721ce1a10e8b02",
+        "bytes": 3453048
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hadoram-6dc26285711f107e3b3c75968f4bb780.json",
+        "sha256": "738a646af11e37fca7b162c3a002793f62c24a810ada6d5896c28229e97f5f23",
+        "bytes": 3090
+      },
+      "attempt": "6dc26285711f107e3b3c75968f4bb780",
+      "assignment": "085969a599c43a65939ef39fae68f0a5",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-eber-diklah/hadoram-key.png",
+        "sha256": "48d0e70b02f950e8a1931ee1d748f7fd15e25fef85e725bb88252f7a4841d6a9",
+        "bytes": 3176740
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "uzal",
+      "name": "Uzal",
+      "reference": "Genesis 10:27",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
+      "dispatch": "355a6a1692675a2c3b041262a349f7d1",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/uzal/profile_v1",
+      "profile_record_sha256": "64fb3a1dfb478d6fef91dbc772f33fa342ca849cb0b4f925c0e2531377174015",
+      "prompt": {
+        "path": "production/portraits/prompts/uzal-v1.txt",
+        "bytes": 1262,
+        "sha256": "2ef061d88bacaa42feadf04c1ead8e73a81f264d71015a89df4fb13ba46cc74a"
+      },
+      "original": {
+        "path": "production/portraits/originals/uzal.png",
+        "sha256": "da00e6f36bea6ad3c813771e129325a0a31f58456e25c72b5c3c35845bd16b5d",
+        "bytes": 3506925
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/uzal-dbbc82eb703d6e19a731cb0b9d028b58.json",
+        "sha256": "a49095f28e30dfb054ec0d9b1d43fcaf23eaa2e29415408c2231629e682b6727",
+        "bytes": 3124
+      },
+      "attempt": "dbbc82eb703d6e19a731cb0b9d028b58",
+      "assignment": "b466ddcdbe6c79fc1222ba02bccbbf0f",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-eber-diklah/uzal-key.png",
+        "sha256": "ef461c6170ddf2ac9761c0752ef8b1172f9388a61379630686e4f4f7362c5e5a",
+        "bytes": 3196997
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "diklah",
+      "name": "Diklah",
+      "reference": "Genesis 10:27",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
+      "dispatch": "298e508558e5b7179650cb8f1c1d04e4",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/diklah/profile_v1",
+      "profile_record_sha256": "ffb96fff7527563155ff49cbdae616d37867e421f9269054040d5e68bf7be4f7",
+      "prompt": {
+        "path": "production/portraits/prompts/diklah-v1.txt",
+        "bytes": 1209,
+        "sha256": "d887291bd55925cfc03699fa271b2c9938105821bde2de1c59afb3df3f373f49"
+      },
+      "original": {
+        "path": "production/portraits/originals/diklah.png",
+        "sha256": "d6138ed8544523b02fcc9180609a6a0b7aae949afd2f1e68b627cc607b148066",
+        "bytes": 3342777
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/diklah-5d204ef2062b68ab716ef09cef1d5bab.json",
+        "sha256": "a06ae6f4881a50b15dd7385f2a1abe7fe79ab2aa3b8a689f644d58b6fa025d5f",
+        "bytes": 3077
+      },
+      "attempt": "5d204ef2062b68ab716ef09cef1d5bab",
+      "assignment": "d29eb8da48e96074ba5593b2996cc210",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-eber-diklah/diklah-key.png",
+        "sha256": "5886634f0582efae614448c56bcda38b07b072228b0af12780aa0425092c3230",
+        "bytes": 3059270
+      }
+    }
+  ]
+}
