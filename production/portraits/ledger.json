@@ -3910,6 +3910,33 @@
         "sha256": "98e288dc16b139edff83ff1c2040c424e21836446b28ab5139c9864c962a3d57",
         "bytes": 3085
       }
+    },
+    "gether": {
+      "id": "e640c41bae6220fd7c7dc98840999c43",
+      "attempt": "18ab9e4853804913d6baf38f68b86a86",
+      "dispatch": "71db41f535a23e11fe4f97fc53f858e0",
+      "worker": "foreground",
+      "session": "ea01d611-d8fb-4331-b34f-c3de46300ebe",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T15:26:34+00:00",
+      "assigned_from": "e166ac85decfa13dade153687c2693f9fe8df290",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-uz-salah/admission.json",
+        "sha256": "66235398cb33d8e285b7b990846a6b1854e2daab501e5a115d95c4d09a37000d",
+        "bytes": 422
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/gether-v1.txt",
+        "bytes": 1243,
+        "sha256": "a4fa2698af6401daf50280dcd7ec487bea162d1dfd6d299ea24d54b87d7a8fdc"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "baaff7c2bfdd01535decdc568067a2a9458664e863a12dfc853c3939c3741900"
     }
   },
   "retired_zero_call_assignments": {
