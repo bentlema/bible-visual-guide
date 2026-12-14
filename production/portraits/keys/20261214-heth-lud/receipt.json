@@ -1,0 +1,134 @@
+{
+  "source_commit": "d45be7156781281c851c28b96540d0bd07a44e9e",
+  "members": [
+    {
+      "person_id": "heth",
+      "reference": "Genesis 10:15",
+      "original": {
+        "path": "production/portraits/originals/heth.png",
+        "sha256": "58bca2a030287684d52a2c14c2b0d658db96e3559ea707006d7a8fcf0c18646b",
+        "bytes": 3503502
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/heth-9e32458735cb5fa02690fff960d5ed46.json",
+        "sha256": "e64b16d5c1a0660f4d4ed37f4c9cecd5ea2c8b8514e1109a3fdc16e6f8a0a292",
+        "bytes": 3067
+      },
+      "key": "heth-key.png",
+      "key_sha256": "87ae8aea8bdc92097094c569d13333491ece956e8daf0bfa2573d86afa283cf8",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "elam",
+      "reference": "Genesis 10:22",
+      "original": {
+        "path": "production/portraits/originals/elam.png",
+        "sha256": "c48d8bae503546cf2103c5c4d880d3326529007f1a751c117fe606a562c6e57b",
+        "bytes": 3524653
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/elam-f292e3e318853f8ca9a3dd184f9486d1.json",
+        "sha256": "a4191af439172caeecca3862f03246ce42a0a808739b82bc3a810d0342a00040",
+        "bytes": 3053
+      },
+      "key": "elam-key.png",
+      "key_sha256": "b8145f963b1c134ab19917793908992af40f15bc1d0c8275aeab89808fa32a68",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "asshur",
+      "reference": "Genesis 10:22",
+      "original": {
+        "path": "production/portraits/originals/asshur.png",
+        "sha256": "de3ac15cac9edcfaab7430d7a14e841b04e7ba594b11219da1a15c3a49f40918",
+        "bytes": 3451277
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/asshur-35ebb1e4d57aa9359e95febe43ed99bd.json",
+        "sha256": "7dc4e67dc3097ddad7af7a4dd755ade61a76893a85bce15fdb515c9d5d0326ee",
+        "bytes": 3059
+      },
+      "key": "asshur-key.png",
+      "key_sha256": "2c6f399c4c6c621333fa5358775e27f4fe33c0944727ec7f88b461396ef164d4",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "arphaxad",
+      "reference": "Genesis 10:22",
+      "original": {
+        "path": "production/portraits/originals/arphaxad.png",
+        "sha256": "8019837db06b170c8478497fb158d79cecf29caa46de31d6174c09b4a4dca6bb",
+        "bytes": 3362742
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/arphaxad-62f2dba4e352caf96bab917f5381bdb3.json",
+        "sha256": "eef429522214854f93f2b97c4a281aaf8ad16ab5d205629271c94750a725bb49",
+        "bytes": 3109
+      },
+      "key": "arphaxad-key.png",
+      "key_sha256": "e07d26f8c94f55f50280d309d0806d6776a69504f0c538f10095e30a0b8c1b34",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "lud",
+      "reference": "Genesis 10:22",
+      "original": {
+        "path": "production/portraits/originals/lud.png",
+        "sha256": "db804b94258b2b1ff716d7a6534c2adec047fae50f06f781fd71b1fe7c835c06",
+        "bytes": 3472143
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/lud-1b16d6888f222a9cc719198747678170.json",
+        "sha256": "be466f9433e8eb73a114a4e23376c3846ad4194cbc4428a941c4862942f782df",
+        "bytes": 3084
+      },
+      "key": "lud-key.png",
+      "key_sha256": "60c166883eb1fe1d09ce11f63f74a33c82c08fe65497cf283fb843cfa3f62bb3",
+      "original_dimensions": [
+        1122,
+        1402
+      ],
+      "key_dimensions": [
+        1122,
+        1510
+      ]
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      5670,
+      1568
+    ],
+    "sha256": "ca278b12c55083ef77e16bde9dc8370d62dd82c6db2b1bfa2f4c6474bbad7182",
+    "bytes": 6052863
+  }
+}

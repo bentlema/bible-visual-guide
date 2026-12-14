@@ -1,32 +1,22 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 14 at 06:52 MST against the [Sidon save](https://github.com/bentlema/bible-visual-guide/commit/7ba08093563004905188c475a1227aa47a524391) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49301328598).
+Verified December 14 at 07:45 MST against the [Lud save](https://github.com/bentlema/bible-visual-guide/commit/d45be7156781281c851c28b96540d0bd07a44e9e) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49312125224).
 
 ## Current production and owner review
 
 Mark approved the 33 exact v1 likenesses shown in the four pinned indices at 05:29:47 MST on December 14. [Owner decisions, originals, receipt fingerprints and comparison indices](../production/portraits/keys/20261214-owner-review-33/owner-decisions.json). Recorded coverage is 85 of 387 identities. Each reviewed original was verified against its published receipt and the live ledger at `460c938a079586da93704145c35b4e7ae2b4cd07`.
 
-Raamah, Sabtecha, Sheba son of Raamah, Dedan son of Raamah and Sidon are newly saved v1 originals. All five calls have exact published originals and receipts. Their [finite admission](../production/portraits/incidents/batches/20261214-raamah-sidon/admission.json) is consumed. These five join Seba and Havilah son of Cush for seven pending owner decisions.
+Heth, Elam, Asshur, Arphaxad and Lud each have a published first portrait and receipt. All five remain pending owner review. Their [individual labeled keys, comparison sheet](../production/portraits/keys/20261214-heth-lud/README.md) and [original and receipt fingerprints](../production/portraits/keys/20261214-heth-lud/receipt.json) cover this batch.
 
-[Full-resolution labeled keys](../production/portraits/keys/20261214-seba-sidon/README.md) · [Seven-person comparison](../production/portraits/keys/20261214-seba-sidon/comparison-key.jpg) · [Independent visual review](../production/portraits/keys/20261214-seba-sidon/visual-review.md) · [Checksum index](../production/portraits/keys/20261214-seba-sidon/receipt.json).
+Twelve exact first portraits await Mark’s decision. The [earlier seven](../production/portraits/keys/20261214-seba-sidon/README.md) are Seba, Havilah son of Cush, Raamah, Sabtecha, Sheba son of Raamah, Dedan son of Raamah and Sidon.
 
-| Identity | Original SHA-256 | Published receipt |
-| --- | --- | --- |
-| [seba](../production/portraits/originals/seba.png) | `b0f7613ef83f8ed373f1087843d21d24933670dd0c38b8dc857e493e7df9d46a` | [Receipt](../production/portraits/receipts/seba-48ba124f9cfebb9c156e353aca912e0a.json) |
-| [havilah-son-of-cush](../production/portraits/originals/havilah-son-of-cush.png) | `ec332deca761a251958c86f019f8b4ca207a0c2dc7c73eea2ded102d108759ab` | [Receipt](../production/portraits/receipts/havilah-son-of-cush-315b981d65ced018de92e51825195c05.json) |
-| [raamah](../production/portraits/originals/raamah.png) | `e480f528f22c139a94eb6a71f0d51bcf4b5fd1bfa4bf57692ebb324ea168d4b6` | [Receipt](../production/portraits/receipts/raamah-e541141b7a1fb9f28bb241161e1a42e6.json) |
-| [sabtecha](../production/portraits/originals/sabtecha.png) | `9b48be97325f83eb082e5f4ba1a054578182aa3776c4cdeffe20bb37e27a9dfb` | [Receipt](../production/portraits/receipts/sabtecha-a0d8dddd9070c2bc25a30e84963083b2.json) |
-| [sheba-son-of-raamah](../production/portraits/originals/sheba-son-of-raamah.png) | `8db7a3f85e22e6e06663bca83e51f2bb206f823229afb096153f5fcb18b68b2f` | [Receipt](../production/portraits/receipts/sheba-son-of-raamah-7373fbd162fd59a42e7ae3fac8dd108a.json) |
-| [dedan-son-of-raamah](../production/portraits/originals/dedan-son-of-raamah.png) | `a8bd8024b93e4c64a9adb8df8c777b63abda6ecf689a56371503b2c5887d7e96` | [Receipt](../production/portraits/receipts/dedan-son-of-raamah-3d4d12980819dca9445e44e2948b8d09.json) |
-| [sidon](../production/portraits/originals/sidon.png) | `9e8c91451dd8e192a944a1395ccfd4823a8d399c5062f4f75c6977482adf1523` | [Receipt](../production/portraits/receipts/sidon-f4d1b4b23acc885ec7437a0133d08520.json) |
-
-The ledger contains 78 saved attempts. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
+The ledger contains 83 saved attempts. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
 
 Sabtah’s [published charge](https://github.com/bentlema/bible-visual-guide/commit/05d2bf40ef85c0458e2c910c9f224aff56efc672) precedes a receiving-process failure during CI exchange. No native call was made. Its charge stays isolated. [Exact manual recovery packet](../production/portraits/incidents/batches/20261214-sabtah-dedan-son-of-raamah/manual-recovery.md).
 
 ## Next eligible work
 
-The live selector returned **heth, elam, asshur, arphaxad, lud**. Recheck live main before claiming.
+The live selector returned **aram-son-of-shem, uz-son-of-aram, hul, gether, mash**. Recheck live main before claiming.
 
 ## Decisions and worker status
 
