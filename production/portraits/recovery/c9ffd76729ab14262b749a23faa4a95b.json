@@ -1,0 +1,15 @@
+{
+  "sha256": "0ada84cfddf4c5f80e3b8f294c8c15fa01910af8d297e7bd03496bb15da475f5",
+  "blob": "54d7dfe6eca1cb8bcd31a239f1a79adb74450e1e",
+  "bytes": 3493694,
+  "person": "sarahs-mother",
+  "execution": "/root/worker_b",
+  "charge": "5d147c5901dae065b854c52d4cbb905833793c04",
+  "dispatch": "c9ffd76729ab14262b749a23faa4a95b",
+  "outcome": "original-returned",
+  "submitted_at": "2026-12-14T20:05:26.999Z",
+  "returned_at": "2026-12-14T20:05:48.551Z",
+  "provider_usage": "unavailable",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/5d147c5901dae065b854c52d4cbb905833793c04#dispatch-c9ffd76729ab14262b749a23faa4a95b",
+  "recovery": "recovery/portrait-c9ffd76729ab14262b749a23faa4a95b"
+}
