@@ -5087,7 +5087,7 @@
       "dispatch": "bcb00cbb40b178f585b2ab08a7682f72",
       "worker": "foreground",
       "session": "6c0e609a-5c7c-4b09-aa23-aa0b03d12c59",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:15:38+00:00",
       "assigned_from": "2c3b9a2ecaa81c5d72f92e395ec00f95f9eebb6d",
       "execution_kind": "independent-portrait-batch",
@@ -5106,7 +5106,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "f5db17895f3d00d463784e573b4874ba38b29fd9d4ac694058d6f8527a24c6e0"
+      "profile_record_sha256": "f5db17895f3d00d463784e573b4874ba38b29fd9d4ac694058d6f8527a24c6e0",
+      "dispatch_head": "04b9ae27896cc42d7220dc9e2a7c5bc1bc01a2db",
+      "saved_at": "2026-12-14T18:17:30+00:00",
+      "original": {
+        "path": "production/portraits/originals/amraphel.png",
+        "sha256": "0d6f3c3d75ef61af1e4a370bf50f0a451fa666d0c2a1d0d4dccff7dae877619f",
+        "bytes": 3587900
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/amraphel-32424d88bb26d41fe211fc9d0544977b.json",
+        "sha256": "6657e4bd76a04b492fc8cc1f1f19ab491b9f5c8f36b80cc655a20ecba443a8a0",
+        "bytes": 3131
+      }
     },
     "arioch": {
       "id": "68c65fb5972c6b760ff8124531a3c0bd",
@@ -5114,7 +5132,7 @@
       "dispatch": "82fc94c37c1c05b6f07909b6226950b0",
       "worker": "foreground",
       "session": "076d3704-24f6-4566-a96f-0ca522ffe317",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:15:38+00:00",
       "assigned_from": "2c3b9a2ecaa81c5d72f92e395ec00f95f9eebb6d",
       "execution_kind": "independent-portrait-batch",
@@ -5133,7 +5151,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "bdab63ada019bccda30e020af8a28a78772b05b0d40dd01fc7af2c86c8c8c156"
+      "profile_record_sha256": "bdab63ada019bccda30e020af8a28a78772b05b0d40dd01fc7af2c86c8c8c156",
+      "dispatch_head": "04b9ae27896cc42d7220dc9e2a7c5bc1bc01a2db",
+      "saved_at": "2026-12-14T18:17:31+00:00",
+      "original": {
+        "path": "production/portraits/originals/arioch.png",
+        "sha256": "e7f37257ef1db33347345271d4cd1fe62fda1fd04980517b6b6345c1711add80",
+        "bytes": 3695137
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/arioch-f8d4fd098b62980cbc71378d125aa9a3.json",
+        "sha256": "fb79b358c0a2b98bde76acb75baf8af833bbb7fea0a04b3c0b6cc94b624ed4e5",
+        "bytes": 3124
+      }
     },
     "chedorlaomer": {
       "id": "14091127d963568049f9aa60a7578526",
@@ -5141,7 +5177,7 @@
       "dispatch": "d368e8ffbe8c9363c98991046825ef49",
       "worker": "foreground",
       "session": "7ba3b498-4666-4369-af05-de09348c67c2",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:15:38+00:00",
       "assigned_from": "2c3b9a2ecaa81c5d72f92e395ec00f95f9eebb6d",
       "execution_kind": "independent-portrait-batch",
@@ -5160,7 +5196,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "2cb7846577d22ba8e931482f315a52bc6b1f7452fc468b4ff01fda8bdd5c123f"
+      "profile_record_sha256": "2cb7846577d22ba8e931482f315a52bc6b1f7452fc468b4ff01fda8bdd5c123f",
+      "dispatch_head": "04b9ae27896cc42d7220dc9e2a7c5bc1bc01a2db",
+      "saved_at": "2026-12-14T18:17:31+00:00",
+      "original": {
+        "path": "production/portraits/originals/chedorlaomer.png",
+        "sha256": "59c5893f46beb617282caa4ef3f90917303f5d5b017b61933319e4ddeed4db63",
+        "bytes": 3766199
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/chedorlaomer-e71fff422401817183d35ffc026aa976.json",
+        "sha256": "fa72e7ba8009a2adb9266a3633d65875df2a66da3ea372a2405a6443ca99ca22",
+        "bytes": 3134
+      }
     }
   },
   "retired_zero_call_assignments": {

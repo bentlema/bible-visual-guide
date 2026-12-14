@@ -1,0 +1,49 @@
+{
+  "person_id": "amraphel",
+  "id": "83aae83da493c0e7d335d6d9d8847718",
+  "attempt": "32424d88bb26d41fe211fc9d0544977b",
+  "dispatch": "bcb00cbb40b178f585b2ab08a7682f72",
+  "worker": "foreground",
+  "session": "6c0e609a-5c7c-4b09-aa23-aa0b03d12c59",
+  "state": "saved",
+  "authorized_at": "2026-12-14T18:15:38+00:00",
+  "assigned_from": "2c3b9a2ecaa81c5d72f92e395ec00f95f9eebb6d",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-haran-shinab-1/admission.json",
+    "sha256": "8c3e3e96c33b46979e934d4ed77e63525703c47c9d811a326196550ae68570b4",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/amraphel-v1.txt",
+    "bytes": 1261,
+    "sha256": "51f85094cbff3d63fadddad7c3837837b43c842138742acc85a3260d3a77d9d1"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "f5db17895f3d00d463784e573b4874ba38b29fd9d4ac694058d6f8527a24c6e0",
+  "dispatch_head": "04b9ae27896cc42d7220dc9e2a7c5bc1bc01a2db",
+  "saved_at": "2026-12-14T18:17:30+00:00",
+  "original": {
+    "path": "production/portraits/originals/amraphel.png",
+    "sha256": "0d6f3c3d75ef61af1e4a370bf50f0a451fa666d0c2a1d0d4dccff7dae877619f",
+    "bytes": 3587900
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Amraphel. Identity in Genesis 14:1: King named in campaign of the four kings. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: short nose with a softly upturned tip. Hair: thick coarse black waves, even hairline. Complexion: deep brown with red undertones. Build: sturdy frame, thick neck. Garment: pale woven tunic beneath a brown mantle. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/04b9ae27896cc42d7220dc9e2a7c5bc1bc01a2db#dispatch-bcb00cbb40b178f585b2ab08a7682f72",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T18:16:39.097Z",
+  "returned_at": "2026-12-14T18:17:02.211Z"
+}
