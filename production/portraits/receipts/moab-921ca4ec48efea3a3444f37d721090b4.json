@@ -1,0 +1,49 @@
+{
+  "person_id": "moab",
+  "id": "e06050cb3ca13b07112f3d5fea6de41c",
+  "attempt": "921ca4ec48efea3a3444f37d721090b4",
+  "dispatch": "6adfdebd7ef69a1fa65de72b6291637d",
+  "worker": "foreground",
+  "session": "6b193db1-ce08-4dff-8a8b-485a96b391a8",
+  "state": "saved",
+  "authorized_at": "2026-12-14T19:07:24+00:00",
+  "assigned_from": "34d9f27004410eee1ba91e5687f8b179bf380688",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-shemeber-moab-3/admission.json",
+    "sha256": "772d9ac7aeac476059e2e0e3dcc4db2f29964272c5bf64c0435c3bbdf061b0f3",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/moab-v1.txt",
+    "bytes": 1259,
+    "sha256": "51af4be8cd9c4b88a4eec47d0804542929002c27cf2e0ade47751371914f3cd0"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "1c0d471328c9717fc9715abad5a2bccdd137c5ea04910028770f8fdfef2259d5",
+  "dispatch_head": "feeac06879091ba1672a8a818e1503076e4eafb2",
+  "saved_at": "2026-12-14T19:09:00+00:00",
+  "original": {
+    "path": "production/portraits/originals/moab.png",
+    "sha256": "1bba8f09f4a88e44cb4e94dc038952743223fc121e846e9ba54bbf23823d1b14",
+    "bytes": 3731324
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1142,
+    "height": 1378
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Moab. Identity in Genesis 19:37: Son of Lot's firstborn daughter. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad cheek plane, rounded jaw corners. Eyes: rounded dark eyes, high outer brow. Nose: low bridge, broad nostrils. Hair: dense dark coils, rounded hairline. Complexion: olive with a golden undertone. Build: compact torso, broad shoulders. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a slight lift at the outer corner of each eye. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/feeac06879091ba1672a8a818e1503076e4eafb2#dispatch-6adfdebd7ef69a1fa65de72b6291637d",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T19:08:12.647Z",
+  "returned_at": "2026-12-14T19:08:34.644Z"
+}

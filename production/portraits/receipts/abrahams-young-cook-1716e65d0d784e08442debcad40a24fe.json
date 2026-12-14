@@ -1,0 +1,49 @@
+{
+  "person_id": "abrahams-young-cook",
+  "id": "27142aa3937d8a3ff4803fbc87c65ec1",
+  "attempt": "1716e65d0d784e08442debcad40a24fe",
+  "dispatch": "236a4b954d232f4c5aae8c6bcd8f835c",
+  "worker": "foreground",
+  "session": "53b83e16-e923-4ee6-b3c2-0196f7c12459",
+  "state": "saved",
+  "authorized_at": "2026-12-14T19:07:24+00:00",
+  "assigned_from": "34d9f27004410eee1ba91e5687f8b179bf380688",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-shemeber-moab-2/admission.json",
+    "sha256": "13e6bad76f1407a1c00b8ac23d8344a35b3d67a1e8080ce850bc8b74626efc15",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/abrahams-young-cook-v1.txt",
+    "bytes": 1254,
+    "sha256": "7ef891bb712e9c8b91706d321dc69b903f748b07509af6125f791d4816ce12cb"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "734e5a9a9a6076096c7babac7350a3913a7c581913fb6be77b6d50d344ecce36",
+  "dispatch_head": "feeac06879091ba1672a8a818e1503076e4eafb2",
+  "saved_at": "2026-12-14T19:09:00+00:00",
+  "original": {
+    "path": "production/portraits/originals/abrahams-young-cook.png",
+    "sha256": "7b8a91284ca1340f2230ab9b6bc665b9c3cab4e0c0fdadef9a240fd7cfa75f22",
+    "bytes": 3575084
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Abraham's young servant. Identity in Genesis 18:7: Young man given a calf to prepare by Abraham. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: long oval, gently rounded chin. Eyes: rounded dark eyes, high outer brow. Nose: high bridge, blunt tip. Hair: dense dark coils, rounded hairline. Complexion: umber with a neutral undertone. Build: slight frame, straight shoulders. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/feeac06879091ba1672a8a818e1503076e4eafb2#dispatch-236a4b954d232f4c5aae8c6bcd8f835c",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T19:08:09.011Z",
+  "returned_at": "2026-12-14T19:08:27.481Z"
+}

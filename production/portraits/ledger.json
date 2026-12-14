@@ -5627,7 +5627,7 @@
       "dispatch": "98a590b787c40c1caaba59e122fb60ba",
       "worker": "foreground",
       "session": "fb30616d-4f6c-4b44-bc10-93bf68ae3504",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T19:07:24+00:00",
       "assigned_from": "34d9f27004410eee1ba91e5687f8b179bf380688",
       "execution_kind": "independent-portrait-batch",
@@ -5646,7 +5646,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "5a3836adf2bcf15431d765d5a79228c2cc9f664db8e08a896314b357d476dec3"
+      "profile_record_sha256": "5a3836adf2bcf15431d765d5a79228c2cc9f664db8e08a896314b357d476dec3",
+      "dispatch_head": "feeac06879091ba1672a8a818e1503076e4eafb2",
+      "saved_at": "2026-12-14T19:09:00+00:00",
+      "original": {
+        "path": "production/portraits/originals/eliezer.png",
+        "sha256": "58e691a7b0c471a9bfb5999c17c4b51f79a3015ca8f4d5b16242f827c6432321",
+        "bytes": 3376302
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1119,
+        "height": 1406
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/eliezer-593077460c2adb973e35aa088605afa6.json",
+        "sha256": "b3a815a6431bbe27f4a0c706e6bfa23d430e70c804102ea2ff4ecd398504a66c",
+        "bytes": 3097
+      }
     },
     "abrahams-young-cook": {
       "id": "27142aa3937d8a3ff4803fbc87c65ec1",
@@ -5654,7 +5672,7 @@
       "dispatch": "236a4b954d232f4c5aae8c6bcd8f835c",
       "worker": "foreground",
       "session": "53b83e16-e923-4ee6-b3c2-0196f7c12459",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T19:07:24+00:00",
       "assigned_from": "34d9f27004410eee1ba91e5687f8b179bf380688",
       "execution_kind": "independent-portrait-batch",
@@ -5673,7 +5691,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "734e5a9a9a6076096c7babac7350a3913a7c581913fb6be77b6d50d344ecce36"
+      "profile_record_sha256": "734e5a9a9a6076096c7babac7350a3913a7c581913fb6be77b6d50d344ecce36",
+      "dispatch_head": "feeac06879091ba1672a8a818e1503076e4eafb2",
+      "saved_at": "2026-12-14T19:09:00+00:00",
+      "original": {
+        "path": "production/portraits/originals/abrahams-young-cook.png",
+        "sha256": "7b8a91284ca1340f2230ab9b6bc665b9c3cab4e0c0fdadef9a240fd7cfa75f22",
+        "bytes": 3575084
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/abrahams-young-cook-1716e65d0d784e08442debcad40a24fe.json",
+        "sha256": "9fe694327050046725c858782a326939efba8930e76977c965c77a719e5b682d",
+        "bytes": 3158
+      }
     },
     "moab": {
       "id": "e06050cb3ca13b07112f3d5fea6de41c",
@@ -5681,7 +5717,7 @@
       "dispatch": "6adfdebd7ef69a1fa65de72b6291637d",
       "worker": "foreground",
       "session": "6b193db1-ce08-4dff-8a8b-485a96b391a8",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T19:07:24+00:00",
       "assigned_from": "34d9f27004410eee1ba91e5687f8b179bf380688",
       "execution_kind": "independent-portrait-batch",
@@ -5700,7 +5736,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "1c0d471328c9717fc9715abad5a2bccdd137c5ea04910028770f8fdfef2259d5"
+      "profile_record_sha256": "1c0d471328c9717fc9715abad5a2bccdd137c5ea04910028770f8fdfef2259d5",
+      "dispatch_head": "feeac06879091ba1672a8a818e1503076e4eafb2",
+      "saved_at": "2026-12-14T19:09:00+00:00",
+      "original": {
+        "path": "production/portraits/originals/moab.png",
+        "sha256": "1bba8f09f4a88e44cb4e94dc038952743223fc121e846e9ba54bbf23823d1b14",
+        "bytes": 3731324
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1142,
+        "height": 1378
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/moab-921ca4ec48efea3a3444f37d721090b4.json",
+        "sha256": "68226894de48ca9038ebc9ffe865aead5ac278258606414152a8a2f4d05db370",
+        "bytes": 3118
+      }
     }
   },
   "retired_zero_call_assignments": {
