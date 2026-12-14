@@ -2873,7 +2873,7 @@
       "dispatch": "f2cd398b9c72bc9d3cad33eb761b134f",
       "worker": "foreground",
       "session": "9385fe1c091245c782d348552886a69b",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T11:01:00+00:00",
       "assigned_from": "6ec9082683a2a1089ac27d881de7cea3d08efcbd",
       "execution_kind": "independent-portrait-batch",
@@ -2892,7 +2892,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "b6f75031a221c9372aeea870bdbcd9ea5bb69ab93e62d4cc09e8b8d28f509fce"
+      "profile_record_sha256": "b6f75031a221c9372aeea870bdbcd9ea5bb69ab93e62d4cc09e8b8d28f509fce",
+      "dispatch_head": "f4a9fa37d3aa9320dcccaf8b6b440310d2e3f849",
+      "saved_at": "2026-12-14T11:05:35+00:00",
+      "original": {
+        "path": "production/portraits/originals/ashkenaz.png",
+        "sha256": "5e4557a5edc6f23d48c244b5b6365c7b2cad9ad53f13b427780994a7ba7e7b5a",
+        "bytes": 3628285
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/ashkenaz-34ffd75e47636253f80390b1582ad99e.json",
+        "sha256": "8dfc933c35e2a3069c7ca8d5fd726f4b78338a45770c92dcf5213b37fab0c496",
+        "bytes": 3106
+      }
     }
   },
   "retired_zero_call_assignments": {
