@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-heth-lud/source.json",
+    "bytes": 1890,
+    "sha256": "f7752f41d7d95b74d6ec757ba7c2721a4b13df97d85163c4bac730ea9d0a23e9"
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-heth-lud/review.json",
+    "bytes": 495,
+    "sha256": "276dbbbafcf228200f0d764c99f8dcec1117564bbbefa935687d8334cefa7dd0"
+  }
+}
