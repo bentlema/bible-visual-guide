@@ -1565,7 +1565,7 @@
       "dispatch": "7de893a1a54dc8658c1d27b723360d19",
       "worker": "foreground",
       "session": "a54daea1-710c-4855-b77a-15ae7d08ebf8",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T02:06:07+00:00",
       "assigned_from": "10f62eed778ff64550ae3ce53a515c4d2b6ddcf7",
       "execution_kind": "jacob-household-trial",
@@ -1584,7 +1584,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "9ab1cedcca0d6d946a5ae6364216dd9d366c39d306910463b496109cfa881ecb"
+      "profile_record_sha256": "9ab1cedcca0d6d946a5ae6364216dd9d366c39d306910463b496109cfa881ecb",
+      "dispatch_head": "57ede38138ed152070a00bd6f54b605b1b7bff97",
+      "saved_at": "2026-12-14T02:09:39+00:00",
+      "original": {
+        "path": "production/portraits/originals/zilpah.png",
+        "sha256": "84946cf9d42dd60baace0e7a982b0f756bc0f597f7ab964673c49c45b2d0ecdb",
+        "bytes": 3761508
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/zilpah-0b8ecda7994d3cda8e6dbef7e8d13940.json",
+        "sha256": "9f1775c1505ddcbeba7e98c7bae495132024b84654c9b15c767e9868bd037f7d",
+        "bytes": 3008
+      }
     }
   },
   "retired_zero_call_assignments": {

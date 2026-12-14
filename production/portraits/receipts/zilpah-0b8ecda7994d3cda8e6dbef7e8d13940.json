@@ -1,0 +1,49 @@
+{
+  "person_id": "zilpah",
+  "id": "c65481de5900c9861fdb802ec8c37bf7",
+  "attempt": "0b8ecda7994d3cda8e6dbef7e8d13940",
+  "dispatch": "7de893a1a54dc8658c1d27b723360d19",
+  "worker": "foreground",
+  "session": "a54daea1-710c-4855-b77a-15ae7d08ebf8",
+  "state": "saved",
+  "authorized_at": "2026-12-14T02:06:07+00:00",
+  "assigned_from": "10f62eed778ff64550ae3ce53a515c4d2b6ddcf7",
+  "execution_kind": "jacob-household-trial",
+  "admission": {
+    "path": "production/portraits/incidents/jacob-trial-admission.json",
+    "sha256": "f4a209582d3841275cdc7c1842597d1eef43fdb3cbb5f078c463a41bb6938c1a",
+    "bytes": 414
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/zilpah-v1.txt",
+    "bytes": 1225,
+    "sha256": "fca468c7a8f01579187c34722e6444daa5e561de59b5f132a718f8f32f60481d"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "9ab1cedcca0d6d946a5ae6364216dd9d366c39d306910463b496109cfa881ecb",
+  "dispatch_head": "57ede38138ed152070a00bd6f54b605b1b7bff97",
+  "saved_at": "2026-12-14T02:09:39+00:00",
+  "original": {
+    "path": "production/portraits/originals/zilpah.png",
+    "sha256": "84946cf9d42dd60baace0e7a982b0f756bc0f597f7ab964673c49c45b2d0ecdb",
+    "bytes": 3761508
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Zilpah. Identity in Genesis 29:24: Handmaid given to Leah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: rectangular face, low cheekbones. Eyes: deep-set dark brown eyes beneath straight brows. Nose: gently convex bridge, narrow tip. Hair: deep brown straight hair, angled hairline. Complexion: warm deep brown. Build: sturdy frame, thick neck. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7685253867",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T02:09:03.846Z",
+  "returned_at": "2026-12-14T02:09:26.871Z"
+}
