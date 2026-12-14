@@ -6160,6 +6160,87 @@
         "sha256": "4160cdcc7fd29ded715595de160c4e1b72107c1baf361ae1e00982b8668724d7",
         "bytes": 3119
       }
+    },
+    "aram-son-of-kemuel": {
+      "id": "59667258cb8bff6107c0eea184940ce2",
+      "attempt": "f49e1b675e335263661c864c1461badb",
+      "dispatch": "7c696e071a49ebbf7540f8497f7d7cfa",
+      "worker": "foreground",
+      "session": "5c22a396a2c85bf6085eb698d657d098",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T21:03:48+00:00",
+      "assigned_from": "0393327b93d18e9a23349fc437d13efcaf45bfbd",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-aram-gaham-a/admission.json",
+        "sha256": "dfc79513f22f97778f3fd5fadab8a2b3f04c4fba7fe2ad7b0233163ce36b5dd7",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/aram-son-of-kemuel-v1.txt",
+        "bytes": 1236,
+        "sha256": "7dc34e97f6d38f2106e999968eabd3f7e7d904fc7dc90ba4ea8755cd9ea294ce"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "d6b15cc42d37394b63047d554e5c17496ff2040d031c16538370d2533eb4ecc8"
+    },
+    "chesed": {
+      "id": "6bbc2fa4317040f743568432b19d3589",
+      "attempt": "d206e169e915fb8ae16f1f52c708af8f",
+      "dispatch": "5c286ce60c0cca018e3ba672d719fc4d",
+      "worker": "foreground",
+      "session": "256c8f31aa52e14273e2881faabf1f04",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T21:03:48+00:00",
+      "assigned_from": "0393327b93d18e9a23349fc437d13efcaf45bfbd",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-aram-gaham-b/admission.json",
+        "sha256": "27f38f79e18197d44836c7d4ce71ae42c4f2adf6f63b8278f47ca9bde4336889",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/chesed-v1.txt",
+        "bytes": 1228,
+        "sha256": "f07b7e59101e73298804ca9283317772cae3057d2dcea061e3e88e77254c3215"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "24eff7d39b655b15df7a4527f3a29e7dfcd707ffcb9b2bcb4378323131471343"
+    },
+    "hazo": {
+      "id": "45ff6d96f0f819d9802e996fded55f0e",
+      "attempt": "62d4a9fab2c2a0319b4bceff4a507fad",
+      "dispatch": "f89db1fa4eea3ec3de88245323c639c8",
+      "worker": "foreground",
+      "session": "3e9a683253f3b3271feeef437881795a",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T21:03:48+00:00",
+      "assigned_from": "0393327b93d18e9a23349fc437d13efcaf45bfbd",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-aram-gaham-c/admission.json",
+        "sha256": "bacba153745395a3edfba12c4b97d00bf3686cdb387c26f99a0102fa976b40bc",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hazo-v1.txt",
+        "bytes": 1220,
+        "sha256": "f983381d807982ec3a31dae92659b3d8be4cad730ecb491b69d930a4be68e8a5"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "7903c87c76b209d61f257808f7e2e30cbae3472972dd4976b78e70282cea6ccb"
     }
   },
   "retired_zero_call_assignments": {
