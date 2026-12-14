@@ -47,6 +47,7 @@ class PublicationExercise(unittest.TestCase):
         self.base = self.commit(self.baseline)
         git(self.directory, "update-ref", REF, self.base, "0" * len(self.base))
         self.calls = []
+        self.halted = False
 
     def commit(self, state, parent=None):
         blob = git(self.directory, "hash-object", "-w", "--stdin",
@@ -63,6 +64,8 @@ class PublicationExercise(unittest.TestCase):
         assignments = rows["assignments"]
         if person not in SLOTS[slot]:
             raise ValueError("person outside slot")
+        if self.halted and state == "dispatched":
+            raise ValueError("dispatch suspended")
         previous = assignments.get(person)
         if state == "dispatched" and previous is not None:
             raise ValueError("attempt already recorded")
@@ -86,42 +89,59 @@ class PublicationExercise(unittest.TestCase):
         self.assertNotEqual(stale.returncode, 0)
         self.assertEqual(git(self.directory, "rev-parse", REF).stdout.strip(), left)
         self.advance("second", second, "dispatched")
-        stopped = set()
         for index in range(5):
-            for slot, people in SLOTS.items():
-                if slot in stopped:
-                    continue
-                person = people[index]
+            wave = [(slot, people[index]) for slot, people in SLOTS.items()]
+            for slot, person in wave:
                 if index:
                     self.advance(slot, person, "dispatched")
                 self.calls.append(person)  # counted fake provider
-                if person == uncertain:
-                    stopped.add(slot)
-                else:
-                    self.advance(slot, person, "saved")
 
+            # Receive in reverse dispatch order. Stage known returns before
+            # publication so they can still settle after an uncertain result.
+            returned = []
+            for slot, person in reversed(wave):
+                if person == uncertain:
+                    self.halted = True
+                else:
+                    returned.append((slot, person))
+            for slot, person in returned:
+                self.advance(slot, person, "saved")
+            if self.halted:
+                break
+
+        last = next((people.index(uncertain) for people in SLOTS.values()
+                     if uncertain in people), 4)
         final = self.rows_at(REF)
-        for slot, people in SLOTS.items():
-            for index, person in enumerate(people):
-                if uncertain in people and index > people.index(uncertain):
-                    self.assertNotIn(person, final["assignments"])
-                    continue
+        expected_calls = []
+        for index in range(last + 1):
+            for slot, people in SLOTS.items():
+                person = people[index]
+                expected_calls.append(person)
                 self.assertEqual(final["assignments"].pop(person),
                                  {"fixture_slot": slot, "state": "dispatched" if person == uncertain else "saved"})
+        self.assertEqual(self.calls, expected_calls)
         self.assertEqual(final, self.baseline)
-        self.assertCountEqual(self.calls, [person for people in SLOTS.values()
-                                          for person in (people[:people.index(uncertain) + 1]
-                                                         if uncertain in people else people)])
         with self.assertRaisesRegex(ValueError, "outside slot"):
             self.advance("second", first, "dispatched")
-        with self.assertRaisesRegex(ValueError, "already recorded"):
-            self.advance("first", uncertain or first, "dispatched")
+        if uncertain:
+            before = git(self.directory, "rev-parse", REF).stdout.strip()
+            for slot, people in SLOTS.items():
+                for person in people[last + 1:]:
+                    with self.assertRaisesRegex(ValueError, "dispatch suspended"):
+                        self.advance(slot, person, "dispatched")
+            self.assertEqual(git(self.directory, "rev-parse", REF).stdout.strip(), before)
+        else:
+            with self.assertRaisesRegex(ValueError, "already recorded"):
+                self.advance("first", first, "dispatched")
 
     def test_disjoint_first_attempts(self):
         self.simulate(None)
 
     def test_uncertain_second_return(self):
         self.simulate("judah")
+
+    def test_uncertainty_before_sibling_return(self):
+        self.simulate("issachar")
 
 
 if __name__ == "__main__":
