@@ -2371,6 +2371,33 @@
         "sha256": "adca622a33e20de2701916c1dcd41aa2f87cc368a368ed6427a7e00c140b73be",
         "bytes": 3109
       }
+    },
+    "enoch-son-of-jared": {
+      "id": "fbf661532ccc8286cb9f03385d1b0a3c",
+      "attempt": "a9b743647508603573b23f663f1a9ca4",
+      "dispatch": "0c77ef97e3ffe416ba5ea895489f34c9",
+      "worker": "foreground",
+      "session": "333adbe9-6253-4a9f-a33a-f19d9a31f3ea",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T08:38:09+00:00",
+      "assigned_from": "4d94e8895096a60e100bdab5b7b83539c9458106",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-cainan-enoch/admission.json",
+        "sha256": "70896364b1262904a5bf7d03f028a335d932af442f48adc535661e45e2f569f2",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/enoch-son-of-jared-v1.txt",
+        "bytes": 1232,
+        "sha256": "9215e4c730a72b884b8e49abbff27b5ac1a0b45124008d269a88fd4e41566098"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "8572cc3a2efc57c6de1eed6e994f5de95e70ea044aa9b2f0a9f193fd1fb5352a"
     }
   },
   "retired_zero_call_assignments": {
