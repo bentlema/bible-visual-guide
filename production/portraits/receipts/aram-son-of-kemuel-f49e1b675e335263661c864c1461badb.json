@@ -1,0 +1,49 @@
+{
+  "person_id": "aram-son-of-kemuel",
+  "id": "59667258cb8bff6107c0eea184940ce2",
+  "attempt": "f49e1b675e335263661c864c1461badb",
+  "dispatch": "7c696e071a49ebbf7540f8497f7d7cfa",
+  "worker": "foreground",
+  "session": "5c22a396a2c85bf6085eb698d657d098",
+  "state": "saved",
+  "authorized_at": "2026-12-14T21:03:48+00:00",
+  "assigned_from": "0393327b93d18e9a23349fc437d13efcaf45bfbd",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-aram-gaham-a/admission.json",
+    "sha256": "dfc79513f22f97778f3fd5fadab8a2b3f04c4fba7fe2ad7b0233163ce36b5dd7",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/aram-son-of-kemuel-v1.txt",
+    "bytes": 1236,
+    "sha256": "7dc34e97f6d38f2106e999968eabd3f7e7d904fc7dc90ba4ea8755cd9ea294ce"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "d6b15cc42d37394b63047d554e5c17496ff2040d031c16538370d2533eb4ecc8",
+  "dispatch_head": "f835f7b6001baf8491ce83dd094c030bc5d4f1e1",
+  "saved_at": "2026-12-14T21:06:01+00:00",
+  "original": {
+    "path": "production/portraits/originals/aram-son-of-kemuel.png",
+    "sha256": "e2a27877fdc7c62699c07a794e634ccb807b1ad85dd306643081f9a32cd8f005",
+    "bytes": 3355067
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Aram. Identity in Genesis 22:21: Child of Kemuel. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: rectangular face, low cheekbones. Eyes: wide brown eyes, heavy inner brows. Nose: long nose with a slightly downturned tip. Hair: dense dark coils, rounded hairline. Complexion: umber with a neutral undertone. Build: compact torso, broad shoulders. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/f835f7b6001baf8491ce83dd094c030bc5d4f1e1#dispatch-7c696e071a49ebbf7540f8497f7d7cfa",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T21:04:44.727Z",
+  "returned_at": "2026-12-14T21:05:01.471Z"
+}

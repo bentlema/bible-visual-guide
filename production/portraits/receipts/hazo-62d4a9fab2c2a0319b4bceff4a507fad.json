@@ -1,0 +1,49 @@
+{
+  "person_id": "hazo",
+  "id": "45ff6d96f0f819d9802e996fded55f0e",
+  "attempt": "62d4a9fab2c2a0319b4bceff4a507fad",
+  "dispatch": "f89db1fa4eea3ec3de88245323c639c8",
+  "worker": "foreground",
+  "session": "3e9a683253f3b3271feeef437881795a",
+  "state": "saved",
+  "authorized_at": "2026-12-14T21:03:48+00:00",
+  "assigned_from": "0393327b93d18e9a23349fc437d13efcaf45bfbd",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-aram-gaham-c/admission.json",
+    "sha256": "bacba153745395a3edfba12c4b97d00bf3686cdb387c26f99a0102fa976b40bc",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/hazo-v1.txt",
+    "bytes": 1220,
+    "sha256": "f983381d807982ec3a31dae92659b3d8be4cad730ecb491b69d930a4be68e8a5"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "7903c87c76b209d61f257808f7e2e30cbae3472972dd4976b78e70282cea6ccb",
+  "dispatch_head": "f835f7b6001baf8491ce83dd094c030bc5d4f1e1",
+  "saved_at": "2026-12-14T21:06:01+00:00",
+  "original": {
+    "path": "production/portraits/originals/hazo.png",
+    "sha256": "451479f8c1da7b8c4f3b97544114c118d45e6da521387e7e8e2dd07252468f92",
+    "bytes": 3457774
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Hazo. Identity in Genesis 22:22: Son of Nahor and Milcah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: rectangular face, low cheekbones. Eyes: hooded brown eyes, level brows. Nose: short nose with a softly upturned tip. Hair: dark loose waves, low hairline. Complexion: sun-browned tan. Build: slight frame, straight shoulders. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/f835f7b6001baf8491ce83dd094c030bc5d4f1e1#dispatch-f89db1fa4eea3ec3de88245323c639c8",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T21:04:54.620Z",
+  "returned_at": "2026-12-14T21:05:15.052Z"
+}
