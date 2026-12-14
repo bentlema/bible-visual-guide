@@ -3613,6 +3613,33 @@
         "sha256": "e64b16d5c1a0660f4d4ed37f4c9cecd5ea2c8b8514e1109a3fdc16e6f8a0a292",
         "bytes": 3067
       }
+    },
+    "elam": {
+      "id": "a7ead7a99ae251bf7cff88f5d996fe29",
+      "attempt": "f292e3e318853f8ca9a3dd184f9486d1",
+      "dispatch": "6a4c2c335d44bbe303e0f61672084194",
+      "worker": "foreground",
+      "session": "298ff8ee-3960-42ef-bb3c-355dcfffaa85",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T14:11:18+00:00",
+      "assigned_from": "0f8eebf95e410a882b14bcd1fa5ee3ece15e67e7",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-heth-lud/admission.json",
+        "sha256": "315477b676bf136614dd409943e720a719c739097e7588daf52b94e375f828d9",
+        "bytes": 422
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/elam-v1.txt",
+        "bytes": 1209,
+        "sha256": "88d7222de272c0ba6edd5d121b602d321cbd57dc5fd51bfef907f6b78ab1bea7"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "e9744f5fa1c5462eca93fdf56d74c38c71f7a3ac79fe1dfbfc469cf38610770f"
     }
   },
   "retired_zero_call_assignments": {
