@@ -2783,7 +2783,7 @@
       "dispatch": "9986641f82ac87ebc0fad056267214d2",
       "worker": "foreground",
       "session": "564918bb-864d-4d89-b345-53def269f8c7",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T10:21:48+00:00",
       "assigned_from": "d6b1e10a2d5974ca5c410d27e579523791708a87",
       "execution_kind": "independent-portrait-batch",
@@ -2802,7 +2802,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "f4122608b0df139423a6600d22d149b0e949206071bf5aa2003e69bc49820128"
+      "profile_record_sha256": "f4122608b0df139423a6600d22d149b0e949206071bf5aa2003e69bc49820128",
+      "dispatch_head": "139722be68483ac02dab31b608ecdf93c5db2474",
+      "saved_at": "2026-12-14T10:25:22+00:00",
+      "original": {
+        "path": "production/portraits/originals/meshech.png",
+        "sha256": "9220b6688c859b27e76a23d16f3d0cb780228f073ba7e54ee8f6f921bfa61184",
+        "bytes": 3596192
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/meshech-95870e964f2575db2ebdaaaa650e3438.json",
+        "sha256": "5add9b0ba2bfc9e4da1d49904803fb7c673260886cd52d293b84c0cbff6295a3",
+        "bytes": 3119
+      }
     }
   },
   "retired_zero_call_assignments": {
