@@ -11,6 +11,7 @@ import argparse
 import hashlib
 import json
 import os
+import re
 from pathlib import Path
 import sys
 import tempfile
@@ -46,6 +47,37 @@ def verified_member(queue, person, manifest, assignments):
                   and row["admission"] == queue.pin(ADMISSION), "Trial identity or admission differs")
         receipt_id = row["attempt"]
         origin = {"execution_kind": row["execution_kind"], "session": row["session"]}
+    elif row.get("execution_kind") == "two-worker-trial":
+        from portrait_pair_admission import ENVELOPE, SCOPE
+        head = row["dispatch_head"]
+        q.require(re.fullmatch(r"[0-9a-f]{40}", head) and row["worker"] in ("first", "second")
+                  and re.fullmatch(r"[0-9a-f]{32}", row["attempt"]), "Invalid pair charge identity")
+        q.git(queue.root, "merge-base", "--is-ancestor", head, "HEAD")
+
+        def historical(path):
+            return json.loads(q.git(queue.root, "show", head + ":" + str(path)))
+
+        envelope = historical(ENVELOPE)
+        source_pin = envelope["source_record"]
+        review_pin = envelope["review_record"]
+        for pin in (source_pin, review_pin):
+            path = pin["path"]
+            q.require(re.fullmatch(r"production/portraits/incidents/[a-z0-9.-]+\.json", path)
+                      and queue.pin(path) == pin and q.git(queue.root, "rev-parse", head + ":" + path)
+                      == q.git(queue.root, "hash-object", "--no-filters", path), "Pair evidence differs")
+        source, review = historical(source_pin["path"]), historical(review_pin["path"])
+        charge = historical(LEDGER)["assignments"][person]
+        slot = source["slots"][row["worker"]]
+        q.require(row["admission"] == source_pin and person in slot["people"]
+                  and source["kind"] == review["scope"] == SCOPE and review["decision"] == "verified"
+                  and review["source"] == source_pin and source["session"] == row["session"]
+                  and charge["state"] == "dispatched" and charge["assigned_from"] ==
+                  q.git(queue.root, "rev-parse", head + "^")
+                  and all(row[k] == value for k, value in charge.items() if k != "state")
+                  and row["profile_record_sha256"] == entry["profile_record_sha256"], "Pair charge differs")
+        receipt_id = row["attempt"]
+        origin = {"execution_kind": row["execution_kind"], "session": row["session"],
+                  "execution": slot["execution"], "dispatch_head": head, "admission": source_pin}
     else:
         q.require(UUID.fullmatch(row["run"]), "Invalid scheduler occurrence")
         receipt_id = row["run"]
