@@ -2693,7 +2693,7 @@
       "dispatch": "f0c24f28436f98572a66f6be8ac1d7ee",
       "worker": "foreground",
       "session": "564918bb-864d-4d89-b345-53def269f8c7",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T10:07:40+00:00",
       "assigned_from": "98298e797b8cd4873c3b170a6db3bd7073f8303f",
       "execution_kind": "independent-portrait-batch",
@@ -2712,7 +2712,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "d109a5cf081205c5b420214469d1f6289d378587a97d94abe3b12ce079d70d36"
+      "profile_record_sha256": "d109a5cf081205c5b420214469d1f6289d378587a97d94abe3b12ce079d70d36",
+      "dispatch_head": "75f67efd8857ca391a63f48622fe93e96cab96f9",
+      "saved_at": "2026-12-14T10:11:39+00:00",
+      "original": {
+        "path": "production/portraits/originals/javan.png",
+        "sha256": "adba40fe92d61d97a3129fe6c5c2ae9aa2efd770a5043963a376b8f7f34d898d",
+        "bytes": 3587763
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/javan-02e6bf8a30e64c315369256794b8f465.json",
+        "sha256": "cec4bd11a47551f34caa3db1fa63252b7c78a86b9ed6744c348efe0ff19275a1",
+        "bytes": 3089
+      }
     }
   },
   "retired_zero_call_assignments": {
