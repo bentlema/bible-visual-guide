@@ -4,6 +4,12 @@
 
 <!-- issue18-runtime -->
 
+## December 13 · Jacob household trial in the foreground Coordinator
+At 19:03 Boise, implementation from [PR #25](https://github.com/bentlema/bible-visual-guide/pull/25) is on main at `112a2724cc3e03dd0f37737446e405c9084c906f`. [Independent production and receiving-source review](https://github.com/bentlema/bible-visual-guide/pull/25#pullrequestreview-6323779563) and [PR validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49195376843) passed. The 373-person manifest validates. The ledger before trial has 34 saved, one spent and Tubalcain dispatched. Zilpah, Reuben and Simeon have no prior assignments. Bilhah is complete.
+
+Only the still-running claimant identified in [the observation](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7685077293) may use [this admission](../production/portraits/incidents/jacob-trial-admission.json) before its expiry, after exact push CI. It will charge and save each first attempt before advancing. Consult the live ledger and receipts for intermediate results. A later Coordinator occurrence must reconcile the active claimant before taking action. Never adopt or repeat its dispatch. Coordinator 000003 remains hourly. A/B are held, C and Watchdog are paused and the narrative queue is disabled. Individual likeness decisions belong to Mark after the originals are reviewed.
+
+
 ## December 13 · Bilhah accepted and imported
 
 Verified 2026-12-13 17:00 MST. Mark wrote “Approve this Bilhah portrait” on the draft PR that identified the exact PNG. The [owner decision](https://github.com/bentlema/bible-visual-guide/pull/24#issuecomment-7682970505) and [independent pixel and provenance review](https://github.com/bentlema/bible-visual-guide/pull/24#issuecomment-7682414401) are recorded in [the import evidence](../production/portraits/reviews/bilhah-foreground-import.json). The guarded importer ran against published decision commit `2837cf0311870bcab0a42938086045f3da6abc30`. Its Git push lacked a local write credential. After confirming the remote still pointed to the expected parent, the Coordinator published the importer's identical Git tree through an authenticated, expected-head update. [Production commit](https://github.com/bentlema/bible-visual-guide/commit/ffb9cce19c59db942592835819d852448b564d61) · [Push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49181896848).

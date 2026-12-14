@@ -1,0 +1,11 @@
+{
+  "scope": "one-worker-three-first-portraits",
+  "decision": "verified",
+  "reviewer": "Independent coordinator-session production reviewer (/root/reviewer)",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/pull/25#pullrequestreview-6323779563",
+  "source": {
+    "path": "production/portraits/incidents/jacob-trial-admission.source.json",
+    "bytes": 1640,
+    "sha256": "6c60a8f8bdef0f3ea86dc602a8d12f1a2fdc4a5c0b2cf2cdd4bee1544e90ba83"
+  }
+}
