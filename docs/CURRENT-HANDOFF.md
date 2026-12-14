@@ -57,6 +57,8 @@ PR #31 supersedes the overlapping publication design in draft PR #26. PR #22's W
 
 ## Artistic continuity and durable history
 
+December 14, 2026 · [Eden composition studies and anatomy decision](../art-direction/future-scenes/genesis-02-eden.md). Mark prefers natural anatomy for Adam and Eve and accepts visible navels. No correction is needed. These studies remain outside the production queue.
+
 On December 14, 2026, Mark set aside [David and Bathsheba at dusk](../art-direction/future-scenes/2-samuel-11.md) for review when the guide reaches **2 Samuel 11:2–3**. Revisit the saved original with him, preserving Bathsheba’s form, color and lighting. This concept remains outside the active queue.
 
 Preserve immutable KJV PCE `source/data/TEXT-PCE.txt`, SHA-256 `ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5`, the approved richer watercolor/engraved-pen style, natural anatomy, visibly distinct identities and realistic age stages. Distinguish Scripture from artistic choices. Keep exact prompts, profile versions, originals, checksums and review histories. Only Mark approves likenesses.
