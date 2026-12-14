@@ -9,7 +9,8 @@ from pathlib import Path
 from jacob_trial import (BATCH_DEPENDENCIES, BATCH_SCOPE, FirstPortraitBatch, admission_records,
                          assigned_identities, review_scope)
 from portrait_queue import BASE, LEDGER, MANIFEST, PortraitQueue, q, verify_decodable_original
-from portrait_sibling_guard import blob, canonical, git, ledger, unique_keys, verify_transition
+from portrait_sibling_guard import blob, canonical, git, ledger, unique_keys, verify_group
+import portrait_wave as wave
 
 CHARGE = "Charge one foreground attempt for "
 SAVE = "Preserve exact foreground original for "
@@ -86,22 +87,42 @@ def validate(root, before, head):
     q.require(all(re.fullmatch("[a-f0-9]{40}", ref) for ref in (before, head))
               and q.git(root, "rev-parse", "HEAD") == head, "Expected checked out push head")
     subject = q.git(root, "log", "-1", "--format=%s", head)
-    match = re.fullmatch(f"({CHARGE}|{SAVE})([a-z0-9-]+)", subject)
+    match = re.fullmatch(f"({CHARGE}|{SAVE}|{wave.CHARGE}|{wave.SAVE})([a-z0-9-]+(?: [a-z0-9-]+)*)", subject)
     q.require(match, "Unexpected portrait transaction subject")
-    action, person = match.groups()
+    action, names = match.groups()
+    targets = names.split()
+    parallel = action in (wave.CHARGE, wave.SAVE)
+    q.require(len(set(targets)) == len(targets) and (parallel or len(targets) == 1), "Invalid target count")
     queue = PortraitQueue(root, publication=lambda *_: head)
     with queue.transition() as (current, people, _):
-        row = current["assignments"][person]
-        # Also denies unrelated files, non-regular modes, edits to historical
-        # charges and changes to any other identity, including JSON type changes.
-        verify_transition(root, before, head, person, row)
-        names = git(root, "ls-tree", "-r", "--name-only", "-z", before, str(BASE / "originals")).split(b"\0")
-        q.require(not any(p.startswith(f"{BASE}/originals/{person}.".encode()) for p in names),
-                  "An original already existed")
-        if action == CHARGE:
-            check_charge(queue, before, ledger(root, before)["assignments"], person, row, people[person])
-        else:
-            check_save(queue, before, head, person, row)
+        changes = {name: current["assignments"][name] for name in targets}
+        verify_group(root, before, head, changes)
+        old = ledger(root, before)["assignments"]
+        existing = git(root, "ls-tree", "-r", "--name-only", "-z", before, str(BASE / "originals")).split(b"\0")
+        if parallel:
+            roster = wave.load_slot(queue, Path(changes[targets[0]]["admission"]["path"]))["parallel"]
+            if action == wave.CHARGE:
+                q.require(wave.plan(queue, roster, old) == targets, "Unexpected wave order")
+            for name, row in changes.items():
+                slot = next(s for s in roster if name in s["people"])
+                q.require(row["session"] == slot["session"]
+                          and Path(row["admission"]["path"]).parent.name == slot["batch_id"],
+                          "Wrong wave assignment")
+            for key in ("id", "attempt", "dispatch"):
+                q.require(len({r[key] for r in changes.values()}) == len(targets), "Repeated wave identifier")
+        if action == wave.SAVE:
+            q.require(len({r["original"]["sha256"] for r in changes.values()}) == len(targets),
+                      "Duplicate wave original")
+        for person, row in changes.items():
+            q.require(not any(p.startswith(f"{BASE}/originals/{person}.".encode()) for p in existing),
+                      "An original already existed")
+            if action in (CHARGE, wave.CHARGE):
+                check_charge(queue, before, old, person, row, people[person])
+                if not parallel:
+                    source = admission_records(queue, Path(row["admission"]["path"]))[0]
+                    q.require("parallel" not in source, "Cannot dispatch a parallel slot as a serial charge")
+            else:
+                check_save(queue, before, head, person, row)
     print("Verified", subject, head)
 
 

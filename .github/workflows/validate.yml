@@ -18,7 +18,9 @@ jobs:
         if: >-
           github.event_name == 'push' && github.ref == 'refs/heads/main' &&
           (startsWith(github.event.head_commit.message, 'Charge one foreground attempt for ') ||
-           startsWith(github.event.head_commit.message, 'Preserve exact foreground original for '))
+           startsWith(github.event.head_commit.message, 'Preserve exact foreground original for ') ||
+           startsWith(github.event.head_commit.message, 'Charge portrait wave ') ||
+           startsWith(github.event.head_commit.message, 'Save portrait wave '))
         run: echo 'portrait=yes' >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         if: steps.mode.outputs.portrait == 'yes'
@@ -52,6 +54,7 @@ jobs:
           python3 scripts/validate_portrait_push.py "$BEFORE" "$GITHUB_SHA"
           python3 -m unittest discover -s tests -p 'test_jacob_trial.py' -v
           python3 -m unittest discover -s tests -p 'test_validate_portrait_push.py' -v
+          python3 -m unittest discover -s tests -p 'test_portrait_wave.py' -v
       - name: Test queue transitions and recovery
         if: steps.mode.outputs.portrait != 'yes'
         run: python3 -m unittest discover -s tests -v

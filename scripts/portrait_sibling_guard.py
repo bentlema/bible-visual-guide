@@ -47,11 +47,28 @@ def ledger(root, head):
 
 
 def verify_transition(root, base, head, person, row):
-    require(re.fullmatch("[a-z0-9-]+", person), "Invalid identity")
+    return verify_group(root, base, head, {person: row})
+
+
+def verify_group(root, base, head, changes):
+    require(1 <= len(changes) <= 3, "Unexpected group size")
     require(git(root, "show", "-s", "--format=%P", head).decode().split() == [base], "Unexpected parent")
     previous = ledger(root, base)
-    before = previous["assignments"].get(person)
     expected_changes = {("M", LEDGER)}
+    for person, row in changes.items():
+        verify_row(root, base, head, previous, expected_changes, person, row)
+        previous["assignments"][person] = row
+    parts = git(root, "diff-tree", "--no-commit-id", "--no-renames", "--name-status",
+                "-r", "-z", base, head).decode().split("\0")[:-1]
+    require(set(zip(parts[::2], parts[1::2])) == expected_changes, "Unexpected changed paths")
+    current = ledger(root, head)
+    require(canonical(current) == canonical(previous), "Unexpected ledger mutation")
+    return current
+
+
+def verify_row(root, base, head, previous, expected_changes, person, row):
+    require(re.fullmatch("[a-z0-9-]+", person), "Invalid identity")
+    before = previous["assignments"].get(person)
     if before is None:
         require(row["state"] == "dispatched" and row["assigned_from"] == base, "Invalid sibling charge")
     else:
@@ -69,13 +86,6 @@ def verify_transition(root, base, head, person, row):
             require(type(pin["bytes"]) is int and len(data) == pin["bytes"]
                     and hashlib.sha256(data).hexdigest() == pin["sha256"], "Saved artifact differs")
             expected_changes.add(("A", pin["path"]))
-    parts = git(root, "diff-tree", "--no-commit-id", "--no-renames", "--name-status",
-                "-r", "-z", base, head).decode().split("\0")[:-1]
-    require(set(zip(parts[::2], parts[1::2])) == expected_changes, "Unexpected changed paths")
-    current = ledger(root, head)
-    previous["assignments"][person] = row
-    require(canonical(current) == canonical(previous), "Unexpected ledger mutation")
-    return current
 
 
 def verify_sibling_history(root, charge_head, live_head, target, target_row, sibling_ids, journal):
