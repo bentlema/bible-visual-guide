@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-hazarmaveth-diklah/source.json",
+    "bytes": 1908,
+    "sha256": "20d14d0b657f030b63e707347809f0bdd7dea12cc2f9517834b12bf0ab0d4057"
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-hazarmaveth-diklah/review.json",
+    "bytes": 515,
+    "sha256": "f371bd9497dda522102614309113adfda081251724bf045750b911f9c2dbc26e"
+  }
+}
