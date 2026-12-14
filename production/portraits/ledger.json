@@ -1793,7 +1793,7 @@
       "dispatch": "a3f64f538a736ba3e73dcb7ebaf18db8",
       "worker": "foreground",
       "session": "b59d2d9e-fe2b-4722-9886-1c803934fc36",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T06:05:42+00:00",
       "assigned_from": "c1f09e6311d62f574768dd3237dbcfe601f4d268",
       "execution_kind": "independent-portrait-batch",
@@ -1812,7 +1812,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "65789f701a5922ddc092d23a497bdaabc4e33b5c6f1c745849a9904013647012"
+      "profile_record_sha256": "65789f701a5922ddc092d23a497bdaabc4e33b5c6f1c745849a9904013647012",
+      "dispatch_head": "31c7363f26fd5e055af2aeb71aef6f5ce023d23a",
+      "saved_at": "2026-12-14T06:09:06+00:00",
+      "original": {
+        "path": "production/portraits/originals/judah.png",
+        "sha256": "c38699c57dcb5a19b3edee835890e694cc1fd1fddf1ce605833dd5ad9b3b2ccb",
+        "bytes": 3524414
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/judah-8d6464f204059081cb7db0b4365174ea.json",
+        "sha256": "05b764595971ca551ed33f5c0c038d3b3c6781dd5cd7cd561f4b69c607dbb2a7",
+        "bytes": 3058
+      }
     }
   },
   "retired_zero_call_assignments": {
