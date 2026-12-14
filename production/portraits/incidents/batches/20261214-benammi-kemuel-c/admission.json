@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-c/source.json",
+    "bytes": 4336,
+    "sha256": "00b5053ec49236a5b8c3a2b980be427e513d80f9e3eee7d8fc1ab6fa76816c77"
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-c/review.json",
+    "bytes": 704,
+    "sha256": "9df9ac4489f99e1dd0cf324376b6ff3c74088ab7969bf9bced8291a367090886"
+  }
+}

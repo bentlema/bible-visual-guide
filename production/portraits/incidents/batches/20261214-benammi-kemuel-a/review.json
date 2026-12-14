@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/reviewer",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-benammi-kemuel-a/review.json",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-a/source.json",
+    "bytes": 4325,
+    "sha256": "9c5fe9255d67876f9ae3fc275786d9b6b5fb36378cab7472de5338bbbfe4c0c2"
+  },
+  "findings": "Verified current ledger and manifest, exact implementation fingerprints, nine unused ordered identities, distinct worker sessions and claimant hashes, staging path digests, per-worker cap of three, holds and expiry."
+}
