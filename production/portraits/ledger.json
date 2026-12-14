@@ -5350,6 +5350,87 @@
         "sha256": "d0bdb52ae9007280c82a22fed9d03a12de8e7f245588fe69aae775c4775c066a",
         "bytes": 3110
       }
+    },
+    "shemeber": {
+      "id": "8e546a903f85816e07ae8fbe08bfdea7",
+      "attempt": "5f4d0f51b3b8bb9af3c6e5d5c7e46f17",
+      "dispatch": "f37e16c08cc48a19287eac7dbba69508",
+      "worker": "foreground",
+      "session": "fb30616d-4f6c-4b44-bc10-93bf68ae3504",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T19:02:05+00:00",
+      "assigned_from": "ce7e62e4c8de507b1b20926268ca62edcb615bd5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shemeber-moab-1/admission.json",
+        "sha256": "27f690134a639698ddd6af5457297ce5b014b411bff518f76d282ffed9c4a371",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/shemeber-v1.txt",
+        "bytes": 1231,
+        "sha256": "5fac3742d264c74255baa285df647102de4830ed0ddbc762011c68143ca96db5"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "c665c0d64a6197bb7ff79d7b3c2fbf7db2d2a14b1c3b3ec0ed240123df667169"
+    },
+    "king-of-bela": {
+      "id": "a74e130c922f7bfce69c8631ee207a4a",
+      "attempt": "a59c2e6463cdb499274b93b2b48496ab",
+      "dispatch": "e3191802e25228c442e58f101f4f8d22",
+      "worker": "foreground",
+      "session": "53b83e16-e923-4ee6-b3c2-0196f7c12459",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T19:02:05+00:00",
+      "assigned_from": "ce7e62e4c8de507b1b20926268ca62edcb615bd5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shemeber-moab-2/admission.json",
+        "sha256": "13e6bad76f1407a1c00b8ac23d8344a35b3d67a1e8080ce850bc8b74626efc15",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/king-of-bela-v1.txt",
+        "bytes": 1242,
+        "sha256": "1857df45f92a03df8e6641f38a52d3a370fb34102678ef8c955cee0540906be6"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "078a1e00928066e746900616b04ccc25e4aba4f5600f3cec7b1fd8deaccddb40"
+    },
+    "escapee-to-abram": {
+      "id": "c02f0f4f4b81cf239821969a4034664e",
+      "attempt": "0181ffc9a866244210d8e5bd4cc8a673",
+      "dispatch": "3fa07f5e5fed729f6e69340233b4bc1a",
+      "worker": "foreground",
+      "session": "6b193db1-ce08-4dff-8a8b-485a96b391a8",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T19:02:05+00:00",
+      "assigned_from": "ce7e62e4c8de507b1b20926268ca62edcb615bd5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shemeber-moab-3/admission.json",
+        "sha256": "772d9ac7aeac476059e2e0e3dcc4db2f29964272c5bf64c0435c3bbdf061b0f3",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/escapee-to-abram-v1.txt",
+        "bytes": 1232,
+        "sha256": "b6a84b66b1908f18cafcdd0cfe187b987b6d7aab74ad5e91c0816f45e3c5f22a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "6a1694ecfd52ac661c7e82d9ea2d09878bc52977faa94be9958f692ef17fb942"
     }
   },
   "retired_zero_call_assignments": {
