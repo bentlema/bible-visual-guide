@@ -3143,7 +3143,7 @@
       "dispatch": "266f0c6cfcf818e576c54bab771399ba",
       "worker": "foreground",
       "session": "d9f4aeab-231d-481c-86f6-ee3ea2c03090",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T11:50:30+00:00",
       "assigned_from": "0933dacb6b5caea1b1887e4546bb46b7fca97a23",
       "execution_kind": "independent-portrait-batch",
@@ -3162,7 +3162,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "cc72510e6e035a77857112ee386ce41632204f31ac86db9f9ae1dd0d269e949c"
+      "profile_record_sha256": "cc72510e6e035a77857112ee386ce41632204f31ac86db9f9ae1dd0d269e949c",
+      "dispatch_head": "6e238b9acaca61c79d3f4ed230058d92b6ff64fb",
+      "saved_at": "2026-12-14T11:54:15+00:00",
+      "original": {
+        "path": "production/portraits/originals/mizraim.png",
+        "sha256": "001aaaac88152282101af8d87f4eb828ebc5a05e324f2a97ebf808560bcae680",
+        "bytes": 3481273
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/mizraim-8a52e43428644b2b0c972562a65d1542.json",
+        "sha256": "547a8884af75c9ff03406146a7ddf05a1fce6d332da9c2b699eb220dac5e8c2d",
+        "bytes": 3100
+      }
     }
   },
   "retired_zero_call_assignments": {
