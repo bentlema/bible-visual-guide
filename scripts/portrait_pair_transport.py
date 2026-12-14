@@ -109,6 +109,15 @@ def take(directory, key, session, slot):
         raise ValueError("Wrong or expired claimant request")
     root = directory.parent.parent
     with gate(root):
+        # The process can die after spending the global release but before
+        # recording local consumption. Fence both slots until reconciliation.
+        for marker in root.glob("release-*"):
+            dispatch = marker.name.removeprefix("release-")
+            records = list(root.glob(f"*/{dispatch}/consumed"))
+            if len(records) != 1 or records[0].read_bytes() != marker.read_bytes():
+                if not (root / "halted").exists():
+                    write_once(root / "halted", b"incomplete foreground release")
+                raise ValueError("Dispatch is suspended pending release reconciliation")
         unresolved = any(not (deadline.parent / "receipt").exists() and expired(deadline.read_text())
                          for deadline in root.glob("*/*/deadline"))
         if unresolved and not (root / "halted").exists():

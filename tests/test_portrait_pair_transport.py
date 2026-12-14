@@ -107,3 +107,21 @@ class MailboxTests(unittest.TestCase):
         second = self.futures["second"]
         with self.assertRaisesRegex(ValueError, "suspended"):
             t.take(second.directory, self.keys["second"], "fixture", "second")
+
+    def test_interrupted_release_fences_sibling_before_deadline(self):
+        first = self.futures["first"]
+        write_once = t.write_once
+
+        def interrupted_write(path, data):
+            if path == first.directory / "consumed":
+                raise InterruptedError("writer stopped")
+            write_once(path, data)
+
+        with patch.object(t, "write_once", side_effect=interrupted_write):
+            with self.assertRaises(InterruptedError):
+                t.take(first.directory, self.keys["first"], "fixture", "first")
+        second = self.futures["second"]
+        with self.assertRaisesRegex(ValueError, "reconciliation"):
+            t.take(second.directory, self.keys["second"], "fixture", "second")
+        self.assertTrue((self.root / "halted").exists())
+        self.assertFalse((second.directory / "consumed").exists())
