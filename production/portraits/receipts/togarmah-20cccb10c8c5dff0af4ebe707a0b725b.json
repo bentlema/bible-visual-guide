@@ -1,0 +1,49 @@
+{
+  "person_id": "togarmah",
+  "id": "f7cdd41376d0649d782534205660afe5",
+  "attempt": "20cccb10c8c5dff0af4ebe707a0b725b",
+  "dispatch": "56516a0bfa0ccf974b9bcfcc4ba18c86",
+  "worker": "foreground",
+  "session": "9385fe1c091245c782d348552886a69b",
+  "state": "saved",
+  "authorized_at": "2026-12-14T11:15:43+00:00",
+  "assigned_from": "4f23b8f26ecd4920ef0f8df853315f2014900304",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-ashkenaz-tarshish/admission.json",
+    "sha256": "4fcfee209f782e99158b8a621ea7478d9b36e24389fb0a3654b46c30764e25a8",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/togarmah-v1.txt",
+    "bytes": 1241,
+    "sha256": "530f4c9c208465f7c711b4af191454e75aa800dc5a1c05a4a536b7732d655910"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "5f4286129685c94ab2900080a0371cb899ada632ae62399f6a3f6806d8e2336f",
+  "dispatch_head": "0df4d1c0cf54fcc0a38f56490598ac55adb3624a",
+  "saved_at": "2026-12-14T11:19:48+00:00",
+  "original": {
+    "path": "production/portraits/originals/togarmah.png",
+    "sha256": "ba4b6bb1141077eaef36bf5bda33f5908bf90c85a86eeeb0674de5caa30ec547",
+    "bytes": 3437949
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Togarmah. Identity in Genesis 10:3: Son of Gomer. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: long oval, gently rounded chin. Eyes: hooded brown eyes, level brows. Nose: long nose with a slightly downturned tip. Hair: black close curls, high forehead. Complexion: medium brown with copper undertones. Build: slight frame, straight shoulders. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a slight lift at the outer corner of each eye. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/0df4d1c0cf54fcc0a38f56490598ac55adb3624a#dispatch-56516a0bfa0ccf974b9bcfcc4ba18c86",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T11:19:20.114Z",
+  "returned_at": "2026-12-14T11:19:38.603Z"
+}
