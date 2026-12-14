@@ -1,6 +1,6 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 14, 2026 at 11:55 MST against [the reviewed main commit](https://github.com/bentlema/bible-visual-guide/commit/e25b007f50efb639586cf8b1ffe19dc8d1fd4a52) and [successful validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49359654101). Continue independent first portraits on the hourly Coordinator.
+Owner decisions verified December 14, 2026 at 11:55 MST against [the reviewed main commit](https://github.com/bentlema/bible-visual-guide/commit/e25b007f50efb639586cf8b1ffe19dc8d1fd4a52) and [successful validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49359654101). Continue independent first portraits on the hourly Coordinator.
 
 ## Production and owner review
 
@@ -10,7 +10,19 @@ Mark approved all 24 pending v1 likenesses in the three linked groups on Decembe
 - [Obal through both Nahors](../production/portraits/keys/20261214-obal-nahor-brother-of-abraham/owner-decisions.json) adds ten.
 - [Haran through Shinab](../production/portraits/keys/20261214-haran-shinab/owner-decisions.json) adds nine.
 
-## Measured production
+## Current foreground production
+
+Verified December 14 at 12:09 MST against [the final save](https://github.com/bentlema/bible-visual-guide/commit/5be944c377d253f1e2d5a763d1c256020ce85cc6). Three directly addressed foreground workers each delivered three v1 originals in three rounds. All nine dispatches have exact originals, receipts and separately verified recovery refs. All three rounds completed on the first call for each person. The ledger now contains 126 saved attempts. These nine await Mark’s likeness decisions. [Full-resolution keys and comparison](../production/portraits/keys/20261214-shemeber-moab/README.md) · [Exact originals and receipts](../production/portraits/keys/20261214-shemeber-moab/receipt.json).
+
+- Shemeber, the king of Bela, and the escapee to Abram · [charge](https://github.com/bentlema/bible-visual-guide/commit/49f99aff43925ee52f12237c8327faa8062ec77e) · [save](https://github.com/bentlema/bible-visual-guide/commit/e9631f5915e07185384cbf7a6b1cda70e421b767)
+- Mamre, Eshcol, and Aner · [charge](https://github.com/bentlema/bible-visual-guide/commit/8570b874c685dff35fab43fd827dc098811d4bf1) · [save](https://github.com/bentlema/bible-visual-guide/commit/34d9f27004410eee1ba91e5687f8b179bf380688)
+- Eliezer, Abraham’s young cook, and Moab · [charge](https://github.com/bentlema/bible-visual-guide/commit/feeac06879091ba1672a8a818e1503076e4eafb2) · [save](https://github.com/bentlema/bible-visual-guide/commit/5be944c377d253f1e2d5a763d1c256020ce85cc6)
+
+The throughput script verified **93 original versions across 92 people in the last 24 hours**, 53 in six hours, 18 in one hour and 79 since Boise midnight. The 24-hour total is 7 below 100 and 207 below 300.
+
+The current occurrence `3ad1a30e-7050-8322-81a8-4392f3ee00fa` was in progress at takeover. The latest completed result matched `a501ad9b-ebb8-832b-b69d-1c50ca51b181` and reported yielding to the independent trial writer. The later 19 trial originals and 24 owner decisions are on main. 000003 remains active hourly.
+
+## Earlier worker trials
 
 | Foreground workers | Saved | Rounds with every call overlapping | First charge to last save | Mean generation |
 | --- | ---: | ---: | ---: | ---: |
@@ -19,17 +31,15 @@ Mark approved all 24 pending v1 likenesses in the three linked groups on Decembe
 
 All 19 original fingerprints are distinct. Each return was checkpointed on its own recovery ref before the shared save. Neither trial needed a repeat call. [Pair evidence](../production/portraits/keys/20261214-obal-nahor-brother-of-abraham/trial.json) · [Combined timing and receipt evidence](../production/portraits/keys/20261214-haran-shinab/trial.json). Trial duration excludes admission, key publication and idle time. The 16 charge and save CI jobs took 156.2 seconds in total, or 8.2 seconds per saved original, versus 430.4 in the earlier serial sample. This metric is runner time, excluding queuing and the full checks on admissions and code changes.
 
-At the 11:21 MST trial checkpoint the verified ledger contained **84 saves over 24 hours**, 44 over six hours, 22 over the past hour and 70 since Boise midnight. Run `python3 scripts/portrait_throughput.py` on current full main after each batch. Report rolling counts separately from active trial speed. Neither 100 nor 300 per day has been demonstrated over a full day at this checkpoint.
-
 ## Next eligible work
 
-At the reviewed commit the selector returned **shemeber, king-of-bela, escapee-to-abram, mamre, eshcol, aner, eliezer, abrahams-young-cook, moab**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates at this save are **benammi, sarahs-mother, abrahams-mother, abimelechs-wife, ishmaels-wife, phichol-abraham, huz, buz, kemuel**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
 Mark authorized optimization, scheduler diagnosis, the live two-worker trial and expansion to three on December 14. [PR #30](https://github.com/bentlema/bible-visual-guide/pull/30) and [PR #31](https://github.com/bentlema/bible-visual-guide/pull/31) merged at 96a24581. [PR #32](https://github.com/bentlema/bible-visual-guide/pull/32) adds verified production counts. No provider, billing or schedule change.
 
-000003 remains active hourly. The prior occurrence respected the trial writer. The next occurrence started at 11:54 MST and was in progress at the approval check. Reconcile its results before taking ownership. Two earlier failures after roughly 30 minutes were followed by actual GitHub saves. The scheduler supplied no matching failure explanation. Inspect exact result IDs and publication evidence before any restart. [Measurements and operating guidance](PORTRAIT-CI.md). A/B and the scheduled reviewer finished. C and Watchdog remain paused. The tested workers were directly addressed foreground executions. Unattended parallel operation needs its own observed run evidence.
+000003 remains active hourly. Two earlier failures after roughly 30 minutes were followed by actual GitHub saves. The scheduler supplied no matching failure explanation. Inspect exact result IDs and publication evidence before any restart. [Measurements and operating guidance](PORTRAIT-CI.md). A/B and the scheduled reviewer finished. C and Watchdog remain paused. This occurrence used directly addressed foreground workers.
 
 ## Limits and isolated recovery
 
