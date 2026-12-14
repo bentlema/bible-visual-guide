@@ -1,0 +1,49 @@
+{
+  "person_id": "elishah",
+  "id": "38e2cf6e2405b078384ba284f43c3f0c",
+  "attempt": "e8d4809a2970bbb329c9ea5c35f8adfd",
+  "dispatch": "2d5627c5230511d18271bef5da0ca2ba",
+  "worker": "foreground",
+  "session": "9385fe1c091245c782d348552886a69b",
+  "state": "saved",
+  "authorized_at": "2026-12-14T11:23:21+00:00",
+  "assigned_from": "a855fe77a064d44f21ff3940b5a4270c1df4fde6",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-ashkenaz-tarshish/admission.json",
+    "sha256": "4fcfee209f782e99158b8a621ea7478d9b36e24389fb0a3654b46c30764e25a8",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/elishah-v1.txt",
+    "bytes": 1208,
+    "sha256": "7015ac22c13c1fea385a874a3304b70b1e8ba13187433f1f9bc72dd5650ad544"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "3ae3d67a9a77a9788a94b116c5675d3374c0a2ee04b072c10807a722adc28688",
+  "dispatch_head": "daf154f60290927f00ded0a973b80b790e7b7c8e",
+  "saved_at": "2026-12-14T11:27:20+00:00",
+  "original": {
+    "path": "production/portraits/originals/elishah.png",
+    "sha256": "2756562d747aaa628e3ecb8e7da118519c888f465b6c9672dbc3defd4b3e0942",
+    "bytes": 3370203
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Elishah. Identity in Genesis 10:4: Son of Javan. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: short oval, full cheeks. Eyes: hooded brown eyes, level brows. Nose: high bridge, blunt tip. Hair: brown tight curls, high temples. Complexion: light olive, warm undertones. Build: slight frame, straight shoulders. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a broad distance from the cheekbone to the ear. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/daf154f60290927f00ded0a973b80b790e7b7c8e#dispatch-2d5627c5230511d18271bef5da0ca2ba",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T11:26:55.732Z",
+  "returned_at": "2026-12-14T11:27:12.848Z"
+}
