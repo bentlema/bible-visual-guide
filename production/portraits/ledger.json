@@ -2911,6 +2911,33 @@
         "sha256": "8dfc933c35e2a3069c7ca8d5fd726f4b78338a45770c92dcf5213b37fab0c496",
         "bytes": 3106
       }
+    },
+    "riphath": {
+      "id": "bf06ab88b58a8117485258365a3c6408",
+      "attempt": "9cf87ca72bace90b21b202aa3dda9b20",
+      "dispatch": "632fc4b6f2b809730d2d0c251b6c9ab0",
+      "worker": "foreground",
+      "session": "9385fe1c091245c782d348552886a69b",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T11:08:47+00:00",
+      "assigned_from": "07114547fbb1528763487d0930f868594675b08b",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-ashkenaz-tarshish/admission.json",
+        "sha256": "4fcfee209f782e99158b8a621ea7478d9b36e24389fb0a3654b46c30764e25a8",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/riphath-v1.txt",
+        "bytes": 1312,
+        "sha256": "713486017e053e4daa2ef1cf868c9e952c9148895a2a26a295459c9032b2cf08"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "b6eee8d5464fdb5428e226f95ad9a121023155b4aa6d1a7ca6845a2d44ccb6b5"
     }
   },
   "retired_zero_call_assignments": {
