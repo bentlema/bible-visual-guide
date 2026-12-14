@@ -2,6 +2,8 @@
 
 A growing collection of Scripture-grounded paintings, with a resumable production workflow and an offline gallery. This repository is separate from [Bible Study Guide](https://github.com/bentlema/bible-study-guide).
 
+**Current work:** read [the living handoff](docs/CURRENT-HANDOFF.md) and [continuous portrait production](docs/CONTINUOUS-PORTRAIT-PRODUCTION.md). The finite Genesis/Exodus portrait queue continues while individual likenesses await review. The original pilot descriptions below are historical; do not reapply their completed pause to current portrait work.
+
 ## Current scope
 
 - Preserve 195 existing accepted book and chapter paintings, including their published source metadata and independently computed file identities.

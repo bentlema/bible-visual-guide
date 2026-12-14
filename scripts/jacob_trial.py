@@ -1,5 +1,6 @@
 """Run the finite issue-21 trial from one uninterrupted foreground session."""
 import argparse
+from dataclasses import dataclass
 import hashlib
 import json
 import secrets
@@ -7,12 +8,41 @@ import sys
 from pathlib import Path
 
 from bilhah_foreground import check_capacity
-from portrait_queue import BASE, LEDGER, MANIFEST, REPO, PortraitQueue, q, verify_decodable_original
+from portrait_queue import BASE, LEDGER, MANIFEST, REPO, SLUG, PortraitQueue, q, verify_decodable_original
 
 PEOPLE = ("zilpah", "reuben", "simeon")
 ADMISSION = BASE / "incidents/jacob-trial-admission.json"
 SCRIPT = "scripts/jacob_trial.py"
 DEPENDENCIES = (SCRIPT, "scripts/bilhah_foreground.py", "scripts/portrait_queue.py", "scripts/queue.py")
+BATCH_ROOT = BASE / "incidents/batches"
+BATCH_SCOPE = "one-worker-first-portrait-batch"
+BATCH_DEPENDENCIES = (*DEPENDENCIES, "scripts/portrait_batch.py")
+
+
+@dataclass(frozen=True)
+class FirstPortraitBatch:
+    admission: Path
+    people: tuple
+    max_calls: int = 5
+
+    def __post_init__(self):
+        q.require(isinstance(self.admission, Path) and self.admission.name == "admission.json"
+                  and self.admission.parent.parent == BATCH_ROOT
+                  and SLUG.fullmatch(self.admission.parent.name), "Require a unique batch admission directory")
+        q.require(type(self.max_calls) is int and 1 <= self.max_calls <= 10
+                  and isinstance(self.people, tuple) and 1 <= len(self.people) <= self.max_calls
+                  and all(isinstance(person, str) and SLUG.fullmatch(person) for person in self.people)
+                  and len(self.people) == len(set(self.people)), "Require distinct IDs within the finite batch limit")
+
+
+def assigned_identities(rows):
+    """Any historical attempt, including a versioned row, excludes a new first attempt."""
+    return set(rows) | {row["person_id"] for row in rows.values() if row.get("person_id")}
+
+
+def existing_original_ids(queue):
+    # Match preserve()'s person + ".*" guard before spending a new call, including orphan returns.
+    return {path.name.split(".", 1)[0] for path in queue.file(BASE / "originals").glob("*.*")}
 
 
 CORRECTION = BASE / "incidents/simeon-v2-admission.json"
@@ -36,8 +66,8 @@ def correction_entry(queue, rows):
             "profile_record_sha256": proposal["profile"]["sha256"]}
 
 
-def admission(queue, session, secret, correction=False):
-    envelope = q.strict_json(queue.file(CORRECTION if correction else ADMISSION))
+def admission_records(queue, path):
+    envelope = q.strict_json(queue.file(path))
     source_pin, review_pin = (envelope[k] for k in ("source_record", "review_record"))
     records = []
     for pin in (source_pin, review_pin):
@@ -45,21 +75,35 @@ def admission(queue, session, secret, correction=False):
                   "Evidence pin changed")
         q.git(queue.root, "cat-file", "-e", "HEAD:" + pin["path"])
         records.append(q.strict_json(queue.file(pin["path"])))
-    source, review = records
-    scope = "one-simeon-v2-correction" if correction else "one-worker-three-first-portraits"
-    if correction:
-        q.require(source["authority"] == "Sentinel_b8e91405bd108191a5fb5bab43064fc8"
-                  and source["proposal"] == queue.pin(PROPOSAL), "Wrong owner authorization")
+    return *records, source_pin
+
+
+def review_scope(source, review, source_pin, scope, session):
     q.require(source["kind"] == review["scope"] == scope
               and source["author"] == "bentlema" and source["source_url"].startswith("https://")
               and review["source"] == source_pin and review["decision"] == "verified"
               and review["reviewer"].strip() and review["reviewer"] not in (source["author"], session)
               and review["review_url"].startswith("https://"), "Missing independently reviewed admission")
+
+
+def admission(queue, session, secret, correction=False, batch=None):
+    path = batch.admission if batch else CORRECTION if correction else ADMISSION
+    source, review, source_pin = admission_records(queue, path)
+    scope = BATCH_SCOPE if batch else "one-simeon-v2-correction" if correction else "one-worker-three-first-portraits"
+    if correction:
+        q.require(source["authority"] == "Sentinel_b8e91405bd108191a5fb5bab43064fc8"
+                  and source["proposal"] == queue.pin(PROPOSAL), "Wrong owner authorization")
+    if batch:
+        q.require(source["batch_id"] == batch.admission.parent.name
+                  and type(source["max_calls"]) is int and source["max_calls"] == batch.max_calls,
+                  "Reviewed batch identity or call limit differs")
+    review_scope(source, review, source_pin, scope, session)
     q.require(session and source["session"] == session and len(secret) == 32
               and hashlib.sha256(secret).hexdigest() == source["claimant_sha256"]
-              and source["people"] == (["simeon-v2"] if correction else list(PEOPLE)) and source["ledger"] == queue.pin(LEDGER)
+              and source["people"] == (list(batch.people) if batch else ["simeon-v2"] if correction else list(PEOPLE))
+              and source["ledger"] == queue.pin(LEDGER)
               and source["manifest"] == queue.pin(MANIFEST)
-              and source["implementation"] == [queue.pin(path) for path in DEPENDENCIES]
+              and source["implementation"] == [queue.pin(path) for path in (BATCH_DEPENDENCIES if batch else DEPENDENCIES)]
               and source["holds"] == {"A": "held", "B": "held", "C": "paused", "watchdog": "paused"},
               "Admission scope, claimant, pins or holds differ")
     return source
@@ -134,17 +178,28 @@ def preserve(queue, path, person, row, parameters, reply):
     return [dest, receipt]
 
 
-def run(queue, expected, session, secret, capability_dir, exchange, correction=False):
-    """The only entry point starts before all three assignments; there is no resume."""
+def run(queue, expected, session, secret, capability_dir, exchange, correction=False, batch=None):
+    """Start one finite invocation; saved pending reviews never block independent people."""
+    q.require(batch is None or isinstance(batch, FirstPortraitBatch) and not correction,
+              "A first-candidate batch cannot be a correction")
     source = None
-    slots = ("simeon-v2",) if correction else PEOPLE
+    slots = batch.people if batch else ("simeon-v2",) if correction else PEOPLE
+    admission_path = batch.admission if batch else CORRECTION if correction else ADMISSION
     for index, person in enumerate(slots):
         capability = capability_dir / (person + ".json")
         with queue.transition() as (ledger, people, base):
             rows = ledger["assignments"]
             q.require(expected == base and not set(slots[index:]).intersection(rows), "Changed head or spent slot")
+            if batch:
+                q.require(not set(slots[index:]).intersection(assigned_identities(rows))
+                          and not set(slots[index:]).intersection(existing_original_ids(queue))
+                          and all(target in people and people[target]["reason"] == "missing-first-candidate"
+                                  for target in slots[index:]), "Batch target is not an unused first candidate")
+                if source is None:
+                    q.require(not any(row.get("admission", {}).get("path") == str(admission_path)
+                                      for row in rows.values()), "Batch admission was already consumed")
             if source is None:
-                source = admission(queue, session, secret, correction)
+                source = admission(queue, session, secret, correction, batch)
             fresh(queue, source)
             entry = correction_entry(queue, rows) if correction else people[person]
             q.text_only_preflight(queue.root, entry["prompt"]["path"], capability)
@@ -158,8 +213,9 @@ def run(queue, expected, session, secret, capability_dir, exchange, correction=F
             check_capacity(queue, permit, cap, rows)
             row = dict(id=secrets.token_hex(16), attempt=secrets.token_hex(16), dispatch=secrets.token_hex(16),
                        worker="foreground", session=session, state="dispatched", authorized_at=queue.now(),
-                       assigned_from=base, execution_kind="simeon-v2-correction" if correction else "jacob-household-trial",
-                       admission=queue.pin(CORRECTION if correction else ADMISSION),
+                       assigned_from=base, execution_kind="independent-portrait-batch" if batch else
+                       "simeon-v2-correction" if correction else "jacob-household-trial",
+                       admission=queue.pin(admission_path),
                        prompt=entry["prompt"], profile=entry["profile"], profile_record_sha256=entry["profile_record_sha256"])
             if correction:
                 row.update(person_id="simeon", profile_version=2, prior_attempt=rows["simeon"]["attempt"])

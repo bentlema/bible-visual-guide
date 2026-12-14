@@ -1,5 +1,6 @@
 """Exercise key publication using a real saved row from the isolated portrait ledger fixture."""
 import importlib.util
+import copy
 import json
 from pathlib import Path
 import shutil
@@ -10,6 +11,7 @@ from unittest.mock import patch
 import test_portrait_queue as fixture
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts/portrait_key.py"
+sys.path.insert(0, str(SCRIPT.parent))
 SPEC = importlib.util.spec_from_file_location("portrait_key", SCRIPT)
 key = importlib.util.module_from_spec(SPEC)
 with patch.dict(sys.modules, {"portrait_queue": fixture.module}):
@@ -81,3 +83,33 @@ class PortraitKeyTests(unittest.TestCase):
         with self.assertRaises(key.q.QueueError):
             self.build()
         self.assertFalse((self.f.root / key.BASE / "keys" / "trial").exists())
+
+    def test_independent_batch_key_uses_attempt_and_pending_original(self):
+        import jacob_trial as trial
+        path = trial.BATCH_ROOT / "next-001" / "admission.json"
+        source = {"kind": trial.BATCH_SCOPE, "author": "bentlema", "source_url": "https://example.invalid/source",
+                  "session": "foreground-session", "batch_id": "next-001", "people": ["seth"], "max_calls": 5}
+        source_path, review_path = path.with_suffix(".source.json"), path.with_suffix(".review.json")
+        self.f.put(source_path, source)
+        self.f.put(review_path, {"scope": trial.BATCH_SCOPE, "source": self.f.ledger.pin(source_path),
+                                "reviewer": "independent", "decision": "verified",
+                                "review_url": "https://example.invalid/review"})
+        self.f.put(path, {"source_record": self.f.ledger.pin(source_path),
+                          "review_record": self.f.ledger.pin(review_path)})
+        row = copy.deepcopy(self.row)
+        row.pop("run")
+        row.update(worker="foreground", execution_kind="independent-portrait-batch",
+                   session=source["session"], admission=self.f.ledger.pin(path))
+        receipt_path = key.BASE / "receipts" / ("seth-" + row["attempt"] + ".json")
+        receipt = {k: v for k, v in row.items() if k != "receipt"}
+        self.f.put(receipt_path, {**receipt, "person_id": "seth", "parameters": self.f.evidence["parameters"]})
+        row["receipt"] = self.f.ledger.pin(receipt_path)
+        manifest = self.f.ledger.manifest()
+        # The fixture creates new reviewed records without publishing; mock only the Git presence lookup.
+        with patch.object(trial.q, "git", return_value=""):
+            member = key.verified_member(self.f.ledger, "seth", manifest, {"seth": row})
+            self.assertEqual(member["original"], self.row["original"])
+            self.assertEqual(member["execution_kind"], "independent-portrait-batch")
+            self.assertEqual(row["owner_review"], "pending")
+            with self.assertRaises(key.q.QueueError):
+                key.verified_member(self.f.ledger, "seth", manifest, {"seth": {**row, "session": "other"}})

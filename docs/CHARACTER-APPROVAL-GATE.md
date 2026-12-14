@@ -2,6 +2,8 @@
 
 Owner direction: many men and women look nearly identical, including Noah's three sons and their wives in the eight-person ark artwork. Develop an individual character profile for each person, have the owner approve their appearance, and use those profiles consistently throughout biblical history. Implement this **before the finite 100-image production run**. This is a new prerequisite to the earlier 100-image authorization, not cancellation of that budget.
 
+**December 13 clarification:** this is a gate on dependent artwork and the held finite-100 narrative release. It is not a global gate on creating independent reference portraits. [Continue the authorized portrait queue](CONTINUOUS-PORTRAIT-PRODUCTION.md) while individual likeness decisions accumulate; do not wait for all previous candidates to be approved.
+
 ## Verified starting point
 
 At main `a575428f91d9571e0bae4c879ef7ff54a1456bd5`, six individual version-1 text profile files exist: Noah, Abraham, Sarah, Lot, Hagar, Ishmael. The finite-100 branch PR #11 at `b084281e58d6fa9d7677423c04865f079cc0ca74` contains those six plus Isaac, Rebekah, Jacob, Esau, Leah, Rachel, Laban. These are working/proposed designs, not owner-approved individual visual likenesses. No formal individual visual approval record was found in the inspected art-direction tree. The Noah profile records continuity derived from accepted pilot artwork, not specific owner approval of every physical feature. The latest Genesis 7:6–10 v2 scene pins Noah individually but describes seven other household members collectively; Genesis 7:21–24, 8:15–19 and 9:1–7 have comparable generic cast descriptions. Independent scriptural/editorial readiness does not establish distinctive or owner-approved visual likenesses.

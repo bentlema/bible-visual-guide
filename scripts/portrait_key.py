@@ -46,6 +46,18 @@ def verified_member(queue, person, manifest, assignments):
                   and row["admission"] == queue.pin(ADMISSION), "Trial identity or admission differs")
         receipt_id = row["attempt"]
         origin = {"execution_kind": row["execution_kind"], "session": row["session"]}
+    elif row.get("execution_kind") == "independent-portrait-batch":
+        from jacob_trial import BATCH_SCOPE, FirstPortraitBatch, admission_records, review_scope
+        path = Path(row["admission"]["path"])
+        source, review, source_pin = admission_records(queue, path)
+        batch = FirstPortraitBatch(path, tuple(source["people"]), source["max_calls"])
+        review_scope(source, review, source_pin, BATCH_SCOPE, row["session"])
+        q.require(person in batch.people and source["batch_id"] == path.parent.name
+                  and row["worker"] == "foreground" and row["session"] == source["session"]
+                  and row["session"].strip() and row["admission"] == queue.pin(path),
+                  "Batch identity, session or admission differs")
+        receipt_id = row["attempt"]
+        origin = {"execution_kind": row["execution_kind"], "session": row["session"]}
     else:
         q.require(UUID.fullmatch(row["run"]), "Invalid scheduler occurrence")
         receipt_id = row["run"]
