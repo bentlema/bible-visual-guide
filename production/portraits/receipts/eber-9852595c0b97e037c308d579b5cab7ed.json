@@ -1,0 +1,49 @@
+{
+  "person_id": "eber",
+  "id": "53e6e7e85ed2938ecf529a525411444d",
+  "attempt": "9852595c0b97e037c308d579b5cab7ed",
+  "dispatch": "0ec1a45a3356d5d356aba28ebb4a13ae",
+  "worker": "foreground",
+  "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
+  "state": "saved",
+  "authorized_at": "2026-12-14T16:02:13+00:00",
+  "assigned_from": "8e020d4e87b0244c9adf0a0720670766c02924ce",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-eber-sheleph/admission.json",
+    "sha256": "22e18b979b4073f8838734ae2c7d41dde55309f9207e5213c2d61b7f110093e2",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/eber-v1.txt",
+    "bytes": 1241,
+    "sha256": "dae8ec2707e001781d19db8ee8011766f6ce14c01cb8a56bc00d7d6e2441299a"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "2f5e57a606c3bdf01ef5ca35ff4b6781ed0f2a1b19d12e688676949577b9aea1",
+  "dispatch_head": "a2559ae0b631fe38f4aae5f6fc119e287baf79d2",
+  "saved_at": "2026-12-14T16:07:32+00:00",
+  "original": {
+    "path": "production/portraits/originals/eber.png",
+    "sha256": "8fd2be6211a1aaebf92e70df636a93d8c7f5f35ede7f20450f5a959c26168eb8",
+    "bytes": 3404363
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Eber. Identity in Genesis 10:24: Son of Salah. Physical details below are proposed artistic choices unless the passage states them. Adult parental generation; quoted ages fix chronology. Do not scale ancient lifespans into a modern age. Face: broad square jaw, narrow temples. Eyes: rounded dark eyes, high outer brow. Nose: low bridge, broad nostrils. Hair: dark loose waves, low hairline. Complexion: deep brown with red undertones. Build: slight frame, straight shoulders. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/a2559ae0b631fe38f4aae5f6fc119e287baf79d2#dispatch-0ec1a45a3356d5d356aba28ebb4a13ae",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T16:06:47Z",
+  "returned_at": "2026-12-14T16:07:10Z"
+}
