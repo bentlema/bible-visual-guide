@@ -1,26 +1,26 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 14, 2026 at 02:38 MST against [the fifth save](https://github.com/bentlema/bible-visual-guide/commit/533ff434d191e64bf6c81fc16cf6190a19657a0a) and its [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49255833568).
+Verified December 14, 2026 at 03:36 MST against [the Tiras save](https://github.com/bentlema/bible-visual-guide/commit/fd353625a3295f7c05beb68e26ea6ad46cfcfc71) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49266071100).
 
 ## Current production and owner review
 
-Twenty recent first portraits await Mark’s individual decisions. The [Naamah through Magog comparison](../production/portraits/keys/20261214-naamah-magog/comparison-key.jpg) covers the latest ten. Open the [individual full-resolution keys](../production/portraits/keys/20261214-naamah-magog/README.md), [independent review](../production/portraits/keys/20261214-naamah-magog/visual-review.md) or [checksum index](../production/portraits/keys/20261214-naamah-magog/receipt.json). The preceding ten are in the [Levi through Joseph comparison](../production/portraits/keys/20261214-levi-joseph/comparison-key.jpg). Compare Magog with Jared and Gomer with Enoch son of Jared first. The independent reviewer found similar brows, nose bridges and beard outlines across those four.
+Five native calls produced five exact originals for Madai, Javan, Tubal, Meshech and Tiras. Each call has its own published attempt, receipt and verified save. The [batch admission](../production/portraits/incidents/batches/20261214-madai-tiras/admission.json) is consumed.
 
-The [five-person admission](../production/portraits/incidents/batches/20261214-methuselah-magog/admission.json) produced five exact originals from five native calls. Each save passed push validation. All five remain pending owner review.
+Twenty-five recent first portraits await Mark's individual review. Open the [new five-person comparison](../production/portraits/keys/20261214-madai-tiras/comparison-key.jpg), [individual labeled keys](../production/portraits/keys/20261214-madai-tiras/README.md), [independent visual review](../production/portraits/keys/20261214-madai-tiras/visual-review.md) or [checksum index](../production/portraits/keys/20261214-madai-tiras/receipt.json). Compare Tubal and Tiras first for their similar curls, beard contours and tunics. The preceding twenty are in [Naamah through Magog](../production/portraits/keys/20261214-naamah-magog/comparison-key.jpg) and [Levi through Joseph](../production/portraits/keys/20261214-levi-joseph/comparison-key.jpg).
 
-| New original | SHA-256 | Receipt |
+| First portrait | Original SHA-256 | Evidence |
 | --- | --- | --- |
-| [Methuselah](../production/portraits/originals/methuselah.png) | `26f721c26c4d58af1e36e51b5e51fd1db89ac1d6220a92ddeec7eca6adb3435d` | [Receipt](../production/portraits/receipts/methuselah-37c4d3965c727dfad65ac23d592799f8.json) |
-| [Lamech Father Of Noah](../production/portraits/originals/lamech-father-of-noah.png) | `f29b601643b9eb25389f7dc9e24002ba643e193a66a20d27a404dfe0f4bdbc4e` | [Receipt](../production/portraits/receipts/lamech-father-of-noah-502d6c6f640a603724abc57f16277177.json) |
-| [Canaan](../production/portraits/originals/canaan.png) | `0f412bb3ce7d7c6c55c5f48d417ca0cc6cbd3807138f92815eddb2853ee9c378` | [Receipt](../production/portraits/receipts/canaan-c058b51d27d7beb9f94effc4627938bd.json) |
-| [Gomer](../production/portraits/originals/gomer.png) | `d6dd58a7215ecfd57a42e112cd0d382595dc18dc044b8200aed9710d53ca18b3` | [Receipt](../production/portraits/receipts/gomer-32aeb12c8762ec5bb50486ac3a7902c0.json) |
-| [Magog](../production/portraits/originals/magog.png) | `83973e3ce1ace419331b3daa286a24a1580a83dc810934fdb919171c57faec50` | [Receipt](../production/portraits/receipts/magog-69c0ddf61c4b41703bdb8289488e344c.json) |
+| [Madai](../production/portraits/originals/madai.png) | `47c5f6bb919d952f0d47a3b64502d3222f0ef3dc9afa6e8578b6850778e431b8` | [Receipt](../production/portraits/receipts/madai-80a8788fdeaa7f93920631fa2bc75eee.json) |
+| [Javan](../production/portraits/originals/javan.png) | `adba40fe92d61d97a3129fe6c5c2ae9aa2efd770a5043963a376b8f7f34d898d` | [Receipt](../production/portraits/receipts/javan-02e6bf8a30e64c315369256794b8f465.json) |
+| [Tubal](../production/portraits/originals/tubal.png) | `32abc8514607e7d7cae280ba75b60eb46f3e32f23731e2589fd226f25dc027e3` | [Receipt](../production/portraits/receipts/tubal-74961d620d2f7cbab25d3967db2e0a95.json) |
+| [Meshech](../production/portraits/originals/meshech.png) | `9220b6688c859b27e76a23d16f3d0cb780228f073ba7e54ee8f6f921bfa61184` | [Receipt](../production/portraits/receipts/meshech-95870e964f2575db2ebdaaaa650e3438.json) |
+| [Tiras](../production/portraits/originals/tiras.png) | `3440e2db445ebfe423707dae57f14e74f3b19e2c9b7db5a5f94853a5ca2b4b20` | [Receipt](../production/portraits/receipts/tiras-67371acfd72b26f285739172ccd07571.json) |
 
-Across the ledger, 58 attempts are saved. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch remain recorded. There were no new isolated failures. 314 eligible first candidates remain unassigned.
+The ledger has 63 saved attempts and 309 eligible independent identities remain unassigned. The final receiver readback encountered untracked comparison files after the fifth successful save. The Coordinator moved those files outside the checkout and independently verified a clean published head, successful CI, all five receipts and original hashes. No outstanding recovery from this batch. Isaac's spent attempt and Tubalcain's unresolved dispatch retain their historical charges.
 
 ## Next eligible work
 
-The live selector returned **madai, javan, tubal, meshech, tiras**. Recheck eligibility and continue [serialized production](CONTINUOUS-PORTRAIT-PRODUCTION.md) under [Mark’s standing direction](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7688875119). Independent candidates continue while likeness decisions accumulate.
+The selector returned **ashkenaz, riphath, togarmah, elishah, tarshish**. Recheck live assignments and continue the [serialized process](CONTINUOUS-PORTRAIT-PRODUCTION.md). Complete the next comparison group with the new five when appropriate.
 
 ## Decisions and worker status
 
