@@ -1,0 +1,49 @@
+{
+  "person_id": "zebulun",
+  "id": "1bc608d06f23ee43a56a9f75d6d62cae",
+  "attempt": "41e7db37b88a70b790da256f2a9253a7",
+  "dispatch": "9a22ba0a6cccafadc3a92cfe2b6b7f7e",
+  "worker": "foreground",
+  "session": "e24b1e13-5afe-46d0-bd67-4a8a796feefd",
+  "state": "saved",
+  "authorized_at": "2026-12-14T06:50:02+00:00",
+  "assigned_from": "efb062019c3c6a24a05f6f2227cb1d93c79089a5",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-asher-joseph/admission.json",
+    "sha256": "35bf264a474bb8c947d1992f960246f78fbc784de495b0ffbaae168ebbeb5e1d",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/zebulun-v1.txt",
+    "bytes": 1247,
+    "sha256": "a3a2bf0dabdce9e30701e2ab9324df9545e4c50477ac12c7047b639a8cf1f6e7"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "2cb31eadf812a648cd241b20ce89669dfc0d28da3373704eb84100ffc71b1b2a",
+  "dispatch_head": "cfd406afe9f35f248e0851d317ff413313601adc",
+  "saved_at": "2026-12-14T06:53:01+00:00",
+  "original": {
+    "path": "production/portraits/originals/zebulun.png",
+    "sha256": "1a14119d0a2071d6c7940335c95db37444c400c8f8557696ff954a6d95cc1f1b",
+    "bytes": 3722808
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Zebulun. Identity in Genesis 30:20: Son of Leah and Jacob. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: short oval, full cheeks. Eyes: wide brown eyes, heavy inner brows. Nose: long nose with a slightly downturned tip. Hair: black close curls, high forehead. Complexion: medium brown with copper undertones. Build: compact torso, broad shoulders. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/cfd406afe9f35f248e0851d317ff413313601adc",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T06:52:35.213Z",
+  "returned_at": "2026-12-14T06:52:52.532Z"
+}

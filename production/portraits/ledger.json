@@ -2063,7 +2063,7 @@
       "dispatch": "9a22ba0a6cccafadc3a92cfe2b6b7f7e",
       "worker": "foreground",
       "session": "e24b1e13-5afe-46d0-bd67-4a8a796feefd",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T06:50:02+00:00",
       "assigned_from": "efb062019c3c6a24a05f6f2227cb1d93c79089a5",
       "execution_kind": "independent-portrait-batch",
@@ -2082,7 +2082,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "2cb31eadf812a648cd241b20ce89669dfc0d28da3373704eb84100ffc71b1b2a"
+      "profile_record_sha256": "2cb31eadf812a648cd241b20ce89669dfc0d28da3373704eb84100ffc71b1b2a",
+      "dispatch_head": "cfd406afe9f35f248e0851d317ff413313601adc",
+      "saved_at": "2026-12-14T06:53:01+00:00",
+      "original": {
+        "path": "production/portraits/originals/zebulun.png",
+        "sha256": "1a14119d0a2071d6c7940335c95db37444c400c8f8557696ff954a6d95cc1f1b",
+        "bytes": 3722808
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/zebulun-41e7db37b88a70b790da256f2a9253a7.json",
+        "sha256": "d3d94780de7fcad1c705637654f2938dd39acfade969a0252970a95d7b105089",
+        "bytes": 3070
+      }
     }
   },
   "retired_zero_call_assignments": {
