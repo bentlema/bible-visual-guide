@@ -5897,7 +5897,7 @@
       "dispatch": "087b7db74dc5379925ceefd9d55ff49a",
       "worker": "foreground",
       "session": "5a96542d7815f87e27095abd89666c41",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T20:07:14+00:00",
       "assigned_from": "941c30e516b1d0477a51f86e7b00da49c852c0ba",
       "execution_kind": "independent-portrait-batch",
@@ -5916,7 +5916,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "7c76766eaba5e16bc18e3904e7fa4a72488f4e168a4b056234346c5a71023cec"
+      "profile_record_sha256": "7c76766eaba5e16bc18e3904e7fa4a72488f4e168a4b056234346c5a71023cec",
+      "dispatch_head": "3356a2b8f24243d4c1ed76ec0fb9f005d10bca84",
+      "saved_at": "2026-12-14T20:08:50+00:00",
+      "original": {
+        "path": "production/portraits/originals/abimelechs-wife.png",
+        "sha256": "12e6b824d56368d3a4a8209fe077ade0a1d700f3cf0ab6ea20ff06b6c15985d8",
+        "bytes": 3479138
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/abimelechs-wife-0a7f09f816ad47ac215d5ebe3aa1e747.json",
+        "sha256": "82af6c11376edbb436b1d46b5772279c6b23da143f3b8f87f81442efb91d1490",
+        "bytes": 3150
+      }
     },
     "ishmaels-wife": {
       "id": "7c41b106fef6e47c1c6568e45f18db92",
@@ -5924,7 +5942,7 @@
       "dispatch": "54a94c137c27b5af3408b69f5449acc9",
       "worker": "foreground",
       "session": "4025ee4f-7743-4500-a7cc-2e8dfe0c6c89",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T20:07:14+00:00",
       "assigned_from": "941c30e516b1d0477a51f86e7b00da49c852c0ba",
       "execution_kind": "independent-portrait-batch",
@@ -5943,7 +5961,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "b120b2875850bfe7f9005c9e2c964668d30c2482b436dfb625b2668c4133f67d"
+      "profile_record_sha256": "b120b2875850bfe7f9005c9e2c964668d30c2482b436dfb625b2668c4133f67d",
+      "dispatch_head": "3356a2b8f24243d4c1ed76ec0fb9f005d10bca84",
+      "saved_at": "2026-12-14T20:08:50+00:00",
+      "original": {
+        "path": "production/portraits/originals/ishmaels-wife.png",
+        "sha256": "2fdf21fd692ea00842218025ca86f771d3fe022192939f8ac07388543746cafb",
+        "bytes": 3141980
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/ishmaels-wife-8e27b81018e6f10217cfadc14a021804.json",
+        "sha256": "9cf264788a70c1ea03dee6b35a22fc941b59cfff1f1e6b051b684ff43b2e8ba0",
+        "bytes": 3184
+      }
     },
     "phichol-abraham": {
       "id": "67fcbae6248f667dfdc2453ecba5084d",
@@ -5951,7 +5987,7 @@
       "dispatch": "948a33d4e61f29f51464092fb28f55e1",
       "worker": "foreground",
       "session": "8ebf17caf8fa43fa922de7bdb5340161",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T20:07:14+00:00",
       "assigned_from": "941c30e516b1d0477a51f86e7b00da49c852c0ba",
       "execution_kind": "independent-portrait-batch",
@@ -5970,7 +6006,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "865ec29d87ec0ca1c6921136784a175e53b6bf9c45b968e1fbe35fabfbf16c1a"
+      "profile_record_sha256": "865ec29d87ec0ca1c6921136784a175e53b6bf9c45b968e1fbe35fabfbf16c1a",
+      "dispatch_head": "3356a2b8f24243d4c1ed76ec0fb9f005d10bca84",
+      "saved_at": "2026-12-14T20:08:50+00:00",
+      "original": {
+        "path": "production/portraits/originals/phichol-abraham.png",
+        "sha256": "60ccccb5748976744e3817b50f897bd64da7caea2c027e3654e4b72713b5e3a9",
+        "bytes": 3508177
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/phichol-abraham-6f423a7f8db09f2852b4d88870bc495e.json",
+        "sha256": "3441f17f5c5e6ee61783a25489da070536314957df3c8da6b451dfbfe681d2dd",
+        "bytes": 3117
+      }
     }
   },
   "retired_zero_call_assignments": {

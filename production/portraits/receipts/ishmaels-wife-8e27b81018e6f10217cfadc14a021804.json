@@ -1,0 +1,49 @@
+{
+  "person_id": "ishmaels-wife",
+  "id": "7c41b106fef6e47c1c6568e45f18db92",
+  "attempt": "8e27b81018e6f10217cfadc14a021804",
+  "dispatch": "54a94c137c27b5af3408b69f5449acc9",
+  "worker": "foreground",
+  "session": "4025ee4f-7743-4500-a7cc-2e8dfe0c6c89",
+  "state": "saved",
+  "authorized_at": "2026-12-14T20:07:14+00:00",
+  "assigned_from": "941c30e516b1d0477a51f86e7b00da49c852c0ba",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-b/admission.json",
+    "sha256": "c40676d7ea121d9619097431ddda031e622aab2bbed1ee5a9df3714893f0707b",
+    "bytes": 438
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/ishmaels-wife-v1.txt",
+    "bytes": 1297,
+    "sha256": "8978d772473edd6173aa121ca5a75d211fb0af1ee9c0173733820846853bab01"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "b120b2875850bfe7f9005c9e2c964668d30c2482b436dfb625b2668c4133f67d",
+  "dispatch_head": "3356a2b8f24243d4c1ed76ec0fb9f005d10bca84",
+  "saved_at": "2026-12-14T20:08:50+00:00",
+  "original": {
+    "path": "production/portraits/originals/ishmaels-wife.png",
+    "sha256": "2fdf21fd692ea00842218025ca86f771d3fe022192939f8ac07388543746cafb",
+    "bytes": 3141980
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Ishmael's Egyptian wife. Identity in Genesis 21:21: Egyptian wife chosen by Hagar for Ishmael. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: rectangular face, low cheekbones. Eyes: hooded brown eyes, level brows. Nose: high bridge, blunt tip. Hair: thick coarse black waves, even hairline. Complexion: umber with a neutral undertone. Build: long-limbed, narrow frame. Garment: Pale Egyptian linen with a folded edge; reserve insignia for a separately attested office. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/3356a2b8f24243d4c1ed76ec0fb9f005d10bca84#dispatch-54a94c137c27b5af3408b69f5449acc9",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T20:07:59.722Z",
+  "returned_at": "2026-12-14T20:08:18.291Z"
+}

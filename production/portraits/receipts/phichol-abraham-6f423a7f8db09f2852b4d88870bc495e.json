@@ -1,0 +1,49 @@
+{
+  "person_id": "phichol-abraham",
+  "id": "67fcbae6248f667dfdc2453ecba5084d",
+  "attempt": "6f423a7f8db09f2852b4d88870bc495e",
+  "dispatch": "948a33d4e61f29f51464092fb28f55e1",
+  "worker": "foreground",
+  "session": "8ebf17caf8fa43fa922de7bdb5340161",
+  "state": "saved",
+  "authorized_at": "2026-12-14T20:07:14+00:00",
+  "assigned_from": "941c30e516b1d0477a51f86e7b00da49c852c0ba",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-c/admission.json",
+    "sha256": "14acdfee6f1330148c09a7930bdccd25dd94487ece5bd03da1639061c9c9103e",
+    "bytes": 438
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/phichol-abraham-v1.txt",
+    "bytes": 1228,
+    "sha256": "d876ca7d1225d811adea8b329d50b3ffb44674ef644801991972529d07b4d96d"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "865ec29d87ec0ca1c6921136784a175e53b6bf9c45b968e1fbe35fabfbf16c1a",
+  "dispatch_head": "3356a2b8f24243d4c1ed76ec0fb9f005d10bca84",
+  "saved_at": "2026-12-14T20:08:50+00:00",
+  "original": {
+    "path": "production/portraits/originals/phichol-abraham.png",
+    "sha256": "60ccccb5748976744e3817b50f897bd64da7caea2c027e3654e4b72713b5e3a9",
+    "bytes": 3508177
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Phichol. Identity in Genesis 21:22: Chief captain who accompanies Abimelech. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: long oval, gently rounded chin. Eyes: wide brown eyes, heavy inner brows. Nose: high bridge, blunt tip. Hair: chestnut waves, distinct widow’s peak. Complexion: olive with a golden undertone. Build: sturdy frame, thick neck. Garment: warm ochre outer wrap over plain cloth. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/3356a2b8f24243d4c1ed76ec0fb9f005d10bca84#dispatch-948a33d4e61f29f51464092fb28f55e1",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T20:08:06.013Z",
+  "returned_at": "2026-12-14T20:08:22.757Z"
+}
