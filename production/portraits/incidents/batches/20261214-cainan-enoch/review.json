@@ -1,0 +1,11 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "Independent foreground admission reviewer /root/review",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-cainan-enoch/review.json",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-cainan-enoch/source.json",
+    "bytes": 1899,
+    "sha256": "b1d0da0260ee9775feed594cd3cc234544b55d35e414ea524497c32a259740f4"
+  }
+}
