@@ -1786,6 +1786,33 @@
         "sha256": "e4d843e10a96a55378502a4023612cd7604b1a62314834f7a020730710baed98",
         "bytes": 3058
       }
+    },
+    "judah": {
+      "id": "633e9ed89b844c751af2651c15f3e1b6",
+      "attempt": "8d6464f204059081cb7db0b4365174ea",
+      "dispatch": "a3f64f538a736ba3e73dcb7ebaf18db8",
+      "worker": "foreground",
+      "session": "b59d2d9e-fe2b-4722-9886-1c803934fc36",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T06:05:42+00:00",
+      "assigned_from": "c1f09e6311d62f574768dd3237dbcfe601f4d268",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-levi-gad/admission.json",
+        "sha256": "0418116f390d6c17ccdc09de03294ca481fd98d49bbd23eb6e22e6e0e5c6a21b",
+        "bytes": 422
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/judah-v1.txt",
+        "bytes": 1243,
+        "sha256": "6d08ee8fbb15ae6226cfcc0a09014693cb9cc2734a5b290239e4a865755228e9"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "65789f701a5922ddc092d23a497bdaabc4e33b5c6f1c745849a9904013647012"
     }
   },
   "retired_zero_call_assignments": {
