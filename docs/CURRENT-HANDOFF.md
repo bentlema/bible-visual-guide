@@ -1,20 +1,16 @@
 # Current handoff — Visual Bible Guide
 
-Owner decisions verified December 14, 2026 at 11:55 MST against [the reviewed main commit](https://github.com/bentlema/bible-visual-guide/commit/e25b007f50efb639586cf8b1ffe19dc8d1fd4a52) and [successful validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49359654101). Continue independent first portraits on the hourly Coordinator.
+At 13:58 MST on December 14, the Coordinator reconciled Mark’s two separate nine-person approvals against [main at takeover](https://github.com/bentlema/bible-visual-guide/commit/305ae7839723ca210fb036900aa4c97d8c4e264d).
 
 ## Production and owner review
 
-Mark approved all 24 pending v1 likenesses in the three linked groups on December 14. Coverage is **131 of 387** distinct people. All portraits on these sheets have decisions. The ledger at the reviewed commit holds 117 saved attempts. The approval covers only the listed originals. Keep Simeon v2 approved and historical v1 unapproved.
-
-- [Hazarmaveth through Diklah](../production/portraits/keys/20261214-eber-diklah/owner-decisions.json) adds five. [Eber through Sheleph](../production/portraits/keys/20261214-eber-sheleph/owner-decisions.json) were already counted.
-- [Obal through both Nahors](../production/portraits/keys/20261214-obal-nahor-brother-of-abraham/owner-decisions.json) adds ten.
-- [Haran through Shinab](../production/portraits/keys/20261214-haran-shinab/owner-decisions.json) adds nine.
+**149 of 387 distinct people have approved likenesses.** Mark approved [Shemeber through Moab](../production/portraits/keys/20261214-shemeber-moab/owner-decisions.json) at 13:08 MST and [Ben-ammi through Kemuel](../production/portraits/keys/20261214-benammi-kemuel/owner-decisions.json) at 13:28 MST. The 18 newly recorded decisions apply to the exact v1 originals. All prior decisions stand, including Simeon v2 and historical unapproved v1.
 
 ## Current foreground production
 
 Verified December 14 at 13:11 MST on [main](https://github.com/bentlema/bible-visual-guide/commit/a84bba0a3ea3a8505b960149bba3e9e8579064b4). Three directly addressed workers saved 9 of 9 dispatches with dispatch-specific recovery checkpoints. All three calls overlapped in each round, by 7.1, 5.2 and 11.3 seconds respectively. No interruptions or repeat calls. The ledger contains 135 saved attempts.
 
-The [new full-resolution keys and comparison](../production/portraits/keys/20261214-benammi-kemuel/README.md) and [exact fingerprints](../production/portraits/keys/20261214-benammi-kemuel/receipt.json) cover benammi, sarahs-mother, abrahams-mother, abimelechs-wife, ishmaels-wife, phichol-abraham, huz, buz, kemuel. These and the [nine Shemeber through Moab](../production/portraits/keys/20261214-shemeber-moab/README.md) await Mark's decisions (18 total). Approved coverage remains 131 of 387.
+The [new full-resolution keys and comparison](../production/portraits/keys/20261214-benammi-kemuel/README.md) and [exact fingerprints](../production/portraits/keys/20261214-benammi-kemuel/receipt.json) cover benammi, sarahs-mother, abrahams-mother, abimelechs-wife, ishmaels-wife, phichol-abraham, huz, buz, kemuel. Mark has approved all 18 in these two review groups.
 
 - benammi, sarahs-mother, abrahams-mother · [charge](https://github.com/bentlema/bible-visual-guide/commit/5d147c5901dae065b854c52d4cbb905833793c04) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/941c30e516b1d0477a51f86e7b00da49c852c0ba)
 - abimelechs-wife, ishmaels-wife, phichol-abraham · [charge](https://github.com/bentlema/bible-visual-guide/commit/3356a2b8f24243d4c1ed76ec0fb9f005d10bca84) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/1842525e56fdb09ed78bee6cd469f809b1d635b6)
