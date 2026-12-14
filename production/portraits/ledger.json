@@ -2558,7 +2558,7 @@
       "dispatch": "3469d3a3780e84ce18e6ac1169c8e24a",
       "worker": "foreground",
       "session": "ccfed245-a9d5-4356-b96b-67d0324f3762",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T09:23:40+00:00",
       "assigned_from": "0c50c6c44dfef0d0f10b3ed6bad1174a2e2d850c",
       "execution_kind": "independent-portrait-batch",
@@ -2577,7 +2577,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "8a21f2cc09f21188bbdcb1dfa9fdcbe99d47e24458ff9165f5104c465b168876"
+      "profile_record_sha256": "8a21f2cc09f21188bbdcb1dfa9fdcbe99d47e24458ff9165f5104c465b168876",
+      "dispatch_head": "d6e8846923c30b79250f25c83931d7f02b7e4ae3",
+      "saved_at": "2026-12-14T09:27:12+00:00",
+      "original": {
+        "path": "production/portraits/originals/gomer.png",
+        "sha256": "d6dd58a7215ecfd57a42e112cd0d382595dc18dc044b8200aed9710d53ca18b3",
+        "bytes": 3522060
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/gomer-32aeb12c8762ec5bb50486ac3a7902c0.json",
+        "sha256": "357b895a67e27c3ff000f319362b402449bb7015dfebec5e5274e8c5eb6f46ff",
+        "bytes": 3050
+      }
     }
   },
   "retired_zero_call_assignments": {

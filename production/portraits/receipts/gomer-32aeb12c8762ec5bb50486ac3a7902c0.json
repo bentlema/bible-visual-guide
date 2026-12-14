@@ -1,0 +1,49 @@
+{
+  "person_id": "gomer",
+  "id": "fa8c0a81beeb0add09633a0cd0324228",
+  "attempt": "32aeb12c8762ec5bb50486ac3a7902c0",
+  "dispatch": "3469d3a3780e84ce18e6ac1169c8e24a",
+  "worker": "foreground",
+  "session": "ccfed245-a9d5-4356-b96b-67d0324f3762",
+  "state": "saved",
+  "authorized_at": "2026-12-14T09:23:40+00:00",
+  "assigned_from": "0c50c6c44dfef0d0f10b3ed6bad1174a2e2d850c",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-methuselah-magog/admission.json",
+    "sha256": "0b1b65429d111f0dfed3e1188378d8b0e3f6ed039ba0f95dd4c7e1a67338db26",
+    "bytes": 438
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/gomer-v1.txt",
+    "bytes": 1223,
+    "sha256": "e89e7ebf1cd002bfbcdcce43f333d2f88b291c1df17d1d2e283f92bcea2a019c"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "8a21f2cc09f21188bbdcb1dfa9fdcbe99d47e24458ff9165f5104c465b168876",
+  "dispatch_head": "d6e8846923c30b79250f25c83931d7f02b7e4ae3",
+  "saved_at": "2026-12-14T09:27:12+00:00",
+  "original": {
+    "path": "production/portraits/originals/gomer.png",
+    "sha256": "d6dd58a7215ecfd57a42e112cd0d382595dc18dc044b8200aed9710d53ca18b3",
+    "bytes": 3522060
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Gomer. Identity in Genesis 10:2: Son of Japheth. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: angular cheekbones, short jaw. Eyes: wide brown eyes, heavy inner brows. Nose: long nose with a slightly downturned tip. Hair: dark loose waves, low hairline. Complexion: light olive, warm undertones. Build: sturdy frame, thick neck. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/d6e8846923c30b79250f25c83931d7f02b7e4ae3",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T09:26:43.258809Z",
+  "returned_at": "2026-12-14T09:27:03.406263Z"
+}
