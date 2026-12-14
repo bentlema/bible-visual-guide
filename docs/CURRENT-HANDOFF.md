@@ -6,21 +6,21 @@
 
 ## Current foreground production
 
-Verified December 14 at 15:11 MST on [main](https://github.com/bentlema/bible-visual-guide/commit/9dfbb660fce9063e0acf0a47681df6999993eb8f). Three foreground workers saved 9 of 9 dispatches. Each return has its own recovery ref. No interruptions or repeat calls. The ledger contains 153 saved attempts.
+Verified December 14 at 16:12 MST on [main](https://github.com/bentlema/bible-visual-guide/commit/29e00f0687d6889797f1fc456ae8eaae96ec7afd). Three foreground workers saved 9 of 9 dispatches. Each return has its own recovery ref. No interruptions or repeat calls. The ledger contains 162 saved attempts.
 
-[Full-resolution comparison and individual keys](../production/portraits/keys/20261214-thahash-midian/README.md) and [originals, receipts and recovery refs](../production/portraits/keys/20261214-thahash-midian/receipt.json) cover thahash, maachah, zohar-father-of-ephron, deborah-rebekahs-nurse, keturah, zimran, jokshan, medan, midian. All nine are now owner approved.
+[Full-resolution comparison and individual keys](../production/portraits/keys/20261214-ishbak-eldaah/README.md) and [originals, receipts and recovery refs](../production/portraits/keys/20261214-ishbak-eldaah/receipt.json) cover ishbak, shuah-son-of-keturah, sheba-son-of-jokshan, dedan-son-of-jokshan, ephah, epher, hanoch-son-of-midian, abida, eldaah. All 9 are pending owner review.
 
-The nine Aram son of Kemuel through Gaham approvals were recorded in [the approval and admission commit](https://github.com/bentlema/bible-visual-guide/commit/dce2670fe364bc802a275c498d823bdb35d006e2). 
+The nine Thahash through Midian approvals were recorded in [the approval and admission commit](https://github.com/bentlema/bible-visual-guide/commit/c62adc7c71d735d128f6a6b0c5f9c04a9b40643b). Coverage remains 167 of 387 distinct people.
 
-thahash, maachah, zohar-father-of-ephron · [charge](https://github.com/bentlema/bible-visual-guide/commit/4c56ed7b5214e1f142ebc2ff090c2cb63dbd87d0) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/a83f2cc7259d334bfe1be70bf35214217cc3c122)
+ishbak, shuah-son-of-keturah, sheba-son-of-jokshan · [charge](https://github.com/bentlema/bible-visual-guide/commit/a5e72e4cf83834fc978d1983bd9e6cff5037039f) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/7902a382bb1842d2ba11b0beda54652b19899f9d)
 
-deborah-rebekahs-nurse, keturah, zimran · [charge](https://github.com/bentlema/bible-visual-guide/commit/601032451ccbe44c8f2a511e0225129827fab221) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/aff4f6f31609e8429f415c952f21ff851fe076a8)
+dedan-son-of-jokshan, ephah, epher · [charge](https://github.com/bentlema/bible-visual-guide/commit/970325595f4e320dcb4c46d7a7fc905dc4d98e53) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/dc73e4abe735791423bd67dfa1709424e44fd29c)
 
-jokshan, medan, midian · [charge](https://github.com/bentlema/bible-visual-guide/commit/a954bdbe15cd753abab10aef7e0903710b2a912a) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/9dfbb660fce9063e0acf0a47681df6999993eb8f)
+hanoch-son-of-midian, abida, eldaah · [charge](https://github.com/bentlema/bible-visual-guide/commit/76aaac33b269cc6265e7b466114758b645be219d) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/29e00f0687d6889797f1fc456ae8eaae96ec7afd)
 
-The throughput script verified 120 versions across 119 people in 24 hours, 64 versions in six hours, 9 in one hour and 106 since Boise midnight. The 24-hour count is 20 above 100 and 180 below 300.
+The throughput script verified 129 versions across 128 people in 24 hours, 68 versions in six hours, 9 in one hour and 115 since Boise midnight. The 24-hour count is 29 above 100 and 171 below 300.
 
-At takeover, occurrence 321166cb-94cc-8331-8f4c-372e1a5e0110 was in progress. Prior occurrence 4bc9d117-9504-8326-baac-46906f244612 matched its completed result and all nine Aram son of Kemuel through Gaham receipts. The hourly Coordinator remains active.
+At takeover, occurrence 9dcd8336-d2b0-8328-950c-2e7dbfd62fa6 was in progress. Prior occurrence 321166cb-94cc-8331-8f4c-372e1a5e0110 matched its completed result and all nine Thahash through Midian receipts. The hourly Coordinator remains active.
 
 ## Earlier worker trials
 
@@ -33,7 +33,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates at this save are **ishbak, shuah-son-of-keturah, sheba-son-of-jokshan, dedan-son-of-jokshan, ephah, epher, hanoch-son-of-midian, abida, eldaah**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates at this save are **nebajoth, kedar, adbeel, mibsam, mishma, dumah, massa, hadar-son-of-ishmael, tema**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
