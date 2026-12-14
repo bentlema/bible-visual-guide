@@ -8,9 +8,11 @@ Mark approved the 33 exact v1 likenesses shown in the four pinned indices at 05:
 
 Two previously saved first portraits await Mark’s likeness decision, **Seba** and **Havilah son of Cush**. [Full-size keys and comparison](../production/portraits/keys/20261214-cush-havilah-son-of-cush/README.md). The previous five completed saves and 73 saved ledger attempts are recorded at this checkpoint. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
 
+Sabtah’s [published charge](https://github.com/bentlema/bible-visual-guide/commit/05d2bf40ef85c0458e2c910c9f224aff56efc672) precedes a receiving-process failure during CI exchange. No native call was made. Its charge stays isolated. [Exact manual recovery packet](../production/portraits/incidents/batches/20261214-sabtah-dedan-son-of-raamah/manual-recovery.md).
+
 ## Next eligible work
 
-The live selector returned **sabtah, raamah, sabtecha, sheba-son-of-raamah, dedan-son-of-raamah**. Recheck assignments and continue the [serialized procedure](CONTINUOUS-PORTRAIT-PRODUCTION.md).
+The live selector returned **raamah, sabtecha, sheba-son-of-raamah, dedan-son-of-raamah, sidon**. Recheck assignments and continue the [serialized procedure](CONTINUOUS-PORTRAIT-PRODUCTION.md).
 
 ## Decisions and worker status
 

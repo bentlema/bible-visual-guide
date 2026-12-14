@@ -1,0 +1,11 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "Independent foreground admission reviewer /root/review",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-raamah-sidon/review.json",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-raamah-sidon/source.json",
+    "sha256": "f1e0acb3c038ac37154a8346bf7fee5dc066f6a07492a20200764b594479f4ef",
+    "bytes": 1926
+  }
+}
