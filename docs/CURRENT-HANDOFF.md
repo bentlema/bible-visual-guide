@@ -8,17 +8,21 @@ At 13:58 MST on December 14, the Coordinator reconciled Mark’s two separate ni
 
 ## Current foreground production
 
-Verified December 14 at 13:11 MST on [main](https://github.com/bentlema/bible-visual-guide/commit/a84bba0a3ea3a8505b960149bba3e9e8579064b4). Three directly addressed workers saved 9 of 9 dispatches with dispatch-specific recovery checkpoints. All three calls overlapped in each round, by 7.1, 5.2 and 11.3 seconds respectively. No interruptions or repeat calls. The ledger contains 135 saved attempts.
+Verified December 14 at 14:12 MST on [main](https://github.com/bentlema/bible-visual-guide/commit/739cee8fea5003d4f46e5f8b914dae16d3379d0b). Three foreground workers saved 9 of 9 dispatches. Each return has its own recovery ref. No interruptions or repeat calls. The ledger contains 144 saved attempts.
 
-The [new full-resolution keys and comparison](../production/portraits/keys/20261214-benammi-kemuel/README.md) and [exact fingerprints](../production/portraits/keys/20261214-benammi-kemuel/receipt.json) cover benammi, sarahs-mother, abrahams-mother, abimelechs-wife, ishmaels-wife, phichol-abraham, huz, buz, kemuel. Mark has approved all 18 in these two review groups.
+[Full-resolution comparison and individual keys](../production/portraits/keys/20261214-aram-son-of-kemuel-gaham/README.md) and [originals, receipts and recovery refs](../production/portraits/keys/20261214-aram-son-of-kemuel-gaham/receipt.json) cover aram-son-of-kemuel, chesed, hazo, pildash, jidlaph, bethuel, reumah, tebah, gaham. All 9 are pending owner review.
 
-- benammi, sarahs-mother, abrahams-mother · [charge](https://github.com/bentlema/bible-visual-guide/commit/5d147c5901dae065b854c52d4cbb905833793c04) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/941c30e516b1d0477a51f86e7b00da49c852c0ba)
-- abimelechs-wife, ishmaels-wife, phichol-abraham · [charge](https://github.com/bentlema/bible-visual-guide/commit/3356a2b8f24243d4c1ed76ec0fb9f005d10bca84) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/1842525e56fdb09ed78bee6cd469f809b1d635b6)
-- huz, buz, kemuel · [charge](https://github.com/bentlema/bible-visual-guide/commit/2a24ffa760b1555bb0198cd4855b42bac4b1ec4c) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/a84bba0a3ea3a8505b960149bba3e9e8579064b4)
+Both preceding nine-person groups were recorded in [the approval and admission commit](https://github.com/bentlema/bible-visual-guide/commit/0393327b93d18e9a23349fc437d13efcaf45bfbd). Coverage remains 149 of 387 distinct people.
 
-The throughput script verified 102 original versions across 101 people in the past 24 hours, 56 in six hours, 9 in one hour and 88 since Boise midnight. The 24-hour total is 2 above 100 and 198 below 300.
+aram-son-of-kemuel, chesed, hazo · [charge](https://github.com/bentlema/bible-visual-guide/commit/f835f7b6001baf8491ce83dd094c030bc5d4f1e1) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/2e5b9718590c14c219b07c06eba3e4a8be585941)
 
-Occurrence 0057ee9c-2a48-832f-b7b5-b98547025f5a was in progress at takeover. The preceding completed result matches 3ad1a30e-7050-8322-81a8-4392f3ee00fa and its nine published receipts through Moab. The hourly Coordinator remains active.
+pildash, jidlaph, bethuel · [charge](https://github.com/bentlema/bible-visual-guide/commit/adabe2e95ac437b15aa7a4a9882e417826408114) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/913b2acd1deb414489daf3c0e5e2d44766af4ec5)
+
+reumah, tebah, gaham · [charge](https://github.com/bentlema/bible-visual-guide/commit/29ffe544f4135f89c309e543de5241ba25efd8bd) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/739cee8fea5003d4f46e5f8b914dae16d3379d0b)
+
+The throughput script verified 111 versions across 110 people in 24 hours, 61 versions in six hours, 9 in one hour and 97 since Boise midnight. The 24-hour count is 11 above 100 and 189 below 300.
+
+At takeover, occurrence 4bc9d117-9504-8326-baac-46906f244612 was in progress. Prior occurrence 0057ee9c-2a48-832f-b7b5-b98547025f5a matched its completed result and all nine Ben-ammi through Kemuel receipts. The hourly Coordinator remains active.
 
 ## Earlier worker trials
 
@@ -31,7 +35,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates at this save are **aram-son-of-kemuel, chesed, hazo, pildash, jidlaph, bethuel, reumah, tebah, gaham**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates at this save are **thahash, maachah, zohar-father-of-ephron, deborah-rebekahs-nurse, keturah, zimran, jokshan, medan, midian**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
