@@ -2,15 +2,15 @@
 
 ## Production and owner review
 
-**158 of 387 distinct people have approved likenesses.** On December 14 at 14:21 MST Mark approved the nine exact [Genesis 22 v1 originals](../production/portraits/keys/20261214-aram-son-of-kemuel-gaham/owner-decisions.json). Aram in this packet is Kemuel’s son. The Shemeber–Moab and Ben-ammi–Kemuel decisions were published at 0393327. Simeon v2 remains approved and v1 remains historical.
+**167 of 387 distinct people have approved likenesses.** Mark approved all nine [Thahash through Midian v1 portraits](../production/portraits/keys/20261214-thahash-midian/owner-decisions.json) on December 14 at 15:41 MST. On December 14 at 14:21 MST Mark approved the nine exact [Genesis 22 v1 originals](../production/portraits/keys/20261214-aram-son-of-kemuel-gaham/owner-decisions.json). Aram in this packet is Kemuel’s son. The Shemeber–Moab and Ben-ammi–Kemuel decisions were published at 0393327. Simeon v2 remains approved and v1 remains historical.
 
 ## Current foreground production
 
 Verified December 14 at 15:11 MST on [main](https://github.com/bentlema/bible-visual-guide/commit/9dfbb660fce9063e0acf0a47681df6999993eb8f). Three foreground workers saved 9 of 9 dispatches. Each return has its own recovery ref. No interruptions or repeat calls. The ledger contains 153 saved attempts.
 
-[Full-resolution comparison and individual keys](../production/portraits/keys/20261214-thahash-midian/README.md) and [originals, receipts and recovery refs](../production/portraits/keys/20261214-thahash-midian/receipt.json) cover thahash, maachah, zohar-father-of-ephron, deborah-rebekahs-nurse, keturah, zimran, jokshan, medan, midian. All 9 are pending owner review.
+[Full-resolution comparison and individual keys](../production/portraits/keys/20261214-thahash-midian/README.md) and [originals, receipts and recovery refs](../production/portraits/keys/20261214-thahash-midian/receipt.json) cover thahash, maachah, zohar-father-of-ephron, deborah-rebekahs-nurse, keturah, zimran, jokshan, medan, midian. All nine are now owner approved.
 
-The nine Aram son of Kemuel through Gaham approvals were recorded in [the approval and admission commit](https://github.com/bentlema/bible-visual-guide/commit/dce2670fe364bc802a275c498d823bdb35d006e2). Coverage remains 158 of 387 distinct people.
+The nine Aram son of Kemuel through Gaham approvals were recorded in [the approval and admission commit](https://github.com/bentlema/bible-visual-guide/commit/dce2670fe364bc802a275c498d823bdb35d006e2). 
 
 thahash, maachah, zohar-father-of-ephron · [charge](https://github.com/bentlema/bible-visual-guide/commit/4c56ed7b5214e1f142ebc2ff090c2cb63dbd87d0) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/a83f2cc7259d334bfe1be70bf35214217cc3c122)
 

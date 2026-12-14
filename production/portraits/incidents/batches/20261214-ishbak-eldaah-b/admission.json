@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-ishbak-eldaah-b/source.json",
+    "sha256": "7e0cfb7a2528584776323ce535779c8fc7456f44671f950f455be3a8e524d8a9",
+    "bytes": 4339
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-ishbak-eldaah-b/review.json",
+    "sha256": "37e19c32853ccf177648bfcafecbf5b3f7904595098457c5877233151230e0f6",
+    "bytes": 670
+  }
+}
