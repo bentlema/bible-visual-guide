@@ -46,7 +46,7 @@ def fresh(queue, source):
               and (expires - observed).total_seconds() <= 3600, "Trial admission expired")
 
 
-def publish(queue, base, paths, message, exchange):
+def publish(queue, base, paths, message, exchange, validate_draft=None):
     git = lambda *args: q.git(queue.root, *args)
     git("add", "--", *map(str, paths))
     git("commit", "-m", message, "--", *map(str, paths))
@@ -56,6 +56,8 @@ def publish(queue, base, paths, message, exchange):
     for path in paths:
         q.require(git("rev-parse", draft + ":" + str(path)) == git("hash-object", "--no-filters", str(path)),
                   "Draft and verified working bytes differ")
+    if validate_draft is not None:
+        validate_draft(base, draft)
     reply = exchange({"action": "publish", "draft": draft, "tree": tree, "expected": base,
                       "paths": list(map(str, paths)), "message": message})
     # Fetch the actual live branch independently of the publisher's receipt.
