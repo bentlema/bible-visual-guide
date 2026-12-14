@@ -2288,7 +2288,7 @@
       "dispatch": "4e38591d07ffb710b77be4a617b8797e",
       "worker": "foreground",
       "session": "333adbe9-6253-4a9f-a33a-f19d9a31f3ea",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T08:21:27+00:00",
       "assigned_from": "75805061e96e82efe4b8c57f1684a8822e75a173",
       "execution_kind": "independent-portrait-batch",
@@ -2307,7 +2307,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "6fd583884aa1ed67a0c08bd1b4924a9a020f1b1b9d635fe331c15b2767959517"
+      "profile_record_sha256": "6fd583884aa1ed67a0c08bd1b4924a9a020f1b1b9d635fe331c15b2767959517",
+      "dispatch_head": "7f6eff57c59ad051324acd072b6416b22e16d066",
+      "saved_at": "2026-12-14T08:26:13+00:00",
+      "original": {
+        "path": "production/portraits/originals/mahalaleel.png",
+        "sha256": "883f6248812205b06dc96b43f6c320a4906bd40fdacd3727bf0672662bac01f8",
+        "bytes": 3348213
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/mahalaleel-1d04566ad764eeeddc8595ef50d66a51.json",
+        "sha256": "5fcb100c92a181e2d7db17185ef938f85cfc9e2a1db10f6f7c23b5fd7bf37c64",
+        "bytes": 3107
+      }
     }
   },
   "retired_zero_call_assignments": {

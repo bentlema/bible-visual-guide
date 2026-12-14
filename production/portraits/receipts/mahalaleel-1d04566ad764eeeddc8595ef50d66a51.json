@@ -1,0 +1,49 @@
+{
+  "person_id": "mahalaleel",
+  "id": "f3f9b30bdecb7c35af26bef115139169",
+  "attempt": "1d04566ad764eeeddc8595ef50d66a51",
+  "dispatch": "4e38591d07ffb710b77be4a617b8797e",
+  "worker": "foreground",
+  "session": "333adbe9-6253-4a9f-a33a-f19d9a31f3ea",
+  "state": "saved",
+  "authorized_at": "2026-12-14T08:21:27+00:00",
+  "assigned_from": "75805061e96e82efe4b8c57f1684a8822e75a173",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-cainan-enoch/admission.json",
+    "sha256": "70896364b1262904a5bf7d03f028a335d932af442f48adc535661e45e2f569f2",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/mahalaleel-v1.txt",
+    "bytes": 1233,
+    "sha256": "bd85018e8c224aa2b6c598ff2a2ae03a9b99b4dab7e187b4ee633c06e77a3f95"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "6fd583884aa1ed67a0c08bd1b4924a9a020f1b1b9d635fe331c15b2767959517",
+  "dispatch_head": "7f6eff57c59ad051324acd072b6416b22e16d066",
+  "saved_at": "2026-12-14T08:26:13+00:00",
+  "original": {
+    "path": "production/portraits/originals/mahalaleel.png",
+    "sha256": "883f6248812205b06dc96b43f6c320a4906bd40fdacd3727bf0672662bac01f8",
+    "bytes": 3348213
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Mahalaleel. Identity in Genesis 5:12: Son of Cainan. Physical details below are proposed artistic choices unless the passage states them. Adult parental generation; quoted ages fix chronology. Do not scale ancient lifespans into a modern age. Face: short oval, full cheeks. Eyes: deep-set dark brown eyes beneath straight brows. Nose: angular bridge, broad rounded base. Hair: dark loose waves, low hairline. Complexion: umber with a neutral undertone. Build: long-limbed, narrow frame. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a broad, softly rounded forehead. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7f6eff57c59ad051324acd072b6416b22e16d066#dispatch-4e38591d07ffb710b77be4a617b8797e",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T08:25:12.940Z",
+  "returned_at": "2026-12-14T08:25:31.857Z"
+}
