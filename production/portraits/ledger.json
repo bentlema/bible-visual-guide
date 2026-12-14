@@ -2468,7 +2468,7 @@
       "dispatch": "c011391165a974940f0ca2e1cdf6a73e",
       "worker": "foreground",
       "session": "ccfed245-a9d5-4356-b96b-67d0324f3762",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T09:08:26+00:00",
       "assigned_from": "2d49b5c88c85d95e15d8139e208f65364c2487fd",
       "execution_kind": "independent-portrait-batch",
@@ -2487,7 +2487,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "fb20adbdeb7ef4875bdb180ec9e79fefd54f4322ab9ed66a4ef6513c9cd0ead6"
+      "profile_record_sha256": "fb20adbdeb7ef4875bdb180ec9e79fefd54f4322ab9ed66a4ef6513c9cd0ead6",
+      "dispatch_head": "aec089b2e941cb31b838b1cb57bb86b42741339e",
+      "saved_at": "2026-12-14T09:12:26+00:00",
+      "original": {
+        "path": "production/portraits/originals/lamech-father-of-noah.png",
+        "sha256": "f29b601643b9eb25389f7dc9e24002ba643e193a66a20d27a404dfe0f4bdbc4e",
+        "bytes": 3505634
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/lamech-father-of-noah-502d6c6f640a603724abc57f16277177.json",
+        "sha256": "2d6ccfff0ddba817e77505f511a03986b0a3bf5781fae5777f627b3fb7e235ee",
+        "bytes": 3141
+      }
     }
   },
   "retired_zero_call_assignments": {

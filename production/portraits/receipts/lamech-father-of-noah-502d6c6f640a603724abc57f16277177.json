@@ -1,0 +1,49 @@
+{
+  "person_id": "lamech-father-of-noah",
+  "id": "b32d82a78836bf9d7f081b96524d13b9",
+  "attempt": "502d6c6f640a603724abc57f16277177",
+  "dispatch": "c011391165a974940f0ca2e1cdf6a73e",
+  "worker": "foreground",
+  "session": "ccfed245-a9d5-4356-b96b-67d0324f3762",
+  "state": "saved",
+  "authorized_at": "2026-12-14T09:08:26+00:00",
+  "assigned_from": "2d49b5c88c85d95e15d8139e208f65364c2487fd",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-methuselah-magog/admission.json",
+    "sha256": "0b1b65429d111f0dfed3e1188378d8b0e3f6ed039ba0f95dd4c7e1a67338db26",
+    "bytes": 438
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/lamech-father-of-noah-v1.txt",
+    "bytes": 1266,
+    "sha256": "fd325a42a5f5ad9f2adc076394936e05dc82ffa3a42b82769ae29ea2f6db9ce1"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "fb20adbdeb7ef4875bdb180ec9e79fefd54f4322ab9ed66a4ef6513c9cd0ead6",
+  "dispatch_head": "aec089b2e941cb31b838b1cb57bb86b42741339e",
+  "saved_at": "2026-12-14T09:12:26+00:00",
+  "original": {
+    "path": "production/portraits/originals/lamech-father-of-noah.png",
+    "sha256": "f29b601643b9eb25389f7dc9e24002ba643e193a66a20d27a404dfe0f4bdbc4e",
+    "bytes": 3505634
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Lamech. Identity in Genesis 5:25: Son of Methuselah. Physical details below are proposed artistic choices unless the passage states them. Adult parental generation; quoted ages fix chronology. Do not scale ancient lifespans into a modern age. Face: broad square jaw, narrow temples. Eyes: deep-set dark brown eyes beneath straight brows. Nose: gently convex bridge, narrow tip. Hair: dense dark coils, rounded hairline. Complexion: olive with a golden undertone. Build: sturdy frame, thick neck. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a rounded outer ear with a small attached lobe. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/aec089b2e941cb31b838b1cb57bb86b42741339e",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T09:11:55.649923Z",
+  "returned_at": "2026-12-14T09:12:16.499725Z"
+}
