@@ -4,6 +4,15 @@
 
 <!-- issue18-runtime -->
 
+## December 13 · Simeon v2 saved and independently compared with Reuben v1
+
+Mark authorized exactly one correction with “Approve one Simeon v2 render.” [PR #27](https://github.com/bentlema/bible-visual-guide/pull/27) independently reviewed the versioned production path. [Admission](https://github.com/bentlema/bible-visual-guide/commit/800e271) and [charge](https://github.com/bentlema/bible-visual-guide/commit/646b046) preceded the single native call. The [saved original and receipt](https://github.com/bentlema/bible-visual-guide/commit/3b1cc27be1afc16efd229958ee71df8d650d53d9) passed [push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49217355771). The returned 1086 × 1448 PNG is 3,274,516 bytes, SHA-256 `2dd838fbfa16e4d519dd3b41a47181f42a4694b1005945029705e774d20f6d98`. All 39 prior assignments matched the pre-correction ledger. All original v1 files and charges are preserved.
+
+Independent art direction recommends Simeon v2 for owner review. His tapered, cleft chin and narrower eyes distinguish him from Reuben v1 in the grayscale face comparison. Their nose bases remain similar. [Full-resolution labeled keys, face crops and review](../production/portraits/keys/simeon-v2-review/README.md). Mark’s separate likeness decisions for Reuben v1 and Simeon v2 are pending. Zilpah v1 is owner-approved. Bilhah is finished.
+
+Coordinator 000003 continues hourly. There are 334 unassigned identities. PR #26 continues transport and recovery qualification for the two-worker trial. A/B and the reviewer finished, C and Watchdog 000008 remain paused, Tubalcain is recover-only and narrative production is disabled.
+
+
 ## December 13 · Zilpah approved; Simeon v2 proposed
 
 Mark approved the displayed Zilpah v1 adult likeness at 20:28 Boise. On main `e421c76`, an independent check matched the 3,761,508 original bytes to the source receipt and verified that every portrait pixel matched both labeled keys. The saved assignment already exists. [Exact decision and source pins](../production/portraits/keys/jacob-household-trial/owner-decisions.json).
