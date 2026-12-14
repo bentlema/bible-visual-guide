@@ -1,0 +1,49 @@
+{
+  "person_id": "thahash",
+  "id": "dc65e8b6b1f1d54c4e38ae6b9285163a",
+  "attempt": "3bb1db1c486da9b70e5eb457fe7b4523",
+  "dispatch": "1f9fee5e52c8d7b51da546e6b904a5f5",
+  "worker": "foreground",
+  "session": "095a9b311c47425670cd1ca51faa31a0",
+  "state": "saved",
+  "authorized_at": "2026-12-14T22:04:20+00:00",
+  "assigned_from": "dce2670fe364bc802a275c498d823bdb35d006e2",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-thahash-midian-a/admission.json",
+    "sha256": "e336a7f3b58258ab3a0c7a3dfe62107eab03f8a820f7bf0c5f868f9a78000d3a",
+    "bytes": 438
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/thahash-v1.txt",
+    "bytes": 1234,
+    "sha256": "b7b64828126b0b8287bf989d17347c75e1a8048800d267c5287cd5533aecc242"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "3cb72bb3feebdc7e89d6be58d319cb8c3d17ddd4349065b99bdbe4db207a99ae",
+  "dispatch_head": "4c56ed7b5214e1f142ebc2ff090c2cb63dbd87d0",
+  "saved_at": "2026-12-14T22:06:18+00:00",
+  "original": {
+    "path": "production/portraits/originals/thahash.png",
+    "sha256": "a7832e32082127d1f437323baa62512205c51418f5622b926847935cd2d7c936",
+    "bytes": 3726690
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Thahash. Identity in Genesis 22:24: Child borne by Reumah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide forehead, small cleft chin. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: long nose with a slightly downturned tip. Hair: dark loose waves, low hairline. Complexion: umber with a neutral undertone. Build: broad torso, short neck. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/4c56ed7b5214e1f142ebc2ff090c2cb63dbd87d0#dispatch-1f9fee5e52c8d7b51da546e6b904a5f5",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T22:05:08.554Z",
+  "returned_at": "2026-12-14T22:05:29.748Z"
+}
