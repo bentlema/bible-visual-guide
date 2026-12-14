@@ -1,0 +1,49 @@
+{
+  "person_id": "peleg",
+  "id": "7157c708b7cae19b4177b44671ac4681",
+  "attempt": "2ee1004a0d2f4b57bdf80e97ca2b9a1d",
+  "dispatch": "4200ead53e93310349a2d2a68f7ace5c",
+  "worker": "foreground",
+  "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
+  "state": "saved",
+  "authorized_at": "2026-12-14T16:11:56+00:00",
+  "assigned_from": "240d3a806dbc35c7166eb8e84a597b2414daddb9",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-eber-sheleph/admission.json",
+    "sha256": "22e18b979b4073f8838734ae2c7d41dde55309f9207e5213c2d61b7f110093e2",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/peleg-v1.txt",
+    "bytes": 1220,
+    "sha256": "659c27a0f8e89348be5fc3fc9d17590687dfcba6e5e33781c0942d46c027e49a"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "ce356d6f9826c076556330090d6b9e0516615bcee7607b4f55c56316dda7ec5b",
+  "dispatch_head": "f85611c4a5550d217827962ff7dd5f76876c28f2",
+  "saved_at": "2026-12-14T16:17:18+00:00",
+  "original": {
+    "path": "production/portraits/originals/peleg.png",
+    "sha256": "16b7b9d66f64821d9b9be085bb5e08d8356e9b291d7e2e9213b95d73a6168621",
+    "bytes": 3466761
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Peleg. Identity in Genesis 10:25: Son of Eber. Physical details below are proposed artistic choices unless the passage states them. Adult parental generation; quoted ages fix chronology. Do not scale ancient lifespans into a modern age. Face: high forehead, long straight jaw. Eyes: wide brown eyes, heavy inner brows. Nose: high bridge, blunt tip. Hair: dark loose waves, low hairline. Complexion: olive with a golden undertone. Build: broad torso, short neck. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a rounded outer ear with a small attached lobe. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/f85611c4a5550d217827962ff7dd5f76876c28f2#dispatch-4200ead53e93310349a2d2a68f7ace5c",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T16:16:24Z",
+  "returned_at": "2026-12-14T16:16:46Z"
+}

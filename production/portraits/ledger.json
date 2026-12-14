@@ -4097,7 +4097,7 @@
       "dispatch": "4200ead53e93310349a2d2a68f7ace5c",
       "worker": "foreground",
       "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T16:11:56+00:00",
       "assigned_from": "240d3a806dbc35c7166eb8e84a597b2414daddb9",
       "execution_kind": "independent-portrait-batch",
@@ -4116,7 +4116,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "ce356d6f9826c076556330090d6b9e0516615bcee7607b4f55c56316dda7ec5b"
+      "profile_record_sha256": "ce356d6f9826c076556330090d6b9e0516615bcee7607b4f55c56316dda7ec5b",
+      "dispatch_head": "f85611c4a5550d217827962ff7dd5f76876c28f2",
+      "saved_at": "2026-12-14T16:17:18+00:00",
+      "original": {
+        "path": "production/portraits/originals/peleg.png",
+        "sha256": "16b7b9d66f64821d9b9be085bb5e08d8356e9b291d7e2e9213b95d73a6168621",
+        "bytes": 3466761
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/peleg-2ee1004a0d2f4b57bdf80e97ca2b9a1d.json",
+        "sha256": "08f7763b33195672bb26e0b6afa833b629630097c842f8b6c2d698cbc8837626",
+        "bytes": 3071
+      }
     }
   },
   "retired_zero_call_assignments": {
