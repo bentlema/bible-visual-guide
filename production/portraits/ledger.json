@@ -2648,7 +2648,7 @@
       "dispatch": "5158a3c6c536dd71cf7af37023c39f65",
       "worker": "foreground",
       "session": "564918bb-864d-4d89-b345-53def269f8c7",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T10:00:41+00:00",
       "assigned_from": "f53f4082b4552ffc68cf3e09e2393239bfa91b38",
       "execution_kind": "independent-portrait-batch",
@@ -2667,7 +2667,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "f7f8d72b644eafbe2a68f7d006c971c090966c35d5de3fa5e3f91737c7d7f52e"
+      "profile_record_sha256": "f7f8d72b644eafbe2a68f7d006c971c090966c35d5de3fa5e3f91737c7d7f52e",
+      "dispatch_head": "d1e5cc22b849be089677d20410060122f75d77d8",
+      "saved_at": "2026-12-14T10:04:17+00:00",
+      "original": {
+        "path": "production/portraits/originals/madai.png",
+        "sha256": "47c5f6bb919d952f0d47a3b64502d3222f0ef3dc9afa6e8578b6850778e431b8",
+        "bytes": 3429420
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1102,
+        "height": 1428
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/madai-80a8788fdeaa7f93920631fa2bc75eee.json",
+        "sha256": "5c60e13f3817abf250864b7e74afe7f6b573b9987a1057c75df00a95be9d4404",
+        "bytes": 3074
+      }
     }
   },
   "retired_zero_call_assignments": {
