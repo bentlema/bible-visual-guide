@@ -3665,7 +3665,7 @@
       "dispatch": "20634c89c19516605a6ec8777a521894",
       "worker": "foreground",
       "session": "298ff8ee-3960-42ef-bb3c-355dcfffaa85",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T14:20:31+00:00",
       "assigned_from": "497570f8757039a76bbc85018dae4189a6acbfac",
       "execution_kind": "independent-portrait-batch",
@@ -3684,7 +3684,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "137e1ee8e6ff345dab88e04382925fc594d2409870ae1606940c7031b5b6da66"
+      "profile_record_sha256": "137e1ee8e6ff345dab88e04382925fc594d2409870ae1606940c7031b5b6da66",
+      "dispatch_head": "6c14af7a47d9ab99c3b836d139aba31ea2a324a7",
+      "saved_at": "2026-12-14T14:25:23+00:00",
+      "original": {
+        "path": "production/portraits/originals/asshur.png",
+        "sha256": "de3ac15cac9edcfaab7430d7a14e841b04e7ba594b11219da1a15c3a49f40918",
+        "bytes": 3451277
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/asshur-35ebb1e4d57aa9359e95febe43ed99bd.json",
+        "sha256": "7dc4e67dc3097ddad7af7a4dd755ade61a76893a85bce15fdb515c9d5d0326ee",
+        "bytes": 3059
+      }
     }
   },
   "retired_zero_call_assignments": {
