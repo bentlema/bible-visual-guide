@@ -1,0 +1,15 @@
+{
+  "sha256": "966841fb7771c9fced0d51bb21fb1a0d243b23325cdab559c5bd95ddb8421880",
+  "blob": "e286109e38d273c27b5290763fe37a47d9cfa1bf",
+  "bytes": 3394720,
+  "person": "obal",
+  "execution": "/root/portrait_one",
+  "charge": "752203976ba88941b66c7cf6a67c68a392e14d33",
+  "dispatch": "af7694bb61d36999f0782145e78def58",
+  "outcome": "original-returned",
+  "submitted_at": "2026-12-14T17:57:02.046Z",
+  "returned_at": "2026-12-14T17:57:21.717Z",
+  "provider_usage": "unavailable",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/752203976ba88941b66c7cf6a67c68a392e14d33#dispatch-af7694bb61d36999f0782145e78def58",
+  "recovery": "recovery/portrait-af7694bb61d36999f0782145e78def58"
+}
