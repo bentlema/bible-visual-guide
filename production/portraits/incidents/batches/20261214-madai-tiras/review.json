@@ -1,0 +1,11 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "Independent foreground admission reviewer /root/review",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-madai-tiras/review.json",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-madai-tiras/source.json",
+    "bytes": 1895,
+    "sha256": "b1bfa1a1ff9eccd52506eed888bb0bd976b0cf2a9db32c06aabd60332914f758"
+  }
+}
