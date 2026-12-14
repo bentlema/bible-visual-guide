@@ -4765,6 +4765,60 @@
         "sha256": "39fa83b93bc6931a03241ff0f28ba40fd291f74d5e98a53448a67bafb40c7542",
         "bytes": 3150
       }
+    },
+    "reu": {
+      "id": "26229b74a98c2ba83d7fd3554d4dee1d",
+      "attempt": "0ba9ad854ebf544b70c8e61a68f82286",
+      "dispatch": "f67fe1a035305fbe8b6536e911fd35b0",
+      "worker": "foreground",
+      "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T18:03:00+00:00",
+      "assigned_from": "e3eab01230c2cb2e758056c0ed92d52e65ac65bb",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/admission.json",
+        "sha256": "bcdacec805de497287aec49fe076e036b89cad494d47a4fb4e8616c5cfe8ab5b",
+        "bytes": 468
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/reu-v1.txt",
+        "bytes": 1256,
+        "sha256": "5ecb2388cc4ec6de7559be52e3c538e10f1364e28c6ccaa71a214a481db9ddd0"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "851fd0c7e951ac047040afaf2432800540c2ff32ec4d518a1cc93157ad810e93"
+    },
+    "serug": {
+      "id": "198aa4cd15e0a02a161761feb3089d17",
+      "attempt": "1debd3a6ff6d0c98f0a045a30390c326",
+      "dispatch": "e8220ae5adc1f2e0e38b4ad977c5c366",
+      "worker": "foreground",
+      "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T18:03:00+00:00",
+      "assigned_from": "e3eab01230c2cb2e758056c0ed92d52e65ac65bb",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-2/admission.json",
+        "sha256": "4786671800e5a161dbf484f90c500758c91e46e0b4bd95434ddf3ad357fab93a",
+        "bytes": 468
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/serug-v1.txt",
+        "bytes": 1217,
+        "sha256": "172651b46a8519d0773b239fb19d973d66b5f53b4f59bc8429349c4fa125850e"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "321733c7f9183edfa2f6af602f1967e17505ac2b1c7fc09ab44a1665e0368054"
     }
   },
   "retired_zero_call_assignments": {
