@@ -2056,6 +2056,33 @@
         "sha256": "1905188897cd27ebd7dcceeed9af8a213ac0c504bf32e4b1df3950853b87b649",
         "bytes": 3070
       }
+    },
+    "zebulun": {
+      "id": "1bc608d06f23ee43a56a9f75d6d62cae",
+      "attempt": "41e7db37b88a70b790da256f2a9253a7",
+      "dispatch": "9a22ba0a6cccafadc3a92cfe2b6b7f7e",
+      "worker": "foreground",
+      "session": "e24b1e13-5afe-46d0-bd67-4a8a796feefd",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T06:50:02+00:00",
+      "assigned_from": "efb062019c3c6a24a05f6f2227cb1d93c79089a5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-asher-joseph/admission.json",
+        "sha256": "35bf264a474bb8c947d1992f960246f78fbc784de495b0ffbaae168ebbeb5e1d",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/zebulun-v1.txt",
+        "bytes": 1247,
+        "sha256": "a3a2bf0dabdce9e30701e2ab9324df9545e4c50477ac12c7047b639a8cf1f6e7"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "2cb31eadf812a648cd241b20ce89669dfc0d28da3373704eb84100ffc71b1b2a"
     }
   },
   "retired_zero_call_assignments": {
