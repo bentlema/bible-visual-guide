@@ -4495,6 +4495,60 @@
         "sha256": "a06ae6f4881a50b15dd7385f2a1abe7fe79ab2aa3b8a689f644d58b6fa025d5f",
         "bytes": 3077
       }
+    },
+    "obal": {
+      "id": "42e41e2d7aaa9532bf5c8797877a6756",
+      "attempt": "58ce61c12c4e09cfb092c4ddf93c93ae",
+      "dispatch": "af7694bb61d36999f0782145e78def58",
+      "worker": "foreground",
+      "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T17:56:13+00:00",
+      "assigned_from": "96a24581a59b50173fa547851e235d2231be454e",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/admission.json",
+        "sha256": "bcdacec805de497287aec49fe076e036b89cad494d47a4fb4e8616c5cfe8ab5b",
+        "bytes": 468
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/obal-v1.txt",
+        "bytes": 1235,
+        "sha256": "9976931bf127d4e88215575e2fab151ad090d910598fe0036ceec88364daa574"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "31b73b74b8633af7eef37a5aee3ff508ba2fbc0a48bf12fe883777eacbd0a32d"
+    },
+    "abimael": {
+      "id": "4a706ec3baa65d10a59ce4732c08a25f",
+      "attempt": "14203aa3ee30c26112d3759dbe792633",
+      "dispatch": "2eb30d640883acc3379a4eb53088a7ce",
+      "worker": "foreground",
+      "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T17:56:13+00:00",
+      "assigned_from": "96a24581a59b50173fa547851e235d2231be454e",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-2/admission.json",
+        "sha256": "4786671800e5a161dbf484f90c500758c91e46e0b4bd95434ddf3ad357fab93a",
+        "bytes": 468
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/abimael-v1.txt",
+        "bytes": 1243,
+        "sha256": "f3b9899dc39654d531b7d1e318f4f96c81882bdbafdf9d3ca7bd7976b53d0cc6"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "778f76e34168370c688dd3f42b2743f9b9a774f849b27c63b2f40b10af3f6df0"
     }
   },
   "retired_zero_call_assignments": {
