@@ -2101,6 +2101,33 @@
         "sha256": "d3d94780de7fcad1c705637654f2938dd39acfade969a0252970a95d7b105089",
         "bytes": 3070
       }
+    },
+    "dinah": {
+      "id": "405fcf11042cd6a9d173c96139db04a0",
+      "attempt": "04f5d333b50e7a44d5e5bffe1958265c",
+      "dispatch": "c1e7b83afcb2db62f2b6d09f13f30ab7",
+      "worker": "foreground",
+      "session": "e24b1e13-5afe-46d0-bd67-4a8a796feefd",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T06:56:02+00:00",
+      "assigned_from": "cf11cd5062c15464e81c6bf384ebadc01ccd6066",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-asher-joseph/admission.json",
+        "sha256": "35bf264a474bb8c947d1992f960246f78fbc784de495b0ffbaae168ebbeb5e1d",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/dinah-v1.txt",
+        "bytes": 1375,
+        "sha256": "eeaaf6295450c60c4e43987ddcbdf7df3c797c30c7d865f165cacfb5369415f5"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "11d88c3c2b0ae9376c0ae711ffffc126e1630b189912b90a717b43674e0bf98c"
     }
   },
   "retired_zero_call_assignments": {
