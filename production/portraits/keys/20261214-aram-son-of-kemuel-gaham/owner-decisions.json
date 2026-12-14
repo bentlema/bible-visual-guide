@@ -1,0 +1,386 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-14T14:21:24-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_2c82629ff5708191b4acfcdaed2e784e",
+    "reply_to": "Sentinel_c03b5d6c75d08191914816105131ade6",
+    "quote": "Approve all nine",
+    "review_checkpoint": "33a55a6746130feb7817636733301e30b292e22e"
+  },
+  "scope": "All nine listed v1 likenesses on this sheet only.",
+  "source_commit": "739cee8fea5003d4f46e5f8b914dae16d3379d0b",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/receipt.json",
+    "sha256": "430eb3b58ca75157a73798a3cebbfdea9c3d986d6dc1d423c267d7409b567d73",
+    "bytes": 8448
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/comparison-key.jpg",
+    "sha256": "2c81988d4a1522765eed0b11e0857042496fb147a28384b061a451bce60f1bbc",
+    "bytes": 4240845
+  },
+  "verified_against": "41a84ff16930feaaf5f3b732d703bd25aebc8167",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "aram-son-of-kemuel",
+      "name": "Aram",
+      "reference": "Genesis 22:21",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "5c22a396a2c85bf6085eb698d657d098",
+      "dispatch": "7c696e071a49ebbf7540f8497f7d7cfa",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/aram-son-of-kemuel/profile_v1",
+      "profile_record_sha256": "d6b15cc42d37394b63047d554e5c17496ff2040d031c16538370d2533eb4ecc8",
+      "prompt": {
+        "path": "production/portraits/prompts/aram-son-of-kemuel-v1.txt",
+        "bytes": 1236,
+        "sha256": "7dc34e97f6d38f2106e999968eabd3f7e7d904fc7dc90ba4ea8755cd9ea294ce"
+      },
+      "original": {
+        "path": "production/portraits/originals/aram-son-of-kemuel.png",
+        "sha256": "e2a27877fdc7c62699c07a794e634ccb807b1ad85dd306643081f9a32cd8f005",
+        "bytes": 3355067
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/aram-son-of-kemuel-f49e1b675e335263661c864c1461badb.json",
+        "sha256": "f855a33f6bc22674c32b24662857b4054777d8826806ed0b9439ffef9e9801a2",
+        "bytes": 3130
+      },
+      "attempt": "f49e1b675e335263661c864c1461badb",
+      "assignment": "59667258cb8bff6107c0eea184940ce2",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/aram-son-of-kemuel-key.jpg",
+        "sha256": "9c92d49129dafc7d025b5c68dc8f4767304afe0e893f3c8b1ce8c937944241f0",
+        "bytes": 1024890
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "chesed",
+      "name": "Chesed",
+      "reference": "Genesis 22:22",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "256c8f31aa52e14273e2881faabf1f04",
+      "dispatch": "5c286ce60c0cca018e3ba672d719fc4d",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/chesed/profile_v1",
+      "profile_record_sha256": "24eff7d39b655b15df7a4527f3a29e7dfcd707ffcb9b2bcb4378323131471343",
+      "prompt": {
+        "path": "production/portraits/prompts/chesed-v1.txt",
+        "bytes": 1228,
+        "sha256": "f07b7e59101e73298804ca9283317772cae3057d2dcea061e3e88e77254c3215"
+      },
+      "original": {
+        "path": "production/portraits/originals/chesed.png",
+        "sha256": "e32e40e9a5cbf374ac508fff68c7c3b35393d1ef09079e008e5f0632323389f7",
+        "bytes": 3725354
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/chesed-d206e169e915fb8ae16f1f52c708af8f.json",
+        "sha256": "1eb8f7c5a0db5bb4ec2fb89482b17aec464874f16ed0737e6307d806b629c463",
+        "bytes": 3086
+      },
+      "attempt": "d206e169e915fb8ae16f1f52c708af8f",
+      "assignment": "6bbc2fa4317040f743568432b19d3589",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/chesed-key.jpg",
+        "sha256": "06e0f672f1685d9adab6abb6a61e37e6938e4c13a26afef488cdb450ccf0464e",
+        "bytes": 1107811
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hazo",
+      "name": "Hazo",
+      "reference": "Genesis 22:22",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "3e9a683253f3b3271feeef437881795a",
+      "dispatch": "f89db1fa4eea3ec3de88245323c639c8",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/hazo/profile_v1",
+      "profile_record_sha256": "7903c87c76b209d61f257808f7e2e30cbae3472972dd4976b78e70282cea6ccb",
+      "prompt": {
+        "path": "production/portraits/prompts/hazo-v1.txt",
+        "bytes": 1220,
+        "sha256": "f983381d807982ec3a31dae92659b3d8be4cad730ecb491b69d930a4be68e8a5"
+      },
+      "original": {
+        "path": "production/portraits/originals/hazo.png",
+        "sha256": "451479f8c1da7b8c4f3b97544114c118d45e6da521387e7e8e2dd07252468f92",
+        "bytes": 3457774
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hazo-62d4a9fab2c2a0319b4bceff4a507fad.json",
+        "sha256": "18c90ccf3e47074431f78265e082509850bce5727690e2ea1a6264bf9cf0a17c",
+        "bytes": 3072
+      },
+      "attempt": "62d4a9fab2c2a0319b4bceff4a507fad",
+      "assignment": "45ff6d96f0f819d9802e996fded55f0e",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/hazo-key.jpg",
+        "sha256": "37dbb6947a0c8040453531199439e7af0ad75cfda3ef752f8908e6377d7a30b1",
+        "bytes": 1061868
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "pildash",
+      "name": "Pildash",
+      "reference": "Genesis 22:22",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "5c22a396a2c85bf6085eb698d657d098",
+      "dispatch": "dda8aa8c8d305dfce55fca0ac874cca8",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/pildash/profile_v1",
+      "profile_record_sha256": "337cbb8fab7ae0100b9fb3a512389eb865a92b31d79b1d487cab7921c58bae9e",
+      "prompt": {
+        "path": "production/portraits/prompts/pildash-v1.txt",
+        "bytes": 1288,
+        "sha256": "075d5002c758bbca5808f702ce49d7fb12f6b27bcb09c63763754e4acd886cf2"
+      },
+      "original": {
+        "path": "production/portraits/originals/pildash.png",
+        "sha256": "8f643d31f3cd0745383f72379304b43a456bf32209872068017c8375f87bfd7b",
+        "bytes": 3520151
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pildash-63c14d244f50413a8d2a5200de67dd05.json",
+        "sha256": "fc0f6dd04e210bf6e4447ebf9bee98a98763d783da1976a9245f4664903712fe",
+        "bytes": 3149
+      },
+      "attempt": "63c14d244f50413a8d2a5200de67dd05",
+      "assignment": "5efe31d945cdfd1ae6861f0e8174851e",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/pildash-key.jpg",
+        "sha256": "89c32a80fe0ce7339737358273b1952802d4b39a7f631dd392ed1e293c82e5cf",
+        "bytes": 1034512
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "jidlaph",
+      "name": "Jidlaph",
+      "reference": "Genesis 22:22",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "256c8f31aa52e14273e2881faabf1f04",
+      "dispatch": "b5c536477cd096d160875208a637a8e5",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/jidlaph/profile_v1",
+      "profile_record_sha256": "a03167d471a9e52f79f5cf7ec42985f83deacc8b8b5422021e59c6b95940eb1e",
+      "prompt": {
+        "path": "production/portraits/prompts/jidlaph-v1.txt",
+        "bytes": 1250,
+        "sha256": "48a94a8107c4e284117a43ef604c89619a8490dcb342bab1421ad94becb4b132"
+      },
+      "original": {
+        "path": "production/portraits/originals/jidlaph.png",
+        "sha256": "24554621d402d739920c2d96c3123a97586cd8fa8e4123555242edf3c77434e2",
+        "bytes": 3234569
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jidlaph-aa13348a6c7100ab09dadfebd1999b17.json",
+        "sha256": "ac01cb33f7b8944f7c1e0255de41884d36b5a196cd9d176f82e53aaace843558",
+        "bytes": 3111
+      },
+      "attempt": "aa13348a6c7100ab09dadfebd1999b17",
+      "assignment": "bbb6aff9ddbb71f7177877f05e70d1f7",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/jidlaph-key.jpg",
+        "sha256": "a07173e140b4af632733de4611bb14034dd67d9b307d612c6a7d9988e29a876b",
+        "bytes": 933224
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "bethuel",
+      "name": "Bethuel",
+      "reference": "Genesis 22:22",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "3e9a683253f3b3271feeef437881795a",
+      "dispatch": "3ce90a28b2026f0b7cc0d5b503665e50",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/bethuel/profile_v1",
+      "profile_record_sha256": "52fdfcaada27ce6290eed9d2c76361c0bd2dc05c808461f1f88040f959f9869d",
+      "prompt": {
+        "path": "production/portraits/prompts/bethuel-v1.txt",
+        "bytes": 1313,
+        "sha256": "050f310b3e491219636eac4aa2af7e0bbe8ecad521da27b0850abcf814925e8e"
+      },
+      "original": {
+        "path": "production/portraits/originals/bethuel.png",
+        "sha256": "309e569a0c80f2a604b82c781c1c13a10f85326cb2bb254a9ef3545598400a42",
+        "bytes": 3532004
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/bethuel-713990be2520aee2408bd088bca67135.json",
+        "sha256": "f6d575d8ccb0afc2eaefb4856ab064dfd136345ffd55542b2bdbe10308f3f463",
+        "bytes": 3174
+      },
+      "attempt": "713990be2520aee2408bd088bca67135",
+      "assignment": "e1f2923c83085825d9732d631f9d14a0",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/bethuel-key.jpg",
+        "sha256": "dfb84dc9500c409702eda4a83a64183c8186520b4e055a1f3114588221359437",
+        "bytes": 1034678
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "reumah",
+      "name": "Reumah",
+      "reference": "Genesis 22:24",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "5c22a396a2c85bf6085eb698d657d098",
+      "dispatch": "a1ecb6401f1010c3cedefcd0b292fb5c",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/reumah/profile_v1",
+      "profile_record_sha256": "f47be434fcd2df2e30ac77e0437877b4abd1637a1da43e41319d5fc0e46eaf3c",
+      "prompt": {
+        "path": "production/portraits/prompts/reumah-v1.txt",
+        "bytes": 1207,
+        "sha256": "b2c42ca73608a4c25b99532477b6155420560c2915366d805f127dc343f34670"
+      },
+      "original": {
+        "path": "production/portraits/originals/reumah.png",
+        "sha256": "429c62b7ccc79ebece815e9a4d2190cb4e1b5f6f54b75eab42e67bbe99ecf201",
+        "bytes": 3550355
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/reumah-6fe40a539635d5c8f4cb5c57466ccc5a.json",
+        "sha256": "f951a3dc8c124e2c2be0289e7cb774312d5bfd05c7250a9aca8133735554c7f6",
+        "bytes": 3065
+      },
+      "attempt": "6fe40a539635d5c8f4cb5c57466ccc5a",
+      "assignment": "98707fef0052749f43dd07d42a77df2f",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/reumah-key.jpg",
+        "sha256": "5807d9621f900db1f4fe31cb7c115e5d43e8f871fae9ab670637766946286d8d",
+        "bytes": 1035156
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "tebah",
+      "name": "Tebah",
+      "reference": "Genesis 22:24",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "256c8f31aa52e14273e2881faabf1f04",
+      "dispatch": "360003a16031e0202c8b60f4ca225863",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/tebah/profile_v1",
+      "profile_record_sha256": "4044b55e9955361fdc3f2a9c28c1ef70ed6eb3848e0d0a96d1e043dc7f09019a",
+      "prompt": {
+        "path": "production/portraits/prompts/tebah-v1.txt",
+        "bytes": 1231,
+        "sha256": "b048e3e5f11b2eab54a86286fba00f307991bdd966080ec64e5609536bde52c6"
+      },
+      "original": {
+        "path": "production/portraits/originals/tebah.png",
+        "sha256": "2bea7b8a5566a8f4a35c9c623e2b762c8a6a1295f41df2136552e57ed424f545",
+        "bytes": 3505428
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/tebah-15fa8b84563cfa6d79e6b1d59cf644a5.json",
+        "sha256": "68adc545fc1ed2a924aa9fded6d92b6edd48c8d73bbadac0d908a18ee4402948",
+        "bytes": 3086
+      },
+      "attempt": "15fa8b84563cfa6d79e6b1d59cf644a5",
+      "assignment": "52e0288428ac37a0f7f3e8bc942876d7",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/tebah-key.jpg",
+        "sha256": "f0ec18492e19d247195a4ed49e1c3f0cd505c26e16a53b8db00e3549dfe21e2b",
+        "bytes": 1078527
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "gaham",
+      "name": "Gaham",
+      "reference": "Genesis 22:24",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "3e9a683253f3b3271feeef437881795a",
+      "dispatch": "f976a80027ff8970cc78cd6a7d42e011",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/gaham/profile_v1",
+      "profile_record_sha256": "ed89f5763d097068e1f2d8ea8cdbe9ad55f266bff7ea52ea600658608c405fa1",
+      "prompt": {
+        "path": "production/portraits/prompts/gaham-v1.txt",
+        "bytes": 1228,
+        "sha256": "5a05566c17ab2c7f5aa466db20872b6e858602b764b9b5df10ccaee4de4580c2"
+      },
+      "original": {
+        "path": "production/portraits/originals/gaham.png",
+        "sha256": "d2c19ed955cb55332d8944d92c238ba9102cefb2ee5c6405ebe50d0042328583",
+        "bytes": 3582585
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/gaham-15842d8cc7bc37c39e454ef6847638d1.json",
+        "sha256": "6f74426c92ddc2553759309fba2d5dbea13147579b5721d105aca7c7b63471bd",
+        "bytes": 3083
+      },
+      "attempt": "15842d8cc7bc37c39e454ef6847638d1",
+      "assignment": "7fc8b412372b6122d7cccdaa7bbca899",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/gaham-key.jpg",
+        "sha256": "2a0b36d0636668104c6897c18948c39867a8377174d9777d55af6dbcd13cb3f9",
+        "bytes": 1088251
+      }
+    }
+  ]
+}

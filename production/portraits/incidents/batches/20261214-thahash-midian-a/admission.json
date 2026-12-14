@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-thahash-midian-a/source.json",
+    "sha256": "83e0b86397f073ce91c52e9878267d884757e93857fc23de9caa478e35dc90da",
+    "bytes": 4331
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-thahash-midian-a/review.json",
+    "sha256": "8358c984e059bbdf4dbad31a64bdde99e0ac41edfe612501f12c898c46ae3655",
+    "bytes": 683
+  }
+}

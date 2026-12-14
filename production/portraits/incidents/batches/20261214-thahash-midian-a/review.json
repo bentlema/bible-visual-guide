@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/reviewer",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-thahash-midian-a/source.json",
+    "sha256": "83e0b86397f073ce91c52e9878267d884757e93857fc23de9caa478e35dc90da",
+    "bytes": 4331
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-thahash-midian-a/review.json",
+  "findings": "Verified eligible ordered roster, distinct sessions and claimant fingerprints, per-slot limits, staging directories, prompt capabilities, ledger, manifest, implementation pins, holds and expiry."
+}

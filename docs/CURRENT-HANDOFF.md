@@ -1,18 +1,16 @@
 # Current handoff — Visual Bible Guide
 
-At 13:58 MST on December 14, the Coordinator reconciled Mark’s two separate nine-person approvals against [main at takeover](https://github.com/bentlema/bible-visual-guide/commit/305ae7839723ca210fb036900aa4c97d8c4e264d).
-
 ## Production and owner review
 
-**149 of 387 distinct people have approved likenesses.** Mark approved [Shemeber through Moab](../production/portraits/keys/20261214-shemeber-moab/owner-decisions.json) at 13:08 MST and [Ben-ammi through Kemuel](../production/portraits/keys/20261214-benammi-kemuel/owner-decisions.json) at 13:28 MST. The 18 newly recorded decisions apply to the exact v1 originals. All prior decisions stand, including Simeon v2 and historical unapproved v1.
+**158 of 387 distinct people have approved likenesses.** On December 14 at 14:21 MST Mark approved the nine exact [Genesis 22 v1 originals](../production/portraits/keys/20261214-aram-son-of-kemuel-gaham/owner-decisions.json). Aram in this packet is Kemuel’s son. The Shemeber–Moab and Ben-ammi–Kemuel decisions were published at 0393327. Simeon v2 remains approved and v1 remains historical.
 
 ## Current foreground production
 
 Verified December 14 at 14:12 MST on [main](https://github.com/bentlema/bible-visual-guide/commit/739cee8fea5003d4f46e5f8b914dae16d3379d0b). Three foreground workers saved 9 of 9 dispatches. Each return has its own recovery ref. No interruptions or repeat calls. The ledger contains 144 saved attempts.
 
-[Full-resolution comparison and individual keys](../production/portraits/keys/20261214-aram-son-of-kemuel-gaham/README.md) and [originals, receipts and recovery refs](../production/portraits/keys/20261214-aram-son-of-kemuel-gaham/receipt.json) cover aram-son-of-kemuel, chesed, hazo, pildash, jidlaph, bethuel, reumah, tebah, gaham. All 9 are pending owner review.
+[Full-resolution comparison and individual keys](../production/portraits/keys/20261214-aram-son-of-kemuel-gaham/README.md) and [originals, receipts and recovery refs](../production/portraits/keys/20261214-aram-son-of-kemuel-gaham/receipt.json) cover aram-son-of-kemuel, chesed, hazo, pildash, jidlaph, bethuel, reumah, tebah, gaham. Mark approved these nine at 14:21 MST.
 
-Both preceding nine-person groups were recorded in [the approval and admission commit](https://github.com/bentlema/bible-visual-guide/commit/0393327b93d18e9a23349fc437d13efcaf45bfbd). Coverage remains 149 of 387 distinct people.
+Both preceding nine-person groups were recorded in [the approval and admission commit](https://github.com/bentlema/bible-visual-guide/commit/0393327b93d18e9a23349fc437d13efcaf45bfbd). 
 
 aram-son-of-kemuel, chesed, hazo · [charge](https://github.com/bentlema/bible-visual-guide/commit/f835f7b6001baf8491ce83dd094c030bc5d4f1e1) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/2e5b9718590c14c219b07c06eba3e4a8be585941)
 
