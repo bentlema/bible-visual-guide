@@ -3343,6 +3343,33 @@
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_record_sha256": "dbfe95fc2e3881bb90529df4295d15099f0513e8580ae294ae8e9a7a35702c30"
+    },
+    "raamah": {
+      "id": "b700a2caab680f84c76073f3f374a71f",
+      "attempt": "e541141b7a1fb9f28bb241161e1a42e6",
+      "dispatch": "ee33a6a979623e0210121f8df886a8f3",
+      "worker": "foreground",
+      "session": "f14068f1-684d-4f5e-9391-ee20a2132dff",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T13:10:47+00:00",
+      "assigned_from": "4e978cd5cd518e2c81e8703974252e1ff3aad007",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-raamah-sidon/admission.json",
+        "sha256": "07193c1722cfb6d48c91485780f5d80bd27ed4816170af0784fc971eb82190c7",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/raamah-v1.txt",
+        "bytes": 1217,
+        "sha256": "f2dc50dd76b43327f942f62d0942773e851009266146918a5bd6816c7ec74507"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "21d70cda4b444e336d9ffacacc7063ce30ec4f361456d326d671494919701268"
     }
   },
   "retired_zero_call_assignments": {
