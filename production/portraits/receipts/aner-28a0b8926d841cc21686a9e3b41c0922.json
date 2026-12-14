@@ -1,0 +1,49 @@
+{
+  "person_id": "aner",
+  "id": "b23faa859a2d34b1266b571b558ecd17",
+  "attempt": "28a0b8926d841cc21686a9e3b41c0922",
+  "dispatch": "fe43884d33f0f3facd0cbcdc002c0299",
+  "worker": "foreground",
+  "session": "6b193db1-ce08-4dff-8a8b-485a96b391a8",
+  "state": "saved",
+  "authorized_at": "2026-12-14T19:04:55+00:00",
+  "assigned_from": "e9631f5915e07185384cbf7a6b1cda70e421b767",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-shemeber-moab-3/admission.json",
+    "sha256": "772d9ac7aeac476059e2e0e3dcc4db2f29964272c5bf64c0435c3bbdf061b0f3",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/aner-v1.txt",
+    "bytes": 1241,
+    "sha256": "48495b74f62e6555336c482f2e7aa9865754486ddef4a3929d8a5f9f170310f9"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "db71cf0b25cd69fd0c2525a3b67e1013a9b2040e289dfc07dc0d40a14d67e986",
+  "dispatch_head": "8570b874c685dff35fab43fd827dc098811d4bf1",
+  "saved_at": "2026-12-14T19:06:44+00:00",
+  "original": {
+    "path": "production/portraits/originals/aner.png",
+    "sha256": "1f4a864a5e6371782025bed31f31bc4cc89b5282c39deef048f90689afe4d22d",
+    "bytes": 3554923
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Aner. Identity in Genesis 14:13: Amorite ally of Abram, brother to the other two allies. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: long oval, gently rounded chin. Eyes: rounded dark eyes, high outer brow. Nose: low bridge, broad nostrils. Hair: chestnut waves, distinct widow’s peak. Complexion: sun-browned tan. Build: broad torso, short neck. Garment: oatmeal-colored woven tunic with muted rust edging. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/8570b874c685dff35fab43fd827dc098811d4bf1#dispatch-fe43884d33f0f3facd0cbcdc002c0299",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T19:05:53.254Z",
+  "returned_at": "2026-12-14T19:06:10.715Z"
+}
