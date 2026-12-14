@@ -13,3 +13,5 @@ Zilpah, Reuben, and Simeon appear in the order of their first references in Gene
 Each key preserves the original portrait pixels, with the name and Scripture reference added beneath the painting. The review receipt records source hashes and image dimensions for each portrait.
 
 [Review receipt](receipt.json) · [Source commit](https://github.com/bentlema/bible-visual-guide/commit/cf7f347ad3d0476551927aa3ac1b1324f38ad6a1)
+
+Mark approved Zilpah v1 in the displayed adult stage on December 13. He requested stronger differentiation between the brothers. Art direction proposes revising Simeon alone. Both brothers await individual likeness approval. [Exact owner decision](owner-decisions.json) · [Version 2 proposal and review criteria](simeon-v2-proposal.json)

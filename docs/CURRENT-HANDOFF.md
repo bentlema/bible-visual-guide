@@ -4,6 +4,15 @@
 
 <!-- issue18-runtime -->
 
+## December 13 · Zilpah approved; Simeon v2 proposed
+
+Mark approved the displayed Zilpah v1 adult likeness at 20:28 Boise. On main `e421c76`, an independent check matched the 3,761,508 original bytes to the source receipt and verified that every portrait pixel matched both labeled keys. The saved assignment already exists. [Exact decision and source pins](../production/portraits/keys/jacob-household-trial/owner-decisions.json).
+
+Mark requested stronger facial differentiation between Reuben and Simeon. Neither has individual approval. Art direction proposes one change, Simeon v2, with Reuben v1 as the comparison. Compare the nose silhouette and forehead-to-chin taper in unlabeled face crops. The proposal has a separate profile and prompt; both historical originals, receipts and charges are preserved. [Proposal and review criteria](../production/portraits/keys/jacob-household-trial/simeon-v2-proposal.json). Review the proposed correction and its separate call authority before dispatch.
+
+PR #26's [reviewed test revision passed CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49202962378). Engineering is qualifying the two-worker publication path. Two independently addressed sessions returned distinct challenge-bound synthetic digests after writer exit on this host. This covers same-host process recovery only. Independently qualify durable recovery and one-use release bound to each actual recipient and exact charge before admitting the ten first attempts. The manifest has 334 unassigned identities; no production slot was released. Coordinator active hourly, A/B and reviewer finished, C and Watchdog paused. Tubalcain recover-only; narrative queue disabled.
+
+
 ## December 13 · Two-worker trial independently exercised; live dispatch held
 
 At 20:08 Boise, production main was `b050baaf58c2f9c77bf71605a9c917fbacf4f897`. The 373-person manifest has 334 people without assignments. The ledger records 37 saved, Isaac spent, and Tubalcain dispatched and charged. Coordinator 000003 is active hourly. A/B and reviewer 000006 finished, C and Watchdog 000008 are paused, and the narrative queue is disabled. No image call, new charge, or production slot was allocated.
