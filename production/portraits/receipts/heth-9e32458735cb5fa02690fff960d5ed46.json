@@ -1,0 +1,49 @@
+{
+  "person_id": "heth",
+  "id": "41b1d578ff0259e34bd620a84c23ffe7",
+  "attempt": "9e32458735cb5fa02690fff960d5ed46",
+  "dispatch": "9ec53a15a0bcda7badedfd4874d37c2a",
+  "worker": "foreground",
+  "session": "298ff8ee-3960-42ef-bb3c-355dcfffaa85",
+  "state": "saved",
+  "authorized_at": "2026-12-14T14:02:49+00:00",
+  "assigned_from": "ead6b1de47014b5fbe50ee4e42fc793c0800547c",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-heth-lud/admission.json",
+    "sha256": "315477b676bf136614dd409943e720a719c739097e7588daf52b94e375f828d9",
+    "bytes": 422
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/heth-v1.txt",
+    "bytes": 1223,
+    "sha256": "3e65b01bb4c75f7ea8cb463c31c3ef4347187027b0bae5cc73f111b1a00b0169"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "2e254f6ea5beea5f8055bb283fe50762362d57cbdb8dbd0baab1ea6e4dcfd99f",
+  "dispatch_head": "a10332465f7316b7278873fc55ffa27ce0f3f611",
+  "saved_at": "2026-12-14T14:07:30+00:00",
+  "original": {
+    "path": "production/portraits/originals/heth.png",
+    "sha256": "58bca2a030287684d52a2c14c2b0d658db96e3559ea707006d7a8fcf0c18646b",
+    "bytes": 3503502
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Heth. Identity in Genesis 10:15: Son of Canaan. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad cheek plane, rounded jaw corners. Eyes: wide brown eyes, heavy inner brows. Nose: low bridge, broad nostrils. Hair: dense dark coils, rounded hairline. Complexion: sun-browned tan. Build: compact torso, broad shoulders. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/a10332465f7316b7278873fc55ffa27ce0f3f611#dispatch-9ec53a15a0bcda7badedfd4874d37c2a",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T14:06:54Z",
+  "returned_at": "2026-12-14T14:07:13Z"
+}
