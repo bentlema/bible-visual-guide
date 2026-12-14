@@ -3820,6 +3820,33 @@
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
       "profile_record_sha256": "a66dccdece14fd4bcf9c8438c7011fe6ba1cf9e3fdca0cc15e0be69553f138ae"
+    },
+    "uz-son-of-aram": {
+      "id": "0bb0c82a373477a024c637d6a6e2896c",
+      "attempt": "d572105f9af418345324de67e7f28a6a",
+      "dispatch": "112092db657bd57dc005aebfe1e1fa89",
+      "worker": "foreground",
+      "session": "ea01d611-d8fb-4331-b34f-c3de46300ebe",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T15:10:20+00:00",
+      "assigned_from": "c8e8c21a743ddccaa3f07c5ee5339f172b05c7fe",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-uz-salah/admission.json",
+        "sha256": "66235398cb33d8e285b7b990846a6b1854e2daab501e5a115d95c4d09a37000d",
+        "bytes": 422
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/uz-son-of-aram-v1.txt",
+        "bytes": 1232,
+        "sha256": "9e8ad28f59065e3d02291a224940a4baceb6421e965e0068dc899685217c38d2"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "8bfb272fc00a4e71fe94a2f0d707cadd6baf55849588a13892541c29e65f4ad1"
     }
   },
   "retired_zero_call_assignments": {
