@@ -4187,7 +4187,7 @@
       "dispatch": "7664ed6a71023f1e65f139c46608baa0",
       "worker": "foreground",
       "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T16:30:42+00:00",
       "assigned_from": "a49b0c9603f15a90aac9102ad018c97bf18c8344",
       "execution_kind": "independent-portrait-batch",
@@ -4206,7 +4206,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "2480cbdf3bf99eb5a1c12bf8ca9813f6cd9e362a23fc03069844e3c2e20dc83a"
+      "profile_record_sha256": "2480cbdf3bf99eb5a1c12bf8ca9813f6cd9e362a23fc03069844e3c2e20dc83a",
+      "dispatch_head": "b25411c3a2f957a96443b4594c3bed11bde95705",
+      "saved_at": "2026-12-14T16:36:09+00:00",
+      "original": {
+        "path": "production/portraits/originals/almodad.png",
+        "sha256": "7fbfce4960db8be36d9121becfefdfcb3deba4e967ef1129bf946a32bd403978",
+        "bytes": 3307251
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/almodad-d480e5dd8548c4c697ee8205bb0ad003.json",
+        "sha256": "15da8a2b252110f0723c36a8f040f2f2de22e1bfb549315eb3335af570590d03",
+        "bytes": 3084
+      }
     }
   },
   "retired_zero_call_assignments": {

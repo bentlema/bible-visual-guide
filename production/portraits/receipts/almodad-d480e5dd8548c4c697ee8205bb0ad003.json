@@ -1,0 +1,49 @@
+{
+  "person_id": "almodad",
+  "id": "98c422f3e602314479681fa6606347fa",
+  "attempt": "d480e5dd8548c4c697ee8205bb0ad003",
+  "dispatch": "7664ed6a71023f1e65f139c46608baa0",
+  "worker": "foreground",
+  "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
+  "state": "saved",
+  "authorized_at": "2026-12-14T16:30:42+00:00",
+  "assigned_from": "a49b0c9603f15a90aac9102ad018c97bf18c8344",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-eber-sheleph/admission.json",
+    "sha256": "22e18b979b4073f8838734ae2c7d41dde55309f9207e5213c2d61b7f110093e2",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/almodad-v1.txt",
+    "bytes": 1227,
+    "sha256": "1d09cbdc9ebcbad0d231300e36f9df6e27a021f6abb48b5e03456d6c668b794a"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "2480cbdf3bf99eb5a1c12bf8ca9813f6cd9e362a23fc03069844e3c2e20dc83a",
+  "dispatch_head": "b25411c3a2f957a96443b4594c3bed11bde95705",
+  "saved_at": "2026-12-14T16:36:09+00:00",
+  "original": {
+    "path": "production/portraits/originals/almodad.png",
+    "sha256": "7fbfce4960db8be36d9121becfefdfcb3deba4e967ef1129bf946a32bd403978",
+    "bytes": 3307251
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Almodad. Identity in Genesis 10:26: Child of Joktan. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad square jaw, narrow temples. Eyes: hooded brown eyes, level brows. Nose: angular bridge, broad rounded base. Hair: black close curls, high forehead. Complexion: umber with a neutral undertone. Build: sturdy frame, thick neck. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a broad distance from the cheekbone to the ear. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b25411c3a2f957a96443b4594c3bed11bde95705#dispatch-7664ed6a71023f1e65f139c46608baa0",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T16:35:24Z",
+  "returned_at": "2026-12-14T16:35:48Z"
+}
