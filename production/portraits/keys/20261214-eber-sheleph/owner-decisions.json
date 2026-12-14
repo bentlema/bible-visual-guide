@@ -1,0 +1,224 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-14T10:21:24-07:00",
+    "message_id": "Sentinel_7afc97d1d3ec8191ad805feffcb61722",
+    "reply_to": "Sentinel_53db412d8c308191bbdce673b513df5c",
+    "quote": "Approve all five."
+  },
+  "scope": "Exact displayed v1 likenesses only.",
+  "source_commit": "72e23bb007d62c5f0fdb88f0867b246a353ffbab",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261214-eber-sheleph/receipt.json",
+    "sha256": "b4d6e44b26051701668e5c8cf9e9225c80504cd28c630c6f0bc82190c3d8c6bc",
+    "bytes": 4049
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261214-eber-sheleph/comparison-key.jpg",
+    "sha256": "50de379ddfee55d1065b6d694e63c25c7d762a295ac778c825e6321a8e3b4885",
+    "bytes": 5249077
+  },
+  "verified_against": "5ff3093f9bbb95f66236a32f2e3f55a663fc446b",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "eber",
+      "name": "Eber",
+      "reference": "Genesis 10:24",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
+      "dispatch": "0ec1a45a3356d5d356aba28ebb4a13ae",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/eber/profile_v1",
+      "profile_record_sha256": "2f5e57a606c3bdf01ef5ca35ff4b6781ed0f2a1b19d12e688676949577b9aea1",
+      "prompt": {
+        "path": "production/portraits/prompts/eber-v1.txt",
+        "bytes": 1241,
+        "sha256": "dae8ec2707e001781d19db8ee8011766f6ce14c01cb8a56bc00d7d6e2441299a"
+      },
+      "original": {
+        "path": "production/portraits/originals/eber.png",
+        "sha256": "8fd2be6211a1aaebf92e70df636a93d8c7f5f35ede7f20450f5a959c26168eb8",
+        "bytes": 3404363
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/eber-9852595c0b97e037c308d579b5cab7ed.json",
+        "sha256": "0b07c953dd94a7e69096c921314ebd64700d6cb6a67ef379f2c6527c0a62e9b8",
+        "bytes": 3089
+      },
+      "attempt": "9852595c0b97e037c308d579b5cab7ed",
+      "assignment": "53e6e7e85ed2938ecf529a525411444d",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-eber-sheleph/eber-key.png",
+        "sha256": "84f253359cecc988ba1786c8e9f378abcaf6751f52491492e7bae2c04e3cda24",
+        "bytes": 3133658
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "peleg",
+      "name": "Peleg",
+      "reference": "Genesis 10:25",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
+      "dispatch": "4200ead53e93310349a2d2a68f7ace5c",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/peleg/profile_v1",
+      "profile_record_sha256": "ce356d6f9826c076556330090d6b9e0516615bcee7607b4f55c56316dda7ec5b",
+      "prompt": {
+        "path": "production/portraits/prompts/peleg-v1.txt",
+        "bytes": 1220,
+        "sha256": "659c27a0f8e89348be5fc3fc9d17590687dfcba6e5e33781c0942d46c027e49a"
+      },
+      "original": {
+        "path": "production/portraits/originals/peleg.png",
+        "sha256": "16b7b9d66f64821d9b9be085bb5e08d8356e9b291d7e2e9213b95d73a6168621",
+        "bytes": 3466761
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/peleg-2ee1004a0d2f4b57bdf80e97ca2b9a1d.json",
+        "sha256": "08f7763b33195672bb26e0b6afa833b629630097c842f8b6c2d698cbc8837626",
+        "bytes": 3071
+      },
+      "attempt": "2ee1004a0d2f4b57bdf80e97ca2b9a1d",
+      "assignment": "7157c708b7cae19b4177b44671ac4681",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-eber-sheleph/peleg-key.png",
+        "sha256": "6f29c507a18e7fd9f109bea815fad21d9d5a15a4a5edb9aee6ac917ca6fec6fd",
+        "bytes": 3185033
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "joktan",
+      "name": "Joktan",
+      "reference": "Genesis 10:25",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
+      "dispatch": "fbb1150784e4735fb9362f3942595a0a",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/joktan/profile_v1",
+      "profile_record_sha256": "a350369a43c11c94d79cd160b0f3c56b281ef86e5c022b0917b4997ba24163d9",
+      "prompt": {
+        "path": "production/portraits/prompts/joktan-v1.txt",
+        "bytes": 1228,
+        "sha256": "33db33f6293a27eb981ebe44a5f65afbbf60a775cc1b8fc200d138004d85c719"
+      },
+      "original": {
+        "path": "production/portraits/originals/joktan.png",
+        "sha256": "42c4beaf816d2944ea230eb9233cab78517404cf56815500216d7c2c76b4f384",
+        "bytes": 3362234
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/joktan-525d22e7af812d081516b88bdc44a800.json",
+        "sha256": "ae158dff7025b464fad122ec0a313f3a22e8a2f66e2ddc3eb8fd3b3c63a5cc4f",
+        "bytes": 3082
+      },
+      "attempt": "525d22e7af812d081516b88bdc44a800",
+      "assignment": "0d61e2c947f037da2c79625c7677d761",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-eber-sheleph/joktan-key.png",
+        "sha256": "a8311dc02c1aa9231e65486012f707cf8a0902a4cbadf631df319a4a0ae4ae92",
+        "bytes": 3084953
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "almodad",
+      "name": "Almodad",
+      "reference": "Genesis 10:26",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
+      "dispatch": "7664ed6a71023f1e65f139c46608baa0",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/almodad/profile_v1",
+      "profile_record_sha256": "2480cbdf3bf99eb5a1c12bf8ca9813f6cd9e362a23fc03069844e3c2e20dc83a",
+      "prompt": {
+        "path": "production/portraits/prompts/almodad-v1.txt",
+        "bytes": 1227,
+        "sha256": "1d09cbdc9ebcbad0d231300e36f9df6e27a021f6abb48b5e03456d6c668b794a"
+      },
+      "original": {
+        "path": "production/portraits/originals/almodad.png",
+        "sha256": "7fbfce4960db8be36d9121becfefdfcb3deba4e967ef1129bf946a32bd403978",
+        "bytes": 3307251
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/almodad-d480e5dd8548c4c697ee8205bb0ad003.json",
+        "sha256": "15da8a2b252110f0723c36a8f040f2f2de22e1bfb549315eb3335af570590d03",
+        "bytes": 3084
+      },
+      "attempt": "d480e5dd8548c4c697ee8205bb0ad003",
+      "assignment": "98c422f3e602314479681fa6606347fa",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-eber-sheleph/almodad-key.png",
+        "sha256": "25df4cc40e0b401f009cb5ebde00912a99f7e164a6263d5e430537e294f8ca0b",
+        "bytes": 3040213
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "sheleph",
+      "name": "Sheleph",
+      "reference": "Genesis 10:26",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
+      "dispatch": "bcc47533ab518599c1fc0af2a09ff14b",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/sheleph/profile_v1",
+      "profile_record_sha256": "11d04bf5d7babce3a94c73d36979db085993363ae7b17d920cb43fb2e6dcacc0",
+      "prompt": {
+        "path": "production/portraits/prompts/sheleph-v1.txt",
+        "bytes": 1238,
+        "sha256": "8ea000cdeaafb2f0ff511a60c4071d12e68d663ea7f57319a938980b1347dd39"
+      },
+      "original": {
+        "path": "production/portraits/originals/sheleph.png",
+        "sha256": "d96380c43203efbb6c2d3b243a2c872dabe4537542ba702db7d946c4b9b0efbc",
+        "bytes": 3597821
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/sheleph-87a73cf310b53052125630acc4793f0e.json",
+        "sha256": "e5b0f8a3caa54d17e3ab1a8d3f566e04884e38c8d7bdf3f37a53f51b7ab4ac35",
+        "bytes": 3095
+      },
+      "attempt": "87a73cf310b53052125630acc4793f0e",
+      "assignment": "b971520b590a75c313098301dcac85ec",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-eber-sheleph/sheleph-key.png",
+        "sha256": "043d93cec7864544709af709c361c0b8fa851942e743f8f9948366b380e9b4eb",
+        "bytes": 3239367
+      }
+    }
+  ]
+}

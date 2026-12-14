@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/trial_review",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/review.json",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/source.json",
+    "sha256": "e2456b18615aaa85cc9f139e2f34d24724a15bce8da2d348f40b1964390a62de",
+    "bytes": 4231
+  },
+  "findings": "Independent review of ordered worker assignments, manifest, source, controls and exact implementation for the foreground trial."
+}

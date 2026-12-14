@@ -1,14 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## Active foreground trial
+
+Verified Dec 14 at 10:51 MST against [the preceding batch](https://github.com/bentlema/bible-visual-guide/commit/5ff3093f9bbb95f66236a32f2e3f55a663fc446b). Mark approved CI optimization and diagnosis, followed by two workers with five people each and then three workers. [PR #30](https://github.com/bentlema/bible-visual-guide/pull/30) and [PR #31](https://github.com/bentlema/bible-visual-guide/pull/31) passed exact PR checks. See [CI and scheduler evidence](PORTRAIT-CI.md) and [foreground procedure](FOREGROUND-WAVES.md). Named workers passed read-only preflight. The independent reviewer verified the implementation and these ordered, disjoint [first](../production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/source.json) and [second](../production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-2/source.json) assignments against the same ledger.
+
+The live foreground trial coordinator owns main through settlement of Obal through Nahor brother of Abraham, with admission expiring December 14 at 11:44:38 MST. Do not interrupt an active writer. 000003 remains enabled hourly. During live ownership, prepare reviews without moving main. After release or confirmed loss, reconcile actual receipts and charges before taking other eligible people. Do not replay a wave or spent dispatch. Unknown numerical capacity is not a gate. This is separate from the historical scheduled A/B/C tasks.
+
 Verified December 14 at 10:49 MST against the [Diklah save](https://github.com/bentlema/bible-visual-guide/commit/70ff75fbbc384dc2066b72750c7bc510b086f0ca) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49351697491).
 
 ## Current production and owner review
 
 Mark approved the 33 exact v1 likenesses shown in the four pinned indices at 05:29:47 MST on December 14. [Owner decisions, originals, receipt fingerprints and comparison indices](../production/portraits/keys/20261214-owner-review-33/owner-decisions.json). That decision brought coverage to 85 of 387 identities. Each reviewed original was verified against its published receipt and the live ledger at `460c938a079586da93704145c35b4e7ae2b4cd07`.
 
-Mark approved 17 further exact v1 likenesses on December 14. Recorded coverage is **102 of 387**. [Heth through Lud, five](../production/portraits/keys/20261214-heth-lud/owner-decisions.json) · [Uz through Salah, five](../production/portraits/keys/20261214-uz-salah/owner-decisions.json) · [Seba through Sidon, seven](../production/portraits/keys/20261214-seba-sidon/owner-decisions.json). Fingerprints verified against 2df889bbad8dc24aa2fc99682fe0af83cdb6506f.
+Mark approved 17 further exact v1 likenesses on December 14. This brought coverage to 102 of 387. [Heth through Lud, five](../production/portraits/keys/20261214-heth-lud/owner-decisions.json) · [Uz through Salah, five](../production/portraits/keys/20261214-uz-salah/owner-decisions.json) · [Seba through Sidon, seven](../production/portraits/keys/20261214-seba-sidon/owner-decisions.json). Fingerprints verified against 2df889bbad8dc24aa2fc99682fe0af83cdb6506f.
 
-Ten exact v1 originals await Mark’s likeness review. Eber, Peleg, Joktan, Almodad and Sheleph are joined by Hazarmaveth, Jerah, Hadoram, Uzal and Diklah. Each new original has its own published charge, SHA-256 and saved receipt. [Ten-person comparison and full-resolution individual keys](../production/portraits/keys/20261214-eber-diklah/README.md) · [Exact fingerprints](../production/portraits/keys/20261214-eber-diklah/receipt.json).
+Mark also approved [Eber, Peleg, Joktan, Almodad and Sheleph v1](../production/portraits/keys/20261214-eber-sheleph/owner-decisions.json) at 10:21:24 MST. Recorded coverage is **107 of 387**. The five later likenesses in this comparison are Hazarmaveth, Jerah, Hadoram, Uzal and Diklah. Each new original has its own published charge, SHA-256 and saved receipt. [Ten-person comparison and full-resolution individual keys](../production/portraits/keys/20261214-eber-diklah/README.md) · [Exact fingerprints](../production/portraits/keys/20261214-eber-diklah/receipt.json).
 
 The ledger contains 98 saved attempts. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
 
@@ -18,7 +24,7 @@ Aram son of Shem’s published charge is isolated. The receiver read an extra em
 
 ## Next eligible work
 
-At the Diklah save, the live selector returned **obal, abimael, sheba-son-of-joktan, ophir, havilah-son-of-joktan**. Recheck live main before claiming.
+Obal through Nahor brother of Abraham are in the active foreground trial above. Recheck live main before claiming any other work.
 
 ## Decisions and worker status
 
