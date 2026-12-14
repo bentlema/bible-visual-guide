@@ -3433,6 +3433,33 @@
         "sha256": "220fff0904fb789fddc373b76dbc0f5c4c8f0032c75759cb497483aa6cac1c10",
         "bytes": 3085
       }
+    },
+    "sheba-son-of-raamah": {
+      "id": "e77c3377735b42258ea93d90c09c9b4b",
+      "attempt": "7373fbd162fd59a42e7ae3fac8dd108a",
+      "dispatch": "631ae5cfe0f2da64d5bf1368563b561b",
+      "worker": "foreground",
+      "session": "f14068f1-684d-4f5e-9391-ee20a2132dff",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T13:27:06+00:00",
+      "assigned_from": "5063dda8534712cf873fb7d46abfdd3942cbddec",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-raamah-sidon/admission.json",
+        "sha256": "07193c1722cfb6d48c91485780f5d80bd27ed4816170af0784fc971eb82190c7",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/sheba-son-of-raamah-v1.txt",
+        "bytes": 1216,
+        "sha256": "ee52f342e0f37ad6eddb992232f42d5d25d0834fe8e7e2c705a89f19441dc50c"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "fc54d1e7edf8476bfa0cdf600508f31c585c5ff45f8f948103a0ced14c8c7d68"
     }
   },
   "retired_zero_call_assignments": {
