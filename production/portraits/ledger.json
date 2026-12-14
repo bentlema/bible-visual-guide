@@ -2461,6 +2461,33 @@
         "sha256": "4692115546bf213c11ea515ea8bdbbda61f9daaa52717522719100ade3a1296b",
         "bytes": 3101
       }
+    },
+    "lamech-father-of-noah": {
+      "id": "b32d82a78836bf9d7f081b96524d13b9",
+      "attempt": "502d6c6f640a603724abc57f16277177",
+      "dispatch": "c011391165a974940f0ca2e1cdf6a73e",
+      "worker": "foreground",
+      "session": "ccfed245-a9d5-4356-b96b-67d0324f3762",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T09:08:26+00:00",
+      "assigned_from": "2d49b5c88c85d95e15d8139e208f65364c2487fd",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-methuselah-magog/admission.json",
+        "sha256": "0b1b65429d111f0dfed3e1188378d8b0e3f6ed039ba0f95dd4c7e1a67338db26",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/lamech-father-of-noah-v1.txt",
+        "bytes": 1266,
+        "sha256": "fd325a42a5f5ad9f2adc076394936e05dc82ffa3a42b82769ae29ea2f6db9ce1"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "fb20adbdeb7ef4875bdb180ec9e79fefd54f4322ab9ed66a4ef6513c9cd0ead6"
     }
   },
   "retired_zero_call_assignments": {
