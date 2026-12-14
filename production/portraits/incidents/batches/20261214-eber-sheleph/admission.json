@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-eber-sheleph/source.json",
+    "sha256": "99d5b535a61608f12272d5df28439f736500aa748945a24039c512701ab5e37b",
+    "bytes": 1898
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-eber-sheleph/review.json",
+    "sha256": "f0c53122bcca1e13d77750066c502b5639d1d61836ac2d48fdeefcb863dcb0f5",
+    "bytes": 503
+  }
+}
