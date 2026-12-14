@@ -5,7 +5,7 @@ import json
 import re
 import subprocess
 
-from portrait_sibling_guard import canonical, ledger, require
+from portrait_sibling_guard import canonical, require, verify_transition
 
 
 def git(root, *args, data=None):
@@ -23,8 +23,7 @@ def publish(root, parent, head, identity, expected_row, key):
     require(len(key) >= 32, "Short journal key")
     require(git(root, "show", "-s", "--format=%P", head).decode().strip() == parent,
             "Unexpected parent")
-    actual = ledger(root, head)["assignments"][identity]
-    require(canonical(actual) == canonical(expected_row), "Unexpected committed row")
+    verify_transition(root, parent, head, identity, expected_row)
     payload = canonical([parent, head, identity, expected_row]).encode()
     tag = hmac.new(key, payload, hashlib.sha256).hexdigest().encode()
     blob = git(root, "hash-object", "-w", "--stdin", data=tag + b"\n" + payload).decode().strip()
@@ -46,3 +45,4 @@ def read_journal(root, heads, key):
                 .decode().strip() == parent, "Journal commit mismatch")
         records[head] = (identity, row)
     return records
+

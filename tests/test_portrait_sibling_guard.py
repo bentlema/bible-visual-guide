@@ -110,3 +110,14 @@ class SiblingHistoryTests(unittest.TestCase):
         self.assertEqual(self.git("rev-parse", "refs/portrait-qualification/head"), head)
         self.assertEqual(self.git("for-each-ref", "--format=%(refname)",
                                   "refs/portrait-qualification/journal/" + loser), "")
+
+
+    def test_unrelated_file_cannot_be_published_or_signed(self):
+        from portrait_qualification_publisher import publish
+        self.git("update-ref", "refs/portrait-qualification/head", self.base)
+        self.write("unrelated.txt", b"unauthorized")
+        head = self.charge()
+        with self.assertRaisesRegex(ValueError, "changed paths"):
+            publish(self.root, self.base, head, "second", self.rows["second"], b"k" * 32)
+        self.assertEqual(self.git("rev-parse", "refs/portrait-qualification/head"), self.base)
+        self.assertEqual(self.git("for-each-ref", "refs/portrait-qualification/journal"), "")
