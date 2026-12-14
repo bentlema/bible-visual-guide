@@ -6700,6 +6700,87 @@
         "sha256": "19fff4a2d29fd8648053bcc078ef624588ed28a80b29ad6a4ebf35d833893a8a",
         "bytes": 3119
       }
+    },
+    "deborah-rebekahs-nurse": {
+      "id": "6181bf78b4e51835189b3fef3c8a42cd",
+      "attempt": "96044bb54b067e987ce7c3deac2d4a6c",
+      "dispatch": "e69c06601caebbd71860db9da2a5e2a8",
+      "worker": "foreground",
+      "session": "095a9b311c47425670cd1ca51faa31a0",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T22:06:55+00:00",
+      "assigned_from": "a83f2cc7259d334bfe1be70bf35214217cc3c122",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-thahash-midian-a/admission.json",
+        "sha256": "e336a7f3b58258ab3a0c7a3dfe62107eab03f8a820f7bf0c5f868f9a78000d3a",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/deborah-rebekahs-nurse-v1.txt",
+        "bytes": 1234,
+        "sha256": "0451103174302fffa0c29ee353d618e24715cc26255481c92f4fd98c55d3ed5a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "2e8c86213353e899993847b2ed1340044ecc410471f98b747cd5182cdfe0c1bd"
+    },
+    "keturah": {
+      "id": "b95bde2429af14414b39a7ea106f27d9",
+      "attempt": "7493f1f1f6ec70ad8fd046ef1b5ca63f",
+      "dispatch": "eacbc8db8990b5c08e37a5ab8846c65c",
+      "worker": "foreground",
+      "session": "7421e66eea29f4b19ceecba398e84b71",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T22:06:55+00:00",
+      "assigned_from": "a83f2cc7259d334bfe1be70bf35214217cc3c122",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-thahash-midian-b/admission.json",
+        "sha256": "bfc52a2f6ec53aa5a9bede5d9e01ca232276a2f673ad9e410a054dbfd6b6396c",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/keturah-v1.txt",
+        "bytes": 1224,
+        "sha256": "567f14c3a3e70c3851a14d57b1856ae1a73c8b7dd3154dde4dba6ac7982032b2"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "8b37b9ce21f55beee1fd28295f91b24d4eb00ef56e08010263c8d6c6490f7f10"
+    },
+    "zimran": {
+      "id": "36816c796a8d0edc63e86e9522ccf29c",
+      "attempt": "ee6804546aa6820d4223ec44d4771a75",
+      "dispatch": "20645a6f3e42543e1012799b0b7bb2e2",
+      "worker": "foreground",
+      "session": "dfb93376e6f2394ad6fbd247ce858687",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T22:06:55+00:00",
+      "assigned_from": "a83f2cc7259d334bfe1be70bf35214217cc3c122",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-thahash-midian-c/admission.json",
+        "sha256": "e2bb13390a6daba37cf1fbb46670b48ad8977f29655954aa1795adb2f90074cd",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/zimran-v1.txt",
+        "bytes": 1235,
+        "sha256": "42eb54881a18662331e05fa830ee22d67b69dc86ed5afe94040b2bb493f47b12"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "d5634a4134f7e34b6ef42003cbbccdaeeccdb5114ec65de6d4f7084c17f32d03"
     }
   },
   "retired_zero_call_assignments": {
