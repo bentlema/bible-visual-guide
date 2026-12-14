@@ -1,26 +1,28 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 14, 2026 at 03:36 MST against [the Tiras save](https://github.com/bentlema/bible-visual-guide/commit/fd353625a3295f7c05beb68e26ea6ad46cfcfc71) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49266071100).
+Verified December 14, 2026 at 04:38 MST against the [Tarshish save](https://github.com/bentlema/bible-visual-guide/commit/aa1d331c0d2d2f6d084ba95b2cc1b1da0859d0ec) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49276892010).
 
 ## Current production and owner review
 
-Five native calls produced five exact originals for Madai, Javan, Tubal, Meshech and Tiras. Each call has its own published attempt, receipt and verified save. The [batch admission](../production/portraits/incidents/batches/20261214-madai-tiras/admission.json) is consumed.
+Five native calls produced five exact originals for Ashkenaz, Riphath, Togarmah, Elishah and Tarshish. Each saved receipt pins its prompt, charge and original. The [five-person admission](../production/portraits/incidents/batches/20261214-ashkenaz-tarshish/admission.json) is consumed.
 
-Twenty-five recent first portraits await Mark's individual review. Open the [new five-person comparison](../production/portraits/keys/20261214-madai-tiras/comparison-key.jpg), [individual labeled keys](../production/portraits/keys/20261214-madai-tiras/README.md), [independent visual review](../production/portraits/keys/20261214-madai-tiras/visual-review.md) or [checksum index](../production/portraits/keys/20261214-madai-tiras/receipt.json). Compare Tubal and Tiras first for their similar curls, beard contours and tunics. The preceding twenty are in [Naamah through Magog](../production/portraits/keys/20261214-naamah-magog/comparison-key.jpg) and [Levi through Joseph](../production/portraits/keys/20261214-levi-joseph/comparison-key.jpg).
+Thirty recent first portraits await individual likeness decisions. Review [Madai through Tarshish](../production/portraits/keys/20261214-madai-tarshish/comparison-key.jpg), the [full-resolution individual keys](../production/portraits/keys/20261214-madai-tarshish/README.md), [visual review](../production/portraits/keys/20261214-madai-tarshish/visual-review.md), and [hash index](../production/portraits/keys/20261214-madai-tarshish/receipt.json). The preceding twenty are in [Naamah through Magog](../production/portraits/keys/20261214-naamah-magog/comparison-key.jpg) and [Levi through Joseph](../production/portraits/keys/20261214-levi-joseph/comparison-key.jpg).
 
-| First portrait | Original SHA-256 | Evidence |
+Compare Ashkenaz, Tubal and Tiras first, then Tarshish. The independent review identifies similar brows, curls, beard and jaw contours across this group.
+
+| First portrait | Exact original SHA-256 | Receipt |
 | --- | --- | --- |
-| [Madai](../production/portraits/originals/madai.png) | `47c5f6bb919d952f0d47a3b64502d3222f0ef3dc9afa6e8578b6850778e431b8` | [Receipt](../production/portraits/receipts/madai-80a8788fdeaa7f93920631fa2bc75eee.json) |
-| [Javan](../production/portraits/originals/javan.png) | `adba40fe92d61d97a3129fe6c5c2ae9aa2efd770a5043963a376b8f7f34d898d` | [Receipt](../production/portraits/receipts/javan-02e6bf8a30e64c315369256794b8f465.json) |
-| [Tubal](../production/portraits/originals/tubal.png) | `32abc8514607e7d7cae280ba75b60eb46f3e32f23731e2589fd226f25dc027e3` | [Receipt](../production/portraits/receipts/tubal-74961d620d2f7cbab25d3967db2e0a95.json) |
-| [Meshech](../production/portraits/originals/meshech.png) | `9220b6688c859b27e76a23d16f3d0cb780228f073ba7e54ee8f6f921bfa61184` | [Receipt](../production/portraits/receipts/meshech-95870e964f2575db2ebdaaaa650e3438.json) |
-| [Tiras](../production/portraits/originals/tiras.png) | `3440e2db445ebfe423707dae57f14e74f3b19e2c9b7db5a5f94853a5ca2b4b20` | [Receipt](../production/portraits/receipts/tiras-67371acfd72b26f285739172ccd07571.json) |
+| [Ashkenaz](../production/portraits/originals/ashkenaz.png) | `5e4557a5edc6f23d48c244b5b6365c7b2cad9ad53f13b427780994a7ba7e7b5a` | [Receipt](../production/portraits/receipts/ashkenaz-34ffd75e47636253f80390b1582ad99e.json) |
+| [Riphath](../production/portraits/originals/riphath.png) | `f6cf5b6736fd16d58d62d5f809f9091d508050e97373123d6ff7396f64af1166` | [Receipt](../production/portraits/receipts/riphath-9cf87ca72bace90b21b202aa3dda9b20.json) |
+| [Togarmah](../production/portraits/originals/togarmah.png) | `ba4b6bb1141077eaef36bf5bda33f5908bf90c85a86eeeb0674de5caa30ec547` | [Receipt](../production/portraits/receipts/togarmah-20cccb10c8c5dff0af4ebe707a0b725b.json) |
+| [Elishah](../production/portraits/originals/elishah.png) | `2756562d747aaa628e3ecb8e7da118519c888f465b6c9672dbc3defd4b3e0942` | [Receipt](../production/portraits/receipts/elishah-e8d4809a2970bbb329c9ea5c35f8adfd.json) |
+| [Tarshish](../production/portraits/originals/tarshish.png) | `2a834ec48d6846e56ea938b93284683a1d828ab7a073631d6c0cd9d9bfc6f5cf` | [Receipt](../production/portraits/receipts/tarshish-5066fa1bb45282a9944d0f6f5fba8475.json) |
 
-The ledger has 63 saved attempts and 309 eligible independent identities remain unassigned. The final receiver readback encountered untracked comparison files after the fifth successful save. The Coordinator moved those files outside the checkout and independently verified a clean published head, successful CI, all five receipts and original hashes. No outstanding recovery from this batch. Isaac's spent attempt and Tubalcain's unresolved dispatch retain their historical charges.
+The ledger contains 68 saved attempts. No new recovery is open. Isaac’s spent attempt and Tubalcain’s unresolved dispatch retain their historical charges.
 
 ## Next eligible work
 
-The selector returned **ashkenaz, riphath, togarmah, elishah, tarshish**. Recheck live assignments and continue the [serialized process](CONTINUOUS-PORTRAIT-PRODUCTION.md). Complete the next comparison group with the new five when appropriate.
+The live selector returned **cush, mizraim, phut, seba, havilah-son-of-cush**. Recheck assignments and continue the [serialized procedure](CONTINUOUS-PORTRAIT-PRODUCTION.md).
 
 ## Decisions and worker status
 
