@@ -4855,6 +4855,60 @@
         "sha256": "f8a0118eba503f1e3b977a2b8cca5e187955ffbdb0de8b05e03f4514ba85797d",
         "bytes": 3095
       }
+    },
+    "nahor-father-of-terah": {
+      "id": "a0757e5b20c0bca313af8668720ba665",
+      "attempt": "36d0ab92a23aa6d80b290b2f41d22f44",
+      "dispatch": "de0ae0407e177c28c1582d9b08c81342",
+      "worker": "foreground",
+      "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T18:05:20+00:00",
+      "assigned_from": "99a1d96791439d136b335767cad10c4852fd661c",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/admission.json",
+        "sha256": "bcdacec805de497287aec49fe076e036b89cad494d47a4fb4e8616c5cfe8ab5b",
+        "bytes": 468
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/nahor-father-of-terah-v1.txt",
+        "bytes": 1249,
+        "sha256": "1d627f1b7d020bab20baa402b2342d6a6d28073ac7f7a3362d2d7cef1be03c37"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "867fbef0c97086c49053064d7b4cc249ec381207a2c4e560c3df4a96754dca29"
+    },
+    "nahor-brother-of-abraham": {
+      "id": "6db6f97271e0656da3c64692f2919f02",
+      "attempt": "b21ee062bdbb26760d2f8756e014a7e9",
+      "dispatch": "9b7f52ccfb9bee2c75a49a198dcbd5b5",
+      "worker": "foreground",
+      "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T18:05:20+00:00",
+      "assigned_from": "99a1d96791439d136b335767cad10c4852fd661c",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-2/admission.json",
+        "sha256": "4786671800e5a161dbf484f90c500758c91e46e0b4bd95434ddf3ad357fab93a",
+        "bytes": 468
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/nahor-brother-of-abraham-v1.txt",
+        "bytes": 1232,
+        "sha256": "c28135f4b91604c8927282c651fcf401ee955bd085f38e8e1d569f1e2b85e177"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "5076206a0f9397e5a942ce9a6218eba668c7de84306dd314cb10fbf3f0a9d786"
     }
   },
   "retired_zero_call_assignments": {
