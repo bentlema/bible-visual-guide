@@ -5890,6 +5890,87 @@
         "sha256": "0b39c5be6c87e379c034e9cceed1a677d39fe947ea0bd657209444db2999fa5b",
         "bytes": 3189
       }
+    },
+    "abimelechs-wife": {
+      "id": "7cbf712ea940344da01b84fd8cd7f4db",
+      "attempt": "0a7f09f816ad47ac215d5ebe3aa1e747",
+      "dispatch": "087b7db74dc5379925ceefd9d55ff49a",
+      "worker": "foreground",
+      "session": "5a96542d7815f87e27095abd89666c41",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T20:07:14+00:00",
+      "assigned_from": "941c30e516b1d0477a51f86e7b00da49c852c0ba",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-a/admission.json",
+        "sha256": "9aa0d663a57d036f3914f33d1806c3c3abc2a8bf2f202507cff5837806b3be0c",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/abimelechs-wife-v1.txt",
+        "bytes": 1261,
+        "sha256": "f6879a161db993bd52ecb31e1bfc1fb7375af2eb2c21b75733f9c79ca28520b0"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "7c76766eaba5e16bc18e3904e7fa4a72488f4e168a4b056234346c5a71023cec"
+    },
+    "ishmaels-wife": {
+      "id": "7c41b106fef6e47c1c6568e45f18db92",
+      "attempt": "8e27b81018e6f10217cfadc14a021804",
+      "dispatch": "54a94c137c27b5af3408b69f5449acc9",
+      "worker": "foreground",
+      "session": "4025ee4f-7743-4500-a7cc-2e8dfe0c6c89",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T20:07:14+00:00",
+      "assigned_from": "941c30e516b1d0477a51f86e7b00da49c852c0ba",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-b/admission.json",
+        "sha256": "c40676d7ea121d9619097431ddda031e622aab2bbed1ee5a9df3714893f0707b",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/ishmaels-wife-v1.txt",
+        "bytes": 1297,
+        "sha256": "8978d772473edd6173aa121ca5a75d211fb0af1ee9c0173733820846853bab01"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "b120b2875850bfe7f9005c9e2c964668d30c2482b436dfb625b2668c4133f67d"
+    },
+    "phichol-abraham": {
+      "id": "67fcbae6248f667dfdc2453ecba5084d",
+      "attempt": "6f423a7f8db09f2852b4d88870bc495e",
+      "dispatch": "948a33d4e61f29f51464092fb28f55e1",
+      "worker": "foreground",
+      "session": "8ebf17caf8fa43fa922de7bdb5340161",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T20:07:14+00:00",
+      "assigned_from": "941c30e516b1d0477a51f86e7b00da49c852c0ba",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-c/admission.json",
+        "sha256": "14acdfee6f1330148c09a7930bdccd25dd94487ece5bd03da1639061c9c9103e",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/phichol-abraham-v1.txt",
+        "bytes": 1228,
+        "sha256": "d876ca7d1225d811adea8b329d50b3ffb44674ef644801991972529d07b4d96d"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "865ec29d87ec0ca1c6921136784a175e53b6bf9c45b968e1fbe35fabfbf16c1a"
     }
   },
   "retired_zero_call_assignments": {
