@@ -1,6 +1,6 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 14, 2026 at 05:02 MST against [Phut’s published save](https://github.com/bentlema/bible-visual-guide/commit/c8fdbf095a7039d0db332e2606a8da5a5ac493fa).
+Verified December 14, 2026 at 05:07 MST against [the published Seba charge](https://github.com/bentlema/bible-visual-guide/commit/2a17733da54e02db7ba689483a734b35057ac509).
 
 ## Current production and owner review
 
@@ -8,7 +8,7 @@ The [five-person batch](../production/portraits/incidents/batches/20261214-cush-
 
 33 recent first portraits await an individual decision. Earlier sheets cover [Madai through Tarshish](../production/portraits/keys/20261214-madai-tarshish/comparison-key.jpg), [Naamah through Magog](../production/portraits/keys/20261214-naamah-magog/comparison-key.jpg) and [Levi through Joseph](../production/portraits/keys/20261214-levi-joseph/comparison-key.jpg). Compare Ashkenaz, Tubal and Tiras first, then Tarshish, as described in the [visual review](../production/portraits/keys/20261214-madai-tarshish/visual-review.md).
 
-The ledger contains 71 saved attempts. The foreground receiver most recently requested push validation for Phut. Seba and Havilah son of Cush are the unused suffix of that same admission. Allow its receiver to finish. If the receiver ends, reconcile live main before selecting a fresh finite invocation. No additional charge or recovery incident at this checkpoint.
+The ledger contains 71 saved attempts. The foreground receiver advanced after Phut’s save and published Seba’s charge. Its next requested action was push validation at that exact head. Havilah son of Cush is the sole unused suffix. The separate review branch preserves the production head for this receiver. The Coordinator inspected the three-person comparison and recorded facial distinctions in the individual-key index above. If the receiver ends, reconcile live main before selecting a fresh finite invocation. No new recovery incident at this checkpoint.
 
 ## Decisions and worker status
 
