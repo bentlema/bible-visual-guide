@@ -1,0 +1,11 @@
+{
+  "scope": "one-simeon-v2-correction",
+  "decision": "verified",
+  "reviewer": "Independent production reviewer /root/reviewer",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/pull/27#pullrequestreview-6324926189",
+  "source": {
+    "path": "production/portraits/incidents/simeon-v2-admission.source.json",
+    "bytes": 1875,
+    "sha256": "3be1e93d5d3db48afaf02fcc5d302f0fee4a35f0b51f13a2a99b0a967dbd4a3f"
+  }
+}

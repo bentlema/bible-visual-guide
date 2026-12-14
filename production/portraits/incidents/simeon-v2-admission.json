@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/simeon-v2-admission.source.json",
+    "bytes": 1875,
+    "sha256": "3be1e93d5d3db48afaf02fcc5d302f0fee4a35f0b51f13a2a99b0a967dbd4a3f"
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/simeon-v2-admission.review.json",
+    "bytes": 432,
+    "sha256": "4c55bd0a6a7f0a14f1fadecbdb36dd75f790b24c7c4d4ec9ece3f3e79b354f0d"
+  }
+}
