@@ -3271,6 +3271,33 @@
         "sha256": "36389548457487305f0fce9ebeaf0d56e54b9455cce6706a1493c7c2730879f4",
         "bytes": 3098
       }
+    },
+    "havilah-son-of-cush": {
+      "id": "43fa97e23d657ecb7625e01fa0c7533a",
+      "attempt": "315b981d65ced018de92e51825195c05",
+      "dispatch": "b9bc18a44fcf330e23ef01a5afd246d4",
+      "worker": "foreground",
+      "session": "d9f4aeab-231d-481c-86f6-ee3ea2c03090",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T12:13:12+00:00",
+      "assigned_from": "5f10e46f61cd8ef6270a07be0118173eafa7265b",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-cush-havilah-son-of-cush/admission.json",
+        "sha256": "c778afbe4bcc177d0613b292e2bfe3c729bc816c01406927733e4d81aa764995",
+        "bytes": 454
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/havilah-son-of-cush-v1.txt",
+        "bytes": 1253,
+        "sha256": "6818296808bee424d4724e165eb44f1dc5dab7b7ac73b7b3b80052cca2be08bb"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "8da665b574bcc00b43b64121b4d2dc769e7baebf86d5020387a0ff6ff0687e70"
     }
   },
   "retired_zero_call_assignments": {
