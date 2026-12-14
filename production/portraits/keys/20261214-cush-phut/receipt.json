@@ -1,0 +1,86 @@
+{
+  "source_commit": "c8fdbf095a7039d0db332e2606a8da5a5ac493fa",
+  "members": [
+    {
+      "person_id": "cush",
+      "reference": "Genesis 10:6",
+      "original": {
+        "path": "production/portraits/originals/cush.png",
+        "sha256": "1deace4e535d11ae30117af52d39d4553727f0dd33273922718b1e656425fe5b",
+        "bytes": 3592087
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/cush-331223531862f543f61a6b6e7479fc19.json",
+        "sha256": "65387ed0304be4fc7c059f492f48e7b2689195605f5d4d8ea5b4846d9f765c50",
+        "bytes": 3086
+      },
+      "key": "cush-key.png",
+      "key_sha256": "923dea1d87c65bf98465fd855ac8bd0c886ac8e547cddb3f7edec9ed661308ae",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "mizraim",
+      "reference": "Genesis 10:6",
+      "original": {
+        "path": "production/portraits/originals/mizraim.png",
+        "sha256": "001aaaac88152282101af8d87f4eb828ebc5a05e324f2a97ebf808560bcae680",
+        "bytes": 3481273
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/mizraim-8a52e43428644b2b0c972562a65d1542.json",
+        "sha256": "547a8884af75c9ff03406146a7ddf05a1fce6d332da9c2b699eb220dac5e8c2d",
+        "bytes": 3100
+      },
+      "key": "mizraim-key.png",
+      "key_sha256": "45531310fbf5920b3f6480149d0c9e7634cbe684852e5271fd525c364938a503",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "phut",
+      "reference": "Genesis 10:6",
+      "original": {
+        "path": "production/portraits/originals/phut.png",
+        "sha256": "9df9744afdb691b31982d43f639dc92d8b4af8a35b398b15d2e69a603b8efb7c",
+        "bytes": 3653172
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/phut-5203f488e1ba36f3ef6e794225df7784.json",
+        "sha256": "fb1f8aa986111e90d279a839b03acb7db2e9cea18ee6efc2c7b1deb715ca69a0",
+        "bytes": 3081
+      },
+      "key": "phut-key.png",
+      "key_sha256": "a43e9826542a5666a5a37940662e138edf1297ac114f88a35d19be4e86a00704",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      3294,
+      1568
+    ],
+    "sha256": "f240985d09979be0c354f530a0771939f4d1ae247a79d67b98cb00a5a37da0a7",
+    "bytes": 3631361
+  }
+}

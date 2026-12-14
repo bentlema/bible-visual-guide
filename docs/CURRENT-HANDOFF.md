@@ -1,28 +1,14 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 14, 2026 at 04:38 MST against the [Tarshish save](https://github.com/bentlema/bible-visual-guide/commit/aa1d331c0d2d2f6d084ba95b2cc1b1da0859d0ec) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49276892010).
+Verified December 14, 2026 at 05:02 MST against [Phut’s published save](https://github.com/bentlema/bible-visual-guide/commit/c8fdbf095a7039d0db332e2606a8da5a5ac493fa).
 
 ## Current production and owner review
 
-Five native calls produced five exact originals for Ashkenaz, Riphath, Togarmah, Elishah and Tarshish. Each saved receipt pins its prompt, charge and original. The [five-person admission](../production/portraits/incidents/batches/20261214-ashkenaz-tarshish/admission.json) is consumed.
+The [five-person batch](../production/portraits/incidents/batches/20261214-cush-havilah-son-of-cush/source.json) has published exact originals and receipts for Cush, Mizraim and Phut. All six files matched the ledger SHA-256 values. [Full-resolution individual keys](../production/portraits/keys/20261214-cush-phut/README.md) · [Comparison sheet](../production/portraits/keys/20261214-cush-phut/comparison-key.jpg) · [Original and receipt hashes](../production/portraits/keys/20261214-cush-phut/receipt.json).
 
-Thirty recent first portraits await individual likeness decisions. Review [Madai through Tarshish](../production/portraits/keys/20261214-madai-tarshish/comparison-key.jpg), the [full-resolution individual keys](../production/portraits/keys/20261214-madai-tarshish/README.md), [visual review](../production/portraits/keys/20261214-madai-tarshish/visual-review.md), and [hash index](../production/portraits/keys/20261214-madai-tarshish/receipt.json). The preceding twenty are in [Naamah through Magog](../production/portraits/keys/20261214-naamah-magog/comparison-key.jpg) and [Levi through Joseph](../production/portraits/keys/20261214-levi-joseph/comparison-key.jpg).
+33 recent first portraits await an individual decision. Earlier sheets cover [Madai through Tarshish](../production/portraits/keys/20261214-madai-tarshish/comparison-key.jpg), [Naamah through Magog](../production/portraits/keys/20261214-naamah-magog/comparison-key.jpg) and [Levi through Joseph](../production/portraits/keys/20261214-levi-joseph/comparison-key.jpg). Compare Ashkenaz, Tubal and Tiras first, then Tarshish, as described in the [visual review](../production/portraits/keys/20261214-madai-tarshish/visual-review.md).
 
-Compare Ashkenaz, Tubal and Tiras first, then Tarshish. The independent review identifies similar brows, curls, beard and jaw contours across this group.
-
-| First portrait | Exact original SHA-256 | Receipt |
-| --- | --- | --- |
-| [Ashkenaz](../production/portraits/originals/ashkenaz.png) | `5e4557a5edc6f23d48c244b5b6365c7b2cad9ad53f13b427780994a7ba7e7b5a` | [Receipt](../production/portraits/receipts/ashkenaz-34ffd75e47636253f80390b1582ad99e.json) |
-| [Riphath](../production/portraits/originals/riphath.png) | `f6cf5b6736fd16d58d62d5f809f9091d508050e97373123d6ff7396f64af1166` | [Receipt](../production/portraits/receipts/riphath-9cf87ca72bace90b21b202aa3dda9b20.json) |
-| [Togarmah](../production/portraits/originals/togarmah.png) | `ba4b6bb1141077eaef36bf5bda33f5908bf90c85a86eeeb0674de5caa30ec547` | [Receipt](../production/portraits/receipts/togarmah-20cccb10c8c5dff0af4ebe707a0b725b.json) |
-| [Elishah](../production/portraits/originals/elishah.png) | `2756562d747aaa628e3ecb8e7da118519c888f465b6c9672dbc3defd4b3e0942` | [Receipt](../production/portraits/receipts/elishah-e8d4809a2970bbb329c9ea5c35f8adfd.json) |
-| [Tarshish](../production/portraits/originals/tarshish.png) | `2a834ec48d6846e56ea938b93284683a1d828ab7a073631d6c0cd9d9bfc6f5cf` | [Receipt](../production/portraits/receipts/tarshish-5066fa1bb45282a9944d0f6f5fba8475.json) |
-
-The ledger contains 68 saved attempts. No new recovery is open. Isaac’s spent attempt and Tubalcain’s unresolved dispatch retain their historical charges.
-
-## Next eligible work
-
-The live selector returned **cush, mizraim, phut, seba, havilah-son-of-cush**. Recheck assignments and continue the [serialized procedure](CONTINUOUS-PORTRAIT-PRODUCTION.md).
+The ledger contains 71 saved attempts. The foreground receiver most recently requested push validation for Phut. Seba and Havilah son of Cush are the unused suffix of that same admission. Allow its receiver to finish. If the receiver ends, reconcile live main before selecting a fresh finite invocation. No additional charge or recovery incident at this checkpoint.
 
 ## Decisions and worker status
 
