@@ -4457,7 +4457,7 @@
       "dispatch": "298e508558e5b7179650cb8f1c1d04e4",
       "worker": "foreground",
       "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T17:40:43+00:00",
       "assigned_from": "4b4b740f3787f5c57dbb940ac558b6786b837ea5",
       "execution_kind": "independent-portrait-batch",
@@ -4476,7 +4476,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "ffb96fff7527563155ff49cbdae616d37867e421f9269054040d5e68bf7be4f7"
+      "profile_record_sha256": "ffb96fff7527563155ff49cbdae616d37867e421f9269054040d5e68bf7be4f7",
+      "dispatch_head": "39a7ec921a39e8ba8abeb481fa3fba9c42c2180b",
+      "saved_at": "2026-12-14T17:45:13+00:00",
+      "original": {
+        "path": "production/portraits/originals/diklah.png",
+        "sha256": "d6138ed8544523b02fcc9180609a6a0b7aae949afd2f1e68b627cc607b148066",
+        "bytes": 3342777
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/diklah-5d204ef2062b68ab716ef09cef1d5bab.json",
+        "sha256": "a06ae6f4881a50b15dd7385f2a1abe7fe79ab2aa3b8a689f644d58b6fa025d5f",
+        "bytes": 3077
+      }
     }
   },
   "retired_zero_call_assignments": {
