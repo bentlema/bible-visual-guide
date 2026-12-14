@@ -1,0 +1,49 @@
+{
+  "person_id": "naphtali",
+  "id": "fe9bc1a6be1dbe87be997a153ffa528e",
+  "attempt": "a8e36989279fa6cd3f9551e37814f1e0",
+  "dispatch": "3541c44a91b581fa5c194535d71ec641",
+  "worker": "foreground",
+  "session": "b59d2d9e-fe2b-4722-9886-1c803934fc36",
+  "state": "saved",
+  "authorized_at": "2026-12-14T06:18:04+00:00",
+  "assigned_from": "b8f376f91e0ada2c63d3a5ce8438833ee82865ef",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-levi-gad/admission.json",
+    "sha256": "0418116f390d6c17ccdc09de03294ca481fd98d49bbd23eb6e22e6e0e5c6a21b",
+    "bytes": 422
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/naphtali-v1.txt",
+    "bytes": 1253,
+    "sha256": "34927258b5f51b1e53407a7af04f39dc87c3df4c1a6c41304b52c7c90127af79"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "40a5b9a8d25ec39486974fcb751a58492507bc2d7fc2c5930ab6a291a59acb1e",
+  "dispatch_head": "c08781358230dc7c6853264ff759a94ce3bb2835",
+  "saved_at": "2026-12-14T06:21:44+00:00",
+  "original": {
+    "path": "production/portraits/originals/naphtali.png",
+    "sha256": "c032be1cd35eccd7cf933a7d5d41df910b4cf80a801e8dbf5abcfbd38c5c928b",
+    "bytes": 3587096
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Naphtali. Identity in Genesis 30:8: Son of Bilhah and Jacob. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: high forehead, long straight jaw. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: straight bridge, rounded tip. Hair: brown tight curls, high temples. Complexion: umber with a neutral undertone. Build: compact torso, broad shoulders. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a clean diagonal from the ear toward the jaw angle. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/c08781358230dc7c6853264ff759a94ce3bb2835",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T06:21:05+00:00",
+  "returned_at": "2026-12-14T06:21:29+00:00"
+}

@@ -1883,7 +1883,7 @@
       "dispatch": "3541c44a91b581fa5c194535d71ec641",
       "worker": "foreground",
       "session": "b59d2d9e-fe2b-4722-9886-1c803934fc36",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T06:18:04+00:00",
       "assigned_from": "b8f376f91e0ada2c63d3a5ce8438833ee82865ef",
       "execution_kind": "independent-portrait-batch",
@@ -1902,7 +1902,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "40a5b9a8d25ec39486974fcb751a58492507bc2d7fc2c5930ab6a291a59acb1e"
+      "profile_record_sha256": "40a5b9a8d25ec39486974fcb751a58492507bc2d7fc2c5930ab6a291a59acb1e",
+      "dispatch_head": "c08781358230dc7c6853264ff759a94ce3bb2835",
+      "saved_at": "2026-12-14T06:21:44+00:00",
+      "original": {
+        "path": "production/portraits/originals/naphtali.png",
+        "sha256": "c032be1cd35eccd7cf933a7d5d41df910b4cf80a801e8dbf5abcfbd38c5c928b",
+        "bytes": 3587096
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/naphtali-a8e36989279fa6cd3f9551e37814f1e0.json",
+        "sha256": "6b28aff31b816f3824cd94a9780bda111010acc982a6b419ddf7b24b28b10fe3",
+        "bytes": 3077
+      }
     }
   },
   "retired_zero_call_assignments": {
