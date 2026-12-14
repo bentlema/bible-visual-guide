@@ -89,3 +89,24 @@ class SiblingHistoryTests(unittest.TestCase):
         self.target["dispatch"] = "different"
         with self.assertRaisesRegex(ValueError, "Target charge mismatch"):
             self.check(self.base)
+
+    def test_atomic_signed_publication(self):
+        from portrait_qualification_publisher import publish, read_journal
+
+        key = b"x" * 32
+        self.git("update-ref", "refs/portrait-qualification/head", self.base)
+        head = self.charge()
+        publish(self.root, self.base, head, "second", self.rows["second"], key)
+        self.journal = read_journal(self.root, [head], key)
+        self.assertEqual(self.check(head), head)
+        with self.assertRaisesRegex(ValueError, "authentication"):
+            read_journal(self.root, [head], b"y" * 32)
+
+        self.git("reset", "--soft", self.base)
+        self.git("commit", "-qm", "losing sibling")
+        loser = self.git("rev-parse", "HEAD")
+        with self.assertRaises(subprocess.CalledProcessError):
+            publish(self.root, self.base, loser, "second", self.rows["second"], key)
+        self.assertEqual(self.git("rev-parse", "refs/portrait-qualification/head"), head)
+        self.assertEqual(self.git("for-each-ref", "--format=%(refname)",
+                                  "refs/portrait-qualification/journal/" + loser), "")
