@@ -3440,7 +3440,7 @@
       "dispatch": "631ae5cfe0f2da64d5bf1368563b561b",
       "worker": "foreground",
       "session": "f14068f1-684d-4f5e-9391-ee20a2132dff",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T13:27:06+00:00",
       "assigned_from": "5063dda8534712cf873fb7d46abfdd3942cbddec",
       "execution_kind": "independent-portrait-batch",
@@ -3459,7 +3459,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "fc54d1e7edf8476bfa0cdf600508f31c585c5ff45f8f948103a0ced14c8c7d68"
+      "profile_record_sha256": "fc54d1e7edf8476bfa0cdf600508f31c585c5ff45f8f948103a0ced14c8c7d68",
+      "dispatch_head": "add4c4cee82616d4b5ba4ec21366ae089e7d4b53",
+      "saved_at": "2026-12-14T13:31:18+00:00",
+      "original": {
+        "path": "production/portraits/originals/sheba-son-of-raamah.png",
+        "sha256": "8db7a3f85e22e6e06663bca83e51f2bb206f823229afb096153f5fcb18b68b2f",
+        "bytes": 3464051
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/sheba-son-of-raamah-7373fbd162fd59a42e7ae3fac8dd108a.json",
+        "sha256": "e7ab2b063b32f7b7f87d4c02fe6f38c61fe695f504693ace2120acb897ba9cac",
+        "bytes": 3109
+      }
     }
   },
   "retired_zero_call_assignments": {

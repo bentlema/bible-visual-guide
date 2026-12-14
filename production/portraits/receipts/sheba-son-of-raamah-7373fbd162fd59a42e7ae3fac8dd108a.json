@@ -1,0 +1,49 @@
+{
+  "person_id": "sheba-son-of-raamah",
+  "id": "e77c3377735b42258ea93d90c09c9b4b",
+  "attempt": "7373fbd162fd59a42e7ae3fac8dd108a",
+  "dispatch": "631ae5cfe0f2da64d5bf1368563b561b",
+  "worker": "foreground",
+  "session": "f14068f1-684d-4f5e-9391-ee20a2132dff",
+  "state": "saved",
+  "authorized_at": "2026-12-14T13:27:06+00:00",
+  "assigned_from": "5063dda8534712cf873fb7d46abfdd3942cbddec",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-raamah-sidon/admission.json",
+    "sha256": "07193c1722cfb6d48c91485780f5d80bd27ed4816170af0784fc971eb82190c7",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/sheba-son-of-raamah-v1.txt",
+    "bytes": 1216,
+    "sha256": "ee52f342e0f37ad6eddb992232f42d5d25d0834fe8e7e2c705a89f19441dc50c"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "fc54d1e7edf8476bfa0cdf600508f31c585c5ff45f8f948103a0ced14c8c7d68",
+  "dispatch_head": "add4c4cee82616d4b5ba4ec21366ae089e7d4b53",
+  "saved_at": "2026-12-14T13:31:18+00:00",
+  "original": {
+    "path": "production/portraits/originals/sheba-son-of-raamah.png",
+    "sha256": "8db7a3f85e22e6e06663bca83e51f2bb206f823229afb096153f5fcb18b68b2f",
+    "bytes": 3464051
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Sheba. Identity in Genesis 10:7: Son of Raamah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: angular cheekbones, short jaw. Eyes: wide brown eyes, heavy inner brows. Nose: low bridge, broad nostrils. Hair: thick coarse black waves, even hairline. Complexion: warm deep brown. Build: broad torso, short neck. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a slight lift at the outer corner of each eye. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/add4c4cee82616d4b5ba4ec21366ae089e7d4b53#dispatch-631ae5cfe0f2da64d5bf1368563b561b",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T13:30:35Z",
+  "returned_at": "2026-12-14T13:30:57Z"
+}
