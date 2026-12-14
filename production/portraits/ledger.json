@@ -1741,6 +1741,33 @@
         "sha256": "1fdede5d3f5237ca701dc3e5704ec6355bd43e61ba758c3f072912557c9fdfd7",
         "bytes": 3160
       }
+    },
+    "levi": {
+      "id": "77d70e1b9af0c7cb70c70d9706a167ea",
+      "attempt": "2e3c9e0a94025bc4bfdc633fd752fe03",
+      "dispatch": "3880a101dbadd3fd35cceb2dc4fd2928",
+      "worker": "foreground",
+      "session": "b59d2d9e-fe2b-4722-9886-1c803934fc36",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T05:59:51+00:00",
+      "assigned_from": "a345e2fa79bfaef1e03158a114d06e05aaa629e0",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-levi-gad/admission.json",
+        "sha256": "0418116f390d6c17ccdc09de03294ca481fd98d49bbd23eb6e22e6e0e5c6a21b",
+        "bytes": 422
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/levi-v1.txt",
+        "bytes": 1246,
+        "sha256": "0ac4afa9ca1d2b48d77a4f0eb40662f0e1c9f56085b173a8d39dd3469a6c4de8"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "6e50675bc741de70b885db0186300d38e9b39e08c10e8c1b2a24d5fa0a809f64"
     }
   },
   "retired_zero_call_assignments": {
