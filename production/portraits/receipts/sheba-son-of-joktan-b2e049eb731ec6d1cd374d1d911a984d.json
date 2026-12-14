@@ -1,0 +1,49 @@
+{
+  "person_id": "sheba-son-of-joktan",
+  "id": "176254226b5974a58726fe58841d1879",
+  "attempt": "b2e049eb731ec6d1cd374d1d911a984d",
+  "dispatch": "59be2a0b1ef8068dd04221375abca79d",
+  "worker": "foreground",
+  "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+  "state": "saved",
+  "authorized_at": "2026-12-14T17:58:43+00:00",
+  "assigned_from": "9e07512772ee3b3138b161620251251ac9035a0f",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/admission.json",
+    "sha256": "bcdacec805de497287aec49fe076e036b89cad494d47a4fb4e8616c5cfe8ab5b",
+    "bytes": 468
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/sheba-son-of-joktan-v1.txt",
+    "bytes": 1250,
+    "sha256": "723990e0dfead35d442e0a16a1feb4db43282667299a25cda576b0fe46a15890"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "1619edfbce356df875b62e519651521e6589b27c0f0b0b8e43562823fd1a19ac",
+  "dispatch_head": "17bd274f5ceec700367fbc33f436960a73fcd7ce",
+  "saved_at": "2026-12-14T18:00:18+00:00",
+  "original": {
+    "path": "production/portraits/originals/sheba-son-of-joktan.png",
+    "sha256": "cbc00cd7c6fcc5409f0ea21a04de2ef2bee9ff4588eb4880c15b3bfb42459b52",
+    "bytes": 3472911
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Sheba. Identity in Genesis 10:28: Child of Joktan. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide forehead, small cleft chin. Eyes: wide brown eyes, heavy inner brows. Nose: angular bridge, broad rounded base. Hair: chestnut waves, distinct widow’s peak. Complexion: medium brown with copper undertones. Build: broad torso, short neck. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a broad distance from the cheekbone to the ear. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/17bd274f5ceec700367fbc33f436960a73fcd7ce#dispatch-59be2a0b1ef8068dd04221375abca79d",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T17:59:22.354Z",
+  "returned_at": "2026-12-14T17:59:40.716Z"
+}

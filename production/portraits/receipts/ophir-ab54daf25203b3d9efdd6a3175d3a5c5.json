@@ -1,0 +1,49 @@
+{
+  "person_id": "ophir",
+  "id": "fcb8e4fdf70aa142e5afd6b0c51296a9",
+  "attempt": "ab54daf25203b3d9efdd6a3175d3a5c5",
+  "dispatch": "b6d3168ab6717aabda1d377e2470677c",
+  "worker": "foreground",
+  "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
+  "state": "saved",
+  "authorized_at": "2026-12-14T17:58:43+00:00",
+  "assigned_from": "9e07512772ee3b3138b161620251251ac9035a0f",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-2/admission.json",
+    "sha256": "4786671800e5a161dbf484f90c500758c91e46e0b4bd95434ddf3ad357fab93a",
+    "bytes": 468
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/ophir-v1.txt",
+    "bytes": 1219,
+    "sha256": "d81df573c77ed75eb1c7fb6502e89f5de2ed607e2fae2efc4f6814df90be434d"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "cd2fe35ce4cd4a4d160e06f4801f3185ed2cc8d7f740c08132ee46054555624a",
+  "dispatch_head": "17bd274f5ceec700367fbc33f436960a73fcd7ce",
+  "saved_at": "2026-12-14T18:00:18+00:00",
+  "original": {
+    "path": "production/portraits/originals/ophir.png",
+    "sha256": "c2d5cfdad31c17bb95cc3265d2fbd332dad719da7c3d7396d162d565020294e7",
+    "bytes": 3364367
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Ophir. Identity in Genesis 10:29: Child of Joktan. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: rectangular face, low cheekbones. Eyes: wide brown eyes, heavy inner brows. Nose: low bridge, broad nostrils. Hair: dark loose waves, low hairline. Complexion: umber with a neutral undertone. Build: tall, sloping shoulders. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a broad distance from the cheekbone to the ear. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/17bd274f5ceec700367fbc33f436960a73fcd7ce#dispatch-b6d3168ab6717aabda1d377e2470677c",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T17:59:26.770Z",
+  "returned_at": "2026-12-14T17:59:46.023Z"
+}

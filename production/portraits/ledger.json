@@ -4592,7 +4592,7 @@
       "dispatch": "59be2a0b1ef8068dd04221375abca79d",
       "worker": "foreground",
       "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T17:58:43+00:00",
       "assigned_from": "9e07512772ee3b3138b161620251251ac9035a0f",
       "execution_kind": "independent-portrait-batch",
@@ -4611,7 +4611,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "1619edfbce356df875b62e519651521e6589b27c0f0b0b8e43562823fd1a19ac"
+      "profile_record_sha256": "1619edfbce356df875b62e519651521e6589b27c0f0b0b8e43562823fd1a19ac",
+      "dispatch_head": "17bd274f5ceec700367fbc33f436960a73fcd7ce",
+      "saved_at": "2026-12-14T18:00:18+00:00",
+      "original": {
+        "path": "production/portraits/originals/sheba-son-of-joktan.png",
+        "sha256": "cbc00cd7c6fcc5409f0ea21a04de2ef2bee9ff4588eb4880c15b3bfb42459b52",
+        "bytes": 3472911
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/sheba-son-of-joktan-b2e049eb731ec6d1cd374d1d911a984d.json",
+        "sha256": "64a7079e3ebb91d87541f98d83e08bd201e207953447e6f2ffd9921901ec9a27",
+        "bytes": 3170
+      }
     },
     "ophir": {
       "id": "fcb8e4fdf70aa142e5afd6b0c51296a9",
@@ -4619,7 +4637,7 @@
       "dispatch": "b6d3168ab6717aabda1d377e2470677c",
       "worker": "foreground",
       "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T17:58:43+00:00",
       "assigned_from": "9e07512772ee3b3138b161620251251ac9035a0f",
       "execution_kind": "independent-portrait-batch",
@@ -4638,7 +4656,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "cd2fe35ce4cd4a4d160e06f4801f3185ed2cc8d7f740c08132ee46054555624a"
+      "profile_record_sha256": "cd2fe35ce4cd4a4d160e06f4801f3185ed2cc8d7f740c08132ee46054555624a",
+      "dispatch_head": "17bd274f5ceec700367fbc33f436960a73fcd7ce",
+      "saved_at": "2026-12-14T18:00:18+00:00",
+      "original": {
+        "path": "production/portraits/originals/ophir.png",
+        "sha256": "c2d5cfdad31c17bb95cc3265d2fbd332dad719da7c3d7396d162d565020294e7",
+        "bytes": 3364367
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/ophir-ab54daf25203b3d9efdd6a3175d3a5c5.json",
+        "sha256": "6d803aa63e391fcb3ece326ef262cf062f7b5be2d56be5833032c551799a8fe0",
+        "bytes": 3097
+      }
     }
   },
   "retired_zero_call_assignments": {
