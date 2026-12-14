@@ -1,38 +1,43 @@
 # Current handoff — Visual Bible Guide
 
-## Three-worker production trial in progress
+Verified December 14, 2026 at 11:21 MST against [the final three-worker save](https://github.com/bentlema/bible-visual-guide/commit/c74f2e8913a172e7b4d053638569e6fc37abdb56) and [successful push checks](https://github.com/bentlema/bible-visual-guide/actions/runs/49358967741). The live trials are complete. The foreground publisher releases main with this handoff. Continue independent first portraits on the hourly Coordinator.
 
-Verified December 14 at 11:08 MST against [the second Nahor save](https://github.com/bentlema/bible-visual-guide/commit/ee0e4ba5089772c9fe3286ef2d5311392620f43a) and [its successful validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49356159761). Two named workers each completed five unique portraits. All five pairs overlapped. No retries or missing originals. [Full-resolution keys and comparison](../production/portraits/keys/20261214-obal-nahor-brother-of-abraham/README.md) · [timings and receipt hashes](../production/portraits/keys/20261214-obal-nahor-brother-of-abraham/trial.json).
+## Production and owner review
 
-The foreground trial coordinator is the only publisher until the new Haran through Shinab admission settles or expires at 12:05:20 MST. Three workers each have three disjoint people. The next hourly run should check current receipts before claiming new work. Do not race this writer. Keep the serial path productive once released.
+Mark has approved **107 of 387** distinct likenesses through [Eber to Sheleph](../production/portraits/keys/20261214-eber-sheleph/owner-decisions.json). Keep all existing decisions, including Simeon v2 and the unapproved historical v1. Check newer owner messages before recording further decisions. No new likeness approvals are implied by technical verification.
 
-[PR #30](https://github.com/bentlema/bible-visual-guide/pull/30) and [PR #31](https://github.com/bentlema/bible-visual-guide/pull/31) merged at 96a24581 after independent checks. [CI and scheduler evidence](PORTRAIT-CI.md) · [foreground procedure](FOREGROUND-WAVES.md). The latest scheduled Coordinator occurrence completed and recognized the active trial. The hourly schedule remains active.
+The ledger now holds 117 saved attempts. The following 24 first candidates await decisions at this checkpoint.
 
-## Current production and owner review
+- [Hazarmaveth through Diklah](../production/portraits/keys/20261214-eber-diklah/README.md) are the five later portraits on that sheet. The first five are already approved.
+- [Obal through both Nahors](../production/portraits/keys/20261214-obal-nahor-brother-of-abraham/README.md) includes ten v1 originals and distinguishes the two Nahors by relationship.
+- [Haran through Shinab](../production/portraits/keys/20261214-haran-shinab/README.md) includes nine v1 originals.
 
-Mark approved the 33 exact v1 likenesses shown in the four pinned indices at 05:29:47 MST on December 14. [Owner decisions, originals, receipt fingerprints and comparison indices](../production/portraits/keys/20261214-owner-review-33/owner-decisions.json). That decision brought coverage to 85 of 387 identities. Each reviewed original was verified against its published receipt and the live ledger at `460c938a079586da93704145c35b4e7ae2b4cd07`.
+## Measured production
 
-Mark approved 17 further exact v1 likenesses on December 14. This brought coverage to 102 of 387. [Heth through Lud, five](../production/portraits/keys/20261214-heth-lud/owner-decisions.json) · [Uz through Salah, five](../production/portraits/keys/20261214-uz-salah/owner-decisions.json) · [Seba through Sidon, seven](../production/portraits/keys/20261214-seba-sidon/owner-decisions.json). Fingerprints verified against 2df889bbad8dc24aa2fc99682fe0af83cdb6506f.
+| Foreground workers | Saved | Rounds with every call overlapping | First charge to last save | Mean generation |
+| --- | ---: | ---: | ---: | ---: |
+| Two | 10 of 10 | 5 of 5 | 10m 43s | 19.6 s |
+| Three | 9 of 9 | 3 of 3 | 7m 04s | 19.6 s |
 
-Mark also approved [Eber, Peleg, Joktan, Almodad and Sheleph v1](../production/portraits/keys/20261214-eber-sheleph/owner-decisions.json) at 10:21:24 MST. Recorded coverage is **107 of 387**. The five later likenesses in this comparison are Hazarmaveth, Jerah, Hadoram, Uzal and Diklah. Each new original has its own published charge, SHA-256 and saved receipt. [Ten-person comparison and full-resolution individual keys](../production/portraits/keys/20261214-eber-diklah/README.md) · [Exact fingerprints](../production/portraits/keys/20261214-eber-diklah/receipt.json).
+All 19 original fingerprints are distinct. Each return was checkpointed on its own recovery ref before the shared save. Neither trial needed a repeat call. [Pair evidence](../production/portraits/keys/20261214-obal-nahor-brother-of-abraham/trial.json) · [Combined timing and receipt evidence](../production/portraits/keys/20261214-haran-shinab/trial.json). Trial duration excludes admission, key publication and idle time. The 16 charge and save CI jobs took 156.2 seconds in total, or 8.2 seconds per saved original, versus 430.4 in the earlier serial sample. This metric is runner time, excluding queuing and the full checks on admissions and code changes.
 
-The ledger contains 108 saved attempts. Ten additional first candidates from Obal through both Nahors await review. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
+The verified ledger contains **84 saves over 24 hours**, 44 over six hours, 22 over the past hour and 70 since Boise midnight. Run `python3 scripts/portrait_throughput.py` on current full main after each batch. Report rolling counts separately from active trial speed. Neither 100 nor 300 per day has been demonstrated over a full day at this checkpoint.
+
+## Next eligible work
+
+At this save the selector returned **shemeber, king-of-bela, escapee-to-abram, mamre, eshcol, aner, eliezer, abrahams-young-cook, moab**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+
+## Decisions and worker status
+
+Mark authorized optimization, scheduler diagnosis, the live two-worker trial and expansion to three on December 14. [PR #30](https://github.com/bentlema/bible-visual-guide/pull/30) and [PR #31](https://github.com/bentlema/bible-visual-guide/pull/31) merged at 96a24581. [PR #32](https://github.com/bentlema/bible-visual-guide/pull/32) adds verified production counts. No provider, billing or schedule change.
+
+000003 remains active hourly. Its latest checked occurrence completed and recognized the trial writer. Two earlier failures after roughly 30 minutes were followed by actual GitHub saves. The scheduler supplied no matching failure explanation. Inspect exact result IDs and publication evidence before any restart. [Measurements and operating guidance](PORTRAIT-CI.md). A/B and the scheduled reviewer finished. C and Watchdog remain paused. The tested workers were directly addressed foreground executions. Unattended parallel operation needs its own observed run evidence.
+
+## Limits and isolated recovery
 
 Sabtah’s [published charge](https://github.com/bentlema/bible-visual-guide/commit/05d2bf40ef85c0458e2c910c9f224aff56efc672) precedes a receiving-process failure during CI exchange. No native call was made. Its charge stays isolated. [Exact manual recovery packet](../production/portraits/incidents/batches/20261214-sabtah-dedan-son-of-raamah/manual-recovery.md).
 
 Aram son of Shem’s published charge is isolated. The receiver read an extra empty response during charge CI and exited before native generation. [Charge, exact prompt and manual recovery](../production/portraits/incidents/batches/20261214-aram-mash/manual-recovery.md). The corrected receiver emits exactly one JSON line per exchange.
-
-## Next eligible work
-
-Haran through Shinab are in the three-worker admission above. Recheck live main before claiming any other work.
-
-## Decisions and worker status
-
-Bilhah is finished. [Zilpah v1](../production/portraits/keys/jacob-household-trial/owner-decisions.json), [Reuben v1 and Simeon v2](../production/portraits/keys/simeon-v2-review/owner-decisions.json) have exact-version approvals. Preserve the historical unapproved Simeon v1.
-
-000003 was verified active on its hourly schedule during this batch. Actual worker readbacks showed A and B finished with the historical Tubalcain/Lamech holds, Reviewer finished, C and Watchdog paused. The independent batch reviewer worked in the foreground session. Actual production is evidenced by the linked receipts for each completed original. Narrative release remains disabled.
-
-## Limits and isolated recovery
 
 Use native image generation only. Numerical capacity is recorded as **unknown** when not exposed and is not a prerequisite; respect real reported restrictions. Stay within the existing finite Genesis/Exodus first-candidate authorization. No storage, provider or billing change.
 
