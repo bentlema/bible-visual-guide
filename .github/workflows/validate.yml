@@ -24,14 +24,19 @@ jobs:
         if: steps.mode.outputs.portrait == 'yes'
         with:
           fetch-depth: 2
+          sparse-checkout-cone-mode: false
           sparse-checkout: |
-            scripts
-            tests
-            art-direction/characters
-            art-direction/character-registry
-            art-direction/character-priority/prompts
-            production/portraits/prompts
-            production/portraits/incidents
+            /requirements-portraits.txt
+            /scripts/
+            /tests/
+            /art-direction/characters/
+            /art-direction/character-registry/
+            /art-direction/character-priority/
+            /art-direction/reference-recovery/reconciliation.json
+            /production/queue.json
+            /production/portraits/*.json
+            /production/portraits/prompts/
+            /production/portraits/incidents/
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
         if: steps.mode.outputs.portrait != 'yes'
         with:
