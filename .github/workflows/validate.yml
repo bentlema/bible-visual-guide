@@ -42,7 +42,8 @@ jobs:
         with:
           fetch-depth: 0
       - name: Install portrait image decoders
-        run: python3 -m pip install --only-binary=:all: -r requirements-portraits.txt
+        run: |
+          python3 -m pip install --only-binary=:all: -r requirements-portraits.txt
       - name: Verify portrait transaction and run dispatch regressions
         if: steps.mode.outputs.portrait == 'yes'
         env:
