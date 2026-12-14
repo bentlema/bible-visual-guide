@@ -4502,7 +4502,7 @@
       "dispatch": "af7694bb61d36999f0782145e78def58",
       "worker": "foreground",
       "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T17:56:13+00:00",
       "assigned_from": "96a24581a59b50173fa547851e235d2231be454e",
       "execution_kind": "independent-portrait-batch",
@@ -4521,7 +4521,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "31b73b74b8633af7eef37a5aee3ff508ba2fbc0a48bf12fe883777eacbd0a32d"
+      "profile_record_sha256": "31b73b74b8633af7eef37a5aee3ff508ba2fbc0a48bf12fe883777eacbd0a32d",
+      "dispatch_head": "752203976ba88941b66c7cf6a67c68a392e14d33",
+      "saved_at": "2026-12-14T17:58:03+00:00",
+      "original": {
+        "path": "production/portraits/originals/obal.png",
+        "sha256": "966841fb7771c9fced0d51bb21fb1a0d243b23325cdab559c5bd95ddb8421880",
+        "bytes": 3394720
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/obal-58ce61c12c4e09cfb092c4ddf93c93ae.json",
+        "sha256": "17832be85645e0da5b553463ad1671f71ba49427855d3c48fcb72aa89dcbf0c8",
+        "bytes": 3110
+      }
     },
     "abimael": {
       "id": "4a706ec3baa65d10a59ce4732c08a25f",
@@ -4529,7 +4547,7 @@
       "dispatch": "2eb30d640883acc3379a4eb53088a7ce",
       "worker": "foreground",
       "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T17:56:13+00:00",
       "assigned_from": "96a24581a59b50173fa547851e235d2231be454e",
       "execution_kind": "independent-portrait-batch",
@@ -4548,7 +4566,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "778f76e34168370c688dd3f42b2743f9b9a774f849b27c63b2f40b10af3f6df0"
+      "profile_record_sha256": "778f76e34168370c688dd3f42b2743f9b9a774f849b27c63b2f40b10af3f6df0",
+      "dispatch_head": "752203976ba88941b66c7cf6a67c68a392e14d33",
+      "saved_at": "2026-12-14T17:58:04+00:00",
+      "original": {
+        "path": "production/portraits/originals/abimael.png",
+        "sha256": "735ae9b9226c8ba9e941d4f4ad6d36671999ae2ceca6a9681080654f4a17cecb",
+        "bytes": 3378883
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1101,
+        "height": 1428
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/abimael-14203aa3ee30c26112d3759dbe792633.json",
+        "sha256": "f5cf01eaa0619adfdd38ece4c6aef7c72dcce0e96e6e928cd78802b7c7956def",
+        "bytes": 3127
+      }
     }
   },
   "retired_zero_call_assignments": {
