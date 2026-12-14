@@ -1,0 +1,169 @@
+{
+  "members": [
+    {
+      "person_id": "levi",
+      "reference": "Genesis 29:34",
+      "original": {
+        "path": "production/portraits/originals/levi.png",
+        "sha256": "f472142b11c58a9ec398bad93a7a539af2ebe5f5b4573b179b5c7a8a8a58cecd",
+        "bytes": 3593368
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/levi-2e3c9e0a94025bc4bfdc633fd752fe03.json",
+        "sha256": "e4d843e10a96a55378502a4023612cd7604b1a62314834f7a020730710baed98",
+        "bytes": 3058
+      },
+      "key": "../20261214-levi-gad/levi-key.png",
+      "key_sha256": "a4b9abe455f5a3a18dc68579078ea0d2d31e2fe9e315eed2487aacbefc080f07"
+    },
+    {
+      "person_id": "judah",
+      "reference": "Genesis 29:35",
+      "original": {
+        "path": "production/portraits/originals/judah.png",
+        "sha256": "c38699c57dcb5a19b3edee835890e694cc1fd1fddf1ce605833dd5ad9b3b2ccb",
+        "bytes": 3524414
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/judah-8d6464f204059081cb7db0b4365174ea.json",
+        "sha256": "05b764595971ca551ed33f5c0c038d3b3c6781dd5cd7cd561f4b69c607dbb2a7",
+        "bytes": 3058
+      },
+      "key": "../20261214-levi-gad/judah-key.png",
+      "key_sha256": "6c033326d7895a850767e614b500d20d09082f941a677b7083988c19dd9f21df"
+    },
+    {
+      "person_id": "dan",
+      "reference": "Genesis 30:6",
+      "original": {
+        "path": "production/portraits/originals/dan.png",
+        "sha256": "346c3ed9e15a3fe5dabb023d83c4aa049686b2011fc7af09a28a1ff83073e0ce",
+        "bytes": 3639006
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/dan-0f80191616bfff6b2afdd848cd34b5c5.json",
+        "sha256": "b317f155f491f32eeb1a7b3a279467559494dea3ac25d6e43e875583ed3c0749",
+        "bytes": 3074
+      },
+      "key": "../20261214-levi-gad/dan-key.png",
+      "key_sha256": "e02914080e62f3e13eff51ec18c8204b446bec7690a9fd01774e5efd9abf041b"
+    },
+    {
+      "person_id": "naphtali",
+      "reference": "Genesis 30:8",
+      "original": {
+        "path": "production/portraits/originals/naphtali.png",
+        "sha256": "c032be1cd35eccd7cf933a7d5d41df910b4cf80a801e8dbf5abcfbd38c5c928b",
+        "bytes": 3587096
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/naphtali-a8e36989279fa6cd3f9551e37814f1e0.json",
+        "sha256": "6b28aff31b816f3824cd94a9780bda111010acc982a6b419ddf7b24b28b10fe3",
+        "bytes": 3077
+      },
+      "key": "../20261214-levi-gad/naphtali-key.png",
+      "key_sha256": "37452977e4b96b8dff97373d62d81c07ce77b65e35578cb7b32aa9b1a01510ae"
+    },
+    {
+      "person_id": "gad",
+      "reference": "Genesis 30:11",
+      "original": {
+        "path": "production/portraits/originals/gad.png",
+        "sha256": "3ac8955da21f7b5316c27f111e7276729712109673dfe3cfe8063479652cb307",
+        "bytes": 3448246
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/gad-15579810ceda831844f9de8f895bddb1.json",
+        "sha256": "cb4ada8ee0f3fdb26409a24ad4ba1c18464394d4efd1cb5495c8a5a80c6426c6",
+        "bytes": 3057
+      },
+      "key": "../20261214-levi-gad/gad-key.png",
+      "key_sha256": "92ab8d45a47eb59b349804238601c4403c3817fd093b4f3b46f31bf66a7ae112"
+    },
+    {
+      "person_id": "asher",
+      "reference": "Genesis 30:13",
+      "original": {
+        "path": "production/portraits/originals/asher.png",
+        "sha256": "e877d659b8d04f6ba977d58c49c39c5c7dd1ec61cd0034a8d8e8e1587526add2",
+        "bytes": 3637290
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/asher-1d716531f99395257a3a8d57de468efa.json",
+        "sha256": "1c4d846cf185fdf7794bb0127f827eb139f34344ca10e0638e3a8d3d05238972",
+        "bytes": 3074
+      },
+      "key": "asher-key.png",
+      "key_sha256": "58a667094bf10154a91d80bcbfe0cc2ce20fbbe60616f2b93e9f4780b56bb905"
+    },
+    {
+      "person_id": "issachar",
+      "reference": "Genesis 30:18",
+      "original": {
+        "path": "production/portraits/originals/issachar.png",
+        "sha256": "2b7be844bf8774394e8c513bfedf0102500ec8395c85b4cbcf7f2d7c8203603b",
+        "bytes": 3780868
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/issachar-709fe5d58c100c56b2f649f3b5c80053.json",
+        "sha256": "1905188897cd27ebd7dcceeed9af8a213ac0c504bf32e4b1df3950853b87b649",
+        "bytes": 3070
+      },
+      "key": "issachar-key.png",
+      "key_sha256": "aa8e096b9cdadee08b374764141ee5e39256b1bab0fd053390bbf5fb77807f66"
+    },
+    {
+      "person_id": "zebulun",
+      "reference": "Genesis 30:20",
+      "original": {
+        "path": "production/portraits/originals/zebulun.png",
+        "sha256": "1a14119d0a2071d6c7940335c95db37444c400c8f8557696ff954a6d95cc1f1b",
+        "bytes": 3722808
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/zebulun-41e7db37b88a70b790da256f2a9253a7.json",
+        "sha256": "d3d94780de7fcad1c705637654f2938dd39acfade969a0252970a95d7b105089",
+        "bytes": 3070
+      },
+      "key": "zebulun-key.png",
+      "key_sha256": "ee4986b47d6290fcfc04e3d75af50e25e7888bbefca1549cd7bd31a447738e72"
+    },
+    {
+      "person_id": "dinah",
+      "reference": "Genesis 30:21",
+      "original": {
+        "path": "production/portraits/originals/dinah.png",
+        "sha256": "bf4f322790dc99ed1edd64e953bb1c93b34717859065b0663ce7d19220fef223",
+        "bytes": 3846350
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/dinah-04f5d333b50e7a44d5e5bffe1958265c.json",
+        "sha256": "80a2a3b24837832536db804459fd4a687518a9e4eb4a75dee21791cd0dd1d492",
+        "bytes": 3192
+      },
+      "key": "dinah-key.png",
+      "key_sha256": "32c4f097f6abce2c2c6c65501dcc68a0f4f4ec584518db509d948ed7c27624ac"
+    },
+    {
+      "person_id": "joseph",
+      "reference": "Genesis 30:24",
+      "original": {
+        "path": "production/portraits/originals/joseph.png",
+        "sha256": "0f169088116fcec058bec9ec11a3d78292af858b9ce252afc62fcc5fb45cb940",
+        "bytes": 3263985
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/joseph-d3fee1b5aefbb2145c46a1739d89df0c.json",
+        "sha256": "8d96204eb118e0e50d27a68c60c9e913b7b79872ce158ad46f8713edba195b9c",
+        "bytes": 3421
+      },
+      "key": "joseph-key.png",
+      "key_sha256": "6869a7dd8e56cb8949fc44d3287db14e38b5a6f533282734135fd0ce61c916c1"
+    }
+  ],
+  "comparison_sha256": "9ba470b4c2fca77bb77db1dd945504942374a8c4e075bbc1fa1087a49c217f51",
+  "dimensions": [
+    5630,
+    3284
+  ]
+}
