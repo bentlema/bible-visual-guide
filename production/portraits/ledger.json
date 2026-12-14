@@ -2506,6 +2506,33 @@
         "sha256": "2d6ccfff0ddba817e77505f511a03986b0a3bf5781fae5777f627b3fb7e235ee",
         "bytes": 3141
       }
+    },
+    "canaan": {
+      "id": "8449b4d0c5b69827785b607617b79287",
+      "attempt": "c058b51d27d7beb9f94effc4627938bd",
+      "dispatch": "890b36f62c8a800d70cc5559f0f7150b",
+      "worker": "foreground",
+      "session": "ccfed245-a9d5-4356-b96b-67d0324f3762",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T09:16:09+00:00",
+      "assigned_from": "5c4a4ef514bc912e4a5ebf1adde156ab7f3223fb",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-methuselah-magog/admission.json",
+        "sha256": "0b1b65429d111f0dfed3e1188378d8b0e3f6ed039ba0f95dd4c7e1a67338db26",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/canaan-v1.txt",
+        "bytes": 1239,
+        "sha256": "0e29f96cd16eee022f4cc9802d26825a1be267f2b4eb708e8df92e0fd52390af"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "bf3e2241ddd68594244813a107e4efbef19e58cae145c3f4ea82250b87299dea"
     }
   },
   "retired_zero_call_assignments": {
