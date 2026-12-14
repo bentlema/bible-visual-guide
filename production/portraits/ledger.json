@@ -3316,6 +3316,33 @@
         "sha256": "874c124216a8dfe0ffcde36fe7fb0ab0421a1b9f3939317255d4d0eca86e3d50",
         "bytes": 3166
       }
+    },
+    "sabtah": {
+      "id": "b330fc658a5f47a131dece593fd5da81",
+      "attempt": "e7d52415a82709233efa31289949aec4",
+      "dispatch": "cbbe7143f17a5aa82422717b904b1c67",
+      "worker": "foreground",
+      "session": "e912d20d-4a37-4d4a-a4f9-ddb54cc4892d",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T13:01:51+00:00",
+      "assigned_from": "ea63065aa9553457ff6f0b67f0a77ea44cf65851",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-sabtah-dedan-son-of-raamah/admission.json",
+        "sha256": "a06b6dbd42a88a6bd13064ff26e793bf4b2181c9dd55e748edf10894e66536fb",
+        "bytes": 458
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/sabtah-v1.txt",
+        "bytes": 1219,
+        "sha256": "10c9cce4a95c9fe482e87fd71cccb57d1c1ca29cbf5d259c2c9f6a2f1138db00"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "dbfe95fc2e3881bb90529df4295d15099f0513e8580ae294ae8e9a7a35702c30"
     }
   },
   "retired_zero_call_assignments": {
