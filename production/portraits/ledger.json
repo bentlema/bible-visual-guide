@@ -6565,6 +6565,87 @@
         "sha256": "6f74426c92ddc2553759309fba2d5dbea13147579b5721d105aca7c7b63471bd",
         "bytes": 3083
       }
+    },
+    "thahash": {
+      "id": "dc65e8b6b1f1d54c4e38ae6b9285163a",
+      "attempt": "3bb1db1c486da9b70e5eb457fe7b4523",
+      "dispatch": "1f9fee5e52c8d7b51da546e6b904a5f5",
+      "worker": "foreground",
+      "session": "095a9b311c47425670cd1ca51faa31a0",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T22:04:20+00:00",
+      "assigned_from": "dce2670fe364bc802a275c498d823bdb35d006e2",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-thahash-midian-a/admission.json",
+        "sha256": "e336a7f3b58258ab3a0c7a3dfe62107eab03f8a820f7bf0c5f868f9a78000d3a",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/thahash-v1.txt",
+        "bytes": 1234,
+        "sha256": "b7b64828126b0b8287bf989d17347c75e1a8048800d267c5287cd5533aecc242"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "3cb72bb3feebdc7e89d6be58d319cb8c3d17ddd4349065b99bdbe4db207a99ae"
+    },
+    "maachah": {
+      "id": "f2453bf19c126cbf88a097456358ba3a",
+      "attempt": "298c6189a28ba1b0d5957ca31b4afb1c",
+      "dispatch": "04f4f13812d3f15b97422a1ddb538e20",
+      "worker": "foreground",
+      "session": "7421e66eea29f4b19ceecba398e84b71",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T22:04:20+00:00",
+      "assigned_from": "dce2670fe364bc802a275c498d823bdb35d006e2",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-thahash-midian-b/admission.json",
+        "sha256": "bfc52a2f6ec53aa5a9bede5d9e01ca232276a2f673ad9e410a054dbfd6b6396c",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/maachah-v1.txt",
+        "bytes": 1243,
+        "sha256": "f5a329488f01a456c98029181d6cca1f8dd7c72fe9e028deac89ae7fd4446f3c"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "963f21c9c1efe5fa79c94f411dc8f7612b613e4bd7aa849f7bc4de9f1e6f90cc"
+    },
+    "zohar-father-of-ephron": {
+      "id": "7cc3b4e39da0f43ec06de905bb24e624",
+      "attempt": "8ff90c947865931b69eba908d29ec2b3",
+      "dispatch": "cd2dd68969b7c16ddc9eb496cce5b6e9",
+      "worker": "foreground",
+      "session": "dfb93376e6f2394ad6fbd247ce858687",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T22:04:20+00:00",
+      "assigned_from": "dce2670fe364bc802a275c498d823bdb35d006e2",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-thahash-midian-c/admission.json",
+        "sha256": "e2bb13390a6daba37cf1fbb46670b48ad8977f29655954aa1795adb2f90074cd",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/zohar-father-of-ephron-v1.txt",
+        "bytes": 1209,
+        "sha256": "cd549a75f1a35fc85925cc81c56621c48e72b9bcfdd983bac5567a4684853f55"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "0ae1e28f744a157381f15e87bebc775d9473b6df0e32e1165b7cdc5b1544260f"
     }
   },
   "retired_zero_call_assignments": {
