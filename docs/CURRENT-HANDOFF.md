@@ -4,6 +4,14 @@
 
 <!-- issue18-runtime -->
 
+## December 13 · Two-worker publication qualification opened
+
+At 19:29 Boise, main `d3a5eb3` had successful [comparison-key push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49198234260). The three original, prompt, profile and receipt digests matched the labeled-key index. All three individual likeness decisions are pending. No new production assignment, charge or native call. The ledger has 37 saved, one spent and one dispatched. A and B have finished without successors, C and 000008 are paused with no runs, 000006 finished, and 000003 is active hourly.
+
+[Draft PR #26](https://github.com/bentlema/bible-visual-guide/pull/26) advances the proposed two-by-five trial. The live one-worker runner requires main to equal the charge commit at save, so a legitimate sibling charge could strand a returned original. Project engineering prepared a disposable Git contention exercise and a read-only sibling history guard. A separate reviewer ran both fixture cases and all six guard tests, and replayed four historical sibling transitions for comparison. The guard trusts its caller to supply authenticated transition records. Neither component is installed in a production path. [Draft head](https://github.com/bentlema/bible-visual-guide/commit/d27fdea4f5ded24d30cc651da830ed231b89f2c0) · [PR validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49198810569).
+
+**Next engineering action.** Wire one serialized expected-head publisher to two independently bound claimants with disjoint five-person lists and separate original staging. Verify fresh slot and capacity evidence before dispatch, exact charge CI, journal provenance, reversed returns and safe partial completion. On an uncertain call, retain the charge and suspend new dispatch while reconciling already returned originals. Independently review the complete path before allocating work. The fixture's ten names are examples only. Mark's outstanding decisions concern the three likenesses. Preserve Bilhah's acceptance and Tubalcain's charged recovery hold.
+
 ## December 13 · Three Jacob household portraits saved; individual owner decisions pending
 
 Verified at 19:24 Boise against main `cf7f347ad3d0476551927aa3ac1b1324f38ad6a1`. [Full-resolution comparison and individual labeled keys](../production/portraits/keys/jacob-household-trial/README.md) · [Independent visual findings](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7685470063) · [Final save CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49197865721).
