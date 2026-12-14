@@ -4772,7 +4772,7 @@
       "dispatch": "f67fe1a035305fbe8b6536e911fd35b0",
       "worker": "foreground",
       "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:03:00+00:00",
       "assigned_from": "e3eab01230c2cb2e758056c0ed92d52e65ac65bb",
       "execution_kind": "independent-portrait-batch",
@@ -4791,7 +4791,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "851fd0c7e951ac047040afaf2432800540c2ff32ec4d518a1cc93157ad810e93"
+      "profile_record_sha256": "851fd0c7e951ac047040afaf2432800540c2ff32ec4d518a1cc93157ad810e93",
+      "dispatch_head": "de10c16a27b865f431609f92c66fd929a6e4c1ab",
+      "saved_at": "2026-12-14T18:04:41+00:00",
+      "original": {
+        "path": "production/portraits/originals/reu.png",
+        "sha256": "3662225f163a73c246a4b8a9835bfea262870e26f85d88102bb8e5aabd799c35",
+        "bytes": 3479361
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/reu-0ba9ad854ebf544b70c8e61a68f82286.json",
+        "sha256": "4405044ba0b86458d41bb532ab010035a8f68b1c8a09c9287c779464b85ee015",
+        "bytes": 3128
+      }
     },
     "serug": {
       "id": "198aa4cd15e0a02a161761feb3089d17",
@@ -4799,7 +4817,7 @@
       "dispatch": "e8220ae5adc1f2e0e38b4ad977c5c366",
       "worker": "foreground",
       "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:03:00+00:00",
       "assigned_from": "e3eab01230c2cb2e758056c0ed92d52e65ac65bb",
       "execution_kind": "independent-portrait-batch",
@@ -4818,7 +4836,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "321733c7f9183edfa2f6af602f1967e17505ac2b1c7fc09ab44a1665e0368054"
+      "profile_record_sha256": "321733c7f9183edfa2f6af602f1967e17505ac2b1c7fc09ab44a1665e0368054",
+      "dispatch_head": "de10c16a27b865f431609f92c66fd929a6e4c1ab",
+      "saved_at": "2026-12-14T18:04:42+00:00",
+      "original": {
+        "path": "production/portraits/originals/serug.png",
+        "sha256": "ac725b01515218c500f587cc29f7624c412b0b55c8714ab9beae8694489a6730",
+        "bytes": 3576630
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/serug-1debd3a6ff6d0c98f0a045a30390c326.json",
+        "sha256": "f8a0118eba503f1e3b977a2b8cca5e187955ffbdb0de8b05e03f4514ba85797d",
+        "bytes": 3095
+      }
     }
   },
   "retired_zero_call_assignments": {

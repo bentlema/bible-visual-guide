@@ -1,0 +1,49 @@
+{
+  "person_id": "reu",
+  "id": "26229b74a98c2ba83d7fd3554d4dee1d",
+  "attempt": "0ba9ad854ebf544b70c8e61a68f82286",
+  "dispatch": "f67fe1a035305fbe8b6536e911fd35b0",
+  "worker": "foreground",
+  "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+  "state": "saved",
+  "authorized_at": "2026-12-14T18:03:00+00:00",
+  "assigned_from": "e3eab01230c2cb2e758056c0ed92d52e65ac65bb",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/admission.json",
+    "sha256": "bcdacec805de497287aec49fe076e036b89cad494d47a4fb4e8616c5cfe8ab5b",
+    "bytes": 468
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/reu-v1.txt",
+    "bytes": 1256,
+    "sha256": "5ecb2388cc4ec6de7559be52e3c538e10f1364e28c6ccaa71a214a481db9ddd0"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "851fd0c7e951ac047040afaf2432800540c2ff32ec4d518a1cc93157ad810e93",
+  "dispatch_head": "de10c16a27b865f431609f92c66fd929a6e4c1ab",
+  "saved_at": "2026-12-14T18:04:41+00:00",
+  "original": {
+    "path": "production/portraits/originals/reu.png",
+    "sha256": "3662225f163a73c246a4b8a9835bfea262870e26f85d88102bb8e5aabd799c35",
+    "bytes": 3479361
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Reu. Identity in Genesis 11:18: Son of Peleg. Physical details below are proposed artistic choices unless the passage states them. Adult parental generation; quoted ages fix chronology. Do not scale ancient lifespans into a modern age. Face: broad cheek plane, rounded jaw corners. Eyes: deep-set dark brown eyes beneath straight brows. Nose: short nose with a softly upturned tip. Hair: dark loose waves, low hairline. Complexion: umber with a neutral undertone. Build: slight frame, straight shoulders. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a shallow hollow below the lower lip. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/de10c16a27b865f431609f92c66fd929a6e4c1ab#dispatch-f67fe1a035305fbe8b6536e911fd35b0",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T18:03:51.673Z",
+  "returned_at": "2026-12-14T18:04:12.126Z"
+}
