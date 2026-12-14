@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-aram-mash/source.json",
+    "bytes": 1909,
+    "sha256": "036a8a0b4d4b62c60d0ed0258b2a686c38cc143077ffdcb87e0d1165c898fce5"
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-aram-mash/review.json",
+    "bytes": 497,
+    "sha256": "f078c336a13ddec9cce6ec91373350eaf03729354e36141f42484a28e447fe96"
+  }
+}
