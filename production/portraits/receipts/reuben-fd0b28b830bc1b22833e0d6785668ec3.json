@@ -1,0 +1,49 @@
+{
+  "person_id": "reuben",
+  "id": "d2a86944a17ec2145df233174902332e",
+  "attempt": "fd0b28b830bc1b22833e0d6785668ec3",
+  "dispatch": "515075280b6b467dff47082037973f04",
+  "worker": "foreground",
+  "session": "a54daea1-710c-4855-b77a-15ae7d08ebf8",
+  "state": "saved",
+  "authorized_at": "2026-12-14T02:12:00+00:00",
+  "assigned_from": "f507e4b6ae78561fa64a4962b87510fd23280f87",
+  "execution_kind": "jacob-household-trial",
+  "admission": {
+    "path": "production/portraits/incidents/jacob-trial-admission.json",
+    "sha256": "f4a209582d3841275cdc7c1842597d1eef43fdb3cbb5f078c463a41bb6938c1a",
+    "bytes": 414
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/reuben-v1.txt",
+    "bytes": 1226,
+    "sha256": "925c379fbcd36b1f2893c8cd5e7dae9108a6aff310441a23cf256ff0c502c1e4"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "f27d8fc917cac5d3cc87db20b6b69d84d1491a466ea290d8623244bb53fbee04",
+  "dispatch_head": "c121232769e5125c5e6f6516fc1e1a17a959ae32",
+  "saved_at": "2026-12-14T02:15:21+00:00",
+  "original": {
+    "path": "production/portraits/originals/reuben.png",
+    "sha256": "bcb15da7cb44c78d435de62b87eadd0010cd3b943c02960a0f8f45bd1f21b014",
+    "bytes": 3735469
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1122,
+    "height": 1402
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Reuben. Identity in Genesis 29:32: Son of Leah and Jacob. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad cheek plane, rounded jaw corners. Eyes: wide brown eyes, heavy inner brows. Nose: gently convex bridge, narrow tip. Hair: brown tight curls, high temples. Complexion: warm deep brown. Build: broad torso, short neck. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7685350953",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T02:14:51.702Z",
+  "returned_at": "2026-12-14T02:15:09.431Z"
+}

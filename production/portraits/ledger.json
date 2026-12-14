@@ -1610,7 +1610,7 @@
       "dispatch": "515075280b6b467dff47082037973f04",
       "worker": "foreground",
       "session": "a54daea1-710c-4855-b77a-15ae7d08ebf8",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T02:12:00+00:00",
       "assigned_from": "f507e4b6ae78561fa64a4962b87510fd23280f87",
       "execution_kind": "jacob-household-trial",
@@ -1629,7 +1629,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "f27d8fc917cac5d3cc87db20b6b69d84d1491a466ea290d8623244bb53fbee04"
+      "profile_record_sha256": "f27d8fc917cac5d3cc87db20b6b69d84d1491a466ea290d8623244bb53fbee04",
+      "dispatch_head": "c121232769e5125c5e6f6516fc1e1a17a959ae32",
+      "saved_at": "2026-12-14T02:15:21+00:00",
+      "original": {
+        "path": "production/portraits/originals/reuben.png",
+        "sha256": "bcb15da7cb44c78d435de62b87eadd0010cd3b943c02960a0f8f45bd1f21b014",
+        "bytes": 3735469
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1122,
+        "height": 1402
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/reuben-fd0b28b830bc1b22833e0d6785668ec3.json",
+        "sha256": "e168aa13299c8a6119cf96eca39b65d6335166bb377b6dc933f0e8be066c04b7",
+        "bytes": 3009
+      }
     }
   },
   "retired_zero_call_assignments": {
