@@ -4142,7 +4142,7 @@
       "dispatch": "fbb1150784e4735fb9362f3942595a0a",
       "worker": "foreground",
       "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T16:21:46+00:00",
       "assigned_from": "7ccfc63efc976c11127e0425d83d22ff2ac5e75f",
       "execution_kind": "independent-portrait-batch",
@@ -4161,7 +4161,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "a350369a43c11c94d79cd160b0f3c56b281ef86e5c022b0917b4997ba24163d9"
+      "profile_record_sha256": "a350369a43c11c94d79cd160b0f3c56b281ef86e5c022b0917b4997ba24163d9",
+      "dispatch_head": "e5e04a9d1ca98b99010e9540746118041402fef5",
+      "saved_at": "2026-12-14T16:26:32+00:00",
+      "original": {
+        "path": "production/portraits/originals/joktan.png",
+        "sha256": "42c4beaf816d2944ea230eb9233cab78517404cf56815500216d7c2c76b4f384",
+        "bytes": 3362234
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/joktan-525d22e7af812d081516b88bdc44a800.json",
+        "sha256": "ae158dff7025b464fad122ec0a313f3a22e8a2f66e2ddc3eb8fd3b3c63a5cc4f",
+        "bytes": 3082
+      }
     }
   },
   "retired_zero_call_assignments": {
