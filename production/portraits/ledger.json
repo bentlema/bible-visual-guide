@@ -5762,7 +5762,7 @@
       "dispatch": "2c3a389ffdfdff951d7cec0aeb624182",
       "worker": "foreground",
       "session": "5a96542d7815f87e27095abd89666c41",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T20:04:23+00:00",
       "assigned_from": "608bd1cfea642044f996d595e3a265f219260fe9",
       "execution_kind": "independent-portrait-batch",
@@ -5781,7 +5781,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "c073d25af1572e3ffbedede1b54fc925b001d01f9002dc2d432f360f1d8d5c50"
+      "profile_record_sha256": "c073d25af1572e3ffbedede1b54fc925b001d01f9002dc2d432f360f1d8d5c50",
+      "dispatch_head": "5d147c5901dae065b854c52d4cbb905833793c04",
+      "saved_at": "2026-12-14T20:06:39+00:00",
+      "original": {
+        "path": "production/portraits/originals/benammi.png",
+        "sha256": "eb0165f4ba2313c52514cc41c2fb2675edede6dd53e23ad668bcee72cb6336f7",
+        "bytes": 3536705
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/benammi-a67ff3283bf4edad006332abd032d5b2.json",
+        "sha256": "957c42ad188d6faa0d074c591ce3694d5693ee80559b0537909ecd563a1fa61f",
+        "bytes": 3128
+      }
     },
     "sarahs-mother": {
       "id": "917a5e18b9263eb90ccd616c2a29c8bf",
@@ -5789,7 +5807,7 @@
       "dispatch": "c9ffd76729ab14262b749a23faa4a95b",
       "worker": "foreground",
       "session": "4025ee4f-7743-4500-a7cc-2e8dfe0c6c89",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T20:04:23+00:00",
       "assigned_from": "608bd1cfea642044f996d595e3a265f219260fe9",
       "execution_kind": "independent-portrait-batch",
@@ -5808,7 +5826,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "3607e5120ee6f0e7ed16e6a0a410ec61aa592f1a28f6fe6ff5ec2afc010822d1"
+      "profile_record_sha256": "3607e5120ee6f0e7ed16e6a0a410ec61aa592f1a28f6fe6ff5ec2afc010822d1",
+      "dispatch_head": "5d147c5901dae065b854c52d4cbb905833793c04",
+      "saved_at": "2026-12-14T20:06:39+00:00",
+      "original": {
+        "path": "production/portraits/originals/sarahs-mother.png",
+        "sha256": "0ada84cfddf4c5f80e3b8f294c8c15fa01910af8d297e7bd03496bb15da475f5",
+        "bytes": 3493694
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/sarahs-mother-a608693a8e47090a94a9ce8df35c4563.json",
+        "sha256": "83f54bc451a6681828b9e1e84102aedf20c61a55a8991134ad80a101ce9889d0",
+        "bytes": 3156
+      }
     },
     "abrahams-mother": {
       "id": "9aa1fe081d773c744b19a2ae7bbd5ef4",
@@ -5816,7 +5852,7 @@
       "dispatch": "f1318ff1b2ac9d15325e2723ee72c947",
       "worker": "foreground",
       "session": "8ebf17caf8fa43fa922de7bdb5340161",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T20:04:23+00:00",
       "assigned_from": "608bd1cfea642044f996d595e3a265f219260fe9",
       "execution_kind": "independent-portrait-batch",
@@ -5835,7 +5871,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "fbf7a4287b581373e5346ea75c2f63d2f27ff6e860e65e7d1ea11e8aa411a397"
+      "profile_record_sha256": "fbf7a4287b581373e5346ea75c2f63d2f27ff6e860e65e7d1ea11e8aa411a397",
+      "dispatch_head": "5d147c5901dae065b854c52d4cbb905833793c04",
+      "saved_at": "2026-12-14T20:06:39+00:00",
+      "original": {
+        "path": "production/portraits/originals/abrahams-mother.png",
+        "sha256": "0bdff909df97d1ad36c89d082c9e9976617b1a1b06cac2a4f8cf33bb5ebc7593",
+        "bytes": 3317357
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1122,
+        "height": 1402
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/abrahams-mother-69d9d7ab9da28ab85977abe7e77772d9.json",
+        "sha256": "0b39c5be6c87e379c034e9cceed1a677d39fe947ea0bd657209444db2999fa5b",
+        "bytes": 3189
+      }
     }
   },
   "retired_zero_call_assignments": {

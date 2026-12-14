@@ -1,0 +1,49 @@
+{
+  "person_id": "abrahams-mother",
+  "id": "9aa1fe081d773c744b19a2ae7bbd5ef4",
+  "attempt": "69d9d7ab9da28ab85977abe7e77772d9",
+  "dispatch": "f1318ff1b2ac9d15325e2723ee72c947",
+  "worker": "foreground",
+  "session": "8ebf17caf8fa43fa922de7bdb5340161",
+  "state": "saved",
+  "authorized_at": "2026-12-14T20:04:23+00:00",
+  "assigned_from": "608bd1cfea642044f996d595e3a265f219260fe9",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-c/admission.json",
+    "sha256": "14acdfee6f1330148c09a7930bdccd25dd94487ece5bd03da1639061c9c9103e",
+    "bytes": 438
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/abrahams-mother-v1.txt",
+    "bytes": 1300,
+    "sha256": "a2f7b26d9e3076358034717ce4a777f924ce596165a477023ba682bc19e694f1"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "fbf7a4287b581373e5346ea75c2f63d2f27ff6e860e65e7d1ea11e8aa411a397",
+  "dispatch_head": "5d147c5901dae065b854c52d4cbb905833793c04",
+  "saved_at": "2026-12-14T20:06:39+00:00",
+  "original": {
+    "path": "production/portraits/originals/abrahams-mother.png",
+    "sha256": "0bdff909df97d1ad36c89d082c9e9976617b1a1b06cac2a4f8cf33bb5ebc7593",
+    "bytes": 3317357
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1122,
+    "height": 1402
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Abraham's mother. Identity in Genesis 20:12: Mother of Abraham, distinguished from Sarah's mother. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad cheek plane, rounded jaw corners. Eyes: deep-set dark brown eyes beneath straight brows. Nose: long nose with a slightly downturned tip. Hair: deep brown straight hair, angled hairline. Complexion: umber with a neutral undertone. Build: slight frame, straight shoulders. Garment: warm ochre outer wrap over plain cloth. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/5d147c5901dae065b854c52d4cbb905833793c04#dispatch-f1318ff1b2ac9d15325e2723ee72c947",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T20:05:32.160Z",
+  "returned_at": "2026-12-14T20:05:48.796Z"
+}
