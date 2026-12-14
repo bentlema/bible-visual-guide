@@ -2423,7 +2423,7 @@
       "dispatch": "e926d5ee9cc54d18fd9af4820c1b27ac",
       "worker": "foreground",
       "session": "ccfed245-a9d5-4356-b96b-67d0324f3762",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T09:00:43+00:00",
       "assigned_from": "d8c4c298f18e2cb3bbfa8c028a843d775ac898ff",
       "execution_kind": "independent-portrait-batch",
@@ -2442,7 +2442,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "0c994b40363a616bdd770da9978bea95854e8ef596173df53c83f67850ce2166"
+      "profile_record_sha256": "0c994b40363a616bdd770da9978bea95854e8ef596173df53c83f67850ce2166",
+      "dispatch_head": "4f3163769f655d179783db0ec9e57b69ec12498e",
+      "saved_at": "2026-12-14T09:05:07+00:00",
+      "original": {
+        "path": "production/portraits/originals/methuselah.png",
+        "sha256": "26f721c26c4d58af1e36e51b5e51fd1db89ac1d6220a92ddeec7eca6adb3435d",
+        "bytes": 3730430
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/methuselah-37c4d3965c727dfad65ac23d592799f8.json",
+        "sha256": "4692115546bf213c11ea515ea8bdbbda61f9daaa52717522719100ade3a1296b",
+        "bytes": 3101
+      }
     }
   },
   "retired_zero_call_assignments": {
