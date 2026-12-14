@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-naamah-enoch/source.json",
+    "bytes": 1913,
+    "sha256": "510bd00ad6ee0512980165867e7781e5c9e81bfc2256e3d2ba40c965830a7f0e"
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-naamah-enoch/review.json",
+    "bytes": 503,
+    "sha256": "e104bd768321451f4a42a7635499f07add621ea3307c141039d5e342e77482cf"
+  }
+}
