@@ -4180,6 +4180,33 @@
         "sha256": "ae158dff7025b464fad122ec0a313f3a22e8a2f66e2ddc3eb8fd3b3c63a5cc4f",
         "bytes": 3082
       }
+    },
+    "almodad": {
+      "id": "98c422f3e602314479681fa6606347fa",
+      "attempt": "d480e5dd8548c4c697ee8205bb0ad003",
+      "dispatch": "7664ed6a71023f1e65f139c46608baa0",
+      "worker": "foreground",
+      "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T16:30:42+00:00",
+      "assigned_from": "a49b0c9603f15a90aac9102ad018c97bf18c8344",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-eber-sheleph/admission.json",
+        "sha256": "22e18b979b4073f8838734ae2c7d41dde55309f9207e5213c2d61b7f110093e2",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/almodad-v1.txt",
+        "bytes": 1227,
+        "sha256": "1d09cbdc9ebcbad0d231300e36f9df6e27a021f6abb48b5e03456d6c668b794a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "2480cbdf3bf99eb5a1c12bf8ca9813f6cd9e362a23fc03069844e3c2e20dc83a"
     }
   },
   "retired_zero_call_assignments": {
