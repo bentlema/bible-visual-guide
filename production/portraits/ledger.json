@@ -3388,6 +3388,33 @@
         "sha256": "e7093366e8360bf86e452a95699b4bca218fa7dff46c9466da7aa8d18c1dc032",
         "bytes": 3071
       }
+    },
+    "sabtecha": {
+      "id": "188addae166dc43a4bdab878181ff559",
+      "attempt": "a0d8dddd9070c2bc25a30e84963083b2",
+      "dispatch": "3dd7a53147da3f91d0db7ead2af8e705",
+      "worker": "foreground",
+      "session": "f14068f1-684d-4f5e-9391-ee20a2132dff",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T13:19:06+00:00",
+      "assigned_from": "181ab98462b84ccd8e175e74e82cc14b227259b0",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-raamah-sidon/admission.json",
+        "sha256": "07193c1722cfb6d48c91485780f5d80bd27ed4816170af0784fc971eb82190c7",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/sabtecha-v1.txt",
+        "bytes": 1225,
+        "sha256": "90a4b711f67b1c41cf6405a2219ff52791da4dbf0c45fb8804bcdd65ff64f06c"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a0b68790a1bb132f8dea6f1756c88e775b1fa2ab80fc06ee721bb0d1670d6f61"
     }
   },
   "retired_zero_call_assignments": {
