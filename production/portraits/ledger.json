@@ -6025,6 +6025,87 @@
         "sha256": "3441f17f5c5e6ee61783a25489da070536314957df3c8da6b451dfbfe681d2dd",
         "bytes": 3117
       }
+    },
+    "huz": {
+      "id": "b76674cf6bdfd1561679ffb7bef342bf",
+      "attempt": "1ddfe9fab30908eb2a0923d2c7cd9e20",
+      "dispatch": "6611aab6c3b860b5716dc9631f9922f6",
+      "worker": "foreground",
+      "session": "5a96542d7815f87e27095abd89666c41",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T20:09:28+00:00",
+      "assigned_from": "1842525e56fdb09ed78bee6cd469f809b1d635b6",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-a/admission.json",
+        "sha256": "9aa0d663a57d036f3914f33d1806c3c3abc2a8bf2f202507cff5837806b3be0c",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/huz-v1.txt",
+        "bytes": 1311,
+        "sha256": "75bf4737aac2ca3812d8ff864d2bbb7a5a7b58c2f54e37b1e6dbfc90deabb4c6"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "8466ee23fd1e1e6fbfaef071585ecb0206113c8462e58bf6fc4ab145c21407ff"
+    },
+    "buz": {
+      "id": "f308106df801b8af8d722f2c4941a508",
+      "attempt": "6dc8264ec751230b7bdc7369df4c865a",
+      "dispatch": "3b5599f5469dceabd72050cb851bb300",
+      "worker": "foreground",
+      "session": "4025ee4f-7743-4500-a7cc-2e8dfe0c6c89",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T20:09:28+00:00",
+      "assigned_from": "1842525e56fdb09ed78bee6cd469f809b1d635b6",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-b/admission.json",
+        "sha256": "c40676d7ea121d9619097431ddda031e622aab2bbed1ee5a9df3714893f0707b",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/buz-v1.txt",
+        "bytes": 1238,
+        "sha256": "e355ff362103419b34f5f45203d9b903f66fa60229d97ff81b8267549cd3eaa4"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "33e91ab3b3512d57e1dd67126db8594a54e5152fcb17f69af3d43e340160a858"
+    },
+    "kemuel": {
+      "id": "35236ea98a9877746bacb2c19d61b3fe",
+      "attempt": "3050efbb51938877552b0b8503a35a09",
+      "dispatch": "727ba228414276a38889c485aaad703c",
+      "worker": "foreground",
+      "session": "8ebf17caf8fa43fa922de7bdb5340161",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T20:09:28+00:00",
+      "assigned_from": "1842525e56fdb09ed78bee6cd469f809b1d635b6",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-c/admission.json",
+        "sha256": "14acdfee6f1330148c09a7930bdccd25dd94487ece5bd03da1639061c9c9103e",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/kemuel-v1.txt",
+        "bytes": 1257,
+        "sha256": "f0cf5fbd9ea6806afb062b38682341c89ac118d9bf18a958d8f25e45b085dccc"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a609ec5b6133cf3a192085acd85ffbef226bc5d6e83391135f7e55253390a126"
     }
   },
   "retired_zero_call_assignments": {
