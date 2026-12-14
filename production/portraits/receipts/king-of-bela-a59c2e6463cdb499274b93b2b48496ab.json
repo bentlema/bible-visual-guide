@@ -1,0 +1,49 @@
+{
+  "person_id": "king-of-bela",
+  "id": "a74e130c922f7bfce69c8631ee207a4a",
+  "attempt": "a59c2e6463cdb499274b93b2b48496ab",
+  "dispatch": "e3191802e25228c442e58f101f4f8d22",
+  "worker": "foreground",
+  "session": "53b83e16-e923-4ee6-b3c2-0196f7c12459",
+  "state": "saved",
+  "authorized_at": "2026-12-14T19:02:05+00:00",
+  "assigned_from": "ce7e62e4c8de507b1b20926268ca62edcb615bd5",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-shemeber-moab-2/admission.json",
+    "sha256": "13e6bad76f1407a1c00b8ac23d8344a35b3d67a1e8080ce850bc8b74626efc15",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/king-of-bela-v1.txt",
+    "bytes": 1242,
+    "sha256": "1857df45f92a03df8e6641f38a52d3a370fb34102678ef8c955cee0540906be6"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "078a1e00928066e746900616b04ccc25e4aba4f5600f3cec7b1fd8deaccddb40",
+  "dispatch_head": "49f99aff43925ee52f12237c8327faa8062ec77e",
+  "saved_at": "2026-12-14T19:04:15+00:00",
+  "original": {
+    "path": "production/portraits/originals/king-of-bela.png",
+    "sha256": "53edfa8b015ceabdb2e1f8d7ec5cd5a9e0b7d853d73308b305506b4dd0d92f33",
+    "bytes": 3528933
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "King of Bela. Identity in Genesis 14:2: Unnamed king of Bela, which is Zoar. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad square jaw, narrow temples. Eyes: close-set umber eyes, soft broken brow arch. Nose: low bridge, broad nostrils. Hair: brown tight curls, high temples. Complexion: medium brown with copper undertones. Build: tall, sloping shoulders. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/49f99aff43925ee52f12237c8327faa8062ec77e#dispatch-e3191802e25228c442e58f101f4f8d22",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T19:03:10.240Z",
+  "returned_at": "2026-12-14T19:03:25.853Z"
+}

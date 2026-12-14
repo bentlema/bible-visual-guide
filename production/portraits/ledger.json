@@ -5357,7 +5357,7 @@
       "dispatch": "f37e16c08cc48a19287eac7dbba69508",
       "worker": "foreground",
       "session": "fb30616d-4f6c-4b44-bc10-93bf68ae3504",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T19:02:05+00:00",
       "assigned_from": "ce7e62e4c8de507b1b20926268ca62edcb615bd5",
       "execution_kind": "independent-portrait-batch",
@@ -5376,7 +5376,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "c665c0d64a6197bb7ff79d7b3c2fbf7db2d2a14b1c3b3ec0ed240123df667169"
+      "profile_record_sha256": "c665c0d64a6197bb7ff79d7b3c2fbf7db2d2a14b1c3b3ec0ed240123df667169",
+      "dispatch_head": "49f99aff43925ee52f12237c8327faa8062ec77e",
+      "saved_at": "2026-12-14T19:04:15+00:00",
+      "original": {
+        "path": "production/portraits/originals/shemeber.png",
+        "sha256": "f0efdb578774960e8f24acc1da7463220296877bc7b74ab6e5c6a48fb6c6bd02",
+        "bytes": 3441467
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1449
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/shemeber-5f4d0f51b3b8bb9af3c6e5d5c7e46f17.json",
+        "sha256": "e6a3161abe700151268554a9343eb463871db29a80dd6b1c46587c93af7905a7",
+        "bytes": 3102
+      }
     },
     "king-of-bela": {
       "id": "a74e130c922f7bfce69c8631ee207a4a",
@@ -5384,7 +5402,7 @@
       "dispatch": "e3191802e25228c442e58f101f4f8d22",
       "worker": "foreground",
       "session": "53b83e16-e923-4ee6-b3c2-0196f7c12459",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T19:02:05+00:00",
       "assigned_from": "ce7e62e4c8de507b1b20926268ca62edcb615bd5",
       "execution_kind": "independent-portrait-batch",
@@ -5403,7 +5421,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "078a1e00928066e746900616b04ccc25e4aba4f5600f3cec7b1fd8deaccddb40"
+      "profile_record_sha256": "078a1e00928066e746900616b04ccc25e4aba4f5600f3cec7b1fd8deaccddb40",
+      "dispatch_head": "49f99aff43925ee52f12237c8327faa8062ec77e",
+      "saved_at": "2026-12-14T19:04:15+00:00",
+      "original": {
+        "path": "production/portraits/originals/king-of-bela.png",
+        "sha256": "53edfa8b015ceabdb2e1f8d7ec5cd5a9e0b7d853d73308b305506b4dd0d92f33",
+        "bytes": 3528933
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/king-of-bela-a59c2e6463cdb499274b93b2b48496ab.json",
+        "sha256": "24c54dc1c7dd39dd04c9cb4a356fd54d0823fcbd15ee2968abaac97209839b3b",
+        "bytes": 3125
+      }
     },
     "escapee-to-abram": {
       "id": "c02f0f4f4b81cf239821969a4034664e",
@@ -5411,7 +5447,7 @@
       "dispatch": "3fa07f5e5fed729f6e69340233b4bc1a",
       "worker": "foreground",
       "session": "6b193db1-ce08-4dff-8a8b-485a96b391a8",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T19:02:05+00:00",
       "assigned_from": "ce7e62e4c8de507b1b20926268ca62edcb615bd5",
       "execution_kind": "independent-portrait-batch",
@@ -5430,7 +5466,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "6a1694ecfd52ac661c7e82d9ea2d09878bc52977faa94be9958f692ef17fb942"
+      "profile_record_sha256": "6a1694ecfd52ac661c7e82d9ea2d09878bc52977faa94be9958f692ef17fb942",
+      "dispatch_head": "49f99aff43925ee52f12237c8327faa8062ec77e",
+      "saved_at": "2026-12-14T19:04:15+00:00",
+      "original": {
+        "path": "production/portraits/originals/escapee-to-abram.png",
+        "sha256": "993da4181237b92810ebbe82c883665539c6455597426524b3ddc640540c8483",
+        "bytes": 3727174
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/escapee-to-abram-0181ffc9a866244210d8e5bd4cc8a673.json",
+        "sha256": "e4be23ccce01825da1565e98fd50e68677fb3214f936eb5fb5391ffb4b4faf24",
+        "bytes": 3127
+      }
     }
   },
   "retired_zero_call_assignments": {
