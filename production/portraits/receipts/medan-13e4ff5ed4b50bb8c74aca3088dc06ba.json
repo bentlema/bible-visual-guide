@@ -1,0 +1,49 @@
+{
+  "person_id": "medan",
+  "id": "db751ac592caff884cede17db211aaba",
+  "attempt": "13e4ff5ed4b50bb8c74aca3088dc06ba",
+  "dispatch": "30be99be3e9b52ad5a6adae438010a26",
+  "worker": "foreground",
+  "session": "7421e66eea29f4b19ceecba398e84b71",
+  "state": "saved",
+  "authorized_at": "2026-12-14T22:09:14+00:00",
+  "assigned_from": "aff4f6f31609e8429f415c952f21ff851fe076a8",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-thahash-midian-b/admission.json",
+    "sha256": "bfc52a2f6ec53aa5a9bede5d9e01ca232276a2f673ad9e410a054dbfd6b6396c",
+    "bytes": 438
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/medan-v1.txt",
+    "bytes": 1231,
+    "sha256": "d6a0efd6f5c33146e03f2f317b73506c9b1cc4134f3657060998c56aec83c5b8"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "a57ed6a6980906de7a7c6c8c57bbb5b76ebfa783b3e7d03fd460e5a6fc188ffb",
+  "dispatch_head": "a954bdbe15cd753abab10aef7e0903710b2a912a",
+  "saved_at": "2026-12-14T22:10:57+00:00",
+  "original": {
+    "path": "production/portraits/originals/medan.png",
+    "sha256": "9b40fb5fa8a312215e573f035bf21cf2b1e4e2c62426c8d254be95542efadef3",
+    "bytes": 3357181
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Medan. Identity in Genesis 25:2: Son of Abraham and Keturah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide midface, tapered chin. Eyes: rounded dark eyes, high outer brow. Nose: gently convex bridge, narrow tip. Hair: brown tight curls, high temples. Complexion: medium brown with copper undertones. Build: slight frame, straight shoulders. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a broad, softly rounded forehead. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/a954bdbe15cd753abab10aef7e0903710b2a912a#dispatch-30be99be3e9b52ad5a6adae438010a26",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T22:09:50.507Z",
+  "returned_at": "2026-12-14T22:10:10.624Z"
+}
