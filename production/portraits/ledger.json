@@ -5755,6 +5755,87 @@
         "sha256": "68226894de48ca9038ebc9ffe865aead5ac278258606414152a8a2f4d05db370",
         "bytes": 3118
       }
+    },
+    "benammi": {
+      "id": "375e62cbaac810b29923e8bc31a42916",
+      "attempt": "a67ff3283bf4edad006332abd032d5b2",
+      "dispatch": "2c3a389ffdfdff951d7cec0aeb624182",
+      "worker": "foreground",
+      "session": "5a96542d7815f87e27095abd89666c41",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T20:04:23+00:00",
+      "assigned_from": "608bd1cfea642044f996d595e3a265f219260fe9",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-a/admission.json",
+        "sha256": "9aa0d663a57d036f3914f33d1806c3c3abc2a8bf2f202507cff5837806b3be0c",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/benammi-v1.txt",
+        "bytes": 1263,
+        "sha256": "d904a9c41fc1c7e9ba08f556ef39c59beb947b33014d283171cc71f9586fc3d5"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "c073d25af1572e3ffbedede1b54fc925b001d01f9002dc2d432f360f1d8d5c50"
+    },
+    "sarahs-mother": {
+      "id": "917a5e18b9263eb90ccd616c2a29c8bf",
+      "attempt": "a608693a8e47090a94a9ce8df35c4563",
+      "dispatch": "c9ffd76729ab14262b749a23faa4a95b",
+      "worker": "foreground",
+      "session": "4025ee4f-7743-4500-a7cc-2e8dfe0c6c89",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T20:04:23+00:00",
+      "assigned_from": "608bd1cfea642044f996d595e3a265f219260fe9",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-b/admission.json",
+        "sha256": "c40676d7ea121d9619097431ddda031e622aab2bbed1ee5a9df3714893f0707b",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/sarahs-mother-v1.txt",
+        "bytes": 1269,
+        "sha256": "c17f67502ed1eea99cbf6c1e1713dc65c2f6d47033952168c820ed1a9aaf0b2b"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "3607e5120ee6f0e7ed16e6a0a410ec61aa592f1a28f6fe6ff5ec2afc010822d1"
+    },
+    "abrahams-mother": {
+      "id": "9aa1fe081d773c744b19a2ae7bbd5ef4",
+      "attempt": "69d9d7ab9da28ab85977abe7e77772d9",
+      "dispatch": "f1318ff1b2ac9d15325e2723ee72c947",
+      "worker": "foreground",
+      "session": "8ebf17caf8fa43fa922de7bdb5340161",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T20:04:23+00:00",
+      "assigned_from": "608bd1cfea642044f996d595e3a265f219260fe9",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-c/admission.json",
+        "sha256": "14acdfee6f1330148c09a7930bdccd25dd94487ece5bd03da1639061c9c9103e",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/abrahams-mother-v1.txt",
+        "bytes": 1300,
+        "sha256": "a2f7b26d9e3076358034717ce4a777f924ce596165a477023ba682bc19e694f1"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "fbf7a4287b581373e5346ea75c2f63d2f27ff6e860e65e7d1ea11e8aa411a397"
     }
   },
   "retired_zero_call_assignments": {
