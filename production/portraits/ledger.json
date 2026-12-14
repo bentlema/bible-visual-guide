@@ -5080,6 +5080,87 @@
         "sha256": "f06be8ce3ace8eb7d4e4024f0ffcfbb996603c86da4d79adfcce6ec6b744da2b",
         "bytes": 3094
       }
+    },
+    "amraphel": {
+      "id": "83aae83da493c0e7d335d6d9d8847718",
+      "attempt": "32424d88bb26d41fe211fc9d0544977b",
+      "dispatch": "bcb00cbb40b178f585b2ab08a7682f72",
+      "worker": "foreground",
+      "session": "6c0e609a-5c7c-4b09-aa23-aa0b03d12c59",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T18:15:38+00:00",
+      "assigned_from": "2c3b9a2ecaa81c5d72f92e395ec00f95f9eebb6d",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-haran-shinab-1/admission.json",
+        "sha256": "8c3e3e96c33b46979e934d4ed77e63525703c47c9d811a326196550ae68570b4",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/amraphel-v1.txt",
+        "bytes": 1261,
+        "sha256": "51f85094cbff3d63fadddad7c3837837b43c842138742acc85a3260d3a77d9d1"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "f5db17895f3d00d463784e573b4874ba38b29fd9d4ac694058d6f8527a24c6e0"
+    },
+    "arioch": {
+      "id": "68c65fb5972c6b760ff8124531a3c0bd",
+      "attempt": "f8d4fd098b62980cbc71378d125aa9a3",
+      "dispatch": "82fc94c37c1c05b6f07909b6226950b0",
+      "worker": "foreground",
+      "session": "076d3704-24f6-4566-a96f-0ca522ffe317",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T18:15:38+00:00",
+      "assigned_from": "2c3b9a2ecaa81c5d72f92e395ec00f95f9eebb6d",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-haran-shinab-2/admission.json",
+        "sha256": "4c93b486c60557b887876d15ca5e3dd311bc4dd6687c97b78742d69392c7873b",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/arioch-v1.txt",
+        "bytes": 1260,
+        "sha256": "c7a0f7d4d5346fba4518e3fe8e7014f268dcab20bc612e315921ccf6b0368ad7"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "bdab63ada019bccda30e020af8a28a78772b05b0d40dd01fc7af2c86c8c8c156"
+    },
+    "chedorlaomer": {
+      "id": "14091127d963568049f9aa60a7578526",
+      "attempt": "e71fff422401817183d35ffc026aa976",
+      "dispatch": "d368e8ffbe8c9363c98991046825ef49",
+      "worker": "foreground",
+      "session": "7ba3b498-4666-4369-af05-de09348c67c2",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T18:15:38+00:00",
+      "assigned_from": "2c3b9a2ecaa81c5d72f92e395ec00f95f9eebb6d",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-haran-shinab-3/admission.json",
+        "sha256": "efbda1a74ceb07e30bc628f999f59baa683746fe37a3898e62d197b90c58bd87",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/chedorlaomer-v1.txt",
+        "bytes": 1252,
+        "sha256": "e79178129e91055fb275da0e4229aab19c888d2e609f55f546aec106c38e10ab"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "2cb7846577d22ba8e931482f315a52bc6b1f7452fc468b4ff01fda8bdd5c123f"
     }
   },
   "retired_zero_call_assignments": {
