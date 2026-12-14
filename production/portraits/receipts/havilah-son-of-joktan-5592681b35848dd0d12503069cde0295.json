@@ -1,0 +1,49 @@
+{
+  "person_id": "havilah-son-of-joktan",
+  "id": "cc3f93b500eb72415b459a994015549b",
+  "attempt": "5592681b35848dd0d12503069cde0295",
+  "dispatch": "15fcc6c6abcc8c6b45b8f8f321c95a57",
+  "worker": "foreground",
+  "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+  "state": "saved",
+  "authorized_at": "2026-12-14T18:00:51+00:00",
+  "assigned_from": "bdcc1379c80c2910839a5244f94c130487255592",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/admission.json",
+    "sha256": "bcdacec805de497287aec49fe076e036b89cad494d47a4fb4e8616c5cfe8ab5b",
+    "bytes": 468
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/havilah-son-of-joktan-v1.txt",
+    "bytes": 1231,
+    "sha256": "d50e3e85c716594d1bdeb89e35e792a80e004cb2a7ba109ea7d762df2c93cee1"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "2555c79ef26ee3817f6dfb04a4ea2ed8c08e8fc75a65b8e0bee96d99360e47ca",
+  "dispatch_head": "99bf7b0102c61ec9574c79e356ad095f1ef96eb2",
+  "saved_at": "2026-12-14T18:02:22+00:00",
+  "original": {
+    "path": "production/portraits/originals/havilah-son-of-joktan.png",
+    "sha256": "b0260b679b5689755caf83b1c017cd1c04ce58957d2e66c7c0ce4d18c63935f9",
+    "bytes": 3395428
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Havilah. Identity in Genesis 10:29: Child of Joktan. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: high forehead, long straight jaw. Eyes: rounded dark eyes, high outer brow. Nose: low bridge, broad nostrils. Hair: thick coarse black waves, even hairline. Complexion: umber with a neutral undertone. Build: long-limbed, narrow frame. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a broad distance from the cheekbone to the ear. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/99bf7b0102c61ec9574c79e356ad095f1ef96eb2#dispatch-15fcc6c6abcc8c6b45b8f8f321c95a57",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T18:01:33.007Z",
+  "returned_at": "2026-12-14T18:01:50.215Z"
+}

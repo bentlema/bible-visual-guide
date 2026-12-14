@@ -4682,7 +4682,7 @@
       "dispatch": "15fcc6c6abcc8c6b45b8f8f321c95a57",
       "worker": "foreground",
       "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:00:51+00:00",
       "assigned_from": "bdcc1379c80c2910839a5244f94c130487255592",
       "execution_kind": "independent-portrait-batch",
@@ -4701,7 +4701,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "2555c79ef26ee3817f6dfb04a4ea2ed8c08e8fc75a65b8e0bee96d99360e47ca"
+      "profile_record_sha256": "2555c79ef26ee3817f6dfb04a4ea2ed8c08e8fc75a65b8e0bee96d99360e47ca",
+      "dispatch_head": "99bf7b0102c61ec9574c79e356ad095f1ef96eb2",
+      "saved_at": "2026-12-14T18:02:22+00:00",
+      "original": {
+        "path": "production/portraits/originals/havilah-son-of-joktan.png",
+        "sha256": "b0260b679b5689755caf83b1c017cd1c04ce58957d2e66c7c0ce4d18c63935f9",
+        "bytes": 3395428
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/havilah-son-of-joktan-5592681b35848dd0d12503069cde0295.json",
+        "sha256": "88baca344236f2b45cd13a4e90d578d2dba5ace0957e1101206c0274364ba5b8",
+        "bytes": 3157
+      }
     },
     "jobab-son-of-joktan": {
       "id": "8c33b31b69c53deed73705d76daaabfa",
@@ -4709,7 +4727,7 @@
       "dispatch": "f694ab94edc01c5b7781b0c6b6ec8400",
       "worker": "foreground",
       "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:00:51+00:00",
       "assigned_from": "bdcc1379c80c2910839a5244f94c130487255592",
       "execution_kind": "independent-portrait-batch",
@@ -4728,7 +4746,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "45fbbaa1ecca20afe1dfaa493d9f2b121f861774be13098e4d3469959502bfd1"
+      "profile_record_sha256": "45fbbaa1ecca20afe1dfaa493d9f2b121f861774be13098e4d3469959502bfd1",
+      "dispatch_head": "99bf7b0102c61ec9574c79e356ad095f1ef96eb2",
+      "saved_at": "2026-12-14T18:02:23+00:00",
+      "original": {
+        "path": "production/portraits/originals/jobab-son-of-joktan.png",
+        "sha256": "ac1706e4881e149d9f919653349da6499a598553d342306cc3a419fac700d9d7",
+        "bytes": 3524735
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jobab-son-of-joktan-210abf04b12f0c7c31c67e7e18e27d77.json",
+        "sha256": "39fa83b93bc6931a03241ff0f28ba40fd291f74d5e98a53448a67bafb40c7542",
+        "bytes": 3150
+      }
     }
   },
   "retired_zero_call_assignments": {
