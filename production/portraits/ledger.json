@@ -4007,7 +4007,7 @@
       "dispatch": "49a455adb96d61de939e32047138fc8f",
       "worker": "foreground",
       "session": "ea01d611-d8fb-4331-b34f-c3de46300ebe",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T15:42:32+00:00",
       "assigned_from": "e658e3bc5e37c7f6f8ee48d7d0913544cdc394a2",
       "execution_kind": "independent-portrait-batch",
@@ -4026,7 +4026,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "cffde52ee62b9214415464de3d3c3360bebf18c78c571c6bc2de4382adcd0162"
+      "profile_record_sha256": "cffde52ee62b9214415464de3d3c3360bebf18c78c571c6bc2de4382adcd0162",
+      "dispatch_head": "53fd66ca9d40cc6ef7aebfe2d1379b3d7d081cc8",
+      "saved_at": "2026-12-14T15:46:22+00:00",
+      "original": {
+        "path": "production/portraits/originals/salah.png",
+        "sha256": "a2257ba375796af73f88272c43627148970ec65aa20bb2f4d7e7b21469e69ad6",
+        "bytes": 3452493
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/salah-6d5d0d131f68ac117c2ce78aa9fdb1da.json",
+        "sha256": "ceacdcc33b51182a5c5a052fa16b01742f9cfe695eef87227af68d4aa4d4553d",
+        "bytes": 3081
+      }
     }
   },
   "retired_zero_call_assignments": {
