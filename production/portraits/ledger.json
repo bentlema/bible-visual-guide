@@ -4405,6 +4405,33 @@
         "sha256": "738a646af11e37fca7b162c3a002793f62c24a810ada6d5896c28229e97f5f23",
         "bytes": 3090
       }
+    },
+    "uzal": {
+      "id": "b466ddcdbe6c79fc1222ba02bccbbf0f",
+      "attempt": "dbbc82eb703d6e19a731cb0b9d028b58",
+      "dispatch": "355a6a1692675a2c3b041262a349f7d1",
+      "worker": "foreground",
+      "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T17:31:46+00:00",
+      "assigned_from": "3500a9f53a66140b37a14aeca28505336733a6fa",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-hazarmaveth-diklah/admission.json",
+        "sha256": "287d0357a68ff860cd6a346d344a72ef78c0309cb1bb5cb26cc6c4351ed63d18",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/uzal-v1.txt",
+        "bytes": 1262,
+        "sha256": "2ef061d88bacaa42feadf04c1ead8e73a81f264d71015a89df4fb13ba46cc74a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "64fb3a1dfb478d6fef91dbc772f33fa342ca849cb0b4f925c0e2531377174015"
     }
   },
   "retired_zero_call_assignments": {
