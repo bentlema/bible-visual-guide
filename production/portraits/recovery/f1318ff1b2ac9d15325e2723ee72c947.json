@@ -1,0 +1,15 @@
+{
+  "person": "abrahams-mother",
+  "execution": "/root/worker_c",
+  "dispatch": "f1318ff1b2ac9d15325e2723ee72c947",
+  "charge": "5d147c5901dae065b854c52d4cbb905833793c04",
+  "sha256": "0bdff909df97d1ad36c89d082c9e9976617b1a1b06cac2a4f8cf33bb5ebc7593",
+  "blob": "a875443eb046957935b5cce52129557ce4971f38",
+  "bytes": 3317357,
+  "submitted_at": "2026-12-14T20:05:32.160Z",
+  "returned_at": "2026-12-14T20:05:48.796Z",
+  "outcome": "original-returned",
+  "provider_usage": "unavailable",
+  "recovery": "recovery/portrait-f1318ff1b2ac9d15325e2723ee72c947",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/5d147c5901dae065b854c52d4cbb905833793c04#dispatch-f1318ff1b2ac9d15325e2723ee72c947"
+}
