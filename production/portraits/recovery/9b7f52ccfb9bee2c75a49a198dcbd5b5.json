@@ -1,0 +1,15 @@
+{
+  "sha256": "df2ef59f1ce5b6265f06d0dfff0b4c4e3649ccf8d1958ab0b11e065d8feb5293",
+  "blob": "ca0ee4ff59e957f124de7c8100f6d3b7840cc0c6",
+  "bytes": 3635216,
+  "person": "nahor-brother-of-abraham",
+  "execution": "/root/portrait_two",
+  "charge": "9610ffa1f54d06ee6e26cfcd600d9352d639c6ae",
+  "dispatch": "9b7f52ccfb9bee2c75a49a198dcbd5b5",
+  "outcome": "original-returned",
+  "submitted_at": "2026-12-14T18:06:05.853Z",
+  "returned_at": "2026-12-14T18:06:28.478Z",
+  "provider_usage": "unavailable",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/9610ffa1f54d06ee6e26cfcd600d9352d639c6ae#dispatch-9b7f52ccfb9bee2c75a49a198dcbd5b5",
+  "recovery": "recovery/portrait-9b7f52ccfb9bee2c75a49a198dcbd5b5"
+}
