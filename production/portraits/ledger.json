@@ -4675,6 +4675,60 @@
         "sha256": "6d803aa63e391fcb3ece326ef262cf062f7b5be2d56be5833032c551799a8fe0",
         "bytes": 3097
       }
+    },
+    "havilah-son-of-joktan": {
+      "id": "cc3f93b500eb72415b459a994015549b",
+      "attempt": "5592681b35848dd0d12503069cde0295",
+      "dispatch": "15fcc6c6abcc8c6b45b8f8f321c95a57",
+      "worker": "foreground",
+      "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T18:00:51+00:00",
+      "assigned_from": "bdcc1379c80c2910839a5244f94c130487255592",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/admission.json",
+        "sha256": "bcdacec805de497287aec49fe076e036b89cad494d47a4fb4e8616c5cfe8ab5b",
+        "bytes": 468
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/havilah-son-of-joktan-v1.txt",
+        "bytes": 1231,
+        "sha256": "d50e3e85c716594d1bdeb89e35e792a80e004cb2a7ba109ea7d762df2c93cee1"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "2555c79ef26ee3817f6dfb04a4ea2ed8c08e8fc75a65b8e0bee96d99360e47ca"
+    },
+    "jobab-son-of-joktan": {
+      "id": "8c33b31b69c53deed73705d76daaabfa",
+      "attempt": "210abf04b12f0c7c31c67e7e18e27d77",
+      "dispatch": "f694ab94edc01c5b7781b0c6b6ec8400",
+      "worker": "foreground",
+      "session": "c7bf549e-45fe-432b-8d05-72b8298e030c",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T18:00:51+00:00",
+      "assigned_from": "bdcc1379c80c2910839a5244f94c130487255592",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-2/admission.json",
+        "sha256": "4786671800e5a161dbf484f90c500758c91e46e0b4bd95434ddf3ad357fab93a",
+        "bytes": 468
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/jobab-son-of-joktan-v1.txt",
+        "bytes": 1230,
+        "sha256": "ef245fbfbebf1e82660dd897d19de644ee069021c96295d89dd8913266576b16"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "45fbbaa1ecca20afe1dfaa493d9f2b121f861774be13098e4d3469959502bfd1"
     }
   },
   "retired_zero_call_assignments": {
