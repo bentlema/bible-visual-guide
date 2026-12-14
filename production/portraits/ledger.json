@@ -4135,6 +4135,33 @@
         "sha256": "08f7763b33195672bb26e0b6afa833b629630097c842f8b6c2d698cbc8837626",
         "bytes": 3071
       }
+    },
+    "joktan": {
+      "id": "0d61e2c947f037da2c79625c7677d761",
+      "attempt": "525d22e7af812d081516b88bdc44a800",
+      "dispatch": "fbb1150784e4735fb9362f3942595a0a",
+      "worker": "foreground",
+      "session": "937822a0-737f-4c9a-b30a-9ba0aaa5edf6",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T16:21:46+00:00",
+      "assigned_from": "7ccfc63efc976c11127e0425d83d22ff2ac5e75f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-eber-sheleph/admission.json",
+        "sha256": "22e18b979b4073f8838734ae2c7d41dde55309f9207e5213c2d61b7f110093e2",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/joktan-v1.txt",
+        "bytes": 1228,
+        "sha256": "33db33f6293a27eb981ebe44a5f65afbbf60a775cc1b8fc200d138004d85c719"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a350369a43c11c94d79cd160b0f3c56b281ef86e5c022b0917b4997ba24163d9"
     }
   },
   "retired_zero_call_assignments": {
