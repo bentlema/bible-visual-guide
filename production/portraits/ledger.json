@@ -3395,7 +3395,7 @@
       "dispatch": "3dd7a53147da3f91d0db7ead2af8e705",
       "worker": "foreground",
       "session": "f14068f1-684d-4f5e-9391-ee20a2132dff",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T13:19:06+00:00",
       "assigned_from": "181ab98462b84ccd8e175e74e82cc14b227259b0",
       "execution_kind": "independent-portrait-batch",
@@ -3414,7 +3414,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "a0b68790a1bb132f8dea6f1756c88e775b1fa2ab80fc06ee721bb0d1670d6f61"
+      "profile_record_sha256": "a0b68790a1bb132f8dea6f1756c88e775b1fa2ab80fc06ee721bb0d1670d6f61",
+      "dispatch_head": "72c19bdef38615455ada012b1c13061d1e09fbce",
+      "saved_at": "2026-12-14T13:23:38+00:00",
+      "original": {
+        "path": "production/portraits/originals/sabtecha.png",
+        "sha256": "9b48be97325f83eb082e5f4ba1a054578182aa3776c4cdeffe20bb37e27a9dfb",
+        "bytes": 3442596
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/sabtecha-a0d8dddd9070c2bc25a30e84963083b2.json",
+        "sha256": "220fff0904fb789fddc373b76dbc0f5c4c8f0032c75759cb497483aa6cac1c10",
+        "bytes": 3085
+      }
     }
   },
   "retired_zero_call_assignments": {
