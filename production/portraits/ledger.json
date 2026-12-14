@@ -2333,7 +2333,7 @@
       "dispatch": "64e824809665c2bbfbfcae4600f4c837",
       "worker": "foreground",
       "session": "333adbe9-6253-4a9f-a33a-f19d9a31f3ea",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T08:29:49+00:00",
       "assigned_from": "a5ad40cf6c25b0f869094e92b739a1fbe9beb811",
       "execution_kind": "independent-portrait-batch",
@@ -2352,7 +2352,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "c6efdc96bc631063d8ed953e2ca37ba2abef460ad676930792708f678402a4bb"
+      "profile_record_sha256": "c6efdc96bc631063d8ed953e2ca37ba2abef460ad676930792708f678402a4bb",
+      "dispatch_head": "ecf8afa28327f99981a09180c9403ff87774b339",
+      "saved_at": "2026-12-14T08:34:36+00:00",
+      "original": {
+        "path": "production/portraits/originals/jared.png",
+        "sha256": "11ccdc4f4d9c43cb6a7603520214d0c0d0f9e39c30e238d415e02829e349c910",
+        "bytes": 3502798
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jared-2475ef6321b47ea51d1de5ab9cc6e9ab.json",
+        "sha256": "adca622a33e20de2701916c1dcd41aa2f87cc368a368ed6427a7e00c140b73be",
+        "bytes": 3109
+      }
     }
   },
   "retired_zero_call_assignments": {
