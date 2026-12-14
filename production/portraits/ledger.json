@@ -2551,6 +2551,33 @@
         "sha256": "fb645daea186e553256fd83a98c97bda41d872355fa655d2c8d2ca2cf4e4b548",
         "bytes": 3069
       }
+    },
+    "gomer": {
+      "id": "fa8c0a81beeb0add09633a0cd0324228",
+      "attempt": "32aeb12c8762ec5bb50486ac3a7902c0",
+      "dispatch": "3469d3a3780e84ce18e6ac1169c8e24a",
+      "worker": "foreground",
+      "session": "ccfed245-a9d5-4356-b96b-67d0324f3762",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T09:23:40+00:00",
+      "assigned_from": "0c50c6c44dfef0d0f10b3ed6bad1174a2e2d850c",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-methuselah-magog/admission.json",
+        "sha256": "0b1b65429d111f0dfed3e1188378d8b0e3f6ed039ba0f95dd4c7e1a67338db26",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/gomer-v1.txt",
+        "bytes": 1223,
+        "sha256": "e89e7ebf1cd002bfbcdcce43f333d2f88b291c1df17d1d2e283f92bcea2a019c"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "8a21f2cc09f21188bbdcb1dfa9fdcbe99d47e24458ff9165f5104c465b168876"
     }
   },
   "retired_zero_call_assignments": {
