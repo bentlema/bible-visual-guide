@@ -4360,6 +4360,33 @@
         "sha256": "e34ab85595b77a3e143bf711a7e1dabb5eb3e7a2461cac629818e786d7c67b17",
         "bytes": 3094
       }
+    },
+    "hadoram": {
+      "id": "085969a599c43a65939ef39fae68f0a5",
+      "attempt": "6dc26285711f107e3b3c75968f4bb780",
+      "dispatch": "1e879537b3e16a9b10331c3bd1198e53",
+      "worker": "foreground",
+      "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T17:22:38+00:00",
+      "assigned_from": "d2bbc0f4565c04f1149e21e0922881d1d8609342",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-hazarmaveth-diklah/admission.json",
+        "sha256": "287d0357a68ff860cd6a346d344a72ef78c0309cb1bb5cb26cc6c4351ed63d18",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hadoram-v1.txt",
+        "bytes": 1219,
+        "sha256": "d7d5aa7807bdb4117dba6c6a3bec6926f250fe547efa388f6cc51fbcf2fc9ab6"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "9d83527b9e1298c406cd5275f78a61b6908a64bc3d6f15e091558788527be2c3"
     }
   },
   "retired_zero_call_assignments": {
