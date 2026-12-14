@@ -3793,6 +3793,33 @@
         "sha256": "be466f9433e8eb73a114a4e23376c3846ad4194cbc4428a941c4862942f782df",
         "bytes": 3084
       }
+    },
+    "aram-son-of-shem": {
+      "id": "0a7b30c80f90681a785c51b08686f546",
+      "attempt": "8160fa7fdff8b92587960d217c6c40dd",
+      "dispatch": "3109e9a77f78ca8ed8e43ac9414ab800",
+      "worker": "foreground",
+      "session": "5da93916-4516-4c30-ac00-be7a672d9086",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T15:02:14+00:00",
+      "assigned_from": "7e9d0a0b624f39449e1a082f43c320590108cd52",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-aram-mash/admission.json",
+        "sha256": "8a26bf9bd0434fad38ea3c0624b2c374fa6820b67b413af8052edc44af3f27c3",
+        "bytes": 424
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/aram-son-of-shem-v1.txt",
+        "bytes": 1237,
+        "sha256": "5da8a787d984ac2fce613cb75c4ac70a1e671cc26bb838cc0867e136047c77a0"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a66dccdece14fd4bcf9c8438c7011fe6ba1cf9e3fdca0cc15e0be69553f138ae"
     }
   },
   "retired_zero_call_assignments": {
