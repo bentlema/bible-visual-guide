@@ -1,0 +1,49 @@
+{
+  "person_id": "iscah",
+  "id": "9fc579e8aaf5dccbc58ead3917b1fef3",
+  "attempt": "89669da8f3cc672e1b83095f3f497787",
+  "dispatch": "ef66e6b2cfd712b76a6e65cda93c221f",
+  "worker": "foreground",
+  "session": "7ba3b498-4666-4369-af05-de09348c67c2",
+  "state": "saved",
+  "authorized_at": "2026-12-14T18:13:16+00:00",
+  "assigned_from": "70221bd16cfd174bec62e33fddda1c25bfecd9e1",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-haran-shinab-3/admission.json",
+    "sha256": "efbda1a74ceb07e30bc628f999f59baa683746fe37a3898e62d197b90c58bd87",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/iscah-v1.txt",
+    "bytes": 1233,
+    "sha256": "0f53f5840b93cc04555310b60e6757bbe7f6e056320ee4fba92dc60867950a15"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "7a1cf65854e359765ee52b602c09bc3833505121f797f4795a1fa62c709672b7",
+  "dispatch_head": "f6cc228ade3e20f699e3ee66f2cbea2bd0cec0ec",
+  "saved_at": "2026-12-14T18:15:03+00:00",
+  "original": {
+    "path": "production/portraits/originals/iscah.png",
+    "sha256": "c1be595bcc0a0e2c82bbd01bd69e0e96bb81d5119679e373f36671d64328829d",
+    "bytes": 3415892
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Iscah. Identity in Genesis 11:29: Daughter of Haran. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: narrow face, pronounced chin. Eyes: rounded dark eyes, high outer brow. Nose: straight bridge, rounded tip. Hair: dense dark coils, rounded hairline. Complexion: olive with a golden undertone. Build: compact torso, broad shoulders. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a clean diagonal from the ear toward the jaw angle. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/f6cc228ade3e20f699e3ee66f2cbea2bd0cec0ec#dispatch-ef66e6b2cfd712b76a6e65cda93c221f",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T18:14:13.916Z",
+  "returned_at": "2026-12-14T18:14:32.295Z"
+}

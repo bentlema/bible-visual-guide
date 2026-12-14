@@ -4952,7 +4952,7 @@
       "dispatch": "1308d8c4b34dd824828303173c5fd503",
       "worker": "foreground",
       "session": "6c0e609a-5c7c-4b09-aa23-aa0b03d12c59",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:13:16+00:00",
       "assigned_from": "70221bd16cfd174bec62e33fddda1c25bfecd9e1",
       "execution_kind": "independent-portrait-batch",
@@ -4971,7 +4971,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "5ab763a93bde06bd9a5090b5f7912408cf771b11dae84f3cd6e2d987a71aaa5d"
+      "profile_record_sha256": "5ab763a93bde06bd9a5090b5f7912408cf771b11dae84f3cd6e2d987a71aaa5d",
+      "dispatch_head": "f6cc228ade3e20f699e3ee66f2cbea2bd0cec0ec",
+      "saved_at": "2026-12-14T18:15:03+00:00",
+      "original": {
+        "path": "production/portraits/originals/haran.png",
+        "sha256": "a790dac54af004b18df038267336e84008680d89e059ae41f15b220284baafb2",
+        "bytes": 3501622
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/haran-ceac5eafe14293753ec5d93d93ccecd4.json",
+        "sha256": "ce5da52859a1380f57089aa99b2259f31b41fa7cce47b7a07261486026e2df2f",
+        "bytes": 3054
+      }
     },
     "milcah": {
       "id": "157ca78d0973a61f01d3aceae8b9dcc8",
@@ -4979,7 +4997,7 @@
       "dispatch": "e21c7ae6f0b4df7ee3d5df98e3275a1f",
       "worker": "foreground",
       "session": "076d3704-24f6-4566-a96f-0ca522ffe317",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:13:16+00:00",
       "assigned_from": "70221bd16cfd174bec62e33fddda1c25bfecd9e1",
       "execution_kind": "independent-portrait-batch",
@@ -4998,7 +5016,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "a5a0007172271eecea7b1e3efcc578274bff7ae2fc96ebd3fd3b58f2b1308b0e"
+      "profile_record_sha256": "a5a0007172271eecea7b1e3efcc578274bff7ae2fc96ebd3fd3b58f2b1308b0e",
+      "dispatch_head": "f6cc228ade3e20f699e3ee66f2cbea2bd0cec0ec",
+      "saved_at": "2026-12-14T18:15:03+00:00",
+      "original": {
+        "path": "production/portraits/originals/milcah.png",
+        "sha256": "a805a85f7cceca8eae7ee0e977647e5a8c8874c2e1d192f70dc512558e7b63ce",
+        "bytes": 3480435
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/milcah-d32c712cfd13dede7877f8d6b8f9a935.json",
+        "sha256": "0ce360217df95c1707a38291cf3f7181c755a5ebe7d10429f1435b024d3c501d",
+        "bytes": 3098
+      }
     },
     "iscah": {
       "id": "9fc579e8aaf5dccbc58ead3917b1fef3",
@@ -5006,7 +5042,7 @@
       "dispatch": "ef66e6b2cfd712b76a6e65cda93c221f",
       "worker": "foreground",
       "session": "7ba3b498-4666-4369-af05-de09348c67c2",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:13:16+00:00",
       "assigned_from": "70221bd16cfd174bec62e33fddda1c25bfecd9e1",
       "execution_kind": "independent-portrait-batch",
@@ -5025,7 +5061,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "7a1cf65854e359765ee52b602c09bc3833505121f797f4795a1fa62c709672b7"
+      "profile_record_sha256": "7a1cf65854e359765ee52b602c09bc3833505121f797f4795a1fa62c709672b7",
+      "dispatch_head": "f6cc228ade3e20f699e3ee66f2cbea2bd0cec0ec",
+      "saved_at": "2026-12-14T18:15:03+00:00",
+      "original": {
+        "path": "production/portraits/originals/iscah.png",
+        "sha256": "c1be595bcc0a0e2c82bbd01bd69e0e96bb81d5119679e373f36671d64328829d",
+        "bytes": 3415892
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/iscah-89669da8f3cc672e1b83095f3f497787.json",
+        "sha256": "f06be8ce3ace8eb7d4e4024f0ffcfbb996603c86da4d79adfcce6ec6b744da2b",
+        "bytes": 3094
+      }
     }
   },
   "retired_zero_call_assignments": {
