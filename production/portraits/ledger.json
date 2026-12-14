@@ -3827,7 +3827,7 @@
       "dispatch": "112092db657bd57dc005aebfe1e1fa89",
       "worker": "foreground",
       "session": "ea01d611-d8fb-4331-b34f-c3de46300ebe",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T15:10:20+00:00",
       "assigned_from": "c8e8c21a743ddccaa3f07c5ee5339f172b05c7fe",
       "execution_kind": "independent-portrait-batch",
@@ -3846,7 +3846,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "8bfb272fc00a4e71fe94a2f0d707cadd6baf55849588a13892541c29e65f4ad1"
+      "profile_record_sha256": "8bfb272fc00a4e71fe94a2f0d707cadd6baf55849588a13892541c29e65f4ad1",
+      "dispatch_head": "df1ceca56b947b76638409f7ab8405e780f79075",
+      "saved_at": "2026-12-14T15:14:35+00:00",
+      "original": {
+        "path": "production/portraits/originals/uz-son-of-aram.png",
+        "sha256": "2bfee0506c54d4a6909a5a5e66d37021d855164e4917329ea6bd4d03eee9856a",
+        "bytes": 3588135
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/uz-son-of-aram-d572105f9af418345324de67e7f28a6a.json",
+        "sha256": "20fd6982bc7cc6d97e25ec976b4e0dd587ad2e5d415ef9241204f7d5b1e2e0c6",
+        "bytes": 3106
+      }
     }
   },
   "retired_zero_call_assignments": {
