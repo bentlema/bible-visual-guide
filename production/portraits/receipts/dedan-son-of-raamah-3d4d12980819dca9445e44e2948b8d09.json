@@ -1,0 +1,49 @@
+{
+  "person_id": "dedan-son-of-raamah",
+  "id": "3f024706711e986026895c0c4881a325",
+  "attempt": "3d4d12980819dca9445e44e2948b8d09",
+  "dispatch": "a787e8063aa157f888f8a4576d3f6930",
+  "worker": "foreground",
+  "session": "f14068f1-684d-4f5e-9391-ee20a2132dff",
+  "state": "saved",
+  "authorized_at": "2026-12-14T13:36:06+00:00",
+  "assigned_from": "30928ece80f1c7a47f704be049a4a17acdcac733",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-raamah-sidon/admission.json",
+    "sha256": "07193c1722cfb6d48c91485780f5d80bd27ed4816170af0784fc971eb82190c7",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/dedan-son-of-raamah-v1.txt",
+    "bytes": 1232,
+    "sha256": "19721c4d8e7b22b0ade8cb494c17aa66bc1f9667bfdb911d08ded681dde5391c"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "b425b5830dddc398a2cd452e8e6939e821d180a825666899b8284f292c012743",
+  "dispatch_head": "90e67a5fcb35ff51176ae3879796b9a69a65df5f",
+  "saved_at": "2026-12-14T13:40:53+00:00",
+  "original": {
+    "path": "production/portraits/originals/dedan-son-of-raamah.png",
+    "sha256": "a8bd8024b93e4c64a9adb8df8c777b63abda6ecf689a56371503b2c5887d7e96",
+    "bytes": 3458217
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Dedan. Identity in Genesis 10:7: Son of Raamah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: low bridge, broad nostrils. Hair: black close curls, high forehead. Complexion: deep brown with red undertones. Build: sturdy frame, thick neck. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a slight lift at the outer corner of each eye. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/90e67a5fcb35ff51176ae3879796b9a69a65df5f#dispatch-a787e8063aa157f888f8a4576d3f6930",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T13:40:13Z",
+  "returned_at": "2026-12-14T13:40:34Z"
+}

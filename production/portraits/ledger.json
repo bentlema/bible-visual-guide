@@ -3485,7 +3485,7 @@
       "dispatch": "a787e8063aa157f888f8a4576d3f6930",
       "worker": "foreground",
       "session": "f14068f1-684d-4f5e-9391-ee20a2132dff",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T13:36:06+00:00",
       "assigned_from": "30928ece80f1c7a47f704be049a4a17acdcac733",
       "execution_kind": "independent-portrait-batch",
@@ -3504,7 +3504,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "b425b5830dddc398a2cd452e8e6939e821d180a825666899b8284f292c012743"
+      "profile_record_sha256": "b425b5830dddc398a2cd452e8e6939e821d180a825666899b8284f292c012743",
+      "dispatch_head": "90e67a5fcb35ff51176ae3879796b9a69a65df5f",
+      "saved_at": "2026-12-14T13:40:53+00:00",
+      "original": {
+        "path": "production/portraits/originals/dedan-son-of-raamah.png",
+        "sha256": "a8bd8024b93e4c64a9adb8df8c777b63abda6ecf689a56371503b2c5887d7e96",
+        "bytes": 3458217
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/dedan-son-of-raamah-3d4d12980819dca9445e44e2948b8d09.json",
+        "sha256": "7ebc972a867da6baf02621db6fd800af99ad9123d2310227e59a9ca1686bc162",
+        "bytes": 3125
+      }
     }
   },
   "retired_zero_call_assignments": {
