@@ -31,7 +31,7 @@ class CheckedPublication:
 
 class PairController:
     """Serialize charge, CI and submission. A native submission must return an observable future."""
-    def __init__(self, groups, claims, operations):
+    def __init__(self, groups, claims, operations, suspend=None):
         if set(groups) != set(claims) or len(claims) != 2 or len(set(map(id, claims.values()))) != 2:
             raise ValueError("Expected two independent claimants")
         self.groups = {slot: tuple(group) for slot, group in groups.items()}
@@ -43,6 +43,7 @@ class PairController:
         self.pending = {}
         self.staged = {}
         self.next_index = dict.fromkeys(groups, 0)
+        self.suspend = suspend
         self.halted = False
         self._lock = Lock()
 
@@ -81,6 +82,8 @@ class PairController:
                 self.pending[slot] = (person, charge, deepcopy(row), future)
             except BaseException:
                 self.halted = True
+                if self.suspend is not None:
+                    self.suspend()
                 raise
 
     def settle(self, slot):
@@ -98,6 +101,8 @@ class PairController:
                 self.next_index[slot] += 1
             except BaseException:
                 self.halted = True
+                if self.suspend is not None:
+                    self.suspend()
                 raise
 
 
@@ -191,3 +196,41 @@ class ForegroundOperations:
             paths = preserve(self.queue, path, person, saved, row["parameters"], reply)
             self.queue.save(current)
             self.publisher.commit(base, person, saved, [LEDGER, *paths], "Save original for " + person)
+
+
+def open_reviewed_pair(queue, exchange, trusted_review_pin, controls, capability, root, receivers, challenges):
+    """Open once on a fresh private shared host. Receiver IDs are authenticated by the operator."""
+    from pathlib import Path
+    from portrait_batch_claimants import BatchClaimants
+    from portrait_pair_admission import bind_receiver, check_controls, read_admission
+    from portrait_pair_transport import consume_attestation, submit, suspend
+    from portrait_queue import REPO, q
+
+    root = Path(root).resolve()
+    q.require(not root.is_relative_to(queue.root), "Expected independent private staging")
+    source = read_admission(queue, trusted_review_pin, controls())
+    groups = {slot: record["people"] for slot, record in source["slots"].items()}
+    q.require(set(receivers) == set(groups), "Incomplete receiving pair")
+    for slot, (execution, key) in receivers.items():
+        bind_receiver(source, slot, execution, key)
+        consume_attestation(Path(challenges) / slot, key, slot, execution, source["session"])
+    root.mkdir(mode=0o700, exist_ok=False)
+    broker = BatchClaimants(root / "claims", groups)
+    claims = {slot: broker.claim(slot, broker.issue(slot)) for slot in groups}
+    for slot in groups:
+        (root / slot).mkdir(mode=0o700)
+
+    def observe(slot, person):
+        live = controls()
+        check_controls(queue, source, live)
+        return source, capability(slot, person), live["holds"]
+
+    def dispatch(slot, person, charge, row):
+        live = controls()
+        check_controls(queue, source, live)
+        q.require(queue.publication(queue.root, REPO) == charge, "Charge changed before submission")
+        q.require(not (root / "halted").exists(), "Dispatch halted")
+        return submit(root / slot, receivers[slot][1], slot, person, charge, row, source["expires_at"])
+
+    operations = ForegroundOperations(queue, CheckedPublication(queue, exchange), source, observe, dispatch)
+    return PairController(groups, claims, operations, suspend=lambda: suspend(root))
