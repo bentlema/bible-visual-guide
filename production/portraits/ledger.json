@@ -7247,7 +7247,7 @@
       "dispatch": "d1bdb022bc462c54d9801bc19931897d",
       "worker": "foreground",
       "session": "6bbee6f198cc4c51a9310b4945c60f60",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T23:09:27+00:00",
       "assigned_from": "dc73e4abe735791423bd67dfa1709424e44fd29c",
       "execution_kind": "independent-portrait-batch",
@@ -7266,7 +7266,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "2c3e10fab25c57f299b6db1d47451381d17aed7d66e6442f69f3f75b68202d2e"
+      "profile_record_sha256": "2c3e10fab25c57f299b6db1d47451381d17aed7d66e6442f69f3f75b68202d2e",
+      "dispatch_head": "76aaac33b269cc6265e7b466114758b645be219d",
+      "saved_at": "2026-12-14T23:11:35+00:00",
+      "original": {
+        "path": "production/portraits/originals/hanoch-son-of-midian.png",
+        "sha256": "c5cb02578bedc65df37ad06d43f996b5489cc75c21f85d2c013446b2fbcbcf77",
+        "bytes": 3708680
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hanoch-son-of-midian-6fe300abbf2336fbd4031a24d90c99e3.json",
+        "sha256": "f1345f0dc1ca395c153fa526055a66e71cfdca0cbdb01d493634dc6678bb937e",
+        "bytes": 3127
+      }
     },
     "abida": {
       "id": "d4fff122ca7bfd3838dcccfb08d6bc43",
@@ -7274,7 +7292,7 @@
       "dispatch": "b3134b8407e8192e9b6103fefc5a6aeb",
       "worker": "foreground",
       "session": "9caf4cada6364ee5abc0acf298c56679",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T23:09:27+00:00",
       "assigned_from": "dc73e4abe735791423bd67dfa1709424e44fd29c",
       "execution_kind": "independent-portrait-batch",
@@ -7293,7 +7311,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "9e93793ae6f2aa9cf9d3fb2325a3e1590506b42c4b3edcd6963cc9b5d03f1508"
+      "profile_record_sha256": "9e93793ae6f2aa9cf9d3fb2325a3e1590506b42c4b3edcd6963cc9b5d03f1508",
+      "dispatch_head": "76aaac33b269cc6265e7b466114758b645be219d",
+      "saved_at": "2026-12-14T23:11:35+00:00",
+      "original": {
+        "path": "production/portraits/originals/abida.png",
+        "sha256": "b0d35326032278780fa2258bb2d99941ed56ee392af88ff68621c5d84003223a",
+        "bytes": 3599408
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/abida-17a5f80b1ce080d303e999afb5a88753.json",
+        "sha256": "6eacf325cb30318948d0658e52d9ddc0ddcde28c8c86fe2ffdb55f93e0966dec",
+        "bytes": 3089
+      }
     },
     "eldaah": {
       "id": "348ac1dbb695c2c970c7071a8ad7522f",
@@ -7301,7 +7337,7 @@
       "dispatch": "71e71b2f495296845e6674dc4aa3d5e1",
       "worker": "foreground",
       "session": "81938dfd856e4338a528b0618fc203ac",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T23:09:27+00:00",
       "assigned_from": "dc73e4abe735791423bd67dfa1709424e44fd29c",
       "execution_kind": "independent-portrait-batch",
@@ -7320,7 +7356,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "186487e1dda93ee0f8f03580c06408e646b774e54dc533290aa8293fe4a85e58"
+      "profile_record_sha256": "186487e1dda93ee0f8f03580c06408e646b774e54dc533290aa8293fe4a85e58",
+      "dispatch_head": "76aaac33b269cc6265e7b466114758b645be219d",
+      "saved_at": "2026-12-14T23:11:36+00:00",
+      "original": {
+        "path": "production/portraits/originals/eldaah.png",
+        "sha256": "0b74190a0cdd360ee70e8e98753cac17f6e8cb2680c9f3cf4cfadec977c90845",
+        "bytes": 3668852
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/eldaah-d8b5ed1913e2e049961a49ab125523b0.json",
+        "sha256": "59d52e64fa964c7e8d964ca2cfd8c18ca392632713d1352e8b6077d1c5d38687",
+        "bytes": 3078
+      }
     }
   },
   "retired_zero_call_assignments": {
