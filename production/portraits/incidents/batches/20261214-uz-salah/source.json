@@ -1,0 +1,63 @@
+{
+  "kind": "one-worker-first-portrait-batch",
+  "batch_id": "20261214-uz-salah",
+  "max_calls": 5,
+  "author": "bentlema",
+  "source_url": "https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7688875119",
+  "session": "ea01d611-d8fb-4331-b34f-c3de46300ebe",
+  "people": [
+    "uz-son-of-aram",
+    "hul",
+    "gether",
+    "mash",
+    "salah"
+  ],
+  "claimant_sha256": "cba4d49e851d37b1d12cbf80bf610f4fd497dc1f45a3d4eaad43f93f83b4de47",
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "bytes": 163041,
+    "sha256": "83529c32dc75f8f1567c19b525a05a5590b84ec1b985cd901e17b3f2056184ce"
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "implementation": [
+    {
+      "path": "scripts/jacob_trial.py",
+      "sha256": "cb38c9ca4aa729e01cc2c12ec347a43a63b83ea2905efce96fe30319e93fe946",
+      "bytes": 16429
+    },
+    {
+      "path": "scripts/bilhah_foreground.py",
+      "sha256": "bf4fc5ae3784a656fbeaf79e48f567b1cddb2f3030e03b9d961fa652b5e5e9ef",
+      "bytes": 13466
+    },
+    {
+      "path": "scripts/portrait_queue.py",
+      "sha256": "9ed4cad7d2f240d41e06bb427b14dede09a89a2f07f5c3e202626398923cae7c",
+      "bytes": 15729
+    },
+    {
+      "path": "scripts/queue.py",
+      "sha256": "9c5a51be7bdaf46f14de1276215ebf45cf2dca0c50bf9d3937893f89d6b3d030",
+      "bytes": 126478
+    },
+    {
+      "path": "scripts/portrait_batch.py",
+      "sha256": "12d978cd487bb7ee6c232fc669d6a7a488fad3adef2059f9e33b40e19d605f00",
+      "bytes": 2826
+    }
+  ],
+  "holds": {
+    "A": "held",
+    "B": "held",
+    "C": "paused",
+    "watchdog": "paused"
+  },
+  "observed_at": "2026-12-14T15:06:07.145030+00:00",
+  "expires_at": "2026-12-14T16:06:07.145030+00:00",
+  "service_limit_reached": false,
+  "provider_remaining_calls": "unknown"
+}

@@ -1,6 +1,6 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 14 at 07:45 MST against the [Lud save](https://github.com/bentlema/bible-visual-guide/commit/d45be7156781281c851c28b96540d0bd07a44e9e) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49312125224).
+Verified December 14 at 08:06 MST against the [Aram charge](https://github.com/bentlema/bible-visual-guide/commit/c7afe071722da9a48b976f1b8dd87f7bfc540fb8) and its [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49316409707).
 
 ## Current production and owner review
 
@@ -14,9 +14,11 @@ The ledger contains 83 saved attempts. Isaac’s historical spent attempt and Tu
 
 Sabtah’s [published charge](https://github.com/bentlema/bible-visual-guide/commit/05d2bf40ef85c0458e2c910c9f224aff56efc672) precedes a receiving-process failure during CI exchange. No native call was made. Its charge stays isolated. [Exact manual recovery packet](../production/portraits/incidents/batches/20261214-sabtah-dedan-son-of-raamah/manual-recovery.md).
 
+Aram son of Shem’s published charge is isolated. The receiver read an extra empty response during charge CI and exited before native generation. [Charge, exact prompt and manual recovery](../production/portraits/incidents/batches/20261214-aram-mash/manual-recovery.md). The corrected receiver emits exactly one JSON line per exchange.
+
 ## Next eligible work
 
-The live selector returned **aram-son-of-shem, uz-son-of-aram, hul, gether, mash**. Recheck live main before claiming.
+At the Aram charge, the live selector returned **uz-son-of-aram, hul, gether, mash, salah**. Recheck live main before claiming.
 
 ## Decisions and worker status
 
