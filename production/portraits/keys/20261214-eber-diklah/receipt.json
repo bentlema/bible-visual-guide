@@ -1,0 +1,254 @@
+{
+  "source_commit": "70ff75fbbc384dc2066b72750c7bc510b086f0ca",
+  "members": [
+    {
+      "person_id": "eber",
+      "reference": "Genesis 10:24",
+      "original": {
+        "path": "production/portraits/originals/eber.png",
+        "sha256": "8fd2be6211a1aaebf92e70df636a93d8c7f5f35ede7f20450f5a959c26168eb8",
+        "bytes": 3404363
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/eber-9852595c0b97e037c308d579b5cab7ed.json",
+        "sha256": "0b07c953dd94a7e69096c921314ebd64700d6cb6a67ef379f2c6527c0a62e9b8",
+        "bytes": 3089
+      },
+      "key": "../20261214-eber-sheleph/eber-key.png",
+      "key_sha256": "84f253359cecc988ba1786c8e9f378abcaf6751f52491492e7bae2c04e3cda24",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "peleg",
+      "reference": "Genesis 10:25",
+      "original": {
+        "path": "production/portraits/originals/peleg.png",
+        "sha256": "16b7b9d66f64821d9b9be085bb5e08d8356e9b291d7e2e9213b95d73a6168621",
+        "bytes": 3466761
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/peleg-2ee1004a0d2f4b57bdf80e97ca2b9a1d.json",
+        "sha256": "08f7763b33195672bb26e0b6afa833b629630097c842f8b6c2d698cbc8837626",
+        "bytes": 3071
+      },
+      "key": "../20261214-eber-sheleph/peleg-key.png",
+      "key_sha256": "6f29c507a18e7fd9f109bea815fad21d9d5a15a4a5edb9aee6ac917ca6fec6fd",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "joktan",
+      "reference": "Genesis 10:25",
+      "original": {
+        "path": "production/portraits/originals/joktan.png",
+        "sha256": "42c4beaf816d2944ea230eb9233cab78517404cf56815500216d7c2c76b4f384",
+        "bytes": 3362234
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/joktan-525d22e7af812d081516b88bdc44a800.json",
+        "sha256": "ae158dff7025b464fad122ec0a313f3a22e8a2f66e2ddc3eb8fd3b3c63a5cc4f",
+        "bytes": 3082
+      },
+      "key": "../20261214-eber-sheleph/joktan-key.png",
+      "key_sha256": "a8311dc02c1aa9231e65486012f707cf8a0902a4cbadf631df319a4a0ae4ae92",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "almodad",
+      "reference": "Genesis 10:26",
+      "original": {
+        "path": "production/portraits/originals/almodad.png",
+        "sha256": "7fbfce4960db8be36d9121becfefdfcb3deba4e967ef1129bf946a32bd403978",
+        "bytes": 3307251
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/almodad-d480e5dd8548c4c697ee8205bb0ad003.json",
+        "sha256": "15da8a2b252110f0723c36a8f040f2f2de22e1bfb549315eb3335af570590d03",
+        "bytes": 3084
+      },
+      "key": "../20261214-eber-sheleph/almodad-key.png",
+      "key_sha256": "25df4cc40e0b401f009cb5ebde00912a99f7e164a6263d5e430537e294f8ca0b",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "sheleph",
+      "reference": "Genesis 10:26",
+      "original": {
+        "path": "production/portraits/originals/sheleph.png",
+        "sha256": "d96380c43203efbb6c2d3b243a2c872dabe4537542ba702db7d946c4b9b0efbc",
+        "bytes": 3597821
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/sheleph-87a73cf310b53052125630acc4793f0e.json",
+        "sha256": "e5b0f8a3caa54d17e3ab1a8d3f566e04884e38c8d7bdf3f37a53f51b7ab4ac35",
+        "bytes": 3095
+      },
+      "key": "../20261214-eber-sheleph/sheleph-key.png",
+      "key_sha256": "043d93cec7864544709af709c361c0b8fa851942e743f8f9948366b380e9b4eb",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "hazarmaveth",
+      "reference": "Genesis 10:26",
+      "original": {
+        "path": "production/portraits/originals/hazarmaveth.png",
+        "sha256": "2f165d9b5c11dd9fcac11f4ac157e4152d9e3bb14335b91e071568bc154f9ebb",
+        "bytes": 3394754
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hazarmaveth-5e686cc293b702dfa9002f5128cacea0.json",
+        "sha256": "35dfa1112bdf62dbd602f14edb7b6abdf50fd58fdc489228c0d6b1be8db0eae3",
+        "bytes": 3112
+      },
+      "key": "hazarmaveth-key.png",
+      "key_sha256": "3fe0f4cac0869d1a18769e89ecf946bbee31958a5ac59d7f4c9b3dbb75453263",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "jerah",
+      "reference": "Genesis 10:26",
+      "original": {
+        "path": "production/portraits/originals/jerah.png",
+        "sha256": "4aca1388c445e1a47681560ab3a3e128639d34f31358f947e635db3165262d8c",
+        "bytes": 3413982
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jerah-70ec6183130e2e581f1d3cdee6e37238.json",
+        "sha256": "e34ab85595b77a3e143bf711a7e1dabb5eb3e7a2461cac629818e786d7c67b17",
+        "bytes": 3094
+      },
+      "key": "jerah-key.png",
+      "key_sha256": "64e0276d868d9c31f77a48ee14db2741497c5e8a54a1382b4e6fe1c34ac9361f",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "hadoram",
+      "reference": "Genesis 10:27",
+      "original": {
+        "path": "production/portraits/originals/hadoram.png",
+        "sha256": "90acc2db5bcda81d94539860068f3c997faf54bab66dffe724721ce1a10e8b02",
+        "bytes": 3453048
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hadoram-6dc26285711f107e3b3c75968f4bb780.json",
+        "sha256": "738a646af11e37fca7b162c3a002793f62c24a810ada6d5896c28229e97f5f23",
+        "bytes": 3090
+      },
+      "key": "hadoram-key.png",
+      "key_sha256": "48d0e70b02f950e8a1931ee1d748f7fd15e25fef85e725bb88252f7a4841d6a9",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "uzal",
+      "reference": "Genesis 10:27",
+      "original": {
+        "path": "production/portraits/originals/uzal.png",
+        "sha256": "da00e6f36bea6ad3c813771e129325a0a31f58456e25c72b5c3c35845bd16b5d",
+        "bytes": 3506925
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/uzal-dbbc82eb703d6e19a731cb0b9d028b58.json",
+        "sha256": "a49095f28e30dfb054ec0d9b1d43fcaf23eaa2e29415408c2231629e682b6727",
+        "bytes": 3124
+      },
+      "key": "uzal-key.png",
+      "key_sha256": "ef461c6170ddf2ac9761c0752ef8b1172f9388a61379630686e4f4f7362c5e5a",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "diklah",
+      "reference": "Genesis 10:27",
+      "original": {
+        "path": "production/portraits/originals/diklah.png",
+        "sha256": "d6138ed8544523b02fcc9180609a6a0b7aae949afd2f1e68b627cc607b148066",
+        "bytes": 3342777
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/diklah-5d204ef2062b68ab716ef09cef1d5bab.json",
+        "sha256": "a06ae6f4881a50b15dd7385f2a1abe7fe79ab2aa3b8a689f644d58b6fa025d5f",
+        "bytes": 3077
+      },
+      "key": "diklah-key.png",
+      "key_sha256": "5886634f0582efae614448c56bcda38b07b072228b0af12780aa0425092c3230",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      5490,
+      3136
+    ],
+    "sha256": "5396cc40d2f8ef90dd0006bc2e133be8086d79454d201ebe70e0d7a88b8bfcc8",
+    "bytes": 11933813
+  }
+}

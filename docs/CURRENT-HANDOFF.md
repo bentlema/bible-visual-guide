@@ -1,6 +1,6 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 14 at 09:48 MST against the [Sheleph save](https://github.com/bentlema/bible-visual-guide/commit/72e23bb007d62c5f0fdb88f0867b246a353ffbab) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49338792779).
+Verified December 14 at 10:49 MST against the [Diklah save](https://github.com/bentlema/bible-visual-guide/commit/70ff75fbbc384dc2066b72750c7bc510b086f0ca) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49351697491).
 
 ## Current production and owner review
 
@@ -8,9 +8,9 @@ Mark approved the 33 exact v1 likenesses shown in the four pinned indices at 05:
 
 Mark approved 17 further exact v1 likenesses on December 14. Recorded coverage is **102 of 387**. [Heth through Lud, five](../production/portraits/keys/20261214-heth-lud/owner-decisions.json) · [Uz through Salah, five](../production/portraits/keys/20261214-uz-salah/owner-decisions.json) · [Seba through Sidon, seven](../production/portraits/keys/20261214-seba-sidon/owner-decisions.json). Fingerprints verified against 2df889bbad8dc24aa2fc99682fe0af83cdb6506f.
 
-Five saved v1 originals await Mark’s likeness review: Eber, Peleg, Joktan, Almodad and Sheleph. [Individual keys, comparison and receipts](../production/portraits/keys/20261214-eber-sheleph/README.md).
+Ten exact v1 originals await Mark’s likeness review. Eber, Peleg, Joktan, Almodad and Sheleph are joined by Hazarmaveth, Jerah, Hadoram, Uzal and Diklah. Each new original has its own published charge, SHA-256 and saved receipt. [Ten-person comparison and full-resolution individual keys](../production/portraits/keys/20261214-eber-diklah/README.md) · [Exact fingerprints](../production/portraits/keys/20261214-eber-diklah/receipt.json).
 
-The ledger contains 93 saved attempts. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
+The ledger contains 98 saved attempts. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
 
 Sabtah’s [published charge](https://github.com/bentlema/bible-visual-guide/commit/05d2bf40ef85c0458e2c910c9f224aff56efc672) precedes a receiving-process failure during CI exchange. No native call was made. Its charge stays isolated. [Exact manual recovery packet](../production/portraits/incidents/batches/20261214-sabtah-dedan-son-of-raamah/manual-recovery.md).
 
@@ -18,7 +18,7 @@ Aram son of Shem’s published charge is isolated. The receiver read an extra em
 
 ## Next eligible work
 
-At the Sheleph save, the live selector returned **hazarmaveth, jerah, hadoram, uzal, diklah**. Recheck live main before claiming.
+At the Diklah save, the live selector returned **obal, abimael, sheba-son-of-joktan, ophir, havilah-son-of-joktan**. Recheck live main before claiming.
 
 ## Decisions and worker status
 
