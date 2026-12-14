@@ -12,15 +12,17 @@ Mark approved all 24 pending v1 likenesses in the three linked groups on Decembe
 
 ## Current foreground production
 
-Verified December 14 at 12:09 MST against [the final save](https://github.com/bentlema/bible-visual-guide/commit/5be944c377d253f1e2d5a763d1c256020ce85cc6). Three directly addressed foreground workers each delivered three v1 originals in three rounds. All nine dispatches have exact originals, receipts and separately verified recovery refs. All three rounds completed on the first call for each person. The ledger now contains 126 saved attempts. These nine await Mark’s likeness decisions. [Full-resolution keys and comparison](../production/portraits/keys/20261214-shemeber-moab/README.md) · [Exact originals and receipts](../production/portraits/keys/20261214-shemeber-moab/receipt.json).
+Verified December 14 at 13:11 MST on [main](https://github.com/bentlema/bible-visual-guide/commit/a84bba0a3ea3a8505b960149bba3e9e8579064b4). Three directly addressed workers saved 9 of 9 dispatches with dispatch-specific recovery checkpoints. All three calls overlapped in each round, by 7.1, 5.2 and 11.3 seconds respectively. No interruptions or repeat calls. The ledger contains 135 saved attempts.
 
-- Shemeber, the king of Bela, and the escapee to Abram · [charge](https://github.com/bentlema/bible-visual-guide/commit/49f99aff43925ee52f12237c8327faa8062ec77e) · [save](https://github.com/bentlema/bible-visual-guide/commit/e9631f5915e07185384cbf7a6b1cda70e421b767)
-- Mamre, Eshcol, and Aner · [charge](https://github.com/bentlema/bible-visual-guide/commit/8570b874c685dff35fab43fd827dc098811d4bf1) · [save](https://github.com/bentlema/bible-visual-guide/commit/34d9f27004410eee1ba91e5687f8b179bf380688)
-- Eliezer, Abraham’s young cook, and Moab · [charge](https://github.com/bentlema/bible-visual-guide/commit/feeac06879091ba1672a8a818e1503076e4eafb2) · [save](https://github.com/bentlema/bible-visual-guide/commit/5be944c377d253f1e2d5a763d1c256020ce85cc6)
+The [new full-resolution keys and comparison](../production/portraits/keys/20261214-benammi-kemuel/README.md) and [exact fingerprints](../production/portraits/keys/20261214-benammi-kemuel/receipt.json) cover benammi, sarahs-mother, abrahams-mother, abimelechs-wife, ishmaels-wife, phichol-abraham, huz, buz, kemuel. These and the [nine Shemeber through Moab](../production/portraits/keys/20261214-shemeber-moab/README.md) await Mark's decisions (18 total). Approved coverage remains 131 of 387.
 
-The throughput script verified **93 original versions across 92 people in the last 24 hours**, 53 in six hours, 18 in one hour and 79 since Boise midnight. The 24-hour total is 7 below 100 and 207 below 300.
+- benammi, sarahs-mother, abrahams-mother · [charge](https://github.com/bentlema/bible-visual-guide/commit/5d147c5901dae065b854c52d4cbb905833793c04) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/941c30e516b1d0477a51f86e7b00da49c852c0ba)
+- abimelechs-wife, ishmaels-wife, phichol-abraham · [charge](https://github.com/bentlema/bible-visual-guide/commit/3356a2b8f24243d4c1ed76ec0fb9f005d10bca84) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/1842525e56fdb09ed78bee6cd469f809b1d635b6)
+- huz, buz, kemuel · [charge](https://github.com/bentlema/bible-visual-guide/commit/2a24ffa760b1555bb0198cd4855b42bac4b1ec4c) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/a84bba0a3ea3a8505b960149bba3e9e8579064b4)
 
-The current occurrence `3ad1a30e-7050-8322-81a8-4392f3ee00fa` was in progress at takeover. The latest completed result matched `a501ad9b-ebb8-832b-b69d-1c50ca51b181` and reported yielding to the independent trial writer. The later 19 trial originals and 24 owner decisions are on main. 000003 remains active hourly.
+The throughput script verified 102 original versions across 101 people in the past 24 hours, 56 in six hours, 9 in one hour and 88 since Boise midnight. The 24-hour total is 2 above 100 and 198 below 300.
+
+Occurrence 0057ee9c-2a48-832f-b7b5-b98547025f5a was in progress at takeover. The preceding completed result matches 3ad1a30e-7050-8322-81a8-4392f3ee00fa and its nine published receipts through Moab. The hourly Coordinator remains active.
 
 ## Earlier worker trials
 
@@ -33,7 +35,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates at this save are **benammi, sarahs-mother, abrahams-mother, abimelechs-wife, ishmaels-wife, phichol-abraham, huz, buz, kemuel**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates at this save are **aram-son-of-kemuel, chesed, hazo, pildash, jidlaph, bethuel, reumah, tebah, gaham**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
