@@ -3278,7 +3278,7 @@
       "dispatch": "b9bc18a44fcf330e23ef01a5afd246d4",
       "worker": "foreground",
       "session": "d9f4aeab-231d-481c-86f6-ee3ea2c03090",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T12:13:12+00:00",
       "assigned_from": "5f10e46f61cd8ef6270a07be0118173eafa7265b",
       "execution_kind": "independent-portrait-batch",
@@ -3297,7 +3297,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "8da665b574bcc00b43b64121b4d2dc769e7baebf86d5020387a0ff6ff0687e70"
+      "profile_record_sha256": "8da665b574bcc00b43b64121b4d2dc769e7baebf86d5020387a0ff6ff0687e70",
+      "dispatch_head": "b046e037ce9bbba75989ba6bf5c401b177360d32",
+      "saved_at": "2026-12-14T12:17:10+00:00",
+      "original": {
+        "path": "production/portraits/originals/havilah-son-of-cush.png",
+        "sha256": "ec332deca761a251958c86f019f8b4ca207a0c2dc7c73eea2ded102d108759ab",
+        "bytes": 3689262
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/havilah-son-of-cush-315b981d65ced018de92e51825195c05.json",
+        "sha256": "874c124216a8dfe0ffcde36fe7fb0ab0421a1b9f3939317255d4d0eca86e3d50",
+        "bytes": 3166
+      }
     }
   },
   "retired_zero_call_assignments": {

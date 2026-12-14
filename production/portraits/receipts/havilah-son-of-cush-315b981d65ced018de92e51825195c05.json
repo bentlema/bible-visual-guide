@@ -1,0 +1,49 @@
+{
+  "person_id": "havilah-son-of-cush",
+  "id": "43fa97e23d657ecb7625e01fa0c7533a",
+  "attempt": "315b981d65ced018de92e51825195c05",
+  "dispatch": "b9bc18a44fcf330e23ef01a5afd246d4",
+  "worker": "foreground",
+  "session": "d9f4aeab-231d-481c-86f6-ee3ea2c03090",
+  "state": "saved",
+  "authorized_at": "2026-12-14T12:13:12+00:00",
+  "assigned_from": "5f10e46f61cd8ef6270a07be0118173eafa7265b",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-cush-havilah-son-of-cush/admission.json",
+    "sha256": "c778afbe4bcc177d0613b292e2bfe3c729bc816c01406927733e4d81aa764995",
+    "bytes": 454
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/havilah-son-of-cush-v1.txt",
+    "bytes": 1253,
+    "sha256": "6818296808bee424d4724e165eb44f1dc5dab7b7ac73b7b3b80052cca2be08bb"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "8da665b574bcc00b43b64121b4d2dc769e7baebf86d5020387a0ff6ff0687e70",
+  "dispatch_head": "b046e037ce9bbba75989ba6bf5c401b177360d32",
+  "saved_at": "2026-12-14T12:17:10+00:00",
+  "original": {
+    "path": "production/portraits/originals/havilah-son-of-cush.png",
+    "sha256": "ec332deca761a251958c86f019f8b4ca207a0c2dc7c73eea2ded102d108759ab",
+    "bytes": 3689262
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Havilah. Identity in Genesis 10:7: Son of Cush. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad cheek plane, rounded jaw corners. Eyes: deep-set dark brown eyes beneath straight brows. Nose: angular bridge, broad rounded base. Hair: dense dark coils, rounded hairline. Complexion: light olive, warm undertones. Build: slight frame, straight shoulders. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a slight lift at the outer corner of each eye. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b046e037ce9bbba75989ba6bf5c401b177360d32#dispatch-b9bc18a44fcf330e23ef01a5afd246d4",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T12:16:42.132Z",
+  "returned_at": "2026-12-14T12:16:57.331Z"
+}
