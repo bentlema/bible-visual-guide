@@ -4,11 +4,21 @@
 
 <!-- issue18-runtime -->
 
-## December 13 · Jacob household trial in the foreground Coordinator
-At 19:03 Boise, implementation from [PR #25](https://github.com/bentlema/bible-visual-guide/pull/25) is on main at `112a2724cc3e03dd0f37737446e405c9084c906f`. [Independent production and receiving-source review](https://github.com/bentlema/bible-visual-guide/pull/25#pullrequestreview-6323779563) and [PR validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49195376843) passed. The 373-person manifest validates. The ledger before trial has 34 saved, one spent and Tubalcain dispatched. Zilpah, Reuben and Simeon have no prior assignments. Bilhah is complete.
+## December 13 · Three Jacob household portraits saved; individual owner decisions pending
 
-Only the still-running claimant identified in [the observation](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7685077293) may use [this admission](../production/portraits/incidents/jacob-trial-admission.json) before its expiry, after exact push CI. It will charge and save each first attempt before advancing. Consult the live ledger and receipts for intermediate results. A later Coordinator occurrence must reconcile the active claimant before taking action. Never adopt or repeat its dispatch. Coordinator 000003 remains hourly. A/B are held, C and Watchdog are paused and the narrative queue is disabled. Individual likeness decisions belong to Mark after the originals are reviewed.
+Verified at 19:24 Boise against main `cf7f347ad3d0476551927aa3ac1b1324f38ad6a1`. [Full-resolution comparison and individual labeled keys](../production/portraits/keys/jacob-household-trial/README.md) · [Independent visual findings](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7685470063) · [Final save CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49197865721).
 
+One uninterrupted foreground worker completed the [independently reviewed implementation and admission](https://github.com/bentlema/bible-visual-guide/pull/25#pullrequestreview-6323779563). It made three first-attempt native calls, published three exact original PNGs and receipts, and waited for each save's push validation before advancing. No retries. First charge at 02:06:07 UTC to final save CI at 02:23:41 UTC on December 14 took 17m34s. Native submission-to-return totaled 60.6s. The remaining elapsed time includes publication, validation and orchestration. Provider credit usage and numerical remaining capacity were unavailable. The single-use admission is consumed.
+
+| Candidate | Charge CI | Save CI | Independent visual disposition |
+| --- | --- | --- | --- |
+| Zilpah | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49196109438) | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49196508249) | Recommended for Mark's likeness review. |
+| Reuben | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49196783253) | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49197171815) | Recommended for Mark's likeness review. |
+| Simeon | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49197502380) | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49197865721) | Compare his face with Reuben's. His cleft chin and narrower eyes distinguish him, but the nose, cheek dimples and jawline are similar. Mark decides whether the likenesses are distinct enough. |
+
+All three likenesses await Mark; no correction was authorized. All 36 earlier assignment rows matched the pre-trial ledger, including Bilhah's saved original and Tubalcain's unresolved charged dispatch. New total: 37 saved, one spent, one dispatched, and 334 of 373 manifest identities without an assignment. Each comparison and individual key preserves the native portrait pixels. See the [size, digest and source receipt](../production/portraits/keys/jacob-household-trial/receipt.json).
+
+**Coordinator next action.** Continue hourly. Record Mark's individual decisions when available. The one-worker trial establishes per-image charge/save behavior only. For the proposed two-worker × five trial, resolve the separate slot binding and concurrency checks with engineering and independent review before allocating new work. A/B are still held and C and Watchdog 000008 are paused. Narrative production remains disabled. Keep Tubalcain recover-only and preserve every existing charge. No other batch was admitted by this run.
 
 ## December 13 · Bilhah accepted and imported
 
