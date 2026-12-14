@@ -1648,6 +1648,33 @@
         "sha256": "e168aa13299c8a6119cf96eca39b65d6335166bb377b6dc933f0e8be066c04b7",
         "bytes": 3009
       }
+    },
+    "simeon": {
+      "id": "600930b5dbb3ef48fea0f546b44dca0a",
+      "attempt": "b1fcf898d9a6ea33b39e7d2e1c5e7655",
+      "dispatch": "01a98cd7d4d699fde15f4afa34f4d97e",
+      "worker": "foreground",
+      "session": "a54daea1-710c-4855-b77a-15ae7d08ebf8",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T02:18:16+00:00",
+      "assigned_from": "997874d6ffca707b8dff855dcd3a9e5ee8c5e162",
+      "execution_kind": "jacob-household-trial",
+      "admission": {
+        "path": "production/portraits/incidents/jacob-trial-admission.json",
+        "sha256": "f4a209582d3841275cdc7c1842597d1eef43fdb3cbb5f078c463a41bb6938c1a",
+        "bytes": 414
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/simeon-v1.txt",
+        "bytes": 1265,
+        "sha256": "b02bb1288787366cc1734b11f8bdf291abbeefd6857b4f2332962c1779c06010"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "48c51c37c9dc16cb3a12fb56bb27419ccdbaa8aa23dc8d7e949dd425a7969388"
     }
   },
   "retired_zero_call_assignments": {
