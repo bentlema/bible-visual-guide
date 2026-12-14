@@ -1,0 +1,15 @@
+{
+  "sha256": "cbc00cd7c6fcc5409f0ea21a04de2ef2bee9ff4588eb4880c15b3bfb42459b52",
+  "blob": "4e02890e3fbead51eea650f8bc757a1ef2d1d6b5",
+  "bytes": 3472911,
+  "person": "sheba-son-of-joktan",
+  "execution": "/root/portrait_one",
+  "charge": "17bd274f5ceec700367fbc33f436960a73fcd7ce",
+  "dispatch": "59be2a0b1ef8068dd04221375abca79d",
+  "outcome": "original-returned",
+  "submitted_at": "2026-12-14T17:59:22.354Z",
+  "returned_at": "2026-12-14T17:59:40.716Z",
+  "provider_usage": "unavailable",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/17bd274f5ceec700367fbc33f436960a73fcd7ce#dispatch-59be2a0b1ef8068dd04221375abca79d",
+  "recovery": "recovery/portrait-59be2a0b1ef8068dd04221375abca79d"
+}
