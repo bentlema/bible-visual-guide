@@ -4367,7 +4367,7 @@
       "dispatch": "1e879537b3e16a9b10331c3bd1198e53",
       "worker": "foreground",
       "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T17:22:38+00:00",
       "assigned_from": "d2bbc0f4565c04f1149e21e0922881d1d8609342",
       "execution_kind": "independent-portrait-batch",
@@ -4386,7 +4386,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "9d83527b9e1298c406cd5275f78a61b6908a64bc3d6f15e091558788527be2c3"
+      "profile_record_sha256": "9d83527b9e1298c406cd5275f78a61b6908a64bc3d6f15e091558788527be2c3",
+      "dispatch_head": "7994eeb2c0f8c084c8c769c1a69345ae80f8503e",
+      "saved_at": "2026-12-14T17:27:16+00:00",
+      "original": {
+        "path": "production/portraits/originals/hadoram.png",
+        "sha256": "90acc2db5bcda81d94539860068f3c997faf54bab66dffe724721ce1a10e8b02",
+        "bytes": 3453048
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hadoram-6dc26285711f107e3b3c75968f4bb780.json",
+        "sha256": "738a646af11e37fca7b162c3a002793f62c24a810ada6d5896c28229e97f5f23",
+        "bytes": 3090
+      }
     }
   },
   "retired_zero_call_assignments": {
