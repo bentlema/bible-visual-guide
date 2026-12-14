@@ -2191,6 +2191,33 @@
         "sha256": "8d96204eb118e0e50d27a68c60c9e913b7b79872ce158ad46f8713edba195b9c",
         "bytes": 3421
       }
+    },
+    "naamah": {
+      "id": "057b02fdbf70a610083a69da2de578dd",
+      "attempt": "1168d082e893fa4f76cd26665c7ef00c",
+      "dispatch": "7cd986918b481758c971c21729351fe9",
+      "worker": "foreground",
+      "session": "f24874cc-5f49-47b3-af6e-5e6aeabf4665",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T08:02:10+00:00",
+      "assigned_from": "8f0b8c4a48eede6edec593782212b9f3b586a1c6",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-naamah-enoch/admission.json",
+        "sha256": "1dac528df36f4882d2f37446dc1b6f5fee050884883946afc7764793f0519404",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/naamah-v1.txt",
+        "bytes": 1227,
+        "sha256": "90c1ad522df9049ca6a0eee32b6b296bcacc4054d25062a34cd7e7ae103a7a2e"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "1f5f61bb666b76e6d10d62b48989bf568f5f43665c841d3e8a5c9fe25abaeadf"
     }
   },
   "retired_zero_call_assignments": {
