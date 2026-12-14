@@ -3710,7 +3710,7 @@
       "dispatch": "f832841ba2307fd5690c404fcc455bc1",
       "worker": "foreground",
       "session": "298ff8ee-3960-42ef-bb3c-355dcfffaa85",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T14:29:28+00:00",
       "assigned_from": "fcdda316efbe49a0d3f2cde4b22cb1b5b0e624b2",
       "execution_kind": "independent-portrait-batch",
@@ -3729,7 +3729,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "e6be68922aa8b9ae3502b46e63c5f908f80d21875a1056c2a54da37db93f6de8"
+      "profile_record_sha256": "e6be68922aa8b9ae3502b46e63c5f908f80d21875a1056c2a54da37db93f6de8",
+      "dispatch_head": "aa6dc1067ddb3d52981c1d922bae31fb81e946d0",
+      "saved_at": "2026-12-14T14:33:32+00:00",
+      "original": {
+        "path": "production/portraits/originals/arphaxad.png",
+        "sha256": "8019837db06b170c8478497fb158d79cecf29caa46de31d6174c09b4a4dca6bb",
+        "bytes": 3362742
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/arphaxad-62f2dba4e352caf96bab917f5381bdb3.json",
+        "sha256": "eef429522214854f93f2b97c4a281aaf8ad16ab5d205629271c94750a725bb49",
+        "bytes": 3109
+      }
     }
   },
   "retired_zero_call_assignments": {

@@ -1,0 +1,49 @@
+{
+  "person_id": "arphaxad",
+  "id": "ec08ca130c284b143c4bd655542567c4",
+  "attempt": "62f2dba4e352caf96bab917f5381bdb3",
+  "dispatch": "f832841ba2307fd5690c404fcc455bc1",
+  "worker": "foreground",
+  "session": "298ff8ee-3960-42ef-bb3c-355dcfffaa85",
+  "state": "saved",
+  "authorized_at": "2026-12-14T14:29:28+00:00",
+  "assigned_from": "fcdda316efbe49a0d3f2cde4b22cb1b5b0e624b2",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-heth-lud/admission.json",
+    "sha256": "315477b676bf136614dd409943e720a719c739097e7588daf52b94e375f828d9",
+    "bytes": 422
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/arphaxad-v1.txt",
+    "bytes": 1253,
+    "sha256": "e73ae2828e9349d8c1cc7e3e215a4b4dc185fe905f090719c99dac5f1657e410"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "e6be68922aa8b9ae3502b46e63c5f908f80d21875a1056c2a54da37db93f6de8",
+  "dispatch_head": "aa6dc1067ddb3d52981c1d922bae31fb81e946d0",
+  "saved_at": "2026-12-14T14:33:32+00:00",
+  "original": {
+    "path": "production/portraits/originals/arphaxad.png",
+    "sha256": "8019837db06b170c8478497fb158d79cecf29caa46de31d6174c09b4a4dca6bb",
+    "bytes": 3362742
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Arphaxad. Identity in Genesis 10:22: Son of Shem. Physical details below are proposed artistic choices unless the passage states them. Adult parental generation; quoted ages fix chronology. Do not scale ancient lifespans into a modern age. Face: angular cheekbones, short jaw. Eyes: deep-set dark brown eyes beneath straight brows. Nose: short nose with a softly upturned tip. Hair: dark loose waves, low hairline. Complexion: warm deep brown. Build: compact torso, broad shoulders. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a rounded outer ear with a small attached lobe. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/aa6dc1067ddb3d52981c1d922bae31fb81e946d0#dispatch-f832841ba2307fd5690c404fcc455bc1",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T14:32:57Z",
+  "returned_at": "2026-12-14T14:33:16Z"
+}
