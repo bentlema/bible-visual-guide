@@ -1,0 +1,49 @@
+{
+  "person_id": "sidon",
+  "id": "a33e36dec1826ccdd0df7dec7034e477",
+  "attempt": "f4d1b4b23acc885ec7437a0133d08520",
+  "dispatch": "0b91db08c655c3eccf07620d2fe5aee4",
+  "worker": "foreground",
+  "session": "f14068f1-684d-4f5e-9391-ee20a2132dff",
+  "state": "saved",
+  "authorized_at": "2026-12-14T13:44:43+00:00",
+  "assigned_from": "4794699c6716a8d83a784bb79989a0985613007f",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-raamah-sidon/admission.json",
+    "sha256": "07193c1722cfb6d48c91485780f5d80bd27ed4816170af0784fc971eb82190c7",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/sidon-v1.txt",
+    "bytes": 1240,
+    "sha256": "3410702d8e4988c50d59ea28c0c68034456fad86f74d2200a0984190e4e2215b"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "d6640dc95d57d073b5157cd6de3b9b10f76307d52b631646ae28edaf81f03e90",
+  "dispatch_head": "e34b50111d159c5e4c31f9d5532567530fd872c9",
+  "saved_at": "2026-12-14T13:48:59+00:00",
+  "original": {
+    "path": "production/portraits/originals/sidon.png",
+    "sha256": "9e8c91451dd8e192a944a1395ccfd4823a8d399c5062f4f75c6977482adf1523",
+    "bytes": 3496054
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Sidon. Identity in Genesis 10:15: Son of Canaan. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: deep-set dark brown eyes beneath straight brows. Nose: gently convex bridge, narrow tip. Hair: chestnut waves, distinct widow’s peak. Complexion: umber with a neutral undertone. Build: tall, sloping shoulders. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/e34b50111d159c5e4c31f9d5532567530fd872c9#dispatch-0b91db08c655c3eccf07620d2fe5aee4",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T13:48:19Z",
+  "returned_at": "2026-12-14T13:48:40Z"
+}

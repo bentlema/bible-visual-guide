@@ -3530,7 +3530,7 @@
       "dispatch": "0b91db08c655c3eccf07620d2fe5aee4",
       "worker": "foreground",
       "session": "f14068f1-684d-4f5e-9391-ee20a2132dff",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T13:44:43+00:00",
       "assigned_from": "4794699c6716a8d83a784bb79989a0985613007f",
       "execution_kind": "independent-portrait-batch",
@@ -3549,7 +3549,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "d6640dc95d57d073b5157cd6de3b9b10f76307d52b631646ae28edaf81f03e90"
+      "profile_record_sha256": "d6640dc95d57d073b5157cd6de3b9b10f76307d52b631646ae28edaf81f03e90",
+      "dispatch_head": "e34b50111d159c5e4c31f9d5532567530fd872c9",
+      "saved_at": "2026-12-14T13:48:59+00:00",
+      "original": {
+        "path": "production/portraits/originals/sidon.png",
+        "sha256": "9e8c91451dd8e192a944a1395ccfd4823a8d399c5062f4f75c6977482adf1523",
+        "bytes": 3496054
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/sidon-f4d1b4b23acc885ec7437a0133d08520.json",
+        "sha256": "67c7ca0120c4d78f50fab7c0bef9735a9173139ff8394783caa50ea8f0af24b7",
+        "bytes": 3091
+      }
     }
   },
   "retired_zero_call_assignments": {
