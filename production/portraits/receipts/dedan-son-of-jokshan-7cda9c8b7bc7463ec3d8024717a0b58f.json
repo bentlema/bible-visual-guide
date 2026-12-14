@@ -1,0 +1,49 @@
+{
+  "person_id": "dedan-son-of-jokshan",
+  "id": "e83516714cb77efd7973f61a300b2f53",
+  "attempt": "7cda9c8b7bc7463ec3d8024717a0b58f",
+  "dispatch": "cd2e5c4d9c5e2ea98172a35500d45996",
+  "worker": "foreground",
+  "session": "6bbee6f198cc4c51a9310b4945c60f60",
+  "state": "saved",
+  "authorized_at": "2026-12-14T23:06:51+00:00",
+  "assigned_from": "7902a382bb1842d2ba11b0beda54652b19899f9d",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-ishbak-eldaah-a/admission.json",
+    "sha256": "d4aa9ff5c86690d70523ba3c2bb9f9b8fa1ea073e9fdf71ba3ea20335d7c7b1b",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/dedan-son-of-jokshan-v1.txt",
+    "bytes": 1225,
+    "sha256": "6d2a4ddeb027ca19cf5137fc1fc52ebf68705c24199c74992a97482da20676c4"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "8ac9d9ea5b6501d7a882eded23624ed2a8595a82e3677305875dd0a66d8924a6",
+  "dispatch_head": "970325595f4e320dcb4c46d7a7fc905dc4d98e53",
+  "saved_at": "2026-12-14T23:08:44+00:00",
+  "original": {
+    "path": "production/portraits/originals/dedan-son-of-jokshan.png",
+    "sha256": "88ca04478b6d5e637c0333bf7f034cef258910c22846740649c939d13b1301ab",
+    "bytes": 3505590
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Dedan. Identity in Genesis 25:3: Son of Jokshan. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: angular cheekbones, short jaw. Eyes: hooded brown eyes, level brows. Nose: gently convex bridge, narrow tip. Hair: dense dark coils, rounded hairline. Complexion: deep brown with red undertones. Build: broad torso, short neck. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/970325595f4e320dcb4c46d7a7fc905dc4d98e53#dispatch-cd2e5c4d9c5e2ea98172a35500d45996",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T23:07:39.641Z",
+  "returned_at": "2026-12-14T23:07:55.978Z"
+}

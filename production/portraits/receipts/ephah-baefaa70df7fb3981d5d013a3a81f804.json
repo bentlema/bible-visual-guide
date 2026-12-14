@@ -1,0 +1,49 @@
+{
+  "person_id": "ephah",
+  "id": "e73d8d6182449089cf26ba06890490c2",
+  "attempt": "baefaa70df7fb3981d5d013a3a81f804",
+  "dispatch": "6709f27738b638c511d08fe29b9031b6",
+  "worker": "foreground",
+  "session": "9caf4cada6364ee5abc0acf298c56679",
+  "state": "saved",
+  "authorized_at": "2026-12-14T23:06:51+00:00",
+  "assigned_from": "7902a382bb1842d2ba11b0beda54652b19899f9d",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-ishbak-eldaah-b/admission.json",
+    "sha256": "76a35a2e5753b1f3ccea7ac69840c01f15983a8ceafde5ad80c7d3b090352ebd",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/ephah-v1.txt",
+    "bytes": 1256,
+    "sha256": "942d6603a2166f1dae00d390b21a40ece764b2a543478147b98c650472575dda"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "caa1c682332060a05748a16a2e862a2b512d1834110c6edfdde79fbb23999b4f",
+  "dispatch_head": "970325595f4e320dcb4c46d7a7fc905dc4d98e53",
+  "saved_at": "2026-12-14T23:08:44+00:00",
+  "original": {
+    "path": "production/portraits/originals/ephah.png",
+    "sha256": "7fd27c411219b376f68c1bc552c9eb5178e06a90bd361d2ac43b9f2d932e8407",
+    "bytes": 3439438
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Ephah. Identity in Genesis 25:4: Son of Midian. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: narrow face, pronounced chin. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: short nose with a softly upturned tip. Hair: dense dark coils, rounded hairline. Complexion: medium brown with copper undertones. Build: sturdy frame, thick neck. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a short upper lip with a pronounced central bow. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/970325595f4e320dcb4c46d7a7fc905dc4d98e53#dispatch-6709f27738b638c511d08fe29b9031b6",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T23:07:45.981Z",
+  "returned_at": "2026-12-14T23:08:07.521Z"
+}
