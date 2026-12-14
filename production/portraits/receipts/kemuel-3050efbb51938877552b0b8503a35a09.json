@@ -1,0 +1,49 @@
+{
+  "person_id": "kemuel",
+  "id": "35236ea98a9877746bacb2c19d61b3fe",
+  "attempt": "3050efbb51938877552b0b8503a35a09",
+  "dispatch": "727ba228414276a38889c485aaad703c",
+  "worker": "foreground",
+  "session": "8ebf17caf8fa43fa922de7bdb5340161",
+  "state": "saved",
+  "authorized_at": "2026-12-14T20:09:28+00:00",
+  "assigned_from": "1842525e56fdb09ed78bee6cd469f809b1d635b6",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-benammi-kemuel-c/admission.json",
+    "sha256": "14acdfee6f1330148c09a7930bdccd25dd94487ece5bd03da1639061c9c9103e",
+    "bytes": 438
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/kemuel-v1.txt",
+    "bytes": 1257,
+    "sha256": "f0cf5fbd9ea6806afb062b38682341c89ac118d9bf18a958d8f25e45b085dccc"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "a609ec5b6133cf3a192085acd85ffbef226bc5d6e83391135f7e55253390a126",
+  "dispatch_head": "2a24ffa760b1555bb0198cd4855b42bac4b1ec4c",
+  "saved_at": "2026-12-14T20:11:19+00:00",
+  "original": {
+    "path": "production/portraits/originals/kemuel.png",
+    "sha256": "f498f157f2a295426fa7fc4b0d18fe8e6e7d4a24ed9938678100d227af078d1f",
+    "bytes": 3497153
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Kemuel. Identity in Genesis 22:21: Son of Nahor and Milcah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: high forehead, long straight jaw. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: low bridge, broad nostrils. Hair: deep brown straight hair, angled hairline. Complexion: medium brown with copper undertones. Build: long-limbed, narrow frame. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2a24ffa760b1555bb0198cd4855b42bac4b1ec4c#dispatch-727ba228414276a38889c485aaad703c",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T20:10:25.767Z",
+  "returned_at": "2026-12-14T20:10:48.825Z"
+}
