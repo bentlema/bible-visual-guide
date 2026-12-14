@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-methuselah-magog/source.json",
+    "sha256": "f2564d2f9d005b5dfde45631a35bd7bef8e30862b79944b400d2ae15663be30f",
+    "bytes": 1920
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-methuselah-magog/review.json",
+    "sha256": "64aa228feaaae6cdf7155362171441e0b8c84e91e756459709acfa59035823ff",
+    "bytes": 511
+  }
+}
