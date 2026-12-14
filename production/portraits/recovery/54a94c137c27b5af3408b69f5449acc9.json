@@ -1,0 +1,15 @@
+{
+  "sha256": "2fdf21fd692ea00842218025ca86f771d3fe022192939f8ac07388543746cafb",
+  "blob": "8679ed999b60e1547c6c0558546a2eeaedc9e42f",
+  "bytes": 3141980,
+  "person": "ishmaels-wife",
+  "execution": "/root/worker_b",
+  "charge": "3356a2b8f24243d4c1ed76ec0fb9f005d10bca84",
+  "dispatch": "54a94c137c27b5af3408b69f5449acc9",
+  "outcome": "original-returned",
+  "submitted_at": "2026-12-14T20:07:59.722Z",
+  "returned_at": "2026-12-14T20:08:18.291Z",
+  "provider_usage": "unavailable",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/3356a2b8f24243d4c1ed76ec0fb9f005d10bca84#dispatch-54a94c137c27b5af3408b69f5449acc9",
+  "recovery": "recovery/portrait-54a94c137c27b5af3408b69f5449acc9"
+}
