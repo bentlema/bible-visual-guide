@@ -1,0 +1,15 @@
+{
+  "person": "phichol-abraham",
+  "execution": "/root/worker_c",
+  "dispatch": "948a33d4e61f29f51464092fb28f55e1",
+  "charge": "3356a2b8f24243d4c1ed76ec0fb9f005d10bca84",
+  "sha256": "60ccccb5748976744e3817b50f897bd64da7caea2c027e3654e4b72713b5e3a9",
+  "blob": "fc982643cff7d3e94cd9ccf1adafc1e87b4e2f0c",
+  "bytes": 3508177,
+  "submitted_at": "2026-12-14T20:08:06.013Z",
+  "returned_at": "2026-12-14T20:08:22.757Z",
+  "outcome": "original-returned",
+  "provider_usage": "unavailable",
+  "recovery": "recovery/portrait-948a33d4e61f29f51464092fb28f55e1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/3356a2b8f24243d4c1ed76ec0fb9f005d10bca84#dispatch-948a33d4e61f29f51464092fb28f55e1"
+}
