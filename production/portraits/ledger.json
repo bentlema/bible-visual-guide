@@ -7240,6 +7240,87 @@
         "sha256": "fc48969d0a5ede3f9eeb92705c393dd6d0b305439c1fd141d02e82749f08c29b",
         "bytes": 3065
       }
+    },
+    "hanoch-son-of-midian": {
+      "id": "6b2d026eff275d9eee73e37252876de3",
+      "attempt": "6fe300abbf2336fbd4031a24d90c99e3",
+      "dispatch": "d1bdb022bc462c54d9801bc19931897d",
+      "worker": "foreground",
+      "session": "6bbee6f198cc4c51a9310b4945c60f60",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T23:09:27+00:00",
+      "assigned_from": "dc73e4abe735791423bd67dfa1709424e44fd29c",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-ishbak-eldaah-a/admission.json",
+        "sha256": "d4aa9ff5c86690d70523ba3c2bb9f9b8fa1ea073e9fdf71ba3ea20335d7c7b1b",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hanoch-son-of-midian-v1.txt",
+        "bytes": 1224,
+        "sha256": "4d95563182063c1215a0f702ca5f58e02e3e887b62cac247462249b890f3c880"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "2c3e10fab25c57f299b6db1d47451381d17aed7d66e6442f69f3f75b68202d2e"
+    },
+    "abida": {
+      "id": "d4fff122ca7bfd3838dcccfb08d6bc43",
+      "attempt": "17a5f80b1ce080d303e999afb5a88753",
+      "dispatch": "b3134b8407e8192e9b6103fefc5a6aeb",
+      "worker": "foreground",
+      "session": "9caf4cada6364ee5abc0acf298c56679",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T23:09:27+00:00",
+      "assigned_from": "dc73e4abe735791423bd67dfa1709424e44fd29c",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-ishbak-eldaah-b/admission.json",
+        "sha256": "76a35a2e5753b1f3ccea7ac69840c01f15983a8ceafde5ad80c7d3b090352ebd",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/abida-v1.txt",
+        "bytes": 1231,
+        "sha256": "c60316e1bdfd0141625e6e17ef3fc5f4dfa35e54ac5a9c1d81abe1707927beca"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "9e93793ae6f2aa9cf9d3fb2325a3e1590506b42c4b3edcd6963cc9b5d03f1508"
+    },
+    "eldaah": {
+      "id": "348ac1dbb695c2c970c7071a8ad7522f",
+      "attempt": "d8b5ed1913e2e049961a49ab125523b0",
+      "dispatch": "71e71b2f495296845e6674dc4aa3d5e1",
+      "worker": "foreground",
+      "session": "81938dfd856e4338a528b0618fc203ac",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T23:09:27+00:00",
+      "assigned_from": "dc73e4abe735791423bd67dfa1709424e44fd29c",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-ishbak-eldaah-c/admission.json",
+        "sha256": "407456060aee44d811faefc826cf2067d14e32cd64a1acf4ce56182e22e4ba8e",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/eldaah-v1.txt",
+        "bytes": 1217,
+        "sha256": "8cb02c545f18c43a41fd62fd1f7029eb57b3f1035ffe30709047685b18055adb"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "186487e1dda93ee0f8f03580c06408e646b774e54dc533290aa8293fe4a85e58"
     }
   },
   "retired_zero_call_assignments": {
