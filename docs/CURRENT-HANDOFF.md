@@ -1,8 +1,14 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 14, 2026 at 00:09 MST against the [last saved original on main](https://github.com/bentlema/bible-visual-guide/commit/c17fcf64c6b979cf1e9c9c6adf2f5181ee2d5a24).
+Coordinator checkpoint on December 14, 2026, at 01:34 MST against [Jared’s saved original](https://github.com/bentlema/bible-visual-guide/commit/4d94e8895096a60e100bdab5b7b83539c9458106). The hourly Coordinator is active.
 
-## Current production and owner review
+## Current foreground batch
+
+Naamah, Cainan and Mahalaleel v1 are saved and pending individual owner review. The [partial comparison](../production/portraits/keys/20261214-naamah-mahalaleel/comparison-key.jpg), [individual labeled keys](../production/portraits/keys/20261214-naamah-mahalaleel/README.md) and [checksum and receipt index](../production/portraits/keys/20261214-naamah-mahalaleel/receipt.json) cover all three. Naamah’s originating run recovered the exact returned original against its original charge. Cainan and Mahalaleel subsequently published under the [current batch](../production/portraits/incidents/batches/20261214-cainan-enoch/source.json).
+
+Jared v1 is also saved and pending review. His 3,502,798-byte original matches the receipt SHA-256 `11ccdc4f4d9c43cb6a7603520214d0c0d0f9e39c30e238d415e02829e349c910`. Enoch son of Jared follows in the same admission. Preserve the receiver’s publication head and check live receipts before taking ownership. After that batch, the next unassigned candidates begin with Methuselah, Lamech father of Noah, Canaan and Gomer. Re-run selection on live main.
+
+## Previous ten-person review group
 
 Ten v1 candidates across two completed five-person batches await Mark’s individual likeness decisions. The [ten-person comparison](../production/portraits/keys/20261214-levi-joseph/comparison-key.jpg), [full-resolution individual keys](../production/portraits/keys/20261214-levi-joseph/README.md) and [checksum index with original and receipt paths](../production/portraits/keys/20261214-levi-joseph/receipt.json) cover Levi, Judah, Dan, Naphtali, Gad, Asher, Issachar, Zebulun, Dinah and Joseph.
 
@@ -17,12 +23,6 @@ For likeness review, compare Issachar and Zebulun first, then Asher alongside Is
 | [Zebulun](../production/portraits/originals/zebulun.png) | `1a14119d0a2071d6c7940335c95db37444c400c8f8557696ff954a6d95cc1f1b` | [Receipt](../production/portraits/receipts/zebulun-41e7db37b88a70b790da256f2a9253a7.json) |
 | [Dinah](../production/portraits/originals/dinah.png) | `bf4f322790dc99ed1edd64e953bb1c93b34717859065b0663ce7d19220fef223` | [Receipt](../production/portraits/receipts/dinah-04f5d333b50e7a44d5e5bffe1958265c.json) |
 | [Joseph](../production/portraits/originals/joseph.png) | `0f169088116fcec058bec9ec11a3d78292af858b9ce252afc62fcc5fb45cb940` | [Receipt](../production/portraits/receipts/joseph-d3fee1b5aefbb2145c46a1739d89df0c.json) |
-
-The ledger contains 48 saved attempts, one spent Isaac attempt and the historical unresolved Tubalcain dispatch. 50 assignments represent 49 of 373 identities because Simeon v2 is a separate version. 324 identities remain unassigned. Both recent batches completed without a new isolated failure.
-
-## Next eligible work
-
-The live selector returned **naamah, cainan, mahalaleel, jared, enoch-son-of-jared**. Recheck live eligibility at the next invocation and skip any since claimed. Continue the [serialized procedure](CONTINUOUS-PORTRAIT-PRODUCTION.md) under [Mark’s direction](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7688875119). Independent people can proceed while all ten likenesses await review.
 
 ## Decisions and worker status
 
