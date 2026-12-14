@@ -2243,7 +2243,7 @@
       "dispatch": "182c238032b1a81cfb691fdbdffdc8cb",
       "worker": "foreground",
       "session": "333adbe9-6253-4a9f-a33a-f19d9a31f3ea",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T08:13:33+00:00",
       "assigned_from": "763b1f74a4fc641c89b1d03f8dcd29b9424ea66c",
       "execution_kind": "independent-portrait-batch",
@@ -2262,7 +2262,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "b2f194c7f3c08b842ec4f53a825c43b69f0e3209ccf594702246e6e17a04ea87"
+      "profile_record_sha256": "b2f194c7f3c08b842ec4f53a825c43b69f0e3209ccf594702246e6e17a04ea87",
+      "dispatch_head": "a9f315859c25b98bc8767cd7bf2a76541832d669",
+      "saved_at": "2026-12-14T08:18:03+00:00",
+      "original": {
+        "path": "production/portraits/originals/cainan.png",
+        "sha256": "efcfea716adfd7c6c76f5e0c99b646158eed914e7e222d9f5019d306ad93205c",
+        "bytes": 3436949
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/cainan-29c2445664d5f247956952a299ac4920.json",
+        "sha256": "16e542a573f29f2b36571e85ac9df20bd66e1a8038333b4ab3b503768332305f",
+        "bytes": 3083
+      }
     }
   },
   "retired_zero_call_assignments": {

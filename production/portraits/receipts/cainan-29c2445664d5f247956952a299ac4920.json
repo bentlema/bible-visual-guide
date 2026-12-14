@@ -1,0 +1,49 @@
+{
+  "person_id": "cainan",
+  "id": "e200740cc7687b0b16d6089b53432eaf",
+  "attempt": "29c2445664d5f247956952a299ac4920",
+  "dispatch": "182c238032b1a81cfb691fdbdffdc8cb",
+  "worker": "foreground",
+  "session": "333adbe9-6253-4a9f-a33a-f19d9a31f3ea",
+  "state": "saved",
+  "authorized_at": "2026-12-14T08:13:33+00:00",
+  "assigned_from": "763b1f74a4fc641c89b1d03f8dcd29b9424ea66c",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-cainan-enoch/admission.json",
+    "sha256": "70896364b1262904a5bf7d03f028a335d932af442f48adc535661e45e2f569f2",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/cainan-v1.txt",
+    "bytes": 1221,
+    "sha256": "0c79f6b898f83f9ffd696b85cf1a4038229d9d27e13e2574c089c7670f2aa83f"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "b2f194c7f3c08b842ec4f53a825c43b69f0e3209ccf594702246e6e17a04ea87",
+  "dispatch_head": "a9f315859c25b98bc8767cd7bf2a76541832d669",
+  "saved_at": "2026-12-14T08:18:03+00:00",
+  "original": {
+    "path": "production/portraits/originals/cainan.png",
+    "sha256": "efcfea716adfd7c6c76f5e0c99b646158eed914e7e222d9f5019d306ad93205c",
+    "bytes": 3436949
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Cainan. Identity in Genesis 5:9: Son of Enos. Physical details below are proposed artistic choices unless the passage states them. Adult parental generation; quoted ages fix chronology. Do not scale ancient lifespans into a modern age. Face: long oval, gently rounded chin. Eyes: close-set umber eyes, soft broken brow arch. Nose: low bridge, broad nostrils. Hair: black close curls, high forehead. Complexion: deep brown with red undertones. Build: tall, sloping shoulders. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a broad, softly rounded forehead. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/a9f315859c25b98bc8767cd7bf2a76541832d669#dispatch-182c238032b1a81cfb691fdbdffdc8cb",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T08:16:58.206Z",
+  "returned_at": "2026-12-14T08:17:24.886Z"
+}
