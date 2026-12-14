@@ -1,0 +1,49 @@
+{
+  "person_id": "gaham",
+  "id": "7fc8b412372b6122d7cccdaa7bbca899",
+  "attempt": "15842d8cc7bc37c39e454ef6847638d1",
+  "dispatch": "f976a80027ff8970cc78cd6a7d42e011",
+  "worker": "foreground",
+  "session": "3e9a683253f3b3271feeef437881795a",
+  "state": "saved",
+  "authorized_at": "2026-12-14T21:09:18+00:00",
+  "assigned_from": "913b2acd1deb414489daf3c0e5e2d44766af4ec5",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-aram-gaham-c/admission.json",
+    "sha256": "bacba153745395a3edfba12c4b97d00bf3686cdb387c26f99a0102fa976b40bc",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/gaham-v1.txt",
+    "bytes": 1228,
+    "sha256": "5a05566c17ab2c7f5aa466db20872b6e858602b764b9b5df10ccaee4de4580c2"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "ed89f5763d097068e1f2d8ea8cdbe9ad55f266bff7ea52ea600658608c405fa1",
+  "dispatch_head": "29ffe544f4135f89c309e543de5241ba25efd8bd",
+  "saved_at": "2026-12-14T21:11:46+00:00",
+  "original": {
+    "path": "production/portraits/originals/gaham.png",
+    "sha256": "d2c19ed955cb55332d8944d92c238ba9102cefb2ee5c6405ebe50d0042328583",
+    "bytes": 3582585
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Gaham. Identity in Genesis 22:24: Child borne by Reumah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: short oval, full cheeks. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: angular bridge, broad rounded base. Hair: deep brown straight hair, angled hairline. Complexion: olive with a golden undertone. Build: sturdy frame, thick neck. Garment: pale woven tunic beneath a brown mantle. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/29ffe544f4135f89c309e543de5241ba25efd8bd#dispatch-f976a80027ff8970cc78cd6a7d42e011",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T21:10:50.291Z",
+  "returned_at": "2026-12-14T21:11:08.798Z"
+}

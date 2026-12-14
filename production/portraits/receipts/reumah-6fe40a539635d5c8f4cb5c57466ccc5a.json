@@ -1,0 +1,49 @@
+{
+  "person_id": "reumah",
+  "id": "98707fef0052749f43dd07d42a77df2f",
+  "attempt": "6fe40a539635d5c8f4cb5c57466ccc5a",
+  "dispatch": "a1ecb6401f1010c3cedefcd0b292fb5c",
+  "worker": "foreground",
+  "session": "5c22a396a2c85bf6085eb698d657d098",
+  "state": "saved",
+  "authorized_at": "2026-12-14T21:09:18+00:00",
+  "assigned_from": "913b2acd1deb414489daf3c0e5e2d44766af4ec5",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-aram-gaham-a/admission.json",
+    "sha256": "dfc79513f22f97778f3fd5fadab8a2b3f04c4fba7fe2ad7b0233163ce36b5dd7",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/reumah-v1.txt",
+    "bytes": 1207,
+    "sha256": "b2c42ca73608a4c25b99532477b6155420560c2915366d805f127dc343f34670"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "f47be434fcd2df2e30ac77e0437877b4abd1637a1da43e41319d5fc0e46eaf3c",
+  "dispatch_head": "29ffe544f4135f89c309e543de5241ba25efd8bd",
+  "saved_at": "2026-12-14T21:11:46+00:00",
+  "original": {
+    "path": "production/portraits/originals/reumah.png",
+    "sha256": "429c62b7ccc79ebece815e9a4d2190cb4e1b5f6f54b75eab42e67bbe99ecf201",
+    "bytes": 3550355
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Reumah. Identity in Genesis 22:24: Concubine of Nahor. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: hooded brown eyes, level brows. Nose: long nose with a slightly downturned tip. Hair: dense dark coils, rounded hairline. Complexion: sun-browned tan. Build: long-limbed, narrow frame. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/29ffe544f4135f89c309e543de5241ba25efd8bd#dispatch-a1ecb6401f1010c3cedefcd0b292fb5c",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T21:10:44.043Z",
+  "returned_at": "2026-12-14T21:11:02.284Z"
+}

@@ -6437,7 +6437,7 @@
       "dispatch": "a1ecb6401f1010c3cedefcd0b292fb5c",
       "worker": "foreground",
       "session": "5c22a396a2c85bf6085eb698d657d098",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T21:09:18+00:00",
       "assigned_from": "913b2acd1deb414489daf3c0e5e2d44766af4ec5",
       "execution_kind": "independent-portrait-batch",
@@ -6456,7 +6456,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "f47be434fcd2df2e30ac77e0437877b4abd1637a1da43e41319d5fc0e46eaf3c"
+      "profile_record_sha256": "f47be434fcd2df2e30ac77e0437877b4abd1637a1da43e41319d5fc0e46eaf3c",
+      "dispatch_head": "29ffe544f4135f89c309e543de5241ba25efd8bd",
+      "saved_at": "2026-12-14T21:11:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/reumah.png",
+        "sha256": "429c62b7ccc79ebece815e9a4d2190cb4e1b5f6f54b75eab42e67bbe99ecf201",
+        "bytes": 3550355
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/reumah-6fe40a539635d5c8f4cb5c57466ccc5a.json",
+        "sha256": "f951a3dc8c124e2c2be0289e7cb774312d5bfd05c7250a9aca8133735554c7f6",
+        "bytes": 3065
+      }
     },
     "tebah": {
       "id": "52e0288428ac37a0f7f3e8bc942876d7",
@@ -6464,7 +6482,7 @@
       "dispatch": "360003a16031e0202c8b60f4ca225863",
       "worker": "foreground",
       "session": "256c8f31aa52e14273e2881faabf1f04",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T21:09:18+00:00",
       "assigned_from": "913b2acd1deb414489daf3c0e5e2d44766af4ec5",
       "execution_kind": "independent-portrait-batch",
@@ -6483,7 +6501,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "4044b55e9955361fdc3f2a9c28c1ef70ed6eb3848e0d0a96d1e043dc7f09019a"
+      "profile_record_sha256": "4044b55e9955361fdc3f2a9c28c1ef70ed6eb3848e0d0a96d1e043dc7f09019a",
+      "dispatch_head": "29ffe544f4135f89c309e543de5241ba25efd8bd",
+      "saved_at": "2026-12-14T21:11:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/tebah.png",
+        "sha256": "2bea7b8a5566a8f4a35c9c623e2b762c8a6a1295f41df2136552e57ed424f545",
+        "bytes": 3505428
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1199,
+        "height": 1312
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/tebah-15fa8b84563cfa6d79e6b1d59cf644a5.json",
+        "sha256": "68adc545fc1ed2a924aa9fded6d92b6edd48c8d73bbadac0d908a18ee4402948",
+        "bytes": 3086
+      }
     },
     "gaham": {
       "id": "7fc8b412372b6122d7cccdaa7bbca899",
@@ -6491,7 +6527,7 @@
       "dispatch": "f976a80027ff8970cc78cd6a7d42e011",
       "worker": "foreground",
       "session": "3e9a683253f3b3271feeef437881795a",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T21:09:18+00:00",
       "assigned_from": "913b2acd1deb414489daf3c0e5e2d44766af4ec5",
       "execution_kind": "independent-portrait-batch",
@@ -6510,7 +6546,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "ed89f5763d097068e1f2d8ea8cdbe9ad55f266bff7ea52ea600658608c405fa1"
+      "profile_record_sha256": "ed89f5763d097068e1f2d8ea8cdbe9ad55f266bff7ea52ea600658608c405fa1",
+      "dispatch_head": "29ffe544f4135f89c309e543de5241ba25efd8bd",
+      "saved_at": "2026-12-14T21:11:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/gaham.png",
+        "sha256": "d2c19ed955cb55332d8944d92c238ba9102cefb2ee5c6405ebe50d0042328583",
+        "bytes": 3582585
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/gaham-15842d8cc7bc37c39e454ef6847638d1.json",
+        "sha256": "6f74426c92ddc2553759309fba2d5dbea13147579b5721d105aca7c7b63471bd",
+        "bytes": 3083
+      }
     }
   },
   "retired_zero_call_assignments": {
