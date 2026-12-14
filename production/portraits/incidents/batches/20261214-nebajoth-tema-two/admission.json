@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-two/source.json",
+    "sha256": "34f877d0e8a953a80d0fd987bcbfb74de6aa87a3b67469b8daa6fb3579281b52",
+    "bytes": 4294
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-two/review.json",
+    "sha256": "6a1c166f1452079322477a60e71161517c499bacf20bccf0860dbbb212e84a6c",
+    "bytes": 672
+  }
+}

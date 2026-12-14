@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-three/source.json",
+    "sha256": "0d7a4096d0852b019de7fd82d7a2d7a4ad6e8f7060da9cf604865a1b3a9eec71",
+    "bytes": 4282
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-three/review.json",
+    "sha256": "5365a2beee0f314065f6f0124674f8be21f4d0e2ed976c6be5418396cad5f81a",
+    "bytes": 676
+  }
+}

@@ -2,15 +2,15 @@
 
 ## Production and owner review
 
-**167 of 387 distinct people have approved likenesses.** Mark approved all nine [Thahash through Midian v1 portraits](../production/portraits/keys/20261214-thahash-midian/owner-decisions.json) on December 14 at 15:41 MST. On December 14 at 14:21 MST Mark approved the nine exact [Genesis 22 v1 originals](../production/portraits/keys/20261214-aram-son-of-kemuel-gaham/owner-decisions.json). Aram in this packet is Kemuel’s son. The Shemeber–Moab and Ben-ammi–Kemuel decisions were published at 0393327. Simeon v2 remains approved and v1 remains historical.
+**176 of 387 distinct people have approved likenesses.** Mark approved the nine [Ishbak through Eldaah v1 likenesses](../production/portraits/keys/20261214-ishbak-eldaah/owner-decisions.json) on December 14 at 16:21 MST. Mark approved all nine [Thahash through Midian v1 portraits](../production/portraits/keys/20261214-thahash-midian/owner-decisions.json) on December 14 at 15:41 MST. On December 14 at 14:21 MST Mark approved the nine exact [Genesis 22 v1 originals](../production/portraits/keys/20261214-aram-son-of-kemuel-gaham/owner-decisions.json). Aram in this packet is Kemuel’s son. The Shemeber–Moab and Ben-ammi–Kemuel decisions were published at 0393327. Simeon v2 remains approved and v1 remains historical.
 
 ## Current foreground production
 
 Verified December 14 at 16:12 MST on [main](https://github.com/bentlema/bible-visual-guide/commit/29e00f0687d6889797f1fc456ae8eaae96ec7afd). Three foreground workers saved 9 of 9 dispatches. Each return has its own recovery ref. No interruptions or repeat calls. The ledger contains 162 saved attempts.
 
-[Full-resolution comparison and individual keys](../production/portraits/keys/20261214-ishbak-eldaah/README.md) and [originals, receipts and recovery refs](../production/portraits/keys/20261214-ishbak-eldaah/receipt.json) cover ishbak, shuah-son-of-keturah, sheba-son-of-jokshan, dedan-son-of-jokshan, ephah, epher, hanoch-son-of-midian, abida, eldaah. All 9 are pending owner review.
+[Full-resolution comparison and individual keys](../production/portraits/keys/20261214-ishbak-eldaah/README.md) and [originals, receipts and recovery refs](../production/portraits/keys/20261214-ishbak-eldaah/receipt.json) cover ishbak, shuah-son-of-keturah, sheba-son-of-jokshan, dedan-son-of-jokshan, ephah, epher, hanoch-son-of-midian, abida, eldaah. All nine received Mark’s approval at 16:21 MST.
 
-The nine Thahash through Midian approvals were recorded in [the approval and admission commit](https://github.com/bentlema/bible-visual-guide/commit/c62adc7c71d735d128f6a6b0c5f9c04a9b40643b). Coverage remains 167 of 387 distinct people.
+The nine Thahash through Midian approvals were recorded in [the approval and admission commit](https://github.com/bentlema/bible-visual-guide/commit/c62adc7c71d735d128f6a6b0c5f9c04a9b40643b). That decision brought coverage to 167.
 
 ishbak, shuah-son-of-keturah, sheba-son-of-jokshan · [charge](https://github.com/bentlema/bible-visual-guide/commit/a5e72e4cf83834fc978d1983bd9e6cff5037039f) · [originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/7902a382bb1842d2ba11b0beda54652b19899f9d)
 
