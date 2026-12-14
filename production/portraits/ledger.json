@@ -2513,7 +2513,7 @@
       "dispatch": "890b36f62c8a800d70cc5559f0f7150b",
       "worker": "foreground",
       "session": "ccfed245-a9d5-4356-b96b-67d0324f3762",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T09:16:09+00:00",
       "assigned_from": "5c4a4ef514bc912e4a5ebf1adde156ab7f3223fb",
       "execution_kind": "independent-portrait-batch",
@@ -2532,7 +2532,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "bf3e2241ddd68594244813a107e4efbef19e58cae145c3f4ea82250b87299dea"
+      "profile_record_sha256": "bf3e2241ddd68594244813a107e4efbef19e58cae145c3f4ea82250b87299dea",
+      "dispatch_head": "656a6710374dfe8beca5422bb450212e04fde07b",
+      "saved_at": "2026-12-14T09:19:59+00:00",
+      "original": {
+        "path": "production/portraits/originals/canaan.png",
+        "sha256": "0f412bb3ce7d7c6c55c5f48d417ca0cc6cbd3807138f92815eddb2853ee9c378",
+        "bytes": 3706139
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/canaan-c058b51d27d7beb9f94effc4627938bd.json",
+        "sha256": "fb645daea186e553256fd83a98c97bda41d872355fa655d2c8d2ca2cf4e4b548",
+        "bytes": 3069
+      }
     }
   },
   "retired_zero_call_assignments": {
