@@ -5485,6 +5485,87 @@
         "sha256": "e4be23ccce01825da1565e98fd50e68677fb3214f936eb5fb5391ffb4b4faf24",
         "bytes": 3127
       }
+    },
+    "mamre": {
+      "id": "bce3905514c08bc938051f181c6ddde8",
+      "attempt": "d0d36fbdaca5409018277d18b2d726c4",
+      "dispatch": "43bfea9e099a24ff40e0ce5a17015181",
+      "worker": "foreground",
+      "session": "fb30616d-4f6c-4b44-bc10-93bf68ae3504",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T19:04:55+00:00",
+      "assigned_from": "e9631f5915e07185384cbf7a6b1cda70e421b767",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shemeber-moab-1/admission.json",
+        "sha256": "27f690134a639698ddd6af5457297ce5b014b411bff518f76d282ffed9c4a371",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/mamre-v1.txt",
+        "bytes": 1277,
+        "sha256": "3ce8dfdb3dfdc51dcddfb8f5f4ffcad783eca4c6c33bb804361b0241c3ead984"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "612deb2ea5ab5d4f7fd7827ab49e6f625617023d9cd24dd296bff7e6148c45fc"
+    },
+    "eshcol": {
+      "id": "e0c64f42ca1758083210d4efb1259f40",
+      "attempt": "1a4c26adc2d415dec27424a006b39374",
+      "dispatch": "3534e6d6741455502f0872edbfa0a5fb",
+      "worker": "foreground",
+      "session": "53b83e16-e923-4ee6-b3c2-0196f7c12459",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T19:04:55+00:00",
+      "assigned_from": "e9631f5915e07185384cbf7a6b1cda70e421b767",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shemeber-moab-2/admission.json",
+        "sha256": "13e6bad76f1407a1c00b8ac23d8344a35b3d67a1e8080ce850bc8b74626efc15",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/eshcol-v1.txt",
+        "bytes": 1265,
+        "sha256": "c1f61c7519b935621b85a9a150449c46049c2cc43a9a6e58fc3a309ca531eb2f"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "7237da60b5e69e2985b1f3589f2e0d7effd0ce0aa9265238919d089878c5afca"
+    },
+    "aner": {
+      "id": "b23faa859a2d34b1266b571b558ecd17",
+      "attempt": "28a0b8926d841cc21686a9e3b41c0922",
+      "dispatch": "fe43884d33f0f3facd0cbcdc002c0299",
+      "worker": "foreground",
+      "session": "6b193db1-ce08-4dff-8a8b-485a96b391a8",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T19:04:55+00:00",
+      "assigned_from": "e9631f5915e07185384cbf7a6b1cda70e421b767",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shemeber-moab-3/admission.json",
+        "sha256": "772d9ac7aeac476059e2e0e3dcc4db2f29964272c5bf64c0435c3bbdf061b0f3",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/aner-v1.txt",
+        "bytes": 1241,
+        "sha256": "48495b74f62e6555336c482f2e7aa9865754486ddef4a3929d8a5f9f170310f9"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "db71cf0b25cd69fd0c2525a3b67e1013a9b2040e289dfc07dc0d40a14d67e986"
     }
   },
   "retired_zero_call_assignments": {
