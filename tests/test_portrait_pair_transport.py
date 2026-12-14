@@ -64,3 +64,25 @@ class MailboxTests(unittest.TestCase):
         t.consume_attestation(directory, key, slot, "external-execution", "fixture")
         with self.assertRaises(FileExistsError):
             t.consume_attestation(directory, key, slot, "external-execution", "fixture")
+
+    def test_cli_input_failures_suspend_all_grants(self):
+        cases = [("return", "{"), ("uncertain", "{"), ("return", "{}")]
+        for index, (operation, metadata) in enumerate(cases):
+            with self.subTest(operation=operation, metadata=metadata):
+                root = self.root / str(index)
+                slot = root / "first"
+                slot.mkdir(parents=True)
+                key = self.keys["first"]
+                deadline = (datetime.now(timezone.utc) + timedelta(minutes=1)).isoformat()
+                row = dict(session="fixture", dispatch=f"{index:032x}", parameters={})
+                request = t.submit(slot, key, "first", "person", "a"*40, row, deadline)
+                t.take(request.directory, key, "fixture", "first")
+                key_file = root / "key"
+                key_file.write_bytes(key)
+                metadata_file = root / "metadata.json"
+                metadata_file.write_text(metadata)
+                result = subprocess.run([sys.executable, SCRIPTS / "portrait_pair_transport.py",
+                    operation, request.directory, key_file, "--metadata", metadata_file,
+                    "--original", root / "missing.png"], capture_output=True)
+                self.assertNotEqual(result.returncode, 0)
+                self.assertTrue((root / "halted").is_file())

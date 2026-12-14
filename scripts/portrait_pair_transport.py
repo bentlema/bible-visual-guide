@@ -182,7 +182,8 @@ def main():
     parser.add_argument("--metadata", type=Path)
     parser.add_argument("--original", type=Path)
     args = parser.parse_args()
-    key = args.secret_file.read_bytes()
+    if args.operation in {"attest", "take"}:
+        key = args.secret_file.read_bytes()
     if args.operation == "attest":
         attest(args.directory, key, args.slot, args.execution, args.session)
         return
@@ -190,13 +191,18 @@ def main():
         request = take(args.directory, key, args.session, args.slot)
         print(json.dumps(request, ensure_ascii=False))
         return
-    metadata = json.loads(args.metadata.read_text())
-    if args.operation == "return":
-        complete(args.directory, key, metadata, args.original.read_bytes())
-    else:
-        if metadata["outcome"] == "original-returned":
-            raise ValueError("Uncertain receipt cannot claim an original")
-        complete(args.directory, key, metadata)
+    try:
+        key = args.secret_file.read_bytes()
+        metadata = json.loads(args.metadata.read_text())
+        if args.operation == "return":
+            complete(args.directory, key, metadata, args.original.read_bytes())
+        else:
+            if metadata["outcome"] == "original-returned":
+                raise ValueError("Uncertain receipt cannot claim an original")
+            complete(args.directory, key, metadata)
+    except BaseException:
+        suspend(args.directory.parent.parent)
+        raise
 
 
 if __name__ == "__main__":
