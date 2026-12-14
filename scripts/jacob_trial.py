@@ -80,8 +80,13 @@ def push_ci(queue, head, exchange):
     q.require(queue.publication(queue.root, REPO) == head, "Live main changed")
 
 
-def preserve(queue, path, person, row, parameters, origin_url, usage):
+def preserve(queue, path, person, row, parameters, reply):
     data = path.read_bytes()
+    q.require(type(reply["bytes"]) is int and len(data) == reply["bytes"]
+              and hashlib.sha256(data).hexdigest() == reply["sha256"], "Staged bytes differ from native return")
+    started, returned = [q.parse_time(reply[k]) for k in ("submitted_at", "returned_at")]
+    q.require(q.parse_time(row["authorized_at"]) <= started <= returned <= q.parse_time(queue.now()),
+              "Origin timing outside current attempt")
     image = q.image_info(path)
     verify_decodable_original(data, image)
     suffix = {"image/png": ".png", "image/jpeg": ".jpg"}[image["mime_type"]]
@@ -98,7 +103,8 @@ def preserve(queue, path, person, row, parameters, origin_url, usage):
               "Saved original changed")
     row.update(state="saved", saved_at=queue.now(), original=original, image=image, owner_review="pending")
     q.atomic_json(queue.file(receipt), {"person_id": person, **row, "parameters": parameters,
-                                        "origin_url": origin_url, "provider_usage": usage})
+                                        "origin_url": reply["origin_url"], "provider_usage": reply.get("provider_usage", "unavailable"),
+                                        "submitted_at": reply["submitted_at"], "returned_at": reply["returned_at"]})
     row["receipt"] = queue.pin(receipt)
     return [dest, receipt]
 
@@ -134,6 +140,15 @@ def run(queue, expected, session, secret, capability_dir, exchange):
         push_ci(queue, charged, exchange)
         fresh(queue, source)
         q.require(queue.publication(queue.root, REPO) == charged, "Charge superseded")
+        ready = exchange({"action": "check-live", "person_id": person, "charge_commit": charged,
+                          "dispatch": row["dispatch"], "capability": str(capability)})
+        q.require(ready["dispatch"] == row["dispatch"] and ready["holds"] == source["holds"]
+                  and ready["service_limit_reached"] is False, "Service or scheduling holds changed")
+        q.text_only_preflight(queue.root, entry["prompt"]["path"], capability)
+        live_cap = q.strict_json(capability)
+        q.require(live_cap == cap, "Capability or capacity changed after charge; reconcile")
+        fresh(queue, source)
+        q.require(queue.publication(queue.root, REPO) == charged, "Charge changed during live preflight")
         reply = exchange({"action": "generate-once", "person_id": person, "dispatch": row["dispatch"], "charge_commit": charged,
                           "parameters": cap["parameters"]})
         q.require(reply["dispatch"] == row["dispatch"] and reply["outcome"] == "original-returned"
@@ -145,8 +160,7 @@ def run(queue, expected, session, secret, capability_dir, exchange):
             current = ledger["assignments"][person]
             q.require(base == charged and current == row, "Charged row changed; retain original for recovery")
             current["dispatch_head"] = charged
-            paths = preserve(queue, staged, person, current, cap["parameters"], reply["origin_url"],
-                             reply.get("provider_usage", "unavailable"))
+            paths = preserve(queue, staged, person, current, cap["parameters"], reply)
             queue.save(ledger)
             expected = publish(queue, base, [LEDGER, *paths], "Preserve exact foreground original for " + person, exchange)
         push_ci(queue, expected, exchange)
