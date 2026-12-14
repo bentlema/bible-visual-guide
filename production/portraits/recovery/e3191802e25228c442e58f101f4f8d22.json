@@ -1,0 +1,15 @@
+{
+  "sha256": "53edfa8b015ceabdb2e1f8d7ec5cd5a9e0b7d853d73308b305506b4dd0d92f33",
+  "blob": "7c75fdbf26bac5a510fa65c401558fcdb5083ae3",
+  "bytes": 3528933,
+  "person": "king-of-bela",
+  "execution": "/root/portrait_two",
+  "charge": "49f99aff43925ee52f12237c8327faa8062ec77e",
+  "dispatch": "e3191802e25228c442e58f101f4f8d22",
+  "outcome": "original-returned",
+  "submitted_at": "2026-12-14T19:03:10.240Z",
+  "returned_at": "2026-12-14T19:03:25.853Z",
+  "provider_usage": "unavailable",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/49f99aff43925ee52f12237c8327faa8062ec77e#dispatch-e3191802e25228c442e58f101f4f8d22",
+  "recovery": "recovery/portrait-e3191802e25228c442e58f101f4f8d22"
+}
