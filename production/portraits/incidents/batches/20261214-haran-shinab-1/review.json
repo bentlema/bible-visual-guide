@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/trial_review",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-haran-shinab-1/review.json",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-haran-shinab-1/source.json",
+    "sha256": "a51b0dcd8d860f173f793e3db1fb17d8c96423e86a326941a3517f588ca433fc",
+    "bytes": 4309
+  },
+  "findings": "Independent review of ordered worker assignments, manifest, source, controls and exact implementation for the foreground trial."
+}

@@ -1,12 +1,12 @@
 # Current handoff — Visual Bible Guide
 
-## Active foreground trial
+## Three-worker production trial in progress
 
-Verified Dec 14 at 10:51 MST against [the preceding batch](https://github.com/bentlema/bible-visual-guide/commit/5ff3093f9bbb95f66236a32f2e3f55a663fc446b). Mark approved CI optimization and diagnosis, followed by two workers with five people each and then three workers. [PR #30](https://github.com/bentlema/bible-visual-guide/pull/30) and [PR #31](https://github.com/bentlema/bible-visual-guide/pull/31) passed exact PR checks. See [CI and scheduler evidence](PORTRAIT-CI.md) and [foreground procedure](FOREGROUND-WAVES.md). Named workers passed read-only preflight. The independent reviewer verified the implementation and these ordered, disjoint [first](../production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/source.json) and [second](../production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-2/source.json) assignments against the same ledger.
+Verified December 14 at 11:08 MST against [the second Nahor save](https://github.com/bentlema/bible-visual-guide/commit/ee0e4ba5089772c9fe3286ef2d5311392620f43a) and [its successful validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49356159761). Two named workers each completed five unique portraits. All five pairs overlapped. No retries or missing originals. [Full-resolution keys and comparison](../production/portraits/keys/20261214-obal-nahor-brother-of-abraham/README.md) · [timings and receipt hashes](../production/portraits/keys/20261214-obal-nahor-brother-of-abraham/trial.json).
 
-The live foreground trial coordinator owns main through settlement of Obal through Nahor brother of Abraham, with admission expiring December 14 at 11:44:38 MST. Do not interrupt an active writer. 000003 remains enabled hourly. During live ownership, prepare reviews without moving main. After release or confirmed loss, reconcile actual receipts and charges before taking other eligible people. Do not replay a wave or spent dispatch. Unknown numerical capacity is not a gate. This is separate from the historical scheduled A/B/C tasks.
+The foreground trial coordinator is the only publisher until the new Haran through Shinab admission settles or expires at 12:05:20 MST. Three workers each have three disjoint people. The next hourly run should check current receipts before claiming new work. Do not race this writer. Keep the serial path productive once released.
 
-Verified December 14 at 10:49 MST against the [Diklah save](https://github.com/bentlema/bible-visual-guide/commit/70ff75fbbc384dc2066b72750c7bc510b086f0ca) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49351697491).
+[PR #30](https://github.com/bentlema/bible-visual-guide/pull/30) and [PR #31](https://github.com/bentlema/bible-visual-guide/pull/31) merged at 96a24581 after independent checks. [CI and scheduler evidence](PORTRAIT-CI.md) · [foreground procedure](FOREGROUND-WAVES.md). The latest scheduled Coordinator occurrence completed and recognized the active trial. The hourly schedule remains active.
 
 ## Current production and owner review
 
@@ -16,7 +16,7 @@ Mark approved 17 further exact v1 likenesses on December 14. This brought covera
 
 Mark also approved [Eber, Peleg, Joktan, Almodad and Sheleph v1](../production/portraits/keys/20261214-eber-sheleph/owner-decisions.json) at 10:21:24 MST. Recorded coverage is **107 of 387**. The five later likenesses in this comparison are Hazarmaveth, Jerah, Hadoram, Uzal and Diklah. Each new original has its own published charge, SHA-256 and saved receipt. [Ten-person comparison and full-resolution individual keys](../production/portraits/keys/20261214-eber-diklah/README.md) · [Exact fingerprints](../production/portraits/keys/20261214-eber-diklah/receipt.json).
 
-The ledger contains 98 saved attempts. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
+The ledger contains 108 saved attempts. Ten additional first candidates from Obal through both Nahors await review. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
 
 Sabtah’s [published charge](https://github.com/bentlema/bible-visual-guide/commit/05d2bf40ef85c0458e2c910c9f224aff56efc672) precedes a receiving-process failure during CI exchange. No native call was made. Its charge stays isolated. [Exact manual recovery packet](../production/portraits/incidents/batches/20261214-sabtah-dedan-son-of-raamah/manual-recovery.md).
 
@@ -24,7 +24,7 @@ Aram son of Shem’s published charge is isolated. The receiver read an extra em
 
 ## Next eligible work
 
-Obal through Nahor brother of Abraham are in the active foreground trial above. Recheck live main before claiming any other work.
+Haran through Shinab are in the three-worker admission above. Recheck live main before claiming any other work.
 
 ## Decisions and worker status
 
@@ -40,7 +40,7 @@ The narrative queue remains disabled with its existing finite-100 cast-approval 
 
 Tubalcain stays charged and recover-only. Never retry an uncertain call or erase a charge to clear a worker. A failed invocation retains saved progress and the affected charge; its unused suffix stays unassigned. When actual service/ownership conditions allow, a fresh invocation can take other identities. Provide Mark's approved manual-recovery packet when needed: exact pinned prompt, identity/version, Scripture reference, required original filename, upload instructions and concrete Git commands. Recover an existing returned original instead of requesting another generation.
 
-PR #26 is a separate optional concurrency improvement. PR #22's Watchdog design remains deferred. Neither is a prerequisite for serial portrait production.
+PR #31 supersedes the overlapping publication design in draft PR #26. PR #22's Watchdog design remains deferred. Neither is a prerequisite for serial portrait production.
 
 ## Artistic continuity and durable history
 

@@ -1,0 +1,253 @@
+{
+  "source_commit": "ee0e4ba5089772c9fe3286ef2d5311392620f43a",
+  "members": [
+    {
+      "person_id": "obal",
+      "reference": "Genesis 10:28",
+      "original": {
+        "path": "production/portraits/originals/obal.png",
+        "sha256": "966841fb7771c9fced0d51bb21fb1a0d243b23325cdab559c5bd95ddb8421880",
+        "bytes": 3394720
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/obal-58ce61c12c4e09cfb092c4ddf93c93ae.json",
+        "sha256": "17832be85645e0da5b553463ad1671f71ba49427855d3c48fcb72aa89dcbf0c8",
+        "bytes": 3110
+      },
+      "key": "obal-key.png",
+      "key_sha256": "0a599a3fa5780c775e22af7708a25e90966c26aa992d870d69be1ed23e24691f",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1562
+      ]
+    },
+    {
+      "person_id": "abimael",
+      "reference": "Genesis 10:28",
+      "original": {
+        "path": "production/portraits/originals/abimael.png",
+        "sha256": "735ae9b9226c8ba9e941d4f4ad6d36671999ae2ceca6a9681080654f4a17cecb",
+        "bytes": 3378883
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/abimael-14203aa3ee30c26112d3759dbe792633.json",
+        "sha256": "f5cf01eaa0619adfdd38ece4c6aef7c72dcce0e96e6e928cd78802b7c7956def",
+        "bytes": 3127
+      },
+      "key": "abimael-key.png",
+      "key_sha256": "9c5a022799fac8e2f1e1aaf6c8fdaf59bc9cfff7bdd93930dc8903a5620fbfda",
+      "original_dimensions": [
+        1101,
+        1428
+      ],
+      "key_dimensions": [
+        1101,
+        1542
+      ]
+    },
+    {
+      "person_id": "sheba-son-of-joktan",
+      "reference": "Genesis 10:28",
+      "original": {
+        "path": "production/portraits/originals/sheba-son-of-joktan.png",
+        "sha256": "cbc00cd7c6fcc5409f0ea21a04de2ef2bee9ff4588eb4880c15b3bfb42459b52",
+        "bytes": 3472911
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/sheba-son-of-joktan-b2e049eb731ec6d1cd374d1d911a984d.json",
+        "sha256": "64a7079e3ebb91d87541f98d83e08bd201e207953447e6f2ffd9921901ec9a27",
+        "bytes": 3170
+      },
+      "key": "sheba-son-of-joktan-key.png",
+      "key_sha256": "e7e330f79e82a892fd1fedd59fa183ad3bfe0bc423001f4fbe819410a6f20dd3",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1562
+      ]
+    },
+    {
+      "person_id": "ophir",
+      "reference": "Genesis 10:29",
+      "original": {
+        "path": "production/portraits/originals/ophir.png",
+        "sha256": "c2d5cfdad31c17bb95cc3265d2fbd332dad719da7c3d7396d162d565020294e7",
+        "bytes": 3364367
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ophir-ab54daf25203b3d9efdd6a3175d3a5c5.json",
+        "sha256": "6d803aa63e391fcb3ece326ef262cf062f7b5be2d56be5833032c551799a8fe0",
+        "bytes": 3097
+      },
+      "key": "ophir-key.png",
+      "key_sha256": "c04487d62111a71eb34b837142bd4b43456d5274e222223c090c0f1f00de6035",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1562
+      ]
+    },
+    {
+      "person_id": "havilah-son-of-joktan",
+      "reference": "Genesis 10:29",
+      "original": {
+        "path": "production/portraits/originals/havilah-son-of-joktan.png",
+        "sha256": "b0260b679b5689755caf83b1c017cd1c04ce58957d2e66c7c0ce4d18c63935f9",
+        "bytes": 3395428
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/havilah-son-of-joktan-5592681b35848dd0d12503069cde0295.json",
+        "sha256": "88baca344236f2b45cd13a4e90d578d2dba5ace0957e1101206c0274364ba5b8",
+        "bytes": 3157
+      },
+      "key": "havilah-son-of-joktan-key.png",
+      "key_sha256": "84dca2e7ba53665a40cfc19b6944aa2bd2be60d2bf67d982428e72f41644929f",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1562
+      ]
+    },
+    {
+      "person_id": "jobab-son-of-joktan",
+      "reference": "Genesis 10:29",
+      "original": {
+        "path": "production/portraits/originals/jobab-son-of-joktan.png",
+        "sha256": "ac1706e4881e149d9f919653349da6499a598553d342306cc3a419fac700d9d7",
+        "bytes": 3524735
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jobab-son-of-joktan-210abf04b12f0c7c31c67e7e18e27d77.json",
+        "sha256": "39fa83b93bc6931a03241ff0f28ba40fd291f74d5e98a53448a67bafb40c7542",
+        "bytes": 3150
+      },
+      "key": "jobab-son-of-joktan-key.png",
+      "key_sha256": "4d68d36e6ea3a077b90caa56d6b3a713c9b17ebb69174d5cec25ac106eb2365c",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1562
+      ]
+    },
+    {
+      "person_id": "reu",
+      "reference": "Genesis 11:18",
+      "original": {
+        "path": "production/portraits/originals/reu.png",
+        "sha256": "3662225f163a73c246a4b8a9835bfea262870e26f85d88102bb8e5aabd799c35",
+        "bytes": 3479361
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/reu-0ba9ad854ebf544b70c8e61a68f82286.json",
+        "sha256": "4405044ba0b86458d41bb532ab010035a8f68b1c8a09c9287c779464b85ee015",
+        "bytes": 3128
+      },
+      "key": "reu-key.png",
+      "key_sha256": "aac6195adba7f9693f56d750be6f562f40ebe936a418fada6841aa31b8c50b21",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1562
+      ]
+    },
+    {
+      "person_id": "serug",
+      "reference": "Genesis 11:20",
+      "original": {
+        "path": "production/portraits/originals/serug.png",
+        "sha256": "ac725b01515218c500f587cc29f7624c412b0b55c8714ab9beae8694489a6730",
+        "bytes": 3576630
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/serug-1debd3a6ff6d0c98f0a045a30390c326.json",
+        "sha256": "f8a0118eba503f1e3b977a2b8cca5e187955ffbdb0de8b05e03f4514ba85797d",
+        "bytes": 3095
+      },
+      "key": "serug-key.png",
+      "key_sha256": "67d28a315fcb0e4c666785f70ddcba5a15103fc902a73c71b6ceec280ad3637d",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1562
+      ]
+    },
+    {
+      "person_id": "nahor-father-of-terah",
+      "reference": "Genesis 11:22",
+      "original": {
+        "path": "production/portraits/originals/nahor-father-of-terah.png",
+        "sha256": "23dd55d9a335aded33810ad0a4785da08995895645b4f138c756bb9fb3deb046",
+        "bytes": 3556677
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/nahor-father-of-terah-36d0ab92a23aa6d80b290b2f41d22f44.json",
+        "sha256": "632d31f9f195894d00fd640e9d383b6333c1c9cab0a259ff08f42e6dd63d2795",
+        "bytes": 3175
+      },
+      "key": "nahor-father-of-terah-key.png",
+      "key_sha256": "9b7d8777fbacf64707316e13ea7a1b153fde8cef3b6b2416efcabbc237040c05",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1562
+      ]
+    },
+    {
+      "person_id": "nahor-brother-of-abraham",
+      "reference": "Genesis 11:26",
+      "original": {
+        "path": "production/portraits/originals/nahor-brother-of-abraham.png",
+        "sha256": "df2ef59f1ce5b6265f06d0dfff0b4c4e3649ccf8d1958ab0b11e065d8feb5293",
+        "bytes": 3635216
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/nahor-brother-of-abraham-b21ee062bdbb26760d2f8756e014a7e9.json",
+        "sha256": "1e708cd823c3e2f77222eaa9b023c565a994962530b0e6358eed8a7261ee73bb",
+        "bytes": 3167
+      },
+      "key": "nahor-brother-of-abraham-key.png",
+      "key_sha256": "5eb54c93b8d5e1da1e072c110aaa254266121467a0c9dfade90eec66ac51e577",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1562
+      ]
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "sha256": "c2a4d823fea0dc439a2a6c2eb8138a214ded2f76c8f7351374e57df4faa94a22",
+    "dimensions": [
+      5505,
+      3124
+    ]
+  }
+}
