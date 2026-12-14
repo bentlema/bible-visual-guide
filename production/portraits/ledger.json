@@ -5222,7 +5222,7 @@
       "dispatch": "db4bfe0368d1c8be4da9d538a05fe9a9",
       "worker": "foreground",
       "session": "6c0e609a-5c7c-4b09-aa23-aa0b03d12c59",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:18:21+00:00",
       "assigned_from": "38ce6cc48d8b7cf45cdb58251d547f8e821401ff",
       "execution_kind": "independent-portrait-batch",
@@ -5241,7 +5241,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "c7faedf31e7d6937f5696f445a7ec541adf0543f9198796a43ff8c3015752b1f"
+      "profile_record_sha256": "c7faedf31e7d6937f5696f445a7ec541adf0543f9198796a43ff8c3015752b1f",
+      "dispatch_head": "79b9ba0dc4c71cb46c9af344317d53100ffaaa4a",
+      "saved_at": "2026-12-14T18:20:20+00:00",
+      "original": {
+        "path": "production/portraits/originals/tidal.png",
+        "sha256": "d0956d27fc3e08e81fe2b45954451a9597414cd03009c8b2542a108cc310c457",
+        "bytes": 3617123
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/tidal-cffd4145d463bf6db57280e86d6648a0.json",
+        "sha256": "2e59981d71b81e2013c71792c0c2a7a0905ffcc002af867e647ecbd5647a76ba",
+        "bytes": 3113
+      }
     },
     "birsha": {
       "id": "e3a06fad88ffcea5bbfa2691b796a098",
@@ -5249,7 +5267,7 @@
       "dispatch": "b57a33b063e1ec8f75e2aa0fc4cbd1bb",
       "worker": "foreground",
       "session": "076d3704-24f6-4566-a96f-0ca522ffe317",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:18:21+00:00",
       "assigned_from": "38ce6cc48d8b7cf45cdb58251d547f8e821401ff",
       "execution_kind": "independent-portrait-batch",
@@ -5268,7 +5286,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "64770e9c8900bebcb88cca2fbf8c8568a7ca4283721dea141c229de6c459eb31"
+      "profile_record_sha256": "64770e9c8900bebcb88cca2fbf8c8568a7ca4283721dea141c229de6c459eb31",
+      "dispatch_head": "79b9ba0dc4c71cb46c9af344317d53100ffaaa4a",
+      "saved_at": "2026-12-14T18:20:20+00:00",
+      "original": {
+        "path": "production/portraits/originals/birsha.png",
+        "sha256": "fc90a694e99cf4d1fe87b385fa3c85f4f0af604bab1b59bbc5da69fbd38b4f80",
+        "bytes": 3650466
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1141,
+        "height": 1379
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/birsha-71ce62d5ba015a12be3a13fef826399f.json",
+        "sha256": "16c7de8d3686e0471e4590354549cb685c22f2a8d7329a5710f3c9a357336239",
+        "bytes": 3067
+      }
     },
     "shinab": {
       "id": "0b37093f6c1541936ddf22694bb83dd0",
@@ -5276,7 +5312,7 @@
       "dispatch": "79d9bed3194a3bb21ec31eb2298d8a68",
       "worker": "foreground",
       "session": "7ba3b498-4666-4369-af05-de09348c67c2",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T18:18:21+00:00",
       "assigned_from": "38ce6cc48d8b7cf45cdb58251d547f8e821401ff",
       "execution_kind": "independent-portrait-batch",
@@ -5295,7 +5331,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "d69efebac054b293f04528652686e16d12772a6109de63b9ada3f11089eadec9"
+      "profile_record_sha256": "d69efebac054b293f04528652686e16d12772a6109de63b9ada3f11089eadec9",
+      "dispatch_head": "79b9ba0dc4c71cb46c9af344317d53100ffaaa4a",
+      "saved_at": "2026-12-14T18:20:20+00:00",
+      "original": {
+        "path": "production/portraits/originals/shinab.png",
+        "sha256": "2cc44a6252a52e736b5636adc30868205ba56d73e43d0146dd5b772c47325e3d",
+        "bytes": 3519001
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/shinab-79bbdbe666352c5d940902d59720ecdd.json",
+        "sha256": "d0bdb52ae9007280c82a22fed9d03a12de8e7f245588fe69aae775c4775c066a",
+        "bytes": 3110
+      }
     }
   },
   "retired_zero_call_assignments": {

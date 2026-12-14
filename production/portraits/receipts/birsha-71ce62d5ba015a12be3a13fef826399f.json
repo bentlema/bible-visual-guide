@@ -1,0 +1,49 @@
+{
+  "person_id": "birsha",
+  "id": "e3a06fad88ffcea5bbfa2691b796a098",
+  "attempt": "71ce62d5ba015a12be3a13fef826399f",
+  "dispatch": "b57a33b063e1ec8f75e2aa0fc4cbd1bb",
+  "worker": "foreground",
+  "session": "076d3704-24f6-4566-a96f-0ca522ffe317",
+  "state": "saved",
+  "authorized_at": "2026-12-14T18:18:21+00:00",
+  "assigned_from": "38ce6cc48d8b7cf45cdb58251d547f8e821401ff",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-haran-shinab-2/admission.json",
+    "sha256": "4c93b486c60557b887876d15ca5e3dd311bc4dd6687c97b78742d69392c7873b",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/birsha-v1.txt",
+    "bytes": 1203,
+    "sha256": "dd5c525e62c6dd3f175e4f018fb9e89ca86eaad5da8e0f1369f3e8c28e698a61"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "64770e9c8900bebcb88cca2fbf8c8568a7ca4283721dea141c229de6c459eb31",
+  "dispatch_head": "79b9ba0dc4c71cb46c9af344317d53100ffaaa4a",
+  "saved_at": "2026-12-14T18:20:20+00:00",
+  "original": {
+    "path": "production/portraits/originals/birsha.png",
+    "sha256": "fc90a694e99cf4d1fe87b385fa3c85f4f0af604bab1b59bbc5da69fbd38b4f80",
+    "bytes": 3650466
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1141,
+    "height": 1379
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Birsha. Identity in Genesis 14:2: King named in the Siddim coalition. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: narrow face, pronounced chin. Eyes: hooded brown eyes, level brows. Nose: high bridge, blunt tip. Hair: dark loose waves, low hairline. Complexion: warm deep brown. Build: slight frame, straight shoulders. Garment: unbleached tunic, clay-red shoulder cloth. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/79b9ba0dc4c71cb46c9af344317d53100ffaaa4a#dispatch-b57a33b063e1ec8f75e2aa0fc4cbd1bb",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T18:19:13.580Z",
+  "returned_at": "2026-12-14T18:19:35.310Z"
+}
