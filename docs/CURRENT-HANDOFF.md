@@ -1,6 +1,17 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 13, 2026 at 23:31 MST at published production head `97dfdc96310f82df63d2eaf0b7c0f5dc038efc1b`. GitHub main is authoritative.
+Verified December 14, 2026 against [Dinah’s published save](https://github.com/bentlema/bible-visual-guide/commit/b31d57bda947ddf66cd3e7c13d8cc41ef12f1016). This checkpoint is on a separate branch to preserve the active foreground writer’s exact main head.
+
+## Asher through Joseph
+
+Nine priority originals now match their receipts and await individual owner review. The four newest saves are below. [Joseph’s attempt is now published](https://github.com/bentlema/bible-visual-guide/commit/00dd13eca739776a24f56b807d0aa33733fa902e). He is the fifth person in the [existing admission](../production/portraits/incidents/batches/20261214-asher-joseph/admission.json). Leave that session’s remaining transaction to its existing receiver. No new isolated failure was observed. Once the batch finishes, refresh the live selector before admitting another five.
+
+| Candidate | Original SHA-256 | Evidence |
+| --- | --- | --- |
+| [Asher v1](../production/portraits/originals/asher.png) | `e877d659b8d04f6ba977d58c49c39c5c7dd1ec61cd0034a8d8e8e1587526add2` | [Receipt](../production/portraits/receipts/asher-1d716531f99395257a3a8d57de468efa.json) |
+| [Issachar v1](../production/portraits/originals/issachar.png) | `2b7be844bf8774394e8c513bfedf0102500ec8395c85b4cbcf7f2d7c8203603b` | [Receipt](../production/portraits/receipts/issachar-709fe5d58c100c56b2f649f3b5c80053.json) |
+| [Zebulun v1](../production/portraits/originals/zebulun.png) | `1a14119d0a2071d6c7940335c95db37444c400c8f8557696ff954a6d95cc1f1b` | [Receipt](../production/portraits/receipts/zebulun-41e7db37b88a70b790da256f2a9253a7.json) |
+| [Dinah v1](../production/portraits/originals/dinah.png) | `bf4f322790dc99ed1edd64e953bb1c93b34717859065b0663ce7d19220fef223` | [Receipt](../production/portraits/receipts/dinah-04f5d333b50e7a44d5e5bffe1958265c.json) |
 
 ## Current production
 
@@ -13,12 +24,6 @@ Five independent first candidates were charged individually, rendered once each 
 | [Dan v1](../production/portraits/originals/dan.png) | `346c3ed9e15a3fe5dabb023d83c4aa049686b2011fc7af09a28a1ff83073e0ce` | [Receipt](../production/portraits/receipts/dan-0f80191616bfff6b2afdd848cd34b5c5.json) |
 | [Naphtali v1](../production/portraits/originals/naphtali.png) | `c032be1cd35eccd7cf933a7d5d41df910b4cf80a801e8dbf5abcfbd38c5c928b` | [Receipt](../production/portraits/receipts/naphtali-a8e36989279fa6cd3f9551e37814f1e0.json) |
 | [Gad v1](../production/portraits/originals/gad.png) | `3ac8955da21f7b5316c27f111e7276729712109673dfe3cfe8063479652cb307` | [Receipt](../production/portraits/receipts/gad-15579810ceda831844f9de8f895bddb1.json) |
-
-The ledger contains 43 saved attempts, one spent Isaac attempt and one unresolved Tubalcain dispatch. The 45 assignments represent 44 of 373 manifest identities. 329 identities remain unassigned. There was no new isolated failure in this batch.
-
-## Next eligible work
-
-The live selector returned **Asher, Issachar, Zebulun, Dinah, Joseph** after Gad's save. Refresh the selector before charging. Compare Asher against Gad when his first portrait is available, then assemble the ten-person comparison group. Pending owner reviews and correction requests hold only dependent artwork. [Owner direction](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7688875119) · [Reviewed serialized procedure](CONTINUOUS-PORTRAIT-PRODUCTION.md).
 
 ## Decisions and worker status
 
