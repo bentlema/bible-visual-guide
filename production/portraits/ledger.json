@@ -1603,6 +1603,33 @@
         "sha256": "9f1775c1505ddcbeba7e98c7bae495132024b84654c9b15c767e9868bd037f7d",
         "bytes": 3008
       }
+    },
+    "reuben": {
+      "id": "d2a86944a17ec2145df233174902332e",
+      "attempt": "fd0b28b830bc1b22833e0d6785668ec3",
+      "dispatch": "515075280b6b467dff47082037973f04",
+      "worker": "foreground",
+      "session": "a54daea1-710c-4855-b77a-15ae7d08ebf8",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T02:12:00+00:00",
+      "assigned_from": "f507e4b6ae78561fa64a4962b87510fd23280f87",
+      "execution_kind": "jacob-household-trial",
+      "admission": {
+        "path": "production/portraits/incidents/jacob-trial-admission.json",
+        "sha256": "f4a209582d3841275cdc7c1842597d1eef43fdb3cbb5f078c463a41bb6938c1a",
+        "bytes": 414
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/reuben-v1.txt",
+        "bytes": 1226,
+        "sha256": "925c379fbcd36b1f2893c8cd5e7dae9108a6aff310441a23cf256ff0c502c1e4"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "f27d8fc917cac5d3cc87db20b6b69d84d1491a466ea290d8623244bb53fbee04"
     }
   },
   "retired_zero_call_assignments": {
