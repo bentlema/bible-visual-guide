@@ -6430,6 +6430,87 @@
         "sha256": "f6d575d8ccb0afc2eaefb4856ab064dfd136345ffd55542b2bdbe10308f3f463",
         "bytes": 3174
       }
+    },
+    "reumah": {
+      "id": "98707fef0052749f43dd07d42a77df2f",
+      "attempt": "6fe40a539635d5c8f4cb5c57466ccc5a",
+      "dispatch": "a1ecb6401f1010c3cedefcd0b292fb5c",
+      "worker": "foreground",
+      "session": "5c22a396a2c85bf6085eb698d657d098",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T21:09:18+00:00",
+      "assigned_from": "913b2acd1deb414489daf3c0e5e2d44766af4ec5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-aram-gaham-a/admission.json",
+        "sha256": "dfc79513f22f97778f3fd5fadab8a2b3f04c4fba7fe2ad7b0233163ce36b5dd7",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/reumah-v1.txt",
+        "bytes": 1207,
+        "sha256": "b2c42ca73608a4c25b99532477b6155420560c2915366d805f127dc343f34670"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "f47be434fcd2df2e30ac77e0437877b4abd1637a1da43e41319d5fc0e46eaf3c"
+    },
+    "tebah": {
+      "id": "52e0288428ac37a0f7f3e8bc942876d7",
+      "attempt": "15fa8b84563cfa6d79e6b1d59cf644a5",
+      "dispatch": "360003a16031e0202c8b60f4ca225863",
+      "worker": "foreground",
+      "session": "256c8f31aa52e14273e2881faabf1f04",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T21:09:18+00:00",
+      "assigned_from": "913b2acd1deb414489daf3c0e5e2d44766af4ec5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-aram-gaham-b/admission.json",
+        "sha256": "27f38f79e18197d44836c7d4ce71ae42c4f2adf6f63b8278f47ca9bde4336889",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/tebah-v1.txt",
+        "bytes": 1231,
+        "sha256": "b048e3e5f11b2eab54a86286fba00f307991bdd966080ec64e5609536bde52c6"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "4044b55e9955361fdc3f2a9c28c1ef70ed6eb3848e0d0a96d1e043dc7f09019a"
+    },
+    "gaham": {
+      "id": "7fc8b412372b6122d7cccdaa7bbca899",
+      "attempt": "15842d8cc7bc37c39e454ef6847638d1",
+      "dispatch": "f976a80027ff8970cc78cd6a7d42e011",
+      "worker": "foreground",
+      "session": "3e9a683253f3b3271feeef437881795a",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T21:09:18+00:00",
+      "assigned_from": "913b2acd1deb414489daf3c0e5e2d44766af4ec5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-aram-gaham-c/admission.json",
+        "sha256": "bacba153745395a3edfba12c4b97d00bf3686cdb387c26f99a0102fa976b40bc",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/gaham-v1.txt",
+        "bytes": 1228,
+        "sha256": "5a05566c17ab2c7f5aa466db20872b6e858602b764b9b5df10ccaee4de4580c2"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "ed89f5763d097068e1f2d8ea8cdbe9ad55f266bff7ea52ea600658608c405fa1"
     }
   },
   "retired_zero_call_assignments": {
