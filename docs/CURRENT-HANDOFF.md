@@ -1,18 +1,20 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 14 at 08:51 MST against the [Salah save](https://github.com/bentlema/bible-visual-guide/commit/891663436f0fe39e216955c789c167f09b58ad95) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49326141479).
+Verified December 14 at 09:48 MST against the [Sheleph save](https://github.com/bentlema/bible-visual-guide/commit/72e23bb007d62c5f0fdb88f0867b246a353ffbab) and [successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49338792779).
 
 ## Current production and owner review
 
 Mark approved the 33 exact v1 likenesses shown in the four pinned indices at 05:29:47 MST on December 14. [Owner decisions, originals, receipt fingerprints and comparison indices](../production/portraits/keys/20261214-owner-review-33/owner-decisions.json). Recorded coverage is 85 of 387 identities. Each reviewed original was verified against its published receipt and the live ledger at `460c938a079586da93704145c35b4e7ae2b4cd07`.
 
-Seventeen exact first portraits await Mark’s decision. Uz son of Aram, Hul, Gether, Mash and Salah each have a published v1 original and receipt. [New individual keys and full-resolution comparison](../production/portraits/keys/20261214-uz-salah/README.md) · [Exact fingerprints](../production/portraits/keys/20261214-uz-salah/receipt.json) · [Independent visual review](../production/portraits/keys/20261214-uz-salah/visual-review.md).
+Twenty-two exact first portraits await Mark’s decision. Eber, Peleg, Joktan, Almodad and Sheleph each have a published v1 original and receipt. [Individual labeled keys and comparison](../production/portraits/keys/20261214-eber-sheleph/README.md) · [Exact fingerprints](../production/portraits/keys/20261214-eber-sheleph/receipt.json) · [Independent visual review](../production/portraits/keys/20261214-eber-sheleph/visual-review.md).
+
+Uz son of Aram, Hul, Gether, Mash and Salah each have a published v1 original and receipt. [New individual keys and full-resolution comparison](../production/portraits/keys/20261214-uz-salah/README.md) · [Exact fingerprints](../production/portraits/keys/20261214-uz-salah/receipt.json) · [Independent visual review](../production/portraits/keys/20261214-uz-salah/visual-review.md).
 
 Heth, Elam, Asshur, Arphaxad and Lud each have a published first portrait and receipt. All five remain pending owner review. Their [individual labeled keys, comparison sheet](../production/portraits/keys/20261214-heth-lud/README.md) and [original and receipt fingerprints](../production/portraits/keys/20261214-heth-lud/receipt.json) cover this batch.
 
 The [earlier seven](../production/portraits/keys/20261214-seba-sidon/README.md) are Seba, Havilah son of Cush, Raamah, Sabtecha, Sheba son of Raamah, Dedan son of Raamah and Sidon.
 
-The ledger contains 88 saved attempts. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
+The ledger contains 93 saved attempts. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
 
 Sabtah’s [published charge](https://github.com/bentlema/bible-visual-guide/commit/05d2bf40ef85c0458e2c910c9f224aff56efc672) precedes a receiving-process failure during CI exchange. No native call was made. Its charge stays isolated. [Exact manual recovery packet](../production/portraits/incidents/batches/20261214-sabtah-dedan-son-of-raamah/manual-recovery.md).
 
@@ -20,7 +22,7 @@ Aram son of Shem’s published charge is isolated. The receiver read an extra em
 
 ## Next eligible work
 
-At the Salah save, the live selector returned **eber, peleg, joktan, almodad, sheleph**. Recheck live main before claiming.
+At the Sheleph save, the live selector returned **hazarmaveth, jerah, hadoram, uzal, diklah**. Recheck live main before claiming.
 
 ## Decisions and worker status
 
