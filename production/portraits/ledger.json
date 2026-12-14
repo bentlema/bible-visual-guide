@@ -4412,7 +4412,7 @@
       "dispatch": "355a6a1692675a2c3b041262a349f7d1",
       "worker": "foreground",
       "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T17:31:46+00:00",
       "assigned_from": "3500a9f53a66140b37a14aeca28505336733a6fa",
       "execution_kind": "independent-portrait-batch",
@@ -4431,7 +4431,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "64fb3a1dfb478d6fef91dbc772f33fa342ca849cb0b4f925c0e2531377174015"
+      "profile_record_sha256": "64fb3a1dfb478d6fef91dbc772f33fa342ca849cb0b4f925c0e2531377174015",
+      "dispatch_head": "64af8811014d226edde8b04795e770da3a87eccb",
+      "saved_at": "2026-12-14T17:36:51+00:00",
+      "original": {
+        "path": "production/portraits/originals/uzal.png",
+        "sha256": "da00e6f36bea6ad3c813771e129325a0a31f58456e25c72b5c3c35845bd16b5d",
+        "bytes": 3506925
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/uzal-dbbc82eb703d6e19a731cb0b9d028b58.json",
+        "sha256": "a49095f28e30dfb054ec0d9b1d43fcaf23eaa2e29415408c2231629e682b6727",
+        "bytes": 3124
+      }
     }
   },
   "retired_zero_call_assignments": {
