@@ -1,0 +1,15 @@
+{
+  "person": "bethuel",
+  "execution": "/root/worker_c",
+  "dispatch": "3ce90a28b2026f0b7cc0d5b503665e50",
+  "charge": "adabe2e95ac437b15aa7a4a9882e417826408114",
+  "sha256": "309e569a0c80f2a604b82c781c1c13a10f85326cb2bb254a9ef3545598400a42",
+  "blob": "71f2c1e292167e1a7bcfae924226f15fde91d298",
+  "bytes": 3532004,
+  "submitted_at": "2026-12-14T21:07:40.223Z",
+  "returned_at": "2026-12-14T21:07:59.917Z",
+  "outcome": "original-returned",
+  "provider_usage": "unavailable",
+  "recovery": "recovery/portrait-3ce90a28b2026f0b7cc0d5b503665e50",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/adabe2e95ac437b15aa7a4a9882e417826408114#dispatch-3ce90a28b2026f0b7cc0d5b503665e50"
+}
