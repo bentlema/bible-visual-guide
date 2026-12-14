@@ -1,0 +1,15 @@
+{
+  "person": "zohar-father-of-ephron",
+  "execution": "/root/worker_c",
+  "dispatch": "cd2dd68969b7c16ddc9eb496cce5b6e9",
+  "charge": "4c56ed7b5214e1f142ebc2ff090c2cb63dbd87d0",
+  "sha256": "1d6a9b52656e275eafe450f73dd8b021f2bdc4ebf3aa8b5a4a8fff5958fb6562",
+  "blob": "89b113575189f063b15b8e0e4d420486e38da596",
+  "bytes": 3568074,
+  "submitted_at": "2026-12-14T22:05:00.340Z",
+  "returned_at": "2026-12-14T22:05:17.300Z",
+  "outcome": "original-returned",
+  "provider_usage": "unavailable",
+  "recovery": "recovery/portrait-cd2dd68969b7c16ddc9eb496cce5b6e9",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/4c56ed7b5214e1f142ebc2ff090c2cb63dbd87d0#dispatch-cd2dd68969b7c16ddc9eb496cce5b6e9"
+}
