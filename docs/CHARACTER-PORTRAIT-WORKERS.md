@@ -1,5 +1,7 @@
 # Issue 18 character reference workers
 
+**Current continuation:** follow [continuous portrait production](CONTINUOUS-PORTRAIT-PRODUCTION.md) for bounded serial batches. Saved candidates remain pending for owner review while the next independent identity proceeds. The one-portrait A/B occurrence contract below remains the historical scheduled-slot procedure; it does not impose an owner-review wait on the foreground batch path.
+
 The portrait workflow uses existing task slots 000004 and 000005 and independent Reviewer 000006. The native call covers one named assignment in one fresh occurrence. It produces one pending candidate. Owner decisions and deterministic comparison keys are separate. The coordinator owns scheduling; a local command never schedules a task or generates pixels.
 
 ## Publish the release inputs

@@ -1,5 +1,7 @@
 # One worker, three Jacob-household portraits
 
+**Completed historical trial.** Zilpah, Reuben and Simeon's first portraits are saved, and the separate Simeon v2 correction is saved. Do not rerun this three-name assignment. Continue eligible identities through [continuous portrait production](CONTINUOUS-PORTRAIT-PRODUCTION.md), which reuses this charge/save process with a fresh bounded admission. Pending likeness decisions do not block unrelated first portraits.
+
 Issue #21 authorizes a bounded production test in order: Zilpah, Reuben, Simeon. This implementation is unarmed. A draft PR or passing fixture does not authorize an image. Merge only after independent review of the exact implementation, production bridge, and CI. Keep A/B held, C and Watchdog paused, narrative production disabled, and every prior charge. Bilhah is complete. Saved trial originals await review; an individual likeness approval belongs to Mark.
 
 ## Admission in the receiving execution
