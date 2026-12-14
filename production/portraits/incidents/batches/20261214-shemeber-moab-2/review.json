@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/roster_review",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-shemeber-moab-2/review.json",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-shemeber-moab-2/source.json",
+    "sha256": "591c0899b1b7570d74cbf0c988bbaacfc4aeca3bd6c4696adaa8bb25ca6c171e",
+    "bytes": 4354
+  },
+  "findings": "Independent review of ordered worker assignments, manifest, source, controls and exact implementation for this foreground production batch."
+}

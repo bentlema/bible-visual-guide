@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-shemeber-moab-2/source.json",
+    "sha256": "591c0899b1b7570d74cbf0c988bbaacfc4aeca3bd6c4696adaa8bb25ca6c171e",
+    "bytes": 4354
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-shemeber-moab-2/review.json",
+    "sha256": "78a53d013e7f450482201dd3279734d1f19bc265144bcd62ffa3ea9194666717",
+    "bytes": 631
+  }
+}
