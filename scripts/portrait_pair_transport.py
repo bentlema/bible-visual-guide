@@ -115,7 +115,14 @@ def take(directory, key, session, slot):
             write_once(root / "halted", b"expired unresolved dispatch")
         if (root / "halted").exists() or expired(request["expires_at"]):
             raise ValueError("Dispatch is suspended or expired")
-        write_once(directory / "consumed", signed(request, key))
+        # Keep one dispatch spent across both slot directories, including after
+        # a receiver restart. A partial write may strand a charge for recovery.
+        release = signed(request, key)
+        write_once(root / ("release-" + request["dispatch"]), release)
+        write_once(directory / "consumed", release)
+        if expired(request["expires_at"]):
+            write_once(root / "halted", b"release expired during durable publication")
+            raise ValueError("Dispatch expired during release")
     return request
 
 

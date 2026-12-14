@@ -6,6 +6,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from unittest.mock import patch
 
 SCRIPTS = Path(__file__).resolve().parents[1] / "scripts"
 sys.path.insert(0, str(SCRIPTS))
@@ -86,3 +87,23 @@ class MailboxTests(unittest.TestCase):
                     "--original", root / "missing.png"], capture_output=True)
                 self.assertNotEqual(result.returncode, 0)
                 self.assertTrue((root / "halted").is_file())
+
+    def test_same_dispatch_cannot_be_released_to_another_slot(self):
+        first = self.futures["first"]
+        t.take(first.directory, self.keys["first"], "fixture", "first")
+        request = first.request
+        second = t.submit(self.root / "second", self.keys["second"], "second",
+                          request["person"], request["charge"], request, request["expires_at"])
+        with self.assertRaises(FileExistsError):
+            t.take(second.directory, self.keys["second"], "fixture", "second")
+        self.assertFalse((second.directory / "consumed").exists())
+
+    def test_expiry_during_publication_spends_release_and_stops_sibling(self):
+        first = self.futures["first"]
+        with patch.object(t, "expired", side_effect=lambda stamp: (first.directory / "consumed").exists()):
+            with self.assertRaisesRegex(ValueError, "expired during release"):
+                t.take(first.directory, self.keys["first"], "fixture", "first")
+        self.assertTrue((self.root / ("release-" + first.request["dispatch"])).exists())
+        second = self.futures["second"]
+        with self.assertRaisesRegex(ValueError, "suspended"):
+            t.take(second.directory, self.keys["second"], "fixture", "second")
