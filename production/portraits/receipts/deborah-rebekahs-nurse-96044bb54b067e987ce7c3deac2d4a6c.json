@@ -1,0 +1,49 @@
+{
+  "person_id": "deborah-rebekahs-nurse",
+  "id": "6181bf78b4e51835189b3fef3c8a42cd",
+  "attempt": "96044bb54b067e987ce7c3deac2d4a6c",
+  "dispatch": "e69c06601caebbd71860db9da2a5e2a8",
+  "worker": "foreground",
+  "session": "095a9b311c47425670cd1ca51faa31a0",
+  "state": "saved",
+  "authorized_at": "2026-12-14T22:06:55+00:00",
+  "assigned_from": "a83f2cc7259d334bfe1be70bf35214217cc3c122",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-thahash-midian-a/admission.json",
+    "sha256": "e336a7f3b58258ab3a0c7a3dfe62107eab03f8a820f7bf0c5f868f9a78000d3a",
+    "bytes": 438
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/deborah-rebekahs-nurse-v1.txt",
+    "bytes": 1234,
+    "sha256": "0451103174302fffa0c29ee353d618e24715cc26255481c92f4fd98c55d3ed5a"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "2e8c86213353e899993847b2ed1340044ecc410471f98b747cd5182cdfe0c1bd",
+  "dispatch_head": "601032451ccbe44c8f2a511e0225129827fab221",
+  "saved_at": "2026-12-14T22:08:29+00:00",
+  "original": {
+    "path": "production/portraits/originals/deborah-rebekahs-nurse.png",
+    "sha256": "c59a563fc568398e0fd299eca750ad78be7b42b6e608a79e4842b8c3494e6376",
+    "bytes": 3534528
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1111,
+    "height": 1415
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Deborah. Identity in Genesis 24:59: Rebekah's nurse, named at 35:8. Physical details below are proposed artistic choices unless the passage states them. Mature attendant at departure (24:59); use a separate late-life stage for the death notice (35:8). Face: broad square jaw, narrow temples. Eyes: wide brown eyes, heavy inner brows. Nose: low bridge, broad nostrils. Hair: black close curls, high forehead. Complexion: light olive, warm undertones. Build: tall, sloping shoulders. Garment: oatmeal-colored woven tunic with muted rust edging. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/601032451ccbe44c8f2a511e0225129827fab221#dispatch-e69c06601caebbd71860db9da2a5e2a8",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T22:07:25.926Z",
+  "returned_at": "2026-12-14T22:07:43.151Z"
+}

@@ -6707,7 +6707,7 @@
       "dispatch": "e69c06601caebbd71860db9da2a5e2a8",
       "worker": "foreground",
       "session": "095a9b311c47425670cd1ca51faa31a0",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T22:06:55+00:00",
       "assigned_from": "a83f2cc7259d334bfe1be70bf35214217cc3c122",
       "execution_kind": "independent-portrait-batch",
@@ -6726,7 +6726,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "2e8c86213353e899993847b2ed1340044ecc410471f98b747cd5182cdfe0c1bd"
+      "profile_record_sha256": "2e8c86213353e899993847b2ed1340044ecc410471f98b747cd5182cdfe0c1bd",
+      "dispatch_head": "601032451ccbe44c8f2a511e0225129827fab221",
+      "saved_at": "2026-12-14T22:08:29+00:00",
+      "original": {
+        "path": "production/portraits/originals/deborah-rebekahs-nurse.png",
+        "sha256": "c59a563fc568398e0fd299eca750ad78be7b42b6e608a79e4842b8c3494e6376",
+        "bytes": 3534528
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1111,
+        "height": 1415
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/deborah-rebekahs-nurse-96044bb54b067e987ce7c3deac2d4a6c.json",
+        "sha256": "bb5cab2f9ba7f6c0b4bed15dde32b2db1fa831222df1e41d6ea0e70a0ebb8faa",
+        "bytes": 3144
+      }
     },
     "keturah": {
       "id": "b95bde2429af14414b39a7ea106f27d9",
@@ -6734,7 +6752,7 @@
       "dispatch": "eacbc8db8990b5c08e37a5ab8846c65c",
       "worker": "foreground",
       "session": "7421e66eea29f4b19ceecba398e84b71",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T22:06:55+00:00",
       "assigned_from": "a83f2cc7259d334bfe1be70bf35214217cc3c122",
       "execution_kind": "independent-portrait-batch",
@@ -6753,7 +6771,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "8b37b9ce21f55beee1fd28295f91b24d4eb00ef56e08010263c8d6c6490f7f10"
+      "profile_record_sha256": "8b37b9ce21f55beee1fd28295f91b24d4eb00ef56e08010263c8d6c6490f7f10",
+      "dispatch_head": "601032451ccbe44c8f2a511e0225129827fab221",
+      "saved_at": "2026-12-14T22:08:29+00:00",
+      "original": {
+        "path": "production/portraits/originals/keturah.png",
+        "sha256": "f54b0c52911b7c2733346d9ecbdcd58e44baa0869222411e0b42ece6b30ffedb",
+        "bytes": 3975708
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1122,
+        "height": 1402
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/keturah-7493f1f1f6ec70ad8fd046ef1b5ca63f.json",
+        "sha256": "2bcfe53d5f6a3e69862437daab2c7bed507302c5fe99a86a51b1cd43f5b2a05a",
+        "bytes": 3089
+      }
     },
     "zimran": {
       "id": "36816c796a8d0edc63e86e9522ccf29c",
@@ -6761,7 +6797,7 @@
       "dispatch": "20645a6f3e42543e1012799b0b7bb2e2",
       "worker": "foreground",
       "session": "dfb93376e6f2394ad6fbd247ce858687",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T22:06:55+00:00",
       "assigned_from": "a83f2cc7259d334bfe1be70bf35214217cc3c122",
       "execution_kind": "independent-portrait-batch",
@@ -6780,7 +6816,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "d5634a4134f7e34b6ef42003cbbccdaeeccdb5114ec65de6d4f7084c17f32d03"
+      "profile_record_sha256": "d5634a4134f7e34b6ef42003cbbccdaeeccdb5114ec65de6d4f7084c17f32d03",
+      "dispatch_head": "601032451ccbe44c8f2a511e0225129827fab221",
+      "saved_at": "2026-12-14T22:08:29+00:00",
+      "original": {
+        "path": "production/portraits/originals/zimran.png",
+        "sha256": "caf6528a9c720a4b82ede60f4c0f9a02ad5984e946ce8d67bd91eefbedea18fe",
+        "bytes": 3542802
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/zimran-ee6804546aa6820d4223ec44d4771a75.json",
+        "sha256": "85f54ee6647f310234b63845c7088f3014f0487129274407256ef45919d950f5",
+        "bytes": 3097
+      }
     }
   },
   "retired_zero_call_assignments": {
