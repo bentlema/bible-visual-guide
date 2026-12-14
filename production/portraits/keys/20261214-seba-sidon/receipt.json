@@ -1,0 +1,182 @@
+{
+  "source_commit": "7ba08093563004905188c475a1227aa47a524391",
+  "members": [
+    {
+      "person_id": "seba",
+      "reference": "Genesis 10:7",
+      "original": {
+        "path": "production/portraits/originals/seba.png",
+        "sha256": "b0f7613ef83f8ed373f1087843d21d24933670dd0c38b8dc857e493e7df9d46a",
+        "bytes": 3317799
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/seba-48ba124f9cfebb9c156e353aca912e0a.json",
+        "sha256": "36389548457487305f0fce9ebeaf0d56e54b9455cce6706a1493c7c2730879f4",
+        "bytes": 3098
+      },
+      "key": "seba-key.png",
+      "key_sha256": "7109d349b71fa80130f40e3b8a725275abacb732a459c4e26a05c4d86ed5ae80",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "havilah-son-of-cush",
+      "reference": "Genesis 10:7",
+      "original": {
+        "path": "production/portraits/originals/havilah-son-of-cush.png",
+        "sha256": "ec332deca761a251958c86f019f8b4ca207a0c2dc7c73eea2ded102d108759ab",
+        "bytes": 3689262
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/havilah-son-of-cush-315b981d65ced018de92e51825195c05.json",
+        "sha256": "874c124216a8dfe0ffcde36fe7fb0ab0421a1b9f3939317255d4d0eca86e3d50",
+        "bytes": 3166
+      },
+      "key": "havilah-son-of-cush-key.png",
+      "key_sha256": "29e15128cdb4ba11bd7ac81547839556c0ed657f2364fb73a30d23b6896df715",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "raamah",
+      "reference": "Genesis 10:7",
+      "original": {
+        "path": "production/portraits/originals/raamah.png",
+        "sha256": "e480f528f22c139a94eb6a71f0d51bcf4b5fd1bfa4bf57692ebb324ea168d4b6",
+        "bytes": 3307994
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/raamah-e541141b7a1fb9f28bb241161e1a42e6.json",
+        "sha256": "e7093366e8360bf86e452a95699b4bca218fa7dff46c9466da7aa8d18c1dc032",
+        "bytes": 3071
+      },
+      "key": "raamah-key.png",
+      "key_sha256": "0df93aade84a753a36f92c1bcade9330ed6c646daba29665f10c89aca07f79f4",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "sabtecha",
+      "reference": "Genesis 10:7",
+      "original": {
+        "path": "production/portraits/originals/sabtecha.png",
+        "sha256": "9b48be97325f83eb082e5f4ba1a054578182aa3776c4cdeffe20bb37e27a9dfb",
+        "bytes": 3442596
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/sabtecha-a0d8dddd9070c2bc25a30e84963083b2.json",
+        "sha256": "220fff0904fb789fddc373b76dbc0f5c4c8f0032c75759cb497483aa6cac1c10",
+        "bytes": 3085
+      },
+      "key": "sabtecha-key.png",
+      "key_sha256": "f4f2e96189415afc084774efe4280d2964cb5258bf97af8c7deda1087205888f",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "sheba-son-of-raamah",
+      "reference": "Genesis 10:7",
+      "original": {
+        "path": "production/portraits/originals/sheba-son-of-raamah.png",
+        "sha256": "8db7a3f85e22e6e06663bca83e51f2bb206f823229afb096153f5fcb18b68b2f",
+        "bytes": 3464051
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/sheba-son-of-raamah-7373fbd162fd59a42e7ae3fac8dd108a.json",
+        "sha256": "e7ab2b063b32f7b7f87d4c02fe6f38c61fe695f504693ace2120acb897ba9cac",
+        "bytes": 3109
+      },
+      "key": "sheba-son-of-raamah-key.png",
+      "key_sha256": "c9ef68f3ac51efbaeaa730096eb3e84be1d8527158b6135ec18a1631df20f8ca",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "dedan-son-of-raamah",
+      "reference": "Genesis 10:7",
+      "original": {
+        "path": "production/portraits/originals/dedan-son-of-raamah.png",
+        "sha256": "a8bd8024b93e4c64a9adb8df8c777b63abda6ecf689a56371503b2c5887d7e96",
+        "bytes": 3458217
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/dedan-son-of-raamah-3d4d12980819dca9445e44e2948b8d09.json",
+        "sha256": "7ebc972a867da6baf02621db6fd800af99ad9123d2310227e59a9ca1686bc162",
+        "bytes": 3125
+      },
+      "key": "dedan-son-of-raamah-key.png",
+      "key_sha256": "e90c2d96112c4a8152d07ba6d25695c94f2a2096146c1935285940a2d2d88703",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "sidon",
+      "reference": "Genesis 10:15",
+      "original": {
+        "path": "production/portraits/originals/sidon.png",
+        "sha256": "9e8c91451dd8e192a944a1395ccfd4823a8d399c5062f4f75c6977482adf1523",
+        "bytes": 3496054
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/sidon-f4d1b4b23acc885ec7437a0133d08520.json",
+        "sha256": "67c7ca0120c4d78f50fab7c0bef9735a9173139ff8394783caa50ea8f0af24b7",
+        "bytes": 3091
+      },
+      "key": "sidon-key.png",
+      "key_sha256": "9aa9a9cf95ddb66d9d3e443252096877dcdc91abbecd8dd02ece6dec79410b70",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      5490,
+      3136
+    ],
+    "sha256": "b4dc3b8adf3ddc58f6f7dd24f2326b5bf9869a2bbb9f1b48256aa8499714e876",
+    "bytes": 8544076
+  }
+}
