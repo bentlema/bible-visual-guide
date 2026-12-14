@@ -1,34 +1,34 @@
 # Current handoff — Visual Bible Guide
 
-Verified December 14, 2026 at 00:09 MST against the [last saved original on main](https://github.com/bentlema/bible-visual-guide/commit/c17fcf64c6b979cf1e9c9c6adf2f5181ee2d5a24).
+Verified December 14, 2026 at 01:45 MST against [the fifth saved original](https://github.com/bentlema/bible-visual-guide/commit/4bc388487759bf6c96c3ae969b96f21ea939c827) and [its successful push validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49246754879).
 
 ## Current production and owner review
 
-Ten v1 candidates across two completed five-person batches await Mark’s individual likeness decisions. The [ten-person comparison](../production/portraits/keys/20261214-levi-joseph/comparison-key.jpg), [full-resolution individual keys](../production/portraits/keys/20261214-levi-joseph/README.md) and [checksum index with original and receipt paths](../production/portraits/keys/20261214-levi-joseph/receipt.json) cover Levi, Judah, Dan, Naphtali, Gad, Asher, Issachar, Zebulun, Dinah and Joseph.
+Fifteen first portraits in the three most recent groups await Mark's individual likeness decisions. Review [Naamah, Cainan, Mahalaleel, Jared and Enoch son of Jared](../production/portraits/keys/20261214-naamah-enoch/comparison-key.jpg), their [individual full-resolution keys](../production/portraits/keys/20261214-naamah-enoch/README.md), [independent review](../production/portraits/keys/20261214-naamah-enoch/visual-review.md) and [checksum index](../production/portraits/keys/20261214-naamah-enoch/receipt.json). The earlier [Levi through Joseph comparison](../production/portraits/keys/20261214-levi-joseph/comparison-key.jpg) and [individual keys](../production/portraits/keys/20261214-levi-joseph/README.md) cover the other ten. Independent first candidates continue while likeness decisions are pending.
 
-Asher, Issachar, Zebulun, Dinah and Joseph each received one native image call under the [reviewed admission](../production/portraits/incidents/batches/20261214-asher-joseph/admission.json). Each published original matches the staged native bytes. Charge and save validation passed for all five. [Final save CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49232373189) · [Independent visual review](../production/portraits/keys/20261214-levi-joseph/visual-review.md) · [Prior batch review](../production/portraits/keys/20261214-levi-gad/visual-review.md).
+Compare Jared and Enoch son of Jared first. The independent reviewer found closely similar brows, noses, swept hair and beards even with the clothing covered. All five decisions remain open.
 
-For likeness review, compare Issachar and Zebulun first, then Asher alongside Issachar and Levi. Compare facial features with the clothing cropped out. Gad's longer chestnut waves distinguish him from Asher.
+Five calls returned five originals. Naamah’s receiving process closed after the [charge](https://github.com/bentlema/bible-visual-guide/commit/e3b365cf1125328f8fdd8183f84c621adfb85c17). The originating Coordinator recovered the exact staged file, verified all 3,619,905 bytes against the native return and [published the original and receipt](https://github.com/bentlema/bible-visual-guide/commit/893aee873729f129385c7daaef2293295877cb80). Recovery is complete. A [fresh four-person admission](../production/portraits/incidents/batches/20261214-cainan-enoch/admission.json) covered only the unused identities. Each subsequent save passed push validation before the worker advanced.
 
-| New v1 original | SHA-256 | Receipt |
+| First original | SHA-256 | Provenance |
 | --- | --- | --- |
-| [Asher](../production/portraits/originals/asher.png) | `e877d659b8d04f6ba977d58c49c39c5c7dd1ec61cd0034a8d8e8e1587526add2` | [Receipt](../production/portraits/receipts/asher-1d716531f99395257a3a8d57de468efa.json) |
-| [Issachar](../production/portraits/originals/issachar.png) | `2b7be844bf8774394e8c513bfedf0102500ec8395c85b4cbcf7f2d7c8203603b` | [Receipt](../production/portraits/receipts/issachar-709fe5d58c100c56b2f649f3b5c80053.json) |
-| [Zebulun](../production/portraits/originals/zebulun.png) | `1a14119d0a2071d6c7940335c95db37444c400c8f8557696ff954a6d95cc1f1b` | [Receipt](../production/portraits/receipts/zebulun-41e7db37b88a70b790da256f2a9253a7.json) |
-| [Dinah](../production/portraits/originals/dinah.png) | `bf4f322790dc99ed1edd64e953bb1c93b34717859065b0663ce7d19220fef223` | [Receipt](../production/portraits/receipts/dinah-04f5d333b50e7a44d5e5bffe1958265c.json) |
-| [Joseph](../production/portraits/originals/joseph.png) | `0f169088116fcec058bec9ec11a3d78292af858b9ce252afc62fcc5fb45cb940` | [Receipt](../production/portraits/receipts/joseph-d3fee1b5aefbb2145c46a1739d89df0c.json) |
+| [Naamah](../production/portraits/originals/naamah.png) | `c3fcc9dc36aa79972e499111efe3e15ceac14f0c874dad73218f3efe09c77ed5` | [Receipt](../production/portraits/receipts/naamah-1168d082e893fa4f76cd26665c7ef00c.json) |
+| [Cainan](../production/portraits/originals/cainan.png) | `efcfea716adfd7c6c76f5e0c99b646158eed914e7e222d9f5019d306ad93205c` | [Receipt](../production/portraits/receipts/cainan-29c2445664d5f247956952a299ac4920.json) |
+| [Mahalaleel](../production/portraits/originals/mahalaleel.png) | `883f6248812205b06dc96b43f6c320a4906bd40fdacd3727bf0672662bac01f8` | [Receipt](../production/portraits/receipts/mahalaleel-1d04566ad764eeeddc8595ef50d66a51.json) |
+| [Jared](../production/portraits/originals/jared.png) | `11ccdc4f4d9c43cb6a7603520214d0c0d0f9e39c30e238d415e02829e349c910` | [Receipt](../production/portraits/receipts/jared-2475ef6321b47ea51d1de5ab9cc6e9ab.json) |
+| [Enoch](../production/portraits/originals/enoch-son-of-jared.png) | `7d49ed658d1a5440ad7277b810037e12b848158e005c870f90e70478c830dfed` | [Receipt](../production/portraits/receipts/enoch-son-of-jared-a9b743647508603573b23f663f1a9ca4.json) |
 
-The ledger contains 48 saved attempts, one spent Isaac attempt and the historical unresolved Tubalcain dispatch. 50 assignments represent 49 of 373 identities because Simeon v2 is a separate version. 324 identities remain unassigned. Both recent batches completed without a new isolated failure.
+The ledger has 53 saved attempts across all runs, one spent Isaac attempt and the historical unresolved Tubalcain dispatch. 319 authorized identities remain unassigned.
 
 ## Next eligible work
 
-The live selector returned **naamah, cainan, mahalaleel, jared, enoch-son-of-jared**. Recheck live eligibility at the next invocation and skip any since claimed. Continue the [serialized procedure](CONTINUOUS-PORTRAIT-PRODUCTION.md) under [Mark’s direction](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7688875119). Independent people can proceed while all ten likenesses await review.
+The live selector returned **methuselah, lamech-father-of-noah, canaan, gomer, magog**. Recheck live eligibility at the next invocation and continue the [serialized procedure](CONTINUOUS-PORTRAIT-PRODUCTION.md) under [Mark’s direction](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7688875119).
 
 ## Decisions and worker status
 
-52 distinct identities have recorded owner approval at this checkpoint. Bilhah is finished. [Zilpah v1](../production/portraits/keys/jacob-household-trial/owner-decisions.json), [Reuben v1 and Simeon v2](../production/portraits/keys/simeon-v2-review/owner-decisions.json) have exact-version approvals. Preserve the historical unapproved Simeon v1.
+52 distinct identities have recorded owner approval at the last owner-decision checkpoint. Bilhah is finished. [Zilpah v1](../production/portraits/keys/jacob-household-trial/owner-decisions.json), [Reuben v1 and Simeon v2](../production/portraits/keys/simeon-v2-review/owner-decisions.json) have exact-version approvals. Preserve the historical unapproved Simeon v1.
 
-000003 was verified active on its hourly schedule during this batch. Actual worker readbacks showed A and B finished with the historical Tubalcain/Lamech holds, Reviewer finished, C and Watchdog paused. The independent batch reviewer worked in the foreground session. Actual production is evidenced by the linked receipts for both batches. Narrative release remains disabled.
+000003 was verified active on its hourly schedule during this batch. Actual worker readbacks showed A and B finished with the historical Tubalcain/Lamech holds, Reviewer finished, C and Watchdog paused. The independent batch reviewer worked in the foreground session. Actual production is evidenced by the linked receipts for each completed original. Narrative release remains disabled.
 
 ## Limits and isolated recovery
 
