@@ -1,0 +1,11 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "Independent foreground admission reviewer /root/review",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-sabtah-dedan-son-of-raamah/review.json",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-sabtah-dedan-son-of-raamah/source.json",
+    "sha256": "a8df32d6e51fc6f1fd57bd1cbc71fa3a85f927b1c7cabddd3c1e54a9134b1f24",
+    "bytes": 1941
+  }
+}

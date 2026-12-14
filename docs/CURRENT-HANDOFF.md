@@ -4,21 +4,9 @@ Verified December 14, 2026 at 05:21 MST against the [latest portrait save](https
 
 ## Current production and owner review
 
-Five newly saved first portraits await Mark’s review. Each has a hash-verified original and a receipt tied to its published attempt. The [admission](../production/portraits/incidents/batches/20261214-cush-havilah-son-of-cush/admission.json) is consumed.
+Mark approved the 33 exact v1 likenesses shown in the four pinned indices at 05:29:47 MST on December 14. [Owner decisions, originals, receipt fingerprints and comparison indices](../production/portraits/keys/20261214-owner-review-33/owner-decisions.json). Recorded coverage is 85 of 387 identities. Each reviewed original was verified against its published receipt and the live ledger at `460c938a079586da93704145c35b4e7ae2b4cd07`.
 
-Open the [comparison sheet](../production/portraits/keys/20261214-cush-havilah-son-of-cush/comparison-key.jpg), [individual labeled keys](../production/portraits/keys/20261214-cush-havilah-son-of-cush/README.md), [visual review](../production/portraits/keys/20261214-cush-havilah-son-of-cush/visual-review.md), or [checksum index](../production/portraits/keys/20261214-cush-havilah-son-of-cush/receipt.json).
-
-| Identity | Original SHA-256 | Receipt |
-| --- | --- | --- |
-| [Cush](../production/portraits/originals/cush.png) | `1deace4e535d11ae30117af52d39d4553727f0dd33273922718b1e656425fe5b` | [Receipt](../production/portraits/receipts/cush-331223531862f543f61a6b6e7479fc19.json) |
-| [Mizraim](../production/portraits/originals/mizraim.png) | `001aaaac88152282101af8d87f4eb828ebc5a05e324f2a97ebf808560bcae680` | [Receipt](../production/portraits/receipts/mizraim-8a52e43428644b2b0c972562a65d1542.json) |
-| [Phut](../production/portraits/originals/phut.png) | `9df9744afdb691b31982d43f639dc92d8b4af8a35b398b15d2e69a603b8efb7c` | [Receipt](../production/portraits/receipts/phut-5203f488e1ba36f3ef6e794225df7784.json) |
-| [Seba](../production/portraits/originals/seba.png) | `b0f7613ef83f8ed373f1087843d21d24933670dd0c38b8dc857e493e7df9d46a` | [Receipt](../production/portraits/receipts/seba-48ba124f9cfebb9c156e353aca912e0a.json) |
-| [Havilah Son Of Cush](../production/portraits/originals/havilah-son-of-cush.png) | `ec332deca761a251958c86f019f8b4ca207a0c2dc7c73eea2ded102d108759ab` | [Receipt](../production/portraits/receipts/havilah-son-of-cush-315b981d65ced018de92e51825195c05.json) |
-
-Thirty-five recent candidates await individual likeness decisions. The preceding thirty portraits are in [Madai through Tarshish](../production/portraits/keys/20261214-madai-tarshish/comparison-key.jpg), [Naamah through Magog](../production/portraits/keys/20261214-naamah-magog/comparison-key.jpg), and [Levi through Joseph](../production/portraits/keys/20261214-levi-joseph/comparison-key.jpg).
-
-The ledger contains 73 saved attempts. All five originals were preserved. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch remain charged.
+Two previously saved first portraits await Mark’s likeness decision, **Seba** and **Havilah son of Cush**. [Full-size keys and comparison](../production/portraits/keys/20261214-cush-havilah-son-of-cush/README.md). The previous five completed saves and 73 saved ledger attempts are recorded at this checkpoint. Isaac’s historical spent attempt and Tubalcain’s unresolved dispatch retain their charges.
 
 ## Next eligible work
 
@@ -26,7 +14,7 @@ The live selector returned **sabtah, raamah, sabtecha, sheba-son-of-raamah, deda
 
 ## Decisions and worker status
 
-52 distinct identities have recorded owner approval at the last owner-decision checkpoint. Bilhah is finished. [Zilpah v1](../production/portraits/keys/jacob-household-trial/owner-decisions.json), [Reuben v1 and Simeon v2](../production/portraits/keys/simeon-v2-review/owner-decisions.json) have exact-version approvals. Preserve the historical unapproved Simeon v1.
+Bilhah is finished. [Zilpah v1](../production/portraits/keys/jacob-household-trial/owner-decisions.json), [Reuben v1 and Simeon v2](../production/portraits/keys/simeon-v2-review/owner-decisions.json) have exact-version approvals. Preserve the historical unapproved Simeon v1.
 
 000003 was verified active on its hourly schedule during this batch. Actual worker readbacks showed A and B finished with the historical Tubalcain/Lamech holds, Reviewer finished, C and Watchdog paused. The independent batch reviewer worked in the foreground session. Actual production is evidenced by the linked receipts for each completed original. Narrative release remains disabled.
 
