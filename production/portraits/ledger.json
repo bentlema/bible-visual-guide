@@ -1558,6 +1558,33 @@
         "bytes": 1680
       },
       "owner_review": "accepted-exact-original"
+    },
+    "zilpah": {
+      "id": "c65481de5900c9861fdb802ec8c37bf7",
+      "attempt": "0b8ecda7994d3cda8e6dbef7e8d13940",
+      "dispatch": "7de893a1a54dc8658c1d27b723360d19",
+      "worker": "foreground",
+      "session": "a54daea1-710c-4855-b77a-15ae7d08ebf8",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T02:06:07+00:00",
+      "assigned_from": "10f62eed778ff64550ae3ce53a515c4d2b6ddcf7",
+      "execution_kind": "jacob-household-trial",
+      "admission": {
+        "path": "production/portraits/incidents/jacob-trial-admission.json",
+        "sha256": "f4a209582d3841275cdc7c1842597d1eef43fdb3cbb5f078c463a41bb6938c1a",
+        "bytes": 414
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/zilpah-v1.txt",
+        "bytes": 1225,
+        "sha256": "fca468c7a8f01579187c34722e6444daa5e561de59b5f132a718f8f32f60481d"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "9ab1cedcca0d6d946a5ae6364216dd9d366c39d306910463b496109cfa881ecb"
     }
   },
   "retired_zero_call_assignments": {
