@@ -1,0 +1,49 @@
+{
+  "person_id": "tiras",
+  "id": "e12d6f9aa10f7ed12e83350123c620c8",
+  "attempt": "67371acfd72b26f285739172ccd07571",
+  "dispatch": "05e6f0d05a752305abd21897f1d61581",
+  "worker": "foreground",
+  "session": "564918bb-864d-4d89-b345-53def269f8c7",
+  "state": "saved",
+  "authorized_at": "2026-12-14T10:28:46+00:00",
+  "assigned_from": "747bacf3c19099869460893ccdb4cf64d72c570a",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-madai-tiras/admission.json",
+    "sha256": "dcc3ce8c422c758c93c6ad08ae4576a0914a81eff78355d59eb832d87263894c",
+    "bytes": 428
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/tiras-v1.txt",
+    "bytes": 1257,
+    "sha256": "d4e33b8c4ed27c983af8eb1541b1f3e29ea6469534aa169df8de8114a38d1efb"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "9cb4fb4b3becc8d49f2dd4123a1d86a6d03047019dcd29a018c070b2ee72d396",
+  "dispatch_head": "ed427381b76dcc0461891d67346dbfa8ac6947a9",
+  "saved_at": "2026-12-14T10:32:44+00:00",
+  "original": {
+    "path": "production/portraits/originals/tiras.png",
+    "sha256": "3440e2db445ebfe423707dae57f14e74f3b19e2c9b7db5a5f94853a5ca2b4b20",
+    "bytes": 3454910
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Tiras. Identity in Genesis 10:2: Son of Japheth. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: rectangular face, low cheekbones. Eyes: deep-set dark brown eyes beneath straight brows. Nose: short nose with a softly upturned tip. Hair: thick coarse black waves, even hairline. Complexion: medium brown with copper undertones. Build: compact torso, broad shoulders. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/ed427381b76dcc0461891d67346dbfa8ac6947a9#dispatch-05e6f0d05a752305abd21897f1d61581",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T10:32:18.020Z",
+  "returned_at": "2026-12-14T10:32:36.638Z"
+}

@@ -2828,7 +2828,7 @@
       "dispatch": "05e6f0d05a752305abd21897f1d61581",
       "worker": "foreground",
       "session": "564918bb-864d-4d89-b345-53def269f8c7",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T10:28:46+00:00",
       "assigned_from": "747bacf3c19099869460893ccdb4cf64d72c570a",
       "execution_kind": "independent-portrait-batch",
@@ -2847,7 +2847,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "9cb4fb4b3becc8d49f2dd4123a1d86a6d03047019dcd29a018c070b2ee72d396"
+      "profile_record_sha256": "9cb4fb4b3becc8d49f2dd4123a1d86a6d03047019dcd29a018c070b2ee72d396",
+      "dispatch_head": "ed427381b76dcc0461891d67346dbfa8ac6947a9",
+      "saved_at": "2026-12-14T10:32:44+00:00",
+      "original": {
+        "path": "production/portraits/originals/tiras.png",
+        "sha256": "3440e2db445ebfe423707dae57f14e74f3b19e2c9b7db5a5f94853a5ca2b4b20",
+        "bytes": 3454910
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/tiras-67371acfd72b26f285739172ccd07571.json",
+        "sha256": "6f80bd287d3ae149c509f2040a77aae437007cd79c741535ee47768409394c82",
+        "bytes": 3115
+      }
     }
   },
   "retired_zero_call_assignments": {
