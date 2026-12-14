@@ -83,6 +83,21 @@ class TrialTests(unittest.TestCase):
     def execute(self):
         return trial.run(self.queue, self.queue.head, "test", b"secret", self.stage, self.exchange)
 
+    def test_one_versioned_correction_preserves_v1_and_blocks_replay(self):
+        self.queue.rows.update(simeon={"attempt": "s1", "state": "saved"},
+                               reuben={"attempt": "r1", "state": "saved"})
+        before = copy.deepcopy(self.queue.rows)
+        with patch.object(trial, "correction_entry", return_value=self.queue.people["simeon"]):
+            def correct():
+                return trial.run(self.queue, self.queue.head, "test", b"secret", self.stage,
+                                 self.exchange, correction=True)
+            self.assertEqual(correct(), "2")
+            with self.assertRaises(trial.q.QueueError):
+                correct()
+        self.assertEqual(self.calls, ["simeon-v2"])
+        self.assertEqual(self.queue.rows.pop("simeon-v2")["prior_attempt"], "s1")
+        self.assertEqual(self.queue.rows, before)
+
     def test_three_distinct_charges_each_saved_before_next(self):
         self.assertEqual(self.execute(), "6")
         self.assertEqual(self.calls, list(trial.PEOPLE))

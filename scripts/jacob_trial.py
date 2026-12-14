@@ -15,8 +15,29 @@ SCRIPT = "scripts/jacob_trial.py"
 DEPENDENCIES = (SCRIPT, "scripts/bilhah_foreground.py", "scripts/portrait_queue.py", "scripts/queue.py")
 
 
-def admission(queue, session, secret):
-    envelope = q.strict_json(queue.file(ADMISSION))
+CORRECTION = BASE / "incidents/simeon-v2-admission.json"
+PROPOSAL = BASE / "keys/jacob-household-trial/simeon-v2-proposal.json"
+PROPOSAL_COMMIT = "c57870b0845a0a0f77a878400b37207b9db37f5d"
+
+
+def correction_entry(queue, rows):
+    # Bind all four inputs to the immutable proposal Mark reviewed.
+    proposal = q.strict_json(queue.file(PROPOSAL))
+    q.require(q.git(queue.root, "rev-parse", PROPOSAL_COMMIT + ":" + str(PROPOSAL))
+              == q.git(queue.root, "hash-object", str(PROPOSAL)), "Proposal changed")
+    for key in ("profile", "prompt", "prior_original", "comparison_original"):
+        pin = proposal[key]
+        q.require(queue.pin(pin["path"]) == pin, "Correction input changed")
+    for person, key in (("simeon", "prior_original"), ("reuben", "comparison_original")):
+        row = rows[person]
+        q.require(row["state"] == "saved" and row["original"] == proposal[key]
+                  and queue.pin(row["receipt"]["path"]) == row["receipt"], "Historical row changed")
+    return {"profile": proposal["profile"], "prompt": proposal["prompt"],
+            "profile_record_sha256": proposal["profile"]["sha256"]}
+
+
+def admission(queue, session, secret, correction=False):
+    envelope = q.strict_json(queue.file(CORRECTION if correction else ADMISSION))
     source_pin, review_pin = (envelope[k] for k in ("source_record", "review_record"))
     records = []
     for pin in (source_pin, review_pin):
@@ -25,14 +46,18 @@ def admission(queue, session, secret):
         q.git(queue.root, "cat-file", "-e", "HEAD:" + pin["path"])
         records.append(q.strict_json(queue.file(pin["path"])))
     source, review = records
-    q.require(source["kind"] == review["scope"] == "one-worker-three-first-portraits"
+    scope = "one-simeon-v2-correction" if correction else "one-worker-three-first-portraits"
+    if correction:
+        q.require(source["authority"] == "Sentinel_b8e91405bd108191a5fb5bab43064fc8"
+                  and source["proposal"] == queue.pin(PROPOSAL), "Wrong owner authorization")
+    q.require(source["kind"] == review["scope"] == scope
               and source["author"] == "bentlema" and source["source_url"].startswith("https://")
               and review["source"] == source_pin and review["decision"] == "verified"
               and review["reviewer"].strip() and review["reviewer"] not in (source["author"], session)
               and review["review_url"].startswith("https://"), "Missing independently reviewed admission")
     q.require(session and source["session"] == session and len(secret) == 32
               and hashlib.sha256(secret).hexdigest() == source["claimant_sha256"]
-              and source["people"] == list(PEOPLE) and source["ledger"] == queue.pin(LEDGER)
+              and source["people"] == (["simeon-v2"] if correction else list(PEOPLE)) and source["ledger"] == queue.pin(LEDGER)
               and source["manifest"] == queue.pin(MANIFEST)
               and source["implementation"] == [queue.pin(path) for path in DEPENDENCIES]
               and source["holds"] == {"A": "held", "B": "held", "C": "paused", "watchdog": "paused"},
@@ -109,18 +134,19 @@ def preserve(queue, path, person, row, parameters, reply):
     return [dest, receipt]
 
 
-def run(queue, expected, session, secret, capability_dir, exchange):
+def run(queue, expected, session, secret, capability_dir, exchange, correction=False):
     """The only entry point starts before all three assignments; there is no resume."""
     source = None
-    for index, person in enumerate(PEOPLE):
+    slots = ("simeon-v2",) if correction else PEOPLE
+    for index, person in enumerate(slots):
         capability = capability_dir / (person + ".json")
         with queue.transition() as (ledger, people, base):
             rows = ledger["assignments"]
-            q.require(expected == base and not set(PEOPLE[index:]).intersection(rows), "Changed head or spent slot")
+            q.require(expected == base and not set(slots[index:]).intersection(rows), "Changed head or spent slot")
             if source is None:
-                source = admission(queue, session, secret)
+                source = admission(queue, session, secret, correction)
             fresh(queue, source)
-            entry = people[person]
+            entry = correction_entry(queue, rows) if correction else people[person]
             q.text_only_preflight(queue.root, entry["prompt"]["path"], capability)
             cap = q.strict_json(capability)
             # Report the live count before each charge. Account conservatively for earlier trial calls.
@@ -132,11 +158,14 @@ def run(queue, expected, session, secret, capability_dir, exchange):
             check_capacity(queue, permit, cap, rows)
             row = dict(id=secrets.token_hex(16), attempt=secrets.token_hex(16), dispatch=secrets.token_hex(16),
                        worker="foreground", session=session, state="dispatched", authorized_at=queue.now(),
-                       assigned_from=base, execution_kind="jacob-household-trial", admission=queue.pin(ADMISSION),
+                       assigned_from=base, execution_kind="simeon-v2-correction" if correction else "jacob-household-trial",
+                       admission=queue.pin(CORRECTION if correction else ADMISSION),
                        prompt=entry["prompt"], profile=entry["profile"], profile_record_sha256=entry["profile_record_sha256"])
+            if correction:
+                row.update(person_id="simeon", profile_version=2, prior_attempt=rows["simeon"]["attempt"])
             rows[person] = row
             queue.save(ledger)
-            charged = publish(queue, base, [LEDGER], "Charge first foreground attempt for " + person, exchange)
+            charged = publish(queue, base, [LEDGER], "Charge one foreground attempt for " + person, exchange)
         push_ci(queue, charged, exchange)
         fresh(queue, source)
         q.require(queue.publication(queue.root, REPO) == charged, "Charge superseded")
@@ -180,6 +209,7 @@ if __name__ == "__main__":
     parser.add_argument("session")
     parser.add_argument("secret", type=Path)
     parser.add_argument("capability_dir", type=Path)
+    parser.add_argument("--simeon-v2", action="store_true")
     args = parser.parse_args()
     queue = PortraitQueue(Path(__file__).resolve().parents[1])
     for options in ([], ["--push"]):
@@ -187,4 +217,4 @@ if __name__ == "__main__":
                   {"https://github.com/" + REPO + ".git", "git@github.com:" + REPO + ".git"},
                   "Require the canonical production origin")
     print(json.dumps({"completed": run(queue, args.expected_main, args.session, args.secret.read_bytes(),
-                                       args.capability_dir, native_exchange)}))
+                                       args.capability_dir, native_exchange, args.simeon_v2)}))
