@@ -1928,7 +1928,7 @@
       "dispatch": "b46a3cd54498cc9c6b5e6c85022a94cc",
       "worker": "foreground",
       "session": "b59d2d9e-fe2b-4722-9886-1c803934fc36",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T06:24:40+00:00",
       "assigned_from": "de1b7bcba7aa7e9f00bd80a295dc3fa86ab98de6",
       "execution_kind": "independent-portrait-batch",
@@ -1947,7 +1947,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "0c747a92509a97b914f938843c6e8bffe087ea38d3ef59ce7ad6f8630c098409"
+      "profile_record_sha256": "0c747a92509a97b914f938843c6e8bffe087ea38d3ef59ce7ad6f8630c098409",
+      "dispatch_head": "a104de604fc680452834a312d8cc35cb985d84e0",
+      "saved_at": "2026-12-14T06:28:03+00:00",
+      "original": {
+        "path": "production/portraits/originals/gad.png",
+        "sha256": "3ac8955da21f7b5316c27f111e7276729712109673dfe3cfe8063479652cb307",
+        "bytes": 3448246
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/gad-15579810ceda831844f9de8f895bddb1.json",
+        "sha256": "cb4ada8ee0f3fdb26409a24ad4ba1c18464394d4efd1cb5495c8a5a80c6426c6",
+        "bytes": 3057
+      }
     }
   },
   "retired_zero_call_assignments": {
