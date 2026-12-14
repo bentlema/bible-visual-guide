@@ -1,0 +1,49 @@
+{
+  "person_id": "nahor-father-of-terah",
+  "id": "a0757e5b20c0bca313af8668720ba665",
+  "attempt": "36d0ab92a23aa6d80b290b2f41d22f44",
+  "dispatch": "de0ae0407e177c28c1582d9b08c81342",
+  "worker": "foreground",
+  "session": "9f090f3c-06c5-421a-8e0b-7b584d273483",
+  "state": "saved",
+  "authorized_at": "2026-12-14T18:05:20+00:00",
+  "assigned_from": "99a1d96791439d136b335767cad10c4852fd661c",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-obal-nahor-brother-of-abraham-1/admission.json",
+    "sha256": "bcdacec805de497287aec49fe076e036b89cad494d47a4fb4e8616c5cfe8ab5b",
+    "bytes": 468
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/nahor-father-of-terah-v1.txt",
+    "bytes": 1249,
+    "sha256": "1d627f1b7d020bab20baa402b2342d6a6d28073ac7f7a3362d2d7cef1be03c37"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "867fbef0c97086c49053064d7b4cc249ec381207a2c4e560c3df4a96754dca29",
+  "dispatch_head": "9610ffa1f54d06ee6e26cfcd600d9352d639c6ae",
+  "saved_at": "2026-12-14T18:06:56+00:00",
+  "original": {
+    "path": "production/portraits/originals/nahor-father-of-terah.png",
+    "sha256": "23dd55d9a335aded33810ad0a4785da08995895645b4f138c756bb9fb3deb046",
+    "bytes": 3556677
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Nahor. Identity in Genesis 11:22: Son of Serug. Physical details below are proposed artistic choices unless the passage states them. Adult parental generation; quoted ages fix chronology. Do not scale ancient lifespans into a modern age. Face: broad square jaw, narrow temples. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: high bridge, blunt tip. Hair: black close curls, high forehead. Complexion: olive with a golden undertone. Build: slight frame, straight shoulders. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a rounded outer ear with a small attached lobe. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/9610ffa1f54d06ee6e26cfcd600d9352d639c6ae#dispatch-de0ae0407e177c28c1582d9b08c81342",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T18:06:02.572Z",
+  "returned_at": "2026-12-14T18:06:25.029Z"
+}
