@@ -2821,6 +2821,33 @@
         "sha256": "5add9b0ba2bfc9e4da1d49904803fb7c673260886cd52d293b84c0cbff6295a3",
         "bytes": 3119
       }
+    },
+    "tiras": {
+      "id": "e12d6f9aa10f7ed12e83350123c620c8",
+      "attempt": "67371acfd72b26f285739172ccd07571",
+      "dispatch": "05e6f0d05a752305abd21897f1d61581",
+      "worker": "foreground",
+      "session": "564918bb-864d-4d89-b345-53def269f8c7",
+      "state": "dispatched",
+      "authorized_at": "2026-12-14T10:28:46+00:00",
+      "assigned_from": "747bacf3c19099869460893ccdb4cf64d72c570a",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-madai-tiras/admission.json",
+        "sha256": "dcc3ce8c422c758c93c6ad08ae4576a0914a81eff78355d59eb832d87263894c",
+        "bytes": 428
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/tiras-v1.txt",
+        "bytes": 1257,
+        "sha256": "d4e33b8c4ed27c983af8eb1541b1f3e29ea6469534aa169df8de8114a38d1efb"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "9cb4fb4b3becc8d49f2dd4123a1d86a6d03047019dcd29a018c070b2ee72d396"
     }
   },
   "retired_zero_call_assignments": {
