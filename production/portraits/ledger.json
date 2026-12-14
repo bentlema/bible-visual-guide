@@ -6977,7 +6977,7 @@
       "dispatch": "335b0216a11964ea656b95a92c8639b6",
       "worker": "foreground",
       "session": "6bbee6f198cc4c51a9310b4945c60f60",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T23:04:06+00:00",
       "assigned_from": "c62adc7c71d735d128f6a6b0c5f9c04a9b40643b",
       "execution_kind": "independent-portrait-batch",
@@ -6996,7 +6996,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "ac86b75245387d3a3d0dc0bcbeac5a31249366a238df7c402e083091f62bf63c"
+      "profile_record_sha256": "ac86b75245387d3a3d0dc0bcbeac5a31249366a238df7c402e083091f62bf63c",
+      "dispatch_head": "a5e72e4cf83834fc978d1983bd9e6cff5037039f",
+      "saved_at": "2026-12-14T23:06:19+00:00",
+      "original": {
+        "path": "production/portraits/originals/ishbak.png",
+        "sha256": "2aba4df3af9f3bd6e9699b35b5af9c8ccc1058d1d4197da17e4aa64525ce3ad5",
+        "bytes": 3663654
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/ishbak-b869d1f89b8bf1ec40c9022d451980f7.json",
+        "sha256": "6124f5d93a00f75cfad0ddf5cf9c3ad2f3fadbe2ca70f4f2f8a86c31c320d868",
+        "bytes": 3090
+      }
     },
     "shuah-son-of-keturah": {
       "id": "34c5e62b2fbc25aa3d875403201b298f",
@@ -7004,7 +7022,7 @@
       "dispatch": "e5dff72fc19785967f8eaaad9371f867",
       "worker": "foreground",
       "session": "9caf4cada6364ee5abc0acf298c56679",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T23:04:06+00:00",
       "assigned_from": "c62adc7c71d735d128f6a6b0c5f9c04a9b40643b",
       "execution_kind": "independent-portrait-batch",
@@ -7023,7 +7041,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "4140db3ced4f6c456301034076d0e23795dabc5478e6061f47c3f780e7f58596"
+      "profile_record_sha256": "4140db3ced4f6c456301034076d0e23795dabc5478e6061f47c3f780e7f58596",
+      "dispatch_head": "a5e72e4cf83834fc978d1983bd9e6cff5037039f",
+      "saved_at": "2026-12-14T23:06:19+00:00",
+      "original": {
+        "path": "production/portraits/originals/shuah-son-of-keturah.png",
+        "sha256": "24f1bd1bdc3c8fffa8b508489518cdcc42fd3f3048759e12593a9fc9adc590d7",
+        "bytes": 3804425
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/shuah-son-of-keturah-b54b4e844fc07efcc83646acbaa9c459.json",
+        "sha256": "f75e77d4feab58e96e3fcbee170dc24c83c56c5f9f67bc80f0fb8aa4da874ca9",
+        "bytes": 3119
+      }
     },
     "sheba-son-of-jokshan": {
       "id": "b85af1369989232cac78649db696f969",
@@ -7031,7 +7067,7 @@
       "dispatch": "e93d1fa7b73d2c8a3c795a8797d3ef24",
       "worker": "foreground",
       "session": "81938dfd856e4338a528b0618fc203ac",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T23:04:06+00:00",
       "assigned_from": "c62adc7c71d735d128f6a6b0c5f9c04a9b40643b",
       "execution_kind": "independent-portrait-batch",
@@ -7050,7 +7086,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "3b415c6edfdf0b4e1888f06d6cf9cb9482d5a21bf44b3b0dff474af8d069c34d"
+      "profile_record_sha256": "3b415c6edfdf0b4e1888f06d6cf9cb9482d5a21bf44b3b0dff474af8d069c34d",
+      "dispatch_head": "a5e72e4cf83834fc978d1983bd9e6cff5037039f",
+      "saved_at": "2026-12-14T23:06:19+00:00",
+      "original": {
+        "path": "production/portraits/originals/sheba-son-of-jokshan.png",
+        "sha256": "d7a344b3b25b25176cb5a70783e9e7e294d01090134669bd30cba286870a368c",
+        "bytes": 3398416
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/sheba-son-of-jokshan-e9429d442e9d2f1db04057fa505167fc.json",
+        "sha256": "fc002bf262bf4a88ca9dc37ac6395f0445807f2b31d4ab2f3fbc6200f941aa5d",
+        "bytes": 3143
+      }
     }
   },
   "retired_zero_call_assignments": {
