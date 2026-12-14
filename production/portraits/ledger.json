@@ -2378,7 +2378,7 @@
       "dispatch": "0c77ef97e3ffe416ba5ea895489f34c9",
       "worker": "foreground",
       "session": "333adbe9-6253-4a9f-a33a-f19d9a31f3ea",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T08:38:09+00:00",
       "assigned_from": "4d94e8895096a60e100bdab5b7b83539c9458106",
       "execution_kind": "independent-portrait-batch",
@@ -2397,7 +2397,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "8572cc3a2efc57c6de1eed6e994f5de95e70ea044aa9b2f0a9f193fd1fb5352a"
+      "profile_record_sha256": "8572cc3a2efc57c6de1eed6e994f5de95e70ea044aa9b2f0a9f193fd1fb5352a",
+      "dispatch_head": "fd5a446d5c603cbcbeeb9cce6c5c83b0e9be5dac",
+      "saved_at": "2026-12-14T08:42:37+00:00",
+      "original": {
+        "path": "production/portraits/originals/enoch-son-of-jared.png",
+        "sha256": "7d49ed658d1a5440ad7277b810037e12b848158e005c870f90e70478c830dfed",
+        "bytes": 3463623
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/enoch-son-of-jared-a9b743647508603573b23f663f1a9ca4.json",
+        "sha256": "d1826a39f92701bbf83ba9e731d1c1207785eaba5ec8ed0187100362b28bd34e",
+        "bytes": 3130
+      }
     }
   },
   "retired_zero_call_assignments": {
