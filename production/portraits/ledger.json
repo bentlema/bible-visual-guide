@@ -1748,7 +1748,7 @@
       "dispatch": "3880a101dbadd3fd35cceb2dc4fd2928",
       "worker": "foreground",
       "session": "b59d2d9e-fe2b-4722-9886-1c803934fc36",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T05:59:51+00:00",
       "assigned_from": "a345e2fa79bfaef1e03158a114d06e05aaa629e0",
       "execution_kind": "independent-portrait-batch",
@@ -1767,7 +1767,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "6e50675bc741de70b885db0186300d38e9b39e08c10e8c1b2a24d5fa0a809f64"
+      "profile_record_sha256": "6e50675bc741de70b885db0186300d38e9b39e08c10e8c1b2a24d5fa0a809f64",
+      "dispatch_head": "d5425896f0fe2a65bd3410843eb2d77eabd59c64",
+      "saved_at": "2026-12-14T06:03:17+00:00",
+      "original": {
+        "path": "production/portraits/originals/levi.png",
+        "sha256": "f472142b11c58a9ec398bad93a7a539af2ebe5f5b4573b179b5c7a8a8a58cecd",
+        "bytes": 3593368
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/levi-2e3c9e0a94025bc4bfdc633fd752fe03.json",
+        "sha256": "e4d843e10a96a55378502a4023612cd7604b1a62314834f7a020730710baed98",
+        "bytes": 3058
+      }
     }
   },
   "retired_zero_call_assignments": {
