@@ -1,0 +1,49 @@
+{
+  "person_id": "riphath",
+  "id": "bf06ab88b58a8117485258365a3c6408",
+  "attempt": "9cf87ca72bace90b21b202aa3dda9b20",
+  "dispatch": "632fc4b6f2b809730d2d0c251b6c9ab0",
+  "worker": "foreground",
+  "session": "9385fe1c091245c782d348552886a69b",
+  "state": "saved",
+  "authorized_at": "2026-12-14T11:08:47+00:00",
+  "assigned_from": "07114547fbb1528763487d0930f868594675b08b",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-ashkenaz-tarshish/admission.json",
+    "sha256": "4fcfee209f782e99158b8a621ea7478d9b36e24389fb0a3654b46c30764e25a8",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/riphath-v1.txt",
+    "bytes": 1312,
+    "sha256": "713486017e053e4daa2ef1cf868c9e952c9148895a2a26a295459c9032b2cf08"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "b6eee8d5464fdb5428e226f95ad9a121023155b4aa6d1a7ca6845a2d44ccb6b5",
+  "dispatch_head": "52b5baf58de7e5c3eb10c10ed6ba95449399cf2a",
+  "saved_at": "2026-12-14T11:12:22+00:00",
+  "original": {
+    "path": "production/portraits/originals/riphath.png",
+    "sha256": "f6cf5b6736fd16d58d62d5f809f9091d508050e97373123d6ff7396f64af1166",
+    "bytes": 3512290
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Riphath. Identity in Genesis 10:3: Son of Gomer. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: Broad midface narrowing sharply to a small triangular chin. Eyes: Open brown eyes, outer corners lifted, full inner brows. Nose: Softly convex bridge ending in a narrow projecting tip. Hair: Chestnut waves framing a distinct central widow’s peak. Complexion: sun-browned tan. Build: slight frame, straight shoulders. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a slight lift at the outer corner of each eye. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/52b5baf58de7e5c3eb10c10ed6ba95449399cf2a#dispatch-632fc4b6f2b809730d2d0c251b6c9ab0",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T11:11:50.062Z",
+  "returned_at": "2026-12-14T11:12:13.479Z"
+}

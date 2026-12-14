@@ -2918,7 +2918,7 @@
       "dispatch": "632fc4b6f2b809730d2d0c251b6c9ab0",
       "worker": "foreground",
       "session": "9385fe1c091245c782d348552886a69b",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T11:08:47+00:00",
       "assigned_from": "07114547fbb1528763487d0930f868594675b08b",
       "execution_kind": "independent-portrait-batch",
@@ -2937,7 +2937,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "b6eee8d5464fdb5428e226f95ad9a121023155b4aa6d1a7ca6845a2d44ccb6b5"
+      "profile_record_sha256": "b6eee8d5464fdb5428e226f95ad9a121023155b4aa6d1a7ca6845a2d44ccb6b5",
+      "dispatch_head": "52b5baf58de7e5c3eb10c10ed6ba95449399cf2a",
+      "saved_at": "2026-12-14T11:12:22+00:00",
+      "original": {
+        "path": "production/portraits/originals/riphath.png",
+        "sha256": "f6cf5b6736fd16d58d62d5f809f9091d508050e97373123d6ff7396f64af1166",
+        "bytes": 3512290
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/riphath-9cf87ca72bace90b21b202aa3dda9b20.json",
+        "sha256": "22962505686919f1482cd639988ee14382e17c6fc052d53bad73e34d1f08dec4",
+        "bytes": 3178
+      }
     }
   },
   "retired_zero_call_assignments": {
