@@ -1,0 +1,11 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "Independent foreground admission reviewer /root/review",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-ashkenaz-tarshish/review.json",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-ashkenaz-tarshish/source.json",
+    "bytes": 1908,
+    "sha256": "2baf22566f28d1f5c2e288c4d9042429a825ccb0020e6fa1e716711dc6d547c7"
+  }
+}
