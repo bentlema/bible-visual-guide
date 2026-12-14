@@ -4277,7 +4277,7 @@
       "dispatch": "347452526ec97a871a41474a7dfff154",
       "worker": "foreground",
       "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-14T17:03:00+00:00",
       "assigned_from": "cb96efe67907b82dff99f3e0707543e569dbd01a",
       "execution_kind": "independent-portrait-batch",
@@ -4296,7 +4296,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "0d50cfe4ba739fe6ead56341aaed6c096cc53b766cfcaa53bccd81744b618b44"
+      "profile_record_sha256": "0d50cfe4ba739fe6ead56341aaed6c096cc53b766cfcaa53bccd81744b618b44",
+      "dispatch_head": "e33a50983c9f663cafb57f6e8c5f75814138863b",
+      "saved_at": "2026-12-14T17:08:18+00:00",
+      "original": {
+        "path": "production/portraits/originals/hazarmaveth.png",
+        "sha256": "2f165d9b5c11dd9fcac11f4ac157e4152d9e3bb14335b91e071568bc154f9ebb",
+        "bytes": 3394754
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hazarmaveth-5e686cc293b702dfa9002f5128cacea0.json",
+        "sha256": "35dfa1112bdf62dbd602f14edb7b6abdf50fd58fdc489228c0d6b1be8db0eae3",
+        "bytes": 3112
+      }
     }
   },
   "retired_zero_call_assignments": {

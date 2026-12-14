@@ -1,0 +1,49 @@
+{
+  "person_id": "hazarmaveth",
+  "id": "be40ffeecc714b147c83744575990a31",
+  "attempt": "5e686cc293b702dfa9002f5128cacea0",
+  "dispatch": "347452526ec97a871a41474a7dfff154",
+  "worker": "foreground",
+  "session": "c1d9b81f-a2de-4397-82f5-ee5afe26459f",
+  "state": "saved",
+  "authorized_at": "2026-12-14T17:03:00+00:00",
+  "assigned_from": "cb96efe67907b82dff99f3e0707543e569dbd01a",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-hazarmaveth-diklah/admission.json",
+    "sha256": "287d0357a68ff860cd6a346d344a72ef78c0309cb1bb5cb26cc6c4351ed63d18",
+    "bytes": 442
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/hazarmaveth-v1.txt",
+    "bytes": 1229,
+    "sha256": "1e901519e67d17532a0833dd85aa9770b9858342c906b822d748e5301ae62e82"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "0d50cfe4ba739fe6ead56341aaed6c096cc53b766cfcaa53bccd81744b618b44",
+  "dispatch_head": "e33a50983c9f663cafb57f6e8c5f75814138863b",
+  "saved_at": "2026-12-14T17:08:18+00:00",
+  "original": {
+    "path": "production/portraits/originals/hazarmaveth.png",
+    "sha256": "2f165d9b5c11dd9fcac11f4ac157e4152d9e3bb14335b91e071568bc154f9ebb",
+    "bytes": 3394754
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Hazarmaveth. Identity in Genesis 10:26: Child of Joktan. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: rectangular face, low cheekbones. Eyes: wide brown eyes, heavy inner brows. Nose: low bridge, broad nostrils. Hair: dense dark coils, rounded hairline. Complexion: umber with a neutral undertone. Build: medium build, long neck. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a broad distance from the cheekbone to the ear. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/e33a50983c9f663cafb57f6e8c5f75814138863b#dispatch-347452526ec97a871a41474a7dfff154",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-14T17:07:48.204Z",
+  "returned_at": "2026-12-14T17:08:07.435Z"
+}
