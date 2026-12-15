@@ -10217,7 +10217,7 @@
       "dispatch": "e9f24bf733cf1ec17810e8e3a0d502e3",
       "worker": "foreground",
       "session": "2cf9ecc4-5e4d-4216-ba57-c8462cf9d438",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T08:04:10+00:00",
       "assigned_from": "5ef9df7cc6a08928b9420541f64634f9cff2a0d7",
       "execution_kind": "independent-portrait-batch",
@@ -10236,7 +10236,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "b7aa5cbf0abb859c18f0f92b9ce6c9bca70b3461c7e99e78534c91ec4d2f0aa5"
+      "profile_record_sha256": "b7aa5cbf0abb859c18f0f92b9ce6c9bca70b3461c7e99e78534c91ec4d2f0aa5",
+      "dispatch_head": "063ae3698e470cffa0dce7ee404cc6004d9ad3f9",
+      "saved_at": "2026-12-15T08:07:01+00:00",
+      "original": {
+        "path": "production/portraits/originals/hadad-son-of-bedad.png",
+        "sha256": "26e1b7e322eaa357d98d942bfbed0e29e84695a42bb9e286f47e9359c1e535e9",
+        "bytes": 3846759
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hadad-son-of-bedad-b02507ffad93df8355fbeb62b3538a14.json",
+        "sha256": "10b10da59b8f15042437b7fe81b3e6298a71c4dc2952fc97c3911bd0962e475c",
+        "bytes": 3072
+      }
     },
     "bedad": {
       "id": "50ece11a7a9969f07d10b8fb666d0e14",
@@ -10244,7 +10262,7 @@
       "dispatch": "1f80ca24f7a6f990fb52fbfd5f63f3e0",
       "worker": "foreground",
       "session": "slot2-3e7630a49675450bbbb387c7d7ae6074",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T08:04:10+00:00",
       "assigned_from": "5ef9df7cc6a08928b9420541f64634f9cff2a0d7",
       "execution_kind": "independent-portrait-batch",
@@ -10263,7 +10281,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "67bc59eda03e2d1aefb746132c10f492931742855b813b35d95b0fea1303ee40"
+      "profile_record_sha256": "67bc59eda03e2d1aefb746132c10f492931742855b813b35d95b0fea1303ee40",
+      "dispatch_head": "063ae3698e470cffa0dce7ee404cc6004d9ad3f9",
+      "saved_at": "2026-12-15T08:07:01+00:00",
+      "original": {
+        "path": "production/portraits/originals/bedad.png",
+        "sha256": "20aa8bfb1d8d32fbf1ea97d2a2a1123f1322d00009a7ace87cb258191190a37e",
+        "bytes": 3555066
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/bedad-1a93cbd8f897914c70ce3df02547bee1.json",
+        "sha256": "474c55a53a0defe1bcef31abf29c528fabca26ea130cb7e2fbf20e230cf5544e",
+        "bytes": 3038
+      }
     },
     "samlah": {
       "id": "6949151e512fa5732c41afe970b3eed2",
@@ -10271,7 +10307,7 @@
       "dispatch": "3fb5abffcacb3d70e70b617e064965a7",
       "worker": "foreground",
       "session": "third-031a6f0b037c4bfd85b0a9db9d5ba83e",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T08:04:10+00:00",
       "assigned_from": "5ef9df7cc6a08928b9420541f64634f9cff2a0d7",
       "execution_kind": "independent-portrait-batch",
@@ -10290,7 +10326,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "778dbd43cadd35dc26e0db83b3c9017ce930171f9770cea70ff1a16879e98d8d"
+      "profile_record_sha256": "778dbd43cadd35dc26e0db83b3c9017ce930171f9770cea70ff1a16879e98d8d",
+      "dispatch_head": "063ae3698e470cffa0dce7ee404cc6004d9ad3f9",
+      "saved_at": "2026-12-15T08:07:01+00:00",
+      "original": {
+        "path": "production/portraits/originals/samlah.png",
+        "sha256": "dae40f9ee2b6f1fe4b4a5def73ab1401aed815affc144781b0cb000b18800cb7",
+        "bytes": 3424418
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/samlah-6cb2911e34f73e5059c6ee71880d44e4.json",
+        "sha256": "f0a29d4dbee96ff942cb70b1854aa20df85fcd53deb135b31592a4a131bc5686",
+        "bytes": 3106
+      }
     }
   },
   "retired_zero_call_assignments": {
