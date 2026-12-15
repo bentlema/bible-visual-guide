@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/reviewer",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-egyptian-who-smote-hebrew-727fd3f4/source.json",
+    "sha256": "593dbafe85dabcd65ef4a9ddcf0fffd326be4ac5175cf56c22c27f4f8183d459",
+    "bytes": 4443
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-egyptian-who-smote-hebrew-727fd3f4/review.json",
+  "findings": "Verified finite unassigned identities in manifest order, exact profile and prompt pins, implementation pins, three unique worker sessions and claimant fingerprints, and scheduled holds."
+}

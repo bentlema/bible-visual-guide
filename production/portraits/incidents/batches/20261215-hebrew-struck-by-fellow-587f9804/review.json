@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/reviewer",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-hebrew-struck-by-fellow-587f9804/source.json",
+    "sha256": "8725dddb825b79c09de93b77982dbf6d4d830dff3f2c3719f5e9c6875e99d228",
+    "bytes": 4450
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-hebrew-struck-by-fellow-587f9804/review.json",
+  "findings": "Verified finite unassigned identities in manifest order, exact profile and prompt pins, implementation pins, three unique worker sessions and claimant fingerprints, and scheduled holds."
+}
