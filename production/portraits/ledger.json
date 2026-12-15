@@ -12640,6 +12640,87 @@
         "sha256": "38ca0445a3144b905c1fd91dcd39cd124944c4e3b094db95da800369427d8cd9",
         "bytes": 3121
       }
+    },
+    "hezron-son-of-pharez": {
+      "id": "cdd0260024b3855ce629583af5787547",
+      "attempt": "374e35112f5a00dea13700b21452abf0",
+      "dispatch": "a82c4922e4e8f5466d9bb3f94d27128e",
+      "worker": "foreground",
+      "session": "hezron-one-I9AJdAb8",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T14:05:24+00:00",
+      "assigned_from": "062744d847463c45533ec562fec4e4198458590f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hezron-jahleel-one/admission.json",
+        "sha256": "c144a832285de4553ed9d3c6f23f5fffdd6a55cedffa4b41418a314c07254bf8",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hezron-son-of-pharez-v1.txt",
+        "bytes": 1238,
+        "sha256": "463af2a606f26dae894586c5c3bf87180814438383d3a304eab0a7004675212c"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "41223cb8d27a0e4459f5b8e8503d672a8a3b3038ed347b213d79be52bb455dc5"
+    },
+    "hamul": {
+      "id": "2e3abcc7b34a30456b808f0ccde9e4fa",
+      "attempt": "7bf8463454b55b7a219f73d08e290e9a",
+      "dispatch": "b81c23edfd1685f665d17e8d8992bfb4",
+      "worker": "foreground",
+      "session": "portrait-two-ctrwj5sg",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T14:05:24+00:00",
+      "assigned_from": "062744d847463c45533ec562fec4e4198458590f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hezron-jahleel-two/admission.json",
+        "sha256": "df70a9e3106aa2e270336a66a533723ecac27ca5e5cbaaec20bda249a6c632a9",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hamul-v1.txt",
+        "bytes": 1242,
+        "sha256": "a23b8cf3da0a35f659daceed9d8feb1b1d913abdb6e8cf015edf6be70c453514"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "cf1c03b371b6ef2ddf0db850d9309cb48154a51749edae93cbec110e21ab9f43"
+    },
+    "tola": {
+      "id": "70beaa2bd0c93c1f05e5b33fa755fcea",
+      "attempt": "28747633f08105ea42e6296c138a1a96",
+      "dispatch": "668103615bf9181e03a640b95c33ed07",
+      "worker": "foreground",
+      "session": "vb-three-uiI5EPTy",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T14:05:24+00:00",
+      "assigned_from": "062744d847463c45533ec562fec4e4198458590f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hezron-jahleel-third/admission.json",
+        "sha256": "2d00eb28d7d1a28ed042782305383e10749c35b6c5ad0acea88975f6eef6495d",
+        "bytes": 446
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/tola-v1.txt",
+        "bytes": 1199,
+        "sha256": "52be65d75fad9cdc0cde3c9f37b94366d220b1373c33d9d2566a8072f126b858"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "8c7d7fccd267d76910ce4f50bbe980ed73c599aa9f6be962381f4d953dbfda36"
     }
   },
   "retired_zero_call_assignments": {
