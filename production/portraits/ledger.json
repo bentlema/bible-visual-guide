@@ -11560,6 +11560,87 @@
         "sha256": "81c37fbeab244d35ebbdfaa42a9b333a266941fe9b1b0d7fea1f484356560dfd",
         "bytes": 3164
       }
+    },
+    "pharaoh-joseph": {
+      "id": "aa87485b6862e4147d382d7dac4d6ea2",
+      "attempt": "a48c7a8a51895c917b51d8d21f3fd2ef",
+      "dispatch": "670048f11f992efd59a202afec0a5f05",
+      "worker": "foreground",
+      "session": "2c7c55af-1daf-4111-87a2-3315356bde7c",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T11:08:08+00:00",
+      "assigned_from": "be083b71aab4e0ef4db3c9ca50897df9ebcca231",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-midwife-asenath-1/admission.json",
+        "sha256": "573431101be328ac97cfd512f4bb9aa26e218176324589c207e90e459e0578e0",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/pharaoh-joseph-v1.txt",
+        "bytes": 1413,
+        "sha256": "08391985b6453bbd5fada7ade2f52072319a0b9d830034b4015990825d54f706"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "533131988ded8a082ee6616db4e8f0b15779e5e8fcd36cbe7fb6883469b8c0a0"
+    },
+    "potiphars-wife": {
+      "id": "71ccef29fe62e3eb3fa8c0b0b1eea986",
+      "attempt": "83b4204deb920b62db86c280f83cc5cc",
+      "dispatch": "b8f0ed4bd041e5fcbfdf03020c9ccc47",
+      "worker": "foreground",
+      "session": "4a41e44a9ee70075ce95d94d862ee8a6",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T11:08:08+00:00",
+      "assigned_from": "be083b71aab4e0ef4db3c9ca50897df9ebcca231",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-midwife-asenath-2/admission.json",
+        "sha256": "f1e93b6a4c29a9cc56bd685dab8897853d5f7e95785ef2dfba9b821da4663fa6",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/potiphars-wife-v1.txt",
+        "bytes": 1317,
+        "sha256": "ce358b43591d4c86295f6c0e0144690e5d3e2218e25639c179803207a1b0ea01"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "61111047f603ec511216cc3499ab1371e980c49b79bfc75237f2386e0db0f986"
+    },
+    "keeper-of-josephs-prison": {
+      "id": "ddf9a950bb4a75a3efe52048fec1c677",
+      "attempt": "131078431cad6d74ec5696107750edd6",
+      "dispatch": "7fa7455ae7531cbbc9dfc4a580147d8c",
+      "worker": "foreground",
+      "session": "23a2fc07-2dd1-495d-9491-9815e92f088d",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T11:08:08+00:00",
+      "assigned_from": "be083b71aab4e0ef4db3c9ca50897df9ebcca231",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-midwife-asenath-3/admission.json",
+        "sha256": "0f6444b3d20101b18ce4ae279fb11a81160c9b17e446fc77585a3b87f489830b",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/keeper-of-josephs-prison-v1.txt",
+        "bytes": 1392,
+        "sha256": "ea1e6b46da719e19a7d538aaeb3c9a7ba58f1652050548cc9441dc88b8b37011"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "5b9eefece95f6c5fcc4ffa4f1e1ced39af771b402f2ca02c3e09b8bb64060c7c"
     }
   },
   "retired_zero_call_assignments": {
