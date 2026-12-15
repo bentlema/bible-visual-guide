@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-jamin-merari-3/source.json",
+    "sha256": "33fd9321bbfbb6b9bd7194fd554d9d1d63e6cf9021f896311bea1ecb84b7053e",
+    "bytes": 4312
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-jamin-merari-3/review.json",
+    "sha256": "38bd02a8b234a9b6785da0c474540fd1973ff09e41673f5d3e177382de866662",
+    "bytes": 686
+  }
+}
