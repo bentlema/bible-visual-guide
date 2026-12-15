@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/review",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-hezron-jahleel-two/source.json",
+    "sha256": "7caaec1b4fdab4094d98b95f734c35da44b1b3b01cec96b82f086b6e7a0f3713",
+    "bytes": 4283
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-hezron-jahleel-two/review.json",
+  "findings": "Independent review verified nine unused people, direct worker identities, sessions, claimant and staging pins, all nine prompt capabilities, implementation and input hashes, expiry and scheduler holds."
+}

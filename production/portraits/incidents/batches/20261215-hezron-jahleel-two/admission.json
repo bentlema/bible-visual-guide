@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-hezron-jahleel-two/source.json",
+    "sha256": "7caaec1b4fdab4094d98b95f734c35da44b1b3b01cec96b82f086b6e7a0f3713",
+    "bytes": 4283
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-hezron-jahleel-two/review.json",
+    "sha256": "1d92978c053aa500dbbc7f498cd9b0a3af159be71f4f7f3e485ea89a39bee034",
+    "bytes": 692
+  }
+}
