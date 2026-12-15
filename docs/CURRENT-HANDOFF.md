@@ -6,17 +6,17 @@
 
 ## Current foreground production
 
-Three directly addressed workers saved 9 exact v1 originals from 9 dispatches. Each has an individual recovery ref. Mark approved all nine. Independent visual review found Pharez and Zerah distinguishable. The chief butler and baker share a pose and linen styling but have distinct faces. [Full-resolution individual keys and comparison](../production/portraits/keys/20261215-tamars-midwife-asenath/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-tamars-midwife-asenath/receipt.json).
+Three directly addressed workers saved 9 exact v1 originals from 9 dispatches. Each has an individual recovery ref. These originals await owner review. Manasseh has tight curls and a narrower lower face, while Ephraim has swept hair and a broader jaw. Hanoch and Phallu have similar beards and mantles, with a narrower face and shorter beard on Hanoch. [Full-resolution individual keys and comparison](../production/portraits/keys/20261215-potipherah-jemuel/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-potipherah-jemuel/receipt.json).
 
 | People | Charge | Originals and receipts |
 | --- | --- | --- |
-| tamars-midwife, pharez, zerah-son-of-judah | [b024eb63](https://github.com/bentlema/bible-visual-guide/commit/b024eb63257a7cb04042ba0e5595baf92b1beb90) | [be083b71](https://github.com/bentlema/bible-visual-guide/commit/be083b71aab4e0ef4db3c9ca50897df9ebcca231) |
-| pharaoh-joseph, potiphars-wife, keeper-of-josephs-prison | [13990293](https://github.com/bentlema/bible-visual-guide/commit/139902939aec991acfa6c400f716baaa00d37343) | [389120ec](https://github.com/bentlema/bible-visual-guide/commit/389120ece86dfd69e1ec2fac96d944edfeb8c2a3) |
-| chief-butler, chief-baker, asenath | [e7632a23](https://github.com/bentlema/bible-visual-guide/commit/e7632a23f8ccd1d3de15b58ccd3092f874783fa1) | [33dec10f](https://github.com/bentlema/bible-visual-guide/commit/33dec10f92cb57ff83e25c58b14526e924f53afe) |
+| potipherah, manasseh, ephraim | [527ebbb0](https://github.com/bentlema/bible-visual-guide/commit/527ebbb016ecf06086cfc30e42ba27e356100998) | [4b0c01a2](https://github.com/bentlema/bible-visual-guide/commit/4b0c01a285388a95bd456d7a97397afa2a4bdb16) |
+| josephs-steward, hanoch-son-of-reuben, phallu | [c0f2e7e2](https://github.com/bentlema/bible-visual-guide/commit/c0f2e7e29fa167c86a5be9323080cf86f93b74c2) | [473d84d3](https://github.com/bentlema/bible-visual-guide/commit/473d84d386583e6488a2aa1fb29a7bd477111707) |
+| hezron-son-of-reuben, carmi, jemuel | [f0038279](https://github.com/bentlema/bible-visual-guide/commit/f0038279a2e8eab47547d6ad39b77eaed111fcb4) | [1ac67d23](https://github.com/bentlema/bible-visual-guide/commit/1ac67d23236955ffdf468b55030049e39a3ae61e) |
 
-At 04:12 MST December 15, the full-checkout throughput script verified 196 distinct people in the last 24 hours (96 above 100 and 104 below 300), 45 originals in six hours, 9 in one hour and 36 since Boise midnight. All rounds completed without interruption. Numerical provider capacity was unknown.
+At 05:11 MST December 15, the full-checkout throughput script verified 198 distinct people in the last 24 hours (98 above 100 and 102 below 300), 45 originals in six hours, 12 in one hour and 45 since Boise midnight. All nine image calls returned once. A temporary GitHub recovery-commit error for Hezron son of Reuben was resolved using the same original. Numerical provider capacity was unknown.
 
-Occurrence `c896dfa8-84e4-8320-b751-b43791287339` completed with the nine Tamar’s midwife–Asenath originals at 390d5bd1. The latest completed result matched `55e8c60e-6550-8329-a112-e7c707246bcc` and the [nine Potiphar–Tamar’s father receipts](../production/portraits/keys/20261215-potiphar-tamars-father/receipt.json). The nine earlier [Hadad–Matred portraits](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/README.md) also await review. Matred v1 depicts a bearded man. Both Genesis 36:39 and 1 Chronicles 1:50 call Mehetabel “the daughter of Matred, the daughter of Mezahab.” Keep Matred v1 flagged for owner review before dependent use.
+Occurrence `95e8be82-d4d0-832b-9096-2b8be4087830` was in progress at inspection. The preceding completed result matched `c896dfa8-84e4-8320-b751-b43791287339` and the [nine Tamar’s midwife–Asenath receipts](../production/portraits/keys/20261215-tamars-midwife-asenath/receipt.json). The nine earlier [Hadad–Matred portraits](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/README.md) also await review. Matred v1 depicts a bearded man. Both Genesis 36:39 and 1 Chronicles 1:50 call Mehetabel “the daughter of Matred, the daughter of Mezahab.” Keep Matred v1 flagged for owner review before dependent use.
 
 ## Earlier worker trials
 
@@ -29,7 +29,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates are **potipherah, manasseh, ephraim, josephs-steward, hanoch-son-of-reuben, phallu, hezron-son-of-reuben, carmi, jemuel**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates are **jamin, ohad, jachin, zohar-son-of-simeon, shaul, shaul-mother, gershon, kohath, merari**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
