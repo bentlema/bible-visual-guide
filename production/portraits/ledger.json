@@ -8050,6 +8050,87 @@
         "sha256": "6f7526512f7e5ddd5381bc6c5b2e1b9979ea7d2fb2d1f54df82cf7eef31c4194",
         "bytes": 3137
       }
+    },
+    "jacobs-second-drover": {
+      "id": "368b6cfbd462db913ee36848f662e5bd",
+      "attempt": "60699ee0825cd81c0b1f45231a2ab129",
+      "dispatch": "981d638f2fe19fc15640786c95aa6868",
+      "worker": "foreground",
+      "session": "portrait-one-ytz2cxf",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T01:13:43+00:00",
+      "assigned_from": "d606f75c7e9ea1bcb3d96da1920c1beaa7071f2c",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-jetur-hamor-one/admission.json",
+        "sha256": "8ae83669839747854157df4e8e99ecd392a16b2909431932ee2ae3c2a118873a",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/jacobs-second-drover-v1.txt",
+        "bytes": 1239,
+        "sha256": "e278ca53a281aa8c4b66b15744a91d4c84cf0869cc532607ad8b7a34539c1c64"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a5eb907a84eb41faeb45df736b40ff682ba37707ec3043d18844f37416830bbc"
+    },
+    "jacobs-third-drover": {
+      "id": "9290880e8625da056c29ea4b61d29f92",
+      "attempt": "ed1e4127a5424f0331fe1b307578e80f",
+      "dispatch": "7dfd6163bb3b15ecaadec7bd5e6d9b49",
+      "worker": "foreground",
+      "session": "slot2-6AIjFeZc",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T01:13:43+00:00",
+      "assigned_from": "d606f75c7e9ea1bcb3d96da1920c1beaa7071f2c",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-jetur-hamor-two/admission.json",
+        "sha256": "9e96d00047ba4fb795727b38f00ad3a92d75c730e987e2ddf57bd3eafe9bcaf8",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/jacobs-third-drover-v1.txt",
+        "bytes": 1248,
+        "sha256": "72e95fef0716e4c2077ec61f6c1a0d68278cf084229330725ec8081a1feb8b27"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "29cc1f0f4c031cb682e48d38565f8abc5c82050c2bc252eee94be042361f7ad3"
+    },
+    "hamor": {
+      "id": "f613dc81d71bcaf2ab81f9e6955b6771",
+      "attempt": "0572e1f950877f914f9039815086f7da",
+      "dispatch": "ba1b4214095c46d72e3cfbb8c909aad5",
+      "worker": "foreground",
+      "session": "three-2e0ny5u",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T01:13:43+00:00",
+      "assigned_from": "d606f75c7e9ea1bcb3d96da1920c1beaa7071f2c",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-jetur-hamor-three/admission.json",
+        "sha256": "20547652831699a696a7b8b59e244c5677a481d2b1d7b12d3031bf203f538e38",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hamor-v1.txt",
+        "bytes": 1220,
+        "sha256": "48e061986f8f8bf6a7d730a10e148fe8ca0092c6dfe0f980dcc79c143bb5b1a0"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a49bff27a53fde2c92403812358dc12ab146d4f0f349b75ceed25b095cef915f"
     }
   },
   "retired_zero_call_assignments": {
