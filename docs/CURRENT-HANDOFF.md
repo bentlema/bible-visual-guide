@@ -12,21 +12,21 @@ All four likenesses await Mark’s decisions. Refer to the exact ledger slots li
 
 ## Latest first portraits
 
-2026-12-15T20:11:37.729142+00:00 · 3 new first portraits await owner review. Three foreground workers each received a distinct dispatch in each completed round. [Comparison and full-size individual keys](../production/portraits/keys/20261215-miriam-pharaoh-daughter-maid/README.md) · [Original, receipt and recovery fingerprints](../production/portraits/keys/20261215-miriam-pharaoh-daughter-maid/receipt.json).
+2026-12-15T21:15:48.236871+00:00 · Three foreground workers. 9 of 9 dispatched originals saved. Each native call returned one original. All exact originals and receipts are on main and each original has its own verified recovery ref. No image call was interrupted or repeated.
 
-| Portraits | Published charges | Saved originals |
+[Full-resolution comparison and individual keys](../production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/README.md) · [Exact original, receipt and recovery fingerprints](../production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/receipt.json).
+
+| People | Published charges | Saved originals |
 | --- | --- | --- |
-| miriam, pharaoh-daughter-rescuer, pharaoh-daughter-maid | [ff659278](https://github.com/bentlema/bible-visual-guide/commit/ff659278cc8cfd78662591b2cf5412a87fa264c3) | [2724d7b0](https://github.com/bentlema/bible-visual-guide/commit/2724d7b05d8640bac25499b6b8ba32dadd09feb7) |
+| egyptian-who-smote-hebrew, hebrew-striking-fellow, hebrew-struck-by-fellow | [73946dc9](https://github.com/bentlema/bible-visual-guide/commit/73946dc91f802ac50e064f55d06b01446c14d99f) | [7a4faf3c](https://github.com/bentlema/bible-visual-guide/commit/7a4faf3ce7ce0faf78cc2d8bca986d9cbcd87d27) |
+| jethro, zipporah, gershom | [b1dc8faf](https://github.com/bentlema/bible-visual-guide/commit/b1dc8fafdcac6eef3b77c34c7abc618209a05fb7) | [d3a14311](https://github.com/bentlema/bible-visual-guide/commit/d3a14311e353544cfe7b3a9c4559c6e7a54de58c) |
+| pharaoh-exodus, aaron, pharaoh-firstborn | [b155b50a](https://github.com/bentlema/bible-visual-guide/commit/b155b50a11529fc49c910653c5e4ea05d89516ae) | [42cf66b9](https://github.com/bentlema/bible-visual-guide/commit/42cf66b9af7e44642a8803877b230c71a300ba26) |
 
-3 of 3 dispatched originals saved. All returned bytes are preserved separately on recovery refs. No image calls interrupted or repeated. Numerical service capacity was unknown.
+**25 pending portraits.** The 9 new portraits join the [three Miriam–maid portraits](../production/portraits/keys/20261215-miriam-pharaoh-daughter-maid/README.md), [nine Jezer–Moses portraits](../production/portraits/keys/20261215-jezer-moses/README.md), and [four Genesis recoveries](../production/portraits/keys/20261215-genesis-recovery/README.md). Matred v1 remains held. Historical charges and original recovery records remain intact.
 
-Verified on full main at [52c5a904](https://github.com/bentlema/bible-visual-guide/commit/52c5a904a9af9a6da179ba252abd825efc774b08) with portrait_throughput.py: 9 originals in one hour, 46 in six hours, 106 since Boise midnight, 196 in 24 hours. The 24-hour window covered 195 distinct people (95 above 100 and 105 below 300).
+At 14:15 MST, `portrait_throughput.py` verified [full main](https://github.com/bentlema/bible-visual-guide/commit/42cf66b9af7e44642a8803877b230c71a300ba26): 9 originals in one hour, 43 in six hours, 115 since Boise midnight, and 196 in 24 hours across 195 distinct identities. That is 95 people above 100 and 105 below 300 in the measured day. Provider capacity was unknown.
 
-Current occurrence `116602f1-c958-8321-9aa2-a67f0e365a15` was in progress at inspection. Previous completed occurrence `9ce631f5-e268-8328-af1f-64f88ba776ed` matched the nine [Jezer–Moses returns](../production/portraits/keys/20261215-jezer-moses/receipt.json). Those nine and the four Genesis recovery portraits also await owner review.
-
-The first save's [CI result](https://github.com/bentlema/bible-visual-guide/actions/runs/49636213735) rejected the three receipt URL fragments. The [correction](https://github.com/bentlema/bible-visual-guide/commit/52c5a904a9af9a6da179ba252abd825efc774b08b) uses the plain charge URL. The repository's check_save verified each corrected receipt and decoded original against the original charge. All three original hashes and recovery refs survived the correction. The roster stopped after round one. Start a fresh admission with the six uncharged people still eligible, beginning with the Egyptian who smote the Hebrew. Verify the correction push check before the next dispatch. There are 16 pending likenesses across the three current packets.
-
-The independent reviewer matched the three original fingerprints and compared their faces. Miriam has silver temples and a square jaw. Pharaoh's adult daughter has chestnut curls, level brows and a long upper lip. Her young adult maid has swept-back dark waves, a shorter nose and fuller cheeks.
+The latest completed result at intake matched occurrence `116602f1-c958-8321-9aa2-a67f0e365a15`, the three Miriam–maid receipts, and successful [corrected-save CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49636400862). Occurrence `b9f6436a-31b4-832c-b14c-e50209f540fe` was in progress at intake. The hourly Coordinator remains enabled.
 
 ## Earlier worker trials
 
@@ -39,7 +39,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The hourly Coordinator remains enabled. The next eligible first candidates are **egyptian-who-smote-hebrew, hebrew-striking-fellow, hebrew-struck-by-fellow, jethro, zipporah, gershom, pharaoh-exodus, aaron, pharaoh-firstborn**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates are **libni, shimi, izhar, hebron-son-of-kohath, uzziel, mahali, mushi, korah-son-of-izhar, nepheg**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
