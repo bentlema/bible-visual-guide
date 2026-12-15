@@ -11020,6 +11020,87 @@
         "sha256": "ebfd24375176e10006094b6a6b13496d0dd354fc2adb910b24dd6fcec765b3b9",
         "bytes": 3152
       }
+    },
+    "potiphar": {
+      "id": "661feeed93101fa653a08d5d9061e368",
+      "attempt": "1fd29adbaf9e477bfac638a48880f4f0",
+      "dispatch": "9d2697eccdd4dc5d9cd84486e94706b7",
+      "worker": "foreground",
+      "session": "df280ac9-bab4-4e1f-aa53-1e87c522f008",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T10:04:16+00:00",
+      "assigned_from": "9a9cdab9dc583461a3256aca0f77640de1ecdd85",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potiphar-tamars-father-1/admission.json",
+        "sha256": "04daa73f54e46ce1d108929ba6c6d913de43c60414e110bebfc8a771de61ac50",
+        "bytes": 454
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/potiphar-v1.txt",
+        "bytes": 1302,
+        "sha256": "b28400dd5be17571c824078edac80e0803497ded13191f27cddb2716a234b4f0"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "e8af87384b7c9b7259664bb8286e3efc024b2ed232dc1d3613b7a496a3c5aea1"
+    },
+    "hirah": {
+      "id": "a175de1b9ac9c9c6ffe20f0d188d2bee",
+      "attempt": "80889882069b15ff3ca420505128fd37",
+      "dispatch": "ee639302879c775526de8198bfa7b75e",
+      "worker": "foreground",
+      "session": "worker-two-46e4ac78fc52ec44",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T10:04:16+00:00",
+      "assigned_from": "9a9cdab9dc583461a3256aca0f77640de1ecdd85",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potiphar-tamars-father-2/admission.json",
+        "sha256": "6dc94fad324dbc6a6c3df36762786b1c9cbd3cf95266d2101d2179c8e326b2d2",
+        "bytes": 454
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hirah-v1.txt",
+        "bytes": 1210,
+        "sha256": "4b8316cf5bdafeacf684a3fb6900affbe4b3412fd402e96ac0fa72fd79b3db6a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "3cf055616a748ca9ac10b1c4e1650a25530658680697c7d20a44a1dca84e6892"
+    },
+    "shuah-father-of-judahs-wife": {
+      "id": "e30c9caeb3b5bb060f599def9e1fb1e1",
+      "attempt": "06e81f26e599676d3b9546ec6ac2a5b7",
+      "dispatch": "00f9e3a186f350c1bf31ad931eff6897",
+      "worker": "foreground",
+      "session": "worker-three-195ee2262edf2af2",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T10:04:16+00:00",
+      "assigned_from": "9a9cdab9dc583461a3256aca0f77640de1ecdd85",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potiphar-tamars-father-3/admission.json",
+        "sha256": "a14c75768264171342ffe5170a0fc11847068b9eb27674ed34c07d67047f2112",
+        "bytes": 454
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/shuah-father-of-judahs-wife-v1.txt",
+        "bytes": 1222,
+        "sha256": "dda789eaa39c80f0fbeae302ea5b7ec76231d0361fadedaea295183aec8782bd"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "2796687c3f00aab4941f59ae2543d12fa8088c28404291fe6034ff84a0692a49"
     }
   },
   "retired_zero_call_assignments": {
