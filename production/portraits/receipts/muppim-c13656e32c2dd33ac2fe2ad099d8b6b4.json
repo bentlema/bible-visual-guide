@@ -1,0 +1,49 @@
+{
+  "person_id": "muppim",
+  "id": "ee03ca912cfa2daa18b6c9ffc65b81f1",
+  "attempt": "c13656e32c2dd33ac2fe2ad099d8b6b4",
+  "dispatch": "69e85370ac9b15bf7fe568ca97ba5c1f",
+  "worker": "foreground",
+  "session": "894d4509-d2b7-470b-abb6-2038d30a9437",
+  "state": "saved",
+  "authorized_at": "2026-12-15T17:10:25+00:00",
+  "assigned_from": "39d75f46e4929946aea17825e3727e718c8bba84",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-naaman-slot1-894d4509/admission.json",
+    "sha256": "3b36720ffe55d89032888f074764cc463a66d0a36ca75e8391655394b2ce8f1e",
+    "bytes": 448
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/muppim-v1.txt",
+    "bytes": 1244,
+    "sha256": "50c99086ffa1933b8d2e23d5d900032fd2052ba792ea88464def76f66ac10f5b"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "c9fe2f5cf8562a0ee225efc9fbfbd30f90ba08a79694e6b4a196f2685908f675",
+  "dispatch_head": "a5a63142392b8e8b27c19063d969f5cca9681176",
+  "saved_at": "2026-12-15T17:12:26+00:00",
+  "original": {
+    "path": "production/portraits/originals/muppim.png",
+    "sha256": "5f22fc59dcfe85f9f8ebb245b17cc9eedfe4492efb482aaba578189bb50d6148",
+    "bytes": 3634933
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Muppim. Identity in Genesis 46:21: Son of Benjamin. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide midface, tapered chin. Eyes: deep-set dark brown eyes beneath straight brows. Nose: low bridge, broad nostrils. Hair: chestnut waves, distinct widow’s peak. Complexion: light olive, warm undertones. Build: slight frame, straight shoulders. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a short upper lip with a pronounced central bow. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/a5a63142392b8e8b27c19063d969f5cca9681176#dispatch-69e85370ac9b15bf7fe568ca97ba5c1f",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T17:11:10Z",
+  "returned_at": "2026-12-15T17:11:28Z"
+}
