@@ -13045,6 +13045,87 @@
         "sha256": "150552ac7950493d37fb7d4fcc066c0d566d13cc689ed7c27328eeff3e047cd4",
         "bytes": 3224
       }
+    },
+    "ziphion": {
+      "id": "c7e0212a455af46679a637fb6ef33482",
+      "attempt": "77dd72cae7348d0ce002cba11a59de49",
+      "dispatch": "98ceecda76f0654790ede662c552f993",
+      "worker": "foreground",
+      "session": "ziph-one-AXbu09gO",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T15:05:42+00:00",
+      "assigned_from": "9d6dd7b30975a04751baf19f423530ab77ca7ccb",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-ziphion-ishuah-one/admission.json",
+        "sha256": "7ceb4cb7f6f3b8d2f28b61e92eada724727972cfcf5d6ba8900176aaf8bbb332",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/ziphion-v1.txt",
+        "bytes": 1218,
+        "sha256": "4f39ec5341773f8b240dd48e5b4c6c3066b0d9a799fa0546498056c89b85e3dc"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "630c968cc24795f3015e3884d16e2d4f3e97bb14a2731864c1310ebe4d379c06"
+    },
+    "haggi": {
+      "id": "0af981ba30bffc5527603379018b76df",
+      "attempt": "e91fca239bfe47b6aa2aa18f8725fdd5",
+      "dispatch": "a5eb0fad488988adca2a426ad2604af1",
+      "worker": "foreground",
+      "session": "haggi-two-I0h3giL0",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T15:05:42+00:00",
+      "assigned_from": "9d6dd7b30975a04751baf19f423530ab77ca7ccb",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-ziphion-ishuah-two/admission.json",
+        "sha256": "a9fb9a35f076bfe8e3cfc118d4251cfe813f04335c1fad9b30f99fd12759e386",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/haggi-v1.txt",
+        "bytes": 1218,
+        "sha256": "677d1caadcd65c29cbc4e973adc89480fe1b8038f5bf302824e3ea7753d5fcb4"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "23c21c5f31b8d99204f73005d5d9698059da5a2e67c96217ff7abe7a5f515c87"
+    },
+    "shuni": {
+      "id": "1f195639124b021c8db5868dc4493e9b",
+      "attempt": "d0b1fc47e7814633f948496f9dd139a4",
+      "dispatch": "30675c019ec56c8b3016e2aa472a9be9",
+      "worker": "foreground",
+      "session": "shuni-three-X2GTLuiz",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T15:05:42+00:00",
+      "assigned_from": "9d6dd7b30975a04751baf19f423530ab77ca7ccb",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-ziphion-ishuah-third/admission.json",
+        "sha256": "d8aa7c17803c17af27b312a806f3ff367633d0fc248527bd1671973ba5986cce",
+        "bytes": 446
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/shuni-v1.txt",
+        "bytes": 1239,
+        "sha256": "b629821c41c9fc550a5bdf49a765c62df902b24649c9f17d98e27278155cd4b2"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "f3dbc5f54f7eea1fe18bb7d269f1b0a7144dc4c4f333933c144c0fe2b33f107b"
     }
   },
   "retired_zero_call_assignments": {
