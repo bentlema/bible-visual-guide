@@ -7645,6 +7645,87 @@
         "sha256": "4d429798856a892890f8c26d9edfc0b34f26783c00a8e9930cb82a990b13a095",
         "bytes": 3066
       }
+    },
+    "massa": {
+      "id": "716973fa182c324b4c07ac42ff502d43",
+      "attempt": "0402f02036ab939c3d57506166fd8d24",
+      "dispatch": "b053e4820af990fe15a239ca199c0515",
+      "worker": "foreground",
+      "session": "4f502ce186d74cc18ec67c1de4ef5b26",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T00:08:54+00:00",
+      "assigned_from": "fb494f4a4967b1f3cf0dbca65e85d5bfdf06a4b0",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-one/admission.json",
+        "sha256": "4de910aea224a71de9906354de1d89e17f6bd5d30b36f11be951535a306cded8",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/massa-v1.txt",
+        "bytes": 1189,
+        "sha256": "2ac22381f0bfe7602a93e4451141ea0726b558edae5e1e1e8b7325005808c682"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "55139cbcce8b07cfe1a20cfe92a77e2788b68777f10264eed471310016adcd96"
+    },
+    "hadar-son-of-ishmael": {
+      "id": "2f9eb00c520287f85a14bdbd2ed65586",
+      "attempt": "830fc33143cabb7b0bdbd0f6ea0b7358",
+      "dispatch": "49ceac9d7c6d7a742d7669b9be553f74",
+      "worker": "foreground",
+      "session": "eadd6415dc8ee206bf14a28d",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T00:08:54+00:00",
+      "assigned_from": "fb494f4a4967b1f3cf0dbca65e85d5bfdf06a4b0",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-two/admission.json",
+        "sha256": "0271deba2ecd39e5024658b34af9bbd467896f25b7cd2c6ab250aca3d77957f5",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hadar-son-of-ishmael-v1.txt",
+        "bytes": 1281,
+        "sha256": "054cf0e5432f83469b6ecd06610150c7b3b00878f7ec28df078548b89446b5e4"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "7fb0188594db4a33bd484091176f730d20b8cccaf42abaa76d70b7e38e43233a"
+    },
+    "tema": {
+      "id": "8efddb375fec7ed44baa5f7ed5f2c30e",
+      "attempt": "1199bef525b0d6735e6daa5254b5bd98",
+      "dispatch": "1bbafc16b86e361df7c874daf919c91f",
+      "worker": "foreground",
+      "session": "d2eb39dd52b11d55a371b713",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T00:08:54+00:00",
+      "assigned_from": "fb494f4a4967b1f3cf0dbca65e85d5bfdf06a4b0",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-three/admission.json",
+        "sha256": "86a28fab3b75bf7bc481cffa0f84fffe7fcef220d6fd908ff2370248d00bd9bf",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/tema-v1.txt",
+        "bytes": 1214,
+        "sha256": "39267b484f737fbc8ad637a83991ee0bce558f90f75d386acf662e1eacd9b057"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "c9516e347194326b9af59d44aa3dfba4048d8b37c78e891d7390f58c2067b689"
     }
   },
   "retired_zero_call_assignments": {
