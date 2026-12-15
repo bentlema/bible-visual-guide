@@ -8327,7 +8327,7 @@
       "dispatch": "f00a338c0c4a9a1d056e382fae0a2f30",
       "worker": "foreground",
       "session": "visual-bible-worker-one-0095c4ku",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T02:07:13+00:00",
       "assigned_from": "178416960864176e8996d931fb35dc7ca2f1dbc5",
       "execution_kind": "independent-portrait-batch",
@@ -8346,7 +8346,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "20ce327a036469cbd8819882f2856c9dcf9a063de04fdd99a973886cabd92323"
+      "profile_record_sha256": "20ce327a036469cbd8819882f2856c9dcf9a063de04fdd99a973886cabd92323",
+      "dispatch_head": "7e55a7f477e9d1a498cd5adbb8fda506dae07d65",
+      "saved_at": "2026-12-15T02:08:59+00:00",
+      "original": {
+        "path": "production/portraits/originals/eliphaz.png",
+        "sha256": "9ecccf7e3d0ec5fc724b15e361cc21630b4af49274829cf78f8d58095aed7289",
+        "bytes": 3612660
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/eliphaz-dd30fc022caa6f5eb84be9465157a979.json",
+        "sha256": "3dde0c92b2c9edd332bb871b7012ae24f0d265f8ec05fe4daf091328c4ffaa47",
+        "bytes": 3087
+      }
     },
     "reuel-son-of-esau": {
       "id": "17c2f87d102b478ab4dac2a00b9be7b8",
@@ -8354,7 +8372,7 @@
       "dispatch": "2d8a5b929d71ca6b77cf3fcd530ec163",
       "worker": "foreground",
       "session": "portrait-two-vgxor2vk",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T02:07:13+00:00",
       "assigned_from": "178416960864176e8996d931fb35dc7ca2f1dbc5",
       "execution_kind": "independent-portrait-batch",
@@ -8373,7 +8391,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "702095a0d2c00564e23a9003aeed9c533c4261e9e7c76d2215418d47468656e4"
+      "profile_record_sha256": "702095a0d2c00564e23a9003aeed9c533c4261e9e7c76d2215418d47468656e4",
+      "dispatch_head": "7e55a7f477e9d1a498cd5adbb8fda506dae07d65",
+      "saved_at": "2026-12-15T02:08:59+00:00",
+      "original": {
+        "path": "production/portraits/originals/reuel-son-of-esau.png",
+        "sha256": "e3c3b797b1c24e6afc76e34edb9ad246afb6cc99457ea48c17f2c9b8d4b9ae67",
+        "bytes": 3500338
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/reuel-son-of-esau-94601a1b1e5a4c438fd0aa0015076f48.json",
+        "sha256": "bbf00a292ce29808f9acc019861cf2847825ab9dce62518dd4f2f7b843b57739",
+        "bytes": 3131
+      }
     },
     "jeush": {
       "id": "0f2cabd94cb08157a36750cb3c052a34",
@@ -8381,7 +8417,7 @@
       "dispatch": "df070cf5b8a17e2e9bd7bd7a403b4a50",
       "worker": "foreground",
       "session": "portrait-three-NMtcAtlp",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T02:07:13+00:00",
       "assigned_from": "178416960864176e8996d931fb35dc7ca2f1dbc5",
       "execution_kind": "independent-portrait-batch",
@@ -8400,7 +8436,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "216f6ff39c6de4b0b0a18b48ab1211c7c405f3a467b7764bd2fbbeed45a68682"
+      "profile_record_sha256": "216f6ff39c6de4b0b0a18b48ab1211c7c405f3a467b7764bd2fbbeed45a68682",
+      "dispatch_head": "7e55a7f477e9d1a498cd5adbb8fda506dae07d65",
+      "saved_at": "2026-12-15T02:08:59+00:00",
+      "original": {
+        "path": "production/portraits/originals/jeush.png",
+        "sha256": "d4fa45898f14f569ef2cdcc79ed59cad86cd126aff9c5242fe4e6e0139c878ef",
+        "bytes": 3566582
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1089,
+        "height": 1444
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jeush-c29051827c138a5d4c2adbd5ef38b704.json",
+        "sha256": "7bef7a36fae0efb52dbcf5c15c648086bcd1e861f3f35bfb65dab98cd414f663",
+        "bytes": 3117
+      }
     }
   },
   "retired_zero_call_assignments": {

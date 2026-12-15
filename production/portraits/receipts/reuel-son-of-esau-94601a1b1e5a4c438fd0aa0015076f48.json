@@ -1,0 +1,49 @@
+{
+  "person_id": "reuel-son-of-esau",
+  "id": "17c2f87d102b478ab4dac2a00b9be7b8",
+  "attempt": "94601a1b1e5a4c438fd0aa0015076f48",
+  "dispatch": "2d8a5b929d71ca6b77cf3fcd530ec163",
+  "worker": "foreground",
+  "session": "portrait-two-vgxor2vk",
+  "state": "saved",
+  "authorized_at": "2026-12-15T02:07:13+00:00",
+  "assigned_from": "178416960864176e8996d931fb35dc7ca2f1dbc5",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-shechem-teman-two/admission.json",
+    "sha256": "7ddac2c70870c660a9e0e52076758d194ff89babb1f81ea6db81d86ff04be7cd",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/reuel-son-of-esau-v1.txt",
+    "bytes": 1254,
+    "sha256": "f22ee37ff2bf9aa7ad81b33d2bafa2c3cb540b85b9cfdd1517be733bea8cba94"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "702095a0d2c00564e23a9003aeed9c533c4261e9e7c76d2215418d47468656e4",
+  "dispatch_head": "7e55a7f477e9d1a498cd5adbb8fda506dae07d65",
+  "saved_at": "2026-12-15T02:08:59+00:00",
+  "original": {
+    "path": "production/portraits/originals/reuel-son-of-esau.png",
+    "sha256": "e3c3b797b1c24e6afc76e34edb9ad246afb6cc99457ea48c17f2c9b8d4b9ae67",
+    "bytes": 3500338
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Reuel. Identity in Genesis 36:4: Son of Esau by Bashemath. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide midface, tapered chin. Eyes: rounded dark eyes, high outer brow. Nose: long nose with a slightly downturned tip. Hair: thick coarse black waves, even hairline. Complexion: deep brown with red undertones. Build: compact torso, broad shoulders. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a clean diagonal from the ear toward the jaw angle. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7e55a7f477e9d1a498cd5adbb8fda506dae07d65#dispatch-2d8a5b929d71ca6b77cf3fcd530ec163",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T02:08:05Z",
+  "returned_at": "2026-12-15T02:08:25Z"
+}

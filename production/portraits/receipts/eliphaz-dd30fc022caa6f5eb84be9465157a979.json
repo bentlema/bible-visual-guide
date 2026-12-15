@@ -1,0 +1,49 @@
+{
+  "person_id": "eliphaz",
+  "id": "1a4b978dd46de71e4afad149f4215a7a",
+  "attempt": "dd30fc022caa6f5eb84be9465157a979",
+  "dispatch": "f00a338c0c4a9a1d056e382fae0a2f30",
+  "worker": "foreground",
+  "session": "visual-bible-worker-one-0095c4ku",
+  "state": "saved",
+  "authorized_at": "2026-12-15T02:07:13+00:00",
+  "assigned_from": "178416960864176e8996d931fb35dc7ca2f1dbc5",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-shechem-teman-one/admission.json",
+    "sha256": "ac72d7f7b533da0f187ca276879e95f898ba4a6f2afb69640949bc4fbbe213bb",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/eliphaz-v1.txt",
+    "bytes": 1219,
+    "sha256": "0950a9dca0909cc2df230cd5f4cc03dd021a2bd397be3ed2089ae695e6fd8c91"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "20ce327a036469cbd8819882f2856c9dcf9a063de04fdd99a973886cabd92323",
+  "dispatch_head": "7e55a7f477e9d1a498cd5adbb8fda506dae07d65",
+  "saved_at": "2026-12-15T02:08:59+00:00",
+  "original": {
+    "path": "production/portraits/originals/eliphaz.png",
+    "sha256": "9ecccf7e3d0ec5fc724b15e361cc21630b4af49274829cf78f8d58095aed7289",
+    "bytes": 3612660
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Eliphaz. Identity in Genesis 36:4: Son of Esau by Adah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad cheek plane, rounded jaw corners. Eyes: hooded brown eyes, level brows. Nose: low bridge, broad nostrils. Hair: chestnut waves, distinct widow’s peak. Complexion: deep brown with red undertones. Build: tall, sloping shoulders. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a broad, softly rounded forehead. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7e55a7f477e9d1a498cd5adbb8fda506dae07d65#dispatch-f00a338c0c4a9a1d056e382fae0a2f30",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T02:07:59+00:00",
+  "returned_at": "2026-12-15T02:08:17+00:00"
+}
