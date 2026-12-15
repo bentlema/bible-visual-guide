@@ -1,0 +1,49 @@
+{
+  "person_id": "gershom",
+  "id": "768ad81157c5b48693a1d741b2d7d4ec",
+  "attempt": "1e2db2e627b0f379c7d205a8642149b6",
+  "dispatch": "f8c709a033de9a162e9d4c19ced55721",
+  "worker": "foreground",
+  "session": "35e15216145748159bc51d517a3f75fa",
+  "state": "saved",
+  "authorized_at": "2026-12-15T21:09:16+00:00",
+  "assigned_from": "7a4faf3ce7ce0faf78cc2d8bca986d9cbcd87d27",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-hebrew-struck-by-fellow-587f9804/admission.json",
+    "sha256": "242a3fb3a95b254c94ae7b66858c1244fe552c60a77dd6ff870f5ba7f4bd9e1d",
+    "bytes": 470
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/gershom-v1.txt",
+    "bytes": 1197,
+    "sha256": "ffca25133d8fab0b9968b717c83907031af14a76c8bc12a269844ec4cd275ab7"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "79bb86b9d2507b86250f963e5f26932e8f4339035a8727fee0bef5fbc95b63e7",
+  "dispatch_head": "b1dc8fafdcac6eef3b77c34c7abc618209a05fb7",
+  "saved_at": "2026-12-15T21:12:45+00:00",
+  "original": {
+    "path": "production/portraits/originals/gershom.png",
+    "sha256": "9063bcff33053ecea4962095bd990d59f1b5f1b178330de1ed9984479c789da3",
+    "bytes": 3482909
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Gershom. Identity in Exodus 2:22: Son of Moses and Zipporah; name explained in connection with Moses’ sojourning. Physical details below are proposed artistic choices unless the passage states them. Face: Rounder cheeks above a small squared chin, slight dip in nose bridge like Zipporah, wide eyes beneath rounded brows. Eyes: golden brown. Complexion: muted olive-brown with golden highlights. Hair: dark chestnut waves with a central part. Apparent stage and build: Child reference as an artistic stage; newborn in 2:22. Reunion age unstated. Clothing: Simple unbleached tunic and narrow woven belt. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b1dc8fafdcac6eef3b77c34c7abc618209a05fb7",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T21:10:17.487Z",
+  "returned_at": "2026-12-15T21:10:36.648Z"
+}
