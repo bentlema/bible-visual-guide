@@ -9670,6 +9670,87 @@
         "sha256": "faf6cbff6c2c39bf543c4f9a938d48b2338948751f4062eab4a2fc47712f2926",
         "bytes": 3113
       }
+    },
+    "eshban": {
+      "id": "f7c51348607ba588111f56c3e676f885",
+      "attempt": "916fe5e0cba6bc0feda4582107f3ca95",
+      "dispatch": "44b7b3c2cb7e2c79a7bfc9aed0c340a2",
+      "worker": "foreground",
+      "session": "manahath-one-42y0rIgb",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T05:10:22+00:00",
+      "assigned_from": "f29cb57707699def469021ec914405b7e076af06",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-manahath-cheran-one/admission.json",
+        "sha256": "b9137c05bd0d97604f320be8191a9afff730609660eb542f7d1eff6b66aa44d6",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/eshban-v1.txt",
+        "bytes": 1302,
+        "sha256": "5719ab28f299f4c404ee580737318166155d9d2bb9f5d7025533c5c555c24770"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a92aa80938e519b7a9631ae71fd12da887211c375d7693aa463d9a50a231aff5"
+    },
+    "ithran": {
+      "id": "6a82d9eaf7026661e66d8fd4517964b3",
+      "attempt": "669dcccd0a4d6395cebe1df6d9d750cd",
+      "dispatch": "965843e110740806bcf33e6edc4b3ba0",
+      "worker": "foreground",
+      "session": "ebal-two-mqLR5mFw",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T05:10:22+00:00",
+      "assigned_from": "f29cb57707699def469021ec914405b7e076af06",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-manahath-cheran-two/admission.json",
+        "sha256": "39fee0cc1f79a6cadcc6bb9aa306c4375dcda160c88285870865ec9d6bfad45f",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/ithran-v1.txt",
+        "bytes": 1286,
+        "sha256": "993f4890697c766c7c8646538ee07426ddaaf248e21ea7e7d6f561f86d973d8c"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "b5fe59f2182be346466299adc5e81f095fbeb154e121f8b79915e7fd3a480402"
+    },
+    "cheran": {
+      "id": "d4eb23dae020865ff859481baac7dd0a",
+      "attempt": "56a56224cadbbe8099e3c34e60532d6d",
+      "dispatch": "c302adac2fb0a507d9d09fa037b743ed",
+      "worker": "foreground",
+      "session": "shepho-three-lT1CCIHq",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T05:10:22+00:00",
+      "assigned_from": "f29cb57707699def469021ec914405b7e076af06",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-manahath-cheran-third/admission.json",
+        "sha256": "b2e348871a6263eddc2443082eacebe42aa1c13d3c811e8c04f662d1579c08c6",
+        "bytes": 448
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/cheran-v1.txt",
+        "bytes": 1264,
+        "sha256": "d1d7245193310a0c25e658b6ffbf0dae09ab3cca43e6999c4d3172287bc763cc"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "c7c0f4ce81bfc7b9ce74cf9518a4e39ccadab051cadf2e057a3cb3fd427d5357"
     }
   },
   "retired_zero_call_assignments": {
