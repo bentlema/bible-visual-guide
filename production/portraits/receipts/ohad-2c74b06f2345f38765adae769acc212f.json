@@ -1,0 +1,49 @@
+{
+  "person_id": "ohad",
+  "id": "b890a6891249a17735d1c8d476e4d0db",
+  "attempt": "2c74b06f2345f38765adae769acc212f",
+  "dispatch": "9eafde14c0e11008cbe82b9e0b39e758",
+  "worker": "foreground",
+  "session": "foreground-b-76874c31dad9fb105c10660c",
+  "state": "saved",
+  "authorized_at": "2026-12-15T13:07:57+00:00",
+  "assigned_from": "334b892917e8963e03026185d9997ae9e4cffea5",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-jamin-merari-2/admission.json",
+    "sha256": "faebc87152a9dbba4a58a6ed9d0745517c30ef0585d2064133953d4cf95b30ba",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/ohad-v1.txt",
+    "bytes": 1248,
+    "sha256": "6c21304e11506f4c76f1b16708b48e602d9b7ffea5a42fbe19b2405ce442fc12"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "473534fccdf0b40a65d22550a603055ea5468a17bddf55a465dfbce023c0b3b7",
+  "dispatch_head": "2354691c979447a541d25a0c39e00770383ea1e4",
+  "saved_at": "2026-12-15T13:11:14+00:00",
+  "original": {
+    "path": "production/portraits/originals/ohad.png",
+    "sha256": "140a5d2dcf2b3112ec5a6b83250c41e32cc1bc75357890d50afb7141619b43e7",
+    "bytes": 3418677
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Ohad. Identity in Genesis 46:10: Son of Simeon. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: short oval, full cheeks. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: gently convex bridge, narrow tip. Hair: chestnut waves, distinct widow’s peak. Complexion: deep brown with red undertones. Build: slight frame, straight shoulders. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2354691c979447a541d25a0c39e00770383ea1e4#dispatch-9eafde14c0e11008cbe82b9e0b39e758",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T13:08:59.093Z",
+  "returned_at": "2026-12-15T13:09:17.237Z"
+}

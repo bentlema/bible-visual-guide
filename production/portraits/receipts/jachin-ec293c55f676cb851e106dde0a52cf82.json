@@ -1,0 +1,49 @@
+{
+  "person_id": "jachin",
+  "id": "7e08c7c7eebf5e6c085a30892435cad7",
+  "attempt": "ec293c55f676cb851e106dde0a52cf82",
+  "dispatch": "57518b1cc7b8b9997ca00305740d092e",
+  "worker": "foreground",
+  "session": "foreground-c-c1842700a5c44ae483bbf00547b7fa38",
+  "state": "saved",
+  "authorized_at": "2026-12-15T13:07:57+00:00",
+  "assigned_from": "334b892917e8963e03026185d9997ae9e4cffea5",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-jamin-merari-3/admission.json",
+    "sha256": "ac1abbb7552b84c91d0ce73cacf736516816cf001342813bd741f9787fd0d5d1",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/jachin-v1.txt",
+    "bytes": 1221,
+    "sha256": "e2f3881423249f6e09ee2d53a56ecea9449cfa50eadcd5b9dfb2c349c0f271d1"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "e1756e998db1373cadf680e94a84aee503cb310705fb1c12c18648a0092ec74f",
+  "dispatch_head": "2354691c979447a541d25a0c39e00770383ea1e4",
+  "saved_at": "2026-12-15T13:11:14+00:00",
+  "original": {
+    "path": "production/portraits/originals/jachin.png",
+    "sha256": "994b76898c3fdce315d1d0277b84f111f2afcb6b916702d4e3d167e135edf8f9",
+    "bytes": 3463673
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Jachin. Identity in Genesis 46:10: Son of Simeon. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: angular cheekbones, short jaw. Eyes: close-set umber eyes, soft broken brow arch. Nose: high bridge, blunt tip. Hair: black close curls, high forehead. Complexion: olive with a golden undertone. Build: broad torso, short neck. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2354691c979447a541d25a0c39e00770383ea1e4#dispatch-57518b1cc7b8b9997ca00305740d092e",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T13:09:07.132560871Z",
+  "returned_at": "2026-12-15T13:09:32.928130535Z"
+}

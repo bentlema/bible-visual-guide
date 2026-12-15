@@ -1,0 +1,49 @@
+{
+  "person_id": "jamin",
+  "id": "4250b80f4b5b9bc615f6e66f41927ad5",
+  "attempt": "07aac01d738003bcafce2b8b3fcfd3d0",
+  "dispatch": "d6374c6724ca73ad2e43e38ce9c07a7b",
+  "worker": "foreground",
+  "session": "visual-a-jilfx6q7",
+  "state": "saved",
+  "authorized_at": "2026-12-15T13:07:57+00:00",
+  "assigned_from": "334b892917e8963e03026185d9997ae9e4cffea5",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-jamin-merari-1/admission.json",
+    "sha256": "6af34bd4624cafce652a6c9d635f782fd7b6503c5ad26c8875007033b148c809",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/jamin-v1.txt",
+    "bytes": 1233,
+    "sha256": "c1477925dd16755d67d916928661aad9b4e4dbed1dc0904334ae064132562a5f"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "11a7a3e10d78677b69e06a06e9cdf3d8db86f05587b6a642994cceb0ddb0ea40",
+  "dispatch_head": "2354691c979447a541d25a0c39e00770383ea1e4",
+  "saved_at": "2026-12-15T13:11:13+00:00",
+  "original": {
+    "path": "production/portraits/originals/jamin.png",
+    "sha256": "ba9f608fbfb3693b2ecf53c69602e2e3976f9943527d7ef7eb14e81ec791c1eb",
+    "bytes": 3532820
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Jamin. Identity in Genesis 46:10: Son of Simeon. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad square jaw, narrow temples. Eyes: hooded brown eyes, level brows. Nose: angular bridge, broad rounded base. Hair: dense dark coils, rounded hairline. Complexion: medium brown with copper undertones. Build: sturdy frame, thick neck. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2354691c979447a541d25a0c39e00770383ea1e4#dispatch-d6374c6724ca73ad2e43e38ce9c07a7b",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T13:08:45.763Z",
+  "returned_at": "2026-12-15T13:09:14.323Z"
+}

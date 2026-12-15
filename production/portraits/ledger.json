@@ -12242,7 +12242,7 @@
       "dispatch": "d6374c6724ca73ad2e43e38ce9c07a7b",
       "worker": "foreground",
       "session": "visual-a-jilfx6q7",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T13:07:57+00:00",
       "assigned_from": "334b892917e8963e03026185d9997ae9e4cffea5",
       "execution_kind": "independent-portrait-batch",
@@ -12261,7 +12261,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "11a7a3e10d78677b69e06a06e9cdf3d8db86f05587b6a642994cceb0ddb0ea40"
+      "profile_record_sha256": "11a7a3e10d78677b69e06a06e9cdf3d8db86f05587b6a642994cceb0ddb0ea40",
+      "dispatch_head": "2354691c979447a541d25a0c39e00770383ea1e4",
+      "saved_at": "2026-12-15T13:11:13+00:00",
+      "original": {
+        "path": "production/portraits/originals/jamin.png",
+        "sha256": "ba9f608fbfb3693b2ecf53c69602e2e3976f9943527d7ef7eb14e81ec791c1eb",
+        "bytes": 3532820
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jamin-07aac01d738003bcafce2b8b3fcfd3d0.json",
+        "sha256": "464e88e547f71bf39608c9e0b83c49468ffb7fdac53aa7c4955f14b74beb6fd1",
+        "bytes": 3075
+      }
     },
     "ohad": {
       "id": "b890a6891249a17735d1c8d476e4d0db",
@@ -12269,7 +12287,7 @@
       "dispatch": "9eafde14c0e11008cbe82b9e0b39e758",
       "worker": "foreground",
       "session": "foreground-b-76874c31dad9fb105c10660c",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T13:07:57+00:00",
       "assigned_from": "334b892917e8963e03026185d9997ae9e4cffea5",
       "execution_kind": "independent-portrait-batch",
@@ -12288,7 +12306,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "473534fccdf0b40a65d22550a603055ea5468a17bddf55a465dfbce023c0b3b7"
+      "profile_record_sha256": "473534fccdf0b40a65d22550a603055ea5468a17bddf55a465dfbce023c0b3b7",
+      "dispatch_head": "2354691c979447a541d25a0c39e00770383ea1e4",
+      "saved_at": "2026-12-15T13:11:14+00:00",
+      "original": {
+        "path": "production/portraits/originals/ohad.png",
+        "sha256": "140a5d2dcf2b3112ec5a6b83250c41e32cc1bc75357890d50afb7141619b43e7",
+        "bytes": 3418677
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/ohad-2c74b06f2345f38765adae769acc212f.json",
+        "sha256": "88d4ee7bf2fef64ff7496008cb9f57ce208710cae2ec5205f4ba6c0c96e7153b",
+        "bytes": 3107
+      }
     },
     "jachin": {
       "id": "7e08c7c7eebf5e6c085a30892435cad7",
@@ -12296,7 +12332,7 @@
       "dispatch": "57518b1cc7b8b9997ca00305740d092e",
       "worker": "foreground",
       "session": "foreground-c-c1842700a5c44ae483bbf00547b7fa38",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T13:07:57+00:00",
       "assigned_from": "334b892917e8963e03026185d9997ae9e4cffea5",
       "execution_kind": "independent-portrait-batch",
@@ -12315,7 +12351,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "e1756e998db1373cadf680e94a84aee503cb310705fb1c12c18648a0092ec74f"
+      "profile_record_sha256": "e1756e998db1373cadf680e94a84aee503cb310705fb1c12c18648a0092ec74f",
+      "dispatch_head": "2354691c979447a541d25a0c39e00770383ea1e4",
+      "saved_at": "2026-12-15T13:11:14+00:00",
+      "original": {
+        "path": "production/portraits/originals/jachin.png",
+        "sha256": "994b76898c3fdce315d1d0277b84f111f2afcb6b916702d4e3d167e135edf8f9",
+        "bytes": 3463673
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jachin-ec293c55f676cb851e106dde0a52cf82.json",
+        "sha256": "ae41181d40ed652075b0859b417ff93d4642a6f154bcd812b1a7e1ed9d4c77a4",
+        "bytes": 3106
+      }
     }
   },
   "retired_zero_call_assignments": {
