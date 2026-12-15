@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-shechem-teman-two/source.json",
+    "sha256": "7693b909aaa8545eda787642693eb096ebb93d2ab01e52cc42855bffbaf0ab2f",
+    "bytes": 4299
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-shechem-teman-two/review.json",
+    "sha256": "38977463a960e0bb426d9e3d7a38df6311c4a17ede6a55e3050b645f62d5c030",
+    "bytes": 690
+  }
+}

@@ -1,0 +1,140 @@
+{
+  "execution": "/root/one",
+  "session": "visual-bible-worker-one-0095c4ku",
+  "batch_id": "20261214-shechem-teman-one",
+  "claimant_sha256": "0fe33ac34ebab9ae9c505e50e3a0b1cfe7129a808be964bbd9ec88d25c85a8cf",
+  "people": [
+    "shechem",
+    "eliphaz",
+    "jaalam"
+  ],
+  "kind": "one-worker-first-portrait-batch",
+  "author": "bentlema",
+  "source_url": "https://github.com/bentlema/bible-visual-guide/pull/31",
+  "max_calls": 3,
+  "ledger": {
+    "path": "production/portraits/ledger.json",
+    "sha256": "75a13a978c67b73e5e0cb62b24d940f7cc3972a2407693d1bd6b48d3ddce9e91",
+    "bytes": 346498
+  },
+  "manifest": {
+    "path": "production/portraits/manifest.json",
+    "sha256": "6279de6e1336d9cddae9ba3175afec8f822bfc3aa3d30d7cd9f5b5f427a3f1de",
+    "bytes": 335154
+  },
+  "implementation": [
+    {
+      "path": "scripts/jacob_trial.py",
+      "sha256": "cb38c9ca4aa729e01cc2c12ec347a43a63b83ea2905efce96fe30319e93fe946",
+      "bytes": 16429
+    },
+    {
+      "path": "scripts/bilhah_foreground.py",
+      "sha256": "bf4fc5ae3784a656fbeaf79e48f567b1cddb2f3030e03b9d961fa652b5e5e9ef",
+      "bytes": 13466
+    },
+    {
+      "path": "scripts/portrait_queue.py",
+      "sha256": "9ed4cad7d2f240d41e06bb427b14dede09a89a2f07f5c3e202626398923cae7c",
+      "bytes": 15729
+    },
+    {
+      "path": "scripts/queue.py",
+      "sha256": "9c5a51be7bdaf46f14de1276215ebf45cf2dca0c50bf9d3937893f89d6b3d030",
+      "bytes": 126478
+    },
+    {
+      "path": "scripts/portrait_batch.py",
+      "sha256": "12d978cd487bb7ee6c232fc669d6a7a488fad3adef2059f9e33b40e19d605f00",
+      "bytes": 2826
+    }
+  ],
+  "parallel_implementation": [
+    {
+      "path": "scripts/jacob_trial.py",
+      "sha256": "cb38c9ca4aa729e01cc2c12ec347a43a63b83ea2905efce96fe30319e93fe946",
+      "bytes": 16429
+    },
+    {
+      "path": "scripts/bilhah_foreground.py",
+      "sha256": "bf4fc5ae3784a656fbeaf79e48f567b1cddb2f3030e03b9d961fa652b5e5e9ef",
+      "bytes": 13466
+    },
+    {
+      "path": "scripts/portrait_queue.py",
+      "sha256": "9ed4cad7d2f240d41e06bb427b14dede09a89a2f07f5c3e202626398923cae7c",
+      "bytes": 15729
+    },
+    {
+      "path": "scripts/queue.py",
+      "sha256": "9c5a51be7bdaf46f14de1276215ebf45cf2dca0c50bf9d3937893f89d6b3d030",
+      "bytes": 126478
+    },
+    {
+      "path": "scripts/portrait_batch.py",
+      "sha256": "12d978cd487bb7ee6c232fc669d6a7a488fad3adef2059f9e33b40e19d605f00",
+      "bytes": 2826
+    },
+    {
+      "path": "scripts/portrait_wave.py",
+      "sha256": "0dbe01453f6cba3b208127eefa9cf3a95214224d3650d21c98f29b469db5fe0d",
+      "bytes": 8838
+    },
+    {
+      "path": "scripts/portrait_sibling_guard.py",
+      "sha256": "c7e08119ecfbea9897cebf55d3a5d181aa608ae5e32244b6acde7d6d167409f8",
+      "bytes": 4943
+    },
+    {
+      "path": "scripts/validate_portrait_push.py",
+      "sha256": "74df26606b7b7b8540bd81834dd1fdb39c87795da7ed02228efd1d421a48bc6a",
+      "bytes": 7909
+    }
+  ],
+  "staging_sha256": "cf94f46792af2a44b90a05da0df966796949346052334f9ea34b07003ce6b659",
+  "parallel": [
+    {
+      "execution": "/root/one",
+      "session": "visual-bible-worker-one-0095c4ku",
+      "batch_id": "20261214-shechem-teman-one",
+      "claimant_sha256": "0fe33ac34ebab9ae9c505e50e3a0b1cfe7129a808be964bbd9ec88d25c85a8cf",
+      "people": [
+        "shechem",
+        "eliphaz",
+        "jaalam"
+      ]
+    },
+    {
+      "execution": "/root/two",
+      "session": "portrait-two-vgxor2vk",
+      "batch_id": "20261214-shechem-teman-two",
+      "claimant_sha256": "0aea71cb46546f882bd6161385671490619daafa406520a7544c1bf78be5b980",
+      "people": [
+        "rachels-midwife",
+        "reuel-son-of-esau",
+        "korah-son-of-esau"
+      ]
+    },
+    {
+      "execution": "/root/three",
+      "session": "portrait-three-NMtcAtlp",
+      "batch_id": "20261214-shechem-teman-three",
+      "claimant_sha256": "da5a55514111de5cbb0e80199e4d560b973ffc1a847521dd58ff11fb8bafc860",
+      "people": [
+        "benjamin",
+        "jeush",
+        "teman"
+      ]
+    }
+  ],
+  "holds": {
+    "A": "held",
+    "B": "held",
+    "C": "paused",
+    "watchdog": "paused"
+  },
+  "observed_at": "2026-12-15T01:57:59.337555+00:00",
+  "expires_at": "2026-12-15T02:56:59.337555+00:00",
+  "service_limit_reached": false,
+  "provider_remaining_calls": "unknown"
+}
