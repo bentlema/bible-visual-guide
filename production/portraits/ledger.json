@@ -11027,7 +11027,7 @@
       "dispatch": "9d2697eccdd4dc5d9cd84486e94706b7",
       "worker": "foreground",
       "session": "df280ac9-bab4-4e1f-aa53-1e87c522f008",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T10:04:16+00:00",
       "assigned_from": "9a9cdab9dc583461a3256aca0f77640de1ecdd85",
       "execution_kind": "independent-portrait-batch",
@@ -11046,7 +11046,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "e8af87384b7c9b7259664bb8286e3efc024b2ed232dc1d3613b7a496a3c5aea1"
+      "profile_record_sha256": "e8af87384b7c9b7259664bb8286e3efc024b2ed232dc1d3613b7a496a3c5aea1",
+      "dispatch_head": "344874c2cf7e7f97a650b3f4bbe0f9367668d96a",
+      "saved_at": "2026-12-15T10:06:39+00:00",
+      "original": {
+        "path": "production/portraits/originals/potiphar.png",
+        "sha256": "7cd14086efbf4f66770840da7b8179d8347880c41fb0d91a2b5559d703ab2192",
+        "bytes": 3456197
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1199,
+        "height": 1312
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/potiphar-1fd29adbaf9e477bfac638a48880f4f0.json",
+        "sha256": "adbf33356c4044953b6b44adc65855d6570a8adc2422bc8651fc320541f81d93",
+        "bytes": 3186
+      }
     },
     "hirah": {
       "id": "a175de1b9ac9c9c6ffe20f0d188d2bee",
@@ -11054,7 +11072,7 @@
       "dispatch": "ee639302879c775526de8198bfa7b75e",
       "worker": "foreground",
       "session": "worker-two-46e4ac78fc52ec44",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T10:04:16+00:00",
       "assigned_from": "9a9cdab9dc583461a3256aca0f77640de1ecdd85",
       "execution_kind": "independent-portrait-batch",
@@ -11073,7 +11091,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "3cf055616a748ca9ac10b1c4e1650a25530658680697c7d20a44a1dca84e6892"
+      "profile_record_sha256": "3cf055616a748ca9ac10b1c4e1650a25530658680697c7d20a44a1dca84e6892",
+      "dispatch_head": "344874c2cf7e7f97a650b3f4bbe0f9367668d96a",
+      "saved_at": "2026-12-15T10:06:39+00:00",
+      "original": {
+        "path": "production/portraits/originals/hirah.png",
+        "sha256": "53c76c3946aa7a2d6addc285aa11870285b6ace2d9d3c5e514e910108de0ad2b",
+        "bytes": 3578323
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hirah-80889882069b15ff3ca420505128fd37.json",
+        "sha256": "ecfa0f4cc8599ac24051769ef81fa833f4c3a5116c1522acbf9a62bc67a4a36f",
+        "bytes": 3064
+      }
     },
     "shuah-father-of-judahs-wife": {
       "id": "e30c9caeb3b5bb060f599def9e1fb1e1",
@@ -11081,7 +11117,7 @@
       "dispatch": "00f9e3a186f350c1bf31ad931eff6897",
       "worker": "foreground",
       "session": "worker-three-195ee2262edf2af2",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T10:04:16+00:00",
       "assigned_from": "9a9cdab9dc583461a3256aca0f77640de1ecdd85",
       "execution_kind": "independent-portrait-batch",
@@ -11100,7 +11136,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "2796687c3f00aab4941f59ae2543d12fa8088c28404291fe6034ff84a0692a49"
+      "profile_record_sha256": "2796687c3f00aab4941f59ae2543d12fa8088c28404291fe6034ff84a0692a49",
+      "dispatch_head": "344874c2cf7e7f97a650b3f4bbe0f9367668d96a",
+      "saved_at": "2026-12-15T10:06:39+00:00",
+      "original": {
+        "path": "production/portraits/originals/shuah-father-of-judahs-wife.png",
+        "sha256": "1c6e6357cf6c2710d6a20abc59dd6a651947ea776589a239c2e99ef4a797c5c3",
+        "bytes": 3549871
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/shuah-father-of-judahs-wife-06e81f26e599676d3b9546ec6ac2a5b7.json",
+        "sha256": "3827c79a87ec61254f429a39036945dfea3d95da77421d8b5202d1cf520c415f",
+        "bytes": 3144
+      }
     }
   },
   "retired_zero_call_assignments": {

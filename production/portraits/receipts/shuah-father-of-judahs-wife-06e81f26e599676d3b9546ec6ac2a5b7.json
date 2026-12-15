@@ -1,0 +1,49 @@
+{
+  "person_id": "shuah-father-of-judahs-wife",
+  "id": "e30c9caeb3b5bb060f599def9e1fb1e1",
+  "attempt": "06e81f26e599676d3b9546ec6ac2a5b7",
+  "dispatch": "00f9e3a186f350c1bf31ad931eff6897",
+  "worker": "foreground",
+  "session": "worker-three-195ee2262edf2af2",
+  "state": "saved",
+  "authorized_at": "2026-12-15T10:04:16+00:00",
+  "assigned_from": "9a9cdab9dc583461a3256aca0f77640de1ecdd85",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-potiphar-tamars-father-3/admission.json",
+    "sha256": "a14c75768264171342ffe5170a0fc11847068b9eb27674ed34c07d67047f2112",
+    "bytes": 454
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/shuah-father-of-judahs-wife-v1.txt",
+    "bytes": 1222,
+    "sha256": "dda789eaa39c80f0fbeae302ea5b7ec76231d0361fadedaea295183aec8782bd"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "2796687c3f00aab4941f59ae2543d12fa8088c28404291fe6034ff84a0692a49",
+  "dispatch_head": "344874c2cf7e7f97a650b3f4bbe0f9367668d96a",
+  "saved_at": "2026-12-15T10:06:39+00:00",
+  "original": {
+    "path": "production/portraits/originals/shuah-father-of-judahs-wife.png",
+    "sha256": "1c6e6357cf6c2710d6a20abc59dd6a651947ea776589a239c2e99ef4a797c5c3",
+    "bytes": 3549871
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Shuah. Identity in Genesis 38:2: Canaanite father of Judah's wife. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad cheek plane, rounded jaw corners. Eyes: hooded brown eyes, level brows. Nose: low bridge, broad nostrils. Hair: brown tight curls, high temples. Complexion: deep brown with red undertones. Build: long-limbed, narrow frame. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/344874c2cf7e7f97a650b3f4bbe0f9367668d96a#dispatch-00f9e3a186f350c1bf31ad931eff6897",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T10:05:20Z",
+  "returned_at": "2026-12-15T10:05:43Z"
+}
