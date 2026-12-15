@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/review",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-manahath-cheran-one/source.json",
+    "sha256": "52a44f6b2547c8e92d5e6260a4544d1433d2f8f4b4fa492d045c4cb1b25d8c39",
+    "bytes": 4222
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-manahath-cheran-one/review.json",
+  "findings": "Independent review verified nine unused people, direct worker identities, sessions, claimant and staging pins, all nine prompt capabilities, implementation and input hashes, expiry and scheduler holds."
+}

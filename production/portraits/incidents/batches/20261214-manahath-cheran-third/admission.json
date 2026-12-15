@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-manahath-cheran-third/source.json",
+    "sha256": "767a40f995360c93cdf0e04289d3808d78613c61d5d5041b9e74a07c314019c2",
+    "bytes": 4226
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-manahath-cheran-third/review.json",
+    "sha256": "4eeb9365fc19e5a2ff58a09ca4c53ce0cf5bccf73e7b3a408d01c045f00bb8dd",
+    "bytes": 698
+  }
+}
