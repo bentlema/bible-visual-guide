@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-bilhan-husham-two/source.json",
+    "sha256": "d6930c6d1f3e7e4ca67960ad8913e53c7cd85b3070eaf2757c4cd2d77e4e3574",
+    "bytes": 4266
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-bilhan-husham-two/review.json",
+    "sha256": "0b3253a0d9f044851178799eac5d0a479b941bf7d0aea97c9839ff1b3fb2cb0a",
+    "bytes": 690
+  }
+}
