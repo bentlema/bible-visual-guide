@@ -1,0 +1,49 @@
+{
+  "person_id": "dishan",
+  "id": "a386bac74588712050ee4ef891e177b1",
+  "attempt": "10b65c1be083c86914c746266695de95",
+  "dispatch": "2f9826e668a3c80d9575b030efbdbd11",
+  "worker": "foreground",
+  "session": "seir-three-LYa9dwRj",
+  "state": "saved",
+  "authorized_at": "2026-12-15T04:06:25+00:00",
+  "assigned_from": "2da3fca3318998dec0bb6a1dc2a67775dd824a3b",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-seir-alvan-third/admission.json",
+    "sha256": "060d0ed8c3f5f22e88fc3cd8382eaf05ed4f809e672b901ab7b2ae263934ca72",
+    "bytes": 438
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/dishan-v1.txt",
+    "bytes": 1215,
+    "sha256": "3287844ab059a5c9a76867037bce15fa573938cfc507bb74adf8fab17ea93856"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "821777cc392ae9cb1a13e750410ca2b327d84c9071adfff810b8679c71cb30c1",
+  "dispatch_head": "b3696f286fc3c795c0295d4ee26fa901cd1c9b3e",
+  "saved_at": "2026-12-15T04:08:39+00:00",
+  "original": {
+    "path": "production/portraits/originals/dishan.png",
+    "sha256": "7bb406003d349626a3b1f545c8b5cba9411144bcadfcbe4ca37e6b4203e7e83c",
+    "bytes": 3387552
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Dishan. Identity in Genesis 36:21: Child of Seir. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: short oval, full cheeks. Eyes: deep-set dark brown eyes beneath straight brows. Nose: high bridge, blunt tip. Hair: deep brown straight hair, angled hairline. Complexion: warm deep brown. Build: compact torso, broad shoulders. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b3696f286fc3c795c0295d4ee26fa901cd1c9b3e#dispatch-2f9826e668a3c80d9575b030efbdbd11",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T04:07:31Z",
+  "returned_at": "2026-12-15T04:07:48Z"
+}

@@ -1,0 +1,49 @@
+{
+  "person_id": "ezer",
+  "id": "d970bd914b09a954b870316e9f93e917",
+  "attempt": "9c9bc55ce7a835f8126b6c48cb990ff1",
+  "dispatch": "f3f5f3e930e8dfe70c8b8f8f82830b87",
+  "worker": "foreground",
+  "session": "lotan-x9ucndv5",
+  "state": "saved",
+  "authorized_at": "2026-12-15T04:06:25+00:00",
+  "assigned_from": "2da3fca3318998dec0bb6a1dc2a67775dd824a3b",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-seir-alvan-two/admission.json",
+    "sha256": "a9f1740f180273f0d33b70d2c200e3deb95fb1d89d7283618f030c67456b13c5",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/ezer-v1.txt",
+    "bytes": 1214,
+    "sha256": "6c194f781c7dec6fa4dfeacc189182cf40d6adf9e65daa3de61405bbcafeb750"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "6bf9dd347d935f4b73dc9a978834bdc3586e6a24d7b6d2f9ec3686015ba13d5e",
+  "dispatch_head": "b3696f286fc3c795c0295d4ee26fa901cd1c9b3e",
+  "saved_at": "2026-12-15T04:08:39+00:00",
+  "original": {
+    "path": "production/portraits/originals/ezer.png",
+    "sha256": "9f9e4ad52dfa83ffbbb908cfa33da3605993b2356b066c444b4f0288bef8d2e6",
+    "bytes": 3404350
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Ezer. Identity in Genesis 36:21: Child of Seir. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide forehead, small cleft chin. Eyes: hooded brown eyes, level brows. Nose: straight bridge, rounded tip. Hair: black close curls, high forehead. Complexion: medium brown with copper undertones. Build: broad torso, short neck. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b3696f286fc3c795c0295d4ee26fa901cd1c9b3e#dispatch-f3f5f3e930e8dfe70c8b8f8f82830b87",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T04:07:30.332Z",
+  "returned_at": "2026-12-15T04:07:50.604Z"
+}
