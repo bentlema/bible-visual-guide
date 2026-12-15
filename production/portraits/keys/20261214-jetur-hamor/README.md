@@ -1,6 +1,6 @@
 # Jetur through Hamor
 
-[Full-resolution comparison](comparison-key.svg)
+[Full-resolution comparison (JPEG)](comparison-key.jpg) · [Standalone SVG](comparison-key.svg)
 
 - [Jetur v1](jetur-key.jpg) · Genesis 25:15
 - [Naphish v1](naphish-key.jpg) · Genesis 25:15

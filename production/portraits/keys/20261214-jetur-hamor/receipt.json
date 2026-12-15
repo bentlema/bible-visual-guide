@@ -237,6 +237,15 @@
     }
   ],
   "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      3597,
+      4668
+    ],
+    "sha256": "f43decf9e59b8e48a748d6448cee6d543d8aa8d074693d5ba0260692679237ca",
+    "bytes": 5648607
+  },
+  "comparison_svg": {
     "path": "comparison-key.svg",
     "dimensions": [
       3597,
