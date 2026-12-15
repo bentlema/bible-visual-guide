@@ -8,6 +8,8 @@
 
 At 01:12 MST December 15, three directly addressed workers had saved 9 exact v1 originals from 9 dispatches. Each original has a separate recovery ref. All 9 await Mark’s likeness review. [Full-resolution comparison and individual keys](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/README.md) · [Original, receipt and recovery fingerprints](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/receipt.json).
 
+**Matred v1 merits a separate look during owner review.** The portrait shows a bearded man. The pinned prompt calls Matred Mehetabel’s parent, while Genesis 36:39 and 1 Chronicles 1:50 both describe Mehetabel as “the daughter of Matred, the daughter of Mezahab.” Check the intended reading before using this likeness in dependent artwork. All nine originals remain available for individual decisions.
+
 | People | Charge | Originals and receipts |
 | --- | --- | --- |
 | hadad-son-of-bedad, bedad, samlah | [063ae369](https://github.com/bentlema/bible-visual-guide/commit/063ae3698e470cffa0dce7ee404cc6004d9ad3f9) | [b152831f](https://github.com/bentlema/bible-visual-guide/commit/b152831f915dc678d4ea20b60473aa6ce4146eb3) |
