@@ -1,0 +1,49 @@
+{
+  "person_id": "pharaoh-daughter-maid",
+  "id": "81614ba471bc823711811898f4ec35ed",
+  "attempt": "4c8846141ca51d9d061b81099e1960c7",
+  "dispatch": "9232484aaaa7f75dcef3401c71889410",
+  "worker": "foreground",
+  "session": "fg-20261215-c-aukYgspz",
+  "state": "saved",
+  "authorized_at": "2026-12-15T20:07:44+00:00",
+  "assigned_from": "335e33cb40660aa6d51c4780a01f5910c5a944c7",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-pharaoh-daughter-maid-aukygspz/admission.json",
+    "sha256": "e4b83d693b1b3a22b5ff55fe09448992d79eae155b517446baa0a193c8a1ce8e",
+    "bytes": 466
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/pharaoh-daughter-maid-v1.txt",
+    "bytes": 1203,
+    "sha256": "e7013f51c5552a5b31c5514a5565914d40eedc203fad80ccb34b8e071f6b42dc"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "fab1bafe3e8e1e7f9baf1c957cbbd80cd271e28082f4dff98404c22d0ee46bcc",
+  "dispatch_head": "ff659278cc8cfd78662591b2cf5412a87fa264c3",
+  "saved_at": "2026-12-15T20:10:18+00:00",
+  "original": {
+    "path": "production/portraits/originals/pharaoh-daughter-maid.png",
+    "sha256": "7e7cdfcd1191a8f91c84f34a18f5417d89fbcc46008847be655056d475586bd9",
+    "bytes": 3379666
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Maid sent for Moses’ basket. Identity in Exodus 2:5: One maid is individually commissioned by Pharaoh’s daughter from among her attendants. Physical details below are proposed artistic choices unless the passage states them. Face: Close-set large eyes, narrow temples, short nose with a lifted tip, strong rounded jaw. Eyes: almost black-brown. Complexion: muted olive-brown with golden highlights. Hair: thick wavy black hair drawn behind the ears. Apparent stage and build: Young adult of compact build, distinct from the watching sister. Clothing: Plain short-sleeved linen shift with a muted blue sash. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/ff659278cc8cfd78662591b2cf5412a87fa264c3#9232484aaaa7f75dcef3401c71889410",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T20:08:38.703524593Z",
+  "returned_at": "2026-12-15T20:08:57.987788445Z"
+}

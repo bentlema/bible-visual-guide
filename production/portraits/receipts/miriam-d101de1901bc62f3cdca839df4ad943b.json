@@ -1,0 +1,49 @@
+{
+  "person_id": "miriam",
+  "id": "acee798dafac4ea870e3824a58dca3b9",
+  "attempt": "d101de1901bc62f3cdca839df4ad943b",
+  "dispatch": "74d162b1a3fbf7332b376849af8054b8",
+  "worker": "foreground",
+  "session": "foreground-20261215-miriam-a-divs7uk",
+  "state": "saved",
+  "authorized_at": "2026-12-15T20:07:44+00:00",
+  "assigned_from": "335e33cb40660aa6d51c4780a01f5910c5a944c7",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-miriam-divs7uk/admission.json",
+    "sha256": "5ff81ebff88f9b1efd3fcb111ba0ae76726a5f89976b0212008f863117910299",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/miriam-v1.txt",
+    "bytes": 1337,
+    "sha256": "ca21ce5ec9ff2da886c316f154247d4451007678e84a43cca2130bfb6cb323ff"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "84d1effad1bddebd8283cc555fd4933e3b64102a8ce51ff99e78969a76759c19",
+  "dispatch_head": "ff659278cc8cfd78662591b2cf5412a87fa264c3",
+  "saved_at": "2026-12-15T20:10:18+00:00",
+  "original": {
+    "path": "production/portraits/originals/miriam.png",
+    "sha256": "c654d68adecca85c68bf9f9000f279a94a1a60fbd6d016c3059fb51961d1c8a3",
+    "bytes": 3516356
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Miriam. Identity in Exodus 2:4: Prophetess, sister of Aaron. The watching sister in 2:4 is unnamed there. Numbers 26:59 identifies Miriam as sister to Aaron and Moses. Physical details below are proposed artistic choices unless the passage states them. Face: Deep-set observant eyes, firm squared chin like Jochebed’s, fuller brow arcs and broader upper cheeks than her brothers. Eyes: almost black-brown. Complexion: golden brown with olive undertones. Hair: strongly curled dark hair with an even hairline with silver at the temples. Apparent stage and build: Mature adult at the sea. Earlier sister stage is young enough to retain a soft jaw with matching brow line. Clothing: Plain dyed wool wrap over linen, hair drawn clear of the face. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/ff659278cc8cfd78662591b2cf5412a87fa264c3#74d162b1a3fbf7332b376849af8054b8",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T20:08:22.046Z",
+  "returned_at": "2026-12-15T20:08:40.371Z"
+}

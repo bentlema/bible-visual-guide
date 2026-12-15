@@ -14867,7 +14867,7 @@
       "dispatch": "74d162b1a3fbf7332b376849af8054b8",
       "worker": "foreground",
       "session": "foreground-20261215-miriam-a-divs7uk",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T20:07:44+00:00",
       "assigned_from": "335e33cb40660aa6d51c4780a01f5910c5a944c7",
       "execution_kind": "independent-portrait-batch",
@@ -14886,7 +14886,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "84d1effad1bddebd8283cc555fd4933e3b64102a8ce51ff99e78969a76759c19"
+      "profile_record_sha256": "84d1effad1bddebd8283cc555fd4933e3b64102a8ce51ff99e78969a76759c19",
+      "dispatch_head": "ff659278cc8cfd78662591b2cf5412a87fa264c3",
+      "saved_at": "2026-12-15T20:10:18+00:00",
+      "original": {
+        "path": "production/portraits/originals/miriam.png",
+        "sha256": "c654d68adecca85c68bf9f9000f279a94a1a60fbd6d016c3059fb51961d1c8a3",
+        "bytes": 3516356
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/miriam-d101de1901bc62f3cdca839df4ad943b.json",
+        "sha256": "ff16b16f3bba202a6deb37c4ab2d237f4712e742c0f3d9ebf9eea7adbf07bd6e",
+        "bytes": 3190
+      }
     },
     "pharaoh-daughter-rescuer": {
       "id": "b61e4143bc964b12ee772b7fa8d6da89",
@@ -14894,7 +14912,7 @@
       "dispatch": "23e2ac61c0bd0345d34517418f9b8af6",
       "worker": "foreground",
       "session": "foreground-b-womenb4o",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T20:07:44+00:00",
       "assigned_from": "335e33cb40660aa6d51c4780a01f5910c5a944c7",
       "execution_kind": "independent-portrait-batch",
@@ -14913,7 +14931,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "21268c2b736fb0b29afc4470964f7d5fed222c04598cb740bed080bd27f5fdf2"
+      "profile_record_sha256": "21268c2b736fb0b29afc4470964f7d5fed222c04598cb740bed080bd27f5fdf2",
+      "dispatch_head": "ff659278cc8cfd78662591b2cf5412a87fa264c3",
+      "saved_at": "2026-12-15T20:10:18+00:00",
+      "original": {
+        "path": "production/portraits/originals/pharaoh-daughter-rescuer.png",
+        "sha256": "2e86fd805f9090f9bfb9effd295ff8496d1c5e721ac534a6b4c121065d335df0",
+        "bytes": 3286983
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-daughter-rescuer-6c062dc8f9cae9e9492be6604ca50cd6.json",
+        "sha256": "9ac1eaed5980c17701223b739ea2621361ddbca68e001c31d69336657f149a81",
+        "bytes": 3113
+      }
     },
     "pharaoh-daughter-maid": {
       "id": "81614ba471bc823711811898f4ec35ed",
@@ -14921,7 +14957,7 @@
       "dispatch": "9232484aaaa7f75dcef3401c71889410",
       "worker": "foreground",
       "session": "fg-20261215-c-aukYgspz",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T20:07:44+00:00",
       "assigned_from": "335e33cb40660aa6d51c4780a01f5910c5a944c7",
       "execution_kind": "independent-portrait-batch",
@@ -14940,7 +14976,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "fab1bafe3e8e1e7f9baf1c957cbbd80cd271e28082f4dff98404c22d0ee46bcc"
+      "profile_record_sha256": "fab1bafe3e8e1e7f9baf1c957cbbd80cd271e28082f4dff98404c22d0ee46bcc",
+      "dispatch_head": "ff659278cc8cfd78662591b2cf5412a87fa264c3",
+      "saved_at": "2026-12-15T20:10:18+00:00",
+      "original": {
+        "path": "production/portraits/originals/pharaoh-daughter-maid.png",
+        "sha256": "7e7cdfcd1191a8f91c84f34a18f5417d89fbcc46008847be655056d475586bd9",
+        "bytes": 3379666
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-daughter-maid-4c8846141ca51d9d061b81099e1960c7.json",
+        "sha256": "2974d5e2edf3f9a3e635dbacb4f307d9656fd185fc10bf102d2554318f89955b",
+        "bytes": 3115
+      }
     }
   },
   "retired_zero_call_assignments": {
