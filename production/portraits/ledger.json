@@ -14860,6 +14860,87 @@
         "sha256": "40c8322460b89dc5295709956872f6c9749fb236c99d641645a67040f16dd720",
         "bytes": 3386
       }
+    },
+    "miriam": {
+      "id": "acee798dafac4ea870e3824a58dca3b9",
+      "attempt": "d101de1901bc62f3cdca839df4ad943b",
+      "dispatch": "74d162b1a3fbf7332b376849af8054b8",
+      "worker": "foreground",
+      "session": "foreground-20261215-miriam-a-divs7uk",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T20:07:44+00:00",
+      "assigned_from": "335e33cb40660aa6d51c4780a01f5910c5a944c7",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-miriam-divs7uk/admission.json",
+        "sha256": "5ff81ebff88f9b1efd3fcb111ba0ae76726a5f89976b0212008f863117910299",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/miriam-v1.txt",
+        "bytes": 1337,
+        "sha256": "ca21ce5ec9ff2da886c316f154247d4451007678e84a43cca2130bfb6cb323ff"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "84d1effad1bddebd8283cc555fd4933e3b64102a8ce51ff99e78969a76759c19"
+    },
+    "pharaoh-daughter-rescuer": {
+      "id": "b61e4143bc964b12ee772b7fa8d6da89",
+      "attempt": "6c062dc8f9cae9e9492be6604ca50cd6",
+      "dispatch": "23e2ac61c0bd0345d34517418f9b8af6",
+      "worker": "foreground",
+      "session": "foreground-b-womenb4o",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T20:07:44+00:00",
+      "assigned_from": "335e33cb40660aa6d51c4780a01f5910c5a944c7",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-pharaoh-daughter-rescuer-womenb4o/admission.json",
+        "sha256": "72f1fa8ab01aad3a1a65ff1cf974d2b03bd37947492f2c12f302fcbdad43b62c",
+        "bytes": 472
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/pharaoh-daughter-rescuer-v1.txt",
+        "bytes": 1210,
+        "sha256": "fd324d5eeaddc52980191dd43786fd98513b5966438746f98348e41e53e3208d"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "21268c2b736fb0b29afc4470964f7d5fed222c04598cb740bed080bd27f5fdf2"
+    },
+    "pharaoh-daughter-maid": {
+      "id": "81614ba471bc823711811898f4ec35ed",
+      "attempt": "4c8846141ca51d9d061b81099e1960c7",
+      "dispatch": "9232484aaaa7f75dcef3401c71889410",
+      "worker": "foreground",
+      "session": "fg-20261215-c-aukYgspz",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T20:07:44+00:00",
+      "assigned_from": "335e33cb40660aa6d51c4780a01f5910c5a944c7",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-pharaoh-daughter-maid-aukygspz/admission.json",
+        "sha256": "e4b83d693b1b3a22b5ff55fe09448992d79eae155b517446baa0a193c8a1ce8e",
+        "bytes": 466
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/pharaoh-daughter-maid-v1.txt",
+        "bytes": 1203,
+        "sha256": "e7013f51c5552a5b31c5514a5565914d40eedc203fad80ccb34b8e071f6b42dc"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "fab1bafe3e8e1e7f9baf1c957cbbd80cd271e28082f4dff98404c22d0ee46bcc"
     }
   },
   "retired_zero_call_assignments": {
