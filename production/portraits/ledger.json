@@ -14732,7 +14732,7 @@
       "dispatch": "b83f2d055a753af183279c0b616765d6",
       "worker": "foreground",
       "session": "worker-one-WoK0OeJk",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T19:14:55+00:00",
       "assigned_from": "eb046e8d961d81093f4d52c1e16b7c97a53b4533",
       "execution_kind": "independent-portrait-batch",
@@ -14751,7 +14751,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "5315273f956a99062b651dda5a277658c47afcef98bd2b34f375d075eef14a0f"
+      "profile_record_sha256": "5315273f956a99062b651dda5a277658c47afcef98bd2b34f375d075eef14a0f",
+      "dispatch_head": "1f82c94f4547b3e306b540371485ba3ec8b3d298",
+      "saved_at": "2026-12-15T19:18:30+00:00",
+      "original": {
+        "path": "production/portraits/originals/amram.png",
+        "sha256": "cdd8172a072c4eb81d87aee4326c976a2a15cc4e063aca474c4bc9035e4b9176",
+        "bytes": 3485606
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/amram-c250cdc45cc29af57d5c7d46edf63872.json",
+        "sha256": "24f6fab527f29c8d6b718999fed64cab58b64ae3f2b2b2fc2356c2b9647278d9",
+        "bytes": 3051
+      }
     },
     "jochebed": {
       "id": "d71e262a4742054d80755d0f740c58c6",
@@ -14759,7 +14777,7 @@
       "dispatch": "42c74414a1f10370d770d061a16ac8d4",
       "worker": "foreground",
       "session": "foreground-two-3xbws18k",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T19:14:55+00:00",
       "assigned_from": "eb046e8d961d81093f4d52c1e16b7c97a53b4533",
       "execution_kind": "independent-portrait-batch",
@@ -14778,7 +14796,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "d6549623900eea0fde47eb5aef1a1ecd94dc81049db9f1f1c8be146c12755f47"
+      "profile_record_sha256": "d6549623900eea0fde47eb5aef1a1ecd94dc81049db9f1f1c8be146c12755f47",
+      "dispatch_head": "1f82c94f4547b3e306b540371485ba3ec8b3d298",
+      "saved_at": "2026-12-15T19:18:30+00:00",
+      "original": {
+        "path": "production/portraits/originals/jochebed.png",
+        "sha256": "7c64c94df0ff956eb4c04e1c2825f4b765a8e4e9ce457c97f67210d5b6e903d0",
+        "bytes": 3643873
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jochebed-f09e936011f59e5189fb45a79ac6e97f.json",
+        "sha256": "04f0424bc09e7a496d8c01189b43cc34c05ff58018e46460028f3938d501b88b",
+        "bytes": 3022
+      }
     },
     "moses": {
       "id": "9fef0b2007b2d8934da9499d42dce309",
@@ -14786,7 +14822,7 @@
       "dispatch": "5b9d77ebb124adb2b0867c9f53bd90d2",
       "worker": "foreground",
       "session": "784ef47e6f812f7e",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T19:14:55+00:00",
       "assigned_from": "eb046e8d961d81093f4d52c1e16b7c97a53b4533",
       "execution_kind": "independent-portrait-batch",
@@ -14805,7 +14841,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "3689ec153cc01c2bfea06627c7cb9078eb5afdc736df35167d29b63b8ce0bec9"
+      "profile_record_sha256": "3689ec153cc01c2bfea06627c7cb9078eb5afdc736df35167d29b63b8ce0bec9",
+      "dispatch_head": "1f82c94f4547b3e306b540371485ba3ec8b3d298",
+      "saved_at": "2026-12-15T19:18:30+00:00",
+      "original": {
+        "path": "production/portraits/originals/moses.png",
+        "sha256": "98dd0165a8186a3190d6b956016d147de3d2e16ce627baf62b8bd12b3ac865fd",
+        "bytes": 3587207
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/moses-64208b380d2c27ee977b548a848526b3.json",
+        "sha256": "40c8322460b89dc5295709956872f6c9749fb236c99d641645a67040f16dd720",
+        "bytes": 3386
+      }
     }
   },
   "retired_zero_call_assignments": {
