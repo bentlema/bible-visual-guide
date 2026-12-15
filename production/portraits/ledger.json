@@ -11425,6 +11425,87 @@
         "sha256": "dc36287a3b109a8ca965f1350dc3318a6bf0bdbe2bb86da1c8323c84f181207d",
         "bytes": 3122
       }
+    },
+    "tamars-midwife": {
+      "id": "fb82a19816502412deaf480cf3f89cb3",
+      "attempt": "1a408b9086033a50042e7ac570e402bd",
+      "dispatch": "0c6894dfb8807b15335151483a82925b",
+      "worker": "foreground",
+      "session": "2c7c55af-1daf-4111-87a2-3315356bde7c",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T11:05:07+00:00",
+      "assigned_from": "1716e453af080cd1a7a99fac73b97c0d647c8566",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-midwife-asenath-1/admission.json",
+        "sha256": "573431101be328ac97cfd512f4bb9aa26e218176324589c207e90e459e0578e0",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/tamars-midwife-v1.txt",
+        "bytes": 1257,
+        "sha256": "3114f77b911a8bbbfb7036553a739539fd897827fe2b6d6f0588cd76f698d6e9"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "b3122426b8103965b8e3510e61e8b8ac09a9c48887ca2fbba04dbf367ea3c018"
+    },
+    "pharez": {
+      "id": "b64149094f9af78938c49489c2aab693",
+      "attempt": "32eb496649cacb31a51321bb69043dde",
+      "dispatch": "7742918a0c34fae77de88f896a028669",
+      "worker": "foreground",
+      "session": "4a41e44a9ee70075ce95d94d862ee8a6",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T11:05:07+00:00",
+      "assigned_from": "1716e453af080cd1a7a99fac73b97c0d647c8566",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-midwife-asenath-2/admission.json",
+        "sha256": "f1e93b6a4c29a9cc56bd685dab8897853d5f7e95785ef2dfba9b821da4663fa6",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/pharez-v1.txt",
+        "bytes": 1280,
+        "sha256": "a6bd840db173c759c44edabc7334d81c2883adc345628fb76dfa052f98fd7092"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "8ad659a5cb0594d9f99552781c5d282109a56af125a120ecee53b43f6d213166"
+    },
+    "zerah-son-of-judah": {
+      "id": "4f52473fd7446a03fb9d07564dbc325c",
+      "attempt": "dbfe443f80339fba0c90650073edc251",
+      "dispatch": "211171fa2f4c45833fc76da9337ff92a",
+      "worker": "foreground",
+      "session": "23a2fc07-2dd1-495d-9491-9815e92f088d",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T11:05:07+00:00",
+      "assigned_from": "1716e453af080cd1a7a99fac73b97c0d647c8566",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-midwife-asenath-3/admission.json",
+        "sha256": "0f6444b3d20101b18ce4ae279fb11a81160c9b17e446fc77585a3b87f489830b",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/zerah-son-of-judah-v1.txt",
+        "bytes": 1269,
+        "sha256": "16e0b2dac3f3c00d3b2377d9387cec00dd4f50acfd376b22961a71cfdc72d460"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "db1fccbbe4e7f6efb9811faabc196b2d54cb3db835ab913aba9c66ab6750d870"
     }
   },
   "retired_zero_call_assignments": {
