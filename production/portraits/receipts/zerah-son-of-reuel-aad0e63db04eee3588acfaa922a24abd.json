@@ -1,0 +1,49 @@
+{
+  "person_id": "zerah-son-of-reuel",
+  "id": "e8ddcb6fa9b704d4062ec99cfb40a9a3",
+  "attempt": "aad0e63db04eee3588acfaa922a24abd",
+  "dispatch": "bc416d10d9fe0ceb9cd5a069c95ad69d",
+  "worker": "foreground",
+  "session": "omar-one-r50038pm",
+  "state": "saved",
+  "authorized_at": "2026-12-15T03:09:32+00:00",
+  "assigned_from": "cd89d34474092fd80d4cbb6a881e22c010bde48f",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-omar-mizzah-one/admission.json",
+    "sha256": "3abde8bbbd8ff2a6b5222483274562bddfe33a1dc3ae1bb8cd67c4cecabf47d3",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/zerah-son-of-reuel-v1.txt",
+    "bytes": 1252,
+    "sha256": "61effdb75256dc930dfeed6ba12475af002b8a0761f4d016c94418933c1c7c87"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "b7060b0ae58b58648549aa835bf32632d333857bf82224dd18b488c321222d31",
+  "dispatch_head": "0544dd7f1bf77f0cc3d4e6101114961afbf59d17",
+  "saved_at": "2026-12-15T03:11:09+00:00",
+  "original": {
+    "path": "production/portraits/originals/zerah-son-of-reuel.png",
+    "sha256": "63133e38043fa22c14ea0561c0f7ade2772510895d62fcb321b6e4529290868f",
+    "bytes": 3449659
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Zerah. Identity in Genesis 36:13: Son of Reuel in Esau's genealogy. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: rectangular face, low cheekbones. Eyes: rounded dark eyes, high outer brow. Nose: high bridge, blunt tip. Hair: dense dark coils, rounded hairline. Complexion: medium brown with copper undertones. Build: compact torso, broad shoulders. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a clean diagonal from the ear toward the jaw angle. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/0544dd7f1bf77f0cc3d4e6101114961afbf59d17#dispatch-bc416d10d9fe0ceb9cd5a069c95ad69d",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T03:10:11+00:00",
+  "returned_at": "2026-12-15T03:10:29+00:00"
+}

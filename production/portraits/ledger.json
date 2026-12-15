@@ -8867,7 +8867,7 @@
       "dispatch": "bc416d10d9fe0ceb9cd5a069c95ad69d",
       "worker": "foreground",
       "session": "omar-one-r50038pm",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T03:09:32+00:00",
       "assigned_from": "cd89d34474092fd80d4cbb6a881e22c010bde48f",
       "execution_kind": "independent-portrait-batch",
@@ -8886,7 +8886,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "b7060b0ae58b58648549aa835bf32632d333857bf82224dd18b488c321222d31"
+      "profile_record_sha256": "b7060b0ae58b58648549aa835bf32632d333857bf82224dd18b488c321222d31",
+      "dispatch_head": "0544dd7f1bf77f0cc3d4e6101114961afbf59d17",
+      "saved_at": "2026-12-15T03:11:09+00:00",
+      "original": {
+        "path": "production/portraits/originals/zerah-son-of-reuel.png",
+        "sha256": "63133e38043fa22c14ea0561c0f7ade2772510895d62fcb321b6e4529290868f",
+        "bytes": 3449659
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/zerah-son-of-reuel-aad0e63db04eee3588acfaa922a24abd.json",
+        "sha256": "125eb35e4415b3ba52a5e523d2f285bc65138cb9fc1f8a4eb8bb5bfa30eb187d",
+        "bytes": 3136
+      }
     },
     "shammah": {
       "id": "3f14125498b7eb208df64d2466e82335",
@@ -8894,7 +8912,7 @@
       "dispatch": "1ed36965dd1eba8892c15623ce1ef2e3",
       "worker": "foreground",
       "session": "bvg-inputs-6AqqmDnc",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T03:09:32+00:00",
       "assigned_from": "cd89d34474092fd80d4cbb6a881e22c010bde48f",
       "execution_kind": "independent-portrait-batch",
@@ -8913,7 +8931,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "d86361d13f59ed370dfbd0c8aea7f54b48581f696892cb4bf76491e98413d3b8"
+      "profile_record_sha256": "d86361d13f59ed370dfbd0c8aea7f54b48581f696892cb4bf76491e98413d3b8",
+      "dispatch_head": "0544dd7f1bf77f0cc3d4e6101114961afbf59d17",
+      "saved_at": "2026-12-15T03:11:09+00:00",
+      "original": {
+        "path": "production/portraits/originals/shammah.png",
+        "sha256": "2837de4e67819d076edd7481ad85675455f0014227746394bd53b04a1797824d",
+        "bytes": 3273167
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/shammah-337bf56ad6afb7a8afd0c5e86be5be61.json",
+        "sha256": "1ec1d2d89579c8c272125d98baa1fa87d94ec28f54f5b3e9de4f1b6493bd316e",
+        "bytes": 3123
+      }
     },
     "mizzah": {
       "id": "a47bf8905c9efe32ad5a8e4a2d021d67",
@@ -8921,7 +8957,7 @@
       "dispatch": "ba509971a0805687815ee75fd6b54ab7",
       "worker": "foreground",
       "session": "portrait-third-06n7l_oo",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T03:09:32+00:00",
       "assigned_from": "cd89d34474092fd80d4cbb6a881e22c010bde48f",
       "execution_kind": "independent-portrait-batch",
@@ -8940,7 +8976,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "5972391ec07f6fabf863229425a5295e5b79ae8f1babdbf0dbad7603bac9c03a"
+      "profile_record_sha256": "5972391ec07f6fabf863229425a5295e5b79ae8f1babdbf0dbad7603bac9c03a",
+      "dispatch_head": "0544dd7f1bf77f0cc3d4e6101114961afbf59d17",
+      "saved_at": "2026-12-15T03:11:09+00:00",
+      "original": {
+        "path": "production/portraits/originals/mizzah.png",
+        "sha256": "d40b7a8151cf99112e363ef526944bf79452578b12a082a99d262f2221b5d329",
+        "bytes": 3387266
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/mizzah-371d311e2c208e072fa675ea88872419.json",
+        "sha256": "283990b1e3774b64209f6a0af9581f6498bc7a9b15437079abac58c1de27f042",
+        "bytes": 3125
+      }
     }
   },
   "retired_zero_call_assignments": {
