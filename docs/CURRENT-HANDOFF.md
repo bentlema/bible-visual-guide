@@ -6,19 +6,19 @@
 
 ## Current foreground production
 
-Three foreground workers saved 9 first portraits from 9 dispatches without interruption. Each original was checkpointed under its own recovery reference before publication on main. The ledger now contains 198 saved attempts.
+Three foreground workers saved 9 first portraits from 9 published dispatches without interruption. Each original was checkpointed under its own recovery reference before publication on main. The ledger now contains 207 saved attempts.
 
-Mark has 27 portraits to review across three packets. [Omar through Mizzah](../production/portraits/keys/20261214-omar-mizzah/README.md), [Shechem through Teman](../production/portraits/keys/20261214-shechem-teman/README.md), and [Jetur through Hamor](../production/portraits/keys/20261214-jetur-hamor/README.md). [New originals, receipts and recovery references](../production/portraits/keys/20261214-omar-mizzah/receipt.json).
+Mark has 36 portraits to review across four packets. [Seir through Alvan](../production/portraits/keys/20261214-seir-alvan/README.md), [Omar through Mizzah](../production/portraits/keys/20261214-omar-mizzah/README.md), [Shechem through Teman](../production/portraits/keys/20261214-shechem-teman/README.md), and [Jetur through Hamor](../production/portraits/keys/20261214-jetur-hamor/README.md). [New originals, receipts and recovery references](../production/portraits/keys/20261214-seir-alvan/receipt.json).
 
 | People | Published charge | Saved originals and receipts |
 | --- | --- | --- |
-| Omar, Zepho, Gatam | [930c20e](https://github.com/bentlema/bible-visual-guide/commit/930c20e09bd5e04690829fc51e0ab084f40bcf59) | [d208d87](https://github.com/bentlema/bible-visual-guide/commit/d208d87945ac173237aa20dd61438ba4aaaf0267) |
-| Kenaz, Amalek, Nahath | [5836345](https://github.com/bentlema/bible-visual-guide/commit/5836345aa24e1a6881d2971d5034fe73b27bddc0) | [cd89d34](https://github.com/bentlema/bible-visual-guide/commit/cd89d34474092fd80d4cbb6a881e22c010bde48f) |
-| Zerah, Shammah, Mizzah | [0544dd7](https://github.com/bentlema/bible-visual-guide/commit/0544dd7f1bf77f0cc3d4e6101114961afbf59d17) | [6319634](https://github.com/bentlema/bible-visual-guide/commit/6319634e87cdf07d55d7055c02015f0504b97fe3) |
+| Seir, Lotan, Shobal | [d7eaef7](https://github.com/bentlema/bible-visual-guide/commit/d7eaef7ac9406ee35fcb58c1f9ed547367df3de7) | [2da3fca](https://github.com/bentlema/bible-visual-guide/commit/2da3fca3318998dec0bb6a1dc2a67775dd824a3b) |
+| Zibeon, Ezer, Dishan | [b3696f2](https://github.com/bentlema/bible-visual-guide/commit/b3696f286fc3c795c0295d4ee26fa901cd1c9b3e) | [ebf6902](https://github.com/bentlema/bible-visual-guide/commit/ebf6902c69f819ecdc3527b9b9a996aa43ae27d3) |
+| Hori, Hemam, Alvan | [91f6468](https://github.com/bentlema/bible-visual-guide/commit/91f6468c41a9cf4c7c70a36abccb365becc3f0c9) | [4248eaf](https://github.com/bentlema/bible-visual-guide/commit/4248eafa48aa3e2e2230cb6ae8a9be01311ead53) |
 
-At December 14 at 20:11 MST, the full-checkout throughput script verified **161 versions across 161 people in 24 hours**, 57 in six hours, 9 in one hour and 151 since Boise midnight. The 24-hour count is 61 above 100 and 139 below 300.
+At December 14 at 21:12 MST, the full-checkout throughput script verified **170 versions across 170 people in 24 hours**, 54 in six hours, 9 in one hour and 160 since Boise midnight. The 24-hour count is 70 above 100 and 130 below 300.
 
-The roster was admitted from [71eae156](https://github.com/bentlema/bible-visual-guide/commit/71eae1565e2644848e91529f7b9570ac4129de43). At takeover, occurrence `be094f55-1710-832a-95a0-6a52bf05332d` was in progress. Preceding completed occurrence `a5063694-8930-8333-94a9-bd394dbd0986` matched its result and nine Shechem–Teman receipts. The hourly schedule is active.
+The roster was admitted from [7f3cf609](https://github.com/bentlema/bible-visual-guide/commit/7f3cf6096045fd6aa2b2424fb39f6687bea26651). At takeover, occurrence `092590b1-dbb8-8321-8d92-eb4ab7ef9790` was in progress. Preceding completed occurrence `be094f55-1710-832a-95a0-6a52bf05332d` matched its result and nine Omar–Mizzah receipts. The hourly schedule is active.
 
 ## Earlier worker trials
 
@@ -31,7 +31,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates at this save are **seir, lotan, shobal, zibeon, ezer, dishan, hori, hemam, alvan**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates at this save are **manahath, ebal, shepho, onam, ajah, hemdan, eshban, ithran, cheran**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
