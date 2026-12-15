@@ -7922,7 +7922,7 @@
       "dispatch": "91aac47c3c070bdd86db7235e5687b57",
       "worker": "foreground",
       "session": "portrait-one-ytz2cxf",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T01:11:06+00:00",
       "assigned_from": "0a6d10f1c993fb1ba7bd1abfea3d70445aba9353",
       "execution_kind": "independent-portrait-batch",
@@ -7941,7 +7941,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "702764bb6db0e2ba0f41bac027df5aa510251fb60df53c5aec1c74178cd1b024"
+      "profile_record_sha256": "702764bb6db0e2ba0f41bac027df5aa510251fb60df53c5aec1c74178cd1b024",
+      "dispatch_head": "41f4e70993bf72abad18200b9fb36bd418067ff3",
+      "saved_at": "2026-12-15T01:13:06+00:00",
+      "original": {
+        "path": "production/portraits/originals/beeri.png",
+        "sha256": "4cb1590083082b0b65c8cf350b07e6f4d3e2409ef2d063f0d03ad83b025c319e",
+        "bytes": 3622169
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1127,
+        "height": 1396
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/beeri-3d26f5088e39369f7b8f0bec6bc592a6.json",
+        "sha256": "152f5346c2ecdfba1db771af4827bbbdafaf7126a027a0c122a8ed35e2bf5fc2",
+        "bytes": 3049
+      }
     },
     "elon-hittite": {
       "id": "ecc5c21e0109d487d7b35c27144c6d68",
@@ -7949,7 +7967,7 @@
       "dispatch": "7557ed8690933ceef1405ce679f958f4",
       "worker": "foreground",
       "session": "slot2-6AIjFeZc",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T01:11:06+00:00",
       "assigned_from": "0a6d10f1c993fb1ba7bd1abfea3d70445aba9353",
       "execution_kind": "independent-portrait-batch",
@@ -7968,7 +7986,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "5a9afe78d085509af457f6f246f03e90b14f38123247d3140fb77a0401aac0e0"
+      "profile_record_sha256": "5a9afe78d085509af457f6f246f03e90b14f38123247d3140fb77a0401aac0e0",
+      "dispatch_head": "41f4e70993bf72abad18200b9fb36bd418067ff3",
+      "saved_at": "2026-12-15T01:13:07+00:00",
+      "original": {
+        "path": "production/portraits/originals/elon-hittite.png",
+        "sha256": "ce84930f838a92fd1bb4fceddf22de358b5dca7ceecc177714f6c2cf60f26f20",
+        "bytes": 3556440
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/elon-hittite-c2d81c37de0ac1c47fcb742d64558e39.json",
+        "sha256": "906d436f7850d2d43b5fa15d7a81d5b9d129cba814bea6aaf580bfb760d64cf4",
+        "bytes": 3088
+      }
     },
     "jacobs-first-drover": {
       "id": "f29856246bbb295708612185b16aeaad",
@@ -7976,7 +8012,7 @@
       "dispatch": "34602da0a88d6146925002f6365a9b4c",
       "worker": "foreground",
       "session": "three-2e0ny5u",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T01:11:06+00:00",
       "assigned_from": "0a6d10f1c993fb1ba7bd1abfea3d70445aba9353",
       "execution_kind": "independent-portrait-batch",
@@ -7995,7 +8031,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "f21fb4df78fcfddb003ab26a8ba9f8c0c59958c3d99a9dcefa3e51f498224a4b"
+      "profile_record_sha256": "f21fb4df78fcfddb003ab26a8ba9f8c0c59958c3d99a9dcefa3e51f498224a4b",
+      "dispatch_head": "41f4e70993bf72abad18200b9fb36bd418067ff3",
+      "saved_at": "2026-12-15T01:13:07+00:00",
+      "original": {
+        "path": "production/portraits/originals/jacobs-first-drover.png",
+        "sha256": "a965206124816938adc1454cdf45f7d3da18f964f2b97e8eea383db793793766",
+        "bytes": 3691588
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jacobs-first-drover-38612485f7d4b1ffaaac874233ece630.json",
+        "sha256": "6f7526512f7e5ddd5381bc6c5b2e1b9979ea7d2fb2d1f54df82cf7eef31c4194",
+        "bytes": 3137
+      }
     }
   },
   "retired_zero_call_assignments": {
