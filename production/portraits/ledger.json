@@ -13450,6 +13450,87 @@
         "sha256": "ab5fb076a0f95fa8427135994badbf454e36968c4dd08536ad0195c090f97969",
         "bytes": 3101
       }
+    },
+    "isui": {
+      "id": "712f17ec3bbfeeab852f92315793760c",
+      "attempt": "5812dba26a41ffafa3a130c255c2c1bb",
+      "dispatch": "a351789ccc2bd1f1f693d2ec9738a0e1",
+      "worker": "foreground",
+      "session": "50dacacb-92db-41b7-b8c1-26f69718cf53",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T16:05:43+00:00",
+      "assigned_from": "6fde9310005971ce53e88ae4aa13e0e5680a40bf",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-isui-slot1-50dacacb/admission.json",
+        "sha256": "ee358bdb028ba5155fb39684d8637c1071a7f4de65719204b157ce3c9b499b74",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/isui-v1.txt",
+        "bytes": 1217,
+        "sha256": "dfb5b9e37128bb01a7487017239eeb60f672ca199554fdbd7e08f0525963c350"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "e20db17b59da9c729b9802597b354d91e82231bb04d9b967f851975988c856c3"
+    },
+    "beriah": {
+      "id": "fe2b16ed846ed5de0f164042958418da",
+      "attempt": "78132652cc6dd3fcc193a4b130300889",
+      "dispatch": "f8a0102633f31212827dd4daf6af177f",
+      "worker": "foreground",
+      "session": "slot2-c4d217ccbdfbf90a5f8e1753",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T16:05:43+00:00",
+      "assigned_from": "6fde9310005971ce53e88ae4aa13e0e5680a40bf",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-beriah-slot2-c4d217cc/admission.json",
+        "sha256": "20a0700e6eeb36744c556084c9e9eeba2fe1c9fd92dfce82cd8af06cdabc5125",
+        "bytes": 448
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/beriah-v1.txt",
+        "bytes": 1213,
+        "sha256": "9dcd4d4021b70bec29ce7ae281e85402df3425637ec6cac498d58c8e66992d65"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "468fec5a53aa2ff6c1d61200862e1e6f54bf5072c0451eec437cd9ebf633decc"
+    },
+    "serah": {
+      "id": "b8023fa4cc37cba810eedb313a2b94b1",
+      "attempt": "77d5311dae4ef036bce3daff98ca3fde",
+      "dispatch": "475392aefb42fdc6d56ef9ab52f85366",
+      "worker": "foreground",
+      "session": "48cbd7f49d204e68a723bc8c12d48449",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T16:05:43+00:00",
+      "assigned_from": "6fde9310005971ce53e88ae4aa13e0e5680a40bf",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-worker3-48cbd7/admission.json",
+        "sha256": "2e5050a786c53ce6865e153350fce044d1871371fde1c44bfd99c49dc6f9ee7b",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/serah-v1.txt",
+        "bytes": 1205,
+        "sha256": "133a9ac5fd5ecb3693d81308790db194a3f2c91548194517def4f42a0aa0fc62"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "ae8a106a383e81edfcb6ce872c79953f2d6578a0b0676c04ea94b74fdac45e2a"
     }
   },
   "retired_zero_call_assignments": {
