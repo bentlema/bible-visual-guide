@@ -1,0 +1,49 @@
+{
+  "person_id": "tamar",
+  "id": "7fb4bf6129f014f0a13a96393430f151",
+  "attempt": "287e37d885e10e0ec228b734558913c7",
+  "dispatch": "47094a7c80cccdca3b0141db453b19bd",
+  "worker": "foreground",
+  "session": "worker-two-46e4ac78fc52ec44",
+  "state": "saved",
+  "authorized_at": "2026-12-15T10:09:30+00:00",
+  "assigned_from": "b9562e18c9c3dd60ba59de3757f3e01d5881e9dc",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-potiphar-tamars-father-2/admission.json",
+    "sha256": "6dc94fad324dbc6a6c3df36762786b1c9cbd3cf95266d2101d2179c8e326b2d2",
+    "bytes": 454
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/tamar-v1.txt",
+    "bytes": 1385,
+    "sha256": "6f2738e375f374e4731912297b5f4484c2bf4211620eefcfaa55be7ab5c42521"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "e8ceea1128bfd3669eb39c6f0d9045e51f1ffdb0349485dc34a10b912f624d3d",
+  "dispatch_head": "b43bc5078f25b7cc20a574df8c2c47ba763e3d48",
+  "saved_at": "2026-12-15T10:11:17+00:00",
+  "original": {
+    "path": "production/portraits/originals/tamar.png",
+    "sha256": "2885a729df059bb4d689c73bad92fc4eef5a090bf95dda20dc19417ebae9fc45",
+    "bytes": 3389220
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Tamar. Identity in Genesis 38:6: Wife of Er, later mother of Pharez and Zarah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: Soft triangular jaw and a pronounced ridge at the outer brow, sober and attentive. Eyes: deep-set dark brown eyes beneath straight brows. Nose: short nose with a softly upturned tip. Hair: thick coarse black waves, even hairline. Complexion: sun-browned tan. Build: medium build, long neck. Garment: Plain woven dress; reserve widow’s garments and the episode-specific veil for 38:14,19. Uncovered face in the neutral reference. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b43bc5078f25b7cc20a574df8c2c47ba763e3d48#dispatch-47094a7c80cccdca3b0141db453b19bd",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T10:10:18Z",
+  "returned_at": "2026-12-15T10:10:36Z"
+}

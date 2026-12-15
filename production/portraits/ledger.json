@@ -11297,7 +11297,7 @@
       "dispatch": "8b564b647b95cb209ec55e4d91e5c897",
       "worker": "foreground",
       "session": "df280ac9-bab4-4e1f-aa53-1e87c522f008",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T10:09:30+00:00",
       "assigned_from": "b9562e18c9c3dd60ba59de3757f3e01d5881e9dc",
       "execution_kind": "independent-portrait-batch",
@@ -11316,7 +11316,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "2135d698a680db9ece3c8f5b4962edcd7d8bdfd95667580eeb788f3685383604"
+      "profile_record_sha256": "2135d698a680db9ece3c8f5b4962edcd7d8bdfd95667580eeb788f3685383604",
+      "dispatch_head": "b43bc5078f25b7cc20a574df8c2c47ba763e3d48",
+      "saved_at": "2026-12-15T10:11:17+00:00",
+      "original": {
+        "path": "production/portraits/originals/shelah.png",
+        "sha256": "fa8ba3fa58319aeb78e656b490aecedb6a4312f62fd8937c75804d1c3159478a",
+        "bytes": 3797096
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/shelah-b4157504c79717ae3c3e134f0782f5e6.json",
+        "sha256": "6db383e457e9d9e2890955966c67e3e603d2a9fcac031f29318373c63d4a9d05",
+        "bytes": 3104
+      }
     },
     "tamar": {
       "id": "7fb4bf6129f014f0a13a96393430f151",
@@ -11324,7 +11342,7 @@
       "dispatch": "47094a7c80cccdca3b0141db453b19bd",
       "worker": "foreground",
       "session": "worker-two-46e4ac78fc52ec44",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T10:09:30+00:00",
       "assigned_from": "b9562e18c9c3dd60ba59de3757f3e01d5881e9dc",
       "execution_kind": "independent-portrait-batch",
@@ -11343,7 +11361,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "e8ceea1128bfd3669eb39c6f0d9045e51f1ffdb0349485dc34a10b912f624d3d"
+      "profile_record_sha256": "e8ceea1128bfd3669eb39c6f0d9045e51f1ffdb0349485dc34a10b912f624d3d",
+      "dispatch_head": "b43bc5078f25b7cc20a574df8c2c47ba763e3d48",
+      "saved_at": "2026-12-15T10:11:17+00:00",
+      "original": {
+        "path": "production/portraits/originals/tamar.png",
+        "sha256": "2885a729df059bb4d689c73bad92fc4eef5a090bf95dda20dc19417ebae9fc45",
+        "bytes": 3389220
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/tamar-287e37d885e10e0ec228b734558913c7.json",
+        "sha256": "83610912385f8169e2cb9792b6d101213f2faf433045cae5df7bf1eb4605adec",
+        "bytes": 3239
+      }
     },
     "tamars-father": {
       "id": "01936a5ee4ac0fb68a60ee91e59f081e",
@@ -11351,7 +11387,7 @@
       "dispatch": "90b890f20d6f9da944897a4e2e36d6e0",
       "worker": "foreground",
       "session": "worker-three-195ee2262edf2af2",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T10:09:30+00:00",
       "assigned_from": "b9562e18c9c3dd60ba59de3757f3e01d5881e9dc",
       "execution_kind": "independent-portrait-batch",
@@ -11370,7 +11406,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "53c686b4b28aedd66bae487d23c4e1e8891cdbdea3de16bfde9dcafbc2a4b8d9"
+      "profile_record_sha256": "53c686b4b28aedd66bae487d23c4e1e8891cdbdea3de16bfde9dcafbc2a4b8d9",
+      "dispatch_head": "b43bc5078f25b7cc20a574df8c2c47ba763e3d48",
+      "saved_at": "2026-12-15T10:11:17+00:00",
+      "original": {
+        "path": "production/portraits/originals/tamars-father.png",
+        "sha256": "5da7103920dc9719dc4ad0b684936f0044a7f703a5dd990511a7a0c0f208868c",
+        "bytes": 3725937
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/tamars-father-22dffb50b2bf8d7fde4ceed082632a90.json",
+        "sha256": "dc36287a3b109a8ca965f1350dc3318a6bf0bdbe2bb86da1c8323c84f181207d",
+        "bytes": 3122
+      }
     }
   },
   "retired_zero_call_assignments": {

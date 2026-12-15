@@ -1,0 +1,49 @@
+{
+  "person_id": "tamars-father",
+  "id": "01936a5ee4ac0fb68a60ee91e59f081e",
+  "attempt": "22dffb50b2bf8d7fde4ceed082632a90",
+  "dispatch": "90b890f20d6f9da944897a4e2e36d6e0",
+  "worker": "foreground",
+  "session": "worker-three-195ee2262edf2af2",
+  "state": "saved",
+  "authorized_at": "2026-12-15T10:09:30+00:00",
+  "assigned_from": "b9562e18c9c3dd60ba59de3757f3e01d5881e9dc",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-potiphar-tamars-father-3/admission.json",
+    "sha256": "a14c75768264171342ffe5170a0fc11847068b9eb27674ed34c07d67047f2112",
+    "bytes": 454
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/tamars-father-v1.txt",
+    "bytes": 1242,
+    "sha256": "b2ffbfb6212a453c7ebdd6ab6ee1fd32ae26e90bcf42fd33c208747a8d551517"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "53c686b4b28aedd66bae487d23c4e1e8891cdbdea3de16bfde9dcafbc2a4b8d9",
+  "dispatch_head": "b43bc5078f25b7cc20a574df8c2c47ba763e3d48",
+  "saved_at": "2026-12-15T10:11:17+00:00",
+  "original": {
+    "path": "production/portraits/originals/tamars-father.png",
+    "sha256": "5da7103920dc9719dc4ad0b684936f0044a7f703a5dd990511a7a0c0f208868c",
+    "bytes": 3725937
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Tamar's father. Identity in Genesis 38:11: Father whose house shelters Tamar. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: high forehead, long straight jaw. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: angular bridge, broad rounded base. Hair: thick coarse black waves, even hairline. Complexion: sun-browned tan. Build: tall, sloping shoulders. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b43bc5078f25b7cc20a574df8c2c47ba763e3d48#dispatch-90b890f20d6f9da944897a4e2e36d6e0",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T10:10:22Z",
+  "returned_at": "2026-12-15T10:10:39Z"
+}

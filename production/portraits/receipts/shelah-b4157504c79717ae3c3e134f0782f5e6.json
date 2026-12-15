@@ -1,0 +1,49 @@
+{
+  "person_id": "shelah",
+  "id": "ea0387a5735898e1131a158e797c0142",
+  "attempt": "b4157504c79717ae3c3e134f0782f5e6",
+  "dispatch": "8b564b647b95cb209ec55e4d91e5c897",
+  "worker": "foreground",
+  "session": "df280ac9-bab4-4e1f-aa53-1e87c522f008",
+  "state": "saved",
+  "authorized_at": "2026-12-15T10:09:30+00:00",
+  "assigned_from": "b9562e18c9c3dd60ba59de3757f3e01d5881e9dc",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-potiphar-tamars-father-1/admission.json",
+    "sha256": "04daa73f54e46ce1d108929ba6c6d913de43c60414e110bebfc8a771de61ac50",
+    "bytes": 454
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/shelah-v1.txt",
+    "bytes": 1226,
+    "sha256": "806bc11055d15a27c7a5029f5e54a756ef33508e100cbd0c9fc739c78a05445b"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "2135d698a680db9ece3c8f5b4962edcd7d8bdfd95667580eeb788f3685383604",
+  "dispatch_head": "b43bc5078f25b7cc20a574df8c2c47ba763e3d48",
+  "saved_at": "2026-12-15T10:11:17+00:00",
+  "original": {
+    "path": "production/portraits/originals/shelah.png",
+    "sha256": "fa8ba3fa58319aeb78e656b490aecedb6a4312f62fd8937c75804d1c3159478a",
+    "bytes": 3797096
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Shelah. Identity in Genesis 38:5: Son of Judah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide forehead, small cleft chin. Eyes: rounded dark eyes, high outer brow. Nose: low bridge, broad nostrils. Hair: thick coarse black waves, even hairline. Complexion: umber with a neutral undertone. Build: sturdy frame, thick neck. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a short upper lip with a pronounced central bow. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b43bc5078f25b7cc20a574df8c2c47ba763e3d48#dispatch-8b564b647b95cb209ec55e4d91e5c897",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T10:10:14.788805+00:00",
+  "returned_at": "2026-12-15T10:10:36Z"
+}
