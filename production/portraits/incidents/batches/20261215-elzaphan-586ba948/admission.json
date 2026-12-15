@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-elzaphan-586ba948/source.json",
+    "sha256": "59ad4a33dbd79f5839492fee2d6c28b7b1cd294601bbddedef17f01aafcbd879",
+    "bytes": 4246
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-elzaphan-586ba948/review.json",
+    "sha256": "e1a8a7155fb6db1c4ad6c2840e1e183b6a63bc47476186453baa2b4ac59894e7",
+    "bytes": 659
+  }
+}

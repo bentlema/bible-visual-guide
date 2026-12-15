@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/roster",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-zichri-3612b638/source.json",
+    "sha256": "ca056b71488f22d3843192bc867dae30592a7818c3d1c151eb1a457ef2a5f4d6",
+    "bytes": 4232
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-zichri-3612b638/review.json",
+  "findings": "Verified fresh disjoint roster against manifest order, ledger and originals, exact prompt, profile and code pins, distinct staging hashes and coordinator-confirmed holds."
+}

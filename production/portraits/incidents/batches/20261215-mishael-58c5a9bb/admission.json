@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-mishael-58c5a9bb/source.json",
+    "sha256": "a3d78bf6e0b3ca6c8ff2c29d47c9f380c9b173f032ddd597fdcc3404073f7ba9",
+    "bytes": 4244
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-mishael-58c5a9bb/review.json",
+    "sha256": "47edc8e66bf816a2ab8168b0f2a583edd3106861f9e6abcaad0f9c45f6db8b2e",
+    "bytes": 657
+  }
+}
