@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/roster",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-miriam-divs7uk/source.json",
+    "sha256": "c1b58d8721561add127e365b44122e89b2c8987def7703eba1bf0f4463901f7d",
+    "bytes": 4399
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-miriam-divs7uk/review.json",
+  "findings": "Verified independent first candidates, nine exact prompt/profile pins, manifest, ledger and implementation pins. Three direct foreground workers supplied unique session, staging and claimant fingerprints. Scheduled A and B finished, C and Watchdog paused."
+}

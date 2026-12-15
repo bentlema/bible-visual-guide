@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/roster",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-pharaoh-daughter-maid-aukygspz/source.json",
+    "sha256": "25c948c790e77b3b0d0ff6ad8e15e2191a925bb5088ef516387229d6dc986e99",
+    "bytes": 4415
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-pharaoh-daughter-maid-aukygspz/review.json",
+  "findings": "Verified independent first candidates, nine exact prompt/profile pins, manifest, ledger and implementation pins. Three direct foreground workers supplied unique session, staging and claimant fingerprints. Scheduled A and B finished, C and Watchdog paused."
+}
