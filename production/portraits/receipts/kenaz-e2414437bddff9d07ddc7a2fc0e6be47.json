@@ -1,0 +1,49 @@
+{
+  "person_id": "kenaz",
+  "id": "ccb2f4d925dd8f6578a3e29b6da4fcff",
+  "attempt": "e2414437bddff9d07ddc7a2fc0e6be47",
+  "dispatch": "06815293954c0a787b4b22167fe2d316",
+  "worker": "foreground",
+  "session": "omar-one-r50038pm",
+  "state": "saved",
+  "authorized_at": "2026-12-15T03:07:21+00:00",
+  "assigned_from": "d208d87945ac173237aa20dd61438ba4aaaf0267",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-omar-mizzah-one/admission.json",
+    "sha256": "3abde8bbbd8ff2a6b5222483274562bddfe33a1dc3ae1bb8cd67c4cecabf47d3",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/kenaz-v1.txt",
+    "bytes": 1253,
+    "sha256": "55d1415d63d912d695156412b654ae96ba680a6ff280d71ed360c17b4d5bea60"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "b07ee00d423ea1f3f435e50477f411ed406a71598bf26a7eb592257d680ae82b",
+  "dispatch_head": "5836345aa24e1a6881d2971d5034fe73b27bddc0",
+  "saved_at": "2026-12-15T03:08:58+00:00",
+  "original": {
+    "path": "production/portraits/originals/kenaz.png",
+    "sha256": "2d79697ff43f0e85612dfce5afa4831b27b1c12f49d8ed74cf01602e43089c61",
+    "bytes": 3583173
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Kenaz. Identity in Genesis 36:11: Son of Eliphaz. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad square jaw, narrow temples. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: angular bridge, broad rounded base. Hair: thick coarse black waves, even hairline. Complexion: medium brown with copper undertones. Build: sturdy frame, thick neck. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a slight lift at the outer corner of each eye. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/5836345aa24e1a6881d2971d5034fe73b27bddc0#dispatch-06815293954c0a787b4b22167fe2d316",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T03:08:04+00:00",
+  "returned_at": "2026-12-15T03:08:23+00:00"
+}

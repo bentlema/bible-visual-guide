@@ -1,0 +1,49 @@
+{
+  "person_id": "nahath",
+  "id": "3a6baa10c4c2e02647d719f899cff484",
+  "attempt": "a038f827e18e18dc911a3890b85d0998",
+  "dispatch": "34c02f637e81b2f5662820f0bd240dc4",
+  "worker": "foreground",
+  "session": "portrait-third-06n7l_oo",
+  "state": "saved",
+  "authorized_at": "2026-12-15T03:07:21+00:00",
+  "assigned_from": "d208d87945ac173237aa20dd61438ba4aaaf0267",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-omar-mizzah-third/admission.json",
+    "sha256": "ac9cd98c891c609277597b48fc887645dc0ff432000a0cb6101b66f6308d808f",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/nahath-v1.txt",
+    "bytes": 1248,
+    "sha256": "ca68b088bbf50cab8a2c7012843056e1c9e2118df3eecd62aaa73eec61fd1784"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "ce5aa26d3bcab816af42710b8fb6155414849d14a3da5ae1fd062a6688952192",
+  "dispatch_head": "5836345aa24e1a6881d2971d5034fe73b27bddc0",
+  "saved_at": "2026-12-15T03:08:58+00:00",
+  "original": {
+    "path": "production/portraits/originals/nahath.png",
+    "sha256": "ae0f2e9bffa2012f386dca765b59564b074980ab509b9c25749620eed5b1dea7",
+    "bytes": 3504697
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Nahath. Identity in Genesis 36:13: Son of Reuel in Esau's genealogy. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad square jaw, narrow temples. Eyes: close-set umber eyes, soft broken brow arch. Nose: short nose with a softly upturned tip. Hair: brown tight curls, high temples. Complexion: sun-browned tan. Build: broad torso, short neck. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a clean diagonal from the ear toward the jaw angle. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/5836345aa24e1a6881d2971d5034fe73b27bddc0#dispatch-34c02f637e81b2f5662820f0bd240dc4",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T03:08:13.475Z",
+  "returned_at": "2026-12-15T03:08:33.318Z"
+}

@@ -1,0 +1,49 @@
+{
+  "person_id": "amalek",
+  "id": "123734846170690d5359b89b36cc163e",
+  "attempt": "aaeb293b74556eea3cc93d1850562b79",
+  "dispatch": "f3757ba0cbe8bdaacc3a4b9dc3b3cd92",
+  "worker": "foreground",
+  "session": "bvg-inputs-6AqqmDnc",
+  "state": "saved",
+  "authorized_at": "2026-12-15T03:07:21+00:00",
+  "assigned_from": "d208d87945ac173237aa20dd61438ba4aaaf0267",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-omar-mizzah-two/admission.json",
+    "sha256": "f20737940e6d734bb9752339fabd395163aa91bdbee621bd9cbcf5ec2f7edcc2",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/amalek-v1.txt",
+    "bytes": 1244,
+    "sha256": "7d57296f45f3cfa4e194095d50a946b4f82d808440cd0b5a8441b5c61d99d0ce"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "8c6ad658b035800ebf8cec4944a03a4cdefae40642a07f9468cb2437d81eb1bf",
+  "dispatch_head": "5836345aa24e1a6881d2971d5034fe73b27bddc0",
+  "saved_at": "2026-12-15T03:08:58+00:00",
+  "original": {
+    "path": "production/portraits/originals/amalek.png",
+    "sha256": "768216b2e38788bbbc1f0292ec36d5a44a46ed74499449344f10c8e85f162a1d",
+    "bytes": 3503833
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Amalek. Identity in Genesis 36:12: Son of Eliphaz and Timna. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide forehead, small cleft chin. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: straight bridge, rounded tip. Hair: black close curls, high forehead. Complexion: light olive, warm undertones. Build: sturdy frame, thick neck. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a short upper lip with a pronounced central bow. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/5836345aa24e1a6881d2971d5034fe73b27bddc0#dispatch-f3757ba0cbe8bdaacc3a4b9dc3b3cd92",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T03:08:08.149Z",
+  "returned_at": "2026-12-15T03:08:27.260Z"
+}
