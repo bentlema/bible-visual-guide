@@ -15670,6 +15670,87 @@
         "sha256": "834fde36d62d0627aef01788e22090190a84fa78bd97cecacd1b4c64392ba54b",
         "bytes": 2953
       }
+    },
+    "mushi": {
+      "id": "129065a6bfa3580224738e294452c9b9",
+      "attempt": "078531e4f2314cfb0b40070133ebca23",
+      "dispatch": "77f83a4ab80e5fbadf53bed949b6ffbb",
+      "worker": "foreground",
+      "session": "fg1-8622adc8ebd4dc5ab6bb3b9f80861b88",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T22:14:26+00:00",
+      "assigned_from": "fadff06ee8fe3c76b911cbf9a6d253cd8f8245ba",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-libni-0661cf79/admission.json",
+        "sha256": "5535abbaa290530c7669f7ef4039ce6cfef088bd7a5d710c5818f9f0e1127945",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/mushi-v1.txt",
+        "bytes": 1131,
+        "sha256": "361b809f77395fd490fcfe62ab34f247842db22fdbf7803299f0dd6091a8fa12"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "529cd2da7249b391c2e6bd3cf4205bee3262c5d04671230b4d7ccc4431cfc65d"
+    },
+    "korah-son-of-izhar": {
+      "id": "ff1a9dcc43f52e1957c977c0b66d1256",
+      "attempt": "10c3422d00c0f2ee3b2107f457e73b91",
+      "dispatch": "73d3cee4d046079397bb3aba11c678e9",
+      "worker": "foreground",
+      "session": "artist-two-4a3d69674f64ddec2b83a42d",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T22:14:26+00:00",
+      "assigned_from": "fadff06ee8fe3c76b911cbf9a6d253cd8f8245ba",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-shimi-08afe89a/admission.json",
+        "sha256": "e0cace0d5304256aa4adafb7be21718aa981d5ef5c464026361b88ad1a4cb228",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/korah-son-of-izhar-v1.txt",
+        "bytes": 1179,
+        "sha256": "914fee1db6de46b718370aa4967139ec4fed6d582c21ef3bc57ee0e0d7466189"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "fae6768a45492f18291614f2782f7f5949c4533222e8a73d41819380a72d32d1"
+    },
+    "nepheg": {
+      "id": "0535e8755dba3f5e9914c4d675d88878",
+      "attempt": "02219803e610a0529634e38df10f5005",
+      "dispatch": "8c7ec18c4b515d12d4429b7819d50582",
+      "worker": "foreground",
+      "session": "d2543bb9-d0be-43f3-9f52-df53612fc005",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T22:14:26+00:00",
+      "assigned_from": "fadff06ee8fe3c76b911cbf9a6d253cd8f8245ba",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-izhar-fb23aae9/admission.json",
+        "sha256": "682e78887d23a306bcc9367c92802d8866661aed902a747ab0dae144bc75ced1",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/nepheg-v1.txt",
+        "bytes": 1112,
+        "sha256": "f3562e055c478c7de7184890de01c75ef1eb2acb7cfa8c5ba3a5c8648172a67d"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "05c3e536876ec7ada3d518006907ebe101365ef05643e417bfb8a858bb647620"
     }
   },
   "retired_zero_call_assignments": {
