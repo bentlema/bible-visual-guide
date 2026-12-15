@@ -12910,6 +12910,87 @@
         "sha256": "550b2111d3725c30f5e81cc5a9e78925578ca11bbc68d5d407256a9f9406358d",
         "bytes": 3095
       }
+    },
+    "sered": {
+      "id": "3e03c2dda0ce47329fddbbc62a7a12f9",
+      "attempt": "06d5d39dccb87a51b68bcabf880b6757",
+      "dispatch": "26cccb98042c75de2075ad8e4a9e2bff",
+      "worker": "foreground",
+      "session": "hezron-one-I9AJdAb8",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T14:10:40+00:00",
+      "assigned_from": "72aa54269d167396a3b2b1c93eb13a1872d3f441",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hezron-jahleel-one/admission.json",
+        "sha256": "c144a832285de4553ed9d3c6f23f5fffdd6a55cedffa4b41418a314c07254bf8",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/sered-v1.txt",
+        "bytes": 1234,
+        "sha256": "d280ecdca1769956ae8c27a2b614873d83b26c2cc03102777ec02a6154984d1c"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "c31a977645b8b1a607ea004b83040d19151fe6edd045f69dca0bc4fdac39c925"
+    },
+    "elon-son-of-zebulun": {
+      "id": "9182a7441c6a47d380045ea903c6845a",
+      "attempt": "b321e924caa0ee31054dd48fe0b2b59e",
+      "dispatch": "754b177f32795db4f7b11f73d33eeb86",
+      "worker": "foreground",
+      "session": "portrait-two-ctrwj5sg",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T14:10:40+00:00",
+      "assigned_from": "72aa54269d167396a3b2b1c93eb13a1872d3f441",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hezron-jahleel-two/admission.json",
+        "sha256": "df70a9e3106aa2e270336a66a533723ecac27ca5e5cbaaec20bda249a6c632a9",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/elon-son-of-zebulun-v1.txt",
+        "bytes": 1206,
+        "sha256": "109842f2f30420baf4de09fca5eed14f80c98e5b8fa2cd8b7b1b7cc46127bb1d"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "719d13e3517c220e172d7c991da00e6b5af90ff5750102173c7afb7d978c9302"
+    },
+    "jahleel": {
+      "id": "9813953756299c6c64c5855f56a96537",
+      "attempt": "6aaab3dd97fb8374b6827bd3784453a3",
+      "dispatch": "9c6f1d776817e8c26b2b05390eb22928",
+      "worker": "foreground",
+      "session": "vb-three-uiI5EPTy",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T14:10:40+00:00",
+      "assigned_from": "72aa54269d167396a3b2b1c93eb13a1872d3f441",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hezron-jahleel-third/admission.json",
+        "sha256": "2d00eb28d7d1a28ed042782305383e10749c35b6c5ad0acea88975f6eef6495d",
+        "bytes": 446
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/jahleel-v1.txt",
+        "bytes": 1364,
+        "sha256": "abde5093748672881a41f1ea90b15cfa43d6028cf8b1b974ce91ec78f54be551"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "7634fa3bc72974a26a2d399326ea61ff6b070873d43aec943da3bfc47d405f1b"
     }
   },
   "retired_zero_call_assignments": {
