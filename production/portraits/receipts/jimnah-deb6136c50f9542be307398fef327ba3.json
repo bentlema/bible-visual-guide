@@ -1,0 +1,49 @@
+{
+  "person_id": "jimnah",
+  "id": "ec3f35eb74eba8e55f62ee693b5e8517",
+  "attempt": "deb6136c50f9542be307398fef327ba3",
+  "dispatch": "6c0f185b686fff2b41677eefb3552072",
+  "worker": "foreground",
+  "session": "haggi-two-I0h3giL0",
+  "state": "saved",
+  "authorized_at": "2026-12-15T15:11:21+00:00",
+  "assigned_from": "ab40b7f1c979868951e2b988c723c2b466d85643",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-ziphion-ishuah-two/admission.json",
+    "sha256": "a9fb9a35f076bfe8e3cfc118d4251cfe813f04335c1fad9b30f99fd12759e386",
+    "bytes": 442
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/jimnah-v1.txt",
+    "bytes": 1310,
+    "sha256": "b60a580ee95b182dafe942f066e7fa8777808f1dfcd90c36279c5d9ea25b7737"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "cfce92976c628376fe971f2f39cab9c030181c3b7a7aa122674e32a6d0b0e4eb",
+  "dispatch_head": "ea17ed2d142d0526d6bf358325dd50c934325f30",
+  "saved_at": "2026-12-15T15:13:08+00:00",
+  "original": {
+    "path": "production/portraits/originals/jimnah.png",
+    "sha256": "4125d526f99b900004bc2e524d33bfa04f92a36d7b047fb888e38607c1bc10db",
+    "bytes": 3644737
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Jimnah. Identity in Genesis 46:17: Son of Asher. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: Broad jaw with gently squared corners and full cheek planes. Eyes: Wide-set brown eyes with rounder openings and gently rising brows. Nose: Concave upper bridge narrowing toward a small lifted tip. Hair: Dark loose waves falling back from a low rounded hairline. Complexion: sun-browned tan. Build: medium build, long neck. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/ea17ed2d142d0526d6bf358325dd50c934325f30#dispatch-6c0f185b686fff2b41677eefb3552072",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T15:11:57.058Z",
+  "returned_at": "2026-12-15T15:12:21.057Z"
+}
