@@ -1,0 +1,49 @@
+{
+  "person_id": "jezer",
+  "id": "03a80c34491986d70bb7e0636d10e0a5",
+  "attempt": "0fbb9dd357fee3bf34f880eb2405baf6",
+  "dispatch": "606e17113aaa72b604e94331c57fab02",
+  "worker": "foreground",
+  "session": "worker-one-WoK0OeJk",
+  "state": "saved",
+  "authorized_at": "2026-12-15T19:06:41+00:00",
+  "assigned_from": "051cfbe037d352b7ce389589bfaa0ae0ee980f84",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-jezer-wok0oejk/admission.json",
+    "sha256": "af515937bb08b618828fc5f4422eeb8f924fd215d8f031cdbcbf70454209ff5e",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/jezer-v1.txt",
+    "bytes": 1211,
+    "sha256": "d63e594c1485441279ddc995dabf655289a7a26916a8c73bbd88d279c60ff041"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "6624af88487433c6acfb1a95e7d199cb5ad7ed721bd52cfa9012f05a07eff29a",
+  "dispatch_head": "d6830f10c85a61a51b9cdabf1c2207c398b26739",
+  "saved_at": "2026-12-15T19:09:49+00:00",
+  "original": {
+    "path": "production/portraits/originals/jezer.png",
+    "sha256": "aad15cff30f564407a50423c18cfda7b1a2d277f643c6071045757f994c32484",
+    "bytes": 3423815
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Jezer. Identity in Genesis 46:24: Son of Naphtali. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: rectangular face, low cheekbones. Eyes: rounded dark eyes, high outer brow. Nose: gently convex bridge, narrow tip. Hair: dark loose waves, low hairline. Complexion: sun-browned tan. Build: broad torso, short neck. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/d6830f10c85a61a51b9cdabf1c2207c398b26739#dispatch-606e17113aaa72b604e94331c57fab02",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T19:07:48+00:00",
+  "returned_at": "2026-12-15T19:08:08+00:00"
+}

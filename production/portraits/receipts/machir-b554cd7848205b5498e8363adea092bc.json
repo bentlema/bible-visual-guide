@@ -1,0 +1,49 @@
+{
+  "person_id": "machir",
+  "id": "4129621949f064899712a6d8c4d5a05b",
+  "attempt": "b554cd7848205b5498e8363adea092bc",
+  "dispatch": "987955ad09bc4463626785cde1f0e22f",
+  "worker": "foreground",
+  "session": "784ef47e6f812f7e",
+  "state": "saved",
+  "authorized_at": "2026-12-15T19:06:41+00:00",
+  "assigned_from": "051cfbe037d352b7ce389589bfaa0ae0ee980f84",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-machir-784ef47e/admission.json",
+    "sha256": "a837e6e010bc81badca21a4cb9f043eb5f899e2ac1ccf9765199698523b48d3b",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/machir-v1.txt",
+    "bytes": 1215,
+    "sha256": "1a087b745e2a59d9780e3daacc80f99b57b409d7cad3e074ad14b7c9e69961bb"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "1351254acc818f1f1290567ea429cc156f8c97c24fba53f86a64686e354195bd",
+  "dispatch_head": "d6830f10c85a61a51b9cdabf1c2207c398b26739",
+  "saved_at": "2026-12-15T19:09:49+00:00",
+  "original": {
+    "path": "production/portraits/originals/machir.png",
+    "sha256": "75df19aa0b0631c2288f517570e8dd86915810fc01e36052b32a71830065299c",
+    "bytes": 3523553
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Machir. Identity in Genesis 50:23: Son of Manasseh. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: short oval, full cheeks. Eyes: rounded dark eyes, high outer brow. Nose: angular bridge, broad rounded base. Hair: brown tight curls, high temples. Complexion: warm deep brown. Build: broad torso, short neck. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a broad distance from the cheekbone to the ear. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/d6830f10c85a61a51b9cdabf1c2207c398b26739#dispatch-987955ad09bc4463626785cde1f0e22f",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T19:07:26.828Z",
+  "returned_at": "2026-12-15T19:07:45.952Z"
+}
