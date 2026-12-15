@@ -7780,6 +7780,87 @@
         "sha256": "7122fe8df5af9057e1797b56954a709b9359472f2633dd61430c6d56462414c5",
         "bytes": 3065
       }
+    },
+    "jetur": {
+      "id": "7ea30da1f6aa52f57453dbee763ca611",
+      "attempt": "35e577e24295fc390aa406de19d340f8",
+      "dispatch": "2d1ba2a5f8d1ac01d664e72358b3b30c",
+      "worker": "foreground",
+      "session": "portrait-one-ytz2cxf",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T01:08:17+00:00",
+      "assigned_from": "d2984e3fc1a56f5637bb405986418c69f3b2158f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-jetur-hamor-one/admission.json",
+        "sha256": "8ae83669839747854157df4e8e99ecd392a16b2909431932ee2ae3c2a118873a",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/jetur-v1.txt",
+        "bytes": 1203,
+        "sha256": "cd8cdf7bd3208a4f8edb4abf1d757ee4ef5eda67a79199d2cc3ebb991b9d2d59"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "e198813a52162083eff194a9557312d635ac57bb320d815a6f4d30518524c56c"
+    },
+    "naphish": {
+      "id": "08dd380143a67d7a57419d9558aaf6da",
+      "attempt": "716f3d0b9e400da7fea508ae668a415b",
+      "dispatch": "3d2ea7e0ff3413e206558bb5987e48f9",
+      "worker": "foreground",
+      "session": "slot2-6AIjFeZc",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T01:08:17+00:00",
+      "assigned_from": "d2984e3fc1a56f5637bb405986418c69f3b2158f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-jetur-hamor-two/admission.json",
+        "sha256": "9e96d00047ba4fb795727b38f00ad3a92d75c730e987e2ddf57bd3eafe9bcaf8",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/naphish-v1.txt",
+        "bytes": 1215,
+        "sha256": "962f43f6243142f4de41dab1dd32a6d0156317cb4567c86a8ec777b4944c85f1"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "9ec88a92481385684260c8aa92ac32871d01ccbe00a402ebe9489ce60380b97d"
+    },
+    "kedemah": {
+      "id": "ec160d8eca647ef7cdad46f26c9a4d65",
+      "attempt": "ef3e8f000e3caecde41c0a61753e81e9",
+      "dispatch": "4a0dee822cb9662a874d2e47d9a96500",
+      "worker": "foreground",
+      "session": "three-2e0ny5u",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T01:08:17+00:00",
+      "assigned_from": "d2984e3fc1a56f5637bb405986418c69f3b2158f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-jetur-hamor-three/admission.json",
+        "sha256": "20547652831699a696a7b8b59e244c5677a481d2b1d7b12d3031bf203f538e38",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/kedemah-v1.txt",
+        "bytes": 1248,
+        "sha256": "780437a59ce74771d7d99dd6eb3577f8b7c914c6b7521e3e395510cce6daee6b"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "c76f7138d650d93872cf729b463cff445f4b62ac6cf37ad40c0ddf6806bc942c"
     }
   },
   "retired_zero_call_assignments": {
