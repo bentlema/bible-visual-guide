@@ -2,11 +2,11 @@
 
 ## Production and owner review
 
-**248 of 387 distinct people have approved likenesses.** At 02:24 MST December 15, Mark approved the nine Mezahab–man at Shechem v1 originals. [Exact decisions](../production/portraits/keys/20261215-mezahab-man-at-shechem/owner-decisions.json). Mark approved the nine displayed Bilhan–Husham v1 originals at 23:24 MST December 14. [Exact decisions](../production/portraits/keys/20261214-bilhan-husham/owner-decisions.json). At 22:38 MST on December 14, Mark approved 45 v1 originals in five packets. [jetur-hamor](../production/portraits/keys/20261214-jetur-hamor/owner-decisions.json) · [shechem-teman](../production/portraits/keys/20261214-shechem-teman/owner-decisions.json) · [omar-mizzah](../production/portraits/keys/20261214-omar-mizzah/owner-decisions.json) · [seir-alvan](../production/portraits/keys/20261214-seir-alvan/owner-decisions.json) · [manahath-cheran](../production/portraits/keys/20261214-manahath-cheran/owner-decisions.json). Simeon v2 is approved. His v1 remains historical.
+**257 of 387 distinct people have approved likenesses.** At 03:46 MST December 15, Mark approved Potiphar through Tamar’s father. [Nine exact v1 decisions](../production/portraits/keys/20261215-potiphar-tamars-father/owner-decisions.json). At 02:24 MST December 15, Mark approved the nine Mezahab–man at Shechem v1 originals. [Exact decisions](../production/portraits/keys/20261215-mezahab-man-at-shechem/owner-decisions.json). Mark approved the nine displayed Bilhan–Husham v1 originals at 23:24 MST December 14. [Exact decisions](../production/portraits/keys/20261214-bilhan-husham/owner-decisions.json). At 22:38 MST on December 14, Mark approved 45 v1 originals in five packets. [jetur-hamor](../production/portraits/keys/20261214-jetur-hamor/owner-decisions.json) · [shechem-teman](../production/portraits/keys/20261214-shechem-teman/owner-decisions.json) · [omar-mizzah](../production/portraits/keys/20261214-omar-mizzah/owner-decisions.json) · [seir-alvan](../production/portraits/keys/20261214-seir-alvan/owner-decisions.json) · [manahath-cheran](../production/portraits/keys/20261214-manahath-cheran/owner-decisions.json). Simeon v2 is approved. His v1 remains historical.
 
 ## Current foreground production
 
-Three directly addressed workers saved 9 exact v1 originals from 9 dispatches. Each has an individual recovery ref. All await owner review. [Full-resolution individual keys and comparison](../production/portraits/keys/20261215-potiphar-tamars-father/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-potiphar-tamars-father/receipt.json).
+Three directly addressed workers saved 9 exact v1 originals from 9 dispatches. Each has an individual recovery ref. Mark approved all nine. [Full-resolution individual keys and comparison](../production/portraits/keys/20261215-potiphar-tamars-father/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-potiphar-tamars-father/receipt.json).
 
 | People | Charge | Originals and receipts |
 | --- | --- | --- |
@@ -16,7 +16,7 @@ Three directly addressed workers saved 9 exact v1 originals from 9 dispatches. E
 
 At 03:11 MST December 15, the full-checkout throughput script verified 192 distinct people in the last 24 hours (92 above 100 and 108 below 300), 45 originals in six hours, 9 in one hour and 27 since Boise midnight. All rounds completed without interruption. Numerical provider capacity was unknown.
 
-Occurrence `55e8c60e-6550-8329-a112-e7c707246bcc` was in progress at inspection. The latest completed result matched `e7e1baac-52ac-8330-ab26-c5414b0f1676` and the [nine Mezahab–Shechem receipts](../production/portraits/keys/20261215-mezahab-man-at-shechem/receipt.json). The nine earlier [Hadad–Matred portraits](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/README.md) also await review. Matred v1 depicts a bearded man. Verify Genesis 36:39 and 1 Chronicles 1:50 before dependent use.
+Occurrence `55e8c60e-6550-8329-a112-e7c707246bcc` was in progress at inspection. The latest completed result matched `e7e1baac-52ac-8330-ab26-c5414b0f1676` and the [nine Mezahab–Shechem receipts](../production/portraits/keys/20261215-mezahab-man-at-shechem/receipt.json). The nine earlier [Hadad–Matred portraits](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/README.md) await review. Matred v1 depicts a bearded man. Verify Genesis 36:39 and 1 Chronicles 1:50 before dependent use.
 
 ## Earlier worker trials
 
