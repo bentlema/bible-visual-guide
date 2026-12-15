@@ -1,0 +1,49 @@
+{
+  "person_id": "pharaoh-joseph",
+  "id": "aa87485b6862e4147d382d7dac4d6ea2",
+  "attempt": "a48c7a8a51895c917b51d8d21f3fd2ef",
+  "dispatch": "670048f11f992efd59a202afec0a5f05",
+  "worker": "foreground",
+  "session": "2c7c55af-1daf-4111-87a2-3315356bde7c",
+  "state": "saved",
+  "authorized_at": "2026-12-15T11:08:08+00:00",
+  "assigned_from": "be083b71aab4e0ef4db3c9ca50897df9ebcca231",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-midwife-asenath-1/admission.json",
+    "sha256": "573431101be328ac97cfd512f4bb9aa26e218176324589c207e90e459e0578e0",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/pharaoh-joseph-v1.txt",
+    "bytes": 1413,
+    "sha256": "08391985b6453bbd5fada7ade2f52072319a0b9d830034b4015990825d54f706"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "533131988ded8a082ee6616db4e8f0b15779e5e8fcd36cbe7fb6883469b8c0a0",
+  "dispatch_head": "139902939aec991acfa6c400f716baaa00d37343",
+  "saved_at": "2026-12-15T11:09:57+00:00",
+  "original": {
+    "path": "production/portraits/originals/pharaoh-joseph.png",
+    "sha256": "46ffbc9c75da49cf6c4d6a7dd559c29d7bad211f863d2804d0d3959d26b13e88",
+    "bytes": 3729988
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1122,
+    "height": 1402
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Pharaoh in Joseph's day. Identity in Genesis 39:1: Pharaoh served by Potiphar and later by Joseph. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: High forehead, small wide-set eyes and a chin that narrows steeply below broad cheeks. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: straight bridge, rounded tip. Hair: black close curls, high forehead. Complexion: umber with a neutral undertone. Build: tall, sloping shoulders. Garment: Simple formal Egyptian linen and restrained woven head covering. No modern identification, dynastic insignia, or named ruler assumed. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/139902939aec991acfa6c400f716baaa00d37343#dispatch-670048f11f992efd59a202afec0a5f05",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T11:08:43.321860+00:00",
+  "returned_at": "2026-12-15T11:09:05Z"
+}

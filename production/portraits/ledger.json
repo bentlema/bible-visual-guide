@@ -11567,7 +11567,7 @@
       "dispatch": "670048f11f992efd59a202afec0a5f05",
       "worker": "foreground",
       "session": "2c7c55af-1daf-4111-87a2-3315356bde7c",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T11:08:08+00:00",
       "assigned_from": "be083b71aab4e0ef4db3c9ca50897df9ebcca231",
       "execution_kind": "independent-portrait-batch",
@@ -11586,7 +11586,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "533131988ded8a082ee6616db4e8f0b15779e5e8fcd36cbe7fb6883469b8c0a0"
+      "profile_record_sha256": "533131988ded8a082ee6616db4e8f0b15779e5e8fcd36cbe7fb6883469b8c0a0",
+      "dispatch_head": "139902939aec991acfa6c400f716baaa00d37343",
+      "saved_at": "2026-12-15T11:09:57+00:00",
+      "original": {
+        "path": "production/portraits/originals/pharaoh-joseph.png",
+        "sha256": "46ffbc9c75da49cf6c4d6a7dd559c29d7bad211f863d2804d0d3959d26b13e88",
+        "bytes": 3729988
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1122,
+        "height": 1402
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-joseph-a48c7a8a51895c917b51d8d21f3fd2ef.json",
+        "sha256": "504458c8acf863534c59b36b82f08cc21cf34fd882e2b14908fab007d2c94fad",
+        "bytes": 3308
+      }
     },
     "potiphars-wife": {
       "id": "71ccef29fe62e3eb3fa8c0b0b1eea986",
@@ -11594,7 +11612,7 @@
       "dispatch": "b8f0ed4bd041e5fcbfdf03020c9ccc47",
       "worker": "foreground",
       "session": "4a41e44a9ee70075ce95d94d862ee8a6",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T11:08:08+00:00",
       "assigned_from": "be083b71aab4e0ef4db3c9ca50897df9ebcca231",
       "execution_kind": "independent-portrait-batch",
@@ -11613,7 +11631,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "61111047f603ec511216cc3499ab1371e980c49b79bfc75237f2386e0db0f986"
+      "profile_record_sha256": "61111047f603ec511216cc3499ab1371e980c49b79bfc75237f2386e0db0f986",
+      "dispatch_head": "139902939aec991acfa6c400f716baaa00d37343",
+      "saved_at": "2026-12-15T11:09:57+00:00",
+      "original": {
+        "path": "production/portraits/originals/potiphars-wife.png",
+        "sha256": "d4d42c7e592b6b023af3d856b86cb8bac41cf09723b1a59588073fcc1fa33545",
+        "bytes": 3409630
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/potiphars-wife-83b4204deb920b62db86c280f83cc5cc.json",
+        "sha256": "1d9c25aed9d4ad95dd705b0c7e33a08475a6d1bd5a311e83c226406c88951ae7",
+        "bytes": 3196
+      }
     },
     "keeper-of-josephs-prison": {
       "id": "ddf9a950bb4a75a3efe52048fec1c677",
@@ -11621,7 +11657,7 @@
       "dispatch": "7fa7455ae7531cbbc9dfc4a580147d8c",
       "worker": "foreground",
       "session": "23a2fc07-2dd1-495d-9491-9815e92f088d",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T11:08:08+00:00",
       "assigned_from": "be083b71aab4e0ef4db3c9ca50897df9ebcca231",
       "execution_kind": "independent-portrait-batch",
@@ -11640,7 +11676,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "5b9eefece95f6c5fcc4ffa4f1e1ced39af771b402f2ca02c3e09b8bb64060c7c"
+      "profile_record_sha256": "5b9eefece95f6c5fcc4ffa4f1e1ced39af771b402f2ca02c3e09b8bb64060c7c",
+      "dispatch_head": "139902939aec991acfa6c400f716baaa00d37343",
+      "saved_at": "2026-12-15T11:09:57+00:00",
+      "original": {
+        "path": "production/portraits/originals/keeper-of-josephs-prison.png",
+        "sha256": "d08d7cb0d1d83c1b8062fda0551308c92d225a3de69385268d5249273a9d7489",
+        "bytes": 3503904
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/keeper-of-josephs-prison-131078431cad6d74ec5696107750edd6.json",
+        "sha256": "82553794ad46de338f422f38adc278ce404443d644301e0e4b5210408c08622b",
+        "bytes": 3305
+      }
     }
   },
   "retired_zero_call_assignments": {

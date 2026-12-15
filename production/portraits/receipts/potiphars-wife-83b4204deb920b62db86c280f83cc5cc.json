@@ -1,0 +1,49 @@
+{
+  "person_id": "potiphars-wife",
+  "id": "71ccef29fe62e3eb3fa8c0b0b1eea986",
+  "attempt": "83b4204deb920b62db86c280f83cc5cc",
+  "dispatch": "b8f0ed4bd041e5fcbfdf03020c9ccc47",
+  "worker": "foreground",
+  "session": "4a41e44a9ee70075ce95d94d862ee8a6",
+  "state": "saved",
+  "authorized_at": "2026-12-15T11:08:08+00:00",
+  "assigned_from": "be083b71aab4e0ef4db3c9ca50897df9ebcca231",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-midwife-asenath-2/admission.json",
+    "sha256": "f1e93b6a4c29a9cc56bd685dab8897853d5f7e95785ef2dfba9b821da4663fa6",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/potiphars-wife-v1.txt",
+    "bytes": 1317,
+    "sha256": "ce358b43591d4c86295f6c0e0144690e5d3e2218e25639c179803207a1b0ea01"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "61111047f603ec511216cc3499ab1371e980c49b79bfc75237f2386e0db0f986",
+  "dispatch_head": "139902939aec991acfa6c400f716baaa00d37343",
+  "saved_at": "2026-12-15T11:09:57+00:00",
+  "original": {
+    "path": "production/portraits/originals/potiphars-wife.png",
+    "sha256": "d4d42c7e592b6b023af3d856b86cb8bac41cf09723b1a59588073fcc1fa33545",
+    "bytes": 3409630
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Potiphar's wife. Identity in Genesis 39:7: Wife of Potiphar. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: Gently flared cheekbones, wide brow, elongated chin and heavy upper eyelids. Eyes: rounded dark eyes, high outer brow. Nose: short nose with a softly upturned tip. Hair: black close curls, high forehead. Complexion: deep brown with red undertones. Build: sturdy frame, thick neck. Garment: Pale Egyptian linen with a folded edge; reserve insignia for a separately attested office. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/139902939aec991acfa6c400f716baaa00d37343#dispatch-b8f0ed4bd041e5fcbfdf03020c9ccc47",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T11:08:47Z",
+  "returned_at": "2026-12-15T11:09:04Z"
+}
