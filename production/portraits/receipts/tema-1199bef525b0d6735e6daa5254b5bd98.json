@@ -1,0 +1,49 @@
+{
+  "person_id": "tema",
+  "id": "8efddb375fec7ed44baa5f7ed5f2c30e",
+  "attempt": "1199bef525b0d6735e6daa5254b5bd98",
+  "dispatch": "1bbafc16b86e361df7c874daf919c91f",
+  "worker": "foreground",
+  "session": "d2eb39dd52b11d55a371b713",
+  "state": "saved",
+  "authorized_at": "2026-12-15T00:08:54+00:00",
+  "assigned_from": "fb494f4a4967b1f3cf0dbca65e85d5bfdf06a4b0",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-three/admission.json",
+    "sha256": "86a28fab3b75bf7bc481cffa0f84fffe7fcef220d6fd908ff2370248d00bd9bf",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/tema-v1.txt",
+    "bytes": 1214,
+    "sha256": "39267b484f737fbc8ad637a83991ee0bce558f90f75d386acf662e1eacd9b057"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "c9516e347194326b9af59d44aa3dfba4048d8b37c78e891d7390f58c2067b689",
+  "dispatch_head": "df5a9757f0b60455cda3a35a568b96008a35ad49",
+  "saved_at": "2026-12-15T00:10:46+00:00",
+  "original": {
+    "path": "production/portraits/originals/tema.png",
+    "sha256": "74c6085aff0f4810176f502514ed50a05c8f1223eb14bcb23d152c81a0571fe6",
+    "bytes": 3682304
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Tema. Identity in Genesis 25:15: Son of Ishmael. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: close-set umber eyes, soft broken brow arch. Nose: straight bridge, rounded tip. Hair: brown tight curls, high temples. Complexion: umber with a neutral undertone. Build: broad torso, short neck. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a broad, softly rounded forehead. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/df5a9757f0b60455cda3a35a568b96008a35ad49#dispatch-1bbafc16b86e361df7c874daf919c91f",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T00:09:37.368Z",
+  "returned_at": "2026-12-15T00:09:56.264Z"
+}

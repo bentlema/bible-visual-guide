@@ -1,0 +1,49 @@
+{
+  "person_id": "hadar-son-of-ishmael",
+  "id": "2f9eb00c520287f85a14bdbd2ed65586",
+  "attempt": "830fc33143cabb7b0bdbd0f6ea0b7358",
+  "dispatch": "49ceac9d7c6d7a742d7669b9be553f74",
+  "worker": "foreground",
+  "session": "eadd6415dc8ee206bf14a28d",
+  "state": "saved",
+  "authorized_at": "2026-12-15T00:08:54+00:00",
+  "assigned_from": "fb494f4a4967b1f3cf0dbca65e85d5bfdf06a4b0",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-two/admission.json",
+    "sha256": "0271deba2ecd39e5024658b34af9bbd467896f25b7cd2c6ab250aca3d77957f5",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/hadar-son-of-ishmael-v1.txt",
+    "bytes": 1281,
+    "sha256": "054cf0e5432f83469b6ecd06610150c7b3b00878f7ec28df078548b89446b5e4"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "7fb0188594db4a33bd484091176f730d20b8cccaf42abaa76d70b7e38e43233a",
+  "dispatch_head": "df5a9757f0b60455cda3a35a568b96008a35ad49",
+  "saved_at": "2026-12-15T00:10:46+00:00",
+  "original": {
+    "path": "production/portraits/originals/hadar-son-of-ishmael.png",
+    "sha256": "71b68f0aff2f7a38c3e761d8227ffe282c5eb62dd2b9776ccfd30d234b489053",
+    "bytes": 3289157
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Hadar. Identity in Genesis 25:15: Son of Ishmael. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: Compact oval, rounded high forehead and full cheeks. Eyes: Round dark eyes with an upswept outer brow. Nose: Angular bridge that widens to a broad rounded base. Hair: Dense black coils following the round forehead. Complexion: umber with a neutral undertone. Build: tall, sloping shoulders. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a broad, softly rounded forehead. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/df5a9757f0b60455cda3a35a568b96008a35ad49#dispatch-49ceac9d7c6d7a742d7669b9be553f74",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T00:09:28.149Z",
+  "returned_at": "2026-12-15T00:09:46.360Z"
+}

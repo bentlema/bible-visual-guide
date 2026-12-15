@@ -7652,7 +7652,7 @@
       "dispatch": "b053e4820af990fe15a239ca199c0515",
       "worker": "foreground",
       "session": "4f502ce186d74cc18ec67c1de4ef5b26",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T00:08:54+00:00",
       "assigned_from": "fb494f4a4967b1f3cf0dbca65e85d5bfdf06a4b0",
       "execution_kind": "independent-portrait-batch",
@@ -7671,7 +7671,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "55139cbcce8b07cfe1a20cfe92a77e2788b68777f10264eed471310016adcd96"
+      "profile_record_sha256": "55139cbcce8b07cfe1a20cfe92a77e2788b68777f10264eed471310016adcd96",
+      "dispatch_head": "df5a9757f0b60455cda3a35a568b96008a35ad49",
+      "saved_at": "2026-12-15T00:10:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/massa.png",
+        "sha256": "a772788112e3f89a0d00ddd43bcdbd19f8ddc96b3b8a00a765b9be5423b443d2",
+        "bytes": 3616272
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/massa-0402f02036ab939c3d57506166fd8d24.json",
+        "sha256": "618eb3d5402ed5f18e21c266aa177387dfa2a20b6af7551c38ce358674853521",
+        "bytes": 3049
+      }
     },
     "hadar-son-of-ishmael": {
       "id": "2f9eb00c520287f85a14bdbd2ed65586",
@@ -7679,7 +7697,7 @@
       "dispatch": "49ceac9d7c6d7a742d7669b9be553f74",
       "worker": "foreground",
       "session": "eadd6415dc8ee206bf14a28d",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T00:08:54+00:00",
       "assigned_from": "fb494f4a4967b1f3cf0dbca65e85d5bfdf06a4b0",
       "execution_kind": "independent-portrait-batch",
@@ -7698,7 +7716,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "7fb0188594db4a33bd484091176f730d20b8cccaf42abaa76d70b7e38e43233a"
+      "profile_record_sha256": "7fb0188594db4a33bd484091176f730d20b8cccaf42abaa76d70b7e38e43233a",
+      "dispatch_head": "df5a9757f0b60455cda3a35a568b96008a35ad49",
+      "saved_at": "2026-12-15T00:10:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/hadar-son-of-ishmael.png",
+        "sha256": "71b68f0aff2f7a38c3e761d8227ffe282c5eb62dd2b9776ccfd30d234b489053",
+        "bytes": 3289157
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hadar-son-of-ishmael-830fc33143cabb7b0bdbd0f6ea0b7358.json",
+        "sha256": "cf28de371113f01ab6f4670b566387fbf64e3ed9b82049c03ff066eba333c4bf",
+        "bytes": 3178
+      }
     },
     "tema": {
       "id": "8efddb375fec7ed44baa5f7ed5f2c30e",
@@ -7706,7 +7742,7 @@
       "dispatch": "1bbafc16b86e361df7c874daf919c91f",
       "worker": "foreground",
       "session": "d2eb39dd52b11d55a371b713",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T00:08:54+00:00",
       "assigned_from": "fb494f4a4967b1f3cf0dbca65e85d5bfdf06a4b0",
       "execution_kind": "independent-portrait-batch",
@@ -7725,7 +7761,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "c9516e347194326b9af59d44aa3dfba4048d8b37c78e891d7390f58c2067b689"
+      "profile_record_sha256": "c9516e347194326b9af59d44aa3dfba4048d8b37c78e891d7390f58c2067b689",
+      "dispatch_head": "df5a9757f0b60455cda3a35a568b96008a35ad49",
+      "saved_at": "2026-12-15T00:10:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/tema.png",
+        "sha256": "74c6085aff0f4810176f502514ed50a05c8f1223eb14bcb23d152c81a0571fe6",
+        "bytes": 3682304
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/tema-1199bef525b0d6735e6daa5254b5bd98.json",
+        "sha256": "7122fe8df5af9057e1797b56954a709b9359472f2633dd61430c6d56462414c5",
+        "bytes": 3065
+      }
     }
   },
   "retired_zero_call_assignments": {
