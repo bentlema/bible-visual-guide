@@ -10885,6 +10885,87 @@
         "sha256": "32e9bbbf68b877263ca8b27befcb6aef660b4c6ccc2af8c1fb05159de52645c8",
         "bytes": 3108
       }
+    },
+    "magdiel": {
+      "id": "eeb0ba8d6e4e66e158a604ab7afbba0e",
+      "attempt": "1deda00f006d9bc5b70dd2415d4d0de5",
+      "dispatch": "89cb218196a3b25e55d044141da13c8e",
+      "worker": "foreground",
+      "session": "4b01f9f9-7a3c-4602-8c82-c7be526e2a6f",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T09:08:07+00:00",
+      "assigned_from": "15db98cb116a86ead98f679c00164533a23086f5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-mezahab-shechem-one/admission.json",
+        "sha256": "6f81f873fbe634e4dabe6bac2ac0eb19db560e75328870ec82850cffbd1b1dcc",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/magdiel-v1.txt",
+        "bytes": 1235,
+        "sha256": "891cc62f8857cba9360f738a558f6822926cea638835116fec7114a824d06247"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "c3d85e01e5d0f3f5b32ede1e7e9af1010b860ec0f44d1d57d9638338652dd1ed"
+    },
+    "iram": {
+      "id": "a16ca93f21030ddd160713b243627bea",
+      "attempt": "719562351674b56997714eb681e6833b",
+      "dispatch": "1ed65675ad9adadc39f24c1250743483",
+      "worker": "foreground",
+      "session": "b9cd8cac-c4a4-4ec6-b193-20aa76f8eb3a",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T09:08:07+00:00",
+      "assigned_from": "15db98cb116a86ead98f679c00164533a23086f5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-mezahab-shechem-two/admission.json",
+        "sha256": "efde5d979aac46a6d406bd018bfe1f7e3f5ae92059c78aab6b606a69be2a7393",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/iram-v1.txt",
+        "bytes": 1232,
+        "sha256": "98f6439fd0e92e0df48cd6823cc8f8fca055cd34efa8dc60dbbfaad6388e64ba"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "d16e402feb593a14340e6bcfc93bd7be59106a6e3226214368cc3904e6b1e6b2"
+    },
+    "man-at-shechem": {
+      "id": "f4daa25f92b48f4936086a2f49e0f306",
+      "attempt": "dcc61cca110c42f83b9cb15803dd8252",
+      "dispatch": "e42d849001b31d16f61345c3f0ac737b",
+      "worker": "foreground",
+      "session": "7b347797-bd47-45e8-94f6-fb9b14b7feaa",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T09:08:07+00:00",
+      "assigned_from": "15db98cb116a86ead98f679c00164533a23086f5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-mezahab-shechem-three/admission.json",
+        "sha256": "74b2b1cd78da24b674cc655168136906176bb27263e4b54aca7355bbc9a09354",
+        "bytes": 448
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/man-at-shechem-v1.txt",
+        "bytes": 1257,
+        "sha256": "719941210d7b93c516ea139681a779cf4c74f5156b93d3805b8f7b2dd8d5b780"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "7eccafe178ac1f8a1600e0165bf9f0a1fa02e51a91bb26ae8f1f4d2d5416e55f"
     }
   },
   "retired_zero_call_assignments": {
