@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-ehi-e7e22b/source.json",
+    "sha256": "2ccd5c212b3ab3337d2a46aaea93cea437ff0815725720701be1c85cc27ba092",
+    "bytes": 4262
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-ehi-e7e22b/review.json",
+    "sha256": "8e9b20e9cd458ae5214ad2e006be2c7437421739b0f50a5ba3e7db52e95234b9",
+    "bytes": 688
+  }
+}

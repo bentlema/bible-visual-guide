@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/reviewer",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-rosh-guni-ok3l4qk3/source.json",
+    "sha256": "c40b3d263ab291a12995e72cb12476564d7f96c7c33cbb4e4ddc4d4044b7cbaf",
+    "bytes": 4253
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-rosh-guni-ok3l4qk3/review.json",
+  "findings": "Verified nine eligible unused identities, disjoint directly authenticated worker bindings, staging fingerprints, all nine text-only capabilities, live holds, expiry, and manifest, ledger and implementation pins."
+}

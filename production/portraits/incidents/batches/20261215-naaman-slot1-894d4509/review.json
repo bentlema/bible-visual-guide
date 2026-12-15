@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/reviewer",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-naaman-slot1-894d4509/source.json",
+    "sha256": "5962ebe07aa825ca01191ec6a5e9fd2eb886caba426dc0d88115c177241f0af3",
+    "bytes": 4279
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-naaman-slot1-894d4509/review.json",
+  "findings": "Verified nine eligible unused identities, disjoint directly authenticated worker bindings, staging fingerprints, all nine text-only capabilities, live holds, expiry, and manifest, ledger and implementation pins."
+}
