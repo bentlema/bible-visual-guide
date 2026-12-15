@@ -12647,7 +12647,7 @@
       "dispatch": "a82c4922e4e8f5466d9bb3f94d27128e",
       "worker": "foreground",
       "session": "hezron-one-I9AJdAb8",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T14:05:24+00:00",
       "assigned_from": "062744d847463c45533ec562fec4e4198458590f",
       "execution_kind": "independent-portrait-batch",
@@ -12666,7 +12666,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "41223cb8d27a0e4459f5b8e8503d672a8a3b3038ed347b213d79be52bb455dc5"
+      "profile_record_sha256": "41223cb8d27a0e4459f5b8e8503d672a8a3b3038ed347b213d79be52bb455dc5",
+      "dispatch_head": "9e77ee7c9843d7efacda0acc125d6ce33eeaed39",
+      "saved_at": "2026-12-15T14:07:30+00:00",
+      "original": {
+        "path": "production/portraits/originals/hezron-son-of-pharez.png",
+        "sha256": "2c85229a8a158ab3511e3d3f225e5cb1d32dea1cdb24fe7b7df67c0f0870de32",
+        "bytes": 3437115
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hezron-son-of-pharez-374e35112f5a00dea13700b21452abf0.json",
+        "sha256": "09f093dbf4a149a273fbdae659a10bda3914f2982d96c6899a93956a2a715aaa",
+        "bytes": 3131
+      }
     },
     "hamul": {
       "id": "2e3abcc7b34a30456b808f0ccde9e4fa",
@@ -12674,7 +12692,7 @@
       "dispatch": "b81c23edfd1685f665d17e8d8992bfb4",
       "worker": "foreground",
       "session": "portrait-two-ctrwj5sg",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T14:05:24+00:00",
       "assigned_from": "062744d847463c45533ec562fec4e4198458590f",
       "execution_kind": "independent-portrait-batch",
@@ -12693,7 +12711,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "cf1c03b371b6ef2ddf0db850d9309cb48154a51749edae93cbec110e21ab9f43"
+      "profile_record_sha256": "cf1c03b371b6ef2ddf0db850d9309cb48154a51749edae93cbec110e21ab9f43",
+      "dispatch_head": "9e77ee7c9843d7efacda0acc125d6ce33eeaed39",
+      "saved_at": "2026-12-15T14:07:30+00:00",
+      "original": {
+        "path": "production/portraits/originals/hamul.png",
+        "sha256": "c147399ba68c08162db2a3dc977474537a9f8d4bc1e14f665598db54024466a9",
+        "bytes": 3476348
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hamul-7bf8463454b55b7a219f73d08e290e9a.json",
+        "sha256": "60bd77771b58a3e0cdd616d8df27a8f51f1593ddf3571fb64942f8ae64d59117",
+        "bytes": 3104
+      }
     },
     "tola": {
       "id": "70beaa2bd0c93c1f05e5b33fa755fcea",
@@ -12701,7 +12737,7 @@
       "dispatch": "668103615bf9181e03a640b95c33ed07",
       "worker": "foreground",
       "session": "vb-three-uiI5EPTy",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T14:05:24+00:00",
       "assigned_from": "062744d847463c45533ec562fec4e4198458590f",
       "execution_kind": "independent-portrait-batch",
@@ -12720,7 +12756,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "8c7d7fccd267d76910ce4f50bbe980ed73c599aa9f6be962381f4d953dbfda36"
+      "profile_record_sha256": "8c7d7fccd267d76910ce4f50bbe980ed73c599aa9f6be962381f4d953dbfda36",
+      "dispatch_head": "9e77ee7c9843d7efacda0acc125d6ce33eeaed39",
+      "saved_at": "2026-12-15T14:07:30+00:00",
+      "original": {
+        "path": "production/portraits/originals/tola.png",
+        "sha256": "383c2e46015da4882e44f233af926e61bf3112feec65e793df4ea6cf198cf94b",
+        "bytes": 3349146
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/tola-28747633f08105ea42e6296c138a1a96.json",
+        "sha256": "897d7ea8e6c952c98c8a69b1e5546afeae4086a8055fb4f8961d760fc513e0f4",
+        "bytes": 3050
+      }
     }
   },
   "retired_zero_call_assignments": {
