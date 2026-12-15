@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-2/source.json",
+    "sha256": "aa0bc55f0e0818b8334c1a0bfe96d153930ba08bcbdef99284673e01b1b7d5c8",
+    "bytes": 4374
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-2/review.json",
+    "sha256": "571ccf43e11025aa58a4a96f89391a8afad21f5285508222228462eb63822cea",
+    "bytes": 696
+  }
+}
