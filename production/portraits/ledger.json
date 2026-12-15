@@ -8462,7 +8462,7 @@
       "dispatch": "164cbd82cf68b88ea94ccedb0b2e099f",
       "worker": "foreground",
       "session": "visual-bible-worker-one-0095c4ku",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T02:09:34+00:00",
       "assigned_from": "a936fb69f007481dee02dd9c17613ae353827c36",
       "execution_kind": "independent-portrait-batch",
@@ -8481,7 +8481,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "ea4f09a11d8704acf66bf31c177c9e940380ebea047bf8467fa9a32cfa90994f"
+      "profile_record_sha256": "ea4f09a11d8704acf66bf31c177c9e940380ebea047bf8467fa9a32cfa90994f",
+      "dispatch_head": "0e3462c5ab2de20403aec999b825381ae192f36d",
+      "saved_at": "2026-12-15T02:11:01+00:00",
+      "original": {
+        "path": "production/portraits/originals/jaalam.png",
+        "sha256": "d4fd6f622b1c3f0e9de7f7c85965d2454fef4435476ab4854bc158b8d3af3525",
+        "bytes": 3363426
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jaalam-b395fa1a34ac4a4930fd66b159cec8b0.json",
+        "sha256": "d793890b4b012c57a201654ac7a38ab22c5d47d57418413ebf5b606ba48b7c1e",
+        "bytes": 3115
+      }
     },
     "korah-son-of-esau": {
       "id": "4a847e43175a48e5c5e27c2912b11563",
@@ -8489,7 +8507,7 @@
       "dispatch": "6b7101c782988010cc1045bec341bad6",
       "worker": "foreground",
       "session": "portrait-two-vgxor2vk",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T02:09:34+00:00",
       "assigned_from": "a936fb69f007481dee02dd9c17613ae353827c36",
       "execution_kind": "independent-portrait-batch",
@@ -8508,7 +8526,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "d0630e47ee7df7c26d3e05c2c4f9b5b7126daae1fe7be7bfd013647ffa5c1f73"
+      "profile_record_sha256": "d0630e47ee7df7c26d3e05c2c4f9b5b7126daae1fe7be7bfd013647ffa5c1f73",
+      "dispatch_head": "0e3462c5ab2de20403aec999b825381ae192f36d",
+      "saved_at": "2026-12-15T02:11:01+00:00",
+      "original": {
+        "path": "production/portraits/originals/korah-son-of-esau.png",
+        "sha256": "073e96de7c0fefcc01afee8f92daaf6d82d2c84f0b55d5a765541121fe18d718",
+        "bytes": 3407908
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/korah-son-of-esau-302324bed119a8adb4ec041b0b4637b7.json",
+        "sha256": "473e5bf146331867ad3c8a6b181306fb76d163d04861a987de580ba7f708fd99",
+        "bytes": 3136
+      }
     },
     "teman": {
       "id": "34ae2a44fd4dd80f54b3e486d3466ddd",
@@ -8516,7 +8552,7 @@
       "dispatch": "4f594bb2f8fe06dbf151f11ab029f7a7",
       "worker": "foreground",
       "session": "portrait-three-NMtcAtlp",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T02:09:34+00:00",
       "assigned_from": "a936fb69f007481dee02dd9c17613ae353827c36",
       "execution_kind": "independent-portrait-batch",
@@ -8535,7 +8571,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "93b515514af732629aa22e5313d55ab09c9fb3eb08d53c655f0bf605127ea650"
+      "profile_record_sha256": "93b515514af732629aa22e5313d55ab09c9fb3eb08d53c655f0bf605127ea650",
+      "dispatch_head": "0e3462c5ab2de20403aec999b825381ae192f36d",
+      "saved_at": "2026-12-15T02:11:02+00:00",
+      "original": {
+        "path": "production/portraits/originals/teman.png",
+        "sha256": "f3d8ad2fbb85924de3b723ef4fefdb44ac9d40ee2b352fbd4923e6aa52968fe0",
+        "bytes": 3374580
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/teman-074e849f6fe54b627ed96a315aa23e9a.json",
+        "sha256": "2ae788341b0e080ad36c64acfa1081066d145fac6d0646764188acc7f65324fb",
+        "bytes": 3080
+      }
     }
   },
   "retired_zero_call_assignments": {

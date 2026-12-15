@@ -1,0 +1,49 @@
+{
+  "person_id": "korah-son-of-esau",
+  "id": "4a847e43175a48e5c5e27c2912b11563",
+  "attempt": "302324bed119a8adb4ec041b0b4637b7",
+  "dispatch": "6b7101c782988010cc1045bec341bad6",
+  "worker": "foreground",
+  "session": "portrait-two-vgxor2vk",
+  "state": "saved",
+  "authorized_at": "2026-12-15T02:09:34+00:00",
+  "assigned_from": "a936fb69f007481dee02dd9c17613ae353827c36",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-shechem-teman-two/admission.json",
+    "sha256": "7ddac2c70870c660a9e0e52076758d194ff89babb1f81ea6db81d86ff04be7cd",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/korah-son-of-esau-v1.txt",
+    "bytes": 1259,
+    "sha256": "5cab19d272fabef902766f967d67aa34d96034ee5842f8c3f3d35b8565cec168"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "d0630e47ee7df7c26d3e05c2c4f9b5b7126daae1fe7be7bfd013647ffa5c1f73",
+  "dispatch_head": "0e3462c5ab2de20403aec999b825381ae192f36d",
+  "saved_at": "2026-12-15T02:11:01+00:00",
+  "original": {
+    "path": "production/portraits/originals/korah-son-of-esau.png",
+    "sha256": "073e96de7c0fefcc01afee8f92daaf6d82d2c84f0b55d5a765541121fe18d718",
+    "bytes": 3407908
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Korah. Identity in Genesis 36:5: Son of Esau by Aholibamah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: short nose with a softly upturned tip. Hair: chestnut waves, distinct widow’s peak. Complexion: sun-browned tan. Build: compact torso, broad shoulders. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/0e3462c5ab2de20403aec999b825381ae192f36d#dispatch-6b7101c782988010cc1045bec341bad6",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T02:10:08Z",
+  "returned_at": "2026-12-15T02:10:26Z"
+}
