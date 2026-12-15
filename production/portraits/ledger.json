@@ -9940,6 +9940,87 @@
         "sha256": "e41a6727fe98d4aa86869c85fa81f3620fc2cd66b65a107b0119b29821d70631",
         "bytes": 3077
       }
+    },
+    "uz-son-of-dishan": {
+      "id": "f979c5e3939e3087afb2191c709d3615",
+      "attempt": "8669f6546f5986d3da601e656e852184",
+      "dispatch": "fa1da188e0ceed9abac164328da5fc49",
+      "worker": "foreground",
+      "session": "bilhan-one-mfmA0BAC",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T06:06:24+00:00",
+      "assigned_from": "82e555c7d2614768c90da9be8a55528709ab0fb3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-bilhan-husham-one/admission.json",
+        "sha256": "a0ff0a8101f6ad9cf5841655bf1f77de222b0215a67d9016417a45717f6a931c",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/uz-son-of-dishan-v1.txt",
+        "bytes": 1206,
+        "sha256": "d2ab77cf8051b815ddfe8af857edbec19a85e25b709ca21d4a2bae5f28f84721"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a063debff8c62f3a98af93920b1b0bf18ee3676e8dc3f18814caf543e5e0d984"
+    },
+    "aran": {
+      "id": "00b10e6d570235bc9edf91384b2ae7be",
+      "attempt": "2b2538b925b80711eef32666b176d4d1",
+      "dispatch": "c3ee2aa11e5eaff4e994277a81cce0ec",
+      "worker": "foreground",
+      "session": "zaavan-two-XTEcYPKY",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T06:06:24+00:00",
+      "assigned_from": "82e555c7d2614768c90da9be8a55528709ab0fb3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-bilhan-husham-two/admission.json",
+        "sha256": "77292963b7af54ca659ce95653c3ba876607ee08c2ed13c9a2ec2fe4359d634d",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/aran-v1.txt",
+        "bytes": 1247,
+        "sha256": "cb49d4b35682bae0ceebdd6d6b533b0d8fab572d2a40814d767bc8f47f327f6c"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "1286f2e465d90297c32faa58140623ac5461a837ea1a6c4bef27b9beb887e42f"
+    },
+    "bela-king-of-edom": {
+      "id": "80b797e865643a5fd4c0eccbfe0d6ac3",
+      "attempt": "071a8d33c6e2c1ee4371df138f2f96b4",
+      "dispatch": "ce9cda81e6555279ec1de50f452e08a5",
+      "worker": "foreground",
+      "session": "akan-three-o__9wz0t",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T06:06:24+00:00",
+      "assigned_from": "82e555c7d2614768c90da9be8a55528709ab0fb3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-bilhan-husham-third/admission.json",
+        "sha256": "8c3e8d0429d4954383127a898772ad6e728191b334dea19e57dc6c4bc2b4b825",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/bela-king-of-edom-v1.txt",
+        "bytes": 1254,
+        "sha256": "bfcc864d5f2be5a8c4dc2f9515c2001af753bb8ce7dca3da8ad5ea4ef74b7bb8"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "bb04295094b8d55be34923999e69ed75dd2b73c874f3a8ad9dbc1e8e58874c3a"
     }
   },
   "retired_zero_call_assignments": {
