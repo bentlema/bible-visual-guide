@@ -12377,7 +12377,7 @@
       "dispatch": "b15c6e3ea2c525f1b6b24e67d8c47f7d",
       "worker": "foreground",
       "session": "visual-a-jilfx6q7",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T13:11:49+00:00",
       "assigned_from": "8f16d3e1b39018a5ddd52909e05d0dea0c589c7a",
       "execution_kind": "independent-portrait-batch",
@@ -12396,7 +12396,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "4353428a109af3f37590769a8bb72b4afaaaa5abe9c575a038ad9203e1390cd5"
+      "profile_record_sha256": "4353428a109af3f37590769a8bb72b4afaaaa5abe9c575a038ad9203e1390cd5",
+      "dispatch_head": "41c06a644fcfebf94b8f8ca26fbec9e86b71ba3b",
+      "saved_at": "2026-12-15T13:13:52+00:00",
+      "original": {
+        "path": "production/portraits/originals/zohar-son-of-simeon.png",
+        "sha256": "56d9b81cf8e73050a7ae77cb4a27e1798fec16121eefdfea37d01ea41a32a3c9",
+        "bytes": 3435307
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/zohar-son-of-simeon-da72c0169bf9184fce41402e620ecb30.json",
+        "sha256": "694294303e0e3d654d4a099e064b2426777c0494c22c76c2e016473143ced2ce",
+        "bytes": 3252
+      }
     },
     "shaul": {
       "id": "2864403ab0009579baae53fb00d44a26",
@@ -12404,7 +12422,7 @@
       "dispatch": "d8f2fb946455e613b88a15ca944ccd4a",
       "worker": "foreground",
       "session": "foreground-b-76874c31dad9fb105c10660c",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T13:11:49+00:00",
       "assigned_from": "8f16d3e1b39018a5ddd52909e05d0dea0c589c7a",
       "execution_kind": "independent-portrait-batch",
@@ -12423,7 +12441,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "2ba11ac6bcc95105e74936e218bfa9aca4c04720f67e851db7c5b26e01e63c91"
+      "profile_record_sha256": "2ba11ac6bcc95105e74936e218bfa9aca4c04720f67e851db7c5b26e01e63c91",
+      "dispatch_head": "41c06a644fcfebf94b8f8ca26fbec9e86b71ba3b",
+      "saved_at": "2026-12-15T13:13:52+00:00",
+      "original": {
+        "path": "production/portraits/originals/shaul.png",
+        "sha256": "844a74948826b28073a00bac63c589bc77d5dbbb772154f0f555cd46fc3c12bc",
+        "bytes": 3295911
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/shaul-c3666f97d184c913bd3ddbd981c16d4f.json",
+        "sha256": "6ba4af9c167a818fb7aa1f329fe49ef16cd246abdcd942de008dc0bdf547558b",
+        "bytes": 3120
+      }
     },
     "shaul-mother": {
       "id": "10a0433b9a21f335bcb01d950c666d57",
@@ -12431,7 +12467,7 @@
       "dispatch": "a70cb0dc7afa43504083d4c01bfb4a99",
       "worker": "foreground",
       "session": "foreground-c-c1842700a5c44ae483bbf00547b7fa38",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T13:11:49+00:00",
       "assigned_from": "8f16d3e1b39018a5ddd52909e05d0dea0c589c7a",
       "execution_kind": "independent-portrait-batch",
@@ -12450,7 +12486,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "ad17af530e7dfa16c285ce0019870abecea357ee7a2684e01c84e9e37b7714cf"
+      "profile_record_sha256": "ad17af530e7dfa16c285ce0019870abecea357ee7a2684e01c84e9e37b7714cf",
+      "dispatch_head": "41c06a644fcfebf94b8f8ca26fbec9e86b71ba3b",
+      "saved_at": "2026-12-15T13:13:52+00:00",
+      "original": {
+        "path": "production/portraits/originals/shaul-mother.png",
+        "sha256": "04385e0c7d4e59e63d0a89b8e283d21c24c840836d772072cce4249321a4baa1",
+        "bytes": 3463934
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/shaul-mother-4a53a134f7e90385c4f2f1608b5c296b.json",
+        "sha256": "ef1b01e0ac56b51c8a7f059496acf5e137112be0fb17fa97df040a683648180c",
+        "bytes": 3123
+      }
     }
   },
   "retired_zero_call_assignments": {

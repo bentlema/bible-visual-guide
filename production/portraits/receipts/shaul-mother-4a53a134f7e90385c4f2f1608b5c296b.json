@@ -1,0 +1,49 @@
+{
+  "person_id": "shaul-mother",
+  "id": "10a0433b9a21f335bcb01d950c666d57",
+  "attempt": "4a53a134f7e90385c4f2f1608b5c296b",
+  "dispatch": "a70cb0dc7afa43504083d4c01bfb4a99",
+  "worker": "foreground",
+  "session": "foreground-c-c1842700a5c44ae483bbf00547b7fa38",
+  "state": "saved",
+  "authorized_at": "2026-12-15T13:11:49+00:00",
+  "assigned_from": "8f16d3e1b39018a5ddd52909e05d0dea0c589c7a",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-jamin-merari-3/admission.json",
+    "sha256": "ac1abbb7552b84c91d0ce73cacf736516816cf001342813bd741f9787fd0d5d1",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/shaul-mother-v1.txt",
+    "bytes": 1220,
+    "sha256": "57a9d6504eedfac53a3d2297ab2f057511116576def9086972b9935e25b53587"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "ad17af530e7dfa16c285ce0019870abecea357ee7a2684e01c84e9e37b7714cf",
+  "dispatch_head": "41c06a644fcfebf94b8f8ca26fbec9e86b71ba3b",
+  "saved_at": "2026-12-15T13:13:52+00:00",
+  "original": {
+    "path": "production/portraits/originals/shaul-mother.png",
+    "sha256": "04385e0c7d4e59e63d0a89b8e283d21c24c840836d772072cce4249321a4baa1",
+    "bytes": 3463934
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Shaul's mother. Identity in Genesis 46:10: Canaanitish mother of Shaul. Physical details below are proposed artistic choices unless the passage states them. Mother recorded solely through Shaul. Adult parental study, with no exact age, birthplace or occupation assigned. Face: wide midface, tapered chin. Eyes: hooded brown eyes, level brows. Nose: straight bridge, rounded tip. Hair: brown tight curls, high temples. Complexion: warm deep brown. Build: broad torso, short neck. Garment: pale woven tunic beneath a brown mantle. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/41c06a644fcfebf94b8f8ca26fbec9e86b71ba3b#dispatch-a70cb0dc7afa43504083d4c01bfb4a99",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T13:12:36.559954566Z",
+  "returned_at": "2026-12-15T13:12:57.164423344Z"
+}

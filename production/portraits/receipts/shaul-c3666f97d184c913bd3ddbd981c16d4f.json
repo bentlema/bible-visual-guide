@@ -1,0 +1,49 @@
+{
+  "person_id": "shaul",
+  "id": "2864403ab0009579baae53fb00d44a26",
+  "attempt": "c3666f97d184c913bd3ddbd981c16d4f",
+  "dispatch": "d8f2fb946455e613b88a15ca944ccd4a",
+  "worker": "foreground",
+  "session": "foreground-b-76874c31dad9fb105c10660c",
+  "state": "saved",
+  "authorized_at": "2026-12-15T13:11:49+00:00",
+  "assigned_from": "8f16d3e1b39018a5ddd52909e05d0dea0c589c7a",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-jamin-merari-2/admission.json",
+    "sha256": "faebc87152a9dbba4a58a6ed9d0745517c30ef0585d2064133953d4cf95b30ba",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/shaul-v1.txt",
+    "bytes": 1258,
+    "sha256": "4528d510f1877b1884374da469f8ccb41dfb5f4360023b04a60f925bb2f053a2"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "2ba11ac6bcc95105e74936e218bfa9aca4c04720f67e851db7c5b26e01e63c91",
+  "dispatch_head": "41c06a644fcfebf94b8f8ca26fbec9e86b71ba3b",
+  "saved_at": "2026-12-15T13:13:52+00:00",
+  "original": {
+    "path": "production/portraits/originals/shaul.png",
+    "sha256": "844a74948826b28073a00bac63c589bc77d5dbbb772154f0f555cd46fc3c12bc",
+    "bytes": 3295911
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Shaul. Identity in Genesis 46:10: Son of Simeon. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: rectangular face, low cheekbones. Eyes: close-set umber eyes, soft broken brow arch. Nose: short nose with a softly upturned tip. Hair: thick coarse black waves, even hairline. Complexion: light olive, warm undertones. Build: long-limbed, narrow frame. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/41c06a644fcfebf94b8f8ca26fbec9e86b71ba3b#dispatch-d8f2fb946455e613b88a15ca944ccd4a",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T13:12:24.911Z",
+  "returned_at": "2026-12-15T13:12:46.670Z"
+}
