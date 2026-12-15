@@ -1,0 +1,49 @@
+{
+  "person_id": "becher",
+  "id": "40e6f981d314c79bc324f59ff3d0ee77",
+  "attempt": "4c366bce9a04c75748433312ab9350e5",
+  "dispatch": "05d22027be5ce83f11eded65aa26f654",
+  "worker": "foreground",
+  "session": "50dacacb-92db-41b7-b8c1-26f69718cf53",
+  "state": "saved",
+  "authorized_at": "2026-12-15T16:10:30+00:00",
+  "assigned_from": "60f23e68f0ba6299e09e15d38851205a063e68e6",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-isui-slot1-50dacacb/admission.json",
+    "sha256": "ee358bdb028ba5155fb39684d8637c1071a7f4de65719204b157ce3c9b499b74",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/becher-v1.txt",
+    "bytes": 1349,
+    "sha256": "05ae09cbc734d184855555cef7bb609a9c0c1abacfb510fd3943db8e7243a8fd"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "9af051bb115fca22cc2664d9be268c120c792d14400171ce209f4fa6e3dcb68a",
+  "dispatch_head": "54dee1878e4002bb0a93b9db081d4d727439444b",
+  "saved_at": "2026-12-15T16:12:09+00:00",
+  "original": {
+    "path": "production/portraits/originals/becher.png",
+    "sha256": "49a1c1ae9d0d0fd8bf691a5d31bbad157d3faee7d4110918cb26579fff4d4be0",
+    "bytes": 3641851
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Becher. Identity in Genesis 46:21: Son of Benjamin. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: Long face with lean cheeks, high jaw angles and a firm chin. Eyes: Wide-set eyes, pale brown irises and short brows with a high outer arch. Nose: Short broad bridge, slightly lifted tip with flared wings. Hair: Small dark curls clustered along a low rounded brow line. Complexion: light olive, warm undertones. Build: slight frame, straight shoulders. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a short upper lip with a pronounced central bow. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/54dee1878e4002bb0a93b9db081d4d727439444b#dispatch-05d22027be5ce83f11eded65aa26f654",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T16:11:07.245Z",
+  "returned_at": "2026-12-15T16:11:27.156Z"
+}
