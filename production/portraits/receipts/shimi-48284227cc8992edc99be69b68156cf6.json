@@ -1,0 +1,49 @@
+{
+  "person_id": "shimi",
+  "id": "9154024eb3f03781f9db8671683acf0c",
+  "attempt": "48284227cc8992edc99be69b68156cf6",
+  "dispatch": "c89cfcae3196c2a9e7696ddc1206a764",
+  "worker": "foreground",
+  "session": "artist-two-4a3d69674f64ddec2b83a42d",
+  "state": "saved",
+  "authorized_at": "2026-12-15T22:09:19+00:00",
+  "assigned_from": "ee04f2d3a4e97039b3cd0e5d3447635bc05c86be",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-shimi-08afe89a/admission.json",
+    "sha256": "e0cace0d5304256aa4adafb7be21718aa981d5ef5c464026361b88ad1a4cb228",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/shimi-v1.txt",
+    "bytes": 1128,
+    "sha256": "76c95db399d3941814519137273624052da7dc936f162b09aaa69fa139b6f7ff"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "21b7a1f12b1c32662e4635b085c2420d3295579d9f57b2801637cd22ff39398a",
+  "dispatch_head": "91356441b4ff00b8189a3fd084ee257e6a2243e9",
+  "saved_at": "2026-12-15T22:11:38+00:00",
+  "original": {
+    "path": "production/portraits/originals/shimi.png",
+    "sha256": "789447a6b54837446ab5cf8edbc60165252727d9aeeb3d7ed00e681cbfdbf6be",
+    "bytes": 3530217
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Shimi. Identity in Exodus 6:17: Son of Gershon; brother of Libni. Physical details below are proposed artistic choices unless the passage states them. Face: Shared cheekbone height with Libni but broader jaw, rounder eyes and a concave nose bridge. Eyes: dark chestnut. Complexion: golden brown with olive undertones. Hair: dark chestnut waves with a central part. Apparent stage and build: Adult with broader shoulders than Libni. Clothing: Weathered flax cloth with russet edging. Facial hair: short full beard following the jawline. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/91356441b4ff00b8189a3fd084ee257e6a2243e9#dispatch-c89cfcae3196c2a9e7696ddc1206a764",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T22:10:17Z",
+  "returned_at": "2026-12-15T22:10:36Z"
+}
