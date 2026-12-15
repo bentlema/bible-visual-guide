@@ -1,0 +1,49 @@
+{
+  "person_id": "rosh",
+  "id": "0937c0fc74d8f94056ae1aa3b7181888",
+  "attempt": "9e2d40e54340498c8a08abf8c68a593f",
+  "dispatch": "2cf30b97fbb2a934c491c404baa584ef",
+  "worker": "foreground",
+  "session": "rosh-slot-ok3l4qk3",
+  "state": "saved",
+  "authorized_at": "2026-12-15T17:06:29+00:00",
+  "assigned_from": "678c7ce6f9737bc63a2cc67c8c9414512b06b23b",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-rosh-guni-ok3l4qk3/admission.json",
+    "sha256": "57cd4202eb3ea0f4a4255541bef1a73b44302306fce7a6a54b3af4cf2da8e1b6",
+    "bytes": 442
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/rosh-v1.txt",
+    "bytes": 1221,
+    "sha256": "b55f636c8e7cea6edc8dd91d7d1c22e89f2e0425c79b1f7090f2c78f27b871ac"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "57267ba395ba09c226ce5fea62083c1f8bbd34c6b4dc3d9a9e1fd99144091fdd",
+  "dispatch_head": "c60e04ee1a5f5e42ba56caa8dc4c5c1d9e152881",
+  "saved_at": "2026-12-15T17:09:43+00:00",
+  "original": {
+    "path": "production/portraits/originals/rosh.png",
+    "sha256": "691d1565ca141a316bedd69f0a200d5b6f4b09e1d41bc0888e249c75b11f6919",
+    "bytes": 3498638
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Rosh. Identity in Genesis 46:21: Son of Benjamin. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: high forehead, long straight jaw. Eyes: hooded brown eyes, level brows. Nose: gently convex bridge, narrow tip. Hair: dark loose waves, low hairline. Complexion: deep brown with red undertones. Build: medium build, long neck. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a short upper lip with a pronounced central bow. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/c60e04ee1a5f5e42ba56caa8dc4c5c1d9e152881#dispatch-2cf30b97fbb2a934c491c404baa584ef",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T17:08:31Z",
+  "returned_at": "2026-12-15T17:08:53Z"
+}

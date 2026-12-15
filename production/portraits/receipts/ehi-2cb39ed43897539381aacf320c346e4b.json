@@ -1,0 +1,49 @@
+{
+  "person_id": "ehi",
+  "id": "4029408ad5a1b69dc8ed132aab3b9e7e",
+  "attempt": "2cb39ed43897539381aacf320c346e4b",
+  "dispatch": "b6bf547c011906cf9a9c25545de90917",
+  "worker": "foreground",
+  "session": "e7e22b5246c42476fdc9058dc1eba48b",
+  "state": "saved",
+  "authorized_at": "2026-12-15T17:06:29+00:00",
+  "assigned_from": "678c7ce6f9737bc63a2cc67c8c9414512b06b23b",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-ehi-e7e22b/admission.json",
+    "sha256": "3fc61c6e7594fc6743a2f07cbb6be6c6d6a9efbf692d4dede88865f4730c268c",
+    "bytes": 426
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/ehi-v1.txt",
+    "bytes": 1230,
+    "sha256": "8e31f5361bc7bf3b9ef8fdc3b6202a65667e8155edfa488d954f08c03c14b0fc"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "c5d6b71804bf6f7abc8d1afea7aff2ab380ec173048df166444e06381eaba99e",
+  "dispatch_head": "c60e04ee1a5f5e42ba56caa8dc4c5c1d9e152881",
+  "saved_at": "2026-12-15T17:09:43+00:00",
+  "original": {
+    "path": "production/portraits/originals/ehi.png",
+    "sha256": "aabd59a1b8647949a6dbf9ccacb74caa3b2d8c08a708d2176b1e7c5de101446f",
+    "bytes": 3351840
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Ehi. Identity in Genesis 46:21: Son of Benjamin. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad square jaw, narrow temples. Eyes: wide brown eyes, heavy inner brows. Nose: straight bridge, rounded tip. Hair: deep brown straight hair, angled hairline. Complexion: umber with a neutral undertone. Build: sturdy frame, thick neck. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a short upper lip with a pronounced central bow. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/c60e04ee1a5f5e42ba56caa8dc4c5c1d9e152881#dispatch-b6bf547c011906cf9a9c25545de90917",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T17:08:30Z",
+  "returned_at": "2026-12-15T17:08:47Z"
+}
