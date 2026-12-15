@@ -6,19 +6,19 @@
 
 ## Current foreground production
 
-Three foreground workers saved 9 first portraits from 9 published dispatches without interruption. Each original was checkpointed under its own recovery reference before publication on main. The ledger now contains 216 saved attempts.
+Three workers saved 9 originals from 9 dispatches. 9 new v1 likenesses await Mark’s review. [Full-size keys and comparison](../production/portraits/keys/20261214-bilhan-husham/README.md) · [Originals, receipts and recovery references](../production/portraits/keys/20261214-bilhan-husham/receipt.json).
 
-All five completed packets now have exact recorded approval.
-
-| People | Published charge | Saved originals and receipts |
+| People | Charge | Originals and receipts |
 | --- | --- | --- |
-| Manahath, Ebal, Shepho | [7c8b1f8](https://github.com/bentlema/bible-visual-guide/commit/7c8b1f8a4039fabfbc449d98fdd4e942256053cf) | [daddc9f](https://github.com/bentlema/bible-visual-guide/commit/daddc9f7c835a174c9e682a34c5ce634c394891d) |
-| Onam, Ajah, Hemdan | [cfb50da](https://github.com/bentlema/bible-visual-guide/commit/cfb50da1e96a63db0117cef9ac8bd52b7789beab) | [f29cb57](https://github.com/bentlema/bible-visual-guide/commit/f29cb57707699def469021ec914405b7e076af06) |
-| Eshban, Ithran, Cheran | [a453441](https://github.com/bentlema/bible-visual-guide/commit/a4534417117d4c1a7b97075be4d43b377d1b7012) | [10f4749](https://github.com/bentlema/bible-visual-guide/commit/10f4749372eab70f7c64b3771fc6a443d0735e24) |
+| Bilhan, Zaavan, Akan | [54c4ac51](https://github.com/bentlema/bible-visual-guide/commit/54c4ac511c959de2675f3890989e48613f36a802) | [82e555c7](https://github.com/bentlema/bible-visual-guide/commit/82e555c7d2614768c90da9be8a55528709ab0fb3) |
+| Uz, Aran, Bela | [36f6a46d](https://github.com/bentlema/bible-visual-guide/commit/36f6a46d4357c58cbf2e708369dc1ddda9fdc895) | [9be79f1d](https://github.com/bentlema/bible-visual-guide/commit/9be79f1d53dafc703c8920f70c1b0964a3dc9c73) |
+| Beor, Jobab, Husham | [2d6ffec8](https://github.com/bentlema/bible-visual-guide/commit/2d6ffec8f2d992ab1b48b38fa8e199b9a63d8d5f) | [f436d2a8](https://github.com/bentlema/bible-visual-guide/commit/f436d2a80c6dfbeacb99b8496fd3871193d5d66a) |
 
-At December 14 at 22:13 MST, the full-checkout throughput script verified **178 versions across 178 people in 24 hours**, 54 in six hours, 9 in one hour and 169 since Boise midnight. The 24-hour count is 78 above 100 and 122 below 300.
+The first command-line approval push required credentials. The Coordinator published through the connected GitHub account and verified expected parents and exact trees. Each image call returned once. Numerical provider capacity was unknown. No new isolated charges.
 
-The roster was admitted from [8f505ebe](https://github.com/bentlema/bible-visual-guide/commit/8f505ebe7985ce7af35ff116b0446283d55e7594). At takeover, occurrence `e18350ca-f3d8-832c-a8f3-ae3397c93da0` was in progress. Preceding completed occurrence `092590b1-dbb8-8321-8d92-eb4ab7ef9790` matched its result and nine Seir–Alvan receipts. The hourly schedule is active.
+At December 14 at 23:10 MST the throughput script verified 185 versions across 185 people in 24 hours, 54 in six hours, 12 in one hour and 178 since Boise midnight. The rolling day was 85 above 100 and 115 below 300.
+
+Current occurrence 6ace98c3-12e4-8323-9f1f-aae47319457e. Prior completed occurrence e18350ca-f3d8-832c-a8f3-ae3397c93da0 matched nine Manahath–Cheran receipts at [22943eb9](https://github.com/bentlema/bible-visual-guide/commit/22943eb9353e929c2fd4891f30ac1f94783c7270). The hourly Coordinator is enabled.
 
 ## Earlier worker trials
 
@@ -31,7 +31,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates at this save are **bilhan, zaavan, akan, uz-son-of-dishan, aran, bela-king-of-edom, beor-father-of-bela, jobab-king-of-edom, husham**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates are **hadad-son-of-bedad, bedad, samlah, saul-of-rehoboth, baalhanan, achbor-father-of-baalhanan, hadar-king-of-edom, mehetabel, matred**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
