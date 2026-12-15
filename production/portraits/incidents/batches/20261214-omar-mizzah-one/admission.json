@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-omar-mizzah-one/source.json",
+    "sha256": "700a16c44a0daa34fb3da863bcad40216bd89bdb138dfb6cbd8953bf088e9722",
+    "bytes": 4236
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-omar-mizzah-one/review.json",
+    "sha256": "cf9e1847a5f38e717eef9ea15bd4ead7f7292ea122b7d33c42f5ecb01d9e9e0a",
+    "bytes": 686
+  }
+}
