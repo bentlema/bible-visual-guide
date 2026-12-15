@@ -1,0 +1,49 @@
+{
+  "person_id": "baalhanan",
+  "id": "1902fe6e20ebf5c953314834ad4b31a6",
+  "attempt": "c5f8a59e2ee7d5b19fecc437358ad9d2",
+  "dispatch": "688d7c39f9845c864c0d24fb595082e2",
+  "worker": "foreground",
+  "session": "slot2-3e7630a49675450bbbb387c7d7ae6074",
+  "state": "saved",
+  "authorized_at": "2026-12-15T08:07:42+00:00",
+  "assigned_from": "b152831f915dc678d4ea20b60473aa6ce4146eb3",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-hadad-matred-second/admission.json",
+    "sha256": "07ac3cc32334d272a7f779bc2e1557d357d362140438ec36209ce14292fec350",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/baalhanan-v1.txt",
+    "bytes": 1217,
+    "sha256": "dcbebd7be89a5a5ea88606b39dd3e80029fbb60f531fb88ea7e2caf4e52d783e"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "98d2dc5fa53b42aaf6a6c2ed80420c8fdf6085e9ae823e2a8cc4dc5ddbc7cdea",
+  "dispatch_head": "2de88375d1b0997f97ea806798778436a726577b",
+  "saved_at": "2026-12-15T08:09:25+00:00",
+  "original": {
+    "path": "production/portraits/originals/baalhanan.png",
+    "sha256": "89ce2ad7d903b5010ce67d586a7fd379fad25680a9056ca7ecfa2d2a589921a1",
+    "bytes": 3550918
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Baalhanan. Identity in Genesis 36:38: King of Edom, son of Achbor. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: high forehead, long straight jaw. Eyes: wide brown eyes, heavy inner brows. Nose: angular bridge, broad rounded base. Hair: black close curls, high forehead. Complexion: sun-browned tan. Build: compact torso, broad shoulders. Garment: warm ochre outer wrap over plain cloth. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2de88375d1b0997f97ea806798778436a726577b",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T08:08:22Z",
+  "returned_at": "2026-12-15T08:08:45Z"
+}

@@ -10352,7 +10352,7 @@
       "dispatch": "f1922cee6c420128ecdd0c6fb28adff8",
       "worker": "foreground",
       "session": "2cf9ecc4-5e4d-4216-ba57-c8462cf9d438",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T08:07:42+00:00",
       "assigned_from": "b152831f915dc678d4ea20b60473aa6ce4146eb3",
       "execution_kind": "independent-portrait-batch",
@@ -10371,7 +10371,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "7dd3e89e7e4ecae61bbfe294e06cb21b3624a5ed72535d11c7269618cbf07fdd"
+      "profile_record_sha256": "7dd3e89e7e4ecae61bbfe294e06cb21b3624a5ed72535d11c7269618cbf07fdd",
+      "dispatch_head": "2de88375d1b0997f97ea806798778436a726577b",
+      "saved_at": "2026-12-15T08:09:25+00:00",
+      "original": {
+        "path": "production/portraits/originals/saul-of-rehoboth.png",
+        "sha256": "443facf099949b2d09e2f47ecb9f4f0104ebf56f95d64dff277b8c634b0fd5c4",
+        "bytes": 3386271
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/saul-of-rehoboth-29b2aee9728eaff4b808fc603456d437.json",
+        "sha256": "cd909f0e3a40c97db86782af97f96616e4b6bc0b83f3aab5a11ec6842ab36930",
+        "bytes": 3079
+      }
     },
     "baalhanan": {
       "id": "1902fe6e20ebf5c953314834ad4b31a6",
@@ -10379,7 +10397,7 @@
       "dispatch": "688d7c39f9845c864c0d24fb595082e2",
       "worker": "foreground",
       "session": "slot2-3e7630a49675450bbbb387c7d7ae6074",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T08:07:42+00:00",
       "assigned_from": "b152831f915dc678d4ea20b60473aa6ce4146eb3",
       "execution_kind": "independent-portrait-batch",
@@ -10398,7 +10416,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "98d2dc5fa53b42aaf6a6c2ed80420c8fdf6085e9ae823e2a8cc4dc5ddbc7cdea"
+      "profile_record_sha256": "98d2dc5fa53b42aaf6a6c2ed80420c8fdf6085e9ae823e2a8cc4dc5ddbc7cdea",
+      "dispatch_head": "2de88375d1b0997f97ea806798778436a726577b",
+      "saved_at": "2026-12-15T08:09:25+00:00",
+      "original": {
+        "path": "production/portraits/originals/baalhanan.png",
+        "sha256": "89ce2ad7d903b5010ce67d586a7fd379fad25680a9056ca7ecfa2d2a589921a1",
+        "bytes": 3550918
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/baalhanan-c5f8a59e2ee7d5b19fecc437358ad9d2.json",
+        "sha256": "ac84e4167fe1268c61805e06cee8b9a4d3ffeb17d75b68109532f788a008f25e",
+        "bytes": 3047
+      }
     },
     "achbor-father-of-baalhanan": {
       "id": "205d74ee8181c50dbf947e859a5de555",
@@ -10406,7 +10442,7 @@
       "dispatch": "0d8c0f5f01d9ea735f409db00b4ec5f3",
       "worker": "foreground",
       "session": "third-031a6f0b037c4bfd85b0a9db9d5ba83e",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T08:07:42+00:00",
       "assigned_from": "b152831f915dc678d4ea20b60473aa6ce4146eb3",
       "execution_kind": "independent-portrait-batch",
@@ -10425,7 +10461,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "1d2c4c0c759781ed8e0dfff97d29027db328e9bff40ea22beb202c1b167f0593"
+      "profile_record_sha256": "1d2c4c0c759781ed8e0dfff97d29027db328e9bff40ea22beb202c1b167f0593",
+      "dispatch_head": "2de88375d1b0997f97ea806798778436a726577b",
+      "saved_at": "2026-12-15T08:09:25+00:00",
+      "original": {
+        "path": "production/portraits/originals/achbor-father-of-baalhanan.png",
+        "sha256": "44ab3977c20842adc78f5cd4449fc5627003c7015971a5b3464165cdbc4a1242",
+        "bytes": 3540372
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/achbor-father-of-baalhanan-4e6c31acb4a39454f0cec5eee92dea93.json",
+        "sha256": "7ddf3df6718a761653c7b44191d88d41bcf2133701335a97d53b338b08459688",
+        "bytes": 3153
+      }
     }
   },
   "retired_zero_call_assignments": {
