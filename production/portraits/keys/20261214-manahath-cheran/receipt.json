@@ -1,0 +1,257 @@
+{
+  "source_commit": "10f4749372eab70f7c64b3771fc6a443d0735e24",
+  "members": [
+    {
+      "person_id": "manahath",
+      "reference": "Genesis 36:23",
+      "original": {
+        "path": "production/portraits/originals/manahath.png",
+        "sha256": "5916c0b5efdca5154bb785885c181c6db97ab3ade6d5c02f99df4d150d7c77f2",
+        "bytes": 3733066
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/manahath-3e305f6265f4b49baa410cb685bdf7c0.json",
+        "sha256": "bd710c84a040d7a76cf2d3b93f5b367ce2d1e510ad83e7223bca241ea29765c7",
+        "bytes": 3077
+      },
+      "key": "manahath-key.jpg",
+      "key_sha256": "54678592efb91bf675d88546f176e234b73bd59209af236bbee5e0d827074b0a",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-731b511c00983f498b6f67610eb961ed",
+      "recovery_commit": "b5f9418b5f27edac29808505a1b172764d068f74",
+      "recovery_blob": "0ea5828be833ed180ed85763b99dc9a46eae1781"
+    },
+    {
+      "person_id": "ebal",
+      "reference": "Genesis 36:23",
+      "original": {
+        "path": "production/portraits/originals/ebal.png",
+        "sha256": "383ed6afe5f1c9b45a8bd965964f0e24ef598c67289c2290678dfd430c0af2f7",
+        "bytes": 3308746
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ebal-c9f6822320a3f2d91001a23a7661a47f.json",
+        "sha256": "12c355532edf4b469ef82a8377eb9108caba1345e68428aef5f88fef3882e47c",
+        "bytes": 3079
+      },
+      "key": "ebal-key.jpg",
+      "key_sha256": "422eef5a542f9a16966360112afd3de788957f583b138880a6a5e315dba87019",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-2e8b355612ae514c92d22b3dc9442a74",
+      "recovery_commit": "8d2d3d5e87c62e0bf7f57b0a91ce348f96b62806",
+      "recovery_blob": "eac8d1dc97547c78850725841e0fd7bdd85d546c"
+    },
+    {
+      "person_id": "shepho",
+      "reference": "Genesis 36:23",
+      "original": {
+        "path": "production/portraits/originals/shepho.png",
+        "sha256": "62eb2d6c4ee57d29624d5808bcfaa822861fc3a9f45a92bc32b2a60e1b0f8a1a",
+        "bytes": 3577844
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/shepho-beb4db78a2b807938bb4e91362635f1d.json",
+        "sha256": "fc09c8370b9f670ef928b96527981cecfe202d1e14a10acffe4237a17b5665ac",
+        "bytes": 3083
+      },
+      "key": "shepho-key.jpg",
+      "key_sha256": "a5ee57cc71fee08bad2e79ae22c0c520ba8f9cc9e0cd7eed2f962641365cd442",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-434b946a2450012463d304a831db0dae",
+      "recovery_commit": "7c5640fef0cd484ab2face11e44f392e5aaa4138",
+      "recovery_blob": "95322c524bac5b549f48575de5d9fd72bdc84068"
+    },
+    {
+      "person_id": "onam",
+      "reference": "Genesis 36:23",
+      "original": {
+        "path": "production/portraits/originals/onam.png",
+        "sha256": "7f7f77bba12e48ea933d53cb9775cdf6ba5e6e7417169a991b2a3c900f7098e8",
+        "bytes": 3364921
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/onam-7ab06f4162a84ddfa55e1f5d3d8e217f.json",
+        "sha256": "9fa811947271565a2034e3eb7ba211a7ce3f276983126d80523dd99645858860",
+        "bytes": 3073
+      },
+      "key": "onam-key.jpg",
+      "key_sha256": "b02c42584d5a4475ce8fae8410c4bbd78cf43bb855a88cc6fb5bfe3f6278decd",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-c3a467b8057f9f38c43f978655679785",
+      "recovery_commit": "ddafa7870d967a75abde4c95cd20614288e6154d",
+      "recovery_blob": "a583d8901884b02b2ac916d9888e54e1328bb050"
+    },
+    {
+      "person_id": "ajah",
+      "reference": "Genesis 36:24",
+      "original": {
+        "path": "production/portraits/originals/ajah.png",
+        "sha256": "5febbb10bf89ceded7d618a6a99111bf73f382de79ea3cfd6bf002dc869f9f7e",
+        "bytes": 3539148
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ajah-a61b9af701453c0589db44b7077ceb23.json",
+        "sha256": "c84fcd433f5a57247b1fe63f40a40a8d0ef65e7196268cd431afbb9fd93765d8",
+        "bytes": 3064
+      },
+      "key": "ajah-key.jpg",
+      "key_sha256": "56f6e121cacc6eda651fb4e7ef13c4d341fbf2ae5809e9ab354f0fbda5096d14",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-3178cd88ae239d528def0b74f2b0eb3c",
+      "recovery_commit": "d794b92d2f4b7045859a7a857a28a145530fd576",
+      "recovery_blob": "09186130b476d4c8335ef2f695447ae6a66ef94d"
+    },
+    {
+      "person_id": "hemdan",
+      "reference": "Genesis 36:26",
+      "original": {
+        "path": "production/portraits/originals/hemdan.png",
+        "sha256": "d5297e04c7a6c960495b604c9dd14c1ab4b3d5533d80e217ead2f56018d41531",
+        "bytes": 3478779
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hemdan-c96791e77783e94f1d7dec17f43d4938.json",
+        "sha256": "faf6cbff6c2c39bf543c4f9a938d48b2338948751f4062eab4a2fc47712f2926",
+        "bytes": 3113
+      },
+      "key": "hemdan-key.jpg",
+      "key_sha256": "f823d8d9afa3edc398e1cf90fc23b152491526ca4fed3bb1c3c0b8a36d5f48aa",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-6864b388135043e2380c39d05285ad98",
+      "recovery_commit": "3b414cfdb1e97aa1d1b3cff812762d088b1ca309",
+      "recovery_blob": "8da271534ba78872bc7b5fca56eefd7940397386"
+    },
+    {
+      "person_id": "eshban",
+      "reference": "Genesis 36:26",
+      "original": {
+        "path": "production/portraits/originals/eshban.png",
+        "sha256": "b3deb236d92fba3aa1c08f4f13fe7f93fc40a03be55e6e19e91d541c9de79cb2",
+        "bytes": 3377149
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/eshban-916fe5e0cba6bc0feda4582107f3ca95.json",
+        "sha256": "3137bc4d10ba016cb46610b4f5666c1f4cff7f53f68b34a8b43dbe4b400f37a5",
+        "bytes": 3158
+      },
+      "key": "eshban-key.jpg",
+      "key_sha256": "10156808cd4a2a570c4e5ab3082c4adbb13bc2e8092144b39ba095e937abdd75",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-44b7b3c2cb7e2c79a7bfc9aed0c340a2",
+      "recovery_commit": "13207fc4e3ca076053180cfafae8e10bda831fea",
+      "recovery_blob": "34f5da9ffe05fdb2029cf3ed8a58b99fcd7208f6"
+    },
+    {
+      "person_id": "ithran",
+      "reference": "Genesis 36:26",
+      "original": {
+        "path": "production/portraits/originals/ithran.png",
+        "sha256": "0b87bc16b4a49292e147039c9092a8a56ef09dd0589dae3a3c813916bc60275a",
+        "bytes": 3391228
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ithran-669dcccd0a4d6395cebe1df6d9d750cd.json",
+        "sha256": "8d6a3943aebd3ba0a6d8fd91e6b6cda6371daba10522737582c9f420c6f8d878",
+        "bytes": 3136
+      },
+      "key": "ithran-key.jpg",
+      "key_sha256": "b7d0389342cc9694a89dc2115d25231d7b14a6ec8d576c22b44b2d28f82a3e6e",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-965843e110740806bcf33e6edc4b3ba0",
+      "recovery_commit": "9fbd44fbe14aeecb34aaea4d5c43ee2800caad54",
+      "recovery_blob": "5bb5b4d77cc2cc5a45394ec507834d74698e839f"
+    },
+    {
+      "person_id": "cheran",
+      "reference": "Genesis 36:26",
+      "original": {
+        "path": "production/portraits/originals/cheran.png",
+        "sha256": "81007617ab6d4e8184e36074979e91980f15fc042b212579222047031f54f43d",
+        "bytes": 3396947
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/cheran-56a56224cadbbe8099e3c34e60532d6d.json",
+        "sha256": "e5281cb48620901442f4f0e7c4203f45ce4ab3b61377e2530d1def6318131448",
+        "bytes": 3112
+      },
+      "key": "cheran-key.jpg",
+      "key_sha256": "1eb94bcea6bd8166427f4bee675f186ea13b72cedb8d6d77502cc196f621d39a",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-c302adac2fb0a507d9d09fa037b743ed",
+      "recovery_commit": "93282e754f52205bd4e0d5cc5bc66b5e328e83c6",
+      "recovery_blob": "5eb3d313e8631e24c4310c7af824dff7b25b56db"
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      3294,
+      4704
+    ],
+    "sha256": "dc94908a484a35c10e73828bd3cdf91bbb1d2302a16195b2b0c67bc46df63bea",
+    "bytes": 5049652
+  }
+}
