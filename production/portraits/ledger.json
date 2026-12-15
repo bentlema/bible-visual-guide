@@ -10210,6 +10210,87 @@
         "sha256": "37b3a36cfb707493d87bbb5de0a3a2ad8d197064b172c4fa0b69aaa5d5d86d6c",
         "bytes": 3076
       }
+    },
+    "hadad-son-of-bedad": {
+      "id": "f0b165f5f9dbcecf86f20e5f3bd0ae8e",
+      "attempt": "b02507ffad93df8355fbeb62b3538a14",
+      "dispatch": "e9f24bf733cf1ec17810e8e3a0d502e3",
+      "worker": "foreground",
+      "session": "2cf9ecc4-5e4d-4216-ba57-c8462cf9d438",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T08:04:10+00:00",
+      "assigned_from": "5ef9df7cc6a08928b9420541f64634f9cff2a0d7",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hadad-matred-first/admission.json",
+        "sha256": "c256fcb6a922a8b609c8ebad931076cbc2697c683bfd581d1021efe13bd2bd51",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hadad-son-of-bedad-v1.txt",
+        "bytes": 1218,
+        "sha256": "d7b2d84a66ff7f1593e6e94e558bd4c09ec5951ca604483f25cb56373dc1ae9a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "b7aa5cbf0abb859c18f0f92b9ce6c9bca70b3461c7e99e78534c91ec4d2f0aa5"
+    },
+    "bedad": {
+      "id": "50ece11a7a9969f07d10b8fb666d0e14",
+      "attempt": "1a93cbd8f897914c70ce3df02547bee1",
+      "dispatch": "1f80ca24f7a6f990fb52fbfd5f63f3e0",
+      "worker": "foreground",
+      "session": "slot2-3e7630a49675450bbbb387c7d7ae6074",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T08:04:10+00:00",
+      "assigned_from": "5ef9df7cc6a08928b9420541f64634f9cff2a0d7",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hadad-matred-second/admission.json",
+        "sha256": "07ac3cc32334d272a7f779bc2e1557d357d362140438ec36209ce14292fec350",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/bedad-v1.txt",
+        "bytes": 1220,
+        "sha256": "d8282483ca2564ac46e7c6f4d123a9be0ed0a1f3802a2262323444ff06d66dc8"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "67bc59eda03e2d1aefb746132c10f492931742855b813b35d95b0fea1303ee40"
+    },
+    "samlah": {
+      "id": "6949151e512fa5732c41afe970b3eed2",
+      "attempt": "6cb2911e34f73e5059c6ee71880d44e4",
+      "dispatch": "3fb5abffcacb3d70e70b617e064965a7",
+      "worker": "foreground",
+      "session": "third-031a6f0b037c4bfd85b0a9db9d5ba83e",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T08:04:10+00:00",
+      "assigned_from": "5ef9df7cc6a08928b9420541f64634f9cff2a0d7",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hadad-matred-third/admission.json",
+        "sha256": "19563650bae99d4409ce91b2765d7d0ad69fc59abd1c0440181618d25d711c65",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/samlah-v1.txt",
+        "bytes": 1236,
+        "sha256": "fe4341427f56a404a629773d53f0d8813bae32c0aa5b9f31380fbcc08ad0bb48"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "778dbd43cadd35dc26e0db83b3c9017ce930171f9770cea70ff1a16879e98d8d"
     }
   },
   "retired_zero_call_assignments": {
