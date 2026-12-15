@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-libni-0661cf79/source.json",
+    "sha256": "d7cb3381613a7504a1b7ff8643ebc43dcb55dca3a6141bcf0d9c57e514cf7c45",
+    "bytes": 4329
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-libni-0661cf79/review.json",
+    "sha256": "484cdadf8b6f0435d5198090f6e65125251ac22043f375d8327c5aa365ac8260",
+    "bytes": 662
+  }
+}

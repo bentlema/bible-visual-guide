@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/reviewer",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-libni-0661cf79/source.json",
+    "sha256": "d7cb3381613a7504a1b7ff8643ebc43dcb55dca3a6141bcf0d9c57e514cf7c45",
+    "bytes": 4329
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-libni-0661cf79/review.json",
+  "findings": "Verified first nine unused manifest identities, disjoint worker sessions and staging, exact source, ledger, profile, prompt and implementation fingerprints, and scheduled holds."
+}

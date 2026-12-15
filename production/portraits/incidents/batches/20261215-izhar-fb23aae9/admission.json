@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-izhar-fb23aae9/source.json",
+    "sha256": "579ac0d04198ee79557e147f0b465ddd22746dba65285643925c6601bbf302ea",
+    "bytes": 4318
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-izhar-fb23aae9/review.json",
+    "sha256": "31fde3dacccefb7b4c181795752552378e3cedbab6f94f3cafbeac5020472cb8",
+    "bytes": 662
+  }
+}
