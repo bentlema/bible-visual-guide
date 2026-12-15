@@ -9812,7 +9812,7 @@
       "dispatch": "17d076499c64291fd518311d94658988",
       "worker": "foreground",
       "session": "bilhan-one-mfmA0BAC",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T06:03:55+00:00",
       "assigned_from": "d5aed8124a02245738e888a4875d5898d40f1735",
       "execution_kind": "independent-portrait-batch",
@@ -9831,7 +9831,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "dee6d36f4af4faa81fe0fc3bfabe7577f8fdb73cca39993708d23065e9a5e78a"
+      "profile_record_sha256": "dee6d36f4af4faa81fe0fc3bfabe7577f8fdb73cca39993708d23065e9a5e78a",
+      "dispatch_head": "54c4ac511c959de2675f3890989e48613f36a802",
+      "saved_at": "2026-12-15T06:05:49+00:00",
+      "original": {
+        "path": "production/portraits/originals/bilhan.png",
+        "sha256": "1c7ccb89c5228ea0e3f6ca0d144d30dcc104df13616921a6f05dbe9fa0ccc3d3",
+        "bytes": 3315837
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/bilhan-da553dc82a4945f178388ee596a070c1.json",
+        "sha256": "31cf4bb93acb85c6010c669a95f48d60b1b0410a98e57d31d87f64412f33f505",
+        "bytes": 3105
+      }
     },
     "zaavan": {
       "id": "b6b188ca6a2a082a0bb90d0bec021cbe",
@@ -9839,7 +9857,7 @@
       "dispatch": "3725afdfcb55af931abfd3d4fa12a5a8",
       "worker": "foreground",
       "session": "zaavan-two-XTEcYPKY",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T06:03:55+00:00",
       "assigned_from": "d5aed8124a02245738e888a4875d5898d40f1735",
       "execution_kind": "independent-portrait-batch",
@@ -9858,7 +9876,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "a998038fdc969547d9033352ae6a802d4e4114a2c40b69559604a538fe22e5c4"
+      "profile_record_sha256": "a998038fdc969547d9033352ae6a802d4e4114a2c40b69559604a538fe22e5c4",
+      "dispatch_head": "54c4ac511c959de2675f3890989e48613f36a802",
+      "saved_at": "2026-12-15T06:05:49+00:00",
+      "original": {
+        "path": "production/portraits/originals/zaavan.png",
+        "sha256": "4cecf66f72e5da7bc7721b7b2d894e1a9fde1b6be62e8b524e9fd35720515025",
+        "bytes": 3398727
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/zaavan-ff9cfbaa3d7228a705166c9cde9ce5fa.json",
+        "sha256": "1e7d4dc0b00f0d7322a358e23eb0711421037115a6c40d528817da71ba54aa60",
+        "bytes": 3074
+      }
     },
     "akan": {
       "id": "cf6283269f9125f0c712869a6ef71436",
@@ -9866,7 +9902,7 @@
       "dispatch": "e4eca55394a5c9b0cc01cc2a148beef2",
       "worker": "foreground",
       "session": "akan-three-o__9wz0t",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T06:03:55+00:00",
       "assigned_from": "d5aed8124a02245738e888a4875d5898d40f1735",
       "execution_kind": "independent-portrait-batch",
@@ -9885,7 +9921,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "5ba598e518b106659218e6d87f05d5e27115f65b11dbb211d06ba9008b9a0f5b"
+      "profile_record_sha256": "5ba598e518b106659218e6d87f05d5e27115f65b11dbb211d06ba9008b9a0f5b",
+      "dispatch_head": "54c4ac511c959de2675f3890989e48613f36a802",
+      "saved_at": "2026-12-15T06:05:49+00:00",
+      "original": {
+        "path": "production/portraits/originals/akan.png",
+        "sha256": "d79c2053edfdd5d80fb0bdd608fab5adcf8157535998d7ac1bbf667e2f7cf968",
+        "bytes": 3467180
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/akan-b006fc94ef3dc61caf0f77ba7e9953a6.json",
+        "sha256": "e41a6727fe98d4aa86869c85fa81f3620fc2cd66b65a107b0119b29821d70631",
+        "bytes": 3077
+      }
     }
   },
   "retired_zero_call_assignments": {

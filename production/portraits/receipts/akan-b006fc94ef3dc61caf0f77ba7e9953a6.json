@@ -1,0 +1,49 @@
+{
+  "person_id": "akan",
+  "id": "cf6283269f9125f0c712869a6ef71436",
+  "attempt": "b006fc94ef3dc61caf0f77ba7e9953a6",
+  "dispatch": "e4eca55394a5c9b0cc01cc2a148beef2",
+  "worker": "foreground",
+  "session": "akan-three-o__9wz0t",
+  "state": "saved",
+  "authorized_at": "2026-12-15T06:03:55+00:00",
+  "assigned_from": "d5aed8124a02245738e888a4875d5898d40f1735",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-bilhan-husham-third/admission.json",
+    "sha256": "8c3e8d0429d4954383127a898772ad6e728191b334dea19e57dc6c4bc2b4b825",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/akan-v1.txt",
+    "bytes": 1231,
+    "sha256": "63894997f54a85f8207bc5d190d869ab5c1a6f0e096f2f71d02e1589679af464"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "5ba598e518b106659218e6d87f05d5e27115f65b11dbb211d06ba9008b9a0f5b",
+  "dispatch_head": "54c4ac511c959de2675f3890989e48613f36a802",
+  "saved_at": "2026-12-15T06:05:49+00:00",
+  "original": {
+    "path": "production/portraits/originals/akan.png",
+    "sha256": "d79c2053edfdd5d80fb0bdd608fab5adcf8157535998d7ac1bbf667e2f7cf968",
+    "bytes": 3467180
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Akan. Identity in Genesis 36:27: Child of Ezer. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: narrow face, pronounced chin. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: angular bridge, broad rounded base. Hair: dense dark coils, rounded hairline. Complexion: warm deep brown. Build: compact torso, broad shoulders. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/54c4ac511c959de2675f3890989e48613f36a802#dispatch-e4eca55394a5c9b0cc01cc2a148beef2",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T06:04:53.334Z",
+  "returned_at": "2026-12-15T06:05:10.406Z"
+}

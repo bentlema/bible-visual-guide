@@ -1,0 +1,49 @@
+{
+  "person_id": "zaavan",
+  "id": "b6b188ca6a2a082a0bb90d0bec021cbe",
+  "attempt": "ff9cfbaa3d7228a705166c9cde9ce5fa",
+  "dispatch": "3725afdfcb55af931abfd3d4fa12a5a8",
+  "worker": "foreground",
+  "session": "zaavan-two-XTEcYPKY",
+  "state": "saved",
+  "authorized_at": "2026-12-15T06:03:55+00:00",
+  "assigned_from": "d5aed8124a02245738e888a4875d5898d40f1735",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-bilhan-husham-two/admission.json",
+    "sha256": "77292963b7af54ca659ce95653c3ba876607ee08c2ed13c9a2ec2fe4359d634d",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/zaavan-v1.txt",
+    "bytes": 1224,
+    "sha256": "71235f491b125d9df4761011d5ee4500508f8a0acaa37feb870f8a01a70d384a"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "a998038fdc969547d9033352ae6a802d4e4114a2c40b69559604a538fe22e5c4",
+  "dispatch_head": "54c4ac511c959de2675f3890989e48613f36a802",
+  "saved_at": "2026-12-15T06:05:49+00:00",
+  "original": {
+    "path": "production/portraits/originals/zaavan.png",
+    "sha256": "4cecf66f72e5da7bc7721b7b2d894e1a9fde1b6be62e8b524e9fd35720515025",
+    "bytes": 3398727
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Zaavan. Identity in Genesis 36:27: Child of Ezer. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad square jaw, narrow temples. Eyes: rounded dark eyes, high outer brow. Nose: angular bridge, broad rounded base. Hair: brown tight curls, high temples. Complexion: warm deep brown. Build: slight frame, straight shoulders. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/54c4ac511c959de2675f3890989e48613f36a802#dispatch-3725afdfcb55af931abfd3d4fa12a5a8",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T06:04:46.312Z",
+  "returned_at": "2026-12-15T06:05:05.283Z"
+}
