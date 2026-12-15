@@ -6,19 +6,19 @@
 
 ## Current foreground production
 
-On December 14, three foreground workers dispatched and saved nine first portraits in three rounds. The ledger contains 180 saved attempts. At 18:22 MST the nine new v1 likenesses awaited Mark’s review. [Full-resolution comparison and individual keys](../production/portraits/keys/20261214-jetur-hamor/README.md) · [Originals, receipts and recovery references](../production/portraits/keys/20261214-jetur-hamor/receipt.json).
+Three foreground workers saved 9 first portraits from 9 dispatches. Each original was checkpointed under its own recovery reference before publication on main. The ledger now contains 189 saved attempts.
+
+Awaiting Mark’s review: [Shechem through Teman](../production/portraits/keys/20261214-shechem-teman/README.md) and [Jetur through Hamor](../production/portraits/keys/20261214-jetur-hamor/README.md). [New originals, receipts and recovery references](../production/portraits/keys/20261214-shechem-teman/receipt.json).
 
 | People | Published charge | Saved originals and receipts |
 | --- | --- | --- |
-| Jetur, Naphish, Kedemah | [bf9f70a](https://github.com/bentlema/bible-visual-guide/commit/bf9f70abe1cbbb8d5b82a065d457da051429c33d) | [0a6d10f](https://github.com/bentlema/bible-visual-guide/commit/0a6d10f1c993fb1ba7bd1abfea3d70445aba9353) |
-| Beeri, Elon the Hittite, Jacob’s first drover | [41f4e70](https://github.com/bentlema/bible-visual-guide/commit/41f4e70993bf72abad18200b9fb36bd418067ff3) | [d606f75](https://github.com/bentlema/bible-visual-guide/commit/d606f75c7e9ea1bcb3d96da1920c1beaa7071f2c) |
-| Jacob’s second drover, Jacob’s third drover, Hamor | [173f56d](https://github.com/bentlema/bible-visual-guide/commit/173f56d0566c33d593ab04a976e0fed880a60b81) | [f208da8](https://github.com/bentlema/bible-visual-guide/commit/f208da85fd732cf00a157eaabe2a1d107a5bfb18) |
+| Shechem, Rachel's midwife, Benjamin | [47dd78f](https://github.com/bentlema/bible-visual-guide/commit/47dd78ff2f6f5f2fd01958817b141f2fa431c6d4) | [1784169](https://github.com/bentlema/bible-visual-guide/commit/178416960864176e8996d931fb35dc7ca2f1dbc5) |
+| Eliphaz, Reuel, Jeush | [7e55a7f](https://github.com/bentlema/bible-visual-guide/commit/7e55a7f477e9d1a498cd5adbb8fda506dae07d65) | [a936fb6](https://github.com/bentlema/bible-visual-guide/commit/a936fb69f007481dee02dd9c17613ae353827c36) |
+| Jaalam, Korah, Teman | [0e3462c](https://github.com/bentlema/bible-visual-guide/commit/0e3462c5ab2de20403aec999b825381ae192f36d) | [eec0506](https://github.com/bentlema/bible-visual-guide/commit/eec050601edad1f6cb33722fb8184d96ba773a7c) |
 
-The local executor disconnected during the final round. Each worker retained its returned original. The Coordinator verified each recovery blob against its worker’s SHA-256, byte count, dispatch and prompt, and published the final three originals and receipts in one expected-head transaction. [Exact save validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49437416348) passed. All nine dispatches have one original each. No calls were repeated.
+At December 14 at 19:11 MST, the full-checkout throughput script verified **154 versions across 153 people in 24 hours**, 54 in six hours, 15 in one hour and 142 since Boise midnight. The 24-hour count is 54 above 100 and 146 below 300.
 
-Throughput at 18:22 MST was **146 versions across 145 people in 24 hours**, 54 in six hours, nine in one hour and 133 since Boise midnight. The 24-hour count was 46 above 100 and 154 below 300. The Python report ran on the full checkout at takeover. After the disconnect, the Coordinator reconciled unchanged baseline rows and the nine new original/receipt pairs at the [final save](https://github.com/bentlema/bible-visual-guide/commit/f208da85fd732cf00a157eaabe2a1d107a5bfb18), using the script’s time windows.
-
-At takeover, occurrence `ce22c8ab-49e8-8328-859b-dd1fc7cf92dd` was in progress. The preceding completed occurrence `b9680699-28f8-8331-a05c-74a655a23af7` matched its result and nine Nebajoth–Tema receipts. The Coordinator remains enabled hourly.
+At takeover, occurrence `a5063694-8930-8333-94a9-bd394dbd0986` was in progress. Preceding completed occurrence `ce22c8ab-49e8-8328-859b-dd1fc7cf92dd` matched its result and nine Jetur–Hamor receipts, including the three recovered after the executor disconnected. The hourly schedule is active.
 
 ## Earlier worker trials
 
@@ -31,7 +31,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates at this save are **shechem, rachels-midwife, benjamin, eliphaz, reuel-son-of-esau, jeush, jaalam, korah-son-of-esau, teman**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates at this save are **omar, zepho, gatam, kenaz, amalek, nahath, zerah-son-of-reuel, shammah, mizzah**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
