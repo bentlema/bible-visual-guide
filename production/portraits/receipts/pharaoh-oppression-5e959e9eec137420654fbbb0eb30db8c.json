@@ -1,0 +1,49 @@
+{
+  "person_id": "pharaoh-oppression",
+  "id": "8a5e5b4038ca136d7121c64a39a53bc9",
+  "attempt": "5e959e9eec137420654fbbb0eb30db8c",
+  "dispatch": "35bc3ada51f662d24cdaf656ce089fc4",
+  "worker": "foreground",
+  "session": "worker-one-WoK0OeJk",
+  "state": "saved",
+  "authorized_at": "2026-12-15T19:10:22+00:00",
+  "assigned_from": "b4fd80aa05612c1e8f11d91709d841c4fe1e48cf",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-jezer-wok0oejk/admission.json",
+    "sha256": "af515937bb08b618828fc5f4422eeb8f924fd215d8f031cdbcbf70454209ff5e",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/pharaoh-oppression-v1.txt",
+    "bytes": 1284,
+    "sha256": "71e7423965dec7f953ef695d28c5c4a9a07318fd3966d563d58429e7db86c21e"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "338d3de03cea6c523a7961acbbe86005e95d3d1d37b5f496476c7d1845991618",
+  "dispatch_head": "bcd6173ed2c6ec252f96656039003e58cf8b35c8",
+  "saved_at": "2026-12-15T19:14:24+00:00",
+  "original": {
+    "path": "production/portraits/originals/pharaoh-oppression.png",
+    "sha256": "d1c2283ff8c787704918768a25ad7b5725cfc7c115a51e59fe8e5f4cd96a54f7",
+    "bytes": 3299189
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1146,
+    "height": 1373
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "King of Egypt who imposed the bondage. Identity in Exodus 1:8: New king after Joseph. The king who sought Moses dies before his return. The text does not identify a dynasty or prove the same king held office throughout 1:8–2:23. Physical details below are proposed artistic choices unless the passage states them. Face: Long horizontal jaw, flat-topped brow, near-set hooded eyes, short wide nose and deep chin crease. Eyes: deep brown. Complexion: warm brown with copper undertones. Hair: dark loose waves swept back from a low hairline. Apparent stage and build: Mature adult, broad seated silhouette. Clothing: Plain bleached linen mantle, narrow bead collar. Facial hair: clean-shaven. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/bcd6173ed2c6ec252f96656039003e58cf8b35c8#dispatch-35bc3ada51f662d24cdaf656ce089fc4",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T19:10:56+00:00",
+  "returned_at": "2026-12-15T19:11:17+00:00"
+}
