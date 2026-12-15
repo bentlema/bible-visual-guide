@@ -8320,6 +8320,87 @@
         "sha256": "867f8366cd621e38a0483fca57f4d69390dd1fc792f670df4ef6106e608e6800",
         "bytes": 3215
       }
+    },
+    "eliphaz": {
+      "id": "1a4b978dd46de71e4afad149f4215a7a",
+      "attempt": "dd30fc022caa6f5eb84be9465157a979",
+      "dispatch": "f00a338c0c4a9a1d056e382fae0a2f30",
+      "worker": "foreground",
+      "session": "visual-bible-worker-one-0095c4ku",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T02:07:13+00:00",
+      "assigned_from": "178416960864176e8996d931fb35dc7ca2f1dbc5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shechem-teman-one/admission.json",
+        "sha256": "ac72d7f7b533da0f187ca276879e95f898ba4a6f2afb69640949bc4fbbe213bb",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/eliphaz-v1.txt",
+        "bytes": 1219,
+        "sha256": "0950a9dca0909cc2df230cd5f4cc03dd021a2bd397be3ed2089ae695e6fd8c91"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "20ce327a036469cbd8819882f2856c9dcf9a063de04fdd99a973886cabd92323"
+    },
+    "reuel-son-of-esau": {
+      "id": "17c2f87d102b478ab4dac2a00b9be7b8",
+      "attempt": "94601a1b1e5a4c438fd0aa0015076f48",
+      "dispatch": "2d8a5b929d71ca6b77cf3fcd530ec163",
+      "worker": "foreground",
+      "session": "portrait-two-vgxor2vk",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T02:07:13+00:00",
+      "assigned_from": "178416960864176e8996d931fb35dc7ca2f1dbc5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shechem-teman-two/admission.json",
+        "sha256": "7ddac2c70870c660a9e0e52076758d194ff89babb1f81ea6db81d86ff04be7cd",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/reuel-son-of-esau-v1.txt",
+        "bytes": 1254,
+        "sha256": "f22ee37ff2bf9aa7ad81b33d2bafa2c3cb540b85b9cfdd1517be733bea8cba94"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "702095a0d2c00564e23a9003aeed9c533c4261e9e7c76d2215418d47468656e4"
+    },
+    "jeush": {
+      "id": "0f2cabd94cb08157a36750cb3c052a34",
+      "attempt": "c29051827c138a5d4c2adbd5ef38b704",
+      "dispatch": "df070cf5b8a17e2e9bd7bd7a403b4a50",
+      "worker": "foreground",
+      "session": "portrait-three-NMtcAtlp",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T02:07:13+00:00",
+      "assigned_from": "178416960864176e8996d931fb35dc7ca2f1dbc5",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shechem-teman-three/admission.json",
+        "sha256": "841d918afc7cff3589cc04159533aa0093f65fc5160be70887d67e58e42fd438",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/jeush-v1.txt",
+        "bytes": 1264,
+        "sha256": "551cf78bb3cd7bdc8f951c7d69c4358ff28237ee7c7076b15f58456c4bd07301"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "216f6ff39c6de4b0b0a18b48ab1211c7c405f3a467b7764bd2fbbeed45a68682"
     }
   },
   "retired_zero_call_assignments": {
