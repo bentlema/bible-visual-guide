@@ -9805,6 +9805,87 @@
         "sha256": "e5281cb48620901442f4f0e7c4203f45ce4ab3b61377e2530d1def6318131448",
         "bytes": 3112
       }
+    },
+    "bilhan": {
+      "id": "de7eb8c71fece2fb9fc606929e7b7a35",
+      "attempt": "da553dc82a4945f178388ee596a070c1",
+      "dispatch": "17d076499c64291fd518311d94658988",
+      "worker": "foreground",
+      "session": "bilhan-one-mfmA0BAC",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T06:03:55+00:00",
+      "assigned_from": "d5aed8124a02245738e888a4875d5898d40f1735",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-bilhan-husham-one/admission.json",
+        "sha256": "a0ff0a8101f6ad9cf5841655bf1f77de222b0215a67d9016417a45717f6a931c",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/bilhan-v1.txt",
+        "bytes": 1243,
+        "sha256": "faba0449fc7b0ab269ee70425f802e8c0cb60c93ad520a15e047e995d2cea450"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "dee6d36f4af4faa81fe0fc3bfabe7577f8fdb73cca39993708d23065e9a5e78a"
+    },
+    "zaavan": {
+      "id": "b6b188ca6a2a082a0bb90d0bec021cbe",
+      "attempt": "ff9cfbaa3d7228a705166c9cde9ce5fa",
+      "dispatch": "3725afdfcb55af931abfd3d4fa12a5a8",
+      "worker": "foreground",
+      "session": "zaavan-two-XTEcYPKY",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T06:03:55+00:00",
+      "assigned_from": "d5aed8124a02245738e888a4875d5898d40f1735",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-bilhan-husham-two/admission.json",
+        "sha256": "77292963b7af54ca659ce95653c3ba876607ee08c2ed13c9a2ec2fe4359d634d",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/zaavan-v1.txt",
+        "bytes": 1224,
+        "sha256": "71235f491b125d9df4761011d5ee4500508f8a0acaa37feb870f8a01a70d384a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a998038fdc969547d9033352ae6a802d4e4114a2c40b69559604a538fe22e5c4"
+    },
+    "akan": {
+      "id": "cf6283269f9125f0c712869a6ef71436",
+      "attempt": "b006fc94ef3dc61caf0f77ba7e9953a6",
+      "dispatch": "e4eca55394a5c9b0cc01cc2a148beef2",
+      "worker": "foreground",
+      "session": "akan-three-o__9wz0t",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T06:03:55+00:00",
+      "assigned_from": "d5aed8124a02245738e888a4875d5898d40f1735",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-bilhan-husham-third/admission.json",
+        "sha256": "8c3e8d0429d4954383127a898772ad6e728191b334dea19e57dc6c4bc2b4b825",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/akan-v1.txt",
+        "bytes": 1231,
+        "sha256": "63894997f54a85f8207bc5d190d869ab5c1a6f0e096f2f71d02e1589679af464"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "5ba598e518b106659218e6d87f05d5e27115f65b11dbb211d06ba9008b9a0f5b"
     }
   },
   "retired_zero_call_assignments": {
