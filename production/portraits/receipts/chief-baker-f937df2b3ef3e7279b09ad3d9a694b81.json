@@ -1,0 +1,49 @@
+{
+  "person_id": "chief-baker",
+  "id": "91e03797c875d7edcf1dbc35ec549a24",
+  "attempt": "f937df2b3ef3e7279b09ad3d9a694b81",
+  "dispatch": "3b9cac6ecf05b8319c65c1b184b70055",
+  "worker": "foreground",
+  "session": "4a41e44a9ee70075ce95d94d862ee8a6",
+  "state": "saved",
+  "authorized_at": "2026-12-15T11:10:27+00:00",
+  "assigned_from": "389120ece86dfd69e1ec2fac96d944edfeb8c2a3",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-midwife-asenath-2/admission.json",
+    "sha256": "f1e93b6a4c29a9cc56bd685dab8897853d5f7e95785ef2dfba9b821da4663fa6",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/chief-baker-v1.txt",
+    "bytes": 1349,
+    "sha256": "f82df759e021c3b3f5f1d97519a9c167e590195ee7adacb4710e5b8cb4b03544"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "4b8fd2c41e03006ca13308169986f6ee5fc49e6ab1bd7ba8cf4c9101539b980e",
+  "dispatch_head": "e7632a23f8ccd1d3de15b58ccd3092f874783fa1",
+  "saved_at": "2026-12-15T11:12:19+00:00",
+  "original": {
+    "path": "production/portraits/originals/chief-baker.png",
+    "sha256": "73377db313923322ba1d8105fc46531cf4816ca6a9511e3d28d1a95eb8f89c1b",
+    "bytes": 3347769
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Chief baker. Identity in Genesis 40:2: Chief of Pharaoh's bakers. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: Narrow forehead, prominent ear lobes and high arched bridge above a full mouth. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: gently convex bridge, narrow tip. Hair: black close curls, high forehead. Complexion: umber with a neutral undertone. Build: sturdy frame, thick neck. Garment: Simple linen, slightly fuller shoulders than the butler. No basket, birds or execution in the reference. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/e7632a23f8ccd1d3de15b58ccd3092f874783fa1#dispatch-3b9cac6ecf05b8319c65c1b184b70055",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T11:11:04Z",
+  "returned_at": "2026-12-15T11:11:22Z"
+}
