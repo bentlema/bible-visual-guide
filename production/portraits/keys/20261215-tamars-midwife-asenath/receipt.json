@@ -1,0 +1,257 @@
+{
+  "source_commit": "33dec10f92cb57ff83e25c58b14526e924f53afe",
+  "members": [
+    {
+      "person_id": "tamars-midwife",
+      "reference": "Genesis 38:28",
+      "original": {
+        "path": "production/portraits/originals/tamars-midwife.png",
+        "sha256": "aaf053e30bdd30fc6adfd1d6e6c754e4a93bd4d9012f2d7bd413f534f025feb2",
+        "bytes": 3646904
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/tamars-midwife-1a408b9086033a50042e7ac570e402bd.json",
+        "sha256": "d12176d2100eb9aee16f79d68953cf1d254064fe7a309ec0b838db340115f846",
+        "bytes": 3152
+      },
+      "key": "tamars-midwife-key.jpg",
+      "key_sha256": "4c689c07510268bc77ff56120abade070e1bf75ade8af6f2ac8e7d4c55630a0b",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-0c6894dfb8807b15335151483a82925b",
+      "recovery_commit": "b7da78eb44cf814d9d4bd0d91a991bab8f071a57",
+      "recovery_blob": "b9519630e523202e1d431e9f488c8fadc61afe64"
+    },
+    {
+      "person_id": "pharez",
+      "reference": "Genesis 38:29",
+      "original": {
+        "path": "production/portraits/originals/pharez.png",
+        "sha256": "13d2a32b73c121981debd51e8781320a19c71f78dfd0a5a307bece13e648487d",
+        "bytes": 3339047
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pharez-32eb496649cacb31a51321bb69043dde.json",
+        "sha256": "5f8876ed08e8977501981e6806517a376ddf635c17e873a54a9ae11f67f2d8de",
+        "bytes": 3135
+      },
+      "key": "pharez-key.jpg",
+      "key_sha256": "5a1ff4748b677fadee217049fc5d03dc14cdc56a098d1f4dd20edb2bf994d3c2",
+      "original_dimensions": [
+        1161,
+        1355
+      ],
+      "key_dimensions": [
+        1161,
+        1463
+      ],
+      "recovery_ref": "recovery/portrait-7742918a0c34fae77de88f896a028669",
+      "recovery_commit": "42b4ff05c2a98c3b9aae4ca895edfb7368c7fb4a",
+      "recovery_blob": "83ee92ed638ae3325ec9029d1b7a36b1b53e7dd4"
+    },
+    {
+      "person_id": "zerah-son-of-judah",
+      "reference": "Genesis 38:30",
+      "original": {
+        "path": "production/portraits/originals/zerah-son-of-judah.png",
+        "sha256": "8323f8fc083295e97d5e24462a9150c356f81eb89701a72c27feabf02ac32525",
+        "bytes": 3541003
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/zerah-son-of-judah-dbfe443f80339fba0c90650073edc251.json",
+        "sha256": "81c37fbeab244d35ebbdfaa42a9b333a266941fe9b1b0d7fea1f484356560dfd",
+        "bytes": 3164
+      },
+      "key": "zerah-son-of-judah-key.jpg",
+      "key_sha256": "e64f9cab6f850934bfab3be3e38148aaadffee00f0eba49098fe2967908d0246",
+      "original_dimensions": [
+        1199,
+        1312
+      ],
+      "key_dimensions": [
+        1199,
+        1420
+      ],
+      "recovery_ref": "recovery/portrait-211171fa2f4c45833fc76da9337ff92a",
+      "recovery_commit": "0da01b95624eaae3a64c42ea7bc6e279cbf32626",
+      "recovery_blob": "ace34d47392ea60b1c1d5998234dd1b4bec1e801"
+    },
+    {
+      "person_id": "pharaoh-joseph",
+      "reference": "Genesis 39:1",
+      "original": {
+        "path": "production/portraits/originals/pharaoh-joseph.png",
+        "sha256": "46ffbc9c75da49cf6c4d6a7dd559c29d7bad211f863d2804d0d3959d26b13e88",
+        "bytes": 3729988
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-joseph-a48c7a8a51895c917b51d8d21f3fd2ef.json",
+        "sha256": "504458c8acf863534c59b36b82f08cc21cf34fd882e2b14908fab007d2c94fad",
+        "bytes": 3308
+      },
+      "key": "pharaoh-joseph-key.jpg",
+      "key_sha256": "16f7a143549f3dfdde5fd77281d6340704100ee23267bc3114b572a58e65f28f",
+      "original_dimensions": [
+        1122,
+        1402
+      ],
+      "key_dimensions": [
+        1122,
+        1510
+      ],
+      "recovery_ref": "recovery/portrait-670048f11f992efd59a202afec0a5f05",
+      "recovery_commit": "9dd364b770722d2c79b64f11f747cc801a9de7a6",
+      "recovery_blob": "5d2a130bbbaf0305411efb22e9e14ece2132d7b0"
+    },
+    {
+      "person_id": "potiphars-wife",
+      "reference": "Genesis 39:7",
+      "original": {
+        "path": "production/portraits/originals/potiphars-wife.png",
+        "sha256": "d4d42c7e592b6b023af3d856b86cb8bac41cf09723b1a59588073fcc1fa33545",
+        "bytes": 3409630
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/potiphars-wife-83b4204deb920b62db86c280f83cc5cc.json",
+        "sha256": "1d9c25aed9d4ad95dd705b0c7e33a08475a6d1bd5a311e83c226406c88951ae7",
+        "bytes": 3196
+      },
+      "key": "potiphars-wife-key.jpg",
+      "key_sha256": "34a860729295b88c5f0c289a6001164d49cc14e68126adff8d486b6884941a57",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-b8f0ed4bd041e5fcbfdf03020c9ccc47",
+      "recovery_commit": "6035bf9829b731a30045c25a5041456add2f384f",
+      "recovery_blob": "025ffdf7139f1f668336f931fc83aa78fb78d8ac"
+    },
+    {
+      "person_id": "keeper-of-josephs-prison",
+      "reference": "Genesis 39:21",
+      "original": {
+        "path": "production/portraits/originals/keeper-of-josephs-prison.png",
+        "sha256": "d08d7cb0d1d83c1b8062fda0551308c92d225a3de69385268d5249273a9d7489",
+        "bytes": 3503904
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/keeper-of-josephs-prison-131078431cad6d74ec5696107750edd6.json",
+        "sha256": "82553794ad46de338f422f38adc278ce404443d644301e0e4b5210408c08622b",
+        "bytes": 3305
+      },
+      "key": "keeper-of-josephs-prison-key.jpg",
+      "key_sha256": "6ba72a3bfea34d74bbbfdeb29b81fe3ccceac0b297d2d1fad960282b9763965a",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-7fa7455ae7531cbbc9dfc4a580147d8c",
+      "recovery_commit": "a1aec35c69e67a2575e5ae2058e6528dc832174a",
+      "recovery_blob": "0c70c5211ed737e1fcb6cd3d1e96c3db30386966"
+    },
+    {
+      "person_id": "chief-butler",
+      "reference": "Genesis 40:2",
+      "original": {
+        "path": "production/portraits/originals/chief-butler.png",
+        "sha256": "76a6e92d604973d75203a2e88ae2aabc29b413d0c6ad37eec3d3a40b2cd6d185",
+        "bytes": 3435903
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/chief-butler-c1c0f8e2f8a89eff0daea24f8ebdb006.json",
+        "sha256": "68abaf9be355616b1021122f43a1d726cd4c08fbdb782380d5db2fd82ff21a93",
+        "bytes": 3233
+      },
+      "key": "chief-butler-key.jpg",
+      "key_sha256": "5c6541465c592861b199f50befaf596eaf3ffcade83055577d40018c1780bdfb",
+      "original_dimensions": [
+        1122,
+        1402
+      ],
+      "key_dimensions": [
+        1122,
+        1510
+      ],
+      "recovery_ref": "recovery/portrait-3a63bbb2b637e62c0f3a08d61c05f378",
+      "recovery_commit": "ce4bc87c321760721145417013a7d7c84312a38b",
+      "recovery_blob": "05d1d2964a2c868416a98db2d69fe737b98c7609"
+    },
+    {
+      "person_id": "chief-baker",
+      "reference": "Genesis 40:2",
+      "original": {
+        "path": "production/portraits/originals/chief-baker.png",
+        "sha256": "73377db313923322ba1d8105fc46531cf4816ca6a9511e3d28d1a95eb8f89c1b",
+        "bytes": 3347769
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/chief-baker-f937df2b3ef3e7279b09ad3d9a694b81.json",
+        "sha256": "a2ecd4aa659c8719a0d332986ae18cb269ffa414e19ec84f05aaf8b587d1bff5",
+        "bytes": 3219
+      },
+      "key": "chief-baker-key.jpg",
+      "key_sha256": "ba5531bd89732f0e8abdd2a4fb4b578d4922e7789cfccc385b467a3c817448f7",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-3b9cac6ecf05b8319c65c1b184b70055",
+      "recovery_commit": "88462468e30e5556020b209304a0b8ada3d06f17",
+      "recovery_blob": "fe125e85987add7c9fcc0fdefb369057af185b54"
+    },
+    {
+      "person_id": "asenath",
+      "reference": "Genesis 41:45",
+      "original": {
+        "path": "production/portraits/originals/asenath.png",
+        "sha256": "976655c6ce37965d246812c780ddc4f4bb7b94194faa33e7e6c734f7c0a8f1ed",
+        "bytes": 3322980
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/asenath-7855aa30a25777193f1995347edfa74a.json",
+        "sha256": "dbeec95eabf53f1375cc1013c6a1810a7330c49e73f68ae2f230e6ef79a3263c",
+        "bytes": 3124
+      },
+      "key": "asenath-key.jpg",
+      "key_sha256": "7d11f1f040bff24e5d8a50a301fc4fc70ebbe883dbea4b9b5ddfd93840e7b3ac",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-752146c14bf2f4fcbefa9bbf7edaf40d",
+      "recovery_commit": "11693d96a1c921edb6b821490e69bb0bde9bcc2c",
+      "recovery_blob": "1ac9abeaf63f939bd1414f31169733c2e50b8f26"
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      3633,
+      4704
+    ],
+    "sha256": "d9f98c7e01bfe9ae129e98b6596eb459663921f745f3345e5e9a41f34cc82e30",
+    "bytes": 5081574
+  }
+}

@@ -6,17 +6,17 @@
 
 ## Current foreground production
 
-Three directly addressed workers saved 9 exact v1 originals from 9 dispatches. Each has an individual recovery ref. Mark approved all nine. [Full-resolution individual keys and comparison](../production/portraits/keys/20261215-potiphar-tamars-father/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-potiphar-tamars-father/receipt.json).
+Three directly addressed workers saved 9 exact v1 originals from 9 dispatches. Each has an individual recovery ref. All nine await owner review. Independent visual review found Pharez and Zerah distinguishable. The chief butler and baker share a pose and linen styling but have distinct faces. [Full-resolution individual keys and comparison](../production/portraits/keys/20261215-tamars-midwife-asenath/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-tamars-midwife-asenath/receipt.json).
 
 | People | Charge | Originals and receipts |
 | --- | --- | --- |
-| potiphar, hirah, shuah-father-of-judahs-wife | [344874c2](https://github.com/bentlema/bible-visual-guide/commit/344874c2cf7e7f97a650b3f4bbe0f9367668d96a) | [2aa749de](https://github.com/bentlema/bible-visual-guide/commit/2aa749def450cbe31ddae92f86f5da5df8c2a3ab) |
-| judahs-wife, er, onan | [06073985](https://github.com/bentlema/bible-visual-guide/commit/06073985e2c5027cd0f59d597af71fb2bf4e6f5b) | [b9562e18](https://github.com/bentlema/bible-visual-guide/commit/b9562e18c9c3dd60ba59de3757f3e01d5881e9dc) |
-| shelah, tamar, tamars-father | [b43bc507](https://github.com/bentlema/bible-visual-guide/commit/b43bc5078f25b7cc20a574df8c2c47ba763e3d48) | [0ac0b3f5](https://github.com/bentlema/bible-visual-guide/commit/0ac0b3f59170c7607b01c2c4b9cc09a8dc49d767) |
+| tamars-midwife, pharez, zerah-son-of-judah | [b024eb63](https://github.com/bentlema/bible-visual-guide/commit/b024eb63257a7cb04042ba0e5595baf92b1beb90) | [be083b71](https://github.com/bentlema/bible-visual-guide/commit/be083b71aab4e0ef4db3c9ca50897df9ebcca231) |
+| pharaoh-joseph, potiphars-wife, keeper-of-josephs-prison | [13990293](https://github.com/bentlema/bible-visual-guide/commit/139902939aec991acfa6c400f716baaa00d37343) | [389120ec](https://github.com/bentlema/bible-visual-guide/commit/389120ece86dfd69e1ec2fac96d944edfeb8c2a3) |
+| chief-butler, chief-baker, asenath | [e7632a23](https://github.com/bentlema/bible-visual-guide/commit/e7632a23f8ccd1d3de15b58ccd3092f874783fa1) | [33dec10f](https://github.com/bentlema/bible-visual-guide/commit/33dec10f92cb57ff83e25c58b14526e924f53afe) |
 
-At 03:11 MST December 15, the full-checkout throughput script verified 192 distinct people in the last 24 hours (92 above 100 and 108 below 300), 45 originals in six hours, 9 in one hour and 27 since Boise midnight. All rounds completed without interruption. Numerical provider capacity was unknown.
+At 04:12 MST December 15, the full-checkout throughput script verified 196 distinct people in the last 24 hours (96 above 100 and 104 below 300), 45 originals in six hours, 9 in one hour and 36 since Boise midnight. All rounds completed without interruption. Numerical provider capacity was unknown.
 
-Occurrence `55e8c60e-6550-8329-a112-e7c707246bcc` was in progress at inspection. The latest completed result matched `e7e1baac-52ac-8330-ab26-c5414b0f1676` and the [nine Mezahab–Shechem receipts](../production/portraits/keys/20261215-mezahab-man-at-shechem/receipt.json). The nine earlier [Hadad–Matred portraits](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/README.md) await review. Matred v1 depicts a bearded man. Verify Genesis 36:39 and 1 Chronicles 1:50 before dependent use.
+Occurrence `c896dfa8-84e4-8320-b751-b43791287339` was in progress at inspection. The latest completed result matched `55e8c60e-6550-8329-a112-e7c707246bcc` and the [nine Potiphar–Tamar’s father receipts](../production/portraits/keys/20261215-potiphar-tamars-father/receipt.json). The nine earlier [Hadad–Matred portraits](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/README.md) also await review. Matred v1 depicts a bearded man. Both Genesis 36:39 and 1 Chronicles 1:50 call Mehetabel “the daughter of Matred, the daughter of Mezahab.” Keep Matred v1 flagged for owner review before dependent use.
 
 ## Earlier worker trials
 
@@ -29,7 +29,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates are **tamars-midwife, pharez, zerah-son-of-judah, pharaoh-joseph, potiphars-wife, keeper-of-josephs-prison, chief-butler, chief-baker, asenath**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates are **potipherah, manasseh, ephraim, josephs-steward, hanoch-son-of-reuben, phallu, hezron-son-of-reuben, carmi, jemuel**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
