@@ -13052,7 +13052,7 @@
       "dispatch": "98ceecda76f0654790ede662c552f993",
       "worker": "foreground",
       "session": "ziph-one-AXbu09gO",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T15:05:42+00:00",
       "assigned_from": "9d6dd7b30975a04751baf19f423530ab77ca7ccb",
       "execution_kind": "independent-portrait-batch",
@@ -13071,7 +13071,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "630c968cc24795f3015e3884d16e2d4f3e97bb14a2731864c1310ebe4d379c06"
+      "profile_record_sha256": "630c968cc24795f3015e3884d16e2d4f3e97bb14a2731864c1310ebe4d379c06",
+      "dispatch_head": "47cc069520d4e0e369db06b386123717334b5f26",
+      "saved_at": "2026-12-15T15:08:17+00:00",
+      "original": {
+        "path": "production/portraits/originals/ziphion.png",
+        "sha256": "1ada5c78909584248318cff1ebd3adc0b9df32a267dc876721b051e8d7555e08",
+        "bytes": 3491800
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/ziphion-77dd72cae7348d0ce002cba11a59de49.json",
+        "sha256": "aa02a23cc7e396cd7968a9748e411e67c4cb3e348ff3721dd60288437a8c2646",
+        "bytes": 3070
+      }
     },
     "haggi": {
       "id": "0af981ba30bffc5527603379018b76df",
@@ -13079,7 +13097,7 @@
       "dispatch": "a5eb0fad488988adca2a426ad2604af1",
       "worker": "foreground",
       "session": "haggi-two-I0h3giL0",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T15:05:42+00:00",
       "assigned_from": "9d6dd7b30975a04751baf19f423530ab77ca7ccb",
       "execution_kind": "independent-portrait-batch",
@@ -13098,7 +13116,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "23c21c5f31b8d99204f73005d5d9698059da5a2e67c96217ff7abe7a5f515c87"
+      "profile_record_sha256": "23c21c5f31b8d99204f73005d5d9698059da5a2e67c96217ff7abe7a5f515c87",
+      "dispatch_head": "47cc069520d4e0e369db06b386123717334b5f26",
+      "saved_at": "2026-12-15T15:08:17+00:00",
+      "original": {
+        "path": "production/portraits/originals/haggi.png",
+        "sha256": "e9180e6c561aba79b78e0882f43c454fe81a7eee17b5335c9088c8ed16a8a2f9",
+        "bytes": 3332886
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/haggi-e91fca239bfe47b6aa2aa18f8725fdd5.json",
+        "sha256": "a751c60a8d689d4a67637c7e935137a4510f79bdfc5ee844c35cee321aa1e5b0",
+        "bytes": 3065
+      }
     },
     "shuni": {
       "id": "1f195639124b021c8db5868dc4493e9b",
@@ -13106,7 +13142,7 @@
       "dispatch": "30675c019ec56c8b3016e2aa472a9be9",
       "worker": "foreground",
       "session": "shuni-three-X2GTLuiz",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T15:05:42+00:00",
       "assigned_from": "9d6dd7b30975a04751baf19f423530ab77ca7ccb",
       "execution_kind": "independent-portrait-batch",
@@ -13125,7 +13161,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "f3dbc5f54f7eea1fe18bb7d269f1b0a7144dc4c4f333933c144c0fe2b33f107b"
+      "profile_record_sha256": "f3dbc5f54f7eea1fe18bb7d269f1b0a7144dc4c4f333933c144c0fe2b33f107b",
+      "dispatch_head": "47cc069520d4e0e369db06b386123717334b5f26",
+      "saved_at": "2026-12-15T15:08:17+00:00",
+      "original": {
+        "path": "production/portraits/originals/shuni.png",
+        "sha256": "695ad3bbf802bb2a03f0e1e20eeef1bb17e557bca499107717a0c0043acfd3e5",
+        "bytes": 3176288
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/shuni-d0b1fc47e7814633f948496f9dd139a4.json",
+        "sha256": "deab847639b2351318760edd699d2dc81df18239bef9ae5916e99e027409690c",
+        "bytes": 3090
+      }
     }
   },
   "retired_zero_call_assignments": {

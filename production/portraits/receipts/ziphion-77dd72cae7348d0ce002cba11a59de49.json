@@ -1,0 +1,49 @@
+{
+  "person_id": "ziphion",
+  "id": "c7e0212a455af46679a637fb6ef33482",
+  "attempt": "77dd72cae7348d0ce002cba11a59de49",
+  "dispatch": "98ceecda76f0654790ede662c552f993",
+  "worker": "foreground",
+  "session": "ziph-one-AXbu09gO",
+  "state": "saved",
+  "authorized_at": "2026-12-15T15:05:42+00:00",
+  "assigned_from": "9d6dd7b30975a04751baf19f423530ab77ca7ccb",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-ziphion-ishuah-one/admission.json",
+    "sha256": "7ceb4cb7f6f3b8d2f28b61e92eada724727972cfcf5d6ba8900176aaf8bbb332",
+    "bytes": 442
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/ziphion-v1.txt",
+    "bytes": 1218,
+    "sha256": "4f39ec5341773f8b240dd48e5b4c6c3066b0d9a799fa0546498056c89b85e3dc"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "630c968cc24795f3015e3884d16e2d4f3e97bb14a2731864c1310ebe4d379c06",
+  "dispatch_head": "47cc069520d4e0e369db06b386123717334b5f26",
+  "saved_at": "2026-12-15T15:08:17+00:00",
+  "original": {
+    "path": "production/portraits/originals/ziphion.png",
+    "sha256": "1ada5c78909584248318cff1ebd3adc0b9df32a267dc876721b051e8d7555e08",
+    "bytes": 3491800
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Ziphion. Identity in Genesis 46:16: Son of Gad. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad square jaw, narrow temples. Eyes: wide brown eyes, heavy inner brows. Nose: high bridge, blunt tip. Hair: chestnut waves, distinct widow’s peak. Complexion: light olive, warm undertones. Build: tall, sloping shoulders. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a broad distance from the cheekbone to the ear. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/47cc069520d4e0e369db06b386123717334b5f26#dispatch-98ceecda76f0654790ede662c552f993",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T15:06:31.773Z",
+  "returned_at": "2026-12-15T15:06:51.461Z"
+}
