@@ -1,0 +1,49 @@
+{
+  "person_id": "pharez",
+  "id": "b64149094f9af78938c49489c2aab693",
+  "attempt": "32eb496649cacb31a51321bb69043dde",
+  "dispatch": "7742918a0c34fae77de88f896a028669",
+  "worker": "foreground",
+  "session": "4a41e44a9ee70075ce95d94d862ee8a6",
+  "state": "saved",
+  "authorized_at": "2026-12-15T11:05:07+00:00",
+  "assigned_from": "1716e453af080cd1a7a99fac73b97c0d647c8566",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-midwife-asenath-2/admission.json",
+    "sha256": "f1e93b6a4c29a9cc56bd685dab8897853d5f7e95785ef2dfba9b821da4663fa6",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/pharez-v1.txt",
+    "bytes": 1280,
+    "sha256": "a6bd840db173c759c44edabc7334d81c2883adc345628fb76dfa052f98fd7092"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "8ad659a5cb0594d9f99552781c5d282109a56af125a120ecee53b43f6d213166",
+  "dispatch_head": "b024eb63257a7cb04042ba0e5595baf92b1beb90",
+  "saved_at": "2026-12-15T11:07:34+00:00",
+  "original": {
+    "path": "production/portraits/originals/pharez.png",
+    "sha256": "13d2a32b73c121981debd51e8781320a19c71f78dfd0a5a307bece13e648487d",
+    "bytes": 3339047
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1161,
+    "height": 1355
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Pharez. Identity in Genesis 38:29: Twin son of Tamar and Judah. Physical details below are proposed artistic choices unless the passage states them. Later lineage reference (46:12), artistically shown grown. In 38:27–30 use newborn proportions and preserve birth order. Face: wide forehead, small cleft chin. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: angular bridge, broad rounded base. Hair: dense dark coils, rounded hairline. Complexion: deep brown with red undertones. Build: broad torso, short neck. Garment: oatmeal-colored woven tunic with muted rust edging. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b024eb63257a7cb04042ba0e5595baf92b1beb90#dispatch-7742918a0c34fae77de88f896a028669",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T11:05:54Z",
+  "returned_at": "2026-12-15T11:06:12Z"
+}

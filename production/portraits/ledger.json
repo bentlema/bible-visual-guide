@@ -11432,7 +11432,7 @@
       "dispatch": "0c6894dfb8807b15335151483a82925b",
       "worker": "foreground",
       "session": "2c7c55af-1daf-4111-87a2-3315356bde7c",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T11:05:07+00:00",
       "assigned_from": "1716e453af080cd1a7a99fac73b97c0d647c8566",
       "execution_kind": "independent-portrait-batch",
@@ -11451,7 +11451,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "b3122426b8103965b8e3510e61e8b8ac09a9c48887ca2fbba04dbf367ea3c018"
+      "profile_record_sha256": "b3122426b8103965b8e3510e61e8b8ac09a9c48887ca2fbba04dbf367ea3c018",
+      "dispatch_head": "b024eb63257a7cb04042ba0e5595baf92b1beb90",
+      "saved_at": "2026-12-15T11:07:34+00:00",
+      "original": {
+        "path": "production/portraits/originals/tamars-midwife.png",
+        "sha256": "aaf053e30bdd30fc6adfd1d6e6c754e4a93bd4d9012f2d7bd413f534f025feb2",
+        "bytes": 3646904
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/tamars-midwife-1a408b9086033a50042e7ac570e402bd.json",
+        "sha256": "d12176d2100eb9aee16f79d68953cf1d254064fe7a309ec0b838db340115f846",
+        "bytes": 3152
+      }
     },
     "pharez": {
       "id": "b64149094f9af78938c49489c2aab693",
@@ -11459,7 +11477,7 @@
       "dispatch": "7742918a0c34fae77de88f896a028669",
       "worker": "foreground",
       "session": "4a41e44a9ee70075ce95d94d862ee8a6",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T11:05:07+00:00",
       "assigned_from": "1716e453af080cd1a7a99fac73b97c0d647c8566",
       "execution_kind": "independent-portrait-batch",
@@ -11478,7 +11496,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "8ad659a5cb0594d9f99552781c5d282109a56af125a120ecee53b43f6d213166"
+      "profile_record_sha256": "8ad659a5cb0594d9f99552781c5d282109a56af125a120ecee53b43f6d213166",
+      "dispatch_head": "b024eb63257a7cb04042ba0e5595baf92b1beb90",
+      "saved_at": "2026-12-15T11:07:34+00:00",
+      "original": {
+        "path": "production/portraits/originals/pharez.png",
+        "sha256": "13d2a32b73c121981debd51e8781320a19c71f78dfd0a5a307bece13e648487d",
+        "bytes": 3339047
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1161,
+        "height": 1355
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/pharez-32eb496649cacb31a51321bb69043dde.json",
+        "sha256": "5f8876ed08e8977501981e6806517a376ddf635c17e873a54a9ae11f67f2d8de",
+        "bytes": 3135
+      }
     },
     "zerah-son-of-judah": {
       "id": "4f52473fd7446a03fb9d07564dbc325c",
@@ -11486,7 +11522,7 @@
       "dispatch": "211171fa2f4c45833fc76da9337ff92a",
       "worker": "foreground",
       "session": "23a2fc07-2dd1-495d-9491-9815e92f088d",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T11:05:07+00:00",
       "assigned_from": "1716e453af080cd1a7a99fac73b97c0d647c8566",
       "execution_kind": "independent-portrait-batch",
@@ -11505,7 +11541,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "db1fccbbe4e7f6efb9811faabc196b2d54cb3db835ab913aba9c66ab6750d870"
+      "profile_record_sha256": "db1fccbbe4e7f6efb9811faabc196b2d54cb3db835ab913aba9c66ab6750d870",
+      "dispatch_head": "b024eb63257a7cb04042ba0e5595baf92b1beb90",
+      "saved_at": "2026-12-15T11:07:34+00:00",
+      "original": {
+        "path": "production/portraits/originals/zerah-son-of-judah.png",
+        "sha256": "8323f8fc083295e97d5e24462a9150c356f81eb89701a72c27feabf02ac32525",
+        "bytes": 3541003
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1199,
+        "height": 1312
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/zerah-son-of-judah-dbfe443f80339fba0c90650073edc251.json",
+        "sha256": "81c37fbeab244d35ebbdfaa42a9b333a266941fe9b1b0d7fea1f484356560dfd",
+        "bytes": 3164
+      }
     }
   },
   "retired_zero_call_assignments": {

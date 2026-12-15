@@ -1,0 +1,49 @@
+{
+  "person_id": "zerah-son-of-judah",
+  "id": "4f52473fd7446a03fb9d07564dbc325c",
+  "attempt": "dbfe443f80339fba0c90650073edc251",
+  "dispatch": "211171fa2f4c45833fc76da9337ff92a",
+  "worker": "foreground",
+  "session": "23a2fc07-2dd1-495d-9491-9815e92f088d",
+  "state": "saved",
+  "authorized_at": "2026-12-15T11:05:07+00:00",
+  "assigned_from": "1716e453af080cd1a7a99fac73b97c0d647c8566",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-midwife-asenath-3/admission.json",
+    "sha256": "0f6444b3d20101b18ce4ae279fb11a81160c9b17e446fc77585a3b87f489830b",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/zerah-son-of-judah-v1.txt",
+    "bytes": 1269,
+    "sha256": "16e0b2dac3f3c00d3b2377d9387cec00dd4f50acfd376b22961a71cfdc72d460"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "db1fccbbe4e7f6efb9811faabc196b2d54cb3db835ab913aba9c66ab6750d870",
+  "dispatch_head": "b024eb63257a7cb04042ba0e5595baf92b1beb90",
+  "saved_at": "2026-12-15T11:07:34+00:00",
+  "original": {
+    "path": "production/portraits/originals/zerah-son-of-judah.png",
+    "sha256": "8323f8fc083295e97d5e24462a9150c356f81eb89701a72c27feabf02ac32525",
+    "bytes": 3541003
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1199,
+    "height": 1312
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Zerah. Identity in Genesis 38:30: Twin son of Tamar and Judah, later listed as Zerah. Physical details below are proposed artistic choices unless the passage states them. Later lineage reference (46:12), artistically shown grown. In 38:27–30 use newborn proportions and preserve birth order. Face: wide midface, tapered chin. Eyes: wide brown eyes, heavy inner brows. Nose: angular bridge, broad rounded base. Hair: dark loose waves, low hairline. Complexion: olive with a golden undertone. Build: sturdy frame, thick neck. Garment: unbleached tunic, clay-red shoulder cloth. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b024eb63257a7cb04042ba0e5595baf92b1beb90#dispatch-211171fa2f4c45833fc76da9337ff92a",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T11:06:06Z",
+  "returned_at": "2026-12-15T11:06:24Z"
+}
