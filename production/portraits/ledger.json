@@ -12100,6 +12100,87 @@
         "sha256": "2d2498a5febf434acb937cc4249387f59ba24f258ffaac0f79bce11cb74ee488",
         "bytes": 3072
       }
+    },
+    "hezron-son-of-reuben": {
+      "id": "e0008483fb688d3a810faa354ecb37a7",
+      "attempt": "8f1b99d7cdb54e985f1302767f1565b8",
+      "dispatch": "4fa9cd9b304f894007d4b8921a02aba2",
+      "worker": "foreground",
+      "session": "5a20aecb-07c9-42f9-ba16-4a1049930e0a",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T12:09:14+00:00",
+      "assigned_from": "473d84d386583e6488a2aa1fb29a7bd477111707",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-1/admission.json",
+        "sha256": "d25cdad9b55f436e023bea5541f82d236110ad6145684f54048b5aa6d772378d",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hezron-son-of-reuben-v1.txt",
+        "bytes": 1225,
+        "sha256": "e9632002e1489b8993179b1fefeb6e53f2c3aac0c5a211dbb5e3a4c1372c06cb"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "955efca37c61eccb8197159fbe59e5fd1a3e2a703997583947984b5d206dc164"
+    },
+    "carmi": {
+      "id": "f89d0fcba9bbc976a98e0f5777b6578b",
+      "attempt": "ef6c8d4943421ae2eeb069381e0b2d73",
+      "dispatch": "fe0cb402d3c1beb385a6d822fdde7905",
+      "worker": "foreground",
+      "session": "3c241b73-3db3-4600-a660-0450256050de",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T12:09:14+00:00",
+      "assigned_from": "473d84d386583e6488a2aa1fb29a7bd477111707",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-2/admission.json",
+        "sha256": "a88d04edaac291cb8d5d488b48ffb4d70d4b1e00776bbbbfe36cdf58d4f26b67",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/carmi-v1.txt",
+        "bytes": 1216,
+        "sha256": "6579feb3ba36900160258be47176e275d5d96b56d11df24dfa8d1112690bed00"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "e8b2e675af1b286313d2efe63e07d4e6a5d5b21368cc36ea97acd0de6696f67d"
+    },
+    "jemuel": {
+      "id": "904ae6cd06915a947834945af19513d7",
+      "attempt": "0d39cac486056ab7c99725b687aa878b",
+      "dispatch": "c890420a12470823693b4566e54fea77",
+      "worker": "foreground",
+      "session": "74e19d60-538c-4174-b07c-c3964b748a80",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T12:09:14+00:00",
+      "assigned_from": "473d84d386583e6488a2aa1fb29a7bd477111707",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-3/admission.json",
+        "sha256": "f6a238d56891e5350b4cbea7937e4cabd33f12ac490be32ef4e2c9c728140058",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/jemuel-v1.txt",
+        "bytes": 1262,
+        "sha256": "a0e37d9fa18b807a129aa444999c8b95befa44bd709a3b3d53955259fe450b21"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "85c35874350eb54bd74a8813231cd4e9e0e23acf575e4b4432d9cc3e1673278a"
     }
   },
   "retired_zero_call_assignments": {
