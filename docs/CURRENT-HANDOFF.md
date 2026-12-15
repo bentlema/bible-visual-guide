@@ -6,20 +6,23 @@
 
 ## Current foreground production
 
-Three foreground workers saved 9 v1 originals from 9 dispatches. Each has a separate recovery ref. Mark’s likeness review is pending for these portraits and separately for Matred v1. [Comparison and individual labeled keys](../production/portraits/keys/20261215-jamin-merari/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-jamin-merari/receipt.json).
+Three directly addressed workers dispatched and saved 9 new v1 originals. Each original has a verified private recovery checkpoint and a published receipt. The 9 portraits in the [current review packet](../production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/README.md), the nine [Jamin–Merari portraits](../production/portraits/keys/20261215-jamin-merari/README.md), and Matred v1 await owner likeness review. [Exact original, receipt and key fingerprints](../production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/receipt.json).
 
-| People | Charge | Originals and receipts |
+| People | Charge | Published originals and receipts |
 | --- | --- | --- |
-| jamin, ohad, jachin | [2354691c](https://github.com/bentlema/bible-visual-guide/commit/2354691c979447a541d25a0c39e00770383ea1e4) | [8f16d3e1](https://github.com/bentlema/bible-visual-guide/commit/8f16d3e1b39018a5ddd52909e05d0dea0c589c7a) |
-| zohar-son-of-simeon, shaul, shaul-mother | [41c06a64](https://github.com/bentlema/bible-visual-guide/commit/41c06a644fcfebf94b8f8ca26fbec9e86b71ba3b) | [dd0e1520](https://github.com/bentlema/bible-visual-guide/commit/dd0e15208713bd45ebde5b227bc76d1fb809fc43) |
-| gershon, kohath, merari | [1d960d33](https://github.com/bentlema/bible-visual-guide/commit/1d960d333ad41559eff01dbc2a5cd4fc02bb2b58) | [6f5efda0](https://github.com/bentlema/bible-visual-guide/commit/6f5efda0208de57f05de4c72f4c89976ed32df78) |
+| hezron-son-of-pharez, hamul, tola | [9e77ee7c](https://github.com/bentlema/bible-visual-guide/commit/9e77ee7c9843d7efacda0acc125d6ce33eeaed39) | [2d62e909](https://github.com/bentlema/bible-visual-guide/commit/2d62e90963a958b3c14e41235d31dfebe0544000) |
+| phuvah, job-son-of-issachar, shimron | [d65b81a7](https://github.com/bentlema/bible-visual-guide/commit/d65b81a75a8b84ba27c78ffcc5eede998a1ecdc5) | [72aa5426](https://github.com/bentlema/bible-visual-guide/commit/72aa54269d167396a3b2b1c93eb13a1872d3f441) |
+| sered, elon-son-of-zebulun, jahleel | [0e02b214](https://github.com/bentlema/bible-visual-guide/commit/0e02b214fecd1b590d8c8900e13dc5876642c8b9) | [c84b7c0a](https://github.com/bentlema/bible-visual-guide/commit/c84b7c0af68c9cfb6d5fecfe6ab63866e1b4ce19) |
 
-At 06:17 MST on December 15, the full-checkout throughput script verified 205 distinct people in the preceding 24 hours, 105 above 100 and 95 below 300. It verified 9 originals in one hour, 54 in six hours and 54 since Boise midnight. Provider capacity was unknown.
+At 07:13 MST, December 15, the full-checkout throughput script verified 209 distinct people in the preceding 24 hours, 109 above 100 and 91 below 300. It verified 15 originals in one hour, 54 in six hours and 63 since Boise midnight. Numerical provider capacity remains unknown.
 
-Completed occurrence `95e8be82-d4d0-832b-9096-2b8be4087830` matches the [nine Potipherah–Jemuel receipts](../production/portraits/keys/20261215-potipherah-jemuel/receipt.json). Current occurrence `eb707bdf-5db8-8322-b8a3-8734ed088201` was in progress at inspection. Matred v1 depicts a bearded man. Genesis 36:39 and 1 Chronicles 1:50 call Mehetabel “the daughter of Matred, the daughter of Mezahab.” Keep Matred pending separate confirmation before dependent use.
-The roster reviewer noted Jamin’s square jaw and deeper cheek dimple and Jachin’s longer face. Both have short curls, beards and similar smiles. Ohad has swept waves and a narrower jaw. Zohar has a broader jaw and pronounced cheek dimple, while Shaul has a narrower chin and longer face. Jachin’s first Git recovery upload encountered a credential error. The worker published the same bytes through the GitHub connector and verified the recovery ref.
-Among Levi’s sons, Kohath has the broadest jaw, Gershon has higher temples and darker curls, and Merari has a narrower chin and lighter curls. All nine image calls returned exactly once.
+The preceding completed occurrence `eb707bdf-5db8-8322-b8a3-8734ed088201` matches its scheduler result and the [nine Jamin–Merari saves](https://github.com/bentlema/bible-visual-guide/commit/8dce9231c540fa75d107e7a4e237dd47f2ee5b1c). Current occurrence `1e7618ce-f0dc-832d-88ba-e1f4f623838c` was in progress at inspection. The starting head was [8dce9231](https://github.com/bentlema/bible-visual-guide/commit/8dce9231c540fa75d107e7a4e237dd47f2ee5b1c). Matred remains pending separate confirmation under the eight-person Hadad–Matred decision. Genesis 36:39 and 1 Chronicles 1:50 call Mehetabel “the daughter of Matred, the daughter of Mezahab.”
 
+Hezron has a shorter beard, fuller lips and close dark coils. Hamul has heavy brows, a square beard and dark waves. Tola has a longer nose, lighter curls and a tapering beard. Hezron’s remote-head check had a transient read error before release. The worker verified the head before making its single native call.
+
+Phuvah has rounded cheeks and hooded eyes. Job son of Issachar has a long rectangular face and a cleft chin. Shimron has a narrow chin and straight, side-swept hair.
+
+Among the sons of Zebulun, Sered has a high forehead and elongated face, Elon a broad jaw and full beard, and Jahleel angular cheekbones and close curls. All nine originals received independent visual review.
 
 ## Earlier worker trials
 
@@ -32,7 +35,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates are **hezron-son-of-pharez, hamul, tola, phuvah, job-son-of-issachar, shimron, sered, elon-son-of-zebulun, jahleel**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates are **ziphion, haggi, shuni, ezbon, eri, arodi, areli, jimnah, ishuah**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 

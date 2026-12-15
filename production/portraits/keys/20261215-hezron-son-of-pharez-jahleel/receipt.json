@@ -1,0 +1,257 @@
+{
+  "source_commit": "c84b7c0af68c9cfb6d5fecfe6ab63866e1b4ce19",
+  "members": [
+    {
+      "person_id": "hezron-son-of-pharez",
+      "reference": "Genesis 46:12",
+      "original": {
+        "path": "production/portraits/originals/hezron-son-of-pharez.png",
+        "sha256": "2c85229a8a158ab3511e3d3f225e5cb1d32dea1cdb24fe7b7df67c0f0870de32",
+        "bytes": 3437115
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hezron-son-of-pharez-374e35112f5a00dea13700b21452abf0.json",
+        "sha256": "09f093dbf4a149a273fbdae659a10bda3914f2982d96c6899a93956a2a715aaa",
+        "bytes": 3131
+      },
+      "key": "hezron-son-of-pharez-key.jpg",
+      "key_sha256": "e584817279db0c1bd1d9d0666d0a25d2b29f1ae233d2a0977180d97269df1888",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-a82c4922e4e8f5466d9bb3f94d27128e",
+      "recovery_commit": "bfefb6a6ef084bd8d47858e5c97ab6da6772e63f",
+      "recovery_blob": "2588a73ce1d1d0daf65ef0d7ad3a574273936986"
+    },
+    {
+      "person_id": "hamul",
+      "reference": "Genesis 46:12",
+      "original": {
+        "path": "production/portraits/originals/hamul.png",
+        "sha256": "c147399ba68c08162db2a3dc977474537a9f8d4bc1e14f665598db54024466a9",
+        "bytes": 3476348
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hamul-7bf8463454b55b7a219f73d08e290e9a.json",
+        "sha256": "60bd77771b58a3e0cdd616d8df27a8f51f1593ddf3571fb64942f8ae64d59117",
+        "bytes": 3104
+      },
+      "key": "hamul-key.jpg",
+      "key_sha256": "b4645d07be6f6a2837a20b447f348c2135118505d4fa4aac95e4167871c92960",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-b81c23edfd1685f665d17e8d8992bfb4",
+      "recovery_commit": "a87a5aed21a9f84db7ba1b031965e190550842c7",
+      "recovery_blob": "65cda266f890fa6be49e172f4af468486223a5fe"
+    },
+    {
+      "person_id": "tola",
+      "reference": "Genesis 46:13",
+      "original": {
+        "path": "production/portraits/originals/tola.png",
+        "sha256": "383c2e46015da4882e44f233af926e61bf3112feec65e793df4ea6cf198cf94b",
+        "bytes": 3349146
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/tola-28747633f08105ea42e6296c138a1a96.json",
+        "sha256": "897d7ea8e6c952c98c8a69b1e5546afeae4086a8055fb4f8961d760fc513e0f4",
+        "bytes": 3050
+      },
+      "key": "tola-key.jpg",
+      "key_sha256": "a7a5e1b3f912657d530b921e12aafefa123feab46d957ca7225b584746e2adee",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "refs/heads/recovery/portrait-668103615bf9181e03a640b95c33ed07",
+      "recovery_commit": "c7cc622de274b5ae2cab2289054efa0c027b7d67",
+      "recovery_blob": "d10ce705d51d7a1e1bb1fedcdbc087a80fdbaae7"
+    },
+    {
+      "person_id": "phuvah",
+      "reference": "Genesis 46:13",
+      "original": {
+        "path": "production/portraits/originals/phuvah.png",
+        "sha256": "777cfd9186f260d22fe179d217767e5258383e9ce7a648726bf049f24006e85d",
+        "bytes": 3584837
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/phuvah-54b7e47d1a07d57b9b714d52194b364e.json",
+        "sha256": "6b1c4633ecbac594f11fba49adb556aa252baa46b062604cc5bf164931ef4027",
+        "bytes": 3054
+      },
+      "key": "phuvah-key.jpg",
+      "key_sha256": "b042ab88330537fea0c5dea6a3674536b2150e064650a90368c1d410e511dc14",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-5ce5634572b626947372a6706609dd6c",
+      "recovery_commit": "2fc03d2551bf170d0470cc5d62604b7b18526748",
+      "recovery_blob": "d32695fce66becd073211b359d786fabf838f29c"
+    },
+    {
+      "person_id": "job-son-of-issachar",
+      "reference": "Genesis 46:13",
+      "original": {
+        "path": "production/portraits/originals/job-son-of-issachar.png",
+        "sha256": "cdb171a131b2b0a57076e5dca9d5ab25aa941bb3a1b42e1800a10ab650bfae71",
+        "bytes": 3354029
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/job-son-of-issachar-348de5811a4522b75ed9e13a759c570d.json",
+        "sha256": "309304831bc36506520d39f03367af7bef392258c212db31dc3ef9641569b317",
+        "bytes": 3230
+      },
+      "key": "job-son-of-issachar-key.jpg",
+      "key_sha256": "54cf269a1a54b683045819ea19d2745393140c42c9d0bfa9ae87331b49537d26",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-481df368c8507b58e8cd01d02ab156dc",
+      "recovery_commit": "2feb07ad5c8a5b0d1cfe7fa8f25b7f1f869e7879",
+      "recovery_blob": "1b1f78fe8d488d24b60dc3cefbe1090dda5438a9"
+    },
+    {
+      "person_id": "shimron",
+      "reference": "Genesis 46:13",
+      "original": {
+        "path": "production/portraits/originals/shimron.png",
+        "sha256": "c417aae4c873877cfca852e157f29efc8e86a0ea2c4120c7950ec02efb28479e",
+        "bytes": 3494799
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/shimron-758b9725eac3b945d1ba259e1c7b20f8.json",
+        "sha256": "550b2111d3725c30f5e81cc5a9e78925578ca11bbc68d5d407256a9f9406358d",
+        "bytes": 3095
+      },
+      "key": "shimron-key.jpg",
+      "key_sha256": "bb8f79a0c34902927a9c39c68e1d4d4fd3b5235e0bb947c9f2f2349806c3e87a",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "refs/heads/recovery/portrait-45054343843b67d9928033232d5cbe6c",
+      "recovery_commit": "7e03e829e6eea2a017cb717433a9244d2b9dd95c",
+      "recovery_blob": "abf67ceb68fa8c15eab742cf7de46631465050d2"
+    },
+    {
+      "person_id": "sered",
+      "reference": "Genesis 46:14",
+      "original": {
+        "path": "production/portraits/originals/sered.png",
+        "sha256": "755dffc234d16dee92cbcf2454edb806e680a705d0fa3e06800e591860f0c2e8",
+        "bytes": 3465890
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/sered-06d5d39dccb87a51b68bcabf880b6757.json",
+        "sha256": "c3110adaa20e2bdc5b57fad1f3ef556fe44b82983aba32b5e54e51e4c6252b37",
+        "bytes": 3082
+      },
+      "key": "sered-key.jpg",
+      "key_sha256": "251e2e990bfcb64e8a8a61a5fa9f8f4587d30d9a3482f38ddde1b3c1129330d2",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-26cccb98042c75de2075ad8e4a9e2bff",
+      "recovery_commit": "1ec732da343b714a8b00703febfb813e6d3f3759",
+      "recovery_blob": "d0b196d0717b4f99c55448258be94dafbb4e6221"
+    },
+    {
+      "person_id": "elon-son-of-zebulun",
+      "reference": "Genesis 46:14",
+      "original": {
+        "path": "production/portraits/originals/elon-son-of-zebulun.png",
+        "sha256": "fabb71ae5673a845e3e777cb66b05e27a4461bf17c57227404742011e4569901",
+        "bytes": 3466118
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/elon-son-of-zebulun-b321e924caa0ee31054dd48fe0b2b59e.json",
+        "sha256": "a6a5aed6e9946a0e7d5585ba8e2f12bd4df1aac9e2d890124671eb2200f5af1e",
+        "bytes": 3110
+      },
+      "key": "elon-son-of-zebulun-key.jpg",
+      "key_sha256": "cc1102eaef9e676d69e6dcc2686db3d3e899b8962850d88a8d1219b631b7f77d",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-754b177f32795db4f7b11f73d33eeb86",
+      "recovery_commit": "e0822e6142921d1cfee53998ae7a0d3bd4752a80",
+      "recovery_blob": "18b41b26fe89683e236b5c49bf61d0e4c00b9713"
+    },
+    {
+      "person_id": "jahleel",
+      "reference": "Genesis 46:14",
+      "original": {
+        "path": "production/portraits/originals/jahleel.png",
+        "sha256": "382273d3866b2bd6fecc09f5262ebbb8b7f24b0a3263a32762a36e06f8df5c8a",
+        "bytes": 3515374
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jahleel-6aaab3dd97fb8374b6827bd3784453a3.json",
+        "sha256": "150552ac7950493d37fb7d4fcc066c0d566d13cc689ed7c27328eeff3e047cd4",
+        "bytes": 3224
+      },
+      "key": "jahleel-key.jpg",
+      "key_sha256": "3d7adeea564ea62537552e47284a82e426d29c4614123f28f895412811db7f2c",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "refs/heads/recovery/portrait-9c6f1d776817e8c26b2b05390eb22928",
+      "recovery_commit": "2393f19a938dab7f8257abaab7415e6dff0ebeb4",
+      "recovery_blob": "af6cdb134380d4a9c2866e411992e9590b189d22"
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      3294,
+      4704
+    ],
+    "sha256": "487382b92de0e7d4cfa6ed13c43316c9aeb474ebb9dc33a2c19b197ba04ce345",
+    "bytes": 5025970
+  }
+}
