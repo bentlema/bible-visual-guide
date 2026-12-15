@@ -8860,6 +8860,87 @@
         "sha256": "65ca49a543f8563d13209e2247da7ed32f76562a8ca47012f90a8cc80268fa8e",
         "bytes": 3102
       }
+    },
+    "zerah-son-of-reuel": {
+      "id": "e8ddcb6fa9b704d4062ec99cfb40a9a3",
+      "attempt": "aad0e63db04eee3588acfaa922a24abd",
+      "dispatch": "bc416d10d9fe0ceb9cd5a069c95ad69d",
+      "worker": "foreground",
+      "session": "omar-one-r50038pm",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T03:09:32+00:00",
+      "assigned_from": "cd89d34474092fd80d4cbb6a881e22c010bde48f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-omar-mizzah-one/admission.json",
+        "sha256": "3abde8bbbd8ff2a6b5222483274562bddfe33a1dc3ae1bb8cd67c4cecabf47d3",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/zerah-son-of-reuel-v1.txt",
+        "bytes": 1252,
+        "sha256": "61effdb75256dc930dfeed6ba12475af002b8a0761f4d016c94418933c1c7c87"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "b7060b0ae58b58648549aa835bf32632d333857bf82224dd18b488c321222d31"
+    },
+    "shammah": {
+      "id": "3f14125498b7eb208df64d2466e82335",
+      "attempt": "337bf56ad6afb7a8afd0c5e86be5be61",
+      "dispatch": "1ed36965dd1eba8892c15623ce1ef2e3",
+      "worker": "foreground",
+      "session": "bvg-inputs-6AqqmDnc",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T03:09:32+00:00",
+      "assigned_from": "cd89d34474092fd80d4cbb6a881e22c010bde48f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-omar-mizzah-two/admission.json",
+        "sha256": "f20737940e6d734bb9752339fabd395163aa91bdbee621bd9cbcf5ec2f7edcc2",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/shammah-v1.txt",
+        "bytes": 1272,
+        "sha256": "d243dca27096795939944fb54cf311c3cc3e11a410564233e10954cf146ef1ad"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "d86361d13f59ed370dfbd0c8aea7f54b48581f696892cb4bf76491e98413d3b8"
+    },
+    "mizzah": {
+      "id": "a47bf8905c9efe32ad5a8e4a2d021d67",
+      "attempt": "371d311e2c208e072fa675ea88872419",
+      "dispatch": "ba509971a0805687815ee75fd6b54ab7",
+      "worker": "foreground",
+      "session": "portrait-third-06n7l_oo",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T03:09:32+00:00",
+      "assigned_from": "cd89d34474092fd80d4cbb6a881e22c010bde48f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-omar-mizzah-third/admission.json",
+        "sha256": "ac9cd98c891c609277597b48fc887645dc0ff432000a0cb6101b66f6308d808f",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/mizzah-v1.txt",
+        "bytes": 1271,
+        "sha256": "dfc21d4100f223d90d10e521e1278de417c514d1c53d58ea4a31bb7d2745b729"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "5972391ec07f6fabf863229425a5295e5b79ae8f1babdbf0dbad7603bac9c03a"
     }
   },
   "retired_zero_call_assignments": {
