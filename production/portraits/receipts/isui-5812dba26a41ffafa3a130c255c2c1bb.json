@@ -1,0 +1,49 @@
+{
+  "person_id": "isui",
+  "id": "712f17ec3bbfeeab852f92315793760c",
+  "attempt": "5812dba26a41ffafa3a130c255c2c1bb",
+  "dispatch": "a351789ccc2bd1f1f693d2ec9738a0e1",
+  "worker": "foreground",
+  "session": "50dacacb-92db-41b7-b8c1-26f69718cf53",
+  "state": "saved",
+  "authorized_at": "2026-12-15T16:05:43+00:00",
+  "assigned_from": "6fde9310005971ce53e88ae4aa13e0e5680a40bf",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-isui-slot1-50dacacb/admission.json",
+    "sha256": "ee358bdb028ba5155fb39684d8637c1071a7f4de65719204b157ce3c9b499b74",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/isui-v1.txt",
+    "bytes": 1217,
+    "sha256": "dfb5b9e37128bb01a7487017239eeb60f672ca199554fdbd7e08f0525963c350"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "e20db17b59da9c729b9802597b354d91e82231bb04d9b967f851975988c856c3",
+  "dispatch_head": "fcbfb80233a676fd5b20bcaf2cb448849aec754e",
+  "saved_at": "2026-12-15T16:07:32+00:00",
+  "original": {
+    "path": "production/portraits/originals/isui.png",
+    "sha256": "430fae2486e0053b0806da5796cddd18be0ab6103b088d3062b778a2937ebf1e",
+    "bytes": 3443982
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Isui. Identity in Genesis 46:17: Son of Asher. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide midface, tapered chin. Eyes: hooded brown eyes, level brows. Nose: long nose with a slightly downturned tip. Hair: black close curls, high forehead. Complexion: olive with a golden undertone. Build: long-limbed, narrow frame. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/fcbfb80233a676fd5b20bcaf2cb448849aec754e#dispatch-a351789ccc2bd1f1f693d2ec9738a0e1",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T16:06:23.300Z",
+  "returned_at": "2026-12-15T16:06:41.878Z"
+}

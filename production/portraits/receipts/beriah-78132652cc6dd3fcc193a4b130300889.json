@@ -1,0 +1,49 @@
+{
+  "person_id": "beriah",
+  "id": "fe2b16ed846ed5de0f164042958418da",
+  "attempt": "78132652cc6dd3fcc193a4b130300889",
+  "dispatch": "f8a0102633f31212827dd4daf6af177f",
+  "worker": "foreground",
+  "session": "slot2-c4d217ccbdfbf90a5f8e1753",
+  "state": "saved",
+  "authorized_at": "2026-12-15T16:05:43+00:00",
+  "assigned_from": "6fde9310005971ce53e88ae4aa13e0e5680a40bf",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-beriah-slot2-c4d217cc/admission.json",
+    "sha256": "20a0700e6eeb36744c556084c9e9eeba2fe1c9fd92dfce82cd8af06cdabc5125",
+    "bytes": 448
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/beriah-v1.txt",
+    "bytes": 1213,
+    "sha256": "9dcd4d4021b70bec29ce7ae281e85402df3425637ec6cac498d58c8e66992d65"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "468fec5a53aa2ff6c1d61200862e1e6f54bf5072c0451eec437cd9ebf633decc",
+  "dispatch_head": "fcbfb80233a676fd5b20bcaf2cb448849aec754e",
+  "saved_at": "2026-12-15T16:07:33+00:00",
+  "original": {
+    "path": "production/portraits/originals/beriah.png",
+    "sha256": "3e68813d5fb661fdcbaf196bba0e0223d387532030650e0d83fc87c05e5c1766",
+    "bytes": 3548595
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Beriah. Identity in Genesis 46:17: Son of Asher. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: narrow face, pronounced chin. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: high bridge, blunt tip. Hair: thick coarse black waves, even hairline. Complexion: warm deep brown. Build: long-limbed, narrow frame. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a gently concave upper bridge of the nose. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/fcbfb80233a676fd5b20bcaf2cb448849aec754e#dispatch-f8a0102633f31212827dd4daf6af177f",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T16:06:16Z",
+  "returned_at": "2026-12-15T16:06:39Z"
+}
