@@ -13855,6 +13855,87 @@
         "sha256": "1a66d95b0f4197c6ddb2549f4b876e8613cc3a3861b8d85f4d5a9c885fdd8f4b",
         "bytes": 3100
       }
+    },
+    "naaman": {
+      "id": "b2801f24f7ad56912018a138aa132009",
+      "attempt": "849d04e063997c7357e9bb536aa25ab1",
+      "dispatch": "1eac7959bdefd40e2b60e8092d9e3291",
+      "worker": "foreground",
+      "session": "894d4509-d2b7-470b-abb6-2038d30a9437",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T17:06:29+00:00",
+      "assigned_from": "678c7ce6f9737bc63a2cc67c8c9414512b06b23b",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-naaman-slot1-894d4509/admission.json",
+        "sha256": "3b36720ffe55d89032888f074764cc463a66d0a36ca75e8391655394b2ce8f1e",
+        "bytes": 448
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/naaman-v1.txt",
+        "bytes": 1232,
+        "sha256": "4557588d3485026cd92865531e8bc557b5425e9e38bdd71472099eea4064a8e4"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "ef1af7d3625f9460502409be1ea34fed7a05d2b854b4b78b596e04fccd8e2c1c"
+    },
+    "ehi": {
+      "id": "4029408ad5a1b69dc8ed132aab3b9e7e",
+      "attempt": "2cb39ed43897539381aacf320c346e4b",
+      "dispatch": "b6bf547c011906cf9a9c25545de90917",
+      "worker": "foreground",
+      "session": "e7e22b5246c42476fdc9058dc1eba48b",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T17:06:29+00:00",
+      "assigned_from": "678c7ce6f9737bc63a2cc67c8c9414512b06b23b",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-ehi-e7e22b/admission.json",
+        "sha256": "3fc61c6e7594fc6743a2f07cbb6be6c6d6a9efbf692d4dede88865f4730c268c",
+        "bytes": 426
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/ehi-v1.txt",
+        "bytes": 1230,
+        "sha256": "8e31f5361bc7bf3b9ef8fdc3b6202a65667e8155edfa488d954f08c03c14b0fc"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "c5d6b71804bf6f7abc8d1afea7aff2ab380ec173048df166444e06381eaba99e"
+    },
+    "rosh": {
+      "id": "0937c0fc74d8f94056ae1aa3b7181888",
+      "attempt": "9e2d40e54340498c8a08abf8c68a593f",
+      "dispatch": "2cf30b97fbb2a934c491c404baa584ef",
+      "worker": "foreground",
+      "session": "rosh-slot-ok3l4qk3",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T17:06:29+00:00",
+      "assigned_from": "678c7ce6f9737bc63a2cc67c8c9414512b06b23b",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-rosh-guni-ok3l4qk3/admission.json",
+        "sha256": "57cd4202eb3ea0f4a4255541bef1a73b44302306fce7a6a54b3af4cf2da8e1b6",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/rosh-v1.txt",
+        "bytes": 1221,
+        "sha256": "b55f636c8e7cea6edc8dd91d7d1c22e89f2e0425c79b1f7090f2c78f27b871ac"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "57267ba395ba09c226ce5fea62083c1f8bbd34c6b4dc3d9a9e1fd99144091fdd"
     }
   },
   "retired_zero_call_assignments": {
