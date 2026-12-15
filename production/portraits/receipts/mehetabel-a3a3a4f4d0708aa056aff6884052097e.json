@@ -1,0 +1,49 @@
+{
+  "person_id": "mehetabel",
+  "id": "14032b1867ff2ea1727c7f9e4511766e",
+  "attempt": "a3a3a4f4d0708aa056aff6884052097e",
+  "dispatch": "24e9485dcd07cb8aee77d7c6ac12948e",
+  "worker": "foreground",
+  "session": "slot2-3e7630a49675450bbbb387c7d7ae6074",
+  "state": "saved",
+  "authorized_at": "2026-12-15T08:10:03+00:00",
+  "assigned_from": "80422578dddec56f49899c22252e2fee186b2444",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-hadad-matred-second/admission.json",
+    "sha256": "07ac3cc32334d272a7f779bc2e1557d357d362140438ec36209ce14292fec350",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/mehetabel-v1.txt",
+    "bytes": 1316,
+    "sha256": "cd2b9ab200ad00cdf04360a25168b13c2fa38b0342dfb26af40764f9a276c17a"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "a563b3a9923c079494d214603e4eef0ffe37e7958f848826f7aa9af2bd918699",
+  "dispatch_head": "22122673d3b2d8cb9e0a54924e33f2f30cae847c",
+  "saved_at": "2026-12-15T08:11:46+00:00",
+  "original": {
+    "path": "production/portraits/originals/mehetabel.png",
+    "sha256": "5b466e490564aa3734e31c733298fb6ae85a4cf68f0316d751658b78b377469b",
+    "bytes": 3636092
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Mehetabel. Identity in Genesis 36:39: Wife of King Hadar. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: Long oval face, rounded chin and softly raised cheekbones. Eyes: Hooded brown eyes under low level brows; broad space between the eyes. Nose: Straight slim bridge with a softly rounded tip. Hair: Chestnut waves divided at a pronounced widow’s peak. Complexion: medium brown with copper undertones. Build: medium build, long neck. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/22122673d3b2d8cb9e0a54924e33f2f30cae847c",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T08:10:42Z",
+  "returned_at": "2026-12-15T08:11:03Z"
+}

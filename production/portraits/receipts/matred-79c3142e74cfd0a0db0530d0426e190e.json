@@ -1,0 +1,49 @@
+{
+  "person_id": "matred",
+  "id": "dfaddeff720394a54c93b5cc209ffcff",
+  "attempt": "79c3142e74cfd0a0db0530d0426e190e",
+  "dispatch": "18eebf0b76e8e981ddecd8f6f9e0b522",
+  "worker": "foreground",
+  "session": "third-031a6f0b037c4bfd85b0a9db9d5ba83e",
+  "state": "saved",
+  "authorized_at": "2026-12-15T08:10:03+00:00",
+  "assigned_from": "80422578dddec56f49899c22252e2fee186b2444",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-hadad-matred-third/admission.json",
+    "sha256": "19563650bae99d4409ce91b2765d7d0ad69fc59abd1c0440181618d25d711c65",
+    "bytes": 442
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/matred-v1.txt",
+    "bytes": 1247,
+    "sha256": "763abbf64544a95d7856cca8c484979312ca741b4211eea13144fcd5151fa288"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "997b027bc2fd654755f57144e5801c458969ddf4a0a382b191a593847dad6114",
+  "dispatch_head": "22122673d3b2d8cb9e0a54924e33f2f30cae847c",
+  "saved_at": "2026-12-15T08:11:46+00:00",
+  "original": {
+    "path": "production/portraits/originals/matred.png",
+    "sha256": "a0976728db82ce349bf86c3a63324a75cb9513fdebeff84dea9021d9ce053237",
+    "bytes": 3373977
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1199,
+    "height": 1312
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Matred. Identity in Genesis 36:39: Parent of Mehetabel. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: short nose with a softly upturned tip. Hair: black close curls, high forehead. Complexion: medium brown with copper undertones. Build: broad torso, short neck. Garment: oatmeal-colored woven tunic with muted rust edging. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/22122673d3b2d8cb9e0a54924e33f2f30cae847c#dispatch-18eebf0b76e8e981ddecd8f6f9e0b522",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T08:10:45.162Z",
+  "returned_at": "2026-12-15T08:11:03.925Z"
+}

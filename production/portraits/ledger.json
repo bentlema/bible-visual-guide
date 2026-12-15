@@ -10487,7 +10487,7 @@
       "dispatch": "96983b06f594c61c9410b8323596b268",
       "worker": "foreground",
       "session": "2cf9ecc4-5e4d-4216-ba57-c8462cf9d438",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T08:10:03+00:00",
       "assigned_from": "80422578dddec56f49899c22252e2fee186b2444",
       "execution_kind": "independent-portrait-batch",
@@ -10506,7 +10506,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "ea349ea978fc5ead437ede1e357f49600c7445b72d6c5b1abb7487bbd5f1bf94"
+      "profile_record_sha256": "ea349ea978fc5ead437ede1e357f49600c7445b72d6c5b1abb7487bbd5f1bf94",
+      "dispatch_head": "22122673d3b2d8cb9e0a54924e33f2f30cae847c",
+      "saved_at": "2026-12-15T08:11:45+00:00",
+      "original": {
+        "path": "production/portraits/originals/hadar-king-of-edom.png",
+        "sha256": "3bac499846ab0632a6e0e58b26834f653bd67ee9f9e5b45086faefa579dcc648",
+        "bytes": 3514825
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hadar-king-of-edom-e296bddc4511bdd2105ae55f39173281.json",
+        "sha256": "2e196b5647ab0efaa71c0fc0248cff03bcf7444b838eba6d3566cddf6498caba",
+        "bytes": 3086
+      }
     },
     "mehetabel": {
       "id": "14032b1867ff2ea1727c7f9e4511766e",
@@ -10514,7 +10532,7 @@
       "dispatch": "24e9485dcd07cb8aee77d7c6ac12948e",
       "worker": "foreground",
       "session": "slot2-3e7630a49675450bbbb387c7d7ae6074",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T08:10:03+00:00",
       "assigned_from": "80422578dddec56f49899c22252e2fee186b2444",
       "execution_kind": "independent-portrait-batch",
@@ -10533,7 +10551,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "a563b3a9923c079494d214603e4eef0ffe37e7958f848826f7aa9af2bd918699"
+      "profile_record_sha256": "a563b3a9923c079494d214603e4eef0ffe37e7958f848826f7aa9af2bd918699",
+      "dispatch_head": "22122673d3b2d8cb9e0a54924e33f2f30cae847c",
+      "saved_at": "2026-12-15T08:11:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/mehetabel.png",
+        "sha256": "5b466e490564aa3734e31c733298fb6ae85a4cf68f0316d751658b78b377469b",
+        "bytes": 3636092
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/mehetabel-a3a3a4f4d0708aa056aff6884052097e.json",
+        "sha256": "505d8f683931900fb9804b21a631e7dbdbe8bc477ed5a64c188107c7924eeb10",
+        "bytes": 3146
+      }
     },
     "matred": {
       "id": "dfaddeff720394a54c93b5cc209ffcff",
@@ -10541,7 +10577,7 @@
       "dispatch": "18eebf0b76e8e981ddecd8f6f9e0b522",
       "worker": "foreground",
       "session": "third-031a6f0b037c4bfd85b0a9db9d5ba83e",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T08:10:03+00:00",
       "assigned_from": "80422578dddec56f49899c22252e2fee186b2444",
       "execution_kind": "independent-portrait-batch",
@@ -10560,7 +10596,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "997b027bc2fd654755f57144e5801c458969ddf4a0a382b191a593847dad6114"
+      "profile_record_sha256": "997b027bc2fd654755f57144e5801c458969ddf4a0a382b191a593847dad6114",
+      "dispatch_head": "22122673d3b2d8cb9e0a54924e33f2f30cae847c",
+      "saved_at": "2026-12-15T08:11:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/matred.png",
+        "sha256": "a0976728db82ce349bf86c3a63324a75cb9513fdebeff84dea9021d9ce053237",
+        "bytes": 3373977
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1199,
+        "height": 1312
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/matred-79c3142e74cfd0a0db0530d0426e190e.json",
+        "sha256": "254f9dec9e36c23da113f6b43d76d0f615a53a8b8021e36d0e60677b2bc5c3f3",
+        "bytes": 3117
+      }
     }
   },
   "retired_zero_call_assignments": {
