@@ -9265,6 +9265,87 @@
         "sha256": "91a21fdf530c532773dea514c71da00821780819af7dc7ac230fa32a620fce0d",
         "bytes": 3056
       }
+    },
+    "hori": {
+      "id": "333506fac3f2f6d37d8959d63818a42a",
+      "attempt": "73f31e91a87e4c2b0c21404bbca5f24b",
+      "dispatch": "d2692016c65303e2e7014231ba5d72a4",
+      "worker": "foreground",
+      "session": "seir-one-Ki9Vy182",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T04:09:17+00:00",
+      "assigned_from": "ebf6902c69f819ecdc3527b9b9a996aa43ae27d3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-seir-alvan-one/admission.json",
+        "sha256": "a31f3a6b6cf930d3c30358e3bf5ba18fcc6845e9798626335c6d73493cafb2c0",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hori-v1.txt",
+        "bytes": 1257,
+        "sha256": "f46b0dd432d987d8a5e000d6fee8eb62df9384b9448d592f178c58f7281c988f"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "48c7d5a4c373ad0d7727d552e6afd434c10afb5ace1f11bbf7d8b2de83b003ad"
+    },
+    "hemam": {
+      "id": "0234f8e72ef7903e042879c4108fd753",
+      "attempt": "198501df2196e108d600130bbdc5dc1d",
+      "dispatch": "b1141cce6f68b489375d18c4e7ca95ff",
+      "worker": "foreground",
+      "session": "lotan-x9ucndv5",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T04:09:17+00:00",
+      "assigned_from": "ebf6902c69f819ecdc3527b9b9a996aa43ae27d3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-seir-alvan-two/admission.json",
+        "sha256": "a9f1740f180273f0d33b70d2c200e3deb95fb1d89d7283618f030c67456b13c5",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hemam-v1.txt",
+        "bytes": 1228,
+        "sha256": "8a42e68e7948c29b67fe9378eb0cd4ffaeaa1b014f81ed9f99fd9f7787472934"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "b224f484068dbb3d64c8833d018661efe966f10f736de3f2c54e67343dccd29e"
+    },
+    "alvan": {
+      "id": "0ad2f7b94bc5384fb2708971c9f60559",
+      "attempt": "9cd24e57848ddcc585bba2ab8227738d",
+      "dispatch": "44aa9c56d169abfb598171c6d7fe562c",
+      "worker": "foreground",
+      "session": "seir-three-LYa9dwRj",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T04:09:17+00:00",
+      "assigned_from": "ebf6902c69f819ecdc3527b9b9a996aa43ae27d3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-seir-alvan-third/admission.json",
+        "sha256": "060d0ed8c3f5f22e88fc3cd8382eaf05ed4f809e672b901ab7b2ae263934ca72",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/alvan-v1.txt",
+        "bytes": 1240,
+        "sha256": "fe340f15a332227c99d2cc8c0ca65e06a7f1afa29d29e0fef321749444df6c71"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "5d9813ae81d7bfc9882ec539a26de30e1f535812aaec828c47f7729aa9ca64fc"
     }
   },
   "retired_zero_call_assignments": {
