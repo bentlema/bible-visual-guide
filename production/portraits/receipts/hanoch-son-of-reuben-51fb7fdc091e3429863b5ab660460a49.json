@@ -1,0 +1,49 @@
+{
+  "person_id": "hanoch-son-of-reuben",
+  "id": "55545516451389f3aef3b9c62e937e11",
+  "attempt": "51fb7fdc091e3429863b5ab660460a49",
+  "dispatch": "9a0b19c1a334d6dd0240b0759111dbfe",
+  "worker": "foreground",
+  "session": "3c241b73-3db3-4600-a660-0450256050de",
+  "state": "saved",
+  "authorized_at": "2026-12-15T12:07:01+00:00",
+  "assigned_from": "4b0c01a285388a95bd456d7a97397afa2a4bdb16",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-2/admission.json",
+    "sha256": "a88d04edaac291cb8d5d488b48ffb4d70d4b1e00776bbbbfe36cdf58d4f26b67",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/hanoch-son-of-reuben-v1.txt",
+    "bytes": 1206,
+    "sha256": "cc83bc0f6ffa87b1fb2352c790920536f8f85643c8908ea878e4d47df2033329"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "e26b415dc5a558a360a19bc5496d01d8fd37b8b6c6323380e5ef5e01ea16b676",
+  "dispatch_head": "c0f2e7e29fa167c86a5be9323080cf86f93b74c2",
+  "saved_at": "2026-12-15T12:08:40+00:00",
+  "original": {
+    "path": "production/portraits/originals/hanoch-son-of-reuben.png",
+    "sha256": "37216dcd328658b0035f6d44da348cf2272cf318b964fd341bcc3f5eacdffb58",
+    "bytes": 3291192
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Hanoch. Identity in Genesis 46:9: Son of Reuben. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: narrow face, pronounced chin. Eyes: close-set umber eyes, soft broken brow arch. Nose: angular bridge, broad rounded base. Hair: black close curls, high forehead. Complexion: sun-browned tan. Build: tall, sloping shoulders. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a shallow hollow below the lower lip. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/c0f2e7e29fa167c86a5be9323080cf86f93b74c2#dispatch-9a0b19c1a334d6dd0240b0759111dbfe",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T12:07:40.311592751Z",
+  "returned_at": "2026-12-15T12:08:00.507954765Z"
+}

@@ -1,0 +1,49 @@
+{
+  "person_id": "phallu",
+  "id": "685d31739a13f06e3e70c80dbd336190",
+  "attempt": "d9ad25d615dae2760b8965d8359c2442",
+  "dispatch": "f6646cae9aca833a70889dd463f21852",
+  "worker": "foreground",
+  "session": "74e19d60-538c-4174-b07c-c3964b748a80",
+  "state": "saved",
+  "authorized_at": "2026-12-15T12:07:01+00:00",
+  "assigned_from": "4b0c01a285388a95bd456d7a97397afa2a4bdb16",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-3/admission.json",
+    "sha256": "f6a238d56891e5350b4cbea7937e4cabd33f12ac490be32ef4e2c9c728140058",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/phallu-v1.txt",
+    "bytes": 1211,
+    "sha256": "a3a4aa52b5f4eb5464dc1720c1731cb7c9103ad25eb0bd743bb74b0d03bfb326"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "504f54d07e19ab283e63cab3aaece2bec853a38c0d0f11a594477cf749fc89d0",
+  "dispatch_head": "c0f2e7e29fa167c86a5be9323080cf86f93b74c2",
+  "saved_at": "2026-12-15T12:08:40+00:00",
+  "original": {
+    "path": "production/portraits/originals/phallu.png",
+    "sha256": "b9ff65fc0a39f90aeddc04657adba5c41cba065bc9279c0c648301defd97c431",
+    "bytes": 3522350
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Phallu. Identity in Genesis 46:9: Son of Reuben. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide midface, tapered chin. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: straight bridge, rounded tip. Hair: black close curls, high forehead. Complexion: sun-browned tan. Build: compact torso, broad shoulders. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a shallow hollow below the lower lip. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/c0f2e7e29fa167c86a5be9323080cf86f93b74c2#dispatch-f6646cae9aca833a70889dd463f21852",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T12:07:45Z",
+  "returned_at": "2026-12-15T12:08:05Z"
+}

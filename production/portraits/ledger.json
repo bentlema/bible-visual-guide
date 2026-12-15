@@ -11972,7 +11972,7 @@
       "dispatch": "500321d57efebd977c81d2b907629d1a",
       "worker": "foreground",
       "session": "5a20aecb-07c9-42f9-ba16-4a1049930e0a",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T12:07:01+00:00",
       "assigned_from": "4b0c01a285388a95bd456d7a97397afa2a4bdb16",
       "execution_kind": "independent-portrait-batch",
@@ -11991,7 +11991,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "87f7f2bc604eed3978e35be08eeb1f6d98a55e97d70bef9f49ab7ab0a25ca2c1"
+      "profile_record_sha256": "87f7f2bc604eed3978e35be08eeb1f6d98a55e97d70bef9f49ab7ab0a25ca2c1",
+      "dispatch_head": "c0f2e7e29fa167c86a5be9323080cf86f93b74c2",
+      "saved_at": "2026-12-15T12:08:40+00:00",
+      "original": {
+        "path": "production/portraits/originals/josephs-steward.png",
+        "sha256": "36dedc555efafc98cc1cb6199a96a248d5d55da3bfe5fa6359309f0b1d373974",
+        "bytes": 3318232
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/josephs-steward-7bd77d352630dbc21b74418c92475324.json",
+        "sha256": "c0925ddc7ed180cb440bb78b2b90caa6531f7d35383fb88560e8c1d9045d50e3",
+        "bytes": 3239
+      }
     },
     "hanoch-son-of-reuben": {
       "id": "55545516451389f3aef3b9c62e937e11",
@@ -11999,7 +12017,7 @@
       "dispatch": "9a0b19c1a334d6dd0240b0759111dbfe",
       "worker": "foreground",
       "session": "3c241b73-3db3-4600-a660-0450256050de",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T12:07:01+00:00",
       "assigned_from": "4b0c01a285388a95bd456d7a97397afa2a4bdb16",
       "execution_kind": "independent-portrait-batch",
@@ -12018,7 +12036,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "e26b415dc5a558a360a19bc5496d01d8fd37b8b6c6323380e5ef5e01ea16b676"
+      "profile_record_sha256": "e26b415dc5a558a360a19bc5496d01d8fd37b8b6c6323380e5ef5e01ea16b676",
+      "dispatch_head": "c0f2e7e29fa167c86a5be9323080cf86f93b74c2",
+      "saved_at": "2026-12-15T12:08:40+00:00",
+      "original": {
+        "path": "production/portraits/originals/hanoch-son-of-reuben.png",
+        "sha256": "37216dcd328658b0035f6d44da348cf2272cf318b964fd341bcc3f5eacdffb58",
+        "bytes": 3291192
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hanoch-son-of-reuben-51fb7fdc091e3429863b5ab660460a49.json",
+        "sha256": "89c3e1e9c480135517ee84b4b54f14580f42bcb7e0f13f4585238f2a8a7d21ae",
+        "bytes": 3129
+      }
     },
     "phallu": {
       "id": "685d31739a13f06e3e70c80dbd336190",
@@ -12026,7 +12062,7 @@
       "dispatch": "f6646cae9aca833a70889dd463f21852",
       "worker": "foreground",
       "session": "74e19d60-538c-4174-b07c-c3964b748a80",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T12:07:01+00:00",
       "assigned_from": "4b0c01a285388a95bd456d7a97397afa2a4bdb16",
       "execution_kind": "independent-portrait-batch",
@@ -12045,7 +12081,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "504f54d07e19ab283e63cab3aaece2bec853a38c0d0f11a594477cf749fc89d0"
+      "profile_record_sha256": "504f54d07e19ab283e63cab3aaece2bec853a38c0d0f11a594477cf749fc89d0",
+      "dispatch_head": "c0f2e7e29fa167c86a5be9323080cf86f93b74c2",
+      "saved_at": "2026-12-15T12:08:40+00:00",
+      "original": {
+        "path": "production/portraits/originals/phallu.png",
+        "sha256": "b9ff65fc0a39f90aeddc04657adba5c41cba065bc9279c0c648301defd97c431",
+        "bytes": 3522350
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/phallu-d9ad25d615dae2760b8965d8359c2442.json",
+        "sha256": "2d2498a5febf434acb937cc4249387f59ba24f258ffaac0f79bce11cb74ee488",
+        "bytes": 3072
+      }
     }
   },
   "retired_zero_call_assignments": {
