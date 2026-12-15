@@ -10075,6 +10075,87 @@
         "sha256": "639b4822c6a4670555320314d695f28191714a9487d63c4df2fa2dbeade8a59b",
         "bytes": 3139
       }
+    },
+    "beor-father-of-bela": {
+      "id": "500fdfaefafb8c747a7391a2e0a4efa6",
+      "attempt": "ad3328fbccf1bf231df59bd73cdb3c01",
+      "dispatch": "593455d35ba447b8191b6b9340531444",
+      "worker": "foreground",
+      "session": "bilhan-one-mfmA0BAC",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T06:08:37+00:00",
+      "assigned_from": "9be79f1d53dafc703c8920f70c1b0964a3dc9c73",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-bilhan-husham-one/admission.json",
+        "sha256": "a0ff0a8101f6ad9cf5841655bf1f77de222b0215a67d9016417a45717f6a931c",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/beor-father-of-bela-v1.txt",
+        "bytes": 1215,
+        "sha256": "3d97dad96409a1fbea28e2437ed61824ba9180681467474818ea071d407c3af6"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "5368ffa3a5c40d1f95a14fb676ed3750694f09fa924b7690c13f57fc4cada53b"
+    },
+    "jobab-king-of-edom": {
+      "id": "c5ac7e09379c98f84dcd8da3961c96a9",
+      "attempt": "3bd4981ed9f32bf81c654f89ddb88342",
+      "dispatch": "97a29419041051bcd74459fc8a8756eb",
+      "worker": "foreground",
+      "session": "zaavan-two-XTEcYPKY",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T06:08:37+00:00",
+      "assigned_from": "9be79f1d53dafc703c8920f70c1b0964a3dc9c73",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-bilhan-husham-two/admission.json",
+        "sha256": "77292963b7af54ca659ce95653c3ba876607ee08c2ed13c9a2ec2fe4359d634d",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/jobab-king-of-edom-v1.txt",
+        "bytes": 1270,
+        "sha256": "be441fcd006a89ba7df6602f91af9da840fd766d913e78a407370c1b2d8b95b6"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "dd47cdfa567b4ba7e5e4601d934df138baf4b21df5ee3417ea009f299607b37a"
+    },
+    "husham": {
+      "id": "a8471f7fe20cfabca63b70f00d53ce00",
+      "attempt": "5a22fef19f16f9aaae40974a481e5338",
+      "dispatch": "a5d6483fec57eb9eeeaea5f9d347c17a",
+      "worker": "foreground",
+      "session": "akan-three-o__9wz0t",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T06:08:37+00:00",
+      "assigned_from": "9be79f1d53dafc703c8920f70c1b0964a3dc9c73",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-bilhan-husham-third/admission.json",
+        "sha256": "8c3e8d0429d4954383127a898772ad6e728191b334dea19e57dc6c4bc2b4b825",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/husham-v1.txt",
+        "bytes": 1224,
+        "sha256": "04f81247d5637b2f2e038970ca5c424bd5a09faa73ac57e87917ce0b7b02c751"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a1d9c88251229b038626ead6cdd1a80f65d691df2e0c6f8b0d1194c6f2c82a3d"
     }
   },
   "retired_zero_call_assignments": {
