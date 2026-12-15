@@ -20,11 +20,13 @@ At 16:10 MST on December 15, three foreground workers saved **3 exact originals 
 
 **328 of 387 people approved. 37 portraits await owner review.** The [preceding nine and earlier packets](https://github.com/bentlema/bible-visual-guide/commit/e6e0529f6068405ef5f6f5ca7b60a709e21f5d43) remain available. Matred v1 stays held.
 
-At 16:10 MST, `python3 scripts/portrait_throughput.py` on [full main](https://github.com/bentlema/bible-visual-guide/commit/39a6fe5a635b76185a5449be0b7f616aad196f5a) verified 12 originals in one hour, 43 in six hours, 127 since Boise midnight and 193 in 24 hours. The last 24 hours cover 192 distinct people, 92 above 100/day and 108 below 300/day. Provider capacity is unknown.
+At 16:18 MST, `python3 scripts/portrait_throughput.py` on [full main](https://github.com/bentlema/bible-visual-guide/commit/c2cd399364bde65cb81e335912c5f3c80a434471) verified 3 originals in one hour, 37 in six hours, 127 since Boise midnight and 190 in 24 hours across 189 distinct people. That is 89 people above 100/day and 111 below 300/day. Provider capacity is unknown.
 
 Occurrence `13469ba7-ac64-8323-acf4-51f9f16c9572` matched its completed nine-person result, the Libni–Nepheg receipts and [passing final CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49661366965). Occurrence `0c35ccfd-12d4-832e-8567-4c5a31cf2c07` was in progress at intake. No interrupted or repeated image calls in this batch.
 
 The [first save check](https://github.com/bentlema/bible-visual-guide/actions/runs/49670719023) caught a malformed dispatch fragment in Mishael’s receipt. The [correction](https://github.com/bentlema/bible-visual-guide/commit/39a6fe5a635b76185a5449be0b7f616aad196f5a) binds the receipt to the published charge and updates its ledger fingerprint. All three saved receipts passed the transaction validator against their charge after correction. All image bytes and recovery refs were preserved.
+
+The [corrective push passed CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49670865345). Its full validation finished with less time left than another measured charge, render, preservation and key cycle. The three foreground workers closed their slots. Six unused names received zero dispatches; select again from live main with fresh admissions, beginning with Zithri.
 
 ## Earlier worker trials
 
