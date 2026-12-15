@@ -1,0 +1,386 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-15T11:23:20-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_8e1676f10c70819186e51f15e9451522",
+    "packet_message_id": "Sentinel_34648723ca788191a9fcf99784c82d55",
+    "quote": "Approve Naaman through Guni",
+    "review_checkpoint": "cd0cd6bc23a31fb275ab003a4810054c09aa4f3e"
+  },
+  "scope": "Nine displayed v1 likenesses from Naaman through Guni.",
+  "source_commit": "f03be2a80bf02c76c12b3694c67ba126590e7ea4",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261215-naaman-guni/receipt.json",
+    "sha256": "ac40c6b5867d6732024f3f99702fb4393744521d76f0d663ed4b97237218ff7d",
+    "bytes": 8971
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261215-naaman-guni/comparison-key.jpg",
+    "sha256": "651d2d65a41348edfea011ddb815e4eb0aa28bd4382eb6a4590067435a66a510",
+    "bytes": 9344961
+  },
+  "verified_against": "01abc4dd2d0d2fa94d5d41003bc6453da882b4ab",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "naaman",
+      "name": "Naaman",
+      "reference": "Genesis 46:21",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "894d4509-d2b7-470b-abb6-2038d30a9437",
+      "dispatch": "1eac7959bdefd40e2b60e8092d9e3291",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "ef1af7d3625f9460502409be1ea34fed7a05d2b854b4b78b596e04fccd8e2c1c",
+      "prompt": {
+        "path": "production/portraits/prompts/naaman-v1.txt",
+        "bytes": 1232,
+        "sha256": "4557588d3485026cd92865531e8bc557b5425e9e38bdd71472099eea4064a8e4"
+      },
+      "original": {
+        "path": "production/portraits/originals/naaman.png",
+        "sha256": "e9bf727dab8fe3e73afa690aaff4d31fc2e1cebf8f3213a2305e846872355135",
+        "bytes": 3330174
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/naaman-849d04e063997c7357e9bb536aa25ab1.json",
+        "sha256": "2c49840728242415811bfaabb401c713e3e342c4af4aa35bc5cd8a05ef3a231a",
+        "bytes": 3095
+      },
+      "attempt": "849d04e063997c7357e9bb536aa25ab1",
+      "profile_pointer": "/people/naaman/profile_v1",
+      "assignment": "b2801f24f7ad56912018a138aa132009",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-naaman-guni/naaman-key.jpg",
+        "sha256": "29c7b57a354faddc203ae64de25335184c42415cd5859f805ffa18ede6d249e0",
+        "bytes": 953733
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ehi",
+      "name": "Ehi",
+      "reference": "Genesis 46:21",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "e7e22b5246c42476fdc9058dc1eba48b",
+      "dispatch": "b6bf547c011906cf9a9c25545de90917",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "c5d6b71804bf6f7abc8d1afea7aff2ab380ec173048df166444e06381eaba99e",
+      "prompt": {
+        "path": "production/portraits/prompts/ehi-v1.txt",
+        "bytes": 1230,
+        "sha256": "8e31f5361bc7bf3b9ef8fdc3b6202a65667e8155edfa488d954f08c03c14b0fc"
+      },
+      "original": {
+        "path": "production/portraits/originals/ehi.png",
+        "sha256": "aabd59a1b8647949a6dbf9ccacb74caa3b2d8c08a708d2176b1e7c5de101446f",
+        "bytes": 3351840
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ehi-2cb39ed43897539381aacf320c346e4b.json",
+        "sha256": "777fcf8c1dcdf5655e2c5a4687baf2e2ba1977886f6801b363142103cc0daee7",
+        "bytes": 3069
+      },
+      "attempt": "2cb39ed43897539381aacf320c346e4b",
+      "profile_pointer": "/people/ehi/profile_v1",
+      "assignment": "4029408ad5a1b69dc8ed132aab3b9e7e",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-naaman-guni/ehi-key.jpg",
+        "sha256": "3d6ab164cce40fac6d4131fddc4ec2619e082f025e555574b377236655b132a7",
+        "bytes": 1014088
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "rosh",
+      "name": "Rosh",
+      "reference": "Genesis 46:21",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "rosh-slot-ok3l4qk3",
+      "dispatch": "2cf30b97fbb2a934c491c404baa584ef",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "57267ba395ba09c226ce5fea62083c1f8bbd34c6b4dc3d9a9e1fd99144091fdd",
+      "prompt": {
+        "path": "production/portraits/prompts/rosh-v1.txt",
+        "bytes": 1221,
+        "sha256": "b55f636c8e7cea6edc8dd91d7d1c22e89f2e0425c79b1f7090f2c78f27b871ac"
+      },
+      "original": {
+        "path": "production/portraits/originals/rosh.png",
+        "sha256": "691d1565ca141a316bedd69f0a200d5b6f4b09e1d41bc0888e249c75b11f6919",
+        "bytes": 3498638
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/rosh-9e2d40e54340498c8a08abf8c68a593f.json",
+        "sha256": "7e1e25fcaa793eb9d616672eca334c1f9546a675a91cd3f37db75e1c3925aac4",
+        "bytes": 3057
+      },
+      "attempt": "9e2d40e54340498c8a08abf8c68a593f",
+      "profile_pointer": "/people/rosh/profile_v1",
+      "assignment": "0937c0fc74d8f94056ae1aa3b7181888",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-naaman-guni/rosh-key.jpg",
+        "sha256": "8370d48e62299b2a281465c5aa44812554d9d61131f32566dc3835018204172c",
+        "bytes": 1009022
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "muppim",
+      "name": "Muppim",
+      "reference": "Genesis 46:21",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "894d4509-d2b7-470b-abb6-2038d30a9437",
+      "dispatch": "69e85370ac9b15bf7fe568ca97ba5c1f",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "c9fe2f5cf8562a0ee225efc9fbfbd30f90ba08a79694e6b4a196f2685908f675",
+      "prompt": {
+        "path": "production/portraits/prompts/muppim-v1.txt",
+        "bytes": 1244,
+        "sha256": "50c99086ffa1933b8d2e23d5d900032fd2052ba792ea88464def76f66ac10f5b"
+      },
+      "original": {
+        "path": "production/portraits/originals/muppim.png",
+        "sha256": "5f22fc59dcfe85f9f8ebb245b17cc9eedfe4492efb482aaba578189bb50d6148",
+        "bytes": 3634933
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/muppim-c13656e32c2dd33ac2fe2ad099d8b6b4.json",
+        "sha256": "51916aa4e46674a5067fa59a7c68cfed53535a09d2ca843d89f33835474832e3",
+        "bytes": 3107
+      },
+      "attempt": "c13656e32c2dd33ac2fe2ad099d8b6b4",
+      "profile_pointer": "/people/muppim/profile_v1",
+      "assignment": "ee03ca912cfa2daa18b6c9ffc65b81f1",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-naaman-guni/muppim-key.jpg",
+        "sha256": "6f42a14f945cdb574f396c45de3463360431b9a8363ec8e502ce59a5b76757a8",
+        "bytes": 1078188
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "huppim",
+      "name": "Huppim",
+      "reference": "Genesis 46:21",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "e7e22b5246c42476fdc9058dc1eba48b",
+      "dispatch": "1d7dd7705f2d1f8af0ae02c43f1b0df3",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "0c53aaaace93736e5fb96db335b354ec8de4a908d5a3603d79deb47997463119",
+      "prompt": {
+        "path": "production/portraits/prompts/huppim-v1.txt",
+        "bytes": 1225,
+        "sha256": "ff0f1c98aba3e832df0c5024380c879b3fd7ffcc962c2875edd924af8b3808b2"
+      },
+      "original": {
+        "path": "production/portraits/originals/huppim.png",
+        "sha256": "4c37ed3d4e72a3d26f72aff7d07c631c5313fa73e7f9d76862e4f3133f253b0b",
+        "bytes": 3465012
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/huppim-dd63999dfd934c489a179551d2183b2b.json",
+        "sha256": "dfce8abee90b7b291250393af41a20683cb3cb26cbea8ba70f796df5df16aa5a",
+        "bytes": 3073
+      },
+      "attempt": "dd63999dfd934c489a179551d2183b2b",
+      "profile_pointer": "/people/huppim/profile_v1",
+      "assignment": "3d8b06a42b10daa9b319085658ed77f8",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-naaman-guni/huppim-key.jpg",
+        "sha256": "b64a2441b7b00cb96bc7b317124a22aacc40a087907309463a096df1a3661165",
+        "bytes": 1043770
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ard",
+      "name": "Ard",
+      "reference": "Genesis 46:21",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "rosh-slot-ok3l4qk3",
+      "dispatch": "98c5baf52254a33b250de00afe87c74f",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "25eea9f8b2156b8d0e8648d8ff9d35e7dfe72e72c3c924efc8f9e0a4f593841d",
+      "prompt": {
+        "path": "production/portraits/prompts/ard-v1.txt",
+        "bytes": 1231,
+        "sha256": "4a5c8d1c74469ef05e8fbcc2a0ba5b30993aaef636e6572d567644233f7000e8"
+      },
+      "original": {
+        "path": "production/portraits/originals/ard.png",
+        "sha256": "3339a4c2c20a1ae9f9f366e5b1bba73a791faeb1faac4a4ad2d0318c4707cff1",
+        "bytes": 3465015
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ard-522d7263ec5afe45014512459501daf4.json",
+        "sha256": "aff560186fa824cf4bdb28bb718e81328e71ffa3b62571120b3d183470f98717",
+        "bytes": 3064
+      },
+      "attempt": "522d7263ec5afe45014512459501daf4",
+      "profile_pointer": "/people/ard/profile_v1",
+      "assignment": "131ce16f254bfd2686f88ee1743f4f1d",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-naaman-guni/ard-key.jpg",
+        "sha256": "7803aadddf3f3e4b0ee8442d05429e67eada7ba6fa3d2decdbb067103cef07e3",
+        "bytes": 1008204
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hushim",
+      "name": "Hushim",
+      "reference": "Genesis 46:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "894d4509-d2b7-470b-abb6-2038d30a9437",
+      "dispatch": "455ed23008dae0b1c175774c0c1e8a35",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "bd87b4b12561e73bb60fba11b8ac70d8c9b68be910b5f0e74653a5d1c45234e1",
+      "prompt": {
+        "path": "production/portraits/prompts/hushim-v1.txt",
+        "bytes": 1222,
+        "sha256": "c4576147ea858521e400253ae3d57c3ba82cee34300db3f588ba59f27cf4e61c"
+      },
+      "original": {
+        "path": "production/portraits/originals/hushim.png",
+        "sha256": "8e9be5843f1007f2ee342ff423b09d2764a26858e3f3c57373c4af9771728529",
+        "bytes": 3457095
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hushim-59291f946b5a766254cad6ab141ad4a1.json",
+        "sha256": "259a628066d4b1165c131bb54c49c4729b7aedcc6277f2b96bd1c092da417b57",
+        "bytes": 3085
+      },
+      "attempt": "59291f946b5a766254cad6ab141ad4a1",
+      "profile_pointer": "/people/hushim/profile_v1",
+      "assignment": "b054bb5126ce448174efb73e656e8818",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-naaman-guni/hushim-key.jpg",
+        "sha256": "6371ea22850aab3fda96b9c7d048b2e15c79ee0e241c64c729be8bcbec6df281",
+        "bytes": 1023242
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "jahzeel",
+      "name": "Jahzeel",
+      "reference": "Genesis 46:24",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "e7e22b5246c42476fdc9058dc1eba48b",
+      "dispatch": "de3ac7fbb82bc2a1c2b0aa2d767ebd90",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "107d4a1edfb653e9adc89e8221651553dfe5ee8240edc24aef1224af387e2229",
+      "prompt": {
+        "path": "production/portraits/prompts/jahzeel-v1.txt",
+        "bytes": 1231,
+        "sha256": "6365d76bfe22f65648af0c989cfcd4c964f9cbce3e28e6c8507f46cb64ef56c3"
+      },
+      "original": {
+        "path": "production/portraits/originals/jahzeel.png",
+        "sha256": "36342633dc5a6d3df19b9626594d292e7a637ba89b091129867e21f57081743b",
+        "bytes": 3584694
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jahzeel-bfcac7bcd4e1220d76a925175affdc5d.json",
+        "sha256": "db1c306b72dcb828105ca4d979fb48c65ef69ebb08787cebe59d5cbd240db7bf",
+        "bytes": 3082
+      },
+      "attempt": "bfcac7bcd4e1220d76a925175affdc5d",
+      "profile_pointer": "/people/jahzeel/profile_v1",
+      "assignment": "fa739b43144e1f131a59b83d95d60a4a",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-naaman-guni/jahzeel-key.jpg",
+        "sha256": "a394554057b253970eb45662dbcc2b0457be764a5a25d541e570a47f3eb136b9",
+        "bytes": 1098517
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "guni",
+      "name": "Guni",
+      "reference": "Genesis 46:24",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "rosh-slot-ok3l4qk3",
+      "dispatch": "605f50a5b25a84399ecb5f085c6a8ca1",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "d3ad88e4091e0df2ee69d4ec2204ee155e765ffc03b91731b248da96abb67ee3",
+      "prompt": {
+        "path": "production/portraits/prompts/guni-v1.txt",
+        "bytes": 1342,
+        "sha256": "994282f2b30eba04b446eb02fa0763f289411b7907120d4b393c2b05bc317133"
+      },
+      "original": {
+        "path": "production/portraits/originals/guni.png",
+        "sha256": "d42bf0a59fa4a3beae46370048818f958d55d25eb4918d85ca6c2707e0cf2ddd",
+        "bytes": 3252736
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/guni-6e3a55eacdeb05f5552170be5856b2fb.json",
+        "sha256": "4bde43c168d61d61de18d9d9a7a8dcb6b6790946aac947b34cc7c2e6fd4e9fc6",
+        "bytes": 3178
+      },
+      "attempt": "6e3a55eacdeb05f5552170be5856b2fb",
+      "profile_pointer": "/people/guni/profile_v1",
+      "assignment": "70bd174deb80fed8d7d28048c3961af8",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-naaman-guni/guni-key.jpg",
+        "sha256": "1ba16f99e08e3ed5ed1f3d2c2967646dcfd5a206d85684794f343360f34a8683",
+        "bytes": 974322
+      }
+    }
+  ]
+}

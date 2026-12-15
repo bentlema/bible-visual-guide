@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/reviewer",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-machir-784ef47e/source.json",
+    "sha256": "04d6ed19a0bed0d320dd0802019d6b9aca227cd53d557d81fa1701c2e5cb0b75",
+    "bytes": 4241
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-machir-784ef47e/review.json",
+  "findings": "Verified the nine disjoint first candidates against current originals and assignments, Coordinator-confirmed direct worker bindings, live scheduler holds, private staging path hashes, expiry, prompt and capability preflights, ledger, manifest and implementation pins."
+}
