@@ -7375,6 +7375,87 @@
         "sha256": "59d52e64fa964c7e8d964ca2cfd8c18ca392632713d1352e8b6077d1c5d38687",
         "bytes": 3078
       }
+    },
+    "nebajoth": {
+      "id": "b3e63a3b178dae486e2a11d67d90a7c3",
+      "attempt": "a3b38175582b3c8104a40721245ac21a",
+      "dispatch": "3750ae4f8e082f84c6e338ddd87cb68b",
+      "worker": "foreground",
+      "session": "4f502ce186d74cc18ec67c1de4ef5b26",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T00:03:16+00:00",
+      "assigned_from": "f9122c56e56e84663631327c36124599f4334de3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-one/admission.json",
+        "sha256": "4de910aea224a71de9906354de1d89e17f6bd5d30b36f11be951535a306cded8",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/nebajoth-v1.txt",
+        "bytes": 1210,
+        "sha256": "4f3a7b43dd97b9f0e9454f42c45f603e4fdbc8fd90ccedc957abe8f5b22a70b8"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "c00f9cc78caa7de2b3918bc0fd18b8deb53d06ce94c5626f1e8f0450ebd978f3"
+    },
+    "kedar": {
+      "id": "3868b589eec8c67ea90f454dcf251f47",
+      "attempt": "4371b20e3b292d43c3df8095c42c83cc",
+      "dispatch": "b00a626cefa44c1585f7939e9debb15f",
+      "worker": "foreground",
+      "session": "eadd6415dc8ee206bf14a28d",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T00:03:16+00:00",
+      "assigned_from": "f9122c56e56e84663631327c36124599f4334de3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-two/admission.json",
+        "sha256": "0271deba2ecd39e5024658b34af9bbd467896f25b7cd2c6ab250aca3d77957f5",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/kedar-v1.txt",
+        "bytes": 1191,
+        "sha256": "7ae4d8d36a91067669dbcd8baae9967157497fae3ba4a0ff26536c545ad2bef7"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "1cc0bbfbdda90aa1bfc411d757a63600a42adfcd50df182f3007d150b049b5f5"
+    },
+    "adbeel": {
+      "id": "2db7db042fe478ba13c833a7ec7b835e",
+      "attempt": "3513649a17eb9b7c98862bf5c3812e2a",
+      "dispatch": "a38eeedd925a230b7ebf784e017ccc61",
+      "worker": "foreground",
+      "session": "d2eb39dd52b11d55a371b713",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T00:03:16+00:00",
+      "assigned_from": "f9122c56e56e84663631327c36124599f4334de3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-three/admission.json",
+        "sha256": "86a28fab3b75bf7bc481cffa0f84fffe7fcef220d6fd908ff2370248d00bd9bf",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/adbeel-v1.txt",
+        "bytes": 1227,
+        "sha256": "8aff3b96fbb9c407c8aec6f74cd3bd64a08c910ce5428d8109084e2448ac607d"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "3a6dc40ff21cfe764a3bfa5f3cae5766e5b4b086b1a1cca7968d3fa7e5477f85"
     }
   },
   "retired_zero_call_assignments": {
