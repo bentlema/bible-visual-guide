@@ -6,23 +6,23 @@
 
 ## Current foreground production
 
-Three directly addressed workers dispatched and saved 9 new v1 originals. Each original has a verified private recovery checkpoint and a published receipt. The two review packets have owner decisions above. [Exact original, receipt and key fingerprints](../production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/receipt.json).
+Three directly addressed workers dispatched and saved 9 new v1 originals. Each original has a verified private recovery checkpoint and a published receipt. The 9 portraits in the [current review packet](../production/portraits/keys/20261215-ziphion-ishuah/README.md) await owner likeness review. [Exact original, receipt and key fingerprints](../production/portraits/keys/20261215-ziphion-ishuah/receipt.json).
 
 | People | Charge | Published originals and receipts |
 | --- | --- | --- |
-| hezron-son-of-pharez, hamul, tola | [9e77ee7c](https://github.com/bentlema/bible-visual-guide/commit/9e77ee7c9843d7efacda0acc125d6ce33eeaed39) | [2d62e909](https://github.com/bentlema/bible-visual-guide/commit/2d62e90963a958b3c14e41235d31dfebe0544000) |
-| phuvah, job-son-of-issachar, shimron | [d65b81a7](https://github.com/bentlema/bible-visual-guide/commit/d65b81a75a8b84ba27c78ffcc5eede998a1ecdc5) | [72aa5426](https://github.com/bentlema/bible-visual-guide/commit/72aa54269d167396a3b2b1c93eb13a1872d3f441) |
-| sered, elon-son-of-zebulun, jahleel | [0e02b214](https://github.com/bentlema/bible-visual-guide/commit/0e02b214fecd1b590d8c8900e13dc5876642c8b9) | [c84b7c0a](https://github.com/bentlema/bible-visual-guide/commit/c84b7c0af68c9cfb6d5fecfe6ab63866e1b4ce19) |
+| ziphion, haggi, shuni | [47cc0695](https://github.com/bentlema/bible-visual-guide/commit/47cc069520d4e0e369db06b386123717334b5f26) | [e9fa4829](https://github.com/bentlema/bible-visual-guide/commit/e9fa4829f9200d67dbec3af3c4c03af23a989d1d) |
+| ezbon, eri, arodi | [4aa4e08e](https://github.com/bentlema/bible-visual-guide/commit/4aa4e08ef5840ffcc3f547fb0f727ec3af71f825) | [ab40b7f1](https://github.com/bentlema/bible-visual-guide/commit/ab40b7f1c979868951e2b988c723c2b466d85643) |
+| areli, jimnah, ishuah | [ea17ed2d](https://github.com/bentlema/bible-visual-guide/commit/ea17ed2d142d0526d6bf358325dd50c934325f30) | [c946dc3a](https://github.com/bentlema/bible-visual-guide/commit/c946dc3a24ac30cd9f362b5761d8f84195c95738) |
 
-At 07:13 MST, December 15, the full-checkout throughput script verified 209 distinct people in the preceding 24 hours, 109 above 100 and 91 below 300. It verified 15 originals in one hour, 54 in six hours and 63 since Boise midnight. Numerical provider capacity remains unknown.
+At 08:13 MST, December 15, the full-checkout throughput script verified 214 distinct people in the preceding 24 hours, 114 above 100 and 86 below 300. It verified 9 originals in one hour, 54 in six hours and 72 since Boise midnight. Numerical provider capacity remains unknown.
 
-The preceding completed occurrence `eb707bdf-5db8-8322-b8a3-8734ed088201` matches its scheduler result and the [nine Jamin–Merari saves](https://github.com/bentlema/bible-visual-guide/commit/8dce9231c540fa75d107e7a4e237dd47f2ee5b1c). Current occurrence `1e7618ce-f0dc-832d-88ba-e1f4f623838c` was in progress at inspection. The starting head was [8dce9231](https://github.com/bentlema/bible-visual-guide/commit/8dce9231c540fa75d107e7a4e237dd47f2ee5b1c). Genesis 36:39 and 1 Chronicles 1:50 call Mehetabel “the daughter of Matred, the daughter of Mezahab.”
+The previous completed occurrence `1e7618ce-f0dc-832d-88ba-e1f4f623838c` matched its result and nine Hezron–Jahleel receipts at [87b2b8b0](https://github.com/bentlema/bible-visual-guide/commit/87b2b8b0f405866671d7988ef2995e7bf16df72b). Current occurrence `544f0a36-6ca4-8324-b916-289292d25f39` was in progress at inspection. The owner decisions were published in [d33b4b14](https://github.com/bentlema/bible-visual-guide/commit/d33b4b14c4c3cf3d3859af23e1b67aaae835dc12). The [independently reviewed admissions](https://github.com/bentlema/bible-visual-guide/commit/9d6dd7b30975a04751baf19f423530ab77ca7ccb) cover this invocation only.
 
-Hezron has a shorter beard, fuller lips and close dark coils. Hamul has heavy brows, a square beard and dark waves. Tola has a longer nose, lighter curls and a tapering beard. Hezron’s remote-head check had a transient read error before release. The worker verified the head before making its single native call.
+The first recovery-branch creation returned HTTP 422. Workers published the same preserved bytes via branch creation and all three recovery refs verified. Haggi and Shuni’s first-round receipt times are reconstructed from release and staging timestamps. Shell push authentication was unavailable, so the Coordinator published through the GitHub connector with an expected head.
 
-Phuvah has rounded cheeks and hooded eyes. Job son of Issachar has a long rectangular face and a cleft chin. Shimron has a narrow chin and straight, side-swept hair.
-
-Among the sons of Zebulun, Sered has a high forehead and elongated face, Elon a broad jaw and full beard, and Jahleel angular cheekbones and close curls. All nine originals received independent visual review.
+Ziphion has auburn waves and a broad jaw. Haggi has tight dark curls, a rounded forehead and a fuller beard. Shuni has a narrower face, a long nose and deep-set eyes. All three originals matched their reported fingerprints.
+Ezbon has tight curls and full lips. Eri has loose waves, a shorter beard and a raised brow. Arodi has a straight nose and a dense, square-cut beard. Ezbon resembles Haggi in hair and complexion, with a longer face and fuller lips. All three originals matched their reported fingerprints.
+Areli has short curls, a rounded nose and a high forehead. Jimnah has swept-back waves and a rounded chin. Ishuah has straighter, side-parted hair, a long nose and a squarer jaw. All three originals matched their reported fingerprints.
 
 ## Earlier worker trials
 
@@ -35,7 +35,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates are **ziphion, haggi, shuni, ezbon, eri, arodi, areli, jimnah, ishuah**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates are **isui, beriah, serah, heber-son-of-beriah, malchiel, belah, becher, ashbel, gera**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
