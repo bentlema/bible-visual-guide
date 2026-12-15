@@ -6,19 +6,17 @@
 
 ## Current foreground production
 
-In the preceding batch, three workers saved 9 originals from 9 dispatches. All nine now have recorded owner approval. [Full-size keys and comparison](../production/portraits/keys/20261214-bilhan-husham/README.md) · [Originals, receipts and recovery references](../production/portraits/keys/20261214-bilhan-husham/receipt.json).
+At 01:12 MST December 15, three directly addressed workers had saved 9 exact v1 originals from 9 dispatches. Each original has a separate recovery ref. All 9 await Mark’s likeness review. [Full-resolution comparison and individual keys](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/README.md) · [Original, receipt and recovery fingerprints](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/receipt.json).
 
 | People | Charge | Originals and receipts |
 | --- | --- | --- |
-| Bilhan, Zaavan, Akan | [54c4ac51](https://github.com/bentlema/bible-visual-guide/commit/54c4ac511c959de2675f3890989e48613f36a802) | [82e555c7](https://github.com/bentlema/bible-visual-guide/commit/82e555c7d2614768c90da9be8a55528709ab0fb3) |
-| Uz, Aran, Bela | [36f6a46d](https://github.com/bentlema/bible-visual-guide/commit/36f6a46d4357c58cbf2e708369dc1ddda9fdc895) | [9be79f1d](https://github.com/bentlema/bible-visual-guide/commit/9be79f1d53dafc703c8920f70c1b0964a3dc9c73) |
-| Beor, Jobab, Husham | [2d6ffec8](https://github.com/bentlema/bible-visual-guide/commit/2d6ffec8f2d992ab1b48b38fa8e199b9a63d8d5f) | [f436d2a8](https://github.com/bentlema/bible-visual-guide/commit/f436d2a80c6dfbeacb99b8496fd3871193d5d66a) |
+| hadad-son-of-bedad, bedad, samlah | [063ae369](https://github.com/bentlema/bible-visual-guide/commit/063ae3698e470cffa0dce7ee404cc6004d9ad3f9) | [b152831f](https://github.com/bentlema/bible-visual-guide/commit/b152831f915dc678d4ea20b60473aa6ce4146eb3) |
+| saul-of-rehoboth, baalhanan, achbor-father-of-baalhanan | [2de88375](https://github.com/bentlema/bible-visual-guide/commit/2de88375d1b0997f97ea806798778436a726577b) | [80422578](https://github.com/bentlema/bible-visual-guide/commit/80422578dddec56f49899c22252e2fee186b2444) |
+| hadar-king-of-edom, mehetabel, matred | [22122673](https://github.com/bentlema/bible-visual-guide/commit/22122673d3b2d8cb9e0a54924e33f2f30cae847c) | [f95eb7f9](https://github.com/bentlema/bible-visual-guide/commit/f95eb7f9a2fa2aed9b719e9d2cbd81926532ce19) |
 
-The first command-line approval push required credentials. The Coordinator published through the connected GitHub account and verified expected parents and exact trees. Each image call returned once. Numerical provider capacity was unknown. No new isolated charges.
+The full-checkout throughput script verified 185 distinct people in the last 24 hours (85 above 100 and 115 below 300), 45 originals in six hours, 9 in one hour and 9 since Boise midnight. Measurement at 01:12 MST December 15 on [f95eb7f9](https://github.com/bentlema/bible-visual-guide/commit/f95eb7f9a2fa2aed9b719e9d2cbd81926532ce19). Actual numerical provider capacity was unknown.
 
-The last full-checkout throughput run, at 23:16 MST December 14, verified 184 distinct people in 24 hours, 54 in six hours, 9 in one hour and 178 since Boise midnight. The rolling day was 84 above 100 and 116 below 300. At 00:00 MST December 15, the unchanged published ledger showed 178 in 24 hours, 54 in six hours, 9 in one hour and 0 since midnight (78 above 100 and 122 below 300). The host interruption prevented a fresh full-checkout script run.
-
-At 00:00 MST December 15, occurrence `f5ce9f27-b2f8-832e-9d93-612a2e218023` was in progress. The latest completed result `6ace98c3-12e4-8323-9f1f-aae47319457e` matched the nine saves and keys at [ab520d99](https://github.com/bentlema/bible-visual-guide/commit/ab520d99ff55a7c4049823a95ee7ccfa3065de36). Three fresh workers prepared, but the shared execution host disconnected before admission or charge. This occurrence dispatched 0 and saved 0. No new isolated identity or owner review. Resume with a fresh admission on a functioning host. The hourly Coordinator remains enabled.
+Occurrence `ce5b8c68-f880-8325-8577-8ab799622cfc` was in progress at inspection. The latest completed result matched `f5ce9f27-b2f8-832e-9d93-612a2e218023` and [77512408](https://github.com/bentlema/bible-visual-guide/commit/775124089afc6067f17d2ba524596cd564a67271). That run published the Bilhan–Husham approvals and dispatched zero before its execution host disconnected. This run recovered a full checkout on a separate volume and published via the connected GitHub account. A recovery-ref update for Samlah initially failed. Its worker published the same returned bytes to the expected recovery branch before the shared save. No image call was repeated and no new dispatch remains isolated.
 
 ## Earlier worker trials
 
@@ -31,7 +29,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates are **hadad-son-of-bedad, bedad, samlah, saul-of-rehoboth, baalhanan, achbor-father-of-baalhanan, hadar-king-of-edom, mehetabel, matred**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates are **mezahab, alvah, jetheth, elah, pinon, mibzar, magdiel, iram, man-at-shechem**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
