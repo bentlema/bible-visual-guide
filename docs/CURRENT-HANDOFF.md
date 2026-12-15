@@ -2,11 +2,11 @@
 
 ## Production and owner review
 
-**230 of 387 distinct people have approved likenesses.** At 22:38 MST on December 14, Mark approved 45 v1 originals in five packets. [jetur-hamor](../production/portraits/keys/20261214-jetur-hamor/owner-decisions.json) · [shechem-teman](../production/portraits/keys/20261214-shechem-teman/owner-decisions.json) · [omar-mizzah](../production/portraits/keys/20261214-omar-mizzah/owner-decisions.json) · [seir-alvan](../production/portraits/keys/20261214-seir-alvan/owner-decisions.json) · [manahath-cheran](../production/portraits/keys/20261214-manahath-cheran/owner-decisions.json). Simeon v2 is approved. His v1 remains historical.
+**239 of 387 distinct people have approved likenesses.** Mark approved the nine displayed Bilhan–Husham v1 originals at 23:24 MST December 14. [Exact decisions](../production/portraits/keys/20261214-bilhan-husham/owner-decisions.json). At 22:38 MST on December 14, Mark approved 45 v1 originals in five packets. [jetur-hamor](../production/portraits/keys/20261214-jetur-hamor/owner-decisions.json) · [shechem-teman](../production/portraits/keys/20261214-shechem-teman/owner-decisions.json) · [omar-mizzah](../production/portraits/keys/20261214-omar-mizzah/owner-decisions.json) · [seir-alvan](../production/portraits/keys/20261214-seir-alvan/owner-decisions.json) · [manahath-cheran](../production/portraits/keys/20261214-manahath-cheran/owner-decisions.json). Simeon v2 is approved. His v1 remains historical.
 
 ## Current foreground production
 
-Three workers saved 9 originals from 9 dispatches. 9 new v1 likenesses await Mark’s review. [Full-size keys and comparison](../production/portraits/keys/20261214-bilhan-husham/README.md) · [Originals, receipts and recovery references](../production/portraits/keys/20261214-bilhan-husham/receipt.json).
+In the preceding batch, three workers saved 9 originals from 9 dispatches. All nine now have recorded owner approval. [Full-size keys and comparison](../production/portraits/keys/20261214-bilhan-husham/README.md) · [Originals, receipts and recovery references](../production/portraits/keys/20261214-bilhan-husham/receipt.json).
 
 | People | Charge | Originals and receipts |
 | --- | --- | --- |
@@ -16,9 +16,9 @@ Three workers saved 9 originals from 9 dispatches. 9 new v1 likenesses await Mar
 
 The first command-line approval push required credentials. The Coordinator published through the connected GitHub account and verified expected parents and exact trees. Each image call returned once. Numerical provider capacity was unknown. No new isolated charges.
 
-At December 14 at 23:10 MST the throughput script verified 185 versions across 185 people in 24 hours, 54 in six hours, 12 in one hour and 178 since Boise midnight. The rolling day was 85 above 100 and 115 below 300.
+The last full-checkout throughput run, at 23:16 MST December 14, verified 184 distinct people in 24 hours, 54 in six hours, 9 in one hour and 178 since Boise midnight. The rolling day was 84 above 100 and 116 below 300. At 00:00 MST December 15, the unchanged published ledger showed 178 in 24 hours, 54 in six hours, 9 in one hour and 0 since midnight (78 above 100 and 122 below 300). The host interruption prevented a fresh full-checkout script run.
 
-Current occurrence 6ace98c3-12e4-8323-9f1f-aae47319457e. Prior completed occurrence e18350ca-f3d8-832c-a8f3-ae3397c93da0 matched nine Manahath–Cheran receipts at [22943eb9](https://github.com/bentlema/bible-visual-guide/commit/22943eb9353e929c2fd4891f30ac1f94783c7270). The hourly Coordinator is enabled.
+At 00:00 MST December 15, occurrence `f5ce9f27-b2f8-832e-9d93-612a2e218023` was in progress. The latest completed result `6ace98c3-12e4-8323-9f1f-aae47319457e` matched the nine saves and keys at [ab520d99](https://github.com/bentlema/bible-visual-guide/commit/ab520d99ff55a7c4049823a95ee7ccfa3065de36). Three fresh workers prepared, but the shared execution host disconnected before admission or charge. This occurrence dispatched 0 and saved 0. No new isolated identity or owner review. Resume with a fresh admission on a functioning host. The hourly Coordinator remains enabled.
 
 ## Earlier worker trials
 
