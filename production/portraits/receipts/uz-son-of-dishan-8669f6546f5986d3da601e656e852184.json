@@ -1,0 +1,49 @@
+{
+  "person_id": "uz-son-of-dishan",
+  "id": "f979c5e3939e3087afb2191c709d3615",
+  "attempt": "8669f6546f5986d3da601e656e852184",
+  "dispatch": "fa1da188e0ceed9abac164328da5fc49",
+  "worker": "foreground",
+  "session": "bilhan-one-mfmA0BAC",
+  "state": "saved",
+  "authorized_at": "2026-12-15T06:06:24+00:00",
+  "assigned_from": "82e555c7d2614768c90da9be8a55528709ab0fb3",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-bilhan-husham-one/admission.json",
+    "sha256": "a0ff0a8101f6ad9cf5841655bf1f77de222b0215a67d9016417a45717f6a931c",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/uz-son-of-dishan-v1.txt",
+    "bytes": 1206,
+    "sha256": "d2ab77cf8051b815ddfe8af857edbec19a85e25b709ca21d4a2bae5f28f84721"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "a063debff8c62f3a98af93920b1b0bf18ee3676e8dc3f18814caf543e5e0d984",
+  "dispatch_head": "36f6a46d4357c58cbf2e708369dc1ddda9fdc895",
+  "saved_at": "2026-12-15T06:08:06+00:00",
+  "original": {
+    "path": "production/portraits/originals/uz-son-of-dishan.png",
+    "sha256": "b6624f6ee8352df47b81b89a00896ad21a6584793595734970e1af0f4b3284c3",
+    "bytes": 3435673
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Uz. Identity in Genesis 36:28: Child of Dishan. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide midface, tapered chin. Eyes: close-set umber eyes, soft broken brow arch. Nose: low bridge, broad nostrils. Hair: brown tight curls, high temples. Complexion: warm deep brown. Build: tall, sloping shoulders. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/36f6a46d4357c58cbf2e708369dc1ddda9fdc895#dispatch-fa1da188e0ceed9abac164328da5fc49",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T06:06:56.837029971Z",
+  "returned_at": "2026-12-15T06:07:15.874521254Z"
+}

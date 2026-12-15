@@ -9947,7 +9947,7 @@
       "dispatch": "fa1da188e0ceed9abac164328da5fc49",
       "worker": "foreground",
       "session": "bilhan-one-mfmA0BAC",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T06:06:24+00:00",
       "assigned_from": "82e555c7d2614768c90da9be8a55528709ab0fb3",
       "execution_kind": "independent-portrait-batch",
@@ -9966,7 +9966,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "a063debff8c62f3a98af93920b1b0bf18ee3676e8dc3f18814caf543e5e0d984"
+      "profile_record_sha256": "a063debff8c62f3a98af93920b1b0bf18ee3676e8dc3f18814caf543e5e0d984",
+      "dispatch_head": "36f6a46d4357c58cbf2e708369dc1ddda9fdc895",
+      "saved_at": "2026-12-15T06:08:06+00:00",
+      "original": {
+        "path": "production/portraits/originals/uz-son-of-dishan.png",
+        "sha256": "b6624f6ee8352df47b81b89a00896ad21a6584793595734970e1af0f4b3284c3",
+        "bytes": 3435673
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/uz-son-of-dishan-8669f6546f5986d3da601e656e852184.json",
+        "sha256": "21df7fd789bea50ef7a3fd8fff5a64c48aba59cd60199a0fa35ffc3cb21c67b3",
+        "bytes": 3098
+      }
     },
     "aran": {
       "id": "00b10e6d570235bc9edf91384b2ae7be",
@@ -9974,7 +9992,7 @@
       "dispatch": "c3ee2aa11e5eaff4e994277a81cce0ec",
       "worker": "foreground",
       "session": "zaavan-two-XTEcYPKY",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T06:06:24+00:00",
       "assigned_from": "82e555c7d2614768c90da9be8a55528709ab0fb3",
       "execution_kind": "independent-portrait-batch",
@@ -9993,7 +10011,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "1286f2e465d90297c32faa58140623ac5461a837ea1a6c4bef27b9beb887e42f"
+      "profile_record_sha256": "1286f2e465d90297c32faa58140623ac5461a837ea1a6c4bef27b9beb887e42f",
+      "dispatch_head": "36f6a46d4357c58cbf2e708369dc1ddda9fdc895",
+      "saved_at": "2026-12-15T06:08:06+00:00",
+      "original": {
+        "path": "production/portraits/originals/aran.png",
+        "sha256": "1c193c71e601a0fcbbb3601c0c98578e911b383e9ab91d9d734bf2f187e49abb",
+        "bytes": 3502172
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/aran-2b2538b925b80711eef32666b176d4d1.json",
+        "sha256": "8f59dc3d733b3c2067d2d86aa8a5f1f64883de9c2c8b62a2e7995bb82c465111",
+        "bytes": 3091
+      }
     },
     "bela-king-of-edom": {
       "id": "80b797e865643a5fd4c0eccbfe0d6ac3",
@@ -10001,7 +10037,7 @@
       "dispatch": "ce9cda81e6555279ec1de50f452e08a5",
       "worker": "foreground",
       "session": "akan-three-o__9wz0t",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T06:06:24+00:00",
       "assigned_from": "82e555c7d2614768c90da9be8a55528709ab0fb3",
       "execution_kind": "independent-portrait-batch",
@@ -10020,7 +10056,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "bb04295094b8d55be34923999e69ed75dd2b73c874f3a8ad9dbc1e8e58874c3a"
+      "profile_record_sha256": "bb04295094b8d55be34923999e69ed75dd2b73c874f3a8ad9dbc1e8e58874c3a",
+      "dispatch_head": "36f6a46d4357c58cbf2e708369dc1ddda9fdc895",
+      "saved_at": "2026-12-15T06:08:06+00:00",
+      "original": {
+        "path": "production/portraits/originals/bela-king-of-edom.png",
+        "sha256": "b027d1e8989d52918fd294ef7c43fa0a8e4168a84ed2d1663dbf5317721107d2",
+        "bytes": 3348724
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/bela-king-of-edom-071a8d33c6e2c1ee4371df138f2f96b4.json",
+        "sha256": "639b4822c6a4670555320314d695f28191714a9487d63c4df2fa2dbeade8a59b",
+        "bytes": 3139
+      }
     }
   },
   "retired_zero_call_assignments": {
