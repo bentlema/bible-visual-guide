@@ -1,0 +1,11 @@
+{
+  "scope": "owner-authorized-portrait-recovery",
+  "decision": "verified",
+  "reviewer": "/root/review_recovery",
+  "source": {
+    "path": "production/portraits/incidents/20261215-genesis-recovery/source.json",
+    "sha256": "f8bb6b739ea690e030505ee575b0269dce135ec23d61eff1b8cf1363c8bf3490",
+    "bytes": 5857
+  },
+  "findings": "The reviewer verified the owner scope, four distinct slots, attempts and dispatches, incident records, prior Matred hold, manifest and three unchanged v1 prompts and profiles. The v2 profile and prompt identify Matred as Mehetabel’s mother and Mezahab’s daughter in accordance with both KJV PCE passages. The artist supplies her apparent age and features. All four likenesses require later owner review."
+}

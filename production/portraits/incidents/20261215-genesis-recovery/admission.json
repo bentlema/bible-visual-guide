@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/20261215-genesis-recovery/source.json",
+    "sha256": "f8bb6b739ea690e030505ee575b0269dce135ec23d61eff1b8cf1363c8bf3490",
+    "bytes": 5857
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/20261215-genesis-recovery/review.json",
+    "sha256": "78de1e6c9573e1e91f2943601fb74ee747bf071a87177828bfc59d2f1820401f",
+    "bytes": 745
+  }
+}

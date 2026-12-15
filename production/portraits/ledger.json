@@ -14260,6 +14260,129 @@
         "sha256": "4bde43c168d61d61de18d9d9a7a8dcb6b6790946aac947b34cc7c2e6fd4e9fc6",
         "bytes": 3178
       }
+    },
+    "sabtah-recovery": {
+      "person_id": "sabtah",
+      "prior_attempt": "e7d52415a82709233efa31289949aec4",
+      "id": "a107b6c63f4d6169bf20109493daf6f6",
+      "attempt": "c74e89d0337c8e7190b06817e6db9ac7",
+      "dispatch": "b06b2323b6405d5d7f4d1507776bf7bd",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/sabtah-v1.txt",
+        "bytes": 1219,
+        "sha256": "10c9cce4a95c9fe482e87fd71cccb57d1c1ca29cbf5d259c2c9f6a2f1138db00"
+      },
+      "profile_version": 1,
+      "profile_pointer": "/people/sabtah/profile_v1",
+      "profile_record_sha256": "dbfe95fc2e3881bb90529df4295d15099f0513e8580ae294ae8e9a7a35702c30",
+      "worker": "foreground",
+      "session": "cb5437b8-2cb1-4f7e-ab66-9ae308b675a5",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T18:41:44+00:00",
+      "assigned_from": "7829071f433f728cc23a586779de0d53a4475fd0",
+      "execution_kind": "owner-authorized-portrait-recovery",
+      "admission": {
+        "path": "production/portraits/incidents/20261215-genesis-recovery/admission.json",
+        "sha256": "1aa124da2d3b95658795fb3b07895c46cbcf3740b4c443cbdc009373567c5029",
+        "bytes": 422
+      }
+    },
+    "aram-son-of-shem-recovery": {
+      "person_id": "aram-son-of-shem",
+      "prior_attempt": "8160fa7fdff8b92587960d217c6c40dd",
+      "id": "5251c5fee54e5fef96e61bc7d65cd197",
+      "attempt": "d39bd067a4ce45b0d3a2cb154f34b8a3",
+      "dispatch": "0a0fde825c4532f39a356cfea94f0f35",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/aram-son-of-shem-v1.txt",
+        "bytes": 1237,
+        "sha256": "5da8a787d984ac2fce613cb75c4ac70a1e671cc26bb838cc0867e136047c77a0"
+      },
+      "profile_version": 1,
+      "profile_pointer": "/people/aram-son-of-shem/profile_v1",
+      "profile_record_sha256": "a66dccdece14fd4bcf9c8438c7011fe6ba1cf9e3fdca0cc15e0be69553f138ae",
+      "worker": "foreground",
+      "session": "cb5437b8-2cb1-4f7e-ab66-9ae308b675a5",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T18:41:44+00:00",
+      "assigned_from": "7829071f433f728cc23a586779de0d53a4475fd0",
+      "execution_kind": "owner-authorized-portrait-recovery",
+      "admission": {
+        "path": "production/portraits/incidents/20261215-genesis-recovery/admission.json",
+        "sha256": "1aa124da2d3b95658795fb3b07895c46cbcf3740b4c443cbdc009373567c5029",
+        "bytes": 422
+      }
+    },
+    "tubalcain-recovery": {
+      "person_id": "tubalcain",
+      "prior_attempt": "89a6acff3ce444948be393dea6c039d5",
+      "id": "bf57f44dc4db89dfbce330eb56c4552d",
+      "attempt": "d680b5a7401204733be6042aa0db5948",
+      "dispatch": "6b913dcce921739c3a47c1827b742d3e",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/tubalcain-v1.txt",
+        "bytes": 1233,
+        "sha256": "4fc21fbbfae2599517ea5df2f05482548fb5f358e8b402c7a701a3b1d965d22e"
+      },
+      "profile_version": 1,
+      "profile_pointer": "/people/tubalcain/profile_v1",
+      "profile_record_sha256": "ca0dc0522dfac1358c196ed7f5034e87b7728809b220c3376414b958a2204007",
+      "worker": "foreground",
+      "session": "cb5437b8-2cb1-4f7e-ab66-9ae308b675a5",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T18:41:44+00:00",
+      "assigned_from": "7829071f433f728cc23a586779de0d53a4475fd0",
+      "execution_kind": "owner-authorized-portrait-recovery",
+      "admission": {
+        "path": "production/portraits/incidents/20261215-genesis-recovery/admission.json",
+        "sha256": "1aa124da2d3b95658795fb3b07895c46cbcf3740b4c443cbdc009373567c5029",
+        "bytes": 422
+      }
+    },
+    "matred-v2": {
+      "person_id": "matred",
+      "prior_attempt": "79c3142e74cfd0a0db0530d0426e190e",
+      "id": "b631a78863168470d6fa931c33a69d34",
+      "attempt": "321d7895e6914cf15c9ed235bc1da58b",
+      "dispatch": "81dae0cc49a917064f404d221afc810d",
+      "profile": {
+        "path": "art-direction/characters/matred/v2.json",
+        "sha256": "2ee7a5acc0088aa278813b6ab013264283f1c7872076a8dcb36a9a611d5e8ca4",
+        "bytes": 1858
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/matred-v2.txt",
+        "sha256": "c2e2361326e5e86b893e92559791327ca3d424d7098d8c1f1d34febe0291b4cb",
+        "bytes": 1332
+      },
+      "profile_version": 2,
+      "profile_record_sha256": "2ee7a5acc0088aa278813b6ab013264283f1c7872076a8dcb36a9a611d5e8ca4",
+      "worker": "foreground",
+      "session": "cb5437b8-2cb1-4f7e-ab66-9ae308b675a5",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T18:41:44+00:00",
+      "assigned_from": "7829071f433f728cc23a586779de0d53a4475fd0",
+      "execution_kind": "owner-authorized-portrait-recovery",
+      "admission": {
+        "path": "production/portraits/incidents/20261215-genesis-recovery/admission.json",
+        "sha256": "1aa124da2d3b95658795fb3b07895c46cbcf3740b4c443cbdc009373567c5029",
+        "bytes": 422
+      }
     }
   },
   "retired_zero_call_assignments": {
