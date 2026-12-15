@@ -1,0 +1,257 @@
+{
+  "source_commit": "0ac0b3f59170c7607b01c2c4b9cc09a8dc49d767",
+  "members": [
+    {
+      "person_id": "potiphar",
+      "reference": "Genesis 37:36",
+      "original": {
+        "path": "production/portraits/originals/potiphar.png",
+        "sha256": "7cd14086efbf4f66770840da7b8179d8347880c41fb0d91a2b5559d703ab2192",
+        "bytes": 3456197
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/potiphar-1fd29adbaf9e477bfac638a48880f4f0.json",
+        "sha256": "adbf33356c4044953b6b44adc65855d6570a8adc2422bc8651fc320541f81d93",
+        "bytes": 3186
+      },
+      "key": "potiphar-key.jpg",
+      "key_sha256": "0b0392d78849cddaa8377ddd79d892003c3d4441b201e5fb0c7b1ddfa66ced8e",
+      "original_dimensions": [
+        1199,
+        1312
+      ],
+      "key_dimensions": [
+        1199,
+        1420
+      ],
+      "recovery_ref": "recovery/portrait-9d2697eccdd4dc5d9cd84486e94706b7",
+      "recovery_commit": "3f0926766f51672dca4621e876ce7be3c14f4f8b",
+      "recovery_blob": "69a3845434489e6f8e1755e52179cf7fece87988"
+    },
+    {
+      "person_id": "hirah",
+      "reference": "Genesis 38:1",
+      "original": {
+        "path": "production/portraits/originals/hirah.png",
+        "sha256": "53c76c3946aa7a2d6addc285aa11870285b6ace2d9d3c5e514e910108de0ad2b",
+        "bytes": 3578323
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hirah-80889882069b15ff3ca420505128fd37.json",
+        "sha256": "ecfa0f4cc8599ac24051769ef81fa833f4c3a5116c1522acbf9a62bc67a4a36f",
+        "bytes": 3064
+      },
+      "key": "hirah-key.jpg",
+      "key_sha256": "7ee4092e54db78c71a20848f166b9951facc9122b446682ba2d544e7165a301f",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-ee639302879c775526de8198bfa7b75e",
+      "recovery_commit": "211409d1b8b8314f8fee98c4ee5fdc747965ea62",
+      "recovery_blob": "84d2971949253465a4c4ccfbd0d8e2e752b2288a"
+    },
+    {
+      "person_id": "shuah-father-of-judahs-wife",
+      "reference": "Genesis 38:2",
+      "original": {
+        "path": "production/portraits/originals/shuah-father-of-judahs-wife.png",
+        "sha256": "1c6e6357cf6c2710d6a20abc59dd6a651947ea776589a239c2e99ef4a797c5c3",
+        "bytes": 3549871
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/shuah-father-of-judahs-wife-06e81f26e599676d3b9546ec6ac2a5b7.json",
+        "sha256": "3827c79a87ec61254f429a39036945dfea3d95da77421d8b5202d1cf520c415f",
+        "bytes": 3144
+      },
+      "key": "shuah-father-of-judahs-wife-key.jpg",
+      "key_sha256": "b9ec56f490b3f476d1118ad6219ba34465ad7da25eafe43a0841d7eec16f2048",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-00f9e3a186f350c1bf31ad931eff6897",
+      "recovery_commit": "102f8632d5eef04598ff5eb6bc497fb6326ab41c",
+      "recovery_blob": "b2ea86dc914062028a580a48b39fc3f8beaa116f"
+    },
+    {
+      "person_id": "judahs-wife",
+      "reference": "Genesis 38:2",
+      "original": {
+        "path": "production/portraits/originals/judahs-wife.png",
+        "sha256": "86cc45574641f410c998deba08714ca89be639e2036e58d44547c3e8c4aca8e3",
+        "bytes": 3125385
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/judahs-wife-b389ab285e3fcf2b70e3b0fbfac48420.json",
+        "sha256": "316e892fe35c34561a6d2b2647eb06c02848da8789bebbf96ff2d5dd78be4473",
+        "bytes": 3166
+      },
+      "key": "judahs-wife-key.jpg",
+      "key_sha256": "876f2d3ad9a0ef9803fb4a4ae7b724f1be07cd85611609b787f8000d8041a187",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-a10054903ede9b24eb52d48b397b64b2",
+      "recovery_commit": "8bf8dd38e461fa2dcd946bfc585a3b3834e37eb7",
+      "recovery_blob": "01f2f307d1ce5a81549a035e9dbd42913faac04e"
+    },
+    {
+      "person_id": "er",
+      "reference": "Genesis 38:3",
+      "original": {
+        "path": "production/portraits/originals/er.png",
+        "sha256": "f0961305715d0cdd4940dc8a3ba57476d3378363d1a0b22952675e9ec8ac4784",
+        "bytes": 3744019
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/er-49563080428f381e5c6ad567e2ccbe03.json",
+        "sha256": "04cfc80f08a178662a66ecd8e9babcd907e4683f3d3548e2c505ae40b62e28bc",
+        "bytes": 3064
+      },
+      "key": "er-key.jpg",
+      "key_sha256": "570107c57ddd219ad20659a7bde900b6c573535b1682ca4a96094b3e85d52b70",
+      "original_dimensions": [
+        1154,
+        1363
+      ],
+      "key_dimensions": [
+        1154,
+        1471
+      ],
+      "recovery_ref": "recovery/portrait-be06dc1e3f8951b9b1825f04894a4ac0",
+      "recovery_commit": "a14a9539db1be9ec1eaa01ed225cddb492b2a525",
+      "recovery_blob": "9e77f7b416923866cf42fbed9f898fb9395abdb1"
+    },
+    {
+      "person_id": "onan",
+      "reference": "Genesis 38:4",
+      "original": {
+        "path": "production/portraits/originals/onan.png",
+        "sha256": "1a1f6a3266b2a4b7e5a2b264f6c4b980481647d46983a6197cf65fe9c15cb92f",
+        "bytes": 3209950
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/onan-dea502d7d1d5c4bb85a53631e245d2a1.json",
+        "sha256": "51cf2c898c0d027ef2df7f78e9bfd69a8577e279610e0d3566bd52a48fe2c9fa",
+        "bytes": 3084
+      },
+      "key": "onan-key.jpg",
+      "key_sha256": "e6ef5adb2d6b951c7f08f90571a687ec337f008a398c71c599c24b87620881f6",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-b357700a1274cd29fa3da16b9f708e15",
+      "recovery_commit": "257960761205591ce22aa2019b78810d306df892",
+      "recovery_blob": "3d450f113b599674debc5c6e17c018c56ce0cb41"
+    },
+    {
+      "person_id": "shelah",
+      "reference": "Genesis 38:5",
+      "original": {
+        "path": "production/portraits/originals/shelah.png",
+        "sha256": "fa8ba3fa58319aeb78e656b490aecedb6a4312f62fd8937c75804d1c3159478a",
+        "bytes": 3797096
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/shelah-b4157504c79717ae3c3e134f0782f5e6.json",
+        "sha256": "6db383e457e9d9e2890955966c67e3e603d2a9fcac031f29318373c63d4a9d05",
+        "bytes": 3104
+      },
+      "key": "shelah-key.jpg",
+      "key_sha256": "fc9a0c0ec385469fee296a62ece4c126a82d27f28819d559ad011355ba9be6cd",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-8b564b647b95cb209ec55e4d91e5c897",
+      "recovery_commit": "484937a8cbf79176ea84024a8c565bae539ac011",
+      "recovery_blob": "cb71990abd28c7ccf70c8870bc115292bb2bb094"
+    },
+    {
+      "person_id": "tamar",
+      "reference": "Genesis 38:6",
+      "original": {
+        "path": "production/portraits/originals/tamar.png",
+        "sha256": "2885a729df059bb4d689c73bad92fc4eef5a090bf95dda20dc19417ebae9fc45",
+        "bytes": 3389220
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/tamar-287e37d885e10e0ec228b734558913c7.json",
+        "sha256": "83610912385f8169e2cb9792b6d101213f2faf433045cae5df7bf1eb4605adec",
+        "bytes": 3239
+      },
+      "key": "tamar-key.jpg",
+      "key_sha256": "d0200449b5dab7296443a6b528759f893b83ad7b9f3f459fa98c2daf3836e1b9",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-47094a7c80cccdca3b0141db453b19bd",
+      "recovery_commit": "664ee17a2bc9563db6423d4c105b6ad8a60760c8",
+      "recovery_blob": "2a67b932eddeebc557cf8e3ad64b2768f77434a7"
+    },
+    {
+      "person_id": "tamars-father",
+      "reference": "Genesis 38:11",
+      "original": {
+        "path": "production/portraits/originals/tamars-father.png",
+        "sha256": "5da7103920dc9719dc4ad0b684936f0044a7f703a5dd990511a7a0c0f208868c",
+        "bytes": 3725937
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/tamars-father-22dffb50b2bf8d7fde4ceed082632a90.json",
+        "sha256": "dc36287a3b109a8ca965f1350dc3318a6bf0bdbe2bb86da1c8323c84f181207d",
+        "bytes": 3122
+      },
+      "key": "tamars-father-key.jpg",
+      "key_sha256": "c1c636efcb249c34ab2cb786109d6e3b7d96e8fb6928b5888ddb58c2cd54b935",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-90b890f20d6f9da944897a4e2e36d6e0",
+      "recovery_commit": "8272cc9f2e3c7be0ddb2f8c36eee33ea3f98bb30",
+      "recovery_blob": "cb6486c6f53ca02105e8f7208a8d3f23cac980cc"
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      3633,
+      4704
+    ],
+    "sha256": "bf36f2d305464f748929868bf8d2af16e7ddbd58cb1cef1ab3a733180b2d2e40",
+    "bytes": 5189300
+  }
+}

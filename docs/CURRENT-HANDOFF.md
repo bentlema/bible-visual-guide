@@ -6,17 +6,17 @@
 
 ## Current foreground production
 
-At 02:10 MST December 15, three directly addressed workers had saved 9 exact v1 originals from 9 dispatches. All three rounds completed without interruption. Each original has a separate recovery ref. Mark approved all nine at 02:24 MST. [Full-resolution comparison and individual keys](../production/portraits/keys/20261215-mezahab-man-at-shechem/README.md) · [Original, receipt and recovery fingerprints](../production/portraits/keys/20261215-mezahab-man-at-shechem/receipt.json).
+Three directly addressed workers saved 9 exact v1 originals from 9 dispatches. Each has an individual recovery ref. All await owner review. [Full-resolution individual keys and comparison](../production/portraits/keys/20261215-potiphar-tamars-father/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-potiphar-tamars-father/receipt.json).
 
 | People | Charge | Originals and receipts |
 | --- | --- | --- |
-| mezahab, alvah, jetheth | [8c6be8e4](https://github.com/bentlema/bible-visual-guide/commit/8c6be8e418c24c29c113f670f127701916380072) | [7fc6b0f6](https://github.com/bentlema/bible-visual-guide/commit/7fc6b0f631aa2e31df7a4220d7e11c1d1fb49180) |
-| elah, pinon, mibzar | [5980f273](https://github.com/bentlema/bible-visual-guide/commit/5980f273fad00dfe6f2ed36436149973c56878b6) | [15db98cb](https://github.com/bentlema/bible-visual-guide/commit/15db98cb116a86ead98f679c00164533a23086f5) |
-| magdiel, iram, man-at-shechem | [08b33a06](https://github.com/bentlema/bible-visual-guide/commit/08b33a0661051974f10258fdd937a84d94741a0a) | [24b5e45c](https://github.com/bentlema/bible-visual-guide/commit/24b5e45cb9453dff6841e3d1db6dae21f52d1d48) |
+| potiphar, hirah, shuah-father-of-judahs-wife | [344874c2](https://github.com/bentlema/bible-visual-guide/commit/344874c2cf7e7f97a650b3f4bbe0f9367668d96a) | [2aa749de](https://github.com/bentlema/bible-visual-guide/commit/2aa749def450cbe31ddae92f86f5da5df8c2a3ab) |
+| judahs-wife, er, onan | [06073985](https://github.com/bentlema/bible-visual-guide/commit/06073985e2c5027cd0f59d597af71fb2bf4e6f5b) | [b9562e18](https://github.com/bentlema/bible-visual-guide/commit/b9562e18c9c3dd60ba59de3757f3e01d5881e9dc) |
+| shelah, tamar, tamars-father | [b43bc507](https://github.com/bentlema/bible-visual-guide/commit/b43bc5078f25b7cc20a574df8c2c47ba763e3d48) | [0ac0b3f5](https://github.com/bentlema/bible-visual-guide/commit/0ac0b3f59170c7607b01c2c4b9cc09a8dc49d767) |
 
-The full-checkout throughput script verified 189 distinct people in the last 24 hours (89 above 100 and 111 below 300), 48 originals in six hours, 12 in one hour and 18 since Boise midnight. Measurement at 02:10 MST December 15 on [24b5e45c](https://github.com/bentlema/bible-visual-guide/commit/24b5e45cb9453dff6841e3d1db6dae21f52d1d48). Actual numerical provider capacity was unknown.
+At 03:11 MST December 15, the full-checkout throughput script verified 192 distinct people in the last 24 hours (92 above 100 and 108 below 300), 45 originals in six hours, 9 in one hour and 27 since Boise midnight. All rounds completed without interruption. Numerical provider capacity was unknown.
 
-Occurrence `e7e1baac-52ac-8330-ab26-c5414b0f1676` completed and its result matched the [nine published Mezahab–Shechem receipts](../production/portraits/keys/20261215-mezahab-man-at-shechem/receipt.json). The preceding completed occurrence `ce5b8c68-f880-8325-8577-8ab799622cfc` matched [057faf92](https://github.com/bentlema/bible-visual-guide/commit/057faf92bcbcddf73147aa500c420db1c4aea7ac). That occurrence saved nine of nine Hadad–Matred originals. Those nine await review. Matred v1 depicts a bearded man. Check the reading of Genesis 36:39 and 1 Chronicles 1:50 before using that likeness in dependent work. [Prior review packet](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/README.md).
+Occurrence `55e8c60e-6550-8329-a112-e7c707246bcc` was in progress at inspection. The latest completed result matched `e7e1baac-52ac-8330-ab26-c5414b0f1676` and the [nine Mezahab–Shechem receipts](../production/portraits/keys/20261215-mezahab-man-at-shechem/receipt.json). The nine earlier [Hadad–Matred portraits](../production/portraits/keys/20261215-hadad-son-of-bedad-matred/README.md) also await review. Matred v1 depicts a bearded man. Verify Genesis 36:39 and 1 Chronicles 1:50 before dependent use.
 
 ## Earlier worker trials
 
@@ -29,7 +29,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates are **potiphar, hirah, shuah-father-of-judahs-wife, judahs-wife, er, onan, shelah, tamar, tamars-father**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates are **tamars-midwife, pharez, zerah-son-of-judah, pharaoh-joseph, potiphars-wife, keeper-of-josephs-prison, chief-butler, chief-baker, asenath**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
