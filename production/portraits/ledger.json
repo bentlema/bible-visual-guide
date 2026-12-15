@@ -8192,7 +8192,7 @@
       "dispatch": "e9f40cd5865efa632531fc963a1d8b96",
       "worker": "foreground",
       "session": "visual-bible-worker-one-0095c4ku",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T02:04:42+00:00",
       "assigned_from": "9f42fa66ec8054506af9e48b1d7b6b0473a23e29",
       "execution_kind": "independent-portrait-batch",
@@ -8211,7 +8211,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "9b979973ede832d209962648665bf867d8d76dc39c3735bf003416ffe05fda8a"
+      "profile_record_sha256": "9b979973ede832d209962648665bf867d8d76dc39c3735bf003416ffe05fda8a",
+      "dispatch_head": "47dd78ff2f6f5f2fd01958817b141f2fa431c6d4",
+      "saved_at": "2026-12-15T02:06:39+00:00",
+      "original": {
+        "path": "production/portraits/originals/shechem.png",
+        "sha256": "b4cdce4967fbe98c3797bb24a654b6f196ec9af1ce243993211718c8a840ec4e",
+        "bytes": 3417943
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/shechem-65dd7321ca7b8ae743c8253a74d4c2a3.json",
+        "sha256": "a1de988b2155a6383efa9964620db9d107f33686dacad41b7d89b596c9df376c",
+        "bytes": 3111
+      }
     },
     "rachels-midwife": {
       "id": "411c00342b5a2a335ea41c65f132dd89",
@@ -8219,7 +8237,7 @@
       "dispatch": "fc023b08e0dd9f5d02049341d4b19872",
       "worker": "foreground",
       "session": "portrait-two-vgxor2vk",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T02:04:42+00:00",
       "assigned_from": "9f42fa66ec8054506af9e48b1d7b6b0473a23e29",
       "execution_kind": "independent-portrait-batch",
@@ -8238,7 +8256,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "bb19a2eab15583071e80a1127c768b6f489e645772caa80c5aa33025934d0ca0"
+      "profile_record_sha256": "bb19a2eab15583071e80a1127c768b6f489e645772caa80c5aa33025934d0ca0",
+      "dispatch_head": "47dd78ff2f6f5f2fd01958817b141f2fa431c6d4",
+      "saved_at": "2026-12-15T02:06:39+00:00",
+      "original": {
+        "path": "production/portraits/originals/rachels-midwife.png",
+        "sha256": "533132f467d5a7e6a7888cc88d4a28c209c8c64b4c8e68a7094dc6c632d43e38",
+        "bytes": 3423147
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/rachels-midwife-469c4590a718263cc500a6ed93122f78.json",
+        "sha256": "5e436788df2ab5edeeabc6849c5d2764faee0838032d6687f6df45772cb00d33",
+        "bytes": 3302
+      }
     },
     "benjamin": {
       "id": "dd33f91ab927e6e12d2122939b3bcc52",
@@ -8246,7 +8282,7 @@
       "dispatch": "cebf7d883613ec782608a4a25a9f479a",
       "worker": "foreground",
       "session": "portrait-three-NMtcAtlp",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T02:04:42+00:00",
       "assigned_from": "9f42fa66ec8054506af9e48b1d7b6b0473a23e29",
       "execution_kind": "independent-portrait-batch",
@@ -8265,7 +8301,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "ab0c0a05c68ab914378eb37987362e6ecdcd4aa01e4121c4de3fbb3f4198595b"
+      "profile_record_sha256": "ab0c0a05c68ab914378eb37987362e6ecdcd4aa01e4121c4de3fbb3f4198595b",
+      "dispatch_head": "47dd78ff2f6f5f2fd01958817b141f2fa431c6d4",
+      "saved_at": "2026-12-15T02:06:39+00:00",
+      "original": {
+        "path": "production/portraits/originals/benjamin.png",
+        "sha256": "b52d1f57fb4c8284b6a2209c1af1d2e6808e5d6cb053c0267961276390479486",
+        "bytes": 3524008
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/benjamin-dedae2a8ad82144f22bdd4f42de0a5aa.json",
+        "sha256": "867f8366cd621e38a0483fca57f4d69390dd1fc792f670df4ef6106e608e6800",
+        "bytes": 3215
+      }
     }
   },
   "retired_zero_call_assignments": {

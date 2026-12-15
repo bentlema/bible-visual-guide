@@ -1,0 +1,49 @@
+{
+  "person_id": "shechem",
+  "id": "dc047de025665bdb3fb0d6bb5e340a14",
+  "attempt": "65dd7321ca7b8ae743c8253a74d4c2a3",
+  "dispatch": "e9f40cd5865efa632531fc963a1d8b96",
+  "worker": "foreground",
+  "session": "visual-bible-worker-one-0095c4ku",
+  "state": "saved",
+  "authorized_at": "2026-12-15T02:04:42+00:00",
+  "assigned_from": "9f42fa66ec8054506af9e48b1d7b6b0473a23e29",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-shechem-teman-one/admission.json",
+    "sha256": "ac72d7f7b533da0f187ca276879e95f898ba4a6f2afb69640949bc4fbbe213bb",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/shechem-v1.txt",
+    "bytes": 1243,
+    "sha256": "df480c60fd81103fad95e24f4803fd69199e6c9c32674f6bc1ee810d077cc041"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "9b979973ede832d209962648665bf867d8d76dc39c3735bf003416ffe05fda8a",
+  "dispatch_head": "47dd78ff2f6f5f2fd01958817b141f2fa431c6d4",
+  "saved_at": "2026-12-15T02:06:39+00:00",
+  "original": {
+    "path": "production/portraits/originals/shechem.png",
+    "sha256": "b4cdce4967fbe98c3797bb24a654b6f196ec9af1ce243993211718c8a840ec4e",
+    "bytes": 3417943
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Shechem. Identity in Genesis 33:19: Son of Hamor. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad cheek plane, rounded jaw corners. Eyes: rounded dark eyes, high outer brow. Nose: gently convex bridge, narrow tip. Hair: chestnut waves, distinct widow’s peak. Complexion: medium brown with copper undertones. Build: broad torso, short neck. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a rounded outer ear with a small attached lobe. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/47dd78ff2f6f5f2fd01958817b141f2fa431c6d4#dispatch-e9f40cd5865efa632531fc963a1d8b96",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T02:05:25+00:00",
+  "returned_at": "2026-12-15T02:05:42+00:00"
+}

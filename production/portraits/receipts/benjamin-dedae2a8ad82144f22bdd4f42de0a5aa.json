@@ -1,0 +1,49 @@
+{
+  "person_id": "benjamin",
+  "id": "dd33f91ab927e6e12d2122939b3bcc52",
+  "attempt": "dedae2a8ad82144f22bdd4f42de0a5aa",
+  "dispatch": "cebf7d883613ec782608a4a25a9f479a",
+  "worker": "foreground",
+  "session": "portrait-three-NMtcAtlp",
+  "state": "saved",
+  "authorized_at": "2026-12-15T02:04:42+00:00",
+  "assigned_from": "9f42fa66ec8054506af9e48b1d7b6b0473a23e29",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-shechem-teman-three/admission.json",
+    "sha256": "841d918afc7cff3589cc04159533aa0093f65fc5160be70887d67e58e42fd438",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/benjamin-v1.txt",
+    "bytes": 1353,
+    "sha256": "5ce7e6881fd67e53926f0dbe838d7a1ebf4fee7adc85ec01c56d0ff1e33d6e4e"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "ab0c0a05c68ab914378eb37987362e6ecdcd4aa01e4121c4de3fbb3f4198595b",
+  "dispatch_head": "47dd78ff2f6f5f2fd01958817b141f2fa431c6d4",
+  "saved_at": "2026-12-15T02:06:39+00:00",
+  "original": {
+    "path": "production/portraits/originals/benjamin.png",
+    "sha256": "b52d1f57fb4c8284b6a2209c1af1d2e6808e5d6cb053c0267961276390479486",
+    "bytes": 3524008
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Benjamin. Identity in Genesis 35:18: Son named Benoni by Rachel, Benjamin by his father. Physical details below are proposed artistic choices unless the passage states them. Grown son in the Egypt account; separate infant life stage at Rachel’s death (35:18). No age number supplied. Face: Elongated oval with softly squared jaw angles and a small chin cleft. Eyes: Deep brown eyes set widely beneath long, gently bowed brows. Nose: Long fine bridge, slight dorsal rise and rounded tip. Hair: Dark brown loose waves swept from a low right-hand part. Complexion: olive with a golden undertone. Build: long-limbed, narrow frame. Garment: smoke-blue woven wrap over a plain tunic. Echo Jacob in brow placement only; retain a distinct cheek, jaw and eye pattern. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/47dd78ff2f6f5f2fd01958817b141f2fa431c6d4#dispatch-cebf7d883613ec782608a4a25a9f479a",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T02:05:52.304Z",
+  "returned_at": "2026-12-15T02:06:12.176Z"
+}
