@@ -1,0 +1,49 @@
+{
+  "person_id": "ajah",
+  "id": "74fd3738c071eebd93bf4f4d56023c65",
+  "attempt": "a61b9af701453c0589db44b7077ceb23",
+  "dispatch": "3178cd88ae239d528def0b74f2b0eb3c",
+  "worker": "foreground",
+  "session": "ebal-two-mqLR5mFw",
+  "state": "saved",
+  "authorized_at": "2026-12-15T05:07:33+00:00",
+  "assigned_from": "daddc9f7c835a174c9e682a34c5ce634c394891d",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-manahath-cheran-two/admission.json",
+    "sha256": "39fee0cc1f79a6cadcc6bb9aa306c4375dcda160c88285870865ec9d6bfad45f",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/ajah-v1.txt",
+    "bytes": 1220,
+    "sha256": "c8e67fedc6c95be21908fc833ba19288196e2d25179e2b424ac8397b8510e9fa"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "29e3b814070912e6691e4793ab6f44f0610cf1e00b190d3ff7fcb01273aa2737",
+  "dispatch_head": "cfb50da1e96a63db0117cef9ac8bd52b7789beab",
+  "saved_at": "2026-12-15T05:09:39+00:00",
+  "original": {
+    "path": "production/portraits/originals/ajah.png",
+    "sha256": "5febbb10bf89ceded7d618a6a99111bf73f382de79ea3cfd6bf002dc869f9f7e",
+    "bytes": 3539148
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Ajah. Identity in Genesis 36:24: Child of Zibeon. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: gently convex bridge, narrow tip. Hair: chestnut waves, distinct widow’s peak. Complexion: sun-browned tan. Build: broad torso, short neck. Garment: pale woven tunic beneath a brown mantle. Suggested subtle family trait: a shallow hollow below the lower lip. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/cfb50da1e96a63db0117cef9ac8bd52b7789beab#dispatch-3178cd88ae239d528def0b74f2b0eb3c",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T05:08:25.042Z",
+  "returned_at": "2026-12-15T05:08:47.387Z"
+}

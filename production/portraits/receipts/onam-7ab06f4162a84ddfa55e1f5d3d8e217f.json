@@ -1,0 +1,49 @@
+{
+  "person_id": "onam",
+  "id": "2f6015f862530f8b3e6dc8b418fa5d1a",
+  "attempt": "7ab06f4162a84ddfa55e1f5d3d8e217f",
+  "dispatch": "c3a467b8057f9f38c43f978655679785",
+  "worker": "foreground",
+  "session": "manahath-one-42y0rIgb",
+  "state": "saved",
+  "authorized_at": "2026-12-15T05:07:33+00:00",
+  "assigned_from": "daddc9f7c835a174c9e682a34c5ce634c394891d",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-manahath-cheran-one/admission.json",
+    "sha256": "b9137c05bd0d97604f320be8191a9afff730609660eb542f7d1eff6b66aa44d6",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/onam-v1.txt",
+    "bytes": 1223,
+    "sha256": "dad0750d07715133899333bb8b1c111401a49574e8dfdc5e2a1bff47f404687b"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "8cf093d5a7a8a216fcf1419f8e9ffae7770e6c86b2ef3c2f7a3095989c6aaab2",
+  "dispatch_head": "cfb50da1e96a63db0117cef9ac8bd52b7789beab",
+  "saved_at": "2026-12-15T05:09:39+00:00",
+  "original": {
+    "path": "production/portraits/originals/onam.png",
+    "sha256": "7f7f77bba12e48ea933d53cb9775cdf6ba5e6e7417169a991b2a3c900f7098e8",
+    "bytes": 3364921
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Onam. Identity in Genesis 36:23: Child of Shobal. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: wide brown eyes, heavy inner brows. Nose: straight bridge, rounded tip. Hair: dense dark coils, rounded hairline. Complexion: umber with a neutral undertone. Build: medium build, long neck. Garment: warm ochre outer wrap over plain cloth. Suggested subtle family trait: a broad distance from the cheekbone to the ear. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/cfb50da1e96a63db0117cef9ac8bd52b7789beab#dispatch-c3a467b8057f9f38c43f978655679785",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T05:08:14+00:00",
+  "returned_at": "2026-12-15T05:08:35+00:00"
+}
