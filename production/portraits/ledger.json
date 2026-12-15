@@ -7787,7 +7787,7 @@
       "dispatch": "2d1ba2a5f8d1ac01d664e72358b3b30c",
       "worker": "foreground",
       "session": "portrait-one-ytz2cxf",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T01:08:17+00:00",
       "assigned_from": "d2984e3fc1a56f5637bb405986418c69f3b2158f",
       "execution_kind": "independent-portrait-batch",
@@ -7806,7 +7806,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "e198813a52162083eff194a9557312d635ac57bb320d815a6f4d30518524c56c"
+      "profile_record_sha256": "e198813a52162083eff194a9557312d635ac57bb320d815a6f4d30518524c56c",
+      "dispatch_head": "bf9f70abe1cbbb8d5b82a065d457da051429c33d",
+      "saved_at": "2026-12-15T01:10:29+00:00",
+      "original": {
+        "path": "production/portraits/originals/jetur.png",
+        "sha256": "79d9e26493260e051e6e729d944842aaa596ba80cdad5de3c49bc482b86e6ba5",
+        "bytes": 3481183
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jetur-35e577e24295fc390aa406de19d340f8.json",
+        "sha256": "32fb1454788d5de65d670be304df8f02809466229891b7e6a18b54585bcbbcc0",
+        "bytes": 3049
+      }
     },
     "naphish": {
       "id": "08dd380143a67d7a57419d9558aaf6da",
@@ -7814,7 +7832,7 @@
       "dispatch": "3d2ea7e0ff3413e206558bb5987e48f9",
       "worker": "foreground",
       "session": "slot2-6AIjFeZc",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T01:08:17+00:00",
       "assigned_from": "d2984e3fc1a56f5637bb405986418c69f3b2158f",
       "execution_kind": "independent-portrait-batch",
@@ -7833,7 +7851,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "9ec88a92481385684260c8aa92ac32871d01ccbe00a402ebe9489ce60380b97d"
+      "profile_record_sha256": "9ec88a92481385684260c8aa92ac32871d01ccbe00a402ebe9489ce60380b97d",
+      "dispatch_head": "bf9f70abe1cbbb8d5b82a065d457da051429c33d",
+      "saved_at": "2026-12-15T01:10:29+00:00",
+      "original": {
+        "path": "production/portraits/originals/naphish.png",
+        "sha256": "344dc8ef6be8e38035d0b7eb33133c3669bf843b44575bd78e4192af17f6ca39",
+        "bytes": 3448701
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/naphish-716f3d0b9e400da7fea508ae668a415b.json",
+        "sha256": "ac6f4cca3b561f493f7c22726b1c38fc67847e37e2fcd93cbb949142345e9220",
+        "bytes": 3061
+      }
     },
     "kedemah": {
       "id": "ec160d8eca647ef7cdad46f26c9a4d65",
@@ -7841,7 +7877,7 @@
       "dispatch": "4a0dee822cb9662a874d2e47d9a96500",
       "worker": "foreground",
       "session": "three-2e0ny5u",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T01:08:17+00:00",
       "assigned_from": "d2984e3fc1a56f5637bb405986418c69f3b2158f",
       "execution_kind": "independent-portrait-batch",
@@ -7860,7 +7896,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "c76f7138d650d93872cf729b463cff445f4b62ac6cf37ad40c0ddf6806bc942c"
+      "profile_record_sha256": "c76f7138d650d93872cf729b463cff445f4b62ac6cf37ad40c0ddf6806bc942c",
+      "dispatch_head": "bf9f70abe1cbbb8d5b82a065d457da051429c33d",
+      "saved_at": "2026-12-15T01:10:29+00:00",
+      "original": {
+        "path": "production/portraits/originals/kedemah.png",
+        "sha256": "c59b22864f3968fafa0fd32b5bc4748c411f7be6650171c9963a32a5684f13b8",
+        "bytes": 3603285
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/kedemah-ef3e8f000e3caecde41c0a61753e81e9.json",
+        "sha256": "54eae601d73c8b546a103ff9a6970d599212150d42ec8541e3dc7d8a1c10b639",
+        "bytes": 3095
+      }
     }
   },
   "retired_zero_call_assignments": {
