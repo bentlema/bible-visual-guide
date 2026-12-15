@@ -12,23 +12,21 @@ All four likenesses await Mark’s decisions. Refer to the exact ledger slots li
 
 ## Latest first portraits
 
-2026-12-15T19:18:50.755625+00:00 · Three foreground workers saved 9 of 9 dispatches in 3 rounds. Each returned original has its own recovery ref. No image call was interrupted or repeated. The first portraits and the separate four Genesis recovery candidates await Mark’s review. [Comparison and individual keys](../production/portraits/keys/20261215-jezer-moses/README.md) · [Hashes, receipts and recovery refs](../production/portraits/keys/20261215-jezer-moses/receipt.json).
+2026-12-15T20:11:37.729142+00:00 · 3 new first portraits await owner review. Three foreground workers each received a distinct dispatch in each completed round. [Comparison and full-size individual keys](../production/portraits/keys/20261215-miriam-pharaoh-daughter-maid/README.md) · [Original, receipt and recovery fingerprints](../production/portraits/keys/20261215-miriam-pharaoh-daughter-maid/receipt.json).
 
-| Portraits | Charge | Verified originals |
+| Portraits | Published charges | Saved originals |
 | --- | --- | --- |
-| jezer, shillem, machir | [d6830f10](https://github.com/bentlema/bible-visual-guide/commit/d6830f10c85a61a51b9cdabf1c2207c398b26739) | [b4fd80aa](https://github.com/bentlema/bible-visual-guide/commit/b4fd80aa05612c1e8f11d91709d841c4fe1e48cf) |
-| pharaoh-oppression, shiphrah, puah | [bcd6173e](https://github.com/bentlema/bible-visual-guide/commit/bcd6173ed2c6ec252f96656039003e58cf8b35c8) | [eb046e8d](https://github.com/bentlema/bible-visual-guide/commit/eb046e8d961d81093f4d52c1e16b7c97a53b4533) |
-| amram, jochebed, moses | [1f82c94f](https://github.com/bentlema/bible-visual-guide/commit/1f82c94f4547b3e306b540371485ba3ec8b3d298) | [b1fc1e34](https://github.com/bentlema/bible-visual-guide/commit/b1fc1e344b45dfabd93988bfa67def099035fe2c) |
+| miriam, pharaoh-daughter-rescuer, pharaoh-daughter-maid | [ff659278](https://github.com/bentlema/bible-visual-guide/commit/ff659278cc8cfd78662591b2cf5412a87fa264c3) | [2724d7b0](https://github.com/bentlema/bible-visual-guide/commit/2724d7b05d8640bac25499b6b8ba32dadd09feb7) |
 
-Verified at [b1fc1e34](https://github.com/bentlema/bible-visual-guide/commit/b1fc1e344b45dfabd93988bfa67def099035fe2c): 13 originals in one hour, 49 in six hours, 103 since Boise midnight and 202 in 24 hours. The 24-hour window covered 201 distinct people (101 above 100 and 99 below 300).
+3 of 3 dispatched originals saved. All returned bytes are preserved separately on recovery refs. No image calls interrupted or repeated. Numerical service capacity was unknown.
 
-Occurrence `9ce631f5-e268-8328-af1f-64f88ba776ed` was in progress at inspection. The previous occurrence `cd8597a6-f818-8331-b3e3-bb2acc4a69a5` ended with no update. Its admission had no dispatches. The newest returned result belonged to `d9fbbe6b-6bdc-8326-8d9c-f955cc620693` and matched the nine [Naaman–Guni receipts](../production/portraits/keys/20261215-naaman-guni/receipt.json). Fresh admissions and the nine owner approvals were published at [051cfbe0](https://github.com/bentlema/bible-visual-guide/commit/051cfbe037d352b7ce389589bfaa0ae0ee980f84).
+Verified on full main at [52c5a904](https://github.com/bentlema/bible-visual-guide/commit/52c5a904a9af9a6da179ba252abd825efc774b08) with portrait_throughput.py: 9 originals in one hour, 46 in six hours, 106 since Boise midnight, 196 in 24 hours. The 24-hour window covered 195 distinct people (95 above 100 and 105 below 300).
 
-Jezer, Shillem and Machir all read as adults. Jezer has swept-back waves and a full dark beard. His brother Shillem has a narrower, clean-shaven jaw, a cheek dimple and hazel eyes. Machir shares Shillem’s curls, with fuller cheeks, a broader nose and shoulders, and a cropped beard. All three returned originals match their recorded SHA-256.
-The king of Egypt has the mature, clean-shaven square jaw, hooded eyes and narrow bead collar of his reference. Puah reads as an adult with cropped curls, a long neck and a tapering jaw. Both original hashes matched.
-Shiphrah’s fuller lower cheeks, eye creases and silver temples distinguish her from Puah even without the tied headcloth. Both midwives match their proposed adult stages. Shiphrah’s original hash matched.
-Amram and Jezer share dark swept-back hair, beards and brown wraps. Amram’s slim cheeks and prominent long nose distinguish him. Moses reads as an older adult, with a silver beard, deep brow creases and weathered cheeks consistent with his proposed age-eighty reference. His beard is fuller at the chin than the prompt’s light close beard. Amram’s and Moses’s original hashes matched.
-Jochebed has center-parted chestnut waves, rounded cheekbones and a broad mouth beneath her russet headcloth. She reads as an adult and is distinct from both midwives. Her original hash matched.
+Current occurrence `116602f1-c958-8321-9aa2-a67f0e365a15` was in progress at inspection. Previous completed occurrence `9ce631f5-e268-8328-af1f-64f88ba776ed` matched the nine [Jezer–Moses returns](../production/portraits/keys/20261215-jezer-moses/receipt.json). Those nine and the four Genesis recovery portraits also await owner review.
+
+The first save's [CI result](https://github.com/bentlema/bible-visual-guide/actions/runs/49636213735) rejected the three receipt URL fragments. The [correction](https://github.com/bentlema/bible-visual-guide/commit/52c5a904a9af9a6da179ba252abd825efc774b08b) uses the plain charge URL. The repository's check_save verified each corrected receipt and decoded original against the original charge. All three original hashes and recovery refs survived the correction. The roster stopped after round one. Start a fresh admission with the six uncharged people still eligible, beginning with the Egyptian who smote the Hebrew. Verify the correction push check before the next dispatch. There are 16 pending likenesses across the three current packets.
+
+The independent reviewer matched the three original fingerprints and compared their faces. Miriam has silver temples and a square jaw. Pharaoh's adult daughter has chestnut curls, level brows and a long upper lip. Her young adult maid has swept-back dark waves, a shorter nose and fuller cheeks.
 
 ## Earlier worker trials
 
@@ -41,7 +39,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The hourly Coordinator remains enabled. The next eligible first candidates are **miriam, pharaoh-daughter-rescuer, pharaoh-daughter-maid, egyptian-who-smote-hebrew, hebrew-striking-fellow, hebrew-struck-by-fellow, jethro, zipporah, gershom**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The hourly Coordinator remains enabled. The next eligible first candidates are **egyptian-who-smote-hebrew, hebrew-striking-fellow, hebrew-struck-by-fellow, jethro, zipporah, gershom, pharaoh-exodus, aaron, pharaoh-firstborn**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 

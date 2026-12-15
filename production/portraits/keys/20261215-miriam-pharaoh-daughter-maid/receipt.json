@@ -1,0 +1,95 @@
+{
+  "source_commit": "52c5a904a9af9a6da179ba252abd825efc774b08",
+  "members": [
+    {
+      "person_id": "miriam",
+      "reference": "Exodus 2:4",
+      "original": {
+        "path": "production/portraits/originals/miriam.png",
+        "sha256": "c654d68adecca85c68bf9f9000f279a94a1a60fbd6d016c3059fb51961d1c8a3",
+        "bytes": 3516356
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/miriam-d101de1901bc62f3cdca839df4ad943b.json",
+        "sha256": "f5f961043c6683432e52efecf6a2351443533a01d7aa3aa9f327eb6f37f86c6c",
+        "bytes": 3157
+      },
+      "key": "miriam-key.jpg",
+      "key_sha256": "31440983492f6a45b8107f304d7bf5dda33d395d4a8476c24e0e37fed38bc45a",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-74d162b1a3fbf7332b376849af8054b8",
+      "recovery_commit": "7201b3a61fb1445faf0f6225adfaef887832802c",
+      "recovery_blob": "c40e5f4f7e441f1a0d85794231ef2f52be531ee4"
+    },
+    {
+      "person_id": "pharaoh-daughter-rescuer",
+      "reference": "Exodus 2:5-10",
+      "original": {
+        "path": "production/portraits/originals/pharaoh-daughter-rescuer.png",
+        "sha256": "2e86fd805f9090f9bfb9effd295ff8496d1c5e721ac534a6b4c121065d335df0",
+        "bytes": 3286983
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-daughter-rescuer-6c062dc8f9cae9e9492be6604ca50cd6.json",
+        "sha256": "76faa72233c11dcd8a55d62c05ee96c142d6e1a3f6e21222fb48d27ce55de400",
+        "bytes": 3080
+      },
+      "key": "pharaoh-daughter-rescuer-key.jpg",
+      "key_sha256": "5145d814df1957081f84c7db8799cba50f6fbab3f3aae16d088527f6791fa3dc",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-23e2ac61c0bd0345d34517418f9b8af6",
+      "recovery_commit": "3dc5aecefffcdaa94576f0e3dbef0e12298dcbff",
+      "recovery_blob": "982a61241221d4b5d25355cacbb4c8526b332c31"
+    },
+    {
+      "person_id": "pharaoh-daughter-maid",
+      "reference": "Exodus 2:5",
+      "original": {
+        "path": "production/portraits/originals/pharaoh-daughter-maid.png",
+        "sha256": "7e7cdfcd1191a8f91c84f34a18f5417d89fbcc46008847be655056d475586bd9",
+        "bytes": 3379666
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-daughter-maid-4c8846141ca51d9d061b81099e1960c7.json",
+        "sha256": "6f1ef3a2ae15717ec9e45f5367f69ed7a915add53c76db42e31d4aa273b15d03",
+        "bytes": 3082
+      },
+      "key": "pharaoh-daughter-maid-key.jpg",
+      "key_sha256": "f45157c91187d7b66332529f5f37374251fa1ea98fa7ad647ac010e9309147d8",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-9232484aaaa7f75dcef3401c71889410",
+      "recovery_commit": "8a28b692f62682b0782ffabbfcc1b4b42c552651",
+      "recovery_blob": "5fef40b250495f9b4b77940e35b016eefc369500"
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      3306,
+      1572
+    ],
+    "sha256": "600ff5f59dacb923faf5f64686b0f1c74a283e64471a0deb72956ae50f3b9f21",
+    "bytes": 2769330
+  }
+}
