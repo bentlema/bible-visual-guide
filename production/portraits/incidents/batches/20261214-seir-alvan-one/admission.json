@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-seir-alvan-one/source.json",
+    "sha256": "2a3bde90690e7652984bbfb61e14811a19dfc8efc1fbf14096749c5ca5e4e8b6",
+    "bytes": 4180
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-seir-alvan-one/review.json",
+    "sha256": "14f9425bfe586a8007347810459fd0bdc08211b0df78def81ed77c73da4fa7dc",
+    "bytes": 684
+  }
+}

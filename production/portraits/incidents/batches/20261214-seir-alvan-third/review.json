@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/review",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261214-seir-alvan-third/source.json",
+    "sha256": "dc1dacbcc149b4504e64212c96ca7f0b38e0b8336825ea0b357c69b71fb9b3d2",
+    "bytes": 4189
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261214-seir-alvan-third/review.json",
+  "findings": "Independent review verified nine unused people, direct worker identities, sessions, claimant and staging pins, all nine prompt capabilities, implementation and input hashes, expiry and scheduler holds."
+}
