@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/review",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-ziphion-ishuah-two/source.json",
+    "sha256": "b617db83335d5c7a11790deaa4785e8bdc79cdae08ed8c6c1accb54b374ea0fa",
+    "bytes": 4204
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-ziphion-ishuah-two/review.json",
+  "findings": "Independent review verified nine unused people, direct worker identities, sessions, claimant and staging pins, all nine prompt capabilities, implementation and input hashes, expiry and scheduler holds."
+}
