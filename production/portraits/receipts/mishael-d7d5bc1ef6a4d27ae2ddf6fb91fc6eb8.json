@@ -1,0 +1,49 @@
+{
+  "person_id": "mishael",
+  "id": "6d25df0a10ba76849b940d93fbf15928",
+  "attempt": "d7d5bc1ef6a4d27ae2ddf6fb91fc6eb8",
+  "dispatch": "1c43b74d60f27901ee93ef58e66d8926",
+  "worker": "foreground",
+  "session": "foreground-second-m9fqtev5",
+  "state": "saved",
+  "authorized_at": "2026-12-15T23:06:58+00:00",
+  "assigned_from": "bac250a987e7e56ac91786ed1752b82b3d7adea2",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-mishael-58c5a9bb/admission.json",
+    "sha256": "55cdb11d4cdd5d851a019be72a339d5afbb0a1478d0ad4bb29862f5fa0c7b5c9",
+    "bytes": 438
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/mishael-v1.txt",
+    "bytes": 1121,
+    "sha256": "3b63f3d9792984efea4a1275cf13926eb0b0271f3cad846f405b395b7a79311f"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "fe3e89c8a5532a0e3fef0473cd7a22bb215c02e22a1f14cd19d0e3e91e5d18b3",
+  "dispatch_head": "59c5cb2e18d4188ae27adc56ee6626d1dd57eb06",
+  "saved_at": "2026-12-15T23:08:45+00:00",
+  "original": {
+    "path": "production/portraits/originals/mishael.png",
+    "sha256": "bb4b55a89e37d8815e4a5e93c6e7e5dd6608ff631a11d40e68f72f78f8165f8d",
+    "bytes": 3385646
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Mishael. Identity in Exodus 6:22: Son of Uzziel; brother of Elzaphan and Zithri. Physical details below are proposed artistic choices unless the passage states them. Face: Horizontal cheek ledges like Uzziel; triangular jaw, narrow tall nose and low brows. Eyes: warm hazel-brown. Complexion: muted olive-brown with golden highlights. Hair: dark close curls with a rounded hairline. Apparent stage and build: Adult, spare build. Clothing: Undyed grey-brown wool over linen. Facial hair: dark short beard, rounded below the chin. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/59c5cb2e18d4188ae27adc56ee6626d1dd57eb06#1c43b74d60f27901ee93ef58e66d8926",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T23:07:45.690Z",
+  "returned_at": "2026-12-15T23:08:02.860Z"
+}

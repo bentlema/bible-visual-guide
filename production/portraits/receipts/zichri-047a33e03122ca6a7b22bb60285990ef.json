@@ -1,0 +1,49 @@
+{
+  "person_id": "zichri",
+  "id": "06695b1cd18840f44c98fe53b5b34d71",
+  "attempt": "047a33e03122ca6a7b22bb60285990ef",
+  "dispatch": "ac5c626f7de43ff2d6d13ed2335aec91",
+  "worker": "foreground",
+  "session": "vb-first-_vyhx4it",
+  "state": "saved",
+  "authorized_at": "2026-12-15T23:06:58+00:00",
+  "assigned_from": "bac250a987e7e56ac91786ed1752b82b3d7adea2",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-zichri-3612b638/admission.json",
+    "sha256": "41c2ae25cf2e3c05019e754edfa4fd7f047be0fbeca20e3eddd13104f51d2482",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/zichri-v1.txt",
+    "bytes": 1112,
+    "sha256": "e227cf0f5cc0dc40f19e8eb1847ed62e9407e9304c03b0abc99e157679b154a6"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "5ac286409a676b9e388cdf40beac01ddc452f0f2025d1e9f5321f6b00debcc46",
+  "dispatch_head": "59c5cb2e18d4188ae27adc56ee6626d1dd57eb06",
+  "saved_at": "2026-12-15T23:08:45+00:00",
+  "original": {
+    "path": "production/portraits/originals/zichri.png",
+    "sha256": "5cdd3581ca41f6ccf6efd036962b8a40c3741744822e032c44b1a465d7c3b6ad",
+    "bytes": 3689627
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Zichri. Identity in Exodus 6:21: Son of Izhar; brother of Korah and Nepheg. Physical details below are proposed artistic choices unless the passage states them. Face: Broad at the temples, prominent rounded chin, a slight rise in the left brow over open eyes. Eyes: deep brown. Complexion: warm brown with copper undertones. Hair: black hair with loose waves at the nape. Apparent stage and build: Adult with narrow shoulders. Clothing: Sand linen with a faded madder hem. Facial hair: wavy beard with a low cheek line. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/59c5cb2e18d4188ae27adc56ee6626d1dd57eb06#dispatch-ac5c626f7de43ff2d6d13ed2335aec91",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T23:07:39.770Z",
+  "returned_at": "2026-12-15T23:08:01.134Z"
+}
