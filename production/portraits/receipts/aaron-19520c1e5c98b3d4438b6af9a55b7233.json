@@ -1,0 +1,49 @@
+{
+  "person_id": "aaron",
+  "id": "292eaaf2dcbec8a3ea316223c4e381b8",
+  "attempt": "19520c1e5c98b3d4438b6af9a55b7233",
+  "dispatch": "20f414137ad644eafed09d6314cb6c7d",
+  "worker": "foreground",
+  "session": "slot2-55bb82ee5787ff41e8e9ec21",
+  "state": "saved",
+  "authorized_at": "2026-12-15T21:13:15+00:00",
+  "assigned_from": "d3a14311e353544cfe7b3a9c4559c6e7a54de58c",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-hebrew-striking-fellow-860aaf3a/admission.json",
+    "sha256": "b07a2e8f37e2d469854a3b1807df3c1d1b440e030a585e7c7468964a9ea706f7",
+    "bytes": 468
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/aaron-v1.txt",
+    "bytes": 1428,
+    "sha256": "13cddaa5f35b27ee057ccddf8fd6d77035670cfe9bc24b7b5777194a5728f208"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "a2cdea577489c52b55a0ddff2ee88e998832a65dcd23fa9334f42942a374b117",
+  "dispatch_head": "b155b50a11529fc49c910653c5e4ea05d89516ae",
+  "saved_at": "2026-12-15T21:14:50+00:00",
+  "original": {
+    "path": "production/portraits/originals/aaron.png",
+    "sha256": "ad3a625c19d5ae95e9876103d8326de9aa0c5041f01a5454ed2ae9ce48efe732",
+    "bytes": 3607043
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Aaron. Identity in Exodus 4:14: Son of Amram and Jochebed; brother of Moses; husband of Elisheba. Eighty-three when he and Moses spoke to Pharaoh. Physical details below are proposed artistic choices unless the passage states them. Face: Broad upper cheeks like Jochebed, arched rather than angled brows, longer nose bridge and more rounded chin than Moses. Eyes: golden brown. Complexion: warm umber complexion. Hair: black hair with loose waves at the nape, now predominantly silver-grey. Apparent stage and build: Reference at age eighty-three, weight in shoulders and lined lower eyelids. Distinguish pre-investiture and priestly roles. Clothing: Plain linen robe at royal audience; reserve high-priest garments for appropriate passages. Facial hair: thicker beard at the chin, cheeks closely trimmed, silver-grey through the chin. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b155b50a11529fc49c910653c5e4ea05d89516ae",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T21:13:41.512641Z",
+  "returned_at": "2026-12-15T21:14:00.110134Z"
+}

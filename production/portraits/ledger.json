@@ -15272,7 +15272,7 @@
       "dispatch": "9819a7fe8a30b014d9eec8796408902e",
       "worker": "foreground",
       "session": "worker-one-d75b057898699ce0",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T21:13:15+00:00",
       "assigned_from": "d3a14311e353544cfe7b3a9c4559c6e7a54de58c",
       "execution_kind": "independent-portrait-batch",
@@ -15291,7 +15291,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "4a11c7d0573d40496ab09fa79d8c50f6960ae02e6aa41497ce3e6240e1d3a788"
+      "profile_record_sha256": "4a11c7d0573d40496ab09fa79d8c50f6960ae02e6aa41497ce3e6240e1d3a788",
+      "dispatch_head": "b155b50a11529fc49c910653c5e4ea05d89516ae",
+      "saved_at": "2026-12-15T21:14:50+00:00",
+      "original": {
+        "path": "production/portraits/originals/pharaoh-exodus.png",
+        "sha256": "1bbff116578a069c7b47d034aa4aabc2a4e882ebb3769389d811c0335a2f4f72",
+        "bytes": 3177699
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-exodus-e4ce8fe20f2e0f9f47b7ba06474eda01.json",
+        "sha256": "49156eb517158b8f8fb75c7d2465e9eac0c66f9c360f679f6498290d8db4a154",
+        "bytes": 3138
+      }
     },
     "aaron": {
       "id": "292eaaf2dcbec8a3ea316223c4e381b8",
@@ -15299,7 +15317,7 @@
       "dispatch": "20f414137ad644eafed09d6314cb6c7d",
       "worker": "foreground",
       "session": "slot2-55bb82ee5787ff41e8e9ec21",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T21:13:15+00:00",
       "assigned_from": "d3a14311e353544cfe7b3a9c4559c6e7a54de58c",
       "execution_kind": "independent-portrait-batch",
@@ -15318,7 +15336,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "a2cdea577489c52b55a0ddff2ee88e998832a65dcd23fa9334f42942a374b117"
+      "profile_record_sha256": "a2cdea577489c52b55a0ddff2ee88e998832a65dcd23fa9334f42942a374b117",
+      "dispatch_head": "b155b50a11529fc49c910653c5e4ea05d89516ae",
+      "saved_at": "2026-12-15T21:14:50+00:00",
+      "original": {
+        "path": "production/portraits/originals/aaron.png",
+        "sha256": "ad3a625c19d5ae95e9876103d8326de9aa0c5041f01a5454ed2ae9ce48efe732",
+        "bytes": 3607043
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/aaron-19520c1e5c98b3d4438b6af9a55b7233.json",
+        "sha256": "46c7cdb284778a25926d242e246735b10ccc6478d4a602110e6665daa412ddb3",
+        "bytes": 3262
+      }
     },
     "pharaoh-firstborn": {
       "id": "2f95d46f1a55a9f8745619b4d28e41bd",
@@ -15326,7 +15362,7 @@
       "dispatch": "3d666a1b0a2362c0d17dd179293722cb",
       "worker": "foreground",
       "session": "35e15216145748159bc51d517a3f75fa",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T21:13:15+00:00",
       "assigned_from": "d3a14311e353544cfe7b3a9c4559c6e7a54de58c",
       "execution_kind": "independent-portrait-batch",
@@ -15345,7 +15381,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "9e736a09aaaa43b8c0bf3f2c70cee9e539377b6244e4a857e05bd6782ad4639f"
+      "profile_record_sha256": "9e736a09aaaa43b8c0bf3f2c70cee9e539377b6244e4a857e05bd6782ad4639f",
+      "dispatch_head": "b155b50a11529fc49c910653c5e4ea05d89516ae",
+      "saved_at": "2026-12-15T21:14:50+00:00",
+      "original": {
+        "path": "production/portraits/originals/pharaoh-firstborn.png",
+        "sha256": "c08bc4976a8fd59e13a506c86e230a2302421476427db10442f5f075e727827f",
+        "bytes": 3723146
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-firstborn-644564f6d4fbc1cdf4302c91866336d5.json",
+        "sha256": "4f9bb51835ed80c55564816acfa6ae02443672adef2d47874c1d0e4b808a0b29",
+        "bytes": 3089
+      }
     }
   },
   "retired_zero_call_assignments": {

@@ -1,0 +1,49 @@
+{
+  "person_id": "pharaoh-firstborn",
+  "id": "2f95d46f1a55a9f8745619b4d28e41bd",
+  "attempt": "644564f6d4fbc1cdf4302c91866336d5",
+  "dispatch": "3d666a1b0a2362c0d17dd179293722cb",
+  "worker": "foreground",
+  "session": "35e15216145748159bc51d517a3f75fa",
+  "state": "saved",
+  "authorized_at": "2026-12-15T21:13:15+00:00",
+  "assigned_from": "d3a14311e353544cfe7b3a9c4559c6e7a54de58c",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-hebrew-struck-by-fellow-587f9804/admission.json",
+    "sha256": "242a3fb3a95b254c94ae7b66858c1244fe552c60a77dd6ff870f5ba7f4bd9e1d",
+    "bytes": 470
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/pharaoh-firstborn-v1.txt",
+    "bytes": 1222,
+    "sha256": "705896ff6ac025ccff8a124e60eeae77f307dce4c43e7ab6c9b4933a590451fc"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "9e736a09aaaa43b8c0bf3f2c70cee9e539377b6244e4a857e05bd6782ad4639f",
+  "dispatch_head": "b155b50a11529fc49c910653c5e4ea05d89516ae",
+  "saved_at": "2026-12-15T21:14:50+00:00",
+  "original": {
+    "path": "production/portraits/originals/pharaoh-firstborn.png",
+    "sha256": "c08bc4976a8fd59e13a506c86e230a2302421476427db10442f5f075e727827f",
+    "bytes": 3723146
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Firstborn son of Pharaoh. Identity in Exodus 4:23: Royal son distinguished by father, office and the final plague. His name and age are unstated. Physical details below are proposed artistic choices unless the passage states them. Face: Narrow upturned chin like his father, rounder wide-set eyes and smoothly arched brows. Eyes: dark chestnut. Complexion: deep brown with warm amber highlights. Hair: soft chestnut curls with a slight widow’s peak. Apparent stage and build: Young adult by artistic choice; no child-age claim. Neutral living likeness. Clothing: Fine unadorned cream linen, no crown. Facial hair: clean-shaven. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b155b50a11529fc49c910653c5e4ea05d89516ae",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T21:13:52.333Z",
+  "returned_at": "2026-12-15T21:14:13.196Z"
+}
