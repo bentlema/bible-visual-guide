@@ -6,19 +6,19 @@
 
 ## Current foreground production
 
-Three foreground workers saved 9 first portraits from 9 dispatches. Each original was checkpointed under its own recovery reference before publication on main. The ledger now contains 189 saved attempts.
+Three foreground workers saved 9 first portraits from 9 dispatches without interruption. Each original was checkpointed under its own recovery reference before publication on main. The ledger now contains 198 saved attempts.
 
-Awaiting Mark’s review: [Shechem through Teman](../production/portraits/keys/20261214-shechem-teman/README.md) and [Jetur through Hamor](../production/portraits/keys/20261214-jetur-hamor/README.md). [New originals, receipts and recovery references](../production/portraits/keys/20261214-shechem-teman/receipt.json).
+Mark has 27 portraits to review across three packets. [Omar through Mizzah](../production/portraits/keys/20261214-omar-mizzah/README.md), [Shechem through Teman](../production/portraits/keys/20261214-shechem-teman/README.md), and [Jetur through Hamor](../production/portraits/keys/20261214-jetur-hamor/README.md). [New originals, receipts and recovery references](../production/portraits/keys/20261214-omar-mizzah/receipt.json).
 
 | People | Published charge | Saved originals and receipts |
 | --- | --- | --- |
-| Shechem, Rachel's midwife, Benjamin | [47dd78f](https://github.com/bentlema/bible-visual-guide/commit/47dd78ff2f6f5f2fd01958817b141f2fa431c6d4) | [1784169](https://github.com/bentlema/bible-visual-guide/commit/178416960864176e8996d931fb35dc7ca2f1dbc5) |
-| Eliphaz, Reuel, Jeush | [7e55a7f](https://github.com/bentlema/bible-visual-guide/commit/7e55a7f477e9d1a498cd5adbb8fda506dae07d65) | [a936fb6](https://github.com/bentlema/bible-visual-guide/commit/a936fb69f007481dee02dd9c17613ae353827c36) |
-| Jaalam, Korah, Teman | [0e3462c](https://github.com/bentlema/bible-visual-guide/commit/0e3462c5ab2de20403aec999b825381ae192f36d) | [eec0506](https://github.com/bentlema/bible-visual-guide/commit/eec050601edad1f6cb33722fb8184d96ba773a7c) |
+| Omar, Zepho, Gatam | [930c20e](https://github.com/bentlema/bible-visual-guide/commit/930c20e09bd5e04690829fc51e0ab084f40bcf59) | [d208d87](https://github.com/bentlema/bible-visual-guide/commit/d208d87945ac173237aa20dd61438ba4aaaf0267) |
+| Kenaz, Amalek, Nahath | [5836345](https://github.com/bentlema/bible-visual-guide/commit/5836345aa24e1a6881d2971d5034fe73b27bddc0) | [cd89d34](https://github.com/bentlema/bible-visual-guide/commit/cd89d34474092fd80d4cbb6a881e22c010bde48f) |
+| Zerah, Shammah, Mizzah | [0544dd7](https://github.com/bentlema/bible-visual-guide/commit/0544dd7f1bf77f0cc3d4e6101114961afbf59d17) | [6319634](https://github.com/bentlema/bible-visual-guide/commit/6319634e87cdf07d55d7055c02015f0504b97fe3) |
 
-At December 14 at 19:11 MST, the full-checkout throughput script verified **154 versions across 153 people in 24 hours**, 54 in six hours, 15 in one hour and 142 since Boise midnight. The 24-hour count is 54 above 100 and 146 below 300.
+At December 14 at 20:11 MST, the full-checkout throughput script verified **161 versions across 161 people in 24 hours**, 57 in six hours, 9 in one hour and 151 since Boise midnight. The 24-hour count is 61 above 100 and 139 below 300.
 
-At takeover, occurrence `a5063694-8930-8333-94a9-bd394dbd0986` was in progress. Preceding completed occurrence `ce22c8ab-49e8-8328-859b-dd1fc7cf92dd` matched its result and nine Jetur–Hamor receipts, including the three recovered after the executor disconnected. The hourly schedule is active.
+The roster was admitted from [71eae156](https://github.com/bentlema/bible-visual-guide/commit/71eae1565e2644848e91529f7b9570ac4129de43). At takeover, occurrence `be094f55-1710-832a-95a0-6a52bf05332d` was in progress. Preceding completed occurrence `a5063694-8930-8333-94a9-bd394dbd0986` matched its result and nine Shechem–Teman receipts. The hourly schedule is active.
 
 ## Earlier worker trials
 
@@ -31,7 +31,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates at this save are **omar, zepho, gatam, kenaz, amalek, nahath, zerah-son-of-reuel, shammah, mizzah**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates at this save are **seir, lotan, shobal, zibeon, ezer, dishan, hori, hemam, alvan**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 

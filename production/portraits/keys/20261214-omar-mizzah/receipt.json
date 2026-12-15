@@ -1,0 +1,257 @@
+{
+  "source_commit": "6319634e87cdf07d55d7055c02015f0504b97fe3",
+  "members": [
+    {
+      "person_id": "omar",
+      "reference": "Genesis 36:11",
+      "original": {
+        "path": "production/portraits/originals/omar.png",
+        "sha256": "ef1c2541b344c79735e623284cfb22ab5cdce40c33f36c41739f22af60e6baea",
+        "bytes": 3245707
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/omar-9d51b807c6856c20c2eb40070023e835.json",
+        "sha256": "efdccec4e679cbf22520b93a52c3a0d516c7e0cc45a6e4e3703128ba9f75026c",
+        "bytes": 3092
+      },
+      "key": "omar-key.jpg",
+      "key_sha256": "3c3b348be483730b9cfc5d3125d996126df70d6790de600e0756b9287812d77d",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-df4df620d3a924ad0e89020cb756bdc7",
+      "recovery_commit": "53b00a527e70b8a6b644f016e23cdd130f49e5c3",
+      "recovery_blob": "9bafeb9c03c0c7d18cf536fe1026e91901182817"
+    },
+    {
+      "person_id": "zepho",
+      "reference": "Genesis 36:11",
+      "original": {
+        "path": "production/portraits/originals/zepho.png",
+        "sha256": "3ec7b6a7a6d4b1005bf3af775ea3cbc590732a139619780b8f8b3f59cb15cb13",
+        "bytes": 3343692
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/zepho-b0d926c9db06eb2e18e5a18218759ccd.json",
+        "sha256": "10d65fa27d074f11b39b2ffa17b38e87b4cba0ebff9fd8fc41b2f3616faa602b",
+        "bytes": 3085
+      },
+      "key": "zepho-key.jpg",
+      "key_sha256": "dc33cc56d58020baebaccc7192811f0cd50387481ebde22d89497283a708bc6f",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-d6f19be41a73d6269e90661ee13a5b16",
+      "recovery_commit": "34e5b61e9ddc445e35f90b2ba883b05fc01e7e6b",
+      "recovery_blob": "382fba168595887d771e441f93ed1bb1be1012e6"
+    },
+    {
+      "person_id": "gatam",
+      "reference": "Genesis 36:11",
+      "original": {
+        "path": "production/portraits/originals/gatam.png",
+        "sha256": "44d652049a593c7eb192b07631e250bfc1519984843120d70461bffad628cf25",
+        "bytes": 3556397
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/gatam-55734a93512b46c0b963a7c22d2ceffe.json",
+        "sha256": "4ff35843ef90556d11d689e550272481ed5849f32336a3a835c79853a0dfa1f5",
+        "bytes": 3060
+      },
+      "key": "gatam-key.jpg",
+      "key_sha256": "c2399fda54e03373983f21d913ddb3b3420bcbffdd29435ee78efbbb42052241",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-dd995fcb6529404d8ca68b57944e7d82",
+      "recovery_commit": "66ec7261f8f0040ff97abe7b3903c1061671e3a2",
+      "recovery_blob": "a7d4be9459ce21a6415e2e7c0aa224ad4f4e07ed"
+    },
+    {
+      "person_id": "kenaz",
+      "reference": "Genesis 36:11",
+      "original": {
+        "path": "production/portraits/originals/kenaz.png",
+        "sha256": "2d79697ff43f0e85612dfce5afa4831b27b1c12f49d8ed74cf01602e43089c61",
+        "bytes": 3583173
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/kenaz-e2414437bddff9d07ddc7a2fc0e6be47.json",
+        "sha256": "e6f15273a5041eb8dba887f63ce5bc595c6c604fe391010edf12594634a4414c",
+        "bytes": 3098
+      },
+      "key": "kenaz-key.jpg",
+      "key_sha256": "93c6a7dff2976b1c05baa06c622534582bd3f6cdb895da189a1e011dfb6a08d0",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-06815293954c0a787b4b22167fe2d316",
+      "recovery_commit": "59ed496f66cdef5cde863ffef2c3a54316625fcf",
+      "recovery_blob": "e8dbb400eb781a37d4dc235f7ecdbee0188c4840"
+    },
+    {
+      "person_id": "amalek",
+      "reference": "Genesis 36:12",
+      "original": {
+        "path": "production/portraits/originals/amalek.png",
+        "sha256": "768216b2e38788bbbc1f0292ec36d5a44a46ed74499449344f10c8e85f162a1d",
+        "bytes": 3503833
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/amalek-aaeb293b74556eea3cc93d1850562b79.json",
+        "sha256": "ece98876be9c4a56686d66da59fa32b46fd8d02d6925c3bb20b5ae457b770fc2",
+        "bytes": 3092
+      },
+      "key": "amalek-key.jpg",
+      "key_sha256": "3505593226c89ac7f892c8656acad85ea975ace16aef294aa250334e2838007b",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-f3757ba0cbe8bdaacc3a4b9dc3b3cd92",
+      "recovery_commit": "bde293712186e9dbc8757e780acd0de54bfd10e2",
+      "recovery_blob": "a662631e4556ada7192393946c0ec42c39935892"
+    },
+    {
+      "person_id": "nahath",
+      "reference": "Genesis 36:13",
+      "original": {
+        "path": "production/portraits/originals/nahath.png",
+        "sha256": "ae0f2e9bffa2012f386dca765b59564b074980ab509b9c25749620eed5b1dea7",
+        "bytes": 3504697
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/nahath-a038f827e18e18dc911a3890b85d0998.json",
+        "sha256": "65ca49a543f8563d13209e2247da7ed32f76562a8ca47012f90a8cc80268fa8e",
+        "bytes": 3102
+      },
+      "key": "nahath-key.jpg",
+      "key_sha256": "033fbda21c519ce769f831a40ebbe43923906d794898a0184782f352a6042460",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-34c02f637e81b2f5662820f0bd240dc4",
+      "recovery_commit": "f9109665d8b60eead4685f026aed6f922fe3b7e3",
+      "recovery_blob": "9c68ccbdaadd08221886ddd986ad9575ce402168"
+    },
+    {
+      "person_id": "zerah-son-of-reuel",
+      "reference": "Genesis 36:13",
+      "original": {
+        "path": "production/portraits/originals/zerah-son-of-reuel.png",
+        "sha256": "63133e38043fa22c14ea0561c0f7ade2772510895d62fcb321b6e4529290868f",
+        "bytes": 3449659
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/zerah-son-of-reuel-aad0e63db04eee3588acfaa922a24abd.json",
+        "sha256": "125eb35e4415b3ba52a5e523d2f285bc65138cb9fc1f8a4eb8bb5bfa30eb187d",
+        "bytes": 3136
+      },
+      "key": "zerah-son-of-reuel-key.jpg",
+      "key_sha256": "d6f2e5990bd0bbedae8c105ad9e6a7c9a3a87e24b8d29d821b5c2b78db393865",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-bc416d10d9fe0ceb9cd5a069c95ad69d",
+      "recovery_commit": "4d2c6f70df2e4a4d1efa002702a77b81edd524c5",
+      "recovery_blob": "969732c2fee6a23b6e7147afef1387b51164a628"
+    },
+    {
+      "person_id": "shammah",
+      "reference": "Genesis 36:13",
+      "original": {
+        "path": "production/portraits/originals/shammah.png",
+        "sha256": "2837de4e67819d076edd7481ad85675455f0014227746394bd53b04a1797824d",
+        "bytes": 3273167
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/shammah-337bf56ad6afb7a8afd0c5e86be5be61.json",
+        "sha256": "1ec1d2d89579c8c272125d98baa1fa87d94ec28f54f5b3e9de4f1b6493bd316e",
+        "bytes": 3123
+      },
+      "key": "shammah-key.jpg",
+      "key_sha256": "f8a834ad3b4ba8c1bbcb7c10888d7392caaf95c2b38f03886f14d508130af766",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-1ed36965dd1eba8892c15623ce1ef2e3",
+      "recovery_commit": "c1f857c20b7421adcc4769d6b91b927ec9048c5c",
+      "recovery_blob": "d274278bb17ce5e7290e03337561484354f79639"
+    },
+    {
+      "person_id": "mizzah",
+      "reference": "Genesis 36:13",
+      "original": {
+        "path": "production/portraits/originals/mizzah.png",
+        "sha256": "d40b7a8151cf99112e363ef526944bf79452578b12a082a99d262f2221b5d329",
+        "bytes": 3387266
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/mizzah-371d311e2c208e072fa675ea88872419.json",
+        "sha256": "283990b1e3774b64209f6a0af9581f6498bc7a9b15437079abac58c1de27f042",
+        "bytes": 3125
+      },
+      "key": "mizzah-key.jpg",
+      "key_sha256": "38419e36213d6929d01a1cc20f0b6f029486a770a7884507d8a49c7c6df5c328",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-ba509971a0805687815ee75fd6b54ab7",
+      "recovery_commit": "41079e63af58c8ba613847437f26f5c6e0726152",
+      "recovery_blob": "00451652e046db1daf8c54d41793ea86bf738297"
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      3294,
+      4704
+    ],
+    "sha256": "8ef3071c2bcc0594e3feb968bf26f0441a102d61903fc085d917dd41feed5cea",
+    "bytes": 4959872
+  }
+}
