@@ -1,0 +1,12 @@
+{
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-d70bec48-slot2/source.json",
+    "sha256": "cfd1c5ab4e7224c6d10e553d5cbb8ae52856cbc035daedf9f794acb02864af86",
+    "bytes": 4249
+  },
+  "scope": "one-worker-first-portrait-batch",
+  "reviewer": "/root/roster",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-d70bec48-slot2/review.json",
+  "decision": "verified",
+  "findings": "Verified first nine unused ledger and manifest identities, disjoint worker lists, directly attributable worker identifiers, private directory bindings, implementation pins, and Coordinator hold observations."
+}
