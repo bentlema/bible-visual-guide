@@ -15677,7 +15677,7 @@
       "dispatch": "77f83a4ab80e5fbadf53bed949b6ffbb",
       "worker": "foreground",
       "session": "fg1-8622adc8ebd4dc5ab6bb3b9f80861b88",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T22:14:26+00:00",
       "assigned_from": "fadff06ee8fe3c76b911cbf9a6d253cd8f8245ba",
       "execution_kind": "independent-portrait-batch",
@@ -15696,7 +15696,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "529cd2da7249b391c2e6bd3cf4205bee3262c5d04671230b4d7ccc4431cfc65d"
+      "profile_record_sha256": "529cd2da7249b391c2e6bd3cf4205bee3262c5d04671230b4d7ccc4431cfc65d",
+      "dispatch_head": "3dde94b0ba4b8194437db261e40fca2f728b4a37",
+      "saved_at": "2026-12-15T22:16:05+00:00",
+      "original": {
+        "path": "production/portraits/originals/mushi.png",
+        "sha256": "a641bdafb35ac65aafe1402abe536784a2d61f2e3436849d2bd9537c27034dc5",
+        "bytes": 3254746
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/mushi-078531e4f2314cfb0b40070133ebca23.json",
+        "sha256": "b39f0d7fe568c99888f6b71ed45bd31ce63afd5b5abf5d7b25221ad100517b7f",
+        "bytes": 2982
+      }
     },
     "korah-son-of-izhar": {
       "id": "ff1a9dcc43f52e1957c977c0b66d1256",
@@ -15704,7 +15722,7 @@
       "dispatch": "73d3cee4d046079397bb3aba11c678e9",
       "worker": "foreground",
       "session": "artist-two-4a3d69674f64ddec2b83a42d",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T22:14:26+00:00",
       "assigned_from": "fadff06ee8fe3c76b911cbf9a6d253cd8f8245ba",
       "execution_kind": "independent-portrait-batch",
@@ -15723,7 +15741,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "fae6768a45492f18291614f2782f7f5949c4533222e8a73d41819380a72d32d1"
+      "profile_record_sha256": "fae6768a45492f18291614f2782f7f5949c4533222e8a73d41819380a72d32d1",
+      "dispatch_head": "3dde94b0ba4b8194437db261e40fca2f728b4a37",
+      "saved_at": "2026-12-15T22:16:05+00:00",
+      "original": {
+        "path": "production/portraits/originals/korah-son-of-izhar.png",
+        "sha256": "d5491fb5f283690a74db64f7c8c1ea97e3752adc559c47361a8d373dc1e25524",
+        "bytes": 3467323
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/korah-son-of-izhar-10c3422d00c0f2ee3b2107f457e73b91.json",
+        "sha256": "1bb4c51e157a72dce97b98d6c929341df2af13c33b4cfa8f3636164afaf74072",
+        "bytes": 3068
+      }
     },
     "nepheg": {
       "id": "0535e8755dba3f5e9914c4d675d88878",
@@ -15731,7 +15767,7 @@
       "dispatch": "8c7ec18c4b515d12d4429b7819d50582",
       "worker": "foreground",
       "session": "d2543bb9-d0be-43f3-9f52-df53612fc005",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T22:14:26+00:00",
       "assigned_from": "fadff06ee8fe3c76b911cbf9a6d253cd8f8245ba",
       "execution_kind": "independent-portrait-batch",
@@ -15750,7 +15786,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "05c3e536876ec7ada3d518006907ebe101365ef05643e417bfb8a858bb647620"
+      "profile_record_sha256": "05c3e536876ec7ada3d518006907ebe101365ef05643e417bfb8a858bb647620",
+      "dispatch_head": "3dde94b0ba4b8194437db261e40fca2f728b4a37",
+      "saved_at": "2026-12-15T22:16:05+00:00",
+      "original": {
+        "path": "production/portraits/originals/nepheg.png",
+        "sha256": "235182987c6de030188c3cd97d3f4e4d0e2e4a25ad43d3f6fdfbd7ea82da4c7b",
+        "bytes": 3287631
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/nepheg-02219803e610a0529634e38df10f5005.json",
+        "sha256": "e0b95171f72e21546e46a362a1b5fedffa298fb38da1276c1e0688589d542544",
+        "bytes": 2986
+      }
     }
   },
   "retired_zero_call_assignments": {
