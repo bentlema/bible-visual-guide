@@ -6,23 +6,22 @@
 
 ## Current foreground production
 
-Three directly addressed workers dispatched and saved 9 new v1 originals. Each original has a verified private recovery checkpoint and a published receipt. The 9 portraits in the [current review packet](../production/portraits/keys/20261215-ziphion-ishuah/README.md) await owner likeness review. [Exact original, receipt and key fingerprints](../production/portraits/keys/20261215-ziphion-ishuah/receipt.json).
+Three directly addressed workers saved 9 of 9 dispatched first portraits. All three rounds completed without an interrupted dispatch or repeated call. Each original has a verified recovery ref. The new [individual keys and full-resolution comparison](../production/portraits/keys/20261215-isui-gera/README.md) and [Ziphion–Ishuah](../production/portraits/keys/20261215-ziphion-ishuah/README.md) await owner review (18 portraits). [Exact originals, receipts and recovery refs](../production/portraits/keys/20261215-isui-gera/receipt.json).
 
-| People | Charge | Published originals and receipts |
+| People | Published charge | Published originals and receipts |
 | --- | --- | --- |
-| ziphion, haggi, shuni | [47cc0695](https://github.com/bentlema/bible-visual-guide/commit/47cc069520d4e0e369db06b386123717334b5f26) | [e9fa4829](https://github.com/bentlema/bible-visual-guide/commit/e9fa4829f9200d67dbec3af3c4c03af23a989d1d) |
-| ezbon, eri, arodi | [4aa4e08e](https://github.com/bentlema/bible-visual-guide/commit/4aa4e08ef5840ffcc3f547fb0f727ec3af71f825) | [ab40b7f1](https://github.com/bentlema/bible-visual-guide/commit/ab40b7f1c979868951e2b988c723c2b466d85643) |
-| areli, jimnah, ishuah | [ea17ed2d](https://github.com/bentlema/bible-visual-guide/commit/ea17ed2d142d0526d6bf358325dd50c934325f30) | [c946dc3a](https://github.com/bentlema/bible-visual-guide/commit/c946dc3a24ac30cd9f362b5761d8f84195c95738) |
+| isui, beriah, serah | [fcbfb802](https://github.com/bentlema/bible-visual-guide/commit/fcbfb80233a676fd5b20bcaf2cb448849aec754e) | [3a03cb47](https://github.com/bentlema/bible-visual-guide/commit/3a03cb47fbc5d60e9476c7c8fdc8d5d90445308d) |
+| heber-son-of-beriah, malchiel, belah | [e55279e1](https://github.com/bentlema/bible-visual-guide/commit/e55279e19c9cd9c07d10aed3a912a7cd7ff7e21b) | [60f23e68](https://github.com/bentlema/bible-visual-guide/commit/60f23e68f0ba6299e09e15d38851205a063e68e6) |
+| becher, ashbel, gera | [54dee187](https://github.com/bentlema/bible-visual-guide/commit/54dee1878e4002bb0a93b9db081d4d727439444b) | [29db982f](https://github.com/bentlema/bible-visual-guide/commit/29db982f063521bf5b0532fe7bd15a2844197b63) |
 
-At 08:13 MST, December 15, the full-checkout throughput script verified 214 distinct people in the preceding 24 hours, 114 above 100 and 86 below 300. It verified 9 originals in one hour, 54 in six hours and 72 since Boise midnight. Numerical provider capacity remains unknown.
+At 09:12 MST on December 15, the full-checkout throughput script verified **217 distinct people in the last 24 hours**, 117 above 100 and 83 below 300. It verified 12 originals in one hour, 54 in six hours and 81 since Boise midnight. Source main [at verification](https://github.com/bentlema/bible-visual-guide/commit/29db982f063521bf5b0532fe7bd15a2844197b63). Numerical provider capacity is unknown.
 
-The previous completed occurrence `1e7618ce-f0dc-832d-88ba-e1f4f623838c` matched its result and nine Hezron–Jahleel receipts at [87b2b8b0](https://github.com/bentlema/bible-visual-guide/commit/87b2b8b0f405866671d7988ef2995e7bf16df72b). Current occurrence `544f0a36-6ca4-8324-b916-289292d25f39` was in progress at inspection. The owner decisions were published in [d33b4b14](https://github.com/bentlema/bible-visual-guide/commit/d33b4b14c4c3cf3d3859af23e1b67aaae835dc12). The [independently reviewed admissions](https://github.com/bentlema/bible-visual-guide/commit/9d6dd7b30975a04751baf19f423530ab77ca7ccb) cover this invocation only.
+The latest completed occurrence `544f0a36-6ca4-8324-b916-289292d25f39` matched its result and nine receipts at [30e9743](https://github.com/bentlema/bible-visual-guide/commit/30e97431521edf1d8910a79a080385a2d9ecaa75). Occurrence `50247cef-d634-832f-8a81-bc9f4d932b41` was in progress at inspection. [Fresh admissions](https://github.com/bentlema/bible-visual-guide/commit/6fde9310005971ce53e88ae4aa13e0e5680a40bf). The 18 morning approvals and separate Matred hold matched live records. Hourly Coordinator enabled. Prior incidents are recorded below.
 
-The first recovery-branch creation returned HTTP 422. Workers published the same preserved bytes via branch creation and all three recovery refs verified. Haggi and Shuni’s first-round receipt times are reconstructed from release and staging timestamps. Shell push authentication was unavailable, so the Coordinator published through the GitHub connector with an expected head.
+Isui has tight curls, a narrow face and a tapered beard. Beriah shares his dark hair and beard, with broader cheekbones, fuller lips and looser waves. Serah has side-parted hair beneath a rust-red head covering. The three originals matched their reported SHA-256 fingerprints.
+Heber son of Beriah and Malchiel share swept hair and short beards. Heber has longer hair at the nape and a broader jaw. Malchiel has a stronger brow and narrower chin. Belah has close curls, a broad nose and a rounded beard. All three original fingerprints matched.
+Becher has a clean-shaven face, narrow chin and dark curls. Ashbel has thicker curls and a full rounded beard. Gera has swept, straighter hair, a longer face and a thin mustache. All three original fingerprints matched.
 
-Ziphion has auburn waves and a broad jaw. Haggi has tight dark curls, a rounded forehead and a fuller beard. Shuni has a narrower face, a long nose and deep-set eyes. All three originals matched their reported fingerprints.
-Ezbon has tight curls and full lips. Eri has loose waves, a shorter beard and a raised brow. Arodi has a straight nose and a dense, square-cut beard. Ezbon resembles Haggi in hair and complexion, with a longer face and fuller lips. All three originals matched their reported fingerprints.
-Areli has short curls, a rounded nose and a high forehead. Jimnah has swept-back waves and a rounded chin. Ishuah has straighter, side-parted hair, a long nose and a squarer jaw. All three originals matched their reported fingerprints.
 
 ## Earlier worker trials
 
@@ -35,7 +34,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates are **isui, beriah, serah, heber-son-of-beriah, malchiel, belah, becher, ashbel, gera**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates are **naaman, ehi, rosh, muppim, huppim, ard, hushim, jahzeel, guni**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
