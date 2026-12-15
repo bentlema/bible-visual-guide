@@ -9677,7 +9677,7 @@
       "dispatch": "44b7b3c2cb7e2c79a7bfc9aed0c340a2",
       "worker": "foreground",
       "session": "manahath-one-42y0rIgb",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T05:10:22+00:00",
       "assigned_from": "f29cb57707699def469021ec914405b7e076af06",
       "execution_kind": "independent-portrait-batch",
@@ -9696,7 +9696,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "a92aa80938e519b7a9631ae71fd12da887211c375d7693aa463d9a50a231aff5"
+      "profile_record_sha256": "a92aa80938e519b7a9631ae71fd12da887211c375d7693aa463d9a50a231aff5",
+      "dispatch_head": "a4534417117d4c1a7b97075be4d43b377d1b7012",
+      "saved_at": "2026-12-15T05:12:22+00:00",
+      "original": {
+        "path": "production/portraits/originals/eshban.png",
+        "sha256": "b3deb236d92fba3aa1c08f4f13fe7f93fc40a03be55e6e19e91d541c9de79cb2",
+        "bytes": 3377149
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/eshban-916fe5e0cba6bc0feda4582107f3ca95.json",
+        "sha256": "3137bc4d10ba016cb46610b4f5666c1f4cff7f53f68b34a8b43dbe4b400f37a5",
+        "bytes": 3158
+      }
     },
     "ithran": {
       "id": "6a82d9eaf7026661e66d8fd4517964b3",
@@ -9704,7 +9722,7 @@
       "dispatch": "965843e110740806bcf33e6edc4b3ba0",
       "worker": "foreground",
       "session": "ebal-two-mqLR5mFw",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T05:10:22+00:00",
       "assigned_from": "f29cb57707699def469021ec914405b7e076af06",
       "execution_kind": "independent-portrait-batch",
@@ -9723,7 +9741,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "b5fe59f2182be346466299adc5e81f095fbeb154e121f8b79915e7fd3a480402"
+      "profile_record_sha256": "b5fe59f2182be346466299adc5e81f095fbeb154e121f8b79915e7fd3a480402",
+      "dispatch_head": "a4534417117d4c1a7b97075be4d43b377d1b7012",
+      "saved_at": "2026-12-15T05:12:22+00:00",
+      "original": {
+        "path": "production/portraits/originals/ithran.png",
+        "sha256": "0b87bc16b4a49292e147039c9092a8a56ef09dd0589dae3a3c813916bc60275a",
+        "bytes": 3391228
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/ithran-669dcccd0a4d6395cebe1df6d9d750cd.json",
+        "sha256": "8d6a3943aebd3ba0a6d8fd91e6b6cda6371daba10522737582c9f420c6f8d878",
+        "bytes": 3136
+      }
     },
     "cheran": {
       "id": "d4eb23dae020865ff859481baac7dd0a",
@@ -9731,7 +9767,7 @@
       "dispatch": "c302adac2fb0a507d9d09fa037b743ed",
       "worker": "foreground",
       "session": "shepho-three-lT1CCIHq",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T05:10:22+00:00",
       "assigned_from": "f29cb57707699def469021ec914405b7e076af06",
       "execution_kind": "independent-portrait-batch",
@@ -9750,7 +9786,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "c7c0f4ce81bfc7b9ce74cf9518a4e39ccadab051cadf2e057a3cb3fd427d5357"
+      "profile_record_sha256": "c7c0f4ce81bfc7b9ce74cf9518a4e39ccadab051cadf2e057a3cb3fd427d5357",
+      "dispatch_head": "a4534417117d4c1a7b97075be4d43b377d1b7012",
+      "saved_at": "2026-12-15T05:12:22+00:00",
+      "original": {
+        "path": "production/portraits/originals/cheran.png",
+        "sha256": "81007617ab6d4e8184e36074979e91980f15fc042b212579222047031f54f43d",
+        "bytes": 3396947
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/cheran-56a56224cadbbe8099e3c34e60532d6d.json",
+        "sha256": "e5281cb48620901442f4f0e7c4203f45ce4ab3b61377e2530d1def6318131448",
+        "bytes": 3112
+      }
     }
   },
   "retired_zero_call_assignments": {

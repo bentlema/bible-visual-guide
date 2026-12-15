@@ -1,0 +1,49 @@
+{
+  "person_id": "eshban",
+  "id": "f7c51348607ba588111f56c3e676f885",
+  "attempt": "916fe5e0cba6bc0feda4582107f3ca95",
+  "dispatch": "44b7b3c2cb7e2c79a7bfc9aed0c340a2",
+  "worker": "foreground",
+  "session": "manahath-one-42y0rIgb",
+  "state": "saved",
+  "authorized_at": "2026-12-15T05:10:22+00:00",
+  "assigned_from": "f29cb57707699def469021ec914405b7e076af06",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-manahath-cheran-one/admission.json",
+    "sha256": "b9137c05bd0d97604f320be8191a9afff730609660eb542f7d1eff6b66aa44d6",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/eshban-v1.txt",
+    "bytes": 1302,
+    "sha256": "5719ab28f299f4c404ee580737318166155d9d2bb9f5d7025533c5c555c24770"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "a92aa80938e519b7a9631ae71fd12da887211c375d7693aa463d9a50a231aff5",
+  "dispatch_head": "a4534417117d4c1a7b97075be4d43b377d1b7012",
+  "saved_at": "2026-12-15T05:12:22+00:00",
+  "original": {
+    "path": "production/portraits/originals/eshban.png",
+    "sha256": "b3deb236d92fba3aa1c08f4f13fe7f93fc40a03be55e6e19e91d541c9de79cb2",
+    "bytes": 3377149
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Eshban. Identity in Genesis 36:26: Child of Dishon; two Dishons appear in the genealogy. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad cheek plane, rounded jaw corners. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: low bridge, broad nostrils. Hair: brown tight curls, high temples. Complexion: umber with a neutral undertone. Build: slight frame, straight shoulders. Garment: oatmeal-colored woven tunic with muted rust edging. Suggested subtle family trait: a clean diagonal from the ear toward the jaw angle. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/a4534417117d4c1a7b97075be4d43b377d1b7012#dispatch-44b7b3c2cb7e2c79a7bfc9aed0c340a2",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T05:11:01+00:00",
+  "returned_at": "2026-12-15T05:11:22+00:00"
+}
