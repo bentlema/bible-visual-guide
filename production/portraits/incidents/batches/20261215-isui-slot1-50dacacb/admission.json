@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-isui-slot1-50dacacb/source.json",
+    "sha256": "87b998b974a98fd88645cd354bf771308d620e56058f816303c1a2057e5fb469",
+    "bytes": 4309
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-isui-slot1-50dacacb/review.json",
+    "sha256": "5b3d60d68f69bba9192e4b08602d3f7b277ad5a6a454a2e77b110f5810abf29d",
+    "bytes": 728
+  }
+}

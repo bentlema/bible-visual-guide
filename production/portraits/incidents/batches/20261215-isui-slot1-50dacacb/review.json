@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/reviewer",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-isui-slot1-50dacacb/source.json",
+    "sha256": "87b998b974a98fd88645cd354bf771308d620e56058f816303c1a2057e5fb469",
+    "bytes": 4309
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-isui-slot1-50dacacb/review.json",
+  "findings": "Nine disjoint eligible first candidates. Verified live ledger and manifest, implementation pins, three unique worker slots and staging fingerprints, all nine native prompt fingerprints, expiry, and coordinator-confirmed worker holds."
+}
