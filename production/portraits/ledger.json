@@ -15535,6 +15535,87 @@
         "sha256": "6514e6cd9709ce3d7b34ca52167316de07a1dd0d0416adb07bd06f5e7b6b64a3",
         "bytes": 2984
       }
+    },
+    "hebron-son-of-kohath": {
+      "id": "82d060159014cdd4485f22f889b6af67",
+      "attempt": "ac664a2aeeb7512f495d346b34e27342",
+      "dispatch": "cd71216a94a4cf25cb2fcc14c7bb77b1",
+      "worker": "foreground",
+      "session": "fg1-8622adc8ebd4dc5ab6bb3b9f80861b88",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T22:12:06+00:00",
+      "assigned_from": "b9af04c68a980fe882ec4a4893dfce2c45e87892",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-libni-0661cf79/admission.json",
+        "sha256": "5535abbaa290530c7669f7ef4039ce6cfef088bd7a5d710c5818f9f0e1127945",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hebron-son-of-kohath-v1.txt",
+        "bytes": 1174,
+        "sha256": "59a11dfc8de42b8ce0c9409667e2c78bfe3dedc97f3a3deac37dcbfef762f9c3"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "9fd9784d46a5e783062a77fe1bba45dd62b30b353f8a3a9d05ee339fd1b36fe8"
+    },
+    "uzziel": {
+      "id": "f95330fa197affaf15736dc9e86ab949",
+      "attempt": "bb354399ec512d46b444ca6989017f15",
+      "dispatch": "1d637080a266d14a9c840c6eeb3bd294",
+      "worker": "foreground",
+      "session": "artist-two-4a3d69674f64ddec2b83a42d",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T22:12:06+00:00",
+      "assigned_from": "b9af04c68a980fe882ec4a4893dfce2c45e87892",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-shimi-08afe89a/admission.json",
+        "sha256": "e0cace0d5304256aa4adafb7be21718aa981d5ef5c464026361b88ad1a4cb228",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/uzziel-v1.txt",
+        "bytes": 1151,
+        "sha256": "fba0ad1a784faa779bd1605904175ae7d8d080697875edcc24a9b086f7422c98"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "e7f305ec462609e4a7d06a476c926ab67bc06d4111de7d500688cd5d84ed9dc6"
+    },
+    "mahali": {
+      "id": "3ed1aa22ae67401ae46621753e15215f",
+      "attempt": "0dc35d8c6605a13a1ed12610be1e7985",
+      "dispatch": "3d18a8011799ebec39455a899010a201",
+      "worker": "foreground",
+      "session": "d2543bb9-d0be-43f3-9f52-df53612fc005",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T22:12:06+00:00",
+      "assigned_from": "b9af04c68a980fe882ec4a4893dfce2c45e87892",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-izhar-fb23aae9/admission.json",
+        "sha256": "682e78887d23a306bcc9367c92802d8866661aed902a747ab0dae144bc75ced1",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/mahali-v1.txt",
+        "bytes": 1079,
+        "sha256": "df643a1c95cec1ae2dd8fde656b9607ade937863c7c262f077c6858b1f520f62"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "843608806fdc44e06b11a92bf50f986a8344da02e3654a17f987f283cf87c5e6"
     }
   },
   "retired_zero_call_assignments": {
