@@ -12917,7 +12917,7 @@
       "dispatch": "26cccb98042c75de2075ad8e4a9e2bff",
       "worker": "foreground",
       "session": "hezron-one-I9AJdAb8",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T14:10:40+00:00",
       "assigned_from": "72aa54269d167396a3b2b1c93eb13a1872d3f441",
       "execution_kind": "independent-portrait-batch",
@@ -12936,7 +12936,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "c31a977645b8b1a607ea004b83040d19151fe6edd045f69dca0bc4fdac39c925"
+      "profile_record_sha256": "c31a977645b8b1a607ea004b83040d19151fe6edd045f69dca0bc4fdac39c925",
+      "dispatch_head": "0e02b214fecd1b590d8c8900e13dc5876642c8b9",
+      "saved_at": "2026-12-15T14:12:31+00:00",
+      "original": {
+        "path": "production/portraits/originals/sered.png",
+        "sha256": "755dffc234d16dee92cbcf2454edb806e680a705d0fa3e06800e591860f0c2e8",
+        "bytes": 3465890
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/sered-06d5d39dccb87a51b68bcabf880b6757.json",
+        "sha256": "c3110adaa20e2bdc5b57fad1f3ef556fe44b82983aba32b5e54e51e4c6252b37",
+        "bytes": 3082
+      }
     },
     "elon-son-of-zebulun": {
       "id": "9182a7441c6a47d380045ea903c6845a",
@@ -12944,7 +12962,7 @@
       "dispatch": "754b177f32795db4f7b11f73d33eeb86",
       "worker": "foreground",
       "session": "portrait-two-ctrwj5sg",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T14:10:40+00:00",
       "assigned_from": "72aa54269d167396a3b2b1c93eb13a1872d3f441",
       "execution_kind": "independent-portrait-batch",
@@ -12963,7 +12981,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "719d13e3517c220e172d7c991da00e6b5af90ff5750102173c7afb7d978c9302"
+      "profile_record_sha256": "719d13e3517c220e172d7c991da00e6b5af90ff5750102173c7afb7d978c9302",
+      "dispatch_head": "0e02b214fecd1b590d8c8900e13dc5876642c8b9",
+      "saved_at": "2026-12-15T14:12:31+00:00",
+      "original": {
+        "path": "production/portraits/originals/elon-son-of-zebulun.png",
+        "sha256": "fabb71ae5673a845e3e777cb66b05e27a4461bf17c57227404742011e4569901",
+        "bytes": 3466118
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/elon-son-of-zebulun-b321e924caa0ee31054dd48fe0b2b59e.json",
+        "sha256": "a6a5aed6e9946a0e7d5585ba8e2f12bd4df1aac9e2d890124671eb2200f5af1e",
+        "bytes": 3110
+      }
     },
     "jahleel": {
       "id": "9813953756299c6c64c5855f56a96537",
@@ -12971,7 +13007,7 @@
       "dispatch": "9c6f1d776817e8c26b2b05390eb22928",
       "worker": "foreground",
       "session": "vb-three-uiI5EPTy",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T14:10:40+00:00",
       "assigned_from": "72aa54269d167396a3b2b1c93eb13a1872d3f441",
       "execution_kind": "independent-portrait-batch",
@@ -12990,7 +13026,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "7634fa3bc72974a26a2d399326ea61ff6b070873d43aec943da3bfc47d405f1b"
+      "profile_record_sha256": "7634fa3bc72974a26a2d399326ea61ff6b070873d43aec943da3bfc47d405f1b",
+      "dispatch_head": "0e02b214fecd1b590d8c8900e13dc5876642c8b9",
+      "saved_at": "2026-12-15T14:12:31+00:00",
+      "original": {
+        "path": "production/portraits/originals/jahleel.png",
+        "sha256": "382273d3866b2bd6fecc09f5262ebbb8b7f24b0a3263a32762a36e06f8df5c8a",
+        "bytes": 3515374
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jahleel-6aaab3dd97fb8374b6827bd3784453a3.json",
+        "sha256": "150552ac7950493d37fb7d4fcc066c0d566d13cc689ed7c27328eeff3e047cd4",
+        "bytes": 3224
+      }
     }
   },
   "retired_zero_call_assignments": {
