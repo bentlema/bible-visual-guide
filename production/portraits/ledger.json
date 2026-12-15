@@ -10082,7 +10082,7 @@
       "dispatch": "593455d35ba447b8191b6b9340531444",
       "worker": "foreground",
       "session": "bilhan-one-mfmA0BAC",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T06:08:37+00:00",
       "assigned_from": "9be79f1d53dafc703c8920f70c1b0964a3dc9c73",
       "execution_kind": "independent-portrait-batch",
@@ -10101,7 +10101,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "5368ffa3a5c40d1f95a14fb676ed3750694f09fa924b7690c13f57fc4cada53b"
+      "profile_record_sha256": "5368ffa3a5c40d1f95a14fb676ed3750694f09fa924b7690c13f57fc4cada53b",
+      "dispatch_head": "2d6ffec8f2d992ab1b48b38fa8e199b9a63d8d5f",
+      "saved_at": "2026-12-15T06:10:12+00:00",
+      "original": {
+        "path": "production/portraits/originals/beor-father-of-bela.png",
+        "sha256": "34b8af5883d8926f7b4fd72988b9bde2db235f220b2e1d6f1dff14036543dc6d",
+        "bytes": 3678247
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/beor-father-of-bela-ad3328fbccf1bf231df59bd73cdb3c01.json",
+        "sha256": "e59855c4ceb298bdac6f70fd2ad12e51006841a381b5c5d581cbf65c2e307ca6",
+        "bytes": 3116
+      }
     },
     "jobab-king-of-edom": {
       "id": "c5ac7e09379c98f84dcd8da3961c96a9",
@@ -10109,7 +10127,7 @@
       "dispatch": "97a29419041051bcd74459fc8a8756eb",
       "worker": "foreground",
       "session": "zaavan-two-XTEcYPKY",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T06:08:37+00:00",
       "assigned_from": "9be79f1d53dafc703c8920f70c1b0964a3dc9c73",
       "execution_kind": "independent-portrait-batch",
@@ -10128,7 +10146,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "dd47cdfa567b4ba7e5e4601d934df138baf4b21df5ee3417ea009f299607b37a"
+      "profile_record_sha256": "dd47cdfa567b4ba7e5e4601d934df138baf4b21df5ee3417ea009f299607b37a",
+      "dispatch_head": "2d6ffec8f2d992ab1b48b38fa8e199b9a63d8d5f",
+      "saved_at": "2026-12-15T06:10:12+00:00",
+      "original": {
+        "path": "production/portraits/originals/jobab-king-of-edom.png",
+        "sha256": "10deebbf3dda81a8801ccf08b7a27368dfad2584e40d365463d3e4feaa0d81f6",
+        "bytes": 3415991
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jobab-king-of-edom-3bd4981ed9f32bf81c654f89ddb88342.json",
+        "sha256": "c91c1e757acff6542784721f1480238af44f18298abd1216126201fc58d70fae",
+        "bytes": 3156
+      }
     },
     "husham": {
       "id": "a8471f7fe20cfabca63b70f00d53ce00",
@@ -10136,7 +10172,7 @@
       "dispatch": "a5d6483fec57eb9eeeaea5f9d347c17a",
       "worker": "foreground",
       "session": "akan-three-o__9wz0t",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T06:08:37+00:00",
       "assigned_from": "9be79f1d53dafc703c8920f70c1b0964a3dc9c73",
       "execution_kind": "independent-portrait-batch",
@@ -10155,7 +10191,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "a1d9c88251229b038626ead6cdd1a80f65d691df2e0c6f8b0d1194c6f2c82a3d"
+      "profile_record_sha256": "a1d9c88251229b038626ead6cdd1a80f65d691df2e0c6f8b0d1194c6f2c82a3d",
+      "dispatch_head": "2d6ffec8f2d992ab1b48b38fa8e199b9a63d8d5f",
+      "saved_at": "2026-12-15T06:10:12+00:00",
+      "original": {
+        "path": "production/portraits/originals/husham.png",
+        "sha256": "d1be4f4c2d97c7e6d600268df22ca3c9d49f305675ec53568e16ec1cd78c62c3",
+        "bytes": 3348598
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/husham-5a22fef19f16f9aaae40974a481e5338.json",
+        "sha256": "37b3a36cfb707493d87bbb5de0a3a2ad8d197064b172c4fa0b69aaa5d5d86d6c",
+        "bytes": 3076
+      }
     }
   },
   "retired_zero_call_assignments": {

@@ -1,0 +1,49 @@
+{
+  "person_id": "jobab-king-of-edom",
+  "id": "c5ac7e09379c98f84dcd8da3961c96a9",
+  "attempt": "3bd4981ed9f32bf81c654f89ddb88342",
+  "dispatch": "97a29419041051bcd74459fc8a8756eb",
+  "worker": "foreground",
+  "session": "zaavan-two-XTEcYPKY",
+  "state": "saved",
+  "authorized_at": "2026-12-15T06:08:37+00:00",
+  "assigned_from": "9be79f1d53dafc703c8920f70c1b0964a3dc9c73",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-bilhan-husham-two/admission.json",
+    "sha256": "77292963b7af54ca659ce95653c3ba876607ee08c2ed13c9a2ec2fe4359d634d",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/jobab-king-of-edom-v1.txt",
+    "bytes": 1270,
+    "sha256": "be441fcd006a89ba7df6602f91af9da840fd766d913e78a407370c1b2d8b95b6"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "dd47cdfa567b4ba7e5e4601d934df138baf4b21df5ee3417ea009f299607b37a",
+  "dispatch_head": "2d6ffec8f2d992ab1b48b38fa8e199b9a63d8d5f",
+  "saved_at": "2026-12-15T06:10:12+00:00",
+  "original": {
+    "path": "production/portraits/originals/jobab-king-of-edom.png",
+    "sha256": "10deebbf3dda81a8801ccf08b7a27368dfad2584e40d365463d3e4feaa0d81f6",
+    "bytes": 3415991
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Jobab. Identity in Genesis 36:33: King of Edom, son of Zerah of Bozrah. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: tapered jaw, prominent cheekbones. Eyes: deep-set dark brown eyes beneath straight brows. Nose: gently convex bridge, narrow tip. Hair: thick coarse black waves, even hairline. Complexion: umber with a neutral undertone. Build: slight frame, straight shoulders. Garment: oatmeal-colored woven tunic with muted rust edging. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2d6ffec8f2d992ab1b48b38fa8e199b9a63d8d5f#dispatch-97a29419041051bcd74459fc8a8756eb",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T06:09:14.015Z",
+  "returned_at": "2026-12-15T06:09:30.945Z"
+}
