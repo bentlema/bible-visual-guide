@@ -1,0 +1,386 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-15T04:23:05-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_6d791ba1528c8191a8909c659b13fbb1",
+    "packet_message_id": "Sentinel_ba74b528c43c8191b4eedfb2e1dde2e8",
+    "quote": "Approve Tamar’s midwife through Asenath.",
+    "review_checkpoint": "390d5bd1a0c02061c7d07a28251db6f552dcc8a3"
+  },
+  "scope": "Nine listed v1 likenesses in the Tamar’s midwife through Asenath review packet.",
+  "source_commit": "33dec10f92cb57ff83e25c58b14526e924f53afe",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261215-tamars-midwife-asenath/receipt.json",
+    "bytes": 9267,
+    "sha256": "5a8bb81f5560350b618ba2ab5bb47dd8696f4409318ed138180ad2644d5d264d"
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261215-tamars-midwife-asenath/comparison-key.jpg",
+    "bytes": 5081574,
+    "sha256": "d9f98c7e01bfe9ae129e98b6596eb459663921f745f3345e5e9a41f34cc82e30"
+  },
+  "verified_against": "390d5bd1a0c02061c7d07a28251db6f552dcc8a3",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "tamars-midwife",
+      "name": "Tamar's midwife",
+      "reference": "Genesis 38:28",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "2c7c55af-1daf-4111-87a2-3315356bde7c",
+      "dispatch": "0c6894dfb8807b15335151483a82925b",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "b3122426b8103965b8e3510e61e8b8ac09a9c48887ca2fbba04dbf367ea3c018",
+      "prompt": {
+        "path": "production/portraits/prompts/tamars-midwife-v1.txt",
+        "bytes": 1257,
+        "sha256": "3114f77b911a8bbbfb7036553a739539fd897827fe2b6d6f0588cd76f698d6e9"
+      },
+      "original": {
+        "path": "production/portraits/originals/tamars-midwife.png",
+        "sha256": "aaf053e30bdd30fc6adfd1d6e6c754e4a93bd4d9012f2d7bd413f534f025feb2",
+        "bytes": 3646904
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/tamars-midwife-1a408b9086033a50042e7ac570e402bd.json",
+        "sha256": "d12176d2100eb9aee16f79d68953cf1d254064fe7a309ec0b838db340115f846",
+        "bytes": 3152
+      },
+      "attempt": "1a408b9086033a50042e7ac570e402bd",
+      "profile_pointer": "/people/tamars-midwife/profile_v1",
+      "assignment": "fb82a19816502412deaf480cf3f89cb3",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-tamars-midwife-asenath/tamars-midwife-key.jpg",
+        "bytes": 650664,
+        "sha256": "4c689c07510268bc77ff56120abade070e1bf75ade8af6f2ac8e7d4c55630a0b"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "pharez",
+      "name": "Pharez",
+      "reference": "Genesis 38:29",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "4a41e44a9ee70075ce95d94d862ee8a6",
+      "dispatch": "7742918a0c34fae77de88f896a028669",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "8ad659a5cb0594d9f99552781c5d282109a56af125a120ecee53b43f6d213166",
+      "prompt": {
+        "path": "production/portraits/prompts/pharez-v1.txt",
+        "bytes": 1280,
+        "sha256": "a6bd840db173c759c44edabc7334d81c2883adc345628fb76dfa052f98fd7092"
+      },
+      "original": {
+        "path": "production/portraits/originals/pharez.png",
+        "sha256": "13d2a32b73c121981debd51e8781320a19c71f78dfd0a5a307bece13e648487d",
+        "bytes": 3339047
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pharez-32eb496649cacb31a51321bb69043dde.json",
+        "sha256": "5f8876ed08e8977501981e6806517a376ddf635c17e873a54a9ae11f67f2d8de",
+        "bytes": 3135
+      },
+      "attempt": "32eb496649cacb31a51321bb69043dde",
+      "profile_pointer": "/people/pharez/profile_v1",
+      "assignment": "b64149094f9af78938c49489c2aab693",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-tamars-midwife-asenath/pharez-key.jpg",
+        "bytes": 591086,
+        "sha256": "5a1ff4748b677fadee217049fc5d03dc14cdc56a098d1f4dd20edb2bf994d3c2"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "zerah-son-of-judah",
+      "name": "Zerah",
+      "reference": "Genesis 38:30",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "23a2fc07-2dd1-495d-9491-9815e92f088d",
+      "dispatch": "211171fa2f4c45833fc76da9337ff92a",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "db1fccbbe4e7f6efb9811faabc196b2d54cb3db835ab913aba9c66ab6750d870",
+      "prompt": {
+        "path": "production/portraits/prompts/zerah-son-of-judah-v1.txt",
+        "bytes": 1269,
+        "sha256": "16e0b2dac3f3c00d3b2377d9387cec00dd4f50acfd376b22961a71cfdc72d460"
+      },
+      "original": {
+        "path": "production/portraits/originals/zerah-son-of-judah.png",
+        "sha256": "8323f8fc083295e97d5e24462a9150c356f81eb89701a72c27feabf02ac32525",
+        "bytes": 3541003
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/zerah-son-of-judah-dbfe443f80339fba0c90650073edc251.json",
+        "sha256": "81c37fbeab244d35ebbdfaa42a9b333a266941fe9b1b0d7fea1f484356560dfd",
+        "bytes": 3164
+      },
+      "attempt": "dbfe443f80339fba0c90650073edc251",
+      "profile_pointer": "/people/zerah-son-of-judah/profile_v1",
+      "assignment": "4f52473fd7446a03fb9d07564dbc325c",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-tamars-midwife-asenath/zerah-son-of-judah-key.jpg",
+        "bytes": 623532,
+        "sha256": "e64f9cab6f850934bfab3be3e38148aaadffee00f0eba49098fe2967908d0246"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "pharaoh-joseph",
+      "name": "Pharaoh in Joseph's day",
+      "reference": "Genesis 39:1",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "2c7c55af-1daf-4111-87a2-3315356bde7c",
+      "dispatch": "670048f11f992efd59a202afec0a5f05",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "533131988ded8a082ee6616db4e8f0b15779e5e8fcd36cbe7fb6883469b8c0a0",
+      "prompt": {
+        "path": "production/portraits/prompts/pharaoh-joseph-v1.txt",
+        "bytes": 1413,
+        "sha256": "08391985b6453bbd5fada7ade2f52072319a0b9d830034b4015990825d54f706"
+      },
+      "original": {
+        "path": "production/portraits/originals/pharaoh-joseph.png",
+        "sha256": "46ffbc9c75da49cf6c4d6a7dd559c29d7bad211f863d2804d0d3959d26b13e88",
+        "bytes": 3729988
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-joseph-a48c7a8a51895c917b51d8d21f3fd2ef.json",
+        "sha256": "504458c8acf863534c59b36b82f08cc21cf34fd882e2b14908fab007d2c94fad",
+        "bytes": 3308
+      },
+      "attempt": "a48c7a8a51895c917b51d8d21f3fd2ef",
+      "profile_pointer": "/people/pharaoh-joseph/profile_v1",
+      "assignment": "aa87485b6862e4147d382d7dac4d6ea2",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-tamars-midwife-asenath/pharaoh-joseph-key.jpg",
+        "bytes": 694038,
+        "sha256": "16f7a143549f3dfdde5fd77281d6340704100ee23267bc3114b572a58e65f28f"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "potiphars-wife",
+      "name": "Potiphar's wife",
+      "reference": "Genesis 39:7",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "4a41e44a9ee70075ce95d94d862ee8a6",
+      "dispatch": "b8f0ed4bd041e5fcbfdf03020c9ccc47",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "61111047f603ec511216cc3499ab1371e980c49b79bfc75237f2386e0db0f986",
+      "prompt": {
+        "path": "production/portraits/prompts/potiphars-wife-v1.txt",
+        "bytes": 1317,
+        "sha256": "ce358b43591d4c86295f6c0e0144690e5d3e2218e25639c179803207a1b0ea01"
+      },
+      "original": {
+        "path": "production/portraits/originals/potiphars-wife.png",
+        "sha256": "d4d42c7e592b6b023af3d856b86cb8bac41cf09723b1a59588073fcc1fa33545",
+        "bytes": 3409630
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/potiphars-wife-83b4204deb920b62db86c280f83cc5cc.json",
+        "sha256": "1d9c25aed9d4ad95dd705b0c7e33a08475a6d1bd5a311e83c226406c88951ae7",
+        "bytes": 3196
+      },
+      "attempt": "83b4204deb920b62db86c280f83cc5cc",
+      "profile_pointer": "/people/potiphars-wife/profile_v1",
+      "assignment": "71ccef29fe62e3eb3fa8c0b0b1eea986",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-tamars-midwife-asenath/potiphars-wife-key.jpg",
+        "bytes": 605008,
+        "sha256": "34a860729295b88c5f0c289a6001164d49cc14e68126adff8d486b6884941a57"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "keeper-of-josephs-prison",
+      "name": "Keeper of the prison",
+      "reference": "Genesis 39:21",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "23a2fc07-2dd1-495d-9491-9815e92f088d",
+      "dispatch": "7fa7455ae7531cbbc9dfc4a580147d8c",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "5b9eefece95f6c5fcc4ffa4f1e1ced39af771b402f2ca02c3e09b8bb64060c7c",
+      "prompt": {
+        "path": "production/portraits/prompts/keeper-of-josephs-prison-v1.txt",
+        "bytes": 1392,
+        "sha256": "ea1e6b46da719e19a7d538aaeb3c9a7ba58f1652050548cc9441dc88b8b37011"
+      },
+      "original": {
+        "path": "production/portraits/originals/keeper-of-josephs-prison.png",
+        "sha256": "d08d7cb0d1d83c1b8062fda0551308c92d225a3de69385268d5249273a9d7489",
+        "bytes": 3503904
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/keeper-of-josephs-prison-131078431cad6d74ec5696107750edd6.json",
+        "sha256": "82553794ad46de338f422f38adc278ce404443d644301e0e4b5210408c08622b",
+        "bytes": 3305
+      },
+      "attempt": "131078431cad6d74ec5696107750edd6",
+      "profile_pointer": "/people/keeper-of-josephs-prison/profile_v1",
+      "assignment": "ddf9a950bb4a75a3efe52048fec1c677",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-tamars-midwife-asenath/keeper-of-josephs-prison-key.jpg",
+        "bytes": 633820,
+        "sha256": "6ba72a3bfea34d74bbbfdeb29b81fe3ccceac0b297d2d1fad960282b9763965a"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "chief-butler",
+      "name": "Chief butler",
+      "reference": "Genesis 40:2",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "2c7c55af-1daf-4111-87a2-3315356bde7c",
+      "dispatch": "3a63bbb2b637e62c0f3a08d61c05f378",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "dca0ba100e3f8982c3a02d8f8d75fe9162af98d076d753a976ee863852eea690",
+      "prompt": {
+        "path": "production/portraits/prompts/chief-butler-v1.txt",
+        "bytes": 1344,
+        "sha256": "44073523c268f230b204c964570cf474ec87e5c2eae71cc0c72e146dd7943e22"
+      },
+      "original": {
+        "path": "production/portraits/originals/chief-butler.png",
+        "sha256": "76a6e92d604973d75203a2e88ae2aabc29b413d0c6ad37eec3d3a40b2cd6d185",
+        "bytes": 3435903
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/chief-butler-c1c0f8e2f8a89eff0daea24f8ebdb006.json",
+        "sha256": "68abaf9be355616b1021122f43a1d726cd4c08fbdb782380d5db2fd82ff21a93",
+        "bytes": 3233
+      },
+      "attempt": "c1c0f8e2f8a89eff0daea24f8ebdb006",
+      "profile_pointer": "/people/chief-butler/profile_v1",
+      "assignment": "15a7569f8d7092a204c3f3713905646d",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-tamars-midwife-asenath/chief-butler-key.jpg",
+        "bytes": 604986,
+        "sha256": "5c6541465c592861b199f50befaf596eaf3ffcade83055577d40018c1780bdfb"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "chief-baker",
+      "name": "Chief baker",
+      "reference": "Genesis 40:2",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "4a41e44a9ee70075ce95d94d862ee8a6",
+      "dispatch": "3b9cac6ecf05b8319c65c1b184b70055",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "4b8fd2c41e03006ca13308169986f6ee5fc49e6ab1bd7ba8cf4c9101539b980e",
+      "prompt": {
+        "path": "production/portraits/prompts/chief-baker-v1.txt",
+        "bytes": 1349,
+        "sha256": "f82df759e021c3b3f5f1d97519a9c167e590195ee7adacb4710e5b8cb4b03544"
+      },
+      "original": {
+        "path": "production/portraits/originals/chief-baker.png",
+        "sha256": "73377db313923322ba1d8105fc46531cf4816ca6a9511e3d28d1a95eb8f89c1b",
+        "bytes": 3347769
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/chief-baker-f937df2b3ef3e7279b09ad3d9a694b81.json",
+        "sha256": "a2ecd4aa659c8719a0d332986ae18cb269ffa414e19ec84f05aaf8b587d1bff5",
+        "bytes": 3219
+      },
+      "attempt": "f937df2b3ef3e7279b09ad3d9a694b81",
+      "profile_pointer": "/people/chief-baker/profile_v1",
+      "assignment": "91e03797c875d7edcf1dbc35ec549a24",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-tamars-midwife-asenath/chief-baker-key.jpg",
+        "bytes": 581766,
+        "sha256": "ba5531bd89732f0e8abdd2a4fb4b578d4922e7789cfccc385b467a3c817448f7"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "asenath",
+      "name": "Asenath",
+      "reference": "Genesis 41:45",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "23a2fc07-2dd1-495d-9491-9815e92f088d",
+      "dispatch": "752146c14bf2f4fcbefa9bbf7edaf40d",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "cf8f6e5407b5a4feacf63f7eb963b83b89dafe5c1a72567c4397755174939988",
+      "prompt": {
+        "path": "production/portraits/prompts/asenath-v1.txt",
+        "bytes": 1262,
+        "sha256": "52c53399e9cdb1b4a956a6f938c0720493ef72df01c75dab813dc0534a3cbe43"
+      },
+      "original": {
+        "path": "production/portraits/originals/asenath.png",
+        "sha256": "976655c6ce37965d246812c780ddc4f4bb7b94194faa33e7e6c734f7c0a8f1ed",
+        "bytes": 3322980
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/asenath-7855aa30a25777193f1995347edfa74a.json",
+        "sha256": "dbeec95eabf53f1375cc1013c6a1810a7330c49e73f68ae2f230e6ef79a3263c",
+        "bytes": 3124
+      },
+      "attempt": "7855aa30a25777193f1995347edfa74a",
+      "profile_pointer": "/people/asenath/profile_v1",
+      "assignment": "f249fd8486dda82b105be1107d10ef82",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-tamars-midwife-asenath/asenath-key.jpg",
+        "bytes": 572005,
+        "sha256": "7d11f1f040bff24e5d8a50a301fc4fc70ebbe883dbea4b9b5ddfd93840e7b3ac"
+      }
+    }
+  ]
+}
