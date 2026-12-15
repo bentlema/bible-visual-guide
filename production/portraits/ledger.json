@@ -11290,6 +11290,87 @@
         "sha256": "51cf2c898c0d027ef2df7f78e9bfd69a8577e279610e0d3566bd52a48fe2c9fa",
         "bytes": 3084
       }
+    },
+    "shelah": {
+      "id": "ea0387a5735898e1131a158e797c0142",
+      "attempt": "b4157504c79717ae3c3e134f0782f5e6",
+      "dispatch": "8b564b647b95cb209ec55e4d91e5c897",
+      "worker": "foreground",
+      "session": "df280ac9-bab4-4e1f-aa53-1e87c522f008",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T10:09:30+00:00",
+      "assigned_from": "b9562e18c9c3dd60ba59de3757f3e01d5881e9dc",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potiphar-tamars-father-1/admission.json",
+        "sha256": "04daa73f54e46ce1d108929ba6c6d913de43c60414e110bebfc8a771de61ac50",
+        "bytes": 454
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/shelah-v1.txt",
+        "bytes": 1226,
+        "sha256": "806bc11055d15a27c7a5029f5e54a756ef33508e100cbd0c9fc739c78a05445b"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "2135d698a680db9ece3c8f5b4962edcd7d8bdfd95667580eeb788f3685383604"
+    },
+    "tamar": {
+      "id": "7fb4bf6129f014f0a13a96393430f151",
+      "attempt": "287e37d885e10e0ec228b734558913c7",
+      "dispatch": "47094a7c80cccdca3b0141db453b19bd",
+      "worker": "foreground",
+      "session": "worker-two-46e4ac78fc52ec44",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T10:09:30+00:00",
+      "assigned_from": "b9562e18c9c3dd60ba59de3757f3e01d5881e9dc",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potiphar-tamars-father-2/admission.json",
+        "sha256": "6dc94fad324dbc6a6c3df36762786b1c9cbd3cf95266d2101d2179c8e326b2d2",
+        "bytes": 454
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/tamar-v1.txt",
+        "bytes": 1385,
+        "sha256": "6f2738e375f374e4731912297b5f4484c2bf4211620eefcfaa55be7ab5c42521"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "e8ceea1128bfd3669eb39c6f0d9045e51f1ffdb0349485dc34a10b912f624d3d"
+    },
+    "tamars-father": {
+      "id": "01936a5ee4ac0fb68a60ee91e59f081e",
+      "attempt": "22dffb50b2bf8d7fde4ceed082632a90",
+      "dispatch": "90b890f20d6f9da944897a4e2e36d6e0",
+      "worker": "foreground",
+      "session": "worker-three-195ee2262edf2af2",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T10:09:30+00:00",
+      "assigned_from": "b9562e18c9c3dd60ba59de3757f3e01d5881e9dc",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potiphar-tamars-father-3/admission.json",
+        "sha256": "a14c75768264171342ffe5170a0fc11847068b9eb27674ed34c07d67047f2112",
+        "bytes": 454
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/tamars-father-v1.txt",
+        "bytes": 1242,
+        "sha256": "b2ffbfb6212a453c7ebdd6ab6ee1fd32ae26e90bcf42fd33c208747a8d551517"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "53c686b4b28aedd66bae487d23c4e1e8891cdbdea3de16bfde9dcafbc2a4b8d9"
     }
   },
   "retired_zero_call_assignments": {
