@@ -15002,7 +15002,7 @@
       "dispatch": "d9ba9604cd8a541e28a37bcdb151af2b",
       "worker": "foreground",
       "session": "worker-one-d75b057898699ce0",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T21:06:42+00:00",
       "assigned_from": "83d104b92afcf55d59b07c04ff6b3fee00ee2443",
       "execution_kind": "independent-portrait-batch",
@@ -15021,7 +15021,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "78e2269b21445e6b2638d49096216a6f81769bd2ae22a3cdf7205f427e8fb65b"
+      "profile_record_sha256": "78e2269b21445e6b2638d49096216a6f81769bd2ae22a3cdf7205f427e8fb65b",
+      "dispatch_head": "73946dc91f802ac50e064f55d06b01446c14d99f",
+      "saved_at": "2026-12-15T21:08:34+00:00",
+      "original": {
+        "path": "production/portraits/originals/egyptian-who-smote-hebrew.png",
+        "sha256": "d7188248a2b868b745d946f8ac971fbc97e2f51014b20e040522d18db7bd7a52",
+        "bytes": 3191959
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/egyptian-who-smote-hebrew-aefb0988a69c3f14890902a4fbc77866.json",
+        "sha256": "269af8bb908aabae2c45b46f5df4ffe969c258b998ac2e0558ca2c6c1c4c8b9e",
+        "bytes": 3112
+      }
     },
     "hebrew-striking-fellow": {
       "id": "68950dd1e4f97ff65f1c00eab84ceaab",
@@ -15029,7 +15047,7 @@
       "dispatch": "541613d671af8b11a8694354056be31c",
       "worker": "foreground",
       "session": "slot2-55bb82ee5787ff41e8e9ec21",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T21:06:42+00:00",
       "assigned_from": "83d104b92afcf55d59b07c04ff6b3fee00ee2443",
       "execution_kind": "independent-portrait-batch",
@@ -15048,7 +15066,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "b26faf293be8fc0f6d74894844b86539f0e65514753d9ae4299e33a6b1d19923"
+      "profile_record_sha256": "b26faf293be8fc0f6d74894844b86539f0e65514753d9ae4299e33a6b1d19923",
+      "dispatch_head": "73946dc91f802ac50e064f55d06b01446c14d99f",
+      "saved_at": "2026-12-15T21:08:35+00:00",
+      "original": {
+        "path": "production/portraits/originals/hebrew-striking-fellow.png",
+        "sha256": "586dd37d4f23a6a119c7640f8a48cd660146270cfb93b533bccc2732e94aa5f9",
+        "bytes": 3413668
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hebrew-striking-fellow-0f28d406352864cf9da51c0fbd23a3b2.json",
+        "sha256": "5296ac5444075078959e415a6f4cd2d49be4cc95a485e1c1237b8d24aca44ae7",
+        "bytes": 3137
+      }
     },
     "hebrew-struck-by-fellow": {
       "id": "e1c8e294e8816f34640d386a4b05b22b",
@@ -15056,7 +15092,7 @@
       "dispatch": "cc81edecbaf66125bfe643d5694bf509",
       "worker": "foreground",
       "session": "35e15216145748159bc51d517a3f75fa",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T21:06:42+00:00",
       "assigned_from": "83d104b92afcf55d59b07c04ff6b3fee00ee2443",
       "execution_kind": "independent-portrait-batch",
@@ -15075,7 +15111,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "01d0165cbe52a8009c5580e246069ca98965b895cca9070e029b97f7e7fbdc06"
+      "profile_record_sha256": "01d0165cbe52a8009c5580e246069ca98965b895cca9070e029b97f7e7fbdc06",
+      "dispatch_head": "73946dc91f802ac50e064f55d06b01446c14d99f",
+      "saved_at": "2026-12-15T21:08:35+00:00",
+      "original": {
+        "path": "production/portraits/originals/hebrew-struck-by-fellow.png",
+        "sha256": "38d409bbd3095119b849eabccc81f8b88909ae011cafbec8a72b0aee6466554e",
+        "bytes": 3576510
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hebrew-struck-by-fellow-b4c9c37d298645b63f4165182ef58870.json",
+        "sha256": "b0f057037f8b1afb58ec5c49d84f957eafc71f23eb9718b12d9a9ab62f82c9e9",
+        "bytes": 3111
+      }
     }
   },
   "retired_zero_call_assignments": {

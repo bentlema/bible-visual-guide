@@ -1,0 +1,49 @@
+{
+  "person_id": "egyptian-who-smote-hebrew",
+  "id": "2f94e6d261a9c3ab77e0deda52233979",
+  "attempt": "aefb0988a69c3f14890902a4fbc77866",
+  "dispatch": "d9ba9604cd8a541e28a37bcdb151af2b",
+  "worker": "foreground",
+  "session": "worker-one-d75b057898699ce0",
+  "state": "saved",
+  "authorized_at": "2026-12-15T21:06:42+00:00",
+  "assigned_from": "83d104b92afcf55d59b07c04ff6b3fee00ee2443",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-egyptian-who-smote-hebrew-727fd3f4/admission.json",
+    "sha256": "1e6a002956072e9b61dd5d1e435c870f76c38b65a893bf1f32843f1ab9b065dd",
+    "bytes": 474
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/egyptian-who-smote-hebrew-v1.txt",
+    "bytes": 1222,
+    "sha256": "d682d6158455b2b0a21bb10734165428fe7c0d6eb000d4deaf2008281dbb67ae"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "78e2269b21445e6b2638d49096216a6f81769bd2ae22a3cdf7205f427e8fb65b",
+  "dispatch_head": "73946dc91f802ac50e064f55d06b01446c14d99f",
+  "saved_at": "2026-12-15T21:08:34+00:00",
+  "original": {
+    "path": "production/portraits/originals/egyptian-who-smote-hebrew.png",
+    "sha256": "d7188248a2b868b745d946f8ac971fbc97e2f51014b20e040522d18db7bd7a52",
+    "bytes": 3191959
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Egyptian struck down by Moses. Identity in Exodus 2:11-12: Egyptian seen striking a Hebrew; Moses slew him. His office and name are unstated. Physical details below are proposed artistic choices unless the passage states them. Face: Low broad brow, blunt nose, markedly square chin and ears that sit low. Eyes: amber-brown. Complexion: medium brown with warm olive undertones. Hair: short dark coils, hairline dipping gently at the temples. Apparent stage and build: Adult of stocky build. Neutral expression in the reference. Clothing: Light unpatterned linen with a corded waist; no insignia of rank. Facial hair: clean-shaven. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/73946dc91f802ac50e064f55d06b01446c14d99f",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T21:07:43+00:00",
+  "returned_at": "2026-12-15T21:08:01+00:00"
+}

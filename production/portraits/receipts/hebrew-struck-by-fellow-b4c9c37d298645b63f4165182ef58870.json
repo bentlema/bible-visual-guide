@@ -1,0 +1,49 @@
+{
+  "person_id": "hebrew-struck-by-fellow",
+  "id": "e1c8e294e8816f34640d386a4b05b22b",
+  "attempt": "b4c9c37d298645b63f4165182ef58870",
+  "dispatch": "cc81edecbaf66125bfe643d5694bf509",
+  "worker": "foreground",
+  "session": "35e15216145748159bc51d517a3f75fa",
+  "state": "saved",
+  "authorized_at": "2026-12-15T21:06:42+00:00",
+  "assigned_from": "83d104b92afcf55d59b07c04ff6b3fee00ee2443",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-hebrew-struck-by-fellow-587f9804/admission.json",
+    "sha256": "242a3fb3a95b254c94ae7b66858c1244fe552c60a77dd6ff870f5ba7f4bd9e1d",
+    "bytes": 470
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/hebrew-struck-by-fellow-v1.txt",
+    "bytes": 1226,
+    "sha256": "25011b32d33c281f5561d1156cbd7c4fea7c6b81ec8c74d9accda029e66585cc"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "01d0165cbe52a8009c5580e246069ca98965b895cca9070e029b97f7e7fbdc06",
+  "dispatch_head": "73946dc91f802ac50e064f55d06b01446c14d99f",
+  "saved_at": "2026-12-15T21:08:35+00:00",
+  "original": {
+    "path": "production/portraits/originals/hebrew-struck-by-fellow.png",
+    "sha256": "38d409bbd3095119b849eabccc81f8b88909ae011cafbec8a72b0aee6466554e",
+    "bytes": 3576510
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Hebrew struck by his fellow. Identity in Exodus 2:13-14: Other of two striving Hebrews. No name; identity relative to the first day's encounter unknown. Physical details below are proposed artistic choices unless the passage states them. Face: Deep cheek hollows under arched cheekbones, wide spaced eyes, short broad chin. Eyes: walnut brown. Complexion: deep olive-brown with warm highlights. Hair: black hair with loose waves at the nape. Apparent stage and build: Adult with a narrow chest and relaxed upright posture. Clothing: Undyed woven wrap over a pale linen tunic. Facial hair: light close beard with visible cheek planes. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/73946dc91f802ac50e064f55d06b01446c14d99f",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T21:07:26.542Z",
+  "returned_at": "2026-12-15T21:07:43.959Z"
+}
