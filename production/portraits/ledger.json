@@ -14725,6 +14725,87 @@
         "sha256": "5a32d4e23ec0beb673c2092e2b4806c06a1c6d7100c506bcafb38ebb4f0084d6",
         "bytes": 2972
       }
+    },
+    "amram": {
+      "id": "6f5b07af97aa68522e24e09268353adb",
+      "attempt": "c250cdc45cc29af57d5c7d46edf63872",
+      "dispatch": "b83f2d055a753af183279c0b616765d6",
+      "worker": "foreground",
+      "session": "worker-one-WoK0OeJk",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T19:14:55+00:00",
+      "assigned_from": "eb046e8d961d81093f4d52c1e16b7c97a53b4533",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-jezer-wok0oejk/admission.json",
+        "sha256": "af515937bb08b618828fc5f4422eeb8f924fd215d8f031cdbcbf70454209ff5e",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/amram-v1.txt",
+        "bytes": 1207,
+        "sha256": "b40876397ae640a90749181835644d25aa296ac0b4b0f57a9cf2e2411e2cb850"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "5315273f956a99062b651dda5a277658c47afcef98bd2b34f375d075eef14a0f"
+    },
+    "jochebed": {
+      "id": "d71e262a4742054d80755d0f740c58c6",
+      "attempt": "f09e936011f59e5189fb45a79ac6e97f",
+      "dispatch": "42c74414a1f10370d770d061a16ac8d4",
+      "worker": "foreground",
+      "session": "foreground-two-3xbws18k",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T19:14:55+00:00",
+      "assigned_from": "eb046e8d961d81093f4d52c1e16b7c97a53b4533",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-shillem-3xbws18k/admission.json",
+        "sha256": "50611ed59cdbd73bb9fe9732df5894050172a85c4ec8c883e31ceaed4cb0f535",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/jochebed-v1.txt",
+        "bytes": 1163,
+        "sha256": "c7f45f0bd21df865f87fefee8a3dc93625fd5cb53ef305f0744fd4116b2a32aa"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "d6549623900eea0fde47eb5aef1a1ecd94dc81049db9f1f1c8be146c12755f47"
+    },
+    "moses": {
+      "id": "9fef0b2007b2d8934da9499d42dce309",
+      "attempt": "64208b380d2c27ee977b548a848526b3",
+      "dispatch": "5b9d77ebb124adb2b0867c9f53bd90d2",
+      "worker": "foreground",
+      "session": "784ef47e6f812f7e",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T19:14:55+00:00",
+      "assigned_from": "eb046e8d961d81093f4d52c1e16b7c97a53b4533",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-machir-784ef47e/admission.json",
+        "sha256": "a837e6e010bc81badca21a4cb9f043eb5f899e2ac1ccf9765199698523b48d3b",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/moses-v1.txt",
+        "bytes": 1546,
+        "sha256": "831703beb559f0c46b1df6f751d36062d175a337f8577c16d561a7c907041838"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "3689ec153cc01c2bfea06627c7cb9078eb5afdc736df35167d29b63b8ce0bec9"
     }
   },
   "retired_zero_call_assignments": {
