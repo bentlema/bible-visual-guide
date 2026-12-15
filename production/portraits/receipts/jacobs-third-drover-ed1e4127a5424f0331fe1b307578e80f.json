@@ -1,0 +1,49 @@
+{
+  "person_id": "jacobs-third-drover",
+  "id": "9290880e8625da056c29ea4b61d29f92",
+  "attempt": "ed1e4127a5424f0331fe1b307578e80f",
+  "dispatch": "7dfd6163bb3b15ecaadec7bd5e6d9b49",
+  "worker": "foreground",
+  "session": "slot2-6AIjFeZc",
+  "state": "saved",
+  "authorized_at": "2026-12-15T01:13:43+00:00",
+  "assigned_from": "d606f75c7e9ea1bcb3d96da1920c1beaa7071f2c",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-jetur-hamor-two/admission.json",
+    "sha256": "9e96d00047ba4fb795727b38f00ad3a92d75c730e987e2ddf57bd3eafe9bcaf8",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/jacobs-third-drover-v1.txt",
+    "bytes": 1248,
+    "sha256": "72e95fef0716e4c2077ec61f6c1a0d68278cf084229330725ec8081a1feb8b27"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "29cc1f0f4c031cb682e48d38565f8abc5c82050c2bc252eee94be042361f7ad3",
+  "dispatch_head": "173f56d0566c33d593ab04a976e0fed880a60b81",
+  "saved_at": "2026-12-15T01:20:42Z",
+  "original": {
+    "path": "production/portraits/originals/jacobs-third-drover.png",
+    "sha256": "97e2ba22fd7a9b644edf8652aafc7ce0f04aec95849bebdfb1dfa8ee51443725",
+    "bytes": 3536035
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Jacob's third drover. Identity in Genesis 32:19: Third servant instructed by Jacob. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: broad square jaw, narrow temples. Eyes: wide brown eyes, heavy inner brows. Nose: gently convex bridge, narrow tip. Hair: chestnut waves, distinct widow’s peak. Complexion: olive with a golden undertone. Build: medium build, long neck. Garment: undyed flax tunic with a narrow dark hem. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/173f56d0566c33d593ab04a976e0fed880a60b81#dispatch-7dfd6163bb3b15ecaadec7bd5e6d9b49",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T01:14:53.001Z",
+  "returned_at": "2026-12-15T01:15:09.661Z"
+}

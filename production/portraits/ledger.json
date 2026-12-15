@@ -8057,7 +8057,7 @@
       "dispatch": "981d638f2fe19fc15640786c95aa6868",
       "worker": "foreground",
       "session": "portrait-one-ytz2cxf",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T01:13:43+00:00",
       "assigned_from": "d606f75c7e9ea1bcb3d96da1920c1beaa7071f2c",
       "execution_kind": "independent-portrait-batch",
@@ -8076,7 +8076,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "a5eb907a84eb41faeb45df736b40ff682ba37707ec3043d18844f37416830bbc"
+      "profile_record_sha256": "a5eb907a84eb41faeb45df736b40ff682ba37707ec3043d18844f37416830bbc",
+      "dispatch_head": "173f56d0566c33d593ab04a976e0fed880a60b81",
+      "saved_at": "2026-12-15T01:20:42Z",
+      "original": {
+        "path": "production/portraits/originals/jacobs-second-drover.png",
+        "sha256": "777d16d14d793591c3b74f27fdc8fab045d1e4b19cf4eeba080eed3a1ba0b0e5",
+        "bytes": 3462862
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jacobs-second-drover-60699ee0825cd81c0b1f45231a2ab129.json",
+        "sha256": "844796cebb7af0e53ca4238c711fc3ad59a750f896470b8bc008a40bd7d77bf5",
+        "bytes": 3125
+      }
     },
     "jacobs-third-drover": {
       "id": "9290880e8625da056c29ea4b61d29f92",
@@ -8084,7 +8102,7 @@
       "dispatch": "7dfd6163bb3b15ecaadec7bd5e6d9b49",
       "worker": "foreground",
       "session": "slot2-6AIjFeZc",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T01:13:43+00:00",
       "assigned_from": "d606f75c7e9ea1bcb3d96da1920c1beaa7071f2c",
       "execution_kind": "independent-portrait-batch",
@@ -8103,7 +8121,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "29cc1f0f4c031cb682e48d38565f8abc5c82050c2bc252eee94be042361f7ad3"
+      "profile_record_sha256": "29cc1f0f4c031cb682e48d38565f8abc5c82050c2bc252eee94be042361f7ad3",
+      "dispatch_head": "173f56d0566c33d593ab04a976e0fed880a60b81",
+      "saved_at": "2026-12-15T01:20:42Z",
+      "original": {
+        "path": "production/portraits/originals/jacobs-third-drover.png",
+        "sha256": "97e2ba22fd7a9b644edf8652aafc7ce0f04aec95849bebdfb1dfa8ee51443725",
+        "bytes": 3536035
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jacobs-third-drover-ed1e4127a5424f0331fe1b307578e80f.json",
+        "sha256": "7f045afe6d6b648c193d2b5973d393afff04ad3e515a65dff24f398ac307b304",
+        "bytes": 3125
+      }
     },
     "hamor": {
       "id": "f613dc81d71bcaf2ab81f9e6955b6771",
@@ -8111,7 +8147,7 @@
       "dispatch": "ba1b4214095c46d72e3cfbb8c909aad5",
       "worker": "foreground",
       "session": "three-2e0ny5u",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T01:13:43+00:00",
       "assigned_from": "d606f75c7e9ea1bcb3d96da1920c1beaa7071f2c",
       "execution_kind": "independent-portrait-batch",
@@ -8130,7 +8166,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "a49bff27a53fde2c92403812358dc12ab146d4f0f349b75ceed25b095cef915f"
+      "profile_record_sha256": "a49bff27a53fde2c92403812358dc12ab146d4f0f349b75ceed25b095cef915f",
+      "dispatch_head": "173f56d0566c33d593ab04a976e0fed880a60b81",
+      "saved_at": "2026-12-15T01:20:43Z",
+      "original": {
+        "path": "production/portraits/originals/hamor.png",
+        "sha256": "969c2e40a22c9a0229862c0fe064ce06ecf3b1a5d306c1d4e2bfef5ad1bc4b31",
+        "bytes": 3538078
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1199,
+        "height": 1312
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hamor-0572e1f950877f914f9039815086f7da.json",
+        "sha256": "2a5002d1a3a9b494947eda390c464bd478414e33c9528c2634d49e5f596e2cf6",
+        "bytes": 3056
+      }
     }
   },
   "retired_zero_call_assignments": {

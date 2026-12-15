@@ -1,0 +1,49 @@
+{
+  "person_id": "jacobs-second-drover",
+  "id": "368b6cfbd462db913ee36848f662e5bd",
+  "attempt": "60699ee0825cd81c0b1f45231a2ab129",
+  "dispatch": "981d638f2fe19fc15640786c95aa6868",
+  "worker": "foreground",
+  "session": "portrait-one-ytz2cxf",
+  "state": "saved",
+  "authorized_at": "2026-12-15T01:13:43+00:00",
+  "assigned_from": "d606f75c7e9ea1bcb3d96da1920c1beaa7071f2c",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-jetur-hamor-one/admission.json",
+    "sha256": "8ae83669839747854157df4e8e99ecd392a16b2909431932ee2ae3c2a118873a",
+    "bytes": 436
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/jacobs-second-drover-v1.txt",
+    "bytes": 1239,
+    "sha256": "e278ca53a281aa8c4b66b15744a91d4c84cf0869cc532607ad8b7a34539c1c64"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "a5eb907a84eb41faeb45df736b40ff682ba37707ec3043d18844f37416830bbc",
+  "dispatch_head": "173f56d0566c33d593ab04a976e0fed880a60b81",
+  "saved_at": "2026-12-15T01:20:42Z",
+  "original": {
+    "path": "production/portraits/originals/jacobs-second-drover.png",
+    "sha256": "777d16d14d793591c3b74f27fdc8fab045d1e4b19cf4eeba080eed3a1ba0b0e5",
+    "bytes": 3462862
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Jacob's second drover. Identity in Genesis 32:19: Second servant instructed by Jacob. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: long oval, gently rounded chin. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: high bridge, blunt tip. Hair: dark loose waves, low hairline. Complexion: warm deep brown. Build: slight frame, straight shoulders. Garment: smoke-blue woven wrap over a plain tunic. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/173f56d0566c33d593ab04a976e0fed880a60b81#dispatch-981d638f2fe19fc15640786c95aa6868",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T01:14:48.683Z",
+  "returned_at": "2026-12-15T01:15:03.942Z"
+}
