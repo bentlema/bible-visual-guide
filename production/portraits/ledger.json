@@ -11965,6 +11965,87 @@
         "sha256": "273f68941979b3d0d3ae678bd5188293a96996cb4c285be8715b773cbb99636d",
         "bytes": 3130
       }
+    },
+    "josephs-steward": {
+      "id": "70fa980269b21d475068db1cb9a97bf7",
+      "attempt": "7bd77d352630dbc21b74418c92475324",
+      "dispatch": "500321d57efebd977c81d2b907629d1a",
+      "worker": "foreground",
+      "session": "5a20aecb-07c9-42f9-ba16-4a1049930e0a",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T12:07:01+00:00",
+      "assigned_from": "4b0c01a285388a95bd456d7a97397afa2a4bdb16",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-1/admission.json",
+        "sha256": "d25cdad9b55f436e023bea5541f82d236110ad6145684f54048b5aa6d772378d",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/josephs-steward-v1.txt",
+        "bytes": 1339,
+        "sha256": "429fb27eb2f12bdaf07e407ccc73dd5e96e09f326180005529fdd73dd74e0cc2"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "87f7f2bc604eed3978e35be08eeb1f6d98a55e97d70bef9f49ab7ab0a25ca2c1"
+    },
+    "hanoch-son-of-reuben": {
+      "id": "55545516451389f3aef3b9c62e937e11",
+      "attempt": "51fb7fdc091e3429863b5ab660460a49",
+      "dispatch": "9a0b19c1a334d6dd0240b0759111dbfe",
+      "worker": "foreground",
+      "session": "3c241b73-3db3-4600-a660-0450256050de",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T12:07:01+00:00",
+      "assigned_from": "4b0c01a285388a95bd456d7a97397afa2a4bdb16",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-2/admission.json",
+        "sha256": "a88d04edaac291cb8d5d488b48ffb4d70d4b1e00776bbbbfe36cdf58d4f26b67",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hanoch-son-of-reuben-v1.txt",
+        "bytes": 1206,
+        "sha256": "cc83bc0f6ffa87b1fb2352c790920536f8f85643c8908ea878e4d47df2033329"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "e26b415dc5a558a360a19bc5496d01d8fd37b8b6c6323380e5ef5e01ea16b676"
+    },
+    "phallu": {
+      "id": "685d31739a13f06e3e70c80dbd336190",
+      "attempt": "d9ad25d615dae2760b8965d8359c2442",
+      "dispatch": "f6646cae9aca833a70889dd463f21852",
+      "worker": "foreground",
+      "session": "74e19d60-538c-4174-b07c-c3964b748a80",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T12:07:01+00:00",
+      "assigned_from": "4b0c01a285388a95bd456d7a97397afa2a4bdb16",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-3/admission.json",
+        "sha256": "f6a238d56891e5350b4cbea7937e4cabd33f12ac490be32ef4e2c9c728140058",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/phallu-v1.txt",
+        "bytes": 1211,
+        "sha256": "a3a4aa52b5f4eb5464dc1720c1731cb7c9103ad25eb0bd743bb74b0d03bfb326"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "504f54d07e19ab283e63cab3aaece2bec853a38c0d0f11a594477cf749fc89d0"
     }
   },
   "retired_zero_call_assignments": {
