@@ -8185,6 +8185,87 @@
         "sha256": "2a5002d1a3a9b494947eda390c464bd478414e33c9528c2634d49e5f596e2cf6",
         "bytes": 3056
       }
+    },
+    "shechem": {
+      "id": "dc047de025665bdb3fb0d6bb5e340a14",
+      "attempt": "65dd7321ca7b8ae743c8253a74d4c2a3",
+      "dispatch": "e9f40cd5865efa632531fc963a1d8b96",
+      "worker": "foreground",
+      "session": "visual-bible-worker-one-0095c4ku",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T02:04:42+00:00",
+      "assigned_from": "9f42fa66ec8054506af9e48b1d7b6b0473a23e29",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shechem-teman-one/admission.json",
+        "sha256": "ac72d7f7b533da0f187ca276879e95f898ba4a6f2afb69640949bc4fbbe213bb",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/shechem-v1.txt",
+        "bytes": 1243,
+        "sha256": "df480c60fd81103fad95e24f4803fd69199e6c9c32674f6bc1ee810d077cc041"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "9b979973ede832d209962648665bf867d8d76dc39c3735bf003416ffe05fda8a"
+    },
+    "rachels-midwife": {
+      "id": "411c00342b5a2a335ea41c65f132dd89",
+      "attempt": "469c4590a718263cc500a6ed93122f78",
+      "dispatch": "fc023b08e0dd9f5d02049341d4b19872",
+      "worker": "foreground",
+      "session": "portrait-two-vgxor2vk",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T02:04:42+00:00",
+      "assigned_from": "9f42fa66ec8054506af9e48b1d7b6b0473a23e29",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shechem-teman-two/admission.json",
+        "sha256": "7ddac2c70870c660a9e0e52076758d194ff89babb1f81ea6db81d86ff04be7cd",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/rachels-midwife-v1.txt",
+        "bytes": 1431,
+        "sha256": "cddd84e6ea41d6cb9de283fa0d7e5e9cf8eccd97794eb90ccbfec4c7b5da8895"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "bb19a2eab15583071e80a1127c768b6f489e645772caa80c5aa33025934d0ca0"
+    },
+    "benjamin": {
+      "id": "dd33f91ab927e6e12d2122939b3bcc52",
+      "attempt": "dedae2a8ad82144f22bdd4f42de0a5aa",
+      "dispatch": "cebf7d883613ec782608a4a25a9f479a",
+      "worker": "foreground",
+      "session": "portrait-three-NMtcAtlp",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T02:04:42+00:00",
+      "assigned_from": "9f42fa66ec8054506af9e48b1d7b6b0473a23e29",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261214-shechem-teman-three/admission.json",
+        "sha256": "841d918afc7cff3589cc04159533aa0093f65fc5160be70887d67e58e42fd438",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/benjamin-v1.txt",
+        "bytes": 1353,
+        "sha256": "5ce7e6881fd67e53926f0dbe838d7a1ebf4fee7adc85ec01c56d0ff1e33d6e4e"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "ab0c0a05c68ab914378eb37987362e6ecdcd4aa01e4121c4de3fbb3f4198595b"
     }
   },
   "retired_zero_call_assignments": {
