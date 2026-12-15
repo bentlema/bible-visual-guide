@@ -12505,6 +12505,87 @@
         "sha256": "ef1b01e0ac56b51c8a7f059496acf5e137112be0fb17fa97df040a683648180c",
         "bytes": 3123
       }
+    },
+    "gershon": {
+      "id": "16df901e418cc805a121e36796e76f7f",
+      "attempt": "5f5b4c6aaa9e6a5519099adbb8461c70",
+      "dispatch": "a791aef860b50b43ac1877b73e2d0869",
+      "worker": "foreground",
+      "session": "visual-a-jilfx6q7",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T13:14:25+00:00",
+      "assigned_from": "dd0e15208713bd45ebde5b227bc76d1fb809fc43",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-jamin-merari-1/admission.json",
+        "sha256": "6af34bd4624cafce652a6c9d635f782fd7b6503c5ad26c8875007033b148c809",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/gershon-v1.txt",
+        "bytes": 1241,
+        "sha256": "1e227dec969d1bd3a89d3ce4c363b8431682f0070f4737db317348ba77dbe634"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "305ad14eae69681ab3df4add397e86bab60609d6402eb604b73cdd7b4220a379"
+    },
+    "kohath": {
+      "id": "280b3dd33bc280a53f204532fed5b63e",
+      "attempt": "ba1091b81c890a402a31f0c6baa9aee7",
+      "dispatch": "0d9806d49ec62d065515838a813b3cd8",
+      "worker": "foreground",
+      "session": "foreground-b-76874c31dad9fb105c10660c",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T13:14:25+00:00",
+      "assigned_from": "dd0e15208713bd45ebde5b227bc76d1fb809fc43",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-jamin-merari-2/admission.json",
+        "sha256": "faebc87152a9dbba4a58a6ed9d0745517c30ef0585d2064133953d4cf95b30ba",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/kohath-v1.txt",
+        "bytes": 1219,
+        "sha256": "922066b3f4e2dbe5baf581c374f92e12ffa847b29a14d202f58af8c24e0e59fa"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "e91c6ab30522f192f6557b04995414517b0902577d83b2edfd3d0d9e612d7a26"
+    },
+    "merari": {
+      "id": "afa2ad26c3560026038d4108088c05b7",
+      "attempt": "beddc05075965f6ffe7972a1b13578e3",
+      "dispatch": "ec9c33627a41b92d91a50f785b3f996b",
+      "worker": "foreground",
+      "session": "foreground-c-c1842700a5c44ae483bbf00547b7fa38",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T13:14:25+00:00",
+      "assigned_from": "dd0e15208713bd45ebde5b227bc76d1fb809fc43",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-jamin-merari-3/admission.json",
+        "sha256": "ac1abbb7552b84c91d0ce73cacf736516816cf001342813bd741f9787fd0d5d1",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/merari-v1.txt",
+        "bytes": 1236,
+        "sha256": "e66ed874bc5b6872fbb7a028fbb21d36b56b8d71735fc4a2e06ce01d75643994"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "367157eb2c5a89d0537e5a3d3467cab456f3160251276d3658ca9d1605761a76"
     }
   },
   "retired_zero_call_assignments": {
