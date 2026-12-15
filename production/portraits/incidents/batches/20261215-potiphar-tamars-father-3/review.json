@@ -1,0 +1,12 @@
+{
+  "scope": "one-worker-first-portrait-batch",
+  "decision": "verified",
+  "reviewer": "/root/reviewer",
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-potiphar-tamars-father-3/source.json",
+    "sha256": "9ad216e2ae14ece151ed483c9b5807666c0c63a37bc7f81e5346e6714222993b",
+    "bytes": 4356
+  },
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-potiphar-tamars-father-3/review.json",
+  "findings": "Independent review verified nine unused people, direct worker identities, sessions, claimant and staging pins, all nine prompt capabilities, implementation and input hashes, expiry and scheduler holds."
+}
