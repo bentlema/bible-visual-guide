@@ -12,19 +12,19 @@ All four likenesses await Mark’s decisions. Refer to the exact ledger slots li
 
 ## Latest first portraits
 
-On December 15 at 15:16 MST, three foreground workers completed 9 dispatches and saved 9 exact originals. Each has a verified recovery ref, receipt and full-resolution labeled key. No interrupted or repeated image calls. [Review the comparison and individual keys](../production/portraits/keys/20261215-libni-nepheg/README.md) · [Originals, receipts and recovery refs](../production/portraits/keys/20261215-libni-nepheg/receipt.json).
+At 16:10 MST on December 15, three foreground workers saved **3 exact originals from 3 published dispatches**. Each original has a verified recovery copy and a labeled full-resolution key. [Review the portraits](../production/portraits/keys/20261215-zichri-elzaphan/README.md) · [Original and receipt fingerprints, individual keys and recovery refs](../production/portraits/keys/20261215-zichri-elzaphan/receipt.json).
 
 | People | Published charge | Saved originals |
 | --- | --- | --- |
-| libni, shimi, izhar | [91356441](https://github.com/bentlema/bible-visual-guide/commit/91356441b4ff00b8189a3fd084ee257e6a2243e9) | [b9af04c6](https://github.com/bentlema/bible-visual-guide/commit/b9af04c68a980fe882ec4a4893dfce2c45e87892) |
-| hebron-son-of-kohath, uzziel, mahali | [a5dcd538](https://github.com/bentlema/bible-visual-guide/commit/a5dcd538845b2f4bcff379301cdb0f868fe8c43f) | [fadff06e](https://github.com/bentlema/bible-visual-guide/commit/fadff06ee8fe3c76b911cbf9a6d253cd8f8245ba) |
-| mushi, korah-son-of-izhar, nepheg | [3dde94b0](https://github.com/bentlema/bible-visual-guide/commit/3dde94b0ba4b8194437db261e40fca2f728b4a37) | [d1939122](https://github.com/bentlema/bible-visual-guide/commit/d1939122c7b5b8bade8ef9de75106ef09cea9a39) |
+| zichri, mishael, elzaphan | [59c5cb2e](https://github.com/bentlema/bible-visual-guide/commit/59c5cb2e18d4188ae27adc56ee6626d1dd57eb06) | [47966c97](https://github.com/bentlema/bible-visual-guide/commit/47966c97a71da62bbb9ddd46000515f93a596be5) |
 
-**328 of 387 approved. 34 portraits await review.** The preceding 25 are the [nine Exodus portraits through Pharaoh’s firstborn](../production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/README.md), [Miriam through Pharaoh’s daughter’s maid](../production/portraits/keys/20261215-miriam-pharaoh-daughter-maid/README.md), [Jezer through Moses](../production/portraits/keys/20261215-jezer-moses/README.md) and [four Genesis recoveries](../production/portraits/keys/20261215-genesis-recovery/README.md). The owner hold on Matred v1 still applies.
+**328 of 387 people approved. 37 portraits await owner review.** The [preceding nine and earlier packets](https://github.com/bentlema/bible-visual-guide/commit/e6e0529f6068405ef5f6f5ca7b60a709e21f5d43) remain available. Matred v1 stays held.
 
-At 15:16 MST, `python3 scripts/portrait_throughput.py` verified [full main](https://github.com/bentlema/bible-visual-guide/commit/d1939122c7b5b8bade8ef9de75106ef09cea9a39). It counted 9 originals in one hour, 43 in six hours, 124 since Boise midnight and 196 in 24 hours across 195 distinct people. That is 95 people above 100/day and 105 below 300/day. Remaining provider capacity is unknown.
+At 16:10 MST, `python3 scripts/portrait_throughput.py` on [full main](https://github.com/bentlema/bible-visual-guide/commit/39a6fe5a635b76185a5449be0b7f616aad196f5a) verified 12 originals in one hour, 43 in six hours, 127 since Boise midnight and 193 in 24 hours. The last 24 hours cover 192 distinct people, 92 above 100/day and 108 below 300/day. Provider capacity is unknown.
 
-Occurrence `b9f6436a-31b4-832c-b14c-e50209f540fe` matched the previous nine published receipts and [final push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49649566062). Occurrence `13469ba7-ac64-8323-acf4-51f9f16c9572` was in progress at intake. The hourly Coordinator is active.
+Occurrence `13469ba7-ac64-8323-acf4-51f9f16c9572` matched its completed nine-person result, the Libni–Nepheg receipts and [passing final CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49661366965). Occurrence `0c35ccfd-12d4-832e-8567-4c5a31cf2c07` was in progress at intake. No interrupted or repeated image calls in this batch.
+
+The [first save check](https://github.com/bentlema/bible-visual-guide/actions/runs/49670719023) caught a malformed dispatch fragment in Mishael’s receipt. The [correction](https://github.com/bentlema/bible-visual-guide/commit/39a6fe5a635b76185a5449be0b7f616aad196f5a) binds the receipt to the published charge and updates its ledger fingerprint. All three saved receipts passed the transaction validator against their charge after correction. All image bytes and recovery refs were preserved.
 
 ## Earlier worker trials
 
@@ -37,7 +37,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-25 eligible first candidates remain. The next are **zichri, mishael, elzaphan, zithri, elisheba, amminadab, naashon, nadab, abihu**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+22 eligible first candidates remain. The next are **zithri, elisheba, amminadab, naashon, nadab, abihu, eleazar, ithamar, assir**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 

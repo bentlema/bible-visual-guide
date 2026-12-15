@@ -1,0 +1,95 @@
+{
+  "source_commit": "39a6fe5a635b76185a5449be0b7f616aad196f5a",
+  "members": [
+    {
+      "person_id": "zichri",
+      "reference": "Exodus 6:21",
+      "original": {
+        "path": "production/portraits/originals/zichri.png",
+        "sha256": "5cdd3581ca41f6ccf6efd036962b8a40c3741744822e032c44b1a465d7c3b6ad",
+        "bytes": 3689627
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/zichri-047a33e03122ca6a7b22bb60285990ef.json",
+        "sha256": "2803c419bee06095dacefbf03404b2303877146bc359eff7fc4362ee1dcd4c32",
+        "bytes": 2956
+      },
+      "key": "zichri-key.jpg",
+      "key_sha256": "546d6ec9a3c505763ea5fa8705d83007d7d4492e566e3dc5571bc8a6925d6627",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-ac5c626f7de43ff2d6d13ed2335aec91",
+      "recovery_commit": "96859fcd5acd7d6a37310aca6c975a13433619ed",
+      "recovery_blob": "60be23a60e966d61fc8778139e3fd934a5334070"
+    },
+    {
+      "person_id": "mishael",
+      "reference": "Exodus 6:22",
+      "original": {
+        "path": "production/portraits/originals/mishael.png",
+        "sha256": "bb4b55a89e37d8815e4a5e93c6e7e5dd6608ff631a11d40e68f72f78f8165f8d",
+        "bytes": 3385646
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/mishael-d7d5bc1ef6a4d27ae2ddf6fb91fc6eb8.json",
+        "sha256": "4a5aa6702b4ae9d5b4655a881cf02b498a827d01b197057e123f92368d43bf38",
+        "bytes": 2978
+      },
+      "key": "mishael-key.jpg",
+      "key_sha256": "83aa007aa2ad5056b91ecf8fa86aeb2b94c1e9da5027b5b40d6e63bb3fcc5340",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-1c43b74d60f27901ee93ef58e66d8926",
+      "recovery_commit": "5fffd6f85687706c4ad1609d1cf7b6743411be7f",
+      "recovery_blob": "519d3d2a72c2c5e62d6b6b0c5055ee0e35782570"
+    },
+    {
+      "person_id": "elzaphan",
+      "reference": "Exodus 6:22",
+      "original": {
+        "path": "production/portraits/originals/elzaphan.png",
+        "sha256": "9b282ed144a6c4ea24b45755f7de907bb93f8326922ab8c2d4e8db40893eabaf",
+        "bytes": 3405206
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/elzaphan-7dac581b54cb6d61b999bf5beadf97a4.json",
+        "sha256": "e6c3c6aa990235e52cbe0ea274fd2f1f5c41219ea2904f81cf5370c872623615",
+        "bytes": 2985
+      },
+      "key": "elzaphan-key.jpg",
+      "key_sha256": "b1c40c21d9d81b5e8abada26c4f650cd76cfffd82aa6198d77e6102358b24d6b",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-bee8bdabb1ac8337b9ddd9f92b81d649",
+      "recovery_commit": "a0d8bf196f1e0e27851bd5241520de8f9333f282",
+      "recovery_blob": "b0f2ceb798bcadd9a53315619c3987a0981f1aa2"
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      2172,
+      3112
+    ],
+    "sha256": "0479a4c0a5dde1fe121c81812f35045af2870dc1ea1442ad8da863e17cc00995",
+    "bytes": 2592782
+  }
+}
