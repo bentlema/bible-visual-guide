@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-mezahab-shechem-one/source.json",
+    "sha256": "73bba9a939e764f47dd4d18b14613fc9cbff4c448bdfde66036a6dc9e9be5718",
+    "bytes": 4295
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-mezahab-shechem-one/review.json",
+    "sha256": "4a368bf62541b86015f2192cefbdb0e5a9314466aa93dc8bc8960853d04cdbaf",
+    "bytes": 694
+  }
+}
