@@ -1,0 +1,49 @@
+{
+  "person_id": "carmi",
+  "id": "f89d0fcba9bbc976a98e0f5777b6578b",
+  "attempt": "ef6c8d4943421ae2eeb069381e0b2d73",
+  "dispatch": "fe0cb402d3c1beb385a6d822fdde7905",
+  "worker": "foreground",
+  "session": "3c241b73-3db3-4600-a660-0450256050de",
+  "state": "saved",
+  "authorized_at": "2026-12-15T12:09:14+00:00",
+  "assigned_from": "473d84d386583e6488a2aa1fb29a7bd477111707",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-2/admission.json",
+    "sha256": "a88d04edaac291cb8d5d488b48ffb4d70d4b1e00776bbbbfe36cdf58d4f26b67",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/carmi-v1.txt",
+    "bytes": 1216,
+    "sha256": "6579feb3ba36900160258be47176e275d5d96b56d11df24dfa8d1112690bed00"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "e8b2e675af1b286313d2efe63e07d4e6a5d5b21368cc36ea97acd0de6696f67d",
+  "dispatch_head": "f0038279a2e8eab47547d6ad39b77eaed111fcb4",
+  "saved_at": "2026-12-15T12:11:08+00:00",
+  "original": {
+    "path": "production/portraits/originals/carmi.png",
+    "sha256": "ba10dfcffe0476bd42659aa2b0035235b2666d5fc9ac89ad62e909087feb3568",
+    "bytes": 3492320
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Carmi. Identity in Genesis 46:9: Son of Reuben. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: long oval, gently rounded chin. Eyes: close-set umber eyes, soft broken brow arch. Nose: gently convex bridge, narrow tip. Hair: deep brown straight hair, angled hairline. Complexion: warm deep brown. Build: sturdy frame, thick neck. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a shallow hollow below the lower lip. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/f0038279a2e8eab47547d6ad39b77eaed111fcb4#dispatch-fe0cb402d3c1beb385a6d822fdde7905",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T12:09:54.814934767Z",
+  "returned_at": "2026-12-15T12:10:13.694619013Z"
+}

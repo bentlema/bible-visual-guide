@@ -1,0 +1,49 @@
+{
+  "person_id": "jemuel",
+  "id": "904ae6cd06915a947834945af19513d7",
+  "attempt": "0d39cac486056ab7c99725b687aa878b",
+  "dispatch": "c890420a12470823693b4566e54fea77",
+  "worker": "foreground",
+  "session": "74e19d60-538c-4174-b07c-c3964b748a80",
+  "state": "saved",
+  "authorized_at": "2026-12-15T12:09:14+00:00",
+  "assigned_from": "473d84d386583e6488a2aa1fb29a7bd477111707",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-3/admission.json",
+    "sha256": "f6a238d56891e5350b4cbea7937e4cabd33f12ac490be32ef4e2c9c728140058",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/jemuel-v1.txt",
+    "bytes": 1262,
+    "sha256": "a0e37d9fa18b807a129aa444999c8b95befa44bd709a3b3d53955259fe450b21"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "85c35874350eb54bd74a8813231cd4e9e0e23acf575e4b4432d9cc3e1673278a",
+  "dispatch_head": "f0038279a2e8eab47547d6ad39b77eaed111fcb4",
+  "saved_at": "2026-12-15T12:11:08+00:00",
+  "original": {
+    "path": "production/portraits/originals/jemuel.png",
+    "sha256": "41bbcbd0b610008fc3e54f9477bb589f54a3fd88dfd653ac7702ad2b78812a5f",
+    "bytes": 3417202
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Jemuel. Identity in Genesis 46:10: Son of Simeon. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: wide forehead, small cleft chin. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: short nose with a softly upturned tip. Hair: thick coarse black waves, even hairline. Complexion: umber with a neutral undertone. Build: compact torso, broad shoulders. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a small dimple under the left cheek when smiling. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/f0038279a2e8eab47547d6ad39b77eaed111fcb4#dispatch-c890420a12470823693b4566e54fea77",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T12:09:58Z",
+  "returned_at": "2026-12-15T12:10:17Z"
+}

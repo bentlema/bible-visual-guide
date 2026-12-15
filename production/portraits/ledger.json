@@ -12107,7 +12107,7 @@
       "dispatch": "4fa9cd9b304f894007d4b8921a02aba2",
       "worker": "foreground",
       "session": "5a20aecb-07c9-42f9-ba16-4a1049930e0a",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T12:09:14+00:00",
       "assigned_from": "473d84d386583e6488a2aa1fb29a7bd477111707",
       "execution_kind": "independent-portrait-batch",
@@ -12126,7 +12126,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "955efca37c61eccb8197159fbe59e5fd1a3e2a703997583947984b5d206dc164"
+      "profile_record_sha256": "955efca37c61eccb8197159fbe59e5fd1a3e2a703997583947984b5d206dc164",
+      "dispatch_head": "f0038279a2e8eab47547d6ad39b77eaed111fcb4",
+      "saved_at": "2026-12-15T12:11:08+00:00",
+      "original": {
+        "path": "production/portraits/originals/hezron-son-of-reuben.png",
+        "sha256": "cbca3a0df98fcf689d17c2914504b80b7c97cec79a672af7e75d80bd135f655c",
+        "bytes": 3496795
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hezron-son-of-reuben-8f1b99d7cdb54e985f1302767f1565b8.json",
+        "sha256": "ed93c3825990f25dd1599afed2e5405c43241a0d7fc722952edab7deba8545c3",
+        "bytes": 3140
+      }
     },
     "carmi": {
       "id": "f89d0fcba9bbc976a98e0f5777b6578b",
@@ -12134,7 +12152,7 @@
       "dispatch": "fe0cb402d3c1beb385a6d822fdde7905",
       "worker": "foreground",
       "session": "3c241b73-3db3-4600-a660-0450256050de",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T12:09:14+00:00",
       "assigned_from": "473d84d386583e6488a2aa1fb29a7bd477111707",
       "execution_kind": "independent-portrait-batch",
@@ -12153,7 +12171,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "e8b2e675af1b286313d2efe63e07d4e6a5d5b21368cc36ea97acd0de6696f67d"
+      "profile_record_sha256": "e8b2e675af1b286313d2efe63e07d4e6a5d5b21368cc36ea97acd0de6696f67d",
+      "dispatch_head": "f0038279a2e8eab47547d6ad39b77eaed111fcb4",
+      "saved_at": "2026-12-15T12:11:08+00:00",
+      "original": {
+        "path": "production/portraits/originals/carmi.png",
+        "sha256": "ba10dfcffe0476bd42659aa2b0035235b2666d5fc9ac89ad62e909087feb3568",
+        "bytes": 3492320
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/carmi-ef6c8d4943421ae2eeb069381e0b2d73.json",
+        "sha256": "6bedc064b93bc0ae9a5a261abaa70a3a787dcd9f4a45d1dae6bfe6f72424996e",
+        "bytes": 3094
+      }
     },
     "jemuel": {
       "id": "904ae6cd06915a947834945af19513d7",
@@ -12161,7 +12197,7 @@
       "dispatch": "c890420a12470823693b4566e54fea77",
       "worker": "foreground",
       "session": "74e19d60-538c-4174-b07c-c3964b748a80",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T12:09:14+00:00",
       "assigned_from": "473d84d386583e6488a2aa1fb29a7bd477111707",
       "execution_kind": "independent-portrait-batch",
@@ -12180,7 +12216,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "85c35874350eb54bd74a8813231cd4e9e0e23acf575e4b4432d9cc3e1673278a"
+      "profile_record_sha256": "85c35874350eb54bd74a8813231cd4e9e0e23acf575e4b4432d9cc3e1673278a",
+      "dispatch_head": "f0038279a2e8eab47547d6ad39b77eaed111fcb4",
+      "saved_at": "2026-12-15T12:11:08+00:00",
+      "original": {
+        "path": "production/portraits/originals/jemuel.png",
+        "sha256": "41bbcbd0b610008fc3e54f9477bb589f54a3fd88dfd653ac7702ad2b78812a5f",
+        "bytes": 3417202
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/jemuel-0d39cac486056ab7c99725b687aa878b.json",
+        "sha256": "40e16d63e20cb6b0201ff1f76cdfc6e38294bdd721c2d256f25f3877d401d952",
+        "bytes": 3123
+      }
     }
   },
   "retired_zero_call_assignments": {
