@@ -1,0 +1,49 @@
+{
+  "person_id": "hemam",
+  "id": "0234f8e72ef7903e042879c4108fd753",
+  "attempt": "198501df2196e108d600130bbdc5dc1d",
+  "dispatch": "b1141cce6f68b489375d18c4e7ca95ff",
+  "worker": "foreground",
+  "session": "lotan-x9ucndv5",
+  "state": "saved",
+  "authorized_at": "2026-12-15T04:09:17+00:00",
+  "assigned_from": "ebf6902c69f819ecdc3527b9b9a996aa43ae27d3",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-seir-alvan-two/admission.json",
+    "sha256": "a9f1740f180273f0d33b70d2c200e3deb95fb1d89d7283618f030c67456b13c5",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/hemam-v1.txt",
+    "bytes": 1228,
+    "sha256": "8a42e68e7948c29b67fe9378eb0cd4ffaeaa1b014f81ed9f99fd9f7787472934"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "b224f484068dbb3d64c8833d018661efe966f10f736de3f2c54e67343dccd29e",
+  "dispatch_head": "91f6468c41a9cf4c7c70a36abccb365becc3f0c9",
+  "saved_at": "2026-12-15T04:11:45+00:00",
+  "original": {
+    "path": "production/portraits/originals/hemam.png",
+    "sha256": "46edcf050c41653d6c53152c9a155d7b860370dfd6b7392e41564c84fe69df8a",
+    "bytes": 3617775
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Hemam. Identity in Genesis 36:22: Child of Lotan. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: high forehead, long straight jaw. Eyes: wide-set amber-brown eyes, gently arched brows. Nose: high bridge, blunt tip. Hair: deep brown straight hair, angled hairline. Complexion: olive with a golden undertone. Build: sturdy frame, thick neck. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a shallow hollow below the lower lip. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/91f6468c41a9cf4c7c70a36abccb365becc3f0c9#dispatch-b1141cce6f68b489375d18c4e7ca95ff",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T04:10:26.425Z",
+  "returned_at": "2026-12-15T04:10:45.868Z"
+}
