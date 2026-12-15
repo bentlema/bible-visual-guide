@@ -6,17 +6,20 @@
 
 ## Current foreground production
 
-Three directly addressed workers saved 9 exact v1 originals from 9 dispatches. Each has an individual recovery ref. Mark approved these nine originals. Manasseh has tight curls and a narrower lower face, while Ephraim has swept hair and a broader jaw. Hanoch and Phallu have similar beards and mantles, with a narrower face and shorter beard on Hanoch. [Full-resolution individual keys and comparison](../production/portraits/keys/20261215-potipherah-jemuel/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-potipherah-jemuel/receipt.json).
+Three foreground workers saved 9 v1 originals from 9 dispatches. Each has a separate recovery ref. Mark’s likeness review is pending for these portraits and separately for Matred v1. [Comparison and individual labeled keys](../production/portraits/keys/20261215-jamin-merari/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-jamin-merari/receipt.json).
 
 | People | Charge | Originals and receipts |
 | --- | --- | --- |
-| potipherah, manasseh, ephraim | [527ebbb0](https://github.com/bentlema/bible-visual-guide/commit/527ebbb016ecf06086cfc30e42ba27e356100998) | [4b0c01a2](https://github.com/bentlema/bible-visual-guide/commit/4b0c01a285388a95bd456d7a97397afa2a4bdb16) |
-| josephs-steward, hanoch-son-of-reuben, phallu | [c0f2e7e2](https://github.com/bentlema/bible-visual-guide/commit/c0f2e7e29fa167c86a5be9323080cf86f93b74c2) | [473d84d3](https://github.com/bentlema/bible-visual-guide/commit/473d84d386583e6488a2aa1fb29a7bd477111707) |
-| hezron-son-of-reuben, carmi, jemuel | [f0038279](https://github.com/bentlema/bible-visual-guide/commit/f0038279a2e8eab47547d6ad39b77eaed111fcb4) | [1ac67d23](https://github.com/bentlema/bible-visual-guide/commit/1ac67d23236955ffdf468b55030049e39a3ae61e) |
+| jamin, ohad, jachin | [2354691c](https://github.com/bentlema/bible-visual-guide/commit/2354691c979447a541d25a0c39e00770383ea1e4) | [8f16d3e1](https://github.com/bentlema/bible-visual-guide/commit/8f16d3e1b39018a5ddd52909e05d0dea0c589c7a) |
+| zohar-son-of-simeon, shaul, shaul-mother | [41c06a64](https://github.com/bentlema/bible-visual-guide/commit/41c06a644fcfebf94b8f8ca26fbec9e86b71ba3b) | [dd0e1520](https://github.com/bentlema/bible-visual-guide/commit/dd0e15208713bd45ebde5b227bc76d1fb809fc43) |
+| gershon, kohath, merari | [1d960d33](https://github.com/bentlema/bible-visual-guide/commit/1d960d333ad41559eff01dbc2a5cd4fc02bb2b58) | [6f5efda0](https://github.com/bentlema/bible-visual-guide/commit/6f5efda0208de57f05de4c72f4c89976ed32df78) |
 
-At 05:11 MST December 15, the full-checkout throughput script verified 198 distinct people in the last 24 hours (98 above 100 and 102 below 300), 45 originals in six hours, 12 in one hour and 45 since Boise midnight. All nine image calls returned once. A temporary GitHub recovery-commit error for Hezron son of Reuben was resolved using the same original. Numerical provider capacity was unknown.
+At 06:17 MST on December 15, the full-checkout throughput script verified 205 distinct people in the preceding 24 hours, 105 above 100 and 95 below 300. It verified 9 originals in one hour, 54 in six hours and 54 since Boise midnight. Provider capacity was unknown.
 
-Completed occurrence `95e8be82-d4d0-832b-9096-2b8be4087830` matches the nine Potipherah–Jemuel receipts. Current occurrence `eb707bdf-5db8-8322-b8a3-8734ed088201` was in progress at inspection. Matred v1 depicts a bearded man. Both Genesis 36:39 and 1 Chronicles 1:50 call Mehetabel “the daughter of Matred, the daughter of Mezahab.” Keep Matred v1 flagged for owner review before dependent use.
+Completed occurrence `95e8be82-d4d0-832b-9096-2b8be4087830` matches the [nine Potipherah–Jemuel receipts](../production/portraits/keys/20261215-potipherah-jemuel/receipt.json). Current occurrence `eb707bdf-5db8-8322-b8a3-8734ed088201` was in progress at inspection. Matred v1 depicts a bearded man. Genesis 36:39 and 1 Chronicles 1:50 call Mehetabel “the daughter of Matred, the daughter of Mezahab.” Keep Matred pending separate confirmation before dependent use.
+The roster reviewer noted Jamin’s square jaw and deeper cheek dimple and Jachin’s longer face. Both have short curls, beards and similar smiles. Ohad has swept waves and a narrower jaw. Zohar has a broader jaw and pronounced cheek dimple, while Shaul has a narrower chin and longer face. Jachin’s first Git recovery upload encountered a credential error. The worker published the same bytes through the GitHub connector and verified the recovery ref.
+Among Levi’s sons, Kohath has the broadest jaw, Gershon has higher temples and darker curls, and Merari has a narrower chin and lighter curls. All nine image calls returned exactly once.
+
 
 ## Earlier worker trials
 
@@ -29,7 +32,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates are **jamin, ohad, jachin, zohar-son-of-simeon, shaul, shaul-mother, gershon, kohath, merari**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates are **hezron-son-of-pharez, hamul, tola, phuvah, job-son-of-issachar, shimron, sered, elon-son-of-zebulun, jahleel**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
