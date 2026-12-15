@@ -13592,7 +13592,7 @@
       "dispatch": "23843ef56d86e8ad18ef625532e5fbae",
       "worker": "foreground",
       "session": "50dacacb-92db-41b7-b8c1-26f69718cf53",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T16:08:05+00:00",
       "assigned_from": "3a03cb47fbc5d60e9476c7c8fdc8d5d90445308d",
       "execution_kind": "independent-portrait-batch",
@@ -13611,7 +13611,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "e1d7f981cd7a1addd6335b1d7e12adcb20455bbbaff9074d8c4dd7a8216e9e5f"
+      "profile_record_sha256": "e1d7f981cd7a1addd6335b1d7e12adcb20455bbbaff9074d8c4dd7a8216e9e5f",
+      "dispatch_head": "e55279e19c9cd9c07d10aed3a912a7cd7ff7e21b",
+      "saved_at": "2026-12-15T16:09:50+00:00",
+      "original": {
+        "path": "production/portraits/originals/heber-son-of-beriah.png",
+        "sha256": "64c3a763773752ba6f16eef56539c6bc8e84cb11ba34852f9484c7ed0cc05cb8",
+        "bytes": 3500607
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/heber-son-of-beriah-65d610a5126f8fe1dfa03787d79a6da6.json",
+        "sha256": "6bc48886e7ad44c3bfa795f87d37a1cbcf004eb221f0166f4bd5a6be4f063dd7",
+        "bytes": 3155
+      }
     },
     "malchiel": {
       "id": "1b0c43ffe64b0843dfb118f2b86a2301",
@@ -13619,7 +13637,7 @@
       "dispatch": "1dec91d61ba1c59255408430deb60447",
       "worker": "foreground",
       "session": "slot2-c4d217ccbdfbf90a5f8e1753",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T16:08:05+00:00",
       "assigned_from": "3a03cb47fbc5d60e9476c7c8fdc8d5d90445308d",
       "execution_kind": "independent-portrait-batch",
@@ -13638,7 +13656,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "df7b02fd2e99c6dffa6b9d0a777762fa1f67bb47569b55967e347d5a90b66a24"
+      "profile_record_sha256": "df7b02fd2e99c6dffa6b9d0a777762fa1f67bb47569b55967e347d5a90b66a24",
+      "dispatch_head": "e55279e19c9cd9c07d10aed3a912a7cd7ff7e21b",
+      "saved_at": "2026-12-15T16:09:50+00:00",
+      "original": {
+        "path": "production/portraits/originals/malchiel.png",
+        "sha256": "843a85f31368eb9adcb788a8a73850cb1292d476d98ca9087560282b2d0e93cd",
+        "bytes": 3464935
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/malchiel-f62ad2a012c9eb559ec0038a2aca3a3d.json",
+        "sha256": "e69673b3c96eb5160a8e4197989b8c22945b1022117476dcc018955bbbc91e4e",
+        "bytes": 3113
+      }
     },
     "belah": {
       "id": "bc0ea36f623efaa33530c2c0042fc780",
@@ -13646,7 +13682,7 @@
       "dispatch": "d69f7983ae701970805a196adf9a38ba",
       "worker": "foreground",
       "session": "48cbd7f49d204e68a723bc8c12d48449",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T16:08:05+00:00",
       "assigned_from": "3a03cb47fbc5d60e9476c7c8fdc8d5d90445308d",
       "execution_kind": "independent-portrait-batch",
@@ -13665,7 +13701,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "2392f9a58826b4e6796a6895856618db8303c565ea8477732058761474145454"
+      "profile_record_sha256": "2392f9a58826b4e6796a6895856618db8303c565ea8477732058761474145454",
+      "dispatch_head": "e55279e19c9cd9c07d10aed3a912a7cd7ff7e21b",
+      "saved_at": "2026-12-15T16:09:50+00:00",
+      "original": {
+        "path": "production/portraits/originals/belah.png",
+        "sha256": "27f24a4ef34a11a6b64f215675bb8c9f61863d870eeefa341f1f4a3c7935132e",
+        "bytes": 3754298
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/belah-3b2e2f78681899aa68e1d5118b486a15.json",
+        "sha256": "2abfb9a78b679526cf95b054f3f167553780e2544781f4da1c6b41887e7c1629",
+        "bytes": 3088
+      }
     }
   },
   "retired_zero_call_assignments": {
