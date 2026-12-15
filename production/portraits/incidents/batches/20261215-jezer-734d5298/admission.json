@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-jezer-734d5298/source.json",
+    "sha256": "d542cfc097fcc7cc738b2e34a01070a71b71189b46c15bfae1f7531ce1c3c8c8",
+    "bytes": 4261
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-jezer-734d5298/review.json",
+    "sha256": "d12436d951e8314e9f407870b32a73cced83551f2d7422c36eb5c69c8ff27a0b",
+    "bytes": 706
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-shillem-a61b2d9e/source.json",
+    "sha256": "85c479477793966726895a71b73169eea8b9fb504b31ff560d28dd744ed1e80e",
+    "bytes": 4266
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-shillem-a61b2d9e/review.json",
+    "sha256": "4abddb446557e2145db0e653b8bf758a13c56d306bbc3ad330fc79335da27354",
+    "bytes": 710
+  }
+}
