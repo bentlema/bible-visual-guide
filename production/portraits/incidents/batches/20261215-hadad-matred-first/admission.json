@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-hadad-matred-first/source.json",
+    "sha256": "117cecf69d4086a7620318480622bdeaa7bb305377c9453d511062a9b34b2bf3",
+    "bytes": 4389
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-hadad-matred-first/review.json",
+    "sha256": "bc7976a3e6e65654b3930a169653908dc1dab511b6920fc2aceec9c6be8aa5d0",
+    "bytes": 692
+  }
+}
