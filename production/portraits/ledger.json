@@ -10345,6 +10345,87 @@
         "sha256": "f0a29d4dbee96ff942cb70b1854aa20df85fcd53deb135b31592a4a131bc5686",
         "bytes": 3106
       }
+    },
+    "saul-of-rehoboth": {
+      "id": "127076d9143354c2f4a8a590a0fde357",
+      "attempt": "29b2aee9728eaff4b808fc603456d437",
+      "dispatch": "f1922cee6c420128ecdd0c6fb28adff8",
+      "worker": "foreground",
+      "session": "2cf9ecc4-5e4d-4216-ba57-c8462cf9d438",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T08:07:42+00:00",
+      "assigned_from": "b152831f915dc678d4ea20b60473aa6ce4146eb3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hadad-matred-first/admission.json",
+        "sha256": "c256fcb6a922a8b609c8ebad931076cbc2697c683bfd581d1021efe13bd2bd51",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/saul-of-rehoboth-v1.txt",
+        "bytes": 1231,
+        "sha256": "ad1a4a3810de4bfcdedbb83d3abd8834d3f0a0ee057ab8928c5c593af26b5a87"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "7dd3e89e7e4ecae61bbfe294e06cb21b3624a5ed72535d11c7269618cbf07fdd"
+    },
+    "baalhanan": {
+      "id": "1902fe6e20ebf5c953314834ad4b31a6",
+      "attempt": "c5f8a59e2ee7d5b19fecc437358ad9d2",
+      "dispatch": "688d7c39f9845c864c0d24fb595082e2",
+      "worker": "foreground",
+      "session": "slot2-3e7630a49675450bbbb387c7d7ae6074",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T08:07:42+00:00",
+      "assigned_from": "b152831f915dc678d4ea20b60473aa6ce4146eb3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hadad-matred-second/admission.json",
+        "sha256": "07ac3cc32334d272a7f779bc2e1557d357d362140438ec36209ce14292fec350",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/baalhanan-v1.txt",
+        "bytes": 1217,
+        "sha256": "dcbebd7be89a5a5ea88606b39dd3e80029fbb60f531fb88ea7e2caf4e52d783e"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "98d2dc5fa53b42aaf6a6c2ed80420c8fdf6085e9ae823e2a8cc4dc5ddbc7cdea"
+    },
+    "achbor-father-of-baalhanan": {
+      "id": "205d74ee8181c50dbf947e859a5de555",
+      "attempt": "4e6c31acb4a39454f0cec5eee92dea93",
+      "dispatch": "0d8c0f5f01d9ea735f409db00b4ec5f3",
+      "worker": "foreground",
+      "session": "third-031a6f0b037c4bfd85b0a9db9d5ba83e",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T08:07:42+00:00",
+      "assigned_from": "b152831f915dc678d4ea20b60473aa6ce4146eb3",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hadad-matred-third/admission.json",
+        "sha256": "19563650bae99d4409ce91b2765d7d0ad69fc59abd1c0440181618d25d711c65",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/achbor-father-of-baalhanan-v1.txt",
+        "bytes": 1223,
+        "sha256": "2a8ef630d15ed67641907fa8af49fd88103bfd36a3ef2ea62a578261b9fbc35c"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "1d2c4c0c759781ed8e0dfff97d29027db328e9bff40ea22beb202c1b167f0593"
     }
   },
   "retired_zero_call_assignments": {
