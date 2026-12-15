@@ -1,0 +1,51 @@
+{
+  "person_id": "matred",
+  "prior_attempt": "79c3142e74cfd0a0db0530d0426e190e",
+  "id": "b631a78863168470d6fa931c33a69d34",
+  "attempt": "321d7895e6914cf15c9ed235bc1da58b",
+  "dispatch": "81dae0cc49a917064f404d221afc810d",
+  "profile": {
+    "path": "art-direction/characters/matred/v2.json",
+    "sha256": "2ee7a5acc0088aa278813b6ab013264283f1c7872076a8dcb36a9a611d5e8ca4",
+    "bytes": 1858
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/matred-v2.txt",
+    "sha256": "c2e2361326e5e86b893e92559791327ca3d424d7098d8c1f1d34febe0291b4cb",
+    "bytes": 1332
+  },
+  "profile_version": 2,
+  "profile_record_sha256": "2ee7a5acc0088aa278813b6ab013264283f1c7872076a8dcb36a9a611d5e8ca4",
+  "worker": "foreground",
+  "session": "cb5437b8-2cb1-4f7e-ab66-9ae308b675a5",
+  "state": "saved",
+  "authorized_at": "2026-12-15T18:41:44+00:00",
+  "assigned_from": "7829071f433f728cc23a586779de0d53a4475fd0",
+  "execution_kind": "owner-authorized-portrait-recovery",
+  "admission": {
+    "path": "production/portraits/incidents/20261215-genesis-recovery/admission.json",
+    "sha256": "1aa124da2d3b95658795fb3b07895c46cbcf3740b4c443cbdc009373567c5029",
+    "bytes": 422
+  },
+  "dispatch_head": "5a390641277ae719ce52347445e31a93b3a9438b",
+  "saved_at": "2026-12-15T18:52:14+00:00",
+  "original": {
+    "path": "production/portraits/originals/matred-v2.png",
+    "sha256": "64b77fd34ba3d67b309ec753950bff8a092a06e8f0f7700c11d47f27f8330188",
+    "bytes": 3685266
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Matred. Identity in Genesis 36:39 and 1 Chronicles 1:50: Mother of Mehetabel and daughter of Mezahab. Physical details and apparent age are artistic choices. A mature woman with a tapered jaw and prominent cheekbones, wide-set amber-brown eyes under gently arched brows, a short nose with a softly upturned tip and a high forehead. Copper warmth in her medium brown complexion. Fine lines at the corners of her eyes and across her cheeks. Black close curls flecked with silver at the temples, gathered under a loose muted rust woven veil that falls behind her shoulders. A broad-shouldered woman with a short neck, wearing an oatmeal-colored woven tunic with muted rust edging. Her posture is composed and her expression quietly attentive. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/5a390641277ae719ce52347445e31a93b3a9438b#dispatch-81dae0cc49a917064f404d221afc810d",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T18:51:02.335Z",
+  "returned_at": "2026-12-15T18:51:45.826Z"
+}

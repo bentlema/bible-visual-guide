@@ -14282,7 +14282,7 @@
       "profile_record_sha256": "dbfe95fc2e3881bb90529df4295d15099f0513e8580ae294ae8e9a7a35702c30",
       "worker": "foreground",
       "session": "cb5437b8-2cb1-4f7e-ab66-9ae308b675a5",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T18:41:44+00:00",
       "assigned_from": "7829071f433f728cc23a586779de0d53a4475fd0",
       "execution_kind": "owner-authorized-portrait-recovery",
@@ -14290,6 +14290,24 @@
         "path": "production/portraits/incidents/20261215-genesis-recovery/admission.json",
         "sha256": "1aa124da2d3b95658795fb3b07895c46cbcf3740b4c443cbdc009373567c5029",
         "bytes": 422
+      },
+      "dispatch_head": "5a390641277ae719ce52347445e31a93b3a9438b",
+      "saved_at": "2026-12-15T18:52:14+00:00",
+      "original": {
+        "path": "production/portraits/originals/sabtah.png",
+        "sha256": "f30f8cdbcef021d70a3e063071c6b560f9daa9cacd8fe667eed205eafc2575df",
+        "bytes": 3535283
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/sabtah-c74e89d0337c8e7190b06817e6db9ac7.json",
+        "sha256": "11f96db8d5ab78b0ced8d3fe9cff7bd2ec61de5bbf3ca1dec789ca0da44dde37",
+        "bytes": 3214
       }
     },
     "aram-son-of-shem-recovery": {
@@ -14313,7 +14331,7 @@
       "profile_record_sha256": "a66dccdece14fd4bcf9c8438c7011fe6ba1cf9e3fdca0cc15e0be69553f138ae",
       "worker": "foreground",
       "session": "cb5437b8-2cb1-4f7e-ab66-9ae308b675a5",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T18:41:44+00:00",
       "assigned_from": "7829071f433f728cc23a586779de0d53a4475fd0",
       "execution_kind": "owner-authorized-portrait-recovery",
@@ -14321,6 +14339,24 @@
         "path": "production/portraits/incidents/20261215-genesis-recovery/admission.json",
         "sha256": "1aa124da2d3b95658795fb3b07895c46cbcf3740b4c443cbdc009373567c5029",
         "bytes": 422
+      },
+      "dispatch_head": "5a390641277ae719ce52347445e31a93b3a9438b",
+      "saved_at": "2026-12-15T18:52:14+00:00",
+      "original": {
+        "path": "production/portraits/originals/aram-son-of-shem.png",
+        "sha256": "136c0836d4a6ebb7e3240a281f6868614a2144ab56b974e38524a2f2ce4ca70f",
+        "bytes": 3558866
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/aram-son-of-shem-d39bd067a4ce45b0d3a2cb154f34b8a3.json",
+        "sha256": "f58bd41cfe5006b6a85b9eeb133a05fd9e9839d7855586fcdf5ee829b0c40425",
+        "bytes": 3272
       }
     },
     "tubalcain-recovery": {
@@ -14344,7 +14380,7 @@
       "profile_record_sha256": "ca0dc0522dfac1358c196ed7f5034e87b7728809b220c3376414b958a2204007",
       "worker": "foreground",
       "session": "cb5437b8-2cb1-4f7e-ab66-9ae308b675a5",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T18:41:44+00:00",
       "assigned_from": "7829071f433f728cc23a586779de0d53a4475fd0",
       "execution_kind": "owner-authorized-portrait-recovery",
@@ -14352,6 +14388,24 @@
         "path": "production/portraits/incidents/20261215-genesis-recovery/admission.json",
         "sha256": "1aa124da2d3b95658795fb3b07895c46cbcf3740b4c443cbdc009373567c5029",
         "bytes": 422
+      },
+      "dispatch_head": "5a390641277ae719ce52347445e31a93b3a9438b",
+      "saved_at": "2026-12-15T18:52:14+00:00",
+      "original": {
+        "path": "production/portraits/originals/tubalcain.png",
+        "sha256": "2ad17166e393128e21ef8e7b5b4b3eb9cb4d015d78f2a8d6a4efdebf122d36f2",
+        "bytes": 3649030
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/tubalcain-d680b5a7401204733be6042aa0db5948.json",
+        "sha256": "102522bce759ddee6c8a2c234a6b58d77b0ea994920af9468999c1ae53a67966",
+        "bytes": 3240
       }
     },
     "matred-v2": {
@@ -14374,7 +14428,7 @@
       "profile_record_sha256": "2ee7a5acc0088aa278813b6ab013264283f1c7872076a8dcb36a9a611d5e8ca4",
       "worker": "foreground",
       "session": "cb5437b8-2cb1-4f7e-ab66-9ae308b675a5",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T18:41:44+00:00",
       "assigned_from": "7829071f433f728cc23a586779de0d53a4475fd0",
       "execution_kind": "owner-authorized-portrait-recovery",
@@ -14382,6 +14436,24 @@
         "path": "production/portraits/incidents/20261215-genesis-recovery/admission.json",
         "sha256": "1aa124da2d3b95658795fb3b07895c46cbcf3740b4c443cbdc009373567c5029",
         "bytes": 422
+      },
+      "dispatch_head": "5a390641277ae719ce52347445e31a93b3a9438b",
+      "saved_at": "2026-12-15T18:52:14+00:00",
+      "original": {
+        "path": "production/portraits/originals/matred-v2.png",
+        "sha256": "64b77fd34ba3d67b309ec753950bff8a092a06e8f0f7700c11d47f27f8330188",
+        "bytes": 3685266
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/matred-v2-321d7895e6914cf15c9ed235bc1da58b.json",
+        "sha256": "543b1b4be46d7bfe35d09ab7c3a516064dd0b9db7714cf55b5ed2a97fe70b9c7",
+        "bytes": 3269
       }
     }
   },
