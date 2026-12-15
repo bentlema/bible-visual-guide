@@ -10480,6 +10480,87 @@
         "sha256": "7ddf3df6718a761653c7b44191d88d41bcf2133701335a97d53b338b08459688",
         "bytes": 3153
       }
+    },
+    "hadar-king-of-edom": {
+      "id": "fd86b1756d053d25b243b22bf8a7cfd0",
+      "attempt": "e296bddc4511bdd2105ae55f39173281",
+      "dispatch": "96983b06f594c61c9410b8323596b268",
+      "worker": "foreground",
+      "session": "2cf9ecc4-5e4d-4216-ba57-c8462cf9d438",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T08:10:03+00:00",
+      "assigned_from": "80422578dddec56f49899c22252e2fee186b2444",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hadad-matred-first/admission.json",
+        "sha256": "c256fcb6a922a8b609c8ebad931076cbc2697c683bfd581d1021efe13bd2bd51",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hadar-king-of-edom-v1.txt",
+        "bytes": 1232,
+        "sha256": "7cfe2b0092ee30b4382a7caff159420f47032ca9bfafd40abae30e9e930e98a1"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "ea349ea978fc5ead437ede1e357f49600c7445b72d6c5b1abb7487bbd5f1bf94"
+    },
+    "mehetabel": {
+      "id": "14032b1867ff2ea1727c7f9e4511766e",
+      "attempt": "a3a3a4f4d0708aa056aff6884052097e",
+      "dispatch": "24e9485dcd07cb8aee77d7c6ac12948e",
+      "worker": "foreground",
+      "session": "slot2-3e7630a49675450bbbb387c7d7ae6074",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T08:10:03+00:00",
+      "assigned_from": "80422578dddec56f49899c22252e2fee186b2444",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hadad-matred-second/admission.json",
+        "sha256": "07ac3cc32334d272a7f779bc2e1557d357d362140438ec36209ce14292fec350",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/mehetabel-v1.txt",
+        "bytes": 1316,
+        "sha256": "cd2b9ab200ad00cdf04360a25168b13c2fa38b0342dfb26af40764f9a276c17a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a563b3a9923c079494d214603e4eef0ffe37e7958f848826f7aa9af2bd918699"
+    },
+    "matred": {
+      "id": "dfaddeff720394a54c93b5cc209ffcff",
+      "attempt": "79c3142e74cfd0a0db0530d0426e190e",
+      "dispatch": "18eebf0b76e8e981ddecd8f6f9e0b522",
+      "worker": "foreground",
+      "session": "third-031a6f0b037c4bfd85b0a9db9d5ba83e",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T08:10:03+00:00",
+      "assigned_from": "80422578dddec56f49899c22252e2fee186b2444",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hadad-matred-third/admission.json",
+        "sha256": "19563650bae99d4409ce91b2765d7d0ad69fc59abd1c0440181618d25d711c65",
+        "bytes": 442
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/matred-v1.txt",
+        "bytes": 1247,
+        "sha256": "763abbf64544a95d7856cca8c484979312ca741b4211eea13144fcd5151fa288"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "997b027bc2fd654755f57144e5801c458969ddf4a0a382b191a593847dad6114"
     }
   },
   "retired_zero_call_assignments": {
