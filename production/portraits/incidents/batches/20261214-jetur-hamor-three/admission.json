@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261214-jetur-hamor-three/source.json",
+    "sha256": "e4d7d6f5e225711950828ebb550467c24c27d3d4c7e2e70334068b239f9641b6",
+    "bytes": 4252
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261214-jetur-hamor-three/review.json",
+    "sha256": "2f55550b2425a2113220a8175dff687c4ac69a5eed472b9d32a90ceba759f28b",
+    "bytes": 674
+  }
+}
