@@ -13187,7 +13187,7 @@
       "dispatch": "63c506ca001ca677f05268f632667370",
       "worker": "foreground",
       "session": "ziph-one-AXbu09gO",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T15:08:48+00:00",
       "assigned_from": "e9fa4829f9200d67dbec3af3c4c03af23a989d1d",
       "execution_kind": "independent-portrait-batch",
@@ -13206,7 +13206,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "dafc5ab809e5c1ddb7f775e8931ceeaaafba6b28a9576448d45d7536bab47988"
+      "profile_record_sha256": "dafc5ab809e5c1ddb7f775e8931ceeaaafba6b28a9576448d45d7536bab47988",
+      "dispatch_head": "4aa4e08ef5840ffcc3f547fb0f727ec3af71f825",
+      "saved_at": "2026-12-15T15:10:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/ezbon.png",
+        "sha256": "81e270faaef5c5f49b63a4b36501dc891f6d3453a823d913bbe7d78641170365",
+        "bytes": 3451512
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/ezbon-1dcc4d36b6a0980789a7bd6c52622220.json",
+        "sha256": "7ca1ceabf09490aabd775586d4c0fb466ce6818ba0164f9b1acc26edfbe165b5",
+        "bytes": 3076
+      }
     },
     "eri": {
       "id": "e29f57bbff061c84cdd14e80a07d6b06",
@@ -13214,7 +13232,7 @@
       "dispatch": "41aa390fda8a3a64c17b10130ad55f98",
       "worker": "foreground",
       "session": "haggi-two-I0h3giL0",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T15:08:48+00:00",
       "assigned_from": "e9fa4829f9200d67dbec3af3c4c03af23a989d1d",
       "execution_kind": "independent-portrait-batch",
@@ -13233,7 +13251,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "6940197990f2c3254de4e65f60213867b9914b881b36184d428c61e513ea8dd3"
+      "profile_record_sha256": "6940197990f2c3254de4e65f60213867b9914b881b36184d428c61e513ea8dd3",
+      "dispatch_head": "4aa4e08ef5840ffcc3f547fb0f727ec3af71f825",
+      "saved_at": "2026-12-15T15:10:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/eri.png",
+        "sha256": "50f692d5a221f3de681d8886d5f515fa6dd439efdd8e0e8c171139714b77dfc9",
+        "bytes": 3523052
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/eri-3fb80a680944c3031add29690129a5e0.json",
+        "sha256": "1c92f6acdcfd28c313cf26671920c775ceeea8ff36e94045b96f7b9bb40ec162",
+        "bytes": 3073
+      }
     },
     "arodi": {
       "id": "6000d055c90f5dda8f9ae9b41dc7ff51",
@@ -13241,7 +13277,7 @@
       "dispatch": "56e2542d0178adcec1624802c52cab29",
       "worker": "foreground",
       "session": "shuni-three-X2GTLuiz",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T15:08:48+00:00",
       "assigned_from": "e9fa4829f9200d67dbec3af3c4c03af23a989d1d",
       "execution_kind": "independent-portrait-batch",
@@ -13260,7 +13296,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "17cf8695fb74745b79b80775da585e6b71ec4a7503e650ed7165395930df50cc"
+      "profile_record_sha256": "17cf8695fb74745b79b80775da585e6b71ec4a7503e650ed7165395930df50cc",
+      "dispatch_head": "4aa4e08ef5840ffcc3f547fb0f727ec3af71f825",
+      "saved_at": "2026-12-15T15:10:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/arodi.png",
+        "sha256": "4b9a017c0f636f757c3423c25a40e66ef56cabfa692c88405c0ed9b5ce9cf010",
+        "bytes": 3651942
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/arodi-5823c6265aecc8faf07124988c3ec746.json",
+        "sha256": "a03dde2190f129b07cd2e981bdc1af1424780b990685fdff739cb3428038a808",
+        "bytes": 3086
+      }
     }
   },
   "retired_zero_call_assignments": {

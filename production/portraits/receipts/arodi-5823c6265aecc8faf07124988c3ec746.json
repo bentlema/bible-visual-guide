@@ -1,0 +1,49 @@
+{
+  "person_id": "arodi",
+  "id": "6000d055c90f5dda8f9ae9b41dc7ff51",
+  "attempt": "5823c6265aecc8faf07124988c3ec746",
+  "dispatch": "56e2542d0178adcec1624802c52cab29",
+  "worker": "foreground",
+  "session": "shuni-three-X2GTLuiz",
+  "state": "saved",
+  "authorized_at": "2026-12-15T15:08:48+00:00",
+  "assigned_from": "e9fa4829f9200d67dbec3af3c4c03af23a989d1d",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-ziphion-ishuah-third/admission.json",
+    "sha256": "d8aa7c17803c17af27b312a806f3ff367633d0fc248527bd1671973ba5986cce",
+    "bytes": 446
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/arodi-v1.txt",
+    "bytes": 1235,
+    "sha256": "9915d4a3421c7e1d5b135663852812f944b706f9e587142eb1eb11659a7f7dc8"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "17cf8695fb74745b79b80775da585e6b71ec4a7503e650ed7165395930df50cc",
+  "dispatch_head": "4aa4e08ef5840ffcc3f547fb0f727ec3af71f825",
+  "saved_at": "2026-12-15T15:10:46+00:00",
+  "original": {
+    "path": "production/portraits/originals/arodi.png",
+    "sha256": "4b9a017c0f636f757c3423c25a40e66ef56cabfa692c88405c0ed9b5ce9cf010",
+    "bytes": 3651942
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Arodi. Identity in Genesis 46:16: Son of Gad. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: high forehead, long straight jaw. Eyes: hooded brown eyes, level brows. Nose: long nose with a slightly downturned tip. Hair: dense dark coils, rounded hairline. Complexion: olive with a golden undertone. Build: compact torso, broad shoulders. Garment: unbleached tunic, clay-red shoulder cloth. Suggested subtle family trait: a broad distance from the cheekbone to the ear. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/4aa4e08ef5840ffcc3f547fb0f727ec3af71f825#dispatch-56e2542d0178adcec1624802c52cab29",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T15:09:37.279Z",
+  "returned_at": "2026-12-15T15:10:01.112Z"
+}
