@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-midwife-asenath-1/source.json",
+    "sha256": "885f5b6359d7b6bc76901a260070637a15dab587d0820104148b59ebf4783e90",
+    "bytes": 4392
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-midwife-asenath-1/review.json",
+    "sha256": "ebfa6348b0dec982458fe361dabc5281f6f30bfef8b97f89917dd6b3bbef4f4d",
+    "bytes": 692
+  }
+}
