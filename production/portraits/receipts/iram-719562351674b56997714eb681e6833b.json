@@ -1,0 +1,49 @@
+{
+  "person_id": "iram",
+  "id": "a16ca93f21030ddd160713b243627bea",
+  "attempt": "719562351674b56997714eb681e6833b",
+  "dispatch": "1ed65675ad9adadc39f24c1250743483",
+  "worker": "foreground",
+  "session": "b9cd8cac-c4a4-4ec6-b193-20aa76f8eb3a",
+  "state": "saved",
+  "authorized_at": "2026-12-15T09:08:07+00:00",
+  "assigned_from": "15db98cb116a86ead98f679c00164533a23086f5",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-mezahab-shechem-two/admission.json",
+    "sha256": "efde5d979aac46a6d406bd018bfe1f7e3f5ae92059c78aab6b606a69be2a7393",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/iram-v1.txt",
+    "bytes": 1232,
+    "sha256": "98f6439fd0e92e0df48cd6823cc8f8fca055cd34efa8dc60dbbfaad6388e64ba"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "d16e402feb593a14340e6bcfc93bd7be59106a6e3226214368cc3904e6b1e6b2",
+  "dispatch_head": "08b33a0661051974f10258fdd937a84d94741a0a",
+  "saved_at": "2026-12-15T09:09:32+00:00",
+  "original": {
+    "path": "production/portraits/originals/iram.png",
+    "sha256": "c2f06768c782f53869475005f671a0c4b7b7689a4e30517c68a767a207c3d0be",
+    "bytes": 3230031
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Iram. Identity in Genesis 36:43: Named duke in the territorial list. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: long oval, gently rounded chin. Eyes: almond-shaped hazel-brown eyes, short dense brows. Nose: straight bridge, rounded tip. Hair: deep brown straight hair, angled hairline. Complexion: sun-browned tan. Build: long-limbed, narrow frame. Garment: undyed flax tunic with a narrow dark hem. No family likeness established in the cited description. Do not borrow the face of another person. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/08b33a0661051974f10258fdd937a84d94741a0a",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T09:08:43Z",
+  "returned_at": "2026-12-15T09:08:59Z"
+}

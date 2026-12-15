@@ -10892,7 +10892,7 @@
       "dispatch": "89cb218196a3b25e55d044141da13c8e",
       "worker": "foreground",
       "session": "4b01f9f9-7a3c-4602-8c82-c7be526e2a6f",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T09:08:07+00:00",
       "assigned_from": "15db98cb116a86ead98f679c00164533a23086f5",
       "execution_kind": "independent-portrait-batch",
@@ -10911,7 +10911,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "c3d85e01e5d0f3f5b32ede1e7e9af1010b860ec0f44d1d57d9638338652dd1ed"
+      "profile_record_sha256": "c3d85e01e5d0f3f5b32ede1e7e9af1010b860ec0f44d1d57d9638338652dd1ed",
+      "dispatch_head": "08b33a0661051974f10258fdd937a84d94741a0a",
+      "saved_at": "2026-12-15T09:09:32+00:00",
+      "original": {
+        "path": "production/portraits/originals/magdiel.png",
+        "sha256": "2e5053d64f72bd51cd4ba5658e20f928ca3a89e124a997ad45e7754c0f058f7c",
+        "bytes": 3470324
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/magdiel-1deda00f006d9bc5b70dd2415d4d0de5.json",
+        "sha256": "dfff851d67440a5366fd1b3102359ff856028355903f8a1fa150943c35fac0bc",
+        "bytes": 3065
+      }
     },
     "iram": {
       "id": "a16ca93f21030ddd160713b243627bea",
@@ -10919,7 +10937,7 @@
       "dispatch": "1ed65675ad9adadc39f24c1250743483",
       "worker": "foreground",
       "session": "b9cd8cac-c4a4-4ec6-b193-20aa76f8eb3a",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T09:08:07+00:00",
       "assigned_from": "15db98cb116a86ead98f679c00164533a23086f5",
       "execution_kind": "independent-portrait-batch",
@@ -10938,7 +10956,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "d16e402feb593a14340e6bcfc93bd7be59106a6e3226214368cc3904e6b1e6b2"
+      "profile_record_sha256": "d16e402feb593a14340e6bcfc93bd7be59106a6e3226214368cc3904e6b1e6b2",
+      "dispatch_head": "08b33a0661051974f10258fdd937a84d94741a0a",
+      "saved_at": "2026-12-15T09:09:32+00:00",
+      "original": {
+        "path": "production/portraits/originals/iram.png",
+        "sha256": "c2f06768c782f53869475005f671a0c4b7b7689a4e30517c68a767a207c3d0be",
+        "bytes": 3230031
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/iram-719562351674b56997714eb681e6833b.json",
+        "sha256": "db31105775db4115101649fe927ca8b89c1514323db976d2673aceebfa610a99",
+        "bytes": 3045
+      }
     },
     "man-at-shechem": {
       "id": "f4daa25f92b48f4936086a2f49e0f306",
@@ -10946,7 +10982,7 @@
       "dispatch": "e42d849001b31d16f61345c3f0ac737b",
       "worker": "foreground",
       "session": "7b347797-bd47-45e8-94f6-fb9b14b7feaa",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T09:08:07+00:00",
       "assigned_from": "15db98cb116a86ead98f679c00164533a23086f5",
       "execution_kind": "independent-portrait-batch",
@@ -10965,7 +11001,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "7eccafe178ac1f8a1600e0165bf9f0a1fa02e51a91bb26ae8f1f4d2d5416e55f"
+      "profile_record_sha256": "7eccafe178ac1f8a1600e0165bf9f0a1fa02e51a91bb26ae8f1f4d2d5416e55f",
+      "dispatch_head": "08b33a0661051974f10258fdd937a84d94741a0a",
+      "saved_at": "2026-12-15T09:09:32+00:00",
+      "original": {
+        "path": "production/portraits/originals/man-at-shechem.png",
+        "sha256": "85d42ad82b5ad9add09aaa5d8ef34164924ea365ea9a3c848469dd23c979c4b1",
+        "bytes": 3481811
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/man-at-shechem-dcc61cca110c42f83b9cb15803dd8252.json",
+        "sha256": "ebfd24375176e10006094b6a6b13496d0dd354fc2adb910b24dd6fcec765b3b9",
+        "bytes": 3152
+      }
     }
   },
   "retired_zero_call_assignments": {
