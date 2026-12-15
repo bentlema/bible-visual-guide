@@ -12512,7 +12512,7 @@
       "dispatch": "a791aef860b50b43ac1877b73e2d0869",
       "worker": "foreground",
       "session": "visual-a-jilfx6q7",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T13:14:25+00:00",
       "assigned_from": "dd0e15208713bd45ebde5b227bc76d1fb809fc43",
       "execution_kind": "independent-portrait-batch",
@@ -12531,7 +12531,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "305ad14eae69681ab3df4add397e86bab60609d6402eb604b73cdd7b4220a379"
+      "profile_record_sha256": "305ad14eae69681ab3df4add397e86bab60609d6402eb604b73cdd7b4220a379",
+      "dispatch_head": "1d960d333ad41559eff01dbc2a5cd4fc02bb2b58",
+      "saved_at": "2026-12-15T13:16:28+00:00",
+      "original": {
+        "path": "production/portraits/originals/gershon.png",
+        "sha256": "5c74736297e636f3dc0835fda7ca2a3aa6a364d23d8601410edb51b6a9e6264e",
+        "bytes": 3637293
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/gershon-5f5b4c6aaa9e6a5519099adbb8461c70.json",
+        "sha256": "55f809b0d2aa654de67a852f6d122c2f96b3d7fde5020aabc6f0b180d9dae89b",
+        "bytes": 3089
+      }
     },
     "kohath": {
       "id": "280b3dd33bc280a53f204532fed5b63e",
@@ -12539,7 +12557,7 @@
       "dispatch": "0d9806d49ec62d065515838a813b3cd8",
       "worker": "foreground",
       "session": "foreground-b-76874c31dad9fb105c10660c",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T13:14:25+00:00",
       "assigned_from": "dd0e15208713bd45ebde5b227bc76d1fb809fc43",
       "execution_kind": "independent-portrait-batch",
@@ -12558,7 +12576,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "e91c6ab30522f192f6557b04995414517b0902577d83b2edfd3d0d9e612d7a26"
+      "profile_record_sha256": "e91c6ab30522f192f6557b04995414517b0902577d83b2edfd3d0d9e612d7a26",
+      "dispatch_head": "1d960d333ad41559eff01dbc2a5cd4fc02bb2b58",
+      "saved_at": "2026-12-15T13:16:28+00:00",
+      "original": {
+        "path": "production/portraits/originals/kohath.png",
+        "sha256": "47646363c34553e5943d86a71ca7dacb894d84bf9e0ef1f23cc0641910078817",
+        "bytes": 3444211
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1199,
+        "height": 1312
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/kohath-ba1091b81c890a402a31f0c6baa9aee7.json",
+        "sha256": "6468f4adaa55755fcbe6338502789d5b411cc07b6010ac8990cd1276139f3d08",
+        "bytes": 3084
+      }
     },
     "merari": {
       "id": "afa2ad26c3560026038d4108088c05b7",
@@ -12566,7 +12602,7 @@
       "dispatch": "ec9c33627a41b92d91a50f785b3f996b",
       "worker": "foreground",
       "session": "foreground-c-c1842700a5c44ae483bbf00547b7fa38",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-15T13:14:25+00:00",
       "assigned_from": "dd0e15208713bd45ebde5b227bc76d1fb809fc43",
       "execution_kind": "independent-portrait-batch",
@@ -12585,7 +12621,25 @@
         "bytes": 455587,
         "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
       },
-      "profile_record_sha256": "367157eb2c5a89d0537e5a3d3467cab456f3160251276d3658ca9d1605761a76"
+      "profile_record_sha256": "367157eb2c5a89d0537e5a3d3467cab456f3160251276d3658ca9d1605761a76",
+      "dispatch_head": "1d960d333ad41559eff01dbc2a5cd4fc02bb2b58",
+      "saved_at": "2026-12-15T13:16:28+00:00",
+      "original": {
+        "path": "production/portraits/originals/merari.png",
+        "sha256": "a4b057b6faaf501086ad6f8782578fb1d54301225515984d59166f89dc590ecf",
+        "bytes": 3454235
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/merari-beddc05075965f6ffe7972a1b13578e3.json",
+        "sha256": "38ca0445a3144b905c1fd91dcd39cd124944c4e3b094db95da800369427d8cd9",
+        "bytes": 3121
+      }
     }
   },
   "retired_zero_call_assignments": {

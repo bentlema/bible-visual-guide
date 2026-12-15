@@ -1,0 +1,49 @@
+{
+  "person_id": "gershon",
+  "id": "16df901e418cc805a121e36796e76f7f",
+  "attempt": "5f5b4c6aaa9e6a5519099adbb8461c70",
+  "dispatch": "a791aef860b50b43ac1877b73e2d0869",
+  "worker": "foreground",
+  "session": "visual-a-jilfx6q7",
+  "state": "saved",
+  "authorized_at": "2026-12-15T13:14:25+00:00",
+  "assigned_from": "dd0e15208713bd45ebde5b227bc76d1fb809fc43",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-jamin-merari-1/admission.json",
+    "sha256": "6af34bd4624cafce652a6c9d635f782fd7b6503c5ad26c8875007033b148c809",
+    "bytes": 434
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/gershon-v1.txt",
+    "bytes": 1241,
+    "sha256": "1e227dec969d1bd3a89d3ce4c363b8431682f0070f4737db317348ba77dbe634"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "305ad14eae69681ab3df4add397e86bab60609d6402eb604b73cdd7b4220a379",
+  "dispatch_head": "1d960d333ad41559eff01dbc2a5cd4fc02bb2b58",
+  "saved_at": "2026-12-15T13:16:28+00:00",
+  "original": {
+    "path": "production/portraits/originals/gershon.png",
+    "sha256": "5c74736297e636f3dc0835fda7ca2a3aa6a364d23d8601410edb51b6a9e6264e",
+    "bytes": 3637293
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Gershon. Identity in Genesis 46:11: Son of Levi. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: high forehead, long straight jaw. Eyes: close-set umber eyes, soft broken brow arch. Nose: straight bridge, rounded tip. Hair: black close curls, high forehead. Complexion: medium brown with copper undertones. Build: compact torso, broad shoulders. Garment: smoke-blue woven wrap over a plain tunic. Suggested subtle family trait: a slight lift at the outer corner of each eye. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/1d960d333ad41559eff01dbc2a5cd4fc02bb2b58#dispatch-a791aef860b50b43ac1877b73e2d0869",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T13:15:03.337Z",
+  "returned_at": "2026-12-15T13:15:36.726Z"
+}
