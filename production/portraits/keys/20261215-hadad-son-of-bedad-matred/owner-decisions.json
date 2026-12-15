@@ -1,0 +1,347 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-15T05:18:48-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_ec6d87068a748191879279f124d2de5d",
+    "packet_message_id": "Sentinel_498a583323e48191aff9e8da63d85059",
+    "quote": "All approved.",
+    "review_checkpoint": "89414dc9d5f0dcf6651490fb48538f589bc9e6cd",
+    "initial_packet_message_id": "Sentinel_3c5e3a17c0908191a3bd3342b8e0847d"
+  },
+  "scope": "Eight v1 likenesses in the Hadad through Matred packet. Matred v1 awaits separate explicit confirmation.",
+  "source_commit": "f95eb7f9a2fa2aed9b719e9d2cbd81926532ce19",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/receipt.json",
+    "bytes": 9243,
+    "sha256": "0374f02429d70ef0941beefa39c2b46e83aafc59b988977af9d204405a2f6a17"
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/comparison-key.jpg",
+    "bytes": 5303506,
+    "sha256": "1f72bc9e8ed8cd2ce204aa01861378000044e6f85c03ebfe12637cb1abf29c75"
+  },
+  "verified_against": "dc7f6517efbc0824587ef926df17b3efb7fccd91",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hadad-son-of-bedad",
+      "name": "Hadad",
+      "reference": "Genesis 36:35",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "2cf9ecc4-5e4d-4216-ba57-c8462cf9d438",
+      "dispatch": "e9f24bf733cf1ec17810e8e3a0d502e3",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "b7aa5cbf0abb859c18f0f92b9ce6c9bca70b3461c7e99e78534c91ec4d2f0aa5",
+      "prompt": {
+        "path": "production/portraits/prompts/hadad-son-of-bedad-v1.txt",
+        "bytes": 1218,
+        "sha256": "d7b2d84a66ff7f1593e6e94e558bd4c09ec5951ca604483f25cb56373dc1ae9a"
+      },
+      "original": {
+        "path": "production/portraits/originals/hadad-son-of-bedad.png",
+        "sha256": "26e1b7e322eaa357d98d942bfbed0e29e84695a42bb9e286f47e9359c1e535e9",
+        "bytes": 3846759
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hadad-son-of-bedad-b02507ffad93df8355fbeb62b3538a14.json",
+        "sha256": "10b10da59b8f15042437b7fe81b3e6298a71c4dc2952fc97c3911bd0962e475c",
+        "bytes": 3072
+      },
+      "attempt": "b02507ffad93df8355fbeb62b3538a14",
+      "profile_pointer": "/people/hadad-son-of-bedad/profile_v1",
+      "assignment": "f0b165f5f9dbcecf86f20e5f3bd0ae8e",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/hadad-son-of-bedad-key.jpg",
+        "bytes": 708326,
+        "sha256": "9c31e83966d43dbe5ba0caa2179ae2891edc5f0e24cd2191414135b005ebcb6a"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "bedad",
+      "name": "Bedad",
+      "reference": "Genesis 36:35",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "slot2-3e7630a49675450bbbb387c7d7ae6074",
+      "dispatch": "1f80ca24f7a6f990fb52fbfd5f63f3e0",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "67bc59eda03e2d1aefb746132c10f492931742855b813b35d95b0fea1303ee40",
+      "prompt": {
+        "path": "production/portraits/prompts/bedad-v1.txt",
+        "bytes": 1220,
+        "sha256": "d8282483ca2564ac46e7c6f4d123a9be0ed0a1f3802a2262323444ff06d66dc8"
+      },
+      "original": {
+        "path": "production/portraits/originals/bedad.png",
+        "sha256": "20aa8bfb1d8d32fbf1ea97d2a2a1123f1322d00009a7ace87cb258191190a37e",
+        "bytes": 3555066
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/bedad-1a93cbd8f897914c70ce3df02547bee1.json",
+        "sha256": "474c55a53a0defe1bcef31abf29c528fabca26ea130cb7e2fbf20e230cf5544e",
+        "bytes": 3038
+      },
+      "attempt": "1a93cbd8f897914c70ce3df02547bee1",
+      "profile_pointer": "/people/bedad/profile_v1",
+      "assignment": "50ece11a7a9969f07d10b8fb666d0e14",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/bedad-key.jpg",
+        "bytes": 637269,
+        "sha256": "f45211257775b733256aea19d78936e78762b4729d48f320e8f48608716cb26c"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "samlah",
+      "name": "Samlah",
+      "reference": "Genesis 36:36",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "third-031a6f0b037c4bfd85b0a9db9d5ba83e",
+      "dispatch": "3fb5abffcacb3d70e70b617e064965a7",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "778dbd43cadd35dc26e0db83b3c9017ce930171f9770cea70ff1a16879e98d8d",
+      "prompt": {
+        "path": "production/portraits/prompts/samlah-v1.txt",
+        "bytes": 1236,
+        "sha256": "fe4341427f56a404a629773d53f0d8813bae32c0aa5b9f31380fbcc08ad0bb48"
+      },
+      "original": {
+        "path": "production/portraits/originals/samlah.png",
+        "sha256": "dae40f9ee2b6f1fe4b4a5def73ab1401aed815affc144781b0cb000b18800cb7",
+        "bytes": 3424418
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/samlah-6cb2911e34f73e5059c6ee71880d44e4.json",
+        "sha256": "f0a29d4dbee96ff942cb70b1854aa20df85fcd53deb135b31592a4a131bc5686",
+        "bytes": 3106
+      },
+      "attempt": "6cb2911e34f73e5059c6ee71880d44e4",
+      "profile_pointer": "/people/samlah/profile_v1",
+      "assignment": "6949151e512fa5732c41afe970b3eed2",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/samlah-key.jpg",
+        "bytes": 614605,
+        "sha256": "9bddb93ba5a0ecc2980c512148e700c9df574944e8fa7c77bada65a4188dce37"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "saul-of-rehoboth",
+      "name": "Saul",
+      "reference": "Genesis 36:37",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "2cf9ecc4-5e4d-4216-ba57-c8462cf9d438",
+      "dispatch": "f1922cee6c420128ecdd0c6fb28adff8",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "7dd3e89e7e4ecae61bbfe294e06cb21b3624a5ed72535d11c7269618cbf07fdd",
+      "prompt": {
+        "path": "production/portraits/prompts/saul-of-rehoboth-v1.txt",
+        "bytes": 1231,
+        "sha256": "ad1a4a3810de4bfcdedbb83d3abd8834d3f0a0ee057ab8928c5c593af26b5a87"
+      },
+      "original": {
+        "path": "production/portraits/originals/saul-of-rehoboth.png",
+        "sha256": "443facf099949b2d09e2f47ecb9f4f0104ebf56f95d64dff277b8c634b0fd5c4",
+        "bytes": 3386271
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/saul-of-rehoboth-29b2aee9728eaff4b808fc603456d437.json",
+        "sha256": "cd909f0e3a40c97db86782af97f96616e4b6bc0b83f3aab5a11ec6842ab36930",
+        "bytes": 3079
+      },
+      "attempt": "29b2aee9728eaff4b808fc603456d437",
+      "profile_pointer": "/people/saul-of-rehoboth/profile_v1",
+      "assignment": "127076d9143354c2f4a8a590a0fde357",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/saul-of-rehoboth-key.jpg",
+        "bytes": 611871,
+        "sha256": "291e75ca4790135f6851e7ce3b28b2502e15dfe57b30e9b5787c1f4f21f44299"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "baalhanan",
+      "name": "Baalhanan",
+      "reference": "Genesis 36:38",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "slot2-3e7630a49675450bbbb387c7d7ae6074",
+      "dispatch": "688d7c39f9845c864c0d24fb595082e2",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "98d2dc5fa53b42aaf6a6c2ed80420c8fdf6085e9ae823e2a8cc4dc5ddbc7cdea",
+      "prompt": {
+        "path": "production/portraits/prompts/baalhanan-v1.txt",
+        "bytes": 1217,
+        "sha256": "dcbebd7be89a5a5ea88606b39dd3e80029fbb60f531fb88ea7e2caf4e52d783e"
+      },
+      "original": {
+        "path": "production/portraits/originals/baalhanan.png",
+        "sha256": "89ce2ad7d903b5010ce67d586a7fd379fad25680a9056ca7ecfa2d2a589921a1",
+        "bytes": 3550918
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/baalhanan-c5f8a59e2ee7d5b19fecc437358ad9d2.json",
+        "sha256": "ac84e4167fe1268c61805e06cee8b9a4d3ffeb17d75b68109532f788a008f25e",
+        "bytes": 3047
+      },
+      "attempt": "c5f8a59e2ee7d5b19fecc437358ad9d2",
+      "profile_pointer": "/people/baalhanan/profile_v1",
+      "assignment": "1902fe6e20ebf5c953314834ad4b31a6",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/baalhanan-key.jpg",
+        "bytes": 669348,
+        "sha256": "6221c2f70256eea29b4df6810a1454cb8649cb2781940a012f870d674c455617"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "achbor-father-of-baalhanan",
+      "name": "Achbor",
+      "reference": "Genesis 36:38",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "third-031a6f0b037c4bfd85b0a9db9d5ba83e",
+      "dispatch": "0d8c0f5f01d9ea735f409db00b4ec5f3",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "1d2c4c0c759781ed8e0dfff97d29027db328e9bff40ea22beb202c1b167f0593",
+      "prompt": {
+        "path": "production/portraits/prompts/achbor-father-of-baalhanan-v1.txt",
+        "bytes": 1223,
+        "sha256": "2a8ef630d15ed67641907fa8af49fd88103bfd36a3ef2ea62a578261b9fbc35c"
+      },
+      "original": {
+        "path": "production/portraits/originals/achbor-father-of-baalhanan.png",
+        "sha256": "44ab3977c20842adc78f5cd4449fc5627003c7015971a5b3464165cdbc4a1242",
+        "bytes": 3540372
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/achbor-father-of-baalhanan-4e6c31acb4a39454f0cec5eee92dea93.json",
+        "sha256": "7ddf3df6718a761653c7b44191d88d41bcf2133701335a97d53b338b08459688",
+        "bytes": 3153
+      },
+      "attempt": "4e6c31acb4a39454f0cec5eee92dea93",
+      "profile_pointer": "/people/achbor-father-of-baalhanan/profile_v1",
+      "assignment": "205d74ee8181c50dbf947e859a5de555",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/achbor-father-of-baalhanan-key.jpg",
+        "bytes": 639796,
+        "sha256": "f1bd871a58ff4eb105b86a370e3ba45731871e8d2cbc40bf21e18ac48bbd2ecf"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hadar-king-of-edom",
+      "name": "Hadar",
+      "reference": "Genesis 36:39",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "2cf9ecc4-5e4d-4216-ba57-c8462cf9d438",
+      "dispatch": "96983b06f594c61c9410b8323596b268",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "ea349ea978fc5ead437ede1e357f49600c7445b72d6c5b1abb7487bbd5f1bf94",
+      "prompt": {
+        "path": "production/portraits/prompts/hadar-king-of-edom-v1.txt",
+        "bytes": 1232,
+        "sha256": "7cfe2b0092ee30b4382a7caff159420f47032ca9bfafd40abae30e9e930e98a1"
+      },
+      "original": {
+        "path": "production/portraits/originals/hadar-king-of-edom.png",
+        "sha256": "3bac499846ab0632a6e0e58b26834f653bd67ee9f9e5b45086faefa579dcc648",
+        "bytes": 3514825
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hadar-king-of-edom-e296bddc4511bdd2105ae55f39173281.json",
+        "sha256": "2e196b5647ab0efaa71c0fc0248cff03bcf7444b838eba6d3566cddf6498caba",
+        "bytes": 3086
+      },
+      "attempt": "e296bddc4511bdd2105ae55f39173281",
+      "profile_pointer": "/people/hadar-king-of-edom/profile_v1",
+      "assignment": "fd86b1756d053d25b243b22bf8a7cfd0",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/hadar-king-of-edom-key.jpg",
+        "bytes": 633245,
+        "sha256": "9a5a09d3175f3dc0df5e912d76bad3be4d188e1c8a66b4a9d20da3592f433739"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "mehetabel",
+      "name": "Mehetabel",
+      "reference": "Genesis 36:39",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "slot2-3e7630a49675450bbbb387c7d7ae6074",
+      "dispatch": "24e9485dcd07cb8aee77d7c6ac12948e",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "a563b3a9923c079494d214603e4eef0ffe37e7958f848826f7aa9af2bd918699",
+      "prompt": {
+        "path": "production/portraits/prompts/mehetabel-v1.txt",
+        "bytes": 1316,
+        "sha256": "cd2b9ab200ad00cdf04360a25168b13c2fa38b0342dfb26af40764f9a276c17a"
+      },
+      "original": {
+        "path": "production/portraits/originals/mehetabel.png",
+        "sha256": "5b466e490564aa3734e31c733298fb6ae85a4cf68f0316d751658b78b377469b",
+        "bytes": 3636092
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/mehetabel-a3a3a4f4d0708aa056aff6884052097e.json",
+        "sha256": "505d8f683931900fb9804b21a631e7dbdbe8bc477ed5a64c188107c7924eeb10",
+        "bytes": 3146
+      },
+      "attempt": "a3a3a4f4d0708aa056aff6884052097e",
+      "profile_pointer": "/people/mehetabel/profile_v1",
+      "assignment": "14032b1867ff2ea1727c7f9e4511766e",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/mehetabel-key.jpg",
+        "bytes": 660921,
+        "sha256": "6ca9b0e4e85b4253f7c5ceb13e53bcd9e354688702467816e81df7b65054ab5a"
+      }
+    }
+  ]
+}
