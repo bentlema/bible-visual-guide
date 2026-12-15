@@ -1,0 +1,66 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-15T07:02:08-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_ff7dd441fb248191bddb5d083273ca66",
+    "packet_message_id": "Sentinel_aeeb4ea906dc8191890326f0fcf8f638",
+    "quote": "Hold Matred v1",
+    "review_checkpoint": "89414dc9d5f0dcf6651490fb48538f589bc9e6cd"
+  },
+  "scope": "Matred v1 only. Hold for dependent artwork. No replacement authorized.",
+  "source_commit": "f95eb7f9a2fa2aed9b719e9d2cbd81926532ce19",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/receipt.json",
+    "sha256": "0374f02429d70ef0941beefa39c2b46e83aafc59b988977af9d204405a2f6a17",
+    "bytes": 9243
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/comparison-key.jpg",
+    "sha256": "1f72bc9e8ed8cd2ce204aa01861378000044e6f85c03ebfe12637cb1abf29c75",
+    "bytes": 5303506
+  },
+  "verified_against": "87b2b8b0f405866671d7988ef2995e7bf16df72b",
+  "decisions": [
+    {
+      "decision": "owner_held_likeness",
+      "profile_version": 1,
+      "person_id": "matred",
+      "name": "Matred",
+      "reference": "Genesis 36:39",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "third-031a6f0b037c4bfd85b0a9db9d5ba83e",
+      "dispatch": "18eebf0b76e8e981ddecd8f6f9e0b522",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/matred/profile_v1",
+      "profile_record_sha256": "997b027bc2fd654755f57144e5801c458969ddf4a0a382b191a593847dad6114",
+      "prompt": {
+        "path": "production/portraits/prompts/matred-v1.txt",
+        "bytes": 1247,
+        "sha256": "763abbf64544a95d7856cca8c484979312ca741b4211eea13144fcd5151fa288"
+      },
+      "original": {
+        "path": "production/portraits/originals/matred.png",
+        "sha256": "a0976728db82ce349bf86c3a63324a75cb9513fdebeff84dea9021d9ce053237",
+        "bytes": 3373977
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/matred-79c3142e74cfd0a0db0530d0426e190e.json",
+        "sha256": "254f9dec9e36c23da113f6b43d76d0f615a53a8b8021e36d0e60677b2bc5c3f3",
+        "bytes": 3117
+      },
+      "attempt": "79c3142e74cfd0a0db0530d0426e190e",
+      "assignment": "dfaddeff720394a54c93b5cc209ffcff",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hadad-son-of-bedad-matred/matred-key.jpg",
+        "sha256": "54c74dd7ea6c3ce287a1658ebd227dbaf7993e8b4a8e8725d9a7a20bb83f2897",
+        "bytes": 598164
+      }
+    }
+  ]
+}

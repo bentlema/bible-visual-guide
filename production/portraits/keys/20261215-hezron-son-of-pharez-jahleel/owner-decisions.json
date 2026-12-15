@@ -1,0 +1,386 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-15T07:35:10-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_a03fc1a4aefc8191bcddc9ec07d8c37c",
+    "packet_message_id": "Sentinel_bd0994f90d4881919ba694493062ed8d",
+    "quote": "Approve both batches",
+    "review_checkpoint": "87b2b8b0f405866671d7988ef2995e7bf16df72b"
+  },
+  "scope": "Nine displayed v1 originals in this packet covered by the two-packet decision.",
+  "source_commit": "c84b7c0af68c9cfb6d5fecfe6ab63866e1b4ce19",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/receipt.json",
+    "sha256": "294c8ee87ef54bb66561a7b7a800e8c0c280c2161df60f8f7302355d8ac5f6b1",
+    "bytes": 9192
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/comparison-key.jpg",
+    "sha256": "487382b92de0e7d4cfa6ed13c43316c9aeb474ebb9dc33a2c19b197ba04ce345",
+    "bytes": 5025970
+  },
+  "verified_against": "87b2b8b0f405866671d7988ef2995e7bf16df72b",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hezron-son-of-pharez",
+      "name": "Hezron",
+      "reference": "Genesis 46:12",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "hezron-one-I9AJdAb8",
+      "dispatch": "a82c4922e4e8f5466d9bb3f94d27128e",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/hezron-son-of-pharez/profile_v1",
+      "profile_record_sha256": "41223cb8d27a0e4459f5b8e8503d672a8a3b3038ed347b213d79be52bb455dc5",
+      "prompt": {
+        "path": "production/portraits/prompts/hezron-son-of-pharez-v1.txt",
+        "bytes": 1238,
+        "sha256": "463af2a606f26dae894586c5c3bf87180814438383d3a304eab0a7004675212c"
+      },
+      "original": {
+        "path": "production/portraits/originals/hezron-son-of-pharez.png",
+        "sha256": "2c85229a8a158ab3511e3d3f225e5cb1d32dea1cdb24fe7b7df67c0f0870de32",
+        "bytes": 3437115
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hezron-son-of-pharez-374e35112f5a00dea13700b21452abf0.json",
+        "sha256": "09f093dbf4a149a273fbdae659a10bda3914f2982d96c6899a93956a2a715aaa",
+        "bytes": 3131
+      },
+      "attempt": "374e35112f5a00dea13700b21452abf0",
+      "assignment": "cdd0260024b3855ce629583af5787547",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/hezron-son-of-pharez-key.jpg",
+        "sha256": "e584817279db0c1bd1d9d0666d0a25d2b29f1ae233d2a0977180d97269df1888",
+        "bytes": 607547
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hamul",
+      "name": "Hamul",
+      "reference": "Genesis 46:12",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "portrait-two-ctrwj5sg",
+      "dispatch": "b81c23edfd1685f665d17e8d8992bfb4",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/hamul/profile_v1",
+      "profile_record_sha256": "cf1c03b371b6ef2ddf0db850d9309cb48154a51749edae93cbec110e21ab9f43",
+      "prompt": {
+        "path": "production/portraits/prompts/hamul-v1.txt",
+        "bytes": 1242,
+        "sha256": "a23b8cf3da0a35f659daceed9d8feb1b1d913abdb6e8cf015edf6be70c453514"
+      },
+      "original": {
+        "path": "production/portraits/originals/hamul.png",
+        "sha256": "c147399ba68c08162db2a3dc977474537a9f8d4bc1e14f665598db54024466a9",
+        "bytes": 3476348
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hamul-7bf8463454b55b7a219f73d08e290e9a.json",
+        "sha256": "60bd77771b58a3e0cdd616d8df27a8f51f1593ddf3571fb64942f8ae64d59117",
+        "bytes": 3104
+      },
+      "attempt": "7bf8463454b55b7a219f73d08e290e9a",
+      "assignment": "2e3abcc7b34a30456b808f0ccde9e4fa",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/hamul-key.jpg",
+        "sha256": "b4645d07be6f6a2837a20b447f348c2135118505d4fa4aac95e4167871c92960",
+        "bytes": 619841
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "tola",
+      "name": "Tola",
+      "reference": "Genesis 46:13",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "vb-three-uiI5EPTy",
+      "dispatch": "668103615bf9181e03a640b95c33ed07",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/tola/profile_v1",
+      "profile_record_sha256": "8c7d7fccd267d76910ce4f50bbe980ed73c599aa9f6be962381f4d953dbfda36",
+      "prompt": {
+        "path": "production/portraits/prompts/tola-v1.txt",
+        "bytes": 1199,
+        "sha256": "52be65d75fad9cdc0cde3c9f37b94366d220b1373c33d9d2566a8072f126b858"
+      },
+      "original": {
+        "path": "production/portraits/originals/tola.png",
+        "sha256": "383c2e46015da4882e44f233af926e61bf3112feec65e793df4ea6cf198cf94b",
+        "bytes": 3349146
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/tola-28747633f08105ea42e6296c138a1a96.json",
+        "sha256": "897d7ea8e6c952c98c8a69b1e5546afeae4086a8055fb4f8961d760fc513e0f4",
+        "bytes": 3050
+      },
+      "attempt": "28747633f08105ea42e6296c138a1a96",
+      "assignment": "70beaa2bd0c93c1f05e5b33fa755fcea",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/tola-key.jpg",
+        "sha256": "a7a5e1b3f912657d530b921e12aafefa123feab46d957ca7225b584746e2adee",
+        "bytes": 583657
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "phuvah",
+      "name": "Phuvah",
+      "reference": "Genesis 46:13",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "hezron-one-I9AJdAb8",
+      "dispatch": "5ce5634572b626947372a6706609dd6c",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/phuvah/profile_v1",
+      "profile_record_sha256": "019fa61df6501faeae10d0e57f52809dc4b51ac9c1502b8cf7ac598ab8808476",
+      "prompt": {
+        "path": "production/portraits/prompts/phuvah-v1.txt",
+        "bytes": 1203,
+        "sha256": "e3a64836f499be5357fb77fc7c83fe847802a373e1a30c92f78e526fd84e3862"
+      },
+      "original": {
+        "path": "production/portraits/originals/phuvah.png",
+        "sha256": "777cfd9186f260d22fe179d217767e5258383e9ce7a648726bf049f24006e85d",
+        "bytes": 3584837
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/phuvah-54b7e47d1a07d57b9b714d52194b364e.json",
+        "sha256": "6b1c4633ecbac594f11fba49adb556aa252baa46b062604cc5bf164931ef4027",
+        "bytes": 3054
+      },
+      "attempt": "54b7e47d1a07d57b9b714d52194b364e",
+      "assignment": "dc03e9ec3e378a354227a2483d5c088e",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/phuvah-key.jpg",
+        "sha256": "b042ab88330537fea0c5dea6a3674536b2150e064650a90368c1d410e511dc14",
+        "bytes": 624018
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "job-son-of-issachar",
+      "name": "Job",
+      "reference": "Genesis 46:13",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "portrait-two-ctrwj5sg",
+      "dispatch": "481df368c8507b58e8cd01d02ab156dc",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/job-son-of-issachar/profile_v1",
+      "profile_record_sha256": "d95699f36ab5f91665b6b0682b656a3e1ce1258b6340f1fd89b85f427a69d1e9",
+      "prompt": {
+        "path": "production/portraits/prompts/job-son-of-issachar-v1.txt",
+        "bytes": 1326,
+        "sha256": "c21f7b13f39baa4cca0775374d315e9588270206f489947944201a6f2b4e4d17"
+      },
+      "original": {
+        "path": "production/portraits/originals/job-son-of-issachar.png",
+        "sha256": "cdb171a131b2b0a57076e5dca9d5ab25aa941bb3a1b42e1800a10ab650bfae71",
+        "bytes": 3354029
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/job-son-of-issachar-348de5811a4522b75ed9e13a759c570d.json",
+        "sha256": "309304831bc36506520d39f03367af7bef392258c212db31dc3ef9641569b317",
+        "bytes": 3230
+      },
+      "attempt": "348de5811a4522b75ed9e13a759c570d",
+      "assignment": "6931d1fa42992fa2bca7e4333411df8e",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/job-son-of-issachar-key.jpg",
+        "sha256": "54cf269a1a54b683045819ea19d2745393140c42c9d0bfa9ae87331b49537d26",
+        "bytes": 588026
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "shimron",
+      "name": "Shimron",
+      "reference": "Genesis 46:13",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "vb-three-uiI5EPTy",
+      "dispatch": "45054343843b67d9928033232d5cbe6c",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/shimron/profile_v1",
+      "profile_record_sha256": "012e83a3d2f8bdd9e5e4be918d4ad1ef04b818322188c13d5a677884ad107cf4",
+      "prompt": {
+        "path": "production/portraits/prompts/shimron-v1.txt",
+        "bytes": 1235,
+        "sha256": "ac8cd15e089d3c7b7d5f5b95653018642759749bb3b30a423c2de3d947a9881f"
+      },
+      "original": {
+        "path": "production/portraits/originals/shimron.png",
+        "sha256": "c417aae4c873877cfca852e157f29efc8e86a0ea2c4120c7950ec02efb28479e",
+        "bytes": 3494799
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/shimron-758b9725eac3b945d1ba259e1c7b20f8.json",
+        "sha256": "550b2111d3725c30f5e81cc5a9e78925578ca11bbc68d5d407256a9f9406358d",
+        "bytes": 3095
+      },
+      "attempt": "758b9725eac3b945d1ba259e1c7b20f8",
+      "assignment": "d0da4b70859f742dfae7f0f23ef83a5e",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/shimron-key.jpg",
+        "sha256": "bb8f79a0c34902927a9c39c68e1d4d4fd3b5235e0bb947c9f2f2349806c3e87a",
+        "bytes": 612663
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "sered",
+      "name": "Sered",
+      "reference": "Genesis 46:14",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "hezron-one-I9AJdAb8",
+      "dispatch": "26cccb98042c75de2075ad8e4a9e2bff",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/sered/profile_v1",
+      "profile_record_sha256": "c31a977645b8b1a607ea004b83040d19151fe6edd045f69dca0bc4fdac39c925",
+      "prompt": {
+        "path": "production/portraits/prompts/sered-v1.txt",
+        "bytes": 1234,
+        "sha256": "d280ecdca1769956ae8c27a2b614873d83b26c2cc03102777ec02a6154984d1c"
+      },
+      "original": {
+        "path": "production/portraits/originals/sered.png",
+        "sha256": "755dffc234d16dee92cbcf2454edb806e680a705d0fa3e06800e591860f0c2e8",
+        "bytes": 3465890
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/sered-06d5d39dccb87a51b68bcabf880b6757.json",
+        "sha256": "c3110adaa20e2bdc5b57fad1f3ef556fe44b82983aba32b5e54e51e4c6252b37",
+        "bytes": 3082
+      },
+      "attempt": "06d5d39dccb87a51b68bcabf880b6757",
+      "assignment": "3e03c2dda0ce47329fddbbc62a7a12f9",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/sered-key.jpg",
+        "sha256": "251e2e990bfcb64e8a8a61a5fa9f8f4587d30d9a3482f38ddde1b3c1129330d2",
+        "bytes": 615145
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "elon-son-of-zebulun",
+      "name": "Elon",
+      "reference": "Genesis 46:14",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "portrait-two-ctrwj5sg",
+      "dispatch": "754b177f32795db4f7b11f73d33eeb86",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/elon-son-of-zebulun/profile_v1",
+      "profile_record_sha256": "719d13e3517c220e172d7c991da00e6b5af90ff5750102173c7afb7d978c9302",
+      "prompt": {
+        "path": "production/portraits/prompts/elon-son-of-zebulun-v1.txt",
+        "bytes": 1206,
+        "sha256": "109842f2f30420baf4de09fca5eed14f80c98e5b8fa2cd8b7b1b7cc46127bb1d"
+      },
+      "original": {
+        "path": "production/portraits/originals/elon-son-of-zebulun.png",
+        "sha256": "fabb71ae5673a845e3e777cb66b05e27a4461bf17c57227404742011e4569901",
+        "bytes": 3466118
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/elon-son-of-zebulun-b321e924caa0ee31054dd48fe0b2b59e.json",
+        "sha256": "a6a5aed6e9946a0e7d5585ba8e2f12bd4df1aac9e2d890124671eb2200f5af1e",
+        "bytes": 3110
+      },
+      "attempt": "b321e924caa0ee31054dd48fe0b2b59e",
+      "assignment": "9182a7441c6a47d380045ea903c6845a",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/elon-son-of-zebulun-key.jpg",
+        "sha256": "cc1102eaef9e676d69e6dcc2686db3d3e899b8962850d88a8d1219b631b7f77d",
+        "bytes": 636776
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "jahleel",
+      "name": "Jahleel",
+      "reference": "Genesis 46:14",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "vb-three-uiI5EPTy",
+      "dispatch": "9c6f1d776817e8c26b2b05390eb22928",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/jahleel/profile_v1",
+      "profile_record_sha256": "7634fa3bc72974a26a2d399326ea61ff6b070873d43aec943da3bfc47d405f1b",
+      "prompt": {
+        "path": "production/portraits/prompts/jahleel-v1.txt",
+        "bytes": 1364,
+        "sha256": "abde5093748672881a41f1ea90b15cfa43d6028cf8b1b974ce91ec78f54be551"
+      },
+      "original": {
+        "path": "production/portraits/originals/jahleel.png",
+        "sha256": "382273d3866b2bd6fecc09f5262ebbb8b7f24b0a3263a32762a36e06f8df5c8a",
+        "bytes": 3515374
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jahleel-6aaab3dd97fb8374b6827bd3784453a3.json",
+        "sha256": "150552ac7950493d37fb7d4fcc066c0d566d13cc689ed7c27328eeff3e047cd4",
+        "bytes": 3224
+      },
+      "attempt": "6aaab3dd97fb8374b6827bd3784453a3",
+      "assignment": "9813953756299c6c64c5855f56a96537",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-hezron-son-of-pharez-jahleel/jahleel-key.jpg",
+        "sha256": "3d7adeea564ea62537552e47284a82e426d29c4614123f28f895412811db7f2c",
+        "bytes": 625018
+      }
+    }
+  ]
+}
