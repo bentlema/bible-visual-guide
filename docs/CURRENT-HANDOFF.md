@@ -6,22 +6,21 @@
 
 ## Current foreground production
 
-Three directly addressed workers saved 9 of 9 dispatched first portraits. All three rounds completed without an interrupted dispatch or repeated call. Each original has a verified recovery ref. The new [individual keys and full-resolution comparison](../production/portraits/keys/20261215-isui-gera/README.md) and [Ziphion–Ishuah](../production/portraits/keys/20261215-ziphion-ishuah/README.md) were approved at 09:27 MST (18 portraits). [Exact originals, receipts and recovery refs](../production/portraits/keys/20261215-isui-gera/receipt.json).
+Three directly addressed workers saved all 9 dispatched originals across 3 rounds. Each exact original was checkpointed on its own recovery ref. No call was interrupted or repeated. Mark has 9 new v1 likenesses awaiting review. [Full-resolution comparison and individual keys](../production/portraits/keys/20261215-naaman-guni/README.md) · [Original hashes, receipt hashes and recovery refs](../production/portraits/keys/20261215-naaman-guni/receipt.json).
 
-| People | Published charge | Published originals and receipts |
+| People | Charge | Originals and receipts |
 | --- | --- | --- |
-| isui, beriah, serah | [fcbfb802](https://github.com/bentlema/bible-visual-guide/commit/fcbfb80233a676fd5b20bcaf2cb448849aec754e) | [3a03cb47](https://github.com/bentlema/bible-visual-guide/commit/3a03cb47fbc5d60e9476c7c8fdc8d5d90445308d) |
-| heber-son-of-beriah, malchiel, belah | [e55279e1](https://github.com/bentlema/bible-visual-guide/commit/e55279e19c9cd9c07d10aed3a912a7cd7ff7e21b) | [60f23e68](https://github.com/bentlema/bible-visual-guide/commit/60f23e68f0ba6299e09e15d38851205a063e68e6) |
-| becher, ashbel, gera | [54dee187](https://github.com/bentlema/bible-visual-guide/commit/54dee1878e4002bb0a93b9db081d4d727439444b) | [29db982f](https://github.com/bentlema/bible-visual-guide/commit/29db982f063521bf5b0532fe7bd15a2844197b63) |
+| naaman, ehi, rosh | [c60e04ee](https://github.com/bentlema/bible-visual-guide/commit/c60e04ee1a5f5e42ba56caa8dc4c5c1d9e152881) | [39d75f46](https://github.com/bentlema/bible-visual-guide/commit/39d75f46e4929946aea17825e3727e718c8bba84) |
+| muppim, huppim, ard | [a5a63142](https://github.com/bentlema/bible-visual-guide/commit/a5a63142392b8e8b27c19063d969f5cca9681176) | [357f90cc](https://github.com/bentlema/bible-visual-guide/commit/357f90cc77614765eff3e72fe37a914c293cf5cb) |
+| hushim, jahzeel, guni | [caa91a9b](https://github.com/bentlema/bible-visual-guide/commit/caa91a9ba160888cee1f3516d87ca1d8d45ab02c) | [f03be2a8](https://github.com/bentlema/bible-visual-guide/commit/f03be2a80bf02c76c12b3694c67ba126590e7ea4) |
 
-At 09:12 MST on December 15, the full-checkout throughput script verified **217 distinct people in the last 24 hours**, 117 above 100 and 83 below 300. It verified 12 originals in one hour, 54 in six hours and 81 since Boise midnight. Source main [at verification](https://github.com/bentlema/bible-visual-guide/commit/29db982f063521bf5b0532fe7bd15a2844197b63). Numerical provider capacity is unknown.
+At December 15 at 10:15 MST, the verified ledger counted 9 originals in one hour, 54 in six hours, 90 since Boise midnight, and 221 in 24 hours. The 24-hour distinct count was 221, 121 above 100 and 79 below 300.
 
-The latest completed occurrence `544f0a36-6ca4-8324-b916-289292d25f39` matched its result and nine receipts at [30e9743](https://github.com/bentlema/bible-visual-guide/commit/30e97431521edf1d8910a79a080385a2d9ecaa75). Occurrence `50247cef-d634-832f-8a81-bc9f4d932b41` was in progress at inspection. [Fresh admissions](https://github.com/bentlema/bible-visual-guide/commit/6fde9310005971ce53e88ae4aa13e0e5680a40bf). The 18 morning approvals and separate Matred hold matched live records. Hourly Coordinator enabled. Prior incidents are recorded below.
+The previous completed occurrence `50247cef-d634-832f-8a81-bc9f4d932b41` matched its result and the nine Isui–Gera receipts at [b64e3bff](https://github.com/bentlema/bible-visual-guide/commit/b64e3bff06705d64034a0973ded700d2b5c0fc02). Occurrence `d9fbbe6b-6bdc-8326-8d9c-f955cc620693` was in progress at inspection. [678c7ce6](https://github.com/bentlema/bible-visual-guide/commit/678c7ce6f9737bc63a2cc67c8c9414512b06b23b) records the 18 owner approvals and reviewed admissions. All charge and save pushes passed validation.
 
-Isui has tight curls, a narrow face and a tapered beard. Beriah shares his dark hair and beard, with broader cheekbones, fuller lips and looser waves. Serah has side-parted hair beneath a rust-red head covering. The three originals matched their reported SHA-256 fingerprints.
-Heber son of Beriah and Malchiel share swept hair and short beards. Heber has longer hair at the nape and a broader jaw. Malchiel has a stronger brow and narrower chin. Belah has close curls, a broad nose and a rounded beard. All three original fingerprints matched.
-Becher has a clean-shaven face, narrow chin and dark curls. Ashbel has thicker curls and a full rounded beard. Gera has swept, straighter hair, a longer face and a thin mustache. All three original fingerprints matched.
+The three calls overlapped in 1 of 3 rounds. Native calls took 17–25 seconds, averaging 20.4 seconds.
 
+Independent visual review found Naaman and Rosh the closest pair. Both wear blue and have dark wavy hair. Naaman has shorter, tighter waves and hazel eyes. Rosh has a longer jaw and more hooded eyes. All nine await Mark’s likeness decision.
 
 ## Earlier worker trials
 
@@ -34,7 +33,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-The next eligible first candidates are **naaman, ehi, rosh, muppim, huppim, ard, hushim, jahzeel, guni**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+The next eligible first candidates are **jezer, shillem, machir, pharaoh-oppression, shiphrah, puah, amram, jochebed, moses**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
