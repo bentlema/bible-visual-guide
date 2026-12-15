@@ -11830,6 +11830,87 @@
         "sha256": "dbeec95eabf53f1375cc1013c6a1810a7330c49e73f68ae2f230e6ef79a3263c",
         "bytes": 3124
       }
+    },
+    "potipherah": {
+      "id": "443543db2089c54035170603e15cfaaa",
+      "attempt": "03f50b74eb583216e00bda2ec5fc3c15",
+      "dispatch": "2b8c40a34bdebe18410b40c3ed919d2e",
+      "worker": "foreground",
+      "session": "5a20aecb-07c9-42f9-ba16-4a1049930e0a",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T12:04:23+00:00",
+      "assigned_from": "4824cfab1cd20b88d3dec6d9fa41b869c02bcb4f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-1/admission.json",
+        "sha256": "d25cdad9b55f436e023bea5541f82d236110ad6145684f54048b5aa6d772378d",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/potipherah-v1.txt",
+        "bytes": 1284,
+        "sha256": "bbd552093d9ba4530e231e5a06557b8b48ffbd0edd4628b7d3a9e9d0a3f7f8cc"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "238e602bf627a5d2b37f7916f1f614159ee0b8a4c7f1824706a93636b77d3480"
+    },
+    "manasseh": {
+      "id": "954bb7740fbc7217653070642c962471",
+      "attempt": "9cc42e10d7185607f2a3b2241353874d",
+      "dispatch": "6ef33f435e302a799cc253609ce12023",
+      "worker": "foreground",
+      "session": "3c241b73-3db3-4600-a660-0450256050de",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T12:04:23+00:00",
+      "assigned_from": "4824cfab1cd20b88d3dec6d9fa41b869c02bcb4f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-2/admission.json",
+        "sha256": "a88d04edaac291cb8d5d488b48ffb4d70d4b1e00776bbbbfe36cdf58d4f26b67",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/manasseh-v1.txt",
+        "bytes": 1271,
+        "sha256": "d3d860fb90540ba4f221d84e6bc0bc93a8500106733c85f15586844d3bbd4f3b"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "8e46859da6b526307fd3ffa3913f18f69040be6eaf5fa47e9f01619803198c48"
+    },
+    "ephraim": {
+      "id": "4a7253fa4ada8131ac8146bd12fdc085",
+      "attempt": "4be68bfcb612cf609d6335bc248890c6",
+      "dispatch": "b6bc5249b9a5b8be02504afc8201e985",
+      "worker": "foreground",
+      "session": "74e19d60-538c-4174-b07c-c3964b748a80",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T12:04:23+00:00",
+      "assigned_from": "4824cfab1cd20b88d3dec6d9fa41b869c02bcb4f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-potipherah-jemuel-3/admission.json",
+        "sha256": "f6a238d56891e5350b4cbea7937e4cabd33f12ac490be32ef4e2c9c728140058",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/ephraim-v1.txt",
+        "bytes": 1266,
+        "sha256": "f57967998269d69b806ffc9559da0fe446fd0de760887a34d850d7f8d94af0fa"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "f65f5d802889bcf7ffe01ac616dd715e6b8657295946927ceea7e4985fd8863d"
     }
   },
   "retired_zero_call_assignments": {
