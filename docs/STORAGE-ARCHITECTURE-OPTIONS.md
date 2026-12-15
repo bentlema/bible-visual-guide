@@ -43,6 +43,8 @@ Update CI, build-gallery, reviewers, verification, packaging and recovery to dis
 
 ## Option B — Amazon S3 (managed object storage)
 
+**December 15, 2026 · Research only.** The [S3 worker pilot](S3-WORKER-PILOT.md) covers native Codex Cloud OIDC, the open question of scheduled worker access, and a test using an existing portrait. Ordinary Git remains the production path.
+
 Use a dedicated private bucket, content-addressed immutable keys such as originals/sha256/<prefix>/<sha256>.png, with scene ID mapped to key in a Git manifest. S3 Standard is a sensible active-review starting class; consider lifecycle tiers only after measuring access frequency, retrieval and minimum-duration charges. Enable encryption, least privilege, block public access, budget alerts and versioning as appropriate. Consider Object Lock/retention only after reviewing recovery and deletion implications. Use conditional creation (If-None-Match: *) to prevent overwrite, compare explicit SHA-256 and size, and read back exact bytes. Do not treat an S3 ETag as an original's SHA-256. Use short-lived scoped credentials (e.g. GitHub Actions OIDC for a deliberately designed trusted uploader, or presigned URLs with tight scope/expiry); verify actual background worker authentication and secure transfer of the exact native generator output. Never put access keys in prompts, task assignments, receipts or repo history. A separate trusted uploader is only viable if workers can transfer exact original bytes securely to it before losing their scratch state. Costs vary by region, class, stored GB-month, PUT/GET requests, egress, retrieval, replication and backups. Price at the selected region after measuring usage; no bucket or credentials provisioned.
 
 ## Option C — Cloudflare R2
