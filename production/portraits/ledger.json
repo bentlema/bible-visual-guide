@@ -15130,6 +15130,87 @@
         "sha256": "b0f057037f8b1afb58ec5c49d84f957eafc71f23eb9718b12d9a9ab62f82c9e9",
         "bytes": 3111
       }
+    },
+    "jethro": {
+      "id": "98291f282c3a75391389e0b7c25567ab",
+      "attempt": "e5e44f85c17a5461b70980fb1d253c37",
+      "dispatch": "82d604974712e86d9cfd9134f6074ca4",
+      "worker": "foreground",
+      "session": "worker-one-d75b057898699ce0",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T21:09:16+00:00",
+      "assigned_from": "7a4faf3ce7ce0faf78cc2d8bca986d9cbcd87d27",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-egyptian-who-smote-hebrew-727fd3f4/admission.json",
+        "sha256": "1e6a002956072e9b61dd5d1e435c870f76c38b65a893bf1f32843f1ab9b065dd",
+        "bytes": 474
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/jethro-v1.txt",
+        "bytes": 1293,
+        "sha256": "0ca0fedd4cf483497d7a0cc63a66c965bba1c8fe76b048604aa691d77bc84aa1"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "78b5990ae349debb25c045730e2505d5aafe053f416b29be1c1bfff854aed3c6"
+    },
+    "zipporah": {
+      "id": "8be305e74783419f6354f6e0d3b75e62",
+      "attempt": "c370d970cd707c34831b80fc73286d49",
+      "dispatch": "17e3134b0b5293a63c4c88d4838bad8a",
+      "worker": "foreground",
+      "session": "slot2-55bb82ee5787ff41e8e9ec21",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T21:09:16+00:00",
+      "assigned_from": "7a4faf3ce7ce0faf78cc2d8bca986d9cbcd87d27",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hebrew-striking-fellow-860aaf3a/admission.json",
+        "sha256": "b07a2e8f37e2d469854a3b1807df3c1d1b440e030a585e7c7468964a9ea706f7",
+        "bytes": 468
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/zipporah-v1.txt",
+        "bytes": 1251,
+        "sha256": "15983cdbf01f1331f68bcfa514ddc634177be39179bf99e0c83ab0ea9d55c48b"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "5ffae3a365d0eb8a9bcfd6a503f9e502074fe9649f16618c599d51f085cc8c93"
+    },
+    "gershom": {
+      "id": "768ad81157c5b48693a1d741b2d7d4ec",
+      "attempt": "1e2db2e627b0f379c7d205a8642149b6",
+      "dispatch": "f8c709a033de9a162e9d4c19ced55721",
+      "worker": "foreground",
+      "session": "35e15216145748159bc51d517a3f75fa",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T21:09:16+00:00",
+      "assigned_from": "7a4faf3ce7ce0faf78cc2d8bca986d9cbcd87d27",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-hebrew-struck-by-fellow-587f9804/admission.json",
+        "sha256": "242a3fb3a95b254c94ae7b66858c1244fe552c60a77dd6ff870f5ba7f4bd9e1d",
+        "bytes": 470
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/gershom-v1.txt",
+        "bytes": 1197,
+        "sha256": "ffca25133d8fab0b9968b717c83907031af14a76c8bc12a269844ec4cd275ab7"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "79bb86b9d2507b86250f963e5f26932e8f4339035a8727fee0bef5fbc95b63e7"
     }
   },
   "retired_zero_call_assignments": {
