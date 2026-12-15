@@ -1,0 +1,49 @@
+{
+  "person_id": "nebajoth",
+  "id": "b3e63a3b178dae486e2a11d67d90a7c3",
+  "attempt": "a3b38175582b3c8104a40721245ac21a",
+  "dispatch": "3750ae4f8e082f84c6e338ddd87cb68b",
+  "worker": "foreground",
+  "session": "4f502ce186d74cc18ec67c1de4ef5b26",
+  "state": "saved",
+  "authorized_at": "2026-12-15T00:03:16+00:00",
+  "assigned_from": "f9122c56e56e84663631327c36124599f4334de3",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261214-nebajoth-tema-one/admission.json",
+    "sha256": "4de910aea224a71de9906354de1d89e17f6bd5d30b36f11be951535a306cded8",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/nebajoth-v1.txt",
+    "bytes": 1210,
+    "sha256": "4f3a7b43dd97b9f0e9454f42c45f603e4fdbc8fd90ccedc957abe8f5b22a70b8"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/genesis-v1.json",
+    "bytes": 455587,
+    "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+  },
+  "profile_record_sha256": "c00f9cc78caa7de2b3918bc0fd18b8deb53d06ce94c5626f1e8f0450ebd978f3",
+  "dispatch_head": "6e32f4bc0fa65814ad851c77e2d561ed30affc27",
+  "saved_at": "2026-12-15T00:05:37+00:00",
+  "original": {
+    "path": "production/portraits/originals/nebajoth.png",
+    "sha256": "b310a6dac4ae5c0876386ce2c58a035d65d89576976b8855e7c6368c7e05ca52",
+    "bytes": 3222787
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Nebajoth. Identity in Genesis 25:13: Son of Ishmael. Physical details below are proposed artistic choices unless the passage states them. Adult study as an artistic convention; the citation supplies no numerical age for this view. Face: narrow face, pronounced chin. Eyes: rounded dark eyes, high outer brow. Nose: straight bridge, rounded tip. Hair: deep brown straight hair, angled hairline. Complexion: warm deep brown. Build: slight frame, straight shoulders. Garment: undyed flax tunic with a narrow dark hem. Suggested subtle family trait: a broad, softly rounded forehead. Keep the rest of the face individual. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/6e32f4bc0fa65814ad851c77e2d561ed30affc27#dispatch-3750ae4f8e082f84c6e338ddd87cb68b",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-15T00:04:12.434Z",
+  "returned_at": "2026-12-15T00:04:29.450Z"
+}
