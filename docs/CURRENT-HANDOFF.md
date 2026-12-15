@@ -2,13 +2,13 @@
 
 ## Production and owner review
 
-**185 of 387 distinct people have approved likenesses.** Mark approved the nine Nebajoth–Tema v1 originals on December 14 at 17:23 MST. [Exact decisions](../production/portraits/keys/20261214-nebajoth-tema/owner-decisions.json) · [Publication](https://github.com/bentlema/bible-visual-guide/commit/d2984e3fc1a56f5637bb405986418c69f3b2158f). Simeon v2 is approved. His v1 remains historical.
+**230 of 387 distinct people have approved likenesses.** At 22:38 MST on December 14, Mark approved 45 v1 originals in five packets. [jetur-hamor](../production/portraits/keys/20261214-jetur-hamor/owner-decisions.json) · [shechem-teman](../production/portraits/keys/20261214-shechem-teman/owner-decisions.json) · [omar-mizzah](../production/portraits/keys/20261214-omar-mizzah/owner-decisions.json) · [seir-alvan](../production/portraits/keys/20261214-seir-alvan/owner-decisions.json) · [manahath-cheran](../production/portraits/keys/20261214-manahath-cheran/owner-decisions.json). Simeon v2 is approved. His v1 remains historical.
 
 ## Current foreground production
 
 Three foreground workers saved 9 first portraits from 9 published dispatches without interruption. Each original was checkpointed under its own recovery reference before publication on main. The ledger now contains 216 saved attempts.
 
-Mark has 45 portraits to review across five packets. [Manahath through Cheran](../production/portraits/keys/20261214-manahath-cheran/README.md), [Seir through Alvan](../production/portraits/keys/20261214-seir-alvan/README.md), [Omar through Mizzah](../production/portraits/keys/20261214-omar-mizzah/README.md), [Shechem through Teman](../production/portraits/keys/20261214-shechem-teman/README.md), and [Jetur through Hamor](../production/portraits/keys/20261214-jetur-hamor/README.md). [New originals, receipts and recovery references](../production/portraits/keys/20261214-manahath-cheran/receipt.json).
+All five completed packets now have exact recorded approval.
 
 | People | Published charge | Saved originals and receipts |
 | --- | --- | --- |

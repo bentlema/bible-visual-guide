@@ -1,0 +1,387 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-14T22:38:25-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_360554155a5c81919b306a159c665dfc",
+    "reply_to": "Sentinel_5495f31c2588819181750d85e8c13b61",
+    "packet_message_id": "Sentinel_5495f31c2588819181750d85e8c13b61",
+    "quote": "Approve all 45.",
+    "review_checkpoint": "22943eb9353e929c2fd4891f30ac1f94783c7270"
+  },
+  "scope": "Nine listed v1 likenesses from this packet within the five-sheet approval.",
+  "source_commit": "10f4749372eab70f7c64b3771fc6a443d0735e24",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261214-manahath-cheran/receipt.json",
+    "bytes": 8991,
+    "sha256": "f31487e00b2ee1cea7d5910bab600e8f9bdb3fe85f1743e7f5b369e5d3805aef"
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261214-manahath-cheran/comparison-key.jpg",
+    "bytes": 5049652,
+    "sha256": "dc94908a484a35c10e73828bd3cdf91bbb1d2302a16195b2b0c67bc46df63bea"
+  },
+  "verified_against": "22943eb9353e929c2fd4891f30ac1f94783c7270",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "manahath",
+      "name": "Manahath",
+      "reference": "Genesis 36:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "manahath-one-42y0rIgb",
+      "dispatch": "731b511c00983f498b6f67610eb961ed",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/manahath/profile_v1",
+      "profile_record_sha256": "30f299521da78409bc743a12b92fab860dc32f96b47b7686a4ed7b8cf777121f",
+      "prompt": {
+        "path": "production/portraits/prompts/manahath-v1.txt",
+        "bytes": 1215,
+        "sha256": "45094913bc2e6bf06a1f64fe2a29f92d87b8f643dd033af2b3a76ae300c72388"
+      },
+      "original": {
+        "path": "production/portraits/originals/manahath.png",
+        "sha256": "5916c0b5efdca5154bb785885c181c6db97ab3ade6d5c02f99df4d150d7c77f2",
+        "bytes": 3733066
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/manahath-3e305f6265f4b49baa410cb685bdf7c0.json",
+        "sha256": "bd710c84a040d7a76cf2d3b93f5b367ce2d1e510ad83e7223bca241ea29765c7",
+        "bytes": 3077
+      },
+      "attempt": "3e305f6265f4b49baa410cb685bdf7c0",
+      "assignment": "ec8bd4e5b1ece87b02aebd9c5940ef00",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-manahath-cheran/manahath-key.jpg",
+        "bytes": 689800,
+        "sha256": "54678592efb91bf675d88546f176e234b73bd59209af236bbee5e0d827074b0a"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ebal",
+      "name": "Ebal",
+      "reference": "Genesis 36:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "ebal-two-mqLR5mFw",
+      "dispatch": "2e8b355612ae514c92d22b3dc9442a74",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/ebal/profile_v1",
+      "profile_record_sha256": "b4373a853a624953f46e6d8bd559612d2b54f912643722b5828d32c695d9a801",
+      "prompt": {
+        "path": "production/portraits/prompts/ebal-v1.txt",
+        "bytes": 1235,
+        "sha256": "04ada9d5abdb07870bff1e33f5f513acb1b23c4dafab26d1e46f1c576709d1f8"
+      },
+      "original": {
+        "path": "production/portraits/originals/ebal.png",
+        "sha256": "383ed6afe5f1c9b45a8bd965964f0e24ef598c67289c2290678dfd430c0af2f7",
+        "bytes": 3308746
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ebal-c9f6822320a3f2d91001a23a7661a47f.json",
+        "sha256": "12c355532edf4b469ef82a8377eb9108caba1345e68428aef5f88fef3882e47c",
+        "bytes": 3079
+      },
+      "attempt": "c9f6822320a3f2d91001a23a7661a47f",
+      "assignment": "a0d11429ed5bada26b1e64ddd9aea4ff",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-manahath-cheran/ebal-key.jpg",
+        "bytes": 588193,
+        "sha256": "422eef5a542f9a16966360112afd3de788957f583b138880a6a5e315dba87019"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "shepho",
+      "name": "Shepho",
+      "reference": "Genesis 36:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "shepho-three-lT1CCIHq",
+      "dispatch": "434b946a2450012463d304a831db0dae",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/shepho/profile_v1",
+      "profile_record_sha256": "30db93829a10e71152136d3e078ee8703483f782e1ca1e803605438ef63cec02",
+      "prompt": {
+        "path": "production/portraits/prompts/shepho-v1.txt",
+        "bytes": 1235,
+        "sha256": "254cb3bddecc065b199b52e78c2b14617826348263a2242f9aad2ef13e9ce203"
+      },
+      "original": {
+        "path": "production/portraits/originals/shepho.png",
+        "sha256": "62eb2d6c4ee57d29624d5808bcfaa822861fc3a9f45a92bc32b2a60e1b0f8a1a",
+        "bytes": 3577844
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/shepho-beb4db78a2b807938bb4e91362635f1d.json",
+        "sha256": "fc09c8370b9f670ef928b96527981cecfe202d1e14a10acffe4237a17b5665ac",
+        "bytes": 3083
+      },
+      "attempt": "beb4db78a2b807938bb4e91362635f1d",
+      "assignment": "a1041a1ceefa7edfad6b09f8782b7cc1",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-manahath-cheran/shepho-key.jpg",
+        "bytes": 634395,
+        "sha256": "a5ee57cc71fee08bad2e79ae22c0c520ba8f9cc9e0cd7eed2f962641365cd442"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "onam",
+      "name": "Onam",
+      "reference": "Genesis 36:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "manahath-one-42y0rIgb",
+      "dispatch": "c3a467b8057f9f38c43f978655679785",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/onam/profile_v1",
+      "profile_record_sha256": "8cf093d5a7a8a216fcf1419f8e9ffae7770e6c86b2ef3c2f7a3095989c6aaab2",
+      "prompt": {
+        "path": "production/portraits/prompts/onam-v1.txt",
+        "bytes": 1223,
+        "sha256": "dad0750d07715133899333bb8b1c111401a49574e8dfdc5e2a1bff47f404687b"
+      },
+      "original": {
+        "path": "production/portraits/originals/onam.png",
+        "sha256": "7f7f77bba12e48ea933d53cb9775cdf6ba5e6e7417169a991b2a3c900f7098e8",
+        "bytes": 3364921
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/onam-7ab06f4162a84ddfa55e1f5d3d8e217f.json",
+        "sha256": "9fa811947271565a2034e3eb7ba211a7ce3f276983126d80523dd99645858860",
+        "bytes": 3073
+      },
+      "attempt": "7ab06f4162a84ddfa55e1f5d3d8e217f",
+      "assignment": "2f6015f862530f8b3e6dc8b418fa5d1a",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-manahath-cheran/onam-key.jpg",
+        "bytes": 598374,
+        "sha256": "b02c42584d5a4475ce8fae8410c4bbd78cf43bb855a88cc6fb5bfe3f6278decd"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ajah",
+      "name": "Ajah",
+      "reference": "Genesis 36:24",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "ebal-two-mqLR5mFw",
+      "dispatch": "3178cd88ae239d528def0b74f2b0eb3c",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/ajah/profile_v1",
+      "profile_record_sha256": "29e3b814070912e6691e4793ab6f44f0610cf1e00b190d3ff7fcb01273aa2737",
+      "prompt": {
+        "path": "production/portraits/prompts/ajah-v1.txt",
+        "bytes": 1220,
+        "sha256": "c8e67fedc6c95be21908fc833ba19288196e2d25179e2b424ac8397b8510e9fa"
+      },
+      "original": {
+        "path": "production/portraits/originals/ajah.png",
+        "sha256": "5febbb10bf89ceded7d618a6a99111bf73f382de79ea3cfd6bf002dc869f9f7e",
+        "bytes": 3539148
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ajah-a61b9af701453c0589db44b7077ceb23.json",
+        "sha256": "c84fcd433f5a57247b1fe63f40a40a8d0ef65e7196268cd431afbb9fd93765d8",
+        "bytes": 3064
+      },
+      "attempt": "a61b9af701453c0589db44b7077ceb23",
+      "assignment": "74fd3738c071eebd93bf4f4d56023c65",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-manahath-cheran/ajah-key.jpg",
+        "bytes": 633707,
+        "sha256": "56f6e121cacc6eda651fb4e7ef13c4d341fbf2ae5809e9ab354f0fbda5096d14"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hemdan",
+      "name": "Hemdan",
+      "reference": "Genesis 36:26",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "shepho-three-lT1CCIHq",
+      "dispatch": "6864b388135043e2380c39d05285ad98",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/hemdan/profile_v1",
+      "profile_record_sha256": "6408aec5a4e1f47dbe4b606170cc9ee393a0ec96626505de958354b45f5edc50",
+      "prompt": {
+        "path": "production/portraits/prompts/hemdan-v1.txt",
+        "bytes": 1265,
+        "sha256": "6cf5c60854e7831911a908229046e1e30618566aa6efc2573a1d3555c6e66064"
+      },
+      "original": {
+        "path": "production/portraits/originals/hemdan.png",
+        "sha256": "d5297e04c7a6c960495b604c9dd14c1ab4b3d5533d80e217ead2f56018d41531",
+        "bytes": 3478779
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hemdan-c96791e77783e94f1d7dec17f43d4938.json",
+        "sha256": "faf6cbff6c2c39bf543c4f9a938d48b2338948751f4062eab4a2fc47712f2926",
+        "bytes": 3113
+      },
+      "attempt": "c96791e77783e94f1d7dec17f43d4938",
+      "assignment": "d59aafcda9100ef033a9a9376ec95ace",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-manahath-cheran/hemdan-key.jpg",
+        "bytes": 617143,
+        "sha256": "f823d8d9afa3edc398e1cf90fc23b152491526ca4fed3bb1c3c0b8a36d5f48aa"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "eshban",
+      "name": "Eshban",
+      "reference": "Genesis 36:26",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "manahath-one-42y0rIgb",
+      "dispatch": "44b7b3c2cb7e2c79a7bfc9aed0c340a2",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/eshban/profile_v1",
+      "profile_record_sha256": "a92aa80938e519b7a9631ae71fd12da887211c375d7693aa463d9a50a231aff5",
+      "prompt": {
+        "path": "production/portraits/prompts/eshban-v1.txt",
+        "bytes": 1302,
+        "sha256": "5719ab28f299f4c404ee580737318166155d9d2bb9f5d7025533c5c555c24770"
+      },
+      "original": {
+        "path": "production/portraits/originals/eshban.png",
+        "sha256": "b3deb236d92fba3aa1c08f4f13fe7f93fc40a03be55e6e19e91d541c9de79cb2",
+        "bytes": 3377149
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/eshban-916fe5e0cba6bc0feda4582107f3ca95.json",
+        "sha256": "3137bc4d10ba016cb46610b4f5666c1f4cff7f53f68b34a8b43dbe4b400f37a5",
+        "bytes": 3158
+      },
+      "attempt": "916fe5e0cba6bc0feda4582107f3ca95",
+      "assignment": "f7c51348607ba588111f56c3e676f885",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-manahath-cheran/eshban-key.jpg",
+        "bytes": 591489,
+        "sha256": "10156808cd4a2a570c4e5ab3082c4adbb13bc2e8092144b39ba095e937abdd75"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ithran",
+      "name": "Ithran",
+      "reference": "Genesis 36:26",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "ebal-two-mqLR5mFw",
+      "dispatch": "965843e110740806bcf33e6edc4b3ba0",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/ithran/profile_v1",
+      "profile_record_sha256": "b5fe59f2182be346466299adc5e81f095fbeb154e121f8b79915e7fd3a480402",
+      "prompt": {
+        "path": "production/portraits/prompts/ithran-v1.txt",
+        "bytes": 1286,
+        "sha256": "993f4890697c766c7c8646538ee07426ddaaf248e21ea7e7d6f561f86d973d8c"
+      },
+      "original": {
+        "path": "production/portraits/originals/ithran.png",
+        "sha256": "0b87bc16b4a49292e147039c9092a8a56ef09dd0589dae3a3c813916bc60275a",
+        "bytes": 3391228
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ithran-669dcccd0a4d6395cebe1df6d9d750cd.json",
+        "sha256": "8d6a3943aebd3ba0a6d8fd91e6b6cda6371daba10522737582c9f420c6f8d878",
+        "bytes": 3136
+      },
+      "attempt": "669dcccd0a4d6395cebe1df6d9d750cd",
+      "assignment": "6a82d9eaf7026661e66d8fd4517964b3",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-manahath-cheran/ithran-key.jpg",
+        "bytes": 585504,
+        "sha256": "b7d0389342cc9694a89dc2115d25231d7b14a6ec8d576c22b44b2d28f82a3e6e"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "cheran",
+      "name": "Cheran",
+      "reference": "Genesis 36:26",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "shepho-three-lT1CCIHq",
+      "dispatch": "c302adac2fb0a507d9d09fa037b743ed",
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_pointer": "/people/cheran/profile_v1",
+      "profile_record_sha256": "c7c0f4ce81bfc7b9ce74cf9518a4e39ccadab051cadf2e057a3cb3fd427d5357",
+      "prompt": {
+        "path": "production/portraits/prompts/cheran-v1.txt",
+        "bytes": 1264,
+        "sha256": "d1d7245193310a0c25e658b6ffbf0dae09ab3cca43e6999c4d3172287bc763cc"
+      },
+      "original": {
+        "path": "production/portraits/originals/cheran.png",
+        "sha256": "81007617ab6d4e8184e36074979e91980f15fc042b212579222047031f54f43d",
+        "bytes": 3396947
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/cheran-56a56224cadbbe8099e3c34e60532d6d.json",
+        "sha256": "e5281cb48620901442f4f0e7c4203f45ce4ab3b61377e2530d1def6318131448",
+        "bytes": 3112
+      },
+      "attempt": "56a56224cadbbe8099e3c34e60532d6d",
+      "assignment": "d4eb23dae020865ff859481baac7dd0a",
+      "individual_key": {
+        "path": "production/portraits/keys/20261214-manahath-cheran/cheran-key.jpg",
+        "bytes": 595318,
+        "sha256": "1eb94bcea6bd8166427f4bee675f186ea13b72cedb8d6d77502cc196f621d39a"
+      }
+    }
+  ]
+}
