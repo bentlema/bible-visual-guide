@@ -14455,6 +14455,87 @@
         "sha256": "543b1b4be46d7bfe35d09ab7c3a516064dd0b9db7714cf55b5ed2a97fe70b9c7",
         "bytes": 3269
       }
+    },
+    "jezer": {
+      "id": "03a80c34491986d70bb7e0636d10e0a5",
+      "attempt": "0fbb9dd357fee3bf34f880eb2405baf6",
+      "dispatch": "606e17113aaa72b604e94331c57fab02",
+      "worker": "foreground",
+      "session": "worker-one-WoK0OeJk",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T19:06:41+00:00",
+      "assigned_from": "051cfbe037d352b7ce389589bfaa0ae0ee980f84",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-jezer-wok0oejk/admission.json",
+        "sha256": "af515937bb08b618828fc5f4422eeb8f924fd215d8f031cdbcbf70454209ff5e",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/jezer-v1.txt",
+        "bytes": 1211,
+        "sha256": "d63e594c1485441279ddc995dabf655289a7a26916a8c73bbd88d279c60ff041"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "6624af88487433c6acfb1a95e7d199cb5ad7ed721bd52cfa9012f05a07eff29a"
+    },
+    "shillem": {
+      "id": "5afe52d31902c3744911ce26ca8ea4b1",
+      "attempt": "35dc740ce23a2da816cf8491db8ed96b",
+      "dispatch": "5d33dc2fc8b9396f6ad1b588492b9c60",
+      "worker": "foreground",
+      "session": "foreground-two-3xbws18k",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T19:06:41+00:00",
+      "assigned_from": "051cfbe037d352b7ce389589bfaa0ae0ee980f84",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-shillem-3xbws18k/admission.json",
+        "sha256": "50611ed59cdbd73bb9fe9732df5894050172a85c4ec8c883e31ceaed4cb0f535",
+        "bytes": 438
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/shillem-v1.txt",
+        "bytes": 1255,
+        "sha256": "e6fb1c0a906b256f58fa1daeaece33df2a512a9d143e8f0ebefec50729dd9bda"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "038874970d9a838e38060ef9c822018b43525e7c93da6fc9d04789b9cc4716e6"
+    },
+    "machir": {
+      "id": "4129621949f064899712a6d8c4d5a05b",
+      "attempt": "b554cd7848205b5498e8363adea092bc",
+      "dispatch": "987955ad09bc4463626785cde1f0e22f",
+      "worker": "foreground",
+      "session": "784ef47e6f812f7e",
+      "state": "dispatched",
+      "authorized_at": "2026-12-15T19:06:41+00:00",
+      "assigned_from": "051cfbe037d352b7ce389589bfaa0ae0ee980f84",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-machir-784ef47e/admission.json",
+        "sha256": "a837e6e010bc81badca21a4cb9f043eb5f899e2ac1ccf9765199698523b48d3b",
+        "bytes": 436
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/machir-v1.txt",
+        "bytes": 1215,
+        "sha256": "1a087b745e2a59d9780e3daacc80f99b57b409d7cad3e074ad14b7c9e69961bb"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/genesis-v1.json",
+        "bytes": 455587,
+        "sha256": "1ae5da97605f219117e265197ef0c92b6611dadada653952348d6e2a1d39e299"
+      },
+      "profile_record_sha256": "1351254acc818f1f1290567ea429cc156f8c97c24fba53f86a64686e354195bd"
     }
   },
   "retired_zero_call_assignments": {
