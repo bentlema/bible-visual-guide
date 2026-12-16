@@ -16892,7 +16892,7 @@
       "dispatch": "015808d5cd1115ed2939014ea532a281",
       "worker": "foreground",
       "session": "nun-6er538bh",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-16T02:16:10+00:00",
       "assigned_from": "d60746ee77ae6aa2df3cc350e3cc5de688ec1bd8",
       "execution_kind": "independent-portrait-batch",
@@ -16911,7 +16911,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "65c8506cc062a0e351a7213328a524ed4167d788594272bc4b9dd144dfaaa231"
+      "profile_record_sha256": "65c8506cc062a0e351a7213328a524ed4167d788594272bc4b9dd144dfaaa231",
+      "dispatch_head": "269e9feb3990a341a4d8f9e26b992d1a5eeb5c6b",
+      "saved_at": "2026-12-16T02:18:02+00:00",
+      "original": {
+        "path": "production/portraits/originals/nun-father-of-joshua.png",
+        "sha256": "975260a002c73667d5f0304beaaa22967ca63bc7924f7c1c493f5cde20d3ead8",
+        "bytes": 3639764
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/nun-father-of-joshua-d6f1274af67451871602778084bd25c0.json",
+        "sha256": "2a80a28d3b815e7a3b69b63edf427a25f0d46b80c1386d2eecee29b40d518127",
+        "bytes": 3058
+      }
     }
   },
   "retired_zero_call_assignments": {
