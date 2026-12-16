@@ -16075,6 +16075,87 @@
         "sha256": "a2e06df1c66fa7c6294b0739a8a1f79b0ce7c35f537ff5e68678cd786a0abc8d",
         "bytes": 3091
       }
+    },
+    "naashon": {
+      "id": "4d11e4a60145489b2a479de79d4759db",
+      "attempt": "e8223e19e0fe0323059e66274732c3e8",
+      "dispatch": "ed9f9f50919f8ffb3ca69ccf9cb82cae",
+      "worker": "foreground",
+      "session": "session-one-dvw2uwd5",
+      "state": "dispatched",
+      "authorized_at": "2026-12-16T00:08:06+00:00",
+      "assigned_from": "979f380bbc09ca4aa6cfc1ba5da453c135f9ed77",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-one-dvw2uwd5/admission.json",
+        "sha256": "f1e3420575c1d2dcb712a0548ea58173cb91bfe662a38b69cfdd8d6d72102991",
+        "bytes": 430
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/naashon-v1.txt",
+        "bytes": 1116,
+        "sha256": "368df7ff8615622e5caee18dcc38426415d64ef7706d39dc1feb6b20f2b18268"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "a1fb568b1aac9cd6f20b0d43a9b27ab2e5d607133da5a001ada49b752ab32a96"
+    },
+    "nadab": {
+      "id": "5934d95e461888c9dd878db30190a02f",
+      "attempt": "bcd25fb72ac518020112920c21a004d7",
+      "dispatch": "ec5e05308df8395fa99d178853ab1c2a",
+      "worker": "foreground",
+      "session": "d70bec48f05a4911bda06529af737c7c",
+      "state": "dispatched",
+      "authorized_at": "2026-12-16T00:08:06+00:00",
+      "assigned_from": "979f380bbc09ca4aa6cfc1ba5da453c135f9ed77",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-d70bec48-slot2/admission.json",
+        "sha256": "687dfaa9f8d4c2c41fb2320cc206d19d1e72db34086aeb85f0388479469c13f1",
+        "bytes": 434
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/nadab-v1.txt",
+        "bytes": 1160,
+        "sha256": "59830db7330d44707a8f3c4d047e9301cdb6f759667e661e83760abde4dbba6d"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "d7b6eb114be4c6feeddec5736d4bb5cc71dbe0b0c636ba71e82c8a29cd33406e"
+    },
+    "abihu": {
+      "id": "e60eac83dfae37fd7741c8d913665345",
+      "attempt": "227ed60f624506931b49682d2fbb048e",
+      "dispatch": "b5c365541be51024bb2ff2f5968df939",
+      "worker": "foreground",
+      "session": "112bb8a8-5639-43f7-a66e-3b97694d1ecb",
+      "state": "dispatched",
+      "authorized_at": "2026-12-16T00:08:06+00:00",
+      "assigned_from": "979f380bbc09ca4aa6cfc1ba5da453c135f9ed77",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/portrait-20261215-2354-three/admission.json",
+        "sha256": "be43357835261320eac98697be89cde121eb5e0f8fe647bd4116dc4e4cef9786",
+        "bytes": 444
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/abihu-v1.txt",
+        "bytes": 1204,
+        "sha256": "d2bbb23433e50c197e726cb6f9420de9522c04bab0d3c1bcb6e16132481733f6"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "09aecaf696c88d7db92bc58a2fa83c5be907e0a16247ca5c45c9c81886f7bf1b"
     }
   },
   "retired_zero_call_assignments": {
