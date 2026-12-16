@@ -1,8 +1,8 @@
 # Current handoff — Visual Bible Guide
 
-## December 15, 2026 23:39 Boise · Hosted worker identity connection saved
+## December 15, 2026 · Hosted worker fixed OIDC subject confirmed
 
-Mark saved the OpenAI AWS OIDC connection bible-visual-guide-assets with issuer https://auth.openai.com, audience sts.amazonaws.com and environment-specific subject template. The dialog has no fixed subject. [Terraform PR #5](https://github.com/bentlema/terraform/pull/5) prepares the dedicated test role with exact audience/subject matching and only conditional creation and versioned reads under the worker-test prefix. Exact saved environment ID, Mac plan/apply, attachment and actual scheduled-run verification remain pending. Continue authorized portrait production in Git; no new image call or AWS change follows from this decision.
+Mark confirmed the saved OpenAI AWS identity connection bible-visual-guide-assets now displays a fixed subject, with issuer https://auth.openai.com, audience sts.amazonaws.com and subject `oai:v1:oic:oic_6b223195944c8198a29e88a93aef0772`. [Terraform PR #5](https://github.com/bentlema/terraform/pull/5) at `20493ded0ea2e8ddc9b43273eb8e2bd961ab4a82` matches the audience and subject exactly and removes the environment-ID input. The connection-only subject does not independently identify an environment; keep the connection attached only to the intended environment and approve the attachment. The administrative plan is pending on Mark's Mac; the worker remains limited to conditional creation and versioned reads under the worker-test prefix. No AWS apply or live worker test has occurred. Interactive and scheduled transport verification remain required. Continue authorized portrait production in Git independently; no new image allocation, migration cutover or scheduler change follows from this decision.
 
 ## December 15, 2026 23:25 Boise · Production and storage in parallel
 
