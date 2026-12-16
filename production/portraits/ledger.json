@@ -16345,6 +16345,87 @@
         "sha256": "03209a0ef311d0504a33593263da2208b5fd5e7a503a32087fd11ec6388cf159",
         "bytes": 2945
       }
+    },
+    "elkanah-son-of-korah": {
+      "id": "7200ae207a34ec18ea035177883df923",
+      "attempt": "0ba37ff4a6d108c75c99d68183ecff5c",
+      "dispatch": "91e366eff3d9ba01505ddf5c373dd2c0",
+      "worker": "foreground",
+      "session": "fg-a-20261216-0054",
+      "state": "dispatched",
+      "authorized_at": "2026-12-16T01:07:20+00:00",
+      "assigned_from": "f61b49e2ce98587f809c1bc3f10355ca8f52814f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/fg-a-20261216-0054/admission.json",
+        "sha256": "c3da663d3e7415f8d93b2d91c1258717837f5822c0e8ac386e70aa643599e04b",
+        "bytes": 424
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/elkanah-son-of-korah-v1.txt",
+        "bytes": 1136,
+        "sha256": "a6fa6f2ae0971816611ffa0f8445874fe3bd07ea59f08dfccca6deac3a3d413a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "a9d9b3fa062facf3589994961a8e1c72ca8815795587d64daf82ed256f1307c3"
+    },
+    "abiasaph": {
+      "id": "03cbde678a178609af90a94ecd94bd30",
+      "attempt": "f15033bd07e0121f35be91ca555b8744",
+      "dispatch": "ac063e21678356b2a41d77c5855f5e06",
+      "worker": "foreground",
+      "session": "portrait-b-s9fi3dn7",
+      "state": "dispatched",
+      "authorized_at": "2026-12-16T01:07:20+00:00",
+      "assigned_from": "f61b49e2ce98587f809c1bc3f10355ca8f52814f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/portrait-b-s9fi3dn7/admission.json",
+        "sha256": "f1e31951fb398b1ac0bd964065b919551a111c6c1b3da9cda645f83aed438e1a",
+        "bytes": 426
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/abiasaph-v1.txt",
+        "bytes": 1117,
+        "sha256": "58ed5517d24d4ff71ba21c6525db5d2f30b4110527b1aae5059b71ee5453528a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "101f6f360c614f27d7bf72793aa6327d38c0305472ff78b70b487dc188dad200"
+    },
+    "putiel": {
+      "id": "aa5f25eb25764e8fc72afc7979bfe304",
+      "attempt": "6986cfe3911b9d97171d97dd4988ad68",
+      "dispatch": "2b52b4948490f8536e15e88732f121c0",
+      "worker": "foreground",
+      "session": "foreground-c-47i9jfgm",
+      "state": "dispatched",
+      "authorized_at": "2026-12-16T01:07:20+00:00",
+      "assigned_from": "f61b49e2ce98587f809c1bc3f10355ca8f52814f",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-exodus-c-47i9jfgm/admission.json",
+        "sha256": "0dafaa0ec07935040c8c2a171feabb13e5236e943a1d672660dd306a94e4e315",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/putiel-v1.txt",
+        "bytes": 1084,
+        "sha256": "3c0770e04eb4e5cd7a11a2ba7f4725e34eab85317fd0ea0dead71755f1100cda"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "abdb010f745be40774dc6a041caf321aa6ae5e6170c4ccdd91b4d442f55cc5a3"
     }
   },
   "retired_zero_call_assignments": {
