@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## December 15, 2026 · 10:46 p.m. Boise · Input preparation
+
+[Source](https://github.com/bentlema/bible-visual-guide/commit/31a4a1f445766583eb655bb18c6e8588264ca1ae). The [candidate input packet](portrait-authorizations/20261215-leviticus-numbers-inputs.json) contains three groups of five unique prompts with exact registry blob references. Coordinator 000003 has the finite authorization in its saved instructions and remains enabled hourly. The immediate foreground pass prepared inputs only. The existing portrait_queue.py restricts its reviewed manifest to Genesis and Exodus and binds its review to the adapter. Prepare a separately reviewed new-book admission without invalidating the historical manifest or its review. No charge, rendering or publication of originals yet.
+
 ## December 15, 2026 · 10:45 p.m. Boise · Next portrait authorization
 
 [Source checkpoint](https://github.com/bentlema/bible-visual-guide/commit/5ed270a78bb3e71bc6ae679d7679f29072111bbf). Mark explicitly authorized “Start with five Leviticus and ten Numbers portraits, one initial render each” in the Terraform discussion. [Exact 15 stable IDs](portrait-authorizations/20261215-leviticus-numbers-first-15.json) selected in registry order excluding returning people. This supersedes the previous no-allocation status only for those IDs. No substitutions, automatic retries, rerenders, narrative calls or implied likeness approvals. Preserve prior ledgers.

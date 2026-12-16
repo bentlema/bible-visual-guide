@@ -1,0 +1,148 @@
+{
+  "scope": "20261215-leviticus-numbers-first-15",
+  "source_commit": "31a4a1f445766583eb655bb18c6e8588264ca1ae",
+  "stage": "Input preparation only. Independent review and new-book ledger admission pending. No charges.",
+  "groups": [
+    [
+      {
+        "person_id": "shelomith-daughter-of-dibri",
+        "name": "Shelomith daughter of Dibri",
+        "registry": "art-direction/character-registry/leviticus-v1.json",
+        "registry_blob": "402c0eed522ce58ffee1bb8ca3cdf4aed41543d2",
+        "profile_pointer": "/people/shelomith-daughter-of-dibri/profile",
+        "reference": "Leviticus 24:11",
+        "prompt": "Shelomith daughter of Dibri. Identity in Leviticus 24:11: Mother of the unnamed son brought to Moses; daughter of Dibri, of the tribe of Dan. Physical details below are proposed artistic choices unless the passage states them. face: Wide cheeks narrowing to a short chin; level brows and a long nose. eyes: deep brown. complexion: warm brown. hair: dark hair coiled at the nape. apparent stage and build: Middle-aged adult with broad shoulders. clothing: Linen tunic and woven russet wrap. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "dibri",
+        "name": "Dibri",
+        "registry": "art-direction/character-registry/leviticus-v1.json",
+        "registry_blob": "402c0eed522ce58ffee1bb8ca3cdf4aed41543d2",
+        "profile_pointer": "/people/dibri/profile",
+        "reference": "Leviticus 24:11",
+        "prompt": "Dibri. Identity in Leviticus 24:11: Parent of Shelomith and maternal grandfather of her son. Named in the account of his grandson; no action is attributed to him. Physical details below are proposed artistic choices unless the passage states them. face: Broad cheekbones and rounded chin, heavy brow ridge above narrow eyes. eyes: hazel brown. complexion: warm umber. hair: silver-grey waves at the temples. apparent stage and build: Older adult with a lean neck. clothing: Sand-coloured wool mantle. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "son-of-shelomith",
+        "name": "Son of Shelomith",
+        "registry": "art-direction/character-registry/leviticus-v1.json",
+        "registry_blob": "402c0eed522ce58ffee1bb8ca3cdf4aed41543d2",
+        "profile_pointer": "/people/son-of-shelomith/profile",
+        "reference": "Leviticus 24:10",
+        "prompt": "Son of Shelomith. Identity in Leviticus 24:10: Unnamed son of Shelomith and an Egyptian. He strives with a man of Israel, curses, is brought to Moses and is stoned outside the camp. Physical details below are proposed artistic choices unless the passage states them. face: Level brows echo his mother; long lower face and a pronounced chin. eyes: dark brown. complexion: warm brown. hair: short dark curls. apparent stage and build: Young adult of medium build. clothing: Plain linen tunic with a narrow woven belt. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "egyptian-father-of-shelomiths-son",
+        "name": "Egyptian father of Shelomith’s son",
+        "registry": "art-direction/character-registry/leviticus-v1.json",
+        "registry_blob": "402c0eed522ce58ffee1bb8ca3cdf4aed41543d2",
+        "profile_pointer": "/people/egyptian-father-of-shelomiths-son/profile",
+        "reference": "Leviticus 24:10",
+        "prompt": "Egyptian father of Shelomith’s son. Identity in Leviticus 24:10: The text identifies the unnamed father as Egyptian. His participation in the quarrel, marital status and occupation are unstated. Physical details below are proposed artistic choices unless the passage states them. face: Long lower face and pronounced chin, arching brows and deep-set eyes. eyes: brown. complexion: umber. hair: short wavy dark hair. apparent stage and build: Mature adult of medium build. clothing: Undyed linen tunic. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "israelite-who-strove-with-shelomiths-son",
+        "name": "Man of Israel who strove with Shelomith’s son",
+        "registry": "art-direction/character-registry/leviticus-v1.json",
+        "registry_blob": "402c0eed522ce58ffee1bb8ca3cdf4aed41543d2",
+        "profile_pointer": "/people/israelite-who-strove-with-shelomiths-son/profile",
+        "reference": "Leviticus 24:10",
+        "prompt": "Man of Israel who strove with Shelomith’s son. Identity in Leviticus 24:10: Unnamed other participant in the quarrel. The passage attributes the cursing to Shelomith’s son. Physical details below are proposed artistic choices unless the passage states them. face: Square jaw, rounded nose tip, close-set eyes and a high forehead. eyes: brown. complexion: olive-brown. hair: dark cropped waves. apparent stage and build: Adult with a stocky frame. clothing: Ochre wool tunic over linen. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      }
+    ],
+    [
+      {
+        "person_id": "elizur-son-of-shedeur",
+        "name": "Elizur",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/elizur-son-of-shedeur/profile",
+        "reference": "Numbers 1:5",
+        "prompt": "Elizur. Identity in Numbers 1:5: Son of Shedeur. He assists Moses and Aaron in the census as head of Reuben and is named captain in the camp order. Physical details below are proposed artistic choices unless the passage states them. face: High cheekbones and a level brow. hair: Close dark waves. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "shedeur-father-of-elizur",
+        "name": "Shedeur",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/shedeur-father-of-elizur/profile",
+        "reference": "Numbers 1:5",
+        "prompt": "Shedeur. Identity in Numbers 1:5: Father of Elizur, the captain representing Reuben. The captain acts in the muster; his father is named for identification. Physical details below are proposed artistic choices unless the passage states them. face: Long nose and high cheeks, broad jaw. hair: Grey-threaded curls. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "shelumiel-son-of-zurishaddai",
+        "name": "Shelumiel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/shelumiel-son-of-zurishaddai/profile",
+        "reference": "Numbers 1:6",
+        "prompt": "Shelumiel. Identity in Numbers 1:6: Son of Zurishaddai. He assists Moses and Aaron in the census as head of Simeon and is named captain in the camp order. Physical details below are proposed artistic choices unless the passage states them. face: Rounded chin beneath a broad nose. hair: Receding temples, short curls. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "zurishaddai-father-of-shelumiel",
+        "name": "Zurishaddai",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/zurishaddai-father-of-shelumiel/profile",
+        "reference": "Numbers 1:6",
+        "prompt": "Zurishaddai. Identity in Numbers 1:6: Father of Shelumiel, the captain representing Simeon. The captain acts in the muster; his father is named for identification. Physical details below are proposed artistic choices unless the passage states them. face: Broad nose and deep-set eyes with a narrower jaw. hair: Short silver waves. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "nethaneel-son-of-zuar",
+        "name": "Nethaneel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/nethaneel-son-of-zuar/profile",
+        "reference": "Numbers 1:8",
+        "prompt": "Nethaneel. Identity in Numbers 1:8: Son of Zuar. He assists Moses and Aaron in the census as head of Issachar and is named captain in the camp order. Physical details below are proposed artistic choices unless the passage states them. face: Long flat cheeks, tapered chin. hair: Thick waves over a rounded hairline. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      }
+    ],
+    [
+      {
+        "person_id": "zuar-father-of-nethaneel",
+        "name": "Zuar",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/zuar-father-of-nethaneel/profile",
+        "reference": "Numbers 1:8",
+        "prompt": "Zuar. Identity in Numbers 1:8: Father of Nethaneel, the captain representing Issachar. The captain acts in the muster; his father is named for identification. Physical details below are proposed artistic choices unless the passage states them. face: Tapered jaw and wide brow. hair: Fine grey curls. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "eliab-son-of-helon",
+        "name": "Eliab",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/eliab-son-of-helon/profile",
+        "reference": "Numbers 1:9",
+        "prompt": "Eliab. Identity in Numbers 1:9: Son of Helon. He assists Moses and Aaron in the census as head of Zebulun and is named captain in the camp order. Physical details below are proposed artistic choices unless the passage states them. face: Square forehead, deep eye sockets. hair: Short brushed-back waves. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "helon-father-of-eliab",
+        "name": "Helon",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/helon-father-of-eliab/profile",
+        "reference": "Numbers 1:9",
+        "prompt": "Helon. Identity in Numbers 1:9: Father of Eliab, the captain representing Zebulun. The captain acts in the muster; his father is named for identification. Physical details below are proposed artistic choices unless the passage states them. face: Broad forehead and narrow chin. hair: Tight grey curls. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "elishama-son-of-ammihud",
+        "name": "Elishama",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/elishama-son-of-ammihud/profile",
+        "reference": "Numbers 1:10",
+        "prompt": "Elishama. Identity in Numbers 1:10: Son of Ammihud. He assists Moses and Aaron in the census as head of Ephraim and is named captain in the camp order. Physical details below are proposed artistic choices unless the passage states them. face: Narrow nose ridge, full lower cheeks. hair: Short dense ringlets. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      },
+      {
+        "person_id": "ammihud-father-of-elishama",
+        "name": "Ammihud",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/ammihud-father-of-elishama/profile",
+        "reference": "Numbers 1:10",
+        "prompt": "Ammihud. Identity in Numbers 1:10: Father of Elishama, the captain representing Ephraim. The captain acts in the muster; his father is named for identification. Physical details below are proposed artistic choices unless the passage states them. face: Full cheeks and wide-set eyes. hair: Grey-brown waves. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo."
+      }
+    ]
+  ]
+}
