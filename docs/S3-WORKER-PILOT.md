@@ -80,3 +80,7 @@ Owner-provided Codex Cloud report (December 16, 2026, Boise):
 | Result | Version-specific byte-for-byte download verified; production HeadObject denied |
 
 The verifier's fixture matches the pinned Isaac original. The reported checkout is a valid repository commit. This report was transcribed from Mark's screenshot, not independently fetched from S3. No artwork generation, production write or other bucket change was reported. Keep the test object for comparison. Verify rejection of a duplicate conditional write and an unconditional write only against a disposable test object, then read its exact version back again; repeat the fixture round trip in a fresh scheduled execution. Do not grant broader access on the strength of this interactive test alone.
+
+## Scheduled verification blocker — December 16
+
+The owner reported the one-time task could not be scheduled from the Codex Cloud chat (no scheduling connector/interface). Existing portrait automations report inherited environment configuration with details unavailable, and the available scheduling connector has no saved cloud environment selection input. No task was created or changed during this attempt. Check the actual Scheduled UI for a cloud environment selector; only count a fresh run with the verified worker identity as scheduled transport evidence. If cloud selection is unavailable, evaluate a distinct unattended transfer architecture rather than granting broader permissions or relying on interactive success.

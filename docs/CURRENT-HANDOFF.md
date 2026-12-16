@@ -1,4 +1,11 @@
 # Current handoff — Visual Bible Guide
+
+## December 16, 2026 · Scheduled cloud verification blocked by environment selection
+
+Mark reports the interactive Codex Cloud chat could not create the requested one-time scheduled verification because no scheduling connector or interface was available. No scheduled task or S3 result exists from that attempt. Existing Coordinator/worker/Reviewer/Watchdog schedules report inherited environment selection with unavailable environment details. The scheduling connector in this chat does not expose a saved cloud environment selector, so creating a generic task here would not establish use of the intended cloud configuration or OIDC attachment. No schedules changed.
+
+Inspect the desktop/web Scheduled UI for a saved cloud environment selection when creating an isolated one-time probe. If unavailable, record the limitation and evaluate a distinct unattended transfer architecture. The duplicate conditional and unconditional write rejection tests can run in the working foreground cloud environment while scheduling is investigated. Keep portrait production in Git and the bulk migration independent; do not broaden permissions or assume the successful interactive fixture transfer proves scheduled worker access.
+
 ## December 16, 2026 · 12:12 a.m. Boise · Five Numbers portraits ready for review
 
 The [Numbers 1 review packet](../production/portraits/keys/20261216-numbers-elizur-nethaneel/README.md) includes Elizur, Shedeur, Shelumiel, Zurishaddai and Nethaneel. Each labeled key retains the original portrait pixels. Three foreground painters dispatched and saved five originals in rounds of three and two. All five verified against their receipts. An independent reviewer inspected all five and flagged no correction. No interruption, ambiguous call, retry or new recovery. These five and the [five Leviticus portraits](../production/portraits/keys/20261215-leviticus-first-five/README.md) await Mark’s likeness review.
