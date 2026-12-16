@@ -1,0 +1,49 @@
+{
+  "person_id": "eliezer-son-of-moses",
+  "id": "5d79440e79048bba795d88da158e5c51",
+  "attempt": "771be3bef2c889a0ad84c75852828911",
+  "dispatch": "772d0744ac811633289a943a2a044896",
+  "worker": "foreground",
+  "session": "worker-b-hi7ezewr",
+  "state": "saved",
+  "authorized_at": "2026-12-16T02:07:42+00:00",
+  "assigned_from": "13e87fcd404e7b211a48f338738852c99a16c96b",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-exodus-b-hi7ezewr/admission.json",
+    "sha256": "eb56802920be723fdad6d0e5d3f4fb8fac39522e2e807ac3cc5609e1b8b81ab2",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/eliezer-son-of-moses-v1.txt",
+    "bytes": 1173,
+    "sha256": "988f80c080e1511e1fb8bca1112690905ec31ee56f9eaaace4c8163c7fc9ce8a"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "5a6c2c76f4592e8edf0286261f78c0d81724d513336cf743ccd96b17e9430745",
+  "dispatch_head": "8181d79704e4251f4ab6512d8b4a505358ba5098",
+  "saved_at": "2026-12-16T02:09:32+00:00",
+  "original": {
+    "path": "production/portraits/originals/eliezer-son-of-moses.png",
+    "sha256": "dbdfb4ccc32f4e2290c7d653b8c88735abc6a5c8739e5f68c4531de4fffef49d",
+    "bytes": 3364975
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Eliezer son of Moses. Identity in Exodus 18:2-4: Son of Moses and Zipporah, distinct from the Eliezer of Genesis 15:2. Physical details below are proposed artistic choices unless the passage states them. Face: Softer high brow, gently curved nose and longer chin than Gershom, with wide-set dark eyes. Eyes: almost black-brown. Complexion: deep olive-brown with warm highlights. Hair: dark chestnut waves with a central part. Apparent stage and build: Child reference as an artistic choice. His age at reunion is unstated. Clothing: Undyed child-size tunic with pale brown edging. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/8181d79704e4251f4ab6512d8b4a505358ba5098",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-16T02:08:16Z",
+  "returned_at": "2026-12-16T02:08:34Z"
+}

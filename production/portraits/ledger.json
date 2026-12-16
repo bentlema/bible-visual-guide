@@ -16622,7 +16622,7 @@
       "dispatch": "698590a558ac963124233be4a41e5ed5",
       "worker": "foreground",
       "session": "vb-a-k1yu6n3u",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-16T02:07:42+00:00",
       "assigned_from": "13e87fcd404e7b211a48f338738852c99a16c96b",
       "execution_kind": "independent-portrait-batch",
@@ -16641,7 +16641,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "385c97ff6f8c5747f72ec4b01e1ffac04327d985994161ace71c97f68476c199"
+      "profile_record_sha256": "385c97ff6f8c5747f72ec4b01e1ffac04327d985994161ace71c97f68476c199",
+      "dispatch_head": "8181d79704e4251f4ab6512d8b4a505358ba5098",
+      "saved_at": "2026-12-16T02:09:32+00:00",
+      "original": {
+        "path": "production/portraits/originals/hur.png",
+        "sha256": "fcb4fc07fa42e2ca5b7440ce3fb2c42ea7ddad0b78f077887d624d83166d0503",
+        "bytes": 3838325
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/hur-041cf4acacbcece2dc057b7b1f0679e4.json",
+        "sha256": "72a517afdb96a8382c8e2724a1a804c86e46cce935de5d79ed92a89a5c09f587",
+        "bytes": 3016
+      }
     },
     "eliezer-son-of-moses": {
       "id": "5d79440e79048bba795d88da158e5c51",
@@ -16649,7 +16667,7 @@
       "dispatch": "772d0744ac811633289a943a2a044896",
       "worker": "foreground",
       "session": "worker-b-hi7ezewr",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-16T02:07:42+00:00",
       "assigned_from": "13e87fcd404e7b211a48f338738852c99a16c96b",
       "execution_kind": "independent-portrait-batch",
@@ -16668,7 +16686,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "5a6c2c76f4592e8edf0286261f78c0d81724d513336cf743ccd96b17e9430745"
+      "profile_record_sha256": "5a6c2c76f4592e8edf0286261f78c0d81724d513336cf743ccd96b17e9430745",
+      "dispatch_head": "8181d79704e4251f4ab6512d8b4a505358ba5098",
+      "saved_at": "2026-12-16T02:09:32+00:00",
+      "original": {
+        "path": "production/portraits/originals/eliezer-son-of-moses.png",
+        "sha256": "dbdfb4ccc32f4e2290c7d653b8c88735abc6a5c8739e5f68c4531de4fffef49d",
+        "bytes": 3364975
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/eliezer-son-of-moses-771be3bef2c889a0ad84c75852828911.json",
+        "sha256": "d984df5b83305a021ec16d3b42b132bac80773a816952008fe68688412bdd507",
+        "bytes": 3011
+      }
     },
     "bezaleel": {
       "id": "964110fdea0193d510c9573bbbeda399",
@@ -16676,7 +16712,7 @@
       "dispatch": "1e3a8ca55e0b23b360525fc720f58bee",
       "worker": "foreground",
       "session": "foreground-c-4myq9dcr",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-16T02:07:42+00:00",
       "assigned_from": "13e87fcd404e7b211a48f338738852c99a16c96b",
       "execution_kind": "independent-portrait-batch",
@@ -16695,7 +16731,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "92b77699465c17770bd4adbdd2c2cc882f019d9f43f4549a7403ac1d542d8230"
+      "profile_record_sha256": "92b77699465c17770bd4adbdd2c2cc882f019d9f43f4549a7403ac1d542d8230",
+      "dispatch_head": "8181d79704e4251f4ab6512d8b4a505358ba5098",
+      "saved_at": "2026-12-16T02:09:32+00:00",
+      "original": {
+        "path": "production/portraits/originals/bezaleel.png",
+        "sha256": "8aaafeb6579c1438f2dda82a5c5d1d10d9925e22ebb6afc167c2be2dc31f85d7",
+        "bytes": 3695364
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/bezaleel-e3d7b810c9cb1ac5503e5d52c4d0588a.json",
+        "sha256": "754a8d2997a25d89d16dd70ce9dbad8f71d42f89277b2da38c5c9100cb01a3eb",
+        "bytes": 3008
+      }
     }
   },
   "retired_zero_call_assignments": {
