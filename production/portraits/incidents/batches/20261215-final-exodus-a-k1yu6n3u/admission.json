@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-final-exodus-a-k1yu6n3u/source.json",
+    "sha256": "b8dc077b8e81e24eaa6f48db4f5e2b424a1d441f7a9744e34870db0f3266d290",
+    "bytes": 4329
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-final-exodus-a-k1yu6n3u/review.json",
+    "sha256": "cf3277904682c29626e1d8d115a27c5526da9a38d6eb65ebd51124611edee0c6",
+    "bytes": 651
+  }
+}

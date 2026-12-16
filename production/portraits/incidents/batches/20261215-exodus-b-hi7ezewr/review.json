@@ -1,0 +1,12 @@
+{
+  "source": {
+    "path": "production/portraits/incidents/batches/20261215-exodus-b-hi7ezewr/source.json",
+    "sha256": "a81234da797fa2d03f7cefc872b913a98fa58ea2733328d8c382b73a21954aa3",
+    "bytes": 4321
+  },
+  "scope": "one-worker-first-portrait-batch",
+  "reviewer": "/root/reviewer",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/20261215-exodus-b-hi7ezewr/review.json",
+  "decision": "verified",
+  "findings": "Verified the disjoint nine-person roster, declared worker bindings, current worker holds and exact implementation, manifest and ledger fingerprints."
+}
