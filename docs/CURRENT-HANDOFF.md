@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 16, 2026 · 9:58 AM Boise · Zuar through Ammihud approved
+
+Mark approved the five displayed v1 likenesses at 9:28:16 a.m. Boise. The [owner decision](../production/portraits/keys/20261216-numbers-zuar-ammihud/owner-decisions.json) binds Zuar, Eliab, Helon, Elishama and Ammihud to the reviewed preview, full comparison, individual keys, charges, originals, receipts and versioned profiles. Their bytes matched [the reviewed commit](https://github.com/bentlema/bible-visual-guide/commit/9ab4d15d57c21ff156a25cbe6843f963cc261d28) at [intake main](https://github.com/bentlema/bible-visual-guide/commit/4b91e43c693b7d4a9558a489960c17e292a8dc6d).
+
+All 15 authorized Leviticus and Numbers originals are saved and approved. Distinct approved coverage is 402 people (387 Genesis/Exodus, five Leviticus, ten Numbers). Pending reviews in this allocation: zero. Matred v1 remains held separately from her approved v2. All 97 chapters have written inventory, with 128 new profiles and 21 identity claims. The next painting requires another finite owner authorization. The hourly Coordinator remains active.
+
+Occurrence `83e1d565-dbc0-832c-8c91-eab5b7681e26` matched completed occurrence `246541b4-dbbc-8321-82ae-22f6b71a3fea` and its result to the intake handoff and saved receipts. One independent roster reviewer. Zero painters, dispatches, new saves, interruptions or new recovery cases. Numerical provider capacity is unknown.
+
+At 9:58 AM Boise, `python3 scripts/portrait_throughput.py` verified 0 originals in one hour, 0 in six hours, 10 since local midnight and 83 across 83 people in 24 hours (17 below 100, 217 below 300).
+
 ## December 16, 2026 · 8:58 a.m. Boise reconciliation
 
 At [intake main](https://github.com/bentlema/bible-visual-guide/commit/b97e79a6e55dfb8c812cd129e68595d3e3d641fd), all 15 authorized new-book originals matched their charges and receipts. One independent reviewer confirmed the roster order and the ten recorded v1 approvals. Approved coverage is 397 people. [Zuar, Eliab, Helon, Elishama and Ammihud](../production/portraits/keys/20261216-numbers-zuar-ammihud/README.md) await a likeness decision. New painting requires another finite authorization. The written inventory covers all 97 chapters, with 128 new profiles and 21 identity claims. All nine transaction, registry and identity-claim tests passed.
