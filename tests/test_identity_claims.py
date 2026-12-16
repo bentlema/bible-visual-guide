@@ -96,9 +96,26 @@ class IdentityClaimsTest(unittest.TestCase):
         external = claims('Nu 12:1', True)
         self.assertEqual(external[tharbis]['relation'], 'unresolved')
         self.assertEqual(external['identity-ethiopian-wife']['relation'], 'unresolved')
+        implied_pair = {'person:zipporah', 'witness:josephus-antiquities:tharbis'}
+        self.assertFalse(any(set(row['pair']) == implied_pair for row in external.values()))
         witness_ids = [e['witness_id'] for e in external[tharbis]['evidence'] if 'witness_id' in e]
         self.assertEqual(witness_ids, ['josephus-antiquities'] * 2)
         broken = copy.deepcopy(self.data)
-        broken['claims'][-1]['pair'][1] = 'witness:unknown:tharbis'
+        next(c for c in broken['claims'] if c['id'] == tharbis)['pair'][1] = 'witness:unknown:tharbis'
         with self.assertRaisesRegex(ValueError, 'external witness basis'):
             validate(broken, self.passages, self.people)
+
+    def test_explicit_occurrence_bindings(self):
+        occ = 'occ:nu-12-1-ethiopian-wife'
+        at_verse = snapshot(self.data, self.passages, 'Nu 12:1')
+        self.assertEqual(at_verse['occurrences'][occ]['person_id'], 'ethiopian-wife-of-moses')
+        claim = next(c for c in at_verse['claims'] if c['id'] == 'identity-ethiopian-wife')
+        self.assertEqual(claim['pair'], [occ, 'person:zipporah'])
+        self.assertEqual(claim['relation'], 'unresolved')
+        self.assertNotIn(occ, snapshot(self.data, self.passages, 'Nu 11:35')['occurrences'])
+        for target, message in [('missing-person', 'unknown occurrence person'),
+                                ('balaam-son-of-beor', 'occurrence predates person')]:
+            broken = copy.deepcopy(self.data)
+            broken['occurrences'][occ]['person_id'] = target
+            with self.assertRaisesRegex(ValueError, message):
+                validate(broken, self.passages, self.people)

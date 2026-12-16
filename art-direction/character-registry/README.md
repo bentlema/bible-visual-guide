@@ -1,8 +1,8 @@
 # Character registry
 
-[Genesis](genesis-v1.json) · [Exodus](exodus-v1.json) · [Leviticus](leviticus-v1.json) · [Numbers](numbers-v1.json)
+[Genesis](genesis-v1.json) · [Exodus](exodus-v1.json) · [Leviticus](leviticus-v1.json) · [Numbers](numbers-v1.json) · [Deuteronomy](deuteronomy-v1.json)
 
-Each book records the chapters reviewed, returning people and new written profiles. A returning profile reference points to the original stable identity. The Numbers registry records its current chapter cutoff.
+Each book records the chapters reviewed, returning people and new written profiles. A returning profile reference points to the original stable identity. Leviticus, Numbers and Deuteronomy cover every chapter of their respective books. Numbered citations in each record support the facts stated there.
 
 ## Identity claims
 
@@ -16,3 +16,5 @@ Run `python3 scripts/identity_claims.py` from the checkout. Add `--cutoff 'Ex 40
 
 
 Read the relation within its scope. Existing unscoped records assess personal identity. A high-confidence shared named literary tradition assesses correspondence between texts only. A witness endpoint has the form `witness:<underlying-witness-id>:<figure>`. Its external basis identifies a dated witness and an exact locator. Editions of one inscription and sections of one work share their witness ID. External endpoints disappear from Scripture-only snapshots. Consume individual assessments directly without transitive merging or portrait assignment.
+
+After canonical profile intake, an occurrence may include an explicit `person_id`. The profile must already be anchored by that verse. For example, `occ:nu-12-1-ethiopian-wife` points to `ethiopian-wife-of-moses`. This records the subject of the occurrence. Claims involving Zipporah or Tharbis retain their separate assessments. Keep the occurrence ID in references and export only bindings on occurrences visible at the selected cutoff.

@@ -11,11 +11,13 @@
     },
     "occ:nu-31-8-hur-king-of-midian": {
       "passage": "Nu 31:8",
-      "wording": "Hur"
+      "wording": "Hur",
+      "person_id": "hur-king-of-midian"
     },
     "occ:nu-12-1-ethiopian-wife": {
       "passage": "Nu 12:1",
-      "wording": "Ethiopian woman"
+      "wording": "Ethiopian woman",
+      "person_id": "ethiopian-wife-of-moses"
     },
     "occ:nu-1-7-nahshon": {
       "passage": "Nu 1:7",
@@ -27,7 +29,56 @@
     },
     "occ:nu-22-5-balaam": {
       "passage": "Nu 22:5",
-      "wording": "Balaam the son of Beor"
+      "wording": "Balaam the son of Beor",
+      "person_id": "balaam-son-of-beor"
+    },
+    "occ:nu-26-12-nemuel": {
+      "passage": "Nu 26:12",
+      "wording": "Nemuel"
+    },
+    "occ:nu-26-13-zerah": {
+      "passage": "Nu 26:13",
+      "wording": "Zerah"
+    },
+    "occ:nu-26-16-ozni": {
+      "passage": "Nu 26:16",
+      "wording": "Ozni"
+    },
+    "occ:nu-26-24-jashub": {
+      "passage": "Nu 26:24",
+      "wording": "Jashub"
+    },
+    "occ:nu-26-38-ahiram": {
+      "passage": "Nu 26:38",
+      "wording": "Ahiram"
+    },
+    "occ:nu-26-39-shupham": {
+      "passage": "Nu 26:39",
+      "wording": "Shupham"
+    },
+    "occ:nu-26-39-hupham": {
+      "passage": "Nu 26:39",
+      "wording": "Hupham"
+    },
+    "occ:nu-26-40-ard": {
+      "passage": "Nu 26:40",
+      "wording": "Ard"
+    },
+    "occ:nu-26-40-naaman": {
+      "passage": "Nu 26:40",
+      "wording": "Naaman"
+    },
+    "occ:nu-26-42-shuham": {
+      "passage": "Nu 26:42",
+      "wording": "Shuham"
+    },
+    "occ:de-10-6-jaakan": {
+      "passage": "De 10:6",
+      "wording": "Jaakan"
+    },
+    "occ:de-26-5-syrian-ancestor": {
+      "passage": "De 26:5",
+      "wording": "A Syrian ready to perish"
     }
   },
   "claims": [
@@ -353,6 +404,449 @@
           "locator": "Jewish Antiquities 2.277",
           "url": "https://lexundria.com/j_aj/2.277/wst",
           "note": "Josephus separately names Zipporah in the return to Egypt."
+        }
+      ]
+    },
+    {
+      "id": "identity-zur-of-midian",
+      "pair": [
+        "person:zur-father-of-cozbi",
+        "person:zur-king-of-midian"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "Numbers calls Cozbi’s father Zur the head of a chief house in Midian and later names Zur among five Midianite kings. Their name and leadership roles allow the identification, but the list of kings gives neither kinship nor a reference to Cozbi.",
+      "first_supported": "Nu 31:8",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "context",
+          "locator": "Nu 25:15",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 25:15",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "context",
+          "locator": "Nu 25:18",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 25:18",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "context",
+          "locator": "Nu 31:8",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 31:8",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-nu-26-12-nemuel-and-jemuel",
+      "pair": [
+        "occ:nu-26-12-nemuel",
+        "person:jemuel"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "The two passages place the entries in the same tribal line. Their names differ, and neither passage explicitly identifies the two forms as referring to one person.",
+      "first_supported": "Nu 26:12",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Ge 46:10",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:10",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Nu 26:12",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 26:12",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-nu-26-13-zerah-and-zohar-son-of-simeon",
+      "pair": [
+        "occ:nu-26-13-zerah",
+        "person:zohar-son-of-simeon"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "The two passages place the entries in the same tribal line. Their names differ, and neither passage explicitly identifies the two forms as referring to one person.",
+      "first_supported": "Nu 26:13",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Ge 46:10",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:10",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Nu 26:13",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 26:13",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-nu-26-16-ozni-and-ezbon",
+      "pair": [
+        "occ:nu-26-16-ozni",
+        "person:ezbon"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "The two passages place the entries in the same tribal line. Their names differ, and neither passage explicitly identifies the two forms as referring to one person.",
+      "first_supported": "Nu 26:16",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Ge 46:16",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:16",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Nu 26:16",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 26:16",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-nu-26-24-jashub-and-job-son-of-issachar",
+      "pair": [
+        "occ:nu-26-24-jashub",
+        "person:job-son-of-issachar"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "The two passages place the entries in the same tribal line. Their names differ, and neither passage explicitly identifies the two forms as referring to one person.",
+      "first_supported": "Nu 26:24",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Ge 46:13",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:13",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Nu 26:24",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 26:24",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-nu-26-38-ahiram-and-ehi",
+      "pair": [
+        "occ:nu-26-38-ahiram",
+        "person:ehi"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "The two passages place the entries in the same tribal line. Their names differ, and neither passage explicitly identifies the two forms as referring to one person.",
+      "first_supported": "Nu 26:38",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Ge 46:21",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:21",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Nu 26:38",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 26:38",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-nu-26-39-shupham-and-muppim",
+      "pair": [
+        "occ:nu-26-39-shupham",
+        "person:muppim"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "The two passages place the entries in the same tribal line. Their names differ, and neither passage explicitly identifies the two forms as referring to one person.",
+      "first_supported": "Nu 26:39",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Ge 46:21",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:21",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Nu 26:39",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 26:39",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-nu-26-39-hupham-and-huppim",
+      "pair": [
+        "occ:nu-26-39-hupham",
+        "person:huppim"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "The two passages place the entries in the same tribal line. Their names differ, and neither passage explicitly identifies the two forms as referring to one person.",
+      "first_supported": "Nu 26:39",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Ge 46:21",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:21",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Nu 26:39",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 26:39",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-nu-26-40-ard-and-ard",
+      "pair": [
+        "occ:nu-26-40-ard",
+        "person:ard"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "Genesis lists Ard among Benjamin’s sons. Numbers lists a Ard among Bela’s sons. The matching name and house allow comparison, but the lists place the name at different genealogical levels.",
+      "first_supported": "Nu 26:40",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Ge 46:21",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:21",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Nu 26:40",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 26:40",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-nu-26-40-naaman-and-naaman",
+      "pair": [
+        "occ:nu-26-40-naaman",
+        "person:naaman"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "Genesis lists Naaman among Benjamin’s sons. Numbers lists a Naaman among Bela’s sons. The matching name and house allow comparison, but the lists place the name at different genealogical levels.",
+      "first_supported": "Nu 26:40",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Ge 46:21",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:21",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Nu 26:40",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 26:40",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-nu-26-42-shuham-and-hushim",
+      "pair": [
+        "occ:nu-26-42-shuham",
+        "person:hushim"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "The two passages place the entries in the same tribal line. Their names differ, and neither passage explicitly identifies the two forms as referring to one person.",
+      "first_supported": "Nu 26:42",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Ge 46:23",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:23",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Nu 26:42",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 26:42",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-de-jaakan-and-akan",
+      "pair": [
+        "occ:de-10-6-jaakan",
+        "person:akan"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "low",
+      "rationale": "The names sound similar, and Jaakan appears in an ancestral designation within a place name. Genesis gives Akan’s father and brothers; the Deuteronomy itinerary supplies no matching kinship or personal detail. The proposed identification remains open.",
+      "first_supported": "De 10:6",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "Ge 36:27",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 36:27",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "identifying",
+          "locator": "De 10:6",
+          "provenance": "KJV PCE",
+          "available_from": "De 10:6",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-de-syrian-ancestor-and-jacob",
+      "pair": [
+        "occ:de-26-5-syrian-ancestor",
+        "person:jacob"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "moderate",
+      "rationale": "Jacob went down into Egypt with his family. The confession describes an ancestor going down to Egypt with a few and recalls the growth of the nation there. Those details support Jacob as the referent, although the confession gives no personal name.",
+      "first_supported": "De 26:5",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Ge 46:5",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:5",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Ge 46:6",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:6",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Ge 46:7",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:7",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "De 26:5",
+          "provenance": "KJV PCE",
+          "available_from": "De 26:5",
+          "assessment_basis": true
         }
       ]
     }

@@ -73,6 +73,10 @@ def validate(data, passages, people):
         prefix = 'occ:' + ref.lower().replace(' ', '-').replace(':', '-') + '-'
         require(key.startswith(prefix) and len(key) > len(prefix), 'invalid occurrence ID')
         require(ref in passages and item['wording'].strip() and item['wording'] in passages[ref][1], 'unverified wording')
+        if 'person_id' in item:
+            person = item['person_id']
+            require(person in people, 'unknown occurrence person')
+            require(people[person] <= passages[ref][0], 'occurrence predates person')
     ids, pairs = set(), set()
     for claim in data['claims']:
         pair = claim['pair']
