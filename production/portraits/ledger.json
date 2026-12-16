@@ -16387,8 +16387,8 @@
       "owner_review": "pending",
       "receipt": {
         "path": "production/portraits/receipts/elkanah-son-of-korah-0ba37ff4a6d108c75c99d68183ecff5c.json",
-        "sha256": "25dd36e507d11753512edf6799da3b615cbc8c308f1bfb8ff3810a3f02d85923",
-        "bytes": 3039
+        "sha256": "56e696881225eb53781911e4d4e578022a416827b16bc460b82ec2f19c37c737",
+        "bytes": 2997
       }
     },
     "abiasaph": {
@@ -16432,8 +16432,8 @@
       "owner_review": "pending",
       "receipt": {
         "path": "production/portraits/receipts/abiasaph-f15033bd07e0121f35be91ca555b8744.json",
-        "sha256": "4b539105018c2891417ddd84b89236126aff8a560993b5f7e6ffe38e23eafb9d",
-        "bytes": 2961
+        "sha256": "72eab1e8e3354ea9f313d2f8c5d8bc3fed913a481fd104aeb1ed07f1eaf959f8",
+        "bytes": 2928
       }
     },
     "putiel": {
@@ -16477,8 +16477,8 @@
       "owner_review": "pending",
       "receipt": {
         "path": "production/portraits/receipts/putiel-6986cfe3911b9d97171d97dd4988ad68.json",
-        "sha256": "dd6d00234562137de9f24c9b66193385e3d47eb8384a4f20e6849d8ba48df5f1",
-        "bytes": 2917
+        "sha256": "4c8f4d17a50f8f4065f351de6373cc1fe8c4a9447767ef7fb75c9636fb7f19b9",
+        "bytes": 2884
       }
     }
   },
