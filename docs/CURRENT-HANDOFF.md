@@ -12,21 +12,19 @@ All four likenesses await Mark’s decisions. Refer to the exact ledger slots li
 
 ## Latest first portraits
 
-At 16:10 MST on December 15, three foreground workers saved **3 exact originals from 3 published dispatches**. Each original has a verified recovery copy and a labeled full-resolution key. [Review the portraits](../production/portraits/keys/20261215-zichri-elzaphan/README.md) · [Original and receipt fingerprints, individual keys and recovery refs](../production/portraits/keys/20261215-zichri-elzaphan/receipt.json).
+At 17:12 MST on December 15, three foreground workers saved 9 originals from 9 published dispatches. Each returned original has a verified recovery ref. The 9 full-size labeled keys and comparison are ready for owner review. [Review packet](../production/portraits/keys/20261215-zithri-assir/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-zithri-assir/receipt.json).
 
-| People | Published charge | Saved originals |
-| --- | --- | --- |
-| zichri, mishael, elzaphan | [59c5cb2e](https://github.com/bentlema/bible-visual-guide/commit/59c5cb2e18d4188ae27adc56ee6626d1dd57eb06) | [47966c97](https://github.com/bentlema/bible-visual-guide/commit/47966c97a71da62bbb9ddd46000515f93a596be5) |
+| People | Charge | Saved originals | Save validation |
+| --- | --- | --- | --- |
+| zithri, elisheba, amminadab | [cd2be359](https://github.com/bentlema/bible-visual-guide/commit/cd2be359a8691e0cbfda85d690766e78c7faa991) | [979f380b](https://github.com/bentlema/bible-visual-guide/commit/979f380bbc09ca4aa6cfc1ba5da453c135f9ed77) | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49680431510) |
+| naashon, nadab, abihu | [506b79b5](https://github.com/bentlema/bible-visual-guide/commit/506b79b5d905c3d73583b8d41d2b5076d0c0009a) | [8704fdb5](https://github.com/bentlema/bible-visual-guide/commit/8704fdb592d1a141e906615ecd84cf9e9f96a4b4) | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49680775013) |
+| eleazar, ithamar, assir | [5d28bd1f](https://github.com/bentlema/bible-visual-guide/commit/5d28bd1f8ba3474ec6cb27fdc133e5a3285129e3) | [8c0e37d9](https://github.com/bentlema/bible-visual-guide/commit/8c0e37d921e89a5014894eada0f6a5773be29bbd) | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49681106572) |
 
-**328 of 387 people approved. 37 portraits await owner review.** The [preceding nine and earlier packets](https://github.com/bentlema/bible-visual-guide/commit/e6e0529f6068405ef5f6f5ca7b60a709e21f5d43) remain available. Matred v1 stays held.
+**328 of 387 people approved. 46 portraits await owner review.** Matred v1 stays held. The four Genesis recovery portraits and all earlier undecided sheets remain available.
 
-At 16:18 MST, `python3 scripts/portrait_throughput.py` on [full main](https://github.com/bentlema/bible-visual-guide/commit/c2cd399364bde65cb81e335912c5f3c80a434471) verified 3 originals in one hour, 37 in six hours, 127 since Boise midnight and 190 in 24 hours across 189 distinct people. That is 89 people above 100/day and 111 below 300/day. Provider capacity is unknown.
+The preceding completed occurrence `0c35ccfd-12d4-832e-8567-4c5a31cf2c07` matched its three-person result, [Zichri–Elzaphan receipts](../production/portraits/keys/20261215-zichri-elzaphan/receipt.json) and [successful packet validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49671100341). Occurrence `4f952bbd-3398-8323-861c-b6cabf33770e` was in progress at intake. No interrupted or repeated image calls in this roster. Provider capacity is unknown.
 
-Occurrence `13469ba7-ac64-8323-acf4-51f9f16c9572` matched its completed nine-person result, the Libni–Nepheg receipts and [passing final CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49661366965). Occurrence `0c35ccfd-12d4-832e-8567-4c5a31cf2c07` was in progress at intake. No interrupted or repeated image calls in this batch.
-
-The [first save check](https://github.com/bentlema/bible-visual-guide/actions/runs/49670719023) caught a malformed dispatch fragment in Mishael’s receipt. The [correction](https://github.com/bentlema/bible-visual-guide/commit/39a6fe5a635b76185a5449be0b7f616aad196f5a) binds the receipt to the published charge and updates its ledger fingerprint. All three saved receipts passed the transaction validator against their charge after correction. All image bytes and recovery refs were preserved.
-
-The [corrective push passed CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49670865345). Its full validation finished with less time left than another measured charge, render, preservation and key cycle. The three foreground workers closed their slots. Six unused names received zero dispatches; select again from live main with fresh admissions, beginning with Zithri.
+On full main at [8c0e37d9](https://github.com/bentlema/bible-visual-guide/commit/8c0e37d921e89a5014894eada0f6a5773be29bbd), the throughput script verified 9 originals in one hour, 46 in six hours, 136 since Boise midnight, and 190 in 24 hours across 189 distinct people. The 24-hour identity count is 89 above 100 and 111 below 300.
 
 ## Earlier worker trials
 
@@ -39,7 +37,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-22 eligible first candidates remain. The next are **zithri, elisheba, amminadab, naashon, nadab, abihu, eleazar, ithamar, assir**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+13 eligible first candidates remain. The next are **elkanah-son-of-korah, abiasaph, putiel, putiel-daughter-wife-of-eleazar, phinehas-son-of-eleazar, joshua, hur, eliezer-son-of-moses, bezaleel, uri-father-of-bezaleel**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
