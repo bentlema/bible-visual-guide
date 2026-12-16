@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## December 15, 2026 · 11:14 p.m. Boise · Five Leviticus portraits ready for review
+
+The [five-person packet](../production/portraits/keys/20261215-leviticus-first-five/README.md) contains a labeled comparison, five full-resolution individual keys and an index of the exact originals and receipts. All five first versions await Mark’s likeness decision. The three foreground painters made five native calls in two rounds (three, then two). Five exact originals were saved. No image call was interrupted or retried, and no new identity needs recovery.
+
+| Charge | Verified originals |
+| --- | --- |
+| [First three](https://github.com/bentlema/bible-visual-guide/commit/3afe333c0581a51a2fe9357882adaae82c2809ee) | [Shelomith daughter of Dibri, Dibri, and Shelomith’s son](https://github.com/bentlema/bible-visual-guide/commit/5c273db317bc26b6ab03f5a85e8b0b119cea5e01) |
+| [Last two](https://github.com/bentlema/bible-visual-guide/commit/08b4c35ad71dc54b89bc6a00974577fce99b7eab) | [The son’s Egyptian father and the Israelite who strove with him](https://github.com/bentlema/bible-visual-guide/commit/c3fed85d9599e03423879629af18439098aed3da) |
+
+The [reviewed admission](https://github.com/bentlema/bible-visual-guide/commit/8a773e750ba51a4cf9c808defca84c2da32af2bd) binds the exact 15 inputs and a disjoint five-person Leviticus roster. Charge push checks [49731237432](https://github.com/bentlema/bible-visual-guide/actions/runs/49731237432) and [49732298241](https://github.com/bentlema/bible-visual-guide/actions/runs/49732298241) passed before release. Storage documentation advanced twice during those checks. Each worker verified its unchanged charge before its one call. Original-save push checks are [49731842923](https://github.com/bentlema/bible-visual-guide/actions/runs/49731842923) and [49732981829](https://github.com/bentlema/bible-visual-guide/actions/runs/49732981829). Independent editorial inspection of all five found no correction to flag.
+
+**Next authorized group.** Ten Numbers calls remain unused. Start a fresh five-person admission for Elizur son of Shedeur, Shedeur father of Elizur, Shelumiel son of Zurishaddai, Zurishaddai father of Shelumiel and Nethaneel son of Zuar. Use `python3 scripts/new_book_portraits.py status` on current main, fresh worker holds, and the [finite authorization](portrait-authorizations/20261215-leviticus-numbers-first-15.json). Generate each eligible ID once after publishing its charge and verifying its push check. The previous Leviticus roster is spent. Owner review of the five can proceed independently.
+
+Coordinator occurrence `02d079c0-df38-8329-be64-42cd5c55228f` followed completed occurrence `ef0e5495-1efc-8332-88d0-9f0528c5caa9`, whose result matched the verified project state. The hourly schedule is active. On full main at the [five-original checkpoint](https://github.com/bentlema/bible-visual-guide/commit/c3fed85d9599e03423879629af18439098aed3da), `python3 scripts/portrait_throughput.py` verified 5 originals in one hour, 18 in six hours, 154 since Boise midnight and 154 in 24 hours at 11:14 p.m. Boise. The 153 distinct people in 24 hours were 53 above 100 and 147 below 300. Numerical provider capacity is unknown. Genesis/Exodus remains 387 of 387 approved. Matred v1 and the previous worker and narrative holds remain in force.
+
 ## December 15, 2026 23:10 Boise · Asset inventory
 
 [Source checkpoint](https://github.com/bentlema/bible-visual-guide/commit/08b4c35ad71dc54b89bc6a00974577fce99b7eab). [Classification report](ASSET-LAYOUT.md) and [catalog](asset-layout.json) route every path in the 351d644 snapshot. 1,067 paths, 1,056 unique objects, 11 review-key aliases and six unidentified early studies retained separately. No uploads or new approvals. Next verify the pinned inventory and Isaac on the Mac before bulk copy. Continue publishing in Git. No scheduling, admissions or portrait budget changes in this update.

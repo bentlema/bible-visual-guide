@@ -72,11 +72,11 @@ def build(batch, people, source):
         sheet = Image.new("RGB", (cols * w, ((len(keys)+cols-1)//cols) * h), "#faf6ed")
         for i, key in enumerate(keys):
             sheet.paste(key, ((i % cols)*w + (w-key.width)//2, (i//cols)*h))
-        sheet.save(stage / "comparison.png")
+        sheet.save(stage / "comparison.jpg", quality=95, subsampling=0, optimize=True)
         render(Path.cwd(), items, stage / "preview.png")
         index = dict(scope=SCOPE, source_commit=source, members=items)
         for field in ("comparison", "preview"):
-            filename = field + ".png"
+            filename = "comparison.jpg" if field == "comparison" else "preview.png"
             index[field] = dict(pin(stage / filename), path=filename)
         (stage / "receipt.json").write_bytes(encoded(index))
         stage.rename(target)
