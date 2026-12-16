@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "categories": [
+    "people",
+    "charts-and-diagrams",
+    "maps",
+    "books",
+    "places",
+    "genealogies",
+    "timelines",
+    "architecture",
+    "artifacts",
+    "nature",
+    "culture-and-daily-life",
+    "symbols-and-types",
+    "animations",
+    "reference-material",
+    "branding",
+    "system"
+  ],
+  "assets": {
+    "production/portraits/originals/abraham.png": {
+      "sha256": "93267cb0de703d14b6f526735df0da8e80fcf57e73da9e0add8c4d93bbbe941f",
+      "key": "people/individuals/abraham/adult/v001/original.png"
+    },
+    "production/portraits/originals/lot.png": {
+      "sha256": "c03f1b0d7c30dcd76946f09165f693a8544de3aa42d40a8a561bd3a8c415386d",
+      "key": "people/individuals/lot/adult/v001/original.png"
+    },
+    "production/portraits/originals/sarah.png": {
+      "sha256": "b78af75ffedee02ea8cb46870569d544439ed414d3305e5ab7e7c8b99b36824f",
+      "key": "people/individuals/sarah/adult/v001/original.png"
+    },
+    "production/portraits/originals/hagar.png": {
+      "sha256": "e5dd38add4efaf11f0cce926855d593bd4dbdd00afb35b8ae1e211d00cf63225",
+      "key": "people/individuals/hagar/adult/v001/original.png"
+    },
+    "production/portraits/originals/ishmael.png": {
+      "sha256": "867517fc1603c3c8c14ad871ba1662155d78869a472fd6a965eb4ad00e7d6abe",
+      "key": "people/individuals/ishmael/adolescent/v001/original.png"
+    },
+    "production/portraits/originals/isaac.png": {
+      "sha256": "d14e6caac11842b9a22aa19d31d7cced7c53c9f07d2a28206ac7b01de0745630",
+      "key": "people/individuals/isaac/adult/v001/original.png"
+    },
+    "production/portraits/originals/rebekah.png": {
+      "sha256": "48faa3f77fa7cfcfde89c754254408a12bc98ff769b06ac69aaf74617a35e02f",
+      "key": "people/individuals/rebekah/young/v001/original.png"
+    },
+    "production/portraits/originals/laban.png": {
+      "sha256": "4937cbdae5e6404c9c12d501ce79ff6b150a05ae05da452aa05c995ada9f8a8f",
+      "key": "people/individuals/laban/adult/v001/original.png"
+    },
+    "production/portraits/originals/esau.png": {
+      "sha256": "0b3d18b8e4ef883f18de2914c26eb704d9ff029012a3c022e938716a98453e95",
+      "key": "people/individuals/esau/adult/v001/original.png"
+    },
+    "production/portraits/originals/jacob.png": {
+      "sha256": "9c555417593a0684554f807bf478cf14d11363b4f569fe8da0c9d43e4711e934",
+      "key": "people/individuals/jacob/adult/v001/original.png"
+    },
+    "production/portraits/originals/leah.png": {
+      "sha256": "d8b17091b43221a6704f96e5442074c55721c92c5909510976aba1f230617bcb",
+      "key": "people/individuals/leah/young/v001/original.png"
+    },
+    "production/portraits/originals/rachel.png": {
+      "sha256": "508f0542799160da6ce2f30f1e966eb5ebe5740b5fc9a8d4ceabbe3226859764",
+      "key": "people/individuals/rachel/young/v001/original.png"
+    }
+  }
+}

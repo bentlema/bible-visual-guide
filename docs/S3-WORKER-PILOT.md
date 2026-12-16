@@ -1,6 +1,8 @@
 # Testing Amazon S3 uploads from Visual Bible workers
 
-**December 15, 2026 · Deferred.** Mark asked to retain this proposal for future reference. Continue publishing originals as ordinary Git blobs under the [existing storage decision](STORAGE-ARCHITECTURE-OPTIONS.md). No AWS resources, billing, worker changes, image calls or migration are authorized by this note.
+**Storage update.** The [approved asset layout](ASSET-LAYOUT.md) governs production objects. The separate worker test remains pending.
+
+**December 15, 2026 · Earlier proposal.** Mark asked to retain this proposal for future reference. Continue publishing originals as ordinary Git blobs under the [existing storage decision](STORAGE-ARCHITECTURE-OPTIONS.md). No AWS resources, billing, worker changes, image calls or migration are authorized by this note.
 
 **First question when work resumes:** Can an unattended worker read the exact PNG in its workspace, upload it to a private bucket and recover identical bytes in a fresh run? Test that before building a storage adapter or moving any artwork.
 
@@ -16,12 +18,12 @@
 
 ## Preferred design to evaluate
 
-Keep the queue, identifiers, profiles, exact prompts, approvals, manifests, checksums and receipts in GitHub. Store full-resolution originals in private S3. Map each logical version (for example, `portraits/genesis/adam/v1`) to a key such as `originals/sha256/<first-two-hex>/<sha256>.png`. Keep previews separate. Record the bucket, key, S3 version ID, SHA-256, byte count, media type, dimensions and attempt ID in the Git receipt.
+Keep the queue, identifiers, profiles, exact prompts, approvals, manifests, checksums and receipts in GitHub. Store full-resolution originals in private S3. Use the catalog key for each logical version, for example `people/individuals/isaac/adult/v001/original.png`. Keep previews separate. Record the bucket, key, S3 version ID, SHA-256, byte count, media type, dimensions and attempt ID in the Git receipt.
 
 1. **Identity.** If available to the intended worker, choose **Work in → Cloud → Create environment** for this repository. In the saved environment select **Advanced → OIDC → Add**. Configure an [AWS IAM OIDC provider and role](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_roles_create_for-idp_oidc.html) using the displayed issuer, audience and subject conditions. Restrict trust to the intended workload. AWS STS supplies short-lived credentials. Keep long-lived keys out of tasks, Git and logs.
 2. **Network.** Allow the required identity and service endpoints separately. Oregon examples are `sts.us-west-2.amazonaws.com` and `<bucket>.s3.us-west-2.amazonaws.com`. Save and publish the environment, then check a fresh task. Confirm which environment the scheduled worker actually uses.
 3. **Storage.** Proposed Terraform settings include `us-west-2`, S3 Standard, Block Public Access, SSE-S3, versioning and a budget alert. `bentlema-bible-visual-guide` and `OpenAIVisualBibleWorker` are example production names. Use a separate disposable test bucket for the pilot.
-4. **Access.** Grant only `s3:GetObject` and `s3:PutObject` on `arn:aws:s3:::<test-bucket>/pilot/*`. Keep deletion and production paths outside the role. [Enforce conditional writes](https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes-enforce.html) on the test prefix. A client flag alone cannot prevent another writer from overwriting an object. [S3 server-side copies](https://docs.aws.amazon.com/AmazonS3/latest/API/API_CopyObject.html) generally need source read and destination write access. AWS documents limitations for `CopyObject` on prefixes enforcing conditional writes, so use `PutObject` for this test.
+4. **Access.** Grant only `s3:GetObject` and `s3:PutObject` on `arn:aws:s3:::<test-bucket>/system/worker-tests/*`. Keep deletion and production paths outside the role. [Enforce conditional writes](https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes-enforce.html) on the test prefix. A client flag alone cannot prevent another writer from overwriting an object. [S3 server-side copies](https://docs.aws.amazon.com/AmazonS3/latest/API/API_CopyObject.html) generally need source read and destination write access. AWS documents limitations for `CopyObject` on prefixes enforcing conditional writes, so use `PutObject` for this test.
 
 ## Pilot after Mark approves scope and costs
 
@@ -30,7 +32,7 @@ Use the existing [Naaman v1 PNG](https://github.com/bentlema/bible-visual-guide/
 Example with AWS CLI v2, the isolated test bucket in `TEST_BUCKET`, and a unique `RUN_ID` for the trial. Reuse the same key for the duplicate check.
 
 ```bash
-key="pilot/${RUN_ID}/naaman-v1.png"
+key="system/worker-tests/${RUN_ID}/naaman-v1.png"
 aws s3api put-object --bucket "$TEST_BUCKET" --key "$key" \
   --body production/portraits/originals/naaman.png \
   --content-type image/png --checksum-algorithm SHA256 --if-none-match '*'

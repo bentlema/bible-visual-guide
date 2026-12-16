@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## December 15, 2026 23:02 Boise · Storage decision
+
+[Source checkpoint](https://github.com/bentlema/bible-visual-guide/commit/3afe333c0581a51a2fe9357882adaae82c2809ee). Mark adopted the [16-category asset layout](ASSET-LAYOUT.md). The [catalog](asset-layout.json) pins 12 initial portrait routes. The [updated migration check](https://github.com/bentlema/terraform/commit/e6675b6203b99f6d88ef6d75176e1b7c88dbc3a9) uses people/individuals/isaac/adult/v001/original.png. Next verify the inventory, then a versioned single-object round trip. No live writes or changes to worker scheduling, portrait authorization or Git publication in this decision.
+
 ## December 15, 2026 · 10:46 p.m. Boise · Input preparation
 
 [Source](https://github.com/bentlema/bible-visual-guide/commit/31a4a1f445766583eb655bb18c6e8588264ca1ae). The [candidate input packet](portrait-authorizations/20261215-leviticus-numbers-inputs.json) contains three groups of five unique prompts with exact registry blob references. Coordinator 000003 has the finite authorization in its saved instructions and remains enabled hourly. The immediate foreground pass prepared inputs only. The existing portrait_queue.py restricts its reviewed manifest to Genesis and Exodus and binds its review to the adapter. Prepare a separately reviewed new-book admission without invalidating the historical manifest or its review. No charge, rendering or publication of originals yet.
