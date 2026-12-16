@@ -22,6 +22,16 @@ def report(root, at):
     cutoff = at - timedelta(hours=24)
     midnight = at.astimezone(ZoneInfo('America/Boise')).replace(hour=0, minute=0, second=0, microsecond=0)
     entries = json.loads((root/'production/portraits/ledger.json').read_bytes())['assignments']
+    batch = root / 'production/portraits/20261215-leviticus-numbers-first-15'
+    for path in (batch / 'receipts').glob('*.json'):
+        data = path.read_bytes()
+        receipt = json.loads(data)
+        person = receipt['person_id']
+        charge = batch / 'charges' / (path.stem + '.json')
+        if person != path.stem or person in entries or hashlib.sha256(charge.read_bytes()).hexdigest() != receipt['charge_sha256']:
+            raise ValueError("Conflicting new-book receipt")
+        entries[person] = dict(state='saved', saved_at=receipt['saved_at'], original=receipt['original'],
+                               receipt=dict(path=str(path.relative_to(root)), bytes=len(data), sha256=hashlib.sha256(data).hexdigest()))
     counts = {'last_hour': 0, 'last_6_hours': 0, 'today_boise': 0, 'last_24_hours': 0}
     hashes = set()
     identities = set()
