@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## December 16, 2026 · Final five authorized Numbers portraits ready for review
+
+The [Zuar–Ammihud review packet](../production/portraits/keys/20261216-numbers-zuar-ammihud/README.md) contains Zuar, Eliab, Helon, Elishama and Ammihud, with exact original links, full-resolution labeled keys and comparisons. All five key crops matched the decoded originals pixel for pixel. The independent reviewer flagged Zuar and Helon as the closest pair. Both have gray curls, a similar pose and striped mantles. Zuar has a heavier brow and a longer, fuller beard. The reviewer flagged no anatomy or composition correction.
+
+Three directly addressed painters used [fresh reviewed assignments](https://github.com/bentlema/bible-visual-guide/commit/bceaa1cfa047c04d1b4cddac33145cff36e1acf7). Five native dispatches produced five verified originals in rounds of three and two. Every returned original had a private checkpoint and matching Git recovery blob. Zero interruptions, ambiguous calls or retries. Numerical provider capacity unknown.
+
+| Round | Charge and passing push check | Exact originals and receipts |
+| --- | --- | --- |
+| Zuar, Eliab, Helon | [Charge](https://github.com/bentlema/bible-visual-guide/commit/461773ba1a96ff466f4270a29b705a9e86450d09) · [CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49749020017) | [Save](https://github.com/bentlema/bible-visual-guide/commit/8a5ecfb8ea22346870abfadf27c8eaff4e965716) · [CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49749807423) |
+| Elishama, Ammihud | [Charge](https://github.com/bentlema/bible-visual-guide/commit/d717d45c1ee137e8856a0fb258fb482d4463490d) · [CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49750356255) | [Save](https://github.com/bentlema/bible-visual-guide/commit/d3ce29a288c427f22e413b0ee578643e06d7bd3b) · [CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49751022132) |
+
+At 1:13 a.m. Boise, `python3 scripts/portrait_throughput.py` on the full two-original save checkpoint verified 5 originals in one hour, 16 in six hours, 10 since Boise midnight and 155 originals across 155 people in 24 hours. That is 55 above the 100/day target and 145 below 300/day.
+
+Occurrence `476ffd43-8ebc-832b-9ea1-24457da9eb8c` reconciled the preceding completed result `94825477-636c-8320-a551-1d8346ae7e05` to its five Numbers receipts. All 15 authorized initial portraits are now saved and pending owner likeness review across three packets. Both this admission and the allocation are spent. The 97-chapter inventory, 128 new profiles and 21 identity claims are complete; Genesis/Exodus remains 387/387 approved. No new isolated failure. Matred v1 remains held. The hourly Coordinator continues reconciling owner decisions and checking for newly authorized work. Historical workers and narrative release remain held.
+
 ## December 16, 2026 · Initial bulk S3 migration completed
 
 Mark reported the final Mac migration result: `PASS: 1056 versioned objects verified byte-for-byte for 1067 paths`. This exactly matches the initial pinned source snapshot at `351d64478f35c287cb4ab43b6a97183c6f032aef` and complete catalog of 1,067 source paths, 1,056 unique objects, and 11 duplicate-path aliases. The pinned catalog lists 2,468,958,822 unique bytes. The bulk tool verifies exact bytes on a version-specific S3 download for every distinct object. Evidence is the owner-reported completion line, not an independent receipt/bucket audit.
