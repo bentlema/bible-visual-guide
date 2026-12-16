@@ -1,0 +1,12 @@
+{
+  "source": {
+    "path": "production/portraits/incidents/batches/nun-6er538bh/source.json",
+    "sha256": "a73fd613a975b148ee843e7e83eb02e4c429596979c3fabf363bd9c30d26be3a",
+    "bytes": 1855
+  },
+  "scope": "one-worker-first-portrait-batch",
+  "reviewer": "/root/reviewer",
+  "review_url": "https://github.com/bentlema/bible-visual-guide/blob/main/production/portraits/incidents/batches/nun-6er538bh/review.json",
+  "decision": "verified",
+  "findings": "Verified Nun as the sole eligible identity on bc8f9c47, the finite one-call scope, implementation and input pins, worker holds and expiry."
+}
