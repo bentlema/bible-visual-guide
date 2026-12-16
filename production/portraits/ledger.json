@@ -16082,7 +16082,7 @@
       "dispatch": "ed9f9f50919f8ffb3ca69ccf9cb82cae",
       "worker": "foreground",
       "session": "session-one-dvw2uwd5",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-16T00:08:06+00:00",
       "assigned_from": "979f380bbc09ca4aa6cfc1ba5da453c135f9ed77",
       "execution_kind": "independent-portrait-batch",
@@ -16101,7 +16101,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "a1fb568b1aac9cd6f20b0d43a9b27ab2e5d607133da5a001ada49b752ab32a96"
+      "profile_record_sha256": "a1fb568b1aac9cd6f20b0d43a9b27ab2e5d607133da5a001ada49b752ab32a96",
+      "dispatch_head": "506b79b5d905c3d73583b8d41d2b5076d0c0009a",
+      "saved_at": "2026-12-16T00:09:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/naashon.png",
+        "sha256": "682ff4310dff10b4f3f8407f3bcb0758820f7b5ed1dc4268c109689a18a4a6bd",
+        "bytes": 3399734
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/naashon-e8223e19e0fe0323059e66274732c3e8.json",
+        "sha256": "4f2b2c63abdc9520be56cba864e93b7599ff7c54137d5c891a4cd460fb1d7abf",
+        "bytes": 2967
+      }
     },
     "nadab": {
       "id": "5934d95e461888c9dd878db30190a02f",
@@ -16109,7 +16127,7 @@
       "dispatch": "ec5e05308df8395fa99d178853ab1c2a",
       "worker": "foreground",
       "session": "d70bec48f05a4911bda06529af737c7c",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-16T00:08:06+00:00",
       "assigned_from": "979f380bbc09ca4aa6cfc1ba5da453c135f9ed77",
       "execution_kind": "independent-portrait-batch",
@@ -16128,7 +16146,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "d7b6eb114be4c6feeddec5736d4bb5cc71dbe0b0c636ba71e82c8a29cd33406e"
+      "profile_record_sha256": "d7b6eb114be4c6feeddec5736d4bb5cc71dbe0b0c636ba71e82c8a29cd33406e",
+      "dispatch_head": "506b79b5d905c3d73583b8d41d2b5076d0c0009a",
+      "saved_at": "2026-12-16T00:09:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/nadab.png",
+        "sha256": "4672e7062ca3ea8f4eb0fde42622e78c1af1d5bc3ab02db1c614c166d06e894c",
+        "bytes": 3484596
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/nadab-bcd25fb72ac518020112920c21a004d7.json",
+        "sha256": "42f70958d9d1e8a9202a31946c1b536d53fd9b54053b3312dd233b5654fb18ce",
+        "bytes": 3027
+      }
     },
     "abihu": {
       "id": "e60eac83dfae37fd7741c8d913665345",
@@ -16136,7 +16172,7 @@
       "dispatch": "b5c365541be51024bb2ff2f5968df939",
       "worker": "foreground",
       "session": "112bb8a8-5639-43f7-a66e-3b97694d1ecb",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-16T00:08:06+00:00",
       "assigned_from": "979f380bbc09ca4aa6cfc1ba5da453c135f9ed77",
       "execution_kind": "independent-portrait-batch",
@@ -16155,7 +16191,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "09aecaf696c88d7db92bc58a2fa83c5be907e0a16247ca5c45c9c81886f7bf1b"
+      "profile_record_sha256": "09aecaf696c88d7db92bc58a2fa83c5be907e0a16247ca5c45c9c81886f7bf1b",
+      "dispatch_head": "506b79b5d905c3d73583b8d41d2b5076d0c0009a",
+      "saved_at": "2026-12-16T00:09:46+00:00",
+      "original": {
+        "path": "production/portraits/originals/abihu.png",
+        "sha256": "81ca53837595cde788e0369cd63fda9c43e444df1c1de216c8e4ddfa81ff42d2",
+        "bytes": 3599245
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/abihu-227ed60f624506931b49682d2fbb048e.json",
+        "sha256": "b7f5ea737b9f9adbcfc3cd2549403342ce2812c8200cea1b8e2037f68313f97b",
+        "bytes": 3065
+      }
     }
   },
   "retired_zero_call_assignments": {
