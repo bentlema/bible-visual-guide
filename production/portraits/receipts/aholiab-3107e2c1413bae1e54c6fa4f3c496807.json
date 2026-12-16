@@ -1,0 +1,49 @@
+{
+  "person_id": "aholiab",
+  "id": "f195b426acf137177f7efc116fb772ca",
+  "attempt": "3107e2c1413bae1e54c6fa4f3c496807",
+  "dispatch": "73a99e0edb1038d17bc829bc94d47e9a",
+  "worker": "foreground",
+  "session": "worker-b-hi7ezewr",
+  "state": "saved",
+  "authorized_at": "2026-12-16T02:10:15+00:00",
+  "assigned_from": "18a224c0a13980352964bfb03e8f5f9a27d41dd1",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-exodus-b-hi7ezewr/admission.json",
+    "sha256": "eb56802920be723fdad6d0e5d3f4fb8fac39522e2e807ac3cc5609e1b8b81ab2",
+    "bytes": 440
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/aholiab-v1.txt",
+    "bytes": 1170,
+    "sha256": "28311b0fa0614e6d5fe4457e25078d7b853896ab40b06d41677bd5da3f413b46"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "8bcf2188fc2f9387e1bdbf4031146218c5993b85af24a673ec19da1e3e74544e",
+  "dispatch_head": "88408fc83c7e29ef6fbc0d61613a854a5d78cd9f",
+  "saved_at": "2026-12-16T02:11:46+00:00",
+  "original": {
+    "path": "production/portraits/originals/aholiab.png",
+    "sha256": "66f114886b1e55153b8483f8e8bf751f4f93717cbb28bfd084d72bcd068179a9",
+    "bytes": 3442756
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Aholiab. Identity in Exodus 31:6: Son of Ahisamach of Dan, engraver, workman and embroiderer. Physical details below are proposed artistic choices unless the passage states them. Face: Wedge-shaped face, round high cheekbones, near-horizontal nose bridge and level tapered brows. Eyes: walnut brown. Complexion: medium brown with warm olive undertones. Hair: dark close curls with a rounded hairline. Apparent stage and build: Adult artisan of compact build. Clothing: Plain woven tunic with a narrow dyed border. Facial hair: thicker beard at the chin, cheeks closely trimmed. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/88408fc83c7e29ef6fbc0d61613a854a5d78cd9f",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-16T02:10:48Z",
+  "returned_at": "2026-12-16T02:11:10Z"
+}

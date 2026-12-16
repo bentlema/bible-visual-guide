@@ -1,0 +1,49 @@
+{
+  "person_id": "uri-father-of-bezaleel",
+  "id": "73f6ad8671ad9b87727f3a66a8de7b94",
+  "attempt": "b63692ab2e8bfc5f866376acb0d40d95",
+  "dispatch": "cdb7b241f276e21d5155d0197010b353",
+  "worker": "foreground",
+  "session": "vb-a-k1yu6n3u",
+  "state": "saved",
+  "authorized_at": "2026-12-16T02:10:15+00:00",
+  "assigned_from": "18a224c0a13980352964bfb03e8f5f9a27d41dd1",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-final-exodus-a-k1yu6n3u/admission.json",
+    "sha256": "4c7c8b93edf7f852bbffcaec790ea64f58f1d925225c0e6f44567976f4e16c3b",
+    "bytes": 452
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/uri-father-of-bezaleel-v1.txt",
+    "bytes": 1153,
+    "sha256": "2724ddba79da934443e86fc383011ea7dab48ced24bded699e87d52271e35452"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "a7e4a028ccde2274d60a075859f36135f19b8e837d08ab7b80851fb9c81b38e5",
+  "dispatch_head": "88408fc83c7e29ef6fbc0d61613a854a5d78cd9f",
+  "saved_at": "2026-12-16T02:11:46+00:00",
+  "original": {
+    "path": "production/portraits/originals/uri-father-of-bezaleel.png",
+    "sha256": "9605a888a250ee33107284c01ab9122761e7ce3d9429277dae54c1c3049e4125",
+    "bytes": 3592667
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Uri father of Bezaleel. Identity in Exodus 31:2: Father of Bezaleel, son of Hur. Physical details below are proposed artistic choices unless the passage states them. Face: Deep-set eyes and a high nose bridge like Bezaleel; wider lower jaw and more convex brow. Eyes: almost black-brown. Complexion: warm brown with copper undertones. Hair: strongly curled dark hair with an even hairline. Apparent stage and build: Adult father, long-necked silhouette. Clothing: Simple woven flax with a russet selvedge. Facial hair: dark short beard, rounded below the chin. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/88408fc83c7e29ef6fbc0d61613a854a5d78cd9f",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-16T02:10:57Z",
+  "returned_at": "2026-12-16T02:11:17Z"
+}
