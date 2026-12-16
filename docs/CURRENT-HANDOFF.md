@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 16, 2026 · 3:02 p.m. Boise
+
+All 402 authorized identities have approved likenesses and zero reviews are open. The Genesis/Exodus selector returned an empty roster. All five Leviticus and ten Numbers first calls are spent. The next portrait requires a new finite authorization. Written intake is complete across 97 chapters, with 128 new profiles and 21 validated identity claims. Matred v1 remains held.
+
+Occurrence `27f4eb16-c7e8-8329-a384-69ac931300a0` matched the preceding completed result `ced4aaa6-13d4-8332-9500-66b75e4ee70e` to its [published handoff](https://github.com/bentlema/bible-visual-guide/blob/42121a52f9ba5068222959bd31ee8797effd1397/docs/CURRENT-HANDOFF.md) and successful push check. One independent roster reviewer confirmed all three receipt blobs and the 15 approvals in order. The Coordinator verified 82 file fingerprints. Nine portrait, identity and inventory tests passed. No painters, dispatches, new saves, interruptions or new recovery cases. Numerical provider capacity is unknown. The hourly Coordinator remains active.
+
+At 3:02 p.m. Boise, `python3 scripts/portrait_throughput.py` verified 49 originals across 49 people in 24 hours, 51 below 100 and 251 below 300. Ten originals were saved since Boise midnight, zero in six hours and zero in one hour.
+
 ## December 16, 2026 · 1:58 p.m. Boise
 
 All 402 authorized identities have approved likenesses, including the five Leviticus and ten Numbers portraits. Zero reviews remain open. The live Genesis/Exodus selector returned no candidates, and all 15 new-book calls are spent. The next portrait requires a new finite authorization. Matred v1 remains held. Written intake covers all 97 chapters with 128 new profiles and 21 validated identity claims.
