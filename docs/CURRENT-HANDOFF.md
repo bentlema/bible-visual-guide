@@ -1,12 +1,12 @@
 # Current handoff — Visual Bible Guide
 
-## December 16, 2026 · 7:57 a.m. Boise reconciliation
+## December 16, 2026 · 8:58 a.m. Boise reconciliation
 
-All 15 authorized first portraits have a unique charge and saved original on [verified main](https://github.com/bentlema/bible-visual-guide/commit/edb06a437e3562d639f7ae4c90b92fad11520c89). One independent reviewer matched the three packet rosters to the finite authorization and the ten recorded v1 decisions to the approved packet fingerprints. Approved coverage is 397 distinct people. [Zuar, Eliab, Helon, Elishama and Ammihud](../production/portraits/keys/20261216-numbers-zuar-ammihud/README.md) await review. All authorized calls are spent. The next image dispatch requires a new finite authorization. Written coverage is complete across 97 chapters and 128 profiles. All nine transaction, registry and identity-claim tests passed and 21 claims validated.
+At [intake main](https://github.com/bentlema/bible-visual-guide/commit/b97e79a6e55dfb8c812cd129e68595d3e3d641fd), all 15 authorized new-book originals matched their charges and receipts. One independent reviewer confirmed the roster order and the ten recorded v1 approvals. Approved coverage is 397 people. [Zuar, Eliab, Helon, Elishama and Ammihud](../production/portraits/keys/20261216-numbers-zuar-ammihud/README.md) await a likeness decision. New painting requires another finite authorization. The written inventory covers all 97 chapters, with 128 new profiles and 21 identity claims. All nine transaction, registry and identity-claim tests passed.
 
-The preceding completed occurrence `f911a7ad-1f5c-8333-b4b3-3692d4759cef` reported zero dispatches and saves and linked the verified main checkpoint above. Its [push check passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49813773081). Current occurrence `2d052baa-4944-832a-a219-9a524f5220b4` was in progress at inspection. One reviewer, zero painters, zero dispatches, zero new saves, zero interruptions or new recovery cases. Numerical provider capacity remains unknown. The hourly Coordinator remains active.
+Occurrence `246541b4-dbbc-8321-82ae-22f6b71a3fea` matched the preceding completed result `2d052baa-4944-832a-a219-9a524f5220b4` to the intake commit and its [passing push check](https://github.com/bentlema/bible-visual-guide/actions/runs/49826324024). One reviewer, zero painters, zero dispatches, zero new saves, zero interruptions and zero new recovery cases. Numerical provider capacity remains unknown. The hourly Coordinator is active.
 
-At 7:57 a.m. Boise, `python3 scripts/portrait_throughput.py` verified 0 originals in one hour, 0 in six hours, 10 since Boise midnight and 101 across 101 people in 24 hours. The daily count is 1 above 100 and 199 below 300.
+At 8:58 a.m. Boise, `python3 scripts/portrait_throughput.py` verified 0 originals in one hour, 0 in six hours, 10 since Boise midnight and 92 across 92 people in 24 hours. The daily count is 8 below 100 and 208 below 300.
 
 ## December 16, 2026 · Ten owner approvals recorded
 
