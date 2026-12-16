@@ -98,3 +98,7 @@ Phased later work:
 - Backblaze B2 pricing: https://www.backblaze.com/cloud-storage/pricing
 
 This record is a decision aid, not a completed implementation or a cost quote. No external storage service, new billing, or credentials have been enabled.
+
+## Accepted decision update — December 16, 2026
+
+Mark selected verified S3 cutover as the moment the hard no-new-asset-binaries-in-Git rule takes effect. All future asset binaries and rendered derivatives must live outside Git; Git is the metadata and code control plane only. Git LFS, per-book asset repos, temporary binary staging commits and committing artwork for an Actions uploader are not acceptable steady-state solutions. Existing approved Git production may continue in the transition until direct upload is verified; preserve earlier Git originals until recovery and cutover acceptance. See [asset layout](ASSET-LAYOUT.md#hard-post-cutover-storage-boundary-accepted-december-16-2026) for the enforcement and recovery boundary.
