@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Asset migration checkpoint · December 15, 2026
+
+Mark verified all 1,067 mapped paths in the pinned inventory (1,056 unique files, 2,468,958,822 bytes) and the live versioned Isaac round trip at `people/individuals/isaac/adult/v001/original.png`. Tested catalog: [27fdc79](https://github.com/bentlema/bible-visual-guide/commit/27fdc792c13f4058f2afbb2caefae6d910b533a6). [Terraform PR #4](https://github.com/bentlema/terraform/pull/4) contains the resumable bulk copy. The remaining snapshot copy, receipt reconciliation, scheduled worker access and gallery cutover are pending. The snapshot does not include the five newer Leviticus portraits. Continue publishing in Git and retain all originals.
+
 ## December 15, 2026 · 11:14 p.m. Boise · Five Leviticus portraits ready for review
 
 The [five-person packet](../production/portraits/keys/20261215-leviticus-first-five/README.md) contains a labeled comparison, five full-resolution individual keys and an index of the exact originals and receipts. All five first versions await Mark’s likeness decision. The three foreground painters made five native calls in two rounds (three, then two). Five exact originals were saved. No image call was interrupted or retried, and no new identity needs recovery.
