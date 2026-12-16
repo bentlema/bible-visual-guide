@@ -1,0 +1,49 @@
+{
+  "person_id": "putiel-daughter-wife-of-eleazar",
+  "id": "39f09086482427dc942dddece5d49146",
+  "attempt": "ef014d884bb47b97c2dc94b6c9ed899b",
+  "dispatch": "26133c1b9f1b12f1d4e9d435ba827624",
+  "worker": "foreground",
+  "session": "vb-a-k1yu6n3u",
+  "state": "saved",
+  "authorized_at": "2026-12-16T02:04:57+00:00",
+  "assigned_from": "008701b7fd8b93b734e877f32bb593669f03c358",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-final-exodus-a-k1yu6n3u/admission.json",
+    "sha256": "4c7c8b93edf7f852bbffcaec790ea64f58f1d925225c0e6f44567976f4e16c3b",
+    "bytes": 452
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/putiel-daughter-wife-of-eleazar-v1.txt",
+    "bytes": 1160,
+    "sha256": "4e9e119fbeaf37a8bbef349ee7dab18d2a9916bf229d1ed181017f063681ac36"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "d5467379fbee2e057c4c87769369fb0dbfbf46c1977bcbe7f549ea6fe37a957a",
+  "dispatch_head": "a8d12518c6fc29b605ebbc6df7c51c046f3dbc55",
+  "saved_at": "2026-12-16T02:07:04+00:00",
+  "original": {
+    "path": "production/portraits/originals/putiel-daughter-wife-of-eleazar.png",
+    "sha256": "0634ce08e453bee270988e9280497173cefa1f8e4edceaeafa30bd5d26832f6e",
+    "bytes": 3445937
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Daughter of Putiel married to Eleazar. Identity in Exodus 6:25: One daughter of Putiel is distinguished as Eleazar’s wife and the mother of Phinehas. Physical details below are proposed artistic choices unless the passage states them. Face: High rounded forehead, widely spaced eyes, full mouth like her father, with a firmer oval chin. Eyes: golden brown. Complexion: muted olive-brown with golden highlights. Hair: dark loose waves swept back from a low hairline. Apparent stage and build: Adult mother, slender frame. Clothing: Pale flax and a deep walnut shawl. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/a8d12518c6fc29b605ebbc6df7c51c046f3dbc55",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-16T02:06:09Z",
+  "returned_at": "2026-12-16T02:06:31Z"
+}
