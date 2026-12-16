@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 16, 2026 · 4:57 p.m. Boise
+
+All 402 authorized people have approved likenesses. All 373 Genesis/Exodus manifest entries have an attempt. One independent reviewer matched the three new-book approval packets to all 15 authorized IDs in order. The Coordinator verified their pinned files, including the displayed Zuar–Ammihud preview and comparison. All nine transaction, registry and identity-claim tests passed. Zero reviews are open. The written inventory covers 97 chapters with 128 new profiles and 21 identity claims. The next portrait requires a new finite authorization. Matred v1 remains held.
+
+Occurrence `f8b5af55-6060-8329-89c0-31c15a0fb1c4` matched the preceding completed occurrence `a0ce8dc9-e5b8-8320-8201-791e653926d5` and its result to [published main](https://github.com/bentlema/bible-visual-guide/commit/d6f4a4009ddb59ef4325f9a0fb793defdf7f69e6) and [passing push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49926753571). Zero painters, dispatches, saves, interruptions or new recovery cases. Numerical provider capacity is unknown. The hourly Coordinator remains active.
+
+At 4:57 p.m. Boise, `python3 scripts/portrait_throughput.py` verified 37 originals across 37 people in 24 hours, 63 below 100 and 263 below 300. Ten were saved since local midnight, zero in six hours and zero in one hour.
+
 ## December 16, 2026 · 3:59 p.m. Boise
 
 All 402 authorized identities have approved likenesses. Zero reviews are open. All 373 Genesis/Exodus manifest entries have an attempt, and all five Leviticus and ten Numbers calls are spent. The next portrait requires a new finite authorization. Written intake covers all 97 chapters with 128 new profiles and 21 identity claims. Matred v1 remains held separately from her approved v2.
