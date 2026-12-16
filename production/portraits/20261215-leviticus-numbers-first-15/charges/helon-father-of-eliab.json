@@ -1,0 +1,13 @@
+{
+  "person_id": "helon-father-of-eliab",
+  "name": "Helon",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/helon-father-of-eliab/profile",
+  "reference": "Numbers 1:9",
+  "prompt": "Helon. Identity in Numbers 1:9: Father of Eliab, the captain representing Zebulun. The captain acts in the muster; his father is named for identification. Physical details below are proposed artistic choices unless the passage states them. face: Broad forehead and narrow chin. hair: Tight grey curls. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+  "scope": "20261215-leviticus-numbers-first-15",
+  "dispatch_id": "20261215-leviticus-numbers-first-15-helon-father-of-eliab-v1",
+  "prompt_sha256": "f1edf87d27af35705258e0095b343ba9d4cc483d53e89ca50451912453170b6f",
+  "charged_at": "2026-12-16T08:00:39.894811+00:00"
+}
