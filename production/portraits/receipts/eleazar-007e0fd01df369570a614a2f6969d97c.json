@@ -1,0 +1,49 @@
+{
+  "person_id": "eleazar",
+  "id": "b5c09d6f9abf96f0a2aeaed9c659d659",
+  "attempt": "007e0fd01df369570a614a2f6969d97c",
+  "dispatch": "c4d4935d099d572d2a9d68ca9fe3734f",
+  "worker": "foreground",
+  "session": "session-one-dvw2uwd5",
+  "state": "saved",
+  "authorized_at": "2026-12-16T00:10:23+00:00",
+  "assigned_from": "8704fdb592d1a141e906615ecd84cf9e9f96a4b4",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/20261215-one-dvw2uwd5/admission.json",
+    "sha256": "f1e3420575c1d2dcb712a0548ea58173cb91bfe662a38b69cfdd8d6d72102991",
+    "bytes": 430
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/eleazar-v1.txt",
+    "bytes": 1208,
+    "sha256": "29c0c2014406c8e03913173ad2a0894eda8289648c6f725d4bbb203e5a9d4b9b"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "b975d2c942fea654978015396c45a21accd3d1535b61cbb4847a67985ddffefe",
+  "dispatch_head": "5d28bd1f8ba3474ec6cb27fdc133e5a3285129e3",
+  "saved_at": "2026-12-16T00:11:51+00:00",
+  "original": {
+    "path": "production/portraits/originals/eleazar.png",
+    "sha256": "0007199c51cc078de0289a6baf6f3022780678b9883b97c3b81088aef581ab1f",
+    "bytes": 3677442
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Eleazar. Identity in Exodus 6:23: Son of Aaron and Elisheba; husband of a daughter of Putiel and father of Phinehas. Physical details below are proposed artistic choices unless the passage states them. Face: Long face, rounded jaw corners, broad upper nose, level inner brows lifting distinctly at the tips. Eyes: amber-brown. Complexion: medium brown with warm olive undertones. Hair: dense black curls gathering at the temples. Apparent stage and build: Adult father, lean build. Clothing: Plain linen for family reference; priestly dress distinguished by passage. Facial hair: trim beard with a narrow moustache. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/5d28bd1f8ba3474ec6cb27fdc133e5a3285129e3#dispatch-c4d4935d099d572d2a9d68ca9fe3734f",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-16T00:10:53+00:00",
+  "returned_at": "2026-12-16T00:11:08.829731Z"
+}

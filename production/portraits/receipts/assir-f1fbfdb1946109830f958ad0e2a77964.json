@@ -1,0 +1,49 @@
+{
+  "person_id": "assir",
+  "id": "c8a4594130aabc14cacbd04b49334615",
+  "attempt": "f1fbfdb1946109830f958ad0e2a77964",
+  "dispatch": "f412ac15dc0b0d2491ec8f1ca0ca19a8",
+  "worker": "foreground",
+  "session": "112bb8a8-5639-43f7-a66e-3b97694d1ecb",
+  "state": "saved",
+  "authorized_at": "2026-12-16T00:10:23+00:00",
+  "assigned_from": "8704fdb592d1a141e906615ecd84cf9e9f96a4b4",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/portrait-20261215-2354-three/admission.json",
+    "sha256": "be43357835261320eac98697be89cde121eb5e0f8fe647bd4116dc4e4cef9786",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/assir-v1.txt",
+    "bytes": 1084,
+    "sha256": "8d17c4e7a24a97c3128c0c8ffe7ffc48a2f7326471ae010704c5fb5b4a287cf1"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "a610383bd68d007a4c2e8cbec55fa8402b415ba93f1ca65eeaf9b4d2ba6f1a96",
+  "dispatch_head": "5d28bd1f8ba3474ec6cb27fdc133e5a3285129e3",
+  "saved_at": "2026-12-16T00:11:52+00:00",
+  "original": {
+    "path": "production/portraits/originals/assir.png",
+    "sha256": "b08bd5327a0c82a5d07e3d83f0d98ffe9ec5e2c7e35bf67508ce9ff5e7c7d35e",
+    "bytes": 3562096
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Assir. Identity in Exodus 6:24: Son of Korah son of Izhar. Physical details below are proposed artistic choices unless the passage states them. Face: The father's broad temples, high nose bridge and a gently receding chin. Eyes: deep brown. Complexion: deep brown with warm amber highlights. Hair: black hair with loose waves at the nape. Apparent stage and build: Adult with a slender profile. Clothing: Flax weave with a dark edge. Facial hair: light close beard with visible cheek planes. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/5d28bd1f8ba3474ec6cb27fdc133e5a3285129e3#dispatch-f412ac15dc0b0d2491ec8f1ca0ca19a8",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-16T00:11:00+00:00",
+  "returned_at": "2026-12-16T00:11:20Z"
+}
