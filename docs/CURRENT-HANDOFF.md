@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## December 16, 2026 · Interactive Codex Cloud S3 round trip passed
+
+Mark supplied the Codex Cloud verifier report. AWS CLI 2.44.1 used the attached named AWS profile and confirmed the dedicated VisualBibleAssetWorker role. It uploaded the pinned Isaac fixture and read the exact S3 version back byte-for-byte. Production HeadObject was denied as expected. The report says its only S3 write was the worker-test object. [Evidence and receipt details](S3-WORKER-PILOT.md#december-16-interactive-cloud-verification). This is owner-supplied interactive evidence, not a scheduled execution result or a native image-generation transfer result.
+
+Next: confirm conditional overwrite protection on the isolated test prefix and repeat the fixture test in a fresh **actual scheduled execution** with the saved cloud identity attachment before any production permissions change. A standalone scheduled probe avoids disturbing the active portrait Coordinator. Do not replace existing schedules or assume they inherit the newly configured environment. No migration cutover, new image allocation, or production access was granted. Mark also confirmed the suspected migration output was likely portrait comparison sheets; the [post-migration layout audit](ASSET-LAYOUT-AUDIT.md) remains pending.
+
 ## December 16, 2026 · Asset layout audit requested
 
 Mark noticed overview images during bulk upload and asked to audit every asset against the agreed 16-category layout. [Initial routing audit](ASSET-LAYOUT-AUDIT.md) compares all 1,067 source paths and digests with the pinned catalog: 836 distinct people objects, 212 books objects (66 covers, 129 chapter overviews, 17 passage assets) and eight reference objects. All 212 book assets have the expected book/verse routes; the 11 portrait overview keys are verified comparison sheets with Genesis member references, not book or chapter paintings. Actual bucket placement, final receipt reconciliation and visual review remain pending. Keep the active upload and portrait production independent; preserve all source and S3 versions. Do not change the pinned catalog or delete anything on the basis of this check.

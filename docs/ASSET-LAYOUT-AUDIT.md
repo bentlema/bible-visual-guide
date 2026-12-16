@@ -37,4 +37,4 @@ No book, chapter or passage source file maps to people/ in the pinned catalog. T
 4. If an actual misplacement is found, record old key + version, exact source/digest, proposed canonical key, and reason. Verify complete bytes at the new key before updating references and receipts. Retain the old version and Git source until Mark explicitly approves retirement. No blind prefix-wide moves or deletion.
 5. Re-run audit and restore checks before storage/gallery cutover. Keep this work independent from the currently authorized portrait production and hosted-worker transport test.
 
-Current status: **catalog check passed; actual bucket/receipt reconciliation and visual classification audit pending.** Mark has not supplied the specific suspect migration output lines yet. No S3 queries, writes, moves or deletions were made by this audit.
+Current status: **catalog check passed; actual bucket/receipt reconciliation and visual classification audit pending.** Mark subsequently confirmed the suspect lines were likely portrait comparison sheets; no specific misplaced book object was identified. No S3 queries, writes, moves or deletions were made by this audit.

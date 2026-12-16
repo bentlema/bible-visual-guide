@@ -54,10 +54,29 @@ For a future rollout, verify uploaded bytes before publishing a manifest update 
 
 Mark deferred bulk receipt reconciliation while upload runs and asked to continue production. This does not change the requirement to reconcile before deleting sources or cutting over. The earlier disposable bucket proposal is superseded for this small test by a separate prefix of the deployed private versioned bucket. Use no production keys for writes. Do not change the active image worker environment until the attachment is verified.
 
-**Current checkpoint:** Mark applied the three resources in [Terraform PR #5](https://github.com/bentlema/terraform/pull/5) successfully; the post-apply plan showed no changes. The exact connection-only subject is configured, but cloud authentication and object transport are not verified yet. Complete the environment attachment and use a fresh interactive job for step 4 before proceeding to step 5.
+**Current checkpoint:** Mark applied the three resources in [Terraform PR #5](https://github.com/bentlema/terraform/pull/5) successfully; the post-apply plan showed no changes. The exact connection-only subject is configured and [interactive cloud fixture transport passed](#december-16-interactive-cloud-verification). Scheduled execution, duplicate/unconditional-write checks and native generation transfer remain unverified.
 
 1. Create or select a saved Codex Cloud environment for bentlema/bible-visual-guide. In Advanced → OIDC → Add, choose AWS and create/select the connection. Provide the displayed issuer, audience, subject or other exact workload claim conditions, and alias so Terraform can define scoped trust. Never share a JWT, session token, or key. If AWS OIDC is unavailable, report that before selecting a different transport.
 2. Terraform should manage a separate VisualBibleAssetWorker role under the administrator-only global IAM configuration. Require the exact connection claims. Initially allow only conditional PutObject, GetObject and GetObjectVersion to `arn:aws:s3:::bible-visual-guide-assets-123082034440-us-west-2-an/system/worker-tests/*`. No access to state buckets, production artwork, deletes, IAM changes or bucket-wide listing. Enforce If-None-Match on the test write grant. No static credentials.
 3. Attach/save/publish the verified connection and permit the AWS STS and regional bucket destinations in the environment network configuration. Confirm the intended scheduled task can use that environment. An interactive environment is not proof of scheduled execution.
 4. In a fresh job with the worker identity, run `python3 scripts/verify_asset_worker.py .` (or select the attached named worker profile with --profile). This requires the exact worker STS role, checks the pinned Isaac source bytes, checks that a production object HEAD is forbidden, and uses conditional creation of a unique test key. It reads the exact version back and compares bytes and encryption. Preserve the small JSON result and run identity, never credentials. The test is independent of bulk upload, and generates no image. Run its offline tests with `cd scripts && python3 -m unittest test_verify_asset_worker`.
 5. Repeat in the actual scheduled execution context. After transport succeeds, review access for new originals and verify a native generation save path independently. Do not mark the migration complete or retire Git assets on the basis of the fixture test.
+
+## December 16 interactive cloud verification
+
+Owner-provided Codex Cloud report (December 16, 2026, Boise):
+
+| Field | Reported result |
+| --- | --- |
+| Cloud context | Interactive Codex Cloud with attached AWS profile |
+| AWS CLI | 2.44.1 |
+| AWS role | VisualBibleAssetWorker |
+| Checkout | `b5a27282c518f19ec409260aa205feef637ca9bc` |
+| Bucket | `bible-visual-guide-assets-123082034440-us-west-2-an` |
+| Object | `system/worker-tests/4ea2d8b3-2043-4e55-85ad-3b714a9d8f86/isaac.png` |
+| S3 version | `zvsHEU3tjttMYxpCv48PH_tluT9e46nR` |
+| Size | 3,652,784 bytes |
+| SHA-256 | `d14e6caac11842b9a22aa19d31d7cced7c53c9f07d2a28206ac7b01de0745630` |
+| Result | Version-specific byte-for-byte download verified; production HeadObject denied |
+
+The verifier's fixture matches the pinned Isaac original. The reported checkout is a valid repository commit. This report was transcribed from Mark's screenshot, not independently fetched from S3. No artwork generation, production write or other bucket change was reported. Keep the test object for comparison. Verify rejection of a duplicate conditional write and an unconditional write only against a disposable test object, then read its exact version back again; repeat the fixture round trip in a fresh scheduled execution. Do not grant broader access on the strength of this interactive test alone.
