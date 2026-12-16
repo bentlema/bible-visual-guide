@@ -10,7 +10,7 @@
 
 Coordinator 000003 is enabled. The last checked run ef0e5495-1efc-8332-88d0-9f0528c5caa9 completed. Next scheduled check 11:18 p.m. Boise. Prepare the finite new-book manifest and ledger support as needed, run the established independent review and charge/save process, and publish three batches of five with individual portraits and labeled comparison keys. Reconcile existing assignments before each charge. No calls made by this authorization. Continue via Git without waiting for S3.
 
-[Terraform PR #4](https://github.com/bentlema/terraform/pull/4) prepares a private Oregon asset bucket. AWS deployment and migration remain pending. Keep Git originals, review history and source files intact. Prove a byte-identical round trip and scheduled worker access separately before switching storage. No AWS changes by image workers.
+[Terraform PR #4](https://github.com/bentlema/terraform/pull/4) prepares a private Oregon asset bucket. **December 15, 2026 22:54 Boise update** ([source](https://github.com/bentlema/bible-visual-guide/commit/bb9db789dd622559a772676a8ccea239bb64432c)). Mark confirmed deployed storage, two IAM policies, six S3 resources and zero drift. [Inventory and single-original verification](https://github.com/bentlema/terraform/commit/6d6f4edaac905c1ba735722f832cb5145880f2ca) prepared. Actual uploads, scheduled worker round trip and migration remain pending. Portrait scope and schedule unchanged. Keep Git originals, review history and source files intact. Prove a byte-identical round trip and scheduled worker access separately before switching storage. No AWS changes by image workers.
 
 ## December 15, 2026 · 9:56 p.m. Boise
 
