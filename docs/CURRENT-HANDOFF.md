@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 16, 2026 · Ten owner approvals recorded
+
+Mark approved the five [Leviticus v1 likenesses](../production/portraits/keys/20261215-leviticus-first-five/owner-decisions.json) and the five [Elizur–Nethaneel v1 likenesses](../production/portraits/keys/20261216-numbers-elizur-nethaneel/owner-decisions.json) in separate replies at 1:07 a.m. Boise. Each decision pins the displayed comparison, individual key, charge, exact original, receipt and profile. Intake main was [9ab4d15](https://github.com/bentlema/bible-visual-guide/commit/9ab4d15d57c21ff156a25cbe6843f963cc261d28). Both receipt-index blobs matched Mark’s pins.
+
+**Five pending.** [Zuar, Eliab, Helon, Elishama and Ammihud](../production/portraits/keys/20261216-numbers-zuar-ammihud/README.md) remain available for review. All 15 authorized first portraits have distinct charges and saved originals. Ten are approved. Genesis/Exodus has 387 approved identities, bringing the total to 397. The Matred v1 hold remains separate from her approved v2. The 97-chapter inventory, 128 written profiles and 21 identity claims are complete. The next production step requires a new finite portrait authorization. The hourly Coordinator remains active for owner decisions and future admissions.
+
+Occurrence `ffd3bad3-00ec-8322-ba22-7d71857e5e59` matched the preceding result `476ffd43-8ebc-832b-9ea1-24457da9eb8c` to its [three-original save](https://github.com/bentlema/bible-visual-guide/commit/8a5ecfb8ea22346870abfadf27c8eaff4e965716) and [two-original save](https://github.com/bentlema/bible-visual-guide/commit/d3ce29a288c427f22e413b0ee578643e06d7bd3b). Previous width three, five dispatched and five saved. This reconciliation used one independent reviewer, zero painters, zero dispatches and zero new originals. No interruptions or new recovery cases. Numerical provider capacity unknown.
+
+At 1:58 AM Boise, `python3 scripts/portrait_throughput.py` on the full intake tree verified 5 originals in one hour, 15 in six hours, 10 since Boise midnight and 155 originals across 155 people in 24 hours (55 above 100/day, 145 below 300/day).
+
 ## December 16, 2026 · Final five authorized Numbers portraits ready for review
 
 The [Zuar–Ammihud review packet](../production/portraits/keys/20261216-numbers-zuar-ammihud/README.md) contains Zuar, Eliab, Helon, Elishama and Ammihud, with exact original links, full-resolution labeled keys and comparisons. All five key crops matched the decoded originals pixel for pixel. The independent reviewer flagged Zuar and Helon as the closest pair. Both have gray curls, a similar pose and striped mantles. Zuar has a heavier brow and a longer, fuller beard. The reviewer flagged no anatomy or composition correction.
