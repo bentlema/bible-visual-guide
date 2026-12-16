@@ -1,0 +1,737 @@
+{
+  "book": "Numbers",
+  "version": 1,
+  "source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "encoding": "Windows-1252",
+    "verses": 1288
+  },
+  "coverage": {
+    "status": "partial",
+    "through_chapter": 2,
+    "next_chapter": 3
+  },
+  "chapters": {
+    "1": {
+      "verses": 54,
+      "review": "Moses and Aaron number Israel with twelve named tribal princes. Each prince’s father is named. The census distinguishes Joseph’s two lines. Reuben is identified as Israel’s eldest son. Levites are assigned tabernacle service."
+    },
+    "2": {
+      "verses": 34,
+      "review": "Moses and Aaron receive the camping and marching order. The twelve captains and their fathers recur under the four standards, with the Levites in the midst. Eliasaph’s father is called Reuel here."
+    }
+  },
+  "people": {
+    "moses": {
+      "name": "Moses",
+      "anchors": [
+        "Numbers 1:1",
+        "Numbers 1:17",
+        "Numbers 1:44",
+        "Numbers 2:1",
+        "Numbers 2:34"
+      ],
+      "aliases": [],
+      "relationships": "Receives the census command and numbers the people with Aaron and the princes.",
+      "profile_ref": "exodus-v1.json#/people/moses"
+    },
+    "aaron": {
+      "name": "Aaron",
+      "anchors": [
+        "Numbers 1:3",
+        "Numbers 1:17",
+        "Numbers 1:44",
+        "Numbers 2:1"
+      ],
+      "aliases": [],
+      "relationships": "Numbers the people with Moses and receives the camp instructions.",
+      "profile_ref": "exodus-v1.json#/people/aaron"
+    },
+    "elizur-son-of-shedeur": {
+      "name": "Elizur",
+      "anchors": [
+        "Numbers 1:5",
+        "Numbers 2:10"
+      ],
+      "aliases": [],
+      "relationships": "Son of Shedeur. He assists Moses and Aaron in the census as head of Reuben and is named captain in the camp order.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "High cheekbones and a level brow",
+          "hair": "Close dark waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "shedeur-father-of-elizur": {
+      "name": "Shedeur",
+      "anchors": [
+        "Numbers 1:5",
+        "Numbers 2:10"
+      ],
+      "aliases": [],
+      "relationships": "Father of Elizur, the captain representing Reuben. The captain acts in the muster; his father is named for identification.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long nose and high cheeks, broad jaw",
+          "hair": "Grey-threaded curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "shelumiel-son-of-zurishaddai": {
+      "name": "Shelumiel",
+      "anchors": [
+        "Numbers 1:6",
+        "Numbers 2:12"
+      ],
+      "aliases": [],
+      "relationships": "Son of Zurishaddai. He assists Moses and Aaron in the census as head of Simeon and is named captain in the camp order.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Rounded chin beneath a broad nose",
+          "hair": "Receding temples, short curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "zurishaddai-father-of-shelumiel": {
+      "name": "Zurishaddai",
+      "anchors": [
+        "Numbers 1:6",
+        "Numbers 2:12"
+      ],
+      "aliases": [],
+      "relationships": "Father of Shelumiel, the captain representing Simeon. The captain acts in the muster; his father is named for identification.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad nose and deep-set eyes with a narrower jaw",
+          "hair": "Short silver waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "naashon": {
+      "name": "Nahshon",
+      "anchors": [
+        "Numbers 1:7",
+        "Numbers 2:3"
+      ],
+      "aliases": [
+        "Naashon"
+      ],
+      "relationships": "Son of Amminadab. He assists Moses and Aaron in the census as head of Judah and is named captain in the camp order.",
+      "profile_ref": "exodus-v1.json#/people/naashon"
+    },
+    "amminadab": {
+      "name": "Amminadab",
+      "anchors": [
+        "Numbers 1:7",
+        "Numbers 2:3"
+      ],
+      "aliases": [],
+      "relationships": "Father of Nahshon, the captain representing Judah. The captain acts in the muster; his father is named for identification.",
+      "profile_ref": "exodus-v1.json#/people/amminadab"
+    },
+    "nethaneel-son-of-zuar": {
+      "name": "Nethaneel",
+      "anchors": [
+        "Numbers 1:8",
+        "Numbers 2:5"
+      ],
+      "aliases": [],
+      "relationships": "Son of Zuar. He assists Moses and Aaron in the census as head of Issachar and is named captain in the camp order.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long flat cheeks, tapered chin",
+          "hair": "Thick waves over a rounded hairline",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "zuar-father-of-nethaneel": {
+      "name": "Zuar",
+      "anchors": [
+        "Numbers 1:8",
+        "Numbers 2:5"
+      ],
+      "aliases": [],
+      "relationships": "Father of Nethaneel, the captain representing Issachar. The captain acts in the muster; his father is named for identification.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Tapered jaw and wide brow",
+          "hair": "Fine grey curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "eliab-son-of-helon": {
+      "name": "Eliab",
+      "anchors": [
+        "Numbers 1:9",
+        "Numbers 2:7"
+      ],
+      "aliases": [],
+      "relationships": "Son of Helon. He assists Moses and Aaron in the census as head of Zebulun and is named captain in the camp order.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Square forehead, deep eye sockets",
+          "hair": "Short brushed-back waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "helon-father-of-eliab": {
+      "name": "Helon",
+      "anchors": [
+        "Numbers 1:9",
+        "Numbers 2:7"
+      ],
+      "aliases": [],
+      "relationships": "Father of Eliab, the captain representing Zebulun. The captain acts in the muster; his father is named for identification.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad forehead and narrow chin",
+          "hair": "Tight grey curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "elishama-son-of-ammihud": {
+      "name": "Elishama",
+      "anchors": [
+        "Numbers 1:10",
+        "Numbers 2:18"
+      ],
+      "aliases": [],
+      "relationships": "Son of Ammihud. He assists Moses and Aaron in the census as head of Ephraim and is named captain in the camp order.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Narrow nose ridge, full lower cheeks",
+          "hair": "Short dense ringlets",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "ammihud-father-of-elishama": {
+      "name": "Ammihud",
+      "anchors": [
+        "Numbers 1:10",
+        "Numbers 2:18"
+      ],
+      "aliases": [],
+      "relationships": "Father of Elishama, the captain representing Ephraim. The captain acts in the muster; his father is named for identification.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Full cheeks and wide-set eyes",
+          "hair": "Grey-brown waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "gamaliel-son-of-pedahzur": {
+      "name": "Gamaliel",
+      "anchors": [
+        "Numbers 1:10",
+        "Numbers 2:20"
+      ],
+      "aliases": [],
+      "relationships": "Son of Pedahzur. He assists Moses and Aaron in the census as head of Manasseh and is named captain in the camp order.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Angular jaw with a central cleft",
+          "hair": "Close cropped waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "pedahzur-father-of-gamaliel": {
+      "name": "Pedahzur",
+      "anchors": [
+        "Numbers 1:10",
+        "Numbers 2:20"
+      ],
+      "aliases": [],
+      "relationships": "Father of Gamaliel, the captain representing Manasseh. The captain acts in the muster; his father is named for identification.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Longer jaw with a central chin cleft",
+          "hair": "Thin silver-streaked hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "abidan-son-of-gideoni": {
+      "name": "Abidan",
+      "anchors": [
+        "Numbers 1:11",
+        "Numbers 2:22"
+      ],
+      "aliases": [],
+      "relationships": "Son of Gideoni. He assists Moses and Aaron in the census as head of Benjamin and is named captain in the camp order.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Wide bridge and high temples",
+          "hair": "Dark curls swept aside",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "gideoni-father-of-abidan": {
+      "name": "Gideoni",
+      "anchors": [
+        "Numbers 1:11",
+        "Numbers 2:22"
+      ],
+      "aliases": [],
+      "relationships": "Father of Abidan, the captain representing Benjamin. The captain acts in the muster; his father is named for identification.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Wide bridge with arched brows",
+          "hair": "Salt-and-pepper hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "ahiezer-son-of-ammishaddai": {
+      "name": "Ahiezer",
+      "anchors": [
+        "Numbers 1:12",
+        "Numbers 2:25"
+      ],
+      "aliases": [],
+      "relationships": "Son of Ammishaddai. He assists Moses and Aaron in the census as head of Dan and is named captain in the camp order.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Strong rounded chin and high narrow brow",
+          "hair": "Small tight coils",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "ammishaddai-father-of-ahiezer": {
+      "name": "Ammishaddai",
+      "anchors": [
+        "Numbers 1:12",
+        "Numbers 2:25"
+      ],
+      "aliases": [],
+      "relationships": "Father of Ahiezer, the captain representing Dan. The captain acts in the muster; his father is named for identification.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Rounded chin and broader brow",
+          "hair": "Wavy hair thin at crown",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "pagiel-son-of-ocran": {
+      "name": "Pagiel",
+      "anchors": [
+        "Numbers 1:13",
+        "Numbers 2:27"
+      ],
+      "aliases": [],
+      "relationships": "Son of Ocran. He assists Moses and Aaron in the census as head of Asher and is named captain in the camp order.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Oval cheeks, long gently arched nose",
+          "hair": "Straight dark hair tucked behind ears",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "ocran-father-of-pagiel": {
+      "name": "Ocran",
+      "anchors": [
+        "Numbers 1:13",
+        "Numbers 2:27"
+      ],
+      "aliases": [],
+      "relationships": "Father of Pagiel, the captain representing Asher. The captain acts in the muster; his father is named for identification.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long arched nose and deep smile lines",
+          "hair": "Grey wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "eliasaph-son-of-deuel": {
+      "name": "Eliasaph",
+      "anchors": [
+        "Numbers 1:14",
+        "Numbers 2:14"
+      ],
+      "aliases": [],
+      "relationships": "Son of Deuel. He assists Moses and Aaron in the census as head of Gad and is named captain in the camp order.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Wide-set eyes and a short square jaw",
+          "hair": "Close dark curls at temples",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "deuel-father-of-eliasaph": {
+      "name": "Deuel",
+      "anchors": [
+        "Numbers 1:14",
+        "Numbers 2:14"
+      ],
+      "aliases": [
+        "Reuel"
+      ],
+      "relationships": "Father of Eliasaph, the captain representing Gad. The captain acts in the muster; his father is named for identification.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Square jaw and pronounced cheek ledges",
+          "hair": "Swept-back iron-grey waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "ahira-son-of-enan": {
+      "name": "Ahira",
+      "anchors": [
+        "Numbers 1:15",
+        "Numbers 2:29"
+      ],
+      "aliases": [],
+      "relationships": "Son of Enan. He assists Moses and Aaron in the census as head of Naphtali and is named captain in the camp order.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Tapered forehead, low brows and long chin",
+          "hair": "Thick dark wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "enan-father-of-ahira": {
+      "name": "Enan",
+      "anchors": [
+        "Numbers 1:15",
+        "Numbers 2:29"
+      ],
+      "aliases": [],
+      "relationships": "Father of Ahira, the captain representing Naphtali. The captain acts in the muster; his father is named for identification.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long chin and high cheekbones",
+          "hair": "Grey curls framing broad temples",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "jacob": {
+      "name": "Jacob",
+      "anchors": [
+        "Numbers 1:20"
+      ],
+      "aliases": [
+        "Israel"
+      ],
+      "relationships": "Israel is explicitly called the father of Reuben in the description of his eldest son. Elsewhere the children of Israel are a people.",
+      "profile_ref": "genesis-v1.json#/people/jacob"
+    },
+    "reuben": {
+      "name": "Reuben",
+      "anchors": [
+        "Numbers 1:20"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Reuben in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/reuben"
+    },
+    "simeon": {
+      "name": "Simeon",
+      "anchors": [
+        "Numbers 1:22"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Simeon in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/simeon"
+    },
+    "gad": {
+      "name": "Gad",
+      "anchors": [
+        "Numbers 1:24"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Gad in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/gad"
+    },
+    "judah": {
+      "name": "Judah",
+      "anchors": [
+        "Numbers 1:26"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Judah in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/judah"
+    },
+    "issachar": {
+      "name": "Issachar",
+      "anchors": [
+        "Numbers 1:28"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Issachar in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/issachar"
+    },
+    "zebulun": {
+      "name": "Zebulun",
+      "anchors": [
+        "Numbers 1:30"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Zebulun in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/zebulun"
+    },
+    "joseph": {
+      "name": "Joseph",
+      "anchors": [
+        "Numbers 1:32"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Joseph in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/joseph"
+    },
+    "ephraim": {
+      "name": "Ephraim",
+      "anchors": [
+        "Numbers 1:32"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Ephraim in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/ephraim"
+    },
+    "manasseh": {
+      "name": "Manasseh",
+      "anchors": [
+        "Numbers 1:34"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Manasseh in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/manasseh"
+    },
+    "benjamin": {
+      "name": "Benjamin",
+      "anchors": [
+        "Numbers 1:36"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Benjamin in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/benjamin"
+    },
+    "dan": {
+      "name": "Dan",
+      "anchors": [
+        "Numbers 1:38"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Dan in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/dan"
+    },
+    "asher": {
+      "name": "Asher",
+      "anchors": [
+        "Numbers 1:40"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Asher in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/asher"
+    },
+    "naphtali": {
+      "name": "Naphtali",
+      "anchors": [
+        "Numbers 1:42"
+      ],
+      "aliases": [],
+      "relationships": "Genealogical reference to Naphtali in the census of his descendants. The counted host acts collectively.",
+      "profile_ref": "genesis-v1.json#/people/naphtali"
+    }
+  },
+  "identity_notes": [
+    {
+      "references": [
+        "Numbers 1:20",
+        "Numbers 1:32",
+        "Numbers 1:49",
+        "Numbers 2:17"
+      ],
+      "decision": "Reuben is called Israel’s eldest son. Joseph’s descendants are counted under Ephraim and Manasseh. The family headings point to known ancestors; the hosts, standards and tribe of Levi refer to groups. No patriarch is depicted taking this census."
+    },
+    {
+      "references": [
+        "Numbers 1:7",
+        "Numbers 2:3"
+      ],
+      "decision": "Nahshon son of Amminadab corresponds to Naashon, brother of Elisheba, in Exodus 6:23. The Exodus record carries the variant Nahshon.",
+      "claim_id": "identity-nahshon"
+    },
+    {
+      "references": [
+        "Numbers 1:14",
+        "Numbers 2:14"
+      ],
+      "decision": "Gad’s captain Eliasaph is son of Deuel in the census and son of Reuel in the camp list. The matching captain, tribe and paternal role strongly support the two readings referring to one father. Retain both spellings. No connection is stated to Reuel in Exodus 2:18 or the Reuel in Esau’s genealogy.",
+      "claim_id": "identity-reuel-father-of-eliasaph"
+    }
+  ]
+}

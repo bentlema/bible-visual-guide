@@ -1,0 +1,262 @@
+{
+  "schema_version": 1,
+  "occurrences": {
+    "occ:nu-13-8-oshea": {
+      "passage": "Nu 13:8",
+      "wording": "Oshea"
+    },
+    "occ:nu-26-46-sarah-daughter-of-asher": {
+      "passage": "Nu 26:46",
+      "wording": "Sarah"
+    },
+    "occ:nu-31-8-hur-king-of-midian": {
+      "passage": "Nu 31:8",
+      "wording": "Hur"
+    },
+    "occ:nu-12-1-ethiopian-wife": {
+      "passage": "Nu 12:1",
+      "wording": "Ethiopian woman"
+    },
+    "occ:nu-1-7-nahshon": {
+      "passage": "Nu 1:7",
+      "wording": "Nahshon"
+    },
+    "occ:nu-2-14-reuel-father-of-eliasaph": {
+      "passage": "Nu 2:14",
+      "wording": "Reuel"
+    }
+  },
+  "claims": [
+    {
+      "id": "identity-oshea",
+      "pair": [
+        "occ:nu-13-8-oshea",
+        "person:joshua"
+      ],
+      "relation": "same",
+      "confidence": "high",
+      "rationale": "Exodus names Joshua as the son of Nun. Numbers names the Ephraimite spy Oshea son of Nun and explicitly says Moses called him Jehoshua.",
+      "first_supported": "Nu 13:16",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "context",
+          "locator": "Ex 17:9",
+          "provenance": "KJV PCE",
+          "available_from": "Ex 17:9",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Ex 33:11",
+          "provenance": "KJV PCE",
+          "available_from": "Ex 33:11",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Nu 13:8",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 13:8",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Nu 13:16",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 13:16",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-sarah-daughter-of-asher",
+      "pair": [
+        "occ:nu-26-46-sarah-daughter-of-asher",
+        "person:serah"
+      ],
+      "relation": "same",
+      "confidence": "high",
+      "rationale": "Both genealogies identify the daughter of Asher. Genesis names her Serah and Numbers names her Sarah.",
+      "first_supported": "Nu 26:46",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Ge 46:17",
+          "provenance": "KJV PCE",
+          "available_from": "Ge 46:17",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Nu 26:46",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 26:46",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-hur-king-of-midian",
+      "pair": [
+        "occ:nu-31-8-hur-king-of-midian",
+        "person:hur"
+      ],
+      "relation": "distinct",
+      "confidence": "high",
+      "rationale": "Exodus places Hur beside Moses and Aaron. Numbers identifies a Midianite king among five slain kings. The different roles and affiliations support separate entries.",
+      "first_supported": "Nu 31:8",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Ex 17:10",
+          "provenance": "KJV PCE",
+          "available_from": "Ex 17:10",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Ex 17:12",
+          "provenance": "KJV PCE",
+          "available_from": "Ex 17:12",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Nu 31:8",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 31:8",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-ethiopian-wife",
+      "pair": [
+        "occ:nu-12-1-ethiopian-wife",
+        "person:zipporah"
+      ],
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "Exodus names Zipporah as a wife of Moses. Numbers calls the wife Ethiopian and supplies no personal name or explicit link to Zipporah.",
+      "first_supported": "Nu 12:1",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "context",
+          "locator": "Ex 2:21",
+          "provenance": "KJV PCE",
+          "available_from": "Ex 2:21",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "context",
+          "locator": "Nu 12:1",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 12:1",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-nahshon",
+      "pair": [
+        "occ:nu-1-7-nahshon",
+        "person:naashon"
+      ],
+      "relation": "same",
+      "confidence": "high",
+      "rationale": "Exodus names Naashon as the brother of Elisheba, daughter of Amminadab. Numbers names Nahshon son of Amminadab. The matching family and spelling support the existing registry identification.",
+      "first_supported": "Nu 1:7",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Ex 6:23",
+          "provenance": "KJV PCE",
+          "available_from": "Ex 6:23",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Nu 1:7",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 1:7",
+          "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "identity-reuel-father-of-eliasaph",
+      "pair": [
+        "occ:nu-2-14-reuel-father-of-eliasaph",
+        "person:deuel-father-of-eliasaph"
+      ],
+      "relation": "same",
+      "confidence": "high",
+      "rationale": "Both lists identify Eliasaph of Gad by his father. The same son and tribal office strongly support Deuel and Reuel as variant names for his father. This Reuel belongs to the Gadite family, whereas the Exodus name occurs in the priest of Midian\u2019s household.",
+      "first_supported": "Nu 2:14",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Nu 1:14",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 1:14",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Nu 2:14",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 2:14",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "context",
+          "locator": "Ex 2:16",
+          "provenance": "KJV PCE",
+          "available_from": "Ex 2:16",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "context",
+          "locator": "Ex 2:18",
+          "provenance": "KJV PCE",
+          "available_from": "Ex 2:18",
+          "assessment_basis": true
+        }
+      ]
+    }
+  ]
+}
