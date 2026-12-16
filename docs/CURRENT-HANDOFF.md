@@ -1,4 +1,16 @@
 # Current handoff — Visual Bible Guide
+## December 16, 2026 · 12:12 a.m. Boise · Five Numbers portraits ready for review
+
+The [Numbers 1 review packet](../production/portraits/keys/20261216-numbers-elizur-nethaneel/README.md) includes Elizur, Shedeur, Shelumiel, Zurishaddai and Nethaneel. Each labeled key retains the original portrait pixels. Three foreground painters dispatched and saved five originals in rounds of three and two. All five verified against their receipts. An independent reviewer inspected all five and flagged no correction. No interruption, ambiguous call, retry or new recovery. These five and the [five Leviticus portraits](../production/portraits/keys/20261215-leviticus-first-five/README.md) await Mark’s likeness review.
+
+| Published charges | Exact originals and receipts | Push checks (charge / save) |
+| --- | --- | --- |
+| [Elizur–Shelumiel](https://github.com/bentlema/bible-visual-guide/commit/b5a27282c518f19ec409260aa205feef637ca9bc) | [Three originals](https://github.com/bentlema/bible-visual-guide/commit/d634dd68b16a387fdf04dbd4b806354440126626) | [Charge](https://github.com/bentlema/bible-visual-guide/actions/runs/49739860702) / [Save](https://github.com/bentlema/bible-visual-guide/actions/runs/49740504324) |
+| [Zurishaddai and Nethaneel](https://github.com/bentlema/bible-visual-guide/commit/c6bd986cfc7a1a40f94f1a5a81788dab0bdbd4ff) | [Two originals](https://github.com/bentlema/bible-visual-guide/commit/73560e3779d82d40eb6013f6942f17aef38bdc19) | [Charge](https://github.com/bentlema/bible-visual-guide/actions/runs/49740937728) / [Save](https://github.com/bentlema/bible-visual-guide/actions/runs/49741509429) |
+
+**Next authorized work.** Five of the 15 calls remain, in order: Zuar father of Nethaneel, Eliab son of Helon, Helon father of Eliab, Elishama son of Ammihud and Ammihud father of Elishama. All five were uncharged at the two-original checkpoint above. Begin the next occurrence with fresh direct worker holds and a fresh admission. The [rosters for this occurrence](https://github.com/bentlema/bible-visual-guide/commit/30d39e95a9dd43a4a5e66f913f4f4482703e1662) close here. The observed charge and save checks leave insufficient time for another full five and its keys within the 25-minute target. Continue Git production independently of S3 and owner review.
+
+Occurrence `94825477-636c-8320-a551-1d8346ae7e05` followed completed occurrence `02d079c0-df38-8329-be64-42cd5c55228f`; its matching prior result and five Leviticus receipts agreed. The hourly schedule is active. At 12:12 a.m. Boise, `python3 scripts/portrait_throughput.py` on the full two-original checkpoint verified 7 originals in one hour, 20 in six hours, 5 since Boise midnight, and 159 originals covering 158 people in 24 hours (58 above 100 and 142 below 300). Provider numerical capacity is unknown. Genesis/Exodus remains 387/387 approved, including the 59 reverified exact originals and receipts. Matred v1 and the historical holds remain recorded.
 
 ## December 16, 2026 · Interactive Codex Cloud S3 round trip passed
 
