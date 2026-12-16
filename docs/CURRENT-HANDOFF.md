@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 16, 2026 · 2:59 a.m. Boise reconciliation
+
+On [main 55752a4](https://github.com/bentlema/bible-visual-guide/commit/55752a4438f8122b4842a1a8bc60210192de1df8), occurrence `40eeec2b-9b10-832f-b949-4a344782bb11` matched the preceding completed result `ffd3bad3-00ec-8322-ba22-7d71857e5e59` to both published five-person decisions and [passing validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49758866201). All 15 authorized IDs verified as saved. Both approved packet index blobs and all three packets’ original, receipt and comparison fingerprints verified. The ten v1 approvals bring coverage to 397 distinct people. [Zuar through Ammihud](../production/portraits/keys/20261216-numbers-zuar-ammihud/README.md) are the five pending likenesses. The roster reviewer confirmed all 97 chapters and 21 identity claims are covered.
+
+One roster reviewer, zero painters, zero dispatches, zero new saves or interruptions. No new recovery case. The current finite allocation is spent. Resume rendering on a new finite authorization and record any intervening decisions. Provider numerical capacity is unknown. The hourly Coordinator is active.
+
+At 2:59 a.m., `python3 scripts/portrait_throughput.py` verified 0 originals in one hour, 15 in six hours, 10 since Boise midnight and 146 across 146 people in 24 hours, 46 above 100/day and 154 below 300/day.
+
 ## December 16, 2026 · Ten owner approvals recorded
 
 Mark approved the five [Leviticus v1 likenesses](../production/portraits/keys/20261215-leviticus-first-five/owner-decisions.json) and the five [Elizur–Nethaneel v1 likenesses](../production/portraits/keys/20261216-numbers-elizur-nethaneel/owner-decisions.json) in separate replies at 1:07 a.m. Boise. Each decision pins the displayed comparison, individual key, charge, exact original, receipt and profile. Intake main was [9ab4d15](https://github.com/bentlema/bible-visual-guide/commit/9ab4d15d57c21ff156a25cbe6843f963cc261d28). Both receipt-index blobs matched Mark’s pins.
