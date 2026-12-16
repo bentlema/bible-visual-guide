@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## December 16, 2026 · Asset layout audit requested
+
+Mark noticed overview images during bulk upload and asked to audit every asset against the agreed 16-category layout. [Initial routing audit](ASSET-LAYOUT-AUDIT.md) compares all 1,067 source paths and digests with the pinned catalog: 836 distinct people objects, 212 books objects (66 covers, 129 chapter overviews, 17 passage assets) and eight reference objects. All 212 book assets have the expected book/verse routes; the 11 portrait overview keys are verified comparison sheets with Genesis member references, not book or chapter paintings. Actual bucket placement, final receipt reconciliation and visual review remain pending. Keep the active upload and portrait production independent; preserve all source and S3 versions. Do not change the pinned catalog or delete anything on the basis of this check.
+
 ## December 15, 2026 · Hosted worker IAM deployed and drift-free
 
 Mark ran the reviewed Terraform plan from [PR #5](https://github.com/bentlema/terraform/pull/5), commit `20493ded0ea2e8ddc9b43273eb8e2bd961ab4a82`, in his separate Mac worktree. The plan added three resources: OpenAI IAM OIDC provider, `VisualBibleAssetWorker` role, and `VisualBibleWorkerTestObjects` policy. Apply reported 3 added, 0 changed, 0 destroyed; the subsequent verification plan reported no changes. The output role ARN is `arn:aws:iam::123082034440:role/VisualBibleAssetWorker` and trusted subject is `oai:v1:oic:oic_6b223195944c8198a29e88a93aef0772`, with exact audience `sts.amazonaws.com` and issuer `https://auth.openai.com`. The connection-only subject does not separately encode an environment ID; keep the connection attached only to the intended environment. No production permissions were granted. Source: owner-provided plan, apply and drift-check output.

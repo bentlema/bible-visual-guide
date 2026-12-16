@@ -59,3 +59,7 @@ The catalog is a routing decision, not evidence of upload or owner approval. For
 - The [migration tool](https://github.com/bentlema/terraform/commit/4872505d15bd2b9032139528215e2a5609195fb2) reads the catalog from fetched origin/main and uses inventory_commit with `--snapshot`. Verify the inventory and Isaac before the separate bulk operation. Conditional writes and exact S3 version downloads verify every unique object. Retain private verification logs and reconcile receipts before cutover. New images need separate reconciliation.
 
 Git remains authoritative for profiles, prompts, Scripture references, approval history, manifests, queue and receipts. Keep Git originals until full inventory, recovery, gallery and scheduled worker checks pass. No Git deletion or workflow switch is authorized by this catalog.
+
+## Post-migration layout audit
+
+[December 16 routing audit](ASSET-LAYOUT-AUDIT.md): the pinned source-inventory/catalog check passed. Compare actual object keys and versions with receipts, then review ambiguous asset semantics and later additions before cutover. Keep the in-flight upload and original snapshot unchanged.
