@@ -24,6 +24,10 @@
     "occ:nu-2-14-reuel-father-of-eliasaph": {
       "passage": "Nu 2:14",
       "wording": "Reuel"
+    },
+    "occ:nu-22-5-balaam": {
+      "passage": "Nu 22:5",
+      "wording": "Balaam the son of Beor"
     }
   },
   "claims": [
@@ -217,7 +221,7 @@
       ],
       "relation": "same",
       "confidence": "high",
-      "rationale": "Both lists identify Eliasaph of Gad by his father. The same son and tribal office strongly support Deuel and Reuel as variant names for his father. This Reuel belongs to the Gadite family, whereas the Exodus name occurs in the priest of Midian\u2019s household.",
+      "rationale": "Both lists identify Eliasaph of Gad by his father. The same son and tribal office strongly support Deuel and Reuel as variant names for his father. This Reuel belongs to the Gadite family, whereas the Exodus name occurs in the priest of Midian’s household.",
       "first_supported": "Nu 2:14",
       "evidence": [
         {
@@ -255,6 +259,100 @@
           "provenance": "KJV PCE",
           "available_from": "Ex 2:18",
           "assessment_basis": true
+        }
+      ]
+    },
+    {
+      "id": "tradition-balaam-son-of-beor",
+      "pair": [
+        "occ:nu-22-5-balaam",
+        "witness:deir-alla-plaster:balaam"
+      ],
+      "scope": "named_literary_tradition",
+      "relation": "same",
+      "confidence": "high",
+      "rationale": "The name and patronymic in Numbers 22:5 and the vision in Numbers 24:4 correspond to the inscribed seer. This strongly supports a shared named literary tradition. Personal identity, synchronism and the narrated events remain unverified.",
+      "first_supported": "Nu 24:4",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Nu 22:5",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 22:5",
+          "assessment_basis": true
+        },
+        {
+          "kind": "scripture",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Nu 24:4",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 24:4",
+          "assessment_basis": true
+        },
+        {
+          "kind": "archaeology",
+          "stance": "supports",
+          "role": "identifying",
+          "locator": "Deir ‘Alla plaster, Combination I, lines 1–2",
+          "url": "https://www.livius.org/sources/content/deir-alla-inscription?level=1",
+          "provenance": "Deir ‘Alla plaster inscription, text published by Livius",
+          "date": "c. 800 BCE (inscribed plaster)",
+          "witness_id": "deir-alla-plaster",
+          "available_from": "Nu 22:5",
+          "assessment_basis": true,
+          "note": "The name, patronymic and seer tradition correspond. The artifact date dates the witness alone. Editions translate the same surviving plaster."
+        }
+      ]
+    },
+    {
+      "id": "identity-ethiopian-wife-tharbis",
+      "pair": [
+        "occ:nu-12-1-ethiopian-wife",
+        "witness:josephus-antiquities:tharbis"
+      ],
+      "scope": "personal_identity",
+      "relation": "unresolved",
+      "confidence": "undetermined",
+      "rationale": "Numbers leaves the woman unnamed. Josephus recounts a marriage involving Tharbis in a separate episode and separately names Zipporah. Neither passage identifies the woman of Numbers 12:1.",
+      "first_supported": "Nu 12:1",
+      "evidence": [
+        {
+          "kind": "scripture",
+          "stance": "context",
+          "role": "context",
+          "locator": "Nu 12:1",
+          "provenance": "KJV PCE",
+          "available_from": "Nu 12:1",
+          "assessment_basis": true
+        },
+        {
+          "kind": "historical_writing",
+          "stance": "context",
+          "role": "context",
+          "provenance": "Flavius Josephus, Jewish Antiquities, Whiston translation",
+          "date": "c. 93–94 CE (composition)",
+          "witness_id": "josephus-antiquities",
+          "available_from": "Nu 12:1",
+          "assessment_basis": true,
+          "locator": "Jewish Antiquities 2.252–253",
+          "url": "https://penelope.uchicago.edu/josephus/ant-2.html",
+          "note": "Tharbis appears in the earlier Ethiopian campaign in Josephus’s narrative."
+        },
+        {
+          "kind": "historical_writing",
+          "stance": "context",
+          "role": "context",
+          "provenance": "Flavius Josephus, Jewish Antiquities, Whiston translation",
+          "date": "c. 93–94 CE (composition)",
+          "witness_id": "josephus-antiquities",
+          "available_from": "Nu 12:1",
+          "assessment_basis": true,
+          "locator": "Jewish Antiquities 2.277",
+          "url": "https://lexundria.com/j_aj/2.277/wst",
+          "note": "Josephus separately names Zipporah in the return to Egypt."
         }
       ]
     }

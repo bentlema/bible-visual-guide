@@ -83,6 +83,14 @@ def validate(data, passages, people):
         first = claim['first_supported']
         require(first in passages, 'unknown first-supported passage')
         for key in pair:
+            if key.startswith('witness:'):
+                parts = key.split(':')
+                require(len(parts) == 3 and all(re.fullmatch(r'[a-z0-9]+(?:-[a-z0-9]+)*', p) for p in parts[1:]), 'invalid witness endpoint')
+                require(any(e.get('witness_id') == parts[1] and e['kind'] != 'scripture'
+                            and e['assessment_basis'] and e.get('date') and e.get('url', '').startswith('https://')
+                            for e in claim['evidence']), 'missing external witness basis')
+                require('scope' in claim, 'missing claim scope')
+                continue
             require(key in occurrences or (key.startswith('person:') and key[7:] in people), 'unknown endpoint')
             if key in occurrences:
                 require(passages[occurrences[key]['passage']][0] <= passages[first][0], 'premature occurrence')

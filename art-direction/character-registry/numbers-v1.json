@@ -9,8 +9,8 @@
   },
   "coverage": {
     "status": "partial",
-    "through_chapter": 2,
-    "next_chapter": 3
+    "through_chapter": 15,
+    "next_chapter": 16
   },
   "chapters": {
     "1": {
@@ -20,6 +20,58 @@
     "2": {
       "verses": 34,
       "review": "Moses and Aaron receive the camping and marching order. The twelve captains and their fathers recur under the four standards, with the Levites in the midst. Eliasaph’s father is called Reuel here."
+    },
+    "3": {
+      "verses": 51,
+      "review": "Aaron’s sons are named, with their offices and the deaths of Nadab and Abihu recalled. The genealogy of Levi identifies the houses numbered by Moses and Aaron. Three chiefs are named. Moses gives the redemption money to Aaron and his sons."
+    },
+    "4": {
+      "verses": 49,
+      "review": "Moses and Aaron number the Levites aged thirty to fifty for service. Kohath’s descendants carry the covered holy things. Ithamar oversees the burdens of the families of Gershon and Merari. Eleazar oversees the sanctuary supplies and vessels."
+    },
+    "5": {
+      "verses": 31,
+      "review": "Moses receives instructions for camp purity, restitution and the law of jealousies. The chapter records compliance collectively. The spouses, other man, kinsman and priest in the legal cases are roles without individual identities."
+    },
+    "6": {
+      "verses": 27,
+      "review": "Moses receives the law of the Nazarite vow for a man or woman. Hypothetical relatives, the person dying suddenly and the officiating priest are legal roles. Aaron and his sons receive the words of blessing for Israel."
+    },
+    "7": {
+      "verses": 89,
+      "review": "Moses receives the wagons and oxen and apportions them by service. Twelve princes present offerings on successive days at the dedication of the altar. Moses hears the voice from above the mercy seat."
+    },
+    "8": {
+      "verses": 26,
+      "review": "Aaron lights the lamps. Moses and Aaron carry out the consecration of the Levites before the congregation. Their service and retirement ages are prescribed."
+    },
+    "9": {
+      "verses": 23,
+      "review": "Men defiled by a dead body bring their Passover question to Moses and Aaron. Provision is made for uncleanness or travel. The cloud directs the camp’s journeys and encampments."
+    },
+    "10": {
+      "verses": 36,
+      "review": "Silver trumpets signal assembly and departure. The tribal captains lead the march from Sinai. Moses urges Hobab son of Raguel to accompany Israel and speaks when the ark sets out and rests."
+    },
+    "11": {
+      "verses": 35,
+      "review": "Complaints at Taberah and Kibrothhattaavah frame the appointment of elders. Eldad and Medad prophesy in camp; a young man reports this, and Joshua asks Moses to forbid them."
+    },
+    "12": {
+      "verses": 16,
+      "review": "Miriam and Aaron speak against Moses concerning his Ethiopian wife. Miriam is shut outside the camp seven days."
+    },
+    "13": {
+      "verses": 33,
+      "review": "Twelve tribal heads and their fathers are named. The explorers encounter the children of Anak at Hebron and bring back fruit and a report."
+    },
+    "14": {
+      "verses": 45,
+      "review": "Joshua and Caleb plead with the congregation. Moses intercedes. The other ten explorers who brought the evil report die by plague; the attempted ascent ends in defeat."
+    },
+    "15": {
+      "verses": 41,
+      "review": "Offerings, sins of ignorance and presumptuous sin are distinguished. An unnamed man is found gathering sticks on the sabbath and put to death; the chapter closes with the command about fringes."
     }
   },
   "people": {
@@ -30,10 +82,29 @@
         "Numbers 1:17",
         "Numbers 1:44",
         "Numbers 2:1",
-        "Numbers 2:34"
+        "Numbers 2:34",
+        "Numbers 3:1",
+        "Numbers 3:39",
+        "Numbers 3:51",
+        "Numbers 4:34",
+        "Numbers 5:1",
+        "Numbers 6:1",
+        "Numbers 7:1",
+        "Numbers 7:4",
+        "Numbers 8:1",
+        "Numbers 8:3",
+        "Numbers 9:1",
+        "Numbers 9:4",
+        "Numbers 10:1",
+        "Numbers 10:13",
+        "Numbers 11:2",
+        "Numbers 12:13",
+        "Numbers 13:16",
+        "Numbers 14:19",
+        "Numbers 15:35"
       ],
       "aliases": [],
-      "relationships": "Receives the census command and numbers the people with Aaron and the princes.",
+      "relationships": "Receives the census command and numbers the people with Aaron and the princes. Intercedes for the people and Miriam, sends the explorers and receives instructions.",
       "profile_ref": "exodus-v1.json#/people/moses"
     },
     "aaron": {
@@ -42,17 +113,34 @@
         "Numbers 1:3",
         "Numbers 1:17",
         "Numbers 1:44",
-        "Numbers 2:1"
+        "Numbers 2:1",
+        "Numbers 3:1",
+        "Numbers 3:39",
+        "Numbers 3:51",
+        "Numbers 4:5",
+        "Numbers 6:23",
+        "Numbers 7:8",
+        "Numbers 8:2",
+        "Numbers 8:3",
+        "Numbers 9:6",
+        "Numbers 10:8",
+        "Numbers 12:1",
+        "Numbers 13:26",
+        "Numbers 14:5",
+        "Numbers 15:33"
       ],
       "aliases": [],
-      "relationships": "Numbers the people with Moses and receives the camp instructions.",
+      "relationships": "Numbers the people with Moses and receives the camp instructions. Speaks against Moses with Miriam, hears the spies and receives the sabbath offender.",
       "profile_ref": "exodus-v1.json#/people/aaron"
     },
     "elizur-son-of-shedeur": {
       "name": "Elizur",
       "anchors": [
         "Numbers 1:5",
-        "Numbers 2:10"
+        "Numbers 2:10",
+        "Numbers 7:30",
+        "Numbers 7:35",
+        "Numbers 10:18"
       ],
       "aliases": [],
       "relationships": "Son of Shedeur. He assists Moses and Aaron in the census as head of Reuben and is named captain in the camp order.",
@@ -75,7 +163,10 @@
       "name": "Shedeur",
       "anchors": [
         "Numbers 1:5",
-        "Numbers 2:10"
+        "Numbers 2:10",
+        "Numbers 7:30",
+        "Numbers 7:35",
+        "Numbers 10:18"
       ],
       "aliases": [],
       "relationships": "Father of Elizur, the captain representing Reuben. The captain acts in the muster; his father is named for identification.",
@@ -98,7 +189,10 @@
       "name": "Shelumiel",
       "anchors": [
         "Numbers 1:6",
-        "Numbers 2:12"
+        "Numbers 2:12",
+        "Numbers 7:36",
+        "Numbers 7:41",
+        "Numbers 10:19"
       ],
       "aliases": [],
       "relationships": "Son of Zurishaddai. He assists Moses and Aaron in the census as head of Simeon and is named captain in the camp order.",
@@ -121,7 +215,10 @@
       "name": "Zurishaddai",
       "anchors": [
         "Numbers 1:6",
-        "Numbers 2:12"
+        "Numbers 2:12",
+        "Numbers 7:36",
+        "Numbers 7:41",
+        "Numbers 10:19"
       ],
       "aliases": [],
       "relationships": "Father of Shelumiel, the captain representing Simeon. The captain acts in the muster; his father is named for identification.",
@@ -144,7 +241,10 @@
       "name": "Nahshon",
       "anchors": [
         "Numbers 1:7",
-        "Numbers 2:3"
+        "Numbers 2:3",
+        "Numbers 7:12",
+        "Numbers 7:17",
+        "Numbers 10:14"
       ],
       "aliases": [
         "Naashon"
@@ -156,7 +256,10 @@
       "name": "Amminadab",
       "anchors": [
         "Numbers 1:7",
-        "Numbers 2:3"
+        "Numbers 2:3",
+        "Numbers 7:12",
+        "Numbers 7:17",
+        "Numbers 10:14"
       ],
       "aliases": [],
       "relationships": "Father of Nahshon, the captain representing Judah. The captain acts in the muster; his father is named for identification.",
@@ -166,7 +269,10 @@
       "name": "Nethaneel",
       "anchors": [
         "Numbers 1:8",
-        "Numbers 2:5"
+        "Numbers 2:5",
+        "Numbers 7:18",
+        "Numbers 7:23",
+        "Numbers 10:15"
       ],
       "aliases": [],
       "relationships": "Son of Zuar. He assists Moses and Aaron in the census as head of Issachar and is named captain in the camp order.",
@@ -189,7 +295,10 @@
       "name": "Zuar",
       "anchors": [
         "Numbers 1:8",
-        "Numbers 2:5"
+        "Numbers 2:5",
+        "Numbers 7:18",
+        "Numbers 7:23",
+        "Numbers 10:15"
       ],
       "aliases": [],
       "relationships": "Father of Nethaneel, the captain representing Issachar. The captain acts in the muster; his father is named for identification.",
@@ -212,7 +321,10 @@
       "name": "Eliab",
       "anchors": [
         "Numbers 1:9",
-        "Numbers 2:7"
+        "Numbers 2:7",
+        "Numbers 7:24",
+        "Numbers 7:29",
+        "Numbers 10:16"
       ],
       "aliases": [],
       "relationships": "Son of Helon. He assists Moses and Aaron in the census as head of Zebulun and is named captain in the camp order.",
@@ -235,7 +347,10 @@
       "name": "Helon",
       "anchors": [
         "Numbers 1:9",
-        "Numbers 2:7"
+        "Numbers 2:7",
+        "Numbers 7:24",
+        "Numbers 7:29",
+        "Numbers 10:16"
       ],
       "aliases": [],
       "relationships": "Father of Eliab, the captain representing Zebulun. The captain acts in the muster; his father is named for identification.",
@@ -258,7 +373,10 @@
       "name": "Elishama",
       "anchors": [
         "Numbers 1:10",
-        "Numbers 2:18"
+        "Numbers 2:18",
+        "Numbers 7:48",
+        "Numbers 7:53",
+        "Numbers 10:22"
       ],
       "aliases": [],
       "relationships": "Son of Ammihud. He assists Moses and Aaron in the census as head of Ephraim and is named captain in the camp order.",
@@ -281,7 +399,10 @@
       "name": "Ammihud",
       "anchors": [
         "Numbers 1:10",
-        "Numbers 2:18"
+        "Numbers 2:18",
+        "Numbers 7:48",
+        "Numbers 7:53",
+        "Numbers 10:22"
       ],
       "aliases": [],
       "relationships": "Father of Elishama, the captain representing Ephraim. The captain acts in the muster; his father is named for identification.",
@@ -304,7 +425,10 @@
       "name": "Gamaliel",
       "anchors": [
         "Numbers 1:10",
-        "Numbers 2:20"
+        "Numbers 2:20",
+        "Numbers 7:54",
+        "Numbers 7:59",
+        "Numbers 10:23"
       ],
       "aliases": [],
       "relationships": "Son of Pedahzur. He assists Moses and Aaron in the census as head of Manasseh and is named captain in the camp order.",
@@ -327,7 +451,10 @@
       "name": "Pedahzur",
       "anchors": [
         "Numbers 1:10",
-        "Numbers 2:20"
+        "Numbers 2:20",
+        "Numbers 7:54",
+        "Numbers 7:59",
+        "Numbers 10:23"
       ],
       "aliases": [],
       "relationships": "Father of Gamaliel, the captain representing Manasseh. The captain acts in the muster; his father is named for identification.",
@@ -350,7 +477,10 @@
       "name": "Abidan",
       "anchors": [
         "Numbers 1:11",
-        "Numbers 2:22"
+        "Numbers 2:22",
+        "Numbers 7:60",
+        "Numbers 7:65",
+        "Numbers 10:24"
       ],
       "aliases": [],
       "relationships": "Son of Gideoni. He assists Moses and Aaron in the census as head of Benjamin and is named captain in the camp order.",
@@ -373,7 +503,10 @@
       "name": "Gideoni",
       "anchors": [
         "Numbers 1:11",
-        "Numbers 2:22"
+        "Numbers 2:22",
+        "Numbers 7:60",
+        "Numbers 7:65",
+        "Numbers 10:24"
       ],
       "aliases": [],
       "relationships": "Father of Abidan, the captain representing Benjamin. The captain acts in the muster; his father is named for identification.",
@@ -396,7 +529,10 @@
       "name": "Ahiezer",
       "anchors": [
         "Numbers 1:12",
-        "Numbers 2:25"
+        "Numbers 2:25",
+        "Numbers 7:66",
+        "Numbers 7:71",
+        "Numbers 10:25"
       ],
       "aliases": [],
       "relationships": "Son of Ammishaddai. He assists Moses and Aaron in the census as head of Dan and is named captain in the camp order.",
@@ -419,7 +555,10 @@
       "name": "Ammishaddai",
       "anchors": [
         "Numbers 1:12",
-        "Numbers 2:25"
+        "Numbers 2:25",
+        "Numbers 7:66",
+        "Numbers 7:71",
+        "Numbers 10:25"
       ],
       "aliases": [],
       "relationships": "Father of Ahiezer, the captain representing Dan. The captain acts in the muster; his father is named for identification.",
@@ -442,7 +581,10 @@
       "name": "Pagiel",
       "anchors": [
         "Numbers 1:13",
-        "Numbers 2:27"
+        "Numbers 2:27",
+        "Numbers 7:72",
+        "Numbers 7:77",
+        "Numbers 10:26"
       ],
       "aliases": [],
       "relationships": "Son of Ocran. He assists Moses and Aaron in the census as head of Asher and is named captain in the camp order.",
@@ -465,7 +607,10 @@
       "name": "Ocran",
       "anchors": [
         "Numbers 1:13",
-        "Numbers 2:27"
+        "Numbers 2:27",
+        "Numbers 7:72",
+        "Numbers 7:77",
+        "Numbers 10:26"
       ],
       "aliases": [],
       "relationships": "Father of Pagiel, the captain representing Asher. The captain acts in the muster; his father is named for identification.",
@@ -488,7 +633,10 @@
       "name": "Eliasaph",
       "anchors": [
         "Numbers 1:14",
-        "Numbers 2:14"
+        "Numbers 2:14",
+        "Numbers 7:42",
+        "Numbers 7:47",
+        "Numbers 10:20"
       ],
       "aliases": [],
       "relationships": "Son of Deuel. He assists Moses and Aaron in the census as head of Gad and is named captain in the camp order.",
@@ -511,7 +659,10 @@
       "name": "Deuel",
       "anchors": [
         "Numbers 1:14",
-        "Numbers 2:14"
+        "Numbers 2:14",
+        "Numbers 7:42",
+        "Numbers 7:47",
+        "Numbers 10:20"
       ],
       "aliases": [
         "Reuel"
@@ -536,7 +687,10 @@
       "name": "Ahira",
       "anchors": [
         "Numbers 1:15",
-        "Numbers 2:29"
+        "Numbers 2:29",
+        "Numbers 7:78",
+        "Numbers 7:83",
+        "Numbers 10:27"
       ],
       "aliases": [],
       "relationships": "Son of Enan. He assists Moses and Aaron in the census as head of Naphtali and is named captain in the camp order.",
@@ -559,7 +713,10 @@
       "name": "Enan",
       "anchors": [
         "Numbers 1:15",
-        "Numbers 2:29"
+        "Numbers 2:29",
+        "Numbers 7:78",
+        "Numbers 7:83",
+        "Numbers 10:27"
       ],
       "aliases": [],
       "relationships": "Father of Ahira, the captain representing Naphtali. The captain acts in the muster; his father is named for identification.",
@@ -581,7 +738,8 @@
     "jacob": {
       "name": "Jacob",
       "anchors": [
-        "Numbers 1:20"
+        "Numbers 1:20",
+        "Numbers 7:2"
       ],
       "aliases": [
         "Israel"
@@ -592,7 +750,9 @@
     "reuben": {
       "name": "Reuben",
       "anchors": [
-        "Numbers 1:20"
+        "Numbers 1:20",
+        "Numbers 7:30",
+        "Numbers 10:18"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Reuben in the census of his descendants. The counted host acts collectively.",
@@ -601,7 +761,9 @@
     "simeon": {
       "name": "Simeon",
       "anchors": [
-        "Numbers 1:22"
+        "Numbers 1:22",
+        "Numbers 7:36",
+        "Numbers 10:19"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Simeon in the census of his descendants. The counted host acts collectively.",
@@ -610,7 +772,9 @@
     "gad": {
       "name": "Gad",
       "anchors": [
-        "Numbers 1:24"
+        "Numbers 1:24",
+        "Numbers 7:42",
+        "Numbers 10:20"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Gad in the census of his descendants. The counted host acts collectively.",
@@ -619,7 +783,9 @@
     "judah": {
       "name": "Judah",
       "anchors": [
-        "Numbers 1:26"
+        "Numbers 1:26",
+        "Numbers 7:12",
+        "Numbers 10:14"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Judah in the census of his descendants. The counted host acts collectively.",
@@ -628,7 +794,9 @@
     "issachar": {
       "name": "Issachar",
       "anchors": [
-        "Numbers 1:28"
+        "Numbers 1:28",
+        "Numbers 7:18",
+        "Numbers 10:15"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Issachar in the census of his descendants. The counted host acts collectively.",
@@ -637,7 +805,9 @@
     "zebulun": {
       "name": "Zebulun",
       "anchors": [
-        "Numbers 1:30"
+        "Numbers 1:30",
+        "Numbers 7:24",
+        "Numbers 10:16"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Zebulun in the census of his descendants. The counted host acts collectively.",
@@ -655,7 +825,9 @@
     "ephraim": {
       "name": "Ephraim",
       "anchors": [
-        "Numbers 1:32"
+        "Numbers 1:32",
+        "Numbers 7:48",
+        "Numbers 10:22"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Ephraim in the census of his descendants. The counted host acts collectively.",
@@ -664,7 +836,9 @@
     "manasseh": {
       "name": "Manasseh",
       "anchors": [
-        "Numbers 1:34"
+        "Numbers 1:34",
+        "Numbers 7:54",
+        "Numbers 10:23"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Manasseh in the census of his descendants. The counted host acts collectively.",
@@ -673,7 +847,9 @@
     "benjamin": {
       "name": "Benjamin",
       "anchors": [
-        "Numbers 1:36"
+        "Numbers 1:36",
+        "Numbers 7:60",
+        "Numbers 10:24"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Benjamin in the census of his descendants. The counted host acts collectively.",
@@ -682,7 +858,9 @@
     "dan": {
       "name": "Dan",
       "anchors": [
-        "Numbers 1:38"
+        "Numbers 1:38",
+        "Numbers 7:66",
+        "Numbers 10:25"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Dan in the census of his descendants. The counted host acts collectively.",
@@ -691,7 +869,9 @@
     "asher": {
       "name": "Asher",
       "anchors": [
-        "Numbers 1:40"
+        "Numbers 1:40",
+        "Numbers 7:72",
+        "Numbers 10:26"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Asher in the census of his descendants. The counted host acts collectively.",
@@ -700,11 +880,1071 @@
     "naphtali": {
       "name": "Naphtali",
       "anchors": [
-        "Numbers 1:42"
+        "Numbers 1:42",
+        "Numbers 7:78",
+        "Numbers 10:27"
       ],
       "aliases": [],
       "relationships": "Genealogical reference to Naphtali in the census of his descendants. The counted host acts collectively.",
       "profile_ref": "genesis-v1.json#/people/naphtali"
+    },
+    "nadab": {
+      "name": "Nadab",
+      "anchors": [
+        "Numbers 3:2",
+        "Numbers 3:4"
+      ],
+      "aliases": [],
+      "relationships": "Son of Aaron. His death in Sinai with his brother is recalled. He left no children.",
+      "profile_ref": "exodus-v1.json#/people/nadab"
+    },
+    "abihu": {
+      "name": "Abihu",
+      "anchors": [
+        "Numbers 3:2",
+        "Numbers 3:4"
+      ],
+      "aliases": [],
+      "relationships": "Son of Aaron. His death in Sinai with his brother is recalled. He left no children.",
+      "profile_ref": "exodus-v1.json#/people/abihu"
+    },
+    "eleazar": {
+      "name": "Eleazar",
+      "anchors": [
+        "Numbers 3:2",
+        "Numbers 3:4",
+        "Numbers 3:32",
+        "Numbers 4:16"
+      ],
+      "aliases": [],
+      "relationships": "Son of Aaron. He ministers as priest, oversees the chiefs of the Levites and has charge of the tabernacle and its contents.",
+      "profile_ref": "exodus-v1.json#/people/eleazar"
+    },
+    "ithamar": {
+      "name": "Ithamar",
+      "anchors": [
+        "Numbers 3:2",
+        "Numbers 3:4",
+        "Numbers 4:28",
+        "Numbers 4:33",
+        "Numbers 7:8"
+      ],
+      "aliases": [],
+      "relationships": "Son of Aaron. He ministers as priest and directs the work of the Gershonites and Merarites.",
+      "profile_ref": "exodus-v1.json#/people/ithamar"
+    },
+    "levi": {
+      "name": "Levi",
+      "anchors": [
+        "Numbers 3:17",
+        "Numbers 4:2"
+      ],
+      "aliases": [],
+      "relationships": "Father of Gershon, Kohath and Merari. Their descendants are counted.",
+      "profile_ref": "genesis-v1.json#/people/levi"
+    },
+    "gershon": {
+      "name": "Gershon",
+      "anchors": [
+        "Numbers 3:17",
+        "Numbers 4:22",
+        "Numbers 7:7",
+        "Numbers 10:17"
+      ],
+      "aliases": [],
+      "relationships": "Son of Levi. His descendants form a house with assigned tabernacle service.",
+      "profile_ref": "genesis-v1.json#/people/gershon"
+    },
+    "kohath": {
+      "name": "Kohath",
+      "anchors": [
+        "Numbers 3:17",
+        "Numbers 4:2",
+        "Numbers 7:9"
+      ],
+      "aliases": [],
+      "relationships": "Son of Levi. His descendants form a house with assigned tabernacle service.",
+      "profile_ref": "genesis-v1.json#/people/kohath"
+    },
+    "merari": {
+      "name": "Merari",
+      "anchors": [
+        "Numbers 3:17",
+        "Numbers 4:29",
+        "Numbers 7:8",
+        "Numbers 10:17"
+      ],
+      "aliases": [],
+      "relationships": "Son of Levi. His descendants form a house with assigned tabernacle service.",
+      "profile_ref": "genesis-v1.json#/people/merari"
+    },
+    "libni": {
+      "name": "Libni",
+      "anchors": [
+        "Numbers 3:18"
+      ],
+      "aliases": [],
+      "relationships": "Son of Gershon, named in the genealogy of the Levite families.",
+      "profile_ref": "exodus-v1.json#/people/libni"
+    },
+    "shimi": {
+      "name": "Shimei",
+      "anchors": [
+        "Numbers 3:18"
+      ],
+      "aliases": [
+        "Shimi"
+      ],
+      "relationships": "Son of Gershon, named in the genealogy of the Levite families.",
+      "profile_ref": "exodus-v1.json#/people/shimi"
+    },
+    "amram": {
+      "name": "Amram",
+      "anchors": [
+        "Numbers 3:19"
+      ],
+      "aliases": [],
+      "relationships": "Son of Kohath, named in the genealogy of the Levite families.",
+      "profile_ref": "exodus-v1.json#/people/amram"
+    },
+    "izhar": {
+      "name": "Izehar",
+      "anchors": [
+        "Numbers 3:19"
+      ],
+      "aliases": [
+        "Izhar"
+      ],
+      "relationships": "Son of Kohath, named in the genealogy of the Levite families.",
+      "profile_ref": "exodus-v1.json#/people/izhar"
+    },
+    "hebron-son-of-kohath": {
+      "name": "Hebron",
+      "anchors": [
+        "Numbers 3:19"
+      ],
+      "aliases": [],
+      "relationships": "Son of Kohath, named in the genealogy of the Levite families.",
+      "profile_ref": "exodus-v1.json#/people/hebron-son-of-kohath"
+    },
+    "uzziel": {
+      "name": "Uzziel",
+      "anchors": [
+        "Numbers 3:19"
+      ],
+      "aliases": [],
+      "relationships": "Son of Kohath, named in the genealogy of the Levite families.",
+      "profile_ref": "exodus-v1.json#/people/uzziel"
+    },
+    "mahali": {
+      "name": "Mahli",
+      "anchors": [
+        "Numbers 3:20"
+      ],
+      "aliases": [
+        "Mahali"
+      ],
+      "relationships": "Son of Merari, named in the genealogy of the Levite families.",
+      "profile_ref": "exodus-v1.json#/people/mahali"
+    },
+    "mushi": {
+      "name": "Mushi",
+      "anchors": [
+        "Numbers 3:20"
+      ],
+      "aliases": [],
+      "relationships": "Son of Merari, named in the genealogy of the Levite families.",
+      "profile_ref": "exodus-v1.json#/people/mushi"
+    },
+    "elzaphan": {
+      "name": "Elizaphan",
+      "anchors": [
+        "Numbers 3:30"
+      ],
+      "aliases": [
+        "Elzaphan"
+      ],
+      "relationships": "Son of Uzziel and chief of the Kohathite families.",
+      "profile_ref": "exodus-v1.json#/people/elzaphan"
+    },
+    "eliasaph-son-of-lael": {
+      "name": "Eliasaph",
+      "anchors": [
+        "Numbers 3:24"
+      ],
+      "aliases": [],
+      "relationships": "Son of Lael and chief of the Gershonites.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad forehead and sharply tapered chin",
+          "hair": "Close curls above the ears",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "lael": {
+      "name": "Lael",
+      "anchors": [
+        "Numbers 3:24"
+      ],
+      "aliases": [],
+      "relationships": "Father of Eliasaph, the Gershonite chief.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Narrow chin with prominent cheekbones",
+          "hair": "Grey at the temples, loose waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "zuriel-son-of-abihail": {
+      "name": "Zuriel",
+      "anchors": [
+        "Numbers 3:35"
+      ],
+      "aliases": [],
+      "relationships": "Son of Abihail and chief of the families of Merari.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Square jaw and gently arched brows",
+          "hair": "Dark wavy hair brushed back",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "abihail-father-of-zuriel": {
+      "name": "Abihail",
+      "anchors": [
+        "Numbers 3:35"
+      ],
+      "aliases": [],
+      "relationships": "Father of Zuriel, the Merarite chief.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad jaw with a rounded brow ridge",
+          "hair": "Short silver-grey curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature adult reference stage; exact age and build unstated.",
+          "clothing": "Woven wool mantle over linen, with no insignia assigned by the text."
+        },
+        "continuity": "Preserve face outline, hairline and brow placement across any future depiction. Reference age, colouring and clothing are artistic choices."
+      }
+    },
+    "unnamed-deceased-man-passover": {
+      "name": "Unnamed deceased man at the Passover",
+      "anchors": [
+        "Numbers 9:6",
+        "Numbers 9:7"
+      ],
+      "aliases": [],
+      "relationships": "Certain men report defilement through the dead body of a man. His name, cause of death, family and connection to the petitioners are unstated.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad brow, softly rounded chin",
+          "hair": "Short dark curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; age and build unstated.",
+          "clothing": "Plain linen tunic if a living reference is needed."
+        },
+        "continuity": "Facial features and costume are artistic choices. Preserve the proposed facial structure across depictions."
+      }
+    },
+    "hobab-son-of-raguel": {
+      "name": "Hobab",
+      "anchors": [
+        "Numbers 10:29",
+        "Numbers 10:30",
+        "Numbers 10:31",
+        "Numbers 10:32"
+      ],
+      "aliases": [],
+      "relationships": "Son of Raguel the Midianite. Moses invites him to accompany the camp and cites his knowledge of camping in the wilderness. Hobab initially says he intends to return to his land and kindred. His final answer is unstated here.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Tapered chin, wide cheekbones and straight brows",
+          "hair": "Wavy dark hair to the nape",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; age and build unstated.",
+          "clothing": "Undyed travelling mantle over a woven tunic."
+        },
+        "continuity": "Facial features and costume are artistic choices. Preserve the proposed facial structure across depictions."
+      }
+    },
+    "jethro": {
+      "name": "Raguel",
+      "anchors": [
+        "Numbers 10:29"
+      ],
+      "aliases": [
+        "Jethro",
+        "Reuel"
+      ],
+      "relationships": "The father of Hobab is called Raguel the Midianite. The Exodus registry includes Raguel among the names associated with Jethro.",
+      "profile_ref": "exodus-v1.json#/people/jethro"
+    },
+    "eldad": {
+      "name": "Eldad",
+      "anchors": [
+        "Numbers 11:26",
+        "Numbers 11:27"
+      ],
+      "aliases": [],
+      "relationships": "Among the enrolled men who remained in the camp and prophesied.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "long oval face with level brows",
+          "hair": "loose waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "medad": {
+      "name": "Medad",
+      "anchors": [
+        "Numbers 11:26",
+        "Numbers 11:27"
+      ],
+      "aliases": [],
+      "relationships": "Among the enrolled men who remained in the camp and prophesied.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "narrow jaw with arched brows",
+          "hair": "short waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "young-man-who-reported-prophesying": {
+      "name": "Young man who reported the prophesying",
+      "anchors": [
+        "Numbers 11:27"
+      ],
+      "aliases": [],
+      "relationships": "Runs to tell Moses that Eldad and Medad prophesy in the camp.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "narrow jaw with wide-set brows",
+          "hair": "thick curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Young man in the text; build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "ethiopian-wife-of-moses": {
+      "name": "Ethiopian wife of Moses",
+      "anchors": [
+        "Numbers 12:1"
+      ],
+      "aliases": [],
+      "relationships": "The text specifies that Moses married her and gives no name. Identification with Zipporah is unresolved.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "rounded chin with level brows",
+          "hair": "dark wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "sabbath-stick-gatherer": {
+      "name": "Man gathering sticks on the sabbath",
+      "anchors": [
+        "Numbers 15:32",
+        "Numbers 15:33",
+        "Numbers 15:36"
+      ],
+      "aliases": [],
+      "relationships": "Brought before Moses and Aaron, held in ward and put to death outside the camp.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "rounded chin with level brows",
+          "hair": "closely cropped curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "miriam": {
+      "name": "Miriam",
+      "anchors": [
+        "Numbers 12:1",
+        "Numbers 12:10",
+        "Numbers 12:15"
+      ],
+      "aliases": [],
+      "relationships": "Speaks against Moses, becomes leprous and is kept outside the camp seven days.",
+      "profile_ref": "exodus-v1.json#/people/miriam"
+    },
+    "joshua": {
+      "name": "Joshua",
+      "anchors": [
+        "Numbers 11:28",
+        "Numbers 13:8",
+        "Numbers 13:16",
+        "Numbers 14:6",
+        "Numbers 14:38"
+      ],
+      "aliases": [
+        "Oshea",
+        "Jehoshua"
+      ],
+      "relationships": "Son of Nun and servant of Moses; represents Ephraim and survives with Caleb.",
+      "profile_ref": "exodus-v1.json#/people/joshua"
+    },
+    "nun-father-of-joshua": {
+      "name": "Nun",
+      "anchors": [
+        "Numbers 11:28",
+        "Numbers 13:8",
+        "Numbers 13:16",
+        "Numbers 14:38"
+      ],
+      "aliases": [],
+      "relationships": "Named as father of Joshua, the Ephraimite explorer.",
+      "profile_ref": "exodus-v1.json#/people/nun-father-of-joshua"
+    },
+    "shammua-son-of-zaccur": {
+      "name": "Shammua",
+      "anchors": [
+        "Numbers 13:4"
+      ],
+      "aliases": [],
+      "relationships": "Son of Zaccur; sent to search Canaan for Reuben.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "angular cheekbones with gently angled brows",
+          "hair": "closely cropped curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "zaccur-father-of-shammua": {
+      "name": "Zaccur",
+      "anchors": [
+        "Numbers 13:4"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Shammua, who represents Reuben.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "rounded chin with wide-set brows",
+          "hair": "closely cropped curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "shaphat-son-of-hori": {
+      "name": "Shaphat",
+      "anchors": [
+        "Numbers 13:5"
+      ],
+      "aliases": [],
+      "relationships": "Son of Hori; sent to search Canaan for Simeon.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "square jaw with gently angled brows",
+          "hair": "thick curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "hori-father-of-shaphat": {
+      "name": "Hori",
+      "anchors": [
+        "Numbers 13:5"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Shaphat, who represents Simeon.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "angular cheekbones with arched brows",
+          "hair": "dark wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "caleb-son-of-jephunneh": {
+      "name": "Caleb",
+      "anchors": [
+        "Numbers 13:6",
+        "Numbers 13:30",
+        "Numbers 14:6",
+        "Numbers 14:38"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jephunneh; sent to search Canaan for Judah. Urges taking possession and survives with Joshua.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "rounded chin with gently angled brows",
+          "hair": "dark wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "jephunneh-father-of-caleb": {
+      "name": "Jephunneh",
+      "anchors": [
+        "Numbers 13:6",
+        "Numbers 14:6"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Caleb, who represents Judah.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "narrow jaw with level brows",
+          "hair": "thick curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "igal-son-of-joseph": {
+      "name": "Igal",
+      "anchors": [
+        "Numbers 13:7"
+      ],
+      "aliases": [],
+      "relationships": "Son of Joseph; sent to search Canaan for Issachar.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "broad forehead with gently angled brows",
+          "hair": "dark wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "joseph-father-of-igal": {
+      "name": "Joseph",
+      "anchors": [
+        "Numbers 13:7"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Igal, who represents Issachar.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "angular cheekbones with gently angled brows",
+          "hair": "closely cropped curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "palti-son-of-raphu": {
+      "name": "Palti",
+      "anchors": [
+        "Numbers 13:9"
+      ],
+      "aliases": [],
+      "relationships": "Son of Raphu; sent to search Canaan for Benjamin.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "broad forehead with arched brows",
+          "hair": "short waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "raphu-father-of-palti": {
+      "name": "Raphu",
+      "anchors": [
+        "Numbers 13:9"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Palti, who represents Benjamin.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "square jaw with gently angled brows",
+          "hair": "dark wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "gaddiel-son-of-sodi": {
+      "name": "Gaddiel",
+      "anchors": [
+        "Numbers 13:10"
+      ],
+      "aliases": [],
+      "relationships": "Son of Sodi; sent to search Canaan for Zebulun.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "narrow jaw with level brows",
+          "hair": "thick curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "sodi-father-of-gaddiel": {
+      "name": "Sodi",
+      "anchors": [
+        "Numbers 13:10"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Gaddiel, who represents Zebulun.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "long oval face with arched brows",
+          "hair": "thick curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "gaddi-son-of-susi": {
+      "name": "Gaddi",
+      "anchors": [
+        "Numbers 13:11"
+      ],
+      "aliases": [],
+      "relationships": "Son of Susi; sent to search Canaan for Manasseh.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "long oval face with arched brows",
+          "hair": "closely cropped curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "susi-father-of-gaddi": {
+      "name": "Susi",
+      "anchors": [
+        "Numbers 13:11"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Gaddi, who represents Manasseh.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "narrow jaw with gently angled brows",
+          "hair": "dark wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "ammiel-son-of-gemalli": {
+      "name": "Ammiel",
+      "anchors": [
+        "Numbers 13:12"
+      ],
+      "aliases": [],
+      "relationships": "Son of Gemalli; sent to search Canaan for Dan.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "angular cheekbones with wide-set brows",
+          "hair": "loose waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "gemalli-father-of-ammiel": {
+      "name": "Gemalli",
+      "anchors": [
+        "Numbers 13:12"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Ammiel, who represents Dan.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "rounded chin with level brows",
+          "hair": "dark wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "sethur-son-of-michael": {
+      "name": "Sethur",
+      "anchors": [
+        "Numbers 13:13"
+      ],
+      "aliases": [],
+      "relationships": "Son of Michael; sent to search Canaan for Asher.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "long oval face with gently angled brows",
+          "hair": "thick curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "michael-father-of-sethur": {
+      "name": "Michael",
+      "anchors": [
+        "Numbers 13:13"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Sethur, who represents Asher.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "angular cheekbones with arched brows",
+          "hair": "closely cropped curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "nahbi-son-of-vophsi": {
+      "name": "Nahbi",
+      "anchors": [
+        "Numbers 13:14"
+      ],
+      "aliases": [],
+      "relationships": "Son of Vophsi; sent to search Canaan for Naphtali.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "broad forehead with arched brows",
+          "hair": "loose waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "vophsi-father-of-nahbi": {
+      "name": "Vophsi",
+      "anchors": [
+        "Numbers 13:14"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Nahbi, who represents Naphtali.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "angular cheekbones with arched brows",
+          "hair": "closely cropped curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "geuel-son-of-machi": {
+      "name": "Geuel",
+      "anchors": [
+        "Numbers 13:15"
+      ],
+      "aliases": [],
+      "relationships": "Son of Machi; sent to search Canaan for Gad.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "long oval face with gently angled brows",
+          "hair": "thick curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "machi-father-of-geuel": {
+      "name": "Machi",
+      "anchors": [
+        "Numbers 13:15"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Geuel, who represents Gad.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "rounded chin with level brows",
+          "hair": "dark wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "ahiman-child-of-anak": {
+      "name": "Ahiman",
+      "anchors": [
+        "Numbers 13:22"
+      ],
+      "aliases": [],
+      "relationships": "Named among the children of Anak at Hebron.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "square jaw with arched brows",
+          "hair": "loose waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "sheshai-child-of-anak": {
+      "name": "Sheshai",
+      "anchors": [
+        "Numbers 13:22"
+      ],
+      "aliases": [],
+      "relationships": "Named among the children of Anak at Hebron.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "square jaw with level brows",
+          "hair": "dark wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "talmai-child-of-anak": {
+      "name": "Talmai",
+      "anchors": [
+        "Numbers 13:22"
+      ],
+      "aliases": [],
+      "relationships": "Named among the children of Anak at Hebron.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "long oval face with level brows",
+          "hair": "short waves",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
+    },
+    "anak": {
+      "name": "Anak",
+      "anchors": [
+        "Numbers 13:22",
+        "Numbers 13:28",
+        "Numbers 13:33"
+      ],
+      "aliases": [],
+      "relationships": "Named ancestor of Ahiman, Sheshai and Talmai; the explorers refer to his descendants in their report.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "rounded chin with level brows",
+          "hair": "dark wavy hair",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult reference stage; exact age and build unspecified.",
+          "clothing": "Plain woven garments; colour and cut unspecified."
+        },
+        "continuity": "Retain the proposed face and hairline for later review. Appearance is editorial."
+      }
     }
   },
   "identity_notes": [
@@ -732,6 +1972,96 @@
       ],
       "decision": "Gad’s captain Eliasaph is son of Deuel in the census and son of Reuel in the camp list. The matching captain, tribe and paternal role strongly support the two readings referring to one father. Retain both spellings. No connection is stated to Reuel in Exodus 2:18 or the Reuel in Esau’s genealogy.",
       "claim_id": "identity-reuel-father-of-eliasaph"
+    },
+    {
+      "references": [
+        "Numbers 1:14",
+        "Numbers 2:14",
+        "Numbers 3:24"
+      ],
+      "decision": "Eliasaph son of Lael leads the Gershonites. His father and house distinguish him from the Gadite captain Eliasaph son of Deuel (Reuel). Keep separate identities and likenesses."
+    },
+    {
+      "references": [
+        "Exodus 6:17",
+        "Exodus 6:18",
+        "Exodus 6:19",
+        "Exodus 6:22",
+        "Numbers 3:18",
+        "Numbers 3:19",
+        "Numbers 3:20",
+        "Numbers 3:30"
+      ],
+      "decision": "The matching fathers and families connect Shimei to Shimi, Izehar to Izhar, Mahli to Mahali, and Elizaphan to Elzaphan. Preserve the Exodus IDs and the local spellings."
+    },
+    {
+      "references": [
+        "Numbers 7:12",
+        "Numbers 7:42",
+        "Numbers 10:14",
+        "Numbers 10:20"
+      ],
+      "decision": "The dedication and march repeat the captains and fathers from chapters 1–2. Tribal headings denote their descendants; the named fathers do not present offerings themselves."
+    },
+    {
+      "references": [
+        "Numbers 8:4",
+        "Numbers 8:20",
+        "Numbers 9:6",
+        "Numbers 9:10"
+      ],
+      "decision": "The lampstand description supplies no new named artisan. The Levites are a body, and the Passover petitioners speak together with no member individually distinguished. The actual dead man in 9:6 is singular; the conditional rule in 9:10 adds no second person."
+    },
+    {
+      "references": [
+        "Numbers 10:29",
+        "Numbers 10:30",
+        "Numbers 10:31",
+        "Numbers 10:32"
+      ],
+      "decision": "Raguel is named as Hobab’s father. The Exodus registry already indexes Raguel under Jethro. Preserve that reference and the verse’s father-in-law wording without deciding the disputed attachment of that phrase. Keep Hobab distinct from his father and record only his initial reply."
+    },
+    {
+      "references": [
+        "Numbers 11:26",
+        "Numbers 11:27",
+        "Numbers 11:28"
+      ],
+      "decision": "Two elders are named. The unnamed reporter and Joshua occupy successive speaker roles. Other elders and plague victims remain collective."
+    },
+    {
+      "references": [
+        "Numbers 12:1"
+      ],
+      "decision": "The unnamed wife has a local profile linked to occurrence occ:nu-12-1-ethiopian-wife. No name or shared likeness is assigned on the strength of a proposed identification.",
+      "claim_id": "identity-ethiopian-wife"
+    },
+    {
+      "references": [
+        "Numbers 13:8",
+        "Numbers 13:16",
+        "Numbers 14:6"
+      ],
+      "decision": "The Ephraimite named Oshea in the list is called Jehoshua by Moses and Joshua in the next chapter. Keep one stable Joshua ID.",
+      "claim_id": "identity-oshea"
+    },
+    {
+      "references": [
+        "Numbers 13:5",
+        "Numbers 13:7",
+        "Numbers 13:11"
+      ],
+      "decision": "Hori father of Shaphat is distinct from Hori son of Lotan. Joseph father of Igal represents a separate identity from the patriarch whose tribe is named in verse 11."
+    },
+    {
+      "references": [
+        "Numbers 13:21",
+        "Numbers 13:22",
+        "Numbers 13:23",
+        "Numbers 14:4",
+        "Numbers 15:32"
+      ],
+      "decision": "Place names and tribal collectives do not introduce current individuals. The two cluster-bearers belong to the explorers but are not individually identified. The proposed captain is never named or appointed. Generic ritual roles are distinguished from the specific sabbath offender."
     }
   ]
 }

@@ -82,3 +82,23 @@ class IdentityClaimsTest(unittest.TestCase):
         reuel = next(c for c in self.data['claims'] if c['id'] == 'identity-reuel-father-of-eliasaph')
         self.assertEqual(reuel['pair'][1], 'person:deuel-father-of-eliasaph')
         self.assertEqual(reuel['relation'], 'same')
+
+    def test_external_witness_scopes_and_cutoffs(self):
+        def claims(ref, outside=False):
+            return {c['id']: c for c in snapshot(self.data, self.passages, ref, outside)['claims']}
+        balaam = 'tradition-balaam-son-of-beor'
+        tharbis = 'identity-ethiopian-wife-tharbis'
+        self.assertNotIn(balaam, claims('Nu 24:4'))
+        self.assertNotIn(balaam, claims('Nu 22:5', True))
+        claim = claims('Nu 24:4', True)[balaam]
+        self.assertEqual((claim['scope'], claim['confidence']), ('named_literary_tradition', 'high'))
+        self.assertNotIn(tharbis, claims('Nu 12:1'))
+        external = claims('Nu 12:1', True)
+        self.assertEqual(external[tharbis]['relation'], 'unresolved')
+        self.assertEqual(external['identity-ethiopian-wife']['relation'], 'unresolved')
+        witness_ids = [e['witness_id'] for e in external[tharbis]['evidence'] if 'witness_id' in e]
+        self.assertEqual(witness_ids, ['josephus-antiquities'] * 2)
+        broken = copy.deepcopy(self.data)
+        broken['claims'][-1]['pair'][1] = 'witness:unknown:tharbis'
+        with self.assertRaisesRegex(ValueError, 'external witness basis'):
+            validate(broken, self.passages, self.people)

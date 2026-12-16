@@ -112,6 +112,18 @@
                 },
                 "assessment_basis": {
                   "type": "boolean"
+                },
+                "witness_id": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "url": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "note": {
+                  "type": "string",
+                  "minLength": 1
                 }
               },
               "required": [
@@ -126,6 +138,12 @@
               "additionalProperties": false
             },
             "minItems": 1
+          },
+          "scope": {
+            "enum": [
+              "personal_identity",
+              "named_literary_tradition"
+            ]
           }
         },
         "required": [
