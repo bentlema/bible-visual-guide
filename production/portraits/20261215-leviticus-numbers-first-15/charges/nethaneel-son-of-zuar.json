@@ -1,0 +1,13 @@
+{
+  "person_id": "nethaneel-son-of-zuar",
+  "name": "Nethaneel",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/nethaneel-son-of-zuar/profile",
+  "reference": "Numbers 1:8",
+  "prompt": "Nethaneel. Identity in Numbers 1:8: Son of Zuar. He assists Moses and Aaron in the census as head of Issachar and is named captain in the camp order. Physical details below are proposed artistic choices unless the passage states them. face: Long flat cheeks, tapered chin. hair: Thick waves over a rounded hairline. eyes: brown. complexion: warm brown. apparent stage and build: Mature adult reference stage; exact age and build unstated. clothing: Woven wool mantle over linen, with no insignia assigned by the text. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+  "scope": "20261215-leviticus-numbers-first-15",
+  "dispatch_id": "20261215-leviticus-numbers-first-15-nethaneel-son-of-zuar-v1",
+  "prompt_sha256": "af907c5bcc78e5a044726564003973e88dfff13667201945b50e8826192edcdb",
+  "charged_at": "2026-12-16T07:07:57.392657+00:00"
+}
