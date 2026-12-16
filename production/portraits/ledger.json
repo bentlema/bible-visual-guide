@@ -16885,6 +16885,33 @@
         "sha256": "599e9f0b85b7706970a11cdd1e1d03571b713cbe46bf68e9474fb354ce78a635",
         "bytes": 3008
       }
+    },
+    "nun-father-of-joshua": {
+      "id": "d5a2bafa6e65aedb99b605f396534f9b",
+      "attempt": "d6f1274af67451871602778084bd25c0",
+      "dispatch": "015808d5cd1115ed2939014ea532a281",
+      "worker": "foreground",
+      "session": "nun-6er538bh",
+      "state": "dispatched",
+      "authorized_at": "2026-12-16T02:16:10+00:00",
+      "assigned_from": "d60746ee77ae6aa2df3cc350e3cc5de688ec1bd8",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/nun-6er538bh/admission.json",
+        "sha256": "e0c91b4fbc4c196cd51907f4cc5f7c8298eddb5a1b88222ff1c4115c0de58096",
+        "bytes": 412
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/nun-father-of-joshua-v1.txt",
+        "bytes": 1239,
+        "sha256": "80527d5c77a5d17454721e9448df062e5dc21f175cab141ebb877ac8cd0bc3af"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "65c8506cc062a0e351a7213328a524ed4167d788594272bc4b9dd144dfaaa231"
     }
   },
   "retired_zero_call_assignments": {
