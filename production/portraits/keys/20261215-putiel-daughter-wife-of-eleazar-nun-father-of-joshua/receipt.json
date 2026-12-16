@@ -1,0 +1,284 @@
+{
+  "source_commit": "27c2ab9fc5fa66894d93b54c04871b5e1212afad",
+  "members": [
+    {
+      "person_id": "putiel-daughter-wife-of-eleazar",
+      "reference": "Exodus 6:25",
+      "original": {
+        "path": "production/portraits/originals/putiel-daughter-wife-of-eleazar.png",
+        "sha256": "0634ce08e453bee270988e9280497173cefa1f8e4edceaeafa30bd5d26832f6e",
+        "bytes": 3445937
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/putiel-daughter-wife-of-eleazar-ef014d884bb47b97c2dc94b6c9ed899b.json",
+        "sha256": "f58647cba673e1286b54289ea80449aa7488c252f0031591c9698aeaa7d13c35",
+        "bytes": 3033
+      },
+      "key": "putiel-daughter-wife-of-eleazar-key.jpg",
+      "key_sha256": "e57f87dc1d77cec69fe89f37fbc6404116df7102ac016a1ded78c3346190af0e",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-26133c1b9f1b12f1d4e9d435ba827624",
+      "recovery_commit": "006941fa4dcb3503e405576e942c883048d291fc",
+      "recovery_blob": "76a9a120a22648da096ebf997508ecc8bdc966cd"
+    },
+    {
+      "person_id": "phinehas-son-of-eleazar",
+      "reference": "Exodus 6:25",
+      "original": {
+        "path": "production/portraits/originals/phinehas-son-of-eleazar.png",
+        "sha256": "591d256713b5ef9d65140db7e9b14f93b5a7cc6221af58a666065b260c4f5374",
+        "bytes": 3373408
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/phinehas-son-of-eleazar-3a54aabf8e6852cd01f8ce7f98caf186.json",
+        "sha256": "a29d540cc1268a11ea5c34bfd6e9853049f27e0f20d677440904268b0309b413",
+        "bytes": 3102
+      },
+      "key": "phinehas-son-of-eleazar-key.jpg",
+      "key_sha256": "020a0d973912d24d0d86fccffeca1d234a2e3e7e45e8077b4d5cd2ea2ab51fab",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-22d2b9819fd35e3102fc847c692902fb",
+      "recovery_commit": "2fbb3c61bc41a88ab87d164ef7601dd02fbcbc3a",
+      "recovery_blob": "8d0631337fc50445951360a9d65dad9f9d23863e"
+    },
+    {
+      "person_id": "joshua",
+      "reference": "Exodus 17:9-13",
+      "original": {
+        "path": "production/portraits/originals/joshua.png",
+        "sha256": "8d45dae885b4d3fb697ffd3b225428118558f7afaa4f280581646b62707a0c65",
+        "bytes": 3508643
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/joshua-9dc27a4338b0efde2e290ee99cfa4f4d.json",
+        "sha256": "457f040b4410e9c769c4b48b540beb4c801fafc581f61e340b724aebb52fd074",
+        "bytes": 3029
+      },
+      "key": "joshua-key.jpg",
+      "key_sha256": "14c607198ee7672e588be22770ffb7ab92b103b1c1f8ff8ea4e48c4ce603e03f",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-a27c90ca1dd8a39b0d71084dc6ccfe8c",
+      "recovery_commit": "a9796bb8568c2c018b6007e4ec38cd5d9c47817f",
+      "recovery_blob": "a2c6e7dd260fcdaf952db40933726ce0217bf3a2"
+    },
+    {
+      "person_id": "hur",
+      "reference": "Exodus 17:10-12",
+      "original": {
+        "path": "production/portraits/originals/hur.png",
+        "sha256": "fcb4fc07fa42e2ca5b7440ce3fb2c42ea7ddad0b78f077887d624d83166d0503",
+        "bytes": 3838325
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hur-041cf4acacbcece2dc057b7b1f0679e4.json",
+        "sha256": "72a517afdb96a8382c8e2724a1a804c86e46cce935de5d79ed92a89a5c09f587",
+        "bytes": 3016
+      },
+      "key": "hur-key.jpg",
+      "key_sha256": "d5b222357cde781a0086dcb7f1e7d59f36cc05b2d348193937048096550e24cf",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-698590a558ac963124233be4a41e5ed5",
+      "recovery_commit": "73397cec22deb4d26f58a5b67c6fab274d51f0f5",
+      "recovery_blob": "3bbf76b01bfb33f87c6d7f9bd75033bbe0308cd1"
+    },
+    {
+      "person_id": "eliezer-son-of-moses",
+      "reference": "Exodus 18:2-4",
+      "original": {
+        "path": "production/portraits/originals/eliezer-son-of-moses.png",
+        "sha256": "dbdfb4ccc32f4e2290c7d653b8c88735abc6a5c8739e5f68c4531de4fffef49d",
+        "bytes": 3364975
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/eliezer-son-of-moses-771be3bef2c889a0ad84c75852828911.json",
+        "sha256": "d984df5b83305a021ec16d3b42b132bac80773a816952008fe68688412bdd507",
+        "bytes": 3011
+      },
+      "key": "eliezer-son-of-moses-key.jpg",
+      "key_sha256": "3eb9f226dc1e1283d3af5dfad42aa5f7575dd47c4bce8bb2bc42b46a9ee8ab08",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-772d0744ac811633289a943a2a044896",
+      "recovery_commit": "78728f3434cb6e64e39a3638cb9efcb26bfeab3c",
+      "recovery_blob": "19e7ddcb80663c2b849765b0a053af9ae068d4d3"
+    },
+    {
+      "person_id": "bezaleel",
+      "reference": "Exodus 31:2-5",
+      "original": {
+        "path": "production/portraits/originals/bezaleel.png",
+        "sha256": "8aaafeb6579c1438f2dda82a5c5d1d10d9925e22ebb6afc167c2be2dc31f85d7",
+        "bytes": 3695364
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/bezaleel-e3d7b810c9cb1ac5503e5d52c4d0588a.json",
+        "sha256": "754a8d2997a25d89d16dd70ce9dbad8f71d42f89277b2da38c5c9100cb01a3eb",
+        "bytes": 3008
+      },
+      "key": "bezaleel-key.jpg",
+      "key_sha256": "5d906a6454b8383a312cb061dfd82c66a87c5a170e0ecb5d64aab7786d1652a9",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-1e3a8ca55e0b23b360525fc720f58bee",
+      "recovery_commit": "a60293cf688cde45d1f26ed0636971653e03a296",
+      "recovery_blob": "0aba77d7d74a5c2c0b81513828b09f2f9e6a2a83"
+    },
+    {
+      "person_id": "uri-father-of-bezaleel",
+      "reference": "Exodus 31:2",
+      "original": {
+        "path": "production/portraits/originals/uri-father-of-bezaleel.png",
+        "sha256": "9605a888a250ee33107284c01ab9122761e7ce3d9429277dae54c1c3049e4125",
+        "bytes": 3592667
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/uri-father-of-bezaleel-b63692ab2e8bfc5f866376acb0d40d95.json",
+        "sha256": "292e60d26de6e7e91da0f7247d39784139709b6a10450ca4961388f147f58abb",
+        "bytes": 2999
+      },
+      "key": "uri-father-of-bezaleel-key.jpg",
+      "key_sha256": "7872e14dbff21af8100847dc04ae94066dbc3fe673651db56e5f550562bc3b89",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-cdb7b241f276e21d5155d0197010b353",
+      "recovery_commit": "e0e47b06fe48d7b285ed6ad0324d7d3064723f1f",
+      "recovery_blob": "a756190bad7b85bca8be6c3480aa7046672100ea"
+    },
+    {
+      "person_id": "aholiab",
+      "reference": "Exodus 31:6",
+      "original": {
+        "path": "production/portraits/originals/aholiab.png",
+        "sha256": "66f114886b1e55153b8483f8e8bf751f4f93717cbb28bfd084d72bcd068179a9",
+        "bytes": 3442756
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/aholiab-3107e2c1413bae1e54c6fa4f3c496807.json",
+        "sha256": "7085de22295157fc5140ac75c805b99f715185f5ef39c66edd598600a922cd07",
+        "bytes": 2969
+      },
+      "key": "aholiab-key.jpg",
+      "key_sha256": "02ccdf9fb005698eeaf79dcc671acbdfba2cf3512d041d743cd48cc2c23c3dd0",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-73a99e0edb1038d17bc829bc94d47e9a",
+      "recovery_commit": "68d8aab14841880eba226db1870d090659a3c838",
+      "recovery_blob": "6675e77eb7bd870592f91b500d46db014df80c20"
+    },
+    {
+      "person_id": "ahisamach",
+      "reference": "Exodus 31:6",
+      "original": {
+        "path": "production/portraits/originals/ahisamach.png",
+        "sha256": "347000417dbb342ed0400f0780697323816638ce9cb9437ff639211da51e67d4",
+        "bytes": 3601690
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ahisamach-a4ab5eb97882e86b722cb06c200972c3.json",
+        "sha256": "599e9f0b85b7706970a11cdd1e1d03571b713cbe46bf68e9474fb354ce78a635",
+        "bytes": 3008
+      },
+      "key": "ahisamach-key.jpg",
+      "key_sha256": "0ab9f3e4861642b74283f5f6d6dcd0467a2421a8ed0dee029f7fbbe374babfa7",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-c2ad8d9bce319746744cfe378cd9644c",
+      "recovery_commit": "1c3a6ced1c4048d030e2d1ddae38d2f8cb7213f2",
+      "recovery_blob": "ee15f81b7a561b27f4f6501caeac6a26dd1cc3d2"
+    },
+    {
+      "person_id": "nun-father-of-joshua",
+      "reference": "Exodus 33:11",
+      "original": {
+        "path": "production/portraits/originals/nun-father-of-joshua.png",
+        "sha256": "975260a002c73667d5f0304beaaa22967ca63bc7924f7c1c493f5cde20d3ead8",
+        "bytes": 3639764
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/nun-father-of-joshua-d6f1274af67451871602778084bd25c0.json",
+        "sha256": "2a80a28d3b815e7a3b69b63edf427a25f0d46b80c1386d2eecee29b40d518127",
+        "bytes": 3058
+      },
+      "key": "nun-father-of-joshua-key.jpg",
+      "key_sha256": "7670f3e64906bd08892ac7cf0b93be7d380f0b4a62c28ed07fed17add9206685",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ],
+      "recovery_ref": "recovery/portrait-015808d5cd1115ed2939014ea532a281",
+      "recovery_commit": "5c8b7fc907a3a1698c7aa42a9f8dfff715583808",
+      "recovery_blob": "56866e4c7d0f631e731c4749b977c2d84a53553b"
+    }
+  ],
+  "comparison": {
+    "path": "comparison-key.jpg",
+    "dimensions": [
+      5430,
+      3112
+    ],
+    "sha256": "a56308316048a9781d3ad2407ace4498e81f500420089ec005658319d9577463",
+    "bytes": 9683188
+  }
+}
