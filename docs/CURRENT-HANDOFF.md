@@ -1,12 +1,12 @@
 # Current handoff — Visual Bible Guide
 
-## December 16, 2026 · 4:58 a.m. Boise reconciliation
+## December 16, 2026 · 5:57 a.m. Boise reconciliation
 
-Occurrence `5482eefe-fcc0-8331-ba5e-c1ae0da7e09a` matched the preceding completed result `ecf325b4-50c4-8326-a464-12b6d7c2d4b6` to [its published handoff and intake main](https://github.com/bentlema/bible-visual-guide/blob/e29dddc8a223fd402c234c4dda5a76fef25bf053/docs/CURRENT-HANDOFF.md). All 15 authorized v1 originals, charges, receipts, individual keys and three comparisons verified. One independent roster reviewer confirmed the two five-person approvals against the pinned packets. Approved coverage is 397 distinct people. [Zuar, Eliab, Helon, Elishama and Ammihud](../production/portraits/keys/20261216-numbers-zuar-ammihud/README.md) await owner review.
+All 15 authorized originals verified against their charges and receipts on [intake main](https://github.com/bentlema/bible-visual-guide/commit/bb39c006b161e9a3a5375db5f504f219d54128c9). One independent reviewer checked the three packets against the authorized roster and the ten approved versions against Mark’s two replies. Approved coverage remains 397 distinct people. [Zuar, Eliab, Helon, Elishama and Ammihud](../production/portraits/keys/20261216-numbers-zuar-ammihud/README.md) await likeness review. The next image call requires a new finite authorization. All 97 chapters and 128 written profiles are complete. The registry tests passed and 21 identity claims validated.
 
-The 97-chapter inventory and 128 written profiles are complete. All 21 identity claims passed validation. All authorized calls have been consumed. Continue reconciling owner decisions and admit further portraits under the next finite authorization. This check used zero painters, with zero dispatches, new saves, interruptions or new recovery cases. Numerical provider capacity is unknown. The hourly Coordinator remains active.
+The hourly Coordinator is active. The preceding occurrence `5482eefe-fcc0-8331-ba5e-c1ae0da7e09a` completed and published the intake handoff. Current occurrence `9d4273ae-8d68-8328-8354-cdeb0675e0eb` had no separate scheduler result at inspection. Zero painters, dispatches, new saves, interruptions or new recovery cases. Numerical provider capacity remains unknown.
 
-At 4:58 a.m. Boise, `python3 scripts/portrait_throughput.py` verified 0 originals in one hour, 15 in six hours, 10 since Boise midnight and 128 across 128 people in 24 hours. That is 28 above 100/day and 172 below 300/day.
+At 5:57 a.m. Boise, `python3 scripts/portrait_throughput.py` verified 0 originals in one hour, 10 in six hours, 10 since Boise midnight and 119 across 119 people in 24 hours. That is 19 above 100/day and 181 below 300/day.
 
 ## December 16, 2026 · Ten owner approvals recorded
 
