@@ -1,12 +1,12 @@
 # Current handoff — Visual Bible Guide
 
-## December 16, 2026 · 11:58 a.m. Boise
+## December 16, 2026 · 12:57 p.m. Boise
 
-All 402 identities have approved likenesses. The 15 authorized Leviticus and Numbers portraits have original files, receipts and owner decisions. Zero reviews remain pending. Written intake covers all 97 chapters, with 128 new profiles and 21 identity claims. The next portrait requires a new finite authorization.
+All 402 identities covered by portrait authorizations have approved likenesses. The five Leviticus and ten Numbers first renders are saved, receipted and approved, with zero pending reviews. Written intake covers all 97 chapters, with 128 new profiles and 21 identity claims. The next image call requires a new finite authorization. Matred v1 remains held.
 
-Occurrence `892eef0f-0b74-832e-a9bb-004a314890b4` matched the preceding completed result `3e6b9409-748c-8323-82a0-defe7d76125d` to its [published handoff](https://github.com/bentlema/bible-visual-guide/blob/e4fc5c203a19f70919be7d2234520e96b5ee4228/docs/CURRENT-HANDOFF.md). One independent reviewer matched all three pinned packets to the roster. The Coordinator checked the file fingerprints in all three owner decisions against the checkout. Eight identity-claim and portrait transaction tests passed. Zero painters, dispatches, saves, interruptions or new recovery cases. Numerical provider capacity is unknown. The hourly Coordinator remains active.
+Occurrence `5cf69a4d-be88-8327-8f27-83f0ab02db09` matched the preceding completed occurrence `892eef0f-0b74-832e-a9bb-004a314890b4` and its result to the [published handoff and passing push check](https://github.com/bentlema/bible-visual-guide/commit/9e86dd3a8662eef92678a67ad0f90e08ae03900c). One independent reviewer matched the three pinned packets to all 15 authorized people in order. All 82 file pins across the three owner decisions matched the full checkout. Eight identity and portrait transaction tests passed. Zero painters, dispatches, saves, interruptions or new recovery cases. Provider capacity is unknown. The hourly Coordinator is active.
 
-At 11:58 a.m. Boise, `python3 scripts/portrait_throughput.py` verified 70 originals across 70 people in 24 hours, 30 below 100 and 230 below 300. Ten were saved since Boise midnight, zero in six hours and zero in one hour.
+At 12:57 p.m. Boise, `python3 scripts/portrait_throughput.py` verified 61 originals across 61 people in 24 hours, 39 below 100 and 239 below 300. Ten were saved since Boise midnight, zero in six hours and zero in one hour.
 
 ## December 16, 2026 · 10:55 a.m. Boise
 
