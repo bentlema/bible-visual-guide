@@ -16615,6 +16615,87 @@
         "sha256": "457f040b4410e9c769c4b48b540beb4c801fafc581f61e340b724aebb52fd074",
         "bytes": 3029
       }
+    },
+    "hur": {
+      "id": "42947015a145abbc15322be09a7d9869",
+      "attempt": "041cf4acacbcece2dc057b7b1f0679e4",
+      "dispatch": "698590a558ac963124233be4a41e5ed5",
+      "worker": "foreground",
+      "session": "vb-a-k1yu6n3u",
+      "state": "dispatched",
+      "authorized_at": "2026-12-16T02:07:42+00:00",
+      "assigned_from": "13e87fcd404e7b211a48f338738852c99a16c96b",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-final-exodus-a-k1yu6n3u/admission.json",
+        "sha256": "4c7c8b93edf7f852bbffcaec790ea64f58f1d925225c0e6f44567976f4e16c3b",
+        "bytes": 452
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/hur-v1.txt",
+        "bytes": 1227,
+        "sha256": "cf42a142ec43ebc549d4d854d6bcd865f0cf4c1b741eb99c68a0f8d81c77024e"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "385c97ff6f8c5747f72ec4b01e1ffac04327d985994161ace71c97f68476c199"
+    },
+    "eliezer-son-of-moses": {
+      "id": "5d79440e79048bba795d88da158e5c51",
+      "attempt": "771be3bef2c889a0ad84c75852828911",
+      "dispatch": "772d0744ac811633289a943a2a044896",
+      "worker": "foreground",
+      "session": "worker-b-hi7ezewr",
+      "state": "dispatched",
+      "authorized_at": "2026-12-16T02:07:42+00:00",
+      "assigned_from": "13e87fcd404e7b211a48f338738852c99a16c96b",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-exodus-b-hi7ezewr/admission.json",
+        "sha256": "eb56802920be723fdad6d0e5d3f4fb8fac39522e2e807ac3cc5609e1b8b81ab2",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/eliezer-son-of-moses-v1.txt",
+        "bytes": 1173,
+        "sha256": "988f80c080e1511e1fb8bca1112690905ec31ee56f9eaaace4c8163c7fc9ce8a"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "5a6c2c76f4592e8edf0286261f78c0d81724d513336cf743ccd96b17e9430745"
+    },
+    "bezaleel": {
+      "id": "964110fdea0193d510c9573bbbeda399",
+      "attempt": "e3d7b810c9cb1ac5503e5d52c4d0588a",
+      "dispatch": "1e3a8ca55e0b23b360525fc720f58bee",
+      "worker": "foreground",
+      "session": "foreground-c-4myq9dcr",
+      "state": "dispatched",
+      "authorized_at": "2026-12-16T02:07:42+00:00",
+      "assigned_from": "13e87fcd404e7b211a48f338738852c99a16c96b",
+      "execution_kind": "independent-portrait-batch",
+      "admission": {
+        "path": "production/portraits/incidents/batches/20261215-exodus-c-4myq9dcr/admission.json",
+        "sha256": "0d2820a9676f174a795875d0f6a685e0e8d5c979370706c5fa4d267067cb22b5",
+        "bytes": 440
+      },
+      "prompt": {
+        "path": "production/portraits/prompts/bezaleel-v1.txt",
+        "bytes": 1183,
+        "sha256": "da1aef2f284e1871afe283fca30d085e209f6cf85fc50d155bedd4425887d4b6"
+      },
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "92b77699465c17770bd4adbdd2c2cc882f019d9f43f4549a7403ac1d542d8230"
     }
   },
   "retired_zero_call_assignments": {
