@@ -12,19 +12,15 @@ All four likenesses await Mark’s decisions. Refer to the exact ledger slots li
 
 ## Latest first portraits
 
-At 17:12 MST on December 15, three foreground workers saved 9 originals from 9 published dispatches. Each returned original has a verified recovery ref. The 9 full-size labeled keys and comparison are ready for owner review. [Review packet](../production/portraits/keys/20261215-zithri-assir/README.md) · [Original and receipt fingerprints](../production/portraits/keys/20261215-zithri-assir/receipt.json).
+On December 15 at 18:10 MST, three foreground workers had saved **3 originals from 3 published dispatches**. Elkanah son of Korah, Abiasaph and Putiel each have a full-resolution labeled key, pending likeness decision and separate Git recovery ref. [Review the three](../production/portraits/keys/20261215-elkanah-son-of-korah-putiel/README.md) · [Exact originals, receipts and recovery refs](../production/portraits/keys/20261215-elkanah-son-of-korah-putiel/receipt.json).
 
-| People | Charge | Saved originals | Save validation |
-| --- | --- | --- | --- |
-| zithri, elisheba, amminadab | [cd2be359](https://github.com/bentlema/bible-visual-guide/commit/cd2be359a8691e0cbfda85d690766e78c7faa991) | [979f380b](https://github.com/bentlema/bible-visual-guide/commit/979f380bbc09ca4aa6cfc1ba5da453c135f9ed77) | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49680431510) |
-| naashon, nadab, abihu | [506b79b5](https://github.com/bentlema/bible-visual-guide/commit/506b79b5d905c3d73583b8d41d2b5076d0c0009a) | [8704fdb5](https://github.com/bentlema/bible-visual-guide/commit/8704fdb592d1a141e906615ecd84cf9e9f96a4b4) | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49680775013) |
-| eleazar, ithamar, assir | [5d28bd1f](https://github.com/bentlema/bible-visual-guide/commit/5d28bd1f8ba3474ec6cb27fdc133e5a3285129e3) | [8c0e37d9](https://github.com/bentlema/bible-visual-guide/commit/8c0e37d921e89a5014894eada0f6a5773be29bbd) | [Passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49681106572) |
+[Admission](https://github.com/bentlema/bible-visual-guide/commit/f61b49e2ce98587f809c1bc3f10355ca8f52814f) · [Three charges](https://github.com/bentlema/bible-visual-guide/commit/3506d4127e89292f41f7aac91b91920d80db537b) · [Charge CI passed](https://github.com/bentlema/bible-visual-guide/actions/runs/49689842372) · [Three saved originals](https://github.com/bentlema/bible-visual-guide/commit/86cb507931bee347a039131d016b19c7e020589b). [Save CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49690158100) rejected the dispatch fragments on the receipt URLs. The [receipt correction](https://github.com/bentlema/bible-visual-guide/commit/6db0089aeedd296708c61b0703c8700b385783cf) binds them to the bare charge commit and updates their ledger hashes. [Correction CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49690310830). All three original hashes match their private recovery checkpoints. No image was retried or interrupted. This roster closed after one round. Its six uncharged names are eligible for fresh admission.
 
-**328 of 387 people approved. 46 portraits await owner review.** Matred v1 stays held. The four Genesis recovery portraits and all earlier undecided sheets remain available.
+**328 of 387 people approved. 49 portraits await owner review.** Matred v1 remains held. The [Zithri–Assir sheet](../production/portraits/keys/20261215-zithri-assir/README.md), the four Genesis recovery portraits and earlier undecided sheets remain available. Owner decisions through Naaman–Guni are already recorded.
 
-The preceding completed occurrence `0c35ccfd-12d4-832e-8567-4c5a31cf2c07` matched its three-person result, [Zichri–Elzaphan receipts](../production/portraits/keys/20261215-zichri-elzaphan/receipt.json) and [successful packet validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49671100341). Occurrence `4f952bbd-3398-8323-861c-b6cabf33770e` was in progress at intake. No interrupted or repeated image calls in this roster. Provider capacity is unknown.
+The preceding completed occurrence `4f952bbd-3398-8323-861c-b6cabf33770e` matches its nine-person result, the [Zithri–Assir receipts](../production/portraits/keys/20261215-zithri-assir/receipt.json) and [packet CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49681276691). Occurrence `722c09fa-48e0-832e-a8ad-79ec22dc0fd2` was active at intake. Provider capacity is unknown.
 
-On full main at [8c0e37d9](https://github.com/bentlema/bible-visual-guide/commit/8c0e37d921e89a5014894eada0f6a5773be29bbd), the throughput script verified 9 originals in one hour, 46 in six hours, 136 since Boise midnight, and 190 in 24 hours across 189 distinct people. The 24-hour identity count is 89 above 100 and 111 below 300.
+At 18:10 MST on full main `6db0089a`, the throughput script verified 6 originals in one hour, 42 in six hours, 139 since Boise midnight and 190 in 24 hours across 189 distinct people. The 24-hour identity count was 89 above 100 and 111 below 300.
 
 ## Earlier worker trials
 
@@ -37,7 +33,7 @@ All 19 original fingerprints are distinct. Each return was checkpointed on its o
 
 ## Next eligible work
 
-13 eligible first candidates remain. The next are **elkanah-son-of-korah, abiasaph, putiel, putiel-daughter-wife-of-eleazar, phinehas-son-of-eleazar, joshua, hur, eliezer-son-of-moses, bezaleel, uri-father-of-bezaleel**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
+Ten eligible first candidates remain, in order: **Putiel’s daughter (Eleazar’s wife), Phinehas son of Eleazar, Joshua, Hur, Eliezer son of Moses, Bezaleel, Uri father of Bezaleel, Aholiab, Ahisamach and Nun father of Joshua**. Recheck live main before claiming. Keep [continuous first portraits](CONTINUOUS-PORTRAIT-PRODUCTION.md) moving while reviews accumulate. Prefer the [reviewed foreground workers](FOREGROUND-WAVES.md) with fresh disjoint admissions, verified holds, direct worker delivery and one publisher. Use the serial driver if the runtime cannot support parallel returns. Do not rearm old scheduled workers or reuse the trial admissions. Process owner decisions between transactions. Preserve the full-size labeled keys and comparison sheets.
 
 ## Decisions and worker status
 
