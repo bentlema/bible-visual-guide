@@ -21,6 +21,10 @@ The [identity-claims registry](../art-direction/character-registry/README.md) an
 
 **Resume at Numbers 3**, then finish Numbers through chapter 36 and Deuteronomy 1–34, including genealogies and individually identifiable unnamed people. Extend the written registries, resolve returning IDs, cite the pinned PCE and apply the claims model to new identity questions. The 27 new profiles are available for later review and bounded admission. The Genesis/Exodus selector returned zero eligible first candidates. New-book image calls require separate finite authority. Mark owns the S3 implementation.
 
+## Terraform repository decision
+
+December 15, 2026 · 8:30 p.m. Boise · [Source checkpoint](https://github.com/bentlema/bible-visual-guide/commit/5b033e75181dee3dc558f85af88e3deb353b5151). Mark will create a dedicated GitHub repository for Terraform. Start with local AWS access, then add GitHub Actions there. Hosted Terraform access remains an option. The [S3 worker pilot](S3-WORKER-PILOT.md) remains deferred. Continue publishing artwork in Git.
+
 ## Portrait operations
 
 000003 is active hourly. Current occurrence `9317dbb2-d678-8330-ba2b-5355d5f3cded` matched the active scheduler record. The preceding completed result `9a15a6c0-1c10-8325-8f7f-efd5ed478398` matched the final [10-original receipt](../production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/receipt.json) and [validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49700463187). It used three workers for nine originals and one for Nun. This occurrence used zero image workers, zero dispatches, zero saves and had no interrupted calls. Numerical provider capacity is unknown. A/B remain held, C and Watchdog paused, and narrative release held.

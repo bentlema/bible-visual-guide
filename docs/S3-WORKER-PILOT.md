@@ -4,6 +4,8 @@
 
 **First question when work resumes:** Can an unattended worker read the exact PNG in its workspace, upload it to a private bucket and recover identical bytes in a fresh run? Test that before building a storage adapter or moving any artwork.
 
+**Terraform repository decision, December 15, 2026.** Mark will create a separate GitHub repository for Terraform configuration and deployment workflows. Keep worker integration and artwork receipts here. The proposed artwork worker role needs no access to Terraform state or deployments.
+
 ## What we know
 
 | Context | Evidence and limits |
