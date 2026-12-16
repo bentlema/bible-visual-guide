@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 16, 2026 · 10:55 a.m. Boise
+
+All 402 approved identities are accounted for. The 15-person Leviticus and Numbers allocation is exhausted, with zero pending reviews. Written intake is complete across all 97 chapters (128 new profiles and 21 identity claims). The next portrait needs a new finite authorization.
+
+Occurrence `3e6b9409-748c-8323-82a0-defe7d76125d` reconciled the completed result `83e1d565-dbc0-832c-8c91-eab5b7681e26` with [published main](https://github.com/bentlema/bible-visual-guide/commit/6e3d3c4a32f0ab8af11ca93cff4e1473818315b4). One independent roster reviewer confirmed the 15 decisions and all three pinned packet blobs. The Coordinator verified 82 file pins across the three decision records. Eight identity-claim and new-book portrait tests passed. Zero painters, dispatches, new saves, interruptions or new recovery cases. Provider capacity remains unknown. The hourly Coordinator is active.
+
+At 10:55 a.m. Boise, `python3 scripts/portrait_throughput.py` verified 74 originals across 74 people in 24 hours, 26 below 100 and 226 below 300. Ten were saved since Boise midnight, zero in six hours and zero in one hour.
+
 ## December 16, 2026 · 9:58 AM Boise · Zuar through Ammihud approved
 
 Mark approved the five displayed v1 likenesses at 9:28:16 a.m. Boise. The [owner decision](../production/portraits/keys/20261216-numbers-zuar-ammihud/owner-decisions.json) binds Zuar, Eliab, Helon, Elishama and Ammihud to the reviewed preview, full comparison, individual keys, charges, originals, receipts and versioned profiles. Their bytes matched [the reviewed commit](https://github.com/bentlema/bible-visual-guide/commit/9ab4d15d57c21ff156a25cbe6843f963cc261d28) at [intake main](https://github.com/bentlema/bible-visual-guide/commit/4b91e43c693b7d4a9558a489960c17e292a8dc6d).
