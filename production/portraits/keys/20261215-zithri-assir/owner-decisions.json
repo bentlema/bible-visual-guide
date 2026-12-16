@@ -1,0 +1,386 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-15T19:37:11-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_90d9ca2a6ac88191a28092448f218078",
+    "packet_message_id": "Sentinel_014123f6e4988191a3e52a05ffb35941",
+    "quote": "Approve all 59 portraits, including the four Genesis replacements.",
+    "review_checkpoint": "09b17a799b3e3cd187870eef867d083338d87261"
+  },
+  "scope": "9 displayed likenesses in the zithri-assir packet, part of the exact 59-portrait decision.",
+  "source_commit": "8c0e37d921e89a5014894eada0f6a5773be29bbd",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261215-zithri-assir/receipt.json",
+    "sha256": "77ede0f451f091fdf12eee8fc99a357706dfbe80b06655ecaff04efa3078d09b",
+    "bytes": 9009
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261215-zithri-assir/comparison-key.jpg",
+    "sha256": "3cc1d6d256c98b2a4c3a753fde839d1a8152dc893589ed2bc2c662c80b6ec485",
+    "bytes": 8875330
+  },
+  "verified_against": "c97603d34bda48869aaee1c258260f7cc47cb2a8",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "zithri",
+      "name": "Zithri",
+      "reference": "Exodus 6:22",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "session-one-dvw2uwd5",
+      "dispatch": "686e499857449bcc6079654b627da261",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "127681d403f858c7a7224684533a1e95f7d6aa21ccc17aeab3673326b4f5c026",
+      "prompt": {
+        "path": "production/portraits/prompts/zithri-v1.txt",
+        "bytes": 1126,
+        "sha256": "5c6d85b63fa52c9b309d2aa9837f0dbd22532ecd2945091f702dbfebb6340f1d"
+      },
+      "original": {
+        "path": "production/portraits/originals/zithri.png",
+        "sha256": "64c4ec3fa472b59d388798dc8e86a2a245cd3b39bec501c752941097af149cc0",
+        "bytes": 3484711
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/zithri-b7bb7d3a7be74b9c7cd22371089d9033.json",
+        "sha256": "9a041f523737807add9a81ec4782bd7c92fe33537e60e29e289f5b06183c0a68",
+        "bytes": 2974
+      },
+      "attempt": "b7bb7d3a7be74b9c7cd22371089d9033",
+      "profile_pointer": "/people/zithri/profile",
+      "assignment": "b30963b0cc33243c96c20c63a8759604",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-zithri-assir/zithri-key.jpg",
+        "sha256": "d0508660c066e5e40c1de339d59203a6758d41c17b311ee55fa2c2ccbaaa729a",
+        "bytes": 929465
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "elisheba",
+      "name": "Elisheba",
+      "reference": "Exodus 6:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "d70bec48f05a4911bda06529af737c7c",
+      "dispatch": "b92322324208ce8e4040e2c5aca0f23d",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "8a5731469e2a01830ce8ebf897e1153b7d4f6e5531f526229968f3b77bdd6684",
+      "prompt": {
+        "path": "production/portraits/prompts/elisheba-v1.txt",
+        "bytes": 1144,
+        "sha256": "e6c5384e3db95fb35103a707b69c1a3422b6f8b626467d92bd1fd52b1507d0cd"
+      },
+      "original": {
+        "path": "production/portraits/originals/elisheba.png",
+        "sha256": "5d45999ed20432f11dd2c5106cb85655ec46af0f927c05feb7607e1f3133292f",
+        "bytes": 3747093
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/elisheba-38826475a8f79c90064b5413c8349005.json",
+        "sha256": "37dc216c174df86f7822a7214a352bfc7cc1d21302822770e6904ef014bbf545",
+        "bytes": 3020
+      },
+      "attempt": "38826475a8f79c90064b5413c8349005",
+      "profile_pointer": "/people/elisheba/profile",
+      "assignment": "f41a5f1afb0645ab8cf2cdb1e08f4b37",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-zithri-assir/elisheba-key.jpg",
+        "sha256": "3624b8caedded1c84011ab56e6c68cbccf01d1bc9c5f0ed94ad336d8b8f31479",
+        "bytes": 1060979
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "amminadab",
+      "name": "Amminadab",
+      "reference": "Exodus 6:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "112bb8a8-5639-43f7-a66e-3b97694d1ecb",
+      "dispatch": "028661818566ca7e6983a1257eaccc26",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "81b7a142f483963cc6ce7c74638b6ae5c3e0dd5e5e43781eac73f627593e5af8",
+      "prompt": {
+        "path": "production/portraits/prompts/amminadab-v1.txt",
+        "bytes": 1218,
+        "sha256": "0d483180df78fabb8dc8f0596ff667975dfc86e264d147b1cc8af15dcd9411f3"
+      },
+      "original": {
+        "path": "production/portraits/originals/amminadab.png",
+        "sha256": "590c32fd5799bab17d6ec3ac380fb3ab5d1274fe0ec1ba543354557afab64b9f",
+        "bytes": 3693011
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/amminadab-c444b447266063f6d8e9f6191526663d.json",
+        "sha256": "a2e06df1c66fa7c6294b0739a8a1f79b0ce7c35f537ff5e68678cd786a0abc8d",
+        "bytes": 3091
+      },
+      "attempt": "c444b447266063f6d8e9f6191526663d",
+      "profile_pointer": "/people/amminadab/profile",
+      "assignment": "bd56e825bc9a975f3656cc1c866fa682",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-zithri-assir/amminadab-key.jpg",
+        "sha256": "d309589c108da267f73d58eb79ab5dabf7d25d9874bdee70f69d49dfe02649be",
+        "bytes": 1016423
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "naashon",
+      "name": "Naashon",
+      "reference": "Exodus 6:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "session-one-dvw2uwd5",
+      "dispatch": "ed9f9f50919f8ffb3ca69ccf9cb82cae",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "a1fb568b1aac9cd6f20b0d43a9b27ab2e5d607133da5a001ada49b752ab32a96",
+      "prompt": {
+        "path": "production/portraits/prompts/naashon-v1.txt",
+        "bytes": 1116,
+        "sha256": "368df7ff8615622e5caee18dcc38426415d64ef7706d39dc1feb6b20f2b18268"
+      },
+      "original": {
+        "path": "production/portraits/originals/naashon.png",
+        "sha256": "682ff4310dff10b4f3f8407f3bcb0758820f7b5ed1dc4268c109689a18a4a6bd",
+        "bytes": 3399734
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/naashon-e8223e19e0fe0323059e66274732c3e8.json",
+        "sha256": "4f2b2c63abdc9520be56cba864e93b7599ff7c54137d5c891a4cd460fb1d7abf",
+        "bytes": 2967
+      },
+      "attempt": "e8223e19e0fe0323059e66274732c3e8",
+      "profile_pointer": "/people/naashon/profile",
+      "assignment": "4d11e4a60145489b2a479de79d4759db",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-zithri-assir/naashon-key.jpg",
+        "sha256": "7a20a8f5e24a3da238ea962e6a49fe7deea146f55818e3d60ad37fb16b37d3f7",
+        "bytes": 934691
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "nadab",
+      "name": "Nadab",
+      "reference": "Exodus 6:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "d70bec48f05a4911bda06529af737c7c",
+      "dispatch": "ec5e05308df8395fa99d178853ab1c2a",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "d7b6eb114be4c6feeddec5736d4bb5cc71dbe0b0c636ba71e82c8a29cd33406e",
+      "prompt": {
+        "path": "production/portraits/prompts/nadab-v1.txt",
+        "bytes": 1160,
+        "sha256": "59830db7330d44707a8f3c4d047e9301cdb6f759667e661e83760abde4dbba6d"
+      },
+      "original": {
+        "path": "production/portraits/originals/nadab.png",
+        "sha256": "4672e7062ca3ea8f4eb0fde42622e78c1af1d5bc3ab02db1c614c166d06e894c",
+        "bytes": 3484596
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/nadab-bcd25fb72ac518020112920c21a004d7.json",
+        "sha256": "42f70958d9d1e8a9202a31946c1b536d53fd9b54053b3312dd233b5654fb18ce",
+        "bytes": 3027
+      },
+      "attempt": "bcd25fb72ac518020112920c21a004d7",
+      "profile_pointer": "/people/nadab/profile",
+      "assignment": "5934d95e461888c9dd878db30190a02f",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-zithri-assir/nadab-key.jpg",
+        "sha256": "a9ddc3d17d5ce2b53b3d2f054054adc09468faa1feaa06b556c177fcb0c237ce",
+        "bytes": 944526
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "abihu",
+      "name": "Abihu",
+      "reference": "Exodus 6:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "112bb8a8-5639-43f7-a66e-3b97694d1ecb",
+      "dispatch": "b5c365541be51024bb2ff2f5968df939",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "09aecaf696c88d7db92bc58a2fa83c5be907e0a16247ca5c45c9c81886f7bf1b",
+      "prompt": {
+        "path": "production/portraits/prompts/abihu-v1.txt",
+        "bytes": 1204,
+        "sha256": "d2bbb23433e50c197e726cb6f9420de9522c04bab0d3c1bcb6e16132481733f6"
+      },
+      "original": {
+        "path": "production/portraits/originals/abihu.png",
+        "sha256": "81ca53837595cde788e0369cd63fda9c43e444df1c1de216c8e4ddfa81ff42d2",
+        "bytes": 3599245
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/abihu-227ed60f624506931b49682d2fbb048e.json",
+        "sha256": "b7f5ea737b9f9adbcfc3cd2549403342ce2812c8200cea1b8e2037f68313f97b",
+        "bytes": 3065
+      },
+      "attempt": "227ed60f624506931b49682d2fbb048e",
+      "profile_pointer": "/people/abihu/profile",
+      "assignment": "e60eac83dfae37fd7741c8d913665345",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-zithri-assir/abihu-key.jpg",
+        "sha256": "ff863af2b7220db920e437c6aaf162ac8a5fe479d85ad7d60620665241387a48",
+        "bytes": 970198
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "eleazar",
+      "name": "Eleazar",
+      "reference": "Exodus 6:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "session-one-dvw2uwd5",
+      "dispatch": "c4d4935d099d572d2a9d68ca9fe3734f",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "b975d2c942fea654978015396c45a21accd3d1535b61cbb4847a67985ddffefe",
+      "prompt": {
+        "path": "production/portraits/prompts/eleazar-v1.txt",
+        "bytes": 1208,
+        "sha256": "29c0c2014406c8e03913173ad2a0894eda8289648c6f725d4bbb203e5a9d4b9b"
+      },
+      "original": {
+        "path": "production/portraits/originals/eleazar.png",
+        "sha256": "0007199c51cc078de0289a6baf6f3022780678b9883b97c3b81088aef581ab1f",
+        "bytes": 3677442
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/eleazar-007e0fd01df369570a614a2f6969d97c.json",
+        "sha256": "1638dbcdf674c5849b21e06c9575b0a61d47c72e6741b564b0c0effeb0b5b6e5",
+        "bytes": 3059
+      },
+      "attempt": "007e0fd01df369570a614a2f6969d97c",
+      "profile_pointer": "/people/eleazar/profile",
+      "assignment": "b5c09d6f9abf96f0a2aeaed9c659d659",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-zithri-assir/eleazar-key.jpg",
+        "sha256": "8dcb24a900c4e0aa04a5e37b5e97d68a98a3ecba30db4b65d09cc7d91c041a0a",
+        "bytes": 1031715
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ithamar",
+      "name": "Ithamar",
+      "reference": "Exodus 6:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "d70bec48f05a4911bda06529af737c7c",
+      "dispatch": "cef0122bf1d0f48266dd4216e4a4198c",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "bbc5ab51d1b3f2cf97e5c7338d0c5fab8c902b291d15dd7c90a72460d01ebeda",
+      "prompt": {
+        "path": "production/portraits/prompts/ithamar-v1.txt",
+        "bytes": 1185,
+        "sha256": "a524464076524b9739454f992ac41258b1fcfa551320c8b7dd69a6cb7004f2a8"
+      },
+      "original": {
+        "path": "production/portraits/originals/ithamar.png",
+        "sha256": "d359c3236d47827d8a2d9ba3f9ba073bcdeb119a2c3bf7247e26b510b8b8c2d7",
+        "bytes": 3521900
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ithamar-2cbadd96fbe26d5a3c8aebc43b9fe2a6.json",
+        "sha256": "0894d841bc6863e19cb8ec3d6a01bfbbfff4ce7963c3d222ee37fbec6a5ea4dc",
+        "bytes": 3058
+      },
+      "attempt": "2cbadd96fbe26d5a3c8aebc43b9fe2a6",
+      "profile_pointer": "/people/ithamar/profile",
+      "assignment": "5e1066ffd0c5990fbe19363888aacb32",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-zithri-assir/ithamar-key.jpg",
+        "sha256": "177b9abf02091ad14acb81040eacd335286ee5f5d6693b024cbb754a57af4644",
+        "bytes": 958382
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "assir",
+      "name": "Assir",
+      "reference": "Exodus 6:24",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "112bb8a8-5639-43f7-a66e-3b97694d1ecb",
+      "dispatch": "f412ac15dc0b0d2491ec8f1ca0ca19a8",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "a610383bd68d007a4c2e8cbec55fa8402b415ba93f1ca65eeaf9b4d2ba6f1a96",
+      "prompt": {
+        "path": "production/portraits/prompts/assir-v1.txt",
+        "bytes": 1084,
+        "sha256": "8d17c4e7a24a97c3128c0c8ffe7ffc48a2f7326471ae010704c5fb5b4a287cf1"
+      },
+      "original": {
+        "path": "production/portraits/originals/assir.png",
+        "sha256": "b08bd5327a0c82a5d07e3d83f0d98ffe9ec5e2c7e35bf67508ce9ff5e7c7d35e",
+        "bytes": 3562096
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/assir-f1fbfdb1946109830f958ad0e2a77964.json",
+        "sha256": "03209a0ef311d0504a33593263da2208b5fd5e7a503a32087fd11ec6388cf159",
+        "bytes": 2945
+      },
+      "attempt": "f1fbfdb1946109830f958ad0e2a77964",
+      "profile_pointer": "/people/assir/profile",
+      "assignment": "c8a4594130aabc14cacbd04b49334615",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-zithri-assir/assir-key.jpg",
+        "sha256": "8821d260839f2cf6123916d0f7e31e29f515b803a024ca338310208c3db1a6cd",
+        "bytes": 976269
+      }
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-15T19:37:11-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_90d9ca2a6ac88191a28092448f218078",
+    "packet_message_id": "Sentinel_014123f6e4988191a3e52a05ffb35941",
+    "quote": "Approve all 59 portraits, including the four Genesis replacements.",
+    "review_checkpoint": "385684449c1de60bcab9409b73ca21f32025c06a"
+  },
+  "scope": "3 displayed likenesses in the miriam-pharaoh-daughter-maid packet, part of the exact 59-portrait decision.",
+  "source_commit": "52c5a904a9af9a6da179ba252abd825efc774b08",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261215-miriam-pharaoh-daughter-maid/receipt.json",
+    "sha256": "20bc04c62450c3c9d653e1e2ac463e8024b192ad95f20440fccfe57a62264219",
+    "bytes": 3325
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261215-miriam-pharaoh-daughter-maid/comparison-key.jpg",
+    "sha256": "600ff5f59dacb923faf5f64686b0f1c74a283e64471a0deb72956ae50f3b9f21",
+    "bytes": 2769330
+  },
+  "verified_against": "c97603d34bda48869aaee1c258260f7cc47cb2a8",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "miriam",
+      "name": "Miriam",
+      "reference": "Exodus 2:4",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "foreground-20261215-miriam-a-divs7uk",
+      "dispatch": "74d162b1a3fbf7332b376849af8054b8",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "84d1effad1bddebd8283cc555fd4933e3b64102a8ce51ff99e78969a76759c19",
+      "prompt": {
+        "path": "production/portraits/prompts/miriam-v1.txt",
+        "bytes": 1337,
+        "sha256": "ca21ce5ec9ff2da886c316f154247d4451007678e84a43cca2130bfb6cb323ff"
+      },
+      "original": {
+        "path": "production/portraits/originals/miriam.png",
+        "sha256": "c654d68adecca85c68bf9f9000f279a94a1a60fbd6d016c3059fb51961d1c8a3",
+        "bytes": 3516356
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/miriam-d101de1901bc62f3cdca839df4ad943b.json",
+        "sha256": "f5f961043c6683432e52efecf6a2351443533a01d7aa3aa9f327eb6f37f86c6c",
+        "bytes": 3157
+      },
+      "attempt": "d101de1901bc62f3cdca839df4ad943b",
+      "profile_pointer": "/people/miriam/profile",
+      "assignment": "acee798dafac4ea870e3824a58dca3b9",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-miriam-pharaoh-daughter-maid/miriam-key.jpg",
+        "sha256": "31440983492f6a45b8107f304d7bf5dda33d395d4a8476c24e0e37fed38bc45a",
+        "bytes": 950323
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "pharaoh-daughter-rescuer",
+      "name": "Pharaoh’s daughter who adopted Moses",
+      "reference": "Exodus 2:5-10",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "foreground-b-womenb4o",
+      "dispatch": "23e2ac61c0bd0345d34517418f9b8af6",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "21268c2b736fb0b29afc4470964f7d5fed222c04598cb740bed080bd27f5fdf2",
+      "prompt": {
+        "path": "production/portraits/prompts/pharaoh-daughter-rescuer-v1.txt",
+        "bytes": 1210,
+        "sha256": "fd324d5eeaddc52980191dd43786fd98513b5966438746f98348e41e53e3208d"
+      },
+      "original": {
+        "path": "production/portraits/originals/pharaoh-daughter-rescuer.png",
+        "sha256": "2e86fd805f9090f9bfb9effd295ff8496d1c5e721ac534a6b4c121065d335df0",
+        "bytes": 3286983
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-daughter-rescuer-6c062dc8f9cae9e9492be6604ca50cd6.json",
+        "sha256": "76faa72233c11dcd8a55d62c05ee96c142d6e1a3f6e21222fb48d27ce55de400",
+        "bytes": 3080
+      },
+      "attempt": "6c062dc8f9cae9e9492be6604ca50cd6",
+      "profile_pointer": "/people/pharaoh-daughter-rescuer/profile",
+      "assignment": "b61e4143bc964b12ee772b7fa8d6da89",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-miriam-pharaoh-daughter-maid/pharaoh-daughter-rescuer-key.jpg",
+        "sha256": "5145d814df1957081f84c7db8799cba50f6fbab3f3aae16d088527f6791fa3dc",
+        "bytes": 912433
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "pharaoh-daughter-maid",
+      "name": "Maid sent for Moses’ basket",
+      "reference": "Exodus 2:5",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "fg-20261215-c-aukYgspz",
+      "dispatch": "9232484aaaa7f75dcef3401c71889410",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "fab1bafe3e8e1e7f9baf1c957cbbd80cd271e28082f4dff98404c22d0ee46bcc",
+      "prompt": {
+        "path": "production/portraits/prompts/pharaoh-daughter-maid-v1.txt",
+        "bytes": 1203,
+        "sha256": "e7013f51c5552a5b31c5514a5565914d40eedc203fad80ccb34b8e071f6b42dc"
+      },
+      "original": {
+        "path": "production/portraits/originals/pharaoh-daughter-maid.png",
+        "sha256": "7e7cdfcd1191a8f91c84f34a18f5417d89fbcc46008847be655056d475586bd9",
+        "bytes": 3379666
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-daughter-maid-4c8846141ca51d9d061b81099e1960c7.json",
+        "sha256": "6f1ef3a2ae15717ec9e45f5367f69ed7a915add53c76db42e31d4aa273b15d03",
+        "bytes": 3082
+      },
+      "attempt": "4c8846141ca51d9d061b81099e1960c7",
+      "profile_pointer": "/people/pharaoh-daughter-maid/profile",
+      "assignment": "81614ba471bc823711811898f4ec35ed",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-miriam-pharaoh-daughter-maid/pharaoh-daughter-maid-key.jpg",
+        "sha256": "f45157c91187d7b66332529f5f37374251fa1ea98fa7ad647ac010e9309147d8",
+        "bytes": 884144
+      }
+    }
+  ]
+}

@@ -1,0 +1,426 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-15T19:37:11-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_90d9ca2a6ac88191a28092448f218078",
+    "packet_message_id": "Sentinel_014123f6e4988191a3e52a05ffb35941",
+    "quote": "Approve all 59 portraits, including the four Genesis replacements.",
+    "review_checkpoint": "c97603d34bda48869aaee1c258260f7cc47cb2a8"
+  },
+  "scope": "10 displayed likenesses in the putiel-daughter-wife-of-eleazar-nun-father-of-joshua packet, part of the exact 59-portrait decision.",
+  "source_commit": "27c2ab9fc5fa66894d93b54c04871b5e1212afad",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/receipt.json",
+    "sha256": "a7e6b76ec80e05b1ca975bdd518d2905594fc1a0e872c10ebf76b17e0ede84f3",
+    "bytes": 10323
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/comparison-key.jpg",
+    "sha256": "a56308316048a9781d3ad2407ace4498e81f500420089ec005658319d9577463",
+    "bytes": 9683188
+  },
+  "verified_against": "c97603d34bda48869aaee1c258260f7cc47cb2a8",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "putiel-daughter-wife-of-eleazar",
+      "name": "Daughter of Putiel married to Eleazar",
+      "reference": "Exodus 6:25",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "vb-a-k1yu6n3u",
+      "dispatch": "26133c1b9f1b12f1d4e9d435ba827624",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "d5467379fbee2e057c4c87769369fb0dbfbf46c1977bcbe7f549ea6fe37a957a",
+      "prompt": {
+        "path": "production/portraits/prompts/putiel-daughter-wife-of-eleazar-v1.txt",
+        "bytes": 1160,
+        "sha256": "4e9e119fbeaf37a8bbef349ee7dab18d2a9916bf229d1ed181017f063681ac36"
+      },
+      "original": {
+        "path": "production/portraits/originals/putiel-daughter-wife-of-eleazar.png",
+        "sha256": "0634ce08e453bee270988e9280497173cefa1f8e4edceaeafa30bd5d26832f6e",
+        "bytes": 3445937
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/putiel-daughter-wife-of-eleazar-ef014d884bb47b97c2dc94b6c9ed899b.json",
+        "sha256": "f58647cba673e1286b54289ea80449aa7488c252f0031591c9698aeaa7d13c35",
+        "bytes": 3033
+      },
+      "attempt": "ef014d884bb47b97c2dc94b6c9ed899b",
+      "profile_pointer": "/people/putiel-daughter-wife-of-eleazar/profile",
+      "assignment": "39f09086482427dc942dddece5d49146",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/putiel-daughter-wife-of-eleazar-key.jpg",
+        "sha256": "e57f87dc1d77cec69fe89f37fbc6404116df7102ac016a1ded78c3346190af0e",
+        "bytes": 924841
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "phinehas-son-of-eleazar",
+      "name": "Phinehas son of Eleazar",
+      "reference": "Exodus 6:25",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "worker-b-hi7ezewr",
+      "dispatch": "22d2b9819fd35e3102fc847c692902fb",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "bf12256321705e04385ee624f9ca45f52b257996bc73ae9de067c56e60908544",
+      "prompt": {
+        "path": "production/portraits/prompts/phinehas-son-of-eleazar-v1.txt",
+        "bytes": 1255,
+        "sha256": "2933a7537f694380b93aaab8a90daf8d3653a9b2e65b4c969efbc7093530bc40"
+      },
+      "original": {
+        "path": "production/portraits/originals/phinehas-son-of-eleazar.png",
+        "sha256": "591d256713b5ef9d65140db7e9b14f93b5a7cc6221af58a666065b260c4f5374",
+        "bytes": 3373408
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/phinehas-son-of-eleazar-3a54aabf8e6852cd01f8ce7f98caf186.json",
+        "sha256": "a29d540cc1268a11ea5c34bfd6e9853049f27e0f20d677440904268b0309b413",
+        "bytes": 3102
+      },
+      "attempt": "3a54aabf8e6852cd01f8ce7f98caf186",
+      "profile_pointer": "/people/phinehas-son-of-eleazar/profile",
+      "assignment": "f51fdff47d6d4f34553ec913e8d1a7f7",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/phinehas-son-of-eleazar-key.jpg",
+        "sha256": "020a0d973912d24d0d86fccffeca1d234a2e3e7e45e8077b4d5cd2ea2ab51fab",
+        "bytes": 907184
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "joshua",
+      "name": "Joshua",
+      "reference": "Exodus 17:9-13",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "foreground-c-4myq9dcr",
+      "dispatch": "a27c90ca1dd8a39b0d71084dc6ccfe8c",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "57084b70dd9346b64760b3db16a7389431dd2070b611e38809fde86c05621bcb",
+      "prompt": {
+        "path": "production/portraits/prompts/joshua-v1.txt",
+        "bytes": 1210,
+        "sha256": "4dd11f73cfc6159d609eecfc5cdffac3fccbb60d7ad0289abce59cd70bece21d"
+      },
+      "original": {
+        "path": "production/portraits/originals/joshua.png",
+        "sha256": "8d45dae885b4d3fb697ffd3b225428118558f7afaa4f280581646b62707a0c65",
+        "bytes": 3508643
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/joshua-9dc27a4338b0efde2e290ee99cfa4f4d.json",
+        "sha256": "457f040b4410e9c769c4b48b540beb4c801fafc581f61e340b724aebb52fd074",
+        "bytes": 3029
+      },
+      "attempt": "9dc27a4338b0efde2e290ee99cfa4f4d",
+      "profile_pointer": "/people/joshua/profile",
+      "assignment": "28487038fec9e8c2b2bf20b50120facc",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/joshua-key.jpg",
+        "sha256": "14c607198ee7672e588be22770ffb7ab92b103b1c1f8ff8ea4e48c4ce603e03f",
+        "bytes": 958263
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hur",
+      "name": "Hur who supported Moses",
+      "reference": "Exodus 17:10-12",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "vb-a-k1yu6n3u",
+      "dispatch": "698590a558ac963124233be4a41e5ed5",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "385c97ff6f8c5747f72ec4b01e1ffac04327d985994161ace71c97f68476c199",
+      "prompt": {
+        "path": "production/portraits/prompts/hur-v1.txt",
+        "bytes": 1227,
+        "sha256": "cf42a142ec43ebc549d4d854d6bcd865f0cf4c1b741eb99c68a0f8d81c77024e"
+      },
+      "original": {
+        "path": "production/portraits/originals/hur.png",
+        "sha256": "fcb4fc07fa42e2ca5b7440ce3fb2c42ea7ddad0b78f077887d624d83166d0503",
+        "bytes": 3838325
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hur-041cf4acacbcece2dc057b7b1f0679e4.json",
+        "sha256": "72a517afdb96a8382c8e2724a1a804c86e46cce935de5d79ed92a89a5c09f587",
+        "bytes": 3016
+      },
+      "attempt": "041cf4acacbcece2dc057b7b1f0679e4",
+      "profile_pointer": "/people/hur/profile",
+      "assignment": "42947015a145abbc15322be09a7d9869",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/hur-key.jpg",
+        "sha256": "d5b222357cde781a0086dcb7f1e7d59f36cc05b2d348193937048096550e24cf",
+        "bytes": 1049584
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "eliezer-son-of-moses",
+      "name": "Eliezer son of Moses",
+      "reference": "Exodus 18:2-4",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "worker-b-hi7ezewr",
+      "dispatch": "772d0744ac811633289a943a2a044896",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "5a6c2c76f4592e8edf0286261f78c0d81724d513336cf743ccd96b17e9430745",
+      "prompt": {
+        "path": "production/portraits/prompts/eliezer-son-of-moses-v1.txt",
+        "bytes": 1173,
+        "sha256": "988f80c080e1511e1fb8bca1112690905ec31ee56f9eaaace4c8163c7fc9ce8a"
+      },
+      "original": {
+        "path": "production/portraits/originals/eliezer-son-of-moses.png",
+        "sha256": "dbdfb4ccc32f4e2290c7d653b8c88735abc6a5c8739e5f68c4531de4fffef49d",
+        "bytes": 3364975
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/eliezer-son-of-moses-771be3bef2c889a0ad84c75852828911.json",
+        "sha256": "d984df5b83305a021ec16d3b42b132bac80773a816952008fe68688412bdd507",
+        "bytes": 3011
+      },
+      "attempt": "771be3bef2c889a0ad84c75852828911",
+      "profile_pointer": "/people/eliezer-son-of-moses/profile",
+      "assignment": "5d79440e79048bba795d88da158e5c51",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/eliezer-son-of-moses-key.jpg",
+        "sha256": "3eb9f226dc1e1283d3af5dfad42aa5f7575dd47c4bce8bb2bc42b46a9ee8ab08",
+        "bytes": 906239
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "bezaleel",
+      "name": "Bezaleel",
+      "reference": "Exodus 31:2-5",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "foreground-c-4myq9dcr",
+      "dispatch": "1e3a8ca55e0b23b360525fc720f58bee",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "92b77699465c17770bd4adbdd2c2cc882f019d9f43f4549a7403ac1d542d8230",
+      "prompt": {
+        "path": "production/portraits/prompts/bezaleel-v1.txt",
+        "bytes": 1183,
+        "sha256": "da1aef2f284e1871afe283fca30d085e209f6cf85fc50d155bedd4425887d4b6"
+      },
+      "original": {
+        "path": "production/portraits/originals/bezaleel.png",
+        "sha256": "8aaafeb6579c1438f2dda82a5c5d1d10d9925e22ebb6afc167c2be2dc31f85d7",
+        "bytes": 3695364
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/bezaleel-e3d7b810c9cb1ac5503e5d52c4d0588a.json",
+        "sha256": "754a8d2997a25d89d16dd70ce9dbad8f71d42f89277b2da38c5c9100cb01a3eb",
+        "bytes": 3008
+      },
+      "attempt": "e3d7b810c9cb1ac5503e5d52c4d0588a",
+      "profile_pointer": "/people/bezaleel/profile",
+      "assignment": "964110fdea0193d510c9573bbbeda399",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/bezaleel-key.jpg",
+        "sha256": "5d906a6454b8383a312cb061dfd82c66a87c5a170e0ecb5d64aab7786d1652a9",
+        "bytes": 988168
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "uri-father-of-bezaleel",
+      "name": "Uri father of Bezaleel",
+      "reference": "Exodus 31:2",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "vb-a-k1yu6n3u",
+      "dispatch": "cdb7b241f276e21d5155d0197010b353",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "a7e4a028ccde2274d60a075859f36135f19b8e837d08ab7b80851fb9c81b38e5",
+      "prompt": {
+        "path": "production/portraits/prompts/uri-father-of-bezaleel-v1.txt",
+        "bytes": 1153,
+        "sha256": "2724ddba79da934443e86fc383011ea7dab48ced24bded699e87d52271e35452"
+      },
+      "original": {
+        "path": "production/portraits/originals/uri-father-of-bezaleel.png",
+        "sha256": "9605a888a250ee33107284c01ab9122761e7ce3d9429277dae54c1c3049e4125",
+        "bytes": 3592667
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/uri-father-of-bezaleel-b63692ab2e8bfc5f866376acb0d40d95.json",
+        "sha256": "292e60d26de6e7e91da0f7247d39784139709b6a10450ca4961388f147f58abb",
+        "bytes": 2999
+      },
+      "attempt": "b63692ab2e8bfc5f866376acb0d40d95",
+      "profile_pointer": "/people/uri-father-of-bezaleel/profile",
+      "assignment": "73f6ad8671ad9b87727f3a66a8de7b94",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/uri-father-of-bezaleel-key.jpg",
+        "sha256": "7872e14dbff21af8100847dc04ae94066dbc3fe673651db56e5f550562bc3b89",
+        "bytes": 974662
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "aholiab",
+      "name": "Aholiab",
+      "reference": "Exodus 31:6",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "worker-b-hi7ezewr",
+      "dispatch": "73a99e0edb1038d17bc829bc94d47e9a",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "8bcf2188fc2f9387e1bdbf4031146218c5993b85af24a673ec19da1e3e74544e",
+      "prompt": {
+        "path": "production/portraits/prompts/aholiab-v1.txt",
+        "bytes": 1170,
+        "sha256": "28311b0fa0614e6d5fe4457e25078d7b853896ab40b06d41677bd5da3f413b46"
+      },
+      "original": {
+        "path": "production/portraits/originals/aholiab.png",
+        "sha256": "66f114886b1e55153b8483f8e8bf751f4f93717cbb28bfd084d72bcd068179a9",
+        "bytes": 3442756
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/aholiab-3107e2c1413bae1e54c6fa4f3c496807.json",
+        "sha256": "7085de22295157fc5140ac75c805b99f715185f5ef39c66edd598600a922cd07",
+        "bytes": 2969
+      },
+      "attempt": "3107e2c1413bae1e54c6fa4f3c496807",
+      "profile_pointer": "/people/aholiab/profile",
+      "assignment": "f195b426acf137177f7efc116fb772ca",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/aholiab-key.jpg",
+        "sha256": "02ccdf9fb005698eeaf79dcc671acbdfba2cf3512d041d743cd48cc2c23c3dd0",
+        "bytes": 943055
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ahisamach",
+      "name": "Ahisamach",
+      "reference": "Exodus 31:6",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "foreground-c-4myq9dcr",
+      "dispatch": "c2ad8d9bce319746744cfe378cd9644c",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "3baa89e5b36d0ba2cdbab3a864e11834bc63c2d411e513639eafa20e713e76a9",
+      "prompt": {
+        "path": "production/portraits/prompts/ahisamach-v1.txt",
+        "bytes": 1180,
+        "sha256": "2243758bfe6f8954fb2c1d883326a40d0029a0faab6073009f081dadfdf9bc91"
+      },
+      "original": {
+        "path": "production/portraits/originals/ahisamach.png",
+        "sha256": "347000417dbb342ed0400f0780697323816638ce9cb9437ff639211da51e67d4",
+        "bytes": 3601690
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/ahisamach-a4ab5eb97882e86b722cb06c200972c3.json",
+        "sha256": "599e9f0b85b7706970a11cdd1e1d03571b713cbe46bf68e9474fb354ce78a635",
+        "bytes": 3008
+      },
+      "attempt": "a4ab5eb97882e86b722cb06c200972c3",
+      "profile_pointer": "/people/ahisamach/profile",
+      "assignment": "b2f3c8b17d719d161833d89a05e86c8b",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/ahisamach-key.jpg",
+        "sha256": "0ab9f3e4861642b74283f5f6d6dcd0467a2421a8ed0dee029f7fbbe374babfa7",
+        "bytes": 1007068
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "nun-father-of-joshua",
+      "name": "Nun father of Joshua",
+      "reference": "Exodus 33:11",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "nun-6er538bh",
+      "dispatch": "015808d5cd1115ed2939014ea532a281",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "65c8506cc062a0e351a7213328a524ed4167d788594272bc4b9dd144dfaaa231",
+      "prompt": {
+        "path": "production/portraits/prompts/nun-father-of-joshua-v1.txt",
+        "bytes": 1239,
+        "sha256": "80527d5c77a5d17454721e9448df062e5dc21f175cab141ebb877ac8cd0bc3af"
+      },
+      "original": {
+        "path": "production/portraits/originals/nun-father-of-joshua.png",
+        "sha256": "975260a002c73667d5f0304beaaa22967ca63bc7924f7c1c493f5cde20d3ead8",
+        "bytes": 3639764
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/nun-father-of-joshua-d6f1274af67451871602778084bd25c0.json",
+        "sha256": "2a80a28d3b815e7a3b69b63edf427a25f0d46b80c1386d2eecee29b40d518127",
+        "bytes": 3058
+      },
+      "attempt": "d6f1274af67451871602778084bd25c0",
+      "profile_pointer": "/people/nun-father-of-joshua/profile",
+      "assignment": "d5a2bafa6e65aedb99b605f396534f9b",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-putiel-daughter-wife-of-eleazar-nun-father-of-joshua/nun-father-of-joshua-key.jpg",
+        "sha256": "7670f3e64906bd08892ac7cf0b93be7d380f0b4a62c28ed07fed17add9206685",
+        "bytes": 989739
+      }
+    }
+  ]
+}

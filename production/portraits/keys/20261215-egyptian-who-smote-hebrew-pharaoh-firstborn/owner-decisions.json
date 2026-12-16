@@ -1,0 +1,386 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-15T19:37:11-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_90d9ca2a6ac88191a28092448f218078",
+    "packet_message_id": "Sentinel_014123f6e4988191a3e52a05ffb35941",
+    "quote": "Approve all 59 portraits, including the four Genesis replacements.",
+    "review_checkpoint": "ca38168462ee451f3ecdafd5b29f0ad1715f4274"
+  },
+  "scope": "9 displayed likenesses in the egyptian-who-smote-hebrew-pharaoh-firstborn packet, part of the exact 59-portrait decision.",
+  "source_commit": "42cf66b9af7e44642a8803877b230c71a300ba26",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/receipt.json",
+    "sha256": "19ca89f7a6ce6709afcadea60ee5853022894b3ed4ee35cdace7f8aacb2cb87f",
+    "bytes": 9299
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/comparison-key.jpg",
+    "sha256": "cc3a6503486222ef4b0fa1a33c8092c6b45a554d81c8045e0493d37abd1b9252",
+    "bytes": 6463743
+  },
+  "verified_against": "c97603d34bda48869aaee1c258260f7cc47cb2a8",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "egyptian-who-smote-hebrew",
+      "name": "Egyptian struck down by Moses",
+      "reference": "Exodus 2:11-12",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "worker-one-d75b057898699ce0",
+      "dispatch": "d9ba9604cd8a541e28a37bcdb151af2b",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "78e2269b21445e6b2638d49096216a6f81769bd2ae22a3cdf7205f427e8fb65b",
+      "prompt": {
+        "path": "production/portraits/prompts/egyptian-who-smote-hebrew-v1.txt",
+        "bytes": 1222,
+        "sha256": "d682d6158455b2b0a21bb10734165428fe7c0d6eb000d4deaf2008281dbb67ae"
+      },
+      "original": {
+        "path": "production/portraits/originals/egyptian-who-smote-hebrew.png",
+        "sha256": "d7188248a2b868b745d946f8ac971fbc97e2f51014b20e040522d18db7bd7a52",
+        "bytes": 3191959
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/egyptian-who-smote-hebrew-aefb0988a69c3f14890902a4fbc77866.json",
+        "sha256": "269af8bb908aabae2c45b46f5df4ffe969c258b998ac2e0558ca2c6c1c4c8b9e",
+        "bytes": 3112
+      },
+      "attempt": "aefb0988a69c3f14890902a4fbc77866",
+      "profile_pointer": "/people/egyptian-who-smote-hebrew/profile",
+      "assignment": "2f94e6d261a9c3ab77e0deda52233979",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/egyptian-who-smote-hebrew-key.jpg",
+        "sha256": "54168c726887b09db732a5ae48ae6131757c138364602d60117e7e59f8c61bc9",
+        "bytes": 923361
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hebrew-striking-fellow",
+      "name": "Hebrew who struck his fellow",
+      "reference": "Exodus 2:13-14",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "slot2-55bb82ee5787ff41e8e9ec21",
+      "dispatch": "541613d671af8b11a8694354056be31c",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "b26faf293be8fc0f6d74894844b86539f0e65514753d9ae4299e33a6b1d19923",
+      "prompt": {
+        "path": "production/portraits/prompts/hebrew-striking-fellow-v1.txt",
+        "bytes": 1252,
+        "sha256": "acd3481ba05efc19b522c07f2e28a6f3c0dc06465c0aa13b3b14a8e3a588b211"
+      },
+      "original": {
+        "path": "production/portraits/originals/hebrew-striking-fellow.png",
+        "sha256": "586dd37d4f23a6a119c7640f8a48cd660146270cfb93b533bccc2732e94aa5f9",
+        "bytes": 3413668
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hebrew-striking-fellow-0f28d406352864cf9da51c0fbd23a3b2.json",
+        "sha256": "5296ac5444075078959e415a6f4cd2d49be4cc95a485e1c1237b8d24aca44ae7",
+        "bytes": 3137
+      },
+      "attempt": "0f28d406352864cf9da51c0fbd23a3b2",
+      "profile_pointer": "/people/hebrew-striking-fellow/profile",
+      "assignment": "68950dd1e4f97ff65f1c00eab84ceaab",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/hebrew-striking-fellow-key.jpg",
+        "sha256": "955b38be60edd087ec2e073537b926390f893601f10140ee8775b7bd1ea6df81",
+        "bytes": 1061517
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hebrew-struck-by-fellow",
+      "name": "Hebrew struck by his fellow",
+      "reference": "Exodus 2:13-14",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "35e15216145748159bc51d517a3f75fa",
+      "dispatch": "cc81edecbaf66125bfe643d5694bf509",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "01d0165cbe52a8009c5580e246069ca98965b895cca9070e029b97f7e7fbdc06",
+      "prompt": {
+        "path": "production/portraits/prompts/hebrew-struck-by-fellow-v1.txt",
+        "bytes": 1226,
+        "sha256": "25011b32d33c281f5561d1156cbd7c4fea7c6b81ec8c74d9accda029e66585cc"
+      },
+      "original": {
+        "path": "production/portraits/originals/hebrew-struck-by-fellow.png",
+        "sha256": "38d409bbd3095119b849eabccc81f8b88909ae011cafbec8a72b0aee6466554e",
+        "bytes": 3576510
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hebrew-struck-by-fellow-b4c9c37d298645b63f4165182ef58870.json",
+        "sha256": "b0f057037f8b1afb58ec5c49d84f957eafc71f23eb9718b12d9a9ab62f82c9e9",
+        "bytes": 3111
+      },
+      "attempt": "b4c9c37d298645b63f4165182ef58870",
+      "profile_pointer": "/people/hebrew-struck-by-fellow/profile",
+      "assignment": "e1c8e294e8816f34640d386a4b05b22b",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/hebrew-struck-by-fellow-key.jpg",
+        "sha256": "d8c09c98d6f992f51cc4c6dbd96c2937dc36fccc410f9ecdbc366ae42c559fbb",
+        "bytes": 1053389
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "jethro",
+      "name": "Jethro",
+      "reference": "Exodus 2:16-21",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "worker-one-d75b057898699ce0",
+      "dispatch": "82d604974712e86d9cfd9134f6074ca4",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "78b5990ae349debb25c045730e2505d5aafe053f416b29be1c1bfff854aed3c6",
+      "prompt": {
+        "path": "production/portraits/prompts/jethro-v1.txt",
+        "bytes": 1293,
+        "sha256": "0ca0fedd4cf483497d7a0cc63a66c965bba1c8fe76b048604aa691d77bc84aa1"
+      },
+      "original": {
+        "path": "production/portraits/originals/jethro.png",
+        "sha256": "1a2ca171876781b80c6eee24c5a03be9a449da38120ae493c118428767001a17",
+        "bytes": 3795723
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/jethro-e5e44f85c17a5461b70980fb1d253c37.json",
+        "sha256": "7af047c3280dc32ddd8eec0e94b3a85e101b809e8895180bf6f66c9b948d59ba",
+        "bytes": 3126
+      },
+      "attempt": "e5e44f85c17a5461b70980fb1d253c37",
+      "profile_pointer": "/people/jethro/profile",
+      "assignment": "98291f282c3a75391389e0b7c25567ab",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/jethro-key.jpg",
+        "sha256": "801b290ad5d0961b15ff6704a5e148800abeaafd3cb19da166909bb08c82b523",
+        "bytes": 1170042
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "zipporah",
+      "name": "Zipporah",
+      "reference": "Exodus 2:16-22",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "slot2-55bb82ee5787ff41e8e9ec21",
+      "dispatch": "17e3134b0b5293a63c4c88d4838bad8a",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "5ffae3a365d0eb8a9bcfd6a503f9e502074fe9649f16618c599d51f085cc8c93",
+      "prompt": {
+        "path": "production/portraits/prompts/zipporah-v1.txt",
+        "bytes": 1251,
+        "sha256": "15983cdbf01f1331f68bcfa514ddc634177be39179bf99e0c83ab0ea9d55c48b"
+      },
+      "original": {
+        "path": "production/portraits/originals/zipporah.png",
+        "sha256": "bcf5ab756b1007524a76288e88273d8631cf0271b4b1fb1c4823d0109133cf8f",
+        "bytes": 3532867
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/zipporah-c370d970cd707c34831b80fc73286d49.json",
+        "sha256": "5d135dc6b39c4039a89c280db6c4aa1f63b52ce0648b8732506b6289594951b5",
+        "bytes": 3094
+      },
+      "attempt": "c370d970cd707c34831b80fc73286d49",
+      "profile_pointer": "/people/zipporah/profile",
+      "assignment": "8be305e74783419f6354f6e0d3b75e62",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/zipporah-key.jpg",
+        "sha256": "07131d296582f819ce6ab3f7a563146177edb6304c3f6d2793e88c2c57645337",
+        "bytes": 1093359
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "gershom",
+      "name": "Gershom",
+      "reference": "Exodus 2:22",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "35e15216145748159bc51d517a3f75fa",
+      "dispatch": "f8c709a033de9a162e9d4c19ced55721",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "79bb86b9d2507b86250f963e5f26932e8f4339035a8727fee0bef5fbc95b63e7",
+      "prompt": {
+        "path": "production/portraits/prompts/gershom-v1.txt",
+        "bytes": 1197,
+        "sha256": "ffca25133d8fab0b9968b717c83907031af14a76c8bc12a269844ec4cd275ab7"
+      },
+      "original": {
+        "path": "production/portraits/originals/gershom.png",
+        "sha256": "9063bcff33053ecea4962095bd990d59f1b5f1b178330de1ed9984479c789da3",
+        "bytes": 3482909
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/gershom-1e2db2e627b0f379c7d205a8642149b6.json",
+        "sha256": "cf46dc5df46a91cfd965fb830d768592fce76cb25a9e60c9b26d6819a6d3f56c",
+        "bytes": 3034
+      },
+      "attempt": "1e2db2e627b0f379c7d205a8642149b6",
+      "profile_pointer": "/people/gershom/profile",
+      "assignment": "768ad81157c5b48693a1d741b2d7d4ec",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/gershom-key.jpg",
+        "sha256": "0a2513bba1eca6eb932dbee8aebc52838431f497346e5358fbca4c913d52f91d",
+        "bytes": 1030340
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "pharaoh-exodus",
+      "name": "Pharaoh addressed by Moses and Aaron",
+      "reference": "Exodus 3:18-19",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "worker-one-d75b057898699ce0",
+      "dispatch": "9819a7fe8a30b014d9eec8796408902e",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "4a11c7d0573d40496ab09fa79d8c50f6960ae02e6aa41497ce3e6240e1d3a788",
+      "prompt": {
+        "path": "production/portraits/prompts/pharaoh-exodus-v1.txt",
+        "bytes": 1281,
+        "sha256": "26c01898b007c38fbbcccaaa0d4ffb59a39d6431950022dd653c5915825e3ee0"
+      },
+      "original": {
+        "path": "production/portraits/originals/pharaoh-exodus.png",
+        "sha256": "1bbff116578a069c7b47d034aa4aabc2a4e882ebb3769389d811c0335a2f4f72",
+        "bytes": 3177699
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-exodus-e4ce8fe20f2e0f9f47b7ba06474eda01.json",
+        "sha256": "49156eb517158b8f8fb75c7d2465e9eac0c66f9c360f679f6498290d8db4a154",
+        "bytes": 3138
+      },
+      "attempt": "e4ce8fe20f2e0f9f47b7ba06474eda01",
+      "profile_pointer": "/people/pharaoh-exodus/profile",
+      "assignment": "e74685bf382d29a6b483759ccb3b7a10",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/pharaoh-exodus-key.jpg",
+        "sha256": "ef8c31ade163cdc81d76e18d780c635f8ef15f4f1b30658719d9da8196ff1a62",
+        "bytes": 924492
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "aaron",
+      "name": "Aaron",
+      "reference": "Exodus 4:14",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "slot2-55bb82ee5787ff41e8e9ec21",
+      "dispatch": "20f414137ad644eafed09d6314cb6c7d",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "a2cdea577489c52b55a0ddff2ee88e998832a65dcd23fa9334f42942a374b117",
+      "prompt": {
+        "path": "production/portraits/prompts/aaron-v1.txt",
+        "bytes": 1428,
+        "sha256": "13cddaa5f35b27ee057ccddf8fd6d77035670cfe9bc24b7b5777194a5728f208"
+      },
+      "original": {
+        "path": "production/portraits/originals/aaron.png",
+        "sha256": "ad3a625c19d5ae95e9876103d8326de9aa0c5041f01a5454ed2ae9ce48efe732",
+        "bytes": 3607043
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/aaron-19520c1e5c98b3d4438b6af9a55b7233.json",
+        "sha256": "46c7cdb284778a25926d242e246735b10ccc6478d4a602110e6665daa412ddb3",
+        "bytes": 3262
+      },
+      "attempt": "19520c1e5c98b3d4438b6af9a55b7233",
+      "profile_pointer": "/people/aaron/profile",
+      "assignment": "292eaaf2dcbec8a3ea316223c4e381b8",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/aaron-key.jpg",
+        "sha256": "709cc63dbb32886e6abb101a632cc009538af64b78be619999cf2be81e65711b",
+        "bytes": 1069854
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "pharaoh-firstborn",
+      "name": "Firstborn son of Pharaoh",
+      "reference": "Exodus 4:23",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "35e15216145748159bc51d517a3f75fa",
+      "dispatch": "3d666a1b0a2362c0d17dd179293722cb",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "9e736a09aaaa43b8c0bf3f2c70cee9e539377b6244e4a857e05bd6782ad4639f",
+      "prompt": {
+        "path": "production/portraits/prompts/pharaoh-firstborn-v1.txt",
+        "bytes": 1222,
+        "sha256": "705896ff6ac025ccff8a124e60eeae77f307dce4c43e7ab6c9b4933a590451fc"
+      },
+      "original": {
+        "path": "production/portraits/originals/pharaoh-firstborn.png",
+        "sha256": "c08bc4976a8fd59e13a506c86e230a2302421476427db10442f5f075e727827f",
+        "bytes": 3723146
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/pharaoh-firstborn-644564f6d4fbc1cdf4302c91866336d5.json",
+        "sha256": "4f9bb51835ed80c55564816acfa6ae02443672adef2d47874c1d0e4b808a0b29",
+        "bytes": 3089
+      },
+      "attempt": "644564f6d4fbc1cdf4302c91866336d5",
+      "profile_pointer": "/people/pharaoh-firstborn/profile",
+      "assignment": "2f95d46f1a55a9f8745619b4d28e41bd",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/pharaoh-firstborn-key.jpg",
+        "sha256": "f625e3ede70c0567692e0620146d26083e31f27c0715d57929b2a92d30f48bdd",
+        "bytes": 1168856
+      }
+    }
+  ]
+}

@@ -1,0 +1,386 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-15T19:37:11-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_90d9ca2a6ac88191a28092448f218078",
+    "packet_message_id": "Sentinel_014123f6e4988191a3e52a05ffb35941",
+    "quote": "Approve all 59 portraits, including the four Genesis replacements.",
+    "review_checkpoint": "e6e0529f6068405ef5f6f5ca7b60a709e21f5d43"
+  },
+  "scope": "9 displayed likenesses in the libni-nepheg packet, part of the exact 59-portrait decision.",
+  "source_commit": "d1939122c7b5b8bade8ef9de75106ef09cea9a39",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261215-libni-nepheg/receipt.json",
+    "sha256": "1fb99127d35c457bcc816bd4614572ec1d8ac6d8031801b611694e15d900d789",
+    "bytes": 9077
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261215-libni-nepheg/comparison-key.jpg",
+    "sha256": "fc558d4708557703497821d828d7b3432801abda359acceebc41cfeba9f8e2f8",
+    "bytes": 7043876
+  },
+  "verified_against": "c97603d34bda48869aaee1c258260f7cc47cb2a8",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "libni",
+      "name": "Libni",
+      "reference": "Exodus 6:17",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "fg1-8622adc8ebd4dc5ab6bb3b9f80861b88",
+      "dispatch": "fa6dcdc1c9549cecf54b4885cfe3e112",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "0f9baa390b4ebea2c1ffeee94851031bf506a1640c6bfb5adcc9f23e3b13569e",
+      "prompt": {
+        "path": "production/portraits/prompts/libni-v1.txt",
+        "bytes": 1096,
+        "sha256": "73e383d8fce1a20296aeee486dbddb7bd80f8f9ef52817e29162a797e698d81d"
+      },
+      "original": {
+        "path": "production/portraits/originals/libni.png",
+        "sha256": "e33c7c782ec677fdc5e00a71729652db87c2fd0ffdbf084b1544c0ca2d5222ea",
+        "bytes": 3461075
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/libni-bf34ee1f96f6cfac549995ac8207a059.json",
+        "sha256": "92aea5190743d85918ad239d883c4c6fbfbd4ab4434479f15f6991a65779dbe6",
+        "bytes": 2947
+      },
+      "attempt": "bf34ee1f96f6cfac549995ac8207a059",
+      "profile_pointer": "/people/libni/profile",
+      "assignment": "2772641f473187da20c6a99999825fd2",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-libni-nepheg/libni-key.jpg",
+        "sha256": "8918dd6ed87e70e2e81d68109137b89b057db50363a9b820738161b9a4e93eb7",
+        "bytes": 898448
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "shimi",
+      "name": "Shimi",
+      "reference": "Exodus 6:17",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "artist-two-4a3d69674f64ddec2b83a42d",
+      "dispatch": "c89cfcae3196c2a9e7696ddc1206a764",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "21b7a1f12b1c32662e4635b085c2420d3295579d9f57b2801637cd22ff39398a",
+      "prompt": {
+        "path": "production/portraits/prompts/shimi-v1.txt",
+        "bytes": 1128,
+        "sha256": "76c95db399d3941814519137273624052da7dc936f162b09aaa69fa139b6f7ff"
+      },
+      "original": {
+        "path": "production/portraits/originals/shimi.png",
+        "sha256": "789447a6b54837446ab5cf8edbc60165252727d9aeeb3d7ed00e681cbfdbf6be",
+        "bytes": 3530217
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/shimi-48284227cc8992edc99be69b68156cf6.json",
+        "sha256": "b83d9b786403c1971572c445fcb7313158e6c9714460d3b192df2570b9d099a8",
+        "bytes": 2978
+      },
+      "attempt": "48284227cc8992edc99be69b68156cf6",
+      "profile_pointer": "/people/shimi/profile",
+      "assignment": "9154024eb3f03781f9db8671683acf0c",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-libni-nepheg/shimi-key.jpg",
+        "sha256": "2e566827251efa655f6753e9f0372f31955d58497e0ed289dbc4acbea705d049",
+        "bytes": 935295
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "izhar",
+      "name": "Izhar",
+      "reference": "Exodus 6:18",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "d2543bb9-d0be-43f3-9f52-df53612fc005",
+      "dispatch": "b671f9d1a44a5a9f0837bacf43607a60",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "de4a6996bda72dcb683be5ac3718648d85e894b68f838f895aa8426205e2d08b",
+      "prompt": {
+        "path": "production/portraits/prompts/izhar-v1.txt",
+        "bytes": 1113,
+        "sha256": "a79c0305419b30e18bad4528ee58a33546c2267b96e27a59cd82a38a32849d05"
+      },
+      "original": {
+        "path": "production/portraits/originals/izhar.png",
+        "sha256": "d925c6c2dda400196e03f0f51866c8f9f93b2a954660cea96adfe367e433ad06",
+        "bytes": 3320149
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/izhar-d56a0a6af0ebb391f7443ddc22092679.json",
+        "sha256": "6514e6cd9709ce3d7b34ca52167316de07a1dd0d0416adb07bd06f5e7b6b64a3",
+        "bytes": 2984
+      },
+      "attempt": "d56a0a6af0ebb391f7443ddc22092679",
+      "profile_pointer": "/people/izhar/profile",
+      "assignment": "612896f670b2ad989cb797c352072ec3",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-libni-nepheg/izhar-key.jpg",
+        "sha256": "e0cce3c76a572e6b598389deaae828ce3e18a59d073842cf87399fec48a094f5",
+        "bytes": 880544
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hebron-son-of-kohath",
+      "name": "Hebron son of Kohath",
+      "reference": "Exodus 6:18",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "fg1-8622adc8ebd4dc5ab6bb3b9f80861b88",
+      "dispatch": "cd71216a94a4cf25cb2fcc14c7bb77b1",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "9fd9784d46a5e783062a77fe1bba45dd62b30b353f8a3a9d05ee339fd1b36fe8",
+      "prompt": {
+        "path": "production/portraits/prompts/hebron-son-of-kohath-v1.txt",
+        "bytes": 1174,
+        "sha256": "59a11dfc8de42b8ce0c9409667e2c78bfe3dedc97f3a3deac37dcbfef762f9c3"
+      },
+      "original": {
+        "path": "production/portraits/originals/hebron-son-of-kohath.png",
+        "sha256": "987a34d319ca1221b098d8ac569831e4dafc10ba32289dee50ab6f67ba4244e1",
+        "bytes": 3481733
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/hebron-son-of-kohath-ac664a2aeeb7512f495d346b34e27342.json",
+        "sha256": "3d3ab2f0908afc7cf932db7f47b59b4dd2303bff729a255bcdce67dc7623e797",
+        "bytes": 3070
+      },
+      "attempt": "ac664a2aeeb7512f495d346b34e27342",
+      "profile_pointer": "/people/hebron-son-of-kohath/profile",
+      "assignment": "82d060159014cdd4485f22f889b6af67",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-libni-nepheg/hebron-son-of-kohath-key.jpg",
+        "sha256": "e9f13651571840f4713a27ca6f393e0e07e23daea36868ac9ecc7e33f3b5cc6d",
+        "bytes": 935800
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "uzziel",
+      "name": "Uzziel",
+      "reference": "Exodus 6:18",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "artist-two-4a3d69674f64ddec2b83a42d",
+      "dispatch": "1d637080a266d14a9c840c6eeb3bd294",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "e7f305ec462609e4a7d06a476c926ab67bc06d4111de7d500688cd5d84ed9dc6",
+      "prompt": {
+        "path": "production/portraits/prompts/uzziel-v1.txt",
+        "bytes": 1151,
+        "sha256": "fba0ad1a784faa779bd1605904175ae7d8d080697875edcc24a9b086f7422c98"
+      },
+      "original": {
+        "path": "production/portraits/originals/uzziel.png",
+        "sha256": "ecb92dbf7de1096cb75fe2901a090851d7137397a122c552699e16cde4608e84",
+        "bytes": 3463451
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/uzziel-bb354399ec512d46b444ca6989017f15.json",
+        "sha256": "159fd0cd282b2dd98d10c73ccefb94d026964720aff0f02a584efb78c217cd43",
+        "bytes": 3004
+      },
+      "attempt": "bb354399ec512d46b444ca6989017f15",
+      "profile_pointer": "/people/uzziel/profile",
+      "assignment": "f95330fa197affaf15736dc9e86ab949",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-libni-nepheg/uzziel-key.jpg",
+        "sha256": "cfb5078b7a15954bb35b12554ba13c5964fb443f65457b9ccd7002b5cd2c236d",
+        "bytes": 907479
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "mahali",
+      "name": "Mahali",
+      "reference": "Exodus 6:19",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "d2543bb9-d0be-43f3-9f52-df53612fc005",
+      "dispatch": "3d18a8011799ebec39455a899010a201",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "843608806fdc44e06b11a92bf50f986a8344da02e3654a17f987f283cf87c5e6",
+      "prompt": {
+        "path": "production/portraits/prompts/mahali-v1.txt",
+        "bytes": 1079,
+        "sha256": "df643a1c95cec1ae2dd8fde656b9607ade937863c7c262f077c6858b1f520f62"
+      },
+      "original": {
+        "path": "production/portraits/originals/mahali.png",
+        "sha256": "b4cbdd3f44609f9b6e8bbd19841005cb6c1d6e5774f22c9b850aae19a3c87c67",
+        "bytes": 3609111
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/mahali-0dc35d8c6605a13a1ed12610be1e7985.json",
+        "sha256": "834fde36d62d0627aef01788e22090190a84fa78bd97cecacd1b4c64392ba54b",
+        "bytes": 2953
+      },
+      "attempt": "0dc35d8c6605a13a1ed12610be1e7985",
+      "profile_pointer": "/people/mahali/profile",
+      "assignment": "3ed1aa22ae67401ae46621753e15215f",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-libni-nepheg/mahali-key.jpg",
+        "sha256": "bfb2a8bbbeac16a417d255815c9ab0c08c8e901ee386c16028e16bd16df27501",
+        "bytes": 955808
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "mushi",
+      "name": "Mushi",
+      "reference": "Exodus 6:19",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "fg1-8622adc8ebd4dc5ab6bb3b9f80861b88",
+      "dispatch": "77f83a4ab80e5fbadf53bed949b6ffbb",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "529cd2da7249b391c2e6bd3cf4205bee3262c5d04671230b4d7ccc4431cfc65d",
+      "prompt": {
+        "path": "production/portraits/prompts/mushi-v1.txt",
+        "bytes": 1131,
+        "sha256": "361b809f77395fd490fcfe62ab34f247842db22fdbf7803299f0dd6091a8fa12"
+      },
+      "original": {
+        "path": "production/portraits/originals/mushi.png",
+        "sha256": "a641bdafb35ac65aafe1402abe536784a2d61f2e3436849d2bd9537c27034dc5",
+        "bytes": 3254746
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/mushi-078531e4f2314cfb0b40070133ebca23.json",
+        "sha256": "b39f0d7fe568c99888f6b71ed45bd31ce63afd5b5abf5d7b25221ad100517b7f",
+        "bytes": 2982
+      },
+      "attempt": "078531e4f2314cfb0b40070133ebca23",
+      "profile_pointer": "/people/mushi/profile",
+      "assignment": "129065a6bfa3580224738e294452c9b9",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-libni-nepheg/mushi-key.jpg",
+        "sha256": "e15b4e06940380676d2c281d4a382ab2676c0f6fde1e7d805c5b2c84a42d084c",
+        "bytes": 887255
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "korah-son-of-izhar",
+      "name": "Korah son of Izhar",
+      "reference": "Exodus 6:21",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "artist-two-4a3d69674f64ddec2b83a42d",
+      "dispatch": "73d3cee4d046079397bb3aba11c678e9",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "fae6768a45492f18291614f2782f7f5949c4533222e8a73d41819380a72d32d1",
+      "prompt": {
+        "path": "production/portraits/prompts/korah-son-of-izhar-v1.txt",
+        "bytes": 1179,
+        "sha256": "914fee1db6de46b718370aa4967139ec4fed6d582c21ef3bc57ee0e0d7466189"
+      },
+      "original": {
+        "path": "production/portraits/originals/korah-son-of-izhar.png",
+        "sha256": "d5491fb5f283690a74db64f7c8c1ea97e3752adc559c47361a8d373dc1e25524",
+        "bytes": 3467323
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/korah-son-of-izhar-10c3422d00c0f2ee3b2107f457e73b91.json",
+        "sha256": "1bb4c51e157a72dce97b98d6c929341df2af13c33b4cfa8f3636164afaf74072",
+        "bytes": 3068
+      },
+      "attempt": "10c3422d00c0f2ee3b2107f457e73b91",
+      "profile_pointer": "/people/korah-son-of-izhar/profile",
+      "assignment": "ff1a9dcc43f52e1957c977c0b66d1256",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-libni-nepheg/korah-son-of-izhar-key.jpg",
+        "sha256": "ee519a869463e4c17b222f3a1867e1cf3537e1c45d53c029fab8092b1791d19c",
+        "bytes": 939698
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "nepheg",
+      "name": "Nepheg",
+      "reference": "Exodus 6:21",
+      "worker": "foreground",
+      "execution_kind": "independent-portrait-batch",
+      "session": "d2543bb9-d0be-43f3-9f52-df53612fc005",
+      "dispatch": "8c7ec18c4b515d12d4429b7819d50582",
+      "profile": {
+        "path": "art-direction/character-registry/exodus-v1.json",
+        "bytes": 82911,
+        "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+      },
+      "profile_record_sha256": "05c3e536876ec7ada3d518006907ebe101365ef05643e417bfb8a858bb647620",
+      "prompt": {
+        "path": "production/portraits/prompts/nepheg-v1.txt",
+        "bytes": 1112,
+        "sha256": "f3562e055c478c7de7184890de01c75ef1eb2acb7cfa8c5ba3a5c8648172a67d"
+      },
+      "original": {
+        "path": "production/portraits/originals/nepheg.png",
+        "sha256": "235182987c6de030188c3cd97d3f4e4d0e2e4a25ad43d3f6fdfbd7ea82da4c7b",
+        "bytes": 3287631
+      },
+      "receipt": {
+        "path": "production/portraits/receipts/nepheg-02219803e610a0529634e38df10f5005.json",
+        "sha256": "e0b95171f72e21546e46a362a1b5fedffa298fb38da1276c1e0688589d542544",
+        "bytes": 2986
+      },
+      "attempt": "02219803e610a0529634e38df10f5005",
+      "profile_pointer": "/people/nepheg/profile",
+      "assignment": "0535e8755dba3f5e9914c4d675d88878",
+      "individual_key": {
+        "path": "production/portraits/keys/20261215-libni-nepheg/nepheg-key.jpg",
+        "sha256": "b9b35a61b782b4727d3e2b59c0194bb9a90055bcd18474afe962083163c53531",
+        "bytes": 870975
+      }
+    }
+  ]
+}
