@@ -1,0 +1,49 @@
+{
+  "person_id": "abiasaph",
+  "id": "03cbde678a178609af90a94ecd94bd30",
+  "attempt": "f15033bd07e0121f35be91ca555b8744",
+  "dispatch": "ac063e21678356b2a41d77c5855f5e06",
+  "worker": "foreground",
+  "session": "portrait-b-s9fi3dn7",
+  "state": "saved",
+  "authorized_at": "2026-12-16T01:07:20+00:00",
+  "assigned_from": "f61b49e2ce98587f809c1bc3f10355ca8f52814f",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/portrait-b-s9fi3dn7/admission.json",
+    "sha256": "f1e31951fb398b1ac0bd964065b919551a111c6c1b3da9cda645f83aed438e1a",
+    "bytes": 426
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/abiasaph-v1.txt",
+    "bytes": 1117,
+    "sha256": "58ed5517d24d4ff71ba21c6525db5d2f30b4110527b1aae5059b71ee5453528a"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "101f6f360c614f27d7bf72793aa6327d38c0305472ff78b70b487dc188dad200",
+  "dispatch_head": "3506d4127e89292f41f7aac91b91920d80db537b",
+  "saved_at": "2026-12-16T01:09:21+00:00",
+  "original": {
+    "path": "production/portraits/originals/abiasaph.png",
+    "sha256": "967212e1b840d9e58f56ca079707552e854d8abb9935bfbb2775155b843d4048",
+    "bytes": 3514200
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1448
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Abiasaph. Identity in Exodus 6:24: Son of Korah son of Izhar. Physical details below are proposed artistic choices unless the passage states them. Face: Shorter face like Korah but narrow temples, curved tapering nose and strong flattened chin. Eyes: deep brown. Complexion: golden brown with olive undertones. Hair: short dark coils, hairline dipping gently at the temples. Apparent stage and build: Adult with a lean neck. Clothing: Matte flax tunic with clay-colored mantle. Facial hair: wavy beard with a low cheek line. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/3506d4127e89292f41f7aac91b91920d80db537b#ac063e21678356b2a41d77c5855f5e06",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-16T01:08:10.599052Z",
+  "returned_at": "2026-12-16T01:08:27.889225Z"
+}

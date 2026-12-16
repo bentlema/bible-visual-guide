@@ -16352,7 +16352,7 @@
       "dispatch": "91e366eff3d9ba01505ddf5c373dd2c0",
       "worker": "foreground",
       "session": "fg-a-20261216-0054",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-16T01:07:20+00:00",
       "assigned_from": "f61b49e2ce98587f809c1bc3f10355ca8f52814f",
       "execution_kind": "independent-portrait-batch",
@@ -16371,7 +16371,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "a9d9b3fa062facf3589994961a8e1c72ca8815795587d64daf82ed256f1307c3"
+      "profile_record_sha256": "a9d9b3fa062facf3589994961a8e1c72ca8815795587d64daf82ed256f1307c3",
+      "dispatch_head": "3506d4127e89292f41f7aac91b91920d80db537b",
+      "saved_at": "2026-12-16T01:09:21+00:00",
+      "original": {
+        "path": "production/portraits/originals/elkanah-son-of-korah.png",
+        "sha256": "21616a29c5fcbf54d8abed3b525ba29a742b8b6ad9e1c971772311d4bdfbaf35",
+        "bytes": 3447466
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/elkanah-son-of-korah-0ba37ff4a6d108c75c99d68183ecff5c.json",
+        "sha256": "25dd36e507d11753512edf6799da3b615cbc8c308f1bfb8ff3810a3f02d85923",
+        "bytes": 3039
+      }
     },
     "abiasaph": {
       "id": "03cbde678a178609af90a94ecd94bd30",
@@ -16379,7 +16397,7 @@
       "dispatch": "ac063e21678356b2a41d77c5855f5e06",
       "worker": "foreground",
       "session": "portrait-b-s9fi3dn7",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-16T01:07:20+00:00",
       "assigned_from": "f61b49e2ce98587f809c1bc3f10355ca8f52814f",
       "execution_kind": "independent-portrait-batch",
@@ -16398,7 +16416,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "101f6f360c614f27d7bf72793aa6327d38c0305472ff78b70b487dc188dad200"
+      "profile_record_sha256": "101f6f360c614f27d7bf72793aa6327d38c0305472ff78b70b487dc188dad200",
+      "dispatch_head": "3506d4127e89292f41f7aac91b91920d80db537b",
+      "saved_at": "2026-12-16T01:09:21+00:00",
+      "original": {
+        "path": "production/portraits/originals/abiasaph.png",
+        "sha256": "967212e1b840d9e58f56ca079707552e854d8abb9935bfbb2775155b843d4048",
+        "bytes": 3514200
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/abiasaph-f15033bd07e0121f35be91ca555b8744.json",
+        "sha256": "4b539105018c2891417ddd84b89236126aff8a560993b5f7e6ffe38e23eafb9d",
+        "bytes": 2961
+      }
     },
     "putiel": {
       "id": "aa5f25eb25764e8fc72afc7979bfe304",
@@ -16406,7 +16442,7 @@
       "dispatch": "2b52b4948490f8536e15e88732f121c0",
       "worker": "foreground",
       "session": "foreground-c-47i9jfgm",
-      "state": "dispatched",
+      "state": "saved",
       "authorized_at": "2026-12-16T01:07:20+00:00",
       "assigned_from": "f61b49e2ce98587f809c1bc3f10355ca8f52814f",
       "execution_kind": "independent-portrait-batch",
@@ -16425,7 +16461,25 @@
         "bytes": 82911,
         "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
       },
-      "profile_record_sha256": "abdb010f745be40774dc6a041caf321aa6ae5e6170c4ccdd91b4d442f55cc5a3"
+      "profile_record_sha256": "abdb010f745be40774dc6a041caf321aa6ae5e6170c4ccdd91b4d442f55cc5a3",
+      "dispatch_head": "3506d4127e89292f41f7aac91b91920d80db537b",
+      "saved_at": "2026-12-16T01:09:21+00:00",
+      "original": {
+        "path": "production/portraits/originals/putiel.png",
+        "sha256": "18674b1be18d7b3be10d6e81f3aac75daa6a0e15255f6af3dde885a57a7263e8",
+        "bytes": 3504618
+      },
+      "image": {
+        "mime_type": "image/png",
+        "width": 1086,
+        "height": 1448
+      },
+      "owner_review": "pending",
+      "receipt": {
+        "path": "production/portraits/receipts/putiel-6986cfe3911b9d97171d97dd4988ad68.json",
+        "sha256": "dd6d00234562137de9f24c9b66193385e3d47eb8384a4f20e6849d8ba48df5f1",
+        "bytes": 2917
+      }
     }
   },
   "retired_zero_call_assignments": {
