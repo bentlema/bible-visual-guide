@@ -1,0 +1,33 @@
+{
+  "session": "94825477-636c-8320-a551-1d8346ae7e05",
+  "group": 2,
+  "expires_at": "2026-12-16T07:55:00Z",
+  "source_checkpoint": "2b41846a304238d71230ce175f8aeed5f76a300d",
+  "workers": [
+    {
+      "execution": "/root/painter_a",
+      "checkpoint_sha256": "ee1cb8727b8d579633381ea4171b956763279cc107f0581b16ec5fba3377ebd9",
+      "people": [
+        "elizur-son-of-shedeur",
+        "zurishaddai-father-of-shelumiel"
+      ]
+    },
+    {
+      "execution": "/root/painter_b",
+      "checkpoint_sha256": "413aac3d9b863de9d885cdb1c3fae66cb2e88e034a03b5d3c532a9ba3076c012",
+      "people": [
+        "shedeur-father-of-elizur",
+        "nethaneel-son-of-zuar"
+      ]
+    },
+    {
+      "execution": "/root/painter_c",
+      "checkpoint_sha256": "6e8ab00d778799f4e865362a214619359ef6c5478e66c26383bcb86ba87169b7",
+      "people": [
+        "shelumiel-son-of-zurishaddai"
+      ]
+    }
+  ],
+  "reviewer": "/root/reviewer",
+  "decision": "approved"
+}
