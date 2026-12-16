@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## December 15, 2026 23:39 Boise · Hosted worker identity connection saved
+
+Mark saved the OpenAI AWS OIDC connection bible-visual-guide-assets with issuer https://auth.openai.com, audience sts.amazonaws.com and environment-specific subject template. The dialog has no fixed subject. [Terraform PR #5](https://github.com/bentlema/terraform/pull/5) prepares the dedicated test role with exact audience/subject matching and only conditional creation and versioned reads under the worker-test prefix. Exact saved environment ID, Mac plan/apply, attachment and actual scheduled-run verification remain pending. Continue authorized portrait production in Git; no new image call or AWS change follows from this decision.
+
 ## December 15, 2026 23:25 Boise · Production and storage in parallel
 
 Mark reports the bulk snapshot upload is running from his Mac and asks to defer migration receipt reconciliation while image production resumes. Keep the eventual verification logs and Git originals; reconciliation and cutover remain deferred, and do not block new portrait calls or the hosted-worker test. The five Leviticus portraits are saved and reviewable. Continue with the ten already authorized Numbers first renders, in disjoint reviewed batches, without waiting for Leviticus review or S3. Do not repeat saved or charged identities. No expanded image allocation in this decision.
