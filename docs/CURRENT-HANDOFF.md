@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## December 15, 2026 23:25 Boise · Production and storage in parallel
+
+Mark reports the bulk snapshot upload is running from his Mac and asks to defer migration receipt reconciliation while image production resumes. Keep the eventual verification logs and Git originals; reconciliation and cutover remain deferred, and do not block new portrait calls or the hosted-worker test. The five Leviticus portraits are saved and reviewable. Continue with the ten already authorized Numbers first renders, in disjoint reviewed batches, without waiting for Leviticus review or S3. Do not repeat saved or charged identities. No expanded image allocation in this decision.
+
+The [hosted-worker transport procedure](S3-WORKER-PILOT.md#current-hosted-worker-round-trip) and script are prepared. The scheduled task still reports inherited environment details as unavailable. The actual connection issuer/audience/subject and environment attachment need confirmation in the OpenAI UI before AWS trust can be configured. No new AWS role or object created by this update. Keep active production on Git while testing a narrowly scoped worker identity independently.
+
 ## Asset migration checkpoint · December 15, 2026
 
 Mark verified all 1,067 mapped paths in the pinned inventory (1,056 unique files, 2,468,958,822 bytes) and the live versioned Isaac round trip at `people/individuals/isaac/adult/v001/original.png`. Tested catalog: [27fdc79](https://github.com/bentlema/bible-visual-guide/commit/27fdc792c13f4058f2afbb2caefae6d910b533a6). [Terraform PR #4](https://github.com/bentlema/terraform/pull/4) contains the resumable bulk copy. The remaining snapshot copy, receipt reconciliation, scheduled worker access and gallery cutover are pending. The snapshot does not include the five newer Leviticus portraits. Continue publishing in Git and retain all originals.
