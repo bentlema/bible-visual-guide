@@ -1,0 +1,13 @@
+{
+  "person_id": "shelomith-daughter-of-dibri",
+  "name": "Shelomith daughter of Dibri",
+  "registry": "art-direction/character-registry/leviticus-v1.json",
+  "registry_blob": "402c0eed522ce58ffee1bb8ca3cdf4aed41543d2",
+  "profile_pointer": "/people/shelomith-daughter-of-dibri/profile",
+  "reference": "Leviticus 24:11",
+  "prompt": "Shelomith daughter of Dibri. Identity in Leviticus 24:11: Mother of the unnamed son brought to Moses; daughter of Dibri, of the tribe of Dan. Physical details below are proposed artistic choices unless the passage states them. face: Wide cheeks narrowing to a short chin; level brows and a long nose. eyes: deep brown. complexion: warm brown. hair: dark hair coiled at the nape. apparent stage and build: Middle-aged adult with broad shoulders. clothing: Linen tunic and woven russet wrap. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+  "scope": "20261215-leviticus-numbers-first-15",
+  "dispatch_id": "20261215-leviticus-numbers-first-15-shelomith-daughter-of-dibri-v1",
+  "prompt_sha256": "845f575cac2e9fa5a77d49c63117ff1358dabc970e72524ea824e3ea6322df82",
+  "charged_at": "2026-12-16T06:01:28.357778+00:00"
+}

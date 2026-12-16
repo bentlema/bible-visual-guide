@@ -1,0 +1,13 @@
+{
+  "person_id": "dibri",
+  "name": "Dibri",
+  "registry": "art-direction/character-registry/leviticus-v1.json",
+  "registry_blob": "402c0eed522ce58ffee1bb8ca3cdf4aed41543d2",
+  "profile_pointer": "/people/dibri/profile",
+  "reference": "Leviticus 24:11",
+  "prompt": "Dibri. Identity in Leviticus 24:11: Parent of Shelomith and maternal grandfather of her son. Named in the account of his grandson; no action is attributed to him. Physical details below are proposed artistic choices unless the passage states them. face: Broad cheekbones and rounded chin, heavy brow ridge above narrow eyes. eyes: hazel brown. complexion: warm umber. hair: silver-grey waves at the temples. apparent stage and build: Older adult with a lean neck. clothing: Sand-coloured wool mantle. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+  "scope": "20261215-leviticus-numbers-first-15",
+  "dispatch_id": "20261215-leviticus-numbers-first-15-dibri-v1",
+  "prompt_sha256": "bd7cfae389a9a57bac34794ecec5a65075333346016d4c971a203ec96f2df6bf",
+  "charged_at": "2026-12-16T06:01:28.544921+00:00"
+}
