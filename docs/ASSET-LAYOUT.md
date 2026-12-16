@@ -70,3 +70,7 @@ Mark confirmed that artwork and rendered asset files must not be committed to Gi
 
 Mark explicitly chose the effective point: **at S3 cutover, after direct upload is verified**, so the already authorized Git-based production may continue temporarily with unchanged image allocation while the new storage route is proven. Do not publish further asset binaries to Git after cutover; enforce with CI/worker admission checks, not just prompts. If a post-cutover off-Git transfer fails, preserve exact original bytes and reconcile/retry transfer or hold the work; never regenerate to compensate or fall back to committing media. Preserve existing Git originals and history until migration, exact-byte restore, and offline gallery checks are complete; no history rewrite, deletion, new budget or worker privilege change authorized. GitHub Actions may trigger work or verify/publish metadata, and may transfer bytes obtained from a supported non-Git staging path, but committing new assets first is disqualified as a permanent architecture.
 
+
+## Initial bulk migration checkpoint — December 16, 2026
+
+Mark reported 1,056 versioned objects verified byte-for-byte for all 1,067 pinned source paths. Counts match the catalog, including 11 duplicate-path aliases. Full receipt reconciliation and actual placement audit are pending; existing originals remain in Git and the hard no-new-assets-in-Git rule has not yet taken effect. See [audit](ASSET-LAYOUT-AUDIT.md#initial-migration-completion-reported--december-16-2026).

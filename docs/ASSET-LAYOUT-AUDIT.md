@@ -38,3 +38,7 @@ No book, chapter or passage source file maps to people/ in the pinned catalog. T
 5. Re-run audit and restore checks before storage/gallery cutover. Keep this work independent from the currently authorized portrait production and hosted-worker transport test.
 
 Current status: **catalog check passed; actual bucket/receipt reconciliation and visual classification audit pending.** Mark subsequently confirmed the suspect lines were likely portrait comparison sheets; no specific misplaced book object was identified. No S3 queries, writes, moves or deletions were made by this audit.
+
+## Initial migration completion reported — December 16, 2026
+
+Mark's Mac bulk run returned `PASS: 1056 versioned objects verified byte-for-byte for 1067 paths`, matching the pinned catalog exactly. This is owner-provided completion evidence; actual receipt-to-catalog reconciliation, current bucket listing/placement review, ambiguous asset visual audit and later-image reconciliation are still required. Retain the private final inventory.json and verified.jsonl, including exact version IDs. No cutover or asset retirement follows solely from this pass.
