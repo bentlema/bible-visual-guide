@@ -1,6 +1,6 @@
 # Current handoff — Visual Bible Guide
 
-## December 15, 2026 · 9:03 p.m. Boise
+## December 15, 2026 · 9:56 p.m. Boise
 
 **All 387 Genesis and Exodus people have an approved likeness.** Mark’s 7:37 p.m. decision covered the final 59 originals across nine packets. The [decision commit](https://github.com/bentlema/bible-visual-guide/commit/78cf6b0296eaaed30fbfe37348921a1655a2bad9) binds each version to its original, receipt, comparison index and owner evidence. All 59 matched the pinned packets and saved ledger slots at intake `c97603d34bda48869aaee1c258260f7cc47cb2a8`. The 59 are distinct from the 328 already approved. Zero Genesis/Exodus owner reviews remain open.
 
@@ -28,9 +28,11 @@ December 15, 2026 · 8:30 p.m. Boise · [Source checkpoint](https://github.com/b
 
 ## Portrait operations
 
-000003 is active hourly. The current occurrence `88d93267-aaf8-8327-b716-9628dabb79b4` was in progress at intake. The preceding completed result `9317dbb2-d678-8330-ba2b-5355d5f3cded` matched the [written registry commit](https://github.com/bentlema/bible-visual-guide/commit/5b033e75181dee3dc558f85af88e3deb353b5151), [CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49706601105) and all 59 pinned decisions. Rechecked all nine packets and ledger slots, original, receipt, key and sheet bytes at intake `9cdf99373e9df6cf881155286d8c74c16e12fc88`. This occurrence used zero image workers, with zero dispatched, saved or interrupted calls. Numerical provider capacity remains unknown. A/B remain held, C and Watchdog paused, and narrative release held.
+000003 remains active hourly. Occurrence `ef0e5495-1efc-8332-88d0-9f0528c5caa9` was in progress at intake. The preceding completed occurrence and its result both identified `88d93267-aaf8-8327-b716-9628dabb79b4`. Its [published inventory](https://github.com/bentlema/bible-visual-guide/commit/1044a85e4bdd960baa4da6d8edb788db72641385) matched live main and [passed push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49715063997).
 
-At 9:01 p.m. Boise, `python3 scripts/portrait_throughput.py` verified 0 originals in one hour, 34 in six hours, 149 since Boise midnight and 176 in 24 hours. The 175 distinct people in 24 hours were 75 above 100 and 125 below 300.
+On that checkout the first-candidate selector returned an empty list. All nine final packet indices matched their pinned revisions. All 59 decisions matched saved ledger slots and verified original and receipt bytes. The individual keys and sheets also matched. The identity validator passed all 21 claims, and all eight identity and inventory tests passed. No new-book image allocation was present. Worker width, dispatches, saves and interruptions were all zero. Numerical provider capacity remains unknown. A/B remain held, C and Watchdog paused, and narrative release held.
+
+At 9:56 p.m. Boise, `python3 scripts/portrait_throughput.py` verified 0 originals in one hour, 25 in six hours, 149 since Boise midnight and 167 in 24 hours. The 166 distinct people in 24 hours were 66 above 100 and 134 below 300.
 
 ## Continuity and validation
 
