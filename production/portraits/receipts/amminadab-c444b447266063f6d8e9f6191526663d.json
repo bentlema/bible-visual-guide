@@ -1,0 +1,49 @@
+{
+  "person_id": "amminadab",
+  "id": "bd56e825bc9a975f3656cc1c866fa682",
+  "attempt": "c444b447266063f6d8e9f6191526663d",
+  "dispatch": "028661818566ca7e6983a1257eaccc26",
+  "worker": "foreground",
+  "session": "112bb8a8-5639-43f7-a66e-3b97694d1ecb",
+  "state": "saved",
+  "authorized_at": "2026-12-16T00:05:33+00:00",
+  "assigned_from": "50e0aea12c29240d32fcfc51d9361932e90b7f9b",
+  "execution_kind": "independent-portrait-batch",
+  "admission": {
+    "path": "production/portraits/incidents/batches/portrait-20261215-2354-three/admission.json",
+    "sha256": "be43357835261320eac98697be89cde121eb5e0f8fe647bd4116dc4e4cef9786",
+    "bytes": 444
+  },
+  "prompt": {
+    "path": "production/portraits/prompts/amminadab-v1.txt",
+    "bytes": 1218,
+    "sha256": "0d483180df78fabb8dc8f0596ff667975dfc86e264d147b1cc8af15dcd9411f3"
+  },
+  "profile": {
+    "path": "art-direction/character-registry/exodus-v1.json",
+    "bytes": 82911,
+    "sha256": "76b3662adc2af2186a7fd9ee2f27f5481e81f7bd4c95c620c7a860ca20f1ab4c"
+  },
+  "profile_record_sha256": "81b7a142f483963cc6ce7c74638b6ae5c3e0dd5e5e43781eac73f627593e5af8",
+  "dispatch_head": "cd2be359a8691e0cbfda85d690766e78c7faa991",
+  "saved_at": "2026-12-16T00:07:34+00:00",
+  "original": {
+    "path": "production/portraits/originals/amminadab.png",
+    "sha256": "590c32fd5799bab17d6ec3ac380fb3ab5d1274fe0ec1ba543354557afab64b9f",
+    "bytes": 3693011
+  },
+  "image": {
+    "mime_type": "image/png",
+    "width": 1086,
+    "height": 1449
+  },
+  "owner_review": "pending",
+  "parameters": {
+    "prompt": "Amminadab. Identity in Exodus 6:23: Father of Elisheba; Naashon identified as her brother. Physical details below are proposed artistic choices unless the passage states them. Face: Rounded cranium, wide-set clear eyes like Elisheba, long philtrum and a heavy chin. Eyes: dark chestnut. Complexion: deep olive-brown with warm highlights. Hair: strongly curled dark hair with an even hairline with silver at the temples. Apparent stage and build: Mature adult father for the proposed reference. Clothing: Dusty ochre wool and unbleached linen. Facial hair: short full beard following the jawline, silver-grey through the chin. Paint one unlettered, vertical three-quarter head-and-shoulders reference portrait. Let the structure of the face, hairline and eye spacing carry the identity. Use traditional transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments, luminous daylight and clear separation between lit and shaded planes. Keep skin tones natural, eyes and hands anatomically plausible, and the background quiet. Show only this person in the stated reference stage, wearing period-appropriate woven clothing. No narrative action, lettering, modern accessories, borders or halo.",
+    "transparent_background": false
+  },
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/cd2be359a8691e0cbfda85d690766e78c7faa991#dispatch-028661818566ca7e6983a1257eaccc26",
+  "provider_usage": "unavailable",
+  "submitted_at": "2026-12-16T00:06:23+00:00",
+  "returned_at": "2026-12-16T00:06:39Z"
+}
