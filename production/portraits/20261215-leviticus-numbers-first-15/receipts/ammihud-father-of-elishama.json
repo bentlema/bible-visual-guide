@@ -1,0 +1,14 @@
+{
+  "person_id": "ammihud-father-of-elishama",
+  "profile_version": 1,
+  "dispatch_id": "20261215-leviticus-numbers-first-15-ammihud-father-of-elishama-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/d717d45c1ee137e8856a0fb258fb482d4463490d",
+  "charge_sha256": "2370b7f5349882455333b6315ad1b875e5a896d68c9010daa917adbd295989cf",
+  "original": {
+    "path": "production/portraits/20261215-leviticus-numbers-first-15/originals/ammihud-father-of-elishama.png",
+    "bytes": 3817998,
+    "sha256": "b064ac31ee55beba791f695bf8b0d61114f6b740c04db5d7ac7d7829de15dc8d"
+  },
+  "saved_at": "2026-12-16T08:12:56.807173+00:00",
+  "owner_review": "pending"
+}
