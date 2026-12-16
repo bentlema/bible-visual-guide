@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## December 15, 2026 23:10 Boise · Asset inventory
+
+[Source checkpoint](https://github.com/bentlema/bible-visual-guide/commit/08b4c35ad71dc54b89bc6a00974577fce99b7eab). [Classification report](ASSET-LAYOUT.md) and [catalog](asset-layout.json) route every path in the 351d644 snapshot. 1,067 paths, 1,056 unique objects, 11 review-key aliases and six unidentified early studies retained separately. No uploads or new approvals. Next verify the pinned inventory and Isaac on the Mac before bulk copy. Continue publishing in Git. No scheduling, admissions or portrait budget changes in this update.
+
 ## December 15, 2026 23:02 Boise · Storage decision
 
 [Source checkpoint](https://github.com/bentlema/bible-visual-guide/commit/3afe333c0581a51a2fe9357882adaae82c2809ee). Mark adopted the [16-category asset layout](ASSET-LAYOUT.md). The [catalog](asset-layout.json) pins 12 initial portrait routes. The [updated migration check](https://github.com/bentlema/terraform/commit/e6675b6203b99f6d88ef6d75176e1b7c88dbc3a9) uses people/individuals/isaac/adult/v001/original.png. Next verify the inventory, then a versioned single-object round trip. No live writes or changes to worker scheduling, portrait authorization or Git publication in this decision.

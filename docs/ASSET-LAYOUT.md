@@ -38,8 +38,24 @@ Use KJV canonical numbering 01–66. Pad chapter, verse, scene and creative vers
 
 ## Migration and publication
 
-The catalog is a routing decision, not evidence of upload or owner approval. For each Git image path, record the exact SHA-256 and destination key. Initial mappings cover first portraits with explicit stage IDs, including Isaac's owner-supplied original. Add remaining mappings after checking identity, stage, revision and source bytes. Unmapped images stay in inventory for review. Never invent a version from a filename or automatically promote a candidate. Keep earlier versions and owner decisions intact.
+The catalog is a routing decision, not evidence of upload or owner approval. For each Git image path, record the exact SHA-256 and destination key. The [snapshot](https://github.com/bentlema/bible-visual-guide/commit/351d64478f35c287cb4ab43b6a97183c6f032aef) covers 1,067 Git paths and 1,056 distinct SHA-256 hashes totaling 2,468,958,822 unique bytes. This is a tracked-image snapshot. It excludes historical-only files, off-repository assets and later work.
 
-Use [the migration check](https://github.com/bentlema/terraform/pull/4) against a fetched origin/main. Only the explicit single-copy test can write Isaac. Use conditional creation, download the exact S3 version, verify bytes, then preserve bucket, key, version ID, source commit, digest, size, type, dimensions and applicable attempt ID in a Git receipt. Never overwrite a mismatched object. Retain SHA-256 for integrity and duplicate detection. Reconcile equal content before bulk transfer.
+| Destination | Paths | Objects |
+| --- | ---: | ---: |
+| Individual portraits | 397 | 397 |
+| Family lineups | 2 | 2 |
+| Comparison keys | 448 | 437 |
+| Book covers | 66 | 66 |
+| Chapter overviews | 129 | 129 |
+| Passage art and viewing copies | 17 | 17 |
+| Reference material | 8 | 8 |
+| Total | 1,067 | 1,056 |
 
-Git remains authoritative for profiles, prompts, Scripture references, approval history, manifests, queue and receipts. Keep Git originals until the full inventory, restore, gallery and actual scheduled-worker round trips pass. No migration, history rewrite or worker permission change follows from this decision alone.
+- 374 original files matched portrait ledger paths and digests. Isaac matched the owner-supplied SHA-256. Map descriptive stages to stable editorial slugs such as adult, child, blessing and later-life. Preserve the source text and avoid assigning numerical ages without evidence. The 12 initial destinations remain unchanged.
+- Preserve Matred and Simeon v001 and v002 separately, including the hold and superseded history. Preserve the Noah household first and richer-color sets separately. v001 denotes the first archived file for the specific route, not automatic likeness acceptance.
+- Eleven byte-identical repeated comparison keys share their lexicographically first Git path's destination. The other paths carry alias_of. Keep the original packet memberships. A mixed Genesis and Exodus packet retains a combined book label.
+- Keep the six [unidentified early portraits](../art-direction/reference-recovery/README.md) by original number under reference-material/early-family/unidentified. Do not use them as named likenesses. Preserve two illustrative references separately. Owner identification is needed only to promote the six to named portraits.
+- Keep chapter overviews distinct from verse-specific scenes. Retain five candidate-source files and twelve passage originals. A viewing JPEG is a display copy even when its original is unavailable. Keep all review decisions and provenance in Git.
+- The [migration tool](https://github.com/bentlema/terraform/commit/4872505d15bd2b9032139528215e2a5609195fb2) reads the catalog from fetched origin/main and uses inventory_commit with `--snapshot`. Verify the inventory and Isaac before the separate bulk operation. Conditional writes and exact S3 version downloads verify every unique object. Retain private verification logs and reconcile receipts before cutover. New images need separate reconciliation.
+
+Git remains authoritative for profiles, prompts, Scripture references, approval history, manifests, queue and receipts. Keep Git originals until full inventory, recovery, gallery and scheduled worker checks pass. No Git deletion or workflow switch is authorized by this catalog.
