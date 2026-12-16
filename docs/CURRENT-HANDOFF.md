@@ -1,12 +1,12 @@
 # Current handoff — Visual Bible Guide
 
-## December 16, 2026 · 2:59 a.m. Boise reconciliation
+## December 16, 2026 · 3:57 a.m. Boise reconciliation
 
-On [main 55752a4](https://github.com/bentlema/bible-visual-guide/commit/55752a4438f8122b4842a1a8bc60210192de1df8), occurrence `40eeec2b-9b10-832f-b949-4a344782bb11` matched the preceding completed result `ffd3bad3-00ec-8322-ba22-7d71857e5e59` to both published five-person decisions and [passing validation](https://github.com/bentlema/bible-visual-guide/actions/runs/49758866201). All 15 authorized IDs verified as saved. Both approved packet index blobs and all three packets’ original, receipt and comparison fingerprints verified. The ten v1 approvals bring coverage to 397 distinct people. [Zuar through Ammihud](../production/portraits/keys/20261216-numbers-zuar-ammihud/README.md) are the five pending likenesses. The roster reviewer confirmed all 97 chapters and 21 identity claims are covered.
+Occurrence `ecf325b4-50c4-8326-a464-12b6d7c2d4b6` matched the preceding completed result `40eeec2b-9b10-832f-b949-4a344782bb11` to [its published handoff](https://github.com/bentlema/bible-visual-guide/blob/9b7b79aa32ffc3928fcf3a2f991efecf9114ed41/docs/CURRENT-HANDOFF.md). At that same main revision all 15 authorized first portraits verified against their charges and original bytes. All three packet comparisons, individual keys and receipts matched their fingerprints. Both five-person approval records matched the pinned packet blobs and v1 members. Approved coverage is 397 distinct people. [Zuar, Eliab, Helon, Elishama and Ammihud](../production/portraits/keys/20261216-numbers-zuar-ammihud/README.md) await likeness decisions.
 
-One roster reviewer, zero painters, zero dispatches, zero new saves or interruptions. No new recovery case. The current finite allocation is spent. Resume rendering on a new finite authorization and record any intervening decisions. Provider numerical capacity is unknown. The hourly Coordinator is active.
+One roster reviewer confirmed all 97 chapters are covered. The validator passed all 21 identity claims. Zero painters, dispatches, new saves, interruptions or new recovery cases. The allocation is spent. Continue reconciling owner decisions and resume rendering when a new finite authorization is available. The hourly Coordinator is active. Numerical provider capacity is unknown.
 
-At 2:59 a.m., `python3 scripts/portrait_throughput.py` verified 0 originals in one hour, 15 in six hours, 10 since Boise midnight and 146 across 146 people in 24 hours, 46 above 100/day and 154 below 300/day.
+At 3:57 a.m. Boise, `python3 scripts/portrait_throughput.py` verified 0 originals in one hour, 15 in six hours, 10 since Boise midnight and 137 across 137 people in 24 hours, 37 above 100/day and 163 below 300/day.
 
 ## December 16, 2026 · Ten owner approvals recorded
 
