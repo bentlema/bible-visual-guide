@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 15, 2026 · 10:45 p.m. Boise · Next portrait authorization
+
+[Source checkpoint](https://github.com/bentlema/bible-visual-guide/commit/5ed270a78bb3e71bc6ae679d7679f29072111bbf). Mark explicitly authorized “Start with five Leviticus and ten Numbers portraits, one initial render each” in the Terraform discussion. [Exact 15 stable IDs](portrait-authorizations/20261215-leviticus-numbers-first-15.json) selected in registry order excluding returning people. This supersedes the previous no-allocation status only for those IDs. No substitutions, automatic retries, rerenders, narrative calls or implied likeness approvals. Preserve prior ledgers.
+
+Coordinator 000003 is enabled. The last checked run ef0e5495-1efc-8332-88d0-9f0528c5caa9 completed. Next scheduled check 11:18 p.m. Boise. Prepare the finite new-book manifest and ledger support as needed, run the established independent review and charge/save process, and publish three batches of five with individual portraits and labeled comparison keys. Reconcile existing assignments before each charge. No calls made by this authorization. Continue via Git without waiting for S3.
+
+[Terraform PR #4](https://github.com/bentlema/terraform/pull/4) prepares a private Oregon asset bucket. AWS deployment and migration remain pending. Keep Git originals, review history and source files intact. Prove a byte-identical round trip and scheduled worker access separately before switching storage. No AWS changes by image workers.
+
 ## December 15, 2026 · 9:56 p.m. Boise
 
 **All 387 Genesis and Exodus people have an approved likeness.** Mark’s 7:37 p.m. decision covered the final 59 originals across nine packets. The [decision commit](https://github.com/bentlema/bible-visual-guide/commit/78cf6b0296eaaed30fbfe37348921a1655a2bad9) binds each version to its original, receipt, comparison index and owner evidence. All 59 matched the pinned packets and saved ledger slots at intake `c97603d34bda48869aaee1c258260f7cc47cb2a8`. The 59 are distinct from the 328 already approved. Zero Genesis/Exodus owner reviews remain open.
@@ -20,7 +28,7 @@ The 128 written profiles are available for review and finite admission. Each boo
 
 The [21 identity assessments](../art-direction/character-registry/identity-claims-v1.json) include ten unresolved comparisons between Numbers 26 and Genesis 46. Sarah in Numbers 26:46 links to Serah daughter of Asher. Oshea, Jehoshua and Hoshea point to Joshua with book-specific wording. The registry distinguishes the two Hurs and leaves Moses’ Ethiopian wife unnamed. The Deir ‘Alla assessment records strong evidence of a shared Balaam literary tradition. Josephus’s Tharbis episode leaves identification with the woman in Numbers 12:1 unresolved. The [registry guide](../art-direction/character-registry/README.md) and [cross-project link design](PASSAGE-IDENTITY-LINKS.md) document witness IDs, scope, passage cutoffs and explicit external-source selection.
 
-**Next eligible work.** Reconcile incoming owner decisions and any newly authorized finite admissions on subsequent runs. The requested written inventory is complete. The Genesis/Exodus selector returned no eligible first candidates. The 128 written profiles have no new-book image-call allocation. Keep current Git storage while Mark handles S3.
+**Next eligible work.** Reconcile incoming owner decisions and any newly authorized finite admissions on subsequent runs. The requested written inventory is complete. The Genesis/Exodus selector returned no eligible first candidates. At that checkpoint the 128 profiles had no allocation. See the newer 15-person decision above. Keep current Git storage while Mark handles S3.
 
 ## Terraform repository decision
 

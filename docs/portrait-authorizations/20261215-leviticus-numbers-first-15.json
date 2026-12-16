@@ -1,0 +1,38 @@
+{
+  "id": "20261215-leviticus-numbers-first-15",
+  "source_commit": "5ed270a78bb3e71bc6ae679d7679f29072111bbf",
+  "owner_direction": "Start with five Leviticus and ten Numbers portraits, one initial render each",
+  "max_calls": 15,
+  "per_person": 1,
+  "kind": "owner scope only, not a dispatch receipt",
+  "selection": "First new profiles in pinned registry order, skipping returning identities.",
+  "batch": [
+    {
+      "book": "leviticus",
+      "registry": "art-direction/character-registry/leviticus-v1.json",
+      "ids": [
+        "shelomith-daughter-of-dibri",
+        "dibri",
+        "son-of-shelomith",
+        "egyptian-father-of-shelomiths-son",
+        "israelite-who-strove-with-shelomiths-son"
+      ]
+    },
+    {
+      "book": "numbers",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "ids": [
+        "elizur-son-of-shedeur",
+        "shedeur-father-of-elizur",
+        "shelumiel-son-of-zurishaddai",
+        "zurishaddai-father-of-shelumiel",
+        "nethaneel-son-of-zuar",
+        "zuar-father-of-nethaneel",
+        "eliab-son-of-helon",
+        "helon-father-of-eliab",
+        "elishama-son-of-ammihud",
+        "ammihud-father-of-elishama"
+      ]
+    }
+  ]
+}
