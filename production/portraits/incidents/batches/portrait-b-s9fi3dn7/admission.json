@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/portrait-b-s9fi3dn7/source.json",
+    "sha256": "e7553a858ebc8bc74ada7f69a8c28f29fe94ccdd2ebf052f219c432ed3bcc025",
+    "bytes": 4307
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/portrait-b-s9fi3dn7/review.json",
+    "sha256": "8f573bb805f02edf640062c334c79a2a1f3a02cb1077a6f02a3de73213418dce",
+    "bytes": 651
+  }
+}

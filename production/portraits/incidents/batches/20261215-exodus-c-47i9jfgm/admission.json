@@ -1,0 +1,12 @@
+{
+  "source_record": {
+    "path": "production/portraits/incidents/batches/20261215-exodus-c-47i9jfgm/source.json",
+    "sha256": "d1301f9cdd8c453e9ab8cce8d2a4f8bc97aa0e06016db65aebada1f80f27220b",
+    "bytes": 4285
+  },
+  "review_record": {
+    "path": "production/portraits/incidents/batches/20261215-exodus-c-47i9jfgm/review.json",
+    "sha256": "e200b5174cfc273a2c73a7bc12452a2e30fb8ba6d53294b1b9d8d59ef62b746e",
+    "bytes": 665
+  }
+}
