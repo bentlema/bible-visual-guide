@@ -1,0 +1,27 @@
+{
+  "scope": "20261217-numbers-eliasaph-abihail",
+  "reviewer": "/root/roster",
+  "decision": "approved",
+  "reviewed_at": "2026-12-17T21:56:54+00:00",
+  "expires_at": "2026-12-17T22:56:54+00:00",
+  "occurrence": "f01aa657-7858-832f-8291-caab09fd9634",
+  "source_checkpoint": "b70d9710bcb90d7e33d6afb21362bbfbd3065b83",
+  "original_review_sha256": "691b5202ffcbc3ac1cd096a34c29b47fa51e5ff81dbe4c6a968269e64cc5943a",
+  "workers": [
+    {
+      "execution": "/root/zuriel",
+      "session": "94d3fc82-cd77-4b97-8cb8-b939f38bae35",
+      "person_id": "zuriel-son-of-abihail",
+      "claimant_sha256": "d3f70c8d9d8f327c577093068275398402213c3ae7cc40b97bcb1a5cc94edfa0",
+      "staging_path_sha256": "f0a99d286a3285f388b9c3614c97aba88d3cfddedf55295c9b835e570e6b77d7"
+    },
+    {
+      "execution": "/root/abihail",
+      "session": "abihail-5qGKqVh3",
+      "person_id": "abihail-father-of-zuriel",
+      "claimant_sha256": "28081da06d1677dd92c0a63bac48abfd3c5badbd69b45dbbadbef00f8efc1b6e",
+      "staging_path_sha256": "c9f58695dc6e88996521a7b15a2c840ca287b0e5584860b7e47bbc5c6197c0df"
+    }
+  ],
+  "scope_of_review": "Each painter independently confirmed their fresh session, exclusive slot, both fingerprints, private staging and live hold before dispatch. Both reported zero image calls. The native tool is available and numerical capacity is unknown. All six prior receipts matched their original and charge hashes, sizes and dispatch IDs. Push CI 50159480566 passed at the source checkpoint. The authorization, inputs, adapters, roster order and eligible remainder were independently verified. These two initial calls complete the existing eight-person packet."
+}

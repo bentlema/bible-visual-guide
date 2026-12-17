@@ -1,0 +1,304 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-17T14:08:16-07:00",
+    "channel": "Private Dot conversation",
+    "message_id": "Sentinel_15805bea5a888191911d053d58de1fb4",
+    "packet_message_id": "Sentinel_ab6420d7611c8191be306c89557cc1e9",
+    "quote": "Approve Gamaliel through Ocran",
+    "review_index_blob": "f1d11b57192e95dd8fc8328dfc345d5ef825ac72"
+  },
+  "scope": "Eight displayed v1 likenesses in this packet.",
+  "source_commit": "15ca722d22840cb98bb8afaa38bc733f67b3b691",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261217-numbers-gamaliel-ocran/receipt.json",
+    "bytes": 9455,
+    "sha256": "c3cf9198328770a4db6d969e510fca2264883c08d6d8ffc9b62672bb5c12651e"
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261217-numbers-gamaliel-ocran/comparison.jpg",
+    "bytes": 8476068,
+    "sha256": "d6bb5cf59aff827dfa2132fa4386a587b6dc113298509fa254dfa03ba73d300c"
+  },
+  "reviewed_preview": {
+    "path": "production/portraits/keys/20261217-numbers-gamaliel-ocran/preview.png",
+    "bytes": 1628635,
+    "sha256": "ed0732797b32cfd2166d6ce6ea5b01f3a58d0fc3b6e3c6e82f7f784c7230590a"
+  },
+  "review_commit": "69330049975c87256c8d66764d49d38e2bc7f6a9",
+  "verified_against": "b70d9710bcb90d7e33d6afb21362bbfbd3065b83",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "gamaliel-son-of-pedahzur",
+      "name": "Gamaliel",
+      "reference": "Numbers 1:10",
+      "original": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/originals/gamaliel-son-of-pedahzur.png",
+        "bytes": 3570709,
+        "sha256": "0c607f266ef7c20b788ed9258d627d797120cdc924e21b33cd5f50e080fa8c71"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/receipts/gamaliel-son-of-pedahzur.json",
+        "bytes": 661,
+        "sha256": "38d206b1aa519922eda780af66e503ff5b7afdea892163c45ba0511a6287d72c"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/charges/gamaliel-son-of-pedahzur.json",
+        "bytes": 1573,
+        "sha256": "b86478639620704d4c068c466a0596f238fceb139006d166a56963129a70de27"
+      },
+      "dispatch": "20261217-numbers-gamaliel-ocran-gamaliel-son-of-pedahzur-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/gamaliel-son-of-pedahzur/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261217-numbers-gamaliel-ocran/gamaliel-son-of-pedahzur-key.png",
+        "bytes": 3255881,
+        "sha256": "012a6888fc9bfeeb43f3e8b0c3fa366175c889e1f245c1125dbbc6a6a02a15d8"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "pedahzur-father-of-gamaliel",
+      "name": "Pedahzur",
+      "reference": "Numbers 1:10",
+      "original": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/originals/pedahzur-father-of-gamaliel.png",
+        "bytes": 3584988,
+        "sha256": "56af556c730c556f9745d0300d8674bef796357229a6f1856244e1a148a81cbe"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/receipts/pedahzur-father-of-gamaliel.json",
+        "bytes": 670,
+        "sha256": "ec3503b2e6a2f01a6f5ec57899691c65137e41849c81de17c94f0406b9c7dcee"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/charges/pedahzur-father-of-gamaliel.json",
+        "bytes": 1583,
+        "sha256": "c9415b439acf8fecd0361b2712ab8445479275b4d33a5fa52417eec00d5243cf"
+      },
+      "dispatch": "20261217-numbers-gamaliel-ocran-pedahzur-father-of-gamaliel-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/pedahzur-father-of-gamaliel/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261217-numbers-gamaliel-ocran/pedahzur-father-of-gamaliel-key.png",
+        "bytes": 3278831,
+        "sha256": "6172878be0c21cd46f3325b10c615a90116f2fa15221db46fecc94611e3743d1"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "abidan-son-of-gideoni",
+      "name": "Abidan",
+      "reference": "Numbers 1:11",
+      "original": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/originals/abidan-son-of-gideoni.png",
+        "bytes": 3579657,
+        "sha256": "e94e9e90939e16784e26b49aca7661ff76b37bce613d887386dd7b0998e05c05"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/receipts/abidan-son-of-gideoni.json",
+        "bytes": 652,
+        "sha256": "48fef1dab07d117f40036dfd1f565f8d8804511b8e2297f52eaa81ab242b433a"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/charges/abidan-son-of-gideoni.json",
+        "bytes": 1540,
+        "sha256": "63d5a39455f2123da9ce689b3c895eef8fa06f90b0d18cec23aaaed7a76db681"
+      },
+      "dispatch": "20261217-numbers-gamaliel-ocran-abidan-son-of-gideoni-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/abidan-son-of-gideoni/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261217-numbers-gamaliel-ocran/abidan-son-of-gideoni-key.png",
+        "bytes": 3215727,
+        "sha256": "23e31f23c77654962117bdda9719422e3cad6901c9bf81d5ee2ff67e47239069"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "gideoni-father-of-abidan",
+      "name": "Gideoni",
+      "reference": "Numbers 1:11",
+      "original": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/originals/gideoni-father-of-abidan.png",
+        "bytes": 3628980,
+        "sha256": "7d4ad588e8ccc73a836274ed80c7b681ec1524245c37e220bbcbd093c0a66210"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/receipts/gideoni-father-of-abidan.json",
+        "bytes": 661,
+        "sha256": "81ffca035282c0bb091bc01df18154c869a54a1b7266fd6a450e7ef18c1bb76c"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/charges/gideoni-father-of-abidan.json",
+        "bytes": 1551,
+        "sha256": "6922bfa203d7f579053803a11c4b68c243fa501f34a513c25fe42136bd3e5a55"
+      },
+      "dispatch": "20261217-numbers-gamaliel-ocran-gideoni-father-of-abidan-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/gideoni-father-of-abidan/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261217-numbers-gamaliel-ocran/gideoni-father-of-abidan-key.png",
+        "bytes": 3285967,
+        "sha256": "6653441589d11bc88081d51bfd8a137e37bf32613a1c535c36d7cdebdf88d216"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ahiezer-son-of-ammishaddai",
+      "name": "Ahiezer",
+      "reference": "Numbers 1:12",
+      "original": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/originals/ahiezer-son-of-ammishaddai.png",
+        "bytes": 3445169,
+        "sha256": "c7d5d3d0d9279e6ae1054b105888724fb8c1ef41eb8c940a4c6837574fbfb8ed"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/receipts/ahiezer-son-of-ammishaddai.json",
+        "bytes": 667,
+        "sha256": "7d9aa5b1415eade0391f3e518f9fdc49b0e89fca2be3acf8ef30c2705c1080c6"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/charges/ahiezer-son-of-ammishaddai.json",
+        "bytes": 1566,
+        "sha256": "32661aaa33b2276c5c5cb27d229a519cb0bd8469f784a7092185dbaa0c99290a"
+      },
+      "dispatch": "20261217-numbers-gamaliel-ocran-ahiezer-son-of-ammishaddai-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/ahiezer-son-of-ammishaddai/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261217-numbers-gamaliel-ocran/ahiezer-son-of-ammishaddai-key.png",
+        "bytes": 3152705,
+        "sha256": "b04692cb1fec7ef11b7b2364ed9314a762ca85a8a7bcf185c5f4d810b2ee0e0b"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ammishaddai-father-of-ahiezer",
+      "name": "Ammishaddai",
+      "reference": "Numbers 1:12",
+      "original": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/originals/ammishaddai-father-of-ahiezer.png",
+        "bytes": 3579666,
+        "sha256": "950afd3b2bcf72c21187724a3d2242f2fae5a4e717a53918c5e0579bd2e65abe"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/receipts/ammishaddai-father-of-ahiezer.json",
+        "bytes": 676,
+        "sha256": "175762afe75f0a8804f52de554faff021418950bfb91bd21912b9d28aa630c21"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/charges/ammishaddai-father-of-ahiezer.json",
+        "bytes": 1587,
+        "sha256": "b42e8e80f6064120bdb300e81e7ef3865a616a2c90f484b56fa28b8b071b3503"
+      },
+      "dispatch": "20261217-numbers-gamaliel-ocran-ammishaddai-father-of-ahiezer-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/ammishaddai-father-of-ahiezer/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261217-numbers-gamaliel-ocran/ammishaddai-father-of-ahiezer-key.png",
+        "bytes": 3243202,
+        "sha256": "e031372d76e184980b8dabf6793dccbb522051caa6dedebb0e8261370db66300"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "pagiel-son-of-ocran",
+      "name": "Pagiel",
+      "reference": "Numbers 1:13",
+      "original": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/originals/pagiel-son-of-ocran.png",
+        "bytes": 3404293,
+        "sha256": "fb28b4382ae7ee3fcaaae17f7e8e94e7a6f3e2ee7c5128b45f1a06ad8a8a1b5f"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/receipts/pagiel-son-of-ocran.json",
+        "bytes": 646,
+        "sha256": "12e5c875fef34f4d997a3f7d0b721f4ab4c1dd2b29c1eca4271301dc8613b5d3"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/charges/pagiel-son-of-ocran.json",
+        "bytes": 1562,
+        "sha256": "063030686a6d02104a9234f2ec84a4eac3f90eba86ebea6b2299a195b4c37047"
+      },
+      "dispatch": "20261217-numbers-gamaliel-ocran-pagiel-son-of-ocran-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/pagiel-son-of-ocran/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261217-numbers-gamaliel-ocran/pagiel-son-of-ocran-key.png",
+        "bytes": 3057342,
+        "sha256": "44105ac331ca46e991bea3514be6b535f3731067764111e6d6d95a2c49b8e9f2"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ocran-father-of-pagiel",
+      "name": "Ocran",
+      "reference": "Numbers 1:13",
+      "original": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/originals/ocran-father-of-pagiel.png",
+        "bytes": 3763098,
+        "sha256": "85acc3fa0a6c4ea372c13d478cf28fe1174deb4328f10e6b515b1657ca232b3e"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/receipts/ocran-father-of-pagiel.json",
+        "bytes": 655,
+        "sha256": "90b3ac18b504888fe354c69906f2b31c2b81c52b3a2373721fb67bdd9a4f7b75"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-gamaliel-ocran/charges/ocran-father-of-pagiel.json",
+        "bytes": 1588,
+        "sha256": "3a3e7acafff40ff9125d86a88842ed8869a4158ccb3ebf0bc24b44de155529c9"
+      },
+      "dispatch": "20261217-numbers-gamaliel-ocran-ocran-father-of-pagiel-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/ocran-father-of-pagiel/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261217-numbers-gamaliel-ocran/ocran-father-of-pagiel-key.png",
+        "bytes": 3381234,
+        "sha256": "e6877ccae866bc2eba4d81f9db60a045937583096693d239d40a8455ac6a9b53"
+      }
+    }
+  ]
+}
