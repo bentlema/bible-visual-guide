@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## December 17, 2026 · 12:16 PM Boise · Numbers packet, six of eight saved
+
+Mark authorized successive Numbers packets of eight at 11:47 a.m. Boise. The [finite authorization](../docs/portrait-authorizations/20261217-numbers-gamaliel-ocran.json) and [reviewed roster](../production/portraits/20261217-numbers-gamaliel-ocran/review.json) bind this packet to Gamaliel through Ocran. Six exact v1 originals await the complete eight-person review. Previously approved coverage is 402 distinct people. Matred v1 remains held and v2 approved.
+
+| Published charge | Verified original and receipt evidence |
+| --- | --- |
+| [Gamaliel, Pedahzur, Abidan](https://github.com/bentlema/bible-visual-guide/commit/9dd793f3ca414ff193c4a1ad83284458a197014c) | [Three-original save](https://github.com/bentlema/bible-visual-guide/commit/38c0476b67397b406a9b89d33dfced7d24195d7c) · [Passing check](https://github.com/bentlema/bible-visual-guide/actions/runs/50134473084) |
+| [Gideoni, Ahiezer, Ammishaddai](https://github.com/bentlema/bible-visual-guide/commit/427a235f85bc7d987f65d1e3b22facb4759a8267) | [Gideoni](../production/portraits/20261217-numbers-gamaliel-ocran/receipts/gideoni-father-of-abidan.json) · [Ahiezer](../production/portraits/20261217-numbers-gamaliel-ocran/receipts/ahiezer-son-of-ammishaddai.json) · [Ammishaddai](../production/portraits/20261217-numbers-gamaliel-ocran/receipts/ammishaddai-father-of-ahiezer.json) |
+
+Three directly addressed painters and one independent reviewer. Six native dispatches, six private checkpoints and six matching Git recovery blobs. Zero interruptions or isolated failures. Numerical provider capacity unknown. Each full push check took about four minutes. Carry the remaining two uncharged identities, **Pagiel son of Ocran and Ocran father of Pagiel**, into the next invocation to preserve time for exact saves and review keys.
+
+Resume the same finite packet. Verify live receipts and successful save CI, bind two fresh worker sessions to these remaining slots and review the new bindings. Run `python3 scripts/numbers_packet.py --scope 20261217-numbers-gamaliel-ocran status` before charging. After all eight verify, build the full-size keys and one comparison with `scripts/new_book_portrait_keys.py --scope 20261217-numbers-gamaliel-ocran --batch 20261217-numbers-gamaliel-ocran --source <save-SHA>` followed by the eight IDs in authorization order. Deliver that single pinned review. Then select the next eight live eligible Numbers IDs.
+
+Occurrence `521a0e6b-7cfc-8320-936e-42ded2219bc8` reconciled completed occurrence and result `485420de-99c8-8329-872f-29139090850f` to its [handoff](https://github.com/bentlema/bible-visual-guide/commit/8127408e9853316643b89f4bbd2b2c2895690233) and [passing CI](https://github.com/bentlema/bible-visual-guide/actions/runs/50120264916). At 12:16 PM Boise, `python3 scripts/portrait_throughput.py` verified 6 in one hour, 6 in six hours, 6 since Boise midnight and 6 in 24 hours. This is 94 below 100/day and 294 below 300/day. Hourly Coordinator active.
+
 ## December 17, 2026 · 10:57 a.m. Boise
 
 All 402 authorized people have approved likenesses. Pending owner reviews: zero. The live Genesis/Exodus selector returned an empty list on [intake main](https://github.com/bentlema/bible-visual-guide/commit/51b9dc9b96355d4979d12d8c052f98ffce1f8e93). All 15 Leviticus and Numbers originals matched their charges and receipts. All three packets’ individual keys, previews and comparisons passed SHA-256 verification. An independent reviewer matched the 15 distinct v1 approvals to the authorized roster and pinned packets, including the [Zuar–Ammihud decision](../production/portraits/keys/20261216-numbers-zuar-ammihud/owner-decisions.json). Matred v1 remains held and v2 approved. Written inventory covers 97 chapters and 128 new profiles. The registry test and validation of 21 identity claims passed. Further painting requires a new finite allocation.

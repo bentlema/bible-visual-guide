@@ -1,0 +1,14 @@
+{
+  "person_id": "ahiezer-son-of-ammishaddai",
+  "profile_version": 1,
+  "dispatch_id": "20261217-numbers-gamaliel-ocran-ahiezer-son-of-ammishaddai-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/427a235f85bc7d987f65d1e3b22facb4759a8267",
+  "charge_sha256": "32661aaa33b2276c5c5cb27d229a519cb0bd8469f784a7092185dbaa0c99290a",
+  "original": {
+    "path": "production/portraits/20261217-numbers-gamaliel-ocran/originals/ahiezer-son-of-ammishaddai.png",
+    "bytes": 3445169,
+    "sha256": "c7d5d3d0d9279e6ae1054b105888724fb8c1ef41eb8c940a4c6837574fbfb8ed"
+  },
+  "saved_at": "2026-12-17T19:16:27.204052+00:00",
+  "owner_review": "pending"
+}

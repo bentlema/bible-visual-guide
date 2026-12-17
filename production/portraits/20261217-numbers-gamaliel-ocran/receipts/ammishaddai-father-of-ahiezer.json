@@ -1,0 +1,14 @@
+{
+  "person_id": "ammishaddai-father-of-ahiezer",
+  "profile_version": 1,
+  "dispatch_id": "20261217-numbers-gamaliel-ocran-ammishaddai-father-of-ahiezer-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/427a235f85bc7d987f65d1e3b22facb4759a8267",
+  "charge_sha256": "b42e8e80f6064120bdb300e81e7ef3865a616a2c90f484b56fa28b8b071b3503",
+  "original": {
+    "path": "production/portraits/20261217-numbers-gamaliel-ocran/originals/ammishaddai-father-of-ahiezer.png",
+    "bytes": 3579666,
+    "sha256": "950afd3b2bcf72c21187724a3d2242f2fae5a4e717a53918c5e0579bd2e65abe"
+  },
+  "saved_at": "2026-12-17T19:16:14.109633+00:00",
+  "owner_review": "pending"
+}
