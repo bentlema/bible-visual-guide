@@ -1,0 +1,14 @@
+{
+  "person_id": "enan-father-of-ahira",
+  "profile_version": 1,
+  "dispatch_id": "20261217-numbers-eliasaph-abihail-enan-father-of-ahira-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7047575abf5b694393d8d085a19ede04bcb8640b",
+  "charge_sha256": "e190de204b1420987ae4e800d9995e8f9e37cd7dc50874391bbd26164a470f52",
+  "original": {
+    "path": "production/portraits/20261217-numbers-eliasaph-abihail/originals/enan-father-of-ahira.png",
+    "bytes": 3446035,
+    "sha256": "7f09952db1a12ec14a351bae53a4ed39e785493401c3bef1bf1e8c35be945247"
+  },
+  "saved_at": "2026-12-17T21:15:32.159292+00:00",
+  "owner_review": "pending"
+}

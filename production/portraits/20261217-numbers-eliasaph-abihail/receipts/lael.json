@@ -1,0 +1,14 @@
+{
+  "person_id": "lael",
+  "profile_version": 1,
+  "dispatch_id": "20261217-numbers-eliasaph-abihail-lael-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7047575abf5b694393d8d085a19ede04bcb8640b",
+  "charge_sha256": "8884c5073318bf717e195108a9cbd5eae078b98d5d3bcd79b806979c02a6c349",
+  "original": {
+    "path": "production/portraits/20261217-numbers-eliasaph-abihail/originals/lael.png",
+    "bytes": 3491855,
+    "sha256": "e82504295ee9e9edc1ea03d97c6e5c815f9cf26f69381177a6f0dfff2e03988e"
+  },
+  "saved_at": "2026-12-17T21:15:37.040622+00:00",
+  "owner_review": "pending"
+}

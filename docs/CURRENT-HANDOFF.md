@@ -1,5 +1,22 @@
 # Current handoff — Visual Bible Guide
 
+## December 17, 2026 · Six of eight Numbers portraits saved
+
+Three foreground painters dispatched six initial calls. All six returned originals were checkpointed privately, matched to Git recovery blobs, decoded and saved with matching charges and receipts. Zero interruptions, retries or isolated failures. Numerical provider capacity is unknown.
+
+| Published charge | Verified portraits |
+| --- | --- |
+| [First three](https://github.com/bentlema/bible-visual-guide/commit/84a59a559b0949e40f1f5cc7f5c586b058439dfa) | [Eliasaph son of Deuel, Deuel father of Eliasaph, Ahira son of Enan](https://github.com/bentlema/bible-visual-guide/commit/b87b2e9fb9f4bd7f72fc8bd9b5fba3dfc33dd943) · [Save CI](https://github.com/bentlema/bible-visual-guide/actions/runs/50157706130) |
+| [Second three](https://github.com/bentlema/bible-visual-guide/commit/7047575abf5b694393d8d085a19ede04bcb8640b) | [Enan father of Ahira](../production/portraits/20261217-numbers-eliasaph-abihail/receipts/enan-father-of-ahira.json) · [Eliasaph son of Lael](../production/portraits/20261217-numbers-eliasaph-abihail/receipts/eliasaph-son-of-lael.json) · [Lael](../production/portraits/20261217-numbers-eliasaph-abihail/receipts/lael.json) |
+
+The [admission](https://github.com/bentlema/bible-visual-guide/commit/b42376d57018551c08fbe9984b6f928ca02b8276) and both charges passed checks [50156104573](https://github.com/bentlema/bible-visual-guide/actions/runs/50156104573), [50156789800](https://github.com/bentlema/bible-visual-guide/actions/runs/50156789800) and [50158460027](https://github.com/bentlema/bible-visual-guide/actions/runs/50158460027). Independent visual review found six distinguishable portraits. Eliasaph son of Deuel has a broad jaw, short beard and rust headwrap. Eliasaph son of Lael has a narrow face, uncovered tight curls and a green mantle. Enan has silver curls and a moustache; Lael has longer grey waves and a lightly stubbled chin.
+
+The preceding Gamaliel–Ocran packet is the only complete packet awaiting Mark. Six further v1 likenesses await completion of their eight-person sheet. Historical audit confirmed 402 distinct approvals, including Simeon v2 and Matred v2. Matred v1 remains held. Current occurrence 43d673c5-d434-8324-b755-911336e5d136 reconciled preceding completed occurrence/result 13f80997-ae14-832d-8b05-e34b4dc2acd2 to [its published packet](https://github.com/bentlema/bible-visual-guide/commit/69330049975c87256c8d66764d49d38e2bc7f6a9), all 24 charge/receipt/original files and [successful packet CI](https://github.com/bentlema/bible-visual-guide/actions/runs/50147182805).
+
+At 2026-12-17T21:15:37.289853+00:00, python3 scripts/portrait_throughput.py on the full tree with these saves verified 6 in one hour, 14 in six hours, 14 since Boise midnight and 14 across 14 people in 24 hours. The daily count was 86 below 100 and 286 below 300.
+
+Resume this same finite packet with fresh bindings for **Zuriel son of Abihail and Abihail father of Zuriel**, both uncharged. Verify this save on main and its push check before dispatch. With full checks taking roughly three to four minutes each, the two remaining calls and final keys carry into the next invocation. Publish one comparison after all eight verify. The hourly Coordinator remains active.
+
 ## December 17, 2026 · 01:11 PM Boise · eight Numbers portraits ready for owner review
 
 Gamaliel through Ocran are saved. All eight versions await Mark’s decision. Walter can deliver the [labeled preview](../production/portraits/keys/20261217-numbers-gamaliel-ocran/preview.png), [full comparison and individual keys](../production/portraits/keys/20261217-numbers-gamaliel-ocran/), and [receipt index](../production/portraits/keys/20261217-numbers-gamaliel-ocran/receipt.json) together. The index binds every charge, original, receipt and labeled key to [the complete save](https://github.com/bentlema/bible-visual-guide/commit/15ca722d22840cb98bb8afaa38bc733f67b3b691). Independent visual review found that Pagiel’s narrow moustache and clean cheeks distinguish him from Ocran’s arched nose, grey waves and short chin beard. All eight are ready for owner review.
