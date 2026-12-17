@@ -1,0 +1,14 @@
+{
+  "person_id": "ahira-son-of-enan",
+  "profile_version": 1,
+  "dispatch_id": "20261217-numbers-eliasaph-abihail-ahira-son-of-enan-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/84a59a559b0949e40f1f5cc7f5c586b058439dfa",
+  "charge_sha256": "be6483dc4c0a312684e20b908a61006e9dfdbb443c4a7fe0dd566007a681222b",
+  "original": {
+    "path": "production/portraits/20261217-numbers-eliasaph-abihail/originals/ahira-son-of-enan.png",
+    "bytes": 3467050,
+    "sha256": "dfb331e4b41461aac532f04a88df823645aa0a8f88afba8b197172e93edd5cb5"
+  },
+  "saved_at": "2026-12-17T21:06:32.054663+00:00",
+  "owner_review": "pending"
+}

@@ -1,0 +1,14 @@
+{
+  "person_id": "deuel-father-of-eliasaph",
+  "profile_version": 1,
+  "dispatch_id": "20261217-numbers-eliasaph-abihail-deuel-father-of-eliasaph-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/84a59a559b0949e40f1f5cc7f5c586b058439dfa",
+  "charge_sha256": "77800972bdc9ce14ae03b85792b11a0f68c8ba909048a4ba662c0440d1604563",
+  "original": {
+    "path": "production/portraits/20261217-numbers-eliasaph-abihail/originals/deuel-father-of-eliasaph.png",
+    "bytes": 3504536,
+    "sha256": "a8a959ead230c54c6ecf229827068ddc91667f151d690e109fe2b83b11948d0d"
+  },
+  "saved_at": "2026-12-17T21:06:31.523897+00:00",
+  "owner_review": "pending"
+}
