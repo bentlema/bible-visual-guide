@@ -1,12 +1,12 @@
 # Current handoff — Visual Bible Guide
 
-## December 16, 2026 · 5:57 p.m. Boise
+## December 16, 2026 · 6:59 p.m. Boise
 
-All 402 authorized people have approved likenesses. All 373 Genesis/Exodus manifest entries have attempts. One independent reviewer matched all 15 Leviticus and Numbers IDs to the three owner packets in roster order. Their pinned files passed byte verification, including the displayed Zuar–Ammihud preview and comparison. All nine transaction, registry and identity-claim tests passed. The 97-chapter inventory is complete with 128 new profiles and 21 claims. Zero reviews are pending. Matred v1 remains held and v2 approved. The next portrait requires new finite authorization.
+All 402 authorized people have approved likenesses. The live Genesis/Exodus selector returned no candidates. One independent reviewer matched the 15 Leviticus and Numbers approvals to the finite roster and verified each receipt. All 82 file references across the three owner-decision packets passed byte-count and SHA-256 checks, including the displayed Zuar–Ammihud preview and comparison. Zero reviews are pending. Matred v1 remains held and v2 is approved. The 97-chapter inventory is complete with 128 new profiles and 21 identity claims. All eight identity and inventory tests passed.
 
-Occurrence `09c244e1-b2d4-8320-8111-937ee8d15bf5` matched the preceding completed result `f8b5af55-6060-8329-89c0-31c15a0fb1c4` to the [previous handoff](https://github.com/bentlema/bible-visual-guide/blob/98155f084706cce7d369e95541ffbfa9ec98786d/docs/CURRENT-HANDOFF.md) and [passing push check](https://github.com/bentlema/bible-visual-guide/actions/runs/49936851882). The hourly Coordinator is active. Zero painters, dispatches, saves, interruptions or new recovery cases. Numerical provider capacity is unknown.
+The next portrait requires a new finite allocation. The hourly Coordinator is active. This check used zero painters, dispatched zero calls and saved zero originals, with zero interruptions or new recovery cases. Numerical provider capacity is unknown.
 
-At 5:57 p.m. Boise, `python3 scripts/portrait_throughput.py` verified 28 originals across 28 people in 24 hours, 72 below 100 and 272 below 300. Ten were saved since local midnight, zero in six hours and zero in one hour.
+Occurrence `b32594a8-e8a4-832b-aa8e-e7edfbd5017c` reconciled the preceding completed result `09c244e1-b2d4-8320-8111-937ee8d15bf5` with its [published handoff](https://github.com/bentlema/bible-visual-guide/blob/fd11cb4dce8280d3f212a0ce3f3679ba7dcfd112/docs/CURRENT-HANDOFF.md) and [passing push check](https://github.com/bentlema/bible-visual-guide/actions/runs/49946292414). At 6:59 p.m. Boise, `python3 scripts/portrait_throughput.py` on that full checkout verified 25 originals across 25 people in 24 hours, 75 below 100 and 275 below 300. Ten were saved since Boise midnight and zero in the preceding six hours or one hour.
 
 ## December 16, 2026 · 9:58 AM Boise · Zuar through Ammihud approved
 
