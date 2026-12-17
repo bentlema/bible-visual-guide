@@ -1,0 +1,13 @@
+{
+  "person_id": "eliasaph-son-of-lael",
+  "name": "Eliasaph",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/eliasaph-son-of-lael/profile",
+  "reference": "Numbers 3:24",
+  "prompt": "Eliasaph, one man. Identity at Numbers 3:24. Son of Lael and chief of the Gershonites. Paint one unlettered vertical head-and-shoulders reference portrait. Appearance, age, pose and clothing are artistic choices. Facial structure: Broad forehead and sharply tapered chin. Hair: Close curls above the ears. Brown eyes, warm brown complexion, mature adult; woven wool mantle over linen. Build a triangular face from the broad forehead down to a sharply tapered, clean-shaven chin. Give him deep-set eyes, close curls and a moss-green mantle. Hold his head upright, angled slightly left. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes against a quiet wash. Keep the face large with anatomically plausible eyes and visible shoulders. No other people, narrative action, writing, insignia, modern accessories, border or halo.",
+  "scope": "20261217-numbers-eliasaph-abihail",
+  "dispatch_id": "20261217-numbers-eliasaph-abihail-eliasaph-son-of-lael-v1",
+  "prompt_sha256": "00bf480f8014cae93e5d756e0061dcce14bec48e16877966b16e65e9d77bee6d",
+  "charged_at": "2026-12-17T21:10:24.948992+00:00"
+}
