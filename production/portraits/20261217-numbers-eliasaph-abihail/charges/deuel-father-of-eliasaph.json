@@ -1,0 +1,13 @@
+{
+  "person_id": "deuel-father-of-eliasaph",
+  "name": "Deuel",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/deuel-father-of-eliasaph/profile",
+  "reference": "Numbers 1:14",
+  "prompt": "Deuel, one man. Identity at Numbers 1:14. Father of Eliasaph, the captain representing Gad. The captain acts in the muster; his father is named for identification. Paint one unlettered vertical head-and-shoulders reference portrait. Appearance, age, pose and clothing are artistic choices. Facial structure: Square jaw and pronounced cheek ledges. Hair: Swept-back iron-grey waves. Brown eyes, warm brown complexion, mature adult; woven wool mantle over linen. Show the prominent cheek ledges above a strong squared jaw. Deep creases flank the mouth above a silver-flecked chin beard; swept-back waves leave the temples open. Look slightly left in indigo wool. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes against a quiet wash. Keep the face large with anatomically plausible eyes and visible shoulders. No other people, narrative action, writing, insignia, modern accessories, border or halo.",
+  "scope": "20261217-numbers-eliasaph-abihail",
+  "dispatch_id": "20261217-numbers-eliasaph-abihail-deuel-father-of-eliasaph-v1",
+  "prompt_sha256": "985e409f2badc06d2c75ad3b73b87967d5ab76a62086afaf4c494aa85982acad",
+  "charged_at": "2026-12-17T21:01:51.458018+00:00"
+}
