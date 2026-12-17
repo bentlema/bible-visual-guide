@@ -1,0 +1,26 @@
+{
+  "scope": "20261217-numbers-gamaliel-ocran",
+  "reviewer": "/root/reviewer",
+  "decision": "approved",
+  "reviewed_at": "2026-12-17T19:57:19+00:00",
+  "expires_at": "2026-12-17T20:57:19+00:00",
+  "source_checkpoint": "254ee3319b45aba6fb6a9ddea1d6aba30866d5b9",
+  "original_review_sha256": "606d8de4f6a5a9addab3ff87706e2629ec416092f65dd9a019110c758ebbec3f",
+  "workers": [
+    {
+      "execution": "/root/pagiel",
+      "session": "pagiel-ddpggqhe",
+      "person_id": "pagiel-son-of-ocran",
+      "claimant_sha256": "bcb95069c3346295e37b68958166625b8dafe64a864990ce2b34881bd878badd",
+      "staging_path_sha256": "262e3091f36d8ef8e30b040d349d642af4732df591876499b150be84b70032e8"
+    },
+    {
+      "execution": "/root/ocran",
+      "session": "vb-ocran-irfigx6s",
+      "person_id": "ocran-father-of-pagiel",
+      "claimant_sha256": "fd341e22bcf525becc322584669db01e8cac6e00b685bd0a98906ef6e00f3dd4",
+      "staging_path_sha256": "340159cda396671ab5ffcb2a292b225f6502030dd90fe173615ddd144dcb1238"
+    }
+  ],
+  "scope_of_review": "Direct replies from each live painter confirmed the listed fresh fingerprints, sole assignment and zero dispatches. Both slots are eligible in the existing authorization. Independently verified all six prior saved originals and charge fingerprints. The prior save and handoff push checks passed. This review binds the two remaining first portraits only. Owner review is pending the complete packet of eight."
+}
