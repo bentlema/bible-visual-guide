@@ -1,12 +1,10 @@
 # Current handoff — Visual Bible Guide
 
-## December 16, 2026 · 6:59 p.m. Boise
+## December 16, 2026 · 7:58 p.m. Boise
 
-All 402 authorized people have approved likenesses. The live Genesis/Exodus selector returned no candidates. One independent reviewer matched the 15 Leviticus and Numbers approvals to the finite roster and verified each receipt. All 82 file references across the three owner-decision packets passed byte-count and SHA-256 checks, including the displayed Zuar–Ammihud preview and comparison. Zero reviews are pending. Matred v1 remains held and v2 is approved. The 97-chapter inventory is complete with 128 new profiles and 21 identity claims. All eight identity and inventory tests passed.
+All 402 authorized identities have approved likenesses (387 Genesis/Exodus, five Leviticus, ten Numbers). Zero reviews are pending. The live first-candidate selector returned an empty list. An independent reviewer matched all 15 new-book decisions to their roster and saved receipts. All 82 file references across the three decisions passed byte-count and SHA-256 checks, including the displayed Zuar–Ammihud preview and full comparison. Matred v1 remains held and v2 is approved. All 97 chapters are inventoried, with 128 new profiles and 21 validated identity claims. All eight identity and inventory tests passed.
 
-The next portrait requires a new finite allocation. The hourly Coordinator is active. This check used zero painters, dispatched zero calls and saved zero originals, with zero interruptions or new recovery cases. Numerical provider capacity is unknown.
-
-Occurrence `b32594a8-e8a4-832b-aa8e-e7edfbd5017c` reconciled the preceding completed result `09c244e1-b2d4-8320-8111-937ee8d15bf5` with its [published handoff](https://github.com/bentlema/bible-visual-guide/blob/fd11cb4dce8280d3f212a0ce3f3679ba7dcfd112/docs/CURRENT-HANDOFF.md) and [passing push check](https://github.com/bentlema/bible-visual-guide/actions/runs/49946292414). At 6:59 p.m. Boise, `python3 scripts/portrait_throughput.py` on that full checkout verified 25 originals across 25 people in 24 hours, 75 below 100 and 275 below 300. Ten were saved since Boise midnight and zero in the preceding six hours or one hour.
+Occurrence `987bb032-3650-8322-810b-482b27aa71df` reconciled completed result `b32594a8-e8a4-832b-aa8e-e7edfbd5017c` with its [published handoff](https://github.com/bentlema/bible-visual-guide/blob/88d1c61ec5fadb9bc454e0070271e21dcee39642/docs/CURRENT-HANDOFF.md) and [passing push check](https://github.com/bentlema/bible-visual-guide/actions/runs/49955449462). At 7:58 p.m. Boise, `python3 scripts/portrait_throughput.py` on the full intake tree verified 15 originals across 15 people in 24 hours (85 below 100 and 285 below 300), ten since Boise midnight, zero in six hours and zero in one hour. Zero painters, dispatches, new saves, interruptions or new recovery cases. Numerical provider capacity is unknown. The hourly Coordinator remains active. The next portrait requires a new finite allocation.
 
 ## December 16, 2026 · 9:58 AM Boise · Zuar through Ammihud approved
 
