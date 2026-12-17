@@ -1,0 +1,81 @@
+{
+  "scope": "20261217-numbers-eliasaph-abihail",
+  "source_commit": "15ca722d22840cb98bb8afaa38bc733f67b3b691",
+  "stage": "Eight pinned v1 registry inputs follow the completed Gamaliel–Ocran packet. Each first portrait requires separate admission and published charge.",
+  "groups": [
+    [
+      {
+        "person_id": "eliasaph-son-of-deuel",
+        "name": "Eliasaph",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/eliasaph-son-of-deuel/profile",
+        "reference": "Numbers 1:14",
+        "prompt": "Eliasaph, one man. Identity at Numbers 1:14. Son of Deuel. He assists Moses and Aaron in the census as head of Gad and is named captain in the camp order. Paint one unlettered vertical head-and-shoulders reference portrait. Appearance, age, pose and clothing are artistic choices. Facial structure: Wide-set eyes and a short square jaw. Hair: Close dark curls at temples. Brown eyes, warm brown complexion, mature adult; woven wool mantle over linen. A low, straight bridge to the nose, a light tapered beard and a short lower face draw attention to the wide spacing between the eyes. Angle toward the right in russet wool. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes against a quiet wash. Keep the face large with anatomically plausible eyes and visible shoulders. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "deuel-father-of-eliasaph",
+        "name": "Deuel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/deuel-father-of-eliasaph/profile",
+        "reference": "Numbers 1:14",
+        "prompt": "Deuel, one man. Identity at Numbers 1:14. Father of Eliasaph, the captain representing Gad. The captain acts in the muster; his father is named for identification. Paint one unlettered vertical head-and-shoulders reference portrait. Appearance, age, pose and clothing are artistic choices. Facial structure: Square jaw and pronounced cheek ledges. Hair: Swept-back iron-grey waves. Brown eyes, warm brown complexion, mature adult; woven wool mantle over linen. Show the prominent cheek ledges above a strong squared jaw. Deep creases flank the mouth above a silver-flecked chin beard; swept-back waves leave the temples open. Look slightly left in indigo wool. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes against a quiet wash. Keep the face large with anatomically plausible eyes and visible shoulders. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "ahira-son-of-enan",
+        "name": "Ahira",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/ahira-son-of-enan/profile",
+        "reference": "Numbers 1:15",
+        "prompt": "Ahira, one man. Identity at Numbers 1:15. Son of Enan. He assists Moses and Aaron in the census as head of Naphtali and is named captain in the camp order. Paint one unlettered vertical head-and-shoulders reference portrait. Appearance, age, pose and clothing are artistic choices. Facial structure: Tapered forehead, low brows and long chin. Hair: Thick dark wavy hair. Brown eyes, warm brown complexion, mature adult; woven wool mantle over linen. Set heavy straight brows low over deep-set eyes. Let a long chin, a slightly aquiline nose and thick dark waves form a narrow silhouette. Turn toward the light in terracotta wool. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes against a quiet wash. Keep the face large with anatomically plausible eyes and visible shoulders. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "enan-father-of-ahira",
+        "name": "Enan",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/enan-father-of-ahira/profile",
+        "reference": "Numbers 1:15",
+        "prompt": "Enan, one man. Identity at Numbers 1:15. Father of Ahira, the captain representing Naphtali. The captain acts in the muster; his father is named for identification. Paint one unlettered vertical head-and-shoulders reference portrait. Appearance, age, pose and clothing are artistic choices. Facial structure: Long chin and high cheekbones. Hair: Grey curls framing broad temples. Brown eyes, warm brown complexion, mature adult; woven wool mantle over linen. Keep the cheekbones high and the brow wide. Grey curls at the temples broaden the upper silhouette above a long chin. A trimmed moustache and pale flax mantle frame the mouth. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes against a quiet wash. Keep the face large with anatomically plausible eyes and visible shoulders. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "eliasaph-son-of-lael",
+        "name": "Eliasaph",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/eliasaph-son-of-lael/profile",
+        "reference": "Numbers 3:24",
+        "prompt": "Eliasaph, one man. Identity at Numbers 3:24. Son of Lael and chief of the Gershonites. Paint one unlettered vertical head-and-shoulders reference portrait. Appearance, age, pose and clothing are artistic choices. Facial structure: Broad forehead and sharply tapered chin. Hair: Close curls above the ears. Brown eyes, warm brown complexion, mature adult; woven wool mantle over linen. Build a triangular face from the broad forehead down to a sharply tapered, clean-shaven chin. Give him deep-set eyes, close curls and a moss-green mantle. Hold his head upright, angled slightly left. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes against a quiet wash. Keep the face large with anatomically plausible eyes and visible shoulders. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "lael",
+        "name": "Lael",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/lael/profile",
+        "reference": "Numbers 3:24",
+        "prompt": "Lael, one man. Identity at Numbers 3:24. Father of Eliasaph, the Gershonite chief. Paint one unlettered vertical head-and-shoulders reference portrait. Appearance, age, pose and clothing are artistic choices. Facial structure: Narrow chin with prominent cheekbones. Hair: Grey at the temples, loose waves. Brown eyes, warm brown complexion, mature adult; woven wool mantle over linen. Loose temple-grey waves fall behind the ears, leaving the high cheekbones and narrow chin visible. Add a softly curved nose and light stubble. Turn right in weathered brown wool. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes against a quiet wash. Keep the face large with anatomically plausible eyes and visible shoulders. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "zuriel-son-of-abihail",
+        "name": "Zuriel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/zuriel-son-of-abihail/profile",
+        "reference": "Numbers 3:35",
+        "prompt": "Zuriel, one man. Identity at Numbers 3:35. Son of Abihail and chief of the families of Merari. Paint one unlettered vertical head-and-shoulders reference portrait. Appearance, age, pose and clothing are artistic choices. Facial structure: Square jaw and gently arched brows. Hair: Dark wavy hair brushed back. Brown eyes, warm brown complexion, mature adult; woven wool mantle over linen. Show a broad, square lower face under gently arched brows, a compact nose and dark hair brushed straight back. Close-cropped beard, muted ochre mantle, near-frontal gaze. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes against a quiet wash. Keep the face large with anatomically plausible eyes and visible shoulders. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "abihail-father-of-zuriel",
+        "name": "Abihail",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/abihail-father-of-zuriel/profile",
+        "reference": "Numbers 3:35",
+        "prompt": "Abihail, one man. Identity at Numbers 3:35. Father of Zuriel, the Merarite chief. Paint one unlettered vertical head-and-shoulders reference portrait. Appearance, age, pose and clothing are artistic choices. Facial structure: Broad jaw with a rounded brow ridge. Hair: Short silver-grey curls. Brown eyes, warm brown complexion, mature adult; woven wool mantle over linen. Short silver curls follow the rounded brow ridge. A broad rounded jaw, a short silver beard and pronounced folds beside the mouth give him a compact silhouette. Turn three-quarters left in slate-blue wool. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes against a quiet wash. Keep the face large with anatomically plausible eyes and visible shoulders. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      }
+    ]
+  ]
+}
