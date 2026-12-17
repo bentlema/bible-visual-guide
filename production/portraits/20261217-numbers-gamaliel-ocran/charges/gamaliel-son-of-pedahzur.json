@@ -1,0 +1,13 @@
+{
+  "person_id": "gamaliel-son-of-pedahzur",
+  "name": "Gamaliel",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/gamaliel-son-of-pedahzur/profile",
+  "reference": "Numbers 1:10",
+  "prompt": "Gamaliel, one man. Identity at Numbers 1:10. Son of Pedahzur. He assists Moses and Aaron in the census as head of Manasseh and is named captain in the camp order. Paint one unlettered, vertical, three-quarter head-and-shoulders reference portrait. Appearance, age and clothing are artistic choices. Facial structure: Angular jaw with a central cleft. Hair: Close cropped waves. Brown eyes and warm brown complexion. Mature adult; woven wool mantle over linen. Model the lower face with two crisp angles and a visible cleft under the lower lip. Keep the sideburns short and the chin clear. His left shoulder faces the viewer; he wears an ochre mantle. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes, with a quiet wash behind the figure. Keep the face large, eyes anatomically plausible and shoulders visible. No other people, narrative action, writing, insignia, modern accessories, border or halo.",
+  "scope": "20261217-numbers-gamaliel-ocran",
+  "dispatch_id": "20261217-numbers-gamaliel-ocran-gamaliel-son-of-pedahzur-v1",
+  "prompt_sha256": "c018d94619c1c07e34f2cc66319433938417e1520143d7741c27517d3402bbb7",
+  "charged_at": "2026-12-17T19:03:30.317949+00:00"
+}
