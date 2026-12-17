@@ -1,0 +1,81 @@
+{
+  "scope": "20261217-numbers-gamaliel-ocran",
+  "source_commit": "8127408e9853316643b89f4bbd2b2c2895690233",
+  "stage": "Roster and pinned registry inputs checked against both prior Numbers packets. One v1 first-candidate prompt per person. Separate admission and charge required.",
+  "groups": [
+    [
+      {
+        "person_id": "gamaliel-son-of-pedahzur",
+        "name": "Gamaliel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/gamaliel-son-of-pedahzur/profile",
+        "reference": "Numbers 1:10",
+        "prompt": "Gamaliel, one man. Identity at Numbers 1:10. Son of Pedahzur. He assists Moses and Aaron in the census as head of Manasseh and is named captain in the camp order. Paint one unlettered, vertical, three-quarter head-and-shoulders reference portrait. Appearance, age and clothing are artistic choices. Facial structure: Angular jaw with a central cleft. Hair: Close cropped waves. Brown eyes and warm brown complexion. Mature adult; woven wool mantle over linen. Model the lower face with two crisp angles and a visible cleft under the lower lip. Keep the sideburns short and the chin clear. His left shoulder faces the viewer; he wears an ochre mantle. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes, with a quiet wash behind the figure. Keep the face large, eyes anatomically plausible and shoulders visible. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "pedahzur-father-of-gamaliel",
+        "name": "Pedahzur",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/pedahzur-father-of-gamaliel/profile",
+        "reference": "Numbers 1:10",
+        "prompt": "Pedahzur, one man. Identity at Numbers 1:10. Father of Gamaliel, the captain representing Manasseh. The captain acts in the muster; his father is named for identification. Paint one unlettered, vertical, three-quarter head-and-shoulders reference portrait. Appearance, age and clothing are artistic choices. Facial structure: Longer jaw with a central chin cleft. Hair: Thin silver-streaked hair. Brown eyes and warm brown complexion. Mature adult; woven wool mantle over linen. Make the face longer and leaner, with a high hairline, hollow cheeks and the cleft low on the chin. His right shoulder faces the viewer. The mantle is weathered olive wool. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes, with a quiet wash behind the figure. Keep the face large, eyes anatomically plausible and shoulders visible. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "abidan-son-of-gideoni",
+        "name": "Abidan",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/abidan-son-of-gideoni/profile",
+        "reference": "Numbers 1:11",
+        "prompt": "Abidan, one man. Identity at Numbers 1:11. Son of Gideoni. He assists Moses and Aaron in the census as head of Benjamin and is named captain in the camp order. Paint one unlettered, vertical, three-quarter head-and-shoulders reference portrait. Appearance, age and clothing are artistic choices. Facial structure: Wide bridge and high temples. Hair: Dark curls swept aside. Brown eyes and warm brown complexion. Mature adult; woven wool mantle over linen. Emphasize straight broad nasal planes, a high forehead and swept curls; the jaw is square with a close dark beard. He wears deep madder wool, the light catching his temple. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes, with a quiet wash behind the figure. Keep the face large, eyes anatomically plausible and shoulders visible. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "gideoni-father-of-abidan",
+        "name": "Gideoni",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/gideoni-father-of-abidan/profile",
+        "reference": "Numbers 1:11",
+        "prompt": "Gideoni, one man. Identity at Numbers 1:11. Father of Abidan, the captain representing Benjamin. The captain acts in the muster; his father is named for identification. Paint one unlettered, vertical, three-quarter head-and-shoulders reference portrait. Appearance, age and clothing are artistic choices. Facial structure: Wide bridge with arched brows. Hair: Salt-and-pepper hair. Brown eyes and warm brown complexion. Mature adult; woven wool mantle over linen. Set the arched brows above deep-set eyes; keep the mouth small and the jaw softly tapered. The hair and short mustache are salt-and-pepper. Use muted blue-grey wool. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes, with a quiet wash behind the figure. Keep the face large, eyes anatomically plausible and shoulders visible. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "ahiezer-son-of-ammishaddai",
+        "name": "Ahiezer",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/ahiezer-son-of-ammishaddai/profile",
+        "reference": "Numbers 1:12",
+        "prompt": "Ahiezer, one man. Identity at Numbers 1:12. Son of Ammishaddai. He assists Moses and Aaron in the census as head of Dan and is named captain in the camp order. Paint one unlettered, vertical, three-quarter head-and-shoulders reference portrait. Appearance, age and clothing are artistic choices. Facial structure: Strong rounded chin and high narrow brow. Hair: Small tight coils. Brown eyes and warm brown complexion. Mature adult; woven wool mantle over linen. Build the face on a rounded projecting chin beneath a tall, narrow brow. Show the tight coils as a low even cap of dark hair. His short beard follows the jaw. Use russet wool. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes, with a quiet wash behind the figure. Keep the face large, eyes anatomically plausible and shoulders visible. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "ammishaddai-father-of-ahiezer",
+        "name": "Ammishaddai",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/ammishaddai-father-of-ahiezer/profile",
+        "reference": "Numbers 1:12",
+        "prompt": "Ammishaddai, one man. Identity at Numbers 1:12. Father of Ahiezer, the captain representing Dan. The captain acts in the muster; his father is named for identification. Paint one unlettered, vertical, three-quarter head-and-shoulders reference portrait. Appearance, age and clothing are artistic choices. Facial structure: Rounded chin and broader brow. Hair: Wavy hair thin at crown. Brown eyes and warm brown complexion. Mature adult; woven wool mantle over linen. Set a noticeably broad brow above widely spaced eyes, with rounded cheeks and chin. Let the thinning waves fall close to the skull; keep the jaw mostly bare. Use smoke-brown wool. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes, with a quiet wash behind the figure. Keep the face large, eyes anatomically plausible and shoulders visible. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "pagiel-son-of-ocran",
+        "name": "Pagiel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/pagiel-son-of-ocran/profile",
+        "reference": "Numbers 1:13",
+        "prompt": "Pagiel, one man. Identity at Numbers 1:13. Son of Ocran. He assists Moses and Aaron in the census as head of Asher and is named captain in the camp order. Paint one unlettered, vertical, three-quarter head-and-shoulders reference portrait. Appearance, age and clothing are artistic choices. Facial structure: Oval cheeks, long gently arched nose. Hair: Straight dark hair tucked behind ears. Brown eyes and warm brown complexion. Mature adult; woven wool mantle over linen. Keep the oval contours smooth, with the gently arched nose seen in three-quarter view. Straight dark hair is swept behind the ear. Add a narrow mustache and a blue-green wool mantle. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes, with a quiet wash behind the figure. Keep the face large, eyes anatomically plausible and shoulders visible. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      },
+      {
+        "person_id": "ocran-father-of-pagiel",
+        "name": "Ocran",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/ocran-father-of-pagiel/profile",
+        "reference": "Numbers 1:13",
+        "prompt": "Ocran, one man. Identity at Numbers 1:13. Father of Pagiel, the captain representing Asher. The captain acts in the muster; his father is named for identification. Paint one unlettered, vertical, three-quarter head-and-shoulders reference portrait. Appearance, age and clothing are artistic choices. Facial structure: Long arched nose and deep smile lines. Hair: Grey wavy hair. Brown eyes and warm brown complexion. Mature adult; woven wool mantle over linen. Keep the long arched nose clear against the far cheek. Fold the lower cheeks into deep smile lines, and place soft grey waves above the ears. Leave the cheeks visible above a short grey chin beard. Use tawny wool. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes, with a quiet wash behind the figure. Keep the face large, eyes anatomically plausible and shoulders visible. No other people, narrative action, writing, insignia, modern accessories, border or halo."
+      }
+    ]
+  ]
+}
