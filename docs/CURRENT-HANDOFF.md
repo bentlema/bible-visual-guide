@@ -1,20 +1,12 @@
 # Current handoff — Visual Bible Guide
 
-## December 16, 2026 · 4:57 p.m. Boise
+## December 16, 2026 · 5:57 p.m. Boise
 
-All 402 authorized people have approved likenesses. All 373 Genesis/Exodus manifest entries have an attempt. One independent reviewer matched the three new-book approval packets to all 15 authorized IDs in order. The Coordinator verified their pinned files, including the displayed Zuar–Ammihud preview and comparison. All nine transaction, registry and identity-claim tests passed. Zero reviews are open. The written inventory covers 97 chapters with 128 new profiles and 21 identity claims. The next portrait requires a new finite authorization. Matred v1 remains held.
+All 402 authorized people have approved likenesses. All 373 Genesis/Exodus manifest entries have attempts. One independent reviewer matched all 15 Leviticus and Numbers IDs to the three owner packets in roster order. Their pinned files passed byte verification, including the displayed Zuar–Ammihud preview and comparison. All nine transaction, registry and identity-claim tests passed. The 97-chapter inventory is complete with 128 new profiles and 21 claims. Zero reviews are pending. Matred v1 remains held and v2 approved. The next portrait requires new finite authorization.
 
-Occurrence `f8b5af55-6060-8329-89c0-31c15a0fb1c4` matched the preceding completed occurrence `a0ce8dc9-e5b8-8320-8201-791e653926d5` and its result to [published main](https://github.com/bentlema/bible-visual-guide/commit/d6f4a4009ddb59ef4325f9a0fb793defdf7f69e6) and [passing push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49926753571). Zero painters, dispatches, saves, interruptions or new recovery cases. Numerical provider capacity is unknown. The hourly Coordinator remains active.
+Occurrence `09c244e1-b2d4-8320-8111-937ee8d15bf5` matched the preceding completed result `f8b5af55-6060-8329-89c0-31c15a0fb1c4` to the [previous handoff](https://github.com/bentlema/bible-visual-guide/blob/98155f084706cce7d369e95541ffbfa9ec98786d/docs/CURRENT-HANDOFF.md) and [passing push check](https://github.com/bentlema/bible-visual-guide/actions/runs/49936851882). The hourly Coordinator is active. Zero painters, dispatches, saves, interruptions or new recovery cases. Numerical provider capacity is unknown.
 
-At 4:57 p.m. Boise, `python3 scripts/portrait_throughput.py` verified 37 originals across 37 people in 24 hours, 63 below 100 and 263 below 300. Ten were saved since local midnight, zero in six hours and zero in one hour.
-
-## December 16, 2026 · 3:59 p.m. Boise
-
-All 402 authorized identities have approved likenesses. Zero reviews are open. All 373 Genesis/Exodus manifest entries have an attempt, and all five Leviticus and ten Numbers calls are spent. The next portrait requires a new finite authorization. Written intake covers all 97 chapters with 128 new profiles and 21 identity claims. Matred v1 remains held separately from her approved v2.
-
-Occurrence `a0ce8dc9-e5b8-8320-8201-791e653926d5` matched completed result `27f4eb16-c7e8-8329-a384-69ac931300a0` to its [published handoff](https://github.com/bentlema/bible-visual-guide/blob/520333efc954a6d77684c6faff6e8b740619902b/docs/CURRENT-HANDOFF.md) and [passing push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/49916058607). One independent roster reviewer matched all 15 decisions in order. The Coordinator verified 45 original, receipt and charge fingerprints and both displayed Zuar–Ammihud comparison files against the [owner record](../production/portraits/keys/20261216-numbers-zuar-ammihud/owner-decisions.json). Zero painters, dispatches, new saves, interruptions or new recovery cases. Numerical provider capacity is unknown. The hourly Coordinator remains enabled.
-
-At 3:59 p.m. Boise, `python3 scripts/portrait_throughput.py` verified 40 originals across 40 people in 24 hours, 60 below 100 and 260 below 300. Ten were saved since Boise midnight, zero in six hours and zero in one hour.
+At 5:57 p.m. Boise, `python3 scripts/portrait_throughput.py` verified 28 originals across 28 people in 24 hours, 72 below 100 and 272 below 300. Ten were saved since local midnight, zero in six hours and zero in one hour.
 
 ## December 16, 2026 · 9:58 AM Boise · Zuar through Ammihud approved
 
