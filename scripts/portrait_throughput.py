@@ -22,8 +22,11 @@ def report(root, at):
     cutoff = at - timedelta(hours=24)
     midnight = at.astimezone(ZoneInfo('America/Boise')).replace(hour=0, minute=0, second=0, microsecond=0)
     entries = json.loads((root/'production/portraits/ledger.json').read_bytes())['assignments']
-    batch = root / 'production/portraits/20261215-leviticus-numbers-first-15'
-    for path in (batch / 'receipts').glob('*.json'):
+    portraits = root / 'production/portraits'
+    for path in sorted(portraits.glob('*/receipts/*.json')):
+        batch = path.parent.parent
+        if not (root / 'docs/portrait-authorizations' / (batch.name + '.json')).is_file():
+            raise ValueError(f'Missing finite authorization for {batch.name}')
         data = path.read_bytes()
         receipt = json.loads(data)
         person = receipt['person_id']

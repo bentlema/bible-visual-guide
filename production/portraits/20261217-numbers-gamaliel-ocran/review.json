@@ -1,0 +1,12 @@
+{
+  "scope": "20261217-numbers-gamaliel-ocran",
+  "decision": "approved",
+  "reviewer": "000003 independent foreground reviewer /root/keys",
+  "authorization_blob": "12dc893ed3be85ce2ab106dbeac7f9019ca62267",
+  "inputs_blob": "7345253e7032ee1a0a8fca9ff6241439d426561c",
+  "adapter_sha256": "27caca2f6a139d002e82b53208f5d3742fd13fba6991a0c238e30d559740ae41",
+  "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+  "roster_sha256": "59cae83ff70f25ef17ef4dae369ac1b815b2a0162077ebfcee88cf82cb2e6918",
+  "source_checkpoint": "8127408e9853316643b89f4bbd2b2c2895690233",
+  "scope_of_review": "Verified the next eight uncharged Numbers v1 profiles in registry order, profile pointers, anchors, names, separately differentiated prompts, finite owner scope, historical manifest, ledger, earlier packet evidence and Matred v1 hold. Inspected both charge/save adapters. Each of three directly addressed painters independently confirmed both fresh fingerprints. Disjoint round-robin assignments match the eight ordered IDs. Approval covers admission only. Owner likeness decisions follow publication of the complete review packet."
+}

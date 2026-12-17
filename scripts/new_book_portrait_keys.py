@@ -2,6 +2,7 @@
 import argparse
 import json
 import re
+import subprocess
 import tempfile
 from pathlib import Path
 
@@ -15,10 +16,10 @@ def pin(path):
     return {"path": str(path), "bytes": len(data), "sha256": digest(data)}
 
 
-def member(row):
+def member(row, base=BASE):
     person = row["person_id"]
-    receipt = BASE / "receipts" / (person + ".json")
-    charge = BASE / "charges" / (person + ".json")
+    receipt = base / "receipts" / (person + ".json")
+    charge = base / "charges" / (person + ".json")
     record = json.loads(receipt.read_bytes())
     charged = json.loads(charge.read_bytes())
     require(all(charged[k] == v for k, v in row.items()), "Changed charge inputs")
@@ -26,7 +27,7 @@ def member(row):
             and record["charge_sha256"] == pin(charge)["sha256"]
             and record["dispatch_id"] == charged["dispatch_id"], "Receipt differs from charge")
     original = Path(record["original"]["path"])
-    require(original.parent == BASE / "originals" and original.stem == person
+    require(original.parent == base / "originals" and original.stem == person
             and pin(original) == record["original"], "Original differs from receipt")
     return dict(person_id=person, name=row["name"], reference=row["reference"],
                 original=record["original"], receipt=pin(receipt), charge=pin(charge))
@@ -52,14 +53,30 @@ def labeled(stage, item):
     return key
 
 
-def build(batch, people, source):
+def build(batch, people, source, scope=SCOPE):
     require(re.fullmatch("[a-z0-9-]+", batch) and re.fullmatch("[a-f0-9]{40}", source),
             "Invalid batch or source commit")
-    rows = roster()
-    ordered = list(rows)
-    require(1 <= len(people) <= 5 and len(set(people)) == len(people)
-            and len({ordered.index(p) // 5 for p in people}) == 1, "Use one authorized group")
-    items = [member(rows[p]) for p in people]
+    if scope == SCOPE:
+        rows = roster()
+        ordered = list(rows)
+        require(1 <= len(people) <= 5 and len(set(people)) == len(people)
+                and len({ordered.index(p) // 5 for p in people}) == 1, "Use one authorized group")
+        base = BASE
+    else:
+        from numbers_packet import roster as numbers_roster
+        rows = numbers_roster(scope)
+        require(len(people) == 8 and people == list(rows) and batch == scope,
+                "Use the full eight-person packet in authorized order under its unique scope")
+        base = Path("production/portraits") / scope
+    items = [member(rows[p], base) for p in people]
+    if scope != SCOPE:
+        # Match all three inputs per person to the exact Git snapshot named on the sheet.
+        for item in items:
+            for field in ("charge", "receipt", "original"):
+                path = item[field]["path"]
+                expected = subprocess.check_output(["git", "rev-parse", "--verify", f"{source}:{path}"])
+                actual = subprocess.check_output(["git", "hash-object", "--", path])
+                require(expected == actual, f"{path} differs from published snapshot")
     target = Path("production/portraits/keys") / batch
     require(not target.exists(), "Existing key packet")
     target.parent.mkdir(parents=True, exist_ok=True)
@@ -74,7 +91,7 @@ def build(batch, people, source):
             sheet.paste(key, ((i % cols)*w + (w-key.width)//2, (i//cols)*h))
         sheet.save(stage / "comparison.jpg", quality=95, subsampling=0, optimize=True)
         render(Path.cwd(), items, stage / "preview.png")
-        index = dict(scope=SCOPE, source_commit=source, members=items)
+        index = dict(scope=scope, source_commit=source, members=items)
         for field in ("comparison", "preview"):
             filename = "comparison.jpg" if field == "comparison" else "preview.png"
             index[field] = dict(pin(stage / filename), path=filename)
@@ -85,8 +102,9 @@ def build(batch, people, source):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--scope", default=SCOPE)
     parser.add_argument("--batch", required=True)
     parser.add_argument("--source", required=True, help="Verified published snapshot of all selected receipts")
     parser.add_argument("people", nargs="+")
     args = parser.parse_args()
-    print(build(args.batch, args.people, args.source))
+    print(build(args.batch, args.people, args.source, args.scope))

@@ -45,6 +45,23 @@ class RateTests(unittest.TestCase):
                                                 'last_24_hours': 4})
         self.assertEqual(result['distinct_identities_last_24_hours'], 3)
 
+    def test_new_book_packets_discovered_without_double_counting(self):
+        auth_dir = self.root / "docs/portrait-authorizations"
+        auth_dir.mkdir(parents=True)
+        for scope, person in [("first-scope", "one"), ("second-scope", "two")]:
+            batch = self.path.parent / scope
+            for directory in ("receipts", "charges", "originals"):
+                (batch / directory).mkdir(parents=True)
+            (auth_dir / (scope + ".json")).write_text("{}")
+            charge = self.put(str((batch / "charges" / (person + ".json")).relative_to(self.root)), b"{}")
+            original = self.put(str((batch / "originals" / (person + ".png")).relative_to(self.root)), person.encode())
+            (batch / "receipts" / (person + ".json")).write_text(json.dumps(dict(
+                person_id=person, charge_sha256=charge["sha256"], original=original, saved_at=self.at.isoformat())))
+        self.assertEqual(self.measure()["originals"]["last_24_hours"], 2)
+        self.save("two", 1)
+        with self.assertRaisesRegex(ValueError, "Conflicting new-book receipt"):
+            self.measure()
+
     def test_corruption_and_duplicates(self):
         self.save('one', 1)
         self.rows['other'] = self.rows['one']
