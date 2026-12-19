@@ -1,5 +1,38 @@
 # Current handoff — Visual Bible Guide
 
+## December 19, 2026 · Numbers packet recovery
+
+Verified at 3:57 p.m. Boise against [main at the final two charges](https://github.com/bentlema/bible-visual-guide/commit/b5a842e962f56df8db7b731b5d2055f90a986f8b). Eight v1 charges, six saved originals awaiting the complete eight-person review, two isolated charges with unknown provider outcomes. The last two worker bindings expired December 17. This run used four read-only verification workers, zero painters, zero native dispatches and zero saves. No new interruption occurred. Provider capacity is unknown.
+
+- [Six original receipts](https://github.com/bentlema/bible-visual-guide/tree/b5a842e962f56df8db7b731b5d2055f90a986f8b/production/portraits/20261217-numbers-eliasaph-abihail/receipts) cover Eliasaph son of Deuel, Deuel, Ahira, Enan, Eliasaph son of Lael and Lael. The last published scheduler result (occurrence `43d673c5-d434-8324-b755-911336e5d136`) agrees with those six. This occurrence is `8be79093-d948-8332-a562-164a0f54713c`; its predecessor `4257b113-8e28-8327-92ca-bb8bc78fac4d` is recorded as no update and has no matching published result.
+- [Two-worker admission](https://github.com/bentlema/bible-visual-guide/blob/b5a842e962f56df8db7b731b5d2055f90a986f8b/production/portraits/20261217-numbers-eliasaph-abihail/resume-review.json) identifies occurrence `f01aa657-7858-832f-8291-caab09fd9634`. The [two charges](https://github.com/bentlema/bible-visual-guide/commit/b5a842e962f56df8db7b731b5d2055f90a986f8b) passed [push CI](https://github.com/bentlema/bible-visual-guide/actions/runs/50168165039). Neither identity has a saved original or receipt on this tree. Library, available run history and named recovery refs yielded no attributable original. The pre-charge worker reports cannot establish what happened after publication.
+- [Gamaliel–Ocran owner decisions](https://github.com/bentlema/bible-visual-guide/blob/ff4596228e06fc60a029c03721bb037e64fd6e2e/production/portraits/keys/20261217-numbers-gamaliel-ocran/owner-decisions.json) and [successful CI](https://github.com/bentlema/bible-visual-guide/actions/runs/50167391889) supersede the older review request. All eight were recorded once. Recorded coverage is **410 distinct approved people**. Matred v1 remains held and v2 approved.
+- `python3 scripts/portrait_throughput.py` at 22:57:30 UTC reported **0** in one hour, six hours, since Boise midnight and 24 hours. Zero distinct people in 24 hours is 100 below 100 and 300 below 300. The unmodified script used its complete input set reconstructed from pinned main (legacy ledger, 29 new-book receipts, 31 charges and three authorizations). No full artwork checkout was available.
+- The hourly Coordinator remains active. Written intake covers all 97 chapters of Leviticus, Numbers and Deuteronomy and includes 128 new profiles and 21 identity claims. The next independent roster begins with the unnamed Passover petitioner and Hobab. The Numbers admission validator requires all eight receipts from this packet before accepting a successor. Preserve the packet, its six originals and its two spent assignments. Do not substitute, retry, or seek partial approval. A/B remain held, C and Watchdog paused, and narrative release held.
+
+### Recover either original independently
+
+- **Zuriel v1**, Numbers 3:35. [Exact prompt and dispatch](https://github.com/bentlema/bible-visual-guide/blob/b5a842e962f56df8db7b731b5d2055f90a986f8b/production/portraits/20261217-numbers-eliasaph-abihail/charges/zuriel-son-of-abihail.json). Original basename `zuriel-son-of-abihail`, prompt SHA-256 `8aabd66257b12305b736c9000e3eba8b3f53363246075a72326b14d25d481daa`.
+- **Abihail v1**, Numbers 3:35. [Exact prompt and dispatch](https://github.com/bentlema/bible-visual-guide/blob/b5a842e962f56df8db7b731b5d2055f90a986f8b/production/portraits/20261217-numbers-eliasaph-abihail/charges/abihail-father-of-zuriel.json). Original basename `abihail-father-of-zuriel`, prompt SHA-256 `9d2d97f11c20087f59caa13c4eb60a41a61d1685bbefa7112a2db62387605188`.
+
+Retrieve the untouched file from the original worker output, preserving its native PNG, JPEG or WebP bytes and the evidence tying it to that worker and dispatch. Transfer the original as a file. A preview or a newly generated likeness cannot settle the existing charge. Run from a clean full checkout of current main. Set `PORTRAIT_ID` to one of the two basenames above and `ORIGINAL_FILE` to that worker’s recovered file. The adapter detects the extension and writes the canonical filename. Repeat independently if both originals return.
+
+```bash
+git switch main
+git pull --ff-only origin main
+scope=20261217-numbers-eliasaph-abihail
+charge=b5a842e962f56df8db7b731b5d2055f90a986f8b
+: "${PORTRAIT_ID:?set the recovered identity}" "${ORIGINAL_FILE:?set the path to the exact returned image}"
+git show "$charge:production/portraits/20261217-numbers-eliasaph-abihail/charges/$PORTRAIT_ID.json" | python3 -c 'import json,sys; print(json.load(sys.stdin)["prompt"])'
+python3 scripts/numbers_packet.py --scope "$scope" save "$PORTRAIT_ID" "$ORIGINAL_FILE" "$charge"
+python3 scripts/numbers_packet.py --scope "$scope" status
+git add -- "production/portraits/20261217-numbers-eliasaph-abihail/originals/$PORTRAIT_ID".* "production/portraits/20261217-numbers-eliasaph-abihail/receipts/$PORTRAIT_ID.json"
+git commit -m "Preserve recovered Numbers original for $PORTRAIT_ID"
+git push origin HEAD:main
+```
+
+Verify the exact pushed commit and its successful push CI. Once all eight receipts match their originals, publish the full-resolution individual keys and single eight-person comparison from that save. Recheck eligibility on live main before admitting the next eight.
+
 ## December 17, 2026 · Six of eight Numbers portraits saved
 
 Three foreground painters dispatched six initial calls. All six returned originals were checkpointed privately, matched to Git recovery blobs, decoded and saved with matching charges and receipts. Zero interruptions, retries or isolated failures. Numerical provider capacity is unknown.
