@@ -3,10 +3,10 @@
   "source_checkpoint": "b7d931c3392dc7b14155562045850b69a6bc52db",
   "workers": [
     {
-      "execution": "/root/raphu",
-      "session": "ef06050b-c141-44bb-95c5-e8a362f9dfdf",
-      "staging_path_sha256": "9640da694df6534cb1f6f95ba353a2b8b7573279e83bd02b6d7a7f1cda47f4d1",
-      "claimant_sha256": "537fb62938902e5a0656c26cd0c2c036d2ac9488e6851f0d971bc05159e59df0",
+      "execution": "/root/painter_a",
+      "session": "raphu-painter-a-fur73joh",
+      "staging_path_sha256": "1e1f60d8be87f658bf6edba02bd497dd3ae41ad9673193a0e7f0d679ad57db91",
+      "claimant_sha256": "653956f2ce4604debb0aa9ffa7bc78a94d0a189d50c0ef58372e29924eb7f146",
       "ids": [
         "raphu-father-of-palti",
         "gaddi-son-of-susi",
@@ -14,10 +14,10 @@
       ]
     },
     {
-      "execution": "/root/intake",
-      "session": "e19eaa99-58cd-40f5-82b6-dfcb9248bab7",
-      "staging_path_sha256": "c867720f448dbb34756c177d8881ec129d8a2725db120a511ae887ce4098c1b6",
-      "claimant_sha256": "b3b22cbe97637a41eb3eb41a03a1cd68aff0fa70c59eef81fad0b5cfaf036367",
+      "execution": "/root/painter_b",
+      "session": "0451c14c-796c-476e-8aad-cb92898a139b",
+      "staging_path_sha256": "8b5fe6eb9551e970514d43497191ace90a8355c2e00028c131a086ca083191dc",
+      "claimant_sha256": "27da5b07dcb3e59d4af660f921db054cf456762de882c6539e2ac02cdc435afd",
       "ids": [
         "gaddiel-son-of-sodi",
         "susi-father-of-gaddi",
@@ -25,15 +25,15 @@
       ]
     },
     {
-      "execution": "/root/joseph",
-      "session": "b04bbc9a-3b1f-4b82-878a-4ee783bacc8d",
-      "staging_path_sha256": "d7de2399018f4a79bc60e8c5434cb5f715bcb2b36ea21cb52e5ecf1890029d2a",
-      "claimant_sha256": "df035a26c6ca6778c6081cf29bebf049a162b5514b151da89e43597dccb236f5",
+      "execution": "/root/painter_c",
+      "session": "b24bacf0-1b09-48e4-8e3e-3e4be7c2be00",
+      "staging_path_sha256": "a399b74c91d40bd81f5dd9904d50da6e31570459796ba65e4d749d51589f549e",
+      "claimant_sha256": "999a3fe07e74cef48945cc2400f0afd89fae35c51ddd47eea57cd23682fd7a08",
       "ids": [
         "sodi-father-of-gaddiel",
         "ammiel-son-of-gemalli"
       ]
     }
   ],
-  "expires_at": "2026-12-20T19:07:45+00:00"
+  "expires_at": "2026-12-20T19:55:44.395Z"
 }
