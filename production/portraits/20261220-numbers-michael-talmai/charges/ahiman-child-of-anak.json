@@ -1,0 +1,13 @@
+{
+  "person_id": "ahiman-child-of-anak",
+  "name": "Ahiman",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/ahiman-child-of-anak/profile",
+  "reference": "Numbers 13:22",
+  "prompt": "Ahiman. Identity at Numbers 13:22. Named among the children of Anak at Hebron. Appearance, age, costume and pose are editorial choices. Facial structure: square jaw with arched brows. Hair: loose waves. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Loose shoulder-length waves sweep from a high brow. Paint a broad squared jaw, a low straight nose and a short beard. A faded brick-red mantle frames the shoulders in a quiet frontal pose. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-michael-talmai",
+  "dispatch_id": "20261220-numbers-michael-talmai-ahiman-child-of-anak-v1",
+  "prompt_sha256": "52b734ff4e7d8567995b74f16644256d66f2c175577fe0783d4285f75bc03f21",
+  "charged_at": "2026-12-20T23:01:35.555967+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "person_id": "machi-father-of-geuel",
+  "name": "Machi",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/machi-father-of-geuel/profile",
+  "reference": "Numbers 13:15",
+  "prompt": "Machi. Identity at Numbers 13:15. Named father of Geuel, who represents Gad. Appearance, age, costume and pose are editorial choices. Facial structure: rounded chin with level brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Grey threads run through dark waves brushed behind the ears. Give him a rounded chin and substantial cheeks, a fine grey moustache and an olive-brown mantle. Show his face in gentle profile. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-michael-talmai",
+  "dispatch_id": "20261220-numbers-michael-talmai-machi-father-of-geuel-v1",
+  "prompt_sha256": "16e1f26d752bcce868871028f33b4e995ba9325901778493392ca697c14a2409",
+  "charged_at": "2026-12-20T23:01:35.389491+00:00"
+}
