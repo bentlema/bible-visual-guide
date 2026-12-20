@@ -1,0 +1,14 @@
+{
+  "person_id": "geuel-son-of-machi",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-michael-talmai-geuel-son-of-machi-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/3e925ac5c7f3a88d0c3eff8715337492473e5c83",
+  "charge_sha256": "48187e085a3218254f017fcf9931cd4bd2c054baed4448013a315a5e8f0eef50",
+  "original": {
+    "path": "production/portraits/20261220-numbers-michael-talmai/originals/geuel-son-of-machi.png",
+    "bytes": 3395761,
+    "sha256": "3c1b21ad280233567af661d28bd3a6975628f5261e16bd8c1e5429cba49dfe21"
+  },
+  "saved_at": "2026-12-20T23:06:47.810205+00:00",
+  "owner_review": "pending"
+}
