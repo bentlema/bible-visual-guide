@@ -1,0 +1,13 @@
+{
+  "person_id": "shammua-son-of-zaccur",
+  "name": "Shammua",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/shammua-son-of-zaccur/profile",
+  "reference": "Numbers 13:4",
+  "prompt": "Shammua. Identity at Numbers 13:4. Son of Zaccur; sent to search Canaan for Reuben. Appearance, age, costume and pose are editorial choices. Facial structure: angular cheekbones with gently angled brows. Hair: closely cropped curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Angular cheekbones, gently angled brows, short dense cropped curls and a slim dark beard. Turn three quarters right in blue-grey linen. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-passover-shammua",
+  "dispatch_id": "20261220-numbers-passover-shammua-shammua-son-of-zaccur-v1",
+  "prompt_sha256": "b1e8f1797ec8ec72d3fcb04cf432720c2532381426d5a978296c579598545831",
+  "charged_at": "2026-12-20T15:58:35.548179+00:00"
+}

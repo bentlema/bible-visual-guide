@@ -1,0 +1,13 @@
+{
+  "person_id": "sabbath-stick-gatherer",
+  "name": "Man gathering sticks on the sabbath",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/sabbath-stick-gatherer/profile",
+  "reference": "Numbers 15:32",
+  "prompt": "Man gathering sticks on the sabbath. Identity at Numbers 15:32. Brought before Moses and Aaron, held in ward and put to death outside the camp. Appearance, age, costume and pose are editorial choices. Facial structure: rounded chin with level brows. Hair: closely cropped curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Closely cropped curls, compact rounded chin, level brows, faint stubble and weathered cheeks. Grey-brown tunic, even gaze and low diffuse daylight. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-passover-shammua",
+  "dispatch_id": "20261220-numbers-passover-shammua-sabbath-stick-gatherer-v1",
+  "prompt_sha256": "268a4ddef3f76dd30ef38e24af97e2da0616c17954d044903d8e0f93b680a47d",
+  "charged_at": "2026-12-20T15:58:35.373689+00:00"
+}
