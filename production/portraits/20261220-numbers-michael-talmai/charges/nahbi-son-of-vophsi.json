@@ -1,0 +1,13 @@
+{
+  "person_id": "nahbi-son-of-vophsi",
+  "name": "Nahbi",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/nahbi-son-of-vophsi/profile",
+  "reference": "Numbers 13:14",
+  "prompt": "Nahbi. Identity at Numbers 13:14. Son of Vophsi; sent to search Canaan for Naphtali. Appearance, age, costume and pose are editorial choices. Facial structure: broad forehead with arched brows. Hair: loose waves. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Give his loose waves a low side part that leaves his broad forehead visible. He faces forward with a short tapered beard, a relaxed mouth and a russet woven tunic. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-michael-talmai",
+  "dispatch_id": "20261220-numbers-michael-talmai-nahbi-son-of-vophsi-v1",
+  "prompt_sha256": "a6f476738b52281d815300680a01ab215e12c9e34c10ac4b65840932c5cc1132",
+  "charged_at": "2026-12-20T22:02:09.118240+00:00"
+}

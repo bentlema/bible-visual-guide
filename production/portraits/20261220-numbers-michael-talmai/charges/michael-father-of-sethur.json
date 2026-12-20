@@ -1,0 +1,13 @@
+{
+  "person_id": "michael-father-of-sethur",
+  "name": "Michael",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/michael-father-of-sethur/profile",
+  "reference": "Numbers 13:13",
+  "prompt": "Michael. Identity at Numbers 13:13. Named father of Sethur, who represents Asher. Appearance, age, costume and pose are editorial choices. Facial structure: angular cheekbones with arched brows. Hair: closely cropped curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Show an older man turned three-quarters left, with a long straight nose, silver-flecked close curls and fine lines at his temples. An ochre mantle falls low on his near shoulder. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-michael-talmai",
+  "dispatch_id": "20261220-numbers-michael-talmai-michael-father-of-sethur-v1",
+  "prompt_sha256": "1759fd1c291defd2ccf4dfb682f7b87ff733ee558f99aa77530a200cd3204370",
+  "charged_at": "2026-12-20T22:02:08.958488+00:00"
+}
