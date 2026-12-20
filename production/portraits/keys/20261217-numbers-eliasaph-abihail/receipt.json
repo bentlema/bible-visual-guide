@@ -1,0 +1,256 @@
+{
+  "scope": "20261217-numbers-eliasaph-abihail",
+  "source_commit": "52ba81adafaff4b1f1fa317c816d638908f5a05b",
+  "members": [
+    {
+      "person_id": "eliasaph-son-of-deuel",
+      "name": "Eliasaph",
+      "reference": "Numbers 1:14",
+      "original": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/originals/eliasaph-son-of-deuel.png",
+        "bytes": 3494253,
+        "sha256": "f21a2f93d26bc872dceff59c45cb61da645a5c094e3c96734368fd27ecb94d4e"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/receipts/eliasaph-son-of-deuel.json",
+        "bytes": 656,
+        "sha256": "39ffa9fe8a302576934820c3e38d7da63330e1636cefda969e0c3f84e52f92bb"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/charges/eliasaph-son-of-deuel.json",
+        "bytes": 1529,
+        "sha256": "7b8149d0543ebeb9013501db8bd86935564126a84b450b89f06165bc9ae480bb"
+      },
+      "key": "eliasaph-son-of-deuel-key.png",
+      "key_sha256": "7727437167bf8b53323a05d13ab4c928cc2ad3887ff1183a54eca9183a2806e1",
+      "original_dimensions": [
+        1147,
+        1372
+      ],
+      "key_dimensions": [
+        1147,
+        1480
+      ]
+    },
+    {
+      "person_id": "deuel-father-of-eliasaph",
+      "name": "Deuel",
+      "reference": "Numbers 1:14",
+      "original": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/originals/deuel-father-of-eliasaph.png",
+        "bytes": 3504536,
+        "sha256": "a8a959ead230c54c6ecf229827068ddc91667f151d690e109fe2b83b11948d0d"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/receipts/deuel-father-of-eliasaph.json",
+        "bytes": 665,
+        "sha256": "3757d5868435fd21ffaabd15d173b2672bf6232fcd0203dc9a946fdd6804372d"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/charges/deuel-father-of-eliasaph.json",
+        "bytes": 1572,
+        "sha256": "77800972bdc9ce14ae03b85792b11a0f68c8ba909048a4ba662c0440d1604563"
+      },
+      "key": "deuel-father-of-eliasaph-key.png",
+      "key_sha256": "8f6574b2838d3fc3f356fea76e4180b89ca69f30e66747223c67b43d4fbce8f9",
+      "original_dimensions": [
+        1199,
+        1312
+      ],
+      "key_dimensions": [
+        1199,
+        1420
+      ]
+    },
+    {
+      "person_id": "ahira-son-of-enan",
+      "name": "Ahira",
+      "reference": "Numbers 1:15",
+      "original": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/originals/ahira-son-of-enan.png",
+        "bytes": 3467050,
+        "sha256": "dfb331e4b41461aac532f04a88df823645aa0a8f88afba8b197172e93edd5cb5"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/receipts/ahira-son-of-enan.json",
+        "bytes": 644,
+        "sha256": "e38ba99db106c6e80dbc308cade336fb0ee02c5f9bc35f57ca563489f13623e4"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/charges/ahira-son-of-enan.json",
+        "bytes": 1520,
+        "sha256": "be6483dc4c0a312684e20b908a61006e9dfdbb443c4a7fe0dd566007a681222b"
+      },
+      "key": "ahira-son-of-enan-key.png",
+      "key_sha256": "bee82c9be0efc07323f608b4f9ad1dcc1c89b4f6a547f4486c728f60b53dde0d",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "enan-father-of-ahira",
+      "name": "Enan",
+      "reference": "Numbers 1:15",
+      "original": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/originals/enan-father-of-ahira.png",
+        "bytes": 3446035,
+        "sha256": "7f09952db1a12ec14a351bae53a4ed39e785493401c3bef1bf1e8c35be945247"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/receipts/enan-father-of-ahira.json",
+        "bytes": 653,
+        "sha256": "a3fbcca8baf6215a568ba179cf36695532516f61b76640f8241f47dc4c6e6691"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/charges/enan-father-of-ahira.json",
+        "bytes": 1533,
+        "sha256": "e190de204b1420987ae4e800d9995e8f9e37cd7dc50874391bbd26164a470f52"
+      },
+      "key": "enan-father-of-ahira-key.png",
+      "key_sha256": "6659bb87652e317b97da2e0afd1c3d71ef5d40232fb664a9c01669d0a8e7d43b",
+      "original_dimensions": [
+        1199,
+        1312
+      ],
+      "key_dimensions": [
+        1199,
+        1420
+      ]
+    },
+    {
+      "person_id": "eliasaph-son-of-lael",
+      "name": "Eliasaph",
+      "reference": "Numbers 3:24",
+      "original": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/originals/eliasaph-son-of-lael.png",
+        "bytes": 3521724,
+        "sha256": "d84142971c2222bde4d815d7a58bf6314bbdb2717264d79c04d7adcd5675141b"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/receipts/eliasaph-son-of-lael.json",
+        "bytes": 653,
+        "sha256": "b89380769e8e30b51dc0feeb02a7d70a33212a3e8f6d81d1874fe8a814972711"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/charges/eliasaph-son-of-lael.json",
+        "bytes": 1487,
+        "sha256": "b24d43af34326a78dc1087a71fd40f11ac7f062aaec7bcfcca0fa63fd9d30260"
+      },
+      "key": "eliasaph-son-of-lael-key.png",
+      "key_sha256": "9ea2912f13088516eebe108b5b71151184b8107fc272ddcf46ae725082454f87",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "lael",
+      "name": "Lael",
+      "reference": "Numbers 3:24",
+      "original": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/originals/lael.png",
+        "bytes": 3491855,
+        "sha256": "e82504295ee9e9edc1ea03d97c6e5c815f9cf26f69381177a6f0dfff2e03988e"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/receipts/lael.json",
+        "bytes": 605,
+        "sha256": "87082dfc26cc3657083748af36d0153dd39e3aab487edecf7e4e5568faec6f73"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/charges/lael.json",
+        "bytes": 1414,
+        "sha256": "8884c5073318bf717e195108a9cbd5eae078b98d5d3bcd79b806979c02a6c349"
+      },
+      "key": "lael-key.png",
+      "key_sha256": "fd8f0895db53b4068472734ba4d7168537c84ba8e6f2dd257737f5c46ac190d0",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "zuriel-son-of-abihail",
+      "name": "Zuriel",
+      "reference": "Numbers 3:35",
+      "original": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/replacements/originals/zuriel-son-of-abihail.png",
+        "bytes": 3642107,
+        "sha256": "81667272c111ddfa63728fd9f7a7dd409ac914395cbc61237329fb1879bda500"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/replacements/receipts/zuriel-son-of-abihail.json",
+        "bytes": 679,
+        "sha256": "5dc537629caa30095b8ae1b7fec58bc7ff0d6e4545926e0c51b054af56aff9d2"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/replacements/charges/zuriel-son-of-abihail.json",
+        "bytes": 1747,
+        "sha256": "e76a6d05a437acd35c740fce45c2119ea5aeae3c37decde1b9e405f98f708c0d"
+      },
+      "key": "zuriel-son-of-abihail-key.png",
+      "key_sha256": "8681760dbaacd7c4d157471f29e6acedfd434f8709c6b2dd8654838a224d8964",
+      "original_dimensions": [
+        1122,
+        1402
+      ],
+      "key_dimensions": [
+        1122,
+        1510
+      ]
+    },
+    {
+      "person_id": "abihail-father-of-zuriel",
+      "name": "Abihail",
+      "reference": "Numbers 3:35",
+      "original": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/replacements/originals/abihail-father-of-zuriel.png",
+        "bytes": 3512089,
+        "sha256": "f5a5fa09b5cb354cc2bc9dbe4a07881939217e77ed152655820167b8b3d9bb8c"
+      },
+      "receipt": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/replacements/receipts/abihail-father-of-zuriel.json",
+        "bytes": 688,
+        "sha256": "12890051e009f49b309fd63d3ee6e28a9802ea7c0f9a3905b5c79e7c7d255cc1"
+      },
+      "charge": {
+        "path": "production/portraits/20261217-numbers-eliasaph-abihail/replacements/charges/abihail-father-of-zuriel.json",
+        "bytes": 1779,
+        "sha256": "c9660efe985954f58782f25d558251e813b77a791af0f1847a8c2333d1ec50f4"
+      },
+      "key": "abihail-father-of-zuriel-key.png",
+      "key_sha256": "f2511b1c4ed6f5fe291f5941c13f22a4db5594cfb56b74f8ab78fb4da0b8facc",
+      "original_dimensions": [
+        1198,
+        1313
+      ],
+      "key_dimensions": [
+        1198,
+        1421
+      ]
+    }
+  ],
+  "comparison": {
+    "path": "comparison.jpg",
+    "bytes": 8443640,
+    "sha256": "82ebdffa78e0fcdf3d5fad45ca51acb0936006c58be2354047f39bfe8ac3390a"
+  },
+  "preview": {
+    "path": "preview.png",
+    "bytes": 1725548,
+    "sha256": "9dc300f01f1ab559206067eb27e6f27732ecb63bccdb61391b3bf736815a83c6"
+  }
+}
