@@ -1,0 +1,13 @@
+{
+  "person_id": "joseph-father-of-igal",
+  "name": "Joseph",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/joseph-father-of-igal/profile",
+  "reference": "Numbers 13:7",
+  "prompt": "Joseph. Identity at Numbers 13:7. Named father of Igal, who represents Issachar. Appearance, age, costume and pose are editorial choices. Facial structure: angular cheekbones with gently angled brows. Hair: closely cropped curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Keep his curls close to the head and the cheekbones prominent. Age lines at the mouth, a full closely clipped grey beard, warm brown mantle and direct gaze. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-zaccur-palti",
+  "dispatch_id": "20261220-numbers-zaccur-palti-joseph-father-of-igal-v1",
+  "prompt_sha256": "64993f0e9790e5ac5ccf4e8d0a41e9d2b77ca7409389db6bc0501aac7beee345",
+  "charged_at": "2026-12-20T18:02:30.331951+00:00"
+}

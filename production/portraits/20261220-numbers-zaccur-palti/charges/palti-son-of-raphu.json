@@ -1,0 +1,13 @@
+{
+  "person_id": "palti-son-of-raphu",
+  "name": "Palti",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/palti-son-of-raphu/profile",
+  "reference": "Numbers 13:9",
+  "prompt": "Palti. Identity at Numbers 13:9. Son of Raphu; sent to search Canaan for Benjamin. Appearance, age, costume and pose are editorial choices. Facial structure: broad forehead with arched brows. Hair: short waves. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Frame his broad forehead and pronounced arched eyebrows with short waves unevenly parted. Clean cheeks, short chin beard, muted blue-green tunic and a slight turn to the right. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-zaccur-palti",
+  "dispatch_id": "20261220-numbers-zaccur-palti-palti-son-of-raphu-v1",
+  "prompt_sha256": "ba5b060f48eb91544b93724e07f4ba58558fbe85aba19f34a2dd13ed8c41dbd4",
+  "charged_at": "2026-12-20T18:02:30.497499+00:00"
+}
