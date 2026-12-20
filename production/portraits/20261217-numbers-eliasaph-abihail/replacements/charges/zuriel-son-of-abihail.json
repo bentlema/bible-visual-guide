@@ -1,0 +1,16 @@
+{
+  "person_id": "zuriel-son-of-abihail",
+  "name": "Zuriel",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/zuriel-son-of-abihail/profile",
+  "reference": "Numbers 3:35",
+  "prompt": "Zuriel, one man. Identity at Numbers 3:35. Son of Abihail and chief of the families of Merari. Paint one unlettered vertical head-and-shoulders reference portrait. Appearance, age, pose and clothing are artistic choices. Facial structure: Square jaw and gently arched brows. Hair: Dark wavy hair brushed back. Brown eyes, warm brown complexion, mature adult; woven wool mantle over linen. Show a broad, square lower face under gently arched brows, a compact nose and dark hair brushed straight back. Close-cropped beard, muted ochre mantle, near-frontal gaze. Use transparent watercolor on warm paper with fine engraved-pen strokes, rich natural pigments and luminous daylight. Separate lit and shaded planes against a quiet wash. Keep the face large with anatomically plausible eyes and visible shoulders. No other people, narrative action, writing, insignia, modern accessories, border or halo.",
+  "replaces_dispatch_id": "20261217-numbers-eliasaph-abihail-zuriel-son-of-abihail-v1",
+  "replaces_charge_sha256": "29ea2418faabc9742722f577aeadfbd0bff8d5ccffa9d3c19203507ba026880f",
+  "replacement_authorization_blob": "b813ddfad70a8f3b1fef1aa7ef824bad31929cc5",
+  "scope": "20261220-numbers-zuriel-abihail-replacement",
+  "dispatch_id": "20261220-numbers-zuriel-abihail-replacement-zuriel-son-of-abihail-v1",
+  "prompt_sha256": "8aabd66257b12305b736c9000e3eba8b3f53363246075a72326b14d25d481daa",
+  "charged_at": "2026-12-20T14:39:04.321233+00:00"
+}
