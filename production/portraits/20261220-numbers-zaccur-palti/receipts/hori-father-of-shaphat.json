@@ -1,0 +1,14 @@
+{
+  "person_id": "hori-father-of-shaphat",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-zaccur-palti-hori-father-of-shaphat-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/cb524c31e429cbf66b2460f0c56c4edd59ab09e8",
+  "charge_sha256": "41dac4bc8f83a671d2e1d7a1cd525a64f10faaa5c4d3dea438215b835a57e1c9",
+  "original": {
+    "path": "production/portraits/20261220-numbers-zaccur-palti/originals/hori-father-of-shaphat.png",
+    "bytes": 3591413,
+    "sha256": "c3557575295feb2230a08d8f9aeaabc7524b171ce62f280270a5f5240eeaed5f"
+  },
+  "saved_at": "2026-12-20T17:06:31.046284+00:00",
+  "owner_review": "pending"
+}

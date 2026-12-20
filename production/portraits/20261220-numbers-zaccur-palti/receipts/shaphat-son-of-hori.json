@@ -1,0 +1,14 @@
+{
+  "person_id": "shaphat-son-of-hori",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-zaccur-palti-shaphat-son-of-hori-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/cb524c31e429cbf66b2460f0c56c4edd59ab09e8",
+  "charge_sha256": "886b34a56e0fa5b8ae849db8c7730dc7012b1186cad1c3e478d4a5d3d7d49533",
+  "original": {
+    "path": "production/portraits/20261220-numbers-zaccur-palti/originals/shaphat-son-of-hori.png",
+    "bytes": 3525273,
+    "sha256": "8002753d5975e12311b3ef94be35fcaca289f343f0614e96b17921f5d202bd4d"
+  },
+  "saved_at": "2026-12-20T17:06:18.780928+00:00",
+  "owner_review": "pending"
+}

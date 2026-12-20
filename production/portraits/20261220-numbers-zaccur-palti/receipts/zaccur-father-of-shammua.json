@@ -1,0 +1,14 @@
+{
+  "person_id": "zaccur-father-of-shammua",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-zaccur-palti-zaccur-father-of-shammua-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/cb524c31e429cbf66b2460f0c56c4edd59ab09e8",
+  "charge_sha256": "f82cb3f7de42d80f4ac3d6b71c01378bd94a3d0eb45641cbc57235d9ce620835",
+  "original": {
+    "path": "production/portraits/20261220-numbers-zaccur-palti/originals/zaccur-father-of-shammua.png",
+    "bytes": 3703167,
+    "sha256": "8144910ad9f67a6f87777b0754f174186c34a5f3e8ece61b0eabbf8d166cfd30"
+  },
+  "saved_at": "2026-12-20T17:06:21.474248+00:00",
+  "owner_review": "pending"
+}
