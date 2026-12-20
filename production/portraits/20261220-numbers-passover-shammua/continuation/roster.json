@@ -1,0 +1,25 @@
+{
+  "scope": "20261220-numbers-passover-shammua",
+  "source_checkpoint": "639b1e4cf4884f46d1ece46801a8ee40270ea956",
+  "workers": [
+    {
+      "execution": "/root/stick",
+      "session": "6b27fa73-c1d4-83e9-87c2-4b6d271121b1",
+      "staging_path_sha256": "641fc1979f5f3498e7a9b0d55e453260670017f6a97ab18be517e77411d1fbe9",
+      "claimant_sha256": "81abd60d3dd4ec71a47f67b8f0f334742850f2f47018ea574638eaf0b7db77c5",
+      "ids": [
+        "sabbath-stick-gatherer"
+      ]
+    },
+    {
+      "execution": "/root/shammua",
+      "session": "0f8b7437-ec00-4a0c-9212-25676126d8dd",
+      "staging_path_sha256": "be4de960855e61fcb8c23c1746b3947f810897b3bef7ee8cf9c4eab420fc53ed",
+      "claimant_sha256": "0829834c09c7d1c5ed1a0a108013f4c857d7676753f4c94f270bc00de50bbb69",
+      "ids": [
+        "shammua-son-of-zaccur"
+      ]
+    }
+  ],
+  "expires_at": "2026-12-20T16:55:00+00:00"
+}

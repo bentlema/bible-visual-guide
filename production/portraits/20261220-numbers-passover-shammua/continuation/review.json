@@ -1,0 +1,12 @@
+{
+  "scope": "20261220-numbers-passover-shammua",
+  "decision": "approved",
+  "reviewer": "/root/review",
+  "authorization_blob": "a3b8a5527e06cba539c5f8fcd93e969ce59a7f8c",
+  "inputs_blob": "7aa99b2070ee043c9c5dcae84443f0aef839f82a",
+  "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
+  "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+  "roster_sha256": "dcaf723ad57d22ac8b473e76fe458f98cb13176684b6d1bf3a615f0426760e1d",
+  "source_checkpoint": "639b1e4cf4884f46d1ece46801a8ee40270ea956",
+  "scope_of_review": "Fresh slots seven and eight only. Verified six saved original and charge hashes against receipts, exact live unused IDs, authorization and adapter pins, and both new directly confirmed private worker bindings."
+}
