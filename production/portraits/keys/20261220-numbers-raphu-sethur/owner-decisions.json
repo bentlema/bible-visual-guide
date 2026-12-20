@@ -1,0 +1,303 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-20T21:21:05Z",
+    "channel": "Private Walter ChatGPT conversation (direct owner picker response)",
+    "quote": "Approve Raphu through Sethur",
+    "review_index_blob": "ee3dd6e84fc7143174e047d9c3d0b3d555d211f0",
+    "reply_context": "Direct owner selection in response to the displayed pinned eight-person review packet. Approval message Sentinel_ad79d6fa848081919b4e12e54104e8be; review request Sentinel_6eb5a1605dac8191af69b81296d1c6b7."
+  },
+  "scope": "Eight displayed v1 likenesses in this packet only.",
+  "source_commit": "a48b3de7d78ecc60ac059ce6114b47939cf713cd",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261220-numbers-raphu-sethur/receipt.json",
+    "bytes": 9263,
+    "sha256": "4fc1d42fc521811dbe5187b62e43bf85bc5686c95be94eddb476e9fae0ab0ee9"
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261220-numbers-raphu-sethur/comparison.jpg",
+    "bytes": 7984241,
+    "sha256": "baf16e8079deaa7b7668be3014b5c97cb7379051fb0238b4d33a477fcebda4e7"
+  },
+  "reviewed_preview": {
+    "path": "production/portraits/keys/20261220-numbers-raphu-sethur/preview.png",
+    "bytes": 1573265,
+    "sha256": "2b3a9a3862caf1645d1146c6667c6ca705e48710af8cb0058c218daccdc4859b"
+  },
+  "review_commit": "94d7720edfad037f8bd61125929fe43436685db3",
+  "verified_against": "95863a113c9b7ae8b364c9643243adb3cbc7acf6",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "raphu-father-of-palti",
+      "name": "Raphu",
+      "reference": "Numbers 13:9",
+      "original": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/originals/raphu-father-of-palti.png",
+        "bytes": 3483629,
+        "sha256": "5011c9da696556ddceed7000f9574ab162187fc2ce05236ed963b80bec81db43"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/receipts/raphu-father-of-palti.json",
+        "bytes": 636,
+        "sha256": "1906cad19ece9b13dbc273b59262223157ddaffe4edec2c54b1dcd14b926fddc"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/charges/raphu-father-of-palti.json",
+        "bytes": 1406,
+        "sha256": "5b43a195ee9ab7bf814afa5b66b6eef6ff774a2c6fba8b83c10581c9239402f0"
+      },
+      "dispatch": "20261220-numbers-raphu-sethur-raphu-father-of-palti-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/raphu-father-of-palti/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-raphu-sethur/raphu-father-of-palti-key.png",
+        "bytes": 3140120,
+        "sha256": "39804ec7ceef46f31028d59e50cfe50eb37b43aa30fea88c678c6f0f30c89fb4"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "gaddiel-son-of-sodi",
+      "name": "Gaddiel",
+      "reference": "Numbers 13:10",
+      "original": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/originals/gaddiel-son-of-sodi.png",
+        "bytes": 3591778,
+        "sha256": "8f79c4fc16ffea610a08e271d1cbaa80f885977cce58f58d164ecfe17fa3d4cc"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/receipts/gaddiel-son-of-sodi.json",
+        "bytes": 642,
+        "sha256": "d7bd049629c768a25f4856cde15f827e740a0f20fa26742a7f22cd44088501bb"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/charges/gaddiel-son-of-sodi.json",
+        "bytes": 1394,
+        "sha256": "88ab5e3ccb270f78af4c3c0f1ed2579c6ccdcd99e53daf6e24f983b759c786f8"
+      },
+      "dispatch": "20261220-numbers-raphu-sethur-gaddiel-son-of-sodi-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/gaddiel-son-of-sodi/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-raphu-sethur/gaddiel-son-of-sodi-key.png",
+        "bytes": 3227868,
+        "sha256": "7fed6152b635ba83647627eb21f38fd00ad0648b79fb94fd9b59bf8a95683f0c"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "sodi-father-of-gaddiel",
+      "name": "Sodi",
+      "reference": "Numbers 13:10",
+      "original": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/originals/sodi-father-of-gaddiel.png",
+        "bytes": 3671792,
+        "sha256": "10aa137d80ec53e0449a33b65bf4eea285b5ec69a25fbe2097687c0a9eab31fa"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/receipts/sodi-father-of-gaddiel.json",
+        "bytes": 651,
+        "sha256": "3dbd364a24ed100d021cb2929d2f81a1d58169668ac8757a4852e3336237a67a"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/charges/sodi-father-of-gaddiel.json",
+        "bytes": 1405,
+        "sha256": "88102f7fb3f7253054a5737f9e96685e29d39e38bd563b97d773cc2f1ebe2c1d"
+      },
+      "dispatch": "20261220-numbers-raphu-sethur-sodi-father-of-gaddiel-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/sodi-father-of-gaddiel/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-raphu-sethur/sodi-father-of-gaddiel-key.png",
+        "bytes": 3350108,
+        "sha256": "cb5aa0f84462dedf118a7c46739c740707c95807ad7734b07644417f11699810"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "gaddi-son-of-susi",
+      "name": "Gaddi",
+      "reference": "Numbers 13:11",
+      "original": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/originals/gaddi-son-of-susi.png",
+        "bytes": 3315125,
+        "sha256": "476791bca5fac3eafd233fd8b520b1e853069a0214e8e7c3f6e6cfba7d53667d"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/receipts/gaddi-son-of-susi.json",
+        "bytes": 636,
+        "sha256": "bdaae7fd7ef6bf5cd2f97043c4de506ba990b088386e7a81666d5d6254a59cbd"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/charges/gaddi-son-of-susi.json",
+        "bytes": 1408,
+        "sha256": "90f12088da40d3b30873f77482992002f246d99f37a6e5bb4d97af5ee71f42a7"
+      },
+      "dispatch": "20261220-numbers-raphu-sethur-gaddi-son-of-susi-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/gaddi-son-of-susi/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-raphu-sethur/gaddi-son-of-susi-key.png",
+        "bytes": 3032725,
+        "sha256": "6b7c11b910f010b6c20c97339db6233925115a835750fba0d5eba4e16ee09428"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "susi-father-of-gaddi",
+      "name": "Susi",
+      "reference": "Numbers 13:11",
+      "original": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/originals/susi-father-of-gaddi.png",
+        "bytes": 3416079,
+        "sha256": "c31d2de0807f4e95f3a4e92cb75d23069bc01f3268f5d1a091487b434089efd7"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/receipts/susi-father-of-gaddi.json",
+        "bytes": 645,
+        "sha256": "bb3fe3203b260bc3134823ae17d92000cc974d6effbccc3cd9fd30cc4e044843"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/charges/susi-father-of-gaddi.json",
+        "bytes": 1402,
+        "sha256": "7d85d54249aa34ebf6ef609f316d0849c45304fd1c76ad204df4077ca64d1528"
+      },
+      "dispatch": "20261220-numbers-raphu-sethur-susi-father-of-gaddi-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/susi-father-of-gaddi/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-raphu-sethur/susi-father-of-gaddi-key.png",
+        "bytes": 3105649,
+        "sha256": "f42abafded4b07edf3bf80f98cace1027ee3608f319d5c95a22e6a04b3f7d186"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ammiel-son-of-gemalli",
+      "name": "Ammiel",
+      "reference": "Numbers 13:12",
+      "original": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/originals/ammiel-son-of-gemalli.png",
+        "bytes": 3425343,
+        "sha256": "9df6a3a913d6d69ca286d32d24949d1dcc1d80ae4357d8a43b655a3612637bd1"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/receipts/ammiel-son-of-gemalli.json",
+        "bytes": 648,
+        "sha256": "ea70455f1dec2b9ec223e7572586d2e7e1da5786d88fee49adeed26564177943"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/charges/ammiel-son-of-gemalli.json",
+        "bytes": 1427,
+        "sha256": "1fbb6162a3795afeec491daf4f08dffb5a0fe8f301bbff28eeabca7419983c22"
+      },
+      "dispatch": "20261220-numbers-raphu-sethur-ammiel-son-of-gemalli-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/ammiel-son-of-gemalli/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-raphu-sethur/ammiel-son-of-gemalli-key.png",
+        "bytes": 3110445,
+        "sha256": "a80c71871662309fdc027ff6ecc39f8497840bd67b129f0c91648c164b2c7669"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "gemalli-father-of-ammiel",
+      "name": "Gemalli",
+      "reference": "Numbers 13:12",
+      "original": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/originals/gemalli-father-of-ammiel.png",
+        "bytes": 3488990,
+        "sha256": "3a9c347bfe1ae75dad85ccfb5f46db4268fcc4fb946940f4ad19b382c61b4062"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/receipts/gemalli-father-of-ammiel.json",
+        "bytes": 657,
+        "sha256": "e7477e86ec33cbeaec1dca27f7a54fa2b1b3aee340727ea81e6a939fab355de9"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/charges/gemalli-father-of-ammiel.json",
+        "bytes": 1400,
+        "sha256": "6ba97e2f32f1e71186c2f73255fc29a62d905179d5eac2660e7786bf218e638e"
+      },
+      "dispatch": "20261220-numbers-raphu-sethur-gemalli-father-of-ammiel-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/gemalli-father-of-ammiel/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-raphu-sethur/gemalli-father-of-ammiel-key.png",
+        "bytes": 3138313,
+        "sha256": "e42de7275df83d0c26bbe75e534b1985568651e17bee08939f14f22a819cd325"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "sethur-son-of-michael",
+      "name": "Sethur",
+      "reference": "Numbers 13:13",
+      "original": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/originals/sethur-son-of-michael.png",
+        "bytes": 3494176,
+        "sha256": "85ac61e8fbb17c6c3c832fc9ef6bad143d1ff185ac09a08c53c46060e6b3beae"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/receipts/sethur-son-of-michael.json",
+        "bytes": 648,
+        "sha256": "62be15b84453cc7170ca80efb7c52803cebe27524ad6ec81c4dc5d04878d5451"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-raphu-sethur/charges/sethur-son-of-michael.json",
+        "bytes": 1411,
+        "sha256": "b0733a428280f20df8b100fd7914380e05bf6346a4811e54b67e310661d08769"
+      },
+      "dispatch": "20261220-numbers-raphu-sethur-sethur-son-of-michael-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/sethur-son-of-michael/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-raphu-sethur/sethur-son-of-michael-key.png",
+        "bytes": 3187189,
+        "sha256": "3366a9176f9299c5a2d6af0bf6f64cdbf13683e371978792a0b27c80b492c072"
+      }
+    }
+  ]
+}
