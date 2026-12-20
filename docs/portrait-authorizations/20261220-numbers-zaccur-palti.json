@@ -1,0 +1,28 @@
+{
+  "id": "20261220-numbers-zaccur-palti",
+  "source_commit": "8d8531c44bed579e5a7924ba6440d13a8d7b66bb",
+  "owner_direction": "Okay, while we wait for a solution to s3 uploads, let's keep going with production of portraits, and ask me for review and approval when there are batches of 8 ready. I will revisit the upload to s3 solution with you soon.",
+  "owner_message_id": "Sentinel_2c50552f8ef08191a4c52e96296f3971",
+  "owner_decision_at": "2026-12-17T11:47:02-07:00",
+  "preceding_offer_message_id": "Sentinel_c9f7968ab6148191b1b4b0621876c653",
+  "max_calls": 8,
+  "per_person": 1,
+  "kind": "owner scope only, not a dispatch receipt",
+  "selection": "Eight consecutive eligible first portraits in Numbers registry order following the Passover–Shammua packet. One initial call per identity. Submit all eight verified versions together.",
+  "batch": [
+    {
+      "book": "numbers",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "ids": [
+        "zaccur-father-of-shammua",
+        "shaphat-son-of-hori",
+        "hori-father-of-shaphat",
+        "caleb-son-of-jephunneh",
+        "jephunneh-father-of-caleb",
+        "igal-son-of-joseph",
+        "joseph-father-of-igal",
+        "palti-son-of-raphu"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,81 @@
+{
+  "scope": "20261220-numbers-zaccur-palti",
+  "source_commit": "8d8531c44bed579e5a7924ba6440d13a8d7b66bb",
+  "stage": "Eight pinned v1 profiles. Every image call requires a separate charge published to main.",
+  "groups": [
+    [
+      {
+        "person_id": "zaccur-father-of-shammua",
+        "name": "Zaccur",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/zaccur-father-of-shammua/profile",
+        "reference": "Numbers 13:4",
+        "prompt": "Zaccur. Identity at Numbers 13:4. Named father of Shammua, who represents Reuben. Appearance, age, costume and pose are editorial choices. Facial structure: rounded chin with wide-set brows. Hair: closely cropped curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Show an older man with silver at the temples of his cropped curls, a full salt-and-pepper beard and a soft flax mantle. Three-quarter turn to the right. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "shaphat-son-of-hori",
+        "name": "Shaphat",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/shaphat-son-of-hori/profile",
+        "reference": "Numbers 13:5",
+        "prompt": "Shaphat. Identity at Numbers 13:5. Son of Hori; sent to search Canaan for Simeon. Appearance, age, costume and pose are editorial choices. Facial structure: square jaw with gently angled brows. Hair: thick curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Dense dark curls crown a broad, square jaw with a short beard that leaves its outline clear. His left shoulder is forward; muted brick-red fabric. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "hori-father-of-shaphat",
+        "name": "Hori",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/hori-father-of-shaphat/profile",
+        "reference": "Numbers 13:5",
+        "prompt": "Hori. Identity at Numbers 13:5. Named father of Shaphat, who represents Simeon. Appearance, age, costume and pose are editorial choices. Facial structure: angular cheekbones with arched brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Long dark waves streaked with grey lie behind the ears, framing angular cheeks and arched brows. Show a slight left turn, light stubble and a dark olive wrap. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "caleb-son-of-jephunneh",
+        "name": "Caleb",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/caleb-son-of-jephunneh/profile",
+        "reference": "Numbers 13:6",
+        "prompt": "Caleb. Identity at Numbers 13:6. Son of Jephunneh, sent to search Canaan for Judah. Appearance, age, costume and pose are editorial choices. Facial structure: rounded chin with gently angled brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Shoulder-length dark waves and an open, clean-shaven face with a rounded chin. Level gaze toward the viewer, sun across one cheek, ochre tunic. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "jephunneh-father-of-caleb",
+        "name": "Jephunneh",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/jephunneh-father-of-caleb/profile",
+        "reference": "Numbers 13:6",
+        "prompt": "Jephunneh. Identity at Numbers 13:6. Named father of Caleb, who represents Judah. Appearance, age, costume and pose are editorial choices. Facial structure: narrow jaw with level brows. Hair: thick curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. A slim lower face with a tapered silver-flecked beard and thick, high curls. Show a mature adult in a deep indigo mantle, gazing to the right. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "igal-son-of-joseph",
+        "name": "Igal",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/igal-son-of-joseph/profile",
+        "reference": "Numbers 13:7",
+        "prompt": "Igal. Identity at Numbers 13:7. Son of Joseph; sent to search Canaan for Issachar. Appearance, age, costume and pose are editorial choices. Facial structure: broad forehead with gently angled brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Dark, loose waves are swept back from a broad forehead, above gently angled brows. A short moustache and light chin beard, green-grey fabric, face turned left. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "joseph-father-of-igal",
+        "name": "Joseph",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/joseph-father-of-igal/profile",
+        "reference": "Numbers 13:7",
+        "prompt": "Joseph. Identity at Numbers 13:7. Named father of Igal, who represents Issachar. Appearance, age, costume and pose are editorial choices. Facial structure: angular cheekbones with gently angled brows. Hair: closely cropped curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Keep his curls close to the head and the cheekbones prominent. Age lines at the mouth, a full closely clipped grey beard, warm brown mantle and direct gaze. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "palti-son-of-raphu",
+        "name": "Palti",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/palti-son-of-raphu/profile",
+        "reference": "Numbers 13:9",
+        "prompt": "Palti. Identity at Numbers 13:9. Son of Raphu; sent to search Canaan for Benjamin. Appearance, age, costume and pose are editorial choices. Facial structure: broad forehead with arched brows. Hair: short waves. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Frame his broad forehead and pronounced arched eyebrows with short waves unevenly parted. Clean cheeks, short chin beard, muted blue-green tunic and a slight turn to the right. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      }
+    ]
+  ]
+}

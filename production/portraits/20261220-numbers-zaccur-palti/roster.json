@@ -1,0 +1,39 @@
+{
+  "scope": "20261220-numbers-zaccur-palti",
+  "source_checkpoint": "8d8531c44bed579e5a7924ba6440d13a8d7b66bb",
+  "workers": [
+    {
+      "execution": "/root/stick",
+      "session": "dfa4c07371504878af6a37c974d3e567",
+      "staging_path_sha256": "94f33d6ee3c39653fa8009d576ac5b6ad7a741af5a4e615d856dc1f57a6a43c5",
+      "claimant_sha256": "edbc7e4a5ffda1c713d51a26e5245953d473eecafd751199ea285218e6bf08b8",
+      "ids": [
+        "zaccur-father-of-shammua",
+        "caleb-son-of-jephunneh",
+        "joseph-father-of-igal"
+      ]
+    },
+    {
+      "execution": "/root/shammua",
+      "session": "fa7172af-9dcc-482c-9a3c-1deff4a14cd6",
+      "staging_path_sha256": "621c726d9d03c91eaf6b4ccbacf0874e2e18ba57b9495f6c20f7ef141d30b679",
+      "claimant_sha256": "7c53f17c45db69b5c0cdcac156a5ea2bc1a46d1052297dd340dfecd64d73ef3e",
+      "ids": [
+        "shaphat-son-of-hori",
+        "jephunneh-father-of-caleb",
+        "palti-son-of-raphu"
+      ]
+    },
+    {
+      "execution": "/root/throughput",
+      "session": "4307a522-791c-4e2a-b650-af014f38fb9b",
+      "staging_path_sha256": "c30b0d98a957d81f853f4d2c5ab6da5f3aad5d2ad9ca7ed439bf01b8f52a99cc",
+      "claimant_sha256": "e0e0295d876807463231614d97b8b871485e469bd58fe798f83c54df2f165a75",
+      "ids": [
+        "hori-father-of-shaphat",
+        "igal-son-of-joseph"
+      ]
+    }
+  ],
+  "expires_at": "2026-12-20T17:08:00+00:00"
+}
