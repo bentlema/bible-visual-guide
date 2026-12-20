@@ -3,10 +3,10 @@
   "source_checkpoint": "b7d931c3392dc7b14155562045850b69a6bc52db",
   "workers": [
     {
-      "execution": "/root/painter_a",
-      "session": "painter-a-jmgq6v13",
-      "staging_path_sha256": "fc92d7de59f3ceee7a1d988bfc78fb2d01279652378ef6487f5fb7f345809d84",
-      "claimant_sha256": "7c6dfd6c9b4cbd96d2c6a2ff201aca430eef2003716228b6c8983913386c94a2",
+      "execution": "/root/gemalli",
+      "session": "dec105d8-2c4d-4e68-80fa-7f31a8ecdc21",
+      "staging_path_sha256": "8bf7870c3c902832e2e19a18a8c47dc637df42724b84c8d44db9ea0588ba25b8",
+      "claimant_sha256": "1cb882cc6a1dc168ba3ce32aa205dc4008997fb257dfdcc3c6e71be689e71574",
       "ids": [
         "raphu-father-of-palti",
         "gaddi-son-of-susi",
@@ -14,10 +14,10 @@
       ]
     },
     {
-      "execution": "/root/painter_b",
-      "session": "87e7fbb7-e7c4-44e3-a9c5-1ba21d2f63e7",
-      "staging_path_sha256": "8c7499fa3947df285587ed728472375a97ec2ffb87f714f762ebc2c84dc88356",
-      "claimant_sha256": "84fab8c2ebac3b43f10a722c1902ab4391602300c7f77c3413d8416c7c962506",
+      "execution": "/root/sethur",
+      "session": "7b03e9cc-702e-4b3f-b0e6-323bb36da63f",
+      "staging_path_sha256": "4e06bf65652db32f1eb9350972299924022437cc3748eef050069e2cea67e2c0",
+      "claimant_sha256": "ce4c10a595e83173ebbf0770970c27047d830cd70364942cc72b05e8da7d2f3a",
       "ids": [
         "gaddiel-son-of-sodi",
         "susi-father-of-gaddi",
@@ -35,5 +35,5 @@
       ]
     }
   ],
-  "expires_at": "2026-12-20T20:54:44Z"
+  "expires_at": "2026-12-20T21:54:43Z"
 }

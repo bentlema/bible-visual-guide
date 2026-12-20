@@ -1,12 +1,12 @@
 {
   "scope": "20261220-numbers-raphu-sethur",
   "decision": "approved",
-  "reviewer": "/root/review",
+  "reviewer": "/root/reviewer",
   "authorization_blob": "d6f2d69f4ee0cae0152ae072337f81585e3baccd",
   "inputs_blob": "1bedeace0b68eba3740e57b797cb37e30f737fb1",
   "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
   "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
-  "roster_sha256": "106d6ffa51b4cac3a38f089e51eee16d16d8063d61263b09c91b1812071c67ee",
+  "roster_sha256": "1df489622767a716aa8a5fca727efddaa605575515ce5aed21ed6ae9985d68a1",
   "source_checkpoint": "b7d931c3392dc7b14155562045850b69a6bc52db",
-  "scope_of_review": "The independent reviewer verified the eight consecutive registry positions, three prior saves, five unused slots, unchanged recovery trees and owner decisions, then directly authenticated all three renewed worker bindings and checked the exact roster bytes."
+  "scope_of_review": "Independently verified eight ordered slots, six spent and saved identities, two unused identities, unchanged recovery and approval trees, and directly authenticated both active painters against these exact roster bytes."
 }
