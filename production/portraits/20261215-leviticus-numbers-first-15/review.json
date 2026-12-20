@@ -1,9 +1,0 @@
-{
-  "scope": "20261215-leviticus-numbers-first-15",
-  "decision": "approved",
-  "reviewer": "000003 foreground independent reviewer /root/review",
-  "adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
-  "inputs_blob": "a6378968ed1b640670a3bb7678355e56d5ed1f72",
-  "source_checkpoint": "92977121d3c1824b4d2fca59fd883ea312c45312",
-  "scope_of_review": "All 15 authorized v1 prompt inputs, registry pins, historical manifests and charges, adapter charge/save implementation. Owner likeness review follows original preservation."
-}
