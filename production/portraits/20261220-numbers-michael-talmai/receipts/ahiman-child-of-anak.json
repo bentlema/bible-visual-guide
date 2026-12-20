@@ -1,0 +1,14 @@
+{
+  "person_id": "ahiman-child-of-anak",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-michael-talmai-ahiman-child-of-anak-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/3e925ac5c7f3a88d0c3eff8715337492473e5c83",
+  "charge_sha256": "5fd58a2b3fdf065b74b4b32f061c3048dd30d0bb1ffeb0902fed0152fc60773d",
+  "original": {
+    "path": "production/portraits/20261220-numbers-michael-talmai/originals/ahiman-child-of-anak.png",
+    "bytes": 3501842,
+    "sha256": "05a3928eb61eea7359eb46ec9c6f9556e38ec4cf69507b17f3e2cb03c8afa858"
+  },
+  "saved_at": "2026-12-20T23:06:55.198055+00:00",
+  "owner_review": "pending"
+}
