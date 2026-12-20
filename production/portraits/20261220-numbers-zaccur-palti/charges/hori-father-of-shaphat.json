@@ -1,0 +1,13 @@
+{
+  "person_id": "hori-father-of-shaphat",
+  "name": "Hori",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/hori-father-of-shaphat/profile",
+  "reference": "Numbers 13:5",
+  "prompt": "Hori. Identity at Numbers 13:5. Named father of Shaphat, who represents Simeon. Appearance, age, costume and pose are editorial choices. Facial structure: angular cheekbones with arched brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Long dark waves streaked with grey lie behind the ears, framing angular cheeks and arched brows. Show a slight left turn, light stubble and a dark olive wrap. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-zaccur-palti",
+  "dispatch_id": "20261220-numbers-zaccur-palti-hori-father-of-shaphat-v1",
+  "prompt_sha256": "a699804e14861a712fa9631f7f82c0c167a1021a53e0fe7d61db57b5c98e9121",
+  "charged_at": "2026-12-20T17:01:22.843228+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "person_id": "zaccur-father-of-shammua",
+  "name": "Zaccur",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/zaccur-father-of-shammua/profile",
+  "reference": "Numbers 13:4",
+  "prompt": "Zaccur. Identity at Numbers 13:4. Named father of Shammua, who represents Reuben. Appearance, age, costume and pose are editorial choices. Facial structure: rounded chin with wide-set brows. Hair: closely cropped curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Show an older man with silver at the temples of his cropped curls, a full salt-and-pepper beard and a soft flax mantle. Three-quarter turn to the right. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-zaccur-palti",
+  "dispatch_id": "20261220-numbers-zaccur-palti-zaccur-father-of-shammua-v1",
+  "prompt_sha256": "e3c5772797f24f078d80cec2c2ab6365f086a294c82283345f08ea892f3f28af",
+  "charged_at": "2026-12-20T17:01:22.242409+00:00"
+}
