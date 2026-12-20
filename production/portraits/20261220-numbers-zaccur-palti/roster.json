@@ -3,10 +3,10 @@
   "source_checkpoint": "8d8531c44bed579e5a7924ba6440d13a8d7b66bb",
   "workers": [
     {
-      "execution": "/root/stick",
-      "session": "dfa4c07371504878af6a37c974d3e567",
-      "staging_path_sha256": "94f33d6ee3c39653fa8009d576ac5b6ad7a741af5a4e615d856dc1f57a6a43c5",
-      "claimant_sha256": "edbc7e4a5ffda1c713d51a26e5245953d473eecafd751199ea285218e6bf08b8",
+      "execution": "/root/zaccur",
+      "session": "b95a5fa6-c8b6-4ce4-b060-ac99aa693591",
+      "staging_path_sha256": "e0299fef70c95c1714033313cd91228345dcc71c0e57bf0b0b9a23943eb3e2b7",
+      "claimant_sha256": "58b48b30a86e0cfa6289c1d85b9b80a3fa94f9482bfac6b1974a1b575849119c",
       "ids": [
         "zaccur-father-of-shammua",
         "caleb-son-of-jephunneh",
@@ -14,10 +14,10 @@
       ]
     },
     {
-      "execution": "/root/shammua",
-      "session": "fa7172af-9dcc-482c-9a3c-1deff4a14cd6",
-      "staging_path_sha256": "621c726d9d03c91eaf6b4ccbacf0874e2e18ba57b9495f6c20f7ef141d30b679",
-      "claimant_sha256": "7c53f17c45db69b5c0cdcac156a5ea2bc1a46d1052297dd340dfecd64d73ef3e",
+      "execution": "/root/shaphat",
+      "session": "74d55e79-8639-4b2b-8dae-af4e149d5831",
+      "staging_path_sha256": "29b420c5ac0a6624bd649f4de4795d130101ca3789ad4bc7c58b0a240086560e",
+      "claimant_sha256": "337944ab3a738fcb21503da0e6354523fc130e6612ed80bd3bd847cfebecf636",
       "ids": [
         "shaphat-son-of-hori",
         "jephunneh-father-of-caleb",
@@ -25,15 +25,15 @@
       ]
     },
     {
-      "execution": "/root/throughput",
-      "session": "4307a522-791c-4e2a-b650-af014f38fb9b",
-      "staging_path_sha256": "c30b0d98a957d81f853f4d2c5ab6da5f3aad5d2ad9ca7ed439bf01b8f52a99cc",
-      "claimant_sha256": "e0e0295d876807463231614d97b8b871485e469bd58fe798f83c54df2f165a75",
+      "execution": "/root/hori",
+      "session": "daabd023-0255-455e-95d7-6517548c313b",
+      "staging_path_sha256": "4d70ba370f55e53c14a86dd20cb0345fa66864976534f69d2b5a93258952c88e",
+      "claimant_sha256": "1ed19d0bdbe5725d1107d6235ba0c5eac14741f3bbf4b06f69899fc05bc63960",
       "ids": [
         "hori-father-of-shaphat",
         "igal-son-of-joseph"
       ]
     }
   ],
-  "expires_at": "2026-12-20T17:08:00+00:00"
+  "expires_at": "2026-12-20T17:56:48+00:00"
 }

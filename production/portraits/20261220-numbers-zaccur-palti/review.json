@@ -1,12 +1,12 @@
 {
   "scope": "20261220-numbers-zaccur-palti",
   "decision": "approved",
-  "reviewer": "/root/review",
+  "reviewer": "/root/reviewer",
   "authorization_blob": "9094f55e4975f6e022f60ca456db2c6dcac6cb6c",
   "inputs_blob": "a9c7a9cf640a81265c96adc646a9a8dd7312fcb8",
   "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
   "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
-  "roster_sha256": "bbbe1abe7ced08c6ca60110d79ea93d4cb31ffd843fa2c531f009dfae30fd07c",
+  "roster_sha256": "a99b1b87dee7ec0b75199b558b23b3f25be7611e2c92955250eec4648eec7f56",
   "source_checkpoint": "8d8531c44bed579e5a7924ba6440d13a8d7b66bb",
-  "scope_of_review": "Verified live Numbers registry order and exclusions, approved three disjoint worker sessions and fresh claimant/staging pins, source-bound authorized eight prompts, sibling distinctions, references and all 24 preceding charge, receipt and original Git blobs."
+  "scope_of_review": "Renewed three worker bindings only. Independently checked eight authorized identities in live roster order, disjoint allocations, unique sessions, worker staging and claimant fingerprints and expiry; authorization and exact input blob pins match the admitted originals. Original admission review remains recorded at b447cd8c57857a297e10df8bf3c08082f26817e1."
 }
