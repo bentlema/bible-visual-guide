@@ -1,0 +1,12 @@
+{
+  "scope": "20261220-numbers-michael-talmai",
+  "decision": "approved",
+  "reviewer": "/root/reviewer",
+  "authorization_blob": "a3f815fa24637bd729781347d3d78b10c453ef46",
+  "inputs_blob": "ed00f02df110e464c67241add22ba4b31079f279",
+  "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
+  "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+  "roster_sha256": "cf096d212daa9ebcef4259f476b53a5646c5c451247ea6ebc144130fb850cbb7",
+  "source_checkpoint": "94d7720edfad037f8bd61125929fe43436685db3",
+  "scope_of_review": "Independent reviewer checked the preceding eight verified saves and review packet, live eligible roster order, prior charges and holds, eight pinned profiles and all three directly confirmed fresh worker bindings. Approved these exact authorization, inputs and roster bytes."
+}
