@@ -1,0 +1,303 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-20T21:18:51Z",
+    "channel": "Private Walter ChatGPT conversation (direct owner picker response)",
+    "quote": "Approve Passover through Shammua",
+    "review_index_blob": "18d7b63abcd20e4b223bc0ed2fb99c378bf1de6a",
+    "reply_context": "Direct owner selection in response to the displayed pinned eight-person review packet. Approval message Sentinel_fe22bb87c9f88191a1852dba20c75000; review request Sentinel_69100967d96c8191be6610d7661dd5d8."
+  },
+  "scope": "Eight displayed v1 likenesses in this packet only.",
+  "source_commit": "8d8531c44bed579e5a7924ba6440d13a8d7b66bb",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261220-numbers-passover-shammua/receipt.json",
+    "bytes": 9435,
+    "sha256": "8ed93c8d0099f154819b0b2984bc05f45b3747b23a59fa8c5c45f2c3ca9f6bf1"
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261220-numbers-passover-shammua/comparison.jpg",
+    "bytes": 8036716,
+    "sha256": "a19e208f738a902ccef4aacb7e4bff80d0aa83fd2ac919dabb609402a31ba0d1"
+  },
+  "reviewed_preview": {
+    "path": "production/portraits/keys/20261220-numbers-passover-shammua/preview.png",
+    "bytes": 1607696,
+    "sha256": "41bc8cc0605f1a86e7ca65a63fb7311e65009d41bd3b22ddb3883b20b7d54da1"
+  },
+  "review_commit": "334baa6b94c4f530f1ceb61ae9012cd67ed9fe4c",
+  "verified_against": "51b7f5ba949810a316776e1847ea4ad874872c59",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "unnamed-deceased-man-passover",
+      "name": "Unnamed deceased man at the Passover",
+      "reference": "Numbers 9:6",
+      "original": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/originals/unnamed-deceased-man-passover.png",
+        "bytes": 3402520,
+        "sha256": "2d691e56a728836fe70c1d1aca18a3bbb6665ad0a393f3dc75410ffd2cdcaa8a"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/receipts/unnamed-deceased-man-passover.json",
+        "bytes": 680,
+        "sha256": "96eb5ea4ecaadc451683481a5a4093a8b4454568a7c0b9b106f545d22462c9fe"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/charges/unnamed-deceased-man-passover.json",
+        "bytes": 1558,
+        "sha256": "69131a7779def4f072e6b5f6c1f4f531484beef9ef15dc5439933de6bc449ca5"
+      },
+      "dispatch": "20261220-numbers-passover-shammua-unnamed-deceased-man-passover-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/unnamed-deceased-man-passover/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-passover-shammua/unnamed-deceased-man-passover-key.png",
+        "bytes": 3122182,
+        "sha256": "a3eda993687bc9a1976e909ff202cd39553583af2afe616b2be4330fe5b22d70"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "hobab-son-of-raguel",
+      "name": "Hobab",
+      "reference": "Numbers 10:29",
+      "original": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/originals/hobab-son-of-raguel.png",
+        "bytes": 3411783,
+        "sha256": "f75541bd0eab30f134aabe2da9e74f9af39522be9489abd0bdb921e539f953cf"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/receipts/hobab-son-of-raguel.json",
+        "bytes": 650,
+        "sha256": "e47e7992eaf618dacd60de15e2f38c9db781399fe576a1a19250fbe655232abe"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/charges/hobab-son-of-raguel.json",
+        "bytes": 1576,
+        "sha256": "02f1ed909902cc145be4cd0ee2cbd35c83bdc6128d482547d660e54e9dd98182"
+      },
+      "dispatch": "20261220-numbers-passover-shammua-hobab-son-of-raguel-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/hobab-son-of-raguel/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-passover-shammua/hobab-son-of-raguel-key.png",
+        "bytes": 3076327,
+        "sha256": "ac3904d3134a6964d320628b73fc2ae0154ad17394b95491d588b8aa2492b2ff"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "eldad",
+      "name": "Eldad",
+      "reference": "Numbers 11:26",
+      "original": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/originals/eldad.png",
+        "bytes": 3581591,
+        "sha256": "e360c97ce4baa1b8d8ca196d4e44c14183314867189a94b018af3c4f3d26fae0"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/receipts/eldad.json",
+        "bytes": 608,
+        "sha256": "1ec61f5ab230151fb2cac3cf0fd62512916dae19f63715b590f5b4edad7e9a48"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/charges/eldad.json",
+        "bytes": 1356,
+        "sha256": "8e5a60ad31a0fb59a808b97bffbfdee8d8381960315a8d2763c28e1da62e5300"
+      },
+      "dispatch": "20261220-numbers-passover-shammua-eldad-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/eldad/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-passover-shammua/eldad-key.png",
+        "bytes": 3282937,
+        "sha256": "4bc9e9706d18a05532f3d680114c70822701f587376c5af14858adfa620dc423"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "medad",
+      "name": "Medad",
+      "reference": "Numbers 11:26",
+      "original": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/originals/medad.png",
+        "bytes": 3422095,
+        "sha256": "3c36cfa42c1b7699ecaaf844389f586d933c67814bba6aacacefde57391cff1b"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/receipts/medad.json",
+        "bytes": 608,
+        "sha256": "ae8dba2f06e7f6ee0baadcc410b24624b3fa4a2a2716003f422748a7cbbf7f71"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/charges/medad.json",
+        "bytes": 1324,
+        "sha256": "87984bdea009dffdef4f51f92f07bad505eb21e775b8cb5562814804ed8320b8"
+      },
+      "dispatch": "20261220-numbers-passover-shammua-medad-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/medad/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-passover-shammua/medad-key.png",
+        "bytes": 3116667,
+        "sha256": "f5523857dbb117915cbcc2880f8052d0fd8b077d2dafc2af1fc5a4c13bda1c22"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "young-man-who-reported-prophesying",
+      "name": "Young man who reported the prophesying",
+      "reference": "Numbers 11:27",
+      "original": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/originals/young-man-who-reported-prophesying.png",
+        "bytes": 3384625,
+        "sha256": "badaf899f9cee890cc60204b259474b244acc054864cb39eba63f9b1cbeebb27"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/receipts/young-man-who-reported-prophesying.json",
+        "bytes": 695,
+        "sha256": "e1b79517800ebcf5c6ed721f09ba804f687a58d701e24e01042551895685f0fc"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/charges/young-man-who-reported-prophesying.json",
+        "bytes": 1475,
+        "sha256": "707ead761748f0ea4cba079c7bae1037a15ba0d89753996c97257fe12d1c8bae"
+      },
+      "dispatch": "20261220-numbers-passover-shammua-young-man-who-reported-prophesying-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/young-man-who-reported-prophesying/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-passover-shammua/young-man-who-reported-prophesying-key.png",
+        "bytes": 3084666,
+        "sha256": "57de0979d18725eda9c6dd355a2c9b84bb754266f41c3ba85643ebce2abde227"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "ethiopian-wife-of-moses",
+      "name": "Ethiopian wife of Moses",
+      "reference": "Numbers 12:1",
+      "original": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/originals/ethiopian-wife-of-moses.png",
+        "bytes": 3309250,
+        "sha256": "661ffb9acef7ba9192a0b7254ba228a16c9a284d8a07ffb1a693740d753d5781"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/receipts/ethiopian-wife-of-moses.json",
+        "bytes": 662,
+        "sha256": "5d49fc12290744055b46619e2de4b467a262b35f36ce4d1f8c0803e4a1536af6"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/charges/ethiopian-wife-of-moses.json",
+        "bytes": 1543,
+        "sha256": "8c4e97c89aeea1331e4f2b30a11bc96b37c08ec988ea0cbf3a7616fe047baff5"
+      },
+      "dispatch": "20261220-numbers-passover-shammua-ethiopian-wife-of-moses-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/ethiopian-wife-of-moses/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-passover-shammua/ethiopian-wife-of-moses-key.png",
+        "bytes": 3071716,
+        "sha256": "80886bf2041bb961935ba4c424dba5e927a92030945220a16cb9d2b7ad51d569"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "sabbath-stick-gatherer",
+      "name": "Man gathering sticks on the sabbath",
+      "reference": "Numbers 15:32",
+      "original": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/originals/sabbath-stick-gatherer.png",
+        "bytes": 3670824,
+        "sha256": "57c3414b1544759a1664475d5fcbd83a32cd4d4b7b7123777e29d24a0e1aa40c"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/receipts/sabbath-stick-gatherer.json",
+        "bytes": 659,
+        "sha256": "c8c4b2841cf96eeb7bb0f53fa3abdba5fd5f0078e5ff8ca1331b75939b559c29"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/charges/sabbath-stick-gatherer.json",
+        "bytes": 1476,
+        "sha256": "0ff0490fee146c1856528916dd1f04af119d02402c743d67657c53fa4d984c57"
+      },
+      "dispatch": "20261220-numbers-passover-shammua-sabbath-stick-gatherer-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/sabbath-stick-gatherer/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-passover-shammua/sabbath-stick-gatherer-key.png",
+        "bytes": 3284411,
+        "sha256": "bc0757aa879ea47f68f8dc460bb4319bb4605ef38c1166f2949835e78794fbe1"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "shammua-son-of-zaccur",
+      "name": "Shammua",
+      "reference": "Numbers 13:4",
+      "original": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/originals/shammua-son-of-zaccur.png",
+        "bytes": 3510696,
+        "sha256": "a30666b5fc7b2e38f19f81de115a829cd9cbec2aacfd704e23db9c631f7f2dba"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/receipts/shammua-son-of-zaccur.json",
+        "bytes": 656,
+        "sha256": "997c9af8e716943991beeec5953cea163837412eb489adab383230a473015c1c"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-passover-shammua/charges/shammua-son-of-zaccur.json",
+        "bytes": 1386,
+        "sha256": "014c9b71d8d4d199b56e867ed7bfde76b625a3a039635075e87f010b91c235aa"
+      },
+      "dispatch": "20261220-numbers-passover-shammua-shammua-son-of-zaccur-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/shammua-son-of-zaccur/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-passover-shammua/shammua-son-of-zaccur-key.png",
+        "bytes": 3159169,
+        "sha256": "47ac7e90b8b98ea39683bc45de400bc85ceaef38fcdb4f7c6f5d8bacf0d9670f"
+      }
+    }
+  ]
+}
