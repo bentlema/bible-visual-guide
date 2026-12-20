@@ -1,0 +1,14 @@
+{
+  "person_id": "sabbath-stick-gatherer",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-passover-shammua-sabbath-stick-gatherer-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/aa5f647b9e5bc204051dbd20aeea4582716769ed",
+  "charge_sha256": "0ff0490fee146c1856528916dd1f04af119d02402c743d67657c53fa4d984c57",
+  "original": {
+    "path": "production/portraits/20261220-numbers-passover-shammua/originals/sabbath-stick-gatherer.png",
+    "bytes": 3670824,
+    "sha256": "57c3414b1544759a1664475d5fcbd83a32cd4d4b7b7123777e29d24a0e1aa40c"
+  },
+  "saved_at": "2026-12-20T16:07:12.976966+00:00",
+  "owner_review": "pending"
+}

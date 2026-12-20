@@ -1,0 +1,14 @@
+{
+  "person_id": "shammua-son-of-zaccur",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-passover-shammua-shammua-son-of-zaccur-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/aa5f647b9e5bc204051dbd20aeea4582716769ed",
+  "charge_sha256": "014c9b71d8d4d199b56e867ed7bfde76b625a3a039635075e87f010b91c235aa",
+  "original": {
+    "path": "production/portraits/20261220-numbers-passover-shammua/originals/shammua-son-of-zaccur.png",
+    "bytes": 3510696,
+    "sha256": "a30666b5fc7b2e38f19f81de115a829cd9cbec2aacfd704e23db9c631f7f2dba"
+  },
+  "saved_at": "2026-12-20T16:07:27.065326+00:00",
+  "owner_review": "pending"
+}
