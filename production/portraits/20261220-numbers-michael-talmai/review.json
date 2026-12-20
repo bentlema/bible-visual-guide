@@ -1,12 +1,13 @@
 {
   "scope": "20261220-numbers-michael-talmai",
   "decision": "approved",
-  "reviewer": "/root/reviewer",
+  "reviewer": "/root/review",
   "authorization_blob": "a3f815fa24637bd729781347d3d78b10c453ef46",
   "inputs_blob": "ed00f02df110e464c67241add22ba4b31079f279",
   "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
   "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
-  "roster_sha256": "78c14558b08d97872cc759b946f7323a37ec98e716030e0e652ef731d5d7d2a4",
+  "roster_sha256": "8de8e1c642f4a988cbbeedc93f005b8f8d8e1e00160eb73048d152048ee3c509",
   "source_checkpoint": "94d7720edfad037f8bd61125929fe43436685db3",
-  "scope_of_review": "Verified the eight eligible identities and pinned profiles, predecessor receipts and charges, holds, and three renewed painter bindings through their direct execution channels."
+  "scope_of_review": "Verified all eight profile pins and the first three original and receipt fingerprints. Verified slots four through eight against the live Numbers registry, all charge and receipt paths, ledger and owner holds. Each of the three painters directly confirmed its renewed execution, session, path and claimant fingerprints and disjoint ordered identities.",
+  "verified_main": "06994d1159e260bf9ef5a1fcffc9b9256916003a"
 }

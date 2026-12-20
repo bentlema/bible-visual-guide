@@ -3,37 +3,34 @@
   "source_checkpoint": "94d7720edfad037f8bd61125929fe43436685db3",
   "workers": [
     {
-      "execution": "/root/michael",
-      "session": "33f7e695-5c0b-4426-9946-8962de9941b7",
-      "staging_path_sha256": "b735ee585e8466a71ca56847b7d115b9c6b105d752bf21f14c24f09db03d19c5",
-      "claimant_sha256": "dbc5c4535d04fc38d6bbd811b452c6b1325d4904cbe55a476ae0db94fdb97b7a",
+      "execution": "/root/geuel",
+      "session": "db9c5788-02bd-43da-bf2e-8f092faee08d",
+      "staging_path_sha256": "869e1a4e72e311a9ec8186fb5d73fc976b26027fba269572cbc9203e41ad1963",
+      "claimant_sha256": "4cea16e854a6cd661a7a087a39d926f30aff82e576b330b46d67bc592faaf46d",
       "ids": [
-        "michael-father-of-sethur",
         "geuel-son-of-machi",
         "sheshai-child-of-anak"
       ]
     },
     {
-      "execution": "/root/nahbi",
-      "session": "579c1145-a07b-4978-8c21-97e91e8df0be",
-      "staging_path_sha256": "ebc4cea30c77c32c30ad12b669476167a2fe4ec6d19d719d0e52294f7a52d930",
-      "claimant_sha256": "d061759a71d66e46d0ad427cd4d687f527b69300072bf9f33f229d43fc2a7823",
+      "execution": "/root/machi",
+      "session": "df9b750c-d25a-4f4d-be56-b086d911783a",
+      "staging_path_sha256": "292428902345194ecd5f08448621a90841554b1f4348bdfdc5ca0ba07e7c8b99",
+      "claimant_sha256": "67e7ba3904a12a55b6bd4ec0fe8f14a113b9c49ed6b4d2ca76284243c5334faa",
       "ids": [
-        "nahbi-son-of-vophsi",
         "machi-father-of-geuel",
         "talmai-child-of-anak"
       ]
     },
     {
-      "execution": "/root/vophsi",
-      "session": "e83a8101-c2c8-4874-8b56-54287f97323e",
-      "staging_path_sha256": "bb838f2803bc167aac4d8638a9c1dce8e03d094d459d6ce5c8e3ad81036c4878",
-      "claimant_sha256": "87a4269b69d5dbf8280a2be28cd2f3008c06be6cc4ea223037637abe92aee7ff",
+      "execution": "/root/ahiman",
+      "session": "8e311622-432e-456a-9fb1-187a02a881a1",
+      "staging_path_sha256": "720f32cb50d9bfdafb69011b66fea7ac7bf1d9da2af37b3fed5f48bf38e95b01",
+      "claimant_sha256": "30af48e90618c38152fb0972ed27f8abd64cc478873203024d0933ec9af82fad",
       "ids": [
-        "vophsi-father-of-nahbi",
         "ahiman-child-of-anak"
       ]
     }
   ],
-  "expires_at": "2026-12-20T22:54:45Z"
+  "expires_at": "2026-12-20T23:54:44Z"
 }
