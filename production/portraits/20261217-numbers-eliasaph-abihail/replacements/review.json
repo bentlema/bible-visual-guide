@@ -1,0 +1,11 @@
+{
+  "scope": "20261220-numbers-zuriel-abihail-replacement",
+  "decision": "approved",
+  "reviewer": "/root/replacement_reviewer",
+  "source_checkpoint": "8f698773f3dbf9e541593b1f93afd3ac78311ffb",
+  "authorization_blob": "b813ddfad70a8f3b1fef1aa7ef824bad31929cc5",
+  "inputs_blob": "ae314510091af45fff86e679bf9fafe1a7b00e89",
+  "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
+  "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+  "scope_of_review": "Independently reviewed exact pinned source packet, all 20 charge/receipt/original Git blobs, six original SHA-256 and size pins, original charges and prompts, one-time authorization, exact-row matching, late return and pre-dispatch recovery handling, successor eligibility, full eight-person review and throughput. Ran 8 Numbers tests and 3 throughput tests, all passed. Only one new call per unresolved authorized identity after successful CI and expected-head charge publication."
+}

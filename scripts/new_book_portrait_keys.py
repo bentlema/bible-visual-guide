@@ -62,13 +62,17 @@ def build(batch, people, source, scope=SCOPE):
         require(1 <= len(people) <= 5 and len(set(people)) == len(people)
                 and len({ordered.index(p) // 5 for p in people}) == 1, "Use one authorized group")
         base = BASE
+        items = [member(rows[p], base) for p in people]
     else:
-        from numbers_packet import roster as numbers_roster
+        from numbers_packet import RECOVERY_SCOPE, roster as numbers_roster, selected_base, validate_recovery_hold
         rows = numbers_roster(scope)
         require(len(people) == 8 and people == list(rows) and batch == scope,
                 "Use the full eight-person packet in authorized order under its unique scope")
         base = Path("production/portraits") / scope
-    items = [member(rows[p], base) for p in people]
+        if scope == RECOVERY_SCOPE:
+            validate_recovery_hold(base, rows.keys(), {p.stem for p in (base / "receipts").glob("*.json")})
+        items = [member(rows[p], selected_base(base, p)) for p in people]
+        require(len({item["original"]["sha256"] for item in items}) == 8, "Duplicate packet original")
     if scope != SCOPE:
         # Match all three inputs per person to the exact Git snapshot named on the sheet.
         for item in items:

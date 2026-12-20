@@ -1,6 +1,7 @@
 """Exercise the packet's finite admission and exact-byte save in an isolated Git repo."""
 import hashlib
 import json
+from datetime import datetime, timezone
 from pathlib import Path
 import shutil
 import subprocess
@@ -15,6 +16,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SCOPE = "20261217-numbers-gamaliel-ocran"
 RECOVERY_SCOPE = "20261217-numbers-eliasaph-abihail"
 HELD = ("zuriel-son-of-abihail", "abihail-father-of-zuriel")
+REPLACEMENT_SCOPE = "20261220-numbers-zuriel-abihail-replacement"
 SUCCESSOR_SCOPE = "20261220-numbers-successor"
 SUCCESSOR_IDS = [
     "unnamed-deceased-man-passover", "hobab-son-of-raguel", "eldad", "medad",
@@ -109,6 +111,7 @@ class NumbersPacketTest(unittest.TestCase):
         self.write_json(base / "receipts" / (person + ".json"), {
             "person_id": person, "profile_version": 1,
             "dispatch_id": charge["dispatch_id"], "owner_review": "pending",
+            "saved_at": "2000-01-01T00:00:00+00:00",
             "charge_sha256": hashlib.sha256(charge_path.read_bytes()).hexdigest(),
             "original": {"path": str(original.relative_to(self.root)),
                          "bytes": original.stat().st_size,
@@ -231,3 +234,90 @@ class NumbersPacketTest(unittest.TestCase):
         review_packet(ids, True)
         review = self.root / BASE.parent / "keys" / RECOVERY_SCOPE / "receipt.json"
         self.assertEqual([row["person_id"] for row in json.loads(review.read_bytes())["members"]], ids)
+
+    def prepare_replacements(self):
+        recovery = self.prepare_recovery_successor()
+        authorization = DOCS / (REPLACEMENT_SCOPE + ".json")
+        shutil.copyfile(ROOT / authorization, self.root / authorization)
+        self.write_json(recovery / "replacements" / "review.json", dict(
+            scope=REPLACEMENT_SCOPE, decision="approved", reviewer="fixture",
+            authorization_blob=self.git("hash-object", str(authorization)),
+            inputs_blob=self.git("hash-object", str(DOCS / (RECOVERY_SCOPE + "-inputs.json"))),
+            adapter_sha256=hashlib.sha256((self.root / CLI).read_bytes()).hexdigest(),
+            legacy_adapter_sha256=hashlib.sha256((self.root / LEGACY).read_bytes()).hexdigest(),
+        ))
+        self.git("add", ".")
+        self.git("commit", "-qm", "authorize replacements")
+        return recovery
+
+    def test_one_replacement_each_and_full_review_preserving_late_original(self):
+        recovery = self.prepare_replacements()
+        replacement = recovery / "replacements"
+        # The previous fixture commit introduced the initial charges.
+        initial_commit = self.git("rev-parse", "HEAD~1")
+        before = {p: p.read_bytes() for p in recovery.rglob("*") if p.is_file()}
+        self.invoke("replacement-charge", "lael", scope=RECOVERY_SCOPE, success=False)
+        self.invoke("replacement-charge", HELD[0], scope=RECOVERY_SCOPE)
+        self.invoke("replacement-charge", HELD[0], scope=RECOVERY_SCOPE, success=False)
+        self.invoke("charge", SUCCESSOR_IDS[0], scope=SUCCESSOR_SCOPE)
+        self.invoke("replacement-charge", HELD[1], scope=RECOVERY_SCOPE)
+        self.git("add", str(replacement.relative_to(self.root)))
+        self.git("commit", "-qm", "pin two distinct replacement charges")
+        charge_commit = self.git("rev-parse", "HEAD")
+        for index, person in enumerate(HELD):
+            charged = json.loads((replacement / "charges" / (person + ".json")).read_bytes())
+            initial = json.loads((recovery / "charges" / (person + ".json")).read_bytes())
+            self.assertEqual(charged["replaces_dispatch_id"], initial["dispatch_id"])
+            self.assertNotEqual(charged["dispatch_id"], initial["dispatch_id"])
+            source = self.root / (person + "-replacement.png")
+            Image.new("RGB", (80, 100), (150 + index, 34, 56)).save(source)
+            self.invoke("replacement-save", person, str(source), charge_commit, scope=RECOVERY_SCOPE)
+            self.invoke("replacement-save", person, str(source), charge_commit, scope=RECOVERY_SCOPE, success=False)
+        # A late old original is stored under the old dispatch without changing selection.
+        late = self.root / "zuriel-late.png"
+        Image.new("RGB", (80, 100), (200, 34, 56)).save(late)
+        self.invoke("save", HELD[0], str(late), initial_commit, scope=RECOVERY_SCOPE)
+        self.assertEqual(self.invoke("status", scope=RECOVERY_SCOPE).count(" saved"), 8)
+        for path, data in before.items():
+            self.assertEqual(path.read_bytes(), data)
+        self.git("add", str(recovery.relative_to(self.root)))
+        self.git("commit", "-qm", "save both replacements and historical old return")
+        ids = json.loads((self.root / DOCS / (RECOVERY_SCOPE + ".json")).read_bytes())["batch"][0]["ids"]
+        command = [sys.executable, str(ROOT / "scripts/new_book_portrait_keys.py"), "--scope", RECOVERY_SCOPE,
+                   "--batch", RECOVERY_SCOPE, "--source", self.git("rev-parse", "HEAD")]
+        self.assertNotEqual(subprocess.run(command + ids[:-1], cwd=self.root, capture_output=True).returncode, 0)
+        result = subprocess.run(command + ids, cwd=self.root, capture_output=True, text=True)
+        self.assertEqual(result.returncode, 0, result.stderr)
+        review = json.loads((self.root / BASE.parent / "keys" / RECOVERY_SCOPE / "receipt.json").read_bytes())
+        self.assertEqual([row["person_id"] for row in review["members"]], ids)
+        for row in review["members"][-2:]:
+            self.assertIn("/replacements/receipts/", row["receipt"]["path"])
+        # Throughput counts three verified returns but only two distinct people.
+        sys.path.insert(0, str(ROOT / "scripts"))
+        from portrait_throughput import report
+        result = report(self.root, datetime.now(timezone.utc))
+        self.assertEqual(result["originals"]["last_24_hours"], 3)
+        self.assertEqual(result["distinct_identities_last_24_hours"], 2)
+
+    def test_original_recovery_before_dispatch_cancels_replacement(self):
+        recovery = self.prepare_replacements()
+        source = self.root / "early-recovery.png"
+        Image.new("RGB", (80, 100), (220, 34, 56)).save(source)
+        self.invoke("save", HELD[0], str(source), self.git("rev-parse", "HEAD~1"), scope=RECOVERY_SCOPE)
+        self.invoke("replacement-charge", HELD[0], scope=RECOVERY_SCOPE, success=False)
+        self.invoke("replacement-charge", HELD[1], scope=RECOVERY_SCOPE)
+        self.assertFalse((recovery / "replacements" / "charges" / (HELD[0] + ".json")).exists())
+
+    def test_replacement_requires_pinned_authorization_and_review(self):
+        recovery = self.prepare_replacements()
+        path = self.root / DOCS / (REPLACEMENT_SCOPE + ".json")
+        auth = path.read_bytes()
+        path.write_bytes(auth + b" ")
+        self.invoke("replacement-charge", HELD[0], scope=RECOVERY_SCOPE, success=False)
+        path.write_bytes(auth)
+        review = recovery / "replacements" / "review.json"
+        record = json.loads(review.read_bytes())
+        record["adapter_sha256"] = "0" * 64
+        self.write_json(review, record)
+        self.invoke("replacement-charge", HELD[0], scope=RECOVERY_SCOPE, success=False)
+        self.assertFalse((recovery / "replacements" / "charges").exists())

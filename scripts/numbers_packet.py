@@ -20,6 +20,8 @@ RECOVERY_CHARGES = {
     "zuriel-son-of-abihail": "29ea2418faabc9742722f577aeadfbd0bff8d5ccffa9d3c19203507ba026880f",
     "abihail-father-of-zuriel": "0a9b128f5e3650c12dbb808cee5f8e79692b72c51a92fa135564eb3465c96b80",
 }
+REPLACEMENT_SCOPE = "20261220-numbers-zuriel-abihail-replacement"
+REPLACEMENT_AUTH_BLOB = "b813ddfad70a8f3b1fef1aa7ef824bad31929cc5"
 
 
 def read(path):
@@ -78,6 +80,76 @@ def verify_saved(base, person):
             and transactions.digest(original.read_bytes()) == pin["sha256"], "Invalid receipt")
 
 
+def replacement_authorization():
+    path = AUTH / (REPLACEMENT_SCOPE + ".json")
+    auth = transactions.pinned(path, REPLACEMENT_AUTH_BLOB)
+    require(auth["id"] == REPLACEMENT_SCOPE and auth["original_scope"] == RECOVERY_SCOPE
+            and auth["per_person"] == 1 and auth["max_calls"] == len(auth["dispositions"])
+            and len(auth["dispositions"]) <= 2, "Invalid replacement authorization")
+    decisions = {row["person_id"]: row for row in auth["dispositions"]}
+    require(len(decisions) == len(auth["dispositions"]) and decisions.keys() <= RECOVERY_CHARGES.keys(),
+            "Unexpected replacement identity")
+    for person, decision in decisions.items():
+        require(decision["initial_charge_sha256"] == RECOVERY_CHARGES[person]
+                and decision["initial_dispatch_id"] == f"{RECOVERY_SCOPE}-{person}-v1"
+                and decision["initial_disposition"] == "abandoned"
+                and decision["initial_provider_outcome"] == "unknown", "Invalid initial disposition")
+    return decisions
+
+
+def replacement_row(base, rows, person):
+    decisions = replacement_authorization()
+    require(base.name == RECOVERY_SCOPE and person in decisions, "No replacement authorization")
+    decision = decisions[person]
+    charge = base / "charges" / (person + ".json")
+    require(transactions.digest(charge.read_bytes()) == decision["initial_charge_sha256"],
+            "Changed initial charge")
+    initial = read(charge)
+    require(initial["dispatch_id"] == decision["initial_dispatch_id"]
+            and all(initial[k] == v for k, v in rows[person].items())
+            and initial["prompt_sha256"] == transactions.digest(rows[person]["prompt"].encode()),
+            "Changed initial dispatch inputs")
+    return dict(rows[person], replaces_dispatch_id=decision["initial_dispatch_id"],
+                replaces_charge_sha256=decision["initial_charge_sha256"],
+                replacement_authorization_blob=REPLACEMENT_AUTH_BLOB)
+
+
+def validate_replacement_charge_record(base, rows, person):
+    row = replacement_row(base, rows, person)
+    record = read(base / "replacements" / "charges" / (person + ".json"))
+    require(all(record[k] == v for k, v in row.items())
+            and record["scope"] == REPLACEMENT_SCOPE
+            and record["dispatch_id"] == f"{REPLACEMENT_SCOPE}-{person}-v1"
+            and record["prompt_sha256"] == transactions.digest(row["prompt"].encode()),
+            "Invalid replacement charge")
+    return row
+
+
+def validate_replacements(base):
+    replacement = base / "replacements"
+    if not replacement.exists():
+        return
+    decisions = replacement_authorization()
+    rows = roster(RECOVERY_SCOPE)
+    charges = {p.stem for p in (replacement / "charges").glob("*.json")}
+    receipts = {p.stem for p in (replacement / "receipts").glob("*.json")}
+    originals = list((replacement / "originals").glob("*"))
+    require(receipts <= charges <= decisions.keys() and len(originals) == len(receipts)
+            and {p.stem for p in originals} == receipts, "Unexpected replacement evidence")
+    for person in charges:
+        validate_replacement_charge_record(base, rows, person)
+        if person in receipts:
+            verify_saved(replacement, person)
+
+
+def selected_base(base, person):
+    """A spent replacement selects that attempt even if an earlier return arrives later."""
+    replacement = base / "replacements"
+    if base.name == RECOVERY_SCOPE and (replacement / "charges" / (person + ".json")).exists():
+        return replacement
+    return base
+
+
 def validate_recovery_hold(base, ids, receipts):
     """An earlier packet may have missing receipts only for the pinned holds."""
     require(base.name == RECOVERY_SCOPE and receipts <= ids
@@ -96,6 +168,26 @@ def validate_recovery_hold(base, ids, receipts):
                 "Changed recovery-held charge")
     for person in receipts:
         verify_saved(base, person)
+    validate_replacements(base)
+
+
+def validate_replacement_admission(base, rows, person):
+    replacement_row(base, rows, person)
+    receipts = {p.stem for p in (base / "receipts").glob("*.json")}
+    validate_recovery_hold(base, rows.keys(), receipts)
+    require(person not in receipts and not any((base / "originals").glob(person + ".*")),
+            "Earlier original recovered; use it")
+    replacement = base / "replacements"
+    require(not (replacement / "charges" / (person + ".json")).exists(),
+            "Replacement attempt already spent")
+    _, inputs_path, _ = scope_paths(RECOVERY_SCOPE)
+    review = read(replacement / "review.json")
+    require(review["scope"] == REPLACEMENT_SCOPE and review["decision"] == "approved" and review["reviewer"]
+            and review["authorization_blob"] == REPLACEMENT_AUTH_BLOB
+            and review["inputs_blob"] == transactions.blob(inputs_path.read_bytes())
+            and review["adapter_sha256"] == transactions.digest(Path(__file__).read_bytes())
+            and review["legacy_adapter_sha256"] == transactions.digest(transactions.ADAPTER.read_bytes()),
+            "Independent replacement review missing or stale")
 
 
 def validate_charge(scope, rows, person):
@@ -136,9 +228,11 @@ def main():
     actions = parser.add_subparsers(dest="action", required=True)
     actions.add_parser("status")
     actions.add_parser("charge").add_argument("person")
-    save = actions.add_parser("save")
-    for name in ("person", "source", "commit"):
-        save.add_argument(name)
+    actions.add_parser("replacement-charge").add_argument("person")
+    for action in ("save", "replacement-save"):
+        save = actions.add_parser(action)
+        for name in ("person", "source", "commit"):
+            save.add_argument(name)
     args = parser.parse_args()
     rows = roster(args.scope)
     _, _, base = scope_paths(args.scope)
@@ -151,20 +245,37 @@ def main():
         transactions.charge(rows[args.person])
     elif args.action == "save":
         transactions.save(rows[args.person], args.source, args.commit)
+    elif args.action == "replacement-charge":
+        row = replacement_row(base, rows, args.person)
+        transactions.BASE = base / "replacements"
+        transactions.SCOPE = REPLACEMENT_SCOPE
+        transactions.load_review = lambda: validate_replacement_admission(base, rows, args.person)
+        transactions.charge(row)
+    elif args.action == "replacement-save":
+        row = validate_replacement_charge_record(base, rows, args.person)
+        transactions.BASE = base / "replacements"
+        transactions.SCOPE = REPLACEMENT_SCOPE
+        source_hash = transactions.digest(Path(args.source).read_bytes())
+        require(all(transactions.digest(path.read_bytes()) != source_hash
+                    for path in (base / "originals").glob("*")), "Original already used in initial packet")
+        transactions.save(row, args.source, args.commit)
     else:
+        if args.scope == RECOVERY_SCOPE:
+            validate_recovery_hold(base, rows.keys(), {p.stem for p in (base / "receipts").glob("*.json")})
         for person in rows:
             state = "eligible"
-            charge_path = base / "charges" / (person + ".json")
-            receipt_path = base / "receipts" / (person + ".json")
+            selected = selected_base(base, person)
+            charge_path = selected / "charges" / (person + ".json")
+            receipt_path = selected / "receipts" / (person + ".json")
             if charge_path.exists():
-                state = "charged"
-            if args.scope == RECOVERY_SCOPE and person in RECOVERY_CHARGES:
+                state = "replacement-charged" if selected != base else "charged"
+            if args.scope == RECOVERY_SCOPE and person in RECOVERY_CHARGES and selected == base:
                 require(charge_path.is_file()
                         and transactions.digest(charge_path.read_bytes()) == RECOVERY_CHARGES[person],
                         "Missing or changed recovery-held charge")
                 state = "recovery-hold"
             if receipt_path.exists():
-                verify_saved(base, person)
+                verify_saved(selected, person)
                 state = "saved"
             print(person, state)
 

@@ -5,6 +5,9 @@ import json
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from numbers_packet import RECOVERY_SCOPE, RECOVERY_CHARGES, REPLACEMENT_SCOPE, REPLACEMENT_AUTH_BLOB
+from new_book_portraits import blob
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -23,17 +26,36 @@ def report(root, at):
     midnight = at.astimezone(ZoneInfo('America/Boise')).replace(hour=0, minute=0, second=0, microsecond=0)
     entries = json.loads((root/'production/portraits/ledger.json').read_bytes())['assignments']
     portraits = root / 'production/portraits'
-    for path in sorted(portraits.glob('*/receipts/*.json')):
+    replacement = portraits / RECOVERY_SCOPE / 'replacements'
+    receipt_paths = list(portraits.glob('*/receipts/*.json')) + list((replacement / 'receipts').glob('*.json'))
+    for path in sorted(receipt_paths):
         batch = path.parent.parent
-        if not (root / 'docs/portrait-authorizations' / (batch.name + '.json')).is_file():
+        source_scope = REPLACEMENT_SCOPE if batch == replacement else batch.name
+        authorization = root / 'docs/portrait-authorizations' / (source_scope + '.json')
+        if not authorization.is_file():
             raise ValueError(f'Missing finite authorization for {batch.name}')
         data = path.read_bytes()
         receipt = json.loads(data)
         person = receipt['person_id']
         charge = batch / 'charges' / (path.stem + '.json')
-        if person != path.stem or person in entries or hashlib.sha256(charge.read_bytes()).hexdigest() != receipt['charge_sha256']:
+        entry = person
+        if batch == replacement:
+            entry = f'{REPLACEMENT_SCOPE}-{person}-v1'
+            charged = json.loads(charge.read_bytes())
+            initial = batch.parent / 'charges' / (person + '.json')
+            if (person not in RECOVERY_CHARGES or blob(authorization.read_bytes()) != REPLACEMENT_AUTH_BLOB
+                    or hashlib.sha256(initial.read_bytes()).hexdigest() != RECOVERY_CHARGES[person]
+                    or charged['replacement_authorization_blob'] != REPLACEMENT_AUTH_BLOB
+                    or charged['replaces_charge_sha256'] != RECOVERY_CHARGES[person]
+                    or charged['replaces_dispatch_id'] != f'{RECOVERY_SCOPE}-{person}-v1'
+                    or charged['scope'] != REPLACEMENT_SCOPE
+                    or Path(receipt['original']['path']).parent != (replacement / 'originals').relative_to(root)
+                    or Path(receipt['original']['path']).stem != person
+                    or charged['dispatch_id'] != entry or receipt['dispatch_id'] != entry):
+                raise ValueError('Invalid replacement receipt')
+        if person != path.stem or entry in entries or hashlib.sha256(charge.read_bytes()).hexdigest() != receipt['charge_sha256']:
             raise ValueError("Conflicting new-book receipt")
-        entries[person] = dict(state='saved', saved_at=receipt['saved_at'], original=receipt['original'],
+        entries[entry] = dict(person_id=person, state='saved', saved_at=receipt['saved_at'], original=receipt['original'],
                                receipt=dict(path=str(path.relative_to(root)), bytes=len(data), sha256=hashlib.sha256(data).hexdigest()))
     counts = {'last_hour': 0, 'last_6_hours': 0, 'today_boise': 0, 'last_24_hours': 0}
     hashes = set()
