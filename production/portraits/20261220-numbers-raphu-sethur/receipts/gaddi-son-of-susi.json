@@ -1,0 +1,14 @@
+{
+  "person_id": "gaddi-son-of-susi",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-raphu-sethur-gaddi-son-of-susi-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/ab9209feee0aa67181ed9676daaa6a832305178d",
+  "charge_sha256": "90f12088da40d3b30873f77482992002f246d99f37a6e5bb4d97af5ee71f42a7",
+  "original": {
+    "path": "production/portraits/20261220-numbers-raphu-sethur/originals/gaddi-son-of-susi.png",
+    "bytes": 3315125,
+    "sha256": "476791bca5fac3eafd233fd8b520b1e853069a0214e8e7c3f6e6cfba7d53667d"
+  },
+  "saved_at": "2026-12-20T20:07:33.651635+00:00",
+  "owner_review": "pending"
+}

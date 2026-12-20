@@ -1,0 +1,14 @@
+{
+  "person_id": "ammiel-son-of-gemalli",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-raphu-sethur-ammiel-son-of-gemalli-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/ab9209feee0aa67181ed9676daaa6a832305178d",
+  "charge_sha256": "1fbb6162a3795afeec491daf4f08dffb5a0fe8f301bbff28eeabca7419983c22",
+  "original": {
+    "path": "production/portraits/20261220-numbers-raphu-sethur/originals/ammiel-son-of-gemalli.png",
+    "bytes": 3425343,
+    "sha256": "9df6a3a913d6d69ca286d32d24949d1dcc1d80ae4357d8a43b655a3612637bd1"
+  },
+  "saved_at": "2026-12-20T20:07:56.502344+00:00",
+  "owner_review": "pending"
+}
