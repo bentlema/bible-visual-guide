@@ -1,0 +1,13 @@
+{
+  "person_id": "medad",
+  "name": "Medad",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/medad/profile",
+  "reference": "Numbers 11:26",
+  "prompt": "Medad. Identity at Numbers 11:26. Among the enrolled men who remained in the camp and prophesied. Appearance, age, costume and pose are editorial choices. Facial structure: narrow jaw with arched brows. Hair: short waves. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Keep his jaw narrow with clearly arched brows and short waves. A dark narrow goatee, clean cheeks, olive tunic and direct level gaze. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-passover-shammua",
+  "dispatch_id": "20261220-numbers-passover-shammua-medad-v1",
+  "prompt_sha256": "2bdff6c33917178a07398f45d3f92ef934de357a3415bd1f5875446549563fa7",
+  "charged_at": "2026-12-20T15:10:34.536377+00:00"
+}
