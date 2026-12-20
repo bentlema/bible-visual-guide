@@ -4,9 +4,9 @@
   "workers": [
     {
       "execution": "/root/painter_a",
-      "session": "raphu-painter-a-fur73joh",
-      "staging_path_sha256": "1e1f60d8be87f658bf6edba02bd497dd3ae41ad9673193a0e7f0d679ad57db91",
-      "claimant_sha256": "653956f2ce4604debb0aa9ffa7bc78a94d0a189d50c0ef58372e29924eb7f146",
+      "session": "painter-a-jmgq6v13",
+      "staging_path_sha256": "fc92d7de59f3ceee7a1d988bfc78fb2d01279652378ef6487f5fb7f345809d84",
+      "claimant_sha256": "7c6dfd6c9b4cbd96d2c6a2ff201aca430eef2003716228b6c8983913386c94a2",
       "ids": [
         "raphu-father-of-palti",
         "gaddi-son-of-susi",
@@ -15,9 +15,9 @@
     },
     {
       "execution": "/root/painter_b",
-      "session": "0451c14c-796c-476e-8aad-cb92898a139b",
-      "staging_path_sha256": "8b5fe6eb9551e970514d43497191ace90a8355c2e00028c131a086ca083191dc",
-      "claimant_sha256": "27da5b07dcb3e59d4af660f921db054cf456762de882c6539e2ac02cdc435afd",
+      "session": "87e7fbb7-e7c4-44e3-a9c5-1ba21d2f63e7",
+      "staging_path_sha256": "8c7499fa3947df285587ed728472375a97ec2ffb87f714f762ebc2c84dc88356",
+      "claimant_sha256": "84fab8c2ebac3b43f10a722c1902ab4391602300c7f77c3413d8416c7c962506",
       "ids": [
         "gaddiel-son-of-sodi",
         "susi-father-of-gaddi",
@@ -26,14 +26,14 @@
     },
     {
       "execution": "/root/painter_c",
-      "session": "b24bacf0-1b09-48e4-8e3e-3e4be7c2be00",
-      "staging_path_sha256": "a399b74c91d40bd81f5dd9904d50da6e31570459796ba65e4d749d51589f549e",
-      "claimant_sha256": "999a3fe07e74cef48945cc2400f0afd89fae35c51ddd47eea57cd23682fd7a08",
+      "session": "bc39c8b1-178b-4a37-b156-0a69e936bbbf",
+      "staging_path_sha256": "b8632a5b785144a9a725e2fc2c32bf4d20be659940c92288cb9d73673fdcd4e9",
+      "claimant_sha256": "72eaa40a9a5e46c61eb386c9cbb6b859aa10bc17730c64b2fcd7e81a420fea1a",
       "ids": [
         "sodi-father-of-gaddiel",
         "ammiel-son-of-gemalli"
       ]
     }
   ],
-  "expires_at": "2026-12-20T19:55:44.395Z"
+  "expires_at": "2026-12-20T20:54:44Z"
 }
