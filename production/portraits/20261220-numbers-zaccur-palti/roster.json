@@ -3,37 +3,23 @@
   "source_checkpoint": "8d8531c44bed579e5a7924ba6440d13a8d7b66bb",
   "workers": [
     {
-      "execution": "/root/zaccur",
-      "session": "b95a5fa6-c8b6-4ce4-b060-ac99aa693591",
-      "staging_path_sha256": "e0299fef70c95c1714033313cd91228345dcc71c0e57bf0b0b9a23943eb3e2b7",
-      "claimant_sha256": "58b48b30a86e0cfa6289c1d85b9b80a3fa94f9482bfac6b1974a1b575849119c",
+      "execution": "/root/joseph",
+      "session": "4332f441-9a72-4470-8ba2-a5dfae49bdba",
+      "staging_path_sha256": "7f1a69d890fa9106c45037d0844ba07af8831ef740cd539f561218d9df03fae4",
+      "claimant_sha256": "ff6d64984679932321381e9964609fd6492e7bdd9b55dd4ce9d92acd5b050c50",
       "ids": [
-        "zaccur-father-of-shammua",
-        "caleb-son-of-jephunneh",
         "joseph-father-of-igal"
       ]
     },
     {
-      "execution": "/root/shaphat",
-      "session": "74d55e79-8639-4b2b-8dae-af4e149d5831",
-      "staging_path_sha256": "29b420c5ac0a6624bd649f4de4795d130101ca3789ad4bc7c58b0a240086560e",
-      "claimant_sha256": "337944ab3a738fcb21503da0e6354523fc130e6612ed80bd3bd847cfebecf636",
+      "execution": "/root/palti",
+      "session": "0a89438b-d857-4520-8648-e77d3721a03b",
+      "staging_path_sha256": "6edf271c9349d1bcb453eb7e9697badb278d00097f724ed5468d923953f9cea5",
+      "claimant_sha256": "b453523913410009a3c3773e733fbde10b962c0fb84a6eed6087f99e8e96c064",
       "ids": [
-        "shaphat-son-of-hori",
-        "jephunneh-father-of-caleb",
         "palti-son-of-raphu"
-      ]
-    },
-    {
-      "execution": "/root/hori",
-      "session": "daabd023-0255-455e-95d7-6517548c313b",
-      "staging_path_sha256": "4d70ba370f55e53c14a86dd20cb0345fa66864976534f69d2b5a93258952c88e",
-      "claimant_sha256": "1ed19d0bdbe5725d1107d6235ba0c5eac14741f3bbf4b06f69899fc05bc63960",
-      "ids": [
-        "hori-father-of-shaphat",
-        "igal-son-of-joseph"
       ]
     }
   ],
-  "expires_at": "2026-12-20T17:56:48+00:00"
+  "expires_at": "2026-12-20T18:57:10+00:00"
 }
