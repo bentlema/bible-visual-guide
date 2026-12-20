@@ -1,0 +1,14 @@
+{
+  "person_id": "jephunneh-father-of-caleb",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-zaccur-palti-jephunneh-father-of-caleb-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7c335c5cd0f076a175b8a42e6d569c944275abc6",
+  "charge_sha256": "364beb467545602ba3f20ffb1fcad85185bdc896c7212897f2897974cd85a66b",
+  "original": {
+    "path": "production/portraits/20261220-numbers-zaccur-palti/originals/jephunneh-father-of-caleb.png",
+    "bytes": 3456629,
+    "sha256": "a8fcacc2026fe385b4a3e417f8338254e5633da18d6c4248dab24b216bea78a7"
+  },
+  "saved_at": "2026-12-20T17:16:12.614065+00:00",
+  "owner_review": "pending"
+}

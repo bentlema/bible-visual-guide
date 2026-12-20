@@ -1,0 +1,14 @@
+{
+  "person_id": "caleb-son-of-jephunneh",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-zaccur-palti-caleb-son-of-jephunneh-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7c335c5cd0f076a175b8a42e6d569c944275abc6",
+  "charge_sha256": "ac8a3b219d7baef9a10c7e35afceeaef05ebbae71d741f3a624b02a549bc945c",
+  "original": {
+    "path": "production/portraits/20261220-numbers-zaccur-palti/originals/caleb-son-of-jephunneh.png",
+    "bytes": 3462469,
+    "sha256": "0384b2253c7b3deb04a0aad72a65ca374caac7b7618fbefbc1a109e05ed38e40"
+  },
+  "saved_at": "2026-12-20T17:16:00.808206+00:00",
+  "owner_review": "pending"
+}

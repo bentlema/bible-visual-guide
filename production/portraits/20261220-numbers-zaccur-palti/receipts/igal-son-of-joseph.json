@@ -1,0 +1,14 @@
+{
+  "person_id": "igal-son-of-joseph",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-zaccur-palti-igal-son-of-joseph-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7c335c5cd0f076a175b8a42e6d569c944275abc6",
+  "charge_sha256": "dc618d3da7a81174f0e7630557958531a6fc03633dde30ec768b9bc97a573388",
+  "original": {
+    "path": "production/portraits/20261220-numbers-zaccur-palti/originals/igal-son-of-joseph.png",
+    "bytes": 3291840,
+    "sha256": "840aecfeeb8466d331c168f13ca0f92b8a4586972e881e9177ea7f5c0dce5376"
+  },
+  "saved_at": "2026-12-20T17:16:06.144885+00:00",
+  "owner_review": "pending"
+}
