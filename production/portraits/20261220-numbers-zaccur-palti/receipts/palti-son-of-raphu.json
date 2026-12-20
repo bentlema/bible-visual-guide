@@ -1,0 +1,14 @@
+{
+  "person_id": "palti-son-of-raphu",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-zaccur-palti-palti-son-of-raphu-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2a097e567e9240ccedd4532035b0613e4c06fc1e",
+  "charge_sha256": "52dbda5bb99c39a8a4dd1ebe2559a250b47fb17a82e038611ee04d5abbbcf360",
+  "original": {
+    "path": "production/portraits/20261220-numbers-zaccur-palti/originals/palti-son-of-raphu.png",
+    "bytes": 3399673,
+    "sha256": "f5803130864ee61f7bb68aecedcd377f0f46fd2366ab47b6e8546952694839e7"
+  },
+  "saved_at": "2026-12-20T18:07:36.698852+00:00",
+  "owner_review": "pending"
+}
