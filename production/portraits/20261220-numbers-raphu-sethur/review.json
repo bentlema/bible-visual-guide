@@ -1,0 +1,12 @@
+{
+  "scope": "20261220-numbers-raphu-sethur",
+  "decision": "approved",
+  "reviewer": "/root/review",
+  "authorization_blob": "d6f2d69f4ee0cae0152ae072337f81585e3baccd",
+  "inputs_blob": "1bedeace0b68eba3740e57b797cb37e30f737fb1",
+  "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
+  "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+  "roster_sha256": "2edf5b9acc0555ecd36fa9c9bc8339a4ab71de90bddb30f8fb751adc8676d3a9",
+  "source_checkpoint": "b7d931c3392dc7b14155562045850b69a6bc52db",
+  "scope_of_review": "Independently matched first eight live eligible identities in Numbers registry order, exact v1 profile pins and references, one first call each, disjoint 3/3/2 worker bindings and expiry, exclusions, historical holds, and completed predecessor saves. Zaccur–Palti full keys were verified before pinning this successor. No calls charged at admission."
+}

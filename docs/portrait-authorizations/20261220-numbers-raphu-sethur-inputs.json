@@ -1,0 +1,81 @@
+{
+  "scope": "20261220-numbers-raphu-sethur",
+  "source_commit": "b7d931c3392dc7b14155562045850b69a6bc52db",
+  "stage": "Eight pinned v1 profiles. Every image call requires a separate charge published to main.",
+  "groups": [
+    [
+      {
+        "person_id": "raphu-father-of-palti",
+        "name": "Raphu",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/raphu-father-of-palti/profile",
+        "reference": "Numbers 13:9",
+        "prompt": "Raphu. Identity at Numbers 13:9. Named father of Palti, who represents Benjamin. Appearance, age, costume and pose are editorial choices. Facial structure: square jaw with gently angled brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. An older face seen three-quarters toward the light. Keep the square outline visible above a short grey-flecked beard. Dark waves sweep back from the temples. A muted ochre outer wrap. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "gaddiel-son-of-sodi",
+        "name": "Gaddiel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/gaddiel-son-of-sodi/profile",
+        "reference": "Numbers 13:10",
+        "prompt": "Gaddiel. Identity at Numbers 13:10. Son of Sodi; sent to search Canaan for Zebulun. Appearance, age, costume and pose are editorial choices. Facial structure: narrow jaw with level brows. Hair: thick curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Close-set dark curls spring high above the level brows. Clean-shaven cheeks taper to his narrow jaw. He turns slightly to his left; a clay-red woven mantle crosses the near shoulder. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "sodi-father-of-gaddiel",
+        "name": "Sodi",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/sodi-father-of-gaddiel/profile",
+        "reference": "Numbers 13:10",
+        "prompt": "Sodi. Identity at Numbers 13:10. Named father of Gaddiel, who represents Zebulun. Appearance, age, costume and pose are editorial choices. Facial structure: long oval face with arched brows. Hair: thick curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Thick grey-streaked curls hang low around the ears. A short full beard follows the long oval of his face. Show him in near profile with his eyes toward the light, in a pale olive wrap. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "gaddi-son-of-susi",
+        "name": "Gaddi",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/gaddi-son-of-susi/profile",
+        "reference": "Numbers 13:11",
+        "prompt": "Gaddi. Identity at Numbers 13:11. Son of Susi; sent to search Canaan for Manasseh. Appearance, age, costume and pose are editorial choices. Facial structure: long oval face with arched brows. Hair: closely cropped curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Show the open line from his high forehead to his closely cropped curls, with a narrow moustache and otherwise clean-shaven cheeks. Almost frontal and level-eyed, in a plain slate-blue tunic. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "susi-father-of-gaddi",
+        "name": "Susi",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/susi-father-of-gaddi/profile",
+        "reference": "Numbers 13:11",
+        "prompt": "Susi. Identity at Numbers 13:11. Named father of Gaddi, who represents Manasseh. Appearance, age, costume and pose are editorial choices. Facial structure: narrow jaw with gently angled brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Silver touches the dark waves over one ear and the short tapered beard. He turns a narrow sun-lined face to the right, one shoulder lifted slightly beneath an unbleached flax mantle. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "ammiel-son-of-gemalli",
+        "name": "Ammiel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/ammiel-son-of-gemalli/profile",
+        "reference": "Numbers 13:12",
+        "prompt": "Ammiel. Identity at Numbers 13:12. Son of Gemalli; sent to search Canaan for Dan. Appearance, age, costume and pose are editorial choices. Facial structure: angular cheekbones with wide-set brows. Hair: loose waves. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Loose waves fall behind his ears with a few strands across the forehead. Keep the angular cheeks distinct above light stubble. A three-quarter view, with a deep olive garment and amber reflected light. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "gemalli-father-of-ammiel",
+        "name": "Gemalli",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/gemalli-father-of-ammiel/profile",
+        "reference": "Numbers 13:12",
+        "prompt": "Gemalli. Identity at Numbers 13:12. Named father of Ammiel, who represents Dan. Appearance, age, costume and pose are editorial choices. Facial structure: rounded chin with level brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. A high hairline opens onto dark waves streaked with grey. His rounded chin shows below a fine moustache. Show him in a quiet left-facing pose with a weathered umber mantle. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "sethur-son-of-michael",
+        "name": "Sethur",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/sethur-son-of-michael/profile",
+        "reference": "Numbers 13:13",
+        "prompt": "Sethur. Identity at Numbers 13:13. Son of Michael; sent to search Canaan for Asher. Appearance, age, costume and pose are editorial choices. Facial structure: long oval face with gently angled brows. Hair: thick curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Thick dark curls fall to his nape, framing his long oval face. A short dark beard and a softly folded indigo-grey wrap. Turn his shoulders away slightly as his gaze meets the viewer. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      }
+    ]
+  ]
+}

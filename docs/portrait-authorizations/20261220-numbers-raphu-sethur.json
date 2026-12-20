@@ -1,0 +1,28 @@
+{
+  "id": "20261220-numbers-raphu-sethur",
+  "source_commit": "b7d931c3392dc7b14155562045850b69a6bc52db",
+  "owner_direction": "Okay, while we wait for a solution to s3 uploads, let's keep going with production of portraits, and ask me for review and approval when there are batches of 8 ready. I will revisit the upload to s3 solution with you soon.",
+  "owner_message_id": "Sentinel_2c50552f8ef08191a4c52e96296f3971",
+  "owner_decision_at": "2026-12-17T11:47:02-07:00",
+  "preceding_offer_message_id": "Sentinel_c9f7968ab6148191b1b4b0621876c653",
+  "max_calls": 8,
+  "per_person": 1,
+  "kind": "owner scope only, not a dispatch receipt",
+  "selection": "Eight consecutive eligible first portraits in Numbers registry order following the Zaccur–Palti packet. One initial call per identity. Submit all eight verified versions together.",
+  "batch": [
+    {
+      "book": "numbers",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "ids": [
+        "raphu-father-of-palti",
+        "gaddiel-son-of-sodi",
+        "sodi-father-of-gaddiel",
+        "gaddi-son-of-susi",
+        "susi-father-of-gaddi",
+        "ammiel-son-of-gemalli",
+        "gemalli-father-of-ammiel",
+        "sethur-son-of-michael"
+      ]
+    }
+  ]
+}

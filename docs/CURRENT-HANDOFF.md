@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 20, 2026 · Zaccur–Palti ready for owner review
+
+Occurrence `883d07bc-3438-8328-b8a8-3e75b00151d8` reconciled the completed preceding result `9a80514a-bea0-8331-802b-4a488af0e8a3` with its six originals, six recovery refs and successful [save CI](https://github.com/bentlema/bible-visual-guide/actions/runs/50655549831). After [renewed binding CI](https://github.com/bentlema/bible-visual-guide/actions/runs/50659949314) and [charge CI](https://github.com/bentlema/bible-visual-guide/actions/runs/50660449477), two painters returned Joseph father of Igal and Palti son of Raphu. Two new charges of 24, two native calls, two verified exact saves, zero interruptions. The independently verified [save](https://github.com/bentlema/bible-visual-guide/commit/f94e23f999a930aab13f0eb457cf826c735c5430) matches both dedicated recovery commits ([Joseph](https://github.com/bentlema/bible-visual-guide/commit/d1ed8a5c468e8dff7190b102f7a2fe27a3d125f9), [Palti](https://github.com/bentlema/bible-visual-guide/commit/557748e3659ff4bd7dc58b2d072deeaacd3e4eae)).
+
+The [Zaccur–Palti comparison and eight individual keys](https://github.com/bentlema/bible-visual-guide/tree/b7d931c3392dc7b14155562045850b69a6bc52db/production/portraits/keys/20261220-numbers-zaccur-palti) await owner review. The reviewer checked the original pixels, readable labels, comparison order and 24 exact source blobs. Passover–Shammua remains a separate pending review. Eliasaph–Abihail is approved, with the recovery tree unchanged; 418 distinct approved people. At 11:09 Boise the throughput script verified five saves in one hour and 18 in six hours, today and 24 hours, across 18 people (82 below 100; 282 below 300).
+
+The [Raphu–Sethur authorization](portrait-authorizations/20261220-numbers-raphu-sethur.json) pins the next eight in live order. Start with Raphu, Gaddiel and Sodi after successful admission push CI and validation of active bindings. Past occurrences and their admissions below are historical.
+
 ## December 20, 2026 · Zaccur–Palti in production
 
 Occurrence `9a80514a-bea0-8331-802b-4a488af0e8a3` resumed the eight admitted at `b447cd8`. The previous completed result (`5f7c19ef-4400-8326-b3c8-74452b07a2f3`) matched the published Passover–Shammua sheet; those eight await review. The independent reviewer confirmed all eight Zaccur–Palti slots were unused on intake, the unchanged Eliasaph–Abihail recovery tree and successful push checks for both replacement originals and the review packet. The eight Eliasaph–Abihail decisions are already recorded (418 approved people).

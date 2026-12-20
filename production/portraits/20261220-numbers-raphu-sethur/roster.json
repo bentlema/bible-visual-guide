@@ -1,0 +1,39 @@
+{
+  "scope": "20261220-numbers-raphu-sethur",
+  "source_checkpoint": "b7d931c3392dc7b14155562045850b69a6bc52db",
+  "workers": [
+    {
+      "execution": "/root/raphu",
+      "session": "ef06050b-c141-44bb-95c5-e8a362f9dfdf",
+      "staging_path_sha256": "9640da694df6534cb1f6f95ba353a2b8b7573279e83bd02b6d7a7f1cda47f4d1",
+      "claimant_sha256": "537fb62938902e5a0656c26cd0c2c036d2ac9488e6851f0d971bc05159e59df0",
+      "ids": [
+        "raphu-father-of-palti",
+        "gaddi-son-of-susi",
+        "gemalli-father-of-ammiel"
+      ]
+    },
+    {
+      "execution": "/root/intake",
+      "session": "e19eaa99-58cd-40f5-82b6-dfcb9248bab7",
+      "staging_path_sha256": "c867720f448dbb34756c177d8881ec129d8a2725db120a511ae887ce4098c1b6",
+      "claimant_sha256": "b3b22cbe97637a41eb3eb41a03a1cd68aff0fa70c59eef81fad0b5cfaf036367",
+      "ids": [
+        "gaddiel-son-of-sodi",
+        "susi-father-of-gaddi",
+        "sethur-son-of-michael"
+      ]
+    },
+    {
+      "execution": "/root/joseph",
+      "session": "b04bbc9a-3b1f-4b82-878a-4ee783bacc8d",
+      "staging_path_sha256": "d7de2399018f4a79bc60e8c5434cb5f715bcb2b36ea21cb52e5ecf1890029d2a",
+      "claimant_sha256": "df035a26c6ca6778c6081cf29bebf049a162b5514b151da89e43597dccb236f5",
+      "ids": [
+        "sodi-father-of-gaddiel",
+        "ammiel-son-of-gemalli"
+      ]
+    }
+  ],
+  "expires_at": "2026-12-20T19:07:45+00:00"
+}
