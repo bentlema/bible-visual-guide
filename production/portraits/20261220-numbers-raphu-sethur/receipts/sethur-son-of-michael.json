@@ -1,0 +1,14 @@
+{
+  "person_id": "sethur-son-of-michael",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-raphu-sethur-sethur-son-of-michael-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7232cb65325805f01d4349c450ed402bbe273a0e",
+  "charge_sha256": "b0733a428280f20df8b100fd7914380e05bf6346a4811e54b67e310661d08769",
+  "original": {
+    "path": "production/portraits/20261220-numbers-raphu-sethur/originals/sethur-son-of-michael.png",
+    "bytes": 3494176,
+    "sha256": "85ac61e8fbb17c6c3c832fc9ef6bad143d1ff185ac09a08c53c46060e6b3beae"
+  },
+  "saved_at": "2026-12-20T21:07:21.674962+00:00",
+  "owner_review": "pending"
+}
