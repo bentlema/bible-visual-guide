@@ -1,0 +1,14 @@
+{
+  "person_id": "raphu-father-of-palti",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-raphu-sethur-raphu-father-of-palti-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/dd97d143ed4c2e00e6cba45c3224809bf65012e1",
+  "charge_sha256": "5b43a195ee9ab7bf814afa5b66b6eef6ff774a2c6fba8b83c10581c9239402f0",
+  "original": {
+    "path": "production/portraits/20261220-numbers-raphu-sethur/originals/raphu-father-of-palti.png",
+    "bytes": 3483629,
+    "sha256": "5011c9da696556ddceed7000f9574ab162187fc2ce05236ed963b80bec81db43"
+  },
+  "saved_at": "2026-12-20T19:08:20Z",
+  "owner_review": "pending"
+}

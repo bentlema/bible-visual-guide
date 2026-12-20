@@ -1,0 +1,14 @@
+{
+  "person_id": "gaddiel-son-of-sodi",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-raphu-sethur-gaddiel-son-of-sodi-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/dd97d143ed4c2e00e6cba45c3224809bf65012e1",
+  "charge_sha256": "88ab5e3ccb270f78af4c3c0f1ed2579c6ccdcd99e53daf6e24f983b759c786f8",
+  "original": {
+    "path": "production/portraits/20261220-numbers-raphu-sethur/originals/gaddiel-son-of-sodi.png",
+    "bytes": 3591778,
+    "sha256": "8f79c4fc16ffea610a08e271d1cbaa80f885977cce58f58d164ecfe17fa3d4cc"
+  },
+  "saved_at": "2026-12-20T19:09:39.709924+00:00",
+  "owner_review": "pending"
+}
