@@ -1,0 +1,13 @@
+{
+  "person_id": "gemalli-father-of-ammiel",
+  "name": "Gemalli",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/gemalli-father-of-ammiel/profile",
+  "reference": "Numbers 13:12",
+  "prompt": "Gemalli. Identity at Numbers 13:12. Named father of Ammiel, who represents Dan. Appearance, age, costume and pose are editorial choices. Facial structure: rounded chin with level brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. A high hairline opens onto dark waves streaked with grey. His rounded chin shows below a fine moustache. Show him in a quiet left-facing pose with a weathered umber mantle. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-raphu-sethur",
+  "dispatch_id": "20261220-numbers-raphu-sethur-gemalli-father-of-ammiel-v1",
+  "prompt_sha256": "48fdc765328b7939743aa866b4caa5d580fd0f8be9280498d7458a66455f07a7",
+  "charged_at": "2026-12-20T21:01:43.577835+00:00"
+}
