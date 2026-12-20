@@ -1,0 +1,14 @@
+{
+  "person_id": "joseph-father-of-igal",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-zaccur-palti-joseph-father-of-igal-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2a097e567e9240ccedd4532035b0613e4c06fc1e",
+  "charge_sha256": "5dff542362a1b4d56fc0ee8e603418cd236f9e78f04aa8fe7a98b0179d0bd97f",
+  "original": {
+    "path": "production/portraits/20261220-numbers-zaccur-palti/originals/joseph-father-of-igal.png",
+    "bytes": 3565709,
+    "sha256": "407aca26c8925130cba6e39f81ccfc955d665ad97bee0c347d388e0ad3d45453"
+  },
+  "saved_at": "2026-12-20T18:07:23.634755+00:00",
+  "owner_review": "pending"
+}
