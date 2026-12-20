@@ -1,0 +1,14 @@
+{
+  "person_id": "unnamed-deceased-man-passover",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-passover-shammua-unnamed-deceased-man-passover-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/f5eaaade687ed80e41436c8d5544d86f761d2675",
+  "charge_sha256": "69131a7779def4f072e6b5f6c1f4f531484beef9ef15dc5439933de6bc449ca5",
+  "original": {
+    "path": "production/portraits/20261220-numbers-passover-shammua/originals/unnamed-deceased-man-passover.png",
+    "bytes": 3402520,
+    "sha256": "2d691e56a728836fe70c1d1aca18a3bbb6665ad0a393f3dc75410ffd2cdcaa8a"
+  },
+  "saved_at": "2026-12-20T15:06:12.407048+00:00",
+  "owner_review": "pending"
+}
