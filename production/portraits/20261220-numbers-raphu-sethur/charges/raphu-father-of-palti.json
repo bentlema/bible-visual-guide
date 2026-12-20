@@ -1,0 +1,13 @@
+{
+  "person_id": "raphu-father-of-palti",
+  "name": "Raphu",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/raphu-father-of-palti/profile",
+  "reference": "Numbers 13:9",
+  "prompt": "Raphu. Identity at Numbers 13:9. Named father of Palti, who represents Benjamin. Appearance, age, costume and pose are editorial choices. Facial structure: square jaw with gently angled brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. An older face seen three-quarters toward the light. Keep the square outline visible above a short grey-flecked beard. Dark waves sweep back from the temples. A muted ochre outer wrap. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-raphu-sethur",
+  "dispatch_id": "20261220-numbers-raphu-sethur-raphu-father-of-palti-v1",
+  "prompt_sha256": "9df98dec2884c8d3ce984e20c2315c1f5c478e57f08367a209ee0c4939a1d477",
+  "charged_at": "2026-12-20T19:03:11.941455+00:00"
+}

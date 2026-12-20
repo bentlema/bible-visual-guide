@@ -1,0 +1,13 @@
+{
+  "person_id": "gaddiel-son-of-sodi",
+  "name": "Gaddiel",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/gaddiel-son-of-sodi/profile",
+  "reference": "Numbers 13:10",
+  "prompt": "Gaddiel. Identity at Numbers 13:10. Son of Sodi; sent to search Canaan for Zebulun. Appearance, age, costume and pose are editorial choices. Facial structure: narrow jaw with level brows. Hair: thick curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Close-set dark curls spring high above the level brows. Clean-shaven cheeks taper to his narrow jaw. He turns slightly to his left; a clay-red woven mantle crosses the near shoulder. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-raphu-sethur",
+  "dispatch_id": "20261220-numbers-raphu-sethur-gaddiel-son-of-sodi-v1",
+  "prompt_sha256": "c7b5a54ffdecfeb0ae3c236e3511092df6ac4d6f025fbfe5c8f1ad98cf41ca11",
+  "charged_at": "2026-12-20T19:03:12.101579+00:00"
+}
