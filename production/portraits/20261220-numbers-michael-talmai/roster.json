@@ -3,34 +3,23 @@
   "source_checkpoint": "94d7720edfad037f8bd61125929fe43436685db3",
   "workers": [
     {
-      "execution": "/root/geuel",
-      "session": "db9c5788-02bd-43da-bf2e-8f092faee08d",
-      "staging_path_sha256": "869e1a4e72e311a9ec8186fb5d73fc976b26027fba269572cbc9203e41ad1963",
-      "claimant_sha256": "4cea16e854a6cd661a7a087a39d926f30aff82e576b330b46d67bc592faaf46d",
+      "execution": "/root/sheshai",
+      "session": "e1734541-ac7f-455e-b077-6b2591504329",
+      "staging_path_sha256": "30a1e509fcba955ab09216c326465fb32b39666e53c0c497712d687d3c3a63ff",
+      "claimant_sha256": "14a2862b6edb3af64fa8bf164aea59dd4dec6d58458ee206e9c19f0faf493b32",
       "ids": [
-        "geuel-son-of-machi",
         "sheshai-child-of-anak"
       ]
     },
     {
-      "execution": "/root/machi",
-      "session": "df9b750c-d25a-4f4d-be56-b086d911783a",
-      "staging_path_sha256": "292428902345194ecd5f08448621a90841554b1f4348bdfdc5ca0ba07e7c8b99",
-      "claimant_sha256": "67e7ba3904a12a55b6bd4ec0fe8f14a113b9c49ed6b4d2ca76284243c5334faa",
+      "execution": "/root/talmai",
+      "session": "d90cea02-6e60-4452-8d00-b3297e41a42e",
+      "staging_path_sha256": "c29a8e46b115f552106b9d8d79ade21736bc18ab23b593e3021cee3bc25dbfe4",
+      "claimant_sha256": "591b738191c4e4b7ac03b6c91dd2b6412c04a9bf4799c5057c7ac2a36e0a02a2",
       "ids": [
-        "machi-father-of-geuel",
         "talmai-child-of-anak"
-      ]
-    },
-    {
-      "execution": "/root/ahiman",
-      "session": "8e311622-432e-456a-9fb1-187a02a881a1",
-      "staging_path_sha256": "720f32cb50d9bfdafb69011b66fea7ac7bf1d9da2af37b3fed5f48bf38e95b01",
-      "claimant_sha256": "30af48e90618c38152fb0972ed27f8abd64cc478873203024d0933ec9af82fad",
-      "ids": [
-        "ahiman-child-of-anak"
       ]
     }
   ],
-  "expires_at": "2026-12-20T23:54:44Z"
+  "expires_at": "2026-12-21T00:54:44Z"
 }

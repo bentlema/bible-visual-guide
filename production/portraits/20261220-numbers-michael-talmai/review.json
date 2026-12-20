@@ -1,13 +1,13 @@
 {
   "scope": "20261220-numbers-michael-talmai",
   "decision": "approved",
-  "reviewer": "/root/review",
+  "reviewer": "/root/roster",
   "authorization_blob": "a3f815fa24637bd729781347d3d78b10c453ef46",
   "inputs_blob": "ed00f02df110e464c67241add22ba4b31079f279",
   "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
   "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
-  "roster_sha256": "8de8e1c642f4a988cbbeedc93f005b8f8d8e1e00160eb73048d152048ee3c509",
+  "roster_sha256": "d9c56a94b688ac3bcec7b2a4d8787b8a4b67df17583af478903bb4906da53e15",
   "source_checkpoint": "94d7720edfad037f8bd61125929fe43436685db3",
-  "scope_of_review": "Verified all eight profile pins and the first three original and receipt fingerprints. Verified slots four through eight against the live Numbers registry, all charge and receipt paths, ledger and owner holds. Each of the three painters directly confirmed its renewed execution, session, path and claimant fingerprints and disjoint ordered identities.",
-  "verified_main": "06994d1159e260bf9ef5a1fcffc9b9256916003a"
+  "scope_of_review": "Verified all eight profile pins, the six exact original and receipt pairs, and the absence of charges, receipts, recovery refs and owner holds for Sheshai and Talmai. Both painters directly confirmed their distinct renewed executions, sessions, staging path and claimant fingerprints and sole assigned identities in the authorized order.",
+  "verified_main": "7f6cc75b6d3a09fb1e673de824c4862b56105637"
 }
