@@ -1,0 +1,14 @@
+{
+  "person_id": "michael-father-of-sethur",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-michael-talmai-michael-father-of-sethur-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/86e740611b780b8f5799d688ef96db01b034ee0f",
+  "charge_sha256": "7bfd954a1bea32bd7190dabc63a5353966ca4c8632f4688a097faf9d5e8060d8",
+  "original": {
+    "path": "production/portraits/20261220-numbers-michael-talmai/originals/michael-father-of-sethur.png",
+    "bytes": 3506485,
+    "sha256": "ec1c05566c177bcea9772d8f217896e6352d68569cd2d79681ba64110f8af5ab"
+  },
+  "saved_at": "2026-12-20T22:07:39.451154+00:00",
+  "owner_review": "pending"
+}

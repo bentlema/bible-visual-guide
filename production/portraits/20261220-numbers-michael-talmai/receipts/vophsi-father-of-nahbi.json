@@ -1,0 +1,14 @@
+{
+  "person_id": "vophsi-father-of-nahbi",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-michael-talmai-vophsi-father-of-nahbi-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/86e740611b780b8f5799d688ef96db01b034ee0f",
+  "charge_sha256": "6492ea40863124254dc05a7191fddd72bc498fa560b52a5e0e04d9d1667308a6",
+  "original": {
+    "path": "production/portraits/20261220-numbers-michael-talmai/originals/vophsi-father-of-nahbi.png",
+    "bytes": 3342768,
+    "sha256": "9ac431eeecde31e2e82352aafe4812162542ca880bb6c873816d2dea9b82f58b"
+  },
+  "saved_at": "2026-12-20T22:07:48.017895+00:00",
+  "owner_review": "pending"
+}
