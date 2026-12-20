@@ -1,0 +1,256 @@
+{
+  "scope": "20261220-numbers-zaccur-palti",
+  "source_commit": "f94e23f999a930aab13f0eb457cf826c735c5430",
+  "members": [
+    {
+      "person_id": "zaccur-father-of-shammua",
+      "name": "Zaccur",
+      "reference": "Numbers 13:4",
+      "original": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/originals/zaccur-father-of-shammua.png",
+        "bytes": 3703167,
+        "sha256": "8144910ad9f67a6f87777b0754f174186c34a5f3e8ece61b0eabbf8d166cfd30"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/receipts/zaccur-father-of-shammua.json",
+        "bytes": 657,
+        "sha256": "4c1cffa232c40983de13463097a4847788ab55ccd3ec6db5bdcb1648d599591c"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/charges/zaccur-father-of-shammua.json",
+        "bytes": 1390,
+        "sha256": "f82cb3f7de42d80f4ac3d6b71c01378bd94a3d0eb45641cbc57235d9ce620835"
+      },
+      "key": "zaccur-father-of-shammua-key.png",
+      "key_sha256": "b8676612a6fad30e7d05d26c56eeeae0802f1c938d6b46c61341d5b9a5083d45",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "shaphat-son-of-hori",
+      "name": "Shaphat",
+      "reference": "Numbers 13:5",
+      "original": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/originals/shaphat-son-of-hori.png",
+        "bytes": 3525273,
+        "sha256": "8002753d5975e12311b3ef94be35fcaca289f343f0614e96b17921f5d202bd4d"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/receipts/shaphat-son-of-hori.json",
+        "bytes": 642,
+        "sha256": "2fb740ca79f6cdd39bf9891a8bbabe70e722f4a9fa071f4fe62b720bc7bfaf77"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/charges/shaphat-son-of-hori.json",
+        "bytes": 1363,
+        "sha256": "886b34a56e0fa5b8ae849db8c7730dc7012b1186cad1c3e478d4a5d3d7d49533"
+      },
+      "key": "shaphat-son-of-hori-key.png",
+      "key_sha256": "cf786f63fd045ec580b17efefbc3b49436eac291b9e0bf5a632952701c7f7862",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "hori-father-of-shaphat",
+      "name": "Hori",
+      "reference": "Numbers 13:5",
+      "original": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/originals/hori-father-of-shaphat.png",
+        "bytes": 3591413,
+        "sha256": "c3557575295feb2230a08d8f9aeaabc7524b171ce62f280270a5f5240eeaed5f"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/receipts/hori-father-of-shaphat.json",
+        "bytes": 651,
+        "sha256": "fc87053c914336c5a276db6313d45a3766cfb2149ae21be8d2adc4952dee4d7d"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/charges/hori-father-of-shaphat.json",
+        "bytes": 1383,
+        "sha256": "41dac4bc8f83a671d2e1d7a1cd525a64f10faaa5c4d3dea438215b835a57e1c9"
+      },
+      "key": "hori-father-of-shaphat-key.png",
+      "key_sha256": "867f5ea5c37dbbee0c7ebc4f5ae77e520f98a1c0777df88bca864e1e65c5f2b2",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "caleb-son-of-jephunneh",
+      "name": "Caleb",
+      "reference": "Numbers 13:6",
+      "original": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/originals/caleb-son-of-jephunneh.png",
+        "bytes": 3462469,
+        "sha256": "0384b2253c7b3deb04a0aad72a65ca374caac7b7618fbefbc1a109e05ed38e40"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/receipts/caleb-son-of-jephunneh.json",
+        "bytes": 651,
+        "sha256": "3b30047a2b821f5df7cfaef7a24918d0cd034cd5c3910189c1e3de7140b6c891"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/charges/caleb-son-of-jephunneh.json",
+        "bytes": 1374,
+        "sha256": "ac8a3b219d7baef9a10c7e35afceeaef05ebbae71d741f3a624b02a549bc945c"
+      },
+      "key": "caleb-son-of-jephunneh-key.png",
+      "key_sha256": "26edf2a7e0a794b38ba22d17ea5650615dd41a070ebc5c7551c88cafaea5ad39",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "jephunneh-father-of-caleb",
+      "name": "Jephunneh",
+      "reference": "Numbers 13:6",
+      "original": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/originals/jephunneh-father-of-caleb.png",
+        "bytes": 3456629,
+        "sha256": "a8fcacc2026fe385b4a3e417f8338254e5633da18d6c4248dab24b216bea78a7"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/receipts/jephunneh-father-of-caleb.json",
+        "bytes": 660,
+        "sha256": "a9e966c9bd8ecd7b6c5bbf35fe6b859090ba47c28ff96a5bcb9e422c00306815"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/charges/jephunneh-father-of-caleb.json",
+        "bytes": 1371,
+        "sha256": "364beb467545602ba3f20ffb1fcad85185bdc896c7212897f2897974cd85a66b"
+      },
+      "key": "jephunneh-father-of-caleb-key.png",
+      "key_sha256": "320cdbcf3d2121ae38d6e17ee1f3f6b27638c624cbb582933f25f4dd85b51c0b",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "igal-son-of-joseph",
+      "name": "Igal",
+      "reference": "Numbers 13:7",
+      "original": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/originals/igal-son-of-joseph.png",
+        "bytes": 3291840,
+        "sha256": "840aecfeeb8466d331c168f13ca0f92b8a4586972e881e9177ea7f5c0dce5376"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/receipts/igal-son-of-joseph.json",
+        "bytes": 639,
+        "sha256": "baac9233e6b92971f18ce58b26b48f930c0262437a7cd707dd9604f85aaa1a70"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/charges/igal-son-of-joseph.json",
+        "bytes": 1378,
+        "sha256": "dc618d3da7a81174f0e7630557958531a6fc03633dde30ec768b9bc97a573388"
+      },
+      "key": "igal-son-of-joseph-key.png",
+      "key_sha256": "316ecb32a323923bb4502d0f00b206f04244aa86ca1c1fe96ee468b1044d6d80",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "joseph-father-of-igal",
+      "name": "Joseph",
+      "reference": "Numbers 13:7",
+      "original": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/originals/joseph-father-of-igal.png",
+        "bytes": 3565709,
+        "sha256": "407aca26c8925130cba6e39f81ccfc955d665ad97bee0c347d388e0ad3d45453"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/receipts/joseph-father-of-igal.json",
+        "bytes": 648,
+        "sha256": "f6fa52d34b2e193d80eea220596b8f3e4fb217d8695c25547822712d70b02c86"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/charges/joseph-father-of-igal.json",
+        "bytes": 1395,
+        "sha256": "5dff542362a1b4d56fc0ee8e603418cd236f9e78f04aa8fe7a98b0179d0bd97f"
+      },
+      "key": "joseph-father-of-igal-key.png",
+      "key_sha256": "e085fc0efc585ce14161281231f01eab8743b2ac9a5d6c3d9c0390f12143f305",
+      "original_dimensions": [
+        1119,
+        1406
+      ],
+      "key_dimensions": [
+        1119,
+        1514
+      ]
+    },
+    {
+      "person_id": "palti-son-of-raphu",
+      "name": "Palti",
+      "reference": "Numbers 13:9",
+      "original": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/originals/palti-son-of-raphu.png",
+        "bytes": 3399673,
+        "sha256": "f5803130864ee61f7bb68aecedcd377f0f46fd2366ab47b6e8546952694839e7"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/receipts/palti-son-of-raphu.json",
+        "bytes": 639,
+        "sha256": "ff9c13a0a95102edeeab9696849d767c1e7fd27910c2d216812a58db8ab1ceff"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-zaccur-palti/charges/palti-son-of-raphu.json",
+        "bytes": 1386,
+        "sha256": "52dbda5bb99c39a8a4dd1ebe2559a250b47fb17a82e038611ee04d5abbbcf360"
+      },
+      "key": "palti-son-of-raphu-key.png",
+      "key_sha256": "f336c5951ea51cf21ff119c809fd3deb577b63755da2d1399245d6b8eeab7031",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    }
+  ],
+  "comparison": {
+    "path": "comparison.jpg",
+    "bytes": 7924069,
+    "sha256": "dd57cfbc1dafd2d0ff2fc7db85f0d8b117b767248d4747bac81d4febcdac9096"
+  },
+  "preview": {
+    "path": "preview.png",
+    "bytes": 1594999,
+    "sha256": "7f67c8261160a3979514b37b0c89dc8e80ddb173feb40779a2ffea28d7c7d1ce"
+  }
+}
