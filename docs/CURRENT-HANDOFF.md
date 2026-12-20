@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 20, 2026 · Raphu–Sethur, six of eight saved
+
+Resume with **Gemalli father of Ammiel and Sethur son of Michael**, the two unused slots in the [existing authorization](portrait-authorizations/20261220-numbers-raphu-sethur.json). Renew the two painter bindings and verify live state before charging. Once all eight originals are verified, publish one comparison and eight full-resolution labeled keys, then admit the next eligible eight separately in live order.
+
+Occurrence `d92e2ec6-6354-832c-a9b9-90be1bf1cb17` matched preceding result `ca3d9ef1-c908-8333-93ec-76721a85dfb4` to the three earlier receipts and save CI. The independent reviewer checked the eight authorized roster positions, prior charges, holds, owner decisions, and the two unchanged Eliasaph–Abihail recovery and review trees. Both replacement save checks and the eight-person review push passed. The owner approved those eight; 418 distinct people are approved. Passover–Shammua and Zaccur–Palti await separate reviews.
+
+Gaddi, Susi and Ammiel each received one call after [binding CI](https://github.com/bentlema/bible-visual-guide/actions/runs/50672673655) and [charge CI](https://github.com/bentlema/bible-visual-guide/actions/runs/50673163386) passed. Their [exact originals and receipts](https://github.com/bentlema/bible-visual-guide/commit/21c82f489a92f85bf5fa5fb178b82b82031282f5) passed [save CI](https://github.com/bentlema/bible-visual-guide/actions/runs/50673899142). Independent review verified pixels, prompts, charge links and all six Git blobs against the individual recovery commits for [Gaddi](https://github.com/bentlema/bible-visual-guide/commit/25a35380f62324bc1cdc0b807a13317b0b5b632d), [Susi](https://github.com/bentlema/bible-visual-guide/commit/bde5423e77b49a38249c56e7fe83d7b5efda4967) and [Ammiel](https://github.com/bentlema/bible-visual-guide/commit/23680d05379f6c63f0d97b69f511f4c65cf60e56).
+
+Three painters, 3/24 new charges, three native calls, 3/24 verified saves, zero interruptions. At 13:13 Boise, the full-main throughput check verified three in one hour, 24 in six hours, 24 since midnight and 24 distinct people in 24 hours (76 below 100 and 276 below 300). When save CI passed, less than 6½ minutes remained in the 25-minute window. This wave took 6 minutes 50 seconds from charge commit to save commit, before save CI or keys. Carry the two unused slots forward.
+
 ## December 20, 2026 · Raphu–Sethur, three of eight saved
 
 Resume with **Gaddi son of Susi, Susi father of Gaddi and Ammiel son of Gemalli**, followed by Gemalli and Sethur. All five are uncharged in the existing eight-person authorization. Renew the three worker bindings for the next execution. Publish the comparison and eight individual keys once all eight saves are verified.
