@@ -12,6 +12,15 @@ REGISTRY = Path("art-direction/character-registry/numbers-v1.json")
 OWNER = "Sentinel_2c50552f8ef08191a4c52e96296f3971"
 require = transactions.require
 
+# Mark's December 20 recovery decision applies only to these two spent v1
+# charges. Keep the original packet and its eight-person review intact.
+RECOVERY_SCOPE = "20261217-numbers-eliasaph-abihail"
+RECOVERY_AUTH_BLOB = "8b61c8715ed70878f76d1b8c1e64ee969723d3c6"
+RECOVERY_CHARGES = {
+    "zuriel-son-of-abihail": "29ea2418faabc9742722f577aeadfbd0bff8d5ccffa9d3c19203507ba026880f",
+    "abihail-father-of-zuriel": "0a9b128f5e3650c12dbb808cee5f8e79692b72c51a92fa135564eb3465c96b80",
+}
+
 
 def read(path):
     return json.loads(path.read_bytes())
@@ -53,10 +62,44 @@ def excluded(base):
         ids.update(row["person_id"] for row in read(hold)["decisions"])
     for kind in ("charges", "receipts", "originals"):
         ids.update(p.stem for p in PORTRAITS.glob(f"*/{kind}/*") if p.parent.parent != base)
+    ids.update(RECOVERY_CHARGES)
     return ids
 
 
+def verify_saved(base, person):
+    charge_path = base / "charges" / (person + ".json")
+    receipt = read(base / "receipts" / (person + ".json"))
+    pin = receipt["original"]
+    original = Path(pin["path"])
+    require(receipt["person_id"] == person and receipt["dispatch_id"] == read(charge_path)["dispatch_id"]
+            and receipt["charge_sha256"] == transactions.digest(charge_path.read_bytes())
+            and original.parent == base / "originals" and original.stem == person
+            and original.stat().st_size == pin["bytes"]
+            and transactions.digest(original.read_bytes()) == pin["sha256"], "Invalid receipt")
+
+
+def validate_recovery_hold(base, ids, receipts):
+    """An earlier packet may have missing receipts only for the pinned holds."""
+    require(base.name == RECOVERY_SCOPE and receipts <= ids
+            and RECOVERY_CHARGES.keys() <= ids
+            and ids - receipts <= RECOVERY_CHARGES.keys(),
+            "Another Numbers packet is unfinished")
+    auth_path, _, _ = scope_paths(base.name)
+    require(transactions.blob(auth_path.read_bytes()) == RECOVERY_AUTH_BLOB,
+            "Changed recovery packet authorization")
+    charges = {p.stem for p in (base / "charges").glob("*.json")}
+    originals = list((base / "originals").glob("*"))
+    require(charges == ids and len(originals) == len(receipts)
+            and {p.stem for p in originals} == receipts, "Unexpected recovery packet evidence")
+    for person, expected in RECOVERY_CHARGES.items():
+        require(transactions.digest((base / "charges" / (person + ".json")).read_bytes()) == expected,
+                "Changed recovery-held charge")
+    for person in receipts:
+        verify_saved(base, person)
+
+
 def validate_charge(scope, rows, person):
+    require(person not in RECOVERY_CHARGES, "Recovery-held portrait cannot be charged")
     auth_path, inputs_path, base = scope_paths(scope)
     review = read(base / "review.json")
     require(review["scope"] == scope and review["decision"] == "approved" and review["reviewer"]
@@ -80,8 +123,11 @@ def validate_charge(scope, rows, person):
             continue
         other_path, _, _ = scope_paths(existing.parent.name)
         other_ids = set(read(other_path)["batch"][0]["ids"])
-        require(other_ids == {p.stem for p in (existing.parent / "receipts").glob("*.json")},
-                "Another Numbers packet is unfinished")
+        other_receipts = {p.stem for p in (existing.parent / "receipts").glob("*.json")}
+        if existing.parent.name == RECOVERY_SCOPE:
+            validate_recovery_hold(existing.parent, other_ids, other_receipts)
+        else:
+            require(other_ids == other_receipts, "Another Numbers packet is unfinished")
 
 
 def main():
@@ -112,15 +158,13 @@ def main():
             receipt_path = base / "receipts" / (person + ".json")
             if charge_path.exists():
                 state = "charged"
+            if args.scope == RECOVERY_SCOPE and person in RECOVERY_CHARGES:
+                require(charge_path.is_file()
+                        and transactions.digest(charge_path.read_bytes()) == RECOVERY_CHARGES[person],
+                        "Missing or changed recovery-held charge")
+                state = "recovery-hold"
             if receipt_path.exists():
-                receipt = read(receipt_path)
-                pin = receipt["original"]
-                original = Path(pin["path"])
-                require(receipt["person_id"] == person and receipt["dispatch_id"] == read(charge_path)["dispatch_id"]
-                        and receipt["charge_sha256"] == transactions.digest(charge_path.read_bytes())
-                        and original.parent == base / "originals" and original.stem == person
-                        and original.stat().st_size == pin["bytes"]
-                        and transactions.digest(original.read_bytes()) == pin["sha256"], "Invalid receipt")
+                verify_saved(base, person)
                 state = "saved"
             print(person, state)
 
