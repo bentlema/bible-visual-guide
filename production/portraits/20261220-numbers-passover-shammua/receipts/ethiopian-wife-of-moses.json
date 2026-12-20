@@ -1,0 +1,14 @@
+{
+  "person_id": "ethiopian-wife-of-moses",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-passover-shammua-ethiopian-wife-of-moses-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2914bcdcbab37319a327c07e228ccacc52fc1c53",
+  "charge_sha256": "8c4e97c89aeea1331e4f2b30a11bc96b37c08ec988ea0cbf3a7616fe047baff5",
+  "original": {
+    "path": "production/portraits/20261220-numbers-passover-shammua/originals/ethiopian-wife-of-moses.png",
+    "bytes": 3309250,
+    "sha256": "661ffb9acef7ba9192a0b7254ba228a16c9a284d8a07ffb1a693740d753d5781"
+  },
+  "saved_at": "2026-12-20T15:15:08.443181+00:00",
+  "owner_review": "pending"
+}

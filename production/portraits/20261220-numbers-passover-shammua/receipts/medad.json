@@ -1,0 +1,14 @@
+{
+  "person_id": "medad",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-passover-shammua-medad-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2914bcdcbab37319a327c07e228ccacc52fc1c53",
+  "charge_sha256": "87984bdea009dffdef4f51f92f07bad505eb21e775b8cb5562814804ed8320b8",
+  "original": {
+    "path": "production/portraits/20261220-numbers-passover-shammua/originals/medad.png",
+    "bytes": 3422095,
+    "sha256": "3c36cfa42c1b7699ecaaf844389f586d933c67814bba6aacacefde57391cff1b"
+  },
+  "saved_at": "2026-12-20T15:15:08.018428+00:00",
+  "owner_review": "pending"
+}

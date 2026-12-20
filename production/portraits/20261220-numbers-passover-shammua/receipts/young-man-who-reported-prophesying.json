@@ -1,0 +1,14 @@
+{
+  "person_id": "young-man-who-reported-prophesying",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-passover-shammua-young-man-who-reported-prophesying-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2914bcdcbab37319a327c07e228ccacc52fc1c53",
+  "charge_sha256": "707ead761748f0ea4cba079c7bae1037a15ba0d89753996c97257fe12d1c8bae",
+  "original": {
+    "path": "production/portraits/20261220-numbers-passover-shammua/originals/young-man-who-reported-prophesying.png",
+    "bytes": 3384625,
+    "sha256": "badaf899f9cee890cc60204b259474b244acc054864cb39eba63f9b1cbeebb27"
+  },
+  "saved_at": "2026-12-20T15:15:08.238371+00:00",
+  "owner_review": "pending"
+}
