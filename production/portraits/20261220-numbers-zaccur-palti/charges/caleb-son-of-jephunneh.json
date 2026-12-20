@@ -1,0 +1,13 @@
+{
+  "person_id": "caleb-son-of-jephunneh",
+  "name": "Caleb",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/caleb-son-of-jephunneh/profile",
+  "reference": "Numbers 13:6",
+  "prompt": "Caleb. Identity at Numbers 13:6. Son of Jephunneh, sent to search Canaan for Judah. Appearance, age, costume and pose are editorial choices. Facial structure: rounded chin with gently angled brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Shoulder-length dark waves and an open, clean-shaven face with a rounded chin. Level gaze toward the viewer, sun across one cheek, ochre tunic. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-zaccur-palti",
+  "dispatch_id": "20261220-numbers-zaccur-palti-caleb-son-of-jephunneh-v1",
+  "prompt_sha256": "d59b15938c6380325ce08e551afa17953d174dc9a10e098e24859478c6530c5c",
+  "charged_at": "2026-12-20T17:10:53.108845+00:00"
+}

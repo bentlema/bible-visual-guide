@@ -1,0 +1,13 @@
+{
+  "person_id": "igal-son-of-joseph",
+  "name": "Igal",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/igal-son-of-joseph/profile",
+  "reference": "Numbers 13:7",
+  "prompt": "Igal. Identity at Numbers 13:7. Son of Joseph; sent to search Canaan for Issachar. Appearance, age, costume and pose are editorial choices. Facial structure: broad forehead with gently angled brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Dark, loose waves are swept back from a broad forehead, above gently angled brows. A short moustache and light chin beard, green-grey fabric, face turned left. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-zaccur-palti",
+  "dispatch_id": "20261220-numbers-zaccur-palti-igal-son-of-joseph-v1",
+  "prompt_sha256": "2b4ba15dab9db21fac31b020e8b22e9dc60f480a885736fcb28ac2d190429625",
+  "charged_at": "2026-12-20T17:10:53.568937+00:00"
+}
