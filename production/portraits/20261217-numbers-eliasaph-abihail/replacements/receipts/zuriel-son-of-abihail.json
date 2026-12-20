@@ -1,0 +1,14 @@
+{
+  "person_id": "zuriel-son-of-abihail",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-zuriel-abihail-replacement-zuriel-son-of-abihail-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/abf6510e5ac3145315c2c0a2eb426206d5cf79e4",
+  "charge_sha256": "e76a6d05a437acd35c740fce45c2119ea5aeae3c37decde1b9e405f98f708c0d",
+  "original": {
+    "path": "production/portraits/20261217-numbers-eliasaph-abihail/replacements/originals/zuriel-son-of-abihail.png",
+    "bytes": 3642107,
+    "sha256": "81667272c111ddfa63728fd9f7a7dd409ac914395cbc61237329fb1879bda500"
+  },
+  "saved_at": "2026-12-20T14:43:22.508513+00:00",
+  "owner_review": "pending"
+}
