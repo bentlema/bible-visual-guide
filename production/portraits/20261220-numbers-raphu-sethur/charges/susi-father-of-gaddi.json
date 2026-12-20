@@ -1,0 +1,13 @@
+{
+  "person_id": "susi-father-of-gaddi",
+  "name": "Susi",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/susi-father-of-gaddi/profile",
+  "reference": "Numbers 13:11",
+  "prompt": "Susi. Identity at Numbers 13:11. Named father of Gaddi, who represents Manasseh. Appearance, age, costume and pose are editorial choices. Facial structure: narrow jaw with gently angled brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Silver touches the dark waves over one ear and the short tapered beard. He turns a narrow sun-lined face to the right, one shoulder lifted slightly beneath an unbleached flax mantle. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-raphu-sethur",
+  "dispatch_id": "20261220-numbers-raphu-sethur-susi-father-of-gaddi-v1",
+  "prompt_sha256": "b3fe6d1763a4b79980cd719bf1d1abc41ebb95e65f311cc8a87ddfabc66f2af4",
+  "charged_at": "2026-12-20T20:01:56.780370+00:00"
+}

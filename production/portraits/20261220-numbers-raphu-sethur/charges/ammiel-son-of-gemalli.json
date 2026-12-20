@@ -1,0 +1,13 @@
+{
+  "person_id": "ammiel-son-of-gemalli",
+  "name": "Ammiel",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/ammiel-son-of-gemalli/profile",
+  "reference": "Numbers 13:12",
+  "prompt": "Ammiel. Identity at Numbers 13:12. Son of Gemalli; sent to search Canaan for Dan. Appearance, age, costume and pose are editorial choices. Facial structure: angular cheekbones with wide-set brows. Hair: loose waves. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Loose waves fall behind his ears with a few strands across the forehead. Keep the angular cheeks distinct above light stubble. A three-quarter view, with a deep olive garment and amber reflected light. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-raphu-sethur",
+  "dispatch_id": "20261220-numbers-raphu-sethur-ammiel-son-of-gemalli-v1",
+  "prompt_sha256": "8cb4f24237b7d0ad72cf4fb982963cee4fefa8ff3b9786a468b8cfbc3a6d62d2",
+  "charged_at": "2026-12-20T20:01:56.943768+00:00"
+}

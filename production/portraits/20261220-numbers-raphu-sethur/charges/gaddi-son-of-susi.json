@@ -1,0 +1,13 @@
+{
+  "person_id": "gaddi-son-of-susi",
+  "name": "Gaddi",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/gaddi-son-of-susi/profile",
+  "reference": "Numbers 13:11",
+  "prompt": "Gaddi. Identity at Numbers 13:11. Son of Susi; sent to search Canaan for Manasseh. Appearance, age, costume and pose are editorial choices. Facial structure: long oval face with arched brows. Hair: closely cropped curls. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Show the open line from his high forehead to his closely cropped curls, with a narrow moustache and otherwise clean-shaven cheeks. Almost frontal and level-eyed, in a plain slate-blue tunic. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-raphu-sethur",
+  "dispatch_id": "20261220-numbers-raphu-sethur-gaddi-son-of-susi-v1",
+  "prompt_sha256": "54a758882c5a2c7b260c0fe95e414d0468ce1516e2d6f2056bf7923cdf5b81c8",
+  "charged_at": "2026-12-20T20:01:56.638217+00:00"
+}
