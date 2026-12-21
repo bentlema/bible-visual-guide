@@ -27,6 +27,13 @@ class ProtocolTests(unittest.TestCase):
         self.assertEqual(target(r)[0],key)
         self.assertEqual(validate_provenance(r,raw),key)
 
+    def test_empty_dispatch_rejected_even_with_matching_digest(self):
+        req, raw, _ = fixture()
+        raw = json.dumps(dict(json.loads(raw), dispatch_id="  ")).encode()
+        req["source_sha256"] = hashlib.sha256(raw).hexdigest()
+        with self.assertRaises(ValueError):
+            validate_provenance(req, raw)
+
     def test_wrong_stage_or_version(self):
         original,raw,_=fixture()
         for field,value in (("stage_id","child"),("creative_version",2)):

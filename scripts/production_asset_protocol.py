@@ -2,7 +2,6 @@
 import hashlib
 import json
 import re
-import urllib.request
 
 ACCOUNT = "123082034440"
 REGION = "us-west-2"
@@ -78,7 +77,7 @@ def validate_provenance(req, raw):
     a = req["asset"]
     if a["kind"] == "portrait":
         require(record.get("person_id") == a["person_id"] and record.get("scope") == a["scope"]
-                and isinstance(record.get("dispatch_id"), str)
+                and isinstance(record.get("dispatch_id"), str) and record["dispatch_id"].strip()
                 and record.get("storage") == {"backend":"s3","key":key,
                     "stage_id":a["stage_id"],"creative_version":a["creative_version"]},
                 "Charge does not authorize canonical storage key")
@@ -89,16 +88,6 @@ def validate_provenance(req, raw):
                                    "content_type":req["content_type"]},
                 "Comparison plan does not pin exact asset")
     return key
-
-
-def load_provenance(req):
-    _, path = target(req)
-    # Public, pinned metadata only. Never accept a caller-supplied URL or path.
-    url = f"https://raw.githubusercontent.com/bentlema/bible-visual-guide/{req['source_commit']}/{path}"
-    with urllib.request.urlopen(url, timeout=20) as response:
-        require(response.geturl() == url and response.status == 200, "Unexpected source response")
-        raw = response.read(512 * 1024 + 1)
-    return validate_provenance(req, raw)
 
 
 def valid_version(value):
