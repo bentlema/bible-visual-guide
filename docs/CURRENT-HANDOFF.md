@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21 · One Numbers S3 qualification held before charge
+
+Mark released one initial native render across all occurrences, limited to the first eligible identity in the next ordered Numbers eight. Regular production remains paused. [PR #41](https://github.com/bentlema/bible-visual-guide/pull/41) merged at `4b458714`. Its delta from the final Git packet contains migration metadata and documentation only. The final manifest contains 18 distinct version IDs and 62,546,079 bytes. Private publisher main was `f0f048ae`; its branch tips predate the final migration. The preceding Coordinator occurrence completed before the migration.
+
+The current Codex occurrence has no ordinary native ChatGPT worker available to confirm access to the private production ticket, protected scratch and regional S3 endpoint. The Ruth pilot used test roles and Isaac recovery ran on the owner's Mac. Neither establishes current production-worker access. No charge, render, ticket request or PUT occurred here. Resume only after reconciling both repositories and any intervening dispatches, confirming the native worker prerequisites and independently reviewing the finite roster and storage plan. Preserve the single-call ceiling and existing holds.
+
 ## 2026-12-21T18:50:22.569Z · Final Sihon–Agag migration receipts reconciled
 
 The owner ran the conditional copy at [082f19aa](https://github.com/bentlema/bible-visual-guide/commit/082f19aa1e82b9eea998bba90cdaac3cd615698f). Both report digests matched the completion record. The inventory matched the read-only inventory byte for byte. All 18 records matched the approved Git packet, including eight originals and ten review images, 62,546,079 bytes. Each has a distinct version ID, matching key, path, Git blob, byte count, SHA-256, media type and AES256 evidence. The Mac performed exact-version readback. This reconciliation used the reports without another AWS read. [Version manifest](../publication/migration/082f19aa/people-001.json). The 1,229 earlier mappings are unchanged. Total 1,247 paths, 1,236 unique objects, 3,098,025,960 unique bytes.
