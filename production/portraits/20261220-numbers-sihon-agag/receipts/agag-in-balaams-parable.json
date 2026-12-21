@@ -1,0 +1,14 @@
+{
+  "person_id": "agag-in-balaams-parable",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-sihon-agag-agag-in-balaams-parable-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/267011e40f74d17b238f9993f5573e46f1261d43",
+  "charge_sha256": "07a605d72d83972c8d714459220a3117aa2ab2ada25ef471305598d6794dd022",
+  "original": {
+    "path": "production/portraits/20261220-numbers-sihon-agag/originals/agag-in-balaams-parable.png",
+    "bytes": 3420054,
+    "sha256": "0034b7cc880449a17f5d73b042e44e1e5174f459ff88fdf4df06e81bcc75e595"
+  },
+  "saved_at": "2026-12-21T07:42:55.007254+00:00",
+  "owner_review": "pending"
+}
