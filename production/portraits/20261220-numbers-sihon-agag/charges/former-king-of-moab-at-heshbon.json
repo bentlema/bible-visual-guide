@@ -1,0 +1,13 @@
+{
+  "person_id": "former-king-of-moab-at-heshbon",
+  "name": "Former king of Moab",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/former-king-of-moab-at-heshbon/profile",
+  "reference": "Numbers 21:26",
+  "prompt": "Former king of Moab. Identity at Numbers 21:26. Unnamed earlier Moabite ruler who lost territory to Sihon. The passage does not name his successor. Appearance, age, costume and pose are editorial choices. Facial structure: Narrow jaw and broad brow. Hair: Dark cropped curls touched with grey. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Muted olive mantle. Set greying cropped curls close above a broad forehead. His narrow jaw and asymmetrical smile remain visible above the olive fold at his right shoulder. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-sihon-agag",
+  "dispatch_id": "20261220-numbers-sihon-agag-former-king-of-moab-at-heshbon-v1",
+  "prompt_sha256": "f35a328f9930c5b196b92f916930beec75a2e56738f39c5f4363d57182deb43e",
+  "charged_at": "2026-12-21T04:03:56.552906+00:00"
+}

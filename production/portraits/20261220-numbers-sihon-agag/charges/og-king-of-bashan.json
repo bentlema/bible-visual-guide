@@ -1,0 +1,13 @@
+{
+  "person_id": "og-king-of-bashan",
+  "name": "Og",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/og-king-of-bashan/profile",
+  "reference": "Numbers 21:33",
+  "prompt": "Og. Identity at Numbers 21:33. King of Bashan who comes out with his people at Edrei. His sons are mentioned collectively. His former kingdom is included in the grant east of Jordan. Appearance, age, costume and pose are editorial choices. Facial structure: Wide brow, prominent nose and full chin. Hair: Curling dark hair. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Long earth-coloured mantle. Turn him in three-quarter view to show the prominent bridge of his nose and full chin. Show curling dark hair down to his ears and a rust-brown mantle. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-sihon-agag",
+  "dispatch_id": "20261220-numbers-sihon-agag-og-king-of-bashan-v1",
+  "prompt_sha256": "a9d4a1d4e4eda1c43f113a6fb3c55016882c3e93e04d25e40b61b5f8df3d9cf6",
+  "charged_at": "2026-12-21T04:03:56.888217+00:00"
+}

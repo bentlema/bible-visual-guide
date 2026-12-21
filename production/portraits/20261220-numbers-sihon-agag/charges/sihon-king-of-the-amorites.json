@@ -1,0 +1,13 @@
+{
+  "person_id": "sihon-king-of-the-amorites",
+  "name": "Sihon",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/sihon-king-of-the-amorites/profile",
+  "reference": "Numbers 21:21",
+  "prompt": "Sihon. Identity at Numbers 21:21. Amorite ruler associated with Heshbon. He had fought the former king of Moab. He refuses Israel passage and leads his people into battle. His former kingdom is included in the grant east of Jordan. Appearance, age, costume and pose are editorial choices. Facial structure: Pronounced cheekbones and broad squared chin. Hair: Dark hair with grey at the sides. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Deep brown cloak with a patterned edge. Broad, flat cheek planes catch sunlight from his left. Draw a short salt-and-pepper beard cut square at the jaw and a dark cloak with a narrow woven edge. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-sihon-agag",
+  "dispatch_id": "20261220-numbers-sihon-agag-sihon-king-of-the-amorites-v1",
+  "prompt_sha256": "9a4406a9c8d37f7ef5814b2a42c9f407f351438969cc8137736a1b65d9dbb2b4",
+  "charged_at": "2026-12-21T04:03:56.211322+00:00"
+}
