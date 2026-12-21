@@ -1,0 +1,14 @@
+{
+  "person_id": "og-king-of-bashan",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-sihon-agag-og-king-of-bashan-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/a94674349e2c637067586ab6f42165094659a415",
+  "charge_sha256": "a483af11e6c1325ab37b1dea3bb72bbdf46a2df43289519810c060bf3f833bb9",
+  "original": {
+    "path": "production/portraits/20261220-numbers-sihon-agag/originals/og-king-of-bashan.png",
+    "bytes": 3422042,
+    "sha256": "257a130c7e581ad9f9814c8bc31773896eff4907f47a27a6a5dfb48174253f7b"
+  },
+  "saved_at": "2026-12-21T04:10:10.597490+00:00",
+  "owner_review": "pending"
+}
