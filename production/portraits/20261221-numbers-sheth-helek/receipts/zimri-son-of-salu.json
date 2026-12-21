@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "zimri-son-of-salu",
+  "profile_version": 1,
+  "dispatch_id": "20261221-numbers-sheth-helek-zimri-son-of-salu-v1",
+  "charge_sha256": "01eaa2373a4d648f8a6f281b13edb7d29064fa7767e24fca8f01a244ca01dd4c",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/77ffa22e80d99326684e7756d7187cccffe2e728",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/zimri-son-of-salu/adult/v001/original.png",
+    "version_id": "kVfEK4xgjtZfH8nLjSKcZUxBZGY7EzZZ",
+    "bytes": 3462468,
+    "sha256": "42e940d6f3e8d89d2ee6e8a577f4d77f8318629fe6b5bb0bd5b3b6d708d15485",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/zimri-son-of-salu/adult/v001/original.png",
+    "version_id": "kVfEK4xgjtZfH8nLjSKcZUxBZGY7EzZZ",
+    "bytes": 3462468,
+    "sha256": "42e940d6f3e8d89d2ee6e8a577f4d77f8318629fe6b5bb0bd5b3b6d708d15485",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "9d0cd82a-105b-4f07-9415-8adf96ffc501",
+    "source_commit": "77ffa22e80d99326684e7756d7187cccffe2e728",
+    "source_sha256": "01eaa2373a4d648f8a6f281b13edb7d29064fa7767e24fca8f01a244ca01dd4c",
+    "issuer_commit": "889416b6ac44cfaf67b7063314e71ffd0fdcfe33",
+    "issuer_run": 50921120031,
+    "ticket_sha256": "39feb667686f47a1bd8d25e56b80272e81dcb1d977e9b61e67425083ccd423e9",
+    "verification_run": 50921430319,
+    "verification_commit": "32e966ea237245e3e4384b0b55c0ad7333b7ae5d",
+    "verification_request_sha256": "d715e538c949acb38036da8ba49b3dd756ee05c748589fbb15aa426c8a7d9eb0"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-21T23:06:54.089266+00:00"
+}
