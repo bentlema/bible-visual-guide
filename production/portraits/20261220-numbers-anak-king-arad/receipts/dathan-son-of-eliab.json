@@ -1,0 +1,14 @@
+{
+  "person_id": "dathan-son-of-eliab",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-anak-king-arad-dathan-son-of-eliab-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2c7a631c6ee9ea60dac77db06ca1e00fdeaeb1b8",
+  "charge_sha256": "3fa033181615fe7fe7ba0ecb914590d6acd047d41b23fd23ddaa5138bfd0a6c4",
+  "original": {
+    "path": "production/portraits/20261220-numbers-anak-king-arad/originals/dathan-son-of-eliab.png",
+    "bytes": 3579914,
+    "sha256": "f4107a7491ceac159229877e809002f57245b6387c489224ade4f1df4e37d0e8"
+  },
+  "saved_at": "2026-12-21T01:11:24.225695+00:00",
+  "owner_review": "pending"
+}
