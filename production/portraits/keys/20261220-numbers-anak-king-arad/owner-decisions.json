@@ -1,0 +1,303 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "communicated_at": "2026-12-21T03:38:35Z",
+    "channel": "Private Walter ChatGPT conversation (direct owner picker response)",
+    "quote": "Approve Anak through King Arad",
+    "review_index_blob": "a88e66f342f3806b1cbf485faaa1db49b075cea9",
+    "reply_context": "Direct owner selection in response to the displayed pinned eight-person review packet. Approval message Sentinel_0f1d121d77088191a226a4800ca401c7; review request Sentinel_7cf38b6567c48191832d580b8a74642f."
+  },
+  "scope": "Eight displayed v1 likenesses in this packet only.",
+  "source_commit": "f62e8a7374748606bfcdc2cf0ba9b8d5b1e4c5b8",
+  "comparison_index": {
+    "path": "production/portraits/keys/20261220-numbers-anak-king-arad/receipt.json",
+    "bytes": 9250,
+    "sha256": "912f40f130dcadfcec5870dd772f03005165b6e8478e164c5200de9f87a09bc1"
+  },
+  "reviewed_sheet": {
+    "path": "production/portraits/keys/20261220-numbers-anak-king-arad/comparison.jpg",
+    "bytes": 8869039,
+    "sha256": "d54816a5eab2b4f65bccd7762b9798af76370da171c8b7d34eefc671c1ce04fc"
+  },
+  "reviewed_preview": {
+    "path": "production/portraits/keys/20261220-numbers-anak-king-arad/preview.png",
+    "bytes": 1658343,
+    "sha256": "b6ce9d498ccd84c1ae8e6c2c01bd3fa0670a701b7577de119cd710c9b1e8f727"
+  },
+  "review_commit": "9df213c64ddb83f0aa908da07f15817d2c9d604d",
+  "verified_against": "07f6b6a3e2d0f6ce9f1f2cc6713f569219e7556a",
+  "decisions": [
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "anak",
+      "name": "Anak",
+      "reference": "Numbers 13:22",
+      "original": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/originals/anak.png",
+        "bytes": 3538930,
+        "sha256": "0603d914e259971171ec6a1b77892e83b485f224a273371f7024da1f8f49a77c"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/receipts/anak.json",
+        "bytes": 601,
+        "sha256": "453614c5718a499db02435595b79e0ae3826587b34f70997026255cc56ff15ad"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/charges/anak.json",
+        "bytes": 1420,
+        "sha256": "edc9e30d22e0c72cb4d841a02ff96a1c75c1c3c7305675ca61927655f2b4794e"
+      },
+      "dispatch": "20261220-numbers-anak-king-arad-anak-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/anak/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-anak-king-arad/anak-key.png",
+        "bytes": 3221236,
+        "sha256": "14418dd7264e0780a6050e5ad8da93f2da121d55325e5e772c49b293b73d3a38"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "dathan-son-of-eliab",
+      "name": "Dathan",
+      "reference": "Numbers 16:1",
+      "original": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/originals/dathan-son-of-eliab.png",
+        "bytes": 3579914,
+        "sha256": "f4107a7491ceac159229877e809002f57245b6387c489224ade4f1df4e37d0e8"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/receipts/dathan-son-of-eliab.json",
+        "bytes": 646,
+        "sha256": "8f46043ce1db85247ae14376b7adb85a02ab5cfd22bec718a8f2b8fcaa52ca69"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/charges/dathan-son-of-eliab.json",
+        "bytes": 1382,
+        "sha256": "3fa033181615fe7fe7ba0ecb914590d6acd047d41b23fd23ddaa5138bfd0a6c4"
+      },
+      "dispatch": "20261220-numbers-anak-king-arad-dathan-son-of-eliab-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/dathan-son-of-eliab/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-anak-king-arad/dathan-son-of-eliab-key.png",
+        "bytes": 3219822,
+        "sha256": "4bbc850214a04805ed43dac9b29126969d11ae4264f7339bf836ff433b902c66"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "abiram-son-of-eliab",
+      "name": "Abiram",
+      "reference": "Numbers 16:1",
+      "original": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/originals/abiram-son-of-eliab.png",
+        "bytes": 3930972,
+        "sha256": "c37d6184e18377232cd392a47d786b1ef33dea8d748739a5ce036b54f97cb40c"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/receipts/abiram-son-of-eliab.json",
+        "bytes": 646,
+        "sha256": "d03302377ae2fd9cbe96f159c471db41af7e421c58e0ce9110baeace96abfcb8"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/charges/abiram-son-of-eliab.json",
+        "bytes": 1385,
+        "sha256": "e69adeddc47f09dd26e815792e6b30c3452ba718e068668d85e3b87adfbc7792"
+      },
+      "dispatch": "20261220-numbers-anak-king-arad-abiram-son-of-eliab-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/abiram-son-of-eliab/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-anak-king-arad/abiram-son-of-eliab-key.png",
+        "bytes": 3468799,
+        "sha256": "dfd49cad348a36a8d19e76cf72661822eafea43c074792eff58b12ae78cce484"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "eliab-father-of-dathan",
+      "name": "Eliab",
+      "reference": "Numbers 16:1",
+      "original": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/originals/eliab-father-of-dathan.png",
+        "bytes": 3926713,
+        "sha256": "bd91d8029fac7df075ed5ced8839a63bb9d6756bcbbf6355da9e880640b7c28f"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/receipts/eliab-father-of-dathan.json",
+        "bytes": 655,
+        "sha256": "4e2c2ef2cdfafcdf3cd6d676d128a20ed5860c47600fbca44bd2597d76822f4e"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/charges/eliab-father-of-dathan.json",
+        "bytes": 1384,
+        "sha256": "2d6ca3cb8a498328c47c54cf7aad9ab579b717f88c6901a57f84e1e9ac409c77"
+      },
+      "dispatch": "20261220-numbers-anak-king-arad-eliab-father-of-dathan-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/eliab-father-of-dathan/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-anak-king-arad/eliab-father-of-dathan-key.png",
+        "bytes": 3523220,
+        "sha256": "87e7291abd20973d821b0eef765c5e5f5901f7ddc5d8462ffe5a466371ff6825"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "on-son-of-peleth",
+      "name": "On",
+      "reference": "Numbers 16:1",
+      "original": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/originals/on-son-of-peleth.png",
+        "bytes": 3649190,
+        "sha256": "a2cd0aee30d1f06251a27393a66941b8546fae3dd09c124f3ec0bfb37f0cd67e"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/receipts/on-son-of-peleth.json",
+        "bytes": 637,
+        "sha256": "b1e4858229fa6ac3380842d44b97742848539becb2b9ab1f782d2109caa464d9"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/charges/on-son-of-peleth.json",
+        "bytes": 1358,
+        "sha256": "32496dced688a332eb3e4520376cf0b91c1084132abdb34dfd657be768906abb"
+      },
+      "dispatch": "20261220-numbers-anak-king-arad-on-son-of-peleth-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/on-son-of-peleth/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-anak-king-arad/on-son-of-peleth-key.png",
+        "bytes": 3283256,
+        "sha256": "da0d4ee1ca879d34e35c259affd1e264bcab39f50396168f3df4a6145dba6c18"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "peleth-father-of-on",
+      "name": "Peleth",
+      "reference": "Numbers 16:1",
+      "original": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/originals/peleth-father-of-on.png",
+        "bytes": 3603029,
+        "sha256": "df6fffdc73b7b812d611540bee4c3ad255ad44883910cf26eb25a57d1c037eec"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/receipts/peleth-father-of-on.json",
+        "bytes": 646,
+        "sha256": "a292b3d860a34c2b9701f6ff95616b9c2e67891971b06481769ed7ff9754d837"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/charges/peleth-father-of-on.json",
+        "bytes": 1345,
+        "sha256": "3147a5388c2db97a45d0fac74ab7df0b9ce4625763667bd1b1a6b6b3bc545f69"
+      },
+      "dispatch": "20261220-numbers-anak-king-arad-peleth-father-of-on-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/peleth-father-of-on/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-anak-king-arad/peleth-father-of-on-key.png",
+        "bytes": 3221255,
+        "sha256": "534d031c9f21ac437d122de9e8b0f9e647f89428b7197a7dbd14fbb558056858"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "king-of-edom-at-kadesh",
+      "name": "King of Edom at the request for passage",
+      "reference": "Numbers 20:14",
+      "original": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/originals/king-of-edom-at-kadesh.png",
+        "bytes": 3715428,
+        "sha256": "e54ae2b73ee2f5c8a8c9412de6d917f41d81a70517faba60727baf3b6fbef39e"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/receipts/king-of-edom-at-kadesh.json",
+        "bytes": 655,
+        "sha256": "cfbb336f71faf5cb178bd6be4e6f56b02fac04700e195bf794ae78548b999660"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/charges/king-of-edom-at-kadesh.json",
+        "bytes": 1471,
+        "sha256": "074208d5da5d397f2e424ea37640a5bd8869e7cbfa17df399d2dc1bea8c4b049"
+      },
+      "dispatch": "20261220-numbers-anak-king-arad-king-of-edom-at-kadesh-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/king-of-edom-at-kadesh/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-anak-king-arad/king-of-edom-at-kadesh-key.png",
+        "bytes": 3360521,
+        "sha256": "5134836363704ddd53142b8c6c3e10e192b0952c764f4c4e0fc8b24bd6005c9b"
+      }
+    },
+    {
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "person_id": "king-arad-the-canaanite",
+      "name": "King Arad the Canaanite",
+      "reference": "Numbers 21:1",
+      "original": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/originals/king-arad-the-canaanite.png",
+        "bytes": 3640311,
+        "sha256": "38618fc87a9b3db9eccf3a846f06a059ae668daad25d05a7e3bd1e687a49b94a"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/receipts/king-arad-the-canaanite.json",
+        "bytes": 658,
+        "sha256": "7a8baa4d859aecd00c56b73b66a18726e5b4b30e4cd5260e8580aab065e86071"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-anak-king-arad/charges/king-arad-the-canaanite.json",
+        "bytes": 1451,
+        "sha256": "aa741566e0bafb7c35c95dab71a19a6d5df267fdda55e8d527a1823c862f4d20"
+      },
+      "dispatch": "20261220-numbers-anak-king-arad-king-arad-the-canaanite-v1",
+      "profile": {
+        "path": "art-direction/character-registry/numbers-v1.json",
+        "bytes": 167644,
+        "sha256": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098"
+      },
+      "profile_pointer": "/people/king-arad-the-canaanite/profile",
+      "individual_key": {
+        "path": "production/portraits/keys/20261220-numbers-anak-king-arad/king-arad-the-canaanite-key.png",
+        "bytes": 3290946,
+        "sha256": "88acccc5d432ad2a8d76549fa0ddb4889d17d851ad1257f095fc71a2ef3cc9f9"
+      }
+    }
+  ]
+}
