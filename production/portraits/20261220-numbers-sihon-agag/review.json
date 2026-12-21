@@ -1,13 +1,13 @@
 {
   "scope": "20261220-numbers-sihon-agag",
   "decision": "approved",
-  "reviewer": "/root/review",
+  "reviewer": "/root/reviewer",
   "authorization_blob": "8eefb101512df195b69f7b721537957cde1bc85a",
   "inputs_blob": "d227b1a2525f72948a7f5df7c8e9525cd2456a69",
   "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
   "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
-  "roster_sha256": "7f747de21b019b7f813ebe20f0b44b19275cc0b34c920c0d7cc2c7ede3279dc7",
+  "roster_sha256": "155062a0f44adb0f42d64225a6df249d38315b3ecc0aaff776a16e7649b87e38",
   "source_checkpoint": "429062e625c52578502e367511e9c0b5fedb8eb0",
-  "scope_of_review": "Verified all three prior receipt, original and charge fingerprints, the Numbers register and exclusions, and unchanged packet history through verified_main. Confirmed successful push CI for the three saves and current main, and directly verified each fresh disjoint painter binding. Only the five remaining ordered IDs may be charged within the existing packet.",
-  "verified_main": "d5aaf3101f800b99d2aca7a6efc2f32f47ee40e0"
+  "scope_of_review": "Verified the six saved original, receipt and charge bindings, live ordered Numbers eligibility, exclusions, remote recovery refs, main and save push CI, and fresh private bindings directly with both painters. Only Beor father of Balaam followed by Agag in Balaam’s parable may be charged. The prior six originals and all other packets remain outside this assignment.",
+  "verified_main": "5e528108513a3df80b40fd94ff8ac0fa4eec56e0"
 }

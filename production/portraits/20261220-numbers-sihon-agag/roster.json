@@ -3,34 +3,23 @@
   "source_checkpoint": "429062e625c52578502e367511e9c0b5fedb8eb0",
   "workers": [
     {
-      "execution": "/root/balak",
-      "session": "5fab4d8c-d34d-476b-80bb-732488d6a87e",
-      "staging_path_sha256": "6f048ae2fb8200bf0180ec6b34bbcdf8c7f08b1bd15ea8d98bcd1be1843e77a7",
-      "claimant_sha256": "605b5fd8ce3745b6f0558fd621697025d8a1be5449a666be994265629e694fe4",
+      "execution": "/root/beor",
+      "session": "3e8ed1cb-ffd7-4719-af89-fa237d6c7dd9",
+      "claimant_sha256": "29a0d511ea2fa0c3744ca5c7000e47214de1b01e5fa1d4ffebcc1ca8c555c065",
+      "staging_path_sha256": "9a41f70674921d979a8d141ab798615f4ba282d156c63a73d49e9d700cc8d0a8",
       "ids": [
-        "balak-son-of-zippor",
         "beor-father-of-balaam"
       ]
     },
     {
-      "execution": "/root/zippor",
-      "session": "4f2a9626-8cb4-4002-a899-ef4229dff8ff",
-      "staging_path_sha256": "102ab5aa29bc1cde4b03b9227bef85d81dd01f35f2d3e888a2a45bb0484df4a0",
-      "claimant_sha256": "d20e2da6d59c47e9ce11b7aef0bbf9eb687d32882f3adc1e8d81b6df954a9e10",
+      "execution": "/root/agag",
+      "session": "5b437edd-55d7-4d77-b00d-46dbf8cc19db",
+      "claimant_sha256": "d0702a6e18ccb02757807c8b4448b909515eae82742c0783a1c94a5478bc0a58",
+      "staging_path_sha256": "ae7410978f87a94105693832f21b2dfaed2c21818bc1ac20158b690f6f38410a",
       "ids": [
-        "zippor-father-of-balak",
         "agag-in-balaams-parable"
-      ]
-    },
-    {
-      "execution": "/root/balaam",
-      "session": "3e48123c-fb48-435a-a7c1-380dadddcc33",
-      "staging_path_sha256": "39fba4e72992f18b5d01d74704ed216174ba527aa6bedafbba945f1c57b6d92f",
-      "claimant_sha256": "a3b50ba0520712b5537b65cb2501f9b9eefb48499f591a34bb833da8e27d3c06",
-      "ids": [
-        "balaam-son-of-beor"
       ]
     }
   ],
-  "expires_at": "2026-12-21T06:19:43Z"
+  "expires_at": "2026-12-21T07:52:00Z"
 }
