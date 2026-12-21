@@ -1,13 +1,13 @@
 {
   "scope": "20261220-numbers-sihon-agag",
   "decision": "approved",
-  "reviewer": "/root/review",
+  "reviewer": "/root/roster",
   "authorization_blob": "8eefb101512df195b69f7b721537957cde1bc85a",
   "inputs_blob": "d227b1a2525f72948a7f5df7c8e9525cd2456a69",
   "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
   "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
-  "roster_sha256": "db55af0a2771b00675fcbc939745b30dad5b834f6cdaf32ee165bedf7457b721",
-  "source_checkpoint": "9df213c64ddb83f0aa908da07f15817d2c9d604d",
-  "scope_of_review": "Independently checked eight consecutive uncharged identities, pinned profiles and prompts, historical holds, predecessor saves and keys, and all three directly addressed painter bindings.",
-  "verified_main": "9df213c64ddb83f0aa908da07f15817d2c9d604d"
+  "roster_sha256": "51f4ff10ae714a72233e28308b61f168ebc31e27b70276add3d802a2b5204ca3",
+  "source_checkpoint": "429062e625c52578502e367511e9c0b5fedb8eb0",
+  "scope_of_review": "Checked eight unchanged authorization and profile pins, their order, charge and receipt history, holds and both adapter hashes. All three fresh painters directly confirmed their execution, unique session, private path and claimant fingerprints, and disjoint ordered assignments. The preceding Anak–Arad owner decision is recorded. The single intervening commit adds only a publication verification request.",
+  "verified_main": "2792444c25fdaa9dbedaafbd1d01fc5bff996126"
 }
