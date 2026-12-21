@@ -22,3 +22,7 @@ flowchart TD
 The eight-original gate applies to the member receipts. The private gallery requires a separate completed packet receipt for ten derived objects. Derived work uses no image-generation calls. The private issuer checks the whole ordered request history before signing and again during issuance. The carry occupies the original spent slot. Only one active Coordinator may advance the sequence. Failure preserves the exact bytes and stops the packet.
 
 The public [media guard](../OFF-GIT-MEDIA-GUARD.md) and the private publisher staging requirement remain in effect. The owner-local gallery uses exact-version retrieval. No cross-account changes, permanent credentials, new AWS permissions or binary Git storage are part of this batch. Preserve both repositories' release checks, tested policies, affected diagrams and operational records together. Separate proposals, deployed code, live checks and owner acceptance in each handoff.
+
+## First packet checkpoint
+
+The separate [owner release](../../production/portraits/20261221-numbers-sheth-helek/batch-release.json) opens seven new original slots. The previous single trial has ended. The 24-call ceiling remains. A separate read-only role restricted to specific private versions is proposed for assembly, pending review. The verifier can reconstruct the labeled keys, sheet and preview against pinned source images. No new IAM capability is assumed here.

@@ -71,6 +71,20 @@ class KeyScratchTest(unittest.TestCase):
                     return record,dict(record,original={"path":str(src),"sha256":sha,"bytes":len(data)})
                 with patch("s3_numbers_keys.legacy.roster",return_value=rows), patch("s3_numbers_keys.local_member",side_effect=member):
                     plan=build(scope,"a"*40,scratch,out)
+                from verify_s3_sheet import verify_pixels
+                items = [member(scope,None,row,scratch,None)[1] for row in rows.values()]
+                verify_pixels(items, out)
+                with self.assertRaises(ValueError):
+                    verify_pixels(items[::-1], out)
+                with self.assertRaises(ValueError):
+                    verify_pixels([dict(items[0], name="Wrong label"), *items[1:]], out)
+                for filename in ("comparison.jpg", "preview.png", "person-0-key.png"):
+                    target = out/filename
+                    data = target.read_bytes()
+                    target.write_bytes(data[:-1])
+                    with self.assertRaises(ValueError):
+                        verify_pixels(items, out)
+                    target.write_bytes(data)
                 obj=json.loads(plan.read_text())
                 self.assertEqual(len(obj["assets"]),10)
                 self.assertEqual(len(list(out.iterdir())),10)
