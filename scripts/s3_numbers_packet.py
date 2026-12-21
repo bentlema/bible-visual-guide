@@ -11,10 +11,17 @@ from pathlib import Path
 import numbers_packet as legacy
 import new_book_portraits as transactions
 import production_asset_protocol as protocol
+import verify_production_asset as verifier
 
 require = transactions.require
 PROTOCOL = Path("scripts/production_asset_protocol.py")
 ADAPTER = Path("scripts/s3_numbers_packet.py")
+EVIDENCE_FIELDS = {
+    "status", "account", "role", "region", "bucket", "key", "version_id", "bytes", "sha256",
+    "content_type", "encryption", "unversioned_head_denied", "request_id", "source_commit",
+    "source_sha256", "issuer_commit", "issuer_run", "ticket_sha256", "verification_run",
+    "verification_commit", "verification_request_sha256",
+}
 
 
 def digest(data):
@@ -60,6 +67,58 @@ def approved_storage(scope, rows, base, person):
     return storage(scope, person, entry["stage_id"], entry["creative_version"])
 
 
+def check_evidence(e):
+    require(isinstance(e, dict) and set(e) == EVIDENCE_FIELDS,
+            "Unexpected or missing verifier fields")
+    require(e["status"] == "verified" and e["role"] == verifier.ROLE
+            and e["account"] == protocol.ACCOUNT and e["region"] == protocol.REGION
+            and e["bucket"] == protocol.BUCKET and e["encryption"] == "AES256"
+            and e["unversioned_head_denied"] is True and protocol.valid_version(e["version_id"])
+            and type(e["bytes"]) is int and 0 < e["bytes"] <= protocol.MAX_SIZE
+            and protocol.match(protocol.UUID4, e["request_id"])
+            and all(protocol.match(protocol.SHA40, e[k]) for k in
+                    ("issuer_commit", "verification_commit", "source_commit"))
+            and all(protocol.match(protocol.SHA64, e[k]) for k in
+                    ("sha256", "source_sha256", "ticket_sha256", "verification_request_sha256"))
+            and all(type(e[k]) is int and e[k] > 0 for k in ("issuer_run", "verification_run")),
+            "Invalid verifier metadata")
+
+
+def verified_request(evidence):
+    """Require independent connector confirmation of this exact successful run before use.
+
+    Local checks bind the supplied result to published metadata. They cannot
+    authenticate a workflow conclusion or establish the run ID on their own.
+    """
+    check_evidence(evidence)
+    path = Path("publication/production-verification-requests") / (evidence["request_id"] + ".json")
+    commit = evidence["verification_commit"]
+    raw = pinned(path, commit)
+    # Replay only the verifier's offline request validation against Git.
+    # A later commit containing the request is not its triggering commit.
+    parent = subprocess.check_output(["git", "show", "-s", "--format=%P", commit], text=True).strip()
+    require(protocol.match(protocol.SHA40, parent), "Invalid verification parent")
+    vr, request_digest = verifier.read_request(
+        dict(verifier.CONTEXT, PUSH_BEFORE=parent, GITHUB_SHA=commit))
+    require(request_digest == digest(raw), "Verification request changed")
+    req = vr["request"]
+    key, _ = protocol.target(req)
+    # Build only the public fields. Never serialize an arbitrary evidence dictionary.
+    safe = {
+        "status": "verified", "account": protocol.ACCOUNT, "role": verifier.ROLE,
+        "region": protocol.REGION, "bucket": protocol.BUCKET, "key": key,
+        "version_id": vr["version_id"], "bytes": req["size"], "sha256": req["sha256"],
+        "content_type": req["content_type"], "encryption": "AES256", "unversioned_head_denied": True,
+        "request_id": req["request_id"], "source_commit": req["source_commit"],
+        "source_sha256": req["source_sha256"], "issuer_commit": vr["issuer_commit"],
+        "issuer_run": vr["issuer_run"], "ticket_sha256": vr["ticket_sha256"],
+        "verification_run": evidence["verification_run"], "verification_commit": commit,
+        "verification_request_sha256": request_digest,
+    }
+    require(evidence == safe, "Verifier output differs from pinned request")
+    return vr, safe
+
+
 def verify_record(charge, record):
     s = charge["storage"]
     original=record["original"]
@@ -73,25 +132,24 @@ def verify_record(charge, record):
             and type(original["bytes"]) is int and 0 < original["bytes"] <= protocol.MAX_SIZE,
             "S3 receipt differs from charge")
     evidence=record["verification"]
-    require(evidence["status"]=="verified" and evidence["role"]=="VisualBibleProductionVerifier"
-            and evidence["account"]==protocol.ACCOUNT and evidence["encryption"]=="AES256"
-            and evidence["unversioned_head_denied"] is True
-            and all(evidence[a]==original[b] for a,b in
-                    (("bucket","bucket"),("key","key"),("version_id","version_id"),
-                     ("bytes","bytes"),("sha256","sha256"),("content_type","content_type")))
-            and protocol.match(protocol.SHA40,evidence["verification_commit"])
-            and protocol.match(protocol.SHA64,evidence["verification_request_sha256"])
-            and type(evidence["verification_run"]) is int and evidence["verification_run"] > 0,
+    check_evidence(evidence)
+    require(evidence["source_sha256"] == record["charge_sha256"]
+            and record["origin_url"] == f"https://github.com/bentlema/bible-visual-guide/commit/{evidence['source_commit']}"
+            and all(evidence[k] == original[k] for k in
+                    ("bucket", "key", "version_id", "bytes", "sha256", "content_type")),
             "Independent verification evidence missing or inconsistent")
     return original
 
 
 def verify_saved(base, person):
     charge_path=base/"charges"/(person+".json")
-    record=legacy.read(base/"receipts"/(person+".json"))
+    record=protocol.parse((base/"receipts"/(person+".json")).read_bytes())
     raw=charge_path.read_bytes()
     require(record["charge_sha256"] == digest(raw),"Charge digest mismatch")
     original=verify_record(protocol.parse(raw),record)
+    vr, _ = verified_request(record["verification"])
+    require(protocol.validate_provenance(vr["request"], raw) == original["key"],
+            "Saved verification differs from charge")
     return original
 
 
@@ -174,14 +232,10 @@ def source_request(scope, rows, base, person, source, commit):
 
 
 def finalize(scope, rows, base, person, verification_request, evidence):
-    from verify_production_asset import validate, CONTEXT
-    # These are sanitized exact connector-fetched metadata readbacks, never URL/binary.
-    reqfile=Path(verification_request)
-    raw=reqfile.read_bytes()
-    vr=protocol.parse(raw)
+    vr, e = verified_request(protocol.parse(Path(evidence).read_bytes()))
+    require(digest(Path(verification_request).read_bytes()) == e["verification_request_sha256"],
+            "Incorrect verification request")
     req=vr["request"]
-    verify_path=f"publication/production-verification-requests/{req['request_id']}.json"
-    vr=validate(verify_path,raw,CONTEXT)
     require(req["asset"]["kind"]=="portrait" and req["asset"]["person_id"]==person
             and req["asset"]["scope"]==scope,"Incorrect verification subject")
     charge_path=base/"charges"/(person+".json")
@@ -189,13 +243,6 @@ def finalize(scope, rows, base, person, verification_request, evidence):
     charged=protocol.parse(charge_raw)
     require(all(charged[k]==v for k,v in rows[person].items()),"Changed charge inputs")
     key=protocol.validate_provenance(req,charge_raw)
-    e=protocol.parse(Path(evidence).read_bytes())
-    require(e["verification_request_sha256"]==digest(raw)
-            and pinned(Path(verify_path),e["verification_commit"])==raw
-            and e["source_commit"]==req["source_commit"] and e["source_sha256"]==req["source_sha256"]
-            and e["request_id"]==req["request_id"]
-            and e["issuer_commit"]==vr["issuer_commit"] and e["issuer_run"]==vr["issuer_run"]
-            and e["ticket_sha256"]==vr["ticket_sha256"],"Independent result not tied to exact request")
     record={"schema":1,"person_id":person,"profile_version":1,"dispatch_id":charged["dispatch_id"],
             "charge_sha256":digest(charge_raw),"origin_url":f"https://github.com/bentlema/bible-visual-guide/commit/{req['source_commit']}",
             "original":{"backend":"s3","bucket":protocol.BUCKET,"key":key,

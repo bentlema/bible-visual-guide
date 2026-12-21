@@ -22,9 +22,10 @@ jobs:
            startsWith(github.event.head_commit.message, 'Charge portrait wave ') ||
            startsWith(github.event.head_commit.message, 'Save portrait wave '))
         run: echo 'portrait=yes' >> "$GITHUB_OUTPUT"
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         if: steps.mode.outputs.portrait == 'yes'
         with:
+          persist-credentials: false
           fetch-depth: 2
           sparse-checkout-cone-mode: false
           sparse-checkout: |
@@ -39,9 +40,10 @@ jobs:
             /production/portraits/*.json
             /production/portraits/prompts/
             /production/portraits/incidents/
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         if: steps.mode.outputs.portrait != 'yes'
         with:
+          persist-credentials: false
           fetch-depth: 0
       - name: Install portrait image decoders
         run: |
@@ -67,3 +69,26 @@ jobs:
       - name: Verify preserved assets and Scripture
         if: steps.mode.outputs.portrait != 'yes'
         run: python3 scripts/verify_collection.py
+
+      - name: Check final Git packet before migration
+        if: >-
+          github.event_name == 'push' && steps.mode.outputs.portrait != 'yes' &&
+          hashFiles('publication/off-git-media-required') == '' &&
+          hashFiles('publication/migration/a9467434/people-001.json') != ''
+        run: |
+          set -euo pipefail
+          # The two historical source folders are pinned by the one-time checker.
+          # A later reviewed catalog or third migration switches off this checkpoint.
+          python3 - <<'PY'
+          import json, os, pathlib, sys
+          from scripts.check_s3_boundary import BASE, inspect
+          catalog = json.loads(pathlib.Path("docs/asset-layout.json").read_bytes())
+          if catalog["inventory_commit"] != BASE:
+              print("Catalog advanced beyond the last Git packet preflight.")
+              sys.exit(0)
+          report = inspect(os.environ["GITHUB_SHA"])
+          if report["status"] == "pending":
+              print("Migration pending. Verified original count", report["verified_originals"], "of 8")
+          else:
+              print("Ready for migration review", len(report["images"]), "files", report["bytes"], "bytes")
+          PY

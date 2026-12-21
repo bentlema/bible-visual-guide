@@ -43,7 +43,7 @@ def validate(path, raw, env):
 def read_request(env):
     before,head=env["PUSH_BEFORE"],env["GITHUB_SHA"]
     require(match(SHA40,before) and match(SHA40,head)
-            and git("rev-parse",head+"^").decode().strip()==before, "Require single push commit")
+            and git("show","-s","--format=%P",head).decode().strip()==before, "Require single push commit")
     changes=git("diff","--name-status","--no-renames",before,head,"--").decode().splitlines()
     require(len(changes)==1 and changes[0].startswith("A\t"), "Expected one new metadata request")
     path=changes[0].split("\t",1)[1]
@@ -77,7 +77,7 @@ def verify(r, env):
             "Unversioned HEAD unexpectedly permitted")
     with tempfile.TemporaryDirectory() as tmp:
         dest=Path(tmp)/"exact-version"
-        got=aws("s3api","get-object",*opts,"--version-id",version,str(dest))
+        got=aws("s3api","get-object",*opts,"--version-id="+version,str(dest))
         require(dest.stat().st_size==req["size"] and got.get("ContentLength")==req["size"],
                 "Incorrect readback length")
         data=dest.read_bytes()
