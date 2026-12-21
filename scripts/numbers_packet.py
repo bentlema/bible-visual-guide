@@ -33,10 +33,12 @@ def scope_paths(scope):
     return AUTH / (scope + ".json"), AUTH / (scope + "-inputs.json"), PORTRAITS / scope
 
 
-def roster(scope):
+def roster(scope, *, expected_calls=8):
     auth_path, inputs_path, base = scope_paths(scope)
     auth, inputs = read(auth_path), read(inputs_path)
-    require(auth["id"] == scope and auth["owner_message_id"] == OWNER and auth["max_calls"] == 8
+    require(auth["id"] == scope and auth["owner_message_id"] == OWNER
+            and type(auth["max_calls"]) is int and auth["max_calls"] == expected_calls
+            and type(auth["per_person"]) is int
             and auth["per_person"] == 1 and len(auth["batch"]) == 1, "Invalid authorization")
     batch = auth["batch"][0]
     ids = batch["ids"]

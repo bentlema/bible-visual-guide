@@ -1,0 +1,11 @@
+{
+  "scope": "20261221-numbers-sheth-helek",
+  "decision": "approved",
+  "reviewer": "/root/roster_review",
+  "authorization_blob": "e92b6b9c066ee3190b27cfc24e1e9d61cf8ea5d3",
+  "inputs_blob": "080abed82db79fa4ac0130db12f801d0d75f7c1d",
+  "source_checkpoint": "185d2d4699aa0a7c5bf6416f442c2406613aa520",
+  "adapter_sha256": "632bcf712525684c7a615cc1a1acda73dee1680dd9ab3de9d7f1650a1a07dd2d",
+  "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+  "scope_of_review": "Ordered eligibility, exclusions, archived recovery evidence, prompt and registry bindings, previous S3 keys, creative routes and adapter hashes. Only Sheth adult v001 may be charged once after native worker preflight and successful CI. All seven others held. No runtime binding or dispatch approval inferred."
+}

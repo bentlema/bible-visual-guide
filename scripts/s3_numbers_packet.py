@@ -24,6 +24,76 @@ EVIDENCE_FIELDS = {
 }
 
 
+# Temporary owner limit. Keep the whole roster for ordering and identity checks
+# without allowing the historical eight-call adapter to charge this packet.
+QUALIFICATION = "20261221-numbers-sheth-helek"
+OWNER_OVERRIDE = "Release one test portrait only, keep regular batches paused"
+ROSTER = ("sheth-in-balaams-parable", "zimri-son-of-salu", "salu-father-of-zimri",
+          "cozbi-daughter-of-zur", "zur-father-of-cozbi", "gilead-son-of-machir",
+          "jeezer", "helek")
+
+
+def qualification(scope):
+    require(scope == QUALIFICATION, "Other Numbers scopes are paused")
+    auth, _, _ = legacy.scope_paths(scope)
+    rows = legacy.roster(scope, expected_calls=1)
+    require(tuple(rows) == ROSTER and legacy.read(auth).get("owner_override") == OWNER_OVERRIDE,
+            "Qualification roster or owner limit changed")
+    return rows
+
+
+def check_release(scope, rows, person):
+    require(person == ROSTER[0] and rows == qualification(scope),
+            "Only the first qualification portrait is released")
+
+
+# Frozen recovery evidence. These two reconciled shards contain the six
+# initial portraits and the two selected replacements for Eliasaph–Abihail.
+RECOVERY_SHARDS = {
+    "people-001.json": "c697580d39aa7aac92cda25e5c220c704737cae6d6eab3c8213acc9ab9f27259",
+    "people-002.json": "37ffbcc4086ce853940c646fae4470bbacf9489d80047fa0c4b9bc1484f83986",
+}
+
+
+def check_archived_recovery():
+    auth, _, base = legacy.scope_paths(legacy.RECOVERY_SCOPE)
+    transactions.pinned(auth, legacy.RECOVERY_AUTH_BLOB)
+    rows = legacy.roster(legacy.RECOVERY_SCOPE)
+    replacements = set(legacy.replacement_authorization())
+    require(replacements == set(legacy.RECOVERY_CHARGES), "Recovery decisions changed")
+    media = {}
+    for filename, expected in RECOVERY_SHARDS.items():
+        raw = (Path("publication/migration/a9467434") / filename).read_bytes()
+        require(digest(raw) == expected, "Changed historical version manifest")
+        for obj in protocol.parse(raw)["objects"]:
+            for name in obj["paths"]:
+                media[name] = obj
+
+    for folder, charged, saved in (
+        (base, set(rows), set(rows) - replacements),
+        (base / "replacements", replacements, replacements),
+    ):
+        for kind, expected in (("charges", charged), ("receipts", saved)):
+            require({p.name for p in (folder / kind).iterdir()} == {p + ".json" for p in expected},
+                    "Unexpected historical charge or receipt set")
+        for person in saved:
+            if person in replacements:
+                legacy.validate_replacement_charge_record(base, rows, person)
+            raw = (folder / "charges" / (person + ".json")).read_bytes()
+            charge = protocol.parse(raw)
+            receipt = legacy.read(folder / "receipts" / (person + ".json"))
+            path = str(folder / "originals" / (person + ".png"))
+            obj = media[path]
+            require(all(charge[k] == v for k, v in rows[person].items())
+                    and receipt["person_id"] == person and receipt["charge_sha256"] == digest(raw)
+                    and receipt["dispatch_id"] == charge["dispatch_id"]
+                    and receipt["original"]["path"] == path
+                    and receipt["original"]["sha256"] == obj["sha256"]
+                    and receipt["original"]["bytes"] == obj["bytes"]
+                    and protocol.valid_version(obj["version_id"]),
+                    "Archived portrait does not match its charge and verified version")
+
+
 def digest(data):
     return hashlib.sha256(data).hexdigest()
 
@@ -53,6 +123,7 @@ def storage(scope, person, stage, version):
 
 
 def approved_storage(scope, rows, base, person):
+    check_release(scope, rows, person)
     plan = legacy.read(base / "storage-plan.json")
     auth, inputs, _ = legacy.scope_paths(scope)
     require(plan.get("schema") == 1 and plan.get("scope") == scope
@@ -63,7 +134,7 @@ def approved_storage(scope, rows, base, person):
             and plan.get("inputs_blob") == transactions.blob(inputs.read_bytes())
             and set(plan["creatives"]) == set(rows), "Independent S3 storage plan missing/stale")
     entry = plan["creatives"][person]
-    require(set(entry) == {"stage_id", "creative_version"}, "Unexpected creative plan")
+    require(entry == {"stage_id": "adult", "creative_version": 1}, "Unexpected creative plan")
     return storage(scope, person, entry["stage_id"], entry["creative_version"])
 
 
@@ -154,6 +225,8 @@ def verify_saved(base, person):
 
 
 def admit(scope, rows, base, person):
+    check_release(scope, rows, person)
+    check_archived_recovery()
     require(scope != legacy.RECOVERY_SCOPE and person not in legacy.RECOVERY_CHARGES,
             "No replacement/recovery path in initial S3 adapter")
     auth, inputs, _ = legacy.scope_paths(scope)
@@ -183,15 +256,19 @@ def admit(scope, rows, base, person):
         other_path,_,_=legacy.scope_paths(existing.parent.name)
         ids=set(legacy.read(other_path)["batch"][0]["ids"])
         saved={p.stem for p in (existing.parent/"receipts").glob("*.json")}
-        if existing.parent.name==legacy.RECOVERY_SCOPE:
-            legacy.validate_recovery_hold(existing.parent,ids,saved)
-        else:
+        if existing.parent.name!=legacy.RECOVERY_SCOPE:
             require(ids==saved,"Another Numbers packet is unfinished")
     return approved_storage(scope,rows,base,person)
 
 
 def charge(scope, rows, base, person):
     s=admit(scope,rows,base,person)
+    require(subprocess.check_output(["git", "rev-parse", "--is-shallow-repository"],
+                                    text=True).strip() == "false", "Full history required")
+    history = subprocess.check_output(["git", "--no-replace-objects", "rev-list",
+                                       "--full-history", "-1", "HEAD", "--",
+                                       str(base/"charges"), str(base/"receipts")])
+    require(not history, "The single qualification was already attempted")
     row=rows[person]
     record=dict(row, scope=scope,dispatch_id=f"{scope}-{person}-v1",
                 prompt_sha256=digest(row["prompt"].encode()),
@@ -268,11 +345,11 @@ def main():
     z=sub.add_parser("finalize")
     for f in ("person","verification_request","verified_evidence"): z.add_argument(f)
     a=p.parse_args()
-    rows=legacy.roster(a.scope)
+    rows=qualification(a.scope)
     _,_,base=legacy.scope_paths(a.scope)
     if a.action=="status":
         for person in rows:
-            state="eligible"
+            state = "held" if person != ROSTER[0] else "pending preflight"
             if (base/"charges"/(person+".json")).exists(): state="charged"
             if (base/"receipts"/(person+".json")).exists():
                 verify_saved(base,person);state="saved"
