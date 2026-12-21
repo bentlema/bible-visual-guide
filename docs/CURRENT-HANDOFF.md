@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T18:49:14.742Z · Owner reported 18 verified uploads, final receipts pending
+
+The Mac transcript reports 18 conditional uploads and 18 exact-version checks passed at 082f19aa1e82b9eea998bba90cdaac3cd615698f. The supplied archive covers the preceding read-only reconciliation. Its empty verification log and 18 missing targets are expected. Independently matched all 18 inventory paths, Git blob IDs, byte counts, SHA-256 values and destination keys to the pinned tree and approved packet. Total 62,546,079 bytes. No overlap with the historical catalog. Projected 1,236 unique objects and 1,247 paths. Await the apply directory's inventory, verification log and completion record before publishing version metadata. Do not repeat the upload. Keep main pinned and preserve the production hold.
+
 ## 2026-12-21T18:40:49.249Z · Isaac owner recovery passed
 
 Mark reported PASS from the Mac recovery helper at 9a29db13816a6453c958cf8932d6ce7add20d198 against the [Isaac manifest](https://github.com/bentlema/bible-visual-guide/blob/1ca10a5db4116c241806b2e1d223ee1ea7a5e886/publication/migration/351d6447/people-006.json). It verified exact version, 3,652,784 bytes, SHA-256, PNG type and AES256. The supplied preview displayed the expected portrait. Byte verification comes from the Mac result. Worker recovery and S3-only production still need qualification. Main remains pinned at 082f19aa1e82b9eea998bba90cdaac3cd615698f pending the three final migration reports. Production hold unchanged.
