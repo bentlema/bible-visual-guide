@@ -1,0 +1,44 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "channel": "Direct reply after private recovery of the pinned original",
+    "date": "2026-12-21",
+    "quote": "Approved.",
+    "recovery_result": "PASS: exact version, byte count, SHA-256, MIME type and AES256 verified.",
+    "verification_run": 50902094012
+  },
+  "scope": "Sheth adult v001 only. Private review of one original. No batch release, comparison, replacement or further generation.",
+  "source_commit": "d905b6ba3e17a0bf82e5e441ab79ed09f806a07a",
+  "review_commit": "ee929b5f18beba45336af467b10e217dffb89adb",
+  "verified_against": "ab6087c6edd4d3f5fed5c0e813aca4dea54f8778",
+  "decisions": [
+    {
+      "person_id": "sheth-in-balaams-parable",
+      "name": "Sheth",
+      "reference": "Numbers 24:17",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+      "profile_pointer": "/people/sheth-in-balaams-parable/profile",
+      "dispatch_id": "20261221-numbers-sheth-helek-sheth-in-balaams-parable-v1",
+      "prompt_sha256": "49d724d5a4b81f28628fe32f12370f0a093cf884b05a90ec7c1c22ef56ac27e5",
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "stage_id": "adult",
+      "creative_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/sheth-in-balaams-parable/adult/v001/original.png",
+        "version_id": "OlA0RcZuLAMer4OeGQpOlmCfxlfRGvEs",
+        "bytes": 3380533,
+        "sha256": "b315bc14e1f034d435195a6a5af7b82cf844736c0abb6831b4a1eaa71c9be476",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/receipts/sheth-in-balaams-parable.json",
+        "bytes": 1993,
+        "sha256": "4a79e4087d51713cfac98ed25d2a51b2d0303c7cd15fcdbe5a212466d10e4062"
+      }
+    }
+  ]
+}
