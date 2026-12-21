@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T17:33:42Z · Final inventory passed, awaiting owner receipts
+
+Keep main pinned to 082f19aa1e82b9eea998bba90cdaac3cd615698f until owner-local migration completes. [Validation](https://github.com/bentlema/bible-visual-guide/actions/runs/50858124253) ran 159 tests and confirmed 18 files totaling 62,546,079 bytes. [Media checks](https://github.com/bentlema/bible-visual-guide/actions/runs/50858124447) passed. A disposable staged binary with a .dat extension was rejected locally. PR #40 added private offline review of future S3 packets. Live gallery test pending.
+
+Owner received the exact-version Isaac recovery and final migration commands. Await private inventory.json, verified.jsonl and complete.json plus recovery result. Verify all digest, key and version bindings before advancing the catalog. No AWS result inferred. Main protection reported disabled for both repositories. Coordinate required checks with the single-parent production request workflow. Coordinator observed enabled under hold. No new charges, dispatches, production tickets, marker or history rewrite. Confirm one-portrait release and historical file scope before those steps. Preserve 466 approved people.
+
 ## 2026-12-21T17:28:01Z · Final inventory documentation correction
 
 The [post-merge run](https://github.com/bentlema/bible-visual-guide/actions/runs/50856870109) passed 157 tests and then rejected a literal media URI prefix in the historical Ruth test description. Reworded that label only. No payload was present and the binary check remains unchanged. [Eight decisions](https://github.com/bentlema/bible-visual-guide/commit/9a29db13816a6453c958cf8932d6ce7add20d198) published. Confirm the new main inventory before copying. Private gallery PR #40 under test. Coordinator hold and outstanding recovery, enforcement and production qualification steps remain as below.
