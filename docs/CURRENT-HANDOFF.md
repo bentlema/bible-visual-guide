@@ -1,5 +1,19 @@
 # Current handoff — Visual Bible Guide
 
+## December 21 · S3 throughput investigation, no production change
+
+Zimri took 528 seconds from charge commit to receipt commit. The [charge check](https://github.com/bentlema/bible-visual-guide/actions/runs/50920056546) ran for 300 seconds including checkout (120) and historical rehearsal (166). Only 32 seconds elapsed from green CI to the private request commit. This interval includes preparation and cannot isolate render time. The private issuance workflow took 60 seconds and [exact verification](https://github.com/bentlema/bible-visual-guide/actions/runs/50921430319) took 21. Some checks overlapped. The prior [three-person charge](https://github.com/bentlema/bible-visual-guide/commit/74927a6) to [group save](https://github.com/bentlema/bible-visual-guide/commit/0d8295c) took 393 seconds.
+
+The Coordinator requires serialization. Guide admission requires identical charged and saved sets before the next charge. The private publisher independently checks alternating charge and receipt history plus ticket order. The old CI shortcut does not validate S3 transactions. Do not reuse it by changing commit subjects.
+
+Proposed sequence for review:
+
+1. Add a dedicated S3 metadata check against a previously validated baseline. Verify the exact parent, complete diff, release, unchanged pins, history, charge, receipt and verifier evidence as applicable. Retain media guards and independent readback. Require full CI on unknown changes, implementation and packet completion. Benchmark before changing concurrency.
+2. Rehearse two ordered identities offline with one writer, separate private scratch and per-person idempotency. Confirm the runtime can overlap calls before relying on concurrent rendering. Test interrupted calls, out-of-order completion, stale heads and duplicate requests. Keep each upload immediate and conditional. Require matching guide and publisher rules before any live trial.
+3. Measure verified saves per run, actual generation start/end and CI waits. Retain the 24 ceiling, scoped permissions, one attempt per identity and no automatic retries. No schedule or live release change.
+
+The occurrence labeled 17:18 Mountain was marked failed with no matching result at inspection. No new main charge or private ticket was visible. Reconcile before dispatch. The earlier successful result belongs to the 16:18 occurrence.
+
 ## 2026-12-21T23:07:40Z · Numbers portrait production
 
 The ordered packet has two verified originals on guide main. Sheth retains Mark’s approval. Zimri adult v001 is saved and awaits likeness review with the complete sheet. One new [charge](https://github.com/bentlema/bible-visual-guide/commit/77ffa22e80d99326684e7756d7187cccffe2e728), one native generation, one private issuer request and one conditional PUT produced one new [receipt](https://github.com/bentlema/bible-visual-guide/blob/9ea12fe470e99aed0bba0b39a97abb327d206061/production/portraits/20261221-numbers-sheth-helek/receipts/zimri-son-of-salu.json). The [independent version readback](https://github.com/bentlema/bible-visual-guide/actions/runs/50921430319) verified the 3,462,468-byte PNG, SHA-256, content type, AES256 and denied unversioned HEAD. The successful private issuer run was 50921120031. The producer verified both saved receipts after main readback.
