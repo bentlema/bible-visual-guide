@@ -1,0 +1,14 @@
+{
+  "person_id": "anak",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-anak-king-arad-anak-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2c7a631c6ee9ea60dac77db06ca1e00fdeaeb1b8",
+  "charge_sha256": "edc9e30d22e0c72cb4d841a02ff96a1c75c1c3c7305675ca61927655f2b4794e",
+  "original": {
+    "path": "production/portraits/20261220-numbers-anak-king-arad/originals/anak.png",
+    "bytes": 3538930,
+    "sha256": "0603d914e259971171ec6a1b77892e83b485f224a273371f7024da1f8f49a77c"
+  },
+  "saved_at": "2026-12-21T01:11:15.237970+00:00",
+  "owner_review": "pending"
+}
