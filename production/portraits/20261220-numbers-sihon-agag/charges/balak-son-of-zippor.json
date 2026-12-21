@@ -1,0 +1,13 @@
+{
+  "person_id": "balak-son-of-zippor",
+  "name": "Balak",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/balak-son-of-zippor/profile",
+  "reference": "Numbers 22:2",
+  "prompt": "Balak. Identity at Numbers 22:2. Moabite king, son of Zippor. Summons Balaam to curse Israel and reproaches him after he blesses them. Appearance, age, costume and pose are editorial choices. Facial structure: Broad jaw and level brows. Hair: Short, thick waves. Eyes brown, complexion warm brown. Adult reference stage; age and stature unspecified. Plain woven tunic and mantle; cut and colors are editorial choices. Give his broad jaw a close dark beard, his thick short waves a low hairline, and his level brows an intent expression. Drape the indigo mantle diagonally. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-sihon-agag",
+  "dispatch_id": "20261220-numbers-sihon-agag-balak-son-of-zippor-v1",
+  "prompt_sha256": "1b54a0cba2deffcee20d34a273abe70563c2cd5e5fb54381b9233934c69ff66d",
+  "charged_at": "2026-12-21T06:02:53.198806+00:00"
+}

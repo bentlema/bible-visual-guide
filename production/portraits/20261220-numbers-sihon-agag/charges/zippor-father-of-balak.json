@@ -1,0 +1,13 @@
+{
+  "person_id": "zippor-father-of-balak",
+  "name": "Zippor",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/zippor-father-of-balak/profile",
+  "reference": "Numbers 22:2",
+  "prompt": "Zippor. Identity at Numbers 22:2. Named father of Balak, king of Moab. Appearance, age, costume and pose are editorial choices. Facial structure: Long cheeks and a rounded chin. Hair: Loose silver-threaded curls. Eyes brown, complexion warm brown. Adult reference stage; age and stature unspecified. Plain woven tunic and mantle; cut and colors are editorial choices. Paint a lean face with long cheeks and a rounded chin, silver-threaded curls loose around his ears, a lightly furrowed temple and a muted saffron wrap. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-sihon-agag",
+  "dispatch_id": "20261220-numbers-sihon-agag-zippor-father-of-balak-v1",
+  "prompt_sha256": "222231eabd01d2b84094542a9f394e032510202759d29d1debda55355825b535",
+  "charged_at": "2026-12-21T06:02:53.425595+00:00"
+}

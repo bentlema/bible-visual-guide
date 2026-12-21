@@ -1,0 +1,13 @@
+{
+  "person_id": "balaam-son-of-beor",
+  "name": "Balaam",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/balaam-son-of-beor/profile",
+  "reference": "Numbers 22:5",
+  "prompt": "Balaam. Identity at Numbers 22:5. Son of Beor summoned from Pethor. Rides toward Balak and speaks the words given to him. Describes his vision in the parable. Killed in the campaign; Moses attributes the counsel at Peor to Balaam. Appearance, age, costume and pose are editorial choices. Facial structure: High forehead and close brows. Hair: Dark curls at temples. Eyes brown, complexion warm brown. Adult reference stage; age and stature unspecified. Plain woven tunic and mantle; cut and colors are editorial choices. Carry the high forehead back above dark curls at his temples. Show close brows over deep-set, alert eyes and a softly pointed beard above a plain clay-red mantle. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-sihon-agag",
+  "dispatch_id": "20261220-numbers-sihon-agag-balaam-son-of-beor-v1",
+  "prompt_sha256": "3086e615ab687853abd036f086050674d78c2a0372808df4985e816edf25a025",
+  "charged_at": "2026-12-21T06:02:53.606140+00:00"
+}
