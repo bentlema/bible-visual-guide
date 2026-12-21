@@ -1,0 +1,13 @@
+{
+  "person_id": "king-arad-the-canaanite",
+  "name": "King Arad the Canaanite",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/king-arad-the-canaanite/profile",
+  "reference": "Numbers 21:1",
+  "prompt": "King Arad the Canaanite. Identity at Numbers 21:1. The southern Canaanite ruler fights Israel and takes prisoners. Appearance, age, costume and pose are editorial choices. Facial structure: Straight brow over narrow-set eyes. Hair: Heavy dark waves. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Russet wool mantle with a woven border. Face him forward with a level gaze under a straight brow, a narrow bridge to the nose and a smooth dark beard. Keep the heavy waves visible above the russet woven border. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-anak-king-arad",
+  "dispatch_id": "20261220-numbers-anak-king-arad-king-arad-the-canaanite-v1",
+  "prompt_sha256": "4c021d9c357da397161bd329a1ddff387b572e836a65304a2497b02d4b29eae7",
+  "charged_at": "2026-12-21T03:04:07.015515+00:00"
+}

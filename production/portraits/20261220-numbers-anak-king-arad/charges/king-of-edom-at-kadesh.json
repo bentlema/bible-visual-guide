@@ -1,0 +1,13 @@
+{
+  "person_id": "king-of-edom-at-kadesh",
+  "name": "King of Edom at the request for passage",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/king-of-edom-at-kadesh/profile",
+  "reference": "Numbers 20:14",
+  "prompt": "King of Edom at the request for passage. Identity at Numbers 20:14. Unnamed king to whom Moses sends messengers. Appearance, age, costume and pose are editorial choices. Facial structure: High forehead with a tapering jaw. Hair: Short salt-and-pepper waves. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Woven mantle edged in muted ochre. Show a mature man in quiet three-quarter profile facing right. Rim light outlines the short salt-and-pepper waves above his high forehead and the ochre edging of the mantle. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-anak-king-arad",
+  "dispatch_id": "20261220-numbers-anak-king-arad-king-of-edom-at-kadesh-v1",
+  "prompt_sha256": "74975fe9f7a4f952c3635f862620a8ecd68ccb0b03a291d56079bd7c9279906a",
+  "charged_at": "2026-12-21T03:04:06.890677+00:00"
+}
