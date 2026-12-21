@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T18:40:49.249Z · Isaac owner recovery passed
+
+Mark reported PASS from the Mac recovery helper at 9a29db13816a6453c958cf8932d6ce7add20d198 against the [Isaac manifest](https://github.com/bentlema/bible-visual-guide/blob/1ca10a5db4116c241806b2e1d223ee1ea7a5e886/publication/migration/351d6447/people-006.json). It verified exact version, 3,652,784 bytes, SHA-256, PNG type and AES256. The supplied preview displayed the expected portrait. Byte verification comes from the Mac result. Worker recovery and S3-only production still need qualification. Main remains pinned at 082f19aa1e82b9eea998bba90cdaac3cd615698f pending the three final migration reports. Production hold unchanged.
+
 ## 2026-12-21T17:33:42Z · Final inventory passed, awaiting owner receipts
 
 Keep main pinned to 082f19aa1e82b9eea998bba90cdaac3cd615698f until owner-local migration completes. [Validation](https://github.com/bentlema/bible-visual-guide/actions/runs/50858124253) ran 159 tests and confirmed 18 files totaling 62,546,079 bytes. [Media checks](https://github.com/bentlema/bible-visual-guide/actions/runs/50858124447) passed. A disposable staged binary with a .dat extension was rejected locally. PR #40 added private offline review of future S3 packets. Live gallery test pending.
