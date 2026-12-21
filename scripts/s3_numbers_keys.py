@@ -8,7 +8,7 @@ from pathlib import Path
 import numbers_packet as legacy
 import new_book_portraits as transactions
 import production_asset_protocol as protocol
-from s3_numbers_packet import digest, outside_repo, pinned, verify_saved, require
+from s3_numbers_packet import digest, outside_repo, pinned, verify_saved, verified_request, require
 
 
 def local_member(scope, base, row, scratch, source_commit):
@@ -88,7 +88,6 @@ def prepare(scope, asset_id, output, commit, request_path):
 
 
 def finalize(scope, evidence_dir):
-    from verify_production_asset import validate, CONTEXT
     evidence_dir=outside_repo(evidence_dir)
     target=Path("production/portraits/keys")/scope
     raw=(target/"asset-plan.json").read_bytes()
@@ -97,22 +96,14 @@ def finalize(scope, evidence_dir):
     for x in plan["assets"]:
         asset_id=x["key"].split("/")[-3]
         pair=protocol.parse((evidence_dir/(asset_id+".json")).read_bytes())
-        e=pair["evidence"]; r=pair["verification_request"]; req=r["request"]
-        vp=f"publication/production-verification-requests/{req['request_id']}.json"
-        vr=pinned(Path(vp),e["verification_commit"])
-        require(validate(vp,vr,CONTEXT)==r and digest(vr)==e["verification_request_sha256"]
+        require(isinstance(pair, dict) and set(pair) == {"evidence", "verification_request"},
+                "Unexpected comparison evidence wrapper")
+        vr, e = verified_request(pair["evidence"])
+        req = vr["request"]
+        require(vr == pair["verification_request"] and req["asset"]["kind"] == "comparison"
+                and req["asset"]["packet_id"] == scope
                 and pinned(target/"asset-plan.json",req["source_commit"])==raw
                 and protocol.validate_provenance(req,raw)==x["key"],"Pinned review plan/request mismatch")
-        require(e["status"]=="verified" and e["role"]=="VisualBibleProductionVerifier"
-                and e["account"]==protocol.ACCOUNT and e["bucket"]==protocol.BUCKET
-                and e["encryption"]=="AES256" and e["unversioned_head_denied"] is True
-                and e["request_id"]==req["request_id"] and e["key"]==x["key"]
-                and e["version_id"]==r["version_id"] and protocol.valid_version(e["version_id"])
-                and e["bytes"]==x["size"] and e["sha256"]==x["sha256"] and e["content_type"]==x["content_type"]
-                and e["source_commit"]==req["source_commit"] and e["source_sha256"]==req["source_sha256"]
-                and e["ticket_sha256"]==r["ticket_sha256"] and e["issuer_commit"]==r["issuer_commit"]
-                and e["issuer_run"]==r["issuer_run"] and type(e["verification_run"]) is int
-                and e["verification_run"]>0,"Derived verification mismatch")
         results.append(dict(x,bucket=protocol.BUCKET,version_id=e["version_id"],verification=e))
     record={"schema":1,"scope":scope,"source_commit":plan["source_commit"],
             "asset_plan_sha256":digest(raw),"members":plan["members"],"assets":results,

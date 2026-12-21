@@ -1,6 +1,6 @@
-# Production publication protocol — proposed, inactive
+# Production publication protocol — installed, qualification pending
 
-The synthetic and one native portrait transfer have passed through separate test-only roles. This proposal adds canonical production publication without changing their scope or current Git-based production.
+The synthetic and one native portrait transfer have passed through separate test-only roles. The production path adds canonical production publication without changing their scope or current Git-based production.
 
 ## Protocol
 
@@ -18,4 +18,4 @@ These checks sample both repositories. They cannot revoke a ticket after issuanc
 
 ## Cutover remains separate
 
-This is a proposed transport adapter, not a replacement of the production queue, receipt/status and review scripts. The old packet tooling still assumes local Git files. Build and validate the metadata-only producer, packet and gallery path, private exact-version retrieval, version receipt evidence, and pre-blob admission before the hard marker is activated. Do not grant general production access just to compensate for a missing adapter. No test role changes, budgets, schedules, new image calls or media in Git from this PR. Terraform PR #7 is plan-only until the exact workflows and contract are reviewed, then the owner must approve/apply. Test with an independently authorized real production candidate, not a duplicate upload of the test portrait. Preserve old assets/history.
+The production roles were applied by the owner and both workflows are installed. A clean Terraform plan cannot confirm a live upload. Keep the existing Sihon–Agag packet on Git through the final review files. Honor the hold on new dispatches. Check [the handoff](CURRENT-HANDOFF.md) and [transition runbook](S3-TRANSITION.md) for current gates. Only use a fresh, independently authorized candidate after release. Never duplicate an earlier test portrait. Preserve existing historical assets. The production verifier checks a single-parent request and requires a specific version on every GET. Receipt publication uses an explicit field allowlist and still requires independent inspection of the real successful job.
