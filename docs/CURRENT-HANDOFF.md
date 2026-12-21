@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T21:23:52Z · Sheth original verified in S3; production held
+
+The existing Coordinator completed the one authorized Sheth adult v001 original for Numbers 24:17. The qualification is spent. The other seven roster entries remain held. Owner likeness review is pending. Keep regular production paused. There is no replacement, derived artwork, broader cutover or permanent marker authorization.
+
+The protected scratch transport probe matched all 514 bytes and its pinned digest. The single unsigned bucket-root HEAD returned AWS 403, a request ID and us-west-2. Both source mains passed CI, and the prompt digest, eight roster rows, one-call budget, historical recovery, branch histories and prior requests were checked before charging. The [charge](https://github.com/bentlema/bible-visual-guide/commit/d905b6ba3e17a0bf82e5e441ab79ed09f806a07a) preceded one native call. One private ticket was issued and one conditional PUT succeeded. The [independent verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/50902094012/job/157124890054) confirmed exact version OlA0RcZuLAMer4OeGQpOlmCfxlfRGvEs, 3,380,533 bytes, image/png, SHA-256 b315bc14e1f034d435195a6a5af7b82cf844736c0abb6831b4a1eaa71c9be476, AES256 and denied unversioned HEAD. Native PNG dimensions are 1086 by 1448. The [receipt](https://github.com/bentlema/bible-visual-guide/blob/ee929b5f18beba45336af467b10e217dffb89adb/production/portraits/20261221-numbers-sheth-helek/receipts/sheth-in-balaams-parable.json) passed staging and was read back on main. The pinned producer reports Sheth saved and seven held.
+
 ## 2026-12-21T21:05:55.253Z · Authorize capability checks in the existing ChatGPT Coordinator
 
 Mark explicitly authorized the existing Coordinator to check access and proceed with Sheth only after every check passes, even if its default ChatGPT execution reports Codex Work Mode. This supersedes the earlier instruction to stop solely on that label. Use this existing scheduled Coordinator only, with the built-in native image tool. No separate Codex Cloud environment, extra task, external image API, additional calls or budget increase. The isolated task ended without charging. The Coordinator prompt was updated and read back, with its existing model and schedule unchanged.
