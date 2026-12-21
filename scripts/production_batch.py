@@ -6,7 +6,7 @@ SCOPE = "20261221-numbers-sheth-helek"
 BASE = "production/portraits/" + SCOPE
 KEYS = "production/portraits/keys/" + SCOPE
 RELEASE = BASE + "/batch-release.json"
-RELEASE_SHA = "UNRELEASED"
+RELEASE_SHA = "1bca39673e07fe8b7aa0c2d910191fa239da0245697b65020fab30cd16f91f3c"
 PEOPLE = ("sheth-in-balaams-parable", "zimri-son-of-salu", "salu-father-of-zimri",
           "cozbi-daughter-of-zur", "zur-father-of-cozbi", "gilead-son-of-machir",
           "jeezer", "helek")

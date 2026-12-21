@@ -2,6 +2,12 @@
 
 The carry is the [approved Sheth adult v001](../production/portraits/keys/20261221-numbers-sheth-helek/owner-decisions.json). The single-call qualification stays closed. Code installation by itself grants zero calls. Consult [the handoff](CURRENT-HANDOFF.md) before any production work.
 
+## Approved continuation · December 21
+
+Mark released the seven remaining originals and the ten review files. Keep the ceiling at 24 native calls per run. This roster has seven unused identities. Automatic replacement attempts remain prohibited. See the [exact release](../production/portraits/20261221-numbers-sheth-helek/batch-release.json). The production test limit is superseded for this continuation. Keep all original evidence and review the first sheet before scaling.
+
+The owner selected a separate AWS read-access proposal for review. Do not apply it without owner approval. The owner-local instructions below describe an alternative only. The scheduled Coordinator must stop after all eight originals are saved until the private read path is reviewed, applied and checked. Use the same Pillow build for production and verification. For the owner-local reader, run `python3 -B scripts/verify_s3_sheet.py --commit FULL_RECEIPT_SHA --members PRIVATE_MEMBER_DIRECTORY --gallery PRIVATE_GALLERY_DIRECTORY` after recovery. Reconstruct every labeled PNG, compare the ordered JPEG and preview with exact expected bytes and check the ten version-backed hashes. This deterministic check supplements visual review.
+
 ## Finite release
 
 The guide and private issuer each check their trusted copy of `scripts/production_batch.py`. Its expected digest must match the exact approved `production/portraits/20261221-numbers-sheth-helek/batch-release.json` on guide main. An absent record, placeholder digest, changed reviewed input or lost carry stops the continuation. Keep the original qualification, credentials, route definitions and charge history intact. Require a separate owner decision for any additional packet or retry.
