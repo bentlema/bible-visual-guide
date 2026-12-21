@@ -1,0 +1,13 @@
+{
+  "person_id": "dathan-son-of-eliab",
+  "name": "Dathan",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/dathan-son-of-eliab/profile",
+  "reference": "Numbers 16:1",
+  "prompt": "Dathan. Identity at Numbers 16:1. Reubenite son of Eliab and brother of Abiram. Appearance, age, costume and pose are editorial choices. Facial structure: Broad cheekbones with a deep central brow crease. Hair: Short tight dark curls. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Plain brown wool mantle. Place him nearly front-facing, with a short boxed beard, tight curls and a high ridge of light on one cheekbone. The brown mantle overlaps high on the shoulder. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-anak-king-arad",
+  "dispatch_id": "20261220-numbers-anak-king-arad-dathan-son-of-eliab-v1",
+  "prompt_sha256": "1ada2f4091d195a927888f8c49fd4e8901a11b69a56a7f63c89ecb76bb16a89c",
+  "charged_at": "2026-12-21T01:06:14.875299+00:00"
+}

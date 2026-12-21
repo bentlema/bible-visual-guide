@@ -1,0 +1,13 @@
+{
+  "person_id": "anak",
+  "name": "Anak",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/anak/profile",
+  "reference": "Numbers 13:22",
+  "prompt": "Anak. Identity at Numbers 13:22. Named ancestor of Ahiman, Sheshai and Talmai; the explorers refer to his descendants in their report. Appearance, age, costume and pose are editorial choices. Facial structure: rounded chin with level brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Give him a broad, weathered face, with dark waves tucked behind one ear and a short iron-grey beard below his rounded chin. Turn him slightly left. A soft umber wrap leaves both shoulders visible. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-anak-king-arad",
+  "dispatch_id": "20261220-numbers-anak-king-arad-anak-v1",
+  "prompt_sha256": "820818ff0f75d006e463a69227c4a4dff4abade59d6744791d2b0b2c7910e1e6",
+  "charged_at": "2026-12-21T01:06:14.740437+00:00"
+}

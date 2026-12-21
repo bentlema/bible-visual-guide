@@ -1,0 +1,13 @@
+{
+  "person_id": "abiram-son-of-eliab",
+  "name": "Abiram",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/abiram-son-of-eliab/profile",
+  "reference": "Numbers 16:1",
+  "prompt": "Abiram. Identity at Numbers 16:1. Reubenite son of Eliab and brother of Dathan. Appearance, age, costume and pose are editorial choices. Facial structure: Angular chin and close-set eyes. Hair: Dark waves with a low hairline. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Undyed striped wool wrap. Turn him three-quarters right so the angular chin and low hairline are both clear. Give him light stubble and a diagonal fold through the narrow woven stripes of his wrap. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-anak-king-arad",
+  "dispatch_id": "20261220-numbers-anak-king-arad-abiram-son-of-eliab-v1",
+  "prompt_sha256": "874354f2c9de813a968cfce193a8923dd6342bd571363234e7dc83f508ad6b42",
+  "charged_at": "2026-12-21T01:06:14.964280+00:00"
+}
