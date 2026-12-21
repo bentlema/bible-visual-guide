@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T20:58:23.315Z · Record the isolated runtime result and restored Coordinator
+
+Mark approved one isolated execution with the Coordinator temporarily paused. The scheduled occurrence 89a4675c-0584-8326-99d1-c7b3cbbc955a used a fresh chat and the Ruth pilot's visible task configuration. It reported Codex Work Mode and stopped before checking repository, private artifact or S3 capabilities. No charge, generation, ticket, PUT or receipt. The isolated task finished with no recurrence. The original Coordinator was restored and its prompt, model and schedule matched the previous configuration. Its subsequent run 9bb0d3d8-a8ec-8329-9f84-a74c9be71a95 also stopped before charge.
+
+Both main branches remained green at guide 4f511a68 and publisher 0e802a38. No new production request, staged upload or dispatch was observed. A foreground check successfully downloaded the harmless private transport probe and matched its ZIP digest. It did not test the scheduled worker or S3. No ticket was issued by that check. Keep one Coordinator, the same single Sheth allowance, all other production paused, current artwork intact and Git history preserved. Follow any newer owner decision on scheduled Work Mode. Do not infer that a runtime label alone proves S3 access or a provider failure. Never start another isolated worker without owner approval.
+
 ## 2026-12-21T20:48:46.769Z · Record the two uncharged Sheth runtime checks
 
 Mark supplied the two Coordinator reports. Run 29c7320c-9824-8325-b153-c287c326b329 could not establish ordinary native worker access. Run fda04b74-d308-8332-b0ec-01f67a8003fb reported Codex execution and stopped before charge. Neither report records an image request, ticket request or upload. Both scheduled task records and the earlier successful Ruth pilot use a ChatGPT chat reference. That label alone cannot establish the execution environment. No S3 failure was observed during these preflights.
