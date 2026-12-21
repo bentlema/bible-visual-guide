@@ -1,0 +1,15 @@
+name: Verify a published test asset automatically
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'publication/verification-requests/*.json'
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  verify:
+    if: github.repository_id == '1490200644' && github.repository_owner_id == '4292450' && github.ref == 'refs/heads/main' && github.actor_id == '4292450' && github.triggering_actor == 'bentlema' && github.run_attempt == 1
+    uses: ./.github/workflows/asset-worker-verify.yml
+    with:
+      mode: chat-intake-push
