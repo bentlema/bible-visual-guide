@@ -1,0 +1,14 @@
+{
+  "person_id": "abiram-son-of-eliab",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-anak-king-arad-abiram-son-of-eliab-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2c7a631c6ee9ea60dac77db06ca1e00fdeaeb1b8",
+  "charge_sha256": "e69adeddc47f09dd26e815792e6b30c3452ba718e068668d85e3b87adfbc7792",
+  "original": {
+    "path": "production/portraits/20261220-numbers-anak-king-arad/originals/abiram-son-of-eliab.png",
+    "bytes": 3930972,
+    "sha256": "c37d6184e18377232cd392a47d786b1ef33dea8d748739a5ce036b54f97cb40c"
+  },
+  "saved_at": "2026-12-21T01:11:36.330878+00:00",
+  "owner_review": "pending"
+}
