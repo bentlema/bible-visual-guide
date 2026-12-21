@@ -22,23 +22,33 @@ permissions:
   id-token: write
 jobs:
   roundtrip:
-    if: github.event_name == 'workflow_dispatch' && github.repository_id == '1490200644' && github.ref == 'refs/heads/main' && github.actor_id == '4292450' && github.triggering_actor == 'bentlema'
+    if: (github.event_name == 'workflow_dispatch' || (github.event_name == 'push' && inputs.mode == 'chat-intake-push' && github.run_attempt == 1)) && github.repository_id == '1490200644' && github.repository_owner_id == '4292450' && github.ref == 'refs/heads/main' && github.actor_id == '4292450' && github.triggering_actor == 'bentlema'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
-      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # existing repo v4 pin
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          fetch-depth: 1
+          fetch-depth: 2
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /scripts/verify_asset_worker.py
+            /scripts/verify_asset_request.py
+            /publication/verification-requests/
       - name: Check runner tools
         shell: bash
         run: |
           set -euo pipefail
           aws --version
           python3 --version
+      - name: Validate automatic receipt before assuming role
+        if: github.event_name == 'push'
+        shell: bash
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          python3 scripts/verify_asset_request.py validate
       - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # existing Terraform repo v6.3.3 pin
         with:
           aws-region: us-west-2
@@ -49,6 +59,7 @@ jobs:
       - name: Verify fresh or externally staged image
         shell: bash
         env:
+          PUSH_BEFORE: ${{ github.event.before }}
           VERIFY_MODE: ${{ inputs.mode }}
           STAGED_KEY: ${{ inputs.key }}
           STAGED_VERSION: ${{ inputs.version }}
@@ -68,6 +79,11 @@ jobs:
                 --staged-key "$STAGED_KEY" --staged-version "$STAGED_VERSION" \
                 --expected-sha256 "$EXPECTED_SHA256" --expected-size "$EXPECTED_SIZE" \
                 | tee "$RUNNER_TEMP/asset-worker-receipt.json"
+              ;;
+            chat-intake-push)
+              test "$GITHUB_EVENT_NAME" = push
+              test -z "$STAGED_KEY$STAGED_VERSION$EXPECTED_SHA256$EXPECTED_SIZE"
+              python3 scripts/verify_asset_request.py verify | tee "$RUNNER_TEMP/asset-worker-receipt.json"
               ;;
             *) echo "Unknown verification mode" >&2; exit 1 ;;
           esac

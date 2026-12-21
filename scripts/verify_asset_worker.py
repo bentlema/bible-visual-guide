@@ -136,7 +136,7 @@ def verify_staged(key, version, expected_sha256, expected_size, profile=None):
             "Expected a unique chat-intake test key")
     require(version and version != "null", "Exact version required")
     require(re.fullmatch(r"[0-9a-f]{64}", expected_sha256), "Expected SHA-256 required")
-    require(0 < expected_size <= 20_000_000, "Invalid expected size")
+    require(0 < expected_size <= 20 * 1024 * 1024, "Invalid expected size")
     def aws_args(*args):
         prefix = ["aws", "--region", REGION, "--no-cli-pager", "--output", "json"]
         if profile:
