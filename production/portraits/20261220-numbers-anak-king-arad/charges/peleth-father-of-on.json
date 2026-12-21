@@ -1,0 +1,13 @@
+{
+  "person_id": "peleth-father-of-on",
+  "name": "Peleth",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/peleth-father-of-on/profile",
+  "reference": "Numbers 16:1",
+  "prompt": "Peleth. Identity at Numbers 16:1. Named as the father of On. Appearance, age, costume and pose are editorial choices. Facial structure: Compact jaw and arched brows. Hair: Loose dark curls. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Plain woven wool cloak. Use a slight three-quarter turn. Give him loose dark curls, a compact jaw, a narrow grey beard and visibly arched eyebrows. Gather the wool cloak over his left shoulder. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-anak-king-arad",
+  "dispatch_id": "20261220-numbers-anak-king-arad-peleth-father-of-on-v1",
+  "prompt_sha256": "c48de0638a9d42a9bb27dc94f6dcbb10df9ab1eb5a655b38a06cd547934e4827",
+  "charged_at": "2026-12-21T02:02:02.776956+00:00"
+}

@@ -1,0 +1,13 @@
+{
+  "person_id": "on-son-of-peleth",
+  "name": "On",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/on-son-of-peleth/profile",
+  "reference": "Numbers 16:1",
+  "prompt": "On. Identity at Numbers 16:1. Son of Peleth, associated with the opening opposition to Moses. Appearance, age, costume and pose are editorial choices. Facial structure: Long face and rounded brow. Hair: Thick wavy hair. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Dust-coloured woven tunic. Show a young adult with a long unlined face and thick waves swept back from a rounded brow. His head tilts slightly above the loose neck of a dust-coloured tunic. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-anak-king-arad",
+  "dispatch_id": "20261220-numbers-anak-king-arad-on-son-of-peleth-v1",
+  "prompt_sha256": "c4294b7eb2b8c1dfaa230293c077c2f0442fe6cbc32c08408414b5d0e8c2b52b",
+  "charged_at": "2026-12-21T02:02:02.643817+00:00"
+}
