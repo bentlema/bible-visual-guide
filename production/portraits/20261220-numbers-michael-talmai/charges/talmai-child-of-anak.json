@@ -1,0 +1,13 @@
+{
+  "person_id": "talmai-child-of-anak",
+  "name": "Talmai",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/talmai-child-of-anak/profile",
+  "reference": "Numbers 13:22",
+  "prompt": "Talmai. Identity at Numbers 13:22. Named among the children of Anak at Hebron. Appearance, age, costume and pose are editorial choices. Facial structure: long oval face with level brows. Hair: short waves. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Short waves lie close to the head. His long oval face, level brows and short rounded beard form a narrow silhouette. Turn his face toward the light on his right; a pale ochre mantle folds over the far shoulder. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-michael-talmai",
+  "dispatch_id": "20261220-numbers-michael-talmai-talmai-child-of-anak-v1",
+  "prompt_sha256": "1c5979ec3b4125ec899f22e197c728041de5011b3694a3380a9192c0ab38c41a",
+  "charged_at": "2026-12-21T00:02:23.715714+00:00"
+}

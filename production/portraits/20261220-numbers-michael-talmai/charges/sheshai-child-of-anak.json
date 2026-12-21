@@ -1,0 +1,13 @@
+{
+  "person_id": "sheshai-child-of-anak",
+  "name": "Sheshai",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/sheshai-child-of-anak/profile",
+  "reference": "Numbers 13:22",
+  "prompt": "Sheshai. Identity at Numbers 13:22. Named among the children of Anak at Hebron. Appearance, age, costume and pose are editorial choices. Facial structure: square jaw with level brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Part dark, short wavy hair on the side, revealing straight level brows. Show a square clean-shaven chin, narrow nose bridge and defined cheek planes. He turns to his left in a slate-blue wrap. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-michael-talmai",
+  "dispatch_id": "20261220-numbers-michael-talmai-sheshai-child-of-anak-v1",
+  "prompt_sha256": "46cafd7c3a59955aa11d3cd6a6ea620c83a8db750af5c813f32844e3bf64c3cc",
+  "charged_at": "2026-12-21T00:02:23.469795+00:00"
+}
