@@ -1,5 +1,17 @@
 # Testing Amazon S3 uploads from Visual Bible workers
 
+## Current result — December 20 GitHub Actions S3 round trip verified
+
+Mark manually dispatched [run 50715391056](https://github.com/bentlema/bible-visual-guide/actions/runs/50715391056) from main at `a3a79e4a3e038a997f668f6b7ceed194ccc913bc`. The run and every step in [job 156495255903](https://github.com/bentlema/bible-visual-guide/actions/runs/50715391056/job/156495255903) succeeded. At 19:36 Boise, AWS credential action logged OIDC role assumption; the verifier checked account 123082034440 and VisualBibleAssetWorker, confirmed production HEAD denial, conditionally uploaded only the existing Isaac fixture to the test prefix, read the exact S3 version, checked AES256 and compared byte-for-byte. Evidence from job logs:
+
+- Bucket `bible-visual-guide-assets-123082034440-us-west-2-an`, key `system/worker-tests/ee7244ce-22c3-4f7c-a6ad-a909cf36fcf2/isaac.png`, version `zKEO94Q.mCciMvWzNzlz6DmGnbJ.CKW8`.
+- Pinned Git source `351d64478f35c287cb4ab43b6a97183c6f032aef:production/portraits/originals/isaac.png`, 3,652,784 bytes, SHA-256 `d14e6caac11842b9a22aa19d31d7cced7c53c9f07d2a28206ac7b01de0745630`.
+- Production HEAD denied: true. No new artwork, production write, credential disclosure, or schedule changes.
+
+The job emitted a non-fatal warning because pinned checkout v4 targets retired Node.js 20 and ran on Node.js 24. Backlog: upgrade checkout pins to a supported Node 24 release after verifying exact upstream commit/action metadata and CI; no dependency bump made in this checkpoint. See [GitHub's runtime deprecation](https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/).
+
+GitHub Actions-to-S3 fixture transport is now verified. Duplicate/unconditional replacement denial checks and native ChatGPT non-Git intake are not yet verified; production permissions unchanged. Next evaluate a supported off-Git intake mechanism without Codex or new image API billing, then test it and enforce cutover only after owner-approved verification. Continue already authorized production unchanged. Initial migration and receipt reconciliation are separate; do not delete Git assets yet.
+
 ## December 20 deployment checkpoint — GitHub Actions (supersedes hosted-worker setup below)
 
 Owner confirmed the Terraform trust-only apply at `bf7f3bd51aa7402cab433ea0330dca580e73bcd7`: 0 add, 1 change, 0 destroy, and no drift. The role now trusts the existing GitHub provider, restricted to the exact repository, owner/actor IDs, main ref, both subject variants and reusable verification workflow. OpenAI trust is removed; the OpenAI provider remains managed and S3 test permissions unchanged. [PR #33](https://github.com/bentlema/bible-visual-guide/pull/33) passed PR validation and was merged at `fb6c12053f86f811d3d1447f6b8f1ecc595511b1`. Owner must dispatch [the verification workflow](https://github.com/bentlema/bible-visual-guide/actions/workflows/asset-worker-pilot.yml) on main. No GitHub-to-S3 runtime proof yet. The historical Codex instructions below are retained only as evidence, not a current action plan. Native off-Git transfer and cutover remain unverified. 
