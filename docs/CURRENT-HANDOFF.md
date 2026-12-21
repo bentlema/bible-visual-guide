@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T20:48:46.769Z · Record the two uncharged Sheth runtime checks
+
+Mark supplied the two Coordinator reports. Run 29c7320c-9824-8325-b153-c287c326b329 could not establish ordinary native worker access. Run fda04b74-d308-8332-b0ec-01f67a8003fb reported Codex execution and stopped before charge. Neither report records an image request, ticket request or upload. Both scheduled task records and the earlier successful Ruth pilot use a ChatGPT chat reference. That label alone cannot establish the execution environment. No S3 failure was observed during these preflights.
+
+The protected guide at 40e6c5e9 and the private publisher at 0e802a38 passed all main checks. The only packet entries on guide main were review and storage-plan metadata. There was no production request on publisher main or matching production staging branch. Sheth's one-call limit is unchanged. Keep all ordinary batches paused, current artwork preserved and history intact. The Coordinator was enabled at inspection. Do not overlap workers. Reconcile any newer scheduler state, branches and dispatches before proceeding. Only a fresh ordinary native ChatGPT execution with verified private storage, artifact retrieval and regional endpoint capability can attempt the authorized portrait. If the owner authorizes temporary isolation, keep the Coordinator paused for the entire single occurrence. Stop uncharged if the required environment is unavailable.
+
 ## 2026-12-21T19:38:31.993Z · One native S3 qualification prepared
 
 Mark confirmed the full historical restore and authorized one Sheth test only. Mark also approved requiring GitHub Actions guard on guide main and verifying staging in the private publisher without a plan upgrade. The [guide rule](https://github.com/bentlema/bible-visual-guide/settings/rules/30151881) is active. No billing, public access, worker activation or schedule change. The private repository has no enforced branch ruleset. Its signer now requires prior successful staging.
