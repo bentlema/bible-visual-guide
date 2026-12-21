@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21 · One Numbers S3 qualification held before charge
+
+Mark released one initial native render across all occurrences, limited to the first eligible identity in the next ordered Numbers eight. Regular production remains paused. [PR #41](https://github.com/bentlema/bible-visual-guide/pull/41) merged at `4b458714`. Its delta from the final Git packet contains migration metadata and documentation only. The final manifest contains 18 distinct version IDs and 62,546,079 bytes. Private publisher main was `f0f048ae`; its branch tips predate the final migration. The preceding Coordinator occurrence completed before the migration.
+
+The current Codex occurrence has no ordinary native ChatGPT worker available to confirm access to the private production ticket, protected scratch and regional S3 endpoint. The Ruth pilot used test roles and Isaac recovery ran on the owner's Mac. Neither establishes current production-worker access. No charge, render, ticket request or PUT occurred here. Resume only after reconciling both repositories and any intervening dispatches, confirming the native worker prerequisites and independently reviewing the finite roster and storage plan. Preserve the single-call ceiling and existing holds.
+
 ## 2026-12-21T18:55:40.015Z · Limited S3 test release and historical replacement policy
 
 Mark explicitly released one new Numbers production test portrait only after checks pass, keeping regular batches paused. Preserve Git history. Remove current-tree binaries only after replacement checks. No blanket release or history rewrite. The enabled Coordinator's one-call override was read back with unchanged schedule. Stop if already charged, attempted or unresolved. Authorize only the next eligible person via native ChatGPT, the reviewed S3 adapter, private publisher and exact verification. Keep the other seven held. Use metadata-only preflight on both repositories. No fallback to Git artwork.
