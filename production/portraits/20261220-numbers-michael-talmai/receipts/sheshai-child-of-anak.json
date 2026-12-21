@@ -1,0 +1,14 @@
+{
+  "person_id": "sheshai-child-of-anak",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-michael-talmai-sheshai-child-of-anak-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/c9d130a66c1c70968f5182cbf19897949161be27",
+  "charge_sha256": "cece9b4393580cb5bad0f9f983034b5863c9a393987947f3fb67ae9a85917b49",
+  "original": {
+    "path": "production/portraits/20261220-numbers-michael-talmai/originals/sheshai-child-of-anak.png",
+    "bytes": 3585708,
+    "sha256": "087e70620004b4e57fc1e0857debd66da455733da8096f2a8d6d88244146d689"
+  },
+  "saved_at": "2026-12-21T00:07:37.587262+00:00",
+  "owner_review": "pending"
+}
