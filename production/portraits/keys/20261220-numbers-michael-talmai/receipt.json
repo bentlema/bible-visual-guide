@@ -1,0 +1,256 @@
+{
+  "scope": "20261220-numbers-michael-talmai",
+  "source_commit": "937056849b8cb778b1b25faa230266f97efa1c76",
+  "members": [
+    {
+      "person_id": "michael-father-of-sethur",
+      "name": "Michael",
+      "reference": "Numbers 13:13",
+      "original": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/originals/michael-father-of-sethur.png",
+        "bytes": 3506485,
+        "sha256": "ec1c05566c177bcea9772d8f217896e6352d68569cd2d79681ba64110f8af5ab"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/receipts/michael-father-of-sethur.json",
+        "bytes": 661,
+        "sha256": "58d53873e30ffae58abf6179cccf3017de072415227a7fd9423987d392332f20"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/charges/michael-father-of-sethur.json",
+        "bytes": 1426,
+        "sha256": "7bfd954a1bea32bd7190dabc63a5353966ca4c8632f4688a097faf9d5e8060d8"
+      },
+      "key": "michael-father-of-sethur-key.png",
+      "key_sha256": "f7af0fa590c405ea32cd67a62b92ea981617efec2a492c5c083457e9b5120aa3",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "nahbi-son-of-vophsi",
+      "name": "Nahbi",
+      "reference": "Numbers 13:14",
+      "original": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/originals/nahbi-son-of-vophsi.png",
+        "bytes": 3344384,
+        "sha256": "776781701b2206a7995dbd6c6f18e2163a8b48d9dcb6b7211ab161229be67461"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/receipts/nahbi-son-of-vophsi.json",
+        "bytes": 646,
+        "sha256": "333fa3d02396f7f7dfc9ae3af973933ee40cf6b5363784f4b0c8181ca93d5e03"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/charges/nahbi-son-of-vophsi.json",
+        "bytes": 1383,
+        "sha256": "0c280373a139be5aa25d0fe4128e91de3a4d33d7a8b8dd633d0f4d4aa8ee2b28"
+      },
+      "key": "nahbi-son-of-vophsi-key.png",
+      "key_sha256": "fefdbcc7704b4c364ead6071fdae3547fa051c33728fbbd8cac202d2f4a13019",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "vophsi-father-of-nahbi",
+      "name": "Vophsi",
+      "reference": "Numbers 13:14",
+      "original": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/originals/vophsi-father-of-nahbi.png",
+        "bytes": 3342768,
+        "sha256": "9ac431eeecde31e2e82352aafe4812162542ca880bb6c873816d2dea9b82f58b"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/receipts/vophsi-father-of-nahbi.json",
+        "bytes": 655,
+        "sha256": "b383ea507d6ffbd5e226f8702128bf5187a4a225aff06370b695202d8c3adba3"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/charges/vophsi-father-of-nahbi.json",
+        "bytes": 1432,
+        "sha256": "6492ea40863124254dc05a7191fddd72bc498fa560b52a5e0e04d9d1667308a6"
+      },
+      "key": "vophsi-father-of-nahbi-key.png",
+      "key_sha256": "5d1d437f3556c3dc5d01e8d4c8c808187d6cb1b0a4c013de0ae07537e5cebb9a",
+      "original_dimensions": [
+        1122,
+        1402
+      ],
+      "key_dimensions": [
+        1122,
+        1510
+      ]
+    },
+    {
+      "person_id": "geuel-son-of-machi",
+      "name": "Geuel",
+      "reference": "Numbers 13:15",
+      "original": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/originals/geuel-son-of-machi.png",
+        "bytes": 3395761,
+        "sha256": "3c1b21ad280233567af661d28bd3a6975628f5261e16bd8c1e5429cba49dfe21"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/receipts/geuel-son-of-machi.json",
+        "bytes": 643,
+        "sha256": "d5ec53a22fbb67709189525f776823d7c9ae9722f7fcdf88f02e7598a4d1bea8"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/charges/geuel-son-of-machi.json",
+        "bytes": 1392,
+        "sha256": "48187e085a3218254f017fcf9931cd4bd2c054baed4448013a315a5e8f0eef50"
+      },
+      "key": "geuel-son-of-machi-key.png",
+      "key_sha256": "67eda04f4941f4beb56763d39ebf259704663fea382e43ff35311901e0e70dde",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "machi-father-of-geuel",
+      "name": "Machi",
+      "reference": "Numbers 13:15",
+      "original": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/originals/machi-father-of-geuel.png",
+        "bytes": 3357863,
+        "sha256": "fa631da6013213bac2cc24be283732066e727e345cf2b7e3ea2bde28821fb700"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/receipts/machi-father-of-geuel.json",
+        "bytes": 652,
+        "sha256": "3139ad077e90e730d845bb1807adffa4e31f0098fe0f00518f820d366c9514d6"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/charges/machi-father-of-geuel.json",
+        "bytes": 1408,
+        "sha256": "19c1f724bbca2cac343734fc392567dc97edbf930d314f317a5c47afb2e041b6"
+      },
+      "key": "machi-father-of-geuel-key.png",
+      "key_sha256": "888d357dc7c007c82b28dbaa8c60a9563eae001727d30e7e372ce3f16f9c3723",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "ahiman-child-of-anak",
+      "name": "Ahiman",
+      "reference": "Numbers 13:22",
+      "original": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/originals/ahiman-child-of-anak.png",
+        "bytes": 3501842,
+        "sha256": "05a3928eb61eea7359eb46ec9c6f9556e38ec4cf69507b17f3e2cb03c8afa858"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/receipts/ahiman-child-of-anak.json",
+        "bytes": 649,
+        "sha256": "92a05cd368cdcaa2c6902bb95d20851afe85bdc7513e25e4b95127353a53c48f"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/charges/ahiman-child-of-anak.json",
+        "bytes": 1402,
+        "sha256": "5fd58a2b3fdf065b74b4b32f061c3048dd30d0bb1ffeb0902fed0152fc60773d"
+      },
+      "key": "ahiman-child-of-anak-key.png",
+      "key_sha256": "2a697aacc0b76fced9355da1e7ac692d482c730cecc3ecd4c89e547aef78c119",
+      "original_dimensions": [
+        1122,
+        1402
+      ],
+      "key_dimensions": [
+        1122,
+        1510
+      ]
+    },
+    {
+      "person_id": "sheshai-child-of-anak",
+      "name": "Sheshai",
+      "reference": "Numbers 13:22",
+      "original": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/originals/sheshai-child-of-anak.png",
+        "bytes": 3585708,
+        "sha256": "087e70620004b4e57fc1e0857debd66da455733da8096f2a8d6d88244146d689"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/receipts/sheshai-child-of-anak.json",
+        "bytes": 652,
+        "sha256": "bc14379d8e31446b124b49ddd93064c4fc6b89bc6fbe5d525dc8696c6d55f5d0"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/charges/sheshai-child-of-anak.json",
+        "bytes": 1413,
+        "sha256": "cece9b4393580cb5bad0f9f983034b5863c9a393987947f3fb67ae9a85917b49"
+      },
+      "key": "sheshai-child-of-anak-key.png",
+      "key_sha256": "3cc8d9e94e1d9281973c9cff36857b3828f665463ae9ba527749afef8941a356",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "talmai-child-of-anak",
+      "name": "Talmai",
+      "reference": "Numbers 13:22",
+      "original": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/originals/talmai-child-of-anak.png",
+        "bytes": 3547913,
+        "sha256": "aa6eb237692c2e6fc083493b2c87c65f8574a19a98f079b36a879023cdc3abc4"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/receipts/talmai-child-of-anak.json",
+        "bytes": 649,
+        "sha256": "a91624b4d7977eaad087f7b914bd1532a30ea7a47b6786c0d08aa7f6c1e99711"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-michael-talmai/charges/talmai-child-of-anak.json",
+        "bytes": 1427,
+        "sha256": "1e5211c3979f5a40e153cb9619bca9b55ae02f65b0925096c0857997049e7411"
+      },
+      "key": "talmai-child-of-anak-key.png",
+      "key_sha256": "7ddc3264aecb950aeb45b174b43f88eff06edb2e0d39824b4e91f0fe80d95465",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    }
+  ],
+  "comparison": {
+    "path": "comparison.jpg",
+    "bytes": 7833151,
+    "sha256": "0ef97ead1adf6d43c02537b1ffac461a0f78f9420be6e32259547640218e2f56"
+  },
+  "preview": {
+    "path": "preview.png",
+    "bytes": 1558479,
+    "sha256": "02e5678d98396ee479fc1abc292a8161383b672eaa6e12f43bd4be8411f7d561"
+  }
+}
