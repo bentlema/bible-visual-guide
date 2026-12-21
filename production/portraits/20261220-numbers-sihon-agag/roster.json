@@ -1,0 +1,39 @@
+{
+  "scope": "20261220-numbers-sihon-agag",
+  "source_checkpoint": "9df213c64ddb83f0aa908da07f15817d2c9d604d",
+  "workers": [
+    {
+      "execution": "/root/next_a",
+      "session": "5e17f3f6-bbb0-450b-9464-a5fee5ca734c",
+      "staging_path_sha256": "cfba12d5ef58045e0ff30b819a90305262cd673bdc511074f108650ff11ce151",
+      "claimant_sha256": "6b9b389e6ba5987308db70a64f214c4e10ca10f3204d21ea0430eb4014976c72",
+      "ids": [
+        "sihon-king-of-the-amorites",
+        "balak-son-of-zippor",
+        "beor-father-of-balaam"
+      ]
+    },
+    {
+      "execution": "/root/next_b",
+      "session": "ff27e93e-ce9b-4d4c-900d-804e0404dba6",
+      "staging_path_sha256": "23db20163c3968beb9bb73a91d373f57780dba6d111d88e6cb9537143fc2e4a6",
+      "claimant_sha256": "125a558da22b0246b5a50e5a38153e11e1622848908db548c81729243dee3578",
+      "ids": [
+        "former-king-of-moab-at-heshbon",
+        "zippor-father-of-balak",
+        "agag-in-balaams-parable"
+      ]
+    },
+    {
+      "execution": "/root/next_c",
+      "session": "d24934aa-3246-4180-b5dc-aff125adbb3c",
+      "staging_path_sha256": "077c347667938270d3a574ee46be029fa7d69b38d480980b28115406c50787fa",
+      "claimant_sha256": "18bae8777744e8001d04390ca78c3d7c0957cf7e32cd6551b9f99240253c9cf6",
+      "ids": [
+        "og-king-of-bashan",
+        "balaam-son-of-beor"
+      ]
+    }
+  ],
+  "expires_at": "2026-12-21T04:12:27Z"
+}
