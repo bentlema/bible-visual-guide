@@ -3,37 +3,34 @@
   "source_checkpoint": "429062e625c52578502e367511e9c0b5fedb8eb0",
   "workers": [
     {
-      "execution": "/root/sihon",
-      "session": "93a081a4-8c83-4614-8306-ccfe8dfd8c63",
-      "staging_path_sha256": "a713a9fd5c82aef3da30f9bcd48f5b198578b04bff17ebbe2603689d83767afa",
-      "claimant_sha256": "567dd9b52b298ce40e366dee2f1322803a24885d56f520e8de10a97b90868b4f",
+      "execution": "/root/balak",
+      "session": "5fab4d8c-d34d-476b-80bb-732488d6a87e",
+      "staging_path_sha256": "6f048ae2fb8200bf0180ec6b34bbcdf8c7f08b1bd15ea8d98bcd1be1843e77a7",
+      "claimant_sha256": "605b5fd8ce3745b6f0558fd621697025d8a1be5449a666be994265629e694fe4",
       "ids": [
-        "sihon-king-of-the-amorites",
         "balak-son-of-zippor",
         "beor-father-of-balaam"
       ]
     },
     {
-      "execution": "/root/moab",
-      "session": "4c0da1ee-f5e4-47fb-a8ed-a646966d8443",
-      "staging_path_sha256": "d59eb2d940867ae2240cff8a0808d15d1befee71ac9da00b50697021480abb3f",
-      "claimant_sha256": "1bad3b21742992b8a5fbb15b29a8fd1a3267ae755c58a4c91cac7ea3769d4afc",
+      "execution": "/root/zippor",
+      "session": "4f2a9626-8cb4-4002-a899-ef4229dff8ff",
+      "staging_path_sha256": "102ab5aa29bc1cde4b03b9227bef85d81dd01f35f2d3e888a2a45bb0484df4a0",
+      "claimant_sha256": "d20e2da6d59c47e9ce11b7aef0bbf9eb687d32882f3adc1e8d81b6df954a9e10",
       "ids": [
-        "former-king-of-moab-at-heshbon",
         "zippor-father-of-balak",
         "agag-in-balaams-parable"
       ]
     },
     {
-      "execution": "/root/og",
-      "session": "4c904358-1dc9-4bca-9c94-79eaf6f9ec32",
-      "staging_path_sha256": "93b3bbc8bd90c0160ff455fb31d94b85d6aa078e7e4ba7b591da60e34c806938",
-      "claimant_sha256": "71e09c4d71e972534242b2fd97521d086bf90b0fecd3a7ef1c3060ff5261ca9d",
+      "execution": "/root/balaam",
+      "session": "3e48123c-fb48-435a-a7c1-380dadddcc33",
+      "staging_path_sha256": "39fba4e72992f18b5d01d74704ed216174ba527aa6bedafbba945f1c57b6d92f",
+      "claimant_sha256": "a3b50ba0520712b5537b65cb2501f9b9eefb48499f591a34bb833da8e27d3c06",
       "ids": [
-        "og-king-of-bashan",
         "balaam-son-of-beor"
       ]
     }
   ],
-  "expires_at": "2026-12-21T04:56:11Z"
+  "expires_at": "2026-12-21T06:19:43Z"
 }
