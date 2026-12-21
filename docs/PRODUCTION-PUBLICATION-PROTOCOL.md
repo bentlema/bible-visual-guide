@@ -1,5 +1,7 @@
 # Production publication protocol
 
+See [the bounded successor procedure](S3-FIRST-BATCH.md) for the first complete comparison. The original one-call authorization remains closed. A separately pinned release is required.
+
 **Sheth adult v001 is complete and approved.** The one-call allowance is spent. The other seven entries remain held. No more calls or tickets under this scope. Consult [the handoff](CURRENT-HANDOFF.md) before any future work. The following describes the qualification and controls.
 
 ## Single-call qualification on December 21

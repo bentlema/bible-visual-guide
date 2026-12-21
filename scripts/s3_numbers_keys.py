@@ -6,6 +6,8 @@ import uuid
 from pathlib import Path
 
 import numbers_packet as legacy
+import production_batch as batch
+from s3_numbers_packet import approved_storage, qualification
 import new_book_portraits as transactions
 import production_asset_protocol as protocol
 from s3_numbers_packet import digest, outside_repo, pinned, verify_saved, verified_request, require
@@ -34,12 +36,19 @@ def build(scope, source_commit, scratch, output):
     from portrait_key import render
     scratch=outside_repo(scratch)
     output=outside_repo(output)
-    rows=legacy.roster(scope)
+    if scope == batch.SCOPE:
+        batch.release(lambda name: pinned(Path(name),source_commit))
+        rows=qualification(scope)
+    else:
+        rows=legacy.roster(scope)
     _,_,base=legacy.scope_paths(scope)
     require(scope!=legacy.RECOVERY_SCOPE and len(rows)==8,"Only complete first-candidate Numbers packets")
     items=[]; members=[]
     for row in rows.values():
         m,i=local_member(scope,base,row,scratch,source_commit)
+        if scope == batch.SCOPE:
+            expected = approved_storage(scope, rows, base, row["person_id"])
+            require(m["original"]["key"] == expected["key"], "Wrong creative version")
         members.append(m);items.append(i)
     require(len({m["original"]["sha256"] for m in members})==8,"Repeated packet original")
     output.mkdir(parents=True,exist_ok=False)
@@ -72,6 +81,9 @@ def prepare(scope, asset_id, output, commit, request_path):
     path=Path("production/portraits/keys")/scope/"asset-plan.json"
     raw=pinned(path,commit)
     plan=protocol.parse(raw)
+    if scope == batch.SCOPE:
+        batch.release(lambda name: pinned(Path(name),commit))
+        require(asset_id in batch.FILES, "Unreleased asset")
     candidates=[x for x in plan["assets"] if x["key"].split("/")[-3]==asset_id]
     require(len(candidates)==1,"Missing or ambiguous derived asset")
     x=candidates[0]
@@ -92,6 +104,11 @@ def finalize(scope, evidence_dir):
     target=Path("production/portraits/keys")/scope
     raw=(target/"asset-plan.json").read_bytes()
     plan=protocol.parse(raw)
+    if scope == batch.SCOPE:
+        batch.release(lambda name: pinned(Path(name),plan["source_commit"]))
+        require([m["person_id"] for m in plan["members"]] == list(batch.PEOPLE)
+                and [a["key"].split("/")[-3] for a in plan["assets"]] == list(batch.FILES)
+                and len({a["sha256"] for a in plan["assets"]}) == 10, "Incomplete comparison")
     results=[]
     for x in plan["assets"]:
         asset_id=x["key"].split("/")[-3]

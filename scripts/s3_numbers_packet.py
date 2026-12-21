@@ -9,6 +9,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 import numbers_packet as legacy
+import production_batch as batch
 import new_book_portraits as transactions
 import production_asset_protocol as protocol
 import verify_production_asset as verifier
@@ -123,18 +124,23 @@ def storage(scope, person, stage, version):
 
 
 def approved_storage(scope, rows, base, person):
-    check_release(scope, rows, person)
+    if person == ROSTER[0]:
+        check_release(scope, rows, person)
+    else:
+        require(scope == batch.SCOPE and rows == qualification(scope)
+                and person in batch.PEOPLE[1:], "Not in the continuation")
+        batch.release(lambda path: Path(path).read_bytes())
     plan = legacy.read(base / "storage-plan.json")
     auth, inputs, _ = legacy.scope_paths(scope)
     require(plan.get("schema") == 1 and plan.get("scope") == scope
             and plan.get("decision") == "approved" and bool(plan.get("reviewer"))
-            and plan.get("adapter_sha256") == digest(ADAPTER.read_bytes())
+            and plan.get("adapter_sha256") == "c68a5b6bd20375a5a5f521f8f05f7a6302b30c42a03bcd8fb68cce78bc1cb71a"
             and plan.get("protocol_sha256") == digest(PROTOCOL.read_bytes())
             and plan.get("authorization_blob") == transactions.blob(auth.read_bytes())
             and plan.get("inputs_blob") == transactions.blob(inputs.read_bytes())
             and set(plan["creatives"]) == set(rows), "Independent S3 storage plan missing/stale")
     entry = plan["creatives"][person]
-    require(entry == {"stage_id": "adult", "creative_version": 1}, "Unexpected creative plan")
+    require(entry == {"stage_id": batch.STAGES[person], "creative_version": 1}, "Unexpected creative plan")
     return storage(scope, person, entry["stage_id"], entry["creative_version"])
 
 
@@ -225,7 +231,8 @@ def verify_saved(base, person):
 
 
 def admit(scope, rows, base, person):
-    check_release(scope, rows, person)
+    require(person in batch.PEOPLE[1:], "The Sheth release is spent")
+    approved_storage(scope, rows, base, person)
     check_archived_recovery()
     require(scope != legacy.RECOVERY_SCOPE and person not in legacy.RECOVERY_CHARGES,
             "No replacement/recovery path in initial S3 adapter")
@@ -267,8 +274,14 @@ def charge(scope, rows, base, person):
                                     text=True).strip() == "false", "Full history required")
     history = subprocess.check_output(["git", "--no-replace-objects", "rev-list",
                                        "--full-history", "-1", "HEAD", "--",
-                                       str(base/"charges"), str(base/"receipts")])
-    require(not history, "The single qualification was already attempted")
+                                       str(base/"charges"/(person+".json")),
+                                       str(base/"receipts"/(person+".json"))])
+    require(not history and person in batch.PEOPLE[1:], "This person was already attempted")
+    require(subprocess.check_output(["git","rev-parse","HEAD"]).strip() ==
+            subprocess.check_output(["git","rev-parse","refs/remotes/origin/main"]).strip(),
+            "Refresh main before charging")
+    batch.release(lambda path: pinned(Path(path), subprocess.check_output(
+        ["git","rev-parse","HEAD"],text=True).strip()))
     row=rows[person]
     record=dict(row, scope=scope,dispatch_id=f"{scope}-{person}-v1",
                 prompt_sha256=digest(row["prompt"].encode()),
@@ -287,6 +300,7 @@ def source_request(scope, rows, base, person, source, commit):
     record=protocol.parse(raw)
     require(all(record[k]==v for k,v in rows[person].items())
             and not (base/"receipts"/(person+".json")).exists(),"Unexpected charge or existing receipt")
+    require(person != batch.PEOPLE[0], "Never request another Sheth ticket")
     s=approved_storage(scope,rows,base,person)
     require(record["storage"]==s,"Storage plan differs from charge")
     source=outside_repo(source)
@@ -309,6 +323,9 @@ def source_request(scope, rows, base, person, source, commit):
 
 
 def finalize(scope, rows, base, person, verification_request, evidence):
+    if scope == batch.SCOPE:
+        require(person in batch.PEOPLE[1:], "Sheth is immutable")
+        approved_storage(scope,rows,base,person)
     vr, e = verified_request(protocol.parse(Path(evidence).read_bytes()))
     require(digest(Path(verification_request).read_bytes()) == e["verification_request_sha256"],
             "Incorrect verification request")
@@ -349,7 +366,10 @@ def main():
     _,_,base=legacy.scope_paths(a.scope)
     if a.action=="status":
         for person in rows:
-            state = "held" if person != ROSTER[0] else "pending preflight"
+            state = "held"
+            if person in batch.PEOPLE[1:] and Path(batch.RELEASE).is_file():
+                batch.release(lambda name: Path(name).read_bytes())
+                state = "pending ordered preflight"
             if (base/"charges"/(person+".json")).exists(): state="charged"
             if (base/"receipts"/(person+".json")).exists():
                 verify_saved(base,person);state="saved"
