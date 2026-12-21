@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 20, 2026 · Owner selects GitHub Actions S3 publication; no Codex
+
+Mark explicitly rejected Codex as the ongoing production mechanism, citing increased usage. He selects GitHub Actions for the S3 publication pipeline, reusing the already deployed VisualBibleAssetWorker IAM role and account-wide GitHub OIDC provider. No static AWS credentials or external ID. The Dec 16 one-time scheduled probe completed without verifying the named environment or identity and stopped before any AWS call (run `b45e921f-4b04-832c-9792-d97d15e98bf1`). Interactive Codex success is historical evidence only.
+
+[Terraform PR #5](https://github.com/bentlema/terraform/pull/5) branch at `bf7f3bd51aa7402cab433ea0330dca580e73bcd7` replaces the OpenAI trust with the exact GitHub repository/owner IDs, main ref, owner actor, subject variants and reusable workflow path while leaving the already deployed test-prefix permissions and original state unchanged. The OpenAI provider remains managed but would no longer be trusted by this role after apply. Mac validation and plan review pending; expected 0 add, 1 trust change, 0 destroy. [Visual Bible PR #33](https://github.com/bentlema/bible-visual-guide/pull/33) adds owner-only manual dispatch and an isolated GitHub Actions fixture test with the existing Isaac source, versioned readback and production HEAD denial. Neither draft PR is merged or applied; no new images or AWS permissions changed.
+
+The hard off-Git binary requirement remains effective at verified cutover. An Actions runner cannot publish new native ChatGPT bytes unless they arrive by a supported non-Git transport. The fixture test proves the AWS leg only; select and test the intake leg before broadening permissions or enabling publication. Preserve active authorized portrait production and its review/charge limits during transition; no new API billing, schedules, or role privileges authorized by this checkpoint.
+
 ## December 20, 2026 · Anak recovered, three of eight originals saved
 
 Mark explicitly authorized public publication of the existing Anak v1 original and receipt in his direct Coordinator reply: “I approve public publication of the existing Anak v1 original and receipt to `bentlema/bible-visual-guide`, on the recovery branch and then `main`.” The prior public-publication hold is resolved. No new native call or additional charge was made.
