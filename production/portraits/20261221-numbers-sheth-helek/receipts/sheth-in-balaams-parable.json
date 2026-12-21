@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "sheth-in-balaams-parable",
+  "profile_version": 1,
+  "dispatch_id": "20261221-numbers-sheth-helek-sheth-in-balaams-parable-v1",
+  "charge_sha256": "ada17813e62659741989af168d17ea3097e00e4fad66014bae19bb0d7119753b",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/d905b6ba3e17a0bf82e5e441ab79ed09f806a07a",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/sheth-in-balaams-parable/adult/v001/original.png",
+    "version_id": "OlA0RcZuLAMer4OeGQpOlmCfxlfRGvEs",
+    "bytes": 3380533,
+    "sha256": "b315bc14e1f034d435195a6a5af7b82cf844736c0abb6831b4a1eaa71c9be476",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/sheth-in-balaams-parable/adult/v001/original.png",
+    "version_id": "OlA0RcZuLAMer4OeGQpOlmCfxlfRGvEs",
+    "bytes": 3380533,
+    "sha256": "b315bc14e1f034d435195a6a5af7b82cf844736c0abb6831b4a1eaa71c9be476",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "45bf0c43-5f5c-4e18-89e2-854efb20cec2",
+    "source_commit": "d905b6ba3e17a0bf82e5e441ab79ed09f806a07a",
+    "source_sha256": "ada17813e62659741989af168d17ea3097e00e4fad66014bae19bb0d7119753b",
+    "issuer_commit": "ce3f8399a08d1f71bd942c31a3db03d7e54341a3",
+    "issuer_run": 50901717111,
+    "ticket_sha256": "4133b4b93206353e1f78a0ef19799659c7228c7eb452039a7241a9fc4891cb66",
+    "verification_run": 50902094012,
+    "verification_commit": "2d3f83214595c10ecc65ed9196aef39ed7ccda5f",
+    "verification_request_sha256": "d7220a3350ec1f4c72a645e68d5ff2bf4f9d61c7083c539fd589aa8283f9efd5"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-21T21:22:48.401299+00:00"
+}
