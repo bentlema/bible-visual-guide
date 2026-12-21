@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "45bf0c43-5f5c-4e18-89e2-854efb20cec2",
+    "nonce": "1b136bbb54aecb76a6f0450cbea3f139efe34427c082afc8d41b0a81e5aae9f2",
+    "sha256": "b315bc14e1f034d435195a6a5af7b82cf844736c0abb6831b4a1eaa71c9be476",
+    "size": 3380533,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261221-numbers-sheth-helek",
+      "person_id": "sheth-in-balaams-parable",
+      "stage_id": "adult",
+      "creative_version": 1
+    },
+    "source_commit": "d905b6ba3e17a0bf82e5e441ab79ed09f806a07a",
+    "source_sha256": "ada17813e62659741989af168d17ea3097e00e4fad66014bae19bb0d7119753b"
+  },
+  "version_id": "OlA0RcZuLAMer4OeGQpOlmCfxlfRGvEs",
+  "issuer_commit": "ce3f8399a08d1f71bd942c31a3db03d7e54341a3",
+  "issuer_run": 50901717111,
+  "ticket_sha256": "4133b4b93206353e1f78a0ef19799659c7228c7eb452039a7241a9fc4891cb66",
+  "s3_request_id": "CZY993XPMMRDV202"
+}
