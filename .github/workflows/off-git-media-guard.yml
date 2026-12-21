@@ -1,0 +1,29 @@
+name: Off-Git media boundary
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  guard:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/media_guard.py
+            /tests/test_media_guard.py
+            /publication/off-git-media-required
+      - name: Guard regression tests
+        run: python3 -m unittest discover -s tests -p test_media_guard.py -v
+      - name: Validate every introduced commit once the marker is active
+        env:
+          BEFORE: ${{ github.event.before || github.event.pull_request.base.sha }}
+          AFTER: ${{ github.sha }}
+        run: python3 scripts/media_guard.py --if-active "$BEFORE" "$AFTER"

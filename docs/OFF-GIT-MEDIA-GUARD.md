@@ -1,0 +1,9 @@
+# Off-Git media admission guard — staged implementation
+
+The owner-approved permanent boundary is defined in [ASSET-LAYOUT.md](ASSET-LAYOUT.md). Existing Git artwork is grandfathered, not deleted. This PR supplies a dormant CI safeguard; it does not cut over publication or activate the marker.
+
+- `python3 scripts/media_guard.py --index` checks staged Git changes before a local commit. A connector producer must instead inspect the exact proposed paths and contents **before** creating any Git blob/tree; do not stage image data to invoke this command.
+- CI checks every introduced commit (including a merged branch and added-then-removed media), not merely the net endpoint diff. It rejects new or modified media extensions, archives, nonregular files, non-UTF-8/control-byte data, common inline media data URIs and LFS pointers. Text larger than 16 MiB is rejected for bounded verification. Existing unchanged files and deletions remain allowed.
+- CI checks media only when the base or head has the ordinary text marker `publication/off-git-media-required`. Once active, removing the marker is rejected. The activation commit must be isolated after the final migration/producer/review/recovery gates. Require the resulting GitHub check in branch protection; CI on a direct push detects a violation too late to prevent creating the Git object, so direct connector workers must enforce pre-blob admission separately. The guard is a defense in depth, not a cryptographic proof of absence of all possible encoded media.
+
+Before activating, implement and review metadata-only receipt paths, version-specific verification, private recovery and comparison-key generation, and complete migration receipt reconciliation. No queued generation, IAM changes, budgets, historical file deletion or activation is performed in this branch.
