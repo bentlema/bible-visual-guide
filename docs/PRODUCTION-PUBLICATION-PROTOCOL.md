@@ -2,6 +2,14 @@
 
 The synthetic and one native portrait transfer have passed through separate test-only roles. The production path adds canonical production publication without changing their scope or current Git-based production.
 
+## Single-call qualification on December 21
+
+The [Sheth scope](portrait-authorizations/20261221-numbers-sheth-helek.json) permits one approved first portrait only. The remaining seven rows and all derived work are held. Follow the [producer procedure](S3-NUMBERS-PRODUCER.md). Keep every transaction to one regular metadata file and one parent. Check every proposal before Git object creation, including handoffs.
+
+Stage the exact commit on a unique media-stage/ branch from verified main. For a private ticket the exact branch must be `media-stage/production-<request_id>` using the request's lowercase UUID. Inspect the successful first-attempt guard on the staging push and SHA. Wait at least two seconds after success. Recheck that main still equals the parent. Fast-forward main with an expected-head non-force update to the same SHA. Never use a merge commit for a charge, ticket request or verifier request. Stop and reconcile on changed parent or an uncertain result.
+
+The private publisher checks its prior successful staging run before starting the signer. It cannot enforce a paid branch rule on its present plan. The public guide requires the guard check on main. No private ticket, AWS credential or raw log belongs in Git.
+
 ## Protocol
 
 Initial scope is Numbers individual PNG portraits and PNG/JPEG derived comparison keys. The shared Python contract is byte-identical in both repos. The producer prepares a metadata-only charge **before generation** with the existing authorization and prompt pins plus `storage` containing `backend: "s3"`, canonical `key`, `stage_id` and integer `creative_version`. The exact immutable charge commit and SHA-256 become provenance. For derived comparison keys, create a metadata-only asset plan at `production/portraits/keys/<packet-id>/asset-plan.json` pinning each key, byte count, digest, MIME type and packet ID; production adapter must derive this from verified member originals and source manifest.

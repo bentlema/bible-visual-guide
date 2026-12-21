@@ -1,5 +1,16 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T19:38:31.993Z · One native S3 qualification prepared
+
+Mark confirmed the full historical restore and authorized one Sheth test only. Mark also approved requiring GitHub Actions guard on guide main and verifying staging in the private publisher without a plan upgrade. The [guide rule](https://github.com/bentlema/bible-visual-guide/settings/rules/30151881) is active. No billing, public access, worker activation or schedule change. The private repository has no enforced branch ruleset. Its signer now requires prior successful staging.
+
+- [#44](https://github.com/bentlema/bible-visual-guide/pull/44) merged as e7f15199. The temporary media-free checkout rehearsal passed on main. Only legacy CI uses a verified history fixture.
+- [#45](https://github.com/bentlema/bible-visual-guide/pull/45) merged as 932af976. The one-call [scope](portrait-authorizations/20261221-numbers-sheth-helek.json), roster and storage plan passed independent metadata review. Sheth in Balaam's parable, Numbers 24:17, adult v001 only. Seven held rows carry no call permission. Legacy Git charging rejects this scope. [#46](https://github.com/bentlema/bible-visual-guide/pull/46) merged as d85d550a after staging and PR checks. Check guard and full validation on live main before charging.
+- Private publisher #4 and #5 merged as 99cee101 and 0e802a38. All three push checks passed on each. Verify prior successful staging for the identical commit before signing. No live production request, charge, receipt or call is established by these checks.
+- The existing Coordinator remains the only enabled Visual Bible task. The one-call and staging instructions were updated and read back on its existing hourly schedule. The last observed start was 19:01 UTC, next scheduled 20:18 UTC. Reconcile actual runs and both repos before any action.
+
+The preparation hold above the older entries is resolved only for this one test after green CI, fresh worker access, private artifact and regional endpoint checks, budget and dispatch reconciliation. A Codex occurrence must stop before charging. Use the [staging protocol](PRODUCTION-PUBLICATION-PROTOCOL.md) and the private issuer instructions. Never repeat a charge, generation or production request. Report any failed prerequisite precisely. Preserve private bytes if attempted. Do not create other portraits, comparison files or the permanent marker. Keep Git history and current artwork until production replacement, receipt, review and recovery checks pass.
+
 ## 2026-12-21T19:24:50.750Z · Owner confirmed full historical S3 restore
 
 Mark ran the [corrected restore](https://github.com/bentlema/bible-visual-guide/commit/13c5185dc4f6cb1d921e93fca7149cc0276b6d8a) against [the complete migration records](https://github.com/bentlema/bible-visual-guide/commit/4b458714bdddceaa1847b5c3b45dcd0b5a696b40). His Mac reported PASS for all 1,236 exact S3 versions and 1,247 restored artwork paths. Mark confirmed the private gallery opened in his browser. [Sanitized verification record](S3-HISTORICAL-RESTORE.md). No further historical upload or download is needed for this test.
