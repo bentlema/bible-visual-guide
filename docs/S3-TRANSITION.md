@@ -1,10 +1,10 @@
 # S3 transition runbook
 
-**Deployment checkpoint, December 20, 2026.** Production IAM has been applied. Live production publication and permanent cutover are pending. Follow [the handoff](CURRENT-HANDOFF.md) for the current dispatch hold. These commands do not release it. The migration is a one-time operation on the final Git packet. Publication of future artwork uses a separate path.
+**December 21, 2026.** The [owner restore and offline gallery check](S3-HISTORICAL-RESTORE.md) passed for all 1,247 paths. Sections 1 and 2 below document the completed migration. Do not repeat the copy. Production IAM has been applied. Live production publication and permanent cutover are pending. Follow [the handoff](CURRENT-HANDOFF.md) for the current dispatch hold. These commands do not release it. The migration is a one-time operation on the final Git packet. Publication of future artwork uses a separate path.
 
 ## 1. Pin a completed packet
 
-Allow the existing Coordinator to finish Sihon–Agag on Git. Require all eight new original receipts, eight individual labeled keys, one comparison JPEG and one preview PNG with their packet index, no in-flight charges, and successful CI. Preserve owner decisions and the original files. Confirm the hold and fetch the guide from a trusted full clone on the operator's Mac. Use a new detached worktree so other checkouts are unaffected.
+Sihon–Agag is complete. Require all eight new original receipts, eight individual labeled keys, one comparison JPEG and one preview PNG with their packet index, no in-flight charges, and successful CI. Preserve owner decisions and the original files. Confirm the hold and fetch the guide from a trusted full clone on the operator's Mac. Use a new detached worktree so other checkouts are unaffected.
 
 ```bash
 cd "$HOME/git/bible-visual-guide"
@@ -61,3 +61,10 @@ The helper resolves one trusted tracked entry at the exact commit, checks main a
 Start only a fresh, independently reviewed Numbers scope, honoring the call budget and [S3 producer procedure](S3-NUMBERS-PRODUCER.md). Confirm an approved storage plan pinned to the deployed adapters. Charge and publish once before generation. Preserve the exact original in protected scratch outside Git. Apply the [publication protocol](PRODUCTION-PUBLICATION-PROTOCOL.md). Check the two actual workflows against their exact commits and first attempts. Require one successful conditional PUT and a successful independent GET of that version with matching bytes, SHA-256, format and AES256 plus denied unversioned HEAD. Never issue a duplicate production PUT as a test.
 
 Complete the receipt, private retrieval, review, comparison files and gallery checks. Confirm workers validate every metadata tree before sending it to GitHub, the branch policy enforces the media check, and a staged violation is rejected in a disposable test. Keep old Git content intact. Verify the owner release and all evidence before an isolated permanent marker commit. After activation, stop on any failed publication, keep the exact bytes privately and reconcile. Do not fall back to media commits.
+
+
+## 5. Preserve offline validation after current-tree removal
+
+The read-only validation workflow rehearses a media-free checkout at the candidate commit. In a disposable runner worktree it keeps the candidate text, excludes the 1,247 catalog paths from the index, and materializes the exact legacy test inputs from immutable history at 082f19aa. It verifies the catalog, manifests and SHA-256 of each object against 4b458714. The runner discards the worktree after validation. There is no AWS login, artifact publication, staging of new media or change to production storage.
+
+Before the marker, normal checks still run on the checkout. After the marker, the full legacy suite runs on the isolated fixture. Unexpected partial deletion, early deletion, changed historical bytes or an unlisted media path stop validation. The separate media guard inspects the original Git changes. The fixture is for offline tests only. Production recovery uses the exact S3 versions.
