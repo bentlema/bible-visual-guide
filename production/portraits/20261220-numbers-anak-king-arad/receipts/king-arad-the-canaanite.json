@@ -1,0 +1,14 @@
+{
+  "person_id": "king-arad-the-canaanite",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-anak-king-arad-king-arad-the-canaanite-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7f674c97f8a9d067f435afc6047efabc998bb42a",
+  "charge_sha256": "aa741566e0bafb7c35c95dab71a19a6d5df267fdda55e8d527a1823c862f4d20",
+  "original": {
+    "path": "production/portraits/20261220-numbers-anak-king-arad/originals/king-arad-the-canaanite.png",
+    "bytes": 3640311,
+    "sha256": "38618fc87a9b3db9eccf3a846f06a059ae668daad25d05a7e3bd1e687a49b94a"
+  },
+  "saved_at": "2026-12-21T03:10:06.070577+00:00",
+  "owner_review": "pending"
+}
