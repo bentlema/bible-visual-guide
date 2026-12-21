@@ -16,6 +16,8 @@ Source commit `351d64478f35c287cb4ab43b6a97183c6f032aef`; supplied catalog commi
 - verified JSONL: `984863ccc502e83ad81ba532f2b5b70a837208012ce8f3b76db4933d94fd685c`
 - Isaac receipt: `261edb05e0be60c8e5674b19bab0147e77427750ed544c9140e76da14d229e28`
 
-Reproduction: `python3 scripts/reconcile_asset_migration.py INVENTORY VERIFIED_JSONL ISAAC_RECEIPT docs/asset-layout.json NEW_OUTPUT_DIR`. Keep source reports private. Note 28 actual S3 version IDs begin with an underscore or dot; future receipt validators must accept those valid opaque IDs, not require an initial alphanumeric character.
+Reproduction: `git show 4a83ae896cc3722e310f4d7734a6549a0f9b91e9:docs/asset-layout.json > /tmp/visual-bible-initial-asset-layout.json` then `python3 scripts/reconcile_asset_migration.py INVENTORY VERIFIED_JSONL ISAAC_RECEIPT /tmp/visual-bible-initial-asset-layout.json NEW_OUTPUT_DIR`. Keep source reports private. Note 28 actual S3 version IDs begin with an underscore or dot; future receipt validators must accept those valid opaque IDs, not require an initial alphanumeric character.
 
 Remaining: later assets, independent recovery and offline gallery validation, actual native image pipeline, production adapter/permissions and permanent media guard. No existing assets deleted, no production cutover or budget changes.
+
+The active catalog has since advanced to the supplemental snapshot. Initial reconciliation deliberately requires the original immutable catalog blob.

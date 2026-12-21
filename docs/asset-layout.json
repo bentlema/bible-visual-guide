@@ -1031,6 +1031,290 @@
       "sha256": "ba8d6ba1372069800b60074cd39fa82e14c9dcd38f15d9de03e1c77dd9218d06",
       "key": "books/04-numbers/chapter-004/overview/v001/original.jpg"
     },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/ammihud-father-of-elishama.png": {
+      "sha256": "b064ac31ee55beba791f695bf8b0d61114f6b740c04db5d7ac7d7829de15dc8d",
+      "key": "people/individuals/ammihud-father-of-elishama/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/dibri.png": {
+      "sha256": "08fb38142a344f84d625b79278dab431a1d8f79cc47201e6a62dd273646e302c",
+      "key": "people/individuals/dibri/older-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/egyptian-father-of-shelomiths-son.png": {
+      "sha256": "b905f65e330ad6b4290c0b6e9b5e129c2335146a59fd78946139274c1c62e2b5",
+      "key": "people/individuals/egyptian-father-of-shelomiths-son/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/eliab-son-of-helon.png": {
+      "sha256": "1fcdddc9d807e6f54e48ee3243f6b8520b520a2a1144ed1f0adc6292f255e597",
+      "key": "people/individuals/eliab-son-of-helon/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/elishama-son-of-ammihud.png": {
+      "sha256": "ccb31b7907bbf06a88ffee82fd7328e482bc8a595f7c67d8604837462322a6dc",
+      "key": "people/individuals/elishama-son-of-ammihud/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/elizur-son-of-shedeur.png": {
+      "sha256": "daa195504f5ffd494d68752272386f2a2a803bd1d874113b8b9c9d67dabe6a90",
+      "key": "people/individuals/elizur-son-of-shedeur/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/helon-father-of-eliab.png": {
+      "sha256": "9dd38e2c1831d68de3b5e862297fee4e41bd36a0adbe931b2bf077ec81168e77",
+      "key": "people/individuals/helon-father-of-eliab/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/israelite-who-strove-with-shelomiths-son.png": {
+      "sha256": "3721590c4c619475b2818d3a6f88ff60a8840b311fa59a6f45a68640dbec9c8c",
+      "key": "people/individuals/israelite-who-strove-with-shelomiths-son/adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/nethaneel-son-of-zuar.png": {
+      "sha256": "b704a7956532eb6248d4b1f6656430d93cb5bbe110777a1274a8b8d2b5b46b5f",
+      "key": "people/individuals/nethaneel-son-of-zuar/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/shedeur-father-of-elizur.png": {
+      "sha256": "51dc21ddc86c99a91db041278749dde7b6a3eb610244be77836c007003514dd2",
+      "key": "people/individuals/shedeur-father-of-elizur/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/shelomith-daughter-of-dibri.png": {
+      "sha256": "14e8b6862ea56a929b02dfaafbf0f1709d5beda4752c2afa73bb793912182562",
+      "key": "people/individuals/shelomith-daughter-of-dibri/middle-aged-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/shelumiel-son-of-zurishaddai.png": {
+      "sha256": "627cd9938e580c7dd88b5877f4fd5769068f074a4caab9032d69ac08aed25d8c",
+      "key": "people/individuals/shelumiel-son-of-zurishaddai/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/son-of-shelomith.png": {
+      "sha256": "97edd95d9e653234ff007a37c00435b631bdb5ea09bd415567c30e4713928ab4",
+      "key": "people/individuals/son-of-shelomith/young-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/zuar-father-of-nethaneel.png": {
+      "sha256": "264fb49d50b8fc5e2d7645ba6274517250fddcb7bd01afc37e6c0707536fe5b7",
+      "key": "people/individuals/zuar-father-of-nethaneel/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261215-leviticus-numbers-first-15/originals/zurishaddai-father-of-shelumiel.png": {
+      "sha256": "86172cd919c1fb194cd8eea105e1f913541c6c7ba9fdd71bb0ae1a08e611c57e",
+      "key": "people/individuals/zurishaddai-father-of-shelumiel/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-eliasaph-abihail/originals/ahira-son-of-enan.png": {
+      "sha256": "dfb331e4b41461aac532f04a88df823645aa0a8f88afba8b197172e93edd5cb5",
+      "key": "people/individuals/ahira-son-of-enan/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-eliasaph-abihail/originals/deuel-father-of-eliasaph.png": {
+      "sha256": "a8a959ead230c54c6ecf229827068ddc91667f151d690e109fe2b83b11948d0d",
+      "key": "people/individuals/deuel-father-of-eliasaph/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-eliasaph-abihail/originals/eliasaph-son-of-deuel.png": {
+      "sha256": "f21a2f93d26bc872dceff59c45cb61da645a5c094e3c96734368fd27ecb94d4e",
+      "key": "people/individuals/eliasaph-son-of-deuel/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-eliasaph-abihail/originals/eliasaph-son-of-lael.png": {
+      "sha256": "d84142971c2222bde4d815d7a58bf6314bbdb2717264d79c04d7adcd5675141b",
+      "key": "people/individuals/eliasaph-son-of-lael/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-eliasaph-abihail/originals/enan-father-of-ahira.png": {
+      "sha256": "7f09952db1a12ec14a351bae53a4ed39e785493401c3bef1bf1e8c35be945247",
+      "key": "people/individuals/enan-father-of-ahira/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-eliasaph-abihail/originals/lael.png": {
+      "sha256": "e82504295ee9e9edc1ea03d97c6e5c815f9cf26f69381177a6f0dfff2e03988e",
+      "key": "people/individuals/lael/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-eliasaph-abihail/replacements/originals/abihail-father-of-zuriel.png": {
+      "sha256": "f5a5fa09b5cb354cc2bc9dbe4a07881939217e77ed152655820167b8b3d9bb8c",
+      "key": "people/individuals/abihail-father-of-zuriel/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-eliasaph-abihail/replacements/originals/zuriel-son-of-abihail.png": {
+      "sha256": "81667272c111ddfa63728fd9f7a7dd409ac914395cbc61237329fb1879bda500",
+      "key": "people/individuals/zuriel-son-of-abihail/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-gamaliel-ocran/originals/abidan-son-of-gideoni.png": {
+      "sha256": "e94e9e90939e16784e26b49aca7661ff76b37bce613d887386dd7b0998e05c05",
+      "key": "people/individuals/abidan-son-of-gideoni/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-gamaliel-ocran/originals/ahiezer-son-of-ammishaddai.png": {
+      "sha256": "c7d5d3d0d9279e6ae1054b105888724fb8c1ef41eb8c940a4c6837574fbfb8ed",
+      "key": "people/individuals/ahiezer-son-of-ammishaddai/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-gamaliel-ocran/originals/ammishaddai-father-of-ahiezer.png": {
+      "sha256": "950afd3b2bcf72c21187724a3d2242f2fae5a4e717a53918c5e0579bd2e65abe",
+      "key": "people/individuals/ammishaddai-father-of-ahiezer/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-gamaliel-ocran/originals/gamaliel-son-of-pedahzur.png": {
+      "sha256": "0c607f266ef7c20b788ed9258d627d797120cdc924e21b33cd5f50e080fa8c71",
+      "key": "people/individuals/gamaliel-son-of-pedahzur/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-gamaliel-ocran/originals/gideoni-father-of-abidan.png": {
+      "sha256": "7d4ad588e8ccc73a836274ed80c7b681ec1524245c37e220bbcbd093c0a66210",
+      "key": "people/individuals/gideoni-father-of-abidan/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-gamaliel-ocran/originals/ocran-father-of-pagiel.png": {
+      "sha256": "85acc3fa0a6c4ea372c13d478cf28fe1174deb4328f10e6b515b1657ca232b3e",
+      "key": "people/individuals/ocran-father-of-pagiel/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-gamaliel-ocran/originals/pagiel-son-of-ocran.png": {
+      "sha256": "fb28b4382ae7ee3fcaaae17f7e8e94e7a6f3e2ee7c5128b45f1a06ad8a8a1b5f",
+      "key": "people/individuals/pagiel-son-of-ocran/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261217-numbers-gamaliel-ocran/originals/pedahzur-father-of-gamaliel.png": {
+      "sha256": "56af556c730c556f9745d0300d8674bef796357229a6f1856244e1a148a81cbe",
+      "key": "people/individuals/pedahzur-father-of-gamaliel/mature-adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-anak-king-arad/originals/abiram-son-of-eliab.png": {
+      "sha256": "c37d6184e18377232cd392a47d786b1ef33dea8d748739a5ce036b54f97cb40c",
+      "key": "people/individuals/abiram-son-of-eliab/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-anak-king-arad/originals/anak.png": {
+      "sha256": "0603d914e259971171ec6a1b77892e83b485f224a273371f7024da1f8f49a77c",
+      "key": "people/individuals/anak/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-anak-king-arad/originals/dathan-son-of-eliab.png": {
+      "sha256": "f4107a7491ceac159229877e809002f57245b6387c489224ade4f1df4e37d0e8",
+      "key": "people/individuals/dathan-son-of-eliab/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-anak-king-arad/originals/eliab-father-of-dathan.png": {
+      "sha256": "bd91d8029fac7df075ed5ced8839a63bb9d6756bcbbf6355da9e880640b7c28f",
+      "key": "people/individuals/eliab-father-of-dathan/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-anak-king-arad/originals/king-arad-the-canaanite.png": {
+      "sha256": "38618fc87a9b3db9eccf3a846f06a059ae668daad25d05a7e3bd1e687a49b94a",
+      "key": "people/individuals/king-arad-the-canaanite/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-anak-king-arad/originals/king-of-edom-at-kadesh.png": {
+      "sha256": "e54ae2b73ee2f5c8a8c9412de6d917f41d81a70517faba60727baf3b6fbef39e",
+      "key": "people/individuals/king-of-edom-at-kadesh/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-anak-king-arad/originals/on-son-of-peleth.png": {
+      "sha256": "a2cd0aee30d1f06251a27393a66941b8546fae3dd09c124f3ec0bfb37f0cd67e",
+      "key": "people/individuals/on-son-of-peleth/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-anak-king-arad/originals/peleth-father-of-on.png": {
+      "sha256": "df6fffdc73b7b812d611540bee4c3ad255ad44883910cf26eb25a57d1c037eec",
+      "key": "people/individuals/peleth-father-of-on/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-michael-talmai/originals/ahiman-child-of-anak.png": {
+      "sha256": "05a3928eb61eea7359eb46ec9c6f9556e38ec4cf69507b17f3e2cb03c8afa858",
+      "key": "people/individuals/ahiman-child-of-anak/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-michael-talmai/originals/geuel-son-of-machi.png": {
+      "sha256": "3c1b21ad280233567af661d28bd3a6975628f5261e16bd8c1e5429cba49dfe21",
+      "key": "people/individuals/geuel-son-of-machi/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-michael-talmai/originals/machi-father-of-geuel.png": {
+      "sha256": "fa631da6013213bac2cc24be283732066e727e345cf2b7e3ea2bde28821fb700",
+      "key": "people/individuals/machi-father-of-geuel/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-michael-talmai/originals/michael-father-of-sethur.png": {
+      "sha256": "ec1c05566c177bcea9772d8f217896e6352d68569cd2d79681ba64110f8af5ab",
+      "key": "people/individuals/michael-father-of-sethur/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-michael-talmai/originals/nahbi-son-of-vophsi.png": {
+      "sha256": "776781701b2206a7995dbd6c6f18e2163a8b48d9dcb6b7211ab161229be67461",
+      "key": "people/individuals/nahbi-son-of-vophsi/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-michael-talmai/originals/sheshai-child-of-anak.png": {
+      "sha256": "087e70620004b4e57fc1e0857debd66da455733da8096f2a8d6d88244146d689",
+      "key": "people/individuals/sheshai-child-of-anak/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-michael-talmai/originals/talmai-child-of-anak.png": {
+      "sha256": "aa6eb237692c2e6fc083493b2c87c65f8574a19a98f079b36a879023cdc3abc4",
+      "key": "people/individuals/talmai-child-of-anak/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-michael-talmai/originals/vophsi-father-of-nahbi.png": {
+      "sha256": "9ac431eeecde31e2e82352aafe4812162542ca880bb6c873816d2dea9b82f58b",
+      "key": "people/individuals/vophsi-father-of-nahbi/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-passover-shammua/originals/eldad.png": {
+      "sha256": "e360c97ce4baa1b8d8ca196d4e44c14183314867189a94b018af3c4f3d26fae0",
+      "key": "people/individuals/eldad/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-passover-shammua/originals/ethiopian-wife-of-moses.png": {
+      "sha256": "661ffb9acef7ba9192a0b7254ba228a16c9a284d8a07ffb1a693740d753d5781",
+      "key": "people/individuals/ethiopian-wife-of-moses/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-passover-shammua/originals/hobab-son-of-raguel.png": {
+      "sha256": "f75541bd0eab30f134aabe2da9e74f9af39522be9489abd0bdb921e539f953cf",
+      "key": "people/individuals/hobab-son-of-raguel/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-passover-shammua/originals/medad.png": {
+      "sha256": "3c36cfa42c1b7699ecaaf844389f586d933c67814bba6aacacefde57391cff1b",
+      "key": "people/individuals/medad/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-passover-shammua/originals/sabbath-stick-gatherer.png": {
+      "sha256": "57c3414b1544759a1664475d5fcbd83a32cd4d4b7b7123777e29d24a0e1aa40c",
+      "key": "people/individuals/sabbath-stick-gatherer/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-passover-shammua/originals/shammua-son-of-zaccur.png": {
+      "sha256": "a30666b5fc7b2e38f19f81de115a829cd9cbec2aacfd704e23db9c631f7f2dba",
+      "key": "people/individuals/shammua-son-of-zaccur/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-passover-shammua/originals/unnamed-deceased-man-passover.png": {
+      "sha256": "2d691e56a728836fe70c1d1aca18a3bbb6665ad0a393f3dc75410ffd2cdcaa8a",
+      "key": "people/individuals/unnamed-deceased-man-passover/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-passover-shammua/originals/young-man-who-reported-prophesying.png": {
+      "sha256": "badaf899f9cee890cc60204b259474b244acc054864cb39eba63f9b1cbeebb27",
+      "key": "people/individuals/young-man-who-reported-prophesying/young-adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-raphu-sethur/originals/ammiel-son-of-gemalli.png": {
+      "sha256": "9df6a3a913d6d69ca286d32d24949d1dcc1d80ae4357d8a43b655a3612637bd1",
+      "key": "people/individuals/ammiel-son-of-gemalli/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-raphu-sethur/originals/gaddi-son-of-susi.png": {
+      "sha256": "476791bca5fac3eafd233fd8b520b1e853069a0214e8e7c3f6e6cfba7d53667d",
+      "key": "people/individuals/gaddi-son-of-susi/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-raphu-sethur/originals/gaddiel-son-of-sodi.png": {
+      "sha256": "8f79c4fc16ffea610a08e271d1cbaa80f885977cce58f58d164ecfe17fa3d4cc",
+      "key": "people/individuals/gaddiel-son-of-sodi/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-raphu-sethur/originals/gemalli-father-of-ammiel.png": {
+      "sha256": "3a9c347bfe1ae75dad85ccfb5f46db4268fcc4fb946940f4ad19b382c61b4062",
+      "key": "people/individuals/gemalli-father-of-ammiel/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-raphu-sethur/originals/raphu-father-of-palti.png": {
+      "sha256": "5011c9da696556ddceed7000f9574ab162187fc2ce05236ed963b80bec81db43",
+      "key": "people/individuals/raphu-father-of-palti/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-raphu-sethur/originals/sethur-son-of-michael.png": {
+      "sha256": "85ac61e8fbb17c6c3c832fc9ef6bad143d1ff185ac09a08c53c46060e6b3beae",
+      "key": "people/individuals/sethur-son-of-michael/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-raphu-sethur/originals/sodi-father-of-gaddiel.png": {
+      "sha256": "10aa137d80ec53e0449a33b65bf4eea285b5ec69a25fbe2097687c0a9eab31fa",
+      "key": "people/individuals/sodi-father-of-gaddiel/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-raphu-sethur/originals/susi-father-of-gaddi.png": {
+      "sha256": "c31d2de0807f4e95f3a4e92cb75d23069bc01f3268f5d1a091487b434089efd7",
+      "key": "people/individuals/susi-father-of-gaddi/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-zaccur-palti/originals/caleb-son-of-jephunneh.png": {
+      "sha256": "0384b2253c7b3deb04a0aad72a65ca374caac7b7618fbefbc1a109e05ed38e40",
+      "key": "people/individuals/caleb-son-of-jephunneh/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-zaccur-palti/originals/hori-father-of-shaphat.png": {
+      "sha256": "c3557575295feb2230a08d8f9aeaabc7524b171ce62f280270a5f5240eeaed5f",
+      "key": "people/individuals/hori-father-of-shaphat/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-zaccur-palti/originals/igal-son-of-joseph.png": {
+      "sha256": "840aecfeeb8466d331c168f13ca0f92b8a4586972e881e9177ea7f5c0dce5376",
+      "key": "people/individuals/igal-son-of-joseph/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-zaccur-palti/originals/jephunneh-father-of-caleb.png": {
+      "sha256": "a8fcacc2026fe385b4a3e417f8338254e5633da18d6c4248dab24b216bea78a7",
+      "key": "people/individuals/jephunneh-father-of-caleb/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-zaccur-palti/originals/joseph-father-of-igal.png": {
+      "sha256": "407aca26c8925130cba6e39f81ccfc955d665ad97bee0c347d388e0ad3d45453",
+      "key": "people/individuals/joseph-father-of-igal/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-zaccur-palti/originals/palti-son-of-raphu.png": {
+      "sha256": "f5803130864ee61f7bb68aecedcd377f0f46fd2366ab47b6e8546952694839e7",
+      "key": "people/individuals/palti-son-of-raphu/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-zaccur-palti/originals/shaphat-son-of-hori.png": {
+      "sha256": "8002753d5975e12311b3ef94be35fcaca289f343f0614e96b17921f5d202bd4d",
+      "key": "people/individuals/shaphat-son-of-hori/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-zaccur-palti/originals/zaccur-father-of-shammua.png": {
+      "sha256": "8144910ad9f67a6f87777b0754f174186c34a5f3e8ece61b0eabbf8d166cfd30",
+      "key": "people/individuals/zaccur-father-of-shammua/adult/v001/original.png"
+    },
     "production/portraits/keys/20261214-aram-son-of-kemuel-gaham/aram-son-of-kemuel-key.jpg": {
       "sha256": "9c92d49129dafc7d025b5c68dc8f4767304afe0e893f3c8b1ce8c937944241f0",
       "key": "people/comparison-keys/genesis/20261214-aram-son-of-kemuel-gaham/aram-son-of-kemuel-key/v001/original.jpg"
@@ -2222,6 +2506,34 @@
       "sha256": "6af273e66d16ad656c6a2592677ca3e337eb3fb5a2c4372ee2ddbf06dbf3f62b",
       "key": "people/comparison-keys/genesis-exodus/20261215-jezer-moses/shiphrah-key/v001/original.jpg"
     },
+    "production/portraits/keys/20261215-leviticus-first-five/comparison.jpg": {
+      "sha256": "f4299377cb997141f42cf6b0e34e5e1bfe8bb10f3cd723d745048041f95a19fe",
+      "key": "people/comparison-keys/leviticus/20261215-leviticus-first-five/comparison/v001/original.jpg"
+    },
+    "production/portraits/keys/20261215-leviticus-first-five/dibri-key.png": {
+      "sha256": "4ed83faee71175bb2277b85ed234509da190ac5898eabb10b0874592244a362e",
+      "key": "people/comparison-keys/leviticus/20261215-leviticus-first-five/dibri-key/v001/original.png"
+    },
+    "production/portraits/keys/20261215-leviticus-first-five/egyptian-father-of-shelomiths-son-key.png": {
+      "sha256": "dc812a55b1785577cf19c421de4b9e3f511801b54bafffeef7f6fd19f0e044d2",
+      "key": "people/comparison-keys/leviticus/20261215-leviticus-first-five/egyptian-father-of-shelomiths-son-key/v001/original.png"
+    },
+    "production/portraits/keys/20261215-leviticus-first-five/israelite-who-strove-with-shelomiths-son-key.png": {
+      "sha256": "7a8fdb04977cd48201ce53e25ac1e3c002d7a9c74962bb74469bf89651b13101",
+      "key": "people/comparison-keys/leviticus/20261215-leviticus-first-five/israelite-who-strove-with-shelomiths-son-key/v001/original.png"
+    },
+    "production/portraits/keys/20261215-leviticus-first-five/preview.png": {
+      "sha256": "ea75ade96cf33d590786f489b1a4b965d19618c5e1efa956d006bf1ebfde9152",
+      "key": "people/comparison-keys/leviticus/20261215-leviticus-first-five/preview/v001/original.png"
+    },
+    "production/portraits/keys/20261215-leviticus-first-five/shelomith-daughter-of-dibri-key.png": {
+      "sha256": "3a4794ce410c0692535f526c8da50940117771bdaf0d5df64b5f995c1c6ff547",
+      "key": "people/comparison-keys/leviticus/20261215-leviticus-first-five/shelomith-daughter-of-dibri-key/v001/original.png"
+    },
+    "production/portraits/keys/20261215-leviticus-first-five/son-of-shelomith-key.png": {
+      "sha256": "c36445f4ab8989ae1277ff0f134d9bee919221f34d08ca8488a9f2d6d2650006",
+      "key": "people/comparison-keys/leviticus/20261215-leviticus-first-five/son-of-shelomith-key/v001/original.png"
+    },
     "production/portraits/keys/20261215-libni-nepheg/comparison-key.jpg": {
       "sha256": "fc558d4708557703497821d828d7b3432801abda359acceebc41cfeba9f8e2f8",
       "key": "people/comparison-keys/exodus/20261215-libni-nepheg/comparison-key/v001/original.jpg"
@@ -2617,6 +2929,342 @@
     "production/portraits/keys/20261215-zithri-assir/zithri-key.jpg": {
       "sha256": "d0508660c066e5e40c1de339d59203a6758d41c17b311ee55fa2c2ccbaaa729a",
       "key": "people/comparison-keys/exodus/20261215-zithri-assir/zithri-key/v001/original.jpg"
+    },
+    "production/portraits/keys/20261216-numbers-elizur-nethaneel/comparison.jpg": {
+      "sha256": "29e3b2a6fb5708d5b54f75834bcea72068f0871239e95aa7137a58aa960e9c2f",
+      "key": "people/comparison-keys/numbers/20261216-numbers-elizur-nethaneel/comparison/v001/original.jpg"
+    },
+    "production/portraits/keys/20261216-numbers-elizur-nethaneel/elizur-son-of-shedeur-key.png": {
+      "sha256": "28ac00a2e7ccad094103aa8b7fc73485cd34fc3b6b5ba706ea54fa995cb2c82a",
+      "key": "people/comparison-keys/numbers/20261216-numbers-elizur-nethaneel/elizur-son-of-shedeur-key/v001/original.png"
+    },
+    "production/portraits/keys/20261216-numbers-elizur-nethaneel/nethaneel-son-of-zuar-key.png": {
+      "sha256": "78ef78637b7b2e187a11338a0cc14350c056331be1cc532de12defc62f252098",
+      "key": "people/comparison-keys/numbers/20261216-numbers-elizur-nethaneel/nethaneel-son-of-zuar-key/v001/original.png"
+    },
+    "production/portraits/keys/20261216-numbers-elizur-nethaneel/preview.png": {
+      "sha256": "45d7eeadded32bc267147710c8168f7533bc55833257703f9c8250e919094633",
+      "key": "people/comparison-keys/numbers/20261216-numbers-elizur-nethaneel/preview/v001/original.png"
+    },
+    "production/portraits/keys/20261216-numbers-elizur-nethaneel/shedeur-father-of-elizur-key.png": {
+      "sha256": "2aadc0b2cc3e6691956e9d1f71e19a9c68dddaf7e83485c36d7a9c89b69c41c3",
+      "key": "people/comparison-keys/numbers/20261216-numbers-elizur-nethaneel/shedeur-father-of-elizur-key/v001/original.png"
+    },
+    "production/portraits/keys/20261216-numbers-elizur-nethaneel/shelumiel-son-of-zurishaddai-key.png": {
+      "sha256": "2cd132a32d5342b8b4fdfbe76fa94075a0414f5ab9c6bb8f9ddf71828b0994a3",
+      "key": "people/comparison-keys/numbers/20261216-numbers-elizur-nethaneel/shelumiel-son-of-zurishaddai-key/v001/original.png"
+    },
+    "production/portraits/keys/20261216-numbers-elizur-nethaneel/zurishaddai-father-of-shelumiel-key.png": {
+      "sha256": "7e9faca9c63316b0867a15605c5db7d4cebc1ed72cbb264cc3e365499f74e9c7",
+      "key": "people/comparison-keys/numbers/20261216-numbers-elizur-nethaneel/zurishaddai-father-of-shelumiel-key/v001/original.png"
+    },
+    "production/portraits/keys/20261216-numbers-zuar-ammihud/ammihud-father-of-elishama-key.png": {
+      "sha256": "2182a5d084c740c895373c507aad6454b5c5a5106bac48f6ced7b179fdd6a524",
+      "key": "people/comparison-keys/numbers/20261216-numbers-zuar-ammihud/ammihud-father-of-elishama-key/v001/original.png"
+    },
+    "production/portraits/keys/20261216-numbers-zuar-ammihud/comparison.jpg": {
+      "sha256": "d78702f3fefb267786237b3d0ba22d06d479168d80961f603fa82ecbc5736f56",
+      "key": "people/comparison-keys/numbers/20261216-numbers-zuar-ammihud/comparison/v001/original.jpg"
+    },
+    "production/portraits/keys/20261216-numbers-zuar-ammihud/eliab-son-of-helon-key.png": {
+      "sha256": "cf7b6f387f3d399d7aad81558e8a33d9b8e8bb84d6a85befc636310b249f66d1",
+      "key": "people/comparison-keys/numbers/20261216-numbers-zuar-ammihud/eliab-son-of-helon-key/v001/original.png"
+    },
+    "production/portraits/keys/20261216-numbers-zuar-ammihud/elishama-son-of-ammihud-key.png": {
+      "sha256": "dbec2bb7649a5cbc93119c1528e96c68ea9cdbf6a6183cdd878491a1432401bf",
+      "key": "people/comparison-keys/numbers/20261216-numbers-zuar-ammihud/elishama-son-of-ammihud-key/v001/original.png"
+    },
+    "production/portraits/keys/20261216-numbers-zuar-ammihud/helon-father-of-eliab-key.png": {
+      "sha256": "4bc32f447c0bbb233e1344ab4c8ba99032f7bc6dd9d48b40b149d9b41f57c68d",
+      "key": "people/comparison-keys/numbers/20261216-numbers-zuar-ammihud/helon-father-of-eliab-key/v001/original.png"
+    },
+    "production/portraits/keys/20261216-numbers-zuar-ammihud/preview.png": {
+      "sha256": "79984d77694e5d7b3e287c25d60fbda4f8429872adb51502c3a5177c8486e25c",
+      "key": "people/comparison-keys/numbers/20261216-numbers-zuar-ammihud/preview/v001/original.png"
+    },
+    "production/portraits/keys/20261216-numbers-zuar-ammihud/zuar-father-of-nethaneel-key.png": {
+      "sha256": "2c728ff259ff94c59287317941af7538dea12d8f6424351a0e22ce09b9496786",
+      "key": "people/comparison-keys/numbers/20261216-numbers-zuar-ammihud/zuar-father-of-nethaneel-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-eliasaph-abihail/abihail-father-of-zuriel-key.png": {
+      "sha256": "f2511b1c4ed6f5fe291f5941c13f22a4db5594cfb56b74f8ab78fb4da0b8facc",
+      "key": "people/comparison-keys/numbers/20261217-numbers-eliasaph-abihail/abihail-father-of-zuriel-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-eliasaph-abihail/ahira-son-of-enan-key.png": {
+      "sha256": "bee82c9be0efc07323f608b4f9ad1dcc1c89b4f6a547f4486c728f60b53dde0d",
+      "key": "people/comparison-keys/numbers/20261217-numbers-eliasaph-abihail/ahira-son-of-enan-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-eliasaph-abihail/comparison.jpg": {
+      "sha256": "82ebdffa78e0fcdf3d5fad45ca51acb0936006c58be2354047f39bfe8ac3390a",
+      "key": "people/comparison-keys/numbers/20261217-numbers-eliasaph-abihail/comparison/v001/original.jpg"
+    },
+    "production/portraits/keys/20261217-numbers-eliasaph-abihail/deuel-father-of-eliasaph-key.png": {
+      "sha256": "8f6574b2838d3fc3f356fea76e4180b89ca69f30e66747223c67b43d4fbce8f9",
+      "key": "people/comparison-keys/numbers/20261217-numbers-eliasaph-abihail/deuel-father-of-eliasaph-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-eliasaph-abihail/eliasaph-son-of-deuel-key.png": {
+      "sha256": "7727437167bf8b53323a05d13ab4c928cc2ad3887ff1183a54eca9183a2806e1",
+      "key": "people/comparison-keys/numbers/20261217-numbers-eliasaph-abihail/eliasaph-son-of-deuel-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-eliasaph-abihail/eliasaph-son-of-lael-key.png": {
+      "sha256": "9ea2912f13088516eebe108b5b71151184b8107fc272ddcf46ae725082454f87",
+      "key": "people/comparison-keys/numbers/20261217-numbers-eliasaph-abihail/eliasaph-son-of-lael-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-eliasaph-abihail/enan-father-of-ahira-key.png": {
+      "sha256": "6659bb87652e317b97da2e0afd1c3d71ef5d40232fb664a9c01669d0a8e7d43b",
+      "key": "people/comparison-keys/numbers/20261217-numbers-eliasaph-abihail/enan-father-of-ahira-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-eliasaph-abihail/lael-key.png": {
+      "sha256": "fd8f0895db53b4068472734ba4d7168537c84ba8e6f2dd257737f5c46ac190d0",
+      "key": "people/comparison-keys/numbers/20261217-numbers-eliasaph-abihail/lael-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-eliasaph-abihail/preview.png": {
+      "sha256": "9dc300f01f1ab559206067eb27e6f27732ecb63bccdb61391b3bf736815a83c6",
+      "key": "people/comparison-keys/numbers/20261217-numbers-eliasaph-abihail/preview/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-eliasaph-abihail/zuriel-son-of-abihail-key.png": {
+      "sha256": "8681760dbaacd7c4d157471f29e6acedfd434f8709c6b2dd8654838a224d8964",
+      "key": "people/comparison-keys/numbers/20261217-numbers-eliasaph-abihail/zuriel-son-of-abihail-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-gamaliel-ocran/abidan-son-of-gideoni-key.png": {
+      "sha256": "23e31f23c77654962117bdda9719422e3cad6901c9bf81d5ee2ff67e47239069",
+      "key": "people/comparison-keys/numbers/20261217-numbers-gamaliel-ocran/abidan-son-of-gideoni-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-gamaliel-ocran/ahiezer-son-of-ammishaddai-key.png": {
+      "sha256": "b04692cb1fec7ef11b7b2364ed9314a762ca85a8a7bcf185c5f4d810b2ee0e0b",
+      "key": "people/comparison-keys/numbers/20261217-numbers-gamaliel-ocran/ahiezer-son-of-ammishaddai-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-gamaliel-ocran/ammishaddai-father-of-ahiezer-key.png": {
+      "sha256": "e031372d76e184980b8dabf6793dccbb522051caa6dedebb0e8261370db66300",
+      "key": "people/comparison-keys/numbers/20261217-numbers-gamaliel-ocran/ammishaddai-father-of-ahiezer-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-gamaliel-ocran/comparison.jpg": {
+      "sha256": "d6bb5cf59aff827dfa2132fa4386a587b6dc113298509fa254dfa03ba73d300c",
+      "key": "people/comparison-keys/numbers/20261217-numbers-gamaliel-ocran/comparison/v001/original.jpg"
+    },
+    "production/portraits/keys/20261217-numbers-gamaliel-ocran/gamaliel-son-of-pedahzur-key.png": {
+      "sha256": "012a6888fc9bfeeb43f3e8b0c3fa366175c889e1f245c1125dbbc6a6a02a15d8",
+      "key": "people/comparison-keys/numbers/20261217-numbers-gamaliel-ocran/gamaliel-son-of-pedahzur-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-gamaliel-ocran/gideoni-father-of-abidan-key.png": {
+      "sha256": "6653441589d11bc88081d51bfd8a137e37bf32613a1c535c36d7cdebdf88d216",
+      "key": "people/comparison-keys/numbers/20261217-numbers-gamaliel-ocran/gideoni-father-of-abidan-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-gamaliel-ocran/ocran-father-of-pagiel-key.png": {
+      "sha256": "e6877ccae866bc2eba4d81f9db60a045937583096693d239d40a8455ac6a9b53",
+      "key": "people/comparison-keys/numbers/20261217-numbers-gamaliel-ocran/ocran-father-of-pagiel-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-gamaliel-ocran/pagiel-son-of-ocran-key.png": {
+      "sha256": "44105ac331ca46e991bea3514be6b535f3731067764111e6d6d95a2c49b8e9f2",
+      "key": "people/comparison-keys/numbers/20261217-numbers-gamaliel-ocran/pagiel-son-of-ocran-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-gamaliel-ocran/pedahzur-father-of-gamaliel-key.png": {
+      "sha256": "6172878be0c21cd46f3325b10c615a90116f2fa15221db46fecc94611e3743d1",
+      "key": "people/comparison-keys/numbers/20261217-numbers-gamaliel-ocran/pedahzur-father-of-gamaliel-key/v001/original.png"
+    },
+    "production/portraits/keys/20261217-numbers-gamaliel-ocran/preview.png": {
+      "sha256": "ed0732797b32cfd2166d6ce6ea5b01f3a58d0fc3b6e3c6e82f7f784c7230590a",
+      "key": "people/comparison-keys/numbers/20261217-numbers-gamaliel-ocran/preview/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-anak-king-arad/abiram-son-of-eliab-key.png": {
+      "sha256": "dfd49cad348a36a8d19e76cf72661822eafea43c074792eff58b12ae78cce484",
+      "key": "people/comparison-keys/numbers/20261220-numbers-anak-king-arad/abiram-son-of-eliab-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-anak-king-arad/anak-key.png": {
+      "sha256": "14418dd7264e0780a6050e5ad8da93f2da121d55325e5e772c49b293b73d3a38",
+      "key": "people/comparison-keys/numbers/20261220-numbers-anak-king-arad/anak-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-anak-king-arad/comparison.jpg": {
+      "sha256": "d54816a5eab2b4f65bccd7762b9798af76370da171c8b7d34eefc671c1ce04fc",
+      "key": "people/comparison-keys/numbers/20261220-numbers-anak-king-arad/comparison/v001/original.jpg"
+    },
+    "production/portraits/keys/20261220-numbers-anak-king-arad/dathan-son-of-eliab-key.png": {
+      "sha256": "4bbc850214a04805ed43dac9b29126969d11ae4264f7339bf836ff433b902c66",
+      "key": "people/comparison-keys/numbers/20261220-numbers-anak-king-arad/dathan-son-of-eliab-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-anak-king-arad/eliab-father-of-dathan-key.png": {
+      "sha256": "87e7291abd20973d821b0eef765c5e5f5901f7ddc5d8462ffe5a466371ff6825",
+      "key": "people/comparison-keys/numbers/20261220-numbers-anak-king-arad/eliab-father-of-dathan-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-anak-king-arad/king-arad-the-canaanite-key.png": {
+      "sha256": "88acccc5d432ad2a8d76549fa0ddb4889d17d851ad1257f095fc71a2ef3cc9f9",
+      "key": "people/comparison-keys/numbers/20261220-numbers-anak-king-arad/king-arad-the-canaanite-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-anak-king-arad/king-of-edom-at-kadesh-key.png": {
+      "sha256": "5134836363704ddd53142b8c6c3e10e192b0952c764f4c4e0fc8b24bd6005c9b",
+      "key": "people/comparison-keys/numbers/20261220-numbers-anak-king-arad/king-of-edom-at-kadesh-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-anak-king-arad/on-son-of-peleth-key.png": {
+      "sha256": "da0d4ee1ca879d34e35c259affd1e264bcab39f50396168f3df4a6145dba6c18",
+      "key": "people/comparison-keys/numbers/20261220-numbers-anak-king-arad/on-son-of-peleth-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-anak-king-arad/peleth-father-of-on-key.png": {
+      "sha256": "534d031c9f21ac437d122de9e8b0f9e647f89428b7197a7dbd14fbb558056858",
+      "key": "people/comparison-keys/numbers/20261220-numbers-anak-king-arad/peleth-father-of-on-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-anak-king-arad/preview.png": {
+      "sha256": "b6ce9d498ccd84c1ae8e6c2c01bd3fa0670a701b7577de119cd710c9b1e8f727",
+      "key": "people/comparison-keys/numbers/20261220-numbers-anak-king-arad/preview/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-michael-talmai/ahiman-child-of-anak-key.png": {
+      "sha256": "2a697aacc0b76fced9355da1e7ac692d482c730cecc3ecd4c89e547aef78c119",
+      "key": "people/comparison-keys/numbers/20261220-numbers-michael-talmai/ahiman-child-of-anak-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-michael-talmai/comparison.jpg": {
+      "sha256": "0ef97ead1adf6d43c02537b1ffac461a0f78f9420be6e32259547640218e2f56",
+      "key": "people/comparison-keys/numbers/20261220-numbers-michael-talmai/comparison/v001/original.jpg"
+    },
+    "production/portraits/keys/20261220-numbers-michael-talmai/geuel-son-of-machi-key.png": {
+      "sha256": "67eda04f4941f4beb56763d39ebf259704663fea382e43ff35311901e0e70dde",
+      "key": "people/comparison-keys/numbers/20261220-numbers-michael-talmai/geuel-son-of-machi-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-michael-talmai/machi-father-of-geuel-key.png": {
+      "sha256": "888d357dc7c007c82b28dbaa8c60a9563eae001727d30e7e372ce3f16f9c3723",
+      "key": "people/comparison-keys/numbers/20261220-numbers-michael-talmai/machi-father-of-geuel-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-michael-talmai/michael-father-of-sethur-key.png": {
+      "sha256": "f7af0fa590c405ea32cd67a62b92ea981617efec2a492c5c083457e9b5120aa3",
+      "key": "people/comparison-keys/numbers/20261220-numbers-michael-talmai/michael-father-of-sethur-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-michael-talmai/nahbi-son-of-vophsi-key.png": {
+      "sha256": "fefdbcc7704b4c364ead6071fdae3547fa051c33728fbbd8cac202d2f4a13019",
+      "key": "people/comparison-keys/numbers/20261220-numbers-michael-talmai/nahbi-son-of-vophsi-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-michael-talmai/preview.png": {
+      "sha256": "02e5678d98396ee479fc1abc292a8161383b672eaa6e12f43bd4be8411f7d561",
+      "key": "people/comparison-keys/numbers/20261220-numbers-michael-talmai/preview/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-michael-talmai/sheshai-child-of-anak-key.png": {
+      "sha256": "3cc8d9e94e1d9281973c9cff36857b3828f665463ae9ba527749afef8941a356",
+      "key": "people/comparison-keys/numbers/20261220-numbers-michael-talmai/sheshai-child-of-anak-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-michael-talmai/talmai-child-of-anak-key.png": {
+      "sha256": "7ddc3264aecb950aeb45b174b43f88eff06edb2e0d39824b4e91f0fe80d95465",
+      "key": "people/comparison-keys/numbers/20261220-numbers-michael-talmai/talmai-child-of-anak-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-michael-talmai/vophsi-father-of-nahbi-key.png": {
+      "sha256": "5d1d437f3556c3dc5d01e8d4c8c808187d6cb1b0a4c013de0ae07537e5cebb9a",
+      "key": "people/comparison-keys/numbers/20261220-numbers-michael-talmai/vophsi-father-of-nahbi-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-passover-shammua/comparison.jpg": {
+      "sha256": "a19e208f738a902ccef4aacb7e4bff80d0aa83fd2ac919dabb609402a31ba0d1",
+      "key": "people/comparison-keys/numbers/20261220-numbers-passover-shammua/comparison/v001/original.jpg"
+    },
+    "production/portraits/keys/20261220-numbers-passover-shammua/eldad-key.png": {
+      "sha256": "4bc9e9706d18a05532f3d680114c70822701f587376c5af14858adfa620dc423",
+      "key": "people/comparison-keys/numbers/20261220-numbers-passover-shammua/eldad-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-passover-shammua/ethiopian-wife-of-moses-key.png": {
+      "sha256": "80886bf2041bb961935ba4c424dba5e927a92030945220a16cb9d2b7ad51d569",
+      "key": "people/comparison-keys/numbers/20261220-numbers-passover-shammua/ethiopian-wife-of-moses-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-passover-shammua/hobab-son-of-raguel-key.png": {
+      "sha256": "ac3904d3134a6964d320628b73fc2ae0154ad17394b95491d588b8aa2492b2ff",
+      "key": "people/comparison-keys/numbers/20261220-numbers-passover-shammua/hobab-son-of-raguel-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-passover-shammua/medad-key.png": {
+      "sha256": "f5523857dbb117915cbcc2880f8052d0fd8b077d2dafc2af1fc5a4c13bda1c22",
+      "key": "people/comparison-keys/numbers/20261220-numbers-passover-shammua/medad-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-passover-shammua/preview.png": {
+      "sha256": "41bc8cc0605f1a86e7ca65a63fb7311e65009d41bd3b22ddb3883b20b7d54da1",
+      "key": "people/comparison-keys/numbers/20261220-numbers-passover-shammua/preview/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-passover-shammua/sabbath-stick-gatherer-key.png": {
+      "sha256": "bc0757aa879ea47f68f8dc460bb4319bb4605ef38c1166f2949835e78794fbe1",
+      "key": "people/comparison-keys/numbers/20261220-numbers-passover-shammua/sabbath-stick-gatherer-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-passover-shammua/shammua-son-of-zaccur-key.png": {
+      "sha256": "47ac7e90b8b98ea39683bc45de400bc85ceaef38fcdb4f7c6f5d8bacf0d9670f",
+      "key": "people/comparison-keys/numbers/20261220-numbers-passover-shammua/shammua-son-of-zaccur-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-passover-shammua/unnamed-deceased-man-passover-key.png": {
+      "sha256": "a3eda993687bc9a1976e909ff202cd39553583af2afe616b2be4330fe5b22d70",
+      "key": "people/comparison-keys/numbers/20261220-numbers-passover-shammua/unnamed-deceased-man-passover-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-passover-shammua/young-man-who-reported-prophesying-key.png": {
+      "sha256": "57de0979d18725eda9c6dd355a2c9b84bb754266f41c3ba85643ebce2abde227",
+      "key": "people/comparison-keys/numbers/20261220-numbers-passover-shammua/young-man-who-reported-prophesying-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-raphu-sethur/ammiel-son-of-gemalli-key.png": {
+      "sha256": "a80c71871662309fdc027ff6ecc39f8497840bd67b129f0c91648c164b2c7669",
+      "key": "people/comparison-keys/numbers/20261220-numbers-raphu-sethur/ammiel-son-of-gemalli-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-raphu-sethur/comparison.jpg": {
+      "sha256": "baf16e8079deaa7b7668be3014b5c97cb7379051fb0238b4d33a477fcebda4e7",
+      "key": "people/comparison-keys/numbers/20261220-numbers-raphu-sethur/comparison/v001/original.jpg"
+    },
+    "production/portraits/keys/20261220-numbers-raphu-sethur/gaddi-son-of-susi-key.png": {
+      "sha256": "6b7c11b910f010b6c20c97339db6233925115a835750fba0d5eba4e16ee09428",
+      "key": "people/comparison-keys/numbers/20261220-numbers-raphu-sethur/gaddi-son-of-susi-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-raphu-sethur/gaddiel-son-of-sodi-key.png": {
+      "sha256": "7fed6152b635ba83647627eb21f38fd00ad0648b79fb94fd9b59bf8a95683f0c",
+      "key": "people/comparison-keys/numbers/20261220-numbers-raphu-sethur/gaddiel-son-of-sodi-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-raphu-sethur/gemalli-father-of-ammiel-key.png": {
+      "sha256": "e42de7275df83d0c26bbe75e534b1985568651e17bee08939f14f22a819cd325",
+      "key": "people/comparison-keys/numbers/20261220-numbers-raphu-sethur/gemalli-father-of-ammiel-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-raphu-sethur/preview.png": {
+      "sha256": "2b3a9a3862caf1645d1146c6667c6ca705e48710af8cb0058c218daccdc4859b",
+      "key": "people/comparison-keys/numbers/20261220-numbers-raphu-sethur/preview/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-raphu-sethur/raphu-father-of-palti-key.png": {
+      "sha256": "39804ec7ceef46f31028d59e50cfe50eb37b43aa30fea88c678c6f0f30c89fb4",
+      "key": "people/comparison-keys/numbers/20261220-numbers-raphu-sethur/raphu-father-of-palti-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-raphu-sethur/sethur-son-of-michael-key.png": {
+      "sha256": "3366a9176f9299c5a2d6af0bf6f64cdbf13683e371978792a0b27c80b492c072",
+      "key": "people/comparison-keys/numbers/20261220-numbers-raphu-sethur/sethur-son-of-michael-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-raphu-sethur/sodi-father-of-gaddiel-key.png": {
+      "sha256": "cb5aa0f84462dedf118a7c46739c740707c95807ad7734b07644417f11699810",
+      "key": "people/comparison-keys/numbers/20261220-numbers-raphu-sethur/sodi-father-of-gaddiel-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-raphu-sethur/susi-father-of-gaddi-key.png": {
+      "sha256": "f42abafded4b07edf3bf80f98cace1027ee3608f319d5c95a22e6a04b3f7d186",
+      "key": "people/comparison-keys/numbers/20261220-numbers-raphu-sethur/susi-father-of-gaddi-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-zaccur-palti/caleb-son-of-jephunneh-key.png": {
+      "sha256": "26edf2a7e0a794b38ba22d17ea5650615dd41a070ebc5c7551c88cafaea5ad39",
+      "key": "people/comparison-keys/numbers/20261220-numbers-zaccur-palti/caleb-son-of-jephunneh-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-zaccur-palti/comparison.jpg": {
+      "sha256": "dd57cfbc1dafd2d0ff2fc7db85f0d8b117b767248d4747bac81d4febcdac9096",
+      "key": "people/comparison-keys/numbers/20261220-numbers-zaccur-palti/comparison/v001/original.jpg"
+    },
+    "production/portraits/keys/20261220-numbers-zaccur-palti/hori-father-of-shaphat-key.png": {
+      "sha256": "867f5ea5c37dbbee0c7ebc4f5ae77e520f98a1c0777df88bca864e1e65c5f2b2",
+      "key": "people/comparison-keys/numbers/20261220-numbers-zaccur-palti/hori-father-of-shaphat-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-zaccur-palti/igal-son-of-joseph-key.png": {
+      "sha256": "316ecb32a323923bb4502d0f00b206f04244aa86ca1c1fe96ee468b1044d6d80",
+      "key": "people/comparison-keys/numbers/20261220-numbers-zaccur-palti/igal-son-of-joseph-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-zaccur-palti/jephunneh-father-of-caleb-key.png": {
+      "sha256": "320cdbcf3d2121ae38d6e17ee1f3f6b27638c624cbb582933f25f4dd85b51c0b",
+      "key": "people/comparison-keys/numbers/20261220-numbers-zaccur-palti/jephunneh-father-of-caleb-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-zaccur-palti/joseph-father-of-igal-key.png": {
+      "sha256": "e085fc0efc585ce14161281231f01eab8743b2ac9a5d6c3d9c0390f12143f305",
+      "key": "people/comparison-keys/numbers/20261220-numbers-zaccur-palti/joseph-father-of-igal-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-zaccur-palti/palti-son-of-raphu-key.png": {
+      "sha256": "f336c5951ea51cf21ff119c809fd3deb577b63755da2d1399245d6b8eeab7031",
+      "key": "people/comparison-keys/numbers/20261220-numbers-zaccur-palti/palti-son-of-raphu-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-zaccur-palti/preview.png": {
+      "sha256": "7f67c8261160a3979514b37b0c89dc8e80ddb173feb40779a2ffea28d7c7d1ce",
+      "key": "people/comparison-keys/numbers/20261220-numbers-zaccur-palti/preview/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-zaccur-palti/shaphat-son-of-hori-key.png": {
+      "sha256": "cf786f63fd045ec580b17efefbc3b49436eac291b9e0bf5a632952701c7f7862",
+      "key": "people/comparison-keys/numbers/20261220-numbers-zaccur-palti/shaphat-son-of-hori-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-zaccur-palti/zaccur-father-of-shammua-key.png": {
+      "sha256": "b8676612a6fad30e7d05d26c56eeeae0802f1c938d6b46c61341d5b9a5083d45",
+      "key": "people/comparison-keys/numbers/20261220-numbers-zaccur-palti/zaccur-father-of-shammua-key/v001/original.png"
     },
     "production/portraits/keys/abraham-lot/key-001.png": {
       "sha256": "fa231f12ccf42f947c1fd40b00c51c291e88c6e2e82a4f42ebc3dc111a601e24",
@@ -4329,5 +4977,5 @@
       "key": "people/individuals/zohar-son-of-simeon/adult/v001/original.png"
     }
   },
-  "inventory_commit": "351d64478f35c287cb4ab43b6a97183c6f032aef"
+  "inventory_commit": "a94674349e2c637067586ab6f42165094659a415"
 }
