@@ -6,7 +6,8 @@
   "inputs_blob": "1d29f0f73ab442e16d849a64949694e2fcb1e6b1",
   "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
   "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
-  "roster_sha256": "ea5dcb5256e07972a9b178190c33a3ee3485736853b403e5c9140038c3e9963e",
+  "roster_sha256": "fb69231b2eb7f8346a9e95bbbb13878ab2cff2520f3b02c919211696188bb823",
   "source_checkpoint": "860ae7c921a119caa8f12cec4643c3d25c83bde5",
-  "scope_of_review": "Verified the predecessor’s eight originals, receipts, charges and complete review keys against the source commit, the live next-eight order, ledger, owner holds and all pinned profile versions and references. Each painter directly confirmed the fresh execution, session, staging-path and claimant fingerprints and assigned identities in order."
+  "scope_of_review": "Independently verified eight eligible unspent identities, profile and prompt pins, prior receipts, owner holds and recovery checkpoint. All three painters directly confirmed their fresh execution bindings and disjoint ordered assignments.",
+  "verified_main": "f08032e7067e64890cae365bb624298262856a2d"
 }
