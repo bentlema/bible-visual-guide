@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T18:50:22.569Z · Final Sihon–Agag migration receipts reconciled
+
+The owner ran the conditional copy at [082f19aa](https://github.com/bentlema/bible-visual-guide/commit/082f19aa1e82b9eea998bba90cdaac3cd615698f). Both report digests matched the completion record. The inventory matched the read-only inventory byte for byte. All 18 records matched the approved Git packet, including eight originals and ten review images, 62,546,079 bytes. Each has a distinct version ID, matching key, path, Git blob, byte count, SHA-256, media type and AES256 evidence. The Mac performed exact-version readback. This reconciliation used the reports without another AWS read. [Version manifest](../publication/migration/082f19aa/people-001.json). The 1,229 earlier mappings are unchanged. Total 1,247 paths, 1,236 unique objects, 3,098,025,960 unique bytes.
+
+Isaac recovery passed. Preserve historical media and the production hold. No further migration PUTs. Before permanent cutover verify branch enforcement, one explicitly released fresh production portrait, private worker recovery, comparison publication and gallery access. No new charges or tickets here.
+
 ## 2026-12-21T18:49:14.742Z · Owner reported 18 verified uploads, final receipts pending
 
 The Mac transcript reports 18 conditional uploads and 18 exact-version checks passed at 082f19aa1e82b9eea998bba90cdaac3cd615698f. The supplied archive covers the preceding read-only reconciliation. Its empty verification log and 18 missing targets are expected. Independently matched all 18 inventory paths, Git blob IDs, byte counts, SHA-256 values and destination keys to the pinned tree and approved packet. Total 62,546,079 bytes. No overlap with the historical catalog. Projected 1,236 unique objects and 1,247 paths. Await the apply directory's inventory, verification log and completion record before publishing version metadata. Do not repeat the upload. Keep main pinned and preserve the production hold.
