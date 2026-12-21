@@ -2,25 +2,19 @@
 
 A growing collection of Scripture-grounded paintings, with a resumable production workflow and an offline gallery. This repository is separate from [Bible Study Guide](https://github.com/bentlema/bible-study-guide).
 
-**Current work:** read [the living handoff](docs/CURRENT-HANDOFF.md) and [continuous portrait production](docs/CONTINUOUS-PORTRAIT-PRODUCTION.md). The finite Genesis/Exodus portrait queue continues while individual likenesses await review. The original pilot descriptions below are historical; do not reapply their completed pause to current portrait work.
+## Open the collection
 
-## Current scope
+[Private gallery and artwork recovery](docs/S3-ACCESS.md) explains how to open the offline collection, retrieve one painting by its former path, or recover Sheth by exact version. The private archive includes all 1,247 historical artwork paths. New work has separate S3 receipts. The text in older reviews uses paths within that restored folder.
 
-- Preserve 195 existing accepted book and chapter paintings, including their published source metadata and independently computed file identities.
-- Retain the original KJV PCE text byte-for-byte and the established watercolor, engraved-pen, warm-parchment style.
-- Track the 261 primary Genesis reading-map sections without counting planned scenes as completed artwork.
-- Test three new scenes: **Genesis 5:18–24, 5:25–27, and 5:28–32**.
-- Pause after the pilot for Mark's review of quality and usage. The pilot permits three image calls total, including any corrections. It does not authorize ongoing generation.
+## Production status
+
+[Current handoff](docs/CURRENT-HANDOFF.md) · [S3 transition](docs/S3-TRANSITION.md) · [Publication protocol](docs/PRODUCTION-PUBLICATION-PROTOCOL.md) · [Media guard](docs/OFF-GIT-MEDIA-GUARD.md)
+
+Originals and derived media live in versioned private S3. Git contains the source text, profiles, prompts, queue, metadata, version receipts and owner decisions. Earlier history is retained. To fetch just the current files and text as needed, use `git clone --filter=blob:none https://github.com/bentlema/bible-visual-guide.git`. Historical recovery requires the supporting text objects described in the access guide.
+
+The only released production test was [Sheth in Numbers 24:17](production/portraits/keys/20261221-numbers-sheth-helek/owner-decisions.json). Mark approved the recovered likeness. All further generation is on hold. Do not repeat the migration or the test.
 
 Edit a scene or preview a proposed change to Noah’s appearance using the [art-direction records and commands](art-direction/README.md). The [accepted decision](docs/ART-DIRECTION-DECISION.md) explains how scene intent, the dispatched prompt and observations of the saved painting fit together.
-
-## Production workflow
-
-The repository, rather than a conversation, holds the queue, prompts, image files, and review records. A worker claims a scene, publishes the reservation, reserves and publishes an image attempt, verifies the published attempt, generates once, saves the exact result, records its review, and publishes before selecting another scene. Uncertain results require reconciliation instead of an automatic retry.
-
-Start with [the worker instructions](docs/WORKER.md) and [the automation design](docs/AUTOMATION.md). The bounded background assignment is [the saved task prompt](production/task-prompt.txt). [The queue](production/queue.json) is the authority for allowed scenes and limits.
-
-The offline gallery is `index.html`. Download the repository with its assets and open that file locally; it does not require a server or account. A gallery generated here is a new reader for the preserved collection, not a claim that the missing historical gallery was restored.
 
 ## Preservation and provenance
 
@@ -30,14 +24,15 @@ Read [the source inventory](docs/SOURCE-INVENTORY.md) for the pinned source comm
 
 ## Verification
 
+From a clean checkout, run the following checks without AWS credentials.
+
 ```bash
-python3 -m unittest discover -s tests -v
-python3 scripts/queue.py validate
-python3 scripts/build_gallery.py
-python3 scripts/verify_collection.py
+python3 -B scripts/restore_historical_gallery.py --commit 4b458714bdddceaa1847b5c3b45dcd0b5a696b40
+python3 -B -m unittest discover -s tests -p 'test_media_guard.py'
+python3 -B scripts/media_guard.py --index
 ```
 
-The Python state and gallery tools use the standard library. Image generation uses the built-in ChatGPT image tool; no API key or alternate billing provider is configured. GitHub Actions validates repository state; it does not generate images.
+CI verifies the current tree and runs the full historical tests in a disposable checkout. The following milestones describe earlier trials and superseded storage methods.
 
 ## Pilot status
 
@@ -64,9 +59,9 @@ The approved two-worker framework is defined in [parallel production](docs/PARAL
 
 ## Asset organization and production trials
 
-The [approved S3 layout](docs/ASSET-LAYOUT.md) defines 16 categories and a [versioned mapping catalog](docs/asset-layout.json). Keep publishing in Git during migration verification.
+The [approved S3 layout](docs/ASSET-LAYOUT.md) defines 16 categories and a [versioned mapping catalog](docs/asset-layout.json). The transition to S3 supersedes this trial.
 
-The owner has chosen to continue using ordinary GitHub image blobs while testing scheduled generation toward 100 images/day and Genesis/Exodus completion. See [the staged GitHub-only production trial](docs/GENESIS-EXODUS-PRODUCTION-TRIAL.md) and [the storage architecture decision and research options](docs/STORAGE-ARCHITECTURE-OPTIONS.md). LFS, S3-compatible storage, billing changes and larger sustained production remain deferred. Existing bounded queue controls remain authoritative.
+The owner previously chose to continue using ordinary GitHub image blobs while testing scheduled generation toward 100 images/day and Genesis/Exodus completion. See [the staged GitHub-only production trial](docs/GENESIS-EXODUS-PRODUCTION-TRIAL.md) and [the storage architecture decision and research options](docs/STORAGE-ARCHITECTURE-OPTIONS.md). At that stage the storage decision was deferred. Existing bounded queue controls remain authoritative.
 
 ## Multi-image concurrency test preparation
 

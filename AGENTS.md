@@ -2,6 +2,12 @@
 
 This repository is the durable home for the Visual Bible painting workflow. The owner's goal is consistent, Scripture-grounded artwork with automatic continuation and controlled usage.
 
+## Storage boundary · December 21, 2026
+
+All artwork, including temporary originals, keys, previews and exports, stays outside Git. Use private scratch and versioned S3. Never stage media, embed it, send it to a Git blob API, or use LFS. Follow [metadata admission](docs/OFF-GIT-MEDIA-GUARD.md) and [publication](docs/PRODUCTION-PUBLICATION-PROTOCOL.md) before any write. Old Git artwork instructions are retired. Recover exact versions with [private access](docs/S3-ACCESS.md). If a transfer is uncertain, preserve bytes privately and reconcile. No fallback or automatic retry.
+
+The one Sheth test is complete. Preserve the historical receipts and the separate owner decision. Use [the handoff](docs/CURRENT-HANDOFF.md) for the active hold. Storage changes grant no new calls or production release.
+
 ## Working rules
 
 - Read `README.md`, `production/queue.json`, `docs/WORKER.md`, and the assigned scene brief before production. GitHub's current `main` is authoritative; preserve newer changes.

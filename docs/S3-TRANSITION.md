@@ -1,6 +1,10 @@
 # S3 transition runbook
 
-**December 21, 2026.** The [owner restore and offline gallery check](S3-HISTORICAL-RESTORE.md) passed for all 1,247 paths. Sections 1 and 2 below document the completed migration. Do not repeat the copy. Production IAM has been applied. Live production publication and permanent cutover are pending. Follow [the handoff](CURRENT-HANDOFF.md) for the current dispatch hold. These commands do not release it. The migration is a one-time operation on the final Git packet. Publication of future artwork uses a separate path.
+**December 21, 2026 · Production uses versioned private S3.** Mark approved removing current-tree media after replacement checks and retaining Git history. The [historical restore](S3-HISTORICAL-RESTORE.md), [live verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/50902094012), [owner recovery and approval](../production/portraits/keys/20261221-numbers-sheth-helek/owner-decisions.json) and [guard](OFF-GIT-MEDIA-GUARD.md) establish the storage change. Use [private access](S3-ACCESS.md) and check [the handoff](CURRENT-HANDOFF.md). The single portrait allowance is spent. No regular batch, additional ticket, comparison publication or retry is released.
+
+The archived comparison check covers all eight individual keys, comparison JPEG and preview PNG for Sihon–Agag. The eight-member generator, verification and private gallery tests use offline fixtures. The single Sheth release excluded derived files. A live new eight-person packet still needs separate authorization and validation.
+
+Sections 1 and 2 are historical records. **Do not repeat the migration.** Section 4 describes the completed test.
 
 ## 1. Pin a completed packet
 
@@ -67,4 +71,4 @@ Complete the receipt, private retrieval, review, comparison files and gallery ch
 
 The read-only validation workflow rehearses a media-free checkout at the candidate commit. In a disposable runner worktree it keeps the candidate text, excludes the 1,247 catalog paths from the index, and materializes the exact legacy test inputs from immutable history at 082f19aa. It verifies the catalog, manifests and SHA-256 of each object against 4b458714. The runner discards the worktree after validation. There is no AWS login, artifact publication, staging of new media or change to production storage.
 
-Before the marker, normal checks still run on the checkout. After the marker, the full legacy suite runs on the isolated fixture. Unexpected partial deletion, early deletion, changed historical bytes or an unlisted media path stop validation. The separate media guard inspects the original Git changes. The fixture is for offline tests only. Production recovery uses the exact S3 versions.
+Before the marker, normal checks still run on the checkout. After the marker, the full legacy suite runs on the isolated fixture. Unexpected partial deletion, early deletion, changed historical bytes or an unlisted media path stop validation. The original checkout serves a text recovery page. CI checks that page and uses the pinned archive index only in the temporary checkout. The separate media guard inspects the original Git changes. The fixture is for offline tests only. Production recovery uses the exact S3 versions.

@@ -1,18 +1,20 @@
 # First portraits for likeness review
 
-[Full-resolution comparison](comparison-key.jpg)
+> [Restore this artwork privately](../../../../docs/S3-ACCESS.md). Filenames below are relative to `production/portraits/keys/20261215-egyptian-who-smote-hebrew-pharaoh-firstborn/` in the restored archive.
+
+Full-resolution comparison (`comparison-key.jpg`)
 
 | Portrait | Scripture |
 | --- | --- |
-| [Egyptian struck down by Moses v1](egyptian-who-smote-hebrew-key.jpg) | Exodus 2:11-12 |
-| [Hebrew who struck his fellow v1](hebrew-striking-fellow-key.jpg) | Exodus 2:13-14 |
-| [Hebrew struck by his fellow v1](hebrew-struck-by-fellow-key.jpg) | Exodus 2:13-14 |
-| [Jethro v1](jethro-key.jpg) | Exodus 2:16-21 |
-| [Zipporah v1](zipporah-key.jpg) | Exodus 2:16-22 |
-| [Gershom v1](gershom-key.jpg) | Exodus 2:22 |
-| [Pharaoh addressed by Moses and Aaron v1](pharaoh-exodus-key.jpg) | Exodus 3:18-19 |
-| [Aaron v1](aaron-key.jpg) | Exodus 4:14 |
-| [Firstborn son of Pharaoh v1](pharaoh-firstborn-key.jpg) | Exodus 4:23 |
+| Egyptian struck down by Moses v1 (`egyptian-who-smote-hebrew-key.jpg`) | Exodus 2:11-12 |
+| Hebrew who struck his fellow v1 (`hebrew-striking-fellow-key.jpg`) | Exodus 2:13-14 |
+| Hebrew struck by his fellow v1 (`hebrew-struck-by-fellow-key.jpg`) | Exodus 2:13-14 |
+| Jethro v1 (`jethro-key.jpg`) | Exodus 2:16-21 |
+| Zipporah v1 (`zipporah-key.jpg`) | Exodus 2:16-22 |
+| Gershom v1 (`gershom-key.jpg`) | Exodus 2:22 |
+| Pharaoh addressed by Moses and Aaron v1 (`pharaoh-exodus-key.jpg`) | Exodus 3:18-19 |
+| Aaron v1 (`aaron-key.jpg`) | Exodus 4:14 |
+| Firstborn son of Pharaoh v1 (`pharaoh-firstborn-key.jpg`) | Exodus 4:23 |
 
 [Original and receipt fingerprints](receipt.json)
 

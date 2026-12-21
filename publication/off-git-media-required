@@ -1,0 +1,4 @@
+Effective December 21, 2026. Store all artwork and derived media in versioned private S3.
+Git is for text, approval records, checksums and exact version receipts only.
+Preserve history. Never use Git, LFS or an intermediate Git branch for media.
+See docs/S3-TRANSITION.md and docs/OFF-GIT-MEDIA-GUARD.md.
