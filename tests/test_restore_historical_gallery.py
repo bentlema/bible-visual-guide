@@ -32,3 +32,16 @@ class RestoreTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 gallery.plan("a"*40)
             aws.assert_not_called()
+
+    def test_immutable_scripture_encoding(self):
+        name = "source/data/TEXT-PCE.txt"
+        data = b"Lord\x92s"
+        with self.assertRaises(ValueError):
+            gallery.validate_text(name, data)
+        with patch.object(gallery, "PCE_SHA256", hashlib.sha256(data).hexdigest()):
+            gallery.validate_text(name, data)
+            with self.assertRaises(UnicodeDecodeError):
+                gallery.validate_text("other.txt", data)
+        source = Path(__file__).resolve().parents[1] / name
+        if source.exists():
+            gallery.validate_text(name, source.read_bytes())

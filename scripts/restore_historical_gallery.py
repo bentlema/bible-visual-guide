@@ -13,6 +13,18 @@ SOURCE = "082f19aa1e82b9eea998bba90cdaac3cd615698f"
 CATALOG = "6706f8c174a588cb655647cc5e2daffa124a10a1"
 
 
+PCE_SHA256 = "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5"
+
+
+def validate_text(name, data):
+    # The immutable Scripture source predates UTF-8. Never transcode it.
+    if name == "source/data/TEXT-PCE.txt":
+        require(hashlib.sha256(data).hexdigest() == PCE_SHA256, "Immutable KJV PCE checksum mismatch")
+        data.decode("cp1252")
+    else:
+        data.decode("utf-8")
+
+
 def plan(commit):
     git("merge-base", "--is-ancestor", commit, "refs/remotes/origin/main")
     require(git("rev-parse", commit+":docs/asset-layout.json").decode().strip() == CATALOG,
@@ -99,7 +111,7 @@ def main():
             data = proc.stdout.read(int(size))
             require(len(data)==int(size) and proc.stdout.read(1)==b"\n" and b"\0" not in data,
                     "Unexpected binary outside catalog")
-            data.decode("utf-8")
+            validate_text(name, data)
             dest = root/name
             dest.parent.mkdir(parents=True,exist_ok=True)
             with dest.open("xb") as f:
