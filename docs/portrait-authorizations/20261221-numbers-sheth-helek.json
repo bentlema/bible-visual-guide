@@ -1,0 +1,26 @@
+{
+  "id": "20261221-numbers-sheth-helek",
+  "source_commit": "185d2d4699aa0a7c5bf6416f442c2406613aa520",
+  "owner_message_id": "Sentinel_2c50552f8ef08191a4c52e96296f3971",
+  "owner_override": "Release one test portrait only, keep regular batches paused",
+  "kind": "Single S3 qualification under the earlier Numbers direction. No batch release.",
+  "selection": "Only Sheth may be charged once, after independent review, fresh native worker access checks and successful CI. No retries or derived publications. Remaining names reserve no calls.",
+  "max_calls": 1,
+  "per_person": 1,
+  "batch": [
+    {
+      "book": "numbers",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "ids": [
+        "sheth-in-balaams-parable",
+        "zimri-son-of-salu",
+        "salu-father-of-zimri",
+        "cozbi-daughter-of-zur",
+        "zur-father-of-cozbi",
+        "gilead-son-of-machir",
+        "jeezer",
+        "helek"
+      ]
+    }
+  ]
+}

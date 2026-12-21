@@ -1,0 +1,45 @@
+{
+  "scope": "20261221-numbers-sheth-helek",
+  "decision": "approved",
+  "reviewer": "/root/roster_review",
+  "authorization_blob": "e92b6b9c066ee3190b27cfc24e1e9d61cf8ea5d3",
+  "inputs_blob": "080abed82db79fa4ac0130db12f801d0d75f7c1d",
+  "schema": 1,
+  "adapter_sha256": "c68a5b6bd20375a5a5f521f8f05f7a6302b30c42a03bcd8fb68cce78bc1cb71a",
+  "protocol_sha256": "33aeaca78efc25ef94c42b0a78f887c03219e76594365bba022571165b5370d5",
+  "creatives": {
+    "sheth-in-balaams-parable": {
+      "stage_id": "adult",
+      "creative_version": 1
+    },
+    "zimri-son-of-salu": {
+      "stage_id": "adult",
+      "creative_version": 1
+    },
+    "salu-father-of-zimri": {
+      "stage_id": "adult",
+      "creative_version": 1
+    },
+    "cozbi-daughter-of-zur": {
+      "stage_id": "adult",
+      "creative_version": 1
+    },
+    "zur-father-of-cozbi": {
+      "stage_id": "adult",
+      "creative_version": 1
+    },
+    "gilead-son-of-machir": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "jeezer": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "helek": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    }
+  },
+  "scope_of_review": "Ordered eligibility, exclusions, archived recovery evidence, prompt and registry bindings, previous S3 keys, creative routes and adapter hashes. Only Sheth adult v001 may be charged once after native worker preflight and successful CI. All seven others held. No runtime binding or dispatch approval inferred."
+}
