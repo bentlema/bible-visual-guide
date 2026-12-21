@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## December 20, 2026 · GitHub Actions worker trust deployed; manual test ready
+
+Mark supplied the successful administrator apply and subsequent no-drift Terraform plan for exact [Terraform PR #5 commit](https://github.com/bentlema/terraform/commit/bf7f3bd51aa7402cab433ea0330dca580e73bcd7): 0 added, 1 changed, 0 destroyed. The live role trust readback matches the reviewed GitHub OIDC policy (owner actor 4292450, repository 1490200644, main, exact reusable workflow, both subject variants); OpenAI trust removed. The test-prefix policy and providers were unchanged. Terraform PR #5 remains unmerged pending integration of its dependencies.
+
+[Visual Bible PR #33](https://github.com/bentlema/bible-visual-guide/pull/33) passed its PR validation and was merged at [`fb6c1205`](https://github.com/bentlema/bible-visual-guide/commit/fb6c12053f86f811d3d1447f6b8f1ecc595511b1). It adds only two workflow files, no binaries or automatic trigger. The next step is owner-dispatched [Verify Visual Bible S3 worker](https://github.com/bentlema/bible-visual-guide/actions/workflows/asset-worker-pilot.yml) on main, e.g. `gh workflow run asset-worker-pilot.yml --repo bentlema/bible-visual-guide --ref main` under bentlema. The connector does not expose workflow dispatch; only the owner may trigger the pilot. Check the run's conclusion and exact JSON summary before recording success. The test's write is constrained to system/worker-tests; native ChatGPT off-Git intake, duplicate/unconditional-write checks, receipt reconciliation and cutover remain pending. No change to production schedule, budget or review policy.
+
 ## December 20, 2026 · Six of eight Anak–King Arad originals verified
 
 At 19:16 Boise, Eliab father of Dathan, On son of Peleth and Peleth father of On have joined Anak, Dathan and Abiram on main. Each of three directly addressed painters made one native call and returned one exact original. An independent reviewer inspected all three images, verified each prompt, original, receipt, dispatch and recovery parent, and matched the remote recovery trees. All six portraits await the complete eight-person likeness review. The previously published distinct approval count is 450.

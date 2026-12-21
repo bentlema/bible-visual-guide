@@ -1,5 +1,9 @@
 # Testing Amazon S3 uploads from Visual Bible workers
 
+## December 20 deployment checkpoint — GitHub Actions (supersedes hosted-worker setup below)
+
+Owner confirmed the Terraform trust-only apply at `bf7f3bd51aa7402cab433ea0330dca580e73bcd7`: 0 add, 1 change, 0 destroy, and no drift. The role now trusts the existing GitHub provider, restricted to the exact repository, owner/actor IDs, main ref, both subject variants and reusable verification workflow. OpenAI trust is removed; the OpenAI provider remains managed and S3 test permissions unchanged. [PR #33](https://github.com/bentlema/bible-visual-guide/pull/33) passed PR validation and was merged at `fb6c12053f86f811d3d1447f6b8f1ecc595511b1`. Owner must dispatch [the verification workflow](https://github.com/bentlema/bible-visual-guide/actions/workflows/asset-worker-pilot.yml) on main. No GitHub-to-S3 runtime proof yet. The historical Codex instructions below are retained only as evidence, not a current action plan. Native off-Git transfer and cutover remain unverified. 
+
 **Storage update.** The [approved asset layout](ASSET-LAYOUT.md) governs production objects. The separate worker test remains pending.
 
 **December 15, 2026 · Earlier proposal.** Mark asked to retain this proposal for future reference. Continue publishing originals as ordinary Git blobs under the [existing storage decision](STORAGE-ARCHITECTURE-OPTIONS.md). No AWS resources, billing, worker changes, image calls or migration are authorized by this note.
