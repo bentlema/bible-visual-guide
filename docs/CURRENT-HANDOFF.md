@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T22:26:57.933Z · Owner approved reader design for preparation only
+
+Mark approved the eight-version reader design for private workflow and plan preparation only. Private publisher draft #8 passed architecture, media and contract checks. Terraform draft #10 remains under review. Neither draft authorizes merge, deployment, AWS changes or a live read. Keep the prior seven-person release and aggregate 24-call ceiling unchanged. Reuse approved Sheth. Proceed with the seven new originals independently of the reader.
+
+Require eight verified receipt bindings and a reviewed plan before requesting separate owner authorization for AWS changes. Keep assembly held until the reader has been deployed and tested under that approval. The offline rehearsal used synthetic images and cannot establish live sheet completion. Verify all eight labels, comparison and preview against pinned sources before requesting likeness review.
+
 ## 2026-12-21T22:19:55.119Z · Seven new first attempts released, 24 calls per run retained
 
 Mark authorized seven additional originals and the ten review files for the first complete S3 sheet. His clarification was “Remove the one-test limit, retain the 24-per-run ceiling”. The [new release](../production/portraits/20261221-numbers-sheth-helek/batch-release.json) supersedes the earlier seven-person hold. Keep the original one-call evidence, all prior owner approvals and other holds. The 24 ceiling is an aggregate maximum across all workers in a run. This packet has seven new slots. No replacement calls or automatic retries. The carry remains the approved Sheth adult v001. Do not regenerate, recharge or upload it.
