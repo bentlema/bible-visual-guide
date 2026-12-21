@@ -1,0 +1,256 @@
+{
+  "scope": "20261220-numbers-sihon-agag",
+  "source_commit": "58ada039d53622d8bd874bb90265e6fe9ed8a35a",
+  "members": [
+    {
+      "person_id": "sihon-king-of-the-amorites",
+      "name": "Sihon",
+      "reference": "Numbers 21:21",
+      "original": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/originals/sihon-king-of-the-amorites.png",
+        "bytes": 3358928,
+        "sha256": "e3a710bf36caef55be2ad224b020afff76721a2046bc9cae9807e20fd58b0ce1"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/receipts/sihon-king-of-the-amorites.json",
+        "bytes": 659,
+        "sha256": "50941354e0f86b05c4a9c7b2488b71d8dd69798e80a65a2a45056c4053d6174f"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/charges/sihon-king-of-the-amorites.json",
+        "bytes": 1562,
+        "sha256": "9fa3e39a13a31528e07c4dd12ffa421fb1b5e22ff92dbced3842366123ef7a4d"
+      },
+      "key": "sihon-king-of-the-amorites-key.png",
+      "key_sha256": "2b16a31e503d0bb791d7cace0430312a155d7831e0ef5f69d2481f68e963a597",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "former-king-of-moab-at-heshbon",
+      "name": "Former king of Moab",
+      "reference": "Numbers 21:26",
+      "original": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/originals/former-king-of-moab-at-heshbon.png",
+        "bytes": 3413429,
+        "sha256": "ce7f86b0c60348627552aeec5e6e076ed62e3c1dd7720957640a4e6aa84a4b76"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/receipts/former-king-of-moab-at-heshbon.json",
+        "bytes": 671,
+        "sha256": "2ced013a002de9835b765d0cbc7a3150bf1174baa4368a29d5e528d2f8e9c2ee"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/charges/former-king-of-moab-at-heshbon.json",
+        "bytes": 1467,
+        "sha256": "dbfd90baea67c0e34cad829ad84a93f2b05ae68cfa216a8b379fd9a79af54155"
+      },
+      "key": "former-king-of-moab-at-heshbon-key.png",
+      "key_sha256": "be420240b5c9c775af2f6f53040f2a4713f0a2cf9cee3637a134d11879a7eaa4",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "og-king-of-bashan",
+      "name": "Og",
+      "reference": "Numbers 21:33",
+      "original": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/originals/og-king-of-bashan.png",
+        "bytes": 3422042,
+        "sha256": "257a130c7e581ad9f9814c8bc31773896eff4907f47a27a6a5dfb48174253f7b"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/receipts/og-king-of-bashan.json",
+        "bytes": 632,
+        "sha256": "94677313fecbf26dc89a89c5f445698d6e6481d0c4ddd51af8d92598d5c0cedd"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/charges/og-king-of-bashan.json",
+        "bytes": 1448,
+        "sha256": "a483af11e6c1325ab37b1dea3bb72bbdf46a2df43289519810c060bf3f833bb9"
+      },
+      "key": "og-king-of-bashan-key.png",
+      "key_sha256": "bf50710a85c3b125e4134c4b664755dd4be88067105dfd3abb99fbcea92da945",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "balak-son-of-zippor",
+      "name": "Balak",
+      "reference": "Numbers 22:2",
+      "original": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/originals/balak-son-of-zippor.png",
+        "bytes": 3414131,
+        "sha256": "92b69a4fe0008a09add5b423eb0cbf6f1f93b84bb8ed3f7575060a20e80068a0"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/receipts/balak-son-of-zippor.json",
+        "bytes": 638,
+        "sha256": "94eec20fceab79cd63b6187bb3d3374045430df805a75467364babf79649ef94"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/charges/balak-son-of-zippor.json",
+        "bytes": 1429,
+        "sha256": "315098b0b5754d51757f4f22becd2e795ecfe097c3117e93b60dac16331ba442"
+      },
+      "key": "balak-son-of-zippor-key.png",
+      "key_sha256": "83d2998280673595e490f08a2bab786994d263a7dd8124f9adb12525e0cbe34f",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "zippor-father-of-balak",
+      "name": "Zippor",
+      "reference": "Numbers 22:2",
+      "original": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/originals/zippor-father-of-balak.png",
+        "bytes": 3622216,
+        "sha256": "9b520d6ab1220205209f14cb5c579af57f0de1d5df2fd9960347c1aa3025b062"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/receipts/zippor-father-of-balak.json",
+        "bytes": 647,
+        "sha256": "561a7517ed973362dd7d8380dd41273ead4bcb86ae08a289f426340345b2f67e"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/charges/zippor-father-of-balak.json",
+        "bytes": 1386,
+        "sha256": "bb6a15a317e161689c3de63be9661244a9d1578a02af615bfed323e9b72e923d"
+      },
+      "key": "zippor-father-of-balak-key.png",
+      "key_sha256": "3644c833f065616366de7b03fe4fa4f935e375ca756b4942a7b2d94166a8f336",
+      "original_dimensions": [
+        1103,
+        1426
+      ],
+      "key_dimensions": [
+        1103,
+        1534
+      ]
+    },
+    {
+      "person_id": "balaam-son-of-beor",
+      "name": "Balaam",
+      "reference": "Numbers 22:5",
+      "original": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/originals/balaam-son-of-beor.png",
+        "bytes": 3358499,
+        "sha256": "1942c5ec63db506b0f335eb0a10ddc02aa6b83d9e3423098a0d0f962126be412"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/receipts/balaam-son-of-beor.json",
+        "bytes": 635,
+        "sha256": "0fa39d85b017e1dd70990ddbf5ae9c463fbf279d030c1b1d9e8b1ea3b76344e3"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/charges/balaam-son-of-beor.json",
+        "bytes": 1538,
+        "sha256": "b90f6a7ffd1d4f87c862f5a01741ae661c86b2bd6b10feeaba68671bec0e0179"
+      },
+      "key": "balaam-son-of-beor-key.png",
+      "key_sha256": "f8a21e1fdfedcddc0e5c0ee1aaba42fa57b05940648f4762eee32dd5057a1b48",
+      "original_dimensions": [
+        1101,
+        1429
+      ],
+      "key_dimensions": [
+        1101,
+        1537
+      ]
+    },
+    {
+      "person_id": "beor-father-of-balaam",
+      "name": "Beor",
+      "reference": "Numbers 22:5",
+      "original": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/originals/beor-father-of-balaam.png",
+        "bytes": 3600661,
+        "sha256": "791fd1e8c368fc0e90fc4801f28560d15c74e755905f5969dd8a9ad7cfbf5f78"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/receipts/beor-father-of-balaam.json",
+        "bytes": 644,
+        "sha256": "8c3ea483a0ae8037c9faf2340bd779a6f183885695ed2b02b3269648e67ce51a"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/charges/beor-father-of-balaam.json",
+        "bytes": 1427,
+        "sha256": "491591906eb33e1aec0c38a0879cb16457268fbd029c66b1482c2e33c117fc85"
+      },
+      "key": "beor-father-of-balaam-key.png",
+      "key_sha256": "233c598e920f03e2f08a13e150f238b74b0f382e0e2a90080567d28f7812e6a1",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    },
+    {
+      "person_id": "agag-in-balaams-parable",
+      "name": "Agag",
+      "reference": "Numbers 24:7",
+      "original": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/originals/agag-in-balaams-parable.png",
+        "bytes": 3420054,
+        "sha256": "0034b7cc880449a17f5d73b042e44e1e5174f459ff88fdf4df06e81bcc75e595"
+      },
+      "receipt": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/receipts/agag-in-balaams-parable.json",
+        "bytes": 650,
+        "sha256": "d785ca3ea4f31a7f5a89232c0fabd4c57888dee8e5a6634d235646384fd5e58d"
+      },
+      "charge": {
+        "path": "production/portraits/20261220-numbers-sihon-agag/charges/agag-in-balaams-parable.json",
+        "bytes": 1415,
+        "sha256": "07a605d72d83972c8d714459220a3117aa2ab2ada25ef471305598d6794dd022"
+      },
+      "key": "agag-in-balaams-parable-key.png",
+      "key_sha256": "8cdecfd88371f0047757857b280480b0f4c64b36336631a1d1f96b406ec33e75",
+      "original_dimensions": [
+        1086,
+        1448
+      ],
+      "key_dimensions": [
+        1086,
+        1556
+      ]
+    }
+  ],
+  "comparison": {
+    "path": "comparison.jpg",
+    "bytes": 8027245,
+    "sha256": "3759a6cfc30a94f275d16353aade1df85adc57463edfd16803b64f8b144cf611"
+  },
+  "preview": {
+    "path": "preview.png",
+    "bytes": 1571309,
+    "sha256": "85ad63249cc2ecc22bfa6f53a0dd613b8fd6c0f911da39292d060210ecaa222f"
+  }
+}
