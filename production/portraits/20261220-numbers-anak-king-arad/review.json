@@ -6,8 +6,8 @@
   "inputs_blob": "1d29f0f73ab442e16d849a64949694e2fcb1e6b1",
   "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
   "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
-  "roster_sha256": "fb69231b2eb7f8346a9e95bbbb13878ab2cff2520f3b02c919211696188bb823",
+  "roster_sha256": "2eeabf01a4a84c43fb6b00e5429d41fe6fc1ae1378c7301d34333ae9d04b09c0",
   "source_checkpoint": "860ae7c921a119caa8f12cec4643c3d25c83bde5",
-  "scope_of_review": "Independently verified eight eligible unspent identities, profile and prompt pins, prior receipts, owner holds and recovery checkpoint. All three painters directly confirmed their fresh execution bindings and disjoint ordered assignments.",
-  "verified_main": "f08032e7067e64890cae365bb624298262856a2d"
+  "scope_of_review": "Checked the three saved original and receipt pairs, all eight pinned inputs, holds and the five remaining eligible identities. Each of three newly addressed painters directly confirmed the execution, session, path and claimant fingerprints and ordered identities.",
+  "verified_main": "03e874d79a8dc4da53243fb43c113102f3a96cac"
 }

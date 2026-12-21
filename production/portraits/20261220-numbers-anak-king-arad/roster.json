@@ -3,37 +3,34 @@
   "source_checkpoint": "860ae7c921a119caa8f12cec4643c3d25c83bde5",
   "workers": [
     {
-      "execution": "/root/anak",
-      "session": "44bd1b51-d0df-4af6-a37b-e060cfc4065b",
-      "staging_path_sha256": "f67eb095430ef2698f1256a88b4f910fc71be1a48f0af58b44429e9779dddcb5",
-      "claimant_sha256": "f8e55387913a5f53d53076841262277dc4455543e7d69ad7b5f5f1bd2449e25b",
+      "execution": "/root/eliab",
+      "session": "33805714-4446-4936-85a0-9f5263b7f523",
+      "staging_path_sha256": "0e722adf663008554c58ce8507b33a8dd8add75f72a47d0fa094ab8e13e4db63",
+      "claimant_sha256": "d1a2a5c4efd58ffcdeb2b4a17fec9849f847a0675f44a099fc53cea6e2bc9f31",
       "ids": [
-        "anak",
         "eliab-father-of-dathan",
         "king-of-edom-at-kadesh"
       ]
     },
     {
-      "execution": "/root/dathan",
-      "session": "a94e404b-bcb5-43f6-9d04-a05294248b70",
-      "staging_path_sha256": "f4dd0a98921819ad13d43cecf0de640ca8c752ae5b2b9148cd8cfae3acde8aec",
-      "claimant_sha256": "d2e337b7a062180d2957ab022a977a7b7658e16913f168625fb8751736227b4d",
+      "execution": "/root/on",
+      "session": "4967703b-1693-4c13-9ef8-aa423c55e4ae",
+      "staging_path_sha256": "944d1e21de3f6cb6942c47677682d94522cde48cc003e5bfd6357a2a602b05d3",
+      "claimant_sha256": "17b76172bb7280400b56c1ddb4859ac046b175c0718b858e692d69b44ffde39e",
       "ids": [
-        "dathan-son-of-eliab",
         "on-son-of-peleth",
         "king-arad-the-canaanite"
       ]
     },
     {
-      "execution": "/root/abiram",
-      "session": "8764ee12-7ab6-4e87-ba38-9fc6cd1c35b1",
-      "staging_path_sha256": "0ac6dbefa82941632f1171fb7986fad0e2a8bce18d3b810da1e9cf9cd09589f7",
-      "claimant_sha256": "09493171bbf0b488c4b6e527276e8124e97bbdfd5352f450d61e35a78a12654a",
+      "execution": "/root/peleth",
+      "session": "68a66a6a-8964-4559-ba33-5b7fb223ea97",
+      "staging_path_sha256": "9b326190ab76deb9546d23c14da5f6dd16b2e5ed8cb60dce6d3ebf3ac3b0e94e",
+      "claimant_sha256": "89223f18774daec81f6cd285077997f46ed173cee42d9c1505c5b5e1eaa5535a",
       "ids": [
-        "abiram-son-of-eliab",
         "peleth-father-of-on"
       ]
     }
   ],
-  "expires_at": "2026-12-21T02:00:08Z"
+  "expires_at": "2026-12-21T02:51:59Z"
 }
