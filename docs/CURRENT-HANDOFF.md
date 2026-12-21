@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T19:24:50.750Z · Owner confirmed full historical S3 restore
+
+Mark ran the [corrected restore](https://github.com/bentlema/bible-visual-guide/commit/13c5185dc4f6cb1d921e93fca7149cc0276b6d8a) against [the complete migration records](https://github.com/bentlema/bible-visual-guide/commit/4b458714bdddceaa1847b5c3b45dcd0b5a696b40). His Mac reported PASS for all 1,236 exact S3 versions and 1,247 restored artwork paths. Mark confirmed the private gallery opened in his browser. [Sanitized verification record](S3-HISTORICAL-RESTORE.md). No further historical upload or download is needed for this test.
+
+Guide main 0b5044c2 and publisher main 120272e9 passed both push checks. Neither main branch reported required status checks. Only the Coordinator was enabled, with the one-call override. No new production charge or ticket was present on either main. Hold before charge while the qualification changes are being tested. The eight-row packet format must respect the owner's single-call cap in both producer and signer. Check historical recovery receipts without requiring the old portrait files and test CI against a media-free candidate. Verify worker access and independent review before attempting the single native portrait. Keep ordinary batches paused. Remove current-tree binaries only after replacement checks and preserve history.
+
 ## 2026-12-21T19:07:12.952Z · Historical restore and staging checks
 
 The owner reached text export on macOS with the corrected immutable PCE encoding and checksum. A second failure came from scripts/queue.py shadowing the standard library. Both stopped before S3 downloads. [PR #42](https://github.com/bentlema/bible-visual-guide/pull/42) now isolates the worker imports, exercises the pool against all manifests during offline validation and checks downloads before linking them into place. The offline plan passed at the pinned catalog and a simulation with synthetic bytes passed 1,236 objects and 1,247 paths. Owner AWS readback, restored collection verification and opening the gallery remain pending. Use --commit 4b458714bdddceaa1847b5c3b45dcd0b5a696b40 for the historical records. Both main checks on that commit passed.
