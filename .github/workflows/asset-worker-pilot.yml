@@ -1,6 +1,27 @@
 name: Verify Visual Bible S3 worker
 on:
   workflow_dispatch:
+    inputs:
+      mode:
+        description: Verification source
+        type: choice
+        required: true
+        default: runner-generated
+        options:
+          - runner-generated
+          - chat-intake
+      key:
+        description: Chat-intake test key (leave blank for runner-generated)
+        type: string
+      version:
+        description: Exact S3 version ID (chat-intake mode)
+        type: string
+      sha256:
+        description: Source SHA-256 (chat-intake mode)
+        type: string
+      size:
+        description: Source byte count (chat-intake mode)
+        type: string
 permissions:
   contents: read
   id-token: write
@@ -8,3 +29,9 @@ jobs:
   verify:
     if: github.ref == 'refs/heads/main' && github.repository_id == '1490200644' && github.actor_id == '4292450' && github.triggering_actor == 'bentlema'
     uses: ./.github/workflows/asset-worker-verify.yml
+    with:
+      mode: ${{ inputs.mode }}
+      key: ${{ inputs.key }}
+      version: ${{ inputs.version }}
+      sha256: ${{ inputs.sha256 }}
+      size: ${{ inputs.size }}
