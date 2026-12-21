@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T17:21:55Z · Sihon–Agag owner approval and migration repair
+
+Mark approved [all eight v1 likenesses](../production/portraits/keys/20261220-numbers-sihon-agag/owner-decisions.json) in direct reply to the [completed packet](https://github.com/bentlema/bible-visual-guide/commit/88b2a4b2c078ff0ee5d79a76498c88d91a9ae7e1). Distinct approved coverage is 466 (458 + 8). No pending likeness decision in this packet. Preview SHA-256 and eight charge/original receipt bindings checked.
+
+PR #38 failed its main inventory step because the last assignments renewed both roster and review. [PR #39](https://github.com/bentlema/bible-visual-guide/pull/39) merged at e2134c24d078c7e94821fe88c7f2ed566ef0be32 after both PR checks passed and 45 focused local tests passed. It pins completed evidence separately from the 1,218-object baseline. Verify push checks and the 18-file report before owner-local reconciliation and conditional upload. Keep reports private. Owner authorizes completing S3 transition. Hourly Coordinator observed enabled with dispatch hold. No new generation, tickets, marker, schedule changes or history rewrite here. Confirm scoped release, recovery, gallery, worker publication and branch enforcement before production cutover. Main reported unprotected at inspection.
+
 ## December 21, 2026 · Sihon–Agag complete, Git inventory boundary held
 
 At 00:53 MST all eight first portraits, their receipts, eight full-resolution labeled keys, comparison, preview and packet metadata are published. **Final inventory source commit** [88b2a4b2c078ff0ee5d79a76498c88d91a9ae7e1](https://github.com/bentlema/bible-visual-guide/commit/88b2a4b2c078ff0ee5d79a76498c88d91a9ae7e1). [Review packet](https://github.com/bentlema/bible-visual-guide/tree/88b2a4b2c078ff0ee5d79a76498c88d91a9ae7e1/production/portraits/keys/20261220-numbers-sihon-agag). The eight v1 likenesses await Mark’s review. Previously recorded approved coverage is 458 distinct people.
