@@ -1,0 +1,42 @@
+name: Visual Bible S3 worker verification
+on:
+  workflow_call:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  roundtrip:
+    if: github.event_name == 'workflow_dispatch' && github.repository_id == '1490200644' && github.ref == 'refs/heads/main' && github.actor_id == '4292450' && github.triggering_actor == 'bentlema'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # existing repo v4 pin
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/verify_asset_worker.py
+      - name: Fetch existing pinned fixture commit
+        shell: bash
+        run: |
+          set -euo pipefail
+          git fetch --depth=1 --filter=blob:none origin 351d64478f35c287cb4ab43b6a97183c6f032aef
+          git cat-file -e 351d64478f35c287cb4ab43b6a97183c6f032aef:production/portraits/originals/isaac.png
+          aws --version
+      - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # existing Terraform repo v6.3.3 pin
+        with:
+          aws-region: us-west-2
+          allowed-account-ids: '123082034440'
+          role-to-assume: arn:aws:iam::123082034440:role/VisualBibleAssetWorker
+          role-duration-seconds: 900
+          role-session-name: verify-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Verify identity and versioned object transfer
+        shell: bash
+        run: |
+          set -euo pipefail
+          python3 scripts/verify_asset_worker.py . | tee "$RUNNER_TEMP/asset-worker-receipt.json"
+          echo '## S3 worker fixture verification' >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+          cat "$RUNNER_TEMP/asset-worker-receipt.json" >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~' >> "$GITHUB_STEP_SUMMARY"

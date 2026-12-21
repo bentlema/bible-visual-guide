@@ -1,0 +1,10 @@
+name: Verify Visual Bible S3 worker
+on:
+  workflow_dispatch:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  verify:
+    if: github.ref == 'refs/heads/main' && github.repository_id == '1490200644' && github.actor_id == '4292450' && github.triggering_actor == 'bentlema'
+    uses: ./.github/workflows/asset-worker-verify.yml
