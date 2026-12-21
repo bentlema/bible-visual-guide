@@ -1,6 +1,22 @@
 name: Visual Bible S3 worker verification
 on:
   workflow_call:
+    inputs:
+      mode:
+        type: string
+        required: true
+      key:
+        type: string
+        default: ''
+      version:
+        type: string
+        default: ''
+      sha256:
+        type: string
+        default: ''
+      size:
+        type: string
+        default: ''
 permissions:
   contents: read
   id-token: write
@@ -17,13 +33,12 @@ jobs:
           sparse-checkout-cone-mode: false
           sparse-checkout: |
             /scripts/verify_asset_worker.py
-      - name: Fetch existing pinned fixture commit
+      - name: Check runner tools
         shell: bash
         run: |
           set -euo pipefail
-          git fetch --depth=1 --filter=blob:none origin 351d64478f35c287cb4ab43b6a97183c6f032aef
-          git cat-file -e 351d64478f35c287cb4ab43b6a97183c6f032aef:production/portraits/originals/isaac.png
           aws --version
+          python3 --version
       - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # existing Terraform repo v6.3.3 pin
         with:
           aws-region: us-west-2
@@ -31,12 +46,32 @@ jobs:
           role-to-assume: arn:aws:iam::123082034440:role/VisualBibleAssetWorker
           role-duration-seconds: 900
           role-session-name: verify-${{ github.run_id }}-${{ github.run_attempt }}
-      - name: Verify identity and versioned object transfer
+      - name: Verify fresh or externally staged image
         shell: bash
+        env:
+          VERIFY_MODE: ${{ inputs.mode }}
+          STAGED_KEY: ${{ inputs.key }}
+          STAGED_VERSION: ${{ inputs.version }}
+          EXPECTED_SHA256: ${{ inputs.sha256 }}
+          EXPECTED_SIZE: ${{ inputs.size }}
         run: |
           set -euo pipefail
-          python3 scripts/verify_asset_worker.py . | tee "$RUNNER_TEMP/asset-worker-receipt.json"
-          echo '## S3 worker fixture verification' >> "$GITHUB_STEP_SUMMARY"
+          case "$VERIFY_MODE" in
+            runner-generated)
+              test -z "$STAGED_KEY$STAGED_VERSION$EXPECTED_SHA256$EXPECTED_SIZE"
+              python3 scripts/verify_asset_worker.py . --generate-fixture | tee "$RUNNER_TEMP/asset-worker-receipt.json"
+              ;;
+            chat-intake)
+              test -n "$STAGED_KEY" && test -n "$STAGED_VERSION"
+              test -n "$EXPECTED_SHA256" && test -n "$EXPECTED_SIZE"
+              python3 scripts/verify_asset_worker.py . \
+                --staged-key "$STAGED_KEY" --staged-version "$STAGED_VERSION" \
+                --expected-sha256 "$EXPECTED_SHA256" --expected-size "$EXPECTED_SIZE" \
+                | tee "$RUNNER_TEMP/asset-worker-receipt.json"
+              ;;
+            *) echo "Unknown verification mode" >&2; exit 1 ;;
+          esac
+          echo '## Off-Git asset verification' >> "$GITHUB_STEP_SUMMARY"
           echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
           cat "$RUNNER_TEMP/asset-worker-receipt.json" >> "$GITHUB_STEP_SUMMARY"
           echo '~~~' >> "$GITHUB_STEP_SUMMARY"
