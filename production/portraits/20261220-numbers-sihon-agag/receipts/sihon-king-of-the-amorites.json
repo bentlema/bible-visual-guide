@@ -1,0 +1,14 @@
+{
+  "person_id": "sihon-king-of-the-amorites",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-sihon-agag-sihon-king-of-the-amorites-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/a94674349e2c637067586ab6f42165094659a415",
+  "charge_sha256": "9fa3e39a13a31528e07c4dd12ffa421fb1b5e22ff92dbced3842366123ef7a4d",
+  "original": {
+    "path": "production/portraits/20261220-numbers-sihon-agag/originals/sihon-king-of-the-amorites.png",
+    "bytes": 3358928,
+    "sha256": "e3a710bf36caef55be2ad224b020afff76721a2046bc9cae9807e20fd58b0ce1"
+  },
+  "saved_at": "2026-12-21T04:10:10.750712+00:00",
+  "owner_review": "pending"
+}
