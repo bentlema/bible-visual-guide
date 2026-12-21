@@ -1,0 +1,44 @@
+name: Verify exact production asset version
+on:
+  workflow_call:
+permissions:
+  contents: read
+  id-token: write
+jobs:
+  readback:
+    if: github.event_name == 'push' && github.repository_id == '1490200644' && github.repository_owner_id == '4292450' && github.ref == 'refs/heads/main' && github.actor_id == '4292450' && github.triggering_actor == 'bentlema' && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+          filter: blob:none
+          persist-credentials: false
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /scripts/production_asset_protocol.py
+            /scripts/verify_production_asset.py
+            /publication/production-verification-requests/
+      - name: Validate exact request and provenance before assuming role
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: python3 scripts/verify_production_asset.py validate
+      - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
+        with:
+          aws-region: us-west-2
+          allowed-account-ids: '123082034440'
+          role-to-assume: arn:aws:iam::123082034440:role/VisualBibleProductionVerifier
+          role-duration-seconds: 900
+          role-session-name: verify-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Verify exact production S3 version (metadata output only)
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          umask 077
+          python3 scripts/verify_production_asset.py verify | tee "$RUNNER_TEMP/verified-production-receipt.json"
+          echo '## Version-specific verification' >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
+          cat "$RUNNER_TEMP/verified-production-receipt.json" >> "$GITHUB_STEP_SUMMARY"
+          echo '~~~' >> "$GITHUB_STEP_SUMMARY"
