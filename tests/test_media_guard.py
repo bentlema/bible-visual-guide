@@ -89,6 +89,38 @@ class GuardTest(unittest.TestCase):
         self.git("merge", "--no-ff", "-qm", "merge", "topic")
         self.assertTrue(guard.audit(self.base, self.git("rev-parse", "HEAD")))
 
+    def test_transient_marker(self):
+        marker = Path(guard.MARKER)
+        marker.parent.mkdir()
+        marker.write_text("active")
+        active = self.commit("activate")
+        marker.unlink()
+        removed = self.commit("remove")
+        with self.assertRaises(ValueError):
+            guard.audit(self.base, removed, True)
+        marker.write_text("active")
+        with self.assertRaises(ValueError):
+            guard.audit(active, self.commit("replace"), True)
+
+    def test_inline_before_git(self):
+        entry = dict(path="production/portraits/scope/receipts/sample.json", mode="100644",
+                     type="blob", content='{"original":{"key":"people/example.png"}}')
+        def check(*entries):
+            return guard.check_proposal(guard.json.dumps(entries).encode())
+        from unittest.mock import patch
+        with patch.object(guard, "git", side_effect=AssertionError):
+            self.assertEqual(check(entry), [entry])
+            for change in (dict(path="image.png"), dict(path="../file.json"), dict(mode="120000"),
+                           dict(path=".github/workflows/test.md"), dict(sha="f"*40), dict(content=None),
+                           dict(content='{"a":1,"a":2}'), dict(content='{"a":NaN}'),
+                           dict(content=guard.json.dumps({"x": "A"*820})),
+                           dict(content=guard.json.dumps({"x": "X-Amz-"+"Signature=example"})),
+                           dict(content=r'{"x":"data\u003aimage/png;base64,sample"}')):
+                with self.subTest(field=next(iter(change))), self.assertRaises(ValueError):
+                    check(dict(entry, **change))
+            with self.assertRaises(ValueError):
+                check(entry, entry)
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -1,9 +1,11 @@
 """Reject new/changed media or binary Git blobs, without reading unchanged history."""
 import argparse
+import hashlib
+import json
 import re
 import subprocess
 import sys
-from pathlib import PurePosixPath
+from pathlib import Path, PurePosixPath
 
 MEDIA = frozenset("""
 .png .jpg .jpeg .jfif .gif .webp .avif .heic .heif .tif .tiff .bmp .ico
@@ -39,32 +41,84 @@ def changes(*args):
         yield path, newmode, newsha.decode("ascii")
 
 
+def problem(path, mode, data):
+    if PurePosixPath(path.lower()).suffix in MEDIA:
+        return "media/archive extension"
+    if mode not in (b"100644", b"100755"):
+        return "not a regular text file"
+    if len(data) > MAX_TEXT:
+        return "text size ceiling exceeded"
+    try:
+        value = data.decode("utf-8")
+    except UnicodeDecodeError:
+        return "non-UTF-8 blob"
+    if any(ord(c) < 32 and c not in "\t\r\n\f" for c in value):
+        return "binary control byte"
+    if data.startswith(LFS):
+        return "Git LFS pointer"
+    if DATA_MEDIA.search(value):
+        return "inline media data URI"
+    return None
+
+
 def inspect(paths):
     problems = []
     for path, mode, sha in paths:
-        suffix = PurePosixPath(path.lower()).suffix
-        if suffix in MEDIA:
-            problems.append((path, "media/archive extension"))
-            continue
-        if mode not in (b"100644", b"100755"):
-            problems.append((path, "not a regular text file"))
-            continue
-        if int(git("cat-file", "-s", sha)) > MAX_TEXT:
-            problems.append((path, "text size ceiling exceeded"))
-            continue
-        data = git("cat-file", "blob", sha)
-        try:
-            value = data.decode("utf-8")
-        except UnicodeDecodeError:
-            problems.append((path, "non-UTF-8 blob"))
-            continue
-        if any(ord(c) < 32 and c not in "\t\r\n\f" for c in value):
-            problems.append((path, "binary control byte"))
-        elif data.startswith(LFS):
-            problems.append((path, "Git LFS pointer"))
-        elif DATA_MEDIA.search(value):
-            problems.append((path, "inline media data URI"))
+        why = problem(path, mode, b"")
+        if not why:
+            if int(git("cat-file", "-s", sha)) > MAX_TEXT:
+                why = "text size ceiling exceeded"
+            else:
+                why = problem(path, mode, git("cat-file", "blob", sha))
+        if why:
+            problems.append((path, why))
     return problems
+
+
+def unique(pairs):
+    result = {}
+    for k, v in pairs:
+        if k in result:
+            raise ValueError("Duplicate JSON field")
+        result[k] = v
+    return result
+
+
+def invalid_number(_):
+    raise ValueError("Non-finite number")
+
+
+def check_proposal(raw):
+    """Validate the exact inline tree entries before uploading anything to GitHub."""
+    if not 0 < len(raw) <= MAX_TEXT:
+        raise ValueError("Invalid proposal size")
+    entries = json.loads(raw.decode("utf-8"), object_pairs_hook=unique, parse_constant=invalid_number)
+    if type(entries) is not list or not 1 <= len(entries) <= 256:
+        raise ValueError("Expected a bounded array of inline Git tree entries")
+    paths = set()
+    for item in entries:
+        if (type(item) is not dict or set(item) != {"path", "mode", "type", "content"}
+                or item["mode"] != "100644" or item["type"] != "blob"
+                or not isinstance(item["content"], str)):
+            raise ValueError("Expected only regular inline text entries")
+        path, value = item["path"], item["content"]
+        if (not isinstance(path, str) or not re.fullmatch(r"[A-Za-z0-9_.-]+(?:/[A-Za-z0-9_.-]+)*", path)
+                or any(part in (".", "..", ".git", ".github") for part in path.lower().split("/"))
+                or path.lower() in paths or PurePosixPath(path).suffix not in {".json", ".md", ".txt"}):
+            raise ValueError("Disallowed metadata path or duplicate")
+        paths.add(path.lower())
+        why = problem(path, b"100644", value.encode("utf-8"))
+        if why:
+            raise ValueError(why)
+        if path.endswith(".json"):
+            decoded = json.loads(value, object_pairs_hook=unique, parse_constant=invalid_number)
+            # Inspect decoded JSON strings too, including escaped data-URI syntax.
+            value = json.dumps(decoded, ensure_ascii=False)
+            value.encode("utf-8")
+        if (DATA_MEDIA.search(value) or re.search(r"(?:x-amz-(?:signature|security-token|credential)=|"
+                r"-----BEGIN [A-Z ]*PRIVATE KEY-----|[A-Za-z0-9+/_-]{512,}={0,2})", value, re.I)):
+            raise ValueError("Possible bearer material or embedded payload")
+    return entries
 
 
 def audit(before, after, require_marker=False):
@@ -77,8 +131,13 @@ def audit(before, after, require_marker=False):
     active_after = has_marker(after)
     if active_before and not active_after:
         raise ValueError("Permanent media boundary marker removed")
-    if require_marker and not (active_before or active_after):
+    if not active_before and not active_after and require_marker:
+        if git("rev-list", "--full-history", f"{before}..{after}", "--", MARKER):
+            raise ValueError("Transient marker change")
         return []
+    if active_before and git("log", "--full-history", "-m", "--format=%H", "--no-renames",
+                             "--diff-filter=D", f"{before}..{after}", "--", MARKER):
+        raise ValueError("Permanent media boundary marker removed in history")
     problems = []
     # Inspect every introduced commit against its first parent, not just the
     # net diff. An add followed by delete or a media-bearing merged branch fails.
@@ -95,12 +154,22 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("before", nargs="?")
     parser.add_argument("after", nargs="?")
+    parser.add_argument("--proposal", type=Path,
+                        help="Check an inline metadata tree before creating Git objects")
     parser.add_argument("--index", action="store_true",
                         help="Check staged changes before commit (not unstaged data)")
     parser.add_argument("--if-active", action="store_true",
                         help="Audit commits only if permanent cutover marker exists")
     args = parser.parse_args()
     try:
+        if args.proposal:
+            if args.before or args.after or args.if_active or args.index:
+                parser.error("--proposal is standalone")
+            with args.proposal.open("rb") as stream:
+                raw = stream.read(MAX_TEXT + 1)
+            entries = check_proposal(raw)
+            print("Checked inline metadata entries", len(entries), "SHA-256", hashlib.sha256(raw).hexdigest())
+            return 0
         if args.index:
             if args.before or args.after or args.if_active:
                 parser.error("--index is standalone")
@@ -109,7 +178,7 @@ def main():
             if not args.before or not args.after:
                 parser.error("Supply before and after, or --index")
             problems = audit(args.before, args.after, args.if_active)
-    except (ValueError, subprocess.CalledProcessError) as exc:
+    except (OSError, ValueError, RecursionError, subprocess.CalledProcessError) as exc:
         print(f"Media guard failed closed: {exc}", file=sys.stderr)
         return 1
     for commit, path, reason in problems:
