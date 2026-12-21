@@ -32,3 +32,9 @@ The active catalog has since advanced to the supplemental snapshot. Initial reco
 
 Current production has advanced beyond the supplemental snapshot: the comparison of `a94674349e2c637067586ab6f42165094659a415` to `8ebeb2ef0f2c3d8c45619afce576fe8174c76165` found three later originals (Sihon, former king of Moab at Heshbon, Og). Take a final source inventory at a safe packet boundary; keep approved originals and older manifests unchanged. No production IAM apply, scheduler change, destructive action or hard cutover activation from this reconciliation.
 
+## 2026-12-21T18:50:22.569Z · Final Sihon–Agag migration receipts reconciled
+
+The owner ran the conditional copy at [082f19aa](https://github.com/bentlema/bible-visual-guide/commit/082f19aa1e82b9eea998bba90cdaac3cd615698f). Both report digests matched the completion record. The inventory matched the read-only inventory byte for byte. All 18 records matched the approved Git packet, including eight originals and ten review images, 62,546,079 bytes. Each has a distinct version ID, matching key, path, Git blob, byte count, SHA-256, media type and AES256 evidence. The Mac performed exact-version readback. This reconciliation used the reports without another AWS read. [Version manifest](../publication/migration/082f19aa/people-001.json). The 1,229 earlier mappings are unchanged. Total 1,247 paths, 1,236 unique objects, 3,098,025,960 unique bytes.
+
+Isaac recovery passed. Preserve historical media and the production hold. No further migration PUTs. Before permanent cutover verify branch enforcement, one explicitly released fresh production portrait, private worker recovery, comparison publication and gallery access. No new charges or tickets here.
+

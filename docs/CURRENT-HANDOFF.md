@@ -1,5 +1,25 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T18:50:22.569Z · Final Sihon–Agag migration receipts reconciled
+
+The owner ran the conditional copy at [082f19aa](https://github.com/bentlema/bible-visual-guide/commit/082f19aa1e82b9eea998bba90cdaac3cd615698f). Both report digests matched the completion record. The inventory matched the read-only inventory byte for byte. All 18 records matched the approved Git packet, including eight originals and ten review images, 62,546,079 bytes. Each has a distinct version ID, matching key, path, Git blob, byte count, SHA-256, media type and AES256 evidence. The Mac performed exact-version readback. This reconciliation used the reports without another AWS read. [Version manifest](../publication/migration/082f19aa/people-001.json). The 1,229 earlier mappings are unchanged. Total 1,247 paths, 1,236 unique objects, 3,098,025,960 unique bytes.
+
+Isaac recovery passed. Preserve historical media and the production hold. No further migration PUTs. Before permanent cutover verify branch enforcement, one explicitly released fresh production portrait, private worker recovery, comparison publication and gallery access. No new charges or tickets here.
+
+## 2026-12-21T18:49:14.742Z · Owner reported 18 verified uploads, final receipts pending
+
+The Mac transcript reports 18 conditional uploads and 18 exact-version checks passed at 082f19aa1e82b9eea998bba90cdaac3cd615698f. The supplied archive covers the preceding read-only reconciliation. Its empty verification log and 18 missing targets are expected. Independently matched all 18 inventory paths, Git blob IDs, byte counts, SHA-256 values and destination keys to the pinned tree and approved packet. Total 62,546,079 bytes. No overlap with the historical catalog. Projected 1,236 unique objects and 1,247 paths. Await the apply directory's inventory, verification log and completion record before publishing version metadata. Do not repeat the upload. Keep main pinned and preserve the production hold.
+
+## 2026-12-21T18:40:49.249Z · Isaac owner recovery passed
+
+Mark reported PASS from the Mac recovery helper at 9a29db13816a6453c958cf8932d6ce7add20d198 against the [Isaac manifest](https://github.com/bentlema/bible-visual-guide/blob/1ca10a5db4116c241806b2e1d223ee1ea7a5e886/publication/migration/351d6447/people-006.json). It verified exact version, 3,652,784 bytes, SHA-256, PNG type and AES256. The supplied preview displayed the expected portrait. Byte verification comes from the Mac result. Worker recovery and S3-only production still need qualification. Main remains pinned at 082f19aa1e82b9eea998bba90cdaac3cd615698f pending the three final migration reports. Production hold unchanged.
+
+## 2026-12-21T17:33:42Z · Final inventory passed, awaiting owner receipts
+
+Keep main pinned to 082f19aa1e82b9eea998bba90cdaac3cd615698f until owner-local migration completes. [Validation](https://github.com/bentlema/bible-visual-guide/actions/runs/50858124253) ran 159 tests and confirmed 18 files totaling 62,546,079 bytes. [Media checks](https://github.com/bentlema/bible-visual-guide/actions/runs/50858124447) passed. A disposable staged binary with a .dat extension was rejected locally. PR #40 added private offline review of future S3 packets. Live gallery test pending.
+
+Owner received the exact-version Isaac recovery and final migration commands. Await private inventory.json, verified.jsonl and complete.json plus recovery result. Verify all digest, key and version bindings before advancing the catalog. No AWS result inferred. Main protection reported disabled for both repositories. Coordinate required checks with the single-parent production request workflow. Coordinator observed enabled under hold. No new charges, dispatches, production tickets, marker or history rewrite. Confirm one-portrait release and historical file scope before those steps. Preserve 466 approved people.
+
 ## 2026-12-21T17:28:01Z · Final inventory documentation correction
 
 The [post-merge run](https://github.com/bentlema/bible-visual-guide/actions/runs/50856870109) passed 157 tests and then rejected a literal media URI prefix in the historical Ruth test description. Reworded that label only. No payload was present and the binary check remains unchanged. [Eight decisions](https://github.com/bentlema/bible-visual-guide/commit/9a29db13816a6453c958cf8932d6ce7add20d198) published. Confirm the new main inventory before copying. Private gallery PR #40 under test. Coordinator hold and outstanding recovery, enforcement and production qualification steps remain as below.

@@ -1283,6 +1283,38 @@
       "sha256": "c31d2de0807f4e95f3a4e92cb75d23069bc01f3268f5d1a091487b434089efd7",
       "key": "people/individuals/susi-father-of-gaddi/adult/v001/original.png"
     },
+    "production/portraits/20261220-numbers-sihon-agag/originals/agag-in-balaams-parable.png": {
+      "sha256": "0034b7cc880449a17f5d73b042e44e1e5174f459ff88fdf4df06e81bcc75e595",
+      "key": "people/individuals/agag-in-balaams-parable/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-sihon-agag/originals/balaam-son-of-beor.png": {
+      "sha256": "1942c5ec63db506b0f335eb0a10ddc02aa6b83d9e3423098a0d0f962126be412",
+      "key": "people/individuals/balaam-son-of-beor/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-sihon-agag/originals/balak-son-of-zippor.png": {
+      "sha256": "92b69a4fe0008a09add5b423eb0cbf6f1f93b84bb8ed3f7575060a20e80068a0",
+      "key": "people/individuals/balak-son-of-zippor/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-sihon-agag/originals/beor-father-of-balaam.png": {
+      "sha256": "791fd1e8c368fc0e90fc4801f28560d15c74e755905f5969dd8a9ad7cfbf5f78",
+      "key": "people/individuals/beor-father-of-balaam/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-sihon-agag/originals/former-king-of-moab-at-heshbon.png": {
+      "sha256": "ce7f86b0c60348627552aeec5e6e076ed62e3c1dd7720957640a4e6aa84a4b76",
+      "key": "people/individuals/former-king-of-moab-at-heshbon/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-sihon-agag/originals/og-king-of-bashan.png": {
+      "sha256": "257a130c7e581ad9f9814c8bc31773896eff4907f47a27a6a5dfb48174253f7b",
+      "key": "people/individuals/og-king-of-bashan/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-sihon-agag/originals/sihon-king-of-the-amorites.png": {
+      "sha256": "e3a710bf36caef55be2ad224b020afff76721a2046bc9cae9807e20fd58b0ce1",
+      "key": "people/individuals/sihon-king-of-the-amorites/adult/v001/original.png"
+    },
+    "production/portraits/20261220-numbers-sihon-agag/originals/zippor-father-of-balak.png": {
+      "sha256": "9b520d6ab1220205209f14cb5c579af57f0de1d5df2fd9960347c1aa3025b062",
+      "key": "people/individuals/zippor-father-of-balak/adult/v001/original.png"
+    },
     "production/portraits/20261220-numbers-zaccur-palti/originals/caleb-son-of-jephunneh.png": {
       "sha256": "0384b2253c7b3deb04a0aad72a65ca374caac7b7618fbefbc1a109e05ed38e40",
       "key": "people/individuals/caleb-son-of-jephunneh/adult/v001/original.png"
@@ -3226,6 +3258,46 @@
       "sha256": "f42abafded4b07edf3bf80f98cace1027ee3608f319d5c95a22e6a04b3f7d186",
       "key": "people/comparison-keys/numbers/20261220-numbers-raphu-sethur/susi-father-of-gaddi-key/v001/original.png"
     },
+    "production/portraits/keys/20261220-numbers-sihon-agag/agag-in-balaams-parable-key.png": {
+      "sha256": "8cdecfd88371f0047757857b280480b0f4c64b36336631a1d1f96b406ec33e75",
+      "key": "people/comparison-keys/numbers/20261220-numbers-sihon-agag/agag-in-balaams-parable-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-sihon-agag/balaam-son-of-beor-key.png": {
+      "sha256": "f8a21e1fdfedcddc0e5c0ee1aaba42fa57b05940648f4762eee32dd5057a1b48",
+      "key": "people/comparison-keys/numbers/20261220-numbers-sihon-agag/balaam-son-of-beor-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-sihon-agag/balak-son-of-zippor-key.png": {
+      "sha256": "83d2998280673595e490f08a2bab786994d263a7dd8124f9adb12525e0cbe34f",
+      "key": "people/comparison-keys/numbers/20261220-numbers-sihon-agag/balak-son-of-zippor-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-sihon-agag/beor-father-of-balaam-key.png": {
+      "sha256": "233c598e920f03e2f08a13e150f238b74b0f382e0e2a90080567d28f7812e6a1",
+      "key": "people/comparison-keys/numbers/20261220-numbers-sihon-agag/beor-father-of-balaam-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-sihon-agag/comparison.jpg": {
+      "sha256": "3759a6cfc30a94f275d16353aade1df85adc57463edfd16803b64f8b144cf611",
+      "key": "people/comparison-keys/numbers/20261220-numbers-sihon-agag/comparison/v001/original.jpg"
+    },
+    "production/portraits/keys/20261220-numbers-sihon-agag/former-king-of-moab-at-heshbon-key.png": {
+      "sha256": "be420240b5c9c775af2f6f53040f2a4713f0a2cf9cee3637a134d11879a7eaa4",
+      "key": "people/comparison-keys/numbers/20261220-numbers-sihon-agag/former-king-of-moab-at-heshbon-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-sihon-agag/og-king-of-bashan-key.png": {
+      "sha256": "bf50710a85c3b125e4134c4b664755dd4be88067105dfd3abb99fbcea92da945",
+      "key": "people/comparison-keys/numbers/20261220-numbers-sihon-agag/og-king-of-bashan-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-sihon-agag/preview.png": {
+      "sha256": "85ad63249cc2ecc22bfa6f53a0dd613b8fd6c0f911da39292d060210ecaa222f",
+      "key": "people/comparison-keys/numbers/20261220-numbers-sihon-agag/preview/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-sihon-agag/sihon-king-of-the-amorites-key.png": {
+      "sha256": "2b16a31e503d0bb791d7cace0430312a155d7831e0ef5f69d2481f68e963a597",
+      "key": "people/comparison-keys/numbers/20261220-numbers-sihon-agag/sihon-king-of-the-amorites-key/v001/original.png"
+    },
+    "production/portraits/keys/20261220-numbers-sihon-agag/zippor-father-of-balak-key.png": {
+      "sha256": "3644c833f065616366de7b03fe4fa4f935e375ca756b4942a7b2d94166a8f336",
+      "key": "people/comparison-keys/numbers/20261220-numbers-sihon-agag/zippor-father-of-balak-key/v001/original.png"
+    },
     "production/portraits/keys/20261220-numbers-zaccur-palti/caleb-son-of-jephunneh-key.png": {
       "sha256": "26edf2a7e0a794b38ba22d17ea5650615dd41a070ebc5c7551c88cafaea5ad39",
       "key": "people/comparison-keys/numbers/20261220-numbers-zaccur-palti/caleb-son-of-jephunneh-key/v001/original.png"
@@ -4977,5 +5049,5 @@
       "key": "people/individuals/zohar-son-of-simeon/adult/v001/original.png"
     }
   },
-  "inventory_commit": "a94674349e2c637067586ab6f42165094659a415"
+  "inventory_commit": "082f19aa1e82b9eea998bba90cdaac3cd615698f"
 }
