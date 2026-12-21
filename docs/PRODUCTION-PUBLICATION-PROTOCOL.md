@@ -1,6 +1,6 @@
-# Production publication protocol — installed, qualification pending
+# Production publication protocol
 
-The synthetic and one native portrait transfer have passed through separate test-only roles. The production path adds canonical production publication without changing their scope or current Git-based production.
+**Sheth adult v001 is complete and approved.** The one-call allowance is spent. The other seven entries remain held. No more calls or tickets under this scope. Consult [the handoff](CURRENT-HANDOFF.md) before any future work. The following describes the qualification and controls.
 
 ## Single-call qualification on December 21
 
@@ -23,7 +23,3 @@ The public push adds exactly one `publication/production-verification-requests/<
 Before assuming the AWS role and again at issuance, the signer fetches the private publisher’s current `refs/heads/main` with the job’s read-only repository token and independently checks the public guide’s `refs/heads/main` without credentials. The event must have added exactly one regular request file in a single-parent commit. The commit must still be on publisher main and its request must be unchanged. On the guide, the source commit must be reachable from main. The signer reads Git objects directly from a bare partial clone and never runs guide code. It compares the pinned and current file modes and blob IDs, checks the source SHA-256, and checks the reviewed roster, registry, input, adapter and storage pins. A comparison plan must match its eight charged and verified members. An existing final receipt, missing evidence or failed fetch blocks signing. Unrelated later commits are allowed.
 
 These checks sample both repositories. They cannot revoke a ticket after issuance. The uploader uses a private pipe for the URL and disables curl configuration files, redirects and automatic retries. Reconcile an uncertain outcome before any further attempt. Never publish a ticket or upload URL in Git, an issue or a log.
-
-## Cutover remains separate
-
-The production roles were applied by the owner and both workflows are installed. A clean Terraform plan cannot confirm a live upload. Keep the existing Sihon–Agag packet on Git through the final review files. Honor the hold on new dispatches. Check [the handoff](CURRENT-HANDOFF.md) and [transition runbook](S3-TRANSITION.md) for current gates. Only use a fresh, independently authorized candidate after release. Never duplicate an earlier test portrait. Preserve existing historical assets. The production verifier checks a single-parent request and requires a specific version on every GET. Receipt publication uses an explicit field allowlist and still requires independent inspection of the real successful job.

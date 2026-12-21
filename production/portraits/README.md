@@ -1,5 +1,7 @@
 # Genesis and Exodus character-reference candidates
 
+> [Restore this artwork privately](../../docs/S3-ACCESS.md). Filenames below are relative to `production/portraits/` in the restored archive.
+
 [Issue 18](https://github.com/bentlema/bible-visual-guide/issues/18) authorizes one missing individual candidate per reconciled person, including the two requested revisions. The [manifest](manifest.json) lists 373 proposed requests. This document records the input census. Actual calls and publications belong in worker receipts.
 
 | Input census | Genesis | Additional in Exodus | Combined |
@@ -22,7 +24,7 @@ The 373 entries consist of two requested revised individual originals and 371 fi
 
 Find the stable ID in the [manifest](manifest.json). Each row records the book and citation, proposed life stage, exact prompt file and SHA-256, source profile file and SHA-256, version, and the SHA-256 of the canonical individual profile record. In a shared book file the row’s JSON pointer identifies that one record. A blank pointer indicates a standalone versioned file. The individual record digest uses UTF-8 JSON with sorted keys, unescaped Unicode and no separator whitespace. These pins distinguish current design text from approved likenesses. The relevant texts may be read in the [Genesis register](../../art-direction/character-registry/genesis-v1.json) and [Exodus register](../../art-direction/character-registry/exodus-v1.json).
 
-The [recovery evidence](../../art-direction/reference-recovery/reconciliation.json) identifies exactly which images were preserved. Compare the [Noah household](../../art-direction/reference-recovery/noah-household-key.png) and the [six revised early Genesis individuals](../../art-direction/reference-recovery/early-family-six-key.png). The two labeled historical illustrations are separate source evidence. The [priority profile reconciliation](../../art-direction/character-priority/README.md) documents Enos’s beard treatment for Mark’s review. Seven previously authored designs from PR 11 are retained in their original v1 files for Isaac, Rebekah, Jacob, Esau, Leah, Rachel and Laban. Supplemental facial details in proposed requests are artistic decisions.
+The [recovery evidence](../../art-direction/reference-recovery/reconciliation.json) identifies exactly which images were preserved. Compare the Noah household (`../../art-direction/reference-recovery/noah-household-key.png`) and the six revised early Genesis individuals (`../../art-direction/reference-recovery/early-family-six-key.png`). The two labeled historical illustrations are separate source evidence. The [priority profile reconciliation](../../art-direction/character-priority/README.md) documents Enos’s beard treatment for Mark’s review. Seven previously authored designs from PR 11 are retained in their original v1 files for Isaac, Rebekah, Jacob, Esau, Leah, Rachel and Laban. Supplemental facial details in proposed requests are artistic decisions.
 
 [Browse each individual profile and proposed prompt](individual-designs.md).
 

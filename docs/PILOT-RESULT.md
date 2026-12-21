@@ -1,5 +1,7 @@
 # Pilot result — December 9, 2026
 
+> [Restore this artwork privately](S3-ACCESS.md). Filenames below are relative to `docs/` in the restored archive.
+
 **Initial result:** the pilot paused at one accepted painting out of three because of the first scheduled environment's limitations. The historical findings below describe that first test.
 
 **Follow-up:** the user configured a new-chat task with GPT-6.2 Sol and Light effort. Its December 9 read-only run successfully checked GitHub access, a fresh shell Git checkout at live main, queue validation, exact-publication verification, and local image viewing, with zero image calls. [Recorded follow-up evidence](../production/runs/capability-check-02.json). The coordinator has enabled a one-call Methuselah transaction within the unchanged three-call pilot ceiling. Actual background image generation and original preservation remain unverified until that bounded test returns and its files are checked.
@@ -12,7 +14,7 @@
 - Saved scene briefs, exact prompts, style references, durable claims and attempts, duplicate protection, call limits, recovery rules, offline gallery, and GitHub validation.
 - Genesis 5:18–24, Enoch walked with God: generated through the native image tool, exact 1672 × 941 PNG saved, reviewed independently, accepted, and published.
 
-[Original painting](../assets/originals/genesis-005-v018-v024.png) · [Review](../production/reviews/genesis-005-v018-v024.md) · [Foreground receipt](../production/runs/pilot-foreground-01.json)
+Original painting (`../assets/originals/genesis-005-v018-v024.png`) · [Review](../production/reviews/genesis-005-v018-v024.md) · [Foreground receipt](../production/runs/pilot-foreground-01.json)
 
 ## What the real scheduled test established
 

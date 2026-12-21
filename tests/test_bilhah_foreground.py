@@ -40,10 +40,12 @@ class Foreground(unittest.TestCase):
         manifest.update(entries=[entry], total=1)
         pins = manifest["source_registry"] + [entry[k] for k in ("prompt", "profile")]
         for path in {p["path"] for p in pins} | {MANIFEST, LEDGER, REVIEW, fg.SCRIPT, "scripts/queue.py",
-                                                  "scripts/portrait_queue.py", "production/queue.json", ".gitignore"}:
+                                                  "scripts/portrait_queue.py", "production/queue.json"}:
             target = self.root / path
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copyfile(ROOT / path, target)
+        # This disposable remote replays the pre-S3 publication of a synthetic PNG.
+        (self.root / ".gitignore").write_text(".production.lock\n__pycache__/\n")
         self.queue = self.make_queue(self.root)
         fg.q.atomic_json(self.root / MANIFEST, manifest)
         review = fg.q.strict_json(self.root / REVIEW)

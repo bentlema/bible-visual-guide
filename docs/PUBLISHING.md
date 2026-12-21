@@ -1,5 +1,9 @@
 # Publishing through the GitHub connection
 
+**The old Git artwork procedure below is retired.** Follow [the handoff](CURRENT-HANDOFF.md), [the S3 publication protocol](PRODUCTION-PUBLICATION-PROTOCOL.md) and [metadata admission](OFF-GIT-MEDIA-GUARD.md). Keep originals and derived files in private scratch and versioned S3. Never upload media to GitHub, even to a temporary branch. No active dispatch is authorized by this document.
+
+## Historical procedure
+
 The worker may use the connected GitHub plugin when a checkout can read the repository but `git push` has no credentials. Do not request or expose a new token merely for this case.
 
 1. Read live `refs/heads/main` and its commit/tree. Keep that exact head as the expected parent.

@@ -1,5 +1,9 @@
 # Native image worker
 
+**The old Git artwork procedure below is retired.** Follow [the handoff](CURRENT-HANDOFF.md), [the S3 publication protocol](PRODUCTION-PUBLICATION-PROTOCOL.md) and [metadata admission](OFF-GIT-MEDIA-GUARD.md). Keep originals and derived files in private scratch and versioned S3. Never upload media to GitHub, even to a temporary branch. No active dispatch is authorized by this document.
+
+## Historical procedure
+
 Read `AGENTS.md`, `production/queue.json`, the assigned scene brief and prompt, and `docs/AUTOMATION.md`. Start from a fresh checkout of the live `main` branch. Preserve the old study-guide repository and all accepted or recovered paintings. The owner authorized a three-call pilot and chose to pause afterward.
 
 ## Before claiming work

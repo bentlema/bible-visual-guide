@@ -107,6 +107,14 @@ def main():
     present = check_inventory(candidate, source, names)
     with clean_candidate(tmp, head, present) as root:
         require(not any((root / name).exists() for name in names), "Fixture was not empty")
+        if not present:
+            # Test the actual text-only entry point before exercising the old reader.
+            page = (root / "index.html").read_text(encoding="utf-8")
+            require('href="docs/S3-ACCESS.md"' in page and "<img" not in page.lower()
+                    and (root / "docs/S3-ACCESS.md").is_file(), "Invalid recovery instructions")
+            # Same pinned index the private restore exports. Only the temporary
+            # checkout receives it. The legacy builder still has to match it.
+            (root / "index.html").write_bytes(git("cat-file", "blob", SOURCE + ":index.html"))
         hydrate(root, source, tasks)
         print("Verified historical test fixture", len(tasks), "objects and", len(names), "paths", flush=True)
         # Before activation the full suite still runs on the actual checkout.

@@ -1,6 +1,8 @@
 # Five first portraits for likeness review
 
-Independent foreground reviewer `/root/review` inspected the five paintings together after verifying the published originals, dimensions, prompts, admissions and receipts at [4bc3884](https://github.com/bentlema/bible-visual-guide/commit/4bc388487759bf6c96c3ae969b96f21ea939c827). Each PNG key preserves the whole original at its native 1086 × 1448 resolution and adds a label below the artwork. [Checksum index](receipt.json) · [Comparison](comparison-key.jpg)
+> [Restore this artwork privately](../../../../docs/S3-ACCESS.md). Filenames below are relative to `production/portraits/keys/20261214-naamah-enoch/` in the restored archive.
+
+Independent foreground reviewer `/root/review` inspected the five paintings together after verifying the published originals, dimensions, prompts, admissions and receipts at [4bc3884](https://github.com/bentlema/bible-visual-guide/commit/4bc388487759bf6c96c3ae969b96f21ea939c827). Each PNG key preserves the whole original at its native 1086 × 1448 resolution and adds a label below the artwork. [Checksum index](receipt.json) · Comparison (`comparison-key.jpg`)
 
 **Compare Jared and Enoch son of Jared first.** Their three-quarter angle, swept wavy hair, dark brow line, nose silhouette and close beard look strikingly similar. Jared has narrower eyes and a sharper cheek plane. Enoch has larger, rounder eyes and a fuller beard under the chin. With the garments covered the two still read very much alike. Mahalaleel also shares the wavy hair and beard, though his more frontal gaze, shorter-looking midface and rounded beard help distinguish him.
 
