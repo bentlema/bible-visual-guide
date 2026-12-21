@@ -9,7 +9,7 @@ permissions:
 jobs:
   validate:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       # A subject is only a hint. The validator checks the actual parent, whole
       # diff and transaction. An unexpected change fails this job.
@@ -53,22 +53,30 @@ jobs:
         env:
           BEFORE: ${{ github.event.before }}
         run: |
+          if git cat-file -e HEAD:publication/off-git-media-required 2>/dev/null; then
+            echo "Legacy Git portrait transactions are closed."
+            exit 1
+          fi
           python3 scripts/validate_portrait_push.py "$BEFORE" "$GITHUB_SHA"
           python3 -m unittest discover -s tests -p 'test_jacob_trial.py' -v
           python3 -m unittest discover -s tests -p 'test_validate_portrait_push.py' -v
           python3 -m unittest discover -s tests -p 'test_portrait_wave.py' -v
       - name: Test queue transitions and recovery
-        if: steps.mode.outputs.portrait != 'yes'
+        if: steps.mode.outputs.portrait != 'yes' && hashFiles('publication/off-git-media-required') == ''
         run: python3 -m unittest discover -s tests -v
       - name: Validate scene queue
-        if: steps.mode.outputs.portrait != 'yes'
+        if: steps.mode.outputs.portrait != 'yes' && hashFiles('publication/off-git-media-required') == ''
         run: python3 scripts/queue.py validate
       - name: Check generated offline gallery
-        if: steps.mode.outputs.portrait != 'yes'
+        if: steps.mode.outputs.portrait != 'yes' && hashFiles('publication/off-git-media-required') == ''
         run: python3 scripts/build_gallery.py --check
       - name: Verify preserved assets and Scripture
-        if: steps.mode.outputs.portrait != 'yes'
+        if: steps.mode.outputs.portrait != 'yes' && hashFiles('publication/off-git-media-required') == ''
         run: python3 scripts/verify_collection.py
+
+      - name: Rehearse historical retirement and validate legacy readers offline
+        if: steps.mode.outputs.portrait != 'yes'
+        run: python3 -I -B tests/ci_historical_fixture.py
 
       - name: Check final Git packet before migration
         if: >-
