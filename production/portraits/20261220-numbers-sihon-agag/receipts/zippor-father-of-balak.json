@@ -1,0 +1,14 @@
+{
+  "person_id": "zippor-father-of-balak",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-sihon-agag-zippor-father-of-balak-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/74927a6583b7bcc1286838b695eb349177dd9585",
+  "charge_sha256": "bb6a15a317e161689c3de63be9661244a9d1578a02af615bfed323e9b72e923d",
+  "original": {
+    "path": "production/portraits/20261220-numbers-sihon-agag/originals/zippor-father-of-balak.png",
+    "bytes": 3622216,
+    "sha256": "9b520d6ab1220205209f14cb5c579af57f0de1d5df2fd9960347c1aa3025b062"
+  },
+  "saved_at": "2026-12-21T06:08:01.335710+00:00",
+  "owner_review": "pending"
+}
