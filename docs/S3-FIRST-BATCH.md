@@ -1,0 +1,28 @@
+# First complete S3 portrait packet
+
+The carry is the [approved Sheth adult v001](../production/portraits/keys/20261221-numbers-sheth-helek/owner-decisions.json). The single-call qualification stays closed. Code installation by itself grants zero calls. Consult [the handoff](CURRENT-HANDOFF.md) before any production work.
+
+## Finite release
+
+The guide and private issuer each check their trusted copy of `scripts/production_batch.py`. Its expected digest must match the exact approved `production/portraits/20261221-numbers-sheth-helek/batch-release.json` on guide main. An absent record, placeholder digest, changed reviewed input or lost carry stops the continuation. Keep the original qualification, credentials, route definitions and charge history intact. Require a separate owner decision for any additional packet or retry.
+
+| Slot | Creative | Purpose |
+| --- | --- | --- |
+| 0 | Sheth, adult | Existing S3 receipt and owner approval, no new call |
+| 1–4 | Zimri, Salu, Cozbi, Zur | Adult v001, at most one native call each |
+| 5–7 | Gilead, Jeezer, Helek | Mature adult v001, at most one native call each |
+| 8–15 | Eight individual labeled keys | Same member order, one PNG each |
+| 16–17 | Comparison and preview | One JPEG and one PNG |
+
+## Publication
+
+1. Confirm both live main revisions, checks, signed-off release, current holds, budget, other workers and all staging and publication records. Clone the complete guide text with history. Keep exact original bytes outside any repository. Use the approved ChatGPT native route only after real capability checks. Never rerender Sheth or dispatch through the legacy producer.
+2. Run `python3 -B scripts/s3_numbers_packet.py --scope 20261221-numbers-sheth-helek status`. Reconcile each prior entry against the real first-attempt issuer and verifier jobs. Only the next unused row can be charged. Use [the producer procedure](S3-NUMBERS-PRODUCER.md) and [exact staging protocol](PRODUCTION-PUBLICATION-PROTOCOL.md) on each metadata addition. The private branch must be named `media-stage/production-<request_id>`. The reviewed charge must be on main before the one native call. Never infer successful verification from a local JSON file or a scheduled time.
+3. Require all eight receipts and enforce one original per identity. A charge without a receipt blocks later work. Any missing bytes, ambiguous issuance or uncertain upload requires private preservation and reconciliation. Deleting a record never restores permission.
+4. For owner-local assembly, from a clean, trusted guide checkout at the reviewed main SHA, with Git history, Python, Pillow per `requirements-portraits.txt` and the existing owner AWS profile, run `python3 -B scripts/assemble_s3_packet.py --profile admin --commit FULL_REVIEWED_SHA`. This is a read-only S3 operation. It checks each pinned receipt before download, retrieves eight exact versions into private scratch and builds ten outputs there. The only checkout addition is the metadata plan. Inspect names, references, order, full images and layout. Keep that scratch directory until verification completes.
+5. Stage and promote the single `asset-plan.json`. Use `scripts/s3_numbers_keys.py` with the same scope and its `prepare-request` command in slot order for the exact ten files. Follow the same single-use staging, private ticket, conditional PUT and independent version verification for every object. Use the exact name without the file extension as asset ID. Store the ten sanitized verifier pairs outside Git. Finalize and promote only the packet receipt. Never publish an image, signed URL or private log in Git.
+6. Use `scripts/private_packet_gallery.py --profile admin --commit FULL_RECEIPT_SHA --receipt production/portraits/keys/20261221-numbers-sheth-helek/receipt.json` in a trusted refreshed checkout. Verify the ten downloads and open the resulting private page, comparison and keys. Independently inspect the actual sheet, preserve Sheth's decision and seek owner likeness review only for the seven new candidates. Stop before the next packet.
+
+## Evidence and limitations
+
+A local rehearsal used a disposable Git history, synthetic portrait data, a stand-in for the private Sheth image and simulated verification responses. It exercised seven producer saves, publisher guide checks for all seventeen new slots, key generation, comparison finalization and gallery mapping. The issuer tests exercise ordered private request histories with no AWS calls. Production evidence requires actual first-attempt workflow results, versions, byte counts, SHA-256, content types, AES256 and denied unversioned HEAD. The owner recovery path uses the existing private profile. No new IAM role, worker read privilege, public S3 access or separate API billing is introduced.
