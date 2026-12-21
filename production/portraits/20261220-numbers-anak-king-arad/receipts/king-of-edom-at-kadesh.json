@@ -1,0 +1,14 @@
+{
+  "person_id": "king-of-edom-at-kadesh",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-anak-king-arad-king-of-edom-at-kadesh-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7f674c97f8a9d067f435afc6047efabc998bb42a",
+  "charge_sha256": "074208d5da5d397f2e424ea37640a5bd8869e7cbfa17df399d2dc1bea8c4b049",
+  "original": {
+    "path": "production/portraits/20261220-numbers-anak-king-arad/originals/king-of-edom-at-kadesh.png",
+    "bytes": 3715428,
+    "sha256": "e54ae2b73ee2f5c8a8c9412de6d917f41d81a70517faba60727baf3b6fbef39e"
+  },
+  "saved_at": "2026-12-21T03:09:37.378152+00:00",
+  "owner_review": "pending"
+}
