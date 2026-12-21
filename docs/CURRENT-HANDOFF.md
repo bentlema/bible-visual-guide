@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T18:55:40.015Z · Limited S3 test release and historical replacement policy
+
+Mark explicitly released one new Numbers production test portrait only after checks pass, keeping regular batches paused. Preserve Git history. Remove current-tree binaries only after replacement checks. No blanket release or history rewrite. The enabled Coordinator's one-call override was read back with unchanged schedule. Stop if already charged, attempted or unresolved. Authorize only the next eligible person via native ChatGPT, the reviewed S3 adapter, private publisher and exact verification. Keep the other seven held. Use metadata-only preflight on both repositories. No fallback to Git artwork.
+
+PR #41 merged at 4b458714bdddceaa1847b5c3b45dcd0b5a696b40. All 16 manifests independently reconciled against the catalog. Confirm push validation before qualification. Owner-local historical rehearsal uses scripts/restore_historical_gallery.py with a reviewed full commit argument (--commit) to check the catalog offline. Adding --profile admin downloads approximately 3.1 GB into a new private folder, fetching each specified version once and hard-linking aliases. Check the restored index and run python3 -B scripts/verify_collection.py from the restored folder. Never commit the private export. Keep current-tree media until the live test, historical recovery, gallery and CI replacements, and branch enforcement pass.
+
 ## 2026-12-21T18:50:22.569Z · Final Sihon–Agag migration receipts reconciled
 
 The owner ran the conditional copy at [082f19aa](https://github.com/bentlema/bible-visual-guide/commit/082f19aa1e82b9eea998bba90cdaac3cd615698f). Both report digests matched the completion record. The inventory matched the read-only inventory byte for byte. All 18 records matched the approved Git packet, including eight originals and ten review images, 62,546,079 bytes. Each has a distinct version ID, matching key, path, Git blob, byte count, SHA-256, media type and AES256 evidence. The Mac performed exact-version readback. This reconciliation used the reports without another AWS read. [Version manifest](../publication/migration/082f19aa/people-001.json). The 1,229 earlier mappings are unchanged. Total 1,247 paths, 1,236 unique objects, 3,098,025,960 unique bytes.

@@ -1,0 +1,118 @@
+"""Rebuild historical artwork in a fresh private directory, never a checkout."""
+import argparse
+import concurrent.futures
+import hashlib
+import os
+from pathlib import Path, PurePosixPath
+import tempfile
+
+import recover_s3_version as recovery
+from recover_s3_version import git, require, ACCOUNT, BUCKET
+
+SOURCE = "082f19aa1e82b9eea998bba90cdaac3cd615698f"
+CATALOG = "6706f8c174a588cb655647cc5e2daffa124a10a1"
+
+
+def plan(commit):
+    git("merge-base", "--is-ancestor", commit, "refs/remotes/origin/main")
+    require(git("rev-parse", commit+":docs/asset-layout.json").decode().strip() == CATALOG,
+            "Unexpected historical catalog")
+    catalog = recovery.protocol.parse(git("cat-file", "blob", CATALOG))["assets"]
+    shards = git("ls-tree", "-r", "--name-only", commit, "--", "publication/migration").decode().splitlines()
+    require(len(shards) == 16, "Expected final historical manifests")
+    tasks, paths, keys, hashes = [], set(), set(), set()
+    for path in shards:
+        doc = recovery.pinned(commit, path)
+        for row in doc["objects"]:
+            entry = recovery.select(path, doc, row["key"])
+            require(entry["key"] not in keys and entry["sha256"] not in hashes and row["paths"],
+                    "Duplicate or empty mapping")
+            keys.add(entry["key"])
+            hashes.add(entry["sha256"])
+            for name in row["paths"]:
+                p = PurePosixPath(name)
+                require(p.parts[0] in ("assets", "art-direction", "production")
+                        and ".." not in p.parts and p.as_posix() == name and name not in paths
+                        and all(catalog[name][field] == entry[field] for field in ("key", "sha256")),
+                        "Unexpected path or catalog mapping")
+                paths.add(name)
+            tasks.append((entry, row["paths"]))
+    require(paths == set(catalog) and len(paths) == 1247 and len(tasks) == 1236
+            and sum(e["bytes"] for e, _ in tasks) == 3098025960, "Historical totals differ")
+    return tasks
+
+
+def restore(root, task):
+    e, names = task
+    dest = root/names[0]
+    dest.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
+    require(not dest.exists(), "Destination collision")
+    meta = recovery.aws("s3api","get-object","--bucket",BUCKET,"--expected-bucket-owner",ACCOUNT,
+                        "--key",e["key"],"--version-id="+e["version_id"],str(dest))
+    require(meta["VersionId"] == e["version_id"] and meta["ContentLength"] == e["bytes"]
+            and meta["ContentType"] == e["content_type"] and meta["ServerSideEncryption"] == "AES256"
+            and dest.stat().st_size == e["bytes"]
+            and hashlib.sha256(dest.read_bytes()).hexdigest() == e["sha256"], "Recovery mismatch")
+    for name in names[1:]:
+        other = root/name
+        other.parent.mkdir(parents=True, exist_ok=True)
+        os.link(dest, other)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--commit", required=True)
+    parser.add_argument("--profile", choices=["admin"])
+    args = parser.parse_args()
+    require(recovery.match(recovery.protocol.SHA40,args.commit), "Full commit required")
+    tasks = plan(args.commit)
+    print("Validated 1236 versions and 1247 paths", flush=True)
+    if not args.profile:
+        return
+    home = Path.home().resolve()
+    require(not any(os.environ.get(k) for k in recovery.AMBIENT)
+            and not any((p/".git").exists() for p in (home,*home.parents)), "Unsafe environment")
+    identity = recovery.aws("sts","get-caller-identity")
+    require(identity["Arn"] == f"arn:aws:iam::{ACCOUNT}:user/bentlema", "Unexpected owner")
+    os.umask(0o077)
+    root = Path(tempfile.mkdtemp(prefix="visual-archive-",dir=home))
+    print("Private directory",root,flush=True)
+    # Export only the supporting text. Never populate the Git worktree with artwork.
+    media = {name for _,names in tasks for name in names}
+    import subprocess
+    git("merge-base","--is-ancestor",SOURCE,args.commit)
+    entries = git("ls-tree","-rz",SOURCE).split(b"\0")
+    with subprocess.Popen(["git","--no-replace-objects","cat-file","--batch"],
+                          stdin=subprocess.PIPE,stdout=subprocess.PIPE) as proc:
+        for raw in filter(None,entries):
+            info, name = raw.split(b"\t",1)
+            name = name.decode()
+            if name in media:
+                continue
+            mode, kind, oid = info.split()
+            require(mode in (b"100644",b"100755") and kind==b"blob" and not name.startswith("/")
+                    and ".." not in name.split("/") and ".git" not in name.split("/"), "Unsafe entry")
+            proc.stdin.write(oid+b"\n")
+            proc.stdin.flush()
+            actual, typ, size = proc.stdout.readline().split()
+            require(actual==oid and typ==b"blob", "Unexpected Git object")
+            data = proc.stdout.read(int(size))
+            require(len(data)==int(size) and proc.stdout.read(1)==b"\n" and b"\0" not in data,
+                    "Unexpected binary outside catalog")
+            data.decode("utf-8")
+            dest = root/name
+            dest.parent.mkdir(parents=True,exist_ok=True)
+            with dest.open("xb") as f:
+                f.write(data)
+        proc.stdin.close()
+        require(proc.wait()==0, "Text export failed")
+    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+        for count in range(0,len(tasks),16):
+            list(pool.map(lambda task: restore(root,task),tasks[count:count+16]))
+            print("Verified",min(count+16,len(tasks)),flush=True)
+    print("PASS 1236 exact S3 versions, 1247 local artwork paths",flush=True)
+    print("Open", root/"index.html")
+
+
+if __name__ == "__main__":
+    main()
