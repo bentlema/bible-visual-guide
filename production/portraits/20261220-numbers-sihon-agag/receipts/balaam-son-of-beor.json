@@ -1,0 +1,14 @@
+{
+  "person_id": "balaam-son-of-beor",
+  "profile_version": 1,
+  "dispatch_id": "20261220-numbers-sihon-agag-balaam-son-of-beor-v1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/74927a6583b7bcc1286838b695eb349177dd9585",
+  "charge_sha256": "b90f6a7ffd1d4f87c862f5a01741ae661c86b2bd6b10feeaba68671bec0e0179",
+  "original": {
+    "path": "production/portraits/20261220-numbers-sihon-agag/originals/balaam-son-of-beor.png",
+    "bytes": 3358499,
+    "sha256": "1942c5ec63db506b0f335eb0a10ddc02aa6b83d9e3423098a0d0f962126be412"
+  },
+  "saved_at": "2026-12-21T06:08:08.771585+00:00",
+  "owner_review": "pending"
+}
