@@ -21,3 +21,14 @@ Reproduction: `git show 4a83ae896cc3722e310f4d7734a6549a0f9b91e9:docs/asset-layo
 Remaining: later assets, independent recovery and offline gallery validation, actual native image pipeline, production adapter/permissions and permanent media guard. No existing assets deleted, no production cutover or budget changes.
 
 The active catalog has since advanced to the supplemental snapshot. Initial reconciliation deliberately requires the original immutable catalog blob.
+
+## Supplemental migration receipt reconciliation — December 20, 2026
+
+**PASS: supplemental metadata reconciliation.** Mark published the final incremental inventory and verified JSONL to [private report commit 1d518901](https://github.com/bentlema/bible-visual-guide-publisher/commit/1d518901b8e8c740b3555ccb9e93df6ef03953d0). Exact immutable report blob IDs: inventory `eb5beaded758112d0ab1d342e49913f2a88792f2`, verified JSONL `9b721e7aec667b196130b134d78e08abc1469fce`. Both retrieved through the private repository connector after attachment delivery failed. All 162 entries match the exact approved supplemental catalog difference and inventory (path, Git blob, bytes, SHA-256, key, mapped status, source and catalog commits, version ID, bucket, type, and alias membership); no old path/key/hash changed or collided, no missing or duplicate record. Source `a94674349e2c637067586ab6f42165094659a415`, report catalog commit `8ebeb2ef0f2c3d8c45619afce576fe8174c76165`, identical catalog blob `9cbf5665bd8faa8faeffb122f0e4d3664a970275` from `ed11c3371972c72c7fe769a4b1bd1f8e3e6f565d`. Each record is an exact S3 version receipt from Mark's incremental migration script with byte-for-byte version-specific readback and AES256 enforcement; no fresh live S3 readback was performed here. 
+
+- 71 originals and 91 comparison-key derivatives, 152 PNG and 10 JPEG, 566,521,059 unique bytes.
+- Cumulative pinned snapshot: 1,229 source paths, 1,218 unique S3 objects, 11 historical aliases, 3,035,479,881 unique bytes.
+- Supplemental [version manifest shards](../publication/migration/a9467434/) are sanitized metadata only, not raw reports or images.
+
+Current production has advanced beyond the supplemental snapshot: the comparison of `a94674349e2c637067586ab6f42165094659a415` to `8ebeb2ef0f2c3d8c45619afce576fe8174c76165` found three later originals (Sihon, former king of Moab at Heshbon, Og). Take a final source inventory at a safe packet boundary; keep approved originals and older manifests unchanged. No production IAM apply, scheduler change, destructive action or hard cutover activation from this reconciliation.
+
