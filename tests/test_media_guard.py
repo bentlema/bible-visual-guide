@@ -57,7 +57,7 @@ class GuardTest(unittest.TestCase):
     def test_unrecognized_binary_lfs_inline(self):
         Path("binary.txt").write_bytes(b"dummy\x00")
         Path("pointer.txt").write_bytes(guard.LFS + b"\n")
-        Path("inline.html").write_text('<img src="data:image/png;base64,fixture">')
+        Path("inline.html").write_text('<img src="data:' + 'image/png;base64,fixture">')
         self.assertEqual(len(guard.audit(self.base, self.commit("hidden"))), 3)
 
     def test_marker_not_active_then_permanent(self):
