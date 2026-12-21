@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T19:07:12.952Z · Historical restore and staging checks
+
+The owner reached text export on macOS with the corrected immutable PCE encoding and checksum. A second failure came from scripts/queue.py shadowing the standard library. Both stopped before S3 downloads. [PR #42](https://github.com/bentlema/bible-visual-guide/pull/42) now isolates the worker imports, exercises the pool against all manifests during offline validation and checks downloads before linking them into place. The offline plan passed at the pinned catalog and a simulation with synthetic bytes passed 1,236 objects and 1,247 paths. Owner AWS readback, restored collection verification and opening the gallery remain pending. Use --commit 4b458714bdddceaa1847b5c3b45dcd0b5a696b40 for the historical records. Both main checks on that commit passed.
+
+Guide [#43](https://github.com/bentlema/bible-visual-guide/pull/43) merged at d886f380 after the candidate staging check and PR checks passed. Private publisher #3 merged at 120272e9 and passed both main checks. These are staging safeguards. Required branch checks and permanent activation remain outstanding. Only the Coordinator was enabled on inspection. Its last recorded run began at 19:01 UTC. The single native test still requires worker access and independent review. Reconcile both repos before charging. Keep normal batches paused and history intact. Await actual replacement evidence before removing media.
+
 ## 2026-12-21 · One Numbers S3 qualification held before charge
 
 Mark released one initial native render across all occurrences, limited to the first eligible identity in the next ordered Numbers eight. Regular production remains paused. [PR #41](https://github.com/bentlema/bible-visual-guide/pull/41) merged at `4b458714`. Its delta from the final Git packet contains migration metadata and documentation only. The final manifest contains 18 distinct version IDs and 62,546,079 bytes. Private publisher main was `f0f048ae`; its branch tips predate the final migration. The preceding Coordinator occurrence completed before the migration.

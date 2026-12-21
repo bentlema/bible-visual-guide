@@ -1,13 +1,22 @@
 """Rebuild historical artwork in a fresh private directory, never a checkout."""
 import argparse
-import concurrent.futures
 import hashlib
 import os
 from pathlib import Path, PurePosixPath
+import subprocess
+import sys
 import tempfile
 
 import recover_s3_version as recovery
 from recover_s3_version import git, require, ACCOUNT, BUCKET
+
+# Direct execution puts scripts/ ahead of the standard library. After loading
+# our helpers, keep scripts/queue.py out of concurrent.futures' imports.
+if __name__ == "__main__":
+    here = Path(__file__).resolve().parent
+    sys.path[:] = [p for p in sys.path if Path(p).resolve() != here]
+
+from concurrent.futures import ThreadPoolExecutor
 
 SOURCE = "082f19aa1e82b9eea998bba90cdaac3cd615698f"
 CATALOG = "6706f8c174a588cb655647cc5e2daffa124a10a1"
@@ -25,7 +34,7 @@ def validate_text(name, data):
         data.decode("utf-8")
 
 
-def plan(commit):
+def plan(commit, pool):
     git("merge-base", "--is-ancestor", commit, "refs/remotes/origin/main")
     require(git("rev-parse", commit+":docs/asset-layout.json").decode().strip() == CATALOG,
             "Unexpected historical catalog")
@@ -33,8 +42,8 @@ def plan(commit):
     shards = git("ls-tree", "-r", "--name-only", commit, "--", "publication/migration").decode().splitlines()
     require(len(shards) == 16, "Expected final historical manifests")
     tasks, paths, keys, hashes = [], set(), set(), set()
-    for path in shards:
-        doc = recovery.pinned(commit, path)
+    docs = pool.map(lambda path: recovery.pinned(commit, path), shards)
+    for path, doc in zip(shards, docs):
         for row in doc["objects"]:
             entry = recovery.select(path, doc, row["key"])
             require(entry["key"] not in keys and entry["sha256"] not in hashes and row["paths"],
@@ -59,12 +68,15 @@ def restore(root, task):
     dest = root/names[0]
     dest.parent.mkdir(mode=0o700, parents=True, exist_ok=True)
     require(not dest.exists(), "Destination collision")
-    meta = recovery.aws("s3api","get-object","--bucket",BUCKET,"--expected-bucket-owner",ACCOUNT,
-                        "--key",e["key"],"--version-id="+e["version_id"],str(dest))
-    require(meta["VersionId"] == e["version_id"] and meta["ContentLength"] == e["bytes"]
-            and meta["ContentType"] == e["content_type"] and meta["ServerSideEncryption"] == "AES256"
-            and dest.stat().st_size == e["bytes"]
-            and hashlib.sha256(dest.read_bytes()).hexdigest() == e["sha256"], "Recovery mismatch")
+    with tempfile.TemporaryDirectory(dir=root) as tmp:
+        partial = Path(tmp)/"download"
+        meta = recovery.aws("s3api","get-object","--bucket",BUCKET,"--expected-bucket-owner",ACCOUNT,
+                            "--key",e["key"],"--version-id="+e["version_id"],str(partial))
+        require(meta["VersionId"] == e["version_id"] and meta["ContentLength"] == e["bytes"]
+                and meta["ContentType"] == e["content_type"] and meta["ServerSideEncryption"] == "AES256"
+                and partial.stat().st_size == e["bytes"]
+                and hashlib.sha256(partial.read_bytes()).hexdigest() == e["sha256"], "Recovery mismatch")
+        os.link(partial, dest)
     for name in names[1:]:
         other = root/name
         other.parent.mkdir(parents=True, exist_ok=True)
@@ -77,7 +89,9 @@ def main():
     parser.add_argument("--profile", choices=["admin"])
     args = parser.parse_args()
     require(recovery.match(recovery.protocol.SHA40,args.commit), "Full commit required")
-    tasks = plan(args.commit)
+    # Exercise the real worker pool in offline validation, before any AWS call.
+    with ThreadPoolExecutor(max_workers=4) as pool:
+        tasks = plan(args.commit, pool)
     print("Validated 1236 versions and 1247 paths", flush=True)
     if not args.profile:
         return
@@ -91,7 +105,6 @@ def main():
     print("Private directory",root,flush=True)
     # Export only the supporting text. Never populate the Git worktree with artwork.
     media = {name for _,names in tasks for name in names}
-    import subprocess
     git("merge-base","--is-ancestor",SOURCE,args.commit)
     entries = git("ls-tree","-rz",SOURCE).split(b"\0")
     with subprocess.Popen(["git","--no-replace-objects","cat-file","--batch"],
@@ -118,7 +131,7 @@ def main():
                 f.write(data)
         proc.stdin.close()
         require(proc.wait()==0, "Text export failed")
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+    with ThreadPoolExecutor(max_workers=4) as pool:
         for count in range(0,len(tasks),16):
             list(pool.map(lambda task: restore(root,task),tasks[count:count+16]))
             print("Verified",min(count+16,len(tasks)),flush=True)
@@ -127,4 +140,7 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except subprocess.SubprocessError as exc:
+        sys.exit(f"Restore stopped during {exc.cmd[0]} ({type(exc).__name__}).")
