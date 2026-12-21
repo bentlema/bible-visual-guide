@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T23:07:40Z · Numbers portrait production
+
+The ordered packet has two verified originals on guide main. Sheth retains Mark’s approval. Zimri adult v001 is saved and awaits likeness review with the complete sheet. One new [charge](https://github.com/bentlema/bible-visual-guide/commit/77ffa22e80d99326684e7756d7187cccffe2e728), one native generation, one private issuer request and one conditional PUT produced one new [receipt](https://github.com/bentlema/bible-visual-guide/blob/9ea12fe470e99aed0bba0b39a97abb327d206061/production/portraits/20261221-numbers-sheth-helek/receipts/zimri-son-of-salu.json). The [independent version readback](https://github.com/bentlema/bible-visual-guide/actions/runs/50921430319) verified the 3,462,468-byte PNG, SHA-256, content type, AES256 and denied unversioned HEAD. The successful private issuer run was 50921120031. The producer verified both saved receipts after main readback.
+
+Resume with Salu after green main checks and fresh admission. Cozbi, Zur, Gilead, Jeezer and Helek follow. Preserve the seven-person release, the aggregate 24-call ceiling and the single-attempt restriction. The separate reader design remains approved for preparation only. Keep private retrieval and sheet assembly held until the deployment, test and owner gates in the prior entry are met.
+
 ## 2026-12-21T22:26:57.933Z · Owner approved reader design for preparation only
 
 Mark approved the eight-version reader design for private workflow and plan preparation only. Private publisher draft #8 passed architecture, media and contract checks. Terraform draft #10 remains under review. Neither draft authorizes merge, deployment, AWS changes or a live read. Keep the prior seven-person release and aggregate 24-call ceiling unchanged. Reuse approved Sheth. Proceed with the seven new originals independently of the reader.
