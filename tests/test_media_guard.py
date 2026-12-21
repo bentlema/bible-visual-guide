@@ -98,6 +98,8 @@ class GuardTest(unittest.TestCase):
         removed = self.commit("remove")
         with self.assertRaises(ValueError):
             guard.audit(self.base, removed, True)
+        with self.assertRaises(ValueError):
+            guard.audit(self.base, removed)
         marker.write_text("active")
         with self.assertRaises(ValueError):
             guard.audit(active, self.commit("replace"), True)
