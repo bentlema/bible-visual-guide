@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 20, 2026 · Sihon–Agag reconfirmed at three of eight
+
+At 22:13 Boise, occurrence `91b8d4bb-7bd8-8329-b784-847b644dca42` matched the prior completed occurrence `d058a831-fc64-8332-8676-b0ac11bed6c0` to the [three-original save](https://github.com/bentlema/bible-visual-guide/commit/26a6bded6fb68613d62e61f2297176b1cb3ee80f) and [successful push check](https://github.com/bentlema/bible-visual-guide/actions/runs/50726236452). The independent reviewer reconfirmed successful pushes for Zuriel (50639131225), Abihail (50639653377), and their complete review packet (50639857669).
+
+Three painters prepared, zero dispatched. **0/24 new charges, 0/24 verified saves, zero interrupted or uncertain calls.** Checked live main `ce37c611`. Balak, Zippor, Balaam, Beor, and Agag remain uncharged, in that order. The preceding wave required 12m27s from admission publication to main save, including 7m03s from charge to save alone. Less than seven minutes remained after reconciliation and independent roster preparation. Carry all 24 unused slots forward under the ordinary ceiling. Resume this same packet with fresh worker bindings. Publish its complete keys after all eight saves. Latest recorded approved coverage: 458 distinct people.
+
+Full-main throughput at 22:13 Boise: 0 in one hour, 13 in six hours, 45 since local midnight, and 45 distinct people in 24 hours (55 below 100 and 255 below 300).
+
 ## December 20, 2026 · Supplemental migration reconciliation PASSED
 
 [Full reconciliation](ASSET-MIGRATION-RECONCILIATION.md) covers every one of the 162 exact S3 versions from the owner's private receipt branch. Cumulative pinned snapshot 1,218 distinct objects / 1,229 paths / 3,035,479,881 unique bytes. Two sanitized supplemental metadata manifest shards published. No missing/mismatched receipt, key/hash collision, or earlier asset change. The latest compared main had three further originals beyond the snapshot. Final safe-boundary inventory/reconciliation, production IAM review/apply, actual production and comparison publication and authorized private recovery qualification remain pending. No existing schedules, budgets, IAM or production route changed.
