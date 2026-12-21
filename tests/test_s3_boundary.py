@@ -62,7 +62,7 @@ class BoundaryTests(unittest.TestCase):
             self.put(self.index, self.packet_index)
 
     def check(self):
-        trees = {b.BASE:self.old, b.RECONCILED:self.trusted, "a"*40:self.source, "b"*40:self.head}
+        trees = {b.COMPLETED:self.trusted, b.BASE:self.old, b.RECONCILED:self.trusted, "a"*40:self.source, "b"*40:self.head}
         def git(*args):
             if args[0] == "merge-base":
                 return b""
@@ -80,6 +80,17 @@ class BoundaryTests(unittest.TestCase):
         self.assertNotIn("images", result)
         del self.head[self.members[1]["receipt"]["path"]]
         self.assertEqual(self.check()["unresolved"], [self.ids[1]])
+
+    def test_completed_pins(self):
+        review = b.PACKET+"/review.json"
+        roster = b.PACKET+"/roster.json"
+        previous = {review: "early", roster: "early", b.CATALOG: "original"}
+        final = {review: "late", roster: "late", b.CATALOG: "changed"}
+        pins = b.packet_snapshot(previous, final, final)
+        self.assertEqual(pins, {review: "late", roster: "late", b.CATALOG: "original"})
+        for path in (review, roster):
+            with self.assertRaisesRegex(ValueError, "Completed packet"):
+                b.packet_snapshot(previous, final, dict(final, **{path:"other"}))
 
     def test_complete(self):
         self.packet()

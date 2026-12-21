@@ -15,6 +15,7 @@ import sys
 
 BASE = "a94674349e2c637067586ab6f42165094659a415"
 RECONCILED = "ce37c6118cd495cb5cfc6e70841a7466ffdadb1b"
+COMPLETED = "88b2a4b2c078ff0ee5d79a76498c88d91a9ae7e1"
 SCOPE = "20261220-numbers-sihon-agag"
 PACKET = f"production/portraits/{SCOPE}"
 KEYS = f"production/portraits/keys/{SCOPE}"
@@ -59,7 +60,7 @@ def baseline(head, trusted, read):
     require(len(shards) == 15 and shards == {p for p in head if p.startswith(MANIFEST)},
             "Unexpected migration shard set")
     for path in shards | {CATALOG, REGISTRY, AUTH+".json", AUTH+"-inputs.json", PACKET+"/review.json"}:
-        require(head.get(path) == trusted[path], "Reconciled metadata changed")
+        require(head.get(path) == trusted[path], "Reconciled metadata changed: "+path)
     catalog = json.loads(read(CATALOG))
     entries = catalog["assets"]
     paths, keys, hashes, total = set(), set(), set(), 0
@@ -122,10 +123,24 @@ def check_changes(old, head, trusted, paths, allowed, read):
             data.decode("utf-8")
 
 
+def packet_snapshot(trusted, completed, head):
+    # The last two painter assignments renewed the roster and its review together.
+    pins = trusted.copy()
+    for path, entry in completed.items():
+        if path.startswith((PACKET+"/", KEYS+"/")):
+            require(head.get(path) == entry, "Completed packet changed: "+path)
+            pins[path] = entry
+    return pins
+
+
 def inspect(commit):
     git("merge-base", "--is-ancestor", BASE, RECONCILED)
     git("merge-base", "--is-ancestor", RECONCILED, commit)
     old, trusted, head = tree(BASE), tree(RECONCILED), tree(commit)
+
+    git("merge-base", "--is-ancestor", RECONCILED, COMPLETED)
+    git("merge-base", "--is-ancestor", COMPLETED, commit)
+    trusted = packet_snapshot(trusted, tree(COMPLETED), head)
 
     def read(path):
         require(head[path][0] in ("100644", "100755"), "Nonregular file")
