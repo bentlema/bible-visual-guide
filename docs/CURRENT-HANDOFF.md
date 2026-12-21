@@ -1,10 +1,22 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-21T19:07:12.952Z · Historical restore and staging checks
+
+The owner reached text export on macOS with the corrected immutable PCE encoding and checksum. A second failure came from scripts/queue.py shadowing the standard library. Both stopped before S3 downloads. [PR #42](https://github.com/bentlema/bible-visual-guide/pull/42) now isolates the worker imports, exercises the pool against all manifests during offline validation and checks downloads before linking them into place. The offline plan passed at the pinned catalog and a simulation with synthetic bytes passed 1,236 objects and 1,247 paths. Owner AWS readback, restored collection verification and opening the gallery remain pending. Use --commit 4b458714bdddceaa1847b5c3b45dcd0b5a696b40 for the historical records. Both main checks on that commit passed.
+
+Guide [#43](https://github.com/bentlema/bible-visual-guide/pull/43) merged at d886f380 after the candidate staging check and PR checks passed. Private publisher #3 merged at 120272e9 and passed both main checks. These are staging safeguards. Required branch checks and permanent activation remain outstanding. Only the Coordinator was enabled on inspection. Its last recorded run began at 19:01 UTC. The single native test still requires worker access and independent review. Reconcile both repos before charging. Keep normal batches paused and history intact. Await actual replacement evidence before removing media.
+
 ## 2026-12-21 · One Numbers S3 qualification held before charge
 
 Mark released one initial native render across all occurrences, limited to the first eligible identity in the next ordered Numbers eight. Regular production remains paused. [PR #41](https://github.com/bentlema/bible-visual-guide/pull/41) merged at `4b458714`. Its delta from the final Git packet contains migration metadata and documentation only. The final manifest contains 18 distinct version IDs and 62,546,079 bytes. Private publisher main was `f0f048ae`; its branch tips predate the final migration. The preceding Coordinator occurrence completed before the migration.
 
 The current Codex occurrence has no ordinary native ChatGPT worker available to confirm access to the private production ticket, protected scratch and regional S3 endpoint. The Ruth pilot used test roles and Isaac recovery ran on the owner's Mac. Neither establishes current production-worker access. No charge, render, ticket request or PUT occurred here. Resume only after reconciling both repositories and any intervening dispatches, confirming the native worker prerequisites and independently reviewing the finite roster and storage plan. Preserve the single-call ceiling and existing holds.
+
+## 2026-12-21T18:55:40.015Z · Limited S3 test release and historical replacement policy
+
+Mark explicitly released one new Numbers production test portrait only after checks pass, keeping regular batches paused. Preserve Git history. Remove current-tree binaries only after replacement checks. No blanket release or history rewrite. The enabled Coordinator's one-call override was read back with unchanged schedule. Stop if already charged, attempted or unresolved. Authorize only the next eligible person via native ChatGPT, the reviewed S3 adapter, private publisher and exact verification. Keep the other seven held. Use metadata-only preflight on both repositories. No fallback to Git artwork.
+
+PR #41 merged at 4b458714bdddceaa1847b5c3b45dcd0b5a696b40. All 16 manifests independently reconciled against the catalog. Confirm push validation before qualification. Owner-local historical rehearsal uses scripts/restore_historical_gallery.py with a reviewed full commit argument (--commit) to check the catalog offline. Adding --profile admin downloads approximately 3.1 GB into a new private folder, fetching each specified version once and hard-linking aliases. Check the restored index and run python3 -B scripts/verify_collection.py from the restored folder. Never commit the private export. Keep current-tree media until the live test, historical recovery, gallery and CI replacements, and branch enforcement pass.
 
 ## 2026-12-21T18:50:22.569Z · Final Sihon–Agag migration receipts reconciled
 
