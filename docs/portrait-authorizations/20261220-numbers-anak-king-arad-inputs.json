@@ -1,0 +1,81 @@
+{
+  "scope": "20261220-numbers-anak-king-arad",
+  "source_commit": "860ae7c921a119caa8f12cec4643c3d25c83bde5",
+  "stage": "Eight pinned v1 profiles. Every image call requires a separate charge published to main.",
+  "groups": [
+    [
+      {
+        "person_id": "anak",
+        "name": "Anak",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/anak/profile",
+        "reference": "Numbers 13:22",
+        "prompt": "Anak. Identity at Numbers 13:22. Named ancestor of Ahiman, Sheshai and Talmai; the explorers refer to his descendants in their report. Appearance, age, costume and pose are editorial choices. Facial structure: rounded chin with level brows. Hair: dark wavy hair. Eyes brown, complexion warm brown. Adult reference stage; exact age and build unspecified. Plain woven garments; colour and cut unspecified. Give him a broad, weathered face, with dark waves tucked behind one ear and a short iron-grey beard below his rounded chin. Turn him slightly left. A soft umber wrap leaves both shoulders visible. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "dathan-son-of-eliab",
+        "name": "Dathan",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/dathan-son-of-eliab/profile",
+        "reference": "Numbers 16:1",
+        "prompt": "Dathan. Identity at Numbers 16:1. Reubenite son of Eliab and brother of Abiram. Appearance, age, costume and pose are editorial choices. Facial structure: Broad cheekbones with a deep central brow crease. Hair: Short tight dark curls. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Plain brown wool mantle. Place him nearly front-facing, with a short boxed beard, tight curls and a high ridge of light on one cheekbone. The brown mantle overlaps high on the shoulder. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "abiram-son-of-eliab",
+        "name": "Abiram",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/abiram-son-of-eliab/profile",
+        "reference": "Numbers 16:1",
+        "prompt": "Abiram. Identity at Numbers 16:1. Reubenite son of Eliab and brother of Dathan. Appearance, age, costume and pose are editorial choices. Facial structure: Angular chin and close-set eyes. Hair: Dark waves with a low hairline. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Undyed striped wool wrap. Turn him three-quarters right so the angular chin and low hairline are both clear. Give him light stubble and a diagonal fold through the narrow woven stripes of his wrap. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "eliab-father-of-dathan",
+        "name": "Eliab",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/eliab-father-of-dathan/profile",
+        "reference": "Numbers 16:1",
+        "prompt": "Eliab. Identity at Numbers 16:1. Father of Dathan and Abiram in the Reubenite line. Appearance, age, costume and pose are editorial choices. Facial structure: Deep-set eyes and wide jaw. Hair: Dark hair graying at the temples. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Woven mantle over a linen tunic. Paint an older face turned to the left with a strong broad jaw and a silver-threaded beard. Pick out the greying temple with light above one deep-set eye. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "on-son-of-peleth",
+        "name": "On",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/on-son-of-peleth/profile",
+        "reference": "Numbers 16:1",
+        "prompt": "On. Identity at Numbers 16:1. Son of Peleth, associated with the opening opposition to Moses. Appearance, age, costume and pose are editorial choices. Facial structure: Long face and rounded brow. Hair: Thick wavy hair. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Dust-coloured woven tunic. Show a young adult with a long unlined face and thick waves swept back from a rounded brow. His head tilts slightly above the loose neck of a dust-coloured tunic. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "peleth-father-of-on",
+        "name": "Peleth",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/peleth-father-of-on/profile",
+        "reference": "Numbers 16:1",
+        "prompt": "Peleth. Identity at Numbers 16:1. Named as the father of On. Appearance, age, costume and pose are editorial choices. Facial structure: Compact jaw and arched brows. Hair: Loose dark curls. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Plain woven wool cloak. Use a slight three-quarter turn. Give him loose dark curls, a compact jaw, a narrow grey beard and visibly arched eyebrows. Gather the wool cloak over his left shoulder. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "king-of-edom-at-kadesh",
+        "name": "King of Edom at the request for passage",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/king-of-edom-at-kadesh/profile",
+        "reference": "Numbers 20:14",
+        "prompt": "King of Edom at the request for passage. Identity at Numbers 20:14. Unnamed king to whom Moses sends messengers. Appearance, age, costume and pose are editorial choices. Facial structure: High forehead with a tapering jaw. Hair: Short salt-and-pepper waves. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Woven mantle edged in muted ochre. Show a mature man in quiet three-quarter profile facing right. Rim light outlines the short salt-and-pepper waves above his high forehead and the ochre edging of the mantle. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      },
+      {
+        "person_id": "king-arad-the-canaanite",
+        "name": "King Arad the Canaanite",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/king-arad-the-canaanite/profile",
+        "reference": "Numbers 21:1",
+        "prompt": "King Arad the Canaanite. Identity at Numbers 21:1. The southern Canaanite ruler fights Israel and takes prisoners. Appearance, age, costume and pose are editorial choices. Facial structure: Straight brow over narrow-set eyes. Hair: Heavy dark waves. Eyes brown, complexion warm brown. Adult reference stage; the passage supplies no age or build. Russet wool mantle with a woven border. Face him forward with a level gaze under a straight brow, a narrow bridge to the nose and a smooth dark beard. Keep the heavy waves visible above the russet woven border. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action."
+      }
+    ]
+  ]
+}

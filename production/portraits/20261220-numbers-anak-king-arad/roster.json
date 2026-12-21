@@ -1,0 +1,39 @@
+{
+  "scope": "20261220-numbers-anak-king-arad",
+  "source_checkpoint": "860ae7c921a119caa8f12cec4643c3d25c83bde5",
+  "workers": [
+    {
+      "execution": "/root/sheshai",
+      "session": "3c8a5cc1-7c22-4cd2-82a4-d38ebf5a0977",
+      "staging_path_sha256": "4496ff4e871355662ff75b1b4092a79a591e2e6200c74adb6a18cbc637709fbc",
+      "claimant_sha256": "d38d8541680e51fb23ef8ecfbbb4d070d414bc52fabd4d79ca34eb157ca0737e",
+      "ids": [
+        "anak",
+        "eliab-father-of-dathan",
+        "king-of-edom-at-kadesh"
+      ]
+    },
+    {
+      "execution": "/root/talmai",
+      "session": "55e09ecb-71f1-4e40-bcf8-32cb2f0e9586",
+      "staging_path_sha256": "9888842c7307bb7ab41a568c6174043d48ce38c839b83e0b3ac5e3dd1ea0fedf",
+      "claimant_sha256": "3763a3de097c75b38d2d7831c5c20da431d5774c126293efe6d72e55141288e5",
+      "ids": [
+        "dathan-son-of-eliab",
+        "on-son-of-peleth",
+        "king-arad-the-canaanite"
+      ]
+    },
+    {
+      "execution": "/root/third",
+      "session": "d78c8a79-e1a7-4c96-a87a-b70beba5cced",
+      "staging_path_sha256": "7635912ece537c63cf9a057a656893ca49176cf6e26d641b25443d56f2d3cd02",
+      "claimant_sha256": "a9e66364fff87976202b3fd734359152f028ab41dabf18f67d4268d47d930202",
+      "ids": [
+        "abiram-son-of-eliab",
+        "peleth-father-of-on"
+      ]
+    }
+  ],
+  "expires_at": "2026-12-21T01:12:48Z"
+}

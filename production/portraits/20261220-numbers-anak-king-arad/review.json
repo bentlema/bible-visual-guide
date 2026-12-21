@@ -1,0 +1,12 @@
+{
+  "scope": "20261220-numbers-anak-king-arad",
+  "decision": "approved",
+  "reviewer": "/root/roster",
+  "authorization_blob": "597fa57c859ca9d71a2d4b7c0e296ade33a76e74",
+  "inputs_blob": "1d29f0f73ab442e16d849a64949694e2fcb1e6b1",
+  "adapter_sha256": "8b788ddd2a9914bbfc2826ee4ea632d6dc8ce593ac4a179d38cf2628b7bdbfb8",
+  "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+  "roster_sha256": "ea5dcb5256e07972a9b178190c33a3ee3485736853b403e5c9140038c3e9963e",
+  "source_checkpoint": "860ae7c921a119caa8f12cec4643c3d25c83bde5",
+  "scope_of_review": "Verified the predecessor’s eight originals, receipts, charges and complete review keys against the source commit, the live next-eight order, ledger, owner holds and all pinned profile versions and references. Each painter directly confirmed the fresh execution, session, staging-path and claimant fingerprints and assigned identities in order."
+}
