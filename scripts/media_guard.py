@@ -131,10 +131,11 @@ def audit(before, after, require_marker=False):
     active_after = has_marker(after)
     if active_before and not active_after:
         raise ValueError("Permanent media boundary marker removed")
-    if not active_before and not active_after and require_marker:
+    if not active_before and not active_after:
         if git("rev-list", "--full-history", f"{before}..{after}", "--", MARKER):
             raise ValueError("Transient marker change")
-        return []
+        if require_marker:
+            return []
     if active_before and git("log", "--full-history", "-m", "--format=%H", "--no-renames",
                              "--diff-filter=D", f"{before}..{after}", "--", MARKER):
         raise ValueError("Permanent media boundary marker removed in history")
