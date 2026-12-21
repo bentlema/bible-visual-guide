@@ -1,0 +1,13 @@
+{
+  "person_id": "agag-in-balaams-parable",
+  "name": "Agag",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/agag-in-balaams-parable/profile",
+  "reference": "Numbers 24:7",
+  "prompt": "Agag. Identity at Numbers 24:7. Named as a royal comparison in Balaam’s parable; the verse gives no personal history. Appearance, age, costume and pose are editorial choices. Facial structure: Angular jaw and high cheeks. Hair: Tight dark waves. Eyes brown, complexion warm brown. Adult reference stage; age and stature unspecified. Plain woven tunic and mantle; cut and colors are editorial choices. Keep the angular jaw cleanly outlined and the high cheeks pronounced. Paint tight dark waves, a neat narrow beard and a dull-green woven mantle. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-sihon-agag",
+  "dispatch_id": "20261220-numbers-sihon-agag-agag-in-balaams-parable-v1",
+  "prompt_sha256": "189df9da76b448502182f789c30fcf25ebeeabc66169f3878afbccd9b03df3e6",
+  "charged_at": "2026-12-21T07:36:58.420412+00:00"
+}

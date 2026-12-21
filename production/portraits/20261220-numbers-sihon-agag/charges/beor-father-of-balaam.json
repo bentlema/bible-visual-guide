@@ -1,0 +1,13 @@
+{
+  "person_id": "beor-father-of-balaam",
+  "name": "Beor",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/beor-father-of-balaam/profile",
+  "reference": "Numbers 22:5",
+  "prompt": "Beor. Identity at Numbers 22:5. Named as father of Balaam in the summons and the parables. Named father of Balaam. Appearance, age, costume and pose are editorial choices. Facial structure: Deep cheek folds and broad chin. Hair: Wavy hair, receding hairline. Eyes brown, complexion warm brown. Adult reference stage; age and stature unspecified. Plain woven tunic and mantle; cut and colors are editorial choices. Use side light to define the deep cheek folds and his broad chin. Pull the greying waves back from the receding hairline. Give him a thick brown cloak. Paint one unlettered vertical head-and-shoulders likeness in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, luminous daylight, quiet background wash, anatomically plausible eyes and visible shoulders. No other people, lettering, halo, insignia, border or narrative action.",
+  "scope": "20261220-numbers-sihon-agag",
+  "dispatch_id": "20261220-numbers-sihon-agag-beor-father-of-balaam-v1",
+  "prompt_sha256": "2469afaf7eee353b7399baf3c43aaefc570c9e34cc975f3d689a57eea3456bc7",
+  "charged_at": "2026-12-21T07:36:58.273636+00:00"
+}
