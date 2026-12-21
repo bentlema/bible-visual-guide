@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "9d0cd82a-105b-4f07-9415-8adf96ffc501",
+    "nonce": "77c696184fa10de4db6df14ed214adf8184a5fe736bc965078af32725d88df35",
+    "sha256": "42e940d6f3e8d89d2ee6e8a577f4d77f8318629fe6b5bb0bd5b3b6d708d15485",
+    "size": 3462468,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261221-numbers-sheth-helek",
+      "person_id": "zimri-son-of-salu",
+      "stage_id": "adult",
+      "creative_version": 1
+    },
+    "source_commit": "77ffa22e80d99326684e7756d7187cccffe2e728",
+    "source_sha256": "01eaa2373a4d648f8a6f281b13edb7d29064fa7767e24fca8f01a244ca01dd4c"
+  },
+  "version_id": "kVfEK4xgjtZfH8nLjSKcZUxBZGY7EzZZ",
+  "issuer_commit": "889416b6ac44cfaf67b7063314e71ffd0fdcfe33",
+  "issuer_run": 50921120031,
+  "ticket_sha256": "39feb667686f47a1bd8d25e56b80272e81dcb1d977e9b61e67425083ccd423e9",
+  "s3_request_id": "R08S2M0JGGR8HCHH"
+}
