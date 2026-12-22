@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "28255a23-b790-4375-bea6-71b9f7365e0d",
+    "nonce": "12c223968f73ea057c9be5190c77303bb2eeebc61becda93325e7e7621d5ce01",
+    "sha256": "c491e8f778017c59403353a2ba45922bf7d97825c8130ce3df25f57df4facb3d",
+    "size": 3253001,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261222-numbers-asriel-tahan",
+      "asset_id": "becher-son-of-ephraim-key",
+      "creative_version": 1
+    },
+    "source_commit": "e6a04bbbefdb0f242e8988552e36d0a827ee7574",
+    "source_sha256": "ae8320f57559c80b6e3eb7eb6839d44a057577b05a8e6a7ba87465b92ad38cf9"
+  },
+  "version_id": "C7bKTUVm_xclsMu.XJ.HY4IwcV.cnkNC",
+  "issuer_commit": "fb547a4707163c497da379b5782e21f832c6998a",
+  "issuer_run": 51197542118,
+  "ticket_sha256": "575c39dd73c56d07fefa7a09b37a5a8641abb14a4bb41297103219b4671041c4",
+  "s3_request_id": "ZX87V0JMRNKEJSGK"
+}
