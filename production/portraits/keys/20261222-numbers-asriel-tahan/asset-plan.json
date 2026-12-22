@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "packet_id": "20261222-numbers-asriel-tahan",
+  "source_commit": "dc15bd34f1297812528e192550f755516b521e5a",
+  "members": [
+    {
+      "person_id": "asriel",
+      "name": "Asriel",
+      "reference": "Numbers 26:31",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/asriel/mature-adult/v001/original.png",
+        "version_id": "3XqG5PkOTiRYJBDQTXcGC_sdV_bPlMfm",
+        "bytes": 3424269,
+        "sha256": "7edef2fa508046e30186ca7fd2de34a0814d4bfadfabcb9438b8ed9f38387ef5",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/receipts/asriel.json",
+        "sha256": "0b84caad60394da65ab2772f785dda6e64c5de9d47f605eeefda965dd84620b7"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/charges/asriel.json",
+        "sha256": "1b32d769364015a548652194370faac7bc36addd1e51285e303ab0ac1b07e76e"
+      }
+    },
+    {
+      "person_id": "shechem-son-of-gilead",
+      "name": "Shechem",
+      "reference": "Numbers 26:31",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/shechem-son-of-gilead/mature-adult/v001/original.png",
+        "version_id": "YmOoU2uFg1SFdJ6dJ24Ua8OJH8Ca3LNx",
+        "bytes": 3535030,
+        "sha256": "86ca553d58bbadcbceb5fab42608a90bbe2887faa0d2a2efa6b512ba47e84ba1",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/receipts/shechem-son-of-gilead.json",
+        "sha256": "863f6957511cec009bc4074af34735b986b842faeaf118d3ae3dde547127d5b4"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/charges/shechem-son-of-gilead.json",
+        "sha256": "b72781461c96375a7a668a6ee6087f319b99eda1a69f0d6bec02a6a3df0e88bd"
+      }
+    },
+    {
+      "person_id": "shemida",
+      "name": "Shemida",
+      "reference": "Numbers 26:32",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/shemida/mature-adult/v001/original.png",
+        "version_id": "ClkhFkpbmeLWZSQBUfeB3hsEwoUWYAdd",
+        "bytes": 3470711,
+        "sha256": "c1f080fa237edf5da98587730cce2f82601304db7bfca89a29c019df0ae4bda5",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/receipts/shemida.json",
+        "sha256": "61c1abaf8bb4af61849158169477a191f2752c1792b864f5c32a36a43d0f3f5d"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/charges/shemida.json",
+        "sha256": "a9215483789e1bdaf04e828a83a0177e20e5b63a0354ca0461423754ddbe31c0"
+      }
+    },
+    {
+      "person_id": "hepher-son-of-gilead",
+      "name": "Hepher",
+      "reference": "Numbers 26:32",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/hepher-son-of-gilead/mature-adult/v001/original.png",
+        "version_id": "LpENcc0C4AeBnIiBb8_7A4ng0upqnd6L",
+        "bytes": 3826193,
+        "sha256": "b764c028439c45ec9204e491bed4425847eb37924717673174f23b375dd35c87",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/receipts/hepher-son-of-gilead.json",
+        "sha256": "e69a71031fac49c1dc96337300a970c962ae43f1e76143e8e9a439671081a721"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/charges/hepher-son-of-gilead.json",
+        "sha256": "1e412ce2c05b191a42be208e04b99ba21b3607023c16ee6d7f60dbdc73c68357"
+      }
+    },
+    {
+      "person_id": "zelophehad",
+      "name": "Zelophehad",
+      "reference": "Numbers 26:33",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/zelophehad/mature-adult/v001/original.png",
+        "version_id": "3DOzOyzNxROAPlOWVDCO0wdytWHc.8RW",
+        "bytes": 3627935,
+        "sha256": "d9debaa90e37bdceb6eeaf426ad04a1b3f1ed407777a4606746505e3d50e9623",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/receipts/zelophehad.json",
+        "sha256": "703023d0b3e56e897b3ad2c52ca9bffddd235419d7b41f000743b68d40edda67"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/charges/zelophehad.json",
+        "sha256": "7815310e6100aaeab8f202fda08a8ddb37b7681081f164d52443315e4add96bc"
+      }
+    },
+    {
+      "person_id": "shuthelah",
+      "name": "Shuthelah",
+      "reference": "Numbers 26:35",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/shuthelah/mature-adult/v001/original.png",
+        "version_id": "_myTPRM26qIvzNcjbBlpZ1WkZgWJXqGy",
+        "bytes": 3460821,
+        "sha256": "a78c4df5b078fa525a1f95cdb020147979844980350c59909846349d4d8e651a",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/receipts/shuthelah.json",
+        "sha256": "96d2903882a3ce39b5ff8aa25d345962a3b8d46a0c7f4dd58053e2c3e11ade3a"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/charges/shuthelah.json",
+        "sha256": "933f909d2032af8b9c3e1e63e3228267a2d5f3adea2a720b460930b5f423f0b6"
+      }
+    },
+    {
+      "person_id": "becher-son-of-ephraim",
+      "name": "Becher",
+      "reference": "Numbers 26:35",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/becher-son-of-ephraim/mature-adult/v001/original.png",
+        "version_id": "t9S.eIX_eh4it4BGIMrtbm2hoKpdNwK1",
+        "bytes": 3612807,
+        "sha256": "e0b3d81af72e778bc4c468df12a26ca8ce4234073470d067f0b445aa54562bda",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/receipts/becher-son-of-ephraim.json",
+        "sha256": "75f0a245ccac4a72a2c77f0362c87a8f72b7350069ee190da598c8ee93b85c23"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/charges/becher-son-of-ephraim.json",
+        "sha256": "a480f270a366c49a97e06ae31668d5582576e65cf1be399db58ad44994317c9f"
+      }
+    },
+    {
+      "person_id": "tahan",
+      "name": "Tahan",
+      "reference": "Numbers 26:35",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/tahan/mature-adult/v001/original.png",
+        "version_id": "BHojwRnWD9amdjX4gptYTVlVfIAxX.I6",
+        "bytes": 3717318,
+        "sha256": "3c3e473de7f78f384c407950324318d0eccfbae9bb9f9bd25593ff18e7ad6709",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/receipts/tahan.json",
+        "sha256": "e2a9e7b526c7a8bf78b5e50dcd16588d15a8341292a669e67d6885bad4858a54"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-asriel-tahan/charges/tahan.json",
+        "sha256": "da05da7b14e359b070ae9dca0a0f9a106ea5b9ea7e601df54a579c200d618af1"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-asriel-tahan/asriel-key/v001/original.png",
+      "size": 3134256,
+      "sha256": "ad6f251696e4afc879d8618c9ae29f97268db2a6c10487e0994e994ba408d869",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-asriel-tahan/shechem-son-of-gilead-key/v001/original.png",
+      "size": 3159522,
+      "sha256": "90255783a56626bc942d969be3d8e9da42cf9010b82a40e10fc2ac63b75ba30f",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-asriel-tahan/shemida-key/v001/original.png",
+      "size": 3117598,
+      "sha256": "683b2e8f0265fe95beb707a011db96be11c70e488f1a390534d30dd333e8f6f3",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-asriel-tahan/hepher-son-of-gilead-key/v001/original.png",
+      "size": 3423003,
+      "sha256": "546004ef1b817113d39e004ec4d9e848bdc957c7adc96711e25efe37b944a893",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-asriel-tahan/zelophehad-key/v001/original.png",
+      "size": 3232074,
+      "sha256": "04a8c63d449df7dbd46deb853b35d6394157d060b920b1b7bffe62de1c685c45",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-asriel-tahan/shuthelah-key/v001/original.png",
+      "size": 3166436,
+      "sha256": "4fb67599e81210c2c59f4570f8f2499c54d2b7aaefe1cc1d5e227e8a2f4710de",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-asriel-tahan/becher-son-of-ephraim-key/v001/original.png",
+      "size": 3253001,
+      "sha256": "c491e8f778017c59403353a2ba45922bf7d97825c8130ce3df25f57df4facb3d",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-asriel-tahan/tahan-key/v001/original.png",
+      "size": 3367675,
+      "sha256": "c5f94cb9dde88a08012b2a3c3ab6fbc0bb7b5e116bc6b3637ab22867b1019321",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-asriel-tahan/comparison/v001/original.jpg",
+      "size": 8318135,
+      "sha256": "33231d0faf4016bdf359150239974fc1cb3c66e0d751252119383dc61f27ce4a",
+      "content_type": "image/jpeg"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-asriel-tahan/preview/v001/original.png",
+      "size": 1666779,
+      "sha256": "ef2eb7690147350ea7364392d5f92492c2144120484b17498f9a37ff73b2b84f",
+      "content_type": "image/png"
+    }
+  ]
+}
