@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T21:41:13.479Z · Terraform consolidation
+
+[Terraform PR #12](https://github.com/bentlema/terraform/pull/12) merged at dfc53ad with the same tree as the audited 2df0427. Mark verified all seven plans against guide 881ea3c with no changes and no apply. All eight superseded PRs closed. See [AWS inventory](architecture/infrastructure.md). No new owner decision or schedule change. The last 000003 checkpoint below still requires authenticated private publisher history before sheet preparation. Reconcile live heads and outstanding work first.
+
 ## December 22, 2026 · Asriel–Tahan sheet preparation blocked
 
 000003 started at 20:55:08 UTC. Guide 0e2b930e889883c3188cb798a7892ecd7e3b4c8d and private publisher a9482215d9a48e832eb36e0055932e8262f7e1bb had successful main checks and byte-identical release manifests. The eight receipt issuer and verifier run IDs matched successful jobs at their recorded commits. The guide has no sheet plan or packet receipt.
