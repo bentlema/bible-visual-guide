@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "zur-father-of-cozbi",
+  "profile_version": 1,
+  "dispatch_id": "20261221-numbers-sheth-helek-zur-father-of-cozbi-v1",
+  "charge_sha256": "657019fd5058856182cce827fc2b8f88ec5afeb9a9073e4be9d4ec719d2c88a1",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/0fa957a43ae9afbaae323a3069a203af024affbf",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/zur-father-of-cozbi/adult/v001/original.png",
+    "version_id": "9069PppPTE2_Jn.vu6wwPPf9k2u0COJU",
+    "bytes": 3441354,
+    "sha256": "99088ae725173b7c6630a845355da4bcbf7ebd51e5e3609e91f86782bef1b33f",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/zur-father-of-cozbi/adult/v001/original.png",
+    "version_id": "9069PppPTE2_Jn.vu6wwPPf9k2u0COJU",
+    "bytes": 3441354,
+    "sha256": "99088ae725173b7c6630a845355da4bcbf7ebd51e5e3609e91f86782bef1b33f",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "ce000aa1-c52c-4294-900c-9ed67b0ab601",
+    "source_commit": "0fa957a43ae9afbaae323a3069a203af024affbf",
+    "source_sha256": "657019fd5058856182cce827fc2b8f88ec5afeb9a9073e4be9d4ec719d2c88a1",
+    "issuer_commit": "bc0a9dd956dad962b9246cec7d8eed287c92b8cc",
+    "issuer_run": 50946967256,
+    "ticket_sha256": "4191fb7d97eac8d605195192a290303bbb875149b435f9e678798d6322c2f229",
+    "verification_run": 50947228831,
+    "verification_commit": "77d0200f4b974c8a889eafa93be573b45bcb003d",
+    "verification_request_sha256": "5ba8bdf14854d27c689d1064c85aca44e6d41fe664e67a5d468b66e7c55c2da8"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-22T01:44:58.905544+00:00"
+}
