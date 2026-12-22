@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "fca391c7-1278-452b-bed2-7b6484315efb",
+    "nonce": "9248fadae7aadd17a4d1ea5345f108c1c95dfe1a9e08eceabf9b45bff5f106f0",
+    "sha256": "d9debaa90e37bdceb6eeaf426ad04a1b3f1ed407777a4606746505e3d50e9623",
+    "size": 3627935,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261222-numbers-asriel-tahan",
+      "person_id": "zelophehad",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "979995a63a09177c979ce5003bd92fd107280778",
+    "source_sha256": "7815310e6100aaeab8f202fda08a8ddb37b7681081f164d52443315e4add96bc"
+  },
+  "version_id": "3DOzOyzNxROAPlOWVDCO0wdytWHc.8RW",
+  "issuer_commit": "c46903dd6d0a3cc2e658efd4407a5b9575ec3b55",
+  "issuer_run": 51101500519,
+  "ticket_sha256": "fce0b2915e3dfcdc17980a6d2a907fde1de9c6d2ea59a84c8072abc49cac9a79",
+  "s3_request_id": "Q4T5C6SXC6TNG483"
+}
