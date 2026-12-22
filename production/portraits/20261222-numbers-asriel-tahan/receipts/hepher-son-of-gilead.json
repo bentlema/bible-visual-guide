@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "hepher-son-of-gilead",
+  "profile_version": 1,
+  "dispatch_id": "20261222-numbers-asriel-tahan-hepher-son-of-gilead-v1",
+  "charge_sha256": "1e412ce2c05b191a42be208e04b99ba21b3607023c16ee6d7f60dbdc73c68357",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7cbee4ade9c711cf4c68398638ece2ac95b4e5cd",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/hepher-son-of-gilead/mature-adult/v001/original.png",
+    "version_id": "LpENcc0C4AeBnIiBb8_7A4ng0upqnd6L",
+    "bytes": 3826193,
+    "sha256": "b764c028439c45ec9204e491bed4425847eb37924717673174f23b375dd35c87",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/hepher-son-of-gilead/mature-adult/v001/original.png",
+    "version_id": "LpENcc0C4AeBnIiBb8_7A4ng0upqnd6L",
+    "bytes": 3826193,
+    "sha256": "b764c028439c45ec9204e491bed4425847eb37924717673174f23b375dd35c87",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "d87276f0-e150-4535-ab64-30bf661795b3",
+    "source_commit": "7cbee4ade9c711cf4c68398638ece2ac95b4e5cd",
+    "source_sha256": "1e412ce2c05b191a42be208e04b99ba21b3607023c16ee6d7f60dbdc73c68357",
+    "issuer_commit": "7612cc27478c28f38808231498f2e8853fdafc1d",
+    "issuer_run": 51097307454,
+    "ticket_sha256": "8b685b6bb665ca354dafbc4f5910db3ababddff92281652856a3ab4078c68407",
+    "verification_run": 51097710890,
+    "verification_commit": "bc118739076efa837dd63828d5576de6d66550f7",
+    "verification_request_sha256": "82c855ce6cb2458c7364ba111a552519b2d53abeb5fcab98dbc5dfe28da95835"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-22T15:36:57.807257+00:00"
+}
