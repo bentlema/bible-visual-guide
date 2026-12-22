@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "d87276f0-e150-4535-ab64-30bf661795b3",
+    "nonce": "d4522b3472a092dc88b1546d7eb7c96c5d9aaa940464cd4fa79e4d205ebfd0c0",
+    "sha256": "b764c028439c45ec9204e491bed4425847eb37924717673174f23b375dd35c87",
+    "size": 3826193,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261222-numbers-asriel-tahan",
+      "person_id": "hepher-son-of-gilead",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "7cbee4ade9c711cf4c68398638ece2ac95b4e5cd",
+    "source_sha256": "1e412ce2c05b191a42be208e04b99ba21b3607023c16ee6d7f60dbdc73c68357"
+  },
+  "version_id": "LpENcc0C4AeBnIiBb8_7A4ng0upqnd6L",
+  "issuer_commit": "7612cc27478c28f38808231498f2e8853fdafc1d",
+  "issuer_run": 51097307454,
+  "ticket_sha256": "8b685b6bb665ca354dafbc4f5910db3ababddff92281652856a3ab4078c68407",
+  "s3_request_id": "H8AH6SHBQA1D15RN"
+}
