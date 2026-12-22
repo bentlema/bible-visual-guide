@@ -1,5 +1,17 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T02:44:22.280Z · Retry transient S3 connectivity failures
+
+The 19:18 Mountain occurrence stopped on a connection timeout with no charge or upload.
+Mark approved three retries with increasing backoff. The existing Coordinator now retries
+only the unsigned HTTPS HEAD to the regional bucket root. After transient network errors,
+timeouts, HTTP 408, 429 or 5xx, wait 5, 10 and 20 seconds before successive retries.
+Use one initial attempt plus at most three retries, with no nested retries. Accept 200
+or 403 only with the AWS request ID and correct us-west-2 region. Stop on success.
+On permanent failure or exhaustion, report and end the run before charging. No retries
+for generation, ticket issuance or uploads. The same schedule, 24-call ceiling, pair
+order and reader hold remain in force. Jeezer and Helek are next.
+
 ## 2026-12-22T01:46:47Z · Six of eight Numbers originals verified
 
 Run started 01:28:37 UTC. Source checkpoint a81b0eb21d9b8ea1d4fefdcb4f26ff70d345ff1f; private publisher main f3f2f319404b33cd27cc1fa58e7f1e65311c6a60. Four new charges, four native calls, four conditional PUTs and four ordered receipts. The earlier Sheth and Zimri originals were carried forward. Each independent first-attempt verifier checked the exact version, PNG length and SHA-256, MIME, AES256 and denied unversioned HEAD. All six receipts passed local saved-record verification. Likeness review remains pending for the five after Sheth.
