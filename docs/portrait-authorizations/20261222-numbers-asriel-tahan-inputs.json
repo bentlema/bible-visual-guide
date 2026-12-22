@@ -1,0 +1,80 @@
+{
+  "scope": "20261222-numbers-asriel-tahan",
+  "source_commit": "665c1badf39b4fca4dd5061fd9b1d52faf857c58",
+  "groups": [
+    [
+      {
+        "person_id": "asriel",
+        "name": "Asriel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/asriel/profile",
+        "reference": "Numbers 26:31",
+        "prompt": "Asriel. Identity at Numbers 26:31. Named in the line of Gilead in the census genealogy. Appearance, age, pose and costume are editorial choices. Angular jaw with level brows. Wavy dark hair. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. Long narrow face, a straight ridged nose, close-set eyes and pointed beard. Look slightly left with a questioning expression. Oxide red mantle over flax, warm side light. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "shechem-son-of-gilead",
+        "name": "Shechem",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/shechem-son-of-gilead/profile",
+        "reference": "Numbers 26:31",
+        "prompt": "Shechem. Identity at Numbers 26:31. Named in the line of Gilead in the census genealogy. Appearance, age, pose and costume are editorial choices. Rounded chin with wide-set brows. Wavy dark hair. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. Broad soft cheeks, large deep-set eyes, short broad nose, low hairline and a compact square beard. Gentle half smile facing right. Deep indigo mantle. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "shemida",
+        "name": "Shemida",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/shemida/profile",
+        "reference": "Numbers 26:32",
+        "prompt": "Shemida. Identity at Numbers 26:32. Named in the line of Gilead in the census genealogy. Appearance, age, pose and costume are editorial choices. Angular jaw with arched brows. Thick curls. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. Lean triangular face, high arched brows, small alert eyes, narrow curved nose and a forked dark beard. Turn right into the light. Olive green mantle. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "hepher-son-of-gilead",
+        "name": "Hepher",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/hepher-son-of-gilead/profile",
+        "reference": "Numbers 26:32",
+        "prompt": "Hepher. Identity at Numbers 26:32. Named in the line of Gilead in the census genealogy. Appearance, age, pose and costume are editorial choices. Broad forehead with wide-set brows. Wavy dark hair. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. Tall receding hairline, long lower face, wide temples, heavy eyelids and broad silver-streaked beard. Calm direct gaze. Ochre mantle with muted blue edge. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "zelophehad",
+        "name": "Zelophehad",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/zelophehad/profile",
+        "reference": "Numbers 26:33",
+        "prompt": "Zelophehad. Identity at Numbers 26:33. Named in the line of Hepher in the census genealogy. Named in the account of the inheritance of Zelophehad’s daughters. Appearance, age, pose and costume are editorial choices. Angular jaw with high cheekbones. Close curls. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. Pronounced cheek planes, a short narrow nose, downturned eyes and closely clipped beard. Slightly bowed head, lifted gaze to the left. Madder purple mantle. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "shuthelah",
+        "name": "Shuthelah",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/shuthelah/profile",
+        "reference": "Numbers 26:35",
+        "prompt": "Shuthelah. Identity at Numbers 26:35. Named in the line of Ephraim in the census genealogy. Appearance, age, pose and costume are editorial choices. Angular jaw with wide-set brows. Close curls. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. Wide square face, exceptionally wide-set eyes, broken line of the left eyebrow, strong convex nose, close cropped hair and a thick rounded beard. Direct attentive gaze. Dark teal mantle. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "becher-son-of-ephraim",
+        "name": "Becher",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/becher-son-of-ephraim/profile",
+        "reference": "Numbers 26:35",
+        "prompt": "Becher. Identity at Numbers 26:35. Named in the line of Ephraim in the census genealogy. Appearance, age, pose and costume are editorial choices. Rounded chin with level brows. Thick curls. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. Short heart-shaped face with a rounded chin, fine level brows, prominent ears, compact nose and a thin curly beard framing a broad mouth. Look left, amused. Golden tan mantle. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "tahan",
+        "name": "Tahan",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/tahan/profile",
+        "reference": "Numbers 26:35",
+        "prompt": "Tahan. Identity at Numbers 26:35. Named in the line of Ephraim in the census genealogy. Appearance, age, pose and costume are editorial choices. Oval face with high cheekbones. Loose waves. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. Elongated oval face, wide high cheekbones, hooded eyes, high bridge and long loose beard streaked grey. Three-quarter right, quiet and thoughtful. Rust mantle with dark olive edge. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      }
+    ]
+  ]
+}

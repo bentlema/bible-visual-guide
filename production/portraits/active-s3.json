@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "purpose": "read-verified-originals",
+  "decision": "approved",
+  "packets": [
+    {
+      "scope": "20261222-numbers-asriel-tahan",
+      "release_sha256": "036e404355cd6c6a3a5b1dc317ff8e6d4603d54f79b28dae24f6e284ea3098f2",
+      "members": [
+        [
+          "asriel",
+          "mature-adult",
+          1
+        ],
+        [
+          "shechem-son-of-gilead",
+          "mature-adult",
+          1
+        ],
+        [
+          "shemida",
+          "mature-adult",
+          1
+        ],
+        [
+          "hepher-son-of-gilead",
+          "mature-adult",
+          1
+        ],
+        [
+          "zelophehad",
+          "mature-adult",
+          1
+        ],
+        [
+          "shuthelah",
+          "mature-adult",
+          1
+        ],
+        [
+          "becher-son-of-ephraim",
+          "mature-adult",
+          1
+        ],
+        [
+          "tahan",
+          "mature-adult",
+          1
+        ]
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "scope": "20261222-numbers-asriel-tahan",
+  "decision": "approved",
+  "reviewer": "Coordinator metadata review and independent receipt/registry checks",
+  "authorization_blob": "85bdf23110ee957290b90c37dc6ab466e2665eb6",
+  "inputs_blob": "2ac784d23af64469ef02aacc83a73f155c641cd0",
+  "schema": 1,
+  "adapter_sha256": "3672a6c992acecc85b5a4dad4d662bc461a0111db449ddd96607149f4f649f2c",
+  "protocol_sha256": "af5e22b63a2e23db7fd1162f1f17c116ff30514cb2dc0738bdb54e822ddf7c5f",
+  "creatives": {
+    "asriel": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "shechem-son-of-gilead": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "shemida": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "hepher-son-of-gilead": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "zelophehad": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "shuthelah": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "becher-son-of-ephraim": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "tahan": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    }
+  }
+}
