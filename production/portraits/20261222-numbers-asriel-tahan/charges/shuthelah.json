@@ -1,0 +1,19 @@
+{
+  "person_id": "shuthelah",
+  "name": "Shuthelah",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/shuthelah/profile",
+  "reference": "Numbers 26:35",
+  "prompt": "Shuthelah. Identity at Numbers 26:35. Named in the line of Ephraim in the census genealogy. Appearance, age, pose and costume are editorial choices. Angular jaw with wide-set brows. Close curls. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. Wide square face, exceptionally wide-set eyes, broken line of the left eyebrow, strong convex nose, close cropped hair and a thick rounded beard. Direct attentive gaze. Dark teal mantle. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action.",
+  "scope": "20261222-numbers-asriel-tahan",
+  "dispatch_id": "20261222-numbers-asriel-tahan-shuthelah-v1",
+  "charged_at": "2026-12-22T15:50:14.942184+00:00",
+  "prompt_sha256": "88d17a7847cf37b1a6f495ffb44437669c35aeee163960765f94c5ec8a84e4d8",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/shuthelah/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
