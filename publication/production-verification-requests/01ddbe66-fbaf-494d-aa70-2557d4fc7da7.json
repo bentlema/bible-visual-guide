@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "01ddbe66-fbaf-494d-aa70-2557d4fc7da7",
+    "nonce": "ec8d86f8f2302f9c394d61b27a27cff787dbf80eab3744f7f49909ecc0707d0f",
+    "sha256": "ef2eb7690147350ea7364392d5f92492c2144120484b17498f9a37ff73b2b84f",
+    "size": 1666779,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261222-numbers-asriel-tahan",
+      "asset_id": "preview",
+      "creative_version": 1
+    },
+    "source_commit": "e6a04bbbefdb0f242e8988552e36d0a827ee7574",
+    "source_sha256": "ae8320f57559c80b6e3eb7eb6839d44a057577b05a8e6a7ba87465b92ad38cf9"
+  },
+  "version_id": "jDm8nIEklK6mvd8UX6Kcg_XrWf6AKI8h",
+  "issuer_commit": "3f3d902c5ef71153c1630cb79e9a960a1b81bde6",
+  "issuer_run": 51198954749,
+  "ticket_sha256": "8f56ecdbed4ab77a56f893c5f8235f26eac1befa974ae628f383897e53181434",
+  "s3_request_id": "K5JDVS2Q87XWJT2C"
+}
