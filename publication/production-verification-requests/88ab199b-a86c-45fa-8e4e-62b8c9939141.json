@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "88ab199b-a86c-45fa-8e4e-62b8c9939141",
+    "nonce": "a6e420d853426c0c734c5610ebb0f30753e04519aa3ac542b447ccdade85864c",
+    "sha256": "7094fc41186d805c1ac8cda44ef810cc070b216ff9a7cf3d077aa96637a1af58",
+    "size": 3171708,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261221-numbers-sheth-helek",
+      "asset_id": "zur-father-of-cozbi-key",
+      "creative_version": 1
+    },
+    "source_commit": "c2690f5430ea90c05b4b7359c1d58e7f42460c3a",
+    "source_sha256": "119c3de65c0468a81335535c700fc1d59ecdce4ec43ea75bdde9ca700e8b3b29"
+  },
+  "version_id": "cdi.Ug08ttZjVdvzOmWaltRZvrNMbcVK",
+  "issuer_commit": "8a4824a6f59e4fe75f481fff47160ecd68647a3b",
+  "issuer_run": 50974322118,
+  "ticket_sha256": "f1727b9727b126ed797a1c81b2c43f7d7e225243907da523aba93688c355d9ee",
+  "s3_request_id": "N4CEGV6E10A27YV0"
+}
