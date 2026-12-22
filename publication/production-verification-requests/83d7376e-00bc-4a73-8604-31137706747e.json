@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "83d7376e-00bc-4a73-8604-31137706747e",
+    "nonce": "8c7d6046c32f45c238a72b0fe389dd553a9c51ce45753ca801ed9378440b3549",
+    "sha256": "86ca553d58bbadcbceb5fab42608a90bbe2887faa0d2a2efa6b512ba47e84ba1",
+    "size": 3535030,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261222-numbers-asriel-tahan",
+      "person_id": "shechem-son-of-gilead",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "4b20ff2e34afd5429beb4351008f0ae990f61937",
+    "source_sha256": "b72781461c96375a7a668a6ee6087f319b99eda1a69f0d6bec02a6a3df0e88bd"
+  },
+  "version_id": "YmOoU2uFg1SFdJ6dJ24Ua8OJH8Ca3LNx",
+  "issuer_commit": "264d031e62889a9f3e1d7beee6bdfdc0a932bddb",
+  "issuer_run": 51095036268,
+  "ticket_sha256": "c010dab34564e8f76fa79963870ba47cddcbef9c91452d8f298e3daa180411ec",
+  "s3_request_id": "3JTQCBGG0AK22YXB"
+}
