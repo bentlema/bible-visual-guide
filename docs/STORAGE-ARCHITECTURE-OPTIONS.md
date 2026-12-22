@@ -1,5 +1,7 @@
 # Future artwork storage architecture — deferred decision
 
+> **Historical scope.** Limits and commands below describe an earlier phase. For current portraits follow the [S3 series](S3-SERIES.md) and [live handoff](CURRENT-HANDOFF.md). See the [archive index](archive/README.md) for replacements.
+
 Date: 2026-12-09. Status: **deferred by owner; research only**. Continue using ordinary GitHub Git blobs for the bounded parallelization tests and the next Genesis/Exodus production trial. Initial engineering target: 100 completed original paintings/day; earlier target of 300/day remains a subsequent scaling objective, not a confirmed account entitlement or immediate generation authorization. Revisit storage before sustained larger production. Do not enable LFS, create a paid bucket, change billing, migrate or rewrite history, request credentials, or change the image-generation provider as part of this decision.
 
 ## Baseline and projected growth

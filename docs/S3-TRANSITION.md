@@ -1,5 +1,7 @@
 # S3 transition runbook
 
+> **Historical scope.** Limits and commands below describe an earlier phase. For current portraits follow the [S3 series](S3-SERIES.md) and [live handoff](CURRENT-HANDOFF.md). See the [archive index](archive/README.md) for replacements.
+
 **December 21, 2026 · Production uses versioned private S3.** Mark approved removing current-tree media after replacement checks and retaining Git history. The [historical restore](S3-HISTORICAL-RESTORE.md), [live verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/50902094012), [owner recovery and approval](../production/portraits/keys/20261221-numbers-sheth-helek/owner-decisions.json) and [guard](OFF-GIT-MEDIA-GUARD.md) establish the storage change. Use [private access](S3-ACCESS.md) and check [the handoff](CURRENT-HANDOFF.md). The single portrait allowance is spent. No regular batch, additional ticket, comparison publication or retry is released.
 
 The archived comparison check covers all eight individual keys, comparison JPEG and preview PNG for Sihon–Agag. The eight-member generator, verification and private gallery tests use offline fixtures. The single Sheth release excluded derived files. A live new eight-person packet still needs separate authorization and validation.

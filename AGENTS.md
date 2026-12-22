@@ -6,7 +6,9 @@ This repository is the durable home for the Visual Bible painting workflow. The 
 
 All artwork, including temporary originals, keys, previews and exports, stays outside Git. Use private scratch and versioned S3. Never stage media, embed it, send it to a Git blob API, or use LFS. Follow [metadata admission](docs/OFF-GIT-MEDIA-GUARD.md) and [publication](docs/PRODUCTION-PUBLICATION-PROTOCOL.md) before any write. Old Git artwork instructions are retired. Recover exact versions with [private access](docs/S3-ACCESS.md). If a transfer is uncertain, preserve bytes privately and reconcile. No fallback or automatic retry.
 
-The one Sheth test is complete. Preserve the historical receipts and the separate owner decision. Use [the handoff](docs/CURRENT-HANDOFF.md) for the active hold. Storage changes grant no new calls or production release.
+## Current portrait route · December 22, 2026
+
+Read the [engineering guide](docs/architecture/README.md), [current handoff](docs/CURRENT-HANDOFF.md) and [series procedure](docs/S3-SERIES.md). For released S3 portraits these supersede earlier serial, scene-worker and pilot instructions below. Sheth–Helek is approved and closed. Preserve independent owner review, existing holds, one Coordinator and the aggregate 24-call ceiling. Only the regional connectivity probe has the [bounded retry rule](docs/architecture/operations.md#run-budget-and-preflight).
 
 ## Working rules
 
@@ -29,13 +31,13 @@ Follow [the owner-approved character continuity gate](docs/CHARACTER-APPROVAL-GA
 
 ## Continue portraits while likeness reviews wait
 
-Mark's December 13 direction is [continuous portrait production](docs/CONTINUOUS-PORTRAIT-PRODUCTION.md). The finite Genesis/Exodus first-candidate portrait queue continues while other portraits await owner review or a separately authorized correction. Saved originals free the production path; pending likeness decisions do not impose a global pause or a review-backlog cap. Use the reviewed serialized batch path while parallel-worker qualification proceeds separately. Record each exact original and receipt before moving to the next eligible identity. Only dependent artwork waits for that character's approved version; the existing finite-100 narrative release remains held. Do not turn completion of each bounded batch into another request for Mark's permission.
+Mark's December 13 direction is [continuous portrait production](docs/CONTINUOUS-PORTRAIT-PRODUCTION.md). The finite Genesis/Exodus first-candidate portrait queue continues while other portraits await owner review or a separately authorized correction. Saved originals free the production path; pending likeness decisions do not impose a global pause or a review-backlog cap. That serialized procedure was superseded for released S3 packets by ordered pairs. Record each exact original and receipt before moving to the next eligible identity. Only dependent artwork waits for that character's approved version; the existing finite-100 narrative release remains held. Do not turn completion of each bounded batch into another request for Mark's permission.
 
 ## Implementation
 
 Use Python's standard library for queue/state management where practical. Test state transitions, duplicate prevention, publication requirements, integrity checks, and budget enforcement. Keep image generation separate from deterministic validation and gallery building.
 
-## Active parallel test
+## Historical scene parallel tests
 
 For mode `parallel_test`, follow [docs/PARALLEL-PRODUCTION.md](docs/PARALLEL-PRODUCTION.md) instead of the historical pilot's serial assignment instructions. Use the documented new CLI commands; keep shared publication serialized. The queue starts disabled; only an explicit coordinator arming after CI and verified fresh-chat task setup can enable this two-call test. Do not hand-edit worker state or create recurring production.
 

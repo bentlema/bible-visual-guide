@@ -1,0 +1,69 @@
+# Operating and recovering production
+
+[Engineering guide](README.md) · [Transaction commands](../S3-SERIES.md) · [Private publisher](https://github.com/bentlema/bible-visual-guide-publisher) · [Guide Actions](https://github.com/bentlema/bible-visual-guide/actions)
+
+## First shift
+
+Use Git with partial-clone support, Python 3 with venv and the pinned [portrait dependencies](../../requirements-portraits.txt). Start in a private working directory. The following inspection makes no production writes. Full ancestry is required for history checks. Blob filtering avoids downloading old artwork up front. A historical checkout can still fetch large files.
+
+```bash
+set -e
+umask 077
+if [ -n "${SSL_CERT_FILE:-}" ]; then export GIT_SSL_CAINFO="$SSL_CERT_FILE"; fi
+git clone --no-tags --single-branch --branch main --filter=blob:none https://github.com/bentlema/bible-visual-guide.git guide
+python3 -m venv visual-env
+. visual-env/bin/activate
+cd guide
+python3 -m pip install --only-binary=:all: -r requirements-portraits.txt
+git rev-parse HEAD
+git status --short
+python3 -B -m unittest discover -s tests -p 'test_production_series.py'
+python3 -B -m unittest discover -s tests -p 'test_media_guard.py'
+python3 -B - <<'PY'
+import json, pathlib, subprocess, sys
+manifest = json.loads(pathlib.Path("production/portraits/active-s3.json").read_bytes())
+for packet in manifest["packets"]:
+    subprocess.run([sys.executable, "-B", "scripts/series_producer.py",
+                    packet["scope"], "status"], check=True)
+PY
+```
+
+In another private directory obtain a full-history checkout of [publisher main](https://github.com/bentlema/bible-visual-guide-publisher/tree/main) using authorized GitHub access. From guide root run `cmp production/portraits/active-s3.json "$PUBLISHER/releases/batch-reader.json"` with PUBLISHER set to that checkout's absolute path. Success is silent. Refresh each clean checkout with `git fetch origin main` and `git merge --ff-only origin/main` on local main. Stop on local edits or divergence. Record both SHAs, the [handoff](../CURRENT-HANDOFF.md), open staging branches and outstanding requests. Check live Actions on those SHAs. Status alone cannot establish that a remote workflow succeeded.
+
+### Trace a known save
+
+Open the [Asriel receipt](../../production/portraits/20261222-numbers-asriel-tahan/receipts/asriel.json). Compare the [charge commit](https://github.com/bentlema/bible-visual-guide/commit/4b20ff2e34afd5429beb4351008f0ae990f61937) with `verification.source_commit`. Hash the committed charge bytes and compare both source digests. Match the private [issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51094514155) and public [verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/51094883774) to their recorded commits, request ID and first attempts. Verify version, key, hash and size agree between original and verification. This sample was 3,424,269 bytes. Use historical evidence for inspection only.
+
+## Coordinator configuration
+
+The December 22 baseline is one enabled task, **000003 – Visual Bible – Coordinator**, hourly at minute 18 (UTC start anchor 2026-12-13 23:18:26), a fresh chat on Astra Low. Check actual task settings, run history and remaining allowance with the owner. A schedule is no guarantee of execution. Never start a second writer to compensate for a missed run.
+
+If the task is lost, reconcile pending work and confirm there is no other enabled or in-flight writer before owner-controlled restoration. Use this instruction text with the linked runbooks. Refresh time-limited transport evidence separately. A mode label alone cannot establish native access.
+
+> Operate as the sole 000003 Coordinator. Read live bentlema/bible-visual-guide main AGENTS.md, docs/CURRENT-HANDOFF.md, docs/architecture/operations.md, docs/S3-SERIES.md, docs/OFF-GIT-MEDIA-GUARD.md, docs/PRODUCTION-PUBLICATION-PROTOCOL.md and docs/S3-BATCH-READER.md. Read bentlema/bible-visual-guide-publisher main README, architecture, native-image procedure and publication protocol. Reconcile both heads, runs and holds. Work only under matching reviewed releases. Use native ChatGPT generation and private scratch. No paid API, extra compute, AWS changes, new tasks or media in GitHub. Follow the preflight, timing, staging, verification and recovery rules here. Respect the aggregate 24-call ceiling and all lower limits. Stop on uncertainty, preserve originals, report progress and update the handoff. Never infer likeness approval.
+
+### Run budget and preflight
+
+1. Record UTC start. Plan for 25 minutes subject to platform limits. Allow 12 minutes for the first pair, then use measured times. Wait up to five minutes for pending CI. Reuse the filtered clone. Check both releases, policy pins, prior saves, actual jobs, permission to publish and remaining daily/provider allowance. Count every worker together. The maximum is three sheets of eight per run.
+2. Reconcile charges before doing new work. If eight saves exist, skip generation probes and go directly to sheet reconciliation. Otherwise verify [native capture](https://github.com/bentlema/bible-visual-guide-publisher/blob/main/docs/NATIVE-IMAGE-PILOT.md) and authenticated private artifact retrieval with harmless bytes. Confirm access to the raw native result. Test lossless transfer into exclusive mode 0600 files outside Git and compare length and SHA-256. Never spend a render or ticket as a probe.
+3. Perform unsigned HTTPS HEAD against the [regional bucket root](infrastructure.md). Require 200 or 403 with AWS request ID and region us-west-2. A 403 here demonstrates connectivity only. Only this probe retries transient transport failures, timeouts, 408, 429 or 5xx after 5, 10 and 20 seconds. Four attempts total. Stop immediately on permanent failure. Keep TLS verification enabled.
+4. Use [pair admission](../S3-SERIES.md#release-and-admission) at offsets 0, 2, 4 and 6. Publish the isolated two-charge commit and confirm on main before either call. Parallelize the two native calls where supported. Capture each PNG immediately. Overlap safe preparation, serialize issuance in roster order and wait for the preceding signer before advancing publisher main. Confirm both saves before admitting another pair.
+5. Finish in-flight saves first. Reserve an uninterrupted window for [private reads](../S3-BATCH-READER.md) and [sheet publication](../S3-SERIES.md#sheet). Preserve verified bytes if interrupted. At material run end record one handoff with UTC, both SHAs, scope, attempts, verified saves, timings, blockers and next safe action. Report owner decisions separately.
+
+## Failure triage
+
+| Observation | Next safe action |
+| --- | --- |
+| CI slow or guard missing | Check the exact event and SHA. Compare checkout and validation timings. Pair-only subjects use `S3 pair - ` including the trailing space. Sheet and engineering changes require normal validation. Never relabel a change to skip checks. |
+| Branch moved or staging outcome unknown | Read both refs and request history. Locate the exact commit and prior guard. Preserve newer work. Recompute admissions against the new base before any fresh write. |
+| Charge exists without receipt | Treat the attempt as spent. Locate native output, issuer history, S3 response and verifier. Preserve exact bytes. Escalate an unknown result without redrawing. |
+| Signer refused, expired URL or uncertain PUT | Check staging, actor, source pins and whether signing occurred. Preserve request ID and response privately. Have the authorized operator reconcile the exact version. Never issue a replacement or repeat the transfer automatically. |
+| Verifier failed or receipt absent | Compare first-attempt job and request evidence, including AES256, size, MIME, hash and version. Finalize only a proven save with the reviewed tool. Quarantine inconsistencies. |
+| Partial sheet or expired read | Check prior request, private member bytes, plan and every output slot. Preserve valid progress. Stop before any repeated read or issuance. Escalate missing bytes or ambiguous slots. |
+| Unexpected AWS access or exposed signed URL | Stop the affected path, restrict exposure and notify the owner privately with run IDs and time. Have the administrator assess session and object activity before resumption. Keep bearer material out of reports. |
+
+## Restore and verify
+
+Use [S3 access](../S3-ACCESS.md) for individual recovery or the full historical export with AWS CLI on the owner workstation. The [restore drill](../S3-HISTORICAL-RESTORE.md) verified 1,236 versions serving 1,247 paths including aliases. Preserve the original PCE encoding. Use the maintained restore entry point to avoid local `queue.py` shadowing the Python standard library. Open the resulting local index and inspect representative links and images. Compare counts, hashes and offline validation with the drill.
+
+New production requires its own receipts and [private gallery](../PRIVATE-PACKET-GALLERY.md). The historical restore excludes later production. A deleted exact version needs separate recovery evidence. Git history cannot recover S3-only bytes. Preserve damaged evidence and escalate missing versions to the owner. Never silently substitute another image.

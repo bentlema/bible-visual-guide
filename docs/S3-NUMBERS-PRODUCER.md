@@ -1,5 +1,7 @@
 # Numbers S3 producer and key adapter
 
+> **Historical scope.** Limits and commands below describe an earlier phase. For current portraits follow the [S3 series](S3-SERIES.md) and [live handoff](CURRENT-HANDOFF.md). See the [archive index](archive/README.md) for replacements.
+
 See [the bounded successor procedure](S3-FIRST-BATCH.md) for the first complete comparison. The original one-call authorization remains closed. A separately pinned release is required.
 
 **Sheth adult v001 is complete and approved.** The one-call allowance is spent. The approved successor now uses paired charges for slots 2–7. The single-charge instructions below are historical. Use the current paired procedure above and the same prepare-request and finalize commands. Consult [the handoff](CURRENT-HANDOFF.md) before any future work. The following describes the qualification and controls.
