@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "d80a2206-30cc-4d6e-88e5-1f982fe4a1c2",
+    "nonce": "c746f172e1759a60c40de0a0d88b6cce405792c34e5e34eed927147c17fdbd81",
+    "sha256": "546004ef1b817113d39e004ec4d9e848bdc957c7adc96711e25efe37b944a893",
+    "size": 3423003,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261222-numbers-asriel-tahan",
+      "asset_id": "hepher-son-of-gilead-key",
+      "creative_version": 1
+    },
+    "source_commit": "e6a04bbbefdb0f242e8988552e36d0a827ee7574",
+    "source_sha256": "ae8320f57559c80b6e3eb7eb6839d44a057577b05a8e6a7ba87465b92ad38cf9"
+  },
+  "version_id": "RutGSv6JGdCF5J4_cc2Hu5Ce9MmO8AEM",
+  "issuer_commit": "48e6d0852a4bc749185b78eac5fcd44a57175734",
+  "issuer_run": 51195953889,
+  "ticket_sha256": "fead5d1540fd8a6bddc6c2575f8d9f85e7e44d2ed931434af2e95d8f8105d5d4",
+  "s3_request_id": "4T89K6GTCMTNTCVT"
+}
