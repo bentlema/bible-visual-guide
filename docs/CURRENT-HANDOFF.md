@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T03:09:59.376Z · All eight Numbers originals verified in S3
+
+Run started 2026-12-22 02:54:45 UTC. Starting guide main 3eda800 and publisher main f3f2f31. Pair charge [2390156f](https://github.com/bentlema/bible-visual-guide/commit/2390156ff8fed92034ac663985fa540144f234c5) admitted Jeezer and Helek. The initial commit request had an invalid connector argument and created no commit. Both heads and the absent staging ref were reconciled before publishing the same prepared charge entries. The charge command ran once. The regional HEAD succeeded on the first attempt in 3.7 seconds. The 514-byte private transport probe matched its pinned SHA-256.
+
+| Portrait | Native call start–end (UTC) | Original PNG bytes | Independent verifier |
+| --- | --- | ---: | --- |
+| Jeezer | 03:01:44.319–03:02:03.410 | 3,445,772 | [50959905114](https://github.com/bentlema/bible-visual-guide/actions/runs/50959905114) |
+| Helek | 03:01:44.320–03:02:21.187 | 3,479,661 | [50960174105](https://github.com/bentlema/bible-visual-guide/actions/runs/50960174105) |
+
+Two new charges, two separate native calls, two issuer requests, two conditional PUTs, and two verified saves. Native calls overlapped by 19.1 seconds. Helek’s issuance workflow and Jeezer’s verifier workflow overlapped by 20 seconds. Their staging and readback jobs overlapped by four seconds. Each original passed private byte-for-byte round-trip and PNG decoding. Both first-attempt verifier jobs confirmed the exact S3 version, SHA-256, byte count, PNG MIME type, AES256 and denied unversioned HEAD. The guide published the Jeezer then Helek receipts on main. All eight passed verify_saved at 4485a64e0d7d470e53bfb71e9b670fbbe706f8c6. Publisher head 91315279d04a212a87b73d2b6a2d757d71d49e19.
+
+The original-generation release is exhausted. Sheth retains owner likeness approval. Seven candidates await review. Hold private retrieval and all ten review files until the dedicated reader proposal is reviewed, applied, tested and this handoff explicitly authorizes use. Verify the first complete sheet privately before scaling. All existing identity, narrative and safety holds continue.
+
 ## 2026-12-22T02:44:22.280Z · Retry transient S3 connectivity failures
 
 The 19:18 Mountain occurrence stopped on a connection timeout with no charge or upload.
