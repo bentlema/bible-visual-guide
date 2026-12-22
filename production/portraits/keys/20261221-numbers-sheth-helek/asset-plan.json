@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "packet_id": "20261221-numbers-sheth-helek",
+  "source_commit": "35769ba4104a2071dea40c8a859a453898f1c292",
+  "members": [
+    {
+      "person_id": "sheth-in-balaams-parable",
+      "name": "Sheth",
+      "reference": "Numbers 24:17",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/sheth-in-balaams-parable/adult/v001/original.png",
+        "version_id": "OlA0RcZuLAMer4OeGQpOlmCfxlfRGvEs",
+        "bytes": 3380533,
+        "sha256": "b315bc14e1f034d435195a6a5af7b82cf844736c0abb6831b4a1eaa71c9be476",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/receipts/sheth-in-balaams-parable.json",
+        "sha256": "4a79e4087d51713cfac98ed25d2a51b2d0303c7cd15fcdbe5a212466d10e4062"
+      },
+      "charge": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/charges/sheth-in-balaams-parable.json",
+        "sha256": "ada17813e62659741989af168d17ea3097e00e4fad66014bae19bb0d7119753b"
+      }
+    },
+    {
+      "person_id": "zimri-son-of-salu",
+      "name": "Zimri",
+      "reference": "Numbers 25:14",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/zimri-son-of-salu/adult/v001/original.png",
+        "version_id": "kVfEK4xgjtZfH8nLjSKcZUxBZGY7EzZZ",
+        "bytes": 3462468,
+        "sha256": "42e940d6f3e8d89d2ee6e8a577f4d77f8318629fe6b5bb0bd5b3b6d708d15485",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/receipts/zimri-son-of-salu.json",
+        "sha256": "195b37a4f308a936adf47b91e92217fb89f5b0c572de30090f931b48bb7af5cb"
+      },
+      "charge": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/charges/zimri-son-of-salu.json",
+        "sha256": "01eaa2373a4d648f8a6f281b13edb7d29064fa7767e24fca8f01a244ca01dd4c"
+      }
+    },
+    {
+      "person_id": "salu-father-of-zimri",
+      "name": "Salu",
+      "reference": "Numbers 25:14",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/salu-father-of-zimri/adult/v001/original.png",
+        "version_id": "pxCoS8FLWL3N1r7ZZvDVnJhLVZ.WRU.u",
+        "bytes": 3406449,
+        "sha256": "8f103b6954ca4d86fdb8f35360202ae5bf8f080bfa2b2045b1989cd0a36ff178",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/receipts/salu-father-of-zimri.json",
+        "sha256": "9ffc0175ba5b23270baed5f597afb3171c475b7930535f25810083fc4ebd5755"
+      },
+      "charge": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/charges/salu-father-of-zimri.json",
+        "sha256": "ce5f9cf505cb690441d845d76bb8a698087558398db0c77959ae7feada583a52"
+      }
+    },
+    {
+      "person_id": "cozbi-daughter-of-zur",
+      "name": "Cozbi",
+      "reference": "Numbers 25:15",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/cozbi-daughter-of-zur/adult/v001/original.png",
+        "version_id": "8q7RfWSfD7iyd8BRXHCgUYZJUJlsTOX3",
+        "bytes": 3298690,
+        "sha256": "46d14c73b44b4ef6bfc1754269f46cf9654a9b009548e49466768d2d55ddafb8",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/receipts/cozbi-daughter-of-zur.json",
+        "sha256": "e06fd086ebec7f87ae629a55c799e747b371c2b542a8eebcca0bae9741db07f1"
+      },
+      "charge": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/charges/cozbi-daughter-of-zur.json",
+        "sha256": "9d66b71616b5373b3d22479e6a1deae4f951ec69e5832a3b5f6d7d51978c307f"
+      }
+    },
+    {
+      "person_id": "zur-father-of-cozbi",
+      "name": "Zur",
+      "reference": "Numbers 25:15",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/zur-father-of-cozbi/adult/v001/original.png",
+        "version_id": "9069PppPTE2_Jn.vu6wwPPf9k2u0COJU",
+        "bytes": 3441354,
+        "sha256": "99088ae725173b7c6630a845355da4bcbf7ebd51e5e3609e91f86782bef1b33f",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/receipts/zur-father-of-cozbi.json",
+        "sha256": "dd4f1e98d4b11c418240907c4e58644348cfb82181a6b3bf012568af960ed9a3"
+      },
+      "charge": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/charges/zur-father-of-cozbi.json",
+        "sha256": "657019fd5058856182cce827fc2b8f88ec5afeb9a9073e4be9d4ec719d2c88a1"
+      }
+    },
+    {
+      "person_id": "gilead-son-of-machir",
+      "name": "Gilead",
+      "reference": "Numbers 26:29",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/gilead-son-of-machir/mature-adult/v001/original.png",
+        "version_id": "_IAVGuwXqvDz9nIio6Z2j8gCo..SE_pR",
+        "bytes": 3588717,
+        "sha256": "f2abeddd17170b594d837ed53bcc707255d17e72fdfdb6dfc35f36070ca709e6",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/receipts/gilead-son-of-machir.json",
+        "sha256": "940f8f757ab29cc7fdd457996e48077565a68092887e07e7ee601fe2366907b3"
+      },
+      "charge": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/charges/gilead-son-of-machir.json",
+        "sha256": "c72d284b03102a49150a2c70943abd1ec6328b4c8bea0288a7167101d185ecf8"
+      }
+    },
+    {
+      "person_id": "jeezer",
+      "name": "Jeezer",
+      "reference": "Numbers 26:30",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/jeezer/mature-adult/v001/original.png",
+        "version_id": "kyAOOSEdfM94rpGonXdYiVCl6jEN3MND",
+        "bytes": 3445772,
+        "sha256": "e77f1e07ae00d3ef93dbd0925c1c43a5fe0aaaaba2495196e3cfa296f3af4628",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/receipts/jeezer.json",
+        "sha256": "54e5271180fa8c4268cba99f523f6e3ec3e385be71806b8a43129360f28f4b79"
+      },
+      "charge": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/charges/jeezer.json",
+        "sha256": "4d9d99f0806a730c32003a4ecb71194c8c0c6d8e82aa9674bb41442cf2af481c"
+      }
+    },
+    {
+      "person_id": "helek",
+      "name": "Helek",
+      "reference": "Numbers 26:30",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/helek/mature-adult/v001/original.png",
+        "version_id": "xujjb8KP9oL2M8cxROYUwTyJyFdsrG5G",
+        "bytes": 3479661,
+        "sha256": "58ec22f8e24f69dd980202b421c967b23b0f3b07273da6de5ba87b96ca2ec797",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/receipts/helek.json",
+        "sha256": "d1952489ac40d0e02a8cf9bdb0bd515391b2b926d440d7c7e23879f4db9d60ca"
+      },
+      "charge": {
+        "path": "production/portraits/20261221-numbers-sheth-helek/charges/helek.json",
+        "sha256": "41439fc7176a8b68e000325383e2927b7ec1a5531fb1b8cb18dbdd253ad79597"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/numbers/20261221-numbers-sheth-helek/sheth-in-balaams-parable-key/v001/original.png",
+      "size": 3107031,
+      "sha256": "1e0e1bba399e323407e1137f8ed74a16dc1843ec72bd6f13040585a4f4491313",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261221-numbers-sheth-helek/zimri-son-of-salu-key/v001/original.png",
+      "size": 3165467,
+      "sha256": "6862c58f1f9f1ed8a612c3955f8120ce9e05ef936541b3ca741ab72d8b3f3db1",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261221-numbers-sheth-helek/salu-father-of-zimri-key/v001/original.png",
+      "size": 3138248,
+      "sha256": "2613c55b5caf7c24a6e4e80725269ada5c62c044e1b908b48a3af0dc5156c6df",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261221-numbers-sheth-helek/cozbi-daughter-of-zur-key/v001/original.png",
+      "size": 3044740,
+      "sha256": "dd372ee124434c274c49ab7c6997e48713fdec4aceb83c64eea33aa65891ccf2",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261221-numbers-sheth-helek/zur-father-of-cozbi-key/v001/original.png",
+      "size": 3171708,
+      "sha256": "7094fc41186d805c1ac8cda44ef810cc070b216ff9a7cf3d077aa96637a1af58",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261221-numbers-sheth-helek/gilead-son-of-machir-key/v001/original.png",
+      "size": 3292393,
+      "sha256": "e6066d187e4c16fbae50a97c82e2ae900875ba13ee5c919366527a7c1e3fa7c7",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261221-numbers-sheth-helek/jeezer-key/v001/original.png",
+      "size": 3162048,
+      "sha256": "86502f43bf241b3fb33bb8aa092d9fcac1b597185d79bee34c3afac2df549df0",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261221-numbers-sheth-helek/helek-key/v001/original.png",
+      "size": 3184970,
+      "sha256": "dde2d3ce93a18ddae0e637194fda48c4bd56c7b437eccadee438e576a12e48ca",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261221-numbers-sheth-helek/comparison/v001/original.jpg",
+      "size": 7974931,
+      "sha256": "9ce1fd7a7b783c24908dcd22075d9b53e72ef3eef8e10b77b1ac2f43911b5351",
+      "content_type": "image/jpeg"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261221-numbers-sheth-helek/preview/v001/original.png",
+      "size": 1585781,
+      "sha256": "d2e1651547194fa288ab0ae59b7e43fc5275a7c3d6d151ea1ba352b950910704",
+      "content_type": "image/png"
+    }
+  ]
+}
