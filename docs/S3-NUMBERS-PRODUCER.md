@@ -2,7 +2,7 @@
 
 See [the bounded successor procedure](S3-FIRST-BATCH.md) for the first complete comparison. The original one-call authorization remains closed. A separately pinned release is required.
 
-**Sheth adult v001 is complete and approved.** The one-call allowance is spent. The other seven entries remain held. No more calls or tickets under this scope. Consult [the handoff](CURRENT-HANDOFF.md) before any future work. The following describes the qualification and controls.
+**Sheth adult v001 is complete and approved.** The one-call allowance is spent. The approved successor now uses paired charges for slots 2–7. The single-charge instructions below are historical. Use the current paired procedure above and the same prepare-request and finalize commands. Consult [the handoff](CURRENT-HANDOFF.md) before any future work. The following describes the qualification and controls.
 
 The owner released a single native portrait for qualification. The [one-call scope](portrait-authorizations/20261221-numbers-sheth-helek.json) contains eight ordered metadata rows. Only Sheth in Balaam's parable, Numbers 24:17, may receive one original in adult v001. The seven other rows are held. The old eight-call Git producer rejects this scope. The private issuer also checks the exact route and refuses any prior production request, even a removed one. No comparison work, extra attempts or standard batch is released.
 

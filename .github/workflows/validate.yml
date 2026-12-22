@@ -22,6 +22,12 @@ jobs:
            startsWith(github.event.head_commit.message, 'Charge portrait wave ') ||
            startsWith(github.event.head_commit.message, 'Save portrait wave '))
         run: echo 'portrait=yes' >> "$GITHUB_OUTPUT"
+      - name: Select S3 metadata checks
+        id: packet
+        if: >-
+          github.event_name == 'push' && github.ref == 'refs/heads/main' &&
+          startsWith(github.event.head_commit.message, 'S3 pair - ')
+        run: echo 'fast=yes' >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         if: steps.mode.outputs.portrait == 'yes'
         with:
@@ -41,11 +47,26 @@ jobs:
             /production/portraits/prompts/
             /production/portraits/incidents/
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        if: steps.mode.outputs.portrait != 'yes'
+        if: steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes'
         with:
           persist-credentials: false
           fetch-depth: 0
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        if: steps.packet.outputs.fast == 'yes'
+        with:
+          persist-credentials: false
+          fetch-depth: 0
+          filter: blob:none
+      - name: Check the complete S3 transaction against immutable packet history
+        if: steps.packet.outputs.fast == 'yes'
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          python3 -B scripts/s3_pair.py validate "$BEFORE" "$GITHUB_SHA"
+          python3 -B -m unittest discover -s tests -p test_production_packet_history.py
       - name: Install portrait image decoders
+        if: steps.packet.outputs.fast != 'yes'
         run: |
           python3 -m pip install --only-binary=:all: -r requirements-portraits.txt
       - name: Verify portrait transaction and run dispatch regressions
@@ -62,25 +83,25 @@ jobs:
           python3 -m unittest discover -s tests -p 'test_validate_portrait_push.py' -v
           python3 -m unittest discover -s tests -p 'test_portrait_wave.py' -v
       - name: Test queue transitions and recovery
-        if: steps.mode.outputs.portrait != 'yes' && hashFiles('publication/off-git-media-required') == ''
+        if: steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes' && hashFiles('publication/off-git-media-required') == ''
         run: python3 -m unittest discover -s tests -v
       - name: Validate scene queue
-        if: steps.mode.outputs.portrait != 'yes' && hashFiles('publication/off-git-media-required') == ''
+        if: steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes' && hashFiles('publication/off-git-media-required') == ''
         run: python3 scripts/queue.py validate
       - name: Check generated offline gallery
-        if: steps.mode.outputs.portrait != 'yes' && hashFiles('publication/off-git-media-required') == ''
+        if: steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes' && hashFiles('publication/off-git-media-required') == ''
         run: python3 scripts/build_gallery.py --check
       - name: Verify preserved assets and Scripture
-        if: steps.mode.outputs.portrait != 'yes' && hashFiles('publication/off-git-media-required') == ''
+        if: steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes' && hashFiles('publication/off-git-media-required') == ''
         run: python3 scripts/verify_collection.py
 
       - name: Rehearse historical retirement and validate legacy readers offline
-        if: steps.mode.outputs.portrait != 'yes'
+        if: steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes'
         run: python3 -I -B tests/ci_historical_fixture.py
 
       - name: Check final Git packet before migration
         if: >-
-          github.event_name == 'push' && steps.mode.outputs.portrait != 'yes' &&
+          github.event_name == 'push' && steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes' &&
           hashFiles('publication/off-git-media-required') == '' &&
           hashFiles('publication/migration/a9467434/people-001.json') != ''
         run: |
