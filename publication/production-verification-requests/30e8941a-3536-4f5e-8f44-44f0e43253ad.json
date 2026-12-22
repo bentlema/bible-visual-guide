@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "30e8941a-3536-4f5e-8f44-44f0e43253ad",
+    "nonce": "002af4841144dabb08471125974984f2b3da82b937e2fc348a939e546a154424",
+    "sha256": "6862c58f1f9f1ed8a612c3955f8120ce9e05ef936541b3ca741ab72d8b3f3db1",
+    "size": 3165467,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261221-numbers-sheth-helek",
+      "asset_id": "zimri-son-of-salu-key",
+      "creative_version": 1
+    },
+    "source_commit": "c2690f5430ea90c05b4b7359c1d58e7f42460c3a",
+    "source_sha256": "119c3de65c0468a81335535c700fc1d59ecdce4ec43ea75bdde9ca700e8b3b29"
+  },
+  "version_id": "YpGExuW2dSPOE8Y2.HIOISl44moRdNKX",
+  "issuer_commit": "a5d8cedd330184fb292f6a7770014e09a6fec086",
+  "issuer_run": 50973142137,
+  "ticket_sha256": "480128bf4a7b552e6418d291673665d64c419a8c5b9f96dc7ddbfd3ecb135584",
+  "s3_request_id": "690CVTNFCNFC6Q9R"
+}
