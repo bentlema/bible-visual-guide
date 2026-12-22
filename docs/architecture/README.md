@@ -23,11 +23,11 @@ The eight-original gate applies to the member receipts. The private gallery requ
 
 The public [media guard](../OFF-GIT-MEDIA-GUARD.md) and the private publisher staging requirement remain in effect. The owner-local gallery uses exact-version retrieval. No cross-account changes, permanent credentials, new AWS permissions or binary Git storage are part of this batch. Preserve both repositories' release checks, tested policies, affected diagrams and operational records together. Separate proposals, deployed code, live checks and owner acceptance in each handoff.
 
-## Reusable production reader · proposed December 22
+## Reusable production reader · qualified December 22
 
 The first S3 packet is verified and all eight likenesses are approved.
 [Publisher #13](https://github.com/bentlema/bible-visual-guide-publisher/pull/13) and
-[Terraform #11](https://github.com/bentlema/terraform/pull/11) propose the next step.
+[Terraform #11](https://github.com/bentlema/terraform/pull/11) cover the deployed reader. Publisher #14 corrected issuer validation. See [live qualification](../S3-BATCH-READER.md).
 
 ```mermaid
 flowchart LR

@@ -1,5 +1,22 @@
 # Current handoff — Visual Bible Guide
 
+## December 22, 2026 · Reusable S3 reader deployed and qualified
+
+Mark approved deployment and reported a clean post-apply plan at Terraform
+21fb821. Private publisher #13 and #14 merged. Validation 51086465208 stopped
+before credentials. The repaired [live test](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51087051093)
+on publisher 8a53aaf and guide 750f1b4 passed on attempt one. Both scoped
+sessions denied latest, wrong version, outside key and the other session's
+group. All eight actual PNGs matched version, length, SHA-256, MIME and AES256.
+No exported artifacts, generation, PUT or new portrait charge.
+
+000003 remains the single Coordinator. Follow [automated reads](S3-BATCH-READER.md)
+for future released packets, eight portraits per sheet and 24 portraits maximum
+per run. Sheth through Helek are approved and closed. No new roster is released
+by this test. Next integrate the next Numbers roster with matching producer,
+issuer, verifier and assembly support. Do not reuse old ticket slots. The regular
+bundle handoff still needs verification on the first new packet.
+
 ## December 22, 2026 · All eight approved, reusable reader in review
 
 Mark approved [Zimri through Helek](../production/portraits/keys/20261221-numbers-sheth-helek/owner-decisions-zimri-helek.json)
