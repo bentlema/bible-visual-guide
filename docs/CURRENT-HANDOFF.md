@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T04:18:06.974Z · Live reader verified and ten review files released
+
+Mark approved deployment and completion of the first comparison. He reported a successful
+apply at Terraform 444a926 and a clean follow-up plan. Private publisher #8 and #10
+are merged. Run 50970398794 checked the pinned version and confirmed AccessDenied for
+latest, another version and an outside key. All eight original PNGs were retrieved and
+verified against the exact version IDs, lengths, digests, content types and encryption.
+The one-use approval is spent. No extra retrieval, generations or replacement attempts.
+
+The foreground Coordinator is publishing the eight labeled keys, comparison and preview
+for 20261221-numbers-sheth-helek only. Their pinned source is 35769ba4104a2071dea40c8a859a453898f1c292.
+Independent private reconstruction passed. Keep scheduled writers out of this transaction.
+Wait for the ordered derived receipt before claiming S3 publication. Sheth remains approved.
+Seven candidate likenesses require Mark's review. No subsequent roster or IAM changes.
+
 ## 2026-12-22T03:09:59.376Z · All eight Numbers originals verified in S3
 
 Run started 2026-12-22 02:54:45 UTC. Starting guide main 3eda800 and publisher main f3f2f31. Pair charge [2390156f](https://github.com/bentlema/bible-visual-guide/commit/2390156ff8fed92034ac663985fa540144f234c5) admitted Jeezer and Helek. The initial commit request had an invalid connector argument and created no commit. Both heads and the absent staging ref were reconciled before publishing the same prepared charge entries. The charge command ran once. The regional HEAD succeeded on the first attempt in 3.7 seconds. The 514-byte private transport probe matched its pinned SHA-256.
