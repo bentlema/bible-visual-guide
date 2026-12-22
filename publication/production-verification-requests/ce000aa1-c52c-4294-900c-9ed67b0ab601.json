@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "ce000aa1-c52c-4294-900c-9ed67b0ab601",
+    "nonce": "eceae435103acf1ae06bbdc88b48d00ea7e2ef187ad50f286e71fc99868b6e6a",
+    "sha256": "99088ae725173b7c6630a845355da4bcbf7ebd51e5e3609e91f86782bef1b33f",
+    "size": 3441354,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261221-numbers-sheth-helek",
+      "person_id": "zur-father-of-cozbi",
+      "stage_id": "adult",
+      "creative_version": 1
+    },
+    "source_commit": "0fa957a43ae9afbaae323a3069a203af024affbf",
+    "source_sha256": "657019fd5058856182cce827fc2b8f88ec5afeb9a9073e4be9d4ec719d2c88a1"
+  },
+  "version_id": "9069PppPTE2_Jn.vu6wwPPf9k2u0COJU",
+  "issuer_commit": "bc0a9dd956dad962b9246cec7d8eed287c92b8cc",
+  "issuer_run": 50946967256,
+  "ticket_sha256": "4191fb7d97eac8d605195192a290303bbb875149b435f9e678798d6322c2f229",
+  "s3_request_id": "PFWXN1C1FF6PYJ1B"
+}
