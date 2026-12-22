@@ -1,5 +1,21 @@
 # Current handoff — Visual Bible Guide
 
+## December 22, 2026 · All eight approved, reusable reader in review
+
+Mark approved [Zimri through Helek](../production/portraits/keys/20261221-numbers-sheth-helek/owner-decisions-zimri-helek.json)
+after reviewing the first completed S3 packet. Preserve the original pinned
+[Sheth decision](../production/portraits/keys/20261221-numbers-sheth-helek/owner-decisions.json).
+The earlier pending fields in immutable receipts are historical.
+
+Mark requested reusable private workflow access for future runs. Keep 000003
+as sole Coordinator and 24 portraits per run, eight per sheet. See
+[architecture](architecture/README.md). Publisher #13 and Terraform #11 are
+review drafts. No apply, new roster, charge or read request. Pilot is spent.
+Next check the owner's plan for just two creates, then obtain deployment approval,
+qualify both sessions, and integrate the next approved production release.
+No assumption of new upload authority. Cleanup of the old approval variable
+remains unconfirmed and is independent of the reusable workflow.
+
 ## 2026-12-22T04:58:14.416Z · First S3 comparison complete — Sheth through Helek
 
 [Final receipt](../production/portraits/keys/20261221-numbers-sheth-helek/receipt.json) at c5d9c1b

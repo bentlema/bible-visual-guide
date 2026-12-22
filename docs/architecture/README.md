@@ -23,6 +23,23 @@ The eight-original gate applies to the member receipts. The private gallery requ
 
 The public [media guard](../OFF-GIT-MEDIA-GUARD.md) and the private publisher staging requirement remain in effect. The owner-local gallery uses exact-version retrieval. No cross-account changes, permanent credentials, new AWS permissions or binary Git storage are part of this batch. Preserve both repositories' release checks, tested policies, affected diagrams and operational records together. Separate proposals, deployed code, live checks and owner acceptance in each handoff.
 
-## First packet checkpoint
+## Reusable production reader · proposed December 22
 
-The separate [owner release](../../production/portraits/20261221-numbers-sheth-helek/batch-release.json) opens seven new original slots. The previous single trial has ended. The 24-call ceiling remains. A separate read-only role restricted to specific private versions is proposed for assembly, pending review. The verifier can reconstruct the labeled keys, sheet and preview against pinned source images. No new IAM capability is assumed here.
+The first S3 packet is verified and all eight likenesses are approved.
+[Publisher #13](https://github.com/bentlema/bible-visual-guide-publisher/pull/13) and
+[Terraform #11](https://github.com/bentlema/terraform/pull/11) propose the next step.
+
+```mermaid
+flowchart LR
+  A[One Coordinator, up to 24 calls] --> B[Up to three sheets of eight]
+  B --> C[Check roster, issuer history and receipts]
+  C --> D[Two sessions per sheet, four exact pairs each]
+  D --> E[One private five-minute bundle]
+  E --> F[Private sheet assembly]
+```
+
+The role trusts only the private main reader workflow and owner identity.
+IAM grants versioned portrait original reads across future packets. The workflow
+selects exact versions through session policies. No per-sheet IAM changes or
+approval variables. Keep the original producer limits in force until its next
+release. Reader checks grant no generation or publication privileges.
