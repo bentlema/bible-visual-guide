@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "shechem-son-of-gilead",
+  "profile_version": 1,
+  "dispatch_id": "20261222-numbers-asriel-tahan-shechem-son-of-gilead-v1",
+  "charge_sha256": "b72781461c96375a7a668a6ee6087f319b99eda1a69f0d6bec02a6a3df0e88bd",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/4b20ff2e34afd5429beb4351008f0ae990f61937",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/shechem-son-of-gilead/mature-adult/v001/original.png",
+    "version_id": "YmOoU2uFg1SFdJ6dJ24Ua8OJH8Ca3LNx",
+    "bytes": 3535030,
+    "sha256": "86ca553d58bbadcbceb5fab42608a90bbe2887faa0d2a2efa6b512ba47e84ba1",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/shechem-son-of-gilead/mature-adult/v001/original.png",
+    "version_id": "YmOoU2uFg1SFdJ6dJ24Ua8OJH8Ca3LNx",
+    "bytes": 3535030,
+    "sha256": "86ca553d58bbadcbceb5fab42608a90bbe2887faa0d2a2efa6b512ba47e84ba1",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "83d7376e-00bc-4a73-8604-31137706747e",
+    "source_commit": "4b20ff2e34afd5429beb4351008f0ae990f61937",
+    "source_sha256": "b72781461c96375a7a668a6ee6087f319b99eda1a69f0d6bec02a6a3df0e88bd",
+    "issuer_commit": "264d031e62889a9f3e1d7beee6bdfdc0a932bddb",
+    "issuer_run": 51095036268,
+    "ticket_sha256": "c010dab34564e8f76fa79963870ba47cddcbef9c91452d8f298e3daa180411ec",
+    "verification_run": 51095406590,
+    "verification_commit": "7f77e33dbb0c9552b80ad811ef22ab2723bb5bd5",
+    "verification_request_sha256": "7f4f60672c28a9eca14b77a59c8d107d0fffd7e95adbd7264762149b22ed34a7"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-22T15:26:58.625863+00:00"
+}
