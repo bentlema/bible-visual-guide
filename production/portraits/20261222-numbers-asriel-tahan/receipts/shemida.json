@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "shemida",
+  "profile_version": 1,
+  "dispatch_id": "20261222-numbers-asriel-tahan-shemida-v1",
+  "charge_sha256": "a9215483789e1bdaf04e828a83a0177e20e5b63a0354ca0461423754ddbe31c0",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/7cbee4ade9c711cf4c68398638ece2ac95b4e5cd",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/shemida/mature-adult/v001/original.png",
+    "version_id": "ClkhFkpbmeLWZSQBUfeB3hsEwoUWYAdd",
+    "bytes": 3470711,
+    "sha256": "c1f080fa237edf5da98587730cce2f82601304db7bfca89a29c019df0ae4bda5",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/shemida/mature-adult/v001/original.png",
+    "version_id": "ClkhFkpbmeLWZSQBUfeB3hsEwoUWYAdd",
+    "bytes": 3470711,
+    "sha256": "c1f080fa237edf5da98587730cce2f82601304db7bfca89a29c019df0ae4bda5",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "dcb7cfb3-9742-4301-8a83-11f31c6dfacd",
+    "source_commit": "7cbee4ade9c711cf4c68398638ece2ac95b4e5cd",
+    "source_sha256": "a9215483789e1bdaf04e828a83a0177e20e5b63a0354ca0461423754ddbe31c0",
+    "issuer_commit": "efeb51a533d3f579c09249fae50f191f3f9c46f9",
+    "issuer_run": 51096722137,
+    "ticket_sha256": "b895e19ee2635e89fae34dfb104022359c2dad64ea8a589010a2a7b136d82c4e",
+    "verification_run": 51097157476,
+    "verification_commit": "c0e2f4b7aac5fd18db18ded857bb1223d5d79559",
+    "verification_request_sha256": "3608f26d347aa2a524ecc2c6c28e7181ec837b65b5528c4744bcbea405aa9470"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-22T15:35:59.871911+00:00"
+}
