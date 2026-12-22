@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T23:38:28.416Z · Asriel–Tahan ready for owner review
+
+[Packet receipt](../production/portraits/keys/20261222-numbers-asriel-tahan/receipt.json) on guide a3336f79c0567bc11f05f870e1ae9c09f27920d8. Publisher 3f3d902c5ef71153c1630cb79e9a960a1b81bde6. The foreground recovery used the authorized GitHub connector to verify private publisher objects after Git HTTPS authentication failed. [Reader run 51193598810](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51193598810) signed both groups. Direct DNS was unavailable. The configured HTTPS proxy tunnel carried the original signed reads with TLS and response checks intact. All eight originals passed version, length, SHA-256, PNG, MIME and AES256 checks. The sheet builder reconstructed pixels and labels. All ten conditional uploads have independent first-attempt verifier evidence. Offline gallery selection and byte comparison passed for ten files. No new generation or repeated issuance.
+
+000003 remains the single scheduled Coordinator with the aggregate 24-call ceiling. Do not replay Asriel–Tahan. All eight likenesses await Mark's decisions. Continue independent eligible roster review under the [series procedure](S3-SERIES.md). Check live releases, jobs, limits and holds before any call. Use [authenticated snapshot preparation](S3-BATCH-READER.md#authenticated-snapshot-for-offline-preparation) if private Git HTTPS is unavailable. This is a local preparation fallback only. The signer still verifies history in Actions. No credentials or permissions were changed.
+
 ## 2026-12-22T21:41:13.479Z · Terraform consolidation
 
 [Terraform PR #12](https://github.com/bentlema/terraform/pull/12) merged at dfc53ad with the same tree as the audited 2df0427. Mark verified all seven plans against guide 881ea3c with no changes and no apply. All eight superseded PRs closed. See [AWS inventory](architecture/infrastructure.md). No new owner decision or schedule change. The last 000003 checkpoint below still requires authenticated private publisher history before sheet preparation. Reconcile live heads and outstanding work first.
