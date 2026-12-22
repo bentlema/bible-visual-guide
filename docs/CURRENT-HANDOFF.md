@@ -1,5 +1,23 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T04:58:14.416Z · First S3 comparison complete — Sheth through Helek
+
+[Final receipt](../production/portraits/keys/20261221-numbers-sheth-helek/receipt.json) at c5d9c1b
+records ten distinct verified versions (34,827,317 bytes). All eight
+labeled keys, the full comparison and preview match the asset plan. The private
+gallery accepted the receipt. Independent verification runs include 50976104159
+(comparison) and 50976471008 (preview). No artwork was added to Git.
+
+Mark authorized one successor for the unissued Sheth key request. Publisher #11
+and #12 passed and merged. The original failure remains recorded and the exception
+is spent. No regeneration or duplicate PUT. This transaction is closed.
+
+Sheth remains approved. Await Mark's visual decisions for Zimri, Salu, Cozbi, Zur,
+Gilead, Jeezer and Helek. Keep the existing Coordinator and 24 per run ceiling.
+The current reader covers only this packet. Do not reuse its approval or repeat this
+packet. No additional roster released in this transaction. GitHub requested owner
+authentication to clear the spent approval variable. Cleanup remains unconfirmed.
+
 ## 2026-12-22T04:24:09.808Z · Sheth through Helek ready for visual review, publication held
 
 All ten derived files match the independent reconstruction. The asset plan is at
