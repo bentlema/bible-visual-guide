@@ -113,7 +113,17 @@ def validate(before, head):
 if __name__ == "__main__":
     mode, left, right = sys.argv[1:]
     if mode == "validate":
-        validate(left,right)
+        name = diff(right)[0].split("\t")[1]
+        if name.startswith(REQUESTS):
+            asset = parse(Path(name).read_bytes())["request"]["asset"]
+            scope = asset.get("scope") or asset.get("packet_id")
+        else:
+            scope = name.split("/")[2]
+        if scope == SCOPE:
+            validate(left,right)
+        else:
+            import series_producer
+            series_producer.main(scope, "validate", left, right)
     else:
         require(mode in ("admit","charge"), "Unknown operation")
         for path in prepare(left,right,write=mode=="charge"):

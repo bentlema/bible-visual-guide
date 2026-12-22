@@ -1,0 +1,35 @@
+{
+  "id": "20261222-numbers-asriel-tahan",
+  "source_commit": "665c1badf39b4fca4dd5061fd9b1d52faf857c58",
+  "owner_direction": "Prepare the next Numbers batch and resume automated production with the existing Coordinator and 24-portrait ceiling.",
+  "owner": "Mark Bentley",
+  "date": "2026-12-22",
+  "max_calls": 8,
+  "per_person": 1,
+  "batch": [
+    {
+      "book": "numbers",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "ids": [
+        "asriel",
+        "shechem-son-of-gilead",
+        "shemida",
+        "hepher-son-of-gilead",
+        "zelophehad",
+        "shuthelah",
+        "becher-son-of-ephraim",
+        "tahan"
+      ]
+    }
+  ],
+  "stages": {
+    "asriel": "mature-adult",
+    "shechem-son-of-gilead": "mature-adult",
+    "shemida": "mature-adult",
+    "hepher-son-of-gilead": "mature-adult",
+    "zelophehad": "mature-adult",
+    "shuthelah": "mature-adult",
+    "becher-son-of-ephraim": "mature-adult",
+    "tahan": "mature-adult"
+  }
+}

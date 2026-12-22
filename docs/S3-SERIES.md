@@ -1,0 +1,71 @@
+# S3 production series · Coordinator runbook
+
+Mark authorized continued portrait production on December 22, 2026. Keep 000003
+as the sole writer. Retain the aggregate 24-portrait ceiling per run, daily and
+provider limits, eight-person sheets, one charge per unused identity, owner
+likeness review and existing holds. No automatic reissue, redraw or repeated PUT.
+This supersedes pilot-only commands for new released scopes. Never replay a pilot.
+
+## Release and admission
+
+Require green main checks and byte-identical guide production/portraits/active-s3.json
+and private releases/batch-reader.json. Require the active handoff and release.
+Work in manifest order. Skip completed scopes. A release can contain up to three
+ordered sheets. Check exact original and derived receipts, active branches, charges
+and issued requests before every transition. Do not start through an unresolved
+charge. Preserve the existing original-byte, staging, time and transport checks.
+
+Use one clean full-history blob-filtered guide checkout and refresh it incrementally.
+The commands below use python3 -B. SCOPE is the active packet ID.
+
+- scripts/series_producer.py SCOPE status
+- scripts/series_producer.py SCOPE admit FIRST SECOND
+- scripts/series_producer.py SCOPE charge FIRST SECOND
+
+Admit the next two IDs at offsets 0, 2, 4 or 6. Use one isolated two-charge
+commit. Require a successful guard and S3 validation before generation. Use
+the exact prompts in those charges. Keep original bytes private. Every guide
+pair charge, original verification request and original receipt commit subject
+must start with "S3 pair - " for the fast metadata validator. Never use that
+prefix for a sheet plan, a derived verification request or a sheet receipt.
+
+## Save and verify
+
+Use scripts/series_producer.py SCOPE prepare-request PERSON PNG CHARGE_SHA OUTPUT.
+Perform the existing staged publication in docs/PRODUCTION-PUBLICATION-PROTOCOL.md
+with the main publisher scripts including series_policy.py and series_protocol.py.
+Use media-stage/production-UUID, one private request, its exact guarded issuer
+run, authenticated ZIP and one conditional PUT. Serialize the two issuances in
+roster order. Publish one verification request per version. Check the live first
+attempt, owner, main SHA, workflow conclusion and safe result. Publish receipts
+in roster order with scripts/series_producer.py SCOPE finalize PERSON VERIFICATION_REQUEST
+EVIDENCE. Verify both on main before proceeding. Check elapsed budget after each pair.
+
+## Sheet
+
+After eight verified originals use docs/S3-BATCH-READER.md. Validate the private
+artifact with scripts/consume_series_read.py REQUEST ZIP RUN_ID ZIP_SHA256
+BUNDLE_SHA256 PRIVATE_MEMBERS from publisher main. Use an absent private output
+directory. Use only digest values from the exact run, without the sha256 prefix.
+Use scripts/series_sheet.py --scope SCOPE build GUIDE_SHA PRIVATE_MEMBERS PRIVATE_OUTPUT
+in the refreshed guide checkout. This reconstructs and verifies all pixels and
+labels before emitting the plan. Publish the isolated asset-plan.json, then
+use scripts/series_sheet.py --scope SCOPE prepare-request ASSET_ID PRIVATE_OUTPUT
+PLAN_SHA REQUEST_PATH in plan order for eight keys, comparison and preview.
+Use the same one-time publication path and independent verification. Record each
+private ASSET_ID.json with evidence and verification_request. Use scripts/series_sheet.py
+--scope SCOPE finalize EVIDENCE_DIRECTORY and publish the single packet receipt.
+Report the private preview and comparison for owner review. No likeness is auto-approved.
+
+## Further releases
+
+Use YYYYMMDD-book-slug with a single alphanumeric book token. Check the registry,
+passages, same-person notes, ledger, exclusions, holds and past attempts. Prepare
+the authorization and input records using Asriel–Tahan as the format. Review
+distinctive face direction and exact labels. Use scripts/series_release.py REVIEWER
+SCOPE [SCOPE ...] with the actual reviewer identity after review. It creates review,
+storage and release records plus a manifest on stdout. Preserve prior release files.
+Use metadata admission and expected-head staging to install the same manifest
+in both repositories only after verifying the pinned inputs and prior completion.
+If a release, approved profile input or supported eight-person group is missing,
+report the gap. Never invent a person or pad a sheet. No new IAM role is needed.

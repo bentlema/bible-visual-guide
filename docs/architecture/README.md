@@ -43,3 +43,23 @@ IAM grants versioned portrait original reads across future packets. The workflow
 selects exact versions through session policies. No per-sheet IAM changes or
 approval variables. Keep the original producer limits in force until its next
 release. Reader checks grant no generation or publication privileges.
+
+## Released S3 production series · December 22
+
+[Coordinator procedure](../S3-SERIES.md). A matching private reader manifest
+binds every active guide roster to its immutable release and code digests.
+One release supplies eight v001 portraits and ten ordered review files.
+
+```mermaid
+flowchart LR
+  A[Reviewed registry and release] --> B[Four ordered pairs]
+  B --> C[Single-use private tickets]
+  C --> D[Exact version verification]
+  D --> E[Eight pinned receipts]
+  E --> F[Private read and sheet reconstruction]
+  F --> G[Ten derived tickets and receipts]
+```
+
+The signer replays publisher history across scopes and checks guide ordering
+per packet. Verification uses the existing workflow identity and the
+book-specific route. The old pilot code and its release hashes remain intact.
