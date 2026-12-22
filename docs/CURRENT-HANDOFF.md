@@ -1,5 +1,31 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T15:12:05.332Z · Active production release, Asriel through Tahan
+
+Mark directed 000003 to resume automated production on December 22, retaining
+24 portraits maximum per run and eight per sheet. Guide #52 at 968e6d9 and
+publisher #15 at 7a9b52d merged. Require both current main checks green before
+any charge. Follow [the active series procedure](S3-SERIES.md), superseding pilot
+instructions. Compare [active roster](../production/portraits/active-s3.json)
+with publisher releases/batch-reader.json. No new IAM, generation retry or
+legacy pilot slot. The earlier Sheth through Helek packet remains closed.
+
+Release 20261222-numbers-asriel-tahan covers four pairs in order. Asriel and
+Shechem son of Gilead, Shemida and Hepher son of Gilead, Zelophehad and
+Shuthelah, Becher son of Ephraim and Tahan. One v001 call per unused person,
+then eight labeled keys, one comparison and one preview. The bound prompts
+are in [the pinned inputs](portrait-authorizations/20261222-numbers-asriel-tahan-inputs.json).
+Use series_producer.py for admit, charge, prepare-request, finalize and status.
+Use the S3 pair - prefix for original transactions only. Use series_sheet.py
+for the derived review. Keep 000003 as sole writer. No automatic likeness approval.
+
+At this checkpoint there were zero live charges for this roster. An isolated
+offline rehearsal passed all 18 simulated saves including label and pixel
+reconstruction. The next run must verify actual live credentials, service access
+and prior state before starting. Record real results separately. Prepare later
+eligible rosters under the same standing direction with reviewed release pins.
+Never rerun an uncertain transaction.
+
 ## December 22, 2026 · Reusable S3 reader deployed and qualified
 
 Mark approved deployment and reported a clean post-apply plan at Terraform
