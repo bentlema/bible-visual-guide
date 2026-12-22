@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "asriel",
+  "profile_version": 1,
+  "dispatch_id": "20261222-numbers-asriel-tahan-asriel-v1",
+  "charge_sha256": "1b32d769364015a548652194370faac7bc36addd1e51285e303ab0ac1b07e76e",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/4b20ff2e34afd5429beb4351008f0ae990f61937",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/asriel/mature-adult/v001/original.png",
+    "version_id": "3XqG5PkOTiRYJBDQTXcGC_sdV_bPlMfm",
+    "bytes": 3424269,
+    "sha256": "7edef2fa508046e30186ca7fd2de34a0814d4bfadfabcb9438b8ed9f38387ef5",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/asriel/mature-adult/v001/original.png",
+    "version_id": "3XqG5PkOTiRYJBDQTXcGC_sdV_bPlMfm",
+    "bytes": 3424269,
+    "sha256": "7edef2fa508046e30186ca7fd2de34a0814d4bfadfabcb9438b8ed9f38387ef5",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "a6590b9f-3e65-4fdd-9137-a807d75e0250",
+    "source_commit": "4b20ff2e34afd5429beb4351008f0ae990f61937",
+    "source_sha256": "1b32d769364015a548652194370faac7bc36addd1e51285e303ab0ac1b07e76e",
+    "issuer_commit": "5ac1efc7a6df46ba99dd965619ca52152440c92d",
+    "issuer_run": 51094514155,
+    "ticket_sha256": "310066dd82f4e59d8c8c82063b575297893ebb3372e0bc3c37658711b7b38a0d",
+    "verification_run": 51094883774,
+    "verification_commit": "c9305ea9a1b4f879e722c081bc1d545599aa2c19",
+    "verification_request_sha256": "e7df3bd33ca06d4e9ad8dc664014ad8ecbe8426fa4670ce9d55f59bcf9bdbc39"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-22T15:25:59.896699+00:00"
+}
