@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## December 22, 2026 · Asriel–Tahan sheet preparation blocked
+
+000003 started at 20:55:08 UTC. Guide 0e2b930e889883c3188cb798a7892ecd7e3b4c8d and private publisher a9482215d9a48e832eb36e0055932e8262f7e1bb had successful main checks and byte-identical release manifests. The eight receipt issuer and verifier run IDs matched successful jobs at their recorded commits. The guide has no sheet plan or packet receipt.
+
+The private publisher checkout failed Git HTTPS authentication in 2.65 seconds. The authorized connector could read pinned text and Actions evidence, but the reviewed batch reader prepare command requires the publisher Git objects for HEAD and the historical issuer commits. Resume sheet preparation with authorized access to that history, after checking both heads and outstanding branches and requests. This run made zero charges, native calls, batch-read requests, ticket requests, uploads or new saves. All eight likeness decisions remain pending.
+
 ## 2026-12-22T16:07:56.770Z · Engineering handover
 
 [Architecture and onboarding](architecture/README.md) now covers [operations](architecture/operations.md), [trust](architecture/security.md), [AWS state](architecture/infrastructure.md) and [historical procedures](archive/README.md). Documentation only. Guide c84c7eda9a5a4f5603d163ce98d76350dd0652a6 and publisher a9482215d9a48e832eb36e0055932e8262f7e1bb were the source checkpoints. [Asriel–Tahan](../production/portraits/20261222-numbers-asriel-tahan/receipts) reported eight charged and eight saved. 000003 remains enabled as sole Coordinator. No new decision, deployment or scheduling change. Reconcile live sheet progress against the production checkpoint below before any action. Never repeat the originals.
