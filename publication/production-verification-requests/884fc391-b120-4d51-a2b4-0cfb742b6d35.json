@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "884fc391-b120-4d51-a2b4-0cfb742b6d35",
+    "nonce": "7127a74a994f393b173a21eabd877aafcdcecfaa13ca6edaa1c1e7985d67ca60",
+    "sha256": "e6066d187e4c16fbae50a97c82e2ae900875ba13ee5c919366527a7c1e3fa7c7",
+    "size": 3292393,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261221-numbers-sheth-helek",
+      "asset_id": "gilead-son-of-machir-key",
+      "creative_version": 1
+    },
+    "source_commit": "c2690f5430ea90c05b4b7359c1d58e7f42460c3a",
+    "source_sha256": "119c3de65c0468a81335535c700fc1d59ecdce4ec43ea75bdde9ca700e8b3b29"
+  },
+  "version_id": "mmbyRhohDmNvgTSu7RcUrdVSxF9tNSES",
+  "issuer_commit": "ac691d7ca2bd6ffe5cd28f3aad0737998c250a28",
+  "issuer_run": 50974724063,
+  "ticket_sha256": "d268c79f30c57396ab6a92f8b73fafcb45b6d369ab038d3e7ae1712a9e6bcf8d",
+  "s3_request_id": "Y8X6RFD8XA821Q0V"
+}
