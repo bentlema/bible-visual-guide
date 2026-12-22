@@ -28,6 +28,8 @@ for packet in manifest["packets"]:
 PY
 ```
 
+When private Git HTTPS authentication is unavailable, the [authenticated snapshot procedure](../S3-BATCH-READER.md#authenticated-snapshot-for-offline-preparation) supplies verified Git objects for offline sheet preparation. Use the authorized connector for live request and workflow checks. The partial snapshot cannot establish complete history. The issuing workflow performs its own full checks. Use the configured HTTPS proxy tunnel where required for regional reads. Keep private material outside all Git worktrees, including parent directories.
+
 In another private directory obtain a full-history checkout of [publisher main](https://github.com/bentlema/bible-visual-guide-publisher/tree/main) using authorized GitHub access. From guide root run `cmp production/portraits/active-s3.json "$PUBLISHER/releases/batch-reader.json"` with PUBLISHER set to that checkout's absolute path. Success is silent. Refresh each clean checkout with `git fetch origin main` and `git merge --ff-only origin/main` on local main. Stop on local edits or divergence. Record both SHAs, the [handoff](../CURRENT-HANDOFF.md), open staging branches and outstanding requests. Check live Actions on those SHAs. Status alone cannot establish that a remote workflow succeeded.
 
 ### Trace a known save
