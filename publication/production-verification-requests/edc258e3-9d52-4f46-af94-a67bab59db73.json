@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "edc258e3-9d52-4f46-af94-a67bab59db73",
+    "nonce": "74280ee4be79d236bcda80cfb89c4e27a74d68d3098f9abdbd79e8383f614b5c",
+    "sha256": "e0b3d81af72e778bc4c468df12a26ca8ce4234073470d067f0b445aa54562bda",
+    "size": 3612807,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261222-numbers-asriel-tahan",
+      "person_id": "becher-son-of-ephraim",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "b2dddab58b1ba08290d0f9fabdc5d88b971c1659",
+    "source_sha256": "a480f270a366c49a97e06ae31668d5582576e65cf1be399db58ad44994317c9f"
+  },
+  "version_id": "t9S.eIX_eh4it4BGIMrtbm2hoKpdNwK1",
+  "issuer_commit": "d89f36fcc135d34ad94c5a4273a602f366ba8d51",
+  "issuer_run": 51103250485,
+  "ticket_sha256": "07e94feaf8245cc63b8ff7ae389791f5f155a0d51ba1045b9c3ab352d5e50b30",
+  "s3_request_id": "1AHJ23QJZDZJ6CMF"
+}
