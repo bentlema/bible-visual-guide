@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "5eddb2a2-3b0f-4d86-87a2-d2ab573235d0",
+    "nonce": "08c17c44caf7e4006f6014dc4d6158c9c8944d91786d624c8e89d36531d6dd38",
+    "sha256": "f2abeddd17170b594d837ed53bcc707255d17e72fdfdb6dfc35f36070ca709e6",
+    "size": 3588717,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261221-numbers-sheth-helek",
+      "person_id": "gilead-son-of-machir",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "0fa957a43ae9afbaae323a3069a203af024affbf",
+    "source_sha256": "c72d284b03102a49150a2c70943abd1ec6328b4c8bea0288a7167101d185ecf8"
+  },
+  "version_id": "_IAVGuwXqvDz9nIio6Z2j8gCo..SE_pR",
+  "issuer_commit": "f3f2f319404b33cd27cc1fa58e7f1e65311c6a60",
+  "issuer_run": 50947195524,
+  "ticket_sha256": "b04e543c13de2f31e7648ef172c4b56e51302af3551e56269b6adebe39f8bd1a",
+  "s3_request_id": "XK9QQXPJKR45BK7Y"
+}
