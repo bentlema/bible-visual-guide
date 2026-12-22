@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "cozbi-daughter-of-zur",
+  "profile_version": 1,
+  "dispatch_id": "20261221-numbers-sheth-helek-cozbi-daughter-of-zur-v1",
+  "charge_sha256": "9d66b71616b5373b3d22479e6a1deae4f951ec69e5832a3b5f6d7d51978c307f",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/119b259d75a0e323920de7c2a60f96d20dc627a6",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/cozbi-daughter-of-zur/adult/v001/original.png",
+    "version_id": "8q7RfWSfD7iyd8BRXHCgUYZJUJlsTOX3",
+    "bytes": 3298690,
+    "sha256": "46d14c73b44b4ef6bfc1754269f46cf9654a9b009548e49466768d2d55ddafb8",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/cozbi-daughter-of-zur/adult/v001/original.png",
+    "version_id": "8q7RfWSfD7iyd8BRXHCgUYZJUJlsTOX3",
+    "bytes": 3298690,
+    "sha256": "46d14c73b44b4ef6bfc1754269f46cf9654a9b009548e49466768d2d55ddafb8",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "82d43fd3-d5ba-49bb-8c72-217bc94ae694",
+    "source_commit": "119b259d75a0e323920de7c2a60f96d20dc627a6",
+    "source_sha256": "9d66b71616b5373b3d22479e6a1deae4f951ec69e5832a3b5f6d7d51978c307f",
+    "issuer_commit": "4c9f1a4fdffa5d819e340046f9ad503ba0b5ab90",
+    "issuer_run": 50946008662,
+    "ticket_sha256": "6e56249f9e54ee0930dbf72d40cfc69e572d5d2007c56b4f7c1e1d2aa5af2819",
+    "verification_run": 50946332925,
+    "verification_commit": "8398d4d0f5fa281fe47647bb93ac3cf99526123b",
+    "verification_request_sha256": "1bd3da008140fcb15ab6bd602ec4f0db35bdea3a28be0bc8bcf2bb55705e5c47"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-22T01:38:35.277879+00:00"
+}
