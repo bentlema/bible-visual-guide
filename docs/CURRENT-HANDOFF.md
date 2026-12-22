@@ -1,5 +1,19 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T04:24:09.808Z · Sheth through Helek ready for visual review, publication held
+
+All ten derived files match the independent reconstruction. The asset plan is at
+c2690f5430ea90c05b4b7359c1d58e7f42460c3a. Mark can review the private sheet and
+individual keys now. Sheth is approved and the other seven await likeness review.
+
+The first Sheth key request failed during validation before AWS credentials, ticket
+issuance or PUT. No derived assets have been uploaded. Publisher #11 merged at
+a488a06 to ignore merges inheriting an unchanged ticket directory from one parent.
+The failed request remains recorded. Hold for Mark's explicit decision on one fresh
+request for that identical key. No automatic ticket retry, PUT, redraw or new roster.
+Keep scheduled writers out of this transaction. Resume in order only after reconciling
+the failed request. Require independent verification of all ten objects before closing.
+
 ## 2026-12-22T04:18:06.974Z · Live reader verified and ten review files released
 
 Mark approved deployment and completion of the first comparison. He reported a successful
