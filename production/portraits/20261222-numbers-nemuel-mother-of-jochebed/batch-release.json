@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "scope": "20261222-numbers-nemuel-mother-of-jochebed",
+  "decision": "approved",
+  "new_portraits": [
+    "nemuel-son-of-eliab",
+    "mahlah-daughter-of-zelophehad",
+    "noah-daughter-of-zelophehad",
+    "hoglah-daughter-of-zelophehad",
+    "milcah-daughter-of-zelophehad",
+    "tirzah-daughter-of-zelophehad",
+    "eran",
+    "mother-of-jochebed"
+  ],
+  "per_run_ceiling": 24,
+  "max_new_calls": 8,
+  "per_person": 1,
+  "pins": {
+    "docs/portrait-authorizations/20261222-numbers-nemuel-mother-of-jochebed.json": "288f1d67761cb91fb88a177d320cf835a62e03fecd1b9db5123e3eb4f993324a",
+    "docs/portrait-authorizations/20261222-numbers-nemuel-mother-of-jochebed-inputs.json": "9e7cb09ac742f6010e970220393db69d8ac3e3816ca74c9a7b069f9f76ef6d74",
+    "art-direction/character-registry/numbers-v1.json": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098",
+    "scripts/series_policy.py": "5f51b193449ccb4463f940ff5acf6c4549516c7358796a199388ca9c2fd4fe02",
+    "scripts/series_producer.py": "3672a6c992acecc85b5a4dad4d662bc461a0111db449ddd96607149f4f649f2c",
+    "scripts/series_sheet.py": "d62e4965f518b4539db26ff3fc7652d5b4a064e619f96835a1f797f89a7a88aa",
+    "scripts/series_protocol.py": "af5e22b63a2e23db7fd1162f1f17c116ff30514cb2dc0738bdb54e822ddf7c5f",
+    "scripts/verify_series_asset.py": "b2ca4d1932ab61cdcd16cab69b96e56955212405c7e06cc0b08f52a4ec03a78f",
+    "scripts/numbers_packet.py": "632bcf712525684c7a615cc1a1acda73dee1680dd9ab3de9d7f1650a1a07dd2d",
+    "scripts/new_book_portraits.py": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+    "scripts/s3_pair.py": "9c3cb2d068996803a2df0aeee279967e095b297eb247bd0fd2e81bfe62a226d5",
+    "scripts/packet_history.py": "af09775a9d189d2e587d5868b0bc8fb32b55f580bdf513fb1cafbfd4c8d5295f",
+    "scripts/s3_numbers_packet.py": "df7b9bb19756ab535517158c94d287e4077b042065f9372550533d41bea17529",
+    "scripts/production_asset_protocol.py": "33aeaca78efc25ef94c42b0a78f887c03219e76594365bba022571165b5370d5",
+    "scripts/verify_production_asset.py": "f1047acf8731adf354695558a3253915dadf9f9844644e7e594cd907f65b918d",
+    "scripts/verify_s3_sheet.py": "181b32a04c260233b66a4a231bb25974f1d4bb9e5e393c4aaceabe08d19ac30b",
+    "scripts/new_book_portrait_keys.py": "4462dc426431da696cdd824253233409f883a87cf0b1aeedb8c57926d1f5f71f",
+    "scripts/portrait_key.py": "cf99ff3820b05efb5d25dc816fb922107d814a7014c0c455f0268c31a2375ae6",
+    "scripts/series_release.py": "dab4b59db5582cb16b4772a16505e6033f9ecd51adeb39b3df4b940958d452fe",
+    "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/review.json": "13ccdc7fd3ade742b183747ca97dff122c4e89d0637c9148908aa1dbf7642283",
+    "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/storage-plan.json": "68e609d19a06c0bbe3b283176df93852dd198274333e3ce8be105623d8ef8c11"
+  },
+  "derived": [
+    "nemuel-son-of-eliab-key",
+    "mahlah-daughter-of-zelophehad-key",
+    "noah-daughter-of-zelophehad-key",
+    "hoglah-daughter-of-zelophehad-key",
+    "milcah-daughter-of-zelophehad-key",
+    "tirzah-daughter-of-zelophehad-key",
+    "eran-key",
+    "mother-of-jochebed-key",
+    "comparison",
+    "preview"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "scope": "20261222-numbers-nemuel-mother-of-jochebed",
+  "decision": "approved",
+  "reviewer": "000003 Visual Bible Coordinator",
+  "authorization_blob": "3456abf89ae98a0576769f8d26fd265fa5f04baf",
+  "inputs_blob": "e4536be690c6d2df8e6d4f929e80200e6fd81f27",
+  "adapter_sha256": "632bcf712525684c7a615cc1a1acda73dee1680dd9ab3de9d7f1650a1a07dd2d",
+  "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+  "scope_of_review": "Eligibility, roster, prompt, Scripture and metadata only. Likeness pending."
+}

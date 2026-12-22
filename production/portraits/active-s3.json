@@ -4,46 +4,46 @@
   "decision": "approved",
   "packets": [
     {
-      "scope": "20261222-numbers-asriel-tahan",
-      "release_sha256": "036e404355cd6c6a3a5b1dc317ff8e6d4603d54f79b28dae24f6e284ea3098f2",
+      "scope": "20261222-numbers-nemuel-mother-of-jochebed",
+      "release_sha256": "c4d2fe72be729da06b38f3ab541a1c78a5eda26b70274caff975a6e38f2ea0b0",
       "members": [
         [
-          "asriel",
+          "nemuel-son-of-eliab",
           "mature-adult",
           1
         ],
         [
-          "shechem-son-of-gilead",
+          "mahlah-daughter-of-zelophehad",
           "mature-adult",
           1
         ],
         [
-          "shemida",
+          "noah-daughter-of-zelophehad",
           "mature-adult",
           1
         ],
         [
-          "hepher-son-of-gilead",
+          "hoglah-daughter-of-zelophehad",
           "mature-adult",
           1
         ],
         [
-          "zelophehad",
+          "milcah-daughter-of-zelophehad",
           "mature-adult",
           1
         ],
         [
-          "shuthelah",
+          "tirzah-daughter-of-zelophehad",
           "mature-adult",
           1
         ],
         [
-          "becher-son-of-ephraim",
+          "eran",
           "mature-adult",
           1
         ],
         [
-          "tahan",
+          "mother-of-jochebed",
           "mature-adult",
           1
         ]

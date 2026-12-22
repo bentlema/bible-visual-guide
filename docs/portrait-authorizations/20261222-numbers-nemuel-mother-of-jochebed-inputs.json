@@ -1,0 +1,80 @@
+{
+  "scope": "20261222-numbers-nemuel-mother-of-jochebed",
+  "source_commit": "5e73fd8be0b7fab91f2b97e2433cb52e6231448d",
+  "groups": [
+    [
+      {
+        "person_id": "nemuel-son-of-eliab",
+        "name": "Nemuel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/nemuel-son-of-eliab/profile",
+        "reference": "Numbers 26:9",
+        "prompt": "Nemuel. Identity at Numbers 26:9. Son of Eliab and brother of Dathan and Abiram, of Reuben. Appearance, age, pose and costume are editorial choices. Oval face with wide-set brows. Thick curls. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. A straight nose with a high bridge, a short boxed beard and a slight crease above the left brow. Face three quarters right in an umber mantle. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "mahlah-daughter-of-zelophehad",
+        "name": "Mahlah",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/mahlah-daughter-of-zelophehad/profile",
+        "reference": "Numbers 26:33",
+        "prompt": "Mahlah. Identity at Numbers 26:33. Daughter of Zelophehad who stands with her sisters to petition for an inheritance. Named in the account of the inheritance of Zelophehad’s daughters. Appearance, age, pose and costume are editorial choices. Rounded chin with level brows. Thick curls. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. A short upturned nose, full cheeks and a steady forward gaze. Gather the curls low. Dress in madder red. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "noah-daughter-of-zelophehad",
+        "name": "Noah",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/noah-daughter-of-zelophehad/profile",
+        "reference": "Numbers 26:33",
+        "prompt": "Noah. Identity at Numbers 26:33. Daughter of Zelophehad who stands with her sisters to petition for an inheritance. Named in the account of the inheritance of Zelophehad’s daughters. Appearance, age, pose and costume are editorial choices. Long jaw with arched brows. Wavy dark hair. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. A narrow nose and a long upper lip. Part the waves to the side. Look gently left in a blue-grey mantle. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "hoglah-daughter-of-zelophehad",
+        "name": "Hoglah",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/hoglah-daughter-of-zelophehad/profile",
+        "reference": "Numbers 26:33",
+        "prompt": "Hoglah. Identity at Numbers 26:33. Daughter of Zelophehad who stands with her sisters to petition for an inheritance. Named in the account of the inheritance of Zelophehad’s daughters. Appearance, age, pose and costume are editorial choices. Angular jaw with level brows. Thick curls. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. A broad nose with a soft tip and deeply set eyes. Turn slightly right, the curls drawn back from the temples. Use olive wool. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "milcah-daughter-of-zelophehad",
+        "name": "Milcah",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/milcah-daughter-of-zelophehad/profile",
+        "reference": "Numbers 26:33",
+        "prompt": "Milcah. Identity at Numbers 26:33. Daughter of Zelophehad who stands with her sisters to petition for an inheritance. Named in the account of the inheritance of Zelophehad’s daughters. Appearance, age, pose and costume are editorial choices. Rounded chin with level brows. Loose waves. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. A shallow cleft in the chin and a small bow-shaped mouth. Frame the face with the loose waves. Look forward in russet wool. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "tirzah-daughter-of-zelophehad",
+        "name": "Tirzah",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/tirzah-daughter-of-zelophehad/profile",
+        "reference": "Numbers 26:33",
+        "prompt": "Tirzah. Identity at Numbers 26:33. Daughter of Zelophehad who stands with her sisters to petition for an inheritance. Named in the account of the inheritance of Zelophehad’s daughters. Appearance, age, pose and costume are editorial choices. Broad forehead with arched brows. Thick curls. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. A pronounced nasal bridge and tapered chin. Gather curls at the nape, turn to the left and use pale ochre wool. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "eran",
+        "name": "Eran",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/eran/profile",
+        "reference": "Numbers 26:36",
+        "prompt": "Eran. Identity at Numbers 26:36. Named in the line of Shuthelah in the census genealogy. Appearance, age, pose and costume are editorial choices. Broad forehead with high cheekbones. Loose waves. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. A long straight nose and a short wavy beard. Show the cheekbones in side light against a slate-blue mantle. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "mother-of-jochebed",
+        "name": "Mother of Jochebed",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/mother-of-jochebed/profile",
+        "reference": "Numbers 26:59",
+        "prompt": "Mother of Jochebed. Identity at Numbers 26:59. Bore Jochebed to Levi in Egypt. The KJV supplies “her mother”; the verse gives no personal name. Appearance, age, pose and costume are editorial choices. Oval face with arched brows. Loose waves. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. Fine lines beside the eyes, a slightly hooked nose and silver at the temples. Look to the right in an undyed flax-coloured mantle. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      }
+    ]
+  ]
+}

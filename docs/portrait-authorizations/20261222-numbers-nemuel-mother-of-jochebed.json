@@ -1,0 +1,35 @@
+{
+  "id": "20261222-numbers-nemuel-mother-of-jochebed",
+  "source_commit": "5e73fd8be0b7fab91f2b97e2433cb52e6231448d",
+  "owner_direction": "Mark directed 000003 to prepare subsequent reviewed releases under the standing December 22 production direction, with one writer and a 24-call ceiling.",
+  "owner": "Mark Bentley",
+  "date": "2026-12-22",
+  "max_calls": 8,
+  "per_person": 1,
+  "batch": [
+    {
+      "book": "numbers",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "ids": [
+        "nemuel-son-of-eliab",
+        "mahlah-daughter-of-zelophehad",
+        "noah-daughter-of-zelophehad",
+        "hoglah-daughter-of-zelophehad",
+        "milcah-daughter-of-zelophehad",
+        "tirzah-daughter-of-zelophehad",
+        "eran",
+        "mother-of-jochebed"
+      ]
+    }
+  ],
+  "stages": {
+    "nemuel-son-of-eliab": "mature-adult",
+    "mahlah-daughter-of-zelophehad": "mature-adult",
+    "noah-daughter-of-zelophehad": "mature-adult",
+    "hoglah-daughter-of-zelophehad": "mature-adult",
+    "milcah-daughter-of-zelophehad": "mature-adult",
+    "tirzah-daughter-of-zelophehad": "mature-adult",
+    "eran": "mature-adult",
+    "mother-of-jochebed": "mature-adult"
+  }
+}

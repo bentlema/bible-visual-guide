@@ -1,0 +1,44 @@
+{
+  "scope": "20261222-numbers-nemuel-mother-of-jochebed",
+  "decision": "approved",
+  "reviewer": "000003 Visual Bible Coordinator",
+  "authorization_blob": "3456abf89ae98a0576769f8d26fd265fa5f04baf",
+  "inputs_blob": "e4536be690c6d2df8e6d4f929e80200e6fd81f27",
+  "schema": 1,
+  "adapter_sha256": "3672a6c992acecc85b5a4dad4d662bc461a0111db449ddd96607149f4f649f2c",
+  "protocol_sha256": "af5e22b63a2e23db7fd1162f1f17c116ff30514cb2dc0738bdb54e822ddf7c5f",
+  "creatives": {
+    "nemuel-son-of-eliab": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "mahlah-daughter-of-zelophehad": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "noah-daughter-of-zelophehad": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "hoglah-daughter-of-zelophehad": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "milcah-daughter-of-zelophehad": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "tirzah-daughter-of-zelophehad": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "eran": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "mother-of-jochebed": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    }
+  }
+}
