@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T16:06:07.419Z · Eight Asriel–Tahan originals verified
+
+000003 started December 22 at 15:46:32 UTC. Guide main began at 9a8ea84 and private publisher main at 7612cc2. Both manifests matched. The four earlier original receipts matched their successful first-attempt signer and verifier runs. The regional S3 HEAD passed on attempt one, and the 515-byte private transport probe matched its pinned digest after lossless transfer.
+
+Four new charges, four native calls, four exact private PNGs, four accepted conditional PUTs and four independently verified saves this run. Pair charges 979995a63a09177c979ce5003bd92fd107280778 and b2dddab58b1ba08290d0f9fabdc5d88b971c1659. The paired calls overlapped. Charge through both receipt readbacks took about eight minutes for the second pair completed in this run and about eight minutes for the first.
+
+| Person | Native call UTC | Original bytes | Issuer | Exact-version verifier |
+| --- | --- | ---: | --- | --- |
+| zelophehad | 15:51:10–15:51:28 | 3627935 | [issuer 51101500519](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51101500519) | [verifier 51101891982](https://github.com/bentlema/bible-visual-guide/actions/runs/51101891982) |
+| shuthelah | 15:51:10–15:51:47 | 3460821 | [issuer 51102018387](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51102018387) | [verifier 51102401037](https://github.com/bentlema/bible-visual-guide/actions/runs/51102401037) |
+| becher-son-of-ephraim | 15:58:56–15:59:14 | 3612807 | [issuer 51103250485](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51103250485) | [verifier 51103666518](https://github.com/bentlema/bible-visual-guide/actions/runs/51103666518) |
+| tahan | 15:58:56–15:59:34 | 3717318 | [issuer 51103792543](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51103792543) | [verifier 51104240377](https://github.com/bentlema/bible-visual-guide/actions/runs/51104240377) |
+
+All eight distinct originals verified on guide main 8cfcc734654f92d16402588a0d9cb1e850f55023; publisher main a9482215d9a48e832eb36e0055932e8262f7e1bb. The active release has no unused generation slots. All eight likenesses await the complete review packet. The private batch-read history and guide sheet plan, requests and receipt were reconciled. The single sheet read is unspent. At the observed publication pace, the remaining run window was too short to publish the eight keys, comparison and preview. Resume with a fresh uninterrupted publication window, both green mains, the private production_batch_reader.py prepare command and the S3 series sheet procedure. Preserve every original and keep Sheth–Helek closed.
+
 ## 2026-12-22T15:37:58.709Z · Asriel–Tahan production checkpoint
 
 000003 began at 15:14:12 UTC on December 22. The matching release manifests, approved inputs, private transport and regional S3 checks passed. Guide main at this checkpoint is c3c26e8a80a7c5d2c947526672d873f5c80828e4 and private publisher main is 7612cc27478c28f38808231498f2e8853fdafc1d.
