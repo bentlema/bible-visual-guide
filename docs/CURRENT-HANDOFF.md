@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T01:46:47Z · Six of eight Numbers originals verified
+
+Run started 01:28:37 UTC. Source checkpoint a81b0eb21d9b8ea1d4fefdcb4f26ff70d345ff1f; private publisher main f3f2f319404b33cd27cc1fa58e7f1e65311c6a60. Four new charges, four native calls, four conditional PUTs and four ordered receipts. The earlier Sheth and Zimri originals were carried forward. Each independent first-attempt verifier checked the exact version, PNG length and SHA-256, MIME, AES256 and denied unversioned HEAD. All six receipts passed local saved-record verification. Likeness review remains pending for the five after Sheth.
+
+| Portrait | Native call UTC (start–end) | Bytes | Independent readback |
+| --- | --- | ---: | --- |
+| Salu | 01:32:14.553–01:32:48.702 | 3,406,449 | [50946040924](https://github.com/bentlema/bible-visual-guide/actions/runs/50946040924) |
+| Cozbi | 01:32:14.553–01:32:31.195 | 3,298,690 | [50946332925](https://github.com/bentlema/bible-visual-guide/actions/runs/50946332925) |
+| Zur | 01:40:13.137–01:40:28.653 | 3,441,354 | [50947228831](https://github.com/bentlema/bible-visual-guide/actions/runs/50947228831) |
+| Gilead | 01:40:13.151–01:40:45.140 | 3,588,717 | [50947428899](https://github.com/bentlema/bible-visual-guide/actions/runs/50947428899) |
+
+Charge commits 119b259 and 0fa957a reached verified pair completion in 8m10s and 7m13s. The two renders overlapped by 16.6s and 15.5s respectively. Second issuer and first verifier workflow windows overlapped by 19s and 18s. Salu’s initial main readback was inconclusive. The exact staged SHA, single parent, request bytes, main and successful verifier were reconciled by readback. Neither generation nor upload was repeated.
+
+Next eligible pair is Jeezer and Helek, both uncharged. At pair completion only 6m50s remained in the elapsed budget, shorter than either measured pair. Use fresh preflight at the next opportunity. Retain the 24-call ceiling, one attempt per person, reader hold and first-sheet review gate. No comparison production or IAM changes.
+
 ## December 21 · Approved fast validation and two-portrait pipeline
 
 Mark requested both phases immediately with the same Coordinator and 24-call ceiling. Follow
