@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "helek",
+  "profile_version": 1,
+  "dispatch_id": "20261221-numbers-sheth-helek-helek-v1",
+  "charge_sha256": "41439fc7176a8b68e000325383e2927b7ec1a5531fb1b8cb18dbdd253ad79597",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2390156ff8fed92034ac663985fa540144f234c5",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/helek/mature-adult/v001/original.png",
+    "version_id": "xujjb8KP9oL2M8cxROYUwTyJyFdsrG5G",
+    "bytes": 3479661,
+    "sha256": "58ec22f8e24f69dd980202b421c967b23b0f3b07273da6de5ba87b96ca2ec797",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/helek/mature-adult/v001/original.png",
+    "version_id": "xujjb8KP9oL2M8cxROYUwTyJyFdsrG5G",
+    "bytes": 3479661,
+    "sha256": "58ec22f8e24f69dd980202b421c967b23b0f3b07273da6de5ba87b96ca2ec797",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "8b5c6105-9d75-42af-b970-c8d2ddd69515",
+    "source_commit": "2390156ff8fed92034ac663985fa540144f234c5",
+    "source_sha256": "41439fc7176a8b68e000325383e2927b7ec1a5531fb1b8cb18dbdd253ad79597",
+    "issuer_commit": "91315279d04a212a87b73d2b6a2d757d71d49e19",
+    "issuer_run": 50959890676,
+    "ticket_sha256": "a21d15399471fb6033d00c5a5323c870aeabc8a8c3ec50f9c5dee5d38ad0ed51",
+    "verification_run": 50960174105,
+    "verification_commit": "7277829c9b88121d61c4e5631df74221b92bd2b6",
+    "verification_request_sha256": "3346b25f8005559e52417ae6f6d427a107e60212d7b62b9e0f086f8ae7356c97"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-22T03:08:58.302477+00:00"
+}
