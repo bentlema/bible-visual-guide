@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "609c00fb-ba98-4b3c-b326-065da05a0a64",
+    "nonce": "ab7a20bcb925ef3004c3897d4ec3dae2792d17c7f11bb2c56dae3a7c25a5cf53",
+    "sha256": "e77f1e07ae00d3ef93dbd0925c1c43a5fe0aaaaba2495196e3cfa296f3af4628",
+    "size": 3445772,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261221-numbers-sheth-helek",
+      "person_id": "jeezer",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "2390156ff8fed92034ac663985fa540144f234c5",
+    "source_sha256": "4d9d99f0806a730c32003a4ecb71194c8c0c6d8e82aa9674bb41442cf2af481c"
+  },
+  "version_id": "kyAOOSEdfM94rpGonXdYiVCl6jEN3MND",
+  "issuer_commit": "33f12df224be979c4b8bf17fa3ac9bd10e9fc555",
+  "issuer_run": 50959573483,
+  "ticket_sha256": "4290da904cf8729ab5b839e666a6aac0d071b7930280f9b2466e0efaa7dca3f6",
+  "s3_request_id": "X26TVZSAWH89F0GG"
+}
