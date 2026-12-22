@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "9bad0a28-2901-49bc-950c-acf9d93df43c",
+    "nonce": "d662c59f260132c273c002f9b357d1fc5640d8a0bed1a89dba04a7cabb234226",
+    "sha256": "90255783a56626bc942d969be3d8e9da42cf9010b82a40e10fc2ac63b75ba30f",
+    "size": 3159522,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261222-numbers-asriel-tahan",
+      "asset_id": "shechem-son-of-gilead-key",
+      "creative_version": 1
+    },
+    "source_commit": "e6a04bbbefdb0f242e8988552e36d0a827ee7574",
+    "source_sha256": "ae8320f57559c80b6e3eb7eb6839d44a057577b05a8e6a7ba87465b92ad38cf9"
+  },
+  "version_id": "fQAOK3zNlFm7K2LeMQsLz3kIXEZOtZ9n",
+  "issuer_commit": "2814fa89774b3e7bd2bc48c37485f2f09d8df6ed",
+  "issuer_run": 51194986592,
+  "ticket_sha256": "e3b486b7598e2cd01114577f26ca7d41c1c82ae5dcfe53ec1380a07c3d8f4ad0",
+  "s3_request_id": "ZY5X73DN9ZEAFER0"
+}
