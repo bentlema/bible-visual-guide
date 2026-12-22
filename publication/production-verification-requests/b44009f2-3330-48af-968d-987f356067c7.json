@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "b44009f2-3330-48af-968d-987f356067c7",
+    "nonce": "edb651c337e089da1a7b5dd3e6264577565e94d5e53ee38af0e3301f4cbcea57",
+    "sha256": "86502f43bf241b3fb33bb8aa092d9fcac1b597185d79bee34c3afac2df549df0",
+    "size": 3162048,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261221-numbers-sheth-helek",
+      "asset_id": "jeezer-key",
+      "creative_version": 1
+    },
+    "source_commit": "c2690f5430ea90c05b4b7359c1d58e7f42460c3a",
+    "source_sha256": "119c3de65c0468a81335535c700fc1d59ecdce4ec43ea75bdde9ca700e8b3b29"
+  },
+  "version_id": "tCJk6k41PyQbEIslZq9SsXtjGw6S1XUe",
+  "issuer_commit": "4591ad95ebdd3f4587c7b0bd6c9835e44e70e6f3",
+  "issuer_run": 50975129927,
+  "ticket_sha256": "03529bdd585ef178462702f5e0fb62302c35920bdfdba6a4a2f71765bb3e234c",
+  "s3_request_id": "9A3CY6HSZC009CSY"
+}
