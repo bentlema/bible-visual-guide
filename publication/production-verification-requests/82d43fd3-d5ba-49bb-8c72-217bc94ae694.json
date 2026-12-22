@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "82d43fd3-d5ba-49bb-8c72-217bc94ae694",
+    "nonce": "639c3feb0191d6459d87da862cbee45f7ef09275e8a0adbc083aeae130106784",
+    "sha256": "46d14c73b44b4ef6bfc1754269f46cf9654a9b009548e49466768d2d55ddafb8",
+    "size": 3298690,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261221-numbers-sheth-helek",
+      "person_id": "cozbi-daughter-of-zur",
+      "stage_id": "adult",
+      "creative_version": 1
+    },
+    "source_commit": "119b259d75a0e323920de7c2a60f96d20dc627a6",
+    "source_sha256": "9d66b71616b5373b3d22479e6a1deae4f951ec69e5832a3b5f6d7d51978c307f"
+  },
+  "version_id": "8q7RfWSfD7iyd8BRXHCgUYZJUJlsTOX3",
+  "issuer_commit": "4c9f1a4fdffa5d819e340046f9ad503ba0b5ab90",
+  "issuer_run": 50946008662,
+  "ticket_sha256": "6e56249f9e54ee0930dbf72d40cfc69e572d5d2007c56b4f7c1e1d2aa5af2819",
+  "s3_request_id": "1SCRFFYK5GYPA1NA"
+}
