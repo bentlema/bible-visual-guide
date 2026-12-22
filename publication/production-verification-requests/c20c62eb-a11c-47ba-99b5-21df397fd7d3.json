@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "c20c62eb-a11c-47ba-99b5-21df397fd7d3",
+    "nonce": "b990e1c5e699c03b8a40dff443601018124e9f4699f1c9da87ff2c285363cc86",
+    "sha256": "dd372ee124434c274c49ab7c6997e48713fdec4aceb83c64eea33aa65891ccf2",
+    "size": 3044740,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261221-numbers-sheth-helek",
+      "asset_id": "cozbi-daughter-of-zur-key",
+      "creative_version": 1
+    },
+    "source_commit": "c2690f5430ea90c05b4b7359c1d58e7f42460c3a",
+    "source_sha256": "119c3de65c0468a81335535c700fc1d59ecdce4ec43ea75bdde9ca700e8b3b29"
+  },
+  "version_id": "Jg5LNySI3t3vTvQjt4RGW5Cf6LiWRZgQ",
+  "issuer_commit": "51ac2ebf31795c274d831a45002e1bcb34b7ac41",
+  "issuer_run": 50973916738,
+  "ticket_sha256": "444eb44fe2d87d8e75a67bc7fa68e68dbca348ed7d280b1de2f68a7db2c5ccba",
+  "s3_request_id": "XVESW712EVZDNGJK"
+}
