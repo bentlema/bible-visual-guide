@@ -1,5 +1,7 @@
 # Continue portrait production while reviews wait
 
+> **Historical scope.** Limits and commands below describe an earlier phase. For current portraits follow the [S3 series](S3-SERIES.md) and [live handoff](CURRENT-HANDOFF.md). See the [archive index](archive/README.md) for replacements.
+
 Owner decision: December 13, 2026, Boise. [Recorded direction](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7688875119). Mark wants independent people rendered continuously within the existing finite Genesis/Exodus authorization, even when ten or more portraits await his morning review. This supersedes any earlier interpretation that all likeness decisions or the next concurrency trial must finish before unrelated first portraits can proceed.
 
 ## Separate production from approval

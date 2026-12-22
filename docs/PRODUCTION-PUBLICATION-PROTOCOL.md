@@ -1,12 +1,10 @@
 # Production publication protocol
 
-See [the bounded successor procedure](S3-FIRST-BATCH.md) for the first complete comparison. The original one-call authorization remains closed. A separately pinned release is required.
+Use this transaction for each authorized original and each planned derivative in the [S3 series](S3-SERIES.md). Confirm the [handoff](CURRENT-HANDOFF.md), matching manifests, clean history, limits and actual prior runs. The [single-call qualification](archive/README.md) and Sheth–Helek packet are closed. All eight likenesses were approved. A previous request never authorizes another upload.
 
-**Sheth adult v001 is complete and approved.** The one-call allowance is spent. The other seven entries remain held. No more calls or tickets under this scope. Consult [the handoff](CURRENT-HANDOFF.md) before any future work. The following describes the qualification and controls.
+## Stage metadata
 
-## Single-call qualification on December 21
-
-The [Sheth scope](portrait-authorizations/20261221-numbers-sheth-helek.json) permits one approved first portrait only. The remaining seven rows and all derived work are held. Follow the [producer procedure](S3-NUMBERS-PRODUCER.md). Keep every transaction to one regular metadata file and one parent. Check every proposal before Git object creation, including handoffs.
+Validate the exact inline proposal with the [media guard](OFF-GIT-MEDIA-GUARD.md) before creating any remote object. Use one parent. A pair charge adds exactly the two ordered charges together. Publish original verification requests and original receipts individually. Use the exact subject prefix `S3 pair - ` for those three transaction types only. Keep the sheet plan, each derived verification request and final receipt separate. Use the [batch reader](S3-BATCH-READER.md) for reads.
 
 Stage the exact commit on a unique media-stage/ branch from verified main. For a private ticket the exact branch must be `media-stage/production-<request_id>` using the request's lowercase UUID. Inspect the successful first-attempt guard on the staging push and SHA. Wait at least two seconds after success. Recheck that main still equals the parent. Fast-forward main with an expected-head non-force update to the same SHA. Never use a merge commit for a charge, ticket request or verifier request. Stop and reconcile on changed parent or an uncertain result.
 
@@ -14,7 +12,7 @@ The private publisher checks its prior successful staging run before starting th
 
 ## Protocol
 
-Initial scope is Numbers individual PNG portraits and PNG/JPEG derived comparison keys. The shared Python contract is byte-identical in both repos. The producer prepares a metadata-only charge **before generation** with the existing authorization and prompt pins plus `storage` containing `backend: "s3"`, canonical `key`, `stage_id` and integer `creative_version`. The exact immutable charge commit and SHA-256 become provenance. For derived comparison keys, create a metadata-only asset plan at `production/portraits/keys/<packet-id>/asset-plan.json` pinning each key, byte count, digest, MIME type and packet ID; production adapter must derive this from verified member originals and source manifest.
+The series covers released individual PNG portraits and PNG/JPEG review assets. The shared Python contract is byte-identical in both repos. The producer prepares a metadata-only charge **before generation** with the existing authorization and prompt pins plus `storage` containing `backend: "s3"`, canonical `key`, `stage_id` and integer `creative_version`. The exact immutable charge commit and SHA-256 become provenance. For derived comparison keys, create a metadata-only asset plan at `production/portraits/keys/<packet-id>/asset-plan.json` pinning each key, byte count, digest, MIME type and packet ID; production adapter must derive this from verified member originals and source manifest.
 
 After one existing authorized generation, retain exact bytes in private scratch, verify image decode and compute length/hash. Request one private ticket with schema 1, purpose `production-asset-upload`, UUID4 request ID, 64-hex nonce, SHA-256, size, content_type, structured asset descriptor, source_commit, source_sha256. The target is **derived**, not caller-supplied. Exact private metadata-only request at `requests/production-tickets/<uuid>.json` triggers the owner-main signer; it validates pinned public metadata before OIDC and privately delivers one 600-second signed conditional PUT. Consume one ticket, validate scope/identity/request hash/expiry and exact bytes, PUT once. If uncertain, retain original and reconcile; do not repeat blindly, commit media or regenerate.
 

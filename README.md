@@ -6,15 +6,21 @@ A growing collection of Scripture-grounded paintings, with a resumable productio
 
 [Private gallery and artwork recovery](docs/S3-ACCESS.md) explains how to open the offline collection, retrieve one painting by its former path, or recover Sheth by exact version. The private archive includes all 1,247 historical artwork paths. New work has separate S3 receipts. The text in older reviews uses paths within that restored folder.
 
-## Production status
+## Engineering and production
 
-[Current handoff](docs/CURRENT-HANDOFF.md) · [S3 transition](docs/S3-TRANSITION.md) · [Publication protocol](docs/PRODUCTION-PUBLICATION-PROTOCOL.md) · [Media guard](docs/OFF-GIT-MEDIA-GUARD.md)
+**[High-level architecture and engineer onboarding](docs/architecture/README.md)** · [Current handoff](docs/CURRENT-HANDOFF.md) · [Active releases](production/portraits/active-s3.json)
 
-Originals and derived media live in versioned private S3. Git contains the source text, profiles, prompts, queue, metadata, version receipts and owner decisions. Earlier history is retained. To fetch just the current files and text as needed, use `git clone --filter=blob:none https://github.com/bentlema/bible-visual-guide.git`. Historical recovery requires the supporting text objects described in the access guide.
+| Goal | Start here |
+| --- | --- |
+| Understand the collection | [Scripture and portrait lifecycle](docs/architecture/lifecycle.md) · [Art direction](art-direction/README.md) |
+| Operate automated portrait production | [First shift and recovery](docs/architecture/operations.md) · [Coordinator runbook](docs/S3-SERIES.md) |
+| Publish and review a sheet | [Publication protocol](docs/PRODUCTION-PUBLICATION-PROTOCOL.md) · [Batch reader](docs/S3-BATCH-READER.md) · [Private gallery](docs/PRIVATE-PACKET-GALLERY.md) |
+| Review platform changes | [AWS inventory](docs/architecture/infrastructure.md) · [Security](docs/architecture/security.md) · [Media guard](docs/OFF-GIT-MEDIA-GUARD.md) |
+| Understand earlier decisions | [Decision register](docs/architecture/decisions.md) · [Historical procedures and pilot results](docs/archive/README.md) |
 
-The only released production test was [Sheth in Numbers 24:17](production/portraits/keys/20261221-numbers-sheth-helek/owner-decisions.json). Mark approved the recovered likeness. All further generation is on hold. Do not repeat the migration or the test.
+Git stores text, prompts, release metadata, receipts and owner decisions. Artwork lives in private versioned S3. Earlier Git history remains intact. Use a [filtered clone](docs/architecture/operations.md#first-shift) for daily work.
 
-Edit a scene or preview a proposed change to Noah’s appearance using the [art-direction records and commands](art-direction/README.md). The [accepted decision](docs/ART-DIRECTION-DECISION.md) explains how scene intent, the dispatched prompt and observations of the saved painting fit together.
+One Coordinator handles released portraits in pairs, with eight per review sheet and at most 24 calls per run. Sheth–Helek is complete and approved. Never replay it. The [scene release gate](docs/CHARACTER-APPROVAL-GATE.md) remains separate.
 
 ## Preservation and provenance
 
@@ -32,37 +38,4 @@ python3 -B -m unittest discover -s tests -p 'test_media_guard.py'
 python3 -B scripts/media_guard.py --index
 ```
 
-CI verifies the current tree and runs the full historical tests in a disposable checkout. The following milestones describe earlier trials and superseded storage methods.
-
-## Pilot status
-
-The first painting, Genesis 5:18–24, is generated, preserved, independently reviewed, and published. See [its review](production/reviews/genesis-005-v018-v024.md) and [foreground evidence](production/runs/pilot-foreground-01.json). One image-tool call was observed; measured credits were not exposed.
-
-The first scheduled background test stopped before claiming work because its shell could not resolve GitHub and its image-tool contract did not establish original preservation. Its task remains disabled/finished. The later standalone capability check passed GitHub access, a fresh shell Git checkout, queue validation, exact live-publication verification, and local reference inspection. It made zero image calls. See [its recorded configuration and result](production/runs/capability-check-02.json).
-
-The user-created follow-up task is verified as `new_chat`, GPT-6.2 Sol, and low effort (Light in the UI). Its actual background Methuselah run completed one native image call, copied the exact returned PNG, and published the original and gallery. The coordinator fetched the published file, verified its hash and dimensions, and obtained an independent actual-pixel review. Genesis 5:25–27 is now accepted. See [the review](production/reviews/genesis-005-v025-v027.md), [worker receipt](production/runs/pilot-bg-methuselah-02.json), and [scheduler and file evidence](production/runs/pilot-bg-methuselah-02-coordinator.json).
-
-Two pilot calls have been used and one remains. The queue's per-run limit is **one** and its total limit remains **three**. The [final background assignment](production/noah-background-test.txt) targets only Genesis 5:28–32, Lamech names Noah, in another fresh run. It must recognize the two accepted paintings, preserve its exact original, and stop for review. No recurring production is enabled.
-
-The [initial pilot result](docs/PILOT-RESULT.md), [first background report](production/runs/pilot-background-01-blocked.json), and [initial acceptance evidence](production/runs/pilot-acceptance-2026-12-09.json) preserve the earlier blocked outcome. The fresh-chat task was configured through the task-creation UI; the connector itself still lacks environment/thread-mode selectors.
-
-The owner chose to pause after the pilot for quality and usage review. Exact usage credits are recorded only when the environment exposes them.
-
-## Pilot closure
-
-All three pilot paintings are accepted. Noah was explicitly approved by the owner after viewing the painting. All three image calls are used and production is paused. See [the current closure record](docs/PILOT-CLOSURE.md); earlier status paragraphs above describe the historical test sequence.
-
-## Reusable production test
-
-The approved two-worker framework is defined in [parallel production](docs/PARALLEL-PRODUCTION.md). The saved [numbered task prompts](production/tasks/) are reusable and read their assignments from live main. Only VBG-000005 and VBG-000006 (Genesis 6:5–8 and 6:9–12) are prepared for the bounded test. VBG-000004 remains blocked. The queue is disabled pending verified fresh-chat scheduler setup and CI; three pilot calls remain counted and the cumulative ceiling is five. No further calls or recurring production are authorized beyond this test.
-
-
-## Asset organization and production trials
-
-The [approved S3 layout](docs/ASSET-LAYOUT.md) defines 16 categories and a [versioned mapping catalog](docs/asset-layout.json). The transition to S3 supersedes this trial.
-
-The owner previously chose to continue using ordinary GitHub image blobs while testing scheduled generation toward 100 images/day and Genesis/Exodus completion. See [the staged GitHub-only production trial](docs/GENESIS-EXODUS-PRODUCTION-TRIAL.md) and [the storage architecture decision and research options](docs/STORAGE-ARCHITECTURE-OPTIONS.md). At that stage the storage decision was deferred. Existing bounded queue controls remain authoritative.
-
-## Multi-image concurrency test preparation
-
-See [the Test 02 incident](docs/PARALLEL-TEST-02-INCIDENT.md) and the [finite Test 03 plan](docs/PARALLEL-TEST-03.md). Test 03 requires independent editorial approval and a separate foreground activation. Its twelve draft scenes add no images to the gallery.
+CI verifies the current tree and runs the full historical tests in a disposable checkout.

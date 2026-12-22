@@ -1,5 +1,7 @@
 # First complete S3 portrait packet
 
+> **Historical scope.** Limits and commands below describe an earlier phase. For current portraits follow the [S3 series](S3-SERIES.md) and [live handoff](CURRENT-HANDOFF.md). See the [archive index](archive/README.md) for replacements.
+
 The carry is the [approved Sheth adult v001](../production/portraits/keys/20261221-numbers-sheth-helek/owner-decisions.json). The single-call qualification stays closed. Code installation by itself grants zero calls. Consult [the handoff](CURRENT-HANDOFF.md) before any production work.
 
 ## Approved continuation · December 21

@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T16:07:56.770Z · Engineering handover
+
+[Architecture and onboarding](architecture/README.md) now covers [operations](architecture/operations.md), [trust](architecture/security.md), [AWS state](architecture/infrastructure.md) and [historical procedures](archive/README.md). Documentation only. Guide c84c7eda9a5a4f5603d163ce98d76350dd0652a6 and publisher a9482215d9a48e832eb36e0055932e8262f7e1bb were the source checkpoints. [Asriel–Tahan](../production/portraits/20261222-numbers-asriel-tahan/receipts) reported eight charged and eight saved. 000003 remains enabled as sole Coordinator. No new decision, deployment or scheduling change. Reconcile live sheet progress against the production checkpoint below before any action. Never repeat the originals.
+
 ## 2026-12-22T16:06:07.419Z · Eight Asriel–Tahan originals verified
 
 000003 started December 22 at 15:46:32 UTC. Guide main began at 9a8ea84 and private publisher main at 7612cc2. Both manifests matched. The four earlier original receipts matched their successful first-attempt signer and verifier runs. The regional S3 HEAD passed on attempt one, and the 515-byte private transport probe matched its pinned digest after lossless transfer.

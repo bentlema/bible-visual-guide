@@ -1,5 +1,7 @@
 # Automated painting production
 
+> **Historical scope.** Limits and commands below describe an earlier phase. For current portraits follow the [S3 series](S3-SERIES.md) and [live handoff](CURRENT-HANDOFF.md). See the [archive index](archive/README.md) for replacements.
+
 The production queue in `production/queue.json` is the durable record of eligible scenes, completed work, reservations, and image-call limits. Workers start from GitHub's live `main`, not from a previous conversation. The owner chose to **pause after the pilot to review quality and usage**. This assignment authorizes no recurring production or images beyond the finite pilot.
 
 ## Initial pilot

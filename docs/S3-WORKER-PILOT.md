@@ -1,5 +1,7 @@
 # Testing Amazon S3 uploads from Visual Bible workers
 
+> **Historical scope.** Limits and commands below describe an earlier phase. For current portraits follow the [S3 series](S3-SERIES.md) and [live handoff](CURRENT-HANDOFF.md). See the [archive index](archive/README.md) for replacements.
+
 ## December 20, 2026 · One-shot unattended transport qualification scheduled
 
 Created **S3 Unattended Transport Pilot**, a one-time fresh-chat ordinary ChatGPT scheduled task for December 20 at 20:35 Mountain. It uses the [bounded synthetic qualification instructions](https://github.com/bentlema/bible-visual-guide-publisher/blob/3fe3b873b02bcf7d16832f2d0903e62a0f4f2c64/docs/UNATTENDED-PILOT.md). No ImageGen calls, Codex, production writes, new recurring task, billing/provider switch, IAM or existing schedule/budget changes authorized. The task is cloud-scheduled with inherited environment details unavailable; actual runtime, connector, scratch and network capabilities must be proven by its result, not assumed from schedule creation. At scheduling, no run yet. On success, record both workflows' exact evidence and compare against the foreground checkpoint; then seek bounded actual native-render qualification and persistent-mode comparison. On failure, record precise blocker and stop without retries of uncertain PUTs.
