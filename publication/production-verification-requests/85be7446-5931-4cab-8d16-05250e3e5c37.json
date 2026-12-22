@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "85be7446-5931-4cab-8d16-05250e3e5c37",
+    "nonce": "b8d60539fd42ffa69c867f5584b6cda56e6034758628643a2129a2884647e803",
+    "sha256": "1e0e1bba399e323407e1137f8ed74a16dc1843ec72bd6f13040585a4f4491313",
+    "size": 3107031,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261221-numbers-sheth-helek",
+      "asset_id": "sheth-in-balaams-parable-key",
+      "creative_version": 1
+    },
+    "source_commit": "c2690f5430ea90c05b4b7359c1d58e7f42460c3a",
+    "source_sha256": "119c3de65c0468a81335535c700fc1d59ecdce4ec43ea75bdde9ca700e8b3b29"
+  },
+  "version_id": "cbic.AVE0fxYBCAy9BU.yoPq2qALj8KV",
+  "issuer_commit": "e875f78089480f28e8305a87abad30ed7c31a181",
+  "issuer_run": 50972741759,
+  "ticket_sha256": "a34194394a9c87e5cad99830307b0752e12319117f1b3dc288ee2c8e0f159547",
+  "s3_request_id": "Q0SAYTT7FRNPEYVR"
+}
