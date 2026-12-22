@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-22T15:37:58.709Z · Asriel–Tahan production checkpoint
+
+000003 began at 15:14:12 UTC on December 22. The matching release manifests, approved inputs, private transport and regional S3 checks passed. Guide main at this checkpoint is c3c26e8a80a7c5d2c947526672d873f5c80828e4 and private publisher main is 7612cc27478c28f38808231498f2e8853fdafc1d.
+
+Four charges, four native ImageGen calls, four preserved original PNGs, four single conditional PUTs and four exact-version receipts verified on guide main. The first pair took about nine minutes from charge preparation through receipt validation. The second pair finished by 2026-12-22T15:37:58.274Z. A delayed charge ref readback for the second pair was reconciled against both GitHub and the refreshed local main before generation. Each approved prompt ran once.
+
+| Person | Signer | Exact-version readback | Original bytes |
+| --- | --- | --- | ---: |
+| asriel | [issuer 51094514155](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51094514155) | [verifier 51094883774](https://github.com/bentlema/bible-visual-guide/actions/runs/51094883774) | 3424269 |
+| shechem-son-of-gilead | [issuer 51095036268](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51095036268) | [verifier 51095406590](https://github.com/bentlema/bible-visual-guide/actions/runs/51095406590) | 3535030 |
+| shemida | [issuer 51096722137](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51096722137) | [verifier 51097157476](https://github.com/bentlema/bible-visual-guide/actions/runs/51097157476) | 3470711 |
+| hepher-son-of-gilead | [issuer 51097307454](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51097307454) | [verifier 51097710890](https://github.com/bentlema/bible-visual-guide/actions/runs/51097710890) | 3826193 |
+
+The next eligible pair is Zelophehad and Shuthelah, followed by Becher son of Ephraim and Tahan. Four portraits remain uncharged. Resume from both live mains and reconcile these four receipts and jobs before charging. The remaining production window was shorter than the measured pair time. The sheet read and all derived assets remain unspent. Owner likeness review is pending until the complete eight-person sheet. Sheth–Helek remains closed.
+
 ## 2026-12-22T15:12:05.332Z · Active production release, Asriel through Tahan
 
 Mark directed 000003 to resume automated production on December 22, retaining
