@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "ebaa661e-f503-40ab-9e67-f55086793bd4",
+    "nonce": "2d14884cb69dfeca642c8689f842bbd3d9c33cfe52d005958d184b387d7e32c7",
+    "sha256": "8fcfdd79d1300fe888d9c0cd23ae4402e3a9d272aecb61f6f689dd3fbb2eb4d1",
+    "size": 3622251,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261222-numbers-nemuel-mother-of-jochebed",
+      "person_id": "mother-of-jochebed",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "2855c170f00e44136f6598df57dbeeb402908bcd",
+    "source_sha256": "8b9fbde26b2f05ed932d8c23630dc0178d9a9054ad7c2b2244fe02adb42ebc74"
+  },
+  "version_id": "77CY5u2_MNODuMXIV8TZp33tsjxU_ZqK",
+  "issuer_commit": "ea2a40394b349ee132794daaaebd1516145dbe71",
+  "issuer_run": 51235275502,
+  "ticket_sha256": "bc4509483c8d43e12742f36ce06310baed15d1d4bb257624245f2631d018fd71",
+  "s3_request_id": "ZW8KC2C33T2X61YC"
+}
