@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-23T00:54:49.317Z · Asriel–Tahan approved
+
+Mark approved [all eight v001 likenesses](../production/portraits/keys/20261222-numbers-asriel-tahan/owner-decisions.json) on December 22 Mountain time. The [verified packet](../production/portraits/keys/20261222-numbers-asriel-tahan/receipt.json) and original receipts retain their pre-review status. This decision supersedes earlier pending notes for these eight only. Guide checkpoint c9563dd. No outstanding decision for this sheet. Preserve the current Nemuel release and all other holds. 000003 remains the sole Coordinator. Reconcile both live heads, checks and in-flight work before advancing. No new calls or schedule changes in this update.
+
 ## December 22, 2026 · Nemuel through the mother of Jochebed
 
 000003 began at 23:55:22 UTC with a 25-minute window and 12 minutes budgeted per pair. The prior Asriel–Tahan packet has eight originals and ten derived assets. Its 36 signer and verifier run IDs matched successful first-attempt owner pushes on the recorded main commits. All eight likeness decisions remain with Mark.
