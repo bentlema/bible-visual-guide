@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "nemuel-son-of-eliab",
+  "profile_version": 1,
+  "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-nemuel-son-of-eliab-v1",
+  "charge_sha256": "abbdd408aa876999a3a8b3bbb6ed94298dfbe6dbf01932bd92861337802dc2b9",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/1b45755bd699059434f8ceda73debb9035489cdf",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/nemuel-son-of-eliab/mature-adult/v001/original.png",
+    "version_id": "g76TaC9oRekLRLoVY_yj5qtEI0sYJXDs",
+    "bytes": 3441727,
+    "sha256": "459fffcdfc2f6e5808038bb24aace6d59f0ee1f27d16614bd9b9e65c767393ab",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/nemuel-son-of-eliab/mature-adult/v001/original.png",
+    "version_id": "g76TaC9oRekLRLoVY_yj5qtEI0sYJXDs",
+    "bytes": 3441727,
+    "sha256": "459fffcdfc2f6e5808038bb24aace6d59f0ee1f27d16614bd9b9e65c767393ab",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "08605901-333c-402a-9856-be68e47fc14c",
+    "source_commit": "1b45755bd699059434f8ceda73debb9035489cdf",
+    "source_sha256": "abbdd408aa876999a3a8b3bbb6ed94298dfbe6dbf01932bd92861337802dc2b9",
+    "issuer_commit": "7714892681934ac36d9f3e1a3c2cbed52c6189ea",
+    "issuer_run": 51224102554,
+    "ticket_sha256": "f331b330f16a11f7efec95099273abaf96d9ef43ce3f4eea71e61bd1de1e6c9f",
+    "verification_run": 51224363758,
+    "verification_commit": "838a0e8f042f8d610df6f9c313f3ac9482c43abc",
+    "verification_request_sha256": "ff9fa033b388c16d909bd2897a40c17670a6e2f2be142f6f26a97bf04bebe474"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-23T02:06:08.288290+00:00"
+}
