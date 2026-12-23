@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "2e667263-79aa-4a71-8559-e4b3aa6123ff",
+    "nonce": "73a1e84a8bc8585787fc150243851282a573be480075af22721cb020a7900d5c",
+    "sha256": "9a6da8375617a99ca5184faffd2c23bbc5937bd124f9e419b48d8eec20cc9d1f",
+    "size": 3428758,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261222-numbers-nemuel-mother-of-jochebed",
+      "person_id": "milcah-daughter-of-zelophehad",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "cf8bf32bc3048a7a72ed32922ba2c28c9f759060",
+    "source_sha256": "f237abcc921a648ea9f32b81756f727e7b53fc7f7c35a1a9823000c7342b7a43"
+  },
+  "version_id": "HmGSyAR9_F_s2AjRoA7ik_ibNavfhOjA",
+  "issuer_commit": "f0a518a207375a7f4427e7bcfdb82aebe5ef3449",
+  "issuer_run": 51233690070,
+  "ticket_sha256": "2c4ab83d357d2ce4b09a45133bde5867688f23a2c66a9c74e3c5e06c6da6eb2e",
+  "s3_request_id": "KKAX58YG23370A9P"
+}
