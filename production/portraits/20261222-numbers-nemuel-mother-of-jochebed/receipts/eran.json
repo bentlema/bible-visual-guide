@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "eran",
+  "profile_version": 1,
+  "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-eran-v1",
+  "charge_sha256": "4ed7f25f9ef89ab3761dd21ef6ce2c6b96b615afb55f83c0deb78738128fc559",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2855c170f00e44136f6598df57dbeeb402908bcd",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/eran/mature-adult/v001/original.png",
+    "version_id": ".Gw.qpuXSnQ2Ry9qNJ_BFFbIuMpJaZAh",
+    "bytes": 3649978,
+    "sha256": "1a2d71b24b50bde65e233a894592e0e600c669647ae31fda05612a1d60104484",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/eran/mature-adult/v001/original.png",
+    "version_id": ".Gw.qpuXSnQ2Ry9qNJ_BFFbIuMpJaZAh",
+    "bytes": 3649978,
+    "sha256": "1a2d71b24b50bde65e233a894592e0e600c669647ae31fda05612a1d60104484",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "68572d4b-77bf-4d20-97b4-6e3a1c8fbbb5",
+    "source_commit": "2855c170f00e44136f6598df57dbeeb402908bcd",
+    "source_sha256": "4ed7f25f9ef89ab3761dd21ef6ce2c6b96b615afb55f83c0deb78738128fc559",
+    "issuer_commit": "6a067255dfee611aba810a2e43c84cf155d85b56",
+    "issuer_run": 51234929861,
+    "ticket_sha256": "dac6adf08c71e2888e1c982c22bbd4b7c421c25148224c5e0b675cfd6caf30d3",
+    "verification_run": 51235176236,
+    "verification_commit": "333fe0dd5a57d1ea3e38337200098a84517b2e8f",
+    "verification_request_sha256": "692a34a91eb21bdb0ef775ff0d5c735e845d7b1940cc9cd890deb91a0b7e7a16"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-23T03:12:04.916391+00:00"
+}
