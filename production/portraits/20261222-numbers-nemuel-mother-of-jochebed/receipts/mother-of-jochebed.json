@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "mother-of-jochebed",
+  "profile_version": 1,
+  "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-mother-of-jochebed-v1",
+  "charge_sha256": "8b9fbde26b2f05ed932d8c23630dc0178d9a9054ad7c2b2244fe02adb42ebc74",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/2855c170f00e44136f6598df57dbeeb402908bcd",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/mother-of-jochebed/mature-adult/v001/original.png",
+    "version_id": "77CY5u2_MNODuMXIV8TZp33tsjxU_ZqK",
+    "bytes": 3622251,
+    "sha256": "8fcfdd79d1300fe888d9c0cd23ae4402e3a9d272aecb61f6f689dd3fbb2eb4d1",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/mother-of-jochebed/mature-adult/v001/original.png",
+    "version_id": "77CY5u2_MNODuMXIV8TZp33tsjxU_ZqK",
+    "bytes": 3622251,
+    "sha256": "8fcfdd79d1300fe888d9c0cd23ae4402e3a9d272aecb61f6f689dd3fbb2eb4d1",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "ebaa661e-f503-40ab-9e67-f55086793bd4",
+    "source_commit": "2855c170f00e44136f6598df57dbeeb402908bcd",
+    "source_sha256": "8b9fbde26b2f05ed932d8c23630dc0178d9a9054ad7c2b2244fe02adb42ebc74",
+    "issuer_commit": "ea2a40394b349ee132794daaaebd1516145dbe71",
+    "issuer_run": 51235275502,
+    "ticket_sha256": "bc4509483c8d43e12742f36ce06310baed15d1d4bb257624245f2631d018fd71",
+    "verification_run": 51235519359,
+    "verification_commit": "169661a9555fd9bd2670121cbd99f9b82870a059",
+    "verification_request_sha256": "1e7b7b3e15785c13f56161e14ce0b16ee49fa741b4643edb7db8adc659e6d789"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-23T03:13:47.102436+00:00"
+}
