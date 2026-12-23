@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "hoglah-daughter-of-zelophehad",
+  "profile_version": 1,
+  "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-hoglah-daughter-of-zelophehad-v1",
+  "charge_sha256": "7bf27e4692dac3b25154db51e7f0af2f8f103df1f97eb40554717d35abed5ad9",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/185477c533f54a61b975a65bb8f18d06ce59b36d",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/hoglah-daughter-of-zelophehad/mature-adult/v001/original.png",
+    "version_id": "RUVa6bDDqn2dniTXZmqrtWIH2sFIzI1Z",
+    "bytes": 3483070,
+    "sha256": "7b757011992bd1f50cecf8bee9b115054dd8a1d311ee98d48365c9daec0e08ae",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/hoglah-daughter-of-zelophehad/mature-adult/v001/original.png",
+    "version_id": "RUVa6bDDqn2dniTXZmqrtWIH2sFIzI1Z",
+    "bytes": 3483070,
+    "sha256": "7b757011992bd1f50cecf8bee9b115054dd8a1d311ee98d48365c9daec0e08ae",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "451a3208-c551-4c35-a29c-196b03040521",
+    "source_commit": "185477c533f54a61b975a65bb8f18d06ce59b36d",
+    "source_sha256": "7bf27e4692dac3b25154db51e7f0af2f8f103df1f97eb40554717d35abed5ad9",
+    "issuer_commit": "b9b863a72d7d2c3a79a216e3180476564539a3f8",
+    "issuer_run": 51225686464,
+    "ticket_sha256": "247d66e130e1777c12880eae3d909c18582d6877e16c3a7a083f3d234bc2a819",
+    "verification_run": 51225924682,
+    "verification_commit": "49fdec45c48535957c8cc00dd0026189af377d13",
+    "verification_request_sha256": "2693d22447d615f1c4b0a4474c099c68c1949fcbf4df5254d96f56b126522f0c"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-23T02:15:01.552985+00:00"
+}
