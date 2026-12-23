@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "d447a71e-b607-4fe8-a29d-67a891ecfc8a",
+    "nonce": "29a75b71f0cd8acd166bf9dc5b27f5b9179a61ea00989c72842c7e0631df3f1e",
+    "sha256": "0d7cf1368cd83d039133f666ae792180c75ac58103986f0e43e8c2a558d0b544",
+    "size": 3462352,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261222-numbers-nemuel-mother-of-jochebed",
+      "person_id": "tirzah-daughter-of-zelophehad",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "cf8bf32bc3048a7a72ed32922ba2c28c9f759060",
+    "source_sha256": "871b644d9e4ae4aa7cab4e0017ca1df9aae40bce63f57f72391aa52878d72f59"
+  },
+  "version_id": "qYy4wyz_sV6nvsnMy5pNswy5ZeweJKXu",
+  "issuer_commit": "9720989134b1e900fd3b82e6f0a5047c825af106",
+  "issuer_run": 51234010259,
+  "ticket_sha256": "57456e940ff0598ceeda7f1239557b65482c4b3ee83d36024bbbff84f75a27fe",
+  "s3_request_id": "57Z4C5T0P86QY76S"
+}
