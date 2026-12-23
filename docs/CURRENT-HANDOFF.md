@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-23 08:59 UTC · Private transport renewed for the Nemuel sheet
+
+000003 started at 08:55:06 UTC with a 25-minute plan. The active releases matched on green main heads. Series status confirmed eight charged and eight saved. All eight first-attempt owner-main issuer and verifier runs passed. The verifier logs matched the saved request IDs, versions, keys, byte counts and SHA-256 values. The retained batch-read branches cover the two earlier packets and qualification. Guide main contains no derived plan for Nemuel through mother of Jochebed. The S3 regional HEAD returned 403 with the required request ID and us-west-2 on the first attempt in 5.71 seconds.
+
+The prior transport probe expired. The replacement harmless receipt passed the staged private guard and its main run [51292281915](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51292281915). Publisher main advanced to ad2119f4d8f4ab2b4c93315821e0b3d1795c1cb7. The authenticated private ZIP was downloaded and verified. Artifact 17645950117, transport-probe-51292281915-1, is 515 bytes, SHA-256 b193ea8e0210f4e9815192a650260bb0a26da71e0a361e811a9e9dfc448508f3, expiring 2026-12-24T08:58:33Z. The inner receipt matched its job log, request and source commit.
+
+No portrait calls, new original saves, production tickets, PUTs or sheet reads this run. The previous sheet required over 31 minutes after dispatch. Reserve that uninterrupted publication window plus preflight time before spending the single read. Refresh the private snapshot and offline proposal against both then-current heads. Likeness review is pending.
+
 ## 2026-12-23 03:15:05 UTC · All eight Nemuel–mother of Jochebed originals verified
 
 000003 began at 02:55:14 UTC on December 23 with a 25-minute plan and 12 minutes initially budgeted per pair. Both release manifests matched. The prior 22 asset receipts matched the successful owner-main issuer and verifier runs, private requests and exact-version evidence. The 515-byte private transport probe matched its pinned SHA-256. The regional HEAD returned 403 with us-west-2 and the AWS request ID on attempt one in 3.62 seconds.
