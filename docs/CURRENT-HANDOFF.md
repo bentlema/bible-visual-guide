@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-23 02:15:51 UTC · Four verified Numbers originals
+
+000003 started at 01:55:17 UTC on December 23 with a 25-minute window and an initial 12-minute estimate per pair. Both green main heads and matching active manifests admitted the Nemuel through mother of Jochebed release. The prior Asriel–Tahan owner approval is on main. All 18 prior asset receipts matched the actual first-attempt signer and verifier runs. The private transport archive and exclusive scratch transfer both matched the 515-byte digest. A workflow-status lookup interrupted the Hoglah transaction before private main advanced. The existing staged commit, exact request, successful guard step and unchanged parent were reconciled before promoting that same commit. No replay occurred. The regional HEAD returned 403 with the required region and AWS request ID on attempt one in 4.64 seconds.
+
+Four new charges, four native calls, four exact private PNGs, four conditional uploads and four independent exact-version saves. The charge commits were 1b45755bd699059434f8ceda73debb9035489cdf and 185477c533f54a61b975a65bb8f18d06ce59b36d. The first pair took about eight minutes from charge through both receipt checks. The second pair took about eight minutes, including the staging reconciliation.
+
+| Person | Native call UTC | Original bytes | Issuer | Exact-version verifier | Receipt commit |
+| --- | --- | ---: | --- | --- | --- |
+| nemuel-son-of-eliab | 02:00:22–02:01:00 | 3441727 | [issuer 51224102554](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51224102554) | [verifier 51224363758](https://github.com/bentlema/bible-visual-guide/actions/runs/51224363758) | ace28c7138cd |
+| mahlah-daughter-of-zelophehad | 02:00:22–02:01:00 | 3513397 | [issuer 51224388841](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51224388841) | [verifier 51224631997](https://github.com/bentlema/bible-visual-guide/actions/runs/51224631997) | d4787f4e50cf |
+| noah-daughter-of-zelophehad | 02:08:35–02:09:13 | 3366313 | [issuer 51225325585](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51225325585) | [verifier 51225555673](https://github.com/bentlema/bible-visual-guide/actions/runs/51225555673) | fb5e2a120455 |
+| hoglah-daughter-of-zelophehad | 02:08:35–02:09:13 | 3483070 | [issuer 51225686464](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51225686464) | [verifier 51225924682](https://github.com/bentlema/bible-visual-guide/actions/runs/51225924682) | 107d0c62cc29 |
+
+Guide checkpoint 107d0c62cc29878f8b7dfaf14e0797f391f0ae77 and private publisher b9b863a72d7d2c3a79a216e3180476564539a3f8. The series producer reports four charged and four saved. Milcah and Tirzah are next, followed by Eran and the unnamed mother of Jochebed. The remaining window was shorter than a measured pair. Reconcile both green mains, saved originals, issuer and verifier evidence and outstanding requests before charging. Assemble the eight-person review packet after all originals are verified. No sheet read or likeness decision for this release. 000003 remains the sole Coordinator.
+
 ## 2026-12-23T00:54:49.317Z · Asriel–Tahan approved
 
 Mark approved [all eight v001 likenesses](../production/portraits/keys/20261222-numbers-asriel-tahan/owner-decisions.json) on December 22 Mountain time. The [verified packet](../production/portraits/keys/20261222-numbers-asriel-tahan/receipt.json) and original receipts retain their pre-review status. This decision supersedes earlier pending notes for these eight only. Guide checkpoint c9563dd. No outstanding decision for this sheet. Preserve the current Nemuel release and all other holds. 000003 remains the sole Coordinator. Reconcile both live heads, checks and in-flight work before advancing. No new calls or schedule changes in this update.
