@@ -1,0 +1,19 @@
+{
+  "person_id": "noah-daughter-of-zelophehad",
+  "name": "Noah",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/noah-daughter-of-zelophehad/profile",
+  "reference": "Numbers 26:33",
+  "prompt": "Noah. Identity at Numbers 26:33. Daughter of Zelophehad who stands with her sisters to petition for an inheritance. Named in the account of the inheritance of Zelophehad’s daughters. Appearance, age, pose and costume are editorial choices. Long jaw with arched brows. Wavy dark hair. Eyes brown, complexion warm brown. Mature adult reference stage; exact age and build unstated. Woven wool mantle over linen, with no insignia assigned by the text. A narrow nose and a long upper lip. Part the waves to the side. Look gently left in a blue-grey mantle. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action.",
+  "scope": "20261222-numbers-nemuel-mother-of-jochebed",
+  "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-noah-daughter-of-zelophehad-v1",
+  "charged_at": "2026-12-23T02:07:46.847332+00:00",
+  "prompt_sha256": "0c3528111f30d8e8caedc92d7f52fcad3e12c0823330627b3ef38e4ecc5e56db",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/noah-daughter-of-zelophehad/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
