@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "12ccd7d6-e8eb-444a-93ea-b83c550ea959",
+    "nonce": "c7b06f24dd38838e0f4aa2d580882501fac3a9bf91f362fa471481a340d732ec",
+    "sha256": "499708574ede50e9f32c31d1213bc286e7baf5d59907ba5ab1bb9701524aafa4",
+    "size": 3307105,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-evi-ammihud",
+      "asset_id": "ammihud-father-of-shemuel-key",
+      "creative_version": 1
+    },
+    "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+    "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84"
+  },
+  "version_id": "CFHLC0xk05gBEpIToVxZsRvz_0tzc5vx",
+  "issuer_commit": "c579e2328b7039c0aa5fd358e1191975cbbe4188",
+  "issuer_run": 52022338321,
+  "ticket_sha256": "e0f3df2548c89d63cfd33038ccf874f9bb8410341ada1d5502807284e967e649",
+  "s3_request_id": "7YR9DFF9EA7YXM5P"
+}
