@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "cdfefc86-9365-4593-badc-0bef00826310",
+    "nonce": "9b40be89009b5f57f9197bbfd0bde00ccdc6720f00c437a653e3f0bb6d78eb91",
+    "sha256": "3ca0038f140a7959bdb778654860fd290c8768d3cfe39c03883cdfd4bb4bfe5a",
+    "size": 3162424,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-evi-ammihud",
+      "asset_id": "reba-king-of-midian-key",
+      "creative_version": 1
+    },
+    "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+    "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84"
+  },
+  "version_id": "3tXKgJHnZuA5BZk8qC9rfMcWJowvB0l2",
+  "issuer_commit": "ba30d0f1846e42fdb40092736e49a14dc0659e52",
+  "issuer_run": 52015022542,
+  "ticket_sha256": "4e855449dcf30182b0088195ddc241bb017682221bcee7a5743bf8bdf3b4b227",
+  "s3_request_id": "3F0G4GW3290XWYKK"
+}
