@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "1ee52094-873b-4903-bd8b-c6a62b534bac",
+    "nonce": "f10ce51ce24defedd344d76ee8a1c0d1562f23dbf5fe39c561d900d3a84c8850",
+    "sha256": "d0ad1072320c8ef78fae1aa40f1e1e1d4a11aa24742ff40f542eadf05fddf347",
+    "size": 3070579,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261222-numbers-nemuel-mother-of-jochebed",
+      "asset_id": "noah-daughter-of-zelophehad-key",
+      "creative_version": 1
+    },
+    "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+    "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e"
+  },
+  "version_id": "H0QDGOncRRGy2Z5jZfIpVmKhRqw5qfsf",
+  "issuer_commit": "28b80bf39f905259d30570dbfeb32068f084d0f9",
+  "issuer_run": 51975451413,
+  "ticket_sha256": "6f63b10b794a7b4716b799c861e71e65799f20ce0a980dc7b58a941303768e6e",
+  "s3_request_id": "WX65SAXR18MSTDCP"
+}
