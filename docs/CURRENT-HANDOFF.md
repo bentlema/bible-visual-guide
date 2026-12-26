@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26 · Evi through Ammihud verified through Hur
+
+Owner approval recorded in e7b38f49. Three of ten derived assets independently verified in order. Preserve Evi and resume after Rekem (issuer 52006598018, verifier 52006831352) and Hur (issuer 52007532195, verifier 52007709972). This occurrence made two conditional PUTs, zero charges, zero renders and zero original reads. The overlap skipped safely. Restore the earlier private checkpoint, authenticate all three issuer and verifier jobs and reconcile any later activity. Next unused slot at this writing is reba-king-of-midian-key. Complete the receipt before continuing with the next eligible eight. No new likeness decision needed for this group.
+
+Full validation on each derived verification commit includes full-history checkout and historical retirement rehearsal. Allow about nine minutes per transaction including CI and check actual conclusions on readback if polling expires. Never repeat a ticket or PUT over a CI timeout.
+
 ## 2026-12-26 · Evi through Ammihud owner approval
 
 Mark approved all eight likenesses in the restored comparison for 20261226-numbers-evi-ammihud (plan df33bc0d, source 06ca1750). Preserve Evi, Rekem, Hur, Reba, Jair, Nobah, Shemuel and Ammihud. Complete the remaining publication and independent verification from the checkpoint below, finalize the packet receipt and proceed to the next eligible roster. No repeat generation, batch read or Evi key upload. Approval does not substitute for publication evidence.
