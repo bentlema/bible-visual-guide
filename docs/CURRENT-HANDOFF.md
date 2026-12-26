@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26T17:37:33.090Z · Evi and Rekem charged, no recovered originals
+
+The manual 000003 run started at 17:31:40 UTC. The corrected calculation left sufficient time for the first pair. The private probe artifact and byte transfer passed, the regional HEAD returned 403 with AWS request ID and us-west-2 on attempt one, and the previous eight signer and verifier records matched. Both main checks passed on the [paired charge](https://github.com/bentlema/bible-visual-guide/commit/4f93582437237155ceaebb89453be850ab92bc2d). Two native calls were attempted. Both promises rejected before any image URL was captured. The wrapper retained only rejection status. Provider execution and usage are unknown. No originals appeared in scratch or the recent Library check. No upload requests, PUTs, verification requests, receipts or batch reads were made. Publisher main remained 4853ad7c662b535b5ff8a3724e3ef1f65f8ab989.
+
+Treat both attempts as spent. Preserve both charges. No automatic retry, redraw, bypass or advancement to Hur and Reba. Seek exact original recovery or explicit owner direction for a separately reviewed replacement procedure. For future authorized calls retain sanitized error type and phase per identity, preserve successful outputs independently, and use the image tool's full 120-second initial and follow-up waits. Never log image data, credentials or signed URLs. Keep all prior limits, holds and exclusive ownership.
+
 ## 2026-12-26T17:30:44.040Z · Coordinator timing correction
 
 Mark authorized continuing Evi through Ammihud. The saved hourly task now uses the [next distinct slot](S3-RESUME.md#single-writer). The early run stopped before charging. Reconcile both live heads before continuing with the first unsaved eligible pair. All prior holds and limits remain.
