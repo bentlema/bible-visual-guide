@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "d0857ede-c088-4887-a509-5c12af3d3a9d",
+    "nonce": "c5011409f2900b5f4bdc6cf36ec0991a28e6d11a9b04e13df97b65cd4bdc929d",
+    "sha256": "b85d8e26130506c5dbeb8157801dad89183c5e1c2fe0f2c968318422d1ca81fa",
+    "size": 3652032,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-evi-ammihud",
+      "person_id": "ammihud-father-of-shemuel",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "66a5213ae57d1049d6e5efc3660859c2d2695408",
+    "source_sha256": "a6267aec0221a6877a0234ff17ae2c4ae2089844e824b6424daf529179221d3a"
+  },
+  "version_id": "bnCDLVesYsG0XQT7achcXH0FuCg6elXT",
+  "issuer_commit": "476243efd6406eda94cdb4c70e6eb92f6ae4ad02",
+  "issuer_run": 52002284499,
+  "ticket_sha256": "83393ac0e7538ee180f384ba1b2892042d905753d67784cf7390c740e3b24bea",
+  "s3_request_id": "Q98SMX4C7FPEZTWX"
+}
