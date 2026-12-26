@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26 · Evi through Ammihud owner approval
+
+Mark approved all eight likenesses in the restored comparison for 20261226-numbers-evi-ammihud (plan df33bc0d, source 06ca1750). Preserve Evi, Rekem, Hur, Reba, Jair, Nobah, Shemuel and Ammihud. Complete the remaining publication and independent verification from the checkpoint below, finalize the packet receipt and proceed to the next eligible roster. No repeat generation, batch read or Evi key upload. Approval does not substitute for publication evidence.
+
+The original writer closed out and released its lock after the scheduler reported failure. The retry skipped a held lock. No forced recovery needed. Coordinator 000003 now plans at most 27 minutes including closeout, superseding the earlier 45-minute planning limit. Begin closeout by minute 24 and reserve at least three minutes, respecting earlier deadlines. Resume at verified slot boundaries, retaining hourly scheduling, eight per sheet and 24 calls maximum.
+
 ## 2026-12-26T20:32:38Z · Evi through Ammihud production checkpoint
 
 Coordinator 000003 started at 19:54:44 UTC on December 26. Guide source 487a89b2721414c791a5150c0939213b221bee80 and publisher source 99b71b66625fea21b4f89e9c5d59b9b072ce7f2d. The four earlier originals matched their actual first-attempt signer and verifier jobs. The two new pair charges were 65d1a653dc45ba33440fb985d1a63a23868356c2 and 66a5213ae57d1049d6e5efc3660859c2d2695408. Four calls produced four exact PNGs. The pairs completed capture in 53 and 50 seconds. Four original ticket requests and four conditional PUTs passed. The four exact-version verifier runs were 52001242524, 52001494480, 52002213623 and 52002459662. All eight original receipts are on guide main at 06ca1750d2cd690051900e6de8f333f6993bc1a3. Preserve every existing charge, hold and likeness decision.
