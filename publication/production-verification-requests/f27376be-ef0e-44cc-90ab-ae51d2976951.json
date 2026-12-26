@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "f27376be-ef0e-44cc-90ab-ae51d2976951",
+    "nonce": "7e3a4be79b0cb7e2a6258135ed97a644e1e974ba7698e22a23b56811ddcf0017",
+    "sha256": "bd08f09ebb98efa05d7ca31db4e0823f64029d56a5e0731dbf0bfe5ce02f9834",
+    "size": 3565245,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-evi-ammihud",
+      "person_id": "shemuel-son-of-ammihud",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "66a5213ae57d1049d6e5efc3660859c2d2695408",
+    "source_sha256": "998fbe1d4dca4dd1cbc5b715bffc470c25941747e709e69a609217a6c3c4db3d"
+  },
+  "version_id": "Oxy9AuME_D_Vs0bPlmkU1P4NKx_ROmcE",
+  "issuer_commit": "8b27a4cfc5f50bc14d21bb3905f3898ada2dbd27",
+  "issuer_run": 52002003985,
+  "ticket_sha256": "004fb6f9bcf0b121a2ae28510faeef4ecc93a95ec0a332f25b06d56a9ffb7624",
+  "s3_request_id": "VB3CXEE04KCS506F"
+}
