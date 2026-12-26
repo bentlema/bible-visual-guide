@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "486b7bed-1865-4d50-af92-9f337b113cd0",
+    "nonce": "026bd3896cbb6a2398a00de60ad4622a3a5f71c2f737ce50b7402c514b9e3d43",
+    "sha256": "ab88e96f13d5f52cbe3efbe2a81facbb6a4e3519980804a217414783bb894cc0",
+    "size": 3527816,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-evi-ammihud",
+      "person_id": "reba-king-of-midian",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "b88e25f814372a45e7a5bba8178fd4e4b88bfebf",
+    "source_sha256": "f12e881dd85e8f0779b884d0e53177309006ba10938b4d393b8e0a9530a8b7a3"
+  },
+  "version_id": "38GBugY1EofkaLRVIsf2OGXbTWWlojCj",
+  "issuer_commit": "8606cc745389b04401859aec0da39b1e5d912efc",
+  "issuer_run": 51986854589,
+  "ticket_sha256": "dfca3f292f18c4a33f0ada16d0b10d89f64154a566c275b93f6b6a2eb5d266a4",
+  "s3_request_id": "M1D08V7GRERMMSH5"
+}
