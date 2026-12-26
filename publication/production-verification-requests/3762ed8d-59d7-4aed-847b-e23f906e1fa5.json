@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "3762ed8d-59d7-4aed-847b-e23f906e1fa5",
+    "nonce": "68715b0d09a8ee82b0aabf6dc35a9aa01d00051bf514c9d3d6aae1528c97e4c6",
+    "sha256": "cd19628393e748760c6608e1b5b40a24d036226ec6ec286942fbbe3de31fab2e",
+    "size": 8031956,
+    "content_type": "image/jpeg",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-evi-ammihud",
+      "asset_id": "comparison",
+      "creative_version": 1
+    },
+    "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+    "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84"
+  },
+  "version_id": "ATahsbbfiL0TeGD7mUIamPW1IPwcdSwe",
+  "issuer_commit": "545ba4f86f7845d850d7d8ed4dfc0e4cec2ef303",
+  "issuer_run": 52022690048,
+  "ticket_sha256": "0cfd77601aa0866f14231924e26f5193ca4cc8334ae00b91f75b1cfc91acc0ac",
+  "s3_request_id": "GPMNNYXJS48M2E53"
+}
