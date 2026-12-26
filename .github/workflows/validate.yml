@@ -26,7 +26,9 @@ jobs:
         id: packet
         if: >-
           github.event_name == 'push' && github.ref == 'refs/heads/main' &&
-          startsWith(github.event.head_commit.message, 'S3 pair - ')
+          (startsWith(github.event.head_commit.message, 'S3 pair - ') ||
+           (startsWith(github.event.head_commit.message, 'Verify ') &&
+            contains(github.event.head_commit.message, ' review asset ')))
         run: echo 'fast=yes' >> "$GITHUB_OUTPUT"
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         if: steps.mode.outputs.portrait == 'yes'
@@ -57,8 +59,13 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
           filter: blob:none
+      - name: Validate one derived request against the active sheet
+        if: steps.packet.outputs.fast == 'yes' && startsWith(github.event.head_commit.message, 'Verify ')
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: python3 -B scripts/validate_sheet_push.py
       - name: Check the complete S3 transaction against immutable packet history
-        if: steps.packet.outputs.fast == 'yes'
+        if: steps.packet.outputs.fast == 'yes' && startsWith(github.event.head_commit.message, 'S3 pair - ')
         env:
           BEFORE: ${{ github.event.before }}
         run: |
