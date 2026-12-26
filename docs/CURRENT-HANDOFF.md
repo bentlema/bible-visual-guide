@@ -1,5 +1,21 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26 · All ten Evi through Ammihud review assets verified in S3
+
+The [comparison verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52022863896) and [preview verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52023210668) confirmed the last two exact versions. All eight keys and both sheet images are published. Mark approved all eight likenesses in the restored comparison on December 26 ([approval](https://github.com/bentlema/bible-visual-guide/commit/e7b38f49)). There is no outstanding likeness decision for this packet.
+
+| Asset | Private issuer | Independent verifier | Full transaction |
+| --- | --- | --- | --- |
+| nobah-key | [52021659094](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52021659094) | [52021872678](https://github.com/bentlema/bible-visual-guide/actions/runs/52021872678) | 162 s |
+| shemuel-son-of-ammihud-key | [52022004533](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52022004533) | [52022180543](https://github.com/bentlema/bible-visual-guide/actions/runs/52022180543) | 167 s |
+| ammihud-father-of-shemuel-key | [52022338321](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52022338321) | [52022562844](https://github.com/bentlema/bible-visual-guide/actions/runs/52022562844) | 192 s |
+| comparison | [52022690048](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52022690048) | [52022863896](https://github.com/bentlema/bible-visual-guide/actions/runs/52022863896) | 162 s |
+| preview | [52023011113](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52023011113) | [52023210668](https://github.com/bentlema/bible-visual-guide/actions/runs/52023210668) | 166 s |
+
+This occurrence started at 22:54:44 UTC. Five tickets, five conditional PUTs and five independently verified saves. Zero charges, native calls or original reads. For every new guide verifier commit the staged and main media guards passed, the sheet validator succeeded and the historical rehearsal was skipped. The Ammihud guide tree submission returned an error after its PUT. The expected tree was absent on GitHub, the guide head was unchanged and the verification branch did not exist. Staging resumed with the original PUT receipt. The signer and PUT were each used once.
+
+Reconciliation of the ten ordered issuer and verifier records returned `finalize`. The local series_sheet finalizer produced receipt SHA-256 `42cbf2922b373226645edfc0500214c73f4d9e3e46d8c70288779ccc21edaf15` from these records. The packet receipt has not yet been published. Next writer should rebuild the evidence wrappers from the existing successful jobs, reproduce this digest and publish the isolated receipt with ordinary full validation. Record Mark’s December 26 decision against that receipt in owner-decisions.json. No read, ticket, upload or generation is needed for this packet. Continue with the next eligible roster under the continuity procedure after final readback. Preserve the eight earlier original receipts and all holds.
+
 ## 2026-12-26 · Evi through Ammihud verified through Jair
 
 Five of ten derived review files for `20261226-numbers-evi-ammihud` now have exact-version evidence. Reba's labeled key passed issuer [52015022542](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52015022542) and verifier [52015245693](https://github.com/bentlema/bible-visual-guide/actions/runs/52015245693). Jair's labeled key passed issuer [52015899560](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52015899560) and verifier [52016128991](https://github.com/bentlema/bible-visual-guide/actions/runs/52016128991). Both guide commits passed full validation. The earlier Evi, Rekem and Hur keys and all eight original receipts were reconciled against their signer and verifier jobs. Mark's approval of the eight likenesses is recorded at e7b38f4.
