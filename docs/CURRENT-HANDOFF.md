@@ -1,5 +1,14 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26T20:32:38Z · Evi through Ammihud production checkpoint
+
+Coordinator 000003 started at 19:54:44 UTC on December 26. Guide source 487a89b2721414c791a5150c0939213b221bee80 and publisher source 99b71b66625fea21b4f89e9c5d59b9b072ce7f2d. The four earlier originals matched their actual first-attempt signer and verifier jobs. The two new pair charges were 65d1a653dc45ba33440fb985d1a63a23868356c2 and 66a5213ae57d1049d6e5efc3660859c2d2695408. Four calls produced four exact PNGs. The pairs completed capture in 53 and 50 seconds. Four original ticket requests and four conditional PUTs passed. The four exact-version verifier runs were 52001242524, 52001494480, 52002213623 and 52002459662. All eight original receipts are on guide main at 06ca1750d2cd690051900e6de8f333f6993bc1a3. Preserve every existing charge, hold and likeness decision.
+
+Private probe 52002761481 and regional HEAD passed. Single-use batch read 52002881947 verified both sessions and all eight pinned PNGs. Do not repeat the read. The independently reconstructed ten review outputs and plan are in the owner's private 20261226-numbers-evi-ammihud-review-checkpoint.zip, 35106397 bytes, SHA-256 b2237bdfc411373429bc7ac179acbd514b951758ef8cd8e90dd55db62b80c640. A fresh download matched and restored all ten outputs. Plan df33bc0d32acc43ea7b5c820099d86416a6f74ef passed full CI. The frozen inputs predate the continuity catalog. No family gallery was produced.
+
+One derived ticket and conditional PUT saved the Evi labeled key. Exact-version verifier 52004094907 succeeded. Full validation on 487a89b2721414c791a5150c0939213b221bee80 reached the five-minute polling limit and then reported success on readback at 20:32:21 UTC. The verified prefix is one of ten. Restore the private checkpoint, reconcile both remote histories and resume at rekem-king-of-midian-key. Preserve Evi's published slot. Remaining slots and the packet receipt are pending. Four native calls total this run. Owner likeness review remains pending.
+
+
 ## 2026-12-26T19:26:32.386Z · Parent reader deployed and qualified
 
 [Private qualification](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51996356963) verified Asenath on the documented Genesis maternal links. Latest, wrong version, other key and expired access were denied. The exact version, hash, size, PNG and AES256 passed in 56 seconds. The single fixture was retired in [publisher #18](https://github.com/bentlema/bible-visual-guide-publisher/pull/18). Never replay it. For new rosters follow [automatic parent reads](PORTRAIT-CONTINUITY.md#automatic-parent-reads-before-a-new-release). The first eligible ordinary roster is still pending. Same-roster relatives use shared cues without a read.
