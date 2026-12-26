@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "18ba7782-d403-4900-8df7-a4217cecac3e",
+    "nonce": "c8a843379fc660aa59f78230a06f19ab25d521ab481c9ca75e8111df5d0f39e7",
+    "sha256": "62d6525550ed436acc296407cf2451d1d902814fb8b7a2111ce75fdc10f22be9",
+    "size": 3518719,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-evi-ammihud",
+      "person_id": "rekem-king-of-midian",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "4f93582437237155ceaebb89453be850ab92bc2d",
+    "source_sha256": "4f21505200e465222a00a73d17d3e0f2cbf5ec923a847621c5ab72d16dc08454"
+  },
+  "version_id": "yjKEn0ZDFxa5Ua0m8gAjdO6iGET_yGvL",
+  "issuer_commit": "8295e9f95fa982314be7e04f2f9124bdafce2f27",
+  "issuer_run": 51985872153,
+  "ticket_sha256": "613af316c47127c3269515bdc4020ea50abdec4eff0692cd4c5fe437a7129b65",
+  "s3_request_id": "N2BBBHM90FN1VEZ8"
+}
