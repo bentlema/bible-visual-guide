@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "hur-king-of-midian",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-evi-ammihud-hur-king-of-midian-v1",
+  "charge_sha256": "386511b8d11ab5ac0bb2b34d2e7f92678012270d49c74c0b2978513ba55e1de4",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b88e25f814372a45e7a5bba8178fd4e4b88bfebf",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/hur-king-of-midian/mature-adult/v001/original.png",
+    "version_id": "w1bXAAQjCvRYZvmzbaX8xG3nEk6PSkfX",
+    "bytes": 3425638,
+    "sha256": "7280df0ec7f7ffea2793f6302237e8afc0c9a8fa2fe860b8fe370aa142bc101b",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/hur-king-of-midian/mature-adult/v001/original.png",
+    "version_id": "w1bXAAQjCvRYZvmzbaX8xG3nEk6PSkfX",
+    "bytes": 3425638,
+    "sha256": "7280df0ec7f7ffea2793f6302237e8afc0c9a8fa2fe860b8fe370aa142bc101b",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "d40d3638-6e55-4e15-8995-1dd8199950fe",
+    "source_commit": "b88e25f814372a45e7a5bba8178fd4e4b88bfebf",
+    "source_sha256": "386511b8d11ab5ac0bb2b34d2e7f92678012270d49c74c0b2978513ba55e1de4",
+    "issuer_commit": "34563af2214f8edfdf062568f492aa59eb3c78aa",
+    "issuer_run": 51986654699,
+    "ticket_sha256": "878e66b3f25b40535f8f9d709ea5574376d6d170d5a9bc6bc9315cce90293c87",
+    "verification_run": 51986841430,
+    "verification_commit": "32b16c8acc4810a60a137cdbccbe9ac667710643",
+    "verification_request_sha256": "f8736c52e70cf881f909614769976d7576af223a3fb9d821fd1bb01c00914dcb"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-26T18:05:55.223900+00:00"
+}
