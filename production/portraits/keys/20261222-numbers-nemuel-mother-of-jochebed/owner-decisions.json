@@ -1,0 +1,249 @@
+{
+  "evidence": {
+    "owner": "Mark Bentley",
+    "date": "2026-12-26",
+    "channel": "Direct reply following clarification that Noah in Numbers 26:33 is a daughter of Zelophehad",
+    "quote": "Ahh, wow, I didn't realize that.  Thanks!  Okay, approved.",
+    "review_commit": "ba92a85b538432386a7305804e05d20e7409355c",
+    "sheet_sha256": "8fa8b17d309d1b1844538ff920fe7a65b2f5f2ffa3779e42ff7856f1cc8b89b0",
+    "preview_sha256": "2e54369d6b5961d67ca9c6796c2a3f52f563c3affc18f0430d3a2d2d43c3dc24",
+    "people": [
+      "nemuel-son-of-eliab",
+      "mahlah-daughter-of-zelophehad",
+      "noah-daughter-of-zelophehad",
+      "hoglah-daughter-of-zelophehad",
+      "milcah-daughter-of-zelophehad",
+      "tirzah-daughter-of-zelophehad",
+      "eran",
+      "mother-of-jochebed"
+    ]
+  },
+  "scope": "Eight Nemuel through mother of Jochebed v001 likeness approvals.",
+  "verified_against": "28c209b56a42ecfd8df98f583ed0e8c92fd1c1bb",
+  "decisions": [
+    {
+      "person_id": "nemuel-son-of-eliab",
+      "name": "Nemuel",
+      "reference": "Numbers 26:9",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+      "profile_pointer": "/people/nemuel-son-of-eliab/profile",
+      "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-nemuel-son-of-eliab-v1",
+      "prompt_sha256": "31860da0944dd7994e71c3c8a395f0ad0887a305ad7c443cd225920d9634ee87",
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/nemuel-son-of-eliab/mature-adult/v001/original.png",
+        "version_id": "g76TaC9oRekLRLoVY_yj5qtEI0sYJXDs",
+        "bytes": 3441727,
+        "sha256": "459fffcdfc2f6e5808038bb24aace6d59f0ee1f27d16614bd9b9e65c767393ab",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/nemuel-son-of-eliab.json",
+        "sha256": "8dd653908c07150d724535cda5e37737885a421839a8e9ae170386f8a967a279",
+        "bytes": 2001
+      }
+    },
+    {
+      "person_id": "mahlah-daughter-of-zelophehad",
+      "name": "Mahlah",
+      "reference": "Numbers 26:33",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+      "profile_pointer": "/people/mahlah-daughter-of-zelophehad/profile",
+      "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-mahlah-daughter-of-zelophehad-v1",
+      "prompt_sha256": "2aac0e2d66da8a5222c1a33cdcace3b846dfe717899a2b25471009ee546a31fc",
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/mahlah-daughter-of-zelophehad/mature-adult/v001/original.png",
+        "version_id": "bLOkDnjEePlyFV8uvfGRBvVRWzde0dip",
+        "bytes": 3513397,
+        "sha256": "c7f114024ec769536fb0a721f5f41990b1d22b0f2ee27c38a412c07085430609",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/mahlah-daughter-of-zelophehad.json",
+        "sha256": "a7c0866bd1978830f4e1f28613c6715623b44e7a629ad3f97b5d3deb484b207d",
+        "bytes": 2041
+      }
+    },
+    {
+      "person_id": "noah-daughter-of-zelophehad",
+      "name": "Noah",
+      "reference": "Numbers 26:33",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+      "profile_pointer": "/people/noah-daughter-of-zelophehad/profile",
+      "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-noah-daughter-of-zelophehad-v1",
+      "prompt_sha256": "0c3528111f30d8e8caedc92d7f52fcad3e12c0823330627b3ef38e4ecc5e56db",
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/noah-daughter-of-zelophehad/mature-adult/v001/original.png",
+        "version_id": "7AO6rPRYe9ePgaFtr0WYGR8u_PAjSCJZ",
+        "bytes": 3366313,
+        "sha256": "003d7b1e53776c99db9001d90fb4ae7f1688ffcb7325d08d6fe6195c1bec40be",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/noah-daughter-of-zelophehad.json",
+        "sha256": "cd4b839d285334243e34f6985a548143b3d4bca80c30133dd046c8ca0c64d56c",
+        "bytes": 2033
+      }
+    },
+    {
+      "person_id": "hoglah-daughter-of-zelophehad",
+      "name": "Hoglah",
+      "reference": "Numbers 26:33",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+      "profile_pointer": "/people/hoglah-daughter-of-zelophehad/profile",
+      "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-hoglah-daughter-of-zelophehad-v1",
+      "prompt_sha256": "1cbee9d0dd84b11aedfcf43af8471b4a47e041cdd05f47c8f1e99f4bd99d1f54",
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/hoglah-daughter-of-zelophehad/mature-adult/v001/original.png",
+        "version_id": "RUVa6bDDqn2dniTXZmqrtWIH2sFIzI1Z",
+        "bytes": 3483070,
+        "sha256": "7b757011992bd1f50cecf8bee9b115054dd8a1d311ee98d48365c9daec0e08ae",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/hoglah-daughter-of-zelophehad.json",
+        "sha256": "582c78b2b4f83f50b5bef1c15a16797de309491fedebad182041364c9319fdbe",
+        "bytes": 2041
+      }
+    },
+    {
+      "person_id": "milcah-daughter-of-zelophehad",
+      "name": "Milcah",
+      "reference": "Numbers 26:33",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+      "profile_pointer": "/people/milcah-daughter-of-zelophehad/profile",
+      "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-milcah-daughter-of-zelophehad-v1",
+      "prompt_sha256": "dc147746465cb7f42467214e89044e7a6af1e34fe86ed5adbeafe80ed2cce6e0",
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/milcah-daughter-of-zelophehad/mature-adult/v001/original.png",
+        "version_id": "HmGSyAR9_F_s2AjRoA7ik_ibNavfhOjA",
+        "bytes": 3428758,
+        "sha256": "9a6da8375617a99ca5184faffd2c23bbc5937bd124f9e419b48d8eec20cc9d1f",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/milcah-daughter-of-zelophehad.json",
+        "sha256": "2b535b402cfea3ce65bb99c0d9853c4b96d8be541ae8cf6cf4239bed12c0c710",
+        "bytes": 2041
+      }
+    },
+    {
+      "person_id": "tirzah-daughter-of-zelophehad",
+      "name": "Tirzah",
+      "reference": "Numbers 26:33",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+      "profile_pointer": "/people/tirzah-daughter-of-zelophehad/profile",
+      "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-tirzah-daughter-of-zelophehad-v1",
+      "prompt_sha256": "59828c0d7bb84032e977597ec786839e569cb2d888e837393604d0607e081d21",
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/tirzah-daughter-of-zelophehad/mature-adult/v001/original.png",
+        "version_id": "qYy4wyz_sV6nvsnMy5pNswy5ZeweJKXu",
+        "bytes": 3462352,
+        "sha256": "0d7cf1368cd83d039133f666ae792180c75ac58103986f0e43e8c2a558d0b544",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/tirzah-daughter-of-zelophehad.json",
+        "sha256": "94431f962d1be105c93ac209bfa0c39d40cab284bcc4b29051e3739713461c1e",
+        "bytes": 2041
+      }
+    },
+    {
+      "person_id": "eran",
+      "name": "Eran",
+      "reference": "Numbers 26:36",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+      "profile_pointer": "/people/eran/profile",
+      "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-eran-v1",
+      "prompt_sha256": "ce42009f22fba18ddd1ac2454fbcc5d2af16a4b151e8efc9b3e7f5e5c56e256f",
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/eran/mature-adult/v001/original.png",
+        "version_id": ".Gw.qpuXSnQ2Ry9qNJ_BFFbIuMpJaZAh",
+        "bytes": 3649978,
+        "sha256": "1a2d71b24b50bde65e233a894592e0e600c669647ae31fda05612a1d60104484",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/eran.json",
+        "sha256": "eae9efeccd58f845da088c0fd7fd51ba2cfa7822708ef1e0f7cb99c54e8bb37d",
+        "bytes": 1941
+      }
+    },
+    {
+      "person_id": "mother-of-jochebed",
+      "name": "Mother of Jochebed",
+      "reference": "Numbers 26:59",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+      "profile_pointer": "/people/mother-of-jochebed/profile",
+      "dispatch_id": "20261222-numbers-nemuel-mother-of-jochebed-mother-of-jochebed-v1",
+      "prompt_sha256": "701007404995dc1f40cef7c73e41207ece092108a631257897b5b59d354d0449",
+      "decision": "owner_approved_likeness",
+      "profile_version": 1,
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/mother-of-jochebed/mature-adult/v001/original.png",
+        "version_id": "77CY5u2_MNODuMXIV8TZp33tsjxU_ZqK",
+        "bytes": 3622251,
+        "sha256": "8fcfdd79d1300fe888d9c0cd23ae4402e3a9d272aecb61f6f689dd3fbb2eb4d1",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/mother-of-jochebed.json",
+        "sha256": "a21aae6d3a68c291829c15d0d7cb210768b28174ecb37b4d84ebecdfe630a9dc",
+        "bytes": 1997
+      }
+    }
+  ]
+}

@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26T17:15:54.844Z · Nemuel through mother of Jochebed approved
+
+Mark approved [all eight v001 likenesses](../production/portraits/keys/20261222-numbers-nemuel-mother-of-jochebed/owner-decisions.json) including Noah, daughter of Zelophehad (Numbers 26:33). This closes review for this sheet. The receipts and originals remain unchanged. Coordinator 000003 continues eligible work under the existing limits and holds.
+
 ## 2026-12-26T16:56:41.563Z · Nemuel sheet verified, Evi release prepared
 
 Mark requested resumable production on December 26. The foreground run paused 000003 to exclude other writers. [PR #56](https://github.com/bentlema/bible-visual-guide/pull/56) and main checks passed. The same hourly Coordinator now has [exclusive writer and checkpoint instructions](S3-RESUME.md). Restore the existing schedule after the handoff and lock release. Check actual scheduler state on entry. Up to 45 minutes for a run including sheet work is a planning ceiling only. Keep the 25-minute generation plan, 24-call ceiling, groups of eight, all holds and existing safety checks.
