@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "packet_id": "20261226-numbers-evi-ammihud",
+  "source_commit": "06ca1750d2cd690051900e6de8f333f6993bc1a3",
+  "members": [
+    {
+      "person_id": "evi-king-of-midian",
+      "name": "Evi",
+      "reference": "Numbers 31:8",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/evi-king-of-midian/mature-adult/v001/original.png",
+        "version_id": "xfGa_jHFZb5NuSKchI0Trl7ke0O_7j96",
+        "bytes": 3620104,
+        "sha256": "5d37df6810b6c55747f8a2e478bfe38853e0e8d79a26165901a57cf1c92d16e2",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/evi-king-of-midian.json",
+        "sha256": "bfe1d7acff75ee39747a6565742b19ed34924afb90084621aadae7f9d436930d"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/evi-king-of-midian.json",
+        "sha256": "07bf68ca62891257b0809c269ba0514a6e4b66da56fc7836b48ad927d894373e"
+      }
+    },
+    {
+      "person_id": "rekem-king-of-midian",
+      "name": "Rekem",
+      "reference": "Numbers 31:8",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/rekem-king-of-midian/mature-adult/v001/original.png",
+        "version_id": "yjKEn0ZDFxa5Ua0m8gAjdO6iGET_yGvL",
+        "bytes": 3518719,
+        "sha256": "62d6525550ed436acc296407cf2451d1d902814fb8b7a2111ce75fdc10f22be9",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/rekem-king-of-midian.json",
+        "sha256": "e1a824be89dce76da9700315abd14c8dac228da940f13d09b835ce1c30011785"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/rekem-king-of-midian.json",
+        "sha256": "4f21505200e465222a00a73d17d3e0f2cbf5ec923a847621c5ab72d16dc08454"
+      }
+    },
+    {
+      "person_id": "hur-king-of-midian",
+      "name": "Hur",
+      "reference": "Numbers 31:8",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/hur-king-of-midian/mature-adult/v001/original.png",
+        "version_id": "w1bXAAQjCvRYZvmzbaX8xG3nEk6PSkfX",
+        "bytes": 3425638,
+        "sha256": "7280df0ec7f7ffea2793f6302237e8afc0c9a8fa2fe860b8fe370aa142bc101b",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/hur-king-of-midian.json",
+        "sha256": "e0f43d0b50a982ecb9376bf3e546a6859331cbfb1cf16074fde46fa253508fb8"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/hur-king-of-midian.json",
+        "sha256": "386511b8d11ab5ac0bb2b34d2e7f92678012270d49c74c0b2978513ba55e1de4"
+      }
+    },
+    {
+      "person_id": "reba-king-of-midian",
+      "name": "Reba",
+      "reference": "Numbers 31:8",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/reba-king-of-midian/mature-adult/v001/original.png",
+        "version_id": "38GBugY1EofkaLRVIsf2OGXbTWWlojCj",
+        "bytes": 3527816,
+        "sha256": "ab88e96f13d5f52cbe3efbe2a81facbb6a4e3519980804a217414783bb894cc0",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/reba-king-of-midian.json",
+        "sha256": "e74aead437f68059e03c953ebd869d395c470d33f3d6551a1d5960d1f20360c0"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/reba-king-of-midian.json",
+        "sha256": "f12e881dd85e8f0779b884d0e53177309006ba10938b4d393b8e0a9530a8b7a3"
+      }
+    },
+    {
+      "person_id": "jair-son-of-manasseh",
+      "name": "Jair",
+      "reference": "Numbers 32:41",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/jair-son-of-manasseh/mature-adult/v001/original.png",
+        "version_id": "d3lGWjSchgfrr1H4R6vxmDyKg1h0Nqpu",
+        "bytes": 3371485,
+        "sha256": "ac9f59bbc37cd3251ced7ad519d15597dac55b93a20879f029000e0712bcb982",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/jair-son-of-manasseh.json",
+        "sha256": "b0349bc74f1bc4948a38e453f61e30b38d545e3d5ad51d171dd4ea2438dc7461"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/jair-son-of-manasseh.json",
+        "sha256": "fb13794afc30deab8138859ad4e98d6225b2cdb7d04e842934dbaee322af8e96"
+      }
+    },
+    {
+      "person_id": "nobah",
+      "name": "Nobah",
+      "reference": "Numbers 32:42",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/nobah/mature-adult/v001/original.png",
+        "version_id": "8retflo6tX2qbgAgMPoC7DyG5sa6KvVZ",
+        "bytes": 3450855,
+        "sha256": "cbff24842226f5340fcbdcc5f792f39d8c6f8e3699c13ba40fe6e3e9f0188fae",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/nobah.json",
+        "sha256": "07f610b5e6607111b066d69f9cc72ff9b21b54483c781e6486db93f1d1f24af4"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/nobah.json",
+        "sha256": "a359fa6d033dd6a9705188754c827cecde37e089dbc88786bc72769907df0fff"
+      }
+    },
+    {
+      "person_id": "shemuel-son-of-ammihud",
+      "name": "Shemuel",
+      "reference": "Numbers 34:20",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/shemuel-son-of-ammihud/mature-adult/v001/original.png",
+        "version_id": "Oxy9AuME_D_Vs0bPlmkU1P4NKx_ROmcE",
+        "bytes": 3565245,
+        "sha256": "bd08f09ebb98efa05d7ca31db4e0823f64029d56a5e0731dbf0bfe5ce02f9834",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/shemuel-son-of-ammihud.json",
+        "sha256": "43b8b25132a0c72b3578ae3f23736710f03261deb972cabf3d181f9f7a91afc3"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/shemuel-son-of-ammihud.json",
+        "sha256": "998fbe1d4dca4dd1cbc5b715bffc470c25941747e709e69a609217a6c3c4db3d"
+      }
+    },
+    {
+      "person_id": "ammihud-father-of-shemuel",
+      "name": "Ammihud",
+      "reference": "Numbers 34:20",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/ammihud-father-of-shemuel/mature-adult/v001/original.png",
+        "version_id": "bnCDLVesYsG0XQT7achcXH0FuCg6elXT",
+        "bytes": 3652032,
+        "sha256": "b85d8e26130506c5dbeb8157801dad89183c5e1c2fe0f2c968318422d1ca81fa",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/ammihud-father-of-shemuel.json",
+        "sha256": "b0a7329522e0e04890a5bc1b2018fc209a892d39b3837bb1170fb7eddc26c3ec"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/ammihud-father-of-shemuel.json",
+        "sha256": "a6267aec0221a6877a0234ff17ae2c4ae2089844e824b6424daf529179221d3a"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/evi-king-of-midian-key/v001/original.png",
+      "size": 3216702,
+      "sha256": "574e8530f1ce08b086657993522db2926b09d2347e38b7ca2ab8e9e534567832",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/rekem-king-of-midian-key/v001/original.png",
+      "size": 3192176,
+      "sha256": "c040620d6a8d9255f33b4a7213570ef0e6ee83fb1ad94b92bd15de3a06b5d68a",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/hur-king-of-midian-key/v001/original.png",
+      "size": 3136190,
+      "sha256": "4f7d11ef0d9236aefcca15e298d2212ce4f9c7efeb612321188b15c6516aaed4",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/reba-king-of-midian-key/v001/original.png",
+      "size": 3162424,
+      "sha256": "3ca0038f140a7959bdb778654860fd290c8768d3cfe39c03883cdfd4bb4bfe5a",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/jair-son-of-manasseh-key/v001/original.png",
+      "size": 3074509,
+      "sha256": "73e53a0a3e2d0b510277f2fa77df7e748726657f4701839647e6cc15a413220a",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/nobah-key/v001/original.png",
+      "size": 3099409,
+      "sha256": "6732519890b2b1dc162745a8002fdbf609f6f20bd53b5b982529d500507c39b6",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/shemuel-son-of-ammihud-key/v001/original.png",
+      "size": 3210230,
+      "sha256": "aa727554ff01aa5ddd3df69f2a680aec812555333d4cce336c5bc2d7413a97e6",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/ammihud-father-of-shemuel-key/v001/original.png",
+      "size": 3307105,
+      "sha256": "499708574ede50e9f32c31d1213bc286e7baf5d59907ba5ab1bb9701524aafa4",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/comparison/v001/original.jpg",
+      "size": 8031956,
+      "sha256": "cd19628393e748760c6608e1b5b40a24d036226ec6ec286942fbbe3de31fab2e",
+      "content_type": "image/jpeg"
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/preview/v001/original.png",
+      "size": 1663798,
+      "sha256": "c16b30b379136ec28a3b1ef1c62956226e8d97040c0ad0811f28f388151da208",
+      "content_type": "image/png"
+    }
+  ]
+}
