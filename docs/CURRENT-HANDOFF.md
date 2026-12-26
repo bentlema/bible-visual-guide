@@ -1,5 +1,12 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26T18:59:20Z · Jair and Nobah stopped before remote charge
+
+The Coordinator started at 18:54:43 UTC. Both main checks were green, the release manifests matched and the four earlier receipts matched signer and verifier jobs. The private transport artifact, lossless byte probe and first regional HEAD passed. Local admission passed. The media guard accepted the pair proposal and candidate commit creation succeeded. Updating the new staging ref returned an error. At 18:59:20 UTC authenticated matching-refs showed no such branch and guide main remained 1e7970702cf37fab9983f1973cc5bb0b72692dfd. Publisher main remained 8606cc745389b04401859aec0da39b1e5d912efc. Zero remote charges, native calls, tickets, PUTs or new saves.
+
+Next writer should reconcile heads, refs and charges. Record the candidate SHA before creating the staging branch with create_branch at that exact SHA. Use expected-head update_ref for promotion. Jair and Nobah still require a guarded, validated main charge. Preserve existing holds and spent reservations.
+
+
 ## 2026-12-26T18:25:53.515Z · Family and regional review for future releases
 
 Mark authorized [prospective family resemblance and historical setting](PORTRAIT-CONTINUITY.md). Do not regenerate existing portraits or revise the frozen Evi–Ammihud release. Continue live reconciliation and ordinary publication. At the next new roster use scripts/portrait_continuity.py references, prepare, check and freeze, then gallery on eligible private verified originals. Maintain the book catalog as part of normal preparation. The Numbers 34 pairs are reviewed direction examples only, with no new release or generation authority. Nine focused tests and an offline eight-person release rehearsal passed. The automated reader remains scoped to its approved packet. See the runbook for text fallback and second-pass limits.
