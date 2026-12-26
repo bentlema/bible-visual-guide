@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "ammihud-father-of-shemuel",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-evi-ammihud-ammihud-father-of-shemuel-v1",
+  "charge_sha256": "a6267aec0221a6877a0234ff17ae2c4ae2089844e824b6424daf529179221d3a",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/66a5213ae57d1049d6e5efc3660859c2d2695408",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/ammihud-father-of-shemuel/mature-adult/v001/original.png",
+    "version_id": "bnCDLVesYsG0XQT7achcXH0FuCg6elXT",
+    "bytes": 3652032,
+    "sha256": "b85d8e26130506c5dbeb8157801dad89183c5e1c2fe0f2c968318422d1ca81fa",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/ammihud-father-of-shemuel/mature-adult/v001/original.png",
+    "version_id": "bnCDLVesYsG0XQT7achcXH0FuCg6elXT",
+    "bytes": 3652032,
+    "sha256": "b85d8e26130506c5dbeb8157801dad89183c5e1c2fe0f2c968318422d1ca81fa",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "d0857ede-c088-4887-a509-5c12af3d3a9d",
+    "source_commit": "66a5213ae57d1049d6e5efc3660859c2d2695408",
+    "source_sha256": "a6267aec0221a6877a0234ff17ae2c4ae2089844e824b6424daf529179221d3a",
+    "issuer_commit": "476243efd6406eda94cdb4c70e6eb92f6ae4ad02",
+    "issuer_run": 52002284499,
+    "ticket_sha256": "83393ac0e7538ee180f384ba1b2892042d905753d67784cf7390c740e3b24bea",
+    "verification_run": 52002459662,
+    "verification_commit": "650841990002779b10eb672fa2cb155dd2541224",
+    "verification_request_sha256": "ff829f5e6050072971617821c0cf6f2eb6bee4e4d21aa0b0988b623dae7f1064"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-26T20:14:40.770257+00:00"
+}
