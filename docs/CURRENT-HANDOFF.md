@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26T18:08:16.997Z · Four verified originals, Jair and Nobah next
+
+[Four receipts](../production/portraits/20261226-numbers-evi-ammihud/receipts) on 45dc68c9fe9c5bbc76669b6a1544fe79b68da9e9 match the native hashes and exact S3 versions. Publisher main 8606cc745389b04401859aec0da39b1e5d912efc. Both Evi and Rekem replacement reservations are spent and successfully saved. Hur king of Midian and Reba also saved. This run made four native calls, four ticket requests and four accepted conditional uploads. The historical first two uncertain attempts still count separately. No read or sheet yet. Owner review pending.
+
+Coordinator 000003 remains hourly. The early 18:18 UTC occurrence skipped safely on the lock. Continue after live reconciliation with Jair son of Manasseh and Nobah (local admission passed), then Shemuel and Ammihud father of Shemuel. Keep the Zur hold, all other safeguards, the 24-call ceiling and eight-person review. Allow about eight minutes per pair after preflight based on these two transactions and revise using current timings. Preserve closeout time.
+
+The successful calls used only the exact prompt and 120-second waits. Omit both edit parameters on new images. The prior wrapper supplied a zero history count but the original error was lost, so causation is unconfirmed. The saved task now requires individual sanitized error capture and preservation of each successful output. Never retry an uncertain call.
+
 ## 2026-12-26T17:46:16.831Z · One replacement reserved per Midianite king in pair one
 
 Mark authorized [one replacement each for Evi and Rekem](../docs/portrait-authorizations/20261226-numbers-evi-ammihud-replacement-dispatch.json) after the failed calls. Both reservations are spent for scheduling purposes. This foreground run owns dispatch. Do not dispatch either identity again. The original charge pins remain unchanged for publication. Use those exact prompts and capture sanitized errors separately. Reconcile successful outputs and complete saves in roster order before advancing. All other holds and limits remain.
