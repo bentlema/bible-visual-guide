@@ -153,10 +153,32 @@ def prepare(doc):
     return result
 
 
+def parent_roster(doc):
+    """Only prospective direct parent links outside the eight need private lookup."""
+    scope = doc["scope"]
+    b = book(scope)
+    rows, = doc["groups"]
+    children = [row["person_id"] for row in rows]
+    require(len(set(children)) == len(children) == 8 and all(match(SLUG, c) for c in children),
+            "Require eight unique roster IDs")
+    catalog = read(CATALOG / (b + ".json"))
+    validate_graph(catalog["links"])
+    roster = {b + "/" + c for c in children}
+    for key in roster:
+        direction(key, catalog)
+    outside = sorted({e["parent"] for e in catalog["links"]
+                      if e["child"] in roster and e["parent"] not in roster})
+    return dict(scope=scope, decision="reviewed-for-parent-reference", children=children), outside
+
+
 def check(scope):
     book(scope)
     doc = read(AUTH / (scope + "-inputs.json"))
     require(doc["scope"] == scope, "Wrong scope")
+    pin = AUTH / (scope + "-parents.json")
+    if pin.exists():
+        expected, _ = parent_roster(doc)
+        require(read(pin) == expected, "Parent reference roster changed")
     draft = copy.deepcopy(doc)
     draft.pop("continuity", None)
     for row in draft["groups"][0]:
@@ -209,10 +231,15 @@ def gallery(scope, scratch):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("action", choices=["references", "prepare", "check", "freeze", "gallery"])
+    parser.add_argument("action", choices=["parents", "references", "prepare", "check", "freeze", "gallery"])
     parser.add_argument("args", nargs="+")
     opts = parser.parse_args()
-    if opts.action == "references":
+    if opts.action == "parents":
+        path, = opts.args
+        roster, outside = parent_roster(read(Path(path)))
+        require(not (Path("production/portraits") / roster["scope"]).exists(), "Already frozen")
+        print(json.dumps(dict(roster=roster, candidates=outside), indent=2))
+    elif opts.action == "references":
         path, scratch = opts.args
         print(json.dumps(list(references(read(Path(path)), Path(scratch))), indent=2))
     elif opts.action == "prepare":

@@ -104,3 +104,25 @@ class Continuity(unittest.TestCase):
         doc["groups"][0][0]["person_id"] = "nobah"
         with self.assertRaises(KeyError):
             pc.prepare(doc)
+
+    def test_no_external_parent_when_all_four_in_roster(self):
+        roster, candidates = pc.parent_roster(self.doc)
+        self.assertEqual(candidates, [])
+        self.assertEqual(roster["children"], self.ids)
+
+    def test_external_parent_and_changed_order(self):
+        doc = copy.deepcopy(self.doc)
+        extra = self.cat["links"][5]["child"].split("/")[1]
+        doc["groups"][0][1] = dict(person_id=extra,prompt="Other child",
+                                    reference=pc.profile("numbers/"+extra)["anchors"][0])
+        roster, candidates = pc.parent_roster(doc)
+        self.assertEqual(candidates, sorted([self.cat["links"][i]["parent"] for i in (1,5)]))
+        with tempfile.TemporaryDirectory() as tmp, patch.object(pc, "AUTH", Path(tmp)):
+            f = Path(tmp)/(self.scope+"-parents.json")
+            f.write_text(json.dumps(roster))
+            (Path(tmp)/(self.scope+"-inputs.json")).write_text(json.dumps(pc.prepare(doc)))
+            pc.check(self.scope)
+            roster["children"].reverse()
+            f.write_text(json.dumps(roster))
+            with self.assertRaisesRegex(ValueError, "roster changed"):
+                pc.check(self.scope)

@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26T19:26:32.386Z · Parent reader deployed and qualified
+
+[Private qualification](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/51996356963) verified Asenath on the documented Genesis maternal links. Latest, wrong version, other key and expired access were denied. The exact version, hash, size, PNG and AES256 passed in 56 seconds. The single fixture was retired in [publisher #18](https://github.com/bentlema/bible-visual-guide-publisher/pull/18). Never replay it. For new rosters follow [automatic parent reads](PORTRAIT-CONTINUITY.md#automatic-parent-reads-before-a-new-release). The first eligible ordinary roster is still pending. Same-roster relatives use shared cues without a read.
+
+The live test made no charges, renders or S3 writes. Preserve the frozen Evi–Ammihud packet and all holds. Continue the prior Jair and Nobah reconciliation with current heads, exact candidate SHA and create_branch for a new staging ref. Never regenerate or repeat an uncertain transaction.
+
 ## 2026-12-26T18:59:20Z · Jair and Nobah stopped before remote charge
 
 The Coordinator started at 18:54:43 UTC. Both main checks were green, the release manifests matched and the four earlier receipts matched signer and verifier jobs. The private transport artifact, lossless byte probe and first regional HEAD passed. Local admission passed. The media guard accepted the pair proposal and candidate commit creation succeeded. Updating the new staging ref returned an error. At 18:59:20 UTC authenticated matching-refs showed no such branch and guide main remained 1e7970702cf37fab9983f1973cc5bb0b72692dfd. Publisher main remained 8606cc745389b04401859aec0da39b1e5d912efc. Zero remote charges, native calls, tickets, PUTs or new saves.
