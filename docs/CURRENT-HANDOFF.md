@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26T18:25:53.515Z · Family and regional review for future releases
+
+Mark authorized [prospective family resemblance and historical setting](PORTRAIT-CONTINUITY.md). Do not regenerate existing portraits or revise the frozen Evi–Ammihud release. Continue live reconciliation and ordinary publication. At the next new roster use scripts/portrait_continuity.py references, prepare, check and freeze, then gallery on eligible private verified originals. Maintain the book catalog as part of normal preparation. The Numbers 34 pairs are reviewed direction examples only, with no new release or generation authority. Nine focused tests and an offline eight-person release rehearsal passed. The automated reader remains scoped to its approved packet. See the runbook for text fallback and second-pass limits.
+
 ## 2026-12-26T18:08:16.997Z · Four verified originals, Jair and Nobah next
 
 [Four receipts](../production/portraits/20261226-numbers-evi-ammihud/receipts) on 45dc68c9fe9c5bbc76669b6a1544fe79b68da9e9 match the native hashes and exact S3 versions. Publisher main 8606cc745389b04401859aec0da39b1e5d912efc. Both Evi and Rekem replacement reservations are spent and successfully saved. Hur king of Midian and Reba also saved. This run made four native calls, four ticket requests and four accepted conditional uploads. The historical first two uncertain attempts still count separately. No read or sheet yet. Owner review pending.

@@ -64,7 +64,7 @@ Report the private preview and comparison for owner review. No likeness is auto-
 Use YYYYMMDD-book-slug with a single alphanumeric book token. Check the registry,
 passages, same-person notes, ledger, exclusions, holds and past attempts. Prepare
 the authorization and input records using Asriel–Tahan as the format. Review
-distinctive face direction and exact labels. Use scripts/series_release.py REVIEWER
+distinctive face direction and exact labels. For every new roster follow [family and regional review](PORTRAIT-CONTINUITY.md) before freezing prompts. Use scripts/portrait_continuity.py freeze REVIEWER
 SCOPE [SCOPE ...] with the actual reviewer identity after review. It creates review,
 storage and release records plus a manifest on stdout. Preserve prior release files.
 Use metadata admission and expected-head staging to install the same manifest

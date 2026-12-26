@@ -1,0 +1,84 @@
+{
+  "regions": {
+    "egypt": {
+      "period": "Egypt in the narrative period",
+      "source": "Genesis 41:45–52 · https://www.ucl.ac.uk/3dpetriemuseum/stories/ancient-life/arts-and-craft/egyptians-in-art.html",
+      "direction": "Use a Nile Valley setting with period linen and natural skin tones. Avoid stylized painted skin colours or automatic royal insignia."
+    },
+    "uncertain": {
+      "period": "After the flood",
+      "source": "Genesis 10:6–8",
+      "direction": "Keep the early genealogical setting. Do not project later national dress or identity onto this ancestor."
+    }
+  },
+  "people": {
+    "genesis/cush": {
+      "anchor": "Genesis 10:6",
+      "region": "uncertain",
+      "individual": "wide brow and deep-set eyes",
+      "family_note": "Son of Ham. No claim of a modern national phenotype. Historical example only."
+    },
+    "genesis/joseph": {
+      "anchor": "Genesis 30:24",
+      "region": "egypt",
+      "individual": "long face"
+    },
+    "genesis/asenath": {
+      "anchor": "Genesis 41:45",
+      "region": "egypt",
+      "individual": "rounded chin"
+    },
+    "genesis/potipherah": {
+      "anchor": "Genesis 41:45",
+      "region": "egypt",
+      "individual": "broad jaw"
+    },
+    "genesis/manasseh": {
+      "anchor": "Genesis 41:51",
+      "region": "egypt",
+      "individual": "a slim jaw"
+    },
+    "genesis/ephraim": {
+      "anchor": "Genesis 41:52",
+      "region": "egypt",
+      "individual": "full cheeks"
+    }
+  },
+  "links": [
+    {
+      "child": "genesis/asenath",
+      "parent": "genesis/potipherah",
+      "relation": "father",
+      "reference": "Genesis 41:45",
+      "trait": "a delicate outer brow taper"
+    },
+    {
+      "child": "genesis/manasseh",
+      "parent": "genesis/joseph",
+      "relation": "father",
+      "reference": "Genesis 41:50–52",
+      "trait": "a shallow curve along the nose bridge"
+    },
+    {
+      "child": "genesis/manasseh",
+      "parent": "genesis/asenath",
+      "relation": "mother",
+      "reference": "Genesis 41:50–52",
+      "trait": "a slight lift at the outer eye corners"
+    },
+    {
+      "child": "genesis/ephraim",
+      "parent": "genesis/joseph",
+      "relation": "father",
+      "reference": "Genesis 41:50–52",
+      "trait": "a shallow curve along the nose bridge"
+    },
+    {
+      "child": "genesis/ephraim",
+      "parent": "genesis/asenath",
+      "relation": "mother",
+      "reference": "Genesis 41:50–52",
+      "trait": "a slight lift at the outer eye corners"
+    }
+  ]
+}

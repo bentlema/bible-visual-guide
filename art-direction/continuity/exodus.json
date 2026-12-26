@@ -1,0 +1,18 @@
+{
+  "regions": {
+    "egypt": {
+      "period": "Egypt in the narrative period",
+      "source": "Exodus 2:11 · https://www.ucl.ac.uk/3dpetriemuseum/stories/ancient-life/arts-and-craft/egyptians-in-art.html",
+      "direction": "Use a Nile Valley setting with period linen and natural skin tones. Avoid stylized painted skin colours or automatic royal insignia."
+    }
+  },
+  "people": {
+    "exodus/egyptian-who-smote-hebrew": {
+      "anchor": "Exodus 2:11-12",
+      "region": "egypt",
+      "individual": "medium brown complexion, closely curled dark hair and a broad jaw",
+      "family_note": "No parent named here."
+    }
+  },
+  "links": []
+}

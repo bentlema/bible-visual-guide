@@ -14,6 +14,10 @@ These are the consequences of the current design as of December 22, 2026. The li
 | [One Coordinator and ordered pairs](../S3-SERIES.md) | Independent writers can race budget and request history. Overlapping two calls reduces idle time. | Serialize tickets, preserve ambiguous attempts and stop at the pair boundary until both saves verify. |
 | [Eight-member review and separate approval](../CHARACTER-APPROVAL-GATE.md) | A labeled comparison exposes visual collisions. Byte integrity cannot decide likeness. | Publish ten derivatives per sheet. Hold dependent scenes while unrelated authorized portrait work can proceed. |
 
+## Prospective portrait direction · December 26, 2026
+
+[Reviewed family links and regional evidence](../PORTRAIT-CONTINUITY.md) travel inside the hashed inputs for new releases. Existing artwork and active releases remain immutable. A private family view reuses verified bytes without another S3 read.
+
 ## Maintaining the guide
 
 For changes to paths, identities, release contracts, storage or scheduling, update the affected chapter, diagrams, command examples and linked runbook in the same change. Coordinate [publisher documentation](https://github.com/bentlema/bible-visual-guide-publisher/blob/main/docs/ARCHITECTURE.md) and [infrastructure records](https://github.com/bentlema/terraform/blob/main/docs/ARCHITECTURE.md) with their own implementation changes. Preserve prior decisions with dates and replacement links.

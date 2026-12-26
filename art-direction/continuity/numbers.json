@@ -1,0 +1,177 @@
+{
+  "regions": {
+    "israel": {
+      "period": "Division of the land",
+      "source": "Numbers 34:16–29",
+      "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+    },
+    "ethiopian": {
+      "period": "Wilderness journey",
+      "source": "Numbers 12:1 · https://www.ucl.ac.uk/museums-static/digitalegypt/nubia/nubians.html",
+      "direction": "For this individual, use a Northeast African interpretation with deep brown skin and tightly curled dark hair. Keep the wilderness setting and avoid modern national costume."
+    }
+  },
+  "people": {
+    "numbers/shemuel-son-of-ammihud": {
+      "anchor": "Numbers 34:20",
+      "region": "israel",
+      "individual": "long oval face with wide-set brows"
+    },
+    "numbers/ammihud-father-of-shemuel": {
+      "anchor": "Numbers 34:20",
+      "region": "israel",
+      "individual": "rounded chin with arched brows"
+    },
+    "numbers/elidad-son-of-chislon": {
+      "anchor": "Numbers 34:21",
+      "region": "israel",
+      "individual": "rounded chin with gently angled brows"
+    },
+    "numbers/chislon-father-of-elidad": {
+      "anchor": "Numbers 34:21",
+      "region": "israel",
+      "individual": "rounded chin with wide-set brows"
+    },
+    "numbers/bukki-son-of-jogli": {
+      "anchor": "Numbers 34:22",
+      "region": "israel",
+      "individual": "narrow jaw with arched brows"
+    },
+    "numbers/jogli-father-of-bukki": {
+      "anchor": "Numbers 34:22",
+      "region": "israel",
+      "individual": "rounded chin with gently angled brows"
+    },
+    "numbers/hanniel-son-of-ephod": {
+      "anchor": "Numbers 34:23",
+      "region": "israel",
+      "individual": "narrow jaw with gently angled brows"
+    },
+    "numbers/ephod-father-of-hanniel": {
+      "anchor": "Numbers 34:23",
+      "region": "israel",
+      "individual": "broad forehead with gently angled brows"
+    },
+    "numbers/kemuel-son-of-shiphtan": {
+      "anchor": "Numbers 34:24",
+      "region": "israel",
+      "individual": "rounded chin with arched brows"
+    },
+    "numbers/shiphtan-father-of-kemuel": {
+      "anchor": "Numbers 34:24",
+      "region": "israel",
+      "individual": "square jaw with wide-set brows"
+    },
+    "numbers/elizaphan-son-of-parnach": {
+      "anchor": "Numbers 34:25",
+      "region": "israel",
+      "individual": "long oval face with arched brows"
+    },
+    "numbers/parnach-father-of-elizaphan": {
+      "anchor": "Numbers 34:25",
+      "region": "israel",
+      "individual": "square jaw with gently angled brows"
+    },
+    "numbers/paltiel-son-of-azzan": {
+      "anchor": "Numbers 34:26",
+      "region": "israel",
+      "individual": "long oval face with gently angled brows"
+    },
+    "numbers/azzan-father-of-paltiel": {
+      "anchor": "Numbers 34:26",
+      "region": "israel",
+      "individual": "rounded chin with arched brows"
+    },
+    "numbers/ahihud-son-of-shelomi": {
+      "anchor": "Numbers 34:27",
+      "region": "israel",
+      "individual": "square jaw with wide-set brows"
+    },
+    "numbers/shelomi-father-of-ahihud": {
+      "anchor": "Numbers 34:27",
+      "region": "israel",
+      "individual": "narrow jaw with wide-set brows"
+    },
+    "numbers/pedahel-son-of-ammihud": {
+      "anchor": "Numbers 34:28",
+      "region": "israel",
+      "individual": "rounded chin with wide-set brows"
+    },
+    "numbers/ammihud-father-of-pedahel": {
+      "anchor": "Numbers 34:28",
+      "region": "israel",
+      "individual": "broad forehead with level brows"
+    },
+    "numbers/ethiopian-wife-of-moses": {
+      "anchor": "Numbers 12:1",
+      "region": "ethiopian",
+      "individual": "a gently tapered chin and an asymmetrical smile",
+      "family_note": "Unnamed. Do not merge with Zipporah or infer a father."
+    }
+  },
+  "links": [
+    {
+      "child": "numbers/shemuel-son-of-ammihud",
+      "parent": "numbers/ammihud-father-of-shemuel",
+      "relation": "father",
+      "reference": "Numbers 34:20",
+      "trait": "a long straight nose"
+    },
+    {
+      "child": "numbers/elidad-son-of-chislon",
+      "parent": "numbers/chislon-father-of-elidad",
+      "relation": "father",
+      "reference": "Numbers 34:21",
+      "trait": "a rounded chin with a small central hollow"
+    },
+    {
+      "child": "numbers/bukki-son-of-jogli",
+      "parent": "numbers/jogli-father-of-bukki",
+      "relation": "father",
+      "reference": "Numbers 34:22",
+      "trait": "a slight downward tilt at the outer corners of the eyes"
+    },
+    {
+      "child": "numbers/hanniel-son-of-ephod",
+      "parent": "numbers/ephod-father-of-hanniel",
+      "relation": "father",
+      "reference": "Numbers 34:23",
+      "trait": "a high bridge with a gentle convex curve"
+    },
+    {
+      "child": "numbers/kemuel-son-of-shiphtan",
+      "parent": "numbers/shiphtan-father-of-kemuel",
+      "relation": "father",
+      "reference": "Numbers 34:24",
+      "trait": "a shallow central dip in the upper lip"
+    },
+    {
+      "child": "numbers/elizaphan-son-of-parnach",
+      "parent": "numbers/parnach-father-of-elizaphan",
+      "relation": "father",
+      "reference": "Numbers 34:25",
+      "trait": "a narrow nasal tip and high cheek planes"
+    },
+    {
+      "child": "numbers/paltiel-son-of-azzan",
+      "parent": "numbers/azzan-father-of-paltiel",
+      "relation": "father",
+      "reference": "Numbers 34:26",
+      "trait": "a subtle crease beneath the lower lip"
+    },
+    {
+      "child": "numbers/ahihud-son-of-shelomi",
+      "parent": "numbers/shelomi-father-of-ahihud",
+      "relation": "father",
+      "reference": "Numbers 34:27",
+      "trait": "wide-set brows with fine outer ends"
+    },
+    {
+      "child": "numbers/pedahel-son-of-ammihud",
+      "parent": "numbers/ammihud-father-of-pedahel",
+      "relation": "father",
+      "reference": "Numbers 34:28",
+      "trait": "a low straight hairline with soft temple curves"
+    }
+  ]
+}
