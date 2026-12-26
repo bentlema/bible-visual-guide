@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "6c330ca6-2e5a-4a0d-9f43-799d1806bfa1",
+    "nonce": "1d163ef67beab8fe4ec5e40a493bf2d5a7e6477215bdf73395af58ab2f58a363",
+    "sha256": "574e8530f1ce08b086657993522db2926b09d2347e38b7ca2ab8e9e534567832",
+    "size": 3216702,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-evi-ammihud",
+      "asset_id": "evi-king-of-midian-key",
+      "creative_version": 1
+    },
+    "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+    "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84"
+  },
+  "version_id": "9v23YvLIDDrOXOcjRv9xfnCCudvTuQ9T",
+  "issuer_commit": "99b71b66625fea21b4f89e9c5d59b9b072ce7f2d",
+  "issuer_run": 52003902241,
+  "ticket_sha256": "61b6edd35094a248872f9e28032944a132183ff2c2c1d341dd75405ddbe9f560",
+  "s3_request_id": "SHG0D7WK7XVBS0SE"
+}
