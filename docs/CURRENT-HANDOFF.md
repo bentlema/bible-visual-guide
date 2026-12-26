@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26T17:30:44.040Z · Coordinator timing correction
+
+Mark authorized continuing Evi through Ammihud. The saved hourly task now uses the [next distinct slot](S3-RESUME.md#single-writer). The early run stopped before charging. Reconcile both live heads before continuing with the first unsaved eligible pair. All prior holds and limits remain.
+
 ## 2026-12-26T17:15:54.844Z · Nemuel through mother of Jochebed approved
 
 Mark approved [all eight v001 likenesses](../production/portraits/keys/20261222-numbers-nemuel-mother-of-jochebed/owner-decisions.json) including Noah, daughter of Zelophehad (Numbers 26:33). This closes review for this sheet. The receipts and originals remain unchanged. Coordinator 000003 continues eligible work under the existing limits and holds.

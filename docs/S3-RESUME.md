@@ -6,6 +6,10 @@
 
 000003 keeps its hourly schedule. The scheduler has no exposed runtime control. Treat 45 minutes as an upper planning limit for a run publishing a sheet, subject to the actual platform limit. Keep the 25-minute generation plan, 24-call aggregate ceiling, existing daily and provider limits, eight per roster, reviewed releases and all holds. The publication budget includes preflight and is never added to the generation budget.
 
+Use actual UTC start including preflight. For scheduled runs use scheduled_for + 60 minutes as the next distinct slot even when started early. Ignore a displayed next_run_time equal to this run's own slot. For manual runs use the next scheduled slot after start. If metadata is ambiguous reconcile peek run IDs and UTC schedule before starting work. Cap each phase at the earliest of its start-relative planning deadline (25 or 45 minutes from run start), hard platform deadline if known and next distinct slot. Recheck remaining time before each transaction including closeout. Never reset the clock.
+
+Example (UTC, rounded to seconds). A 17:18:26 scheduled run starting at 17:02:41 has its next slot at 18:18:26. Generation planning ends at 17:27:41 and sheet planning at 17:47:41 unless bounded earlier. A manual start at the same time must respect 17:18:26. A late scheduled start at 18:10 still stops planning by 18:18:26. An earlier platform deadline wins in every case. Skip if already out of time. Keep the lock throughout closeout.
+
 Before starting, check task history, live heads, branches, handoff, open requests and receipts. Do not overlap another writer. Claim the private publisher ref `refs/heads/coordination/000003` as follows. This dedicated ref never triggers production. Do not merge it into main.
 
 1. Read `git/ref/heads/coordination/000003` and its `git/commits/SHA` through authenticated GitHub. Generate a fresh UUID4. Pass the latter JSON on stdin to `python3 -B scripts/coordinator_lock.py acquire UUID`. Only the original seed or a valid release is eligible. On a busy, missing or uncertain ref, stop before production. Never seize a lock by age.
