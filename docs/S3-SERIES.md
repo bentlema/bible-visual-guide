@@ -6,6 +6,8 @@ provider limits, eight-person sheets, one charge per unused identity, owner
 likeness review and existing holds. No automatic reissue, redraw or repeated PUT.
 This supersedes pilot-only commands for new released scopes. Never replay a pilot.
 
+Read the [exclusive writer and checkpoint procedure](S3-RESUME.md) before production. It supersedes the fixed sheet time limit.
+
 ## Release and admission
 
 Require green main checks and byte-identical guide production/portraits/active-s3.json

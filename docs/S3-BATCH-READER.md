@@ -5,6 +5,8 @@ workers and existing provider limits. A run can process up to three sheets of ei
 The signed reader grants zero generation calls or uploads. Never reopen the completed
 Sheth–Helek packet, reuse qualification requests, or change AWS settings in a worker.
 
+Apply the [single-writer and recovery procedure](S3-RESUME.md) first. Renew the harmless transport probe and verify the regional endpoint from the actual runner before spending a fresh read.
+
 1. Read current guide and publisher main, confirm guards and applicable release,
    and reconcile outstanding transactions. Require a compatible producer, issuer,
    verifier and builder before generation. If no active release exists, exit quietly.
