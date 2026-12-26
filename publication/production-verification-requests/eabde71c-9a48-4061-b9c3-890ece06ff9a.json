@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "eabde71c-9a48-4061-b9c3-890ece06ff9a",
+    "nonce": "c47c9500108dbd3f2a6ea7f88a5b30196ef1916e6698112c7ecf998c693ccff8",
+    "sha256": "73e53a0a3e2d0b510277f2fa77df7e748726657f4701839647e6cc15a413220a",
+    "size": 3074509,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-evi-ammihud",
+      "asset_id": "jair-son-of-manasseh-key",
+      "creative_version": 1
+    },
+    "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+    "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84"
+  },
+  "version_id": "bIkakf1xY_g4e9rcjvHADv40FlT1ksB8",
+  "issuer_commit": "f4bc2d7c21ac867b3a99ae9df7e6278c7db8c1b9",
+  "issuer_run": 52015899560,
+  "ticket_sha256": "2207e97b915ba61be24ebfb49be25edcca6bcf7ee444e34a657cd223bd174ddd",
+  "s3_request_id": "P4BK631YW1713SP3"
+}
