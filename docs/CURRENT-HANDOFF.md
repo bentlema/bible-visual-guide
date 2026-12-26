@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26 · Evi through Ammihud verified through Jair
+
+Five of ten derived review files for `20261226-numbers-evi-ammihud` now have exact-version evidence. Reba's labeled key passed issuer [52015022542](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52015022542) and verifier [52015245693](https://github.com/bentlema/bible-visual-guide/actions/runs/52015245693). Jair's labeled key passed issuer [52015899560](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52015899560) and verifier [52016128991](https://github.com/bentlema/bible-visual-guide/actions/runs/52016128991). Both guide commits passed full validation. The earlier Evi, Rekem and Hur keys and all eight original receipts were reconciled against their signer and verifier jobs. Mark's approval of the eight likenesses is recorded at e7b38f4.
+
+The private checkpoint restored all ten files against plan df33bc0d. This occurrence made two conditional PUTs, zero generation calls, zero charges and zero original reads. The two slots took about 7½ minutes each including CI. Restore the same private checkpoint, reconcile any later activity and resume at `nobah-key`. Shemuel, Ammihud, the comparison and the preview follow. Complete the packet receipt before starting the next roster.
+
 ## 2026-12-26 · Derived asset CI
 
 Follow [sheet validation](S3-SERIES.md#sheet) for each derived verification commit. Use the existing subject format. Reconcile live jobs and both histories before resuming. Adjust time estimates from actual completed transactions including staging, signing, PUT, independent verification and CI. Keep the previous reserve until measured. This change does not authorize a read, upload or rerun.
