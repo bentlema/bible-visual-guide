@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "6e0c89ba-c153-4645-ad53-8048aa51db67",
+    "nonce": "b415adbacd3fc1b05477fc74a6c509506566186c1beca9210ee46da6069d64d5",
+    "sha256": "cbff24842226f5340fcbdcc5f792f39d8c6f8e3699c13ba40fe6e3e9f0188fae",
+    "size": 3450855,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-evi-ammihud",
+      "person_id": "nobah",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "65d1a653dc45ba33440fb985d1a63a23868356c2",
+    "source_sha256": "a359fa6d033dd6a9705188754c827cecde37e089dbc88786bc72769907df0fff"
+  },
+  "version_id": "8retflo6tX2qbgAgMPoC7DyG5sa6KvVZ",
+  "issuer_commit": "1aa3bdeeeb5ef8904604c5d4951a14bae46818b6",
+  "issuer_run": 52001313364,
+  "ticket_sha256": "be4b7da2a898692814d2d4952327f16073972e397909755e32fb4ae0f82a73f1",
+  "s3_request_id": "TPBN3GTDNEQ4V4D2"
+}
