@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "02acb060-aa94-4c7b-8688-597bc323ff8a",
+    "nonce": "dbd806e40dbbd8fe31ed3089e0e5891d6f6cebd5646998259a71bf7a11d058f9",
+    "sha256": "00888c894eaba8300b5c5e9f229335d887ae98a2e4aae4ed2c6d30a2f31e4170",
+    "size": 3186352,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261222-numbers-nemuel-mother-of-jochebed",
+      "asset_id": "mahlah-daughter-of-zelophehad-key",
+      "creative_version": 1
+    },
+    "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+    "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e"
+  },
+  "version_id": "cYYHiq7X2.WoINJwDnSED8Gh73pUrxim",
+  "issuer_commit": "05ffa7426af3b0c69efbc9a7de13cd64b75d3789",
+  "issuer_run": 51975137402,
+  "ticket_sha256": "6ca29d375e5fa0266050453a0133e60d8172899c49a8402946a467e6356a4927",
+  "s3_request_id": "1QZSP3TXFGR0AEJM"
+}
