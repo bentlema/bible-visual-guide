@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "ff7f4e1f-b1f6-45db-b0cb-de125dc2eaed",
+    "nonce": "41e1b13c13c8a8f0b645e18145fe7b421715c1fa16d03f71553aee03ff562fc4",
+    "sha256": "ac9f59bbc37cd3251ced7ad519d15597dac55b93a20879f029000e0712bcb982",
+    "size": 3371485,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-evi-ammihud",
+      "person_id": "jair-son-of-manasseh",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "65d1a653dc45ba33440fb985d1a63a23868356c2",
+    "source_sha256": "fb13794afc30deab8138859ad4e98d6225b2cdb7d04e842934dbaee322af8e96"
+  },
+  "version_id": "d3lGWjSchgfrr1H4R6vxmDyKg1h0Nqpu",
+  "issuer_commit": "93fb6ce46f6b7f989ab7feb547b131933ae0010b",
+  "issuer_run": 52001058301,
+  "ticket_sha256": "9ba81ddf210eb0c3d344cd21901b73007c932d5d15cdef48e9585d1cb3e56841",
+  "s3_request_id": "WBRPS3YDXYEM9JQH"
+}
