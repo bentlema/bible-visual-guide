@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "scope": "20261226-numbers-evi-ammihud",
+  "source_commit": "06ca1750d2cd690051900e6de8f333f6993bc1a3",
+  "asset_plan_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84",
+  "members": [
+    {
+      "person_id": "evi-king-of-midian",
+      "name": "Evi",
+      "reference": "Numbers 31:8",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/evi-king-of-midian/mature-adult/v001/original.png",
+        "version_id": "xfGa_jHFZb5NuSKchI0Trl7ke0O_7j96",
+        "bytes": 3620104,
+        "sha256": "5d37df6810b6c55747f8a2e478bfe38853e0e8d79a26165901a57cf1c92d16e2",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/evi-king-of-midian.json",
+        "sha256": "bfe1d7acff75ee39747a6565742b19ed34924afb90084621aadae7f9d436930d"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/evi-king-of-midian.json",
+        "sha256": "07bf68ca62891257b0809c269ba0514a6e4b66da56fc7836b48ad927d894373e"
+      }
+    },
+    {
+      "person_id": "rekem-king-of-midian",
+      "name": "Rekem",
+      "reference": "Numbers 31:8",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/rekem-king-of-midian/mature-adult/v001/original.png",
+        "version_id": "yjKEn0ZDFxa5Ua0m8gAjdO6iGET_yGvL",
+        "bytes": 3518719,
+        "sha256": "62d6525550ed436acc296407cf2451d1d902814fb8b7a2111ce75fdc10f22be9",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/rekem-king-of-midian.json",
+        "sha256": "e1a824be89dce76da9700315abd14c8dac228da940f13d09b835ce1c30011785"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/rekem-king-of-midian.json",
+        "sha256": "4f21505200e465222a00a73d17d3e0f2cbf5ec923a847621c5ab72d16dc08454"
+      }
+    },
+    {
+      "person_id": "hur-king-of-midian",
+      "name": "Hur",
+      "reference": "Numbers 31:8",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/hur-king-of-midian/mature-adult/v001/original.png",
+        "version_id": "w1bXAAQjCvRYZvmzbaX8xG3nEk6PSkfX",
+        "bytes": 3425638,
+        "sha256": "7280df0ec7f7ffea2793f6302237e8afc0c9a8fa2fe860b8fe370aa142bc101b",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/hur-king-of-midian.json",
+        "sha256": "e0f43d0b50a982ecb9376bf3e546a6859331cbfb1cf16074fde46fa253508fb8"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/hur-king-of-midian.json",
+        "sha256": "386511b8d11ab5ac0bb2b34d2e7f92678012270d49c74c0b2978513ba55e1de4"
+      }
+    },
+    {
+      "person_id": "reba-king-of-midian",
+      "name": "Reba",
+      "reference": "Numbers 31:8",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/reba-king-of-midian/mature-adult/v001/original.png",
+        "version_id": "38GBugY1EofkaLRVIsf2OGXbTWWlojCj",
+        "bytes": 3527816,
+        "sha256": "ab88e96f13d5f52cbe3efbe2a81facbb6a4e3519980804a217414783bb894cc0",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/reba-king-of-midian.json",
+        "sha256": "e74aead437f68059e03c953ebd869d395c470d33f3d6551a1d5960d1f20360c0"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/reba-king-of-midian.json",
+        "sha256": "f12e881dd85e8f0779b884d0e53177309006ba10938b4d393b8e0a9530a8b7a3"
+      }
+    },
+    {
+      "person_id": "jair-son-of-manasseh",
+      "name": "Jair",
+      "reference": "Numbers 32:41",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/jair-son-of-manasseh/mature-adult/v001/original.png",
+        "version_id": "d3lGWjSchgfrr1H4R6vxmDyKg1h0Nqpu",
+        "bytes": 3371485,
+        "sha256": "ac9f59bbc37cd3251ced7ad519d15597dac55b93a20879f029000e0712bcb982",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/jair-son-of-manasseh.json",
+        "sha256": "b0349bc74f1bc4948a38e453f61e30b38d545e3d5ad51d171dd4ea2438dc7461"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/jair-son-of-manasseh.json",
+        "sha256": "fb13794afc30deab8138859ad4e98d6225b2cdb7d04e842934dbaee322af8e96"
+      }
+    },
+    {
+      "person_id": "nobah",
+      "name": "Nobah",
+      "reference": "Numbers 32:42",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/nobah/mature-adult/v001/original.png",
+        "version_id": "8retflo6tX2qbgAgMPoC7DyG5sa6KvVZ",
+        "bytes": 3450855,
+        "sha256": "cbff24842226f5340fcbdcc5f792f39d8c6f8e3699c13ba40fe6e3e9f0188fae",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/nobah.json",
+        "sha256": "07f610b5e6607111b066d69f9cc72ff9b21b54483c781e6486db93f1d1f24af4"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/nobah.json",
+        "sha256": "a359fa6d033dd6a9705188754c827cecde37e089dbc88786bc72769907df0fff"
+      }
+    },
+    {
+      "person_id": "shemuel-son-of-ammihud",
+      "name": "Shemuel",
+      "reference": "Numbers 34:20",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/shemuel-son-of-ammihud/mature-adult/v001/original.png",
+        "version_id": "Oxy9AuME_D_Vs0bPlmkU1P4NKx_ROmcE",
+        "bytes": 3565245,
+        "sha256": "bd08f09ebb98efa05d7ca31db4e0823f64029d56a5e0731dbf0bfe5ce02f9834",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/shemuel-son-of-ammihud.json",
+        "sha256": "43b8b25132a0c72b3578ae3f23736710f03261deb972cabf3d181f9f7a91afc3"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/shemuel-son-of-ammihud.json",
+        "sha256": "998fbe1d4dca4dd1cbc5b715bffc470c25941747e709e69a609217a6c3c4db3d"
+      }
+    },
+    {
+      "person_id": "ammihud-father-of-shemuel",
+      "name": "Ammihud",
+      "reference": "Numbers 34:20",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/ammihud-father-of-shemuel/mature-adult/v001/original.png",
+        "version_id": "bnCDLVesYsG0XQT7achcXH0FuCg6elXT",
+        "bytes": 3652032,
+        "sha256": "b85d8e26130506c5dbeb8157801dad89183c5e1c2fe0f2c968318422d1ca81fa",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/receipts/ammihud-father-of-shemuel.json",
+        "sha256": "b0a7329522e0e04890a5bc1b2018fc209a892d39b3837bb1170fb7eddc26c3ec"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-evi-ammihud/charges/ammihud-father-of-shemuel.json",
+        "sha256": "a6267aec0221a6877a0234ff17ae2c4ae2089844e824b6424daf529179221d3a"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/evi-king-of-midian-key/v001/original.png",
+      "size": 3216702,
+      "sha256": "574e8530f1ce08b086657993522db2926b09d2347e38b7ca2ab8e9e534567832",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "9v23YvLIDDrOXOcjRv9xfnCCudvTuQ9T",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/evi-king-of-midian-key/v001/original.png",
+        "version_id": "9v23YvLIDDrOXOcjRv9xfnCCudvTuQ9T",
+        "bytes": 3216702,
+        "sha256": "574e8530f1ce08b086657993522db2926b09d2347e38b7ca2ab8e9e534567832",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "6c330ca6-2e5a-4a0d-9f43-799d1806bfa1",
+        "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+        "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84",
+        "issuer_commit": "99b71b66625fea21b4f89e9c5d59b9b072ce7f2d",
+        "issuer_run": 52003902241,
+        "ticket_sha256": "61b6edd35094a248872f9e28032944a132183ff2c2c1d341dd75405ddbe9f560",
+        "verification_run": 52004094907,
+        "verification_commit": "487a89b2721414c791a5150c0939213b221bee80",
+        "verification_request_sha256": "8f38ad3551075ba9a003ac270960be375af21b92978a1b040a4695f2c4673ca2"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/rekem-king-of-midian-key/v001/original.png",
+      "size": 3192176,
+      "sha256": "c040620d6a8d9255f33b4a7213570ef0e6ee83fb1ad94b92bd15de3a06b5d68a",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "1el7pRIXmT_C7Ld_myQ.W8HhRqQkmEN2",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/rekem-king-of-midian-key/v001/original.png",
+        "version_id": "1el7pRIXmT_C7Ld_myQ.W8HhRqQkmEN2",
+        "bytes": 3192176,
+        "sha256": "c040620d6a8d9255f33b4a7213570ef0e6ee83fb1ad94b92bd15de3a06b5d68a",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "f9c81ffa-454e-4ecd-8656-9d979863020a",
+        "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+        "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84",
+        "issuer_commit": "3cc4477a09d5f14c51e9799b8d47a02a5afba3ab",
+        "issuer_run": 52006598018,
+        "ticket_sha256": "9dcb3254098cad1b9c9fa82ab086dc7a37b8000854b04bea564cbb0f96851f94",
+        "verification_run": 52006831352,
+        "verification_commit": "878786c9b529a6df59c7625378a0285971f7b406",
+        "verification_request_sha256": "8a89215971b2baf94c5e5b698fd569e2de311e82678b6a7a7150bb02c3df7706"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/hur-king-of-midian-key/v001/original.png",
+      "size": 3136190,
+      "sha256": "4f7d11ef0d9236aefcca15e298d2212ce4f9c7efeb612321188b15c6516aaed4",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "H2sMbo2LIFI4.2kycNsZcOpD3yzKDKp2",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/hur-king-of-midian-key/v001/original.png",
+        "version_id": "H2sMbo2LIFI4.2kycNsZcOpD3yzKDKp2",
+        "bytes": 3136190,
+        "sha256": "4f7d11ef0d9236aefcca15e298d2212ce4f9c7efeb612321188b15c6516aaed4",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "1b131012-7fc5-4f28-93a6-57470276bb89",
+        "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+        "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84",
+        "issuer_commit": "5f7dd5a1a6591dd6ea12fec6a1a1d4e6a2c3a204",
+        "issuer_run": 52007532195,
+        "ticket_sha256": "66daa8ab277311dba1346def05da7863024d405836e9ab385ec8ef2099e0357a",
+        "verification_run": 52007709972,
+        "verification_commit": "f938ad025c4bdb9a614133f27014d6abeb9666b2",
+        "verification_request_sha256": "ba5972f53d919565954e91d3d2db3399e6d4407b9684392dbc70976a49a687d2"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/reba-king-of-midian-key/v001/original.png",
+      "size": 3162424,
+      "sha256": "3ca0038f140a7959bdb778654860fd290c8768d3cfe39c03883cdfd4bb4bfe5a",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "3tXKgJHnZuA5BZk8qC9rfMcWJowvB0l2",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/reba-king-of-midian-key/v001/original.png",
+        "version_id": "3tXKgJHnZuA5BZk8qC9rfMcWJowvB0l2",
+        "bytes": 3162424,
+        "sha256": "3ca0038f140a7959bdb778654860fd290c8768d3cfe39c03883cdfd4bb4bfe5a",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "cdfefc86-9365-4593-badc-0bef00826310",
+        "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+        "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84",
+        "issuer_commit": "ba30d0f1846e42fdb40092736e49a14dc0659e52",
+        "issuer_run": 52015022542,
+        "ticket_sha256": "4e855449dcf30182b0088195ddc241bb017682221bcee7a5743bf8bdf3b4b227",
+        "verification_run": 52015245693,
+        "verification_commit": "eaf8e172524c553f5537c8fa684b48d741bd4918",
+        "verification_request_sha256": "504a1de0509071c6a48326329f7ed5c224294a7c4d3eb7e59c9c66390d6f4782"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/jair-son-of-manasseh-key/v001/original.png",
+      "size": 3074509,
+      "sha256": "73e53a0a3e2d0b510277f2fa77df7e748726657f4701839647e6cc15a413220a",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "bIkakf1xY_g4e9rcjvHADv40FlT1ksB8",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/jair-son-of-manasseh-key/v001/original.png",
+        "version_id": "bIkakf1xY_g4e9rcjvHADv40FlT1ksB8",
+        "bytes": 3074509,
+        "sha256": "73e53a0a3e2d0b510277f2fa77df7e748726657f4701839647e6cc15a413220a",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "eabde71c-9a48-4061-b9c3-890ece06ff9a",
+        "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+        "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84",
+        "issuer_commit": "f4bc2d7c21ac867b3a99ae9df7e6278c7db8c1b9",
+        "issuer_run": 52015899560,
+        "ticket_sha256": "2207e97b915ba61be24ebfb49be25edcca6bcf7ee444e34a657cd223bd174ddd",
+        "verification_run": 52016128991,
+        "verification_commit": "b38c6ed3364c3aeda51dc4b6526df61da7861daf",
+        "verification_request_sha256": "54522fe7ed96902869b9831e0c8fbcc5dac4ff133c55d95d5963657bb6bc5464"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/nobah-key/v001/original.png",
+      "size": 3099409,
+      "sha256": "6732519890b2b1dc162745a8002fdbf609f6f20bd53b5b982529d500507c39b6",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "WSE9Nc6N8H6tLZ2HhwQsiYeCkDOQLBA7",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/nobah-key/v001/original.png",
+        "version_id": "WSE9Nc6N8H6tLZ2HhwQsiYeCkDOQLBA7",
+        "bytes": 3099409,
+        "sha256": "6732519890b2b1dc162745a8002fdbf609f6f20bd53b5b982529d500507c39b6",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "82440140-22a8-4e2a-a130-61b500bcc818",
+        "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+        "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84",
+        "issuer_commit": "37c4775146e90615a722748b3e6e164d3b3afb02",
+        "issuer_run": 52021659094,
+        "ticket_sha256": "d3f68bf8f317c67a1b84e0cd3c25ff08a9b8761d11b3b91c71f2d6d446642efb",
+        "verification_run": 52021872678,
+        "verification_commit": "67b702eac42985df59aafc91074994f05b093f05",
+        "verification_request_sha256": "360f42e0f29cb370f8afbd1f7c9ebd2d51fc07f5f51552ecc79a6896b8e66b31"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/shemuel-son-of-ammihud-key/v001/original.png",
+      "size": 3210230,
+      "sha256": "aa727554ff01aa5ddd3df69f2a680aec812555333d4cce336c5bc2d7413a97e6",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "o7jfPv3slBYHJ0Za.Vd8AMMQPmaNotsX",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/shemuel-son-of-ammihud-key/v001/original.png",
+        "version_id": "o7jfPv3slBYHJ0Za.Vd8AMMQPmaNotsX",
+        "bytes": 3210230,
+        "sha256": "aa727554ff01aa5ddd3df69f2a680aec812555333d4cce336c5bc2d7413a97e6",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "0464b99d-ad2e-4e41-8ade-0db685e3be7d",
+        "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+        "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84",
+        "issuer_commit": "1b910ba2f5ad8e5ebbdfa0e442926e02d84b85ae",
+        "issuer_run": 52022004533,
+        "ticket_sha256": "76bc5eae2dfd3f1ca11eaef419e0b319d5498b93dc6075630975a84d8a98865c",
+        "verification_run": 52022180543,
+        "verification_commit": "c08b2821dfb6676f70e10c6bbe3ac7e15f79cb2b",
+        "verification_request_sha256": "0806e46755d2eda482f1a08edf8dffa7ada49910556a3c713b8676ee9abc6479"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/ammihud-father-of-shemuel-key/v001/original.png",
+      "size": 3307105,
+      "sha256": "499708574ede50e9f32c31d1213bc286e7baf5d59907ba5ab1bb9701524aafa4",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "CFHLC0xk05gBEpIToVxZsRvz_0tzc5vx",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/ammihud-father-of-shemuel-key/v001/original.png",
+        "version_id": "CFHLC0xk05gBEpIToVxZsRvz_0tzc5vx",
+        "bytes": 3307105,
+        "sha256": "499708574ede50e9f32c31d1213bc286e7baf5d59907ba5ab1bb9701524aafa4",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "12ccd7d6-e8eb-444a-93ea-b83c550ea959",
+        "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+        "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84",
+        "issuer_commit": "c579e2328b7039c0aa5fd358e1191975cbbe4188",
+        "issuer_run": 52022338321,
+        "ticket_sha256": "e0f3df2548c89d63cfd33038ccf874f9bb8410341ada1d5502807284e967e649",
+        "verification_run": 52022562844,
+        "verification_commit": "8382e3fa33476407b61029ee7666cec983dd7680",
+        "verification_request_sha256": "dc359e48486a0a95d79b2088d40d9554c9adad3f2fe89779dc7b745821ea97bf"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/comparison/v001/original.jpg",
+      "size": 8031956,
+      "sha256": "cd19628393e748760c6608e1b5b40a24d036226ec6ec286942fbbe3de31fab2e",
+      "content_type": "image/jpeg",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "ATahsbbfiL0TeGD7mUIamPW1IPwcdSwe",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/comparison/v001/original.jpg",
+        "version_id": "ATahsbbfiL0TeGD7mUIamPW1IPwcdSwe",
+        "bytes": 8031956,
+        "sha256": "cd19628393e748760c6608e1b5b40a24d036226ec6ec286942fbbe3de31fab2e",
+        "content_type": "image/jpeg",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "3762ed8d-59d7-4aed-847b-e23f906e1fa5",
+        "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+        "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84",
+        "issuer_commit": "545ba4f86f7845d850d7d8ed4dfc0e4cec2ef303",
+        "issuer_run": 52022690048,
+        "ticket_sha256": "0cfd77601aa0866f14231924e26f5193ca4cc8334ae00b91f75b1cfc91acc0ac",
+        "verification_run": 52022863896,
+        "verification_commit": "cec374d4da19a59bfc8e1c9690eea917106b1936",
+        "verification_request_sha256": "16d95f62f66e108dd362df477e077593d8473f0573ec6b54f4ca2df6185578c6"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/preview/v001/original.png",
+      "size": 1663798,
+      "sha256": "c16b30b379136ec28a3b1ef1c62956226e8d97040c0ad0811f28f388151da208",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "whw_KoJeptmz3fOD55TqKptXpTihYRfb",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-evi-ammihud/preview/v001/original.png",
+        "version_id": "whw_KoJeptmz3fOD55TqKptXpTihYRfb",
+        "bytes": 1663798,
+        "sha256": "c16b30b379136ec28a3b1ef1c62956226e8d97040c0ad0811f28f388151da208",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "53571ae0-8f0a-49b9-b46b-4ea0cfeab41e",
+        "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+        "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84",
+        "issuer_commit": "c5df2c4f334f4669e260e7056aeeef33e3cad1a2",
+        "issuer_run": 52023011113,
+        "ticket_sha256": "caa4ed3386b22b33069699ac66d3ac44ae1359db48d75c5e79ca4351f7c5761a",
+        "verification_run": 52023210668,
+        "verification_commit": "505d4af42f8999dd202028a3e305cd0be3b99cf4",
+        "verification_request_sha256": "22eca85ffd78123162444950188146c5e7c4e33549a29dc702388b9d0590dd8a"
+      }
+    }
+  ],
+  "owner_review": "pending"
+}
