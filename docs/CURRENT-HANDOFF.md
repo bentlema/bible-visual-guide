@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-26T17:46:16.831Z · One replacement reserved per Midianite king in pair one
+
+Mark authorized [one replacement each for Evi and Rekem](../docs/portrait-authorizations/20261226-numbers-evi-ammihud-replacement-dispatch.json) after the failed calls. Both reservations are spent for scheduling purposes. This foreground run owns dispatch. Do not dispatch either identity again. The original charge pins remain unchanged for publication. Use those exact prompts and capture sanitized errors separately. Reconcile successful outputs and complete saves in roster order before advancing. All other holds and limits remain.
+
 ## 2026-12-26T17:37:33.090Z · Evi and Rekem charged, no recovered originals
 
 The manual 000003 run started at 17:31:40 UTC. The corrected calculation left sufficient time for the first pair. The private probe artifact and byte transfer passed, the regional HEAD returned 403 with AWS request ID and us-west-2 on attempt one, and the previous eight signer and verifier records matched. Both main checks passed on the [paired charge](https://github.com/bentlema/bible-visual-guide/commit/4f93582437237155ceaebb89453be850ab92bc2d). Two native calls were attempted. Both promises rejected before any image URL was captured. The wrapper retained only rejection status. Provider execution and usage are unknown. No originals appeared in scratch or the recent Library check. No upload requests, PUTs, verification requests, receipts or batch reads were made. Publisher main remained 4853ad7c662b535b5ff8a3724e3ef1f65f8ab989.

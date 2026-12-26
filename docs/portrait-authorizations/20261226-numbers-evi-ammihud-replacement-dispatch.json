@@ -1,0 +1,24 @@
+{
+  "owner": "Mark Bentley",
+  "decision": "Yes, I approve one replacement attempt each for Evi and Rekem.",
+  "reserved_at": "2026-12-26T17:46:16.831Z",
+  "source_commit": "4f93582437237155ceaebb89453be850ab92bc2d",
+  "scope": "20261226-numbers-evi-ammihud",
+  "rule": "Single-use native dispatch only. Count both attempts against usage. Preserve original charge pins, publication slots and all duplicate protections. No automatic retry.",
+  "dispatches": [
+    {
+      "person_id": "evi-king-of-midian",
+      "source_sha256": "07bf68ca62891257b0809c269ba0514a6e4b66da56fc7836b48ad927d894373e",
+      "prompt_sha256": "d9f4dde4cbe7e4904f1330b8215538227c9bddc95d4720c5fff37f3d24cb7e90",
+      "additional_attempts": 1,
+      "dispatch_id": "20261226-numbers-evi-ammihud-evi-king-of-midian-v1-replacement-1"
+    },
+    {
+      "person_id": "rekem-king-of-midian",
+      "source_sha256": "4f21505200e465222a00a73d17d3e0f2cbf5ec923a847621c5ab72d16dc08454",
+      "prompt_sha256": "62a0fe701b74cd59de752b47002409a1dc0ba243fc00520767d6819459754b3e",
+      "additional_attempts": 1,
+      "dispatch_id": "20261226-numbers-evi-ammihud-rekem-king-of-midian-v1-replacement-1"
+    }
+  ]
+}
