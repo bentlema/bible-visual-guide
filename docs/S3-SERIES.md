@@ -45,6 +45,10 @@ EVIDENCE. Verify both on main before proceeding. Check elapsed budget after each
 
 ## Sheet
 
+Use the subject `Verify <packet> review asset <asset-id>` for each derived verification request on main. The subject selects a filtered checkout with full ancestry. The validator requires a single new regular request, a matching event and pinned plan, the active approved packet and no final receipt. A mismatched hint fails CI. The media guard, private issuance, one conditional PUT, independent version readback and final receipt checks remain mandatory. Wait for green main checks before advancing. If validation fails, reconcile without replay.
+
+Plans, final receipts, docs, code, PRs and manual validation retain the historical restoration suite. Run the full Validate Visual Bible workflow manually for a historical audit. Preserve Git ancestry and all earlier evidence links.
+
 After eight verified originals use docs/S3-BATCH-READER.md. Validate the private
 artifact with scripts/consume_series_read.py REQUEST ZIP RUN_ID ZIP_SHA256
 BUNDLE_SHA256 PRIVATE_MEMBERS from publisher main. Use an absent private output

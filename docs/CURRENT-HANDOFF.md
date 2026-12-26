@@ -6,6 +6,10 @@ Five of ten derived review files for `20261226-numbers-evi-ammihud` now have exa
 
 The private checkpoint restored all ten files against plan df33bc0d. This occurrence made two conditional PUTs, zero generation calls, zero charges and zero original reads. The two slots took about 7½ minutes each including CI. Restore the same private checkpoint, reconcile any later activity and resume at `nobah-key`. Shemuel, Ammihud, the comparison and the preview follow. Complete the packet receipt before starting the next roster.
 
+## 2026-12-26 · Derived asset CI
+
+Follow [sheet validation](S3-SERIES.md#sheet) for each derived verification commit. Use the existing subject format. Reconcile live jobs and both histories before resuming. Adjust time estimates from actual completed transactions including staging, signing, PUT, independent verification and CI. Keep the previous reserve until measured. This change does not authorize a read, upload or rerun.
+
 ## 2026-12-26 · Evi through Ammihud verified through Hur
 
 Owner approval recorded in e7b38f49. Three of ten derived assets independently verified in order. Preserve Evi and resume after Rekem (issuer 52006598018, verifier 52006831352) and Hur (issuer 52007532195, verifier 52007709972). This occurrence made two conditional PUTs, zero charges, zero renders and zero original reads. The overlap skipped safely. Restore the earlier private checkpoint, authenticate all three issuer and verifier jobs and reconcile any later activity. Next unused slot at this writing is reba-king-of-midian-key. Complete the receipt before continuing with the next eligible eight. No new likeness decision needed for this group.
