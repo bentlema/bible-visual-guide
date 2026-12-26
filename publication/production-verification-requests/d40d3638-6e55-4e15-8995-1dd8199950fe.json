@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "d40d3638-6e55-4e15-8995-1dd8199950fe",
+    "nonce": "d50f9682f8002657f65c13667bf336a40698bf962dc66801e27a44e19f9a2677",
+    "sha256": "7280df0ec7f7ffea2793f6302237e8afc0c9a8fa2fe860b8fe370aa142bc101b",
+    "size": 3425638,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-evi-ammihud",
+      "person_id": "hur-king-of-midian",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "b88e25f814372a45e7a5bba8178fd4e4b88bfebf",
+    "source_sha256": "386511b8d11ab5ac0bb2b34d2e7f92678012270d49c74c0b2978513ba55e1de4"
+  },
+  "version_id": "w1bXAAQjCvRYZvmzbaX8xG3nEk6PSkfX",
+  "issuer_commit": "34563af2214f8edfdf062568f492aa59eb3c78aa",
+  "issuer_run": 51986654699,
+  "ticket_sha256": "878e66b3f25b40535f8f9d709ea5574376d6d170d5a9bc6bc9315cce90293c87",
+  "s3_request_id": "DF5TK8RMZCC05079"
+}
