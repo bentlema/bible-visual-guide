@@ -1,0 +1,53 @@
+{
+  "schema": 1,
+  "scope": "20261226-numbers-evi-ammihud",
+  "decision": "approved",
+  "new_portraits": [
+    "evi-king-of-midian",
+    "rekem-king-of-midian",
+    "hur-king-of-midian",
+    "reba-king-of-midian",
+    "jair-son-of-manasseh",
+    "nobah",
+    "shemuel-son-of-ammihud",
+    "ammihud-father-of-shemuel"
+  ],
+  "per_run_ceiling": 24,
+  "max_new_calls": 8,
+  "per_person": 1,
+  "pins": {
+    "docs/portrait-authorizations/20261226-numbers-evi-ammihud.json": "9b449627bd14eb9fa0ce2b5f1b008a8e9731bbb329de3125fe5e1cb77bcd77cb",
+    "docs/portrait-authorizations/20261226-numbers-evi-ammihud-inputs.json": "71a902ff36aeea66b91ecf5701762c6422b5c83f67bb454955728a43d39eaf21",
+    "art-direction/character-registry/numbers-v1.json": "cf60977cc1d295fc8f7fba7dd1303090b4ea22f6042cb7460c5c963a12f33098",
+    "scripts/series_policy.py": "5f51b193449ccb4463f940ff5acf6c4549516c7358796a199388ca9c2fd4fe02",
+    "scripts/series_producer.py": "3672a6c992acecc85b5a4dad4d662bc461a0111db449ddd96607149f4f649f2c",
+    "scripts/series_sheet.py": "d62e4965f518b4539db26ff3fc7652d5b4a064e619f96835a1f797f89a7a88aa",
+    "scripts/series_protocol.py": "af5e22b63a2e23db7fd1162f1f17c116ff30514cb2dc0738bdb54e822ddf7c5f",
+    "scripts/verify_series_asset.py": "b2ca4d1932ab61cdcd16cab69b96e56955212405c7e06cc0b08f52a4ec03a78f",
+    "scripts/numbers_packet.py": "632bcf712525684c7a615cc1a1acda73dee1680dd9ab3de9d7f1650a1a07dd2d",
+    "scripts/new_book_portraits.py": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+    "scripts/s3_pair.py": "9c3cb2d068996803a2df0aeee279967e095b297eb247bd0fd2e81bfe62a226d5",
+    "scripts/packet_history.py": "af09775a9d189d2e587d5868b0bc8fb32b55f580bdf513fb1cafbfd4c8d5295f",
+    "scripts/s3_numbers_packet.py": "df7b9bb19756ab535517158c94d287e4077b042065f9372550533d41bea17529",
+    "scripts/production_asset_protocol.py": "33aeaca78efc25ef94c42b0a78f887c03219e76594365bba022571165b5370d5",
+    "scripts/verify_production_asset.py": "f1047acf8731adf354695558a3253915dadf9f9844644e7e594cd907f65b918d",
+    "scripts/verify_s3_sheet.py": "181b32a04c260233b66a4a231bb25974f1d4bb9e5e393c4aaceabe08d19ac30b",
+    "scripts/new_book_portrait_keys.py": "4462dc426431da696cdd824253233409f883a87cf0b1aeedb8c57926d1f5f71f",
+    "scripts/portrait_key.py": "cf99ff3820b05efb5d25dc816fb922107d814a7014c0c455f0268c31a2375ae6",
+    "scripts/series_release.py": "dab4b59db5582cb16b4772a16505e6033f9ecd51adeb39b3df4b940958d452fe",
+    "production/portraits/20261226-numbers-evi-ammihud/review.json": "92ea721521a5f944baa2f04d9bf3df054726c758ab1c845bfee48bd518b04a30",
+    "production/portraits/20261226-numbers-evi-ammihud/storage-plan.json": "64bc2d8cfd7e772fcf6e0e15ee0b7d6b4a64ff74ffb78bea69933dac850c6da4"
+  },
+  "derived": [
+    "evi-king-of-midian-key",
+    "rekem-king-of-midian-key",
+    "hur-king-of-midian-key",
+    "reba-king-of-midian-key",
+    "jair-son-of-manasseh-key",
+    "nobah-key",
+    "shemuel-son-of-ammihud-key",
+    "ammihud-father-of-shemuel-key",
+    "comparison",
+    "preview"
+  ]
+}

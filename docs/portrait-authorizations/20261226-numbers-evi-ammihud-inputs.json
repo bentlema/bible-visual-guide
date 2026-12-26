@@ -1,0 +1,80 @@
+{
+  "scope": "20261226-numbers-evi-ammihud",
+  "source_commit": "bb7297c66a47af661b4dc7ef3bf3ed8155fc5ca7",
+  "groups": [
+    [
+      {
+        "person_id": "evi-king-of-midian",
+        "name": "Evi",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/evi-king-of-midian/profile",
+        "reference": "Numbers 31:8",
+        "prompt": "Evi. Identity at Numbers 31:8. One of the five Midianite kings killed in the campaign. Appearance, pose, age and costume are editorial choices. Mature adult with broad forehead with wide-set brows, closely cropped curls, brown eyes and a warm brown complexion. Broad nose with a rounded tip, deeply set eyes, long silver beard parted into two natural waves. Left-facing three-quarter pose, indigo wool. Plain handwoven linen and wool. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "rekem-king-of-midian",
+        "name": "Rekem",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/rekem-king-of-midian/profile",
+        "reference": "Numbers 31:8",
+        "prompt": "Rekem. Identity at Numbers 31:8. One of the five Midianite kings killed in the campaign. Appearance, pose, age and costume are editorial choices. Mature adult with broad forehead with gently angled brows, thick curls, brown eyes and a warm brown complexion. Narrow tapered chin, slightly hooded eyes, thin curved nose and close black beard. Nearly frontal, copper-red mantle. Plain handwoven linen and wool. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "hur-king-of-midian",
+        "name": "Hur",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/hur-king-of-midian/profile",
+        "reference": "Numbers 31:8",
+        "prompt": "Hur. Identity at Numbers 31:8. One of the five Midianite kings killed in the campaign. Appearance, pose, age and costume are editorial choices. Mature adult with square jaw with wide-set brows, thick curls, brown eyes and a warm brown complexion. Wide, flat cheekbones, short straight nose, dense squared graying beard. Three-quarter view right, dark teal mantle. Distinct from the Hur of Exodus. Plain handwoven linen and wool. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "reba-king-of-midian",
+        "name": "Reba",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/reba-king-of-midian/profile",
+        "reference": "Numbers 31:8",
+        "prompt": "Reba. Identity at Numbers 31:8. One of the five Midianite kings killed in the campaign. Appearance, pose, age and costume are editorial choices. Mature adult with square jaw with gently angled brows, short waves, brown eyes and a warm brown complexion. Heavy lower lip, prominent hooked nose, receding temples, short russet-streaked beard. Turn left in ochre cloth. Plain handwoven linen and wool. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "jair-son-of-manasseh",
+        "name": "Jair",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/jair-son-of-manasseh/profile",
+        "reference": "Numbers 32:41",
+        "prompt": "Jair. Identity at Numbers 32:41. Called son of Manasseh; takes the small towns and calls them Havothjair. Appearance, pose, age and costume are editorial choices. Mature adult with angular cheekbones with gently angled brows, short waves, brown eyes and a warm brown complexion. High narrow bridge, deep smile creases, lean jaw and short dark beard. Turn right in madder wool. Plain handwoven linen and wool. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "nobah",
+        "name": "Nobah",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/nobah/profile",
+        "reference": "Numbers 32:42",
+        "prompt": "Nobah. Identity at Numbers 32:42. Takes Kenath and its villages and gives them his own name. Appearance, pose, age and costume are editorial choices. Mature adult with square jaw with arched brows, thick curls, brown eyes and a warm brown complexion. Strong cleft chin, broad low nose, dark eyes set close, trimmed triangular beard. Face left in olive cloth. Plain handwoven linen and wool. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "shemuel-son-of-ammihud",
+        "name": "Shemuel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/shemuel-son-of-ammihud/profile",
+        "reference": "Numbers 34:20",
+        "prompt": "Shemuel. Identity at Numbers 34:20. Son of Ammihud; appointed to divide the inheritance for Simeon. Appearance, pose, age and costume are editorial choices. Mature adult with long oval face with wide-set brows, thick curls, brown eyes and a warm brown complexion. Long straight nose, slim cheeks and an even dark beard, small crease over the right brow. Three-quarter view left, blue wool. Plain handwoven linen and wool. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      },
+      {
+        "person_id": "ammihud-father-of-shemuel",
+        "name": "Ammihud",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/ammihud-father-of-shemuel/profile",
+        "reference": "Numbers 34:20",
+        "prompt": "Ammihud. Identity at Numbers 34:20. Named as father of Shemuel, the representative of Simeon. Appearance, pose, age and costume are editorial choices. Mature adult with rounded chin with arched brows, loose waves, brown eyes and a warm brown complexion. Older adult, full cheeks, long straight nose, deep smile lines and silver beard. Turn right in an umber mantle. Preserve a subtle family resemblance to Shemuel without copying his face. Plain handwoven linen and wool. Paint one unlettered vertical head-and-shoulders reference likeness in transparent watercolor with fine engraved pen strokes on warm paper. Rich natural pigments, luminous daylight, clear separation of lit and shaded planes, plausible anatomy, visible shoulders, quiet background wash. No other people, writing, border, halo, modern accessories or narrative action."
+      }
+    ]
+  ]
+}

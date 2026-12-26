@@ -1,0 +1,35 @@
+{
+  "id": "20261226-numbers-evi-ammihud",
+  "source_commit": "bb7297c66a47af661b4dc7ef3bf3ed8155fc5ca7",
+  "owner_direction": "Mark authorized continuing eligible portrait production with one Coordinator and 24 calls per run. Preserve the unresolved Zur identity hold.",
+  "owner": "Mark Bentley",
+  "date": "2026-12-26",
+  "max_calls": 8,
+  "per_person": 1,
+  "batch": [
+    {
+      "book": "numbers",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "ids": [
+        "evi-king-of-midian",
+        "rekem-king-of-midian",
+        "hur-king-of-midian",
+        "reba-king-of-midian",
+        "jair-son-of-manasseh",
+        "nobah",
+        "shemuel-son-of-ammihud",
+        "ammihud-father-of-shemuel"
+      ]
+    }
+  ],
+  "stages": {
+    "evi-king-of-midian": "mature-adult",
+    "rekem-king-of-midian": "mature-adult",
+    "hur-king-of-midian": "mature-adult",
+    "reba-king-of-midian": "mature-adult",
+    "jair-son-of-manasseh": "mature-adult",
+    "nobah": "mature-adult",
+    "shemuel-son-of-ammihud": "mature-adult",
+    "ammihud-father-of-shemuel": "mature-adult"
+  }
+}

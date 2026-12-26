@@ -1,0 +1,44 @@
+{
+  "scope": "20261226-numbers-evi-ammihud",
+  "decision": "approved",
+  "reviewer": "Visual Bible foreground Coordinator review, December 26",
+  "authorization_blob": "18a3460944d9f4cda06837fb9d1fcd76189905b9",
+  "inputs_blob": "736aa603f3ea41bd0c39052a98149f40a6f2a885",
+  "schema": 1,
+  "adapter_sha256": "3672a6c992acecc85b5a4dad4d662bc461a0111db449ddd96607149f4f649f2c",
+  "protocol_sha256": "af5e22b63a2e23db7fd1162f1f17c116ff30514cb2dc0738bdb54e822ddf7c5f",
+  "creatives": {
+    "evi-king-of-midian": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "rekem-king-of-midian": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "hur-king-of-midian": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "reba-king-of-midian": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "jair-son-of-manasseh": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "nobah": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "shemuel-son-of-ammihud": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "ammihud-father-of-shemuel": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    }
+  }
+}

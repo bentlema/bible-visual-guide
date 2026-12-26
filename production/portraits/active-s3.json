@@ -4,46 +4,46 @@
   "decision": "approved",
   "packets": [
     {
-      "scope": "20261222-numbers-nemuel-mother-of-jochebed",
-      "release_sha256": "c4d2fe72be729da06b38f3ab541a1c78a5eda26b70274caff975a6e38f2ea0b0",
+      "scope": "20261226-numbers-evi-ammihud",
+      "release_sha256": "215ce5c58600c6e58cbfe4bedf3944ddcd8249f63d59e0643453c27d950e3f6f",
       "members": [
         [
-          "nemuel-son-of-eliab",
+          "evi-king-of-midian",
           "mature-adult",
           1
         ],
         [
-          "mahlah-daughter-of-zelophehad",
+          "rekem-king-of-midian",
           "mature-adult",
           1
         ],
         [
-          "noah-daughter-of-zelophehad",
+          "hur-king-of-midian",
           "mature-adult",
           1
         ],
         [
-          "hoglah-daughter-of-zelophehad",
+          "reba-king-of-midian",
           "mature-adult",
           1
         ],
         [
-          "milcah-daughter-of-zelophehad",
+          "jair-son-of-manasseh",
           "mature-adult",
           1
         ],
         [
-          "tirzah-daughter-of-zelophehad",
+          "nobah",
           "mature-adult",
           1
         ],
         [
-          "eran",
+          "shemuel-son-of-ammihud",
           "mature-adult",
           1
         ],
         [
-          "mother-of-jochebed",
+          "ammihud-father-of-shemuel",
           "mature-adult",
           1
         ]
