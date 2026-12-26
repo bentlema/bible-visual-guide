@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "scope": "20261222-numbers-nemuel-mother-of-jochebed",
+  "source_commit": "83d54535561c9bd7d955df7ca4f2a56cea59063e",
+  "asset_plan_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e",
+  "members": [
+    {
+      "person_id": "nemuel-son-of-eliab",
+      "name": "Nemuel",
+      "reference": "Numbers 26:9",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/nemuel-son-of-eliab/mature-adult/v001/original.png",
+        "version_id": "g76TaC9oRekLRLoVY_yj5qtEI0sYJXDs",
+        "bytes": 3441727,
+        "sha256": "459fffcdfc2f6e5808038bb24aace6d59f0ee1f27d16614bd9b9e65c767393ab",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/nemuel-son-of-eliab.json",
+        "sha256": "8dd653908c07150d724535cda5e37737885a421839a8e9ae170386f8a967a279"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/charges/nemuel-son-of-eliab.json",
+        "sha256": "abbdd408aa876999a3a8b3bbb6ed94298dfbe6dbf01932bd92861337802dc2b9"
+      }
+    },
+    {
+      "person_id": "mahlah-daughter-of-zelophehad",
+      "name": "Mahlah",
+      "reference": "Numbers 26:33",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/mahlah-daughter-of-zelophehad/mature-adult/v001/original.png",
+        "version_id": "bLOkDnjEePlyFV8uvfGRBvVRWzde0dip",
+        "bytes": 3513397,
+        "sha256": "c7f114024ec769536fb0a721f5f41990b1d22b0f2ee27c38a412c07085430609",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/mahlah-daughter-of-zelophehad.json",
+        "sha256": "a7c0866bd1978830f4e1f28613c6715623b44e7a629ad3f97b5d3deb484b207d"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/charges/mahlah-daughter-of-zelophehad.json",
+        "sha256": "6b07d454d9d122d2fa45df30709296fbf5a05758a454fdf6657b660c9dbcc085"
+      }
+    },
+    {
+      "person_id": "noah-daughter-of-zelophehad",
+      "name": "Noah",
+      "reference": "Numbers 26:33",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/noah-daughter-of-zelophehad/mature-adult/v001/original.png",
+        "version_id": "7AO6rPRYe9ePgaFtr0WYGR8u_PAjSCJZ",
+        "bytes": 3366313,
+        "sha256": "003d7b1e53776c99db9001d90fb4ae7f1688ffcb7325d08d6fe6195c1bec40be",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/noah-daughter-of-zelophehad.json",
+        "sha256": "cd4b839d285334243e34f6985a548143b3d4bca80c30133dd046c8ca0c64d56c"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/charges/noah-daughter-of-zelophehad.json",
+        "sha256": "4d034d2ea74a93d68f0664245dd7e61dca7e88e8eb032ee40caa944af7dd5fe4"
+      }
+    },
+    {
+      "person_id": "hoglah-daughter-of-zelophehad",
+      "name": "Hoglah",
+      "reference": "Numbers 26:33",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/hoglah-daughter-of-zelophehad/mature-adult/v001/original.png",
+        "version_id": "RUVa6bDDqn2dniTXZmqrtWIH2sFIzI1Z",
+        "bytes": 3483070,
+        "sha256": "7b757011992bd1f50cecf8bee9b115054dd8a1d311ee98d48365c9daec0e08ae",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/hoglah-daughter-of-zelophehad.json",
+        "sha256": "582c78b2b4f83f50b5bef1c15a16797de309491fedebad182041364c9319fdbe"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/charges/hoglah-daughter-of-zelophehad.json",
+        "sha256": "7bf27e4692dac3b25154db51e7f0af2f8f103df1f97eb40554717d35abed5ad9"
+      }
+    },
+    {
+      "person_id": "milcah-daughter-of-zelophehad",
+      "name": "Milcah",
+      "reference": "Numbers 26:33",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/milcah-daughter-of-zelophehad/mature-adult/v001/original.png",
+        "version_id": "HmGSyAR9_F_s2AjRoA7ik_ibNavfhOjA",
+        "bytes": 3428758,
+        "sha256": "9a6da8375617a99ca5184faffd2c23bbc5937bd124f9e419b48d8eec20cc9d1f",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/milcah-daughter-of-zelophehad.json",
+        "sha256": "2b535b402cfea3ce65bb99c0d9853c4b96d8be541ae8cf6cf4239bed12c0c710"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/charges/milcah-daughter-of-zelophehad.json",
+        "sha256": "f237abcc921a648ea9f32b81756f727e7b53fc7f7c35a1a9823000c7342b7a43"
+      }
+    },
+    {
+      "person_id": "tirzah-daughter-of-zelophehad",
+      "name": "Tirzah",
+      "reference": "Numbers 26:33",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/tirzah-daughter-of-zelophehad/mature-adult/v001/original.png",
+        "version_id": "qYy4wyz_sV6nvsnMy5pNswy5ZeweJKXu",
+        "bytes": 3462352,
+        "sha256": "0d7cf1368cd83d039133f666ae792180c75ac58103986f0e43e8c2a558d0b544",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/tirzah-daughter-of-zelophehad.json",
+        "sha256": "94431f962d1be105c93ac209bfa0c39d40cab284bcc4b29051e3739713461c1e"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/charges/tirzah-daughter-of-zelophehad.json",
+        "sha256": "871b644d9e4ae4aa7cab4e0017ca1df9aae40bce63f57f72391aa52878d72f59"
+      }
+    },
+    {
+      "person_id": "eran",
+      "name": "Eran",
+      "reference": "Numbers 26:36",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/eran/mature-adult/v001/original.png",
+        "version_id": ".Gw.qpuXSnQ2Ry9qNJ_BFFbIuMpJaZAh",
+        "bytes": 3649978,
+        "sha256": "1a2d71b24b50bde65e233a894592e0e600c669647ae31fda05612a1d60104484",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/eran.json",
+        "sha256": "eae9efeccd58f845da088c0fd7fd51ba2cfa7822708ef1e0f7cb99c54e8bb37d"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/charges/eran.json",
+        "sha256": "4ed7f25f9ef89ab3761dd21ef6ce2c6b96b615afb55f83c0deb78738128fc559"
+      }
+    },
+    {
+      "person_id": "mother-of-jochebed",
+      "name": "Mother of Jochebed",
+      "reference": "Numbers 26:59",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/mother-of-jochebed/mature-adult/v001/original.png",
+        "version_id": "77CY5u2_MNODuMXIV8TZp33tsjxU_ZqK",
+        "bytes": 3622251,
+        "sha256": "8fcfdd79d1300fe888d9c0cd23ae4402e3a9d272aecb61f6f689dd3fbb2eb4d1",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/receipts/mother-of-jochebed.json",
+        "sha256": "a21aae6d3a68c291829c15d0d7cb210768b28174ecb37b4d84ebecdfe630a9dc"
+      },
+      "charge": {
+        "path": "production/portraits/20261222-numbers-nemuel-mother-of-jochebed/charges/mother-of-jochebed.json",
+        "sha256": "8b9fbde26b2f05ed932d8c23630dc0178d9a9054ad7c2b2244fe02adb42ebc74"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/nemuel-son-of-eliab-key/v001/original.png",
+      "size": 3090221,
+      "sha256": "7eeaca278b8cac8cd07ece7b9963f7c4d8c745143f45f31a1a2b95849cd561b5",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "q4JD8.YRwoZNsTJe5oNAMWl7QkHJcx8j",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/nemuel-son-of-eliab-key/v001/original.png",
+        "version_id": "q4JD8.YRwoZNsTJe5oNAMWl7QkHJcx8j",
+        "bytes": 3090221,
+        "sha256": "7eeaca278b8cac8cd07ece7b9963f7c4d8c745143f45f31a1a2b95849cd561b5",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "5f7530b7-97ba-4c7c-9b1a-0503793a3d28",
+        "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+        "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e",
+        "issuer_commit": "a7c500dc760b4113c45d4e99289fe89effa63de9",
+        "issuer_run": 51974816055,
+        "ticket_sha256": "1112ee09dda3b3b752d8f42cd9554a94dd58d96cfe809110ca142e1544823fe0",
+        "verification_run": 51975019448,
+        "verification_commit": "dd18c214e55df6fc7ae12366ab92e71bd3ac2b42",
+        "verification_request_sha256": "d7058d81d74cf56fdbd1150b21fc37119d6b094e9e921b0921787c1949bf5b5d"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/mahlah-daughter-of-zelophehad-key/v001/original.png",
+      "size": 3186352,
+      "sha256": "00888c894eaba8300b5c5e9f229335d887ae98a2e4aae4ed2c6d30a2f31e4170",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "cYYHiq7X2.WoINJwDnSED8Gh73pUrxim",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/mahlah-daughter-of-zelophehad-key/v001/original.png",
+        "version_id": "cYYHiq7X2.WoINJwDnSED8Gh73pUrxim",
+        "bytes": 3186352,
+        "sha256": "00888c894eaba8300b5c5e9f229335d887ae98a2e4aae4ed2c6d30a2f31e4170",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "02acb060-aa94-4c7b-8688-597bc323ff8a",
+        "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+        "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e",
+        "issuer_commit": "05ffa7426af3b0c69efbc9a7de13cd64b75d3789",
+        "issuer_run": 51975137402,
+        "ticket_sha256": "6ca29d375e5fa0266050453a0133e60d8172899c49a8402946a467e6356a4927",
+        "verification_run": 51975342095,
+        "verification_commit": "1c94558fd1562c52794e3cc7971e2b5190fd3a12",
+        "verification_request_sha256": "5e896e61836d44f911ee34077f0674b81e9ed40218b924500be52f37c2bdd2fd"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/noah-daughter-of-zelophehad-key/v001/original.png",
+      "size": 3070579,
+      "sha256": "d0ad1072320c8ef78fae1aa40f1e1e1d4a11aa24742ff40f542eadf05fddf347",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "H0QDGOncRRGy2Z5jZfIpVmKhRqw5qfsf",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/noah-daughter-of-zelophehad-key/v001/original.png",
+        "version_id": "H0QDGOncRRGy2Z5jZfIpVmKhRqw5qfsf",
+        "bytes": 3070579,
+        "sha256": "d0ad1072320c8ef78fae1aa40f1e1e1d4a11aa24742ff40f542eadf05fddf347",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "1ee52094-873b-4903-bd8b-c6a62b534bac",
+        "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+        "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e",
+        "issuer_commit": "28b80bf39f905259d30570dbfeb32068f084d0f9",
+        "issuer_run": 51975451413,
+        "ticket_sha256": "6f63b10b794a7b4716b799c861e71e65799f20ce0a980dc7b58a941303768e6e",
+        "verification_run": 51975619713,
+        "verification_commit": "bb7297c66a47af661b4dc7ef3bf3ed8155fc5ca7",
+        "verification_request_sha256": "47358e1eff6c657ad8107c219b960325d51da504588aeea7d052649d27de6876"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/hoglah-daughter-of-zelophehad-key/v001/original.png",
+      "size": 3170818,
+      "sha256": "9c0f1e3af59d502c0d2bf2a91bf8e4d099606ef72eb375962e9e5a4692fbaa09",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "RuzCbT1HK0BPMNkYEtjTqEspfqUc6aeI",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/hoglah-daughter-of-zelophehad-key/v001/original.png",
+        "version_id": "RuzCbT1HK0BPMNkYEtjTqEspfqUc6aeI",
+        "bytes": 3170818,
+        "sha256": "9c0f1e3af59d502c0d2bf2a91bf8e4d099606ef72eb375962e9e5a4692fbaa09",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "f285666a-44a2-48de-9c2e-47c4807e0155",
+        "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+        "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e",
+        "issuer_commit": "d7814e45a1895bc7e6b2ad76d0f3aaa16a4f1b7a",
+        "issuer_run": 51975735390,
+        "ticket_sha256": "6f71c50753e35c75ea1b47af4c802978913268a1da558d6a93540fe253c14da4",
+        "verification_run": 51975945347,
+        "verification_commit": "14a41e23de2bbbfc0c5c6d95b66bda7ee8b69ef5",
+        "verification_request_sha256": "e8d14e8ef0855f45c7b994ab1bf21336f12038908471b082e37cc0bbd6c1ed0b"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/milcah-daughter-of-zelophehad-key/v001/original.png",
+      "size": 3108221,
+      "sha256": "d4ac4f5e539230919ca8d3013e495e66e9186624aadb644cb875393a9511d8ec",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "X7Y8pL3ixUO41AySpPa0l64QclhyKHmv",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/milcah-daughter-of-zelophehad-key/v001/original.png",
+        "version_id": "X7Y8pL3ixUO41AySpPa0l64QclhyKHmv",
+        "bytes": 3108221,
+        "sha256": "d4ac4f5e539230919ca8d3013e495e66e9186624aadb644cb875393a9511d8ec",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "19685f61-7b46-4caf-b044-6a47be1a5ee2",
+        "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+        "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e",
+        "issuer_commit": "0aa4ba05694ad888659b1c1042f5f89d79565580",
+        "issuer_run": 51976059115,
+        "ticket_sha256": "565f8d01c2d92f6338eaf1961e0b422011f0528e461966778110c6b7badca045",
+        "verification_run": 51976289404,
+        "verification_commit": "859a14686932358e1a27680f3a8e7ef218b3cf9d",
+        "verification_request_sha256": "000a0ca60e10d64a3f31e315060180839cbec8dad97732e360efd7217df449e9"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/tirzah-daughter-of-zelophehad-key/v001/original.png",
+      "size": 3141331,
+      "sha256": "6c5917e836f3e5e107511fc25f009b545657b598b6d5cf1696d38ec4ef87e1e2",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "IqpAyXRXp6okFnSrmUeyUhKlfdptM2vF",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/tirzah-daughter-of-zelophehad-key/v001/original.png",
+        "version_id": "IqpAyXRXp6okFnSrmUeyUhKlfdptM2vF",
+        "bytes": 3141331,
+        "sha256": "6c5917e836f3e5e107511fc25f009b545657b598b6d5cf1696d38ec4ef87e1e2",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "e911cfd5-5d29-4bee-af65-5807bbe6ff2c",
+        "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+        "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e",
+        "issuer_commit": "4aad338b9d65601f54df3a1d1e408607d6922a0c",
+        "issuer_run": 51976401257,
+        "ticket_sha256": "141d047ae5a048add24958ee25211102f3f541f6f84c43fcc5e8973bf4bef117",
+        "verification_run": 51976577612,
+        "verification_commit": "c33eafadec83cc224537919dcb71abd666e4eecc",
+        "verification_request_sha256": "addb6ffa4eac5f5655681631368923fc81091ed24d6afab22e4a6cb7ddbf9331"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/eran-key/v001/original.png",
+      "size": 3299814,
+      "sha256": "c95431a244a9edc6829068abbed225b133105935f904ed433e8b2b9ddbabb364",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "EojM8IPzqIwyMRS_eitbW8D3P2A1HBNC",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/eran-key/v001/original.png",
+        "version_id": "EojM8IPzqIwyMRS_eitbW8D3P2A1HBNC",
+        "bytes": 3299814,
+        "sha256": "c95431a244a9edc6829068abbed225b133105935f904ed433e8b2b9ddbabb364",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "c0b59226-9939-42f8-994c-37109060e62c",
+        "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+        "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e",
+        "issuer_commit": "191dfa0ad2d380e350fdc954cb2b95afea6bb846",
+        "issuer_run": 51976688447,
+        "ticket_sha256": "ded6933711e473eb81cf400369044b66dcba5fd872d74f708e0adcb05c96a989",
+        "verification_run": 51976920070,
+        "verification_commit": "4d3c78ce8b87017b5ce5c121c246c7764065b8a5",
+        "verification_request_sha256": "2cd3abc9ea890bc76b1a80e41c7654553b3f62bce80fdc8e24b3fbabbce74784"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/mother-of-jochebed-key/v001/original.png",
+      "size": 3222738,
+      "sha256": "0d561158d5fd5d3689fd45fea9c9c3f1e416b6650dd5a5629a5d38cc2a1dd4f7",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "VT3T1SkTiUa6OS3XuWmTjPLdg9e9LTyt",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/mother-of-jochebed-key/v001/original.png",
+        "version_id": "VT3T1SkTiUa6OS3XuWmTjPLdg9e9LTyt",
+        "bytes": 3222738,
+        "sha256": "0d561158d5fd5d3689fd45fea9c9c3f1e416b6650dd5a5629a5d38cc2a1dd4f7",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "edcc9d80-97f2-4445-bfdd-e0f3615ee501",
+        "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+        "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e",
+        "issuer_commit": "8ee29c4ecdd0cf57835ded758753769d5c10e747",
+        "issuer_run": 51977043437,
+        "ticket_sha256": "bbbf603185e140042d47c9e4e32bcb8fd916a066cd6d72e1699ce5fcd74a93a8",
+        "verification_run": 51977237127,
+        "verification_commit": "25a7d1178e6476684c59230cfea5734a43c0fb30",
+        "verification_request_sha256": "b73fa606e8ecb20a4a64235f8b5e4cf0927a46885568f95979bfad1fe062e164"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/comparison/v001/original.jpg",
+      "size": 7970204,
+      "sha256": "8fa8b17d309d1b1844538ff920fe7a65b2f5f2ffa3779e42ff7856f1cc8b89b0",
+      "content_type": "image/jpeg",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "edlKh.YgeDbD7vX4lcy7FGFOrQ8P3rTI",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/comparison/v001/original.jpg",
+        "version_id": "edlKh.YgeDbD7vX4lcy7FGFOrQ8P3rTI",
+        "bytes": 7970204,
+        "sha256": "8fa8b17d309d1b1844538ff920fe7a65b2f5f2ffa3779e42ff7856f1cc8b89b0",
+        "content_type": "image/jpeg",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "050548a3-47a5-48c8-9618-e611f1cfcaa5",
+        "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+        "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e",
+        "issuer_commit": "3e67d1b9624d914a2e9d2c4e908e3c045142c437",
+        "issuer_run": 51977353840,
+        "ticket_sha256": "77d6df5ad4c8811661778a3b82f2bf07026e2f39b1908eaa1e5d1aa3fcf5b649",
+        "verification_run": 51977565152,
+        "verification_commit": "be7d38566c153ad3880ce5365bc669ede588ba94",
+        "verification_request_sha256": "876012303063f82e7a4146dccf933a431bc630c701793094e5fc1a274bbcba60"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/preview/v001/original.png",
+      "size": 1653410,
+      "sha256": "2e54369d6b5961d67ca9c6796c2a3f52f563c3affc18f0430d3a2d2d43c3dc24",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "whjUfn.4PDkNFoEgCKhU2z3t7qChqROf",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261222-numbers-nemuel-mother-of-jochebed/preview/v001/original.png",
+        "version_id": "whjUfn.4PDkNFoEgCKhU2z3t7qChqROf",
+        "bytes": 1653410,
+        "sha256": "2e54369d6b5961d67ca9c6796c2a3f52f563c3affc18f0430d3a2d2d43c3dc24",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "976e7fc7-5413-4d50-bcde-085fb4d67f99",
+        "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+        "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e",
+        "issuer_commit": "309231e1cc9aab42476327110fc344afd817324d",
+        "issuer_run": 51977684808,
+        "ticket_sha256": "a5e9eee9cf9672ba4e2d58e9a9a4585482088b61bd21c37201b96470192a1ceb",
+        "verification_run": 51977852524,
+        "verification_commit": "5ef6810476e34c9c4f5b076db11e6145d0c18e3d",
+        "verification_request_sha256": "054cf5d77ca8e97eed65c5695bcd05c4f078cb3bcea4339097d6c956b75e6379"
+      }
+    }
+  ],
+  "owner_review": "pending"
+}
