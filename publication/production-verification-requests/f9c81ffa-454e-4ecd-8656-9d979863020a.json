@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "f9c81ffa-454e-4ecd-8656-9d979863020a",
+    "nonce": "c3eb2e6e22d9e5bbbd4af9102153c6b765ff6f5d847603dbbff53dc18ed8df65",
+    "sha256": "c040620d6a8d9255f33b4a7213570ef0e6ee83fb1ad94b92bd15de3a06b5d68a",
+    "size": 3192176,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-evi-ammihud",
+      "asset_id": "rekem-king-of-midian-key",
+      "creative_version": 1
+    },
+    "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+    "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84"
+  },
+  "version_id": "1el7pRIXmT_C7Ld_myQ.W8HhRqQkmEN2",
+  "issuer_commit": "3cc4477a09d5f14c51e9799b8d47a02a5afba3ab",
+  "issuer_run": 52006598018,
+  "ticket_sha256": "9dcb3254098cad1b9c9fa82ab086dc7a37b8000854b04bea564cbb0f96851f94",
+  "s3_request_id": "NVM1C9C6RGQHXRY1"
+}
