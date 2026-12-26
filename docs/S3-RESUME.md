@@ -1,0 +1,47 @@
+# Resume a comparison sheet safely
+
+[Production series](S3-SERIES.md) · [Reader](S3-BATCH-READER.md) · [Publication](PRODUCTION-PUBLICATION-PROTOCOL.md)
+
+## Single writer
+
+000003 keeps its hourly schedule. The scheduler has no exposed runtime control. Treat 45 minutes as an upper planning limit for a run publishing a sheet, subject to the actual platform limit. Keep the 25-minute generation plan, 24-call aggregate ceiling, existing daily and provider limits, eight per roster, reviewed releases and all holds. The publication budget includes preflight and is never added to the generation budget.
+
+Before starting, check task history, live heads, branches, handoff, open requests and receipts. Do not overlap another writer. Claim the private publisher ref `refs/heads/coordination/000003` as follows. This dedicated ref never triggers production. Do not merge it into main.
+
+1. Read `git/ref/heads/coordination/000003` and its `git/commits/SHA` through authenticated GitHub. Generate a fresh UUID4. Pass the latter JSON on stdin to `python3 -B scripts/coordinator_lock.py acquire UUID`. Only the original seed or a valid release is eligible. On a busy, missing or uncertain ref, stop before production. Never seize a lock by age.
+2. Submit the exact returned parent, unchanged tree and message through create_commit. Use update_ref on coordination/000003 with expected_sha equal to that parent and force false. Confirm the resulting SHA by readback. Concurrent candidates are siblings, so only one can fast-forward. No files or production metadata are written by lock operations. Production writes still require their normal guard and exact-head procedure.
+3. Recheck ownership before each side effect. Finish in-flight work and record material progress before release. Run the same procedure with `release UUID` on the exact acquired SHA. Never release someone else's lock. After an interrupted occurrence reconcile the recorded run, branches, any outstanding slots and surviving bytes before explicit recovery of a stranded lock. No parallel rescue writer.
+
+## Before the single read
+
+Skip completed packets. Eight saved originals mean zero generation calls for those identities. Verify the actual issuer and verifier jobs, source pins, prior main and staged requests, release manifests and guard status. Check for a saved checkpoint **before** requesting a read. A request on any branch requires reconciliation. Never replay an uncertain operation.
+
+Renew the harmless private transport probe using the staged publisher procedure before a fresh batch read. Verify its ZIP size and digest, request, owner, source, nonce and receipt hash. Run the unsigned regional HEAD from the same runner. Only that preflight may retry transient errors after 5, 10 and 20 seconds. Verify private scratch, authenticated Library recovery, exact output preservation and the configured TLS proxy path if required.
+
+Budget for the entire remaining sequence using observed stage, signer, transfer, verifier and CI times. Reserve five uninterrupted minutes for retrieval **and verification**, plus time to build, independently check, save and restore the checkpoint. The five minutes start at signing. Never spend the read without that window. If the ten outputs cannot all fit, use verified slot boundaries below. Do not begin a slot unless its entire measured transaction and closeout fit. Finish any save in flight. If capacity cannot support even one safe step, report the specific blocker once and wait for a changed condition.
+
+## Private checkpoint
+
+Use the existing [reader](S3-BATCH-READER.md) and series_sheet build commands. Keep private inputs outside every Git worktree. After pixel reconstruction, save only the ten derived outputs and exact metadata plan with the [checkpoint helper](../scripts/sheet_checkpoint.py). PLAN is the reviewed asset-plan.json. OUTPUT is the private build directory. ARCHIVE is a new private ZIP named for the scope.
+
+```bash
+python3 -B scripts/sheet_checkpoint.py save "$PLAN" "$OUTPUT" "$ARCHIVE"
+```
+
+Save the archive in the owner's private Library. Retain the digest, size, exact filename, version and Library receipt privately. Never include original members, credentials, signed URLs, ticket bundles or logs. Verify a fresh download against the original SHA-256. Restore to a new directory using the exact plan, then publish just the guarded plan on guide main. Preserve the archive through completion. On recovery verify the plan against main, pinned inputs, hashes and previous build evidence. If the plan never landed, reconcile the original build and archive first. Never infer a missing read is unused from an absent plan.
+
+```bash
+python3 -B scripts/sheet_checkpoint.py restore "$PLAN" "$ARCHIVE" "$NEW_DIRECTORY" "$SHA256"
+```
+
+## Resume from a verified prefix
+
+Read full private ticket history including removed requests, staging refs, guide verification requests and live first-attempt jobs. Reconcile outstanding work first. Build two private JSON arrays in transaction order for this scope alone. ISSUED includes **all** derived private ticket requests, including outstanding ones. VERIFIED contains exact independently authenticated verifier results. Never construct ISSUED from successes alone. Confirm issuer IDs and digests against both remote histories. Refresh guide main before running from its root.
+
+```bash
+python3 -B scripts/sheet_checkpoint.py next "$PLAN" "$ISSUED" "$VERIFIED"
+```
+
+The helper checks the exact prefix against pinned verification requests. Local validation cannot authenticate remote jobs. A mismatch, missing evidence, staged-only request, duplicate or ambiguous PUT blocks new issuance. Preserve the private PUT receipt until the public verification request is confirmed. Reconcile an interrupted slot using existing evidence only. Never automatically reissue, re-upload, redraw or request a second bundle.
+
+Continue only at the returned unused asset ID using the existing publication protocol. Verify every save before advancing. An independently verified slot is durable in S3, private ticket history and guide verifier evidence. Reconstruct the private per-asset evidence wrappers from these records after interruption. On `finalize` use series_sheet finalize, publish the single packet receipt, verify readback and present private copies to Mark. Likeness approval stays separate. Resume independent eligible rosters under the existing authorization.
