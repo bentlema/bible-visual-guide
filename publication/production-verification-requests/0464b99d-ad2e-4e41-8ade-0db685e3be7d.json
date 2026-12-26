@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "0464b99d-ad2e-4e41-8ade-0db685e3be7d",
+    "nonce": "2b5f9caf1eab457fe31195906d014d78840cd2d2f5a3080e8893ca1cc964a4cc",
+    "sha256": "aa727554ff01aa5ddd3df69f2a680aec812555333d4cce336c5bc2d7413a97e6",
+    "size": 3210230,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-evi-ammihud",
+      "asset_id": "shemuel-son-of-ammihud-key",
+      "creative_version": 1
+    },
+    "source_commit": "df33bc0d32acc43ea7b5c820099d86416a6f74ef",
+    "source_sha256": "fa96e2dad2a78e13ede149d7ec098f33ce98ad57c534e647841106c2fe2b3b84"
+  },
+  "version_id": "o7jfPv3slBYHJ0Za.Vd8AMMQPmaNotsX",
+  "issuer_commit": "1b910ba2f5ad8e5ebbdfa0e442926e02d84b85ae",
+  "issuer_run": 52022004533,
+  "ticket_sha256": "76bc5eae2dfd3f1ca11eaef419e0b319d5498b93dc6075630975a84d8a98865c",
+  "s3_request_id": "CFBN4417T5ASE4FY"
+}
