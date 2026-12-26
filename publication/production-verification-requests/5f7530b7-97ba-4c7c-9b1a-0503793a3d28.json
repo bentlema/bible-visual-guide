@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "5f7530b7-97ba-4c7c-9b1a-0503793a3d28",
+    "nonce": "c8b2d5eb3dbd64d45268268ff4225eb35d82ea2803dada294bbf7b6a22f2a9ac",
+    "sha256": "7eeaca278b8cac8cd07ece7b9963f7c4d8c745143f45f31a1a2b95849cd561b5",
+    "size": 3090221,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261222-numbers-nemuel-mother-of-jochebed",
+      "asset_id": "nemuel-son-of-eliab-key",
+      "creative_version": 1
+    },
+    "source_commit": "1f16853fbcea4ca1053e9a32278dee6847978e60",
+    "source_sha256": "38c6765c90bc9a21c8427ed69fa11c3a04c6878b0ab3d3668c3b191689d1e65e"
+  },
+  "version_id": "q4JD8.YRwoZNsTJe5oNAMWl7QkHJcx8j",
+  "issuer_commit": "a7c500dc760b4113c45d4e99289fe89effa63de9",
+  "issuer_run": 51974816055,
+  "ticket_sha256": "1112ee09dda3b3b752d8f42cd9554a94dd58d96cfe809110ca142e1544823fe0",
+  "s3_request_id": "9T729AS531PNM296"
+}
