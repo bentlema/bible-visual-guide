@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "jair-son-of-manasseh",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-evi-ammihud-jair-son-of-manasseh-v1",
+  "charge_sha256": "fb13794afc30deab8138859ad4e98d6225b2cdb7d04e842934dbaee322af8e96",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/65d1a653dc45ba33440fb985d1a63a23868356c2",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/jair-son-of-manasseh/mature-adult/v001/original.png",
+    "version_id": "d3lGWjSchgfrr1H4R6vxmDyKg1h0Nqpu",
+    "bytes": 3371485,
+    "sha256": "ac9f59bbc37cd3251ced7ad519d15597dac55b93a20879f029000e0712bcb982",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/jair-son-of-manasseh/mature-adult/v001/original.png",
+    "version_id": "d3lGWjSchgfrr1H4R6vxmDyKg1h0Nqpu",
+    "bytes": 3371485,
+    "sha256": "ac9f59bbc37cd3251ced7ad519d15597dac55b93a20879f029000e0712bcb982",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "ff7f4e1f-b1f6-45db-b0cb-de125dc2eaed",
+    "source_commit": "65d1a653dc45ba33440fb985d1a63a23868356c2",
+    "source_sha256": "fb13794afc30deab8138859ad4e98d6225b2cdb7d04e842934dbaee322af8e96",
+    "issuer_commit": "93fb6ce46f6b7f989ab7feb547b131933ae0010b",
+    "issuer_run": 52001058301,
+    "ticket_sha256": "9ba81ddf210eb0c3d344cd21901b73007c932d5d15cdef48e9585d1cb3e56841",
+    "verification_run": 52001242524,
+    "verification_commit": "668b8176aeaf5fa455b0f3550a7874876bb332d9",
+    "verification_request_sha256": "582f3d58671965e1dff5f017b68996acb3a02a7fc205ae1d82e40d45668c7278"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-26T20:05:33.201402+00:00"
+}
