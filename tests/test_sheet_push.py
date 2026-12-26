@@ -37,6 +37,28 @@ class SheetPush(unittest.TestCase):
     def test_actual_key(self):
         self.assertIn("/reba-king-of-midian-key/", validate(self.event()))
 
+    def test_third_packet_requires_exact_active_release(self):
+        import json
+        from unittest.mock import patch
+        import validate_sheet_push as validator
+        from test_review_backlog import window
+        manifest = window()
+        original = validator.git
+
+        def snapshot(*args):
+            if args[-1].endswith(":production/portraits/active-s3.json"):
+                return json.dumps(manifest).encode()
+            return original(*args)
+
+        with patch.object(validator, "git", snapshot):
+            self.assertIn("/reba-king-of-midian-key/", validate(self.event()))
+            manifest["packets"][-1]["release_sha256"] = "0" * 64
+            with self.assertRaises(ValueError):
+                validate(self.event())
+            manifest["packets"].pop()
+            with self.assertRaises(ValueError):
+                validate(self.event())
+
     def test_wrong_actor_retry_and_multiple_commits(self):
         for override in (dict(GITHUB_ACTOR="other"), dict(GITHUB_RUN_ATTEMPT="2"),
                          dict(PUSH_BEFORE=self.git("rev-parse", "HEAD^^"))):

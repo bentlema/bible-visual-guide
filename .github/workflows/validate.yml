@@ -106,6 +106,10 @@ jobs:
         if: steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes'
         run: python3 -I -B tests/ci_historical_fixture.py
 
+      - name: Report pending portrait reviews from final receipts
+        if: steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes'
+        run: python3 -B scripts/review_backlog.py --summary >> "$GITHUB_STEP_SUMMARY"
+
       - name: Check final Git packet before migration
         if: >-
           github.event_name == 'push' && steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes' &&

@@ -12,7 +12,7 @@ Read the [exclusive writer and checkpoint procedure](S3-RESUME.md) before produc
 
 Require green main checks and byte-identical guide production/portraits/active-s3.json
 and private releases/batch-reader.json. Require the active handoff and release.
-Work in manifest order. Skip completed scopes. A release can contain up to three
+Follow the [production and review queues](REVIEW-BACKLOG.md). Work in manifest order within each queue. Skip completed scopes. A release can contain up to three
 ordered sheets. Check exact original and derived receipts, active branches, charges
 and issued requests before every transition. Do not start through an unresolved
 charge. Preserve the existing original-byte, staging, time and transport checks.
