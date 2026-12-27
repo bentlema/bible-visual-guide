@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Elidad–Shiphtan sheet checkpoint
+
+000003 started at 06:54:45 UTC. Both release manifests matched. All eight saved members matched their successful first-attempt main signer and exact-version readback jobs. The regional HEAD and renewed private probe [52072078987](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52072078987) passed. The single batch read [52072269695](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52072269695) is spent. Both signing sessions passed their scope checks. All eight original PNGs matched their pinned versions, sizes, hashes, content type and encryption.
+
+The builder independently verified the pixels and labels. The private checkpoint `20261226-numbers-elidad-shiphtan-review-checkpoint.zip` contains the plan and ten review assets. Its 35,671,480 bytes have SHA-256 `c32a78bee352c794fadecd4871a268637a9fae1e8c34149c2ad170d74095543a`. A fresh Library download restored all ten outputs. Family comparisons were assembled from the verified members, with a private standalone copy using the verified labeled keys. Use the existing checkpoint for future work.
+
+The [plan](https://github.com/bentlema/bible-visual-guide/commit/e5f1e9d008f0e20c755e9169d46acc09bf72d1cf) landed at 07:04:47 UTC. [Full validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52072671568) was still running at 07:09:48 UTC, after the five-minute CI wait. It subsequently passed during closeout. Zero new portrait charges, native calls, tickets, PUTs or independently verified derived slots. The harmless transport probe and sheet read are distinct from upload tickets.
+
+Publication remains the next turn. Verify green heads and restore the existing plan-bound checkpoint, reconcile ticket and verification history, and begin with `elidad-son-of-chislon-key` (0/10). Do not repeat the batch read or build. Elizaphan–Ammihud remains 0/8, with Elizaphan and Parnach first. The combined final-receipt backlog is empty. Evi–Ammihud remains approved. Future editorial intake resumes at Joshua 16.
+
 ## December 27, 2026 UTC · Elidad–Shiphtan originals complete
 
 000003 started at 05:54:44 UTC. The authenticated Git Data endpoint returned the private coordination commit, including its tree and single parent. The lock was acquired and confirmed. Both green main heads had matching manifests and policy files. All six earlier receipt records matched successful first-attempt main signers and exact-version verifier evidence. The native lossless test, private probe archive and regional HEAD passed.
