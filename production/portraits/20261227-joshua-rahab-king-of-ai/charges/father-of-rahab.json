@@ -1,0 +1,19 @@
+{
+  "person_id": "father-of-rahab",
+  "name": "Rahab’s father",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/father-of-rahab/profile",
+  "reference": "Joshua 2:12",
+  "prompt": "Rahab’s father. Joshua 2:12. Rahab’s father, brought out of Jericho by the spies. Age and appearance are artistic choices. Long cheeks, prominent nose and close-set eyes. Receding gray curls with a narrow beard. Hazel brown eyes and a sun-browned olive complexion. Older man, tall and lean. Flax tunic with a faded brown wrap. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices. Subtle family cue: a slight arch at the outer brow. Individual distinction: Long cheeks, prominent nose and close-set eyes. Keep a distinct face.",
+  "scope": "20261227-joshua-rahab-king-of-ai",
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-father-of-rahab-v1",
+  "charged_at": "2026-12-27T22:00:38.840759+00:00",
+  "prompt_sha256": "816dc5a736ce9b46e0d82b6fa51e18039acc1a11eabe646f4f7559de71d5f847",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/father-of-rahab/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}

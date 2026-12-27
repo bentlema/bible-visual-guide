@@ -1,0 +1,19 @@
+{
+  "person_id": "mother-of-rahab",
+  "name": "Rahab’s mother",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/mother-of-rahab/profile",
+  "reference": "Joshua 2:13",
+  "prompt": "Rahab’s mother. Joshua 2:13. Rahab’s mother, brought out of Jericho by the spies. Age and appearance are artistic choices. Full round cheeks, narrow brow and deep smile lines. Dark wavy hair streaked with silver. Warm brown eyes and a golden brown complexion. Older woman with a compact build. Muted blue shawl over an undyed tunic. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices. Subtle family cue: a softly rounded chin tip. Individual distinction: Full round cheeks, narrow brow and deep smile lines. Keep a distinct face.",
+  "scope": "20261227-joshua-rahab-king-of-ai",
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-mother-of-rahab-v1",
+  "charged_at": "2026-12-27T22:00:38.840759+00:00",
+  "prompt_sha256": "055228facf80c1020d1116c71090c628de38618be8934a558a7db5477776ac65",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/mother-of-rahab/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
