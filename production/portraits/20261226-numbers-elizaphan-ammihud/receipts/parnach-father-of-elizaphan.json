@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "parnach-father-of-elizaphan",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-elizaphan-ammihud-parnach-father-of-elizaphan-v1",
+  "charge_sha256": "e4b97c0250d5db77509915ca077bb1096eda9f482ab7fa33fd03e90aa4698acc",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/d0d62f058140fcf3ed91fa9faf90b618826ddc83",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/parnach-father-of-elizaphan/mature-adult/v001/original.png",
+    "version_id": "iQQWynf52UUAXKG769ziX_CUzZOId_UG",
+    "bytes": 3723387,
+    "sha256": "804050f4d86baf32206f509815a6a74b7831df24ee361df73838966db52005bd",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/parnach-father-of-elizaphan/mature-adult/v001/original.png",
+    "version_id": "iQQWynf52UUAXKG769ziX_CUzZOId_UG",
+    "bytes": 3723387,
+    "sha256": "804050f4d86baf32206f509815a6a74b7831df24ee361df73838966db52005bd",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "f7af3cc9-19d2-4036-b901-a3278085d3b2",
+    "source_commit": "d0d62f058140fcf3ed91fa9faf90b618826ddc83",
+    "source_sha256": "e4b97c0250d5db77509915ca077bb1096eda9f482ab7fa33fd03e90aa4698acc",
+    "issuer_commit": "96841f2ca3744ef82d6ab9543060aacc236505d9",
+    "issuer_run": 52079239269,
+    "ticket_sha256": "43e6574ccca0d1b4b63ecc2df4cab0c884a0c937d3944b35e040b75997d087de",
+    "verification_run": 52079395315,
+    "verification_commit": "27a62b60f998a4c77c46c26a65073eaf300d8104",
+    "verification_request_sha256": "0478d53971f2b127a26ccf12e3a999c829207cdf851efa3b2035c0a7ea961bc4"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T08:10:50.075627+00:00"
+}
