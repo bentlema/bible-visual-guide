@@ -1,5 +1,16 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 · Achan and Carmi verified
+
+The first Joshua roster has six of eight verified originals. The next pair is Zabdi father of Carmi and the king of Ai. The Adonizedek–Horam and king of Debir–king of Adullam rosters each have zero charges. Originals are next. Give publication the first turn when both queues have work. The combined owner review list is empty.
+
+Preflight began at 22:54:44 UTC. The [pair charge](https://github.com/bentlema/bible-visual-guide/commit/1d7a88b67a8af58282e747f21083bf43799c1fba) covered two native calls. Both exact PNGs decoded and each had one ordered ticket, one conditional PUT and an independent version readback. The audit of six originals passed 12 runs and 18 jobs. A delayed main readback for Carmi’s receipt was reconciled against the exact candidate, parent, file and successful checks without another write. The pair took approximately 11 minutes 15 seconds from the busy transition through confirmed idle. Retain the larger 727-second planning allowance and three minutes for closeout.
+
+- Achan son of Carmi. [Original receipt](https://github.com/bentlema/bible-visual-guide/commit/469c8381f0184886a89ba4e3d6032610e1becc50), [issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52185301265) and [independent readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52185534521).
+- Carmi father of Achan. [Original receipt](https://github.com/bentlema/bible-visual-guide/commit/b6a8ed3407dbfedab94b3a894aafcd271e59894c), [issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52185648341) and [independent readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52185839607).
+
+Both Numbers 34 decision sets are already recorded. The eight Elizaphan–Ammihud decisions at 6ba8239 remain bound to receipt 43dce28. The eight Elidad–Shiphtan decisions at f69b8d39 remain bound to e2ee5b96.
+
 ## December 27, 2026 · Rahab’s parents verified
 
 The first Joshua roster has four of eight verified originals. The other two active Joshua rosters each have zero. Next in roster order are Achan son of Carmi and Carmi father of Achan. Originals are the next eligible work. Give publication the next turn when both queues have work. The combined owner review inbox is empty.
