@@ -1,5 +1,25 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Numbers 34 originals and labeled keys
+
+000003 started at 08:54:44 UTC. The approved manifests and policy files matched. Both main heads were green. The ten prior originals in the active release matched first-attempt main signers and exact-version readback evidence. The regional S3 HEAD passed on attempt one. The authenticated private probe archive, receipt and original-byte transfer check passed.
+
+| Original | Private signer | Independent readback | Guide receipt |
+| --- | --- | --- | --- |
+| paltiel-son-of-azzan | [52085378660](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52085378660) | [52085574175](https://github.com/bentlema/bible-visual-guide/actions/runs/52085574175) | [7f01547](https://github.com/bentlema/bible-visual-guide/commit/7f015474f8b84f99952b6868f817ace235634c32) |
+| azzan-father-of-paltiel | [52085779543](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52085779543) | [52085963663](https://github.com/bentlema/bible-visual-guide/actions/runs/52085963663) | [1d028d9](https://github.com/bentlema/bible-visual-guide/commit/1d028d98fbf311a54487b04e2766739ff5a34567) |
+
+The pair took 10 min 8 s from charge preparation to confirmed green receipts. Two charges, two native calls, two exact private PNGs and two verified original saves. Native calls through preservation and decode took 57.5 s and 57.6 s. Usage was not exposed. Elizaphan–Ammihud is 4/8. Ahihud son of Shelomi and Shelomi father of Ahihud are next.
+
+| Labeled key | Private signer | Independent readback |
+| --- | --- | --- |
+| bukki-son-of-jogli-key | [52086316583](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52086316583) | [52086534739](https://github.com/bentlema/bible-visual-guide/actions/runs/52086534739) |
+| jogli-father-of-bukki-key | [52086678409](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52086678409) | [52086833531](https://github.com/bentlema/bible-visual-guide/actions/runs/52086833531) |
+
+The existing Elidad–Shiphtan private checkpoint restored all ten assets against the pinned plan. No new batch read or build. The derived validation, guard and independent version readback succeeded for each new key, and the historical rehearsal was skipped. The Bukki slot took 2 min 54 s from request preparation through verification, or 4 min 3 s including checkpoint recovery and prefix reconciliation. The Jogli slot took 137 s from preparation through verification.
+
+Elidad–Shiphtan has 4/10 verified review assets. Resume at `hanniel-son-of-ephod-key` from the existing private checkpoint. The 4 successful ticket issuances and conditional PUTs from this run are spent. **Original production is the next turn.** The combined finalized review backlog is empty. Evi–Ammihud remains approved. Future editorial intake resumes at Joshua 16.
+
 ## December 27, 2026 UTC · Two labeled keys and two Numbers 34 originals
 
 000003 started at 07:54:43 UTC. Both green main heads matched the approved release. The eight Elidad–Shiphtan signer and verifier jobs matched main evidence. The regional HEAD passed on attempt one. The previous private transport probe ZIP and receipt matched. Restored all ten plan-bound outputs in owner-only scratch outside Git after correcting the scratch location. No batch read or rebuild was needed.
