@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 · Elizaphan–Ammihud published and ready for owner review
+
+The first scheduled 000003 run after [#61](https://github.com/bentlema/bible-visual-guide/pull/61) and [#62](https://github.com/bentlema/bible-visual-guide/pull/62) ran from 18:54:44 to 19:17:35 UTC. After three occurrences with no guide publication progress, the same hourly Coordinator acquired the private lock, used the saved checkpoint and completed the [Numbers 34 receipt](../production/portraits/keys/20261226-numbers-elizaphan-ammihud/receipt.json) on [43dce28](https://github.com/bentlema/bible-visual-guide/commit/43dce283e627ac6dfbed9259bf09ad4156eef2fb). Publisher main was 6198806d9. The [media guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52157665843) and [full validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52157665987) passed. At 19:17 UTC the authenticated snapshot confirmed the same run's matching idle parent and released lock. The healthy acquisition, transaction markers, heartbeat and release were exercised live. Abandonment recovery was tested offline only.
+
+| Final slot | Guide verification request | Independent exact-version readback | Elapsed |
+| --- | --- | --- | --- |
+| Comparison | [7727c49](https://github.com/bentlema/bible-visual-guide/commit/7727c495452c65ff1d4de5bb3bcc5de91394d044) | [52157051773](https://github.com/bentlema/bible-visual-guide/actions/runs/52157051773) | about 3½ minutes |
+| Preview | [fb6a70a](https://github.com/bentlema/bible-visual-guide/commit/fb6a70aac4e25c231d2c5d4ed1fac38d6b9c201a) | [52157446043](https://github.com/bentlema/bible-visual-guide/actions/runs/52157446043) | about 3 minutes |
+
+Two tickets and two conditional PUTs. No new generation calls, originals or batch reads. All 16 original receipts remain intact. Elidad–Shiphtan is approved. The only open review is Elizaphan, Parnach, Paltiel, Azzan, Ahihud, Shelomi, Pedahel and Ammihud. Preserve the private sheet and family comparison. Never replay these transactions or infer owner decisions.
+
+**Next action.** Reconcile live heads, jobs, approval messages and the durable backlog. Both Numbers 34 packets have final receipts. The Coordinator reported three local Joshua roster drafts. No Joshua release was activated at this checkpoint. Recheck live registry, continuity, exclusions and any surviving drafts in book order. Review and freeze eligible groups under the existing mirrored release procedure. Continue chapter intake at the boundary reported by the inventory (Joshua 16 at this checkpoint). Keep the single writer, hourly schedule, aggregate ceiling of 24, eight per sheet and existing holds. Pending owner review does not block independent work.
+
 ## December 27, 2026 UTC · Recovery, health reporting and parallel evidence checks
 
 [PR #61](https://github.com/bentlema/bible-visual-guide/pull/61) supplied the authenticated lock reader. At 18:31 UTC, the latest three finished occurrences showed no durable guide activity. The private coordination ref had a matching release. No reset was needed. The existing hourly 000003 remains the only writer. Use [run-bound ownership](COORDINATOR-RECOVERY.md), [transaction checks](TRANSACTION-RECOVERY.md) and [bounded verification reads](VERIFY-RUNS.md) from the first occurrence configured for this protocol. Never change lock formats mid-run. Busy, incomplete or ambiguous evidence remains held. Keep the existing schedule, limits, closeout reserve and owner review.
