@@ -1,0 +1,19 @@
+{
+  "person_id": "carmi-father-of-achan",
+  "name": "Carmi of Judah",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/carmi-father-of-achan/profile",
+  "reference": "Joshua 7:1",
+  "prompt": "Carmi of Judah. Joshua 7:1. Father of Achan and son of Zabdi in the line of Judah. Age and appearance are artistic choices. Long rectangular face, a high hairline and level brows. Salt-and-pepper curls with a full beard. Dark hazel eyes and a warm brown complexion. Older man with upright posture. Olive wool mantle over light linen. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects. Subtle family cue: a shallow cleft in the chin. Subtle family cue: a slight dip in the nose bridge. Individual distinction: Long rectangular face, a high hairline and level brows. Keep a distinct face.",
+  "scope": "20261227-joshua-rahab-king-of-ai",
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-carmi-father-of-achan-v1",
+  "charged_at": "2026-12-27T22:59:46.817987+00:00",
+  "prompt_sha256": "9274770dba8d23dd99c7ace962a15300d330e44a6bb4780d6a0dd2b58c37af1b",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/carmi-father-of-achan/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}

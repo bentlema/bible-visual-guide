@@ -1,0 +1,19 @@
+{
+  "person_id": "achan-son-of-carmi",
+  "name": "Achan",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/achan-son-of-carmi/profile",
+  "reference": "Joshua 7:1",
+  "prompt": "Achan. Joshua 7:1. Son of Carmi of Judah, identified by household and confession. His sons and daughters are mentioned together. Age and appearance are artistic choices. Angular lower face, deep-set eyes and short broad nose. Dark uneven waves with a short beard. Brown eyes and a bronze brown complexion. Adult man with a solid build. Plain sand-colored tunic and dark woven wrap. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects. Subtle family cue: a shallow cleft in the chin. Individual distinction: Angular lower face, deep-set eyes and short broad nose. Keep a distinct face.",
+  "scope": "20261227-joshua-rahab-king-of-ai",
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-achan-son-of-carmi-v1",
+  "charged_at": "2026-12-27T22:59:46.817987+00:00",
+  "prompt_sha256": "18b617e2e80832655ae05074acda165dbed50a50b80c8837fb94ac919aacd5c1",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/achan-son-of-carmi/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
