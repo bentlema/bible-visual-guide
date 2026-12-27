@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "ed7369c1-50d6-443b-9bd5-250f2c0f194b",
+    "nonce": "22d3f1623b643587f2c287e14d73802c7a8f8d39a5882dba4f0a097ac3286606",
+    "sha256": "8029c09c7790a633e2979d6858a5edee58fa67752fa6077573c40946dd4e52e4",
+    "size": 3691362,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-elizaphan-ammihud",
+      "person_id": "ahihud-son-of-shelomi",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "d4ffe74f329ca5b6edfff952f4a7e100e7459128",
+    "source_sha256": "cb7db0087a73043bca5e7f651604006797ee63abf1ec4caceb95f57b1f78c0df"
+  },
+  "version_id": "59gGHFl7jSKemiMgcXjr80nMX_q.O0i5",
+  "issuer_commit": "58750ef4e14f1a2b1dfae58745d0e76af97ea718",
+  "issuer_run": 52092059035,
+  "ticket_sha256": "ee031259164fde258f5f2856ce8faffd0f04535b94b8f9438464a770db29f2b5",
+  "s3_request_id": "W8J3A33VC9X6EMFA"
+}
