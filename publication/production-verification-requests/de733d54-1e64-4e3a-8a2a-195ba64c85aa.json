@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "de733d54-1e64-4e3a-8a2a-195ba64c85aa",
+    "nonce": "92a6edd3ee1f44b85c93861546cd3316e16bb7f05388db5ccb3c9fd4250f4ddf",
+    "sha256": "9dca94821a84bddf5d421f90f8a2f227a6a9c43b2ef954693126baa85dbd9d0d",
+    "size": 3322032,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elidad-shiphtan",
+      "asset_id": "shiphtan-father-of-kemuel-key",
+      "creative_version": 1
+    },
+    "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+    "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c"
+  },
+  "version_id": "EFl3bSFbV8cg2itZDwq1kxTK3wAsbnqq",
+  "issuer_commit": "8574bcc58be3cdc8195677b59822dd3624a29c47",
+  "issuer_run": 52105786471,
+  "ticket_sha256": "ef1f65f3012a8b208c02160df7ea40185506c89da920890d5f57006b79d66d0d",
+  "s3_request_id": "7MRWBR3YABDWGQHG"
+}
