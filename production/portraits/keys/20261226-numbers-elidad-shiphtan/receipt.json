@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "scope": "20261226-numbers-elidad-shiphtan",
+  "source_commit": "9dd60988becbdc956ced895cd949f5515e24d642",
+  "asset_plan_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c",
+  "members": [
+    {
+      "person_id": "elidad-son-of-chislon",
+      "name": "Elidad",
+      "reference": "Numbers 34:21",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/elidad-son-of-chislon/mature-adult/v001/original.png",
+        "version_id": "1j16XcE84ClsQQK9FxpAMHu2VU6Ob96j",
+        "bytes": 3680644,
+        "sha256": "ec3c26353eda7de4fe767f15f6abc49188efd562bcc6a90297e7805657432804",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/receipts/elidad-son-of-chislon.json",
+        "sha256": "eac0cd568909df23e2bf5ce9f9d3cfa03ff1a79fccfaf134c1a89d394745ad8f"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/charges/elidad-son-of-chislon.json",
+        "sha256": "ec6ec723d9e22618e84950828dc1de62f0f7405c5001cc04901ba7f5b842557b"
+      }
+    },
+    {
+      "person_id": "chislon-father-of-elidad",
+      "name": "Chislon",
+      "reference": "Numbers 34:21",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/chislon-father-of-elidad/mature-adult/v001/original.png",
+        "version_id": "lF2f5mujPqhpih8bwnprfUX8Q_VHbKka",
+        "bytes": 3875117,
+        "sha256": "c5c9dd84430f0ef842a79d31d13a7087186badba7f99160e00e7468a8ac0605c",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/receipts/chislon-father-of-elidad.json",
+        "sha256": "a0b8c8d50af6eea8f68b2d3c3562e39164ffd2d91ed581f3db6a000facc45a2e"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/charges/chislon-father-of-elidad.json",
+        "sha256": "1b258f4dc181b083bd022d3d7935610c90b84f5b60216596916213cd6868a70c"
+      }
+    },
+    {
+      "person_id": "bukki-son-of-jogli",
+      "name": "Bukki",
+      "reference": "Numbers 34:22",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/bukki-son-of-jogli/mature-adult/v001/original.png",
+        "version_id": "d4Z2O.mWvEYTzjK6MPah66Un05bzGqWM",
+        "bytes": 3574876,
+        "sha256": "dc7c5336f6844b638ffcf92d0cfc96c93d49af05a3c24700f03f9f002b5403cb",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/receipts/bukki-son-of-jogli.json",
+        "sha256": "88a6fa37193cc86977cb1a192a7cfb1215a9d47b685632faf1fb96387a2dc884"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/charges/bukki-son-of-jogli.json",
+        "sha256": "a9104f58f0e9fb98226f3af8ed7aa6f4875ea4e92061f92c19402c72f76c78f4"
+      }
+    },
+    {
+      "person_id": "jogli-father-of-bukki",
+      "name": "Jogli",
+      "reference": "Numbers 34:22",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/jogli-father-of-bukki/mature-adult/v001/original.png",
+        "version_id": "xuVDx4aXPbj4UB7PFyFO2.afWOAO1KQp",
+        "bytes": 3653995,
+        "sha256": "2993bb4f394be375a926fddecea90086a2da1c718443dd890bb06b4cac14e2ea",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/receipts/jogli-father-of-bukki.json",
+        "sha256": "48e2867d16265081d6be6a873b2510ec3c060d6853f9d8d39ac50fba685e0da2"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/charges/jogli-father-of-bukki.json",
+        "sha256": "c304bbe177a056d2b256d2407426f6bd927141fb671a6df1d9875cacb8bfdb00"
+      }
+    },
+    {
+      "person_id": "hanniel-son-of-ephod",
+      "name": "Hanniel",
+      "reference": "Numbers 34:23",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/hanniel-son-of-ephod/mature-adult/v001/original.png",
+        "version_id": "XkbWEB_VXAxvm90IKo1R2oyIStcNE1oJ",
+        "bytes": 3402789,
+        "sha256": "15e7a38c07025e3835a2f5fa07a6aee807dd9fa2180ff29c787bb7e0b4f6b8eb",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/receipts/hanniel-son-of-ephod.json",
+        "sha256": "6840ddc8a86dac858610be122348fab9f899d28cd517e551e2f313c3ecbac7bc"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/charges/hanniel-son-of-ephod.json",
+        "sha256": "fedc4a27cb351cec188f621b443ce68b4f560c26683b6239e67f0f8b80285665"
+      }
+    },
+    {
+      "person_id": "ephod-father-of-hanniel",
+      "name": "Ephod",
+      "reference": "Numbers 34:23",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/ephod-father-of-hanniel/mature-adult/v001/original.png",
+        "version_id": "Eaq4XqTatADeOclXzAZ3AbUP2mcX8Wk2",
+        "bytes": 3581595,
+        "sha256": "c77304abf755a86026948f7b84e79a92cfb764138e8ceb2b2c8bb666f5706068",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/receipts/ephod-father-of-hanniel.json",
+        "sha256": "27c6f01c534245d9f5b830385a1b7693594fcb55f636489286dd9ddf25c7f334"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/charges/ephod-father-of-hanniel.json",
+        "sha256": "8d205658c2737c533ca961ef20ef6f14ea554450ee60bf67f124497bcf94c8f2"
+      }
+    },
+    {
+      "person_id": "kemuel-son-of-shiphtan",
+      "name": "Kemuel",
+      "reference": "Numbers 34:24",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/kemuel-son-of-shiphtan/mature-adult/v001/original.png",
+        "version_id": "irTzwMzn15vxvzjoa.4k_vD9bD6Vh3Yd",
+        "bytes": 3664392,
+        "sha256": "eed7defbf8a873140f58a8977c67d1bcc810d3214c6017f2b5ab19ff0d1b61c3",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/receipts/kemuel-son-of-shiphtan.json",
+        "sha256": "382e0af5f403c72a09e529002388b511c80a814c55a7a4f7b83de507b867c6de"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/charges/kemuel-son-of-shiphtan.json",
+        "sha256": "a4c316809d41f0ce10f0f5e48a1c5421663e2a33deb61c28b61a649fee4d1567"
+      }
+    },
+    {
+      "person_id": "shiphtan-father-of-kemuel",
+      "name": "Shiphtan",
+      "reference": "Numbers 34:24",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/shiphtan-father-of-kemuel/mature-adult/v001/original.png",
+        "version_id": "clvzG3_H7F6oahGOvc.26XYGUamUb_OS",
+        "bytes": 3741544,
+        "sha256": "10d731e085f7716785367abd70115abc91f1bacc2d3c4a95118711aa92d4e063",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/receipts/shiphtan-father-of-kemuel.json",
+        "sha256": "15794542f0038b3f9df4ed783714c091e96e203a3a4115c30048f8e1f61c5837"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elidad-shiphtan/charges/shiphtan-father-of-kemuel.json",
+        "sha256": "9516aa053c64804b97ab842e720d0e8fd53036130240923337b0fa8cfe49e242"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/elidad-son-of-chislon-key/v001/original.png",
+      "size": 3245791,
+      "sha256": "1e3d78ef1836b3fa1b86765fb4c1087efc2f2117afe17d2e3b8d9c8e83728443",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "wZW7bv7cKlxjD8OBL.XK3BuxhUaw.8DD",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/elidad-son-of-chislon-key/v001/original.png",
+        "version_id": "wZW7bv7cKlxjD8OBL.XK3BuxhUaw.8DD",
+        "bytes": 3245791,
+        "sha256": "1e3d78ef1836b3fa1b86765fb4c1087efc2f2117afe17d2e3b8d9c8e83728443",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "647a1a1f-d869-4ed1-80e5-1231983e455d",
+        "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+        "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c",
+        "issuer_commit": "38ec99c49ffa8724ca3121943d5c80fa98a7adca",
+        "issuer_run": 52078334376,
+        "ticket_sha256": "a97cae77d4be730376e8b0ea50a5327bc6b6397f174923c57da8e466bcb11bf5",
+        "verification_run": 52078583473,
+        "verification_commit": "cb8f8ec390528ce8089909bb308ba4d1c16e0488",
+        "verification_request_sha256": "1870516b9a652a43a9ba195ea7b2853d9fa8a02eb5e34a01f27d9b8ebe91376d"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/chislon-father-of-elidad-key/v001/original.png",
+      "size": 3412469,
+      "sha256": "ec98956536b2fdcfd5be8bfd4311c14d2145435ddf9ad14f4fc75d9cb36eef0b",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "ltNNv3bIfnp0RcVfVpa3Lnf_aHZlgQNx",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/chislon-father-of-elidad-key/v001/original.png",
+        "version_id": "ltNNv3bIfnp0RcVfVpa3Lnf_aHZlgQNx",
+        "bytes": 3412469,
+        "sha256": "ec98956536b2fdcfd5be8bfd4311c14d2145435ddf9ad14f4fc75d9cb36eef0b",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "0d55b409-e54a-4f1a-a696-617e1aaef1be",
+        "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+        "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c",
+        "issuer_commit": "d9317cd9c75a66e56398e50979b94f2669299eb4",
+        "issuer_run": 52079743325,
+        "ticket_sha256": "1fa4f88698df585ee40f090e4ab7fb5d7de71a7c8a5ed3f40d329eed021eaa40",
+        "verification_run": 52079982468,
+        "verification_commit": "cb2048bc2adb1ead91eda624292fa299ac3ae18d",
+        "verification_request_sha256": "efb20329d6b1a77903436a3f901f44512e78355f4ae7ac35e0d3acf12361f4e8"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/bukki-son-of-jogli-key/v001/original.png",
+      "size": 3213373,
+      "sha256": "6c5f186a012af1bc241dfb3a67711498f71f7fc435afbdb627ea2d6ca1358d4b",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "PsPuz_AZmKMFDopC6IiAP2KV.CRzUXLM",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/bukki-son-of-jogli-key/v001/original.png",
+        "version_id": "PsPuz_AZmKMFDopC6IiAP2KV.CRzUXLM",
+        "bytes": 3213373,
+        "sha256": "6c5f186a012af1bc241dfb3a67711498f71f7fc435afbdb627ea2d6ca1358d4b",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "ad630694-fdd3-4ebb-8c66-60ef1ddba8c3",
+        "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+        "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c",
+        "issuer_commit": "203107a13131ad7809bdb8db91773648d017961c",
+        "issuer_run": 52086316583,
+        "ticket_sha256": "f105959f1754691bcfab90a96d37e14fe6199abb6947e8900b49dae29d1a8456",
+        "verification_run": 52086534739,
+        "verification_commit": "97849c045326aab380ea7f5a99bacc234d98a15a",
+        "verification_request_sha256": "79df9453131c919656ac22e26292a1116d634645a824438b2a73f39c6f104dc5"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/jogli-father-of-bukki-key/v001/original.png",
+      "size": 3280941,
+      "sha256": "bbb2cd6cc21195d0688219be1fb8c831d21e25b4e8b92f6dd9ca36b27a7712a0",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "WD4rzQFtOTA2owl4rm6GsRlj2XpBxhhR",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/jogli-father-of-bukki-key/v001/original.png",
+        "version_id": "WD4rzQFtOTA2owl4rm6GsRlj2XpBxhhR",
+        "bytes": 3280941,
+        "sha256": "bbb2cd6cc21195d0688219be1fb8c831d21e25b4e8b92f6dd9ca36b27a7712a0",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "e29ba87d-51af-4ee6-8a3c-f23afa1afdae",
+        "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+        "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c",
+        "issuer_commit": "fb66167f194e08997effef0ac354b871724d7626",
+        "issuer_run": 52086678409,
+        "ticket_sha256": "9edc0388d34fd2a3add67c7bf826fb018f29df930d3d4a13bf44c3e651effb2b",
+        "verification_run": 52086833531,
+        "verification_commit": "0d570b926bee1f917ff4229da335e64af7eb1ee5",
+        "verification_request_sha256": "cd8216d9ac19ac7cb8e3e38bdbe3ff5d0fb29ed461abf27b6bdafdfccc899d34"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/hanniel-son-of-ephod-key/v001/original.png",
+      "size": 3071202,
+      "sha256": "5daea7d9d9078e86e1153010c58645a0aa57fda5d07bf9599f3c29bacf2681e0",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "6a_UlEMICm4mgjUf6amgrWi9KVSoubK9",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/hanniel-son-of-ephod-key/v001/original.png",
+        "version_id": "6a_UlEMICm4mgjUf6amgrWi9KVSoubK9",
+        "bytes": 3071202,
+        "sha256": "5daea7d9d9078e86e1153010c58645a0aa57fda5d07bf9599f3c29bacf2681e0",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "4fd4e029-bb4b-4e5f-a94c-5792b28f9208",
+        "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+        "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c",
+        "issuer_commit": "dcef668b25ef74f3ccecc3732c276b54a1f89139",
+        "issuer_run": 52098485831,
+        "ticket_sha256": "d6a8ee39321c86e39120bb162fb62744b73d4861880b07312aefdece0fa95efc",
+        "verification_run": 52098690343,
+        "verification_commit": "651699c9151f0441d7c345f4c81877632028e1cd",
+        "verification_request_sha256": "c258ff607a8b82bde0c4a398a1b1c8fa87b5117a409df188946b68a25e39db3d"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/ephod-father-of-hanniel-key/v001/original.png",
+      "size": 3195146,
+      "sha256": "dd5e30aab987ba64c8ea478827725ec04411518464b956ee274c1a9d2fff5980",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "WrjhmpPjSuoJVjrn6acsJ1SdAqMj46NU",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/ephod-father-of-hanniel-key/v001/original.png",
+        "version_id": "WrjhmpPjSuoJVjrn6acsJ1SdAqMj46NU",
+        "bytes": 3195146,
+        "sha256": "dd5e30aab987ba64c8ea478827725ec04411518464b956ee274c1a9d2fff5980",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "076aadf2-47db-43c2-aacc-713a8e122476",
+        "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+        "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c",
+        "issuer_commit": "9ce7ff2a0f45b144bcd04877cff9cbf224d9580e",
+        "issuer_run": 52100008031,
+        "ticket_sha256": "09773776737841c5c45eb9a36e98e1a2915180b448124b64d33122bca8bc2add",
+        "verification_run": 52100182623,
+        "verification_commit": "509ac299ed2d553c3d33cc955bc555d94e69d17a",
+        "verification_request_sha256": "c0ecf255ace38d984548689f6110e96787681787423240eec7e960e642b04e55"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/kemuel-son-of-shiphtan-key/v001/original.png",
+      "size": 3295985,
+      "sha256": "a6d84252843dd8c4d62944617623a3f3a09788e67d3f093851f98aca70375232",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "FY1.lEkd60rOSPBkAGV2_E3IfgHuMkb1",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/kemuel-son-of-shiphtan-key/v001/original.png",
+        "version_id": "FY1.lEkd60rOSPBkAGV2_E3IfgHuMkb1",
+        "bytes": 3295985,
+        "sha256": "a6d84252843dd8c4d62944617623a3f3a09788e67d3f093851f98aca70375232",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "fb109d91-635d-4a53-8ad5-cdb1c0444561",
+        "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+        "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c",
+        "issuer_commit": "2a2e2afcac4286609415cd0c3e0c6fcd76deefb2",
+        "issuer_run": 52105472268,
+        "ticket_sha256": "e6068f31ac5e2e9a35cdc3c34adfe31084b05649699d62cb259022357d23c0a8",
+        "verification_run": 52105663220,
+        "verification_commit": "050ec6d4b63c941d0b0041e103534086c6eb0c76",
+        "verification_request_sha256": "ee67bb0d57beca52d76f78249ed9123116c5d1e912f30ca1b31021d0391506b2"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/shiphtan-father-of-kemuel-key/v001/original.png",
+      "size": 3322032,
+      "sha256": "9dca94821a84bddf5d421f90f8a2f227a6a9c43b2ef954693126baa85dbd9d0d",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "EFl3bSFbV8cg2itZDwq1kxTK3wAsbnqq",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/shiphtan-father-of-kemuel-key/v001/original.png",
+        "version_id": "EFl3bSFbV8cg2itZDwq1kxTK3wAsbnqq",
+        "bytes": 3322032,
+        "sha256": "9dca94821a84bddf5d421f90f8a2f227a6a9c43b2ef954693126baa85dbd9d0d",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "de733d54-1e64-4e3a-8a2a-195ba64c85aa",
+        "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+        "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c",
+        "issuer_commit": "8574bcc58be3cdc8195677b59822dd3624a29c47",
+        "issuer_run": 52105786471,
+        "ticket_sha256": "ef1f65f3012a8b208c02160df7ea40185506c89da920890d5f57006b79d66d0d",
+        "verification_run": 52105977880,
+        "verification_commit": "c438fe4cf0f92b23b59e41d261655ce549e7dc2f",
+        "verification_request_sha256": "738573cb329adf2b0b2d1bc5d7eb233f816c2fa94e0d791c0b20e84ca926cd3d"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/comparison/v001/original.jpg",
+      "size": 8084148,
+      "sha256": "935a1d7115a561fc5dcf73862a73cdf69bd2773c41768384cf0ba965b75a49ac",
+      "content_type": "image/jpeg",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "epSCz8WDy93lw2JHLCZU8bdtg5xw.omQ",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/comparison/v001/original.jpg",
+        "version_id": "epSCz8WDy93lw2JHLCZU8bdtg5xw.omQ",
+        "bytes": 8084148,
+        "sha256": "935a1d7115a561fc5dcf73862a73cdf69bd2773c41768384cf0ba965b75a49ac",
+        "content_type": "image/jpeg",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "4e69fc5f-6d78-45cd-b4a1-9d7e716a21e1",
+        "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+        "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c",
+        "issuer_commit": "2614db518711e2d2cda701441330f79a1e8633a3",
+        "issuer_run": 52106108504,
+        "ticket_sha256": "68a24199189abc0771454d1d208b430d858c87108ad6b3f2004173affaf69478",
+        "verification_run": 52106320880,
+        "verification_commit": "c0968795a6424d6020e9c58ae3b61f774d704d1f",
+        "verification_request_sha256": "454a25505ba4d6a7349a5d0bbec7fab97761e2a4428fd7484a0ceb409faa07ba"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/preview/v001/original.png",
+      "size": 1538183,
+      "sha256": "08635faab46fea61f85e4862da0093c89c6d44afba75be1649b8dcd5d7776ece",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "JRHLB2rlxpnzuAR6VRlKjTIRHIoTFOlj",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elidad-shiphtan/preview/v001/original.png",
+        "version_id": "JRHLB2rlxpnzuAR6VRlKjTIRHIoTFOlj",
+        "bytes": 1538183,
+        "sha256": "08635faab46fea61f85e4862da0093c89c6d44afba75be1649b8dcd5d7776ece",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "c5948ee7-e0fb-472c-b68c-37929748700c",
+        "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+        "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c",
+        "issuer_commit": "41cb28913b37c3915212c658961d34d057f10032",
+        "issuer_run": 52106451565,
+        "ticket_sha256": "f6f7c9ba56c7d9d7c0494b597426bf581b5fed07f796f05f690e1ca99b8fe84d",
+        "verification_run": 52106656785,
+        "verification_commit": "9922b593ae537c487897ee7af45251f18814e6ed",
+        "verification_request_sha256": "935f15be8f832300af3bae412be1ae5388a4ba8dfbe632a0693e46faf8c2f905"
+      }
+    }
+  ],
+  "owner_review": "pending"
+}
