@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "c7266a88-6433-4e5f-ab42-a00724ba7d26",
+    "nonce": "a1f110127114367cd30d33ffafa924ae994662be7327458384ed1df5c4060e57",
+    "sha256": "2f283f0c82a22f50eb3e018701fb494c45db4d7842d3e5538018f1b0f1e5c497",
+    "size": 3554303,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-elizaphan-ammihud",
+      "person_id": "elizaphan-son-of-parnach",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "d0d62f058140fcf3ed91fa9faf90b618826ddc83",
+    "source_sha256": "af442c1880b429c9af6d5cd4cb679027479cacd56c56e2ae263793951e9408cf"
+  },
+  "version_id": "VQzXfo249qkh5yh8DpLXoNi2ZEnfVzcu",
+  "issuer_commit": "8aa834e0338e1e141975c024a95d1846d82193dd",
+  "issuer_run": 52078946410,
+  "ticket_sha256": "338902d02cff97c2e61bb2afeaae5bc6a113ecfdc5762a54e11de1db15ae5904",
+  "s3_request_id": "02SABW42NYQQ8AJB"
+}
