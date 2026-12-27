@@ -29,6 +29,11 @@
       "period": "Survey of western kingdoms taken in the days of Joshua",
       "source": "Joshua 12:7, 8 and 24",
       "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+    },
+    "hebron-allotment": {
+      "period": "Hebron and the southern hill country in the allotment account",
+      "source": "Joshua 14:13, Joshua 14:15, Joshua 15:13, Joshua 15:15, Joshua 15:19",
+      "direction": "Plain woven layers and a limestone hill-country palette. Arba belongs to the earlier history of Hebron. Use simple dress for him without importing later Judahite insignia."
     }
   },
   "people": {
@@ -242,6 +247,36 @@
       "region": "western-conquest-list",
       "individual": "Close-set eyes and a tapered chin",
       "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/arba-father-of-anak": {
+      "anchor": "Joshua 14:15",
+      "region": "hebron-allotment",
+      "individual": "Level brows over deep-set eyes and a long, narrow jaw",
+      "family_note": "His own parents and siblings are unnamed. Joshua 15:13 identifies his son Anak."
+    },
+    "joshua/bohan-son-of-reuben": {
+      "anchor": "Joshua 15:6",
+      "region": "judah",
+      "individual": "Broad cheeks, low brows and a small chin",
+      "family_note": "Son of Reuben is the recorded designation. The passage leaves his generation, mother and siblings uncertain."
+    },
+    "joshua/achsah-daughter-of-caleb": {
+      "anchor": "Joshua 15:16",
+      "region": "hebron-allotment",
+      "individual": "Gently angled brows above widely spaced eyes and a tapered jaw",
+      "family_note": "Caleb is her father and Jephunneh her grandfather. Her mother and siblings are unnamed here."
+    },
+    "joshua/othniel-son-of-kenaz": {
+      "anchor": "Joshua 15:17",
+      "region": "hebron-allotment",
+      "individual": "A shallow cleft in a broad chin and a high cheek line",
+      "family_note": "Kenaz is his father. His mother is unnamed. Preserve the uncertainty about the clause linking the family to Caleb."
+    },
+    "joshua/kenaz-father-of-othniel": {
+      "anchor": "Joshua 15:17",
+      "region": "hebron-allotment",
+      "individual": "A shallow chin cleft with a long face and narrow-set eyes",
+      "family_note": "Othniel is his son. His parents are unnamed. The wording about Caleb is recorded as an open question."
     }
   },
   "links": [
@@ -272,6 +307,27 @@
       "relation": "father",
       "reference": "Joshua 7:18",
       "trait": "a slight dip in the nose bridge"
+    },
+    {
+      "child": "numbers/anak",
+      "parent": "joshua/arba-father-of-anak",
+      "relation": "father",
+      "reference": "Joshua 15:13",
+      "trait": "level brows"
+    },
+    {
+      "child": "joshua/achsah-daughter-of-caleb",
+      "parent": "numbers/caleb-son-of-jephunneh",
+      "relation": "father",
+      "reference": "Joshua 15:16",
+      "trait": "gently angled brows"
+    },
+    {
+      "child": "joshua/othniel-son-of-kenaz",
+      "parent": "joshua/kenaz-father-of-othniel",
+      "relation": "father",
+      "reference": "Joshua 15:17",
+      "trait": "a shallow cleft in the chin"
     }
   ]
 }

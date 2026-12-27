@@ -9,8 +9,8 @@
   },
   "coverage": {
     "status": "partial",
-    "through_chapter": 12,
-    "next_chapter": 13
+    "through_chapter": 15,
+    "next_chapter": 16
   },
   "chapters": {
     "1": {
@@ -60,6 +60,18 @@
     "12": {
       "verses": 24,
       "review": "Sihon and Og ruled east of Jordan in the days of Moses. The list west of Jordan numbers thirty-one kings and identifies each by his seat or domain. Several titles recall earlier campaigns. Where titles leave the individual uncertain, retain the occurrence for review."
+    },
+    "13": {
+      "verses": 33,
+      "review": "Joshua receives the charge to allot the remaining land. The eastern allotments recall Moses, Sihon, Og, five Midianite princes and Balaam. The five Philistine lords appear collectively."
+    },
+    "14": {
+      "verses": 15,
+      "review": "Eleazar and Joshua distribute the land. Caleb recalls his commission at forty and receives Hebron at eighty-five. Arba is named in the explanation of Kirjatharba."
+    },
+    "15": {
+      "verses": 63,
+      "review": "Judah’s boundary includes the stone of Bohan and the valley of the son of Hinnom. Caleb drives out the three sons of Anak. Othniel takes Kirjathsepher and marries Achsah, who obtains the upper and nether springs. The remaining list records towns and villages."
     }
   },
   "people": {
@@ -88,7 +100,23 @@
         "Joshua 11:15",
         "Joshua 11:20",
         "Joshua 11:23",
-        "Joshua 12:6"
+        "Joshua 12:6",
+        "Joshua 13:8",
+        "Joshua 13:12",
+        "Joshua 13:15",
+        "Joshua 13:21",
+        "Joshua 13:24",
+        "Joshua 13:29",
+        "Joshua 13:32",
+        "Joshua 13:33",
+        "Joshua 14:2",
+        "Joshua 14:3",
+        "Joshua 14:5",
+        "Joshua 14:6",
+        "Joshua 14:7",
+        "Joshua 14:9",
+        "Joshua 14:10",
+        "Joshua 14:11"
       ],
       "aliases": [],
       "relationships": "The former leader whose commands Joshua observes.",
@@ -212,7 +240,12 @@
         "Joshua 11:18",
         "Joshua 11:21",
         "Joshua 11:23",
-        "Joshua 12:7"
+        "Joshua 12:7",
+        "Joshua 13:1",
+        "Joshua 14:1",
+        "Joshua 14:6",
+        "Joshua 14:13",
+        "Joshua 15:13"
       ],
       "aliases": [],
       "relationships": "Son of Nun and successor to Moses.",
@@ -224,7 +257,8 @@
         "Joshua 1:1",
         "Joshua 2:1",
         "Joshua 2:23",
-        "Joshua 6:6"
+        "Joshua 6:6",
+        "Joshua 14:1"
       ],
       "aliases": [],
       "relationships": "Father of Joshua.",
@@ -234,7 +268,9 @@
       "name": "Manasseh",
       "anchors": [
         "Joshua 1:12",
-        "Joshua 4:12"
+        "Joshua 4:12",
+        "Joshua 13:31",
+        "Joshua 14:4"
       ],
       "aliases": [],
       "relationships": "Tribal ancestor. The passage refers to the tribe.",
@@ -243,7 +279,8 @@
     "reuben": {
       "name": "Reuben",
       "anchors": [
-        "Joshua 4:12"
+        "Joshua 4:12",
+        "Joshua 15:6"
       ],
       "aliases": [],
       "relationships": "Tribal ancestor. The passage refers to the tribe.",
@@ -276,7 +313,10 @@
         "Joshua 2:10",
         "Joshua 9:10",
         "Joshua 12:2",
-        "Joshua 12:5"
+        "Joshua 12:5",
+        "Joshua 13:10",
+        "Joshua 13:21",
+        "Joshua 13:27"
       ],
       "aliases": [],
       "relationships": "One of the two kings whose defeat Rahab recalls.",
@@ -287,7 +327,10 @@
       "anchors": [
         "Joshua 2:10",
         "Joshua 9:10",
-        "Joshua 12:4"
+        "Joshua 12:4",
+        "Joshua 13:12",
+        "Joshua 13:30",
+        "Joshua 13:31"
       ],
       "aliases": [],
       "relationships": "One of the two kings whose defeat Rahab recalls.",
@@ -1157,6 +1200,301 @@
         },
         "continuity": "Retain the individual facial landmarks in later views."
       }
+    },
+    "evi-king-of-midian": {
+      "name": "Evi",
+      "anchors": [
+        "Joshua 13:21"
+      ],
+      "aliases": [],
+      "relationships": "One of the five Midianite kings killed in the campaign.",
+      "profile_ref": "numbers-v1.json#/people/evi-king-of-midian"
+    },
+    "rekem-king-of-midian": {
+      "name": "Rekem",
+      "anchors": [
+        "Joshua 13:21"
+      ],
+      "aliases": [],
+      "relationships": "One of the five Midianite kings killed in the campaign.",
+      "profile_ref": "numbers-v1.json#/people/rekem-king-of-midian"
+    },
+    "zur-king-of-midian": {
+      "name": "Zur",
+      "anchors": [
+        "Joshua 13:21"
+      ],
+      "aliases": [],
+      "relationships": "One of the five Midianite kings killed in the campaign.",
+      "profile_ref": "numbers-v1.json#/people/zur-king-of-midian"
+    },
+    "hur-king-of-midian": {
+      "name": "Hur",
+      "anchors": [
+        "Joshua 13:21"
+      ],
+      "aliases": [],
+      "relationships": "One of the five Midianite kings killed in the campaign.",
+      "profile_ref": "numbers-v1.json#/people/hur-king-of-midian"
+    },
+    "reba-king-of-midian": {
+      "name": "Reba",
+      "anchors": [
+        "Joshua 13:21"
+      ],
+      "aliases": [],
+      "relationships": "One of the five Midianite kings killed in the campaign.",
+      "profile_ref": "numbers-v1.json#/people/reba-king-of-midian"
+    },
+    "balaam-son-of-beor": {
+      "name": "Balaam",
+      "anchors": [
+        "Joshua 13:22"
+      ],
+      "aliases": [],
+      "relationships": "Son of Beor summoned from Pethor. Rides toward Balak and speaks the words given to him. Describes his vision in the parable. Killed in the campaign; Moses attributes the counsel at Peor to Balaam.",
+      "profile_ref": "numbers-v1.json#/people/balaam-son-of-beor"
+    },
+    "beor-father-of-balaam": {
+      "name": "Beor",
+      "anchors": [
+        "Joshua 13:22"
+      ],
+      "aliases": [],
+      "relationships": "Named as father of Balaam in the summons and the parables. Named father of Balaam.",
+      "profile_ref": "numbers-v1.json#/people/beor-father-of-balaam"
+    },
+    "jair-son-of-manasseh": {
+      "name": "Jair",
+      "anchors": [
+        "Joshua 13:30"
+      ],
+      "aliases": [],
+      "relationships": "Called son of Manasseh; takes the small towns and calls them Havothjair.",
+      "profile_ref": "numbers-v1.json#/people/jair-son-of-manasseh"
+    },
+    "machir": {
+      "name": "Machir",
+      "anchors": [
+        "Joshua 13:31"
+      ],
+      "aliases": [],
+      "relationships": "Named in the allotment record.",
+      "profile_ref": "genesis-v1.json#/people/machir"
+    },
+    "eleazar": {
+      "name": "Eleazar",
+      "anchors": [
+        "Joshua 14:1"
+      ],
+      "aliases": [],
+      "relationships": "Son of Aaron and Elisheba; husband of a daughter of Putiel and father of Phinehas.",
+      "profile_ref": "exodus-v1.json#/people/eleazar"
+    },
+    "joseph": {
+      "name": "Joseph",
+      "anchors": [
+        "Joshua 14:4"
+      ],
+      "aliases": [],
+      "relationships": "Named in the allotment record.",
+      "profile_ref": "genesis-v1.json#/people/joseph"
+    },
+    "ephraim": {
+      "name": "Ephraim",
+      "anchors": [
+        "Joshua 14:4"
+      ],
+      "aliases": [],
+      "relationships": "Named in the allotment record.",
+      "profile_ref": "genesis-v1.json#/people/ephraim"
+    },
+    "caleb-son-of-jephunneh": {
+      "name": "Caleb",
+      "anchors": [
+        "Joshua 14:6",
+        "Joshua 14:7",
+        "Joshua 14:8",
+        "Joshua 14:9",
+        "Joshua 14:10",
+        "Joshua 14:11",
+        "Joshua 14:12",
+        "Joshua 14:13",
+        "Joshua 14:14",
+        "Joshua 15:13",
+        "Joshua 15:14",
+        "Joshua 15:15",
+        "Joshua 15:16",
+        "Joshua 15:17",
+        "Joshua 15:18",
+        "Joshua 15:19"
+      ],
+      "aliases": [],
+      "relationships": "Son of Jephunneh; sent to search Canaan for Judah. Urges taking possession and survives with Joshua. Represents Judah in the land division.",
+      "profile_ref": "numbers-v1.json#/people/caleb-son-of-jephunneh"
+    },
+    "jephunneh-father-of-caleb": {
+      "name": "Jephunneh",
+      "anchors": [
+        "Joshua 14:6",
+        "Joshua 14:13",
+        "Joshua 14:14",
+        "Joshua 15:13"
+      ],
+      "aliases": [],
+      "relationships": "Named father of Caleb, who represents Judah.",
+      "profile_ref": "numbers-v1.json#/people/jephunneh-father-of-caleb"
+    },
+    "anak": {
+      "name": "Anak",
+      "anchors": [
+        "Joshua 15:13",
+        "Joshua 15:14"
+      ],
+      "aliases": [],
+      "relationships": "Named ancestor of Ahiman, Sheshai and Talmai; the explorers refer to his descendants in their report.",
+      "profile_ref": "numbers-v1.json#/people/anak"
+    },
+    "sheshai-child-of-anak": {
+      "name": "Sheshai",
+      "anchors": [
+        "Joshua 15:14"
+      ],
+      "aliases": [],
+      "relationships": "Named among the children of Anak at Hebron.",
+      "profile_ref": "numbers-v1.json#/people/sheshai-child-of-anak"
+    },
+    "ahiman-child-of-anak": {
+      "name": "Ahiman",
+      "anchors": [
+        "Joshua 15:14"
+      ],
+      "aliases": [],
+      "relationships": "Named among the children of Anak at Hebron.",
+      "profile_ref": "numbers-v1.json#/people/ahiman-child-of-anak"
+    },
+    "talmai-child-of-anak": {
+      "name": "Talmai",
+      "anchors": [
+        "Joshua 15:14"
+      ],
+      "aliases": [],
+      "relationships": "Named among the children of Anak at Hebron.",
+      "profile_ref": "numbers-v1.json#/people/talmai-child-of-anak"
+    },
+    "arba-father-of-anak": {
+      "name": "Arba",
+      "anchors": [
+        "Joshua 14:15",
+        "Joshua 15:13"
+      ],
+      "aliases": [],
+      "relationships": "Associated with the former name of Hebron. Father of Anak.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Level brows over deep-set eyes and a long, narrow jaw",
+          "hair": "Dark waves greying at the temples",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Older adult with a lean frame",
+          "clothing": "Undyed wool mantle"
+        },
+        "continuity": "Keep the individual face and hairline consistent. Physical details are editorial."
+      }
+    },
+    "bohan-son-of-reuben": {
+      "name": "Bohan",
+      "anchors": [
+        "Joshua 15:6"
+      ],
+      "aliases": [],
+      "relationships": "Named in the boundary marker called the stone of Bohan the son of Reuben.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad cheeks, low brows and a small chin",
+          "hair": "Close dark curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult with a compact frame",
+          "clothing": "Plain woven tunic"
+        },
+        "continuity": "Keep the individual face and hairline consistent. Physical details are editorial."
+      }
+    },
+    "achsah-daughter-of-caleb": {
+      "name": "Achsah",
+      "anchors": [
+        "Joshua 15:16",
+        "Joshua 15:17",
+        "Joshua 15:18",
+        "Joshua 15:19"
+      ],
+      "aliases": [],
+      "relationships": "Daughter of Caleb and wife of Othniel. She asks her father for springs.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Gently angled brows above widely spaced eyes and a tapered jaw",
+          "hair": "Dark hair loosely gathered behind her ears",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult woman of medium build",
+          "clothing": "Sand-coloured woven mantle"
+        },
+        "continuity": "Keep the individual face and hairline consistent. Physical details are editorial."
+      }
+    },
+    "othniel-son-of-kenaz": {
+      "name": "Othniel",
+      "anchors": [
+        "Joshua 15:17"
+      ],
+      "aliases": [],
+      "relationships": "Son of Kenaz and husband of Achsah. He takes Kirjathsepher.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "A shallow cleft in a broad chin and a high cheek line",
+          "hair": "Dense black curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Adult with broad shoulders",
+          "clothing": "Muted brown wool mantle"
+        },
+        "continuity": "Keep the individual face and hairline consistent. Physical details are editorial."
+      }
+    },
+    "kenaz-father-of-othniel": {
+      "name": "Kenaz, father of Othniel",
+      "anchors": [
+        "Joshua 15:17"
+      ],
+      "aliases": [],
+      "relationships": "Father of Othniel. Keep distinct from the Genesis Kenaz.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "A shallow chin cleft with a long face and narrow-set eyes",
+          "hair": "Short grey curls",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Older adult of slight build",
+          "clothing": "Plain russet outer garment"
+        },
+        "continuity": "Keep the individual face and hairline consistent. Physical details are editorial."
+      }
     }
   },
   "identity_notes": [
@@ -1327,6 +1665,34 @@
         "Joshua 12:24"
       ],
       "decision": "Ai beside Bethel and Bethel have separate kings. Dor and the nations of Gilgal each have one listed ruler. Preserve each as an individual office within the total of thirty-one."
+    },
+    {
+      "references": [
+        "Joshua 13:3",
+        "Joshua 13:7",
+        "Joshua 13:14",
+        "Joshua 13:15",
+        "Joshua 13:24",
+        "Joshua 13:29",
+        "Joshua 13:31"
+      ],
+      "decision": "Five Philistine lords are described collectively. Tribal allotments describe families. The wording about Machir names Manasseh as his father."
+    },
+    {
+      "references": [
+        "Joshua 13:21",
+        "Joshua 13:22",
+        "Joshua 13:26"
+      ],
+      "decision": "The five named princes correspond to the Midianite kings of Numbers 31:8. Keep the separate Zur identity question open. Beor is Balaam’s father. The border of Debir is geographical."
+    },
+    {
+      "references": [
+        "Joshua 15:6",
+        "Joshua 15:8",
+        "Joshua 15:17"
+      ],
+      "decision": "The stone names Bohan son of Reuben. His precise generation remains uncertain. The Hinnom references name a valley and supply no independent biography of Hinnom or the son. Preserve both occurrences for review. Othniel is explicitly the son of Kenaz. Leave the attachment of the brother-of-Caleb phrase open."
     }
   ]
 }

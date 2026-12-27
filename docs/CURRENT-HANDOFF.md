@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Elidad–Shiphtan originals complete
+
+000003 started at 05:54:44 UTC. The authenticated Git Data endpoint returned the private coordination commit, including its tree and single parent. The lock was acquired and confirmed. Both green main heads had matching manifests and policy files. All six earlier receipt records matched successful first-attempt main signers and exact-version verifier evidence. The native lossless test, private probe archive and regional HEAD passed.
+
+| Original | Private signer | Independent verifier | Receipt |
+| --- | --- | --- | --- |
+| Kemuel son of Shiphtan | [52066126906](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52066126906) | [52066267412](https://github.com/bentlema/bible-visual-guide/actions/runs/52066267412) | [d4f836c](https://github.com/bentlema/bible-visual-guide/commit/d4f836c00aa3bc0ec9d3bbcf7aa6021be5310ae9) |
+| Shiphtan father of Kemuel | [52066608711](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52066608711) | [52066755176](https://github.com/bentlema/bible-visual-guide/actions/runs/52066755176) | [292780e](https://github.com/bentlema/bible-visual-guide/commit/292780e1b642f127fd28650a1822330de43edb1f) |
+
+Two charges, two native calls, two preserved PNGs, two tickets, two conditional PUTs and two independently verified saves. Native calls through original-byte preservation and decode took 45.4 and 45.8 seconds. Full pair time was about ten minutes from charge preparation at 05:58 UTC through green receipt checks at 06:08 UTC. For automatic verification, discover the live workflow name “Verify a production asset automatically” and inspect the successful “verify / readback” job.
+
+Elidad–Shiphtan is 8/8. The authenticated offline publisher snapshot and eight-member read proposal validated. No batch read was issued, no derived slot was charged and no checkpoint exists for this scope. Refresh the offline proposal against live heads before staging. Publication is the next turn. Elizaphan–Ammihud is 0/8, with Elizaphan and Parnach first. The review backlog has no pending owner decisions. Evi–Ammihud remains finalized and approved.
+
+Reviewed all 111 verses of Joshua 13–15 in the pinned PCE. Five new editorial profiles bring Joshua to 41. Family notes identify Arba as Anak’s father, Caleb as Achsah’s father and Kenaz as Othniel’s father. Bohan’s generation and the attachment of the brother-of-Caleb clause remain open. The Numbers 31 Midianite identities carry forward with the existing Zur hold. Inventory covers 202/929 chapters. Resume at Joshua 16.
+
 ## December 27, 2026 UTC · Hanniel and Ephod saved
 
 000003 started at 03:54:44 UTC. Both approved manifests matched on green heads. The prior four receipts matched the first-attempt signers and exact-version verifiers. The private transport probe, lossless native transfer and first regional HEAD passed.
