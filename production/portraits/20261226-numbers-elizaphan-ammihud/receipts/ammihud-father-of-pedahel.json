@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "ammihud-father-of-pedahel",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-elizaphan-ammihud-ammihud-father-of-pedahel-v1",
+  "charge_sha256": "da3c5f5b5434dd38175697e1826912272dd5bf83bdda0f4c947f9b4b3ac47bf9",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/c7bf6ae7f8a9591ab02bd53badb7b58b1fd635b4",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/ammihud-father-of-pedahel/mature-adult/v001/original.png",
+    "version_id": "aNiM.OknhW4wNW5zpMUNr6auOjpVqmsF",
+    "bytes": 3752575,
+    "sha256": "b97bea4b0414a049de0a5d3ad1dd68d4c673e3bcec56044d0624a0e984880201",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/ammihud-father-of-pedahel/mature-adult/v001/original.png",
+    "version_id": "aNiM.OknhW4wNW5zpMUNr6auOjpVqmsF",
+    "bytes": 3752575,
+    "sha256": "b97bea4b0414a049de0a5d3ad1dd68d4c673e3bcec56044d0624a0e984880201",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "3ac3c53a-fc92-4d2b-bbfa-8c366ebdda6b",
+    "source_commit": "c7bf6ae7f8a9591ab02bd53badb7b58b1fd635b4",
+    "source_sha256": "da3c5f5b5434dd38175697e1826912272dd5bf83bdda0f4c947f9b4b3ac47bf9",
+    "issuer_commit": "6159003e04004e8d184f0d514a14172aaad4284e",
+    "issuer_run": 52099436791,
+    "ticket_sha256": "f1f4e709b8109a3918f75811f44e71c51f2154b095e9bb4da335338406f30fef",
+    "verification_run": 52099618525,
+    "verification_commit": "5dfbce4eebad0129298035832df550cce24db870",
+    "verification_request_sha256": "7e54727ab99db5e56b2a1d25d0f89f620ddaee15fc89af394c1a37f22d652f5a"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T11:12:11.848487+00:00"
+}
