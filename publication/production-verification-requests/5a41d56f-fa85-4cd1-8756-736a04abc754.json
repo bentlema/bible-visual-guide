@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "5a41d56f-fa85-4cd1-8756-736a04abc754",
+    "nonce": "48a18d23cc8a0c1cae3fd4013132ddeaecbc136de9ea65c20b48af18f2e5bf07",
+    "sha256": "f9ee2d025524ad463361532f5ec3ad664c51cd0a7b34e37275b082cd1b160cce",
+    "size": 3743636,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-rahab-king-of-ai",
+      "person_id": "mother-of-rahab",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "b65042b8f4ede6b20bb00ded2019d8e60e0ff6ef",
+    "source_sha256": "da00c38d661bf35612d3820850fd688198e0e322bfa410d8b5940a391f9322a5"
+  },
+  "version_id": "_EsQVy9XDhVrnRA.DEY.h9RMbUZy_AhR",
+  "issuer_commit": "3b2635247232a8c2ef60b9213bc88b7b65c96b0e",
+  "issuer_run": 52178776850,
+  "ticket_sha256": "ca0f707ec9b7e587dd914335777785ef5711eff2c5d7763a5709c603e6e67b44",
+  "s3_request_id": "NYHG8S3NNG294JFP"
+}
