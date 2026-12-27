@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "1a5b4870-72a9-4944-85b8-f81fa470f3d8",
+    "nonce": "c1924df410c7b7380c6e1e3a45e95c38ae80590bff90369689ecbe4c1030ea13",
+    "sha256": "8f6a9b3b57bf7430af184fc325e6f8be768b108d4e18859e826d915b6547168d",
+    "size": 3611002,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-elizaphan-ammihud",
+      "person_id": "pedahel-son-of-ammihud",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "c7bf6ae7f8a9591ab02bd53badb7b58b1fd635b4",
+    "source_sha256": "3f632c9c50f522f5fcdd78851bf016fe42f033a7ab0f91bd6315e6ba286e2a83"
+  },
+  "version_id": "AK4KuW9xDodAHRcPILg7PvNB8IONLQHL",
+  "issuer_commit": "952db68d007051f663fdcf265898f980963e8dbd",
+  "issuer_run": 52099099028,
+  "ticket_sha256": "aa3da7dbc33114e84edae91704e7ea5145a71a34e9e7143f80c3541af7ee0497",
+  "s3_request_id": "RS1WKMYAK5AEWJFE"
+}
