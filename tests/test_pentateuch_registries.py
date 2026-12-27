@@ -5,6 +5,8 @@ from collections import defaultdict
 from pathlib import Path
 import unittest
 
+from scripts.portrait_targets import targets, reviewed
+
 
 ROOT = Path(__file__).resolve().parents[1]
 REGISTRY = ROOT / "art-direction/character-registry"
@@ -26,27 +28,25 @@ class BookInventoryTests(unittest.TestCase):
         claims = json.loads((REGISTRY / "identity-claims-v1.json").read_text())
         claim_ids = {claim["id"] for claim in claims["claims"]}
         origins = {}
-        for book, code in (("Genesis", "Ge"), ("Exodus", "Ex"), ("Leviticus", "Le"),
-                           ("Numbers", "Nu"), ("Deuteronomy", "De")):
-            path = REGISTRY / f"{book.lower()}-v1.json"
-            if not path.exists():
+        books = targets()
+        expected = {b["token"] + "-v1.json" for b in books}
+        for path in REGISTRY.glob("*-v1.json"):
+            if "book" in json.loads(path.read_text()):
+                self.assertIn(path.name, expected)
+        for target in books:
+            book, code = target["name"], target["code"]
+            path = REGISTRY / (target["token"] + "-v1.json")
+            data = json.loads(path.read_text()) if path.exists() else None
+            counts = {ch: len(v) for (b, ch), v in verses.items() if b == code}
+            reviewed(target, data, counts)
+            if data is None:
                 continue
-            data = json.loads(path.read_text())
+            self.assertLessEqual(path.stat().st_size, 512 * 1024, "Publisher file limit")
             if book in ("Genesis", "Exodus"):
                 for key in data["people"]:
                     origins.setdefault(key, path.name)
                 continue
             with self.subTest(book=book):
-                self.assertEqual(data["source"]["sha256"], digest)
-                self.assertEqual(data["source"]["path"], str(source.relative_to(ROOT)))
-                total = sum(len(v) for (b, _), v in verses.items() if b == code)
-                self.assertEqual(data["source"]["verses"], total)
-                last = data["coverage"]["through_chapter"]
-                self.assertEqual(set(map(int, data["chapters"])), set(range(1, last + 1)))
-                if data["coverage"]["status"] == "complete":
-                    self.assertEqual(last, max(ch for b, ch in verses if b == code))
-                else:
-                    self.assertEqual(data["coverage"]["next_chapter"], last + 1)
                 scanned = set()
                 for chapter, item in data["chapters"].items():
                     actual = verses[code, int(chapter)]
@@ -54,6 +54,8 @@ class BookInventoryTests(unittest.TestCase):
                     self.assertTrue(item["review"].strip())
                     scanned.update(f"{book} {chapter}:{verse}" for verse in actual)
                 for note in data["identity_notes"]:
+                    own = {a for a in note.get("references", []) if a.startswith(book + " ")}
+                    self.assertLessEqual(own, scanned)
                     if "claim_id" in note:
                         self.assertIn(note["claim_id"], claim_ids)
                 for key, person in data["people"].items():
@@ -65,5 +67,6 @@ class BookInventoryTests(unittest.TestCase):
                             self.assertNotIn("profile", person)
                         else:
                             self.assertNotIn("profile_ref", person)
+                            self.assertLessEqual(len(key + "-key"), 120)
                             self.assertTrue(person["profile"]["appearance_is_artistic_inference"])
                             origins[key] = path.name
