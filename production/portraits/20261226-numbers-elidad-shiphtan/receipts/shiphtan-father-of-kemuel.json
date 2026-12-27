@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "shiphtan-father-of-kemuel",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-elidad-shiphtan-shiphtan-father-of-kemuel-v1",
+  "charge_sha256": "9516aa053c64804b97ab842e720d0e8fd53036130240923337b0fa8cfe49e242",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/45f2e0f765be4b3935942992472508c055ab3829",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/shiphtan-father-of-kemuel/mature-adult/v001/original.png",
+    "version_id": "clvzG3_H7F6oahGOvc.26XYGUamUb_OS",
+    "bytes": 3741544,
+    "sha256": "10d731e085f7716785367abd70115abc91f1bacc2d3c4a95118711aa92d4e063",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/shiphtan-father-of-kemuel/mature-adult/v001/original.png",
+    "version_id": "clvzG3_H7F6oahGOvc.26XYGUamUb_OS",
+    "bytes": 3741544,
+    "sha256": "10d731e085f7716785367abd70115abc91f1bacc2d3c4a95118711aa92d4e063",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "a19604ba-a4f6-41b1-b6c8-64d38fdcdbbf",
+    "source_commit": "45f2e0f765be4b3935942992472508c055ab3829",
+    "source_sha256": "9516aa053c64804b97ab842e720d0e8fd53036130240923337b0fa8cfe49e242",
+    "issuer_commit": "d942efea75a475d2379d6e03afe17ac5e5a33e93",
+    "issuer_run": 52066608711,
+    "ticket_sha256": "274ce02ac57781eaceb68f8345599b4d532ccd74c8ac33f2e3fd83491f9b6a52",
+    "verification_run": 52066755176,
+    "verification_commit": "f96bb6bced8a1222f3adb8cc2a332d7f3ff834be",
+    "verification_request_sha256": "f7915d8bd6a9eec18c1280830d0210f5dfbd553b215f09351ca2fd7ce3c681a8"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T06:07:33.819670+00:00"
+}
