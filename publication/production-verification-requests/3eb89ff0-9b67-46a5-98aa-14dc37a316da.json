@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "3eb89ff0-9b67-46a5-98aa-14dc37a316da",
+    "nonce": "47899e9df18fc7e3f30954261cd80cabe30142689d7f16650f39c0f9573cf8d0",
+    "sha256": "9ae510a21d3ab8498d764a636524c39cbeaa9bde38a070f2dd8916d63299faa2",
+    "size": 3502122,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-rahab-king-of-ai",
+      "person_id": "king-of-jericho",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "3363b38600cd90ec4e5e001e4086efcd6acb7bb0",
+    "source_sha256": "fc568f74fbf31dd68f6e8fac54aa1c6a7cc7187fb893a285ceb6a1f16429c552"
+  },
+  "version_id": "tJquKM5OeCFz_Y1SG6JgJsoGtW29s05B",
+  "issuer_commit": "dd8555d01980b0792aec48e15f4253cc98c86aa6",
+  "issuer_run": 52171252859,
+  "ticket_sha256": "14c4c86a58abbbef79b73d6b5fdcb9bd862fb5b23331a9199389169b067cdc71",
+  "s3_request_id": "NCPH52VMN7NN6JQ4"
+}
