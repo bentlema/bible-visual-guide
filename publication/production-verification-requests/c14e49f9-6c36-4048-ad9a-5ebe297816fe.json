@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "c14e49f9-6c36-4048-ad9a-5ebe297816fe",
+    "nonce": "cc48f30354a9bcbe9127be920a328bd5da42a145747cda94e4db5a160a30f7bf",
+    "sha256": "c5c9dd84430f0ef842a79d31d13a7087186badba7f99160e00e7468a8ac0605c",
+    "size": 3875117,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-elidad-shiphtan",
+      "person_id": "chislon-father-of-elidad",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "b683fe8ddf11f07099ec7eadd0ea518c0885774b",
+    "source_sha256": "1b258f4dc181b083bd022d3d7935610c90b84f5b60216596916213cd6868a70c"
+  },
+  "version_id": "lF2f5mujPqhpih8bwnprfUX8Q_VHbKka",
+  "issuer_commit": "9bacc4e84025d0bfcdeb898750876a758c787f85",
+  "issuer_run": 52041922983,
+  "ticket_sha256": "1d82709bde29f2d12f469d294d58e807ad3f78ef092ceb4fef8c9daf9127602d",
+  "s3_request_id": "SRY0GEFQXXGM2GEB"
+}
