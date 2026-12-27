@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "94d322a6-861f-4f93-9a4b-018dd0627dac",
+    "nonce": "024782c34f22c109069427ae47dc3c8740925fededbe8db58e6c95f09810eaab",
+    "sha256": "466493f8ba10f611dfab968afdf8c3cf7f8f0ac7324810c80a9696fff60c76ed",
+    "size": 3637312,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-elizaphan-ammihud",
+      "person_id": "shelomi-father-of-ahihud",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "d4ffe74f329ca5b6edfff952f4a7e100e7459128",
+    "source_sha256": "c16ace04ae27ed18f84644a321335323a52fab8fafe4ab43930cac81a95543eb"
+  },
+  "version_id": "dBidQxaN7wC9LmOPiKZQwt30vRkUX9K_",
+  "issuer_commit": "b1b2705c755ee35dd89e4dcfc1cb20dff29a628f",
+  "issuer_run": 52092230838,
+  "ticket_sha256": "465b78a424a7a7fb0ef56a77b011f1438805c956c4112e86c7cba8d3173a8b60",
+  "s3_request_id": "CEX8ZTHZX0QA762Q"
+}
