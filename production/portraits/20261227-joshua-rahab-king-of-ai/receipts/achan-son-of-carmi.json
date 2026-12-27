@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "achan-son-of-carmi",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-achan-son-of-carmi-v1",
+  "charge_sha256": "f08621af247d63f137bf0650af1b90adfc8cfb7f0f5726d066258aee3e6d6d80",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/1d7a88b67a8af58282e747f21083bf43799c1fba",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/achan-son-of-carmi/mature-adult/v001/original.png",
+    "version_id": "k6AmGvgRGfUNsEldup4l.FybvqqSNJqx",
+    "bytes": 3584070,
+    "sha256": "a82a1a3df212a360411df85689f9c921175d5bc71fa2342c744126278a09cf29",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/achan-son-of-carmi/mature-adult/v001/original.png",
+    "version_id": "k6AmGvgRGfUNsEldup4l.FybvqqSNJqx",
+    "bytes": 3584070,
+    "sha256": "a82a1a3df212a360411df85689f9c921175d5bc71fa2342c744126278a09cf29",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "80cb6d22-b8ed-4eed-97ba-041dab5029cf",
+    "source_commit": "1d7a88b67a8af58282e747f21083bf43799c1fba",
+    "source_sha256": "f08621af247d63f137bf0650af1b90adfc8cfb7f0f5726d066258aee3e6d6d80",
+    "issuer_commit": "75d3fcd80587be3b6e0802a0a4a793e617fc0fab",
+    "issuer_run": 52185301265,
+    "ticket_sha256": "0aa892c1a93a5e8564246ce7ae04831ae0686b815cfc5c28d57df58e80d254fa",
+    "verification_run": 52185534521,
+    "verification_commit": "1150189a1749f76d1bf714bb2c42a2dbacbfa7b1",
+    "verification_request_sha256": "d36baf993ee08f1b1d6d3e5552348e4b29094b5966954c47e91d9589ece542c5"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T23:08:39.574317+00:00"
+}
