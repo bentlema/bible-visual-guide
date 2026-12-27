@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Coordinator lock lookup
+
+At 18:23 UTC the private lock was released. The prior guard and validator on bf7d076 passed. The summarized commit lookup omitted required fields. Both authenticated [snapshot routes](S3-RESUME.md#authenticated-snapshot) returned identical evidence on a read-only rehearsal. Hourly 000003 should use that procedure for acquisition and release. Preserve the current release and all 16 original receipts. Reconcile the eight verified keys against live histories and restore the Elizaphan–Ammihud checkpoint. Comparison and preview are next, followed by the final receipt. Do not repeat the batch read.
+
 ## December 27, 2026 UTC · Elidad approvals and Elizaphan publication
 
 000003 started at 14:54:44 UTC. Mark’s December 27 selection “Approve Elidad through Shiphtan” was recorded at f69b8d39eda751ff57ffd541674c6a9a2f63c729. Full main validation passed. The decision binds exactly the eight v001 originals in packet receipt e2ee5b961ba680153b8a012692aa683bac524938. The cross-release inbox has zero pending owner decisions. Evi–Ammihud remains approved.

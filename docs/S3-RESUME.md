@@ -4,17 +4,27 @@
 
 ## Single writer
 
-000003 keeps its hourly schedule. The scheduler has no exposed runtime control. Treat 45 minutes as an upper planning limit for a run publishing a sheet, subject to the actual platform limit. Keep the 25-minute generation plan, 24-call aggregate ceiling, existing daily and provider limits, eight per roster, reviewed releases and all holds. The publication budget includes preflight and is never added to the generation budget.
+000003 keeps its hourly schedule. The scheduler has no exposed runtime control. Plan at most 27 minutes for a sheet run including closeout. Reserve three minutes and start closeout by minute 24 or earlier if required. Keep the 25-minute generation plan, 24-call aggregate ceiling, existing daily and provider limits, eight per roster, reviewed releases and all holds. The publication budget includes preflight and is never added to the generation budget.
 
-Use actual UTC start including preflight. For scheduled runs use scheduled_for + 60 minutes as the next distinct slot even when started early. Ignore a displayed next_run_time equal to this run's own slot. For manual runs use the next scheduled slot after start. If metadata is ambiguous reconcile peek run IDs and UTC schedule before starting work. Cap each phase at the earliest of its start-relative planning deadline (25 or 45 minutes from run start), hard platform deadline if known and next distinct slot. Recheck remaining time before each transaction including closeout. Never reset the clock.
+Use actual UTC start including preflight. For scheduled runs use scheduled_for + 60 minutes as the next distinct slot even when started early. Ignore a displayed next_run_time equal to this run's own slot. For manual runs use the next scheduled slot after start. If metadata is ambiguous reconcile peek run IDs and UTC schedule before starting work. Cap each phase at the earliest of its start-relative planning deadline (25 or 27 minutes from run start), hard platform deadline if known and next distinct slot. Recheck remaining time before each transaction including closeout. Never reset the clock.
 
 Example (UTC, rounded to seconds). A 17:18:26 scheduled run starting at 17:02:41 has its next slot at 18:18:26. Generation planning ends at 17:27:41 and sheet planning at 17:47:41 unless bounded earlier. A manual start at the same time must respect 17:18:26. A late scheduled start at 18:10 still stops planning by 18:18:26. An earlier platform deadline wins in every case. Skip if already out of time. Keep the lock throughout closeout.
 
 Before starting, check task history, live heads, branches, handoff, open requests and receipts. Do not overlap another writer. Claim the private publisher ref `refs/heads/coordination/000003` as follows. This dedicated ref never triggers production. Do not merge it into main.
 
-1. Read `git/ref/heads/coordination/000003` and its `git/commits/SHA` through authenticated GitHub. Generate a fresh UUID4. Pass the latter JSON on stdin to `python3 -B scripts/coordinator_lock.py acquire UUID`. Only the original seed or a valid release is eligible. On a busy, missing or uncertain ref, stop before production. Never seize a lock by age.
+1. Use the [authenticated snapshot](#authenticated-snapshot) for both acquisition and release. Generate a fresh UUID4 for acquisition. Pass the checked commit JSON on stdin to `python3 -B scripts/coordinator_lock.py acquire UUID`. Only the original seed or a valid release is eligible. On a busy, missing or uncertain ref, stop before production. Never seize a lock by age.
 2. Submit the exact returned parent, unchanged tree and message through create_commit. Use update_ref on coordination/000003 with expected_sha equal to that parent and force false. Confirm the resulting SHA by readback. Concurrent candidates are siblings, so only one can fast-forward. No files or production metadata are written by lock operations. Production writes still require their normal guard and exact-head procedure.
 3. Recheck ownership before each side effect. Finish in-flight work and record material progress before release. Run the same procedure with `release UUID` on the exact acquired SHA. Never release someone else's lock. After an interrupted occurrence reconcile the recorded run, branches, any outstanding slots and surviving bytes before explicit recovery of a stranded lock. No parallel rescue writer.
+
+### Authenticated snapshot
+
+Use the authenticated GitHub **fetch URL** tool for this private ref. The summarized fetch_commit operation omits the required parents and tree. Local private Git credentials are unnecessary. Copy the reviewed [read-only JS function](../scripts/read_coordinator_lock.js) into the runner’s JS tool context and call it with the single GET connector as follows.
+
+```js
+const current = await readCoordinatorLock(args => tools.mcp__codex_apps__github_fetch(args))
+```
+
+The base is `https://api.github.com/repos/bentlema/bible-visual-guide-publisher/`. Parse the connector’s `structuredContent.content` as JSON. Read `git/ref/heads/coordination/000003`, then `git/commits/{sha}`. Incomplete fields trigger `commits/{sha}` at the identical SHA using the top-level parents and nested commit.tree and commit.message. A released lock must have its matching acquisition as sole parent with unchanged seed tree. Confirm the ref again. Disagreement, missing evidence or permanent failure stops the run. Retry only transient lock GET failures after 5, 10 and 20 seconds within the original deadline. Never retry a mutation on an ambiguous response. Re-read the ref and exact proposed commit to reconcile, stopping on uncertainty. Do not substitute a public guide tree, a cached release or a local Git login.
 
 ## Before the single read
 
