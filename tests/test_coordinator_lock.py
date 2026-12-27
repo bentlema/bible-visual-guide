@@ -21,3 +21,10 @@ class ExclusiveWriter(unittest.TestCase):
                 lock.transition(current, action, b)
         current.update(sha="2"*40, message=lock.transition(current, "release", a)["message"])
         self.assertEqual(lock.transition(current, "acquire", b)["parent_sha"], "2"*40)
+
+
+class ConnectorLock(unittest.TestCase):
+    def test_authenticated_read_paths_and_stops(self):
+        import subprocess
+        subprocess.run(["node", str(Path(__file__).with_name("lock_lookup.js"))],
+                       check=True, timeout=15)
