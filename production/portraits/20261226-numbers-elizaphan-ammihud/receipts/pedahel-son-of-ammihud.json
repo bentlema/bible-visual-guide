@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "pedahel-son-of-ammihud",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-elizaphan-ammihud-pedahel-son-of-ammihud-v1",
+  "charge_sha256": "3f632c9c50f522f5fcdd78851bf016fe42f033a7ab0f91bd6315e6ba286e2a83",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/c7bf6ae7f8a9591ab02bd53badb7b58b1fd635b4",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/pedahel-son-of-ammihud/mature-adult/v001/original.png",
+    "version_id": "AK4KuW9xDodAHRcPILg7PvNB8IONLQHL",
+    "bytes": 3611002,
+    "sha256": "8f6a9b3b57bf7430af184fc325e6f8be768b108d4e18859e826d915b6547168d",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/pedahel-son-of-ammihud/mature-adult/v001/original.png",
+    "version_id": "AK4KuW9xDodAHRcPILg7PvNB8IONLQHL",
+    "bytes": 3611002,
+    "sha256": "8f6a9b3b57bf7430af184fc325e6f8be768b108d4e18859e826d915b6547168d",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "1a5b4870-72a9-4944-85b8-f81fa470f3d8",
+    "source_commit": "c7bf6ae7f8a9591ab02bd53badb7b58b1fd635b4",
+    "source_sha256": "3f632c9c50f522f5fcdd78851bf016fe42f033a7ab0f91bd6315e6ba286e2a83",
+    "issuer_commit": "952db68d007051f663fdcf265898f980963e8dbd",
+    "issuer_run": 52099099028,
+    "ticket_sha256": "aa3da7dbc33114e84edae91704e7ea5145a71a34e9e7143f80c3541af7ee0497",
+    "verification_run": 52099305702,
+    "verification_commit": "ede9fb311e30ae18127795d353eaf6f569cae363",
+    "verification_request_sha256": "19042ce2921cb8309b4b6f9bcf587355911ad8d0e3766118f74c1508d26da764"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T11:10:53.187077+00:00"
+}
