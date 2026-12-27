@@ -1,5 +1,21 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 · Numbers 34 approved and three Joshua rosters released
+
+Mark's direct Walter reply at 12:37:36 Mountain, “Approve Elizaphan through Ammihud,” binds exactly the eight v001 originals in [packet receipt 43dce28](https://github.com/bentlema/bible-visual-guide/commit/43dce283e627ac6dfbed9259bf09ad4156eef2fb). The [eight decisions](../production/portraits/keys/20261226-numbers-elizaphan-ammihud/owner-decisions.json) landed at 6ba8239 and [full validation passed](https://github.com/bentlema/bible-visual-guide/actions/runs/52163518153). Candidate creation through green main took 5 min 5 s. The earlier Elidad–Shiphtan decisions at f69b8d39 remain in force. The combined owner inbox is empty. Both Numbers 34 checkpoints restored all ten outputs. The 36 original and derived receipts across both packets matched their first-attempt issuer and verifier jobs and exact verifier output. Keep both private checkpoints and both labeled comparisons.
+
+The [Joshua release](../production/portraits/active-s3.json) is mirrored on guide 73b2fc1 and publisher c242e06. The recovered drafts were checked against the pinned Joshua registry, Scripture, exclusions, continuity catalog and compiled prompts. Each roster passed its own parent-reference review. All four supported parent links for these groups are internal to the first sheet. The Zerah–Zabdi generational interval remains unresolved. No external parent retrieval was required.
+
+| Release order | Eight-person roster | Original receipts |
+| --- | --- | --- |
+| 1 | Rahab of Jericho through the king of Ai | 0/8 |
+| 2 | Adonizedek king of Jerusalem through Horam king of Gezer | 0/8 |
+| 3 | The unnamed king of Debir through the king of Adullam | 0/8 |
+
+**Original production is next.** Reconcile both heads, the private lock and all three scopes before the first pair, Rahab and the king of Jericho. Use the native original-byte, private transport and regional endpoint preflight. Preserve the 24-call aggregate ceiling and the existing alternation with publication. This run started at 19:54:44 UTC and spent zero charges, native calls, S3 reads, tickets or uploads. The measured release validation left less than the 12-minute pair allowance plus closeout.
+
+The registry remains pinned through Joshua 15. At the next unpinned registry update, resume at Joshua 16. Its ten PCE verses describe Joseph's descendants and their territory. The borders of Archi and the coast of Japhleti in verses 2–3 provide no individual portrait identification. The Canaanites of Gezer in verse 10 are a group. Keep all earlier identity, likeness and narrative holds.
+
 ## December 27, 2026 · Elizaphan–Ammihud published and ready for owner review
 
 The first scheduled 000003 run after [#61](https://github.com/bentlema/bible-visual-guide/pull/61) and [#62](https://github.com/bentlema/bible-visual-guide/pull/62) ran from 18:54:44 to 19:17:35 UTC. After three occurrences with no guide publication progress, the same hourly Coordinator acquired the private lock, used the saved checkpoint and completed the [Numbers 34 receipt](../production/portraits/keys/20261226-numbers-elizaphan-ammihud/receipt.json) on [43dce28](https://github.com/bentlema/bible-visual-guide/commit/43dce283e627ac6dfbed9259bf09ad4156eef2fb). Publisher main was 6198806d9. The [media guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52157665843) and [full validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52157665987) passed. At 19:17 UTC the authenticated snapshot confirmed the same run's matching idle parent and released lock. The healthy acquisition, transaction markers, heartbeat and release were exercised live. Abandonment recovery was tested offline only.
