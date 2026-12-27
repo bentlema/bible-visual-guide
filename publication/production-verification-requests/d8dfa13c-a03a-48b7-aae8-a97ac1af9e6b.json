@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "d8dfa13c-a03a-48b7-aae8-a97ac1af9e6b",
+    "nonce": "4a575e3037561d97b49e0fbf1c170211251834363d52a1d45d543a89be59f967",
+    "sha256": "b4ef7632e4156d507c59cc8933e8914f9c928cf4795e8acd4336ec6f9b69d21d",
+    "size": 3652872,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-rahab-king-of-ai",
+      "person_id": "carmi-father-of-achan",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "1d7a88b67a8af58282e747f21083bf43799c1fba",
+    "source_sha256": "1d69355f0d7ba5eab44e60fbbefce9156c9edba39b73e06625c142b3723754be"
+  },
+  "version_id": "oAt9JMVRQcIsrWbLVjDopk.FmGhIMnr1",
+  "issuer_commit": "961c7c1315b19788bb9189a6474e854eeae47dab",
+  "issuer_run": 52185648341,
+  "ticket_sha256": "2183a394b266f066ff5c5d6ac7015292ffa7f85104fdbd9234173d5d71bd0625",
+  "s3_request_id": "BFP4XH9T4S5M63JY"
+}
