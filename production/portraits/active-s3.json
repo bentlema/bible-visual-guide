@@ -4,92 +4,138 @@
   "decision": "approved",
   "packets": [
     {
-      "scope": "20261226-numbers-elidad-shiphtan",
-      "release_sha256": "0fe7fd4bfd9ede036facebc5c16a2f161223f566b047725caaf0d7866b7e2e4f",
+      "scope": "20261227-joshua-rahab-king-of-ai",
+      "release_sha256": "36a3e7a7fb9c91b7e5a30925225c0b8aca7debff82dfacf0d367eb0f5a0b2f75",
       "members": [
         [
-          "elidad-son-of-chislon",
+          "rahab-of-jericho",
           "mature-adult",
           1
         ],
         [
-          "chislon-father-of-elidad",
+          "king-of-jericho",
           "mature-adult",
           1
         ],
         [
-          "bukki-son-of-jogli",
+          "father-of-rahab",
           "mature-adult",
           1
         ],
         [
-          "jogli-father-of-bukki",
+          "mother-of-rahab",
           "mature-adult",
           1
         ],
         [
-          "hanniel-son-of-ephod",
+          "achan-son-of-carmi",
           "mature-adult",
           1
         ],
         [
-          "ephod-father-of-hanniel",
+          "carmi-father-of-achan",
           "mature-adult",
           1
         ],
         [
-          "kemuel-son-of-shiphtan",
+          "zabdi-father-of-carmi",
           "mature-adult",
           1
         ],
         [
-          "shiphtan-father-of-kemuel",
+          "king-of-ai",
           "mature-adult",
           1
         ]
       ]
     },
     {
-      "scope": "20261226-numbers-elizaphan-ammihud",
-      "release_sha256": "041eb8ce3ab855281eb1d3b6ac1d6267e5935107ce74281891ba3bd85740f684",
+      "scope": "20261227-joshua-adonizedek-horam",
+      "release_sha256": "07aaf595e75f982816ab7931ad3277de304d8ad1eb108d0558fc039ff3efa60f",
       "members": [
         [
-          "elizaphan-son-of-parnach",
+          "adonizedek-king-of-jerusalem",
           "mature-adult",
           1
         ],
         [
-          "parnach-father-of-elizaphan",
+          "hoham-king-of-hebron",
           "mature-adult",
           1
         ],
         [
-          "paltiel-son-of-azzan",
+          "piram-king-of-jarmuth",
           "mature-adult",
           1
         ],
         [
-          "azzan-father-of-paltiel",
+          "japhia-king-of-lachish",
           "mature-adult",
           1
         ],
         [
-          "ahihud-son-of-shelomi",
+          "debir-king-of-eglon",
           "mature-adult",
           1
         ],
         [
-          "shelomi-father-of-ahihud",
+          "king-of-makkedah",
           "mature-adult",
           1
         ],
         [
-          "pedahel-son-of-ammihud",
+          "king-of-libnah",
           "mature-adult",
           1
         ],
         [
-          "ammihud-father-of-pedahel",
+          "horam-king-of-gezer",
+          "mature-adult",
+          1
+        ]
+      ]
+    },
+    {
+      "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+      "release_sha256": "1f19ba0d90bc010c15db686231dd94af38217ab6e2d7f5ff92b74494af082a4d",
+      "members": [
+        [
+          "king-of-debir",
+          "mature-adult",
+          1
+        ],
+        [
+          "jabin-king-of-hazor-in-joshua",
+          "mature-adult",
+          1
+        ],
+        [
+          "jobab-king-of-madon",
+          "mature-adult",
+          1
+        ],
+        [
+          "king-of-shimron",
+          "mature-adult",
+          1
+        ],
+        [
+          "king-of-achshaph",
+          "mature-adult",
+          1
+        ],
+        [
+          "king-of-geder",
+          "mature-adult",
+          1
+        ],
+        [
+          "king-of-hormah",
+          "mature-adult",
+          1
+        ],
+        [
+          "king-of-adullam",
           "mature-adult",
           1
         ]

@@ -1,0 +1,44 @@
+{
+  "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+  "decision": "approved",
+  "reviewer": "000003 Visual Bible Coordinator",
+  "authorization_blob": "e1d53db3a02d48c9e82c0914736770ceab26e834",
+  "inputs_blob": "3165cef07647bfad5ef85d8c64d1f5d371796766",
+  "schema": 1,
+  "adapter_sha256": "3672a6c992acecc85b5a4dad4d662bc461a0111db449ddd96607149f4f649f2c",
+  "protocol_sha256": "af5e22b63a2e23db7fd1162f1f17c116ff30514cb2dc0738bdb54e822ddf7c5f",
+  "creatives": {
+    "king-of-debir": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "jabin-king-of-hazor-in-joshua": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "jobab-king-of-madon": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-shimron": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-achshaph": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-geder": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-hormah": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-adullam": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    }
+  }
+}

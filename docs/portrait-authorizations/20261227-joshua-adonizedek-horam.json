@@ -1,0 +1,35 @@
+{
+  "id": "20261227-joshua-adonizedek-horam",
+  "source_commit": "43dce283e627ac6dfbed9259bf09ad4156eef2fb",
+  "owner_direction": "Mark authorized one Coordinator to continue reviewed Old Testament portrait production in book order, up to three eight-person sheets and 24 calls per run. Preserve all holds and the separate owner likeness review.",
+  "owner": "Mark Bentley",
+  "date": "2026-12-27",
+  "max_calls": 8,
+  "per_person": 1,
+  "batch": [
+    {
+      "book": "joshua",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "ids": [
+        "adonizedek-king-of-jerusalem",
+        "hoham-king-of-hebron",
+        "piram-king-of-jarmuth",
+        "japhia-king-of-lachish",
+        "debir-king-of-eglon",
+        "king-of-makkedah",
+        "king-of-libnah",
+        "horam-king-of-gezer"
+      ]
+    }
+  ],
+  "stages": {
+    "adonizedek-king-of-jerusalem": "mature-adult",
+    "hoham-king-of-hebron": "mature-adult",
+    "piram-king-of-jarmuth": "mature-adult",
+    "japhia-king-of-lachish": "mature-adult",
+    "debir-king-of-eglon": "mature-adult",
+    "king-of-makkedah": "mature-adult",
+    "king-of-libnah": "mature-adult",
+    "horam-king-of-gezer": "mature-adult"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+  "decision": "approved",
+  "reviewer": "000003 Visual Bible Coordinator",
+  "authorization_blob": "e1d53db3a02d48c9e82c0914736770ceab26e834",
+  "inputs_blob": "3165cef07647bfad5ef85d8c64d1f5d371796766",
+  "adapter_sha256": "632bcf712525684c7a615cc1a1acda73dee1680dd9ab3de9d7f1650a1a07dd2d",
+  "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+  "scope_of_review": "Eligibility, roster, prompt, Scripture and metadata only. Likeness pending."
+}

@@ -1,0 +1,202 @@
+{
+  "scope": "20261227-joshua-adonizedek-horam",
+  "source_commit": "43dce283e627ac6dfbed9259bf09ad4156eef2fb",
+  "groups": [
+    [
+      {
+        "person_id": "adonizedek-king-of-jerusalem",
+        "name": "Adonizedek",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/adonizedek-king-of-jerusalem/profile",
+        "reference": "Joshua 10:1",
+        "prompt": "Adonizedek. Joshua 10:1. King of Jerusalem. Calls on four fellow rulers against Gibeon. Age and appearance are artistic choices. Long oval face, curved brows and a narrow chin. Closely curled hair, long at the temples. Hazel brown eyes and a warm brown complexion. Mature, upright, lean. Russet wool mantle with a narrow pale edge. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: Long oval face, curved brows and a narrow chin. Keep a distinct face."
+      },
+      {
+        "person_id": "hoham-king-of-hebron",
+        "name": "Hoham",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/hoham-king-of-hebron/profile",
+        "reference": "Joshua 10:3",
+        "prompt": "Hoham. Joshua 10:3. King of Hebron. One of the four rulers summoned by Adonizedek. Age and appearance are artistic choices. Broad cheeks, deep-set eyes and a blunt chin. Short grizzled waves. Dark brown eyes and an olive brown complexion. Older, broad-shouldered. Slate woven mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: Broad cheeks, deep-set eyes and a blunt chin. Keep a distinct face."
+      },
+      {
+        "person_id": "piram-king-of-jarmuth",
+        "name": "Piram",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/piram-king-of-jarmuth/profile",
+        "reference": "Joshua 10:3",
+        "prompt": "Piram. Joshua 10:3. King of Jarmuth. Joins the five rulers at Gibeon. Age and appearance are artistic choices. Narrow temples, rounded nose tip and full cheeks. Dense short black curls. Amber brown eyes and a medium brown complexion. Adult, compact build. Ochre outer cloth over a pale tunic. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: Narrow temples, rounded nose tip and full cheeks. Keep a distinct face."
+      },
+      {
+        "person_id": "japhia-king-of-lachish",
+        "name": "Japhia",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/japhia-king-of-lachish/profile",
+        "reference": "Joshua 10:3",
+        "prompt": "Japhia. Joshua 10:3. King of Lachish. Joins the five rulers at Gibeon. Age and appearance are artistic choices. Square jaw, widely spaced eyes and low brows. Dark waves swept behind the ears. Brown eyes and a deep brown complexion. Adult, tall and slender. Dull blue wrap over natural linen. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: Square jaw, widely spaced eyes and low brows. Keep a distinct face."
+      },
+      {
+        "person_id": "debir-king-of-eglon",
+        "name": "Debir",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/debir-king-of-eglon/profile",
+        "reference": "Joshua 10:3",
+        "prompt": "Debir. Joshua 10:3. King of Eglon. Joins the five rulers at Gibeon. His personal name also occurs as a city name later in the chapter. Age and appearance are artistic choices. High forehead, narrow cheeks and rounded chin. Thinning gray-brown curls. Deep brown eyes and a warm olive complexion. Older, slight build. Clay-red woven mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: High forehead, narrow cheeks and rounded chin. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-makkedah",
+        "name": "King of Makkedah",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-makkedah/profile",
+        "reference": "Joshua 10:28",
+        "prompt": "King of Makkedah. Joshua 10:28. King of Makkedah. Unnamed ruler of the city taken after the five kings have died. Age and appearance are artistic choices. Prominent nose bridge, curved jaw and level brows. Coarse dark waves. Brown eyes and an umber complexion. Mature, sturdy build. Sand-colored wrap with a dark border. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: Prominent nose bridge, curved jaw and level brows. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-libnah",
+        "name": "King of Libnah",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-libnah/profile",
+        "reference": "Joshua 10:30",
+        "prompt": "King of Libnah. Joshua 10:30. King of Libnah. Unnamed ruler at the taking of Libnah, recalled at Debir. Age and appearance are artistic choices. Heart-shaped face, close-set eyes and broad brow. Dark hair graying at the temples. Hazel eyes and a medium olive brown complexion. Mature, slender build. Faded green mantle over cream cloth. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: Heart-shaped face, close-set eyes and broad brow. Keep a distinct face."
+      },
+      {
+        "person_id": "horam-king-of-gezer",
+        "name": "Horam",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/horam-king-of-gezer/profile",
+        "reference": "Joshua 10:33",
+        "prompt": "Horam. Joshua 10:33. King of Gezer. Comes to the aid of Lachish from Gezer. Age and appearance are artistic choices. Tapering jaw, arched nose and high cheekbones. Short black waves with a high hairline. Dark brown eyes and a bronze brown complexion. Adult, stocky build. Undyed mantle over a brown tunic. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: Tapering jaw, arched nose and high cheekbones. Keep a distinct face."
+      }
+    ]
+  ],
+  "continuity": {
+    "joshua/adonizedek-king-of-jerusalem": {
+      "review": {
+        "anchor": "Joshua 10:1",
+        "region": "southern-canaan",
+        "individual": "Long oval face, curved brows and a narrow chin",
+        "family_note": "Joshua 10 supplies no identified parents or siblings."
+      },
+      "regional_evidence": {
+        "period": "Southern campaign after the league with Gibeon",
+        "source": "Joshua 9:15–17 and 10:1–5, 28–39",
+        "direction": "Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia."
+      },
+      "links": [],
+      "prompt_sha256": "21606c9d7c7c66b10e6fb76c2816c963019bd9eba999dedca966aa18c8420bd3"
+    },
+    "joshua/hoham-king-of-hebron": {
+      "review": {
+        "anchor": "Joshua 10:3",
+        "region": "southern-canaan",
+        "individual": "Broad cheeks, deep-set eyes and a blunt chin",
+        "family_note": "Joshua 10 supplies no identified parents or siblings."
+      },
+      "regional_evidence": {
+        "period": "Southern campaign after the league with Gibeon",
+        "source": "Joshua 9:15–17 and 10:1–5, 28–39",
+        "direction": "Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia."
+      },
+      "links": [],
+      "prompt_sha256": "a2c8b97d68531403ae85f191a6cd04f3b56f733c8263043f8f0f7df0ecca4aa2"
+    },
+    "joshua/piram-king-of-jarmuth": {
+      "review": {
+        "anchor": "Joshua 10:3",
+        "region": "southern-canaan",
+        "individual": "Narrow temples, rounded nose tip and full cheeks",
+        "family_note": "Joshua 10 supplies no identified parents or siblings."
+      },
+      "regional_evidence": {
+        "period": "Southern campaign after the league with Gibeon",
+        "source": "Joshua 9:15–17 and 10:1–5, 28–39",
+        "direction": "Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia."
+      },
+      "links": [],
+      "prompt_sha256": "aa2ed1c0e7c5e9d0ce09be9da9ee8ea59f058fe760c572fc26facafe8fb5d1f8"
+    },
+    "joshua/japhia-king-of-lachish": {
+      "review": {
+        "anchor": "Joshua 10:3",
+        "region": "southern-canaan",
+        "individual": "Square jaw, widely spaced eyes and low brows",
+        "family_note": "Joshua 10 supplies no identified parents or siblings."
+      },
+      "regional_evidence": {
+        "period": "Southern campaign after the league with Gibeon",
+        "source": "Joshua 9:15–17 and 10:1–5, 28–39",
+        "direction": "Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia."
+      },
+      "links": [],
+      "prompt_sha256": "89542ecae6db328ee2a4d990d9021c466c42649c7f35b97a1693b76718dab02f"
+    },
+    "joshua/debir-king-of-eglon": {
+      "review": {
+        "anchor": "Joshua 10:3",
+        "region": "southern-canaan",
+        "individual": "High forehead, narrow cheeks and rounded chin",
+        "family_note": "Joshua 10 supplies no identified parents or siblings."
+      },
+      "regional_evidence": {
+        "period": "Southern campaign after the league with Gibeon",
+        "source": "Joshua 9:15–17 and 10:1–5, 28–39",
+        "direction": "Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia."
+      },
+      "links": [],
+      "prompt_sha256": "03ca4de609c7e0b30bff40115441f314b557c4567f9c3ed78a399f2d2a210b03"
+    },
+    "joshua/king-of-makkedah": {
+      "review": {
+        "anchor": "Joshua 10:28",
+        "region": "southern-canaan",
+        "individual": "Prominent nose bridge, curved jaw and level brows",
+        "family_note": "Joshua 10 supplies no identified parents or siblings."
+      },
+      "regional_evidence": {
+        "period": "Southern campaign after the league with Gibeon",
+        "source": "Joshua 9:15–17 and 10:1–5, 28–39",
+        "direction": "Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia."
+      },
+      "links": [],
+      "prompt_sha256": "8b04463133e577a6e3656001b3aff7ac120e5375c9b88b8b4a45a9501244c6da"
+    },
+    "joshua/king-of-libnah": {
+      "review": {
+        "anchor": "Joshua 10:30",
+        "region": "southern-canaan",
+        "individual": "Heart-shaped face, close-set eyes and broad brow",
+        "family_note": "Joshua 10 supplies no identified parents or siblings."
+      },
+      "regional_evidence": {
+        "period": "Southern campaign after the league with Gibeon",
+        "source": "Joshua 9:15–17 and 10:1–5, 28–39",
+        "direction": "Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia."
+      },
+      "links": [],
+      "prompt_sha256": "43647b67481bdc6924ef479a41012adb93ffc5101bbc42fc5fe97121666f58ce"
+    },
+    "joshua/horam-king-of-gezer": {
+      "review": {
+        "anchor": "Joshua 10:33",
+        "region": "southern-canaan",
+        "individual": "Tapering jaw, arched nose and high cheekbones",
+        "family_note": "Joshua 10 supplies no identified parents or siblings."
+      },
+      "regional_evidence": {
+        "period": "Southern campaign after the league with Gibeon",
+        "source": "Joshua 9:15–17 and 10:1–5, 28–39",
+        "direction": "Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia."
+      },
+      "links": [],
+      "prompt_sha256": "08280a998cd913f44a3c63a15f00fba0b85993a3c880976f51765fc41771ee6e"
+    }
+  }
+}

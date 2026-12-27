@@ -1,0 +1,44 @@
+{
+  "scope": "20261227-joshua-rahab-king-of-ai",
+  "decision": "approved",
+  "reviewer": "000003 Visual Bible Coordinator",
+  "authorization_blob": "f7dbcf932dc979e4b607e025fc592e7d98c46752",
+  "inputs_blob": "7b2b7741dde173afda400f8d4c796979ef666880",
+  "schema": 1,
+  "adapter_sha256": "3672a6c992acecc85b5a4dad4d662bc461a0111db449ddd96607149f4f649f2c",
+  "protocol_sha256": "af5e22b63a2e23db7fd1162f1f17c116ff30514cb2dc0738bdb54e822ddf7c5f",
+  "creatives": {
+    "rahab-of-jericho": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-jericho": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "father-of-rahab": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "mother-of-rahab": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "achan-son-of-carmi": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "carmi-father-of-achan": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "zabdi-father-of-carmi": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-ai": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    }
+  }
+}

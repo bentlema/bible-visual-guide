@@ -1,0 +1,35 @@
+{
+  "id": "20261227-joshua-king-of-debir-king-of-adullam",
+  "source_commit": "43dce283e627ac6dfbed9259bf09ad4156eef2fb",
+  "owner_direction": "Mark authorized one Coordinator to continue reviewed Old Testament portrait production in book order, up to three eight-person sheets and 24 calls per run. Preserve all holds and the separate owner likeness review.",
+  "owner": "Mark Bentley",
+  "date": "2026-12-27",
+  "max_calls": 8,
+  "per_person": 1,
+  "batch": [
+    {
+      "book": "joshua",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "ids": [
+        "king-of-debir",
+        "jabin-king-of-hazor-in-joshua",
+        "jobab-king-of-madon",
+        "king-of-shimron",
+        "king-of-achshaph",
+        "king-of-geder",
+        "king-of-hormah",
+        "king-of-adullam"
+      ]
+    }
+  ],
+  "stages": {
+    "king-of-debir": "mature-adult",
+    "jabin-king-of-hazor-in-joshua": "mature-adult",
+    "jobab-king-of-madon": "mature-adult",
+    "king-of-shimron": "mature-adult",
+    "king-of-achshaph": "mature-adult",
+    "king-of-geder": "mature-adult",
+    "king-of-hormah": "mature-adult",
+    "king-of-adullam": "mature-adult"
+  }
+}

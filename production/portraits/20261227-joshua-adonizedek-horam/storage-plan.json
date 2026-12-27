@@ -1,0 +1,44 @@
+{
+  "scope": "20261227-joshua-adonizedek-horam",
+  "decision": "approved",
+  "reviewer": "000003 Visual Bible Coordinator",
+  "authorization_blob": "aaed7d58ce43f9e6362b9d62a064a235cbb4e4cb",
+  "inputs_blob": "d2db5e5059d9c9e3daec39b123c67a71bc913c06",
+  "schema": 1,
+  "adapter_sha256": "3672a6c992acecc85b5a4dad4d662bc461a0111db449ddd96607149f4f649f2c",
+  "protocol_sha256": "af5e22b63a2e23db7fd1162f1f17c116ff30514cb2dc0738bdb54e822ddf7c5f",
+  "creatives": {
+    "adonizedek-king-of-jerusalem": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "hoham-king-of-hebron": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "piram-king-of-jarmuth": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "japhia-king-of-lachish": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "debir-king-of-eglon": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-makkedah": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-libnah": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "horam-king-of-gezer": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    }
+  }
+}

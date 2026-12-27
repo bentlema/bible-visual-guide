@@ -1,0 +1,202 @@
+{
+  "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+  "source_commit": "43dce283e627ac6dfbed9259bf09ad4156eef2fb",
+  "groups": [
+    [
+      {
+        "person_id": "king-of-debir",
+        "name": "King of Debir",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-debir/profile",
+        "reference": "Joshua 10:39",
+        "prompt": "King of Debir. Joshua 10:39. King of Debir. Unnamed ruler of the city named at verse 38. Age and appearance are artistic choices. Rounded jaw, heavy brows and a short straight nose. Silver-threaded dark curls. Brown eyes and a warm tan complexion. Older, solid build. Muted red outer cloth. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: Rounded jaw, heavy brows and a short straight nose. Keep a distinct face."
+      },
+      {
+        "person_id": "jabin-king-of-hazor-in-joshua",
+        "name": "Jabin",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/jabin-king-of-hazor-in-joshua/profile",
+        "reference": "Joshua 11:1",
+        "prompt": "Jabin. Joshua 11:1. King of Hazor who summoned the northern coalition. Age and appearance are artistic choices. Long oval face, hooded eyes and a gently curved nose. Grey at the temples, with a close curled beard. Deep brown eyes and a medium brown complexion. Mature adult of lean build. Undyed woven mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a plain woven garment and a quiet background suitable for the northern city rulers. The alliance gathers by the waters of Merom. Personal features, colours and dress details are artistic choices. Individual distinction: Long oval face, hooded eyes and a gently curved nose. Keep a distinct face."
+      },
+      {
+        "person_id": "jobab-king-of-madon",
+        "name": "Jobab",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/jobab-king-of-madon/profile",
+        "reference": "Joshua 11:1",
+        "prompt": "Jobab. Joshua 11:1. King of Madon to whom Jabin sent. Age and appearance are artistic choices. Wide cheekbones, level brows and a small cleft chin. Short dark waves and a neatly trimmed beard. Hazel-brown eyes and a warm olive-brown complexion. Adult of compact build. Muted green mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a plain woven garment and a quiet background suitable for the northern city rulers. The alliance gathers by the waters of Merom. Personal features, colours and dress details are artistic choices. Individual distinction: Wide cheekbones, level brows and a small cleft chin. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-shimron",
+        "name": "King of Shimron",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-shimron/profile",
+        "reference": "Joshua 11:1",
+        "prompt": "King of Shimron. Joshua 11:1. Unnamed ruler of Shimron, one of the recipients of Jabin’s summons. Age and appearance are artistic choices. Tapered jaw, close-set eyes and a broad nose bridge. Wavy brown hair swept back from a high forehead. Dark brown eyes and a warm tan complexion. Mature adult of medium build. Plain brown mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a plain woven garment and a quiet background suitable for the northern city rulers. The alliance gathers by the waters of Merom. Personal features, colours and dress details are artistic choices. Individual distinction: Tapered jaw, close-set eyes and a broad nose bridge. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-achshaph",
+        "name": "King of Achshaph",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-achshaph/profile",
+        "reference": "Joshua 11:1",
+        "prompt": "King of Achshaph. Joshua 11:1. Unnamed ruler of Achshaph, one of the recipients of Jabin’s summons. Age and appearance are artistic choices. Broad jaw, low arch to the brows and a rounded nose tip. Silver-streaked curls and a full short beard. Brown eyes and a deep olive-brown complexion. Older adult of sturdy build. Muted ochre outer cloth. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a plain woven garment and a quiet background suitable for the northern city rulers. The alliance gathers by the waters of Merom. Personal features, colours and dress details are artistic choices. Individual distinction: Broad jaw, low arch to the brows and a rounded nose tip. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-geder",
+        "name": "King of Geder",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-geder/profile",
+        "reference": "Joshua 12:13",
+        "prompt": "King of Geder. Joshua 12:13. Listed among the kings defeated west of Jordan. Identified by the title King of Geder; the entry supplies no personal name or family. Age and appearance are artistic choices. Long oval face with a pointed chin. Loose dark waves, short beard. Brown eyes and a warm brown complexion. Lean mature adult. Plain woven umber mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Long oval face with a pointed chin. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-hormah",
+        "name": "King of Hormah",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-hormah/profile",
+        "reference": "Joshua 12:14",
+        "prompt": "King of Hormah. Joshua 12:14. Listed among the kings defeated west of Jordan. Identified by the title King of Hormah; the entry supplies no personal name or family. Age and appearance are artistic choices. Deep-set eyes beneath a gently bowed brow. Short salt-and-pepper curls. Brown eyes and an olive-brown complexion. Broad older adult. Plain woven ochre mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Deep-set eyes beneath a gently bowed brow. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-adullam",
+        "name": "King of Adullam",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-adullam/profile",
+        "reference": "Joshua 12:15",
+        "prompt": "King of Adullam. Joshua 12:15. Listed among the kings defeated west of Jordan. Identified by the title King of Adullam; the entry supplies no personal name or family. Age and appearance are artistic choices. Full cheeks and a small dimple beneath the lower lip. Dark close curls and a narrow beard. Brown eyes and a medium brown complexion. Stocky mature adult. Plain woven indigo mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Full cheeks and a small dimple beneath the lower lip. Keep a distinct face."
+      }
+    ]
+  ],
+  "continuity": {
+    "joshua/king-of-debir": {
+      "review": {
+        "anchor": "Joshua 10:39",
+        "region": "southern-canaan",
+        "individual": "Rounded jaw, heavy brows and a short straight nose",
+        "family_note": "Joshua 10 supplies no identified parents or siblings."
+      },
+      "regional_evidence": {
+        "period": "Southern campaign after the league with Gibeon",
+        "source": "Joshua 9:15–17 and 10:1–5, 28–39",
+        "direction": "Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia."
+      },
+      "links": [],
+      "prompt_sha256": "ee43f5ad899e7e0c1ea3dfe134c9670d9f3dabd4e0fa5a87c076647c9846e93b"
+    },
+    "joshua/jabin-king-of-hazor-in-joshua": {
+      "review": {
+        "anchor": "Joshua 11:1",
+        "region": "northern-canaan",
+        "individual": "Long oval face, hooded eyes and a gently curved nose",
+        "family_note": "Joshua 11:1 identifies the city and office. No parents or siblings are named."
+      },
+      "regional_evidence": {
+        "period": "Northern campaign in the days of Joshua",
+        "source": "Joshua 11:1–5, 10–13",
+        "direction": "Use a plain woven garment and a quiet background suitable for the northern city rulers. The alliance gathers by the waters of Merom. Personal features, colours and dress details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "1dfcc478c0f0152320e238b64e113fa698223ad8e7865e9efe7abe2913c6b78f"
+    },
+    "joshua/jobab-king-of-madon": {
+      "review": {
+        "anchor": "Joshua 11:1",
+        "region": "northern-canaan",
+        "individual": "Wide cheekbones, level brows and a small cleft chin",
+        "family_note": "Joshua 11:1 identifies the city and office. No parents or siblings are named."
+      },
+      "regional_evidence": {
+        "period": "Northern campaign in the days of Joshua",
+        "source": "Joshua 11:1–5, 10–13",
+        "direction": "Use a plain woven garment and a quiet background suitable for the northern city rulers. The alliance gathers by the waters of Merom. Personal features, colours and dress details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "4bdbf2d91659e0a4cd0edac803466cf19751317c2eece6538a438086882bbfa0"
+    },
+    "joshua/king-of-shimron": {
+      "review": {
+        "anchor": "Joshua 11:1",
+        "region": "northern-canaan",
+        "individual": "Tapered jaw, close-set eyes and a broad nose bridge",
+        "family_note": "Joshua 11:1 identifies the city and office. No parents or siblings are named."
+      },
+      "regional_evidence": {
+        "period": "Northern campaign in the days of Joshua",
+        "source": "Joshua 11:1–5, 10–13",
+        "direction": "Use a plain woven garment and a quiet background suitable for the northern city rulers. The alliance gathers by the waters of Merom. Personal features, colours and dress details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "8d7da73f4958f215ce39bed0500d908dee70b604ae33df08bb01017c3b7b81db"
+    },
+    "joshua/king-of-achshaph": {
+      "review": {
+        "anchor": "Joshua 11:1",
+        "region": "northern-canaan",
+        "individual": "Broad jaw, low arch to the brows and a rounded nose tip",
+        "family_note": "Joshua 11:1 identifies the city and office. No parents or siblings are named."
+      },
+      "regional_evidence": {
+        "period": "Northern campaign in the days of Joshua",
+        "source": "Joshua 11:1–5, 10–13",
+        "direction": "Use a plain woven garment and a quiet background suitable for the northern city rulers. The alliance gathers by the waters of Merom. Personal features, colours and dress details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "cffd5c0b14279806ee02296cafe398fb9c966528ddc7272c010b05707fd5b348"
+    },
+    "joshua/king-of-geder": {
+      "review": {
+        "anchor": "Joshua 12:13",
+        "region": "western-conquest-list",
+        "individual": "Long oval face with a pointed chin",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "153b7ab2ddb25527d0ad378457088fb823cbb90b1d8b3a603c36b74124376e88"
+    },
+    "joshua/king-of-hormah": {
+      "review": {
+        "anchor": "Joshua 12:14",
+        "region": "western-conquest-list",
+        "individual": "Deep-set eyes beneath a gently bowed brow",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "d19b98657b4b5c4cae36d186855b72af9a641bdbe8bc9b510a6f51fbe0cfc531"
+    },
+    "joshua/king-of-adullam": {
+      "review": {
+        "anchor": "Joshua 12:15",
+        "region": "western-conquest-list",
+        "individual": "Full cheeks and a small dimple beneath the lower lip",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "df2fe76c0a7535f248428ac08a3813990809d133c0e1069328ade12170e6f9f5"
+    }
+  }
+}

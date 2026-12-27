@@ -1,0 +1,35 @@
+{
+  "id": "20261227-joshua-rahab-king-of-ai",
+  "source_commit": "43dce283e627ac6dfbed9259bf09ad4156eef2fb",
+  "owner_direction": "Mark authorized one Coordinator to continue reviewed Old Testament portrait production in book order, up to three eight-person sheets and 24 calls per run. Preserve all holds and the separate owner likeness review.",
+  "owner": "Mark Bentley",
+  "date": "2026-12-27",
+  "max_calls": 8,
+  "per_person": 1,
+  "batch": [
+    {
+      "book": "joshua",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "ids": [
+        "rahab-of-jericho",
+        "king-of-jericho",
+        "father-of-rahab",
+        "mother-of-rahab",
+        "achan-son-of-carmi",
+        "carmi-father-of-achan",
+        "zabdi-father-of-carmi",
+        "king-of-ai"
+      ]
+    }
+  ],
+  "stages": {
+    "rahab-of-jericho": "mature-adult",
+    "king-of-jericho": "mature-adult",
+    "father-of-rahab": "mature-adult",
+    "mother-of-rahab": "mature-adult",
+    "achan-son-of-carmi": "mature-adult",
+    "carmi-father-of-achan": "mature-adult",
+    "zabdi-father-of-carmi": "mature-adult",
+    "king-of-ai": "mature-adult"
+  }
+}

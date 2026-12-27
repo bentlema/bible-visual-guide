@@ -1,0 +1,259 @@
+{
+  "scope": "20261227-joshua-rahab-king-of-ai",
+  "source_commit": "43dce283e627ac6dfbed9259bf09ad4156eef2fb",
+  "groups": [
+    [
+      {
+        "person_id": "rahab-of-jericho",
+        "name": "Rahab",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/rahab-of-jericho/profile",
+        "reference": "Joshua 2:1",
+        "prompt": "Rahab. Joshua 2:1. Woman of Jericho who hides the spies and asks protection for her parents, brethren and sisters. Age and appearance are artistic choices. Tapered oval face, high cheekbones and widely spaced eyes. Dark curls drawn back loosely. Deep brown eyes and a warm olive brown complexion. Adult woman, poised and slender. Cream tunic with a russet woven shawl. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices. Subtle family cue: a slight arch at the outer brow. Subtle family cue: a softly rounded chin tip. Individual distinction: Tapered oval face, high cheekbones and widely spaced eyes. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-jericho",
+        "name": "King of Jericho",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-jericho/profile",
+        "reference": "Joshua 2:2",
+        "prompt": "King of Jericho. Joshua 2:2. Unnamed king who sends to Rahab about the spies. Age and appearance are artistic choices. Broad flat forehead, square jaw and low straight brows. Short coarse waves with a squared beard. Dark brown eyes and an umber complexion. Mature man with broad shoulders. Fine ochre mantle with a narrow dark edge. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices. Individual distinction: Broad flat forehead, square jaw and low straight brows. Keep a distinct face."
+      },
+      {
+        "person_id": "father-of-rahab",
+        "name": "Rahab’s father",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/father-of-rahab/profile",
+        "reference": "Joshua 2:12",
+        "prompt": "Rahab’s father. Joshua 2:12. Rahab’s father, brought out of Jericho by the spies. Age and appearance are artistic choices. Long cheeks, prominent nose and close-set eyes. Receding gray curls with a narrow beard. Hazel brown eyes and a sun-browned olive complexion. Older man, tall and lean. Flax tunic with a faded brown wrap. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices. Subtle family cue: a slight arch at the outer brow. Individual distinction: Long cheeks, prominent nose and close-set eyes. Keep a distinct face."
+      },
+      {
+        "person_id": "mother-of-rahab",
+        "name": "Rahab’s mother",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/mother-of-rahab/profile",
+        "reference": "Joshua 2:13",
+        "prompt": "Rahab’s mother. Joshua 2:13. Rahab’s mother, brought out of Jericho by the spies. Age and appearance are artistic choices. Full round cheeks, narrow brow and deep smile lines. Dark wavy hair streaked with silver. Warm brown eyes and a golden brown complexion. Older woman with a compact build. Muted blue shawl over an undyed tunic. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices. Subtle family cue: a softly rounded chin tip. Individual distinction: Full round cheeks, narrow brow and deep smile lines. Keep a distinct face."
+      },
+      {
+        "person_id": "achan-son-of-carmi",
+        "name": "Achan",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/achan-son-of-carmi/profile",
+        "reference": "Joshua 7:1",
+        "prompt": "Achan. Joshua 7:1. Son of Carmi of Judah, identified by household and confession. His sons and daughters are mentioned together. Age and appearance are artistic choices. Angular lower face, deep-set eyes and short broad nose. Dark uneven waves with a short beard. Brown eyes and a bronze brown complexion. Adult man with a solid build. Plain sand-colored tunic and dark woven wrap. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects. Subtle family cue: a shallow cleft in the chin. Individual distinction: Angular lower face, deep-set eyes and short broad nose. Keep a distinct face."
+      },
+      {
+        "person_id": "carmi-father-of-achan",
+        "name": "Carmi of Judah",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/carmi-father-of-achan/profile",
+        "reference": "Joshua 7:1",
+        "prompt": "Carmi of Judah. Joshua 7:1. Father of Achan and son of Zabdi in the line of Judah. Age and appearance are artistic choices. Long rectangular face, a high hairline and level brows. Salt-and-pepper curls with a full beard. Dark hazel eyes and a warm brown complexion. Older man with upright posture. Olive wool mantle over light linen. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects. Subtle family cue: a shallow cleft in the chin. Subtle family cue: a slight dip in the nose bridge. Individual distinction: Long rectangular face, a high hairline and level brows. Keep a distinct face."
+      },
+      {
+        "person_id": "zabdi-father-of-carmi",
+        "name": "Zabdi",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/zabdi-father-of-carmi/profile",
+        "reference": "Joshua 7:1",
+        "prompt": "Zabdi. Joshua 7:1. Father of Carmi in the line of Zerah. Age and appearance are artistic choices. Narrow temples, a long nose and deep cheek hollows. Thin white hair with a forked beard. Brown eyes and a deep tan complexion. Elderly man with a slight build. Earth-red mantle and plain woven headcloth. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects. Subtle family cue: a slight dip in the nose bridge. Individual distinction: Narrow temples, a long nose and deep cheek hollows. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-ai",
+        "name": "King of Ai",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-ai/profile",
+        "reference": "Joshua 8:1",
+        "prompt": "King of Ai. Joshua 8:1. Ruler of Ai captured and brought to Joshua. Age and appearance are artistic choices. Heart-shaped face with a broad brow and pointed chin. Swept-back black waves with a close beard. Amber brown eyes and a medium olive complexion. Mature man with a lean neck. Fine dark blue wrap over a pale tunic. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Suggest local authority through posture and finely woven cloth. Keep the background quiet and avoid invented insignia. Individual distinction: Heart-shaped face with a broad brow and pointed chin. Keep a distinct face."
+      }
+    ]
+  ],
+  "continuity": {
+    "joshua/rahab-of-jericho": {
+      "review": {
+        "anchor": "Joshua 2:1",
+        "region": "jericho",
+        "individual": "Tapered oval face, high cheekbones and widely spaced eyes"
+      },
+      "regional_evidence": {
+        "period": "Before the fall of Jericho",
+        "source": "Joshua 2:1–6, 15 and 6:2",
+        "direction": "Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices."
+      },
+      "links": [
+        {
+          "child": "joshua/rahab-of-jericho",
+          "parent": "joshua/father-of-rahab",
+          "relation": "father",
+          "reference": "Joshua 2:13",
+          "trait": "a slight arch at the outer brow"
+        },
+        {
+          "child": "joshua/rahab-of-jericho",
+          "parent": "joshua/mother-of-rahab",
+          "relation": "mother",
+          "reference": "Joshua 2:13",
+          "trait": "a softly rounded chin tip"
+        }
+      ],
+      "prompt_sha256": "4c75ad2fa02c1fe517e9a5308922df68a055e98667c522d04b97fe3275379e51"
+    },
+    "joshua/king-of-jericho": {
+      "review": {
+        "anchor": "Joshua 2:2",
+        "region": "jericho",
+        "individual": "Broad flat forehead, square jaw and low straight brows",
+        "family_note": "No parents identified in this passage."
+      },
+      "regional_evidence": {
+        "period": "Before the fall of Jericho",
+        "source": "Joshua 2:1–6, 15 and 6:2",
+        "direction": "Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "b131f7d0e0e22d3cacdbbdfefeffc8152a853c2db5646cebfde365c4d74e08a9"
+    },
+    "joshua/father-of-rahab": {
+      "review": {
+        "anchor": "Joshua 2:12",
+        "region": "jericho",
+        "individual": "Long cheeks, prominent nose and close-set eyes"
+      },
+      "regional_evidence": {
+        "period": "Before the fall of Jericho",
+        "source": "Joshua 2:1–6, 15 and 6:2",
+        "direction": "Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices."
+      },
+      "links": [
+        {
+          "child": "joshua/rahab-of-jericho",
+          "parent": "joshua/father-of-rahab",
+          "relation": "father",
+          "reference": "Joshua 2:13",
+          "trait": "a slight arch at the outer brow"
+        }
+      ],
+      "prompt_sha256": "816dc5a736ce9b46e0d82b6fa51e18039acc1a11eabe646f4f7559de71d5f847"
+    },
+    "joshua/mother-of-rahab": {
+      "review": {
+        "anchor": "Joshua 2:13",
+        "region": "jericho",
+        "individual": "Full round cheeks, narrow brow and deep smile lines"
+      },
+      "regional_evidence": {
+        "period": "Before the fall of Jericho",
+        "source": "Joshua 2:1–6, 15 and 6:2",
+        "direction": "Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices."
+      },
+      "links": [
+        {
+          "child": "joshua/rahab-of-jericho",
+          "parent": "joshua/mother-of-rahab",
+          "relation": "mother",
+          "reference": "Joshua 2:13",
+          "trait": "a softly rounded chin tip"
+        }
+      ],
+      "prompt_sha256": "055228facf80c1020d1116c71090c628de38618be8934a558a7db5477776ac65"
+    },
+    "joshua/achan-son-of-carmi": {
+      "review": {
+        "anchor": "Joshua 7:1",
+        "region": "judah",
+        "individual": "Angular lower face, deep-set eyes and short broad nose"
+      },
+      "regional_evidence": {
+        "period": "Israel at the entry into Canaan",
+        "source": "Joshua 7:1, 16–24",
+        "direction": "Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects."
+      },
+      "links": [
+        {
+          "child": "joshua/achan-son-of-carmi",
+          "parent": "joshua/carmi-father-of-achan",
+          "relation": "father",
+          "reference": "Joshua 7:1",
+          "trait": "a shallow cleft in the chin"
+        }
+      ],
+      "prompt_sha256": "18b617e2e80832655ae05074acda165dbed50a50b80c8837fb94ac919aacd5c1"
+    },
+    "joshua/carmi-father-of-achan": {
+      "review": {
+        "anchor": "Joshua 7:1",
+        "region": "judah",
+        "individual": "Long rectangular face, a high hairline and level brows"
+      },
+      "regional_evidence": {
+        "period": "Israel at the entry into Canaan",
+        "source": "Joshua 7:1, 16–24",
+        "direction": "Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects."
+      },
+      "links": [
+        {
+          "child": "joshua/achan-son-of-carmi",
+          "parent": "joshua/carmi-father-of-achan",
+          "relation": "father",
+          "reference": "Joshua 7:1",
+          "trait": "a shallow cleft in the chin"
+        },
+        {
+          "child": "joshua/carmi-father-of-achan",
+          "parent": "joshua/zabdi-father-of-carmi",
+          "relation": "father",
+          "reference": "Joshua 7:18",
+          "trait": "a slight dip in the nose bridge"
+        }
+      ],
+      "prompt_sha256": "9274770dba8d23dd99c7ace962a15300d330e44a6bb4780d6a0dd2b58c37af1b"
+    },
+    "joshua/zabdi-father-of-carmi": {
+      "review": {
+        "anchor": "Joshua 7:1",
+        "region": "judah",
+        "individual": "Narrow temples, a long nose and deep cheek hollows",
+        "family_note": "Zerah is named in the line. Verify the generational interval before treating him as a direct visual reference."
+      },
+      "regional_evidence": {
+        "period": "Israel at the entry into Canaan",
+        "source": "Joshua 7:1, 16–24",
+        "direction": "Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects."
+      },
+      "links": [
+        {
+          "child": "joshua/carmi-father-of-achan",
+          "parent": "joshua/zabdi-father-of-carmi",
+          "relation": "father",
+          "reference": "Joshua 7:18",
+          "trait": "a slight dip in the nose bridge"
+        }
+      ],
+      "prompt_sha256": "81bd85ace546308b170693ccbe71ce6330f65eea59b39b8d3acf98924df0a29b"
+    },
+    "joshua/king-of-ai": {
+      "review": {
+        "anchor": "Joshua 8:1",
+        "region": "ai",
+        "individual": "Heart-shaped face with a broad brow and pointed chin",
+        "family_note": "No parents identified in this passage."
+      },
+      "regional_evidence": {
+        "period": "Campaign at Ai",
+        "source": "Joshua 8:1–2, 14 and 23",
+        "direction": "Suggest local authority through posture and finely woven cloth. Keep the background quiet and avoid invented insignia."
+      },
+      "links": [],
+      "prompt_sha256": "2c29c66a8690b13aaa65e76dadbb6e8ea8a25087c12d0a0c990f18a1d516ffa3"
+    }
+  }
+}
