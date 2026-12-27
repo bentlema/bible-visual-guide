@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "b152c8e5-3928-426d-995f-0740adcb10f4",
+    "nonce": "37d45f159a33f92963386db28720427b35c14904fad267a68bb183a11cb923de",
+    "sha256": "ab20879dee8d577f201eb9f5d6b9d5ee6da5359e1ac8f2135d43959e4930daa8",
+    "size": 3192591,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elizaphan-ammihud",
+      "asset_id": "paltiel-son-of-azzan-key",
+      "creative_version": 1
+    },
+    "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+    "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5"
+  },
+  "version_id": "jdfLErYWQ7tNRJco45vapijgZ5ytQSpO",
+  "issuer_commit": "103c256ad97d6c870a498d2a52380d2dc54e953c",
+  "issuer_run": 52120105516,
+  "ticket_sha256": "e5867f05a1df85da52c5ef5049d3cd113d40238c2335b83e50237ddc6370e66b",
+  "s3_request_id": "BZ936JPCH9AV5NXY"
+}
