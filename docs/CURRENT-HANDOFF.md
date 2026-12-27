@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Ahihud and Shelomi verified
+
+000003 started at 09:55:06 UTC. Both green main heads and the matching active manifests and policy digests were confirmed. All twelve previously saved active originals matched first-attempt main signer and exact-version readback evidence. The authenticated private transport probe, original-byte transfer and regional HEAD passed. The pair charge was [d4ffe74](https://github.com/bentlema/bible-visual-guide/commit/d4ffe74f329ca5b6edfff952f4a7e100e7459128).
+
+| Original | Private issuer | Independent readback | Guide receipt |
+| --- | --- | --- | --- |
+| ahihud-son-of-shelomi | [52092059035](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52092059035) | [52092299786](https://github.com/bentlema/bible-visual-guide/actions/runs/52092299786) | [09051e1](https://github.com/bentlema/bible-visual-guide/commit/09051e1f36cf2a553963de60e55602eab0856f45) |
+| shelomi-father-of-ahihud | [52092230838](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52092230838) | [52092428997](https://github.com/bentlema/bible-visual-guide/actions/runs/52092428997) | [547f7d7](https://github.com/bentlema/bible-visual-guide/commit/547f7d782a5d75b3809c4bd280af5ed8314bbc7a) |
+
+Two charges, two native calls, two exact PNGs preserved, two single-use tickets, two conditional PUTs and two verified saves. Both calls through original preservation took about 59 seconds. The pair took 8 min 33 s from charge preparation through confirmed green main receipts. Elizaphan–Ammihud is 6/8. Next originals are Pedahel son of Ammihud and Ammihud father of Pedahel.
+
+**Publication is the next turn.** Elidad–Shiphtan remains at 4/10 verified assets. Resume at `hanniel-son-of-ephod-key`. Checkpoint recovery stopped before restoration when the private Library reader could not reserve a fresh workspace directory under the chosen scratch parent. Use an owner-only workspace directory outside all Git ancestors at the next recovery. The existing checkpoint digest and plan are recorded below. No new batch read, build, derived request or upload occurred. No finalized sheets or names await Mark. Evi–Ammihud remains approved. Future intake resumes at Joshua 16.
+
 ## December 27, 2026 UTC · Numbers 34 originals and labeled keys
 
 000003 started at 08:54:44 UTC. The approved manifests and policy files matched. Both main heads were green. The ten prior originals in the active release matched first-attempt main signers and exact-version readback evidence. The regional S3 HEAD passed on attempt one. The authenticated private probe archive, receipt and original-byte transfer check passed.
