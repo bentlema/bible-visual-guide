@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-jericho",
+  "name": "King of Jericho",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-jericho/profile",
+  "reference": "Joshua 2:2",
+  "prompt": "King of Jericho. Joshua 2:2. Unnamed king who sends to Rahab about the spies. Age and appearance are artistic choices. Broad flat forehead, square jaw and low straight brows. Short coarse waves with a squared beard. Dark brown eyes and an umber complexion. Mature man with broad shoulders. Fine ochre mantle with a narrow dark edge. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices. Individual distinction: Broad flat forehead, square jaw and low straight brows. Keep a distinct face.",
+  "scope": "20261227-joshua-rahab-king-of-ai",
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-king-of-jericho-v1",
+  "charged_at": "2026-12-27T20:59:21.806145+00:00",
+  "prompt_sha256": "b131f7d0e0e22d3cacdbbdfefeffc8152a853c2db5646cebfde365c4d74e08a9",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-jericho/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "person_id": "rahab-of-jericho",
+  "name": "Rahab",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/rahab-of-jericho/profile",
+  "reference": "Joshua 2:1",
+  "prompt": "Rahab. Joshua 2:1. Woman of Jericho who hides the spies and asks protection for her parents, brethren and sisters. Age and appearance are artistic choices. Tapered oval face, high cheekbones and widely spaced eyes. Dark curls drawn back loosely. Deep brown eyes and a warm olive brown complexion. Adult woman, poised and slender. Cream tunic with a russet woven shawl. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices. Subtle family cue: a slight arch at the outer brow. Subtle family cue: a softly rounded chin tip. Individual distinction: Tapered oval face, high cheekbones and widely spaced eyes. Keep a distinct face.",
+  "scope": "20261227-joshua-rahab-king-of-ai",
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-rahab-of-jericho-v1",
+  "charged_at": "2026-12-27T20:59:21.806145+00:00",
+  "prompt_sha256": "4c75ad2fa02c1fe517e9a5308922df68a055e98667c522d04b97fe3275379e51",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/rahab-of-jericho/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
