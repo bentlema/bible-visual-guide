@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "bfeff848-719d-4a79-a776-50f8808d6f9b",
+    "nonce": "062143dc5310f0d9a63dbe7664f53cf8593c664c9bd3638751f1b6e468003aa9",
+    "sha256": "703205f9e089e6176dcab8aa4ae0bd88d63f073085bd8f92c0891c01e921e555",
+    "size": 3231677,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elizaphan-ammihud",
+      "asset_id": "pedahel-son-of-ammihud-key",
+      "creative_version": 1
+    },
+    "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+    "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5"
+  },
+  "version_id": "2G.3kyYGAHMo4RoIUQA6VqP2nUyaSLkp",
+  "issuer_commit": "17a338b84bb37699b6b4e064be31abdd00be7ae6",
+  "issuer_run": 52127673485,
+  "ticket_sha256": "f3a76cdcdcbe207c44c3bb59a782d962ad2e0746c012e2107b7e01745922feb5",
+  "s3_request_id": "YZTW5BF38XWTDSB9"
+}
