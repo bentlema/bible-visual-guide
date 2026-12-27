@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "647a1a1f-d869-4ed1-80e5-1231983e455d",
+    "nonce": "d7b68855ac6d04f712261454004391811d64f3e4d4f647c3bc6883e9df06a0cf",
+    "sha256": "1e3d78ef1836b3fa1b86765fb4c1087efc2f2117afe17d2e3b8d9c8e83728443",
+    "size": 3245791,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elidad-shiphtan",
+      "asset_id": "elidad-son-of-chislon-key",
+      "creative_version": 1
+    },
+    "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+    "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c"
+  },
+  "version_id": "wZW7bv7cKlxjD8OBL.XK3BuxhUaw.8DD",
+  "issuer_commit": "38ec99c49ffa8724ca3121943d5c80fa98a7adca",
+  "issuer_run": 52078334376,
+  "ticket_sha256": "a97cae77d4be730376e8b0ea50a5327bc6b6397f174923c57da8e466bcb11bf5",
+  "s3_request_id": "2BM2Z6TT2VTWDT5H"
+}
