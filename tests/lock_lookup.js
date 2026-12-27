@@ -19,6 +19,13 @@ async function run(change, waits=[]) {
 (async()=>{
   assert.deepEqual(await run((u,v)=>v), release);
   assert.deepEqual(await run((u,v)=>u.includes("git/commits/")?{sha:v.sha}:v),release);
+  const v2 = (state, base, id=token) => ({...base,
+    message:"000003 v2 "+JSON.stringify({state, parent:base.parents[0].sha, token:id,
+      task:"fixture", run:"fixture", started:"a", deadline:"b", guide:prev, publisher:prev})});
+  const released=v2("released",release);
+  assert.deepEqual(await run((u,v,n)=>n===2?released:n===3?v2("idle",acquire):v), released);
+  for (const wrong of [v2("busy",acquire), v2("idle",acquire,"different"), acquire])
+    await assert.rejects(run((u,v,n)=>n===2?released:n===3?wrong:v));
   const delays=[];
   assert.deepEqual(await run((u,v,n)=>{if(n<=3) throw {status:503};return v},delays),release);
   assert.deepEqual(delays,[5000,10000,20000]);

@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Recovery, health reporting and parallel evidence checks
+
+[PR #61](https://github.com/bentlema/bible-visual-guide/pull/61) supplied the authenticated lock reader. At 18:31 UTC, the latest three finished occurrences showed no durable guide activity. The private coordination ref had a matching release. No reset was needed. The existing hourly 000003 remains the only writer. Use [run-bound ownership](COORDINATOR-RECOVERY.md), [transaction checks](TRANSACTION-RECOVERY.md) and [bounded verification reads](VERIFY-RUNS.md) from the first occurrence configured for this protocol. Never change lock formats mid-run. Busy, incomplete or ambiguous evidence remains held. Keep the existing schedule, limits, closeout reserve and owner review.
+
+Read-only rehearsals covered 34 assets across both active rosters. Elidad–Shiphtan has all eight explicit decisions. Elizaphan–Ammihud has all eight originals and eight verified keys. Refresh live heads and check for later requests. If this prefix still holds, restore the existing private checkpoint, verify the comparison and preview in order, then finalize and present the sheet. No new batch read, approval, render, ticket or upload was made by the engineering rehearsals. Neither production manifest nor any pinned release tool changed.
+
 ## December 27, 2026 UTC · Coordinator lock lookup
 
 At 18:23 UTC the private lock was released. The prior guard and validator on bf7d076 passed. The summarized commit lookup omitted required fields. Both authenticated [snapshot routes](S3-RESUME.md#authenticated-snapshot) returned identical evidence on a read-only rehearsal. Hourly 000003 should use that procedure for acquisition and release. Preserve the current release and all 16 original receipts. Reconcile the eight verified keys against live histories and restore the Elizaphan–Ammihud checkpoint. Comparison and preview are next, followed by the final receipt. Do not repeat the batch read.

@@ -12,6 +12,10 @@ Example (UTC, rounded to seconds). A 17:18:26 scheduled run starting at 17:02:41
 
 Before starting, check task history, live heads, branches, handoff, open requests and receipts. Do not overlap another writer. Claim the private publisher ref `refs/heads/coordination/000003` as follows. This dedicated ref never triggers production. Do not merge it into main.
 
+The [run-bound procedure](COORDINATOR-RECOVERY.md) governs new lock transitions. It replaces the legacy transition commands below when enabled for 000003. Never switch protocols during a run. The old helper validates historical transitions only after cutover. Use the [transaction recovery checks](TRANSACTION-RECOVERY.md) before new work.
+
+### Legacy lock format
+
 1. Use the [authenticated snapshot](#authenticated-snapshot) for both acquisition and release. Generate a fresh UUID4 for acquisition. Pass the checked commit JSON on stdin to `python3 -B scripts/coordinator_lock.py acquire UUID`. Only the original seed or a valid release is eligible. On a busy, missing or uncertain ref, stop before production. Never seize a lock by age.
 2. Submit the exact returned parent, unchanged tree and message through create_commit. Use update_ref on coordination/000003 with expected_sha equal to that parent and force false. Confirm the resulting SHA by readback. Concurrent candidates are siblings, so only one can fast-forward. No files or production metadata are written by lock operations. Production writes still require their normal guard and exact-head procedure.
 3. Recheck ownership before each side effect. Finish in-flight work and record material progress before release. Run the same procedure with `release UUID` on the exact acquired SHA. Never release someone else's lock. After an interrupted occurrence reconcile the recorded run, branches, any outstanding slots and surviving bytes before explicit recovery of a stranded lock. No parallel rescue writer.
@@ -24,7 +28,7 @@ Use the authenticated GitHub **fetch URL** tool for this private ref. The summar
 const current = await readCoordinatorLock(args => tools.mcp__codex_apps__github_fetch(args))
 ```
 
-The base is `https://api.github.com/repos/bentlema/bible-visual-guide-publisher/`. Parse the connector’s `structuredContent.content` as JSON. Read `git/ref/heads/coordination/000003`, then `git/commits/{sha}`. Incomplete fields trigger `commits/{sha}` at the identical SHA using the top-level parents and nested commit.tree and commit.message. A released lock must have its matching acquisition as sole parent with unchanged seed tree. Confirm the ref again. Disagreement, missing evidence or permanent failure stops the run. Retry only transient lock GET failures after 5, 10 and 20 seconds within the original deadline. Never retry a mutation on an ambiguous response. Re-read the ref and exact proposed commit to reconcile, stopping on uncertainty. Do not substitute a public guide tree, a cached release or a local Git login.
+The base is `https://api.github.com/repos/bentlema/bible-visual-guide-publisher/`. Parse the connector’s `structuredContent.content` as JSON. Read `git/ref/heads/coordination/000003`, then `git/commits/{sha}`. Incomplete fields trigger `commits/{sha}` at the identical SHA using the top-level parents and nested commit.tree and commit.message. A legacy release must have its matching acquisition as sole parent. A run-bound release must have its own matching idle parent. Both retain the unchanged seed tree. Confirm the ref again. Disagreement, missing evidence or permanent failure stops the run. Retry only transient lock GET failures after 5, 10 and 20 seconds within the original deadline. Never retry a mutation on an ambiguous response. Re-read the ref and exact proposed commit to reconcile, stopping on uncertainty. Do not substitute a public guide tree, a cached release or a local Git login.
 
 ## Before the single read
 

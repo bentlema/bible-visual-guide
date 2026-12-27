@@ -57,6 +57,18 @@ async function readCoordinatorLock(fetchGitHub, sleep = ms => new Promise(r => s
     requireOK(previous.message === current.message.replace(" release ", " acquire "),
               "Unpaired lock release");
   }
+  if (current.message.startsWith("000003 v2 ")) {
+    const state = JSON.parse(current.message.slice(10));
+    requireOK(state.parent === current.parents[0].sha, "Unbound ownership record");
+    if (state.state === "released") {
+      const prior = await commit(state.parent);
+      requireOK(prior.message.startsWith("000003 v2 "), "Unpaired ownership release");
+      const held = JSON.parse(prior.message.slice(10));
+      requireOK(held.parent === prior.parents[0].sha && held.state === "idle" &&
+        ["task", "run", "token", "started", "deadline", "guide", "publisher"].every(k =>
+          typeof state[k] === "string" && state[k] === held[k]), "Wrong release owner");
+    }
+  }
   requireOK(await ref() === head, "Lock changed during lookup");
   return current;
 }
