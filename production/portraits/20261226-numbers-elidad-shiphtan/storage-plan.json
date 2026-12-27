@@ -1,0 +1,44 @@
+{
+  "scope": "20261226-numbers-elidad-shiphtan",
+  "decision": "approved",
+  "reviewer": "000003 Visual Bible Coordinator",
+  "authorization_blob": "c3e07bae572ddc46a2b756b90cc42b74424feba6",
+  "inputs_blob": "3780e005c5d14fc5a5487a01f2c0f9ef82dc7f49",
+  "schema": 1,
+  "adapter_sha256": "3672a6c992acecc85b5a4dad4d662bc461a0111db449ddd96607149f4f649f2c",
+  "protocol_sha256": "af5e22b63a2e23db7fd1162f1f17c116ff30514cb2dc0738bdb54e822ddf7c5f",
+  "creatives": {
+    "elidad-son-of-chislon": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "chislon-father-of-elidad": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "bukki-son-of-jogli": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "jogli-father-of-bukki": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "hanniel-son-of-ephod": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "ephod-father-of-hanniel": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "kemuel-son-of-shiphtan": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "shiphtan-father-of-kemuel": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    }
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "scope": "20261226-numbers-elizaphan-ammihud",
+  "decision": "approved",
+  "reviewer": "000003 Visual Bible Coordinator",
+  "authorization_blob": "455c59682f85d1a70183b17a790179655249da2a",
+  "inputs_blob": "e8ec97997073e21d1a57c45764f91fac4f92da57",
+  "schema": 1,
+  "adapter_sha256": "3672a6c992acecc85b5a4dad4d662bc461a0111db449ddd96607149f4f649f2c",
+  "protocol_sha256": "af5e22b63a2e23db7fd1162f1f17c116ff30514cb2dc0738bdb54e822ddf7c5f",
+  "creatives": {
+    "elizaphan-son-of-parnach": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "parnach-father-of-elizaphan": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "paltiel-son-of-azzan": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "azzan-father-of-paltiel": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "ahihud-son-of-shelomi": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "shelomi-father-of-ahihud": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "pedahel-son-of-ammihud": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "ammihud-father-of-pedahel": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    }
+  }
+}

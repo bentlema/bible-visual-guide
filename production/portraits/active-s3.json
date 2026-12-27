@@ -4,46 +4,92 @@
   "decision": "approved",
   "packets": [
     {
-      "scope": "20261226-numbers-evi-ammihud",
-      "release_sha256": "215ce5c58600c6e58cbfe4bedf3944ddcd8249f63d59e0643453c27d950e3f6f",
+      "scope": "20261226-numbers-elidad-shiphtan",
+      "release_sha256": "0fe7fd4bfd9ede036facebc5c16a2f161223f566b047725caaf0d7866b7e2e4f",
       "members": [
         [
-          "evi-king-of-midian",
+          "elidad-son-of-chislon",
           "mature-adult",
           1
         ],
         [
-          "rekem-king-of-midian",
+          "chislon-father-of-elidad",
           "mature-adult",
           1
         ],
         [
-          "hur-king-of-midian",
+          "bukki-son-of-jogli",
           "mature-adult",
           1
         ],
         [
-          "reba-king-of-midian",
+          "jogli-father-of-bukki",
           "mature-adult",
           1
         ],
         [
-          "jair-son-of-manasseh",
+          "hanniel-son-of-ephod",
           "mature-adult",
           1
         ],
         [
-          "nobah",
+          "ephod-father-of-hanniel",
           "mature-adult",
           1
         ],
         [
-          "shemuel-son-of-ammihud",
+          "kemuel-son-of-shiphtan",
           "mature-adult",
           1
         ],
         [
-          "ammihud-father-of-shemuel",
+          "shiphtan-father-of-kemuel",
+          "mature-adult",
+          1
+        ]
+      ]
+    },
+    {
+      "scope": "20261226-numbers-elizaphan-ammihud",
+      "release_sha256": "041eb8ce3ab855281eb1d3b6ac1d6267e5935107ce74281891ba3bd85740f684",
+      "members": [
+        [
+          "elizaphan-son-of-parnach",
+          "mature-adult",
+          1
+        ],
+        [
+          "parnach-father-of-elizaphan",
+          "mature-adult",
+          1
+        ],
+        [
+          "paltiel-son-of-azzan",
+          "mature-adult",
+          1
+        ],
+        [
+          "azzan-father-of-paltiel",
+          "mature-adult",
+          1
+        ],
+        [
+          "ahihud-son-of-shelomi",
+          "mature-adult",
+          1
+        ],
+        [
+          "shelomi-father-of-ahihud",
+          "mature-adult",
+          1
+        ],
+        [
+          "pedahel-son-of-ammihud",
+          "mature-adult",
+          1
+        ],
+        [
+          "ammihud-father-of-pedahel",
           "mature-adult",
           1
         ]

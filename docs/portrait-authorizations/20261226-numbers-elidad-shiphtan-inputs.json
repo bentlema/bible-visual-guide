@@ -1,0 +1,258 @@
+{
+  "scope": "20261226-numbers-elidad-shiphtan",
+  "source_commit": "afeb6fc9d7306a74ee07f4f99d530214ae3d15b8",
+  "groups": [
+    [
+      {
+        "person_id": "elidad-son-of-chislon",
+        "name": "Elidad",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/elidad-son-of-chislon/profile",
+        "reference": "Numbers 34:21",
+        "prompt": "Elidad. Numbers 34:21. Son of Chislon; appointed to divide the inheritance for Benjamin. Appearance and age are artistic choices. An adult with rounded chin with gently angled brows, loose waves, brown eyes and a warm brown complexion. Long narrow nose, short neat beard, and attentive eyes. Three-quarter view in muted indigo. Paint a single unlettered vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft directional daylight, quiet background and anatomically plausible features. No other figures, writing, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a rounded chin with a small central hollow. Individual distinction: rounded chin with gently angled brows. Keep a distinct face."
+      },
+      {
+        "person_id": "chislon-father-of-elidad",
+        "name": "Chislon",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/chislon-father-of-elidad/profile",
+        "reference": "Numbers 34:21",
+        "prompt": "Chislon. Numbers 34:21. Named as father of Elidad, the representative of Benjamin. Appearance and age are artistic choices. An adult with rounded chin with wide-set brows, dark wavy hair, brown eyes and a warm brown complexion. Older adult with a low curved nose, creased cheeks and a full silver beard. Face turned left in unbleached linen. Paint a single unlettered vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft directional daylight, quiet background and anatomically plausible features. No other figures, writing, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a rounded chin with a small central hollow. Individual distinction: rounded chin with wide-set brows. Keep a distinct face."
+      },
+      {
+        "person_id": "bukki-son-of-jogli",
+        "name": "Bukki",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/bukki-son-of-jogli/profile",
+        "reference": "Numbers 34:22",
+        "prompt": "Bukki. Numbers 34:22. Son of Jogli; appointed to divide the inheritance for Dan. Appearance and age are artistic choices. An adult with narrow jaw with arched brows, closely cropped curls, brown eyes and a warm brown complexion. High cheekbones, a straight short nose and cropped beard. Slight rightward turn in muted ochre. Paint a single unlettered vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft directional daylight, quiet background and anatomically plausible features. No other figures, writing, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a slight downward tilt at the outer corners of the eyes. Individual distinction: narrow jaw with arched brows. Keep a distinct face."
+      },
+      {
+        "person_id": "jogli-father-of-bukki",
+        "name": "Jogli",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/jogli-father-of-bukki/profile",
+        "reference": "Numbers 34:22",
+        "prompt": "Jogli. Numbers 34:22. Named as father of Bukki, the representative of Dan. Appearance and age are artistic choices. An adult with rounded chin with gently angled brows, loose waves, brown eyes and a warm brown complexion. Older adult with a broad nose, full cheeks and a salt-and-pepper beard. Near frontal in brown wool. Paint a single unlettered vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft directional daylight, quiet background and anatomically plausible features. No other figures, writing, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a slight downward tilt at the outer corners of the eyes. Individual distinction: rounded chin with gently angled brows. Keep a distinct face."
+      },
+      {
+        "person_id": "hanniel-son-of-ephod",
+        "name": "Hanniel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/hanniel-son-of-ephod/profile",
+        "reference": "Numbers 34:23",
+        "prompt": "Hanniel. Numbers 34:23. Son of Ephod; appointed to divide the inheritance for Manasseh. Appearance and age are artistic choices. An adult with narrow jaw with gently angled brows, dark wavy hair, brown eyes and a warm brown complexion. Long fine nose, low hairline, and a compact moustache and beard. Gaze left in a dull blue mantle. Paint a single unlettered vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft directional daylight, quiet background and anatomically plausible features. No other figures, writing, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a high bridge with a gentle convex curve. Individual distinction: narrow jaw with gently angled brows. Keep a distinct face."
+      },
+      {
+        "person_id": "ephod-father-of-hanniel",
+        "name": "Ephod",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/ephod-father-of-hanniel/profile",
+        "reference": "Numbers 34:23",
+        "prompt": "Ephod. Numbers 34:23. Named as father of Hanniel, the representative of Manasseh. Appearance and age are artistic choices. An adult with broad forehead with gently angled brows, dark wavy hair, brown eyes and a warm brown complexion. Older adult with strongly defined cheek planes, a broader nose bridge, and a long grey beard. Turn right in rust-dyed wool. Paint a single unlettered vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft directional daylight, quiet background and anatomically plausible features. No other figures, writing, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a high bridge with a gentle convex curve. Individual distinction: broad forehead with gently angled brows. Keep a distinct face."
+      },
+      {
+        "person_id": "kemuel-son-of-shiphtan",
+        "name": "Kemuel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/kemuel-son-of-shiphtan/profile",
+        "reference": "Numbers 34:24",
+        "prompt": "Kemuel. Numbers 34:24. Son of Shiphtan; appointed to divide the inheritance for Ephraim. Appearance and age are artistic choices. An adult with rounded chin with arched brows, loose waves, brown eyes and a warm brown complexion. Short broad nose, high hairline, small close beard and reflective gaze. Near frontal in dusty green. Paint a single unlettered vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft directional daylight, quiet background and anatomically plausible features. No other figures, writing, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a shallow central dip in the upper lip. Individual distinction: rounded chin with arched brows. Keep a distinct face."
+      },
+      {
+        "person_id": "shiphtan-father-of-kemuel",
+        "name": "Shiphtan",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/shiphtan-father-of-kemuel/profile",
+        "reference": "Numbers 34:24",
+        "prompt": "Shiphtan. Numbers 34:24. Named as father of Kemuel, the representative of Ephraim. Appearance and age are artistic choices. An adult with square jaw with wide-set brows, closely cropped curls, brown eyes and a warm brown complexion. Older adult with deep-set eyes, a strong nose and a broad grey beard. Turn left in undyed wool. Paint a single unlettered vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft directional daylight, quiet background and anatomically plausible features. No other figures, writing, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a shallow central dip in the upper lip. Individual distinction: square jaw with wide-set brows. Keep a distinct face."
+      }
+    ]
+  ],
+  "continuity": {
+    "numbers/elidad-son-of-chislon": {
+      "review": {
+        "anchor": "Numbers 34:21",
+        "region": "israel",
+        "individual": "rounded chin with gently angled brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/elidad-son-of-chislon",
+          "parent": "numbers/chislon-father-of-elidad",
+          "relation": "father",
+          "reference": "Numbers 34:21",
+          "trait": "a rounded chin with a small central hollow"
+        }
+      ],
+      "prompt_sha256": "b1da67b9cabc7c39f0c1dde5f590534e0b7434fd50c5f7bd3d5ebd36c75ae25d"
+    },
+    "numbers/chislon-father-of-elidad": {
+      "review": {
+        "anchor": "Numbers 34:21",
+        "region": "israel",
+        "individual": "rounded chin with wide-set brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/elidad-son-of-chislon",
+          "parent": "numbers/chislon-father-of-elidad",
+          "relation": "father",
+          "reference": "Numbers 34:21",
+          "trait": "a rounded chin with a small central hollow"
+        }
+      ],
+      "prompt_sha256": "755db79bcaf0f466afa4b906ed949020a32434231df599608459cd4cf64dfd6a"
+    },
+    "numbers/bukki-son-of-jogli": {
+      "review": {
+        "anchor": "Numbers 34:22",
+        "region": "israel",
+        "individual": "narrow jaw with arched brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/bukki-son-of-jogli",
+          "parent": "numbers/jogli-father-of-bukki",
+          "relation": "father",
+          "reference": "Numbers 34:22",
+          "trait": "a slight downward tilt at the outer corners of the eyes"
+        }
+      ],
+      "prompt_sha256": "736e0f679c75f7715cd0b38ea9b63c68906b5621dfdf8bd4441ea752838da359"
+    },
+    "numbers/jogli-father-of-bukki": {
+      "review": {
+        "anchor": "Numbers 34:22",
+        "region": "israel",
+        "individual": "rounded chin with gently angled brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/bukki-son-of-jogli",
+          "parent": "numbers/jogli-father-of-bukki",
+          "relation": "father",
+          "reference": "Numbers 34:22",
+          "trait": "a slight downward tilt at the outer corners of the eyes"
+        }
+      ],
+      "prompt_sha256": "43c307b5efd845e281b7923d9d5f4b58945d02b19111045cbbfb5d035b0395ab"
+    },
+    "numbers/hanniel-son-of-ephod": {
+      "review": {
+        "anchor": "Numbers 34:23",
+        "region": "israel",
+        "individual": "narrow jaw with gently angled brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/hanniel-son-of-ephod",
+          "parent": "numbers/ephod-father-of-hanniel",
+          "relation": "father",
+          "reference": "Numbers 34:23",
+          "trait": "a high bridge with a gentle convex curve"
+        }
+      ],
+      "prompt_sha256": "0083ac73843c29f58163829e1f3a537e7e82b999adb523dfde43ad972d52f331"
+    },
+    "numbers/ephod-father-of-hanniel": {
+      "review": {
+        "anchor": "Numbers 34:23",
+        "region": "israel",
+        "individual": "broad forehead with gently angled brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/hanniel-son-of-ephod",
+          "parent": "numbers/ephod-father-of-hanniel",
+          "relation": "father",
+          "reference": "Numbers 34:23",
+          "trait": "a high bridge with a gentle convex curve"
+        }
+      ],
+      "prompt_sha256": "95686f96014d12061e3861e8fa28aa870e1bf0d7d9caca99aee976c1e862061f"
+    },
+    "numbers/kemuel-son-of-shiphtan": {
+      "review": {
+        "anchor": "Numbers 34:24",
+        "region": "israel",
+        "individual": "rounded chin with arched brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/kemuel-son-of-shiphtan",
+          "parent": "numbers/shiphtan-father-of-kemuel",
+          "relation": "father",
+          "reference": "Numbers 34:24",
+          "trait": "a shallow central dip in the upper lip"
+        }
+      ],
+      "prompt_sha256": "9f085c4d6b23e7e13afb0db01f042167f6c7663b98a23c7a99692ff909a7cf22"
+    },
+    "numbers/shiphtan-father-of-kemuel": {
+      "review": {
+        "anchor": "Numbers 34:24",
+        "region": "israel",
+        "individual": "square jaw with wide-set brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/kemuel-son-of-shiphtan",
+          "parent": "numbers/shiphtan-father-of-kemuel",
+          "relation": "father",
+          "reference": "Numbers 34:24",
+          "trait": "a shallow central dip in the upper lip"
+        }
+      ],
+      "prompt_sha256": "9aa024a872f95b5930f607321a762afe77c0e09443855ff5ec2d4050e559c6b1"
+    }
+  }
+}
