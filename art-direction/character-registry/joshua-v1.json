@@ -9,8 +9,8 @@
   },
   "coverage": {
     "status": "partial",
-    "through_chapter": 11,
-    "next_chapter": 12
+    "through_chapter": 12,
+    "next_chapter": 13
   },
   "chapters": {
     "1": {
@@ -56,6 +56,10 @@
     "11": {
       "verses": 23,
       "review": "Jabin of Hazor summons Jobab of Madon and the rulers of Shimron and Achshaph. The wider coalition gathers at the waters of Merom. Joshua takes Hazor and its king dies. The closing survey describes peoples, cities and tribal lands."
+    },
+    "12": {
+      "verses": 24,
+      "review": "Sihon and Og ruled east of Jordan in the days of Moses. The list west of Jordan numbers thirty-one kings and identifies each by his seat or domain. Several titles recall earlier campaigns. Where titles leave the individual uncertain, retain the occurrence for review."
     }
   },
   "people": {
@@ -83,7 +87,8 @@
         "Joshua 11:12",
         "Joshua 11:15",
         "Joshua 11:20",
-        "Joshua 11:23"
+        "Joshua 11:23",
+        "Joshua 12:6"
       ],
       "aliases": [],
       "relationships": "The former leader whose commands Joshua observes.",
@@ -206,7 +211,8 @@
         "Joshua 11:16",
         "Joshua 11:18",
         "Joshua 11:21",
-        "Joshua 11:23"
+        "Joshua 11:23",
+        "Joshua 12:7"
       ],
       "aliases": [],
       "relationships": "Son of Nun and successor to Moses.",
@@ -268,7 +274,9 @@
       "name": "Sihon",
       "anchors": [
         "Joshua 2:10",
-        "Joshua 9:10"
+        "Joshua 9:10",
+        "Joshua 12:2",
+        "Joshua 12:5"
       ],
       "aliases": [],
       "relationships": "One of the two kings whose defeat Rahab recalls.",
@@ -278,7 +286,8 @@
       "name": "Og",
       "anchors": [
         "Joshua 2:10",
-        "Joshua 9:10"
+        "Joshua 9:10",
+        "Joshua 12:4"
       ],
       "aliases": [],
       "relationships": "One of the two kings whose defeat Rahab recalls.",
@@ -333,7 +342,8 @@
         "Joshua 8:2",
         "Joshua 10:1",
         "Joshua 10:28",
-        "Joshua 10:30"
+        "Joshua 10:30",
+        "Joshua 12:9"
       ],
       "aliases": [],
       "relationships": "Unnamed king who sends to Rahab about the spies.",
@@ -483,7 +493,8 @@
         "Joshua 8:14",
         "Joshua 8:23",
         "Joshua 8:29",
-        "Joshua 10:1"
+        "Joshua 10:1",
+        "Joshua 12:9"
       ],
       "aliases": [],
       "relationships": "Ruler of Ai captured and brought to Joshua.",
@@ -509,7 +520,8 @@
         "Joshua 10:3",
         "Joshua 10:5",
         "Joshua 10:23",
-        "Joshua 10:26"
+        "Joshua 10:26",
+        "Joshua 12:10"
       ],
       "aliases": [],
       "relationships": "King of Jerusalem. Calls on four fellow rulers against Gibeon.",
@@ -559,7 +571,8 @@
         "Joshua 10:3",
         "Joshua 10:5",
         "Joshua 10:23",
-        "Joshua 10:26"
+        "Joshua 10:26",
+        "Joshua 12:11"
       ],
       "aliases": [],
       "relationships": "King of Jarmuth. Joins the five rulers at Gibeon.",
@@ -584,7 +597,8 @@
         "Joshua 10:3",
         "Joshua 10:5",
         "Joshua 10:23",
-        "Joshua 10:26"
+        "Joshua 10:26",
+        "Joshua 12:11"
       ],
       "aliases": [],
       "relationships": "King of Lachish. Joins the five rulers at Gibeon.",
@@ -609,7 +623,8 @@
         "Joshua 10:3",
         "Joshua 10:5",
         "Joshua 10:23",
-        "Joshua 10:26"
+        "Joshua 10:26",
+        "Joshua 12:12"
       ],
       "aliases": [],
       "relationships": "King of Eglon. Joins the five rulers at Gibeon. His personal name also occurs as a city name later in the chapter.",
@@ -631,7 +646,8 @@
     "king-of-makkedah": {
       "name": "King of Makkedah",
       "anchors": [
-        "Joshua 10:28"
+        "Joshua 10:28",
+        "Joshua 12:16"
       ],
       "aliases": [],
       "relationships": "King of Makkedah. Unnamed ruler of the city taken after the five kings have died.",
@@ -654,7 +670,8 @@
       "name": "King of Libnah",
       "anchors": [
         "Joshua 10:30",
-        "Joshua 10:39"
+        "Joshua 10:39",
+        "Joshua 12:15"
       ],
       "aliases": [],
       "relationships": "King of Libnah. Unnamed ruler at the taking of Libnah, recalled at Debir.",
@@ -676,7 +693,8 @@
     "horam-king-of-gezer": {
       "name": "Horam",
       "anchors": [
-        "Joshua 10:33"
+        "Joshua 10:33",
+        "Joshua 12:12"
       ],
       "aliases": [],
       "relationships": "King of Gezer. Comes to the aid of Lachish from Gezer.",
@@ -698,7 +716,8 @@
     "king-of-debir": {
       "name": "King of Debir",
       "anchors": [
-        "Joshua 10:39"
+        "Joshua 10:39",
+        "Joshua 12:13"
       ],
       "aliases": [],
       "relationships": "King of Debir. Unnamed ruler of the city named at verse 38.",
@@ -721,7 +740,8 @@
       "name": "Jabin",
       "anchors": [
         "Joshua 11:1",
-        "Joshua 11:10"
+        "Joshua 11:10",
+        "Joshua 12:19"
       ],
       "aliases": [],
       "relationships": "King of Hazor who summoned the northern coalition.",
@@ -743,7 +763,8 @@
     "jobab-king-of-madon": {
       "name": "Jobab",
       "anchors": [
-        "Joshua 11:1"
+        "Joshua 11:1",
+        "Joshua 12:19"
       ],
       "aliases": [],
       "relationships": "King of Madon to whom Jabin sent.",
@@ -787,7 +808,8 @@
     "king-of-achshaph": {
       "name": "King of Achshaph",
       "anchors": [
-        "Joshua 11:1"
+        "Joshua 11:1",
+        "Joshua 12:20"
       ],
       "aliases": [],
       "relationships": "Unnamed ruler of Achshaph, one of the recipients of Jabin’s summons.",
@@ -804,6 +826,336 @@
           "clothing": "Muted ochre outer cloth"
         },
         "continuity": "Preserve the face shape and brow line as individual artistic choices."
+      }
+    },
+    "king-of-geder": {
+      "name": "King of Geder",
+      "anchors": [
+        "Joshua 12:13"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Geder; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long oval face with a pointed chin",
+          "hair": "Loose dark waves, short beard",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Lean mature adult",
+          "clothing": "Plain woven umber mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-hormah": {
+      "name": "King of Hormah",
+      "anchors": [
+        "Joshua 12:14"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Hormah; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Deep-set eyes beneath a gently bowed brow",
+          "hair": "Short salt-and-pepper curls",
+          "eyes": "brown",
+          "complexion": "olive-brown",
+          "apparent_stage_and_build": "Broad older adult",
+          "clothing": "Plain woven ochre mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-adullam": {
+      "name": "King of Adullam",
+      "anchors": [
+        "Joshua 12:15"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Adullam; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Full cheeks and a small dimple beneath the lower lip",
+          "hair": "Dark close curls and a narrow beard",
+          "eyes": "brown",
+          "complexion": "medium brown",
+          "apparent_stage_and_build": "Stocky mature adult",
+          "clothing": "Plain woven indigo mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-bethel": {
+      "name": "King of Bethel",
+      "anchors": [
+        "Joshua 12:16"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Bethel; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Straight brows above wide-set eyes",
+          "hair": "Wavy hair swept behind the ears",
+          "eyes": "brown",
+          "complexion": "deep brown",
+          "apparent_stage_and_build": "Slender mature adult",
+          "clothing": "Plain woven russet mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-tappuah": {
+      "name": "King of Tappuah",
+      "anchors": [
+        "Joshua 12:17"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Tappuah; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "High rounded forehead and tapered jaw",
+          "hair": "Short dense curls with silver temples",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Compact older adult",
+          "clothing": "Plain woven sage mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-hepher": {
+      "name": "King of Hepher",
+      "anchors": [
+        "Joshua 12:17"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Hepher; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long nose with a low bridge and a squared chin",
+          "hair": "Thick chestnut waves",
+          "eyes": "brown",
+          "complexion": "olive-brown",
+          "apparent_stage_and_build": "Tall mature adult",
+          "clothing": "Plain woven clay mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-aphek": {
+      "name": "King of Aphek",
+      "anchors": [
+        "Joshua 12:18"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Aphek; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad nasal bridge and a shallow cleft in the chin",
+          "hair": "Cropped dark curls and a full beard",
+          "eyes": "brown",
+          "complexion": "medium brown",
+          "apparent_stage_and_build": "Solid mature adult",
+          "clothing": "Plain woven umber mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-lasharon": {
+      "name": "King of Lasharon",
+      "anchors": [
+        "Joshua 12:18"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Lasharon; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Narrow temples and strongly defined cheekbones",
+          "hair": "Grey curls with a short beard",
+          "eyes": "brown",
+          "complexion": "deep brown",
+          "apparent_stage_and_build": "Lean older adult",
+          "clothing": "Plain woven sand mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-taanach": {
+      "name": "King of Taanach",
+      "anchors": [
+        "Joshua 12:21"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Taanach; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Heavy-lidded eyes and a broad rounded chin",
+          "hair": "Dark waves with a few silver strands",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Broad mature adult",
+          "clothing": "Plain woven slate mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-megiddo": {
+      "name": "King of Megiddo",
+      "anchors": [
+        "Joshua 12:21"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Megiddo; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Strong cheekbones and an upturned nose tip",
+          "hair": "Short coarse black curls",
+          "eyes": "brown",
+          "complexion": "olive-brown",
+          "apparent_stage_and_build": "Slender adult",
+          "clothing": "Plain woven olive mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-kedesh": {
+      "name": "King of Kedesh",
+      "anchors": [
+        "Joshua 12:22"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Kedesh; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Level brows and a soft, rounded jaw",
+          "hair": "Short grey waves",
+          "eyes": "brown",
+          "complexion": "medium brown",
+          "apparent_stage_and_build": "Compact older adult",
+          "clothing": "Plain woven madder mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-jokneam-of-carmel": {
+      "name": "King of Jokneam of Carmel",
+      "anchors": [
+        "Joshua 12:22"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Jokneam of Carmel; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Deep chin and a high straight nose bridge",
+          "hair": "Dark wavy hair and a close beard",
+          "eyes": "brown",
+          "complexion": "deep brown",
+          "apparent_stage_and_build": "Tall adult",
+          "clothing": "Plain woven ochre mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-dor": {
+      "name": "King of Dor",
+      "anchors": [
+        "Joshua 12:23"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Dor; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Hooded eyes and a long, gently curved nose",
+          "hair": "Silver hair swept back from the brow",
+          "eyes": "brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Lean older adult",
+          "clothing": "Plain woven indigo mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-the-nations-of-gilgal": {
+      "name": "King of the nations of Gilgal",
+      "anchors": [
+        "Joshua 12:23"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of the nations of Gilgal; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Wide forehead and a short square jaw",
+          "hair": "Loose black curls",
+          "eyes": "brown",
+          "complexion": "olive-brown",
+          "apparent_stage_and_build": "Sturdy mature adult",
+          "clothing": "Plain woven umber mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
+      }
+    },
+    "king-of-tirzah": {
+      "name": "King of Tirzah",
+      "anchors": [
+        "Joshua 12:24"
+      ],
+      "aliases": [],
+      "relationships": "Listed among the kings defeated west of Jordan. Identified by the title King of Tirzah; the entry supplies no personal name or family.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Close-set eyes and a tapered chin",
+          "hair": "Short brown waves with grey at the temples",
+          "eyes": "brown",
+          "complexion": "medium brown",
+          "apparent_stage_and_build": "Medium-built mature adult",
+          "clothing": "Plain woven blue-grey mantle"
+        },
+        "continuity": "Retain the individual facial landmarks in later views."
       }
     }
   },
@@ -932,6 +1284,49 @@
         "Joshua 11:22"
       ],
       "decision": "The other kings, armies and Anakims are collective mentions without individually identified members. The tribal and geographical names here do not introduce new portraits."
+    },
+    {
+      "references": [
+        "Joshua 12:6",
+        "Joshua 12:7",
+        "Joshua 12:8"
+      ],
+      "decision": "The eastern tribes, western tribes and six peoples are collective designations. The list distinguishes the conquests associated with Moses and Joshua."
+    },
+    {
+      "references": [
+        "Joshua 10:3",
+        "Joshua 10:26",
+        "Joshua 10:37",
+        "Joshua 12:10"
+      ],
+      "decision": "The list gives a single Hebron title without specifying whether it refers to Hoham or the unnamed king at the taking of Hebron. Retain the open identity question."
+    },
+    {
+      "references": [
+        "Numbers 21:1",
+        "Numbers 21:3",
+        "Numbers 33:40",
+        "Joshua 12:14"
+      ],
+      "decision": "The western list counts Hormah and Arad separately. Its king of Arad is unnamed. The earlier King Arad is already registered. Keep the Joshua occurrence unresolved pending evidence of personal identity or succession."
+    },
+    {
+      "references": [
+        "Joshua 11:1",
+        "Joshua 12:20"
+      ],
+      "decision": "The earlier alliance mentions Shimron. The list reads Shimronmeron. Retain this occurrence for comparison without assigning another likeness or asserting that the rulers are identical."
+    },
+    {
+      "references": [
+        "Joshua 8:17",
+        "Joshua 12:9",
+        "Joshua 12:16",
+        "Joshua 12:23",
+        "Joshua 12:24"
+      ],
+      "decision": "Ai beside Bethel and Bethel have separate kings. Dor and the nations of Gilgal each have one listed ruler. Preserve each as an individual office within the total of thirty-one."
     }
   ]
 }

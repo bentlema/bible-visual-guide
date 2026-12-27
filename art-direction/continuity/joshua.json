@@ -24,6 +24,11 @@
       "period": "Northern campaign in the days of Joshua",
       "source": "Joshua 11:1–5, 10–13",
       "direction": "Use a plain woven garment and a quiet background suitable for the northern city rulers. The alliance gathers by the waters of Merom. Personal features, colours and dress details are artistic choices."
+    },
+    "western-conquest-list": {
+      "period": "Survey of western kingdoms taken in the days of Joshua",
+      "source": "Joshua 12:7, 8 and 24",
+      "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
     }
   },
   "people": {
@@ -147,6 +152,96 @@
       "region": "northern-canaan",
       "individual": "Broad jaw, low arch to the brows and a rounded nose tip",
       "family_note": "Joshua 11:1 identifies the city and office. No parents or siblings are named."
+    },
+    "joshua/king-of-geder": {
+      "anchor": "Joshua 12:13",
+      "region": "western-conquest-list",
+      "individual": "Long oval face with a pointed chin",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-hormah": {
+      "anchor": "Joshua 12:14",
+      "region": "western-conquest-list",
+      "individual": "Deep-set eyes beneath a gently bowed brow",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-adullam": {
+      "anchor": "Joshua 12:15",
+      "region": "western-conquest-list",
+      "individual": "Full cheeks and a small dimple beneath the lower lip",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-bethel": {
+      "anchor": "Joshua 12:16",
+      "region": "western-conquest-list",
+      "individual": "Straight brows above wide-set eyes",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-tappuah": {
+      "anchor": "Joshua 12:17",
+      "region": "western-conquest-list",
+      "individual": "High rounded forehead and tapered jaw",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-hepher": {
+      "anchor": "Joshua 12:17",
+      "region": "western-conquest-list",
+      "individual": "Long nose with a low bridge and a squared chin",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-aphek": {
+      "anchor": "Joshua 12:18",
+      "region": "western-conquest-list",
+      "individual": "Broad nasal bridge and a shallow cleft in the chin",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-lasharon": {
+      "anchor": "Joshua 12:18",
+      "region": "western-conquest-list",
+      "individual": "Narrow temples and strongly defined cheekbones",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-taanach": {
+      "anchor": "Joshua 12:21",
+      "region": "western-conquest-list",
+      "individual": "Heavy-lidded eyes and a broad rounded chin",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-megiddo": {
+      "anchor": "Joshua 12:21",
+      "region": "western-conquest-list",
+      "individual": "Strong cheekbones and an upturned nose tip",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-kedesh": {
+      "anchor": "Joshua 12:22",
+      "region": "western-conquest-list",
+      "individual": "Level brows and a soft, rounded jaw",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-jokneam-of-carmel": {
+      "anchor": "Joshua 12:22",
+      "region": "western-conquest-list",
+      "individual": "Deep chin and a high straight nose bridge",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-dor": {
+      "anchor": "Joshua 12:23",
+      "region": "western-conquest-list",
+      "individual": "Hooded eyes and a long, gently curved nose",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-the-nations-of-gilgal": {
+      "anchor": "Joshua 12:23",
+      "region": "western-conquest-list",
+      "individual": "Wide forehead and a short square jaw",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+    },
+    "joshua/king-of-tirzah": {
+      "anchor": "Joshua 12:24",
+      "region": "western-conquest-list",
+      "individual": "Close-set eyes and a tapered chin",
+      "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
     }
   },
   "links": [

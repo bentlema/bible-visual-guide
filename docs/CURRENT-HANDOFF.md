@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Hanniel and Ephod saved
+
+000003 started at 03:54:44 UTC. Both approved manifests matched on green heads. The prior four receipts matched the first-attempt signers and exact-version verifiers. The private transport probe, lossless native transfer and first regional HEAD passed.
+
+- hanniel-son-of-ephod · [signer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52054120088) · [exact-version verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52054270640) · [receipt](https://github.com/bentlema/bible-visual-guide/commit/2e3064012520d54af7f40f831c58ec4ff490823b)
+- ephod-father-of-hanniel · [signer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52054480411) · [exact-version verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52054661737) · [receipt](https://github.com/bentlema/bible-visual-guide/commit/f60a1e4969b80768092f3c98b7326d5bbab8753e)
+
+Two charged, two native calls, two exact PNGs, two tickets, two conditional PUTs and two independently verified saves. The parallel originals took 52 and 53 seconds through private preservation. Full pair time was approximately ten minutes, from charge preparation at 03:58 UTC to confirmed receipts at 04:08 UTC. After Hanniel’s verifier, the local checkout needed the already-published verification request restored from main before finalizing. No remote transaction or render repeated.
+
+Elidad–Shiphtan has six of eight verified originals. Kemuel and Shiphtan are next. Elizaphan–Ammihud has zero of eight. No open transactions or pending owner sheets. Publication retains the next alternating turn when eligible.
+
+Checked all 24 verses of Joshua 12 against the pinned PCE. Fifteen new editorial profiles bring Joshua to 36 candidates. The identities behind the Hebron, Arad and Shimronmeron titles remain open. The inventory covers 199/929 chapters. Resume at Joshua 13.
+
 ## 2026-12-27 03:23 UTC · Joshua 11 citation repair
 
 [Validation on 42f62b5](https://github.com/bentlema/bible-visual-guide/actions/runs/52048783123) rejected three ranges in a single identity note. Expanded them to eight individual Joshua 11 citations and checked each against the PCE. The unchanged inventory test passed locally. Use individual verse entries in registry references and run `python3 -B -m unittest discover -s tests -p test_pentateuch_registries.py` before publishing further chapter edits.
