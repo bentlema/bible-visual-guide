@@ -1,0 +1,258 @@
+{
+  "scope": "20261226-numbers-elizaphan-ammihud",
+  "source_commit": "afeb6fc9d7306a74ee07f4f99d530214ae3d15b8",
+  "groups": [
+    [
+      {
+        "person_id": "elizaphan-son-of-parnach",
+        "name": "Elizaphan",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/elizaphan-son-of-parnach/profile",
+        "reference": "Numbers 34:25",
+        "prompt": "Elizaphan. Numbers 34:25. Son of Parnach; appointed to divide the inheritance for Zebulun. Age and appearance are artistic choices. Give this man a long oval face with arched brows, closely cropped curls, brown eyes and a warm brown complexion. Full mouth and a short pointed beard. Face turned left, in undyed linen. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a narrow nasal tip and high cheek planes. Individual distinction: long oval face with arched brows. Keep a distinct face."
+      },
+      {
+        "person_id": "parnach-father-of-elizaphan",
+        "name": "Parnach",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/parnach-father-of-elizaphan/profile",
+        "reference": "Numbers 34:25",
+        "prompt": "Parnach. Numbers 34:25. Named as father of Elizaphan, the representative of Zebulun. Age and appearance are artistic choices. Give this man a square jaw with gently angled brows, dark wavy hair, brown eyes and a warm brown complexion. Older man with a cleft chin, deep smile lines and a long grey beard. Three-quarter view in madder. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a narrow nasal tip and high cheek planes. Individual distinction: square jaw with gently angled brows. Keep a distinct face."
+      },
+      {
+        "person_id": "paltiel-son-of-azzan",
+        "name": "Paltiel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/paltiel-son-of-azzan/profile",
+        "reference": "Numbers 34:26",
+        "prompt": "Paltiel. Numbers 34:26. Son of Azzan; appointed to divide the inheritance for Issachar. Age and appearance are artistic choices. Give this man a long oval face with gently angled brows, thick curls, brown eyes and a warm brown complexion. Adult with prominent ears and a short beard with a rounded edge. Direct gaze, dull green mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a subtle crease beneath the lower lip. Individual distinction: long oval face with gently angled brows. Keep a distinct face."
+      },
+      {
+        "person_id": "azzan-father-of-paltiel",
+        "name": "Azzan",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/azzan-father-of-paltiel/profile",
+        "reference": "Numbers 34:26",
+        "prompt": "Azzan. Numbers 34:26. Named as father of Paltiel, the representative of Issachar. Age and appearance are artistic choices. Give this man a rounded chin with arched brows, thick curls, brown eyes and a warm brown complexion. Older adult with hooded eyes, fine grey curls and full cheeks. Looking to the right in clay brown. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a subtle crease beneath the lower lip. Individual distinction: rounded chin with arched brows. Keep a distinct face."
+      },
+      {
+        "person_id": "ahihud-son-of-shelomi",
+        "name": "Ahihud",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/ahihud-son-of-shelomi/profile",
+        "reference": "Numbers 34:27",
+        "prompt": "Ahihud. Numbers 34:27. Son of Shelomi; appointed to divide the inheritance for Asher. Age and appearance are artistic choices. Give this man a square jaw with wide-set brows, closely cropped curls, brown eyes and a warm brown complexion. Adult with a strong chin and closely trimmed beard. Three-quarter view in ochre. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: wide-set brows with fine outer ends. Individual distinction: square jaw with wide-set brows. Keep a distinct face."
+      },
+      {
+        "person_id": "shelomi-father-of-ahihud",
+        "name": "Shelomi",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/shelomi-father-of-ahihud/profile",
+        "reference": "Numbers 34:27",
+        "prompt": "Shelomi. Numbers 34:27. Named as father of Ahihud, the representative of Asher. Age and appearance are artistic choices. Give this man a narrow jaw with wide-set brows, closely cropped curls, brown eyes and a warm brown complexion. Older man with a long upper lip and silver-flecked cropped hair. Soft gaze in a muted blue garment. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: wide-set brows with fine outer ends. Individual distinction: narrow jaw with wide-set brows. Keep a distinct face."
+      },
+      {
+        "person_id": "pedahel-son-of-ammihud",
+        "name": "Pedahel",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/pedahel-son-of-ammihud/profile",
+        "reference": "Numbers 34:28",
+        "prompt": "Pedahel. Numbers 34:28. Son of Ammihud; appointed to divide the inheritance for Naphtali. Age and appearance are artistic choices. Give this man a rounded chin with wide-set brows, closely cropped curls, brown eyes and a warm brown complexion. Adult with a broad mouth, dimpled cheeks and a tapered beard. Upright, wearing umber. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a low straight hairline with soft temple curves. Individual distinction: rounded chin with wide-set brows. Keep a distinct face."
+      },
+      {
+        "person_id": "ammihud-father-of-pedahel",
+        "name": "Ammihud",
+        "registry": "art-direction/character-registry/numbers-v1.json",
+        "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+        "profile_pointer": "/people/ammihud-father-of-pedahel/profile",
+        "reference": "Numbers 34:28",
+        "prompt": "Ammihud. Numbers 34:28. Named as father of Pedahel, the representative of Naphtali. Age and appearance are artistic choices. Give this man a broad forehead with level brows, closely cropped curls, brown eyes and a warm brown complexion. Older man with a fine nose, lean cheeks and a long white beard. Looking left in faded indigo. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a low straight hairline with soft temple curves. Individual distinction: broad forehead with level brows. Keep a distinct face."
+      }
+    ]
+  ],
+  "continuity": {
+    "numbers/elizaphan-son-of-parnach": {
+      "review": {
+        "anchor": "Numbers 34:25",
+        "region": "israel",
+        "individual": "long oval face with arched brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/elizaphan-son-of-parnach",
+          "parent": "numbers/parnach-father-of-elizaphan",
+          "relation": "father",
+          "reference": "Numbers 34:25",
+          "trait": "a narrow nasal tip and high cheek planes"
+        }
+      ],
+      "prompt_sha256": "c13a0f779d9b0e359303e6195b9bdf39aad991164318f4d1443b777074a71d0b"
+    },
+    "numbers/parnach-father-of-elizaphan": {
+      "review": {
+        "anchor": "Numbers 34:25",
+        "region": "israel",
+        "individual": "square jaw with gently angled brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/elizaphan-son-of-parnach",
+          "parent": "numbers/parnach-father-of-elizaphan",
+          "relation": "father",
+          "reference": "Numbers 34:25",
+          "trait": "a narrow nasal tip and high cheek planes"
+        }
+      ],
+      "prompt_sha256": "6b367142f3942c2dde96f95233610dc812e5ee9dd1c488f4626d2ec3c4efc3ce"
+    },
+    "numbers/paltiel-son-of-azzan": {
+      "review": {
+        "anchor": "Numbers 34:26",
+        "region": "israel",
+        "individual": "long oval face with gently angled brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/paltiel-son-of-azzan",
+          "parent": "numbers/azzan-father-of-paltiel",
+          "relation": "father",
+          "reference": "Numbers 34:26",
+          "trait": "a subtle crease beneath the lower lip"
+        }
+      ],
+      "prompt_sha256": "660bae8c196e01230b7e3b812ab5a33ac2584f43cfa013e60ea08de6ec3f6849"
+    },
+    "numbers/azzan-father-of-paltiel": {
+      "review": {
+        "anchor": "Numbers 34:26",
+        "region": "israel",
+        "individual": "rounded chin with arched brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/paltiel-son-of-azzan",
+          "parent": "numbers/azzan-father-of-paltiel",
+          "relation": "father",
+          "reference": "Numbers 34:26",
+          "trait": "a subtle crease beneath the lower lip"
+        }
+      ],
+      "prompt_sha256": "84d74bd38f85357a3005b8ec34a7b08ed173c669d615c100a067ea035bc61e68"
+    },
+    "numbers/ahihud-son-of-shelomi": {
+      "review": {
+        "anchor": "Numbers 34:27",
+        "region": "israel",
+        "individual": "square jaw with wide-set brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/ahihud-son-of-shelomi",
+          "parent": "numbers/shelomi-father-of-ahihud",
+          "relation": "father",
+          "reference": "Numbers 34:27",
+          "trait": "wide-set brows with fine outer ends"
+        }
+      ],
+      "prompt_sha256": "8102765ad5e8b45e971535aa0c55b3f863df9ac6df7f7894d6d974c3ba5c7d1c"
+    },
+    "numbers/shelomi-father-of-ahihud": {
+      "review": {
+        "anchor": "Numbers 34:27",
+        "region": "israel",
+        "individual": "narrow jaw with wide-set brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/ahihud-son-of-shelomi",
+          "parent": "numbers/shelomi-father-of-ahihud",
+          "relation": "father",
+          "reference": "Numbers 34:27",
+          "trait": "wide-set brows with fine outer ends"
+        }
+      ],
+      "prompt_sha256": "eeb2ebab3ed8506b66102781aed7ffd1a2c5c9c87ee16f61e179fc6d03e8504c"
+    },
+    "numbers/pedahel-son-of-ammihud": {
+      "review": {
+        "anchor": "Numbers 34:28",
+        "region": "israel",
+        "individual": "rounded chin with wide-set brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/pedahel-son-of-ammihud",
+          "parent": "numbers/ammihud-father-of-pedahel",
+          "relation": "father",
+          "reference": "Numbers 34:28",
+          "trait": "a low straight hairline with soft temple curves"
+        }
+      ],
+      "prompt_sha256": "141c441009499e45ef63b52db477388ed50c1049c47093ddbd5a32b7e495b22c"
+    },
+    "numbers/ammihud-father-of-pedahel": {
+      "review": {
+        "anchor": "Numbers 34:28",
+        "region": "israel",
+        "individual": "broad forehead with level brows"
+      },
+      "regional_evidence": {
+        "period": "Division of the land",
+        "source": "Numbers 34:16–29",
+        "direction": "Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural."
+      },
+      "links": [
+        {
+          "child": "numbers/pedahel-son-of-ammihud",
+          "parent": "numbers/ammihud-father-of-pedahel",
+          "relation": "father",
+          "reference": "Numbers 34:28",
+          "trait": "a low straight hairline with soft temple curves"
+        }
+      ],
+      "prompt_sha256": "a21e27b6017f5e3b5687b0cd5cc7d91b338f21935414f1979960eb21bc0da292"
+    }
+  }
+}

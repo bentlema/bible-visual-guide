@@ -1,0 +1,10 @@
+{
+  "scope": "20261226-numbers-elidad-shiphtan",
+  "decision": "approved",
+  "reviewer": "000003 Visual Bible Coordinator",
+  "authorization_blob": "c3e07bae572ddc46a2b756b90cc42b74424feba6",
+  "inputs_blob": "3780e005c5d14fc5a5487a01f2c0f9ef82dc7f49",
+  "adapter_sha256": "632bcf712525684c7a615cc1a1acda73dee1680dd9ab3de9d7f1650a1a07dd2d",
+  "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+  "scope_of_review": "Eligibility, roster, prompt, Scripture and metadata only. Likeness pending."
+}

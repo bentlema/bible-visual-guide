@@ -1,0 +1,35 @@
+{
+  "id": "20261226-numbers-elidad-shiphtan",
+  "source_commit": "afeb6fc9d7306a74ee07f4f99d530214ae3d15b8",
+  "owner_direction": "Mark authorized continuing eligible portrait production with one Coordinator and 24 calls per run. Preserve the unresolved Zur identity hold.",
+  "owner": "Mark Bentley",
+  "date": "2026-12-26",
+  "max_calls": 8,
+  "per_person": 1,
+  "batch": [
+    {
+      "book": "numbers",
+      "registry": "art-direction/character-registry/numbers-v1.json",
+      "ids": [
+        "elidad-son-of-chislon",
+        "chislon-father-of-elidad",
+        "bukki-son-of-jogli",
+        "jogli-father-of-bukki",
+        "hanniel-son-of-ephod",
+        "ephod-father-of-hanniel",
+        "kemuel-son-of-shiphtan",
+        "shiphtan-father-of-kemuel"
+      ]
+    }
+  ],
+  "stages": {
+    "elidad-son-of-chislon": "mature-adult",
+    "chislon-father-of-elidad": "mature-adult",
+    "bukki-son-of-jogli": "mature-adult",
+    "jogli-father-of-bukki": "mature-adult",
+    "hanniel-son-of-ephod": "mature-adult",
+    "ephod-father-of-hanniel": "mature-adult",
+    "kemuel-son-of-shiphtan": "mature-adult",
+    "shiphtan-father-of-kemuel": "mature-adult"
+  }
+}
