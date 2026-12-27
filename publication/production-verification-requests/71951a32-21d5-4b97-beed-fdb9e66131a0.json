@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "71951a32-21d5-4b97-beed-fdb9e66131a0",
+    "nonce": "11482198d36c739622f9f909b108cd6bc3d5e127ee14fa1003598abcef8e2cd8",
+    "sha256": "d07967ed2e10170a95ab4ea65511349e4b8fcfb94205603c7d0ee04cef700b8c",
+    "size": 1537242,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elizaphan-ammihud",
+      "asset_id": "preview",
+      "creative_version": 1
+    },
+    "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+    "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5"
+  },
+  "version_id": "xfQ1n0QipKvwtM6iaUaydwLQOOviY3t6",
+  "issuer_commit": "6198806d9704ff89d56c4fa42f59ac47bd38951a",
+  "issuer_run": 52157251524,
+  "ticket_sha256": "8a6e91e487575008591b6dd69d8e847926cf1faaad9bea8aa12ea6ed5112fa11",
+  "s3_request_id": "GCMYM4CCK8XX7726"
+}
