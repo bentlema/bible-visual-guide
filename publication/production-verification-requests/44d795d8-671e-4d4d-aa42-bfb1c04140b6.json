@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "44d795d8-671e-4d4d-aa42-bfb1c04140b6",
+    "nonce": "2849dda363718c629bc74b8faf1c00e90a992e092261f2924413a0fe7dc1a4c7",
+    "sha256": "daccc185678fc7b0f2ce11b4781e574563d6faa800f50897dfce95e05d5a398d",
+    "size": 3256006,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elizaphan-ammihud",
+      "asset_id": "ahihud-son-of-shelomi-key",
+      "creative_version": 1
+    },
+    "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+    "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5"
+  },
+  "version_id": "_RLRuY1lX4ybswbXqRM9fYSIo..RS7WU",
+  "issuer_commit": "2db77a23a150b4af0fd292b1e54cd0e59141b9ec",
+  "issuer_run": 52120719901,
+  "ticket_sha256": "ecd953714f136e38ee5937d506f1f06d667980f76b39d6617ecc04b887d3ada8",
+  "s3_request_id": "YSN0HXVB1QDSM8YD"
+}
