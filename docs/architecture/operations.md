@@ -1,5 +1,7 @@
 # Operating and recovering production
 
+Follow [Coordinator recovery](../COORDINATOR-RECOVERY.md) for run ownership, recovery criteria, health checks and escalation. Use [transaction reconciliation](../TRANSACTION-RECOVERY.md) and the [bounded audit](../VERIFY-RUNS.md) for durable evidence. These procedures grant no new dispatch, read or upload authority.
+
 Use the [durable owner inbox and multi-roster dispatch procedure](../REVIEW-BACKLOG.md) for overnight production. Pending owner reviews do not block independent releases.
 
 
