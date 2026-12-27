@@ -4,6 +4,8 @@ The project turns the immutable KJV Pure Cambridge Edition into an illustrated r
 
 **Start a shift** with the [current handoff](../CURRENT-HANDOFF.md), [active roster](../../production/portraits/active-s3.json) and [operations checklist](operations.md). Read live main in both repositories before acting. A newer receipt may have landed since the handoff. This guide describes the December 22, 2026 production design. It grants no calls.
 
+[Portrait intake through Malachi](../S3-SERIES.md#old-testament-portrait-intake) defines which books the Coordinator inventories. The active S3 manifest separately identifies which exact people may be produced. The [review backlog](../REVIEW-BACKLOG.md) tracks owner decisions across releases.
+
 ## System map
 
 ```mermaid

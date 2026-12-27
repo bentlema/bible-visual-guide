@@ -6,12 +6,19 @@ import json
 from pathlib import Path
 import sys
 
-from series_protocol import book, parse, require, match, SLUG
+from portrait_targets import targets
+from series_protocol import book as protocol_book, parse, require, match, SLUG
 from series_policy import digest
 
 CATALOG = Path("art-direction/continuity")
 AUTH = Path("docs/portrait-authorizations")
 MARK = " Portrait continuity (artistic interpretation). "
+
+
+def book(scope):
+    token = protocol_book(scope)
+    require(token in {row["token"] for row in targets()}, "Outside Old Testament portrait targets")
+    return token
 
 
 def read(path):

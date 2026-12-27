@@ -4,7 +4,11 @@ import json
 import re
 from pathlib import Path
 
-REGISTRY = Path('art-direction/character-registry')
+if __package__:
+    from .portrait_targets import REGISTRY, targets
+else:
+    from portrait_targets import REGISTRY, targets
+
 KINDS = {'scripture', 'historical_writing', 'archaeology', 'tradition', 'inference'}
 
 
@@ -22,7 +26,7 @@ def load_sources(root):
         if len(parts) == 3 and ':' in parts[1]:
             passages[' '.join(parts[:2])] = (len(passages), parts[2])
     people = {}
-    books = {'Genesis': 'Ge', 'Exodus': 'Ex', 'Leviticus': 'Le', 'Numbers': 'Nu', 'Deuteronomy': 'De'}
+    books = {row['name']: row['code'] for row in targets(root)}
     for path in (root / REGISTRY).glob('*-v1.json'):
         book = json.loads(path.read_text())
         for key, person in book.get('people', {}).items():
@@ -30,7 +34,7 @@ def load_sources(root):
                 continue
             anchors = person.get('anchors', [person.get('anchor', '')])
             for anchor in anchors:
-                match = re.match(r'(?:(\w+) )?(\d+:\d+)', anchor)
+                match = re.match(r'(?:(.+?) )?(\d+:\d+)', anchor)
                 if match:
                     code = books.get(match[1] or book['book'])
                     ref = f'{code} {match[2]}'

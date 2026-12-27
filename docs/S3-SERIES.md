@@ -8,6 +8,15 @@ This supersedes pilot-only commands for new released scopes. Never replay a pilo
 
 Read the [exclusive writer and checkpoint procedure](S3-RESUME.md) before production. It supersedes the fixed sheet time limit.
 
+## Old Testament portrait intake
+
+The December 26 owner direction covers the [39 KJV books, Genesis through Malachi](../art-direction/character-registry/portrait-targets.json) in order. This is the editorial worklist. Only the matching reviewed manifests below authorize production. Keep the existing Coordinator, lock, run limits and [independent review queue](REVIEW-BACKLOG.md).
+
+1. Run `python3 -B scripts/portrait_targets.py` from the guide root when planning future rosters. It checks the pinned PCE, counts chapters with registry notes and shows possible first profiles in first-mention order. The next chapter is independent of portrait progress. Empty candidate lists can also mean no registry yet. Recheck identity claims, namesakes, holds, current authorizations, charges, saves, outstanding requests, parent evidence and both repositories before using a name.
+2. As the supply of reviewed groups runs low, continue chapter intake at the reported boundary under the same writer lock. Give existing transactions and active work priority. Use a safe text-only interval with the normal closeout reserve. Read the actual chapters and write the [registry](../art-direction/character-registry/README.md) and [continuity notes](PORTRAIT-CONTINUITY.md). Record partial progress on main with the usual guard and full checks. Never edit a registry pinned to unfinished work. Reconcile the new head before continuing.
+3. Use exactly eight eligible individuals from one book per sheet. Preserve first mention order, including text order within one verse. Keep shorter remainders visible for follow-up, continue intake into later books and release other complete groups when eligible. Never pad with repeats, infer a person from an undifferentiated group, mix registries on a sheet or wait to fill three sheets. Keep individual holds separate. Review and freeze up to three groups together only after the active release is finished.
+4. Stop new intake after Malachi 4. Report remaining names, unresolved identity or depiction questions, and any groups short of eight. Finish eligible work and preserve the review backlog. Do not advance to Matthew or unlock narrative production.
+
 ## Release and admission
 
 Require green main checks and byte-identical guide production/portraits/active-s3.json

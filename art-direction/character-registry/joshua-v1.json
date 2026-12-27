@@ -1,0 +1,496 @@
+{
+  "book": "Joshua",
+  "version": 1,
+  "source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "encoding": "Windows-1252",
+    "verses": 658
+  },
+  "coverage": {
+    "status": "partial",
+    "through_chapter": 8,
+    "next_chapter": 9
+  },
+  "chapters": {
+    "1": {
+      "verses": 18,
+      "review": "Moses has died. Joshua son of Nun receives his commission and addresses the eastern tribes. The officers and tribal respondents are unnamed groups."
+    },
+    "2": {
+      "verses": 24,
+      "review": "Joshua sends two spies to Jericho. Rahab hides them, answers the king’s messengers and secures protection for her family. Sihon and Og are recalled."
+    },
+    "3": {
+      "verses": 17,
+      "review": "Joshua directs the crossing of Jordan. Twelve tribal representatives are requested. Adam in verse 16 is a city."
+    },
+    "4": {
+      "verses": 24,
+      "review": "The twelve men take stones for a memorial. The children of Reuben, Gad and half the tribe of Manasseh cross as Moses commanded."
+    },
+    "5": {
+      "verses": 15,
+      "review": "The new generation keeps the passover at Gilgal. Refer the captain of the LORD’s host for separate identity and depiction review."
+    },
+    "6": {
+      "verses": 27,
+      "review": "Jericho falls. The two spies rescue Rahab and her household. Joshua’s warning about a future builder and his sons is prospective."
+    },
+    "7": {
+      "verses": 26,
+      "review": "Achan is traced through Carmi, Zabdi and Zerah of Judah. His children are mentioned collectively. The elders, scouts and messengers are groups."
+    },
+    "8": {
+      "verses": 35,
+      "review": "The king of Ai is captured. Joshua reads the law of Moses before Israel. The elders, officers and judges remain collective."
+    }
+  },
+  "people": {
+    "moses": {
+      "name": "Moses",
+      "anchors": [
+        "Joshua 1:1",
+        "Joshua 1:2",
+        "Joshua 1:3",
+        "Joshua 1:5",
+        "Joshua 1:7",
+        "Joshua 1:13",
+        "Joshua 1:14",
+        "Joshua 1:15",
+        "Joshua 1:17",
+        "Joshua 3:7",
+        "Joshua 4:10",
+        "Joshua 4:12",
+        "Joshua 4:14",
+        "Joshua 8:31",
+        "Joshua 8:32",
+        "Joshua 8:33",
+        "Joshua 8:35"
+      ],
+      "aliases": [],
+      "relationships": "The former leader whose commands Joshua observes.",
+      "profile_ref": "exodus-v1.json#/people/moses"
+    },
+    "joshua": {
+      "name": "Joshua",
+      "anchors": [
+        "Joshua 1:1",
+        "Joshua 1:10",
+        "Joshua 1:12",
+        "Joshua 1:16",
+        "Joshua 2:1",
+        "Joshua 2:23",
+        "Joshua 2:24",
+        "Joshua 3:1",
+        "Joshua 3:5",
+        "Joshua 3:6",
+        "Joshua 3:7",
+        "Joshua 3:9",
+        "Joshua 3:10",
+        "Joshua 4:1",
+        "Joshua 4:4",
+        "Joshua 4:5",
+        "Joshua 4:8",
+        "Joshua 4:9",
+        "Joshua 4:10",
+        "Joshua 4:14",
+        "Joshua 4:15",
+        "Joshua 4:17",
+        "Joshua 4:20",
+        "Joshua 5:2",
+        "Joshua 5:3",
+        "Joshua 5:4",
+        "Joshua 5:7",
+        "Joshua 5:9",
+        "Joshua 5:13",
+        "Joshua 5:14",
+        "Joshua 5:15",
+        "Joshua 6:2",
+        "Joshua 6:6",
+        "Joshua 6:8",
+        "Joshua 6:10",
+        "Joshua 6:12",
+        "Joshua 6:16",
+        "Joshua 6:22",
+        "Joshua 6:25",
+        "Joshua 6:26",
+        "Joshua 6:27",
+        "Joshua 7:2",
+        "Joshua 7:3",
+        "Joshua 7:6",
+        "Joshua 7:7",
+        "Joshua 7:10",
+        "Joshua 7:16",
+        "Joshua 7:19",
+        "Joshua 7:20",
+        "Joshua 7:22",
+        "Joshua 7:23",
+        "Joshua 7:24",
+        "Joshua 7:25",
+        "Joshua 8:1",
+        "Joshua 8:3",
+        "Joshua 8:9",
+        "Joshua 8:10",
+        "Joshua 8:13",
+        "Joshua 8:15",
+        "Joshua 8:16",
+        "Joshua 8:18",
+        "Joshua 8:21",
+        "Joshua 8:23",
+        "Joshua 8:26",
+        "Joshua 8:27",
+        "Joshua 8:28",
+        "Joshua 8:29",
+        "Joshua 8:30",
+        "Joshua 8:35"
+      ],
+      "aliases": [],
+      "relationships": "Son of Nun and successor to Moses.",
+      "profile_ref": "exodus-v1.json#/people/joshua"
+    },
+    "nun-father-of-joshua": {
+      "name": "Nun father of Joshua",
+      "anchors": [
+        "Joshua 1:1",
+        "Joshua 2:1",
+        "Joshua 2:23",
+        "Joshua 6:6"
+      ],
+      "aliases": [],
+      "relationships": "Father of Joshua.",
+      "profile_ref": "exodus-v1.json#/people/nun-father-of-joshua"
+    },
+    "manasseh": {
+      "name": "Manasseh",
+      "anchors": [
+        "Joshua 1:12",
+        "Joshua 4:12"
+      ],
+      "aliases": [],
+      "relationships": "Tribal ancestor. The passage refers to the tribe.",
+      "profile_ref": "genesis-v1.json#/people/manasseh"
+    },
+    "reuben": {
+      "name": "Reuben",
+      "anchors": [
+        "Joshua 4:12"
+      ],
+      "aliases": [],
+      "relationships": "Tribal ancestor. The passage refers to the tribe.",
+      "profile_ref": "genesis-v1.json#/people/reuben"
+    },
+    "gad": {
+      "name": "Gad",
+      "anchors": [
+        "Joshua 4:12"
+      ],
+      "aliases": [],
+      "relationships": "Tribal ancestor. The passage refers to the tribe.",
+      "profile_ref": "genesis-v1.json#/people/gad"
+    },
+    "judah": {
+      "name": "Judah",
+      "anchors": [
+        "Joshua 7:1",
+        "Joshua 7:16",
+        "Joshua 7:17",
+        "Joshua 7:18"
+      ],
+      "aliases": [],
+      "relationships": "Tribal ancestor. The passage refers to the tribe.",
+      "profile_ref": "genesis-v1.json#/people/judah"
+    },
+    "sihon-king-of-the-amorites": {
+      "name": "Sihon",
+      "anchors": [
+        "Joshua 2:10"
+      ],
+      "aliases": [],
+      "relationships": "One of the two kings whose defeat Rahab recalls.",
+      "profile_ref": "numbers-v1.json#/people/sihon-king-of-the-amorites"
+    },
+    "og-king-of-bashan": {
+      "name": "Og",
+      "anchors": [
+        "Joshua 2:10"
+      ],
+      "aliases": [],
+      "relationships": "One of the two kings whose defeat Rahab recalls.",
+      "profile_ref": "numbers-v1.json#/people/og-king-of-bashan"
+    },
+    "zerah-son-of-judah": {
+      "name": "Zerah",
+      "anchors": [
+        "Joshua 7:1",
+        "Joshua 7:18",
+        "Joshua 7:24"
+      ],
+      "aliases": [],
+      "relationships": "Judah line named in the ancestry of Achan.",
+      "profile_ref": "genesis-v1.json#/people/zerah-son-of-judah"
+    },
+    "rahab-of-jericho": {
+      "name": "Rahab",
+      "anchors": [
+        "Joshua 2:1",
+        "Joshua 2:3",
+        "Joshua 2:12",
+        "Joshua 2:13",
+        "Joshua 2:18",
+        "Joshua 6:17",
+        "Joshua 6:23",
+        "Joshua 6:25"
+      ],
+      "aliases": [],
+      "relationships": "Woman of Jericho who hides the spies and asks protection for her parents, brethren and sisters.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Tapered oval face, high cheekbones and widely spaced eyes",
+          "hair": "Dark curls drawn back loosely",
+          "eyes": "deep brown",
+          "complexion": "warm olive brown",
+          "apparent_stage_and_build": "Adult woman, poised and slender",
+          "clothing": "Cream tunic with a russet woven shawl"
+        },
+        "continuity": "Keep the face outline, eye spacing and hairline consistent. Age, features and dress are artistic choices."
+      }
+    },
+    "king-of-jericho": {
+      "name": "King of Jericho",
+      "anchors": [
+        "Joshua 2:2",
+        "Joshua 2:3",
+        "Joshua 6:2",
+        "Joshua 8:2"
+      ],
+      "aliases": [],
+      "relationships": "Unnamed king who sends to Rahab about the spies.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad flat forehead, square jaw and low straight brows",
+          "hair": "Short coarse waves with a squared beard",
+          "eyes": "dark brown",
+          "complexion": "umber",
+          "apparent_stage_and_build": "Mature man with broad shoulders",
+          "clothing": "Fine ochre mantle with a narrow dark edge"
+        },
+        "continuity": "Keep the face outline, eye spacing and hairline consistent. Age, features and dress are artistic choices."
+      }
+    },
+    "father-of-rahab": {
+      "name": "Rahab’s father",
+      "anchors": [
+        "Joshua 2:12",
+        "Joshua 2:13",
+        "Joshua 2:18",
+        "Joshua 6:23",
+        "Joshua 6:25"
+      ],
+      "aliases": [],
+      "relationships": "Rahab’s father, brought out of Jericho by the spies.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long cheeks, prominent nose and close-set eyes",
+          "hair": "Receding gray curls with a narrow beard",
+          "eyes": "hazel brown",
+          "complexion": "sun-browned olive",
+          "apparent_stage_and_build": "Older man, tall and lean",
+          "clothing": "Flax tunic with a faded brown wrap"
+        },
+        "continuity": "Keep the face outline, eye spacing and hairline consistent. Age, features and dress are artistic choices."
+      }
+    },
+    "mother-of-rahab": {
+      "name": "Rahab’s mother",
+      "anchors": [
+        "Joshua 2:13",
+        "Joshua 2:18",
+        "Joshua 6:23"
+      ],
+      "aliases": [],
+      "relationships": "Rahab’s mother, brought out of Jericho by the spies.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Full round cheeks, narrow brow and deep smile lines",
+          "hair": "Dark wavy hair streaked with silver",
+          "eyes": "warm brown",
+          "complexion": "golden brown",
+          "apparent_stage_and_build": "Older woman with a compact build",
+          "clothing": "Muted blue shawl over an undyed tunic"
+        },
+        "continuity": "Keep the face outline, eye spacing and hairline consistent. Age, features and dress are artistic choices."
+      }
+    },
+    "achan-son-of-carmi": {
+      "name": "Achan",
+      "anchors": [
+        "Joshua 7:1",
+        "Joshua 7:18",
+        "Joshua 7:19",
+        "Joshua 7:20",
+        "Joshua 7:24"
+      ],
+      "aliases": [],
+      "relationships": "Son of Carmi of Judah, identified by household and confession. His sons and daughters are mentioned together.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Angular lower face, deep-set eyes and short broad nose",
+          "hair": "Dark uneven waves with a short beard",
+          "eyes": "brown",
+          "complexion": "bronze brown",
+          "apparent_stage_and_build": "Adult man with a solid build",
+          "clothing": "Plain sand-colored tunic and dark woven wrap"
+        },
+        "continuity": "Keep the face outline, eye spacing and hairline consistent. Age, features and dress are artistic choices."
+      }
+    },
+    "carmi-father-of-achan": {
+      "name": "Carmi of Judah",
+      "anchors": [
+        "Joshua 7:1",
+        "Joshua 7:18"
+      ],
+      "aliases": [],
+      "relationships": "Father of Achan and son of Zabdi in the line of Judah.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long rectangular face, a high hairline and level brows",
+          "hair": "Salt-and-pepper curls with a full beard",
+          "eyes": "dark hazel",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Older man with upright posture",
+          "clothing": "Olive wool mantle over light linen"
+        },
+        "continuity": "Keep the face outline, eye spacing and hairline consistent. Age, features and dress are artistic choices."
+      }
+    },
+    "zabdi-father-of-carmi": {
+      "name": "Zabdi",
+      "anchors": [
+        "Joshua 7:1",
+        "Joshua 7:17",
+        "Joshua 7:18"
+      ],
+      "aliases": [],
+      "relationships": "Father of Carmi in the line of Zerah.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Narrow temples, a long nose and deep cheek hollows",
+          "hair": "Thin white hair with a forked beard",
+          "eyes": "brown",
+          "complexion": "deep tan",
+          "apparent_stage_and_build": "Elderly man with a slight build",
+          "clothing": "Earth-red mantle and plain woven headcloth"
+        },
+        "continuity": "Keep the face outline, eye spacing and hairline consistent. Age, features and dress are artistic choices."
+      }
+    },
+    "king-of-ai": {
+      "name": "King of Ai",
+      "anchors": [
+        "Joshua 8:1",
+        "Joshua 8:2",
+        "Joshua 8:14",
+        "Joshua 8:23",
+        "Joshua 8:29"
+      ],
+      "aliases": [],
+      "relationships": "Ruler of Ai captured and brought to Joshua.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Heart-shaped face with a broad brow and pointed chin",
+          "hair": "Swept-back black waves with a close beard",
+          "eyes": "amber brown",
+          "complexion": "medium olive",
+          "apparent_stage_and_build": "Mature man with a lean neck",
+          "clothing": "Fine dark blue wrap over a pale tunic"
+        },
+        "continuity": "Keep the face outline, eye spacing and hairline consistent. Age, features and dress are artistic choices."
+      }
+    }
+  },
+  "identity_notes": [
+    {
+      "references": [
+        "Joshua 1:1",
+        "Joshua 2:1",
+        "Joshua 6:6"
+      ],
+      "decision": "Use Joshua son of Nun from Exodus, preserving the existing identity and spelling history."
+    },
+    {
+      "references": [
+        "Joshua 2:1",
+        "Joshua 2:13",
+        "Joshua 6:22",
+        "Joshua 6:23"
+      ],
+      "decision": "The two spies recur as a pair without individual distinctions. Keep their occurrence together. Rahab’s brethren and sisters are unnamed groups. Her parents are individually identifiable."
+    },
+    {
+      "references": [
+        "Joshua 1:12",
+        "Joshua 3:12",
+        "Joshua 4:4",
+        "Joshua 4:12",
+        "Joshua 6:4"
+      ],
+      "decision": "Tribal names are ancestral references. The twelve representatives and seven trumpet priests have group roles. Do not assign names or new individual profiles from these counts."
+    },
+    {
+      "references": [
+        "Joshua 5:13",
+        "Joshua 5:14",
+        "Joshua 5:15"
+      ],
+      "decision": "Hold the captain of the host of the LORD for depiction review. Do not include in ordinary human portrait production."
+    },
+    {
+      "references": [
+        "Joshua 6:26"
+      ],
+      "decision": "Track the future rebuilder and his firstborn and youngest son for comparison at 1 Kings 16:34. Do not invent contemporary residents."
+    },
+    {
+      "references": [
+        "Joshua 7:1",
+        "Joshua 7:17",
+        "Joshua 7:18",
+        "Joshua 7:19",
+        "Joshua 7:24"
+      ],
+      "decision": "Carmi here is of Judah, distinct from the son of Reuben in Genesis 46:9. Joshua addresses Achan as “My son”. The line in 7:24 is abbreviated. Keep Zerah as an ancestor and check direct descent before any parent request. Revisit Achar and Zimri at 1 Chronicles 2:6–7 before assigning further identities."
+    },
+    {
+      "references": [
+        "Joshua 8:2"
+      ],
+      "decision": "The kings of Ai and Jericho are two distinct rulers."
+    }
+  ]
+}

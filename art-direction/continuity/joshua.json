@@ -1,0 +1,94 @@
+{
+  "regions": {
+    "jericho": {
+      "period": "Before the fall of Jericho",
+      "source": "Joshua 2:1–6, 15 and 6:2",
+      "direction": "Use plain woven clothing and a quiet earth-toned setting for Jericho. Treat dress and coloring as individual artistic choices."
+    },
+    "judah": {
+      "period": "Israel at the entry into Canaan",
+      "source": "Joshua 7:1, 16–24",
+      "direction": "Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects."
+    },
+    "ai": {
+      "period": "Campaign at Ai",
+      "source": "Joshua 8:1–2, 14 and 23",
+      "direction": "Suggest local authority through posture and finely woven cloth. Keep the background quiet and avoid invented insignia."
+    }
+  },
+  "people": {
+    "joshua/rahab-of-jericho": {
+      "anchor": "Joshua 2:1",
+      "region": "jericho",
+      "individual": "Tapered oval face, high cheekbones and widely spaced eyes"
+    },
+    "joshua/king-of-jericho": {
+      "anchor": "Joshua 2:2",
+      "region": "jericho",
+      "individual": "Broad flat forehead, square jaw and low straight brows",
+      "family_note": "No parents identified in this passage."
+    },
+    "joshua/father-of-rahab": {
+      "anchor": "Joshua 2:12",
+      "region": "jericho",
+      "individual": "Long cheeks, prominent nose and close-set eyes"
+    },
+    "joshua/mother-of-rahab": {
+      "anchor": "Joshua 2:13",
+      "region": "jericho",
+      "individual": "Full round cheeks, narrow brow and deep smile lines"
+    },
+    "joshua/achan-son-of-carmi": {
+      "anchor": "Joshua 7:1",
+      "region": "judah",
+      "individual": "Angular lower face, deep-set eyes and short broad nose"
+    },
+    "joshua/carmi-father-of-achan": {
+      "anchor": "Joshua 7:1",
+      "region": "judah",
+      "individual": "Long rectangular face, a high hairline and level brows"
+    },
+    "joshua/zabdi-father-of-carmi": {
+      "anchor": "Joshua 7:1",
+      "region": "judah",
+      "individual": "Narrow temples, a long nose and deep cheek hollows",
+      "family_note": "Zerah is named in the line. Verify the generational interval before treating him as a direct visual reference."
+    },
+    "joshua/king-of-ai": {
+      "anchor": "Joshua 8:1",
+      "region": "ai",
+      "individual": "Heart-shaped face with a broad brow and pointed chin",
+      "family_note": "No parents identified in this passage."
+    }
+  },
+  "links": [
+    {
+      "child": "joshua/rahab-of-jericho",
+      "parent": "joshua/father-of-rahab",
+      "relation": "father",
+      "reference": "Joshua 2:13",
+      "trait": "a slight arch at the outer brow"
+    },
+    {
+      "child": "joshua/rahab-of-jericho",
+      "parent": "joshua/mother-of-rahab",
+      "relation": "mother",
+      "reference": "Joshua 2:13",
+      "trait": "a softly rounded chin tip"
+    },
+    {
+      "child": "joshua/achan-son-of-carmi",
+      "parent": "joshua/carmi-father-of-achan",
+      "relation": "father",
+      "reference": "Joshua 7:1",
+      "trait": "a shallow cleft in the chin"
+    },
+    {
+      "child": "joshua/carmi-father-of-achan",
+      "parent": "joshua/zabdi-father-of-carmi",
+      "relation": "father",
+      "reference": "Joshua 7:18",
+      "trait": "a slight dip in the nose bridge"
+    }
+  ]
+}
