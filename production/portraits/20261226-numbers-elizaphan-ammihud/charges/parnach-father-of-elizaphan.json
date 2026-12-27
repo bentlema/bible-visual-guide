@@ -1,0 +1,19 @@
+{
+  "person_id": "parnach-father-of-elizaphan",
+  "name": "Parnach",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/parnach-father-of-elizaphan/profile",
+  "reference": "Numbers 34:25",
+  "prompt": "Parnach. Numbers 34:25. Named as father of Elizaphan, the representative of Zebulun. Age and appearance are artistic choices. Give this man a square jaw with gently angled brows, dark wavy hair, brown eyes and a warm brown complexion. Older man with a cleft chin, deep smile lines and a long grey beard. Three-quarter view in madder. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a narrow nasal tip and high cheek planes. Individual distinction: square jaw with gently angled brows. Keep a distinct face.",
+  "scope": "20261226-numbers-elizaphan-ammihud",
+  "dispatch_id": "20261226-numbers-elizaphan-ammihud-parnach-father-of-elizaphan-v1",
+  "charged_at": "2026-12-27T08:02:43.938366+00:00",
+  "prompt_sha256": "6b367142f3942c2dde96f95233610dc812e5ee9dd1c488f4626d2ec3c4efc3ce",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/parnach-father-of-elizaphan/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
