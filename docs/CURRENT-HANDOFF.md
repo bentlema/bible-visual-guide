@@ -1,5 +1,25 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Two labeled keys and two Numbers 34 originals
+
+000003 started at 07:54:43 UTC. Both green main heads matched the approved release. The eight Elidad–Shiphtan signer and verifier jobs matched main evidence. The regional HEAD passed on attempt one. The previous private transport probe ZIP and receipt matched. Restored all ten plan-bound outputs in owner-only scratch outside Git after correcting the scratch location. No batch read or rebuild was needed.
+
+| Labeled key | Private issuer | Independent readback |
+| --- | --- | --- |
+| Elidad son of Chislon | [52078334376](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52078334376) | [52078583473](https://github.com/bentlema/bible-visual-guide/actions/runs/52078583473) |
+| Chislon father of Elidad | [52079743325](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52079743325) | [52079982468](https://github.com/bentlema/bible-visual-guide/actions/runs/52079982468) |
+
+Both exact versions passed readback, guard and derived validation. Both historical rehearsals were skipped. Full slot times were approximately 3 min 40 s and 3 min 26 s. The authenticated two-slot prefix ends at Chislon. Next publication is `bukki-son-of-jogli-key` (2/10). Restore the existing private checkpoint and reconcile history. Both PUTs are spent.
+
+| Original | Private issuer | Independent readback | Main receipt |
+| --- | --- | --- | --- |
+| Elizaphan son of Parnach | [52078946410](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52078946410) | [52079136852](https://github.com/bentlema/bible-visual-guide/actions/runs/52079136852) | [2b27d35](https://github.com/bentlema/bible-visual-guide/commit/2b27d35560d82be9361d799e40d7c5e6cdf936d0) |
+| Parnach father of Elizaphan | [52079239269](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52079239269) | [52079395315](https://github.com/bentlema/bible-visual-guide/actions/runs/52079395315) | [30a5944](https://github.com/bentlema/bible-visual-guide/commit/30a5944d44c5de07b00ee786c8c22ecccb8bfe1f) |
+
+Two portrait charges, two native calls, two private PNGs preserved and two independently verified original saves. Native call through preservation and decode took 47.3 and 47.6 seconds. Full pair time from charge preparation at 08:02:43 to confirmed green receipts at 08:11:36 was 8 min 53 s. Across both queues there were four upload tickets and four successful conditional PUTs. The private transport probe and original-byte test passed before generation.
+
+**Original production is the next turn.** Elizaphan–Ammihud is 2/8. Paltiel and Azzan are next. Continue alternating with Elidad–Shiphtan publication when both fit. No unresolved charges or pending owner decisions across final receipts. Evi–Ammihud remains approved. Resume future editorial intake at Joshua 16.
+
 ## December 27, 2026 UTC · Elidad–Shiphtan sheet checkpoint
 
 000003 started at 06:54:45 UTC. Both release manifests matched. All eight saved members matched their successful first-attempt main signer and exact-version readback jobs. The regional HEAD and renewed private probe [52072078987](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52072078987) passed. The single batch read [52072269695](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52072269695) is spent. Both signing sessions passed their scope checks. All eight original PNGs matched their pinned versions, sizes, hashes, content type and encryption.
