@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "bukki-son-of-jogli",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-elidad-shiphtan-bukki-son-of-jogli-v1",
+  "charge_sha256": "a9104f58f0e9fb98226f3af8ed7aa6f4875ea4e92061f92c19402c72f76c78f4",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/289baaec4088cfb3065abc77c9f18bc913103e30",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/bukki-son-of-jogli/mature-adult/v001/original.png",
+    "version_id": "d4Z2O.mWvEYTzjK6MPah66Un05bzGqWM",
+    "bytes": 3574876,
+    "sha256": "dc7c5336f6844b638ffcf92d0cfc96c93d49af05a3c24700f03f9f002b5403cb",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/bukki-son-of-jogli/mature-adult/v001/original.png",
+    "version_id": "d4Z2O.mWvEYTzjK6MPah66Un05bzGqWM",
+    "bytes": 3574876,
+    "sha256": "dc7c5336f6844b638ffcf92d0cfc96c93d49af05a3c24700f03f9f002b5403cb",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "c3d3f7f5-7075-4513-9ac7-7e2490c1bd42",
+    "source_commit": "289baaec4088cfb3065abc77c9f18bc913103e30",
+    "source_sha256": "a9104f58f0e9fb98226f3af8ed7aa6f4875ea4e92061f92c19402c72f76c78f4",
+    "issuer_commit": "ae758a31aa8ae08c7dab432fc96e0e8f373e1a31",
+    "issuer_run": 52047955236,
+    "ticket_sha256": "6764c2eb146a0348e22bf067f62926aeaa827d55b4d976257bade736903205c6",
+    "verification_run": 52048125765,
+    "verification_commit": "fb74cd178989f0782df78c0e7aa29ab46a297ae1",
+    "verification_request_sha256": "8cd79a4b4cd6562ab24dbf27eabbc91d9fa0e9cd53d2991cb2a2b00897c383a1"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T03:04:32.591428+00:00"
+}
