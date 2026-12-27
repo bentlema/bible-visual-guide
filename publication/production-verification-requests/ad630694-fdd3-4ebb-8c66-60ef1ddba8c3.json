@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "ad630694-fdd3-4ebb-8c66-60ef1ddba8c3",
+    "nonce": "4833e8212a9ecfc05a1d1bb3c740a8c26d34fc46ae5423fb34a78be505e8c263",
+    "sha256": "6c5f186a012af1bc241dfb3a67711498f71f7fc435afbdb627ea2d6ca1358d4b",
+    "size": 3213373,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elidad-shiphtan",
+      "asset_id": "bukki-son-of-jogli-key",
+      "creative_version": 1
+    },
+    "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+    "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c"
+  },
+  "version_id": "PsPuz_AZmKMFDopC6IiAP2KV.CRzUXLM",
+  "issuer_commit": "203107a13131ad7809bdb8db91773648d017961c",
+  "issuer_run": 52086316583,
+  "ticket_sha256": "f105959f1754691bcfab90a96d37e14fe6199abb6947e8900b49dae29d1a8456",
+  "s3_request_id": "GHXP0Q0KA3A7EP53"
+}
