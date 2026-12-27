@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "3ac3c53a-fc92-4d2b-bbfa-8c366ebdda6b",
+    "nonce": "1bcbe0a64e4927b0bbf7de42ea34b94474b19cc899f48bfafab9c3e46878392e",
+    "sha256": "b97bea4b0414a049de0a5d3ad1dd68d4c673e3bcec56044d0624a0e984880201",
+    "size": 3752575,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-elizaphan-ammihud",
+      "person_id": "ammihud-father-of-pedahel",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "c7bf6ae7f8a9591ab02bd53badb7b58b1fd635b4",
+    "source_sha256": "da3c5f5b5434dd38175697e1826912272dd5bf83bdda0f4c947f9b4b3ac47bf9"
+  },
+  "version_id": "aNiM.OknhW4wNW5zpMUNr6auOjpVqmsF",
+  "issuer_commit": "6159003e04004e8d184f0d514a14172aaad4284e",
+  "issuer_run": 52099436791,
+  "ticket_sha256": "f1f4e709b8109a3918f75811f44e71c51f2154b095e9bb4da335338406f30fef",
+  "s3_request_id": "WMD5C3YFVA4FEP5Z"
+}
