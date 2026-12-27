@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "chislon-father-of-elidad",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-elidad-shiphtan-chislon-father-of-elidad-v1",
+  "charge_sha256": "1b258f4dc181b083bd022d3d7935610c90b84f5b60216596916213cd6868a70c",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/b683fe8ddf11f07099ec7eadd0ea518c0885774b",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/chislon-father-of-elidad/mature-adult/v001/original.png",
+    "version_id": "lF2f5mujPqhpih8bwnprfUX8Q_VHbKka",
+    "bytes": 3875117,
+    "sha256": "c5c9dd84430f0ef842a79d31d13a7087186badba7f99160e00e7468a8ac0605c",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/chislon-father-of-elidad/mature-adult/v001/original.png",
+    "version_id": "lF2f5mujPqhpih8bwnprfUX8Q_VHbKka",
+    "bytes": 3875117,
+    "sha256": "c5c9dd84430f0ef842a79d31d13a7087186badba7f99160e00e7468a8ac0605c",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "c14e49f9-6c36-4048-ad9a-5ebe297816fe",
+    "source_commit": "b683fe8ddf11f07099ec7eadd0ea518c0885774b",
+    "source_sha256": "1b258f4dc181b083bd022d3d7935610c90b84f5b60216596916213cd6868a70c",
+    "issuer_commit": "9bacc4e84025d0bfcdeb898750876a758c787f85",
+    "issuer_run": 52041922983,
+    "ticket_sha256": "1d82709bde29f2d12f469d294d58e807ad3f78ef092ceb4fef8c9daf9127602d",
+    "verification_run": 52042227065,
+    "verification_commit": "3749d44001d7950aacd8b8a92ba4bf9e42c042f6",
+    "verification_request_sha256": "bd2f447869d65b1eb1dd594ac5a8b3e5a8bf5674c1fbeb751ca2af5f01a128cd"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T02:08:01.667089+00:00"
+}
