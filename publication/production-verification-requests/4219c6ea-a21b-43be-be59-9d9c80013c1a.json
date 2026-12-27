@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "4219c6ea-a21b-43be-be59-9d9c80013c1a",
+    "nonce": "c2c461f46f8e80ee77d2d6b215804a678eccbf3935daa0681e734641b8824fb2",
+    "sha256": "8dd916db961a83e919fa58f27d60cc334dee9f4b46c47c2d262a6fd68fbe4e60",
+    "size": 3322942,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elizaphan-ammihud",
+      "asset_id": "ammihud-father-of-pedahel-key",
+      "creative_version": 1
+    },
+    "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+    "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5"
+  },
+  "version_id": "S1zzlfzpOPbRP8NFaFhEhnsdLOkyZNGJ",
+  "issuer_commit": "c1a69af4dcb5ddc3c509fdc9aaef47035e647942",
+  "issuer_run": 52128074326,
+  "ticket_sha256": "1d82e5b4229c59d1860ef4e1ef272ccf4dd282b1425f15e0da90f5c71f0c43c4",
+  "s3_request_id": "7Q2ZDYB9BJCCXM2X"
+}
