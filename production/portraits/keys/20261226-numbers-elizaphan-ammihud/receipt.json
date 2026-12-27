@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "scope": "20261226-numbers-elizaphan-ammihud",
+  "source_commit": "e2ee5b961ba680153b8a012692aa683bac524938",
+  "asset_plan_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5",
+  "members": [
+    {
+      "person_id": "elizaphan-son-of-parnach",
+      "name": "Elizaphan",
+      "reference": "Numbers 34:25",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/elizaphan-son-of-parnach/mature-adult/v001/original.png",
+        "version_id": "VQzXfo249qkh5yh8DpLXoNi2ZEnfVzcu",
+        "bytes": 3554303,
+        "sha256": "2f283f0c82a22f50eb3e018701fb494c45db4d7842d3e5538018f1b0f1e5c497",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/receipts/elizaphan-son-of-parnach.json",
+        "sha256": "c5ce081bc855e9cac2ca0177292961edcef596cda90644061afe312fa185d038"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/charges/elizaphan-son-of-parnach.json",
+        "sha256": "af442c1880b429c9af6d5cd4cb679027479cacd56c56e2ae263793951e9408cf"
+      }
+    },
+    {
+      "person_id": "parnach-father-of-elizaphan",
+      "name": "Parnach",
+      "reference": "Numbers 34:25",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/parnach-father-of-elizaphan/mature-adult/v001/original.png",
+        "version_id": "iQQWynf52UUAXKG769ziX_CUzZOId_UG",
+        "bytes": 3723387,
+        "sha256": "804050f4d86baf32206f509815a6a74b7831df24ee361df73838966db52005bd",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/receipts/parnach-father-of-elizaphan.json",
+        "sha256": "9f444bc575253c03d15b8233f2169ed7bf0628974625d05134c7ee5746d9f20c"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/charges/parnach-father-of-elizaphan.json",
+        "sha256": "e4b97c0250d5db77509915ca077bb1096eda9f482ab7fa33fd03e90aa4698acc"
+      }
+    },
+    {
+      "person_id": "paltiel-son-of-azzan",
+      "name": "Paltiel",
+      "reference": "Numbers 34:26",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/paltiel-son-of-azzan/mature-adult/v001/original.png",
+        "version_id": "_VXuf6gMU3ZPBjXew.iJ3l_eeHn3PNRe",
+        "bytes": 3551657,
+        "sha256": "7435eaff8a6e58edc4b5387da1295342cb3703178cf994ade7fa61cfaac2da2c",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/receipts/paltiel-son-of-azzan.json",
+        "sha256": "cda199b234be93369ed288d4cc17e3eaf3ed5e6810c42f6cf0a43148a187becb"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/charges/paltiel-son-of-azzan.json",
+        "sha256": "16d3abf3e5879b0d2776650613f93d7f29bf4514f442327ebada4782d78b6be0"
+      }
+    },
+    {
+      "person_id": "azzan-father-of-paltiel",
+      "name": "Azzan",
+      "reference": "Numbers 34:26",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/azzan-father-of-paltiel/mature-adult/v001/original.png",
+        "version_id": "siPjSufrNvbfKUYWfgLjwyuwB_7AT2ZQ",
+        "bytes": 3714924,
+        "sha256": "df215b6e846536afe2c5699e966bc49b1003df0d66ffc07ccb2e2f397f6bd990",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/receipts/azzan-father-of-paltiel.json",
+        "sha256": "9d40d23416e97f63e0836073d5b0d4a51486321c74085e433c4289533dc08ddb"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/charges/azzan-father-of-paltiel.json",
+        "sha256": "89cbcd5cf0e9b97d2cd20f43a1b9de8b1524a38989a1fb16add8b41d789d07a8"
+      }
+    },
+    {
+      "person_id": "ahihud-son-of-shelomi",
+      "name": "Ahihud",
+      "reference": "Numbers 34:27",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/ahihud-son-of-shelomi/mature-adult/v001/original.png",
+        "version_id": "59gGHFl7jSKemiMgcXjr80nMX_q.O0i5",
+        "bytes": 3691362,
+        "sha256": "8029c09c7790a633e2979d6858a5edee58fa67752fa6077573c40946dd4e52e4",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/receipts/ahihud-son-of-shelomi.json",
+        "sha256": "3c1f22e96cb42c318f9714f52e2a59121bb170cd9b4826ed00078325db66f2ac"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/charges/ahihud-son-of-shelomi.json",
+        "sha256": "cb7db0087a73043bca5e7f651604006797ee63abf1ec4caceb95f57b1f78c0df"
+      }
+    },
+    {
+      "person_id": "shelomi-father-of-ahihud",
+      "name": "Shelomi",
+      "reference": "Numbers 34:27",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/shelomi-father-of-ahihud/mature-adult/v001/original.png",
+        "version_id": "dBidQxaN7wC9LmOPiKZQwt30vRkUX9K_",
+        "bytes": 3637312,
+        "sha256": "466493f8ba10f611dfab968afdf8c3cf7f8f0ac7324810c80a9696fff60c76ed",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/receipts/shelomi-father-of-ahihud.json",
+        "sha256": "5df3c7ab7ef3d4cdd0fa2fcf605745efd84855d6cde5f8877171305d5635c33a"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/charges/shelomi-father-of-ahihud.json",
+        "sha256": "c16ace04ae27ed18f84644a321335323a52fab8fafe4ab43930cac81a95543eb"
+      }
+    },
+    {
+      "person_id": "pedahel-son-of-ammihud",
+      "name": "Pedahel",
+      "reference": "Numbers 34:28",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/pedahel-son-of-ammihud/mature-adult/v001/original.png",
+        "version_id": "AK4KuW9xDodAHRcPILg7PvNB8IONLQHL",
+        "bytes": 3611002,
+        "sha256": "8f6a9b3b57bf7430af184fc325e6f8be768b108d4e18859e826d915b6547168d",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/receipts/pedahel-son-of-ammihud.json",
+        "sha256": "17a4871869035a143ebfa1e953bb38d4d867a6afdb9a472355ae8232786b3857"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/charges/pedahel-son-of-ammihud.json",
+        "sha256": "3f632c9c50f522f5fcdd78851bf016fe42f033a7ab0f91bd6315e6ba286e2a83"
+      }
+    },
+    {
+      "person_id": "ammihud-father-of-pedahel",
+      "name": "Ammihud",
+      "reference": "Numbers 34:28",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/ammihud-father-of-pedahel/mature-adult/v001/original.png",
+        "version_id": "aNiM.OknhW4wNW5zpMUNr6auOjpVqmsF",
+        "bytes": 3752575,
+        "sha256": "b97bea4b0414a049de0a5d3ad1dd68d4c673e3bcec56044d0624a0e984880201",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/receipts/ammihud-father-of-pedahel.json",
+        "sha256": "d1ec14e7094c0ddd2d59a9f13bca6576280fdc5111472d193524518d9cc14032"
+      },
+      "charge": {
+        "path": "production/portraits/20261226-numbers-elizaphan-ammihud/charges/ammihud-father-of-pedahel.json",
+        "sha256": "da3c5f5b5434dd38175697e1826912272dd5bf83bdda0f4c947f9b4b3ac47bf9"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/elizaphan-son-of-parnach-key/v001/original.png",
+      "size": 3202536,
+      "sha256": "46c16eeaf44fba3893e79e1a4fa23980fdfc269b53fd8c8f5a365a0d17c64885",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "UBVnl0Z1miO3UzDKEnP0j6UBH0mAtsHp",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/elizaphan-son-of-parnach-key/v001/original.png",
+        "version_id": "UBVnl0Z1miO3UzDKEnP0j6UBH0mAtsHp",
+        "bytes": 3202536,
+        "sha256": "46c16eeaf44fba3893e79e1a4fa23980fdfc269b53fd8c8f5a365a0d17c64885",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "101210f1-42d3-4960-bbe0-454b6a0beffb",
+        "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+        "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5",
+        "issuer_commit": "386df068b513da8b5952ecdec5a03655b0881e5f",
+        "issuer_run": 52119448829,
+        "ticket_sha256": "c4f794f18c520a391bb7945d712b9e647fc502b6ac8848dd39c10ae9ed806718",
+        "verification_run": 52119655189,
+        "verification_commit": "66fcc80cbc3adea62304507832156c4bca99b977",
+        "verification_request_sha256": "2b1ebe4f7926f18dffd30d073bca0132c9091c927f4a973af4ba923a71ac0eac"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/parnach-father-of-elizaphan-key/v001/original.png",
+      "size": 3334613,
+      "sha256": "116a1a7589ac82e350e9548f69717b69461088dd0e1e7b1135f49d875c8ee5d9",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "DA5ysAgkP3A7vEh.9HV9OAWm300Ussmu",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/parnach-father-of-elizaphan-key/v001/original.png",
+        "version_id": "DA5ysAgkP3A7vEh.9HV9OAWm300Ussmu",
+        "bytes": 3334613,
+        "sha256": "116a1a7589ac82e350e9548f69717b69461088dd0e1e7b1135f49d875c8ee5d9",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "b3536e0a-f501-4498-9c07-fe0f1890a4ee",
+        "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+        "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5",
+        "issuer_commit": "48a2fc2bd6bfb48d8385d052d071e5abec23afea",
+        "issuer_run": 52119795448,
+        "ticket_sha256": "cc34c88c58e60cd4647f12fa6069cb90e5a2514ed7e0afca9a5d54d2e7f83e46",
+        "verification_run": 52119989570,
+        "verification_commit": "cfe962b35068579be871d7cf432cfa1df7f50778",
+        "verification_request_sha256": "e409b5221bcf54f5161073af5a552904278908684a6e44db528cc6306a83c964"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/paltiel-son-of-azzan-key/v001/original.png",
+      "size": 3192591,
+      "sha256": "ab20879dee8d577f201eb9f5d6b9d5ee6da5359e1ac8f2135d43959e4930daa8",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "jdfLErYWQ7tNRJco45vapijgZ5ytQSpO",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/paltiel-son-of-azzan-key/v001/original.png",
+        "version_id": "jdfLErYWQ7tNRJco45vapijgZ5ytQSpO",
+        "bytes": 3192591,
+        "sha256": "ab20879dee8d577f201eb9f5d6b9d5ee6da5359e1ac8f2135d43959e4930daa8",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "b152c8e5-3928-426d-995f-0740adcb10f4",
+        "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+        "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5",
+        "issuer_commit": "103c256ad97d6c870a498d2a52380d2dc54e953c",
+        "issuer_run": 52120105516,
+        "ticket_sha256": "e5867f05a1df85da52c5ef5049d3cd113d40238c2335b83e50237ddc6370e66b",
+        "verification_run": 52120288977,
+        "verification_commit": "dd6f3fc5ae0299d8b30c0bc9d8540812b492547e",
+        "verification_request_sha256": "6def8fc1c02b2e1d68b13991c9956c4f2c3dc8757e4aa5f6a739ce55aa6e6bc5"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/azzan-father-of-paltiel-key/v001/original.png",
+      "size": 3289533,
+      "sha256": "981ddb9d62d64f26001eb80bcc492f1549a47b5145012a1b9492ae3d82adb183",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "Wo_z0ogn8XV9rsqz6TH5KEy4FwbcfIEy",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/azzan-father-of-paltiel-key/v001/original.png",
+        "version_id": "Wo_z0ogn8XV9rsqz6TH5KEy4FwbcfIEy",
+        "bytes": 3289533,
+        "sha256": "981ddb9d62d64f26001eb80bcc492f1549a47b5145012a1b9492ae3d82adb183",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "4fcb543b-daac-49a4-bcdb-6a0d8dda8d8f",
+        "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+        "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5",
+        "issuer_commit": "603208a38251dc87d023dfd516b57d47927095de",
+        "issuer_run": 52120403542,
+        "ticket_sha256": "e7ab4420e4bab5aa5eff21d09f94cb9982a36a69236f19ac394b9963475c314e",
+        "verification_run": 52120583278,
+        "verification_commit": "f1aea46342d5f9f64f906cd48d146b5578409945",
+        "verification_request_sha256": "6975c1b2fbcc0ec3a737ba4664abf54dfa66f410d3554c0312858a6ca0862f09"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/ahihud-son-of-shelomi-key/v001/original.png",
+      "size": 3256006,
+      "sha256": "daccc185678fc7b0f2ce11b4781e574563d6faa800f50897dfce95e05d5a398d",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "_RLRuY1lX4ybswbXqRM9fYSIo..RS7WU",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/ahihud-son-of-shelomi-key/v001/original.png",
+        "version_id": "_RLRuY1lX4ybswbXqRM9fYSIo..RS7WU",
+        "bytes": 3256006,
+        "sha256": "daccc185678fc7b0f2ce11b4781e574563d6faa800f50897dfce95e05d5a398d",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "44d795d8-671e-4d4d-aa42-bfb1c04140b6",
+        "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+        "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5",
+        "issuer_commit": "2db77a23a150b4af0fd292b1e54cd0e59141b9ec",
+        "issuer_run": 52120719901,
+        "ticket_sha256": "ecd953714f136e38ee5937d506f1f06d667980f76b39d6617ecc04b887d3ada8",
+        "verification_run": 52120947780,
+        "verification_commit": "725af84db8693fb710444658ba05aa3b14368b5b",
+        "verification_request_sha256": "1f97c78d95dbb04fb106f35ce1ae429171ca3f6114ee0f31b3759fad01a0b2f5"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/shelomi-father-of-ahihud-key/v001/original.png",
+      "size": 3272918,
+      "sha256": "a98afe97ca3a0452d2dd7c6aa0f52f82512549a8b3356826b31172d260c24a73",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "aq0HQUoULjfk9JmhGqfhDI6t4Qyj8_TD",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/shelomi-father-of-ahihud-key/v001/original.png",
+        "version_id": "aq0HQUoULjfk9JmhGqfhDI6t4Qyj8_TD",
+        "bytes": 3272918,
+        "sha256": "a98afe97ca3a0452d2dd7c6aa0f52f82512549a8b3356826b31172d260c24a73",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "137ab241-acdd-4502-8b3e-5fcbaf07f6db",
+        "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+        "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5",
+        "issuer_commit": "aca49e599cfe0c0c70470fc678a26796778b8fb4",
+        "issuer_run": 52127282624,
+        "ticket_sha256": "61fdb28bb277e49a507037eaea6cf1eb4737d487a5eea52a2000dbd253226776",
+        "verification_run": 52127505014,
+        "verification_commit": "5c0a91eb61041995486ad5c2a43420012455aea3",
+        "verification_request_sha256": "b97b7d8402ee2d32301c354223f2eec5ae20012adef21edf60f89e4972bd6f76"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/pedahel-son-of-ammihud-key/v001/original.png",
+      "size": 3231677,
+      "sha256": "703205f9e089e6176dcab8aa4ae0bd88d63f073085bd8f92c0891c01e921e555",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "2G.3kyYGAHMo4RoIUQA6VqP2nUyaSLkp",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/pedahel-son-of-ammihud-key/v001/original.png",
+        "version_id": "2G.3kyYGAHMo4RoIUQA6VqP2nUyaSLkp",
+        "bytes": 3231677,
+        "sha256": "703205f9e089e6176dcab8aa4ae0bd88d63f073085bd8f92c0891c01e921e555",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "bfeff848-719d-4a79-a776-50f8808d6f9b",
+        "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+        "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5",
+        "issuer_commit": "17a338b84bb37699b6b4e064be31abdd00be7ae6",
+        "issuer_run": 52127673485,
+        "ticket_sha256": "f3a76cdcdcbe207c44c3bb59a782d962ad2e0746c012e2107b7e01745922feb5",
+        "verification_run": 52127904021,
+        "verification_commit": "a9fd04bb2cdceabb4b541c9eaecef4056d21c1e3",
+        "verification_request_sha256": "aa67eb6081fb70d2bd117e0fe2eabd357095ad5a20d606df160e63953619a041"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/ammihud-father-of-pedahel-key/v001/original.png",
+      "size": 3322942,
+      "sha256": "8dd916db961a83e919fa58f27d60cc334dee9f4b46c47c2d262a6fd68fbe4e60",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "S1zzlfzpOPbRP8NFaFhEhnsdLOkyZNGJ",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/ammihud-father-of-pedahel-key/v001/original.png",
+        "version_id": "S1zzlfzpOPbRP8NFaFhEhnsdLOkyZNGJ",
+        "bytes": 3322942,
+        "sha256": "8dd916db961a83e919fa58f27d60cc334dee9f4b46c47c2d262a6fd68fbe4e60",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "4219c6ea-a21b-43be-be59-9d9c80013c1a",
+        "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+        "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5",
+        "issuer_commit": "c1a69af4dcb5ddc3c509fdc9aaef47035e647942",
+        "issuer_run": 52128074326,
+        "ticket_sha256": "1d82e5b4229c59d1860ef4e1ef272ccf4dd282b1425f15e0da90f5c71f0c43c4",
+        "verification_run": 52128279282,
+        "verification_commit": "bb2d582845e14be40f3729e588e5bb1e2ec05dfd",
+        "verification_request_sha256": "a1d89a25435ee006a66da3bf785d4d6eabe0572ed9d5883c029a29e73d49c2f2"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/comparison/v001/original.jpg",
+      "size": 8212416,
+      "sha256": "0b991f1282d7ff333b95fa28cf7abe0f5dfb788d8b4b69c71d98b82fc2d6bbd7",
+      "content_type": "image/jpeg",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "cYDhpddGGuqoPet29cOLg3PAp85B3Pt6",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/comparison/v001/original.jpg",
+        "version_id": "cYDhpddGGuqoPet29cOLg3PAp85B3Pt6",
+        "bytes": 8212416,
+        "sha256": "0b991f1282d7ff333b95fa28cf7abe0f5dfb788d8b4b69c71d98b82fc2d6bbd7",
+        "content_type": "image/jpeg",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "05a2b1d5-afda-4356-b837-09b5f0744c1c",
+        "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+        "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5",
+        "issuer_commit": "07e72ae4fa235856bdf1faaf3af0aa4118fd9afd",
+        "issuer_run": 52156762842,
+        "ticket_sha256": "b7657966bf8d5c600722eaa3f2a53c0d1b3e188b33a0cede6fa8cc8dae7f0b80",
+        "verification_run": 52157051773,
+        "verification_commit": "7727c495452c65ff1d4de5bb3bcc5de91394d044",
+        "verification_request_sha256": "b65f9f492ac7c739d55f6300494c399a6792b61adcd9e9f9b3c67647b72aa4ea"
+      }
+    },
+    {
+      "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/preview/v001/original.png",
+      "size": 1537242,
+      "sha256": "d07967ed2e10170a95ab4ea65511349e4b8fcfb94205603c7d0ee04cef700b8c",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "xfQ1n0QipKvwtM6iaUaydwLQOOviY3t6",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/numbers/20261226-numbers-elizaphan-ammihud/preview/v001/original.png",
+        "version_id": "xfQ1n0QipKvwtM6iaUaydwLQOOviY3t6",
+        "bytes": 1537242,
+        "sha256": "d07967ed2e10170a95ab4ea65511349e4b8fcfb94205603c7d0ee04cef700b8c",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "71951a32-21d5-4b97-beed-fdb9e66131a0",
+        "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+        "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5",
+        "issuer_commit": "6198806d9704ff89d56c4fa42f59ac47bd38951a",
+        "issuer_run": 52157251524,
+        "ticket_sha256": "8a6e91e487575008591b6dd69d8e847926cf1faaad9bea8aa12ea6ed5112fa11",
+        "verification_run": 52157446043,
+        "verification_commit": "fb6a70aac4e25c231d2c5d4ed1fac38d6b9c201a",
+        "verification_request_sha256": "af5925c3070b6f629526f4436ced3e330ab6548a0657d61bc15e3b922b271971"
+      }
+    }
+  ],
+  "owner_review": "pending"
+}
