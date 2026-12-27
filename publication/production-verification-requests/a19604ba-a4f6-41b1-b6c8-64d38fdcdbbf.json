@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "a19604ba-a4f6-41b1-b6c8-64d38fdcdbbf",
+    "nonce": "c2f1acdf25f6adb8726657038e3a65fc7c19a1b646c2efdf57c27efda40b2dc9",
+    "sha256": "10d731e085f7716785367abd70115abc91f1bacc2d3c4a95118711aa92d4e063",
+    "size": 3741544,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-elidad-shiphtan",
+      "person_id": "shiphtan-father-of-kemuel",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "45f2e0f765be4b3935942992472508c055ab3829",
+    "source_sha256": "9516aa053c64804b97ab842e720d0e8fd53036130240923337b0fa8cfe49e242"
+  },
+  "version_id": "clvzG3_H7F6oahGOvc.26XYGUamUb_OS",
+  "issuer_commit": "d942efea75a475d2379d6e03afe17ac5e5a33e93",
+  "issuer_run": 52066608711,
+  "ticket_sha256": "274ce02ac57781eaceb68f8345599b4d532ccd74c8ac33f2e3fd83491f9b6a52",
+  "s3_request_id": "FYX1RHZZ0V45KMKN"
+}
