@@ -1,0 +1,19 @@
+{
+  "person_id": "ammihud-father-of-pedahel",
+  "name": "Ammihud",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/ammihud-father-of-pedahel/profile",
+  "reference": "Numbers 34:28",
+  "prompt": "Ammihud. Numbers 34:28. Named as father of Pedahel, the representative of Naphtali. Age and appearance are artistic choices. Give this man a broad forehead with level brows, closely cropped curls, brown eyes and a warm brown complexion. Older man with a fine nose, lean cheeks and a long white beard. Looking left in faded indigo. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: a low straight hairline with soft temple curves. Individual distinction: broad forehead with level brows. Keep a distinct face.",
+  "scope": "20261226-numbers-elizaphan-ammihud",
+  "dispatch_id": "20261226-numbers-elizaphan-ammihud-ammihud-father-of-pedahel-v1",
+  "charged_at": "2026-12-27T11:02:53.509955+00:00",
+  "prompt_sha256": "a21e27b6017f5e3b5687b0cd5cc7d91b338f21935414f1979960eb21bc0da292",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/ammihud-father-of-pedahel/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
