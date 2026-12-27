@@ -1,5 +1,16 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 · Two Numbers 34 rosters reviewed and staged
+
+Coordinator 000003 started at 00:11:16 UTC. The guide and publisher main manifests matched for the completed Evi–Ammihud scope. The final sheet receipt is on main at 24f2b1d and Mark's approval of all eight is on main at 55a7329. Reconciliation checked the successful first-attempt main signer and verifier jobs for all eight originals and ten review assets against their receipts. The durable review inbox is empty.
+
+Reviewed Numbers 34:21–24 (Elidad through Shiphtan) and 34:25–28 (Elizaphan through Ammihud father of Pedahel) independently against the registry, KJV source, continuity catalog and prior assignments. All eight direct fathers are within their respective rosters. No parent read was needed. The current registries and exclusions did not supply another complete eligible eight. Zur remains held. The combined release was frozen locally. Its exact metadata is retained in both staging branches named media-stage/numbers-34-two-rosters-001816. Guide candidate 73314f065523b22d87f65ca378232d7b002e5656 passed [staged guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52030276347). Publisher candidate b893b2e9fc66567062c8602d7b784d72b4deccae passed [staged guard](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52030284133). Neither release candidate was promoted during this occurrence.
+
+The native original-byte preflight exposed the expected image_url channel. At approximately 00:16:47 UTC the runner rejected the harmless transfer command before starting the decoder (OS error 7, argument list too long). Several separately encoded 64 KiB pieces had been combined in a single process invocation. No exact transfer was verified. Zero production charges, native calls, storage tickets, S3 reads, PUTs or new verified saves. No original bytes are outstanding.
+
+Next writer should reconcile these exact branches and current main heads before any mutation. Preserve their reviewed roster inputs, audit the exact release pins and use the required fresh guarded staging for a changed base. This handoff advances the guide base. Confirm byte-identical promoted manifests on green main heads. In a new preflight use a separate bounded subprocess invocation for each harmless transfer chunk, verify exclusive 0600 output, size and digest and complete the remaining production checks before admission. Next turn is originals, starting with Elidad and Chislon. Continue to prefer publication when both queues later fit.
+
+
 ## 2026-12-26 · All ten Evi through Ammihud review assets verified in S3
 
 The [comparison verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52022863896) and [preview verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52023210668) confirmed the last two exact versions. All eight keys and both sheet images are published. Mark approved all eight likenesses in the restored comparison on December 26 ([approval](https://github.com/bentlema/bible-visual-guide/commit/e7b38f49)). There is no outstanding likeness decision for this packet.
