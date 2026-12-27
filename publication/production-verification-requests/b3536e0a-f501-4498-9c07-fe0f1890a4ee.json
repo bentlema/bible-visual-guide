@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "b3536e0a-f501-4498-9c07-fe0f1890a4ee",
+    "nonce": "efa337fefa80f64688966180db44d43467ffc081d84332dc479a9015816cc9df",
+    "sha256": "116a1a7589ac82e350e9548f69717b69461088dd0e1e7b1135f49d875c8ee5d9",
+    "size": 3334613,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elizaphan-ammihud",
+      "asset_id": "parnach-father-of-elizaphan-key",
+      "creative_version": 1
+    },
+    "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+    "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5"
+  },
+  "version_id": "DA5ysAgkP3A7vEh.9HV9OAWm300Ussmu",
+  "issuer_commit": "48a2fc2bd6bfb48d8385d052d071e5abec23afea",
+  "issuer_run": 52119795448,
+  "ticket_sha256": "cc34c88c58e60cd4647f12fa6069cb90e5a2514ed7e0afca9a5d54d2e7f83e46",
+  "s3_request_id": "GYHM2TGYYN4FW8GR"
+}
