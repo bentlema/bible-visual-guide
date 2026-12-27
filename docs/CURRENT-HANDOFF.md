@@ -22,6 +22,10 @@ Five of ten derived review files for `20261226-numbers-evi-ammihud` now have exa
 
 The private checkpoint restored all ten files against plan df33bc0d. This occurrence made two conditional PUTs, zero generation calls, zero charges and zero original reads. The two slots took about 7½ minutes each including CI. Restore the same private checkpoint, reconcile any later activity and resume at `nobah-key`. Shemuel, Ammihud, the comparison and the preview follow. Complete the packet receipt before starting the next roster.
 
+## 2026-12-26 · Independent production and owner review
+
+Use [the backlog procedure](REVIEW-BACKLOG.md) with the existing hourly Coordinator. Run scripts/review_backlog.py before admission and closeout. Up to three reviewed eight-person scopes may share one release. Work at verified boundaries and carry the next turn forward. Pending likeness reviews survive release rotation. No additional calls, readers or concurrent writers authorized. Preserve the Evi through Ammihud closeout and approval.
+
 ## 2026-12-26 · Derived asset CI
 
 Follow [sheet validation](S3-SERIES.md#sheet) for each derived verification commit. Use the existing subject format. Reconcile live jobs and both histories before resuming. Adjust time estimates from actual completed transactions including staging, signing, PUT, independent verification and CI. Keep the previous reserve until measured. This change does not authorize a read, upload or rerun.
