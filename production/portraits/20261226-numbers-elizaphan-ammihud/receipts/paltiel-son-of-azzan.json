@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "paltiel-son-of-azzan",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-elizaphan-ammihud-paltiel-son-of-azzan-v1",
+  "charge_sha256": "16d3abf3e5879b0d2776650613f93d7f29bf4514f442327ebada4782d78b6be0",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/967edb72afab0cf59a84eee1f869bbf5c2962d82",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/paltiel-son-of-azzan/mature-adult/v001/original.png",
+    "version_id": "_VXuf6gMU3ZPBjXew.iJ3l_eeHn3PNRe",
+    "bytes": 3551657,
+    "sha256": "7435eaff8a6e58edc4b5387da1295342cb3703178cf994ade7fa61cfaac2da2c",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/paltiel-son-of-azzan/mature-adult/v001/original.png",
+    "version_id": "_VXuf6gMU3ZPBjXew.iJ3l_eeHn3PNRe",
+    "bytes": 3551657,
+    "sha256": "7435eaff8a6e58edc4b5387da1295342cb3703178cf994ade7fa61cfaac2da2c",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "9906f92d-84cd-4013-bbde-a22e9ba42a36",
+    "source_commit": "967edb72afab0cf59a84eee1f869bbf5c2962d82",
+    "source_sha256": "16d3abf3e5879b0d2776650613f93d7f29bf4514f442327ebada4782d78b6be0",
+    "issuer_commit": "1d6be832b3303059bdb8075b33a220e7402233dd",
+    "issuer_run": 52085378660,
+    "ticket_sha256": "86ff5de938e7913a21414eab4675345bf6737d611f4a0082c388dc7a9b40b2af",
+    "verification_run": 52085574175,
+    "verification_commit": "ac98efeca85d7ec2e26f44559a1761961d8e9cac",
+    "verification_request_sha256": "af4127fca5db47e8576372df121b8a6a85ec231a75e3d20a587ee445dbea9e03"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T09:06:12.658353+00:00"
+}
