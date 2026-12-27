@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## 2026-12-27 03:23 UTC · Joshua 11 citation repair
+
+[Validation on 42f62b5](https://github.com/bentlema/bible-visual-guide/actions/runs/52048783123) rejected three ranges in a single identity note. Expanded them to eight individual Joshua 11 citations and checked each against the PCE. The unchanged inventory test passed locally. Use individual verse entries in registry references and run `python3 -B -m unittest discover -s tests -p test_pentateuch_registries.py` before publishing further chapter edits.
+
+Both Numbers 34 rosters remain active. Elidad, Chislon, Bukki and Jogli are saved. Preserve those four exact versions. Hourly 000003 remains enabled. Once both main checks pass, acquire the usual lock and reconcile live manifests, receipts and outstanding requests. Hanniel and Ephod are next if still unused and eligible. Joshua 12 remains the next editorial chapter. No release, approval or production transaction changed in this repair.
+
 ## December 27, 2026 UTC · Bukki and Jogli saved
 
 000003 started at 02:54:44 UTC. Both green main heads had matching reviewed manifests. The two prior Elidad–Shiphtan receipts matched the successful main signer and exact-version verifier jobs. The private probe ZIP and receipt, native transfer check and first regional HEAD passed.
