@@ -1,5 +1,23 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Elizaphan–Ammihud review publication
+
+000003 started at 13:54:43 UTC. At closeout (2026-12-27T14:13:22Z), the guide publication head was 725af84db8693fb710444658ba05aa3b14368b5b and publisher main was 2db77a23a150b4af0fd292b1e54cd0e59141b9ec. Both Numbers 34 groups retain eight verified originals each. All 16 original receipts were reconciled against their first-attempt main issuer and independent verifier jobs. Zero new portrait charges, native calls, original saves or batch reads. The released scope and shared policy files matched. The regional HEAD passed on its first attempt.
+
+Elidad–Shiphtan was finalized at e2ee5b961ba680153b8a012692aa683bac524938. Its eight pending owner decisions are Elidad, Chislon, Bukki, Jogli, Hanniel, Ephod, Kemuel and Shiphtan. Its private labeled comparison matches the finalized digest. Evi–Ammihud remains approved.
+
+Elizaphan–Ammihud has a fully validated plan at 1963355d225389f33636093529ea80aa6bb7e7db. The private scope-named checkpoint (35,864,828 bytes, SHA-256 2569337161f9d99287af485b4f369efa0853484c8abf6db624b8f12e7747fb09) restored all ten review outputs against the plan. Keep the checkpoint and family review for the owner.
+
+| Review asset | Private signer run | Exact-version verifier run | Full elapsed time |
+| --- | --- | --- | --- |
+| elizaphan-son-of-parnach-key | 52119448829 | 52119655189 | 164 s |
+| parnach-father-of-elizaphan-key | 52119795448 | 52119989570 | 157 s |
+| paltiel-son-of-azzan-key | 52120105516 | 52120288977 | 144 s |
+| azzan-father-of-paltiel-key | 52120403542 | 52120583278 | 156 s |
+| ahihud-son-of-shelomi-key | 52120719901 | 52120947780 | 166 s |
+
+5/10 review assets verified. Each listed slot spent one ticket and one conditional PUT, passed both guards and the dedicated sheet validation, skipped historical rehearsal and passed independent S3 readback.  Next turn is publication. Reconcile both histories, then resume the verified prefix at shelomi-father-of-ahihud-key using the saved private checkpoint. Keep the current release until its last receipt is verified. Future editorial intake resumes at Joshua 16.
+
 ## December 27, 2026 UTC · All ten Elidad–Shiphtan review assets verified
 
 000003 started at 11:54:45 UTC. On entry both main heads were green, the Numbers 34 release manifests and shared policies matched, and all 16 original receipts matched successful first-attempt main signer and verifier jobs. The private transport archive and the first regional HEAD passed. The existing private checkpoint restored all ten assets against the plan. The prior six derived uploads and their exact-version evidence matched the publication history.
