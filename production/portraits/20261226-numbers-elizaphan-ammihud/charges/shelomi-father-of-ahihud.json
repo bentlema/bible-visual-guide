@@ -1,0 +1,19 @@
+{
+  "person_id": "shelomi-father-of-ahihud",
+  "name": "Shelomi",
+  "registry": "art-direction/character-registry/numbers-v1.json",
+  "registry_blob": "bd7c8ac514ee36a0bfc6b2b4fdecb8b0e17d107e",
+  "profile_pointer": "/people/shelomi-father-of-ahihud/profile",
+  "reference": "Numbers 34:27",
+  "prompt": "Shelomi. Numbers 34:27. Named as father of Ahihud, the representative of Asher. Age and appearance are artistic choices. Give this man a narrow jaw with wide-set brows, closely cropped curls, brown eyes and a warm brown complexion. Older man with a long upper lip and silver-flecked cropped hair. Soft gaze in a muted blue garment. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use an Israelite camp setting with plain handwoven clothing appropriate to the wilderness generation. Keep regional variation natural. Subtle family cue: wide-set brows with fine outer ends. Individual distinction: narrow jaw with wide-set brows. Keep a distinct face.",
+  "scope": "20261226-numbers-elizaphan-ammihud",
+  "dispatch_id": "20261226-numbers-elizaphan-ammihud-shelomi-father-of-ahihud-v1",
+  "charged_at": "2026-12-27T09:59:59.269462+00:00",
+  "prompt_sha256": "eeb2ebab3ed8506b66102781aed7ffd1a2c5c9c87ee16f61e179fc6d03e8504c",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/shelomi-father-of-ahihud/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
