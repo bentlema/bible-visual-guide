@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · All ten Elidad–Shiphtan review assets verified
+
+000003 started at 11:54:45 UTC. On entry both main heads were green, the Numbers 34 release manifests and shared policies matched, and all 16 original receipts matched successful first-attempt main signer and verifier jobs. The private transport archive and the first regional HEAD passed. The existing private checkpoint restored all ten assets against the plan. The prior six derived uploads and their exact-version evidence matched the publication history.
+
+| Review asset | Private signer | Independent S3 readback | Full slot time |
+| --- | --- | --- | --- |
+| kemuel-son-of-shiphtan-key | [52105472268](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52105472268) | [52105663220](https://github.com/bentlema/bible-visual-guide/actions/runs/52105663220) | 169 s |
+| shiphtan-father-of-kemuel-key | [52105786471](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52105786471) | [52105977880](https://github.com/bentlema/bible-visual-guide/actions/runs/52105977880) | 164 s |
+| comparison | [52106108504](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52106108504) | [52106320880](https://github.com/bentlema/bible-visual-guide/actions/runs/52106320880) | 170 s |
+| preview | [52106451565](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52106451565) | [52106656785](https://github.com/bentlema/bible-visual-guide/actions/runs/52106656785) | 171 s |
+
+Four single-use tickets and four conditional PUTs are spent. Each guide verification request passed the dedicated derived validation step, skipped the historical rehearsal and passed the guard and independent exact-version S3 readback. Elidad–Shiphtan is 10/10. Both Numbers 34 rosters retain eight saved originals. This run made zero generation calls or new original saves and spent no batch read.
+
+**Publication is next.** Reconcile all ten issued requests and verifier results from both main histories, run the checkpoint prefix check, then finalize the Elidad–Shiphtan packet receipt with ordinary full validation. The previous final receipt took nearly seven minutes through staging and main validation. That and the measured handoff validation did not fit together before cutoff. Keep the verified scope-named private checkpoint and family review. After the final receipt is green, present the private labeled sheet with its eight pending names and proceed to Elizaphan–Ammihud. The validated combined owner-review backlog at this boundary is empty. Evi–Ammihud is approved. Future editorial intake resumes at Joshua 16.
+
 ## December 27, 2026 UTC · Both Numbers 34 rosters have eight verified originals
 
 000003 started at 10:54:44 UTC. Both green heads and identical release manifests and shared policies were confirmed. Fourteen previous original receipts matched the private issuer and guide verifier jobs and exact versions. The private transport receipt, native byte-transfer probe and first regional HEAD passed.
