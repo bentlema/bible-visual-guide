@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "c7d94402-8721-464a-99b0-16e379a272ef",
+    "nonce": "b372e5691f744ce2c738ef345e67f56dd32da6491a775c9a4d54e514c17eeebb",
+    "sha256": "2993bb4f394be375a926fddecea90086a2da1c718443dd890bb06b4cac14e2ea",
+    "size": 3653995,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-elidad-shiphtan",
+      "person_id": "jogli-father-of-bukki",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "289baaec4088cfb3065abc77c9f18bc913103e30",
+    "source_sha256": "c304bbe177a056d2b256d2407426f6bd927141fb671a6df1d9875cacb8bfdb00"
+  },
+  "version_id": "xuVDx4aXPbj4UB7PFyFO2.afWOAO1KQp",
+  "issuer_commit": "35ec79db651a5074d024753825bc55c4a9817103",
+  "issuer_run": 52048312820,
+  "ticket_sha256": "bb07a6d386fe7222d24d4d85c3597b0a13ceec54516f9c72cc3ccadcde3cabd5",
+  "s3_request_id": "47JH25CHNSDS5NDZ"
+}
