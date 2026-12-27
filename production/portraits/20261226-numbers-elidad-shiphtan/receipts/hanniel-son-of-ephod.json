@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "hanniel-son-of-ephod",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-elidad-shiphtan-hanniel-son-of-ephod-v1",
+  "charge_sha256": "fedc4a27cb351cec188f621b443ce68b4f560c26683b6239e67f0f8b80285665",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/59fda61387d640b44cb9a8acd992907466fe83ef",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/hanniel-son-of-ephod/mature-adult/v001/original.png",
+    "version_id": "XkbWEB_VXAxvm90IKo1R2oyIStcNE1oJ",
+    "bytes": 3402789,
+    "sha256": "15e7a38c07025e3835a2f5fa07a6aee807dd9fa2180ff29c787bb7e0b4f6b8eb",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/hanniel-son-of-ephod/mature-adult/v001/original.png",
+    "version_id": "XkbWEB_VXAxvm90IKo1R2oyIStcNE1oJ",
+    "bytes": 3402789,
+    "sha256": "15e7a38c07025e3835a2f5fa07a6aee807dd9fa2180ff29c787bb7e0b4f6b8eb",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "95d3ddd6-47e3-43f0-9d7f-5a0461184aed",
+    "source_commit": "59fda61387d640b44cb9a8acd992907466fe83ef",
+    "source_sha256": "fedc4a27cb351cec188f621b443ce68b4f560c26683b6239e67f0f8b80285665",
+    "issuer_commit": "e10dbc5a918cbe6d0ae5965f91177cc56cf1e84b",
+    "issuer_run": 52054120088,
+    "ticket_sha256": "e3a1bc556d615c98f83fe543eb96ab1533d074fa59e8a4a8bd0d196044b1de1a",
+    "verification_run": 52054270640,
+    "verification_commit": "4ac32b2db14e96b598d9f5be640b896a970d195a",
+    "verification_request_sha256": "60518d6fd1fa9e17f2149c1e16dd344e56aacd8d1c0814674be4bec5077c68f8"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T04:04:13.245982+00:00"
+}
