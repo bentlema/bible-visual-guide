@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "elizaphan-son-of-parnach",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-elizaphan-ammihud-elizaphan-son-of-parnach-v1",
+  "charge_sha256": "af442c1880b429c9af6d5cd4cb679027479cacd56c56e2ae263793951e9408cf",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/d0d62f058140fcf3ed91fa9faf90b618826ddc83",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/elizaphan-son-of-parnach/mature-adult/v001/original.png",
+    "version_id": "VQzXfo249qkh5yh8DpLXoNi2ZEnfVzcu",
+    "bytes": 3554303,
+    "sha256": "2f283f0c82a22f50eb3e018701fb494c45db4d7842d3e5538018f1b0f1e5c497",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/elizaphan-son-of-parnach/mature-adult/v001/original.png",
+    "version_id": "VQzXfo249qkh5yh8DpLXoNi2ZEnfVzcu",
+    "bytes": 3554303,
+    "sha256": "2f283f0c82a22f50eb3e018701fb494c45db4d7842d3e5538018f1b0f1e5c497",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "c7266a88-6433-4e5f-ab42-a00724ba7d26",
+    "source_commit": "d0d62f058140fcf3ed91fa9faf90b618826ddc83",
+    "source_sha256": "af442c1880b429c9af6d5cd4cb679027479cacd56c56e2ae263793951e9408cf",
+    "issuer_commit": "8aa834e0338e1e141975c024a95d1846d82193dd",
+    "issuer_run": 52078946410,
+    "ticket_sha256": "338902d02cff97c2e61bb2afeaae5bc6a113ecfdc5762a54e11de1db15ae5904",
+    "verification_run": 52079136852,
+    "verification_commit": "74a53ed2982a077e85d71dc79572523e0ceb3ea5",
+    "verification_request_sha256": "c774c69c769dd2a84826197257bc55007833172d5fc0d665fdb635833b89aa18"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T08:09:45.971871+00:00"
+}
