@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "carmi-father-of-achan",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-carmi-father-of-achan-v1",
+  "charge_sha256": "1d69355f0d7ba5eab44e60fbbefce9156c9edba39b73e06625c142b3723754be",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/1d7a88b67a8af58282e747f21083bf43799c1fba",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/carmi-father-of-achan/mature-adult/v001/original.png",
+    "version_id": "oAt9JMVRQcIsrWbLVjDopk.FmGhIMnr1",
+    "bytes": 3652872,
+    "sha256": "b4ef7632e4156d507c59cc8933e8914f9c928cf4795e8acd4336ec6f9b69d21d",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/carmi-father-of-achan/mature-adult/v001/original.png",
+    "version_id": "oAt9JMVRQcIsrWbLVjDopk.FmGhIMnr1",
+    "bytes": 3652872,
+    "sha256": "b4ef7632e4156d507c59cc8933e8914f9c928cf4795e8acd4336ec6f9b69d21d",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "d8dfa13c-a03a-48b7-aae8-a97ac1af9e6b",
+    "source_commit": "1d7a88b67a8af58282e747f21083bf43799c1fba",
+    "source_sha256": "1d69355f0d7ba5eab44e60fbbefce9156c9edba39b73e06625c142b3723754be",
+    "issuer_commit": "961c7c1315b19788bb9189a6474e854eeae47dab",
+    "issuer_run": 52185648341,
+    "ticket_sha256": "2183a394b266f066ff5c5d6ac7015292ffa7f85104fdbd9234173d5d71bd0625",
+    "verification_run": 52185839607,
+    "verification_commit": "07696a7fe1b30e66f3422da0540dfffa83fe9ff7",
+    "verification_request_sha256": "5f062d0e1e719a1c01fba11e39dfa048ab322140d279c44471709faee579edc6"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T23:09:29.389333+00:00"
+}
