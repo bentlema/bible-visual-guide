@@ -1,5 +1,19 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Elidad approvals and Elizaphan publication
+
+000003 started at 14:54:44 UTC. Mark’s December 27 selection “Approve Elidad through Shiphtan” was recorded at f69b8d39eda751ff57ffd541674c6a9a2f63c729. Full main validation passed. The decision binds exactly the eight v001 originals in packet receipt e2ee5b961ba680153b8a012692aa683bac524938. The cross-release inbox has zero pending owner decisions. Evi–Ammihud remains approved.
+
+Both Numbers 34 scopes retain eight saved originals each. The release manifests and shared policy matched, and all 16 original receipts matched the exact first-attempt signer and verifier job evidence. The private probe and first regional HEAD passed. The private Elizaphan–Ammihud checkpoint restored all ten review outputs against the plan.
+
+| Review asset | Issuer run | Independent verifier run | Full elapsed |
+| --- | --- | --- | --- |
+| shelomi-father-of-ahihud-key | 52127282624 | 52127505014 | 268 s |
+| pedahel-son-of-ammihud-key | 52127673485 | 52127904021 | 190 s |
+| ammihud-father-of-pedahel-key | 52128074326 | 52128279282 | 172 s |
+
+Elizaphan–Ammihud has 8/10 review assets verified at guide bb2d582845e14be40f3729e588e5bb1e2ec05dfd and publisher c1a69af4dcb5ddc3c509fdc9aaef47035e647942. Each listed slot used one ticket and one conditional PUT. The dedicated sheet validation and both guards passed, the historical rehearsal was skipped and independent readback confirmed each exact version. Zero charges, generation calls, original saves or batch reads. Publication is next. Reconcile the verified prefix, then resume at comparison using the same private checkpoint. Keep this release active. Future editorial intake resumes at Joshua 16.
+
 ## December 27, 2026 UTC · Elizaphan–Ammihud review publication
 
 000003 started at 13:54:43 UTC. At closeout (2026-12-27T14:13:22Z), the guide publication head was 725af84db8693fb710444658ba05aa3b14368b5b and publisher main was 2db77a23a150b4af0fd292b1e54cd0e59141b9ec. Both Numbers 34 groups retain eight verified originals each. All 16 original receipts were reconciled against their first-attempt main issuer and independent verifier jobs. Zero new portrait charges, native calls, original saves or batch reads. The released scope and shared policy files matched. The regional HEAD passed on its first attempt.
