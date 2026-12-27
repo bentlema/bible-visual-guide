@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "4e69fc5f-6d78-45cd-b4a1-9d7e716a21e1",
+    "nonce": "7ed51acdfd730a46709fbb80349114c45f82b36e754c9ad495cfdb2ca5b9a015",
+    "sha256": "935a1d7115a561fc5dcf73862a73cdf69bd2773c41768384cf0ba965b75a49ac",
+    "size": 8084148,
+    "content_type": "image/jpeg",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elidad-shiphtan",
+      "asset_id": "comparison",
+      "creative_version": 1
+    },
+    "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+    "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c"
+  },
+  "version_id": "epSCz8WDy93lw2JHLCZU8bdtg5xw.omQ",
+  "issuer_commit": "2614db518711e2d2cda701441330f79a1e8633a3",
+  "issuer_run": 52106108504,
+  "ticket_sha256": "68a24199189abc0771454d1d208b430d858c87108ad6b3f2004173affaf69478",
+  "s3_request_id": "CSQQ2ZTBX769JT8R"
+}
