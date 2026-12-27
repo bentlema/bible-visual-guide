@@ -1,5 +1,25 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Both Numbers 34 rosters have eight verified originals
+
+000003 started at 10:54:44 UTC. Both green heads and identical release manifests and shared policies were confirmed. Fourteen previous original receipts matched the private issuer and guide verifier jobs and exact versions. The private transport receipt, native byte-transfer probe and first regional HEAD passed.
+
+| Original | Private signer | Independent verifier | Guide main |
+| --- | --- | --- | --- |
+| pedahel-son-of-ammihud | [issuer 52099099028](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52099099028) | [readback 52099305702](https://github.com/bentlema/bible-visual-guide/actions/runs/52099305702) | [receipt 5333654](https://github.com/bentlema/bible-visual-guide/commit/53336542dc74ebcaf13682d1adc3cc6a2f3b7c67) |
+| ammihud-father-of-pedahel | [issuer 52099436791](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52099436791) | [readback 52099618525](https://github.com/bentlema/bible-visual-guide/actions/runs/52099618525) | [receipt ae08d76](https://github.com/bentlema/bible-visual-guide/commit/ae08d76093daf6b2eac0b6b886d6226a0f437257) |
+
+The pair charge was c7bf6ae7f8a9591ab02bd53badb7b58b1fd635b4. Two charges, two native calls, two original PNGs preserved, two conditional PUTs and two verified saves. Both calls through PNG preservation took about 63 seconds. The full pair through verified main receipts took 610 seconds. Elizaphan–Ammihud is 8/8 and awaits its first sheet read and checkpoint. Verify fresh read preflight and history when its turn arrives.
+
+| Elidad–Shiphtan labeled key | Private signer | Independent verifier | Elapsed through verification |
+| --- | --- | --- | --- |
+| hanniel-son-of-ephod-key | [issuer 52098485831](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52098485831) | [readback 52098690343](https://github.com/bentlema/bible-visual-guide/actions/runs/52098690343) | 165 s |
+| ephod-father-of-hanniel-key | [issuer 52100008031](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52100008031) | [readback 52100182623](https://github.com/bentlema/bible-visual-guide/actions/runs/52100182623) | 158 s |
+
+The existing scope-named checkpoint restored all ten outputs against the pinned plan. Keep the archive in an owner-only directory outside every Git ancestor before running sheet_checkpoint.py restore. Both jobs and independent version evidence were reconciled for the existing four slots. Each additional derived request passed the dedicated sheet step, skipped historical rehearsal and passed the guard and exact-version readback. Slot timing includes request preparation through authenticated readback. The first slot including run preflight, checkpoint recovery and prefix verification took about 7 min 48 s. All tickets and PUTs above are spent.
+
+Publication is the next turn. Elidad–Shiphtan stands at 6/10. Restore the existing checkpoint and resume at kemuel-son-of-shiphtan-key. The next sheet in release order is Elizaphan–Ammihud. No final sheets or names await owner review. Evi–Ammihud remains approved. Subsequent editorial intake resumes at Joshua 16.
+
 ## December 27, 2026 UTC · Ahihud and Shelomi verified
 
 000003 started at 09:55:06 UTC. Both green main heads and the matching active manifests and policy digests were confirmed. All twelve previously saved active originals matched first-attempt main signer and exact-version readback evidence. The authenticated private transport probe, original-byte transfer and regional HEAD passed. The pair charge was [d4ffe74](https://github.com/bentlema/bible-visual-guide/commit/d4ffe74f329ca5b6edfff952f4a7e100e7459128).
