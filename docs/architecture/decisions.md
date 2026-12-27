@@ -18,6 +18,10 @@ These are the consequences of the current design as of December 22, 2026. The li
 
 [Reviewed family links and regional evidence](../PORTRAIT-CONTINUITY.md) travel inside the hashed inputs for new releases. Existing artwork and active releases remain immutable. A private family view reuses verified bytes without another S3 read.
 
+## Under study · December 26, 2026
+
+[Overnight capacity](overnight-capacity.md) compares narrower CI, grouping requests and bounded concurrency. No implementation decision has been made. Preserve the current contracts while measuring unattended outcomes, supply and recovery.
+
 ## Maintaining the guide
 
 For changes to paths, identities, release contracts, storage or scheduling, update the affected chapter, diagrams, command examples and linked runbook in the same change. Coordinate [publisher documentation](https://github.com/bentlema/bible-visual-guide-publisher/blob/main/docs/ARCHITECTURE.md) and [infrastructure records](https://github.com/bentlema/terraform/blob/main/docs/ARCHITECTURE.md) with their own implementation changes. Preserve prior decisions with dates and replacement links.

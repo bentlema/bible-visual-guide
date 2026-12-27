@@ -4,6 +4,8 @@ The project turns the immutable KJV Pure Cambridge Edition into an illustrated r
 
 **Start a shift** with the [current handoff](../CURRENT-HANDOFF.md), [active roster](../../production/portraits/active-s3.json) and [operations checklist](operations.md). Read live main in both repositories before acting. A newer receipt may have landed since the handoff. This guide describes the December 22, 2026 production design. It grants no calls.
 
+**Capacity research** · [Six to eight comparison sheets overnight](overnight-capacity.md) and [timing evidence](overnight-evidence.md). The study is separate from the operating procedure.
+
 ## System map
 
 ```mermaid

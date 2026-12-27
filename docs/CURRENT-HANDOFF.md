@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Capacity research only
+
+[Study](architecture/overnight-capacity.md) and [evidence](architecture/overnight-evidence.md) are advisory. At the measurement cutoff the two Numbers 34 rosters had advanced to guide 78c5590 and publisher b893b2e after the staging entry below. [Release validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52034999602) eventually passed. No charge was reported by that occurrence. Reconcile live heads and existing instructions as usual. No new task, release, budget, approval, retry or permission is granted by this study.
+
 ## December 27, 2026 · Two Numbers 34 rosters reviewed and staged
 
 Coordinator 000003 started at 00:11:16 UTC. The guide and publisher main manifests matched for the completed Evi–Ammihud scope. The final sheet receipt is on main at 24f2b1d and Mark's approval of all eight is on main at 55a7329. Reconciliation checked the successful first-attempt main signer and verifier jobs for all eight originals and ten review assets against their receipts. The durable review inbox is empty.
