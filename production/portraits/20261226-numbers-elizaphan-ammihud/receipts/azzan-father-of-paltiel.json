@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "azzan-father-of-paltiel",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-elizaphan-ammihud-azzan-father-of-paltiel-v1",
+  "charge_sha256": "89cbcd5cf0e9b97d2cd20f43a1b9de8b1524a38989a1fb16add8b41d789d07a8",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/967edb72afab0cf59a84eee1f869bbf5c2962d82",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/azzan-father-of-paltiel/mature-adult/v001/original.png",
+    "version_id": "siPjSufrNvbfKUYWfgLjwyuwB_7AT2ZQ",
+    "bytes": 3714924,
+    "sha256": "df215b6e846536afe2c5699e966bc49b1003df0d66ffc07ccb2e2f397f6bd990",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/azzan-father-of-paltiel/mature-adult/v001/original.png",
+    "version_id": "siPjSufrNvbfKUYWfgLjwyuwB_7AT2ZQ",
+    "bytes": 3714924,
+    "sha256": "df215b6e846536afe2c5699e966bc49b1003df0d66ffc07ccb2e2f397f6bd990",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "cd479fc9-6388-4812-a723-267fe045c070",
+    "source_commit": "967edb72afab0cf59a84eee1f869bbf5c2962d82",
+    "source_sha256": "89cbcd5cf0e9b97d2cd20f43a1b9de8b1524a38989a1fb16add8b41d789d07a8",
+    "issuer_commit": "99c71145e64cdc4362aebd469553ca07720de09a",
+    "issuer_run": 52085779543,
+    "ticket_sha256": "15efc42b9e223c4be9df632c86a475fc0697d408da1d90dc1f160d60711442ec",
+    "verification_run": 52085963663,
+    "verification_commit": "d36bac1f6c2b0ba2585960d63bf33dcb34bb78de",
+    "verification_request_sha256": "cc3948a0be2cf2f6396035a8e91951bde53aa646bacbbf1e16e2026dd90f6d1d"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T09:09:37.004948+00:00"
+}
