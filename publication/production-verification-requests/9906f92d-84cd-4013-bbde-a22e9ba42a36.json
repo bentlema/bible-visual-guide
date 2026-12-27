@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "9906f92d-84cd-4013-bbde-a22e9ba42a36",
+    "nonce": "acaf3c5f19704cfc8561074f1fea718d78e6e963808bf10d20599a04a96577b3",
+    "sha256": "7435eaff8a6e58edc4b5387da1295342cb3703178cf994ade7fa61cfaac2da2c",
+    "size": 3551657,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-elizaphan-ammihud",
+      "person_id": "paltiel-son-of-azzan",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "967edb72afab0cf59a84eee1f869bbf5c2962d82",
+    "source_sha256": "16d3abf3e5879b0d2776650613f93d7f29bf4514f442327ebada4782d78b6be0"
+  },
+  "version_id": "_VXuf6gMU3ZPBjXew.iJ3l_eeHn3PNRe",
+  "issuer_commit": "1d6be832b3303059bdb8075b33a220e7402233dd",
+  "issuer_run": 52085378660,
+  "ticket_sha256": "86ff5de938e7913a21414eab4675345bf6737d611f4a0082c388dc7a9b40b2af",
+  "s3_request_id": "TVTETN4CHFPXFCC7"
+}
