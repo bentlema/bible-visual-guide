@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "rahab-of-jericho",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-rahab-of-jericho-v1",
+  "charge_sha256": "f87288483ac2b346b49b0ddcc40730a6c0e9f88136ac7b7b49a40a19f052108c",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/3363b38600cd90ec4e5e001e4086efcd6acb7bb0",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/rahab-of-jericho/mature-adult/v001/original.png",
+    "version_id": "RSn.YG_mCQ9YRyqMfN2tsvsX1D.CfbqP",
+    "bytes": 3597356,
+    "sha256": "25393f7af7e1159085a1656c9fa5045ae523fb2029c0c6cee16c098b3141d352",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/rahab-of-jericho/mature-adult/v001/original.png",
+    "version_id": "RSn.YG_mCQ9YRyqMfN2tsvsX1D.CfbqP",
+    "bytes": 3597356,
+    "sha256": "25393f7af7e1159085a1656c9fa5045ae523fb2029c0c6cee16c098b3141d352",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "f036e3ce-9078-47be-be6a-2feb4eee72ee",
+    "source_commit": "3363b38600cd90ec4e5e001e4086efcd6acb7bb0",
+    "source_sha256": "f87288483ac2b346b49b0ddcc40730a6c0e9f88136ac7b7b49a40a19f052108c",
+    "issuer_commit": "8f7d3d20a88d80a9a6b54770f90cf4d8651614a3",
+    "issuer_run": 52171050517,
+    "ticket_sha256": "411af219da59a38dc4e680ad08bfd3cea4ba08354f3b14d201da9295452e105a",
+    "verification_run": 52171337788,
+    "verification_commit": "59548fb73f6ebc10a43f73f13779e5e1ec7e238a",
+    "verification_request_sha256": "4b25f8aea8092a52bd22fe7293fb94e49f7423775618e2b5973ee192eb48e8c8"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T21:06:50.449960+00:00"
+}
