@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "101210f1-42d3-4960-bbe0-454b6a0beffb",
+    "nonce": "6aa20ed6f1e8685125b0da2fd6deb08bf34dfa439380c3a748ac63cf3749fb14",
+    "sha256": "46c16eeaf44fba3893e79e1a4fa23980fdfc269b53fd8c8f5a365a0d17c64885",
+    "size": 3202536,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elizaphan-ammihud",
+      "asset_id": "elizaphan-son-of-parnach-key",
+      "creative_version": 1
+    },
+    "source_commit": "1963355d225389f33636093529ea80aa6bb7e7db",
+    "source_sha256": "be63ac3b8687b9bad91e5fb49d1bb15a303fe45ec1614e6d5bef4dcf300d5bc5"
+  },
+  "version_id": "UBVnl0Z1miO3UzDKEnP0j6UBH0mAtsHp",
+  "issuer_commit": "386df068b513da8b5952ecdec5a03655b0881e5f",
+  "issuer_run": 52119448829,
+  "ticket_sha256": "c4f794f18c520a391bb7945d712b9e647fc502b6ac8848dd39c10ae9ed806718",
+  "s3_request_id": "HKGC81N0PAM25T2Z"
+}
