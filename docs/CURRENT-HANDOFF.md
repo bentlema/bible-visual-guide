@@ -1,5 +1,16 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 · Rahab’s parents verified
+
+The first Joshua roster has four of eight verified originals. The other two active Joshua rosters each have zero. Next in roster order are Achan son of Carmi and Carmi father of Achan. Originals are the next eligible work. Give publication the next turn when both queues have work. The combined owner review inbox is empty.
+
+This run started at 21:54:45 UTC. The [paired charge](https://github.com/bentlema/bible-visual-guide/commit/b65042b8f4ede6b20bb00ded2019d8e60e0ff6ef) covered one native call for each parent. Both exact PNGs were preserved. Each received one ordered ticket, one conditional PUT and one independent exact-version readback. The four-original audit passed for eight runs and twelve jobs. The complete pair transaction took 727 seconds through confirmed idle. Keep at least that elapsed time plus the separate three-minute closeout reserve when planning the next pair.
+
+- Father of Rahab. [Original receipt](https://github.com/bentlema/bible-visual-guide/commit/b67bd5778e43cd442f265dc4bd0d2c6576a454d5), [issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52178401387) and [independent readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52178626321).
+- Mother of Rahab. [Original receipt](https://github.com/bentlema/bible-visual-guide/commit/7061af3af25572ccf4a93a80de9691209685ca3b), [issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52178776850) and [independent readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52179005087).
+
+The Numbers 34 approvals remain bound to the two earlier eight-original receipts. Neither sheet needs another review.
+
 ## December 27, 2026 · First Joshua pair verified
 
 Rahab of Jericho and the king of Jericho are saved in the first Joshua roster. The [paired charge](https://github.com/bentlema/bible-visual-guide/commit/3363b38600cd90ec4e5e001e4086efcd6acb7bb0) covered one native call per person. Both exact PNGs decoded and each had one private ticket, one conditional PUT and a first-attempt independent exact-version readback. The consolidated audit verified four runs and six jobs. The pair took 10 minutes from the busy transition to confirmed idle, including staging, CI and reconciliation. Preflight started at 20:54:44 UTC. Keep the three-minute closeout reserve.
