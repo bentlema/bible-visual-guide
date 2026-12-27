@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "f7af3cc9-19d2-4036-b901-a3278085d3b2",
+    "nonce": "0f1c46da2eb07d5cdb123a1f0ed08c404409915a9f68071b96469f3dfe7882c7",
+    "sha256": "804050f4d86baf32206f509815a6a74b7831df24ee361df73838966db52005bd",
+    "size": 3723387,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-elizaphan-ammihud",
+      "person_id": "parnach-father-of-elizaphan",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "d0d62f058140fcf3ed91fa9faf90b618826ddc83",
+    "source_sha256": "e4b97c0250d5db77509915ca077bb1096eda9f482ab7fa33fd03e90aa4698acc"
+  },
+  "version_id": "iQQWynf52UUAXKG769ziX_CUzZOId_UG",
+  "issuer_commit": "96841f2ca3744ef82d6ab9543060aacc236505d9",
+  "issuer_run": 52079239269,
+  "ticket_sha256": "43e6574ccca0d1b4b63ecc2df4cab0c884a0c937d3944b35e040b75997d087de",
+  "s3_request_id": "B37SVA3GYR2B35FA"
+}
