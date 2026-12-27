@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "c3d3f7f5-7075-4513-9ac7-7e2490c1bd42",
+    "nonce": "94a50e03148261a48e25c9d2106997bcfe2182de37b1ea5ad9cf62929eb4c734",
+    "sha256": "dc7c5336f6844b638ffcf92d0cfc96c93d49af05a3c24700f03f9f002b5403cb",
+    "size": 3574876,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261226-numbers-elidad-shiphtan",
+      "person_id": "bukki-son-of-jogli",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "289baaec4088cfb3065abc77c9f18bc913103e30",
+    "source_sha256": "a9104f58f0e9fb98226f3af8ed7aa6f4875ea4e92061f92c19402c72f76c78f4"
+  },
+  "version_id": "d4Z2O.mWvEYTzjK6MPah66Un05bzGqWM",
+  "issuer_commit": "ae758a31aa8ae08c7dab432fc96e0e8f373e1a31",
+  "issuer_run": 52047955236,
+  "ticket_sha256": "6764c2eb146a0348e22bf067f62926aeaa827d55b4d976257bade736903205c6",
+  "s3_request_id": "J1DDPMKKMP4P0WK7"
+}
