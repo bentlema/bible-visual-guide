@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "4fd4e029-bb4b-4e5f-a94c-5792b28f9208",
+    "nonce": "50a824b857dc7e6739c66f918b494c7d96fd880d8f7982dd88686a33aab393b1",
+    "sha256": "5daea7d9d9078e86e1153010c58645a0aa57fda5d07bf9599f3c29bacf2681e0",
+    "size": 3071202,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "numbers",
+      "packet_id": "20261226-numbers-elidad-shiphtan",
+      "asset_id": "hanniel-son-of-ephod-key",
+      "creative_version": 1
+    },
+    "source_commit": "e5f1e9d008f0e20c755e9169d46acc09bf72d1cf",
+    "source_sha256": "a6dd059d9d5a53df8f16f534f8a09f198609776627c4fb7e03bf449db31a847c"
+  },
+  "version_id": "6a_UlEMICm4mgjUf6amgrWi9KVSoubK9",
+  "issuer_commit": "dcef668b25ef74f3ccecc3732c276b54a1f89139",
+  "issuer_run": 52098485831,
+  "ticket_sha256": "d6a8ee39321c86e39120bb162fb62744b73d4861880b07312aefdece0fa95efc",
+  "s3_request_id": "RFJ0YCF5ZFS015W8"
+}
