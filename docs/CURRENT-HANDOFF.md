@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Bukki and Jogli saved
+
+000003 started at 02:54:44 UTC. Both green main heads had matching reviewed manifests. The two prior Elidad–Shiphtan receipts matched the successful main signer and exact-version verifier jobs. The private probe ZIP and receipt, native transfer check and first regional HEAD passed.
+
+| Original | Private signer | Independent S3 readback | Guide receipt |
+| --- | --- | --- | --- |
+| bukki-son-of-jogli | [signer 52047955236](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52047955236) | [verifier 52048125765](https://github.com/bentlema/bible-visual-guide/actions/runs/52048125765) | [ecd1124](https://github.com/bentlema/bible-visual-guide/commit/ecd11248509337f431b33c51c461f2b055960a9a) |
+| jogli-father-of-bukki | [signer 52048312820](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52048312820) | [verifier 52048470780](https://github.com/bentlema/bible-visual-guide/actions/runs/52048470780) | [af73eb3](https://github.com/bentlema/bible-visual-guide/commit/af73eb3efde5c653e03f50b279d967747d5bdfe1) |
+
+Two charges, two native calls, two intact PNGs, two tickets, two conditional PUTs and two independently verified saves. Pair elapsed approximately 9m33s from charge preparation through confirmed receipts. Both PNGs were preserved before a local Git certificate error during request preparation. The supplied CA resolved the pinned-blob fetch. No request had been created, and neither render nor any remote transaction was repeated. The legacy portrait_throughput report expects a filesystem path for S3 originals; current charge history was checked directly.
+
+Elidad–Shiphtan is at 4/8. Next unused pair is Hanniel son of Ephod and Ephod father of Hanniel. Elizaphan–Ammihud remains at 0/8. No open transactions, publication slots or pending owner sheets. Publication has the next alternating turn when eligible. Evi–Ammihud is complete and approved.
+
+Joshua 11 adds four individually identified northern rulers in verse order. Jabin and Jobab retain separate identities from their respective namesakes. The inventory stands at 198/929 chapters and 21 Joshua editorial candidates. Resume at Joshua 12. Neither the roster release nor any likeness approval changed.
+
 ## December 27, 2026 UTC · Elidad and Chislon saved
 
 000003 started at 01:54:44 UTC. Both reviewed Numbers 34 manifests matched and both main heads passed their checks. Reconciliation matched the previous eight original receipts to the first-attempt main signer and verifier jobs. The private probe ZIP and receipt digest, lossless native-result transfer and first regional HEAD passed. The active release remains in force.

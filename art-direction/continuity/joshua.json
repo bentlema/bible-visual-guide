@@ -19,6 +19,11 @@
       "period": "Southern campaign after the league with Gibeon",
       "source": "Joshua 9:15–17 and 10:1–5, 28–39",
       "direction": "Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia."
+    },
+    "northern-canaan": {
+      "period": "Northern campaign in the days of Joshua",
+      "source": "Joshua 11:1–5, 10–13",
+      "direction": "Use a plain woven garment and a quiet background suitable for the northern city rulers. The alliance gathers by the waters of Merom. Personal features, colours and dress details are artistic choices."
     }
   },
   "people": {
@@ -118,6 +123,30 @@
       "region": "southern-canaan",
       "individual": "Rounded jaw, heavy brows and a short straight nose",
       "family_note": "Joshua 10 supplies no identified parents or siblings."
+    },
+    "joshua/jabin-king-of-hazor-in-joshua": {
+      "anchor": "Joshua 11:1",
+      "region": "northern-canaan",
+      "individual": "Long oval face, hooded eyes and a gently curved nose",
+      "family_note": "Joshua 11:1 identifies the city and office. No parents or siblings are named."
+    },
+    "joshua/jobab-king-of-madon": {
+      "anchor": "Joshua 11:1",
+      "region": "northern-canaan",
+      "individual": "Wide cheekbones, level brows and a small cleft chin",
+      "family_note": "Joshua 11:1 identifies the city and office. No parents or siblings are named."
+    },
+    "joshua/king-of-shimron": {
+      "anchor": "Joshua 11:1",
+      "region": "northern-canaan",
+      "individual": "Tapered jaw, close-set eyes and a broad nose bridge",
+      "family_note": "Joshua 11:1 identifies the city and office. No parents or siblings are named."
+    },
+    "joshua/king-of-achshaph": {
+      "anchor": "Joshua 11:1",
+      "region": "northern-canaan",
+      "individual": "Broad jaw, low arch to the brows and a rounded nose tip",
+      "family_note": "Joshua 11:1 identifies the city and office. No parents or siblings are named."
     }
   },
   "links": [

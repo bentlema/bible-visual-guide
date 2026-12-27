@@ -9,8 +9,8 @@
   },
   "coverage": {
     "status": "partial",
-    "through_chapter": 10,
-    "next_chapter": 11
+    "through_chapter": 11,
+    "next_chapter": 12
   },
   "chapters": {
     "1": {
@@ -52,6 +52,10 @@
     "10": {
       "verses": 43,
       "review": "Adonizedek summons four named rulers against Gibeon. The five are taken from the cave and die. The campaign also identifies the rulers of Makkedah, Libnah, Gezer and Debir. The title at Hebron in verse 37 needs separate identity review."
+    },
+    "11": {
+      "verses": 23,
+      "review": "Jabin of Hazor summons Jobab of Madon and the rulers of Shimron and Achshaph. The wider coalition gathers at the waters of Merom. Joshua takes Hazor and its king dies. The closing survey describes peoples, cities and tribal lands."
     }
   },
   "people": {
@@ -75,7 +79,11 @@
         "Joshua 8:32",
         "Joshua 8:33",
         "Joshua 8:35",
-        "Joshua 9:24"
+        "Joshua 9:24",
+        "Joshua 11:12",
+        "Joshua 11:15",
+        "Joshua 11:20",
+        "Joshua 11:23"
       ],
       "aliases": [],
       "relationships": "The former leader whose commands Joshua observes.",
@@ -188,7 +196,17 @@
         "Joshua 10:40",
         "Joshua 10:41",
         "Joshua 10:42",
-        "Joshua 10:43"
+        "Joshua 10:43",
+        "Joshua 11:6",
+        "Joshua 11:7",
+        "Joshua 11:9",
+        "Joshua 11:10",
+        "Joshua 11:12",
+        "Joshua 11:15",
+        "Joshua 11:16",
+        "Joshua 11:18",
+        "Joshua 11:21",
+        "Joshua 11:23"
       ],
       "aliases": [],
       "relationships": "Son of Nun and successor to Moses.",
@@ -698,6 +716,95 @@
         },
         "continuity": "Preserve the facial outline and brow shape. Features and dress are editorial choices."
       }
+    },
+    "jabin-king-of-hazor-in-joshua": {
+      "name": "Jabin",
+      "anchors": [
+        "Joshua 11:1",
+        "Joshua 11:10"
+      ],
+      "aliases": [],
+      "relationships": "King of Hazor who summoned the northern coalition.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long oval face, hooded eyes and a gently curved nose",
+          "hair": "Grey at the temples, with a close curled beard",
+          "eyes": "deep brown",
+          "complexion": "medium brown",
+          "apparent_stage_and_build": "Mature adult of lean build",
+          "clothing": "Undyed woven mantle"
+        },
+        "continuity": "Preserve the face shape and brow line as individual artistic choices."
+      }
+    },
+    "jobab-king-of-madon": {
+      "name": "Jobab",
+      "anchors": [
+        "Joshua 11:1"
+      ],
+      "aliases": [],
+      "relationships": "King of Madon to whom Jabin sent.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Wide cheekbones, level brows and a small cleft chin",
+          "hair": "Short dark waves and a neatly trimmed beard",
+          "eyes": "hazel-brown",
+          "complexion": "warm olive-brown",
+          "apparent_stage_and_build": "Adult of compact build",
+          "clothing": "Muted green mantle"
+        },
+        "continuity": "Preserve the face shape and brow line as individual artistic choices."
+      }
+    },
+    "king-of-shimron": {
+      "name": "King of Shimron",
+      "anchors": [
+        "Joshua 11:1"
+      ],
+      "aliases": [],
+      "relationships": "Unnamed ruler of Shimron, one of the recipients of Jabin’s summons.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Tapered jaw, close-set eyes and a broad nose bridge",
+          "hair": "Wavy brown hair swept back from a high forehead",
+          "eyes": "dark brown",
+          "complexion": "warm tan",
+          "apparent_stage_and_build": "Mature adult of medium build",
+          "clothing": "Plain brown mantle"
+        },
+        "continuity": "Preserve the face shape and brow line as individual artistic choices."
+      }
+    },
+    "king-of-achshaph": {
+      "name": "King of Achshaph",
+      "anchors": [
+        "Joshua 11:1"
+      ],
+      "aliases": [],
+      "relationships": "Unnamed ruler of Achshaph, one of the recipients of Jabin’s summons.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad jaw, low arch to the brows and a rounded nose tip",
+          "hair": "Silver-streaked curls and a full short beard",
+          "eyes": "brown",
+          "complexion": "deep olive-brown",
+          "apparent_stage_and_build": "Older adult of sturdy build",
+          "clothing": "Muted ochre outer cloth"
+        },
+        "continuity": "Preserve the face shape and brow line as individual artistic choices."
+      }
     }
   },
   "identity_notes": [
@@ -795,6 +902,31 @@
         "Joshua 10:40"
       ],
       "decision": "The book of Jasher is cited as a work. The report to Joshua has no identified messenger. The captains and the remaining kings mentioned collectively have no further individual identifications here."
+    },
+    {
+      "references": [
+        "Joshua 11:1",
+        "Joshua 11:10",
+        "Judges 4:2",
+        "Judges 4:23"
+      ],
+      "decision": "The king of Hazor dies in Joshua’s campaign. Keep his identity distinct from the Jabin who rules from Hazor in the account of Deborah and Sisera."
+    },
+    {
+      "references": [
+        "Joshua 11:1",
+        "Genesis 10:29",
+        "Genesis 36:33"
+      ],
+      "decision": "Jobab of Madon has his own city and office. Keep the existing son of Joktan and king of Edom profiles separate."
+    },
+    {
+      "references": [
+        "Joshua 11:2–5",
+        "Joshua 11:17–18",
+        "Joshua 11:21–22"
+      ],
+      "decision": "The other kings, armies and Anakims are collective mentions without individually identified members. The tribal and geographical names here do not introduce new portraits."
     }
   ]
 }
