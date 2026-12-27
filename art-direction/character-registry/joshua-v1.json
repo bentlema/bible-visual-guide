@@ -9,8 +9,8 @@
   },
   "coverage": {
     "status": "partial",
-    "through_chapter": 8,
-    "next_chapter": 9
+    "through_chapter": 10,
+    "next_chapter": 11
   },
   "chapters": {
     "1": {
@@ -44,6 +44,14 @@
     "8": {
       "verses": 35,
       "review": "The king of Ai is captured. Joshua reads the law of Moses before Israel. The elders, officers and judges remain collective."
+    },
+    "9": {
+      "verses": 27,
+      "review": "The Gibeonite delegation makes a league with Joshua. The speakers recall Sihon, Og and Moses. The envoys, elders and princes speak collectively. Gibeon, Chephirah, Beeroth and Kirjathjearim in verse 17 are cities."
+    },
+    "10": {
+      "verses": 43,
+      "review": "Adonizedek summons four named rulers against Gibeon. The five are taken from the cave and die. The campaign also identifies the rulers of Makkedah, Libnah, Gezer and Debir. The title at Hebron in verse 37 needs separate identity review."
     }
   },
   "people": {
@@ -66,7 +74,8 @@
         "Joshua 8:31",
         "Joshua 8:32",
         "Joshua 8:33",
-        "Joshua 8:35"
+        "Joshua 8:35",
+        "Joshua 9:24"
       ],
       "aliases": [],
       "relationships": "The former leader whose commands Joshua observes.",
@@ -143,7 +152,43 @@
         "Joshua 8:28",
         "Joshua 8:29",
         "Joshua 8:30",
-        "Joshua 8:35"
+        "Joshua 8:35",
+        "Joshua 9:2",
+        "Joshua 9:3",
+        "Joshua 9:6",
+        "Joshua 9:8",
+        "Joshua 9:15",
+        "Joshua 9:22",
+        "Joshua 9:24",
+        "Joshua 9:27",
+        "Joshua 10:1",
+        "Joshua 10:4",
+        "Joshua 10:6",
+        "Joshua 10:7",
+        "Joshua 10:8",
+        "Joshua 10:9",
+        "Joshua 10:12",
+        "Joshua 10:15",
+        "Joshua 10:17",
+        "Joshua 10:18",
+        "Joshua 10:20",
+        "Joshua 10:21",
+        "Joshua 10:22",
+        "Joshua 10:24",
+        "Joshua 10:25",
+        "Joshua 10:26",
+        "Joshua 10:27",
+        "Joshua 10:28",
+        "Joshua 10:29",
+        "Joshua 10:31",
+        "Joshua 10:33",
+        "Joshua 10:34",
+        "Joshua 10:36",
+        "Joshua 10:38",
+        "Joshua 10:40",
+        "Joshua 10:41",
+        "Joshua 10:42",
+        "Joshua 10:43"
       ],
       "aliases": [],
       "relationships": "Son of Nun and successor to Moses.",
@@ -204,7 +249,8 @@
     "sihon-king-of-the-amorites": {
       "name": "Sihon",
       "anchors": [
-        "Joshua 2:10"
+        "Joshua 2:10",
+        "Joshua 9:10"
       ],
       "aliases": [],
       "relationships": "One of the two kings whose defeat Rahab recalls.",
@@ -213,7 +259,8 @@
     "og-king-of-bashan": {
       "name": "Og",
       "anchors": [
-        "Joshua 2:10"
+        "Joshua 2:10",
+        "Joshua 9:10"
       ],
       "aliases": [],
       "relationships": "One of the two kings whose defeat Rahab recalls.",
@@ -265,7 +312,10 @@
         "Joshua 2:2",
         "Joshua 2:3",
         "Joshua 6:2",
-        "Joshua 8:2"
+        "Joshua 8:2",
+        "Joshua 10:1",
+        "Joshua 10:28",
+        "Joshua 10:30"
       ],
       "aliases": [],
       "relationships": "Unnamed king who sends to Rahab about the spies.",
@@ -414,7 +464,8 @@
         "Joshua 8:2",
         "Joshua 8:14",
         "Joshua 8:23",
-        "Joshua 8:29"
+        "Joshua 8:29",
+        "Joshua 10:1"
       ],
       "aliases": [],
       "relationships": "Ruler of Ai captured and brought to Joshua.",
@@ -431,6 +482,221 @@
           "clothing": "Fine dark blue wrap over a pale tunic"
         },
         "continuity": "Keep the face outline, eye spacing and hairline consistent. Age, features and dress are artistic choices."
+      }
+    },
+    "adonizedek-king-of-jerusalem": {
+      "name": "Adonizedek",
+      "anchors": [
+        "Joshua 10:1",
+        "Joshua 10:3",
+        "Joshua 10:5",
+        "Joshua 10:23",
+        "Joshua 10:26"
+      ],
+      "aliases": [],
+      "relationships": "King of Jerusalem. Calls on four fellow rulers against Gibeon.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Long oval face, curved brows and a narrow chin",
+          "hair": "Closely curled hair, long at the temples",
+          "eyes": "hazel brown",
+          "complexion": "warm brown",
+          "apparent_stage_and_build": "Mature, upright, lean",
+          "clothing": "Russet wool mantle with a narrow pale edge"
+        },
+        "continuity": "Preserve the facial outline and brow shape. Features and dress are editorial choices."
+      }
+    },
+    "hoham-king-of-hebron": {
+      "name": "Hoham",
+      "anchors": [
+        "Joshua 10:3",
+        "Joshua 10:5",
+        "Joshua 10:23",
+        "Joshua 10:26"
+      ],
+      "aliases": [],
+      "relationships": "King of Hebron. One of the four rulers summoned by Adonizedek.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Broad cheeks, deep-set eyes and a blunt chin",
+          "hair": "Short grizzled waves",
+          "eyes": "dark brown",
+          "complexion": "olive brown",
+          "apparent_stage_and_build": "Older, broad-shouldered",
+          "clothing": "Slate woven mantle"
+        },
+        "continuity": "Preserve the facial outline and brow shape. Features and dress are editorial choices."
+      }
+    },
+    "piram-king-of-jarmuth": {
+      "name": "Piram",
+      "anchors": [
+        "Joshua 10:3",
+        "Joshua 10:5",
+        "Joshua 10:23",
+        "Joshua 10:26"
+      ],
+      "aliases": [],
+      "relationships": "King of Jarmuth. Joins the five rulers at Gibeon.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Narrow temples, rounded nose tip and full cheeks",
+          "hair": "Dense short black curls",
+          "eyes": "amber brown",
+          "complexion": "medium brown",
+          "apparent_stage_and_build": "Adult, compact build",
+          "clothing": "Ochre outer cloth over a pale tunic"
+        },
+        "continuity": "Preserve the facial outline and brow shape. Features and dress are editorial choices."
+      }
+    },
+    "japhia-king-of-lachish": {
+      "name": "Japhia",
+      "anchors": [
+        "Joshua 10:3",
+        "Joshua 10:5",
+        "Joshua 10:23",
+        "Joshua 10:26"
+      ],
+      "aliases": [],
+      "relationships": "King of Lachish. Joins the five rulers at Gibeon.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Square jaw, widely spaced eyes and low brows",
+          "hair": "Dark waves swept behind the ears",
+          "eyes": "brown",
+          "complexion": "deep brown",
+          "apparent_stage_and_build": "Adult, tall and slender",
+          "clothing": "Dull blue wrap over natural linen"
+        },
+        "continuity": "Preserve the facial outline and brow shape. Features and dress are editorial choices."
+      }
+    },
+    "debir-king-of-eglon": {
+      "name": "Debir",
+      "anchors": [
+        "Joshua 10:3",
+        "Joshua 10:5",
+        "Joshua 10:23",
+        "Joshua 10:26"
+      ],
+      "aliases": [],
+      "relationships": "King of Eglon. Joins the five rulers at Gibeon. His personal name also occurs as a city name later in the chapter.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "High forehead, narrow cheeks and rounded chin",
+          "hair": "Thinning gray-brown curls",
+          "eyes": "deep brown",
+          "complexion": "warm olive",
+          "apparent_stage_and_build": "Older, slight build",
+          "clothing": "Clay-red woven mantle"
+        },
+        "continuity": "Preserve the facial outline and brow shape. Features and dress are editorial choices."
+      }
+    },
+    "king-of-makkedah": {
+      "name": "King of Makkedah",
+      "anchors": [
+        "Joshua 10:28"
+      ],
+      "aliases": [],
+      "relationships": "King of Makkedah. Unnamed ruler of the city taken after the five kings have died.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Prominent nose bridge, curved jaw and level brows",
+          "hair": "Coarse dark waves",
+          "eyes": "brown",
+          "complexion": "umber",
+          "apparent_stage_and_build": "Mature, sturdy build",
+          "clothing": "Sand-colored wrap with a dark border"
+        },
+        "continuity": "Preserve the facial outline and brow shape. Features and dress are editorial choices."
+      }
+    },
+    "king-of-libnah": {
+      "name": "King of Libnah",
+      "anchors": [
+        "Joshua 10:30",
+        "Joshua 10:39"
+      ],
+      "aliases": [],
+      "relationships": "King of Libnah. Unnamed ruler at the taking of Libnah, recalled at Debir.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Heart-shaped face, close-set eyes and broad brow",
+          "hair": "Dark hair graying at the temples",
+          "eyes": "hazel",
+          "complexion": "medium olive brown",
+          "apparent_stage_and_build": "Mature, slender build",
+          "clothing": "Faded green mantle over cream cloth"
+        },
+        "continuity": "Preserve the facial outline and brow shape. Features and dress are editorial choices."
+      }
+    },
+    "horam-king-of-gezer": {
+      "name": "Horam",
+      "anchors": [
+        "Joshua 10:33"
+      ],
+      "aliases": [],
+      "relationships": "King of Gezer. Comes to the aid of Lachish from Gezer.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Tapering jaw, arched nose and high cheekbones",
+          "hair": "Short black waves with a high hairline",
+          "eyes": "dark brown",
+          "complexion": "bronze brown",
+          "apparent_stage_and_build": "Adult, stocky build",
+          "clothing": "Undyed mantle over a brown tunic"
+        },
+        "continuity": "Preserve the facial outline and brow shape. Features and dress are editorial choices."
+      }
+    },
+    "king-of-debir": {
+      "name": "King of Debir",
+      "anchors": [
+        "Joshua 10:39"
+      ],
+      "aliases": [],
+      "relationships": "King of Debir. Unnamed ruler of the city named at verse 38.",
+      "profile": {
+        "version": 1,
+        "status": "candidate pending owner review",
+        "appearance_is_artistic_inference": true,
+        "appearance": {
+          "face": "Rounded jaw, heavy brows and a short straight nose",
+          "hair": "Silver-threaded dark curls",
+          "eyes": "brown",
+          "complexion": "warm tan",
+          "apparent_stage_and_build": "Older, solid build",
+          "clothing": "Muted red outer cloth"
+        },
+        "continuity": "Preserve the facial outline and brow shape. Features and dress are editorial choices."
       }
     }
   },
@@ -491,6 +757,44 @@
         "Joshua 8:2"
       ],
       "decision": "The kings of Ai and Jericho are two distinct rulers."
+    },
+    {
+      "references": [
+        "Joshua 9:1",
+        "Joshua 9:4",
+        "Joshua 9:7",
+        "Joshua 9:11",
+        "Joshua 9:15",
+        "Joshua 9:19"
+      ],
+      "decision": "Keep the allied kings, Gibeonite envoys, elders and Israelite princes as groups at these occurrences. The five named rulers enter individually in chapter 10."
+    },
+    {
+      "references": [
+        "Joshua 10:3",
+        "Joshua 10:23",
+        "Joshua 10:26",
+        "Joshua 10:36",
+        "Joshua 10:37"
+      ],
+      "decision": "Hoham is among the five killed in verse 26. Verse 37 gives only the title of the king at Hebron. Hold this occurrence for identity review. The text supplies no succession or family link."
+    },
+    {
+      "references": [
+        "Joshua 10:3",
+        "Joshua 10:38",
+        "Joshua 10:39"
+      ],
+      "decision": "Debir king of Eglon is a named man. Debir in verses 38–39 is a city with an unnamed ruler."
+    },
+    {
+      "references": [
+        "Joshua 10:13",
+        "Joshua 10:17",
+        "Joshua 10:24",
+        "Joshua 10:40"
+      ],
+      "decision": "The book of Jasher is cited as a work. The report to Joshua has no identified messenger. The captains and the remaining kings mentioned collectively have no further individual identifications here."
     }
   ]
 }

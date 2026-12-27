@@ -14,6 +14,11 @@
       "period": "Campaign at Ai",
       "source": "Joshua 8:1–2, 14 and 23",
       "direction": "Suggest local authority through posture and finely woven cloth. Keep the background quiet and avoid invented insignia."
+    },
+    "southern-canaan": {
+      "period": "Southern campaign after the league with Gibeon",
+      "source": "Joshua 9:15–17 and 10:1–5, 28–39",
+      "direction": "Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia."
     }
   },
   "people": {
@@ -59,6 +64,60 @@
       "region": "ai",
       "individual": "Heart-shaped face with a broad brow and pointed chin",
       "family_note": "No parents identified in this passage."
+    },
+    "joshua/adonizedek-king-of-jerusalem": {
+      "anchor": "Joshua 10:1",
+      "region": "southern-canaan",
+      "individual": "Long oval face, curved brows and a narrow chin",
+      "family_note": "Joshua 10 supplies no identified parents or siblings."
+    },
+    "joshua/hoham-king-of-hebron": {
+      "anchor": "Joshua 10:3",
+      "region": "southern-canaan",
+      "individual": "Broad cheeks, deep-set eyes and a blunt chin",
+      "family_note": "Joshua 10 supplies no identified parents or siblings."
+    },
+    "joshua/piram-king-of-jarmuth": {
+      "anchor": "Joshua 10:3",
+      "region": "southern-canaan",
+      "individual": "Narrow temples, rounded nose tip and full cheeks",
+      "family_note": "Joshua 10 supplies no identified parents or siblings."
+    },
+    "joshua/japhia-king-of-lachish": {
+      "anchor": "Joshua 10:3",
+      "region": "southern-canaan",
+      "individual": "Square jaw, widely spaced eyes and low brows",
+      "family_note": "Joshua 10 supplies no identified parents or siblings."
+    },
+    "joshua/debir-king-of-eglon": {
+      "anchor": "Joshua 10:3",
+      "region": "southern-canaan",
+      "individual": "High forehead, narrow cheeks and rounded chin",
+      "family_note": "Joshua 10 supplies no identified parents or siblings."
+    },
+    "joshua/king-of-makkedah": {
+      "anchor": "Joshua 10:28",
+      "region": "southern-canaan",
+      "individual": "Prominent nose bridge, curved jaw and level brows",
+      "family_note": "Joshua 10 supplies no identified parents or siblings."
+    },
+    "joshua/king-of-libnah": {
+      "anchor": "Joshua 10:30",
+      "region": "southern-canaan",
+      "individual": "Heart-shaped face, close-set eyes and broad brow",
+      "family_note": "Joshua 10 supplies no identified parents or siblings."
+    },
+    "joshua/horam-king-of-gezer": {
+      "anchor": "Joshua 10:33",
+      "region": "southern-canaan",
+      "individual": "Tapering jaw, arched nose and high cheekbones",
+      "family_note": "Joshua 10 supplies no identified parents or siblings."
+    },
+    "joshua/king-of-debir": {
+      "anchor": "Joshua 10:39",
+      "region": "southern-canaan",
+      "individual": "Rounded jaw, heavy brows and a short straight nose",
+      "family_note": "Joshua 10 supplies no identified parents or siblings."
     }
   },
   "links": [

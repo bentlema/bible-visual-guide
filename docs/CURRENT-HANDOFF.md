@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## December 27, 2026 UTC · Elidad and Chislon saved
+
+000003 started at 01:54:44 UTC. Both reviewed Numbers 34 manifests matched and both main heads passed their checks. Reconciliation matched the previous eight original receipts to the first-attempt main signer and verifier jobs. The private probe ZIP and receipt digest, lossless native-result transfer and first regional HEAD passed. The active release remains in force.
+
+| Original | Private signer | Exact-version verifier | Guide receipt |
+| --- | --- | --- | --- |
+| Elidad son of Chislon | [run 52041679211](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52041679211) | [run 52041855541](https://github.com/bentlema/bible-visual-guide/actions/runs/52041855541) | [bc65741](https://github.com/bentlema/bible-visual-guide/commit/bc657412871661e758e599f7dd771ab5457e1d47) |
+| Chislon father of Elidad | [run 52041922983](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52041922983) | [run 52042227065](https://github.com/bentlema/bible-visual-guide/actions/runs/52042227065) | [0e8071f](https://github.com/bentlema/bible-visual-guide/commit/0e8071fb4e71097f62e005b2ade387be959bba6d) |
+
+Two charged, two native calls, two intact PNGs, two conditional PUTs and two verified saves. From the initial charge commit at 01:59:07 to the final green receipt at 02:08:44 was 9m37s, about ten minutes including local preparation. The parallel calls and private PNG preservation took 56s and 57s. Elidad–Shiphtan stands at 2/8 and Elizaphan–Ammihud at 0/8. No open transactions or pending owner sheets. A local TLS error while reading the charge was resolved using the supplied CA; the first attempt had created no request. No call, issuance or PUT was repeated.
+
+Next originals in release order are Bukki son of Jogli and Jogli father of Bukki. The next alternating turn is publication when a verified slot becomes eligible. The first sheet requires six further verified originals. Evi–Ammihud is already finalized and approved.
+
+The editorial inventory now includes Joshua 9–10 (197/929 chapters). Joshua 9 adds no individual. Joshua 10 adds nine profiles and continuity entries; the king at Hebron in 10:37 remains an unresolved occurrence. There are 17 Joshua candidates in total, subject to individual and roster review. Resume at Joshua 11. No release inputs or holds changed.
+
 ## December 26, 2026 Mountain · Old Testament portrait intake through Malachi
 
 Checked at 2026-12-27 01:29 UTC. The two Numbers 34 rosters previously staged are now **active**. Guide [78c5590](https://github.com/bentlema/bible-visual-guide/commit/78c5590a68dc4781b4fe74cd57a598d2391bf428) passed [guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52034999577) and [validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52034999602). Publisher [b893b2e](https://github.com/bentlema/bible-visual-guide-publisher/commit/b893b2e9fc66567062c8602d7b784d72b4deccae) passed its [main guard](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52035025845). The private lock was released. The backlog lists both scopes for originals and no pending owner reviews. Do not promote the old branches again. Hourly 000003 should reconcile live heads and exact manifests under its lock, then take the next eligible originals in order, starting with Elidad and Chislon if still unused. Keep the existing transport, time, admission and closeout checks.
