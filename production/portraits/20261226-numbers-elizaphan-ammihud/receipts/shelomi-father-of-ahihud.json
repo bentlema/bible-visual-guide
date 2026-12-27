@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "shelomi-father-of-ahihud",
+  "profile_version": 1,
+  "dispatch_id": "20261226-numbers-elizaphan-ammihud-shelomi-father-of-ahihud-v1",
+  "charge_sha256": "c16ace04ae27ed18f84644a321335323a52fab8fafe4ab43930cac81a95543eb",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/d4ffe74f329ca5b6edfff952f4a7e100e7459128",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/shelomi-father-of-ahihud/mature-adult/v001/original.png",
+    "version_id": "dBidQxaN7wC9LmOPiKZQwt30vRkUX9K_",
+    "bytes": 3637312,
+    "sha256": "466493f8ba10f611dfab968afdf8c3cf7f8f0ac7324810c80a9696fff60c76ed",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/shelomi-father-of-ahihud/mature-adult/v001/original.png",
+    "version_id": "dBidQxaN7wC9LmOPiKZQwt30vRkUX9K_",
+    "bytes": 3637312,
+    "sha256": "466493f8ba10f611dfab968afdf8c3cf7f8f0ac7324810c80a9696fff60c76ed",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "94d322a6-861f-4f93-9a4b-018dd0627dac",
+    "source_commit": "d4ffe74f329ca5b6edfff952f4a7e100e7459128",
+    "source_sha256": "c16ace04ae27ed18f84644a321335323a52fab8fafe4ab43930cac81a95543eb",
+    "issuer_commit": "b1b2705c755ee35dd89e4dcfc1cb20dff29a628f",
+    "issuer_run": 52092230838,
+    "ticket_sha256": "465b78a424a7a7fb0ef56a77b011f1438805c956c4112e86c7cba8d3173a8b60",
+    "verification_run": 52092428997,
+    "verification_commit": "9c7b2d2b7f8e252ec4478fd9319c482a297a8caf",
+    "verification_request_sha256": "94bdf2c7fd5b1774b6c6ffcbf00c0e7acc940abc5a72388e8cff6bdcf8765397"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-27T10:07:45.463159+00:00"
+}
