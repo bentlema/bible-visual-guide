@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "hoham-king-of-hebron",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-adonizedek-horam-hoham-king-of-hebron-v1",
+  "charge_sha256": "8eedd3d11e515df99d097b56171e00478214f26ba1f361a381be7cc3f8a1af47",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/5a82e25e0503b8096fb8f439b63d200ce7b498b2",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/hoham-king-of-hebron/mature-adult/v001/original.png",
+    "version_id": "gowYIRowiGO5PBLjJzWgTatrxvB4O_ix",
+    "bytes": 3867683,
+    "sha256": "5a356da79e02b9f1f6a4f361aa80ae1de53f2d1fbe2e302dba454d13c703c9e6",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/hoham-king-of-hebron/mature-adult/v001/original.png",
+    "version_id": "gowYIRowiGO5PBLjJzWgTatrxvB4O_ix",
+    "bytes": 3867683,
+    "sha256": "5a356da79e02b9f1f6a4f361aa80ae1de53f2d1fbe2e302dba454d13c703c9e6",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "03193ac9-aa89-4548-88be-8ef8798f2e27",
+    "source_commit": "5a82e25e0503b8096fb8f439b63d200ce7b498b2",
+    "source_sha256": "8eedd3d11e515df99d097b56171e00478214f26ba1f361a381be7cc3f8a1af47",
+    "issuer_commit": "fa82c6a7919d49be6b39b864ad09c90b4f1d8039",
+    "issuer_run": 52214465438,
+    "ticket_sha256": "81183c58ec9147cb3ad7a878fa9ab7d53be365d4f9820a2603f0cde6962d3938",
+    "verification_run": 52214648771,
+    "verification_commit": "3a884e2107d33dc319b028b62083237bc800e31e",
+    "verification_request_sha256": "5855e80bd6b6294d4e72b33c23cf53f06cb7aa6b56d772836186396d5b6de1fa"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T03:09:23.974516+00:00"
+}
