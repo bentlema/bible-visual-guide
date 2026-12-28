@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-ai",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-king-of-ai-v1",
+  "charge_sha256": "554176993856c3ee2ec946205c0a3cbee82b06da2a656a923681c3643ed20dcc",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/75e5d710c7fd276dc028b63204aedb741442e06b",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-ai/mature-adult/v001/original.png",
+    "version_id": "1IhWJKKzFnNJd9tFHlX9qwEU3KtV8yBK",
+    "bytes": 3498885,
+    "sha256": "acd5162fd8b1b5fa962fe323e72ce4b9e56705eedda8450a22f50bca64bc72b3",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-ai/mature-adult/v001/original.png",
+    "version_id": "1IhWJKKzFnNJd9tFHlX9qwEU3KtV8yBK",
+    "bytes": 3498885,
+    "sha256": "acd5162fd8b1b5fa962fe323e72ce4b9e56705eedda8450a22f50bca64bc72b3",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "c645a0a0-bc74-4dac-a7e7-36f97c113500",
+    "source_commit": "75e5d710c7fd276dc028b63204aedb741442e06b",
+    "source_sha256": "554176993856c3ee2ec946205c0a3cbee82b06da2a656a923681c3643ed20dcc",
+    "issuer_commit": "7cf291fe4c4f6de6700aacfed0cd8db6d7473d7c",
+    "issuer_run": 52192641009,
+    "ticket_sha256": "231af5f93a52da1e8e0d0accdfdf73aee8bd79d0674a9f2526eee64364812115",
+    "verification_run": 52192833544,
+    "verification_commit": "81ea10847cde410199e85d4f53708b5f33455779",
+    "verification_request_sha256": "f5118b2f67fbbb3a223af4076b875f137b7f90e17999399548aaebcababc542f"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T00:10:09.968442+00:00"
+}
