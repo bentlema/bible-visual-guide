@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "41f72ea8-e545-4bec-9bab-8259a432c224",
+    "nonce": "500599920aca37dfb1d45c27e3a34984904f83c76c09e02519835f392748368c",
+    "sha256": "7d0bb19b20801d94763db0f23600f89039e95c18226bdd89f3afe7a0b80fe816",
+    "size": 3145361,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-rahab-king-of-ai",
+      "asset_id": "father-of-rahab-key",
+      "creative_version": 1
+    },
+    "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+    "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4"
+  },
+  "version_id": "vgw.0gtC7PH2gxyu1EcOWMGzb48m6GSK",
+  "issuer_commit": "377beb0c15fad5b30642a2fae36235fb71d365a2",
+  "issuer_run": 52207465047,
+  "ticket_sha256": "e728172bc6265c0662a5a17c90aa595f5aae54e60bcaeeee598f4739f4247214",
+  "s3_request_id": "D0F55ERTNCNX1MZ3"
+}
