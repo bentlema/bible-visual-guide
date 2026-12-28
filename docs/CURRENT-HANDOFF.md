@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · First Joshua sheet built and checkpoint restored
+
+The Rahab through king of Ai sheet is ready for its first derived upload. The single [batch read](https://github.com/bentlema/bible-visual-guide-publisher/commit/d08ed23fbb00cc896c114afb4ce93666253870e0) is spent. [Reader run 52199257476](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52199257476) passed staging, both scoped signing sessions and the cross-group denials. The private consumer verified the exact version, AES256, byte count, MIME, PNG signature and SHA-256 for all eight originals. The eight original receipts also passed the consolidated audit of 16 runs and 24 jobs. The [transport probe](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52198992749) and regional endpoint passed.
+
+The builder independently reconstructed all eight labeled keys, the comparison and preview. A fresh private download of `20261227-joshua-rahab-king-of-ai-review-checkpoint.zip` restored all ten against the [plan](https://github.com/bentlema/bible-visual-guide/commit/103e7acc917aea22aab56b211288e451e9764070). Archive size 35,457,805 bytes, SHA-256 `c4ab734befb2c7432895842c1eeaf4e4fdd4b26fd0e204c273e6685d481fd2fd`. The standalone family review was saved from the same eight verified originals. [Full plan validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52199708772) passed. Execution began at 00:54:43 UTC. The read, build, checkpoint, plan publication and full validation took 573 seconds from the busy transition through confirmed idle. Allow that time plus preflight and closeout for a comparable read.
+
+**Publication remains next.** Reconcile both heads and restore the existing checkpoint. Start with `rahab-of-jericho-key` (0/10 independently published). Never repeat this read or build. The next original pair is Adonizedek and Hoham in the second Joshua roster. The second and third rosters each have zero charges. This run made zero native calls, zero upload requests, zero PUTs and zero new S3 saves. Both Numbers 34 approval sets match their exact receipts. The combined owner review list is empty.
+
 ## December 28, 2026 UTC · First Joshua roster complete through the king of Ai
 
 All eight originals in `20261227-joshua-rahab-king-of-ai` have verified receipts on guide main. The combined owner inbox is empty. Both Numbers 34 sets of eight v001 approvals still match their exact fingerprints and receipts. The other two released Joshua rosters each have zero charges.
