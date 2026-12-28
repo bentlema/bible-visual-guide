@@ -1,5 +1,19 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · Four keys published for King of Debir through King of Adullam
+
+000003 started at 21:54:44 UTC. The prior lock had a paired release. Both main heads were green and the matching release was unchanged. The cold audit matched 45 assets, 90 issuer and verifier runs and 135 jobs. The three private checkpoint archives each restored all ten planned outputs. The regional HEAD and private transport probe passed. All 24 Joshua originals were already verified. This occurrence made zero generation calls and spent no new batch read.
+
+| Published key | Issuer | Independent readback | Guide request | Begin through verified idle |
+| --- | --- | --- | --- | --- |
+| Jabin king of Hazor | [52395104968](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52395104968) | [52395437940](https://github.com/bentlema/bible-visual-guide/actions/runs/52395437940) | [e7df8d90](https://github.com/bentlema/bible-visual-guide/commit/e7df8d90eefcb8a4a9bfddef271df7fa1665f306) | 248 seconds |
+| Jobab king of Madon | [52395797650](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52395797650) | [52396170748](https://github.com/bentlema/bible-visual-guide/actions/runs/52396170748) | [deafc3c7](https://github.com/bentlema/bible-visual-guide/commit/deafc3c7d894d06ea6cf58a0524e8d926ef3f8b7) | 243 seconds |
+| King of Shimron | [52396476783](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52396476783) | [52396810537](https://github.com/bentlema/bible-visual-guide/actions/runs/52396810537) | [e2706a0e](https://github.com/bentlema/bible-visual-guide/commit/e2706a0e7140ef3314976118bf2fb3f43f9df0c9) | 231 seconds |
+
+Each key used one conditional PUT. The dedicated sheet validation, independent guard and exact-version readback passed on each guide SHA, with historical rehearsal skipped. The closing release audit matched 48 assets across 96 issuer and verifier runs and 144 jobs. Publisher main is eebe4b3bacbe9960c515f0ae525e0344f6b180ce. Resume publication from the verified third checkpoint at `king-of-achshaph-key`, the fifth of ten slots. Keep the 330-second minimum slot allowance plus closeout. Preserve the active release and Joshua 16 intake boundary.
+
+The outstanding owner sheet is Adonizedek, Hoham, Piram, Japhia, Debir king of Eglon, the king of Makkedah, the king of Libnah and Horam. Its private comparison was restored against the plan. Mark's Rahab through king of Ai approval at c93e1077 matched the finalized receipt and passed the exact decision validation and guard.
+
 ## December 28, 2026 UTC · Joshua third sheet checkpointed and King of Debir key verified
 
 000003 started at 20:54:44 UTC on green guide 462b86ff and publisher 0cdc45bd. The previous occurrence had released its lock. Cold reconciliation matched all 44 existing assets to 88 first-attempt issuer and verifier runs and 132 jobs. Both earlier private Joshua archives restored all ten outputs. The entry health report counted two original receipts in the previous completed window and zero consecutive quiet windows.
