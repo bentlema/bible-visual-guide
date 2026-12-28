@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "af30cbeb-b289-497f-b609-f8ef1553a153",
+    "nonce": "394e2942c8a2bfedca894205c8e5dab240a67315b3345ad94830087a180cf395",
+    "sha256": "cc740d880bc4e750aa770084e5db796d51fa4292099374cdce07ca5a2b9e40b0",
+    "size": 3507133,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-adonizedek-horam",
+      "person_id": "king-of-libnah",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "e7927509ddbe396e3eb9270e538f628b75cfb06d",
+    "source_sha256": "2c9a64544c7db37eef7b0df6675a57fb339c120b9be10ae501724593012e3672"
+  },
+  "version_id": "LlW_diw3UevuS71n8xkyMWTfK9IWrRhZ",
+  "issuer_commit": "2d955dfc5f780f78769e224f37f40eac43e1c4c6",
+  "issuer_run": 52253313755,
+  "ticket_sha256": "1530d849ca329777d03c6f20a8cbaf931e173cbf21d9239171da01598c0251de",
+  "s3_request_id": "9ZXAWC48SBBJ7X74"
+}
