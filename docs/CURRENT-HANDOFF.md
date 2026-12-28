@@ -1,5 +1,19 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · First Joshua roster complete through the king of Ai
+
+All eight originals in `20261227-joshua-rahab-king-of-ai` have verified receipts on guide main. The combined owner inbox is empty. Both Numbers 34 sets of eight v001 approvals still match their exact fingerprints and receipts. The other two released Joshua rosters each have zero charges.
+
+| Newly saved original | Receipt | Private issuer | Independent S3 readback |
+| --- | --- | --- | --- |
+| Zabdi, father of Carmi | [13754ee](https://github.com/bentlema/bible-visual-guide/commit/13754eea2fe38820151c33cc214a34528f255ee3) | [52192146642](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52192146642) | [52192411855](https://github.com/bentlema/bible-visual-guide/actions/runs/52192411855) |
+| King of Ai | [902d860](https://github.com/bentlema/bible-visual-guide/commit/902d86051d9c67dac320377cce65092b0112da5b) | [52192641009](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52192641009) | [52192833544](https://github.com/bentlema/bible-visual-guide/actions/runs/52192833544) |
+
+Actual start was December 27 at 23:54:43 UTC. The [shared charge](https://github.com/bentlema/bible-visual-guide/commit/75e5d710c7fd276dc028b63204aedb741442e06b) covered two native calls. Both exact PNGs decoded successfully. Each used one ticket and one conditional PUT. Zabdi's issuer was confirmed against the existing candidate, staged and main guards, signer, request bytes and branch after the local check did not recognize the publisher main guard's step name. No mutation or ticket was repeated. A temporary main-ref lookup failure at closeout was reconciled by checking both exact heads. The eight-original audit passed 16 runs and 24 jobs. The complete pair took 667 seconds from the busy transition to confirmed idle. Retain the larger 727-second planning allowance.
+
+**Publication has the next turn.** At guide 902d860 and publisher 7cf291f the release audit returned `check_read_preflight`. No batch read was issued and no sheet checkpoint was found for this roster. Reconcile the eight receipts, both histories and the private checkpoint inventory again, renew the harmless transport probe and check the regional endpoint before the first batch read. Reserve time for retrieval, independent reconstruction, checkpoint save and restore, plan validation and closeout. The next originals in the independent second roster are Adonizedek and Hoham. Keep the existing alternation and all three frozen rosters.
+
+
 ## December 27, 2026 · Achan and Carmi verified
 
 The first Joshua roster has six of eight verified originals. The next pair is Zabdi father of Carmi and the king of Ai. The Adonizedek–Horam and king of Debir–king of Adullam rosters each have zero charges. Originals are next. Give publication the first turn when both queues have work. The combined owner review list is empty.
