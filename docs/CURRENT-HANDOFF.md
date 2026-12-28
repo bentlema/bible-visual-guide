@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · All 24 Joshua originals verified
+
+000003 started at 19:54:44 UTC on green guide 8e975a36 and publisher 39eca0b1. The prior run had a paired release. The entry audit matched 42 assets across 84 successful issuer and verifier runs and 126 jobs. Both existing private Joshua archives restored all ten derived outputs. The historical health alert for four requests before the revised scheduler start is documented below. The previous completed window recorded two verifier requests and one final sheet receipt.
+
+The shared [pair charge](https://github.com/bentlema/bible-visual-guide/commit/ba45992168fe8e92e6478fbdef65a16d3d9e102b) passed the main guard and S3 validation. Two native calls in roster order returned two exact PNG originals. Each call through private preservation took 57 seconds with the calls running concurrently. Each received one private ticket, one conditional PUT, an exact-version independent verification and a green receipt on main.
+
+| Original | Exact PNG bytes | Issuer run | Verifier run | Main receipt |
+| --- | ---: | ---: | ---: | --- |
+| King of Hormah | 3,446,957 | 52375221084 | 52375540310 | [ee0b243b](https://github.com/bentlema/bible-visual-guide/commit/ee0b243bedfda8f0d9b4b8e669ccb215271f4e95) |
+| King of Adullam | 3,564,483 | 52375936870 | 52376246323 | [3a8116d2](https://github.com/bentlema/bible-visual-guide/commit/3a8116d2c296e9dfacefc906416e4dd4acfb37e8) |
+
+All three Joshua rosters are at eight verified originals. The full pair transaction through verified idle took 705 seconds. Budget at least 766 seconds or the longer measured allowance for a comparable pair, plus closeout. Use at least 330 seconds for a single derived slot. No batch read occurred in this run. Publication has the next turn for king of Debir through king of Adullam. Renew the harmless transport probe, verify the regional endpoint, reconcile the unused read and reserve the full read, build and durable checkpoint window before issuing it. Keep the active release and Joshua 16 intake boundary.
+
+One finalized comparison awaits Mark's review for Adonizedek, Hoham, Piram, Japhia, Debir king of Eglon, the king of Makkedah, the king of Libnah and Horam. The scope-named private checkpoint and labeled comparison were verified. Rahab through king of Ai is already approved at c93e1077. No new owner decision was recorded.
+
 ## December 28, 2026 UTC · Rahab approval recorded and Adonizedek through Horam ready for review
 
 000003 started at 18:54:44 UTC. Both main heads were green at entry (guide aff9a351, publisher 0525dd08), with a paired released lock. The release audit verified 40 assets, 80 issuer and verifier runs and 120 jobs. Both private checkpoints restored all ten files. The regional HEAD and the private transport receipt passed. The health report showed three preceding quiet windows. The four historical key requests fall before the scheduler's revised start, as reconciled in the prior handoff.
