@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-geder",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-geder-v1",
+  "charge_sha256": "b0942a1dafb1ca121ba220c7732762a7f682180e316052e714f7a14b9f95f08e",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/9fa457b6f6ff90874ec33d444276df3a2d02baf0",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-geder/mature-adult/v001/original.png",
+    "version_id": "Dwzup5hjusn9VL7E2uUoiQ7mw8YGEgKV",
+    "bytes": 3374008,
+    "sha256": "b6925f0ce091b23633b78a78c063ca2a8285b04f3090371c6d20cb66309d8e3e",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-geder/mature-adult/v001/original.png",
+    "version_id": "Dwzup5hjusn9VL7E2uUoiQ7mw8YGEgKV",
+    "bytes": 3374008,
+    "sha256": "b6925f0ce091b23633b78a78c063ca2a8285b04f3090371c6d20cb66309d8e3e",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "6626e9e4-041b-4e3f-a0a5-3d362b20295d",
+    "source_commit": "9fa457b6f6ff90874ec33d444276df3a2d02baf0",
+    "source_sha256": "b0942a1dafb1ca121ba220c7732762a7f682180e316052e714f7a14b9f95f08e",
+    "issuer_commit": "b2cda7bf2cb0d6a2ed9669d934fb556a6b106449",
+    "issuer_run": 52312371763,
+    "ticket_sha256": "5b954a5cf59063613fd263f56a7f7e40b563a9ecfd1e57642f58a404bd25a076",
+    "verification_run": 52312693760,
+    "verification_commit": "7cc6f7b7e1399e84e4915e3165c4759a0a34df29",
+    "verification_request_sha256": "f1a7c1737bc02ddcbedc354a9029447dab4f45ee0d8fddaab8361d761f1c3c96"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T14:14:17.731916+00:00"
+}
