@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "f2babc70-653d-4a9f-ba9b-d105eb858602",
+    "nonce": "9bf00ac2746f6b7e4b862d7f029f77aa7575e64f2f9d4aacd5c98fef5cfcd709",
+    "sha256": "8402c11173cd0d1304e96d5ff0e934ea19d52786e205973ce1faa8a6834950ed",
+    "size": 3056984,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-king-of-debir-king-of-adullam",
+      "asset_id": "king-of-geder-key",
+      "creative_version": 1
+    },
+    "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+    "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1"
+  },
+  "version_id": "3xtKttWKB4Dfog_em3wyLPYsKKZDE0EN",
+  "issuer_commit": "6374f52359649aee59d26054327e836443cc7ba7",
+  "issuer_run": 52405383949,
+  "ticket_sha256": "94780ca35224ce9a79d4d42be6f74d1da4008fa70becd44c9f040a3a479e4b08",
+  "s3_request_id": "E6VJEG2D3QZP00N3"
+}
