@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-debir",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-debir-v1",
+  "charge_sha256": "9057b75c79166e9c7aee157c04881a3f8abd7629ab163fb575f47a3674784e1c",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/fba8f389a588af8d74676b3a591b51a70f4a003c",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-debir/mature-adult/v001/original.png",
+    "version_id": "TdOVQtgFUWq5mNM6AITnt0KSJi03KuXn",
+    "bytes": 3730501,
+    "sha256": "02ff94ff9f0cafc2ec891c63f1ca207d7039f82441f0a42f3ed16dfb1cf821b8",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-debir/mature-adult/v001/original.png",
+    "version_id": "TdOVQtgFUWq5mNM6AITnt0KSJi03KuXn",
+    "bytes": 3730501,
+    "sha256": "02ff94ff9f0cafc2ec891c63f1ca207d7039f82441f0a42f3ed16dfb1cf821b8",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "2180b047-56b3-477f-b757-f951c79f4002",
+    "source_commit": "fba8f389a588af8d74676b3a591b51a70f4a003c",
+    "source_sha256": "9057b75c79166e9c7aee157c04881a3f8abd7629ab163fb575f47a3674784e1c",
+    "issuer_commit": "b4ec6c5f0be8071cbe9684c0df683f26c27d55ff",
+    "issuer_run": 52272077113,
+    "ticket_sha256": "8fbb510954e98b852b137491c24ee946ff41bb41613d326c1f0ce7247e3e1068",
+    "verification_run": 52272450946,
+    "verification_commit": "73e2c0b29d911b84f1f31fbbf49df1925e94c3a8",
+    "verification_request_sha256": "46cc63b5ea67911aa5082d846f4ef23e42bd6cdee62a9c369e587bca77fa4f5d"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T10:07:38.405053+00:00"
+}
