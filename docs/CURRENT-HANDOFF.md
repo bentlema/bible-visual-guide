@@ -1,5 +1,22 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · Rahab approval recorded and Adonizedek through Horam ready for review
+
+000003 started at 18:54:44 UTC. Both main heads were green at entry (guide aff9a351, publisher 0525dd08), with a paired released lock. The release audit verified 40 assets, 80 issuer and verifier runs and 120 jobs. Both private checkpoints restored all ten files. The regional HEAD and the private transport receipt passed. The health report showed three preceding quiet windows. The four historical key requests fall before the scheduler's revised start, as reconciled in the prior handoff.
+
+Mark's December 28 Walter decision at 18:15:15 UTC, “Approve Rahab through king of Ai”, was bound to the exact eight v001 originals and completed receipt b28b5189 at [c93e1077](https://github.com/bentlema/bible-visual-guide/commit/c93e107734e00ccca37dad3adde42597e3862876). The staged and independent main guards and the isolated approval replay passed. The Rahab sheet is closed.
+
+From the previously restored Adonizedek through Horam checkpoint, the comparison and preview each used one private ticket and one conditional PUT. The verifier independently read each exact version. Both main guards and derived validation steps passed with historical rehearsal skipped.
+
+| Asset | Private issuer | Independent verifier | Elapsed to verified idle |
+| --- | --- | --- | --- |
+| Comparison | 52364805916 | 52365308375 | 288 seconds |
+| Preview | 52365706258 | 52366094377 | 243 seconds |
+
+The [final packet receipt](https://github.com/bentlema/bible-visual-guide/commit/bdcaa2f6c7e91d92ef57f1ea290caabf28f5f889) passed receipt replay and guard. One private labeled sheet awaits Mark's review for Adonizedek, Hoham, Piram, Japhia, Debir king of Eglon, the king of Makkedah, the king of Libnah and Horam. Its scope-named comparison and preview remain in the verified private checkpoint. No decision is inferred.
+
+All 22 Joshua originals are preserved. This occurrence made zero portrait charges, zero native calls, zero new original saves and zero batch reads. Publisher main is 39eca0b1. Originals have the next turn for the king of Hormah and the king of Adullam. Require 766 seconds for the pair plus closeout. Resume on the same pinned release with the king of Debir through king of Adullam at six of eight. Keep the 330-second slot allowance and existing Joshua 16 intake boundary.
+
 ## December 28, 2026 UTC · Joshua handoff reconciled and lock released
 
 At 18:23:41 UTC the private ref returned to a verified release following an operator reconciliation authorized by Mark. The existing hourly 000003 was paused for the repair with no running occurrence. Resume only that task on green main. No new read, charge, render, ticket, upload, approval record or release rotation was made by this repair.
