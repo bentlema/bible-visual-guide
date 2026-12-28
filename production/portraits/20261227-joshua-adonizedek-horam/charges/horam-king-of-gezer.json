@@ -1,0 +1,19 @@
+{
+  "person_id": "horam-king-of-gezer",
+  "name": "Horam",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/horam-king-of-gezer/profile",
+  "reference": "Joshua 10:33",
+  "prompt": "Horam. Joshua 10:33. King of Gezer. Comes to the aid of Lachish from Gezer. Age and appearance are artistic choices. Tapering jaw, arched nose and high cheekbones. Short black waves with a high hairline. Dark brown eyes and a bronze brown complexion. Adult, stocky build. Undyed mantle over a brown tunic. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: Tapering jaw, arched nose and high cheekbones. Keep a distinct face.",
+  "scope": "20261227-joshua-adonizedek-horam",
+  "dispatch_id": "20261227-joshua-adonizedek-horam-horam-king-of-gezer-v1",
+  "charged_at": "2026-12-28T08:01:51.535242+00:00",
+  "prompt_sha256": "08280a998cd913f44a3c63a15f00fba0b85993a3c880976f51765fc41771ee6e",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/horam-king-of-gezer/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
