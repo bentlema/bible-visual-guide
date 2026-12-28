@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-hormah",
+  "name": "King of Hormah",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-hormah/profile",
+  "reference": "Joshua 12:14",
+  "prompt": "King of Hormah. Joshua 12:14. Listed among the kings defeated west of Jordan. Identified by the title King of Hormah; the entry supplies no personal name or family. Age and appearance are artistic choices. Deep-set eyes beneath a gently bowed brow. Short salt-and-pepper curls. Brown eyes and an olive-brown complexion. Broad older adult. Plain woven ochre mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Deep-set eyes beneath a gently bowed brow. Keep a distinct face.",
+  "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+  "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-hormah-v1",
+  "charged_at": "2026-12-28T20:02:29.843334+00:00",
+  "prompt_sha256": "d19b98657b4b5c4cae36d186855b72af9a641bdbe8bc9b510a6f51fbe0cfc531",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-hormah/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
