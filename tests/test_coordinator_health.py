@@ -35,3 +35,10 @@ class CoordinatorHealth(unittest.TestCase):
         self.runs[1]["completed_at"] = self.runs[2]["started_at"]
         with self.assertRaises(ValueError):
             self.report()
+
+    def test_gaps_are_flagged_without_crediting_unknown_work(self):
+        result = self.report([(health.utc("2026-12-27T12:45:44Z"), "verification_requests")])
+        self.assertEqual(result["windows"][0]["unattributed_events_before_start"], 1)
+        self.assertEqual(result["windows"][0]["verification_requests"], 0)
+        self.assertEqual(result["consecutive_windows_without_activity"], 0)
+        self.assertEqual(result["state"], "alert")

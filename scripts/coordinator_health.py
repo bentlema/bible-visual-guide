@@ -7,7 +7,7 @@ import subprocess
 import sys
 
 from review_backlog import read, ACTIVE, lanes, progress, backlog
-from run_lock import TASK, utc, require
+from run_lock import TASK, utc, require, decode, reconcile_clock
 
 # Requests indicate activity, not successful readback. Count only distinct single-file
 # additions on the main first-parent history, never a branch, handoff or a trial.
@@ -36,6 +36,9 @@ def summarize(task, pending, history=events):
     require(task["id"] == TASK)
     runs = task["run_details"]["run_history"]["runs"]
     require(len(runs) == len({r["id"] for r in runs}))
+    # Optional authenticated v3 snapshot, never a caller-supplied start override.
+    commit = task.get("clock_commit")
+    owner = decode(commit) if commit else None
     windows = []
     for r in runs:
         if r["recorded_status"] == "in_progress":
@@ -44,23 +47,38 @@ def summarize(task, pending, history=events):
             return dict(state="insufficient_history")
         a, b = utc(r["started_at"]), utc(r["completed_at"])
         require(a <= b)
-        windows.append((a, b, r["recorded_status"]))
+        observed = a
+        if (owner and owner["run"] == r["id"] and owner.get("slot")
+                and reconcile_clock(commit, owner, r, runs)):
+            require(utc(owner["heartbeat"]) <= b)
+            a = utc(owner["started"])
+        windows.append((a, b, r["recorded_status"], observed, r["id"]))
     windows = sorted(windows, reverse=True)[:6]
     if not windows:
         return dict(state="insufficient_history")
     require(all(x[0] > y[1] for x,y in zip(windows, windows[1:])), "Overlapping occurrences")
     log = list(history(windows[-1][0]))
     rows, streak = [], 0
-    for start, end, status in windows:
+    for i, (start, end, status, observed, run_id) in enumerate(windows):
         counts = {k: 0 for k in PATTERNS}
         for when, name in log:
             if start.replace(microsecond=0) <= when <= end:
                 counts[name] += 1
-        if not any(counts.values()) and len(rows) == streak:
+        row = dict(run_id=run_id, start=start.isoformat(), scheduler=status,
+                   elapsed_seconds=round((end - start).total_seconds()), **counts)
+        if start != observed:
+            row["scheduler_start"] = observed.isoformat()
+        if i + 1 < len(windows):
+            gap = sum(windows[i + 1][1] < when < start.replace(microsecond=0)
+                      for when, _ in log)
+            if gap:
+                row["unattributed_events_before_start"] = gap
+        if not any(counts.values()) and len(rows) == streak and "unattributed_events_before_start" not in row:
             streak += 1
-        rows.append(dict(start=start.isoformat(), scheduler=status,
-                         elapsed_seconds=round((end - start).total_seconds()), **counts))
+        rows.append(row)
     level = "idle" if not pending else ("alert" if streak >= 2 else "watch" if streak else "activity")
+    if pending and any("unattributed_events_before_start" in row for row in rows):
+        level = "alert"
     return dict(state=level, consecutive_windows_without_activity=streak, windows=rows)
 
 

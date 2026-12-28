@@ -18,6 +18,12 @@ These are the consequences of the current design as of December 22, 2026. The li
 
 [Reviewed family links and regional evidence](../PORTRAIT-CONTINUITY.md) travel inside the hashed inputs for new releases. Existing artwork and active releases remain immutable. A private family view reuses verified bytes without another S3 read.
 
+## Scheduler observations and ownership · December 28, 2026
+
+The Joshua handoff reached green main before the scheduler's later start for the same run. Treat the first acquisition clock and distinct scheduled slot as immutable. New [v3 records](../COORDINATOR-RECOVERY.md) bind the slot to the task, occurrence, token and original budget. A later observation requires authentication back to the acquisition and can only permit proven closeout or ordinary terminal idle recovery. A restarted execution cannot adopt a recorded token. No busy takeover path was added.
+
+Check the writer before each effect. [Close the final transaction](../../scripts/close_coordinator.js) with two individually fenced, verified advances before reporting. A failure between them leaves a recoverable idle boundary. A failure before idle still requires explicit reconciliation. Preserve the prior protocol for historical evidence.
+
 ## Maintaining the guide
 
 For changes to paths, identities, release contracts, storage or scheduling, update the affected chapter, diagrams, command examples and linked runbook in the same change. Coordinate [publisher documentation](https://github.com/bentlema/bible-visual-guide-publisher/blob/main/docs/ARCHITECTURE.md) and [infrastructure records](https://github.com/bentlema/terraform/blob/main/docs/ARCHITECTURE.md) with their own implementation changes. Preserve prior decisions with dates and replacement links.
