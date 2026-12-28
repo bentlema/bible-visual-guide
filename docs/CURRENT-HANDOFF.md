@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · Joshua review keys
+
+The restored Rahab through king of Ai checkpoint matched the published plan for all ten files. 3 of ten derived assets now have independent exact-version readback. The other assets remain in the existing private checkpoint. Both Numbers 34 eight-person approval sets remain bound to their respective final receipts. The combined owner inbox is empty.
+
+| Labeled key | Private issuer | Independent readback | Sheet validation | Full slot time |
+| --- | --- | --- | --- | --- |
+| rahab-of-jericho-key | [52206433620](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52206433620) | [52206703351](https://github.com/bentlema/bible-visual-guide/actions/runs/52206703351) | [52206703356](https://github.com/bentlema/bible-visual-guide/actions/runs/52206703356) | 239 seconds |
+| king-of-jericho-key | [52206949331](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52206949331) | [52207205441](https://github.com/bentlema/bible-visual-guide/actions/runs/52207205441) | [52207205532](https://github.com/bentlema/bible-visual-guide/actions/runs/52207205532) | 249 seconds |
+| father-of-rahab-key | [52207465047](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52207465047) | [52207728045](https://github.com/bentlema/bible-visual-guide/actions/runs/52207728045) | [52207727978](https://github.com/bentlema/bible-visual-guide/actions/runs/52207727978) | 231 seconds |
+
+Execution started at 01:54:43 UTC. Each slot used one guarded ticket, one conditional PUT, the sheet-specific validation step and one verified version. The historical rehearsal was skipped on each derived request. Zero original charges, native calls, original saves or fresh batch reads. The final asset boundary was guide `cc113adb6f44858855fdbdaf6ec7d0d7c7a675c1` and publisher `377beb0c15fad5b30642a2fae36235fb71d365a2`. Use the full slot times above for planning and keep a separate closeout reserve for full handoff validation.
+
+**Originals have the next turn when they fit.** Adonizedek and Hoham are the next untouched pair in the second Joshua roster. For publication, restore the same scope-named checkpoint, reconcile the existing 3-asset prefix on both mains and continue at `mother-of-rahab-key`. Preserve the spent read and both uncharged rosters.
+
+
 ## December 28, 2026 UTC · First Joshua sheet built and checkpoint restored
 
 The Rahab through king of Ai sheet is ready for its first derived upload. The single [batch read](https://github.com/bentlema/bible-visual-guide-publisher/commit/d08ed23fbb00cc896c114afb4ce93666253870e0) is spent. [Reader run 52199257476](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52199257476) passed staging, both scoped signing sessions and the cross-group denials. The private consumer verified the exact version, AES256, byte count, MIME, PNG signature and SHA-256 for all eight originals. The eight original receipts also passed the consolidated audit of 16 runs and 24 jobs. The [transport probe](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52198992749) and regional endpoint passed.
