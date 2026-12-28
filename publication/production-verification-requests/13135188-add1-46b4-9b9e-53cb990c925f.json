@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "13135188-add1-46b4-9b9e-53cb990c925f",
+    "nonce": "2c8cb135281ae1f333d3cd40d3746d6c67a8cdec589109e906ec9788a0d6f4d2",
+    "sha256": "145b37ea5fa8608fe6792e95dc07b15fab8f5512d186e0a937f8512642c393f7",
+    "size": 3156813,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-adonizedek-horam",
+      "asset_id": "king-of-libnah-key",
+      "creative_version": 1
+    },
+    "source_commit": "e13bffde0e2a2d4da941141fbab6d102bc254612",
+    "source_sha256": "4c58b56003d4690c304b0d9c4af30d0ebc06dba69c09c871822ce7e6b154a2ea"
+  },
+  "version_id": "5E2ZLyoBJQsXk8IjWh3Tu.VEO63gXoDU",
+  "issuer_commit": "8b30044fab9347adf3514e65ee15eb82719a63af",
+  "issuer_run": 52322654181,
+  "ticket_sha256": "ab66eeca0a9b3ca2d121c1db8deee41dcc72a097a36b8cec05fbeef91423e8cf",
+  "s3_request_id": "YZCNQE33K13VAZ1W"
+}
