@@ -126,6 +126,16 @@ async function releaseTest() {
       return {structuredContent:{content:JSON.stringify(body)}};
     },snapshot,scopes);
   }
+  const grouped = JSON.parse(JSON.stringify(mock));
+  for (const row of grouped.scopes) {
+    row.groups = [4,4,2];
+    for (let n=8; n<18; n++) row.verified[n] = {...row.verified[n-n%4]};
+  }
+  assert.deepEqual(await attempt(null,grouped), {assets:54,runs:66,jobs:99,reads:72,advisory_only:true});
+  grouped.scopes[0].verified[9].issuer_run++;
+  await assert.rejects(attempt(null,grouped), /Mixed/);
+  grouped.scopes[0].groups = [4,2,4];
+  await assert.rejects(attempt(null,grouped), /Incomplete/);
   assert.deepEqual(await attempt(),{assets:54,runs:108,jobs:162,reads:114,advisory_only:true});
   assert.equal(peak,4);
   assert.equal(active,0);

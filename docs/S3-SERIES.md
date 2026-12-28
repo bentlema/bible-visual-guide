@@ -26,8 +26,8 @@ ordered sheets. Check exact original and derived receipts, active branches, char
 and issued requests before every transition. Do not start through an unresolved
 charge. Preserve the existing original-byte, staging, time and transport checks.
 
-Use one clean full-history blob-filtered guide checkout and refresh it incrementally.
-The commands below use python3 -B. SCOPE is the active packet ID.
+Use the [release preflight](RELEASE-PREFLIGHT.md) across all active rosters. Use one clean full-history blob-filtered guide checkout and refresh it incrementally.
+Use [four-portrait admission and preservation](PORTRAIT-FOUR.md) only when all three new tools are pinned. Use its status, admission, charge, per-person save, validation and build commands for either width, then the grouped sheet route. For unmarked releases continue the existing pair route. The commands below use python3 -B. SCOPE is the active packet ID.
 
 - scripts/series_producer.py SCOPE status
 - scripts/series_producer.py SCOPE admit FIRST SECOND
@@ -54,11 +54,13 @@ EVIDENCE. Verify both on main before proceeding. Check elapsed budget after each
 
 ## Sheet
 
+For releases with both group markers follow [group publication](REVIEW-GROUPS.md) for all derived requests and the final receipt. For earlier unmarked releases continue below.
+
 Use the subject `Verify <packet> review asset <asset-id>` for each derived verification request on main. The subject selects a filtered checkout with full ancestry. The validator requires a single new regular request, a matching event and pinned plan, the active approved packet and no final receipt. A mismatched hint fails CI. The media guard, private issuance, one conditional PUT, independent version readback and final receipt checks remain mandatory. Wait for green main checks before advancing. If validation fails, reconcile without replay.
 
 At material closeout use `S3 handoff - <summary>` for one new section prepended after the title in docs/CURRENT-HANDOFF.md. Preserve all prior bytes, include a body, and end the section with a blank line. The push must have a single parent and no other changes. Depth-two validation checks the whole diff, proposal, permanent marker and review backlog. Wrong hints fail closed. Require both green validation and the independent guard on that exact SHA.
 
-Plans, final receipts, other docs, code, PRs and manual validation retain the historical restoration suite. Run the full Validate Visual Bible workflow manually for a historical audit. Preserve Git ancestry and all earlier evidence links.
+For eligible new plans, final receipts and explicit eight-person approvals on an active roster, follow [targeted review checks](REVIEW-METADATA-CI.md). Other decisions, other docs, code, PRs and manual validation retain the historical restoration suite. Run the full Validate Visual Bible workflow manually for a historical audit. Preserve Git ancestry and all earlier evidence links.
 
 After eight verified originals use docs/S3-BATCH-READER.md. Validate the private
 artifact with scripts/consume_series_read.py REQUEST ZIP RUN_ID ZIP_SHA256

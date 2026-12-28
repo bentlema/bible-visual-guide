@@ -6,6 +6,8 @@ import subprocess
 import sys
 
 import review_backlog
+import review_group
+import portrait_four
 import series_producer as producer
 import series_sheet
 import sheet_checkpoint
@@ -71,7 +73,7 @@ def guide_requests(packet):
     return guide_requests_many([packet])[packet.SCOPE]
 
 
-def reconcile(packet, progress, data, requests, plan, closed):
+def reconcile(packet, progress, data, requests, plan, closed, *, grouped=False):
     charged, saved, sources, _ = progress
     issued, verified = data["issued"], data["verified"]
     count = len(issued)
@@ -81,9 +83,12 @@ def reconcile(packet, progress, data, requests, plan, closed):
           and (saved == 8 or (count <= charged and not data["read_ids"] and plan is None))
           and (not closed or (count == 18 and plan is not None)),
           "Reconcile charges, receipts and sheet boundaries")
-    check(all(len({row[k] for row in verified}) == count for k in
-              ("request_id", "version_id", "verification_run", "issuer_run",
-               "verification_commit", "issuer_commit", "sha256")),
+    runs = verified
+    if grouped and count > 8:
+        groups = review_group.check_runs(verified[8:])
+        runs = verified[:8] + [verified[8 + group.start] for group in groups]
+    check(all(len({row[k] for row in verified}) == count for k in ("request_id", "version_id", "sha256"))
+          and all(len({row[k] for row in runs}) == len(runs) for k in review_group.RUN_FIELDS),
           "Repeated request, object, digest, commit or workflow evidence")
     check(all(packet.ordinal(req) == i for i, req in enumerate(issued)),
           "Reconcile request order and scope")
@@ -110,7 +115,8 @@ def reconcile(packet, progress, data, requests, plan, closed):
         return "check_read_preflight", None
     check(len(data["read_ids"]) == 1, "Missing read history. Recover the existing checkpoint")
     series_sheet.check_plan(packet, parse(plan))
-    next_id = sheet_checkpoint.next_slot(plan, issued[8:], verified[8:], producer.verified_request)
+    next_id = (review_group.replay(plan, issued[8:], verified[8:]) if grouped else
+               sheet_checkpoint.next_slot(plan, issued[8:], verified[8:], producer.verified_request))
     if closed:
         folder = Path(packet.KEYS)
         review_backlog.review(folder)
@@ -133,12 +139,16 @@ def current_head():
 
 
 def packet_report(packet, head, publisher, data, requests):
-    progress = producer.state(packet)
+    progress = portrait_four.state(packet)
     folder = Path(packet.KEYS)
     path = folder / "asset-plan.json"
     action, subject = reconcile(packet, progress, data, requests,
                                 path.read_bytes() if path.is_file() else None,
-                                (folder / "receipt.json").is_file())
+                                (folder / "receipt.json").is_file(), grouped=review_group.enabled(packet))
+    if action == "check_pair_admission" and portrait_four.enabled(packet):
+        offset = progress[1]
+        action = "check_wave_admission"
+        subject = list(packet.PEOPLE[offset:offset+(4 if offset in (0, 4) else 2)])
     check(current_head() == head, "Guide head changed. Reconcile again")
     return dict(scope=packet.SCOPE, guide_head=head, publisher_head=publisher,
                 charged=progress[0], saved=progress[1], verified_assets=max(0, len(data["verified"]) - 8),

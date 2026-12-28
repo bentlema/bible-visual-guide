@@ -263,7 +263,15 @@ def main():
         reviewer, *scopes = opts.args
         for scope in scopes:
             check(scope)
-        sys.stdout.buffer.write(series_release.freeze(scopes, reviewer))
+        # Extend only the next reviewed freeze. The current release and its
+        # frozen v1 source files must stay byte-identical during production.
+        extra = ["review_group", "verify_review_group", "portrait_four"]
+        previous = series_release.TOOLS
+        try:
+            series_release.TOOLS = previous + extra
+            sys.stdout.buffer.write(series_release.freeze(scopes, reviewer))
+        finally:
+            series_release.TOOLS = previous
 
 
 if __name__ == "__main__":
