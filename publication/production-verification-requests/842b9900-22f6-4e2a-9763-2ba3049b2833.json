@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "842b9900-22f6-4e2a-9763-2ba3049b2833",
+    "nonce": "51e934966e9ad5c69ac98548d288abcaca65f0480f0cebd663128bd70e09091c",
+    "sha256": "6ddef664fb189cce8fe08aaf63fa59f3e26b912ede2b976be1e1480b9a595f83",
+    "size": 3091026,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-adonizedek-horam",
+      "asset_id": "japhia-king-of-lachish-key",
+      "creative_version": 1
+    },
+    "source_commit": "e13bffde0e2a2d4da941141fbab6d102bc254612",
+    "source_sha256": "4c58b56003d4690c304b0d9c4af30d0ebc06dba69c09c871822ce7e6b154a2ea"
+  },
+  "version_id": "uPXUvfDCIZPLmzxXEELMylK8lmbTFfdM",
+  "issuer_commit": "e8898efaedbeb516fdf1d9f2af23f4a93f953cbc",
+  "issuer_run": 52301970049,
+  "ticket_sha256": "ba46b3f146f3419ba0f040e06fb61d66989eda6221f6017397b65fdf1e49cc12",
+  "s3_request_id": "9R46DSZ12HDGPV8F"
+}
