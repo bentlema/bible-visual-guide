@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "5bddbb11-3548-4cfa-a88d-475b8b08124e",
+    "nonce": "85339019ffc5dabddb21302fabbf7f7236493c0bd4e1d03a8836b0d57fc50e8c",
+    "sha256": "7fddbd54cf835d2a24a6e3a32fbf480284ff08c5734c927197daa2f8d52dcf04",
+    "size": 3375251,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-king-of-debir-king-of-adullam",
+      "asset_id": "jabin-king-of-hazor-in-joshua-key",
+      "creative_version": 1
+    },
+    "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+    "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1"
+  },
+  "version_id": "ugpen29Qt_09V7LjrL5nfd6J6rmdW81d",
+  "issuer_commit": "ee3202ccfb0f3a34f0b791bb3603e297997a924d",
+  "issuer_run": 52395104968,
+  "ticket_sha256": "449953640e286650c285f266c071f0bcaa5f4c444fafaa4e8e55e93fffc17442",
+  "s3_request_id": "DGW5M5GYV8C396M9"
+}
