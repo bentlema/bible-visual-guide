@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-geder",
+  "name": "King of Geder",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-geder/profile",
+  "reference": "Joshua 12:13",
+  "prompt": "King of Geder. Joshua 12:13. Listed among the kings defeated west of Jordan. Identified by the title King of Geder; the entry supplies no personal name or family. Age and appearance are artistic choices. Long oval face with a pointed chin. Loose dark waves, short beard. Brown eyes and a warm brown complexion. Lean mature adult. Plain woven umber mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Long oval face with a pointed chin. Keep a distinct face.",
+  "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+  "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-geder-v1",
+  "charged_at": "2026-12-28T14:03:47.527189+00:00",
+  "prompt_sha256": "153b7ab2ddb25527d0ad378457088fb823cbb90b1d8b3a603c36b74124376e88",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-geder/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
