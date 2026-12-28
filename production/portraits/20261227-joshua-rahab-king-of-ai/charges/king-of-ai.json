@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-ai",
+  "name": "King of Ai",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-ai/profile",
+  "reference": "Joshua 8:1",
+  "prompt": "King of Ai. Joshua 8:1. Ruler of Ai captured and brought to Joshua. Age and appearance are artistic choices. Heart-shaped face with a broad brow and pointed chin. Swept-back black waves with a close beard. Amber brown eyes and a medium olive complexion. Mature man with a lean neck. Fine dark blue wrap over a pale tunic. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Suggest local authority through posture and finely woven cloth. Keep the background quiet and avoid invented insignia. Individual distinction: Heart-shaped face with a broad brow and pointed chin. Keep a distinct face.",
+  "scope": "20261227-joshua-rahab-king-of-ai",
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-king-of-ai-v1",
+  "charged_at": "2026-12-28T00:00:50.525519+00:00",
+  "prompt_sha256": "2c29c66a8690b13aaa65e76dadbb6e8ea8a25087c12d0a0c990f18a1d516ffa3",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-ai/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}

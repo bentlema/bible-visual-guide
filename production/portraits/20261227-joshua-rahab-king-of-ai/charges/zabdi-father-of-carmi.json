@@ -1,0 +1,19 @@
+{
+  "person_id": "zabdi-father-of-carmi",
+  "name": "Zabdi",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/zabdi-father-of-carmi/profile",
+  "reference": "Joshua 7:1",
+  "prompt": "Zabdi. Joshua 7:1. Father of Carmi in the line of Zerah. Age and appearance are artistic choices. Narrow temples, a long nose and deep cheek hollows. Thin white hair with a forked beard. Brown eyes and a deep tan complexion. Elderly man with a slight build. Earth-red mantle and plain woven headcloth. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects. Subtle family cue: a slight dip in the nose bridge. Individual distinction: Narrow temples, a long nose and deep cheek hollows. Keep a distinct face.",
+  "scope": "20261227-joshua-rahab-king-of-ai",
+  "dispatch_id": "20261227-joshua-rahab-king-of-ai-zabdi-father-of-carmi-v1",
+  "charged_at": "2026-12-28T00:00:50.525519+00:00",
+  "prompt_sha256": "81bd85ace546308b170693ccbe71ce6330f65eea59b39b8d3acf98924df0a29b",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/zabdi-father-of-carmi/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
