@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-hormah",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-hormah-v1",
+  "charge_sha256": "922c27fb531457adb798c251bfc499c7472d2900a6d86b4e53c28735e54f007b",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/ba45992168fe8e92e6478fbdef65a16d3d9e102b",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-hormah/mature-adult/v001/original.png",
+    "version_id": "_8tH5_Q4w2Xr.GJbykjV7d3UbHfxbvtJ",
+    "bytes": 3446957,
+    "sha256": "a0adc715ad08671cd9f97a96c4467990c6b251d0b54bfec97f06ab622321edab",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-hormah/mature-adult/v001/original.png",
+    "version_id": "_8tH5_Q4w2Xr.GJbykjV7d3UbHfxbvtJ",
+    "bytes": 3446957,
+    "sha256": "a0adc715ad08671cd9f97a96c4467990c6b251d0b54bfec97f06ab622321edab",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "2cffb5b8-5b52-45e8-87bd-913494acf455",
+    "source_commit": "ba45992168fe8e92e6478fbdef65a16d3d9e102b",
+    "source_sha256": "922c27fb531457adb798c251bfc499c7472d2900a6d86b4e53c28735e54f007b",
+    "issuer_commit": "fd854c974a467d232371b325e4f9d1e82f18cec3",
+    "issuer_run": 52375221084,
+    "ticket_sha256": "c85dc494fcf866c4617b62315965b7ab2b8e74f10e0a4be3a89313841b416d9a",
+    "verification_run": 52375540310,
+    "verification_commit": "d6e249994b86332f38824820f7e9dca7e3cb7255",
+    "verification_request_sha256": "2cdc9281b2559a085ddc6254b4ec951d75f6b64fb1e40f4578dcca18d88e4694"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T20:07:56.470997+00:00"
+}
