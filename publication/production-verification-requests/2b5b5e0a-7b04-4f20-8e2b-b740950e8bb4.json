@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "2b5b5e0a-7b04-4f20-8e2b-b740950e8bb4",
+    "nonce": "fcbe1940a2a073f8f81e3445a83af7ca6b3e009a45a7fdd9663a4f6e3fc8b95c",
+    "sha256": "5c2709d556ac03a9f75a0e2aef9e76338bbb31b94fe30d4b950b199e15acadae",
+    "size": 3231192,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-adonizedek-horam",
+      "asset_id": "horam-king-of-gezer-key",
+      "creative_version": 1
+    },
+    "source_commit": "e13bffde0e2a2d4da941141fbab6d102bc254612",
+    "source_sha256": "4c58b56003d4690c304b0d9c4af30d0ebc06dba69c09c871822ce7e6b154a2ea"
+  },
+  "version_id": "aTtLrkqRZofUVjqgiQMFTdYCOZSHvlao",
+  "issuer_commit": "0525dd08d6c9eb077d0d5f8b1c30699c755d47ff",
+  "issuer_run": 52323346014,
+  "ticket_sha256": "f5baea8c57801c62525d9c46a4b80a6c700a2a535510ae8d1693345672b4f742",
+  "s3_request_id": "J867HJX2MJN58B49"
+}
