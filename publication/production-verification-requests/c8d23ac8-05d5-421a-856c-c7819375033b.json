@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "c8d23ac8-05d5-421a-856c-c7819375033b",
+    "nonce": "07fbdf3e263bce4415e87a99fd2362c8609b57bea08c666acbbb246b993633be",
+    "sha256": "c1a8b22db254690667d1dc2c65fd5bb052f363800ac7e6aa119f90bd20dc293d",
+    "size": 3226310,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-rahab-king-of-ai",
+      "asset_id": "rahab-of-jericho-key",
+      "creative_version": 1
+    },
+    "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+    "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4"
+  },
+  "version_id": "2r_Ej8PFcu8Nynfo9YdrQooNL12opZzS",
+  "issuer_commit": "5e4fe0a7263ee1e834eba0d085626768cd4e2dac",
+  "issuer_run": 52206433620,
+  "ticket_sha256": "9b6a7a0f6e2eeddb1a1a2f08660f1deb22d5af419e5b97ad8310738bf8d40c10",
+  "s3_request_id": "HN2N3P8YP48VWWM8"
+}
