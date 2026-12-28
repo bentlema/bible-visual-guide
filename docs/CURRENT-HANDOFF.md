@@ -1,5 +1,24 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · Joshua labeled keys verified through Horam, king of Gezer
+
+000003 started at 14:54:44 UTC. Both private Joshua archives restored all ten review files against their pinned plans. The standalone Rahab comparison matched the checkpoint. The regional HEAD and private transport artifact passed. Cold reconciliation matched 36 assets against 72 runs and 108 jobs.
+
+Each labeled key below received one ticket and one conditional PUT. The guard, derived sheet validator and independent exact-version S3 readback passed on main. The historical rehearsal was skipped. Elapsed times include the return to verified idle.
+
+| Labeled key | Issuer | Independent verifier | Elapsed |
+| --- | --- | --- | --- |
+| Debir, king of Eglon | [52321233695](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52321233695) | [52321602506](https://github.com/bentlema/bible-visual-guide/actions/runs/52321602506) | 233 seconds |
+| King of Makkedah | [52321972707](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52321972707) | [52322291445](https://github.com/bentlema/bible-visual-guide/actions/runs/52322291445) | 213 seconds |
+| King of Libnah | [52322654181](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52322654181) | [52322987950](https://github.com/bentlema/bible-visual-guide/actions/runs/52322987950) | 213 seconds |
+| Horam, king of Gezer | [52323346014](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52323346014) | [52323633486](https://github.com/bentlema/bible-visual-guide/actions/runs/52323633486) | 204 seconds |
+
+Adonizedek through Horam has 8 of ten published review assets. Resume the existing checkpoint at comparison. Retain a 330-second slot allowance and the three-minute closeout reserve. No new generation calls, original saves, batch reads or owner decisions.
+
+**Originals have the next turn when they fit.** Six of eight originals are saved in the king of Debir through king of Adullam roster. The king of Hormah and the king of Adullam are next. Allow 766 seconds for that pair plus closeout. Joshua 16 remains the intake boundary.
+
+One finalized private labeled sheet awaits Mark’s review for Rahab, the king of Jericho, Rahab’s father, Rahab’s mother, Achan, Carmi, Zabdi and the king of Ai. Both Numbers 34 rosters are closed.
+
 ## December 28, 2026 UTC · King of Achshaph and king of Geder saved
 
 000003 started at 13:54:43 UTC. Both release manifests matched on green main heads. The private transport artifact and regional HEAD passed. Both private review archives restored all ten outputs, and the standalone Rahab comparison matched its restored digest. Cold reconciliation verified 34 assets against 68 runs and 102 jobs.
