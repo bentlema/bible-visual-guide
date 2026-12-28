@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · All eight Adonizedek–Horam originals saved
+
+000003 started at 07:54:44 UTC. The [shared pair charge](https://github.com/bentlema/bible-visual-guide/commit/e7927509ddbe396e3eb9270e538f628b75cfb06d) passed the media guard and S3 metadata validation. Two native calls produced two exact PNGs. Each had one private ticket, one conditional PUT, an independent exact-version S3 readback and a separate green guide receipt.
+
+| Original | Private issuer | Independent verifier | Guide receipt |
+| --- | --- | --- | --- |
+| King of Libnah | [52253313755](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52253313755) | [52253637475](https://github.com/bentlema/bible-visual-guide/actions/runs/52253637475) | [d674ef70](https://github.com/bentlema/bible-visual-guide/commit/d674ef70830c11d6cd624fa6624c7606f70c4938) |
+| Horam, king of Gezer | [52253965428](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52253965428) | [52254222184](https://github.com/bentlema/bible-visual-guide/actions/runs/52254222184) | [0cf04214](https://github.com/bentlema/bible-visual-guide/commit/0cf0421412daa432cbf7eea5ef18e5a707c8b493) |
+
+The pair took about 701 seconds from begin through confirmed idle. Retain the 745-second pair estimate and three-minute closeout reserve. The release audit rechecked 25 assets, 50 successful runs and 75 jobs. Production heads were guide `0cf0421412daa432cbf7eea5ef18e5a707c8b493` and publisher `7b11956b8804c8a4e49d955ead3516475ba4724e`. The Rahab–king of Ai private checkpoint restored all ten files against the plan. Nine assets have verified publication results. **Publication has the next turn.** Resume at the Rahab preview, then finalize against all ten results. The 330-second publication allowance plus closeout exceeded the remaining window.
+
+Adonizedek–Horam has eight verified originals and is eligible for its first sheet read after ordinary read preflight. The king of Debir–king of Adullam roster has zero charges. The owner inbox is empty. No batch read or owner decision occurred.
+
 ## December 28, 2026 UTC · Two Joshua originals and the Rahab comparison verified
 
 The run started at 06:54:44 UTC. Two native calls under the [shared charge](https://github.com/bentlema/bible-visual-guide/commit/3267127af40b93c452f97e946815b79e1a95786c) produced two exact PNGs. Each original had one private ticket, one conditional PUT and one successful independent exact-version S3 readback. Adonizedek–Horam now has six of eight original receipts on main.
