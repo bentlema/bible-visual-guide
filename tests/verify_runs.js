@@ -90,3 +90,92 @@ async function audit(input, mutate, count={active:0,peak:0,calls:0}) {
   for (const reply of [{isError:true},{structuredContent:{content:"private response"}}])
     await assert.rejects(verify(async()=>reply,[rows[0]]),{message:"Asset 1 issuer run unavailable"});
 })().catch(e=>{console.error(e);process.exitCode=1;});
+
+async function releaseTest() {
+  const guide = commit(1000), publisher = commit(1001);
+  const scopes = ["20261227-joshua-first","20261227-joshua-second","20261227-joshua-third"];
+  const assets = Array.from({length:54}, (_,i) => ({
+    issuer_run:2*i+1, issuer_commit:commit(2*i+1),
+    verification_run:2*i+2, verification_commit:commit(2*i+2)
+  }));
+  const mock = {
+    schema:1, guide_head:guide, publisher_head:publisher, manifest_sha256:"a".repeat(64),
+    advisory_only:true, scopes:scopes.map((scope,i) => ({
+      scope, guide_head:guide, publisher_head:publisher, saved:8, charged:8,
+      verified_assets:10, advisory_only:true, verified:assets.slice(i*18,i*18+18)
+    }))
+  };
+  let active, peak, reads;
+  async function attempt(mutate, snapshot=mock) {
+    active = peak = reads = 0;
+    return verify.release(async ({url}) => {
+      peak = Math.max(peak, ++active);
+      reads++;
+      await new Promise(resolve=>setImmediate(resolve));
+      active--;
+      const privateRepo = url.includes("-publisher/");
+      let body;
+      if (url.endsWith("/git/ref/heads/main")) {
+        body = {ref:"refs/heads/main", object:{type:"commit", sha:privateRepo ? publisher : guide}};
+      } else if (url.endsWith("/actions/runs?branch=main&event=push&per_page=100")) {
+        const prefix = url.split("?")[0] + "/";
+        body = {total_count:54, workflow_runs:assets.map(row=>
+          response({url:prefix+(privateRepo ? row.issuer_run : row.verification_run)}))};
+      } else body = response({url});
+      if (mutate) mutate(body,url);
+      return {structuredContent:{content:JSON.stringify(body)}};
+    },snapshot,scopes);
+  }
+  assert.deepEqual(await attempt(),{assets:54,runs:108,jobs:162,reads:114,advisory_only:true});
+  assert.equal(peak,4);
+  assert.equal(active,0);
+  // No page hint for the last two runs. They must be fetched individually.
+  assert.equal((await attempt(body=>{
+    if (body.workflow_runs) { body.workflow_runs.pop(); body.total_count--; }
+  })).reads,116);
+  for (const change of [
+    body=>{ if (body.workflow_runs) body.total_count++; },
+    body=>{ if (body.workflow_runs) body.workflow_runs[0].run_attempt=2; },
+    body=>{ if (body.workflow_runs) body.workflow_runs[1]=body.workflow_runs[0]; },
+    body=>{ if (body.jobs) body.jobs[0].steps.pop(); },
+    body=>{ if (body.ref && reads > 100) body.object.sha=commit(999); }
+  ]) {
+    await assert.rejects(attempt(change));
+    assert.equal(active,0);
+    assert.ok(peak<=4);
+  }
+  for (const change of [
+    doc=>doc.scopes.pop(), doc=>doc.scopes.reverse(), doc=>doc.scopes[0].verified.pop(),
+    doc=>doc.scopes[0].verified[0].issuer_run=doc.scopes[1].verified[1].verification_run,
+    doc=>doc.scopes[1].publisher_head=commit(999)
+  ]) {
+    const doc = structuredClone(mock);
+    change(doc);
+    await assert.rejects(attempt(null,doc));
+    assert.equal(reads,0);
+  }
+}
+releaseTest().catch(e=>{console.error(e);process.exitCode=1;});
+
+async function deltaTests() {
+  const windowFor = require("../scripts/verify_runs.js").historyWindow;
+  const prior = {guide_head:"a".repeat(40),publisher_head:"b".repeat(40),
+                 manifest_sha256:"f".repeat(64),advisory_only:true,schema:1};
+  const next = {...prior,guide_head:"c".repeat(40)};
+  const record = {sha:next.guide_head,parents:[{sha:prior.guide_head}],
+    files:[{status:"added",sha:"d".repeat(40),filename:"production/portraits/abc/charges/xyz.json"}]};
+  const cache = windowFor(async () => ({structuredContent:{content:JSON.stringify(record)}}));
+  const check = require("node:assert/strict");
+  check.equal((await cache.changes(next)).full,true);
+  cache.remember(prior);
+  check.equal((await cache.changes(next)).guide[0].head,next.guide_head);
+  check.equal((await cache.changes(next)).full,true);
+  cache.remember(prior);
+  check.equal((await cache.changes({...next,manifest_sha256:"e".repeat(64)})).full,true);
+  for (const change of [{status:"removed"}, {status:"added",filename:"scripts/policy.py"}]) {
+    Object.assign(record.files[0],change);
+    cache.remember(prior);
+    check.equal((await cache.changes(next)).full,true);
+  }
+}
+deltaTests().catch(e=>{console.error(e); process.exitCode=1;});

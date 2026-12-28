@@ -40,28 +40,35 @@ def validate_snapshot(data, scope, guide, publisher, manifest_sha256):
           "Ambiguous read history. Preserve the existing checkpoint and never request another read")
 
 
-def guide_requests(packet):
+def guide_requests_many(packets):
     """An apparent prefix is unsafe if a request or plan was removed or omitted."""
-    folder = Path(packet.KEYS)
-    paths = (producer.REQUESTS, str(folder / "asset-plan.json"), str(folder / "receipt.json"))
+    paths = [producer.REQUESTS]
+    for packet in packets:
+        paths.extend(str(Path(packet.KEYS) / name) for name in ("asset-plan.json", "receipt.json"))
     tracked = producer.git("ls-files", "--", *paths).splitlines()
     history = producer.git("log", "--full-history", "--no-renames", "--name-status",
                            "--format=", "HEAD", "--", *paths).splitlines()
     check(sorted(history) == sorted("A\t" + path for path in tracked),
           "Guide request, plan or packet receipt history is not append-only")
-    selected = {}
+    selected = {packet.SCOPE: {} for packet in packets}
     for name in tracked:
         if not name.startswith(producer.REQUESTS):
             continue
         path = Path(name)
         request = parse(path.read_bytes())["request"]
         asset = request["asset"]
-        if packet.SCOPE in (asset.get("scope"), asset.get("packet_id")):
-            slot = packet.ordinal(request)
-            check(path.stem == request["request_id"] and slot not in selected,
-                  "Reconcile conflicting guide requests")
-            selected[slot] = request
+        for packet in packets:
+            if packet.SCOPE in (asset.get("scope"), asset.get("packet_id")):
+                slots = selected[packet.SCOPE]
+                slot = packet.ordinal(request)
+                check(path.stem == request["request_id"] and slot not in slots,
+                      "Reconcile conflicting guide requests")
+                slots[slot] = request
     return selected
+
+
+def guide_requests(packet):
+    return guide_requests_many([packet])[packet.SCOPE]
 
 
 def reconcile(packet, progress, data, requests, plan, closed):
@@ -125,21 +132,25 @@ def current_head():
     return head
 
 
+def packet_report(packet, head, publisher, data, requests):
+    progress = producer.state(packet)
+    folder = Path(packet.KEYS)
+    path = folder / "asset-plan.json"
+    action, subject = reconcile(packet, progress, data, requests,
+                                path.read_bytes() if path.is_file() else None,
+                                (folder / "receipt.json").is_file())
+    check(current_head() == head, "Guide head changed. Reconcile again")
+    return dict(scope=packet.SCOPE, guide_head=head, publisher_head=publisher,
+                charged=progress[0], saved=progress[1], verified_assets=max(0, len(data["verified"]) - 8),
+                action=action, next=subject, advisory_only=True)
+
+
 def report(scope, publisher, data):
     book(scope)
     head = current_head()
     validate_snapshot(data, scope, head, publisher, digest(Path(producer.ACTIVE).read_bytes()))
     packet, _ = producer.load(scope)
-    progress = producer.state(packet)
-    folder = Path(packet.KEYS)
-    path = folder / "asset-plan.json"
-    action, subject = reconcile(packet, progress, data, guide_requests(packet),
-                                path.read_bytes() if path.is_file() else None,
-                                (folder / "receipt.json").is_file())
-    check(current_head() == head, "Guide head changed. Reconcile again")
-    return dict(scope=scope, guide_head=head, publisher_head=publisher,
-                charged=progress[0], saved=progress[1], verified_assets=max(0, len(data["verified"]) - 8),
-                action=action, next=subject, advisory_only=True)
+    return packet_report(packet, head, publisher, data, guide_requests(packet))
 
 
 def main():
