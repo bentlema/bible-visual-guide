@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · Rahab through the king of Ai ready for owner review
+
+000003 started at 08:54:43 UTC. The cold consolidated audit encountered an unavailable issuer-jobs response. Full per-scope recovery and direct checks then verified all 25 earlier assets against 50 runs and 75 jobs. The private checkpoint restored all ten outputs. One private [preview issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52261991961), one conditional PUT and one [independent exact-version readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52262312852) completed the ten-asset sequence. The [derived validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52262312933) checked the active sheet and skipped historical rehearsal. The preview took about 258 seconds from transaction start through confirmed idle. Retain the larger 330-second planning allowance plus closeout.
+
+The [final receipt](https://github.com/bentlema/bible-visual-guide/commit/b28b5189d9342d0af2e0d63a2e5e47a023f4581c) passed [review metadata replay](https://github.com/bentlema/bible-visual-guide/actions/runs/52262631741) and the independent guard. One sheet awaits Mark: Rahab, king of Jericho, father of Rahab, mother of Rahab, Achan, Carmi, Zabdi and king of Ai. The scope-named comparison, preview, family review and ten-output checkpoint are available privately. Zero new portrait charges, native calls, original saves, batch reads or owner decisions. Both Numbers 34 decisions and receipts are on main.
+
+**Originals have the next turn when they fit.** Start with the king of Debir and Jabin king of Hazor in the third roster, which has zero charges. Adonizedek–Horam has eight saved originals and no batch read. Allow 745 seconds for a pair or 573 seconds for a comparable sheet read/build/checkpoint/plan, plus its fresh transport preflight and closeout. Neither complete transaction fit the remaining window. Intake stands at Joshua 16. The active release pins the Joshua registry.
+
 ## December 28, 2026 UTC · All eight Adonizedek–Horam originals saved
 
 000003 started at 07:54:44 UTC. The [shared pair charge](https://github.com/bentlema/bible-visual-guide/commit/e7927509ddbe396e3eb9270e538f628b75cfb06d) passed the media guard and S3 metadata validation. Two native calls produced two exact PNGs. Each had one private ticket, one conditional PUT, an independent exact-version S3 readback and a separate green guide receipt.
