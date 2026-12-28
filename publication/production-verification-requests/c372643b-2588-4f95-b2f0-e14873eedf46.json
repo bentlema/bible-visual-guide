@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "c372643b-2588-4f95-b2f0-e14873eedf46",
+    "nonce": "31d43533c69a951e2886a8b52305a0ad7bac7d59fdbdf06073e976233f8daf0d",
+    "sha256": "4a303104f99d7dc373d66b5aaba6d97ba073089737ff0c7a2923455ecf5b583e",
+    "size": 3377057,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-adonizedek-horam",
+      "asset_id": "hoham-king-of-hebron-key",
+      "creative_version": 1
+    },
+    "source_commit": "e13bffde0e2a2d4da941141fbab6d102bc254612",
+    "source_sha256": "4c58b56003d4690c304b0d9c4af30d0ebc06dba69c09c871822ce7e6b154a2ea"
+  },
+  "version_id": "0TyzkTNfZgHIaZO5xCF.cqZRIlLeD3UU",
+  "issuer_commit": "d534ff7bb9e071a2091b7d30713157f15f5ba148",
+  "issuer_run": 52300639025,
+  "ticket_sha256": "be0be101e0decace8d706c896c44f2158e6da2759f50bb003b8529015631d6fd",
+  "s3_request_id": "YW94M87A4R3HFQ6S"
+}
