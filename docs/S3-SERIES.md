@@ -27,7 +27,7 @@ and issued requests before every transition. Do not start through an unresolved
 charge. Preserve the existing original-byte, staging, time and transport checks.
 
 Use the [release preflight](RELEASE-PREFLIGHT.md) across all active rosters. Use one clean full-history blob-filtered guide checkout and refresh it incrementally.
-The commands below use python3 -B. SCOPE is the active packet ID.
+Use [four-portrait admission and preservation](PORTRAIT-FOUR.md) only when all three new tools are pinned. Use its status, admission, charge, per-person save, validation and build commands for either width, then the grouped sheet route. For unmarked releases continue the existing pair route. The commands below use python3 -B. SCOPE is the active packet ID.
 
 - scripts/series_producer.py SCOPE status
 - scripts/series_producer.py SCOPE admit FIRST SECOND

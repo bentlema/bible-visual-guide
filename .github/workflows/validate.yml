@@ -49,6 +49,7 @@ jobs:
         if: >-
           github.event_name == 'push' && github.ref == 'refs/heads/main' &&
           (steps.handoff.outputs.fast == 'yes' || startsWith(github.event.head_commit.message, 'S3 pair - ') ||
+           startsWith(github.event.head_commit.message, 'S3 four - ') ||
            startsWith(github.event.head_commit.message, 'Verify review group ') ||
            (startsWith(github.event.head_commit.message, 'Verify ') &&
             contains(github.event.head_commit.message, ' review asset ')))
@@ -94,12 +95,22 @@ jobs:
         run: |
           python3 -B scripts/validate_sheet_push.py
           python3 -B scripts/verify_review_group.py single
+      - name: Check the opt-in wave and its ordered receipts
+        if: steps.packet.outputs.fast == 'yes' && startsWith(github.event.head_commit.message, 'S3 four - ')
+        env:
+          BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          test "$(git show -s --format=%P HEAD)" = "$BEFORE"
+          git diff --quiet --no-renames "$BEFORE" HEAD -- . ':(exclude)production/portraits/*/charges/*.json' ':(exclude)production/portraits/*/receipts/*.json' ':(exclude)publication/production-verification-requests/*.json'
+          python3 -B scripts/portrait_four.py validate "$BEFORE" "$GITHUB_SHA"
       - name: Check the complete S3 transaction against immutable packet history
         if: steps.packet.outputs.fast == 'yes' && startsWith(github.event.head_commit.message, 'S3 pair - ')
         env:
           BEFORE: ${{ github.event.before }}
         run: |
           set -euo pipefail
+          python3 -B scripts/portrait_four.py legacy-check "$GITHUB_SHA"
           python3 -B scripts/s3_pair.py validate "$BEFORE" "$GITHUB_SHA"
           python3 -B -m unittest discover -s tests -p test_production_packet_history.py
       - name: Install portrait image decoders

@@ -8,7 +8,8 @@ from pathlib import Path
 
 from series_policy import Packet, digest
 from series_protocol import parse, require
-from series_producer import ACTIVE, state
+from series_producer import ACTIVE
+from portrait_four import state
 from s3_numbers_packet import check_evidence
 from sheet_checkpoint import expected
 

@@ -7,6 +7,7 @@ import sys
 
 import review_backlog
 import review_group
+import portrait_four
 import series_producer as producer
 import series_sheet
 import sheet_checkpoint
@@ -138,12 +139,16 @@ def current_head():
 
 
 def packet_report(packet, head, publisher, data, requests):
-    progress = producer.state(packet)
+    progress = portrait_four.state(packet)
     folder = Path(packet.KEYS)
     path = folder / "asset-plan.json"
     action, subject = reconcile(packet, progress, data, requests,
                                 path.read_bytes() if path.is_file() else None,
                                 (folder / "receipt.json").is_file(), grouped=review_group.enabled(packet))
+    if action == "check_pair_admission" and portrait_four.enabled(packet):
+        offset = progress[1]
+        action = "check_wave_admission"
+        subject = list(packet.PEOPLE[offset:offset+(4 if offset in (0, 4) else 2)])
     check(current_head() == head, "Guide head changed. Reconcile again")
     return dict(scope=packet.SCOPE, guide_head=head, publisher_head=publisher,
                 charged=progress[0], saved=progress[1], verified_assets=max(0, len(data["verified"]) - 8),

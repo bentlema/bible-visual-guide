@@ -10,6 +10,7 @@ import new_book_portraits as transactions
 import series_producer as producer
 import series_protocol as protocol
 import series_sheet
+import portrait_four
 import sheet_checkpoint
 import verify_review_group as verifier
 from series_policy import digest
@@ -81,7 +82,7 @@ def replay(raw, issued, rows):
 
 def packet_plan(scope):
     packet, _ = producer.load(scope)
-    require(enabled(packet) and producer.state(packet)[:2] == (8, 8), "Unreleased or incomplete group")
+    require(enabled(packet) and portrait_four.state(packet)[:2] == (8, 8), "Unreleased or incomplete group")
     path = Path(packet.KEYS) / "asset-plan.json"
     require(not (path.parent / "receipt.json").exists(), "Finalized packet")
     head = producer.git("rev-parse", "HEAD")
