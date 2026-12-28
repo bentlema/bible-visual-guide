@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "jabin-king-of-hazor-in-joshua",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-jabin-king-of-hazor-in-joshua-v1",
+  "charge_sha256": "0fa6d6812151355abab238908362bfc7b0f07f5ffa53c2bfcb06a3697aff7b2b",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/fba8f389a588af8d74676b3a591b51a70f4a003c",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/jabin-king-of-hazor-in-joshua/mature-adult/v001/original.png",
+    "version_id": "3eAMsP0k2BsGQ2sVaVUlAkTzWwn_C9oy",
+    "bytes": 3782297,
+    "sha256": "c8714dc10d9a8482a25c3a5bafa4fe9339e1f04a5654f5ee065e0078661f04c1",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/jabin-king-of-hazor-in-joshua/mature-adult/v001/original.png",
+    "version_id": "3eAMsP0k2BsGQ2sVaVUlAkTzWwn_C9oy",
+    "bytes": 3782297,
+    "sha256": "c8714dc10d9a8482a25c3a5bafa4fe9339e1f04a5654f5ee065e0078661f04c1",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "b631630c-7fe8-4f93-b614-5587f5611801",
+    "source_commit": "fba8f389a588af8d74676b3a591b51a70f4a003c",
+    "source_sha256": "0fa6d6812151355abab238908362bfc7b0f07f5ffa53c2bfcb06a3697aff7b2b",
+    "issuer_commit": "51528eb4f4e65ab6920805d9494aa80354db9da0",
+    "issuer_run": 52272873918,
+    "ticket_sha256": "9584fe419c3cdd37e5af4ff5f66a4a0c30fd0b5205516501d1ce638465e0d092",
+    "verification_run": 52273139802,
+    "verification_commit": "e9ea689376a5b31003976d6d2b98a4131826e6c5",
+    "verification_request_sha256": "7a6e4b43e48bf01ee9d35b3e72dd1f8de61aadf3011ef8824b675d88517f4207"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T10:11:28.894531+00:00"
+}
