@@ -26,12 +26,14 @@ ordered sheets. Check exact original and derived receipts, active branches, char
 and issued requests before every transition. Do not start through an unresolved
 charge. Preserve the existing original-byte, staging, time and transport checks.
 
+On paired rosters use [series_entry.py](../scripts/series_entry.py) for both original and sheet commands. It preserves all frozen inputs and replays the complete Git history with both sides of each merge. The integration merge `7134829` inherited Piram and Japhia’s existing records unchanged from `177a147`. It authorizes no additional charge. Require exact inheritance of the entire monitored path set from one parent, check the underlying events and stop on any ambiguous or altered history. See [operations](architecture/operations.md#inherited-production-records).
+
 Use the [release preflight](RELEASE-PREFLIGHT.md) across all active rosters. Use one clean full-history blob-filtered guide checkout and refresh it incrementally.
 Use [four-portrait admission and preservation](PORTRAIT-FOUR.md) only when all three new tools are pinned. Use its status, admission, charge, per-person save, validation and build commands for either width, then the grouped sheet route. For unmarked releases continue the existing pair route. The commands below use python3 -B. SCOPE is the active packet ID.
 
-- scripts/series_producer.py SCOPE status
-- scripts/series_producer.py SCOPE admit FIRST SECOND
-- scripts/series_producer.py SCOPE charge FIRST SECOND
+- scripts/series_entry.py SCOPE status
+- scripts/series_entry.py SCOPE admit FIRST SECOND
+- scripts/series_entry.py SCOPE charge FIRST SECOND
 
 Admit the next two IDs at offsets 0, 2, 4 or 6. Use one isolated two-charge
 commit. Require a successful guard and S3 validation before generation. Use
@@ -42,14 +44,14 @@ prefix for a sheet plan, a derived verification request or a sheet receipt.
 
 ## Save and verify
 
-Use scripts/series_producer.py SCOPE prepare-request PERSON PNG CHARGE_SHA OUTPUT.
+Use scripts/series_entry.py SCOPE prepare-request PERSON PNG CHARGE_SHA OUTPUT.
 Perform the existing staged publication in docs/PRODUCTION-PUBLICATION-PROTOCOL.md
 with the main publisher scripts including series_policy.py and series_protocol.py.
 Use media-stage/production-UUID, one private request, its exact guarded issuer
 run, authenticated ZIP and one conditional PUT. Serialize the two issuances in
 roster order. Publish one verification request per version. Check the live first
 attempt, owner, main SHA, workflow conclusion and safe result. Publish receipts
-in roster order with scripts/series_producer.py SCOPE finalize PERSON VERIFICATION_REQUEST
+in roster order with scripts/series_entry.py SCOPE finalize PERSON VERIFICATION_REQUEST
 EVIDENCE. Verify both on main before proceeding. Check elapsed budget after each pair.
 
 ## Sheet
@@ -66,13 +68,13 @@ After eight verified originals use docs/S3-BATCH-READER.md. Validate the private
 artifact with scripts/consume_series_read.py REQUEST ZIP RUN_ID ZIP_SHA256
 BUNDLE_SHA256 PRIVATE_MEMBERS from publisher main. Use an absent private output
 directory. Use only digest values from the exact run, without the sha256 prefix.
-Use scripts/series_sheet.py --scope SCOPE build GUIDE_SHA PRIVATE_MEMBERS PRIVATE_OUTPUT
+Use scripts/series_entry.py --scope SCOPE build GUIDE_SHA PRIVATE_MEMBERS PRIVATE_OUTPUT
 in the refreshed guide checkout. This reconstructs and verifies all pixels and
 labels before emitting the plan. Publish the isolated asset-plan.json, then
-use scripts/series_sheet.py --scope SCOPE prepare-request ASSET_ID PRIVATE_OUTPUT
+use scripts/series_entry.py --scope SCOPE prepare-request ASSET_ID PRIVATE_OUTPUT
 PLAN_SHA REQUEST_PATH in plan order for eight keys, comparison and preview.
 Use the same one-time publication path and independent verification. Record each
-private ASSET_ID.json with evidence and verification_request. Use scripts/series_sheet.py
+private ASSET_ID.json with evidence and verification_request. Use scripts/series_entry.py
 --scope SCOPE finalize EVIDENCE_DIRECTORY and publish the single packet receipt.
 Report the private preview and comparison for owner review. No likeness is auto-approved.
 

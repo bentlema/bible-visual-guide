@@ -125,9 +125,27 @@ class ReviewMetadata(unittest.TestCase):
         os.chdir(directory.name)
         git("init", "-q")
 
-    def sequence(self, grouped):
+    def sequence(self, grouped, inherited=False):
         packet, rows = release(grouped)
         charges, members = originals(packet, rows, 4 if grouped else 2)
+        if inherited:
+            # A rollout branch starts at four saves. Main advances, then the
+            # rollout inherits the other four saves before its PR merges.
+            branch = git("branch", "--show-current")
+            fork = git("log", "-1", "--format=%H", "HEAD", "--", BASE + "/receipts/person-3.json")
+            git("checkout", "-qb", "rollout", fork)
+            put("unrelated.json", {})
+            commit("Unrelated tooling")
+            merge = ("-c", "user.name=fixture", "-c", "user.email=fixture@example.invalid",
+                     "merge", "-q", "--no-ff", "--no-edit")
+            git(*merge, branch)
+            inherited_head = git("rev-parse", "HEAD")
+            git("checkout", "-q", branch)
+            git(*merge, "rollout")
+            for path in (BASE + "/charges", BASE + "/receipts", producer.REQUESTS):
+                self.assertIn(inherited_head, git("rev-list", "--full-history", "HEAD", "--", path).splitlines())
+                self.assertEqual(git("ls-tree", inherited_head, "--", path),
+                                 git("ls-tree", inherited_head + "^2", "--", path))
         files = []
         for name in packet.FILES:
             ext, mime = ("jpg","jpeg") if name == "comparison" else ("png","png")
@@ -136,6 +154,8 @@ class ReviewMetadata(unittest.TestCase):
         plan = dict(schema=1, packet_id=SCOPE, source_commit=git("rev-parse","HEAD"), members=members, assets=files)
         env = push("plan", plan)
         self.assertEqual(gate.validate(env), ("plan", SCOPE))
+        if inherited:
+            return
         for bad in (dict(GITHUB_EVENT_NAME="pull_request"), dict(GITHUB_ACTOR_ID="1"),
                     dict(PUSH_BEFORE="0"*40), dict(GITHUB_RUN_ATTEMPT="2")):
             with self.assertRaises(ValueError):
@@ -191,6 +211,12 @@ class ReviewMetadata(unittest.TestCase):
 
     def test_four_portraits_and_grouped_requests(self):
         self.sequence(True)
+
+    def test_paired_plan_after_inherited_main_saves(self):
+        self.sequence(False, inherited=True)
+
+    def test_four_portrait_plan_after_inherited_main_saves(self):
+        self.sequence(True, inherited=True)
 
     def test_unsafe_metadata(self):
         put(gate.media_guard.MARKER, {})

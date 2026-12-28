@@ -8,6 +8,7 @@ import re
 import media_guard
 import review_backlog
 import review_group
+import series_entry
 import series_producer as producer
 import series_sheet
 import sheet_checkpoint
@@ -49,7 +50,7 @@ def event(env):
 
 
 def added(path):
-    commit = git("log", "--full-history", "--format=%H", "HEAD", "--", str(path))
+    commit, = series_entry.history("HEAD", [str(path)])
     require(match(SHA40, commit) and git("ls-tree", commit, "--", str(path)).startswith("100644 blob ")
             and git("diff-tree", "-r", "--no-renames", "--no-commit-id", "--name-status", commit,
                     "--", str(path)) == "A\t" + str(path), "Replaced or missing metadata")
@@ -162,7 +163,7 @@ def validate(env):
         import portrait_four
         state = portrait_four.state
     else:
-        state = producer.state
+        state = series_entry.state
     charged, saved, sources, _ = state(packet)
     require(charged == saved == 8 and not producer.legacy.excluded(Path(packet.BASE)).intersection(rows),
             "Incomplete, previously charged or held roster")
@@ -194,7 +195,7 @@ def validate(env):
     require(len({request["nonce"] for request in requests.values()}) == len(results)
             and len({parse(Path(path).read_bytes())["s3_request_id"] for path in paths}) == len(results),
             "Reused nonce or upload record")
-    order = git("rev-list", "--reverse", "--topo-order", "--full-history", "HEAD", "--", *paths).splitlines()
+    order = series_entry.history("HEAD", paths)
     require(order == [row["verification_commit"] for row in run_rows], "Out-of-order verification history")
     return kind, scope
 
