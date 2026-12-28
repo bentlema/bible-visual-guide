@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "c9f65b50-4002-491f-b573-a0d7ff392f3c",
+    "nonce": "d90162f517e7ff8a1719d0ed749e278039cb5f12d9dee9f816b95c08b94340dd",
+    "sha256": "0be8ba48a05729befd5d3930922e4897d988611b796ed6c7596af15c5042d0ad",
+    "size": 3210270,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-adonizedek-horam",
+      "asset_id": "king-of-makkedah-key",
+      "creative_version": 1
+    },
+    "source_commit": "e13bffde0e2a2d4da941141fbab6d102bc254612",
+    "source_sha256": "4c58b56003d4690c304b0d9c4af30d0ebc06dba69c09c871822ce7e6b154a2ea"
+  },
+  "version_id": "YGtKtMeIDtcP8wpOIGvLOMQhOpUiPdAh",
+  "issuer_commit": "3ee498e8f4753d6efed4de8103e52e67f2737cd5",
+  "issuer_run": 52321972707,
+  "ticket_sha256": "33e2057648816528a573ffb85233060f2341bcdaf2d3dcb3fc83d7f7f4861473",
+  "s3_request_id": "AMM53BTA0SHWEJBE"
+}
