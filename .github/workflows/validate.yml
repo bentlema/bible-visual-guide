@@ -22,11 +22,33 @@ jobs:
            startsWith(github.event.head_commit.message, 'Charge portrait wave ') ||
            startsWith(github.event.head_commit.message, 'Save portrait wave '))
         run: echo 'portrait=yes' >> "$GITHUB_OUTPUT"
+      - name: Fetch just the two handoff revisions
+        if: >-
+          github.event_name == 'push' && github.ref == 'refs/heads/main' &&
+          startsWith(github.event.head_commit.message, 'S3 handoff - ')
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+          fetch-depth: 2
+      - name: Check the entire handoff diff before running repository code
+        id: handoff
+        if: >-
+          github.event_name == 'push' && github.ref == 'refs/heads/main' &&
+          startsWith(github.event.head_commit.message, 'S3 handoff - ')
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          test "$(git show -s --format=%P HEAD)" = "$PUSH_BEFORE"
+          git diff --no-renames --exit-code "$PUSH_BEFORE" HEAD -- . ':(exclude)docs/CURRENT-HANDOFF.md'
+          python3 -B scripts/validate_handoff.py
+          python3 -B scripts/review_backlog.py --summary >> "$GITHUB_STEP_SUMMARY"
+          echo 'fast=yes' >> "$GITHUB_OUTPUT"
       - name: Select S3 metadata checks
         id: packet
         if: >-
           github.event_name == 'push' && github.ref == 'refs/heads/main' &&
-          (startsWith(github.event.head_commit.message, 'S3 pair - ') ||
+          (steps.handoff.outputs.fast == 'yes' || startsWith(github.event.head_commit.message, 'S3 pair - ') ||
            (startsWith(github.event.head_commit.message, 'Verify ') &&
             contains(github.event.head_commit.message, ' review asset ')))
         run: echo 'fast=yes' >> "$GITHUB_OUTPUT"
@@ -54,7 +76,7 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        if: steps.packet.outputs.fast == 'yes'
+        if: steps.packet.outputs.fast == 'yes' && steps.handoff.outputs.fast != 'yes'
         with:
           persist-credentials: false
           fetch-depth: 0
@@ -104,7 +126,9 @@ jobs:
 
       - name: Rehearse historical retirement and validate legacy readers offline
         if: steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes'
-        run: python3 -I -B tests/ci_historical_fixture.py
+        run: |
+          python3 -B -m unittest discover -s tests -p test_validate_handoff.py
+          python3 -I -B tests/ci_historical_fixture.py
 
       - name: Report pending portrait reviews from final receipts
         if: steps.mode.outputs.portrait != 'yes' && steps.packet.outputs.fast != 'yes'

@@ -56,7 +56,9 @@ EVIDENCE. Verify both on main before proceeding. Check elapsed budget after each
 
 Use the subject `Verify <packet> review asset <asset-id>` for each derived verification request on main. The subject selects a filtered checkout with full ancestry. The validator requires a single new regular request, a matching event and pinned plan, the active approved packet and no final receipt. A mismatched hint fails CI. The media guard, private issuance, one conditional PUT, independent version readback and final receipt checks remain mandatory. Wait for green main checks before advancing. If validation fails, reconcile without replay.
 
-Plans, final receipts, docs, code, PRs and manual validation retain the historical restoration suite. Run the full Validate Visual Bible workflow manually for a historical audit. Preserve Git ancestry and all earlier evidence links.
+At material closeout use `S3 handoff - <summary>` for one new section prepended after the title in docs/CURRENT-HANDOFF.md. Preserve all prior bytes, include a body, and end the section with a blank line. The push must have a single parent and no other changes. Depth-two validation checks the whole diff, proposal, permanent marker and review backlog. Wrong hints fail closed. Require both green validation and the independent guard on that exact SHA.
+
+Plans, final receipts, other docs, code, PRs and manual validation retain the historical restoration suite. Run the full Validate Visual Bible workflow manually for a historical audit. Preserve Git ancestry and all earlier evidence links.
 
 After eight verified originals use docs/S3-BATCH-READER.md. Validate the private
 artifact with scripts/consume_series_read.py REQUEST ZIP RUN_ID ZIP_SHA256
