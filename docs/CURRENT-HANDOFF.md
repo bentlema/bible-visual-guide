@@ -1,5 +1,22 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · King of Achshaph and king of Geder saved
+
+000003 started at 13:54:43 UTC. Both release manifests matched on green main heads. The private transport artifact and regional HEAD passed. Both private review archives restored all ten outputs, and the standalone Rahab comparison matched its restored digest. Cold reconciliation verified 34 assets against 68 runs and 102 jobs.
+
+The [shared charge](https://github.com/bentlema/bible-visual-guide/commit/9fa457b6f6ff90874ec33d444276df3a2d02baf0) passed the guard and S3 metadata checks before dispatch. Two calls returned two exact PNG originals. Each was issued once, conditionally uploaded once, independently read back by exact version and receipted on green guide main.
+
+| Original | Private issuer | Independent verifier |
+| --- | --- | --- |
+| King of Achshaph | [52311615264](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52311615264) | [52311970156](https://github.com/bentlema/bible-visual-guide/actions/runs/52311970156) |
+| King of Geder | [52312371763](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52312371763) | [52312693760](https://github.com/bentlema/bible-visual-guide/actions/runs/52312693760) |
+
+The full pair took 740 seconds through confirmed idle. Budget at least 766 seconds plus closeout for the next pair. Final reconciliation matched 36 assets, 72 runs and 108 jobs. The king of Debir through king of Adullam roster now has six of eight originals saved. The king of Hormah and the king of Adullam remain.
+
+**Publication has the next turn.** Resume Adonizedek through Horam from the existing private checkpoint at Debir, king of Eglon’s labeled key. Four of ten assets are verified. Retain the 330-second slot allowance and the three-minute closeout reserve. No new batch read or owner decision occurred. Intake remains at Joshua 16.
+
+The private Rahab through king of Ai labeled sheet awaits Mark’s review for Rahab, the king of Jericho, Rahab’s father, Rahab’s mother, Achan, Carmi, Zabdi and the king of Ai. Both Numbers 34 rosters are closed.
+
 ## December 28, 2026 UTC · Joshua labeled keys verified through Japhia
 
 000003 started at 12:54:53 UTC. Both repository heads passed CI and the release manifests matched. Both private Joshua archives restored all ten outputs against their pinned plans. The private Rahab comparison also matched its checkpoint byte for byte. The regional HEAD and harmless private transport artifact passed. Cold reconciliation matched 31 saved assets to 62 runs and 93 jobs.
