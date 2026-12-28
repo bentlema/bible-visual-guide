@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-shimron",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-shimron-v1",
+  "charge_sha256": "0b0edf92d2c4aff7662a0de52c7463e7f1c20ca370e9b8a750c06d4436bcc596",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/25481f4e9a2f868e28593f158030b60c72ac6e14",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-shimron/mature-adult/v001/original.png",
+    "version_id": "q0j4yFbO.ttTX02ilxH5oynBQpguB1nq",
+    "bytes": 3730557,
+    "sha256": "cfd7285ad60de0cb3b6ebfaa44d3b191f05e7e60a2cc497810e8d26606d9c44a",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-shimron/mature-adult/v001/original.png",
+    "version_id": "q0j4yFbO.ttTX02ilxH5oynBQpguB1nq",
+    "bytes": 3730557,
+    "sha256": "cfd7285ad60de0cb3b6ebfaa44d3b191f05e7e60a2cc497810e8d26606d9c44a",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "6025205b-cc1b-4887-b442-7a2c41700488",
+    "source_commit": "25481f4e9a2f868e28593f158030b60c72ac6e14",
+    "source_sha256": "0b0edf92d2c4aff7662a0de52c7463e7f1c20ca370e9b8a750c06d4436bcc596",
+    "issuer_commit": "06e6793092280c59b2f9e719e3044c53c7f5e2bf",
+    "issuer_run": 52292187374,
+    "ticket_sha256": "1856405186caac8f41dfa4feafd924061ec7ae91b9657d256ee9b1a8034f8063",
+    "verification_run": 52292462544,
+    "verification_commit": "6ea72d753bf475bd367c617b6933ec16d25df254",
+    "verification_request_sha256": "2470fc06fa9412e65f490927f7201bfb010279ce6b4c40253fa1a22991d0ba7b"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T12:13:22.862816+00:00"
+}
