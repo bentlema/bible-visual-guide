@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · King of Debir and Jabin king of Hazor saved
+
+000003 started at 09:54:44 UTC. Two native calls under the [shared charge](https://github.com/bentlema/bible-visual-guide/commit/fba8f389a588af8d74676b3a591b51a70f4a003c) produced two exact PNG originals. Both were preserved privately, issued once, conditionally uploaded once, independently verified by exact S3 version and recorded on green guide main in roster order.
+
+| Original | Issuer | Independent verifier | Receipt |
+| --- | --- | --- | --- |
+| King of Debir | [52272077113](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52272077113) | [52272450946](https://github.com/bentlema/bible-visual-guide/actions/runs/52272450946) | [674099a0](https://github.com/bentlema/bible-visual-guide/commit/674099a0885e3b5043f6735a7375fb9c3765f7f1) |
+| Jabin, king of Hazor | [52272873918](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52272873918) | [52273139802](https://github.com/bentlema/bible-visual-guide/actions/runs/52273139802) | [15f60045](https://github.com/bentlema/bible-visual-guide/commit/15f600450a8021abb12023950d04aab0fb3a607b) |
+
+The full pair took about 705 seconds from the begin transition through confirmed idle. Keep the larger 745-second planning allowance and three-minute closeout reserve. Release replay at the new boundary checked 28 saved assets against 56 runs and 84 jobs. King of Debir–king of Adullam has two of eight originals saved. Its next unused pair is Jobab king of Madon and the king of Shimron.
+
+**Publication has the next turn.** Adonizedek–Horam has eight saved originals and no batch read. Its first read requires fresh transport preflight, 573 seconds for read/build/checkpoint/plan and closeout. That transaction did not fit. No new batch read, derived upload or owner decision occurred. Intake resumes at Joshua 16 when its pinned registry can be extended.
+
+One private labeled sheet awaits Mark: Rahab, king of Jericho, father of Rahab, mother of Rahab, Achan, Carmi, Zabdi and king of Ai. The existing scope-named Rahab comparison, preview and family review remain available. The private ten-output archive restored against its recorded digest and plan. Both Numbers 34 sets remain closed.
+
 ## December 28, 2026 UTC · Rahab through the king of Ai ready for owner review
 
 000003 started at 08:54:43 UTC. The cold consolidated audit encountered an unavailable issuer-jobs response. Full per-scope recovery and direct checks then verified all 25 earlier assets against 50 runs and 75 jobs. The private checkpoint restored all ten outputs. One private [preview issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52261991961), one conditional PUT and one [independent exact-version readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52262312852) completed the ten-asset sequence. The [derived validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52262312933) checked the active sheet and skipped historical rehearsal. The preview took about 258 seconds from transaction start through confirmed idle. Retain the larger 330-second planning allowance plus closeout.
