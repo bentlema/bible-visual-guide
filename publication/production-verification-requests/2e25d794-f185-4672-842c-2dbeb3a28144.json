@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "2e25d794-f185-4672-842c-2dbeb3a28144",
+    "nonce": "030a2da72103e6b9f1d34dced14360cdac7d98e8e72cda455c14be17519df757",
+    "sha256": "09123928d0558527c0062866ea9d3bd63187dd8feb6fe962c74450f82f66ed53",
+    "size": 1515308,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-adonizedek-horam",
+      "asset_id": "preview",
+      "creative_version": 1
+    },
+    "source_commit": "e13bffde0e2a2d4da941141fbab6d102bc254612",
+    "source_sha256": "4c58b56003d4690c304b0d9c4af30d0ebc06dba69c09c871822ce7e6b154a2ea"
+  },
+  "version_id": "dagVlDZg2y3VY4J6ftcuN59OedHkz9WC",
+  "issuer_commit": "39eca0b10a8a38dbc8b381872044baf84d9e07e2",
+  "issuer_run": 52365706258,
+  "ticket_sha256": "ca63ea2e0fa077c6081efdc5a9202320774232fe6f4b9cb0c7a45481e6c1d2ac",
+  "s3_request_id": "4JH21KHB4HK53WE2"
+}
