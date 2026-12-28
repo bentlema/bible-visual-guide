@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "scope": "20261227-joshua-rahab-king-of-ai",
+  "source_commit": "8bc9d1c58ec98b62f5a06d27889c15398b1f3e32",
+  "asset_plan_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4",
+  "members": [
+    {
+      "person_id": "rahab-of-jericho",
+      "name": "Rahab",
+      "reference": "Joshua 2:1",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/rahab-of-jericho/mature-adult/v001/original.png",
+        "version_id": "RSn.YG_mCQ9YRyqMfN2tsvsX1D.CfbqP",
+        "bytes": 3597356,
+        "sha256": "25393f7af7e1159085a1656c9fa5045ae523fb2029c0c6cee16c098b3141d352",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/receipts/rahab-of-jericho.json",
+        "sha256": "86e3101c938e7a97664cdf84fe6d1b1c5cc1032bfb8df3465ae5d0b8076c3d19"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/charges/rahab-of-jericho.json",
+        "sha256": "f87288483ac2b346b49b0ddcc40730a6c0e9f88136ac7b7b49a40a19f052108c"
+      }
+    },
+    {
+      "person_id": "king-of-jericho",
+      "name": "King of Jericho",
+      "reference": "Joshua 2:2",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-jericho/mature-adult/v001/original.png",
+        "version_id": "tJquKM5OeCFz_Y1SG6JgJsoGtW29s05B",
+        "bytes": 3502122,
+        "sha256": "9ae510a21d3ab8498d764a636524c39cbeaa9bde38a070f2dd8916d63299faa2",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/receipts/king-of-jericho.json",
+        "sha256": "a6a58bce122200026165ebcb13a9f90942607a2df985e51695ae287af1302976"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/charges/king-of-jericho.json",
+        "sha256": "fc568f74fbf31dd68f6e8fac54aa1c6a7cc7187fb893a285ceb6a1f16429c552"
+      }
+    },
+    {
+      "person_id": "father-of-rahab",
+      "name": "Rahab’s father",
+      "reference": "Joshua 2:12",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/father-of-rahab/mature-adult/v001/original.png",
+        "version_id": "rCXfXngilc.8NDoKH3CrurIzZg6Oc.FL",
+        "bytes": 3467972,
+        "sha256": "cf736eb1a23f351f892dca668efed82de8b381a430f0e3ac4a1d585cbb96a49d",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/receipts/father-of-rahab.json",
+        "sha256": "ddad27a09098f3c9b4a515238b0049e4320cf3816c3e87dfde997cc3cfc1ade1"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/charges/father-of-rahab.json",
+        "sha256": "3b3796a53fd33721076b3ced98a44fd2cc086326f8b07bdfa3732e2d3203e4bc"
+      }
+    },
+    {
+      "person_id": "mother-of-rahab",
+      "name": "Rahab’s mother",
+      "reference": "Joshua 2:13",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/mother-of-rahab/mature-adult/v001/original.png",
+        "version_id": "_EsQVy9XDhVrnRA.DEY.h9RMbUZy_AhR",
+        "bytes": 3743636,
+        "sha256": "f9ee2d025524ad463361532f5ec3ad664c51cd0a7b34e37275b082cd1b160cce",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/receipts/mother-of-rahab.json",
+        "sha256": "6e1a5c8b1e4ab43a7b2402b3a6e0978478e4fefa84b0208e0cefd7dddf0db1d8"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/charges/mother-of-rahab.json",
+        "sha256": "da00c38d661bf35612d3820850fd688198e0e322bfa410d8b5940a391f9322a5"
+      }
+    },
+    {
+      "person_id": "achan-son-of-carmi",
+      "name": "Achan",
+      "reference": "Joshua 7:1",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/achan-son-of-carmi/mature-adult/v001/original.png",
+        "version_id": "k6AmGvgRGfUNsEldup4l.FybvqqSNJqx",
+        "bytes": 3584070,
+        "sha256": "a82a1a3df212a360411df85689f9c921175d5bc71fa2342c744126278a09cf29",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/receipts/achan-son-of-carmi.json",
+        "sha256": "2ff79867f08b21c6000ddc8eb30c8ad13fc5e126cf564dbe9314c51df98c24e1"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/charges/achan-son-of-carmi.json",
+        "sha256": "f08621af247d63f137bf0650af1b90adfc8cfb7f0f5726d066258aee3e6d6d80"
+      }
+    },
+    {
+      "person_id": "carmi-father-of-achan",
+      "name": "Carmi of Judah",
+      "reference": "Joshua 7:1",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/carmi-father-of-achan/mature-adult/v001/original.png",
+        "version_id": "oAt9JMVRQcIsrWbLVjDopk.FmGhIMnr1",
+        "bytes": 3652872,
+        "sha256": "b4ef7632e4156d507c59cc8933e8914f9c928cf4795e8acd4336ec6f9b69d21d",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/receipts/carmi-father-of-achan.json",
+        "sha256": "b7394b8883d6a695e8843ce3beb26d7f86bda29526891a2ff31e54b29aafe83b"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/charges/carmi-father-of-achan.json",
+        "sha256": "1d69355f0d7ba5eab44e60fbbefce9156c9edba39b73e06625c142b3723754be"
+      }
+    },
+    {
+      "person_id": "zabdi-father-of-carmi",
+      "name": "Zabdi",
+      "reference": "Joshua 7:1",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/zabdi-father-of-carmi/mature-adult/v001/original.png",
+        "version_id": "SPu__qOkMbcpYsdzKgNBwvuzlo1tivpt",
+        "bytes": 3602418,
+        "sha256": "2bc5a6ae2aa59406bbb219befad0a6134860ac852a78d63b26096dfed5eec521",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/receipts/zabdi-father-of-carmi.json",
+        "sha256": "8782a332f5a77734b9d8efdadfb348ff0e520111cb7dd59515fdd296b9611e1d"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/charges/zabdi-father-of-carmi.json",
+        "sha256": "338ace2910f332d595c7f63cedb1c4ec750ff66f87a84d4cf6ad47de6fb26b63"
+      }
+    },
+    {
+      "person_id": "king-of-ai",
+      "name": "King of Ai",
+      "reference": "Joshua 8:1",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-ai/mature-adult/v001/original.png",
+        "version_id": "1IhWJKKzFnNJd9tFHlX9qwEU3KtV8yBK",
+        "bytes": 3498885,
+        "sha256": "acd5162fd8b1b5fa962fe323e72ce4b9e56705eedda8450a22f50bca64bc72b3",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/receipts/king-of-ai.json",
+        "sha256": "9d0ae61ee00c968579303f1f536888a1ec622fe2fb7529f4f80d9957b95250d9"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-rahab-king-of-ai/charges/king-of-ai.json",
+        "sha256": "554176993856c3ee2ec946205c0a3cbee82b06da2a656a923681c3643ed20dcc"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/rahab-of-jericho-key/v001/original.png",
+      "size": 3226310,
+      "sha256": "c1a8b22db254690667d1dc2c65fd5bb052f363800ac7e6aa119f90bd20dc293d",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "2r_Ej8PFcu8Nynfo9YdrQooNL12opZzS",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/rahab-of-jericho-key/v001/original.png",
+        "version_id": "2r_Ej8PFcu8Nynfo9YdrQooNL12opZzS",
+        "bytes": 3226310,
+        "sha256": "c1a8b22db254690667d1dc2c65fd5bb052f363800ac7e6aa119f90bd20dc293d",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "c8d23ac8-05d5-421a-856c-c7819375033b",
+        "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+        "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4",
+        "issuer_commit": "5e4fe0a7263ee1e834eba0d085626768cd4e2dac",
+        "issuer_run": 52206433620,
+        "ticket_sha256": "9b6a7a0f6e2eeddb1a1a2f08660f1deb22d5af419e5b97ad8310738bf8d40c10",
+        "verification_run": 52206703351,
+        "verification_commit": "fee9a6f121a92515661d3c82b3f83789a6d8c6c3",
+        "verification_request_sha256": "807836a28add23afe4a36d24180d2546f0dd70abe5b7aac5e994d8993aeacbc9"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/king-of-jericho-key/v001/original.png",
+      "size": 3148625,
+      "sha256": "6a822081faffda5314be54a9efa6045e4c1d68bd04b193276de9443cefba3c29",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "GRhnsP5s1RScasfV4KlYEm2jMwM.ftw3",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/king-of-jericho-key/v001/original.png",
+        "version_id": "GRhnsP5s1RScasfV4KlYEm2jMwM.ftw3",
+        "bytes": 3148625,
+        "sha256": "6a822081faffda5314be54a9efa6045e4c1d68bd04b193276de9443cefba3c29",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "62aa9bd8-916d-4cf0-b0ac-1d572993d60b",
+        "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+        "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4",
+        "issuer_commit": "4551467f2138af7e9852fa34a63b776327f938c8",
+        "issuer_run": 52206949331,
+        "ticket_sha256": "7f8651f266303f53c1086b86b40c97f4f4f6d1044702e959728c6ed7ec986c26",
+        "verification_run": 52207205441,
+        "verification_commit": "a8c0b287af7b41992aca24441ae04401f92d8792",
+        "verification_request_sha256": "78056f3855aa9345b85dd67e3c1b3e2e535f9af75fdd51549367d81aa2eb3846"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/father-of-rahab-key/v001/original.png",
+      "size": 3145361,
+      "sha256": "7d0bb19b20801d94763db0f23600f89039e95c18226bdd89f3afe7a0b80fe816",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "vgw.0gtC7PH2gxyu1EcOWMGzb48m6GSK",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/father-of-rahab-key/v001/original.png",
+        "version_id": "vgw.0gtC7PH2gxyu1EcOWMGzb48m6GSK",
+        "bytes": 3145361,
+        "sha256": "7d0bb19b20801d94763db0f23600f89039e95c18226bdd89f3afe7a0b80fe816",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "41f72ea8-e545-4bec-9bab-8259a432c224",
+        "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+        "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4",
+        "issuer_commit": "377beb0c15fad5b30642a2fae36235fb71d365a2",
+        "issuer_run": 52207465047,
+        "ticket_sha256": "e728172bc6265c0662a5a17c90aa595f5aae54e60bcaeeee598f4739f4247214",
+        "verification_run": 52207728045,
+        "verification_commit": "cc113adb6f44858855fdbdaf6ec7d0d7c7a675c1",
+        "verification_request_sha256": "bc85c3e437490377b0e66a69d6b80a0fee8c92575976314ebe533fb41f36b481"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/mother-of-rahab-key/v001/original.png",
+      "size": 3363142,
+      "sha256": "7bfa859a1ab437a0f2815e6125c1bfecea87a85e407a19626c2a39e5b23c633b",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "sAfAkX6g_De7UGW_VfXumHzA40ZW2HL6",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/mother-of-rahab-key/v001/original.png",
+        "version_id": "sAfAkX6g_De7UGW_VfXumHzA40ZW2HL6",
+        "bytes": 3363142,
+        "sha256": "7bfa859a1ab437a0f2815e6125c1bfecea87a85e407a19626c2a39e5b23c633b",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "7e6e6e3e-2af1-4151-87f9-64dd739ca420",
+        "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+        "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4",
+        "issuer_commit": "19daf03f2c8245b84093393259af31ef0a285682",
+        "issuer_run": 52214996018,
+        "ticket_sha256": "1a069ddaf9e942db28707704f25c651168f1a2626dfb1ad55dd1802b4c7ac791",
+        "verification_run": 52215235913,
+        "verification_commit": "9ea62a84d1550466e5761c90583ddb96df68025b",
+        "verification_request_sha256": "bde315663fad5538d9e600d6a62c12da49f4a8fc73788dfd10e856570c5e91fb"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/achan-son-of-carmi-key/v001/original.png",
+      "size": 3247722,
+      "sha256": "9ee8ef9587a2fdc7ebfe79ccdbe0ae5e5828ca4b5dc550784adc4c1631d6f10f",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "_RFoSXoO1NBc5HixFEYc6s22M5u4luXL",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/achan-son-of-carmi-key/v001/original.png",
+        "version_id": "_RFoSXoO1NBc5HixFEYc6s22M5u4luXL",
+        "bytes": 3247722,
+        "sha256": "9ee8ef9587a2fdc7ebfe79ccdbe0ae5e5828ca4b5dc550784adc4c1631d6f10f",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "53b90f4c-cc84-4dcd-a786-c0ef0a768a62",
+        "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+        "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4",
+        "issuer_commit": "8efea2707d5f7f18c41744c7556523d5717dd3af",
+        "issuer_run": 52236167833,
+        "ticket_sha256": "5b725265df94999f3111c56ba87076ea736584c0a5ea6651208c95f3fa54536a",
+        "verification_run": 52236408983,
+        "verification_commit": "e216f8a7c98db853ae8fa791150d3755eddc7743",
+        "verification_request_sha256": "0eebf934a249861ebdcb69273cd91cd343b686ddc5c03366b854a932b5a3c929"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/carmi-father-of-achan-key/v001/original.png",
+      "size": 3305380,
+      "sha256": "03b83436a55a3e182d3d15fc91e7ba1ef8964d06e0396f3a10b58884acad4e61",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "N53Geiv3VOH6H9H1Vem8RLpztg2O6tA_",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/carmi-father-of-achan-key/v001/original.png",
+        "version_id": "N53Geiv3VOH6H9H1Vem8RLpztg2O6tA_",
+        "bytes": 3305380,
+        "sha256": "03b83436a55a3e182d3d15fc91e7ba1ef8964d06e0396f3a10b58884acad4e61",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "80450648-c004-4a3f-a8bb-538515507827",
+        "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+        "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4",
+        "issuer_commit": "bef2356f303b11703695f20885921613d128528d",
+        "issuer_run": 52236755743,
+        "ticket_sha256": "418fa2bc8b06c4c3ebd986ec6fb3dbac9915667e548b00ae2c32e46cfcf1b5b0",
+        "verification_run": 52236975515,
+        "verification_commit": "b1d7bfa1e4cb870677f2cf87b2d73d15ba64ec0d",
+        "verification_request_sha256": "50edac73f236efdb61242388b82322f78f92e4ed240edf0bdc61f0c68393f05c"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/zabdi-father-of-carmi-key/v001/original.png",
+      "size": 3238148,
+      "sha256": "b332f716694eb7b10c0aead42e8b8bebe7e511e3e096f26b700e5eef6ef3d48a",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "anjAA9eU9PMnZdwGcshUdir4ZQLEhmm1",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/zabdi-father-of-carmi-key/v001/original.png",
+        "version_id": "anjAA9eU9PMnZdwGcshUdir4ZQLEhmm1",
+        "bytes": 3238148,
+        "sha256": "b332f716694eb7b10c0aead42e8b8bebe7e511e3e096f26b700e5eef6ef3d48a",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "7610e1a3-93ad-4c90-b176-31342e95a821",
+        "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+        "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4",
+        "issuer_commit": "5bbdcb25a99b542c35279a0942b124ad7ecfe305",
+        "issuer_run": 52237170736,
+        "ticket_sha256": "11473d949e498871e27a5fdcfeb5023699f84de9743d26fa9c4fc7cf57b0a75f",
+        "verification_run": 52237416398,
+        "verification_commit": "681e3cc670c78d6ed60e6f4ec7a0bb7d7bd918b7",
+        "verification_request_sha256": "31d1675f9f94e4ddce8c00193daaf47d69ce1d922e0db3bd32d17492f7100de1"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/king-of-ai-key/v001/original.png",
+      "size": 3148795,
+      "sha256": "a3f7bd03d16e54f2da0423abb9b9fcba4dc404cf608febefbed5cb63c3aba413",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "xj6pbnXdmxE_RktVQGuQXd.JL6.um.Ey",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/king-of-ai-key/v001/original.png",
+        "version_id": "xj6pbnXdmxE_RktVQGuQXd.JL6.um.Ey",
+        "bytes": 3148795,
+        "sha256": "a3f7bd03d16e54f2da0423abb9b9fcba4dc404cf608febefbed5cb63c3aba413",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "2e8a48d3-974f-4416-b795-df6d86f6c7d6",
+        "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+        "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4",
+        "issuer_commit": "d873d6e0d9c6b383c875a7e0c95a42d136563485",
+        "issuer_run": 52237633745,
+        "ticket_sha256": "2802c46c978b2882b538cf3953d924aece39c8df0c40793bb8039a01db3a3e0d",
+        "verification_run": 52237876760,
+        "verification_commit": "584392965cfa93a9f8baef007c71adf1ce572ac5",
+        "verification_request_sha256": "8d3ff4151b1825af9735af4489ac1041e9e0cc4994962ea726cee9a4c705094a"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/comparison/v001/original.jpg",
+      "size": 8058140,
+      "sha256": "4b3284c6e0204a3fdf856e10b06d72dbd0f1b27ca1ce216fc97b4f18a6a5c594",
+      "content_type": "image/jpeg",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "osMrLheHFd09mwE_unNFwZqey.TBX3yO",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/comparison/v001/original.jpg",
+        "version_id": "osMrLheHFd09mwE_unNFwZqey.TBX3yO",
+        "bytes": 8058140,
+        "sha256": "4b3284c6e0204a3fdf856e10b06d72dbd0f1b27ca1ce216fc97b4f18a6a5c594",
+        "content_type": "image/jpeg",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "aba6315b-eed2-4e5b-b03a-db046eebf7c8",
+        "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+        "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4",
+        "issuer_commit": "aed8cddf801e580821c904d82c5cc66aca2ff7a1",
+        "issuer_run": 52245983881,
+        "ticket_sha256": "2965f90d883f9d07c9d86de4e5330603fc1ff68cdb2a2f2c044698542a9d78f7",
+        "verification_run": 52246253047,
+        "verification_commit": "600face9c3384a37c1b55eb233ad3bcbb737d4b0",
+        "verification_request_sha256": "4813f408047635912a057dc19af137754414be9ab5e52ed13c8eacac27b67e68"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/preview/v001/original.png",
+      "size": 1564268,
+      "sha256": "737e7e1d4e255459d5ef76759a312d18209f755ea6be3a4165c0ef6487cd35c8",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "AXzBJrXx.2Qqkgqb8uZgB2U_zN7ZprHF",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-rahab-king-of-ai/preview/v001/original.png",
+        "version_id": "AXzBJrXx.2Qqkgqb8uZgB2U_zN7ZprHF",
+        "bytes": 1564268,
+        "sha256": "737e7e1d4e255459d5ef76759a312d18209f755ea6be3a4165c0ef6487cd35c8",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "6d399901-bdb4-4d75-baba-119e364bcbd5",
+        "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+        "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4",
+        "issuer_commit": "7af2a9d8af93cc5d056ef953e6636e8b4221d4a9",
+        "issuer_run": 52261991961,
+        "ticket_sha256": "21069bfbac6ab5b051ba50dd9aa1864d1b8df4d9a5f2ec00e5a8896faedfcc43",
+        "verification_run": 52262312852,
+        "verification_commit": "e88bd351394d5bdb5133e785b849fa7f56273b4f",
+        "verification_request_sha256": "ad2b4b6b5a71ebc1d4d19f8850e2b256b2db02dc69764607888db4483794d4ee"
+      }
+    }
+  ],
+  "owner_review": "pending"
+}
