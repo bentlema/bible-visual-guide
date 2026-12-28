@@ -1,5 +1,17 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · Throughput rollout and next production turn
+
+**Publication remains next.** Continue the verified Rahab–king of Ai checkpoint at Achan’s labeled key, with four of ten assets verified. Retain all eight original receipts and the existing spent read. Piram and Japhia bring Adonizedek–Horam to four of eight. The third Joshua roster is untouched. Use the existing reviewed pair and individual publication paths for all three. Reconcile live heads, checks, outstanding work and the lock before acting.
+
+The [guide rollout](https://github.com/bentlema/bible-visual-guide/pull/65) follows [handoff checks](https://github.com/bentlema/bible-visual-guide/pull/63), [release preflight](https://github.com/bentlema/bible-visual-guide/pull/64) and [private publisher support](https://github.com/bentlema/bible-visual-guide-publisher/pull/19). Both repositories passed CI. Checked guide 31699d868cab967b1a058cc2f4ec6a976f8e1b13 and publisher 2f99251ecbb3eb0c005071d241cbb1672a0d74d6. The same hourly 000003 task remains enabled with one writer, its prior effort setting, all limits including 24 calls total, and explicit eight-person reviews. No release, artwork, AWS or billing change accompanied this engineering rollout.
+
+The [Piram and Japhia handoff](https://github.com/bentlema/bible-visual-guide/actions/runs/52222754684) took 13 seconds in Validate Visual Bible including startup, compared with [270 seconds previously](https://github.com/bentlema/bible-visual-guide/actions/runs/52215520345). The independent guard passed. [Release preflight](RELEASE-PREFLIGHT.md) checked 28 runs and 42 jobs in 34 GETs in a read-only rehearsal. Neither measurement predicts full-sheet time.
+
+Post-merge replay found that 7134829 inherited two valid originals but appeared as an extra transaction. [Guide #66](https://github.com/bentlema/bible-visual-guide/pull/66) and [publisher #20](https://github.com/bentlema/bible-visual-guide-publisher/pull/20) retain all real events and reject conflicting history. For paired scopes use `scripts/series_entry.py` in place of both direct producer and sheet commands per [series procedure](S3-SERIES.md). Never bypass a failed history check. The live metadata audit matched all 16 assets to 32 runs and 48 jobs. No production transaction was repeated.
+
+Use the [targeted checks](REVIEW-METADATA-CI.md) for eligible isolated active plans, receipts and full explicit decisions. [Review groups](REVIEW-GROUPS.md) and [four-portrait waves](PORTRAIT-FOUR.md) passed offline tests. Qualify those paths only on the next matching newly frozen release with all three new pins. Never retrofit current work. Record measured elapsed times and exact evidence on first use. Keep pairs if four cannot safely fit. Do not retry partial groups or infer approval.
+
 ## December 28, 2026 UTC · Piram and Japhia
 
 The run started at 03:54:43 UTC. Two native calls produced two exact original PNGs under the [shared charge](https://github.com/bentlema/bible-visual-guide/commit/14fce379c22f2bd0ee9f3d30434478c579e4c9ad). Both passed independent exact-version S3 readback. The complete pair took 691 seconds through confirmed idle. Plan at least 727 seconds for another pair.
