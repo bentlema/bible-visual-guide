@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "91aed73e-cc57-4696-91c3-d8dc052f5884",
+    "nonce": "4919f5a25e1e84ea9e18ec4d78d742e9bc60e358149eb7936d0b7a89202a4bcd",
+    "sha256": "a921752b112e3aebc8b51ef2b5e6e811d65fda6bea4b0c5810144ef01646b265",
+    "size": 3599866,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-adonizedek-horam",
+      "person_id": "adonizedek-king-of-jerusalem",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "5a82e25e0503b8096fb8f439b63d200ce7b498b2",
+    "source_sha256": "a038fb73558c6ad7d8a28307d97cd232021df1ce44ed9b50b19619b34efc833e"
+  },
+  "version_id": "iJafpn.jlEqtdM.h3zWjbZxkU4X5FlDA",
+  "issuer_commit": "5ff5e277ded13118315318c8977b4b6b9012c384",
+  "issuer_run": 52214014637,
+  "ticket_sha256": "5148db35acffd226574bca9a3576d0bf9000444cfb38d13424df7245f6babde7",
+  "s3_request_id": "XV1SZ976ES23WEXJ"
+}
