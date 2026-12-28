@@ -50,6 +50,7 @@ jobs:
           github.event_name == 'push' && github.ref == 'refs/heads/main' &&
           (steps.handoff.outputs.fast == 'yes' || startsWith(github.event.head_commit.message, 'S3 pair - ') ||
            startsWith(github.event.head_commit.message, 'S3 four - ') ||
+           startsWith(github.event.head_commit.message, 'S3 review - ') ||
            startsWith(github.event.head_commit.message, 'Verify review group ') ||
            (startsWith(github.event.head_commit.message, 'Verify ') &&
             contains(github.event.head_commit.message, ' review asset ')))
@@ -83,6 +84,17 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
           filter: blob:none
+      - name: Replay isolated plan, final receipt or complete owner decision
+        if: steps.packet.outputs.fast == 'yes' && startsWith(github.event.head_commit.message, 'S3 review - ')
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          set -euo pipefail
+          test "$(git show -s --format=%P HEAD)" = "$PUSH_BEFORE"
+          git diff --quiet --no-renames "$PUSH_BEFORE" HEAD -- . ':(exclude)production/portraits/keys/*/asset-plan.json' ':(exclude)production/portraits/keys/*/receipt.json' ':(exclude)production/portraits/keys/*/owner-decisions.json'
+          python3 -B scripts/validate_review_metadata.py
+          python3 -B -m unittest discover -s tests -p test_validate_review_metadata.py
+          python3 -B scripts/review_backlog.py --summary >> "$GITHUB_STEP_SUMMARY"
       - name: Validate the complete derived group and immutable prefix
         if: steps.packet.outputs.fast == 'yes' && startsWith(github.event.head_commit.message, 'Verify review group ')
         env:

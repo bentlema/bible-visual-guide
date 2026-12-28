@@ -6,6 +6,18 @@ The project turns the immutable KJV Pure Cambridge Edition into an illustrated r
 
 [Portrait intake through Malachi](../S3-SERIES.md#old-testament-portrait-intake) defines which books the Coordinator inventories. The active S3 manifest separately identifies which exact people may be produced. The [review backlog](../REVIEW-BACKLOG.md) tracks owner decisions across releases.
 
+## Throughput changes · December 27, 2026
+
+The existing hourly Coordinator retains one writer, the aggregate ceiling of 24 and separate eight-person owner reviews. The production contract is selected by exact release pins, even when new tools are present on main.
+
+1. [Handoff-only pushes](../S3-SERIES.md#sheet) validate the isolated addition and retain the independent guard.
+2. [Release preflight](../RELEASE-PREFLIGHT.md) reuses verified immutable history inside one run and refreshes live evidence.
+3. [Grouped publication](../REVIEW-GROUPS.md) reduces ten private and ten guide request commits to three each. All ten PUTs and version checks remain distinct.
+4. [Generation waves](../PORTRAIT-FOUR.md) reserve up to four identities with per-person preservation. Keep pairs when four do not fit.
+5. [Review metadata CI](../REVIEW-METADATA-CI.md) replays exact plans, final receipts and eligible owner decisions without restoring historical media.
+
+Existing Joshua releases retain their pinned pairs and single-asset route. Use fresh, reviewed dual-repository releases to activate groups and waves. Check the current handoff for live qualification. Do not count simulations toward production.
+
 ## System map
 
 ```mermaid
