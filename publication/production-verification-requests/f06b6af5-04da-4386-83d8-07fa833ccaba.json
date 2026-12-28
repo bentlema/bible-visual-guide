@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "f06b6af5-04da-4386-83d8-07fa833ccaba",
+    "nonce": "47f3f31489f6129ff2fea4780360a3155cf1be92a9c6ff37db1b6d9d120dc6c2",
+    "sha256": "9a3df1f392db68c8636da866c563b720b6146d419658800d41eee146cb0e0c71",
+    "size": 3588163,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-adonizedek-horam",
+      "person_id": "king-of-makkedah",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "3267127af40b93c452f97e946815b79e1a95786c",
+    "source_sha256": "26a8c4b507cbdaad109e187dcc3dfdb6d7a6e7a0c6abbd572833ef6e0c487dd4"
+  },
+  "version_id": "0MSNEeyGZkxsgVpJ_0p3lI1vHEo6SA3S",
+  "issuer_commit": "a9e74de0bcc5096c701abfbf380c1ce34b09c32d",
+  "issuer_run": 52245352110,
+  "ticket_sha256": "d1852ed50519c28527ecf0e5670601b797ac82b10131387fec6b37622249f1ac",
+  "s3_request_id": "7DYS417C10R5JTR4"
+}
