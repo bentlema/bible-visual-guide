@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "abd7356e-1acb-4f4b-92b2-92297d48e099",
+    "nonce": "cd503c3e1572df3f8f4f57d63677d5172d9048b44294c9a61a9642a06edd74a2",
+    "sha256": "d1eb1b64c1435f8321571865c3fa2e60b9b18abb18bc2fffc1395c932c007aa5",
+    "size": 3724410,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+      "person_id": "king-of-achshaph",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "9fa457b6f6ff90874ec33d444276df3a2d02baf0",
+    "source_sha256": "c78b6da978cbab66d1db92155fb08218f9bdcc660fd9e127da80c93306b90b92"
+  },
+  "version_id": "t5lBtkNhed4W4pZ2LvoXNFkqGcOKgGre",
+  "issuer_commit": "95d726b404e317e1957410fa5457f489348358c7",
+  "issuer_run": 52311615264,
+  "ticket_sha256": "c4912fbf08ce7cc7ccfe322638fad8df284d77c72e21881a8935190c231721ac",
+  "s3_request_id": "6GG9XHDW2XKZBF6Z"
+}
