@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "6025205b-cc1b-4887-b442-7a2c41700488",
+    "nonce": "9a3851eba19641400ccef5b0110db7810cacd916537754df4dfcb9c35012f453",
+    "sha256": "cfd7285ad60de0cb3b6ebfaa44d3b191f05e7e60a2cc497810e8d26606d9c44a",
+    "size": 3730557,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+      "person_id": "king-of-shimron",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "25481f4e9a2f868e28593f158030b60c72ac6e14",
+    "source_sha256": "0b0edf92d2c4aff7662a0de52c7463e7f1c20ca370e9b8a750c06d4436bcc596"
+  },
+  "version_id": "q0j4yFbO.ttTX02ilxH5oynBQpguB1nq",
+  "issuer_commit": "06e6793092280c59b2f9e719e3044c53c7f5e2bf",
+  "issuer_run": 52292187374,
+  "ticket_sha256": "1856405186caac8f41dfa4feafd924061ec7ae91b9657d256ee9b1a8034f8063",
+  "s3_request_id": "ACY11MDVBPMK2SFT"
+}
