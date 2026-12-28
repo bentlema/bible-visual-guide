@@ -1,6 +1,7 @@
 // Use in the Coordinator's JS tool context with only the authenticated GET connector.
 // One retry budget for the entire snapshot. No Git writes or credential handling.
-async function readCoordinatorLock(fetchGitHub, sleep = ms => new Promise(r => setTimeout(r, ms))) {
+async function readCoordinatorLock(fetchGitHub, sleep = ms => new Promise(r => setTimeout(r, ms)),
+                                   withLineage = false) {
   const base = "https://api.github.com/repos/bentlema/bible-visual-guide-publisher/";
   const retry = [5000, 10000, 20000];
   const seed = "52fb5fdacf94cf709028e35349d94ee3b091703f";
@@ -48,26 +49,60 @@ async function readCoordinatorLock(fetchGitHub, sleep = ms => new Promise(r => s
         (first?.parents == null || (Array.isArray(first.parents) && first.parents.length === c.parents.length &&
           first.parents.every((p,i) => p?.sha === c.parents[i].sha))), "Contradictory lock metadata");
     }
-    return {sha, tree: {sha: tree}, parents: c.parents.map(p => ({sha: p.sha})), message: data.message};
+    const entry = {sha, tree: {sha: tree}, parents: c.parents.map(p => ({sha: p.sha})), message: data.message};
+    if (withLineage) entry.committed_at = data.committer?.date;
+    return entry;
+  }
+  async function pairedRelease(current) {
+    if (current.sha !== seed && current.message.startsWith("000003 release ")) {
+      const previous = await commit(current.parents[0].sha);
+      requireOK(previous.message === current.message.replace(" release ", " acquire "),
+                "Unpaired lock release");
+    }
+    if (/^000003 v[23] /.test(current.message)) {
+      const prefix = current.message.slice(0, 10);
+      const state = JSON.parse(current.message.slice(10));
+      requireOK(state.parent === current.parents[0].sha, "Unbound ownership record");
+
+      if (state.state === "released") {
+        const prior = await commit(state.parent);
+        requireOK(prior.message.startsWith(prefix), "Unpaired ownership release");
+        const held = JSON.parse(prior.message.slice(10));
+        requireOK(held.parent === prior.parents[0].sha && held.state === "idle" &&
+          ["task", "run", "token", "started", "deadline", "guide", "publisher"].every(k =>
+            typeof state[k] === "string" && state[k] === held[k]), "Wrong release owner");
+        if (prefix === "000003 v3 ") {
+          requireOK(state.closing === true && typeof held.closing === "boolean" &&
+            "slot" in state && state.slot === held.slot && state.phase === "closeout" &&
+            state.transaction === "none", "Wrong release slot or phase");
+        }
+        return prior;
+      }
+    }
   }
   const head = await ref();
   const current = await commit(head);
-  if (head !== seed && current.message.startsWith("000003 release ")) {
-    const previous = await commit(current.parents[0].sha);
-    requireOK(previous.message === current.message.replace(" release ", " acquire "),
-              "Unpaired lock release");
-  }
-  if (current.message.startsWith("000003 v2 ")) {
+  let prior = await pairedRelease(current);
+  if (withLineage && current.message.startsWith("000003 v3 ")) {
+    const prefix = "000003 v3 ";
     const state = JSON.parse(current.message.slice(10));
-    requireOK(state.parent === current.parents[0].sha, "Unbound ownership record");
-    if (state.state === "released") {
-      const prior = await commit(state.parent);
-      requireOK(prior.message.startsWith("000003 v2 "), "Unpaired ownership release");
-      const held = JSON.parse(prior.message.slice(10));
-      requireOK(held.parent === prior.parents[0].sha && held.state === "idle" &&
-        ["task", "run", "token", "started", "deadline", "guide", "publisher"].every(k =>
-          typeof state[k] === "string" && state[k] === held[k]), "Wrong release owner");
+    // Fetch only on a clock discrepancy or an explicit health audit. The Python
+    // policy checks the full transition order, acquisition time and scheduler data.
+    current.lineage = [];
+    let tip = state;
+    while (!(tip.state === "idle" && tip.phase === "preflight" && tip.transaction === "none")) {
+      requireOK(current.lineage.length < 128, "Missing acquisition");
+      const entry = prior || await commit(tip.parent);
+      prior = null;
+      requireOK(entry.message.startsWith(prefix), "Mixed lock history");
+      tip = JSON.parse(entry.message.slice(10));
+      requireOK(tip.parent === entry.parents[0].sha &&
+        ["task", "run", "token", "started", "deadline", "slot"].every(k => tip[k] === state[k]),
+        "Changed ownership in lock history");
+      current.lineage.push(entry);
     }
+    current.boundary = await commit(tip.parent);
+    await pairedRelease(current.boundary);
   }
   requireOK(await ref() === head, "Lock changed during lookup");
   return current;

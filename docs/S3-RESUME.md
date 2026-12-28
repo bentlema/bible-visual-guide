@@ -12,7 +12,7 @@ Example (UTC, rounded to seconds). A 17:18:26 scheduled run starting at 17:02:41
 
 Before starting, check task history, live heads, branches, handoff, open requests and receipts. Do not overlap another writer. Claim the private publisher ref `refs/heads/coordination/000003` as follows. This dedicated ref never triggers production. Do not merge it into main.
 
-The [run-bound procedure](COORDINATOR-RECOVERY.md) governs new lock transitions. It replaces the legacy transition commands below when enabled for 000003. Never switch protocols during a run. The old helper validates historical transitions only after cutover. Use the [transaction recovery checks](TRANSACTION-RECOVERY.md) before new work.
+The [run-bound procedure](COORDINATOR-RECOVERY.md) governs new lock transitions. Use v3 for new acquisitions and the [fenced closeout helper](../scripts/close_coordinator.js) at the final verified boundary. A later scheduler start cannot restart the clock or transfer ownership. Never switch protocols during a run. The legacy helper validates historical transitions only. Use the [transaction recovery checks](TRANSACTION-RECOVERY.md) before new work.
 
 ### Legacy lock format
 

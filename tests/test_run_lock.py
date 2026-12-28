@@ -209,3 +209,152 @@ class RunLockTests(unittest.TestCase):
                 with self.subTest(action=action, key=key):
                     self.reject(action, proof=dict(valid, **{key: value}))
                     self.reject(action, proof={k: v for k, v in valid.items() if k != key})
+
+    def advance_with_history(self, action, **kwargs):
+        old = copy.deepcopy(self.bundle["commit"])
+        self.move(action, **kwargs)
+        record = self.bundle["commit"]
+        if action == "acquire":
+            record["committed_at"] = "2026-12-27T14:55:01Z"
+            record["lineage"] = []
+            record["boundary"] = old
+        else:
+            lineage = old.pop("lineage")
+            record["boundary"] = old.pop("boundary")
+            record["lineage"] = [old, *lineage]
+
+    def changed_start(self):
+        self.advance_with_history("acquire")
+        self.advance_with_history("begin", phase="metadata", transaction="joshua-handoff",
+                                  now="2026-12-27T15:16:01Z")
+        r, = self.bundle["task"]["run_details"]["run_history"]["runs"]
+        r["started_at"] = "2026-12-27T15:18:40.104533Z"
+        self.bundle.update(now="2026-12-27T15:18:41Z", guide="e"*40)
+        self.bundle["proof"] = proof(self.bundle)
+        return r
+
+    def test_later_observation_latches_closeout_and_preserves_original_budget(self):
+        from run_lock import decode
+        row = self.changed_start()
+        original = decode(self.bundle["commit"])
+        for action in ("heartbeat", "begin", "recover", "acquire", "release", "check"):
+            self.reject(action)
+        self.reject("idle", token=str(uuid.uuid4()))
+        self.reject("idle", owned_sha="0"*40)
+        self.reject("idle", proof=dict(proof(self.bundle), unresolved=["ticket"]))
+        self.advance_with_history("idle")
+        self.assertTrue(decode(self.bundle["commit"])["closing"])
+        # Even a later reversion of the scheduler field cannot reopen this owner.
+        changed = row["started_at"]
+        row["started_at"] = original["started"]
+        self.reject("begin", now="2026-12-27T15:18:42Z")
+        row["started_at"] = changed
+        self.advance_with_history("release", now="2026-12-27T15:18:45Z")
+        final = decode(self.bundle["commit"])
+        for k in ("run", "token", "started", "deadline", "slot"):
+            self.assertEqual(original[k], final[k])
+        self.assertEqual(final["state"], "released")
+        self.assertEqual(final["deadline"], "2026-12-27T15:21:44+00:00")
+
+    def test_drift_requires_single_slot_and_complete_exact_chain(self):
+        from run_lock import decode, encode
+        r = self.changed_start()
+        c = self.bundle["commit"]
+        self.reject("idle", commit=dict(c, lineage=[]))
+        self.reject("idle", commit=dict(c, boundary=dict(c["boundary"], sha="f"*40)))
+        first, = c["lineage"]
+        for change in (dict(sha="0"*40), dict(committed_at="2026-12-27T15:19:01Z"),
+                       dict(tree=dict(sha="3"*40)), dict(parents=[])):
+            self.reject("idle", commit=dict(c, lineage=[dict(first, **change)]))
+        for change in (dict(token=str(uuid.uuid4())), dict(run=str(uuid.uuid4())),
+                       dict(slot="2026-12-27T15:18:27+00:00"), dict(phase="pair"),
+                       dict(guide="1"*40), dict(closing=True)):
+            bad = dict(first, message=encode(dict(decode(first), **change)))
+            self.reject("idle", commit=dict(c, lineage=[bad]))
+        runs = self.bundle["task"]["run_details"]["run_history"]["runs"]
+        runs.append(dict(r, id=str(uuid.uuid4()), recorded_status="completed",
+                         scheduled_for="2026-12-27T14:18:26Z",
+                         started_at="2026-12-27T14:42:00Z", completed_at="2026-12-27T15:01:00Z"))
+        self.reject("idle")
+        runs.pop()
+        for start in ("2026-12-27T14:54:43Z","2026-12-27T14:55:00Z","2026-12-27T15:22:00Z"):
+            r["started_at"] = start
+            self.reject("idle", now="2026-12-27T15:23:00Z")
+        r["started_at"] = "2026-12-27T14:54:44Z"
+        r["scheduled_for"] = "2026-12-27T15:18:27Z"
+        self.reject("idle")
+
+    def test_new_occurrence_cannot_adopt_busy_even_with_exact_clock_proof(self):
+        self.changed_start()
+        self.successor()
+        current, old = self.bundle["task"]["run_details"]["run_history"]["runs"]
+        old["completed_at"] = "2026-12-27T15:19:57Z"
+        self.reject("recover")
+        self.reject("acquire")
+        self.reject("idle", owned_sha=self.bundle["commit"]["sha"])
+
+    def test_terminal_idle_clock_drift_requires_proof_and_new_slot(self):
+        self.changed_start()
+        self.advance_with_history("idle")
+        self.successor()
+        current, old = self.bundle["task"]["run_details"]["run_history"]["runs"]
+        old["completed_at"] = "2026-12-27T15:19:57Z"
+        self.reject("recover", proof=dict(proof(self.bundle), active_jobs=["issuer"]))
+        self.reject("recover", commit=dict(self.bundle["commit"], lineage=[]))
+        original = current["scheduled_for"]
+        current["scheduled_for"] = old["scheduled_for"]
+        self.reject("recover")
+        current["scheduled_for"] = original
+        self.move("recover")
+
+    def test_v2_release_is_a_read_only_bridge(self):
+        from run_lock import decode, encode
+        self.move("acquire")
+        self.move("release")
+        c = self.bundle["commit"]
+        v2 = decode(c)
+        del v2["slot"], v2["closing"]
+        c["message"] = encode(v2)
+        self.assertTrue(c["message"].startswith("000003 v2 "))
+        self.successor()
+        self.move("acquire")
+        self.assertTrue(self.bundle["commit"]["message"].startswith("000003 v3 "))
+
+    def test_no_new_budget_from_repeated_slot_even_with_fresh_id(self):
+        self.move("acquire")
+        self.move("release")
+        self.successor()
+        current, old = self.bundle["task"]["run_details"]["run_history"]["runs"]
+        current.update(scheduled_for=old["scheduled_for"], started_at="2026-12-27T15:18:40Z")
+        self.reject("acquire", now="2026-12-27T15:18:50Z")
+
+    def test_missing_or_ambiguous_current_slot_stops_before_acquisition(self):
+        runs = self.bundle["task"]["run_details"]["run_history"]["runs"]
+        runs.append(dict(runs[0], id=str(uuid.uuid4()), recorded_status="completed",
+                         completed_at="2026-12-27T14:54:47Z"))
+        self.reject("acquire")
+        runs.pop()
+        del runs[0]["scheduled_for"]
+        self.reject("acquire")
+
+    def test_read_only_effect_check_binds_current_transaction(self):
+        self.move("acquire")
+        self.reject("check")
+        self.move("begin", phase="slot", transaction="one")
+        self.assertEqual(propose(self.bundle, "check"),
+                         dict(action="check", owned_sha=self.bundle["owned_sha"],
+                              deadline="2026-12-27T15:21:44+00:00"))
+        self.reject("check", transaction="another")
+        self.reject("check", now="2026-12-27T15:21:44Z")
+        self.reject("check", owned_sha="3"*40)
+
+    def test_health_uses_anchored_clock_without_granting_ownership(self):
+        import coordinator_health
+        row = self.changed_start()
+        row.update(recorded_status="completed", completed_at="2026-12-27T15:19:57Z")
+        task = dict(self.bundle["task"], clock_commit=self.bundle["commit"])
+        log = [(coordinator_health.utc("2026-12-27T15:14:18Z"), "verification_requests")]
+        report = coordinator_health.summarize(task, True, lambda since: log)
+        self.assertEqual(report["windows"][0]["verification_requests"], 1)
+        self.assertIn("scheduler_start", report["windows"][0])
+        self.reject("idle")
