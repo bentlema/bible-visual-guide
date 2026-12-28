@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "4aa7968c-6d70-4e78-82d5-4c5fa378cf71",
+    "nonce": "a15ccfc336bc88b002036022ffb5bd8d78b7f2c384df59c4a12b929bc7c4b4f2",
+    "sha256": "dd5fc4913cb883debe1489a6accce784e6c8e1b953a31fc006c46fa68f102d0f",
+    "size": 3088310,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-adonizedek-horam",
+      "asset_id": "piram-king-of-jarmuth-key",
+      "creative_version": 1
+    },
+    "source_commit": "e13bffde0e2a2d4da941141fbab6d102bc254612",
+    "source_sha256": "4c58b56003d4690c304b0d9c4af30d0ebc06dba69c09c871822ce7e6b154a2ea"
+  },
+  "version_id": "JJ2pG7HbQlyUOa6EMpoPCWUN2QSxUawA",
+  "issuer_commit": "c75561d495ed7aa1b735ec6005f579aac5ef78d9",
+  "issuer_run": 52301367382,
+  "ticket_sha256": "d658ee9d03b76e40d1dd2ccba61e29ea91e79f27544819a6d9db920cff322085",
+  "s3_request_id": "BRF6MYTJR9BQN7AE"
+}
