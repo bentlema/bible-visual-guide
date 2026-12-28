@@ -1,5 +1,19 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · Joshua third sheet at 7 of ten verified assets
+
+000003 started at 22:54:43 UTC. Entry found a paired lock release, green heads and matching manifests. All three private Joshua checkpoints restored ten planned outputs each. The cold release audit matched 48 assets, 96 runs and 144 jobs. The harmless private transport receipt and regional HEAD passed. All 24 Joshua originals were already verified.
+
+| Labeled key | Issuer | Independent readback | Guide request | Begin through verified idle |
+| --- | --- | --- | --- | --- |
+| king-of-achshaph-key | [52404629847](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52404629847) | [52404968269](https://github.com/bentlema/bible-visual-guide/actions/runs/52404968269) | [b9997cad](https://github.com/bentlema/bible-visual-guide/commit/b9997cad78e4b7b35f6bd49822386ae2e38db2a0) | 256 s |
+| king-of-geder-key | [52405383949](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52405383949) | [52405716297](https://github.com/bentlema/bible-visual-guide/actions/runs/52405716297) | [3ddb570c](https://github.com/bentlema/bible-visual-guide/commit/3ddb570c8b05f3b49c07e82e9700053c2825be70) | 244 s |
+| king-of-hormah-key | [52406051563](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52406051563) | [52406338629](https://github.com/bentlema/bible-visual-guide/actions/runs/52406338629) | [3959c087](https://github.com/bentlema/bible-visual-guide/commit/3959c087a1ad200aa0167b517c6fffef6855c5d3) | 268 s |
+
+Each key used one conditional PUT. The dedicated sheet validation and guard passed on each guide SHA, with historical rehearsal skipped. The consolidated lookup missed an earlier verifier during the Hormah audit. Full per-scope recovery and direct workflow checks supplied the closing evidence. The final production audit matched 51 assets, 102 runs and 153 jobs. Zero portrait charges, generation calls or batch reads. Publisher main is ecaa04d4c76494253516c84dba2a5df6494ffb4e. Resume the same private checkpoint at `king-of-adullam-key`. Reserve at least 330 seconds per single slot plus closeout. Preserve Joshua 16 as the intake boundary.
+
+One finalized comparison remains pending for Adonizedek, Hoham, Piram, Japhia, Debir king of Eglon, the king of Makkedah, the king of Libnah and Horam. Its private comparison matched the final receipt. Mark’s recorded Rahab through king of Ai approval at c93e1077 passed the decision replay and guard.
+
 ## December 28, 2026 UTC · Four keys published for King of Debir through King of Adullam
 
 000003 started at 21:54:44 UTC. The prior lock had a paired release. Both main heads were green and the matching release was unchanged. The cold audit matched 45 assets, 90 issuer and verifier runs and 135 jobs. The three private checkpoint archives each restored all ten planned outputs. The regional HEAD and private transport probe passed. All 24 Joshua originals were already verified. This occurrence made zero generation calls and spent no new batch read.
