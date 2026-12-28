@@ -7,6 +7,7 @@ import secrets
 import sys
 import uuid
 
+import series_entry
 import series_producer as producer
 import series_protocol as protocol
 import series_sheet as sheet
@@ -53,10 +54,9 @@ def replay(events, packet):
 
 def state(packet):
     if not enabled(packet):
-        return producer.state(packet)
+        return series_entry.state(packet)
     require(git("rev-parse", "--is-shallow-repository") == "false", "Full history required")
-    revisions = git("rev-list", "--reverse", "--full-history", "HEAD", "--",
-                    packet.BASE + "/charges", packet.BASE + "/receipts").splitlines()
+    revisions = series_entry.history("HEAD", [packet.BASE + "/charges", packet.BASE + "/receipts"])
     for rev in revisions:
         require(protocol.match(protocol.SHA40, git("show", "-s", "--format=%P", rev))
                 and git("show", "-s", "--format=%s", rev).startswith(SUBJECT), "Wrong wave commit")

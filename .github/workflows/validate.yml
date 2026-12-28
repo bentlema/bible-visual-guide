@@ -123,7 +123,7 @@ jobs:
         run: |
           set -euo pipefail
           python3 -B scripts/portrait_four.py legacy-check "$GITHUB_SHA"
-          python3 -B scripts/s3_pair.py validate "$BEFORE" "$GITHUB_SHA"
+          python3 -B scripts/series_entry.py validate "$BEFORE" "$GITHUB_SHA"
           python3 -B -m unittest discover -s tests -p test_production_packet_history.py
       - name: Install portrait image decoders
         if: steps.packet.outputs.fast != 'yes'

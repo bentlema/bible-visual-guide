@@ -265,7 +265,7 @@ def main():
             check(scope)
         # Extend only the next reviewed freeze. The current release and its
         # frozen v1 source files must stay byte-identical during production.
-        extra = ["review_group", "verify_review_group", "portrait_four"]
+        extra = ["review_group", "verify_review_group", "portrait_four", "series_entry"]
         previous = series_release.TOOLS
         try:
             series_release.TOOLS = previous + extra
