@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "837cab85-0be5-4ba6-97b8-3209332fd843",
+    "nonce": "58b7bf90b6c8488e8f38ed414a0b42b6c55c14c588b9cb57833f79d581174f60",
+    "sha256": "2128023850175dfbead1b4d56333fb676ee26c8f82491c67ef025d5fa81efca9",
+    "size": 3564483,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+      "person_id": "king-of-adullam",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "ba45992168fe8e92e6478fbdef65a16d3d9e102b",
+    "source_sha256": "2555ad55c7e5c3c5318f5ed8f87f40ed9ae232e0c9280f2e102ca89387275abc"
+  },
+  "version_id": "XQgJj5mfoQhujjl6FJn5ayxFadpX05Jb",
+  "issuer_commit": "0cdc45bd1b524616d1fcc32872dc48abcf30c640",
+  "issuer_run": 52375936870,
+  "ticket_sha256": "39ca4b39bab49d4e7cc9938373bb930d07e96ffa7ee5f6afb9f9337ffe745677",
+  "s3_request_id": "S44GVJ54PVVXC4A0"
+}
