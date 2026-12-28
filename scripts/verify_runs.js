@@ -88,3 +88,151 @@ async function verifyRuns(fetchGitHub, verified) {
   return {assets:n, runs:2*n, jobs:3*n, reads:4*n, advisory_only:true};
 }
 if (typeof module !== "undefined") module.exports = verifyRuns;
+
+// One advisory release snapshot from scripts/release_preflight.py. Pages cache only
+// this call's authenticated run metadata. Always inspect every live job again.
+async function verifyRelease(fetchGitHub, snapshot, scopes) {
+  const guide = "bentlema/bible-visual-guide", publisher = guide + "-publisher";
+  const base = "https://api.github.com/repos/";
+  const sha = value => typeof value === "string" && /^[0-9a-f]{40}$/.test(value);
+  const check = (ok, why) => { if (!ok) throw new Error(why); };
+  const g = snapshot?.guide_head, p = snapshot?.publisher_head;
+  check(sha(g) && sha(p) && snapshot.schema === 1 && snapshot.advisory_only === true &&
+        typeof snapshot.manifest_sha256 === "string" && /^[0-9a-f]{64}$/.test(snapshot.manifest_sha256) &&
+        Array.isArray(scopes) && scopes.length >= 1 && scopes.length <= 3 &&
+        new Set(scopes).size === scopes.length && Array.isArray(snapshot.scopes) &&
+        snapshot.scopes.length === scopes.length, "Incomplete release");
+  const seen = new Set(), items = [];
+  for (const [i, scope] of scopes.entries()) {
+    const row = snapshot.scopes[i];
+    check(typeof scope === "string" && /^[0-9]{8}-[a-z0-9]+-[a-z0-9-]+$/.test(scope)
+          && row?.scope === scope && row.guide_head === g && row.publisher_head === p
+          && row.advisory_only === true && Array.isArray(row.verified) && row.verified.length <= 18
+          && Number.isInteger(row.saved) && row.saved >= 0 && row.saved <= 8 && row.saved === row.charged
+          && row.saved === Math.min(row.verified.length, 8)
+          && row.verified_assets === row.verified.length - row.saved, "Incomplete scope");
+    for (const source of row.verified) {
+      const item = {};
+      for (const role of ["issuer", "verification"]) {
+        const id = source?.[role + "_run"], commit = source?.[role + "_commit"];
+        check(Number.isSafeInteger(id) && id > 0 && sha(commit) && !seen.has(id) && !seen.has(commit),
+              "Invalid or duplicate release evidence");
+        seen.add(id);
+        seen.add(commit);
+        item[role + "_run"] = id;
+        item[role + "_commit"] = commit;
+      }
+      items.push(item);
+    }
+  }
+
+  let reads = 0;
+  const get = request => { reads++; return fetchGitHub(request); };
+  async function drain(promises) {
+    const results = await Promise.allSettled(promises);
+    const failed = results.find(r => r.status === "rejected");
+    if (failed) throw failed.reason;
+  }
+  async function read(url, label) {
+    try {
+      const reply = await get({url});
+      if (reply?.isError || typeof reply?.structuredContent?.content !== "string") throw new Error();
+      return JSON.parse(reply.structuredContent.content);
+    } catch {
+      throw new Error(label + " unavailable");
+    }
+  }
+  const repos = [[guide, g], [publisher, p]];
+  async function heads() {
+    await drain(repos.map(async ([repo, expected]) => {
+      const ref = await read(base + repo + "/git/ref/heads/main", "Main ref");
+      check(ref?.ref === "refs/heads/main" && ref.object?.type === "commit" && ref.object.sha === expected,
+            "Main changed during preflight");
+    }));
+  }
+  await heads();
+  const cache = new Map();
+  const url = (repo, id) => base + repo + "/actions/runs/" + id;
+  if (items.length > 1) {
+    await drain(repos.map(async ([repo]) => {
+      // Never use page membership to infer absence. Older runs use direct GETs.
+      const page = await read(base + repo + "/actions/runs?branch=main&event=push&per_page=100", "Run page");
+      check(Array.isArray(page?.workflow_runs) && Number.isSafeInteger(page.total_count) &&
+            page.workflow_runs.length === Math.min(100, page.total_count), "Incomplete run page");
+      for (const run of page.workflow_runs) {
+        check(Number.isSafeInteger(run?.id) && run.id > 0 && !cache.has(url(repo, run.id)),
+              "Ambiguous run page");
+        if (seen.has(run.id)) cache.set(url(repo, run.id), JSON.stringify(run));
+      }
+    }));
+  }
+  function fresh(request) {
+    const content = cache.get(request.url);
+    return content ? {structuredContent:{content}} : get(request);
+  }
+  // Each page hit still costs two job GETs per asset. Any miss reserves all four.
+  const hit = item => cache.has(url(publisher, item.issuer_run)) && cache.has(url(guide, item.verification_run));
+  for (let i = 0; i < items.length;) {
+    const width = hit(items[i]) && items[i+1] && hit(items[i+1]) ? 2 : 1;
+    const batch = items.slice(i, i + width);
+    await drain(batch.map(async (item, k) => {
+      try { await verifyRuns(fresh, [item]); }
+      catch (error) { throw new Error("Release item " + (i+k+1) + " " + error.message); }
+    }));
+    i += width;
+  }
+  await heads();
+  return {assets:items.length, runs:2*items.length, jobs:3*items.length, reads, advisory_only:true};
+}
+if (typeof module !== "undefined") module.exports.release = verifyRelease;
+
+// Optional in-process accelerator for the immutable portion of a prior complete
+// survey. The caller must still reconcile the listed changes and every live
+// job, stage, ref, read, hold and effect before declaring another boundary.
+function historyWindow(fetchGitHub) {
+  const guide = "bentlema/bible-visual-guide";
+  const sha = x => typeof x === "string" && /^[a-f0-9]{40}$/.test(x);
+  const pattern = [
+    /^(?:publication\/production-verification-requests\/[0-9a-f-]{36}|production\/portraits\/(?:keys\/[a-z0-9-]+\/(?:asset-plan|receipt)|[a-z0-9-]+\/(?:charges|receipts)\/[a-z0-9-]+))\.json$/,
+    /^requests\/(?:production-tickets|batch-read)\/[0-9a-f-]{36}\.json$/
+  ];
+  let base;
+  const key = report => [report.guide_head, report.publisher_head, report.manifest_sha256];
+  return {
+    // Call only after the complete independent audit succeeded, never for a hold.
+    remember(report) {
+      const [g,p,m] = key(report);
+      if (!sha(g) || !sha(p) || typeof m !== "string" || !/^[0-9a-f]{64}$/.test(m) ||
+          report.schema !== 1 || report.advisory_only !== true) throw Error("Invalid baseline");
+      base = [g,p,m];
+    },
+    async changes(report) {
+      const prior = base;
+      base = undefined; // Never retain a failed, interrupted or unconfirmed window.
+      const next = key(report);
+      const full = {full:true, advisory_only:true};
+      if (!prior || next[2] !== prior[2] || !next.slice(0,2).every(sha)) return full;
+      const changes = [[], []];
+      try {
+        for (const i of [0,1]) {
+          let head = next[i];
+          while (head !== prior[i]) {
+            if (changes[i].length >= 8) return full;
+            const repo = guide + (i ? "-publisher" : "");
+            const r = await fetchGitHub({url:"https://api.github.com/repos/"+repo+"/commits/"+head});
+            if (r?.isError) return full;
+            const c = JSON.parse(r.structuredContent.content);
+            if (c.sha !== head || c.parents?.length !== 1 || !sha(c.parents[0].sha) ||
+                !Array.isArray(c.files) || !c.files.length || c.files.length > (i ? 1 : 4) ||
+                !c.files.every(f => f.status === "added" && sha(f.sha) && pattern[i].test(f.filename)))
+              return full;
+            changes[i].unshift({head, additions:c.files.map(f => [f.filename, f.sha])});
+            head = c.parents[0].sha;
+          }
+        }
+      } catch { return full; }
+      return {full:false, advisory_only:true, guide:changes[0], publisher:changes[1]};
+    }
+  };
+}
+if (typeof module !== "undefined") module.exports.historyWindow = historyWindow;
