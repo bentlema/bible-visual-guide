@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "adonizedek-king-of-jerusalem",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-adonizedek-horam-adonizedek-king-of-jerusalem-v1",
+  "charge_sha256": "a038fb73558c6ad7d8a28307d97cd232021df1ce44ed9b50b19619b34efc833e",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/5a82e25e0503b8096fb8f439b63d200ce7b498b2",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/adonizedek-king-of-jerusalem/mature-adult/v001/original.png",
+    "version_id": "iJafpn.jlEqtdM.h3zWjbZxkU4X5FlDA",
+    "bytes": 3599866,
+    "sha256": "a921752b112e3aebc8b51ef2b5e6e811d65fda6bea4b0c5810144ef01646b265",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/adonizedek-king-of-jerusalem/mature-adult/v001/original.png",
+    "version_id": "iJafpn.jlEqtdM.h3zWjbZxkU4X5FlDA",
+    "bytes": 3599866,
+    "sha256": "a921752b112e3aebc8b51ef2b5e6e811d65fda6bea4b0c5810144ef01646b265",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "91aed73e-cc57-4696-91c3-d8dc052f5884",
+    "source_commit": "5a82e25e0503b8096fb8f439b63d200ce7b498b2",
+    "source_sha256": "a038fb73558c6ad7d8a28307d97cd232021df1ce44ed9b50b19619b34efc833e",
+    "issuer_commit": "5ff5e277ded13118315318c8977b4b6b9012c384",
+    "issuer_run": 52214014637,
+    "ticket_sha256": "5148db35acffd226574bca9a3576d0bf9000444cfb38d13424df7245f6babde7",
+    "verification_run": 52214199794,
+    "verification_commit": "c92ae30783d849f4cf4daecd177187929a3280b4",
+    "verification_request_sha256": "46fddd02687949c9e7ba984663d277ca313eb37585851b39285bb4334812e62a"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T03:05:49.512460+00:00"
+}
