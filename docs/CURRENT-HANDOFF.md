@@ -1,5 +1,19 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · Adonizedek, Hoham and the mother of Rahab’s key
+
+Two native calls produced two intact PNG originals. The shared [pair charge](https://github.com/bentlema/bible-visual-guide/commit/5a82e25e0503b8096fb8f439b63d200ce7b498b2) passed the guard and S3 metadata validation before dispatch. Both receipts are on main. The full pair took 591 seconds through confirmed idle. Retain the longer 727-second pair allowance for planning.
+
+| Original | Private issuer | Independent exact-version readback | Guide receipt |
+| --- | --- | --- | --- |
+| Adonizedek, king of Jerusalem | [52214014637](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52214014637) | [52214199794](https://github.com/bentlema/bible-visual-guide/actions/runs/52214199794) | [db0e976](https://github.com/bentlema/bible-visual-guide/commit/db0e97641859644b01c882de9e4185362b77050d) |
+| Hoham, king of Hebron | [52214465438](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52214465438) | [52214648771](https://github.com/bentlema/bible-visual-guide/actions/runs/52214648771) | [5f401a8](https://github.com/bentlema/bible-visual-guide/commit/5f401a89427e5294c95cb25f292455ebf992fcbc) |
+
+The existing Rahab–king of Ai checkpoint restored all ten files against the plan. Four review assets now have independently verified versions. This run published the mother of Rahab’s labeled key once. The [issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52214996018), [independent readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52215235913) and [sheet validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52215235903) passed. The sheet-specific step ran and the historical rehearsal was skipped. Full slot time was 205 seconds. No new batch read or sheet build. The run started at 02:54:44 UTC. The last production heads were guide `9ea62a84d1550466e5761c90583ddb96df68025b` and publisher `19daf03f2c8245b84093393259af31ef0a285682`.
+
+**Originals have the next turn when they fit.** Piram, king of Jarmuth, and Japhia, king of Lachish, are next in the Adonizedek–Horam roster (2/8 saved). The third Joshua roster has zero charges. For publication restore the existing first Joshua checkpoint and proceed at `achan-son-of-carmi-key` after reconciling the four verified keys. Both Numbers 34 approval sets remain bound to their receipts. The combined owner review list is empty.
+
+
 ## December 28, 2026 UTC · Joshua review keys
 
 The restored Rahab through king of Ai checkpoint matched the published plan for all ten files. 3 of ten derived assets now have independent exact-version readback. The other assets remain in the existing private checkpoint. Both Numbers 34 eight-person approval sets remain bound to their respective final receipts. The combined owner inbox is empty.
