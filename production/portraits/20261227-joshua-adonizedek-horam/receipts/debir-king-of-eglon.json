@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "debir-king-of-eglon",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-adonizedek-horam-debir-king-of-eglon-v1",
+  "charge_sha256": "d4d90b4779f076c022a456b1e04fa4088917ff6c87b99daffdea48dc989e5aad",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/3267127af40b93c452f97e946815b79e1a95786c",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/debir-king-of-eglon/mature-adult/v001/original.png",
+    "version_id": "spXAarcDkHUP6HtCWWKIkHXlfkM4X4iZ",
+    "bytes": 3523669,
+    "sha256": "39eeaad950e2309f9b28b917f91a049f6c1b34668dd43cb01710b3df874fa2e2",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/debir-king-of-eglon/mature-adult/v001/original.png",
+    "version_id": "spXAarcDkHUP6HtCWWKIkHXlfkM4X4iZ",
+    "bytes": 3523669,
+    "sha256": "39eeaad950e2309f9b28b917f91a049f6c1b34668dd43cb01710b3df874fa2e2",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "b48b776c-e64e-4654-99ad-2db363488403",
+    "source_commit": "3267127af40b93c452f97e946815b79e1a95786c",
+    "source_sha256": "d4d90b4779f076c022a456b1e04fa4088917ff6c87b99daffdea48dc989e5aad",
+    "issuer_commit": "fa06fdd334292aa63a2559f56ff6adfe367b9140",
+    "issuer_run": 52244712520,
+    "ticket_sha256": "35741eae20e7ead9d7ef8f86392265a97da787dd53a7e3443ed6d23bd0a8e14a",
+    "verification_run": 52244968383,
+    "verification_commit": "9627b429592d40878d42316d69e6d809e84bd0a4",
+    "verification_request_sha256": "de603c3680cd042fd1253b25a49ed5f8c6c7411ef6a2946fa46f8782491f9358"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T07:07:46.391740+00:00"
+}
