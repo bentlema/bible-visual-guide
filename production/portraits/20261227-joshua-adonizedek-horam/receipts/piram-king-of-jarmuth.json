@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "piram-king-of-jarmuth",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-adonizedek-horam-piram-king-of-jarmuth-v1",
+  "charge_sha256": "9224e5d09f12b95817050e24b11df623647e34c3f674cf2adc4e3d7ecb99a290",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/14fce379c22f2bd0ee9f3d30434478c579e4c9ad",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/piram-king-of-jarmuth/mature-adult/v001/original.png",
+    "version_id": "jVPEIpPxX_6mkKckIsV3Mn5muT9PfACc",
+    "bytes": 3408703,
+    "sha256": "dcbf6cdcf42c4fed07606077bda43aad144a6a40f8291fa568c0dce88a567f33",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/piram-king-of-jarmuth/mature-adult/v001/original.png",
+    "version_id": "jVPEIpPxX_6mkKckIsV3Mn5muT9PfACc",
+    "bytes": 3408703,
+    "sha256": "dcbf6cdcf42c4fed07606077bda43aad144a6a40f8291fa568c0dce88a567f33",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "88d2783c-232e-49cb-b42f-19fc720d759d",
+    "source_commit": "14fce379c22f2bd0ee9f3d30434478c579e4c9ad",
+    "source_sha256": "9224e5d09f12b95817050e24b11df623647e34c3f674cf2adc4e3d7ecb99a290",
+    "issuer_commit": "7db1d8251cef2ae306538f2721b6163a0e009868",
+    "issuer_run": 52221633568,
+    "ticket_sha256": "5df7cbe13e49011b757be538663952b17c00d3262b3f32146dfbbcd49429570d",
+    "verification_run": 52221894864,
+    "verification_commit": "53fd215538f66651ebff887ded33cd2930520de5",
+    "verification_request_sha256": "588106d00f1b32fdb132e6945b2eca555c58a85bf2785d14ddc6529ac16aa6de"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T04:08:51.296200+00:00"
+}
