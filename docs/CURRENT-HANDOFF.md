@@ -1,5 +1,23 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · Joshua labeled keys verified through Japhia
+
+000003 started at 12:54:53 UTC. Both repository heads passed CI and the release manifests matched. Both private Joshua archives restored all ten outputs against their pinned plans. The private Rahab comparison also matched its checkpoint byte for byte. The regional HEAD and harmless private transport artifact passed. Cold reconciliation matched 31 saved assets to 62 runs and 93 jobs.
+
+3 labeled keys from the Adonizedek–Horam checkpoint each had one private ticket, one conditional PUT, a successful derived-request validation with historical rehearsal skipped, a successful independent guard and an exact-version readback. Elapsed times include the return to verified idle.
+
+| Labeled key | Private issuer | Independent verifier | Elapsed |
+| --- | --- | --- | --- |
+| Hoham, king of Hebron | [52300639025](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52300639025) | [52300944824](https://github.com/bentlema/bible-visual-guide/actions/runs/52300944824) | 254 seconds |
+| Piram, king of Jarmuth | [52301367382](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52301367382) | [52301668988](https://github.com/bentlema/bible-visual-guide/actions/runs/52301668988) | 208 seconds |
+| Japhia, king of Lachish | [52301970049](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52301970049) | [52302261199](https://github.com/bentlema/bible-visual-guide/actions/runs/52302261199) | 207 seconds |
+
+Adonizedek–Horam now has 4 of ten published assets. Resume the same private checkpoint at debir-king-of-eglon-key. The final release replay matched 34 assets, 68 runs and 102 jobs. Retain the 330-second publication allowance and three-minute closeout reserve. Zero portrait charges, native calls, new original saves, new batch reads or owner decisions.
+
+**Originals have the next turn when they fit.** The king of Debir–king of Adullam roster has four saved originals. The king of Achshaph and the king of Geder are the next unused pair. Allow 766 seconds plus closeout. Intake remains at Joshua 16 while the active registry is pinned.
+
+One finalized private labeled sheet awaits Mark: Rahab, the king of Jericho, Rahab’s father, Rahab’s mother, Achan, Carmi, Zabdi and the king of Ai. The scope-named comparison and family review are available. Both Numbers 34 rosters are closed.
+
 ## December 28, 2026 UTC · Jobab and the king of Shimron saved
 
 000003 started at 11:54:43 UTC. The active manifests matched on green main heads. Both private review checkpoints restored all ten outputs. The regional HEAD and private transport artifact passed. The cold audit matched 29 saved assets to 58 runs and 87 jobs. The [pair charge](https://github.com/bentlema/bible-visual-guide/commit/25481f4e9a2f868e28593f158030b60c72ac6e14) passed the independent guard and S3 metadata validation before both native calls. Each call returned one original PNG. Each original had one private ticket, one conditional PUT, independent exact-version readback and a green receipt on guide main.
