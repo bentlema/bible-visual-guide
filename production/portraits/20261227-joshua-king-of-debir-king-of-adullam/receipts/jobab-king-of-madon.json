@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "jobab-king-of-madon",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-jobab-king-of-madon-v1",
+  "charge_sha256": "2be3238fa512768ada3923d6e55b32c7e42e6b113adc9e1aacbc0b0d2efb8889",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/25481f4e9a2f868e28593f158030b60c72ac6e14",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/jobab-king-of-madon/mature-adult/v001/original.png",
+    "version_id": "OzXQQee983J0nkPjsOYBeCFKP.ld6aEg",
+    "bytes": 3389493,
+    "sha256": "b29ffbc0e50f901d0176acada7bb18d7088dcedfa871398ee2fb2875c9bb6d74",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/jobab-king-of-madon/mature-adult/v001/original.png",
+    "version_id": "OzXQQee983J0nkPjsOYBeCFKP.ld6aEg",
+    "bytes": 3389493,
+    "sha256": "b29ffbc0e50f901d0176acada7bb18d7088dcedfa871398ee2fb2875c9bb6d74",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "bc0857e6-a402-476a-b097-dda5cdfd752c",
+    "source_commit": "25481f4e9a2f868e28593f158030b60c72ac6e14",
+    "source_sha256": "2be3238fa512768ada3923d6e55b32c7e42e6b113adc9e1aacbc0b0d2efb8889",
+    "issuer_commit": "a84974463af6747f774c6e064f120ac75a1e2d2d",
+    "issuer_run": 52291435111,
+    "ticket_sha256": "5c37f1034ce91ddc0642b54a8103ddde5133916169769de0c1e26a158a9eb593",
+    "verification_run": 52291769781,
+    "verification_commit": "1009347909d20e9a8e46678f02ab3e0d3911b0e4",
+    "verification_request_sha256": "0c8aea8fceb551e671e4635f290e1c5c9426bc62ee3154f65a2346fbe9a21bb5"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T12:09:30.136085+00:00"
+}
