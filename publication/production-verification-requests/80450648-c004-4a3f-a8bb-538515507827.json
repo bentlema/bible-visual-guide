@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "80450648-c004-4a3f-a8bb-538515507827",
+    "nonce": "9cccc42075f7ef48b62d46f158088e0ff2c4e4d37a05f56bd490c918f36303d8",
+    "sha256": "03b83436a55a3e182d3d15fc91e7ba1ef8964d06e0396f3a10b58884acad4e61",
+    "size": 3305380,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-rahab-king-of-ai",
+      "asset_id": "carmi-father-of-achan-key",
+      "creative_version": 1
+    },
+    "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+    "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4"
+  },
+  "version_id": "N53Geiv3VOH6H9H1Vem8RLpztg2O6tA_",
+  "issuer_commit": "bef2356f303b11703695f20885921613d128528d",
+  "issuer_run": 52236755743,
+  "ticket_sha256": "418fa2bc8b06c4c3ebd986ec6fb3dbac9915667e548b00ae2c32e46cfcf1b5b0",
+  "s3_request_id": "1KBYZ87ZKMF358TV"
+}
