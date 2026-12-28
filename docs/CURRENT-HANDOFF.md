@@ -1,5 +1,20 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · All eight Rahab–king of Ai labeled keys verified
+
+The run started at 05:54:43 UTC. The private scope-named checkpoint downloaded successfully and restored all ten outputs against the existing plan and archive digest. The active Joshua release now has eight of ten review assets published for Rahab through the king of Ai. Each new key used one private ticket and one conditional PUT. The exact-version S3 verifier and independent guard passed on each guide commit. Each sheet validation ran the derived-request check and skipped the historical rehearsal.
+
+| Labeled key | Private issuer | Independent readback | Sheet validation | Elapsed through confirmed idle |
+| --- | --- | --- | --- | --- |
+| Achan | [52236167833](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52236167833) | [52236408983](https://github.com/bentlema/bible-visual-guide/actions/runs/52236408983) | [52236408804](https://github.com/bentlema/bible-visual-guide/actions/runs/52236408804) | 275 s |
+| Carmi | [52236755743](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52236755743) | [52236975515](https://github.com/bentlema/bible-visual-guide/actions/runs/52236975515) | [52236977982](https://github.com/bentlema/bible-visual-guide/actions/runs/52236977982) | 182 s |
+| Zabdi | [52237170736](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52237170736) | [52237416398](https://github.com/bentlema/bible-visual-guide/actions/runs/52237416398) | [52237416297](https://github.com/bentlema/bible-visual-guide/actions/runs/52237416297) | 201 s |
+| King of Ai | [52237633745](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52237633745) | [52237876760](https://github.com/bentlema/bible-visual-guide/actions/runs/52237876760) | [52237876638](https://github.com/bentlema/bible-visual-guide/actions/runs/52237876638) | 202 s |
+
+The release audit after the fourth key matched 20 assets to 40 runs and 60 jobs. No portrait charge, native call, original save or new batch read occurred. The guide production head was `584392965cfa93a9f8baef007c71adf1ce572ac5` and publisher main was `d873d6e0d9c6b383c875a7e0c95a42d136563485`. Keep the existing checkpoint for the comparison and preview, in that order. Allow at least 330 seconds for a comparable single publication slot plus closeout. The combined owner review list is empty.
+
+**Originals have the next turn when they fit.** Debir, king of Eglon, and the king of Makkedah are next in Adonizedek–Horam, with four of eight originals saved. The third Joshua roster is untouched. Retain the 727-second pair allowance plus closeout. If only publication fits, reconcile the eight-key prefix and proceed at comparison from the same private checkpoint.
+
 ## December 28, 2026 UTC · Throughput rollout and next production turn
 
 **Publication remains next.** Continue the verified Rahab–king of Ai checkpoint at Achan’s labeled key, with four of ten assets verified. Retain all eight original receipts and the existing spent read. Piram and Japhia bring Adonizedek–Horam to four of eight. The third Joshua roster is untouched. Use the existing reviewed pair and individual publication paths for all three. Reconcile live heads, checks, outstanding work and the lock before acting.
