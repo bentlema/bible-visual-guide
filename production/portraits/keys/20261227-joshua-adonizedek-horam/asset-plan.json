@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "packet_id": "20261227-joshua-adonizedek-horam",
+  "source_commit": "b981d06033df8342c811d1323cfd0f08a8b3c49b",
+  "members": [
+    {
+      "person_id": "adonizedek-king-of-jerusalem",
+      "name": "Adonizedek",
+      "reference": "Joshua 10:1",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/adonizedek-king-of-jerusalem/mature-adult/v001/original.png",
+        "version_id": "iJafpn.jlEqtdM.h3zWjbZxkU4X5FlDA",
+        "bytes": 3599866,
+        "sha256": "a921752b112e3aebc8b51ef2b5e6e811d65fda6bea4b0c5810144ef01646b265",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/adonizedek-king-of-jerusalem.json",
+        "sha256": "5255f1eefdd96f8d418a6639d430ba3c80aa4c0d3793651c4d70d4963e39ec9d"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/charges/adonizedek-king-of-jerusalem.json",
+        "sha256": "a038fb73558c6ad7d8a28307d97cd232021df1ce44ed9b50b19619b34efc833e"
+      }
+    },
+    {
+      "person_id": "hoham-king-of-hebron",
+      "name": "Hoham",
+      "reference": "Joshua 10:3",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/hoham-king-of-hebron/mature-adult/v001/original.png",
+        "version_id": "gowYIRowiGO5PBLjJzWgTatrxvB4O_ix",
+        "bytes": 3867683,
+        "sha256": "5a356da79e02b9f1f6a4f361aa80ae1de53f2d1fbe2e302dba454d13c703c9e6",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/hoham-king-of-hebron.json",
+        "sha256": "ead57a095a82a1124f3b765758a26983ad971e2dc8955c9007fa173606024247"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/charges/hoham-king-of-hebron.json",
+        "sha256": "8eedd3d11e515df99d097b56171e00478214f26ba1f361a381be7cc3f8a1af47"
+      }
+    },
+    {
+      "person_id": "piram-king-of-jarmuth",
+      "name": "Piram",
+      "reference": "Joshua 10:3",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/piram-king-of-jarmuth/mature-adult/v001/original.png",
+        "version_id": "jVPEIpPxX_6mkKckIsV3Mn5muT9PfACc",
+        "bytes": 3408703,
+        "sha256": "dcbf6cdcf42c4fed07606077bda43aad144a6a40f8291fa568c0dce88a567f33",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/piram-king-of-jarmuth.json",
+        "sha256": "286db5e05d3d276fc9843ad8c9d8561bb8667025a33b91bdf22cbfaef97eaf3f"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/charges/piram-king-of-jarmuth.json",
+        "sha256": "9224e5d09f12b95817050e24b11df623647e34c3f674cf2adc4e3d7ecb99a290"
+      }
+    },
+    {
+      "person_id": "japhia-king-of-lachish",
+      "name": "Japhia",
+      "reference": "Joshua 10:3",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/japhia-king-of-lachish/mature-adult/v001/original.png",
+        "version_id": "gjEBA0AF2MWtU3FbLBmIVzK8qIOXXupJ",
+        "bytes": 3423244,
+        "sha256": "43bbd85435a5a65642b70cf8a96c5f30e7716364b06500b4140800ade952bdee",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/japhia-king-of-lachish.json",
+        "sha256": "22585915981dceb59ed4a82c2b4fede63af79d68ccd7c895245e530d64867837"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/charges/japhia-king-of-lachish.json",
+        "sha256": "f2232539b47f101fc920ed6ba6cfabc363c097e312090020c8226d0abebd27dd"
+      }
+    },
+    {
+      "person_id": "debir-king-of-eglon",
+      "name": "Debir",
+      "reference": "Joshua 10:3",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/debir-king-of-eglon/mature-adult/v001/original.png",
+        "version_id": "spXAarcDkHUP6HtCWWKIkHXlfkM4X4iZ",
+        "bytes": 3523669,
+        "sha256": "39eeaad950e2309f9b28b917f91a049f6c1b34668dd43cb01710b3df874fa2e2",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/debir-king-of-eglon.json",
+        "sha256": "5b6653cf8abcf54ca6b839638aa1cb4291aafeb5c3acf421a23781cd18cf9011"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/charges/debir-king-of-eglon.json",
+        "sha256": "d4d90b4779f076c022a456b1e04fa4088917ff6c87b99daffdea48dc989e5aad"
+      }
+    },
+    {
+      "person_id": "king-of-makkedah",
+      "name": "King of Makkedah",
+      "reference": "Joshua 10:28",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-makkedah/mature-adult/v001/original.png",
+        "version_id": "0MSNEeyGZkxsgVpJ_0p3lI1vHEo6SA3S",
+        "bytes": 3588163,
+        "sha256": "9a3df1f392db68c8636da866c563b720b6146d419658800d41eee146cb0e0c71",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/king-of-makkedah.json",
+        "sha256": "6399e75b6c72087e2020bebb01f6fecf87608b67fb205a36834009a81f65dc20"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/charges/king-of-makkedah.json",
+        "sha256": "26a8c4b507cbdaad109e187dcc3dfdb6d7a6e7a0c6abbd572833ef6e0c487dd4"
+      }
+    },
+    {
+      "person_id": "king-of-libnah",
+      "name": "King of Libnah",
+      "reference": "Joshua 10:30",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-libnah/mature-adult/v001/original.png",
+        "version_id": "LlW_diw3UevuS71n8xkyMWTfK9IWrRhZ",
+        "bytes": 3507133,
+        "sha256": "cc740d880bc4e750aa770084e5db796d51fa4292099374cdce07ca5a2b9e40b0",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/king-of-libnah.json",
+        "sha256": "497fb38843515ffa1da3f9171553ff76522799734a4d55bf478f41c53301be92"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/charges/king-of-libnah.json",
+        "sha256": "2c9a64544c7db37eef7b0df6675a57fb339c120b9be10ae501724593012e3672"
+      }
+    },
+    {
+      "person_id": "horam-king-of-gezer",
+      "name": "Horam",
+      "reference": "Joshua 10:33",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/horam-king-of-gezer/mature-adult/v001/original.png",
+        "version_id": "x3pikKBkj1LHCV53O..BKHzlw8r95cbG",
+        "bytes": 3628906,
+        "sha256": "87a8bd5ffed43c62c74bd9d2a583679b1791f33eed0badb2e28e208b10a9b30c",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/horam-king-of-gezer.json",
+        "sha256": "8d5f70377b8976b7605de7c29516180aa636ab567f60ba2ccd33957fe90ab44f"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/charges/horam-king-of-gezer.json",
+        "sha256": "4a37ac4415aee0d0b6a1745d3b439b3f0c348674a0664b4640471dc67bfb459b"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-adonizedek-horam/adonizedek-king-of-jerusalem-key/v001/original.png",
+      "size": 3215545,
+      "sha256": "665a4b1cf9d6a52f24c1a360d0d7a0c95812d44ed564ccaa8c1a2a738c4c2204",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-adonizedek-horam/hoham-king-of-hebron-key/v001/original.png",
+      "size": 3377057,
+      "sha256": "4a303104f99d7dc373d66b5aaba6d97ba073089737ff0c7a2923455ecf5b583e",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-adonizedek-horam/piram-king-of-jarmuth-key/v001/original.png",
+      "size": 3088310,
+      "sha256": "dd5fc4913cb883debe1489a6accce784e6c8e1b953a31fc006c46fa68f102d0f",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-adonizedek-horam/japhia-king-of-lachish-key/v001/original.png",
+      "size": 3091026,
+      "sha256": "6ddef664fb189cce8fe08aaf63fa59f3e26b912ede2b976be1e1480b9a595f83",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-adonizedek-horam/debir-king-of-eglon-key/v001/original.png",
+      "size": 3170223,
+      "sha256": "cddfb7387f05fafb128b4e2044262656feea31dfef677c53c7d0b0873569e736",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-adonizedek-horam/king-of-makkedah-key/v001/original.png",
+      "size": 3210270,
+      "sha256": "0be8ba48a05729befd5d3930922e4897d988611b796ed6c7596af15c5042d0ad",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-adonizedek-horam/king-of-libnah-key/v001/original.png",
+      "size": 3156813,
+      "sha256": "145b37ea5fa8608fe6792e95dc07b15fab8f5512d186e0a937f8512642c393f7",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-adonizedek-horam/horam-king-of-gezer-key/v001/original.png",
+      "size": 3231192,
+      "sha256": "5c2709d556ac03a9f75a0e2aef9e76338bbb31b94fe30d4b950b199e15acadae",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-adonizedek-horam/comparison/v001/original.jpg",
+      "size": 7994056,
+      "sha256": "7cf8dc0a719ae15d0a94543d339885d888e073408b4de6285ab7dea64976c4ff",
+      "content_type": "image/jpeg"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-adonizedek-horam/preview/v001/original.png",
+      "size": 1515308,
+      "sha256": "09123928d0558527c0062866ea9d3bd63187dd8feb6fe962c74450f82f66ed53",
+      "content_type": "image/png"
+    }
+  ]
+}
