@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "a415e9e1-c7ea-4a53-8689-1cfeb2699e67",
+    "nonce": "f524db59b52ed3c94de95d73727a475e0a72cfd43d84c7ad060a600daa17fa12",
+    "sha256": "87a8bd5ffed43c62c74bd9d2a583679b1791f33eed0badb2e28e208b10a9b30c",
+    "size": 3628906,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-adonizedek-horam",
+      "person_id": "horam-king-of-gezer",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "e7927509ddbe396e3eb9270e538f628b75cfb06d",
+    "source_sha256": "4a37ac4415aee0d0b6a1745d3b439b3f0c348674a0664b4640471dc67bfb459b"
+  },
+  "version_id": "x3pikKBkj1LHCV53O..BKHzlw8r95cbG",
+  "issuer_commit": "7b11956b8804c8a4e49d955ead3516475ba4724e",
+  "issuer_run": 52253965428,
+  "ticket_sha256": "a893d069e63626537d29b703f9772f7bdb87c9e409acb6152e0e424122edff40",
+  "s3_request_id": "CEBKG997FR9RTM6R"
+}
