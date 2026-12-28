@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "b48b776c-e64e-4654-99ad-2db363488403",
+    "nonce": "0de7a883e966c1990454d14cc46677801929feb204471956f0582e46f8f7df66",
+    "sha256": "39eeaad950e2309f9b28b917f91a049f6c1b34668dd43cb01710b3df874fa2e2",
+    "size": 3523669,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-adonizedek-horam",
+      "person_id": "debir-king-of-eglon",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "3267127af40b93c452f97e946815b79e1a95786c",
+    "source_sha256": "d4d90b4779f076c022a456b1e04fa4088917ff6c87b99daffdea48dc989e5aad"
+  },
+  "version_id": "spXAarcDkHUP6HtCWWKIkHXlfkM4X4iZ",
+  "issuer_commit": "fa06fdd334292aa63a2559f56ff6adfe367b9140",
+  "issuer_run": 52244712520,
+  "ticket_sha256": "35741eae20e7ead9d7ef8f86392265a97da787dd53a7e3443ed6d23bd0a8e14a",
+  "s3_request_id": "ZT4VP3AD03VG1Z60"
+}
