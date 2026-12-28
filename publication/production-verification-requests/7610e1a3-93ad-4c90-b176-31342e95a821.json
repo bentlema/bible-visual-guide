@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "7610e1a3-93ad-4c90-b176-31342e95a821",
+    "nonce": "fec546f3cdd3ba3ba7f736874a7a5d607c39ebf0100efb567949532336ef8094",
+    "sha256": "b332f716694eb7b10c0aead42e8b8bebe7e511e3e096f26b700e5eef6ef3d48a",
+    "size": 3238148,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-rahab-king-of-ai",
+      "asset_id": "zabdi-father-of-carmi-key",
+      "creative_version": 1
+    },
+    "source_commit": "103e7acc917aea22aab56b211288e451e9764070",
+    "source_sha256": "004e54db88a242753c7ff89691faa88d4181aecfdbda8eda83329fe7e54fa8f4"
+  },
+  "version_id": "anjAA9eU9PMnZdwGcshUdir4ZQLEhmm1",
+  "issuer_commit": "5bbdcb25a99b542c35279a0942b124ad7ecfe305",
+  "issuer_run": 52237170736,
+  "ticket_sha256": "11473d949e498871e27a5fdcfeb5023699f84de9743d26fa9c4fc7cf57b0a75f",
+  "s3_request_id": "HWJED6JB9XSKKX0A"
+}
