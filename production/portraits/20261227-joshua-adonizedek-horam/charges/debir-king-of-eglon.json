@@ -1,0 +1,19 @@
+{
+  "person_id": "debir-king-of-eglon",
+  "name": "Debir",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/debir-king-of-eglon/profile",
+  "reference": "Joshua 10:3",
+  "prompt": "Debir. Joshua 10:3. King of Eglon. Joins the five rulers at Gibeon. His personal name also occurs as a city name later in the chapter. Age and appearance are artistic choices. High forehead, narrow cheeks and rounded chin. Thinning gray-brown curls. Deep brown eyes and a warm olive complexion. Older, slight build. Clay-red woven mantle. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: High forehead, narrow cheeks and rounded chin. Keep a distinct face.",
+  "scope": "20261227-joshua-adonizedek-horam",
+  "dispatch_id": "20261227-joshua-adonizedek-horam-debir-king-of-eglon-v1",
+  "charged_at": "2026-12-28T07:00:34.143546+00:00",
+  "prompt_sha256": "03ca4de609c7e0b30bff40115441f314b557c4567f9c3ed78a399f2d2a210b03",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/debir-king-of-eglon/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
