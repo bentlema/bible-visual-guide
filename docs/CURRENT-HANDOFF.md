@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 28, 2026 UTC · Piram and Japhia
+
+The run started at 03:54:43 UTC. Two native calls produced two exact original PNGs under the [shared charge](https://github.com/bentlema/bible-visual-guide/commit/14fce379c22f2bd0ee9f3d30434478c579e4c9ad). Both passed independent exact-version S3 readback. The complete pair took 691 seconds through confirmed idle. Plan at least 727 seconds for another pair.
+
+| Original | Private issuer | Independent readback | Guide receipt |
+| --- | --- | --- | --- |
+| Piram, king of Jarmuth | [52221633568](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52221633568) | [52221894864](https://github.com/bentlema/bible-visual-guide/actions/runs/52221894864) | [5df5406](https://github.com/bentlema/bible-visual-guide/commit/5df5406c9798755cc84d1bcfc5a38ecae1a0441f) |
+| Japhia, king of Lachish | [52222141717](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52222141717) | [52222371630](https://github.com/bentlema/bible-visual-guide/actions/runs/52222371630) | [4b0925f](https://github.com/bentlema/bible-visual-guide/commit/4b0925f12be3223f857cda752634c30f74256dbe) |
+
+The restored ten-file Rahab–king of Ai checkpoint matched the plan. Four of ten review assets have independent S3 readback. No new publication slot was started. No fresh batch read or render for that sheet.
+
+Publication has the next turn. Restore the existing Rahab–king of Ai checkpoint and continue with Achan’s labeled key. Debir, king of Eglon, and the king of Makkedah are next for originals. Four of eight originals are saved in Adonizedek–Horam. The third Joshua roster has no charges. Both Numbers 34 owner decisions are on main. No sheets await owner approval.
+
 ## December 28, 2026 UTC · Adonizedek, Hoham and the mother of Rahab’s key
 
 Two native calls produced two intact PNG originals. The shared [pair charge](https://github.com/bentlema/bible-visual-guide/commit/5a82e25e0503b8096fb8f439b63d200ce7b498b2) passed the guard and S3 metadata validation before dispatch. Both receipts are on main. The full pair took 591 seconds through confirmed idle. Retain the longer 727-second pair allowance for planning.
