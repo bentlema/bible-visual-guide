@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "bc0857e6-a402-476a-b097-dda5cdfd752c",
+    "nonce": "e210b9e31c5b7bd4e3fe5ef878e2742a07f4ed08c8168c823a05e941779376e0",
+    "sha256": "b29ffbc0e50f901d0176acada7bb18d7088dcedfa871398ee2fb2875c9bb6d74",
+    "size": 3389493,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+      "person_id": "jobab-king-of-madon",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "25481f4e9a2f868e28593f158030b60c72ac6e14",
+    "source_sha256": "2be3238fa512768ada3923d6e55b32c7e42e6b113adc9e1aacbc0b0d2efb8889"
+  },
+  "version_id": "OzXQQee983J0nkPjsOYBeCFKP.ld6aEg",
+  "issuer_commit": "a84974463af6747f774c6e064f120ac75a1e2d2d",
+  "issuer_run": 52291435111,
+  "ticket_sha256": "5c37f1034ce91ddc0642b54a8103ddde5133916169769de0c1e26a158a9eb593",
+  "s3_request_id": "P8769V7QV59PWV16"
+}
