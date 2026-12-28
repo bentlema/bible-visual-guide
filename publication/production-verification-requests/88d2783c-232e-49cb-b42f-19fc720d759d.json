@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "88d2783c-232e-49cb-b42f-19fc720d759d",
+    "nonce": "8cfaebb8698ddf365fa174a936d5989540e0d51a5e48e4cb18ae22465a2eb6e1",
+    "sha256": "dcbf6cdcf42c4fed07606077bda43aad144a6a40f8291fa568c0dce88a567f33",
+    "size": 3408703,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-adonizedek-horam",
+      "person_id": "piram-king-of-jarmuth",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "14fce379c22f2bd0ee9f3d30434478c579e4c9ad",
+    "source_sha256": "9224e5d09f12b95817050e24b11df623647e34c3f674cf2adc4e3d7ecb99a290"
+  },
+  "version_id": "jVPEIpPxX_6mkKckIsV3Mn5muT9PfACc",
+  "issuer_commit": "7db1d8251cef2ae306538f2721b6163a0e009868",
+  "issuer_run": 52221633568,
+  "ticket_sha256": "5df7cbe13e49011b757be538663952b17c00d3262b3f32146dfbbcd49429570d",
+  "s3_request_id": "D7Q53P382TW9H27J"
+}
