@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "3faf3566-e298-4190-9df2-dd281746d18a",
+    "nonce": "bf08c7c1e0f9bb04f55ffadbab51d77e2e62e112433a845c9bebe0de1eac7867",
+    "sha256": "665a4b1cf9d6a52f24c1a360d0d7a0c95812d44ed564ccaa8c1a2a738c4c2204",
+    "size": 3215545,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-adonizedek-horam",
+      "asset_id": "adonizedek-king-of-jerusalem-key",
+      "creative_version": 1
+    },
+    "source_commit": "e13bffde0e2a2d4da941141fbab6d102bc254612",
+    "source_sha256": "4c58b56003d4690c304b0d9c4af30d0ebc06dba69c09c871822ce7e6b154a2ea"
+  },
+  "version_id": "dKY83G8R5gPKdZ.LVJvsKdDijyOFCvu_",
+  "issuer_commit": "47118a0eba373524e240694098227d10825040ab",
+  "issuer_run": 52282634793,
+  "ticket_sha256": "88dc1bff45614e1969aeaffd152ab86f092371c2daaa2dc9ec1196acf0232a34",
+  "s3_request_id": "N6H2CCGH64C2F3KE"
+}
