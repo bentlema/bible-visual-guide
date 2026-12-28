@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "b631630c-7fe8-4f93-b614-5587f5611801",
+    "nonce": "620add696be131fc9b1508f135c965e350d6ce5acbc534d7576e4ed4ae507fe7",
+    "sha256": "c8714dc10d9a8482a25c3a5bafa4fe9339e1f04a5654f5ee065e0078661f04c1",
+    "size": 3782297,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+      "person_id": "jabin-king-of-hazor-in-joshua",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "fba8f389a588af8d74676b3a591b51a70f4a003c",
+    "source_sha256": "0fa6d6812151355abab238908362bfc7b0f07f5ffa53c2bfcb06a3697aff7b2b"
+  },
+  "version_id": "3eAMsP0k2BsGQ2sVaVUlAkTzWwn_C9oy",
+  "issuer_commit": "51528eb4f4e65ab6920805d9494aa80354db9da0",
+  "issuer_run": 52272873918,
+  "ticket_sha256": "9584fe419c3cdd37e5af4ff5f66a4a0c30fd0b5205516501d1ce638465e0d092",
+  "s3_request_id": "7K1CNBJBNHFHDVNV"
+}
