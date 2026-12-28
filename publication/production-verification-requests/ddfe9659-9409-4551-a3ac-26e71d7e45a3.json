@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "ddfe9659-9409-4551-a3ac-26e71d7e45a3",
+    "nonce": "797d90192ae0f37c3b32742c027f28d3e4a02c542d80e9d0713689ef658f2a1c",
+    "sha256": "cddfb7387f05fafb128b4e2044262656feea31dfef677c53c7d0b0873569e736",
+    "size": 3170223,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "comparison",
+      "book": "joshua",
+      "packet_id": "20261227-joshua-adonizedek-horam",
+      "asset_id": "debir-king-of-eglon-key",
+      "creative_version": 1
+    },
+    "source_commit": "e13bffde0e2a2d4da941141fbab6d102bc254612",
+    "source_sha256": "4c58b56003d4690c304b0d9c4af30d0ebc06dba69c09c871822ce7e6b154a2ea"
+  },
+  "version_id": "t3YjsWIiIHRBbMWlNQIvB.nA8u4gtXqt",
+  "issuer_commit": "4a0bf4b8bcc524dd2cf20e6b37af569eae8808c3",
+  "issuer_run": 52321233695,
+  "ticket_sha256": "4b9099b77c6cebce3b07970d7b5dffb48b0df8bf33c4c501e2f46c470f3ec6ee",
+  "s3_request_id": "9NJFPGRW45W056SZ"
+}
