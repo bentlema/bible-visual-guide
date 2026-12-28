@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "6d176f28-9217-4e4d-8a72-7020b7407410",
+    "nonce": "6bfe4d707ff43f332e72bc96d05b3572ce245125e86be3c9415c7fec01f81e12",
+    "sha256": "43bbd85435a5a65642b70cf8a96c5f30e7716364b06500b4140800ade952bdee",
+    "size": 3423244,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261227-joshua-adonizedek-horam",
+      "person_id": "japhia-king-of-lachish",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "14fce379c22f2bd0ee9f3d30434478c579e4c9ad",
+    "source_sha256": "f2232539b47f101fc920ed6ba6cfabc363c097e312090020c8226d0abebd27dd"
+  },
+  "version_id": "gjEBA0AF2MWtU3FbLBmIVzK8qIOXXupJ",
+  "issuer_commit": "f690699efafd5d87b5800d6ff080b3e5c32b8b0d",
+  "issuer_run": 52222141717,
+  "ticket_sha256": "66eb7f2c667a5cac571b32fd63009f782452638a9b64919ce5d647ad813ec846",
+  "s3_request_id": "NQYGP8EARKQKFPPD"
+}

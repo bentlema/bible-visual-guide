@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "japhia-king-of-lachish",
+  "profile_version": 1,
+  "dispatch_id": "20261227-joshua-adonizedek-horam-japhia-king-of-lachish-v1",
+  "charge_sha256": "f2232539b47f101fc920ed6ba6cfabc363c097e312090020c8226d0abebd27dd",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/14fce379c22f2bd0ee9f3d30434478c579e4c9ad",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/japhia-king-of-lachish/mature-adult/v001/original.png",
+    "version_id": "gjEBA0AF2MWtU3FbLBmIVzK8qIOXXupJ",
+    "bytes": 3423244,
+    "sha256": "43bbd85435a5a65642b70cf8a96c5f30e7716364b06500b4140800ade952bdee",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/japhia-king-of-lachish/mature-adult/v001/original.png",
+    "version_id": "gjEBA0AF2MWtU3FbLBmIVzK8qIOXXupJ",
+    "bytes": 3423244,
+    "sha256": "43bbd85435a5a65642b70cf8a96c5f30e7716364b06500b4140800ade952bdee",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "6d176f28-9217-4e4d-8a72-7020b7407410",
+    "source_commit": "14fce379c22f2bd0ee9f3d30434478c579e4c9ad",
+    "source_sha256": "f2232539b47f101fc920ed6ba6cfabc363c097e312090020c8226d0abebd27dd",
+    "issuer_commit": "f690699efafd5d87b5800d6ff080b3e5c32b8b0d",
+    "issuer_run": 52222141717,
+    "ticket_sha256": "66eb7f2c667a5cac571b32fd63009f782452638a9b64919ce5d647ad813ec846",
+    "verification_run": 52222371630,
+    "verification_commit": "398f560d3a3a8f45bd4b83c62400ee9d7dfc76ff",
+    "verification_request_sha256": "b25e87bbb50a3a9df45630bb26387f71288c53c3f54d949365587238f4b488b1"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-28T04:12:59.174839+00:00"
+}

@@ -1,0 +1,19 @@
+{
+  "person_id": "piram-king-of-jarmuth",
+  "name": "Piram",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/piram-king-of-jarmuth/profile",
+  "reference": "Joshua 10:3",
+  "prompt": "Piram. Joshua 10:3. King of Jarmuth. Joins the five rulers at Gibeon. Age and appearance are artistic choices. Narrow temples, rounded nose tip and full cheeks. Dense short black curls. Amber brown eyes and a medium brown complexion. Adult, compact build. Ochre outer cloth over a pale tunic. A single unlettered, vertical head-and-shoulders portrait in transparent watercolor and fine engraved pen on warm paper. Rich natural pigments, soft daylight and a quiet background. No other figures, lettering, border, halo or modern accessories. Portrait continuity (artistic interpretation). Use a quiet city setting and plain woven mantle. Distinguish the rulers through individual features and carriage. The passage identifies their cities and offices but supplies no personal appearance or regalia. Individual distinction: Narrow temples, rounded nose tip and full cheeks. Keep a distinct face.",
+  "scope": "20261227-joshua-adonizedek-horam",
+  "dispatch_id": "20261227-joshua-adonizedek-horam-piram-king-of-jarmuth-v1",
+  "charged_at": "2026-12-28T04:03:02.048249+00:00",
+  "prompt_sha256": "aa2ed1c0e7c5e9d0ce09be9da9ee8ea59f058fe760c572fc26facafe8fb5d1f8",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/piram-king-of-jarmuth/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
