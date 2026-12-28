@@ -17,14 +17,26 @@ jobs:
           persist-credentials: false
           sparse-checkout-cone-mode: false
           sparse-checkout: |
-            /scripts/production_asset_protocol.py
-            /scripts/series_protocol.py
-            /scripts/verify_series_asset.py
+            /scripts/
+            /art-direction/character-registry/
+            /docs/portrait-authorizations/
+            /production/portraits/
             /publication/production-verification-requests/
       - name: Validate exact request and provenance before assuming role
         env:
           PUSH_BEFORE: ${{ github.event.before }}
-        run: python3 scripts/verify_series_asset.py validate
+        run: |
+          set -euo pipefail
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test "$(git show -s --format=%P "$GITHUB_SHA")" = "$PUSH_BEFORE"
+          git diff --quiet --no-renames "$PUSH_BEFORE" "$GITHUB_SHA" -- . ':(exclude)publication/production-verification-requests/*.json'
+          if [[ "$(git show -s --format=%s "$GITHUB_SHA")" == "Verify review group "* ]]; then
+            python3 -B scripts/verify_review_group.py validate
+            echo 'VERIFIER=scripts/verify_review_group.py' >> "$GITHUB_ENV"
+          else
+            python3 -B scripts/verify_review_group.py single
+            echo 'VERIFIER=scripts/verify_series_asset.py' >> "$GITHUB_ENV"
+          fi
       - uses: aws-actions/configure-aws-credentials@789683517d297d8e6dae7a179e3ab5483a61a739 # v6.3.3
         with:
           aws-region: us-west-2
@@ -38,7 +50,10 @@ jobs:
         run: |
           set -euo pipefail
           umask 077
-          python3 scripts/verify_series_asset.py verify | tee "$RUNNER_TEMP/verified-production-receipt.json"
+          if [[ "$VERIFIER" == scripts/verify_review_group.py ]]; then
+            export AWS_MAX_ATTEMPTS=1
+          fi
+          python3 -B "$VERIFIER" verify | tee "$RUNNER_TEMP/verified-production-receipt.json"
           echo '## Version-specific verification' >> "$GITHUB_STEP_SUMMARY"
           echo '~~~json' >> "$GITHUB_STEP_SUMMARY"
           cat "$RUNNER_TEMP/verified-production-receipt.json" >> "$GITHUB_STEP_SUMMARY"

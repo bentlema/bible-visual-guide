@@ -22,6 +22,10 @@ A December 27 read-only rehearsal on the [Elidad–Shiphtan receipt](../producti
 
 A second rehearsal against the open Elizaphan–Ammihud prefix checked all 16 saved assets, 32 runs and 48 jobs in 64 GETs over 12.5 seconds. Replaying the eight original and eight derived requests against their guide commits and private issuance records returned `restore_checkpoint` with `comparison` next. Both tests used metadata alone. Reconcile fresh live evidence before production.
 
-## Throughput boundary
+## Current transaction boundary
+
+Use [whole-release preflight](RELEASE-PREFLIGHT.md) first. [Grouped releases](REVIEW-GROUPS.md) extend replay to three precise derived transactions. Each requires complete member evidence before sharing job identifiers.
+
+## Previous single-request boundary
 
 This implementation consolidates the Coordinator’s evidence checks into a single bounded operation per scope. Keep generation in authorized pairs and every stage, ticket, conditional PUT, commit and independent readback separate. The current production verifier checks one immutable request addition against one parent. A multi-file push cannot satisfy that contract. A future grouped protocol needs isolated tests of per-member evidence, interruption after each PUT, partial verifier results, duplicate IDs and history replay before any write-path change. Retain the original full CI for plans and final receipts. Record end-to-end elapsed time separately from audit time. No six-to-eight-sheet throughput claim follows from these read timings.

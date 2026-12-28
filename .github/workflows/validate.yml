@@ -49,6 +49,7 @@ jobs:
         if: >-
           github.event_name == 'push' && github.ref == 'refs/heads/main' &&
           (steps.handoff.outputs.fast == 'yes' || startsWith(github.event.head_commit.message, 'S3 pair - ') ||
+           startsWith(github.event.head_commit.message, 'Verify review group ') ||
            (startsWith(github.event.head_commit.message, 'Verify ') &&
             contains(github.event.head_commit.message, ' review asset ')))
         run: echo 'fast=yes' >> "$GITHUB_OUTPUT"
@@ -81,11 +82,18 @@ jobs:
           persist-credentials: false
           fetch-depth: 0
           filter: blob:none
-      - name: Validate one derived request against the active sheet
-        if: steps.packet.outputs.fast == 'yes' && startsWith(github.event.head_commit.message, 'Verify ')
+      - name: Validate the complete derived group and immutable prefix
+        if: steps.packet.outputs.fast == 'yes' && startsWith(github.event.head_commit.message, 'Verify review group ')
         env:
           PUSH_BEFORE: ${{ github.event.before }}
-        run: python3 -B scripts/validate_sheet_push.py
+        run: python3 -B scripts/verify_review_group.py validate
+      - name: Validate one derived request against the active sheet
+        if: steps.packet.outputs.fast == 'yes' && startsWith(github.event.head_commit.message, 'Verify ') && !startsWith(github.event.head_commit.message, 'Verify review group ')
+        env:
+          PUSH_BEFORE: ${{ github.event.before }}
+        run: |
+          python3 -B scripts/validate_sheet_push.py
+          python3 -B scripts/verify_review_group.py single
       - name: Check the complete S3 transaction against immutable packet history
         if: steps.packet.outputs.fast == 'yes' && startsWith(github.event.head_commit.message, 'S3 pair - ')
         env:

@@ -103,6 +103,7 @@ async function verifyRelease(fetchGitHub, snapshot, scopes) {
         new Set(scopes).size === scopes.length && Array.isArray(snapshot.scopes) &&
         snapshot.scopes.length === scopes.length, "Incomplete release");
   const seen = new Set(), items = [];
+  let assets = 0;
   for (const [i, scope] of scopes.entries()) {
     const row = snapshot.scopes[i];
     check(typeof scope === "string" && /^[0-9]{8}-[a-z0-9]+-[a-z0-9-]+$/.test(scope)
@@ -111,7 +112,20 @@ async function verifyRelease(fetchGitHub, snapshot, scopes) {
           && Number.isInteger(row.saved) && row.saved >= 0 && row.saved <= 8 && row.saved === row.charged
           && row.saved === Math.min(row.verified.length, 8)
           && row.verified_assets === row.verified.length - row.saved, "Incomplete scope");
-    for (const source of row.verified) {
+    const widths = row.groups;
+    if (widths !== undefined) {
+      check(Array.isArray(widths) && widths.length > 0 && widths.length <= 3 &&
+            widths.every((n,j) => n === [4,4,2][j]) &&
+            widths.reduce((a,b) => a+b, 0) === row.verified_assets && row.saved === 8,
+            "Incomplete review groups");
+    }
+    assets += row.verified.length;
+    for (const [slot, source] of row.verified.entries()) {
+      if (widths && slot >= 8 && slot % 4 !== 0) {
+        check(Object.entries(items.at(-1)).every(([key, value]) => source?.[key] === value),
+              "Mixed review group runs");
+        continue;
+      }
       const item = {};
       for (const role of ["issuer", "verification"]) {
         const id = source?.[role + "_run"], commit = source?.[role + "_commit"];
@@ -182,7 +196,7 @@ async function verifyRelease(fetchGitHub, snapshot, scopes) {
     i += width;
   }
   await heads();
-  return {assets:items.length, runs:2*items.length, jobs:3*items.length, reads, advisory_only:true};
+  return {assets, runs:2*items.length, jobs:3*items.length, reads, advisory_only:true};
 }
 if (typeof module !== "undefined") module.exports.release = verifyRelease;
 

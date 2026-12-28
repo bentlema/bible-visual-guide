@@ -6,6 +6,7 @@ import subprocess
 import sys
 
 import transaction_recovery as recovery
+import review_group
 from new_book_portraits import blob, encoded
 from series_policy import digest
 from series_protocol import SHA40, UUID4, match, parse
@@ -34,17 +35,28 @@ def evidence_digest(result):
                              ensure_ascii=False, allow_nan=False).encode())
 
 
-def restore(packet, data, requests, index):
+def restore(packet, data, requests, index, *, grouped=False):
     """Resolve only exact blob matches. Missing or ambiguous evidence is never synthesized."""
     check(len(requests) == len(data["issued"]) == len(data["verified"]) <= 18
           and set(requests) == set(range(len(requests))), "Reconcile missing requests or results")
     restored = dict(data, issued=[], verified=[])
     receipts = {}
+    private = {}
+    if grouped:
+        for group in review_group.blocks(len(requests) - 8):
+            items = [requests[8+i] for i in range(group.start, group.stop)]
+            name = TICKETS + items[0]["request_id"] + ".json"
+            oid = blob(review_group.canonical(review_group.envelope(items)))
+            for i, item in enumerate(items):
+                check(not i or TICKETS + item["request_id"] + ".json" not in index,
+                      "Unexpected separate ticket in group")
+                private[8+group.start+i] = (name, oid)
     for slot, (record, result) in enumerate(zip(data["issued"], data["verified"])):
         request = requests[slot]
         uid = request["request_id"]
+        name, oid = private.get(slot, (TICKETS + uid + ".json", blob(encoded(request))))
         check(match(UUID4, uid) and (record == uid or record == request)
-              and index.get(TICKETS + uid + ".json") == blob(encoded(request)),
+              and index.get(name) == oid,
               "Private request missing or changed. Use full transaction recovery")
         restored["issued"].append(request)
         if isinstance(result, dict) and set(result) == {"receipt_blob", "verification_sha256"}:
@@ -81,14 +93,19 @@ def report(data, publisher, tree_sha):
     results, seen = [], set()
     for packet, snapshot in zip(packets, snapshots):
         requests = all_requests[packet.SCOPE]
-        full = restore(packet, snapshot, requests, index)
+        grouped = len(requests) > 8 and review_group.enabled(packet)
+        full = restore(packet, snapshot, requests, index, grouped=grouped)
         row = recovery.packet_report(packet, head, publisher, full, requests)
         row["verified"] = []
         for uid in full["read_ids"]:
             check(uid not in seen, "Repeated batch read")
             seen.add(uid)
-        for evidence in full["verified"]:
-            for key in (*RUN_FIELDS, "request_id", "sha256"):
+        if grouped:
+            row["groups"] = [g.stop - g.start for g in review_group.check_runs(full["verified"][8:])]
+        for slot, evidence in enumerate(full["verified"]):
+            repeat = grouped and slot >= 8 and (slot - 8) % 4 != 0
+            fields = ("request_id", "sha256") if repeat else (*RUN_FIELDS, "request_id", "sha256")
+            for key in fields:
                 value = evidence[key]
                 check(value not in seen, "Duplicate evidence across the release")
                 seen.add(value)
