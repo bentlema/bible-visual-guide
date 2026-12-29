@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-kedesh",
+  "profile_version": 1,
+  "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-kedesh-v1",
+  "charge_sha256": "bac7103f472194a800db4e57ceb3916ed121bb12f527254da08835af65bea03b",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/27bda0bad186bd346cebeff75b6bb8f529de9012",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-kedesh/mature-adult/v001/original.png",
+    "version_id": "kEDqNzPamMglSbIbW5xfaTa23x4_tC5H",
+    "bytes": 3460980,
+    "sha256": "abd813e0fd7a7fce733a189d65a6a789353c57867b06ef7540ce115e5730f270",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-kedesh/mature-adult/v001/original.png",
+    "version_id": "kEDqNzPamMglSbIbW5xfaTa23x4_tC5H",
+    "bytes": 3460980,
+    "sha256": "abd813e0fd7a7fce733a189d65a6a789353c57867b06ef7540ce115e5730f270",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "8fe74283-ff22-4cee-aa84-7faf46ead7a8",
+    "source_commit": "27bda0bad186bd346cebeff75b6bb8f529de9012",
+    "source_sha256": "bac7103f472194a800db4e57ceb3916ed121bb12f527254da08835af65bea03b",
+    "issuer_commit": "cb4404aef3fa155fdaf5c21920c18109ba714e89",
+    "issuer_run": 52538122162,
+    "ticket_sha256": "fada157b019924df6501774ee9cb2f2abe1f07b26168ff24ca2a05be2c6c5cf3",
+    "verification_run": 52538542687,
+    "verification_commit": "79571fc77fc5d8d81eda008cbf61ba7c974d125c",
+    "verification_request_sha256": "c1f70f20ce00c884b4adfb4ed7df69b6098e65766a926cdf4ff709836f19436d"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-29T14:13:13.194979+00:00"
+}
