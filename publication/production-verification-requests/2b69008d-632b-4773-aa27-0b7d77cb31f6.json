@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "asset": {
+      "asset_id": "king-of-hepher-key",
+      "book": "joshua",
+      "creative_version": 1,
+      "kind": "comparison",
+      "packet_id": "20261229-joshua-king-of-bethel-king-of-kedesh"
+    },
+    "content_type": "image/png",
+    "nonce": "58bbf7fa924a9d96c62ead39d1df53b0e1725eebf62deb08997a484dffa7b603",
+    "purpose": "production-asset-upload",
+    "request_id": "2b69008d-632b-4773-aa27-0b7d77cb31f6",
+    "schema": 1,
+    "sha256": "d4f0f7c18c3f5652c0c9128a118553e586e24858284a246a351606e59e289beb",
+    "size": 3095596,
+    "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+    "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5"
+  },
+  "version_id": ".BA_XHLdYqQXP9BR.sqOXRzsYTzhZhfS",
+  "issuer_run": 52558836634,
+  "issuer_commit": "b57f71e6a72abbd1863a64744c17fd9324b68fb9",
+  "ticket_sha256": "d9bbdcf3d8cb8e8d58cce094e3c845edfd140c73ac171b81b86345a049e12224",
+  "s3_request_id": "87FEWWEH9TTT5STF"
+}

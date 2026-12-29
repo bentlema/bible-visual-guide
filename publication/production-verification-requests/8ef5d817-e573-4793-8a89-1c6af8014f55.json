@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "asset": {
+      "asset_id": "king-of-tappuah-key",
+      "book": "joshua",
+      "creative_version": 1,
+      "kind": "comparison",
+      "packet_id": "20261229-joshua-king-of-bethel-king-of-kedesh"
+    },
+    "content_type": "image/png",
+    "nonce": "f21dc2cd222adeda26b2a7453b61a266b945efc09db6f82aa030b60d598d06e2",
+    "purpose": "production-asset-upload",
+    "request_id": "8ef5d817-e573-4793-8a89-1c6af8014f55",
+    "schema": 1,
+    "sha256": "01e9f5342b88477ed083cf2b3483f524cd23d167ae5c2f98594c49dfd83f1eee",
+    "size": 3383853,
+    "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+    "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5"
+  },
+  "version_id": ".1e5hO89D2KtzQ2WhHiBMQNirIX6vpGf",
+  "issuer_run": 52558836634,
+  "issuer_commit": "b57f71e6a72abbd1863a64744c17fd9324b68fb9",
+  "ticket_sha256": "f3f8a9a5eb0d026386b5a8c062137cfafb7011db1b54819e5cacf1b6e93e5e9b",
+  "s3_request_id": "8BGBQBHQ8F6XZ5NX"
+}
