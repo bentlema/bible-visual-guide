@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-taanach",
+  "name": "King of Taanach",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-taanach/profile",
+  "reference": "Joshua 12:21",
+  "prompt": "King of Taanach. Joshua 12:21. Listed among the kings defeated west of Jordan. Identified by the title King of Taanach; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Heavy-lidded eyes and a broad rounded chin. Dark waves with a few silver strands. Brown eyes, warm brown complexion. Broad mature adult. Plain woven slate mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Heavy-lidded eyes and a broad rounded chin. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+  "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-taanach-v1",
+  "charged_at": "2026-12-29T06:01:39.261047+00:00",
+  "prompt_sha256": "549a396cdf3223baca2521684ef34be3f8ac007b49cf313a83d1c358cc40f31a",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-taanach/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}

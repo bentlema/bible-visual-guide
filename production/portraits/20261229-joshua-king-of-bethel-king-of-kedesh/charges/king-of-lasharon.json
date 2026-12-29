@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-lasharon",
+  "name": "King of Lasharon",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-lasharon/profile",
+  "reference": "Joshua 12:18",
+  "prompt": "King of Lasharon. Joshua 12:18. Listed among the kings defeated west of Jordan. Identified by the title King of Lasharon; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Narrow temples and strongly defined cheekbones. Grey curls with a short beard. Brown eyes, deep brown complexion. Lean older adult. Plain woven sand mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Narrow temples and strongly defined cheekbones. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+  "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-lasharon-v1",
+  "charged_at": "2026-12-29T06:01:39.261047+00:00",
+  "prompt_sha256": "1394480cf41e7d1d52eddbcb8081442e60c2c3b396708cc89354bc29888daf78",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-lasharon/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
