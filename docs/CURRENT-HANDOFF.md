@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 29, 2026 UTC · Kings of Bethel and Tappuah saved
+
+000003 started at 03:54:44 UTC. The cold release audit found both new Joshua packets untouched and both manifests identical. The regional HEAD, harmless private artifact and exact native-byte transfer passed. The [two-person charge](https://github.com/bentlema/bible-visual-guide/commit/baf0e58c214c7bdc3d7ada9011169a2e77503cd7) passed both the media guard and the pinned wave validator before dispatch. Each of the two approved prompts received one native call. Both exact PNGs decoded at 1086 × 1448. Each received one ordered ticket, one conditional PUT and an independent exact-version S3 readback. Both main receipts passed the wave validator and guard.
+
+| Original | Private issuer | Independent readback | Guide main | PNG bytes |
+| --- | --- | --- | --- | ---: |
+| King of Bethel | [signer 52446132528](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52446132528) | [verifier 52446393671](https://github.com/bentlema/bible-visual-guide/actions/runs/52446393671) | [receipt b640a4c3](https://github.com/bentlema/bible-visual-guide/commit/b640a4c38163cddd92538f4dd5a9421823622ab6) | 3,398,838 |
+| King of Tappuah | [signer 52446699386](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52446699386) | [verifier 52446899109](https://github.com/bentlema/bible-visual-guide/actions/runs/52446899109) | [receipt 1995b10c](https://github.com/bentlema/bible-visual-guide/commit/1995b10c350c44b8b56f8bf2af67aa1df92b9921) | 3,784,773 |
+
+The full pair took 728 seconds through confirmed idle. Plan at least 766 seconds for the next comparable pair, plus 180 seconds for closeout. The closing release replay matched two originals, four issuer and verifier runs and six jobs. Publisher main is 1300ba20a9c154b38acd0a79b80c2b0c3e6124b6. No batch read or review asset publication occurred. No completed sheet awaits Mark. The two saved likenesses await their eight-person sheet.
+
+**Next turn · originals.** Bethel–Kedesh has two of eight verified originals. Hepher and Aphek are next in roster order. Jokneam–Othniel remains untouched. Keep the existing 24-call ceiling, lower limits, wave and group pins, private checkpoint rules and Joshua 16 intake boundary.
+
 ## December 29, 2026 UTC · Joshua rotation reconciled, Bethel next
 
 The original guide release [ff9df151](https://github.com/bentlema/bible-visual-guide/commit/ff9df15157de6d7c8667df1eee666650f194f39e) and private reader [79432dcd](https://github.com/bentlema/bible-visual-guide-publisher/commit/79432dcd038873617bad4c1123c7e32b8100cbad) now share the same 1,955-byte manifest. SHA-256 `cd2e1affc038696333b117c307fea32bcd271f809ea256ba4331a02ed52a7b81`. Use current heads and the live private ref for every decision.
