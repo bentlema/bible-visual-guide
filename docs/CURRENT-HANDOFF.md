@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 29, 2026 UTC · Kings of Lasharon and Taanach saved
+
+000003 started at 05:54:44 UTC. Both approved prompts were dispatched once under the [shared charge](https://github.com/bentlema/bible-visual-guide/commit/e6aac9cfb35bb97c9d8458e943a5a27ba3d49341). Both exact native PNGs decoded at 1086 × 1448. Each received one private ticket, one conditional upload and one independent exact-version readback. Both receipt commits passed the wave validator and independent guard.
+
+| Original | Private signer | Independent readback | Guide main | PNG bytes |
+| --- | --- | --- | --- | ---: |
+| King of Lasharon | [signer 52461456603](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52461456603) | [readback 52461736458](https://github.com/bentlema/bible-visual-guide/actions/runs/52461736458) | [receipt a2946af0](https://github.com/bentlema/bible-visual-guide/commit/a2946af06a18c62519f679ea56d122b46c8cf1ec) | 3,616,471 |
+| King of Taanach | [signer 52462054063](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52462054063) | [readback 52462313560](https://github.com/bentlema/bible-visual-guide/actions/runs/52462313560) | [receipt 22d2748e](https://github.com/bentlema/bible-visual-guide/commit/22d2748e60fbe921b9d7bf36395159335b04f789) | 3,461,246 |
+
+The pair took 736 seconds from the busy transition through confirmed idle. Reserve at least 789 seconds for the next pair plus 180 seconds for closeout. The closing release replay covered six originals, twelve issuer and verifier runs and eighteen jobs. No batch read or sheet publication occurred. No completed sheet awaits Mark.
+
+**Next turn · originals.** Bethel–Kedesh has six of eight saved. Megiddo and Kedesh are the next unused pair. Jokneam–Othniel remains untouched. Keep the current review and publication order, roster pins and Joshua 16 intake boundary.
+
 ## December 29, 2026 UTC · Kings of Hepher and Aphek saved
 
 000003 started at 04:54:45 UTC. Cold reconciliation matched the Bethel and Tappuah originals. Two new calls followed the [verified shared charge](https://github.com/bentlema/bible-visual-guide/commit/4e6d33d40cebc707bdb551c51ad462a4b2d6bf3c). Each original PNG decoded at 1086 × 1448. Each received one ordered private ticket, one conditional PUT and an independent exact-version S3 readback. The wave validator and independent guard passed on both main receipts.
