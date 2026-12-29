@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 29, 2026 UTC · Megiddo and Kedesh complete the eight Bethel–Kedesh originals
+
+000003 started at 13:54:45 UTC. The native service exposed no numerical counter. The capacity adapter admitted the two remaining kings. The [shared charge](https://github.com/bentlema/bible-visual-guide/commit/27bda0bad186bd346cebeff75b6bb8f529de9012) passed the wave validator and independent guard. Two concurrent first attempts returned two exact 1086 × 1448 PNGs, each preserved and decoded within 63 seconds of dispatch. Each original had one private ticket, one conditional PUT and one independent exact-version S3 readback. The wave validator and guard passed on each main receipt.
+
+| Original | Private signer | Independent readback | Guide receipt | PNG bytes |
+| --- | --- | --- | --- | ---: |
+| King of Megiddo | [signer 52537235287](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52537235287) | [readback 52537651207](https://github.com/bentlema/bible-visual-guide/actions/runs/52537651207) | [receipt 22c63865](https://github.com/bentlema/bible-visual-guide/commit/22c63865a19fb3e7e8aee70ba67471149cb1e217) | 3,515,526 |
+| King of Kedesh | [signer 52538122162](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52538122162) | [readback 52538542687](https://github.com/bentlema/bible-visual-guide/actions/runs/52538542687) | [receipt 6b1a94e6](https://github.com/bentlema/bible-visual-guide/commit/6b1a94e63514e796408b0e341277c2e4c7040861) | 3,460,980 |
+
+The shared transaction took 809 seconds from busy entry through confirmed idle. Reserve at least 809 seconds for a comparable pair plus 180 seconds for closeout. Release replay verified eight originals across 16 issuer and verifier runs and 24 jobs. Publisher main is cb4404aef3fa155fdaf5c21920c18109ba714e89. Jokneam–Othniel has zero charges and zero saves. The preceding six completed windows recorded no tracked activity. This occurrence added two original receipts.
+
+**Next turn · publication.** Bethel–Kedesh has eight verified originals and no batch read, sheet plan or derived receipt. The fresh transport renewal, read, build, private checkpoint and plan exceed the remaining window with closeout. Use the reviewed single-use reader after fresh preflight, then the pinned grouped publication route. Keep Jokneam–Othniel eligible at the next originals turn and retain the Joshua 16 intake boundary. No completed sheet awaits owner review.
+
 ## December 29, 2026 UTC · Native image capacity and the remaining Joshua pair
 
 At guide `ffc85526` and private publisher `15f968e3`, Bethel–Kedesh had six charges and six verified original PNGs totalling 21,280,716 bytes. The six private ticket records matched the guide requests. Release replay checked 12 issuer and verifier runs and 18 jobs. No outstanding charge, pending ticket, single-use batch read or sheet plan was found for either active roster. Jokneam–Othniel was untouched. The writer lock was released.
