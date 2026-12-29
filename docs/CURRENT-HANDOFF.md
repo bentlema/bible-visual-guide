@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 29, 2026 UTC · Native image capacity and the remaining Joshua pair
+
+At guide `ffc85526` and private publisher `15f968e3`, Bethel–Kedesh had six charges and six verified original PNGs totalling 21,280,716 bytes. The six private ticket records matched the guide requests. Release replay checked 12 issuer and verifier runs and 18 jobs. No outstanding charge, pending ticket, single-use batch read or sheet plan was found for either active roster. Jokneam–Othniel was untouched. The writer lock was released.
+
+The 09:18 UTC slot and later runs stopped before dispatch. The 13:18 UTC slot reported that a numerical provider count was unavailable. It reported zero charges, calls, tickets and uploads. No service rejection established exhaustion. The [owner decision](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7682196959) permits bounded work with an unexposed counter when actual native access, all known limits and all other safeguards check out.
+
+[PR #69](https://github.com/bentlema/bible-visual-guide/pull/69) introduced the [private capacity adapter](PORTRAIT-FOUR.md#evidence-for-native-calls). The [full validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52530679011) and [media guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52530678889) passed on the merge. The existing hourly 000003 instructions now require it for admission and charge. Settings readback confirmed the same schedule, model and effort. Keep unreported counts explicit. Never invent a provider balance or discard an earlier restriction. Recheck current heads, all charges, service status, account limits, original-byte transport and the writer lease. The pinned driver, release, approvals and receipts are unchanged. A read-only rehearsal on this roster with simulated inputs selected only the remaining two and rejected insufficient or ambiguous limits. No live image generation was used to test the fix.
+
+**Next turn · originals.** Verify live state first. If still eligible admit king-of-megiddo and king-of-kedesh in that order with at least 789 seconds plus 180 seconds for closeout, using the higher current estimate. Preserve Bethel through Taanach and all later progress. Retain the 24-call ceiling across all scopes, eight per review sheet and all lower limits. Continue normal alternating publication and original work at verified boundaries. No duplicate calls, retries, new workers or changes to the Joshua 16 intake boundary.
+
 ## December 29, 2026 UTC · Kings of Lasharon and Taanach saved
 
 000003 started at 05:54:44 UTC. Both approved prompts were dispatched once under the [shared charge](https://github.com/bentlema/bible-visual-guide/commit/e6aac9cfb35bb97c9d8458e943a5a27ba3d49341). Both exact native PNGs decoded at 1086 × 1448. Each received one private ticket, one conditional upload and one independent exact-version readback. Both receipt commits passed the wave validator and independent guard.
