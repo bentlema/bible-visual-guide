@@ -51,9 +51,10 @@ Read [docs/CURRENT-HANDOFF.md](docs/CURRENT-HANDOFF.md) at the beginning of ever
 
 ## Engineering standards
 
-For software, tests, automation and their documentation, consult the owner's **Engineering Standards** (edition `1.0.0-draft.1`, file `docs/ENGINEERING-STANDARDS.md`) when available through authorized access. Keep the source private. Anyone without access can work from the guidance below.
+For software, tests, automation and their documentation, consult the owner's **Engineering Standards** (edition `1.0.0-draft.2`, file `docs/ENGINEERING-STANDARDS.md`) when available through authorized access. Keep the source private. Anyone without access can work from the guidance below.
 
 - Start with the intended behavior and a focused test when practical. Preserve existing contracts while refactoring. Exercise a likely failure and report what was verified.
 - Follow Robert C. Martin’s testing and dependency practices. Favor John Ousterhout’s approach when design advice conflicts. Hide complexity behind a clear interface and explain non-obvious constraints.
 - Apply Mark Bentley’s principle independently. Favor KISS over DRY if eliminating repetition would make the code harder to follow, test or change.
+- Use the same terms for each concept in identifiers, comments, tests, architecture diagrams, overviews and runbooks. Name different operations separately and update related references in the same change.
 - Update affected documentation with the change. All project instructions, editorial decisions, approvals and operational limits remain in effect.
