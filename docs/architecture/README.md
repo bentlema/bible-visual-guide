@@ -46,6 +46,12 @@ flowchart TD
 | [Terraform](https://github.com/bentlema/terraform/blob/main/docs/ARCHITECTURE.md) and AWS | State, trust policies and versioned object storage | [Infrastructure inventory](infrastructure.md) |
 | Owner workstation | Exact-version retrieval, local review and recovery | [Gallery access](../S3-ACCESS.md) and [packet review](../PRIVATE-PACKET-GALLERY.md) |
 
+## Who holds the writer lock?
+
+The hourly **000003 Coordinator** acquires and releases its own production lock. Each run must prove ownership before it can change either repository or use a production capability. The private publisher keeps the lock history on a dedicated Git branch. **Idle still means owned.** A run can verify a pair, write the handoff and release the lock in separate steps.
+
+See [how the writer lock works](operations.md#coordinator-writer-lock) for the actors, state transitions and failure cases. The [recovery runbook](../COORDINATOR-RECOVERY.md) shows a completed run and the evidence required after an interruption.
+
 ## Take over without the original conversations
 
 1. Obtain read access to the private publisher, its Actions evidence and the infrastructure repository through the owner. Public metadata alone supports a local audit. Operating the writer also requires access to the existing scheduled task, authenticated GitHub writes and private artifacts, native originals, private scratch and regional HTTPS. Keep administrator credentials on the trusted workstation.
