@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 29, 2026 UTC · Coordinator lock documentation
+
+[PR #70](https://github.com/bentlema/bible-visual-guide/pull/70) added the [writer lock overview](architecture/operations.md#coordinator-writer-lock) and a [worked example](COORDINATOR-RECOVERY.md#reading-a-completed-run) checked against seven private transitions and the public receipts. The [timing example](S3-RESUME.md#single-writer) now matches the existing 27-minute sheet limit including closeout. This was documentation only. See the [validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52540581224) and [guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52540581139) for guide `2a6f8366`.
+
+The hourly 000003 run that published [the previous handoff](https://github.com/bentlema/bible-visual-guide/commit/9e5907040f9cad1b129dd570b308ae832830923f) recorded a verified idle checkpoint at 14:17:21 UTC and released at 14:17:56 UTC. The scheduler recorded completion at 14:18:38 UTC. Publisher main remained `cb4404ae`. No change to the lock protocol, task, permissions, budgets or approvals.
+
+**Next turn · publication.** Recheck both heads, the private lock and outstanding work. Preserve all eight Bethel–Kedesh originals. Follow the publication instructions immediately below, including fresh preflight before any single-use read. Keep Jokneam–Othniel next for originals.
+
 ## December 29, 2026 UTC · Megiddo and Kedesh complete the eight Bethel–Kedesh originals
 
 000003 started at 13:54:45 UTC. The native service exposed no numerical counter. The capacity adapter admitted the two remaining kings. The [shared charge](https://github.com/bentlema/bible-visual-guide/commit/27bda0bad186bd346cebeff75b6bb8f529de9012) passed the wave validator and independent guard. Two concurrent first attempts returned two exact 1086 × 1448 PNGs, each preserved and decoded within 63 seconds of dispatch. Each original had one private ticket, one conditional PUT and one independent exact-version S3 readback. The wave validator and guard passed on each main receipt.
