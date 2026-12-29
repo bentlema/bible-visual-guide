@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-aphek",
+  "name": "King of Aphek",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-aphek/profile",
+  "reference": "Joshua 12:18",
+  "prompt": "King of Aphek. Joshua 12:18. Listed among the kings defeated west of Jordan. Identified by the title King of Aphek; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Broad nasal bridge and a shallow cleft in the chin. Cropped dark curls and a full beard. Brown eyes, medium brown complexion. Solid mature adult. Plain woven umber mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Broad nasal bridge and a shallow cleft in the chin. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+  "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-aphek-v1",
+  "charged_at": "2026-12-29T05:02:22.390934+00:00",
+  "prompt_sha256": "6f4535a02f3ad7b3a4d9da13457476a35ed9b5842ca7453e17d3ab82456ae4da",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-aphek/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
