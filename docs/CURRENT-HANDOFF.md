@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 29, 2026 UTC · Jokneam of Carmel and Dor originals verified
+
+Coordinator 000003 started at 16:54:45 UTC. The prior occurrence had ended at its confirmed idle checkpoint. Fresh terminal-idle recovery verified both main heads, the existing private checkpoint and the earlier 16 results. The regional endpoint and private transport probe passed. The native service exposed no numerical allowance. Two first-attempt calls under the [shared charge](https://github.com/bentlema/bible-visual-guide/commit/c39cc0a702d2015d7f128cff4a337110d1f6116e) returned separate 1086 × 1448 PNGs. Each exact original was preserved and decoded in 80 seconds.
+
+| Original | PNG bytes | Private signer | Independent readback | Verified receipt |
+| --- | ---: | --- | --- | --- |
+| King of Jokneam of Carmel | 3,482,407 | [First attempt](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52571157400) | [Exact version](https://github.com/bentlema/bible-visual-guide/actions/runs/52571574464) | [Guide main](https://github.com/bentlema/bible-visual-guide/commit/0dad3b399e0921eafd58cfceede9890735a1df38) |
+| King of Dor | 3,531,004 | [First attempt](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52572141757) | [Exact version](https://github.com/bentlema/bible-visual-guide/actions/runs/52572552897) | [Guide main](https://github.com/bentlema/bible-visual-guide/commit/f276c2a34dfe020d3d1daf4da87a0f4ac45c5ebc) |
+
+Both conditional uploads completed once. The wave validation and guard passed on both receipts. Full release replay verified 18 assets across 24 runs and 36 jobs. The original pair took 857 seconds from busy entry to verified idle. Reserve at least 857 seconds for the next original pair plus 180 seconds for closeout. Two original charges, two calls and two verified saves. No batch read, derived upload or owner decision.
+
+**Next turn · publication.** Restore the verified Bethel–Kedesh checkpoint and publish the comparison JPEG and preview PNG together at offset eight. The original read is spent. Finalize after both exact-version readbacks. The next original pair in the Jokneam–Othniel roster is the king of the nations of Gilgal and the king of Tirzah. The owner inbox is empty. Continue editorial intake at Joshua 16 when eligible.
+
 ## December 29, 2026 UTC · Eight Bethel through Kedesh labeled keys verified
 
 Coordinator 000003 started at 15:54:44 UTC. The private checkpoint restored all ten outputs against the immutable plan. The release audit matched all eight originals to the first-attempt issuer and verifier evidence. The regional endpoint and existing harmless private transport artifact passed preflight.
