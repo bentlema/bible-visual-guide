@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 29, 2026 UTC · Kings of Hepher and Aphek saved
+
+000003 started at 04:54:45 UTC. Cold reconciliation matched the Bethel and Tappuah originals. Two new calls followed the [verified shared charge](https://github.com/bentlema/bible-visual-guide/commit/4e6d33d40cebc707bdb551c51ad462a4b2d6bf3c). Each original PNG decoded at 1086 × 1448. Each received one ordered private ticket, one conditional PUT and an independent exact-version S3 readback. The wave validator and independent guard passed on both main receipts.
+
+| Original | Private signer | Independent readback | Main receipt | PNG bytes |
+| --- | --- | --- | --- | ---: |
+| King of Hepher | [52453722246](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52453722246) | [52454015294](https://github.com/bentlema/bible-visual-guide/actions/runs/52454015294) | [90c24dc1](https://github.com/bentlema/bible-visual-guide/commit/90c24dc19306f6b64f4b3d153c8fbd0872d398ed) | 3,416,054 |
+| King of Aphek | [52454344869](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52454344869) | [52454651661](https://github.com/bentlema/bible-visual-guide/actions/runs/52454651661) | [31382254](https://github.com/bentlema/bible-visual-guide/commit/31382254aa24bd953db371bbda440ac4ab74c45b) | 3,603,334 |
+
+The pair took 789 seconds from begin through confirmed idle. Reserve at least 789 seconds for the next comparable pair plus 180 seconds for closeout. Closing release replay matched four originals, eight issuer and verifier runs and twelve jobs. Publisher main is 5539631cbbba86b79f1b3204873d518508266baf. No sheet reads or derived publications occurred. No completed sheet awaits Mark. Bethel, Tappuah, Hepher and Aphek await their eight-person comparison.
+
+**Next turn · originals.** Bethel–Kedesh has four of eight verified originals. Lasharon and Taanach are next, followed by Megiddo and Kedesh if the pinned four-call admission fits. Jokneam–Othniel remains untouched. Preserve the current releases, single-writer lock, lower limits and existing Joshua 16 intake boundary.
+
 ## December 29, 2026 UTC · Kings of Bethel and Tappuah saved
 
 000003 started at 03:54:44 UTC. The cold release audit found both new Joshua packets untouched and both manifests identical. The regional HEAD, harmless private artifact and exact native-byte transfer passed. The [two-person charge](https://github.com/bentlema/bible-visual-guide/commit/baf0e58c214c7bdc3d7ada9011169a2e77503cd7) passed both the media guard and the pinned wave validator before dispatch. Each of the two approved prompts received one native call. Both exact PNGs decoded at 1086 × 1448. Each received one ordered ticket, one conditional PUT and an independent exact-version S3 readback. Both main receipts passed the wave validator and guard.
