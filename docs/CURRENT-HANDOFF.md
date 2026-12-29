@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 29, 2026 UTC · Eight Bethel through Kedesh labeled keys verified
+
+Coordinator 000003 started at 15:54:44 UTC. The private checkpoint restored all ten outputs against the immutable plan. The release audit matched all eight originals to the first-attempt issuer and verifier evidence. The regional endpoint and existing harmless private transport artifact passed preflight.
+
+The first group published the Bethel, Tappuah, Hepher and Aphek keys. Each conditional PUT returned 200. The [guide verification](https://github.com/bentlema/bible-visual-guide/commit/23dc900ac51eb0305d4508b43613596922c4b085) passed group validation, the guard and [independent version readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52559424571). A clean restore and replay confirmed offset four. The full transaction took 334 seconds from busy entry to verified idle.
+
+The second group published the Lasharon, Taanach, Megiddo and Kedesh keys. Each conditional PUT returned 200. The [guide verification](https://github.com/bentlema/bible-visual-guide/commit/a13d66469fa9358d521968015899b5c03af49734) passed group validation, the guard and [independent version readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52560426975). The full transaction took 271 seconds from busy entry to verified idle. The release replay confirmed eight original receipts and eight derived results across 20 runs and 30 jobs. Keep the existing planning allowances. This occurrence issued two group envelopes and uploaded eight keys. There were zero native calls, original charges, new original saves, batch reads or owner decisions.
+
+**Next turn · originals.** Jokneam of Carmel through Othniel is untouched. Reserve the 809-second original-pair allowance and 180 seconds for closeout. At the next publication turn restore the existing Bethel–Kedesh checkpoint and resume at offset eight for the comparison JPEG and preview PNG. The original read is spent. Finalize the sheet after both remaining version readbacks. The owner inbox is empty. Continue chapter intake at Joshua 16 when eligible.
+
 ## December 29, 2026 UTC · Bethel through Kedesh review checkpoint
 
 The Coordinator started at 14:54:43 UTC. Both active Joshua manifests matched. Release reconciliation matched the eight original receipts to 16 first-attempt issuer and verifier runs and 24 jobs. The unsigned regional endpoint check passed. The fresh private [transport probe](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52547387660) passed archive, receipt, nonce and source checks. Transport renewal took 84 seconds from busy entry to verified idle.
