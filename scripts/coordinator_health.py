@@ -32,6 +32,20 @@ def events(since):
                 yield stamp, name
 
 
+def repaired_release(commit, owner, end):
+    """Reporting only after reconcile_clock has verified the changed-start lineage."""
+    require(owner["state"] == "released" and owner["closing"] and len(commit["lineage"]) >= 2)
+    idle, busy = map(decode, commit["lineage"][:2])
+    require(idle["state"] == "idle" and idle["closing"] and busy["state"] == "busy"
+            and not busy["closing"] and busy["phase"] == "metadata"
+            and re.fullmatch(r"[a-z0-9-]+-rosters-" + owner["run"][:8], busy["transaction"])
+            and utc(busy["heartbeat"]) <= end < utc(idle["heartbeat"]) <= utc(owner["heartbeat"])
+            and utc(commit["lineage"][1]["committed_at"]) <= end
+            and end < utc(commit["lineage"][0]["committed_at"]) <= utc(commit["committed_at"]),
+            "Unconfirmed terminal repair")
+    return utc(commit["committed_at"]).isoformat()
+
+
 def summarize(task, pending, history=events):
     require(task["id"] == TASK)
     runs = task["run_details"]["run_history"]["runs"]
@@ -40,6 +54,7 @@ def summarize(task, pending, history=events):
     commit = task.get("clock_commit")
     owner = decode(commit) if commit else None
     windows = []
+    repaired = {}
     for r in runs:
         if r["recorded_status"] == "in_progress":
             continue
@@ -50,7 +65,8 @@ def summarize(task, pending, history=events):
         observed = a
         if (owner and owner["run"] == r["id"] and owner.get("slot")
                 and reconcile_clock(commit, owner, r, runs)):
-            require(utc(owner["heartbeat"]) <= b)
+            if utc(owner["heartbeat"]) > b:
+                repaired[r["id"]] = repaired_release(commit, owner, b)
             a = utc(owner["started"])
         windows.append((a, b, r["recorded_status"], observed, r["id"]))
     windows = sorted(windows, reverse=True)[:6]
@@ -66,6 +82,8 @@ def summarize(task, pending, history=events):
                 counts[name] += 1
         row = dict(run_id=run_id, start=start.isoformat(), scheduler=status,
                    elapsed_seconds=round((end - start).total_seconds()), **counts)
+        if run_id in repaired:
+            row["metadata_release_after_completion"] = repaired[run_id]
         if start != observed:
             row["scheduler_start"] = observed.isoformat()
         if i + 1 < len(windows):

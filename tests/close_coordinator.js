@@ -62,7 +62,7 @@ function fixture(busy = true) {
 (async () => {
   // Exercise the actual reader and proposal code across a later scheduler start,
   // including two independent reads back to the same paired legacy boundary.
-  for (const mode of ["ok","wrong-slot","unpaired","wrong-clock","late-acquisition"]) {
+  for (const mode of ["ok","wrong-slot","unpaired","wrong-clock","late-acquisition","during-walk"]) {
     const x = fixture();
     const legacy = x.state.head.lineage[1];
     const acq = {sha:sha(0), tree:{sha:tree}, parents:[{sha:sha(90)}],
@@ -80,6 +80,7 @@ function fixture(busy = true) {
         data = clone([head, ...head.lineage, acq].find(entry => url.endsWith(entry.sha)));
         if (data.sha === sha(2)) {
           ++traces;
+          if (mode === "during-walk") x.run.started_at = "2026-12-28T15:18:40.104534Z";
           data.committer = {date:mode === "late-acquisition" ?
               "2026-12-28T15:18:50Z" : "2026-12-28T14:56:01Z"};
           if (mode === "wrong-clock") data.message = data.message.replace("14:54:44","14:54:45");
@@ -98,18 +99,24 @@ function fixture(busy = true) {
       assert.equal(x.state.creates, 0);
     }
   }
-  for (const lost of [false,true]) {
+  for (const result of ["success","lost","empty","timeout"]) {
     const {go, io, state} = fixture();
     const send = io.update;
-    if (lost) io.update = async args => { await send(args); throw Error("timeout"); };
+    io.update = async args => {
+      const response = await send(args);
+      if (result === "lost") throw Error("timeout");
+      if (result === "empty") return;
+      if (result === "timeout") return {isError:true, content:[{text:"timeout"}]};
+      return response;
+    };
     assert.deepEqual(await go(), {idle_sha:sha(4), released_sha:sha(5)});
-    assert.deepEqual(state.actions, ["idle","release"]);
+    assert.deepEqual(state.actions, ["idle","idle","release","release"]);
     assert.equal(state.creates, 2);
     assert.equal(state.updates, 2);
   }
   const early = fixture(false);
   assert.deepEqual(await early.go(), {idle_sha:sha(2), released_sha:sha(4)});
-  assert.deepEqual(early.state.actions, ["release"]);
+  assert.deepEqual(early.state.actions, ["release","release"]);
   for (const change of [
     x => x.owner.owned_sha = sha(30), x => x.owner.token = id(), x => x.owner.run_id = id(),
     x => delete x.state.proof, x => x.state.proof.unresolved.push("ticket")
@@ -128,8 +135,46 @@ function fixture(busy = true) {
   await assert.rejects(retry.go(), /fence/);
   retry.owner.owned_sha = retry.state.head.sha; // Explicitly confirmed idle in same execution.
   assert.deepEqual(await retry.go(), {idle_sha:sha(4), released_sha:sha(5)});
-  assert.deepEqual(retry.state.actions, ["idle","release","release"]);
-  for (const mode of ["lost-create","competing-parent","lost-update","conflict","wrong-head","tree","parents","message"]) {
+  assert.deepEqual(retry.state.actions, ["idle","idle","release","release","release"]);
+  // The detached commit must not be published if either main moves, the scheduler
+  // changes or fresh proof fails in the gap between creation and the ref update.
+  for (const busy of [true,false]) {
+    for (const mode of ["guide","publisher","completed","competing","slot","start",
+                         ...(busy ? ["job","missing-proof"] : [])]) {
+      const {io, state, go, owner, run} = fixture(busy);
+      const context = io.context;
+      io.context = async (...args) => {
+        const data = await context(...args);
+        if (!state.creates) return data;
+        if (mode === "guide" || mode === "publisher") {
+          data[mode] = sha(80);
+          if (busy) data.proof[mode] = data[mode];
+        }
+        if (mode === "completed") run.recorded_status = "completed";
+        if (mode === "competing") data.task.run_details.run_history.runs.push({...run, id:id()});
+        if (mode === "slot") run.scheduled_for = "2026-12-28T15:19:26Z";
+        if (mode === "start") run.started_at = "2026-12-28T14:54:44.000001Z";
+        if (mode === "job") data.proof.active_jobs.push("pending");
+        if (mode === "missing-proof") delete data.proof;
+        return data;
+      };
+      await assert.rejects(go());
+      assert.equal(state.head.sha, owner.owned_sha);
+      assert.equal(state.creates, 1);
+      assert.equal(state.updates, 0);
+    }
+  }
+  const clock = fixture();
+  const original = clock.io.context;
+  clock.io.context = async (...args) => {
+    const data = await original(...args);
+    data.now = "2026-12-28T15:15:0" + clock.state.actions.length + "Z";
+    return data;
+  };
+  await clock.go();
+  assert.equal(JSON.parse(clock.state.head.message.slice(10)).heartbeat, "2026-12-28T15:15:03+00:00");
+  for (const mode of ["lost-create","competing-parent","lost-update","conflict","contradiction",
+                       "wrong-head","tree","parents","message"]) {
     const {io, state, go} = fixture();
     const create = io.create, update = io.update;
     io.create = async args => {
@@ -142,6 +187,7 @@ function fixture(busy = true) {
       if (mode === "lost-update") { ++state.updates; throw Error("timeout"); }
       await update(args);
       if (mode === "conflict") return {structuredContent:{success:false}};
+      if (mode === "contradiction") return {isError:true, structuredContent:{success:true}};
       if (mode === "wrong-head") state.head.sha = sha(99);
       if (mode === "tree") state.head.tree.sha = sha(99);
       if (mode === "parents") state.head.parents.push({sha:sha(99)});
