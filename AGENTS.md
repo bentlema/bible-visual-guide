@@ -48,3 +48,12 @@ For the owner-approved two-scene text-only pilot within Test 03, use docs/TEST-0
 ## Required current handoff
 
 Read [docs/CURRENT-HANDOFF.md](docs/CURRENT-HANDOFF.md) at the beginning of every coordinator session or fresh conversation. Reconcile it with live main, the queue, CI, actual task/run results and newer decisions before resuming. The Coordinator (including a foreground agent acting in that role) owns the handoff: update it after every material milestone or authorization/scheduling change, including blocked/partial completion, and before handing off or ending a session. Follow its maintenance rule, preserving a verified timestamp, source checkpoint, evidence, live task status, outstanding decisions and next safe action. Do not infer success from a scheduled time. Publish with an expected-head non-force update. Workers keep publishing their ordinary receipts; do not create per-scene handoff gates or unnecessary recurring tasks. Preserve newer work and never reset to a historical checkpoint.
+
+## Engineering standards
+
+For software, tests, automation and their documentation, consult the owner's **Engineering Standards** (edition `1.0.0-draft.1`, file `docs/ENGINEERING-STANDARDS.md`) when available through authorized access. Keep the source private. Anyone without access can work from the guidance below.
+
+- Start with the intended behavior and a focused test when practical. Preserve existing contracts while refactoring. Exercise a likely failure and report what was verified.
+- Follow Robert C. Martin’s testing and dependency practices. Favor John Ousterhout’s approach when design advice conflicts. Hide complexity behind a clear interface and explain non-obvious constraints.
+- Apply Mark Bentley’s principle independently. Favor KISS over DRY if eliminating repetition would make the code harder to follow, test or change.
+- Update affected documentation with the change. All project instructions, editorial decisions, approvals and operational limits remain in effect.
