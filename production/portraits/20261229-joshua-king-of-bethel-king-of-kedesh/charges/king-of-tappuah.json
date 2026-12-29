@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-tappuah",
+  "name": "King of Tappuah",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-tappuah/profile",
+  "reference": "Joshua 12:17",
+  "prompt": "King of Tappuah. Joshua 12:17. Listed among the kings defeated west of Jordan. Identified by the title King of Tappuah; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. High rounded forehead and tapered jaw. Short dense curls with silver temples. Brown eyes, warm brown complexion. Compact older adult. Plain woven sage mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: High rounded forehead and tapered jaw. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+  "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-tappuah-v1",
+  "charged_at": "2026-12-29T04:02:55.615775+00:00",
+  "prompt_sha256": "d214d3451f91b02c67c5d7dd739d2e65c937d22e866f04981094f7cd72377ef3",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-tappuah/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}

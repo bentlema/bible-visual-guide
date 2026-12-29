@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-bethel",
+  "name": "King of Bethel",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-bethel/profile",
+  "reference": "Joshua 12:16",
+  "prompt": "King of Bethel. Joshua 12:16. Listed among the kings defeated west of Jordan. Identified by the title King of Bethel; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Straight brows above wide-set eyes. Wavy hair swept behind the ears. Brown eyes, deep brown complexion. Slender mature adult. Plain woven russet mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Straight brows above wide-set eyes. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+  "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-bethel-v1",
+  "charged_at": "2026-12-29T04:02:55.615775+00:00",
+  "prompt_sha256": "454da3d3bd3f666815014d7baec4e7b8eec7dd5ff5d22e338cada4b96cebf28d",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-bethel/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
