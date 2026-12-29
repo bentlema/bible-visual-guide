@@ -6,22 +6,39 @@ The hourly 000003 Coordinator remains the only writer. Use this route only when 
 
 Reconcile the live task, both heads, active manifests, complete ticket and read history, holds, approvals, saved receipts and any outstanding attempts. Follow [ownership and recovery](COORDINATOR-RECOVERY.md), [phase deadlines](S3-RESUME.md) and [production admission](S3-SERIES.md). Use the existing generation lock phase `pair` for either width. Stay busy through the last verified receipt. Preserve the private run identity and recheck ownership before each effect.
 
-Run `python3 -B scripts/portrait_four.py SCOPE status`. Only offsets 0 and 4 may reserve four. Where four do not fit, two may start at 0, 2, 4 or 6. An unresolved charge blocks new work. Recalculate these values before admission and again before writing the charge.
+Run `python3 -B scripts/portrait_four.py SCOPE status`. Only offsets 0 and 4 may reserve four. Two may start at 0, 2, 4 or 6. An unresolved charge blocks new work. Recalculate the full budget before admission and again before recording a charge.
 
-| Input | Meaning |
+### Evidence for native calls
+
+Follow the [owner decision](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7682196959) and [continued portrait policy](https://github.com/bentlema/bible-visual-guide/issues/21#issuecomment-7688875119). A native service that offers **no numerical counter** can still accept bounded first attempts. Record the missing counter as `unreported`. The actual balance stays unknown. Never convert plan percentages, elapsed time, previous successes, or a reset assumption into calls. Never spend a test image to check capacity.
+
+Inspect the actual runner’s native image tool, exact original-byte capture, service notices, known limits and previous stops. A missing tool, denied access, failed lookup of an expected counter, service error, ambiguous restriction, incomplete ledger or unverifiable usage against a known ceiling requires a hold. Keep every earlier applicable limit or denial in effect until reconciled by an authoritative update or confirmed reset. Later silence cannot clear it. Include calls outside this roster and other workloads when the limit covers them.
+
+Use [native_capacity.py](../scripts/native_capacity.py) on the clean live guide checkout for both `admit` and `charge`. It calls the unchanged pinned `portrait_four.prepare`. Its internal numeric `available` argument is the requested reservation width **only after** all applicable limits allow it. It is never published as provider telemetry. The helper checks evidence supplied by the Coordinator. It cannot query the account or authenticate remote inputs by itself.
+
+Pass private JSON on stdin. For `admit`, supply only the key `evidence`. For `charge`, refresh after confirmed busy acquisition and supply `evidence` plus `lock`, the same private [run_lock check bundle](COORDINATOR-RECOVERY.md) with the fresh authenticated snapshot, reduced task, current heads and original private credentials. No prompt, signed URL, lock or raw observations in Git. Use the following exact fields inside `evidence`.
+
+| Field | Source and interpretation |
 | --- | --- |
-| `--charged` | All calls charged in this occurrence across all scopes, including uncertain outcomes and corrections. Never exceed 24. |
-| `--available` | Remaining calls after applying lower daily, provider and other limits. Reconcile unknown limits first. |
-| `--remaining` | Whole seconds left until the earliest of actual run start plus 25 minutes, the next distinct slot and any earlier platform cutoff. Include preflight in elapsed time. |
-| `--estimate` | Conservative seconds for this width through confirmed idle, including staging, generation, ordered saves and CI. Use current observations. |
+| observed_at, run_id, guide | Actual UTC timestamp from this inspection, scheduled run UUID and exact live guide main SHA. Refresh within 60 seconds of each invocation and after the latest lock transition for charge. |
+| native_tool, service | Use `image_gen__imagegen` and `no_restriction_observed` only after checking native access, byte preservation and service status on this runner. A hold takes priority over all counts. |
+| reconciled, outstanding | Boolean true only after all limits, prior restrictions, usage and outstanding work have been reconciled. Require integer zero outstanding before a new wave. |
+| charged | All charges this occurrence across all scopes, failed attempts, corrections and uncertain outcomes included. The charge step also checks a floor from all S3 portrait charge records since the original run start. Aggregate ceiling 24. |
+| provider_remaining | Actual nonnegative integer remaining calls when supplied, including zero. Use the literal string `unreported` only for an unexposed numeric meter with no unresolved restriction. |
+| daily | Applicable daily constraint in the format below. Use `none_reported` only when no daily ceiling applies or is reported. |
+| other | Array of every other applicable constraint, including carried limits, with an empty array only after a complete survey finds none. |
 
-The initial four-call planning floor is 1,200 seconds, based on twice the observed 591-second pair rounded up. It is a qualification estimate. The pair floor is 727 seconds. Use the higher of the floor and the current estimate, then reserve at least 180 seconds for closeout. Allow more if needed. If neither width fits, defer generation. No time carries over from the sheet budget.
+Each constraint is either `{"remaining": N}` for verified remaining calls or `{"limit": N, "used": M}` for an absolute ceiling and verified total consumption in its actual window. All counts are nonnegative integers. Missing values, booleans, fractions and unverified consumption cannot qualify. Include existing commitments in consumption. If a real limit allows two but not four, admit only an eligible pair. If fewer than two remain, hold without charging.
+
+Use whole seconds left until the earliest of actual run start plus 25 minutes, the next distinct slot and any earlier platform cutoff. Count preflight. Estimate through confirmed idle including staging, generation, ordered saves and CI. Keep at least 180 seconds for closeout. The floors are 1,200 seconds for four and 727 for two. Use the higher of the floor and the current measured estimate in the handoff. No time carries over from the sheet budget.
 
 ```bash
-python3 -B scripts/portrait_four.py "$scope" admit --charged "$used" --available "$available" --remaining "$seconds" --estimate "$estimate" "${people[@]}"
+python3 -B scripts/native_capacity.py "$scope" admit --remaining "$seconds" --estimate "$estimate" "${people[@]}" < "$private/admission.json"
 ```
 
-Supply the next two or four exact roster IDs. After admission, refresh all checks and use `charge` with the updated values. Publish only the returned charge files together under the [metadata guard](OFF-GIT-MEDIA-GUARD.md), with one timestamp and one source commit. Use the prefix `S3 four - ` including the trailing space for the charge, each original verification request and each original receipt, for both widths. Validate the resulting push with `python3 -B scripts/portrait_four.py validate BEFORE HEAD`. Require green checks on the exact SHA before dispatch.
+The read-only result lists proposed paths. Verify the exact next two or four people and allow time for the entire wave. For the local charge preparation, run the same command with `charge` and the newly observed private bundle after a verified `pair` begin. The helper rechecks the lease and caps remaining time by the original clock. A hold or partial local result grants no permission to publish. Reconcile first. Never call the numeric driver directly to override a hold.
+
+Publish only the returned charge files together under the [metadata guard](OFF-GIT-MEDIA-GUARD.md), with one timestamp and one source commit. Recheck the live lock and both heads before each effect. Use the prefix `S3 four - ` including the trailing space for charge, each original verification request and each original receipt, for both widths. Validate with `python3 -B scripts/portrait_four.py validate BEFORE HEAD`. Require green exact-SHA CI and guard. Immediately before dispatch recheck the actual tool, service and lower limits for the still unsent members under this existing reservation. Never count a reservation twice. On a new restriction, refusal or uncertain result stop, preserve all charges and any returned bytes, and report the exact reason privately. No replay or automatic retry.
 
 ## Save and resume
 

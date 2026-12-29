@@ -45,7 +45,7 @@ Open the [Asriel receipt](../../production/portraits/20261222-numbers-asriel-tah
 
 ## Coordinator configuration
 
-The December 22 baseline is one enabled task, **000003 – Visual Bible – Coordinator**, hourly at minute 18 (UTC start anchor 2026-12-13 23:18:26), a fresh chat on Astra Low. Check actual task settings, run history and remaining allowance with the owner. A schedule is no guarantee of execution. Never start a second writer to compensate for a missed run.
+The December 22 baseline is one enabled task, **000003 – Visual Bible – Coordinator**, hourly at minute 18 (UTC start anchor 2026-12-13 23:18:26), a fresh chat on Astra Low. Check actual task settings, run history and [native capacity evidence](../PORTRAIT-FOUR.md#evidence-for-native-calls). Keep unreported counters distinct from reported exhaustion. A real limit, unresolved restriction or unknown consumption under a known cap stops admission. A schedule is no guarantee of execution. Never start a second writer to compensate for a missed run.
 
 If the task is lost, reconcile pending work and confirm there is no other enabled or in-flight writer before owner-controlled restoration. Use this instruction text with the linked runbooks. Refresh time-limited transport evidence separately. A mode label alone cannot establish native access.
 

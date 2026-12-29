@@ -31,7 +31,7 @@ charge. Preserve the existing original-byte, staging, time and transport checks.
 On paired rosters use [series_entry.py](../scripts/series_entry.py) for both original and sheet commands. It preserves all frozen inputs and replays the complete Git history with both sides of each merge. The integration merge `7134829` inherited Piram and Japhia’s existing records unchanged from `177a147`. It authorizes no additional charge. Require exact inheritance of the entire monitored path set from one parent, check the underlying events and stop on any ambiguous or altered history. See [operations](architecture/operations.md#inherited-production-records).
 
 Use the [release preflight](RELEASE-PREFLIGHT.md) across all active rosters. Use one clean full-history blob-filtered guide checkout and refresh it incrementally.
-Use [four-portrait admission and preservation](PORTRAIT-FOUR.md) only when all three new tools are pinned. Use its status, admission, charge, per-person save, validation and build commands for either width, then the grouped sheet route. For unmarked releases continue the existing pair route. The commands below use python3 -B. SCOPE is the active packet ID.
+Use [four-portrait admission and preservation](PORTRAIT-FOUR.md) only when all three new tools are pinned. Use the [native capacity checks](PORTRAIT-FOUR.md#evidence-for-native-calls) for admission and charge and the pinned driver for status, per-person save, validation and build for either width, then the grouped sheet route. For unmarked releases continue the existing pair route. The commands below use python3 -B. SCOPE is the active packet ID.
 
 - scripts/series_entry.py SCOPE status
 - scripts/series_entry.py SCOPE admit FIRST SECOND
