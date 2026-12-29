@@ -1,0 +1,116 @@
+# A queue for each step of image production
+
+**Decision under test · December 29, 2026.** Build an isolated transport rehearsal in Oregon. Keep both native and API rendering open until cost, throughput and visual continuity have been compared. This proposal leaves 000003, its writer lock, its releases, both live repositories' production contracts, budgets, storage and review decisions in place.
+
+[Run the rehearsal](../../tools/image_gen/README.md) · [Bible adapter](../../tools/image_gen/BIBLE.md) · [Private Terraform runbook](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/IMAGE-GEN-SANDBOX.md) · [Current production route](operations.md)
+
+## Where the time goes
+
+For Bethel through Kedesh, 8 originals took **10 h 00 m 02 s** from [first charge](https://github.com/bentlema/bible-visual-guide/commit/baf0e58c214c7bdc3d7ada9011169a2e77503cd7) to [last verified original receipt](https://github.com/bentlema/bible-visual-guide/commit/6b1a94e63514e796408b0e341277c2e4c7040861) on December 29. That is 0.80 verified originals per elapsed hour for this one packet. The four pair transactions took 728, 789, 736 and 809 seconds from busy to idle, totaling 51 m 02 s, equivalent to 9.4 originals per *active* hour. The last two PNGs were preserved within 63 seconds of dispatch. Six intervening scheduled windows recorded no tracked activity. The [handoff](https://github.com/bentlema/bible-visual-guide/blob/8f37379f05e6e91220d7fbb752a37230d96c01b1/docs/CURRENT-HANDOFF.md) records the interruptions and separate sheet work.
+
+The two clocks have different endpoints. They show why we should measure waiting, generation, transfer and verification separately. They do not predict a new sustained rate. The largest immediate opportunity is to let independent jobs proceed while other jobs are being checked, published or reviewed.
+
+## Who submits and who runs
+
+The producer is a small **manifest compiler and submitter**. A project supplies a pinned, ordered JSON manifest. For the Guide, a request in chat still starts with the registry, passage, identity, family cues and review of the frozen prompt. A future trusted release workflow validates that exact Git revision, both manifests, ownership and open holds, then submits each eligible group once using short-lived credentials. Generic projects can use the same interface from a CLI or a service. An approved manifest remains replayable input if submission is interrupted. Untrusted PR code cannot enqueue. The current CLI takes explicit synthetic manifests only.
+
+Use GitHub Actions for tests, reviewed releases and publishing consolidated evidence. The future private release job should assume a narrowly scoped OIDC role tied to the exact repository and protected ref. A change to a released manifest or an explicit dispatch is enough. Do not schedule polling jobs or keep a GitHub-hosted runner open as a queue service. [GitHub event semantics](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule) and [Actions use limits](https://docs.github.com/en/site-policy/github-terms/github-terms-for-additional-products-and-features) favor keeping the continuous runtime outside Actions.
+
+The **sandbox** uses four standard SQS queues with Lambda event source mappings. Each invocation receives one item. Two invocations per mapping can work concurrently, with no dependency on an hourly clock. The mappings start disabled. Readiness and success are determined from receipts, never from the absence of visible messages.
+
+```mermaid
+flowchart TD
+  P["Approved manifest or synthetic CLI"] --> I["Incoming requests"]
+  I --> G["Render and preserve original"]
+  G --> C["Candidates"]
+  C --> Q{"Technical review"}
+  Q -->|Pass| R["Reviewed"]
+  Q -->|Hold| H["Isolate one identity"]
+  R --> F["Verify and finalize exact version"]
+  F --> D["Completed"]
+  D --> L["Record completion"]
+  L -->|Last roster member| S["Labeled sheet and review inbox"]
+  S --> M{"Owner decision"}
+  M -->|Approve| A["Release dependent uses"]
+  M -->|Revise| V["New version and authorization"]
+  V --> P
+```
+
+The diagram is the intended production design. In the pilot, rendering creates deterministic PNG test swatches. QA checks their exact bytes. The last member emits an ordered review manifest and the operator can open a private HTML sheet. Human decisions, real provider dispatch and production publication stay outside the sandbox.
+
+| Queue, with sandbox prefix `image-gen-sandbox-` | Durable work before acknowledging |
+| --- | --- |
+| `incoming-requests` | Verify the exact request. Write and read back `staging/<project>/<subject>/vNNN/original.png`. |
+| `candidates` | Check the pinned original. Save the reviewed copy under `reviewed/` and record the QA scope. Preserve the original. |
+| `reviewed` | Verify request, reviewed bytes and original digest. Store the exact image and metadata with all input pins under `final/`. |
+| `completed` | Verify the final receipt and bytes. Record the unique completion, with owner approval pending. Assemble `reviews/<batch>/sheet.json` when the entire roster is ready. |
+
+The proposed production prefix is `image-gen-`. Each source gets its own `-deadletter` queue. A completion event has one consumer. If additional subscribers need independent copies later, fan out to separate queues. Competing consumers of one SQS queue would divide the work.
+
+## Portable image contract
+
+The stable identity is project, canonical subject including any life stage or variant, and creative version. Keep the S3 VersionId, prompt SHA-256, batch digest and delivery ID distinct. A changed style or prompt at a previously used identity is a conflict. Give an alternate rendition a new version or a distinct variant identity. No two styles inadvertently reuse one output.
+
+The request contains a schema version, kind, editable style object, exact prompt, ordered reference list and project metadata. Kind and style are open-ended. A style can carry its own revision, palette, line treatment, lighting, texture, negative constraints and output preferences. Keep archival inputs with the compiled prompt. Include dimensions, aspect, format, permitted renderer, quality, policy version, any parent version and reasons for change in the pinned request before a real release. Use authorized asset IDs with version and digest for references. No credentials, expiring URLs or image bytes in Git or queue bodies.
+
+The full request lives in immutable S3 JSON. A small SQS envelope binds the job, stage, roster digest and request digest. Workers fetch the exact version from the ledger, never a mutable latest prompt. Use the [Bible adapter](../../tools/image_gen/BIBLE.md) to see the complete metadata for an existing release. An adapter cannot grant approval.
+
+## Crash and retry contract
+
+SQS offers [at-least-once delivery](https://docs.aws.amazon.com/lambda/latest/dg/with-sqs.html). Receiving a message hides it temporarily. Only successful return lets the Lambda poller delete it. A dead worker leaves it for redelivery after visibility expires. [AWS guidance](https://docs.aws.amazon.com/lambda/latest/dg/services-sqs-configure.html) informs the rehearsal's 60 s function timeout, 360 s visibility and five receives. Sources retain four days. [DLQs](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-dead-letter-queues.html) retain 14 days from the original standard-queue enqueue timestamp. Do not recycle them unattended.
+
+| Interruption | Restart behavior |
+| --- | --- |
+| Before submission finishes | Resubmit the identical ordered file. Hash-addressed blobs can be reused. [DynamoDB transactions](https://docs.aws.amazon.com/amazondynamodb/latest/developerguide/transaction-apis.html) reserve all identities together. Conflicting batches cannot each acquire half. |
+| After an object write, before checkpoint | Rehearsal workers use deterministic output and [create-only S3 writes](https://docs.aws.amazon.com/AmazonS3/latest/userguide/conditional-writes.html). On a precondition failure discover the version and compare its exact bytes. A mismatch stops the job. Live Guide transfers retain their existing reconciliation rules. |
+| Two workers receive the same job | Both may compute the same harmless test pattern. Only one conditional phase transition succeeds. Stale events cannot advance a newer phase or replace a different version. |
+| After the ledger advances, before the next send | The row contains the next stage with `sent=false`. The original delivery still needs an acknowledgement. Replaying it repairs that pending send. A failed initial producer send needs identical resubmission or targeted recovery. |
+| After send, before acknowledgement | A second send is possible. Recheck phase and batch before marking a send. An older worker cannot mark the next worker's handoff sent. |
+| After completion, before sheet assembly | Replay completion against the same roster. Strong reads find completed siblings. Concurrent sheet writers must produce identical ordered pins. Unrelated rosters continue immediately. |
+| Poison message, expired retention or prolonged outage | Inspect the specific DLQ and ledger. Repair the cause, resume only the pinned checkpoint and verify terminal evidence. No source purge. Track outstanding owner reviews durably beyond SQS retention. |
+
+For production, add an indexed reconciler for stalled pending sends, terminal jobs lacking sheets and approved manifests without admission receipts. Use a time-bounded, conditional claim per stalled entry and reconcile active work before redelivery. That watchdog repairs omissions independently of the normal queue trigger. Keep immutable transition history and an admission epoch, so an old worker cannot commit after a cutover. The pilot exposes manual, targeted repair and uses a small paginated status scan.
+
+### The billable boundary
+
+Never make the test swatch function call an image provider. Its retry semantics depend on deterministic local output. A live worker needs a separate, tested adapter.
+
+1. Check release and revocation, prior attempts, any holds, permitted provider, shared budget and lower provider limits. Reserve one attempt and its share of the budget atomically across all workers. Publish the required Guide charge and verify it before any native call. An existing 24-call ceiling belongs to the whole authorized run. A continuous replacement needs an explicit aggregate window and rate policy before activation.
+2. Only the reservation winner may issue the call. Disable implicit create retries. Persist the exact dispatched prompt, attempt ID and available provider correlation ID. Adopt an existing result by ID only when the provider supports it. For long operations use a separate submit/collect path with durable checkpoints or a bounded long-polling process with visibility renewal. Recalculate timeouts before using any real renderer.
+3. Preserve original bytes immediately in private durable storage. Independently read back the version, length, digest and type. Persist provider output metadata including any revised prompt. Checkpoints and completion require proof.
+4. If a call may have happened and there is no provable outcome, park *that attempt* for reconciliation and acknowledge only after the hold is durable. Never infer a free retry from an expired lease or empty queue. A human can authorize a distinct replacement with provenance. No transport can guarantee exactly one external charge through an ambiguous provider failure.
+
+The [executable reservation example](../../tools/image_gen/test_render_boundary.py) proves only the no-repeat rule with a simulated provider. It does not provision a budget service or integrate a renderer.
+
+## Editorial parity
+
+For real Bible artwork preserve the PCE checksum, canonical person and age stage, namesakes, aliases, literal facts, artistic decisions, family links, inherited traits, individuality, regional evidence, previously approved version pins, prompt bytes and downstream dependency holds. Keep the richer watercolor with engraved pen. Where the native route requires text alone, references inform the prompt editorially. Real QA must decode pixels, check size and hash, assess likeness, anatomy, historicity, distinctness and forbidden text, and identify the reviewer and scope. An uncertain creative decision goes to the inbox with its evidence.
+
+Use the existing [sheet builder](../../scripts/series_sheet.py) and [pixel verifier](../../scripts/verify_s3_sheet.py) as the parity targets. Produce eight labeled keys, one comparison and one preview in release order, plus applicable family comparisons. A late or held member delays only its own complete sheet. Preserve the individual approved version and reason for every decision in Git. Technical completion never approves a likeness. Only the dependent scenes wait for owner approval. Retain all finite-scene holds and distinct scene acceptance.
+
+## Which rendering path wins
+
+Mark requested both options remain open on December 29. No real canary is authorized by this design.
+
+| Option | Feasibility and cost | What still needs measuring |
+| --- | --- | --- |
+| Existing ChatGPT generation | Preserves the current route and consumes included capacity. Actual credits per portrait were unavailable for the last pair. A scheduled chat has no demonstrated continuous SQS trigger. | Queue-to-dispatch delay, sustained capacity and usable originals per hour. A private, serialized [Codex trial](https://learn.chatgpt.com/docs/auth/ci-cd-auth) would be a separate decision given the earlier usage concern. Never copy credentials to a public workflow or across concurrent jobs. |
+| [Images API](https://developers.openai.com/api/docs/guides/image-generation) | Programmatic access with its own [billing](https://help.openai.com/en/articles/9039756-managing-billing-for-chatgpt-and-the-api-platform) and provider limits. Keep keys in a private secret store. | Account limits, response recovery, measured charges, likeness quality, time to verified original and throughput under the same roster. No key is used in this rehearsal. |
+
+The [OpenAI calculator](https://developers.openai.com/api/docs/guides/image-generation#calculating-costs) on December 29, 2026 returned the following standard output estimates for GPT-Image-2.6 at **1104 × 1472**. This is a nearby API-compatible 3:4 size. Both dimensions must be multiples of 16. Existing 1086 × 1448 originals remain unchanged. The numbers exclude inputs, streaming previews, revisions, AWS and any separate reviewer or orchestration model. They are estimates only.
+
+| Quality | Output tokens | One | Eight | 1,000 |
+| --- | ---: | ---: | ---: | ---: |
+| Low | 735 | $0.02205 | $0.17640 | $22.05 |
+| Medium | 1,294 | $0.03882 | $0.31056 | $38.82 |
+| High | 1,567 | $0.04701 | $0.37608 | $47.01 |
+
+After explicit authorization, compare one paired pilot on fresh, nonproduction subjects. Use the same frozen prompts, references permitted by both paths, composition and blind review rubric. Start with one request per path to validate preservation before committing the rest of a matched eight. Record operator interventions, throttling and inconclusive outcomes. Compare verified originals and owner-accepted versions per elapsed hour, call count per accepted version, actual cost per accepted version, p50/p95 latency and time to first complete sheet. Report unknown plan usage as unknown. Eight is a quality screen, not a reliable tail-latency or capacity estimate. Repeat under a bounded budget before scaling. Keep both paths available until Mark selects one.
+
+## Operations and cutover
+
+- Track logical completions from the ledger. [SQS counts are approximate](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-available-cloudwatch-metrics.html) and include repeated deliveries. The dashboard shows backlog, in flight, delayed, oldest age, receive/delete rates, DLQs, concurrency, errors, throttles and invocation p95. A nonempty DLQ or sustained age over 15 minutes raises an alarm in CloudWatch. Select a notification destination separately.
+- For conversational status, start with the [CLI report](../../tools/image_gen/README.md). Before unattended reporting, provide a read-only private report workflow emitting sanitized counts, scope, UTC timestamp and last successful receipt. Chat can retrieve that summary through the repository connector without AWS credentials. No live data source is connected in this pilot.
+- Qualify mock recovery, then a private AWS smoke test, duplicate and crash drills, multi-roster drain, zero orphan jobs and an independently verified restore. Replay metadata from both systems in read-only mode. Require matching rosters, identities, prompt hashes, exact receipt evidence and outstanding decisions. Prove comparison-sheet and family parity on authorized test material.
+- Before any cutover, approve the budget, renderer, shared admission and release changes. Finish or reconcile every live transaction. Confirm the old writer is released, pause new legacy admission, snapshot the heads and ledger, import outstanding holds, approvals, versions and spent attempts, then switch one unclaimed roster to one authorized writer. Never let both dispatch for the same identity. Consolidate Git evidence through one serialized publisher using an expected head. Monitor a complete review cycle before expansion.
+- Rollback stops new admission first. Pause polling, allow in-flight operations to finish or enter reconciliation, preserve every object and outstanding charge, and reconcile both systems by identity. Restore legacy ownership only after the new writer is fenced and legacy history reflects the new attempts. Replay only proven unstarted work.

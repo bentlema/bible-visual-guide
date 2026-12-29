@@ -6,6 +6,10 @@ The project turns the immutable KJV Pure Cambridge Edition into an illustrated r
 
 [Portrait intake through Malachi](../S3-SERIES.md#old-testament-portrait-intake) defines which books the Coordinator inventories. The active S3 manifest separately identifies which exact people may be produced. The [review backlog](../REVIEW-BACKLOG.md) tracks owner decisions across releases.
 
+## Isolated engineering work · December 29, 2026
+
+The [image pipeline proposal and test evidence](image-gen.md) cover an SQS rehearsal with no live renderer, a [read-only portrait adapter](../../tools/image_gen/BIBLE.md), cost comparison and cutover gates. No production route changes.
+
 ## Throughput changes · December 27, 2026
 
 The existing hourly Coordinator retains one writer, the aggregate ceiling of 24 and separate eight-person owner reviews. The production contract is selected by exact release pins, even when new tools are present on main.

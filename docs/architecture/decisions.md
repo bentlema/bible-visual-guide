@@ -37,3 +37,8 @@ A renewable DynamoDB lease with a monotonically increasing ownership number is a
 For changes to paths, identities, release contracts, storage or scheduling, update the affected chapter, diagrams, command examples and linked runbook in the same change. Coordinate [publisher documentation](https://github.com/bentlema/bible-visual-guide-publisher/blob/main/docs/ARCHITECTURE.md) and [infrastructure records](https://github.com/bentlema/terraform/blob/main/docs/ARCHITECTURE.md) with their own implementation changes. Preserve prior decisions with dates and replacement links.
 
 Use a focused engineering PR. Check links, execute read-only examples, run affected tests and the media guard, then inspect both PR and main checks. Document what was proposed, merged, deployed, exercised live and approved separately. Update the [handoff](../CURRENT-HANDOFF.md) with evidence and the next safe action. Keep volatile counts there and in receipts so architecture examples stay reproducible.
+
+
+## December 29, 2026 · Proposed image generation sandbox
+
+Trial [continuous queue workers and per-job checkpoints](image-gen.md) apart from the live Coordinator. Use GitHub Actions for release validation and publication, AWS for the synthetic queue trial and independent owner review for likenesses. The cost is additional queue, function, storage and monitoring infrastructure. Mark requested comparison of cost and throughput before choosing native generation or a separately billed API. No change to providers, authorized calls, existing releases, locks, schedules or approvals.
