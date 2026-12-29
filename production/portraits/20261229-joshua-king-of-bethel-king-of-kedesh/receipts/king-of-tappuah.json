@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-tappuah",
+  "profile_version": 1,
+  "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-tappuah-v1",
+  "charge_sha256": "86a0c71724a9560f5e6b12f2535c6335d61080a784748737368b4923b209da61",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/baf0e58c214c7bdc3d7ada9011169a2e77503cd7",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-tappuah/mature-adult/v001/original.png",
+    "version_id": "XyQ3i1X7FmKhf39dc75BZFVk40trrUO.",
+    "bytes": 3784773,
+    "sha256": "6cb4206ceae1be6817ec51abc97a68b5f86c9efdcfe0a347758129d3fc305bc0",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-tappuah/mature-adult/v001/original.png",
+    "version_id": "XyQ3i1X7FmKhf39dc75BZFVk40trrUO.",
+    "bytes": 3784773,
+    "sha256": "6cb4206ceae1be6817ec51abc97a68b5f86c9efdcfe0a347758129d3fc305bc0",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "2f4474d4-3aaa-4a9e-8a14-197a6ebf5768",
+    "source_commit": "baf0e58c214c7bdc3d7ada9011169a2e77503cd7",
+    "source_sha256": "86a0c71724a9560f5e6b12f2535c6335d61080a784748737368b4923b209da61",
+    "issuer_commit": "1300ba20a9c154b38acd0a79b80c2b0c3e6124b6",
+    "issuer_run": 52446699386,
+    "ticket_sha256": "f051c85ece8ab2f8d329fc560b94289dc3294a8f76316455bd9ed49578c26b73",
+    "verification_run": 52446899109,
+    "verification_commit": "9a8771008b5bc2a294401c56fb064961dcf286ec",
+    "verification_request_sha256": "e8bb3c0ee694213078d56b982848979450c5601b74966d447d5a919333cd78b5"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-29T04:12:52.368113+00:00"
+}
