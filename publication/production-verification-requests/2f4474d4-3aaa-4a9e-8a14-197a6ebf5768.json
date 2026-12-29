@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "2f4474d4-3aaa-4a9e-8a14-197a6ebf5768",
+    "nonce": "02fcbc7f4abf31010c91d90f835077b2472f44fab08348c9f499986d9c937b6c",
+    "sha256": "6cb4206ceae1be6817ec51abc97a68b5f86c9efdcfe0a347758129d3fc305bc0",
+    "size": 3784773,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+      "person_id": "king-of-tappuah",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "baf0e58c214c7bdc3d7ada9011169a2e77503cd7",
+    "source_sha256": "86a0c71724a9560f5e6b12f2535c6335d61080a784748737368b4923b209da61"
+  },
+  "version_id": "XyQ3i1X7FmKhf39dc75BZFVk40trrUO.",
+  "issuer_commit": "1300ba20a9c154b38acd0a79b80c2b0c3e6124b6",
+  "issuer_run": 52446699386,
+  "ticket_sha256": "f051c85ece8ab2f8d329fc560b94289dc3294a8f76316455bd9ed49578c26b73",
+  "s3_request_id": "BQ4RQMAPMPFHB9YR"
+}
