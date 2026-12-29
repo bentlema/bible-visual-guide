@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-megiddo",
+  "name": "King of Megiddo",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-megiddo/profile",
+  "reference": "Joshua 12:21",
+  "prompt": "King of Megiddo. Joshua 12:21. Listed among the kings defeated west of Jordan. Identified by the title King of Megiddo; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Strong cheekbones and an upturned nose tip. Short coarse black curls. Brown eyes, olive-brown complexion. Slender adult. Plain woven olive mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Strong cheekbones and an upturned nose tip. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+  "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-megiddo-v1",
+  "charged_at": "2026-12-29T14:01:39.932914+00:00",
+  "prompt_sha256": "dda4b59328f1ae9538247b8cdad3e0b4f75fc21bcc71a218d794ed99860e3db3",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-megiddo/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
