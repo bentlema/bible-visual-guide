@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "asset": {
+      "asset_id": "king-of-megiddo-key",
+      "book": "joshua",
+      "creative_version": 1,
+      "kind": "comparison",
+      "packet_id": "20261229-joshua-king-of-bethel-king-of-kedesh"
+    },
+    "content_type": "image/png",
+    "nonce": "27a19da25540b35ba32498550b0774ce7648b2b7c4ae1f3ab33fd557bdf23725",
+    "purpose": "production-asset-upload",
+    "request_id": "2d71731a-17d1-42b3-b2a6-c64edf1d67b5",
+    "schema": 1,
+    "sha256": "32a85582bdd71db5b72f322285f12cee559d0c88b398ba46833ca3fb930b9b31",
+    "size": 3123358,
+    "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+    "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5"
+  },
+  "version_id": "evcmMSMJSPTNvfyEOD7GP3e0HDS7xgcB",
+  "issuer_run": 52559854039,
+  "issuer_commit": "e7fe7e7836d5f66dfb0cd14c0a03e8128bb09009",
+  "ticket_sha256": "f40be26b10479b06b094fb8079f1e6c9ac85f73ee884cfe593836f42dee480ed",
+  "s3_request_id": "5R2NBJ22110B6K03"
+}

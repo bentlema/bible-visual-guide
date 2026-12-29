@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "asset": {
+      "asset_id": "king-of-taanach-key",
+      "book": "joshua",
+      "creative_version": 1,
+      "kind": "comparison",
+      "packet_id": "20261229-joshua-king-of-bethel-king-of-kedesh"
+    },
+    "content_type": "image/png",
+    "nonce": "1baa911261b381c1413fd6cd979bc76385c3571fd8a6c3e0ff741e06edb20ee5",
+    "purpose": "production-asset-upload",
+    "request_id": "05d42cd7-1a75-4bc9-96b3-5f802f305d94",
+    "schema": 1,
+    "sha256": "0b6068e0a56be308a79610a147ecee7b031b2f393b7a32409afee3973acf8747",
+    "size": 3126540,
+    "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+    "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5"
+  },
+  "version_id": "cqgpIcx_bgURKZLfBb3iOTx5JtWJR3.J",
+  "issuer_run": 52559854039,
+  "issuer_commit": "e7fe7e7836d5f66dfb0cd14c0a03e8128bb09009",
+  "ticket_sha256": "1b01c065eee44ba24a802f2fbb55d8787d981686f2c258dc05ea0c903895299d",
+  "s3_request_id": "XPFX6JN8CDA2YTFN"
+}
