@@ -104,6 +104,28 @@ class Recovery(unittest.TestCase):
             self.reject(b)  # Never repeat the same step.
         self.assertGreaterEqual(self.validate.call_count, 3)
 
+    def test_health_separates_maintenance_from_the_original_run(self):
+        import coordinator_health
+        b = example()
+        landed(b)
+        for action, oid in (("idle", "4"), ("release", "5")):
+            b["action"] = action
+            head = advance(b["commit"], oid, repair.propose(b)["message"], "01:57:00")
+            b.update(commit=head, expected_lock=head["sha"])
+        task = dict(b["task"], clock_commit=head)
+        log = [(repair.utc(at("01:57:00")), "verification_requests")]
+        summary = coordinator_health.summarize(task, True, lambda since: log)
+        first = summary["windows"][0]
+        self.assertEqual(first["metadata_release_after_completion"], at("01:57:00"))
+        self.assertEqual(first["scheduler_start"], at("01:11:44.977610"))
+        self.assertEqual(first["start"], at("00:54:43.780272"))
+        self.assertEqual(first["elapsed_seconds"], 1090)
+        self.assertEqual(first["verification_requests"], 0)
+        self.assertEqual(summary["state"], "alert")
+        head["lineage"][1]["committed_at"] = at("01:14:11")
+        with self.assertRaises(ValueError):
+            coordinator_health.summarize(task, True, lambda since: log)
+
     def test_interruption_after_idle_can_only_release(self):
         b = example()
         landed(b)
