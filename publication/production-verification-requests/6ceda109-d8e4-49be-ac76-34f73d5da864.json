@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "6ceda109-d8e4-49be-ac76-34f73d5da864",
+    "nonce": "c93c00932bc28d27e15fcded041c5026c3482c365765ac900ff46eb7103b74b8",
+    "sha256": "dcbeb3a0add105f984cd6b59ddfcbb811e535f6b88b2232b0c6f7488d524db42",
+    "size": 3616471,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+      "person_id": "king-of-lasharon",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "e6aac9cfb35bb97c9d8458e943a5a27ba3d49341",
+    "source_sha256": "cfecbc7dff9fd36e39a939d53ba6ed896f70630fc94b6bd10d6274c9f8c071fc"
+  },
+  "version_id": "GNgowqpmNBI_ukb1Y4kY6mtza96hQGSJ",
+  "issuer_commit": "4b1d7dde670184e2401202265a2b00006dac8fae",
+  "issuer_run": 52461456603,
+  "ticket_sha256": "a5c8343a079d9fc9560f73e4d88add5f00e923052dc0008c38ef730f933b01cd",
+  "s3_request_id": "D6W6Y0FPQ1TPDN9G"
+}
