@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-lasharon",
+  "profile_version": 1,
+  "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-lasharon-v1",
+  "charge_sha256": "cfecbc7dff9fd36e39a939d53ba6ed896f70630fc94b6bd10d6274c9f8c071fc",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/e6aac9cfb35bb97c9d8458e943a5a27ba3d49341",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-lasharon/mature-adult/v001/original.png",
+    "version_id": "GNgowqpmNBI_ukb1Y4kY6mtza96hQGSJ",
+    "bytes": 3616471,
+    "sha256": "dcbeb3a0add105f984cd6b59ddfcbb811e535f6b88b2232b0c6f7488d524db42",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-lasharon/mature-adult/v001/original.png",
+    "version_id": "GNgowqpmNBI_ukb1Y4kY6mtza96hQGSJ",
+    "bytes": 3616471,
+    "sha256": "dcbeb3a0add105f984cd6b59ddfcbb811e535f6b88b2232b0c6f7488d524db42",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "6ceda109-d8e4-49be-ac76-34f73d5da864",
+    "source_commit": "e6aac9cfb35bb97c9d8458e943a5a27ba3d49341",
+    "source_sha256": "cfecbc7dff9fd36e39a939d53ba6ed896f70630fc94b6bd10d6274c9f8c071fc",
+    "issuer_commit": "4b1d7dde670184e2401202265a2b00006dac8fae",
+    "issuer_run": 52461456603,
+    "ticket_sha256": "a5c8343a079d9fc9560f73e4d88add5f00e923052dc0008c38ef730f933b01cd",
+    "verification_run": 52461736458,
+    "verification_commit": "4aeb8f5ea1aaf46a5b9799f056442f8e9ac0d2a2",
+    "verification_request_sha256": "2dabb55afd2f9b3a4064dcc2fc4f2924b110d9c87c0d36c089b76c0deac588dc"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-29T06:08:05.639239+00:00"
+}
