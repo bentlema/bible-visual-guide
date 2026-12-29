@@ -1,0 +1,44 @@
+{
+  "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "decision": "approved",
+  "reviewer": "000003 Visual Bible Coordinator",
+  "authorization_blob": "be1454d1939a10eaf3cd7d93e145ec5544ef5785",
+  "inputs_blob": "1584feee1a4595dbc08e787d06eb69996b9b056f",
+  "schema": 1,
+  "adapter_sha256": "3672a6c992acecc85b5a4dad4d662bc461a0111db449ddd96607149f4f649f2c",
+  "protocol_sha256": "af5e22b63a2e23db7fd1162f1f17c116ff30514cb2dc0738bdb54e822ddf7c5f",
+  "creatives": {
+    "king-of-jokneam-of-carmel": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-dor": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-the-nations-of-gilgal": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "king-of-tirzah": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "arba-father-of-anak": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "bohan-son-of-reuben": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "achsah-daughter-of-caleb": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "othniel-son-of-kenaz": {
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    }
+  }
+}

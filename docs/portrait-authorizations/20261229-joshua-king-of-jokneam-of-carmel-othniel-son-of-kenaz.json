@@ -1,0 +1,35 @@
+{
+  "id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "source_commit": "2334de257dc9b78c6a35e3a62f83dda8988d9bd4",
+  "owner_direction": "Mark authorized one Coordinator to continue reviewed Old Testament portrait production in book order, up to three eight-person sheets and 24 calls per run. Preserve all holds and the separate owner likeness review.",
+  "owner": "Mark Bentley",
+  "date": "2026-12-29",
+  "max_calls": 8,
+  "per_person": 1,
+  "batch": [
+    {
+      "book": "joshua",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "ids": [
+        "king-of-jokneam-of-carmel",
+        "king-of-dor",
+        "king-of-the-nations-of-gilgal",
+        "king-of-tirzah",
+        "arba-father-of-anak",
+        "bohan-son-of-reuben",
+        "achsah-daughter-of-caleb",
+        "othniel-son-of-kenaz"
+      ]
+    }
+  ],
+  "stages": {
+    "king-of-jokneam-of-carmel": "mature-adult",
+    "king-of-dor": "mature-adult",
+    "king-of-the-nations-of-gilgal": "mature-adult",
+    "king-of-tirzah": "mature-adult",
+    "arba-father-of-anak": "mature-adult",
+    "bohan-son-of-reuben": "mature-adult",
+    "achsah-daughter-of-caleb": "mature-adult",
+    "othniel-son-of-kenaz": "mature-adult"
+  }
+}

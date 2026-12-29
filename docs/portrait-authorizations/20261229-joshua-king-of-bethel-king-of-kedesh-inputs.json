@@ -1,0 +1,202 @@
+{
+  "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+  "source_commit": "2334de257dc9b78c6a35e3a62f83dda8988d9bd4",
+  "groups": [
+    [
+      {
+        "person_id": "king-of-bethel",
+        "name": "King of Bethel",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-bethel/profile",
+        "reference": "Joshua 12:16",
+        "prompt": "King of Bethel. Joshua 12:16. Listed among the kings defeated west of Jordan. Identified by the title King of Bethel; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Straight brows above wide-set eyes. Wavy hair swept behind the ears. Brown eyes, deep brown complexion. Slender mature adult. Plain woven russet mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Straight brows above wide-set eyes. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-tappuah",
+        "name": "King of Tappuah",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-tappuah/profile",
+        "reference": "Joshua 12:17",
+        "prompt": "King of Tappuah. Joshua 12:17. Listed among the kings defeated west of Jordan. Identified by the title King of Tappuah; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. High rounded forehead and tapered jaw. Short dense curls with silver temples. Brown eyes, warm brown complexion. Compact older adult. Plain woven sage mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: High rounded forehead and tapered jaw. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-hepher",
+        "name": "King of Hepher",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-hepher/profile",
+        "reference": "Joshua 12:17",
+        "prompt": "King of Hepher. Joshua 12:17. Listed among the kings defeated west of Jordan. Identified by the title King of Hepher; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Long nose with a low bridge and a squared chin. Thick chestnut waves. Brown eyes, olive-brown complexion. Tall mature adult. Plain woven clay mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Long nose with a low bridge and a squared chin. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-aphek",
+        "name": "King of Aphek",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-aphek/profile",
+        "reference": "Joshua 12:18",
+        "prompt": "King of Aphek. Joshua 12:18. Listed among the kings defeated west of Jordan. Identified by the title King of Aphek; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Broad nasal bridge and a shallow cleft in the chin. Cropped dark curls and a full beard. Brown eyes, medium brown complexion. Solid mature adult. Plain woven umber mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Broad nasal bridge and a shallow cleft in the chin. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-lasharon",
+        "name": "King of Lasharon",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-lasharon/profile",
+        "reference": "Joshua 12:18",
+        "prompt": "King of Lasharon. Joshua 12:18. Listed among the kings defeated west of Jordan. Identified by the title King of Lasharon; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Narrow temples and strongly defined cheekbones. Grey curls with a short beard. Brown eyes, deep brown complexion. Lean older adult. Plain woven sand mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Narrow temples and strongly defined cheekbones. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-taanach",
+        "name": "King of Taanach",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-taanach/profile",
+        "reference": "Joshua 12:21",
+        "prompt": "King of Taanach. Joshua 12:21. Listed among the kings defeated west of Jordan. Identified by the title King of Taanach; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Heavy-lidded eyes and a broad rounded chin. Dark waves with a few silver strands. Brown eyes, warm brown complexion. Broad mature adult. Plain woven slate mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Heavy-lidded eyes and a broad rounded chin. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-megiddo",
+        "name": "King of Megiddo",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-megiddo/profile",
+        "reference": "Joshua 12:21",
+        "prompt": "King of Megiddo. Joshua 12:21. Listed among the kings defeated west of Jordan. Identified by the title King of Megiddo; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Strong cheekbones and an upturned nose tip. Short coarse black curls. Brown eyes, olive-brown complexion. Slender adult. Plain woven olive mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Strong cheekbones and an upturned nose tip. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-kedesh",
+        "name": "King of Kedesh",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-kedesh/profile",
+        "reference": "Joshua 12:22",
+        "prompt": "King of Kedesh. Joshua 12:22. Listed among the kings defeated west of Jordan. Identified by the title King of Kedesh; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Level brows and a soft, rounded jaw. Short grey waves. Brown eyes, medium brown complexion. Compact older adult. Plain woven madder mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Level brows and a soft, rounded jaw. Keep a distinct face."
+      }
+    ]
+  ],
+  "continuity": {
+    "joshua/king-of-bethel": {
+      "review": {
+        "anchor": "Joshua 12:16",
+        "region": "western-conquest-list",
+        "individual": "Straight brows above wide-set eyes",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "454da3d3bd3f666815014d7baec4e7b8eec7dd5ff5d22e338cada4b96cebf28d"
+    },
+    "joshua/king-of-tappuah": {
+      "review": {
+        "anchor": "Joshua 12:17",
+        "region": "western-conquest-list",
+        "individual": "High rounded forehead and tapered jaw",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "d214d3451f91b02c67c5d7dd739d2e65c937d22e866f04981094f7cd72377ef3"
+    },
+    "joshua/king-of-hepher": {
+      "review": {
+        "anchor": "Joshua 12:17",
+        "region": "western-conquest-list",
+        "individual": "Long nose with a low bridge and a squared chin",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "96bdbbf2c58d07742d31349ddeec2c68f4ba37038dc71fdd2a8a138d2c2f8bd0"
+    },
+    "joshua/king-of-aphek": {
+      "review": {
+        "anchor": "Joshua 12:18",
+        "region": "western-conquest-list",
+        "individual": "Broad nasal bridge and a shallow cleft in the chin",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "6f4535a02f3ad7b3a4d9da13457476a35ed9b5842ca7453e17d3ab82456ae4da"
+    },
+    "joshua/king-of-lasharon": {
+      "review": {
+        "anchor": "Joshua 12:18",
+        "region": "western-conquest-list",
+        "individual": "Narrow temples and strongly defined cheekbones",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "1394480cf41e7d1d52eddbcb8081442e60c2c3b396708cc89354bc29888daf78"
+    },
+    "joshua/king-of-taanach": {
+      "review": {
+        "anchor": "Joshua 12:21",
+        "region": "western-conquest-list",
+        "individual": "Heavy-lidded eyes and a broad rounded chin",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "549a396cdf3223baca2521684ef34be3f8ac007b49cf313a83d1c358cc40f31a"
+    },
+    "joshua/king-of-megiddo": {
+      "review": {
+        "anchor": "Joshua 12:21",
+        "region": "western-conquest-list",
+        "individual": "Strong cheekbones and an upturned nose tip",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "dda4b59328f1ae9538247b8cdad3e0b4f75fc21bcc71a218d794ed99860e3db3"
+    },
+    "joshua/king-of-kedesh": {
+      "review": {
+        "anchor": "Joshua 12:22",
+        "region": "western-conquest-list",
+        "individual": "Level brows and a soft, rounded jaw",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "0a044f10ab0c14182301d9da4f93a6a199a4e86a95852b5325c9ebaff60c5573"
+    }
+  }
+}

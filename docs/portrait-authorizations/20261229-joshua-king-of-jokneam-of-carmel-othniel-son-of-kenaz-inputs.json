@@ -1,0 +1,226 @@
+{
+  "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "source_commit": "2334de257dc9b78c6a35e3a62f83dda8988d9bd4",
+  "groups": [
+    [
+      {
+        "person_id": "king-of-jokneam-of-carmel",
+        "name": "King of Jokneam of Carmel",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-jokneam-of-carmel/profile",
+        "reference": "Joshua 12:22",
+        "prompt": "King of Jokneam of Carmel. Joshua 12:22. Listed among the kings defeated west of Jordan. Identified by the title King of Jokneam of Carmel; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Deep chin and a high straight nose bridge. Dark wavy hair and a close beard. Brown eyes, deep brown complexion. Tall adult. Plain woven ochre mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Deep chin and a high straight nose bridge. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-dor",
+        "name": "King of Dor",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-dor/profile",
+        "reference": "Joshua 12:23",
+        "prompt": "King of Dor. Joshua 12:23. Listed among the kings defeated west of Jordan. Identified by the title King of Dor; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Hooded eyes and a long, gently curved nose. Silver hair swept back from the brow. Brown eyes, warm brown complexion. Lean older adult. Plain woven indigo mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Hooded eyes and a long, gently curved nose. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-the-nations-of-gilgal",
+        "name": "King of the nations of Gilgal",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-the-nations-of-gilgal/profile",
+        "reference": "Joshua 12:23",
+        "prompt": "King of the nations of Gilgal. Joshua 12:23. Listed among the kings defeated west of Jordan. Identified by the title King of the nations of Gilgal; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Wide forehead and a short square jaw. Loose black curls. Brown eyes, olive-brown complexion. Sturdy mature adult. Plain woven umber mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Wide forehead and a short square jaw. Keep a distinct face."
+      },
+      {
+        "person_id": "king-of-tirzah",
+        "name": "King of Tirzah",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/king-of-tirzah/profile",
+        "reference": "Joshua 12:24",
+        "prompt": "King of Tirzah. Joshua 12:24. Listed among the kings defeated west of Jordan. Identified by the title King of Tirzah; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Close-set eyes and a tapered chin. Short brown waves with grey at the temples. Brown eyes, medium brown complexion. Medium-built mature adult. Plain woven blue-grey mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Close-set eyes and a tapered chin. Keep a distinct face."
+      },
+      {
+        "person_id": "arba-father-of-anak",
+        "name": "Arba",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/arba-father-of-anak/profile",
+        "reference": "Joshua 14:15",
+        "prompt": "Arba. Joshua 14:15. Associated with the former name of Hebron. Father of Anak. Depict one mature adult. Facial features, clothing and build are artistic choices. Level brows over deep-set eyes and a long, narrow jaw. Dark waves greying at the temples. Brown eyes, warm brown complexion. Older adult with a lean frame. Undyed wool mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Plain woven layers and a limestone hill-country palette. Arba belongs to the earlier history of Hebron. Use simple dress for him without importing later Judahite insignia. Subtle family cue: level brows. Individual distinction: Level brows over deep-set eyes and a long, narrow jaw. Keep a distinct face."
+      },
+      {
+        "person_id": "bohan-son-of-reuben",
+        "name": "Bohan",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/bohan-son-of-reuben/profile",
+        "reference": "Joshua 15:6",
+        "prompt": "Bohan. Joshua 15:6. Named in the boundary marker called the stone of Bohan the son of Reuben. Depict one mature adult. Facial features, clothing and build are artistic choices. Broad cheeks, low brows and a small chin. Close dark curls. Brown eyes, warm brown complexion. Adult with a compact frame. Plain woven tunic. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects. Individual distinction: Broad cheeks, low brows and a small chin. Keep a distinct face."
+      },
+      {
+        "person_id": "achsah-daughter-of-caleb",
+        "name": "Achsah",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/achsah-daughter-of-caleb/profile",
+        "reference": "Joshua 15:16",
+        "prompt": "Achsah. Joshua 15:16. Daughter of Caleb and wife of Othniel. She asks her father for springs. Depict one mature adult. Facial features, clothing and build are artistic choices. Gently angled brows above widely spaced eyes and a tapered jaw. Dark hair loosely gathered behind her ears. Brown eyes, warm brown complexion. Adult woman of medium build. Sand-coloured woven mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Plain woven layers and a limestone hill-country palette. Arba belongs to the earlier history of Hebron. Use simple dress for him without importing later Judahite insignia. Subtle family cue: gently angled brows. Individual distinction: Gently angled brows above widely spaced eyes and a tapered jaw. Keep a distinct face."
+      },
+      {
+        "person_id": "othniel-son-of-kenaz",
+        "name": "Othniel",
+        "registry": "art-direction/character-registry/joshua-v1.json",
+        "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+        "profile_pointer": "/people/othniel-son-of-kenaz/profile",
+        "reference": "Joshua 15:17",
+        "prompt": "Othniel. Joshua 15:17. Son of Kenaz and husband of Achsah. He takes Kirjathsepher. Depict one mature adult. Facial features, clothing and build are artistic choices. A shallow cleft in a broad chin and a high cheek line. Dense black curls. Brown eyes, warm brown complexion. Adult with broad shoulders. Muted brown wool mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Plain woven layers and a limestone hill-country palette. Arba belongs to the earlier history of Hebron. Use simple dress for him without importing later Judahite insignia. Subtle family cue: a shallow cleft in the chin. Individual distinction: A shallow cleft in a broad chin and a high cheek line. Keep a distinct face."
+      }
+    ]
+  ],
+  "continuity": {
+    "joshua/king-of-jokneam-of-carmel": {
+      "review": {
+        "anchor": "Joshua 12:22",
+        "region": "western-conquest-list",
+        "individual": "Deep chin and a high straight nose bridge",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "60e038905a937cfdb6563464b11e1ed21fbc3ce9e2b1f8349b6ebe7d4c87cb9e"
+    },
+    "joshua/king-of-dor": {
+      "review": {
+        "anchor": "Joshua 12:23",
+        "region": "western-conquest-list",
+        "individual": "Hooded eyes and a long, gently curved nose",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "64c0224aea506063695456e46c434b168b7861eee7adffd5ffd953b3bc23e0bf"
+    },
+    "joshua/king-of-the-nations-of-gilgal": {
+      "review": {
+        "anchor": "Joshua 12:23",
+        "region": "western-conquest-list",
+        "individual": "Wide forehead and a short square jaw",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "5d080690f620f53dc9f2f7a0410970b37d3f04d920fe852912f7a865711080d1"
+    },
+    "joshua/king-of-tirzah": {
+      "review": {
+        "anchor": "Joshua 12:24",
+        "region": "western-conquest-list",
+        "individual": "Close-set eyes and a tapered chin",
+        "family_note": "The entry gives the royal title. Neither parent nor any sibling is identified."
+      },
+      "regional_evidence": {
+        "period": "Survey of western kingdoms taken in the days of Joshua",
+        "source": "Joshua 12:7, 8 and 24",
+        "direction": "Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices."
+      },
+      "links": [],
+      "prompt_sha256": "558f9e7ac098fc8429c65ec4fab793476a0aca8f6d08d98e99099811b7129e9e"
+    },
+    "joshua/arba-father-of-anak": {
+      "review": {
+        "anchor": "Joshua 14:15",
+        "region": "hebron-allotment",
+        "individual": "Level brows over deep-set eyes and a long, narrow jaw",
+        "family_note": "His own parents and siblings are unnamed. Joshua 15:13 identifies his son Anak."
+      },
+      "regional_evidence": {
+        "period": "Hebron and the southern hill country in the allotment account",
+        "source": "Joshua 14:13, Joshua 14:15, Joshua 15:13, Joshua 15:15, Joshua 15:19",
+        "direction": "Plain woven layers and a limestone hill-country palette. Arba belongs to the earlier history of Hebron. Use simple dress for him without importing later Judahite insignia."
+      },
+      "links": [
+        {
+          "child": "numbers/anak",
+          "parent": "joshua/arba-father-of-anak",
+          "relation": "father",
+          "reference": "Joshua 15:13",
+          "trait": "level brows"
+        }
+      ],
+      "prompt_sha256": "8294f53a3d239e307f5caeec96dbd10f344c6b89506ad7d313d2ad10bdc71662"
+    },
+    "joshua/bohan-son-of-reuben": {
+      "review": {
+        "anchor": "Joshua 15:6",
+        "region": "judah",
+        "individual": "Broad cheeks, low brows and a small chin",
+        "family_note": "Son of Reuben is the recorded designation. The passage leaves his generation, mother and siblings uncertain."
+      },
+      "regional_evidence": {
+        "period": "Israel at the entry into Canaan",
+        "source": "Joshua 7:1, 16–24",
+        "direction": "Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects."
+      },
+      "links": [],
+      "prompt_sha256": "22868b65db316c40ed6b4d6b56fec1212f519f4a9fb5894b51e4cc4493b71bfa"
+    },
+    "joshua/achsah-daughter-of-caleb": {
+      "review": {
+        "anchor": "Joshua 15:16",
+        "region": "hebron-allotment",
+        "individual": "Gently angled brows above widely spaced eyes and a tapered jaw",
+        "family_note": "Caleb is her father and Jephunneh her grandfather. Her mother and siblings are unnamed here."
+      },
+      "regional_evidence": {
+        "period": "Hebron and the southern hill country in the allotment account",
+        "source": "Joshua 14:13, Joshua 14:15, Joshua 15:13, Joshua 15:15, Joshua 15:19",
+        "direction": "Plain woven layers and a limestone hill-country palette. Arba belongs to the earlier history of Hebron. Use simple dress for him without importing later Judahite insignia."
+      },
+      "links": [
+        {
+          "child": "joshua/achsah-daughter-of-caleb",
+          "parent": "numbers/caleb-son-of-jephunneh",
+          "relation": "father",
+          "reference": "Joshua 15:16",
+          "trait": "gently angled brows"
+        }
+      ],
+      "prompt_sha256": "930e9c322a063c13e4d3593f50b1a01d8321aa1dc8254dec60518516eedb9790"
+    },
+    "joshua/othniel-son-of-kenaz": {
+      "review": {
+        "anchor": "Joshua 15:17",
+        "region": "hebron-allotment",
+        "individual": "A shallow cleft in a broad chin and a high cheek line",
+        "family_note": "Kenaz is his father. His mother is unnamed. Preserve the uncertainty about the clause linking the family to Caleb."
+      },
+      "regional_evidence": {
+        "period": "Hebron and the southern hill country in the allotment account",
+        "source": "Joshua 14:13, Joshua 14:15, Joshua 15:13, Joshua 15:15, Joshua 15:19",
+        "direction": "Plain woven layers and a limestone hill-country palette. Arba belongs to the earlier history of Hebron. Use simple dress for him without importing later Judahite insignia."
+      },
+      "links": [
+        {
+          "child": "joshua/othniel-son-of-kenaz",
+          "parent": "joshua/kenaz-father-of-othniel",
+          "relation": "father",
+          "reference": "Joshua 15:17",
+          "trait": "a shallow cleft in the chin"
+        }
+      ],
+      "prompt_sha256": "2c12ab7774c435f5805959e41943fb4faa2efb0d2bce8b50fced660a1fbe0073"
+    }
+  }
+}

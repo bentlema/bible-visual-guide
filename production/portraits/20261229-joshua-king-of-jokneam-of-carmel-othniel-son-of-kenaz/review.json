@@ -1,0 +1,10 @@
+{
+  "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "decision": "approved",
+  "reviewer": "000003 Visual Bible Coordinator",
+  "authorization_blob": "be1454d1939a10eaf3cd7d93e145ec5544ef5785",
+  "inputs_blob": "1584feee1a4595dbc08e787d06eb69996b9b056f",
+  "adapter_sha256": "632bcf712525684c7a615cc1a1acda73dee1680dd9ab3de9d7f1650a1a07dd2d",
+  "legacy_adapter_sha256": "5ffbf584f0d7368a8f99e38cf520b6941f6b40a60167319517b3a299d6d38981",
+  "scope_of_review": "Eligibility, roster, prompt, Scripture and metadata only. Likeness pending."
+}

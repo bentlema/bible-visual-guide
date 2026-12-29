@@ -1,0 +1,35 @@
+{
+  "id": "20261229-joshua-king-of-bethel-king-of-kedesh",
+  "source_commit": "2334de257dc9b78c6a35e3a62f83dda8988d9bd4",
+  "owner_direction": "Mark authorized one Coordinator to continue reviewed Old Testament portrait production in book order, up to three eight-person sheets and 24 calls per run. Preserve all holds and the separate owner likeness review.",
+  "owner": "Mark Bentley",
+  "date": "2026-12-29",
+  "max_calls": 8,
+  "per_person": 1,
+  "batch": [
+    {
+      "book": "joshua",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "ids": [
+        "king-of-bethel",
+        "king-of-tappuah",
+        "king-of-hepher",
+        "king-of-aphek",
+        "king-of-lasharon",
+        "king-of-taanach",
+        "king-of-megiddo",
+        "king-of-kedesh"
+      ]
+    }
+  ],
+  "stages": {
+    "king-of-bethel": "mature-adult",
+    "king-of-tappuah": "mature-adult",
+    "king-of-hepher": "mature-adult",
+    "king-of-aphek": "mature-adult",
+    "king-of-lasharon": "mature-adult",
+    "king-of-taanach": "mature-adult",
+    "king-of-megiddo": "mature-adult",
+    "king-of-kedesh": "mature-adult"
+  }
+}

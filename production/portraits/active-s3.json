@@ -4,138 +4,92 @@
   "decision": "approved",
   "packets": [
     {
-      "scope": "20261227-joshua-rahab-king-of-ai",
-      "release_sha256": "36a3e7a7fb9c91b7e5a30925225c0b8aca7debff82dfacf0d367eb0f5a0b2f75",
+      "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+      "release_sha256": "e198994bb2be7d988e127f0cfb9e3df8c3155bfcea3b7d956328e0cbd08e49d0",
       "members": [
         [
-          "rahab-of-jericho",
+          "king-of-bethel",
           "mature-adult",
           1
         ],
         [
-          "king-of-jericho",
+          "king-of-tappuah",
           "mature-adult",
           1
         ],
         [
-          "father-of-rahab",
+          "king-of-hepher",
           "mature-adult",
           1
         ],
         [
-          "mother-of-rahab",
+          "king-of-aphek",
           "mature-adult",
           1
         ],
         [
-          "achan-son-of-carmi",
+          "king-of-lasharon",
           "mature-adult",
           1
         ],
         [
-          "carmi-father-of-achan",
+          "king-of-taanach",
           "mature-adult",
           1
         ],
         [
-          "zabdi-father-of-carmi",
+          "king-of-megiddo",
           "mature-adult",
           1
         ],
         [
-          "king-of-ai",
+          "king-of-kedesh",
           "mature-adult",
           1
         ]
       ]
     },
     {
-      "scope": "20261227-joshua-adonizedek-horam",
-      "release_sha256": "07aaf595e75f982816ab7931ad3277de304d8ad1eb108d0558fc039ff3efa60f",
+      "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+      "release_sha256": "a5ce7b28c54a90f9b0e8d86b6182c11d36cad8e8d895d332e9302773835cf2e4",
       "members": [
         [
-          "adonizedek-king-of-jerusalem",
+          "king-of-jokneam-of-carmel",
           "mature-adult",
           1
         ],
         [
-          "hoham-king-of-hebron",
+          "king-of-dor",
           "mature-adult",
           1
         ],
         [
-          "piram-king-of-jarmuth",
+          "king-of-the-nations-of-gilgal",
           "mature-adult",
           1
         ],
         [
-          "japhia-king-of-lachish",
+          "king-of-tirzah",
           "mature-adult",
           1
         ],
         [
-          "debir-king-of-eglon",
+          "arba-father-of-anak",
           "mature-adult",
           1
         ],
         [
-          "king-of-makkedah",
+          "bohan-son-of-reuben",
           "mature-adult",
           1
         ],
         [
-          "king-of-libnah",
+          "achsah-daughter-of-caleb",
           "mature-adult",
           1
         ],
         [
-          "horam-king-of-gezer",
-          "mature-adult",
-          1
-        ]
-      ]
-    },
-    {
-      "scope": "20261227-joshua-king-of-debir-king-of-adullam",
-      "release_sha256": "1f19ba0d90bc010c15db686231dd94af38217ab6e2d7f5ff92b74494af082a4d",
-      "members": [
-        [
-          "king-of-debir",
-          "mature-adult",
-          1
-        ],
-        [
-          "jabin-king-of-hazor-in-joshua",
-          "mature-adult",
-          1
-        ],
-        [
-          "jobab-king-of-madon",
-          "mature-adult",
-          1
-        ],
-        [
-          "king-of-shimron",
-          "mature-adult",
-          1
-        ],
-        [
-          "king-of-achshaph",
-          "mature-adult",
-          1
-        ],
-        [
-          "king-of-geder",
-          "mature-adult",
-          1
-        ],
-        [
-          "king-of-hormah",
-          "mature-adult",
-          1
-        ],
-        [
-          "king-of-adullam",
+          "othniel-son-of-kenaz",
           "mature-adult",
           1
         ]
