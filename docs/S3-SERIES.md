@@ -19,6 +19,8 @@ The December 26 owner direction covers the [39 KJV books, Genesis through Malach
 
 ## Release and admission
 
+For a roster change follow [the two-repository staging order](COORDINATOR-RECOVERY.md#interrupted-roster-rotation). Finish all prior packets, stage and check both exact candidates under the same transaction, advance the guide first, wait for green main, then advance the private reader. Any split blocks production until reconciled.
+
 Require green main checks and byte-identical guide production/portraits/active-s3.json
 and private releases/batch-reader.json. Require the active handoff and release.
 Follow the [production and review queues](REVIEW-BACKLOG.md). Work in manifest order within each queue. Skip completed scopes. A release can contain up to three

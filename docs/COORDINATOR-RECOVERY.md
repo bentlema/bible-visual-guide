@@ -31,7 +31,7 @@ Start new acquisitions with v3. Never upgrade an active owner in place. The read
 If the scheduler start changes, stop new effects immediately. Preserve any returned bytes and receipts privately. Use `readCoordinatorLock(get, undefined, true)` to collect the exact current record, uninterrupted same-owner lineage and acquisition boundary. Use that returned object as `commit`. Only a later observation within the original deadline, following the authenticated acquisition commit, with the same unique slot, ID, token, tree and ordered transitions and no competing occurrence qualifies. An earlier or unknown start, changed slot, broken ancestry or incomplete evidence stops the operation. Never substitute a different start in peek data.
 
 - A continuous execution still holding its original credentials may only complete a proven `idle` and `release`, or release its existing idle. A changed-start idle remains closed to work even if the scheduler subsequently reverts the field.
-- A different occurrence may use this evidence for ordinary terminal **idle** recovery only. All terminal, head, proof and conditional-write checks still apply. A busy transaction always stops automatic recovery, even if the handoff or CI is green. Report the exact missing boundary. Never close another run using its recorded token.
+- A different occurrence may use this evidence for ordinary terminal **idle** recovery only. All terminal, head, proof and conditional-write checks still apply. Busy still blocks acquisition and ordinary recovery, even with green CI. Only the [isolated roster finalizer](#interrupted-roster-rotation) can resolve the exact metadata case below. Report any other missing boundary. Never use another run’s recorded token to act as that owner.
 
 Prepare the closeout callbacks during preflight. For early starts, aim to finish the full handoff and both lock writes before the named slot when feasible. Count all evidence checks and both readbacks against the reserve. Use measured times and retain at least three minutes for closeout. The next distinct slot and original hard caps still apply. Do the full reconciliations as work progresses. After the final material transaction, verify the isolated handoff, exact stage and green main jobs. Refresh both heads, history changes, stage survey, active work and outstanding effects. Close immediately before preparing the user report. Never use the reporting phase to start another transaction.
 
@@ -46,7 +46,7 @@ const result = await closeCoordinator({run_id, token, owned_sha}, {
 })
 ```
 
-The helper confirms each child before advancing. A lost update response requires exact readback. On an unconfirmed creation, failed fence, contradictory result or changed context, stop without replaying a mutation. If interrupted between writes, reconcile the private ref first. The original continuous owner can finish from its confirmed idle SHA. A successor must use the normal recovery rules above.
+The helper refreshes the scheduler, both heads and the ref before creation and again before moving the ref. A detached child has no authority. The helper confirms each child before advancing. A lost update response requires exact readback. On an unconfirmed creation, failed fence, contradictory result or changed context, stop without replaying a mutation. If interrupted between writes, reconcile the private ref first. The original continuous owner can finish from its confirmed idle SHA. A successor must use the normal recovery rules above.
 
 ## Evidence at a boundary
 
@@ -65,3 +65,50 @@ Run `python3 -B scripts/coordinator_health.py` on the clean, full-history, curre
 The report compares up to six finished occurrences with additions on guide main. On changed start, optionally supply the authenticated v3 snapshot with lineage as `clock_commit` beside the reduced task's `id`. The report can then show both the original and observed start. Unassigned events between windows trigger an alert and interrupt the quiet count. Investigate them without attributing a save from timing alone. A request by itself cannot establish success. Handoff edits alone do not clear a stall.
 
 For pending work, `watch` means the most recent completed window showed no tracked activity. At `alert` (two or more consecutive quiet windows), surface the last safe boundary, missing evidence, elapsed phase and next action in the existing Coordinator report. Escalate any ambiguous call, write, read or ownership immediately. If there is no work, distinguish idle from a stall. Never launch a watchdog writer or treat a health indicator as permission to retry.
+
+## Interrupted roster rotation
+
+### Why the old release could remain active
+
+At the December 29 01:18 UTC slot the scheduler reported two starts for one occurrence. The rotation began at 01:07:18. Both stage guards had passed by 01:07:55. Guide main advanced at 01:08:05 and the scheduler changed the start from 00:54:43 to 01:11:44 while [guide validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52422592548) was running. Validation succeeded at 01:11:55. The previous clock rule correctly denied further writes, but the next occurrence could only recover idle owners. The publisher still had the former manifest. The scheduler's internal reason for changing its report is unknown.
+
+The operator reconciled the stopped owner after termination. The original [publisher stage](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52422538877) was the only pending private commit. A conditional fast-forward and [main guard](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52438550411) restored matching manifests. The operator verified the closing idle and paired release separately. There were no new media operations.
+
+### Prepare future changes
+
+1. Finish and verify every old packet. Keep prior approvals and unresolved reviews in the inbox. Freeze eligible inputs under normal review. Use one v3 metadata transaction named `<book>-<count>-rosters-<first eight characters of scheduler ID>`. Use the identical `media-stage/<transaction>` branch name in both repositories. Capture both original heads. Keep all other work out of this transaction.
+2. Follow normal admission and proposal checks for each single-parent commit. Stage guide then publisher, including the exact same manifest bytes. Check **both** first-attempt stage guards and wait at least two seconds after the later one. Recheck the original clock, ownership, both branches and both bases. Advance guide only. Check the guide push guard and full validation, then recheck the fence and promote the existing private candidate only. Verify the private push guard, exact release bytes and full preflight before idle. Never change a roster in place.
+3. Budget for both full checks, readbacks and closeout. Prepare fences before the first side effect. For early starts, defer a new rotation if the measured full transaction plus reserve cannot finish before the named slot. This extra scheduling margin never extends the true deadline. A changed start stops new effects even if a job subsequently passes.
+
+### Finish only a proven rotation
+
+A later, sole in-progress 000003 occurrence may reconcile a **terminal** changed-start owner before ordinary acquisition. The busy fence stays in place. No acquiring busy, second writer, takeover by age, unchecked token reuse, clock reset, recreated stage, rendering, signing, AWS access or production work in the repair occurrence. The original record is preserved as history. A detached commit alone proves nothing.
+
+- Require the full authenticated v3 lineage to the acquisition boundary. Freeze the successor ID, start and slot at dispatch. If unavailable, changed or ambiguous, stop. Require unique IDs and slots, complete hourly history across the interruption, terminal timestamps, no overlap, the exact terminal owner row, and the original deadline. The stage commits, GitHub stage events and guide main pushes must all predate the changed start. The guide checks may finish later.
+- Use [auditRosterStages](../scripts/roster_stages.js) on both repositories. It checks exact trees, parents, path sets, bytes, staged refs, owner jobs and required steps, ordering, outstanding workflows and ancestry. Three older non-ancestor guide drafts are pinned by both branch and SHA. Two contain old handoffs. The superseded Numbers 34 files match the activated release at `78c5590`. Any new divergence stops the repair.
+- Independently complete the [boundary survey](#evidence-at-a-boundary) and [transaction replay](TRANSACTION-RECOVERY.md) for every prior and incoming scope. Use both original bases for the completed prior release. During a split, use the exact staged publisher tree for the incoming release comparison and inspect actual publisher main and all history for outstanding work. Require original and final receipt replay, authenticated issuer and verifier jobs, parent pins, private checkpoint restores, intact approvals and **zero** new charges, reads, tickets, saves or conflicting stages. The guarded counterpart alone is an expected pending change. Any other discrepancy blocks repair. Never count a staged tree as live admission.
+
+Use [finishRosters](../scripts/finish_rosters.js) one step at a time. Supply `get`, `read`, `create` and `update` as for closeout, `audit: auditRosterStages`, and these two callbacks.
+
+- `context(report)` refreshes the full authenticated survey, the reduced scheduler and both current main heads. Return `{task, guide, publisher, proof}`. Include the ordinary proof fields plus `proof.rotation` with the exact `transaction`, `busy_sha`, `candidate`, `manifest` (Git blob SHA) and ordered `scopes` from that verified rotation. Invalidate changed evidence. Never set flags merely to obtain a proposal.
+- `propose(bundle)` invokes [roster_recovery.py](../scripts/roster_recovery.py) with private JSON on stdin on the clean full-history guide main checkout. Parse successful JSON only. The helper supplies its own UTC time and rechecks policy pins, eligibility, continuity, receipts, scheduler and exact transaction. Keep all inputs and output private.
+
+The first argument is a private object with this field contract. Never pass a former owner's token as a credential.
+
+| Fields | Source |
+| --- | --- |
+| run_id, entry_start, entry_slot | Successor's original ID, started_at and scheduled_for |
+| terminal_row | Exact reduced old row from authenticated recent runs |
+| transaction, busy_sha | Original transaction and its last busy SHA, including after any heartbeat |
+| guide, publisher, candidate | Current main SHAs and exact publisher stage SHA |
+| expected_lock | Fresh confirmed private tip SHA, initially busy or the verified closing idle child |
+
+Call `finishRosters(entry, action, callbacks)` for the exact observed step.
+
+1. **promote** only when guide is already the checked stage and publisher is exactly its old base. One non-force expected-head update can publish only the existing staged child. Confirm the exact ref, wait for green publisher main, then repeat the survey with the new publisher head. Skip promotion if already landed.
+2. **idle** only after both exact stages are main, all checks pass and the full live release replay is clean. Confirm the closing idle child by exact readback. Carry only its new SHA as `expected_lock`.
+3. **release** only from that verified closing checkpoint, including after another interruption. Confirm the paired terminal release. End the repair occurrence. The next occurrence requires normal fresh acquisition and preflight.
+
+If a write response is lost, read back only. Stop on an unknown commit SHA, failed comparison, changed clock or conflicting result. Never retry an uncertain mutation. A later occurrence must start from the actual observed step. Code changes, handoffs, approvals, single-use reads, calls, verification or ticket transactions and all other busy states remain outside this procedure. Keep explicit operator reconciliation for them.
+
+Run `python3 -B -m unittest discover -s tests -p test_roster_recovery.py` and `python3 -B -m unittest discover -s tests -p test_close_coordinator.py`. These use synthetic events without production writes.
