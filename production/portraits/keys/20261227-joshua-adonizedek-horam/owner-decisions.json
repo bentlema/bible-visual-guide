@@ -1,0 +1,253 @@
+{
+  "scope": "20261227-joshua-adonizedek-horam",
+  "verified_against": "f14baa2abd74ec9fe7a43c8a67b06a753741ae90",
+  "packet_receipt": {
+    "path": "production/portraits/keys/20261227-joshua-adonizedek-horam/receipt.json",
+    "sha256": "44063ce9970adce90b089ef216e52e198a0664d98850282090705058dff8efbc"
+  },
+  "evidence": {
+    "owner": "Mark Bentley",
+    "quote": "Approve Adonizedek through Horam",
+    "date": "2026-12-28",
+    "channel": "Walter, 23:05:55 UTC (4:05:55 p.m. Mountain), reply to the comparison review picker, Sentinel_44148062f8c8819186b628dfd0de4c7e",
+    "review_commit": "f14baa2abd74ec9fe7a43c8a67b06a753741ae90",
+    "people": [
+      "adonizedek-king-of-jerusalem",
+      "hoham-king-of-hebron",
+      "piram-king-of-jarmuth",
+      "japhia-king-of-lachish",
+      "debir-king-of-eglon",
+      "king-of-makkedah",
+      "king-of-libnah",
+      "horam-king-of-gezer"
+    ],
+    "sheet_sha256": "7cf8dc0a719ae15d0a94543d339885d888e073408b4de6285ab7dea64976c4ff",
+    "preview_sha256": "09123928d0558527c0062866ea9d3bd63187dd8feb6fe962c74450f82f66ed53"
+  },
+  "decisions": [
+    {
+      "person_id": "adonizedek-king-of-jerusalem",
+      "name": "Adonizedek",
+      "reference": "Joshua 10:1",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/adonizedek-king-of-jerusalem/profile",
+      "dispatch_id": "20261227-joshua-adonizedek-horam-adonizedek-king-of-jerusalem-v1",
+      "prompt_sha256": "21606c9d7c7c66b10e6fb76c2816c963019bd9eba999dedca966aa18c8420bd3",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/adonizedek-king-of-jerusalem/mature-adult/v001/original.png",
+        "version_id": "iJafpn.jlEqtdM.h3zWjbZxkU4X5FlDA",
+        "bytes": 3599866,
+        "sha256": "a921752b112e3aebc8b51ef2b5e6e811d65fda6bea4b0c5810144ef01646b265",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/adonizedek-king-of-jerusalem.json",
+        "sha256": "5255f1eefdd96f8d418a6639d430ba3c80aa4c0d3793651c4d70d4963e39ec9d",
+        "bytes": 2027
+      }
+    },
+    {
+      "person_id": "hoham-king-of-hebron",
+      "name": "Hoham",
+      "reference": "Joshua 10:3",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/hoham-king-of-hebron/profile",
+      "dispatch_id": "20261227-joshua-adonizedek-horam-hoham-king-of-hebron-v1",
+      "prompt_sha256": "a2c8b97d68531403ae85f191a6cd04f3b56f733c8263043f8f0f7df0ecca4aa2",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/hoham-king-of-hebron/mature-adult/v001/original.png",
+        "version_id": "gowYIRowiGO5PBLjJzWgTatrxvB4O_ix",
+        "bytes": 3867683,
+        "sha256": "5a356da79e02b9f1f6a4f361aa80ae1de53f2d1fbe2e302dba454d13c703c9e6",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/hoham-king-of-hebron.json",
+        "sha256": "ead57a095a82a1124f3b765758a26983ad971e2dc8955c9007fa173606024247",
+        "bytes": 1995
+      }
+    },
+    {
+      "person_id": "piram-king-of-jarmuth",
+      "name": "Piram",
+      "reference": "Joshua 10:3",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/piram-king-of-jarmuth/profile",
+      "dispatch_id": "20261227-joshua-adonizedek-horam-piram-king-of-jarmuth-v1",
+      "prompt_sha256": "aa2ed1c0e7c5e9d0ce09be9da9ee8ea59f058fe760c572fc26facafe8fb5d1f8",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/piram-king-of-jarmuth/mature-adult/v001/original.png",
+        "version_id": "jVPEIpPxX_6mkKckIsV3Mn5muT9PfACc",
+        "bytes": 3408703,
+        "sha256": "dcbf6cdcf42c4fed07606077bda43aad144a6a40f8291fa568c0dce88a567f33",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/piram-king-of-jarmuth.json",
+        "sha256": "286db5e05d3d276fc9843ad8c9d8561bb8667025a33b91bdf22cbfaef97eaf3f",
+        "bytes": 1999
+      }
+    },
+    {
+      "person_id": "japhia-king-of-lachish",
+      "name": "Japhia",
+      "reference": "Joshua 10:3",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/japhia-king-of-lachish/profile",
+      "dispatch_id": "20261227-joshua-adonizedek-horam-japhia-king-of-lachish-v1",
+      "prompt_sha256": "89542ecae6db328ee2a4d990d9021c466c42649c7f35b97a1693b76718dab02f",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/japhia-king-of-lachish/mature-adult/v001/original.png",
+        "version_id": "gjEBA0AF2MWtU3FbLBmIVzK8qIOXXupJ",
+        "bytes": 3423244,
+        "sha256": "43bbd85435a5a65642b70cf8a96c5f30e7716364b06500b4140800ade952bdee",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/japhia-king-of-lachish.json",
+        "sha256": "22585915981dceb59ed4a82c2b4fede63af79d68ccd7c895245e530d64867837",
+        "bytes": 2003
+      }
+    },
+    {
+      "person_id": "debir-king-of-eglon",
+      "name": "Debir",
+      "reference": "Joshua 10:3",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/debir-king-of-eglon/profile",
+      "dispatch_id": "20261227-joshua-adonizedek-horam-debir-king-of-eglon-v1",
+      "prompt_sha256": "03ca4de609c7e0b30bff40115441f314b557c4567f9c3ed78a399f2d2a210b03",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/debir-king-of-eglon/mature-adult/v001/original.png",
+        "version_id": "spXAarcDkHUP6HtCWWKIkHXlfkM4X4iZ",
+        "bytes": 3523669,
+        "sha256": "39eeaad950e2309f9b28b917f91a049f6c1b34668dd43cb01710b3df874fa2e2",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/debir-king-of-eglon.json",
+        "sha256": "5b6653cf8abcf54ca6b839638aa1cb4291aafeb5c3acf421a23781cd18cf9011",
+        "bytes": 1991
+      }
+    },
+    {
+      "person_id": "king-of-makkedah",
+      "name": "King of Makkedah",
+      "reference": "Joshua 10:28",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-makkedah/profile",
+      "dispatch_id": "20261227-joshua-adonizedek-horam-king-of-makkedah-v1",
+      "prompt_sha256": "8b04463133e577a6e3656001b3aff7ac120e5375c9b88b8b4a45a9501244c6da",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-makkedah/mature-adult/v001/original.png",
+        "version_id": "0MSNEeyGZkxsgVpJ_0p3lI1vHEo6SA3S",
+        "bytes": 3588163,
+        "sha256": "9a3df1f392db68c8636da866c563b720b6146d419658800d41eee146cb0e0c71",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/king-of-makkedah.json",
+        "sha256": "6399e75b6c72087e2020bebb01f6fecf87608b67fb205a36834009a81f65dc20",
+        "bytes": 1979
+      }
+    },
+    {
+      "person_id": "king-of-libnah",
+      "name": "King of Libnah",
+      "reference": "Joshua 10:30",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-libnah/profile",
+      "dispatch_id": "20261227-joshua-adonizedek-horam-king-of-libnah-v1",
+      "prompt_sha256": "43647b67481bdc6924ef479a41012adb93ffc5101bbc42fc5fe97121666f58ce",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-libnah/mature-adult/v001/original.png",
+        "version_id": "LlW_diw3UevuS71n8xkyMWTfK9IWrRhZ",
+        "bytes": 3507133,
+        "sha256": "cc740d880bc4e750aa770084e5db796d51fa4292099374cdce07ca5a2b9e40b0",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/king-of-libnah.json",
+        "sha256": "497fb38843515ffa1da3f9171553ff76522799734a4d55bf478f41c53301be92",
+        "bytes": 1971
+      }
+    },
+    {
+      "person_id": "horam-king-of-gezer",
+      "name": "Horam",
+      "reference": "Joshua 10:33",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/horam-king-of-gezer/profile",
+      "dispatch_id": "20261227-joshua-adonizedek-horam-horam-king-of-gezer-v1",
+      "prompt_sha256": "08280a998cd913f44a3c63a15f00fba0b85993a3c880976f51765fc41771ee6e",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/horam-king-of-gezer/mature-adult/v001/original.png",
+        "version_id": "x3pikKBkj1LHCV53O..BKHzlw8r95cbG",
+        "bytes": 3628906,
+        "sha256": "87a8bd5ffed43c62c74bd9d2a583679b1791f33eed0badb2e28e208b10a9b30c",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-adonizedek-horam/receipts/horam-king-of-gezer.json",
+        "sha256": "8d5f70377b8976b7605de7c29516180aa636ab567f60ba2ccd33957fe90ab44f",
+        "bytes": 1991
+      }
+    }
+  ]
+}
