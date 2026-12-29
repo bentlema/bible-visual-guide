@@ -1,8 +1,6 @@
 # Operating and recovering production
 
-Follow [Coordinator recovery](../COORDINATOR-RECOVERY.md) for run ownership, recovery criteria, health checks and escalation. Use [transaction reconciliation](../TRANSACTION-RECOVERY.md) and the [bounded audit](../VERIFY-RUNS.md) for durable evidence. These procedures grant no new dispatch, read or upload authority.
-
-When a scheduler restart interrupts a roster change, keep the lock busy. Follow the [isolated roster recovery procedure](../COORDINATOR-RECOVERY.md#interrupted-roster-rotation). It can finish only the verified metadata change. Recheck the release before ordinary admission.
+Start with the [Coordinator writer lock](#coordinator-writer-lock) and [recovery runbook](../COORDINATOR-RECOVERY.md). Use [transaction reconciliation](../TRANSACTION-RECOVERY.md) and the [bounded audit](../VERIFY-RUNS.md) for durable evidence. These procedures grant no new dispatch, read or upload authority.
 
 Use the [durable owner inbox and multi-roster dispatch procedure](../REVIEW-BACKLOG.md) for overnight production. Pending owner reviews do not block independent releases.
 
@@ -51,7 +49,57 @@ If the task is lost, reconcile pending work and confirm there is no other enable
 
 > Operate as the sole 000003 Coordinator. Read live bentlema/bible-visual-guide main AGENTS.md, docs/CURRENT-HANDOFF.md, docs/architecture/operations.md, docs/S3-SERIES.md, docs/OFF-GIT-MEDIA-GUARD.md, docs/PRODUCTION-PUBLICATION-PROTOCOL.md and docs/S3-BATCH-READER.md. Read bentlema/bible-visual-guide-publisher main README, architecture, native-image procedure and publication protocol. Reconcile both heads, runs and holds. Work only under matching reviewed releases. Use native ChatGPT generation and private scratch. No paid API, extra compute, AWS changes, new tasks or media in GitHub. Follow the preflight, timing, staging, verification and recovery rules here. Respect the aggregate 24-call ceiling and all lower limits. Stop on uncertainty, preserve originals, report progress and update the handoff. Never infer likeness approval.
 
-### Run budget and preflight
+## Coordinator writer lock
+
+One run at a time can reserve portraits, request signed access, publish assets and update production metadata. This rule spans both repositories and all active rosters. Within one reservation the Coordinator can run permitted image calls in parallel. A second writer could otherwise see the same unused identities and charge them twice.
+
+| Actor | Responsibility |
+| --- | --- |
+| ChatGPT scheduler | Starts an occurrence and reports its ID, scheduled slot, actual start and status. Finishing or restarting a chat leaves the Git lock in place. |
+| 000003 Coordinator | Acquires the lock, marks each transaction busy, checks ownership before each effect, records verified progress and releases the lock. GitHub attributes these writes to the connected account. Use the run ID to identify the occurrence. |
+| Private publisher on GitHub | Stores the lock history on `refs/heads/coordination/000003`. Advancing this branch changes no files and triggers no production work. Never merge it into `main`. |
+| GitHub Actions and S3 | Workflows validate requests, issue signed access and verify stored versions. S3 stores the artwork. Neither a green job nor a successful upload releases the lock. |
+| Walter and engineering | Walter reports stalls. An operator investigates uncertain outcomes using the [recovery evidence](../COORDINATOR-RECOVERY.md#evidence-at-a-boundary). An alert neither changes the lock nor grants write authority. |
+
+### How a run proves ownership
+
+The [authenticated reader](../../scripts/read_coordinator_lock.js) reads the private branch tip. Its commit message records the state, transaction and both repository heads. A v3 owner is bound to the task, run ID, scheduled slot, original start and deadline, and a fresh private token. A restarted execution cannot adopt a token from history. Keep the raw record private.
+
+For each ordinary transition, [run_lock.py](../../scripts/run_lock.py) checks the evidence and proposes a single child of the observed tip with the same file tree. The Coordinator creates that commit and asks GitHub to advance the branch **only if it still points to the expected parent** (`expected_sha`, `force=false`). This is a compare-and-swap. Two contenders can prepare children of the same parent, but only one can advance the branch.
+
+The Coordinator reads the branch again and confirms the exact tip, parent, tree and message. Creating a commit alone grants no ownership. If a write response is lost, read back the outcome and stop if uncertain.
+
+### Normal transitions
+
+```mermaid
+flowchart TD
+    R["Released · no owner"] -->|Acquire| I["Idle · owned"]
+    I -->|Begin one transaction| B["Busy · owned"]
+    B -->|Heartbeat during a wait| B
+    B -->|Verify and checkpoint| I
+    I -->|Release after closeout| R
+```
+
+**Idle** is the checkpoint between transactions. The run still owns the lock, even if preflight finds nothing to do. **Busy** covers a generation reservation (`pair`, including an eligible [four-person wave](../PORTRAIT-FOUR.md)), a signed read (`read`), sheet publication (`slot`) or a metadata change (`metadata`), including the handoff.
+
+Before each production write, image call, signed retrieval or PUT, the owner refreshes scheduler and branch evidence and checks the exact SHA, token, phase and transaction. This read-only check leaves the branch unchanged. A heartbeat advances the branch without extending the deadline.
+
+After verifying the last transaction, [closeCoordinator](../../scripts/close_coordinator.js) confirms **idle** and then **released** as separate conditional updates. A run already idle needs only the release. See the [Lasharon and Taanach example](../COORDINATOR-RECOVERY.md#reading-a-completed-run).
+
+### If the writer disappears
+
+The deadline stops new work. It cannot cancel an issued ticket or establish whether an image call or upload succeeded. An interrupted run can therefore leave an owned branch tip. Never clear it by age, delete the branch or repeat an uncertain operation.
+
+| Observed tip | What a later run can do |
+| --- | --- |
+| `released` | Validate the release against its idle parent and acquire with a fresh identity after checking for overlap. Reconcile production eligibility separately. |
+| `idle` | The sole new occurrence can [recover directly](../COORDINATOR-RECOVERY.md#private-ref-lifecycle) only if the previous run completed or failed before this run started, both heads still match and all evidence is clean. Ownership passes in one conditional update. |
+| `busy` | Stop for reconciliation. The only automated exception is a [staged roster change](../COORDINATOR-RECOVERY.md#interrupted-roster-rotation) after the previous run ended with a changed start time. The repair run must prove every prerequisite, finish only that change and end without starting production. |
+| Missing or contradictory evidence | Preserve private evidence and escalate. Keep the current branch intact. |
+
+If the scheduler reports a different start for the same ID, stop new effects. Only the continuous owner with its original token and [verified history](../COORDINATOR-RECOVERY.md#start-changes-and-closeout--december-28-2026) may close normally. The clock never restarts.
+
+## Run budget and preflight
 
 1. Record UTC start. Use the [exclusive writer and resumable sheet procedure](../S3-RESUME.md). Plan 25 minutes for generation or up to 27 minutes total with sheet publication, subject to platform limits and the next distinct hourly slot (scheduled_for plus one hour for scheduled runs, next actual slot for manual starts). Include preflight and at least three minutes for [verified closeout](../COORDINATOR-RECOVERY.md). Keep the acquisition clock even if a later scheduler observation changes. Use full measured times from the handoff. Wait up to five minutes for pending CI. Reuse the filtered clone. Check both releases, policy pins, prior saves, actual jobs, permission to publish and remaining daily/provider allowance. Count every worker together. The maximum is three sheets of eight per run.
 2. Reconcile charges before doing new work. If eight saves exist, skip generation probes and go directly to sheet reconciliation. Otherwise verify [native capture](https://github.com/bentlema/bible-visual-guide-publisher/blob/main/docs/NATIVE-IMAGE-PILOT.md) and authenticated private artifact retrieval with harmless bytes. Confirm access to the raw native result. Test lossless transfer into exclusive mode 0600 files outside Git and compare length and SHA-256. Never spend a render or ticket as a probe.

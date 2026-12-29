@@ -24,6 +24,14 @@ The Joshua handoff reached green main before the scheduler's later start for the
 
 Check the writer before each effect. [Close the final transaction](../../scripts/close_coordinator.js) with two individually fenced, verified advances before reporting. A failure between them leaves a recoverable idle boundary. A failure before idle still requires explicit reconciliation. Preserve the prior protocol for historical evidence.
 
+## Interrupted transactions · December 29, 2026
+
+The [private Git branch](operations.md#coordinator-writer-lock) keeps an ordered history of ownership without a separate lock service. This is a cooperative lock. GitHub can reject a competing branch update, but a previously issued upload ticket can still be used. A timeout alone cannot prove that work stopped safely.
+
+[PR #68](https://github.com/bentlema/bible-visual-guide/pull/68) added one [roster repair procedure](../COORDINATOR-RECOVERY.md#interrupted-roster-rotation) after the scheduler reported a later start during a two-repository release. The sole successor may finish the proven metadata transaction and release the lock, then must end that run. Ordinary busy takeover remains prohibited.
+
+A renewable DynamoDB lease with a monotonically increasing ownership number is a possible future design. It would require downstream checks that reject stale writers and a way to reconcile previously issued tickets and calls. The deployed protocol still uses Git.
+
 ## Maintaining the guide
 
 For changes to paths, identities, release contracts, storage or scheduling, update the affected chapter, diagrams, command examples and linked runbook in the same change. Coordinate [publisher documentation](https://github.com/bentlema/bible-visual-guide-publisher/blob/main/docs/ARCHITECTURE.md) and [infrastructure records](https://github.com/bentlema/terraform/blob/main/docs/ARCHITECTURE.md) with their own implementation changes. Preserve prior decisions with dates and replacement links.

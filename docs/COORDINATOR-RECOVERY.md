@@ -1,6 +1,22 @@
 # Coordinator ownership and interruption recovery
 
-The sole writer is the existing hourly task 000003. All examples describe private, in-memory metadata. Keep the active release and all job, media, budget, scope and review checks. Never upload a lock file, task prompt, signed URL, private artifact or credential to the guide.
+The sole production writer is the existing hourly task 000003. See [how the writer lock works](architecture/operations.md#coordinator-writer-lock) for ownership and state transitions. Keep the active release and all job, media, budget, scope and review checks. Never upload a lock file, task prompt, signed URL, private artifact or credential to the guide.
+
+## Reading a completed run
+
+Read the private publisher’s [coordination history](https://github.com/bentlema/bible-visual-guide-publisher/commits/coordination/000003/) from acquisition to release. Match the scheduler occurrence to the run ID, then follow the parent chain. The GitHub account alone cannot distinguish two runs. Check the guide and publisher evidence independently. The following example omits the private record and shows Git commit times in UTC on December 29, 2026.
+
+| UTC | State and phase | What happened |
+| --- | --- | --- |
+| 06:00:07 | `idle` · preflight | The Coordinator acquired the lock. |
+| 06:01:32 | `busy` · pair | The owner began work on [Lasharon and Taanach](https://github.com/bentlema/bible-visual-guide/commit/e6aac9cfb35bb97c9d8458e943a5a27ba3d49341). |
+| 06:07:34 | `busy` · pair | The same owner recorded a heartbeat. The original deadline still applied. |
+| 06:13:42 | `idle` · pair | The owner had verified both receipts for [Lasharon](https://github.com/bentlema/bible-visual-guide/commit/a2946af06a18c62519f679ea56d122b46c8cf1ec) and [Taanach](https://github.com/bentlema/bible-visual-guide/commit/22d2748e60fbe921b9d7bf36395159335b04f789). It retained the lock. |
+| 06:13:53 | `busy` · metadata | The same owner began the handoff. |
+| 06:15:24 | `idle` · metadata | The [handoff](https://github.com/bentlema/bible-visual-guide/commit/ffc855260fe2b3b8477c638cd79154dbd91da929) passed its checks. The owner recorded a verified checkpoint. |
+| 06:16:59 | `released` · closeout | The owner released the lock. A later occurrence could now attempt normal acquisition. |
+
+If the run had stopped at 06:15:24, a successor would have needed the terminal idle recovery checks below. Stopping at 06:13:53 would instead leave a busy handoff requiring explicit reconciliation. Even a successful handoff check cannot supply the missing idle transition.
 
 ## Private ref lifecycle
 
