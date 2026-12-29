@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 29, 2026 UTC · Joshua approvals recorded and third packet at 10 of ten review assets
+
+000003 started December 28 at 23:54:44 UTC. Cold reconciliation matched 51 prior assets, 102 issuer and verifier runs and 153 jobs. All three private checkpoints restored every planned output. Mark’s explicit Walter decision, “Approve Adonizedek through Horam”, is recorded at [69bede10](https://github.com/bentlema/bible-visual-guide/commit/69bede100f9477c724aba6317268657edd63cd6f). The isolated owner-decision replay and independent guard passed. Rahab through king of Ai remains approved at c93e1077. All 24 Joshua originals were previously saved. The final production audit covered 54 assets, 108 issuer and verifier runs, and 162 jobs.
+
+- king-of-adullam-key · [issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52413598141) · [exact-version readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52413890356) · [guide request](https://github.com/bentlema/bible-visual-guide/commit/d07a4e1a4b67bbfbefa33a8803acd04eeecb454b) · 216 seconds from begin through verified idle.
+- comparison · [issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52414235186) · [exact-version readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52414486493) · [guide request](https://github.com/bentlema/bible-visual-guide/commit/2cd5f825de014913c2ea55b0316b5ded9df67a2d) · 205 seconds from begin through verified idle.
+- preview · [issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52414828371) · [exact-version readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52415070974) · [guide request](https://github.com/bentlema/bible-visual-guide/commit/dbe4df47247082c93ffb91b74fa9d6aad7863314) · 193 seconds from begin through verified idle.
+
+Each new slot used one conditional PUT. The sheet validation and independent guard succeeded and the historical rehearsal was skipped. Zero new generation calls, portrait charges or batch reads. The third packet has a finalized review receipt at 99d25564720f36d20b1191a62f8df25b93ec86e1. Keep its private scope-named checkpoint and comparison available to Mark. Preserve the frozen Joshua release and Joshua 16 intake boundary. The only outstanding owner sheet covers the king of Debir, Jabin king of Hazor, Jobab king of Madon, and the kings of Shimron, Achshaph, Geder, Hormah and Adullam. Its private comparison matches the finalized receipt. Continue independent roster preparation in order with the existing release and parent-reference checks.
+
 ## December 28, 2026 UTC · Joshua third sheet at 7 of ten verified assets
 
 000003 started at 22:54:43 UTC. Entry found a paired lock release, green heads and matching manifests. All three private Joshua checkpoints restored ten planned outputs each. The cold release audit matched 48 assets, 96 runs and 144 jobs. The harmless private transport receipt and regional HEAD passed. All 24 Joshua originals were already verified.
