@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-taanach",
+  "profile_version": 1,
+  "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-taanach-v1",
+  "charge_sha256": "214f23edb597b84f0190ae6c2ac4192fce36634ec5f69dc7451ffcae02ec36ae",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/e6aac9cfb35bb97c9d8458e943a5a27ba3d49341",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-taanach/mature-adult/v001/original.png",
+    "version_id": "LW1W2ramdcS0UdqxpH3uJTMnH1tAO951",
+    "bytes": 3461246,
+    "sha256": "abe3b38c2fcb367271b871cf5a846c3540282b473ed23e8de2cded8fbe8d139a",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-taanach/mature-adult/v001/original.png",
+    "version_id": "LW1W2ramdcS0UdqxpH3uJTMnH1tAO951",
+    "bytes": 3461246,
+    "sha256": "abe3b38c2fcb367271b871cf5a846c3540282b473ed23e8de2cded8fbe8d139a",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "391acf0f-e28e-4805-a3e1-af5dba7ae3fb",
+    "source_commit": "e6aac9cfb35bb97c9d8458e943a5a27ba3d49341",
+    "source_sha256": "214f23edb597b84f0190ae6c2ac4192fce36634ec5f69dc7451ffcae02ec36ae",
+    "issuer_commit": "15f968e3310cb55b94cb475d580229bfd64ad684",
+    "issuer_run": 52462054063,
+    "ticket_sha256": "5ed494980e10e821411eb359d4dce35caebab11e27e9c627295d74d73c58efae",
+    "verification_run": 52462313560,
+    "verification_commit": "fb7f324ea6e4ef0e036c421ac020f402ceee4f06",
+    "verification_request_sha256": "54e379da36830d640e191ce427102657cb9c9f1dbe4262e12b70314a5a4adefa"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-29T06:12:09.425633+00:00"
+}
