@@ -1,0 +1,253 @@
+{
+  "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+  "verified_against": "ff9df15157de6d7c8667df1eee666650f194f39e",
+  "packet_receipt": {
+    "path": "production/portraits/keys/20261227-joshua-king-of-debir-king-of-adullam/receipt.json",
+    "sha256": "d2be1ec378e2875856c1cc10c8e64abb71027c10efe3244dd41a20d3dc392a8a"
+  },
+  "evidence": {
+    "owner": "Mark Bentley",
+    "quote": "Approve King of Debir through King of Adullam",
+    "date": "2026-12-28",
+    "channel": "Walter, December 28, 2026 at 7:58:36 p.m. Mountain (December 29, 2026 at 02:58:36 UTC)",
+    "review_commit": "ff9df15157de6d7c8667df1eee666650f194f39e",
+    "people": [
+      "king-of-debir",
+      "jabin-king-of-hazor-in-joshua",
+      "jobab-king-of-madon",
+      "king-of-shimron",
+      "king-of-achshaph",
+      "king-of-geder",
+      "king-of-hormah",
+      "king-of-adullam"
+    ],
+    "sheet_sha256": "fc9cfdbd57b0399f542e4ebba8924ad105e52bd1c46a5bdfe89f85fc24323562",
+    "preview_sha256": "c848f9f0f68bf468e506083fa5b35d437db5faa29d9fe89256f424e72df945dc"
+  },
+  "decisions": [
+    {
+      "person_id": "king-of-debir",
+      "name": "King of Debir",
+      "reference": "Joshua 10:39",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-debir/profile",
+      "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-debir-v1",
+      "prompt_sha256": "ee43f5ad899e7e0c1ea3dfe134c9670d9f3dabd4e0fa5a87c076647c9846e93b",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-debir/mature-adult/v001/original.png",
+        "version_id": "TdOVQtgFUWq5mNM6AITnt0KSJi03KuXn",
+        "bytes": 3730501,
+        "sha256": "02ff94ff9f0cafc2ec891c63f1ca207d7039f82441f0a42f3ed16dfb1cf821b8",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-debir.json",
+        "sha256": "7fe1e93e3a01951818fb5e2fde0a0bdfa919db22bd4e2525f1fe459ce88308d3",
+        "bytes": 1980
+      }
+    },
+    {
+      "person_id": "jabin-king-of-hazor-in-joshua",
+      "name": "Jabin",
+      "reference": "Joshua 11:1",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/jabin-king-of-hazor-in-joshua/profile",
+      "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-jabin-king-of-hazor-in-joshua-v1",
+      "prompt_sha256": "1dfcc478c0f0152320e238b64e113fa698223ad8e7865e9efe7abe2913c6b78f",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/jabin-king-of-hazor-in-joshua/mature-adult/v001/original.png",
+        "version_id": "3eAMsP0k2BsGQ2sVaVUlAkTzWwn_C9oy",
+        "bytes": 3782297,
+        "sha256": "c8714dc10d9a8482a25c3a5bafa4fe9339e1f04a5654f5ee065e0078661f04c1",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/jabin-king-of-hazor-in-joshua.json",
+        "sha256": "f5632a2e327bc9408ad34687118c075f436695cdfa332dcdf7fe6ae45b4dc6c4",
+        "bytes": 2044
+      }
+    },
+    {
+      "person_id": "jobab-king-of-madon",
+      "name": "Jobab",
+      "reference": "Joshua 11:1",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/jobab-king-of-madon/profile",
+      "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-jobab-king-of-madon-v1",
+      "prompt_sha256": "4bdbf2d91659e0a4cd0edac803466cf19751317c2eece6538a438086882bbfa0",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/jobab-king-of-madon/mature-adult/v001/original.png",
+        "version_id": "OzXQQee983J0nkPjsOYBeCFKP.ld6aEg",
+        "bytes": 3389493,
+        "sha256": "b29ffbc0e50f901d0176acada7bb18d7088dcedfa871398ee2fb2875c9bb6d74",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/jobab-king-of-madon.json",
+        "sha256": "68f6e6e492a568c7fdba0b3c71a5807534dbd4b72ad09a979ffa7d3395d569a0",
+        "bytes": 2004
+      }
+    },
+    {
+      "person_id": "king-of-shimron",
+      "name": "King of Shimron",
+      "reference": "Joshua 11:1",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-shimron/profile",
+      "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-shimron-v1",
+      "prompt_sha256": "8d7da73f4958f215ce39bed0500d908dee70b604ae33df08bb01017c3b7b81db",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-shimron/mature-adult/v001/original.png",
+        "version_id": "q0j4yFbO.ttTX02ilxH5oynBQpguB1nq",
+        "bytes": 3730557,
+        "sha256": "cfd7285ad60de0cb3b6ebfaa44d3b191f05e7e60a2cc497810e8d26606d9c44a",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-shimron.json",
+        "sha256": "c15b8dbc3efff18f24379069c31745ecbf49173c0618e448e837f7c3fa8b2f35",
+        "bytes": 1988
+      }
+    },
+    {
+      "person_id": "king-of-achshaph",
+      "name": "King of Achshaph",
+      "reference": "Joshua 11:1",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-achshaph/profile",
+      "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-achshaph-v1",
+      "prompt_sha256": "cffd5c0b14279806ee02296cafe398fb9c966528ddc7272c010b05707fd5b348",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-achshaph/mature-adult/v001/original.png",
+        "version_id": "t5lBtkNhed4W4pZ2LvoXNFkqGcOKgGre",
+        "bytes": 3724410,
+        "sha256": "d1eb1b64c1435f8321571865c3fa2e60b9b18abb18bc2fffc1395c932c007aa5",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-achshaph.json",
+        "sha256": "92191b8c86e0a578d011bf631cc406a979a223ead5c78097b4d6e4ab2c4c8690",
+        "bytes": 1992
+      }
+    },
+    {
+      "person_id": "king-of-geder",
+      "name": "King of Geder",
+      "reference": "Joshua 12:13",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-geder/profile",
+      "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-geder-v1",
+      "prompt_sha256": "153b7ab2ddb25527d0ad378457088fb823cbb90b1d8b3a603c36b74124376e88",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-geder/mature-adult/v001/original.png",
+        "version_id": "Dwzup5hjusn9VL7E2uUoiQ7mw8YGEgKV",
+        "bytes": 3374008,
+        "sha256": "b6925f0ce091b23633b78a78c063ca2a8285b04f3090371c6d20cb66309d8e3e",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-geder.json",
+        "sha256": "983af7b070ac797b796613f8c483edaae941b806e6a5d50bde2a20d155f6db39",
+        "bytes": 1980
+      }
+    },
+    {
+      "person_id": "king-of-hormah",
+      "name": "King of Hormah",
+      "reference": "Joshua 12:14",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-hormah/profile",
+      "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-hormah-v1",
+      "prompt_sha256": "d19b98657b4b5c4cae36d186855b72af9a641bdbe8bc9b510a6f51fbe0cfc531",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-hormah/mature-adult/v001/original.png",
+        "version_id": "_8tH5_Q4w2Xr.GJbykjV7d3UbHfxbvtJ",
+        "bytes": 3446957,
+        "sha256": "a0adc715ad08671cd9f97a96c4467990c6b251d0b54bfec97f06ab622321edab",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-hormah.json",
+        "sha256": "cf571c0c44b997cb779658444e0f8064d01829a6aff31820b8673d746a743bff",
+        "bytes": 1984
+      }
+    },
+    {
+      "person_id": "king-of-adullam",
+      "name": "King of Adullam",
+      "reference": "Joshua 12:15",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-adullam/profile",
+      "dispatch_id": "20261227-joshua-king-of-debir-king-of-adullam-king-of-adullam-v1",
+      "prompt_sha256": "df2fe76c0a7535f248428ac08a3813990809d133c0e1069328ade12170e6f9f5",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-adullam/mature-adult/v001/original.png",
+        "version_id": "XQgJj5mfoQhujjl6FJn5ayxFadpX05Jb",
+        "bytes": 3564483,
+        "sha256": "2128023850175dfbead1b4d56333fb676ee26c8f82491c67ef025d5fa81efca9",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-adullam.json",
+        "sha256": "4f56cb1c28c1cda2c9fd8599bcf7007e68060e99a3c6d851f28a8f290628463a",
+        "bytes": 1988
+      }
+    }
+  ]
+}
