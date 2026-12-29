@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 29, 2026 UTC · Bethel through Kedesh review checkpoint
+
+The Coordinator started at 14:54:43 UTC. Both active Joshua manifests matched. Release reconciliation matched the eight original receipts to 16 first-attempt issuer and verifier runs and 24 jobs. The unsigned regional endpoint check passed. The fresh private [transport probe](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52547387660) passed archive, receipt, nonce and source checks. Transport renewal took 84 seconds from busy entry to verified idle.
+
+The single [batch read](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52547853375) at publisher `dc7f94e1` verified both four-member signing sessions and all eight exact S3 versions. This read is spent. The pinned builder independently checked the eight labeled keys, comparison and preview. The private archive `20261229-joshua-king-of-bethel-king-of-kedesh-review-checkpoint.zip` is 35,075,182 bytes, SHA-256 `292092a30bb248b94252685999ad36390bf0e88b05dc7a59d94970dc9836f8c9`. A fresh Library download restored all ten files against the exact plan. The scope-named comparison and preview are also saved privately. There were no family comparisons in this roster.
+
+The [plan](https://github.com/bentlema/bible-visual-guide/commit/4d8c31b88f02b741d2205728c680c5b1694d08ce) passed the [isolated review replay](https://github.com/bentlema/bible-visual-guide/actions/runs/52548564288) and [independent guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52548564157). The read, build, checkpoint, restore and plan took 315 seconds through verified idle. Retain the larger existing 573-second allowance after transport renewal. No portrait charges, native calls, new original saves, production uploads or owner decisions occurred.
+
+**Next turn · publication.** Restore the existing checkpoint and publish its first four labeled keys together through the pinned group protocol. Zero of ten derived assets have S3 receipts. Allow the complete 630-second group minimum plus 180 seconds for closeout. Preserve Jokneam through Othniel for the next originals turn, the 809-second original-pair allowance and the Joshua 16 intake boundary. No completed sheet is awaiting owner approval.
+
 ## December 29, 2026 UTC · Coordinator lock documentation
 
 [PR #70](https://github.com/bentlema/bible-visual-guide/pull/70) added the [writer lock overview](architecture/operations.md#coordinator-writer-lock) and a [worked example](COORDINATOR-RECOVERY.md#reading-a-completed-run) checked against seven private transitions and the public receipts. The [timing example](S3-RESUME.md#single-writer) now matches the existing 27-minute sheet limit including closeout. This was documentation only. See the [validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52540581224) and [guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52540581139) for guide `2a6f8366`.
