@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "8fe74283-ff22-4cee-aa84-7faf46ead7a8",
+    "nonce": "683e6962d79ed3c6745edc0ac97d55364428e7d5d4d49fc9cf15150a594ca467",
+    "sha256": "abd813e0fd7a7fce733a189d65a6a789353c57867b06ef7540ce115e5730f270",
+    "size": 3460980,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+      "person_id": "king-of-kedesh",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "27bda0bad186bd346cebeff75b6bb8f529de9012",
+    "source_sha256": "bac7103f472194a800db4e57ceb3916ed121bb12f527254da08835af65bea03b"
+  },
+  "version_id": "kEDqNzPamMglSbIbW5xfaTa23x4_tC5H",
+  "issuer_commit": "cb4404aef3fa155fdaf5c21920c18109ba714e89",
+  "issuer_run": 52538122162,
+  "ticket_sha256": "fada157b019924df6501774ee9cb2f2abe1f07b26168ff24ca2a05be2c6c5cf3",
+  "s3_request_id": "MVQ71P4S9HMWZMQW"
+}
