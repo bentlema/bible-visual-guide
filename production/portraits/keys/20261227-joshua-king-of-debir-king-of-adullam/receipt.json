@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "scope": "20261227-joshua-king-of-debir-king-of-adullam",
+  "source_commit": "462b86ff1c9bc88b83d2e0fd6063fefdff624ae1",
+  "asset_plan_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1",
+  "members": [
+    {
+      "person_id": "king-of-debir",
+      "name": "King of Debir",
+      "reference": "Joshua 10:39",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-debir/mature-adult/v001/original.png",
+        "version_id": "TdOVQtgFUWq5mNM6AITnt0KSJi03KuXn",
+        "bytes": 3730501,
+        "sha256": "02ff94ff9f0cafc2ec891c63f1ca207d7039f82441f0a42f3ed16dfb1cf821b8",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-debir.json",
+        "sha256": "7fe1e93e3a01951818fb5e2fde0a0bdfa919db22bd4e2525f1fe459ce88308d3"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/charges/king-of-debir.json",
+        "sha256": "9057b75c79166e9c7aee157c04881a3f8abd7629ab163fb575f47a3674784e1c"
+      }
+    },
+    {
+      "person_id": "jabin-king-of-hazor-in-joshua",
+      "name": "Jabin",
+      "reference": "Joshua 11:1",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/jabin-king-of-hazor-in-joshua/mature-adult/v001/original.png",
+        "version_id": "3eAMsP0k2BsGQ2sVaVUlAkTzWwn_C9oy",
+        "bytes": 3782297,
+        "sha256": "c8714dc10d9a8482a25c3a5bafa4fe9339e1f04a5654f5ee065e0078661f04c1",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/jabin-king-of-hazor-in-joshua.json",
+        "sha256": "f5632a2e327bc9408ad34687118c075f436695cdfa332dcdf7fe6ae45b4dc6c4"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/charges/jabin-king-of-hazor-in-joshua.json",
+        "sha256": "0fa6d6812151355abab238908362bfc7b0f07f5ffa53c2bfcb06a3697aff7b2b"
+      }
+    },
+    {
+      "person_id": "jobab-king-of-madon",
+      "name": "Jobab",
+      "reference": "Joshua 11:1",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/jobab-king-of-madon/mature-adult/v001/original.png",
+        "version_id": "OzXQQee983J0nkPjsOYBeCFKP.ld6aEg",
+        "bytes": 3389493,
+        "sha256": "b29ffbc0e50f901d0176acada7bb18d7088dcedfa871398ee2fb2875c9bb6d74",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/jobab-king-of-madon.json",
+        "sha256": "68f6e6e492a568c7fdba0b3c71a5807534dbd4b72ad09a979ffa7d3395d569a0"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/charges/jobab-king-of-madon.json",
+        "sha256": "2be3238fa512768ada3923d6e55b32c7e42e6b113adc9e1aacbc0b0d2efb8889"
+      }
+    },
+    {
+      "person_id": "king-of-shimron",
+      "name": "King of Shimron",
+      "reference": "Joshua 11:1",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-shimron/mature-adult/v001/original.png",
+        "version_id": "q0j4yFbO.ttTX02ilxH5oynBQpguB1nq",
+        "bytes": 3730557,
+        "sha256": "cfd7285ad60de0cb3b6ebfaa44d3b191f05e7e60a2cc497810e8d26606d9c44a",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-shimron.json",
+        "sha256": "c15b8dbc3efff18f24379069c31745ecbf49173c0618e448e837f7c3fa8b2f35"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/charges/king-of-shimron.json",
+        "sha256": "0b0edf92d2c4aff7662a0de52c7463e7f1c20ca370e9b8a750c06d4436bcc596"
+      }
+    },
+    {
+      "person_id": "king-of-achshaph",
+      "name": "King of Achshaph",
+      "reference": "Joshua 11:1",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-achshaph/mature-adult/v001/original.png",
+        "version_id": "t5lBtkNhed4W4pZ2LvoXNFkqGcOKgGre",
+        "bytes": 3724410,
+        "sha256": "d1eb1b64c1435f8321571865c3fa2e60b9b18abb18bc2fffc1395c932c007aa5",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-achshaph.json",
+        "sha256": "92191b8c86e0a578d011bf631cc406a979a223ead5c78097b4d6e4ab2c4c8690"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/charges/king-of-achshaph.json",
+        "sha256": "c78b6da978cbab66d1db92155fb08218f9bdcc660fd9e127da80c93306b90b92"
+      }
+    },
+    {
+      "person_id": "king-of-geder",
+      "name": "King of Geder",
+      "reference": "Joshua 12:13",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-geder/mature-adult/v001/original.png",
+        "version_id": "Dwzup5hjusn9VL7E2uUoiQ7mw8YGEgKV",
+        "bytes": 3374008,
+        "sha256": "b6925f0ce091b23633b78a78c063ca2a8285b04f3090371c6d20cb66309d8e3e",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-geder.json",
+        "sha256": "983af7b070ac797b796613f8c483edaae941b806e6a5d50bde2a20d155f6db39"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/charges/king-of-geder.json",
+        "sha256": "b0942a1dafb1ca121ba220c7732762a7f682180e316052e714f7a14b9f95f08e"
+      }
+    },
+    {
+      "person_id": "king-of-hormah",
+      "name": "King of Hormah",
+      "reference": "Joshua 12:14",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-hormah/mature-adult/v001/original.png",
+        "version_id": "_8tH5_Q4w2Xr.GJbykjV7d3UbHfxbvtJ",
+        "bytes": 3446957,
+        "sha256": "a0adc715ad08671cd9f97a96c4467990c6b251d0b54bfec97f06ab622321edab",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-hormah.json",
+        "sha256": "cf571c0c44b997cb779658444e0f8064d01829a6aff31820b8673d746a743bff"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/charges/king-of-hormah.json",
+        "sha256": "922c27fb531457adb798c251bfc499c7472d2900a6d86b4e53c28735e54f007b"
+      }
+    },
+    {
+      "person_id": "king-of-adullam",
+      "name": "King of Adullam",
+      "reference": "Joshua 12:15",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-adullam/mature-adult/v001/original.png",
+        "version_id": "XQgJj5mfoQhujjl6FJn5ayxFadpX05Jb",
+        "bytes": 3564483,
+        "sha256": "2128023850175dfbead1b4d56333fb676ee26c8f82491c67ef025d5fa81efca9",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/receipts/king-of-adullam.json",
+        "sha256": "4f56cb1c28c1cda2c9fd8599bcf7007e68060e99a3c6d851f28a8f290628463a"
+      },
+      "charge": {
+        "path": "production/portraits/20261227-joshua-king-of-debir-king-of-adullam/charges/king-of-adullam.json",
+        "sha256": "2555ad55c7e5c3c5318f5ed8f87f40ed9ae232e0c9280f2e102ca89387275abc"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-debir-key/v001/original.png",
+      "size": 3333803,
+      "sha256": "749e091f9ea0a15d7d2365eeca12961e204de003bc804023554d3019ae0bfa7d",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "MwlHedBvUV8mNLYtI8QMNtuzOXFDNQKf",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-debir-key/v001/original.png",
+        "version_id": "MwlHedBvUV8mNLYtI8QMNtuzOXFDNQKf",
+        "bytes": 3333803,
+        "sha256": "749e091f9ea0a15d7d2365eeca12961e204de003bc804023554d3019ae0bfa7d",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "db85a619-703c-4659-9284-381089e04e68",
+        "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+        "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1",
+        "issuer_commit": "5f4954b180140ec9038fc90dbfac880760de1baf",
+        "issuer_run": 52386543387,
+        "ticket_sha256": "9b1d9d91cc9b8b15e573c606a54279c5d5b58f06838066f38291978d85272201",
+        "verification_run": 52386905184,
+        "verification_commit": "ac99761fdcc5d25080ccffc54695593130c70e7d",
+        "verification_request_sha256": "8d84eebf9f845cc353f555a90ce485d9f11443ba457b99efc2eee15fe6400728"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/jabin-king-of-hazor-in-joshua-key/v001/original.png",
+      "size": 3375251,
+      "sha256": "7fddbd54cf835d2a24a6e3a32fbf480284ff08c5734c927197daa2f8d52dcf04",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "ugpen29Qt_09V7LjrL5nfd6J6rmdW81d",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/jabin-king-of-hazor-in-joshua-key/v001/original.png",
+        "version_id": "ugpen29Qt_09V7LjrL5nfd6J6rmdW81d",
+        "bytes": 3375251,
+        "sha256": "7fddbd54cf835d2a24a6e3a32fbf480284ff08c5734c927197daa2f8d52dcf04",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "5bddbb11-3548-4cfa-a88d-475b8b08124e",
+        "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+        "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1",
+        "issuer_commit": "ee3202ccfb0f3a34f0b791bb3603e297997a924d",
+        "issuer_run": 52395104968,
+        "ticket_sha256": "449953640e286650c285f266c071f0bcaa5f4c444fafaa4e8e55e93fffc17442",
+        "verification_run": 52395437940,
+        "verification_commit": "e7df8d90eefcb8a4a9bfddef271df7fa1665f306",
+        "verification_request_sha256": "42af0264e34c2136c4dbff405e7099b8484b293f9dad9f00cba115ad5ca6e102"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/jobab-king-of-madon-key/v001/original.png",
+      "size": 3065448,
+      "sha256": "cc56691631c24146472e4db9e3a1b1f023633138539e585ec144f9355c3176f2",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "3QCtD_4dJq7nPO4.EmaVMupyYclaSdC6",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/jobab-king-of-madon-key/v001/original.png",
+        "version_id": "3QCtD_4dJq7nPO4.EmaVMupyYclaSdC6",
+        "bytes": 3065448,
+        "sha256": "cc56691631c24146472e4db9e3a1b1f023633138539e585ec144f9355c3176f2",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "d03c1683-8b89-49fe-ad08-58baa05d5bbf",
+        "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+        "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1",
+        "issuer_commit": "bba0b75bb804acd496237fb5ad0b8400b62a25d3",
+        "issuer_run": 52395797650,
+        "ticket_sha256": "87f7da419e9c2b342d2b2eb841072cb05ee6d196b1b08dcaa73883aee15508d9",
+        "verification_run": 52396170748,
+        "verification_commit": "deafc3c7d894d06ea6cf58a0524e8d926ef3f8b7",
+        "verification_request_sha256": "c27446379ac8b2c7606c05eb88111b21a0ad1a4a3d216176a0607cc09af2ef33"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-shimron-key/v001/original.png",
+      "size": 3324242,
+      "sha256": "6f6f547cace221cec8e1e275c79a7a152e8f70b9bd8156b19a28f976e7539f85",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "t3nm51JnbELQYyq5GmTZiL3ezRIY0VGl",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-shimron-key/v001/original.png",
+        "version_id": "t3nm51JnbELQYyq5GmTZiL3ezRIY0VGl",
+        "bytes": 3324242,
+        "sha256": "6f6f547cace221cec8e1e275c79a7a152e8f70b9bd8156b19a28f976e7539f85",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "3c16456f-cfb2-45ef-b766-43c6c2d4d937",
+        "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+        "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1",
+        "issuer_commit": "eebe4b3bacbe9960c515f0ae525e0344f6b180ce",
+        "issuer_run": 52396476783,
+        "ticket_sha256": "02063cd565b1d2c2f7952acd5a821053642592317ee09044400cab6fc1a8535d",
+        "verification_run": 52396810537,
+        "verification_commit": "e2706a0e7140ef3314976118bf2fb3f43f9df0c9",
+        "verification_request_sha256": "c0d999b09ba99bbd0b6c7733467264c451be2fbfa4e555b0843e8438ef8edf22"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-achshaph-key/v001/original.png",
+      "size": 3339828,
+      "sha256": "555dfd74947d6c56073b9c0e228b2d8d96ea6779a1dcf830d259aecc08fc396f",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "No_5MtbeoC9ew2db4ofPo8h5tdbL6Xsj",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-achshaph-key/v001/original.png",
+        "version_id": "No_5MtbeoC9ew2db4ofPo8h5tdbL6Xsj",
+        "bytes": 3339828,
+        "sha256": "555dfd74947d6c56073b9c0e228b2d8d96ea6779a1dcf830d259aecc08fc396f",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "5cd37777-3c94-4a88-8f5d-8cdc74555f05",
+        "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+        "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1",
+        "issuer_commit": "3dde51d425729f420be1f299d98fff3382ba96a0",
+        "issuer_run": 52404629847,
+        "ticket_sha256": "298f07deb675dcc14d8e1b30503fd74a1b4da934426b88f12794b3cd6e5c89e9",
+        "verification_run": 52404968269,
+        "verification_commit": "b9997cad78e4b7b35f6bd49822386ae2e38db2a0",
+        "verification_request_sha256": "5ffe139613d10629111d9e66838d7b6d2d0ab864110568becf9448d74c7aec62"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-geder-key/v001/original.png",
+      "size": 3056984,
+      "sha256": "8402c11173cd0d1304e96d5ff0e934ea19d52786e205973ce1faa8a6834950ed",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "3xtKttWKB4Dfog_em3wyLPYsKKZDE0EN",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-geder-key/v001/original.png",
+        "version_id": "3xtKttWKB4Dfog_em3wyLPYsKKZDE0EN",
+        "bytes": 3056984,
+        "sha256": "8402c11173cd0d1304e96d5ff0e934ea19d52786e205973ce1faa8a6834950ed",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "f2babc70-653d-4a9f-ba9b-d105eb858602",
+        "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+        "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1",
+        "issuer_commit": "6374f52359649aee59d26054327e836443cc7ba7",
+        "issuer_run": 52405383949,
+        "ticket_sha256": "94780ca35224ce9a79d4d42be6f74d1da4008fa70becd44c9f040a3a479e4b08",
+        "verification_run": 52405716297,
+        "verification_commit": "3ddb570c8b05f3b49c07e82e9700053c2825be70",
+        "verification_request_sha256": "9472efba75c4de0babe1658a0b90962c6b282d6eb29e0d549235627521ba2341"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-hormah-key/v001/original.png",
+      "size": 3136376,
+      "sha256": "05a4055c8dcd55086213b31d2adee55286320729732299cb6e74e0e5e5537152",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "70TRBmYqep5FfIja_IyP9ysYrmFem62g",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-hormah-key/v001/original.png",
+        "version_id": "70TRBmYqep5FfIja_IyP9ysYrmFem62g",
+        "bytes": 3136376,
+        "sha256": "05a4055c8dcd55086213b31d2adee55286320729732299cb6e74e0e5e5537152",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "9823a5bd-4c76-4874-abe8-012868d82b86",
+        "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+        "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1",
+        "issuer_commit": "ecaa04d4c76494253516c84dba2a5df6494ffb4e",
+        "issuer_run": 52406051563,
+        "ticket_sha256": "79255ac26c952ec5ed94bd5d8497571a1d3592e4cd25fe9077e6fea9757a3d1a",
+        "verification_run": 52406338629,
+        "verification_commit": "3959c087a1ad200aa0167b517c6fffef6855c5d3",
+        "verification_request_sha256": "7cd23d3837e52af46801181877037efbd8d9e5fd4f785cc770cfdb172eff19a5"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-adullam-key/v001/original.png",
+      "size": 3206892,
+      "sha256": "1c5e777457055a42893ccea4e77ab457f6f3f661fd4de5db132f77032edb422c",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "sPlr9sU5IZjOWXGPfEHrdH.D9VRUyiZ6",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/king-of-adullam-key/v001/original.png",
+        "version_id": "sPlr9sU5IZjOWXGPfEHrdH.D9VRUyiZ6",
+        "bytes": 3206892,
+        "sha256": "1c5e777457055a42893ccea4e77ab457f6f3f661fd4de5db132f77032edb422c",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "fc1f1f78-6e19-4cfe-a9ba-045af47440af",
+        "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+        "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1",
+        "issuer_commit": "811374ed2ee1294c968764c559daa2d03e343e3e",
+        "issuer_run": 52413598141,
+        "ticket_sha256": "b4075fcb71f23390b1e0ae92333a1833f44661e7c24e178e7ce8975a2d895232",
+        "verification_run": 52413890356,
+        "verification_commit": "d07a4e1a4b67bbfbefa33a8803acd04eeecb454b",
+        "verification_request_sha256": "31cf3279aa1a8525ed3a741b92b57989c905bb0a231562bbe99ac75aecc8c6b6"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/comparison/v001/original.jpg",
+      "size": 8080156,
+      "sha256": "fc9cfdbd57b0399f542e4ebba8924ad105e52bd1c46a5bdfe89f85fc24323562",
+      "content_type": "image/jpeg",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "BFtFbNSQ8..MAarPuoJRBhqmmBO2cgbt",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/comparison/v001/original.jpg",
+        "version_id": "BFtFbNSQ8..MAarPuoJRBhqmmBO2cgbt",
+        "bytes": 8080156,
+        "sha256": "fc9cfdbd57b0399f542e4ebba8924ad105e52bd1c46a5bdfe89f85fc24323562",
+        "content_type": "image/jpeg",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "b05cfb72-fde8-4be6-8563-5c1b24fa380b",
+        "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+        "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1",
+        "issuer_commit": "70536e3fa9179bbc2c1967c44b688416411cc257",
+        "issuer_run": 52414235186,
+        "ticket_sha256": "9945d95fbb882b62a7153494731713f61203ce5907f36e40847e921b0cbd7a94",
+        "verification_run": 52414486493,
+        "verification_commit": "2cd5f825de014913c2ea55b0316b5ded9df67a2d",
+        "verification_request_sha256": "ac627c8b4fbb12bd350155fd5d5f1bd6a54ac34c8a9c720262b2a3e71925b1b6"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/preview/v001/original.png",
+      "size": 1609226,
+      "sha256": "c848f9f0f68bf468e506083fa5b35d437db5faa29d9fe89256f424e72df945dc",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "Il_eGw8JyZ2Bc_0jIsbWFjAC5KVyLE37",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261227-joshua-king-of-debir-king-of-adullam/preview/v001/original.png",
+        "version_id": "Il_eGw8JyZ2Bc_0jIsbWFjAC5KVyLE37",
+        "bytes": 1609226,
+        "sha256": "c848f9f0f68bf468e506083fa5b35d437db5faa29d9fe89256f424e72df945dc",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "08741012-8852-4851-84d5-46c2bd6a6fca",
+        "source_commit": "fefa93c8454c34be62538737d8ce0a938b118be0",
+        "source_sha256": "b16c925efd0135f9c328fc7f0b01bae75978f292802994c7ed33ba8de01054b1",
+        "issuer_commit": "d34499b5269feac4671c40a83b93d6f77ddc9f59",
+        "issuer_run": 52414828371,
+        "ticket_sha256": "1110dcd283fbdd7d1c78eac1f37b6bde77f428a405df1683b516625a999f96eb",
+        "verification_run": 52415070974,
+        "verification_commit": "dbe4df47247082c93ffb91b74fa9d6aad7863314",
+        "verification_request_sha256": "75f41756449cbb3cc30bd30c158c2d001e6bc4becd20da7a01776041dd3f75a0"
+      }
+    }
+  ],
+  "owner_review": "pending"
+}
