@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-the-nations-of-gilgal",
+  "profile_version": 1,
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-king-of-the-nations-of-gilgal-v1",
+  "charge_sha256": "f920738842ac8f89eec6906db965e9a60115354d93bbf5b9b23132f406c78718",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/a7be82303ff3ec95f56f696550dfc8fb102ddaca",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-the-nations-of-gilgal/mature-adult/v001/original.png",
+    "version_id": "mk5ZeXiswtKN3uaNCOXgcUb9pkkuHjsk",
+    "bytes": 3617994,
+    "sha256": "d61fd31834f50731d96cf22851693241102e608b5d6ecadddcd51901a253da10",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-the-nations-of-gilgal/mature-adult/v001/original.png",
+    "version_id": "mk5ZeXiswtKN3uaNCOXgcUb9pkkuHjsk",
+    "bytes": 3617994,
+    "sha256": "d61fd31834f50731d96cf22851693241102e608b5d6ecadddcd51901a253da10",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "e85abcdb-3841-474f-8e36-d2ddaa671968",
+    "source_commit": "a7be82303ff3ec95f56f696550dfc8fb102ddaca",
+    "source_sha256": "f920738842ac8f89eec6906db965e9a60115354d93bbf5b9b23132f406c78718",
+    "issuer_commit": "45d61f06303d057527e1f2e6ef40b683ed87d96f",
+    "issuer_run": 52683943193,
+    "ticket_sha256": "fa73412fc7a5bcd414379eed989e3ac4c21303ae44cb17545bcfa78506c52d61",
+    "verification_run": 52684181603,
+    "verification_commit": "4e29ccda4270a5f35360ec1a806487f8f968558a",
+    "verification_request_sha256": "88b050abcee559bdca8da8a27097f08d23f6f26d053005933fa4943162a4fc8b"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-30T05:08:05.781725+00:00"
+}
