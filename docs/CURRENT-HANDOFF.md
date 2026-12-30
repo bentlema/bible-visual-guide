@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 UTC · Bethel through Kedesh approved and first four Jokneam keys verified
+
+Coordinator 000003 started at 09:54:44 UTC. Both private checkpoints restored all ten files against their original plans. The cold release audit verified 26 assets across 38 runs and 57 jobs. The existing private transport probe and the unsigned regional HEAD passed.
+
+Mark approved all eight Bethel through Kedesh v001 portraits via Walter. The [decision](https://github.com/bentlema/bible-visual-guide/commit/a17b1f020ce8bff9a0e81e7ca476f4eb9eaae61b) preserves his exact reply and binds the comparison, preview and eight individual receipts. The [full validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52726777317) and [independent guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52726777388) passed. The approval transaction took 291 seconds from busy entry to verified idle. No finalized sheet awaits an owner decision.
+
+The [group issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52727627206) signed one envelope for the kings of Jokneam of Carmel, Dor, the nations of Gilgal and Tirzah. Each of the four labeled PNG keys received one conditional upload. The [independent verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52728067611) matched all four exact versions, lengths and digests. The [derived group check](https://github.com/bentlema/bible-visual-guide/actions/runs/52728067608) passed and skipped the historical rehearsal. The [main guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52728067549) passed. Release replay verified 30 assets across 40 runs and 60 jobs. The group took 276 seconds from busy entry to verified idle. Four derived uploads, zero new portrait charges, native calls, original saves or S3 batch reads.
+
+**Next turn · publication.** Restore the Jokneam–Othniel checkpoint against the existing plan. Resume at offset four with Arba, Bohan, Achsah and Othniel. Retain the 630-second four-key allowance plus 180 seconds for closeout. The comparison and preview follow at offset eight. Joshua 16 remains the intake boundary while the active roster pins the Joshua registry.
+
 ## December 30, 2026 UTC · Jokneam through Othniel private sheet checkpoint
 
 Coordinator 000003 started at 08:54:44 UTC. The cold audit matched 26 assets to 38 first-attempt runs and 57 jobs on the active Joshua release. All ten Bethel–Kedesh review outputs restored against the existing plan. The regional HEAD passed. The fresh [private transport probe](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52717192595) passed ZIP and receipt verification. Renewal took 187 seconds from busy entry to confirmed idle.
