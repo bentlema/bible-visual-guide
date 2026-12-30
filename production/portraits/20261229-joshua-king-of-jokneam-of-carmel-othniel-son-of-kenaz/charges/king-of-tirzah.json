@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-tirzah",
+  "name": "King of Tirzah",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-tirzah/profile",
+  "reference": "Joshua 12:24",
+  "prompt": "King of Tirzah. Joshua 12:24. Listed among the kings defeated west of Jordan. Identified by the title King of Tirzah; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Close-set eyes and a tapered chin. Short brown waves with grey at the temples. Brown eyes, medium brown complexion. Medium-built mature adult. Plain woven blue-grey mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Close-set eyes and a tapered chin. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-king-of-tirzah-v1",
+  "charged_at": "2026-12-30T05:02:15.122145+00:00",
+  "prompt_sha256": "558f9e7ac098fc8429c65ec4fab793476a0aca8f6d08d98e99099811b7129e9e",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-tirzah/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-the-nations-of-gilgal",
+  "name": "King of the nations of Gilgal",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-the-nations-of-gilgal/profile",
+  "reference": "Joshua 12:23",
+  "prompt": "King of the nations of Gilgal. Joshua 12:23. Listed among the kings defeated west of Jordan. Identified by the title King of the nations of Gilgal; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Wide forehead and a short square jaw. Loose black curls. Brown eyes, olive-brown complexion. Sturdy mature adult. Plain woven umber mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Wide forehead and a short square jaw. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-king-of-the-nations-of-gilgal-v1",
+  "charged_at": "2026-12-30T05:02:15.122145+00:00",
+  "prompt_sha256": "5d080690f620f53dc9f2f7a0410970b37d3f04d920fe852912f7a865711080d1",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-the-nations-of-gilgal/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
