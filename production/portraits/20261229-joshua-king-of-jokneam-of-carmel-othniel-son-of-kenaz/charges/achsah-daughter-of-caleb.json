@@ -1,0 +1,19 @@
+{
+  "person_id": "achsah-daughter-of-caleb",
+  "name": "Achsah",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/achsah-daughter-of-caleb/profile",
+  "reference": "Joshua 15:16",
+  "prompt": "Achsah. Joshua 15:16. Daughter of Caleb and wife of Othniel. She asks her father for springs. Depict one mature adult. Facial features, clothing and build are artistic choices. Gently angled brows above widely spaced eyes and a tapered jaw. Dark hair loosely gathered behind her ears. Brown eyes, warm brown complexion. Adult woman of medium build. Sand-coloured woven mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Plain woven layers and a limestone hill-country palette. Arba belongs to the earlier history of Hebron. Use simple dress for him without importing later Judahite insignia. Subtle family cue: gently angled brows. Individual distinction: Gently angled brows above widely spaced eyes and a tapered jaw. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-achsah-daughter-of-caleb-v1",
+  "charged_at": "2026-12-30T08:02:24.551105+00:00",
+  "prompt_sha256": "930e9c322a063c13e4d3593f50b1a01d8321aa1dc8254dec60518516eedb9790",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/achsah-daughter-of-caleb/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}

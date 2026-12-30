@@ -1,0 +1,497 @@
+{
+  "schema": 1,
+  "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+  "source_commit": "5db89fd81b27e18b59f169ccc7add2d250c97893",
+  "asset_plan_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5",
+  "members": [
+    {
+      "person_id": "king-of-bethel",
+      "name": "King of Bethel",
+      "reference": "Joshua 12:16",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-bethel/mature-adult/v001/original.png",
+        "version_id": "YbwcU40FSSjYcYXnssKbFa2ydp76Q28Z",
+        "bytes": 3398838,
+        "sha256": "6d7aa35a86d6fca980270e352d8bdf71def74e8242ddcdaad703443d44d0bc2a",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-bethel.json",
+        "sha256": "b89e97115cd1a14e6c37c39153576a66b74e451e3590ce57e2e8ab0da8336118"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/charges/king-of-bethel.json",
+        "sha256": "03b3d6068efe451215d2e8f70b87c042303ad4a633c10932e87e9a8e6471cb27"
+      }
+    },
+    {
+      "person_id": "king-of-tappuah",
+      "name": "King of Tappuah",
+      "reference": "Joshua 12:17",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-tappuah/mature-adult/v001/original.png",
+        "version_id": "XyQ3i1X7FmKhf39dc75BZFVk40trrUO.",
+        "bytes": 3784773,
+        "sha256": "6cb4206ceae1be6817ec51abc97a68b5f86c9efdcfe0a347758129d3fc305bc0",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-tappuah.json",
+        "sha256": "56735ef8be3f11052be70f8eeb28eb7185f92c252fa8de04335e0c5a3c890559"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/charges/king-of-tappuah.json",
+        "sha256": "86a0c71724a9560f5e6b12f2535c6335d61080a784748737368b4923b209da61"
+      }
+    },
+    {
+      "person_id": "king-of-hepher",
+      "name": "King of Hepher",
+      "reference": "Joshua 12:17",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-hepher/mature-adult/v001/original.png",
+        "version_id": "_TWX74gV6u.Yvv1aw3a82YpFIw1__M8x",
+        "bytes": 3416054,
+        "sha256": "5670ef083e1545d6de4d309047d607ee3768edff8dde182bf95f7e79ae480a2f",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-hepher.json",
+        "sha256": "46d4d9b99e9f4ceb9d47ccc22ccec8fa7caccb65b1f19ae9c5a331cd2142baef"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/charges/king-of-hepher.json",
+        "sha256": "a822e7343f7a679e139d57ad2e0d0b3dd69d972a7abdd75e5d389fd91fbd4010"
+      }
+    },
+    {
+      "person_id": "king-of-aphek",
+      "name": "King of Aphek",
+      "reference": "Joshua 12:18",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-aphek/mature-adult/v001/original.png",
+        "version_id": "bC6wOzYofnFL_igz8feydBiR8Ke1bFXw",
+        "bytes": 3603334,
+        "sha256": "10ac4669306b5f03a29675f8f2a6b52426d2fc0e5b10db1e6ecd48d7c514f5dd",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-aphek.json",
+        "sha256": "47afaef95a9551b376fc93766c434155cba92870862532c09ce18f61c37b00fb"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/charges/king-of-aphek.json",
+        "sha256": "f0d177fb03619bfc1356f9cf46f612c430d4abb7454012fd97fce778a8c8b0c4"
+      }
+    },
+    {
+      "person_id": "king-of-lasharon",
+      "name": "King of Lasharon",
+      "reference": "Joshua 12:18",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-lasharon/mature-adult/v001/original.png",
+        "version_id": "GNgowqpmNBI_ukb1Y4kY6mtza96hQGSJ",
+        "bytes": 3616471,
+        "sha256": "dcbeb3a0add105f984cd6b59ddfcbb811e535f6b88b2232b0c6f7488d524db42",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-lasharon.json",
+        "sha256": "77b621464fbd3c758797853e2b616d631ce03dabbb622cab3055fd1004c006db"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/charges/king-of-lasharon.json",
+        "sha256": "cfecbc7dff9fd36e39a939d53ba6ed896f70630fc94b6bd10d6274c9f8c071fc"
+      }
+    },
+    {
+      "person_id": "king-of-taanach",
+      "name": "King of Taanach",
+      "reference": "Joshua 12:21",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-taanach/mature-adult/v001/original.png",
+        "version_id": "LW1W2ramdcS0UdqxpH3uJTMnH1tAO951",
+        "bytes": 3461246,
+        "sha256": "abe3b38c2fcb367271b871cf5a846c3540282b473ed23e8de2cded8fbe8d139a",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-taanach.json",
+        "sha256": "43b13799ac155c85e6338dc75d98c9459b54a3370f75b15df45a2c8469d46ad3"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/charges/king-of-taanach.json",
+        "sha256": "214f23edb597b84f0190ae6c2ac4192fce36634ec5f69dc7451ffcae02ec36ae"
+      }
+    },
+    {
+      "person_id": "king-of-megiddo",
+      "name": "King of Megiddo",
+      "reference": "Joshua 12:21",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-megiddo/mature-adult/v001/original.png",
+        "version_id": "i7RQQXY1TBycoi1MgjtCCiTEQwWpt7VK",
+        "bytes": 3515526,
+        "sha256": "91e75654ed9c81c4aa32a7974651f52388bb729bdf8d1dcb41154d6b615751b1",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-megiddo.json",
+        "sha256": "7d096e6bdde9aa9630a20f7e756bf0c00ed5d46a6703aadc0e3dee8dc5128d15"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/charges/king-of-megiddo.json",
+        "sha256": "8cd89d2bdee21fc050f1ef11444c7cc370c46417cda7759432232ee9b41cff2a"
+      }
+    },
+    {
+      "person_id": "king-of-kedesh",
+      "name": "King of Kedesh",
+      "reference": "Joshua 12:22",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-kedesh/mature-adult/v001/original.png",
+        "version_id": "kEDqNzPamMglSbIbW5xfaTa23x4_tC5H",
+        "bytes": 3460980,
+        "sha256": "abd813e0fd7a7fce733a189d65a6a789353c57867b06ef7540ce115e5730f270",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-kedesh.json",
+        "sha256": "869cc66ef702da6eaba2aee54a88ade0ab73721e27e479c10dbf1bffd7dca481"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/charges/king-of-kedesh.json",
+        "sha256": "bac7103f472194a800db4e57ceb3916ed121bb12f527254da08835af65bea03b"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-bethel-key/v001/original.png",
+      "size": 3115894,
+      "sha256": "3365a5c686baa99a3a1589e8f8d90ad1429b29e39ebcaaa7079987770cdd4ba6",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "0zcTmJY..WeJlMtpuqCKy0JMmcP2OEwg",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-bethel-key/v001/original.png",
+        "version_id": "0zcTmJY..WeJlMtpuqCKy0JMmcP2OEwg",
+        "bytes": 3115894,
+        "sha256": "3365a5c686baa99a3a1589e8f8d90ad1429b29e39ebcaaa7079987770cdd4ba6",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "28f362fa-3da4-4f66-9e63-762211396167",
+        "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+        "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5",
+        "issuer_commit": "b57f71e6a72abbd1863a64744c17fd9324b68fb9",
+        "issuer_run": 52558836634,
+        "ticket_sha256": "026c23fd3ea1d7ec3e49b3c76b27329e2b4c5b8ad4150a40f149e6105984f665",
+        "verification_run": 52559424571,
+        "verification_commit": "23dc900ac51eb0305d4508b43613596922c4b085",
+        "verification_request_sha256": "a9e45288a98aec0ae9fc758ee4a45f3e062f067ccd87989a9c975c38adaea101"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-tappuah-key/v001/original.png",
+      "size": 3383853,
+      "sha256": "01e9f5342b88477ed083cf2b3483f524cd23d167ae5c2f98594c49dfd83f1eee",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": ".1e5hO89D2KtzQ2WhHiBMQNirIX6vpGf",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-tappuah-key/v001/original.png",
+        "version_id": ".1e5hO89D2KtzQ2WhHiBMQNirIX6vpGf",
+        "bytes": 3383853,
+        "sha256": "01e9f5342b88477ed083cf2b3483f524cd23d167ae5c2f98594c49dfd83f1eee",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "8ef5d817-e573-4793-8a89-1c6af8014f55",
+        "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+        "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5",
+        "issuer_commit": "b57f71e6a72abbd1863a64744c17fd9324b68fb9",
+        "issuer_run": 52558836634,
+        "ticket_sha256": "f3f8a9a5eb0d026386b5a8c062137cfafb7011db1b54819e5cacf1b6e93e5e9b",
+        "verification_run": 52559424571,
+        "verification_commit": "23dc900ac51eb0305d4508b43613596922c4b085",
+        "verification_request_sha256": "97c7c7c0543b41f16da005c61839d94e4b79ead2947f2d6fd317030b28c4038a"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-hepher-key/v001/original.png",
+      "size": 3095596,
+      "sha256": "d4f0f7c18c3f5652c0c9128a118553e586e24858284a246a351606e59e289beb",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": ".BA_XHLdYqQXP9BR.sqOXRzsYTzhZhfS",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-hepher-key/v001/original.png",
+        "version_id": ".BA_XHLdYqQXP9BR.sqOXRzsYTzhZhfS",
+        "bytes": 3095596,
+        "sha256": "d4f0f7c18c3f5652c0c9128a118553e586e24858284a246a351606e59e289beb",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "2b69008d-632b-4773-aa27-0b7d77cb31f6",
+        "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+        "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5",
+        "issuer_commit": "b57f71e6a72abbd1863a64744c17fd9324b68fb9",
+        "issuer_run": 52558836634,
+        "ticket_sha256": "d9bbdcf3d8cb8e8d58cce094e3c845edfd140c73ac171b81b86345a049e12224",
+        "verification_run": 52559424571,
+        "verification_commit": "23dc900ac51eb0305d4508b43613596922c4b085",
+        "verification_request_sha256": "820611687f5e8f05f889dc3b4ed311e547d9bec2fb2c1de4b1cda11c7c90efb2"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-aphek-key/v001/original.png",
+      "size": 3259557,
+      "sha256": "0cfad7a776caffc5a32b8d7e081b404e2f5372cb9d2b656200202dd58511dbee",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "tho5qL7sNy1mIfgeaBTdGEXKQlcZS8ee",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-aphek-key/v001/original.png",
+        "version_id": "tho5qL7sNy1mIfgeaBTdGEXKQlcZS8ee",
+        "bytes": 3259557,
+        "sha256": "0cfad7a776caffc5a32b8d7e081b404e2f5372cb9d2b656200202dd58511dbee",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "0a358f56-1ab8-41d3-be85-aa11c3b02b4a",
+        "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+        "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5",
+        "issuer_commit": "b57f71e6a72abbd1863a64744c17fd9324b68fb9",
+        "issuer_run": 52558836634,
+        "ticket_sha256": "04b840cab18cb08d0dbc7c223c378136701d7eecb041a3535a5f99d009502e49",
+        "verification_run": 52559424571,
+        "verification_commit": "23dc900ac51eb0305d4508b43613596922c4b085",
+        "verification_request_sha256": "e8e636507ce9857dd683033333921aacc287fd13650b06a940a821915eceb5b1"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-lasharon-key/v001/original.png",
+      "size": 3247813,
+      "sha256": "fc27815245a3a10c0dd6357713d50d908f3b8bcd659549193c48ccc0f2f3ce3e",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "l3zyqYPArIfkU8u4x4o_s6LK6HAlAZWh",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-lasharon-key/v001/original.png",
+        "version_id": "l3zyqYPArIfkU8u4x4o_s6LK6HAlAZWh",
+        "bytes": 3247813,
+        "sha256": "fc27815245a3a10c0dd6357713d50d908f3b8bcd659549193c48ccc0f2f3ce3e",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "f8a056ab-f462-4804-b787-921622ca8d01",
+        "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+        "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5",
+        "issuer_commit": "e7fe7e7836d5f66dfb0cd14c0a03e8128bb09009",
+        "issuer_run": 52559854039,
+        "ticket_sha256": "f71fb0ee1968415f8d535bf9e179825b23638a02401898cbf9f3ce3bcac25eb9",
+        "verification_run": 52560426975,
+        "verification_commit": "a13d66469fa9358d521968015899b5c03af49734",
+        "verification_request_sha256": "e92527afbbee5215738c70f180fc85c7dd4df824abc66ad013f5dce0a9954565"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-taanach-key/v001/original.png",
+      "size": 3126540,
+      "sha256": "0b6068e0a56be308a79610a147ecee7b031b2f393b7a32409afee3973acf8747",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "cqgpIcx_bgURKZLfBb3iOTx5JtWJR3.J",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-taanach-key/v001/original.png",
+        "version_id": "cqgpIcx_bgURKZLfBb3iOTx5JtWJR3.J",
+        "bytes": 3126540,
+        "sha256": "0b6068e0a56be308a79610a147ecee7b031b2f393b7a32409afee3973acf8747",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "05d42cd7-1a75-4bc9-96b3-5f802f305d94",
+        "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+        "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5",
+        "issuer_commit": "e7fe7e7836d5f66dfb0cd14c0a03e8128bb09009",
+        "issuer_run": 52559854039,
+        "ticket_sha256": "1b01c065eee44ba24a802f2fbb55d8787d981686f2c258dc05ea0c903895299d",
+        "verification_run": 52560426975,
+        "verification_commit": "a13d66469fa9358d521968015899b5c03af49734",
+        "verification_request_sha256": "44df671f8783b0a009df9f58f82b031570a27fbcd1333938b7edc0f14e354c73"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-megiddo-key/v001/original.png",
+      "size": 3123358,
+      "sha256": "32a85582bdd71db5b72f322285f12cee559d0c88b398ba46833ca3fb930b9b31",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "evcmMSMJSPTNvfyEOD7GP3e0HDS7xgcB",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-megiddo-key/v001/original.png",
+        "version_id": "evcmMSMJSPTNvfyEOD7GP3e0HDS7xgcB",
+        "bytes": 3123358,
+        "sha256": "32a85582bdd71db5b72f322285f12cee559d0c88b398ba46833ca3fb930b9b31",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "2d71731a-17d1-42b3-b2a6-c64edf1d67b5",
+        "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+        "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5",
+        "issuer_commit": "e7fe7e7836d5f66dfb0cd14c0a03e8128bb09009",
+        "issuer_run": 52559854039,
+        "ticket_sha256": "f40be26b10479b06b094fb8079f1e6c9ac85f73ee884cfe593836f42dee480ed",
+        "verification_run": 52560426975,
+        "verification_commit": "a13d66469fa9358d521968015899b5c03af49734",
+        "verification_request_sha256": "49d86fd3281439489d0c30d6599a14def5301f21f12ca463a657df44673323ee"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-kedesh-key/v001/original.png",
+      "size": 3139409,
+      "sha256": "e41771dc21c2e7687c21537f5da612a197ec6fbd37905859b7de74005af5b5b5",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "fzFycLRWuSxlMMD0mQUxRoimbayI_63j",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/king-of-kedesh-key/v001/original.png",
+        "version_id": "fzFycLRWuSxlMMD0mQUxRoimbayI_63j",
+        "bytes": 3139409,
+        "sha256": "e41771dc21c2e7687c21537f5da612a197ec6fbd37905859b7de74005af5b5b5",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "55e65bd4-0bcf-4971-ba7b-9d31f1b27f90",
+        "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+        "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5",
+        "issuer_commit": "e7fe7e7836d5f66dfb0cd14c0a03e8128bb09009",
+        "issuer_run": 52559854039,
+        "ticket_sha256": "49864874931e62d04939f2b98a80408259dd7eeeb3cf6d7c485340980028a415",
+        "verification_run": 52560426975,
+        "verification_commit": "a13d66469fa9358d521968015899b5c03af49734",
+        "verification_request_sha256": "5a98e8d5bc6ff210f98adfdad651dfced478500c53e7f09d731c97d41dacc63c"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/comparison/v001/original.jpg",
+      "size": 7923268,
+      "sha256": "0d6464a0207cfb37b88f8b4a6831f4a68ff7153d6867b1ff879a622ef31d5f40",
+      "content_type": "image/jpeg",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "KDJ8Te1JVBwjO9UEOxO_LKd.7rRMbZQY",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/comparison/v001/original.jpg",
+        "version_id": "KDJ8Te1JVBwjO9UEOxO_LKd.7rRMbZQY",
+        "bytes": 7923268,
+        "sha256": "0d6464a0207cfb37b88f8b4a6831f4a68ff7153d6867b1ff879a622ef31d5f40",
+        "content_type": "image/jpeg",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "63716473-84a8-420e-bfc0-7ed98e1d32a8",
+        "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+        "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5",
+        "issuer_commit": "99d56a1dbe39f07da924a133a3d82c1729c8301c",
+        "issuer_run": 52667751703,
+        "ticket_sha256": "339b354f7a243ff22f937ac5536accc83e780a61c2a4aeba98ea36bfef6e2987",
+        "verification_run": 52668143706,
+        "verification_commit": "821cf0e8d385f143217073a7dc869bb82db42f1b",
+        "verification_request_sha256": "5dd4b0b22b6bae203f068769fb2bc9d2cfff3af454242b7e49974dc96cc57794"
+      }
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/preview/v001/original.png",
+      "size": 1647690,
+      "sha256": "c2a7cd4e9c5a6d7213e9f82d3637d32bcfd7aac2b1c3102590bac4a7f03cb8d6",
+      "content_type": "image/png",
+      "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+      "version_id": "0h55Inp8GV4JmZPYEoqsq_pNE2wzW3sp",
+      "verification": {
+        "status": "verified",
+        "account": "123082034440",
+        "role": "VisualBibleProductionVerifier",
+        "region": "us-west-2",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/comparison-keys/joshua/20261229-joshua-king-of-bethel-king-of-kedesh/preview/v001/original.png",
+        "version_id": "0h55Inp8GV4JmZPYEoqsq_pNE2wzW3sp",
+        "bytes": 1647690,
+        "sha256": "c2a7cd4e9c5a6d7213e9f82d3637d32bcfd7aac2b1c3102590bac4a7f03cb8d6",
+        "content_type": "image/png",
+        "encryption": "AES256",
+        "unversioned_head_denied": true,
+        "request_id": "507083ea-97da-40dd-9e81-4547ab13114e",
+        "source_commit": "4d8c31b88f02b741d2205728c680c5b1694d08ce",
+        "source_sha256": "97a82d0bdef094b45a5b71d0b7dfb093a7e7578b49f52a85e5535158b4566ac5",
+        "issuer_commit": "99d56a1dbe39f07da924a133a3d82c1729c8301c",
+        "issuer_run": 52667751703,
+        "ticket_sha256": "d0c9e381ee54b422ced39b0b86153542c50725e6cec7e2eaac961e5254e942e1",
+        "verification_run": 52668143706,
+        "verification_commit": "821cf0e8d385f143217073a7dc869bb82db42f1b",
+        "verification_request_sha256": "a129b3a79a09c866513c404a8366ae0a28e74c95ed32c88b0fe54ad265bffaf5"
+      }
+    }
+  ],
+  "owner_review": "pending"
+}

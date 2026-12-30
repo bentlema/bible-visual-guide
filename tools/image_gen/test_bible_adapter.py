@@ -1,7 +1,10 @@
 """Synthetic frozen packet. No GitHub, production data or image access."""
 
+from contextlib import redirect_stdout
+from io import StringIO
 import json
 import unittest
+from unittest.mock import patch
 
 import bible_adapter as adapter
 
@@ -19,7 +22,7 @@ def encoded(obj):
     return json.dumps(obj).encode()
 
 
-def fixture():
+def fixture(*, stale_last=False):
     people = {p: dict(name=p.title(), profile={"version": 1}, anchors=["Joshua 1:1"]) for p in IDS}
     registry = encoded(dict(people=people, source=dict(path=adapter.PCE, sha256=adapter.PCE_SHA)))
     stages = dict.fromkeys(IDS, "adult")
@@ -53,7 +56,19 @@ def fixture():
         regional_evidence=dict(period="example"),
         prompt_sha256=adapter.digest(PROMPT.encode()),
     )
-    inputs = encoded(dict(scope=SCOPE, source_commit="a" * 40, groups=[rows], continuity={KEY: note}))
+    continuity = {
+        "joshua/" + row["person_id"]: dict(
+            note,
+            links=[],
+            review=dict(individual="chin", family_note="No other known relative"),
+            prompt_sha256=adapter.digest(row["prompt"].encode()),
+        )
+        for row in rows
+    }
+    continuity[KEY] = note
+    if stale_last:
+        continuity["joshua/" + IDS[-1]]["prompt_sha256"] = "0" * 64
+    inputs = encoded(dict(scope=SCOPE, source_commit="a" * 40, groups=[rows], continuity=continuity))
     review = dict(
         scope=SCOPE,
         reviewer="fixture",
@@ -100,6 +115,40 @@ def fixture():
 
 
 class BibleAdapterTests(unittest.TestCase):
+    def test_roster_matches_each_preview_in_sheet_order_at_one_snapshot(self):
+        commit = "b" * 40
+        files = fixture()
+        read = files.__getitem__
+        with patch.object(adapter, "_snapshot", return_value=read) as snapshot:
+            out = adapter.preview_roster(commit, SCOPE)
+        snapshot.assert_called_once_with(commit, adapter.ROOT)
+        self.assertTrue(out["preview_only"])
+        self.assertFalse(out["render_authorized"])
+        self.assertEqual(out["guide_commit"], commit)
+        self.assertEqual(out["scope"], SCOPE)
+        self.assertEqual(out["release_sha256"], adapter.digest(files[BASE + "/batch-release.json"]))
+        self.assertEqual(out["requests"], [adapter._build(read, commit, SCOPE, p) for p in IDS])
+        self.assertEqual([r["metadata"]["sheet"]["ordinal"] for r in out["requests"]], list(range(1, 9)))
+        self.assertTrue(all(not r["metadata"]["render_authorized"] for r in out["requests"]))
+
+    def test_stale_eighth_prompt_emits_no_partial_roster(self):
+        out, err = StringIO(), StringIO()
+        files = fixture(stale_last=True)
+        with patch.object(adapter, "_snapshot", return_value=files.__getitem__), redirect_stdout(out):
+            with patch("sys.stderr", err), self.assertRaises(SystemExit) as stop:
+                adapter.main(["--commit", "b" * 40, SCOPE, "--roster"])
+        self.assertEqual(stop.exception.code, 2)
+        self.assertIn("stale continuity", err.getvalue())
+        self.assertEqual(out.getvalue(), "")
+
+    def test_roster_requires_matching_full_commit_and_exclusive_selector(self):
+        with self.assertRaisesRegex(ValueError, "full guide commit"):
+            adapter.preview_roster("main", SCOPE)
+        for extra in ([], [PERSON, "--roster"]):
+            with patch("sys.stderr", StringIO()), self.assertRaises(SystemExit) as stop:
+                adapter.main(["--commit", "b" * 40, SCOPE, *extra])
+            self.assertEqual(stop.exception.code, 2)
+
     def test_preserves_frozen_cues_prompt_bytes_and_sheet_order(self):
         result = adapter._build(fixture().__getitem__, "b" * 40, SCOPE, PERSON)
         self.assertEqual(result["prompt"], PROMPT)

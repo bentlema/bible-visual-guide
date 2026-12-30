@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "arba-father-of-anak",
+  "profile_version": 1,
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-arba-father-of-anak-v1",
+  "charge_sha256": "ec2a735ce392cd58d430685b1cd102cf934f05c80b6f368c6315a1465f96b9c9",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/15ca1d5c84a0110b4c8180fc9a79e5646a436a0b",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/arba-father-of-anak/mature-adult/v001/original.png",
+    "version_id": "xM6yrLXPZw4Db5bu3NIB3RVOnMq4HTjW",
+    "bytes": 3545045,
+    "sha256": "999b55b78e03ed543861571fbd7b87c16e2efd05e9366bdf81b1cb28fe112502",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/arba-father-of-anak/mature-adult/v001/original.png",
+    "version_id": "xM6yrLXPZw4Db5bu3NIB3RVOnMq4HTjW",
+    "bytes": 3545045,
+    "sha256": "999b55b78e03ed543861571fbd7b87c16e2efd05e9366bdf81b1cb28fe112502",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "35c607de-c16c-45b5-977f-89326b54fc25",
+    "source_commit": "15ca1d5c84a0110b4c8180fc9a79e5646a436a0b",
+    "source_sha256": "ec2a735ce392cd58d430685b1cd102cf934f05c80b6f368c6315a1465f96b9c9",
+    "issuer_commit": "33d46431e490398f36f69371e92f6151fc3a48c0",
+    "issuer_run": 52700108052,
+    "ticket_sha256": "c94be09ab9a187fb01c65ca3017e7ceefd2ba59d6e81a539aa2afc24a6df543d",
+    "verification_run": 52700376154,
+    "verification_commit": "97dc63a0c41a4b8b287a10d0178e8e4dc286fc4e",
+    "verification_request_sha256": "5e6706454c87c7e9f54a9a1e7d6d32fd857c6a2d14822fd37ed99dbcb4a63cec"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-30T07:09:12.250729+00:00"
+}

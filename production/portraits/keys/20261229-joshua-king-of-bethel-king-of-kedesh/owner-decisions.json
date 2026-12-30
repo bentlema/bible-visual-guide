@@ -1,0 +1,253 @@
+{
+  "scope": "20261229-joshua-king-of-bethel-king-of-kedesh",
+  "verified_against": "e9a38cdd5bd71c10633992305999a83b8343d49b",
+  "packet_receipt": {
+    "path": "production/portraits/keys/20261229-joshua-king-of-bethel-king-of-kedesh/receipt.json",
+    "sha256": "d511f546fb0bb37366b647d5caaa95641c37cca05c6514abde0c92d2c21e87c8"
+  },
+  "evidence": {
+    "owner": "Mark Bentley",
+    "quote": "Approve Bethel through Kedesh",
+    "date": "2026-12-30",
+    "channel": "Walter, 09:18:21 UTC (2:18:21 a.m. Mountain), owner message Sentinel_b86a0f26dd688191b10ec21122db2a69 replying to comparison picker Sentinel_c3fcb77b7ad481918603e8babe63b8d0",
+    "review_commit": "e9a38cdd5bd71c10633992305999a83b8343d49b",
+    "people": [
+      "king-of-bethel",
+      "king-of-tappuah",
+      "king-of-hepher",
+      "king-of-aphek",
+      "king-of-lasharon",
+      "king-of-taanach",
+      "king-of-megiddo",
+      "king-of-kedesh"
+    ],
+    "sheet_sha256": "0d6464a0207cfb37b88f8b4a6831f4a68ff7153d6867b1ff879a622ef31d5f40",
+    "preview_sha256": "c2a7cd4e9c5a6d7213e9f82d3637d32bcfd7aac2b1c3102590bac4a7f03cb8d6"
+  },
+  "decisions": [
+    {
+      "person_id": "king-of-bethel",
+      "name": "King of Bethel",
+      "reference": "Joshua 12:16",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-bethel/profile",
+      "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-bethel-v1",
+      "prompt_sha256": "454da3d3bd3f666815014d7baec4e7b8eec7dd5ff5d22e338cada4b96cebf28d",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-bethel/mature-adult/v001/original.png",
+        "version_id": "YbwcU40FSSjYcYXnssKbFa2ydp76Q28Z",
+        "bytes": 3398838,
+        "sha256": "6d7aa35a86d6fca980270e352d8bdf71def74e8242ddcdaad703443d44d0bc2a",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-bethel.json",
+        "sha256": "b89e97115cd1a14e6c37c39153576a66b74e451e3590ce57e2e8ab0da8336118",
+        "bytes": 1984
+      }
+    },
+    {
+      "person_id": "king-of-tappuah",
+      "name": "King of Tappuah",
+      "reference": "Joshua 12:17",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-tappuah/profile",
+      "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-tappuah-v1",
+      "prompt_sha256": "d214d3451f91b02c67c5d7dd739d2e65c937d22e866f04981094f7cd72377ef3",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-tappuah/mature-adult/v001/original.png",
+        "version_id": "XyQ3i1X7FmKhf39dc75BZFVk40trrUO.",
+        "bytes": 3784773,
+        "sha256": "6cb4206ceae1be6817ec51abc97a68b5f86c9efdcfe0a347758129d3fc305bc0",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-tappuah.json",
+        "sha256": "56735ef8be3f11052be70f8eeb28eb7185f92c252fa8de04335e0c5a3c890559",
+        "bytes": 1988
+      }
+    },
+    {
+      "person_id": "king-of-hepher",
+      "name": "King of Hepher",
+      "reference": "Joshua 12:17",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-hepher/profile",
+      "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-hepher-v1",
+      "prompt_sha256": "96bdbbf2c58d07742d31349ddeec2c68f4ba37038dc71fdd2a8a138d2c2f8bd0",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-hepher/mature-adult/v001/original.png",
+        "version_id": "_TWX74gV6u.Yvv1aw3a82YpFIw1__M8x",
+        "bytes": 3416054,
+        "sha256": "5670ef083e1545d6de4d309047d607ee3768edff8dde182bf95f7e79ae480a2f",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-hepher.json",
+        "sha256": "46d4d9b99e9f4ceb9d47ccc22ccec8fa7caccb65b1f19ae9c5a331cd2142baef",
+        "bytes": 1984
+      }
+    },
+    {
+      "person_id": "king-of-aphek",
+      "name": "King of Aphek",
+      "reference": "Joshua 12:18",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-aphek/profile",
+      "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-aphek-v1",
+      "prompt_sha256": "6f4535a02f3ad7b3a4d9da13457476a35ed9b5842ca7453e17d3ab82456ae4da",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-aphek/mature-adult/v001/original.png",
+        "version_id": "bC6wOzYofnFL_igz8feydBiR8Ke1bFXw",
+        "bytes": 3603334,
+        "sha256": "10ac4669306b5f03a29675f8f2a6b52426d2fc0e5b10db1e6ecd48d7c514f5dd",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-aphek.json",
+        "sha256": "47afaef95a9551b376fc93766c434155cba92870862532c09ce18f61c37b00fb",
+        "bytes": 1980
+      }
+    },
+    {
+      "person_id": "king-of-lasharon",
+      "name": "King of Lasharon",
+      "reference": "Joshua 12:18",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-lasharon/profile",
+      "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-lasharon-v1",
+      "prompt_sha256": "1394480cf41e7d1d52eddbcb8081442e60c2c3b396708cc89354bc29888daf78",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-lasharon/mature-adult/v001/original.png",
+        "version_id": "GNgowqpmNBI_ukb1Y4kY6mtza96hQGSJ",
+        "bytes": 3616471,
+        "sha256": "dcbeb3a0add105f984cd6b59ddfcbb811e535f6b88b2232b0c6f7488d524db42",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-lasharon.json",
+        "sha256": "77b621464fbd3c758797853e2b616d631ce03dabbb622cab3055fd1004c006db",
+        "bytes": 1992
+      }
+    },
+    {
+      "person_id": "king-of-taanach",
+      "name": "King of Taanach",
+      "reference": "Joshua 12:21",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-taanach/profile",
+      "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-taanach-v1",
+      "prompt_sha256": "549a396cdf3223baca2521684ef34be3f8ac007b49cf313a83d1c358cc40f31a",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-taanach/mature-adult/v001/original.png",
+        "version_id": "LW1W2ramdcS0UdqxpH3uJTMnH1tAO951",
+        "bytes": 3461246,
+        "sha256": "abe3b38c2fcb367271b871cf5a846c3540282b473ed23e8de2cded8fbe8d139a",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-taanach.json",
+        "sha256": "43b13799ac155c85e6338dc75d98c9459b54a3370f75b15df45a2c8469d46ad3",
+        "bytes": 1988
+      }
+    },
+    {
+      "person_id": "king-of-megiddo",
+      "name": "King of Megiddo",
+      "reference": "Joshua 12:21",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-megiddo/profile",
+      "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-megiddo-v1",
+      "prompt_sha256": "dda4b59328f1ae9538247b8cdad3e0b4f75fc21bcc71a218d794ed99860e3db3",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-megiddo/mature-adult/v001/original.png",
+        "version_id": "i7RQQXY1TBycoi1MgjtCCiTEQwWpt7VK",
+        "bytes": 3515526,
+        "sha256": "91e75654ed9c81c4aa32a7974651f52388bb729bdf8d1dcb41154d6b615751b1",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-megiddo.json",
+        "sha256": "7d096e6bdde9aa9630a20f7e756bf0c00ed5d46a6703aadc0e3dee8dc5128d15",
+        "bytes": 1988
+      }
+    },
+    {
+      "person_id": "king-of-kedesh",
+      "name": "King of Kedesh",
+      "reference": "Joshua 12:22",
+      "registry": "art-direction/character-registry/joshua-v1.json",
+      "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+      "profile_pointer": "/people/king-of-kedesh/profile",
+      "dispatch_id": "20261229-joshua-king-of-bethel-king-of-kedesh-king-of-kedesh-v1",
+      "prompt_sha256": "0a044f10ab0c14182301d9da4f93a6a199a4e86a95852b5325c9ebaff60c5573",
+      "decision": "owner_approved_likeness",
+      "stage_id": "mature-adult",
+      "creative_version": 1,
+      "profile_version": 1,
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-kedesh/mature-adult/v001/original.png",
+        "version_id": "kEDqNzPamMglSbIbW5xfaTa23x4_tC5H",
+        "bytes": 3460980,
+        "sha256": "abd813e0fd7a7fce733a189d65a6a789353c57867b06ef7540ce115e5730f270",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-bethel-king-of-kedesh/receipts/king-of-kedesh.json",
+        "sha256": "869cc66ef702da6eaba2aee54a88ade0ab73721e27e479c10dbf1bffd7dca481",
+        "bytes": 1984
+      }
+    }
+  ]
+}

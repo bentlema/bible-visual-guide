@@ -1,0 +1,19 @@
+{
+  "person_id": "arba-father-of-anak",
+  "name": "Arba",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/arba-father-of-anak/profile",
+  "reference": "Joshua 14:15",
+  "prompt": "Arba. Joshua 14:15. Associated with the former name of Hebron. Father of Anak. Depict one mature adult. Facial features, clothing and build are artistic choices. Level brows over deep-set eyes and a long, narrow jaw. Dark waves greying at the temples. Brown eyes, warm brown complexion. Older adult with a lean frame. Undyed wool mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Plain woven layers and a limestone hill-country palette. Arba belongs to the earlier history of Hebron. Use simple dress for him without importing later Judahite insignia. Subtle family cue: level brows. Individual distinction: Level brows over deep-set eyes and a long, narrow jaw. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-arba-father-of-anak-v1",
+  "charged_at": "2026-12-30T07:02:21.051799+00:00",
+  "prompt_sha256": "8294f53a3d239e307f5caeec96dbd10f344c6b89506ad7d313d2ad10bdc71662",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/arba-father-of-anak/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}

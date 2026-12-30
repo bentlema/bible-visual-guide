@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "asset": {
+      "asset_id": "king-of-dor-key",
+      "book": "joshua",
+      "creative_version": 1,
+      "kind": "comparison",
+      "packet_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz"
+    },
+    "content_type": "image/png",
+    "nonce": "9185fb9854ec1a44e6d10e66ccf22d2e2817dbf69be2a427c50427c9822035df",
+    "purpose": "production-asset-upload",
+    "request_id": "dddb38fa-feca-4cc7-bd51-f0e59f0c53df",
+    "schema": 1,
+    "sha256": "c6065eb188f98dac70a283e7ab86ef3d4de2d2b326e5e5120ad78eadbf700ce7",
+    "size": 3214813,
+    "source_commit": "dc808bcdc57d8c1745226b47b496bf5038340773",
+    "source_sha256": "c58a52d9441665b69dbf3d48e683e78a9d466213d548056e97864bd6b81cc138"
+  },
+  "version_id": "J0.mujzq4OZQa9weCJrfEEjzC7rsv5P7",
+  "issuer_run": 52727627206,
+  "issuer_commit": "6f9f0f9f7f55356c101278522bd7431931bb2a66",
+  "ticket_sha256": "91658d129e3ca2491560bccd688e9ced1617576287cb65e1414da6cc723d5272",
+  "s3_request_id": "9RA8V7Y4CHC8T3J4"
+}

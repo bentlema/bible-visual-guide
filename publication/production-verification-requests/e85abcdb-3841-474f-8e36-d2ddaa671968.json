@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "e85abcdb-3841-474f-8e36-d2ddaa671968",
+    "nonce": "95b39502a7dea0891b06f7d83e9c229598c506c429977e105f3f4ee15a468dc3",
+    "sha256": "d61fd31834f50731d96cf22851693241102e608b5d6ecadddcd51901a253da10",
+    "size": 3617994,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+      "person_id": "king-of-the-nations-of-gilgal",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "a7be82303ff3ec95f56f696550dfc8fb102ddaca",
+    "source_sha256": "f920738842ac8f89eec6906db965e9a60115354d93bbf5b9b23132f406c78718"
+  },
+  "version_id": "mk5ZeXiswtKN3uaNCOXgcUb9pkkuHjsk",
+  "issuer_commit": "45d61f06303d057527e1f2e6ef40b683ed87d96f",
+  "issuer_run": 52683943193,
+  "ticket_sha256": "fa73412fc7a5bcd414379eed989e3ac4c21303ae44cb17545bcfa78506c52d61",
+  "s3_request_id": "AJHD8CMQD1DFHWHN"
+}

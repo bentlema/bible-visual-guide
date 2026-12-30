@@ -1,5 +1,7 @@
 # A queue for each step of image production
 
+**December 30, 2026 · Production paused.** Mark stopped hourly admission before migration. The last occurrence ended in preflight. Its idle lock remains owned. The [handoff](../CURRENT-HANDOFF.md) records where to resume editorial intake. Keep the old production heads pinned until ownership recovery or retirement is resolved. The separate render sandbox completed eight fictional portraits. Neither sandbox can take over the Guide by itself.
+
 **Decision under test · December 29, 2026.** Build an isolated transport rehearsal in Oregon. Keep both native and API rendering open until cost, throughput and visual continuity have been compared. This proposal leaves 000003, its writer lock, its releases, both live repositories' production contracts, budgets, storage and review decisions in place.
 
 [Run the rehearsal](../../tools/image_gen/README.md) · [Bible adapter](../../tools/image_gen/BIBLE.md) · [Private Terraform runbook](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/IMAGE-GEN-SANDBOX.md) · [Current production route](operations.md)
@@ -36,7 +38,25 @@ flowchart TD
   V --> P
 ```
 
-The diagram is the intended production design. In the pilot, rendering creates deterministic PNG test swatches. QA checks their exact bytes. The last member emits an ordered review manifest and the operator can open a private HTML sheet. Human decisions, real provider dispatch and production publication stay outside the sandbox.
+The diagram is the intended production design. The Guide pilot produces deterministic PNG test swatches. The separate private render sandbox has its own worker and budget. The [ordered Guide preview](../../tools/image_gen/BIBLE.md) has no path to either incoming queue.
+
+### Handover from the paused Coordinator
+
+```mermaid
+stateDiagram-v2
+    [*] --> Paused
+    Paused --> Preview : Read frozen roster
+    Preview --> Hold : Any missing or stale pin
+    Hold --> Preview : Reconcile source
+    Preview --> Compare : All eight verified
+    Compare --> Preserve : Attempt or original exists
+    Compare --> Hold : Uncertain history or ownership
+    Compare --> AwaitRelease : New identity without a hold
+    AwaitRelease --> Hold : Old writer still owns the lock
+    AwaitRelease --> Incoming : Exclusive ownership and approved release and budget
+```
+
+Only the preview runs in this adapter. The comparison and release steps describe the migration procedure. Both current packets belong in Preserve. A pending owner decision must stay attached to the existing version.
 
 | Queue, with sandbox prefix `image-gen-sandbox-` | Durable work before acknowledging |
 | --- | --- |

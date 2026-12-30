@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "asset": {
+      "asset_id": "bohan-son-of-reuben-key",
+      "book": "joshua",
+      "creative_version": 1,
+      "kind": "comparison",
+      "packet_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz"
+    },
+    "content_type": "image/png",
+    "nonce": "c1fc719d3fec7d8ed2bffad42a3eb18a5cc890f4e40077be5d897bc274efb409",
+    "purpose": "production-asset-upload",
+    "request_id": "52354e91-65cb-4164-8a54-4ad8181cbae1",
+    "schema": 1,
+    "sha256": "f92dcba8403a841f8a9c68e19e7ebbab0a8982ef517573544d7b026e7a3ad0cb",
+    "size": 3126347,
+    "source_commit": "dc808bcdc57d8c1745226b47b496bf5038340773",
+    "source_sha256": "c58a52d9441665b69dbf3d48e683e78a9d466213d548056e97864bd6b81cc138"
+  },
+  "version_id": "wPzpn.oqbw6Cc632IpFQ0J9zVYmnWfM2",
+  "issuer_run": 52746471581,
+  "issuer_commit": "05f6e47bb69927abd13c60fa8ea1e5477630c4dc",
+  "ticket_sha256": "913bbba607a0655d5504809b2fe1d5afb07e88f4ebf116c658156d4a78e45fa7",
+  "s3_request_id": "BTXVQQHE6GX3E471"
+}

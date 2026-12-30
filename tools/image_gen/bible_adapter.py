@@ -1,4 +1,4 @@
-"""Preview one frozen Visual Bible portrait as an image request. No dispatch."""
+"""Preview one frozen Visual Bible portrait or its ordered roster. No dispatch."""
 
 import argparse
 from functools import cache
@@ -172,7 +172,7 @@ def _build(read, commit, scope, person_id):
     }
 
 
-def preview(commit, scope, person_id, *, root=ROOT):
+def _snapshot(commit, root):
     """Read only committed blobs, never the working tree or the current branch."""
     require(match(SHA40, commit), "Supply a full guide commit SHA")
 
@@ -196,16 +196,46 @@ def preview(commit, scope, person_id, *, root=ROOT):
         return git("cat-file", "blob", f"{commit}:{path}")
 
     require(digest(read(PCE)) == PCE_SHA, "Changed Scripture")
-    return _build(read, commit, scope, person_id)
+    return read
 
 
-if __name__ == "__main__":
+def preview(commit, scope, person_id, *, root=ROOT):
+    return _build(_snapshot(commit, root), commit, scope, person_id)
+
+
+def preview_roster(commit, scope, *, root=ROOT):
+    """Validate the whole packet before exposing any requests to the caller."""
+    read = _snapshot(commit, root)
+    packet = Packet(scope, parse(read(MANIFEST)))
+    return {
+        "schema": 1,
+        "project": "visual-bible",
+        "preview_only": True,
+        "render_authorized": False,
+        "guide_commit": commit,
+        "scope": scope,
+        "release_sha256": packet.sha,
+        "requests": [_build(read, commit, scope, person) for person in packet.PEOPLE],
+    }
+
+
+def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--commit", required=True)
     parser.add_argument("scope")
-    parser.add_argument("person_id")
-    args = parser.parse_args()
+    selection = parser.add_mutually_exclusive_group(required=True)
+    selection.add_argument("person_id", nargs="?")
+    selection.add_argument("--roster", action="store_true", help="Preview all eight in sheet order")
+    args = parser.parse_args(argv)
     try:
-        print(json.dumps(preview(args.commit, args.scope, args.person_id), ensure_ascii=False, indent=2))
+        if args.roster:
+            result = preview_roster(args.commit, args.scope)
+        else:
+            result = preview(args.commit, args.scope, args.person_id)
+        print(json.dumps(result, ensure_ascii=False, indent=2))
     except (ValueError, TypeError, KeyError, OSError, subprocess.CalledProcessError) as exc:
         parser.error(str(exc))
+
+
+if __name__ == "__main__":
+    main()

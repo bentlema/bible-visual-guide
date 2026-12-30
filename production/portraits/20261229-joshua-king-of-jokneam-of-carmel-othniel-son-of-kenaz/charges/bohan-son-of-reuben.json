@@ -1,0 +1,19 @@
+{
+  "person_id": "bohan-son-of-reuben",
+  "name": "Bohan",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/bohan-son-of-reuben/profile",
+  "reference": "Joshua 15:6",
+  "prompt": "Bohan. Joshua 15:6. Named in the boundary marker called the stone of Bohan the son of Reuben. Depict one mature adult. Facial features, clothing and build are artistic choices. Broad cheeks, low brows and a small chin. Close dark curls. Brown eyes, warm brown complexion. Adult with a compact frame. Plain woven tunic. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use simple woven layers appropriate to an Israelite household. Keep the portrait free of narrative objects. Individual distinction: Broad cheeks, low brows and a small chin. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-bohan-son-of-reuben-v1",
+  "charged_at": "2026-12-30T07:02:21.051799+00:00",
+  "prompt_sha256": "22868b65db316c40ed6b4d6b56fec1212f519f4a9fb5894b51e4cc4493b71bfa",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/bohan-son-of-reuben/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}

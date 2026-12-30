@@ -1,0 +1,19 @@
+{
+  "person_id": "king-of-dor",
+  "name": "King of Dor",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/king-of-dor/profile",
+  "reference": "Joshua 12:23",
+  "prompt": "King of Dor. Joshua 12:23. Listed among the kings defeated west of Jordan. Identified by the title King of Dor; the entry supplies no personal name or family. Depict one mature adult. Facial features, clothing and build are artistic choices. Hooded eyes and a long, gently curved nose. Silver hair swept back from the brow. Brown eyes, warm brown complexion. Lean older adult. Plain woven indigo mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Use plain woven garments for the individual ruler studies. The survey gives varied terrain and identifies offices and domains. Personal features, colors and clothing details are artistic choices. Individual distinction: Hooded eyes and a long, gently curved nose. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-king-of-dor-v1",
+  "charged_at": "2026-12-29T17:03:15.555377+00:00",
+  "prompt_sha256": "64c0224aea506063695456e46c434b168b7861eee7adffd5ffd953b3bc23e0bf",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/king-of-dor/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}

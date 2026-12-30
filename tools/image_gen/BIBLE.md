@@ -1,6 +1,22 @@
-# Preview a frozen Visual Bible portrait
+# Preview a frozen Visual Bible portrait or roster
 
-The [adapter](bible_adapter.py) turns a released, continuity-aware portrait into one JSON request on stdout. It reads a specific local Git commit, verifies the KJV PCE bytes and uses the guide's [packet validator](../../scripts/series_policy.py) for the ordered roster and release hashes. Run from a trusted guide checkout with the required Git objects available locally. For partial clones use [Git 2.45+](https://git-scm.com/docs/git/2.45.0) so the adapter can disable lazy fetching.
+The [adapter](bible_adapter.py) previews a released portrait or an entire eight-person roster as JSON on stdout. It reads a specific local Git commit, verifies the KJV PCE bytes and uses the guide's [packet validator](../../scripts/series_policy.py) for the ordered roster and release hashes. Run from a trusted guide checkout with the required Git objects available locally. For partial clones use [Git 2.45+](https://git-scm.com/docs/git/2.45.0) so the adapter can disable lazy fetching.
+
+## Full roster at the production pause
+
+Use one person ID or `--roster`. The following command reads an already completed release.
+
+```bash
+python3 -B tools/image_gen/bible_adapter.py \
+  --commit 8c7dedcabb49df553b56542a2ec112ed81a05d3b \
+  20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz --roster
+```
+
+`preview_roster(commit, scope)` validates each member from the same snapshot and returns a single object containing the guide commit, scope, release digest and eight ordered `requests`. It emits nothing to stdout on a validation failure, including a bad eighth member. The envelope and each request's metadata set `preview_only` to true and `render_authorized` to false. Keep exports private. They include subject records and exact prompts.
+
+At the [pause](../../docs/CURRENT-HANDOFF.md), a separate offline comparison of both rosters against the pinned source tree matched 16 charged prompt hashes, 16 original receipts, 20 review assets and three family links. Both batches are spent. Approval and hold records must be reconciled separately from the preview. An active manifest alone cannot identify unstarted work.
+
+## Single portrait
 
 ```bash
 python3 -B tools/image_gen/bible_adapter.py \

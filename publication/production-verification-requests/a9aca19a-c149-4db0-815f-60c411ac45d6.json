@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "a9aca19a-c149-4db0-815f-60c411ac45d6",
+    "nonce": "7c1fc9ea7115813187e0137491c2b6a075f20f7988cc7ee439f46284b46389d6",
+    "sha256": "2a2844aadec5a17191c993181295891e936c78fa966e8957d2ca307cfeb1faab",
+    "size": 3401732,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+      "person_id": "othniel-son-of-kenaz",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "c9053c8ddb004dc41df889c28cbd79b4f23fbd17",
+    "source_sha256": "136d99272da2431395b0cc1f241692f397565d2710a14c2dc3d517be0d5a3bca"
+  },
+  "version_id": "vwgn0zvioqrnswy5JJ_2PIKhYTLmSq.r",
+  "issuer_commit": "4f0edc3c3977270a3fd5915e88c4751fc6036690",
+  "issuer_run": 52709308920,
+  "ticket_sha256": "61d1e68d81eef1f570ee9bad1b48a34a40dd7e924fa422438e1831401fb1ce9f",
+  "s3_request_id": "HBKKZVWYAMAVV1D0"
+}

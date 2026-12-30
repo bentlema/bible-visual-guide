@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "b3b0c860-3608-46a2-8b9a-1dda68e56029",
+    "nonce": "c173d6ec411e77c3b2c5d696278003b8187355b2f5937d2677eb0b37b6312b36",
+    "sha256": "effc1a96676ce53dddf6b82bee52b043ac1fde2926cc9fa3c867163cc1056bb8",
+    "size": 3430382,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+      "person_id": "bohan-son-of-reuben",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "15ca1d5c84a0110b4c8180fc9a79e5646a436a0b",
+    "source_sha256": "5fdcd723850f08e1d20bfff8ae06fd7b6f99b2220d2552e5a6ac6dcba339621b"
+  },
+  "version_id": "jISJGcuHG.NKT4CFlJsaOoKOCemItjiY",
+  "issuer_commit": "387df36d105aec5883b3a5a32695217088e6dd6a",
+  "issuer_run": 52700720670,
+  "ticket_sha256": "8e9c26b83d69b696a2612e1729341c5aca02fb7c9fbb28653179e7451d50b2b7",
+  "s3_request_id": "B82Q3VZ1G1EMVKRJ"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-tirzah",
+  "profile_version": 1,
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-king-of-tirzah-v1",
+  "charge_sha256": "4fdf6dda0dd3377c29bb765f5b7440917b3e764ab172c1ed691c1d781d7c1575",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/a7be82303ff3ec95f56f696550dfc8fb102ddaca",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-tirzah/mature-adult/v001/original.png",
+    "version_id": "j6GCkT7tntiZ0LYw5TIG589RQyO2RCWj",
+    "bytes": 3549984,
+    "sha256": "0ecc91111e9a8bb2624c0d7c7c6d0a1a4661c7da995abd9e33836cbbcb12ade6",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-tirzah/mature-adult/v001/original.png",
+    "version_id": "j6GCkT7tntiZ0LYw5TIG589RQyO2RCWj",
+    "bytes": 3549984,
+    "sha256": "0ecc91111e9a8bb2624c0d7c7c6d0a1a4661c7da995abd9e33836cbbcb12ade6",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "24e13efd-3560-45e1-bb22-b93718bc161f",
+    "source_commit": "a7be82303ff3ec95f56f696550dfc8fb102ddaca",
+    "source_sha256": "4fdf6dda0dd3377c29bb765f5b7440917b3e764ab172c1ed691c1d781d7c1575",
+    "issuer_commit": "1a7019981505aee60bdda5df819412e47859fc6e",
+    "issuer_run": 52684495392,
+    "ticket_sha256": "0bb980d3718ab662aef1e85e1822a6b7844ecc16a00d3fa6d7d223f697e6945b",
+    "verification_run": 52684720190,
+    "verification_commit": "a520bf047f4c18d895ced3bf21db447da1a88602",
+    "verification_request_sha256": "305128b4a444e289cdb94f4eff63bc733131b598a6c0befe6015ebd4fd1f4feb"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-30T05:11:54.642083+00:00"
+}

@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "king-of-dor",
+  "profile_version": 1,
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-king-of-dor-v1",
+  "charge_sha256": "4bff4c7b9eb185a44083ccdcd38547495eec2273bae7146adb5508ea015fe44f",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/c39cc0a702d2015d7f128cff4a337110d1f6116e",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-dor/mature-adult/v001/original.png",
+    "version_id": "N11GdDXYUkLjiMgK1iSPvkD2wJKZkMbd",
+    "bytes": 3531004,
+    "sha256": "13ec060f4fd95f70a0bec8062e208af5731c2eac881f8851e6c4af03be6c2bad",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/king-of-dor/mature-adult/v001/original.png",
+    "version_id": "N11GdDXYUkLjiMgK1iSPvkD2wJKZkMbd",
+    "bytes": 3531004,
+    "sha256": "13ec060f4fd95f70a0bec8062e208af5731c2eac881f8851e6c4af03be6c2bad",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "c717ae9e-71c4-48c4-a7bb-79fac0b7b04f",
+    "source_commit": "c39cc0a702d2015d7f128cff4a337110d1f6116e",
+    "source_sha256": "4bff4c7b9eb185a44083ccdcd38547495eec2273bae7146adb5508ea015fe44f",
+    "issuer_commit": "7ceef69517e2917fa1f9f70bef711068561d8ed0",
+    "issuer_run": 52572141757,
+    "ticket_sha256": "c1cb6f9253a56048e7a6013012052061e6fdba4a25ee09efa63a731113c04c9d",
+    "verification_run": 52572552897,
+    "verification_commit": "e9c12b73f3fe25dd123ac3e03cfc390ec27961aa",
+    "verification_request_sha256": "b25c5899b3c56f2d603f49cc52aab8116d685b288be7b0f54e7a90181a8fe57e"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-29T17:15:32.261113+00:00"
+}

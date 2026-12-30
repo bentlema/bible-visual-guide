@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "asset": {
+      "asset_id": "king-of-the-nations-of-gilgal-key",
+      "book": "joshua",
+      "creative_version": 1,
+      "kind": "comparison",
+      "packet_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz"
+    },
+    "content_type": "image/png",
+    "nonce": "f5b1c310297badae896666f0dcae2fc1a2d69c912d1610eaeb0f55079568fccd",
+    "purpose": "production-asset-upload",
+    "request_id": "27cc4b2b-ed2d-46c1-8a09-f15447459fda",
+    "schema": 1,
+    "sha256": "b5a97b4ba65557c890f670b24adde84eb2abe816232d699e3e63a490bbf16003",
+    "size": 3244516,
+    "source_commit": "dc808bcdc57d8c1745226b47b496bf5038340773",
+    "source_sha256": "c58a52d9441665b69dbf3d48e683e78a9d466213d548056e97864bd6b81cc138"
+  },
+  "version_id": "5y7_FLFUp8IS1crlcME8glSbq6Px2vJI",
+  "issuer_run": 52727627206,
+  "issuer_commit": "6f9f0f9f7f55356c101278522bd7431931bb2a66",
+  "ticket_sha256": "95477b63b2fae0386121fc1b7bf04f1d4be48bdfbcbbd8cad74c62e2b6debd4e",
+  "s3_request_id": "Y73VTNW1T9SQ1KN2"
+}

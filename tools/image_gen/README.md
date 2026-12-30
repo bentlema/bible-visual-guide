@@ -23,7 +23,7 @@ PRIVATE="$(mktemp -d "$HOME/image-gen-test.XXXXXXXX")"
 )
 ```
 
-The 18 tests cover the preview contract, concurrency, crash boundaries, redelivery, lost messages, conflicting bytes, recovery, pending owner reviews, missing monitoring data and reproducible packaging. The separate provider reservation example never leaves the tests. The ZIP includes just `worker.py` and `pipeline.py`. Verify SDK support for S3 conditional creates in the actual Lambda runtime during qualification. Local passing tests establish no live IAM, SQS poller, DLQ or latency result.
+The tests cover the preview contract, concurrency, crash boundaries, redelivery, lost messages, conflicting bytes, recovery, pending owner reviews, missing monitoring data and reproducible packaging. The separate provider reservation example never leaves the tests. The ZIP includes just `worker.py` and `pipeline.py`. Verify SDK support for S3 conditional creates in the actual Lambda runtime during qualification. Local passing tests establish no live IAM, SQS poller, DLQ or latency result.
 
 ## Submit and observe after deployment
 

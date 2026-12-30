@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "asset": {
+      "asset_id": "othniel-son-of-kenaz-key",
+      "book": "joshua",
+      "creative_version": 1,
+      "kind": "comparison",
+      "packet_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz"
+    },
+    "content_type": "image/png",
+    "nonce": "d1aba6e13c8b761a4eeea36558eae8158d6ec9f3a9dd60d2ecae306cb2830038",
+    "purpose": "production-asset-upload",
+    "request_id": "3f1328fc-0842-48d2-a6aa-ab9de2adb4ad",
+    "schema": 1,
+    "sha256": "dd4b82c72059b31e7fc3057e799059efba953bcd66c0f71945f6a9d201297822",
+    "size": 3095521,
+    "source_commit": "dc808bcdc57d8c1745226b47b496bf5038340773",
+    "source_sha256": "c58a52d9441665b69dbf3d48e683e78a9d466213d548056e97864bd6b81cc138"
+  },
+  "version_id": "IaqmN6v1BeS6EsR2nvY2CLGiK5Zf1kRA",
+  "issuer_run": 52746471581,
+  "issuer_commit": "05f6e47bb69927abd13c60fa8ea1e5477630c4dc",
+  "ticket_sha256": "dde62d7eb39f152fde84a281888df9b25e329be7fdad26b468d72fd8e134282f",
+  "s3_request_id": "BNDWB8FTKFRDAQ9T"
+}

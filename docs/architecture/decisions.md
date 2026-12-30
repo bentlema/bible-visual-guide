@@ -42,3 +42,7 @@ Use a focused engineering PR. Check links, execute read-only examples, run affec
 ## December 29, 2026 · Proposed image generation sandbox
 
 Trial [continuous queue workers and per-job checkpoints](image-gen.md) apart from the live Coordinator. Use GitHub Actions for release validation and publication, AWS for the synthetic queue trial and independent owner review for likenesses. The cost is additional queue, function, storage and monitoring infrastructure. Mark requested comparison of cost and throughput before choosing native generation or a separately billed API. No change to providers, authorized calls, existing releases, locks, schedules or approvals.
+
+## December 30, 2026 · Pause the legacy writer during migration
+
+Mark chose a production gap over continued hourly dispatch. Leave the schedule disabled and retain the [last verified checkpoint](../CURRENT-HANDOFF.md). An idle lock is still owned. Keep both production heads unchanged for recovery. Compare the [ordered roster previews](../../tools/image_gen/BIBLE.md) with existing receipts, approvals and holds off the production path. Any handover requires reconciliation of legacy ownership and spent identities before a single new writer is enabled.
