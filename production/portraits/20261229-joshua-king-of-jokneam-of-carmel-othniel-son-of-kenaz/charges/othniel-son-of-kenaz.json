@@ -1,0 +1,19 @@
+{
+  "person_id": "othniel-son-of-kenaz",
+  "name": "Othniel",
+  "registry": "art-direction/character-registry/joshua-v1.json",
+  "registry_blob": "9ba7f95f810edfbb6dc7489a7d6739cc51a504f6",
+  "profile_pointer": "/people/othniel-son-of-kenaz/profile",
+  "reference": "Joshua 15:17",
+  "prompt": "Othniel. Joshua 15:17. Son of Kenaz and husband of Achsah. He takes Kirjathsepher. Depict one mature adult. Facial features, clothing and build are artistic choices. A shallow cleft in a broad chin and a high cheek line. Dense black curls. Brown eyes, warm brown complexion. Adult with broad shoulders. Muted brown wool mantle. Vertical head-and-shoulders watercolor on warm paper, with rich transparent pigments, fine engraved pen lines and soft daylight. Quiet setting, without lettering, borders, halos, modern items or other figures. Portrait continuity (artistic interpretation). Plain woven layers and a limestone hill-country palette. Arba belongs to the earlier history of Hebron. Use simple dress for him without importing later Judahite insignia. Subtle family cue: a shallow cleft in the chin. Individual distinction: A shallow cleft in a broad chin and a high cheek line. Keep a distinct face.",
+  "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-othniel-son-of-kenaz-v1",
+  "charged_at": "2026-12-30T08:02:24.551105+00:00",
+  "prompt_sha256": "2c12ab7774c435f5805959e41943fb4faa2efb0d2bce8b50fced660a1fbe0073",
+  "storage": {
+    "backend": "s3",
+    "key": "people/individuals/othniel-son-of-kenaz/mature-adult/v001/original.png",
+    "stage_id": "mature-adult",
+    "creative_version": 1
+  }
+}
