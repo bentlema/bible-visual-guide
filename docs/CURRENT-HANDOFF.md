@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 UTC · Jokneam through Othniel ready for owner review
+
+Coordinator 000003 started at 13:54:44 UTC. Both Joshua checkpoint archives restored all ten files against their pinned plans. The private transport receipt and ZIP matched the signer log, and the regional endpoint passed. The entry audit matched 34 assets across 42 runs and 63 jobs.
+
+The [private issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52765873376) delivered the final two-member group. The comparison JPEG and preview PNG each received one conditional PUT with HTTP 200. The [independent verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52766421677) confirmed each exact version. The [group validator](https://github.com/bentlema/bible-visual-guide/actions/runs/52766421597) replayed the immutable prefix and skipped the historical rehearsal. The [guide guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52766421600) passed. The group took 379 seconds from busy entry to verified idle. Keep the 450-second planning allowance plus closeout. Two derived uploads, zero native calls, original saves or S3 batch reads.
+
+The [final receipt](https://github.com/bentlema/bible-visual-guide/commit/70f27c8eefa5f897571637b1903fa5e577a68c6b) passed [isolated replay](https://github.com/bentlema/bible-visual-guide/actions/runs/52766956489) and the [independent guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52766956465). Finalization took 134 seconds. The closing release replay matched 36 assets, 44 runs and 66 jobs. Both active packets are finalized. Mark's Bethel–Kedesh approval stands. The sole pending sheet is the private Jokneam–Othniel comparison, covering the kings of Jokneam of Carmel, Dor, the nations of Gilgal and Tirzah, followed by Arba, Bohan, Achsah and Othniel. The scope-named checkpoint, comparison, preview and family review remain in the private Library. Present these exact versions for review.
+
+**Next turn · editorial intake.** The inventory covers 202 of 929 chapters. Kenaz, father of Othniel, is the sole remaining Joshua candidate in the current registry. Resume formal intake at Joshua 16. Its territorial boundaries and the Canaanites of Gezer supply no new individual. In Joshua 17:1–4 reconcile Machir, Gilead, Zelophehad and his five daughters against existing lineage records before counting candidates. Continue in book order and review complete eight-person groups as they become available. The pending likeness decision does not block independent intake.
+
 ## December 30, 2026 UTC · All eight Jokneam–Othniel labeled keys verified
 
 Coordinator 000003 started at 11:54:45 UTC. Both private checkpoints restored all ten outputs against their pinned plans. The entry audit matched 30 assets, 40 workflow runs and 60 jobs. The private transport probe and regional bucket check passed.
