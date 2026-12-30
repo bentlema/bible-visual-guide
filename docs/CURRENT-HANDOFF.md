@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 UTC · Achsah and Othniel originals verified
+
+Coordinator 000003 started at 07:54:48 UTC. The cold release audit matched 24 assets, 34 runs and 51 jobs. All ten Bethel–Kedesh review outputs restored against their pinned plan. The private transport artifact, regional HEAD and original-byte transfer probe passed. The native service reported no numerical remaining count.
+
+The [shared charge](https://github.com/bentlema/bible-visual-guide/commit/c9053c8ddb004dc41df889c28cbd79b4f23fbd17) covered two first-attempt calls. Both exact 1086 × 1448 PNGs were preserved. Each conditional PUT returned HTTP 200. The independent version readbacks and both main receipt checks passed. Closing replay matched 26 assets, 38 runs and 57 jobs. The complete pair took 782 seconds from busy entry through verified idle. Reserve at least 857 seconds for a future pair plus 180 seconds for closeout. Two charges, two native calls, two verified original saves and zero batch reads.
+
+| Original | PNG bytes | Signer | Independent readback | Main receipt |
+| --- | ---: | --- | --- | --- |
+| Achsah daughter of Caleb | 3,474,770 | [Issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52708616244) | [Verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52708974238) | [Receipt](https://github.com/bentlema/bible-visual-guide/commit/f8f08ed6e8bc710efa6a82a6c7cf6f56a1a4739f) |
+| Othniel son of Kenaz | 3,401,732 | [Issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52709308920) | [Verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52709627380) | [Receipt](https://github.com/bentlema/bible-visual-guide/commit/bcdb0fe68e5f20665bd6224a43867c5c3762ba68) |
+
+**Next turn · publication.** All eight Jokneam–Othniel originals are saved. After a fresh reconciliation, renew and verify the harmless private transport probe before the single-use batch read, build and private checkpoint. The only pending owner review is the private Bethel–Kedesh labeled sheet for the kings of Bethel, Tappuah, Hepher, Aphek, Lasharon, Taanach, Megiddo and Kedesh. Joshua 16 remains the intake boundary.
+
 ## December 30, 2026 UTC · Arba and Bohan originals verified
 
 Coordinator 000003 started at 06:54:45 UTC. The matching release passed the cold audit of 22 assets, 30 runs and 45 jobs. All ten Bethel–Kedesh review files restored against the checked plan. The existing private transport artifact, exact-byte capture and regional endpoint passed. The native service exposed no numerical remaining count.
