@@ -1,5 +1,7 @@
 # A queue for each step of image production
 
+**Current scope · December 30, 2026.** [Judges intake](#continuous-guide-intake) uses the deployed four queues. The owner reported running the Kenaz approval write. Confirm the readback before likeness use. Keep the legacy writer retired and the web dashboard deferred.
+
 **December 30, 2026 · Production ownership transferred.** The legacy writer is retired. The [handoff](../CURRENT-HANDOFF.md) records the verified image-gen writer and audit at epoch 1. The existing private render deployment handles the first production roster. The [Kenaz release](#release-and-monitor-kenaz) reached owner review. The one allowed attempt is spent.
 
 **History import.** The [paused portrait history](../../tools/image_gen/BIBLE.md#paused-portrait-history) is a read-only export of metadata and version references. The import uses a separate namespace with a single completion marker. No worker receives a job from it. See the [operator states](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/render/STATES.md#portrait-history-import).
@@ -181,3 +183,26 @@ Diagram review — Kenaz reached OwnerReview in the handover diagram. The four q
 - Qualify mock recovery, then a private AWS smoke test, duplicate and crash drills, multi-roster drain, zero orphan jobs and an independently verified restore. Replay metadata from both systems in read-only mode. Require matching rosters, identities, prompt hashes, exact receipt evidence and outstanding decisions. Prove comparison-sheet and family parity on authorized test material.
 - Before transfer, finish or reconcile every live transaction. Pause legacy admission, snapshot the heads and ledger, import outstanding holds, approvals, versions and spent attempts, then verify retirement and exclusive ownership. Approve the renderer, roster and budget separately before dispatch. Never let both dispatch for the same identity. Consolidate Git evidence through one serialized publisher using an expected head. Monitor a complete review cycle before expansion.
 - Rollback stops new admission first. Pause polling, allow in-flight operations to finish or enter reconciliation, preserve every object and outstanding charge, and reconcile both systems by identity. Restore legacy ownership only after the new writer is fenced and legacy history reflects the new attempts. Replay only proven unstarted work.
+
+## Continuous Guide intake
+
+The [offline compiler](../../tools/image_gen/judges_intake.py) checks the sealed history, Joshua endpoint, Scripture text and identity references. The [private operator](https://github.com/bentlema/terraform/pull/16) independently pins the requests and renderer. An operator can authorize one exact feed of up to three sheets, with at most eight first portraits per sheet. This permits delivery across sheets without waiting for decisions. An authorization covers only the listed jobs. Future subjects require a new reviewed release.
+
+```mermaid
+flowchart TD
+    Book["Scripture and identity inventory"] --> Filter{"Independent new portrait?"}
+    Filter -->|No| Wait["Preserve return, hold or dependency"]
+    Filter -->|Yes| Draft["Freeze ordered sheets"]
+    Draft --> Check{"Owner confirms exact feed?"}
+    Check -->|No| Stop["Draft only"]
+    Check -->|Yes| Stage["Stage claims and requests"]
+    Stage --> Grant["Activate all sheet budgets together"]
+    Grant --> Dispatch["Send eligible unsent pointers"]
+    Dispatch --> Queues["Four existing workers"]
+    Queues --> Compare["Private comparison per ready sheet"]
+    Compare --> Vote["Verify and record each choice"]
+```
+
+The immediate dispatch path works with the existing workers. A separate optional schedule recovers missed initial sends for the current active feed. It cannot approve profiles, add slots or select new people. The operator plans the next feed while the previous sheets await decisions. Held versions stay out of selection, and the existing worker checks live identity holds again before spending. When a feed expires the dispatcher stops submitting work. Reconcile unreserved or uncertain work explicitly.
+
+Diagram review — Added the feed and per-sheet decision flow. The original four-message path, terminal handover and recovery graphs still apply. The [private diagrams](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/render/STATES.md) distinguish immediate delivery from the optional schedule. The proposed dashboard and automated editorial producer are deferred.

@@ -1,0 +1,66 @@
+[
+  {
+    "identity": "judges/barak-son-of-abinoam",
+    "stage_id": "adult",
+    "reference": "Judges 4:6",
+    "subject_direction": "Paint Barak son of Abinoam alone in his adult prime. Give him a lean, sinewy frame, warm brown skin, a cleft chin beneath a cropped beard, a straight narrow nose, thick brows and dark hair swept behind the ears. His gaze is searching and focused.",
+    "setting_direction": "Dress him in a faded blue-grey tunic with a dark oxblood wool wrap. A distant rounded hill rises faintly through pale mist behind him.",
+    "composition": "Angle the shoulders toward the viewer’s left, tipping his head up toward the light. Keep the eyes sharply defined and the hill edge soft. Omit weapons and battle action."
+  },
+  {
+    "identity": "judges/mother-of-sisera",
+    "stage_id": "older-adult",
+    "reference": "Judges 5:28",
+    "subject_direction": "Paint the unnamed mother of Sisera alone as an older woman. Give her heavy upper eyelids, a long ridge to the nose, pronounced cheekbones, warm olive-brown skin and a silver wave of hair under her veil. Show puzzled expectancy as she watches for a returning chariot.",
+    "setting_direction": "Use a rich madder veil and a smoke-blue mantle with a narrow woven border. Suggest the edge of a window lattice in pale shadow well behind her, with no pattern crossing her face.",
+    "composition": "Turn her toward the viewer’s right, her eyes trained into the distance. Use the brightest paper along her near cheek and shape the far eye with a few economical lines."
+  },
+  {
+    "identity": "judges/prophet-during-midianite-oppression",
+    "stage_id": "adult",
+    "reference": "Judges 6:8",
+    "subject_direction": "Paint the unnamed human prophet who spoke to Israel during the oppression of Midian. Show him alone, a mature man with deep brown skin, a sharp widow’s peak, closely curling greying hair, a narrow beard and earnest eyes beneath a deeply furrowed forehead.",
+    "setting_direction": "Use a plain camel-coloured wrap over rough linen. A pale, almost empty mountain landscape suggests hard years. Keep the light natural and the clothing unadorned.",
+    "composition": "Set his face frontally above an angled collar, lips slightly parted as if about to speak. Keep a little open paper above the hair. Let the lower edge break into loose washes."
+  },
+  {
+    "identity": "judges/phurah-servant-of-gideon",
+    "stage_id": "young-adult",
+    "reference": "Judges 7:10",
+    "subject_direction": "Paint Phurah, Gideon’s servant, alone as a young adult man. Give him a slender build, a broad forehead, close dark curls, a fine moustache, tawny brown skin, a short nose and bright, curious dark eyes. Suggest someone listening intently.",
+    "setting_direction": "Use a muted olive tunic and a loosely looped flat-woven scarf in faded brick and cream. A distant valley softens into blue-grey behind him.",
+    "composition": "Turn his head sharply toward the viewer’s left with the shoulders facing us. Pick out a few bright hair edges and soften the more distant ear. Keep his expression alert and natural."
+  },
+  {
+    "identity": "judges/oreb-prince-of-midian",
+    "stage_id": "adult",
+    "reference": "Judges 7:25",
+    "subject_direction": "Paint Oreb, a prince of Midian, alone in middle adulthood. Give him dark sienna skin, closely set eyes, a strong rounded nose, a short square jaw, a thick moustache blending into a dense beard and coarse dark hair under a narrow woven band.",
+    "setting_direction": "Use a sun-faded red wool cloak with a single cream stripe and a quiet backdrop of pale rock. Show him before his capture in ordinary travelling dress, with no weapons or injuries.",
+    "composition": "Set the face at a slight angle to the viewer’s right with a level direct gaze. Leave his forehead in soft shadow and bring a warm strip of light across the cheek."
+  },
+  {
+    "identity": "judges/zebah-king-of-midian",
+    "stage_id": "adult",
+    "reference": "Judges 8:5",
+    "subject_direction": "Paint Zebah, king of Midian, alone as a mature adult man with a tall forehead, a slim weathered face, an aquiline nose, a long dark beard greying at the chin and a pair of calm, widely spaced eyes. His bearing is formal without theatrical display.",
+    "setting_direction": "Use a purple wool mantle over a pale ochre tunic, recalling the clothing of the kings in Judges 8. A wind-softened wash of distant uplands supplies the setting. Keep the head bare and the portrait peaceful.",
+    "composition": "Show him turning toward the viewer’s left with his chin lifted, looking just above eye level. Soften the far side of the beard and give the purple drapery weight in a few broad strokes."
+  },
+  {
+    "identity": "judges/zebul-ruler-of-shechem",
+    "stage_id": "adult",
+    "reference": "Judges 9:30",
+    "subject_direction": "Paint Zebul, ruler of Shechem, alone in middle age with an angular brow, a low straight hairline, wavy black hair, warm copper-brown skin, a short full beard and a broad mouth with one corner slightly raised. Give him a shrewd, measured look.",
+    "setting_direction": "Choose a dark blue mantle with a narrow wheaten border over plain linen. Behind him hint at the shadowed stone opening of a city gate and a warm strip of sky.",
+    "composition": "Turn his body toward the viewer’s right and his face back to meet our eyes. Keep the corners of the mouth and eyes precise as the outer garment recedes into fluid pigment."
+  },
+  {
+    "identity": "judges/woman-of-thebez",
+    "stage_id": "adult",
+    "reference": "Judges 9:53",
+    "subject_direction": "Paint the unnamed woman of Thebez alone as a capable adult woman. Give her a gently rounded face, broad cheekbones, deep brown skin, expressive arched brows and a few stray curls escaping her tied headcloth. Her steady gaze suggests practical courage.",
+    "setting_direction": "Use a faded plum headcloth and a striped sand-and-olive shawl over a cream tunic. Suggest warm pale stone and a wash of sky behind her. No combat, tools or injuries.",
+    "composition": "Keep her head almost frontal, tilting it slightly downward as she looks past the viewer’s left shoulder. Render her eyes clearly against a soft brow shadow. Leave the edge of the shawl spare and broken."
+  }
+]

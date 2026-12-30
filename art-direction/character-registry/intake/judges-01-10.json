@@ -1,0 +1,965 @@
+{
+  "chapters": {
+    "1": {
+      "verses": 36,
+      "review": "Judah and Simeon speak for their tribes. The seventy kings and the Bethel spies lack individual distinctions. Caleb, Achsah and Othniel recur in the capture of Kirjathsepher. The man who showed the entrance founds a second Luz. Place names such as Debir and Arad do not introduce rulers."
+    },
+    "2": {
+      "verses": 23,
+      "review": "The messenger at Bochim is the angel of the LORD. Joshua dies at 110, confirming Joshua 24:29. The elders, later generations, spoilers and recurring judges are groups or representative roles. Baal and Ashtaroth receive no human portraits."
+    },
+    "3": {
+      "verses": 31,
+      "review": "The five Philistine lords are a collective here. Othniel returns as judge. Preserve the later death separately from his early portrait. Ehud’s left hand and Eglon’s build are explicit. The tribute bearers and servants speak or act collectively. Shamgar is distinguished from his father."
+    },
+    "4": {
+      "verses": 24,
+      "review": "A later Jabin reigns in Hazor. Deborah sends Barak against Sisera. The woman foretold in verse 9 is accounted for by Jael. Keep both married couples distinct. The charioteers and the hypothetical visitor in verse 20 add no separate person."
+    },
+    "5": {
+      "verses": 31,
+      "review": "Deborah and Barak sing of the battle. The song returns to Shamgar, Jael, Heber and Sisera. His mother speaks at the lattice. Her ladies are a group and their imagined captives are conjectural. The angel, stars and personified tribes receive no new likenesses."
+    },
+    "6": {
+      "verses": 40,
+      "review": "An unnamed human prophet precedes the appearance of the angel of the LORD. Gideon is called Jerubbaal after the altar episode. Joash is his father. The ten servants, townsmen and messengers remain groups. Jehovahshalom names an altar."
+    },
+    "7": {
+      "verses": 25,
+      "review": "Jerubbaal is explicitly Gideon. Phurah accompanies him. Two distinct camp speakers share and interpret the dream. The selected three hundred and their companies remain groups. The princes Oreb and Zeeb are distinguished from the later place names."
+    },
+    "8": {
+      "verses": 35,
+      "review": "Zebah and Zalmunna are kings distinct from the two princes. One young man identifies seventy-seven leaders. Gideon’s brothers share his mother and a resemblance described at Tabor. No brother is singled out. Preserve Jether’s youth and Gideon’s old age. The proposed succession creates no identifiable grandson."
+    },
+    "9": {
+      "verses": 57,
+      "review": "The Shechem household links Abimelech to his maternal family. Jotham escapes and speaks. The passage gives no list of all the brothers. The house of Millo, vineyard workers, followers and towers’ occupants are collective. The trees belong to a fable and the evil spirit is outside human intake. The woman and the armourbearer at Thebez are distinct."
+    },
+    "10": {
+      "verses": 18,
+      "review": "Tola’s descent and Jair’s judgeship introduce distinct men. Keep Jair’s thirty sons as an undifferentiated group. Israel’s oppressors and the princes of Gilead act collectively. Verse 18 asks who shall lead, with no individual specified until chapter 11."
+    }
+  },
+  "reused": {
+    "exodus/joshua": {
+      "wording": "Joshua",
+      "anchors": [
+        "1:1",
+        "2:6",
+        "2:7",
+        "2:8",
+        "2:21",
+        "2:23"
+      ],
+      "note": "The leader’s death opens the book. Preserve his age of 110 at 2:8 for separate stage review."
+    },
+    "numbers/sheshai-child-of-anak": {
+      "wording": "Sheshai",
+      "anchors": [
+        "1:10"
+      ],
+      "note": "One of the three at Hebron in Numbers 13:22 and Joshua 15:14."
+    },
+    "numbers/ahiman-child-of-anak": {
+      "wording": "Ahiman",
+      "anchors": [
+        "1:10"
+      ],
+      "note": "Second of the three sons of Anak in this account."
+    },
+    "numbers/talmai-child-of-anak": {
+      "wording": "Talmai",
+      "anchors": [
+        "1:10"
+      ],
+      "note": "Third of the three at Hebron."
+    },
+    "numbers/caleb-son-of-jephunneh": {
+      "wording": "Caleb",
+      "anchors": [
+        "1:12",
+        "1:13",
+        "1:14",
+        "1:15",
+        "1:20",
+        "3:9"
+      ],
+      "note": "Achsah’s father. Compare the same grant of springs in Joshua 15:16–19."
+    },
+    "joshua/achsah-daughter-of-caleb": {
+      "wording": "Achsah",
+      "anchors": [
+        "1:12",
+        "1:13"
+      ],
+      "note": "Daughter of Caleb and wife of Othniel. She asks for the springs."
+    },
+    "joshua/othniel-son-of-kenaz": {
+      "wording": "Othniel",
+      "anchors": [
+        "1:13",
+        "3:9",
+        "3:11"
+      ],
+      "note": "The son of Kenaz marries Achsah and later judges Israel. Review his later stage separately from the capture of Kirjathsepher."
+    },
+    "joshua/kenaz-father-of-othniel": {
+      "wording": "Kenaz",
+      "anchors": [
+        "1:13",
+        "3:9",
+        "3:11"
+      ],
+      "note": "Othniel’s father in Joshua 15:17. Distinguish the Genesis namesake. His first portrait already exists. Select it only on a confirmed owner decision for that version."
+    },
+    "exodus/moses": {
+      "wording": "Moses",
+      "anchors": [
+        "1:16",
+        "1:20",
+        "3:4",
+        "4:11"
+      ],
+      "note": "Lawgiver recalled in kinship, land and commandment references."
+    },
+    "numbers/anak": {
+      "wording": "Anak",
+      "anchors": [
+        "1:20"
+      ],
+      "note": "Father of the three expelled from Hebron."
+    },
+    "exodus/nun-father-of-joshua": {
+      "wording": "Nun",
+      "anchors": [
+        "2:8"
+      ],
+      "note": "Joshua’s father at the death notice."
+    },
+    "numbers/hobab-son-of-raguel": {
+      "wording": "Hobab",
+      "anchors": [
+        "4:11"
+      ],
+      "note": "Kenite ancestry of Heber. Retain the named Hobab of Numbers 10:29 and keep the kinship title under separate review."
+    },
+    "genesis/hamor": {
+      "wording": "Hamor",
+      "anchors": [
+        "9:28"
+      ],
+      "note": "Gaal appeals to the men of the father of Shechem. Compare Joshua 24:32."
+    },
+    "genesis/shechem": {
+      "wording": "Shechem",
+      "anchors": [
+        "9:28"
+      ],
+      "note": "Only the final kinship clause identifies Hamor’s son. Other uses identify the town and its people."
+    },
+    "genesis/jacob": {
+      "wording": "Israel",
+      "anchors": [
+        "1:1",
+        "2:6",
+        "3:9",
+        "4:4",
+        "5:7",
+        "6:8",
+        "7:2",
+        "8:22",
+        "9:22",
+        "10:1"
+      ],
+      "note": "Israel is a people in these representative references. Jacob is their ancestral identity."
+    },
+    "genesis/judah": {
+      "wording": "Judah",
+      "anchors": [
+        "1:2",
+        "1:3",
+        "1:4",
+        "1:8",
+        "1:9",
+        "1:10",
+        "1:16",
+        "1:17",
+        "1:18",
+        "1:19",
+        "10:9"
+      ],
+      "note": "The tribe fights beside Simeon."
+    },
+    "genesis/simeon": {
+      "wording": "Simeon",
+      "anchors": [
+        "1:3",
+        "1:17"
+      ],
+      "note": "The brother language describes the allied tribe."
+    },
+    "genesis/benjamin": {
+      "wording": "Benjamin",
+      "anchors": [
+        "1:21",
+        "5:14",
+        "10:9"
+      ],
+      "note": "The tribe and its territory. Ehud’s Benjamite lineage does not warrant reusing an ancestral face."
+    },
+    "genesis/joseph": {
+      "wording": "Joseph",
+      "anchors": [
+        "1:22",
+        "1:23",
+        "1:35"
+      ],
+      "note": "The house of Joseph acts as a group."
+    },
+    "genesis/manasseh": {
+      "wording": "Manasseh",
+      "anchors": [
+        "1:27",
+        "6:15",
+        "6:35",
+        "7:23"
+      ],
+      "note": "Tribe including the family of Gideon."
+    },
+    "genesis/ephraim": {
+      "wording": "Ephraim",
+      "anchors": [
+        "1:29",
+        "5:14",
+        "7:24",
+        "8:1",
+        "8:2",
+        "10:9"
+      ],
+      "note": "Tribal and household uses. Mount Ephraim denotes a place."
+    },
+    "genesis/zebulun": {
+      "wording": "Zebulun",
+      "anchors": [
+        "1:30",
+        "4:6",
+        "4:10",
+        "5:14",
+        "5:18",
+        "6:35"
+      ],
+      "note": "The tribe participates in the musters under Barak and Gideon."
+    },
+    "genesis/asher": {
+      "wording": "Asher",
+      "anchors": [
+        "1:31",
+        "5:17",
+        "6:35",
+        "7:23"
+      ],
+      "note": "Tribal references in the territorial list, song and musters."
+    },
+    "genesis/naphtali": {
+      "wording": "Naphtali",
+      "anchors": [
+        "1:33",
+        "4:6",
+        "4:10",
+        "5:18",
+        "6:35",
+        "7:23"
+      ],
+      "note": "Tribal references. Kedeshnaphtali is a place."
+    },
+    "genesis/dan": {
+      "wording": "Dan",
+      "anchors": [
+        "1:34",
+        "5:17"
+      ],
+      "note": "Tribal references at the mountain and in the song."
+    },
+    "genesis/amalek": {
+      "wording": "Amalek",
+      "anchors": [
+        "3:13",
+        "5:14"
+      ],
+      "note": "Descendants of Amalek and a name in the song."
+    },
+    "genesis/moab": {
+      "wording": "Moab",
+      "anchors": [
+        "3:12",
+        "3:17",
+        "3:30",
+        "10:6"
+      ],
+      "note": "Kingdom or people associated with Moab."
+    },
+    "genesis/benammi": {
+      "wording": "Ammon",
+      "anchors": [
+        "3:13",
+        "10:6",
+        "10:7",
+        "10:9",
+        "10:11",
+        "10:17",
+        "10:18"
+      ],
+      "note": "Children of Ammon. Compare Benammi and the Ammonites at Genesis 19:38."
+    },
+    "genesis/esau": {
+      "wording": "Edom",
+      "anchors": [
+        "5:4"
+      ],
+      "note": "Field of Edom in the song is geographic. Preserve the Esau and Edom association."
+    },
+    "genesis/machir": {
+      "wording": "Machir",
+      "anchors": [
+        "5:14"
+      ],
+      "note": "Governors from Machir refer to descendants."
+    },
+    "genesis/issachar": {
+      "wording": "Issachar",
+      "anchors": [
+        "5:15",
+        "10:1"
+      ],
+      "note": "The tribe in the song and Tola’s ancestry."
+    },
+    "genesis/reuben": {
+      "wording": "Reuben",
+      "anchors": [
+        "5:15",
+        "5:16"
+      ],
+      "note": "Tribal divisions in the song."
+    },
+    "genesis/midian": {
+      "wording": "Midian",
+      "anchors": [
+        "6:1",
+        "7:14",
+        "8:5",
+        "9:17"
+      ],
+      "note": "A people and their host in representative passages."
+    },
+    "genesis/ishmael": {
+      "wording": "Ishmaelites",
+      "anchors": [
+        "8:24"
+      ],
+      "note": "Ancestral reference through the group designation attached to the golden earrings."
+    },
+    "numbers/gilead-son-of-machir": {
+      "wording": "Gilead",
+      "anchors": [
+        "5:17",
+        "10:4",
+        "10:18"
+      ],
+      "note": "Tribal or territorial designations. The name here alone cannot identify Jephthah’s father."
+    }
+  },
+  "candidates": {
+    "adonibezek": {
+      "name": "Adonibezek",
+      "wording": "Adonibezek",
+      "anchors": [
+        "1:5",
+        "1:6",
+        "1:7"
+      ],
+      "note": "Ruler found at Bezek and taken to Jerusalem. Distinguish Adonizedek of Jerusalem in Joshua 10. No family cue is established.",
+      "stage_id": "adult"
+    },
+    "man-of-luz": {
+      "name": "The man who showed the entrance to Bethel",
+      "wording": "man",
+      "anchors": [
+        "1:24",
+        "1:25",
+        "1:26"
+      ],
+      "note": "The same unnamed man leaves the city, shows the entrance, survives with his family and builds another Luz. The family members are unnamed as a group.",
+      "stage_id": "adult"
+    },
+    "chushanrishathaim": {
+      "name": "Chushanrishathaim",
+      "wording": "Chushanrishathaim",
+      "anchors": [
+        "3:8",
+        "3:10"
+      ],
+      "note": "King of Mesopotamia defeated by Othniel after eight years of oppression. No kinsman is identified.",
+      "stage_id": "adult"
+    },
+    "eglon-king-of-moab": {
+      "name": "Eglon, king of Moab",
+      "wording": "Eglon",
+      "anchors": [
+        "3:12",
+        "3:14",
+        "3:15",
+        "3:17"
+      ],
+      "note": "Moabite king described as very fat in 3:17. Distinguish the city Eglon and its king Debir in Joshua 10. No named family connection is supplied.",
+      "stage_id": "adult"
+    },
+    "ehud-son-of-gera": {
+      "name": "Ehud, son of Gera",
+      "wording": "Ehud",
+      "anchors": [
+        "3:15",
+        "3:16",
+        "3:20",
+        "3:21",
+        "3:23",
+        "3:26",
+        "4:1"
+      ],
+      "note": "Left-handed Benjamite deliverer. Keep the Gera relationship in the name. His father’s unresolved identity supplies no approved facial reference.",
+      "stage_id": "adult"
+    },
+    "shamgar-son-of-anath": {
+      "name": "Shamgar, son of Anath",
+      "wording": "Shamgar",
+      "anchors": [
+        "3:31",
+        "5:6"
+      ],
+      "note": "Deliverer associated with an ox goad and remembered again in the song. His father Anath has no approved portrait.",
+      "stage_id": "adult"
+    },
+    "anath-father-of-shamgar": {
+      "name": "Anath, father of Shamgar",
+      "wording": "Anath",
+      "anchors": [
+        "3:31",
+        "5:6"
+      ],
+      "note": "Named in both patronymics. Preserve the family link and consult the son’s accepted likeness for any later study.",
+      "stage_id": "older-adult"
+    },
+    "jabin-king-of-hazor-in-judges": {
+      "name": "Jabin, king of Canaan at Hazor",
+      "wording": "Jabin",
+      "anchors": [
+        "4:2",
+        "4:7",
+        "4:17",
+        "4:23",
+        "4:24"
+      ],
+      "note": "Sisera’s king in Judges. The ruler killed in Joshua 11:10 belongs to the earlier account. Do not merge the two rulers or infer a specific descent.",
+      "stage_id": "adult"
+    },
+    "sisera": {
+      "name": "Sisera",
+      "wording": "Sisera",
+      "anchors": [
+        "4:2",
+        "4:7",
+        "4:9",
+        "4:12",
+        "4:13",
+        "4:14",
+        "4:15",
+        "4:16",
+        "4:17",
+        "4:18",
+        "4:22",
+        "5:20",
+        "5:26",
+        "5:28",
+        "5:30"
+      ],
+      "note": "Captain of Jabin’s host. His mother appears at 5:28. Preserve a maternal cue from her accepted portrait for his own future portrait.",
+      "stage_id": "adult"
+    },
+    "deborah-prophetess": {
+      "name": "Deborah, prophetess and judge",
+      "wording": "Deborah",
+      "anchors": [
+        "4:4",
+        "4:5",
+        "4:9",
+        "4:10",
+        "4:14",
+        "5:1",
+        "5:7",
+        "5:12",
+        "5:15"
+      ],
+      "note": "Wife of Lapidoth. Distinguish Rebekah’s nurse in Genesis 35:8. The song’s mother in Israel phrase alone identifies no biological child.",
+      "stage_id": "adult"
+    },
+    "lapidoth-husband-of-deborah": {
+      "name": "Lapidoth, husband of Deborah",
+      "wording": "Lapidoth",
+      "anchors": [
+        "4:4"
+      ],
+      "note": "Identified through his marriage to the prophetess. No physical resemblance follows from marriage.",
+      "stage_id": "adult"
+    },
+    "barak-son-of-abinoam": {
+      "name": "Barak, son of Abinoam",
+      "wording": "Barak",
+      "anchors": [
+        "4:6",
+        "4:8",
+        "4:9",
+        "4:10",
+        "4:12",
+        "4:14",
+        "4:15",
+        "4:16",
+        "4:22",
+        "5:1",
+        "5:12",
+        "5:15"
+      ],
+      "note": "From Kedeshnaphtali. Appears in the campaign and song. His father is named but no approved parental profile is available.",
+      "stage_id": "adult"
+    },
+    "abinoam-father-of-barak": {
+      "name": "Abinoam, father of Barak",
+      "wording": "Abinoam",
+      "anchors": [
+        "4:6",
+        "4:12",
+        "5:1",
+        "5:12"
+      ],
+      "note": "The same father in the narrative and song. Revisit the son’s likeness before a related portrait.",
+      "stage_id": "older-adult"
+    },
+    "heber-the-kenite": {
+      "name": "Heber the Kenite",
+      "wording": "Heber",
+      "anchors": [
+        "4:11",
+        "4:17",
+        "4:21",
+        "5:24"
+      ],
+      "note": "Husband of Jael and descendant of Hobab. Keep distinct from Heber son of Beriah in Genesis 46:17. No immediate parent is specified.",
+      "stage_id": "adult"
+    },
+    "jael-wife-of-heber": {
+      "name": "Jael, wife of Heber",
+      "wording": "Jael",
+      "anchors": [
+        "4:17",
+        "4:18",
+        "4:21",
+        "4:22",
+        "5:6",
+        "5:24"
+      ],
+      "note": "The wife of Heber the Kenite receives Sisera. Judges 5 recalls her in the song. Her husband’s descent gives no basis for a facial match.",
+      "stage_id": "adult"
+    },
+    "mother-of-sisera": {
+      "name": "Mother of Sisera",
+      "wording": "mother of Sisera",
+      "anchors": [
+        "5:28"
+      ],
+      "note": "One woman looks through the lattice and answers herself in the song. Keep her distinct from the wise ladies. Retain her features as potential cues for her son.",
+      "stage_id": "older-adult"
+    },
+    "prophet-during-midianite-oppression": {
+      "name": "The prophet sent during Midianite oppression",
+      "wording": "a prophet",
+      "anchors": [
+        "6:8"
+      ],
+      "note": "One human messenger speaks in 6:8–10. The angel who appears at the oak in 6:11 is separately described. No kinship is given.",
+      "stage_id": "adult"
+    },
+    "joash-the-abiezrite": {
+      "name": "Joash the Abiezrite",
+      "wording": "Joash",
+      "anchors": [
+        "6:11",
+        "6:29",
+        "6:30",
+        "6:31",
+        "7:14",
+        "8:13",
+        "8:29",
+        "8:32"
+      ],
+      "note": "Gideon’s father at Ophrah speaks in his son’s defence. The clan name does not identify a parent for Joash.",
+      "stage_id": "older-adult"
+    },
+    "gideon-son-of-joash": {
+      "name": "Gideon, son of Joash",
+      "wording": "Gideon",
+      "anchors": [
+        "6:11",
+        "6:13",
+        "6:19",
+        "6:22",
+        "6:24",
+        "6:27",
+        "6:29",
+        "6:34",
+        "6:36",
+        "6:39",
+        "7:1",
+        "7:2",
+        "7:4",
+        "7:5",
+        "7:7",
+        "7:13",
+        "7:14",
+        "7:15",
+        "7:18",
+        "7:19",
+        "7:20",
+        "7:24",
+        "7:25",
+        "8:4",
+        "8:7",
+        "8:11",
+        "8:13",
+        "8:21",
+        "8:22",
+        "8:23",
+        "8:24",
+        "8:27",
+        "8:28",
+        "8:30",
+        "8:32",
+        "8:33",
+        "8:35"
+      ],
+      "note": "Also called Jerubbaal at 6:32 and 7:1, including in chapter 9. Preserve Joash, the unnamed mother and the Tabor resemblance in 8:18–19. Review old age at 8:32 separately. Keep the sons Jether, Abimelech and Jotham distinct.",
+      "stage_id": "adult"
+    },
+    "phurah-servant-of-gideon": {
+      "name": "Phurah, Gideon’s servant",
+      "wording": "Phurah",
+      "anchors": [
+        "7:10",
+        "7:11"
+      ],
+      "note": "Gideon’s named companion on the nighttime visit to the camp. Service implies no family relationship.",
+      "stage_id": "young-adult"
+    },
+    "midianite-camp-dreamer": {
+      "name": "Dreamer in the camp of Midian",
+      "wording": "a man that told a dream",
+      "anchors": [
+        "7:13"
+      ],
+      "note": "He describes the barley cake striking the tent. His nationality and kinship are unspecified among the allied hosts.",
+      "stage_id": "adult"
+    },
+    "midianite-camp-interpreter": {
+      "name": "Interpreter in the camp of Midian",
+      "wording": "his fellow",
+      "anchors": [
+        "7:13",
+        "7:14"
+      ],
+      "note": "Distinct listener who connects the dream to Gideon’s sword. Keep separate from the dreamer and from Phurah.",
+      "stage_id": "adult"
+    },
+    "oreb-prince-of-midian": {
+      "name": "Oreb, prince of Midian",
+      "wording": "Oreb",
+      "anchors": [
+        "7:25",
+        "8:3"
+      ],
+      "note": "One of two captured princes. The rock shares his name. The account gives no kinship with Zeeb or the later kings.",
+      "stage_id": "adult"
+    },
+    "zeeb-prince-of-midian": {
+      "name": "Zeeb, prince of Midian",
+      "wording": "Zeeb",
+      "anchors": [
+        "7:25",
+        "8:3"
+      ],
+      "note": "The other prince, associated with the winepress. No descent from Oreb is stated.",
+      "stage_id": "adult"
+    },
+    "zebah-king-of-midian": {
+      "name": "Zebah, king of Midian",
+      "wording": "Zebah",
+      "anchors": [
+        "8:5",
+        "8:6",
+        "8:7",
+        "8:10",
+        "8:12",
+        "8:15",
+        "8:18",
+        "8:21"
+      ],
+      "note": "One of two kings pursued to Karkor. The resemblance at 8:18 concerns Gideon and his brothers. No kinship with Zalmunna is given.",
+      "stage_id": "adult"
+    },
+    "zalmunna-king-of-midian": {
+      "name": "Zalmunna, king of Midian",
+      "wording": "Zalmunna",
+      "anchors": [
+        "8:5",
+        "8:6",
+        "8:7",
+        "8:10",
+        "8:12",
+        "8:15",
+        "8:18",
+        "8:21"
+      ],
+      "note": "Captured with Zebah. Maintain a separate likeness and keep both kings distinct from Oreb and Zeeb.",
+      "stage_id": "adult"
+    },
+    "young-man-of-succoth": {
+      "name": "Young man of Succoth",
+      "wording": "a young man",
+      "anchors": [
+        "8:14"
+      ],
+      "note": "The captured informant distinguishes the princes and elders of Succoth. His exact age is unspecified.",
+      "stage_id": "young-adult"
+    },
+    "mother-of-gideon": {
+      "name": "Mother of Gideon",
+      "wording": "my mother",
+      "anchors": [
+        "8:19"
+      ],
+      "note": "One woman is identified through Gideon and his brothers slain at Tabor. Preserve the resemblance evidence in 8:18–19. No name is supplied.",
+      "stage_id": "older-adult"
+    },
+    "jether-firstborn-of-gideon": {
+      "name": "Jether, firstborn of Gideon",
+      "wording": "Jether",
+      "anchors": [
+        "8:20"
+      ],
+      "note": "Identified as a youth. Preserve the father link and do not assign a particular mother among Gideon’s wives. His later fate is not individually stated.",
+      "stage_id": "youth"
+    },
+    "mother-of-abimelech-at-shechem": {
+      "name": "Gideon’s concubine in Shechem",
+      "wording": "his concubine",
+      "anchors": [
+        "8:31"
+      ],
+      "note": "Mother of Abimelech, also called a maidservant in 9:18. Her own father and brothers are mentioned in 9:1. Her name is unstated.",
+      "stage_id": "adult"
+    },
+    "abimelech-son-of-gideon": {
+      "name": "Abimelech, son of Gideon",
+      "wording": "Abimelech",
+      "anchors": [
+        "8:31",
+        "9:1",
+        "9:3",
+        "9:4",
+        "9:6",
+        "9:16",
+        "9:18",
+        "9:19",
+        "9:20",
+        "9:21",
+        "9:22",
+        "9:23",
+        "9:24",
+        "9:25",
+        "9:27",
+        "9:28",
+        "9:29",
+        "9:31",
+        "9:34",
+        "9:35",
+        "9:38",
+        "9:39",
+        "9:40",
+        "9:41",
+        "9:42",
+        "9:44",
+        "9:45",
+        "9:47",
+        "9:48",
+        "9:49",
+        "9:50",
+        "9:52",
+        "9:53",
+        "9:55",
+        "9:56",
+        "10:1"
+      ],
+      "note": "Born to the woman in Shechem in 8:31. Use both parental cues for his adult stage in 9:1. The Gerar rulers in Genesis are distinct. He dies at Thebez.",
+      "stage_id": "adult"
+    },
+    "maternal-grandfather-of-abimelech": {
+      "name": "Maternal grandfather of Abimelech",
+      "wording": "mother’s father",
+      "anchors": [
+        "9:1"
+      ],
+      "note": "The single unnamed father of the woman in Shechem is distinguished by the family of his house. Preserve the link through his daughter.",
+      "stage_id": "older-adult"
+    },
+    "jotham-son-of-jerubbaal": {
+      "name": "Jotham, youngest son of Jerubbaal",
+      "wording": "Jotham",
+      "anchors": [
+        "9:5",
+        "9:7",
+        "9:21",
+        "9:57"
+      ],
+      "note": "Surviving son of Gideon. His mother is unspecified. Preserve the link to Abimelech as brother without assuming they share both parents.",
+      "stage_id": "young-adult"
+    },
+    "gaal-son-of-ebed": {
+      "name": "Gaal, son of Ebed",
+      "wording": "Gaal",
+      "anchors": [
+        "9:26",
+        "9:28",
+        "9:30",
+        "9:31",
+        "9:35",
+        "9:36",
+        "9:37",
+        "9:39",
+        "9:41"
+      ],
+      "note": "Challenges Abimelech at Shechem. Ebed is named as his father. His brothers are a group.",
+      "stage_id": "adult"
+    },
+    "ebed-father-of-gaal": {
+      "name": "Ebed, father of Gaal",
+      "wording": "Ebed",
+      "anchors": [
+        "9:26",
+        "9:28",
+        "9:30",
+        "9:31",
+        "9:35"
+      ],
+      "note": "Father in the narrative and speech at Shechem. Retain this father and son relationship.",
+      "stage_id": "older-adult"
+    },
+    "zebul-ruler-of-shechem": {
+      "name": "Zebul, ruler of Shechem",
+      "wording": "Zebul",
+      "anchors": [
+        "9:28",
+        "9:30",
+        "9:36",
+        "9:38",
+        "9:41"
+      ],
+      "note": "Abimelech’s officer. He challenges Gaal at the gate and expels him. No kinship with either man is stated.",
+      "stage_id": "adult"
+    },
+    "woman-of-thebez": {
+      "name": "The woman of Thebez",
+      "wording": "a certain woman",
+      "anchors": [
+        "9:53"
+      ],
+      "note": "The woman who drops the millstone fragment from the tower is distinguished from the other refugees. Compare 2 Samuel 11:21 for the later recollection.",
+      "stage_id": "adult"
+    },
+    "armourbearer-of-abimelech": {
+      "name": "Abimelech’s armourbearer",
+      "wording": "his armourbearer",
+      "anchors": [
+        "9:54"
+      ],
+      "note": "Young man addressed directly at Thebez. No exact age or family connection is stated.",
+      "stage_id": "young-adult"
+    },
+    "tola-son-of-puah": {
+      "name": "Tola, son of Puah",
+      "wording": "Tola",
+      "anchors": [
+        "10:1"
+      ],
+      "note": "Judge from Issachar who lived in Shamir. Keep distinct from the ancestral Tola of Genesis 46:13. Preserve the line from Dodo through Puah.",
+      "stage_id": "adult"
+    },
+    "puah-son-of-dodo": {
+      "name": "Puah, son of Dodo",
+      "wording": "Puah",
+      "anchors": [
+        "10:1"
+      ],
+      "note": "Father of the judge Tola. Distinguish the midwife in Exodus 1:15 and the earlier Issachar genealogy.",
+      "stage_id": "older-adult"
+    },
+    "dodo-grandfather-of-tola": {
+      "name": "Dodo, grandfather of Tola",
+      "wording": "Dodo",
+      "anchors": [
+        "10:1"
+      ],
+      "note": "Father of Puah in the genealogy of the judge. Preserve the relationship for later family review.",
+      "stage_id": "older-adult"
+    },
+    "jair-the-gileadite-judge": {
+      "name": "Jair, the Gileadite judge",
+      "wording": "Jair",
+      "anchors": [
+        "10:3",
+        "10:5"
+      ],
+      "note": "Judge for twenty-two years and father of thirty sons. The place name Havothjair recurs. Keep this later judge distinct from Jair in Numbers 32:41.",
+      "stage_id": "older-adult"
+    }
+  },
+  "holds": {
+    "kenite-father-in-law": {
+      "wording": "father in law",
+      "anchors": [
+        "1:16",
+        "4:11"
+      ],
+      "reason": "Judges 1 leaves the Kenite unnamed. Judges 4 names Hobab. Retain the existing Hobab and Jethro records separately pending resolution of the kinship wording in Numbers 10:29 and Exodus 3:1."
+    },
+    "gera-of-ehud": {
+      "wording": "Gera",
+      "anchors": [
+        "3:15"
+      ],
+      "reason": "The Benjamite patronymic alone does not establish whether this is the ancestral Gera in Genesis 46:21 or a later namesake. Keep the father reference without creating or assigning a second likeness."
+    },
+    "abiezer-clan": {
+      "wording": "Abiezer",
+      "anchors": [
+        "6:34",
+        "8:2"
+      ],
+      "reason": "These are collective uses. Preserve the Joshua 17:2 question about Abiezer and Jeezer. Neither passage resolves the ancestry."
+    },
+    "millo-house": {
+      "wording": "house of Millo",
+      "anchors": [
+        "9:6",
+        "9:20"
+      ],
+      "reason": "Millo identifies a house or community in the Shechem account. No personal founder is identified. Reserve the question for later place and household comparisons."
+    }
+  }
+}

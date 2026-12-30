@@ -64,3 +64,7 @@ Use an additive, digest-pinned chapter inventory after a frozen release. The new
 The [verified handoff](../CURRENT-HANDOFF.md) closed the old writer permanently. Keep the schedule paused and preserve its terminal branch. The new writer owns admission at epoch 1. A separate [single-attempt grant](image-gen.md#release-and-monitor-kenaz) limits the first production release to the one-person Joshua remainder. A confirmed owner can exist with no grant and no submitted job. Observe uncertain outcomes without replaying a purchase. Keep the version pending until the owner decides.
 
 **First production checkpoint.** Kenaz reached owner review with one attempt spent. Preserve the original sheet and version pins. Use the [owner decision readback](image-gen.md#release-and-monitor-kenaz) as evidence of likeness selection. Never re-release a recorded job to resolve a missing decision.
+
+## December 30, 2026 · Continuous intake before dashboard development
+
+Mark prioritized throughput and accepted the local HTML comparison and downloaded decision workflow. [Freeze independent first portraits](image-gen.md#continuous-guide-intake) together, authorize a bounded feed, then dispatch each job separately. Three sheets can proceed without three manual releases. Store owner decisions against immutable versions. Block dependent family work until the relevant exact versions are usable. Preserve existing recovery rules for interrupted purchases. Keep publication separate. Revisit CloudFront, Cognito and API Gateway after production is running.

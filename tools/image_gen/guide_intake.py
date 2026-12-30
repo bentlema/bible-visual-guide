@@ -64,7 +64,7 @@ def family_direction(identity, version, cues):
     return "Suggest the family resemblance subtly through " + " and ".join(traits) + ".", {}
 
 
-def request(brief, person, report, records):
+def request(brief, person, report, records, *, roster_sha=ROSTER_SHA):
     key = person["identity"]
     book, pid = key.split("/")
     profile = records["person:" + pid]["occurrences"][book]["profile"]
@@ -100,7 +100,7 @@ def request(brief, person, report, records):
             "scripture_sha256": joshua_intake.PCE_SHA,
             "history_sha256": report["history_sha256"],
             "intake_sha256": report["intake_sha256"],
-            "roster_sha256": ROSTER_SHA,
+            "roster_sha256": roster_sha,
             "family_cues": person["family_cues"],
             "family_note": person["family_note"],
             "artistic_weights": weights,

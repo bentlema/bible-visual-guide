@@ -1,0 +1,14 @@
+{
+  "book": "Judges",
+  "schema": 1,
+  "previous": "c9aa265f67213d7e647335f24f3776af0c15e7029cc52116221dda7907bf2511",
+  "inventory": {
+    "judges-01-10.json": "717164f3fb7da5f1f60331bba5c91ecef66fcb872b6063d59cfa3c873523a2c0",
+    "judges-11-21.json": "0416b7527c0a10fbb3ce7741a444a7e6f6c6a114c7a8279752f60103281af043"
+  },
+  "rosters": {
+    "judges-01-roster.json": "1c2a99ea4089507b379ad5a0de0a523693a6bbb9e9d8577f261e262141c1d676",
+    "judges-02-roster.json": "fdd03063959d54ad49c9f20dd33c3bef560e23201ff979f6e0e11aa7f749b5ae",
+    "judges-03-roster.json": "2c079161dff5f7ebe2ea3c96c23a6b90a4e9d213b06349f64a334e669e374fab"
+  }
+}

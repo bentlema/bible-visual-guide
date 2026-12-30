@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 · Judges inventory through chapter 21
+
+**Owner action.** Mark verified the exact Kenaz v001 approval file. His supplied plan showed a pending sheet and an approve choice. He subsequently reported running the record command. Confirm the decided sheet and the matching approved version by readback before using this likeness. Do not record it again on the strength of the earlier plan. No Kenaz release, publication or second purchase is due.
+
+**Inventory.** [Judges 1–21](../art-direction/character-registry/intake/README.md#judges) covers 618 verses. This advances the editorial boundary to 232 of 929 Old Testament chapters. Next is Ruth 1. The new overlay has 71 new identities, 42 distinct returning keys including ancestral references, and 11 unresolved entries. Preserve the sealed import, both Joshua inquiries, all holds, the epoch 1 writer and retired legacy schedule. The two production heads and terminal record matched during this check.
+
+**Next operation.** Mark wants continuous production with private HTML review. The [intake compiler](../tools/image_gen/judges_intake.py) produced three sheets of eight adults for one bounded release. Review the prompts and confirm the exact feed in the private operator. This checkpoint does not authorize spending. No live Judges release, scheduled dispatcher deployment, owner decisions for Judges or narrative publication are recorded. Keep preparing independent profiles while earlier comparisons wait. Preserve family and age dependencies, including the two parental likenesses for Samson. Defer the web dashboard.
+
 ## December 30, 2026 · 20:38 UTC · Kenaz v001 recorded, owner decision pending
 
 **Production evidence.** Mark ran the [single-person release](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/kenaz.py) for Kenaz, father of Othniel, older adult v001 (Joshua 15:17). The operator verified the retired writer, epoch 1 authority, IAM and four enabled routes before dispatch. At 20:33:25 UTC the job was recorded, the one attempt was stored and its allowance was spent. The monitor verified eight S3 versions and exported the pending owner comparison. The job took 52 seconds from creation to recording, including 41.567 seconds at the provider. Two approximate in-flight counts were still positive on the final sample. No later queue readback is claimed.

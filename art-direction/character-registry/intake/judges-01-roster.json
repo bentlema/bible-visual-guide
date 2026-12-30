@@ -1,0 +1,66 @@
+[
+  {
+    "identity": "judges/adonibezek",
+    "stage_id": "adult",
+    "reference": "Judges 1:5",
+    "subject_direction": "Paint Adonibezek alone in middle age, alert and self-possessed. Give him a broad face, a low hairline, deep-set dark eyes and a close black beard threaded with grey at the corners. A crease cuts across one lifted eyebrow.",
+    "setting_direction": "Use an aubergine wool mantle with a narrow clay-red woven edge and a faint wash of tawny hill country. Show him before his capture, with no wounds or insignia.",
+    "composition": "Let the near shoulder fill the lower left and turn the face a little toward the viewer’s right. Use raking light to bring out the brow and cheek plane. Keep the hands outside the frame."
+  },
+  {
+    "identity": "judges/man-of-luz",
+    "stage_id": "adult",
+    "reference": "Judges 1:24",
+    "subject_direction": "Paint the unnamed man who showed the way into Bethel, alone as a wiry adult. A high forehead, deep olive-brown skin, fine straight brows, a slender nose and uneven dark stubble distinguish him. Let a few loose strands of hair escape his headcloth.",
+    "setting_direction": "Dress him in a faded flax tunic and a sand-coloured headcloth loosely knotted behind the neck. A pale sunlit stone wall dissolves into paper behind him.",
+    "composition": "View his face in three-quarter profile toward the viewer’s left. His eyes turn cautiously back toward us. Leave space above the knot and work a cool reflected shadow beneath the jaw."
+  },
+  {
+    "identity": "judges/chushanrishathaim",
+    "stage_id": "adult",
+    "reference": "Judges 3:8",
+    "subject_direction": "Paint Chushanrishathaim, king of Mesopotamia, alone as a mature adult with a long curved nose, a high crown of thick dark curls, a full square-ended beard and steady amber-brown eyes. Give his face warm copper tones and a thoughtful, reserved expression.",
+    "setting_direction": "Layer a deep lapis wrap over a cream tunic with a narrow ochre woven border. Suggest a shaded earthen courtyard with muted gold light. Keep dress restrained, with no ceremonial crown or emblems.",
+    "composition": "Set him almost frontal with his chin slightly lowered and the shoulders angled away. Shape the curls in bold groups, picking out individual hairs where they catch the light."
+  },
+  {
+    "identity": "judges/eglon-king-of-moab",
+    "stage_id": "adult",
+    "reference": "Judges 3:17",
+    "subject_direction": "Paint Eglon, king of Moab, alone in mature adulthood. Show a very heavy man with broad shoulders, a full round face, fleshy cheeks, a wide neck, softly hooded eyes, receding wavy hair and a short pepper-grey beard. Give him an attentive, dignified expression without caricature.",
+    "setting_direction": "Lay a dark green mantle in generous folds over warm saffron linen. Suggest the cool shade of an upper room and a patch of pale reflected daylight.",
+    "composition": "Use a gentle turn toward the viewer’s left and frame enough shoulder width to convey his build. Reserve the finest lines for his eyes and let the lower folds fade into the paper."
+  },
+  {
+    "identity": "judges/ehud-son-of-gera",
+    "stage_id": "adult",
+    "reference": "Judges 3:15",
+    "subject_direction": "Paint Ehud son of Gera alone, an adult Benjamite in his prime. Give him a triangular face narrowing to a firm chin, closely cropped brown-black waves, a short neat beard, warm brown skin and black-brown eyes set beneath arched brows. His expression is composed and watchful.",
+    "setting_direction": "Use a simple iron-blue shoulder cloth over coarse pale linen. Let the distant hills near Gilgal read through a few cool grey-green washes.",
+    "composition": "Lift the left shoulder a little and turn his face toward the viewer’s right, his gaze just past us. Keep hands and weapons outside the portrait. Catch a thin rim of light along the temple."
+  },
+  {
+    "identity": "judges/shamgar-son-of-anath",
+    "stage_id": "adult",
+    "reference": "Judges 3:31",
+    "subject_direction": "Paint Shamgar son of Anath alone as a sturdy adult, with a thick sun-browned neck, prominent cheekbones, a wide nose with a gently flattened bridge, large warm eyes, a tangled dark beard and short windblown curls. Give him a small, weary smile.",
+    "setting_direction": "Use an unbleached woven tunic beneath a worn russet-brown wrap. Behind him suggest dry stubble and hills with a few transparent ochre strokes. Keep farm tools out of frame.",
+    "composition": "Pose him squarely at eye level with his head tipped slightly to one side. Break the outline of the near shoulder with dry brush and leave flecks of bare paper on the sunlit cheek."
+  },
+  {
+    "identity": "judges/deborah-prophetess",
+    "stage_id": "adult",
+    "reference": "Judges 4:4",
+    "subject_direction": "Paint Deborah the prophetess and judge alone, a mature woman with a long oval face, warm umber skin, strong level brows, fine lines beside widely spaced brown eyes and dark hair silvering at the temples. Show concentrated attention, as though listening before giving judgment.",
+    "setting_direction": "Set a loosely draped indigo veil over a muted pomegranate wrap and undyed linen. Hint at palm fronds in a restrained wash of green and gold behind her.",
+    "composition": "Let the shoulders turn toward the viewer’s right and the face turn back almost frontally. Keep her eyes level and luminous. Suggest the veil’s weave along one fold only."
+  },
+  {
+    "identity": "judges/jael-wife-of-heber",
+    "stage_id": "adult",
+    "reference": "Judges 4:17",
+    "subject_direction": "Paint Jael, wife of Heber the Kenite, alone as an adult woman with a compact build, a broad jaw, warm bronze skin, a few fine freckles, deep brown almond-shaped eyes and thick black hair braided back from the temples. Let resolve show in her stillness.",
+    "setting_direction": "Choose a weathered ochre headcloth tied low, a smoky teal wrap and natural flax at the collar. Suggest the shaded edge of a dark woven tent, without tools or violence.",
+    "composition": "Show her at a three-quarter angle looking out toward the viewer’s left. Contrast the clear light on her cheek with soft reflected warmth under the headcloth and dissolve the lower wrap into the wash."
+  }
+]

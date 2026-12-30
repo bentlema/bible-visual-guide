@@ -1,0 +1,729 @@
+{
+  "chapters": {
+    "11": {
+      "verses": 40,
+      "review": "Jephthah’s parentage, expulsion and recall identify his family and the Ammonite ruler. His answer recalls earlier kings. Keep the identity of the king of Moab in 11:17 open. The elders, messengers, brothers, companions and mourners are groups. Chemosh is a deity. The vow and the daughter’s return do not require reconstructing a scene."
+    },
+    "12": {
+      "verses": 15,
+      "review": "Jephthah judges six years. The Shibboleth exchange describes a repeated test of fugitives. Ibzan, Elon and Abdon follow. Hillel is named in Abdon’s descent. Keep Ibzan’s sons, daughters and daughters brought from abroad and Abdon’s sons and nephews as groups."
+    },
+    "13": {
+      "verses": 25,
+      "review": "Manoah of Zorah and his wife each speak. The angel of the LORD is the visitor she describes as a man of God. Exclude the visitor from human portraits. Their son Samson is named at birth. Preserve the Nazarite instruction and the move from childhood into adulthood."
+    },
+    "14": {
+      "verses": 20,
+      "review": "Samson and his parents visit Timnath. Preserve the woman’s identity through the marriage and the next chapter. The companion who receives her is individually distinguished from the thirty companions. The men of Ashkelon remain a group."
+    },
+    "15": {
+      "verses": 20,
+      "review": "The Timnite speaks and mentions the younger sister. His daughter and her new husband are the pair from the feast. Judah’s three thousand men and the Philistine forces remain groups. The account closes with Samson’s twenty years as judge."
+    },
+    "16": {
+      "verses": 31,
+      "review": "Distinguish the woman of Gaza and Delilah from the wife at Timnath. Retain the man called to shave Samson and the lad who guides him. The lords, ambushers, crowd and household are groups. Dagon is a deity. The closing twenty years repeat the duration in 15:20."
+    },
+    "17": {
+      "verses": 13,
+      "review": "Micah of mount Ephraim, his mother, the founder and one of his sons have distinct roles. The young Levite succeeds the son as priest. His possible connection to Jonathan requires review alongside 18:30."
+    },
+    "18": {
+      "verses": 31,
+      "review": "Follow the hired priest to Laish and preserve the genealogy in 18:30 as printed. The five scouts, six hundred armed men, neighbors, inhabitants and priestly sons are groups. The city receives the name of Dan, a son of Israel."
+    },
+    "19": {
+      "verses": 30,
+      "review": "The traveling Levite, his concubine, her father, the servant, their host in Gibeah and the host’s daughter are six individuals. The mob remains a group. Preserve the women’s separate identities. Any portraits require dignified, nonviolent treatment."
+    },
+    "20": {
+      "verses": 48,
+      "review": "The Levite’s account concerns the woman from chapter 19. Phinehas stands before the ark and his ancestry is explicit. Preserve the priest’s identity without inferring an age from chapter order. The assembly, messengers, slingers, ambush and survivors remain groups."
+    },
+    "21": {
+      "verses": 25,
+      "review": "The oath, survivors of Benjamin, women from Jabeshgilead, dancers at Shiloh, elders and relatives supply no newly distinguishable individual. The singular terms apply to members of groups. The closing absence of a king introduces no ruler."
+    }
+  },
+  "reused": {
+    "genesis/benammi": {
+      "wording": "Ammon",
+      "anchors": [
+        "11:4",
+        "11:5",
+        "11:6",
+        "11:8",
+        "11:9",
+        "11:12",
+        "11:13",
+        "11:14",
+        "11:15",
+        "11:27",
+        "11:28",
+        "11:29",
+        "11:30",
+        "11:31",
+        "11:32",
+        "11:33",
+        "11:36",
+        "12:1",
+        "12:2",
+        "12:3"
+      ],
+      "note": "The children of Ammon are a people. Preserve the ancestral association at Genesis 19:38. Their king is an individual in his own right."
+    },
+    "numbers/gilead-son-of-machir": {
+      "wording": "Gilead",
+      "anchors": [
+        "11:5",
+        "11:7",
+        "11:8",
+        "11:9",
+        "11:10",
+        "11:11",
+        "11:29",
+        "12:4",
+        "12:5",
+        "12:7",
+        "20:1"
+      ],
+      "note": "Tribal or territorial uses of the ancestral name. The father named in 11:1–2 has his own record."
+    },
+    "genesis/moab": {
+      "wording": "Moab",
+      "anchors": [
+        "11:15",
+        "11:17",
+        "11:18",
+        "11:25"
+      ],
+      "note": "The territory and its people are distinct from the individual rulers mentioned in Jephthah’s answer."
+    },
+    "genesis/esau": {
+      "wording": "Edom",
+      "anchors": [
+        "11:17",
+        "11:18"
+      ],
+      "note": "Ancestral name for the land and kingdom. The king at Kadesh has his own identity."
+    },
+    "numbers/king-of-edom-at-kadesh": {
+      "wording": "king of Edom",
+      "anchors": [
+        "11:17"
+      ],
+      "note": "Jephthah recalls the refusal of passage at Kadesh in Numbers 20:14–21."
+    },
+    "numbers/sihon-king-of-the-amorites": {
+      "wording": "Sihon",
+      "anchors": [
+        "11:19",
+        "11:20",
+        "11:21"
+      ],
+      "note": "The ruler of Heshbon who fought Israel at Jahaz. Compare Numbers 21:21–24."
+    },
+    "numbers/balak-son-of-zippor": {
+      "wording": "Balak",
+      "anchors": [
+        "11:25"
+      ],
+      "note": "King of Moab named in the subsequent comparison. Preserve the separate question at 11:17."
+    },
+    "numbers/zippor-father-of-balak": {
+      "wording": "Zippor",
+      "anchors": [
+        "11:25"
+      ],
+      "note": "Father of Balak. Compare Numbers 22:2."
+    },
+    "genesis/manasseh": {
+      "wording": "Manasseh",
+      "anchors": [
+        "11:29"
+      ],
+      "note": "Ancestral name of the territory along Jephthah’s route. The occurrence in Jonathan’s lineage remains separate."
+    },
+    "genesis/ephraim": {
+      "wording": "Ephraim",
+      "anchors": [
+        "12:1",
+        "12:4",
+        "12:15",
+        "17:1",
+        "17:8",
+        "18:2",
+        "18:13",
+        "19:1",
+        "19:16",
+        "19:18"
+      ],
+      "note": "Ancestral name in tribal references and the hill country. No appearance by Joseph’s son."
+    },
+    "genesis/zebulun": {
+      "wording": "Zebulun",
+      "anchors": [
+        "12:12"
+      ],
+      "note": "Country of Zebulun. Distinguish the later judge Elon from Zebulun’s son of that name."
+    },
+    "genesis/dan": {
+      "wording": "Dan",
+      "anchors": [
+        "13:25",
+        "18:2",
+        "18:16",
+        "18:22",
+        "18:23",
+        "18:25",
+        "18:26",
+        "18:29",
+        "18:30"
+      ],
+      "note": "The text identifies Dan as the father after whom the city was named. Elsewhere the name also describes the tribe or a location."
+    },
+    "genesis/judah": {
+      "wording": "Judah",
+      "anchors": [
+        "15:9",
+        "15:10",
+        "15:11",
+        "17:7",
+        "18:12",
+        "20:18"
+      ],
+      "note": "Ancestral name applied to the land, family and tribe, including the force chosen to go up first."
+    },
+    "genesis/jacob": {
+      "wording": "Israel",
+      "anchors": [
+        "18:29"
+      ],
+      "note": "Dan’s father, Israel. The people elsewhere in this section are a collective."
+    },
+    "genesis/benjamin": {
+      "wording": "Benjamin",
+      "anchors": [
+        "19:14",
+        "20:3",
+        "20:4",
+        "20:10",
+        "20:12",
+        "20:13",
+        "20:14",
+        "20:15",
+        "20:17",
+        "20:18",
+        "20:20",
+        "20:21",
+        "20:23",
+        "20:24",
+        "20:25",
+        "20:28",
+        "20:30",
+        "20:31",
+        "20:32",
+        "20:35",
+        "20:36",
+        "20:39",
+        "20:41",
+        "20:44",
+        "20:46",
+        "20:48",
+        "21:1",
+        "21:6",
+        "21:13",
+        "21:14",
+        "21:15",
+        "21:16",
+        "21:17",
+        "21:18",
+        "21:20",
+        "21:21",
+        "21:23"
+      ],
+      "note": "Tribal and territorial uses, including the expressions of brotherhood in the civil conflict."
+    },
+    "exodus/phinehas-son-of-eleazar": {
+      "wording": "Phinehas",
+      "anchors": [
+        "20:28"
+      ],
+      "note": "The priest before the ark. Preserve his line through Eleazar and Aaron. Verify the appropriate life stage separately."
+    },
+    "exodus/eleazar": {
+      "wording": "Eleazar",
+      "anchors": [
+        "20:28"
+      ],
+      "note": "The father of Phinehas in the priestly genealogy."
+    },
+    "exodus/aaron": {
+      "wording": "Aaron",
+      "anchors": [
+        "20:28"
+      ],
+      "note": "Father of Eleazar and grandfather of Phinehas."
+    }
+  },
+  "candidates": {
+    "jephthah": {
+      "name": "Jephthah the Gileadite",
+      "wording": "Jephthah",
+      "anchors": [
+        "11:1",
+        "11:2",
+        "11:3",
+        "11:5",
+        "11:6",
+        "11:7",
+        "11:8",
+        "11:9",
+        "11:10",
+        "11:11",
+        "11:12",
+        "11:13",
+        "11:14",
+        "11:15",
+        "11:28",
+        "11:29",
+        "11:30",
+        "11:32",
+        "11:34",
+        "11:40",
+        "12:1",
+        "12:2",
+        "12:4",
+        "12:7"
+      ],
+      "note": "The son of Gilead and an unnamed woman. His half brothers expelled him. He became captain and judge. Pin his parents’ likenesses before deriving family traits.",
+      "stage_id": "adult"
+    },
+    "mother-of-jephthah": {
+      "name": "Mother of Jephthah",
+      "wording": "an harlot",
+      "anchors": [
+        "11:1"
+      ],
+      "note": "Scripture distinguishes Jephthah’s mother from the woman whose sons expelled him. Her name and age are unstated.",
+      "stage_id": "adult"
+    },
+    "gilead-father-of-jephthah": {
+      "name": "Gilead, father of Jephthah",
+      "wording": "Gilead",
+      "anchors": [
+        "11:1",
+        "11:2"
+      ],
+      "note": "Father of Jephthah and the sons of his wife. Keep him separate from the region and the earlier Gilead son of Machir in Numbers 26:29.",
+      "stage_id": "older-adult"
+    },
+    "wife-of-gilead": {
+      "name": "Wife of Gilead, father of Jephthah",
+      "wording": "Gilead’s wife",
+      "anchors": [
+        "11:2"
+      ],
+      "note": "Mother of the sons who dispute Jephthah’s inheritance. The text distinguishes her from his mother.",
+      "stage_id": "adult"
+    },
+    "king-of-ammon-in-jephthahs-day": {
+      "name": "King of the children of Ammon in Jephthah’s day",
+      "wording": "king of the children of Ammon",
+      "anchors": [
+        "11:12",
+        "11:13",
+        "11:14",
+        "11:28"
+      ],
+      "note": "The unnamed king answers the messengers about disputed land at 11:13. No parent’s name or prior likeness is given.",
+      "stage_id": "adult"
+    },
+    "daughter-of-jephthah": {
+      "name": "Jephthah’s only daughter",
+      "wording": "daughter",
+      "anchors": [
+        "11:34",
+        "11:35",
+        "11:40"
+      ],
+      "note": "His only child meets him with timbrels and dances. Her age is unstated. Verify stage and paternal continuity before selecting her.",
+      "stage_id": "young-adult"
+    },
+    "ibzan": {
+      "name": "Ibzan of Bethlehem",
+      "wording": "Ibzan",
+      "anchors": [
+        "12:8",
+        "12:10"
+      ],
+      "note": "Judge for seven years. The households of his children inform the older appearance. The text gives no age or parents.",
+      "stage_id": "older-adult"
+    },
+    "elon-the-judge": {
+      "name": "Elon the Zebulonite",
+      "wording": "Elon",
+      "anchors": [
+        "12:11",
+        "12:12"
+      ],
+      "note": "Judge for ten years. Distinguish the judge from Elon the Hittite and the much earlier son of Zebulun. No parents are named.",
+      "stage_id": "adult"
+    },
+    "abdon-the-pirathonite": {
+      "name": "Abdon the Pirathonite",
+      "wording": "Abdon",
+      "anchors": [
+        "12:13",
+        "12:15"
+      ],
+      "note": "Judge for eight years. His forty sons and thirty nephews are counted collectively. Preserve Hillel as his father for a later family study.",
+      "stage_id": "older-adult"
+    },
+    "hillel-the-pirathonite": {
+      "name": "Hillel, father of Abdon",
+      "wording": "Hillel",
+      "anchors": [
+        "12:13",
+        "12:15"
+      ],
+      "note": "Named as the father of the judge. His own parents and age are unstated. Preserve a family reference for his son.",
+      "stage_id": "older-adult"
+    },
+    "manoah": {
+      "name": "Manoah of Zorah",
+      "wording": "Manoah",
+      "anchors": [
+        "13:2",
+        "13:8",
+        "13:9",
+        "13:11",
+        "13:12",
+        "13:13",
+        "13:15",
+        "13:16",
+        "13:17",
+        "13:19",
+        "13:20",
+        "13:21",
+        "13:22",
+        "16:31"
+      ],
+      "note": "The Danite who prays for instruction. His own father and mother are unnamed. Preserve an adult likeness before the birth and an older stage for the visit to Timnath.",
+      "stage_id": "adult"
+    },
+    "wife-of-manoah": {
+      "name": "Wife of Manoah, mother of Samson",
+      "wording": "wife",
+      "anchors": [
+        "13:2",
+        "13:11",
+        "13:19",
+        "13:20",
+        "13:21",
+        "13:22",
+        "13:23"
+      ],
+      "note": "She receives the announcement and reasons with her husband. Her own parents are unnamed. Preserve her adult likeness for Samson’s family continuity.",
+      "stage_id": "adult"
+    },
+    "samson": {
+      "name": "Samson, son of Manoah",
+      "wording": "Samson",
+      "anchors": [
+        "13:24",
+        "14:1",
+        "14:3",
+        "14:5",
+        "14:7",
+        "14:10",
+        "14:12",
+        "14:15",
+        "14:16",
+        "14:20",
+        "15:1",
+        "15:3",
+        "15:4",
+        "15:6",
+        "15:7",
+        "15:10",
+        "15:11",
+        "15:12",
+        "15:16",
+        "16:1",
+        "16:2",
+        "16:3",
+        "16:6",
+        "16:7",
+        "16:9",
+        "16:10",
+        "16:12",
+        "16:13",
+        "16:14",
+        "16:20",
+        "16:23",
+        "16:25",
+        "16:26",
+        "16:27",
+        "16:28",
+        "16:29",
+        "16:30"
+      ],
+      "note": "Preserve one person from birth through adulthood. Use both parents for resemblance. Distinguish the seven locks, shaving, blindness and regrowth in chapter 16. The first adult portrait would precede the capture.",
+      "stage_id": "adult"
+    },
+    "timnite-wife-of-samson": {
+      "name": "Samson’s wife at Timnath",
+      "wording": "Samson’s wife",
+      "anchors": [
+        "14:15",
+        "14:16",
+        "14:20"
+      ],
+      "note": "The woman of 14:1 is given to his companion and appears again in 15:1–6. Retain her father and younger sister as distinct family members. Confirm age before any portrait.",
+      "stage_id": "young-adult"
+    },
+    "timnite-father-in-law-of-samson": {
+      "name": "Father of Samson’s wife at Timnath",
+      "wording": "her father",
+      "anchors": [
+        "15:1",
+        "15:2",
+        "15:6"
+      ],
+      "note": "The Timnite is the father of both sisters. He speaks to Samson at wheat harvest.",
+      "stage_id": "older-adult"
+    },
+    "companion-of-samson": {
+      "name": "Samson’s companion at Timnath",
+      "wording": "his companion",
+      "anchors": [
+        "14:20",
+        "15:6"
+      ],
+      "note": "One friend receives Samson’s wife. He is individually distinguishable among the companions.",
+      "stage_id": "adult"
+    },
+    "woman-of-gaza": {
+      "name": "Woman Samson visits in Gaza",
+      "wording": "an harlot",
+      "anchors": [
+        "16:1"
+      ],
+      "note": "A single unnamed woman at Gaza before the account of Delilah. Retain a distinct identity with an age and dignity review before any portrait.",
+      "stage_id": "adult"
+    },
+    "delilah": {
+      "name": "Delilah of the valley of Sorek",
+      "wording": "Delilah",
+      "anchors": [
+        "16:4",
+        "16:6",
+        "16:10",
+        "16:12",
+        "16:13",
+        "16:18"
+      ],
+      "note": "Samson loves her and the Philistine lords approach her. Her parents, nationality and appearance are unstated.",
+      "stage_id": "adult"
+    },
+    "man-called-by-delilah": {
+      "name": "Man Delilah calls to shave Samson",
+      "wording": "a man",
+      "anchors": [
+        "16:19"
+      ],
+      "note": "The man who shaves the seven locks is individuated. His occupation and affiliation are unspecified.",
+      "stage_id": "adult"
+    },
+    "lad-guiding-samson": {
+      "name": "Lad holding Samson’s hand",
+      "wording": "the lad",
+      "anchors": [
+        "16:26"
+      ],
+      "note": "He guides Samson at the pillars. The exact age is unstated. Require age review before any likeness.",
+      "stage_id": "child"
+    },
+    "micah-of-mount-ephraim": {
+      "name": "Micah of mount Ephraim",
+      "wording": "Micah",
+      "anchors": [
+        "17:1",
+        "17:4",
+        "17:5",
+        "17:8",
+        "17:9",
+        "17:10",
+        "17:12",
+        "17:13",
+        "18:2",
+        "18:3",
+        "18:4",
+        "18:13",
+        "18:15",
+        "18:18",
+        "18:22",
+        "18:23",
+        "18:26",
+        "18:27",
+        "18:31"
+      ],
+      "note": "The son who restores the money, hires a Levite and pursues the Danites. Keep him distinct from later namesakes. Wait for his mother’s approved likeness.",
+      "stage_id": "adult"
+    },
+    "mother-of-micah": {
+      "name": "Mother of Micah of mount Ephraim",
+      "wording": "his mother",
+      "anchors": [
+        "17:2",
+        "17:3",
+        "17:4"
+      ],
+      "note": "She receives the silver back and gives part to the founder. No parents of her own are named. Preserve an older likeness as a reference for Micah.",
+      "stage_id": "older-adult"
+    },
+    "founder-of-micahs-images": {
+      "name": "Founder who made Micah’s images",
+      "wording": "the founder",
+      "anchors": [
+        "17:4"
+      ],
+      "note": "This unnamed craftsman receives silver from Micah’s mother and makes the images.",
+      "stage_id": "adult"
+    },
+    "son-of-micah-consecrated-as-priest": {
+      "name": "Son Micah consecrates as priest",
+      "wording": "one of his sons",
+      "anchors": [
+        "17:5"
+      ],
+      "note": "The son serving before the hired Levite is distinguishable from the other sons. Verify age and continuity with Micah before selection.",
+      "stage_id": "young-adult"
+    },
+    "levite-at-gibeah": {
+      "name": "Levite traveling through Gibeah",
+      "wording": "Levite",
+      "anchors": [
+        "19:1",
+        "20:4"
+      ],
+      "note": "Husband of the woman from Bethlehemjudah and speaker at the assembly. The narrative supplies no personal name or connection to Micah’s priest.",
+      "stage_id": "adult"
+    },
+    "concubine-from-bethlehemjudah": {
+      "name": "Woman from Bethlehemjudah traveling with the Levite",
+      "wording": "concubine",
+      "anchors": [
+        "19:1",
+        "19:2",
+        "19:9",
+        "19:10",
+        "19:24",
+        "19:25",
+        "19:27",
+        "19:29",
+        "20:4",
+        "20:5",
+        "20:6"
+      ],
+      "note": "The daughter who returns to her father and the woman in the Levite’s report are the same person. Require age, family and sensitive subject review before any portrait.",
+      "stage_id": "adult"
+    },
+    "father-of-concubine-from-bethlehemjudah": {
+      "name": "Father of the woman from Bethlehemjudah",
+      "wording": "damsel’s father",
+      "anchors": [
+        "19:4",
+        "19:5",
+        "19:6",
+        "19:8",
+        "19:9"
+      ],
+      "note": "The Levite’s father in law offers hospitality in Bethlehemjudah. Distinguish him from the later host at Gibeah.",
+      "stage_id": "older-adult"
+    },
+    "servant-of-levite-at-gibeah": {
+      "name": "Servant of the traveling Levite",
+      "wording": "servant",
+      "anchors": [
+        "19:3",
+        "19:9",
+        "19:11",
+        "19:13"
+      ],
+      "note": "He suggests lodging in Jebus. The young man in 19:19 is the accompanying servant. Confirm age separately.",
+      "stage_id": "young-adult"
+    },
+    "old-man-of-gibeah": {
+      "name": "Old man who hosts the travelers at Gibeah",
+      "wording": "old man",
+      "anchors": [
+        "19:16",
+        "19:17",
+        "19:20",
+        "19:22"
+      ],
+      "note": "An older field worker from mount Ephraim sojourning in Gibeah. Father of the maiden in 19:24.",
+      "stage_id": "older-adult"
+    }
+  },
+  "holds": {
+    "younger-sister-at-timnath": {
+      "wording": "younger sister",
+      "anchors": [
+        "15:2"
+      ],
+      "reason": "The father mentions a second daughter. Preserve her relationship and defer a likeness until life stage and family continuity are reviewed."
+    },
+    "levite-hired-by-micah": {
+      "wording": "Levite",
+      "anchors": [
+        "17:7",
+        "17:9",
+        "17:10",
+        "17:11",
+        "17:12",
+        "17:13",
+        "18:3",
+        "18:15"
+      ],
+      "reason": "The young Levite goes with the Danites in 18:19–27. Review the identification with Jonathan in 18:30 before issuing a distinct likeness. Keep the traveling Levite of 19:1 separate."
+    },
+    "jonathan-son-of-gershom": {
+      "wording": "Jonathan",
+      "anchors": [
+        "18:30"
+      ],
+      "reason": "Named priest for Dan with his sons. Resolve continuity with Micah’s hired priest first. Retain the genealogy as printed in the PCE."
+    },
+    "gershom-son-of-manasseh": {
+      "wording": "Gershom",
+      "anchors": [
+        "18:30"
+      ],
+      "reason": "Jonathan’s father. The PCE names Manasseh in this descent. Do not assign the child likeness of Moses’ son Gershom by name alone."
+    },
+    "manasseh-in-jonathans-line": {
+      "wording": "Manasseh",
+      "anchors": [
+        "18:30"
+      ],
+      "reason": "The PCE names Manasseh in the priestly line. Preserve the reading. Resolve identity before linking to Joseph’s son or another profile."
+    },
+    "daughter-of-host-at-gibeah": {
+      "wording": "my daughter a maiden",
+      "anchors": [
+        "19:24"
+      ],
+      "reason": "The old man’s daughter is a separate individual from the traveler. Preserve her father and defer depiction pending age, family and sensitive subject review."
+    },
+    "moabite-ruler-at-kadesh": {
+      "wording": "king of Moab",
+      "anchors": [
+        "11:17"
+      ],
+      "reason": "The unnamed ruler refuses passage. Balak is named in the later comparison at 11:25. Resolve before linking either to Balak or the former ruler in Numbers 21:26."
+    }
+  }
+}
