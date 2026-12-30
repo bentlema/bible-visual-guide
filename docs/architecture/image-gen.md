@@ -1,6 +1,6 @@
 # A queue for each step of image production
 
-**Current scope · December 30, 2026.** [Judges intake](#continuous-guide-intake) uses the deployed four queues. The operator verified the Kenaz v001 approval and dispatched 24 Judges requests. See the [latest handoff](../CURRENT-HANDOFF.md) for the last observed state. Keep the legacy writer retired and the web dashboard deferred.
+**Current scope · December 30, 2026.** [Judges intake](#continuous-guide-intake) uses the deployed four queues. The operator verified the Kenaz v001 approval and all 24 recorded Judges portraits. The three owner decision files await live confirmation. See the [latest handoff](../CURRENT-HANDOFF.md) for the last observed state. Keep the legacy writer retired and the web dashboard deferred.
 
 **December 30, 2026 · Production ownership transferred.** The legacy writer is retired. The [handoff](../CURRENT-HANDOFF.md) records the verified image-gen writer and audit at epoch 1. The existing private render deployment handles the first production roster. The [Kenaz release](#release-and-monitor-kenaz) reached owner review. The one allowed attempt is spent.
 
@@ -204,6 +204,8 @@ flowchart TD
 ```
 
 The immediate dispatch path works with the existing workers. A separate optional schedule recovers missed initial sends for the current active feed. It cannot approve profiles, add slots or select new people. The operator plans the next feed while the previous sheets await decisions. Held versions stay out of selection, and the existing worker checks live identity holds again before spending. When a feed expires the dispatcher stops submitting work. Reconcile unreserved or uncertain work explicitly.
+
+Diagram review — The three comparisons reached the private decision step. Checked all 24 identities, image digests and versions against the supplied choices. The private service trace now reports completion. The observed overlap between rosters follows the existing worker and review arrows. The proposed dashboard remains separate.
 
 Diagram review — Checked the live dispatch against the feed diagram and the Kenaz approval against the private decision path. The service trace records these milestones. No sender, worker, queue or permission changed. The overview and proposed production views still apply.
 

@@ -1,6 +1,6 @@
 # Visual Bible Guide engineering guide
 
-**Production writer verified · December 30, 2026.** The [handoff](../CURRENT-HANDOFF.md) confirms terminal retirement of the hourly Coordinator and exclusive ownership by image-gen at epoch 1. The operator verified the [Kenaz v001](image-gen.md#release-and-monitor-kenaz) approval and sent all 24 [Judges requests](image-gen.md#continuous-guide-intake). Monitor the existing release. Keep the HTML decision workflow. The old roster, system map and recovery directions below describe the preserved legacy system. Keep the schedule paused.
+**Production writer verified · December 30, 2026.** The [handoff](../CURRENT-HANDOFF.md) confirms terminal retirement of the hourly Coordinator and exclusive ownership by image-gen at epoch 1. The operator verified the [Kenaz v001](image-gen.md#release-and-monitor-kenaz) approval and verified all 24 [Judges portraits](image-gen.md#continuous-guide-intake). Reconcile the three private decision files with the live ledger. Keep the HTML decision workflow. The old roster, system map and recovery directions below describe the preserved legacy system. Keep the schedule paused.
 
 The project turns the immutable KJV Pure Cambridge Edition into an illustrated reading collection. Portraits establish continuity for future scenes. A successful upload proves storage, an independent receipt proves which bytes were saved, and Mark Bentley decides whether a likeness may be used.
 

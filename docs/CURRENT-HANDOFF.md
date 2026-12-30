@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 · 22:25:26 UTC · Judges 01–03 recorded, owner choices ready to file
+
+**Final operator report.** All 24 v001 portraits from the [frozen inventory](https://github.com/bentlema/bible-visual-guide/commit/bda269870ea1f1c98fc02b7df39acc9952c084c7) reached `recorded` with 24 stored attempts. Each of the three grants reached zero. The [monitor](https://github.com/bentlema/terraform/blob/40d0f52e88d486cce62cba4b4d890ba233ea663d/aws/render/judges.py) verified 57 exact object versions per sheet, 171 in total. No holds, blocks, unconfirmed sends or nonempty queues appeared in the final sample. Judges 02 recorded a portrait before Judges 01 completed. The first job creation to last recording took 629 seconds, or 2.29 portraits per minute.
+
+**Art review.** Mark chose approve on all 24 v001 portraits. The three decision files matched the supplied comparisons, including each embedded PNG digest, job, version, order and sheet pin digest. The assistant independently reviewed the three comparisons and recommends keeping all 24. Eglon's scale, Deborah's attentive gaze and the worried expression of Sisera's mother read well. Manoah and his wife have distinct features for future continuity. Vary gaze and head angle in subsequent portraits. Keep the current versions intact.
+
+**Next action.** All three sheets still showed `pending` at this checkpoint. Plan against the live ledger and exact S3 versions, record Mark's three decision files separately and verify three `decided` sheets with all per-version choices. Keep both parents unavailable as likeness references for Samson until their approvals are confirmed. Do not repeat the release, repurchase, reapprove Kenaz or restart the legacy Coordinator. Keep all prior holds and the narrative publication gate. Continue independent inventory at Ruth 1.
+
 ## December 30, 2026 · 22:15:08 UTC · Kenaz approved and Judges 01–03 submitted
 
 **Kenaz.** Both the plan and the release checked the saved owner decision for Kenaz, father of Othniel, older adult v001. The sheet was `decided` with `approve` for that exact portrait. The image, metadata and decision digests matched. Preserve the original and its decision. No further Kenaz write is due.
