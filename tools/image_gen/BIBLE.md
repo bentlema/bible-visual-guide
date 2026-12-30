@@ -34,3 +34,21 @@ Use `preview(commit, scope, person_id)` for one request in Python. The subject c
 At [23dc900a](https://github.com/bentlema/bible-visual-guide/commit/23dc900ac51eb0305d4508b43613596922c4b085), all 16 CLI previews matched the [existing producer](../../scripts/series_producer.py) byte for byte on prompt text. All eight available charge prompt hashes matched. Both packets retained their roster and ten derivative names. Three family links survived. Achsah's 955-byte prompt includes Caleb's gently angled brows. Bohan's note preserves uncertainty about his generation. The visual pin check was tested with synthetic metadata.
 
 These are read-only previews, including for already charged portraits. The sandbox rejects this project. No preview reserves a call, infers a likeness decision or proves visual quality. Before enabling a real producer, reconcile both live manifests, holds, attempt history, budgets and [publication evidence](../../docs/S3-SERIES.md). Keep [owner decisions](../../docs/REVIEW-BACKLOG.md) separate from technical completion. Confirm labeled sheet and family comparisons against exact pixels before cutover.
+
+## Paused portrait history
+
+The [offline exporter](guide_history.py) reads the portrait records at [the production stop](https://github.com/bentlema/bible-visual-guide/commit/8c7dedcabb49df553b56542a2ec112ed81a05d3b) plus [one later owner decision](../../production/portraits/keys/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/owner-decisions.json). It pins all 945 baseline metadata files as a sorted path and SHA-256 index, then checks the new approval separately. Use a fresh checkout of this migration revision and a new private output path outside Git. It needs no network, image downloads, AWS credentials or model access.
+
+```bash
+umask 077
+D="$(mktemp -d "$HOME/portrait-history.XXXXXXXX")"
+python3 -I -B tools/image_gen/guide_history.py "$D/history.json"
+```
+
+Expected SHA-256 is `66b94687f8a92e97a9160b38ebd4dd093ab2320f2d25d8a4ccdcadc6c8b62cba`. The [handoff](../../docs/CURRENT-HANDOFF.md) gives the counts. The private [storage adapter](https://github.com/bentlema/terraform/pull/16) checks the same digest before writing anything.
+
+- Person records preserve book occurrences, reference links, design versions where present, identity holds and the single current approved version. The six-book registry still includes people who have no original.
+- A version points to an immutable original, its source and any decision evidence. Old Git paths resolve through the migration shards. Later receipts bind bucket, key, version ID, size and digest. No fresh S3 verification is implied.
+- Keep historical comparison receipts as evidence. An old pending flag within a receipt records the state at creation. Use the exact version's later decision for likeness status. Group art never creates a person.
+- Retain failed assignments, retired zero-call work, superseded charges and recovery evidence. Evi and Rekem retain separate replacement dispatches against existing charge slots. Counts of these records cannot establish billed calls.
+- The export is metadata only and cannot be submitted as a roster. Never infer production eligibility from a missing portrait, an old approval, an unresolved call or a partially imported snapshot.

@@ -46,3 +46,7 @@ Trial [continuous queue workers and per-job checkpoints](image-gen.md) apart fro
 ## December 30, 2026 · Pause the legacy writer during migration
 
 Mark chose a production gap over continued hourly dispatch. Leave the schedule disabled and retain the [last verified checkpoint](../CURRENT-HANDOFF.md). An idle lock is still owned. Keep both production heads unchanged for recovery. Compare the [ordered roster previews](../../tools/image_gen/BIBLE.md) with existing receipts, approvals and holds off the production path. Any handover requires reconciliation of legacy ownership and spent identities before a single new writer is enabled.
+
+## December 30, 2026 · Import historical decisions by exact version
+
+Join historical paths to immutable S3 versions using the migration inventory. Verify direct S3 receipts and require agreement on person, original bytes, hash and source pin. Keep owner decisions on the specific likeness, identity holds on the person and failed attempts on the original assignment or charge. This lets a newer likeness be approved while a previous one remains held. The cost is a separate [frozen export](../../tools/image_gen/BIBLE.md#paused-portrait-history) and readback before a future admission controller may rely on it. Nothing in this import can authorize or retry a render.

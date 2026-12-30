@@ -2,6 +2,8 @@
 
 **December 30, 2026 · Production paused.** Mark stopped hourly admission before migration. The last occurrence ended in preflight. Its idle lock remains owned. The [handoff](../CURRENT-HANDOFF.md) records where to resume editorial intake. Keep the old production heads pinned until ownership recovery or retirement is resolved. The separate render sandbox completed eight fictional portraits. Neither sandbox can take over the Guide by itself.
 
+**History import.** The [paused portrait history](../../tools/image_gen/BIBLE.md#paused-portrait-history) is a read-only export of metadata and version references. The import uses a separate namespace with a single completion marker. No worker receives a job from it. See the [operator states](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/render/STATES.md#portrait-history-import).
+
 **Decision under test · December 29, 2026.** Build an isolated transport rehearsal in Oregon. Keep both native and API rendering open until cost, throughput and visual continuity have been compared. This proposal leaves 000003, its writer lock, its releases, both live repositories' production contracts, budgets, storage and review decisions in place.
 
 [Run the rehearsal](../../tools/image_gen/README.md) · [Bible adapter](../../tools/image_gen/BIBLE.md) · [Private Terraform runbook](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/IMAGE-GEN-SANDBOX.md) · [Current production route](operations.md)
