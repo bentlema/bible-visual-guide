@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "othniel-son-of-kenaz",
+  "profile_version": 1,
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-othniel-son-of-kenaz-v1",
+  "charge_sha256": "136d99272da2431395b0cc1f241692f397565d2710a14c2dc3d517be0d5a3bca",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/c9053c8ddb004dc41df889c28cbd79b4f23fbd17",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/othniel-son-of-kenaz/mature-adult/v001/original.png",
+    "version_id": "vwgn0zvioqrnswy5JJ_2PIKhYTLmSq.r",
+    "bytes": 3401732,
+    "sha256": "2a2844aadec5a17191c993181295891e936c78fa966e8957d2ca307cfeb1faab",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/othniel-son-of-kenaz/mature-adult/v001/original.png",
+    "version_id": "vwgn0zvioqrnswy5JJ_2PIKhYTLmSq.r",
+    "bytes": 3401732,
+    "sha256": "2a2844aadec5a17191c993181295891e936c78fa966e8957d2ca307cfeb1faab",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "a9aca19a-c149-4db0-815f-60c411ac45d6",
+    "source_commit": "c9053c8ddb004dc41df889c28cbd79b4f23fbd17",
+    "source_sha256": "136d99272da2431395b0cc1f241692f397565d2710a14c2dc3d517be0d5a3bca",
+    "issuer_commit": "4f0edc3c3977270a3fd5915e88c4751fc6036690",
+    "issuer_run": 52709308920,
+    "ticket_sha256": "61d1e68d81eef1f570ee9bad1b48a34a40dd7e924fa422438e1831401fb1ce9f",
+    "verification_run": 52709627380,
+    "verification_commit": "e5384cb55f3a93eae069420341016d96a6f5f593",
+    "verification_request_sha256": "a6b2bf322f2f64e8b777bf901ff36f3175da25094b31b25239595814fb8e72c6"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-30T08:13:31.917067+00:00"
+}
