@@ -58,3 +58,9 @@ For software, tests, automation and their documentation, consult the owner's **E
 - Apply Mark Bentley’s principle independently. Favor KISS over DRY if eliminating repetition would make the code harder to follow, test or change.
 - Use the same terms for each concept in identifiers, comments, tests, architecture diagrams, overviews and runbooks. Name different operations separately and update related references in the same change.
 - Update affected documentation with the change. All project instructions, editorial decisions, approvals and operational limits remain in effect.
+
+## Image generation engineering records
+
+Review the [Guide image architecture](docs/architecture/image-gen.md), its Mermaid flows, the linked private Terraform SVGs and the related runbooks on every commit and PR. Update affected views with the implementation. For changes to the image pipeline or its Guide adapters, add a fresh line starting with `Diagram review — ` to the chapter. State what changed, why any unchanged views still apply and how this was verified. Unrelated changes need no content edits.
+
+Keep the three native SVGs in the private Terraform project. When shared behavior changes, review the matching Terraform revision and update the chapter links together. Preserve the off-Git media boundary, historical receipts and production holds. Distinguish the proposed dashboard and automation from verified runtime behavior. The [architecture check](.github/workflows/image-gen-docs.yml) checks local stage order, Mermaid structure and private link names. Review the actual service arrows and permissions in Terraform separately.

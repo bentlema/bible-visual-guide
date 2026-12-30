@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 UTC · Production design and diagram maintenance
+
+Mark requested the [full production design](architecture/image-gen.md#proposed-production-dashboard-and-service-flow) including the owner dashboard. [Terraform 10cdf68a](https://github.com/bentlema/terraform/blob/10cdf68a898f07c6bb55a293cc4d4934f0a05f8b/aws/render/PRODUCTION.md) records the proposed production path alongside both sandbox SVGs. Keep all SVGs, Mermaid diagrams and related documentation aligned on every commit and PR. The architecture checks cover queue order, diagram structure and review evidence. People still verify service behavior and layout.
+
+This engineering change preserves the editorial checkpoint and existing Mermaid flows. At the last recorded checkpoint the legacy Coordinator was paused and the proposed Kenaz job was unsent. No deployment, schedule, spending approval or ownership transfer follows from these diagrams. Before a rollout, read the [latest Terraform deployment record](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/docs/ARCHITECTURE.md) and reconcile the writer, active holds, package verification and authorization. The next editorial chapter remains Judges 1.
+
 ## December 30, 2026 UTC · Joshua intake complete in draft and Kenaz prepared
 
 **Coverage.** The [additive inventory](../art-direction/character-registry/intake/README.md) reviewed all 244 verses in Joshua 16–24 against the pinned KJV PCE. It maps 57 returning identities, including references through tribes and families, without counting them as new portraits. Keep Abiezer versus Jeezer and the Hinnom place-name open. Neither adds a person or changes an imported hold. Joshua 24:29 records Joshua's age at death. No new age version is authorized. Coverage with the continuation is **211 of 929 chapters**, next **Judges 1**. The unchanged production registry ends at Joshua 15.
