@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 UTC · All eight Jokneam–Othniel labeled keys verified
+
+Coordinator 000003 started at 11:54:45 UTC. Both private checkpoints restored all ten outputs against their pinned plans. The entry audit matched 30 assets, 40 workflow runs and 60 jobs. The private transport probe and regional bucket check passed.
+
+The [group issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52746471581) signed the four labeled keys for Arba, Bohan, Achsah and Othniel. Each conditional upload returned HTTP 200. The [independent verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52747096288) matched all four exact versions, byte counts and digests. The [group validation](https://github.com/bentlema/bible-visual-guide/actions/runs/52747096304) passed and skipped the historical rehearsal. The [main guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52747096280) passed. The closing release audit matched 34 assets, 42 runs and 63 jobs. The complete four-key transaction took 422 seconds from busy entry to verified idle. Four derived uploads, zero new portrait charges, native calls, original saves or S3 batch reads.
+
+**Next turn · publication.** Restore the existing Jokneam–Othniel checkpoint and publish the comparison JPEG and preview PNG together at offset eight. Reserve at least 450 seconds for the group plus 180 seconds for closeout. Reconcile all ten versions before publishing the final receipt and presenting the sheet to Mark. Bethel–Kedesh is approved. No finalized sheet awaits a decision. Joshua 16 remains the intake boundary.
+
 ## December 30, 2026 UTC · Bethel through Kedesh approved and first four Jokneam keys verified
 
 Coordinator 000003 started at 09:54:44 UTC. Both private checkpoints restored all ten files against their original plans. The cold release audit verified 26 assets across 38 runs and 57 jobs. The existing private transport probe and the unsigned regional HEAD passed.
