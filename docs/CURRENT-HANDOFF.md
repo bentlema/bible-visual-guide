@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 UTC · Bethel through Kedesh ready for owner review
+
+Coordinator 000003 started at 02:54:44 UTC. The prior Jokneam–Dor lock was released. Guide #72 and publisher #21 had merged and both main heads passed their checks. The private Bethel–Kedesh checkpoint restored all ten outputs against the original plan. The existing private transport artifact and unsigned regional HEAD passed. The six preceding completed scheduler windows had no new production events.
+
+The [group issuer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52667751703) signed one two-member envelope. The comparison JPEG (7,923,268 bytes) and preview PNG (1,647,690 bytes) each received one conditional PUT, HTTP 200, followed by an [independent exact-version readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52668143706). The staged and main guards and derived-group validation passed and the historical rehearsal was skipped. Whole-release replay verified 20 assets across 26 runs and 39 jobs. The group took 334 seconds from busy entry to verified idle. Retain the larger 450-second two-member allowance plus 180 seconds for closeout. Zero portrait charges, zero native calls, zero new original saves and zero additional batch reads.
+
+The [final receipt](https://github.com/bentlema/bible-visual-guide/commit/85bbdd77bed7006ea7d42e3515f7c9ecf22fed6b) passed isolated receipt replay and the independent guard. The private Library comparison and preview match their finalized SHA-256 values. The only sheet awaiting Mark's decision contains the kings of Bethel, Tappuah, Hepher, Aphek, Lasharon, Taanach, Megiddo and Kedesh. All eight likenesses are pending. The scope-named private checkpoint, comparison and preview remain available.
+
+**Next turn · originals.** Resume Jokneam–Othniel at the king of the nations of Gilgal and the king of Tirzah. Jokneam of Carmel and Dor are already saved. Reserve at least 857 seconds for the complete pair and 180 seconds for closeout. Joshua 16 is the editorial intake boundary. The active roster still pins the Joshua registry.
+
 ## December 29, 2026 UTC · Jokneam of Carmel and Dor originals verified
 
 Coordinator 000003 started at 16:54:45 UTC. The prior occurrence had ended at its confirmed idle checkpoint. Fresh terminal-idle recovery verified both main heads, the existing private checkpoint and the earlier 16 results. The regional endpoint and private transport probe passed. The native service exposed no numerical allowance. Two first-attempt calls under the [shared charge](https://github.com/bentlema/bible-visual-guide/commit/c39cc0a702d2015d7f128cff4a337110d1f6116e) returned separate 1086 × 1448 PNGs. Each exact original was preserved and decoded in 80 seconds.
