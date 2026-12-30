@@ -1,6 +1,6 @@
 # A queue for each step of image production
 
-**December 30, 2026 · Production ownership transferred.** The legacy writer is retired. The [handoff](../CURRENT-HANDOFF.md) records the verified image-gen writer and audit at epoch 1. The existing private render deployment handles the first production roster. The [Kenaz release](#release-and-monitor-kenaz) still requires a separate grant and dispatch.
+**December 30, 2026 · Production ownership transferred.** The legacy writer is retired. The [handoff](../CURRENT-HANDOFF.md) records the verified image-gen writer and audit at epoch 1. The existing private render deployment handles the first production roster. The [Kenaz release](#release-and-monitor-kenaz) reached owner review. The one allowed attempt is spent.
 
 **History import.** The [paused portrait history](../../tools/image_gen/BIBLE.md#paused-portrait-history) is a read-only export of metadata and version references. The import uses a separate namespace with a single completion marker. No worker receives a job from it. See the [operator states](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/render/STATES.md#portrait-history-import).
 
@@ -158,17 +158,21 @@ After explicit authorization, compare one paired pilot on fresh, nonproduction s
 1. Check the paused scheduler, completed occurrence, both production histories and manifests, existing attempts, held versions, staged work, receipts, worker deployment and empty queues. Use the exact frozen history and Kenaz proposal.
 2. On the private coordination branch, append a terminal record with the same tree and only the reconciled idle commit as its parent. Confirm the published tip. Keep both production main branches unchanged. The old acquisition and recovery paths stop at this record.
 3. Check the retirement again before conditionally creating the new exclusive writer and its audit record together. Verify the writer, the audit record and the unfunded draft. If interrupted, leave the task paused and inspect the result before any further operation. A retired legacy writer with an absent new writer is a safe pause.
-4. Keep release separate. The first portrait still requires a distinct allowance and roster authorization. No historical portrait is resubmitted.
+4. Keep release separate. The first portrait used a distinct allowance and roster authorization. No historical portrait is resubmitted.
 
 Diagram review — Updated the [legacy writer diagram](operations.md#normal-transitions) and the transition below to show terminal retirement before new ownership. The private service trace and handoff diagram cover evidence and failures. The overview still shows the four-stage image path. The proposed production SVG still covers future automation. Checked the queue order and the release gate.
 
 ## Release and monitor Kenaz
 
+**Recorded December 30, 2026.** The [operator evidence](../CURRENT-HANDOFF.md) confirms one stored attempt, eight verified S3 versions and a pending review. Preserve the original comparison. Use [owner review](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/README.md#compare-and-record-portraits) to verify the exported decision and plan it against the live roster. Confirm the raw decision file digest when recording. A read-only plan after recording must show a decided sheet and the expected per-version choice. The pending S3 manifest remains immutable. No additional grant, queue send or publication is part of this operation.
+
 The [operator runbook](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/README.md#release-and-monitor-kenaz) separates one-hour authorization, one release, read-only status and read-only monitoring. The single attempt applies only to the frozen Kenaz v001 request. A reservation spends the slot. Even if the result is held or the terminal disconnects, do not start another grant or repeat dispatch.
 
 The monitor follows the job, attempt, allowance and queue counts. A recorded job can precede the pending sheet. The operator verifies eight exact S3 versions including the response and original before opening a private one-person comparison. Mark can approve, hold or request revision. Downloading decisions is separate from recording them. Approval and publication are separate. No message waits on an owner decision.
 
-Diagram review — Updated the retirement and monitoring states, checked all four queue labels and linked the [private monitor flow](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/STATES.md#guide-release-and-owner-review). The [service trace](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/infrastructure.svg) reflects the completed transfer and pending release. The overview retains the queue sequence. The dashboard and autonomous producer remain proposals.
+Diagram review — Updated the retirement and monitoring states, checked all four queue labels and linked the [private monitor flow](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/STATES.md#guide-release-and-owner-review). The [service trace](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/infrastructure.svg) describes the release gates as they stood at writer transfer. The overview retains the queue sequence. The dashboard and autonomous producer remain proposals.
+
+Diagram review — Kenaz reached OwnerReview in the handover diagram. The four queue transitions and legacy terminal state are unchanged. Checked the [operator and owner review flow](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/render/STATES.md#guide-release-and-owner-review) against the receipt and the pending decision. The dashboard remains proposed.
 
 ## Operations and cutover
 

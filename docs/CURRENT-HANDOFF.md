@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 · 20:38 UTC · Kenaz v001 recorded, owner decision pending
+
+**Production evidence.** Mark ran the [single-person release](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/kenaz.py) for Kenaz, father of Othniel, older adult v001 (Joshua 15:17). The operator verified the retired writer, epoch 1 authority, IAM and four enabled routes before dispatch. At 20:33:25 UTC the job was recorded, the one attempt was stored and its allowance was spent. The monitor verified eight S3 versions and exported the pending owner comparison. The job took 52 seconds from creation to recording, including 41.567 seconds at the provider. Two approximate in-flight counts were still positive on the final sample. No later queue readback is claimed.
+
+**Visual review.** Reviewed the 1104 × 1472 PNG extracted from Mark's comparison. The digest matches the single v001 card. Short gray curls, attentive brown eyes, a long face, russet woven layers and the limestone hills read clearly in the watercolor. His head angles slightly toward the viewer's right instead of left. The beard obscures the chin cue. The family resemblance is unconfirmed. Recommend keeping this version. The operator's technical review and this visual recommendation grant no likeness approval.
+
+**Next action.** Mark requested commands to record approval. Use his exact downloaded decision and the [owner review procedure](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/README.md#compare-and-record-portraits). Confirm a decided sheet with an approval for this version before selecting the likeness. Do not repeat release or infer a decision from the saved PNG. Preserve prior approvals and holds. Judges 1 remains the next inventory chapter. Narrative release stays held.
+
+**Legacy boundary.** The [Guide production checkpoint](https://github.com/bentlema/bible-visual-guide/commit/8c7dedcabb49df553b56542a2ec112ed81a05d3b) and private publisher production head were unchanged at review. The terminal retirement still matches the handoff. The authenticated scheduler showed 000003 paused, the matching occurrence completed and no active run. Leave it disabled.
+
 ## December 30, 2026 · 20:15 UTC · Production writer transferred, Kenaz awaiting release
 
 **Verified ownership.** Mark ran the four [handoff operations](https://github.com/bentlema/terraform/blob/8709fa4deb08bcefe26590d10e15869ed2f2d73b/aws/render/guide_cutover.py). The previous Coordinator reached terminal retirement. Transfer and an independent readback both confirmed image-gen at epoch 1 with its audit record. The imported history and Village ledger passed. All four enabled routes had empty source and dead-letter queues. Kenaz had no grant or admission.
