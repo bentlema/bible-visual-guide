@@ -1,0 +1,245 @@
+{
+  "schema": 1,
+  "packet_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+  "source_commit": "0914b8567e13799b7b6528855901144e5be079d8",
+  "members": [
+    {
+      "person_id": "king-of-jokneam-of-carmel",
+      "name": "King of Jokneam of Carmel",
+      "reference": "Joshua 12:22",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-jokneam-of-carmel/mature-adult/v001/original.png",
+        "version_id": "6.T.IjDFwusUhUZDLnLT.lpNDrOKjIMV",
+        "bytes": 3482407,
+        "sha256": "de0a3b17968c864fde6a2f6af7acd080e41124b1012034afb25c0d5d942c0776",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/receipts/king-of-jokneam-of-carmel.json",
+        "sha256": "14c1dff02a917d33bb66b82bc76377d9ea44dcebdaaa138e1be09e9898958f13"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/charges/king-of-jokneam-of-carmel.json",
+        "sha256": "e911ee43b5dfa92059c67f5f57b587046320de15f90f075125cebec3e3c9f2c5"
+      }
+    },
+    {
+      "person_id": "king-of-dor",
+      "name": "King of Dor",
+      "reference": "Joshua 12:23",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-dor/mature-adult/v001/original.png",
+        "version_id": "N11GdDXYUkLjiMgK1iSPvkD2wJKZkMbd",
+        "bytes": 3531004,
+        "sha256": "13ec060f4fd95f70a0bec8062e208af5731c2eac881f8851e6c4af03be6c2bad",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/receipts/king-of-dor.json",
+        "sha256": "99e919bb89f92d63f614a3806075e61b599d458961605635223c9181e5ca26af"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/charges/king-of-dor.json",
+        "sha256": "4bff4c7b9eb185a44083ccdcd38547495eec2273bae7146adb5508ea015fe44f"
+      }
+    },
+    {
+      "person_id": "king-of-the-nations-of-gilgal",
+      "name": "King of the nations of Gilgal",
+      "reference": "Joshua 12:23",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-the-nations-of-gilgal/mature-adult/v001/original.png",
+        "version_id": "mk5ZeXiswtKN3uaNCOXgcUb9pkkuHjsk",
+        "bytes": 3617994,
+        "sha256": "d61fd31834f50731d96cf22851693241102e608b5d6ecadddcd51901a253da10",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/receipts/king-of-the-nations-of-gilgal.json",
+        "sha256": "1db17359e3f0c09770d9a5bd0f7060d52a128837d3e840bac87dce5674e77006"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/charges/king-of-the-nations-of-gilgal.json",
+        "sha256": "f920738842ac8f89eec6906db965e9a60115354d93bbf5b9b23132f406c78718"
+      }
+    },
+    {
+      "person_id": "king-of-tirzah",
+      "name": "King of Tirzah",
+      "reference": "Joshua 12:24",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/king-of-tirzah/mature-adult/v001/original.png",
+        "version_id": "j6GCkT7tntiZ0LYw5TIG589RQyO2RCWj",
+        "bytes": 3549984,
+        "sha256": "0ecc91111e9a8bb2624c0d7c7c6d0a1a4661c7da995abd9e33836cbbcb12ade6",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/receipts/king-of-tirzah.json",
+        "sha256": "d62f21c8b1d12d8699d5df0dd34da484b21ea35002e5a4d2bf936e57280caf73"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/charges/king-of-tirzah.json",
+        "sha256": "4fdf6dda0dd3377c29bb765f5b7440917b3e764ab172c1ed691c1d781d7c1575"
+      }
+    },
+    {
+      "person_id": "arba-father-of-anak",
+      "name": "Arba",
+      "reference": "Joshua 14:15",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/arba-father-of-anak/mature-adult/v001/original.png",
+        "version_id": "xM6yrLXPZw4Db5bu3NIB3RVOnMq4HTjW",
+        "bytes": 3545045,
+        "sha256": "999b55b78e03ed543861571fbd7b87c16e2efd05e9366bdf81b1cb28fe112502",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/receipts/arba-father-of-anak.json",
+        "sha256": "d2042b2548981e506cd5b5e568969ef6fed96392f01f0ed3ac2142c3091cf830"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/charges/arba-father-of-anak.json",
+        "sha256": "ec2a735ce392cd58d430685b1cd102cf934f05c80b6f368c6315a1465f96b9c9"
+      }
+    },
+    {
+      "person_id": "bohan-son-of-reuben",
+      "name": "Bohan",
+      "reference": "Joshua 15:6",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/bohan-son-of-reuben/mature-adult/v001/original.png",
+        "version_id": "jISJGcuHG.NKT4CFlJsaOoKOCemItjiY",
+        "bytes": 3430382,
+        "sha256": "effc1a96676ce53dddf6b82bee52b043ac1fde2926cc9fa3c867163cc1056bb8",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/receipts/bohan-son-of-reuben.json",
+        "sha256": "752fd2fa8bd37d470897f3bd82c9405e9e94c233690cd1b6eacbd8cbe2d8352d"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/charges/bohan-son-of-reuben.json",
+        "sha256": "5fdcd723850f08e1d20bfff8ae06fd7b6f99b2220d2552e5a6ac6dcba339621b"
+      }
+    },
+    {
+      "person_id": "achsah-daughter-of-caleb",
+      "name": "Achsah",
+      "reference": "Joshua 15:16",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/achsah-daughter-of-caleb/mature-adult/v001/original.png",
+        "version_id": "HWYIU9qzLxXxiX8maKsvLRXIrQYLFZKw",
+        "bytes": 3474770,
+        "sha256": "7338fe1987a450ad0c179439f0f73290d86fd80677d34a76c8ca0e9d7ac4dab1",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/receipts/achsah-daughter-of-caleb.json",
+        "sha256": "cec90c1447a61a5ea823a55330317ea8c5e4f3a0329307e2ffdc7c8205baf1da"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/charges/achsah-daughter-of-caleb.json",
+        "sha256": "cd8f559b5c490312f0d00f6158931965dd74069840bb97c89d3abb11e49ca1a2"
+      }
+    },
+    {
+      "person_id": "othniel-son-of-kenaz",
+      "name": "Othniel",
+      "reference": "Joshua 15:17",
+      "original": {
+        "backend": "s3",
+        "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+        "key": "people/individuals/othniel-son-of-kenaz/mature-adult/v001/original.png",
+        "version_id": "vwgn0zvioqrnswy5JJ_2PIKhYTLmSq.r",
+        "bytes": 3401732,
+        "sha256": "2a2844aadec5a17191c993181295891e936c78fa966e8957d2ca307cfeb1faab",
+        "content_type": "image/png"
+      },
+      "receipt": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/receipts/othniel-son-of-kenaz.json",
+        "sha256": "801aaa84d4c128ca648867db2e21ca66c82a3a23a02aae4e81acc4bd89ddd0bd"
+      },
+      "charge": {
+        "path": "production/portraits/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/charges/othniel-son-of-kenaz.json",
+        "sha256": "136d99272da2431395b0cc1f241692f397565d2710a14c2dc3d517be0d5a3bca"
+      }
+    }
+  ],
+  "assets": [
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/king-of-jokneam-of-carmel-key/v001/original.png",
+      "size": 3156110,
+      "sha256": "6460cd21a9ff16d06a5ce160e3b456e5e848d6c2c8faef2fb9309f06d24fdd3b",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/king-of-dor-key/v001/original.png",
+      "size": 3214813,
+      "sha256": "c6065eb188f98dac70a283e7ab86ef3d4de2d2b326e5e5120ad78eadbf700ce7",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/king-of-the-nations-of-gilgal-key/v001/original.png",
+      "size": 3244516,
+      "sha256": "b5a97b4ba65557c890f670b24adde84eb2abe816232d699e3e63a490bbf16003",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/king-of-tirzah-key/v001/original.png",
+      "size": 3186886,
+      "sha256": "3f18d2278e47c8159a03827f126ebad4490a320eb98f11e6402a2cc07c81dcc2",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/arba-father-of-anak-key/v001/original.png",
+      "size": 3206300,
+      "sha256": "23bee45cce489c75a7abe3c7fa01d8e9fe2945f358861852087c7c671e4a4121",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/bohan-son-of-reuben-key/v001/original.png",
+      "size": 3126347,
+      "sha256": "f92dcba8403a841f8a9c68e19e7ebbab0a8982ef517573544d7b026e7a3ad0cb",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/achsah-daughter-of-caleb-key/v001/original.png",
+      "size": 3160665,
+      "sha256": "ad597e9258b4782a5c9579d325ff0054b22f9f5d66542333a21eb63c22445ae5",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/othniel-son-of-kenaz-key/v001/original.png",
+      "size": 3095521,
+      "sha256": "dd4b82c72059b31e7fc3057e799059efba953bcd66c0f71945f6a9d201297822",
+      "content_type": "image/png"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/comparison/v001/original.jpg",
+      "size": 7861773,
+      "sha256": "9ec2dcbbbe16abaae6fb26a5209a553b550523c1d62993391427d6112ea2f9e3",
+      "content_type": "image/jpeg"
+    },
+    {
+      "key": "people/comparison-keys/joshua/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/preview/v001/original.png",
+      "size": 1664077,
+      "sha256": "c18910b9a61c6f5356891f0ceef977a83640ac62843f17cb45cc2adb72506a33",
+      "content_type": "image/png"
+    }
+  ]
+}
