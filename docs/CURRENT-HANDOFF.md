@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 UTC · Jokneam through Othniel private sheet checkpoint
+
+Coordinator 000003 started at 08:54:44 UTC. The cold audit matched 26 assets to 38 first-attempt runs and 57 jobs on the active Joshua release. All ten Bethel–Kedesh review outputs restored against the existing plan. The regional HEAD passed. The fresh [private transport probe](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52717192595) passed ZIP and receipt verification. Renewal took 187 seconds from busy entry to confirmed idle.
+
+The [single-use batch read](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52717742551) at publisher main `c3a55fc28de0f22f7065ec49cf3c3fb92405bc56` passed both signing sessions and all eight exact-version checks. The read is spent. The pinned builder reconstructed and independently checked the eight labeled keys, comparison and preview. The private Library checkpoint `20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-review-checkpoint.zip` is 34,929,970 bytes with SHA-256 `69227b9ff4a4235d29764c0df8461ae4c7814ab5275ce881dab086e46d8846f8`. A fresh download restored all ten outputs. The scope-named comparison, preview and family review are saved privately. The family review shows Arba, Achsah and Othniel with their frozen text-only relative references.
+
+The [plan](https://github.com/bentlema/bible-visual-guide/commit/dc808bcdc57d8c1745226b47b496bf5038340773) passed [isolated replay](https://github.com/bentlema/bible-visual-guide/actions/runs/52718484466) and the [independent guard](https://github.com/bentlema/bible-visual-guide/actions/runs/52718484424). The read, build, private checkpoint, restore, plan publication and verification took 396 seconds from busy entry to verified idle. Keep the larger 573-second planning allowance after transport renewal, plus closeout. One batch read, zero portrait charges, zero native calls, zero new original saves and zero derived uploads.
+
+**Next turn · publication.** Restore the Jokneam–Othniel checkpoint against the checked plan and publish its first group of four keys at offset zero. Reserve at least 630 seconds for the full group plus 180 seconds for closeout. The only sheet awaiting Mark’s decision is the private Bethel–Kedesh comparison for the kings of Bethel, Tappuah, Hepher, Aphek, Lasharon, Taanach, Megiddo and Kedesh. Joshua 16 remains the intake boundary.
+
 ## December 30, 2026 UTC · Achsah and Othniel originals verified
 
 Coordinator 000003 started at 07:54:48 UTC. The cold release audit matched 24 assets, 34 runs and 51 jobs. All ten Bethel–Kedesh review outputs restored against their pinned plan. The private transport artifact, regional HEAD and original-byte transfer probe passed. The native service reported no numerical remaining count.
