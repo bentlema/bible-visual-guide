@@ -1,0 +1,42 @@
+{
+  "schema": 1,
+  "person_id": "achsah-daughter-of-caleb",
+  "profile_version": 1,
+  "dispatch_id": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz-achsah-daughter-of-caleb-v1",
+  "charge_sha256": "cd8f559b5c490312f0d00f6158931965dd74069840bb97c89d3abb11e49ca1a2",
+  "origin_url": "https://github.com/bentlema/bible-visual-guide/commit/c9053c8ddb004dc41df889c28cbd79b4f23fbd17",
+  "original": {
+    "backend": "s3",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/achsah-daughter-of-caleb/mature-adult/v001/original.png",
+    "version_id": "HWYIU9qzLxXxiX8maKsvLRXIrQYLFZKw",
+    "bytes": 3474770,
+    "sha256": "7338fe1987a450ad0c179439f0f73290d86fd80677d34a76c8ca0e9d7ac4dab1",
+    "content_type": "image/png"
+  },
+  "verification": {
+    "status": "verified",
+    "account": "123082034440",
+    "role": "VisualBibleProductionVerifier",
+    "region": "us-west-2",
+    "bucket": "bible-visual-guide-assets-123082034440-us-west-2-an",
+    "key": "people/individuals/achsah-daughter-of-caleb/mature-adult/v001/original.png",
+    "version_id": "HWYIU9qzLxXxiX8maKsvLRXIrQYLFZKw",
+    "bytes": 3474770,
+    "sha256": "7338fe1987a450ad0c179439f0f73290d86fd80677d34a76c8ca0e9d7ac4dab1",
+    "content_type": "image/png",
+    "encryption": "AES256",
+    "unversioned_head_denied": true,
+    "request_id": "a74abe15-1ae5-45c5-a412-55cb607690b4",
+    "source_commit": "c9053c8ddb004dc41df889c28cbd79b4f23fbd17",
+    "source_sha256": "cd8f559b5c490312f0d00f6158931965dd74069840bb97c89d3abb11e49ca1a2",
+    "issuer_commit": "1712da4289708f64ceddcf84708f3e86904c4752",
+    "issuer_run": 52708616244,
+    "ticket_sha256": "960c22f069834cca41ddc6d119221a9ce8139446e2844f217ce7fd7c6c8e3b10",
+    "verification_run": 52708974238,
+    "verification_commit": "5b09fec7b6df50b63a05119aeca80144738da406",
+    "verification_request_sha256": "df63c629cebcf8f45000611b29b5348eccaa9aef630e69cfe46264a09df71658"
+  },
+  "owner_review": "pending",
+  "saved_at": "2026-12-30T08:09:07.655724+00:00"
+}
