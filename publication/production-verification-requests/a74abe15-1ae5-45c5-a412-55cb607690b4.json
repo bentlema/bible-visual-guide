@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "a74abe15-1ae5-45c5-a412-55cb607690b4",
+    "nonce": "247130d85aad937587621571bbca033553a93a24ed16e5e9fccdd7cf77e42c38",
+    "sha256": "7338fe1987a450ad0c179439f0f73290d86fd80677d34a76c8ca0e9d7ac4dab1",
+    "size": 3474770,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+      "person_id": "achsah-daughter-of-caleb",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "c9053c8ddb004dc41df889c28cbd79b4f23fbd17",
+    "source_sha256": "cd8f559b5c490312f0d00f6158931965dd74069840bb97c89d3abb11e49ca1a2"
+  },
+  "version_id": "HWYIU9qzLxXxiX8maKsvLRXIrQYLFZKw",
+  "issuer_commit": "1712da4289708f64ceddcf84708f3e86904c4752",
+  "issuer_run": 52708616244,
+  "ticket_sha256": "960c22f069834cca41ddc6d119221a9ce8139446e2844f217ce7fd7c6c8e3b10",
+  "s3_request_id": "6P04ST9VX7P3WCB4"
+}
