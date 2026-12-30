@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 UTC · Arba and Bohan originals verified
+
+Coordinator 000003 started at 06:54:45 UTC. The matching release passed the cold audit of 22 assets, 30 runs and 45 jobs. All ten Bethel–Kedesh review files restored against the checked plan. The existing private transport artifact, exact-byte capture and regional endpoint passed. The native service exposed no numerical remaining count.
+
+The [shared pair charge](https://github.com/bentlema/bible-visual-guide/commit/15ca1d5c84a0110b4c8180fc9a79e5646a436a0b) covered two first-attempt calls. Both 1086 × 1448 PNG originals were preserved within 66 seconds. Each conditional PUT returned HTTP 200, and both independent exact-version readbacks, guards and wave receipt checks passed. The closing audit matched 24 assets to 34 runs and 51 jobs. The pair took 802 seconds from busy entry through verified idle. Reserve at least 857 seconds for the next pair plus 180 seconds for closeout. Two charges, two native calls, two verified saves and zero batch reads.
+
+| Original | PNG bytes | Private issuer | Independent readback | Main receipt |
+| --- | ---: | --- | --- | --- |
+| Arba | 3,545,045 | [Signer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52700108052) | [Verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52700376154) | [Receipt](https://github.com/bentlema/bible-visual-guide/commit/2ad186320aa60712f7f9708a0ee347ff01722e49) |
+| Bohan | 3,430,382 | [Signer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52700720670) | [Verifier](https://github.com/bentlema/bible-visual-guide/actions/runs/52701016518) | [Receipt](https://github.com/bentlema/bible-visual-guide/commit/bbfd191ca9e8ce32b7ed5fbefd857cd0f48d9487) |
+
+**Next turn · originals.** Six of eight Jokneam–Othniel originals are saved. Achsah daughter of Caleb and Othniel son of Kenaz are next in roster order. The sole pending owner review is the private Bethel–Kedesh labeled sheet, covering the kings of Bethel, Tappuah, Hepher, Aphek, Lasharon, Taanach, Megiddo and Kedesh. Joshua 16 remains the intake boundary.
+
 ## December 30, 2026 UTC · Gilgal and Tirzah originals verified
 
 Coordinator 000003 started at 04:54:43 UTC. Both release manifests matched on green main heads. The cold audit matched 20 assets to 26 runs and 39 jobs. All ten Bethel–Kedesh review outputs restored from the private checkpoint. The existing private transport artifact, regional HEAD and exact-byte transfer probe passed. The native service exposed no numerical counter.
