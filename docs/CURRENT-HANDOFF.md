@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 · 20:15 UTC · Production writer transferred, Kenaz awaiting release
+
+**Verified ownership.** Mark ran the four [handoff operations](https://github.com/bentlema/terraform/blob/8709fa4deb08bcefe26590d10e15869ed2f2d73b/aws/render/guide_cutover.py). The previous Coordinator reached terminal retirement. Transfer and an independent readback both confirmed image-gen at epoch 1 with its audit record. The imported history and Village ledger passed. All four enabled routes had empty source and dead-letter queues. Kenaz had no grant or admission.
+
+**Source and schedule.** The [Guide production checkpoint](https://github.com/bentlema/bible-visual-guide/commit/8c7dedcabb49df553b56542a2ec112ed81a05d3b) and publisher production head are unchanged. The private retirement commit matches the verified idle parent, unchanged tree and migration digest. The authenticated scheduler still showed 000003 disabled, the matched last run completed and no active occurrence. Keep it disabled. Never clear the terminal record or invoke ordinary Coordinator recovery.
+
+**Next action.** Mark requested [commands for one grant, release and observation](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/README.md#release-and-monitor-kenaz) for Kenaz, father of Othniel, older adult v001 (Joshua 15:17). The frozen one-person roster is the Joshua remainder. No live grant, image call or approval is reported yet. Use read-only status after uncertainty. Wait for the exact-version comparison and Mark's decision before selecting this likeness. Preserve all existing approvals, held versions, identity holds and spent attempts. Editorial inventory continues at Judges 1. The separate narrative release remains held.
+
 ## December 30, 2026 · 19:33 UTC · Worker upgrade verified, transfer pending
 
 **Verified deployment.** Mark's [two deployment receipts](https://github.com/bentlema/terraform/blob/8709fa4deb08bcefe26590d10e15869ed2f2d73b/docs/ARCHITECTURE.md) confirm the incoming policy and four worker upgrades. Both follow-up plans were clean. The live roles passed 62 simulated decisions each. All four sources were enabled with empty source and dead-letter queues. The shared allowance was exhausted. The Guide writer, Kenaz budget and batch were absent.

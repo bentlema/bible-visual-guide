@@ -1,5 +1,7 @@
 # Operating and recovering production
 
+**Legacy procedure.** The Coordinator is retired. Start with the [current release and observation procedure](image-gen.md#release-and-monitor-kenaz). The commands and task instructions below explain previous records. Keep the task disabled.
+
 Start with the [Coordinator writer lock](#coordinator-writer-lock) and [recovery runbook](../COORDINATOR-RECOVERY.md). Use [transaction reconciliation](../TRANSACTION-RECOVERY.md) and the [bounded audit](../VERIFY-RUNS.md) for durable evidence. These procedures grant no new dispatch, read or upload authority.
 
 Use the [durable owner inbox and multi-roster dispatch procedure](../REVIEW-BACKLOG.md) for overnight production. Pending owner reviews do not block independent releases.
@@ -51,7 +53,7 @@ If the task is lost, reconcile pending work and confirm there is no other enable
 
 ## Coordinator writer lock
 
-**December 30 migration.** Keep the task paused. Only the [separate handoff](image-gen.md#writer-retirement-and-transfer) may retire the confirmed idle checkpoint. Do not use a normal release or reactivate the schedule for this step.
+**December 30 migration complete.** The [separate handoff](image-gen.md#writer-retirement-and-transfer) retired the confirmed idle checkpoint. Never use a normal release or reactivate the schedule.
 
 One run at a time can reserve portraits, request signed access, publish assets and update production metadata. This rule spans both repositories and all active rosters. Within one reservation the Coordinator can run permitted image calls in parallel. A second writer could otherwise see the same unused identities and charge them twice.
 
@@ -80,7 +82,7 @@ flowchart TD
     B -->|Heartbeat during a wait| B
     B -->|Verify and checkpoint| I
     I -->|Release after closeout| R
-    I -->|Operator verifies terminal pause| T["Retired · no legacy successor"]
+    I -->|Terminal retirement verified| T["Retired · no legacy successor"]
 ```
 
 **Idle** is the checkpoint between transactions. The run still owns the lock, even if preflight finds nothing to do. **Busy** covers a generation reservation (`pair`, including an eligible [four-person wave](../PORTRAIT-FOUR.md)), a signed read (`read`), sheet publication (`slot`) or a metadata change (`metadata`), including the handoff.

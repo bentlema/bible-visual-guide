@@ -1,6 +1,6 @@
 # Visual Bible Guide engineering guide
 
-**Production paused December 30, 2026.** The hourly schedule is disabled. Its last occurrence ended with the writer lock idle and still owned. Read the [migration checkpoint](../CURRENT-HANDOFF.md) before using any legacy procedure. The updated workers are deployed. [Ownership transfer](image-gen.md#writer-retirement-and-transfer) awaits the operator and remains separate from release.
+**Production writer verified · December 30, 2026.** The [handoff](../CURRENT-HANDOFF.md) confirms terminal retirement of the hourly Coordinator and exclusive ownership by image-gen at epoch 1. Use the [Kenaz release procedure](image-gen.md#release-and-monitor-kenaz). The old roster, system map and recovery directions below describe the preserved legacy system. Keep the schedule paused.
 
 The project turns the immutable KJV Pure Cambridge Edition into an illustrated reading collection. Portraits establish continuity for future scenes. A successful upload proves storage, an independent receipt proves which bytes were saved, and Mark Bentley decides whether a likeness may be used.
 
@@ -12,9 +12,9 @@ The project turns the immutable KJV Pure Cambridge Edition into an illustrated r
 
 The [image pipeline proposal and test evidence](image-gen.md) cover an SQS rehearsal with no live renderer, a [read-only portrait adapter](../../tools/image_gen/BIBLE.md), cost comparison and cutover gates. No production route changes.
 
-## Throughput changes · December 27, 2026
+## Legacy throughput changes · December 27, 2026
 
-The existing hourly Coordinator retains one writer, the aggregate ceiling of 24 and separate eight-person owner reviews. The production contract is selected by exact release pins, even when new tools are present on main.
+The former hourly Coordinator used one writer, the aggregate ceiling of 24 and separate eight-person owner reviews. The production contract is selected by exact release pins, even when new tools are present on main.
 
 1. [Handoff-only pushes](../S3-SERIES.md#sheet) validate the isolated addition and retain the independent guard.
 2. [Release preflight](../RELEASE-PREFLIGHT.md) reuses verified immutable history inside one run and refreshes live evidence.
@@ -25,6 +25,8 @@ The existing hourly Coordinator retains one writer, the aggregate ceiling of 24 
 Existing Joshua releases retain their pinned pairs and single-asset route. Use fresh, reviewed dual-repository releases to activate groups and waves. Check the current handoff for live qualification. Do not count simulations toward production.
 
 ## System map
+
+This map documents legacy publication. See the [current four-queue route](image-gen.md#release-and-monitor-kenaz) for new portraits.
 
 ```mermaid
 flowchart TD
@@ -54,11 +56,13 @@ flowchart TD
 
 ## Who holds the writer lock?
 
-The hourly **000003 Coordinator** acquires and releases its own production lock. Each run must prove ownership before it can change either repository or use a production capability. The private publisher keeps the lock history on a dedicated Git branch. **Idle still means owned.** A run can verify a pair, write the handoff and release the lock in separate steps.
+The image-gen writer owns new Guide portraits. The private publisher retains the terminal 000003 record. Do not use an old run, a release commit or a new scheduled occurrence to take ownership.
 
 See [how the writer lock works](operations.md#coordinator-writer-lock) for the actors, state transitions and failure cases. The [recovery runbook](../COORDINATOR-RECOVERY.md) shows a completed run and the evidence required after an interruption.
 
 ## Take over without the original conversations
+
+Begin with the [live handoff](../CURRENT-HANDOFF.md). The steps below support legacy evidence recovery only.
 
 1. Obtain read access to the private publisher, its Actions evidence and the infrastructure repository through the owner. Public metadata alone supports a local audit. Operating the writer also requires access to the existing scheduled task, authenticated GitHub writes and private artifacts, native originals, private scratch and regional HTTPS. Keep administrator credentials on the trusted workstation.
 2. Run the [read-only checks](operations.md#first-shift) and account for one member from charge through verifier to receipt. Locate the first incomplete transition in both repositories. If evidence conflicts, preserve it and reconcile before dispatch.

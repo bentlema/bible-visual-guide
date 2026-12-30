@@ -58,3 +58,7 @@ A registry describes people across books. Some profiles still show the status fr
 ## December 30, 2026 · Keep the book boundary and review the exact roster
 
 Use an additive, digest-pinned chapter inventory after a frozen release. The new operator can prepare one through eight distinct people from the same book. A book-end remainder like Kenaz gets an explicit roster of its own. No padding, silent dispatch or change to the old eight-person release rules. A short roster needs the same authority and review as a full one. The final version stays private in S3 while owner decisions are pending. Queue acknowledgements remain independent of creative acceptance. Hold or revision requests preserve the existing version and grant no new call.
+
+## December 30, 2026 · Retire the hourly writer and separate spending from ownership
+
+The [verified handoff](../CURRENT-HANDOFF.md) closed the old writer permanently. Keep the schedule paused and preserve its terminal branch. The new writer owns admission at epoch 1. A separate [single-attempt grant](image-gen.md#release-and-monitor-kenaz) limits the first production release to the one-person Joshua remainder. A confirmed owner can exist with no grant and no submitted job. Observe uncertain outcomes without replaying a purchase. Keep the version pending until the owner decides.
