@@ -1,5 +1,18 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 UTC · Gilgal and Tirzah originals verified
+
+Coordinator 000003 started at 04:54:43 UTC. Both release manifests matched on green main heads. The cold audit matched 20 assets to 26 runs and 39 jobs. All ten Bethel–Kedesh review outputs restored from the private checkpoint. The existing private transport artifact, regional HEAD and exact-byte transfer probe passed. The native service exposed no numerical counter.
+
+The [shared charge](https://github.com/bentlema/bible-visual-guide/commit/a7be82303ff3ec95f56f696550dfc8fb102ddaca) covered two first-attempt native calls. Each original was preserved as a separate 1086 × 1448 PNG in 52 seconds. Each conditional PUT returned HTTP 200. Both exact-version readbacks, guards and wave receipt validations passed. The final replay matched 22 assets to 30 runs and 45 jobs. The pair took 686 seconds from busy entry to verified idle. Retain the larger measured pair allowance of 857 seconds plus 180 seconds for closeout. Two charges, two native calls, two verified original saves and zero new batch reads.
+
+| Original | PNG bytes | Private issuer | Independent S3 check | Guide main |
+| --- | ---: | --- | --- | --- |
+| King of the nations of Gilgal | 3,617,994 | [Signer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52683943193) | [Readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52684181603) | [Receipt](https://github.com/bentlema/bible-visual-guide/commit/458ec478b1a8f4fd34d680bf779e979da9f8c6d6) |
+| King of Tirzah | 3,549,984 | [Signer](https://github.com/bentlema/bible-visual-guide-publisher/actions/runs/52684495392) | [Readback](https://github.com/bentlema/bible-visual-guide/actions/runs/52684720190) | [Receipt](https://github.com/bentlema/bible-visual-guide/commit/fd0efb5e7017da5f9d04bf3e256826a4073b7220) |
+
+**Next turn · originals.** Four of eight Jokneam–Othniel originals are saved. At offset four, the remaining people in order are Arba father of Anak, Bohan son of Reuben, Achsah daughter of Caleb and Othniel son of Kenaz. Apply the pinned wave time and capacity checks at the next clean boundary. The Bethel–Kedesh sheet remains the only pending owner review, covering the kings of Bethel, Tappuah, Hepher, Aphek, Lasharon, Taanach, Megiddo and Kedesh. The private labeled comparison matches its finalized receipt. Joshua 16 remains the intake boundary.
+
 ## December 30, 2026 UTC · Bethel through Kedesh ready for owner review
 
 Coordinator 000003 started at 02:54:44 UTC. The prior Jokneam–Dor lock was released. Guide #72 and publisher #21 had merged and both main heads passed their checks. The private Bethel–Kedesh checkpoint restored all ten outputs against the original plan. The existing private transport artifact and unsigned regional HEAD passed. The six preceding completed scheduler windows had no new production events.
