@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 · 22:15:08 UTC · Kenaz approved and Judges 01–03 submitted
+
+**Kenaz.** Both the plan and the release checked the saved owner decision for Kenaz, father of Othniel, older adult v001. The sheet was `decided` with `approve` for that exact portrait. The image, metadata and decision digests matched. Preserve the original and its decision. No further Kenaz write is due.
+
+**Judges.** Mark ran the [operator](https://github.com/bentlema/terraform/blob/40d0f52e88d486cce62cba4b4d890ba233ea663d/aws/render/judges.py) with the [frozen inventory](https://github.com/bentlema/bible-visual-guide/commit/bda269870ea1f1c98fc02b7df39acc9952c084c7). The release activated three grants of eight attempts, expiring at 23:14:51 UTC. All 24 requests were sent. The first sample showed two reservations, 22 messages visible and two in flight. No holds, blocks or unconfirmed sends were reported. All three comparisons were still outstanding.
+
+**Next action.** Continue read-only monitoring. Preserve the final report and review each verified comparison before recording Mark's choices against exact versions. Do not repeat the release. No Judges approvals, completed count, final cost, queue drain or optional scheduler deployment are established by this sample. Keep the previous Coordinator retired, existing holds and family dependencies intact, and narrative publication on hold. The next inventory chapter remains Ruth 1.
+
 ## December 30, 2026 · Judges inventory through chapter 21
 
 **Owner action.** Mark verified the exact Kenaz v001 approval file. His supplied plan showed a pending sheet and an approve choice. He subsequently reported running the record command. Confirm the decided sheet and the matching approved version by readback before using this likeness. Do not record it again on the strength of the earlier plan. No Kenaz release, publication or second purchase is due.

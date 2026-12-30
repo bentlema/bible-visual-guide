@@ -1,6 +1,6 @@
 # A queue for each step of image production
 
-**Current scope · December 30, 2026.** [Judges intake](#continuous-guide-intake) uses the deployed four queues. The owner reported running the Kenaz approval write. Confirm the readback before likeness use. Keep the legacy writer retired and the web dashboard deferred.
+**Current scope · December 30, 2026.** [Judges intake](#continuous-guide-intake) uses the deployed four queues. The operator verified the Kenaz v001 approval and dispatched 24 Judges requests. See the [latest handoff](../CURRENT-HANDOFF.md) for the last observed state. Keep the legacy writer retired and the web dashboard deferred.
 
 **December 30, 2026 · Production ownership transferred.** The legacy writer is retired. The [handoff](../CURRENT-HANDOFF.md) records the verified image-gen writer and audit at epoch 1. The existing private render deployment handles the first production roster. The [Kenaz release](#release-and-monitor-kenaz) reached owner review. The one allowed attempt is spent.
 
@@ -166,7 +166,7 @@ Diagram review — Updated the [legacy writer diagram](operations.md#normal-tran
 
 ## Release and monitor Kenaz
 
-**Recorded December 30, 2026.** The [operator evidence](../CURRENT-HANDOFF.md) confirms one stored attempt, eight verified S3 versions and a pending review. Preserve the original comparison. Use [owner review](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/README.md#compare-and-record-portraits) to verify the exported decision and plan it against the live roster. Confirm the raw decision file digest when recording. A read-only plan after recording must show a decided sheet and the expected per-version choice. The pending S3 manifest remains immutable. No additional grant, queue send or publication is part of this operation.
+**Approved December 30, 2026.** The [operator evidence](../CURRENT-HANDOFF.md) confirms one stored attempt, eight verified S3 versions and a subsequent matching approval readback. Preserve the original comparison. For new sheets, use [owner review](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/README.md#compare-and-record-portraits) to verify the exported decision and plan it against the live roster. Confirm the raw decision file digest when recording. A read-only plan after recording must show a decided sheet and the expected per-version choice. The pending S3 manifest remains immutable. No additional grant, queue send or publication is part of this operation.
 
 The [operator runbook](https://github.com/bentlema/terraform/blob/56fcedfaf48704f085f1c7bf02453f7dd7531cc1/aws/render/README.md#release-and-monitor-kenaz) separates one-hour authorization, one release, read-only status and read-only monitoring. The single attempt applies only to the frozen Kenaz v001 request. A reservation spends the slot. Even if the result is held or the terminal disconnects, do not start another grant or repeat dispatch.
 
@@ -204,5 +204,7 @@ flowchart TD
 ```
 
 The immediate dispatch path works with the existing workers. A separate optional schedule recovers missed initial sends for the current active feed. It cannot approve profiles, add slots or select new people. The operator plans the next feed while the previous sheets await decisions. Held versions stay out of selection, and the existing worker checks live identity holds again before spending. When a feed expires the dispatcher stops submitting work. Reconcile unreserved or uncertain work explicitly.
+
+Diagram review — Checked the live dispatch against the feed diagram and the Kenaz approval against the private decision path. The service trace records these milestones. No sender, worker, queue or permission changed. The overview and proposed production views still apply.
 
 Diagram review — Added the feed and per-sheet decision flow. The original four-message path, terminal handover and recovery graphs still apply. The [private diagrams](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/render/STATES.md) distinguish immediate delivery from the optional schedule. The proposed dashboard and automated editorial producer are deferred.
