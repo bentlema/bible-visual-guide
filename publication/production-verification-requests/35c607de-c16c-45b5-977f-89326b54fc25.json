@@ -1,0 +1,27 @@
+{
+  "schema": 1,
+  "purpose": "verify-production-asset",
+  "request": {
+    "schema": 1,
+    "purpose": "production-asset-upload",
+    "request_id": "35c607de-c16c-45b5-977f-89326b54fc25",
+    "nonce": "0048ffacfc88de745984d8640ceb99fd44a41c36fd36cab2a6e0cb84f0c5083c",
+    "sha256": "999b55b78e03ed543861571fbd7b87c16e2efd05e9366bdf81b1cb28fe112502",
+    "size": 3545045,
+    "content_type": "image/png",
+    "asset": {
+      "kind": "portrait",
+      "scope": "20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz",
+      "person_id": "arba-father-of-anak",
+      "stage_id": "mature-adult",
+      "creative_version": 1
+    },
+    "source_commit": "15ca1d5c84a0110b4c8180fc9a79e5646a436a0b",
+    "source_sha256": "ec2a735ce392cd58d430685b1cd102cf934f05c80b6f368c6315a1465f96b9c9"
+  },
+  "version_id": "xM6yrLXPZw4Db5bu3NIB3RVOnMq4HTjW",
+  "issuer_commit": "33d46431e490398f36f69371e92f6151fc3a48c0",
+  "issuer_run": 52700108052,
+  "ticket_sha256": "c94be09ab9a187fb01c65ca3017e7ceefd2ba59d6e81a539aa2afc24a6df543d",
+  "s3_request_id": "0R29BB6W3B65JYA6"
+}
