@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 · 19:33 UTC · Worker upgrade verified, transfer pending
+
+**Verified deployment.** Mark's [two deployment receipts](https://github.com/bentlema/terraform/blob/8709fa4deb08bcefe26590d10e15869ed2f2d73b/docs/ARCHITECTURE.md) confirm the incoming policy and four worker upgrades. Both follow-up plans were clean. The live roles passed 62 simulated decisions each. All four sources were enabled with empty source and dead-letter queues. The shared allowance was exhausted. The Guide writer, Kenaz budget and batch were absent.
+
+**Legacy boundary.** The authenticated scheduler confirmed 000003 paused with no running occurrence. Its last run completed at 15:02:36 UTC, with the same idle preflight checkpoint and no new effects. Both production heads still match the lock, including [Guide 8c7dedca](https://github.com/bentlema/bible-visual-guide/commit/8c7dedcabb49df553b56542a2ec112ed81a05d3b). Both active manifests matched. The two Joshua packets reconcile to 16 originals, 20 review assets, 44 issuer and verifier runs and 66 jobs. Preserve both spent batch reads. The last occurrence confirmed both private restores. The final eight approvals remain in the migration history.
+
+**Operator decision.** Mark requested commands for [retirement and transfer](architecture/image-gen.md#writer-retirement-and-transfer). Keep the schedule disabled. Preserve the original production branches and all holds. The private terminal record must precede a verified ledger handoff. Neither action has a live receipt yet. Do not run normal lock recovery or authorize spending. Kenaz, father of Othniel, remains the sole new draft, unsent. Continue editorial inventory at Judges 1. The separate narrative release remains held.
+
 ## December 30, 2026 UTC · Production design and diagram maintenance
 
 Mark requested the [full production design](architecture/image-gen.md#proposed-production-dashboard-and-service-flow) including the owner dashboard. [Terraform 10cdf68a](https://github.com/bentlema/terraform/blob/10cdf68a898f07c6bb55a293cc4d4934f0a05f8b/aws/render/PRODUCTION.md) records the proposed production path alongside both sandbox SVGs. Keep all SVGs, Mermaid diagrams and related documentation aligned on every commit and PR. The architecture checks cover queue order, diagram structure and review evidence. People still verify service behavior and layout.

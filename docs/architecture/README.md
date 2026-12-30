@@ -1,6 +1,6 @@
 # Visual Bible Guide engineering guide
 
-**Production paused December 30, 2026.** The hourly schedule is disabled. Its last occurrence ended with the writer lock idle and still owned. Read the [migration checkpoint](../CURRENT-HANDOFF.md) before using any legacy procedure. No replacement writer is active.
+**Production paused December 30, 2026.** The hourly schedule is disabled. Its last occurrence ended with the writer lock idle and still owned. Read the [migration checkpoint](../CURRENT-HANDOFF.md) before using any legacy procedure. The updated workers are deployed. [Ownership transfer](image-gen.md#writer-retirement-and-transfer) awaits the operator and remains separate from release.
 
 The project turns the immutable KJV Pure Cambridge Edition into an illustrated reading collection. Portraits establish continuity for future scenes. A successful upload proves storage, an independent receipt proves which bytes were saved, and Mark Bentley decides whether a likeness may be used.
 

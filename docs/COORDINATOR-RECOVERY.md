@@ -1,6 +1,8 @@
 # Coordinator ownership and interruption recovery
 
-The sole production writer is the existing hourly task 000003. See [how the writer lock works](architecture/operations.md#coordinator-writer-lock) for ownership and state transitions. Keep the active release and all job, media, budget, scope and review checks. Never upload a lock file, task prompt, signed URL, private artifact or credential to the guide.
+**Migration exception · December 30, 2026.** The hourly task 000003 is paused. Its last run ended idle in preflight. Follow the [handoff](CURRENT-HANDOFF.md) and [terminal retirement procedure](architecture/image-gen.md#writer-retirement-and-transfer). A retirement record permanently closes the legacy path. Leave the private branch intact. Never interpret that record as a normal idle owner, release or failure to clear.
+
+The following recovery procedure describes the legacy hourly task 000003. See [how the writer lock works](architecture/operations.md#coordinator-writer-lock) for ownership and state transitions. Keep the active release and all job, media, budget, scope and review checks. Never upload a lock file, task prompt, signed URL, private artifact or credential to the guide.
 
 ## Reading a completed run
 

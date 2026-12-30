@@ -68,7 +68,11 @@ stateDiagram-v2
     Compare --> Preserve : Attempt or original exists
     Compare --> Hold : Uncertain history or ownership
     Compare --> AwaitRelease : New identity without a hold
-    AwaitRelease --> Hold : Old writer still owns the lock
+    AwaitRelease --> RetireLegacy : Legacy owner still present and verified idle
+    RetireLegacy --> Hold : Evidence changed or uncertain
+    RetireLegacy --> VerifyWriter : Terminal record confirmed
+    VerifyWriter --> Hold : Transfer incomplete
+    VerifyWriter --> AwaitRelease : Exclusive writer verified
     AwaitRelease --> Incoming : Exclusive ownership and approved release and budget
 ```
 
@@ -143,10 +147,21 @@ The [OpenAI calculator](https://developers.openai.com/api/docs/guides/image-gene
 
 After explicit authorization, compare one paired pilot on fresh, nonproduction subjects. Use the same frozen prompts, references permitted by both paths, composition and blind review rubric. Start with one request per path to validate preservation before committing the rest of a matched eight. Record operator interventions, throttling and inconclusive outcomes. Compare verified originals and owner-accepted versions per elapsed hour, call count per accepted version, actual cost per accepted version, p50/p95 latency and time to first complete sheet. Report unknown plan usage as unknown. Eight is a quality screen, not a reliable tail-latency or capacity estimate. Repeat under a bounded budget before scaling. Keep both paths available until Mark selects one.
 
+## Writer retirement and transfer
+
+**Deployment confirmed, transfer pending · December 30, 2026.** Keep 000003 paused. The operator verified the incoming permission change and all four upgraded packages in the existing render deployment. The [private procedure](https://github.com/bentlema/terraform/blob/8709fa4deb08bcefe26590d10e15869ed2f2d73b/aws/render/README.md#transfer-guide-ownership) and [service trace](https://github.com/bentlema/terraform/blob/8709fa4deb08bcefe26590d10e15869ed2f2d73b/aws/render/infrastructure.svg) cover the one-time handoff. The proposed production dashboard and scheduled producer remain future work.
+
+1. Check the paused scheduler, completed occurrence, both production histories and manifests, existing attempts, held versions, staged work, receipts, worker deployment and empty queues. Use the exact frozen history and Kenaz proposal.
+2. On the private coordination branch, append a terminal record with the same tree and only the reconciled idle commit as its parent. Confirm the published tip. Keep both production main branches unchanged. The old acquisition and recovery paths stop at this record.
+3. Check the retirement again before conditionally creating the new exclusive writer and its audit record together. Verify the writer, the audit record and the unfunded draft. If interrupted, leave the task paused and inspect the result before any further operation. A retired legacy writer with an absent new writer is a safe pause.
+4. Keep release separate. The first portrait still requires a distinct allowance and roster authorization. No historical portrait is resubmitted.
+
+Diagram review — Updated the [legacy writer diagram](operations.md#normal-transitions) and the transition below to show terminal retirement before new ownership. The private service trace and handoff diagram cover evidence and failures. The overview still shows the four-stage image path. The proposed production SVG still covers future automation. Checked the queue order and the release gate.
+
 ## Operations and cutover
 
 - Track logical completions from the ledger. [SQS counts are approximate](https://docs.aws.amazon.com/AWSSimpleQueueService/latest/SQSDeveloperGuide/sqs-available-cloudwatch-metrics.html) and include repeated deliveries. The dashboard shows backlog, in flight, delayed, oldest age, receive/delete rates, DLQs, concurrency, errors, throttles and invocation p95. A nonempty DLQ or sustained age over 15 minutes raises an alarm in CloudWatch. Select a notification destination separately.
 - For conversational status, start with the [CLI report](../../tools/image_gen/README.md). Before unattended reporting, provide a read-only private report workflow emitting sanitized counts, scope, UTC timestamp and last successful receipt. Chat can retrieve that summary through the repository connector without AWS credentials. No live data source is connected in this pilot.
 - Qualify mock recovery, then a private AWS smoke test, duplicate and crash drills, multi-roster drain, zero orphan jobs and an independently verified restore. Replay metadata from both systems in read-only mode. Require matching rosters, identities, prompt hashes, exact receipt evidence and outstanding decisions. Prove comparison-sheet and family parity on authorized test material.
-- Before any cutover, approve the budget, renderer, shared admission and release changes. Finish or reconcile every live transaction. Confirm the old writer is released, pause new legacy admission, snapshot the heads and ledger, import outstanding holds, approvals, versions and spent attempts, then switch one unclaimed roster to one authorized writer. Never let both dispatch for the same identity. Consolidate Git evidence through one serialized publisher using an expected head. Monitor a complete review cycle before expansion.
+- Before transfer, finish or reconcile every live transaction. Pause legacy admission, snapshot the heads and ledger, import outstanding holds, approvals, versions and spent attempts, then verify retirement and exclusive ownership. Approve the renderer, roster and budget separately before dispatch. Never let both dispatch for the same identity. Consolidate Git evidence through one serialized publisher using an expected head. Monitor a complete review cycle before expansion.
 - Rollback stops new admission first. Pause polling, allow in-flight operations to finish or enter reconciliation, preserve every object and outstanding charge, and reconcile both systems by identity. Restore legacy ownership only after the new writer is fenced and legacy history reflects the new attempts. Replay only proven unstarted work.

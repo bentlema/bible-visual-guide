@@ -51,6 +51,8 @@ If the task is lost, reconcile pending work and confirm there is no other enable
 
 ## Coordinator writer lock
 
+**December 30 migration.** Keep the task paused. Only the [separate handoff](image-gen.md#writer-retirement-and-transfer) may retire the confirmed idle checkpoint. Do not use a normal release or reactivate the schedule for this step.
+
 One run at a time can reserve portraits, request signed access, publish assets and update production metadata. This rule spans both repositories and all active rosters. Within one reservation the Coordinator can run permitted image calls in parallel. A second writer could otherwise see the same unused identities and charge them twice.
 
 | Actor | Responsibility |
@@ -78,6 +80,7 @@ flowchart TD
     B -->|Heartbeat during a wait| B
     B -->|Verify and checkpoint| I
     I -->|Release after closeout| R
+    I -->|Operator verifies terminal pause| T["Retired · no legacy successor"]
 ```
 
 **Idle** is the checkpoint between transactions. The run still owns the lock, even if preflight finds nothing to do. **Busy** covers a generation reservation (`pair`, including an eligible [four-person wave](../PORTRAIT-FOUR.md)), a signed read (`read`), sheet publication (`slot`) or a metadata change (`metadata`), including the handoff.
@@ -95,6 +98,7 @@ The deadline stops new work. It cannot cancel an issued ticket or establish whet
 | `released` | Validate the release against its idle parent and acquire with a fresh identity after checking for overlap. Reconcile production eligibility separately. |
 | `idle` | The sole new occurrence can [recover directly](../COORDINATOR-RECOVERY.md#private-ref-lifecycle) only if the previous run completed or failed before this run started, both heads still match and all evidence is clean. Ownership passes in one conditional update. |
 | `busy` | Stop for reconciliation. The only automated exception is a [staged roster change](../COORDINATOR-RECOVERY.md#interrupted-roster-rotation) after the previous run ended with a changed start time. The repair run must prove every prerequisite, finish only that change and end without starting production. |
+| Terminal retirement | Stop. No legacy acquisition or recovery. Verify replacement ownership separately. |
 | Missing or contradictory evidence | Preserve private evidence and escalate. Keep the current branch intact. |
 
 If the scheduler reports a different start for the same ID, stop new effects. Only the continuous owner with its original token and [verified history](../COORDINATOR-RECOVERY.md#start-changes-and-closeout--december-28-2026) may close normally. The clock never restarts.
