@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 UTC · Joshua intake complete in draft and Kenaz prepared
+
+**Coverage.** The [additive inventory](../art-direction/character-registry/intake/README.md) reviewed all 244 verses in Joshua 16–24 against the pinned KJV PCE. It maps 57 returning identities, including references through tribes and families, without counting them as new portraits. Keep Abiezer versus Jeezer and the Hinnom place-name open. Neither adds a person or changes an imported hold. Joshua 24:29 records Joshua's age at death. No new age version is authorized. Coverage with the continuation is **211 of 929 chapters**, next **Judges 1**. The unchanged production registry ends at Joshua 15.
+
+**One proposed first portrait.** Mark requested production intake starting with [Kenaz, father of Othniel](../art-direction/character-registry/intake/kenaz-01.json). The [offline compiler](../tools/image_gen/BIBLE.md#prepare-the-kenaz-draft) selects only the existing Joshua candidate. It borrows the shallow chin cleft in the approved Othniel lineage as a text cue. Keep Caleb unresolved and the Genesis namesake separate. The request file digest is `541b53f7f5e8ace86814c1f362bb79c9aae9595b1c4ef5523b1bfda6471c2504`. This digest identifies the draft. It grants no release.
+
+**Release and review.** The [private implementation](https://github.com/bentlema/terraform/pull/16) separates read-only planning from authorization, first-person claims, per-release attempt limits and recoverable handoff. A completed review packet is stored separately from queue work. Owner decisions bind to the specific image version. Never infer approval from technical completion. Keep the idle legacy lock and both production heads unchanged. The next safe action is an operator read-only plan. Production ownership, worker deployment and spending have not been activated for this draft.
+
 ## December 30, 2026 UTC · History imported and first-portrait preview checked
 
 **Import verified in the render sandbox.** Mark ran [the operator at ac24c9b3](https://github.com/bentlema/terraform/blob/ac24c9b34ec70a34b851eb32502b88d468b804ca/aws/render/README.md#import-paused-guide-history) against [Guide 3ed97732](https://github.com/bentlema/bible-visual-guide/commit/3ed97732126d12ca594f1aa5d22ef72388ee8bab). The data identifies the paused Guide commit `8c7dedcabb49df553b56542a2ec112ed81a05d3b` plus the subsequent eight-person decision. The supplied output went from absent with 1,817 missing to complete twice with zero missing, 19 other rows and rendering unauthorized. The matching SHA-256 was `66b94687f8a92e97a9160b38ebd4dd093ab2320f2d25d8a4ccdcadc6c8b62cba`. This verifies imported metadata. Original object versions remain in place.

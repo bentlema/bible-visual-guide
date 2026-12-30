@@ -54,3 +54,7 @@ Join historical paths to immutable S3 versions using the migration inventory. Ve
 ## December 30, 2026 · Keep admission separate from historic profile status
 
 A registry describes people across books. Some profiles still show the status from the day they were drafted. The [preview](../../tools/image_gen/guide_admission.py) uses the checked import, one canonical identity and the selected exact version. An identity hold takes precedence. Resolve any unapproved identity with history before considering a new portrait. An approved child can inform a parent's text cue without becoming a parent reference. This checkpoint is intentionally frozen. A future production writer must also read current state and reserve work atomically.
+
+## December 30, 2026 · Keep the book boundary and review the exact roster
+
+Use an additive, digest-pinned chapter inventory after a frozen release. The new operator can prepare one through eight distinct people from the same book. A book-end remainder like Kenaz gets an explicit roster of its own. No padding, silent dispatch or change to the old eight-person release rules. A short roster needs the same authority and review as a full one. The final version stays private in S3 while owner decisions are pending. Queue acknowledgements remain independent of creative acceptance. Hold or revision requests preserve the existing version and grant no new call.

@@ -71,3 +71,18 @@ Each book occurrence points back to one canonical person. Validate all reference
 | `candidate` | Review the profile, passage, setting and family links. No release is implied. |
 
 The private report includes family cues only from approved relatives, with each role relative to the candidate. The profile and family suggestions describe artistic choices. No images are fetched. The report has no generation prompt or runnable manifest. The [handoff](../../docs/CURRENT-HANDOFF.md) records the observed totals and next editorial work. A changed export needs a fresh review before changing the pinned digest.
+
+## Prepare the Kenaz draft
+
+Use [guide_intake.py](guide_intake.py) at this revision with the original private export. The compiler checks the [Joshua inventory](../../art-direction/character-registry/intake/README.md), immutable Scripture, editorial roster and historical eligibility. Use a fresh output directory outside Git.
+
+```bash
+umask 077
+python3 -I -B tools/image_gen/guide_intake.py "$D/history.json" "$D/kenaz-01"
+```
+
+Expect one request with SHA-256 `541b53f7f5e8ace86814c1f362bb79c9aae9595b1c4ef5523b1bfda6471c2504` for the entire `requests.json` file. The separate `inventory.json` records the continuation including age evidence, returning identities and open occurrences. Keep both local. The private operator freezes the renderer and generates the distinct manifest digest before any possible release. Its read-only plan checks the matching live ledger.
+
+Kenaz has no verified pair of parents in this checkpoint. His son supplies one subtle shared trait. No source image is attached. For future siblings with two known parents, the compiler derives artistic emphasis from canonical identity and creative version independently of gender. The weights are prompt guidance, never a biological calculation or an image similarity guarantee. They remain stable across retries. This first release has no numerical parent weights.
+
+The editor can review a single remainder without waiting for unrelated people. In the private system, an ordered manifest of recorded versions becomes a comparison sheet. Export it for owner review. Decisions refer to exact versions. Keep a held likeness out of reuse. A revision is feedback for a subsequent release, with separate approval and spend. An operator must verify the owner and the exact decision file before recording it. The browser cannot grant spending authority.

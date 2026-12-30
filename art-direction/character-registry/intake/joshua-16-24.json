@@ -1,0 +1,695 @@
+{
+  "book": "Joshua",
+  "version": 1,
+  "base_registry_sha256": "c0ad694351c81102a4669da3964bd73b5b3b74881420e8e55b288232789c3fa0",
+  "source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "encoding": "Windows-1252",
+    "verses": 658
+  },
+  "coverage": {
+    "status": "complete",
+    "from_chapter": 16,
+    "through_chapter": 24
+  },
+  "chapters": {
+    "16": {
+      "verses": 10,
+      "review": "Joseph’s descendants receive their territory. The boundary itinerary and Canaanites at Gezer introduce no individual."
+    },
+    "17": {
+      "verses": 18,
+      "review": "Machir and the Gilead families recur. Zelophehad’s five daughters appear before Eleazar and Joshua. The house of Joseph speaks collectively. Preserve Abiezer as an open occurrence."
+    },
+    "18": {
+      "verses": 28,
+      "review": "Joshua sends three men from each of seven tribes. They return a description of the land at Shiloh. No surveyor is distinguished. Reuse Bohan. Retain the Hinnom question. Rekem in verse 27 is a town."
+    },
+    "19": {
+      "verses": 51,
+      "review": "The remaining six tribal lots are described. Japhia is a place here. The children of Dan rename Leshem after Dan their father. Joshua receives Timnathserah. Eleazar and the unnamed family heads take part."
+    },
+    "20": {
+      "verses": 9,
+      "review": "Joshua receives instructions on cities of refuge. The slayer, neighbour, avenger, elders, high priest and stranger are roles in a general law. No particular case is narrated."
+    },
+    "21": {
+      "verses": 45,
+      "review": "Eleazar and Joshua hear the Levite request. The family heads remain collective. The list of forty-eight cities recalls the Levitical lines and distinguishes Arba father of Anak from Caleb son of Jephunneh."
+    },
+    "22": {
+      "verses": 34,
+      "review": "Joshua dismisses the eastern tribes. Phinehas and ten princes investigate the altar. The princes are unnamed representatives without individual distinctions. Achan’s ancestry is recalled. Ed denotes the altar."
+    },
+    "23": {
+      "verses": 16,
+      "review": "Joshua addresses Israel in old age. The elders, heads, judges and officers are addressed as groups. The law of Moses is recalled."
+    },
+    "24": {
+      "verses": 33,
+      "review": "At Shechem, Joshua recounts the patriarchs, deliverance and conquest. The assembly responds collectively. The chapter closes with Joshua’s death at 110, the burial of Joseph’s bones and Eleazar’s death. Hamor’s sons appear as a group, with Shechem individually named in the kinship clause."
+    }
+  },
+  "reused": {
+    "genesis/joseph": {
+      "wording": "Joseph",
+      "anchors": [
+        "16:1",
+        "16:4",
+        "17:1",
+        "17:2",
+        "17:14",
+        "17:16",
+        "17:17",
+        "18:5",
+        "18:11",
+        "24:32"
+      ],
+      "note": "Father of Manasseh. His house receives land. His bones are buried at Shechem."
+    },
+    "genesis/manasseh": {
+      "wording": "Manasseh",
+      "anchors": [
+        "16:4",
+        "16:9",
+        "17:1",
+        "17:2",
+        "17:3",
+        "17:5",
+        "17:6",
+        "17:7",
+        "17:8",
+        "17:9",
+        "17:10",
+        "17:11",
+        "17:12",
+        "17:17",
+        "18:7",
+        "20:8",
+        "21:5",
+        "21:6",
+        "21:25",
+        "21:27",
+        "22:1",
+        "22:7",
+        "22:9",
+        "22:10",
+        "22:11",
+        "22:13",
+        "22:15",
+        "22:21",
+        "22:30",
+        "22:31"
+      ],
+      "note": "Firstborn of Joseph and father of Machir. The name also denotes a tribe and its lands."
+    },
+    "genesis/ephraim": {
+      "wording": "Ephraim",
+      "anchors": [
+        "16:4",
+        "16:5",
+        "16:8",
+        "16:9",
+        "17:8",
+        "17:9",
+        "17:10",
+        "17:15",
+        "17:17",
+        "19:50",
+        "20:7",
+        "21:5",
+        "21:20",
+        "21:21",
+        "24:30",
+        "24:33"
+      ],
+      "note": "Ancestral name in the allotment. The mountain and the tribe introduce no new individual."
+    },
+    "genesis/machir": {
+      "wording": "Machir",
+      "anchors": [
+        "17:1",
+        "17:3"
+      ],
+      "note": "Firstborn of Manasseh, father of Gilead and a man of war."
+    },
+    "numbers/gilead-son-of-machir": {
+      "wording": "Gilead",
+      "anchors": [
+        "17:1",
+        "17:3"
+      ],
+      "note": "The lineage distinguishes the son of Machir from the territory bearing the same name."
+    },
+    "numbers/helek": {
+      "wording": "Helek",
+      "anchors": [
+        "17:2"
+      ],
+      "note": "Family line under Manasseh. Compare Numbers 26:29–32."
+    },
+    "numbers/asriel": {
+      "wording": "Asriel",
+      "anchors": [
+        "17:2"
+      ],
+      "note": "Family line under Manasseh. Compare Numbers 26:29–32."
+    },
+    "numbers/shechem-son-of-gilead": {
+      "wording": "Shechem",
+      "anchors": [
+        "17:2"
+      ],
+      "note": "Family line under Manasseh. Compare Numbers 26:29–32."
+    },
+    "numbers/hepher-son-of-gilead": {
+      "wording": "Hepher",
+      "anchors": [
+        "17:2",
+        "17:3"
+      ],
+      "note": "Family line under Manasseh. Compare Numbers 26:29–32."
+    },
+    "numbers/shemida": {
+      "wording": "Shemida",
+      "anchors": [
+        "17:2"
+      ],
+      "note": "Family line under Manasseh. Compare Numbers 26:29–32."
+    },
+    "numbers/zelophehad": {
+      "wording": "Zelophehad",
+      "anchors": [
+        "17:3"
+      ],
+      "note": "Hepher’s son. Compare Numbers 27:1."
+    },
+    "numbers/mahlah-daughter-of-zelophehad": {
+      "wording": "Mahlah",
+      "anchors": [
+        "17:3"
+      ],
+      "note": "One of the five daughters of Zelophehad who claim their inheritance. Compare Numbers 27:1."
+    },
+    "numbers/noah-daughter-of-zelophehad": {
+      "wording": "Noah",
+      "anchors": [
+        "17:3"
+      ],
+      "note": "One of the five daughters of Zelophehad who claim their inheritance. Compare Numbers 27:1."
+    },
+    "numbers/hoglah-daughter-of-zelophehad": {
+      "wording": "Hoglah",
+      "anchors": [
+        "17:3"
+      ],
+      "note": "One of the five daughters of Zelophehad who claim their inheritance. Compare Numbers 27:1."
+    },
+    "numbers/milcah-daughter-of-zelophehad": {
+      "wording": "Milcah",
+      "anchors": [
+        "17:3"
+      ],
+      "note": "One of the five daughters of Zelophehad who claim their inheritance. Compare Numbers 27:1."
+    },
+    "numbers/tirzah-daughter-of-zelophehad": {
+      "wording": "Tirzah",
+      "anchors": [
+        "17:3"
+      ],
+      "note": "One of the five daughters of Zelophehad who claim their inheritance. Compare Numbers 27:1."
+    },
+    "exodus/eleazar": {
+      "wording": "Eleazar",
+      "anchors": [
+        "17:4",
+        "19:51",
+        "21:1",
+        "22:13",
+        "22:31",
+        "22:32",
+        "24:33"
+      ],
+      "note": "Priest, son of Aaron and father of Phinehas."
+    },
+    "exodus/joshua": {
+      "wording": "Joshua",
+      "anchors": [
+        "17:4",
+        "17:14",
+        "17:15",
+        "17:17",
+        "18:3",
+        "18:8",
+        "18:9",
+        "18:10",
+        "19:49",
+        "19:51",
+        "20:1",
+        "21:1",
+        "22:1",
+        "22:6",
+        "22:7",
+        "23:1",
+        "23:2",
+        "24:1",
+        "24:2",
+        "24:19",
+        "24:21",
+        "24:22",
+        "24:24",
+        "24:25",
+        "24:26",
+        "24:27",
+        "24:28",
+        "24:29",
+        "24:31"
+      ],
+      "note": "Leader and son of Nun. At his death he is 110."
+    },
+    "exodus/nun-father-of-joshua": {
+      "wording": "Nun",
+      "anchors": [
+        "17:4",
+        "19:49",
+        "19:51",
+        "21:1",
+        "24:29"
+      ],
+      "note": "Joshua’s father."
+    },
+    "exodus/moses": {
+      "wording": "Moses",
+      "anchors": [
+        "17:4",
+        "18:7",
+        "20:2",
+        "21:2",
+        "21:8",
+        "22:2",
+        "22:4",
+        "22:5",
+        "22:7",
+        "22:9",
+        "23:6",
+        "24:5"
+      ],
+      "note": "Former leader recalled in the law, distribution of land and deliverance from Egypt."
+    },
+    "genesis/asher": {
+      "wording": "Asher",
+      "anchors": [
+        "17:7",
+        "17:10",
+        "17:11",
+        "19:24",
+        "19:31",
+        "19:34",
+        "21:6",
+        "21:30"
+      ],
+      "note": "Ancestral name in a tribal allotment. The land and families are collective."
+    },
+    "genesis/issachar": {
+      "wording": "Issachar",
+      "anchors": [
+        "17:10",
+        "17:11",
+        "19:17",
+        "19:23",
+        "21:6",
+        "21:28"
+      ],
+      "note": "Ancestral name in a tribal allotment. The land and families are collective."
+    },
+    "genesis/judah": {
+      "wording": "Judah",
+      "anchors": [
+        "18:5",
+        "18:11",
+        "18:14",
+        "19:1",
+        "19:9",
+        "19:34",
+        "20:7",
+        "21:4",
+        "21:9",
+        "21:11"
+      ],
+      "note": "Ancestral name in a tribal allotment. The land and families are collective."
+    },
+    "genesis/gad": {
+      "wording": "Gad",
+      "anchors": [
+        "18:7",
+        "20:8",
+        "21:7",
+        "21:38",
+        "22:9",
+        "22:10",
+        "22:11",
+        "22:13",
+        "22:15",
+        "22:21",
+        "22:25",
+        "22:30",
+        "22:31",
+        "22:32",
+        "22:33",
+        "22:34"
+      ],
+      "note": "Ancestral name in a tribal allotment. The land and families are collective."
+    },
+    "genesis/benjamin": {
+      "wording": "Benjamin",
+      "anchors": [
+        "18:11",
+        "18:20",
+        "18:21",
+        "18:28",
+        "21:4",
+        "21:17"
+      ],
+      "note": "Ancestral name in a tribal allotment. The land and families are collective."
+    },
+    "genesis/simeon": {
+      "wording": "Simeon",
+      "anchors": [
+        "19:1",
+        "19:8",
+        "19:9",
+        "21:4",
+        "21:9"
+      ],
+      "note": "Ancestral name in a tribal allotment. The land and families are collective."
+    },
+    "genesis/zebulun": {
+      "wording": "Zebulun",
+      "anchors": [
+        "19:10",
+        "19:16",
+        "19:27",
+        "19:34",
+        "21:7",
+        "21:34"
+      ],
+      "note": "Ancestral name in a tribal allotment. The land and families are collective."
+    },
+    "genesis/naphtali": {
+      "wording": "Naphtali",
+      "anchors": [
+        "19:32",
+        "19:39",
+        "20:7",
+        "21:6",
+        "21:32"
+      ],
+      "note": "Ancestral name in a tribal allotment. The land and families are collective."
+    },
+    "genesis/reuben": {
+      "wording": "Reuben",
+      "anchors": [
+        "18:7",
+        "18:17",
+        "20:8",
+        "21:7",
+        "21:36",
+        "22:9",
+        "22:10",
+        "22:11",
+        "22:13",
+        "22:15",
+        "22:21",
+        "22:25",
+        "22:30",
+        "22:31",
+        "22:32",
+        "22:33",
+        "22:34"
+      ],
+      "note": "Tribal ancestor also named alongside Bohan. Do not infer Bohan’s precise generation."
+    },
+    "joshua/bohan-son-of-reuben": {
+      "wording": "Bohan",
+      "anchors": [
+        "18:17"
+      ],
+      "note": "The same boundary stone as in Joshua 15:6."
+    },
+    "genesis/dan": {
+      "wording": "Dan",
+      "anchors": [
+        "19:40",
+        "19:47",
+        "19:48",
+        "21:5",
+        "21:23"
+      ],
+      "note": "Tribal ancestor, expressly remembered when Leshem is renamed."
+    },
+    "exodus/aaron": {
+      "wording": "Aaron",
+      "anchors": [
+        "21:4",
+        "21:10",
+        "21:13",
+        "21:19",
+        "24:5",
+        "24:33"
+      ],
+      "note": "Priest and father of Eleazar. Sent with Moses."
+    },
+    "genesis/kohath": {
+      "wording": "Kohath",
+      "anchors": [
+        "21:5",
+        "21:20",
+        "21:26"
+      ],
+      "note": "Ancestral reference in the allocation of Levitical cities."
+    },
+    "genesis/gershon": {
+      "wording": "Gershon",
+      "anchors": [
+        "21:6",
+        "21:27"
+      ],
+      "note": "Ancestral reference in the allocation of Levitical cities."
+    },
+    "genesis/merari": {
+      "wording": "Merari",
+      "anchors": [
+        "21:7",
+        "21:34",
+        "21:40"
+      ],
+      "note": "Ancestral reference in the allocation of Levitical cities."
+    },
+    "genesis/levi": {
+      "wording": "Levi",
+      "anchors": [
+        "21:10"
+      ],
+      "note": "Ancestral reference in the allocation of Levitical cities."
+    },
+    "joshua/arba-father-of-anak": {
+      "wording": "Arba",
+      "anchors": [
+        "21:11"
+      ],
+      "note": "Called father of Anak in the account of Hebron."
+    },
+    "numbers/anak": {
+      "wording": "Anak",
+      "anchors": [
+        "21:11"
+      ],
+      "note": "Named with his father Arba."
+    },
+    "numbers/caleb-son-of-jephunneh": {
+      "wording": "Caleb",
+      "anchors": [
+        "21:12"
+      ],
+      "note": "Receives fields and villages at Hebron."
+    },
+    "numbers/jephunneh-father-of-caleb": {
+      "wording": "Jephunneh",
+      "anchors": [
+        "21:12"
+      ],
+      "note": "Caleb’s father."
+    },
+    "exodus/phinehas-son-of-eleazar": {
+      "wording": "Phinehas",
+      "anchors": [
+        "22:13",
+        "22:30",
+        "22:31",
+        "22:32",
+        "24:33"
+      ],
+      "note": "Son of Eleazar. Leads the inquiry about the altar."
+    },
+    "joshua/achan-son-of-carmi": {
+      "wording": "Achan",
+      "anchors": [
+        "22:20"
+      ],
+      "note": "The accursed thing recalls Joshua 7:1."
+    },
+    "genesis/zerah-son-of-judah": {
+      "wording": "Zerah",
+      "anchors": [
+        "22:20"
+      ],
+      "note": "Ancestor of Achan through Zabdi and Carmi. Joshua 7:1 supplies the intervening generations."
+    },
+    "genesis/terah": {
+      "wording": "Terah",
+      "anchors": [
+        "24:2"
+      ],
+      "note": "Father of Abraham and Nachor."
+    },
+    "genesis/abraham": {
+      "wording": "Abraham",
+      "anchors": [
+        "24:2",
+        "24:3"
+      ],
+      "note": "Son of Terah and father of Isaac."
+    },
+    "genesis/nahor-brother-of-abraham": {
+      "wording": "Nachor",
+      "anchors": [
+        "24:2"
+      ],
+      "note": "Son of Terah, spelled Nahor in Genesis 11:26–27. Distinguish Terah’s father in Genesis 11:24."
+    },
+    "genesis/isaac": {
+      "wording": "Isaac",
+      "anchors": [
+        "24:3",
+        "24:4"
+      ],
+      "note": "Father of Jacob and Esau."
+    },
+    "genesis/jacob": {
+      "wording": "Jacob",
+      "anchors": [
+        "24:4",
+        "24:32"
+      ],
+      "note": "Goes to Egypt with his children. He acquired the ground where Joseph’s bones are buried."
+    },
+    "genesis/esau": {
+      "wording": "Esau",
+      "anchors": [
+        "24:4"
+      ],
+      "note": "Receives mount Seir."
+    },
+    "numbers/balak-son-of-zippor": {
+      "wording": "Balak",
+      "anchors": [
+        "24:9"
+      ],
+      "note": "King of Moab who summons Balaam."
+    },
+    "numbers/zippor-father-of-balak": {
+      "wording": "Zippor",
+      "anchors": [
+        "24:9"
+      ],
+      "note": "Balak’s father."
+    },
+    "numbers/balaam-son-of-beor": {
+      "wording": "Balaam",
+      "anchors": [
+        "24:9",
+        "24:10"
+      ],
+      "note": "He blesses Israel despite Balak’s summons."
+    },
+    "numbers/beor-father-of-balaam": {
+      "wording": "Beor",
+      "anchors": [
+        "24:9"
+      ],
+      "note": "Balaam’s father, distinct from the father of Bela in Genesis 36:32."
+    },
+    "numbers/sihon-king-of-the-amorites": {
+      "wording": "two kings of the Amorites",
+      "anchors": [
+        "24:12"
+      ],
+      "note": "The pair is unnamed in this verse. Joshua 2:10 and 9:10 name Sihon and Og."
+    },
+    "numbers/og-king-of-bashan": {
+      "wording": "two kings of the Amorites",
+      "anchors": [
+        "24:12"
+      ],
+      "note": "The pair is unnamed in this verse. Joshua 2:10 and 9:10 name Sihon and Og."
+    },
+    "genesis/hamor": {
+      "wording": "Hamor",
+      "anchors": [
+        "24:32"
+      ],
+      "note": "Father of Shechem. His sons are mentioned collectively in the account of the purchase."
+    },
+    "genesis/shechem": {
+      "wording": "father of Shechem",
+      "anchors": [
+        "24:32"
+      ],
+      "note": "Hamor’s son, distinct from the city in this verse and the Manassite family in 17:2."
+    }
+  },
+  "holds": {
+    "abiezer": {
+      "wording": "Abiezer",
+      "anchors": [
+        "17:2"
+      ],
+      "compare_with": "numbers/jeezer",
+      "references": [
+        "Numbers 26:29",
+        "Numbers 26:30",
+        "Numbers 26:31",
+        "Numbers 26:32",
+        "Joshua 17:1",
+        "Joshua 17:2",
+        "Joshua 17:3",
+        "1 Chronicles 7:18"
+      ],
+      "reason": "Abiezer and Jeezer each head a list alongside Helek, Asriel, Shechem, Hepher and Shemida in the Manasseh line. The parallel supports comparison. The two lists do not explicitly identify the two names as one person. Check the later genealogy separately. Keep this occurrence open without merging, reusing a likeness or creating a second person."
+    },
+    "valley-of-the-son-of-hinnom": {
+      "wording": "son of Hinnom",
+      "anchors": [
+        "18:16"
+      ],
+      "references": [
+        "Joshua 15:8",
+        "Joshua 18:16"
+      ],
+      "reason": "The repeated boundary description preserves the earlier question about Hinnom and the unnamed son. The place-name gives no independent biographical information about either. No new likeness."
+    }
+  },
+  "age_notes": {
+    "exodus/joshua": {
+      "references": [
+        "Joshua 23:1",
+        "Joshua 23:2",
+        "Joshua 24:29"
+      ],
+      "age_at_death": 110,
+      "note": "Joshua describes himself as old. Preserve his existing identity. A young-adult likeness alone cannot authorize an older depiction."
+    }
+  },
+  "candidates": []
+}

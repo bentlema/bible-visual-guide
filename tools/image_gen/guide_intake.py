@@ -1,0 +1,146 @@
+"""Compile the first Guide roster offline. No dispatch, provider or AWS credentials."""
+
+import argparse
+import json
+import os
+import sys
+from hashlib import sha256
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+try:
+    import joshua_intake
+    from guide_admission import check, preview
+finally:
+    sys.path.pop(0)
+
+ROSTER = "art-direction/character-registry/intake/kenaz-01.json"
+ROSTER_SHA = "42df3c2a494a9922202244aa353b2c498160218291da6fcf2aef041f72aecbbc"
+STYLE = (
+    "Create a vertical head-and-shoulders watercolor on warm textured paper. "
+    "Use rich transparent pigments, fine engraved pen lines and soft daylight. "
+    "Keep the eyes detailed and the brushwork visible. No lettering, border, halo, "
+    "modern objects or other figures."
+)
+
+
+def encode(value):
+    return json.dumps(
+        value, ensure_ascii=False, sort_keys=True, separators=(",", ":"), allow_nan=False
+    ).encode()
+
+
+def read_roster(raw):
+    check(sha256(raw).hexdigest() == ROSTER_SHA, "Unreviewed editorial roster")
+    return json.loads(raw)
+
+
+def select(roster, candidates):
+    eligible = {c["identity"]: c for c in candidates}
+    ids = [brief["identity"] for brief in roster]
+    check(
+        1 <= len(ids) <= 8 and len(set(ids)) == len(ids) and set(ids) <= eligible.keys(),
+        "Expected one to eight distinct eligible first portraits",
+    )
+    return [(brief, eligible[brief["identity"]]) for brief in roster]
+
+
+def family_direction(identity, version, cues):
+    """Use reproducible artistic emphasis. A retry can never reshuffle the family."""
+    parents = {r["role"]: r["trait"] for r in cues if r["role"] in ("father", "mother")}
+    check(len(parents) == sum(c["role"] in ("father", "mother") for c in cues), "Ambiguous parents")
+    if set(parents) == {"mother", "father"}:
+        seed = sha256(f"family-v1/{identity}/{version}".encode()).digest()
+        maternal = (35, 45, 50, 55, 65)[int.from_bytes(seed[:4], "big") % 5]
+        weights = {"mother": maternal, "father": 100 - maternal}
+        details = " and ".join(
+            f"{n}% emphasis on the {role}’s {parents[role]}" for role, n in weights.items()
+        )
+        return f"As an artistic guide, give {details}. Keep an individual face.", weights
+    traits = list(dict.fromkeys(c["trait"] for c in cues))
+    if not traits:
+        return "", {}
+    return "Suggest the family resemblance subtly through " + " and ".join(traits) + ".", {}
+
+
+def request(brief, person, report, records):
+    key = person["identity"]
+    book, pid = key.split("/")
+    profile = records["person:" + pid]["occurrences"][book]["profile"]
+    check(brief["reference"] == person["reference"] and profile["version"] == 1, "Profile mismatch")
+    check(person["family_note"].strip() or person["family_cues"], "Missing continuity review")
+    family, weights = family_direction(key, 1, person["family_cues"])
+    parts = [
+        brief["subject_direction"],
+        family,
+        brief["setting_direction"],
+        STYLE,
+        brief["composition"],
+    ]
+    prompt = " ".join(p for p in parts if p)
+    return {
+        "schema": 1,
+        "project": "visual-bible",
+        "kind": "portrait",
+        "subject": pid + "-" + brief["stage_id"],
+        "version": 1,
+        "style": {"id": "visual-bible-watercolor-engraved-pen"},
+        "prompt": prompt,
+        "references": [],
+        "metadata": {
+            "person_id": pid,
+            "book": book,
+            "stage_id": brief["stage_id"],
+            "name": person["name"],
+            "reference": person["reference"],
+            "profile_version": profile["version"],
+            "profile_sha256": sha256(encode(profile)).hexdigest(),
+            "appearance": person["appearance"],
+            "scripture_sha256": joshua_intake.PCE_SHA,
+            "history_sha256": report["history_sha256"],
+            "intake_sha256": report["intake_sha256"],
+            "roster_sha256": ROSTER_SHA,
+            "family_cues": person["family_cues"],
+            "family_note": person["family_note"],
+            "artistic_weights": weights,
+            "region": person["region"],
+            "owner_likeness_required": True,
+        },
+    }
+
+
+def prepare(history, root=ROOT):
+    report = joshua_intake.inventory(history, root)
+    existing = preview(history)
+    roster = read_roster((root / ROSTER).read_bytes())
+    # An occurrence in the continuation is not a newly admitted person.
+    selected = select(roster, existing["candidates"])
+    records = {r["id"]: r for r in json.loads(history)["records"]}
+    requests = [request(brief, person, report, records) for brief, person in selected]
+    return requests, report
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("history", type=Path)
+    parser.add_argument("output", type=Path)
+    args = parser.parse_args()
+    os.umask(0o077)
+    try:
+        requests, report = prepare(args.history.read_bytes())
+        args.output.mkdir(mode=0o700, exist_ok=False)
+        for name, body in (("inventory.json", report), ("requests.json", requests)):
+            with (args.output / name).open("xb") as stream:
+                stream.write(encode(body))
+    except (OSError, KeyError, ValueError) as error:
+        parser.error(str(error))
+    print(
+        f"Joshua 16–24 · {report['verses_reviewed']} verses · {len(report['reused'])} returning identities · {len(report['holds'])} open occurrences"
+    )
+    print(f"{report['total_chapters_reviewed']}/929 chapters · next {report['next_chapter']}")
+    print("Draft only. Requests SHA-256", sha256(encode(requests)).hexdigest())
+
+
+if __name__ == "__main__":
+    main()
