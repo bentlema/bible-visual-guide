@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 · Judges approvals verified and Ruth inventoried
+
+**Live checkpoint.** Mark's operator checked three exact eight-member rosters against the live versions. The first read showed all three pending. The subsequent owner write and readback showed three decided sheets and 24 verified approvals. Keep these originals, including Manoah and his wife v001. Never repeat the purchase or owner write.
+
+**Decision.** Mark delegated routine likeness acceptance and family-reference use to AI for new portraits. [Record the reviewer separately](architecture/decisions.md#delegated-likeness-review). Escalate uncertainty, preserve holds and owner precedence, and keep all publication separate. Keep the Coordinator retired. Routine reviews need no new personal attestation.
+
+**Ready for planning.** [Judges 04–09](../art-direction/character-registry/intake/README.md#judges-family-references) cover the remaining 47 identified people. Samson leads with two references. Check current approvals and holds again when releasing. The [Ruth inventory](../art-direction/character-registry/intake/README.md#ruth) advances editorial coverage to 236 of 929 chapters. Next inventory is 1 Samuel 1. No launch, review calls, new approvals, background production through Malachi or publication are established for this work. Use the [private operator](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/render/README.md#remaining-judges) to plan the bounded runs.
+
 ## December 30, 2026 · 22:25:26 UTC · Judges 01–03 recorded, owner choices ready to file
 
 **Final operator report.** All 24 v001 portraits from the [frozen inventory](https://github.com/bentlema/bible-visual-guide/commit/bda269870ea1f1c98fc02b7df39acc9952c084c7) reached `recorded` with 24 stored attempts. Each of the three grants reached zero. The [monitor](https://github.com/bentlema/terraform/blob/40d0f52e88d486cce62cba4b4d890ba233ea663d/aws/render/judges.py) verified 57 exact object versions per sheet, 171 in total. No holds, blocks, unconfirmed sends or nonempty queues appeared in the final sample. Judges 02 recorded a portrait before Judges 01 completed. The first job creation to last recording took 629 seconds, or 2.29 portraits per minute.

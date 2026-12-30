@@ -1,0 +1,82 @@
+[
+  {
+    "identity": "judges/jabin-king-of-hazor-in-judges",
+    "stage_id": "adult",
+    "reference": "Judges 4:2",
+    "subject_direction": "Paint Jabin, king at Hazor in the days of Deborah, alone in mature adulthood. Give him a high forehead, reddish brown skin, a thick, blunt-ended dark beard and narrow, watchful hazel eyes. A single slender woven band holds back his dark wavy hair.",
+    "setting_direction": "Choose a rich red-violet mantle over pale flax with a fine ochre selvedge. Against a muted stone wall show a soft reflected glow. Keep the dress free of insignia.",
+    "composition": "View the face at eye level in a quarter turn to the viewer’s left. Let his eyes hold ours and the chin sit back slightly. Use fine pen work around the mouth.",
+    "parents": {},
+    "traits": {}
+  },
+  {
+    "identity": "judges/lapidoth-husband-of-deborah",
+    "stage_id": "adult",
+    "reference": "Judges 4:4",
+    "subject_direction": "Paint Lapidoth, husband of Deborah, alone as a mature man with an open, narrow face, deeply tanned skin, a rounded jaw, sparse copper-brown beard and a scattering of grey at the temples. Give him slightly hooded brown eyes and a quiet half smile.",
+    "setting_direction": "Place a charcoal-blue cloth over a plain oat-coloured tunic. Let the background dissolve into a loose wash of limestone and thyme.",
+    "composition": "Turn the shoulders to the right. Bow the head just enough to show a little of the part in his hair. His eyes rest to one side in a moment of private amusement.",
+    "parents": {},
+    "traits": {}
+  },
+  {
+    "identity": "judges/heber-the-kenite",
+    "stage_id": "adult",
+    "reference": "Judges 4:11",
+    "subject_direction": "Paint Heber the Kenite alone as a weathered adult man with a wide, strongly angled jaw, a flattened nasal bridge, warm brown eyes and a short beard flecked with red. Let a thin line of perspiration catch the light beneath his haircloth.",
+    "setting_direction": "Use a loosely knotted sand-coloured headcloth, weathered brown wool and an ochre tunic. Suggest the taut edge of a dark tent against open pasture.",
+    "composition": "Bring the face into clear right profile. Keep the nearer shoulder relaxed and the eye alert. Use short engraved strokes to mark the beard at the turning edge of his jaw.",
+    "parents": {},
+    "traits": {}
+  },
+  {
+    "identity": "judges/midianite-camp-dreamer",
+    "stage_id": "adult",
+    "reference": "Judges 7:13",
+    "subject_direction": "Paint the unnamed man recounting his dream in the camp of Midian alone as a young-looking adult with tawny brown skin, loose dark curls, large, sleepless eyes, heavy arched brows and light stubble. His mouth is slightly open in mid-sentence.",
+    "setting_direction": "Set a pale woven scarf over a tunic of soft red earth. A single diagonal of dark tent cloth crosses a smoky blue wash well behind him. Paint only his portrait, with no vision or dream objects.",
+    "composition": "Show him leaning into the frame from the left and looking across it to the right. Use cool, clear light around the eyes with a warm reflection below the nose.",
+    "parents": {},
+    "traits": {}
+  },
+  {
+    "identity": "judges/midianite-camp-interpreter",
+    "stage_id": "adult",
+    "reference": "Judges 7:14",
+    "subject_direction": "Paint the unnamed man interpreting his fellow’s dream in the camp of Midian alone as a middle-aged man with deep brown skin, close-cut dark hair, angular cheekbones and a greying beard cut close below a heavy lower lip. Let his eyes narrow in sudden recognition.",
+    "setting_direction": "Lay a grey-green woollen wrap across a cream tunic. Behind him leave a softly stained expanse of cool paper and a short vertical stroke suggesting a tent opening.",
+    "composition": "Turn him toward the viewer’s left as if answering a companion outside the picture. Let the chin drop. Use a half tone across the forehead and a lighter patch on one cheek.",
+    "parents": {},
+    "traits": {}
+  },
+  {
+    "identity": "judges/zeeb-prince-of-midian",
+    "stage_id": "adult",
+    "reference": "Judges 7:25",
+    "subject_direction": "Paint Zeeb, prince of Midian, alone in his adult prime before capture. Give him a lean face, very dark eyes, a slim high-bridged nose, a small notch in one brow and a narrow black beard with a distinct point. His dark hair falls in soft waves behind the ears.",
+    "setting_direction": "Use a smoky violet tunic with a rust-coloured border and a plain, pale mantle. Let a band of dry riverbank dissolve into blue-grey water. Keep the portrait unarmed and peaceful.",
+    "composition": "Turn the shoulders obliquely and face forward with a cool, appraising gaze. Leave a wide border of light around the hair and darken the near side of the cloak.",
+    "parents": {},
+    "traits": {}
+  },
+  {
+    "identity": "judges/zalmunna-king-of-midian",
+    "stage_id": "adult",
+    "reference": "Judges 8:5",
+    "subject_direction": "Paint Zalmunna, king of Midian, alone as a mature man with a full face, a broad straight nose, heavy dark brows, a close rounded beard and strong silver streaks in dense black curls. Let his lips press together in concentration.",
+    "setting_direction": "Use a deep plum mantle patterned only at its woven edge over a cool grey tunic. Suggest a sunlit plain beyond a slope with a few dry ochre strokes. Keep his head uncovered.",
+    "composition": "Angle his face gently down toward the viewer’s right. Let light rake across the knotted brow and leave the cheek in warm reflected colour. Keep his bearing composed.",
+    "parents": {},
+    "traits": {}
+  },
+  {
+    "identity": "judges/young-man-of-succoth",
+    "stage_id": "young-adult",
+    "reference": "Judges 8:14",
+    "subject_direction": "Paint the unnamed young man of Succoth alone as a young adult with a fine-boned face, straight brown brows, a youthful scattering of freckles, dark wavy hair and a light moustache. Give him an attentive, slightly anxious look as if recalling names.",
+    "setting_direction": "Use a fully covering undyed tunic with a narrow blue-green trim. Let a pale wall of sun-dried brick show faintly behind him. Keep all writing, bonds and weapons outside the image.",
+    "composition": "Set his face a little off centre, eyes turned to the left and chin level. Use the finest lines for the lifted eyebrows and the corners of his parted lips.",
+    "parents": {},
+    "traits": {}
+  }
+]

@@ -68,3 +68,9 @@ The [verified handoff](../CURRENT-HANDOFF.md) closed the old writer permanently.
 ## December 30, 2026 · Continuous intake before dashboard development
 
 Mark prioritized throughput and accepted the local HTML comparison and downloaded decision workflow. [Freeze independent first portraits](image-gen.md#continuous-guide-intake) together, authorize a bounded feed, then dispatch each job separately. Three sheets can proceed without three manual releases. Store owner decisions against immutable versions. Block dependent family work until the relevant exact versions are usable. Preserve existing recovery rules for interrupted purchases. Keep publication separate. Revisit CloudFront, Cognito and API Gateway after production is running.
+
+## Delegated likeness review
+
+On December 30, 2026, Mark authorized AI to accept routine new portraits and use approved versions as family references. Limit that delegation to the exact artwork, role and pinned policy. Keep owner decisions authoritative. Historical approvals, holds and prior spending evidence remain intact. Escalate ambiguous identities, conflicts and uncertain visual outcomes. An uncertain provider result consumes its reservation pending reconciliation. Do not copy a delegated choice into an owner attestation.
+
+The first [implementation](image-gen.md#delegated-likeness-review) runs on the operator's machine. Private comparisons can be viewed together later. Keep review independent of the four queue acknowledgements. A likeness decision cannot grant spending, publish artwork or open narrative production. The goal of continuous work through Malachi requires further inventory and separately bounded releases.

@@ -1,0 +1,451 @@
+{
+  "book": "Ruth",
+  "schema": 1,
+  "previous": "46acb39839ae30605ee525065401e6be4e0993be740bcae700a4c8d69ec09f7d",
+  "source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "verses": 85
+  },
+  "chapters": {
+    "1": {
+      "verses": 22,
+      "review": "The man, his wife and their two sons in verse 1 are named in verse 2. The two Moabite women marry the sons. Verse 4 alone does not pair them. Naomi asks to be called Mara. The judges and the townspeople are groups. Naomi’s imagined new husband and sons are hypothetical."
+    },
+    "2": {
+      "verses": 23,
+      "review": "Boaz is related to Elimelech. His servant who oversees the reapers speaks individually. The remaining reapers, young men and maidens act collectively. Boaz identifies Ruth’s father and mother when he describes her leaving home. His address to Ruth as daughter supplies no parent link."
+    },
+    "3": {
+      "verses": 18,
+      "review": "The man and the woman at the threshingfloor are Boaz and Ruth. A nearer kinsman is introduced in verse 12. The young men in verse 10 are a general comparison. The kindness and virtue described here give no numerical ages."
+    },
+    "4": {
+      "verses": 22,
+      "review": "The nearer kinsman appears at the gate. The ten elders, other witnesses and neighbouring women remain groups. The illustration of a man and his neighbour describes a custom. The blessing recalls Rachel, Leah, Pharez, Tamar and Judah. The child born to Ruth is Obed, and Naomi nurses him. The closing genealogy continues to David."
+    }
+  },
+  "reused": {
+    "genesis/moab": {
+      "wording": "Moab",
+      "anchors": [
+        "1:1",
+        "1:2",
+        "1:4",
+        "1:6",
+        "1:22",
+        "2:6",
+        "4:3"
+      ],
+      "note": "The country of Moab recalls the ancestral name. These occurrences identify a place and give no scene appearance to the ancestor."
+    },
+    "genesis/judah": {
+      "wording": "Judah",
+      "anchors": [
+        "1:7",
+        "4:12"
+      ],
+      "note": "The territory in 1:7 and the father of Pharez in 4:12 share the ancestral name. Bethlehemjudah is a place."
+    },
+    "genesis/jacob": {
+      "wording": "Israel",
+      "anchors": [
+        "2:12",
+        "4:7",
+        "4:11",
+        "4:14"
+      ],
+      "note": "The national and household uses point to the ancestral name Israel. Jacob does not appear at the gate."
+    },
+    "genesis/rachel": {
+      "wording": "Rachel",
+      "anchors": [
+        "4:11"
+      ],
+      "note": "One of the two women recalled in the blessing at the gate."
+    },
+    "genesis/leah": {
+      "wording": "Leah",
+      "anchors": [
+        "4:11"
+      ],
+      "note": "The second woman recalled in the blessing at the gate."
+    },
+    "genesis/pharez": {
+      "wording": "Pharez",
+      "anchors": [
+        "4:12",
+        "4:18"
+      ],
+      "note": "The child Tamar bore to Judah also opens the genealogy in verse 18."
+    },
+    "genesis/tamar": {
+      "wording": "Tamar",
+      "anchors": [
+        "4:12"
+      ],
+      "note": "The mother of Pharez in the Judah account of Genesis 38. Keep later namesakes separate."
+    },
+    "genesis/hezron-son-of-pharez": {
+      "wording": "Hezron",
+      "anchors": [
+        "4:18",
+        "4:19"
+      ],
+      "note": "The genealogy through Pharez matches Genesis 46:12 and Numbers 26:21. Reuben’s son in Genesis 46:9 is a different Hezron."
+    },
+    "exodus/amminadab": {
+      "wording": "Amminadab",
+      "anchors": [
+        "4:19",
+        "4:20"
+      ],
+      "note": "The father of Nahshon, linked by Numbers 1:7 to the existing Exodus family. Ram is named here as his father."
+    },
+    "exodus/naashon": {
+      "wording": "Nahshon",
+      "anchors": [
+        "4:20"
+      ],
+      "note": "Numbers 1:7 gives this spelling and father. The existing registry maps it to Naashon of Exodus 6:23. Reuse one identity."
+    }
+  },
+  "candidates": {
+    "elimelech": {
+      "name": "Elimelech of Bethlehemjudah",
+      "wording": "Elimelech",
+      "anchors": [
+        "1:2",
+        "1:3",
+        "2:1",
+        "2:3",
+        "4:3",
+        "4:9"
+      ],
+      "note": "Husband of Naomi and father of Mahlon and Chilion. He dies in Moab. Preserve the kinship of Boaz without assigning a precise degree.",
+      "stage_id": "adult"
+    },
+    "naomi": {
+      "name": "Naomi",
+      "wording": "Naomi",
+      "anchors": [
+        "1:2",
+        "1:3",
+        "1:8",
+        "1:11",
+        "1:19",
+        "1:20",
+        "1:21",
+        "1:22",
+        "2:1",
+        "2:2",
+        "2:6",
+        "2:20",
+        "2:22",
+        "3:1",
+        "4:3",
+        "4:5",
+        "4:9",
+        "4:14",
+        "4:16",
+        "4:17"
+      ],
+      "note": "The widow who returns to Bethlehem and requests the name Mara at 1:20. Her old age is mentioned in 4:15. Preserve her earlier departure as a separate age context. Naomi becomes Obed’s nurse.",
+      "stage_id": "older-adult"
+    },
+    "mahlon": {
+      "name": "Mahlon, son of Elimelech and Naomi",
+      "wording": "Mahlon",
+      "anchors": [
+        "1:2",
+        "1:5",
+        "4:9",
+        "4:10"
+      ],
+      "note": "One of the two sons. Ruth 4:10 identifies him as Ruth’s deceased husband. Keep distinct from his brother Chilion.",
+      "stage_id": "adult"
+    },
+    "chilion": {
+      "name": "Chilion, son of Elimelech and Naomi",
+      "wording": "Chilion",
+      "anchors": [
+        "1:2",
+        "1:5",
+        "4:9"
+      ],
+      "note": "The other son. Marriage to Orpah follows by elimination from 1:2–5 and 4:10. The text does not name the pair together.",
+      "stage_id": "adult"
+    },
+    "orpah": {
+      "name": "Orpah the Moabitess",
+      "wording": "Orpah",
+      "anchors": [
+        "1:4",
+        "1:14"
+      ],
+      "note": "One of the two widows. She kisses Naomi and returns to her people. No biological relationship between Orpah and Ruth is stated.",
+      "stage_id": "adult"
+    },
+    "ruth": {
+      "name": "Ruth the Moabitess",
+      "wording": "Ruth",
+      "anchors": [
+        "1:4",
+        "1:14",
+        "1:16",
+        "1:22",
+        "2:2",
+        "2:8",
+        "2:21",
+        "2:22",
+        "3:9",
+        "4:5",
+        "4:10",
+        "4:13"
+      ],
+      "note": "Mahlon’s widow returns with Naomi and later marries Boaz. The witnesses call her a young woman in 4:12. Her father and mother are mentioned in 2:11. No exact age is supplied.",
+      "stage_id": "young-adult"
+    },
+    "boaz": {
+      "name": "Boaz of Bethlehem",
+      "wording": "Boaz",
+      "anchors": [
+        "2:1",
+        "2:3",
+        "2:4",
+        "2:5",
+        "2:8",
+        "2:11",
+        "2:14",
+        "2:15",
+        "2:19",
+        "2:23",
+        "3:2",
+        "3:7",
+        "4:1",
+        "4:5",
+        "4:8",
+        "4:9",
+        "4:13",
+        "4:21"
+      ],
+      "note": "A wealthy kinsman of Elimelech. He marries Ruth and fathers Obed. The same Boaz appears in the genealogy. Preserve his father Salmon.",
+      "stage_id": "adult"
+    },
+    "overseer-of-boaz-reapers": {
+      "name": "The servant set over the reapers",
+      "wording": "servant that was set over the reapers",
+      "anchors": [
+        "2:5",
+        "2:6"
+      ],
+      "note": "The servant questioned by Boaz in 2:5 responds in 2:6. The other workers remain a group.",
+      "stage_id": "adult"
+    },
+    "father-of-ruth": {
+      "name": "Father of Ruth",
+      "wording": "thy father",
+      "anchors": [
+        "2:11"
+      ],
+      "note": "Boaz refers to Ruth’s own father when recounting her departure. No name, age or appearance is supplied.",
+      "stage_id": "older-adult"
+    },
+    "mother-of-ruth": {
+      "name": "Mother of Ruth",
+      "wording": "thy mother",
+      "anchors": [
+        "2:11"
+      ],
+      "note": "Boaz distinguishes Ruth’s mother from her mother in law in the same verse. Preserve a separate parent identity.",
+      "stage_id": "older-adult"
+    },
+    "nearer-kinsman-of-elimelech": {
+      "name": "The nearer kinsman at Bethlehem",
+      "wording": "kinsman",
+      "anchors": [
+        "3:12",
+        "4:1",
+        "4:3",
+        "4:6",
+        "4:8"
+      ],
+      "note": "The nearer kinsman mentioned by Boaz is addressed as such a one at the gate. He declines redemption. Keep him distinct from Boaz. The precise family link is unstated.",
+      "stage_id": "adult"
+    },
+    "obed-son-of-boaz": {
+      "name": "Obed, son of Boaz and Ruth",
+      "wording": "Obed",
+      "anchors": [
+        "4:17",
+        "4:21",
+        "4:22"
+      ],
+      "note": "The child born in 4:13 and nursed by Naomi in 4:16 is named in 4:17. Keep an infant stage separate from a later adult reference as father of Jesse.",
+      "stage_id": "infant"
+    },
+    "jesse-father-of-david": {
+      "name": "Jesse, father of David",
+      "wording": "Jesse",
+      "anchors": [
+        "4:17",
+        "4:22"
+      ],
+      "note": "Son of Obed. His appearance here is genealogical. Preserve the same identity for his later household and review age at the scene.",
+      "stage_id": "adult"
+    },
+    "david": {
+      "name": "David, son of Jesse",
+      "wording": "David",
+      "anchors": [
+        "4:17",
+        "4:22"
+      ],
+      "note": "Jesse’s son closes the genealogy. Defer selection of a visual age stage to the narrative in Samuel. Neither verse implies a scene appearance.",
+      "stage_id": "genealogy-only"
+    },
+    "ram-son-of-hezron": {
+      "name": "Ram, son of Hezron",
+      "wording": "Ram",
+      "anchors": [
+        "4:19"
+      ],
+      "note": "Son of Hezron in the line of Pharez and father of Amminadab. No name-only match to either Aram in Genesis.",
+      "stage_id": "adult"
+    },
+    "salmon-father-of-boaz": {
+      "name": "Salmon, father of Boaz",
+      "wording": "Salmon",
+      "anchors": [
+        "4:20",
+        "4:21"
+      ],
+      "note": "Son of Nahshon. The genealogy does not name Boaz’s mother. Do not infer another parent from the verses reviewed here.",
+      "stage_id": "adult"
+    }
+  },
+  "holds": {
+    "mother-of-orpah": {
+      "wording": "mother’s house",
+      "anchors": [
+        "1:8"
+      ],
+      "reason": "Naomi directs each woman to her mother’s house. Preserve Orpah’s household reference without making a likeness from this expression alone. Ruth’s mother is separately mentioned in 2:11."
+    }
+  },
+  "aliases": {
+    "Mara": {
+      "identity": "ruth/naomi",
+      "wording": "Mara",
+      "anchors": [
+        "1:20"
+      ]
+    }
+  },
+  "parentage": [
+    {
+      "child": "ruth/mahlon",
+      "father": "ruth/elimelech",
+      "anchors": [
+        "1:2",
+        "1:3",
+        "1:5"
+      ],
+      "mother": "ruth/naomi"
+    },
+    {
+      "child": "ruth/chilion",
+      "father": "ruth/elimelech",
+      "anchors": [
+        "1:2",
+        "1:3",
+        "1:5"
+      ],
+      "mother": "ruth/naomi"
+    },
+    {
+      "child": "ruth/ruth",
+      "father": "ruth/father-of-ruth",
+      "anchors": [
+        "2:11"
+      ],
+      "mother": "ruth/mother-of-ruth"
+    },
+    {
+      "child": "genesis/pharez",
+      "father": "genesis/judah",
+      "anchors": [
+        "4:12"
+      ],
+      "mother": "genesis/tamar"
+    },
+    {
+      "child": "genesis/hezron-son-of-pharez",
+      "father": "genesis/pharez",
+      "anchors": [
+        "4:18"
+      ]
+    },
+    {
+      "child": "ruth/ram-son-of-hezron",
+      "father": "genesis/hezron-son-of-pharez",
+      "anchors": [
+        "4:19"
+      ]
+    },
+    {
+      "child": "exodus/amminadab",
+      "father": "ruth/ram-son-of-hezron",
+      "anchors": [
+        "4:19"
+      ]
+    },
+    {
+      "child": "exodus/naashon",
+      "father": "exodus/amminadab",
+      "anchors": [
+        "4:20"
+      ]
+    },
+    {
+      "child": "ruth/salmon-father-of-boaz",
+      "father": "exodus/naashon",
+      "anchors": [
+        "4:20"
+      ]
+    },
+    {
+      "child": "ruth/boaz",
+      "father": "ruth/salmon-father-of-boaz",
+      "anchors": [
+        "4:21"
+      ]
+    },
+    {
+      "child": "ruth/obed-son-of-boaz",
+      "father": "ruth/boaz",
+      "anchors": [
+        "4:13",
+        "4:17",
+        "4:21"
+      ],
+      "mother": "ruth/ruth"
+    },
+    {
+      "child": "ruth/jesse-father-of-david",
+      "father": "ruth/obed-son-of-boaz",
+      "anchors": [
+        "4:17",
+        "4:22"
+      ]
+    },
+    {
+      "child": "ruth/david",
+      "father": "ruth/jesse-father-of-david",
+      "anchors": [
+        "4:17",
+        "4:22"
+      ]
+    }
+  ]
+}

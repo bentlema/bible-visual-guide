@@ -1,0 +1,100 @@
+[
+  {
+    "identity": "judges/samson",
+    "stage_id": "adult",
+    "reference": "Judges 14:5",
+    "subject_direction": "Paint Samson alone as a young adult man descending toward Timnath, before his capture. Give him a sturdy neck, powerful shoulders and alert brown eyes. His dark hair is long and uncut, gathered into seven substantial wavy locks falling past his shoulders. Keep his sight intact and his expression easy and unguarded.",
+    "setting_direction": "Dress him in a plain, close-woven linen tunic with a narrow madder edge. Suggest a sloping vineyard in broken washes of sage and honey. Keep the setting peaceful, without animals, weapons or emblems.",
+    "composition": "Turn his shoulders to the left and his head gently back toward us. His eyes follow the downhill path just below eye level. Leave paper above the crown. Separate the masses of hair against the pale hills.",
+    "parents": {
+      "father": "judges/manoah",
+      "mother": "judges/wife-of-manoah"
+    },
+    "traits": {
+      "father": "low curly hairline and spacing of the eyes",
+      "mother": "high cheekbones and the shape of the mouth"
+    }
+  },
+  {
+    "identity": "judges/sisera",
+    "stage_id": "adult",
+    "reference": "Judges 4:2",
+    "subject_direction": "Paint Sisera alone as an experienced adult captain attending to a distant sound. Give him a long cheek plane, olive-brown skin, dark hair close to the temples, a dense trimmed beard and an intent, tight-lipped expression.",
+    "setting_direction": "Use a smoky blue cloak over muted bronze-coloured cloth. A low wash of cool reeds and river haze suggests the plain. Leave weapons, armour and rank insignia outside the picture.",
+    "composition": "Let the bridge of his nose break the outline of the far cheek in a deep turn to the right. Draw a sliver of light across his lower lid. Keep the chin level.",
+    "parents": {
+      "mother": "judges/mother-of-sisera"
+    },
+    "traits": {
+      "mother": "long nasal ridge and heavy upper eyelids"
+    }
+  },
+  {
+    "identity": "judges/abdon-the-pirathonite",
+    "stage_id": "older-adult",
+    "reference": "Judges 12:13",
+    "subject_direction": "Paint Abdon the Pirathonite alone as an older judge with weathered copper skin, silver curls cut short above the ears and a dark beard streaked white along the jaw. Let one cheek lift in a small welcoming smile.",
+    "setting_direction": "Wrap one shoulder in dull mulberry wool above coarse, undyed linen. Behind him let a pale path disappear among the olive trees.",
+    "composition": "Seat him with his near shoulder low and eyes looking directly out. Paint shadow beneath the brows in transparent layers and lose the far sleeve in unpainted paper.",
+    "parents": {
+      "father": "judges/hillel-the-pirathonite"
+    },
+    "traits": {
+      "father": "strong brows and broad nose with a rounded tip"
+    }
+  },
+  {
+    "identity": "judges/micah-of-mount-ephraim",
+    "stage_id": "adult",
+    "reference": "Judges 17:1",
+    "subject_direction": "Paint Micah of mount Ephraim alone as a mature adult with a short, squared dark beard and a high forehead above small, keen brown eyes. Give him warm copper-brown skin, thinning hair at the temples and a questioning expression.",
+    "setting_direction": "Use an outer garment of deep green over faded russet linen. Let soft daylight from the left fall across a rough plaster wall. Omit cult objects and money.",
+    "composition": "Bring the chin down and incline the head towards the viewer’s left. His gaze rests on someone just beyond the lower corner. Keep both eyes visible.",
+    "parents": {
+      "mother": "judges/mother-of-micah"
+    },
+    "traits": {
+      "mother": "narrow nasal bridge and full cheek contours"
+    }
+  },
+  {
+    "identity": "judges/anath-father-of-shamgar",
+    "stage_id": "older-adult",
+    "reference": "Judges 3:31",
+    "subject_direction": "Paint Anath, father of Shamgar, alone as an older man. Echo Shamgar’s wide, gently flattened nasal bridge and warm, crinkling eyes. Give Anath a higher, receding hairline, short iron-grey curls and a pale beard that thins beneath a broad lower lip.",
+    "setting_direction": "Choose a muted blue-green mantle and a buff woven tunic against a wash of sunlit straw. Use simple clothing without emblems or tools.",
+    "composition": "Turn his head a quarter turn left, eyes resting on us and smile barely begun. Let low, soft light pick out separate silver hairs along the cheek.",
+    "parents": {},
+    "traits": {}
+  },
+  {
+    "identity": "judges/abinoam-father-of-barak",
+    "stage_id": "older-adult",
+    "reference": "Judges 4:6",
+    "subject_direction": "Paint Abinoam, father of Barak, alone as an older man. Echo Barak’s straight, slender nose and broad dark brows. Give Abinoam a deeper forehead, hazel eyes, loose silver waves tucked behind one ear and a split grey beard. Show a moment of quiet thought.",
+    "setting_direction": "Set a pale clay-coloured shawl over a darker flax tunic. Let the cool blue ridges beyond Kedesh fade into warm open paper.",
+    "composition": "Show his face in left profile with his head bent a little, the eye open. Give the near ear and temple warm reflected light. Leave room in the direction of his gaze.",
+    "parents": {},
+    "traits": {}
+  },
+  {
+    "identity": "judges/joash-the-abiezrite",
+    "stage_id": "older-adult",
+    "reference": "Judges 6:31",
+    "subject_direction": "Paint Joash the Abiezrite alone as an older father answering the men at Ophrah. Give him tawny skin, broad-set dark eyes under straight brows, a projecting chin and a short, uneven grey beard. Let his parted lips suggest a measured answer.",
+    "setting_direction": "Use a muted indigo tunic under a heavy nut-brown wrap. Break the warm limestone wash with a few oak leaves near the top edge.",
+    "composition": "Frame him almost squarely with one shoulder forward. Let the eyes address someone to the viewer’s right. Keep the brightest light on the cheek away from the shade of the oak.",
+    "parents": {},
+    "traits": {}
+  },
+  {
+    "identity": "judges/mother-of-gideon",
+    "stage_id": "older-adult",
+    "reference": "Judges 8:19",
+    "subject_direction": "Paint the unnamed mother of Gideon alone as an older woman. Give her a high, poised head, generous cheekbones, a shallow cleft in the chin, warm brown eyes with gently descending outer corners and a wide, composed mouth. Show fine grey hair at her parting.",
+    "setting_direction": "Lay a light dove-grey headcloth over a wine-red mantle and plain cream tunic. Use a quiet, airy wash of green and gold suggesting the fields near Ophrah.",
+    "composition": "Face her toward us at eye level with the shoulders turned. Let a small dimple form beside one corner of her mouth. Preserve soft light in the eyes and a broad pale margin.",
+    "parents": {},
+    "traits": {}
+  }
+]

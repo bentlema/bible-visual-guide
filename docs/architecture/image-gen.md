@@ -1,6 +1,6 @@
 # A queue for each step of image production
 
-**Current scope · December 30, 2026.** [Judges intake](#continuous-guide-intake) uses the deployed four queues. The operator verified the Kenaz v001 approval and all 24 recorded Judges portraits. The three owner decision files await live confirmation. See the [latest handoff](../CURRENT-HANDOFF.md) for the last observed state. Keep the legacy writer retired and the web dashboard deferred.
+**Current scope · December 30, 2026.** [Judges intake](#continuous-guide-intake) uses the deployed four queues. The operator verified the Kenaz v001 approval and all 24 recorded Judges portraits. Mark's readback confirmed all three sheets decided and all 24 approved. The remaining six sheets use the new [delegated likeness policy](#delegated-likeness-review). See the [latest handoff](../CURRENT-HANDOFF.md) for the last observed state. Keep the legacy writer retired and the web dashboard deferred.
 
 **December 30, 2026 · Production ownership transferred.** The legacy writer is retired. The [handoff](../CURRENT-HANDOFF.md) records the verified image-gen writer and audit at epoch 1. The existing private render deployment handles the first production roster. The [Kenaz release](#release-and-monitor-kenaz) reached owner review. The one allowed attempt is spent.
 
@@ -210,3 +210,28 @@ Diagram review — The three comparisons reached the private decision step. Chec
 Diagram review — Checked the live dispatch against the feed diagram and the Kenaz approval against the private decision path. The service trace records these milestones. No sender, worker, queue or permission changed. The overview and proposed production views still apply.
 
 Diagram review — Added the feed and per-sheet decision flow. The original four-message path, terminal handover and recovery graphs still apply. The [private diagrams](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/render/STATES.md) distinguish immediate delivery from the optional schedule. The proposed dashboard and automated editorial producer are deferred.
+
+## Delegated likeness review
+
+The [Guide compiler](../../tools/image_gen/judges_remaining.py) prepares ordered parent roles and traits. The [private operator](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/render/STATES.md) resolves approved originals, checks live holds and stages immutable reference copies. It checks parent decisions and holds again in the transaction activating each wave. The deployed worker checks the subject's hold when reserving an attempt. A new parent hold after activation requires an operator intervention.
+
+```mermaid
+flowchart TD
+    Recorded["Recorded portrait and pinned sheet"] --> Gate{"Eligible and unheld?"}
+    Gate -->|No| Preserve["Preserve hold or owner decision"]
+    Gate -->|Yes| Claim{"New review reservation?"}
+    Claim -->|Yes| Review["Inspect original, brief and family images"]
+    Claim -->|No| Prior{"Verified result available?"}
+    Review --> Decision{"All visual checks pass?"}
+    Prior -->|Yes| Decision
+    Prior -->|No| Escalate["Reconcile this version"]
+    Decision -->|No| Escalate
+    Decision -->|Yes| Accept["Record AI likeness approval"]
+    Accept --> Check{"Current parent approval and no hold?"}
+    Check -->|Yes| Family["Eligible for a later family request"]
+    Check -->|No| Escalate
+```
+
+The private operator records AI decisions independently of owner attestations. Receipt verification alone grants no likeness rights. A missing decision blocks only the affected family branch during selection. Private galleries collect completed comparisons without placing review messages on SQS. Publication remains separately gated.
+
+Diagram review — Added the delegated review and parent path. Checked the [service trace](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/render/infrastructure.svg), existing queue order, writer handoff, optional dashboard and publication boundaries. The four deployed worker roles and the proposed dashboard remain unchanged. The new operator requires live qualification.

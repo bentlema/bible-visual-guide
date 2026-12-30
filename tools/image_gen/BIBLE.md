@@ -86,3 +86,14 @@ Expect one request with SHA-256 `541b53f7f5e8ace86814c1f362bb79c9aae9595b1c4ef55
 Kenaz has no verified pair of parents in this checkpoint. His son supplies one subtle shared trait. No source image is attached. For future siblings with two known parents, the compiler derives artistic emphasis from canonical identity and creative version independently of gender. The weights are prompt guidance, never a biological calculation or an image similarity guarantee. They remain stable across retries. This first release has no numerical parent weights.
 
 The editor can review a single remainder without waiting for unrelated people. In the private system, an ordered manifest of recorded versions becomes a comparison sheet. Export it for owner review. Decisions refer to exact versions. Keep a held likeness out of reuse. A revision is feedback for a subsequent release, with separate approval and spend. An operator must verify the owner and the exact decision file before recording it. The browser cannot grant spending authority.
+
+## Remaining Judges and Ruth inventory
+
+Run offline with the sealed history export. Use a fresh output directory for the drafts.
+
+```bash
+python3 -I -B tools/image_gen/judges_remaining.py "$D/history.json" "$D/judges-remaining"
+python3 -I -B tools/image_gen/ruth_intake.py "$D/history.json"
+```
+
+The [remaining rosters](../../art-direction/character-registry/intake/README.md#judges-family-references) compile to three ordered arrays in `waves.json`. These are templates. Empty reference arrays must be bound to the approved parent versions in metadata before release. The private operator verifies the draft digest, role order, prior approvals and holds. Review is delegated under [guide-likeness-v1](../../docs/architecture/image-gen.md#delegated-likeness-review) for these new portraits only. Ruth produces counts without requests.

@@ -1,0 +1,94 @@
+[
+  {
+    "identity": "judges/jether-firstborn-of-gideon",
+    "stage_id": "youth",
+    "reference": "Judges 8:20",
+    "subject_direction": "Paint Jether, Gideon’s firstborn, alone as an adolescent boy in a quiet portrait. Preserve a still-youthful face with a soft unshaven jaw, brown skin, short, slightly unruly dark hair and a rounded nose. Convey his hesitation through uncertain eyes and a lightly pressed mouth.",
+    "setting_direction": "Clothe him fully in a high-necked, long-sleeved tunic of undyed linen under a muted blue wool wrap. Use a pale, almost empty wash of hills in daylight. Keep all weapons, injuries and conflict out of view.",
+    "composition": "Frame him at his own eye level, his head turned slightly left and his eyes lowered. Let light catch the edges of the dark curls and use only a few fine lines at the cheek.",
+    "parents": {
+      "father": "judges/gideon-son-of-joash"
+    },
+    "traits": {
+      "father": "spacing of the eyes and the line of the eyebrows"
+    }
+  },
+  {
+    "identity": "judges/abimelech-son-of-gideon",
+    "stage_id": "adult",
+    "reference": "Judges 9:1",
+    "subject_direction": "Paint Abimelech, the adult son of Gideon and the woman of Shechem, alone as he considers what to say to his mother’s family. Give him a strong, compact face, thick black curls, a short, blunt beard and dark, penetrating eyes. His lips purse slightly before he speaks.",
+    "setting_direction": "Use a deep red wool cloak over an ochre tunic with a narrow woven edge. Suggest the shadow of a doorway and distant terraces at Shechem. Keep his head bare, with no insignia or crown.",
+    "composition": "Set the body side-on to the left. Let his face come almost to the front, chin forward and gaze directed at the viewer. Give the near temple crisp pen accents.",
+    "parents": {
+      "father": "judges/gideon-son-of-joash",
+      "mother": "judges/mother-of-abimelech-at-shechem"
+    },
+    "traits": {
+      "father": "strong chin and cheekbone structure",
+      "mother": "shape of the upper lip and depth of the eye sockets"
+    }
+  },
+  {
+    "identity": "judges/jotham-son-of-jerubbaal",
+    "stage_id": "young-adult",
+    "reference": "Judges 9:7",
+    "subject_direction": "Paint Jotham, Gideon’s youngest son, alone as a young adult calling out from mount Gerizim. Give him a slender face, wavy dark brown hair lifted at one temple, light stubble, a fine high nose and a resolute expression. Part his lips naturally as if projecting his voice.",
+    "setting_direction": "Choose a simple flax tunic with a faded green wrap held close at the shoulder. Let the pale valley floor and far ridge dissolve into clear blue air. Leave the crowd and the imagery of the fable outside the portrait.",
+    "composition": "Look across his near shoulder toward the viewer’s right, with his eyes directed down the hillside. Keep his neck upright and leave an open area of sky before his face.",
+    "parents": {
+      "father": "judges/gideon-son-of-joash"
+    },
+    "traits": {
+      "father": "upper cheek contours and the turn at the outer corners of the eyes"
+    }
+  },
+  {
+    "identity": "judges/tola-son-of-puah",
+    "stage_id": "adult",
+    "reference": "Judges 10:1",
+    "subject_direction": "Paint Tola, son of Puah and judge of Israel, alone as a mature adult with dark grey-brown eyes, a straight nose, a full lower lip and a dark beard clipped close along a broad jaw. Let his expression convey patience as he listens.",
+    "setting_direction": "Use a narrow striped saffron shawl over a dusty blue tunic. Suggest the upland earth near Shamir with muted russet and olive patches.",
+    "composition": "Keep the face level in a slight left turn, one shoulder set behind the other and the gaze fixed just beyond us. Carry light from the cheekbone into the lighter side of the shawl.",
+    "parents": {
+      "father": "judges/puah-son-of-dodo"
+    },
+    "traits": {
+      "father": "prominent cheekbones and the shape of the smile lines"
+    }
+  },
+  {
+    "identity": "judges/daughter-of-jephthah",
+    "stage_id": "young-adult",
+    "reference": "Judges 11:34",
+    "subject_direction": "Paint Jephthah’s only daughter alone as a young adult woman in her early twenties, at the joyful moment of welcome before she hears her father’s words. Give her brown skin, a small dimple in one cheek and thick, dark, gently waving hair gathered back under a linen band. Her smile is spontaneous.",
+    "setting_direction": "Dress her fully in an opaque cream tunic and a woven red-violet shawl. A brush of pale gold at one side suggests the doorway of her home at Mizpeh. Keep the scene peaceful and the instruments outside the frame.",
+    "composition": "Turn her away slightly, then let her look back with delight toward the left edge. Let one corner of the shawl lift with her movement. Leave a clear shape of light around her face.",
+    "parents": {
+      "father": "judges/jephthah"
+    },
+    "traits": {
+      "father": "brow contours and proportions of the nasal bridge"
+    }
+  },
+  {
+    "identity": "judges/lad-guiding-samson",
+    "stage_id": "child",
+    "reference": "Judges 16:26",
+    "subject_direction": "Paint the unnamed lad who guides Samson alone as a school-age boy in a calm, age-appropriate portrait. Give him round brown cheeks, large dark eyes, close soft curls and a small chin. His expression is attentive, with the brows slightly drawn together as he listens.",
+    "setting_direction": "Clothe him fully in a plain, opaque long-sleeved linen tunic with a high round neck and a soft green wool mantle. Use an uncluttered wash of sunlit stone behind him. Keep other figures, danger and injury out of the portrait.",
+    "composition": "Place the viewer at the boy’s eye level. Tilt his head just a little toward the right, with eyes looking off to that side. Preserve the natural proportions and soft contours of childhood.",
+    "parents": {},
+    "traits": {}
+  },
+  {
+    "identity": "judges/servant-of-levite-at-gibeah",
+    "stage_id": "young-adult",
+    "reference": "Judges 19:11",
+    "subject_direction": "Paint the unnamed servant who travels with the Levite alone as a young adult man in his twenties, suggesting a place to lodge before nightfall. Give him warm dark brown skin, a tall forehead, a small neat beard, a fine straight nose and expressive, alert eyes.",
+    "setting_direction": "Use a fully covering, pale, coarse-woven tunic with a faded rust-coloured cloth folded over the shoulder. Let the last daylight wash the distant wall of Jebus with a little rose and amber.",
+    "composition": "Show him turned to the left, glancing back toward an unseen listener. Leave a fine line of reflected daylight on the near ear, and let the background fade into soft open paper.",
+    "parents": {},
+    "traits": {}
+  }
+]

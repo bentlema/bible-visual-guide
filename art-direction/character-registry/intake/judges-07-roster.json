@@ -1,0 +1,118 @@
+[
+  {
+    "identity": "judges/gideon-son-of-joash",
+    "stage_id": "adult",
+    "reference": "Judges 6:11",
+    "subject_direction": "Paint Gideon, son of Joash, alone in the vigour of adulthood at Ophrah. Give him sun-browned skin, dark, coarse waves and a short, rough beard. Let an upright, almost princely carriage emerge through the alert caution of a man interrupted at work.",
+    "setting_direction": "Use a plain, faded ochre tunic and a soft flax shoulder cloth. Suggest a stone winepress and a handful of pale wheat strokes low behind him. Keep the scene free of armour, regalia and other figures.",
+    "composition": "View him slightly from one side at eye level. Turn his face back to the left as if a sound caught his attention. Let broken oak shade play at the collar, keeping his eyes clear.",
+    "parents": {
+      "father": "judges/joash-the-abiezrite",
+      "mother": "judges/mother-of-gideon"
+    },
+    "traits": {
+      "father": "straight brow line and strong chin",
+      "mother": "high cheekbones and outer corners of the eyes"
+    }
+  },
+  {
+    "identity": "judges/mother-of-abimelech-at-shechem",
+    "stage_id": "adult",
+    "reference": "Judges 8:31",
+    "subject_direction": "Paint the unnamed mother of Abimelech alone as an adult woman of Shechem with warm olive-brown skin, a wide forehead, dark hair braided close above her ears and a composed, almost questioning expression. Keep her features relaxed and individual.",
+    "setting_direction": "Use a modest, full linen tunic beneath a dark teal wrap and a soft earth-red veil loosely caught behind the head. A pale band of roofline dissolves into the distant hills.",
+    "composition": "Position her with shoulders nearly square to the picture and face turned right. Set the gaze level. Reserve white paper at the bridge of the nose and let the veil fade at the shoulder.",
+    "parents": {
+      "father": "judges/maternal-grandfather-of-abimelech"
+    },
+    "traits": {
+      "father": "deep-set eyes and the delicate curve of the upper lip"
+    }
+  },
+  {
+    "identity": "judges/gaal-son-of-ebed",
+    "stage_id": "adult",
+    "reference": "Judges 9:26",
+    "subject_direction": "Paint Gaal, son of Ebed, alone as a confident adult man with a narrow face, a generous mouth and ruddy brown skin. Give him thick dark curls falling over his forehead and a broad, closely trimmed beard. One eyebrow lifts in challenge.",
+    "setting_direction": "Wind a cinnabar-coloured wrap around one shoulder over pale linen with a dark stitched neck. Let shadowed vines meet a wash of warm stone in the distance.",
+    "composition": "Turn his chest to the right and his face back toward us, chin slightly lowered. Let the eyes meet the viewer. Use the strongest pen accents at the brow and the corner of his smile.",
+    "parents": {
+      "father": "judges/ebed-father-of-gaal"
+    },
+    "traits": {
+      "father": "tapering brows and curved tip of the nose"
+    }
+  },
+  {
+    "identity": "judges/puah-son-of-dodo",
+    "stage_id": "older-adult",
+    "reference": "Judges 10:1",
+    "subject_direction": "Paint Puah, father of the judge Tola, alone as an older man with copper-brown skin, a narrow forehead, a thick salt-and-pepper beard and greying waves of hair. Give him a wide mouth with a deeply marked smile line on one side.",
+    "setting_direction": "Choose an olive tunic with a loosely folded light brown wool mantle. Work a cool blue wash along the distant ridge behind him.",
+    "composition": "Let the left profile read clearly against the pale ridge. Incline the head as if listening and relax the jaw. Pick out the near eye in fine brown ink.",
+    "parents": {
+      "father": "judges/dodo-grandfather-of-tola"
+    },
+    "traits": {
+      "father": "high rounded cheekbones and the colour of the eyes"
+    }
+  },
+  {
+    "identity": "judges/jephthah",
+    "stage_id": "adult",
+    "reference": "Judges 11:9",
+    "subject_direction": "Paint Jephthah the Gileadite alone in middle adulthood weighing the elders’ proposal. Give him a lean, battle-seasoned face, tawny brown skin, dense short curls and a beard already going grey beneath the chin. One corner of the mouth tightens with a guarded question.",
+    "setting_direction": "Use dark, worn chestnut wool over a close-woven buff tunic, with a few pale strokes suggesting the hill country of Gilead. Keep weapons and battle scenes outside the portrait.",
+    "composition": "Frame the face almost straight on with one shoulder farther back. Aim the gaze at a listener just to the right of the viewer. Use firm engraving around the lower lids and pale reflected colour at the jaw.",
+    "parents": {
+      "father": "judges/gilead-father-of-jephthah",
+      "mother": "judges/mother-of-jephthah"
+    },
+    "traits": {
+      "father": "broad forehead and long nasal bridge",
+      "mother": "upturned brows and full lower lip"
+    }
+  },
+  {
+    "identity": "judges/timnite-wife-of-samson",
+    "stage_id": "young-adult",
+    "reference": "Judges 14:16",
+    "subject_direction": "Paint the unnamed woman of Timnath, Samson’s wife, alone as a young adult woman in her twenties. Give her warm olive skin, brown hair in a low knot and a slender jaw. Her lowered eyes are bright with unshed tears and her lips are parted in a quiet appeal.",
+    "setting_direction": "Use a modest fully covering linen dress and a soft, patterned headcloth dyed muted blue. Let a wash of warm reflected light fall on the plaster behind her. Keep the setting uncluttered.",
+    "composition": "Turn her face a little toward the left and frame her from eye level. Show both cheeks in soft daylight. Use a single fleck of paper white at the lower lid.",
+    "parents": {
+      "father": "judges/timnite-father-in-law-of-samson"
+    },
+    "traits": {
+      "father": "wide spacing of the eyes and softly rounded nose"
+    }
+  },
+  {
+    "identity": "judges/son-of-micah-consecrated-as-priest",
+    "stage_id": "young-adult",
+    "reference": "Judges 17:5",
+    "subject_direction": "Paint the unnamed son Micah appoints as his priest alone as a young adult man in his early twenties. Give him a broad smile line, warm brown complexion, short glossy curls, dark eyes and the beginnings of a beard. Show a serious, uncertain expression.",
+    "setting_direction": "Choose a simple cream tunic with a narrow stripe of copper-brown wool at the shoulder. Indicate an open doorway in a few pale strokes. Omit ceremonial headgear, insignia, idols and implements.",
+    "composition": "Let him look down toward his right, presenting the long curve of one cheek. Balance the weight of the foreground shoulder with a patch of light sky on the opposite side.",
+    "parents": {
+      "father": "judges/micah-of-mount-ephraim"
+    },
+    "traits": {
+      "father": "brow height and shape of the eyes"
+    }
+  },
+  {
+    "identity": "judges/concubine-from-bethlehemjudah",
+    "stage_id": "adult",
+    "reference": "Judges 19:2",
+    "subject_direction": "Paint the unnamed woman from Bethlehemjudah alone as an adult woman in her late twenties at home in her father’s house before the journey. Give her deep brown eyes, a sun-warmed complexion, a few soft curls at the temples and an unhurried, self-possessed expression.",
+    "setting_direction": "Clothe her fully in an opaque high-necked linen tunic with a muted madder wrap and a pale ochre headcloth. Let a wash of light fall across a quiet courtyard. Show an ordinary peaceful day with no distress, injury or other person.",
+    "composition": "Frame the portrait at eye level, shoulders relaxed, the face turned gently toward open light. Give the viewer a clear view of her eyes. Let the lower edges of the wrap dissolve into paper.",
+    "parents": {
+      "father": "judges/father-of-concubine-from-bethlehemjudah"
+    },
+    "traits": {
+      "father": "oval face and fine arched brows"
+    }
+  }
+]

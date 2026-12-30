@@ -30,4 +30,14 @@ python3 -I -B tools/image_gen/judges_intake.py "$D/history.json" "$D/judges-draf
 | [Judges 02](judges-02-roster.json) | The Ammonite king, Ibzan, Elon, Hillel, Manoah, Manoah’s wife, Delilah and Micah’s mother |
 | [Judges 03](judges-03-roster.json) | Barak, Sisera’s mother, the prophet of Judges 6, Phurah, Oreb, Zebah, Zebul and the woman of Thebez |
 
-These 24 first portraits can stand independently. Appearance, wardrobe, age estimates and placement are artistic choices except where supported by the passage. Keep individual decisions and notes per exact version. Save the approved parent versions before preparing Samson. Preserve evidence for the other 47 identities and reconcile dependencies when building later rosters. A new roster requires its own reviewed source pin. Continue Scripture inventory at Ruth 1, independently of rendering.
+These 24 first portraits can stand independently. Appearance, wardrobe, age estimates and placement are artistic choices except where supported by the passage. Keep individual decisions and notes per exact version. All 24 owner approvals were verified on December 30. Keep those versions intact.
+
+## Judges family references
+
+[Judges 04](judges-04-roster.json), [05](judges-05-roster.json) and [06](judges-06-roster.json) start with 24 people. [07](judges-07-roster.json) and [08](judges-08-roster.json) follow with 16. [09](judges-09-roster.json) contains the final seven. The [compiler](../../../tools/image_gen/judges_remaining.py) checks that all 71 candidates appear exactly once across nine sheets and that every named reference comes from an earlier wave. The 11 open questions remain separate.
+
+Of the remaining 47, 30 use text, 13 request one parent and four request both. Samson at Judges 14:5 is sighted, before his capture. Follow the direction for long uncut hair. His deterministic artistic emphasis is 55% on Manoah's hairline and eye spacing and 45% on his mother's cheekbones and mouth. Those weights describe art direction and do not measure heredity. Preserve youth and child stages in peaceful, age-appropriate portraits.
+
+## Ruth
+
+[Four chapters](ruth.json) cover 85 verses, 16 new individuals and ten returning keys. Distinguish the nearer kinsman from Boaz. Naomi and Mara refer to one woman. Keep the household reference to Orpah’s mother unresolved. The [validator](../../../tools/image_gen/ruth_intake.py) checks wording, family anchors and prior identities against the sealed history and Judges. Editorial coverage reaches 236 of 929 chapters. Continue at 1 Samuel 1. Ruth has no render grant.
