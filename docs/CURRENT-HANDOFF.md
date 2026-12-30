@@ -1,12 +1,22 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 UTC · History imported and first-portrait preview checked
+
+**Import verified in the render sandbox.** Mark ran [the operator at ac24c9b3](https://github.com/bentlema/terraform/blob/ac24c9b34ec70a34b851eb32502b88d468b804ca/aws/render/README.md#import-paused-guide-history) against [Guide 3ed97732](https://github.com/bentlema/bible-visual-guide/commit/3ed97732126d12ca594f1aa5d22ef72388ee8bab). The data identifies the paused Guide commit `8c7dedcabb49df553b56542a2ec112ed81a05d3b` plus the subsequent eight-person decision. The supplied output went from absent with 1,817 missing to complete twice with zero missing, 19 other rows and rendering unauthorized. The matching SHA-256 was `66b94687f8a92e97a9160b38ebd4dd093ab2320f2d25d8a4ccdcadc6c8b62cba`. This verifies imported metadata. Original object versions remain in place.
+
+**Read-only preview.** The [first-portrait check](../tools/image_gen/BIBLE.md#first-portrait-admission-preview) ran offline on the same digest. It counted 590 canonical people across 771 book occurrences. Exclude 554 approved identities and 35 identity holds. Zero unapproved identities with prior work need reconciliation. Keep all spent evidence, including failed calls, and preserve Matred v001 on hold. The 219 approved profiles with older pending labels must never re-enter the queue on that basis.
+
+**Next editorial work.** Only `joshua/kenaz-father-of-othniel` is a first-portrait candidate. The already approved Genesis Kenaz is a different person. Use Othniel’s shallow chin cleft as an artistic cue. Preserve the open wording about Caleb in Joshua 15:17. Apply only the shared part of the regional direction, excluding instructions meant for Arba. Continue intake at Joshua 16 in a separate revision and check Abiezer against Jeezer before adding a new identity.
+
+**Ownership.** The legacy schedule remains paused, the final occurrence ended and its idle preflight lock still names both unchanged production heads. Preserve those heads until ownership is reconciled. The preview cannot admit a job. Next, prepare a reviewable draft and resolve production ownership, current holds, reservations and budget before any release. No new writer, paid request or narrative release.
+
 ## December 30, 2026 UTC · Final comparison approved and migration inventory reconciled
 
 Mark [approved the eight v001 likenesses](../production/portraits/keys/20261229-joshua-king-of-jokneam-of-carmel-othniel-son-of-kenaz/owner-decisions.json) on the one outstanding Jokneam–Othniel sheet. The original packet receipt, sheet, ordered members, original hashes and individual receipts are pinned. This closes all eight pending reviews in the migration copy. The earlier pause entry describes the state before this decision. Neither production head has moved. The schedule stays paused and the terminal run still owns the idle lock.
 
 The [history export](../tools/image_gen/BIBLE.md#paused-portrait-history) reconciles 590 identities across six books. **554 have one approved likeness each.** The 564 versions also include Matred v001 held separately from her approved v002 and nine earlier versions. Keep all 35 identity holds. The one unheld person without an approved portrait is Kenaz, father of Othniel. This is a candidate only. Narrative production remains gated.
 
-**Operator handoff.** The export contains 1,817 metadata records. Verify the [isolated import](https://github.com/bentlema/terraform/pull/16) against this digest before using any of it. No live import receipt yet. The existing decision and source pins remain authoritative. Do not issue work, replay spent attempts, reset budgets or modify either production branch. Next, exercise admission in read-only mode against the confirmed snapshot and reconcile legacy ownership. Resume editorial intake separately at Joshua 16 as described below.
+**Operator handoff.** The export contains 1,817 metadata records. Verify the [isolated import](https://github.com/bentlema/terraform/pull/16) against this digest before using any of it. This pre-import checkpoint is superseded by the live result above. The existing decision and source pins remain authoritative. Do not issue work, replay spent attempts, reset budgets or modify either production branch. Next, exercise admission in read-only mode against the confirmed snapshot and reconcile legacy ownership. Resume editorial intake separately at Joshua 16 as described below.
 
 ## December 30, 2026 UTC · Production paused for migration
 

@@ -50,3 +50,7 @@ Mark chose a production gap over continued hourly dispatch. Leave the schedule d
 ## December 30, 2026 · Import historical decisions by exact version
 
 Join historical paths to immutable S3 versions using the migration inventory. Verify direct S3 receipts and require agreement on person, original bytes, hash and source pin. Keep owner decisions on the specific likeness, identity holds on the person and failed attempts on the original assignment or charge. This lets a newer likeness be approved while a previous one remains held. The cost is a separate [frozen export](../../tools/image_gen/BIBLE.md#paused-portrait-history) and readback before a future admission controller may rely on it. Nothing in this import can authorize or retry a render.
+
+## December 30, 2026 · Keep admission separate from historic profile status
+
+A registry describes people across books. Some profiles still show the status from the day they were drafted. The [preview](../../tools/image_gen/guide_admission.py) uses the checked import, one canonical identity and the selected exact version. An identity hold takes precedence. Resolve any unapproved identity with history before considering a new portrait. An approved child can inform a parent's text cue without becoming a parent reference. This checkpoint is intentionally frozen. A future production writer must also read current state and reserve work atomically.

@@ -52,3 +52,22 @@ Expected SHA-256 is `66b94687f8a92e97a9160b38ebd4dd093ab2320f2d25d8a4ccdcadc6c8b
 - Keep historical comparison receipts as evidence. An old pending flag within a receipt records the state at creation. Use the exact version's later decision for likeness status. Group art never creates a person.
 - Retain failed assignments, retired zero-call work, superseded charges and recovery evidence. Evi and Rekem retain separate replacement dispatches against existing charge slots. Counts of these records cannot establish billed calls.
 - The export is metadata only and cannot be submitted as a roster. Never infer production eligibility from a missing portrait, an old approval, an unresolved call or a partially imported snapshot.
+
+## First-portrait admission preview
+
+Use [guide_admission.py](guide_admission.py) with the exact private export that the operator verified against the completed import. This command is offline. It checks the file digest against the reviewed snapshot, then produces an editorial report. It cannot check subsequent AWS changes.
+
+```bash
+python3 -I -B tools/image_gen/guide_admission.py "$D/history.json"
+```
+
+Each book occurrence points back to one canonical person. Validate all referenced versions and their original and decision pins before classifying that person. Historic profile labels, names and creation-time sheet statuses have no vote. Some early decisions have no separate individual receipt. The pinned decision still identifies the original.
+
+| Outcome | Consequence for a first portrait |
+| --- | --- |
+| `identity_hold` | Preserve the hold and exclude the person. |
+| `approved` | Keep the selected version. Never enqueue the identity again based on a stale profile label. |
+| `reconcile` | Inspect remaining versions or recorded work before deciding what happened. Never replay automatically. |
+| `candidate` | Review the profile, passage, setting and family links. No release is implied. |
+
+The private report includes family cues only from approved relatives, with each role relative to the candidate. The profile and family suggestions describe artistic choices. No images are fetched. The report has no generation prompt or runnable manifest. The [handoff](../../docs/CURRENT-HANDOFF.md) records the observed totals and next editorial work. A changed export needs a fresh review before changing the pinned digest.

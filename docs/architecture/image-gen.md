@@ -4,6 +4,8 @@
 
 **History import.** The [paused portrait history](../../tools/image_gen/BIBLE.md#paused-portrait-history) is a read-only export of metadata and version references. The import uses a separate namespace with a single completion marker. No worker receives a job from it. See the [operator states](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/render/STATES.md#portrait-history-import).
 
+**First-portrait admission preview.** Mark verified the complete history digest in the isolated render ledger. The [offline preview](../../tools/image_gen/BIBLE.md#first-portrait-admission-preview) groups occurrences by canonical person. It uses version-specific decisions and identity holds, then excludes any remaining prior work. A candidate is an editorial starting point only. A future producer must check current reservations, holds, release authority and budget at dispatch.
+
 **Decision under test · December 29, 2026.** Build an isolated transport rehearsal in Oregon. Keep both native and API rendering open until cost, throughput and visual continuity have been compared. This proposal leaves 000003, its writer lock, its releases, both live repositories' production contracts, budgets, storage and review decisions in place.
 
 [Run the rehearsal](../../tools/image_gen/README.md) · [Bible adapter](../../tools/image_gen/BIBLE.md) · [Private Terraform runbook](https://github.com/bentlema/terraform/blob/design/image-gen-sandbox/aws/IMAGE-GEN-SANDBOX.md) · [Current production route](operations.md)
