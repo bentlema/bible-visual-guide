@@ -1,5 +1,25 @@
 # A queue for each step of image production
 
+## Background inventory refresh · December 31, 2026
+
+S3 create and removal notifications now wake a dedicated SQS queue and Lambda. Each batch triggers a full approved-prefix reconciliation against versioned evidence and DynamoDB decisions. Both private inventories advance together through a conditional pointer write. Missing or conflicting prior approvals block replacement and require investigation. Unchanged output is a no-op.
+
+Samson, Manoah and Manoah’s wife matched the approved v002 evidence in both views. The live pointer matched the local rebuild across all four HTML and JSON digests. Original receipts and reference IDs remain fixed. Downloaded exports are static. A new base catalog needs a package update and a decision-only change needs another wakeup.
+
+Diagram review — Traced both S3 filters through the separate queue and Lambda to private snapshots. The three existing render SVGs and worker and dashboard flows remain applicable because no render stage, dashboard endpoint, provider or release permission changed. Verified the deployed destinations and compared the live pointer with the family replay.
+
+```mermaid
+flowchart TD
+  A[S3 approvals or checks] -->|create or remove| Q[Inventory SQS]
+  Q -->|batch| L[Inventory Lambda]
+  Q -->|repeated failure| D[Dead-letter queue]
+  E[S3 evidence and DynamoDB decisions] --> L
+  L -->|changed and verified| S[Private versioned snapshots]
+  S -->|conditional write| C[Current inventory pointer]
+```
+
+The private infrastructure repository tracks the stack and rollback in aws/inventory-sync. Local discovery remains available on demand.
+
 ## Private inventory synchronization
 
 [Discovery](../../art-direction/character-image-inventory/README.md#s3-discovery) runs in the operator environment. The inventory flow distinguishes offline metadata from verified S3 revisions.
