@@ -2,6 +2,8 @@
 
 ## December 31, 2026 · Future image generation providers
 
+Include [single-image comparison #75](https://github.com/bentlema/bible-visual-guide/issues/75) in dashboard and provider planning. After production, Mark can opt to compare results for one image using identical inputs, with cost and generation time per result. No batch comparisons or automatic replacements.
+
 Carry [roadmap issue #74](https://github.com/bentlema/bible-visual-guide/issues/74) into renderer and dashboard design. Keep service and model selection separate from storage and editorial workflows. See the [decision register](architecture/decisions.md). Current priorities, the two-reference worker limit and production permissions remain unchanged.
 
 
