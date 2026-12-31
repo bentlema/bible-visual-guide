@@ -15,19 +15,20 @@ class FamilyTest(unittest.TestCase):
         for i, source in enumerate(FAMILY):
             data = source.encode()
             self.data[source] = data
-            self.rows[source] = Receipt(source, source, str(i), len(data),
+            self.rows[source] = Receipt(source, f"final/{source}/image.png", str(i), len(data),
                                         hashlib.sha256(data).hexdigest())
         self.s3.get_object.side_effect = self.fetch
 
     def fetch(self, Bucket, Key, VersionId):
         self.assertEqual(Bucket, "test")
+        Key = Key.removeprefix("final/").removesuffix("/image.png")
         self.assertEqual(VersionId, self.rows[Key].version)
         data = self.data[Key]
         return dict(VersionId=VersionId, ContentLength=len(data),
                     ContentType="image/png", ServerSideEncryption="AES256",
                     Body=io.BytesIO(data))
 
-    def read(self, scopes=frozenset({"visual-bible:review"})):
+    def read(self, scopes=frozenset({"visual-bible/review"})):
         return read_family(self.s3, "test", self.rows, scopes)
 
     def test_order_and_exact_versions(self):
@@ -37,6 +38,15 @@ class FamilyTest(unittest.TestCase):
     def test_wrong_scope(self):
         with self.assertRaises(PermissionError):
             self.read({"other:review"})
+        self.s3.get_object.assert_not_called()
+
+    def test_scope_string_and_substituted_key(self):
+        from dataclasses import replace
+        with self.assertRaises(PermissionError):
+            self.read("other-visual-bible/review")
+        self.rows[FAMILY[0]] = replace(self.rows[FAMILY[0]], key="unrelated.png")
+        with self.assertRaises(ValueError):
+            self.read()
         self.s3.get_object.assert_not_called()
 
     def test_missing_mother(self):

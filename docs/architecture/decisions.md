@@ -1,5 +1,7 @@
 # Architecture decision register
 
+Use the existing private ordered-sheet verifier for live inspection. The Guide receipt reader tests the narrow storage contract independently. Keep the [private operator and MCP rehearsal](https://github.com/bentlema/terraform/blob/660a925d7b3ce3444d620612fa4ecfca762a0889/aws/family/README.md) isolated until client size, OAuth discovery, dedicated role and deployment controls are qualified.
+
 ## Private family review · December 31, 2026
 
 Use a shared [read-only asset API](private-assets.md) for owner inspection (#76). Resolve exact versions server-side and preserve private S3. Never treat review access as reference authorization.

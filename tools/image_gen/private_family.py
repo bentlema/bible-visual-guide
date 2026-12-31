@@ -19,14 +19,14 @@ class Receipt:
 
 def read_family(s3, bucket, receipts, scopes):
     """Require verified owner scopes and ledger-filtered receipts. Return all or raise."""
-    if "visual-bible:review" not in scopes:
+    if not isinstance(scopes, (set, frozenset)) or "visual-bible/review" not in scopes:
         raise PermissionError("Owner review required")
     rows = []
     for source in FAMILY:
         row = receipts.get(source)
-        if (not row or row.source != source or not row.key
+        if (not row or row.source != source or row.key != f"final/{source}/image.png"
                 or not row.version or row.version in ("null", "latest")
-                or not 0 < row.size <= MAX_BYTES):
+                or type(row.size) is not int or not 0 < row.size <= MAX_BYTES):
             raise ValueError("Missing or invalid family receipt")
         rows.append(row)
     if len({(row.key, row.version) for row in rows}) != len(rows):

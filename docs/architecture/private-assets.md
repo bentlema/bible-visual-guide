@@ -1,5 +1,7 @@
 # Private artwork access
 
+Implementation checkpoint for #76. The [private operator and MCP rehearsal](https://github.com/bentlema/terraform/blob/660a925d7b3ce3444d620612fa4ecfca762a0889/aws/family/README.md) now exercises the actual render ledger schema through an HTTP MCP tool with signed fixture tokens. Use visual-bible/review as the exact scope. The operator can export a local comparison and a private candidate allowlist. It verifies complete source sheets, so sibling reads must be reviewed before permitting service access. Only the three named portraits are returned. The earlier Guide reader remains a separate storage contract test. Live AWS access, Cognito, hosting and ChatGPT delivery remain pending.
+
 [Roadmap #76](https://github.com/bentlema/bible-visual-guide/issues/76) extends the owner dashboard (#73). The first implementation is a Python reader only. No endpoint, identity provider, AWS change or connector is deployed here.
 
 ## Proposed request path

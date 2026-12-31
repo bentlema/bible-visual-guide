@@ -1,5 +1,7 @@
 # A queue for each step of image production
 
+Diagram review — Checked the private overview, service trace and target dashboard alongside the worker flows. The [private operator and MCP rehearsal](https://github.com/bentlema/terraform/blob/660a925d7b3ce3444d620612fa4ecfca762a0889/aws/family/README.md) adds an isolated read path only, drawn in the private architecture index. No deployed arrows or permissions changed.
+
 ## Private family review · December 31, 2026
 
 [Private family retrieval](private-assets.md) documents the proposed authenticated read path and the offline Samson test.
