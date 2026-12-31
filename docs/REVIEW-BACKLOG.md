@@ -1,5 +1,7 @@
 # Overnight portrait production and review
 
+**December 31 · Samson and Manoah.** Mark requested new designs. On Judges 04 the owner can choose **Revise** for Samson v001 while deciding the other entries on their own merits. The current owner form requires the entire sheet. Preserve the earlier approval for Manoah v001 on Judges 02. Keep the new [manual studies](architecture/decisions.md#manual-art-direction) outside routine delegated approval. No decision was written as part of drafting.
+
 ## December 31, 2026 · Judges 06 owner approval pending ledger verification
 
 Mark approved all eight v001 likenesses in `review-0f88db2ae561.json`. This includes the young man of Succoth. No other sheet or publication is authorized by this decision. The previous operator count is historical. Verify the original private pins and live plan, preserve prior decisions and reconcile any conflicts before recording. Confirm by readback.

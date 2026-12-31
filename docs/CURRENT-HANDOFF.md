@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 31, 2026 · Manual revision requests
+
+Mark wants to preserve approved artwork and fill missing frontal views progressively. Add full-length studies selectively. The [private studio](https://github.com/bentlema/terraform/blob/524162a4a99db948456fa5459dda6f0eaa6e79c4/aws/render/README.md#manual-art-direction) tracks editable prompts, the planned age and view, textual anchors, continuity notes, precise scope of outside references and a history of passes. Keep packets, artwork and comparison files private. The archive operator is implemented and tested with fixtures. Live storage still awaits operator verification.
+
+**Current case.** Mark requested a more rugged, powerfully built Manoah and adult Samson. Preserve Manoah’s approved v001. Treat Samson’s escalated v001 as a requested revision, pending the actual owner decision on Judges 04. No new vote was recorded here. The initial proposals are Manoah adult primary v002, Samson adult primary v002 and Samson adult standing-front v001. Review them in that order. Use the revised father only after approval and keep the approved mother's influence. Do not refresh unrelated family references. A prepared pass does not reserve numbers, change dependencies in production or grant a paid release.
+
+**Next implementation.** Add explicit version and study claims, owner-authorized revision intake, exact input rights and image checks, separate comparison against the predecessor and owner-only promotion. Leave existing downstream pins and independent work intact. The first-portrait workers still reject v002 and full-body requests. The Judges decisions and Ruth intake remain separate work. Continue Scripture inventory at 1 Samuel 1.
+
 ## December 31, 2026 · Judges 06 owner review
 
 Mark approved the [eight exact versions](REVIEW-BACKLOG.md) from Jabin through the young man of Succoth. Eight other escalations from the last report remain outside this file. Verify private pins and live ledger state before applying the votes. No AWS write or publication occurred here.

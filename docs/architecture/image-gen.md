@@ -1,5 +1,26 @@
 # A queue for each step of image production
 
+## Manual art direction
+
+The [private operator](https://github.com/bentlema/terraform/blob/524162a4a99db948456fa5459dda6f0eaa6e79c4/aws/render/STATES.md#manual-art-direction) stores working passes separately from the release ledger. The [inventory](../../art-direction/character-image-inventory/README.md#manual-passes-and-external-references) supplies the editable starting point. No active worker accepts a manual pass.
+
+```mermaid
+flowchart TD
+    Existing["Existing likeness"] --> Choice{"What should change?"}
+    Choice -->|Design| Revise["Propose next revision"]
+    Choice -->|Age or additional view| Study["Propose new study"]
+    Revise --> Draft["Edit prompt and record reasons"]
+    Study --> Draft
+    Outside["Private references and scope"] --> Draft
+    Draft --> Save["Verify sources and archive pass"]
+    Save -->|Review later| Draft
+    Save -->|Ready for planning| Wait["Await separate revision release"]
+```
+
+Diagram review — December 31, 2026. Reviewed the [private operator change](https://github.com/bentlema/terraform/commit/524162a4a99db948456fa5459dda6f0eaa6e79c4), its three SVGs, state diagrams and runbook. The private operator reads existing source evidence and stores the original reference bytes and linked pass records. It has no path from save to paid dispatch, owner approval or publication. Queue order and worker transitions remain unchanged.
+
+## Inventory and production history
+
 ## Character image inventory
 
 The [offline inventory](../../art-direction/character-image-inventory/README.md) combines prompt history, the last reported outcomes and the Ruth register. Portrait revisions and newly drafted views remain separate. Nothing in the index admits work to a queue.
