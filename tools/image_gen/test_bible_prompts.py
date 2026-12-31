@@ -162,6 +162,26 @@ class CompleteEditionTests(unittest.TestCase):
             self.people["revelation/antipas-faithful-martyr-at-pergamos"]["passage"],
         )
 
+    def test_returning_names_are_searchable_across_all_books(self):
+        moses = self.people["exodus/moses"]
+        self.assertIn("Deuteronomy 1:1", moses["registry_anchors"])
+        self.assertIn("deuteronomy", moses["lookup_books"])
+        self.assertEqual(
+            29,
+            sum(
+                "deuteronomy" in p.get("lookup_books", []) for p in self.people.values()
+            ),
+        )
+        self.assertNotIn("deuteronomy/moses", self.people)
+        self.assertEqual(
+            {b["slug"] for b in self.book["books"]},
+            {
+                slug
+                for p in [*self.people.values(), *self.book["questions"]]
+                for slug in p.get("lookup_books", [])
+            },
+        )
+
     def test_ministry_is_a_personal_draft_only(self):
         person = self.people[bible.MINISTRY]
         self.assertEqual("owner-review-only", person["state"])

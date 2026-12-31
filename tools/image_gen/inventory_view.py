@@ -150,6 +150,12 @@ function show(p){
     if(p.index_key) add(note,'p','Index key · '+p.index_key,'sub');
     if(p.state==='question') note.open=true;
   }
+  if(p.registry_anchors?.length){
+    const prior=add(el,'details');
+    add(prior,'summary','Earlier register · '+count(p.registry_anchors.length,'verse'));
+    add(prior,'p',p.registry_anchors.join(' · '));
+    add(prior,'p','Includes contextual mentions such as place names and descendants. Check the passage before depicting a person.','sub');
+  }
   if(p.state==='question'){
     field(el,'Open question',p.reason);
     add(el,'p','No portrait or rendering permission follows from this entry.','sub');
@@ -234,7 +240,7 @@ function filter(){
     }else if(filterView==='family'){
       if(!p.frontal?.family_question) return false;
     }else if(filterView && pose!==filterView) return false;
-    const anchors=[...(p.anchors||[]),p.frontal?.reference,...(p.later_frontal||[]).map(f=>f.reference)].filter(Boolean);
+    const anchors=[...(p.anchors||[]),...(p.registry_anchors||[]),p.frontal?.reference,...(p.later_frontal||[]).map(f=>f.reference)].filter(Boolean);
     if(verseQuery && !anchors.some(a=>normalize(a)===terms.join(' '))) return false;
     const names=normalize([p.name,p.id,...p.aliases,...anchors].join(' '));
     const pick=$('book').value;

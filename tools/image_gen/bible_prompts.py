@@ -294,7 +294,52 @@ def suggest_stages(p, people):
             )
 
 
-def extend(catalog, rows, refs, books):
+def registry_anchors(root, refs, books):
+    """Resolve older registry aliases without using a name as a key."""
+    registry = root / DIR.parent.parent
+    index = defaultdict(list)
+    codes = {b["slug"]: code for code, b in books.items()}
+
+    def add(key, slug, nums):
+        code = codes[slug]
+        for num in nums:
+            start, _, end = num.partition("-")
+            chapter, first = start.split(":")
+            check(int(first) <= int(end or first), "Reversed verse span")
+            for v in range(int(first), int(end or first) + 1):
+                ref = f"{code} {chapter}:{v}"
+                check(ref in refs, "Unknown earlier registry reference " + ref)
+                index[key].append(ref)
+
+    for b in list(books.values())[:6]:
+        slug = b["slug"]
+        data = json.loads((registry / (slug + "-v1.json")).read_bytes())
+        for pid, row in data["people"].items():
+            source = row.get("profile_ref", slug + "-v1").split("-v1")[0]
+            anchors = row.get("anchors") or [item["ref"] for item in row["evidence"]]
+            add(
+                source + "/" + pid,
+                slug,
+                [ref.removeprefix(b["name"] + " ") for ref in anchors],
+            )
+
+    for slug, file in (
+        ("joshua", "joshua-16-24"),
+        ("judges", "judges-01-10"),
+        ("judges", "judges-11-21"),
+        ("ruth", "ruth"),
+        ("1-samuel", "1-samuel"),
+    ):
+        data = json.loads((registry / "intake" / (file + ".json")).read_bytes())
+        for section in ("reused", "candidates"):
+            for pid, rows in (data[section] or {}).items():
+                key = pid if section == "reused" else slug + "/" + pid
+                for row in rows if isinstance(rows, list) else [rows]:
+                    add(key, slug, row["anchors"])
+    return index
+
+
+def extend(catalog, rows, refs, books, earlier):
     check(
         catalog["through_book"] == "1 Samuel"
         and not catalog["render_authorized"]
@@ -354,6 +399,17 @@ def extend(catalog, rows, refs, books):
         {b["slug"] for b in list(books.values())[9:]} <= indexed,
         "Missing continuation book",
     )
+    for key, passages in earlier.items():
+        check(
+            key in people and people[key]["state"] != "provisional",
+            "Unknown earlier key " + key,
+        )
+        p = people[key]
+        p["registry_anchors"] = list(dict.fromkeys(cite(q, books) for q in passages))
+        slugs = [books[q.split()[0]]["slug"] for q in passages]
+        p["lookup_books"] = list(dict.fromkeys([*slugs, *p.get("lookup_books", [])]))
+    indexed.update(slug for p in people.values() for slug in p.get("lookup_books", []))
+    check(indexed == {b["slug"] for b in books.values()}, "Unindexed book")
     check_family(rows, people)
     for r in rows:
         if r["kind"] != "question":
@@ -397,7 +453,7 @@ def sources(root):
         digest.update(raw)
         rows.extend(json.loads(raw))
     check(digest.hexdigest() == SOURCE_SHA, "Changed research input")
-    return rows, refs, books
+    return rows, refs, books, registry_anchors(root, refs, books)
 
 
 def main():

@@ -1,5 +1,10 @@
 # Current handoff — Visual Bible Guide
 
+
+## December 31, 2026 · Returning people in the book filter
+
+At 17:42 UTC, checked the [Bible-wide draft](https://github.com/bentlema/bible-visual-guide/commit/4a7c13e15f20897d5c55ea60d5639b12a91d7203) against the earlier registers. Deuteronomy has 29 returning profiles and no new identity. Book and verse lookup now follow the existing keys from Genesis onward, including contextual references. All 66 books have indexed entries. Drafts, open questions, production decisions, personal review of Jesus’ earthly ministry and the 2 Samuel 1 review checkpoint remain as below. No runtime or publication action.
+
 ## December 31, 2026 · Bible-wide portrait draft
 
 Checked at 17:38 UTC against [the Samuel checkpoint](https://github.com/bentlema/bible-visual-guide/commit/fb77351e8222f7f546e6346a898684e68a284a90). Mark requested portrait prompts through the end of Scripture. The [provisional extension](../art-direction/character-registry/intake/README.md#portrait-drafts-through-revelation) reaches Revelation. The reviewed inventory still resumes at 2 Samuel 1. Do not advance the reviewed chapter count from the presence of a draft.

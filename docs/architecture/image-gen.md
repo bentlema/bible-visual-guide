@@ -51,6 +51,8 @@ flowchart TD
     Details --> Index
 ```
 
+Diagram review — December 31, 2026. Checked the earlier register path and the [private deployment diagrams](https://github.com/bentlema/terraform/tree/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render) for the book filter correction. Following returning profiles to their existing keys only changes local search. The inventory, stage and release diagrams still apply.
+
 Diagram review — December 31, 2026. Extended the inventory flow to show how provisional prompts, the personal ministry study and open questions reach the browser. Checked the [private service drawings and worker states](https://github.com/bentlema/terraform/tree/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render). This change reads text and produces private files. The three SVGs, worker permissions, queue sequence and deployment plan still apply.
 
 Diagram review — December 31, 2026. Added the offline inventory flow. Checked the queue order, Mermaid release states and the private deployment, overview and proposed production SVGs against the [operator revision](https://github.com/bentlema/terraform/tree/b8f88642fc90a40c691610e7d67d84a494858bd6/aws/render). The export reads local evidence and creates private files. It adds no runtime service, permission, queue, review transition or caller. The existing service arrows still apply.
