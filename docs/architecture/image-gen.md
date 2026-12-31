@@ -1,5 +1,24 @@
 # A queue for each step of image production
 
+## Private portrait dashboard · December 31, 2026
+
+The read-only viewer opens to Samson and his parents. Switch inventories, search entries or enlarge an approved revision. While visible the page checks for new snapshots every minute and on return. Changes still depend on the existing inventory refresh worker. Only approved revisions have previews. Historical entries remain searchable.
+
+The sign-in page is public. Enrollment is admin-only. API Gateway checks Cognito tokens and Lambda requires a verified owner ID token before reading the current pointer. It verifies the pinned catalog version and digest and serves only checksum-matched approved images. No bucket URLs, approval actions or generation controls are exposed.
+
+Diagram review — Added the inventory viewer flow alongside the separate refresh worker. Compared the read-only routes with the worker diagrams and production proposal. Existing queue diagrams and SVGs still describe rendering and the planned operations console. This viewer has no worker or publication permissions.
+
+```mermaid
+flowchart TD
+  B[Browser] -->|email code| C[Cognito]
+  C -->|ID token| B
+  B -->|authenticated reads| A[API Gateway]
+  A --> L[Owner check in Lambda]
+  L --> P[Private current pointer]
+  P --> J[Versioned JSON]
+  P --> I[Approved portraits]
+```
+
 ## Background inventory refresh · December 31, 2026
 
 S3 create and removal notifications now wake a dedicated SQS queue and Lambda. Each batch triggers a full approved-prefix reconciliation against versioned evidence and DynamoDB decisions. Both private inventories advance together through a conditional pointer write. Missing or conflicting prior approvals block replacement and require investigation. Unchanged output is a no-op.

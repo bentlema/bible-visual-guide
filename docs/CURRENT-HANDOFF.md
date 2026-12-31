@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Private portrait dashboard · December 31, 2026
+
+The read-only viewer opens to Samson and his parents. Switch inventories, search entries or enlarge an approved revision. While visible the page checks for new snapshots every minute and on return. Changes still depend on the existing inventory refresh worker. Only approved revisions have previews. Historical entries remain searchable.
+
+The sign-in page is public. Enrollment is admin-only. API Gateway checks Cognito tokens and Lambda requires a verified owner ID token before reading the current pointer. It verifies the pinned catalog version and digest and serves only checksum-matched approved images. No bucket URLs, approval actions or generation controls are exposed.
+
+See [image architecture](architecture/image-gen.md) and the private aws/portrait-dashboard runbook. Replayed 677 and 3,422 entries plus all three v002 image digests with simulated identity. Confirm mailbox sign-in separately. The broader operations dashboard remains planned.
+
 ## Background inventory refresh · December 31, 2026
 
 S3 create and removal notifications now wake a dedicated SQS queue and Lambda. Each batch triggers a full approved-prefix reconciliation against versioned evidence and DynamoDB decisions. Both private inventories advance together through a conditional pointer write. Missing or conflicting prior approvals block replacement and require investigation. Unchanged output is a no-op.
