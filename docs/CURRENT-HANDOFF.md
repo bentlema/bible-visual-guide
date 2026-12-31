@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Private family review · December 31, 2026
+
+Started [private family access](architecture/private-assets.md) for #76. Six offline tests passed. Portrait Studio matched Manoah’s digest but lacks the other two originals and Samson’s image digest. Next resolve authoritative receipts and owner access in Terraform. No live qualification, votes or paid release.
+
 ## December 31, 2026 · Future image generation providers
 
 Include [single-image comparison #75](https://github.com/bentlema/bible-visual-guide/issues/75) in dashboard and provider planning. After production, Mark can opt to compare models from the same provider, different providers, or both for one image using identical inputs, with cost and generation time per result. No batch comparisons or automatic replacements.

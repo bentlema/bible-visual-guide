@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Private family review · December 31, 2026
+
+[Private family retrieval](private-assets.md) documents the proposed authenticated read path and the offline Samson test.
+
+Diagram review — Compared the linked overview, service trace and production dashboard SVG with the queue flows. The isolated reader adds no deployed arrow, IAM grant or worker change. The new Mermaid diagram covers the proposal. Update Terraform views when wiring the service.
+
 ## Manual art direction
 
 The [private operator](https://github.com/bentlema/terraform/blob/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render/STATES.md#manual-art-direction) stores working passes separately from the release ledger. The [inventory](../../art-direction/character-image-inventory/README.md#manual-passes-and-external-references) supplies the editable starting point. No active worker accepts a manual pass.
