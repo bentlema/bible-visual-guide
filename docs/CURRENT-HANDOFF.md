@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Background inventory refresh · December 31, 2026
+
+S3 create and removal notifications now wake a dedicated SQS queue and Lambda. Each batch triggers a full approved-prefix reconciliation against versioned evidence and DynamoDB decisions. Both private inventories advance together through a conditional pointer write. Missing or conflicting prior approvals block replacement and require investigation. Unchanged output is a no-op.
+
+Samson, Manoah and Manoah’s wife matched the approved v002 evidence in both views. The live pointer matched the local rebuild across all four HTML and JSON digests. Original receipts and reference IDs remain fixed. Downloaded exports are static. A new base catalog needs a package update and a decision-only change needs another wakeup.
+
+See [inventory architecture](architecture/image-gen.md) and the private infrastructure runbook in aws/inventory-sync. This supersedes the local-only deployment status below.
+
 ## S3 inventory sync · December 31, 2026
 
 [Production inventory refresh](../art-direction/character-image-inventory/README.md#s3-discovery) discovers approved revisions when configured. Live evidence for the three Judges jobs and their v002 images was checked through AWS Core. Local replay refreshed both private exports with the original 630 lookups preserved. No persistent host or scheduler was started. Preserve the independent v001 review and worker gates.

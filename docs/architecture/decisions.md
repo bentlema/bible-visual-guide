@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Event-driven inventory reconciliation
+
+Use S3 events as wakeups only. Recheck approvals against authoritative evidence, retain prior pins on conflict and publish both views via one conditional pointer. Isolate the worker from rendering and publication. The stack and its notification attachment are managed separately from the existing archive. See [background inventory refresh](image-gen.md#background-inventory-refresh--december-31-2026).
+
 ## S3 inventory reconciliation
 
 Use read-only approved-prefix discovery for configured builds and retain the reviewed baseline offline. Refresh a private copy after complete verification. Preserve immutable assets, explicit references and recorded decisions. No inventory choice confers release authority. See [refresh](../../art-direction/character-image-inventory/README.md#s3-discovery).
