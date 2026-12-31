@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## December 31, 2026 · Future image generation providers
+
+Carry [roadmap issue #74](https://github.com/bentlema/bible-visual-guide/issues/74) into renderer and dashboard design. Keep service and model selection separate from storage and editorial workflows. See the [decision register](architecture/decisions.md). Current priorities, the two-reference worker limit and production permissions remain unchanged.
+
 
 ## December 31, 2026 · Divine figures permitted
 
