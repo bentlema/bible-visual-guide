@@ -2,6 +2,8 @@
 
 ## Image generation providers · December 31, 2026
 
+[Provider comparison #75](https://github.com/bentlema/bible-visual-guide/issues/75) belongs in Portrait Studio after production. Only an explicit request for one existing image may send the same frozen prompt and ordered reference versions to multiple authorized providers. Show results alongside the original with per-model cost and generation time. Preserve the approved version until separate review.
+
 Mark requested [interchangeable image generation providers](https://github.com/bentlema/bible-visual-guide/issues/74) as a future extension independent of storage. Keep vendor-specific fields inside adapters and distinguish service from model. Preserve the current renderer as the first integration. Check worker limits, model capabilities and permission to transmit references before dispatch. Changing services requires explicit selection and must preserve provenance, review and spending controls. No implementation or vendor has been approved.
 
 [Engineering guide](README.md) · [Archived procedures](../archive/README.md)
