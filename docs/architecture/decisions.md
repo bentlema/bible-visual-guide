@@ -1,5 +1,13 @@
 # Architecture decision register
 
+## Private portrait dashboard · December 31, 2026
+
+The read-only viewer opens to Samson and his parents. Switch inventories, search entries or enlarge an approved revision. While visible the page checks for new snapshots every minute and on return. Changes still depend on the existing inventory refresh worker. Only approved revisions have previews. Historical entries remain searchable.
+
+The sign-in page is public. Enrollment is admin-only. API Gateway checks Cognito tokens and Lambda requires a verified owner ID token before reading the current pointer. It verifies the pinned catalog version and digest and serves only checksum-matched approved images. No bucket URLs, approval actions or generation controls are exposed.
+
+See [image architecture](architecture/image-gen.md) and the private aws/portrait-dashboard runbook. Replayed 677 and 3,422 entries plus all three v002 image digests with simulated identity. Confirm mailbox sign-in separately. The broader operations dashboard remains planned.
+
 ## Event-driven inventory reconciliation
 
 Use S3 events as wakeups only. Recheck approvals against authoritative evidence, retain prior pins on conflict and publish both views via one conditional pointer. Isolate the worker from rendering and publication. The stack and its notification attachment are managed separately from the existing archive. See [background inventory refresh](image-gen.md#background-inventory-refresh--december-31-2026).
