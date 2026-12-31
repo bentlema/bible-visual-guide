@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Preferred family portraits
+
+The inventory now prefers the approved adult primary v002 portraits of Manoah, Samson and Manoah’s wife. Option B was owner-approved. All three S3 version checksums and the approval manifest checksum matched on December 31. No identity holds or competing v002 worker jobs were found. Earlier instructions about pending Samson review apply to v001. Keep the historical review tool, scene references and worker input pins unchanged. See [selection](../art-direction/character-image-inventory/README.md#preferred-portraits).
+
 ## December 31, 2026 · Future image generation providers
 
 Include [single-image comparison #75](https://github.com/bentlema/bible-visual-guide/issues/75) in dashboard and provider planning. After production, Mark can opt to compare models from the same provider, different providers, or both for one image using identical inputs, with cost and generation time per result. No batch comparisons or automatic replacements.

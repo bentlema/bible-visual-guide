@@ -94,7 +94,15 @@ _SCRIPT = r"""(()=>{
 'use strict';
 const $ = id => document.getElementById(id);
 const catalog = JSON.parse($('catalog').textContent);
-const people = catalog.characters;
+// Project display choices without mutating historical rows or draft bindings.
+const people = catalog.characters.map(p=>{
+  const choices=Object.values(p.preferred_portraits||{});
+  const revisions=p.approved_revisions||[];
+  if(!revisions.length) return p;
+  const all=[...revisions,...p.portraits];
+  const current=all.find(v=>choices.includes(v.asset_id) && v.decision==='approved');
+  return {...p,portraits:all,current,state:current?'approved':p.state};
+});
 const rows = people.concat(catalog.questions||[]).sort((a,b)=>a.name.localeCompare(b.name,'en') || a.id.localeCompare(b.id));
 const book = p => p.state==='question'?p.lookup_books[0]:p.id.split('/')[0];
 const title = s => (s||'Unknown').replace(/[-_]/g,' ').replace(/\b[a-z]/g,c=>c.toUpperCase());
@@ -174,6 +182,18 @@ function show(p){
   }
   if(!p.portraits.length) add(el,'p','No stored portrait in this snapshot.','sub');
   for(const v of p.portraits){
+    if(v.manifest_sha256){
+      const section=add(el,'section'), line=add(section,'div','','row');
+      add(line,'h3',[title(v.stage),v.slot,v.version].join(' · '));
+      badge(line,v.decision);
+      if(Object.values(p.preferred_portraits).includes(v.asset_id)) add(section,'p','Current portrait · Owner approved');
+      field(section,'View',v.angle+' · '+v.gaze);
+      add(section,'code',v.asset_id,'sub');
+      const meta=add(section,'details'); add(meta,'summary','Image and approval checksums');
+      add(meta,'p','Image SHA-256 · '+v.sha256);
+      add(meta,'p','Approval SHA-256 · '+v.manifest_sha256);
+      continue;
+    }
     const s=add(el,'section'), line=add(s,'div','','row');
     add(line,'h3',[title(v.stage),v.slot,v.version].filter(Boolean).join(' · ')); badge(line,v.decision);
     add(s,'p',[v.sheet,v.authority].filter(Boolean).join(' · '),'sub');
@@ -209,7 +229,8 @@ function show(p){
       }
     }
     if(f.editorial_note) field(draft,'Scripture and art direction',f.editorial_note);
-    if(f.note && p.state!=='owner-review-only') add(draft,'p',f.note);
+    if(p.current && f.based_on) add(draft,'p','Historical brief · still pinned to '+f.based_on);
+    if(!p.current && f.note && p.state!=='owner-review-only') add(draft,'p',f.note);
     prompt(draft,'Proposed prompt',f.prompt,true);
     for(const scene of p.scene_studies||[]){
       const more=add(el,'section','','draft');
@@ -237,7 +258,7 @@ function filter(){
   const verseQuery=catalog.books && /^([1-3] )?[a-z ]+ \d+:\d+$/i.test(terms.join(' '));
   const filterView=$('observed').value;
   const matches=rows.filter(p=>{
-    const v=p.portraits.at(-1);
+    const v=p.current||p.portraits.at(-1);
     const pose=!v?'missing':!v.angle||!v.gaze?'unknown':
       v.angle==='frontal' && v.gaze==='toward viewer'?'frontal':'other';
     if(['named','unnamed','parable','question','returning'].includes(filterView)){
@@ -293,7 +314,7 @@ function filter(){
   list.scrollTop=current?current.offsetTop-list.firstElementChild.offsetTop:0;
   show(selected);
 }
-$('stamp').textContent='Production snapshot · '+catalog.as_of;
+$('stamp').textContent='Production snapshot · '+catalog.as_of+(people.some(p=>p.current)?' · Includes owner revisions through Dec 31, 2026':'');
 $('coverage').textContent='Through '+(catalog.through_book||'Ruth')+' · '+catalog.chapters_reviewed+'/929 OT chapters · ';
 if(catalog.books){
   document.title='Bible portrait prompts · Visual Bible Guide';

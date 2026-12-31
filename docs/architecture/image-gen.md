@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Owner-approved inventory revisions
+
+[Preferred portraits](../../art-direction/character-image-inventory/README.md#preferred-portraits) are a display projection. Historical worker receipts and reference IDs remain fixed.
+
+Diagram review — Added reviewed revision selection to the inventory flow. Checked the Terraform overview, service trace, production SVG and operator runbook. The export changes no service route, role, queue or dashboard deployment.
+
 ## Manual art direction
 
 The [private operator](https://github.com/bentlema/terraform/blob/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render/STATES.md#manual-art-direction) stores working passes separately from the release ledger. The [inventory](../../art-direction/character-image-inventory/README.md#manual-passes-and-external-references) supplies the editable starting point. No active worker accepts a manual pass.
@@ -50,6 +56,8 @@ flowchart TD
     Versions --> Details["Keep observations separate from requested views"]
     Notes["Optional verified notes"] --> Details
     Details --> Index
+    OwnerRevisions[Verified owner revisions] --> Defaults[Select within stage and slot]
+    Defaults --> Index
 ```
 
 Diagram review — December 31, 2026. Added the passage-specific scene path for Jesus Christ. The local browser shows the portrait and two scenes for Mark’s review. The [private render diagrams](https://github.com/bentlema/terraform/tree/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render) still show the same queues, workers and release controls. No dispatch path connects to this editorial decision.

@@ -1,5 +1,11 @@
 # Character image inventory
 
+## Preferred portraits
+
+The [selector](../../tools/image_gen/portrait_selection.py) attaches approved_revisions and preferred_portraits to reconciled characters in both inventory exports. The latter maps stage/slot to a logical asset ID. The browser displays the current choice first and uses it for status and view filters. The original state, portraits, historical counts and brief bindings remain the dated source. Use resolve(person, stage, slot, pin) for exact historical lookups. Omit pin to choose an approved default. A hold suppresses default selection. Always recheck current rights and holds before reuse.
+
+The first three owner revisions come from [Option B](https://github.com/bentlema/bible-visual-guide/issues/76#issuecomment-8267739529). For subsequent revisions, verify the private owner manifest, identity, exact S3 versions, content hashes and predecessor chain, then register only reviewed metadata in REGISTER. Rebuild both exports. Selection is automatic for registered revisions. There is no bucket scan or automatic trust of an upload. Never expose private version IDs or signed URLs in Git.
+
 ## Bible-wide prompt pass
 
 On December 31, 2026 the draft extended through Revelation. Use the [offline compiler](../../tools/image_gen/bible_prompts.py) to include [the later research](../character-registry/intake/README.md#portrait-drafts-through-revelation). The book list and its verse checks cover 66 books. Only the register through 1 Samuel has undergone the earlier book-by-book review. A citation is an anchor for research. It does not prove every identification, age, family relationship or costume.

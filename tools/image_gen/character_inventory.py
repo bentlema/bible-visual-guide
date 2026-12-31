@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import guide_history as history
 import guide_intake as guide
 import inventory_view
+import portrait_selection
 import judges_intake as judges
 import judges_remaining as family
 import portrait_evidence as evidence
@@ -579,6 +580,7 @@ def compile_catalog(root, notes=None):
         },
         "Reconcile the dated inventory against the next production readback",
     )
+    portrait_selection.index(rows)
     return {
         "schema_version": 1,
         "as_of": AS_OF,
@@ -631,7 +633,7 @@ def main():
             "Characters",
             len(rows),
             "versions",
-            sum(len(p["portraits"]) for p in rows),
+            sum(len(p["portraits"]) + len(p.get("approved_revisions", [])) for p in rows),
             "frontal drafts",
             sum(bool(p["frontal"]) for p in rows),
             "additional ages",
