@@ -64,3 +64,14 @@ For software, tests, automation and their documentation, consult the owner's **E
 Review the [Guide image architecture](docs/architecture/image-gen.md), its Mermaid flows, the linked private Terraform SVGs and the related runbooks on every commit and PR. Update affected views with the implementation. For changes to the image pipeline or its Guide adapters, add a fresh line starting with `Diagram review — ` to the chapter. State what changed, why any unchanged views still apply and how this was verified. Unrelated changes need no content edits.
 
 Keep the three native SVGs in the private Terraform project. When shared behavior changes, review the matching Terraform revision and update the chapter links together. Preserve the off-Git media boundary, historical receipts and production holds. Distinguish the proposed dashboard and automation from verified runtime behavior. The [architecture check](.github/workflows/image-gen-docs.yml) checks local stage order, Mermaid structure and private link names. Review the actual service arrows and permissions in Terraform separately.
+
+## Pull request and roadmap stewardship
+
+- Link every substantial PR to a GitHub issue stating its objective, scope and acceptance checks. Record future ideas and unfinished work in linked issues before retiring the proposal.
+- Review open PRs at each weekly project review and before major integrations. Check dependencies, review findings, branch divergence, CI and deployed behavior. Split long-running work into independently reviewable changes. Keep main representative of accepted work and explicitly record deployment differences.
+- Never close a PR solely because of age. Before closing superseded work, compare it with main, preserve unique sources at exact commits, link decisions and review findings, verify the records, then post a closing summary naming the replacement and remaining gaps. Retain historical branches during reconciliation. Never reintroduce historical media into Git.
+- Keep the decision register, handoff and affected architecture views current. A merge or issue closure grants no deployment, publication, spending or artwork approval.
+
+### Permanent narrative gate
+
+Apply the [character approval gate](docs/CHARACTER-APPROVAL-GATE.md) and [preservation record](docs/architecture/phase-1.md). Keep the 100-scene release disabled pending complete cast coverage, stage-specific individual owner approvals, independent review, release checks and current authorization. Preserve recorded exceptions. Never interpret an old budget or closed campaign as a new grant.

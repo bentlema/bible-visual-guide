@@ -1,5 +1,7 @@
 # Visual Bible Guide engineering guide
 
+[Phase 1 baseline, preserved proposals and roadmap](phase-1.md)
+
 **December 31, 2026.** The [character image inventory](../../art-direction/character-image-inventory/README.md) joins existing versions, historical prompts, observed details and proposed frontal views. See [how the offline index is built](image-gen.md#character-image-inventory) and the [review backlog](../REVIEW-BACKLOG.md) for pending decisions. No release is attached to the export.
 
 **Production checkpoint · December 30, 2026.** The [handoff](../CURRENT-HANDOFF.md) confirms terminal retirement of the hourly Coordinator and exclusive ownership by image-gen at epoch 1. Kenaz v001 and the first 24 Judges portraits received owner approval. The next 41 resulted in 32 [delegated approvals](image-gen.md#delegated-likeness-review) and nine escalations. Six first portraits remain deferred. Use the [frontal reference standard](decisions.md#frontal-reference-portraits) for new drafts. Keep private comparisons for exceptions and retrospective browsing. The old roster, system map and recovery directions below describe the preserved legacy system. Keep the schedule paused.

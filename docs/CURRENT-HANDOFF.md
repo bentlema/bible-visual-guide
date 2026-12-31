@@ -7,6 +7,10 @@ Include [single-image comparison #75](https://github.com/bentlema/bible-visual-g
 Carry [roadmap issue #74](https://github.com/bentlema/bible-visual-guide/issues/74) into renderer and dashboard design. Keep service and model selection separate from storage and editorial workflows. See the [decision register](architecture/decisions.md). Current priorities, the two-reference worker limit and production permissions remain unchanged.
 
 
+## Phase 1 · December 31, 2026
+
+Guide #71 and Terraform #16 are integrated. The old campaigns are superseded. Continue private Samson family access in draft #77. Check the live ledger first. No deployment or approval changes. See the [preservation record](architecture/phase-1.md).
+
 ## December 31, 2026 · Divine figures permitted
 
 At 17:58 UTC Mark clarified that divine figures may be rendered, specifically including Jesus at the Transfiguration and after His resurrection. This supersedes the ministry-only interpretation in the [previous checkpoint](https://github.com/bentlema/bible-visual-guide/commit/78abafa662492e5da16cfbab0fa4f773117cc735). Keep [the Noah pilot style](../art-direction/styles/visual-bible/v1.json) pinned to past work. Start new scene designs with [v2](../art-direction/styles/visual-bible/v2.json). See the [owner decision](architecture/decisions.md#divine-figures-and-the-depiction-of-jesus).
