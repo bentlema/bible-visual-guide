@@ -1,5 +1,11 @@
 # Architecture decision register
 
+Use the existing private ordered-sheet verifier for live inspection. The Guide receipt reader tests the narrow storage contract independently. Keep the [private operator and MCP rehearsal](https://github.com/bentlema/terraform/blob/660a925d7b3ce3444d620612fa4ecfca762a0889/aws/family/README.md) isolated until client size, OAuth discovery, dedicated role and deployment controls are qualified.
+
+## Private family review · December 31, 2026
+
+Use a shared [read-only asset API](private-assets.md) for owner inspection (#76). Resolve exact versions server-side and preserve private S3. Never treat review access as reference authorization.
+
 ## Image generation providers · December 31, 2026
 
 [Provider comparison #75](https://github.com/bentlema/bible-visual-guide/issues/75) belongs in Portrait Studio after production. Only an explicit request for one existing image may send the same frozen prompt and ordered reference versions to multiple authorized models within one provider or across providers. Track each selection by provider and model together. Show results alongside the original with per-model cost and generation time. Preserve the approved version until separate review.
