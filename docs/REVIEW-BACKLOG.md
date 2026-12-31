@@ -1,5 +1,24 @@
 # Overnight portrait production and review
 
+## December 31, 2026 · Judges 06 owner approval pending ledger verification
+
+Mark approved all eight v001 likenesses in `review-0f88db2ae561.json`. This includes the young man of Succoth. No other sheet or publication is authorized by this decision. The previous operator count is historical. Verify the original private pins and live plan, preserve prior decisions and reconcile any conflicts before recording. Confirm by readback.
+
+Batch `0f88db2ae56117ded0f0bd4a22d897c6bf77019ea0027660d660734a0538bfb9`  
+Pins SHA-256 `915730dc9f60d2330a48064d6aa7035c59c16c8abd1f3cbd89e9c469f1558bb5`  
+Raw vote file SHA-256 `7256edb0d0418d902c64078157c46cdc43c8719bc6d449fd23d752bdcf75acd1`
+
+| Job | Image SHA-256 | Owner choice |
+| --- | --- | --- |
+| `visual-bible/jabin-king-of-hazor-in-judges-adult/v001` | `ccad07cee4f0ea7e146ba2659b371965b645c959f476b34003a2d44254a65a1f` | approve |
+| `visual-bible/lapidoth-husband-of-deborah-adult/v001` | `6c84bfe585515c34639ff8bb8b18e3bf23ba0b75d9e6c7ca324a807397a7b0f3` | approve |
+| `visual-bible/heber-the-kenite-adult/v001` | `1e3c8748ebf38b36f5bbe173aaf87ac1226062b965d09d2605914712dcb35108` | approve |
+| `visual-bible/midianite-camp-dreamer-adult/v001` | `7818477bd56975762653706bc4633267a29d57ee0ff0b0054c9e9ab97b3be50c` | approve |
+| `visual-bible/midianite-camp-interpreter-adult/v001` | `bfa7a4942abeeae83c896cb7853200aa3cb434321ad4f21ec8c5f8aa9e04c833` | approve |
+| `visual-bible/zeeb-prince-of-midian-adult/v001` | `a1b46a41fad9df55a2dfd3595a3968c3faa815b465837e030004dcaa138ade81` | approve |
+| `visual-bible/zalmunna-king-of-midian-adult/v001` | `a84b2bd73169b36ce3beefe9a3c5b43bdfe3cf9e46032c6837b86e6a7856f462` | approve |
+| `visual-bible/young-man-of-succoth-young-adult/v001` | `f4ab2e90ce536f4e1f13efb5a15669c25b18a8d443c2216e62012ee5302fdf7a` | approve |
+
 ## Image-gen review queue · December 31, 2026
 
 Last operator report at 01:52:36 UTC. Reconcile against exact current versions before recording decisions. These decisions address likeness only. Publication remains separate. The [inventory](../art-direction/character-image-inventory/README.md) and the [handoff](CURRENT-HANDOFF.md) describe the dated evidence.
