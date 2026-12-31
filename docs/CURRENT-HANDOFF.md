@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 31, 2026 · Character image inventory and next release
+
+The [first inventory](../art-direction/character-image-inventory/README.md) indexes 677 people or held identities, 630 portrait versions and 641 new straight-on briefs through Ruth. The [private, offline export](../tools/image_gen/character_inventory.py) separates requested poses from observations. The 620 people with paintings need a view check before any extra purchase. Preserve the approved versions, earlier prompts and current holds. No new artwork, ledger changes, publication or release occurred during the audit.
+
+The last operator evidence is still December 31 at 01:52:36 UTC. Recheck live status first. [Nine exceptions](REVIEW-BACKLOG.md) need exact-version owner decisions. Gideon, Puah and Jephthah’s mother affect five first portraits. Jephthah’s own approval precedes his daughter. Resolve exceptions independently of other work. Do not reopen the spent waves or turn the general positive feedback into nine signed votes.
+
+Use the [Ruth brief set](../art-direction/character-registry/intake/ruth-portraits.json) for planning. Seven briefs have no parent links. Two more require verified historical references. Other family members depend on newly approved paintings. Leave David's age open until Samuel. Continue Scripture review at 1 Samuel 1. Before scaling, connect these drafts to bounded intake and capture face direction and eye contact separately at review. No dependency on a web dashboard.
+
 ## December 30, 2026 Mountain time · Judges gallery and frontal reference portraits
 
 **Last operator evidence, December 31 at 01:52:36 UTC.** The [frozen Judges rosters](https://github.com/bentlema/bible-visual-guide/commit/30f89280a00e5ea8f26df35bd3952f289fc81252) and [private operator](https://github.com/bentlema/terraform/blob/7169bd5973e5fa5ebfea18ffe646834b6984b1cd/aws/render/judges_next.py) produced 41 more recorded portraits across three waves. The reported results were 32 delegated approvals, nine escalations and six deferred requests. All grants were exhausted. With the 24 earlier owner approvals, the gallery now covers 65 of the 71 Judges candidates. Keep image-gen as exclusive writer at epoch 1 and the Coordinator retired.

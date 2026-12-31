@@ -1,0 +1,172 @@
+{
+  "elimelech": {
+    "stage_id": "adult",
+    "reference": "Ruth 1:2",
+    "subject_direction": "Paint Elimelech of Bethlehemjudah alone as a mature man on the journey to Moab. Give him sun-browned skin, a long face with angular cheekbones, a high narrow bridge to the nose and a broad chin beneath a close, dark beard. A few grey curls break the line of his short hair. A crease between his straight brows and a firmly closed mouth suggest the weight of the decision to leave.",
+    "setting_direction": "Wrap a coarse umber mantle with a narrow madder stripe over a flax tunic. Let the dry hills recede into dusty gold and lavender washes.",
+    "parents": {},
+    "traits": {}
+  },
+  "naomi": {
+    "stage_id": "older-adult",
+    "reference": "Ruth 1:20",
+    "subject_direction": "Paint Naomi alone as an older woman back in Bethlehem after her loss. Give her warm olive-brown skin, a wide brow, softly arched eyebrows, widely spaced dark eyes and a small rounded chin. Silver strands ripple through her black hair. Fine lines gather at the corners of her mouth. Let her lower lip tremble slightly as she asks to be called Mara.",
+    "setting_direction": "Frame her hair with a faded indigo linen covering, leaving the face clear. Layer a worn grey wool shawl over a warm cream tunic. Suggest a limestone wall in the soft light of the town.",
+    "parents": {},
+    "traits": {}
+  },
+  "mahlon": {
+    "stage_id": "adult",
+    "reference": "Ruth 1:2",
+    "subject_direction": "Paint Mahlon alone as a living adult son of Elimelech and Naomi in Moab. Give him a lean, tapering face, amber-brown skin, dark hazel eyes, a pronounced upper lip and a short beard with a loose curl at the chin. His thick brown hair springs up at the crown. A small smile just beginning at one corner of his mouth softens his thoughtful expression.",
+    "setting_direction": "Choose a plain russet tunic with a hand-sewn neck opening and a sand-coloured wool wrap. Use faint layers of blue-grey hills behind him.",
+    "parents": {
+      "father": "ruth/elimelech",
+      "mother": "ruth/naomi"
+    },
+    "traits": {
+      "father": "angular cheekbones and high narrow nose bridge",
+      "mother": "spacing of the eyes and rounded chin"
+    }
+  },
+  "chilion": {
+    "stage_id": "adult",
+    "reference": "Ruth 1:2",
+    "subject_direction": "Paint Chilion alone as a living adult son of Elimelech and Naomi in Moab. Give him a compact face with full cheeks, deep brown eyes, a blunt nose tip and a small hollow above a broad chin. Short black waves sit close to the head. A dense beard follows the square jaw. Let a slight lift of one brow give him an inquisitive expression.",
+    "setting_direction": "Use a blue-green mantle with a simple woven selvage over undyed linen. Behind him let the colour of pale sunlit earth dissolve into the paper.",
+    "parents": {
+      "father": "ruth/elimelech",
+      "mother": "ruth/naomi"
+    },
+    "traits": {
+      "father": "breadth of the chin and upper cheek contours",
+      "mother": "wide forehead and gentle arch of the brows"
+    }
+  },
+  "orpah": {
+    "stage_id": "adult",
+    "reference": "Ruth 1:14",
+    "subject_direction": "Paint Orpah the Moabitess alone as an adult widow at the parting from Naomi. Give her a heart-shaped face, tawny skin, auburn-brown curls, a short straight nose and a fine, pointed chin. A narrow line of moisture catches the light beneath her dark lashes. Convey affection and grief in her gently pressed lips and the small folds above her brows.",
+    "setting_direction": "Use a soft plum headcloth loosely knotted behind the hair and a warm buff tunic beneath a plain mantle. A thin, pale wash of the road through Moab should be barely visible.",
+    "parents": {},
+    "traits": {}
+  },
+  "ruth": {
+    "stage_id": "young-adult",
+    "reference": "Ruth 1:16",
+    "subject_direction": "Paint Ruth the Moabitess alone as a young adult widow making her pledge to Naomi. Give her a long oval face, warm brown skin, high cheekbones, deep chestnut eyes, a gently curved nose and a full lower lip. A few strands of wavy black hair escape near the temples. Her brows are composed and her lips slightly parted in the quiet certainty of speech.",
+    "setting_direction": "Choose a muted terracotta headcloth with a narrow woven border, a linen tunic and a deep teal wool wrap. Suggest the open country with two faint bands of warm rock and cool blue distance.",
+    "parents": {
+      "father": "ruth/father-of-ruth",
+      "mother": "ruth/mother-of-ruth"
+    },
+    "traits": {
+      "father": "long oval face, high cheekbones and curve of the nose",
+      "mother": "chestnut eye colour and shape of the lower lip"
+    }
+  },
+  "boaz": {
+    "stage_id": "adult",
+    "reference": "Ruth 2:4",
+    "subject_direction": "Paint Boaz of Bethlehem alone as a mature man greeting the reapers. Give him a broad, well-defined face, deep golden-brown skin, thick dark brows and a large straight nose with a rounded tip. His dark curled beard is neatly kept, with grey beginning at the jaw. Deep smile lines and a slight lift at the corners of his mouth suggest an easy warmth.",
+    "setting_direction": "Dress him in a finely woven cream tunic with a dark olive mantle edged in two slim bands of ochre. Hint at sunlit barley behind him with broken strokes of straw gold.",
+    "parents": {
+      "father": "ruth/salmon-father-of-boaz"
+    },
+    "traits": {
+      "father": "broad forehead, deep brown eyes and full upper cheeks"
+    }
+  },
+  "overseer-of-boaz-reapers": {
+    "stage_id": "adult",
+    "reference": "Ruth 2:6",
+    "subject_direction": "Paint the unnamed servant set over Boaz’s reapers alone as a working adult man answering a question. Give him a lean face with weathered copper-brown skin, close-set brown eyes, a narrow jaw and a small notch in one eyebrow. Tight dark curls and a short uneven beard catch flecks of sunlight. Show alert attention in the raised brows and the mouth just forming a word.",
+    "setting_direction": "Bind his hair with a faded linen strip. Show a rough flax tunic with a mended shoulder seam. Put a few dry brush marks of cut stalks into the ochre background.",
+    "parents": {},
+    "traits": {}
+  },
+  "father-of-ruth": {
+    "stage_id": "older-adult",
+    "reference": "Ruth 2:11",
+    "subject_direction": "Paint Ruth’s unnamed father alone in an imagined study of an older man from Moab. Give him a long oval face, high cheekbones, a gently curved nose and a small cleft in the chin. His skin is a rich warm brown. Let short grey waves recede above a broad forehead and pick out the wiry dark strands still visible in his silver beard. His mouth rests in a patient half-smile.",
+    "setting_direction": "Choose a clay-red tunic under a plain brown mantle. Use thin blue shadows and the warm colour of stone for an indistinct background in Moab.",
+    "parents": {},
+    "traits": {}
+  },
+  "mother-of-ruth": {
+    "stage_id": "older-adult",
+    "reference": "Ruth 2:11",
+    "subject_direction": "Paint Ruth’s unnamed mother alone in an imagined study of an older woman from Moab. Give her gently rounded cheeks, brown skin with a few small sun spots, rich chestnut eyes, a broad mouth and a full lower lip. Show silver threads in the black waves of hair gathered behind her ears. Fine creases beside her eyes deepen with a small, welcoming smile.",
+    "setting_direction": "Use a saffron linen covering over her hair and a dark blue wool shawl over a pale tunic. Let the light ochre of a plastered wall show through a transparent wash.",
+    "parents": {},
+    "traits": {}
+  },
+  "nearer-kinsman-of-elimelech": {
+    "stage_id": "adult",
+    "reference": "Ruth 4:6",
+    "subject_direction": "Paint the unnamed nearer kinsman of Elimelech alone as a mature adult man at the gate of Bethlehem. Give him a high, receding hairline, a narrow face with hollow cheeks, pale brown eyes beneath straight brows and a long, tapering beard streaked with grey. Let a faint furrow above his nose and carefully pursed lips convey deliberation as he declines redemption.",
+    "setting_direction": "Choose a dark blue tunic under a folded tawny mantle. Suggest the shade of the stone gateway and a narrow patch of daylight. Leave the witnesses and the exchange of the shoe outside the portrait.",
+    "parents": {},
+    "traits": {}
+  },
+  "obed-son-of-boaz": {
+    "stage_id": "infant",
+    "reference": "Ruth 4:17",
+    "subject_direction": "Paint Obed alone as a very young, awake infant at the time of his naming. Preserve the large rounded cranium, soft cheeks, short nose, tiny chin and fine dark wisps of newborn hair. Give him warm brown skin and dark open eyes. Keep his features delicate and his mouth gently relaxed. Adapt all family hints to the proportions of infancy.",
+    "setting_direction": "Show him safely cradled in soft supporting folds of cloth, fully swaddled in opaque cream linen from the shoulders down. Keep his face clear. Use a quiet warm wash of indoor light and a muted blue blanket at the edge of the portrait. Omit adult faces and hands.",
+    "parents": {
+      "father": "ruth/boaz",
+      "mother": "ruth/ruth"
+    },
+    "traits": {
+      "father": "forehead width and fullness of the upper cheeks",
+      "mother": "eye shape and curve of the lower lip"
+    }
+  },
+  "jesse-father-of-david": {
+    "stage_id": "adult",
+    "reference": "Ruth 4:22",
+    "subject_direction": "Paint Jesse, son of Obed, alone in an imagined adult study for the genealogy. Give him a broad, slightly domed forehead, dark brown eyes with a strong upper lid, a long nose and a full lower lip beneath his moustache. Let his wavy black beard spread wide at the jaw. A slight crease beside one cheek marks a restrained smile.",
+    "setting_direction": "Use a warm grey linen tunic under a mantle of undyed wool with narrow rust-coloured bands. Keep the background a simple wash of pale earth and soft grey-green.",
+    "parents": {
+      "father": "ruth/obed-son-of-boaz"
+    },
+    "traits": {
+      "father": "forehead width and shape of the lower lip at adult proportions"
+    }
+  },
+  "david": {
+    "stage_id": "genealogy-only",
+    "reference": "Ruth 4:22",
+    "subject_direction": "",
+    "setting_direction": "",
+    "parents": {
+      "father": "ruth/jesse-father-of-david"
+    },
+    "traits": {}
+  },
+  "ram-son-of-hezron": {
+    "stage_id": "adult",
+    "reference": "Ruth 4:19",
+    "subject_direction": "Paint Ram, son of Hezron and father of Amminadab, alone in an imagined adult study for the genealogy. Give him an umber complexion, a wide forehead, rounded eyes set well apart and a strong chin with a shallow cleft. His thick black curls form an even hairline. Keep the beard short enough to show the shape of his jaw. Give his expression a composed gravity.",
+    "setting_direction": "Choose an unbleached linen tunic and a mantle of dark reddish wool. Use an uncluttered wash of sand and muted violet with the paper grain visible.",
+    "parents": {
+      "father": "genesis/hezron-son-of-pharez"
+    },
+    "traits": {
+      "father": "width of the forehead, rounded eyes and small cleft in the chin"
+    }
+  },
+  "salmon-father-of-boaz": {
+    "stage_id": "adult",
+    "reference": "Ruth 4:20",
+    "subject_direction": "Paint Salmon, son of Nahshon and father of Boaz, alone in an imagined adult study for the genealogy. Give him golden-brown skin, a broad forehead, full upper cheeks and dark brown eyes with pronounced lower lids. His wavy chestnut hair comes to a slight point above the brow. Shape the dark beard close to his cheeks and longer beneath the chin. Let the lips rest in a faint, good-humoured smile.",
+    "setting_direction": "Use a pale linen tunic under a deep green wool mantle with a plain woven edge. Keep the background spare with a warm wash of ochre over a trace of cool blue.",
+    "parents": {
+      "father": "exodus/naashon"
+    },
+    "traits": {
+      "father": "full upper cheeks, lower lids and shape of the hairline"
+    }
+  }
+}

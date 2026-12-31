@@ -1,5 +1,20 @@
 # Overnight portrait production and review
 
+## Image-gen review queue · December 31, 2026
+
+Last operator report at 01:52:36 UTC. Reconcile against exact current versions before recording decisions. These decisions address likeness only. Publication remains separate. The [inventory](../art-direction/character-image-inventory/README.md) and the [handoff](CURRENT-HANDOFF.md) describe the dated evidence.
+
+| Judges sheet | Escalations | First portraits waiting on them |
+| --- | --- | --- |
+| 05 | Jephthah’s mother | Jephthah, followed by his daughter after he is approved |
+| 07 | Gideon son of Joash, Puah son of Dodo, Samson’s wife at Timnath, Micah’s son consecrated as priest, the woman from Bethlehemjudah | Gideon’s sons Jether, Abimelech and Jotham, plus Puah’s son Tola |
+| 04 | Samson and Sisera | None of the six deferred requests |
+| 06 | Young man of Succoth | None of the six deferred requests |
+
+The retired Coordinator has no production authority. Keep it stopped. The remainder of this page preserves its historical procedure.
+
+## Historical overnight procedure
+
 The existing hourly 000003 Coordinator is the only writer. Keep its lock, 27-minute total planning limit, 24-minute closeout cutoff, earlier deadlines, three-minute reserve, provider and daily limits, and aggregate 24 native calls per run. Count failed attempts. There is no overnight budget increase. Use [series admission](S3-SERIES.md), [checkpoint recovery](S3-RESUME.md) and [continuity](PORTRAIT-CONTINUITY.md) on every run.
 
 ## Work across independent rosters

@@ -1,5 +1,7 @@
 # Continuing Scripture review after the import
 
+**December 31, 2026.** The [Ruth portrait proposals](ruth-portraits.json) supply 15 subject and setting briefs plus an age deferral for David. The [character image inventory](../../character-image-inventory/README.md) checks the register, relationships, anchors and stages before composing the frontal briefs. These proposals leave the frozen Judges requests, approvals and grants intact.
+
 The [Joshua continuation](joshua-16-24.json) adds the remaining nine chapters to the [frozen Joshua registry](../joshua-v1.json). Its anchors are chapter and verse in the KJV Pure Cambridge Edition of Joshua. The editorial review covers all 244 verses, including the cities, tribal names and legal roles. It contributes no new first-portrait candidate. Kenaz, father of Othniel, remains a separate candidate from Joshua 15.
 
 Run the [check](../../../tools/image_gen/joshua_intake.py) from the Guide checkout. Set `D` to the directory of the private verified import.

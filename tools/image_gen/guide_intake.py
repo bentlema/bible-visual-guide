@@ -3,6 +3,7 @@
 import argparse
 import json
 import os
+import re
 import sys
 from hashlib import sha256
 from pathlib import Path
@@ -71,6 +72,20 @@ def family_direction(identity, version, cues):
     return "Suggest the family resemblance subtly through " + " and ".join(traits) + ".", {}
 
 
+def front_subject(text):
+    """Preserve the emotion in older briefs while removing directional cues."""
+    text = text.replace("Her lowered eyes are bright", "Her eyes are bright")
+    text = text.replace("as she watches for a returning chariot", "as she awaits a returning chariot")
+    text = text.replace("small dark eyes and slightly lifted chin", "small dark eyes and firm mouth")
+    text = text.replace("from the side of mount Ephraim", "from the slopes of mount Ephraim")
+    check(not re.search(
+        r"\b(?:three[- ]quarters?|(?:lowered|downcast|averted) eyes|eyes (?:averted|lowered|downcast)"
+        r"|(?:look(?:ing)?|gaze|glanc(?:e|ing)) (?:to the |toward the |slightly )?(?:left|right|down|away|past|beyond)"
+        r"|(?:lifted|raised|lowered) chin|(?:face|head) (?:turned|tilted)|(?:in|near|left|right) profile)\b", text, re.IGNORECASE
+    ), "Resolve conflicting portrait direction before drafting")
+    return text
+
+
 def request(brief, person, report, records, *, roster_sha, replay_frozen=False):
     """Only the sealed Kenaz and Judges releases retain their original poses."""
     key = person["identity"]
@@ -79,10 +94,16 @@ def request(brief, person, report, records, *, roster_sha, replay_frozen=False):
     check(brief["reference"] == person["reference"] and profile["version"] == 1, "Profile mismatch")
     check(person["family_note"].strip() or person["family_cues"], "Missing continuity review")
     family, weights = family_direction(key, 1, person["family_cues"])
+    subject = brief["subject_direction"]
+    setting = brief["setting_direction"]
+    if not replay_frozen:
+        subject = front_subject(subject)
+        family = front_subject(family)
+        setting = front_subject(setting)
     parts = [
-        brief["subject_direction"],
+        subject,
         family,
-        brief["setting_direction"],
+        setting,
         STYLE,
         brief["composition"] if replay_frozen else FRONT_VIEW,
     ]
@@ -104,7 +125,7 @@ def request(brief, person, report, records, *, roster_sha, replay_frozen=False):
             "reference": person["reference"],
             "profile_version": profile["version"],
             "profile_sha256": sha256(encode(profile)).hexdigest(),
-            "appearance": person["appearance"],
+            "appearance": subject if not replay_frozen and person["appearance"] == brief["subject_direction"] else person["appearance"],
             "scripture_sha256": joshua_intake.PCE_SHA,
             "history_sha256": report["history_sha256"],
             "intake_sha256": report["intake_sha256"],

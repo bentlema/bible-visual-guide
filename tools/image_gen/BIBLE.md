@@ -1,5 +1,7 @@
 # Preview a frozen Visual Bible portrait or roster
 
+For a searchable offline catalog, [build the character image inventory](../../art-direction/character-image-inventory/README.md#build-privately). It covers individual portraits through Ruth and retains the earlier version evidence. Its frontal briefs are editorial proposals.
+
 The [adapter](bible_adapter.py) previews a released portrait or an entire eight-person roster as JSON on stdout. It reads a specific local Git commit, verifies the KJV PCE bytes and uses the guide's [packet validator](../../scripts/series_policy.py) for the ordered roster and release hashes. Run from a trusted guide checkout with the required Git objects available locally. For partial clones use [Git 2.45+](https://git-scm.com/docs/git/2.45.0) so the adapter can disable lazy fetching.
 
 ## Full roster at the production pause

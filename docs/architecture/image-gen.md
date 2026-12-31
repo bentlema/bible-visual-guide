@@ -1,5 +1,28 @@
 # A queue for each step of image production
 
+## Character image inventory
+
+The [offline inventory](../../art-direction/character-image-inventory/README.md) combines prompt history, the last reported outcomes and the Ruth register. Portrait revisions and newly drafted views remain separate. Nothing in the index admits work to a queue.
+
+```mermaid
+flowchart TD
+    History["Sealed history and prompt evidence"] --> Versions["Match each recorded version"]
+    Roster["Frozen Guide rosters and outcomes"] --> Versions
+    Versions --> People["Resolve people and aliases"]
+    Scripture["Scripture inventory through Ruth"] --> People
+    People --> Gate{"Hold or age unresolved?"}
+    Gate -->|Yes| Index["Private searchable inventory"]
+    Gate -->|No| Draft["Prepare frontal brief"]
+    Draft --> Index
+    Versions --> Details["Keep observations separate from requested views"]
+    Notes["Optional verified notes"] --> Details
+    Details --> Index
+```
+
+Diagram review — December 31, 2026. Added the offline inventory flow. Checked the queue order, Mermaid release states and the private deployment, overview and proposed production SVGs against the [operator revision](https://github.com/bentlema/terraform/tree/b8f88642fc90a40c691610e7d67d84a494858bd6/aws/render). The export reads local evidence and creates private files. It adds no runtime service, permission, queue, review transition or caller. The existing service arrows still apply.
+
+## Deployment history
+
 **Current scope · December 30, 2026.** [Judges intake](#continuous-guide-intake) uses the deployed four queues. After Kenaz and the first 24 Judges approvals, the operator recorded another 41 Judges portraits with 32 [delegated approvals](#delegated-likeness-review) and nine escalations. The six deferred portraits now have [frontal drafts](../../tools/image_gen/BIBLE.md#frontal-reference-portraits). See the [latest handoff](../CURRENT-HANDOFF.md) for release boundaries. Keep the legacy writer retired and the web dashboard deferred.
 
 **December 30, 2026 · Production ownership transferred.** The legacy writer is retired. The [handoff](../CURRENT-HANDOFF.md) records the verified image-gen writer and audit at epoch 1. The existing private render deployment handles the first production roster. The [Kenaz release](#release-and-monitor-kenaz) reached owner review. The one allowed attempt is spent.
