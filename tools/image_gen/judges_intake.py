@@ -178,7 +178,7 @@ def compile_rosters(rosters, report):
                 "person:" + pid: {"occurrences": {"judges": {"profile": profile}}}
             }
             item = guide.request(
-                brief, person, report, records, roster_sha=digest(roster)
+                brief, person, report, records, roster_sha=digest(roster), replay_frozen=True
             )
             items.append(item)
         groups.append(items)

@@ -34,6 +34,8 @@ These 24 first portraits can stand independently. Appearance, wardrobe, age esti
 
 ## Judges family references
 
+These nine rosters preserve the original release directions. For [new reference portraits](../../../docs/architecture/decisions.md#frontal-reference-portraits), keep head angle and eye direction out of the subject, setting and family cues. The compiler supplies the straight-on pose and direct gaze. Vary expression through the brows, mouth and facial tension. Reserve directional looks and profiles for scene briefs or a separately requested view.
+
 [Judges 04](judges-04-roster.json), [05](judges-05-roster.json) and [06](judges-06-roster.json) start with 24 people. [07](judges-07-roster.json) and [08](judges-08-roster.json) follow with 16. [09](judges-09-roster.json) contains the final seven. The [compiler](../../../tools/image_gen/judges_remaining.py) checks that all 71 candidates appear exactly once across nine sheets and that every named reference comes from an earlier wave. The 11 open questions remain separate.
 
 Of the remaining 47, 30 use text, 13 request one parent and four request both. Samson at Judges 14:5 is sighted, before his capture. Follow the direction for long uncut hair. His deterministic artistic emphasis is 55% on Manoah's hairline and eye spacing and 45% on his mother's cheekbones and mouth. Those weights describe art direction and do not measure heredity. Preserve youth and child stages in peaceful, age-appropriate portraits.

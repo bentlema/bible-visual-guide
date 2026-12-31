@@ -23,6 +23,13 @@ STYLE = (
     "Keep the eyes detailed and the brushwork visible. No lettering, border, halo, "
     "modern objects or other figures."
 )
+FRONT_VIEW = (
+    "At eye level, center the whole face straight toward the viewer. "
+    "Keep the head upright, chin level and nose centered, with both cheeks and "
+    "both eyes clearly visible. Both eyes look directly at the viewer with natural "
+    "eye contact. Preserve individual asymmetry and expression. Let the shoulders "
+    "relax while the face stays square to the viewer."
+)
 
 
 def encode(value):
@@ -64,7 +71,8 @@ def family_direction(identity, version, cues):
     return "Suggest the family resemblance subtly through " + " and ".join(traits) + ".", {}
 
 
-def request(brief, person, report, records, *, roster_sha=ROSTER_SHA):
+def request(brief, person, report, records, *, roster_sha, replay_frozen=False):
+    """Only the sealed Kenaz and Judges releases retain their original poses."""
     key = person["identity"]
     book, pid = key.split("/")
     profile = records["person:" + pid]["occurrences"][book]["profile"]
@@ -76,10 +84,10 @@ def request(brief, person, report, records, *, roster_sha=ROSTER_SHA):
         family,
         brief["setting_direction"],
         STYLE,
-        brief["composition"],
+        brief["composition"] if replay_frozen else FRONT_VIEW,
     ]
     prompt = " ".join(p for p in parts if p)
-    return {
+    item = {
         "schema": 1,
         "project": "visual-bible",
         "kind": "portrait",
@@ -108,6 +116,9 @@ def request(brief, person, report, records, *, roster_sha=ROSTER_SHA):
             "owner_likeness_required": True,
         },
     }
+    if not replay_frozen:
+        item["metadata"]["portrait_view"] = "front-direct-v1"
+    return item
 
 
 def prepare(history, root=ROOT):
@@ -117,7 +128,10 @@ def prepare(history, root=ROOT):
     # An occurrence in the continuation is not a newly admitted person.
     selected = select(roster, existing["candidates"])
     records = {r["id"]: r for r in json.loads(history)["records"]}
-    requests = [request(brief, person, report, records) for brief, person in selected]
+    requests = [
+        request(brief, person, report, records, roster_sha=ROSTER_SHA, replay_frozen=True)
+        for brief, person in selected
+    ]
     return requests, report
 
 

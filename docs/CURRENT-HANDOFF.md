@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 30, 2026 Mountain time · Judges gallery and frontal reference portraits
+
+**Last operator evidence, December 31 at 01:52:36 UTC.** The [frozen Judges rosters](https://github.com/bentlema/bible-visual-guide/commit/30f89280a00e5ea8f26df35bd3952f289fc81252) and [private operator](https://github.com/bentlema/terraform/blob/7169bd5973e5fa5ebfea18ffe646834b6984b1cd/aws/render/judges_next.py) produced 41 more recorded portraits across three waves. The reported results were 32 delegated approvals, nine escalations and six deferred requests. All grants were exhausted. With the 24 earlier owner approvals, the gallery now covers 65 of the 71 Judges candidates. Keep image-gen as exclusive writer at epoch 1 and the Coordinator retired.
+
+**Art direction.** Mark liked the portraits, including children who resemble one parent more closely. Preserve these versions. [Frontal reference portraits](architecture/decisions.md#frontal-reference-portraits) supersede the earlier suggestion to vary head angle and gaze. Use one straight-on face looking at the viewer for each newly requested likeness. Keep natural expressions and the existing family weights. This feedback made no ledger changes.
+
+**Next action.** Reconcile the nine escalations against exact versions on sheets 04–07. Start with Gideon, Puah and Jephthah’s mother for dependent work. Check live approvals and holds before binding references. The [six new drafts](../tools/image_gen/BIBLE.md#frontal-reference-portraits) need a fresh release plan. Jephthah’s daughter must wait for his approved version. Do not replay completed waves. Keep publication separate. Ruth remains inventory only, with 236 of 929 chapters covered and 1 Samuel 1 next.
+
 ## December 30, 2026 · Judges approvals verified and Ruth inventoried
 
 **Live checkpoint.** Mark's operator checked three exact eight-member rosters against the live versions. The first read showed all three pending. The subsequent owner write and readback showed three decided sheets and 24 verified approvals. Keep these originals, including Manoah and his wife v001. Never repeat the purchase or owner write.

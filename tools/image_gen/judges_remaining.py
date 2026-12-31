@@ -19,6 +19,17 @@ PINS = {
 }
 WAVES = ((4, 5, 6), (7, 8), (9,))
 ROLES = ("father", "mother")
+# Never submitted in the December 30 run. Jephthah must precede his daughter.
+DEFERRED = (
+    (
+        "jephthah",
+        "jether-firstborn-of-gideon",
+        "abimelech-son-of-gideon",
+        "jotham-son-of-jerubbaal",
+        "tola-son-of-puah",
+    ),
+    ("daughter-of-jephthah",),
+)
 
 
 def sheets(root):
@@ -64,7 +75,7 @@ def family(brief, report, earlier):
     return parents, cues
 
 
-def portrait(brief, report, earlier, roster_sha):
+def portrait(brief, report, earlier, roster_sha, *, replay_frozen=False):
     key = brief["identity"]
     pid, row = candidate(key, report)
     check(
@@ -92,7 +103,14 @@ def portrait(brief, report, earlier, roster_sha):
     }
     profile = {"version": 1, "source": row, "art_direction": brief}
     records = {"person:" + pid: {"occurrences": {"judges": {"profile": profile}}}}
-    item = j.guide.request(brief, person, report, records, roster_sha=roster_sha)
+    item = j.guide.request(
+        brief,
+        person,
+        report,
+        records,
+        roster_sha=roster_sha,
+        replay_frozen=replay_frozen,
+    )
     item["metadata"].update(
         parents=parents,
         review_policy="guide-likeness-v1",
@@ -104,11 +122,14 @@ def portrait(brief, report, earlier, roster_sha):
             if len(parents) == 2
             else f"The only reference shows the {parents[0]['role']}."
         )
-        item["prompt"] = (
-            order
-            + " Use the references only for hints of kinship. Paint one distinct new face. "
-            "Do not copy a parent's face, age, clothing or pose. " + item["prompt"]
+        direction = (
+            "Use the references only for hints of kinship. Paint one distinct new face. "
+            "Do not copy a parent's face, age, clothing or pose."
+            if replay_frozen
+            else "Use the family images only for the indicated traits. Paint one distinct "
+            "person at the requested age. Set head position and gaze independently of the parents."
         )
+        item["prompt"] = " ".join((order, direction, item["prompt"]))
     return item
 
 
@@ -129,7 +150,7 @@ def compile_waves(rosters, prior, report):
             pin = j.digest(roster)
             items = []
             for brief in roster:
-                item = portrait(brief, report, earlier, pin)
+                item = portrait(brief, report, earlier, pin, replay_frozen=True)
                 pid = item["metadata"]["person_id"]
                 check(
                     pid not in earlier and pid not in new, "Duplicate identity " + pid
@@ -149,26 +170,58 @@ def compile_waves(rosters, prior, report):
     return waves
 
 
-def prepare(history, root=j.ROOT):
+def deferred_drafts(rosters, report):
+    """Prepare unbound drafts. Dependency order never proves a live parent approval."""
+    source = {b["identity"]: b for sheet in rosters.values() for b in sheet}
+    pending = {pid for group in DEFERRED for pid in group}
+    earlier = report["candidates"].keys() - pending
+    drafts = []
+    for group in DEFERRED:
+        roster = [
+            dict(source["judges/" + pid], composition=j.guide.FRONT_VIEW)
+            for pid in group
+        ]
+        pin = j.digest(roster)
+        drafts.append([portrait(b, report, earlier, pin) for b in roster])
+        earlier.update(group)
+    return drafts
+
+
+def prepare(history, root=j.ROOT, *, deferred=False):
     report = j.inventory(history, root)
     prior = j.compile_rosters(j.editorial(root)["rosters"], report)
-    return compile_waves(sheets(root), prior, report)
+    rosters = sheets(root)
+    waves = compile_waves(rosters, prior, report)
+    return deferred_drafts(rosters, report) if deferred else waves
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("history", type=Path)
     parser.add_argument("output", type=Path)
+    parser.add_argument(
+        "--deferred",
+        action="store_true",
+        help="Draft only the six unsent frontal portraits in dependency order",
+    )
     args = parser.parse_args()
     os.umask(0o077)
     try:
-        waves = prepare(args.history.read_bytes())
+        waves = prepare(args.history.read_bytes(), deferred=args.deferred)
+        filename = "deferred.json" if args.deferred else "waves.json"
         args.output.mkdir(mode=0o700)
-        with (args.output / "waves.json").open("xb") as stream:
+        with (args.output / filename).open("xb") as stream:
             stream.write(j.guide.encode(waves))
-        print(
-            "Draft only · Judges 04–09 · 47 portraits · waves SHA-256", j.digest(waves)
-        )
+        if args.deferred:
+            print(
+                "Draft only · 6 frontal portraits · verify parent approvals before release · SHA-256",
+                j.digest(waves),
+            )
+        else:
+            print(
+                "Draft only · Judges 04–09 · 47 portraits · waves SHA-256",
+                j.digest(waves),
+            )
     except (OSError, KeyError, ValueError) as error:
         parser.error(str(error))
 

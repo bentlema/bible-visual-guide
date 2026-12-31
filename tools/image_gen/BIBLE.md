@@ -97,3 +97,16 @@ python3 -I -B tools/image_gen/ruth_intake.py "$D/history.json"
 ```
 
 The [remaining rosters](../../art-direction/character-registry/intake/README.md#judges-family-references) compile to three ordered arrays in `waves.json`. These are templates. Empty reference arrays must be bound to the approved parent versions in metadata before release. The private operator verifies the draft digest, role order, prior approvals and holds. Review is delegated under [guide-likeness-v1](../../docs/architecture/image-gen.md#delegated-likeness-review) for these new portraits only. Ruth produces counts without requests.
+
+## Frontal reference portraits
+
+The [current art direction](../../docs/architecture/decisions.md#frontal-reference-portraits) applies to new Guide portraits. The request builder sets `metadata.portrait_view` to `front-direct-v1`. It replaces the old composition so a profile or a lowered gaze cannot compete with the frontal direction. Include expression and identifying features in the subject brief. Keep pose and gaze out of the other fields. Use `replay_frozen=True` only to reconstruct Kenaz and the original Judges rosters for verification.
+
+To inspect the six deferred Judges drafts offline, choose an unused output directory under the private work area.
+
+```bash
+umask 077
+python3 -I -B tools/image_gen/judges_remaining.py "$D/history.json" "$D/judges-frontal" --deferred
+```
+
+Expect `deferred.json` with SHA-256 `7079ea1f6a65d162ec6b655fe14a6341af4c988b17b32f3ed829c7ddaafa7f48`. It contains two ordered groups of five and one. The second contains Jephthah’s daughter. Both groups are unbound. Use a fresh plan to verify the unsent identities, approvals, holds, parent versions and spending authority before any release. Do not substitute this file for the completed operator's `waves.json` or restart those waves.

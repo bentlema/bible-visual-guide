@@ -41,6 +41,28 @@ def report():
 
 
 class RemainingJudges(unittest.TestCase):
+    def test_new_portrait_replaces_old_pose_independently_of_parent_count(self):
+        for roles in ((), ("mother",), ("father",), ("mother", "father")):
+            b = brief()
+            for key in ("parents", "traits"):
+                b[key] = {k: b[key][k] for k in roles}
+            b["composition"] = "Turn left in profile and look down."
+            saved = deepcopy(b)
+            args = b, report(), {"mom", "dad"}, "a" * 64
+            item = r.portrait(*args)
+            self.assertEqual(item["metadata"]["portrait_view"], "front-direct-v1")
+            self.assertIn("face straight toward the viewer", item["prompt"])
+            self.assertIn("Both eyes look directly at the viewer", item["prompt"])
+            self.assertNotIn(b["composition"], item["prompt"])
+            self.assertEqual(b, saved)
+            replay = r.portrait(*args, replay_frozen=True)
+            self.assertIn(b["composition"], replay["prompt"])
+            self.assertNotIn("portrait_view", replay["metadata"])
+            self.assertEqual(
+                item["metadata"]["artistic_weights"],
+                replay["metadata"]["artistic_weights"],
+            )
+
     def test_order_weights_and_new_identity(self):
         item = r.portrait(brief(), report(), {"mom", "dad"}, "a" * 64)
         m = item["metadata"]
@@ -103,7 +125,7 @@ class RemainingJudges(unittest.TestCase):
         with self.assertRaises(ValueError):
             r.j.read(b"[]", r.PINS[4])
 
-    def test_all_nine_rosters(self):
+    def load_rosters(self):
         if not (r.j.ROOT / r.j.DIR / r.j.INDEX).is_file():
             self.skipTest("The sparse checkout omits the editorial files")
         editorial = r.j.editorial(r.j.ROOT)
@@ -113,7 +135,10 @@ class RemainingJudges(unittest.TestCase):
                 k: v for s in editorial["inventory"] for k, v in s[kind].items()
             }
         prior = r.j.compile_rosters(editorial["rosters"], rep)
-        sheets = r.sheets(r.j.ROOT)
+        return r.sheets(r.j.ROOT), prior, rep
+
+    def test_all_nine_rosters(self):
+        sheets, prior, rep = self.load_rosters()
         groups = r.compile_waves(sheets, prior, rep)
         self.assertEqual(
             [[len(s) for s in w] for w in groups], [[8, 8, 8], [8, 8], [7]]
@@ -138,3 +163,57 @@ class RemainingJudges(unittest.TestCase):
             r.j.digest(groups),
             "1695678eb2691d8918311266ca74decda2cd480130455f0010ac6f7315b1a01a",
         )
+
+    def test_only_six_deferred_drafts_with_unchanged_family_and_age(self):
+        sheets, prior, rep = self.load_rosters()
+        original = {
+            item["metadata"]["person_id"]: item
+            for wave in r.compile_waves(sheets, prior, rep)
+            for sheet in wave
+            for item in sheet
+        }
+        before = deepcopy(sheets)
+        drafts = r.deferred_drafts(sheets, rep)
+        self.assertEqual(sheets, before)
+        self.assertEqual(
+            r.j.digest(drafts),
+            "7079ea1f6a65d162ec6b655fe14a6341af4c988b17b32f3ed829c7ddaafa7f48",
+        )
+        self.assertEqual(
+            [[i["metadata"]["person_id"] for i in group] for group in drafts],
+            [
+                [
+                    "jephthah",
+                    "jether-firstborn-of-gideon",
+                    "abimelech-son-of-gideon",
+                    "jotham-son-of-jerubbaal",
+                    "tola-son-of-puah",
+                ],
+                ["daughter-of-jephthah"],
+            ],
+        )
+        for group in drafts:
+            for item in group:
+                meta = item["metadata"]
+                old = original[meta["person_id"]]
+                self.assertEqual(item["subject"], old["subject"])
+                self.assertEqual(item["references"], [])
+                self.assertIn(meta["appearance"], item["prompt"])
+                self.assertIn(meta["region"], item["prompt"])
+                self.assertTrue(item["prompt"].endswith(r.j.guide.FRONT_VIEW))
+                self.assertNotIn(
+                    old["prompt"].split(r.j.guide.STYLE)[1].strip(), item["prompt"]
+                )
+                for key in (
+                    "stage_id",
+                    "reference",
+                    "family_cues",
+                    "parents",
+                    "artistic_weights",
+                ):
+                    self.assertEqual(meta[key], old["metadata"][key])
+                for key in ("roster_sha256", "profile_sha256"):
+                    self.assertNotEqual(meta[key], old["metadata"][key])
+        for blocked in ("jephthah", "gideon-son-of-joash", "puah-son-of-dodo"):
+            with self.assertRaises(ValueError):
+                r.deferred_drafts(sheets, dict(rep, holds={blocked: {}}))
