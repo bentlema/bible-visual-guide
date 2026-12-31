@@ -1,0 +1,238 @@
+"""Offline checks for the preliminary cross-book prompt register."""
+
+import sys
+import unittest
+from collections import Counter
+from copy import deepcopy
+from hashlib import sha256
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import bible_prompts as bible
+
+
+class ResearchTests(unittest.TestCase):
+    def test_word_boundaries_and_unsupported_anchors(self):
+        ref = {"Re 2:13": "even in those days wherein Antipas was my faithful martyr"}
+        row = {
+            "kind": "named",
+            "name": "Antipas",
+            "ref": "Re 2:13",
+            "wording": "Antipas",
+            "stage": "adult",
+            "detail": "A narrow chin and straight eyebrows.",
+        }
+        bible.check_anchor(row, ref)
+        for changes in [
+            {"wording": "Anti"},
+            {"other": ["Re 40:1"]},
+            {"detail": "Lowered eyes and a solemn expression."},
+            {"kind": "question", "note": "Hold"},
+        ]:
+            with self.assertRaises(ValueError):
+                bible.check_anchor({**row, **changes}, ref)
+
+    def test_family_cannot_cross_holds_teaching_roles_or_cycles(self):
+        child = {
+            "id": "book/child",
+            "kind": "named",
+            "family": {"father": ["book/parent", "Ac 1:1"]},
+        }
+        people = {
+            key: {"id": key, "state": "draft", "role": "named"}
+            for key in ("book/child", "book/parent")
+        }
+        bible.check_family([child], people)
+        for changes in [
+            {"state": "held"},
+            {"state": "owner-review-only"},
+            {"state": "escalated"},
+            {"role": "parable"},
+            {"frontal": {"parents": {"father": "book/child"}}},
+        ]:
+            invalid = deepcopy(people)
+            invalid["book/parent"].update(changes)
+            with self.assertRaises(ValueError):
+                bible.check_family([child], invalid)
+
+    def test_questions_cannot_become_age_studies(self):
+        row = {
+            "ref": "Re 1:9",
+            "wording": "John",
+            "kind": "question",
+            "name": "John",
+            "note": "Reconcile identity",
+        }
+        bible.check_anchor(row, {"Re 1:9": "I John"})
+        with self.assertRaises(ValueError):
+            bible.check_anchor({**row, "later": []}, {"Re 1:9": "I John"})
+
+    def test_ministry_scope_cannot_expand_implicitly(self):
+        row = {
+            "id": bible.MINISTRY,
+            "name": "Jesus Christ",
+            "kind": "named",
+            "ref": "Mt 3:13",
+            "wording": "Jesus",
+            "detail": "Use natural light and a plain mantle.",
+            "stage": "adult",
+            "scope": "earthly-ministry",
+            "review_authority": "owner-only",
+            "art_ref": "Lu 3:23",
+        }
+        refs = {"Mt 3:13": "Then cometh Jesus", "Lu 3:23": "And Jesus himself"}
+        bible.check_anchor(row, refs)
+        for changes in [
+            {"review_authority": "delegated"},
+            {"stage": "infant"},
+            {"later": [{}]},
+            {"scope": "other"},
+        ]:
+            with self.assertRaises(ValueError):
+                bible.check_anchor({**row, **changes}, refs)
+
+    def test_source_rejects_changed_edition(self):
+        with self.assertRaises(ValueError):
+            bible.scripture(b"Re 22:21 Changed", b"[]")
+
+
+@unittest.skipUnless(
+    all(
+        (bible.ROOT / name).is_file()
+        for name in (
+            "production/portraits/ledger.json",
+            "source/data/books.json",
+            "source/data/TEXT-PCE.txt",
+        )
+    ),
+    "Use a full Guide checkout for the historical comparison",
+)
+class CompleteEditionTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        base = bible.inv.compile_catalog(bible.ROOT)
+        cls.base = deepcopy(base)
+        cls.book = bible.extend(base, *bible.sources(bible.ROOT))
+        cls.people = {p["id"]: p for p in cls.book["characters"]}
+
+    def test_keep_history_and_prior_drafts(self):
+        for prior in self.base["characters"]:
+            current = self.people[prior["id"]]
+            for field, value in prior.items():
+                if field == "later_frontal":
+                    self.assertEqual(value, current[field][: len(value)])
+                else:
+                    self.assertEqual(value, current[field])
+        self.assertEqual(630, sum(len(p["portraits"]) for p in self.people.values()))
+        self.assertFalse(
+            self.book["render_authorized"] or self.book["publication_authorized"]
+        )
+        self.assertEqual(35, sum(p["state"] == "held" for p in self.people.values()))
+        self.assertEqual("2 Samuel 1", self.book["next_chapter"])
+
+    def test_roles_and_scope(self):
+        self.assertEqual(
+            (66, 1189, 31102),
+            (
+                len(self.book["books"]),
+                self.book["chapters_scanned"],
+                self.book["verses_scanned"],
+            ),
+        )
+        self.assertEqual(267, self.book["chapters_reviewed"])
+        self.assertEqual(3422, len(self.people))
+        self.assertEqual(
+            {"named": 2285, "unnamed": 275, "parable": 104},
+            Counter(
+                p["role"] for p in self.people.values() if p["state"] == "provisional"
+            ),
+        )
+        self.assertEqual(180, len(self.book["questions"]))
+        self.assertTrue(
+            all(
+                p["frontal"] is None
+                and not p["portraits"]
+                and p["id"] not in self.people
+                for p in self.book["questions"]
+            )
+        )
+        self.assertNotIn("Jesus Christ", [p["name"] for p in self.book["questions"]])
+        self.assertIn(
+            "Antipas",
+            self.people["revelation/antipas-faithful-martyr-at-pergamos"]["passage"],
+        )
+
+    def test_ministry_is_a_personal_draft_only(self):
+        person = self.people[bible.MINISTRY]
+        self.assertEqual("owner-review-only", person["state"])
+        self.assertFalse(person.get("later_frontal") or person["portraits"])
+        f = person["frontal"]
+        self.assertEqual(
+            ("earthly-ministry", "owner-only", "Luke 3:23"),
+            (f["scope"], f["review_authority"], f["reference"]),
+        )
+        self.assertFalse(
+            f["render_authorized"]
+            or f["family_use_authorized"]
+            or f["publication_authorized"]
+            or f["parents"]
+        )
+        self.assertIn("about thirty", f["prompt"])
+        self.assertFalse(
+            any(
+                bible.MINISTRY in (p["frontal"] or {}).get("parents", {}).values()
+                for p in self.people.values()
+            )
+        )
+
+    def test_unique_eye_level_prompts(self):
+        hashes = set()
+        for p in self.people.values():
+            for prompt in [p["frontal"], *p.get("later_frontal", [])]:
+                if not prompt:
+                    self.assertEqual("held", p["state"])
+                    continue
+                self.assertEqual(
+                    ("frontal", "direct", "eye level"),
+                    (prompt["view"], prompt["gaze"], prompt["camera"]),
+                )
+                self.assertIn(bible.guide.FRONT_VIEW, prompt["prompt"])
+                digest = sha256(prompt["prompt"].encode()).hexdigest()
+                self.assertEqual(digest, prompt["prompt_sha256"])
+                self.assertNotIn(digest, hashes)
+                hashes.add(digest)
+        self.assertEqual(3426, len(hashes))
+
+    def test_dependencies_and_cross_book_age_continuity(self):
+        solomon = self.people["2-samuel/solomon-son-of-david"]["frontal"]
+        self.assertEqual(
+            {"father": "ruth/david", "mother": "2-samuel/bathsheba-daughter-of-eliam"},
+            solomon["parents"],
+        )
+        self.assertEqual(
+            {"father": "adult", "mother": "adult"}, solomon["reference_stages"]
+        )
+        self.assertFalse(
+            self.people["1-chronicles/zechariah-1-chronicles-9-21"]["frontal"][
+                "parents"
+            ]
+        )
+        self.assertIn(
+            "abihail",
+            self.people["esther/esther-also-called-hadassah"]["frontal"]["parents"][
+                "father"
+            ],
+        )
+        paul = self.people["acts/paul-of-tarsus"]
+        self.assertEqual("Acts 23:6", paul["frontal"]["family_references"]["father"])
+        self.assertEqual(
+            ["adult", "older-adult"], [p["stage"] for p in paul["later_frontal"]]
+        )
+        self.assertEqual(
+            ["young-adult", "adult", "older-adult"],
+            [p["stage"] for p in self.people["ruth/david"]["later_frontal"]],
+        )
+
+
+if __name__ == "__main__":
+    unittest.main()

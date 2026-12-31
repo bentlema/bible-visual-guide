@@ -1,0 +1,449 @@
+"""Compile an offline, Bible-wide prompt pass. No rendering or decisions."""
+
+import argparse
+import json
+import os
+import re
+import sys
+from collections import Counter, defaultdict
+from graphlib import TopologicalSorter
+from hashlib import sha256
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[2]
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import character_inventory as inv
+import guide_intake as guide
+import inventory_view
+from guide_admission import check
+from joshua_intake import PCE_SHA
+
+DIR = Path("art-direction/character-registry/intake/canon")
+BOOKS_SHA = "a10c0c91fb1289ebf67f5de869acba54ddf1f42d4c48b49657ace22b01ad69d8"
+MINISTRY = "matthew/jesus-christ"
+SOURCE_SHA = "566a50a3ec26aebd242c65b253099fc68ef4aa017825d353b79d339a810675b5"
+SOURCES = (
+    "kingdoms",
+    "chronicles-i",
+    "return",
+    "poetry-prophets",
+    "gospels",
+    "acts-revelation",
+)
+AGES = {
+    "infant": "an infant",
+    "child": "a child",
+    "youth": "a youth",
+    "young-adult": "a young adult",
+    "adult": "an adult",
+    "older-adult": "an older adult",
+}
+ATTRIBUTION = (
+    "Index adapted from Brady Stephenson, BibleData (Person, PersonLabel, PersonVerse, PersonRelationship and Book), CC BY 4.0. "
+    "Reconciled to KJV PCE with independent profiles, additions, corrections, splits and omissions. No third-party translation text imported. "
+    "https://github.com/BradyStephenson/bible-data/tree/86b26c978427ede8939bc8f18a84ce40622cb3ef · https://creativecommons.org/licenses/by/4.0/"
+)
+
+
+def scripture(text, meta):
+    check(
+        sha256(text).hexdigest() == PCE_SHA and sha256(meta).hexdigest() == BOOKS_SHA,
+        "Changed Scripture or book order",
+    )
+    refs = {}
+    counts = defaultdict(Counter)
+    for line in text.decode("cp1252").splitlines():
+        code, num, verse = line.split(" ", 2)
+        chapter, v = map(int, num.split(":"))
+        counts[code][chapter] += 1
+        check(counts[code][chapter] == v, "Non-contiguous verses")
+        refs[code + " " + num] = verse
+    books = {}
+    for code, info in zip(counts, json.loads(meta), strict=True):
+        check(
+            list(counts[code]) == list(range(1, info["chapters"] + 1)),
+            "Incomplete book",
+        )
+        books[code] = {
+            "name": info["name"],
+            "slug": info["slug"],
+            "chapters": info["chapters"],
+            "verses": sum(counts[code].values()),
+        }
+    check(
+        len(books) == 66 and len(refs) == 31102 and list(refs)[-1] == "Re 22:21",
+        "Incomplete source",
+    )
+    return refs, books
+
+
+def cite(ref, books):
+    abbr, num = ref.split()
+    return books[abbr]["name"] + " " + num
+
+
+def check_anchor(row, refs):
+    ref, phrase = row["ref"], row["wording"]
+    check(
+        phrase.strip()
+        and re.search(r"(?<!\w)" + re.escape(phrase) + r"(?!\w)", refs.get(ref, "")),
+        "Check wording for " + row["name"] + " at " + ref,
+    )
+    if row.get("id") == MINISTRY or "scope" in row or "review_authority" in row:
+        check(
+            row.get("id") == MINISTRY
+            and row.get("scope") == "earthly-ministry"
+            and row.get("review_authority") == "owner-only"
+            and row.get("stage") == "adult"
+            and row.get("art_ref") == "Lu 3:23"
+            and row["kind"] == "named"
+            and not row.get("family")
+            and not row.get("later"),
+            "Only an adult earthly-ministry draft for personal review is authorized",
+        )
+    links = references(row)
+    check(all(r in refs for r in links), "Unknown reference for " + row["name"])
+    if row["kind"] == "question":
+        check(
+            row["note"].strip()
+            and not any(k in row for k in ("stage", "detail", "later", "family")),
+            "Question cannot become a study",
+        )
+    elif row["kind"] == "returning":
+        check(
+            not any(k in row for k in ("stage", "detail", "family")),
+            "Do not replace earlier brief",
+        )
+    else:
+        check(row["kind"] in ("named", "unnamed", "parable"), "Unknown role")
+        check(
+            row["stage"] in AGES and len(row["detail"].strip()) >= 15,
+            "Missing portrait detail",
+        )
+        check(
+            guide.front_subject(row["detail"]) == row["detail"], "Conflicting direction"
+        )
+
+
+def references(r):
+    return list(
+        dict.fromkeys(
+            [
+                r["ref"],
+                *r.get("other", []),
+                r.get("art_ref", r["ref"]),
+                *[s["ref"] for s in r.get("later", [])],
+                *[v[1] for v in r.get("family", {}).values()],
+            ]
+        )
+    )
+
+
+def check_family(rows, people):
+    graph = {
+        p["id"]: set((p.get("frontal") or {}).get("parents", {}).values())
+        for p in people.values()
+    }
+    for r in rows:
+        links = r.get("family", {})
+        parents = [k for k, _ in links.values()]
+        check(
+            set(links) <= {"mother", "father"} and len(set(parents)) == len(parents),
+            "Duplicate family input",
+        )
+        for key in parents:
+            check(
+                key in people
+                and people[key]["state"] in {"approved", "draft", "provisional"},
+                "Unavailable family reference " + key,
+            )
+            check(
+                (people[key].get("role") == "parable") == (r["kind"] == "parable"),
+                "Keep teaching roles separate",
+            )
+            graph[r["id"]].add(key)
+    TopologicalSorter(graph).prepare()
+
+
+def direction(key, links):
+    # Choose complementary features independently of the child's sex.
+    traits = (
+        "spacing of the eyes and curve of the upper lids",
+        "width of the brow and contour of the temples",
+        "nose bridge and line of the cheekbones",
+        "shape of the chin and curve of the lower lip",
+    )
+    first = sha256(key.encode()).digest()[0] % len(traits)
+    cues = []
+    for n, role in enumerate(("mother", "father")):
+        if role in links:
+            trait = traits[(first + 2 * n) % len(traits)]
+            if len(links) == 1:
+                trait = "the " + role + "’s " + trait
+            cues.append({"role": role, "trait": trait})
+    return guide.family_direction(key, 1, cues)
+
+
+def brief(p, row, study, books, after=None):
+    age = study["stage"]
+    check(
+        age in AGES and len(study["detail"].strip()) >= 15,
+        "Check age and art direction",
+    )
+    check(
+        guide.front_subject(study["detail"]) == study["detail"],
+        "Conflicting study pose",
+    )
+    key = p["id"]
+    # A second age uses the same person, never a second roll of likeness weights.
+    links = {} if after else row.get("family", {})
+    traits, weights = direction(key, links)
+    label = p["name"].split(" · ")[0]
+    subject = f"Paint one portrait of {label} as {AGES[age]}."
+    if row["kind"] == "parable":
+        subject += " Treat this as a character study for a teaching illustration."
+    if after:
+        subject += " Preserve the distinctive facial structure of the supplied same-person reference while adapting it naturally to this age."
+    parts = [
+        subject,
+        study["detail"],
+        traits,
+        "A quiet wash of warm stone and pale earth behind the figure.",
+        guide.STYLE,
+        guide.FRONT_VIEW,
+    ]
+    target = inv.character(key, p["name"], "draft")
+    note = "Proposed study only. Reconcile identity and actual references before use."
+    if after:
+        note = (
+            "Requires a verified, approved "
+            + after.replace("-", " ")
+            + " likeness of this same person. Keep every earlier version."
+        )
+    elif links:
+        note = "Proposed family study. Verify the parent links, ages, holds and exact approved images first."
+    inv.proposal(
+        target,
+        age,
+        cite(study.get("art_ref", study["ref"]), books),
+        " ".join(filter(None, parts)),
+        note,
+        parents={r: v[0] for r, v in links.items()},
+        weights=weights,
+    )
+    result = target["frontal"]
+    if links:
+        result["family_references"] = {
+            role: cite(v[1], books) for role, v in links.items()
+        }
+    result["editorial_note"] = " ".join(
+        filter(
+            None,
+            (row.get("note"), "Appearance and any unstated age are artistic choices."),
+        )
+    )
+    if after:
+        result["after_stage"] = after
+    return result
+
+
+def add_studies(p, r, books):
+    if r["kind"] != "returning":
+        p["frontal"] = brief(p, r, r, books)
+    if r["id"] == MINISTRY:
+        p["frontal"].update(
+            scope=r["scope"],
+            review_authority=r["review_authority"],
+            render_authorized=False,
+            publication_authorized=False,
+            family_use_authorized=False,
+            note="For Mark’s personal review only. No delegated decision, rendering, family use or publication.",
+        )
+    for study in r.get("later", []):
+        check(
+            p["frontal"] and p["state"] in {"draft", "approved", "provisional"},
+            "Missing continuity source",
+        )
+        prior = [p["frontal"], *p.get("later_frontal", [])]
+        check(
+            study["stage"] not in {s["stage"] for s in prior},
+            "Duplicate stage for " + p["id"],
+        )
+        entry = brief(p, r, study, books, prior[-1]["stage"])
+        p.setdefault("later_frontal", []).append(entry)
+
+
+def suggest_stages(p, people):
+    f = p["frontal"]
+    for role, key in f["parents"].items():
+        parent = people[key]
+        stages = {
+            s["stage"]
+            for s in [parent["frontal"], *parent.get("later_frontal", [])]
+            if s
+        }
+        stage = next(
+            (x for x in ("adult", "older-adult", "young-adult") if x in stages), None
+        )
+        if stage:
+            f.setdefault("reference_stages", {})[role] = stage
+        else:
+            f["family_question"] = "Check the life stage of " + parent["name"]
+            f["note"] = (
+                "Wait for a suitable adult family reference. No release is authorized."
+            )
+
+
+def extend(catalog, rows, refs, books):
+    check(
+        catalog["through_book"] == "1 Samuel"
+        and not catalog["render_authorized"]
+        and not catalog["publication_authorized"],
+        "Expected read-only Samuel checkpoint",
+    )
+    people = {p["id"]: p for p in catalog["characters"]}
+    check(len({r["id"] for r in rows}) == len(rows), "Duplicate source key")
+    questions = []
+    indexed = set()
+    for r in rows:
+        check_anchor(r, refs)
+        key = r["id"]
+        kind = r["kind"]
+        if kind == "returning":
+            check(
+                key in people
+                and people[key]["name"] == r["name"]
+                and people[key]["state"] != "held",
+                "Unresolved return " + key,
+            )
+            p = people[key]
+        else:
+            check(key not in people, "Existing identity " + key)
+            if kind != "question":
+                inv.asset_id(key, r["stage"], "primary", 1)
+                check(
+                    key.split("/")[0] == books[r["ref"].split()[0]]["slug"],
+                    "Wrong origin",
+                )
+            p = inv.character(
+                key,
+                r["name"],
+                "question" if kind == "question" else "provisional",
+                r.get("aliases", []),
+            )
+            if key == MINISTRY:
+                p["state"] = "owner-review-only"
+            if kind == "question":
+                p["reason"] = r["note"]
+                questions.append(p)
+            else:
+                people[key] = p
+        p["role"] = kind
+        p["anchors"] = [cite(q, books) for q in references(r)]
+        p["wording"] = r["wording"]
+        p["passage"] = refs[r["ref"]]
+        p["lookup_books"] = list(
+            dict.fromkeys(books[q.split()[0]]["slug"] for q in references(r))
+        )
+        if r.get("src"):
+            p["index_key"] = r["src"]
+        if r.get("note") and kind == "returning":
+            p["context_note"] = r["note"]
+        indexed.update(p["lookup_books"])
+    check(
+        {b["slug"] for b in list(books.values())[9:]} <= indexed,
+        "Missing continuation book",
+    )
+    check_family(rows, people)
+    for r in rows:
+        if r["kind"] != "question":
+            add_studies(people[r["id"]], r, books)
+    for p in people.values():
+        if p["state"] == "provisional":
+            suggest_stages(p, people)
+    for q in catalog["open_occurrences"]:
+        stub = inv.character(
+            "question/earlier-" + q["key"], q["wording"], "question", reason=q["reason"]
+        )
+        stub.update(
+            role="question",
+            anchors=[q["book"] + " " + x for x in q["anchors"]],
+            lookup_books=[b["slug"] for b in books.values() if b["name"] == q["book"]],
+        )
+        questions.append(stub)
+    check(len({q["id"] for q in questions}) == len(questions), "Duplicate question key")
+    catalog.update(
+        characters=list(people.values()),
+        questions=questions,
+        books=list(books.values()),
+        attribution=ATTRIBUTION,
+        draft_through="Revelation",
+        chapters_scanned=sum(b["chapters"] for b in books.values()),
+        verses_scanned=len(refs),
+    )
+    return catalog
+
+
+def sources(root):
+    path = root / "source/data"
+    refs, books = scripture(
+        (path / "TEXT-PCE.txt").read_bytes(), (path / "books.json").read_bytes()
+    )
+    digest = sha256()
+    rows = []
+    for shard in SOURCES:
+        raw = (root / DIR / (shard + ".json")).read_bytes()
+        check(len(raw) <= 512 * 1024, "Split large registry")
+        digest.update(raw)
+        rows.extend(json.loads(raw))
+    check(digest.hexdigest() == SOURCE_SHA, "Changed research input")
+    return rows, refs, books
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("output", type=Path)
+    parser.add_argument(
+        "--observations",
+        type=Path,
+        help="Earlier private inventory JSON with its verified observations",
+    )
+    args = parser.parse_args()
+    os.umask(0o077)
+    try:
+        check(
+            not args.output.resolve().is_relative_to(ROOT),
+            "Choose a private output directory outside Git",
+        )
+        notes = (
+            json.loads(args.observations.read_bytes())["observations"]
+            if args.observations
+            else None
+        )
+        catalog = extend(inv.compile_catalog(ROOT, notes), *sources(ROOT))
+        raw = guide.encode(catalog)
+        page = inventory_view.html(catalog).encode()
+        args.output.mkdir(mode=0o700)
+        for name, data in (("json", raw), ("html", page)):
+            with (args.output / ("Bible-Portrait-Prompts." + name)).open("xb") as f:
+                f.write(data)
+        rows = catalog["characters"]
+        print(
+            "Records",
+            len(rows),
+            "primary",
+            sum(bool(p["frontal"]) for p in rows),
+            "additional",
+            sum(len(p.get("later_frontal", [])) for p in rows),
+            "open questions",
+            len(catalog["questions"]),
+        )
+        print(
+            "Draft export only. No production changes. SHA-256", sha256(raw).hexdigest()
+        )
+    except (KeyError, OSError, ValueError) as e:
+        parser.error(str(e))
+
+
+if __name__ == "__main__":
+    main()

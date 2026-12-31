@@ -100,3 +100,13 @@ An owner-directed redesign requires owner review. Preserve the existing approval
 The [1 Samuel review](../../art-direction/character-registry/intake/README.md#1-samuel) retains the first-book identity across new evidence. A life stage may have a proposed predecessor stage without a rendered version. Only a separately verified image can become a reference. Preserve the intended parent stage and carry unresolved kinship as a question. A descriptive title or alias in one passage never grants permission to use a likeness.
 
 Before planning a manual correction, inspect its archived pass. When the pass proposes a new primary likeness for a parent, the child waits for acceptance of that proposal. Keep unrelated work independent. Reconcile ambiguity, cycles, the recorded owner choice, exact source versions and input limits. An approved predecessor, a requested revision and a preferred edition have different meanings. No step in inspection grants authority to render, transmit outside images, promote a version or publish.
+
+## Separate proposal coverage from reviewed Scripture coverage
+
+Mark requested a first portrait prompt pass through Revelation. Maintain the [Bible-wide proposal register](../../art-direction/character-registry/intake/README.md#portrait-drafts-through-revelation) alongside the book-by-book review. The source text and anchor checks establish which text was scanned. They cannot settle a namesake, certify an inferred parent, approve artwork or establish an exhaustive census. Keep uncertain occurrences out of prompt generation and retain every previous identity hold.
+
+Use an existing key for a returning person, including later or earlier age studies. Keep fictional teaching roles separate. Preserve the exact previous prompts and versions. A provisional study has no version claim or access to rendering, family reuse or publication. Verify each relationship and the appropriate accepted likeness before release. No service change follows from this research pass.
+
+### Earthly ministry of Jesus Christ
+
+On December 31, 2026 Mark requested an earthly-ministry portrait draft of Jesus Christ for his personal review. Use Luke 3:23 for the approximate age and distinguish artistic choices from scriptural description. Keep the explicit personal review flag throughout export. Do not infer any other age, approval, use as a parent reference or permission to render or publish. Leave the production style and worker unchanged.

@@ -27,23 +27,31 @@ Diagram review — December 31, 2026. Checked the three [private service diagram
 
 ## Character image inventory
 
-The [offline inventory](../../art-direction/character-image-inventory/README.md) combines prompt history, the last reported outcomes and the register through 1 Samuel. Portrait revisions and newly drafted views remain separate. Nothing in the index admits work to a queue.
+The [offline inventory](../../art-direction/character-image-inventory/README.md) combines prompt history, the last reported outcomes and the reviewed register through 1 Samuel. A second local pass adds provisional profiles through Revelation. The two passes share earlier identity keys without advancing the review checkpoint. Portrait revisions and newly drafted views remain separate. Nothing in the index admits work to a queue.
 
 ```mermaid
 flowchart TD
     History["Sealed history and prompt evidence"] --> Versions["Match each recorded version"]
     Roster["Frozen Guide rosters and outcomes"] --> Versions
     Versions --> People["Resolve people and aliases"]
-    Scripture["Scripture inventory through 1 Samuel"] --> People
+    Scripture["Reviewed through 1 Samuel"] --> People
+    Canon["Draft sources through Revelation"] --> Check{"Identity or depiction unresolved?"}
+    Check -->|Yes| Questions["Keep an open question"]
+    Questions --> Index
+    Draft -->|Earthly ministry of Jesus| Personal["Mark alone reviews the proposal"]
+    Personal --> Index
+    Check -->|No| People
     People --> Gate{"Hold or age unresolved?"}
     Gate -->|Yes| Index["Private searchable inventory"]
     Gate -->|No| Draft["Prepare frontal brief"]
-    Draft --> Stages["Link later ages and required family stages"]
+    Draft -->|Other subjects| Stages["Link later ages and required family stages"]
     Stages --> Index
     Versions --> Details["Keep observations separate from requested views"]
     Notes["Optional verified notes"] --> Details
     Details --> Index
 ```
+
+Diagram review — December 31, 2026. Extended the inventory flow to show how provisional prompts, the personal ministry study and open questions reach the browser. Checked the [private service drawings and worker states](https://github.com/bentlema/terraform/tree/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render). This change reads text and produces private files. The three SVGs, worker permissions, queue sequence and deployment plan still apply.
 
 Diagram review — December 31, 2026. Added the offline inventory flow. Checked the queue order, Mermaid release states and the private deployment, overview and proposed production SVGs against the [operator revision](https://github.com/bentlema/terraform/tree/b8f88642fc90a40c691610e7d67d84a494858bd6/aws/render). The export reads local evidence and creates private files. It adds no runtime service, permission, queue, review transition or caller. The existing service arrows still apply.
 

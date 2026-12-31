@@ -35,10 +35,10 @@ h1,h2,h3,p{margin:0}h1,h2{font:normal clamp(28px,3.2vw,44px)/1.15 Georgia,serif;
 h2{font-size:clamp(26px,2.4vw,35px);margin:8px 0}h3{font:normal 23px Georgia,serif}
 .eyebrow,label,.label{font-size:12px;letter-spacing:.09em;font-weight:700;text-transform:uppercase;color:var(--accent)}
 header,.row,.summary{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
-header{align-items:end;margin-bottom:16px}header h1{margin-top:5px}
+footer{overflow-wrap:anywhere;margin-top:24px}header{align-items:end;margin-bottom:16px}header h1{margin-top:5px}
 .sub,header aside{font-size:14px;color:var(--muted)}.count{font-weight:650;font-variant-numeric:tabular-nums}
 .summary{justify-content:start;column-gap:28px;padding:12px 0;border-block:1px solid #cec9bc;font-size:14px}
-.filters{display:grid;grid-template-columns:2fr 1fr 1fr 1.2fr auto;gap:14px;margin:18px 0;align-items:end}
+.filters{display:grid;grid-template-columns:minmax(0,2fr) repeat(3,minmax(0,1.2fr)) auto;gap:14px;margin:18px 0;align-items:end}
 input,select,button{border:1px solid #b2b7b5;color:var(--ink);background:var(--paper);font:inherit;border-radius:5px;padding:8px 12px;min-height:44px}
 input,select{display:block;min-width:0;width:100%;font-size:16px;margin-top:4px;text-transform:none;letter-spacing:normal;font-weight:400}
 button,summary{cursor:pointer}button:hover,summary:hover{background:#f2eee3}
@@ -54,10 +54,12 @@ nav{position:sticky;top:12px}#results{padding:11px 15px;font-size:14px;font-weig
 article{padding:clamp(16px,2.6vw,34px)}section{border-top:1px solid var(--line);margin-top:20px;padding-top:18px}
 section p,details p{margin:4px 0 14px;white-space:pre-wrap}section p:last-child{margin-bottom:0}
 section .row{margin-bottom:14px}.label{margin-top:14px}code{font-size:13px;overflow-wrap:anywhere}
+.kin{display:block;background:transparent;color:#285876;font-size:15px;text-align:left;padding:7px 0;border:0;text-decoration:underline;text-underline-offset:3px}
+.copy{margin:0 14px 14px;font-size:14px;min-height:34px}
 details{margin-top:14px;border:1px solid var(--line);border-radius:4px;background:#faf8f3}
 summary{font-weight:600;padding:10px 13px}details p{padding:4px 14px 14px}.draft{border-top:3px double #b4c6cc}
 @media(max-width:760px){
-  main{padding-top:15px}.filters{grid-template-columns:1fr 1fr;gap:9px}
+  main{padding-top:15px}.filters{grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
   .filters label:first-child{grid-column:1/-1}.filters button{grid-column:1/-1;min-height:36px;padding:5px}
   .layout{display:block}nav{position:static;margin-bottom:12px}#people{max-height:24vh}
   .summary{gap:6px 16px}header aside{font-size:13px}#people button{padding:8px 13px}
@@ -70,7 +72,7 @@ summary{font-weight:600;padding:10px 13px}details p{padding:4px 14px 14px}.draft
 <p class="sub" style="margin-top:10px"><span id="coverage"></span>New briefs are proposals. A requested view may differ from the painting.</p>
 <div class="filters">
 <label>Find a person<input type="search" id="query" placeholder="Name, alias or identifier" autocomplete="off"></label>
-<label>Book · first or all<select id="book"><option value="">All books</option></select></label>
+<label>Book<select id="book"><option value="">All books</option></select></label>
 <label>Status<select id="status"><option value="">All statuses</option></select></label>
 <label>View or study<select id="observed">
 <option value="">All records</option>
@@ -92,8 +94,9 @@ _SCRIPT = r"""(()=>{
 'use strict';
 const $ = id => document.getElementById(id);
 const catalog = JSON.parse($('catalog').textContent);
-const rows = catalog.characters.slice().sort((a,b)=>a.name.localeCompare(b.name,'en') || a.id.localeCompare(b.id));
-const book = p => p.id.split('/')[0];
+const people = catalog.characters;
+const rows = people.concat(catalog.questions||[]).sort((a,b)=>a.name.localeCompare(b.name,'en') || a.id.localeCompare(b.id));
+const book = p => p.state==='question'?p.lookup_books[0]:p.id.split('/')[0];
 const title = s => (s||'Unknown').replace(/[-_]/g,' ').replace(/\b[a-z]/g,c=>c.toUpperCase());
 const normalize = s => s.normalize('NFKD').toLowerCase().replace(/[\u0300-\u036f'’]/g,'').replace(/[-_/]+/g,' ');
 const count = (n,s) => n.toLocaleString('en')+' '+s+(n===1?'':'s');
@@ -102,7 +105,7 @@ function add(parent,tag,text='',cls=''){
   el.textContent=text; el.className=cls; parent.append(el); return el;
 }
 function badge(el,value){
-  const color=['held','hold','escalated','escalate','revise'].includes(value)?'attention':
+  const color=['owner-review-only','question','held','hold','escalated','escalate','revise'].includes(value)?'attention':
     ['approved','approve'].includes(value)?'ok':'';
   add(el,'span',title(value || 'Unknown'),'badge '+color);
 }
@@ -111,7 +114,21 @@ function field(el,label,text){
 }
 function prompt(el,label,text,open=false){
   const pane=add(el,'details'); pane.open=open;
-  add(pane,'summary',label); add(pane,'p',text || 'Unknown');
+  add(pane,'summary',label);
+  const body=add(pane,'p',text || 'Unknown');
+  if(catalog.books && text){
+    const copy=add(pane,'button','Copy prompt','copy');
+    copy.onclick=async()=>{
+      try{
+        await navigator.clipboard.writeText(text);
+        copy.textContent='Copied';
+      }catch{
+        const selection=window.getSelection();
+        selection.selectAllChildren(body);
+        copy.textContent='Selected · use Copy';
+      }
+    };
+  }
 }
 function show(p){
   const el=$('record'); el.replaceChildren();
@@ -124,6 +141,22 @@ function show(p){
   add(el,'h2',p.name).id='name';
   if(p.aliases.length) add(el,'p','Also known as '+p.aliases.join(', '),'sub');
   add(el,'code',p.id,'sub');
+  if(p.anchors?.length){
+    const note=add(el,'details');
+    add(note,'summary',(p.passage?'KJV · ':'')+p.anchors[0]+(p.anchors.length>1?'  +'+(p.anchors.length-1):''));
+    if(p.passage) add(note,'p',p.passage);
+    if(p.anchors.length>1) add(note,'p',p.anchors.slice(1).join(' · '),'sub');
+    if(p.context_note) add(note,'p',p.context_note);
+    if(p.index_key) add(note,'p','Index key · '+p.index_key,'sub');
+    if(p.state==='question') note.open=true;
+  }
+  if(p.state==='question'){
+    field(el,'Open question',p.reason);
+    add(el,'p','No portrait or rendering permission follows from this entry.','sub');
+    return;
+  }
+  if(p.role && p.role!=='returning') add(el,'p',({named:'Named person',unnamed:'Unnamed individual',parable:'Teaching or parable role'})[p.role],'sub');
+  if(p.state==='owner-review-only') field(el,'Earthly ministry',p.frontal.note);
   if(p.state==='held') add(el,'p','On hold. Preserve the existing versions and check the hold before reuse.');
   if(p.state==='escalated') add(el,'p','Owner review requested. Check the original painting and the reviewer’s findings.');
   const dependents=rows.filter(r=>r.state==='deferred' && Object.values(r.frontal?.parents||{}).includes(p.id));
@@ -154,15 +187,23 @@ function show(p){
   if(f){
     add(draft,'p',[title(f.stage),f.reference].filter(Boolean).join(' · '),'sub');
     if(Object.keys(f.parents).length){
-      const family=Object.entries(f.parents).map(([role,key])=>{
-        const parent=rows.find(r=>r.id===key);
-        const stage=f.reference_stages?.[role];
-        return title(role)+' · '+(parent?parent.name+' ('+parent.state+')':key)+(stage?' · '+title(stage):'');
-      });
-      field(draft,'Family links in the brief',family.join(' · '));
+      add(draft,'div','Family links in the brief','label');
+      for(const [role,key] of Object.entries(f.parents)){
+        const parent=people.find(r=>r.id===key);
+        const stage=f.reference_stages?.[role], ref=f.family_references?.[role];
+        const text=[title(role),parent?parent.name+' ('+parent.state+')':key,stage?title(stage):'',ref].filter(Boolean).join(' · ');
+        if(!parent || !catalog.books){add(draft,'p',text); continue;}
+        const link=add(draft,'button',text,'kin');
+        link.onclick=()=>{
+          for(const name of ['book','status','observed']) $(name).value='';
+          $('query').value=key;
+          filter();
+          $('record').scrollIntoView({block:'start'});
+        };
+      }
     }
     if(f.editorial_note) field(draft,'Scripture and art direction',f.editorial_note);
-    if(f.note) add(draft,'p',f.note);
+    if(f.note && p.state!=='owner-review-only') add(draft,'p',f.note);
     prompt(draft,'Proposed prompt',f.prompt,true);
     for(const b of p.later_frontal||[]){
       const more=add(el,'section','','draft');
@@ -179,57 +220,95 @@ function show(p){
 let selected;
 function filter(){
   const terms=normalize($('query').value).trim().split(/\s+/);
+  const verseQuery=catalog.books && /^([1-3] )?[a-z ]+ \d+:\d+$/i.test(terms.join(' '));
   const filterView=$('observed').value;
   const matches=rows.filter(p=>{
     const v=p.portraits.at(-1);
     const pose=!v?'missing':!v.angle||!v.gaze?'unknown':
       v.angle==='frontal' && v.gaze==='toward viewer'?'frontal':'other';
-    if(filterView==='ages'){
+    if(['named','unnamed','parable','question','returning'].includes(filterView)){
+      if(p.role!==filterView) return false;
+    }else if(filterView && p.state==='question') return false;
+    else if(filterView==='ages'){
       if(!p.later_frontal?.length) return false;
     }else if(filterView==='family'){
       if(!p.frontal?.family_question) return false;
     }else if(filterView && pose!==filterView) return false;
-    const names=normalize([p.name,p.id,...p.aliases].join(' '));
+    const anchors=[...(p.anchors||[]),p.frontal?.reference,...(p.later_frontal||[]).map(f=>f.reference)].filter(Boolean);
+    if(verseQuery && !anchors.some(a=>normalize(a)===terms.join(' '))) return false;
+    const names=normalize([p.name,p.id,...p.aliases,...anchors].join(' '));
     const pick=$('book').value;
-    const inBook=pick==='samuel-context'?(book(p)==='1-samuel'||p.samuel_occurrences):(!pick||book(p)===pick);
+    const inBook=pick==='samuel-context'?(book(p)==='1-samuel'||p.samuel_occurrences):(!pick||book(p)===pick||p.lookup_books?.includes(pick)||(pick==='1-samuel'&&p.samuel_occurrences));
     return inBook && (!$('status').value||p.state===$('status').value)
       && terms.every(t=>names.includes(t));
   });
   const q=terms.join(' ');
   if(q){
     function rank(p){
+      if(p.id===$('query').value) return -1;
       const labels=[p.name,p.id,...p.aliases].map(normalize);
       return labels.includes(q)?0:labels.some(l=>l.startsWith(q))?1:2;
     }
     matches.sort((a,b)=>rank(a)-rank(b));
   }
-  $('results').textContent=count(matches.length,'character');
+  $('results').textContent=count(matches.length,catalog.books?'record':'character');
   const list=$('people'); list.replaceChildren();
   selected=matches[0];
-  for(const p of matches){
-    const item=add(list,'button'); add(item,'strong',p.name);
-    const line=add(item,'div','','row'); add(line,'span',title(book(p)),'sub'); badge(line,p.state);
-    if(selected===p) item.setAttribute('aria-current','true');
-    item.onclick=()=>{
-      list.querySelector('[aria-current]')?.removeAttribute('aria-current');
-      item.setAttribute('aria-current','true'); selected=p; show(p);
-      if(matchMedia('(max-width:760px)').matches || $('record').getBoundingClientRect().top<0)
-        $('record').scrollIntoView({block:'start'});
-    };
+  let offset=0;
+  function append(){
+    const page=matches.slice(offset,catalog.books?offset+150:matches.length);
+    offset+=page.length;
+    for(const p of page){
+      const item=add(list,'button'); add(item,'strong',p.name);
+      const line=add(item,'div','','row'); add(line,'span',title(book(p)),'sub'); badge(line,p.state);
+      if(selected===p) item.setAttribute('aria-current','true');
+      item.onclick=()=>{
+        list.querySelector('[aria-current]')?.removeAttribute('aria-current');
+        item.setAttribute('aria-current','true'); selected=p; show(p);
+        if(matchMedia('(max-width:760px)').matches || $('record').getBoundingClientRect().top<0)
+          $('record').scrollIntoView({block:'start'});
+      };
+    }
+    if(offset<matches.length){
+      const more=add(list,'button','Show more · '+(matches.length-offset)+' remaining');
+      more.onclick=()=>{const start=offset; more.remove(); append(); list.children[start]?.focus();};
+    }
   }
+  append();
   const current=list.querySelector('[aria-current]');
   list.scrollTop=current?current.offsetTop-list.firstElementChild.offsetTop:0;
   show(selected);
 }
 $('stamp').textContent='Production snapshot · '+catalog.as_of;
 $('coverage').textContent='Through '+(catalog.through_book||'Ruth')+' · '+catalog.chapters_reviewed+'/929 OT chapters · ';
-if(catalog.through_book==='1 Samuel') $('book').add(new Option('1 Samuel · all','samuel-context'));
+if(catalog.books){
+  document.title='Bible portrait prompts · Visual Bible Guide';
+  document.querySelector('h1').textContent='Bible portrait prompts';
+  $('query').placeholder='Name, alias, ID or indexed verse';
+  $('coverage').textContent='Drafts through '+catalog.draft_through+' · Reviewed register through '+catalog.through_book+'. Book filters include selected references. ';
+  for(const b of catalog.books) $('book').add(new Option(b.name,b.slug));
+  for(const [key,label] of Object.entries({named:'New named people',unnamed:'New unnamed people',parable:'Teaching roles',returning:'Returning people',question:'Open questions'})){
+    $('observed').add(new Option(label,key));
+  }
+  const personal=people.filter(p=>p.state==='owner-review-only');
+  if(personal.length){
+    const button=add($('stats'),'button','Personal review · '+personal.map(p=>p.name).join(', '),'kin');
+    button.onclick=()=>{
+      for(const key of ['query','book','observed']) $(key).value='';
+      $('status').value='owner-review-only';
+      filter();
+      $('record').scrollIntoView({block:'start'});
+    };
+  }
+  add(document.querySelector('main'),'footer',catalog.attribution,'sub');
+}else if(catalog.through_book==='1 Samuel') $('book').add(new Option('1 Samuel · all','samuel-context'));
 const states=[...new Set(rows.map(p=>p.state))].sort();
-for(const b of new Set(rows.map(book).sort())) $('book').add(new Option(title(b)+' · first',b));
+if(!catalog.books) for(const b of new Set(rows.map(book).sort())) $('book').add(new Option(title(b)+' · first',b));
 for(const state of states) $('status').add(new Option(title(state)+' ('+rows.filter(p=>p.state===state).length+')',state));
-for(const s of [count(rows.length,'character'),count(rows.reduce((n,p)=>n+p.portraits.length,0),'portrait version'),
-  count(rows.filter(p=>p.frontal).length,'primary brief'),rows.reduce((n,p)=>n+(p.later_frontal||[]).length,0)+' additional age studies',rows.filter(p=>p.state==='held').length+' held',
-  rows.filter(p=>p.state==='escalated').length+' escalated']) add($('stats'),'span',s,'count');
+for(const s of [(catalog.questions?people.length.toLocaleString('en')+' characters and roles':count(people.length,'character')),count(people.reduce((n,p)=>n+p.portraits.length,0),'portrait version'),
+  count(people.filter(p=>p.frontal).length,'primary brief'),people.reduce((n,p)=>n+(p.later_frontal||[]).length,0)+' additional age studies',people.filter(p=>p.state==='held').length+' held',
+  people.filter(p=>p.state==='escalated').length+' escalated']) add($('stats'),'span',s,'count');
+if(catalog.questions) add($('stats'),'span',count(catalog.questions.length,'open question'),'count');
 for(const key of ['query','book','status','observed']) $(key).oninput=filter;
 $('reset').onclick=()=>{for(const key of ['query','book','status','observed']) $(key).value=''; selected=null; filter(); $('query').focus();};
 filter();

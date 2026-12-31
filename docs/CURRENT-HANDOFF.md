@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## December 31, 2026 · Bible-wide portrait draft
+
+Checked at 17:38 UTC against [the Samuel checkpoint](https://github.com/bentlema/bible-visual-guide/commit/fb77351e8222f7f546e6346a898684e68a284a90). Mark requested portrait prompts through the end of Scripture. The [provisional extension](../art-direction/character-registry/intake/README.md#portrait-drafts-through-revelation) reaches Revelation. The reviewed inventory still resumes at 2 Samuel 1. Do not advance the reviewed chapter count from the presence of a draft.
+
+**Results.** The [private browser export](../art-direction/character-image-inventory/README.md#bible-wide-prompt-pass) carries 3,387 primary briefs and 39 other ages. The 630 portrait versions and 727 prior briefs are unchanged. The pass keeps 35 existing identity holds. There are 180 separate open questions. Mark requested an earthly-ministry draft of Jesus Christ for his personal review. Keep it separate from delegated review, rendering, reuse and publication. The production exclusion remains in force. Treat proposed relationships and ages as editorial evidence only.
+
+**Next work.** Reconcile 2 Samuel in verse order, keeping Ruth’s David ID and checking parent evidence before reuse. Keep the manual redesigns of Manoah and Samson separate. No rendering, review writes, upload of artwork, AWS inspection, activation or publication in this step. The earlier production snapshot and Judges 06 follow-up below still apply. The Coordinator remains retired. The paid worker still accepts at most two input images. Changing the provider limit alone cannot change that contract.
+
 ## December 31, 2026 · 1 Samuel inventoried and manual dependencies checked offline
 
 **Editorial work.** Continued from [the Ruth and Studio checkpoint](https://github.com/bentlema/bible-visual-guide/commit/6da87ede59201780dd3026e4291090835ef91dff). The [1 Samuel inventory](../art-direction/character-registry/intake/README.md#1-samuel) covers all 810 verses and brings the total to 267 of 929 Old Testament chapters. Next is 2 Samuel 1. Eighty new people and 22 returning identities are indexed. Keep the 18 open questions distinct from older identity holds and production decisions.

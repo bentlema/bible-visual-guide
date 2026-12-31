@@ -1,5 +1,32 @@
 # Character image inventory
 
+## Bible-wide prompt pass
+
+On December 31, 2026 the draft extended through Revelation. Use the [offline compiler](../../tools/image_gen/bible_prompts.py) to include [the later research](../character-registry/intake/README.md#portrait-drafts-through-revelation). The book list and its verse checks cover 66 books. Only the register through 1 Samuel has undergone the earlier book-by-book review. A citation is an anchor for research. It does not prove every identification, age, family relationship or costume.
+
+| Contents | Count |
+|---|---:|
+| Earlier characters | 757 |
+| Additional provisional named people | 2,285 |
+| Earthly ministry of Jesus Christ, for Mark’s personal review only | 1 |
+| Additional provisional unnamed individuals | 275 |
+| Separate teaching and parable roles | 104 |
+| Total characters and roles | 3,422 |
+| Existing identity holds without a frontal proposal | 35 |
+| Primary frontal briefs | 3,387 |
+| Additional age briefs across 32 characters | 39 |
+| Open questions kept outside the character count | 180 |
+
+The 630 existing portrait versions keep their exact prompts and approval history. The 3,426 proposed prompts all request an eye-level, head-and-shoulders frontal view with direct gaze. No proposed prompt allocates a version. Use the earlier private inventory to include its observations. Omit the last option and its value to work from the checkout alone. Choose a new private output directory outside Git.
+
+```bash
+python3 -I -B tools/image_gen/bible_prompts.py "$OUT" --observations "$PREVIOUS_JSON"
+```
+
+Open the exported HTML offline. **Personal review · Jesus Christ** opens the earthly-ministry draft. Mark alone reviews that proposal. Search for a name, alias, identifier or an indexed verse such as `Revelation 2:13`. Book filters include origin and selected evidence, so totals across books overlap. Choose **Multiple age briefs** to see linked studies. Follow a parent’s name to see the proposed reference. Use **Copy prompt** for a personal draft and retain the original for comparison. The JSON carries identical catalog data, prompt digests and source credit. Keep both files private.
+
+The `draft_through` field describes proposal coverage. The `through_book`, `chapters_reviewed` and `next_chapter` fields retain the verified registry boundary. The historical snapshot may lag production. Check the live ledger before relying on a decision or a particular image version.
+
 This is the shared index of character artwork for the Visual Bible Guide, study Bible, Bible reader and future reference works. Portraits are its first collection. Start with the [offline browser](../../tools/image_gen/character_inventory.py) for research. Check the live ledger for permission to use any image. The index contains no paintings, credentials or release authority.
 
 ## Coverage at the December 31, 2026 checkpoint
