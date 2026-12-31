@@ -1,0 +1,2364 @@
+{
+  "book": "1 Samuel",
+  "schema": 1,
+  "previous": "c9a3c2fd779e1af8d64e64e90a94491263eaee7bec8d3f86752051262da66f10",
+  "source": {
+    "path": "source/data/TEXT-PCE.txt",
+    "sha256": "ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5",
+    "verses": 810
+  },
+  "chapters": {
+    "1": {
+      "verses": 28,
+      "review": "Elkanah’s line reaches back to Zuph. His two wives are distinct, and Peninnah’s sons and daughters remain groups. The adversary in verse 6 adds no named wife. Hannah’s promised child is the Samuel born in verse 20. Preserve the vow concerning his hair. The ten sons in verse 8 are a comparison."
+    },
+    "2": {
+      "verses": 36,
+      "review": "Hannah’s song uses representative figures. Do not turn the seven in verse 5 into a list of her children. Three further sons and two daughters are mentioned together in verse 21. The women at the tabernacle remain a group. The man of God addresses Eli personally. Keep the unnamed figures in the warning open."
+    },
+    "3": {
+      "verses": 21,
+      "review": "Eli’s failing eyesight belongs to his later years. He calls Samuel my son as his charge. Elkanah remains Samuel’s father. The child who answers the LORD grows into the prophet recognized throughout Israel. Dan and Beersheba mark the limits of the land."
+    },
+    "4": {
+      "verses": 22,
+      "review": "The runner of Benjamin and the messenger who reports the deaths are one man. Eli dies at ninety-eight. Phinehas’ wife bears and names Ichabod. The women beside her speak as a group. The two fallen priests are the sons named at Shiloh."
+    },
+    "5": {
+      "verses": 12,
+      "review": "The priests and inhabitants of Ashdod, the lords of the Philistines and the people of Gath and Ekron appear collectively. Dagon is an idol. The description of the fallen figure supplies no human portrait."
+    },
+    "6": {
+      "verses": 21,
+      "review": "The Philistine priests, diviners and five lords act as groups. Pharaoh is recalled in the account of the departure from Egypt. Joshua the Bethshemite owns the field. Abel in verse 18 designates the great stone. The reapers, Levites and messengers are collective."
+    },
+    "7": {
+      "verses": 17,
+      "review": "Abinadab and his son Eleazar are distinguished at Kirjathjearim. Retain Samuel’s adult years as judge separately from his childhood. Ebenezer is the stone at verse 12. The Philistine lords act together, and the Amorites are a people. Baalim and Ashtaroth supply no human identities."
+    },
+    "8": {
+      "verses": 22,
+      "review": "Samuel is now old. His sons Joel and Abiah are separately named judges. The elders speak collectively. The king and those serving him in the warning describe anticipated roles, without identifying additional people."
+    },
+    "9": {
+      "verses": 27,
+      "review": "Follow Kish’s lineage to Aphiah. His tall young son Saul searches for the asses with one servant. The maidens and invited guests remain groups. Samuel identifies himself as the seer in verse 19. The cook who brings the reserved portion is a separate person."
+    },
+    "10": {
+      "verses": 27,
+      "review": "Two men at Rachel’s sepulchre speak together. Three more travelers can each be distinguished by a specific load. Verse 9 records the fulfilment of the signs. The prophets are a company. One local speaker answers in verse 12. The question about their father supplies no parent link. Saul’s uncle and the family of Matri need separate checks."
+    },
+    "11": {
+      "verses": 15,
+      "review": "Nahash besieges Jabeshgilead. The elders and messengers speak as groups. Saul comes from the field, summons Israel and leads the rescue. The challenge about the king in verse 12 recalls dissenters collectively. Samuel calls the people to Gilgal."
+    },
+    "12": {
+      "verses": 25,
+      "review": "Samuel speaks as an old, grayheaded man and recalls his sons, earlier leaders and opponents. Jacob, Moses and Aaron are historical references. Keep Bedan as written and leave the unnamed Moabite king for comparison with Judges. Nahash is identified as king. The examples of wrongdoing in verse 3 name no victims."
+    },
+    "13": {
+      "verses": 23,
+      "review": "Jonathan commands a thousand and attacks the garrison. Saul offers the burnt offering before Samuel arrives. The successor in verse 14 is unnamed here. The three raiding parties are groups. The absence of a smith in Israel introduces no particular smith."
+    },
+    "14": {
+      "verses": 52,
+      "review": "Jonathan and his armourbearer climb together. Bozez and Seneh name rocks. The priest Ahiah is identified through Ahitub and the family of Eli. One speaker tells Jonathan of the oath. Keep the named members of Saul’s household and Abner’s line distinct. The kings of Zobah and recruits are groups."
+    },
+    "15": {
+      "verses": 35,
+      "review": "Saul spares Agag. The Kenites depart as a people. The report of Saul’s journey has no specified bearer. The neighbour who will receive the kingdom is unnamed here. Samuel addresses Agag about his mother before killing him. The women made childless by his sword are a group."
+    },
+    "16": {
+      "verses": 23,
+      "review": "Samuel sees seven sons before Jesse sends for the youngest. Eliab, Abinadab and Shammah are named. The remaining four of those seven need later identification. David is the same son named in Ruth. One servant commends him to Saul. The troubling spirit receives no human likeness."
+    },
+    "17": {
+      "verses": 58,
+      "review": "Jesse is described as old and has eight sons. The three eldest are named again. David, the youngest, is called a youth. Distinguish the captain, the sheep keeper and the keeper of the carriage. The champion Goliath and his shield bearer are separate. David removes Saul’s armour and faces Goliath with the sling. Abner brings him to Saul."
+    },
+    "18": {
+      "verses": 30,
+      "review": "Jonathan makes a covenant with David. The singers, servants and Philistine princes remain groups. The elder daughter Merab is offered to David and given to Adriel. The younger daughter Michal loves David and becomes his wife. Preserve separate life stages for David as the story advances."
+    },
+    "19": {
+      "verses": 24,
+      "review": "Jonathan intercedes and Michal helps David escape. The image in bed is an object. Saul sends successive groups of messengers. Samuel presides over the prophets at Naioth. A single unnamed speaker at the well answers Saul. The question about Saul among the prophets recalls 10:11–12."
+    },
+    "20": {
+      "verses": 42,
+      "review": "The feast brings Saul, Jonathan and Abner together in David’s absence. The brother in the reported excuse is unnamed. Saul refers to Jonathan’s mother in anger. Neither phrase establishes an additional named relative. Jonathan sends one little lad to gather arrows. The lad leaves before the friends part."
+    },
+    "21": {
+      "verses": 15,
+      "review": "Ahimelech gives David hallowed bread and Goliath’s sword. David’s young men and the servants of Achish remain groups. Doeg is singled out by name. Achish rules Gath. David’s beard is explicit in verse 13 and belongs to this later episode, separate from the youth of chapter 17."
+    },
+    "22": {
+      "verses": 23,
+      "review": "David’s parents go to the king of Moab. The prophet Gad speaks separately. Saul’s reference to his son’s league with David recalls Jonathan. Doeg kills the priests. Ahimelech, son of Ahitub, is Abiathar’s father. Keep the family question with Ahiah in 14:3 open. The other priests and the residents of Nob remain groups."
+    },
+    "23": {
+      "verses": 29,
+      "review": "Abiathar brings an ephod. Jonathan, Saul’s son, strengthens David. The men of Keilah, the Ziphites and the forces on each side act in groups. A single unnamed messenger interrupts the pursuit in verse 27. Selahammahlekoth names the place."
+    },
+    "24": {
+      "verses": 22,
+      "review": "David spares Saul in the cave. The speakers urging him to strike are a group. The addresses father and son in verses 11 and 16 give no new biological relationship. The man and his enemy in verse 19 illustrate a general question."
+    },
+    "25": {
+      "verses": 44,
+      "review": "The man of Maon is Nabal. One young man reports to Abigail. David’s ten messengers and Abigail’s five damsels are groups. The words thy son David in the greeting and son of Belial in the report supply no parent links. Abigail becomes David’s wife after Nabal dies. Ahinoam of Jezreel is distinct from Saul’s wife. Phalti and his father Laish are named in the account of Michal."
+    },
+    "26": {
+      "verses": 25,
+      "review": "The Ziphites report David’s location. Ahimelech the Hittite is separate from the priest. Abishai, son of Zeruiah and brother of Joab, goes with David. Abner is identified by his father Ner. Verse 22 asks for any one young man to fetch the spear without identifying a particular man."
+    },
+    "27": {
+      "verses": 12,
+      "review": "Achish of Gath is named as the son of Maoch. Abigail and Ahinoam accompany David. Nabal’s name identifies Abigail’s prior marriage. The other households, the peoples in the raids and the kings of Judah are collective references."
+    },
+    "28": {
+      "verses": 25,
+      "review": "Samuel’s death and burial recall 25:1. Saul visits the woman at Endor with two men who remain a pair. The woman describes an old man covered with a mantle. The text names Samuel. Keep this scene separate from a living likeness and avoid adding another identity or speculative visual effects. Amalek refers to the people."
+    },
+    "29": {
+      "verses": 11,
+      "review": "The Philistine princes object to David’s presence. Achish speaks individually. The song mentions Saul and David. The other lords and servants remain groups. The angel comparison in verse 9 introduces no additional participant."
+    },
+    "30": {
+      "verses": 31,
+      "review": "David’s two wives are named among the captives. Abiathar brings the ephod. A young Egyptian describes the Amalekite master who left him. Keep these two individuals distinct. The two hundred at Besor, the pursuers, the escapees, the objectors and the elders receiving gifts are groups. The final list names places and communities."
+    },
+    "31": {
+      "verses": 13,
+      "review": "Jonathan, Abinadab and Malchishua are identified as Saul’s sons at Gilboa. Compare the names in 14:49 without assuming that list is exhaustive. Saul’s unnamed armourbearer dies with him. Keep the archers, other combatants and men of Jabeshgilead collective. Ashtaroth names the house where the armour is placed."
+    }
+  },
+  "candidates": {
+    "elkanah-father-of-samuel": {
+      "name": "Elkanah, father of Samuel",
+      "wording": "Elkanah",
+      "anchors": [
+        "1:1",
+        "1:4",
+        "1:8",
+        "1:19",
+        "1:21",
+        "1:23",
+        "2:11",
+        "2:20"
+      ],
+      "note": "The son of Jeroham goes up yearly to Shiloh. Distinguish him from the son of Korah in Exodus 6:24.",
+      "stage_id": "adult",
+      "appearance": "A long oval face, warm brown skin, thick curved brows, a rounded bridge to the nose and a full black beard with a soft fork. Russet wool over cream linen."
+    },
+    "jeroham-father-of-elkanah": {
+      "name": "Jeroham, father of Elkanah",
+      "wording": "Jeroham",
+      "anchors": [
+        "1:1"
+      ],
+      "note": "Elkanah’s father in the opening genealogy.",
+      "stage_id": "older-adult",
+      "appearance": "High balding temples, a broad arc to the brows, deeply creased cheeks and a dark beard streaked with silver. Dull ochre mantle."
+    },
+    "elihu-father-of-jeroham": {
+      "name": "Elihu, father of Jeroham",
+      "wording": "Elihu",
+      "anchors": [
+        "1:1"
+      ],
+      "note": "Son of Tohu in the line of Samuel. Keep other men named Elihu distinct.",
+      "stage_id": "adult",
+      "appearance": "A broad upper face tapering to a narrow chin, amber-brown eyes and a pointed beard with loose curls. Faded blue woven tunic."
+    },
+    "tohu-father-of-elihu": {
+      "name": "Tohu, father of Elihu",
+      "wording": "Tohu",
+      "anchors": [
+        "1:1"
+      ],
+      "note": "The son of Zuph and father of Elihu in Elkanah’s ancestry.",
+      "stage_id": "adult",
+      "appearance": "An angular hairline, fine black curls, pronounced cheekbones and a straight mouth framed by a dense beard. A dark olive wrap."
+    },
+    "zuph-ancestor-of-elkanah": {
+      "name": "Zuph, ancestor of Elkanah",
+      "wording": "Zuph",
+      "anchors": [
+        "1:1"
+      ],
+      "note": "The earliest ancestor named in the opening line. The land of Zuph in 9:5 is a place.",
+      "stage_id": "older-adult",
+      "appearance": "A long reddish-brown face, heavy upper eyelids, a broad nose tip and a grey beard with a wavy hem. Brown wool edged in cream."
+    },
+    "hannah": {
+      "name": "Hannah, mother of Samuel",
+      "wording": "Hannah",
+      "anchors": [
+        "1:2",
+        "1:5",
+        "1:8",
+        "1:9",
+        "1:13",
+        "1:15",
+        "1:19",
+        "1:20",
+        "1:22",
+        "2:1",
+        "2:21"
+      ],
+      "note": "Elkanah’s wife prays at Shiloh, bears Samuel and later brings him a little coat each year. Verse 1:18 records a change in her expression.",
+      "stage_id": "adult",
+      "appearance": "A softly squared face, olive-brown skin, finely tapered brows, widely spaced dark eyes and full lips gently relaxing. Dark wavy hair under a muted blue linen covering."
+    },
+    "peninnah": {
+      "name": "Peninnah, wife of Elkanah",
+      "wording": "Peninnah",
+      "anchors": [
+        "1:2",
+        "1:4"
+      ],
+      "note": "The other wife already has sons and daughters. Preserve a separate likeness from Hannah.",
+      "stage_id": "adult",
+      "appearance": "High rounded cheeks, a short straight nose, a firm mouth and small dark curls at the temples. A terracotta headcloth over flax linen."
+    },
+    "eli": {
+      "name": "Eli the priest at Shiloh",
+      "wording": "Eli",
+      "anchors": [
+        "1:3",
+        "1:9",
+        "1:12",
+        "1:13",
+        "1:14",
+        "1:17",
+        "1:25",
+        "2:11",
+        "2:12",
+        "2:20",
+        "2:22",
+        "2:27",
+        "3:1",
+        "3:2",
+        "3:5",
+        "3:6",
+        "3:8",
+        "3:9",
+        "3:12",
+        "3:14",
+        "3:15",
+        "3:16",
+        "4:4",
+        "4:11",
+        "4:13",
+        "4:14",
+        "4:15",
+        "4:16"
+      ],
+      "note": "Choose the earlier priest at 1:12 while he can observe Hannah. His eyes grow dim by 3:2. At his death he is heavy, ninety-eight and unable to see (4:15–18). Reserve that state for a later view.",
+      "stage_id": "older-adult",
+      "appearance": "A full heavy face, a wide forehead lined with shallow folds, thick grey brows, a broad nose and a flowing silver beard. Plain ivory linen.",
+      "later": [
+        {
+          "wording": "Eli",
+          "anchors": [
+            "14:3"
+          ],
+          "note": "Ancestor in the line of the priest Ahiah."
+        }
+      ],
+      "portrait_anchor": "1:12"
+    },
+    "hophni": {
+      "name": "Hophni, son of Eli",
+      "wording": "Hophni",
+      "anchors": [
+        "1:3",
+        "2:34",
+        "4:4",
+        "4:11",
+        "4:17"
+      ],
+      "note": "One of Eli’s sons serving at Shiloh. He and Phinehas die on the same day.",
+      "stage_id": "adult",
+      "appearance": "Heavy dark brows, close black curls, a blunt nose and a short broad beard above an undyed linen neckline."
+    },
+    "phinehas-son-of-eli": {
+      "name": "Phinehas, son of Eli",
+      "wording": "Phinehas",
+      "anchors": [
+        "1:3",
+        "2:34",
+        "4:4",
+        "4:11",
+        "4:17",
+        "4:19"
+      ],
+      "note": "The priest at Shiloh whose wife bears Ichabod. Distinguish the earlier Phinehas son of Eleazar.",
+      "stage_id": "adult",
+      "appearance": "A wide forehead, full cheeks, a rounded nose tip and long dark beard narrowing below the chin. A pale woven robe.",
+      "later": [
+        {
+          "wording": "Phinehas",
+          "anchors": [
+            "14:3"
+          ],
+          "note": "Father of Ahitub in Eli’s family. Distinguish the son of Eleazar."
+        }
+      ]
+    },
+    "samuel": {
+      "name": "Samuel, son of Elkanah and Hannah",
+      "wording": "Samuel",
+      "anchors": [
+        "1:20",
+        "2:18",
+        "2:21",
+        "2:26",
+        "3:1",
+        "3:3",
+        "3:4",
+        "3:6",
+        "3:7",
+        "3:8",
+        "3:9",
+        "3:10",
+        "3:11",
+        "3:15",
+        "3:16",
+        "3:18",
+        "3:19",
+        "3:20",
+        "3:21",
+        "4:1",
+        "7:3",
+        "7:5",
+        "7:6",
+        "7:8",
+        "7:9",
+        "7:10",
+        "7:12",
+        "7:13",
+        "7:15",
+        "8:1",
+        "8:4",
+        "8:6",
+        "8:7",
+        "8:10",
+        "8:19",
+        "8:21",
+        "8:22",
+        "9:14",
+        "9:15",
+        "9:17",
+        "9:18",
+        "9:19",
+        "9:22",
+        "9:23",
+        "9:24",
+        "9:25",
+        "9:26",
+        "9:27",
+        "10:1",
+        "10:9",
+        "10:14",
+        "10:15",
+        "10:16",
+        "10:17",
+        "10:20",
+        "10:24",
+        "10:25"
+      ],
+      "note": "Begin with the child ministering at Shiloh in a linen ephod (2:18). Preserve Hannah’s vow in 1:11. Keep infancy, adult judgeship and the old age of 8:1 as stages of one identity.",
+      "stage_id": "child",
+      "appearance": "A child with rounded cheeks, widely spaced brown eyes, curved brows and long uncut dark waves. A modest full linen tunic under the linen ephod, with a gentle and attentive expression.",
+      "later": [
+        {
+          "wording": "Samuel",
+          "anchors": [
+            "11:7",
+            "11:14",
+            "12:1",
+            "12:11",
+            "13:10",
+            "15:33",
+            "16:13",
+            "19:18",
+            "19:24"
+          ],
+          "note": "He describes himself as old and grayheaded at 12:2. Use a separate stage from the child in Shiloh."
+        },
+        {
+          "wording": "Samuel",
+          "anchors": [
+            "25:1",
+            "28:3",
+            "28:11",
+            "28:12",
+            "28:14",
+            "28:15",
+            "28:16",
+            "28:20"
+          ],
+          "note": "Samuel dies and is buried at Ramah. Chapter 28 names Samuel at Endor after recalling his death. Keep verse 14’s old age and mantle in that context."
+        }
+      ],
+      "portrait_anchor": "2:18"
+    },
+    "man-of-god-at-shiloh": {
+      "name": "The man of God who warned Eli",
+      "wording": "a man of God",
+      "anchors": [
+        "2:27"
+      ],
+      "note": "He brings the warning to Eli. Keep him distinct from the child Samuel in this passage.",
+      "stage_id": "adult",
+      "appearance": "Lean cheeks, a high narrow brow, sun-browned skin, deep-set eyes and a wiry grey beard. A heavy brown mantle over plain linen."
+    },
+    "benjamite-messenger-at-shiloh": {
+      "name": "The messenger of Benjamin at Shiloh",
+      "wording": "a man of Benjamin",
+      "anchors": [
+        "4:12"
+      ],
+      "note": "The runner from the army reports the loss of the ark. Verse 4:12 describes torn clothing and earth on his head.",
+      "stage_id": "young-adult",
+      "appearance": "A lean young man with a prominent nose, narrow jaw, sparse beard, tight dark curls dusted with earth and a frayed, torn wool mantle over an intact tunic."
+    },
+    "wife-of-phinehas-son-of-eli": {
+      "name": "Wife of Phinehas and mother of Ichabod",
+      "wording": "Phinehas’ wife",
+      "anchors": [
+        "4:19"
+      ],
+      "note": "Eli’s daughter in law gives birth and names Ichabod. Depict her in life before the tidings.",
+      "stage_id": "adult",
+      "appearance": "A gently pointed chin, thick wavy brown hair beneath a soft green headcloth, dark almond-shaped eyes and a small defined upper lip. A sand-coloured tunic."
+    },
+    "ichabod": {
+      "name": "Ichabod, son of Phinehas",
+      "wording": "Ichabod",
+      "anchors": [
+        "4:21"
+      ],
+      "note": "His mother names him shortly after his birth. Keep later kinship references distinct from this newborn stage.",
+      "stage_id": "infant",
+      "appearance": "A peaceful newborn with soft round cheeks, fine dark hair, a small rounded nose and delicate lips, securely swaddled in cream linen.",
+      "later": [
+        {
+          "wording": "Ichabod",
+          "anchors": [
+            "14:3"
+          ],
+          "note": "The naming of Ahitub’s brother recalls the child of chapter 4."
+        }
+      ]
+    },
+    "joshua-the-bethshemite": {
+      "name": "Joshua the Bethshemite",
+      "wording": "Joshua",
+      "anchors": [
+        "6:14",
+        "6:18"
+      ],
+      "note": "The cart stops in his field. Preserve this man separately from Joshua son of Nun.",
+      "stage_id": "adult",
+      "appearance": "A square, sun-warmed face, strong nose, close tawny beard and thick hair under a narrow flax band. A weathered grey tunic."
+    },
+    "abinadab-of-kirjathjearim": {
+      "name": "Abinadab of Kirjathjearim",
+      "wording": "Abinadab",
+      "anchors": [
+        "7:1"
+      ],
+      "note": "The ark is brought to his house. Keep him separate from the sons of Jesse and Saul with this name.",
+      "stage_id": "older-adult",
+      "appearance": "A long broad nose, deeply set hazel eyes, silver at the temples and a short salt-and-pepper beard. A muted plum mantle."
+    },
+    "eleazar-son-of-abinadab": {
+      "name": "Eleazar, son of Abinadab",
+      "wording": "Eleazar",
+      "anchors": [
+        "7:1"
+      ],
+      "note": "Set apart to keep the ark at Kirjathjearim. Keep him distinct from Eleazar son of Aaron.",
+      "stage_id": "young-adult",
+      "appearance": "A long nose, clear hazel eyes, black wavy hair and a close dark beard. A quiet expression and pale brown wrap over linen."
+    },
+    "joel-son-of-samuel": {
+      "name": "Joel, firstborn of Samuel",
+      "wording": "Joel",
+      "anchors": [
+        "8:2"
+      ],
+      "note": "Samuel makes his firstborn a judge in Beersheba with Abiah.",
+      "stage_id": "adult",
+      "appearance": "Broad, smooth cheeks, curved brows and a compact black beard. A narrow cream stripe accents his indigo wool wrap."
+    },
+    "abiah-son-of-samuel": {
+      "name": "Abiah, second son of Samuel",
+      "wording": "Abiah",
+      "anchors": [
+        "8:2"
+      ],
+      "note": "The second son who serves with Joel as a judge.",
+      "stage_id": "adult",
+      "appearance": "Wide-set brown eyes, a long face, dark curls gathering about the ears and a reddish beard with a blunt edge. A warm ochre tunic."
+    },
+    "kish-father-of-saul": {
+      "name": "Kish, father of Saul",
+      "wording": "Kish",
+      "anchors": [
+        "9:1",
+        "9:3",
+        "10:11",
+        "10:21"
+      ],
+      "note": "Son of Abiel. He sends Saul to seek the lost asses.",
+      "stage_id": "older-adult",
+      "appearance": "A large-boned face, square brow, thick nearly straight eyebrows and a full dark beard greying at the corners of his mouth. A cinnamon wool mantle.",
+      "later": [
+        {
+          "wording": "Kish",
+          "anchors": [
+            "14:51"
+          ],
+          "note": "Saul’s father, already in the list in 9:1."
+        }
+      ]
+    },
+    "abiel-father-of-kish": {
+      "name": "Abiel, father of Kish",
+      "wording": "Abiel",
+      "anchors": [
+        "9:1"
+      ],
+      "note": "Zeror’s son in the ancestry given in 9:1. Check the related branch through Ner at 14:51.",
+      "stage_id": "adult",
+      "appearance": "A strong jaw, a pronounced nose bridge, weathered brown skin and a dense beard flecked with silver under the lower lip. Blue-grey wool.",
+      "later": [
+        {
+          "wording": "Abiel",
+          "anchors": [
+            "14:51"
+          ],
+          "note": "Read with 9:1 and 14:50. Kish’s father is also identified as the father of Ner."
+        }
+      ]
+    },
+    "zeror-father-of-abiel": {
+      "name": "Zeror, father of Abiel",
+      "wording": "Zeror",
+      "anchors": [
+        "9:1"
+      ],
+      "note": "The son of Bechorath in the line of Kish.",
+      "stage_id": "adult",
+      "appearance": "A broad brow, expressive creases at the outer eyes and a short dark curly beard framing a small smile. Undyed wool edged in brown."
+    },
+    "bechorath-father-of-zeror": {
+      "name": "Bechorath, father of Zeror",
+      "wording": "Bechorath",
+      "anchors": [
+        "9:1"
+      ],
+      "note": "Son of Aphiah and father of Zeror.",
+      "stage_id": "adult",
+      "appearance": "A long straight nose, a narrow mouth, deep brown eyes beneath dense brows and a dark beard parted at the chin. Soft sage linen."
+    },
+    "aphiah-ancestor-of-saul": {
+      "name": "Aphiah, ancestor of Saul",
+      "wording": "Aphiah",
+      "anchors": [
+        "9:1"
+      ],
+      "note": "The earliest named ancestor in the opening verse of chapter 9.",
+      "stage_id": "adult",
+      "appearance": "A high forehead, a blunt chin, dark wavy hair with a central peak and a close beard. A heavy sand-coloured mantle with a thin blue border."
+    },
+    "saul-son-of-kish": {
+      "name": "Saul, son of Kish",
+      "wording": "Saul",
+      "anchors": [
+        "9:2",
+        "9:3",
+        "9:5",
+        "9:7",
+        "9:8",
+        "9:10",
+        "9:15",
+        "9:17",
+        "9:18",
+        "9:19",
+        "9:21",
+        "9:22",
+        "9:24",
+        "9:25",
+        "9:26",
+        "9:27",
+        "10:11",
+        "10:12",
+        "10:14",
+        "10:15",
+        "10:16",
+        "10:21",
+        "10:26"
+      ],
+      "note": "Start before kingship in 9:2. He is a choice, goodly young man, exceptionally tall as confirmed in 10:23. Keep his later years as king under this same identity.",
+      "stage_id": "young-adult",
+      "appearance": "A striking, exceptionally tall young man with broad shoulders, a strong square brow, a long straight nose and a dark, closely curled beard. Plain flax tunic and a russet mantle without royal insignia.",
+      "later": [
+        {
+          "wording": "Saul",
+          "anchors": [
+            "11:5",
+            "11:15",
+            "13:16",
+            "14:49",
+            "14:50",
+            "14:51",
+            "15:9",
+            "16:21",
+            "17:55",
+            "18:17",
+            "19:21",
+            "20:33"
+          ],
+          "note": "King at Gilgal, son of Kish and father of Jonathan and his siblings. Keep his earlier life and his household in view when assigning an age."
+        },
+        {
+          "wording": "Saul",
+          "anchors": [
+            "21:7",
+            "22:6",
+            "23:16",
+            "24:16",
+            "25:44",
+            "26:5",
+            "27:1",
+            "28:8",
+            "29:3",
+            "31:2",
+            "31:6"
+          ],
+          "note": "The king who pursues David, visits Endor and dies at Gilboa. Preserve his relationships with Jonathan, Michal and the sons named in 31:2."
+        }
+      ]
+    },
+    "servant-of-saul-seeking-asses": {
+      "name": "The servant accompanying Saul in the search",
+      "wording": "servant",
+      "anchors": [
+        "9:5",
+        "9:7",
+        "9:8",
+        "9:10",
+        "9:22",
+        "9:27",
+        "10:14"
+      ],
+      "note": "The companion suggests consulting the man of God and offers the fourth part of a shekel. Keep this servant distinct from later unnamed attendants unless confirmed.",
+      "stage_id": "adult",
+      "appearance": "A narrow face, alert dark eyes, arched eyebrows and a dimple in one cheek. A short uneven beard and a plain earth-toned tunic."
+    },
+    "cook-at-samuels-feast": {
+      "name": "The cook who served Saul",
+      "wording": "the cook",
+      "anchors": [
+        "9:23",
+        "9:24"
+      ],
+      "note": "The cook brings Saul the portion reserved by Samuel. No personal name or sex is specified.",
+      "stage_id": "adult",
+      "appearance": "A full oval face, brown skin, prominent cheekbones, a softly curved mouth and a few grey locks under a linen headcloth. Plain cream cloth at the neck."
+    },
+    "traveler-carrying-three-kids": {
+      "name": "The traveler carrying three kids",
+      "wording": "one carrying three kids",
+      "anchors": [
+        "10:3"
+      ],
+      "note": "One of the three men going up to God to Bethel. The young goats distinguish his load from the bread and wine.",
+      "stage_id": "adult",
+      "appearance": "A rugged face with high cheeks, a low hairline, a heavy wavy beard and a worn olive wool wrap. A gentle crease between the brows."
+    },
+    "traveler-carrying-three-loaves": {
+      "name": "The traveler carrying three loaves",
+      "wording": "another carrying three loaves of bread",
+      "anchors": [
+        "10:3"
+      ],
+      "note": "The bread bearer in the trio at the plain of Tabor. The gift of two loaves is attributed to the group.",
+      "stage_id": "young-adult",
+      "appearance": "A rounded forehead, short black curls, large brown eyes and a fine beard above the collar of a faded ochre tunic."
+    },
+    "traveler-carrying-wine": {
+      "name": "The traveler carrying wine",
+      "wording": "another carrying a bottle of wine",
+      "anchors": [
+        "10:3"
+      ],
+      "note": "The third traveler on the way to Bethel is distinguished by his load.",
+      "stage_id": "older-adult",
+      "appearance": "A lean face with pronounced lines around the mouth, grizzled temples, a narrow silver beard and a faded indigo wrap."
+    },
+    "local-speaker-among-prophets": {
+      "name": "The local speaker who asks about the prophets",
+      "wording": "one of the same place",
+      "anchors": [
+        "10:12"
+      ],
+      "note": "One person responds to the people who recognize Saul. The text leaves the speaker unnamed and does not establish membership among the prophets.",
+      "stage_id": "adult",
+      "appearance": "A broad bridge to the nose, closely spaced eyes and one arched brow above a puzzled expression. A honey-brown headcloth and neutral linen."
+    },
+    "nahash-the-ammonite": {
+      "name": "Nahash the Ammonite",
+      "wording": "Nahash",
+      "anchors": [
+        "11:1",
+        "11:2",
+        "12:12"
+      ],
+      "note": "The ruler besieging Jabeshgilead is called king in Samuel’s address at 12:12. Do not conflate with the earlier unnamed king in Judges 11.",
+      "stage_id": "adult",
+      "appearance": "A wide, sun-darkened face with a blunt chin, dense black beard, low straight brows and deep creases beside a firmly closed mouth. Dark red wool over undyed linen."
+    },
+    "jonathan-son-of-saul": {
+      "name": "Jonathan, son of Saul",
+      "wording": "Jonathan",
+      "anchors": [
+        "13:2",
+        "13:3",
+        "13:16",
+        "14:1",
+        "14:27",
+        "14:45",
+        "14:49",
+        "18:1",
+        "18:3",
+        "19:4",
+        "20:35",
+        "20:42"
+      ],
+      "note": "Saul’s son commands troops, climbs to the garrison, tastes honey and later covenants with David. His armourbearer is distinct from the lad in the field.",
+      "stage_id": "adult",
+      "appearance": "Strong clean cheekbones, a long nose with a gently rounded tip and a deep cleft in a full chin. Dark tight curls, a close beard, a resolute but warm mouth and a muted blue wool mantle.",
+      "later": [
+        {
+          "wording": "Jonathan",
+          "anchors": [
+            "23:16",
+            "23:18",
+            "31:2"
+          ],
+          "note": "Saul’s son renews his covenant with David and later dies at Gilboa."
+        }
+      ]
+    },
+    "armourbearer-of-jonathan": {
+      "name": "Jonathan’s armourbearer at the garrison",
+      "wording": "armourbearer",
+      "anchors": [
+        "14:7",
+        "14:12",
+        "14:13",
+        "14:14",
+        "14:17"
+      ],
+      "note": "The young man of 14:1 and 14:6 answers Jonathan and follows him in the climb. No name is supplied. Keep distinct from Saul’s armourbearers.",
+      "stage_id": "young-adult",
+      "appearance": "A narrow young adult face with springy cropped curls, tawny cheeks and a short fine beard along the jaw. A slight lift of the eyebrows suggests confidence. A plain ochre tunic with a worn leather strap."
+    },
+    "ahiah-son-of-ahitub": {
+      "name": "Ahiah, son of Ahitub",
+      "wording": "Ahiah",
+      "anchors": [
+        "14:3",
+        "14:18"
+      ],
+      "note": "The priest in the ephod. Saul speaks to him at 14:18–19. The name of his father alone does not settle the identity of Ahimelech at Nob.",
+      "stage_id": "adult",
+      "appearance": "A tall forehead, dark almond-shaped eyes and a slender, softly curved nose. A neat black beard, fine woven linen and the upper edge of an ephod, without invented insignia."
+    },
+    "ahitub-son-of-phinehas": {
+      "name": "Ahitub, brother of Ichabod",
+      "wording": "Ahitub",
+      "anchors": [
+        "14:3"
+      ],
+      "note": "Ahiah’s father in the genealogy through Phinehas and Eli. The brother relationship does not establish a shared mother. Preserve the family question at Nob.",
+      "stage_id": "adult",
+      "appearance": "Broad temple bones, a curved bridge to the nose, full lower lip and dark waves flecked with silver. A pale flax garment with a mouse-grey wool wrap."
+    },
+    "speaker-who-told-jonathan-of-the-oath": {
+      "name": "The speaker who tells Jonathan of Saul’s oath",
+      "wording": "one of the people",
+      "anchors": [
+        "14:28"
+      ],
+      "note": "A single speaker reports the oath after Jonathan tastes the honey. Keep separate from the collective speakers who later intervene. An adult male is an editorial choice.",
+      "stage_id": "adult",
+      "appearance": "Deep-set brown eyes, fine sun lines across a narrow nose, a clipped russet-brown beard and dry, slightly parted lips. A coarse sand-coloured tunic."
+    },
+    "ishui-son-of-saul": {
+      "name": "Ishui, son of Saul",
+      "wording": "Ishui",
+      "anchors": [
+        "14:49"
+      ],
+      "note": "Named in the household list between Jonathan and Melchishua. The list supplies no exact age. Keep the relationship to the Abinadab in 31:2 open.",
+      "stage_id": "adult",
+      "appearance": "High cheekbones, almond-brown eyes, a short wide nose, a dimple at the corner of the mouth and a dense, wavy beard. A warm stone-grey mantle with a woven red edge."
+    },
+    "melchishua-son-of-saul": {
+      "name": "Melchishua, son of Saul",
+      "wording": "Melchishua",
+      "anchors": [
+        "14:49"
+      ],
+      "note": "Named with Jonathan and Ishui in Saul’s household. Compare the spelling Malchishua at 31:2.",
+      "stage_id": "adult",
+      "appearance": "A strong jaw, thick black hair with a widow’s peak, fine creases at the outer corners of the eyes and a closely curled beard. A blue-green wool wrap over a flax tunic.",
+      "later": [
+        {
+          "wording": "Malchishua",
+          "anchors": [
+            "31:2"
+          ],
+          "note": "The son of Saul listed with Jonathan in 14:49 appears with this spelling in 31:2. Retain a single identity."
+        }
+      ]
+    },
+    "merab": {
+      "name": "Merab, elder daughter of Saul",
+      "wording": "Merab",
+      "anchors": [
+        "14:49",
+        "18:17",
+        "18:19"
+      ],
+      "note": "The elder of the two named daughters. Promised to David but given to Adriel the Meholathite. No exact age or maternity is specified.",
+      "stage_id": "adult",
+      "appearance": "A long face with strong upper cheeks, an arched nose, deep brown eyes and a rounded chin. Narrow bands of plaited black hair under a pale ochre veil and muted madder mantle."
+    },
+    "michal": {
+      "name": "Michal, younger daughter of Saul",
+      "wording": "Michal",
+      "anchors": [
+        "14:49",
+        "18:20",
+        "18:27",
+        "18:28",
+        "19:11",
+        "19:12",
+        "19:13",
+        "19:17"
+      ],
+      "note": "She loves David, becomes his wife and helps him escape through a window. Neither the birth order nor the marriage fixes a numerical age.",
+      "stage_id": "young-adult",
+      "appearance": "Strong dark brows, a fine straight nose, a marked dimple in the chin and lips set in quiet resolve. Dark wavy hair under a soft blue-grey linen headcloth, edged with a thin bronze-coloured stripe.",
+      "later": [
+        {
+          "wording": "Michal",
+          "anchors": [
+            "25:44"
+          ],
+          "note": "Saul’s daughter and David’s wife is given to Phalti. Retain the original identity."
+        }
+      ]
+    },
+    "ahinoam-wife-of-saul": {
+      "name": "Ahinoam, wife of Saul",
+      "wording": "Ahinoam",
+      "anchors": [
+        "14:50"
+      ],
+      "note": "Daughter of Ahimaaz. The verse names her as Saul’s wife without naming the mother of each child. Keep David’s wife Ahinoam of Jezreel separate.",
+      "stage_id": "adult",
+      "appearance": "An oval face, a low broad hairline, dark auburn waves touched with grey, full cheeks and an almost imperceptible smile. A cream linen covering and plum wool wrap."
+    },
+    "ahimaaz-father-of-ahinoam": {
+      "name": "Ahimaaz, father of Saul’s wife",
+      "wording": "Ahimaaz",
+      "anchors": [
+        "14:50"
+      ],
+      "note": "Named through his daughter Ahinoam. Do not supply him a role at court or identify him by a later namesake.",
+      "stage_id": "older-adult",
+      "appearance": "A broad lined forehead, a short nose with a soft tip, strong rounded cheeks and a full silver beard with hints of brown. A plain olive-coloured mantle."
+    },
+    "abner-son-of-ner": {
+      "name": "Abner, son of Ner",
+      "wording": "Abner",
+      "anchors": [
+        "14:50",
+        "14:51",
+        "17:55",
+        "17:57",
+        "20:25"
+      ],
+      "note": "Captain of Saul’s host. He is asked about David’s father and later sits beside Saul at the feast. Keep the descent through Ner.",
+      "stage_id": "adult",
+      "appearance": "A broad muscular neck, square chin, slightly uneven heavy brows, a strong straight nose and thick beard beginning to grey below the ears. Rust-brown wool over a sturdy tunic.",
+      "later": [
+        {
+          "wording": "Abner",
+          "anchors": [
+            "26:5",
+            "26:7",
+            "26:14",
+            "26:15"
+          ],
+          "note": "The captain of Saul’s host sleeps near Saul and is challenged by David."
+        }
+      ]
+    },
+    "ner-father-of-abner": {
+      "name": "Ner, father of Abner",
+      "wording": "Ner",
+      "anchors": [
+        "14:50",
+        "14:51"
+      ],
+      "note": "Son of Abiel and father of Abner. Read 14:50 with 9:1 and 14:51 for his kinship with Saul. Leave the unnamed conversation at 10:14–16 unassigned.",
+      "stage_id": "older-adult",
+      "appearance": "A strong brow ridge, full cheeks, a prominent nose and a neatly divided grey beard. Silver curls and a brown mantle with a dark woven border.",
+      "later": [
+        {
+          "wording": "Ner",
+          "anchors": [
+            "26:5",
+            "26:14"
+          ],
+          "note": "The patronymic identifies Abner. It leaves Ner outside the action."
+        }
+      ]
+    },
+    "agag-king-of-amalek": {
+      "name": "Agag, king of the Amalekites",
+      "wording": "Agag",
+      "anchors": [
+        "15:8",
+        "15:9",
+        "15:20",
+        "15:32",
+        "15:33"
+      ],
+      "note": "Saul takes him alive and Samuel puts him to death in Gilgal. Keep the Agag in Balaam’s parable at Numbers 24:7 separate. Paint him alive before his death.",
+      "stage_id": "adult",
+      "appearance": "A lean triangular face, a high swept hairline, amber-brown eyes with long outer creases, and a tapered dark beard. Quiet tension in the mouth. A fine mantle of muted red-brown wool."
+    },
+    "mother-of-agag": {
+      "name": "Mother of Agag",
+      "wording": "thy mother",
+      "anchors": [
+        "15:33"
+      ],
+      "note": "Samuel states the relationship in his address to Agag. The text supplies neither her name nor an appearance at Gilgal.",
+      "stage_id": "older-adult",
+      "appearance": "Wavy grey hair beneath a loosely folded ochre covering. Strong fine cheekbones, a narrow chin and deep hazel eyes with delicate folds above the lids. A dark earthen shawl."
+    },
+    "eliab-son-of-jesse": {
+      "name": "Eliab, firstborn of Jesse",
+      "wording": "Eliab",
+      "anchors": [
+        "16:6",
+        "17:13",
+        "17:28"
+      ],
+      "note": "He comes before Samuel. Verse 16:7 warns against judging by outward appearance and height. The eldest son in 17:13 rebukes David at 17:28. Preserve distinct earlier Eliabs.",
+      "stage_id": "adult",
+      "appearance": "An imposing adult with a broad forehead, wavy black hair, a commanding brow and a long nose. A square beard, a very slight furrow at the bridge of the nose and dark olive wool over linen."
+    },
+    "abinadab-son-of-jesse": {
+      "name": "Abinadab, second son of Jesse",
+      "wording": "Abinadab",
+      "anchors": [
+        "16:8",
+        "17:13"
+      ],
+      "note": "The second of the three eldest brothers who follow Saul to the battle. Distinguish the household at Kirjathjearim and the son of Saul.",
+      "stage_id": "adult",
+      "appearance": "A high domed brow, a rounded jaw, dark curls over the ears and a full lower lip beneath a faintly reddish moustache. A short beard and a blue-grey wool cloak."
+    },
+    "shammah-son-of-jesse": {
+      "name": "Shammah, third son of Jesse",
+      "wording": "Shammah",
+      "anchors": [
+        "16:9",
+        "17:13"
+      ],
+      "note": "The third son named at the anointing and at the battle. Distinguish the earlier Shammah of Esau’s line.",
+      "stage_id": "young-adult",
+      "appearance": "A compact face with a strong upper eyelid, a broad nose tip, a subtle crease in one cheek and close dark beard. Thick wavy hair above a plain brick-coloured tunic."
+    },
+    "servant-who-commends-david": {
+      "name": "Servant who recommends David to Saul",
+      "wording": "one of the servants",
+      "anchors": [
+        "16:18"
+      ],
+      "note": "One servant speaks about the son of Jesse after Saul requests a skilled player. Keep distinct from the group and from the messengers sent to Jesse.",
+      "stage_id": "adult",
+      "appearance": "Fine dark curls with a few loose wisps at the temples, high rounded cheeks, expressive eyebrows, a small chin beard and slightly parted lips. A muted teal sash over unbleached linen."
+    },
+    "goliath-of-gath": {
+      "name": "Goliath of Gath",
+      "wording": "Goliath",
+      "anchors": [
+        "17:4",
+        "17:23"
+      ],
+      "note": "The Philistine champion. The PCE gives his height as six cubits and a span and describes his helmet, coat of mail, greaves, target and spear at 17:4–7. Keep him living and unwounded. His shield bearer is a separate man. The helmet and coat are described in 17:5.",
+      "stage_id": "adult",
+      "appearance": "A large, powerfully built adult with a thick neck, broad angular jaw, deep-set eyes and a dense dark beard. A brass helmet leaves the features clear above the brass coat of mail.",
+      "later": [
+        {
+          "wording": "Goliath",
+          "anchors": [
+            "21:9",
+            "22:10"
+          ],
+          "note": "The sword given to David recalls the Philistine he slew. The object is present at Nob."
+        }
+      ]
+    },
+    "shield-bearer-of-goliath": {
+      "name": "Goliath’s shield bearer",
+      "wording": "one bearing a shield",
+      "anchors": [
+        "17:7"
+      ],
+      "note": "The man who goes before the champion appears again in 17:41. Do not give him Goliath’s stature or confuse him with Jonathan’s armourbearer.",
+      "stage_id": "adult",
+      "appearance": "A long bronze-brown face, narrow nose, low dark curls, a neatly edged beard and a small fold above a firm chin. A weathered leather strap over a coarse blue tunic."
+    },
+    "captain-over-jesse-sons": {
+      "name": "Captain over the unit of David’s brothers",
+      "wording": "captain of [their] thousand",
+      "anchors": [
+        "17:18"
+      ],
+      "note": "Jesse directs David to bring him ten cheeses. The verse does not identify him as Abner or another named officer.",
+      "stage_id": "adult",
+      "appearance": "A square weathered face, close grey-flecked curls, dark brows, a short beard and a fine line across the bridge of the nose. A dark umber mantle with a russet band."
+    },
+    "sheep-keeper-in-davids-absence": {
+      "name": "Keeper of the sheep at David’s departure",
+      "wording": "a keeper",
+      "anchors": [
+        "17:20"
+      ],
+      "note": "David leaves the sheep with this person before setting out. Distinguish the keeper in the camp two verses later. Sex and age are editorial choices.",
+      "stage_id": "young-adult",
+      "appearance": "A young adult with a sun-warmed complexion, broad cheeks, a lightly freckled nose, a fine dark moustache and cropped chestnut waves. A coarse wool wrap in faded saffron."
+    },
+    "keeper-of-the-carriage": {
+      "name": "Keeper of the carriage in the camp",
+      "wording": "keeper of the carriage",
+      "anchors": [
+        "17:22"
+      ],
+      "note": "David leaves his belongings in this keeper’s care at the camp. No name, sex or age is supplied.",
+      "stage_id": "adult",
+      "appearance": "An adult with prominent cheekbones, an uneven black and grey beard, a strong nose with a rounded tip and a gentle crease at the mouth. A smoke-blue wool wrap."
+    },
+    "adriel-the-meholathite": {
+      "name": "Adriel the Meholathite",
+      "wording": "Adriel",
+      "anchors": [
+        "18:19"
+      ],
+      "note": "Husband of Merab, the elder daughter of Saul. No parents are named in the passage.",
+      "stage_id": "adult",
+      "appearance": "Softly waved black hair, close dark brows, an oval jaw beneath a neat beard and a shallow dimple in the left cheek. A cream tunic and an ochre mantle with a slender blue border."
+    },
+    "lad-who-gathered-arrows": {
+      "name": "The lad who gathers Jonathan’s arrows",
+      "wording": "lad",
+      "anchors": [
+        "20:21",
+        "20:35",
+        "20:36",
+        "20:37",
+        "20:38",
+        "20:39",
+        "20:40",
+        "20:41"
+      ],
+      "note": "The little lad carries the equipment back to the city without knowing the meaning of the signal. No exact age is given. Keep distinct from the armourbearer in chapter 14.",
+      "stage_id": "child",
+      "appearance": "A child with soft full cheeks, thick tousled curls, a small rounded nose and a faint gap between the front teeth in a natural smile. A plain, fully covering sand-coloured tunic. A quiet moment away from weapons."
+    },
+    "doeg-the-edomite": {
+      "name": "Doeg the Edomite",
+      "wording": "Doeg",
+      "anchors": [
+        "21:7",
+        "22:9",
+        "22:18",
+        "22:22"
+      ],
+      "note": "Saul’s chief herdsman is at Nob, reports what he saw and later carries out Saul’s order. Preserve a living reference independent of the violence.",
+      "stage_id": "adult",
+      "appearance": "A broad forehead narrowing to a close black beard, heavy eyelids, a blunt nose and a flat mouth. Weathered bronze skin, short dense curls and an ochre wool mantle with a dark woven edge."
+    },
+    "achish-king-of-gath": {
+      "name": "Achish, king of Gath",
+      "wording": "Achish",
+      "anchors": [
+        "21:10",
+        "21:11",
+        "21:12",
+        "21:14",
+        "27:2",
+        "27:3",
+        "27:5",
+        "27:6",
+        "27:9",
+        "27:10",
+        "27:12",
+        "28:1",
+        "28:2",
+        "29:2",
+        "29:3",
+        "29:6",
+        "29:8",
+        "29:9"
+      ],
+      "note": "King of Gath encountered by David. The king named as Maoch’s son later gives him Ziklag and sends him back at the princes’ insistence.",
+      "stage_id": "adult",
+      "appearance": "A long face, prominent nasal bridge, smooth dark brows, full lower lip and small silver streaks in a dense, carefully trimmed beard. A deep red mantle edged with two narrow flax bands."
+    },
+    "king-of-moab-in-davids-exile": {
+      "name": "King of Moab in David’s exile",
+      "wording": "king of Moab",
+      "anchors": [
+        "22:3",
+        "22:4"
+      ],
+      "note": "The unnamed king gives shelter to David’s father and mother. Keep separate from earlier rulers of Moab.",
+      "stage_id": "adult",
+      "appearance": "A mature man with rounded temples, close-set amber eyes, high cheekbones and a square salt-and-pepper beard. A russet wrap over fine cream linen."
+    },
+    "mother-of-david": {
+      "name": "Mother of David",
+      "wording": "my mother",
+      "anchors": [
+        "22:3"
+      ],
+      "note": "David asks the king of Moab to receive his father and mother. She remains unnamed. The passage does not identify her as mother of all Jesse’s sons.",
+      "stage_id": "older-adult",
+      "appearance": "A warm, sun-lined face with clear brown eyes, softly arched brows and a strong rounded chin. Grey threads in dark waves beneath a muted olive headcloth. A finely mended flax mantle."
+    },
+    "gad-the-prophet": {
+      "name": "Gad the prophet",
+      "wording": "prophet Gad",
+      "anchors": [
+        "22:5"
+      ],
+      "note": "Directs David to leave the hold and enter Judah. Keep distinct from Jacob’s son Gad and the tribe.",
+      "stage_id": "adult",
+      "appearance": "An angular brow with a shallow furrow, a straight nose, slightly hollow cheeks and a coarse beard streaked with grey. Tawny skin and undyed wool flecked with brown."
+    },
+    "abiathar-son-of-ahimelech": {
+      "name": "Abiathar, son of Ahimelech",
+      "wording": "Abiathar",
+      "anchors": [
+        "22:20",
+        "22:21",
+        "22:22",
+        "23:6",
+        "23:9",
+        "30:7"
+      ],
+      "note": "Escapes from Nob and brings the ephod to David. The priest Ahimelech is explicitly his father in 22:20. Defer paternal likeness use until the question about Ahiah is resolved.",
+      "stage_id": "adult",
+      "appearance": "A narrow oval face, broad dark eyes, fine lines of tension around the mouth and a short wavy beard. Dark curls and a plain pale linen tunic with a handwoven neckband."
+    },
+    "messenger-to-saul-at-maon": {
+      "name": "Messenger who reports the Philistine invasion",
+      "wording": "a messenger",
+      "anchors": [
+        "23:27"
+      ],
+      "note": "This unnamed messenger calls Saul away from the pursuit of David. The Ziphites had given an earlier report as a group.",
+      "stage_id": "adult",
+      "appearance": "A lean man with a wide mouth slightly parted for breath, dust on his temples, dark auburn stubble and a short mass of unruly curls. Worn brown cloth over a stone-coloured tunic."
+    },
+    "nabal-the-carmelite": {
+      "name": "Nabal the Carmelite",
+      "wording": "Nabal",
+      "anchors": [
+        "25:3",
+        "25:4",
+        "25:5",
+        "25:9",
+        "25:10",
+        "25:14",
+        "25:19",
+        "25:25",
+        "25:26",
+        "25:34",
+        "25:36",
+        "25:37",
+        "25:38",
+        "25:39",
+        "27:3",
+        "30:5"
+      ],
+      "note": "The wealthy man of Maon owns flocks in Carmel and is of the house of Caleb. Abigail is his wife until his death. No exact generational link to Caleb is given.",
+      "stage_id": "adult",
+      "appearance": "A full, weathered face with a low brow, rounded nose and full dark beard with grey at the chin. A faint impatient crease at the mouth. Thick madder wool with a finely woven border."
+    },
+    "abigail-the-carmelitess": {
+      "name": "Abigail the Carmelitess",
+      "wording": "Abigail",
+      "anchors": [
+        "25:3",
+        "25:14",
+        "25:18",
+        "25:23",
+        "25:32",
+        "25:36",
+        "25:39",
+        "25:40",
+        "25:42",
+        "27:3",
+        "30:5"
+      ],
+      "note": "Nabal’s wife intervenes with David and later marries him as a widow. 1 Samuel 25:3 describes good understanding and a beautiful countenance. Keep separate from later namesakes.",
+      "stage_id": "adult",
+      "appearance": "A beautiful oval face with high cheekbones, large hazel-brown eyes, a slender bridge to the nose and a calm, firm mouth. Wavy dark hair beneath a soft blue-green covering and a cream linen mantle."
+    },
+    "young-man-who-warned-abigail": {
+      "name": "Young man who warned Abigail",
+      "wording": "one of the young men",
+      "anchors": [
+        "25:14"
+      ],
+      "note": "One of Nabal’s household speaks to Abigail about David’s men and the sheep. Keep distinct from the ten men sent by David.",
+      "stage_id": "young-adult",
+      "appearance": "A fine-boned young man with dark brows pinched in concern, a small dimple in the chin and sparse beard growth. Short black curls and a rough sandy wool tunic."
+    },
+    "ahinoam-of-jezreel": {
+      "name": "Ahinoam of Jezreel",
+      "wording": "Ahinoam",
+      "anchors": [
+        "25:43",
+        "27:3",
+        "30:5"
+      ],
+      "note": "Wife of David, named with Abigail at Gath and among the captives at Ziklag. Keep separate from Saul’s wife in 14:50.",
+      "stage_id": "adult",
+      "appearance": "A broad face, gently hooded brown eyes, low cheekbones and a serious full mouth. Black hair gathered in a braid under a narrow rust-red cloth, with a faded indigo wrap."
+    },
+    "phalti-son-of-laish": {
+      "name": "Phalti, son of Laish",
+      "wording": "Phalti",
+      "anchors": [
+        "25:44"
+      ],
+      "note": "Saul gives Michal to Phalti. Retain the connection with Gallim and the father’s name for later comparison.",
+      "stage_id": "adult",
+      "appearance": "A lean face with a pronounced chin, deep-set eyes and a neat black beard tracing the jaw. Dark hair cropped at the neck, a muted green cloak and a flax tunic."
+    },
+    "laish-father-of-phalti": {
+      "name": "Laish, father of Phalti",
+      "wording": "Laish",
+      "anchors": [
+        "25:44"
+      ],
+      "note": "Phalti’s father is named in connection with Gallim. Keep this individual separate from the town called Laish.",
+      "stage_id": "older-adult",
+      "appearance": "Long cheeks, a strong chin, fine grey hair thinning at the temples and a full iron-grey beard. A plain sand-coloured mantle with a brown stripe."
+    },
+    "ahimelech-the-hittite": {
+      "name": "Ahimelech the Hittite",
+      "wording": "Ahimelech the Hittite",
+      "anchors": [
+        "26:6"
+      ],
+      "note": "David asks him and Abishai who will go down to Saul’s camp. Abishai volunteers. This Ahimelech is distinct from the priest at Nob.",
+      "stage_id": "adult",
+      "appearance": "A powerful neck, cleft chin, broad nose and deeply set dark eyes beneath thick eyebrows. Close black curls, a clipped beard and a heavy earth-red wool cloak."
+    },
+    "abishai-son-of-zeruiah": {
+      "name": "Abishai, son of Zeruiah",
+      "wording": "Abishai",
+      "anchors": [
+        "26:6",
+        "26:7",
+        "26:8",
+        "26:9"
+      ],
+      "note": "Joab’s brother accompanies David to Saul’s camp and asks to use the spear. Preserve the son of Zeruiah wording pending a family reference.",
+      "stage_id": "young-adult",
+      "appearance": "A wiry young man with a high hairline, a long straight nose, narrow cheeks and a tightly held mouth. Soft black beard, short waves and coarse dark olive wool."
+    },
+    "joab-brother-of-abishai": {
+      "name": "Joab, brother of Abishai",
+      "wording": "Joab",
+      "anchors": [
+        "26:6"
+      ],
+      "note": "The kinship phrase identifies Joab as Abishai’s brother. No personal action is assigned to Joab here.",
+      "stage_id": "adult",
+      "appearance": "A sturdy face with a long straight nose, deep brow, broad jaw and a thick, loosely curled beard. Dark hair recedes slightly above the temples. A tawny wool wrap with a red woven stripe."
+    },
+    "maoch-father-of-achish": {
+      "name": "Maoch, father of Achish",
+      "wording": "Maoch",
+      "anchors": [
+        "27:2"
+      ],
+      "note": "The father of the king of Gath is named as David enters Philistine territory with his men. No appearance in the meeting is implied.",
+      "stage_id": "older-adult",
+      "appearance": "A mature man with a long upper face, a prominent nose, full lower lip, fine wrinkles across the brow and a white beard tapering to a point. Smoke-blue wool over linen."
+    },
+    "woman-at-endor": {
+      "name": "Woman at Endor",
+      "wording": "a woman that hath a familiar spirit",
+      "anchors": [
+        "28:7"
+      ],
+      "note": "The unnamed woman Saul consults at Endor later feeds him and his servants. The passage gives neither a name nor an age.",
+      "stage_id": "adult",
+      "appearance": "A woman with a broad brow, deep smile lines, a slender nose and brown eyes under expressive brows. Dark hair streaked with grey under a faded flax headcloth, plain ochre wool and a watchful expression."
+    },
+    "egyptian-servant-at-ziklag": {
+      "name": "Young Egyptian who guides David",
+      "wording": "Egyptian",
+      "anchors": [
+        "30:11"
+      ],
+      "note": "Found in the field and given food and water. The young man describes his illness, his Amalekite master and the raid. He then guides David.",
+      "stage_id": "young-adult",
+      "appearance": "A lean young man with warm deep brown skin, short tight curls, a soft jawline and slightly dry lips. Fatigue visible under dark eyes, a trace of relief at the mouth and a pale linen tunic."
+    },
+    "amalekite-master-of-egyptian": {
+      "name": "Amalekite master of the young Egyptian",
+      "wording": "an Amalekite",
+      "anchors": [
+        "30:13"
+      ],
+      "note": "The Egyptian says his master left him when he fell sick. Preserve the distinction between this individual and the raiding party.",
+      "stage_id": "adult",
+      "appearance": "A man with sun-darkened skin, a broad, blunt chin, short russet-brown beard, creased temples and thick low brows. A coarse umber mantle with a narrow charcoal band."
+    },
+    "armourbearer-of-saul-at-gilboa": {
+      "name": "Saul’s armourbearer at Gilboa",
+      "wording": "armourbearer",
+      "anchors": [
+        "31:4",
+        "31:5",
+        "31:6"
+      ],
+      "note": "The unnamed man who refuses Saul’s command and dies at Gilboa. Keep him distinct from David in 16:21 and Jonathan’s armourbearer in chapter 14. Use a living pre-battle reference.",
+      "stage_id": "adult",
+      "appearance": "A sturdy man with close-cut curls, a short square beard, full cheeks and a furrow over the bridge of the nose. A worn blue-grey wool tunic with a plain leather shoulder strap."
+    }
+  },
+  "reused": {
+    "genesis/ephraim": [
+      {
+        "wording": "Ephraim",
+        "anchors": [
+          "1:1",
+          "9:4"
+        ],
+        "note": "Mount Ephraim is a geographic reference to the ancestral name."
+      },
+      {
+        "wording": "Ephraim",
+        "anchors": [
+          "14:22"
+        ],
+        "note": "Mount Ephraim is a place. The men hiding there are a group."
+      }
+    ],
+    "genesis/jacob": [
+      {
+        "wording": "Israel",
+        "anchors": [
+          "1:17",
+          "3:20",
+          "4:1",
+          "5:7",
+          "6:3",
+          "7:3",
+          "8:1",
+          "9:2",
+          "10:20"
+        ],
+        "note": "Israel designates the nation in these examples. Jacob is the ancestral namesake."
+      },
+      {
+        "wording": "Jacob",
+        "anchors": [
+          "12:8"
+        ],
+        "note": "Samuel recalls Jacob’s journey to Egypt. Israel elsewhere in the account usually names the people or kingdom."
+      },
+      {
+        "wording": "Israel",
+        "anchors": [
+          "23:10",
+          "24:20",
+          "25:30",
+          "26:2",
+          "27:1",
+          "28:3",
+          "29:3",
+          "30:25",
+          "31:1"
+        ],
+        "note": "The nation and kingdom bear the ancestral name. Jacob is outside these scenes."
+      }
+    ],
+    "exodus/aaron": [
+      {
+        "wording": "house of thy father",
+        "anchors": [
+          "2:27",
+          "2:28",
+          "2:30"
+        ],
+        "note": "The reference to the priest chosen out of Israel in 2:27–28 recalls Aaron’s house in Exodus 28:1. This connection gives no direct parent link to Eli."
+      },
+      {
+        "wording": "Aaron",
+        "anchors": [
+          "12:6",
+          "12:8"
+        ],
+        "note": "Samuel names Aaron with Moses when recalling the exodus."
+      }
+    ],
+    "genesis/dan": [
+      {
+        "wording": "Dan",
+        "anchors": [
+          "3:20"
+        ],
+        "note": "The place in the expression from Dan even to Beersheba echoes the ancestral name."
+      }
+    ],
+    "genesis/benjamin": [
+      {
+        "wording": "Benjamin",
+        "anchors": [
+          "4:12",
+          "9:1",
+          "9:16",
+          "9:21",
+          "10:2",
+          "10:20",
+          "10:21"
+        ],
+        "note": "Tribal and territorial uses of the ancestral name. The runner of Benjamin is a separate person."
+      },
+      {
+        "wording": "Benjamin",
+        "anchors": [
+          "13:2",
+          "13:15",
+          "13:16",
+          "14:16"
+        ],
+        "note": "The name locates Gibeah. Keep the ancestral identity distinct from the place."
+      }
+    ],
+    "exodus/pharaoh-exodus": [
+      {
+        "wording": "Pharaoh",
+        "anchors": [
+          "6:6"
+        ],
+        "note": "The advisers recall the ruler who hardened his heart before Israel left Egypt. The reference to Pharaoh’s house in 2:27 does not require a new ruler."
+      }
+    ],
+    "genesis/levi": [
+      {
+        "wording": "Levites",
+        "anchors": [
+          "6:15"
+        ],
+        "note": "The Levites who handle the ark are identified collectively through the ancestral name."
+      }
+    ],
+    "genesis/rachel": [
+      {
+        "wording": "Rachel",
+        "anchors": [
+          "10:2"
+        ],
+        "note": "Her sepulchre is a landmark in Samuel’s first sign to Saul."
+      }
+    ],
+    "genesis/judah": [
+      {
+        "wording": "Judah",
+        "anchors": [
+          "11:8",
+          "15:4",
+          "17:1",
+          "17:52",
+          "18:16"
+        ],
+        "note": "Tribal or territorial uses of Judah. The ancestor is absent from these scenes."
+      },
+      {
+        "wording": "Judah",
+        "anchors": [
+          "22:5",
+          "23:3",
+          "23:23",
+          "27:6",
+          "27:10",
+          "30:14",
+          "30:16",
+          "30:26"
+        ],
+        "note": "Territory, rulers, elders and people carry the ancestral name. These mentions introduce no likeness of the ancestor."
+      }
+    ],
+    "genesis/benammi": [
+      {
+        "wording": "Ammon",
+        "anchors": [
+          "12:12",
+          "14:47"
+        ],
+        "note": "The children of Ammon name a people, linked to Benammi by Genesis 19:38. Nahash is their king."
+      }
+    ],
+    "genesis/moab": [
+      {
+        "wording": "Moab",
+        "anchors": [
+          "12:9",
+          "14:47"
+        ],
+        "note": "Moab names the kingdom in these verses. The ruler mentioned in Samuel’s speech is a separate question."
+      },
+      {
+        "wording": "Moab",
+        "anchors": [
+          "22:3",
+          "22:4"
+        ],
+        "note": "The place and the title of its ruler recall the ancestral name. The king is a separate person."
+      }
+    ],
+    "genesis/gad": [
+      {
+        "wording": "Gad",
+        "anchors": [
+          "13:7"
+        ],
+        "note": "The land across Jordan. No individual appearance of Gad."
+      }
+    ],
+    "numbers/gilead-son-of-machir": [
+      {
+        "wording": "Gilead",
+        "anchors": [
+          "13:7"
+        ],
+        "note": "A territory associated with the ancestral name, distinct from Jephthah’s father."
+      }
+    ],
+    "genesis/esau": [
+      {
+        "wording": "Edom",
+        "anchors": [
+          "14:47"
+        ],
+        "note": "The kingdom bears the ancestral name. No new personal appearance of Esau."
+      }
+    ],
+    "genesis/amalek": [
+      {
+        "wording": "Amalek",
+        "anchors": [
+          "15:2",
+          "15:3",
+          "15:5",
+          "15:20"
+        ],
+        "note": "The people and their land, including the earlier attack recalled by the LORD. Keep Agag separate."
+      },
+      {
+        "wording": "Amalek",
+        "anchors": [
+          "28:18"
+        ],
+        "note": "Samuel recalls the action concerning Amalek. The name identifies the people. The individual master in 30:13 has a separate identity."
+      }
+    ],
+    "exodus/moses": [
+      {
+        "wording": "Moses",
+        "anchors": [
+          "12:6",
+          "12:8"
+        ],
+        "note": "Samuel recalls the departure from Egypt."
+      }
+    ],
+    "judges/sisera": [
+      {
+        "wording": "Sisera",
+        "anchors": [
+          "12:9"
+        ],
+        "note": "The captain of the host of Hazor in Judges 4. Preserve the existing decision status."
+      }
+    ],
+    "judges/gideon-son-of-joash": [
+      {
+        "wording": "Jerubbaal",
+        "anchors": [
+          "12:11"
+        ],
+        "note": "Judges 6:32 and 7:1 supply the alternate name of Gideon. The retrospective gives no new likeness authority."
+      }
+    ],
+    "judges/jephthah": [
+      {
+        "wording": "Jephthah",
+        "anchors": [
+          "12:11"
+        ],
+        "note": "The deliverer in Judges 11. Keep his outstanding family dependencies intact."
+      }
+    ],
+    "ruth/jesse-father-of-david": [
+      {
+        "wording": "Jesse",
+        "anchors": [
+          "16:1",
+          "16:5",
+          "16:8",
+          "16:10",
+          "16:18",
+          "16:19",
+          "17:12",
+          "17:13",
+          "17:17",
+          "17:20",
+          "17:58",
+          "20:27"
+        ],
+        "note": "The Bethlehemite is David’s father as in Ruth 4:22. Use an older-adult stage at 17:12. Preserve his earlier genealogy study separately."
+      },
+      {
+        "wording": "Jesse",
+        "anchors": [
+          "22:7",
+          "22:8",
+          "22:9",
+          "22:13",
+          "25:10"
+        ],
+        "note": "The repeated description son of Jesse identifies David. The father with David’s unnamed mother in 22:3 is Jesse. Preserve the earlier genealogy."
+      }
+    ],
+    "ruth/david": [
+      {
+        "wording": "David",
+        "anchors": [
+          "16:13",
+          "16:19",
+          "16:21",
+          "16:23",
+          "17:12",
+          "17:14",
+          "17:33",
+          "17:42",
+          "17:50",
+          "18:1",
+          "18:27",
+          "19:18",
+          "20:42"
+        ],
+        "note": "Jesse’s youngest son. Use a youth stage for the anointing and the encounter with Goliath. Keep his ruddy, beautiful or fair countenance at 16:12 and 17:42 without assigning a hair colour or exact age from that wording. Keep his later marriage and flight distinct from the youthful reference."
+      },
+      {
+        "wording": "David",
+        "anchors": [
+          "21:1",
+          "21:12",
+          "22:3",
+          "22:14",
+          "23:16",
+          "24:16",
+          "25:10",
+          "26:17",
+          "27:2",
+          "28:17",
+          "29:5",
+          "30:18"
+        ],
+        "note": "The same son of Jesse shelters his parents, spares Saul and recovers the captives. His beard is explicit in 21:13. Keep the flight to Gath distinct from his youthful encounter with Goliath."
+      },
+      {
+        "wording": "a man after his own heart",
+        "anchors": [
+          "13:14"
+        ],
+        "note": "Samuel’s initial description of Saul’s successor. Read in light of 16:12–13 and 28:17."
+      },
+      {
+        "wording": "a neighbour of thine",
+        "anchors": [
+          "15:28"
+        ],
+        "note": "Samuel describes the transfer of the kingdom. At 28:17 David is named explicitly as that neighbour."
+      }
+    ],
+    "numbers/caleb-son-of-jephunneh": [
+      {
+        "wording": "Caleb",
+        "anchors": [
+          "25:3",
+          "30:14"
+        ],
+        "note": "House and territory references in the area of Judah recall Caleb’s inheritance. Preserve the household wording and leave Nabal’s exact line unspecified."
+      }
+    ]
+  },
+  "holds": {
+    "priests-servant-at-shiloh": {
+      "wording": "priest’s servant",
+      "anchors": [
+        "2:13",
+        "2:15"
+      ],
+      "reason": "The description of a repeated custom could represent different servants. Keep the role open without assuming one person or distinct servants for the two incidents."
+    },
+    "survivor-of-elis-house": {
+      "wording": "the man of thine",
+      "anchors": [
+        "2:33"
+      ],
+      "reason": "The warning about a man left at the altar supplies no personal name. Defer identification until the later priestly accounts."
+    },
+    "faithful-priest-promised": {
+      "wording": "a faithful priest",
+      "anchors": [
+        "2:35"
+      ],
+      "reason": "No named identity is supplied for the priest in the promise. Do not assign an existing likeness based on an interpretation alone."
+    },
+    "anointed-before-whom-priest-walks": {
+      "wording": "mine anointed",
+      "anchors": [
+        "2:35"
+      ],
+      "reason": "The promise supplies no name. Avoid assigning the anointed figure to a particular king from this verse alone."
+    },
+    "uncle-questioning-saul": {
+      "wording": "Saul’s uncle",
+      "anchors": [
+        "10:14",
+        "10:15"
+      ],
+      "reason": "Ner is called Saul’s uncle in 14:50. The exchange at 10:14–16 gives no name and need not imply that he had only one uncle. Leave the speaker unassigned."
+    },
+    "matri-family-name": {
+      "wording": "family of Matri",
+      "anchors": [
+        "10:21"
+      ],
+      "reason": "The lot identifies a family. The passage gives no individual appearance or named relationship between Matri and Kish."
+    },
+    "moabite-king-in-samuels-speech": {
+      "wording": "king of Moab",
+      "anchors": [
+        "12:9"
+      ],
+      "reason": "Compare Eglon in Judges 3:12–14. The speech gives a royal title alone. Leave the occurrence open and avoid a duplicate king."
+    },
+    "bedan-in-samuels-speech": {
+      "wording": "Bedan",
+      "anchors": [
+        "12:11"
+      ],
+      "reason": "Keep the named deliverer in the PCE. The verse gives no descent or episode by which to resolve possible continuity with a judge already inventoried. Defer the likeness."
+    },
+    "four-unnamed-sons-of-jesse": {
+      "wording": "seven of his sons",
+      "anchors": [
+        "16:10"
+      ],
+      "reason": "Only the three eldest are named among the seven presented before David. Compare 17:12–14 and reconcile the four remaining brothers with later family records before making individual portraits."
+    },
+    "daughter-promised-to-the-victor": {
+      "wording": "his daughter",
+      "anchors": [
+        "17:25"
+      ],
+      "reason": "The soldiers report the promise of a daughter. Distinguish the later offer of Merab at 18:17 and David’s marriage to Michal at 18:27. Do not create a third daughter."
+    },
+    "other-listener-in-the-camp": {
+      "wording": "another",
+      "anchors": [
+        "17:30"
+      ],
+      "reason": "David addresses another person after Eliab’s rebuke. The reply is collective and no independent identity can be assigned."
+    },
+    "respondent-at-sechu": {
+      "wording": "[one] said",
+      "anchors": [
+        "19:22"
+      ],
+      "reason": "A reply at the well directs Saul to Naioth. The PCE supplies the word in brackets. The speaker’s identity, sex and age are unclear."
+    },
+    "brother-in-davids-excuse": {
+      "wording": "my brother",
+      "anchors": [
+        "20:29"
+      ],
+      "reason": "Jonathan reports an excuse for absence. No brother is named and the reported command is not independent evidence of a new brother."
+    },
+    "mother-of-jonathan-son-of-saul": {
+      "wording": "thy mother’s",
+      "anchors": [
+        "20:30"
+      ],
+      "reason": "Saul refers to Jonathan’s mother without naming her. His wife Ahinoam in 14:50 is not expressly identified as the mother. Do not derive character or appearance from Saul’s invective."
+    },
+    "ahimelech-priest-of-nob": {
+      "wording": "Ahimelech",
+      "anchors": [
+        "21:1",
+        "21:2",
+        "21:8",
+        "22:9",
+        "22:11",
+        "22:14",
+        "22:16",
+        "22:20",
+        "23:6",
+        "30:7"
+      ],
+      "reason": "The priest at Nob is son of Ahitub and father of Abiathar. Compare Ahiah son of Ahitub at 14:3 before assigning a separate likeness. Exclude the Hittite of 26:6."
+    },
+    "ahitub-father-of-ahimelech": {
+      "wording": "Ahitub",
+      "anchors": [
+        "22:9",
+        "22:11",
+        "22:12",
+        "22:20"
+      ],
+      "reason": "Ahimelech’s father at Nob. Resolve the link with Ahitub son of Phinehas in 14:3 alongside the Ahiah question before assigning a shared paternal reference."
+    },
+    "zeruiah-parent-of-abishai": {
+      "wording": "Zeruiah",
+      "anchors": [
+        "26:6"
+      ],
+      "reason": "Verse 26:6 names Abishai as son of Zeruiah and brother of Joab. It leaves the parental role of Zeruiah unspecified. Verify that role and Joab’s parentage before binding a family reference."
+    },
+    "abinadab-son-of-saul": {
+      "wording": "Abinadab",
+      "anchors": [
+        "31:2"
+      ],
+      "reason": "One of the three sons of Saul killed at Gilboa. Resolve the relation to the list including Ishui in 14:49 before creating a second likeness or treating the names as aliases. Distinguish the son of Jesse and the man of Kirjathjearim."
+    }
+  },
+  "aliases": {
+    "the seer": {
+      "identity": "1-samuel/samuel",
+      "wording": "the seer",
+      "anchors": [
+        "9:11",
+        "9:18",
+        "9:19"
+      ]
+    },
+    "Jerubbaal": {
+      "identity": "judges/gideon-son-of-joash",
+      "wording": "Jerubbaal",
+      "anchors": [
+        "12:11"
+      ]
+    },
+    "Malchishua": {
+      "identity": "1-samuel/melchishua-son-of-saul",
+      "wording": "Malchishua",
+      "anchors": [
+        "31:2"
+      ]
+    }
+  },
+  "parentage": [
+    {
+      "child": "1-samuel/elkanah-father-of-samuel",
+      "father": "1-samuel/jeroham-father-of-elkanah",
+      "anchors": [
+        "1:1"
+      ],
+      "traits": {
+        "father": "curved brow line and cheek structure"
+      }
+    },
+    {
+      "child": "1-samuel/jeroham-father-of-elkanah",
+      "father": "1-samuel/elihu-father-of-jeroham",
+      "anchors": [
+        "1:1"
+      ],
+      "traits": {
+        "father": "upper face and temple width"
+      }
+    },
+    {
+      "child": "1-samuel/elihu-father-of-jeroham",
+      "father": "1-samuel/tohu-father-of-elihu",
+      "anchors": [
+        "1:1"
+      ],
+      "traits": {
+        "father": "cheekbones and hair texture"
+      }
+    },
+    {
+      "child": "1-samuel/tohu-father-of-elihu",
+      "father": "1-samuel/zuph-ancestor-of-elkanah",
+      "anchors": [
+        "1:1"
+      ],
+      "traits": {
+        "father": "shape of the upper eyelids"
+      }
+    },
+    {
+      "child": "1-samuel/hophni",
+      "father": "1-samuel/eli",
+      "anchors": [
+        "1:3",
+        "4:4"
+      ],
+      "traits": {
+        "father": "heavy brows and line of the forehead"
+      }
+    },
+    {
+      "child": "1-samuel/phinehas-son-of-eli",
+      "father": "1-samuel/eli",
+      "anchors": [
+        "1:3",
+        "4:4"
+      ],
+      "traits": {
+        "father": "forehead width and fullness of the cheeks"
+      }
+    },
+    {
+      "child": "1-samuel/samuel",
+      "father": "1-samuel/elkanah-father-of-samuel",
+      "anchors": [
+        "1:19",
+        "1:20"
+      ],
+      "mother": "1-samuel/hannah",
+      "traits": {
+        "father": "curve of the brows",
+        "mother": "wide eye spacing and gentle mouth"
+      }
+    },
+    {
+      "child": "1-samuel/ichabod",
+      "father": "1-samuel/phinehas-son-of-eli",
+      "anchors": [
+        "4:19",
+        "4:20",
+        "4:21"
+      ],
+      "mother": "1-samuel/wife-of-phinehas-son-of-eli",
+      "traits": {
+        "father": "rounded nose tip",
+        "mother": "outline of the upper lip at infant proportions"
+      }
+    },
+    {
+      "child": "1-samuel/eleazar-son-of-abinadab",
+      "father": "1-samuel/abinadab-of-kirjathjearim",
+      "anchors": [
+        "7:1"
+      ],
+      "traits": {
+        "father": "nose length and eye shape"
+      }
+    },
+    {
+      "child": "1-samuel/joel-son-of-samuel",
+      "father": "1-samuel/samuel",
+      "anchors": [
+        "8:1",
+        "8:2"
+      ],
+      "traits": {
+        "father": "rounded cheek contours and arched brows"
+      },
+      "reference_stages": {
+        "father": "adult"
+      }
+    },
+    {
+      "child": "1-samuel/abiah-son-of-samuel",
+      "father": "1-samuel/samuel",
+      "anchors": [
+        "8:1",
+        "8:2"
+      ],
+      "traits": {
+        "father": "eye spacing and wavy hair"
+      },
+      "reference_stages": {
+        "father": "adult"
+      }
+    },
+    {
+      "child": "1-samuel/kish-father-of-saul",
+      "father": "1-samuel/abiel-father-of-kish",
+      "anchors": [
+        "9:1"
+      ],
+      "traits": {
+        "father": "jaw shape and bone structure"
+      }
+    },
+    {
+      "child": "1-samuel/abiel-father-of-kish",
+      "father": "1-samuel/zeror-father-of-abiel",
+      "anchors": [
+        "9:1"
+      ],
+      "traits": {
+        "father": "brow width and eye creases"
+      }
+    },
+    {
+      "child": "1-samuel/zeror-father-of-abiel",
+      "father": "1-samuel/bechorath-father-of-zeror",
+      "anchors": [
+        "9:1"
+      ],
+      "traits": {
+        "father": "cheek crease and deep brown eyes"
+      }
+    },
+    {
+      "child": "1-samuel/bechorath-father-of-zeror",
+      "father": "1-samuel/aphiah-ancestor-of-saul",
+      "anchors": [
+        "9:1"
+      ],
+      "traits": {
+        "father": "high forehead and hairline"
+      }
+    },
+    {
+      "child": "1-samuel/saul-son-of-kish",
+      "father": "1-samuel/kish-father-of-saul",
+      "anchors": [
+        "9:1",
+        "9:2",
+        "9:3",
+        "10:21"
+      ],
+      "traits": {
+        "father": "square brow and strong facial bones"
+      }
+    },
+    {
+      "child": "1-samuel/ahiah-son-of-ahitub",
+      "father": "1-samuel/ahitub-son-of-phinehas",
+      "anchors": [
+        "14:3"
+      ],
+      "traits": {
+        "father": "curved nose bridge and dark eyes"
+      }
+    },
+    {
+      "child": "1-samuel/ahitub-son-of-phinehas",
+      "father": "1-samuel/phinehas-son-of-eli",
+      "anchors": [
+        "14:3"
+      ],
+      "traits": {
+        "father": "width at the temples and nose shape"
+      }
+    },
+    {
+      "child": "1-samuel/jonathan-son-of-saul",
+      "father": "1-samuel/saul-son-of-kish",
+      "anchors": [
+        "13:16",
+        "14:1",
+        "14:49"
+      ],
+      "traits": {
+        "father": "nose length and curled hair"
+      },
+      "reference_stages": {
+        "father": "adult"
+      }
+    },
+    {
+      "child": "1-samuel/ishui-son-of-saul",
+      "father": "1-samuel/saul-son-of-kish",
+      "anchors": [
+        "14:49"
+      ],
+      "traits": {
+        "father": "brow structure and strong jaw"
+      },
+      "reference_stages": {
+        "father": "adult"
+      }
+    },
+    {
+      "child": "1-samuel/melchishua-son-of-saul",
+      "father": "1-samuel/saul-son-of-kish",
+      "anchors": [
+        "14:49"
+      ],
+      "traits": {
+        "father": "jaw shape and tight curls"
+      },
+      "reference_stages": {
+        "father": "adult"
+      }
+    },
+    {
+      "child": "1-samuel/merab",
+      "father": "1-samuel/saul-son-of-kish",
+      "anchors": [
+        "14:49"
+      ],
+      "traits": {
+        "father": "upper face and long nose"
+      },
+      "reference_stages": {
+        "father": "adult"
+      }
+    },
+    {
+      "child": "1-samuel/michal",
+      "father": "1-samuel/saul-son-of-kish",
+      "anchors": [
+        "14:49"
+      ],
+      "traits": {
+        "father": "brow and straight nose"
+      },
+      "reference_stages": {
+        "father": "adult"
+      }
+    },
+    {
+      "child": "1-samuel/ahinoam-wife-of-saul",
+      "father": "1-samuel/ahimaaz-father-of-ahinoam",
+      "anchors": [
+        "14:50"
+      ],
+      "traits": {
+        "father": "full cheeks and shape of the mouth"
+      }
+    },
+    {
+      "child": "1-samuel/abner-son-of-ner",
+      "father": "1-samuel/ner-father-of-abner",
+      "anchors": [
+        "14:50",
+        "14:51"
+      ],
+      "traits": {
+        "father": "brow ridge and strong nose"
+      }
+    },
+    {
+      "child": "1-samuel/ner-father-of-abner",
+      "father": "1-samuel/abiel-father-of-kish",
+      "anchors": [
+        "14:51"
+      ],
+      "traits": {
+        "father": "prominent nose bridge"
+      }
+    },
+    {
+      "child": "1-samuel/agag-king-of-amalek",
+      "mother": "1-samuel/mother-of-agag",
+      "anchors": [
+        "15:33"
+      ],
+      "traits": {
+        "mother": "tapered chin and expression around the eyes"
+      }
+    },
+    {
+      "child": "1-samuel/eliab-son-of-jesse",
+      "father": "ruth/jesse-father-of-david",
+      "anchors": [
+        "17:12",
+        "17:13"
+      ],
+      "traits": {
+        "father": "broad forehead and beard pattern"
+      },
+      "reference_stages": {
+        "father": "older-adult"
+      }
+    },
+    {
+      "child": "1-samuel/abinadab-son-of-jesse",
+      "father": "ruth/jesse-father-of-david",
+      "anchors": [
+        "17:12",
+        "17:13"
+      ],
+      "traits": {
+        "father": "domed forehead and full lower lip"
+      },
+      "reference_stages": {
+        "father": "older-adult"
+      }
+    },
+    {
+      "child": "1-samuel/shammah-son-of-jesse",
+      "father": "ruth/jesse-father-of-david",
+      "anchors": [
+        "17:12",
+        "17:13"
+      ],
+      "traits": {
+        "father": "strong upper eyelids and cheek crease"
+      },
+      "reference_stages": {
+        "father": "older-adult"
+      }
+    },
+    {
+      "child": "ruth/david",
+      "father": "ruth/jesse-father-of-david",
+      "anchors": [
+        "22:3",
+        "22:4",
+        "22:7",
+        "22:9",
+        "22:14"
+      ],
+      "mother": "1-samuel/mother-of-david",
+      "traits": {
+        "father": "shape of the upper eyelids and lower lip",
+        "mother": "clear brown eyes and rounded chin"
+      },
+      "reference_stages": {
+        "father": "older-adult"
+      }
+    },
+    {
+      "child": "1-samuel/achish-king-of-gath",
+      "father": "1-samuel/maoch-father-of-achish",
+      "anchors": [
+        "27:2"
+      ],
+      "traits": {
+        "father": "prominent nasal bridge and mouth"
+      }
+    },
+    {
+      "child": "1-samuel/phalti-son-of-laish",
+      "father": "1-samuel/laish-father-of-phalti",
+      "anchors": [
+        "25:44"
+      ],
+      "traits": {
+        "father": "long cheeks and prominent chin"
+      }
+    }
+  ],
+  "family_questions": {
+    "1-samuel/abiathar-son-of-ahimelech": "ahimelech-priest-of-nob",
+    "1-samuel/abishai-son-of-zeruiah": "zeruiah-parent-of-abishai",
+    "1-samuel/joab-brother-of-abishai": "zeruiah-parent-of-abishai",
+    "1-samuel/jonathan-son-of-saul": "mother-of-jonathan-son-of-saul"
+  },
+  "david": {
+    "identity": "ruth/david",
+    "stage_id": "youth",
+    "wording": "youth",
+    "anchors": [
+      "17:42"
+    ],
+    "appearance": "A ruddy, handsome young shepherd with an open, youthful face, clear brown eyes beneath gently rounded upper lids, a strong rounded chin and a full lower lip. Dark wavy hair and a plain, sun-faded linen tunic. Convey alert composure. No beard, crown, armour or weapon.",
+    "note": "His youth and ruddy, fair countenance draw on 16:11–13 and 17:33,42. Exact age, complexion details, hair colour, grooming and clothing are editorial choices. His beard belongs to the later flight at 21:13."
+  },
+  "later_studies": [
+    {
+      "identity": "1-samuel/samuel",
+      "stage_id": "adult",
+      "after": "child",
+      "wording": "Samuel",
+      "anchors": [
+        "7:15"
+      ],
+      "appearance": "Samuel as a mature judge. Preserve his widely spaced brown eyes, gently curved brows and long waves. Lengthen the cheeks and jaw naturally, with a dark, flowing beard and an unadorned earth-brown mantle over linen.",
+      "note": "Adult reference for Joel and Abiah. The adult proportions, beard and wardrobe are editorial choices."
+    },
+    {
+      "identity": "1-samuel/samuel",
+      "stage_id": "older-adult",
+      "after": "adult",
+      "wording": "grayheaded",
+      "anchors": [
+        "12:2"
+      ],
+      "appearance": "Samuel in old age, grayheaded. Keep his wide-set eyes, brow line and cheek structure under gently weathered skin. Let the long waves and flowing beard turn silver. A warm umber mantle over cream linen.",
+      "note": "Samuel describes his own old age and grey hair. Retain the adult identity."
+    },
+    {
+      "identity": "1-samuel/saul-son-of-kish",
+      "stage_id": "adult",
+      "after": "young-adult",
+      "wording": "Saul",
+      "anchors": [
+        "14:49"
+      ],
+      "appearance": "King Saul, now father of grown children. Preserve his broad shoulders, square brow, long nose and tightly curled beard. Deepen the creases between his brows and add sparse silver threads at the temples. Restrained indigo wool over flax linen.",
+      "note": "Family reference for the royal household. Age, clothing and greying are editorial choices."
+    },
+    {
+      "identity": "ruth/jesse-father-of-david",
+      "stage_id": "older-adult",
+      "after": "adult",
+      "wording": "old man",
+      "anchors": [
+        "17:12"
+      ],
+      "appearance": "Jesse of Bethlehem in old age. Preserve his slightly domed forehead, strong upper lids, long nose, full lower lip and creased cheek. His broad, wavy beard has turned silver. Undyed wool with narrow russet bands.",
+      "note": "Match the earlier adult proposal. Keep the genealogy portrait and its own dependency on an age-appropriate Obed."
+    },
+    {
+      "identity": "ruth/david",
+      "stage_id": "young-adult",
+      "after": "youth",
+      "wording": "beard",
+      "anchors": [
+        "21:13"
+      ],
+      "appearance": "David during his flight to Gath. Retain his ruddy colouring, clear brown eyes, rounded chin and full lower lip. Let the jaw mature beneath a natural dark beard. A weathered tunic with a loosely woven brown mantle. Give him a guarded, alert expression in a quiet moment.",
+      "note": "The beard is explicit. The precise age and the quiet setting are artistic choices for this reference study. Keep the incident at the gate for the narrative."
+    }
+  ]
+}

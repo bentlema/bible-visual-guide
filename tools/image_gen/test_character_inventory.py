@@ -66,7 +66,7 @@ class ArchiveTests(unittest.TestCase):
         cls.people = {p["id"]: p for p in cls.catalog["characters"]}
 
     def test_coverage_and_independent_likeness_states(self):
-        self.assertEqual(len(self.people), 677)
+        self.assertEqual(len(self.people), 757)
         self.assertEqual(
             Counter(p["state"] for p in self.people.values()),
             {
@@ -74,13 +74,12 @@ class ArchiveTests(unittest.TestCase):
                 "held": 35,
                 "deferred": 6,
                 "escalated": 9,
-                "draft": 15,
-                "age-pending": 1,
+                "draft": 96,
             },
         )
-        self.assertEqual(len(self.catalog["open_occurrences"]), 14)
+        self.assertEqual(len(self.catalog["open_occurrences"]), 32)
         self.assertIn("Mara", self.people["ruth/naomi"]["aliases"])
-        self.assertIsNone(self.people["ruth/david"]["frontal"])
+        self.assertEqual(self.people["ruth/david"]["frontal"]["stage"], "youth")
         self.assertIsNone(self.people["genesis/abimelech-isaac"]["frontal"])
         self.assertFalse(self.catalog["render_authorized"])
         self.assertFalse(self.catalog["publication_authorized"])
@@ -108,7 +107,10 @@ class ArchiveTests(unittest.TestCase):
 
     def test_every_draft_and_parent_boundary(self):
         drafts = [p["frontal"] for p in self.people.values() if p["frontal"]]
-        self.assertEqual(len(drafts), 641)
+        self.assertEqual(len(drafts), 722)
+        later = [b for p in self.people.values() for b in p.get("later_frontal", [])]
+        self.assertEqual(len(later), 5)
+        drafts.extend(later)
         for d in drafts:
             self.assertEqual(d["prompt"].count(guide.FRONT_VIEW), 1)
             self.assertNotRegex(
@@ -130,6 +132,38 @@ class ArchiveTests(unittest.TestCase):
         self.assertIn("unshed tears", wife["frontal"]["prompt"])
         self.assertIn("55%", self.people["judges/samson"]["frontal"]["prompt"])
         self.assertNotIn("s3://", json.dumps(self.catalog))
+
+    def test_new_age_studies_preserve_ancestry_and_wait_for_the_right_stage(self):
+        david = self.people["ruth/david"]
+        self.assertEqual(
+            david["frontal"]["parents"],
+            {
+                "father": "ruth/jesse-father-of-david",
+                "mother": "1-samuel/mother-of-david",
+            },
+        )
+        self.assertEqual(sum(david["frontal"]["artistic_weights"].values()), 100)
+        self.assertEqual(david["later_frontal"][0]["after_stage"], "youth")
+        self.assertIn("beard", david["later_frontal"][0]["prompt"])
+        self.assertEqual(
+            self.people["1-samuel/joel-son-of-samuel"]["frontal"]["reference_stages"],
+            {"father": "adult"},
+        )
+        self.assertEqual(
+            self.people["1-samuel/agag-king-of-amalek"]["frontal"]["parents"],
+            {"mother": "1-samuel/mother-of-agag"},
+        )
+        samuel = self.people["1-samuel/samuel"]
+        self.assertEqual(
+            [b["stage"] for b in [samuel["frontal"], *samuel["later_frontal"]]],
+            ["child", "adult", "older-adult"],
+        )
+        self.assertIn(
+            "family_question",
+            self.people["1-samuel/abiathar-son-of-ahimelech"]["frontal"],
+        )
+        self.assertNotIn("1-samuel/abinadab-son-of-saul", self.people)
+        self.assertEqual(self.catalog["next_chapter"], "2 Samuel 1")
 
     def test_appearance_and_reference_survive_pose_revision(self):
         self.assertEqual(

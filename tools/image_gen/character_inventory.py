@@ -17,6 +17,7 @@ import judges_intake as judges
 import judges_remaining as family
 import portrait_evidence as evidence
 import ruth_intake as ruth
+import samuel_intake as samuel
 from guide_admission import REVIEWED, check
 from legacy_pose import classify_pose, frontal_text
 
@@ -435,6 +436,119 @@ def attach_notes(rows, notes):
         )
 
 
+def samuel_brief(person, study, relation):
+    """Separate the editorial age and traits from the identity evidence."""
+    identity = person["id"]
+    parents = {role: relation[role] for role in family.ROLES if role in relation}
+    cues = [{"role": role, "trait": relation["traits"][role]} for role in parents]
+    traits, weights = guide.family_direction(identity, 1, cues)
+    note = "Editorial proposal. Verify the current identity and holds before use."
+    if parents:
+        note = "Wait for approved, age-appropriate family references. Verify each exact version before use."
+    stage = study["stage_id"]
+    ref = study.get("portrait_anchor", study["anchors"][0])
+    life = {
+        "youth": "a youth",
+        "infant": "an infant",
+        "child": "a child",
+        "young-adult": "a young adult",
+        "adult": "an adult",
+        "older-adult": "an older adult",
+    }[stage]
+    subject = f"Paint a single likeness of {person['name']} as {life}."
+    if "after" in study:
+        subject += " Preserve the distinctive identity of the same person in the earlier approved portrait."
+    parts = [
+        subject,
+        study["appearance"],
+        traits,
+        "Keep a quiet wash of warm stone and pale earth behind the figure.",
+        guide.STYLE,
+        guide.FRONT_VIEW,
+    ]
+    proposal(
+        person,
+        stage,
+        "1 Samuel " + ref,
+        " ".join(filter(None, parts)),
+        note,
+        parents=parents,
+        weights=weights,
+    )
+    brief = person["frontal"]
+    brief["reference_stages"] = dict(relation.get("reference_stages", {}))
+    brief["editorial_note"] = study["note"]
+
+
+def draft_samuel(report, people):
+    """Join later anchors by identity. Keep held occurrences out of the portrait list."""
+    relations = {r["child"]: r for r in report["parentage"]}
+    for key, study in report["candidates"].items():
+        identity = "1-samuel/" + key
+        check(identity not in people, "Duplicate Samuel candidate")
+        people[identity] = character(identity, study["name"], "draft")
+    for key, rows in report["reused"].items():
+        people[key]["samuel_occurrences"] = rows
+    for row in report["aliases"].values():
+        aliases = people[row["identity"]]["aliases"]
+        if row["wording"] not in aliases:
+            aliases.append(row["wording"])
+            aliases.sort()
+    david = report["david"]
+    person = people[david["identity"]]
+    check(
+        person["state"] == "age-pending" and not person["portraits"],
+        "Reconcile David's age",
+    )
+    person.update(state="draft", reason=None)
+    studies = {"1-samuel/" + key: value for key, value in report["candidates"].items()}
+    studies[david["identity"]] = david
+    for identity, study in studies.items():
+        person = people[identity]
+        samuel_brief(person, study, relations.get(identity, {}))
+        if identity in report["family_questions"]:
+            question = report["family_questions"][identity]
+            person["frontal"]["family_question"] = question
+            person["frontal"]["note"] = (
+                "Resolve the family question before release. "
+                + report["holds"][question]["reason"]
+            )
+
+    for study in report["later_studies"]:
+        person = people[study["identity"]]
+        # The next age is a separate slot. Its immediate predecessor is a proposal,
+        # so a reference to an existing painted version would be misleading.
+        drafts = [person["frontal"], *person.get("later_frontal", [])]
+        check(drafts[-1]["stage"] == study["after"], "Missing continuity stage")
+        stage = character(person["id"], person["name"], "draft")
+        samuel_brief(stage, study, {})
+        later = stage["frontal"]
+        later["after_stage"] = study["after"]
+        later["note"] = (
+            "Wait for the approved "
+            + study["after"].replace("-", " ")
+            + " likeness of this same person. Keep the earlier study."
+        )
+        person.setdefault("later_frontal", []).append(later)
+
+    for identity in studies:
+        brief = people[identity]["frontal"]
+        for role, key in brief["parents"].items():
+            parent = people[key]
+            check(
+                parent["state"] in {"approved", "draft"},
+                "Missing or held family reference",
+            )
+            stages = [parent["frontal"], *parent.get("later_frontal", [])]
+            required = brief["reference_stages"].get(role, stages[0]["stage"])
+            check(
+                required in {s["stage"] for s in stages}
+                and required not in {"child", "infant"},
+                "Choose a suitable family reference before planning",
+            )
+            brief["reference_stages"][role] = required
+
+
 def compile_catalog(root, notes=None):
     src = history.Source(root)
     sealed = history.compile_history(src)
@@ -444,9 +558,11 @@ def compile_catalog(root, notes=None):
     joshua, judges_report = guide_portraits(root, raw, people)
     ruth_report = ruth.inventory(raw, root)
     draft_ruth(root, ruth_report, people)
+    samuel_report = samuel.inventory(raw, root)
+    draft_samuel(samuel_report, people)
     unresolved = [
         {"book": r["book"], "key": k, **v}
-        for r in (joshua, judges_report, ruth_report)
+        for r in (joshua, judges_report, ruth_report, samuel_report)
         for k, v in r["holds"].items()
     ]
     rows = list(people.values())
@@ -459,8 +575,7 @@ def compile_catalog(root, notes=None):
             "held": 35,
             "deferred": 6,
             "escalated": 9,
-            "draft": 15,
-            "age-pending": 1,
+            "draft": 96,
         },
         "Reconcile the dated inventory against the next production readback",
     )
@@ -474,8 +589,9 @@ def compile_catalog(root, notes=None):
         "open_occurrences": unresolved,
         "unused_proposals": unused,
         "observations": notes,
-        "chapters_reviewed": ruth_report["total_chapters_reviewed"],
-        "next_chapter": ruth_report["next_chapter"],
+        "through_book": "1 Samuel",
+        "chapters_reviewed": samuel_report["total_chapters_reviewed"],
+        "next_chapter": samuel_report["next_chapter"],
     }
 
 
@@ -518,6 +634,8 @@ def main():
             sum(len(p["portraits"]) for p in rows),
             "frontal drafts",
             sum(bool(p["frontal"]) for p in rows),
+            "additional ages",
+            sum(len(p.get("later_frontal", [])) for p in rows),
             "SHA-256",
             history.digest(raw),
         )

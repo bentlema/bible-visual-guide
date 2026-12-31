@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## December 31, 2026 · 1 Samuel inventoried and manual dependencies checked offline
+
+**Editorial work.** Continued from [the Ruth and Studio checkpoint](https://github.com/bentlema/bible-visual-guide/commit/6da87ede59201780dd3026e4291090835ef91dff). The [1 Samuel inventory](../art-direction/character-registry/intake/README.md#1-samuel) covers all 810 verses and brings the total to 267 of 929 Old Testament chapters. Next is 2 Samuel 1. Eighty new people and 22 returning identities are indexed. Keep the 18 open questions distinct from older identity holds and production decisions.
+
+**Portrait continuity.** The [offline inventory](../art-direction/character-image-inventory/README.md) now has 757 people, 722 primary frontal proposals and five additional ages. All 630 earlier versions and 641 existing briefs match the last supplemented export. David retains his Ruth ID. The youth and bearded young adult are separate studies. Keep the child Samuel distinct from the adult reference needed for his sons. Verify exact accepted, age-appropriate images before any use.
+
+**Manual revisions.** The [operator inspection](https://github.com/bentlema/terraform/blob/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render/README.md#manual-art-direction) checks the saved pass chain, source evidence, decisions and family prerequisites without making a reservation. Original Studio downloads remain valid for the previous archive step. The separate inspector requires the updated operator. Keep Manoah v002 ahead of Samson v002 and Samson’s standing v001. Both parents and one outside reference would exceed the two-input limit. Leave the three inputs explicit. Resolve transmission permission and the input strategy before any release. The worker still accepts only first portraits.
+
+**Runtime evidence.** No live AWS inspection, archive, approval, render, key or publication change in this step. The last operator snapshot remains December 31 at 01:52:36 UTC. The Judges 06 direction below was received later and needs live verification. Use current status before new writes. Leave the Coordinator retired and completed waves closed. Continue independent research and bounded intake preparation. A new version needs a separately authorized per-study claim, owner acceptance and explicit preference, preserving the previous version and downstream pins.
+
 ## December 31, 2026 · Manual revision requests
 
 Mark wants to preserve approved artwork and fill missing frontal views progressively. Add full-length studies selectively. The [private studio](https://github.com/bentlema/terraform/blob/524162a4a99db948456fa5459dda6f0eaa6e79c4/aws/render/README.md#manual-art-direction) tracks editable prompts, the planned age and view, textual anchors, continuity notes, precise scope of outside references and a history of passes. Keep packets, artwork and comparison files private. The archive operator is implemented and tested with fixtures. Live storage still awaits operator verification.

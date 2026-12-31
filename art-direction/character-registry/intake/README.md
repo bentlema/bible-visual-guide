@@ -45,3 +45,17 @@ Of the remaining 47, 30 use text, 13 request one parent and four request both. S
 ## Ruth
 
 [Four chapters](ruth.json) cover 85 verses, 16 new individuals and ten returning keys. Distinguish the nearer kinsman from Boaz. Naomi and Mara refer to one woman. Keep the household reference to Orpah’s mother unresolved. The [validator](../../../tools/image_gen/ruth_intake.py) checks wording, family anchors and prior identities against the sealed history and Judges. Editorial coverage reaches 236 of 929 chapters. Continue at 1 Samuel 1. Ruth has no render grant.
+
+## 1 Samuel
+
+The [book inventory](1-samuel.json) continues from the exact Ruth register. The [validator](../../../tools/image_gen/samuel_intake.py) checks the immutable PCE bytes, every chapter and verse in order, exact occurrence wording, prior identities, aliases, family evidence, cycles and stage links. Run from a full Guide checkout with the verified history file.
+
+```bash
+python3 -I -B tools/image_gen/samuel_intake.py "$D/history.json"
+```
+
+Expected coverage is 31 chapters and 810 verses, 267 of 929 Old Testament chapters overall. Next is 2 Samuel 1. The 80 new individuals include individually identifiable unnamed people. The 22 earlier keys can include a reference to an ancestor, people or place without a scene appearance. Anchors support editorial decisions and do not claim to list every occurrence. Keep 18 open questions separate from the identities. Revisit Ahiah and Ahimelech, Abinadab and Ishui, and Zeruiah’s family links as later evidence arrives.
+
+There are 33 parentage rows. One known parent suffices for recording a relationship. Retain Agag’s mother at 15:33 without inventing a father. Jonathan’s maternal identity remains open. The reference stages for Samuel’s and Saul’s children require adult likenesses. The [private inventory](../../character-image-inventory/README.md) distinguishes a proposed study from an approved painting.
+
+David keeps `ruth/david`. Compare 13:14 and 15:28 with 28:17 for the succession language. The first frontal brief draws on 16:11–13 and 17:42. Jesse and David’s unnamed mother are both attested in 22:3 in the context of 17:12. The later portrait follows the beard mentioned at 21:13. Do not infer a precise age or hair colour from the word ruddy. Additional studies cover Samuel as judge and elder, Saul as father and Jesse in old age. All proposals use the same direct gaze. No chapter review issues a grant, changes a decision or starts a job.

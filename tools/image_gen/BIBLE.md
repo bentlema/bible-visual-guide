@@ -112,3 +112,7 @@ python3 -I -B tools/image_gen/judges_remaining.py "$D/history.json" "$D/judges-f
 ```
 
 Expect `deferred.json` with SHA-256 `7079ea1f6a65d162ec6b655fe14a6341af4c988b17b32f3ed829c7ddaafa7f48`. It contains two ordered groups of five and one. The second contains Jephthah’s daughter. Both groups are unbound. Use a fresh plan to verify the unsent identities, approvals, holds, parent versions and spending authority before any release. Do not substitute this file for the completed operator's `waves.json` or restart those waves.
+
+## Through 1 Samuel
+
+Use the [book validator](samuel_intake.py) and [character inventory](../../art-direction/character-image-inventory/README.md#build-privately) to inspect 1 Samuel with the frozen history. The source [review](../../art-direction/character-registry/intake/README.md#1-samuel) and archived Ruth record stay distinct. In the offline browser choose **1 Samuel · all** to include earlier identities and **Multiple age briefs** to compare editorial stages. The age notes and desired family links are proposals. Recheck image versions, holds and owner or delegated authority before any future use.

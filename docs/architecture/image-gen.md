@@ -2,7 +2,7 @@
 
 ## Manual art direction
 
-The [private operator](https://github.com/bentlema/terraform/blob/524162a4a99db948456fa5459dda6f0eaa6e79c4/aws/render/STATES.md#manual-art-direction) stores working passes separately from the release ledger. The [inventory](../../art-direction/character-image-inventory/README.md#manual-passes-and-external-references) supplies the editable starting point. No active worker accepts a manual pass.
+The [private operator](https://github.com/bentlema/terraform/blob/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render/STATES.md#manual-art-direction) stores working passes separately from the release ledger. The [inventory](../../art-direction/character-image-inventory/README.md#manual-passes-and-external-references) supplies the editable starting point. No active worker accepts a manual pass.
 
 ```mermaid
 flowchart TD
@@ -14,27 +14,32 @@ flowchart TD
     Outside["Private references and scope"] --> Draft
     Draft --> Save["Verify sources and archive pass"]
     Save -->|Review later| Draft
-    Save -->|Ready for planning| Wait["Await separate revision release"]
+    Save -->|Read only| Inspect["Order studies and verify existing decisions"]
+    Inspect -->|Hold or unresolved reference| Pause["Defer affected study"]
+    Inspect -->|Checked| Wait["Await separate revision release"]
 ```
 
 Diagram review — December 31, 2026. Reviewed the [private operator change](https://github.com/bentlema/terraform/commit/524162a4a99db948456fa5459dda6f0eaa6e79c4), its three SVGs, state diagrams and runbook. The private operator reads existing source evidence and stores the original reference bytes and linked pass records. It has no path from save to paid dispatch, owner approval or publication. Queue order and worker transitions remain unchanged.
+
+Diagram review — December 31, 2026. Checked the three [private service diagrams](https://github.com/bentlema/terraform/blob/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render/README.md#manual-art-direction), the operator flow and its recovery instructions. The archived-pass inspector reads existing versions, decisions and holds. The 1 Samuel compiler and age browser operate locally. Rendered both sets of Mermaid diagrams and checked queue order, archive access and preservation of the existing worker package. No new service or production transition.
 
 ## Inventory and production history
 
 ## Character image inventory
 
-The [offline inventory](../../art-direction/character-image-inventory/README.md) combines prompt history, the last reported outcomes and the Ruth register. Portrait revisions and newly drafted views remain separate. Nothing in the index admits work to a queue.
+The [offline inventory](../../art-direction/character-image-inventory/README.md) combines prompt history, the last reported outcomes and the register through 1 Samuel. Portrait revisions and newly drafted views remain separate. Nothing in the index admits work to a queue.
 
 ```mermaid
 flowchart TD
     History["Sealed history and prompt evidence"] --> Versions["Match each recorded version"]
     Roster["Frozen Guide rosters and outcomes"] --> Versions
     Versions --> People["Resolve people and aliases"]
-    Scripture["Scripture inventory through Ruth"] --> People
+    Scripture["Scripture inventory through 1 Samuel"] --> People
     People --> Gate{"Hold or age unresolved?"}
     Gate -->|Yes| Index["Private searchable inventory"]
     Gate -->|No| Draft["Prepare frontal brief"]
-    Draft --> Index
+    Draft --> Stages["Link later ages and required family stages"]
+    Stages --> Index
     Versions --> Details["Keep observations separate from requested views"]
     Notes["Optional verified notes"] --> Details
     Details --> Index
@@ -68,7 +73,7 @@ The two clocks have different endpoints. They show why we should measure waiting
 
 ### Proposed production dashboard and service flow
 
-The private Terraform repository holds the [sandbox overview](https://github.com/bentlema/terraform/blob/b8f88642fc90a40c691610e7d67d84a494858bd6/aws/render/overview.svg), [service trace](https://github.com/bentlema/terraform/blob/b8f88642fc90a40c691610e7d67d84a494858bd6/aws/render/infrastructure.svg), [production SVG](https://github.com/bentlema/terraform/blob/b8f88642fc90a40c691610e7d67d84a494858bd6/aws/render/production.svg) and [production design with Mermaid flows](https://github.com/bentlema/terraform/blob/b8f88642fc90a40c691610e7d67d84a494858bd6/aws/render/PRODUCTION.md). The diagrams are engineering documentation. Store no images or signed links in this repository.
+The private Terraform repository holds the [sandbox overview](https://github.com/bentlema/terraform/blob/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render/overview.svg), [service trace](https://github.com/bentlema/terraform/blob/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render/infrastructure.svg), [production SVG](https://github.com/bentlema/terraform/blob/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render/production.svg) and [production design with Mermaid flows](https://github.com/bentlema/terraform/blob/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render/PRODUCTION.md). The diagrams are engineering documentation. Store no images or signed links in this repository.
 
 The proposed producer runs every five minutes against a reviewed, pinned Guide export. It prepares eligible rosters and freezes prompt and reference versions. A protected GitHub release grants the exact roster a bounded allowance. A dispatcher consumes the release event, claims the identities together and enqueues the job pointers. The existing four-stage pattern handles rendering. A separate reconciler checks for missed handoffs every five minutes. An uncertain provider outcome remains held for investigation.
 

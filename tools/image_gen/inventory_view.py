@@ -67,17 +67,19 @@ summary{font-weight:600;padding:10px 13px}details p{padding:4px 14px 14px}.draft
 <aside><p id="stamp"></p><p>Read only · No rendering, approvals or publishing</p></aside></header>
 <noscript>Open this file in a browser with JavaScript enabled to browse the local inventory.</noscript>
 <div id="stats" class="summary"></div>
-<p class="sub" style="margin-top:10px">Through Ruth · New briefs are proposals. A requested view may differ from the painting.</p>
+<p class="sub" style="margin-top:10px"><span id="coverage"></span>New briefs are proposals. A requested view may differ from the painting.</p>
 <div class="filters">
 <label>Find a person<input type="search" id="query" placeholder="Name, alias or identifier" autocomplete="off"></label>
-<label>First book<select id="book"><option value="">All books</option></select></label>
+<label>Book · first or all<select id="book"><option value="">All books</option></select></label>
 <label>Status<select id="status"><option value="">All statuses</option></select></label>
-<label>Observed view<select id="observed">
+<label>View or study<select id="observed">
 <option value="">All records</option>
 <option value="frontal">Front and direct</option>
 <option value="other">Other or uncertain</option>
 <option value="unknown">Unchecked paintings</option>
 <option value="missing">No painting</option>
+<option value="ages">Multiple age briefs</option>
+<option value="family">Open family question</option>
 </select></label>
 <button id="reset" type="button">Clear filters</button>
 </div>
@@ -127,6 +129,10 @@ function show(p){
   const dependents=rows.filter(r=>r.state==='deferred' && Object.values(r.frontal?.parents||{}).includes(p.id));
   if(dependents.length) field(el,'Awaiting this likeness',dependents.map(r=>r.name).join(' · '));
   if(p.reason) field(el,'Reason',p.reason);
+  if(p.samuel_occurrences){
+    const occ=add(el,'details');add(occ,'summary','Returning in 1 Samuel');
+    for(const o of p.samuel_occurrences) add(occ,'p',o.anchors.join(', ')+' · '+o.note);
+  }
   if(!p.portraits.length) add(el,'p','No stored portrait in this snapshot.','sub');
   for(const v of p.portraits){
     const s=add(el,'section'), line=add(s,'div','','row');
@@ -150,12 +156,22 @@ function show(p){
     if(Object.keys(f.parents).length){
       const family=Object.entries(f.parents).map(([role,key])=>{
         const parent=rows.find(r=>r.id===key);
-        return title(role)+' · '+(parent?parent.name+' ('+parent.state+')':key);
+        const stage=f.reference_stages?.[role];
+        return title(role)+' · '+(parent?parent.name+' ('+parent.state+')':key)+(stage?' · '+title(stage):'');
       });
       field(draft,'Family links in the brief',family.join(' · '));
     }
+    if(f.editorial_note) field(draft,'Scripture and art direction',f.editorial_note);
     if(f.note) add(draft,'p',f.note);
     prompt(draft,'Proposed prompt',f.prompt,true);
+    for(const b of p.later_frontal||[]){
+      const more=add(el,'section','','draft');
+      add(more,'h3','Additional study · '+title(b.stage));
+      add(more,'p',b.reference+' · Follows '+title(b.after_stage),'sub');
+      field(more,'Scripture and art direction',b.editorial_note);
+      add(more,'p',b.note);
+      prompt(more,'Proposed prompt',b.prompt);
+    }
   }else{
     add(draft,'p',p.state==='age-pending'?'Age selection pending.':'No frontal draft in this snapshot.','sub');
   }
@@ -168,9 +184,15 @@ function filter(){
     const v=p.portraits.at(-1);
     const pose=!v?'missing':!v.angle||!v.gaze?'unknown':
       v.angle==='frontal' && v.gaze==='toward viewer'?'frontal':'other';
-    if(filterView && pose!==filterView) return false;
+    if(filterView==='ages'){
+      if(!p.later_frontal?.length) return false;
+    }else if(filterView==='family'){
+      if(!p.frontal?.family_question) return false;
+    }else if(filterView && pose!==filterView) return false;
     const names=normalize([p.name,p.id,...p.aliases].join(' '));
-    return (!$('book').value||book(p)===$('book').value) && (!$('status').value||p.state===$('status').value)
+    const pick=$('book').value;
+    const inBook=pick==='samuel-context'?(book(p)==='1-samuel'||p.samuel_occurrences):(!pick||book(p)===pick);
+    return inBook && (!$('status').value||p.state===$('status').value)
       && terms.every(t=>names.includes(t));
   });
   const q=terms.join(' ');
@@ -199,12 +221,14 @@ function filter(){
   list.scrollTop=current?current.offsetTop-list.firstElementChild.offsetTop:0;
   show(selected);
 }
-$('stamp').textContent='Snapshot · '+catalog.as_of;
+$('stamp').textContent='Production snapshot · '+catalog.as_of;
+$('coverage').textContent='Through '+(catalog.through_book||'Ruth')+' · '+catalog.chapters_reviewed+'/929 OT chapters · ';
+if(catalog.through_book==='1 Samuel') $('book').add(new Option('1 Samuel · all','samuel-context'));
 const states=[...new Set(rows.map(p=>p.state))].sort();
-for(const b of new Set(rows.map(book).sort())) $('book').add(new Option(title(b),b));
+for(const b of new Set(rows.map(book).sort())) $('book').add(new Option(title(b)+' · first',b));
 for(const state of states) $('status').add(new Option(title(state)+' ('+rows.filter(p=>p.state===state).length+')',state));
 for(const s of [count(rows.length,'character'),count(rows.reduce((n,p)=>n+p.portraits.length,0),'portrait version'),
-  count(rows.filter(p=>p.frontal).length,'frontal draft'),rows.filter(p=>p.state==='held').length+' held',
+  count(rows.filter(p=>p.frontal).length,'primary brief'),rows.reduce((n,p)=>n+(p.later_frontal||[]).length,0)+' additional age studies',rows.filter(p=>p.state==='held').length+' held',
   rows.filter(p=>p.state==='escalated').length+' escalated']) add($('stats'),'span',s,'count');
 for(const key of ['query','book','status','observed']) $(key).oninput=filter;
 $('reset').onclick=()=>{for(const key of ['query','book','status','observed']) $(key).value=''; selected=null; filter(); $('query').focus();};

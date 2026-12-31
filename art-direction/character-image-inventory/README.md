@@ -4,9 +4,9 @@ This is the shared index of character artwork for the Visual Bible Guide, study 
 
 ## Coverage at the December 31, 2026 checkpoint
 
-Scripture review covers Genesis through Ruth, 236 of 929 Old Testament chapters. Continue at 1 Samuel 1. These counts describe the reviewed registry. They cannot establish the total number of people in Scripture. Returning people appear under their original book. For example, Deuteronomy adds occurrences but no new identity in this index.
+Scripture review covers Genesis through 1 Samuel, 267 of 929 Old Testament chapters. Continue at 2 Samuel 1. These counts describe the reviewed registry. They cannot establish the total number of people in Scripture. Returning people appear under their original book. For example, Deuteronomy adds occurrences but no new identity in this index.
 
-| Original book | Registry entries | Stored versions | Frontal briefs |
+| Original book | Registry entries | Stored versions | Primary frontal briefs |
 | --- | ---: | ---: | ---: |
 | Genesis | 367 | 345 | 335 |
 | Exodus | 54 | 52 | 52 |
@@ -15,12 +15,15 @@ Scripture review covers Genesis through Ruth, 236 of 929 Old Testament chapters.
 | Deuteronomy | 0 | 0 | 0 |
 | Joshua | 41 | 41 | 41 |
 | Judges | 71 | 65 | 71 |
-| Ruth | 16 | 0 | 15 |
-| **Total** | **677** | **630** | **641** |
+| Ruth | 16 | 0 | 16 |
+| 1 Samuel | 80 | 0 | 80 |
+| **Total** | **757** | **630** | **722** |
 
-Of the 620 people with stored versions, 611 have an approved likeness and nine await owner review in the last operator report. There are nine historical versions and one held version in addition to those 620. For example, Matred v001 stays held while v002 remains approved. Preserve the 35 identity holds separately. Fourteen unresolved occurrences in the Joshua, Judges and Ruth continuation files remain outside the person count.
+Of the 620 people with stored versions, 611 have an approved likeness and nine await owner review in the last operator report. There are nine historical versions and one held version in addition to those 620. For example, Matred v001 stays held while v002 remains approved. Preserve the 35 identity holds separately. Thirty-two unresolved questions across Joshua through 1 Samuel remain outside the person count. The nine escalations reflect the December 31, 01:52:36 UTC production snapshot. Check the [handoff](../../docs/CURRENT-HANDOFF.md) for later owner instructions.
 
-The 641 proposals include 620 possible views of existing likenesses, six deferred Judges first portraits and 15 new [Ruth studies](../character-registry/intake/ruth-portraits.json). The 620 are a comparison set. Inspect the actual painting before commissioning anything. David's entry in Ruth records ancestry only. Wait for the narrative in Samuel to choose his first age. For Jesse, resolve the need for a suitable reference for Obed, whose first brief depicts an infant.
+The 722 primary proposals include 620 possible views of existing likenesses, six deferred Judges first portraits, 15 [Ruth studies](../character-registry/intake/ruth-portraits.json), David as a youth and 80 new individuals in [1 Samuel](../character-registry/intake/README.md#1-samuel). The 620 are a comparison set. Inspect the actual painting before commissioning anything. David keeps his Ruth identity. The narrative at 1 Samuel 17:42 supplies his first age. For Jesse, resolve the need for a suitable reference for Obed, whose first brief depicts an infant.
+
+Five additional studies bring the total to 727 proposed prompts. Select **Multiple age briefs** for Samuel, Saul, Jesse and David. Select **1 Samuel · all** for the 80 new identities and 22 returning keys, including ancestral references. **1 Samuel · first** filters to the 80 new people. **Open family question** isolates affected drafts. These filters describe the offline snapshot.
 
 ## How to read a record
 
@@ -30,6 +33,8 @@ The 641 proposals include 620 possible views of existing likenesses, six deferre
 - `source_id` joins a historical version or a deployed job. `prompt`, `prompt_sha256`, `evidence` and `provenance` identify the available text. `description` and `view` describe the intended appearance and composition. `observation`, `angle`, `gaze` and `observation_source` describe the available visual evidence. Unknowns stay null. An older descriptive note alone cannot certify the actual angle or eye line.
 - The prospective `frontal` brief has its own digest, Scripture reference, age, framing, camera, gaze and any supplied family links. Its `based_on` identifies the existing version where one exists. A proposed view has no version reservation. Require current approval and an exact reference before using any parent or existing face. Retain the original artistic weights regardless of the child's sex.
 - The reader filters on the latest version in this snapshot. It shows older versions under the same person. Use **Escalated** for owner decisions, **Deferred** for dependent first portraits and **Unchecked paintings** for people missing structured visual evidence. Approval of likeness, frontal suitability, use as a reference and permission to publish are distinct questions.
+
+The optional `later_frontal` list preserves each new brief, prompt digest, note and its preceding `after_stage`. A stage name alone cannot serve as an image pin. For new family links, `reference_stages` identifies the proposed life stage for each known parent. The `family_question` field flags an unresolved reference even when an editorial appearance exists. Returning people can have separate `samuel_occurrences` with their supporting words and anchors.
 
 ## Prompt audit
 
@@ -63,8 +68,10 @@ This is a dated projection of the sealed history, frozen roster inputs and the D
 
 ## Manual passes and external references
 
-Use the [private Portrait Studio and operator](https://github.com/bentlema/terraform/blob/524162a4a99db948456fa5459dda6f0eaa6e79c4/aws/render/README.md#manual-art-direction) for a revision discussion. A case groups related studies. Edit the intended age, painted likeness, framing, reference scope, continuity notes and KJV anchors. Download the JSON after each pass, then reopen it to continue later. The private archive ties the exact reference bytes and source versions to each pass. It leaves earlier decisions and the published inventory unchanged.
+Use the [private Portrait Studio and operator](https://github.com/bentlema/terraform/blob/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render/README.md#manual-art-direction) for a revision discussion. A case groups related studies. Edit the intended age, painted likeness, framing, reference scope, continuity notes and KJV anchors. Download the JSON after each pass, then reopen it to continue later. The private archive ties the exact reference bytes and source versions to each pass. It leaves earlier decisions and the published inventory unchanged.
 
 For example, an adult primary portrait can have several proposed changes to v002. Pass p003 still describes v002 until an image is assigned. A separate `full-body/adult/standing-front/v001` starts its own history. Use the exact preferred face as the continuity reference once approved. An additional straight-on view uses a separate slot when the original design remains valid. A requested redesign of that original uses its next revision.
+
+The optional [dependency check](https://github.com/bentlema/terraform/blob/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render/revision_plan.py) follows the verified archive. It reads the current decision and exact source evidence. A portrait requested in the same pass takes precedence over the previous face when planning a dependent study. Wait for explicit acceptance before use. Record any additional permission needed for external material. No image is sent.
 
 **Samson.** Judges 13 records Manoah's questions and Samson's calling. Judges 14:6 attributes strength to the Spirit of the LORD. Judges 16:13 and 16:19 identify seven locks. The later scene at the pillars follows the loss of his sight in Judges 16:21. For a sighted reference study before capture, keep the head level and gaze direct. Age around thirty and a powerful build are the owner's art direction. Keep the existing family cues and the Guide's rich watercolor and fine pen treatment. Approve the revised Manoah before binding him as a reference for Samson, then use the approved revised Samson for the full-length study. Keep external art out of Git.
