@@ -1,6 +1,12 @@
 # Current handoff — Visual Bible Guide
 
 
+## December 31, 2026 · Divine figures permitted
+
+At 17:58 UTC Mark clarified that divine figures may be rendered, specifically including Jesus at the Transfiguration and after His resurrection. This supersedes the ministry-only interpretation in the [previous checkpoint](https://github.com/bentlema/bible-visual-guide/commit/78abafa662492e5da16cfbab0fa4f773117cc735). Keep [the Noah pilot style](../art-direction/styles/visual-bible/v1.json) pinned to past work. Start new scene designs with [v2](../art-direction/styles/visual-bible/v2.json). See the [owner decision](architecture/decisions.md#divine-figures-and-the-depiction-of-jesus).
+
+The offline catalog now links two scene proposals to the same Jesus Christ identity as the earthly-ministry portrait. Mark personally reviews all three. The Transfiguration follows Matthew 17 and the appearance to the disciples follows John 20. The scenes add no new age, identity, accepted likeness or version. Preserve all 3,426 portrait prompts. Keep the 2 Samuel 1 inventory checkpoint, retired Coordinator and pending production checks as below. No image call, AWS inspection, approval, production release or publication in this step.
+
 ## December 31, 2026 · Returning people in the book filter
 
 At 17:42 UTC, checked the [Bible-wide draft](https://github.com/bentlema/bible-visual-guide/commit/4a7c13e15f20897d5c55ea60d5639b12a91d7203) against the earlier registers. Deuteronomy has 29 returning profiles and no new identity. Book and verse lookup now follow the existing keys from Genesis onward, including contextual references. All 66 books have indexed entries. Drafts, open questions, production decisions, personal review of Jesus’ earthly ministry and the 2 Samuel 1 review checkpoint remain as below. No runtime or publication action.

@@ -6,6 +6,10 @@ See [the accepted architecture decision](../docs/ART-DIRECTION-DECISION.md).
 
 All records have schema_version 1. Use stable character/scene IDs, integer versions and repository-relative references. A scene pins its character and style profile paths, names the depicted instant within its source passage, distinguishes biblical facts from artistic staging, and points to the exact approved brief/prompt and editorial review. Use null for unknown chronological age, apparent age, or observed output data, and explain uncertainty. Do not infer appearance from a prompt when recording an actual output. Each output description should include artifact path, SHA-256, bytes, attempt ID, exact prompt identity, inspection identity/date, observed description and discrepancies. Keep historical versions and images; changing a shared profile only proposes impacted scenes. Never silently regenerate or supersede an accepted artwork.
 
+## Depictions of divine figures
+
+Mark permits them. Use [visual-bible v2](styles/visual-bible/v2.json) for new illustrations. The exclusion in [v1](styles/visual-bible/v1.json) records the Noah pilot convention. Preserve historical pins. A particular passage can still call for a voice, a cloud or another sign without a visible figure. Keep Jesus Christ recognizable across studies, follow each passage’s account of His appearance, and retain Mark’s personal review. See the [recorded clarification](../docs/architecture/decisions.md#divine-figures-and-the-depiction-of-jesus).
+
 ## Capture during production
 
 1. During normal brief preparation, write the intended scene and pin the character, life-stage, subject and style versions. Edit the structured staging fields for prompt changes. The intended description is a human-readable synopsis. The preview composes the structured fields so that a synopsis cannot silently reintroduce an overridden trait.

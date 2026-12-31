@@ -20,8 +20,10 @@ from joshua_intake import PCE_SHA
 
 DIR = Path("art-direction/character-registry/intake/canon")
 BOOKS_SHA = "a10c0c91fb1289ebf67f5de869acba54ddf1f42d4c48b49657ace22b01ad69d8"
-MINISTRY = "matthew/jesus-christ"
-SOURCE_SHA = "566a50a3ec26aebd242c65b253099fc68ef4aa017825d353b79d339a810675b5"
+JESUS = "matthew/jesus-christ"
+SCENE_STYLE = "art-direction/styles/visual-bible/v2.json"
+STYLE_SHA = "31444040caa7fa6d830e2a0351d2819e74138d04296006ff57194b1280c5594a"
+SOURCE_SHA = "b9fb8f3dda026fbf3424ccd6df27af63d319e39934cebd2b1657ea88712f5832"
 SOURCES = (
     "kingdoms",
     "chronicles-i",
@@ -89,9 +91,11 @@ def check_anchor(row, refs):
         and re.search(r"(?<!\w)" + re.escape(phrase) + r"(?!\w)", refs.get(ref, "")),
         "Check wording for " + row["name"] + " at " + ref,
     )
-    if row.get("id") == MINISTRY or "scope" in row or "review_authority" in row:
+    if row.get("id") == JESUS or any(
+        k in row for k in ("scope", "review_authority", "scene_studies")
+    ):
         check(
-            row.get("id") == MINISTRY
+            row.get("id") == JESUS
             and row.get("scope") == "earthly-ministry"
             and row.get("review_authority") == "owner-only"
             and row.get("stage") == "adult"
@@ -99,8 +103,34 @@ def check_anchor(row, refs):
             and row["kind"] == "named"
             and not row.get("family")
             and not row.get("later"),
-            "Only an adult earthly-ministry draft for personal review is authorized",
+            "Keep the original ministry portrait and personal review separate from scene drafts",
         )
+        seen = set()
+        for study in row.get("scene_studies", []):
+            scope = study["scope"]
+            check(
+                set(study)
+                == {
+                    "scope",
+                    "title",
+                    "ref",
+                    "wording",
+                    "other",
+                    "facts",
+                    "staging",
+                    "detail",
+                }
+                and re.fullmatch(r"[a-z]+(?:-[a-z]+)*", scope)
+                and scope != row["scope"]
+                and scope not in seen
+                and all(
+                    study[k].strip()
+                    for k in ("title", "wording", "facts", "staging", "detail")
+                )
+                and study["wording"] in refs.get(study["ref"], ""),
+                "Check scene identity, passage and review boundary",
+            )
+            seen.add(scope)
     links = references(row)
     check(all(r in refs for r in links), "Unknown reference for " + row["name"])
     if row["kind"] == "question":
@@ -133,6 +163,11 @@ def references(r):
                 *r.get("other", []),
                 r.get("art_ref", r["ref"]),
                 *[s["ref"] for s in r.get("later", [])],
+                *[
+                    q
+                    for s in r.get("scene_studies", [])
+                    for q in (s["ref"], *s["other"])
+                ],
                 *[v[1] for v in r.get("family", {}).values()],
             ]
         )
@@ -247,18 +282,53 @@ def brief(p, row, study, books, after=None):
     return result
 
 
-def add_studies(p, r, books):
+def personal_review(scope):
+    # Editorial permission to depict a subject is independent of dispatch and approval.
+    return {
+        "scope": scope,
+        "depiction_permitted": True,
+        "review_authority": "owner-only",
+        "render_authorized": False,
+        "publication_authorized": False,
+        "family_use_authorized": False,
+        "note": "Depiction permitted. Mark personally reviews each proposal. Drafting does not release a job or authorize publication.",
+    }
+
+
+def scene_study(study, books, style, primary):
+    # A scene uses its own light and composition. Never inherit the portrait pose.
+    prompt = " ".join(
+        (
+            study["detail"],
+            "Keep Jesus recognizable across the studies, with deep brown eyes, gently arched brows, a straight nose, dark wavy hair and a full, simply kept beard.",
+            "Use " + style["medium"] + " on " + style["surface"] + ".",
+            "Compose " + style["composition"] + ".",
+            "Avoid " + ", ".join(style["exclusions"]) + ".",
+        )
+    )
+    return {
+        **personal_review(study["scope"]),
+        "title": study["title"],
+        "facts": study["facts"],
+        "staging": study["staging"],
+        "anchors": [cite(q, books) for q in [study["ref"], *study["other"]]],
+        "style_profile": SCENE_STYLE,
+        "style_sha256": STYLE_SHA,
+        "portrait_draft_sha256": primary["prompt_sha256"],
+        "prompt": prompt,
+        "prompt_sha256": sha256(prompt.encode()).hexdigest(),
+    }
+
+
+def add_studies(p, r, books, style):
     if r["kind"] != "returning":
         p["frontal"] = brief(p, r, r, books)
-    if r["id"] == MINISTRY:
-        p["frontal"].update(
-            scope=r["scope"],
-            review_authority=r["review_authority"],
-            render_authorized=False,
-            publication_authorized=False,
-            family_use_authorized=False,
-            note="For Mark’s personal review only. No delegated decision, rendering, family use or publication.",
-        )
+    if r["id"] == JESUS:
+        p["frontal"].update(personal_review(r["scope"]))
+        p["scene_studies"] = [
+            scene_study(s, books, style, p["frontal"])
+            for s in r.get("scene_studies", [])
+        ]
     for study in r.get("later", []):
         check(
             p["frontal"] and p["state"] in {"draft", "approved", "provisional"},
@@ -339,7 +409,7 @@ def registry_anchors(root, refs, books):
     return index
 
 
-def extend(catalog, rows, refs, books, earlier):
+def extend(catalog, rows, refs, books, earlier, style):
     check(
         catalog["through_book"] == "1 Samuel"
         and not catalog["render_authorized"]
@@ -376,7 +446,7 @@ def extend(catalog, rows, refs, books, earlier):
                 "question" if kind == "question" else "provisional",
                 r.get("aliases", []),
             )
-            if key == MINISTRY:
+            if key == JESUS:
                 p["state"] = "owner-review-only"
             if kind == "question":
                 p["reason"] = r["note"]
@@ -413,7 +483,7 @@ def extend(catalog, rows, refs, books, earlier):
     check_family(rows, people)
     for r in rows:
         if r["kind"] != "question":
-            add_studies(people[r["id"]], r, books)
+            add_studies(people[r["id"]], r, books, style)
     for p in people.values():
         if p["state"] == "provisional":
             suggest_stages(p, people)
@@ -453,7 +523,9 @@ def sources(root):
         digest.update(raw)
         rows.extend(json.loads(raw))
     check(digest.hexdigest() == SOURCE_SHA, "Changed research input")
-    return rows, refs, books, registry_anchors(root, refs, books)
+    raw_style = (root / SCENE_STYLE).read_bytes()
+    check(sha256(raw_style).hexdigest() == STYLE_SHA, "Changed scene style")
+    return rows, refs, books, registry_anchors(root, refs, books), json.loads(raw_style)
 
 
 def main():
@@ -491,6 +563,8 @@ def main():
             sum(bool(p["frontal"]) for p in rows),
             "additional",
             sum(len(p.get("later_frontal", [])) for p in rows),
+            "scene drafts",
+            sum(len(p.get("scene_studies", [])) for p in rows),
             "open questions",
             len(catalog["questions"]),
         )

@@ -107,6 +107,14 @@ Mark requested a first portrait prompt pass through Revelation. Maintain the [Bi
 
 Use an existing key for a returning person, including later or earlier age studies. Keep fictional teaching roles separate. Preserve the exact previous prompts and versions. A provisional study has no version claim or access to rendering, family reuse or publication. Verify each relationship and the appropriate accepted likeness before release. No service change follows from this research pass.
 
-### Earthly ministry of Jesus Christ
+### Divine figures and the depiction of Jesus
+
+On December 31, 2026 Mark explicitly permitted depictions of divine figures, including Jesus at the Transfiguration and after His resurrection. The visible-figure exclusion in the [first style profile](../../art-direction/styles/visual-bible/v1.json) came from the Noah pilot. The [earlier Noah brief](../../production/scenes/genesis-006-v009-v012.md) and its successor specified an individual composition. That choice does not bind other passages. Keep the original scenes and their pinned versions unchanged. For new illustrations, use [style v2](../../art-direction/styles/visual-bible/v2.json) and the lighting and actions of the specific passage.
+
+Use one identity for Jesus Christ. An ordinary daylight portrait, the Transfiguration and the risen Lord appearing among the disciples can share recognizable features without sharing lighting, pose or costume. These are distinct artistic studies. Record artistic interpretation separately from what Scripture states. Mark retains personal review of the depiction of Jesus. Permission to portray a subject does not itself start a paid job, approve a likeness or publish an image.
+
+### Earlier earthly-ministry proposal
+
+The clarification above supersedes the earlier inference about production style. The original portrait and its review requirement remain intact.
 
 On December 31, 2026 Mark requested an earthly-ministry portrait draft of Jesus Christ for his personal review. Use Luke 3:23 for the approximate age and distinguish artistic choices from scriptural description. Keep the explicit personal review flag throughout export. Do not infer any other age, approval, use as a parent reference or permission to render or publish. Leave the production style and worker unchanged.

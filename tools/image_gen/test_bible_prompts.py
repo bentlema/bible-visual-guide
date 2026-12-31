@@ -67,9 +67,9 @@ class ResearchTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             bible.check_anchor({**row, "later": []}, {"Re 1:9": "I John"})
 
-    def test_ministry_scope_cannot_expand_implicitly(self):
+    def test_ministry_portrait_remains_distinct_from_event_studies(self):
         row = {
-            "id": bible.MINISTRY,
+            "id": bible.JESUS,
             "name": "Jesus Christ",
             "kind": "named",
             "ref": "Mt 3:13",
@@ -90,6 +90,45 @@ class ResearchTests(unittest.TestCase):
         ]:
             with self.assertRaises(ValueError):
                 bible.check_anchor({**row, **changes}, refs)
+
+    def test_personal_scenes_require_evidence_and_cannot_grant_release(self):
+        row = {
+            "id": bible.JESUS,
+            "name": "Jesus Christ",
+            "kind": "named",
+            "ref": "Mt 3:13",
+            "wording": "Jesus",
+            "detail": "Plain wool at the shoulders.",
+            "stage": "adult",
+            "scope": "earthly-ministry",
+            "review_authority": "owner-only",
+            "art_ref": "Lu 3:23",
+        }
+        refs = {
+            "Mt 3:13": "Then cometh Jesus",
+            "Lu 3:23": "And Jesus himself",
+            "Mt 17:2": "And was transfigured before them",
+        }
+        example = {
+            "scope": "transfiguration",
+            "ref": "Mt 17:2",
+            "wording": "transfigured",
+            "other": [],
+            "title": "The Transfiguration",
+            "facts": "He was transfigured.",
+            "staging": "Mountain slope.",
+            "detail": "Show one moment.",
+        }
+        bible.check_anchor({**row, "scene_studies": [example]}, refs)
+        for studies in [
+            [example, example],
+            [{**example, "scope": "earthly-ministry"}],
+            [{**example, "render_authorized": True}],
+            [{**example, "wording": "unsupported"}],
+            [{**example, "other": ["Mt 99:1"]}],
+        ]:
+            with self.assertRaises(ValueError):
+                bible.check_anchor({**row, "scene_studies": studies}, refs)
 
     def test_source_rejects_changed_edition(self):
         with self.assertRaises(ValueError):
@@ -183,7 +222,7 @@ class CompleteEditionTests(unittest.TestCase):
         )
 
     def test_ministry_is_a_personal_draft_only(self):
-        person = self.people[bible.MINISTRY]
+        person = self.people[bible.JESUS]
         self.assertEqual("owner-review-only", person["state"])
         self.assertFalse(person.get("later_frontal") or person["portraits"])
         f = person["frontal"]
@@ -200,10 +239,43 @@ class CompleteEditionTests(unittest.TestCase):
         self.assertIn("about thirty", f["prompt"])
         self.assertFalse(
             any(
-                bible.MINISTRY in (p["frontal"] or {}).get("parents", {}).values()
+                bible.JESUS in (p["frontal"] or {}).get("parents", {}).values()
                 for p in self.people.values()
             )
         )
+
+    def test_two_events_same_person_and_no_authority_to_dispatch(self):
+        p = self.people[bible.JESUS]
+        self.assertTrue(p["frontal"]["depiction_permitted"])
+        events = {s["scope"]: s for s in p["scene_studies"]}
+        self.assertEqual(set(events), {"transfiguration", "post-resurrection"})
+        self.assertIn("Matthew 17:2", events["transfiguration"]["anchors"])
+        self.assertIn("shine like the sun", events["transfiguration"]["prompt"])
+        self.assertIn("John 20:19", events["post-resurrection"]["anchors"])
+        self.assertIn("doors", events["post-resurrection"]["prompt"])
+        self.assertEqual(2, len({s["prompt_sha256"] for s in events.values()}))
+        for scene in events.values():
+            self.assertTrue(scene["depiction_permitted"])
+            self.assertEqual("owner-only", scene["review_authority"])
+            self.assertFalse(
+                scene["render_authorized"]
+                or scene["publication_authorized"]
+                or scene["family_use_authorized"]
+            )
+            self.assertEqual(
+                p["frontal"]["prompt_sha256"], scene["portrait_draft_sha256"]
+            )
+            self.assertEqual(
+                sha256(scene["prompt"].encode()).hexdigest(), scene["prompt_sha256"]
+            )
+            self.assertNotIn("without a supernatural glow", scene["prompt"])
+            self.assertNotIn(bible.guide.FRONT_VIEW, scene["prompt"])
+            self.assertEqual(
+                "art-direction/styles/visual-bible/v2.json", scene["style_profile"]
+            )
+        profile = bible.ROOT / bible.SCENE_STYLE
+        self.assertIn("visible divine figure", profile.with_name("v1.json").read_text())
+        self.assertNotIn("visible divine figure", profile.read_text())
 
     def test_unique_eye_level_prompts(self):
         hashes = set()

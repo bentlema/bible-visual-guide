@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "style_id": "visual-bible",
+  "version": 2,
+  "basis": "December 31, 2026 owner clarification on depictions of divine figures. Retain the watercolor and engraved-pen treatment of v1.",
+  "medium": "traditional transparent watercolor with fine brown engraved-pen hatching",
+  "surface": "warm ivory paper with restrained paper highlights",
+  "palette": [
+    "muted ochre",
+    "olive",
+    "umber",
+    "amber",
+    "slate-blue"
+  ],
+  "composition": "one horizontal 16:9 illustration, natural anatomy, quiet human scale, crisp focal details and softened distant forms",
+  "light": "Choose light for the specific passage. Preserve the brilliance of raiment or a shining face where Scripture describes it.",
+  "exclusions": [
+    "lettering",
+    "border",
+    "watermark",
+    "modern objects",
+    "graphic violence"
+  ],
+  "reference_policy": "Use the applicable study permissions and accepted likeness pins for any reference images. A style selection grants no permission to transmit images.",
+  "divine_figures": "Permitted. Distinguish what the passage describes from artistic interpretation. Mark personally reviews depictions of Jesus Christ."
+}

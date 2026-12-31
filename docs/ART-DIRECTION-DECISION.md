@@ -26,3 +26,7 @@ The initial data contract is documented in art-direction/README.md. Versioned st
 ## Acceptance and limits
 
 The owner approved this design and implementation. The active two-scene pilot still has its existing review/owner-acceptance boundary; this ADR authorizes metadata work, not extra image calls, revisions to accepted paintings or a new production batch. Native-tool restrictions, exact original preservation, safe publication and finite queue budget remain in effect. The proposed longer flowing white hair is an example of a future Noah profile revision, not an already approved change to the pilot's appearance. 
+
+## December 31, 2026 · Depicting divine figures
+
+Mark permits depictions of divine figures, including Jesus Christ at the Transfiguration and after His resurrection. Use [the second collection style](../art-direction/styles/visual-bible/v2.json) when drafting new scenes. Preserve v1 for historical pins. Follow the [current decision on depictions of Jesus](architecture/decisions.md#divine-figures-and-the-depiction-of-jesus) for personal review and continuity.

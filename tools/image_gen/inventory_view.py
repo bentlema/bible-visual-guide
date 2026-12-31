@@ -162,7 +162,7 @@ function show(p){
     return;
   }
   if(p.role && p.role!=='returning') add(el,'p',({named:'Named person',unnamed:'Unnamed individual',parable:'Teaching or parable role'})[p.role],'sub');
-  if(p.state==='owner-review-only') field(el,'Earthly ministry',p.frontal.note);
+  if(p.state==='owner-review-only') field(el,'Personal review',p.frontal.note);
   if(p.state==='held') add(el,'p','On hold. Preserve the existing versions and check the hold before reuse.');
   if(p.state==='escalated') add(el,'p','Owner review requested. Check the original painting and the reviewer’s findings.');
   const dependents=rows.filter(r=>r.state==='deferred' && Object.values(r.frontal?.parents||{}).includes(p.id));
@@ -189,7 +189,7 @@ function show(p){
   }
   if(p.superseded_draft) prompt(el,'Previous brief · never submitted',p.superseded_draft);
   const draft=add(el,'section','','draft'), f=p.frontal;
-  add(draft,'h3','Frontal reference brief');
+  add(draft,'h3',f?.scope==='earthly-ministry'?'Earthly ministry · frontal portrait':'Frontal reference brief');
   if(f){
     add(draft,'p',[title(f.stage),f.reference].filter(Boolean).join(' · '),'sub');
     if(Object.keys(f.parents).length){
@@ -211,6 +211,14 @@ function show(p){
     if(f.editorial_note) field(draft,'Scripture and art direction',f.editorial_note);
     if(f.note && p.state!=='owner-review-only') add(draft,'p',f.note);
     prompt(draft,'Proposed prompt',f.prompt,true);
+    for(const scene of p.scene_studies||[]){
+      const more=add(el,'section','','draft');
+      add(more,'h3',scene.title);
+      add(more,'p','Scene proposal · Personal review · '+scene.anchors.join(' · '),'sub');
+      field(more,'Scripture',scene.facts);
+      field(more,'Art direction',scene.staging);
+      prompt(more,'Proposed scene prompt',scene.prompt);
+    }
     for(const b of p.later_frontal||[]){
       const more=add(el,'section','','draft');
       add(more,'h3','Additional study · '+title(b.stage));
@@ -242,7 +250,7 @@ function filter(){
     }else if(filterView && pose!==filterView) return false;
     const anchors=[...(p.anchors||[]),...(p.registry_anchors||[]),p.frontal?.reference,...(p.later_frontal||[]).map(f=>f.reference)].filter(Boolean);
     if(verseQuery && !anchors.some(a=>normalize(a)===terms.join(' '))) return false;
-    const names=normalize([p.name,p.id,...p.aliases,...anchors].join(' '));
+    const names=normalize([p.name,p.id,...p.aliases,...(p.scene_studies||[]).flatMap(s=>[s.title,s.scope]),...anchors].join(' '));
     const pick=$('book').value;
     const inBook=pick==='samuel-context'?(book(p)==='1-samuel'||p.samuel_occurrences):(!pick||book(p)===pick||p.lookup_books?.includes(pick)||(pick==='1-samuel'&&p.samuel_occurrences));
     return inBook && (!$('status').value||p.state===$('status').value)

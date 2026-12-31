@@ -38,7 +38,8 @@ flowchart TD
     Canon["Draft sources through Revelation"] --> Check{"Identity or depiction unresolved?"}
     Check -->|Yes| Questions["Keep an open question"]
     Questions --> Index
-    Draft -->|Earthly ministry of Jesus| Personal["Mark alone reviews the proposal"]
+    Draft -->|Jesus Christ| Personal["Mark reviews the portrait and scenes"]
+    Events["Passage and scene style v2"] --> Personal
     Personal --> Index
     Check -->|No| People
     People --> Gate{"Hold or age unresolved?"}
@@ -50,6 +51,8 @@ flowchart TD
     Notes["Optional verified notes"] --> Details
     Details --> Index
 ```
+
+Diagram review — December 31, 2026. Added the passage-specific scene path for Jesus Christ. The local browser shows the portrait and two scenes for Mark’s review. The [private render diagrams](https://github.com/bentlema/terraform/tree/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render) still show the same queues, workers and release controls. No dispatch path connects to this editorial decision.
 
 Diagram review — December 31, 2026. Checked the earlier register path and the [private deployment diagrams](https://github.com/bentlema/terraform/tree/2412c73c0b93eb520216eb6ccf7a14a34a8360ad/aws/render) for the book filter correction. Following returning profiles to their existing keys only changes local search. The inventory, stage and release diagrams still apply.
 
