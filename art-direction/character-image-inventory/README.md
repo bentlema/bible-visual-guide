@@ -4,7 +4,24 @@
 
 The [selector](../../tools/image_gen/portrait_selection.py) attaches approved_revisions and preferred_portraits to reconciled characters in both inventory exports. The latter maps stage/slot to a logical asset ID. The browser displays the current choice first and uses it for status and view filters. The original state, portraits, historical counts and brief bindings remain the dated source. Use resolve(person, stage, slot, pin) for exact historical lookups. Omit pin to choose an approved default. A hold suppresses default selection. Always recheck current rights and holds before reuse.
 
-The first three owner revisions come from [Option B](https://github.com/bentlema/bible-visual-guide/issues/76#issuecomment-8267739529). For subsequent revisions, verify the private owner manifest, identity, exact S3 versions, content hashes and predecessor chain, then register only reviewed metadata in REGISTER. Rebuild both exports. Selection is automatic for registered revisions. There is no bucket scan or automatic trust of an upload. Never expose private version IDs or signed URLs in Git.
+The first three revisions are [Option B](https://github.com/bentlema/bible-visual-guide/issues/76#issuecomment-8267739529). REGISTER is the offline baseline. The S3 path discovers additional approved primary revisions automatically without edits to the register.
+
+## S3 discovery
+
+Use Python 3.12 with boto3 in the private operator environment. Set GUIDE_INVENTORY_AWS_ACCOUNT to the expected account ID before running either character_inventory.py or bible_prompts.py. An unset variable explicitly retains the offline behavior. When configured, a failed AWS check stops the export. Never fall back silently.
+
+For repeated refresh of a trusted private JSON export, use one dedicated output directory per inventory. Run from a trusted checkout. Keep the source separate from the output.
+
+```bash
+export GUIDE_INVENTORY_AWS_ACCOUNT="$(cat "$TERRAFORM_CHECKOUT/aws/account-id")"
+"$PY" -I -B tools/image_gen/inventory_refresh.py "$SOURCE_JSON" "$PRIVATE_DIR" --interval 900
+```
+
+Omit the interval for a single pass. This foreground process runs until stopped or a failure occurs. Open current/inventory.html again to see changes. The matching JSON and prior content-addressed snapshots stay in the private directory. On failure inspect evidence before restarting. Keep the last snapshot for comparison only. No scheduler, cloud write, automatic approval or worker change.
+
+The trusted input is the operator-controlled approved prefix in the existing Oregon archive. Restrict write access to trusted approval producers. A declared owner name alone is not proof of identity. Read access needs bucket versioning status, version listing for that prefix, exact version reads and consistent ledger GetItem reads. Preserve private credentials, object keys and version IDs outside Git.
+
+The reader requires an owner-approved manifest in the existing Option B schema. Stage-specific primary revisions begin with a recorded v001 job. Ordered chains must match predecessor key, version, bytes and digest. New PNGs without a completed manifest remain invisible. Verify the manifest body checksum and each pinned S3 image checksum via metadata. Check ledger holds, collisions and changed reads before accepting a batch. Duplicate versions, delete markers, unsupported manifests and missing evidence stop refresh. Scans are checked twice, without a transactional snapshot. Review rights and holds again before any downstream use.
 
 ## Bible-wide prompt pass
 

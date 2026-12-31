@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## S3 inventory sync · December 31, 2026
+
+[Production inventory refresh](../art-direction/character-image-inventory/README.md#s3-discovery) discovers approved revisions when configured. Live evidence for the three Judges jobs and their v002 images was checked through AWS Core. Local replay refreshed both private exports with the original 630 lookups preserved. No persistent host or scheduler was started. Preserve the independent v001 review and worker gates.
+
 ## Preferred family portraits
 
 The inventory now prefers the approved adult primary v002 portraits of Manoah, Samson and Manoah’s wife. Option B was owner-approved. All three S3 version checksums and the approval manifest checksum matched on December 31. No identity holds or competing v002 worker jobs were found. Earlier instructions about pending Samson review apply to v001. Keep the historical review tool, scene references and worker input pins unchanged. See [selection](../art-direction/character-image-inventory/README.md#preferred-portraits).

@@ -314,7 +314,7 @@ function filter(){
   list.scrollTop=current?current.offsetTop-list.firstElementChild.offsetTop:0;
   show(selected);
 }
-$('stamp').textContent='Production snapshot · '+catalog.as_of+(people.some(p=>p.current)?' · Includes owner revisions through Dec 31, 2026':'');
+$('stamp').textContent='Production snapshot · '+catalog.as_of+(catalog.approval_source==='verified-s3'?' · S3 approvals synchronized':people.some(p=>p.current)?' · Offline approvals':'');
 $('coverage').textContent='Through '+(catalog.through_book||'Ruth')+' · '+catalog.chapters_reviewed+'/929 OT chapters · ';
 if(catalog.books){
   document.title='Bible portrait prompts · Visual Bible Guide';

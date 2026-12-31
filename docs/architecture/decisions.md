@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## S3 inventory reconciliation
+
+Use read-only approved-prefix discovery for configured builds and retain the reviewed baseline offline. Refresh a private copy after complete verification. Preserve immutable assets, explicit references and recorded decisions. No inventory choice confers release authority. See [refresh](../../art-direction/character-image-inventory/README.md#s3-discovery).
+
 ## Inventory defaults
 
 An unpinned lookup selects the highest approved revision within the exact person, stage and slot of a reconciled series. An explicit ID resolves exactly or fails. Preserve the historical ledger, including escalations. A display choice grants no release. See [selection](../../art-direction/character-image-inventory/README.md#preferred-portraits).

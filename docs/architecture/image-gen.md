@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Private inventory synchronization
+
+[Discovery](../../art-direction/character-image-inventory/README.md#s3-discovery) runs in the operator environment. The inventory flow distinguishes offline metadata from verified S3 revisions.
+
+Diagram review — Checked the three existing Terraform SVGs and worker and production flows. Updated the inventory Mermaid flow for read-only discovery and private snapshot refresh. No deployed roles, dashboard endpoints, queues or release paths changed.
+
 ## Owner-approved inventory revisions
 
 [Preferred portraits](../../art-direction/character-image-inventory/README.md#preferred-portraits) are a display projection. Historical worker receipts and reference IDs remain fixed.
@@ -56,7 +62,9 @@ flowchart TD
     Versions --> Details["Keep observations separate from requested views"]
     Notes["Optional verified notes"] --> Details
     Details --> Index
-    OwnerRevisions[Verified owner revisions] --> Defaults[Select within stage and slot]
+    Archive[Approved S3 manifests] --> VerifyInventory[Verify pins and ledger holds]
+    VerifyInventory --> Defaults[Select within stage and slot]
+    OwnerRevisions[Offline register] --> Defaults
     Defaults --> Index
 ```
 

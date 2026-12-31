@@ -13,7 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 import guide_history as history
 import guide_intake as guide
 import inventory_view
-import portrait_selection
+import revision_sync
 import judges_intake as judges
 import judges_remaining as family
 import portrait_evidence as evidence
@@ -580,10 +580,11 @@ def compile_catalog(root, notes=None):
         },
         "Reconcile the dated inventory against the next production readback",
     )
-    portrait_selection.index(rows)
+    revision_sync.apply(rows)
     return {
         "schema_version": 1,
         "as_of": AS_OF,
+        "approval_source": "verified-s3" if "GUIDE_INVENTORY_AWS_ACCOUNT" in os.environ else "offline",
         "history_sha256": REVIEWED,
         "render_authorized": False,
         "publication_authorized": False,

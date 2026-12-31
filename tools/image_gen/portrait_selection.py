@@ -49,11 +49,11 @@ def resolve(person, stage, slot, pin=None):
                key=lambda v: v["asset_id"], default=None)
 
 
-def index(rows):
+def index(rows, register=REGISTER):
     """Validate the complete reviewed register before attaching any display choices."""
     people = {p["id"]: p for p in rows}
     staged = {}
-    for entry in sorted(REGISTER, key=lambda v: v["asset_id"]):
+    for entry in sorted(register, key=lambda v: v["asset_id"]):
         person, suffix = entry["asset_id"].split("/portraits/")
         stage, slot, version = suffix.split("/")
         if (person not in people or entry["decision"] != "approved"
