@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Image generation providers · December 31, 2026
+
+Mark requested [interchangeable image generation providers](https://github.com/bentlema/bible-visual-guide/issues/74) as a future extension independent of storage. Keep vendor-specific fields inside adapters and distinguish service from model. Preserve the current renderer as the first integration. Check worker limits, model capabilities and permission to transmit references before dispatch. Changing services requires explicit selection and must preserve provenance, review and spending controls. No implementation or vendor has been approved.
+
 [Engineering guide](README.md) · [Archived procedures](../archive/README.md)
 
 These are the consequences of the current design as of December 22, 2026. The linked records provide the underlying evidence.
