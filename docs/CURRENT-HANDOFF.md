@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## December 31, 2026 · Judges 06 owner review
+
+Mark approved the [eight exact versions](REVIEW-BACKLOG.md) from Jabin through the young man of Succoth. Eight other escalations from the last report remain outside this file. Verify private pins and live ledger state before applying the votes. No AWS write or publication occurred here.
+
 ## December 31, 2026 · Character image inventory and next release
 
 The [first inventory](../art-direction/character-image-inventory/README.md) indexes 677 people or held identities, 630 portrait versions and 641 new straight-on briefs through Ruth. The [private, offline export](../tools/image_gen/character_inventory.py) separates requested poses from observations. The 620 people with paintings need a view check before any extra purchase. Preserve the approved versions, earlier prompts and current holds. No new artwork, ledger changes, publication or release occurred during the audit.
