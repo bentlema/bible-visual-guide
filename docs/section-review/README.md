@@ -1,5 +1,14 @@
 # Section review through Revelation
 
+## Matthew · Editorial checkpoint
+
+[142 drafts](matthew.txt) span 28 chapters. None of 100 local entries has a selected primary in the checked projection. 141 sections carry holds. The report of the watch in 28:11–15 uses no individual cast. Combined totals are 194 matches, 1,426 holds and 1,537 without assigned portraits. The [stage register](family-review.json) separates the birth and young child from the ministry portrait. Do not date the visit by the limit in Herod’s order.
+
+* Compare Matthew 1:2–6 with Genesis 38, Ruth 4:18–22 and 1 Chronicles 2. Keep Rachab under review 14. Compare 1:8,11 with 1 Chronicles 3:11–16. Preserve Joram to Ozias and Josias to Jechonias as descent across omitted names. Check 1:12 against 1 Chronicles 3:17–19 and Ezra 3:2. Retain the stated sequence without deciding the Pedaiah question. Compare Jacob and Heli when reviewing Luke 3:23. Keep the three groups of fourteen in Matthew’s order.
+* Matthew 1:16,18–25 supports Joseph as Mary’s husband and the one who names Jesus. Only Mary receives a direct parental edge here. Record the four brethren of 13:55 without calculating common parents. Do not conflate either pair of Jameses or Simons, Herod of chapter 2 and the tetrarch of chapter 14, or the two Josephs. Keep the other Mary of 27:61 and 28:1 unassigned pending comparison.
+* Preserve two men in 8:28 and two in 20:30. Review the missing companion designs against Mark and Luke. Keep the roof detail out of 9:2. Preserve five loaves and twelve baskets in 14:17–21 and seven loaves and seven baskets in 15:34–38. Distinguish instructions in 17:27 from fulfilment. Retain Matthew’s attribution in 27:9–10 alongside Zechariah 11:12–13 for later review.
+* Reader PR 53 includes all 100 Matthew entries among 113 endpoints. Parable families stay outside literal ancestry. Future work includes the remaining unnamed actors, parallel Gospel reconciliation, and stage and likeness review before rendering.
+
 ## Hosea through Malachi · Editorial checkpoint
 
 | Book | Chapters | Verses | Drafts |
