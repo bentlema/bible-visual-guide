@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Micah’s message and its later readers · January 1, 2027
+
+Follow all 22 sections of Micah. Jeremiah 26:16–19 places the elders’ quotation of Micah 3:12 inside the debate over Jeremiah. Compare Micah 4:1–5 with Isaiah 2:1–5. Keep Bethlehem Ephratah and the thousands of Judah in Micah 5:2 alongside Matthew 2:6 and its princes of Juda. Preserve both passages’ wording.
+
+Micah 6:4–5 uses existing portrait matches. Separate Moses and Aaron’s nighttime summons from Miriam at the sea. Leave Balak and Balaam behind before tracing Israel from Shittim through Jordan to Gilgal. Compare the closing oath with Genesis 22, 28 and 35. No new casting or approval decisions.
+
+Nine descriptions revised. The reader indexed 3,992 directions across 1,996 links. All 88 new directions passed simulated navigation, focus and scroll checks.
+
 ## Judges release recheck
 
 A consistent ledger read verified 29 recorded originals with owner revision decisions and no successor job, decision or attempt records for their planned v002 IDs. All four workers still match the original Guide package a03ca03073b69121d28fac0b2378a18232d292cdfeae19feef94b7720f63c88a. No release or budget change. Keep the Terraform and review route checks pending.
