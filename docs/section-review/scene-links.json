@@ -2604,5 +2604,22 @@
   ["Luke 17:22-37", "recalls", "Genesis 19:23-29"],
   ["Luke 17:22-37", "parallel", "Matthew 24:36-44"],
   ["Luke 17:22-37", "parallel", "Matthew 24:15-28"],
-  ["Luke 17:22-37", "parallel", "Mark 13:14-23"]
+  ["Luke 17:22-37", "parallel", "Mark 13:14-23"],
+  ["Matthew 25:14-30", "continues", "Matthew 25:1-13"],
+  ["Matthew 25:31-46", "continues", "Matthew 25:14-30"],
+  ["Matthew 26:1-5", "continues", "Matthew 25:31-46"],
+  ["Matthew 26:6-13", "continues", "Matthew 26:1-5"],
+  ["Matthew 26:14-16", "continues", "Matthew 26:6-13"],
+  ["Matthew 26:17-25", "continues", "Matthew 26:14-16"],
+  ["Mark 14:10-16", "continues", "Mark 14:1-9"],
+  ["Mark 14:17-26", "continues", "Mark 14:10-16"],
+  ["Luke 22:7-13", "continues", "Luke 22:1-6"],
+  ["Luke 22:14-23", "continues", "Luke 22:7-13"],
+  ["Matthew 26:6-13", "recalls", "Deuteronomy 15:1-11"],
+  ["Mark 14:1-9", "recalls", "Deuteronomy 15:1-11"],
+  ["John 12:1-8", "recalls", "Deuteronomy 15:1-11"],
+  ["John 12:1-8", "recalls", "John 11:1-6"],
+  ["Matthew 26:17-25", "recalls", "Exodus 12:1-14"],
+  ["Mark 14:10-16", "recalls", "Exodus 12:1-14"],
+  ["Luke 22:7-13", "recalls", "Exodus 12:1-14"]
 ]
