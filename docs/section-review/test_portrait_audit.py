@@ -1,10 +1,29 @@
 """Synthetic cases for the private roster audit."""
 import unittest
 from unittest.mock import Mock
-from portrait_audit import review_candidates, check_findings, check_routes, summarize
+from portrait_audit import check_guidance, review_candidates, check_findings, check_routes, summarize
 
 
 class PortraitAuditTests(unittest.TestCase):
+    def test_guidance_does_not_supply_a_prompt(self):
+        pce = Mock()
+        pce.read_bytes.return_value = b"Ge 10:4 Kittim, and Dodanim.\n1Ch 1:7 Kittim, and Dodanim.\n"
+        key = "genesis/kittim"
+        entry = dict(id=key, treatment="Lettering only", note="Keep the label.",
+                     reference="Genesis 10:4 and 1 Chronicles 1:7")
+        rows = [dict(id=key), dict(id="genesis/other")]
+        result = check_guidance([entry], rows, [], {}, pce)
+        self.assertEqual(result["missing_without_guidance"], 1)
+        self.assertEqual(result["missing_by_treatment"], {"Lettering only": 1})
+        with self.assertRaises(ValueError):
+            check_guidance([entry], rows, [], {"Genesis": [[10, 1, 5, "", [key], []]]}, pce)
+        with self.assertRaises(ValueError):
+            check_guidance([entry, entry], rows, [], {}, pce)
+        with self.assertRaises(ValueError):
+            check_guidance([dict(entry, id="genesis/other")], rows, [], {}, pce)
+        rows[0]["frontal"] = {"prompt_sha256": "sample"}
+        self.assertEqual(check_guidance([entry], rows, [], {}, pce)["guided_with_prompt"], 1)
+
     def test_reference_overlap(self):
         rows = [{"id": "a", "anchors": ["John 1:2", "John 1:3"],
                  "registry_anchors": ["John 1:2"]},

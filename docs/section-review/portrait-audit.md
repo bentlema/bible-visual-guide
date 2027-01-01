@@ -27,6 +27,8 @@ See [stage and question review](stage-question-review.md) for the reason 90 sect
 
 ## All 35 missing prompts
 
+The [guidance register](portrait-guidance.json) pairs the snapshot gaps with the [dashboard guidance](https://github.com/bentlema/terraform/pull/107). See the [KJV findings](lettering-review.md) before changing a lettering treatment. No note supplies a portrait, authorizes a render or removes a production hold.
+
 The [study register](family-review.json) now covers the eight held people used in eleven drafts. The eldest servant spans Genesis 24. Abimelech, Phichol, Judith and Bashemath daughter of Elon occur in chapter 26. Mahalath appears in 28:6–9 and the interpreter in 42:18–24. Keep the Hebrew struck in Exodus 2:11 distinct in staging from the next day’s dispute. An identity study cannot authorize a new face.
 
 The other fifteen conditional roles cover the man in Lamech’s speech, Esau’s wife names, the repeated Anah and Dishon listings, Timna, the duke names, Zerah of Bozrah, Hur in Bezaleel’s lineage and Zur of Midian. Compare the proposed alternatives before choosing any individual reference.

@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[KJV lettering review](lettering-review.md) and [guidance register](portrait-guidance.json) cover 35 snapshot gaps. Compare reader notes when updating the register.
+
 [Royal lists and portrait exceptions](portrait-audit.md) records the remaining 14 selected studies outside drafts and preserves the existing review holds.
 
 [Levite and inheritance review](portrait-audit.md) aligns family registers, census order and both inheritance petitions.
