@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Follow Paul from Philippi to Athens and trace the companions to Corinth · January 1, 2027
+
+Acts 16:40 names Lydia’s house. Keep her portrait at the river without requiring her presence at the farewell. Paul calls to the keeper before both prisoners teach. Jason and other brethren are taken before the rulers when the search fails. The escort carries instructions for Silas and Timothy from Athens. Show their arrival from Macedonia at Corinth in Acts 18:5.
+
+[Graph #250](https://github.com/bentlema/terraform/pull/250) merged. Live deployment remains unverified. Local cast and section-link tests passed with 2,793 pairs across 2,031 anchors. No rendering or approval changes.
+
 ## Trace the return journey and the Antioch letter in Acts 13–15 · January 1, 2027
 
 Trace the return through Iconium and Pisidian Antioch, then Perga and the sending church in Antioch. Distinguish the threatened stoning at Iconium from the later attack at Lystra. Connect the letter with the question raised in Antioch and preserve Silas’s decision in Acts 15:34.
