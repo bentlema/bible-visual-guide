@@ -134,6 +134,8 @@ class ParallelRegisters(unittest.TestCase):
         self.gen = read("genesis")
         self.chr = read("1-chronicles")
         self.chr2 = read("2-chronicles")
+        self.luke = read("luke")
+        self.daniel = read("daniel")
         self.ru = read("ruth")
         self.ex = read("exodus")
         self.lev = read("leviticus")
@@ -288,6 +290,20 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:5-9"], [samson, father, "judges/wife-of-manoah", bride])
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
+
+    def test_priestly_service_and_announcements(self):
+        self.assertEqual(self.chr["24:7-19"], ["exodus/aaron"])
+        self.assertIn("exodus/aaron", self.luke["1:5-17"])
+        self.assertNotIn("1-chronicles/abijah-1-chronicles-24-10", self.luke["1:5-17"])
+        for ref in ("8:15-19", "9:20-23"):
+            self.assertIn("daniel/gabriel", self.daniel[ref])
+        for ref in ("1:5-17", "1:18-25", "1:26-38"):
+            self.assertIn("daniel/gabriel", self.luke[ref])
+        self.assertEqual(self.luke["1:57-66"], [
+            "luke/zacharias-father-of-john-the-baptist",
+            "luke/elisabeth-mother-of-john-the-baptist",
+            "matthew/john-the-baptist",
+        ])
 
     def test_music_gates_and_treasures(self):
         leaders = self.chr["25:6-8"]

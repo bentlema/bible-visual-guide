@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 629 have matching tracked cast, 2,176 have holds and 2,029 lack individual tokens. Among held drafts, 1,057 have just one outstanding identity. In 670 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 670 sections involve 142 distinct people.
+Of 4,834 drafts, 630 have matching tracked cast, 2,176 have holds and 2,028 lack individual tokens. Among held drafts, 1,057 have just one outstanding identity. In 670 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 670 sections involve 142 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,029 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,028 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -323,3 +323,26 @@ The [gatekeeper groups](https://github.com/bentlema/terraform/pull/133) distingu
 Compare 23:7–8 with 26:21–22. The former groups Jehiel, Zetham and Joel under Laadan. The latter places Zetham and Joel under Jehieli. Retain both readings for review before linking the generations. Use 23:15–17 and 26:24–25 to identify the two branches of Moses. Keep the treasurer Shebuel distinct from Heman’s son in 25:4. Keep Shelomith son of Zichri distinct from the Izharite in 23:18. Verse 28 names earlier donors without placing them together in the treasury.
 
 At Josiah’s Passover in 2 Chronicles 35:10–19, verse 15 attributes the order to earlier leaders. Compare 2 Chronicles 5:12 and 1 Chronicles 25:1–8. Reuse the three music portraits in a historical inset. The descendants of Asaph and the porters keep their stations while others bring their portions. The adult Josiah study remains on hold.
+
+## Priestly divisions and the announcement to Zacharias
+
+Use this lettering order from 1 Chronicles 24:7–18. Verse 19 supplies the ancestral heading of Aaron. Verses 4–6 give sixteen heads from Eleazar and eight from Ithamar without identifying the branch of every numbered lot.
+
+| Verse | First entry | Second entry |
+|---|---|---|
+| 7 | 1. Jehoiarib | 2. Jedaiah |
+| 8 | 3. Harim | 4. Seorim |
+| 9 | 5. Malchijah | 6. Mijamin |
+| 10 | 7. Hakkoz | 8. Abijah |
+| 11 | 9. Jeshua | 10. Shecaniah |
+| 12 | 11. Eliashib | 12. Jakim |
+| 13 | 13. Huppah | 14. Jeshebeab |
+| 14 | 15. Bilgah | 16. Immer |
+| 15 | 17. Hezir | 18. Aphses |
+| 16 | 19. Pethahiah | 20. Jehezekel |
+| 17 | 21. Jachin | 22. Gamul |
+| 18 | 23. Delaiah | 24. Maaziah |
+
+Compare Abijah in 24:10 with Abia in Luke 1:5. Keep the local spelling in each register. The course identifies Zacharias’s service. Luke 1:8–10 describes a separate drawing for incense duty. Leave the calendar date open. Elisabeth’s descent from Aaron is explicit. No intermediate generations are supplied. See [reader evidence](https://github.com/bentlema/terraform/pull/134).
+
+Daniel 8:16–18 and 9:21–23 link Gabriel’s two appearances. Luke 1:19 and 26 name the messenger in both announcements. Reuse the identity without extending it to the unnamed voice by Ulai or the unnamed angel in Matthew 1:20. Preserve the difference between the earlier questions and Gabriel’s responses. At Luke 1:57–66 retain the newborn hold, Elisabeth’s spoken choice and Zacharias’s written confirmation in that order.

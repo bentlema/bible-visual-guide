@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Priestly divisions](portrait-audit.md) — Preserve Abijah and Abia in their respective texts. Distinguish Elisabeth’s descent from Zacharias’s course.
+
 [Temple service](portrait-audit.md) — Use historical insets for music leaders at Josiah’s Passover. Retain the open Jeduthun count and Laadan genealogy questions.
 
 [Levite allotments](portrait-audit.md) — Keep ancestral portraits in the legend, distinguish the two Gershoms and retain the local city names.
@@ -46,7 +48,7 @@
 
 [Private reader export](scene-treatments.md) includes treatment labels. Use the compatible [packaging script](https://github.com/bentlema/terraform/pull/111) for new exports.
 
-[Scene treatments](scene-treatments.md) cover all 2,029 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
+[Scene treatments](scene-treatments.md) cover all 2,028 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
 
 [Prophetic review](scene-treatments.md) covers the Old Testament. Keep the three Ezekiel studies conditional.
 
