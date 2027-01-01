@@ -113,6 +113,32 @@ python3 -I -B tools/image_gen/judges_remaining.py "$D/history.json" "$D/judges-f
 
 Expect `deferred.json` with SHA-256 `5bdd5e7de2219b5cc4a5fb5c320f3659bbb0bea4c5e1c7778428e7d758109fbb`. It contains two ordered groups of five and one. The second contains Jephthah’s daughter. Both groups are unbound. Use a fresh plan to verify the unsent identities, approvals, holds, parent versions and spending authority before any release. Do not substitute this file for the completed operator's `waves.json` or restart those waves.
 
+## Working prompts after owner review
+
+Run from the project root with a new output path outside Git in the private work directory.
+
+```bash
+python3 -I -B tools/image_gen/judges_working.py "$D/judges-working.json"
+```
+
+Expected SHA-256 `cbd7a9bc4d63217cb77f85099b3a847b4150e6e96fed42dce162c61511140960`. Check the original ID, disposition, parent holds and passage before using any prompt. Recheck the current inventory even when the known parent hold list is empty. The compiler refuses to overwrite a file.
+
+The offline compiler prepares 41 front-facing working prompts from the sealed rosters. Explicit positive decisions protect the 11 approved originals. Preserve Samson v002 and the three matching preferred family selections. The other 29 are correction studies. The 24 without a known parent revision still need current evidence, identity and spending checks. Five have a direct parent hold.
+
+| Parent to correct first | Dependent study |
+|---|---|
+| Joash | Gideon |
+| Father of Abimelech’s mother | Abimelech’s mother |
+| Dodo | Puah |
+| Father of Samson’s Timnite wife | Samson’s Timnite wife |
+| Micah of mount Ephraim | Micah’s son |
+
+Verify the exact replacement before using a relative. Preserve historical prompts and votes. No new grant, queued work, billed call, asset version or distribution. The six deferred first portraits remain separate.
+
+Dashboard checkpoint — The January 1 dashboard release preserves the owner session across same-tab reloads until the original expiration. It excludes the exact 30 held IDs from current selection while retaining eligible history. Both deployed packages matched the verified release digest in the deployment check. See [dashboard source](https://github.com/bentlema/terraform/pull/205). Terraform adoption remains open.
+
+Diagram review — These offline working copies precede intake. They have no job, parent image binding or release authority. The existing queue and approval diagrams remain accurate.
+
 ## Through 1 Samuel
 
 Use the [book validator](samuel_intake.py) and [character inventory](../../art-direction/character-image-inventory/README.md#build-privately) to inspect 1 Samuel with the frozen history. The source [review](../../art-direction/character-registry/intake/README.md#1-samuel) and archived Ruth record stay distinct. In the offline browser choose **1 Samuel · all** to include earlier identities and **Multiple age briefs** to compare editorial stages. The age notes and desired family links are proposals. Recheck image versions, holds and owner or delegated authority before any future use.
