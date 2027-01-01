@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Review Solomon and the divided kingdom in 1 Kings · December 31, 2026
+
+The [section register](../section-review/README.md) adds 120 drafts covering all 816 verses in 22 chapters, seven portrait studies and ten proposed links. Totals across Leviticus through 1 Kings are 859 drafts, 223 chapters, 6,788 verses and 407 sections with tracked portrait holds. Six regression tests passed. [Reader PR 37](https://github.com/bentlema/terraform/pull/37) merged 202 evidence records with an unresolved parent in case 16. Live deployment awaits Terraform adoption. No rendering, approvals or inventory writes. Continue with 2 Kings and reconcile the earlier Genesis and Exodus material separately.
+
+Diagram review — Checked the offline audit against the pinned text and private inventory and traced the existing authenticated reader projection. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Complete the 2 Samuel section draft and distinguish the royal households · December 31, 2026
 
 [Section review](../section-review/README.md) now tracks 739 drafts across 201 chapters, 5,972 verses and eight whole books. 300 drafts carry a cast or stage hold. The 2 Samuel range is 112 sections over 695 verses. [Reader PR 36](https://github.com/bentlema/terraform/pull/36) merged 238 links including the Jashen review. All 238 have visible endpoints in the whole Bible fixture. Terraform rollout pending. The [supplement](../section-review/family-review.json) contains 37 proposed studies and 109 links, some now cross-referenced by the reader. Do not add counts together or promote provisional profiles. Continue 1 Kings and preserve legacy Genesis and Exodus studies for reconciliation.

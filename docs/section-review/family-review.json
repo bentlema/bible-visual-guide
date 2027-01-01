@@ -430,6 +430,77 @@
       ],
       "decision": "One provisional study for Shimeah and Shimea as David’s brother. Hold against Shammah and Shimma in 1 Samuel 17:13 and 1 Chronicles 2:13. No independent rendering while reconciliation is open.",
       "prompt": "Study an adult family resemblance through curved upper eyelids and a softly rounded chin. Give him a broader cheek line and deeper brown eyes than David, a close wavy beard and a plain flax mantle. Use no royal symbols. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-samuel/solomon-son-of-david",
+      "name": "Solomon late in the reign",
+      "stage": "older-adult",
+      "evidence": [
+        "1 Kings 11:4",
+        "1 Kings 11:42"
+      ],
+      "decision": "Keep the young king available for Gibeon. Review the timing of the levy retrospectively.",
+      "prompt": "Preserve the broad cheekbones, fine upper lids and hollow above the upper lip. Streak thick curls and a fuller beard with grey. Relax the lower cheeks, set a woven band above the brows and repeat muted blue and madder in a weightier mantle. Direct thoughtful gaze. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-kings/pharaoh-host-of-hadad",
+      "name": "Pharaoh who sheltered Hadad",
+      "stage": "adult",
+      "evidence": [
+        "1 Kings 11:17-22"
+      ],
+      "decision": "No forced identity with Solomon’s father in law.",
+      "prompt": "Mature Egyptian ruler with an elongated oval face, wide spaced brown eyes and a clean jaw. White folded linen at the shoulder and a restrained blue and ochre collar. Attentive gaze. No dynastic inscription. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-kings/benhadad-opponent-of-ahab",
+      "name": "Benhadad at Samaria and Aphek",
+      "stage": "adult",
+      "evidence": [
+        "1 Kings 20:1-34"
+      ],
+      "decision": "Hold possible overlap with the king of 15:18. No patronymic imported.",
+      "prompt": "Mature Syrian ruler with compact curls, a squared beard silver at the temples and a strong arch to the brows. Deep red mantle with narrow cream edging, simple cloth fillet, composed direct gaze. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-kings/servant-left-at-beersheba",
+      "name": "Servant left at Beersheba",
+      "stage": "adult",
+      "evidence": [
+        "1 Kings 19:3"
+      ],
+      "decision": "Continuity with the lookout on Carmel is open. Compare before rendering.",
+      "prompt": "Young adult traveller with dark curls escaping an ochre headcloth, fine jaw and straight brows. A coarse flax tunic and dusty brown wrap. Calm attentive face. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-kings/man-of-god-at-aphek",
+      "name": "Man of God before the second battle",
+      "stage": "adult",
+      "evidence": [
+        "1 Kings 20:28"
+      ],
+      "decision": "Do not assume a separate or identical speaker relative to 20:13,22.",
+      "prompt": "Lean mature messenger with a narrow nose, level brown eyes, close dark beard flecked with grey and natural waves. Undyed wool mantle with a russet edge. Quietly resolute expression. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-kings/naboth-witness-a",
+      "name": "Witness against Naboth A",
+      "stage": "adult",
+      "evidence": [
+        "1 Kings 21:10-13"
+      ],
+      "decision": "Letters distinguish two actors only. No assertion about their speaking order.",
+      "prompt": "Adult townsman of Jezreel. Rounded jaw, short tight curls, dark close beard and an unbleached tunic edged in clay red. Neutral forward gaze without caricature or signs of guilt. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-kings/naboth-witness-b",
+      "name": "Witness against Naboth B",
+      "stage": "adult",
+      "evidence": [
+        "1 Kings 21:10-13"
+      ],
+      "decision": "Letters distinguish two actors only. No assertion about their speaking order.",
+      "prompt": "Adult townsman of Jezreel. Long cheeks, receding wavy hair, narrow grey beard and a brown shoulder cloth over muted blue linen. Neutral forward gaze without caricature or signs of guilt. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
     }
   ],
   "people": {
@@ -686,7 +757,68 @@
     "DodoBethlehem": "2-samuel/dodo-of-bethlehem",
     "Shimeah": "2-samuel/shimeah-brother-of-david",
     "ElhananBethlehem": "2-samuel/elhanan-son-of-dodo",
-    "ShammahJesse": "1-samuel/shammah-son-of-jesse"
+    "ShammahJesse": "1-samuel/shammah-son-of-jesse",
+    "Abishag": "1-kings/abishag-the-shunammite",
+    "EgyptBride": "1-kings/the-daughter-of-pharaoh-married-to-solomon",
+    "ClaimOne": "1-kings/the-mother-who-first-spoke-before-solomon",
+    "ClaimTwo": "1-kings/the-second-claimant-before-solomon",
+    "LivingBaby": "1-kings/the-living-infant-in-solomons-judgment",
+    "Zabud": "1-kings/zabud",
+    "Ahishar": "1-kings/ahishar",
+    "Adoniram": "1-kings/adoniram",
+    "HiramSmith": "1-kings/hiram-the-craftsman-from-tyre",
+    "ShebaQueen": "1-kings/the-queen-of-sheba",
+    "HadadEdom": "1-kings/hadad-1-kings-11-14",
+    "Tahpenes": "1-kings/tahpenes",
+    "Genubath": "1-kings/genubath",
+    "Rezon": "1-kings/rezon",
+    "Jeroboam": "1-kings/jeroboam-son-of-nebat",
+    "Rehoboam": "1-kings/rehoboam-son-of-solomon",
+    "ShemaiahKing": "1-kings/shemaiah-1-kings-12-22",
+    "JudahMan": "1-kings/the-man-of-god-from-judah-who-spoke-at-bethel",
+    "OldBethel": "1-kings/the-old-prophet-of-bethel",
+    "JeroboamWife": "1-kings/the-wife-of-jeroboam-who-went-to-shiloh",
+    "NadabKing": "1-kings/nadab-1-kings-14-20",
+    "Shishak": "1-kings/shishak",
+    "Abijam": "1-kings/abijam",
+    "MaachahQueen": "1-kings/maachah-1-kings-15-2",
+    "Asa": "1-kings/asa-1-kings-15-8",
+    "Baasha": "1-kings/baasha",
+    "BenAsa": "1-kings/benhadad-1-kings-15-18",
+    "JehoshaphatKing": "1-kings/jehoshaphat-1-kings-15-24",
+    "JehuProphet": "1-kings/jehu-1-kings-16-1",
+    "ElahKing": "1-kings/elah-1-kings-16-6",
+    "ZimriKing": "1-kings/zimri-1-kings-16-9",
+    "Arza": "1-kings/arza",
+    "Omri": "1-kings/omri-1-kings-16-16",
+    "Tibni": "1-kings/tibni",
+    "Shemer": "1-kings/shemer",
+    "Ahab": "1-kings/ahab-son-of-omri",
+    "Jezebel": "1-kings/jezebel-daughter-of-ethbaal",
+    "Hiel": "1-kings/hiel",
+    "Elijah": "1-kings/elijah-the-tishbite",
+    "WidowZ": "1-kings/the-widow-of-zarephath",
+    "WidowSon": "1-kings/the-son-of-the-widow-of-zarephath",
+    "ObadiahHouse": "1-kings/obadiah-1-kings-18-3",
+    "CarmelServant": "1-kings/elijahs-servant-who-looked-toward-the-sea",
+    "MessengerJ": "1-kings/jezebels-messenger-to-elijah",
+    "Elisha": "1-kings/elisha-son-of-shaphat",
+    "ProphetFirst": "1-kings/the-prophet-who-counselled-ahab-before-the-first-battle",
+    "DisguisedProphet": "1-kings/the-prophet-who-confronted-ahab-in-disguise",
+    "Naboth": "1-kings/naboth-the-jezreelite",
+    "Micaiah": "1-kings/micaiah-son-of-imlah",
+    "ProphetOfficer": "1-kings/the-officer-sent-to-summon-micaiah",
+    "ZedekiahHorn": "1-kings/zedekiah-1-kings-22-11",
+    "ArcherAhab": "1-kings/the-archer-whose-arrow-struck-ahab",
+    "DriverAhab": "1-kings/ahabs-chariot-driver-at-ramothgilead",
+    "AhaziahKing": "1-kings/ahaziah-1-kings-22-40",
+    "SolomonOld": "2-samuel/solomon-son-of-david",
+    "HostEgypt": "1-kings/pharaoh-host-of-hadad",
+    "BenAhab": "1-kings/benhadad-opponent-of-ahab",
+    "BeershebaServant": "1-kings/servant-left-at-beersheba",
+    "PlainMessenger": "1-kings/man-of-god-at-aphek",
+    "WitnessOne": "1-kings/naboth-witness-a",
+    "WitnessTwo": "1-kings/naboth-witness-b"
   },
   "columns": [
     "subject",
@@ -1348,6 +1480,66 @@
       "parent_of",
       "WarriorJonathan",
       "2 Samuel 21:21"
+    ],
+    [
+      "HostEgypt",
+      "sheltered",
+      "HadadEdom",
+      "1 Kings 11:18-19"
+    ],
+    [
+      "HostEgypt",
+      "spouse_of",
+      "Tahpenes",
+      "1 Kings 11:19"
+    ],
+    [
+      "AhijahShilonite",
+      "prophesied_to",
+      "Jeroboam",
+      "1 Kings 11:29-39"
+    ],
+    [
+      "AhijahShilonite",
+      "prophesied_to",
+      "JeroboamWife",
+      "1 Kings 14:6-16"
+    ],
+    [
+      "BeershebaServant",
+      "served",
+      "Elijah",
+      "1 Kings 19:3"
+    ],
+    [
+      "BenAhab",
+      "fought_against",
+      "Ahab",
+      "1 Kings 20:1-21"
+    ],
+    [
+      "BenAhab",
+      "made_covenant_with",
+      "Ahab",
+      "1 Kings 20:34"
+    ],
+    [
+      "PlainMessenger",
+      "prophesied_to",
+      "Ahab",
+      "1 Kings 20:28"
+    ],
+    [
+      "WitnessOne",
+      "falsely_accused",
+      "Naboth",
+      "1 Kings 21:13"
+    ],
+    [
+      "WitnessTwo",
+      "falsely_accused",
+      "Naboth",
+      "1 Kings 21:13"
     ]
   ],
   "scene_reviews": {
@@ -1438,6 +1630,36 @@
       },
       "AbinadabSaul": {
         "31": "adult"
+      }
+    },
+    "1-kings": {
+      "DavidLast": {
+        "1-2": "older-adult"
+      },
+      "SolomonOld": {
+        "11": "older-adult"
+      },
+      "AhijahShilonite": {
+        "11": "adult",
+        "14": "older-adult"
+      },
+      "HostEgypt": {
+        "11": "adult"
+      },
+      "BenAhab": {
+        "20": "adult"
+      },
+      "BeershebaServant": {
+        "19": "adult"
+      },
+      "PlainMessenger": {
+        "20": "adult"
+      },
+      "WitnessOne": {
+        "21": "adult"
+      },
+      "WitnessTwo": {
+        "21": "adult"
       }
     }
   },
