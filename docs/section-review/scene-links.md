@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,029 reviewed section anchors with 2,762 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,031 reviewed section anchors with 2,771 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -623,3 +623,9 @@ Follow the selection of Matthias after the eleven gather. Leave the house at Pen
 Compare Acts 7:16 with Abraham’s purchase at Machpelah, Jacob’s field at Shechem, Jacob’s burial and Joseph’s burial. These reading links leave the differences in buyers, locations and subjects for review. Do not assign a common tomb. The age register already selects young Saul in Acts 7–8. Philip of the seven remains distinct from the apostle. Keep the treasurer’s confession in Acts 8:37.
 
 [Graph #246](https://github.com/bentlema/terraform/pull/246) merged. Live deployment remains unverified. Local checks covered 31,102 verse addresses across 4,834 sections, 2,762 link pairs, Philip’s cast assignments and 20 navigation directions for 10 new links. No approval or rendering changes.
+
+## Saul on the road and Peter in Joppa
+
+Keep the companions’ hearing and sight in the words of each account. Acts 26 describes the company falling and the Hebrew address. Acts 22 and 26 distinguish the mature speaker from his Damascus recollection. The baptizer remains unnamed. Compare Galatians without filling the interval in Acts with an invented itinerary. At Joppa Tabitha sits up before Peter gives her his hand.
+
+[Graph #247](https://github.com/bentlema/terraform/pull/247) merged. Live deployment remains unverified. Local checks covered 31,102 verse addresses across 4,834 sections, 2,771 link pairs, the Damascus cast and 18 navigation directions for nine new links. No approval or rendering changes.

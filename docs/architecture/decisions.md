@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Saul on the road and Peter in Joppa · January 1, 2027
+
+Keep the companions’ hearing and sight in the words of each account. Acts 26 describes the company falling and the Hebrew address. Acts 22 and 26 distinguish the mature speaker from his Damascus recollection. The baptizer remains unnamed. Compare Galatians without filling the interval in Acts with an invented itinerary. At Joppa Tabitha sits up before Peter gives her his hand.
+
+[Graph #247](https://github.com/bentlema/terraform/pull/247) merged. Live deployment remains unverified. Local checks covered 31,102 verse addresses across 4,834 sections, 2,771 link pairs, the Damascus cast and 18 navigation directions for nine new links. No approval or rendering changes.
+
 ## Stephen, Samaria and the road to Gaza · January 1, 2027
 
 Compare Acts 7:16 with Abraham’s purchase at Machpelah, Jacob’s field at Shechem, Jacob’s burial and Joseph’s burial. These reading links leave the differences in buyers, locations and subjects for review. Do not assign a common tomb. The age register already selects young Saul in Acts 7–8. Philip of the seven remains distinct from the apostle. Keep the treasurer’s confession in Acts 8:37.
