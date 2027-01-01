@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Nine family registers](portrait-audit.md) reconcile 96 sibling pairs and preserve the separate readings Tarea and Tahrea.
+
 [Editorial holds](portrait-audit.md#shared-citations-and-editorial-holds) cover 55 pairs. Review 297 further shared-parent candidates with differing evidence. Terraform #158 brings the graph to 6,317 links. Rerun the private projection on reconnection.
 
 [Family review](portrait-audit.md#unnamed-groups-and-repeated-names) covers eleven scene edits. Of 395 shared-parent candidates, 83 have identical evidence. Terraform #155–157 bring the graph to 6,274 links. Verify against refreshed private inputs when the executor reconnects.
