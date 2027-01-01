@@ -1399,6 +1399,28 @@
       ],
       "decision": "A role in Job’s account. No evidence identifies this person with any individual survivor in Job 1. Hold the study outside the active cast while the speaker describes the unanswered appeal.",
       "prompt": "An adult household servant with a broad nose, brown eyes beneath softly curved brows and short dark curls. A plain undyed tunic under a faded grey-brown wrap. Relaxed mouth and neutral expression, with no implication of contempt. One fully clothed subject, eye-level frontal head and shoulders, direct gaze. Rich watercolor over engraved ink on warm ivory paper, simple background, no text. Age, appearance and clothing are artistic decisions."
+    },
+    {
+      "id": "ecclesiastes/preacher-royal-voice",
+      "name": "The Preacher in the royal frame",
+      "stage": "adult",
+      "evidence": [
+        "Ecclesiastes 1:1",
+        "Ecclesiastes 1:12",
+        "Ecclesiastes 12:9"
+      ],
+      "decision": "A literary role pending comparison with Solomon. Never admit a second royal identity from the title alone. Review existing Solomon studies first.",
+      "prompt": "A mature man with a greying dark beard, softly furrowed forehead and a reflective expression. Fine linen with a dark woven border. No crown, insignia or identifying props. Single fully clothed subject, direct gaze and frontal head and shoulders at eye level. Rich watercolor over delicate engraved ink on warm ivory paper. Quiet plain background without lettering. Unstated appearance and clothing are artistic proposals."
+    },
+    {
+      "id": "song-of-solomon/beloved-in-the-description",
+      "name": "The beloved as described in the Song",
+      "stage": "adult",
+      "evidence": [
+        "Song of Solomon 5:9-16"
+      ],
+      "decision": "Hold the identification with Solomon open. Use only within the description. Do not infer a spouse or a family tree from the speaking parts.",
+      "prompt": "An adult man with a light, ruddy complexion and abundant bushy raven-black locks. Luminous eyes and a calm expression. Fully covered shoulders in a fine cream robe. Let the gold and garden comparisons inform the palette only. Single fully clothed subject, direct gaze and frontal head and shoulders at eye level. Rich watercolor over delicate engraved ink on warm ivory paper. Quiet plain background without lettering. Unstated appearance and clothing are artistic proposals."
     }
   ],
   "people": {
@@ -2812,7 +2834,9 @@
     "AridaiEsther": "esther/aridai",
     "VajezathaEsther": "esther/vajezatha",
     "ServantUz": "job/servant-in-jobs-lament",
-    "JabinJudgesPs": "judges/jabin-king-of-hazor-in-judges"
+    "JabinJudgesPs": "judges/jabin-king-of-hazor-in-judges",
+    "PreacherEc": "ecclesiastes/preacher-royal-voice",
+    "BelovedSong": "song-of-solomon/beloved-in-the-description"
   },
   "columns": [
     "subject",
@@ -4471,6 +4495,16 @@
       },
       "MosesFortyAc": {
         "2": "age-40"
+      }
+    },
+    "ecclesiastes": {
+      "PreacherEc": {
+        "1": "adult"
+      }
+    },
+    "song-of-solomon": {
+      "BelovedSong": {
+        "5": "adult"
       }
     }
   },

@@ -10,6 +10,32 @@ review = module_from_spec(spec)
 spec.loader.exec_module(review)
 
 
+class CanonTests(unittest.TestCase):
+    def test_complete_citation_index(self):
+        self.assertEqual(len(review.CODES), 66)
+        self.assertEqual(len(set(review.CODES.values())), 66)
+        self.assertEqual(review.CODES['Ecclesiastes'], 'Ec')
+        self.assertEqual(review.CODES['Song of Solomon'], 'Song')
+        self.assertEqual(review.CODES['1 Chronicles'], '1Ch')
+        self.assertEqual(review.CODES['Revelation'], 'Re')
+
+
+class JobCastTests(unittest.TestCase):
+    def test_rejects_a_later_daughter_in_the_earlier_household(self):
+        scenes = Path(__file__).with_name('job.txt').read_text(encoding='utf8').splitlines()
+        review.check_job_cast(scenes)
+        scenes[0] = scenes[0].replace(' | ', ' JemimaUz | ')
+        with self.assertRaisesRegex(ValueError, 'Job later household'):
+            review.check_job_cast(scenes)
+
+    def test_rejects_a_missing_speaker_even_when_the_verse_range_is_intact(self):
+        scenes = Path(__file__).with_name('job.txt').read_text(encoding='utf8').splitlines()
+        changed = [s.replace('EliphazUz', 'BildadUz') if s.startswith('4:') else s
+                   for s in scenes]
+        with self.assertRaisesRegex(ValueError, 'Job speaker'):
+            review.check_job_cast(changed)
+
+
 class ReviewGroups(unittest.TestCase):
     def test_no_cast_is_not_a_portrait_match(self):
         self.assertEqual(review.review_group(['-'], False), 'unassigned')

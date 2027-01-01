@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Wisdom review](wisdom-review.md) covers Proverbs, Ecclesiastes and Song of Solomon. The 66-book citation checker and updated cast assignments passed a local full-text audit.
+
 [Psalms review](psalms-review.md) records the corrected king lookups and the three scene spans at Psalm 83:9–18. Current register total is 4,834 drafts.
 
 [Job review](job-review.md) follows the speakers and keeps both households distinct. The coverage audit checks participants in the messenger reports and closing intercession.
