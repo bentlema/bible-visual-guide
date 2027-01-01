@@ -30,6 +30,23 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_casiphia_and_banquet_roles(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        holds = review.stage_holds(data, ids, {(p["id"], p["stage"]) for p in data["proposals"]})
+        for book, span, expected, held in (
+            ("ezra", "8:15-17", "EzraScribe ElnathanA ElnathanB ZechariahEnvoy ElnathanC IddoCasiphia",
+             "ZechariahEnvoy"),
+            ("esther", "7:9-10", "HarbonahE AhasE HamanE", "HarbonahE"),
+        ):
+            lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            row, = [line for line in lines if line.startswith(span + " ")]
+            names = row.split(" | ")[0].split()[1:]
+            self.assertEqual(names, expected.split())
+            cast, pending = review.export_cast(book, int(span.split(":")[0]), names, ids, holds)
+            self.assertEqual(len(cast), len(names))
+            self.assertEqual(pending[ids[held]], ["adult"])
+
     def test_luke_preserves_both_cainans_and_levi_review(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}
