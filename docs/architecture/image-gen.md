@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Isaiah’s prophetic roles and historical court accounts · January 1, 2027
+
+[Isaiah review](../section-review/isaiah-review.md) covers 14 intake entries, five interpretive questions and 217 drafts. Two conditional studies distinguish the lookout and caller. Prioritize Abraham and Sarah in 51:1–3 and Moses in 63:7–14. Dashboard source #82 adds 31 parallel citations and retains the possible priest identification outside ancestry. Continue in Jeremiah. No deployment or new approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review the wisdom books and validate citations across all 66 books · January 1, 2027
 
 [Wisdom review](../section-review/wisdom-review.md) checks 187 sections across Proverbs, Ecclesiastes and Song of Solomon. Add two held literary studies and derive the citation index from the full book list. Eleven local tests passed, including two negative Job cases. The full PCE audit with the private reader snapshot counts 570 matching, 2,114 held and 2,150 unassigned drafts. Reader PR 81 adds one speech link and four citation extensions. Keep production assets unchanged. Continue in Isaiah.

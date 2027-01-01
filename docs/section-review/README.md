@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Isaiah review](isaiah-review.md) records five questions, the court parallels and the portrait choices for two recollections.
+
 [Wisdom review](wisdom-review.md) covers Proverbs, Ecclesiastes and Song of Solomon. The 66-book citation checker and updated cast assignments passed a local full-text audit.
 
 [Psalms review](psalms-review.md) records the corrected king lookups and the three scene spans at Psalm 83:9–18. Current register total is 4,834 drafts.

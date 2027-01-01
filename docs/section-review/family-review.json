@@ -1421,6 +1421,32 @@
       ],
       "decision": "Hold the identification with Solomon open. Use only within the description. Do not infer a spouse or a family tree from the speaking parts.",
       "prompt": "An adult man with a light, ruddy complexion and abundant bushy raven-black locks. Luminous eyes and a calm expression. Fully covered shoulders in a fine cream robe. Let the gold and garden comparisons inform the palette only. Single fully clothed subject, direct gaze and frontal head and shoulders at eye level. Rich watercolor over delicate engraved ink on warm ivory paper. Quiet plain background without lettering. Unstated appearance and clothing are artistic proposals."
+    },
+    {
+      "id": "isaiah/watchman-in-babylon-oracle",
+      "name": "Watchman in the Babylon oracle",
+      "stage": "adult",
+      "evidence": [
+        "Isaiah 21:6-9"
+      ],
+      "reconciles": [
+        "question/isaiah-the-watchman-in-the-oracle-about-babylon"
+      ],
+      "decision": "A role within the oracle. Do not identify the observer with Isaiah or assume continuity with the watchman answering in 21:12.",
+      "prompt": "An adult watchman with brown eyes, short dark curls under a sandy linen head wrap and a sun-weathered face. Alert gaze and slightly drawn brows. Plain wool mantle, no military insignia. One fully clothed subject in a frontal eye-level head-and-shoulders portrait with direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. Plain background without text. All unspecified features, dress and age are artistic proposals."
+    },
+    {
+      "id": "isaiah/caller-from-seir",
+      "name": "Caller from Seir",
+      "stage": "adult",
+      "evidence": [
+        "Isaiah 21:11-12"
+      ],
+      "reconciles": [
+        "question/isaiah-the-caller-from-seir-in-the-burden-of-dumah"
+      ],
+      "decision": "Optional study of a speaking role only. Keep the question off screen in the current draft. No assigned ethnicity, historical name or automatic relationship to the previous watchman.",
+      "prompt": "An adult traveller with dark eyes, tired brow and a coarse brown cloak gathered high at the shoulders. Restrained questioning expression. No badge, weapon or invented tribal symbol. One fully clothed subject in a frontal eye-level head-and-shoulders portrait with direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. Plain background without text. All unspecified features, dress and age are artistic proposals."
     }
   ],
   "people": {
@@ -2836,7 +2862,9 @@
     "ServantUz": "job/servant-in-jobs-lament",
     "JabinJudgesPs": "judges/jabin-king-of-hazor-in-judges",
     "PreacherEc": "ecclesiastes/preacher-royal-voice",
-    "BelovedSong": "song-of-solomon/beloved-in-the-description"
+    "BelovedSong": "song-of-solomon/beloved-in-the-description",
+    "WatchIsa": "isaiah/watchman-in-babylon-oracle",
+    "SeirIsa": "isaiah/caller-from-seir"
   },
   "columns": [
     "subject",
@@ -4302,6 +4330,9 @@
     "isaiah": {
       "MaherIsa": {
         "8": "newborn"
+      },
+      "WatchIsa": {
+        "21": "adult"
       }
     },
     "jeremiah": {
