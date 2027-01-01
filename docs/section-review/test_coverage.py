@@ -11,6 +11,17 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_resurrection_witnesses(self):
+        def cast(book, ref):
+            rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            row, = [line for line in rows if line.startswith(ref + " ")]
+            return set(row.split(" | ")[0].split()[1:])
+        self.assertNotIn("ThomasMt", cast("john", "20:19-23"))
+        self.assertIn("ThomasMt", cast("john", "20:24-29"))
+        self.assertIn("JoannaWifeOfChuzaLu60", cast("luke", "24:1-12"))
+        self.assertNotIn("CleopasOnTheEmmausLu126", cast("mark", "16:12-13"))
+        self.assertIn("CleopasOnTheEmmausLu126", cast("luke", "24:13-24"))
+
     def test_burial_witnesses(self):
         for book, span in (("matthew", "27:57-61"), ("mark", "15:42-47"),
                            ("luke", "23:50-56"), ("john", "19:38-42")):
@@ -1512,6 +1523,22 @@ class CanonTests(unittest.TestCase):
             ["John 19:38-42","recalls","John 3:1-8"],
             ["John 7:45-53","recalls","John 3:1-8"],
             ["Luke 23:50-56","recalls","Exodus 20:8-11"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["Matthew 28:11-15","continues","Matthew 28:8-10"],
+            ["Matthew 28:16-20","continues","Matthew 28:11-15"],
+            ["John 20:30-31","continues","John 20:24-29"],
+            ["John 21:1-8","continues","John 20:30-31"],
+            ["Luke 24:1-12","recalls","Luke 9:18-27"],
+            ["Luke 24:1-12","recalls","Luke 18:31-34"],
+            ["Luke 24:1-12","recalls","Luke 8:1-3"],
+            ["Mark 16:9-11","recalls","Luke 8:1-3"],
+            ["John 21:9-14","recalls","John 20:19-23"],
+            ["John 21:9-14","recalls","John 20:24-29"],
+            ["Luke 24:44-49","recalls","Luke 18:31-34"],
+            ["Matthew 28:16-20","recalls","Matthew 26:31-35"],
+            ["John 20:11-18","recalls","John 19:25-27"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
