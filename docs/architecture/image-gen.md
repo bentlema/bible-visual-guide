@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Reconcile Genesis drafts to the 261 existing scene IDs · January 1, 2027
+
+Genesis adds 261 editorial entries covering 50 chapters and 1,533 ordered KJV verses with 92 distinct selected cast identities. The [preservation crosswalk](../section-review/genesis-crosswalk.md) links all 20 queue briefs, including 11 accepted. No changes to original assets, IDs, prompts, recovery holds, release controls or production decisions. The [section register](../section-review/README.md) now covers 65 books, 1,149 chapters, 29,889 verses and 4,604 drafts. 433 have selected cast matches, 2,104 have tracked holds and 2,067 have no assigned portraits. Exodus remains outside this register, 40 chapters and 1,213 verses. Checked IDs, boundaries, all brief paths and queue ranges in memory. Added a Python boundary regression, execution pending. No rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Revelation through the closing blessing · January 1, 2027
 
 Revelation adds 115 drafts across 22 chapters and all 404 ordered KJV verses. The [section register](../section-review/README.md) spans Leviticus through Revelation, 64 books, 1,099 chapters, 28,356 verses and 4,343 drafts. 243 have selected cast matches, 2,056 have tracked holds and 2,044 have no assigned portraits. [Reader PR 67](https://github.com/bentlema/terraform/pull/67) merged five cited links. Reconcile Genesis and Exodus next, 90 chapters and 2,746 verses outside the register. Do not count draft coverage as final editorial or production approval. Browser and local Python reruns and deployment pending. No new renders or approvals.

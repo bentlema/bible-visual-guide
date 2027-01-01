@@ -155,6 +155,17 @@ def review_group(names, held):
     return 'unassigned' if names == ['-'] else 'cast_match'
 
 
+def check_genesis_ranges(scenes):
+    """Preserve the approved reading-map boundaries independently of verse totals."""
+    path = HERE.parents[1] / 'catalog' / 'genesis-scene-plan.json'
+    plan = json.loads(path.read_text(encoding='utf8'))['scenes']
+    require(len(scenes) == len(plan), 'Genesis reading-map count')
+    for row, scene in zip(scenes, plan):
+        chapter, start, end = (scene[key] for key in ('chapter', 'verse_start', 'verse_end'))
+        require(row.split()[0] == f'{chapter}:{start}-{end}', scene['id'])
+        require(scene['id'] == f'genesis-{chapter:03d}-v{start:03d}-v{end:03d}', scene['id'])
+
+
 def audit(pce, inventory, snapshot=None):
     raw = pce.read_bytes()
     require(hashlib.sha256(raw).hexdigest() ==
@@ -185,7 +196,7 @@ def audit(pce, inventory, snapshot=None):
     totals = Counter()
     covered = set()
     seen_books = set()
-    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 24), ('1Ki', '1-kings', 22), ('2Ki', '2-kings', 25), ('1Ch', '1-chronicles', 29), ('2Ch', '2-chronicles', 36), ('Ezr', 'ezra', 10), ('Ne', 'nehemiah', 13), ('Es', 'esther', 10), ('Job', 'job', 42), ('Ps', 'psalms', 150), ('Pr', 'proverbs', 31), ('Ec', 'ecclesiastes', 12), ('Song', 'song-of-solomon', 8), ('Isa', 'isaiah', 66), ('Jer', 'jeremiah', 52), ('La', 'lamentations', 5), ('Eze', 'ezekiel', 48), ('Da', 'daniel', 12), ('Ho', 'hosea', 14), ('Joe', 'joel', 3), ('Am', 'amos', 9), ('Ob', 'obadiah', 1), ('Jon', 'jonah', 4), ('Mic', 'micah', 7), ('Na', 'nahum', 3), ('Hab', 'habakkuk', 3), ('Zep', 'zephaniah', 3), ('Hag', 'haggai', 2), ('Zec', 'zechariah', 14), ('Mal', 'malachi', 4), ('Mt', 'matthew', 28), ('Mr', 'mark', 16), ('Lu', 'luke', 24), ('Joh', 'john', 21), ('Ac', 'acts', 28), ('Ro', 'romans', 16), ('1Co', '1-corinthians', 16), ('2Co', '2-corinthians', 13), ('Ga', 'galatians', 6), ('Eph', 'ephesians', 6), ('Php', 'philippians', 4), ('Col', 'colossians', 4), ('1Th', '1-thessalonians', 5), ('2Th', '2-thessalonians', 3), ('1Ti', '1-timothy', 6), ('2Ti', '2-timothy', 4), ('Tit', 'titus', 3), ('Phm', 'philemon', 1), ('Heb', 'hebrews', 13), ('Jas', 'james', 5), ('1Pe', '1-peter', 5), ('2Pe', '2-peter', 3), ('1Jo', '1-john', 5), ('2Jo', '2-john', 1), ('3Jo', '3-john', 1), ('Jude', 'jude', 1), ('Re', 'revelation', 22)]:
+    for book, slug, end in [('Ge', 'genesis', 50), ('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 24), ('1Ki', '1-kings', 22), ('2Ki', '2-kings', 25), ('1Ch', '1-chronicles', 29), ('2Ch', '2-chronicles', 36), ('Ezr', 'ezra', 10), ('Ne', 'nehemiah', 13), ('Es', 'esther', 10), ('Job', 'job', 42), ('Ps', 'psalms', 150), ('Pr', 'proverbs', 31), ('Ec', 'ecclesiastes', 12), ('Song', 'song-of-solomon', 8), ('Isa', 'isaiah', 66), ('Jer', 'jeremiah', 52), ('La', 'lamentations', 5), ('Eze', 'ezekiel', 48), ('Da', 'daniel', 12), ('Ho', 'hosea', 14), ('Joe', 'joel', 3), ('Am', 'amos', 9), ('Ob', 'obadiah', 1), ('Jon', 'jonah', 4), ('Mic', 'micah', 7), ('Na', 'nahum', 3), ('Hab', 'habakkuk', 3), ('Zep', 'zephaniah', 3), ('Hag', 'haggai', 2), ('Zec', 'zechariah', 14), ('Mal', 'malachi', 4), ('Mt', 'matthew', 28), ('Mr', 'mark', 16), ('Lu', 'luke', 24), ('Joh', 'john', 21), ('Ac', 'acts', 28), ('Ro', 'romans', 16), ('1Co', '1-corinthians', 16), ('2Co', '2-corinthians', 13), ('Ga', 'galatians', 6), ('Eph', 'ephesians', 6), ('Php', 'philippians', 4), ('Col', 'colossians', 4), ('1Th', '1-thessalonians', 5), ('2Th', '2-thessalonians', 3), ('1Ti', '1-timothy', 6), ('2Ti', '2-timothy', 4), ('Tit', 'titus', 3), ('Phm', 'philemon', 1), ('Heb', 'hebrews', 13), ('Jas', 'james', 5), ('1Pe', '1-peter', 5), ('2Pe', '2-peter', 3), ('1Jo', '1-john', 5), ('2Jo', '2-john', 1), ('3Jo', '3-john', 1), ('Jude', 'jude', 1), ('Re', 'revelation', 22)]:
         require(book not in seen_books, book)
         seen_books.add(book)
         require((book, end) in chapters, (book, end))
@@ -194,6 +205,8 @@ def audit(pce, inventory, snapshot=None):
         cast = set()
         stage_review = set()
         scenes = (HERE / (slug + '.txt')).read_text(encoding='utf8').splitlines()
+        if slug == 'genesis':
+            check_genesis_ranges(scenes)
         review_required = set()
         matches = []
         for line in scenes:
