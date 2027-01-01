@@ -223,8 +223,14 @@ def approved_people(people, snapshot):
 def export_cast(slug, chapter, names, ids, holds):
     """Resolve stage holds before combining tokens for the same person."""
     assigned = [] if names == ['-'] else names
-    pending = [ids[n] for n in assigned if (slug, chapter, n) in holds]
-    return list(dict.fromkeys(ids[n] for n in assigned)), list(dict.fromkeys(pending))
+    stages = {}
+    for name in assigned:
+        stage = holds.get((slug, chapter, name))
+        if stage:
+            labels = stages.setdefault(ids[name], [])
+            if stage not in labels:
+                labels.append(stage)
+    return list(dict.fromkeys(ids[n] for n in assigned)), stages
 
 
 def review_group(names, held):
@@ -299,6 +305,7 @@ def index_treatments(register, books):
 
 def audit(pce, inventory, snapshot=None, export=None):
     books = {}
+    stage_index = {}
     raw = pce.read_bytes()
     require(hashlib.sha256(raw).hexdigest() ==
             'ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5', 'PCE')
@@ -345,6 +352,7 @@ def audit(pce, inventory, snapshot=None, export=None):
         matches = []
         title = slug.replace('-', ' ').title().replace('Of Solomon', 'of Solomon')
         books[title] = []
+        stage_index[title] = {}
         for line in scenes:
             head, brief = line.split(' | ', 1)
             ref, *names = head.split()
@@ -368,8 +376,11 @@ def audit(pce, inventory, snapshot=None, export=None):
                     require(ids[name] in approved, name)
             if export is not None:
                 assigned, pending = export_cast(slug, int(chapter), names, ids, holds)
+                if pending:
+                    key = f"{int(chapter)}:{int(first)}-{int(last or first)}"
+                    stage_index[title][key] = pending
                 books[title].append([int(chapter), int(first), int(last or first), brief,
-                                     assigned, pending])
+                                     assigned, list(pending)])
             group = review_group(names, ref in stage_review or ref in review_required)
             totals[group] += 1
             if group == 'cast_match':
@@ -404,7 +415,8 @@ def audit(pce, inventory, snapshot=None, export=None):
         source = json.loads((HERE / 'scene-treatments.json').read_text(encoding='utf8'))
         treatments = index_treatments(source, books)
         with export.open('x', encoding='utf8') as out:
-            json.dump({'schema': 1, 'books': books, 'treatments': treatments}, out,
+            json.dump({'schema': 1, 'books': books, 'treatments': treatments,
+                       'stages': stage_index}, out,
                       ensure_ascii=False, separators=(',', ':'))
     return totals
 

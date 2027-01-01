@@ -18,6 +18,24 @@ audit = review.audit
 require = review.require
 
 
+def check_stages(books, stages, studies):
+    known = {(item["id"], item["stage"]) for item in studies}
+    require(set(books) == set(stages), "stage book mismatch")
+    sections = people = labels = 0
+    for book, scenes in books.items():
+        expected = {f"{c}:{a}-{b}": set(held) for c, a, b, _, _, held in scenes if held}
+        require(set(stages[book]) == set(expected), "stage range mismatch")
+        sections += len(expected)
+        for ref, entries in stages[book].items():
+            require(set(entries) == expected[ref], "stage cast mismatch")
+            people += len(entries)
+            for person, names in entries.items():
+                require(isinstance(names, list) and names and len(names) == len(set(names))
+                        and all((person, name) in known for name in names), "invalid study")
+                labels += len(names)
+    return {"sections": sections, "appearances": people, "labels": labels}
+
+
 def summarize(rows, questions, studies, selected, books):
     roster = {r["id"] for r in rows}
     require(len(roster) == len(rows), "duplicate roster ID")
@@ -207,6 +225,7 @@ def run(pce, inventory, snapshot):
         books = payload["books"]
         summary = summarize(rows, data["questions"], studies, selected,
                             books)
+        summary["stage_detail"] = check_stages(books, payload["stages"], studies)
         register = json.loads((HERE / "question-review.json").read_text(encoding="utf-8"))
         summary["question_routes"] = check_routes(data["questions"], studies, register)
         summary["verified_finding_anchors"] = check_findings(register, pce)
