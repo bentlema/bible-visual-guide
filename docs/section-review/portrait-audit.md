@@ -123,7 +123,7 @@ Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack
 | Jesus Christ | 204 | Owner review only. Preserve separate newborn and childhood studies. |
 | Ezekiel | 33 | Keep the shaving sign, bereavement and later temple vision under separate review. |
 | Solomon | 30 | Separate accession from mature reign. |
-| Jeremiah | 29 | Check undated scenes before assigning the call or later ministry. |
+| Jeremiah | 29 | Use the [dated roll and prison scenes](scene-links.md#jeremiah-and-the-fall-of-jerusalem) as anchors. Keep undated scenes open. |
 | Hezekiah | 18 | Follow the [illness and recovery notes](scene-links.md#hezekiah-across-three-accounts) within the same likeness. |
 
 The section counts identify where to review first. Untracked cast, age, framing or approval requirements can still prevent use. Do not submit jobs, promote studies or change approvals from this report.
@@ -748,7 +748,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 1,342 scene connections separately from the 6,777 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 1,400 scene connections separately from the 6,780 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 

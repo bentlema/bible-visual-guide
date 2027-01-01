@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Jeremiah and the fall of Jerusalem](scene-links.md#jeremiah-and-the-fall-of-jerusalem) distinguishes the two rolls and the release at Ramah. The reading paths now cover 1,300 sections.
+
 [Hezekiah](scene-links.md#hezekiah-across-three-accounts) connects the siege, sign and visitors across three books. Keep illness and recollection distinct.
 
 [Solomon](scene-links.md) adds 61 reading links. Annual gifts and the Millo retrospect use the mature study. Keep the older king for 1 Kings 11:1–13.
