@@ -1,8 +1,8 @@
 # Relationship reconciliation · January 1, 2027
 
-Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 78188aad](https://github.com/bentlema/terraform/tree/78188aade2e5a3add1e45554a38e7a8e3f128ad3/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
+Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 11216a53](https://github.com/bentlema/terraform/tree/11216a531e67dcda9ce8a9bdf806664421b67f6b/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
 
-Of 195 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 125 depends on at least one of 79 IDs missing from the private roster. All 79 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
+Of 203 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 133 depends on at least one of 85 IDs missing from the private roster. All 85 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
 
 Match by fully qualified IDs after expanding the book prefix. Accept reversed direction only for spouse and sibling pairs. Compare the type separately from the uncertainty marker. Evidence may come from an earlier book. A matching type does not independently confirm a claim. The last column gives the reader citation or missing endpoint IDs.
 
@@ -203,3 +203,11 @@ Match by fully qualified IDs after expanding the book prefix. Accept reversed di
 | Matthew 8:14 | PeterMotherInLawMt | parent_of | PeterWifeMt | `matthew/wife-of-simon-peter` |
 | Matthew 23:35 | BarachiasMt | parent_of | ZachTempleMt | `matthew/barachias-in-23-35`, `matthew/zacharias-son-of-barachias` |
 | Matthew 26:7 | AnointMt | anointed | JesusChristMt | `matthew/woman-at-simons-house` |
+| Mark 15:40 | MaryJosesMt | parent_of | JamesLessMr | `mark/james-the-less-at-cross` |
+| Mark 15:40 | MaryJosesMt | parent_of | JosesMaryMr | `mark/joses-son-of-mary` |
+| Mark 16:1-7 | TombYouthMr | addressed | MaryJosesMt | `mark/young-man-in-white-at-sepulchre` |
+| Mark 16:1-7 | TombYouthMr | addressed | MagdaleneMt | `mark/young-man-in-white-at-sepulchre` |
+| Mark 16:1-7 | TombYouthMr | addressed | SalomeMr | `mark/young-man-in-white-at-sepulchre` |
+| Mark 2:14 | JesusChristMt | called_to_follow | LeviCallMr | `mark/levi-at-receipt-of-custom` |
+| Luke 6:16 | JudasJamesLu | sibling_of | JamesOfJudasLu | `luke/judas-of-james`, `luke/james-in-judas-designation` |
+| Luke 11:14 | JesusChristMt | delivered | SpeakerLu | `luke/man-speaking-after-deliverance` |

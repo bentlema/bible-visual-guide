@@ -1707,13 +1707,82 @@
       "name": "Woman at Simon’s house in Bethany",
       "stage": "adult",
       "evidence": [
-        "Matthew 26:7"
+        "Matthew 26:7",
+        "Mark 14:3"
       ],
       "reconciles": [
         "question/matthew-woman-with-ointment-at-simons-house"
       ],
       "decision": "Conditional role pending comparison with John 12. Use hands and vessel in draft. Do not create a duplicate of Mary.",
       "prompt": "Adult woman with a calm steady expression, narrow dark eyebrows and a muted saffron head covering over a warm brown tunic. Single fully clothed frontal portrait at eye level with direct gaze, rich watercolor over fine engraved ink on ivory. No lettering or props. All appearance details are proposed."
+    },
+    {
+      "id": "mark/james-the-less-at-cross",
+      "name": "James the less",
+      "stage": "identity-review",
+      "evidence": [
+        "Mark 15:40",
+        "Matthew 27:56",
+        "Mark 16:1"
+      ],
+      "reconciles": [
+        "question/mark-james-the-less"
+      ],
+      "decision": "The name identifies Mary. Do not stage the son at the cross or merge with the household in Mark 6:3.",
+      "prompt": "Adult man with dark curls, a short russet beard and a moss-green wool wrap. Do not use stature to interpret the epithet. Single fully clothed figure, frontal head and shoulders, direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering. Unspecified age and facial features are artistic proposals."
+    },
+    {
+      "id": "mark/joses-son-of-mary",
+      "name": "Joses named with James the less",
+      "stage": "identity-review",
+      "evidence": [
+        "Mark 15:40",
+        "Matthew 27:56",
+        "Mark 15:47"
+      ],
+      "reconciles": [
+        "question/mark-joses-son-of-mary-at-the-cross"
+      ],
+      "decision": "The name identifies Mary. Do not stage the son at the cross or merge with the household in Mark 6:3.",
+      "prompt": "Adult man with close dark hair, a broad face and an undyed mantle edged in umber. Single fully clothed figure, frontal head and shoulders, direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering. Unspecified age and facial features are artistic proposals."
+    },
+    {
+      "id": "mark/young-man-in-white-at-sepulchre",
+      "name": "Young man in white at the sepulchre",
+      "stage": "young-adult",
+      "evidence": [
+        "Mark 16:5-7"
+      ],
+      "reconciles": [],
+      "decision": "Mark’s visible description only. No equation with the fleeing youth, no named angel and no forced correspondence to another Gospel.",
+      "prompt": "Young adult male appearance in a long white garment, composed expression and relaxed brow. Cool grey shadows in the folds. No wings, halo or arrest imagery. Single fully clothed figure, frontal head and shoulders, direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering. Unspecified age and facial features are artistic proposals."
+    },
+    {
+      "id": "luke/james-in-judas-designation",
+      "name": "James named with Judas",
+      "stage": "identity-review",
+      "evidence": [
+        "Luke 6:16",
+        "Acts 1:13"
+      ],
+      "reconciles": [
+        "question/luke-james-named-in-the-designation-of-judas"
+      ],
+      "decision": "No separate appearance in the list. Do not equate with James son of Alphaeus or James son of Zebedee.",
+      "prompt": "Adult man with a short chestnut beard, broad brows and a plain grey wool wrap. Single fully clothed frontal subject at eye level with direct gaze. Rich watercolor over fine engraved ink on ivory paper. No text or props. Appearance is an artistic choice."
+    },
+    {
+      "id": "luke/man-speaking-after-deliverance",
+      "name": "Man who speaks after deliverance",
+      "stage": "identity-review",
+      "evidence": [
+        "Luke 11:14"
+      ],
+      "reconciles": [
+        "question/luke-man-healed-of-loss-of-speech-in-luke-11"
+      ],
+      "decision": "Compare Matthew 9:32–34 and 12:22–24. Hold for identity review and do not add blindness to Luke.",
+      "prompt": "Adult man with dark hair, a narrow face and an earth-brown tunic. Quiet amazement, lips just parted. Single fully clothed frontal subject at eye level with direct gaze. Rich watercolor over fine engraved ink on ivory paper. No text or props. Appearance is an artistic choice."
     }
   ],
   "people": {
@@ -3152,7 +3221,12 @@
     "PeterWifeMt": "matthew/wife-of-simon-peter",
     "ZachTempleMt": "matthew/zacharias-son-of-barachias",
     "BarachiasMt": "matthew/barachias-in-23-35",
-    "AnointMt": "matthew/woman-at-simons-house"
+    "AnointMt": "matthew/woman-at-simons-house",
+    "JamesLessMr": "mark/james-the-less-at-cross",
+    "JosesMaryMr": "mark/joses-son-of-mary",
+    "TombYouthMr": "mark/young-man-in-white-at-sepulchre",
+    "JamesOfJudasLu": "luke/james-in-judas-designation",
+    "SpeakerLu": "luke/man-speaking-after-deliverance"
   },
   "columns": [
     "subject",
@@ -4330,6 +4404,54 @@
       "anointed",
       "JesusChristMt",
       "Matthew 26:7"
+    ],
+    [
+      "MaryJosesMt",
+      "parent_of",
+      "JamesLessMr",
+      "Mark 15:40"
+    ],
+    [
+      "MaryJosesMt",
+      "parent_of",
+      "JosesMaryMr",
+      "Mark 15:40"
+    ],
+    [
+      "TombYouthMr",
+      "addressed",
+      "MaryJosesMt",
+      "Mark 16:1-7"
+    ],
+    [
+      "TombYouthMr",
+      "addressed",
+      "MagdaleneMt",
+      "Mark 16:1-7"
+    ],
+    [
+      "TombYouthMr",
+      "addressed",
+      "SalomeMr",
+      "Mark 16:1-7"
+    ],
+    [
+      "JesusChristMt",
+      "called_to_follow",
+      "LeviCallMr",
+      "Mark 2:14"
+    ],
+    [
+      "JudasJamesLu",
+      "sibling_of",
+      "JamesOfJudasLu",
+      "Luke 6:16"
+    ],
+    [
+      "JesusChristMt",
+      "delivered",
+      "SpeakerLu",
+      "Luke 11:14"
     ]
   ],
   "scene_reviews": {
@@ -4801,6 +4923,12 @@
       },
       "LeviCallMr": {
         "2": "identity-review"
+      },
+      "TombYouthMr": {
+        "16": "young-adult"
+      },
+      "AnointMt": {
+        "14": "adult"
       }
     },
     "luke": {
@@ -4830,6 +4958,9 @@
       },
       "JairusDaughterMr": {
         "8": "age-12"
+      },
+      "SpeakerLu": {
+        "11": "identity-review"
       }
     },
     "john": {
