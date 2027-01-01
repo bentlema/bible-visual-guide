@@ -1,5 +1,17 @@
 # Current handoff — Visual Bible Guide
 
+## Genesis relationship graph · December 31, 2026
+
+The viewer starts with Adam. Jump to a Genesis entry or use the Samson shortcut. View tree moves the focus and Previous person retraces it. Portrait buttons open revision history. Ancestors and Descendants group people by the shortest recorded parent path. Tree access works even without artwork.
+
+The first book covers all 367 Genesis inventory IDs in both catalogs. The 469 curated links include nine possible identifications. Coverage means at least one cited relationship per ID, including narrative connections. It does not imply complete genealogies, resolution of repeated names, or every interaction in the text. Keep Genesis 36 variants separate. Preserve the inventory’s distinction between named individuals and group entries when interpreting the genealogical lists. Group membership in a list alone does not establish a parent.
+
+Use [Genesis in the KJV](https://www.gutenberg.org/files/10/10-h/10-h.htm) with the chapter and verse stored on each link. Traverse both directions. Derive siblings and co-parents from recorded parent links only. Shared children do not imply marriage. Display uncertain identifications separately and exclude them from inferred routes. Keep explicit sibling, adoption, service, succession and other narrative roles distinct.
+
+Next, reconcile Exodus references with existing Genesis IDs before creating new people. Continue book by book, maintaining evidence, exclusions, unresolved questions and coverage tests. Retain the Judges pilot and stable scene and portrait references.
+
+See [Genesis graph](architecture/image-gen.md). This supersedes the Samson-only tree.
+
 ## Family tree and typed asset relationships · December 31, 2026
 
 The authenticated viewer starts with Samson’s family in Judges 13:2, 24. Each thumbnail opens the stable character entry with its version selectors and history. Back to family tree restores focus. Compare family keeps the previous three-entry view. Only this family has curated kinship links so far.
