@@ -1326,6 +1326,36 @@
       ],
       "decision": "One of four anonymous group studies. Keep the group together. No assigned speaker, ranking, diagnosis beyond the wording, or individual biography.",
       "prompt": "A rounded face, deep-set eyes and a closely trimmed beard above a weathered slate-blue collar. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
+    },
+    {
+      "id": "2-chronicles/mattaniah-in-jahaziels-line",
+      "name": "Mattaniah in Jahaziel’s ancestry",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 20:14"
+      ],
+      "decision": "Keep Jeiel’s father apart from the later return list in 1 Chronicles 9:15 and the cleansing party in 2 Chronicles 29:13. No contemporary appearance beside Jahaziel.",
+      "prompt": "An adult Levite with warm brown skin, dark curls graying above the ears, a long jaw and a compact beard. Simple ivory linen with fine brown stripes. No instrument or badge of office. One fully clothed subject in an eye-level frontal head-and-shoulders portrait with direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. Plain background without text. Age, features and dress are artistic choices."
+    },
+    {
+      "id": "2-chronicles/uriel-of-gibeah",
+      "name": "Uriel of Gibeah",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 13:2"
+      ],
+      "decision": "The text names Michaiah’s father. No equation with Abishalom, Absalom or Uriel in 1 Chronicles 6:24.",
+      "prompt": "An adult man with a high brow, deep brown eyes, a broad nose and a short salt-and-pepper beard. A loose clay-coloured wool wrap lies over plain linen. One fully clothed subject in an eye-level frontal head-and-shoulders portrait with direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. Plain background without text. Age, features and dress are artistic choices."
+    },
+    {
+      "id": "2-chronicles/michaiah-daughter-of-uriel",
+      "name": "Michaiah daughter of Uriel",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 13:2"
+      ],
+      "decision": "A comparison study only. Retain Maachah as a candidate for the same woman. No second mother, independent production identity or biological inference.",
+      "prompt": "An adult woman with brown eyes, a softly squared jaw and a loosely draped ochre veil over dark hair. Muted indigo mantle above a high linen neckline. A composed expression without royal insignia. One fully clothed subject in an eye-level frontal head-and-shoulders portrait with direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. Plain background without text. Age, features and dress are artistic choices."
     }
   ],
   "people": {
@@ -2697,7 +2727,13 @@
     "GateManD": "2-kings/samaria-gate-man-d",
     "JehielGibeon": "1-chronicles/jehiel-1-chronicles-9-35",
     "MaachahGibeon": "1-chronicles/maachah-1-chronicles-9-35",
-    "AbdonGibeon": "1-chronicles/abdon-1-chronicles-8-30"
+    "AbdonGibeon": "1-chronicles/abdon-1-chronicles-8-30",
+    "MattaniahReturn": "1-chronicles/mattaniah-1-chronicles-9-15",
+    "JeielLine": "2-chronicles/jeiel-2-chronicles-20-14",
+    "ShomerKings": "2-kings/shomer-2-kings-12-21",
+    "MattaniahAsaph": "2-chronicles/mattaniah-in-jahaziels-line",
+    "UrielGibeah": "2-chronicles/uriel-of-gibeah",
+    "MichaiahGibeah": "2-chronicles/michaiah-daughter-of-uriel"
   },
   "columns": [
     "subject",
@@ -3755,6 +3791,24 @@
       "reported_to",
       "GatePorter",
       "2 Kings 7:9-10"
+    ],
+    [
+      "MattaniahAsaph",
+      "parent_of",
+      "JeielLine",
+      "2 Chronicles 20:14"
+    ],
+    [
+      "UrielGibeah",
+      "parent_of",
+      "MichaiahGibeah",
+      "2 Chronicles 13:2"
+    ],
+    [
+      "MichaiahGibeah",
+      "reported_parent_of",
+      "Abijam",
+      "2 Chronicles 13:2"
     ]
   ],
   "scene_reviews": {
@@ -4557,6 +4611,41 @@
       ],
       "action": "hold",
       "reason": "Keep the raw question pending registry admission. The same town, title, wife, firstborn and sequence support using the existing Jehiel study for the parallel scene. No second portrait."
+    },
+    {
+      "person": "MattaniahReturn",
+      "candidate": "MattaniahAsaph",
+      "keep": [
+        "1 Chronicles 9:15"
+      ],
+      "review": [
+        "2 Chronicles 20:14"
+      ],
+      "action": "hold",
+      "reason": "The return register and the ancestor in Jehoshaphat’s time are separated by the captivity. Shared descent from Asaph is insufficient for reuse."
+    },
+    {
+      "person": "MaachahQueen",
+      "candidate": "MichaiahGibeah",
+      "keep": [
+        "2 Chronicles 11:20-22"
+      ],
+      "review": [
+        "2 Chronicles 13:2"
+      ],
+      "action": "hold",
+      "reason": "Keep the maternal notices side by side. Do not choose a second mother or supply a marriage between generations."
+    },
+    {
+      "person": "ShomerKings",
+      "keep": [
+        "2 Kings 12:21"
+      ],
+      "review": [
+        "2 Chronicles 24:26"
+      ],
+      "action": "hold",
+      "reason": "The same king, paired conspirators and Jehozabad support comparing Shomer with Shimrith. Preserve both names without adding a second parent or a new face."
     }
   ]
 }
