@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## Dashboard owner review · January 1, 2027
+
+Mark chose direct dashboard review. [The implementation](https://github.com/bentlema/terraform/pull/203) separates the owner transaction from inventory reads. Begin with Judges 05 and 07. All 15 underlying final versions on those sheets matched their recorded bytes and SHA-256 values during the January 1 S3 check. Six delegated decisions on these sheets need owner review. No vote was inferred from the checksum check.
+
+The proposed screen shows the exact version, review findings, available approved parent references and a choice plus notes per portrait. Confirm a complete sheet only after inspecting all entries. A saved owner decision does not authorize publication or dispatch. Keep the two bounded batches subject to fresh parent and hold checks.
+
+The deployed viewer still exposes only GET routes. The local gallery is read-only. Use the [private comparison workflow](https://github.com/bentlema/terraform/blob/main/aws/render/README.md) until the Terraform import, reviewed upgrade and live owner qualification finish.
+
+Diagram review — Updated the proposed review flow in the Terraform dashboard documentation. Existing image-generation SVG and Mermaid diagrams retain the same renderer, processing queues and conditional decision records. No changes to media storage or approvals in this documentation update.
+
 ## Additional Judges batches · January 1, 2027
 
 Mark authorized additional bounded portrait batches under revised monthly limits. The two restricted keys were verified separately on January 1. See the [private authorization and limits](https://github.com/bentlema/terraform/pull/202). The first two groups use the [deferred frontal roster](https://github.com/bentlema/bible-visual-guide/blob/4840738a1753eb1692112f3f625fc5ed39178bcb/tools/image_gen/BIBLE.md#frontal-reference-portraits). This does not renew the completed waves.
