@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Trace Samuel’s household, Saul’s line and the ark in Jerusalem · December 31, 2026
+
+The [section register](section-review/README.md) now covers 664 draft studies, 183 chapters and 5,435 verses. 234 studies have explicit cast or stage holds. [Reader PR 35](https://github.com/bentlema/terraform/pull/35) merged 113 links. Terraform rollout pending. The [supplement](section-review/family-review.json) contains 28 portrait studies, 99 proposed links and three anchor reviews. Keep Ahiah separate from Ahijah. Continue 2 Samuel 7 and reconcile existing David household proposals with the reader, preserving history and the 1 Samuel intake questions.
+
+Diagram review — Checked the offline audit against the pinned text and private inventory and traced the existing authenticated reader projection. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Ruth and David’s move to Jerusalem · December 31, 2026
 
 [Section review](section-review/README.md) now counts 559 drafts across 4,602 verses in 151 chapters. Six complete book ranges plus 2 Samuel 1–5. 136 drafts have a tracked cast or age hold. No scene release. [Reader PR 34](https://github.com/bentlema/terraform/pull/34) merged 28 links with two probable judgments. All 16 Ruth rows connect through existing and new evidence. Terraform rollout pending. The offline proposals total 18 studies and 90 links. Next are 1 Samuel and 2 Samuel 6.
