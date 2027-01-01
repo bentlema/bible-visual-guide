@@ -594,6 +594,18 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.nu["8:23-26"], family[:1])
         self.assertEqual(self.nu["18:21-32"], family[:2])
 
+    def test_levite_households_and_the_two_carriers(self):
+        register = self.ex["6:14-25"]
+        for group in ("libni shimi", "korah-son-of-izhar nepheg zichri",
+                      "mishael elzaphan zithri", "amminadab naashon elisheba"):
+            family = ["exodus/" + name for name in group.split()]
+            start = register.index(family[0])
+            self.assertEqual(register[start:start + len(family)], family)
+        self.assertCountEqual(self.lev["10:4-7"], ["exodus/" + name for name in
+                              "moses mishael elzaphan aaron eleazar ithamar".split()])
+        self.assertIn("exodus/naashon", self.nu["1:1-19"])
+        self.assertIn("exodus/amminadab", self.nu["1:1-19"])
+
     def test_levite_registers_and_petitions(self):
         levy = self.ex["6:14-25"][:12]
         self.assertEqual(levy, self.nu["3:14-26"][:12])
@@ -769,6 +781,7 @@ class ParallelRegisters(unittest.TestCase):
         kings = self.gen["14:1-7"]
         self.assertEqual(len(set(kings)), 9)
         self.assertEqual(self.gen["14:8-12"][:9], kings[4:] + kings[2:4] + kings[:2])
+        self.assertEqual(self.gen["22:20-24"][0], "genesis/abraham")
         self.assertIn("genesis/aram-son-of-kemuel", self.gen["22:20-24"])
         self.assertNotIn("genesis/aram-son-of-shem", self.gen["22:20-24"])
         self.assertNotIn("genesis/eliezer", self.gen["24:50-61"])

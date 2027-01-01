@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Family insets](portrait-audit.md#genesis-and-exodus-family-insets) add three existing references across Genesis 22 and Exodus 6. Terraform #142 adds seven sibling links. Local visibility is 4,748 of 4,770 person links.
+
 [Dashboard relationship visibility](portrait-audit.md#dashboard-relationship-visibility) tracks four roles absent from the local inventory. Recheck with the private inputs and trusted Terraform reader before deployment. The expanded roster is diagnostic only.
 
 [Portrait guidance](portrait-audit.md) now verifies 23 conditional roles and 12 lettering entries against the pinned text. Preserve the spelling difference in Mizraim’s line and the shorter Dedan branch in Chronicles. All 35 production prompt gaps remain open.
