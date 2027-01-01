@@ -75,6 +75,42 @@ class ResearchTests(unittest.TestCase):
         self.assertIn("Jehozadak", draft["family_question"])
         self.assertNotIn("family_references", draft)
 
+    def test_parent_review_preserves_other_roles_and_checks_jeshua(self):
+        row = {
+            "id": "2-kings/the-widows-son-who-reported-that-the-vessels-had-run-out",
+            "name": "The widow’s son",
+            "kind": "unnamed",
+            "stage": "child",
+            "ref": "2Ki 4:6",
+            "detail": "A narrow chin and straight eyebrows.",
+            "family": {
+                "father": ["book/husband", "2Ki 4:1"],
+                "mother": ["book/widow", "2Ki 4:6"],
+            },
+        }
+        draft = bible.brief(row, row, row, {"2Ki": {"name": "2 Kings"}})
+        self.assertEqual(draft["parents"], {"mother": "book/widow"})
+        self.assertEqual(draft["family_references"], {"mother": "2 Kings 4:6"})
+        self.assertIn("inferred", draft["family_question"])
+        bible.suggest_stages(
+            {"frontal": draft}, {"book/widow": {"name": "Widow", "frontal": None}}
+        )
+        self.assertIn("inferred", draft["family_question"])
+        self.assertIn("Widow", draft["family_question"])
+        for key in ("1-chronicles/jaasiel", "1-chronicles/hebron", "1-chronicles/ezri"):
+            self.assertIn(key, bible.PATERNITY_REVIEW)
+
+        intake = {
+            "id": "nehemiah/joiakim-nehemiah-12-10",
+            "family": {"father": ["nehemiah/jeshua-nehemiah-8-7", "Ne 12:10"]},
+        }
+        original = deepcopy(intake)
+        self.assertEqual(
+            bible.corrected_family(intake)["father"],
+            ["ezra/jeshua-the-high-priest", "Ne 12:26"],
+        )
+        self.assertEqual(intake, original)
+
     def test_distinct_birth_references_for_bathshebas_children(self):
         books = {"2Sa": {"name": "2 Samuel"}}
         for slug, verse in (
