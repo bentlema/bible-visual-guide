@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## The birth narratives · January 1, 2027
+
+Read Matthew 1–2 and Luke 1–2 as separate accounts. Luke gives the shepherds a manger sign. Matthew brings the wise men into a house and gives no count of visitors. Herod’s order does not establish the child’s exact age. Compare the Nazareth endpoints without inserting a travel interval or treating them as identical journeys. Keep the eighth day separate from the later presentation. The two bird offerings are alternatives.
+
+Compare Mary’s praise with Hannah’s prayer and the oath in Zacharias’s prophecy with Genesis 22. [Graph #224](https://github.com/bentlema/terraform/pull/224) adds Gabriel’s replies, Mary’s greeting, Elisabeth’s blessing and Zacharias’s address to John. Live deployment remains unverified.
+
+Eight descriptions revised. The register check verified 22 new pairs in both directions and unchanged cast keys. Browser simulation remains pending for this batch and the preceding Gospel genealogies.
+
 ## Comparing the Gospel genealogies · January 1, 2027
 
 Read Matthew 1 downward and Luke 3 upward. In Matthew 1:8 keep Joram and Ozias adjacent. Show Ahaziah, Joash and Amaziah only in a comparison margin (1 Chronicles 3:11–12 and 2 Chronicles 22:1,11, 24:27 and 26:1). In Matthew 1:11 compare Josias and Jechonias with Jehoiakim between them in 1 Chronicles 3:15–16 and 2 Kings 23:34 and 24:6. Keep the existing descent relationships and Matthew’s stated groups of fourteen.
