@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Judges 04–09 owner review complete · January 1, 2027
+
+All 41 decisions are recorded. Eleven approvals and 30 revision requests match the six batch rosters and pinned finals. Judges 08 approves Jair and the founder of Micah’s images. Correct direct gaze for Abimelech’s armourbearer, Gilead’s wife, Samson’s companion, the woman of Gaza, the man called by Delilah and the Levite at Gibeah. Square the companion’s shoulders to the camera. Judges 09 requires direct gaze for Samson’s young guide and the Levite’s servant. Preserve age and use restrained closed-mouth expressions.
+
+The 30 exact v001 holds cover 22 earlier approvals and eight escalations. Samson v002 remains selected. Applying the holds to the December 31 snapshot projects 590 eligible people, 637 matching sections, 2,221 held sections and 1,976 without individual cast. Judges 16:1–3 and 20:1–11 join the six previously identified matches requiring review. These counts are projections, not publication approvals. No dispatch or asset changes.
+
+Diagram review — All six sheets completed the existing owner transaction. The same scene audit now checks the complete hold register. No queue, infrastructure or permission changes.
+
 ## Owner holds in scene selection · January 1, 2027
 
 Judges 04 through 07 supplied 22 exact revision holds. The pinned jobs match 22 inventory source IDs. Fourteen still carried earlier approvals and eight were escalated. The [scene audit](../section-review/coverage.py) excludes the exact [held versions](../section-review/owner-revisions.json) even when a reader snapshot still marks them approved. Keep these entries after replacement. Samson v002 remains eligible. An owner approval alone does not promote an asset.
