@@ -15,15 +15,15 @@ From this directory run `python portrait_audit.py "$PCE" "$INVENTORY" "$READER_S
 | Of those, conditional editorial studies | 23 |
 | Of those, unresolved group or person readings without a study | 12 |
 | People with selected approved primaries | 612 |
-| Roster people in tracked cast | 1,397 |
-| Selected people in tracked cast | 358 |
-| Roster people without a cast token | 2,025 |
+| Roster people in tracked cast | 1,488 |
+| Selected people in tracked cast | 449 |
+| Roster people without a cast token | 1,934 |
 | Proposed cast IDs outside the roster | 78 |
 | Open inventory questions | 180 |
 | Questions explicitly referenced by a study | 73 |
 | Questions without that structured reference | 107 |
 
-See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 2,025 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
+See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 1,934 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
 
 ## All 35 missing prompts
 
@@ -80,3 +80,29 @@ Seven more sections bring 82 additional selected identities into the draft regis
 - Genesis 25:12–18 and 1 Chronicles 1:29–31 place Nebajoth/Nebaioth first and Hadar/Hadad eighth under Ishmael. The latter belongs to neither Edomite reign.
 - Genesis 35:21–26 groups twelve sons by mother. Exodus 1:1–7 names eleven arriving households and sets Joseph apart. In 1 Chronicles 2:1–5 follow the local order and expand Judah. Keep the two Hezrons in their respective branches.
 - Genesis 46:8–25 uses 71 individual reference studies across four family leaves. This count includes Er and Onan, who died in Canaan, and Joseph and his two sons in Egypt. Removing those five leaves 66. Adding Jacob and the three already in Egypt gives 70 in the household comparison of verses 26–27. Preserve the text’s explicit exclusion of the sons’ wives. Do not stage the full register as people travelling together or infer ages from primary portraits.
+
+## Esau and Seir
+
+Seven revisions add 39 selected people to existing casts. The number of matched drafts stays unchanged. [Parallel references](https://github.com/bentlema/terraform/pull/102) supplement 36 paternal links. The two accounts have different levels of detail.
+
+| Passages | Editorial treatment |
+|---|---|
+| Genesis 36:4–5, 10–14 and 1 Chronicles 1:35–37 | Read the five sons under Esau. Keep the names of the wives local. Match Zepho and Zephi between Omar and Gatam. Genesis supplies Timna’s maternal role. The Chronicles list does not justify making her Eliphaz’s son. |
+| Genesis 36:15–19 | Letter Korah under Eliphaz. Use Esau’s son only with Jeush and Jaalam. |
+| Genesis 36:20–25 and 1 Chronicles 1:38–40 | Use the paired positions Hemam/Homam, Alvan/Alian, Shepho/Shephi and Ajah/Aiah within the same households. Leave the Timna, Anah and Dishon identifications open. |
+| Genesis 36:26–28 and 1 Chronicles 1:41–42 | Keep Hemdan/Amram and the dependent group in lettering. Match Zaavan/Zavan and Akan/Jakan in Ezer’s line. Use Dishan’s Uz alongside Aran. |
+| Genesis 36:40–43 and 1 Chronicles 1:51–54 | Match Alvah/Aliah by position between Timnah and Jetheth. Preserve all eleven titles. Keep four as lettering to avoid assuming a portrait from another list. Show the dukes separately from the eight reigns. |
+
+These comparisons guide draft layouts. They do not change the production identity register or clear a pending study.
+
+## Genesis narrative review
+
+Nineteen further revisions add 52 selected identities. Across both passes 449 selected people now have draft references. These additions develop existing scenes without releasing any portrait holds.
+
+- Genesis 4:17–22 and 7:13 distinguish Cain’s family from Seth’s line and track all eight people entering the ark.
+- Genesis 11:27–30 and 22:20–24 distinguish both Nahors. Keep Iscah separate from Sarai. Place Aram below Kemuel and Rebekah below Bethuel.
+- Genesis 14:1–16 and 21–24 reverse the order of the two coalitions as the narrative moves to battle. Bela is the city also called Zoar. The king remains unnamed. Retain Abram’s three allies in the closing allocation.
+- Genesis 15:2 and 24:50–61 keep Eliezer and the unnamed servant separate. Genesis 18:7 and 37:15–17 give the young man and the man at Shechem their explicit tasks. Joseph’s youth study remains open.
+- Genesis 19:30–38, 20:14–18 and 21:15–21 use later family studies and time changes. Genesis 23:8, 26:34 and 41:45 use lineage insets for fathers named in the account. Genesis 32:16–20 stages the servants separately.
+
+Fifteen selected Genesis identities still lack a cast reference. Review the parents and wife in the Edomite royal notices separately from the succession, revisit the four names under Dishon, and check the unnamed mothers and fathers for purely relational references. Do not stage people as present solely because their names occur.

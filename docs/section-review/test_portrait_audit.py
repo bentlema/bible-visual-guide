@@ -111,10 +111,35 @@ class ParallelRegisters(unittest.TestCase):
 
     def test_two_hadads_and_same_order(self):
         kings = self.gen["36:31-39"]
-        self.assertEqual(kings, self.chr["1:43-54"])
+        self.assertEqual(kings, self.chr["1:43-54"][:8])
+        self.assertEqual(self.gen["36:40-43"][1:], self.chr["1:43-54"][8:])
         self.assertEqual(len(set(kings)), 8)
         self.assertEqual(kings[3], "genesis/hadad-son-of-bedad")
         self.assertEqual(kings[7], "genesis/hadar-king-of-edom")
+
+    def test_genesis_groups(self):
+        self.assertEqual(len(set(self.gen["7:11-16"])), 8)
+        kings = self.gen["14:1-7"]
+        self.assertEqual(len(set(kings)), 9)
+        self.assertEqual(self.gen["14:8-12"][:9], kings[4:] + kings[2:4] + kings[:2])
+        self.assertIn("genesis/aram-son-of-kemuel", self.gen["22:20-24"])
+        self.assertNotIn("genesis/aram-son-of-shem", self.gen["22:20-24"])
+        self.assertNotIn("genesis/eliezer", self.gen["24:50-61"])
+        self.assertIn("genesis/potipherah", self.gen["41:37-45"])
+        self.assertNotIn("genesis/potiphar", self.gen["41:37-45"])
+
+    def test_seir_and_esau(self):
+        horites = self.gen["36:20-30"]
+        combined = self.chr["1:34-42"]
+        self.assertEqual(combined[-len(horites):], horites)
+        self.assertEqual(set(self.gen["36:9-14"][1:]), set(combined[3:-len(horites)]))
+        self.assertEqual(self.gen["36:15-19"].count("genesis/korah-son-of-esau"), 1)
+        self.assertFalse(set(combined) & {
+            "genesis/anah-son-of-seir", "genesis/anah-child-of-zibeon",
+            "genesis/dishon-son-of-seir", "genesis/dishon-child-of-anah",
+            "genesis/timna", "genesis/korah-eliphaz-list"})
+        self.assertIn("genesis/uz-son-of-dishan", horites)
+        self.assertNotIn("genesis/uz-son-of-aram", horites)
 
     def test_branches(self):
         self.assertEqual(self.gen["10:1-5"], self.chr["1:5-7"])
