@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Trace Apollos and Paul between Corinth and Ephesus in Acts 18–19 · January 1, 2027
+
+Place Apollos at Corinth while Paul speaks to the disciples at Ephesus. Keep the vow in narration and avoid assigning a face to the haircut. Paul stays outside the theatre. Keep Gaius of Macedonia distinct from Gaius of Derbe and follow Aristarchus from the theatre to the voyage in Acts 27.
+
+[Graph #251](https://github.com/bentlema/terraform/pull/251) merged. Live deployment remains unverified. All 142 relationship tests and 39 section review CanonTests passed locally. Eight new references bring the register to 2,801 pairs across 2,031 anchors. No rendering or approval changes.
+
 ## Follow Paul from Philippi to Athens and trace the companions to Corinth · January 1, 2027
 
 Acts 16:40 names Lydia’s house. Keep her portrait at the river without requiring her presence at the farewell. Paul calls to the keeper before both prisoners teach. Jason and other brethren are taken before the rulers when the search fails. The escort carries instructions for Silas and Timothy from Athens. Show their arrival from Macedonia at Corinth in Acts 18:5.
