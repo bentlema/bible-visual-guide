@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Check life stages and reconcile all 180 inventory questions · January 1, 2027
+
+[Stage and question review](../section-review/stage-question-review.md) assigns a review route to all 180 questions. Sixty-seven have linked studies. Six new studies and Jeremiah’s chronology reduce the single existing prompt shortlist to 650 sections. All 18 local tests pass. Continue with the 28 lineage questions. No identity promotion, production approval or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Audit all portrait prompts and reconcile missing cast references · January 1, 2027
 
 [Portrait audit](../section-review/portrait-audit.md) verifies 3,387 distinct digests. Of 35 holds, 23 now have review-only studies and 12 remain group or individual questions. Added Ahuzzath to Genesis 26. Across the 740 scenes with one outstanding prompted person and no tracked study, 141 distinct people need review. Next check stage consistency and cross-reference the 180 inventory questions. No new approvals, submissions or deployment.

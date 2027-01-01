@@ -1,6 +1,6 @@
 """Synthetic cases for the private roster audit."""
 import unittest
-from portrait_audit import summarize
+from portrait_audit import check_routes, summarize
 
 
 class PortraitAuditTests(unittest.TestCase):
@@ -34,3 +34,22 @@ class PortraitAuditTests(unittest.TestCase):
     def test_study_outside_cast_fails(self):
         with self.assertRaises(ValueError):
             self.run_counts([(["a"], ["p"])])
+
+class RouteTests(unittest.TestCase):
+    def setUp(self):
+        self.questions = [{"id": "q", "anchors": ["John 1:40"]}]
+        self.register = [{"id": "q", "anchor": "John 1:40", "route": "study"}]
+        self.studies = [{"reconciles": ["q"]}]
+
+    def test_shared_question_counts_once(self):
+        self.assertEqual(check_routes(self.questions, self.studies * 2, self.register), {"study": 1})
+
+    def test_register_drift(self):
+        for invalid in ([], self.register * 2, [dict(self.register[0], anchor="John 1:41")],
+                        [dict(self.register[0], route="identity")]):
+            with self.assertRaises(ValueError):
+                check_routes(self.questions, self.studies, invalid)
+
+    def test_unknown_study_reference(self):
+        with self.assertRaises(ValueError):
+            check_routes(self.questions, [{"reconciles": ["other"]}], self.register)

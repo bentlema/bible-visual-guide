@@ -1,0 +1,902 @@
+[
+  {
+    "id": "question/2-samuel-the-person-who-identified-bathsheba-for-david",
+    "anchor": "2 Samuel 11:3",
+    "route": "role_only"
+  },
+  {
+    "id": "question/2-samuel-the-three-sons-of-absalom",
+    "anchor": "2 Samuel 14:27",
+    "route": "group"
+  },
+  {
+    "id": "question/2-samuel-nahash-in-abigails-family",
+    "anchor": "2 Samuel 17:25",
+    "route": "lineage"
+  },
+  {
+    "id": "question/2-samuel-the-five-sons-brought-up-by-michal-for-adriel",
+    "anchor": "2 Samuel 21:8",
+    "route": "group"
+  },
+  {
+    "id": "question/2-samuel-the-two-lionlike-men-of-moab",
+    "anchor": "2 Samuel 23:20",
+    "route": "group"
+  },
+  {
+    "id": "question/1-kings-nathan-in-the-list-of-officers",
+    "anchor": "1 Kings 4:5",
+    "route": "identity"
+  },
+  {
+    "id": "question/1-kings-the-pharaoh-who-sheltered-hadad",
+    "anchor": "1 Kings 11:18",
+    "route": "study"
+  },
+  {
+    "id": "question/1-kings-elijahs-servant-left-in-beersheba",
+    "anchor": "1 Kings 19:3",
+    "route": "study"
+  },
+  {
+    "id": "question/1-kings-the-man-of-god-who-spoke-before-the-second-battle",
+    "anchor": "1 Kings 20:28",
+    "route": "study"
+  },
+  {
+    "id": "question/1-kings-the-two-witnesses-against-naboth",
+    "anchor": "1 Kings 21:10",
+    "route": "study"
+  },
+  {
+    "id": "question/2-kings-the-other-son-of-the-prophets-widow",
+    "anchor": "2 Kings 4:1",
+    "route": "study"
+  },
+  {
+    "id": "question/2-kings-the-servant-who-drove-the-shunammites-ass",
+    "anchor": "2 Kings 4:24",
+    "route": "role_only"
+  },
+  {
+    "id": "question/2-kings-elishas-servitor-at-the-feeding-of-a-hundred",
+    "anchor": "2 Kings 4:43",
+    "route": "role_only"
+  },
+  {
+    "id": "question/2-kings-the-person-who-repeated-the-captive-girls-words",
+    "anchor": "2 Kings 5:4",
+    "route": "role_only"
+  },
+  {
+    "id": "question/2-kings-the-messenger-with-elishas-instructions-for-naaman",
+    "anchor": "2 Kings 5:10",
+    "route": "role_only"
+  },
+  {
+    "id": "question/2-kings-the-disciple-who-invited-elisha-to-jordan",
+    "anchor": "2 Kings 6:3",
+    "route": "role_only"
+  },
+  {
+    "id": "question/2-kings-the-four-men-outside-the-gate-of-samaria",
+    "anchor": "2 Kings 7:3",
+    "route": "study"
+  },
+  {
+    "id": "question/2-kings-the-eunuchs-at-jezebels-window",
+    "anchor": "2 Kings 9:32",
+    "route": "group"
+  },
+  {
+    "id": "question/2-kings-hena-and-ivah",
+    "anchor": "2 Kings 19:13",
+    "route": "collective_or_place"
+  },
+  {
+    "id": "question/1-chronicles-zeruiah-sister-named-with-abigail",
+    "anchor": "1 Chronicles 2:16",
+    "route": "study"
+  },
+  {
+    "id": "question/1-chronicles-ahlai-in-the-line-of-sheshan",
+    "anchor": "1 Chronicles 2:31",
+    "route": "lineage"
+  },
+  {
+    "id": "question/1-chronicles-the-daughter-of-sheshan-who-married-jarha",
+    "anchor": "1 Chronicles 2:35",
+    "route": "study"
+  },
+  {
+    "id": "question/1-chronicles-achsah-daughter-of-caleb-in-chronicles",
+    "anchor": "1 Chronicles 2:49",
+    "route": "lineage"
+  },
+  {
+    "id": "question/1-chronicles-salathiel-in-jeconiahs-genealogy",
+    "anchor": "1 Chronicles 3:17",
+    "route": "lineage"
+  },
+  {
+    "id": "question/1-chronicles-zerubbabel-in-pedaiahs-family",
+    "anchor": "1 Chronicles 3:19",
+    "route": "lineage"
+  },
+  {
+    "id": "question/1-chronicles-the-mother-of-miriam-shammai-and-ishbah",
+    "anchor": "1 Chronicles 4:17",
+    "route": "lineage"
+  },
+  {
+    "id": "question/1-chronicles-the-pharaoh-who-fathered-bithiah",
+    "anchor": "1 Chronicles 4:18",
+    "route": "lineage"
+  },
+  {
+    "id": "question/1-chronicles-hodiah-and-the-sister-of-naham",
+    "anchor": "1 Chronicles 4:19",
+    "route": "lineage"
+  },
+  {
+    "id": "question/1-chronicles-the-maternal-reference-in-the-entry-for-ashriel",
+    "anchor": "1 Chronicles 7:14",
+    "route": "lineage"
+  },
+  {
+    "id": "question/1-chronicles-zelophehad-in-chronicles",
+    "anchor": "1 Chronicles 7:15",
+    "route": "lineage"
+  },
+  {
+    "id": "question/1-chronicles-the-father-of-gibeon-in-benjamins-list",
+    "anchor": "1 Chronicles 8:29",
+    "route": "lineage"
+  },
+  {
+    "id": "question/1-chronicles-satan",
+    "anchor": "1 Chronicles 21:1",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/2-chronicles-huram-the-artisan",
+    "anchor": "2 Chronicles 4:11",
+    "route": "identity"
+  },
+  {
+    "id": "question/2-chronicles-the-prophet-who-rebuked-amaziah-over-the-gods-of-seir",
+    "anchor": "2 Chronicles 25:15",
+    "route": "role_only"
+  },
+  {
+    "id": "question/ezra-the-man-of-understanding-descended-from-mahli",
+    "anchor": "Ezra 8:18",
+    "route": "role_only"
+  },
+  {
+    "id": "question/nehemiah-the-daughters-of-shallum-who-repaired-the-wall",
+    "anchor": "Nehemiah 3:12",
+    "route": "group"
+  },
+  {
+    "id": "question/nehemiah-shiloni-in-maaseiahs-line",
+    "anchor": "Nehemiah 11:5",
+    "route": "lineage"
+  },
+  {
+    "id": "question/nehemiah-zabdiels-father",
+    "anchor": "Nehemiah 11:14",
+    "route": "lineage"
+  },
+  {
+    "id": "question/job-the-first-household-of-jobs-children",
+    "anchor": "Job 1:2",
+    "route": "group"
+  },
+  {
+    "id": "question/job-jobs-unresponsive-servant",
+    "anchor": "Job 19:16",
+    "route": "study"
+  },
+  {
+    "id": "question/job-the-seven-sons-in-jobs-restored-household",
+    "anchor": "Job 42:13",
+    "route": "group"
+  },
+  {
+    "id": "question/psalms-the-queen-of-the-royal-wedding-psalm",
+    "anchor": "Psalms 45:9",
+    "route": "role_only"
+  },
+  {
+    "id": "question/psalms-the-mother-referred-to-in-psalm-51",
+    "anchor": "Psalms 51:5",
+    "route": "lineage"
+  },
+  {
+    "id": "question/ecclesiastes-the-second-child-in-the-passage-on-succession",
+    "anchor": "Ecclesiastes 4:15",
+    "route": "role_only"
+  },
+  {
+    "id": "question/song-of-solomon-the-beloved-described-by-the-woman-in-the-song",
+    "anchor": "Song of Solomon 5:10",
+    "route": "study"
+  },
+  {
+    "id": "question/song-of-solomon-the-mother-addressed-in-the-songs-apple-tree-passage",
+    "anchor": "Song of Solomon 8:5",
+    "route": "lineage"
+  },
+  {
+    "id": "question/song-of-solomon-the-little-sister-in-the-closing-dialogue-of-the-song",
+    "anchor": "Song of Solomon 8:8",
+    "route": "lineage"
+  },
+  {
+    "id": "question/isaiah-the-virgin-of-isaiahs-sign",
+    "anchor": "Isaiah 7:14",
+    "route": "identity"
+  },
+  {
+    "id": "question/isaiah-immanuel",
+    "anchor": "Isaiah 7:14",
+    "route": "identity"
+  },
+  {
+    "id": "question/isaiah-the-watchman-in-the-oracle-about-babylon",
+    "anchor": "Isaiah 21:6",
+    "route": "study"
+  },
+  {
+    "id": "question/isaiah-the-caller-from-seir-in-the-burden-of-dumah",
+    "anchor": "Isaiah 21:11",
+    "route": "study"
+  },
+  {
+    "id": "question/isaiah-the-suffering-servant-in-isaiah",
+    "anchor": "Isaiah 52:13",
+    "route": "identity"
+  },
+  {
+    "id": "question/jeremiah-hilkiah-father-of-jeremiah",
+    "anchor": "Jeremiah 1:1",
+    "route": "study"
+  },
+  {
+    "id": "question/jeremiah-the-queen-addressed-alongside-the-king",
+    "anchor": "Jeremiah 13:18",
+    "route": "identity"
+  },
+  {
+    "id": "question/jeremiah-the-queen-deported-with-jeconiah",
+    "anchor": "Jeremiah 29:2",
+    "route": "identity"
+  },
+  {
+    "id": "question/jeremiah-hammelech-in-jerahmeels-lineage",
+    "anchor": "Jeremiah 36:26",
+    "route": "lineage"
+  },
+  {
+    "id": "question/jeremiah-the-royal-daughters-taken-from-mizpah",
+    "anchor": "Jeremiah 41:10",
+    "route": "group"
+  },
+  {
+    "id": "question/lamentations-the-afflicted-speaker-of-lamentations-3",
+    "anchor": "Lamentations 3:1",
+    "route": "study"
+  },
+  {
+    "id": "question/lamentations-the-captured-anointed-ruler-in-the-lament",
+    "anchor": "Lamentations 4:20",
+    "route": "identity"
+  },
+  {
+    "id": "question/ezekiel-the-man-with-the-writers-inkhorn",
+    "anchor": "Ezekiel 9:2",
+    "route": "study"
+  },
+  {
+    "id": "question/ezekiel-the-prince-who-goes-out-at-twilight",
+    "anchor": "Ezekiel 12:12",
+    "route": "identity"
+  },
+  {
+    "id": "question/ezekiel-the-two-sisters-in-ezekiels-allegory",
+    "anchor": "Ezekiel 23:4",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/ezekiel-the-prince-of-tyrus",
+    "anchor": "Ezekiel 28:2",
+    "route": "identity"
+  },
+  {
+    "id": "question/ezekiel-the-pharaoh-addressed-in-ezekiels-oracle-against-egypt",
+    "anchor": "Ezekiel 29:3",
+    "route": "identity"
+  },
+  {
+    "id": "question/ezekiel-gog-of-the-land-of-magog",
+    "anchor": "Ezekiel 38:2",
+    "route": "identity"
+  },
+  {
+    "id": "question/ezekiel-the-guide-with-the-measuring-reed-in-ezekiels-vision",
+    "anchor": "Ezekiel 40:3",
+    "route": "study"
+  },
+  {
+    "id": "question/daniel-the-fourth-figure-in-the-furnace",
+    "anchor": "Daniel 3:25",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/daniel-gabriel",
+    "anchor": "Daniel 8:16",
+    "route": "study"
+  },
+  {
+    "id": "question/daniel-the-man-clothed-in-linen-by-the-river",
+    "anchor": "Daniel 10:5",
+    "route": "study"
+  },
+  {
+    "id": "question/daniel-the-prince-opposed-to-the-messenger",
+    "anchor": "Daniel 10:13",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/daniel-michael-the-prince",
+    "anchor": "Daniel 10:13",
+    "route": "study"
+  },
+  {
+    "id": "question/daniel-the-prince-of-grecia",
+    "anchor": "Daniel 10:20",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/daniel-the-mighty-king-whose-kingdom-is-divided",
+    "anchor": "Daniel 11:3",
+    "route": "study"
+  },
+  {
+    "id": "question/daniel-the-southern-rulers-in-daniels-prophecy",
+    "anchor": "Daniel 11:5",
+    "route": "study"
+  },
+  {
+    "id": "question/daniel-the-kings-daughter-sent-to-make-an-agreement",
+    "anchor": "Daniel 11:6",
+    "route": "study"
+  },
+  {
+    "id": "question/daniel-the-northern-rulers-in-daniels-prophecy",
+    "anchor": "Daniel 11:6",
+    "route": "study"
+  },
+  {
+    "id": "question/daniel-the-daughter-of-women-in-daniels-prophecy",
+    "anchor": "Daniel 11:17",
+    "route": "study"
+  },
+  {
+    "id": "question/daniel-the-prince-who-ends-the-reproach-in-daniels-prophecy",
+    "anchor": "Daniel 11:18",
+    "route": "study"
+  },
+  {
+    "id": "question/daniel-the-ruler-described-as-a-raiser-of-taxes",
+    "anchor": "Daniel 11:20",
+    "route": "study"
+  },
+  {
+    "id": "question/daniel-the-person-who-obtains-the-kingdom-by-flatteries",
+    "anchor": "Daniel 11:21",
+    "route": "study"
+  },
+  {
+    "id": "question/hosea-the-woman-whom-hosea-was-told-to-love",
+    "anchor": "Hosea 3:1",
+    "route": "identity"
+  },
+  {
+    "id": "question/amos-the-king-of-edom-whose-bones-are-mentioned-in-amos",
+    "anchor": "Amos 2:1",
+    "route": "role_only"
+  },
+  {
+    "id": "question/amos-the-judge-in-the-oracle-against-moab",
+    "anchor": "Amos 2:3",
+    "route": "role_only"
+  },
+  {
+    "id": "question/obadiah-the-ambassador-sent-among-the-nations-in-obadiah",
+    "anchor": "Obadiah 1:1",
+    "route": "role_only"
+  },
+  {
+    "id": "question/micah-the-judge-of-israel-in-the-siege-passage",
+    "anchor": "Micah 5:1",
+    "route": "identity"
+  },
+  {
+    "id": "question/nahum-the-king-of-assyria-addressed-in-nahum",
+    "anchor": "Nahum 3:18",
+    "route": "role_only"
+  },
+  {
+    "id": "question/habakkuk-the-chief-singer-in-habakkuks-closing-direction",
+    "anchor": "Habakkuk 3:19",
+    "route": "role_only"
+  },
+  {
+    "id": "question/zechariah-the-measuring-figure-in-zechariahs-vision",
+    "anchor": "Zechariah 2:1",
+    "route": "study"
+  },
+  {
+    "id": "question/zechariah-the-woman-in-the-ephah",
+    "anchor": "Zechariah 5:7",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/zechariah-the-foolish-shepherd-in-zechariahs-sign",
+    "anchor": "Zechariah 11:15",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/malachi-the-messenger-sent-to-prepare-the-way",
+    "anchor": "Malachi 3:1",
+    "route": "identity"
+  },
+  {
+    "id": "question/malachi-elijah-in-the-closing-prophecy-of-malachi",
+    "anchor": "Malachi 4:5",
+    "route": "identity"
+  },
+  {
+    "id": "question/matthew-wife-of-simon-peter",
+    "anchor": "Matthew 8:14",
+    "route": "study"
+  },
+  {
+    "id": "question/matthew-men-calling-after-jesus-in-matthew-9",
+    "anchor": "Matthew 9:27",
+    "route": "group"
+  },
+  {
+    "id": "question/matthew-two-blind-men-by-jericho",
+    "anchor": "Matthew 20:30",
+    "route": "group"
+  },
+  {
+    "id": "question/matthew-caesar-in-the-tribute-question",
+    "anchor": "Matthew 22:17",
+    "route": "identity"
+  },
+  {
+    "id": "question/matthew-zacharias-son-of-barachias",
+    "anchor": "Matthew 23:35",
+    "route": "study"
+  },
+  {
+    "id": "question/matthew-barachias-father-of-zacharias",
+    "anchor": "Matthew 23:35",
+    "route": "study"
+  },
+  {
+    "id": "question/matthew-woman-with-ointment-at-simons-house",
+    "anchor": "Matthew 26:7",
+    "route": "study"
+  },
+  {
+    "id": "question/matthew-two-witnesses-against-jesus",
+    "anchor": "Matthew 26:60",
+    "route": "group"
+  },
+  {
+    "id": "question/mark-levi-at-the-receipt-of-custom",
+    "anchor": "Mark 2:14",
+    "route": "study"
+  },
+  {
+    "id": "question/mark-alphaeus-father-of-levi",
+    "anchor": "Mark 2:14",
+    "route": "study"
+  },
+  {
+    "id": "question/mark-james-the-less",
+    "anchor": "Mark 15:40",
+    "route": "study"
+  },
+  {
+    "id": "question/mark-joses-son-of-mary-at-the-cross",
+    "anchor": "Mark 15:40",
+    "route": "study"
+  },
+  {
+    "id": "question/luke-zorobabel-in-lukes-line",
+    "anchor": "Luke 3:27",
+    "route": "lineage"
+  },
+  {
+    "id": "question/luke-salathiel-in-lukes-line",
+    "anchor": "Luke 3:27",
+    "route": "lineage"
+  },
+  {
+    "id": "question/luke-cainan-between-sala-and-arphaxad",
+    "anchor": "Luke 3:36",
+    "route": "study"
+  },
+  {
+    "id": "question/luke-judas-brother-of-james-in-lukes-list",
+    "anchor": "Luke 6:16",
+    "route": "study"
+  },
+  {
+    "id": "question/luke-james-named-in-the-designation-of-judas",
+    "anchor": "Luke 6:16",
+    "route": "study"
+  },
+  {
+    "id": "question/luke-man-healed-of-loss-of-speech-in-luke-11",
+    "anchor": "Luke 11:14",
+    "route": "study"
+  },
+  {
+    "id": "question/john-other-disciple-of-john-who-followed-jesus-with-andrew",
+    "anchor": "John 1:40",
+    "route": "study"
+  },
+  {
+    "id": "question/john-the-disciple-whom-jesus-loved",
+    "anchor": "John 13:23",
+    "route": "study"
+  },
+  {
+    "id": "question/john-daughter-of-annas-implied-by-the-relationship-to-caiaphas",
+    "anchor": "John 18:13",
+    "route": "study"
+  },
+  {
+    "id": "question/john-disciple-known-to-the-high-priest",
+    "anchor": "John 18:15",
+    "route": "study"
+  },
+  {
+    "id": "question/john-sister-of-the-mother-of-jesus",
+    "anchor": "John 19:25",
+    "route": "study"
+  },
+  {
+    "id": "question/acts-high-priest-who-confronted-the-apostles",
+    "anchor": "Acts 5:17",
+    "route": "study"
+  },
+  {
+    "id": "question/acts-james-receiving-the-report-of-peters-escape",
+    "anchor": "Acts 12:17",
+    "route": "study"
+  },
+  {
+    "id": "question/acts-man-of-macedonia-in-pauls-vision",
+    "anchor": "Acts 16:9",
+    "route": "study"
+  },
+  {
+    "id": "question/acts-high-priest-at-the-beginning-of-festuss-governorship",
+    "anchor": "Acts 25:2",
+    "route": "study"
+  },
+  {
+    "id": "question/acts-caesar-appealed-to-by-paul",
+    "anchor": "Acts 25:21",
+    "route": "identity"
+  },
+  {
+    "id": "question/romans-lucius-sending-greetings-to-rome",
+    "anchor": "Romans 16:21",
+    "route": "study"
+  },
+  {
+    "id": "question/romans-jason-sending-greetings-to-rome",
+    "anchor": "Romans 16:21",
+    "route": "study"
+  },
+  {
+    "id": "question/romans-sosipater-kinsman-of-paul",
+    "anchor": "Romans 16:21",
+    "route": "study"
+  },
+  {
+    "id": "question/romans-erastus-the-chamberlain",
+    "anchor": "Romans 16:23",
+    "route": "study"
+  },
+  {
+    "id": "question/1-corinthians-sosthenes-named-with-paul-in-the-greeting",
+    "anchor": "1 Corinthians 1:1",
+    "route": "study"
+  },
+  {
+    "id": "question/1-corinthians-gaius-baptized-by-paul",
+    "anchor": "1 Corinthians 1:14",
+    "route": "study"
+  },
+  {
+    "id": "question/2-corinthians-man-caught-up-to-the-third-heaven",
+    "anchor": "2 Corinthians 12:2",
+    "route": "identity"
+  },
+  {
+    "id": "question/philippians-yokefellow-entreated-by-paul",
+    "anchor": "Philippians 4:3",
+    "route": "role_only"
+  },
+  {
+    "id": "question/2-thessalonians-man-of-sin",
+    "anchor": "2 Thessalonians 2:3",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/2-thessalonians-restrainer-in-2-thessalonians",
+    "anchor": "2 Thessalonians 2:7",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/1-timothy-alexander-named-alongside-hymenaeus",
+    "anchor": "1 Timothy 1:20",
+    "route": "study"
+  },
+  {
+    "id": "question/2-timothy-nero-named-in-the-subscription",
+    "anchor": "2 Timothy 4:22",
+    "route": "subscription"
+  },
+  {
+    "id": "question/james-james-servant-of-god-in-the-epistle",
+    "anchor": "James 1:1",
+    "route": "identity"
+  },
+  {
+    "id": "question/1-john-antichrist-mentioned-in-1-john",
+    "anchor": "1 John 2:18",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/2-john-the-elder-addressing-the-elect-lady",
+    "anchor": "2 John 1:1",
+    "route": "identity"
+  },
+  {
+    "id": "question/2-john-elect-lady-addressed-in-2-john",
+    "anchor": "2 John 1:1",
+    "route": "identity"
+  },
+  {
+    "id": "question/2-john-elect-sister-in-2-john",
+    "anchor": "2 John 1:13",
+    "route": "identity"
+  },
+  {
+    "id": "question/jude-jude-brother-of-james",
+    "anchor": "Jude 1:1",
+    "route": "identity"
+  },
+  {
+    "id": "question/jude-michael-the-archangel",
+    "anchor": "Jude 1:9",
+    "route": "identity"
+  },
+  {
+    "id": "question/revelation-john-on-patmos",
+    "anchor": "Revelation 1:9",
+    "route": "study"
+  },
+  {
+    "id": "question/revelation-jezebel-at-thyatira",
+    "anchor": "Revelation 2:20",
+    "route": "study"
+  },
+  {
+    "id": "question/revelation-death-on-the-pale-horse",
+    "anchor": "Revelation 6:8",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/revelation-abaddon-called-apollyon",
+    "anchor": "Revelation 9:11",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/revelation-the-two-witnesses",
+    "anchor": "Revelation 11:3",
+    "route": "study"
+  },
+  {
+    "id": "question/revelation-woman-clothed-with-the-sun",
+    "anchor": "Revelation 12:1",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/revelation-man-child-of-revelation-12",
+    "anchor": "Revelation 12:5",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/revelation-woman-in-the-wilderness-in-revelation-17",
+    "anchor": "Revelation 17:3",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/revelation-false-prophet-in-revelation",
+    "anchor": "Revelation 19:20",
+    "route": "vision_or_symbol"
+  },
+  {
+    "id": "question/earlier-abiezer",
+    "anchor": "Joshua 17:2",
+    "route": "collective_or_place"
+  },
+  {
+    "id": "question/earlier-valley-of-the-son-of-hinnom",
+    "anchor": "Joshua 18:16",
+    "route": "collective_or_place"
+  },
+  {
+    "id": "question/earlier-kenite-father-in-law",
+    "anchor": "Judges 1:16",
+    "route": "lineage"
+  },
+  {
+    "id": "question/earlier-gera-of-ehud",
+    "anchor": "Judges 3:15",
+    "route": "study"
+  },
+  {
+    "id": "question/earlier-abiezer-clan",
+    "anchor": "Judges 6:34",
+    "route": "collective_or_place"
+  },
+  {
+    "id": "question/earlier-millo-house",
+    "anchor": "Judges 9:6",
+    "route": "collective_or_place"
+  },
+  {
+    "id": "question/earlier-younger-sister-at-timnath",
+    "anchor": "Judges 15:2",
+    "route": "study"
+  },
+  {
+    "id": "question/earlier-levite-hired-by-micah",
+    "anchor": "Judges 17:7",
+    "route": "study"
+  },
+  {
+    "id": "question/earlier-jonathan-son-of-gershom",
+    "anchor": "Judges 18:30",
+    "route": "lineage"
+  },
+  {
+    "id": "question/earlier-gershom-son-of-manasseh",
+    "anchor": "Judges 18:30",
+    "route": "lineage"
+  },
+  {
+    "id": "question/earlier-manasseh-in-jonathans-line",
+    "anchor": "Judges 18:30",
+    "route": "lineage"
+  },
+  {
+    "id": "question/earlier-daughter-of-host-at-gibeah",
+    "anchor": "Judges 19:24",
+    "route": "study"
+  },
+  {
+    "id": "question/earlier-moabite-ruler-at-kadesh",
+    "anchor": "Judges 11:17",
+    "route": "role_only"
+  },
+  {
+    "id": "question/earlier-mother-of-orpah",
+    "anchor": "Ruth 1:8",
+    "route": "lineage"
+  },
+  {
+    "id": "question/earlier-priests-servant-at-shiloh",
+    "anchor": "1 Samuel 2:13",
+    "route": "role_only"
+  },
+  {
+    "id": "question/earlier-survivor-of-elis-house",
+    "anchor": "1 Samuel 2:33",
+    "route": "role_only"
+  },
+  {
+    "id": "question/earlier-faithful-priest-promised",
+    "anchor": "1 Samuel 2:35",
+    "route": "role_only"
+  },
+  {
+    "id": "question/earlier-anointed-before-whom-priest-walks",
+    "anchor": "1 Samuel 2:35",
+    "route": "role_only"
+  },
+  {
+    "id": "question/earlier-uncle-questioning-saul",
+    "anchor": "1 Samuel 10:14",
+    "route": "lineage"
+  },
+  {
+    "id": "question/earlier-matri-family-name",
+    "anchor": "1 Samuel 10:21",
+    "route": "collective_or_place"
+  },
+  {
+    "id": "question/earlier-moabite-king-in-samuels-speech",
+    "anchor": "1 Samuel 12:9",
+    "route": "identity"
+  },
+  {
+    "id": "question/earlier-bedan-in-samuels-speech",
+    "anchor": "1 Samuel 12:11",
+    "route": "identity"
+  },
+  {
+    "id": "question/earlier-four-unnamed-sons-of-jesse",
+    "anchor": "1 Samuel 16:10",
+    "route": "group"
+  },
+  {
+    "id": "question/earlier-daughter-promised-to-the-victor",
+    "anchor": "1 Samuel 17:25",
+    "route": "lineage"
+  },
+  {
+    "id": "question/earlier-other-listener-in-the-camp",
+    "anchor": "1 Samuel 17:30",
+    "route": "role_only"
+  },
+  {
+    "id": "question/earlier-respondent-at-sechu",
+    "anchor": "1 Samuel 19:22",
+    "route": "role_only"
+  },
+  {
+    "id": "question/earlier-brother-in-davids-excuse",
+    "anchor": "1 Samuel 20:29",
+    "route": "lineage"
+  },
+  {
+    "id": "question/earlier-mother-of-jonathan-son-of-saul",
+    "anchor": "1 Samuel 20:30",
+    "route": "lineage"
+  },
+  {
+    "id": "question/earlier-ahimelech-priest-of-nob",
+    "anchor": "1 Samuel 21:1",
+    "route": "study"
+  },
+  {
+    "id": "question/earlier-ahitub-father-of-ahimelech",
+    "anchor": "1 Samuel 22:9",
+    "route": "study"
+  },
+  {
+    "id": "question/earlier-zeruiah-parent-of-abishai",
+    "anchor": "1 Samuel 26:6",
+    "route": "study"
+  },
+  {
+    "id": "question/earlier-abinadab-son-of-saul",
+    "anchor": "1 Samuel 31:2",
+    "route": "study"
+  }
+]

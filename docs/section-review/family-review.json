@@ -141,7 +141,10 @@
         "Judges 18:27-31"
       ],
       "decision": "Hold against question/earlier-levite-hired-by-micah. This is one proposed design for the departing priest. Do not equate him automatically to Jonathan or the Gibeah traveller.",
-      "prompt": "Show a young adult Levite with dark close curls, softly angled cheeks, high temple line and deep brown eyes. Give him a short beard and a narrow russet hem on everyday woven clothing. Alert frontal gaze. Avoid high-priestly insignia or a visual claim about ancestry. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
+      "prompt": "Show a young adult Levite with dark close curls, softly angled cheeks, high temple line and deep brown eyes. Give him a short beard and a narrow russet hem on everyday woven clothing. Alert frontal gaze. Avoid high-priestly insignia or a visual claim about ancestry. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices.",
+      "reconciles": [
+        "question/earlier-levite-hired-by-micah"
+      ]
     },
     {
       "id": "judges/gera-father-of-ehud",
@@ -152,7 +155,10 @@
         "1 Chronicles 8:3-7"
       ],
       "decision": "Do not bind to a Genesis or Chronicles Gera merely by tribe and name. Preserve the patronymic as a proposed separate identity pending comparison.",
-      "prompt": "Depict a Benjamite adult with long cheek planes, straight nose, deep-set eyes and an iron-grey beard cut short. A plain ochre mantle rests on one shoulder. Keep a calm frontal gaze. Avoid a weapon or any implied handedness. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
+      "prompt": "Depict a Benjamite adult with long cheek planes, straight nose, deep-set eyes and an iron-grey beard cut short. A plain ochre mantle rests on one shoulder. Keep a calm frontal gaze. Avoid a weapon or any implied handedness. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices.",
+      "reconciles": [
+        "question/earlier-gera-of-ehud"
+      ]
     },
     {
       "id": "judges/younger-sister-of-timnite-wife",
@@ -162,7 +168,10 @@
         "Judges 15:2"
       ],
       "decision": "Age unspecified. Adult study only. The father suggests a marriage, which is not narrated as taking place.",
-      "prompt": "Paint an adult woman in frontal head and shoulders with soft dark brows, an oval jaw, wavy hair beneath an indigo head wrap and a modest woven tunic. Give her a composed expression. No bridal symbols or comparative beauty cues. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
+      "prompt": "Paint an adult woman in frontal head and shoulders with soft dark brows, an oval jaw, wavy hair beneath an indigo head wrap and a modest woven tunic. Give her a composed expression. No bridal symbols or comparative beauty cues. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices.",
+      "reconciles": [
+        "question/earlier-younger-sister-at-timnath"
+      ]
     },
     {
       "id": "judges/daughter-of-old-man-of-gibeah",
@@ -172,7 +181,10 @@
         "Judges 19:24"
       ],
       "decision": "The verse mentions her but does not assign her a personal name or exact age. No coercive scene or inferred parent beyond her father.",
-      "prompt": "A quiet head-and-shoulders portrait in a fully covering homespun garment with a pale flax scarf and a muted moss edge. Broad dark eyes, straight brows and a small rounded chin, natural neutral expression. Plain daylight background without figures or narrative action. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
+      "prompt": "A quiet head-and-shoulders portrait in a fully covering homespun garment with a pale flax scarf and a muted moss edge. Broad dark eyes, straight brows and a small rounded chin, natural neutral expression. Plain daylight background without figures or narrative action. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices.",
+      "reconciles": [
+        "question/earlier-daughter-of-host-at-gibeah"
+      ]
     },
     {
       "id": "2-samuel/mephibosheth-son-of-jonathan",
@@ -279,7 +291,10 @@
         "2 Samuel 8:17"
       ],
       "decision": "Hold with question/earlier-ahimelech-priest-of-nob. The Hittite at 26:6 is distinct. Do not equate the father of Abiathar with the son of Abiathar or with Ahiah without resolving the evidence.",
-      "prompt": "Depict a mature priest at Nob with a long tapered face, close grey-flecked beard, deep brown eyes and a quiet, questioning look. A plain light linen garment with a narrow woven band. No borrowed likeness or distinctive jewels of office. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals."
+      "prompt": "Depict a mature priest at Nob with a long tapered face, close grey-flecked beard, deep brown eyes and a quiet, questioning look. A plain light linen garment with a narrow woven band. No borrowed likeness or distinctive jewels of office. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals.",
+      "reconciles": [
+        "question/earlier-ahimelech-priest-of-nob"
+      ]
     },
     {
       "id": "1-samuel/ahitub-father-of-ahimelech",
@@ -291,7 +306,10 @@
         "1 Samuel 22:20"
       ],
       "decision": "Hold against question/earlier-ahitub-father-of-ahimelech. Compare the father of Ahiah before issuing a separate likeness or extending ancestry.",
-      "prompt": "An adult man with a strong bridge to the nose, broad cheek planes and a trimmed black beard with silver near the chin. Soft umber wool over a natural linen collar. Direct expression, no invented regalia or visual dependence on a disputed parent. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals."
+      "prompt": "An adult man with a strong bridge to the nose, broad cheek planes and a trimmed black beard with silver near the chin. Soft umber wool over a natural linen collar. Direct expression, no invented regalia or visual dependence on a disputed parent. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals.",
+      "reconciles": [
+        "question/earlier-ahitub-father-of-ahimelech"
+      ]
     },
     {
       "id": "1-samuel/abinadab-son-of-saul",
@@ -305,7 +323,10 @@
         "1 Chronicles 10:2"
       ],
       "decision": "Retain question/earlier-abinadab-son-of-saul. The name and father are explicit. Do not decide whether Ishui is an alias by list order alone. Keep separate from Jesse’s son and the ark custodian.",
-      "prompt": "An adult royal son with a strong level brow, narrow dark eyes, a straight nose and a close beard above a russet collar. Suggest the established Saul family through the forehead, leaving the mother unspecified. No battle wound, royal crown or armour. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals."
+      "prompt": "An adult royal son with a strong level brow, narrow dark eyes, a straight nose and a close beard above a russet collar. Suggest the established Saul family through the forehead, leaving the mother unspecified. No battle wound, royal crown or armour. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals.",
+      "reconciles": [
+        "question/earlier-abinadab-son-of-saul"
+      ]
     },
     {
       "id": "1-kings/ahijah-the-shilonite",
@@ -450,7 +471,10 @@
         "1 Kings 11:17-22"
       ],
       "decision": "No forced identity with Solomon’s father in law.",
-      "prompt": "Mature Egyptian ruler with an elongated oval face, wide spaced brown eyes and a clean jaw. White folded linen at the shoulder and a restrained blue and ochre collar. Attentive gaze. No dynastic inscription. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+      "prompt": "Mature Egyptian ruler with an elongated oval face, wide spaced brown eyes and a clean jaw. White folded linen at the shoulder and a restrained blue and ochre collar. Attentive gaze. No dynastic inscription. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions.",
+      "reconciles": [
+        "question/1-kings-the-pharaoh-who-sheltered-hadad"
+      ]
     },
     {
       "id": "1-kings/benhadad-opponent-of-ahab",
@@ -470,7 +494,10 @@
         "1 Kings 19:3"
       ],
       "decision": "Continuity with the lookout on Carmel is open. Compare before rendering.",
-      "prompt": "Young adult traveller with dark curls escaping an ochre headcloth, fine jaw and straight brows. A coarse flax tunic and dusty brown wrap. Calm attentive face. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+      "prompt": "Young adult traveller with dark curls escaping an ochre headcloth, fine jaw and straight brows. A coarse flax tunic and dusty brown wrap. Calm attentive face. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions.",
+      "reconciles": [
+        "question/1-kings-elijahs-servant-left-in-beersheba"
+      ]
     },
     {
       "id": "1-kings/man-of-god-at-aphek",
@@ -480,7 +507,10 @@
         "1 Kings 20:28"
       ],
       "decision": "Do not assume a separate or identical speaker relative to 20:13,22.",
-      "prompt": "Lean mature messenger with a narrow nose, level brown eyes, close dark beard flecked with grey and natural waves. Undyed wool mantle with a russet edge. Quietly resolute expression. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+      "prompt": "Lean mature messenger with a narrow nose, level brown eyes, close dark beard flecked with grey and natural waves. Undyed wool mantle with a russet edge. Quietly resolute expression. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions.",
+      "reconciles": [
+        "question/1-kings-the-man-of-god-who-spoke-before-the-second-battle"
+      ]
     },
     {
       "id": "1-kings/naboth-witness-a",
@@ -490,7 +520,10 @@
         "1 Kings 21:10-13"
       ],
       "decision": "Letters distinguish two actors only. No assertion about their speaking order.",
-      "prompt": "Adult townsman of Jezreel. Rounded jaw, short tight curls, dark close beard and an unbleached tunic edged in clay red. Neutral forward gaze without caricature or signs of guilt. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+      "prompt": "Adult townsman of Jezreel. Rounded jaw, short tight curls, dark close beard and an unbleached tunic edged in clay red. Neutral forward gaze without caricature or signs of guilt. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions.",
+      "reconciles": [
+        "question/1-kings-the-two-witnesses-against-naboth"
+      ]
     },
     {
       "id": "1-kings/naboth-witness-b",
@@ -500,7 +533,10 @@
         "1 Kings 21:10-13"
       ],
       "decision": "Letters distinguish two actors only. No assertion about their speaking order.",
-      "prompt": "Adult townsman of Jezreel. Long cheeks, receding wavy hair, narrow grey beard and a brown shoulder cloth over muted blue linen. Neutral forward gaze without caricature or signs of guilt. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+      "prompt": "Adult townsman of Jezreel. Long cheeks, receding wavy hair, narrow grey beard and a brown shoulder cloth over muted blue linen. Neutral forward gaze without caricature or signs of guilt. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions.",
+      "reconciles": [
+        "question/1-kings-the-two-witnesses-against-naboth"
+      ]
     },
     {
       "id": "2-kings/joash-son-of-ahaziah",
@@ -592,7 +628,10 @@
         "1 Chronicles 2:34-35"
       ],
       "decision": "Preserve the unnamed daughter. No automatic equation with Ahlai in 2:31.",
-      "prompt": "An adult woman of Judah with a long oval face, a small rounded chin, thick gently arched brows and dark hair gathered beneath a soft sand-coloured linen wrap. A madder border at the shoulder. Calm direct gaze. Reconcile family traits with Sheshan and Attai after review. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+      "prompt": "An adult woman of Judah with a long oval face, a small rounded chin, thick gently arched brows and dark hair gathered beneath a soft sand-coloured linen wrap. A madder border at the shoulder. Calm direct gaze. Reconcile family traits with Sheshan and Attai after review. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions.",
+      "reconciles": [
+        "question/1-chronicles-the-daughter-of-sheshan-who-married-jarha"
+      ]
     },
     {
       "id": "1-chronicles/amasai-chief-at-the-hold",
@@ -939,7 +978,10 @@
         "Jeremiah 20:15"
       ],
       "decision": "Proposed local identity for the named father. Compare 2 Kings 22:4 and 1 Chronicles 6:13 without assuming an identification. Family resemblance and design are artistic proposals. Do not confer high priestly insignia.",
-      "prompt": "Single adult father from a priestly family of Benjamin, shown hearing welcome news. Slightly lifted brows, warm brown eyes, dark curling beard with a few grey strands. Compare his brow and nose with the Jeremiah study before finalizing. Plain linen tunic with a muted clay-coloured mantle. Frontal, fully clothed head and shoulders on ivory paper, transparent rich watercolor over fine engraved ink. No ceremonial regalia, props or lettering."
+      "prompt": "Single adult father from a priestly family of Benjamin, shown hearing welcome news. Slightly lifted brows, warm brown eyes, dark curling beard with a few grey strands. Compare his brow and nose with the Jeremiah study before finalizing. Plain linen tunic with a muted clay-coloured mantle. Frontal, fully clothed head and shoulders on ivory paper, transparent rich watercolor over fine engraved ink. No ceremonial regalia, props or lettering.",
+      "reconciles": [
+        "question/jeremiah-hilkiah-father-of-jeremiah"
+      ]
     },
     {
       "id": "ezekiel/guide-with-measuring-reed",
@@ -950,7 +992,10 @@
         "Ezekiel 47:3-6"
       ],
       "decision": "Vision continuity study. The KJV describes appearance like brass and gives no personal name. Do not infer a historical identity or merge with the linen-clad man of chapter 9. Garment and facial design are artistic choices.",
-      "prompt": "A single adult male figure seen in a prophetic vision, upright and attentive, with a brass-like radiance modelled in transparent ochre, amber and olive washes. Calm eyes, a level brow and a simple unpatterned mantle. Frontal head and shoulders, fully clothed, fine engraved contours on warm ivory paper. Keep the metallic quality luminous without armour, wings, crown, inscriptions or props. Reserve the flax line and reed for full scenes."
+      "prompt": "A single adult male figure seen in a prophetic vision, upright and attentive, with a brass-like radiance modelled in transparent ochre, amber and olive washes. Calm eyes, a level brow and a simple unpatterned mantle. Frontal head and shoulders, fully clothed, fine engraved contours on warm ivory paper. Keep the metallic quality luminous without armour, wings, crown, inscriptions or props. Reserve the flax line and reed for full scenes.",
+      "reconciles": [
+        "question/ezekiel-the-guide-with-the-measuring-reed-in-ezekiels-vision"
+      ]
     },
     {
       "id": "daniel/gabriel",
@@ -961,7 +1006,10 @@
         "Daniel 9:21-23"
       ],
       "decision": "Daniel 9 explicitly recalls the earlier appearance. Do not assign this face to the unnamed speaker of chapter 10. Compare Luke 1 before rendering.",
-      "prompt": "An adult messenger with a long, composed face, dark alert eyes and gently raised brows. Soft reflected light at the edges of an unadorned ivory mantle. Suggest the quiet urgency of an explanation to a distressed listener. Leave wings and other attributes outside the composition. Fully clothed, one frontal head-and-shoulders study. Rich transparent watercolor over fine engraved ink on warm ivory paper. No lettering, props or scenery."
+      "prompt": "An adult messenger with a long, composed face, dark alert eyes and gently raised brows. Soft reflected light at the edges of an unadorned ivory mantle. Suggest the quiet urgency of an explanation to a distressed listener. Leave wings and other attributes outside the composition. Fully clothed, one frontal head-and-shoulders study. Rich transparent watercolor over fine engraved ink on warm ivory paper. No lettering, props or scenery.",
+      "reconciles": [
+        "question/daniel-gabriel"
+      ]
     },
     {
       "id": "daniel/michael-one-of-the-chief-princes",
@@ -973,7 +1021,10 @@
         "Daniel 12:1"
       ],
       "decision": "Distinct from human namesakes. Compare Jude and Revelation before production. Appearance is a proposed design only.",
-      "prompt": "A resolute adult figure with broad cheekbones, level eyes and a firm, closed mouth. Use restrained indigo folds over a pale tunic and a narrow band of warm light on the shoulders. Convey readiness to defend without a weapon, crown or armour. Fully clothed, one frontal head-and-shoulders study. Rich transparent watercolor over fine engraved ink on warm ivory paper. No lettering, props or scenery."
+      "prompt": "A resolute adult figure with broad cheekbones, level eyes and a firm, closed mouth. Use restrained indigo folds over a pale tunic and a narrow band of warm light on the shoulders. Convey readiness to defend without a weapon, crown or armour. Fully clothed, one frontal head-and-shoulders study. Rich transparent watercolor over fine engraved ink on warm ivory paper. No lettering, props or scenery.",
+      "reconciles": [
+        "question/daniel-michael-the-prince"
+      ]
     },
     {
       "id": "daniel/ahasuerus-father-of-darius-the-mede",
@@ -1070,7 +1121,10 @@
         "Matthew 9:9"
       ],
       "decision": "Conditional alias study only. Matching occupation, call and narrative sequence favor Matthew. Compare Luke 5:27–29. Reuse the Matthew likeness if confirmed. Do not render a second actor on this evidence.",
-      "prompt": "Preserve the brow, eyes, nose and beard of the Matthew study. Attentive adult face at the moment of looking up from work. Muted blue-green mantle with a plain woven edge. Fully clothed single subject, frontal head and shoulders, rich transparent watercolor over finely engraved pen contours on ivory paper. No text or objects."
+      "prompt": "Preserve the brow, eyes, nose and beard of the Matthew study. Attentive adult face at the moment of looking up from work. Muted blue-green mantle with a plain woven edge. Fully clothed single subject, frontal head and shoulders, rich transparent watercolor over finely engraved pen contours on ivory paper. No text or objects.",
+      "reconciles": [
+        "question/mark-levi-at-the-receipt-of-custom"
+      ]
     },
     {
       "id": "mark/alphaeus-father-of-levi",
@@ -1080,7 +1134,10 @@
         "Mark 2:14"
       ],
       "decision": "The father is named but not present in the scene. Compare Mark 3:18 without assuming James and Levi are brothers. Identity study only.",
-      "prompt": "A mature man with a broad brow and a short salt-and-pepper beard, attentive gaze and an unadorned earth-coloured wool mantle. Treat resemblance to Levi as provisional. Fully clothed single subject, frontal head and shoulders, rich transparent watercolor over finely engraved pen contours on ivory paper. No text or objects."
+      "prompt": "A mature man with a broad brow and a short salt-and-pepper beard, attentive gaze and an unadorned earth-coloured wool mantle. Treat resemblance to Levi as provisional. Fully clothed single subject, frontal head and shoulders, rich transparent watercolor over finely engraved pen contours on ivory paper. No text or objects.",
+      "reconciles": [
+        "question/mark-alphaeus-father-of-levi"
+      ]
     },
     {
       "id": "mark/daughter-of-jairus",
@@ -1123,7 +1180,10 @@
         "1 Chronicles 1:18"
       ],
       "decision": "Preserve the additional name in Luke without replacing the recorded Genesis sequence. Do not reuse the Cainan of Luke 3:37. The portrait is an editorial placeholder awaiting identity review.",
-      "prompt": "An adult man with close dark curls, a narrow beard and a steady gaze. Plain sand-coloured draped cloth. Keep a distinct facial structure from the Cainan linked to Enos. No geographical, occupational or age claims. Single fully clothed subject, frontal head and shoulders, fine engraved ink beneath transparent watercolor on warm ivory paper. No inscription or props."
+      "prompt": "An adult man with close dark curls, a narrow beard and a steady gaze. Plain sand-coloured draped cloth. Keep a distinct facial structure from the Cainan linked to Enos. No geographical, occupational or age claims. Single fully clothed subject, frontal head and shoulders, fine engraved ink beneath transparent watercolor on warm ivory paper. No inscription or props.",
+      "reconciles": [
+        "question/luke-cainan-between-sala-and-arphaxad"
+      ]
     },
     {
       "id": "luke/judas-of-james",
@@ -1135,7 +1195,10 @@
         "Mark 3:18"
       ],
       "decision": "Distinct from Judas Iscariot. Compare Thaddaeus in the parallel lists and Acts 1:13 before creating another likeness. Retain the KJV supplied relationship word.",
-      "prompt": "Use the Thaddaeus study for a conditional comparison only. Preserve that face and dress when evaluating continuity. A listening adult disciple, warm linen mantle and unobtrusive background. No bag, coins or invented attribute. Single fully clothed subject, frontal head and shoulders, fine engraved ink beneath transparent watercolor on warm ivory paper. No inscription or props."
+      "prompt": "Use the Thaddaeus study for a conditional comparison only. Preserve that face and dress when evaluating continuity. A listening adult disciple, warm linen mantle and unobtrusive background. No bag, coins or invented attribute. Single fully clothed subject, frontal head and shoulders, fine engraved ink beneath transparent watercolor on warm ivory paper. No inscription or props.",
+      "reconciles": [
+        "question/luke-judas-brother-of-james-in-lukes-list"
+      ]
     },
     {
       "id": "john/disciple-whom-jesus-loved",
@@ -1149,7 +1212,10 @@
         "John 21:20-24"
       ],
       "decision": "Continuity role only. John 21 recalls the supper but does not name the witness. Compare the existing John son of Zebedee design in review without committing to an identity or creating an extra person in 21:2.",
-      "prompt": "An attentive adult disciple seen in three-quarter rear view. Restrained brown mantle with a narrow unbleached border. Use posture and cloth for continuity while the face remains obscured. One fully clothed adult, head and shoulders, transparent rich watercolor on warm ivory paper with fine engraved contours. No lettering. Hold for identity review before rendering."
+      "prompt": "An attentive adult disciple seen in three-quarter rear view. Restrained brown mantle with a narrow unbleached border. Use posture and cloth for continuity while the face remains obscured. One fully clothed adult, head and shoulders, transparent rich watercolor on warm ivory paper with fine engraved contours. No lettering. Hold for identity review before rendering.",
+      "reconciles": [
+        "question/john-the-disciple-whom-jesus-loved"
+      ]
     },
     {
       "id": "john/judas-not-iscariot",
@@ -1275,7 +1341,10 @@
         "2 Kings 4:5-6"
       ],
       "decision": "Both sons bring vessels. Only one answers. Assign neither seniority nor an additional line of dialogue.",
-      "prompt": "A youth with a rounded chin, gently arched brows and close dark curls. Give him a simple long-sleeved flax tunic edged with a thin rust stripe and an attentive expression. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
+      "prompt": "A youth with a rounded chin, gently arched brows and close dark curls. Give him a simple long-sleeved flax tunic edged with a thin rust stripe and an attentive expression. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices.",
+      "reconciles": [
+        "question/2-kings-the-other-son-of-the-prophets-widow"
+      ]
     },
     {
       "id": "2-kings/benhadad-at-damascus",
@@ -1295,7 +1364,10 @@
         "2 Kings 7:3-10"
       ],
       "decision": "One of four anonymous group studies. Keep the group together. No assigned speaker, ranking, diagnosis beyond the wording, or individual biography.",
-      "prompt": "A broad brow and short black beard, with a faded olive wrap secured at one shoulder. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
+      "prompt": "A broad brow and short black beard, with a faded olive wrap secured at one shoulder. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices.",
+      "reconciles": [
+        "question/2-kings-the-four-men-outside-the-gate-of-samaria"
+      ]
     },
     {
       "id": "2-kings/samaria-gate-man-b",
@@ -1305,7 +1377,10 @@
         "2 Kings 7:3-10"
       ],
       "decision": "One of four anonymous group studies. Keep the group together. No assigned speaker, ranking, diagnosis beyond the wording, or individual biography.",
-      "prompt": "An angular jaw, soft brown eyes and grey curls under a sand-coloured headcloth. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
+      "prompt": "An angular jaw, soft brown eyes and grey curls under a sand-coloured headcloth. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices.",
+      "reconciles": [
+        "question/2-kings-the-four-men-outside-the-gate-of-samaria"
+      ]
     },
     {
       "id": "2-kings/samaria-gate-man-c",
@@ -1315,7 +1390,10 @@
         "2 Kings 7:3-10"
       ],
       "decision": "One of four anonymous group studies. Keep the group together. No assigned speaker, ranking, diagnosis beyond the wording, or individual biography.",
-      "prompt": "A narrow nose and long beard streaked with silver. A patched ochre mantle over a linen tunic. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
+      "prompt": "A narrow nose and long beard streaked with silver. A patched ochre mantle over a linen tunic. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices.",
+      "reconciles": [
+        "question/2-kings-the-four-men-outside-the-gate-of-samaria"
+      ]
     },
     {
       "id": "2-kings/samaria-gate-man-d",
@@ -1325,7 +1403,10 @@
         "2 Kings 7:3-10"
       ],
       "decision": "One of four anonymous group studies. Keep the group together. No assigned speaker, ranking, diagnosis beyond the wording, or individual biography.",
-      "prompt": "A rounded face, deep-set eyes and a closely trimmed beard above a weathered slate-blue collar. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
+      "prompt": "A rounded face, deep-set eyes and a closely trimmed beard above a weathered slate-blue collar. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices.",
+      "reconciles": [
+        "question/2-kings-the-four-men-outside-the-gate-of-samaria"
+      ]
     },
     {
       "id": "2-chronicles/mattaniah-in-jahaziels-line",
@@ -1420,7 +1501,10 @@
         "Song of Solomon 5:9-16"
       ],
       "decision": "Hold the identification with Solomon open. Use only within the description. Do not infer a spouse or a family tree from the speaking parts.",
-      "prompt": "An adult man with a light, ruddy complexion and abundant bushy raven-black locks. Luminous eyes and a calm expression. Fully covered shoulders in a fine cream robe. Let the gold and garden comparisons inform the palette only. Single fully clothed subject, direct gaze and frontal head and shoulders at eye level. Rich watercolor over delicate engraved ink on warm ivory paper. Quiet plain background without lettering. Unstated appearance and clothing are artistic proposals."
+      "prompt": "An adult man with a light, ruddy complexion and abundant bushy raven-black locks. Luminous eyes and a calm expression. Fully covered shoulders in a fine cream robe. Let the gold and garden comparisons inform the palette only. Single fully clothed subject, direct gaze and frontal head and shoulders at eye level. Rich watercolor over delicate engraved ink on warm ivory paper. Quiet plain background without lettering. Unstated appearance and clothing are artistic proposals.",
+      "reconciles": [
+        "question/song-of-solomon-the-beloved-described-by-the-woman-in-the-song"
+      ]
     },
     {
       "id": "isaiah/watchman-in-babylon-oracle",
@@ -1481,7 +1565,9 @@
         "Lamentations 3:1",
         "Lamentations 3:48-55"
       ],
-      "reconciles": [],
+      "reconciles": [
+        "question/lamentations-the-afflicted-speaker-of-lamentations-3"
+      ],
       "decision": "Conditional visual continuity for the first-person speaker within chapter 3. No author attribution, family connection or historical identification.",
       "prompt": "Fully clothed adult man, frontal eye-level head and shoulders. Hollow cheeks, wide dark eyes meeting the viewer, short uneven beard, coarse flax tunic and a faded brown wrap. A narrow cool shadow under the brow, warm reflected light at the jaw. Restrained grief. Rich watercolor over engraved ink on warm ivory paper. No lettering, chains or wounds. Appearance is an artistic proposal."
     },
@@ -2331,6 +2417,79 @@
       "reconciles": [],
       "decision": "Compare Joshua 13:21 and Cozbi’s father in Numbers 25:15. Do not promote a possible match.",
       "prompt": "Mature man with sun-lined features, closely trimmed grey beard and a dark red wool wrap. One fully clothed frontal subject, eye-level head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Age and features are design choices."
+    },
+    {
+      "id": "acts/paul-of-tarsus",
+      "name": "Paul during sustained missionary work",
+      "stage": "mature-ministry",
+      "evidence": [
+        "Acts 13:2-3",
+        "Acts 20:31",
+        "2 Corinthians 11:23-28"
+      ],
+      "reconciles": [],
+      "decision": "Relative continuity after the early Saul scenes. The sources establish sustained labour without an exact age.",
+      "prompt": "Retain Paul’s established nose, eye spacing, brow and complexion. Mature the young adult study with light lines at the eyes, a fuller beard and travel-worn flax mantle. Alert and intent, without wounds. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor and fine engraved ink on warm ivory paper. No lettering. Unspecified features are artistic choices."
+    },
+    {
+      "id": "acts/paul-of-tarsus",
+      "name": "Paul the aged",
+      "stage": "aged-prisoner",
+      "evidence": [
+        "Philemon 1:9",
+        "2 Timothy 4:6-8"
+      ],
+      "reconciles": [],
+      "decision": "Philemon explicitly says aged. The late-life reading of 2 Timothy is an editorial choice, not proof of a shared imprisonment.",
+      "prompt": "Preserve the same Paul in later years. Grey through the beard, receding hair, deeper cheek folds and steady direct gaze. Plain wool wrap over a linen tunic. No chains or prison setting in the reference. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor and fine engraved ink on warm ivory paper. No lettering. Unspecified features are artistic choices."
+    },
+    {
+      "id": "2-samuel/solomon-son-of-david",
+      "name": "Solomon after the building years",
+      "stage": "mature-reign",
+      "evidence": [
+        "1 Kings 9:10",
+        "2 Chronicles 8:1",
+        "1 Kings 10:1-3"
+      ],
+      "reconciles": [],
+      "decision": "Use after the twenty-year building marker. Reserve the older study for the late reign. The visit date is not fixed by this choice.",
+      "prompt": "Use the accession likeness with the same face geometry and hair texture. A mature king with a shaped dark beard, subtle lines at the brow and an indigo mantle with narrow gold edging. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor and fine engraved ink on warm ivory paper. No lettering. Unspecified features are artistic choices."
+    },
+    {
+      "id": "ezekiel/ezekiel-son-of-buzi",
+      "name": "Ezekiel in the later temple vision",
+      "stage": "later-vision",
+      "evidence": [
+        "Ezekiel 1:2",
+        "Ezekiel 40:1-4",
+        "Ezekiel 47:1-6"
+      ],
+      "reconciles": [],
+      "decision": "The years five and twenty-five are measured from captivity. Keep the guide distinct and do not infer an exact age.",
+      "prompt": "Carry the early adult priest’s features forward two decades. Light grey at the temples and beard, deeper brow lines, plain cream linen. Attentive expression. No reed or measuring line. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor and fine engraved ink on warm ivory paper. No lettering. Unspecified features are artistic choices."
+    },
+    {
+      "id": "matthew/jesus-christ",
+      "name": "Son of man among the candlesticks",
+      "stage": "candlesticks",
+      "evidence": [
+        "Revelation 1:12-18"
+      ],
+      "reconciles": [],
+      "decision": "Vision study only. Reserve feet, hand, stars, sword and candlesticks for the wider composition. No automatic reuse of an ordinary ministry portrait.",
+      "prompt": "Preserve identity continuity subject to owner review. White hair like wool and snow, eyes like flame, sun-bright face, long garment and golden girdle at the breast. Keep the face readable through layered warm washes. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor and fine engraved ink on warm ivory paper. No lettering. Unspecified features are artistic choices."
+    },
+    {
+      "id": "matthew/jesus-christ",
+      "name": "Faithful and True",
+      "stage": "rider",
+      "evidence": [
+        "Revelation 19:11-16"
+      ],
+      "reconciles": [],
+      "decision": "Vision study only. Reserve horse, sword, title and accompanying armies for the scene. Keep separate from the chapter 1 treatment.",
+      "prompt": "Maintain the owner-reviewed identity. Flame-like eyes and many crowns, blood-dipped vesture visible at the shoulders, luminous highlights on deep crimson. Leave the unknown name unreadable. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor and fine engraved ink on warm ivory paper. No lettering. Unspecified features are artistic choices."
     }
   ],
   "people": {
@@ -5245,6 +5404,9 @@
       },
       "WitnessTwo": {
         "21": "adult"
+      },
+      "Solomon": {
+        "9-10": "mature-reign"
       }
     },
     "2-kings": {
@@ -5385,6 +5547,9 @@
       },
       "AbdonDelegate": {
         "34": "adult"
+      },
+      "Solomon": {
+        "8-9": "mature-reign"
       }
     },
     "ezra": {
@@ -5481,8 +5646,10 @@
     "jeremiah": {
       "JerProphet": {
         "21": "later-ministry",
+        "24": "later-ministry",
         "25": "adult",
         "26": "adult",
+        "27": "adult",
         "28": "later-ministry",
         "29": "later-ministry",
         "45": "adult",
@@ -5501,6 +5668,9 @@
       "ElnathanJer": {
         "26": "adult",
         "36": "adult"
+      },
+      "JeremiahLater": {
+        "27": "later-ministry"
       }
     },
     "ezekiel": {
@@ -5513,6 +5683,9 @@
       },
       "InkhornEz": {
         "9-10": "vision"
+      },
+      "Ezekiel": {
+        "40-48": "later-vision"
       }
     },
     "daniel": {
@@ -5658,7 +5831,8 @@
         "7": "later-reign"
       },
       "PaulOfTarsusAc21": {
-        "7-8": "young-adult"
+        "7-8": "young-adult",
+        "13-28": "mature-ministry"
       },
       "MosesInfantAc": {
         "7": "infant"
@@ -5789,6 +5963,9 @@
       },
       "SarahPromiseRo": {
         "4": "age-90"
+      },
+      "PaulOfTarsusAc21": {
+        "1-16": "mature-ministry"
       }
     },
     "james": {
@@ -5813,6 +5990,75 @@
       },
       "WitnessBRev": {
         "11": "vision"
+      },
+      "JesusChristMt": {
+        "1": "candlesticks",
+        "19": "rider"
+      }
+    },
+    "1-corinthians": {
+      "PaulOfTarsusAc21": {
+        "1-16": "mature-ministry"
+      }
+    },
+    "2-corinthians": {
+      "PaulOfTarsusAc21": {
+        "1-13": "mature-ministry"
+      }
+    },
+    "galatians": {
+      "PaulOfTarsusAc21": {
+        "1-6": "mature-ministry"
+      }
+    },
+    "ephesians": {
+      "PaulOfTarsusAc21": {
+        "1-6": "mature-ministry"
+      }
+    },
+    "philippians": {
+      "PaulOfTarsusAc21": {
+        "1-4": "mature-ministry"
+      }
+    },
+    "colossians": {
+      "PaulOfTarsusAc21": {
+        "1-4": "mature-ministry"
+      }
+    },
+    "1-thessalonians": {
+      "PaulOfTarsusAc21": {
+        "1-5": "mature-ministry"
+      }
+    },
+    "2-thessalonians": {
+      "PaulOfTarsusAc21": {
+        "1-3": "mature-ministry"
+      }
+    },
+    "1-timothy": {
+      "PaulOfTarsusAc21": {
+        "1-6": "mature-ministry"
+      }
+    },
+    "2-timothy": {
+      "PaulOfTarsusAc21": {
+        "1-4": "aged-prisoner"
+      }
+    },
+    "titus": {
+      "PaulOfTarsusAc21": {
+        "1-3": "mature-ministry"
+      }
+    },
+    "philemon": {
+      "PaulOfTarsusAc21": {
+        "1": "aged-prisoner"
+      }
+    },
+    "2-peter": {
+      "PaulOfTarsusAc21": {
+        "3": "mature-ministry"
       }
     }
   },

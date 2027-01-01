@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Stage and question review](stage-question-review.md) records six additional treatments, the revised 650-section shortlist and all 180 question routes.
+
 [Portrait audit](portrait-audit.md) gives the current aggregate counts, all 35 prompt holds, and a reproducible private comparison. Earlier book totals below are historical checkpoints.
 
 [1 Timothy through Revelation](timothy-revelation-review.md) completes the initial book review and identifies remaining age, vision and identity holds.

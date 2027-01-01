@@ -71,6 +71,23 @@ def summarize(rows, questions, studies, selected, books):
     }
 
 
+def check_routes(questions, studies, register):
+    intake = {item["id"]: item["anchors"] for item in questions}
+    links = {key for study in studies for key in study.get("reconciles", [])}
+    require(links <= intake.keys(), "unknown study question")
+    require(len(register) == len(intake) == len(questions) and
+            {item["id"] for item in register} == intake.keys(), "question register mismatch")
+    routes = Counter()
+    for item in register:
+        key, route = item["id"], item["route"]
+        require(route in {"study", "group", "collective_or_place", "lineage", "identity",
+                          "vision_or_symbol", "role_only", "subscription"}, "unknown route")
+        require((key in links) == (route == "study"), "study route mismatch")
+        require(item["anchor"] in intake[key], "question anchor mismatch")
+        routes[route] += 1
+    return dict(routes)
+
+
 def run(pce, inventory, snapshot):
     with TemporaryDirectory() as temp, redirect_stdout(StringIO()):
         export = Path(temp) / "sections.json"
@@ -81,6 +98,8 @@ def run(pce, inventory, snapshot):
         studies = json.loads((HERE / "family-review.json").read_text(encoding="utf-8"))["proposals"]
         summary = summarize(rows, data["questions"], studies, selected,
                             json.loads(export.read_text(encoding="utf-8"))["books"])
+        register = json.loads((HERE / "question-review.json").read_text(encoding="utf-8"))
+        summary["question_routes"] = check_routes(data["questions"], studies, register)
         for key, category in (("matched", "cast_match"), ("held", "flagged"), ("unassigned", "unassigned")):
             require(summary["sections"].get(key, 0) == totals[category], "coverage mismatch")
     print(json.dumps(summary, indent=2, sort_keys=True))
