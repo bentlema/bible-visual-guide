@@ -1,5 +1,14 @@
 # Section review through Revelation
 
+## Isaiah · Editorial checkpoint
+
+[217 drafts](isaiah.txt) account for 66 chapters. Review 51:1–3 with adult Abraham and Sarah and 63:7–14 with Moses at the Exodus first. The private projection still contains 612 approved identities. None of the eight local Isaiah entries has a selected primary. Combined snapshot figures are 187 matches, 1,035 tracked holds and 1,160 drafts with no assigned portrait. Check staging even for matches.
+
+* Isaiah 7:3 and 8:1–4 establish two sons. The prophetess is explicitly mother of Mahershalalhashbaz. Leave the mother of Shearjashub unspecified. See the [newborn study](family-review.json). Keep Uriah the priest unassigned pending comparison with 2 Kings 16:10–16. Do not merge Tartan in Isaiah 20:1 with the officer of 2 Kings 18:17 on title alone.
+* Compare Isaiah 36–39 with 2 Kings 18:13–20:19 and 2 Chronicles 32. Reuse the delegation and king records. Isaiah 39:1 and 2 Kings 20:12 share the father Baladan, recipient, royal office and occasion, supporting one Babylonian sender under variant spellings. Preserve Isaiah’s order for the closing details in 38:21–22.
+* Preserve the transition from 52:13–15 into 53. Keep prophetic visions, comparisons, reported speech and later fulfilment distinct. Review messianic likeness separately before production. Keep Isaiah 65:20 alongside 65:17–25 when comparing Revelation 21.
+* Reader PR 48 adds 22 contextual and family links. Further review includes the unassigned witnesses and signs, cross-book attributions and the precise scope of repeated royal titles. No automatic new identity from a title alone.
+
 ## Proverbs through Song of Solomon · Editorial checkpoint
 
 | Book | Chapters | Verses | Drafts | Tracked holds | No assigned portrait |

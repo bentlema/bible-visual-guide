@@ -919,6 +919,16 @@
       ],
       "decision": "Continuity study for undated adult portrayals only. Do not infer a reign or exact age from a heading. Reuse a compatible approved study after review.",
       "prompt": "Preserve the established David face, ruddy complexion and eye shape, with a natural adult beard and an attentive, prayerful expression. Plain undyed wool mantle, no crown, weapon, inscription or location cues. Fully clothed frontal head and shoulders in rich translucent watercolor and fine engraved ink on warm ivory paper."
+    },
+    {
+      "id": "isaiah/mahershalalhashbaz-son-of-isaiah",
+      "name": "Mahershalalhashbaz at his naming",
+      "stage": "newborn",
+      "evidence": [
+        "Isaiah 8:3-4"
+      ],
+      "decision": "The naming follows the birth and precedes the child calling for either parent. Keep the newborn study distinct from any later childhood portrait. Appearance and wrapping are design choices.",
+      "prompt": "A fully swaddled newborn resting securely in a plain linen wrap. Soft rounded cheeks, a tiny chin, dark fine hair and gently closed eyes. Natural newborn proportions, head supported by the folded fabric. Warm paper, rich transparent watercolor and fine engraved contours. One subject, no writing or objects."
     }
   ],
   "people": {
@@ -1611,7 +1621,17 @@
     "SiegeEc": "ecclesiastes/the-besieging-king-in-the-account-of-the-little-city",
     "WiseEc": "ecclesiastes/the-overlooked-man-who-delivered-the-little-city",
     "VineMother": "song-of-solomon/the-mother-of-the-vineyard-keeper-in-the-song",
-    "Shulamite": "song-of-solomon/the-shulamite"
+    "Shulamite": "song-of-solomon/the-shulamite",
+    "ShearIsa": "isaiah/shearjashub",
+    "ZechIsa": "isaiah/zechariah-isaiah-8-2",
+    "ProphetessIsa": "isaiah/the-prophetess-who-bore-mahershalalhashbaz",
+    "MaherIsa": "isaiah/mahershalalhashbaz-son-of-isaiah",
+    "PharaohIsa": "isaiah/pharaoh-isaiah-19-11",
+    "SargonIsa": "isaiah/sargon",
+    "AdramIsa": "2-kings/adrammelech",
+    "ShareIsa": "2-kings/sharezer",
+    "MerodachIsa": "2-kings/berodachbaladan",
+    "SarahIsa": "genesis/sarah"
   },
   "columns": [
     "subject",
@@ -2838,6 +2858,11 @@
       },
       "SamuelAdult": {
         "99": "adult"
+      }
+    },
+    "isaiah": {
+      "MaherIsa": {
+        "8": "newborn"
       }
     }
   },
