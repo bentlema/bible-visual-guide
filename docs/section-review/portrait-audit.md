@@ -114,6 +114,19 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 The parallel lettering check verifies eight matching names and one local variant in 1 Chronicles 1:7, 11–12. Keep Genesis Caphtorim and Chronicles Caphthorim. Both lists place the parenthesis after Casluhim. The three names under Dedan appear in Genesis 25:3. In 1 Chronicles 1:32 the branch stops at Dedan, and verse 33 takes up Midian. These checks concern the wording of the lists and leave portrait eligibility open.
 
+A case-insensitive whole-word search of the 31,102 pinned verse bodies found 20 verse matches across the twelve exact roster spellings. All are in the genealogy lists. The following comparison terms were searched separately. Preserve the readings in each scene. Similar spelling alone does not settle identity.
+
+| Comparison | KJV occurrences | Visual decision |
+|---|---|---|
+| Caphthorim | 1 Chronicles 1:12 | Keep the local spelling opposite Caphtorim in Genesis 10:14. |
+| Chittim | Numbers 24:24, Isaiah 23:1,12, Jeremiah 2:10, Ezekiel 27:6, Daniel 11:30 | Use ships, coast or trade goods as the passage directs. Leave Kittim in the register. |
+| Caphtorims | Deuteronomy 2:23 | Picture a people moving into the Avims’ villages. |
+| Caphtor | Deuteronomy 2:23, Jeremiah 47:4, Amos 9:7 | Use a place label without fixing modern coordinates. |
+
+See [coast and trade](scene-links.md#coast-and-trade).
+
+[Jonadab’s kinship and the royal household](https://github.com/bentlema/terraform/pull/201) adds seven links. Record David as his uncle without attaching Jonadab to Mikloth’s son in 1 Chronicles 8:32.
+
 ## Which actions could help the most scenes?
 
 Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,078 have just one outstanding identity. In 664 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 664 sections involve 141 distinct people.
@@ -748,7 +761,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 1,466 scene connections separately from the 6,789 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 1,504 scene connections separately from the 6,796 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 
