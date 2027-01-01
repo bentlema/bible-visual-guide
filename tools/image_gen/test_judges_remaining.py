@@ -191,7 +191,7 @@ class RemainingJudges(unittest.TestCase):
         self.assertEqual(sheets, before)
         self.assertEqual(
             r.j.digest(drafts),
-            "7079ea1f6a65d162ec6b655fe14a6341af4c988b17b32f3ed829c7ddaafa7f48",
+            "5bdd5e7de2219b5cc4a5fb5c320f3659bbb0bea4c5e1c7778428e7d758109fbb",
         )
         self.assertEqual(
             [[i["metadata"]["person_id"] for i in group] for group in drafts],
@@ -213,6 +213,8 @@ class RemainingJudges(unittest.TestCase):
                 self.assertEqual(item["subject"], old["subject"])
                 self.assertEqual(item["references"], [])
                 self.assertIn(meta["appearance"], item["prompt"])
+                self.assertIn(r.REFERENCE_EDITS[meta["person_id"]][1], meta["appearance"])
+                self.assertNotIn("Part his lips", item["prompt"])
                 self.assertIn(meta["region"], item["prompt"])
                 self.assertTrue(item["prompt"].endswith(r.j.guide.FRONT_VIEW))
                 self.assertNotIn(

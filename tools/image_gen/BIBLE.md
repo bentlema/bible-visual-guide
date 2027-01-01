@@ -111,7 +111,7 @@ umask 077
 python3 -I -B tools/image_gen/judges_remaining.py "$D/history.json" "$D/judges-frontal" --deferred
 ```
 
-Expect `deferred.json` with SHA-256 `7079ea1f6a65d162ec6b655fe14a6341af4c988b17b32f3ed829c7ddaafa7f48`. It contains two ordered groups of five and one. The second contains Jephthah’s daughter. Both groups are unbound. Use a fresh plan to verify the unsent identities, approvals, holds, parent versions and spending authority before any release. Do not substitute this file for the completed operator's `waves.json` or restart those waves.
+Expect `deferred.json` with SHA-256 `5bdd5e7de2219b5cc4a5fb5c320f3659bbb0bea4c5e1c7778428e7d758109fbb`. It contains two ordered groups of five and one. The second contains Jephthah’s daughter. Both groups are unbound. Use a fresh plan to verify the unsent identities, approvals, holds, parent versions and spending authority before any release. Do not substitute this file for the completed operator's `waves.json` or restart those waves.
 
 ## Through 1 Samuel
 

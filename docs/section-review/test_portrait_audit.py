@@ -5,6 +5,16 @@ from portrait_audit import reviewed_rows, psalm_headings, check_treatments, chec
 
 
 class PortraitAuditTests(unittest.TestCase):
+    def test_judges_reference_rosters(self):
+        # The synthetic pipeline checkout omits the real editorial rosters.
+        import subprocess
+        import sys
+        from pathlib import Path
+        root = Path(__file__).resolve().parents[2]
+        self.assertTrue((root / "art-direction/character-registry/intake/judges.json").is_file())
+        subprocess.run([sys.executable, "-B", "-m", "unittest", "test_judges_remaining"],
+                       cwd=root / "tools/image_gen", check=True)
+
     def test_projection_counts_one_link_with_two_missing_roles_once(self):
         from projection_audit import projected_counts
         from collections import Counter

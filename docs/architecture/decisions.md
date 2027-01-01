@@ -1,5 +1,21 @@
 # Architecture decision register
 
+## Six deferred Judges portraits · January 1, 2027
+
+All six unbound briefs now use restrained expressions and preserve age, family cues and identity. Rebuild with the [deferred command](../../tools/image_gen/BIBLE.md#frontal-reference-portraits) from the repository root. The historical digest remains valid only for the earlier compiler. The full checkout now runs the roster tests skipped by sparse CI.
+
+| Subject | Required evidence before rendering |
+|---|---|
+| Jephthah | Preserve Gilead’s approval. Replace and approve the mother’s reference. |
+| Jether and Jotham | Approve corrected Gideon after reviewing Joash’s replacement. |
+| Abimelech | Approve corrected Gideon and the woman of Shechem. |
+| Tola | Approve corrected Puah after reviewing Dodo’s replacement. |
+| Jephthah’s daughter | Wait for her father’s approved version. |
+
+The offline drafts still name historical v001 jobs. Resolve and verify replacement versions before binding. No release, spend or inferred approval. Judges 08 and 09 remained pending at this check.
+
+Diagram review — Reference edits precede roster hashing. The existing diagrams retain the same approval, parent verification and dispatch sequence.
+
 ## Reference portrait expressions · January 1, 2027
 
 Mark limited reference portraits to a slight smirk, subtle grin, gentle smile or focused intensity. Use a closed mouth with relaxed lips and no teeth. Verify head alignment, direct eye contact and expression independently at full size. Revise open or hanging jaws, large smiles, anger, scowls and exaggerated expressions. Escalate uncertain readings. Apply to new work and corrections. Retain existing decisions and historical versions. Narrative scenes may show speech and emotion appropriate to the passage.
