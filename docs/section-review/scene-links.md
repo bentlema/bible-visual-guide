@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 723 reviewed section anchors with 781 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 802 reviewed section anchors with 849 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -164,8 +164,14 @@ A continuous reading path runs from Acts 20:28–38 to the end of Acts. Consecut
 
 [Hebrews comparisons](hebrews-comparisons.md) give 67 more anchors, distinguish co-listing from kinship and document the cast and hand positions at Jacob’s blessing.
 
+## James through Jude
+
+The 68 new paths include verbal echoes and illustrations. A comparison does not establish literary dependence. James supplies Elijah’s prayer and duration, while 1 Kings 18 supplies the posture and small cloud. The two passages about Noah in Peter share the flood account. Proverbs 26:11 supplies the dog comparison alone. Keep the sow in 2 Peter.
+
+Compare love and walking in truth across John’s letters without identifying the elect lady or combining the recipients. The two closings express hopes of visiting. Jude 9 shares rebuke language with Zechariah 3 and concerns the body of Moses, whose burial is recorded in Deuteronomy 34. Neither earlier passage narrates Michael’s dispute. Genesis 5 supplies Enoch’s position in the line, not the wording of Jude’s prophecy.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,562 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,698 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
