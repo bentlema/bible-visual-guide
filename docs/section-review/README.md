@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Cast audit](portrait-audit.md) now checks verse overlaps. Verify visible roles separately. Keep Sarah’s later years on hold in Romans 9.
+
 [Question findings](question-findings.md) covers all 180 cases. Primary verse checks do not settle disputed identifications.
 
 [Lineage decisions](lineage-decisions.md) and [identity decisions](identity-decisions.md) cover 55 questions. The updated register has 73 questions linked to studies.

@@ -1,10 +1,20 @@
 """Synthetic cases for the private roster audit."""
 import unittest
 from unittest.mock import Mock
-from portrait_audit import check_findings, check_routes, summarize
+from portrait_audit import review_candidates, check_findings, check_routes, summarize
 
 
 class PortraitAuditTests(unittest.TestCase):
+    def test_reference_overlap(self):
+        rows = [{"id": "a", "anchors": ["John 1:2", "John 1:3"],
+                 "registry_anchors": ["John 1:2"]},
+                {"id": "b", "registry_anchors": ["John 1:3", "John 1:4"]}]
+        scenes = [[1, i, j, "", [], []] for i, j in [(1, 2), (3, 3), (4, 4), (5, 5)]]
+        scenes.append([1, 2, 2, "", ["a"], ["a"]])
+        self.assertEqual(review_candidates(rows, {"a"}, {"John": scenes}),
+                         dict(all_selected=1, some_selected=1, none_selected=1, no_reference=1))
+        self.assertTrue(all(not row[4] for row in scenes[:-1]))
+
     def test_findings(self):
         pce = Mock()
         pce.read_bytes.return_value = b"Ge 1:1 text\n"
@@ -64,3 +74,31 @@ class RouteTests(unittest.TestCase):
     def test_unknown_study_reference(self):
         with self.assertRaises(ValueError):
             check_routes(self.questions, [{"reconciles": ["other"]}], self.register)
+
+class NumbersContinuityTests(unittest.TestCase):
+    def test_leaders_by_day_and_company(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).parent
+        tokens = json.loads((root / "family-review.json").read_text(encoding="utf8"))["people"]
+        sections = {}
+        for line in (root / "numbers.txt").read_text(encoding="utf8").splitlines():
+            if not line.strip() or line.startswith("#"):
+                continue
+            ref, *cast = line.split("|")[0].split()
+            sections[ref] = cast
+        days = [tokens[k] for ref in ("7:10-17", "7:18-29", "7:30-47", "7:48-65", "7:66-83")
+                for k in sections[ref]]
+        self.assertEqual(len(set(days)), 12)
+        self.assertEqual(days, ["exodus/naashon"] + ["numbers/" + pair for pair in (
+            "nethaneel-son-of-zuar", "eliab-son-of-helon", "elizur-son-of-shedeur",
+            "shelumiel-son-of-zurishaddai", "eliasaph-son-of-deuel", "elishama-son-of-ammihud",
+            "gamaliel-son-of-pedahzur", "abidan-son-of-gideoni", "ahiezer-son-of-ammishaddai",
+            "pagiel-son-of-ocran", "ahira-son-of-enan")])
+        self.assertEqual([tokens[k] for k in sections["10:11-28"]], days)
+        self.assertEqual([tokens[k] for k in sections["1:1-19"][2:]],
+                         [days[i] for i in (3, 4, 0, 1, 2, 6, 7, 8, 9, 10, 5, 11)])
+
+
+if __name__ == "__main__":
+    unittest.main()

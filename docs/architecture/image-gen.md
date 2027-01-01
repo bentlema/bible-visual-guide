@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Follow the twelve princes through census, offerings and march · January 1, 2027
+
+[Portrait audit](../section-review/portrait-audit.md) compares inventory references to unassigned drafts. Ten revised sections include all twelve leaders, Joshua, the singers in Judges and two separate promise studies in Romans. 573 matched, 2,134 held, 2,127 unassigned. All 21 local tests passed. See bentlema/terraform#98 for the corresponding evidence. No rendering, approval changes or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Complete written findings for all 180 inventory questions · January 1, 2027
 
 [Question findings](../section-review/question-findings.md) adds 125 findings. All 180 primary anchors passed the pinned KJV audit and 19 local tests passed. Keep conditional studies separate from confirmed identities. No new portrait approvals or deployment. Next compare roster references with unassigned sections.

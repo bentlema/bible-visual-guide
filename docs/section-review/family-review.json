@@ -1999,10 +1999,11 @@
         "Genesis 21:5",
         "Genesis 18:12",
         "1 Peter 3:6",
-        "Hebrews 11:11"
+        "Hebrews 11:11",
+        "Romans 9:9"
       ],
       "reconciles": [],
-      "decision": "Use for the late promise recollections in Romans 4 and 1 Peter 3 and Sarah in Hebrews 11. Keep primary identity intact and review continuity separately.",
+      "decision": "Use for the late promise recollections in Romans 4 and 9, 1 Peter 3 and Hebrews 11. Keep primary identity intact and review continuity separately.",
       "prompt": "Age the approved Sarah to ninety. Silver hair visible at the temples beneath her familiar covering, fine lines at the eyes, natural changes to the jawline and a thoughtful, steady gaze. Maintain the reference face proportions, complexion, eye colour and clothing palette. One fully clothed frontal head-and-shoulders portrait, direct gaze, rich watercolor over engraved ink on ivory paper. No lettering. Age cues are artistic choices."
     },
     {
@@ -4040,7 +4041,19 @@
     "JonathanDan": "judges/jonathan-of-dan",
     "GershomDan": "judges/gershom-father-of-jonathan",
     "ManassehDan": "judges/manasseh-in-jonathans-line",
-    "OrpahMother": "ruth/mother-of-orpah"
+    "OrpahMother": "ruth/mother-of-orpah",
+    "NahshonNu7": "exodus/naashon",
+    "NethaneelNu7": "numbers/nethaneel-son-of-zuar",
+    "EliabNu7": "numbers/eliab-son-of-helon",
+    "ElizurNu7": "numbers/elizur-son-of-shedeur",
+    "ShelumielNu7": "numbers/shelumiel-son-of-zurishaddai",
+    "EliasaphNu7": "numbers/eliasaph-son-of-deuel",
+    "ElishamaNu7": "numbers/elishama-son-of-ammihud",
+    "GamalielNu7": "numbers/gamaliel-son-of-pedahzur",
+    "AbidanNu7": "numbers/abidan-son-of-gideoni",
+    "AhiezerNu7": "numbers/ahiezer-son-of-ammishaddai",
+    "PagielNu7": "numbers/pagiel-son-of-ocran",
+    "AhiraNu7": "numbers/ahira-son-of-enan"
   },
   "columns": [
     "subject",
