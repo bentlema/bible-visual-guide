@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 632 have matching tracked cast, 2,176 have holds and 2,026 lack individual tokens. Among held drafts, 1,055 have just one outstanding identity. In 668 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 668 sections involve 142 distinct people.
+Of 4,834 drafts, 670 have matching tracked cast, 2,177 have holds and 1,987 lack individual tokens. Among held drafts, 1,056 have just one outstanding identity. In 668 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 668 sections involve 142 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,026 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. The local reader snapshot gives 111 with all exact matches selected, 7 with some, 54 with none and 1,854 without a reference. Refresh after any inventory or cast change. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 1,987 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. The local reader snapshot gives 90 with all exact matches selected, 7 with some, 54 with none and 1,836 without a reference. Refresh after any inventory or cast change. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -170,7 +170,7 @@ The [poetry review](scene-treatments.md) adds six casts with outstanding require
 
 ## Reader stage detail
 
-The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 857 sections have 934 held person appearances and 936 stage labels. These counts overlap the broader portrait holds.
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 858 sections have 935 held person appearances and 937 stage labels. These counts overlap the broader portrait holds.
 
 In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
 
@@ -400,3 +400,12 @@ Matthew 16:9–12 and Mark 8:19–20 recall both events separately. Preserve the
 In John 6:31–32 show Moses in the recalled wilderness scene from Exodus 16:14–18. Moses identifies the giver. Distinguish ordinary spoiled leftovers from the sabbath provision of Exodus 16:22–24.
 
 The [reader evidence](https://github.com/bentlema/terraform/pull/138) traces the disciple at supper through John 13:23–26, 19:26–27, 20:2–8 and 21:7, 20. Keep the name unresolved. The home arrangement with Mary supplies no biological link. Compare John 6:71, 12:4 and 13:2, 26 for the father of Judas. Do not substitute Simon Peter.
+
+## Review of instructions and remembered households
+
+Of 111 sections with all exact inventory matches selected in the previous snapshot, 21 gained a cast. Twenty match approved portraits. Joshua 20:1–6 requires the older Joshua study. The remaining 90 include two reviewed sections deliberately left anonymous. A separate check of direct instructions in the KJV found 18 additional sections without exact inventory anchors. All 18 use selected portraits, giving 38 additional cast matches across the two checks. These counts describe the local reader snapshot.
+
+- Exodus 2:23–25 names Abraham, Isaac and Jacob in that order. Leviticus 26:42 reverses the sequence. Use a covenant inset in both and avoid identifying the dying king from an inventory match alone.
+- In Leviticus 2:1–3 and 3:1–5 keep the priests anonymous. Aaron’s sons are described collectively. In 6:8–9, 17:1–2 and 22:1–2 Aaron is an addressee. In 7:31–34 label his household’s portion separately from the officiating priest’s share.
+- Use Moses at the opening or closing notice of the commands. Keep him separate from the priest, debtor, borrower and other illustrative roles. In Numbers 10:1–10 the sons of Aaron sound the trumpets. Do not cast Aaron as the trumpeter.
+- Deuteronomy 24:9 recalls Miriam. Use Numbers 12:14–15 for the separate memory of her exclusion. Joshua 20:1–6 recalls the charge through Moses. Compare Numbers 35:9–15, 22–28 for the difference between refuge, judgment and return.

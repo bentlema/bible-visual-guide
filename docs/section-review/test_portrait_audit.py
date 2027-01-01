@@ -294,6 +294,33 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
 
+    def test_commands_outside_exact_inventory_matches(self):
+        for book, refs in (
+                (self.ex, "30:11-16 30:34-38"),
+                (self.lev, "7:22-27 21:1-9 22:26-33 23:1-8 23:9-22 23:23-32 27:1-13"),
+                (self.nu, "5:5-10 5:11-31 15:1-16 15:17-31 15:37-41 35:9-21")):
+            for ref in refs.split():
+                self.assertEqual(book[ref], ["exodus/moses"])
+        for ref in ("6:19-23", "6:24-30", "22:17-25"):
+            self.assertEqual(self.lev[ref], ["exodus/moses", "exodus/aaron"])
+
+    def test_instruction_and_covenant_insets(self):
+        moses = "exodus/moses"
+        fathers = ["genesis/abraham", "genesis/isaac", "genesis/jacob"]
+        self.assertEqual(self.ex["2:23-25"], fathers)
+        self.assertEqual(self.lev["26:40-46"], fathers[::-1] + [moses])
+        for ref in ("2:1-3", "3:1-5"):
+            self.assertEqual(self.lev[ref], [])
+        for ref in ("4:1-12", "5:14-19", "6:1-7", "14:1-9", "18:1-18",
+                    "19:1-10", "20:1-9", "25:1-7", "27:26-34"):
+            self.assertEqual(self.lev[ref], [moses])
+        for ref in ("6:8-13", "7:28-38", "17:1-9", "22:1-16"):
+            self.assertEqual(self.lev[ref], [moses, "exodus/aaron"])
+        for ref in ("5:1-4", "6:1-12", "10:1-10", "28:1-15"):
+            self.assertEqual(self.nu[ref], [moses])
+        self.assertEqual(self.deut["24:6-13"], [moses, "exodus/miriam"])
+        self.assertEqual(self.jos["20:1-6"], ["exodus/joshua", moses])
+
     def test_feedings_and_supper_witness(self):
         jesus = "matthew/jesus-christ"
         for group in (self.matthew["14:13-21"], self.matthew["15:29-39"],

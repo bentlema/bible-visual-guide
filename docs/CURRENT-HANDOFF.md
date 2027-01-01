@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Review 39 instructions and recollections from Exodus through Joshua · January 1, 2027
+
+[Instruction review](section-review/portrait-audit.md) adds 38 matches using selected portraits and retains the older Joshua hold. Direct KJV review found 18 of the 39 outside the exact inventory references. All 66 local coverage and portrait tests passed. The full local reader audit verified 670 matching drafts, 2,177 held and 1,987 without individual assignments. All remaining treatments reconcile. No new approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Check the two feedings and the witness at supper · January 1, 2027
 
 [Bread and witnesses](section-review/portrait-audit.md) reviews sixteen scenes across six books. [Twelve reader links](https://github.com/bentlema/terraform/pull/138) merged. All 53 local portrait tests passed. The pinned KJV audit and local reader snapshot confirm 3,387 prompt digests and 612 selected primary identities. Of 4,834 drafts, 632 match tracked cast, 2,176 have holds and 2,026 lack individual assignments. The 111 unassigned sections with all exact matches selected need editorial review. No approvals or deployment.
