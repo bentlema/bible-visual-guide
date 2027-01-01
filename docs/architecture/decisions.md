@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Review Revelation imagery and connect all 22 chapters · January 1, 2027
+
+[Revelation comparisons](../section-review/scene-links.md) add 81 reading paths and refine nine scene briefs. Tests cover every Revelation chapter, both unnamed witnesses and the singers. All 1,860 directions passed simulated reader navigation. Reviewed nine open questions without changing identities. No rendering, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace earlier passages across James through Jude · January 1, 2027
 
 [Reader review](../section-review/scene-links.md) adds 68 links and revises eight briefs. All 1,698 navigation directions passed in simulation. [Jude graph](https://github.com/bentlema/terraform/pull/181) completes the three warning pairs. No changes to casting, approval, rendering or deployment.

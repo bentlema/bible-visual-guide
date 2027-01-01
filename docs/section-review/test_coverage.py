@@ -11,6 +11,14 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_revelation_witnesses_remain_distinct_and_unnamed(self):
+        lines = (review.HERE / "revelation.txt").read_text(encoding="utf8").splitlines()
+        cast = {head[0]: head[1:] for line in lines if line.strip()
+                for head in [line.split(" | ")[0].split()]}
+        for span in ("11:3-6", "11:7-10", "11:11-14"):
+            self.assertEqual(cast[span], ["WitnessARev", "WitnessBRev"])
+        self.assertEqual(cast["15:1-4"], ["-"])
+
     def test_hebrews_blessing_reuses_genesis_sons(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}
@@ -76,6 +84,15 @@ class CanonTests(unittest.TestCase):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         self.assertEqual(review.scene_links(books, links), links)
         self.assertIn(["Judges 16:15-22", "recalls", "Judges 13:1-7"], links)
+        chapters = {int(a.split()[1].split(":")[0]) for a, kind, _ in links
+                    if a.startswith("Revelation ") and kind == "recalls"}
+        self.assertEqual(chapters, set(range(1, 23)))
+        for source, target in (
+            ("9:3-6", "Exodus 10:12-20"), ("9:7-12", "Joel 2:1-11"),
+            ("11:3-6", "Zechariah 4:8-14"), ("13:1-4", "Revelation 12:3-6"),
+            ("22:1-2", "Genesis 2:8-14"), ("22:1-2", "Ezekiel 47:7-12"),
+        ):
+            self.assertIn(["Revelation " + source, "recalls", target], links)
         path = [f"Acts {ch}:{a}-{b}" for ch, a, b in books["Acts"]
                 if ch > 20 or (ch == 20 and a == 28)]
         self.assertEqual((path[0], path[-1]), ("Acts 20:28-38", "Acts 28:30-31"))
