@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[John and Acts](john-acts-review.md) address ten questions about witnesses, offices and kinship, and separate the Damascus accounts from the later hearings.
+
 [Mark and Luke](mark-luke-review.md) document ten intake questions, the tomb speaker, and two genealogy compositions with selected portrait references.
 
 [Obadiah through Malachi](obadiah-malachi-review.md) and [Matthew](matthew-review.md) cover the memorial names, prophetic references and Gospel parallels.
