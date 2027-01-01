@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Reconcile Benjamin’s registers and audit sibling links against parent chains · January 1, 2027
+
+[Benjamin’s registers](../section-review/portrait-audit.md) preserve local names and household counts across four drafts. Keep Ard and Naaman unresolved across generations. The offline audit found 368 recorded sibling or twin pairs, zero repeats and zero parent-chain overlaps. All 80 Guide and 80 dashboard relationship tests passed. No approvals, renders or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Preserve Issachar and Naphtali name variants across five register scenes · January 1, 2027
 
 [Household comparison](../section-review/portrait-audit.md#first-chronicles-household-registers) records local spellings in Genesis 46, Numbers 26 and 1 Chronicles 7. Keep unresolved variants in lettering and separate the judge Tola. Verified 78 Guide tests and 79 dashboard tests. Terraform #146 adds 27 sibling links. No approvals, render requests or deployments.

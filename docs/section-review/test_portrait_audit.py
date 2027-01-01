@@ -11,15 +11,29 @@ class PortraitAuditTests(unittest.TestCase):
 
         def project(rows):
             ids = {r["id"] for r in rows}
-            return [dict(source=dict(id=a), target=dict(id=b), certainty=certainty)
+            return [dict(source=dict(id=a), type="listed_with", target=dict(id=b), certainty=certainty)
                     for a, b, certainty in [("a", "b", "recorded"), ("c", "d", "possible"),
                                              ("b", "c", "recorded")]
                     if {a, b} <= ids]
 
         result = projected_counts(project, {"a", "b"}, {"b", "c", "d"}, Counter("ccda"))
+        self.assertEqual(result.pop("sibling_review")["pairs"], 0)
         self.assertEqual(result, dict(visible=1, held=2, possible_within_held=1,
                                      proposed_endpoints=2, proposed_cast_appearances=3,
                                      held_by_endpoint=[2, 1]))
+
+    def test_sibling_review_respects_direction_and_excludes_possible_edges(self):
+        from projection_audit import sibling_review
+
+        def edge(a, kind, b, certainty="recorded"):
+            return dict(source=dict(id=a), type=kind, target=dict(id=b), certainty=certainty)
+
+        rows = [edge("a", "parent_of", "b"), edge("b", "parent_of", "c"),
+                edge("a", "sibling_of", "c"), edge("c", "sibling_of", "a"),
+                edge("x", "twin_of", "y"), edge("x", "parent_of", "y", "possible"),
+                edge("b", "sibling_of", "x", "possible")]
+        self.assertEqual(sibling_review(rows), dict(pairs=2, repeated_pairs=1,
+                                                  parent_chain_overlap=1))
 
     def test_lookup_projection_is_idempotent(self):
         books = {"Psalms": [(83, 1, 18, "", [], "")]}
@@ -625,7 +639,7 @@ class ParallelRegisters(unittest.TestCase):
         self.assertNotIn("genesis/hezron-son-of-reuben", self.nu["26:12-27"])
         panel = self.nu["26:28-41"]
         self.assertEqual(panel[:2], ["genesis/manasseh", "genesis/ephraim"])
-        self.assertEqual(panel[-4:], ["numbers/shuthelah", "numbers/becher-son-of-ephraim",
+        self.assertEqual(panel[-7:-3], ["numbers/shuthelah", "numbers/becher-son-of-ephraim",
                                       "numbers/tahan", "numbers/eran"])
         self.assertNotIn("genesis/becher", panel)
         self.assertNotIn("genesis/ard", panel)
@@ -654,6 +668,19 @@ class ParallelRegisters(unittest.TestCase):
         for unrelated in ("judges/tola-son-of-puah", "judges/puah-son-of-dodo",
                           "exodus/puah", "ezra/jashub"):
             self.assertNotIn(unrelated, self.chr["7:1-5"] + self.nu["26:12-27"])
+
+    def test_benjamin_household_portraits_follow_each_register(self):
+        bela = "genesis/belah"
+        ashbel = "genesis/ashbel"
+        becher = "genesis/becher"
+        self.assertEqual(self.nu["26:28-41"][-3:], ["genesis/benjamin", bela, ashbel])
+        self.assertEqual(self.chr["7:6-13"][:3], ["genesis/benjamin", bela, becher])
+        self.assertEqual(self.chr["8:1-7"], ["genesis/benjamin", bela, ashbel])
+        for key in ("genesis/ard", "genesis/naaman"):
+            self.assertIn(key, self.gen["46:8-25"])
+            self.assertNotIn(key, self.nu["26:28-41"] + self.chr["8:1-7"])
+        self.assertNotIn(becher, self.nu["26:28-41"])
+        self.assertNotIn(ashbel, self.chr["7:6-13"])
 
     def test_second_census_register_totals(self):
         import re
