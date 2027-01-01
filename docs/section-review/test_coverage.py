@@ -30,16 +30,35 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
-    def test_paul_recollection_preserves_both_studies(self):
+    def test_repeated_cast_preserves_each_stage_once(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}
-        lines = (review.HERE / "acts.txt").read_text(encoding="utf8").splitlines()
-        line, = [row for row in lines if row.startswith("22:17-21 ")]
-        names = line.split(" | ")[0].split()[1:]
         holds = review.stage_holds(data, ids, {(p["id"], p["stage"]) for p in data["proposals"]})
-        cast, stages = review.export_cast("acts", 22, names, ids, holds)
-        self.assertEqual(cast.count("acts/paul-of-tarsus"), 1)
-        self.assertEqual(stages["acts/paul-of-tarsus"], ["mature-ministry", "young-adult"])
+        cases = [
+            ["judges", "16:15-22", "judges/samson", ["captivity"]],
+            ["2-kings", "21:1-9", "2-kings/manasseh-son-of-hezekiah", ["adult"]],
+            ["2-chronicles", "24:1-3", "2-kings/joash-son-of-ahaziah", ["adult"]],
+            ["2-chronicles", "33:1-9", "2-kings/manasseh-son-of-hezekiah", ["adult"]],
+            ["2-chronicles", "34:1-7", "1-kings/josiah-king-of-judah", ["youth"]],
+            ["psalms", "105:16-23", "genesis/joseph", ["youth", "young-adult"]],
+            ["acts", "7:9-16", "genesis/joseph", ["youth"]],
+            ["acts", "7:17-29", "exodus/moses", ["infant", "age-40"]],
+            ["acts", "22:1-5", "acts/paul-of-tarsus", ["student", "mature-ministry"]],
+            ["acts", "22:6-16", "acts/paul-of-tarsus", ["mature-ministry"]],
+            ["acts", "22:17-21", "acts/paul-of-tarsus", ["mature-ministry", "young-adult"]],
+            ["acts", "26:9-18", "acts/paul-of-tarsus", ["mature-ministry"]],
+            ["2-corinthians", "11:30-33", "acts/paul-of-tarsus", ["mature-ministry"]],
+        ]
+        for book, span, person, expected in cases:
+            with self.subTest(book=book, span=span):
+                lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+                line, = [row for row in lines if row.startswith(span + " ")]
+                names = line.split(" | ")[0].split()[1:]
+                self.assertGreater(sum(ids[name] == person for name in names), 1)
+                chapter = int(span.split(":")[0])
+                cast, stages = review.export_cast(book, chapter, names, ids, holds)
+                self.assertEqual(cast.count(person), 1)
+                self.assertEqual(stages[person], expected)
 
     def test_acts_upper_room_and_identity_hold(self):
         lines = (review.HERE / "acts.txt").read_text(encoding="utf8").splitlines()
