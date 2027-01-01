@@ -1008,6 +1008,36 @@
       ],
       "decision": "Carry the same identity through the later courts and the earlier Belshazzar visions. Age cues are artistic estimates.",
       "prompt": "Retain the younger study’s nose, eye spacing and brow line. Silver threads in hair and a neatly kept beard, creases beside the eyes, an attentive gaze and a plain high-quality dark blue mantle. Omit the feast’s temporary gold chain. Fully clothed, one frontal head-and-shoulders study. Rich transparent watercolor over fine engraved ink on warm ivory paper. No lettering, props or scenery."
+    },
+    {
+      "id": "hosea/jezreel-son-of-gomer",
+      "name": "Jezreel at naming",
+      "stage": "newborn",
+      "evidence": [
+        "Hosea 1:3-4"
+      ],
+      "decision": "Review against the current primary before producing another version. Preserve maternal resemblance to Gomer. Design cues are illustrative and establish no paternal identity.",
+      "prompt": "One fully swaddled newborn, head gently supported by folded linen, calm expression and natural infant proportions. Dark down, a rounded cheek and a soft rust-coloured border to the wrap. Compare the brow and nose to Gomer’s approved design when available. Rich transparent watercolor over fine engraved pen work, warm ivory paper, no lettering or objects."
+    },
+    {
+      "id": "hosea/loruhamah-daughter-of-gomer",
+      "name": "Loruhamah at naming",
+      "stage": "newborn",
+      "evidence": [
+        "Hosea 1:6"
+      ],
+      "decision": "Review against the current primary before producing another version. Preserve maternal resemblance to Gomer. Design cues are illustrative and establish no paternal identity.",
+      "prompt": "One fully swaddled newborn, head gently supported by folded linen, calm expression and natural infant proportions. Soft dark curls, a slightly tapered chin and a thin olive band along the cloth. Compare the brow and nose to Gomer’s approved design when available. Rich transparent watercolor over fine engraved pen work, warm ivory paper, no lettering or objects."
+    },
+    {
+      "id": "hosea/loammi-son-of-gomer",
+      "name": "Loammi at naming",
+      "stage": "newborn",
+      "evidence": [
+        "Hosea 1:8-9"
+      ],
+      "decision": "Review against the current primary before producing another version. Preserve maternal resemblance to Gomer. Design cues are illustrative and establish no paternal identity.",
+      "prompt": "One fully swaddled newborn, head gently supported by folded linen, calm expression and natural infant proportions. Fine hair, a broad brow and a quiet blue-grey edge to the swaddle. Compare the brow and nose to Gomer’s approved design when available. Rich transparent watercolor over fine engraved pen work, warm ivory paper, no lettering or objects."
     }
   ],
   "people": {
@@ -1777,7 +1807,28 @@
     "DariusMed": "daniel/darius-the-median",
     "GabrielDan": "daniel/gabriel",
     "MichaelDan": "daniel/michael-one-of-the-chief-princes",
-    "AhasDan": "daniel/ahasuerus-father-of-darius-the-mede"
+    "AhasDan": "daniel/ahasuerus-father-of-darius-the-mede",
+    "HoseaP": "hosea/hosea-son-of-beeri",
+    "GomerP": "hosea/gomer-daughter-of-diblaim",
+    "JezreelP": "hosea/jezreel-son-of-gomer",
+    "LoRuP": "hosea/loruhamah-daughter-of-gomer",
+    "LoAmP": "hosea/loammi-son-of-gomer",
+    "JarebP": "hosea/king-jareb",
+    "JoelP": "joel/joel-son-of-pethuel",
+    "AmosP": "amos/amos-of-tekoa",
+    "AmaziahP": "amos/amaziah-the-priest-of-bethel",
+    "ObadP": "obadiah/obadiah-the-prophet",
+    "JonahP": "2-kings/jonah-son-of-amittai",
+    "ShipmasterP": "jonah/the-shipmaster-who-woke-jonah",
+    "NinevehKing": "jonah/the-king-of-nineveh-who-put-on-sackcloth",
+    "NahumP": "nahum/nahum-the-elkoshite",
+    "HabP": "habakkuk/habakkuk-the-prophet",
+    "ZephP": "zephaniah/zephaniah-son-of-cushi",
+    "HeldaiZ": "zechariah/heldai-zechariah-6-10",
+    "TobijahZ": "zechariah/tobijah-zechariah-6-10",
+    "JedaiahZ": "zechariah/jedaiah-zechariah-6-10",
+    "SherezerZ": "zechariah/sherezer",
+    "RegemZ": "zechariah/regemmelech"
   },
   "columns": [
     "subject",
@@ -3087,6 +3138,17 @@
         "1": "training",
         "12": "later-service",
         "5-10": "later-service"
+      }
+    },
+    "hosea": {
+      "JezreelP": {
+        "1": "newborn"
+      },
+      "LoRuP": {
+        "1": "newborn"
+      },
+      "LoAmP": {
+        "1": "newborn"
       }
     }
   },

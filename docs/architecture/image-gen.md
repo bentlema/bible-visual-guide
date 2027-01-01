@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace all twelve Minor Prophets in 181 sections through Malachi · December 31, 2026
+
+The [section register](../section-review/README.md) covers the 37 books from Leviticus through Malachi. All 1,050 new verse references matched the pinned KJV in order in memory. Totals are 839 chapters, 20,399 verses and 3,015 drafts. Six additions match approved cast, 54 have tracked holds and 121 have no assigned portrait. Three proposed newborn studies await review. [Reader PR 52](https://github.com/bentlema/terraform/pull/52) merged after all checks. Genesis and Exodus reconciliation, New Testament coverage, local Python and browser reruns and live deployment remain open. No render or approval action.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Daniel in 55 sections and review the Ezekiel references · December 31, 2026
 
 The [section register](../section-review/README.md) now covers 25 books from Leviticus through Daniel. Checked 357 ordered Daniel verses in memory. Totals are 772 chapters, 19,349 verses and 2,834 drafts. Five portrait studies and three proposed links await review. [Reader PR 51](https://github.com/bentlema/terraform/pull/51) merged after all checks, including a regression test for 38 corrected relationship labels. Deployment and local Python rerun pending. No rendering or approval action.
