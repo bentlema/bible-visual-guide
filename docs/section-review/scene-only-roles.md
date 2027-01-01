@@ -1,6 +1,6 @@
 # Cast records without a person-to-person link
 
-The [graph snapshot](https://github.com/bentlema/terraform/commit/6f85c99720da474686373b50af0180cbdd35fa2b) has no person-to-person edge for these 23 cast IDs across 34 assignments. Each has a scene context. These are review decisions for this snapshot, not a claim that the roles can never be linked. Recheck the named counterpart gaps at Nehemiah 11:21 and Isaiah 20:1 first.
+The [graph snapshot](https://github.com/bentlema/terraform/commit/6087abf89d3ab929cb25a9b61fc8c85630a6b506) has no person-to-person edge for these 21 cast IDs across 32 assignments. Each has a scene context. These are review decisions for this snapshot, not a claim that the roles can never be linked. Gispa and Sargon now have explicit links to proposed roles at Ophel and Ashdod. The links require both endpoints in the inventory before they appear in production.
 
 Compare the resolved unique cast IDs from all 66 books with both endpoints of every book relationship and the built-in Samson family records. Include proposed and uncertain endpoints for this source comparison. Actual dashboard visibility still requires inventory records for both people.
 
@@ -16,10 +16,8 @@ Compare the resolved unique cast IDs from all 66 books with both endpoints of ev
 | `2-kings/the-priest-returned-to-teach-in-bethel` | 2 Kings 17:24-28 | 2 Kings 17:27–28 leaves the returning priest unnamed. Keep the commissioning king by office. |
 | `ezra/governor-at-register-review` | Ezra 2:59-63, Nehemiah 7:61-65 | Ezra 2:63 and Nehemiah 7:65 give the title Tirshatha. Retain the office without assigning a personal likeness. |
 | `2-chronicles/oded-before-the-host-of-samaria` | 2 Chronicles 28:9-15 | 2 Chronicles 28:9 addresses the returning host. The four leaders speak afterward. |
-| `nehemiah/gispa` | Nehemiah 11:20-24 | Nehemiah 11:21 names Ziha alongside Gispa over the Nethinims. Resolve the local Ziha record before assigning a colleague. |
 | `lamentations/man-who-has-seen-affliction` | Lamentations 3:1-9, Lamentations 3:19-24, Lamentations 3:25-33, Lamentations 3:40-48, Lamentations 3:49-54, Lamentations 3:55-60 | Lamentations 3:1 introduces a first-person voice. Do not select a named author by default. |
 | `isaiah/pharaoh-isaiah-19-11` | Isaiah 19:11-17 | Isaiah 19:11 gives the title and collective counsellors. Do not borrow another Pharaoh. |
-| `isaiah/sargon` | Isaiah 20:1-1 | Isaiah 20:1 explicitly says Sargon sent Tartan. Resolve the Ashdod office separately from the Tartan at Jerusalem before linking. |
 | `isaiah/watchman-in-babylon-oracle` | Isaiah 21:1-10 | Isaiah 21:6–9 stages a watchman within the oracle. Preserve the report without a historical name. |
 | `song-of-solomon/beloved-in-the-description` | Song of Solomon 5:9-16 | Song of Solomon 5:9–16 gives a poetic description. A likeness does not establish the beloved’s name. |
 | `ecclesiastes/the-solitary-labourer-of-ecclesiastes` | Ecclesiastes 4:7-8 | Ecclesiastes 4:8 explicitly describes the absence of a second, child or brother. |
@@ -34,4 +32,4 @@ Compare the resolved unique cast IDs from all 66 books with both endpoints of ev
 
 [Scene navigation](https://github.com/bentlema/terraform/pull/193) lets a proposed role open a filtered list without a character profile. Use Show in chapter to clear the filter and focus the same passage. The profile route stays available for inventory records.
 
-A simulated reader used real cast assignments with an empty profile list to exercise the fallback for all 1,720 unique cast IDs. All 6,913 section assignments returned to the correct card with focus and scrolling. This is a stress test. Only 82 cast IDs were outside the roster in the private snapshot. Verify both routes in the authenticated browser after release.
+A simulated reader used real cast assignments with an empty profile list to exercise the fallback for all 1,723 unique cast IDs. All 6,916 section assignments returned to the correct card with focus and scrolling. This is a stress test. The draft register now includes 85 proposed IDs outside the December roster. Verify both routes in the authenticated browser after release.

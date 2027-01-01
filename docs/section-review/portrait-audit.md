@@ -18,7 +18,7 @@ From this directory run `python portrait_audit.py "$PCE" "$INVENTORY" "$READER_S
 | Roster people in tracked cast | 1,638 |
 | Selected people in tracked cast | 598 |
 | Roster people without a cast token | 1,784 |
-| Proposed cast IDs outside the roster | 82 |
+| Proposed cast IDs outside the roster | 85 |
 | Open inventory questions | 180 |
 | Questions explicitly referenced by a study | 76 |
 | Questions without that structured reference | 104 |
@@ -39,11 +39,19 @@ The [identity cast review](identity-cast.md) checks each explicit identity hold 
 
 [Prophetic roles](https://github.com/bentlema/terraform/pull/190) adds 14 relationships. Ezekiel 41:1–4 now carries both the prophet’s later vision review and the guide’s vision review. The second hold changes the number of single-person gaps by one. Do not substitute the measuring figure in Zechariah 2. The father in Daniel 11:6 is the southern king in the passage. No parent has been supplied for the daughter of women in 11:17.
 
-[Chronicles](https://github.com/bentlema/terraform/pull/191) adds 35 links. The five sons in 1 Chronicles 2:6 supply ten sibling pairs. Keep Zimri distinct from Zabdi pending review and do not assign the later musicians’ likenesses to Ethan and Heman. Do not assign Ahlai to Jarha’s wife. In 2 Chronicles 31:13 ten overseers serve under both brothers. Nine have mapped identities. Keep Jehiel first in lettering without borrowing the singer in 29:14.
+[Chronicles](https://github.com/bentlema/terraform/pull/191) adds 35 links. The five sons in 1 Chronicles 2:6 supply ten sibling pairs. Keep Zimri distinct from Zabdi pending review and do not assign the later musicians’ likenesses to Ethan and Heman. Do not assign Ahlai to Jarha’s wife. In 2 Chronicles 31:13 ten overseers serve under both brothers. All ten now have local records, including a proposed study for Jehiel. Do not borrow the likeness from 29:14.
 
 [Household roles](https://github.com/bentlema/terraform/pull/192) adds ten links. Both sons in 2 Kings 4 help their mother and one reports the supply exhausted. The father question remains open. In Judges 17 the Levite’s service in the household does not make him Micah’s child.
 
-[Scene-only roles](scene-only-roles.md) records 23 cast IDs with 34 assignments outside the person graph. [Three additional links](https://github.com/bentlema/terraform/pull/194) retain Davidic descent without assigning Solomon’s face, the visit in Daniel 11:6 without a marriage and the warning in Revelation 2:18–21 without using the earlier queen’s portrait.
+[Scene-only roles](scene-only-roles.md) records 21 cast IDs with 32 assignments outside the person graph. [Three additional links](https://github.com/bentlema/terraform/pull/194) retain Davidic descent without assigning Solomon’s face, the visit in Daniel 11:6 without a marriage and the warning in Revelation 2:18–21 without using the earlier queen’s portrait.
+
+[Local assignments](https://github.com/bentlema/terraform/pull/195) adds six relationships. Three new adult studies bring the editorial register to 226 studies. They do not change the 3,387 verified production prompts or resolve the 35 roster gaps. The 85 proposed cast IDs remain outside the production roster.
+
+| Passage | Local role | Scope |
+|---|---|---|
+| Nehemiah 11:21 | Ziha with Gispa at Ophel | The children of Ziha in Ezra 2:43 and Nehemiah 7:46 are a return-list heading. |
+| Isaiah 20:1 | Tartan sent by Sargon | The envoy at Jerusalem in 2 Kings 18:17 has a different commission. Reserve the comparison. Adding the Ashdod role moves this draft out of the single-person shortlist. |
+| 2 Chronicles 31:12–13 | Jehiel under Cononiah and Shimei | Keep him first among the ten overseers. Avoid transferring the Heman family relationship from 29:14. |
 
 ## Multiple stages in one section
 
@@ -94,7 +102,7 @@ The parallel lettering check verifies eight matching names and one local variant
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,079 have just one outstanding identity. In 667 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 667 sections involve 142 distinct people.
+Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,078 have just one outstanding identity. In 666 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 666 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -250,7 +258,7 @@ The [poetry review](scene-treatments.md) adds six casts with outstanding require
 
 ## Reader stage detail
 
-The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 893 sections have 983 held person appearances and 987 stage labels. These counts overlap the broader portrait holds.
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 895 sections have 986 held person appearances and 990 stage labels. These counts overlap the broader portrait holds.
 
 In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
 
@@ -726,7 +734,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 1,127 scene connections separately from the 6,771 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 1,127 scene connections separately from the 6,777 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 

@@ -30,6 +30,26 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_local_office_studies_keep_their_own_evidence_and_holds(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        studies = {(p["id"], p["stage"]): p for p in data["proposals"]}
+        holds = review.stage_holds(data, ids, set(studies))
+        for book, span, role, ref in (
+            ("nehemiah", "11:20-24", "ziha-at-ophel", "Nehemiah 11:21"),
+            ("isaiah", "20:1-1", "tartan-at-ashdod", "Isaiah 20:1"),
+            ("2-chronicles", "31:11-15", "jehiel-overseer-of-offerings", "2 Chronicles 31:12-13"),
+        ):
+            person = book + "/" + role
+            study = studies[person, "adult"]
+            self.assertEqual(study["evidence"][0], ref)
+            self.assertTrue(study["prompt"].strip())
+            lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            row, = [line for line in lines if line.startswith(span + " ")]
+            names = row.split(" | ")[0].split()[1:]
+            _, pending = review.export_cast(book, int(span.split(":")[0]), names, ids, holds)
+            self.assertEqual(pending[person], ["adult"])
+
     def test_scene_only_role_index_matches_cast(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}
