@@ -53,7 +53,7 @@ class PortraitAuditTests(unittest.TestCase):
         from portrait_audit import HERE
         from projection_audit import hold_index, sibling_review
         groups = json.loads((HERE / "sibling-holds.json").read_text(encoding="utf8"))
-        self.assertEqual(len(hold_index(groups)), 55)
+        self.assertEqual(len(hold_index(groups)), 177)
         group = dict(parent="p", evidence="v", reason="review", pairs=[["b", "a"]])
         holds = hold_index([group])
         with self.assertRaises(ValueError):
@@ -65,6 +65,24 @@ class PortraitAuditTests(unittest.TestCase):
             self.assertEqual(report["reviewed_holds"], expected)
             self.assertEqual(report["new_same_evidence"], 1 - expected)
             self.assertEqual(report["stale_holds"], 1 - expected)
+
+    def test_different_citations_follow_child_ids_and_expire_independently(self):
+        from projection_audit import hold_index, sibling_review
+        group = dict(parent="p", evidence={"b": "second", "a": "first"},
+                     reason="compare generations", pairs=[["b", "a"]])
+        holds = hold_index([group])
+        with self.assertRaises(ValueError):
+            hold_index([dict(group, evidence={"a": "first"})])
+        for left, right, ok in [("first", "second", 1), ("second", "first", 0),
+                                ("changed", "second", 0), ("first", "changed", 0)]:
+            rows = [dict(source=dict(id="p"), target=dict(id=k), type="parent_of",
+                         certainty="recorded", evidence=ref)
+                    for k, ref in [("b", right), ("a", left)]]
+            report = sibling_review(rows, holds)
+            self.assertEqual(report["reviewed_holds"], ok)
+            self.assertEqual(report["unreviewed_pairs"], 1 - ok)
+            self.assertEqual(report["stale_holds"], 1 - ok)
+            self.assertEqual(report["same_evidence"], 0)
 
     def test_lookup_projection_is_idempotent(self):
         books = {"Psalms": [(83, 1, 18, "", [], "")]}

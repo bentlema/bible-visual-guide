@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Track both parent citations for every unresolved sibling comparison · January 1, 2027
+
+[Review register](../section-review/portrait-audit.md) records nine additional sibling pairs from Terraform #163 and three Chronicles scene refinements. In memory, all 177 unresolved comparisons matched their parent and both citations. The expanded projection has 1,939 sibling or twin pairs without duplicates or parent-chain overlaps. The new tests check citation changes and reversed order. Recheck the full Python projection with production inputs when available. No deployment, rendering or approval.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Preserve chronology and passage names across six households · January 1, 2027
 
 [Family comparison](../section-review/portrait-audit.md) records 49 sibling links in Terraform #161 and #162. The expanded projection contains 1,930 sibling or twin pairs with no duplicates or parent-chain overlaps. 186 candidates remain including 55 matching-citation holds. Preserve the Ishui question and the two passage names for Ishmael’s daughter. Eight scene edits across four books retain cast and range identifiers. No rendering, approvals or deployment.

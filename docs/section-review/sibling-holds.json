@@ -260,5 +260,701 @@
         "2-chronicles/azariah-2-chronicles-21-2-mention-2"
       ]
     ]
+  },
+  {
+    "parent": "ruth/david",
+    "evidence": {
+      "2-samuel/amnon-davids-firstborn": "2 Samuel 3:2",
+      "2-chronicles/jerimoth-2-chronicles-11-18": "2 Chronicles 11:18",
+      "1-chronicles/eliphelet-1-chronicles-3-6": "1 Chronicles 3:6-9",
+      "2-samuel/chileab-son-of-david-and-abigail": "2 Samuel 3:2-3",
+      "2-samuel/absalom-son-of-david": "2 Samuel 3:2-3",
+      "2-samuel/adonijah-son-of-haggith": "2 Samuel 3:2-4",
+      "2-samuel/shephatiah-2-samuel-3-4": "2 Samuel 3:2-4",
+      "2-samuel/ithream": "2 Samuel 3:2-5",
+      "2-samuel/shammua-2-samuel-5-14": "2 Samuel 5:13-14",
+      "2-samuel/the-first-child-of-david-and-bathsheba": "2 Samuel 11:27; 12:14-18",
+      "2-samuel/shobab-2-samuel-5-14": "2 Samuel 5:13-14",
+      "2-samuel/nathan-2-samuel-5-14": "2 Samuel 5:13-14",
+      "2-samuel/solomon-son-of-david": "2 Samuel 5:13-14; 12:24; Proverbs 1:1",
+      "2-samuel/ibhar": "2 Samuel 5:13-15",
+      "2-samuel/elishua": "2 Samuel 5:13-15",
+      "2-samuel/nepheg-2-samuel-5-15": "2 Samuel 5:13-15",
+      "2-samuel/japhia-2-samuel-5-15": "2 Samuel 5:13-15",
+      "2-samuel/elishama-2-samuel-5-16": "2 Samuel 5:13-16",
+      "2-samuel/eliada-2-samuel-5-16": "2 Samuel 5:13-16",
+      "1-chronicles/eliphelet-1-chronicles-3-8": "2 Samuel 5:13-16; 1 Chronicles 3:8; 14:7",
+      "1-chronicles/nogah": "1 Chronicles 3:6-9",
+      "2-samuel/tamar-sister-of-absalom": "2 Samuel 13:1,18; 1 Chronicles 3:9"
+    },
+    "reason": "Resolve the two Eliphelet positions in 1 Chronicles 3:6,8, Jerimoth in 2 Chronicles 11:18 and the unnamed child’s relation to the Jerusalem register before extending the seven chronologically supported links.",
+    "pairs": [
+      [
+        "2-samuel/amnon-davids-firstborn",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/amnon-davids-firstborn",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/chileab-son-of-david-and-abigail",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/chileab-son-of-david-and-abigail",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/absalom-son-of-david",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/absalom-son-of-david",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/adonijah-son-of-haggith",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/adonijah-son-of-haggith",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/shephatiah-2-samuel-3-4",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/shephatiah-2-samuel-3-4",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/ithream",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/ithream",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/shammua-2-samuel-5-14",
+        "2-samuel/the-first-child-of-david-and-bathsheba"
+      ],
+      [
+        "2-samuel/shammua-2-samuel-5-14",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/shammua-2-samuel-5-14",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/shobab-2-samuel-5-14",
+        "2-samuel/the-first-child-of-david-and-bathsheba"
+      ],
+      [
+        "2-samuel/shobab-2-samuel-5-14",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/shobab-2-samuel-5-14",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/nathan-2-samuel-5-14",
+        "2-samuel/the-first-child-of-david-and-bathsheba"
+      ],
+      [
+        "2-samuel/nathan-2-samuel-5-14",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/nathan-2-samuel-5-14",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/solomon-son-of-david",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/solomon-son-of-david",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/ibhar",
+        "2-samuel/the-first-child-of-david-and-bathsheba"
+      ],
+      [
+        "2-samuel/ibhar",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/ibhar",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/elishua",
+        "2-samuel/the-first-child-of-david-and-bathsheba"
+      ],
+      [
+        "2-samuel/elishua",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/elishua",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/nepheg-2-samuel-5-15",
+        "2-samuel/the-first-child-of-david-and-bathsheba"
+      ],
+      [
+        "2-samuel/nepheg-2-samuel-5-15",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/nepheg-2-samuel-5-15",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/japhia-2-samuel-5-15",
+        "2-samuel/the-first-child-of-david-and-bathsheba"
+      ],
+      [
+        "2-samuel/japhia-2-samuel-5-15",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/japhia-2-samuel-5-15",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/elishama-2-samuel-5-16",
+        "2-samuel/the-first-child-of-david-and-bathsheba"
+      ],
+      [
+        "2-samuel/elishama-2-samuel-5-16",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/elishama-2-samuel-5-16",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/eliada-2-samuel-5-16",
+        "2-samuel/the-first-child-of-david-and-bathsheba"
+      ],
+      [
+        "2-samuel/eliada-2-samuel-5-16",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/eliada-2-samuel-5-16",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "1-chronicles/eliphelet-1-chronicles-3-8",
+        "2-samuel/the-first-child-of-david-and-bathsheba"
+      ],
+      [
+        "1-chronicles/eliphelet-1-chronicles-3-8",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "1-chronicles/eliphelet-1-chronicles-3-8",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/the-first-child-of-david-and-bathsheba",
+        "2-chronicles/jerimoth-2-chronicles-11-18"
+      ],
+      [
+        "2-samuel/the-first-child-of-david-and-bathsheba",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-samuel/the-first-child-of-david-and-bathsheba",
+        "1-chronicles/nogah"
+      ],
+      [
+        "2-samuel/the-first-child-of-david-and-bathsheba",
+        "2-samuel/tamar-sister-of-absalom"
+      ],
+      [
+        "2-chronicles/jerimoth-2-chronicles-11-18",
+        "1-chronicles/eliphelet-1-chronicles-3-6"
+      ],
+      [
+        "2-chronicles/jerimoth-2-chronicles-11-18",
+        "1-chronicles/nogah"
+      ],
+      [
+        "2-chronicles/jerimoth-2-chronicles-11-18",
+        "2-samuel/tamar-sister-of-absalom"
+      ],
+      [
+        "1-chronicles/eliphelet-1-chronicles-3-6",
+        "2-samuel/tamar-sister-of-absalom"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/benjamin",
+    "evidence": {
+      "genesis/belah": "Genesis 46:21; Numbers 26:38; 1 Chronicles 7:6; 1 Chronicles 8:1",
+      "genesis/gera": "Genesis 46:21",
+      "genesis/naaman": "Genesis 46:21",
+      "genesis/ehi": "Genesis 46:21",
+      "genesis/rosh": "Genesis 46:21",
+      "genesis/muppim": "Genesis 46:21",
+      "genesis/huppim": "Genesis 46:21",
+      "genesis/ard": "Genesis 46:21",
+      "genesis/becher": "Genesis 46:21; 1 Chronicles 7:6",
+      "1-chronicles/nohah": "1 Chronicles 8:1-2",
+      "genesis/ashbel": "Genesis 46:21; Numbers 26:38; 1 Chronicles 8:1"
+    },
+    "reason": "Numbers 26:38–40 places Ard and Naaman beneath Bela. Compare the other names and generations in Genesis 46:21 and 1 Chronicles 7:6 and 8:1–5 individually.",
+    "pairs": [
+      [
+        "genesis/belah",
+        "genesis/gera"
+      ],
+      [
+        "genesis/belah",
+        "genesis/naaman"
+      ],
+      [
+        "genesis/belah",
+        "genesis/ehi"
+      ],
+      [
+        "genesis/belah",
+        "genesis/rosh"
+      ],
+      [
+        "genesis/belah",
+        "genesis/muppim"
+      ],
+      [
+        "genesis/belah",
+        "genesis/huppim"
+      ],
+      [
+        "genesis/belah",
+        "genesis/ard"
+      ],
+      [
+        "genesis/becher",
+        "genesis/gera"
+      ],
+      [
+        "genesis/becher",
+        "genesis/naaman"
+      ],
+      [
+        "genesis/becher",
+        "genesis/ehi"
+      ],
+      [
+        "genesis/becher",
+        "genesis/rosh"
+      ],
+      [
+        "genesis/becher",
+        "genesis/muppim"
+      ],
+      [
+        "genesis/becher",
+        "genesis/huppim"
+      ],
+      [
+        "genesis/becher",
+        "genesis/ard"
+      ],
+      [
+        "genesis/becher",
+        "1-chronicles/nohah"
+      ],
+      [
+        "genesis/ashbel",
+        "genesis/gera"
+      ],
+      [
+        "genesis/ashbel",
+        "genesis/naaman"
+      ],
+      [
+        "genesis/ashbel",
+        "genesis/ehi"
+      ],
+      [
+        "genesis/ashbel",
+        "genesis/rosh"
+      ],
+      [
+        "genesis/ashbel",
+        "genesis/muppim"
+      ],
+      [
+        "genesis/ashbel",
+        "genesis/huppim"
+      ],
+      [
+        "genesis/ashbel",
+        "genesis/ard"
+      ],
+      [
+        "genesis/gera",
+        "1-chronicles/nohah"
+      ],
+      [
+        "genesis/naaman",
+        "1-chronicles/nohah"
+      ],
+      [
+        "genesis/ehi",
+        "1-chronicles/nohah"
+      ],
+      [
+        "genesis/rosh",
+        "1-chronicles/nohah"
+      ],
+      [
+        "genesis/muppim",
+        "1-chronicles/nohah"
+      ],
+      [
+        "genesis/huppim",
+        "1-chronicles/nohah"
+      ],
+      [
+        "genesis/ard",
+        "1-chronicles/nohah"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/belah",
+    "evidence": {
+      "1-chronicles/ezbon-1-chronicles-7-7": "1 Chronicles 7:7",
+      "1-chronicles/abihud": "1 Chronicles 8:3-5",
+      "1-chronicles/abishua-1-chronicles-8-4": "1 Chronicles 8:3-5",
+      "1-chronicles/ahoah": "1 Chronicles 8:3-5",
+      "1-chronicles/uzzi-1-chronicles-7-7": "1 Chronicles 7:7",
+      "1-chronicles/uzziel-1-chronicles-7-7": "1 Chronicles 7:7",
+      "1-chronicles/jerimoth-1-chronicles-7-7": "1 Chronicles 7:7",
+      "1-chronicles/iri": "1 Chronicles 7:7"
+    },
+    "reason": "1 Chronicles 7:7 counts five heads. The different list in 8:3–5 includes Gera twice. Do not combine the lists into a single generation without resolving the household heads.",
+    "pairs": [
+      [
+        "1-chronicles/ezbon-1-chronicles-7-7",
+        "1-chronicles/abihud"
+      ],
+      [
+        "1-chronicles/ezbon-1-chronicles-7-7",
+        "1-chronicles/abishua-1-chronicles-8-4"
+      ],
+      [
+        "1-chronicles/ezbon-1-chronicles-7-7",
+        "1-chronicles/ahoah"
+      ],
+      [
+        "1-chronicles/uzzi-1-chronicles-7-7",
+        "1-chronicles/abihud"
+      ],
+      [
+        "1-chronicles/uzzi-1-chronicles-7-7",
+        "1-chronicles/abishua-1-chronicles-8-4"
+      ],
+      [
+        "1-chronicles/uzzi-1-chronicles-7-7",
+        "1-chronicles/ahoah"
+      ],
+      [
+        "1-chronicles/uzziel-1-chronicles-7-7",
+        "1-chronicles/abihud"
+      ],
+      [
+        "1-chronicles/uzziel-1-chronicles-7-7",
+        "1-chronicles/abishua-1-chronicles-8-4"
+      ],
+      [
+        "1-chronicles/uzziel-1-chronicles-7-7",
+        "1-chronicles/ahoah"
+      ],
+      [
+        "1-chronicles/jerimoth-1-chronicles-7-7",
+        "1-chronicles/abihud"
+      ],
+      [
+        "1-chronicles/jerimoth-1-chronicles-7-7",
+        "1-chronicles/abishua-1-chronicles-8-4"
+      ],
+      [
+        "1-chronicles/jerimoth-1-chronicles-7-7",
+        "1-chronicles/ahoah"
+      ],
+      [
+        "1-chronicles/iri",
+        "1-chronicles/abihud"
+      ],
+      [
+        "1-chronicles/iri",
+        "1-chronicles/abishua-1-chronicles-8-4"
+      ],
+      [
+        "1-chronicles/iri",
+        "1-chronicles/ahoah"
+      ]
+    ]
+  },
+  {
+    "parent": "ezra/zerubbabel-the-governor",
+    "evidence": {
+      "1-chronicles/meshullam-1-chronicles-3-19": "1 Chronicles 3:19",
+      "matthew/abiud-in-matthews-genealogy-after-zorobabel": "Matthew 1:13",
+      "1-chronicles/hananiah-1-chronicles-3-19": "1 Chronicles 3:19",
+      "1-chronicles/shelomith-1-chronicles-3-19": "1 Chronicles 3:19",
+      "1-chronicles/hashubah": "1 Chronicles 3:19-20",
+      "1-chronicles/ohel": "1 Chronicles 3:19-20",
+      "1-chronicles/berechiah-1-chronicles-3-20": "1 Chronicles 3:19-20",
+      "1-chronicles/hasadiah": "1 Chronicles 3:19-20",
+      "1-chronicles/jushabhesed": "1 Chronicles 3:19-20"
+    },
+    "reason": "Matthew 1:13 names Abiud outside the two lists in 1 Chronicles 3:19–20. Resolve identity and generation before adding siblings.",
+    "pairs": [
+      [
+        "1-chronicles/meshullam-1-chronicles-3-19",
+        "matthew/abiud-in-matthews-genealogy-after-zorobabel"
+      ],
+      [
+        "1-chronicles/hananiah-1-chronicles-3-19",
+        "matthew/abiud-in-matthews-genealogy-after-zorobabel"
+      ],
+      [
+        "1-chronicles/shelomith-1-chronicles-3-19",
+        "matthew/abiud-in-matthews-genealogy-after-zorobabel"
+      ],
+      [
+        "1-chronicles/hashubah",
+        "matthew/abiud-in-matthews-genealogy-after-zorobabel"
+      ],
+      [
+        "1-chronicles/ohel",
+        "matthew/abiud-in-matthews-genealogy-after-zorobabel"
+      ],
+      [
+        "1-chronicles/berechiah-1-chronicles-3-20",
+        "matthew/abiud-in-matthews-genealogy-after-zorobabel"
+      ],
+      [
+        "1-chronicles/hasadiah",
+        "matthew/abiud-in-matthews-genealogy-after-zorobabel"
+      ],
+      [
+        "1-chronicles/jushabhesed",
+        "matthew/abiud-in-matthews-genealogy-after-zorobabel"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/ephraim",
+    "evidence": {
+      "numbers/shuthelah": "Numbers 26:35",
+      "1-chronicles/beriah-1-chronicles-7-23": "1 Chronicles 7:23",
+      "numbers/becher-son-of-ephraim": "Numbers 26:35",
+      "numbers/tahan": "Numbers 26:35"
+    },
+    "reason": "Compare clan founders in Numbers 26:35 with the repeated Shuthelah and later birth in 1 Chronicles 7:20–23.",
+    "pairs": [
+      [
+        "numbers/shuthelah",
+        "1-chronicles/beriah-1-chronicles-7-23"
+      ],
+      [
+        "numbers/becher-son-of-ephraim",
+        "1-chronicles/beriah-1-chronicles-7-23"
+      ],
+      [
+        "numbers/tahan",
+        "1-chronicles/beriah-1-chronicles-7-23"
+      ]
+    ]
+  },
+  {
+    "parent": "exodus/mushi",
+    "evidence": {
+      "1-chronicles/mahli-1-chronicles-6-47": "1 Chronicles 6:44-47",
+      "1-chronicles/mahli-1-chronicles-23-23": "1 Chronicles 23:23",
+      "1-chronicles/eder": "1 Chronicles 23:23; 1 Chronicles 24:30",
+      "1-chronicles/jeremoth-1-chronicles-23-23": "1 Chronicles 23:23"
+    },
+    "reason": "Mahli occurs in the ascent in 1 Chronicles 6:47 and among three brothers in 23:23 and 24:30. Resolve the repeated record before extending sibling links.",
+    "pairs": [
+      [
+        "1-chronicles/mahli-1-chronicles-6-47",
+        "1-chronicles/mahli-1-chronicles-23-23"
+      ],
+      [
+        "1-chronicles/mahli-1-chronicles-6-47",
+        "1-chronicles/eder"
+      ],
+      [
+        "1-chronicles/mahli-1-chronicles-6-47",
+        "1-chronicles/jeremoth-1-chronicles-23-23"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/gershon",
+    "evidence": {
+      "exodus/libni": "Exodus 6:17; Numbers 3:18; 1 Chronicles 6:17",
+      "1-chronicles/jahath-1-chronicles-6-43": "1 Chronicles 6:39-43",
+      "exodus/shimi": "Exodus 6:17; Numbers 3:18; 1 Chronicles 6:17"
+    },
+    "reason": "1 Chronicles 6:20 places Jahath below Libni. Compare the ascent in 6:43 for a possible omitted generation.",
+    "pairs": [
+      [
+        "exodus/libni",
+        "1-chronicles/jahath-1-chronicles-6-43"
+      ],
+      [
+        "exodus/shimi",
+        "1-chronicles/jahath-1-chronicles-6-43"
+      ]
+    ]
+  },
+  {
+    "parent": "exodus/mahali",
+    "evidence": {
+      "1-chronicles/libni-1-chronicles-6-29": "1 Chronicles 6:29-30",
+      "1-chronicles/eleazar-1-chronicles-23-21": "1 Chronicles 23:21",
+      "1-chronicles/kish-1-chronicles-23-21": "1 Chronicles 23:21"
+    },
+    "reason": "Reconcile Libni in 1 Chronicles 6:29 with Eleazar and Kish in 23:21 before combining two Mahli registers.",
+    "pairs": [
+      [
+        "1-chronicles/libni-1-chronicles-6-29",
+        "1-chronicles/eleazar-1-chronicles-23-21"
+      ],
+      [
+        "1-chronicles/libni-1-chronicles-6-29",
+        "1-chronicles/kish-1-chronicles-23-21"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/ishmael",
+    "evidence": {
+      "genesis/mahalath-daughter-of-ishmael": "Genesis 28:9",
+      "genesis/bashemath-daughter-of-ishmael": "Genesis 36:3"
+    },
+    "reason": "Both labels identify a daughter of Ishmael and sister of Nebajoth married to Esau. Possible alternate names.",
+    "pairs": [
+      [
+        "genesis/mahalath-daughter-of-ishmael",
+        "genesis/bashemath-daughter-of-ishmael"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/elon-hittite",
+    "evidence": {
+      "genesis/bashemath-daughter-of-elon": "Genesis 26:34",
+      "genesis/adah-daughter-of-elon": "Genesis 36:2"
+    },
+    "reason": "Both labels identify a daughter of Elon married to Esau. Compare Genesis 26:34 and 36:2 before counting two women.",
+    "pairs": [
+      [
+        "genesis/bashemath-daughter-of-elon",
+        "genesis/adah-daughter-of-elon"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/manasseh",
+    "evidence": {
+      "genesis/machir": "Genesis 50:23; Numbers 26:29; Joshua 13:31; Joshua 17:1",
+      "1-chronicles/ashriel": "1 Chronicles 7:14"
+    },
+    "reason": "Compare Ashriel with Asriel in Numbers 26:29–31 under Gilead. A heading for Manasseh may span several generations.",
+    "pairs": [
+      [
+        "genesis/machir",
+        "1-chronicles/ashriel"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/zerah-son-of-judah",
+    "evidence": {
+      "joshua/zabdi-father-of-carmi": "Joshua 7:1,17-18; Numbers 26:20",
+      "1-chronicles/calcol": "1 Chronicles 2:6"
+    },
+    "reason": "Joshua 7:1 names Zabdi. Resolve the five-name count and Zimri in 1 Chronicles 2:6 before placing Zabdi beside Calcol.",
+    "pairs": [
+      [
+        "joshua/zabdi-father-of-carmi",
+        "1-chronicles/calcol"
+      ]
+    ]
+  },
+  {
+    "parent": "1-samuel/abiel-father-of-kish",
+    "evidence": {
+      "1-samuel/kish-father-of-saul": "1 Samuel 9:1",
+      "1-samuel/ner-father-of-abner": "1 Samuel 14:51"
+    },
+    "reason": "1 Chronicles 8:33 and 9:39 put Ner above Kish. Resolve namesakes and generation against 1 Samuel 9:1 and 14:50–51.",
+    "pairs": [
+      [
+        "1-samuel/kish-father-of-saul",
+        "1-samuel/ner-father-of-abner"
+      ]
+    ]
+  },
+  {
+    "parent": "1-samuel/saul-son-of-kish",
+    "evidence": {
+      "1-samuel/ishui-son-of-saul": "1 Samuel 14:49",
+      "2-samuel/ishbosheth-son-of-saul": "2 Samuel 2:8-10"
+    },
+    "reason": "Compare Ishui in 1 Samuel 14:49 with Abinadab in 31:2 and Eshbaal in 1 Chronicles 8:33 before counting a distinct brother of Ishbosheth.",
+    "pairs": [
+      [
+        "1-samuel/ishui-son-of-saul",
+        "2-samuel/ishbosheth-son-of-saul"
+      ]
+    ]
+  },
+  {
+    "parent": "2-samuel/zadok-the-priest",
+    "evidence": {
+      "1-kings/azariah-son-of-zadok": "1 Kings 4:2",
+      "2-samuel/ahimaaz-2-samuel-15-27": "2 Samuel 15:27"
+    },
+    "reason": "1 Chronicles 6:8–9 puts Azariah below Ahimaaz. Determine whether 1 Kings 4:2 names another Azariah or compresses the line.",
+    "pairs": [
+      [
+        "1-kings/azariah-son-of-zadok",
+        "2-samuel/ahimaaz-2-samuel-15-27"
+      ]
+    ]
+  },
+  {
+    "parent": "1-kings/josiah-king-of-judah",
+    "evidence": {
+      "2-kings/jehoahaz-2-kings-23-30": "2 Kings 23:30",
+      "1-chronicles/shallum-1-chronicles-3-15": "1 Chronicles 3:15"
+    },
+    "reason": "Jeremiah 22:11–12 describes Shallum succeeding Josiah and leaving the land. Compare Jehoahaz in 2 Kings 23:30–34 as a possible second name for the same king.",
+    "pairs": [
+      [
+        "2-kings/jehoahaz-2-kings-23-30",
+        "1-chronicles/shallum-1-chronicles-3-15"
+      ]
+    ]
   }
 ]
