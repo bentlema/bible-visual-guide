@@ -9,9 +9,9 @@
 3:16-21 Ezekiel | The watchman receives distinct warnings for the wicked and the righteous. Pair speaking and withholding the warning without implying either hearer’s response is predetermined.
 3:22-27 Ezekiel | Move into the plain for a vision recalling Chebar, then into the house. Contrast imposed silence and speech at the appointed word.
 4:1-3 Ezekiel | Incise Jerusalem on a tile. Arrange siege works and an iron pan between the model and the prophet.
-4:4-8 Ezekiel | Show the left side for Israel’s 390 days and the right for Judah’s forty days as successive signs. Mark the passage of time through light.
-4:9-17 Ezekiel | Weigh mixed grain bread and measure drinking water. Keep the initial command distinct from the permitted substitution of cattle dung for fuel.
-5:1-4 Ezekiel | Weigh shorn hair into thirds. Burn, strike and scatter the portions in order. A few hairs gathered into the garment face a further division.
+4:4-8 Ezekiel | Keep Jerusalem on the tile before the prophet. Show the left side for Israel’s 390 days and the right for Judah’s forty. Mark the intervals with light. Show the uncovered arm toward the siege and the bands limiting movement.
+4:9-17 Ezekiel | Combine the grains in one vessel. Weigh twenty shekels of food for the day and measure a sixth of a hin of water. Keep the initial fuel command in the dialogue. After the objection, show the permitted cattle dung as fuel only.
+5:1-4 EzekielShorn | Move from the barber’s razor to Ezekiel with head and beard shaved. Weigh the hair in balances. At the end of the siege days burn a third in the model city, strike a third about it with the knife and scatter a third in the wind. Bind a few hairs in the garment and take some of those back to the fire.
 5:5-12 - | Set Jerusalem among surrounding countries. The divided city interprets the three portions through famine, sword and scattering without graphic detail.
 5:13-17 - | Deserted streets meet the gaze of passing nations. Broken food supplies reinforce the warning.
 6:1-7 Ezekiel | The prophet turns toward the mountains. Broken altars and ruined high places extend from ridges into valleys.
@@ -76,10 +76,10 @@
 23:11-21 - | Jerusalem sees her sister’s fate yet seeks foreign alliances. Painted Chaldean figures on a wall lead to departing messengers.
 23:22-35 - | Foreign forces surround Jerusalem. Use a cup passed between the cities and removed finery to convey consequences without sexual imagery.
 23:36-49 - | A defiled sanctuary, distant messengers and a furnished table stand as evidence. Leave violence offscreen as the allegorical charges conclude.
-24:1-5 Ezekiel | Mark the exact day of the siege in the ninth year. Set a pot on the fire with water and selected pieces.
+24:1-5 Ezekiel | Open on the date being written, the tenth day of the tenth month in the ninth year. Let the reading tie that day to the siege of Jerusalem. Move to the pot, water, choice pieces and bones.
 24:6-14 - | Empty the pot piece by piece and heat the metal. Stubborn residue carries the meaning of the sign.
-24:15-18 Ezekiel WifeEz | Keep a quiet morning address separate from the loss of Ezekiel’s wife that evening. Return the next morning to his unaltered attire and restrained grief.
-24:19-27 Ezekiel | Neighbours ask what his conduct means. Shift from the threatened sanctuary to the promise of a future escapee whose arrival will restore speech.
+24:15-18 EzekielGrief WifeEz | Separate the morning address from the death of Ezekiel’s wife that evening. Leave her death offscreen. Return the next morning to his bound headdress, shoes on his feet and uncovered lips. Show restrained grief without tears or a mourning meal.
+24:19-27 EzekielGrief | The people ask about the prophet’s conduct. Keep his head covering and uncovered lips visible as he explains the sign. Carry the coming loss of the sanctuary in speech. End with the promise of a survivor and renewed speech, leaving the arrival for chapter 33.
 25:1-7 - | Ammon rejoices over the sanctuary’s loss. Show eastern herds and encampments replacing a royal centre at Rabbah.
 25:8-11 - | A boast that Judah is like other nations gives way to the exposed border towns of Moab.
 25:12-17 - | Distinguish Edom’s vengeance on the inland road from Philistine hostility along the coast. Let both oracles close on accountability.
@@ -106,7 +106,7 @@
 32:17-32 - | A second lament descends among the graves of Assyria, Elam, Meshech, Tubal, Edom and northern princes. Keep the mournful survey distant as Pharaoh sees their company.
 33:1-9 Ezekiel | A watchman sights danger and lifts a trumpet. Repeat the road with a warning heard, ignored or withheld before returning to the prophet’s charge.
 33:10-20 - | Despair over past wrongdoing meets a call to turn. Show restitution and a restored pledge before the people’s objection about fairness.
-33:21-22 SurvivorEz Ezekiel | Anchor the arrival to the twelfth year. Begin the previous evening as speech returns and let the survivor bring the news of Jerusalem in the morning.
+33:21-22 SurvivorEz Ezekiel | Open on the evening before the messenger arrives. Let the reading establish that the LORD’s hand was upon Ezekiel and his mouth was opened. In the morning the survivor reports the city’s fall. Date the report to the fifth day of the tenth month of the twelfth year of captivity.
 33:23-29 AbrahamC | Start with many voices among the ruins. Cut to the adult Abraham alone on open ground as they argue from his inheritance. Return to the same broken walls for the rebuke. Let the abandoned land answer their claim.
 33:30-33 Ezekiel | Neighbours invite one another to hear the prophet. Attentive faces at a pleasing song contrast with hands still reaching for gain.
 34:1-10 - | Shepherds keep wool and food for themselves. A weak animal goes unattended and the flock scatters over hills.

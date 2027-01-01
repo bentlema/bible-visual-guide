@@ -30,6 +30,22 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_ezekiel_signs_do_not_change_the_entire_chapter(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        studies = {(p["id"], p["stage"]) for p in data["proposals"]}
+        holds = review.stage_holds(data, ids, studies)
+        person = "ezekiel/ezekiel-son-of-buzi"
+        lines = (review.HERE / "ezekiel.txt").read_text(encoding="utf8").splitlines()
+        for span, expected in (("4:9-17", []), ("5:1-4", ["shorn"]), ("24:1-5", []),
+                               ("24:15-18", ["bereavement-sign"]), ("24:19-27", ["bereavement-sign"]),
+                               ("33:21-22", []), ("40:1-4", ["later-vision"])):
+            row, = [line for line in lines if line.startswith(span + " ")]
+            names = row.split(" | ")[0].split()[1:]
+            cast, pending = review.export_cast("ezekiel", int(span.split(":")[0]), names, ids, holds)
+            self.assertEqual(cast.count(person), 1, span)
+            self.assertEqual(pending.get(person, []), expected, span)
+
     def test_jesus_appearance_holds_keep_one_identity(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}
