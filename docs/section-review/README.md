@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Judges review](portrait-audit.md#judges-and-the-unnamed-priest) — Keep Jonathan’s name separate from the proposed Levite study. Verify the book table against the section drafts.
+
 [Cast coverage by book](portrait-audit.md#cast-coverage-by-book) — Check all 66 book totals against the aggregate counts from the private portrait audit.
 
 [Instruction review](portrait-audit.md) — Keep illustrative roles separate from the named recipients. Preserve the two covenant sequences in their own order.
@@ -60,7 +62,7 @@
 
 [Private reader export](scene-treatments.md) includes treatment labels. Use the compatible [packaging script](https://github.com/bentlema/terraform/pull/111) for new exports.
 
-[Scene treatments](scene-treatments.md) cover all 1,981 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
+[Scene treatments](scene-treatments.md) cover all 1,976 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
 
 [Prophetic review](scene-treatments.md) covers the Old Testament. Keep the three Ezekiel studies conditional.
 

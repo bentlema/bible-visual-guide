@@ -301,6 +301,22 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
 
+    def test_judges_recollections_and_distinct_levites(self):
+        self.assertEqual(self.jdg["1:16-21"][2:], self.jdg["1:8-15"][:3])
+        self.assertEqual(self.jdg["2:20-23"], ["exodus/joshua"])
+        self.assertEqual(self.jdg["3:1-6"], ["exodus/moses"])
+        self.assertEqual(self.jdg["5:19-23"], ["judges/sisera"])
+        self.assertEqual(self.jdg["5:24-27"][:2], self.jdg["4:17-24"][:2])
+        priest = "judges/young-levite-of-bethlehemjudah"
+        self.assertIn(priest, self.jdg["17:7-13"])
+        self.assertEqual(self.jdg["18:27-31"], [priest, "genesis/dan", "genesis/jacob"])
+        self.assertNotIn(priest, self.jdg["19:1-9"])
+        self.assertEqual(self.jdg["20:12-28"], [
+            "exodus/phinehas-son-of-eleazar", "exodus/eleazar", "exodus/aaron"])
+        for ref in ("1:27-36", "2:1-5", "2:11-19", "10:6-16", "10:17-18",
+                    "19:22-30", "20:29-41", "20:42-48", "21:1-14", "21:15-25"):
+            self.assertEqual(self.jdg[ref], [])
+
     def test_joshua_maps_and_memorials(self):
         self.assertEqual(self.jos["11:16-23"], ["exodus/joshua", "exodus/moses"])
         self.assertEqual(self.jos["13:8-14"], self.jos["12:1-6"])
@@ -542,6 +558,30 @@ class ParallelRegisters(unittest.TestCase):
         groups = {"quotation": ["9:25-29"], "letter": ["12:1-2"]}
         self.assertEqual(check_treatments({"Romans": groups}, books),
                          {"quotation": 1, "letter": 1})
+
+    def test_book_table_reconciles_with_drafts(self):
+        from portrait_audit import review
+        root = review.HERE
+        report = (root / "portrait-audit.md").read_text(encoding="utf8")
+        table = report.split("## Cast coverage by book", 1)[1]
+        rows = [line.strip("|").split("|") for line in table.splitlines()
+                if line.startswith("| ") and not line.startswith("| Book |")]
+        self.assertEqual(len(rows), len(review.CODES) + 1)
+        self.assertEqual(rows[-1][0].strip(), "Total")
+        self.assertCountEqual([row[0].strip() for row in rows[:-1]], review.CODES.keys())
+        totals = [0] * 4
+        for title, *cells in rows[:-1]:
+            slug = title.strip().lower().replace(" ", "-")
+            with self.subTest(book=slug):
+                lines = (root / (slug + ".txt")).read_text(encoding="utf8").splitlines()
+                counts = [int(cell) for cell in cells]
+                drafts, matched, held, empty = counts
+                self.assertEqual(drafts, matched + held + empty)
+                self.assertTrue(all(n >= 0 for n in counts))
+                self.assertEqual(drafts, sum(" | " in line for line in lines))
+                self.assertEqual(empty, sum(" - | " in line for line in lines))
+                totals = [a + b for a, b in zip(totals, counts)]
+        self.assertEqual(totals, [int(cell) for cell in rows[-1][1:]])
 
     def test_registered_treatments_and_scouts(self):
         import json
