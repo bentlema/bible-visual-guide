@@ -1,5 +1,11 @@
 # Section review through Revelation
 
+## Psalms · Editorial checkpoint
+
+[408 drafts](psalms.txt) cover Psalms 1–150. Twelve match the approved portrait projection, 23 carry cast or stage holds and 373 specify no individual cast. Across Leviticus through Psalms the corresponding snapshot counts are 185, 989 and 804. Recheck before rendering. Genesis and Exodus still need separate reconciliation.
+
+Count each heading with verse one. Preserve the 22 eight-verse stanzas of Psalm 119. A heading can establish a setting without establishing a date or making every named figure present. Keep Cush the Benjamite separate from Genesis Cush. Compare the Psalm 60 heading with 2 Samuel 8:13 and 1 Chronicles 18:12 without collapsing attribution to Joab, David and Abishai. Leave the precise cave in Psalm 142 open. Review the [undated David study](family-review.json) against approved designs before any new render. Keep the Ezrahite headings of Psalms 88–89 distinct from unsupported identifications with court or temple figures.
+
 ## Job · Editorial checkpoint
 
 [136 section drafts](job.txt) account for all 42 chapters in KJV order. Of these, 118 have provisional cast and 18 use no individual cast. Seventy-eight include a pending Job stage. The [review file](family-review.json) retains the baseline design and adds affliction, restoration and old age. The combined figures use the last audited snapshot for the earlier books and in-memory validation of Esther and Job. A fresh projection is required to refresh the review order.

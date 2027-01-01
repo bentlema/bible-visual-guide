@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Add 408 Psalms scene drafts and hold undated David studies for review · December 31, 2026
+
+The [section register](section-review/README.md) now covers 17 books from Leviticus through Psalms, 538 chapters, 13,655 verses and 1,978 drafts. In-memory checks confirmed exact ordered coverage of 2,461 Psalm verses and all 22 Psalm 119 stanza labels and ranges. Rechecked cast against the private 612-approval projection. Full Python and browser reruns remain pending. [Reader PR 46](https://github.com/bentlema/terraform/pull/46) merged with contextual links. Deployment awaits Terraform adoption. No renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Distinguish Job’s trials, speeches and restoration · December 31, 2026
 
 The [section register](section-review/README.md) adds 136 drafts covering all 1,070 verses of Job and three proposed likeness stages. Combined with previous results the register reaches 1,570 drafts, 388 chapters and 11,194 verses across Leviticus through Job. [Reader PR 45](https://github.com/bentlema/terraform/pull/45) merged 35 cited links across 17 entries. Verified KJV ranges and provisional roster references in memory while the executor remained offline. The full Python audit and private fixture reruns are pending. No rendering, approval or deployment. Continue with Psalms.
