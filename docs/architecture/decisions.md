@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## The empty tomb and resurrection witnesses · January 1, 2027
+
+Mary Magdalene’s initial report to Peter and the other disciple concerns the missing body. Her later testimony concerns seeing Jesus. Preserve the messengers and timing each account gives. Only Luke names Cleopas. Thomas is absent at the first gathering in John. The invitation to examine Jesus’ hands and side does not establish physical contact.
+
+[Graph #244](https://github.com/bentlema/terraform/pull/244) merged. Live deployment remains unverified. Local tests covered 31,102 verse addresses across 4,834 sections, 2,736 link pairs, resurrection cast checks and 26 navigation directions for 13 new links. No approval or rendering changes.
+
 ## Witnesses at the cross and burial · January 1, 2027
 
 Joseph requests the body in all four accounts. Mark describes Pilate checking with the centurion. John describes Nicodemus bringing spices and recalls his visit by night. Luke leaves the women unnamed at the burial. Matthew’s other Mary remains unnamed beyond that wording. Preserve the uncertain identification of Salome with the mother of Zebedee’s sons.
