@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Historical scene review](scene-treatments.md) brings the treatment register through Esther. Twelve additional drafts have pending casts.
+
 [Scene treatments](scene-treatments.md) records the five-book review and keeps unreviewed sections separate.
 
 [KJV lettering review](lettering-review.md) and [guidance register](portrait-guidance.json) cover 35 snapshot gaps. Compare reader notes when updating the register.

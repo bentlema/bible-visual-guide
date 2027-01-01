@@ -120,6 +120,7 @@ class ParallelRegisters(unittest.TestCase):
             return result
         self.gen = read("genesis")
         self.chr = read("1-chronicles")
+        self.ru = read("ruth")
         self.ex = read("exodus")
         self.nu = read("numbers")
         self.deut = read("deuteronomy")
@@ -149,13 +150,14 @@ class ParallelRegisters(unittest.TestCase):
             "numbers/ocran-father-of-pagiel", "numbers/deuel-father-of-eliasaph",
             "numbers/enan-father-of-ahira"])
 
-    def test_torah_treatments_and_scouts(self):
+    def test_registered_treatments_and_scouts(self):
         import json
         from pathlib import Path
         root = Path(__file__).parent
         register = json.loads((root / "scene-treatments.json").read_text(encoding="utf8"))
-        for book in ("Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"):
-            lines = (root / (book.lower() + ".txt")).read_text(encoding="utf8").splitlines()
+        self.assertTrue({"Genesis", "Deuteronomy", "Joshua", "Ruth", "Esther"} <= register.keys())
+        for book in register:
+            lines = (root / (book.lower().replace(" ", "-") + ".txt")).read_text(encoding="utf8").splitlines()
             empty = [line.split()[0] for line in lines if " - | " in line]
             self.assertCountEqual(empty, [ref for refs in register[book].values() for ref in refs])
         self.assertEqual(self.deut["1:19-25"][1:], self.nu["13:1-16"][1:13])
@@ -194,6 +196,12 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.nu["31:1-12"][2:], self.jos["13:15-23"][:-1])
         self.assertNotIn("numbers/zur-father-of-cozbi", self.nu["31:1-12"])
         self.assertIn("numbers/zur-father-of-cozbi", self.nu["25:10-18"])
+
+    def test_ruth_register(self):
+        self.assertEqual(self.ru["4:18-22"], [
+            "genesis/pharez", "genesis/hezron-son-of-pharez", "ruth/ram-son-of-hezron",
+            "exodus/amminadab", "exodus/naashon", "ruth/salmon-father-of-boaz",
+            "ruth/boaz", "ruth/obed-son-of-boaz", "ruth/jesse-father-of-david", "ruth/david"])
 
     def test_hebron_order(self):
         a, s, t, father = self.nu["13:17-25"]
