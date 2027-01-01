@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,023 reviewed section anchors with 2,704 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,026 reviewed section anchors with 2,723 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -599,3 +599,9 @@ Compare the witnesses’ temple claims with John 2:18–25 as disputed testimony
 Keep Pilate’s wife and her warning in Matthew and the referral to Herod in Luke. Jesus answers Pilate but remains silent before Herod. John names Barabbas in the request and calls him a robber. The other three accounts narrate his release. Preserve the hearing as recollection in Acts 3 and Acts 13. Compare Acts 1 and Matthew 27 on the field without adding a sequence to reconcile them.
 
 [Graph #242](https://github.com/bentlema/terraform/pull/242) merged. Live deployment remains unverified. Checked 31,102 verse addresses across 4,834 sections and all 2,704 link pairs for duplicates and missing endpoints. Added 18 links. Four cast checks passed in memory. Local reader interaction tests unavailable during executor outage. No approval or rendering changes.
+
+## Witnesses at the cross and burial
+
+Joseph requests the body in all four accounts. Mark describes Pilate checking with the centurion. John describes Nicodemus bringing spices and recalls his visit by night. Luke leaves the women unnamed at the burial. Matthew’s other Mary remains unnamed beyond that wording. Preserve the uncertain identification of Salome with the mother of Zebedee’s sons.
+
+[Graph #243](https://github.com/bentlema/terraform/pull/243) merged. Live deployment remains unverified. Checked 31,102 verse addresses across 4,834 sections and all 2,723 link pairs for duplicates and missing endpoints. Added 19 links. Four burial cast checks passed in memory. Local reader interaction tests unavailable during executor outage. No approval or rendering changes.
