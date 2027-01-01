@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Separate Balaam’s journey from later recollections · January 1, 2027
+
+[Balaam review](../section-review/portrait-audit.md) covers 15 scenes in five books. Keep the competing accounts of Balak’s opposition available for review. [Reader evidence](https://github.com/bentlema/terraform/pull/128) is merged. Verified verse ranges and treatment membership across 4,834 drafts. 615 match tracked cast, 2,171 have holds and 2,048 use no individual tokens. Python verification relies on CI while the workspace is offline. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Distinguish Meribah and the two successions · January 1, 2027
 
 [Meribah and succession review](../section-review/portrait-audit.md) preserves the Mount Hor and Mosera readings, records Aaron’s age and date and distinguishes the priestly garments from the charge to Joshua. [Graph evidence](https://github.com/bentlema/terraform/pull/127) traces the allotment partners. Verified all 4,834 ranges, treatment entries and selected Numbers and Deuteronomy cast in memory. There are 613 matching casts, 2,171 holds and 2,050 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.

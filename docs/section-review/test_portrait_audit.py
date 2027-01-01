@@ -138,6 +138,7 @@ class ParallelRegisters(unittest.TestCase):
         self.lev = read("leviticus")
         self.nu = read("numbers")
         self.deut = read("deuteronomy")
+        self.neh = read("nehemiah")
         self.ezekiel = read("ezekiel")
         self.jer = read("jeremiah")
         self.jos = read("joshua")
@@ -286,6 +287,17 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:5-9"], [samson, father, "judges/wife-of-manoah", bride])
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
+
+    def test_balaam_recollections(self):
+        balaam = "numbers/balaam-son-of-beor"
+        balak = "numbers/balak-son-of-zippor"
+        self.assertEqual(self.neh["13:1-3"], [balaam])
+        self.assertEqual(self.deut["23:1-8"], [balaam, "numbers/beor-father-of-balaam"])
+        self.assertIn(balak, self.jdg["11:12-28"])
+        self.assertNotIn(balak, self.nu["22:22-35"])
+        self.assertNotIn(balaam, self.nu["31:13-24"])
+        self.assertIn(balak, self.jos["24:1-13"])
+        self.assertIn(balaam, self.jos["24:1-13"])
 
     def test_mountain_and_successions(self):
         moses, aaron = "exodus/moses", "exodus/aaron"

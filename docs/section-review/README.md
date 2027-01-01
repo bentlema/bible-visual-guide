@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Balaam and Balak](portrait-audit.md) — Separate reported events from the people present at each reading.
+
 [Meribah and the two successions](portrait-audit.md) retains the geographic question and the separate actions of Moses toward Eleazar and Joshua.
 
 [Korah and the Reubenite households](portrait-audit.md) separates participants, surviving sons and later recollections.
@@ -36,7 +38,7 @@
 
 [Private reader export](scene-treatments.md) includes treatment labels. Use the compatible [packaging script](https://github.com/bentlema/terraform/pull/111) for new exports.
 
-[Scene treatments](scene-treatments.md) cover all 2,050 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
+[Scene treatments](scene-treatments.md) cover all 2,048 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
 
 [Prophetic review](scene-treatments.md) covers the Old Testament. Keep the three Ezekiel studies conditional.
 

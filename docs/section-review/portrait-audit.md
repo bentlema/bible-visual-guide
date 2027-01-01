@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 613 have matching tracked cast, 2,171 have holds and 2,050 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 615 have matching tracked cast, 2,171 have holds and 2,048 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,050 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,048 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -279,3 +279,11 @@ Exodus 17:5–7 directs a stroke at Horeb. Numbers 20:7–13 directs speech to t
 **Open geography question.** Numbers 20:22–29, 33:37–39 and Deuteronomy 32:50 name Mount Hor. Deuteronomy 10:6 names Mosera. Retain each passage’s language. Do not assign a common coordinate or silently reorder Moseroth and Benejaakan in Numbers 33:30–33. Reuse the southern Canaanite ruler from Numbers 21:1 in the parallel notice of 33:40. Keep Joshua 12’s title separate.
 
 The [two successions](https://github.com/bentlema/terraform/pull/127) involve different actions. Moses transfers Aaron’s garments to Eleazar on Mount Hor. Moses later lays hands on Joshua before Eleazar. Numbers 34:16–18 assigns the two men a joint responsibility fulfilled in Joshua 14:1 and 19:51.
+
+## Balaam and Balak across the accounts
+
+Numbers 22–24 separates the summons by envoys, the road encounter and the meeting near Arnon. Keep the fathers in the introductory genealogy, the angel design under review and the successive altar sites distinct. Numbers 31:8 precedes Moses’ account in 31:16. Use his narration for the counsel at Peor. The altar instructions in 23:1–3 and the teaching in Revelation 2:14 are separate actions.
+
+Deuteronomy 23:4–5, Joshua 24:9–10 and Nehemiah 13:1–3 recall the attempted curse and blessing. Use inset portraits during recitation. Keep the assembly in its own period. Compare Micah 6:5, 2 Peter 2:15–16 (Bosor), Jude 11 and Revelation 2:14 (Balac). Retain the KJV forms in lettering and reuse the existing identities.
+
+Open for review — Joshua 24:9 describes war while Jephthah asks whether Balak ever fought Israel in Judges 11:25. Hostile action through hiring Balaam could differ from direct combat. Preserve each speaker’s wording and leave a battlefield encounter unillustrated. See [reader evidence](https://github.com/bentlema/terraform/pull/128).

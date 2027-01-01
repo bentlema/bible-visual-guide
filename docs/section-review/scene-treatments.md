@@ -8,7 +8,7 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | Exodus | 85 |
 | Leviticus | 70 |
 | Numbers | 25 |
-| Deuteronomy | 90 |
+| Deuteronomy | 89 |
 | Joshua | 26 |
 | Judges | 15 |
 | Ruth | 0 |
@@ -19,7 +19,7 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | 1 Chronicles | 34 |
 | 2 Chronicles | 19 |
 | Ezra | 15 |
-| Nehemiah | 23 |
+| Nehemiah | 22 |
 | Esther | 1 |
 | Job | 18 |
 | Psalms | 369 |
@@ -70,7 +70,7 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | 3 John | 0 |
 | Jude | 8 |
 | Revelation | 104 |
-| Total | 2,050 |
+| Total | 2,048 |
 
 | Treatment | Count | Direction |
 |---|---:|---|
@@ -79,9 +79,9 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | sign | 24 | Keep the focus on the stated image, object or creature. |
 | unresolved | 31 | Leave individual casting open pending identification. |
 | register | 41 | Use names and counts, preserving distinctions among households and totals. |
-| community | 69 | Show people collectively, with no invented focal identity. |
+| community | 68 | Show people collectively, with no invented focal identity. |
 | ritual | 68 | Show the sequence, materials and roles of an observance. |
-| instruction | 297 | Illustrate the law or address through a representative example or diagram. |
+| instruction | 296 | Illustrate the law or address through a representative example or diagram. |
 | route | 12 | Follow the sequence of movement or stations. |
 | poetry | 451 | Keep figures of speech within the song or blessing. |
 | objects | 75 | Emphasize construction, measurements, materials or furnishings. |
