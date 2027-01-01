@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Reconcile the second census and parallel Chronicles family panels · January 1, 2027
+
+[Census portraits and inheritance](section-review/portrait-audit.md#census-portraits-and-inheritance) updates eight drafts and adds two approved portrait references. All twelve counts sum to 601,730. Keep the Levite register separate. Log the differing placements of Ard and Naaman. Verified 77 local tests and the Terraform #143 projection with 4,767 visible links and 22 held. No approvals, production writes or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Align four Genesis, Exodus and Leviticus drafts with family links · January 1, 2027
 
 [Family insets](section-review/portrait-audit.md#genesis-and-exodus-family-insets) reuse Abraham, Amminadab and Naashon. Distinguish Shem’s brother from his descendants and Uzziel’s three sons from the two carriers. Verified 76 local Guide tests and the Terraform #142 projection with 4,748 visible and 22 held links. No production writes, approvals or deployment.

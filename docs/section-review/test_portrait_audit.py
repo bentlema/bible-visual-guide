@@ -615,13 +615,31 @@ class ParallelRegisters(unittest.TestCase):
         self.assertNotIn("genesis/sarah", self.nu["26:42-51"])
         self.assertIn("genesis/hezron-son-of-pharez", self.nu["26:12-27"])
         self.assertNotIn("genesis/hezron-son-of-reuben", self.nu["26:12-27"])
-        sisters = self.nu["26:28-41"][4:9]
+        panel = self.nu["26:28-41"]
+        self.assertEqual(panel[:2], ["genesis/manasseh", "genesis/ephraim"])
+        self.assertEqual(panel[-4:], ["numbers/shuthelah", "numbers/becher-son-of-ephraim",
+                                      "numbers/tahan", "numbers/eran"])
+        self.assertNotIn("genesis/becher", panel)
+        self.assertNotIn("genesis/ard", panel)
+        self.assertNotIn("genesis/naaman", panel)
+        sisters = panel[6:11]
         self.assertEqual(sisters, self.nu["36:1-9"][-5:])
         self.assertEqual(sisters, self.nu["27:1-11"][:5])
         self.assertEqual(sisters, self.jos["17:1-6"][:5])
         self.assertEqual([sisters[i] for i in (0, 4, 2, 3, 1)], self.nu["36:10-13"])
         self.assertEqual(self.nu["27:1-11"][5:7], ["exodus/moses", "exodus/eleazar"])
         self.assertEqual(self.jos["17:1-6"][5:7], ["exodus/joshua", "exodus/eleazar"])
+
+    def test_second_census_register_totals(self):
+        import re
+        from portrait_audit import HERE
+        lines = (HERE / "numbers.txt").read_text(encoding="utf8").splitlines()
+        counts = [int(value.replace(",", "")) for line in lines if line.startswith("26:")
+                  for value in re.findall(r"\b[0-9]{1,3},[0-9]{3}\b", line.split("|")[1])]
+        self.assertEqual(counts[:12], [43730, 22200, 40500, 76500, 64300, 60500,
+                                       52700, 32500, 45600, 64400, 53400, 45400])
+        self.assertEqual(counts[12:], [601730, 23000])
+        self.assertEqual(sum(counts[:12]), counts[12])
 
     def test_census_fathers(self):
         roster = self.nu["1:1-19"]
