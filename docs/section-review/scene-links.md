@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,463 reviewed section anchors with 1,641 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,482 reviewed section anchors with 1,672 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -339,3 +339,11 @@ The reader simulation indexed 3,232 directions and checked all 110 new related-p
 Joshua 24 now has 25 additional reading links. Trace the two branches from Isaac, the sea crossing and the blessings of Balaam before returning to Shechem. Keep the hornet in narration. Compare the field purchase in Genesis 33:19 with Joshua 24:32 without rewriting either passage’s wording.
 
 An independent check expanded all 4,834 section ranges, including four single verses written without a hyphen. All 31,102 references matched the KJV PCE in order across 1,189 chapters and 66 books. This verifies boundaries only. The reader indexed 3,282 directions and passed all 50 new simulated navigation checks. No cast or approval changes.
+
+## Thanksgiving and inheritance
+
+The seven drafts in Psalms 135 and 136 keep the sequence of each song. Psalm 135:8–9 names the firstborn before looking back to the signs. Compare the weather language of verse 7 with Jeremiah 10:13 and 51:16, the judgment in verse 14 with Deuteronomy 32:36 and the idols in verses 15–18 with Psalm 115:4–8. These parallels establish no direction of borrowing.
+
+In Psalm 136:15 the verse names Pharaoh and his host. The repeated answer concerns mercy. Keep the view distant and leave the enemies of verse 24 unnamed. Compare the two eastern kingdoms with Numbers 32:33 and Joshua 12:1–6. Psalm 135 also names the kingdoms of Canaan.
+
+The 22 recalls and nine parallels add 62 directions. All 62 buttons passed simulated focus and scroll checks. No cast changes or scene generation.
