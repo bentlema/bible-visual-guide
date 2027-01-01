@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## The rich ruler and the road through Jericho · January 1, 2027
+
+Matthew calls the questioner young and Luke calls him a ruler. Mark describes him running and kneeling. Matthew and Mark describe his departure. Luke records his sorrow. An invitation to follow does not establish a decision to follow.
+
+Compare the requests for places of honour without changing the speakers. At Jericho Matthew describes two men on departure. Mark names Bartimaeus on departure. Luke describes an unnamed man on approach. The comparison makes no identity assignment across these accounts.
+
+[Graph #234](https://github.com/bentlema/terraform/pull/234) merged. Live deployment remains unverified. Local checks covered 31,102 verses in 4,834 sections, the Jericho cast and 84 navigation directions for 42 new links. No approval or rendering changes.
+
 ## Forgiveness and the lost sheep · January 1, 2027
 
 Matthew 18 contrasts a forgiven debt of ten thousand talents with a demand for a hundred pence. In Luke 7 one creditor forgives both debts of five hundred and fifty pence respectively. Keep the casts separate. Compare the teaching on repeated forgiveness in Luke 17 without equating the counts. The witness instruction recalls Deuteronomy 19:15.

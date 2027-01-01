@@ -11,6 +11,16 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_jericho_witnesses(self):
+        for book, span, phrase in (("matthew", "20:29-34", "two blind men"),
+                                   ("mark", "10:46-52", "out of Jericho"),
+                                   ("luke", "18:35-43", "draws near Jericho")):
+            row, = [line for line in (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+                    if line.startswith(span + " ")]
+            cast, description = row.split(" | ")
+            self.assertIn(phrase, description)
+            self.assertEqual("BartimaeusMr" in cast.split(), book == "mark")
+
     def test_debtors_and_lost_sheep(self):
         def section(book, ref):
             row, = [line for line in (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
@@ -1163,6 +1173,51 @@ class CanonTests(unittest.TestCase):
             ["Matthew 18:21-35","parallel","Luke 17:1-10"],
             ["Matthew 18:1-9","parallel","Luke 17:1-10"],
             ["Mark 9:42-50","parallel","Luke 17:1-10"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["Matthew 19:10-15","continues","Matthew 19:1-9"],
+            ["Matthew 19:16-22","continues","Matthew 19:10-15"],
+            ["Matthew 19:23-30","continues","Matthew 19:16-22"],
+            ["Matthew 20:1-16","continues","Matthew 19:23-30"],
+            ["Matthew 20:17-19","continues","Matthew 20:1-16"],
+            ["Matthew 20:20-28","continues","Matthew 20:17-19"],
+            ["Matthew 20:29-34","continues","Matthew 20:20-28"],
+            ["Matthew 21:1-11","continues","Matthew 20:29-34"],
+            ["Mark 10:13-16","continues","Mark 10:1-12"],
+            ["Mark 10:17-31","continues","Mark 10:13-16"],
+            ["Mark 10:32-45","continues","Mark 10:17-31"],
+            ["Mark 10:46-52","continues","Mark 10:32-45"],
+            ["Mark 11:1-11","continues","Mark 10:46-52"],
+            ["Luke 18:18-30","continues","Luke 18:15-17"],
+            ["Luke 18:31-34","continues","Luke 18:18-30"],
+            ["Luke 18:35-43","continues","Luke 18:31-34"],
+            ["Luke 19:1-10","continues","Luke 18:35-43"],
+            ["Matthew 19:1-9","parallel","Mark 10:1-12"],
+            ["Matthew 19:10-15","parallel","Mark 10:13-16"],
+            ["Matthew 19:10-15","parallel","Luke 18:15-17"],
+            ["Mark 10:13-16","parallel","Luke 18:15-17"],
+            ["Matthew 19:16-22","parallel","Mark 10:17-31"],
+            ["Matthew 19:16-22","parallel","Luke 18:18-30"],
+            ["Matthew 19:23-30","parallel","Mark 10:17-31"],
+            ["Matthew 19:23-30","parallel","Luke 18:18-30"],
+            ["Mark 10:17-31","parallel","Luke 18:18-30"],
+            ["Matthew 20:17-19","parallel","Mark 10:32-45"],
+            ["Matthew 20:17-19","parallel","Luke 18:31-34"],
+            ["Mark 10:32-45","parallel","Luke 18:31-34"],
+            ["Matthew 20:20-28","parallel","Mark 10:32-45"],
+            ["Matthew 20:29-34","parallel","Mark 10:46-52"],
+            ["Matthew 20:29-34","parallel","Luke 18:35-43"],
+            ["Mark 10:46-52","parallel","Luke 18:35-43"],
+            ["Matthew 19:1-9","recalls","Genesis 1:24-28"],
+            ["Matthew 19:1-9","recalls","Genesis 2:21-25"],
+            ["Matthew 19:1-9","recalls","Deuteronomy 24:1-5"],
+            ["Mark 10:1-12","recalls","Genesis 1:24-28"],
+            ["Mark 10:1-12","recalls","Genesis 2:21-25"],
+            ["Mark 10:1-12","recalls","Deuteronomy 24:1-5"],
+            ["Matthew 19:16-22","recalls","Exodus 20:12-17"],
+            ["Mark 10:17-31","recalls","Exodus 20:12-17"],
+            ["Luke 18:18-30","recalls","Exodus 20:12-17"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
