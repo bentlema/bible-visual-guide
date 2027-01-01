@@ -1,5 +1,22 @@
 # Section review through Revelation
 
+## Nehemiah · Editorial checkpoint
+
+[74 drafts](nehemiah.txt) cover all 406 verses once, including 48 sections with tracked holds and ten involving pending portrait studies. The [review file](family-review.json) has 80 studies and 148 proposed links. Another 853 chapters remain outside the register including Genesis and Exodus.
+
+### Review order
+
+Use the existing audit with the private reader snapshot to print the actual candidate references by book. Only a nonempty cast with selected approved primary portraits for all tracked people and no staged study enters the first review group. The current 173 candidates include Judges 14:5–9 for Samson and both parents and Nehemiah 9:6–15 for ancestral recollections. Check any untracked speakers, groups, costumes, ages and framing before commissioning. Judges 13:24–25 remains held for the infant. The 410 drafts without individual tokens require separate review. No scene is automatically approved. Historical-only mode suppresses the priority list.
+
+### Identity decisions
+
+- Keep the governor son of Hachaliah separate from Azbuk’s son at 3:16 and the early return list at 7:7. Preserve the unnamed queen and the court setting in 2:6 without an Esther identification. Stage the later governor after the interval of 5:14 and 13:6. The trumpeter at 4:18 remains unnamed.
+- Preserve the explicitly stated son-in-law links in 6:18 and 13:28. Mark the implied daughters separately. Johanan’s wife is explicitly Meshullam’s daughter. Keep Shallum’s daughters in the group at 3:12 without naming or counting them.
+- See the [return comparison](returnees.md). Keep household, town and service labels out of immediate ancestry. Distinguish Jeshua the teacher in 8:7, the signer in 10:9 and the priestly sequence in 12:10. Compare the conflicting Eliashib portrait records and the priest of 13:4 before any reuse.
+- Follow Jeshua through Joiakim, Eliashib, Joiada and Jonathan to Jaddua. Preserve the Johanan wording at 12:22–23 for review. Do not assign the unnamed son in 13:28 to Jonathan. Leave the chief after Miniamin in 12:17 unfilled. Review Sherebiah across Ezra 8, Nehemiah 8 and 12 before merging.
+
+Next compare the Persian court designations and Mordecai’s family in Esther with earlier register entries. Keep the title and name correspondences separate from personal identifications.
+
 ## Ezra · Editorial checkpoint
 
 [51 section drafts](ezra.txt) cover all ten chapters in KJV order. Of these, 36 have tracked cast holds including five using pending studies. The [review file](family-review.json) now contains 76 portrait studies and 143 proposed links. Reconcile proposals with the reader by source, type and target before import, including Shealtiel’s recorded link. Another 866 chapters remain outside this register.

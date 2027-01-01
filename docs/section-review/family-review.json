@@ -824,6 +824,47 @@
       ],
       "decision": "His chamber is named. No attendance at the meeting inferred. Compare Nehemiah 12:23 before creating a new master.",
       "prompt": "An adult with a broad forehead, high cheeks, slightly greying beard and deep brown eyes. Warm cream linen with a muted olive woven edge. No office-specific regalia or forced association with Ezra. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "nehemiah/nehemiah-son-of-hachaliah",
+      "name": "Nehemiah after the return to court",
+      "stage": "later-governorship",
+      "evidence": [
+        "Nehemiah 5:14",
+        "Nehemiah 13:6-7"
+      ],
+      "decision": "Keep the same individual through the twelfth year of service and the subsequent return. No exact age is specified.",
+      "prompt": "Keep the cupbearer’s wide cheek planes and expressive brow. Mature the short beard with restrained silver at its edges, deepen the outer eye creases, and set a practical brown wool mantle over undyed linen. Direct searching eyes. No cup or court emblem. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "nehemiah/artaxerxes-court-of-nehemiah",
+      "name": "Artaxerxes at the cupbearer’s request",
+      "stage": "adult",
+      "evidence": [
+        "Nehemiah 2:1-8"
+      ],
+      "decision": "Court role only. Compare Ezra 4 and 7 and Nehemiah 13:6. Prefer reuse after identity review.",
+      "prompt": "Compare both Artaxerxes studies. Use the broad jaw, measured dark eyes, Persian band and carefully curled beard of the approved likeness if available. Deep blue wool with an understated gold edge. Attentive expression at the request, no cup or inscription. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "nehemiah/trumpeter-beside-nehemiah",
+      "name": "Trumpeter beside Nehemiah",
+      "stage": "adult",
+      "evidence": [
+        "Nehemiah 4:18-20"
+      ],
+      "decision": "A specific unnamed duty during construction. No identification with the later dedication musicians.",
+      "prompt": "An adult watchman with short dense curls, a high forehead and square chin framed by a short black beard. Pale linen at the neck, weathered clay-coloured outer layer. Alert eyes fixed forward, instrument outside the portrait. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "nehemiah/eliashib-over-the-chamber",
+      "name": "Eliashib responsible for the chamber",
+      "stage": "adult",
+      "evidence": [
+        "Nehemiah 13:4-9"
+      ],
+      "decision": "Compare the priest with the high priest in chapters 3 and 12. Hold separate commissioning while the two roster faces conflict.",
+      "prompt": "Study the broad jaw and honey-brown eyes of the builder record alongside the high cheekbones of the priestly register. Mature the temples with silver. White linen headcloth and plain warm flax robe. Keep a composed face without suggesting guilt. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
     }
   ],
   "people": {
@@ -1402,7 +1443,71 @@
     "JahazielSon": "ezra/unnamed-son-of-jahaziel",
     "JosiphiahSon": "ezra/unnamed-son-of-josiphiah",
     "ZechariahEnvoy": "ezra/zechariah-envoy-to-casiphia",
-    "JohananChamber": "ezra/johanan-chamber-at-jerusalem"
+    "JohananChamber": "ezra/johanan-chamber-at-jerusalem",
+    "NehemiahGov": "nehemiah/nehemiah-son-of-hachaliah",
+    "NehemiahLater": "nehemiah/nehemiah-son-of-hachaliah",
+    "HananiBrother": "nehemiah/hanani-nehemiah-1-2",
+    "QueenN": "nehemiah/the-queen-seated-beside-the-king-at-nehemiahs-request",
+    "AsaphForest": "nehemiah/asaph-nehemiah-2-8",
+    "SanballatN": "nehemiah/sanballat",
+    "TobiahN": "nehemiah/tobiah-nehemiah-2-10",
+    "GeshemN": "nehemiah/geshem",
+    "EliashibBuilder": "nehemiah/eliashib-nehemiah-3-1",
+    "ZaccurN": "nehemiah/zaccur-nehemiah-3-2",
+    "MeshullamBuilder": "nehemiah/meshullam-nehemiah-3-4",
+    "JehoiadaGate": "nehemiah/jehoiada-nehemiah-3-6",
+    "MeshullamGate": "nehemiah/meshullam-nehemiah-3-6",
+    "UzzielGold": "nehemiah/uzziel-nehemiah-3-8",
+    "HananiahPerfume": "nehemiah/hananiah-nehemiah-3-8",
+    "ShallumBuilder": "nehemiah/shallum-nehemiah-3-12",
+    "HanunValley": "nehemiah/hanun-nehemiah-3-13",
+    "MalchiahDung": "nehemiah/malchiah-nehemiah-3-14",
+    "ShallunFountain": "nehemiah/shallun",
+    "NehemiahAzbuk": "nehemiah/nehemiah-nehemiah-3-16",
+    "EzerN": "nehemiah/ezer-nehemiah-3-19",
+    "BaruchN": "nehemiah/baruch-nehemiah-3-20",
+    "PalalN": "nehemiah/palal",
+    "PedaiahWall": "nehemiah/pedaiah-nehemiah-3-25",
+    "ZadokWall": "nehemiah/zadok-nehemiah-3-29",
+    "ShemaiahEast": "nehemiah/shemaiah-nehemiah-3-29",
+    "LetterBearerN": "nehemiah/sanballats-bearer-of-the-open-letter",
+    "ShemaiahTrap": "nehemiah/shemaiah-nehemiah-6-10",
+    "HananiahPalace": "nehemiah/hananiah-nehemiah-7-2",
+    "NahamaniN": "nehemiah/nahamani",
+    "MattithiahPlatform": "nehemiah/mattithiah-nehemiah-8-4",
+    "MeshullamPlatform": "nehemiah/meshullam-nehemiah-8-4",
+    "JeshuaTeacher": "nehemiah/jeshua-nehemiah-8-7",
+    "SherebiahTeacher": "nehemiah/sherebiah-nehemiah-8-7",
+    "KelitaTeacher": "nehemiah/kelita-nehemiah-8-7",
+    "KadmielPrayer": "nehemiah/kadmiel-nehemiah-9-4",
+    "BunniPrayer": "nehemiah/bunni-nehemiah-9-4",
+    "ZidkijahN": "nehemiah/zidkijah",
+    "JeshuaSeal": "nehemiah/jeshua-nehemiah-10-9",
+    "AthaiahN": "nehemiah/athaiah",
+    "SalluN": "nehemiah/sallu-nehemiah-11-7",
+    "JoelCity": "nehemiah/joel-nehemiah-11-9",
+    "SeraiahResident": "nehemiah/seraiah-nehemiah-11-11",
+    "ZabdielN": "nehemiah/zabdiel-nehemiah-11-14",
+    "MattaniahPrayer": "nehemiah/mattaniah-nehemiah-11-17",
+    "BakbukiahN": "nehemiah/bakbukiah",
+    "GispaN": "nehemiah/gispa",
+    "UzziN": "nehemiah/uzzi-nehemiah-11-22",
+    "PethahiahN": "nehemiah/pethahiah-nehemiah-11-24",
+    "JoiakimLine": "nehemiah/joiakim-nehemiah-12-10",
+    "EliashibLine": "nehemiah/eliashib-nehemiah-12-10",
+    "JoiadaLine": "nehemiah/joiada-nehemiah-12-10",
+    "JonathanLine": "nehemiah/jonathan-nehemiah-12-11",
+    "JadduaLine": "nehemiah/jaddua-nehemiah-12-11",
+    "HoshaiahN": "nehemiah/hoshaiah-nehemiah-12-32",
+    "ZechariahTrumpet": "nehemiah/zechariah-nehemiah-12-35",
+    "JezrahiahN": "nehemiah/jezrahiah",
+    "ShelemiahTreasury": "nehemiah/shelemiah-nehemiah-13-13",
+    "HananTreasury": "nehemiah/hanan-nehemiah-13-13",
+    "JoiadaSon": "nehemiah/the-son-of-joiada-who-became-sanballats-son-in-law",
+    "JoiadaFatherN": "nehemiah/joiada-nehemiah-13-28",
+    "ArtaxCourt": "nehemiah/artaxerxes-court-of-nehemiah",
+    "TrumpetN": "nehemiah/trumpeter-beside-nehemiah",
+    "EliashibChamberN": "nehemiah/eliashib-over-the-chamber"
   },
   "columns": [
     "subject",
@@ -2268,6 +2373,36 @@
       "parent_of",
       "JohananChamber",
       "Ezra 10:6"
+    ],
+    [
+      "NehemiahGov",
+      "petitioned",
+      "ArtaxCourt",
+      "Nehemiah 2:4-8"
+    ],
+    [
+      "QueenN",
+      "seated_beside",
+      "ArtaxCourt",
+      "Nehemiah 2:6"
+    ],
+    [
+      "TrumpetN",
+      "served",
+      "NehemiahGov",
+      "Nehemiah 4:18-20"
+    ],
+    [
+      "EliashibChamberN",
+      "allied_with",
+      "TobiahN",
+      "Nehemiah 13:4"
+    ],
+    [
+      "EliashibChamberN",
+      "prepared_chamber_for",
+      "TobiahN",
+      "Nehemiah 13:5"
     ]
   ],
   "scene_reviews": {
@@ -2531,6 +2666,23 @@
       "JohananChamber": {
         "10": "adult"
       }
+    },
+    "nehemiah": {
+      "TirshathaE": {
+        "7": "adult"
+      },
+      "NehemiahLater": {
+        "13": "later-governorship"
+      },
+      "ArtaxCourt": {
+        "2": "adult"
+      },
+      "TrumpetN": {
+        "4": "adult"
+      },
+      "EliashibChamberN": {
+        "13": "adult"
+      }
     }
   },
   "anchor_reviews": [
@@ -2695,6 +2847,42 @@
       ],
       "action": "hold",
       "reason": "Keep the title and the settings of the letters distinct until the identification is reviewed."
+    },
+    {
+      "person": "EliashibBuilder",
+      "candidate": "EliashibLine",
+      "keep": [
+        "Nehemiah 3:1"
+      ],
+      "review": [
+        "Nehemiah 12:10"
+      ],
+      "action": "hold",
+      "reason": "Compare the two high priest records before sharing a design. Keep the chamber overseer under review."
+    },
+    {
+      "person": "JoiadaFatherN",
+      "candidate": "JoiadaLine",
+      "keep": [
+        "Nehemiah 13:28"
+      ],
+      "review": [
+        "Nehemiah 12:10"
+      ],
+      "action": "hold",
+      "reason": "Shared father name and priestly context support review. Preserve the unnamed son as a separate record from Jonathan."
+    },
+    {
+      "person": "SherebiahTeacher",
+      "candidate": "SherebiahE",
+      "keep": [
+        "Nehemiah 8:7"
+      ],
+      "review": [
+        "Nehemiah 12:24"
+      ],
+      "action": "hold",
+      "reason": "Compare the teacher, Levite leader and Ezra 8 returnee. No visual transfer by name alone."
     }
   ]
 }

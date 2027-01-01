@@ -10,6 +10,15 @@ review = module_from_spec(spec)
 spec.loader.exec_module(review)
 
 
+class ReviewGroups(unittest.TestCase):
+    def test_no_cast_is_not_a_portrait_match(self):
+        self.assertEqual(review.review_group(['-'], False), 'unassigned')
+
+    def test_stage_hold_overrides_matching_identity(self):
+        self.assertEqual(review.review_group(['DavidLast'], True), 'flagged')
+        self.assertEqual(review.review_group(['Samson', 'Manoah'], False), 'cast_match')
+
+
 class RevisionTests(unittest.TestCase):
     def setUp(self):
         self.key = 'judges/samson'
