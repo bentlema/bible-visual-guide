@@ -1,5 +1,13 @@
 # Architecture decision register
 
+## The first disciples and Capernaum · January 1, 2027
+
+Read John 1:35–51 as two successive days. Preserve the unnamed hearer with Andrew and Cephas in Jesus’s address to Simon. Compare the naming notices in Mark and Luke without making one composite scene. Compare the Galilean calls while keeping the hired servants in Mark and the two laden ships in Luke. Luke 5:6 records a broken net. John 21:11 explicitly keeps the later net intact. Keep those catches separate.
+
+Compare the accounts of Simon’s wife’s mother. Matthew describes a touch, Mark describes Jesus lifting her up by the hand, and Luke records the rebuke of the fever. [Graph #226](https://github.com/bentlema/terraform/pull/226) adds evidence for Simon’s name and reply and records Nathanael’s exchange. Live deployment remains unverified.
+
+Seven descriptions revised. The register check verified all 27 new pairs in both directions, all 31,102 verse references and unchanged cast keys. Reader simulation remains pending for the 124 links since the last local check.
+
 ## Jordan and the wilderness · January 1, 2027
 
 Matthew 3:14–17 gives John’s question and Jesus’s answer before the third-person declaration. Mark 1:11 and Luke 3:22 address Jesus directly. Luke shows him praying. John 1:29–34 recalls the sign as testimony. [Graph #225](https://github.com/bentlema/terraform/pull/225) records Jesus’s reply. Live deployment remains unverified.
