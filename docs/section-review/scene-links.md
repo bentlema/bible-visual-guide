@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,881 reviewed section anchors with 2,321 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,898 reviewed section anchors with 2,353 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -493,3 +493,9 @@ Read Matthew 5–7 in sequence. Jesus sits on the mountain in Matthew and stands
 Leviticus 19:18 supports love of neighbour. Do not attribute the phrase about hating an enemy to that verse. Compare debts in Matthew 6 with sins in Luke 11. Keep good things in Matthew 7:11 and the Holy Spirit in Luke 11:13. Preserve sand in Matthew’s second foundation scene and earth without a foundation in Luke. No additional builder identities are inferred.
 
 Ten descriptions revised. The reader indexed 4,642 directions. All 104 new simulated navigation checks passed. Cast keys and approvals remain unchanged.
+
+## The crossing and Jairus’s household
+
+Compare the centurion’s words in Matthew 8 with the two delegations in Luke 7. Follow the order of the storm and the question about fear in each Gospel. Preserve Matthew’s two men and the individual testimony in Mark and Luke. Matthew’s unnamed ruler reports death at the outset. In Mark and Luke news reaches Jairus after the woman comes forward. Keep all cast keys unchanged.
+
+[Graph #228](https://github.com/bentlema/terraform/pull/228) merged. Live deployment remains unverified. Local checks covered all 31,102 verses in 4,834 sections, link integrity and 64 navigation directions for the 32 additions. No rendering or approval changes.
