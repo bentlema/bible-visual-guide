@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,548 reviewed section anchors with 1,762 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,577 reviewed section anchors with 1,801 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -371,3 +371,9 @@ Read all nine Jonah sections in order. Keep the sailors’ sacrifice and vows be
 Matthew 12:40 uses whale where Jonah 1:17 uses great fish. Preserve each reading. Matthew puts Nineveh before the queen and follows the swept house with the return of the spirit and seven others. Luke 11:31–32 puts the queen first. Compare the queen’s visit with Kings and Chronicles without staging her in the crowd. Matthew 16:4 names the sign without retelling it.
 
 [Dashboard graph #217](https://github.com/bentlema/terraform/pull/217) records Solomon answering the queen and Jesus answering the woman in the crowd. Live deployment remains unverified. Seven scene drafts revised, 20 links added and all 40 new directions tested in the reader simulation. No casting or approval changes.
+
+## Daniel at court
+
+Follow the 29 sections of Daniel 1–6 in narrative order. Use the Hebrew and Babylonian names for the same four youths. Preserve the distinction between Daniel called Belteshazzar and king Belshazzar. The king describes the fourth figure in 3:25 and speaks of his angel in 3:28. Retain both statements without adding an identity link. Keep the first year of Belshazzar in 7:1 as a chronological reset.
+
+[Dashboard graph #218](https://github.com/bentlema/terraform/pull/218) distinguishes Daniel’s requests and the three companions’ answer. Live deployment remains unverified. Eleven scene descriptions revised. The 28 transitions and 11 recalls passed simulated navigation checks in all 78 directions. No casting or approval changes.

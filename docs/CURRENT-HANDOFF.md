@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Daniel at court · January 1, 2027
+
+Follow the 29 sections of Daniel 1–6 in narrative order. Use the Hebrew and Babylonian names for the same four youths. Preserve the distinction between Daniel called Belteshazzar and king Belshazzar. The king describes the fourth figure in 3:25 and speaks of his angel in 3:28. Retain both statements without adding an identity link. Keep the first year of Belshazzar in 7:1 as a chronological reset.
+
+[Dashboard graph #218](https://github.com/bentlema/terraform/pull/218) distinguishes Daniel’s requests and the three companions’ answer. Live deployment remains unverified. Eleven scene descriptions revised. The 28 transitions and 11 recalls passed simulated navigation checks in all 78 directions. No casting or approval changes.
+
 ## Jonah and the sign of Jonas · January 1, 2027
 
 Read all nine Jonah sections in order. Keep the sailors’ sacrifice and vows before the great fish in Jonah 1:15–17. The people proclaim a fast before the king rises in 3:5–6. Leave the closing question unanswered.
