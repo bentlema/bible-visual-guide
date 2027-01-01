@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,960 reviewed section anchors with 2,492 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,978 reviewed section anchors with 2,534 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -537,3 +537,11 @@ Matthew 18 contrasts a forgiven debt of ten thousand talents with a demand for a
 Reuse the shepherd role in Matthew 18 while preserving the conditional finding there and the homecoming in Luke 15. Separate the younger son’s rehearsal from the words spoken on his return. Leave the elder son’s response open.
 
 [Graph #233](https://github.com/bentlema/terraform/pull/233) merged. Live deployment remains unverified. Local checks covered 31,102 verses in 4,834 sections and 34 navigation directions for 17 new links. No approval or rendering changes.
+
+## The rich ruler and the road through Jericho
+
+Matthew calls the questioner young and Luke calls him a ruler. Mark describes him running and kneeling. Matthew and Mark describe his departure. Luke records his sorrow. An invitation to follow does not establish a decision to follow.
+
+Compare the requests for places of honour without changing the speakers. At Jericho Matthew describes two men on departure. Mark names Bartimaeus on departure. Luke describes an unnamed man on approach. The comparison makes no identity assignment across these accounts.
+
+[Graph #234](https://github.com/bentlema/terraform/pull/234) merged. Live deployment remains unverified. Local checks covered 31,102 verses in 4,834 sections, the Jericho cast and 84 navigation directions for 42 new links. No approval or rendering changes.
