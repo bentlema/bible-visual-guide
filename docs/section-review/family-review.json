@@ -2490,6 +2490,84 @@
       "reconciles": [],
       "decision": "Vision study only. Reserve horse, sword, title and accompanying armies for the scene. Keep separate from the chapter 1 treatment.",
       "prompt": "Maintain the owner-reviewed identity. Flame-like eyes and many crowns, blood-dipped vesture visible at the shoulders, luminous highlights on deep crimson. Leave the unknown name unreadable. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor and fine engraved ink on warm ivory paper. No lettering. Unspecified features are artistic choices."
+    },
+    {
+      "id": "2-samuel/nahash-in-abigails-line",
+      "name": "Nahash in Abigail’s line",
+      "stage": "identity-review",
+      "evidence": [
+        "2 Samuel 17:25"
+      ],
+      "reconciles": [
+        "question/2-samuel-nahash-in-abigails-family"
+      ],
+      "decision": "Preserve Nahash as named in 2 Samuel 17:25. The sibling list in 1 Chronicles 2:13–17 does not equate Nahash with Jesse or the Ammonite ruler.",
+      "prompt": "Mature adult with a broad brow, a long face and undyed wool wrap. No insignia. Single fully clothed reference, frontal eye-level head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Features and age are illustrative."
+    },
+    {
+      "id": "1-chronicles/pharaoh-father-of-bithiah",
+      "name": "Pharaoh named as Bithiah’s father",
+      "stage": "identity-review",
+      "evidence": [
+        "1 Chronicles 4:18"
+      ],
+      "reconciles": [
+        "question/1-chronicles-the-pharaoh-who-fathered-bithiah"
+      ],
+      "decision": "Keep Bithiah’s father under the title Pharaoh only. No personal name or reign is supplied.",
+      "prompt": "Adult Egyptian ruler with a plain linen head covering and restrained gold collar. No distinctive royal emblems. Single fully clothed reference, frontal eye-level head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Features and age are illustrative."
+    },
+    {
+      "id": "judges/jonathan-of-dan",
+      "name": "Jonathan in the Danite priestly line",
+      "stage": "identity-review",
+      "evidence": [
+        "Judges 18:30"
+      ],
+      "reconciles": [
+        "question/earlier-jonathan-son-of-gershom"
+      ],
+      "decision": "The priest accompanies the Danites in 18:27. Jonathan is named in 18:30. Preserve the possibility of continuity without combining the two portraits.",
+      "prompt": "Young adult with a narrow jaw, dark curls and a cream flax tunic. Compare the young Levite study before choosing a face. Single fully clothed reference, frontal eye-level head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Features and age are illustrative."
+    },
+    {
+      "id": "judges/gershom-father-of-jonathan",
+      "name": "Gershom in the Danite priestly line",
+      "stage": "identity-review",
+      "evidence": [
+        "Judges 18:30"
+      ],
+      "reconciles": [
+        "question/earlier-gershom-son-of-manasseh"
+      ],
+      "decision": "Keep Gershom in the stated Judges lineage. Exodus 2:22 and 1 Chronicles 23:14–15 identify a son of Moses, not an explicit identity match here.",
+      "prompt": "Adult man with a dark cropped beard and an olive wool mantle. Single fully clothed reference, frontal eye-level head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Features and age are illustrative."
+    },
+    {
+      "id": "judges/manasseh-in-jonathans-line",
+      "name": "Manasseh in the Danite priestly line",
+      "stage": "identity-review",
+      "evidence": [
+        "Judges 18:30"
+      ],
+      "reconciles": [
+        "question/earlier-manasseh-in-jonathans-line"
+      ],
+      "decision": "Retain Manasseh in the KJV reading. Do not replace with Moses or infer the patriarch from the name.",
+      "prompt": "Mature man with a greying beard, deep-set eyes and a muted brown wrap. Single fully clothed reference, frontal eye-level head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Features and age are illustrative."
+    },
+    {
+      "id": "ruth/mother-of-orpah",
+      "name": "Mother of Orpah",
+      "stage": "identity-review",
+      "evidence": [
+        "Ruth 1:8"
+      ],
+      "reconciles": [
+        "question/earlier-mother-of-orpah"
+      ],
+      "decision": "Naomi directs each woman to her mother’s house. Keep Orpah’s mother distinct as an unnamed reference, without staging her arrival.",
+      "prompt": "Mature woman with dark eyes, a grey-streaked braid beneath a brown veil and a sand-coloured tunic. Single fully clothed reference, frontal eye-level head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Features and age are illustrative."
     }
   ],
   "people": {
@@ -3956,7 +4034,13 @@
     "TeacherRev": "revelation/teacher-at-thyatira",
     "WitnessARev": "revelation/witness-a",
     "WitnessBRev": "revelation/witness-b",
-    "AhuzzathGe": "genesis/ahuzzath"
+    "AhuzzathGe": "genesis/ahuzzath",
+    "NahashFamily": "2-samuel/nahash-in-abigails-line",
+    "BithiahFather": "1-chronicles/pharaoh-father-of-bithiah",
+    "JonathanDan": "judges/jonathan-of-dan",
+    "GershomDan": "judges/gershom-father-of-jonathan",
+    "ManassehDan": "judges/manasseh-in-jonathans-line",
+    "OrpahMother": "ruth/mother-of-orpah"
   },
   "columns": [
     "subject",
@@ -5284,6 +5368,36 @@
       "prophesied_with",
       "WitnessBRev",
       "Revelation 11:3-6"
+    ],
+    [
+      "NahashFamily",
+      "parent_of",
+      "SisterAbigail",
+      "2 Samuel 17:25"
+    ],
+    [
+      "BithiahFather",
+      "parent_of",
+      "BithiahC",
+      "1 Chronicles 4:18"
+    ],
+    [
+      "ManassehDan",
+      "parent_of",
+      "GershomDan",
+      "Judges 18:30"
+    ],
+    [
+      "GershomDan",
+      "parent_of",
+      "JonathanDan",
+      "Judges 18:30"
+    ],
+    [
+      "OrpahMother",
+      "parent_of",
+      "Orpah",
+      "Ruth 1:8"
     ]
   ],
   "scene_reviews": {

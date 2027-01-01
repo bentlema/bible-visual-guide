@@ -22,8 +22,8 @@ These rules affect scenes already on hold. They leave 565 matched, 2,133 held an
 
 | Route | Count | Next decision |
 |---|---:|---|
-| study | 67 | Compare the linked proposal with the existing roster. One question can have multiple studies. |
-| lineage | 28 | Check descent, relational wording and duplicate names against parallel accounts. |
+| study | 73 | Compare the linked proposal with the existing roster. One question can have multiple studies. |
+| lineage | 22 | Check descent, relational wording and duplicate names against parallel accounts. |
 | identity | 27 | Test candidate matches without transferring a likeness by default. |
 | role_only | 23 | Preserve the role in narration or staging until a separate face is justified. |
 | vision_or_symbol | 16 | Decide how to depict the passage without creating a historical identity. |
@@ -31,4 +31,6 @@ These rules affect scenes already on hold. They leave 565 matched, 2,133 held an
 | collective_or_place | 6 | Distinguish a place or family designation from a person. |
 | subscription | 1 | Keep the printed subscription apart from the body of the letter. |
 
-Twenty-five previously unlinked questions now refer to existing studies. For example, both witnesses against Naboth share one question and the four men outside Samaria share another. No new people were added to the reader. The next review should check the 28 lineage items first because erroneous parentage can affect every descendant.
+Twenty-five previously unlinked questions now refer to existing studies. For example, both witnesses against Naboth share one question and the four men outside Samaria share another. No new people were added to the reader. All 28 original lineage items now have a finding. Six moved to the study route with a lineage review marker and 22 retain the lineage route. See [lineage decisions](lineage-decisions.md).
+
+[Identity decisions](identity-decisions.md) cover the 27 identity comparisons. The findings do not change the original question status.
