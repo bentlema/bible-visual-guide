@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Restore Benhadad at Aphek and trace court messages in Kings and Jeremiah · January 1, 2027
+
+[Court review](../section-review/scene-links.md) adds ten connections and refines eight drafts. Keep the restored Benhadad under adult review, separate from the Damascus study. [Graph review](https://github.com/bentlema/terraform/pull/186) adds 19 source links. All 1,904 navigation directions passed simulation. No approval, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Follow the scouts from Rahab’s rooftop to the rescue of her household · January 1, 2027
 
 [Reader paths](../section-review/scene-links.md) add 12 links, including the two parts of the oath. Check continuity of the scouts, Naboth’s accusers and the four men at Samaria. [Graph records](https://github.com/bentlema/terraform/pull/185) require visible endpoints. All 1,884 navigation directions passed simulation. No approvals, rendering or deployment.
