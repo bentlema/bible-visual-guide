@@ -33,7 +33,12 @@ The eight cast studies account for 13 appearances in 11 drafts. Keep the steward
 
 The private audit checks every occurrence of each conditional study against its identity hold. A hold for age alone cannot satisfy this check. The other 15 study prompts remain outside the cast. All 23 remain editorial drafts.
 
-Each of the 23 identity studies has short wording cues in [portrait guidance](portrait-guidance.json). The audit checks every cue against its cited KJV passage before comparing the study decision. A wording match locates the role without deciding whether two listings share one face.
+Each of the 23 identity studies has short wording cues in [portrait guidance](portrait-guidance.json). The audit checks every cue against its cited KJV passage before comparing the study decision. The 23 studies now include 27 additional wording checks. The private audit rejects a missing comparison, a repeated verse within a study, reuse of its primary passage or a partial name. A wording match locates the role without deciding whether two listings share one face.
+
+- Compare Adah and Bashemath through Elon, and Mahalath and Bashemath through Ishmael and Nebajoth. The russet and blue wraps are design choices for the two comparisons. They cannot establish identity.
+- In 1 Chronicles 1:38–41 keep both Anah positions and both Dishon positions. Preserve Dishan as a separate spelling. Genesis 36:22 and 1 Chronicles 1:39 identify Timna as Lotan’s sister with different word order. Neither verse settles the duke label.
+- In 1 Chronicles 1:44 Jobab reigns. His father Zerah receives no regalia. Compare Hur through Uri in 1 Chronicles 2:20 with the scene in Exodus 17:12 before sharing a likeness.
+- The order Evi, Rekem, Zur, Hur and Reba agrees in Numbers 31:8 and Joshua 13:21. Neither list identifies Zur by his daughter. Keep the comparison with Numbers 25:15 open.
 
 The other fifteen conditional roles cover the man in Lamech’s speech, Esau’s wife names, the repeated Anah and Dishon listings, Timna, the duke names, Zerah of Bozrah, Hur in Bezaleel’s lineage and Zur of Midian. Compare the proposed alternatives before choosing any individual reference.
 
