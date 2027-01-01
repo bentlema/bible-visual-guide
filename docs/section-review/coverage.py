@@ -9,6 +9,7 @@ HERE = Path(__file__).resolve().parent
 CAST = {name: 'exodus/' + name.lower() for name in
         'Moses Aaron Nadab Abihu Eleazar Ithamar Mishael Elzaphan'.split()}
 CAST.update(
+    Sihon='numbers/sihon-king-of-the-amorites',
     Son='leviticus/son-of-shelomith',
     Israelite='leviticus/israelite-who-strove-with-shelomiths-son',
     Abiram='numbers/abiram-son-of-eliab',
@@ -34,6 +35,13 @@ CAST.update(
     Tirzah='numbers/tirzah-daughter-of-zelophehad',
     Zimri='numbers/zimri-son-of-salu',
     Hobab='numbers/hobab-son-of-raguel',
+    Ahinoam='1-samuel/ahinoam-of-jezreel',
+    Abigail='1-samuel/abigail-the-carmelitess',
+    Abner='1-samuel/abner-son-of-ner',
+    Ishbosheth='2-samuel/ishbosheth-son-of-saul',
+    Joab='1-samuel/joab-brother-of-abishai',
+    Asahel='2-samuel/asahel-brother-of-joab',
+    Abishai='1-samuel/abishai-son-of-zeruiah',
     David='ruth/david',
     Messenger='2-samuel/the-young-amalekite-who-brought-sauls-insignia-to-david',
     Attendant='2-samuel/davids-attendant-who-struck-the-amalekite',
@@ -43,6 +51,35 @@ CAST.update(
 def require(condition, detail):
     if not condition:
         raise ValueError(detail)
+
+
+def check_family(chapters, people):
+    review = json.loads((HERE / 'family-review.json').read_text(encoding='utf8'))
+    codes = {'1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
+
+    def citation(ref):
+        book, loc = ref.rsplit(' ', 1)
+        chapter, span = loc.split(':')
+        start, _, stop = span.partition('-')
+        verses = chapters[codes[book], int(chapter)]
+        require(1 <= int(start) <= int(stop or start) <= len(verses), ref)
+
+    ids = dict(CAST)
+    require(not ids.keys() & review['people'].keys(), 'duplicate token')
+    ids.update(review['people'])
+    for proposal in review['proposals']:
+        require(proposal['prompt'].strip() and proposal['evidence'], proposal['id'])
+        for ref in proposal['evidence']:
+            citation(ref)
+    known = set(people) | {p['id'] for p in review['proposals']}
+    require(set(ids.values()) <= known, 'unknown identity')
+    seen = set()
+    for src, kind, dst, evidence in review['links']:
+        citation(evidence)
+        key = ids[src], kind, ids[dst]
+        require(kind and key not in seen and ids[src] != ids[dst], key)
+        seen.add(key)
+    print(len(seen), 'proposed links', len(review['proposals']), 'portrait studies')
 
 
 def audit(pce, inventory):
@@ -69,8 +106,9 @@ def audit(pce, inventory):
             require(front['prompt'].strip() and hashlib.sha256(front['prompt'].encode()).hexdigest()
                     == front['prompt_sha256'], key)
             prompts += 1
+    check_family(chapters, people)
     print(len(people), 'people', prompts, 'frontal checksums', dict(states))
-    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('2Sa', '2-samuel', 1)]:
+    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('2Sa', '2-samuel', 2)]:
         expected = [(ch, v) for ch in range(1, end+1) for v in chapters[book, ch]]
         actual = []
         cast = set()
@@ -86,7 +124,7 @@ def audit(pce, inventory):
             for name in ([] if names == ['-'] else names):
                 person = people[CAST[name]]
                 cast.add(name)
-                if book in ('Le', 'Nu'):
+                if book != '2Sa':
                     require(person['state'] == 'approved' and any(
                         p['decision'] == 'approved' for p in person['portraits']), name)
         require(actual == expected, slug)

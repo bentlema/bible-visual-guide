@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Trace Deuteronomy and reconcile Zeruiah’s family · December 31, 2026
+
+[Section review](section-review/README.md) now covers 356 draft scenes across 3,165 verses, including all 959 verses of Deuteronomy and the first two chapters of 2 Samuel. [Reader PR 31](https://github.com/bentlema/terraform/pull/31) merged nine links and expanded three citations, tested in both catalogs. Live Terraform rollout pending. The family supplement proposes 23 links and two portrait studies. Keep proposals separate from production. Next graph and scenes are Joshua, next Samuel chapter is 3. Reconcile existing proposals before generating additional versions.
+
+Diagram review — Checked the offline audit against the pinned text and private inventory and traced the existing authenticated reader projection. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Numbers review · December 31, 2026
 
 [Numbers studies](section-review/numbers.txt) add 121 sections spanning all 1,288 verses. Combined coverage is 226 drafts across 2,174 verses, including Leviticus and 2 Samuel 1. All listed Numbers cast tokens resolved to approved inventory rows. No new artwork approvals. [Numbers reader change](https://github.com/bentlema/terraform/pull/30) merged with 138 connections following 16 for Leviticus. Deployment is pending Terraform management. Continue Deuteronomy, older proposal reconciliation and 2 Samuel inventory review.
