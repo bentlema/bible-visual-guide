@@ -326,6 +326,7 @@ class ParallelRegisters(unittest.TestCase):
             ("2-chronicles", "24:1-3", "2-kings/joash-son-of-ahaziah"): ["primary", "adult"],
             ("2-chronicles", "33:1-9", "2-kings/manasseh-son-of-hezekiah"): ["primary", "adult"],
             ("2-chronicles", "34:1-7", "1-kings/josiah-king-of-judah"): ["primary", "youth"],
+            ("psalms", "105:16-23", "genesis/joseph"): ["youth", "young-adult", "primary"],
             ("acts", "7:9-16", "genesis/joseph"): ["youth", "primary"],
             ("acts", "7:17-29", "exodus/moses"): ["infant", "age-40"],
             ("acts", "22:1-5", "acts/paul-of-tarsus"): ["student", "mature-ministry"],
@@ -362,6 +363,31 @@ class ParallelRegisters(unittest.TestCase):
                     actual[slug, ref, key] = labels
         self.assertFalse(parallels)
         self.assertEqual(actual, expected)
+
+    def test_joseph_from_sale_to_court_and_old_age(self):
+        import json
+        from portrait_audit import review
+        family = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **family["people"]}
+        studies = {(x["id"], x["stage"]) for x in family["proposals"]}
+        holds = review.stage_holds(family, ids, studies)
+        for slug, ref, stages in [
+                ("genesis", "37:1-4", ["youth"]),
+                ("genesis", "39:21-23", ["young-adult"]),
+                ("genesis", "40:5-8", ["young-adult"]),
+                ("genesis", "41:9-16", []),
+                ("genesis", "50:24-26", ["older-adult"]),
+                ("psalms", "105:16-23", ["youth", "young-adult"]),
+                ("acts", "7:9-16", ["youth"]),
+                ("hebrews", "11:22-22", ["older-adult"])]:
+            lines = (review.HERE / (slug + ".txt")).read_text(encoding="utf8").splitlines()
+            line = next(row for row in lines if row.startswith(ref + " "))
+            names = line.split(" | ")[0].split()[1:]
+            cast, pending = review.export_cast(slug, int(ref.split(":")[0]), names, ids, holds)
+            self.assertEqual(cast.count("genesis/joseph"), 1)
+            self.assertEqual(pending.get("genesis/joseph", []), stages, (slug, ref))
+            if slug in ("psalms", "acts"):
+                self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
     def test_promise_and_later_household_stages(self):
         import json
