@@ -142,6 +142,14 @@ class ParallelRegisters(unittest.TestCase):
         self.jos = read("joshua")
         self.jdg = read("judges")
 
+    def test_timnath_visits(self):
+        samson = "judges/samson"
+        father = "judges/manoah"
+        bride = "judges/timnite-wife-of-samson"
+        self.assertEqual(self.jdg["14:5-9"], [samson, father, "judges/wife-of-manoah", bride])
+        self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
+        self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
+
     def test_levite_registers_and_petitions(self):
         levy = self.ex["6:14-25"][:12]
         self.assertEqual(levy, self.nu["3:14-26"][:12])

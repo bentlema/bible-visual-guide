@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Correct the two fathers and the visits to Timnath · January 1, 2027
+
+[Cast audit](../section-review/portrait-audit.md) distinguishes Manoah in Judges 14:10 from the Timnite father in 15:1–6. Restore the woman in 14:7,10. Two drafts move to portrait holds. Of 4,834 drafts, 592 match, 2,171 have holds and 2,071 have treatment entries. The 669 single-prompt opportunities involve 141 people. [Reader links](https://github.com/bentlema/terraform/pull/112) preserve the distinction between parentage and marriage. In-memory range and cast checks passed. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Include visual treatments in the private scene export · January 1, 2027
 
 [Guide export](../section-review/scene-treatments.md) retains six fields per scene and adds an exact range index. Validate all 2,071 uncast sections against 66 books and compare the private export with the source during audit. Pair [reader labels](https://github.com/bentlema/terraform/pull/110) with [package validation](https://github.com/bentlema/terraform/pull/111) before rebuilding. Legacy exports remain readable. In-memory checks passed. Local Python and private package tests await workspace recovery. No live release.

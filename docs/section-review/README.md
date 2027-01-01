@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Judges cast review](portrait-audit.md) distinguishes the two fathers at Timnath and restores the woman to both visits. Rebuild private exports before release.
+
 [Private reader export](scene-treatments.md) includes treatment labels. Use the compatible [packaging script](https://github.com/bentlema/terraform/pull/111) for new exports.
 
 [Scene treatments](scene-treatments.md) cover all 2,071 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
