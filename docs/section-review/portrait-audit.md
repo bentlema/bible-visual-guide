@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 593 have matching tracked cast, 2,171 have holds and 2,070 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 595 have matching tracked cast, 2,171 have holds and 2,068 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,070 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,068 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -212,3 +212,9 @@ Exodus 19:24–25 anticipates Aaron’s ascent. Exodus 24:1–2 gives the limits
 Exodus 6:23 identifies both parents of the four sons. Compare Numbers 3:2–4 and 26:60–61 with 1 Chronicles 6:3 and 24:1–2. Use the earlier register for Nadab and Abihu. Neither lived to participate in the later division by lot. The sixteen and eight in 1 Chronicles 24:4 count heads of houses. Keep [descent distinct from direct parentage](https://github.com/bentlema/terraform/pull/119).
 
 The father, office and colleague of Ahimelech agree in 2 Samuel 8:17 and 1 Chronicles 24:3,6. Keep him distinct from the father of Abiathar in 1 Samuel 22:20 and the Hittite in 26:6. The parallel list in 1 Chronicles 18:16 reads Abimelech. Preserve that spelling and defer assigning a likeness in that verse.
+
+## Tabernacle craftsmen
+
+Exodus 31:2,6 and 35:30–35 introduce the craftsmen. Moses calls both in 36:2. Exodus 38:21–23 distinguishes Ithamar’s accounting responsibility from the work of Bezaleel and Aholiab. Compare [their family links](https://github.com/bentlema/terraform/pull/120) with 1 Chronicles 2:19–20. Pair the selected Uri and Bezaleel portraits in that register. Leave Hur in lettering until the identification is reviewed. Do not substitute the portrait from Rephidim or Caleb son of Jephunneh.
+
+Second Chronicles 1:5 names the maker of the altar in Exodus 38:1–7. Show Bezaleel during construction and reuse the altar alone at Gibeon. Exodus 40:31 includes Aaron’s sons in the washing. Their names follow Exodus 28:1 and 1 Chronicles 6:3.
