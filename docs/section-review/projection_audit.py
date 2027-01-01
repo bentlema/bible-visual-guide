@@ -8,6 +8,35 @@ from io import StringIO
 from tempfile import TemporaryDirectory
 
 
+def sibling_review(edges):
+    """Flag pairs for review without inferring kinship or changing ancestry."""
+    parents = {}
+    pairs = Counter()
+    for edge in edges:
+        if edge.get("certainty") != "recorded":
+            continue
+        a, b = edge["source"]["id"], edge["target"]["id"]
+        if edge["type"] == "parent_of":
+            parents.setdefault(b, set()).add(a)
+        elif edge["type"] in ("sibling_of", "twin_of"):
+            pairs[tuple(sorted((a, b)))] += 1
+
+    def reaches(child, ancestor):
+        todo = [child]
+        visited = set()
+        while todo:
+            current = todo.pop()
+            if current == ancestor:
+                return True
+            if current not in visited:
+                visited.add(current)
+                todo.extend(parents.get(current, ()))
+        return False
+
+    return dict(pairs=len(pairs), repeated_pairs=sum(n > 1 for n in pairs.values()),
+                parent_chain_overlap=sum(reaches(a, b) or reaches(b, a) for a, b in pairs))
+
+
 def projected_counts(project, roster, proposed, appearances):
     def project_ids(ids):
         return project([dict(id=key, history=[]) for key in sorted(ids)])
@@ -24,7 +53,7 @@ def projected_counts(project, roster, proposed, appearances):
             pending.update(absent)
     if len(expanded) != len(visible) + held:
         raise ValueError("dashboard projection count mismatch")
-    return dict(visible=len(visible), held=held, possible_within_held=possible,
+    return dict(sibling_review=sibling_review(expanded), visible=len(visible), held=held, possible_within_held=possible,
                 proposed_endpoints=len(pending),
                 proposed_cast_appearances=sum(appearances[k] for k in pending),
                 held_by_endpoint=sorted(pending.values(), reverse=True))
