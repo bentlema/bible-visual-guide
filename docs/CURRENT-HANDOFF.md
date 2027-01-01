@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Audit visibility of proposed character relationships across dashboard and scene drafts · January 1, 2027
+
+[Dashboard relationship visibility](section-review/portrait-audit.md#dashboard-relationship-visibility) compares the trusted Terraform #141 projection with a local proposal-only expansion. Verified 4,741 visible and 22 held links, one possible, affecting four proposed roles with 13 cast appearances. All 75 Guide tests passed. No roster changes, publication or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Verify evidence for 35 portrait holds and preserve local genealogy wording · January 1, 2027
 
 [Portrait audit](section-review/portrait-audit.md) checks the 23 conditional roles against KJV wording and the 12 lettering decisions against Genesis and 1 Chronicles. Three scene descriptions preserve local names and branch endings. All 74 local tests and the offline roster audit passed. No new approvals, identity merges, renders or dashboard deployment.

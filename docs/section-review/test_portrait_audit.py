@@ -5,6 +5,22 @@ from portrait_audit import reviewed_rows, psalm_headings, check_treatments, chec
 
 
 class PortraitAuditTests(unittest.TestCase):
+    def test_projection_counts_one_link_with_two_missing_roles_once(self):
+        from projection_audit import projected_counts
+        from collections import Counter
+
+        def project(rows):
+            ids = {r["id"] for r in rows}
+            return [dict(source=dict(id=a), target=dict(id=b), certainty=certainty)
+                    for a, b, certainty in [("a", "b", "recorded"), ("c", "d", "possible"),
+                                             ("b", "c", "recorded")]
+                    if {a, b} <= ids]
+
+        result = projected_counts(project, {"a", "b"}, {"b", "c", "d"}, Counter("ccda"))
+        self.assertEqual(result, dict(visible=1, held=2, possible_within_held=1,
+                                     proposed_endpoints=2, proposed_cast_appearances=3,
+                                     held_by_endpoint=[2, 1]))
+
     def test_lookup_projection_is_idempotent(self):
         books = {"Psalms": [(83, 1, 18, "", [], "")]}
         rows = [dict(id="a", anchors=["Psalms 83:9", "Psalms 83:10"],
