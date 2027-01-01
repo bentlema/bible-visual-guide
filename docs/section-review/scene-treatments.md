@@ -90,6 +90,8 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | letter | 379 | Anchor the passage in the written message, its hearers or a stated example. Keep absent correspondents off screen. |
 | quotation | 16 | Show the cited words or their imagery. A cited writer need not appear beside the reader. |
 
+See [open casting decisions](open-casting.md) for the staging and review question attached to each unresolved scene.
+
 Genesis 6:1–4 remains open. Keep the population and marriages distant, avoiding a choice about the identity of the sons of God. A named participant in the text does not require an individual likeness in every illustration. For instance, Numbers 33:38–49 marks Aaron’s death on the route, and Deuteronomy 34:5–8 holds on the unmarked valley and the mourning community.
 
 ## Recovered cast

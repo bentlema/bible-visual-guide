@@ -59,7 +59,7 @@ The section counts identify where to review first. Untracked cast, age, framing 
 
 Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 his father goes down to her before the feast. Judges 16:31 identifies his father as Manoah. In contrast, her father bars Samson’s visit in 15:1 and the Timnite is explicitly identified by marriage in 15:6. The two earlier drafts now require the Timnite woman’s portrait. Keep her younger sister offscreen in 15:2 because the father proposes a match without recording her presence. See [Judges relationship evidence](https://github.com/bentlema/terraform/pull/112).
 
-The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
+The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. The [open casting table](open-casting.md) covers all 30 unresolved sections. Other treatment choices can still require editorial review.
 
 The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 1,976 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. The local reader snapshot gives 80 with all exact matches selected, 7 with some, 53 with none and 1,836 without a reference. Refresh after any inventory or cast change. This index is sparse. It cannot determine who appears on screen.
 
