@@ -1,5 +1,20 @@
 # Section review through Revelation
 
+## 2 Kings · Editorial checkpoint
+
+[124 section drafts](2-kings.txt) cover chapters 1–25 without gaps or overlaps. Of these, 114 have tracked holds including 16 involving new age studies. Across Leviticus through 2 Kings the audit covers 983 drafts. The remaining 941 chapters include earlier Genesis and Exodus material requiring reconciliation. The [review file](family-review.json) holds 52 portrait studies and 119 proposed links. Reader records overlap with proposals and should be reconciled by identity and relationship before import.
+
+### Parallel accounts
+
+- Follow the two Jehorams independently in 1:17, 3:1 and 8:16–29. Distinguish Ahaziah of Judah from Ahab’s son and both kings called Joash in 13:10 and 14:1. Jeroboam succeeds in 13:13 and his father is named in 14:23.
+- Athaliah is mother of Ahaziah and designated daughter of Omri in 8:26. Keep descent separate from immediate parentage while reviewing the unnamed daughter of Ahab in 8:18. Record both accession ages for Ahaziah, twenty-two in 8:26 and forty-two in 2 Chronicles 22:2. No age-specific render until reviewed.
+- Jehosheba and Jehoshabeath share the rescue, brother and father in 11:2 and 2 Chronicles 22:11. The parallel gives her husband. Use the matching conspiracy and Shimeath in 12:21 and 2 Chronicles 24:26 to locate Jozachar under Zabad. Keep Shomer and Shimrith for further review. Compare Jehoaddan in 14:2 and 2 Chronicles 25:1, Abi and Abijah in 18:2 and 2 Chronicles 29:1, Asahiah and Asaiah in 22:12–14 and 2 Chronicles 34:20–22. Revisit Achbor and Abdon without merging by office alone.
+- Hold both accession studies for Jehoiachin. Kings 24:8 gives eighteen and 2 Chronicles 36:9 gives eight. Preserve the mature likeness for the thirty-seventh year of captivity in 25:27. Separate Joash’s concealment, coronation and repairs. Age Elisha, Azariah, Manasseh and Josiah for later scenes.
+
+### Questions for review
+
+Keep the king in the famine narrative and the commissioning ruler of 17:27 unnamed where the text uses office alone. Preserve the two mothers’ testimony as reported. Check 15:25 before assigning sides to Argob and Arieh. Review the gate, vestment, garden and priesthood references as place or office relationships where personal links are absent. The full reader can navigate all 163 entries independently of edge count. Next compare 1 Chronicles against Genesis, Ruth, Samuel and Kings.
+
 ## 1 Kings · Editorial checkpoint
 
 [120 section drafts](1-kings.txt) cover chapters 1–22 exactly once in KJV verse order. Of these, 107 have a tracked cast or stage hold, including 18 with pending portrait studies. A clear cast check alone cannot authorize artwork. The nine-book audit now covers 859 drafts across 6,788 verses. Another 966 chapters remain outside this register. The [review file](family-review.json) now holds 44 studies and 119 proposed links, subject to reconciliation with the reader.
