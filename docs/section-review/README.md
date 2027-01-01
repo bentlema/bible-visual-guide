@@ -1,5 +1,22 @@
 # Section review through Revelation
 
+## Ezra · Editorial checkpoint
+
+[51 section drafts](ezra.txt) cover all ten chapters in KJV order. Of these, 36 have tracked cast holds including five using pending studies. The [review file](family-review.json) now contains 76 portrait studies and 143 proposed links. Reconcile proposals with the reader by source, type and target before import, including Shealtiel’s recorded link. Another 866 chapters remain outside this register.
+
+### Comparing the returnees
+
+The [comparison table](returnees.md) aligns 40 count pairs with 22 equal and 18 unequal. Magbish is unpaired. Subtotals are 29,818 and 31,089. Preserve the stated 42,360 in both accounts and do not allocate the gaps. Treat position-based parallels as proposals. Preserve the two Elam entries, the two Harim groups, different order of Hashum and Bezai, and the combined Bethlehem and Netophah count. Reproduce from this directory with `python returnees.py /path/to/pce | diff -u returnees.md -` using Python 3.10 or later and the same pinned text as the coverage audit. Run `python test_returnees.py` for numeral tests.
+
+### People and offices
+
+- Preserve all 269 inventory entries. Flag 76 Ezra 2 register entries and the two headings in 8:5,10 for classification before commissioning any likeness. A town, family heading or serving company does not establish a personal portrait. Preserve the unnamed sons of Jahaziel and Josiphiah separately from their fathers.
+- Keep Sheshbazzar and Zerubbabel separate. Retain Pedaiah and Shealtiel as named relationships outside automatic ancestry. Compare Ezra 5:1 with Zechariah 1:1 for the intervening Berechiah. Record Ezra’s descent from Aaron without assuming each generation is named in 7:1–5.
+- Preserve the governor’s office at 2:63 without importing a later personal name. Keep the two Mithredath roles and two Iddo roles separate. Hold the identity of Artaxerxes across the letters in chapters 4 and 7 pending comparison with Nehemiah. Do not assign the Ahasuerus of 4:6 from Esther by title alone.
+- Preserve the three Elnathan positions in 8:16. Review Zechariah’s earlier appearances before creating another master. The chamber at 10:6 supplies Johanan’s patronymic without placing him in the room. Keep the singer Eliashib distinct from the father named there. No conclusions about individual children are supplied beyond 10:44.
+
+Next compare the leaders, residents, gatekeepers, priestly claims and later service lists in Nehemiah. Review the early Nehemiah and Mordecai entries independently of their later namesakes.
+
 ## 2 Chronicles · Editorial checkpoint
 
 [152 section drafts](2-chronicles.txt) cover the entire book once in KJV order. Of these, 127 carry tracked holds including 30 involving pending studies. For 2 Kings the new Ahaziah comparison raises study holds from 16 to 18 without changing the 114 total held sections. Across twelve books, 876 chapters remain outside the register including the earlier Genesis and Exodus work. The [review file](family-review.json) contains 70 portrait studies and 137 proposed links pending reconciliation.

@@ -764,6 +764,66 @@
       ],
       "decision": "Compare Achbor son of Michaiah in 2 Kings 22:12. Use one delegate position pending identity review.",
       "prompt": "A mature royal messenger with an angular jaw and a thin line of grey at the temples. Straight nose, hazel eyes and a neatly combed beard above a muted red mantle. Compare the earlier Achbor study before rendering. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "ezra/governor-at-register-review",
+      "name": "Governor at the register review",
+      "stage": "adult",
+      "evidence": [
+        "Ezra 2:61-63"
+      ],
+      "decision": "Preserve the title Tirshatha as an office. Compare Nehemiah 7:65 without assigning the personal name of a later governor.",
+      "prompt": "An adult official with a rounded brow, thoughtful deep-set eyes, a broad greying beard and dark hair gathered at the nape. A plain woven mantle with a narrow clay-red border over linen. Measured expression, no invented insignia. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "ezra/artaxerxes-ezras-commission",
+      "name": "Artaxerxes who commissioned Ezra",
+      "stage": "adult",
+      "evidence": [
+        "Ezra 7:11-26"
+      ],
+      "decision": "Keep a provisional role separate from the recipient in 4:7. Do not infer a second historical king from separate studies. Compare Nehemiah 2:1.",
+      "prompt": "A mature Persian monarch with a straight nose, wide dark eyes and neatly arranged curls flowing into a squared beard. A low band and fine deep blue wool with an ochre edge. Quiet expression of attention. Compare the existing Artaxerxes design before rendering. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "ezra/unnamed-son-of-jahaziel",
+      "name": "Unnamed son of Jahaziel",
+      "stage": "adult",
+      "evidence": [
+        "Ezra 8:5"
+      ],
+      "decision": "The heading is Shechaniah. Do not give the returning son his father’s name.",
+      "prompt": "An adult traveller with a long tapered face, a soft hooked nose, dark short curls and a modest beard. A weathered indigo shoulder wrap over pale linen. Calm observant expression. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "ezra/unnamed-son-of-josiphiah",
+      "name": "Unnamed son of Josiphiah",
+      "stage": "adult",
+      "evidence": [
+        "Ezra 8:10"
+      ],
+      "decision": "Retain the Shelomith heading. Leave the individual unnamed.",
+      "prompt": "A mature traveller with close greying waves, a square chin and heavy dark eyebrows over warm brown eyes. An unbleached headcloth folded behind the ears and rust wool collar. Composed direct gaze. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "ezra/zechariah-envoy-to-casiphia",
+      "name": "Zechariah sent from Ahava",
+      "stage": "adult",
+      "evidence": [
+        "Ezra 8:16-17"
+      ],
+      "decision": "Hold possible overlap with either company head in 8:3,11. No automatic reuse of the prophet.",
+      "prompt": "Adult envoy with a lean jaw, dark almond eyes and a short beard around a defined chin. Tied curls with a plain flax band and ochre-brown wrap. Alert expression. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "ezra/johanan-chamber-at-jerusalem",
+      "name": "Johanan son of Eliashib",
+      "stage": "adult",
+      "evidence": [
+        "Ezra 10:6"
+      ],
+      "decision": "His chamber is named. No attendance at the meeting inferred. Compare Nehemiah 12:23 before creating a new master.",
+      "prompt": "An adult with a broad forehead, high cheeks, slightly greying beard and deep brown eyes. Warm cream linen with a muted olive woven edge. No office-specific regalia or forced association with Ezra. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
     }
   ],
   "people": {
@@ -1296,7 +1356,53 @@
     "EdomRebuke": "2-chronicles/prophet-rebuking-amaziah-after-edom",
     "OdedSamaria": "2-chronicles/oded-before-the-host-of-samaria",
     "CononiahStores": "2-chronicles/cononiah-over-offerings",
-    "AbdonDelegate": "2-chronicles/abdon-son-of-micah"
+    "AbdonDelegate": "2-chronicles/abdon-son-of-micah",
+    "MithredathTreasury": "ezra/mithredath-ezra-1-8",
+    "SheshbazzarE": "ezra/sheshbazzar",
+    "JeshuaHigh": "ezra/jeshua-the-high-priest",
+    "NehemiahReturn": "ezra/nehemiah-ezra-2-2",
+    "MordecaiReturn": "ezra/mordecai",
+    "DariusE": "ezra/darius-of-persia",
+    "ArtaxLetter": "ezra/artaxerxes",
+    "BishlamE": "ezra/bishlam",
+    "MithredathLetter": "ezra/mithredath-ezra-4-7",
+    "TabeelE": "ezra/tabeel",
+    "RehumChancellor": "ezra/rehum-ezra-4-8",
+    "ShimshaiE": "ezra/shimshai",
+    "HaggaiE": "ezra/haggai-the-prophet",
+    "ZechariahProphet": "ezra/zechariah-son-of-berechiah",
+    "TatnaiE": "ezra/tatnai",
+    "ShetharE": "ezra/shetharboznai",
+    "EzraScribe": "ezra/ezra-the-scribe",
+    "GershomE": "ezra/gershom-ezra-8-2",
+    "DanielE": "ezra/daniel",
+    "JahazielFather": "ezra/jahaziel-ezra-8-5",
+    "JosiphiahFather": "ezra/josiphiah",
+    "UthaiE": "ezra/uthai-ezra-8-14",
+    "ZabbudE": "ezra/zabbud",
+    "ElnathanA": "ezra/elnathan-ezra-8-16-mention-1",
+    "ElnathanB": "ezra/elnathan-ezra-8-16-mention-2",
+    "ElnathanC": "ezra/elnathan-ezra-8-16-mention-3",
+    "IddoCasiphia": "ezra/iddo-ezra-8-17",
+    "SherebiahE": "ezra/sherebiah-ezra-8-18",
+    "HashabiahE": "ezra/hashabiah-ezra-8-19",
+    "MeremothE": "ezra/meremoth-ezra-8-33",
+    "EleazarE": "ezra/eleazar-ezra-8-33",
+    "JozabadE": "ezra/jozabad-ezra-8-33",
+    "NoadiahE": "ezra/noadiah-ezra-8-33",
+    "ShechaniahSpeaker": "ezra/shechaniah-ezra-10-2",
+    "EliashibChamber": "ezra/eliashib-ezra-10-6",
+    "JonathanCase": "ezra/jonathan-ezra-10-15",
+    "JahaziahCase": "ezra/jahaziah",
+    "MeshullamCase": "ezra/meshullam-ezra-10-15",
+    "ShabbethaiCase": "ezra/shabbethai-ezra-10-15",
+    "EliashibSinger": "ezra/eliashib-ezra-10-24",
+    "TirshathaE": "ezra/governor-at-register-review",
+    "ArtaxPatron": "ezra/artaxerxes-ezras-commission",
+    "JahazielSon": "ezra/unnamed-son-of-jahaziel",
+    "JosiphiahSon": "ezra/unnamed-son-of-josiphiah",
+    "ZechariahEnvoy": "ezra/zechariah-envoy-to-casiphia",
+    "JohananChamber": "ezra/johanan-chamber-at-jerusalem"
   },
   "columns": [
     "subject",
@@ -2126,6 +2232,42 @@
       "consulted",
       "Huldah",
       "2 Chronicles 34:22"
+    ],
+    [
+      "ArtaxPatron",
+      "wrote_to",
+      "EzraScribe",
+      "Ezra 7:11"
+    ],
+    [
+      "ArtaxPatron",
+      "commissioned",
+      "EzraScribe",
+      "Ezra 7:25"
+    ],
+    [
+      "JahazielFather",
+      "parent_of",
+      "JahazielSon",
+      "Ezra 8:5"
+    ],
+    [
+      "JosiphiahFather",
+      "parent_of",
+      "JosiphiahSon",
+      "Ezra 8:10"
+    ],
+    [
+      "EzraScribe",
+      "summoned",
+      "ZechariahEnvoy",
+      "Ezra 8:16"
+    ],
+    [
+      "EliashibChamber",
+      "parent_of",
+      "JohananChamber",
+      "Ezra 10:6"
     ]
   ],
   "scene_reviews": {
@@ -2369,6 +2511,26 @@
       "AbdonDelegate": {
         "34": "adult"
       }
+    },
+    "ezra": {
+      "TirshathaE": {
+        "2": "adult"
+      },
+      "ArtaxPatron": {
+        "7": "adult"
+      },
+      "JahazielSon": {
+        "8": "adult"
+      },
+      "JosiphiahSon": {
+        "8": "adult"
+      },
+      "ZechariahEnvoy": {
+        "8": "adult"
+      },
+      "JohananChamber": {
+        "10": "adult"
+      }
     }
   },
   "anchor_reviews": [
@@ -2520,6 +2682,19 @@
       ],
       "action": "hold",
       "reason": "Compare parallel delegation slots and patronymics before sharing the face."
+    },
+    {
+      "person": "ArtaxLetter",
+      "candidate": "ArtaxPatron",
+      "keep": [
+        "Ezra 4:7"
+      ],
+      "review": [
+        "Ezra 7:11",
+        "Nehemiah 13:6"
+      ],
+      "action": "hold",
+      "reason": "Keep the title and the settings of the letters distinct until the identification is reviewed."
     }
   ]
 }

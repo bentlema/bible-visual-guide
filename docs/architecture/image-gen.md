@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Ezra and compare the return registers · December 31, 2026
+
+The [section register](../section-review/README.md) adds 51 drafts across 280 verses and ten chapters, six portrait studies, six proposed links and a reproducible Ezra 2 and Nehemiah 7 comparison. Thirteen books from Leviticus through Ezra now cover 1,321 drafts, 323 chapters and 9,551 verses. Of these 764 drafts have tracked holds. Six coverage and four numeral tests passed. [Reader PR 42](https://github.com/bentlema/terraform/pull/42) merged 187 cited links and labelled 78 potential collective headings for review. Deployment awaits Terraform adoption. No generation, approvals or inventory writes. Continue with Nehemiah.
+
+Diagram review — Checked the offline audit against the pinned text and private inventory and traced the existing authenticated reader projection. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review 2 Chronicles from Gibeon to the decree of Cyrus · December 31, 2026
 
 The [section register](../section-review/README.md) adds 152 drafts across 822 verses and 36 chapters, twelve portrait studies and seven proposed links. Twelve books from Leviticus through 2 Chronicles now cover 1,270 drafts, 313 chapters and 9,271 verses. Of these drafts 728 carry tracked holds. All six tests passed. [Reader PR 41](https://github.com/bentlema/terraform/pull/41) merged 192 cited relationships for the reader with 128 local entries. Deployment remains pending Terraform adoption. No generation, approvals or inventory writes. Continue with the return in Ezra and the parallel registers in Nehemiah.
