@@ -287,6 +287,18 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
 
+    def test_rebellion_and_surviving_households(self):
+        on = "numbers/on-son-of-peleth"
+        survivors = {"exodus/assir", "exodus/elkanah-son-of-korah", "exodus/abiasaph"}
+        self.assertIn(on, self.nu["16:1-11"])
+        for ref in ("16:12-19", "16:20-35", "16:36-40", "16:41-50"):
+            self.assertNotIn(on, self.nu[ref])
+            self.assertTrue(survivors.isdisjoint(self.nu[ref]))
+        self.assertTrue(survivors <= set(self.nu["26:1-11"]))
+        self.assertIn("genesis/phallu", self.nu["26:1-11"])
+        self.assertIn("numbers/eliab-father-of-dathan", self.deut["11:1-7"])
+        self.assertNotIn("numbers/nemuel-son-of-eliab", self.deut["11:1-7"])
+
     def test_levite_charges_and_redemption(self):
         self.assertIn("numbers/eliasaph-son-of-lael", self.nu["3:14-26"])
         self.assertNotIn("numbers/eliasaph-son-of-deuel", self.nu["3:14-26"])

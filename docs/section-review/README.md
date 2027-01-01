@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Korah and the Reubenite households](portrait-audit.md) separates participants, surviving sons and later recollections.
+
 [Camp to Eshcol](portrait-audit.md) keeps the same scouts through departure, report and judgment and records both accounts of the retreat to Hormah.
 
 [Levite households](portrait-audit.md) records both census totals, the roles of Eleazar and Ithamar and open questions about the counts and ages.
