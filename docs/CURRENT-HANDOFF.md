@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Trace Acts in 138 sections and preserve character continuity across retellings · December 31, 2026
+
+The [section register](section-review/README.md) covers 42 books from Leviticus through Acts with 3,633 drafts, 956 chapters and 25,185 verses. Verified all 1,007 Acts references in order in memory. Three drafts match the approved portrait projection, 130 carry holds and five have no assigned portrait. Six stage studies remain proposals. [Reader PR 57](https://github.com/bentlema/terraform/pull/57) merged after all checks. Deployment and a local Python rerun remain pending. No new renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Complete the first Gospel scene pass with 105 John sections · December 31, 2026
 
 The [section register](section-review/README.md) now covers 41 books from Leviticus through John, 928 chapters, 24,178 verses and 3,495 drafts. All four Gospels have first-pass descriptions across 89 chapters and 3,779 verses. Verified 879 John references in order in memory. Two conditional identity studies and six proposed links remain under review. [Reader PR 56](https://github.com/bentlema/terraform/pull/56) merged after all checks. Live deployment and a local Python rerun remain pending. No new renders or approvals.
