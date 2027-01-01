@@ -11,6 +11,19 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_caesarea_and_rome_cast(self):
+        rows = (review.HERE / "acts.txt").read_text(encoding="utf8").splitlines()
+        casts = {row.split()[0]: set(row.split(" | ")[0].split()[1:])
+                 for row in rows if row.strip()}
+        self.assertIn("AnaniasTheHighAc97", casts["24:1-9"])
+        self.assertEqual(casts["25:1-5"], {"PriestFestusAc", "PorciusFestusGovernorAc109"})
+        self.assertNotIn("PaulOfTarsusAc21", casts["25:13-22"])
+        self.assertIn("PaulOfTarsusAc21", casts["25:23-27"])
+        self.assertNotIn("AnaniasDiscipleAtAc25", casts["26:9-18"])
+        for span in ("27:1-8", "27:9-12", "27:27-32", "27:39-44", "28:11-16"):
+            self.assertIn("JuliusCenturionOfAc112", casts[span])
+        self.assertEqual(casts["28:30-31"], {"PaulOfTarsusAc21"})
+
     def test_jerusalem_witnesses_and_officers(self):
         rows = (review.HERE / "acts.txt").read_text(encoding="utf8").splitlines()
         casts = {row.split()[0]: set(row.split(" | ")[0].split()[1:])
@@ -1715,6 +1728,23 @@ class CanonTests(unittest.TestCase):
             ["Acts 23:23-30","recalls","Acts 23:6-11"],
             ["Acts 23:31-35","recalls","Acts 21:37-40"],
             ["Acts 23:31-35","route","Acts 21:7-16"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["Acts 24:1-9","recalls","Acts 23:23-30"],
+            ["Acts 24:22-27","recalls","Acts 23:31-35"],
+            ["Acts 25:13-22","recalls","Acts 25:1-5"],
+            ["Acts 25:23-27","recalls","Acts 25:6-12"],
+            ["Acts 26:1-8","recalls","Acts 23:6-11"],
+            ["Acts 26:19-23","recalls","Acts 21:27-36"],
+            ["Acts 27:1-8","continues","Acts 25:6-12"],
+            ["Acts 27:21-26","recalls","Acts 27:9-12"],
+            ["Acts 27:39-44","continues","Acts 27:21-26"],
+            ["Acts 28:1-6","continues","Acts 27:21-26"],
+            ["Acts 28:11-16","route","Acts 27:1-8"],
+            ["Acts 28:11-16","continues","Acts 23:6-11"],
+            ["Acts 28:17-22","recalls","Acts 21:27-36"],
+            ["Acts 28:17-22","recalls","Acts 26:1-8"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]

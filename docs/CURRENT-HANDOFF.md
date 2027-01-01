@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Follow the Caesarea hearings and voyage to Rome through Acts 28 · January 1, 2027
+
+The unnamed priest before Festus keeps a separate study. Paul is discussed before his appearance. Keep the earlier warning at Crete distinct from the later assurance of survival and the warning about the sailors. Name Melita only after landing. The closing scene stops with two years in the hired house.
+
+[Graph #253](https://github.com/bentlema/terraform/pull/253) and [#254](https://github.com/bentlema/terraform/pull/254) merged. All 144 local relationship and 41 section CanonTests passed. Fourteen reading links bring the total to 2,825 pairs across 2,031 anchors. Historical audit accounts for 4,834 drafts and 31,102 verses, without certifying production approvals. Live graph deployment is unverified. All four Lambda workers still report the earlier a03ca030 build. A consistent DynamoDB batch read found 29 owner-attested v001 revision decisions, zero corresponding v002 jobs and zero v002 attempts, with no unprocessed keys. The Terraform worker release remains pending. No paid jobs, approvals or infrastructure changes in this update.
+
 ## Trace the Jerusalem warnings, arrest and transfer to Caesarea in Acts 20–23 · January 1, 2027
 
 Keep the report of Eutychus taken up dead and the closing comfort when brought alive. Follow the warnings from Miletus through Tyre and Caesarea, where Agabus binds his own limbs. Trophimus is seen in the city. His entry into the temple is a supposition. Compare the two Roman citizenship exchanges at Philippi and Jerusalem as distinct incidents. Keep the two Ananias portraits separate and distinguish Lysias’s letter from the narrated sequence.
