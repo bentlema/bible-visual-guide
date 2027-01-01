@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Esther review](esther-review.md) distinguishes adoption, parentage and office. The ten sons appear as register entries only.
+
 [Nehemiah review](nehemiah-review.md) covers the wall crew, census and treasury, with the two Hashabiah occurrences kept apart.
 
 [Ezra review](ezra-review.md) maps sixteen ancestors, compares the return lists and retains the Ahava identity question.

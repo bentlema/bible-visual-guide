@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Complete Esther’s court rosters and review adoption and ancestry · January 1, 2027
+
+[Esther review](section-review/esther-review.md) checks all 41 roster IDs, 39 scenes and 167 verses. Add both court groups, Shaashgaz and the ten-son register to the draft cast. Keep six genealogical references outside contemporary scenes. Terraform PR 78 adds seven relationships and four parallel citations. Across the register 569 drafts have matching cast, 2,111 have holds and 2,152 remain unassigned. No private write or approval. Continue in Job.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Nehemiah’s Jerusalem register and separate the two Hashabiah contexts · January 1, 2027
 
 [Nehemiah review](section-review/nehemiah-review.md) covers the three questions and all 406 verses. Add three conditional portrait studies and six proposed links. Exclude Nehemiah 11:15 from the musician’s generated lookup while retaining his intake. Private reconciliation confirms 114 of 184 proposed links depend on 67 absent IDs. Terraform PRs 76 and 77 add seven reader links and two parallel citations. No deployment or approval change. Continue in Esther.
