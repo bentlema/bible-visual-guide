@@ -1,5 +1,13 @@
 # Architecture decision register
 
+## Thanksgiving and inheritance · January 1, 2027
+
+The seven drafts in Psalms 135 and 136 keep the sequence of each song. Psalm 135:8–9 names the firstborn before looking back to the signs. Compare the weather language of verse 7 with Jeremiah 10:13 and 51:16, the judgment in verse 14 with Deuteronomy 32:36 and the idols in verses 15–18 with Psalm 115:4–8. These parallels establish no direction of borrowing.
+
+In Psalm 136:15 the verse names Pharaoh and his host. The repeated answer concerns mercy. Keep the view distant and leave the enemies of verse 24 unnamed. Compare the two eastern kingdoms with Numbers 32:33 and Joshua 12:1–6. Psalm 135 also names the kingdoms of Canaan.
+
+The 22 recalls and nine parallels add 62 directions. All 62 buttons passed simulated focus and scroll checks. No cast changes or scene generation.
+
 ## Joshua’s address at Shechem · January 1, 2027
 
 Joshua 24 now has 25 additional reading links. Trace the two branches from Isaac, the sea crossing and the blessings of Balaam before returning to Shechem. Keep the hornet in narration. Compare the field purchase in Genesis 33:19 with Joshua 24:32 without rewriting either passage’s wording.

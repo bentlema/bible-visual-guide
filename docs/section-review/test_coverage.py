@@ -401,6 +401,24 @@ class CanonTests(unittest.TestCase):
         }.items():
             for target in targets:
                 self.assertIn([source, "recalls", target], links)
+        for source, targets in {
+            "Psalms 135:1-7": ["Exodus 19:3-6"],
+            "Psalms 135:8-14": ["Exodus 12:29-36","Exodus 7:1-7","Numbers 21:21-32","Numbers 21:33-35","Joshua 12:1-6","Joshua 12:7-24","Joshua 21:41-45"],
+            "Psalms 136:1-9": ["Genesis 1:1-2","Genesis 1:6-10","Genesis 1:14-19"],
+            "Psalms 136:10-16": ["Exodus 12:37-42","Exodus 14:5-9","Exodus 14:21-25","Exodus 13:20-22","Exodus 15:22-26"],
+            "Psalms 136:17-22": ["Numbers 21:21-32","Numbers 21:33-35","Numbers 32:33-42","Deuteronomy 3:1-11","Deuteronomy 3:12-17","Joshua 12:1-6"],
+        }.items():
+            for target in targets:
+                self.assertIn([source, "recalls", target], links)
+        for source, targets in {
+            "Psalms 135:1-7": ["Jeremiah 10:11-16","Jeremiah 51:11-19"],
+            "Psalms 135:8-14": ["Deuteronomy 32:36-43","Psalms 136:17-22"],
+            "Psalms 135:15-21": ["Psalms 115:1-8"],
+            "Psalms 136:10-16": ["Exodus 15:1-12","Exodus 15:19-21"],
+            "Psalms 136:23-26": ["Psalms 104:27-35","Psalms 145:14-21"],
+        }.items():
+            for target in targets:
+                self.assertIn([source, "parallel", target], links)
         for section in ("Joshua 2:8-14", "Joshua 2:15-21"):
             self.assertIn(["Joshua 6:22-25", "fulfills_oath", section], links)
         chapters = {int(a.split()[1].split(":")[0]) for a, kind, _ in links
