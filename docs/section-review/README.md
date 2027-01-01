@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Royal letters and reports](scene-links.md) follows Ezra’s delegation, Nehemiah’s court and the events between Esther’s banquets.
+
 [Luke and Gospel comparisons](scene-links.md) preserve both Cainans, Levi’s review and the local details in each account.
 
 [Samuel and Chronicles](scene-links.md) compares the two registers and both Gilboa accounts, preserving Abinadab’s adult review.

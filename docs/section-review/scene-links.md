@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 957 reviewed section anchors with 989 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 990 reviewed section anchors with 1,021 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -214,8 +214,14 @@ Follow Luke 3:23–38 in reading order across six sections. At the break between
 
 Parallel buttons compare accounts without assigning the same face. Matthew 9:13 and 12:7 both lead back to Hosea 6:6. Keep the meal and the sabbath grain separate.
 
+## Royal letters, messengers and reports
+
+Follow Ezra 7–8 from the commission to its delivery. Compare Ezra 8:22 with Nehemiah 2:9 when staging the journeys. Ezra was ashamed to request soldiers and horsemen. Nehemiah received an escort and delivered the letters himself. The trumpet in Nehemiah 4:18–20 explains how workers would assemble if needed.
+
+Follow Esther 5–7 through both banquets. Return from the second banquet to Esther’s invitation and from Harbonah’s report to the original plan for Mordecai. Keep the king’s insomnia and the reading of the chronicles between those events.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,978 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,042 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
