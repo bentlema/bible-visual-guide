@@ -966,6 +966,43 @@ class CanonTests(unittest.TestCase):
             ["Mark 5:35-43","parallel","Luke 8:49-56"],
         ):
             self.assertIn(expected, links)
+        for expected in (
+            ["Matthew 10:1-4","continues","Matthew 9:35-38"],
+            ["Matthew 10:5-15","continues","Matthew 10:1-4"],
+            ["Matthew 10:16-23","continues","Matthew 10:5-15"],
+            ["Matthew 10:24-33","continues","Matthew 10:16-23"],
+            ["Matthew 10:34-42","continues","Matthew 10:24-33"],
+            ["Matthew 11:1-6","continues","Matthew 10:34-42"],
+            ["Matthew 11:7-15","continues","Matthew 11:1-6"],
+            ["Matthew 11:16-19","continues","Matthew 11:7-15"],
+            ["Matthew 11:20-24","continues","Matthew 11:16-19"],
+            ["Matthew 11:25-30","continues","Matthew 11:20-24"],
+            ["Luke 7:11-17","continues","Luke 7:1-10"],
+            ["Luke 7:18-23","continues","Luke 7:11-17"],
+            ["Luke 7:24-35","continues","Luke 7:18-23"],
+            ["Mark 6:7-13","continues","Mark 3:13-19"],
+            ["Mark 6:30-34","continues","Mark 6:7-13"],
+            ["Luke 9:1-9","continues","Luke 6:12-16"],
+            ["Luke 9:10-17","continues","Luke 9:1-9"],
+            ["Mark 6:21-29","continues","Mark 6:14-20"],
+            ["Matthew 10:1-4","parallel","Mark 3:13-19"],
+            ["Matthew 10:1-4","parallel","Luke 6:12-16"],
+            ["Matthew 10:5-15","parallel","Mark 6:7-13"],
+            ["Matthew 10:5-15","parallel","Luke 9:1-9"],
+            ["Mark 6:7-13","parallel","Luke 9:1-9"],
+            ["Matthew 11:1-6","parallel","Luke 7:18-23"],
+            ["Matthew 11:7-15","parallel","Luke 7:24-35"],
+            ["Matthew 11:16-19","parallel","Luke 7:24-35"],
+            ["Luke 7:18-23","recalls","Isaiah 35:5-10"],
+            ["Luke 7:18-23","recalls","Isaiah 61:1-3"],
+            ["Matthew 11:1-6","recalls","Isaiah 35:5-10"],
+            ["Matthew 11:1-6","recalls","Isaiah 61:1-3"],
+            ["Matthew 14:1-12","parallel","Mark 6:14-20"],
+            ["Matthew 14:1-12","parallel","Mark 6:21-29"],
+            ["Matthew 14:1-12","parallel","Luke 9:1-9"],
+            ["Mark 6:14-20","parallel","Luke 9:1-9"],
+        ):
+            self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
         for earlier, later in zip(esther, esther[1:]):
             self.assertIn([later, "continues", earlier], links)

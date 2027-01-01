@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,898 reviewed section anchors with 2,353 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,917 reviewed section anchors with 2,387 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -499,3 +499,11 @@ Ten descriptions revised. The reader indexed 4,642 directions. All 104 new simul
 Compare the centurion’s words in Matthew 8 with the two delegations in Luke 7. Follow the order of the storm and the question about fear in each Gospel. Preserve Matthew’s two men and the individual testimony in Mark and Luke. Matthew’s unnamed ruler reports death at the outset. In Mark and Luke news reaches Jairus after the woman comes forward. Keep all cast keys unchanged.
 
 [Graph #228](https://github.com/bentlema/terraform/pull/228) merged. Live deployment remains unverified. Local checks covered all 31,102 verses in 4,834 sections, link integrity and 64 navigation directions for the 32 additions. No rendering or approval changes.
+
+## The Twelve and John’s messengers
+
+Compare Matthew’s instruction about what to provide, Mark’s staff and sandals, and Luke’s instruction to take no staves. The lists do not assign travel partners. [Graph #229](https://github.com/bentlema/terraform/pull/229) preserves the unresolved identification of Judas of James by withholding Luke 9 as personal evidence for Thaddaeus. Deployment remains unverified.
+
+Follow the news from Nain to John’s two messengers. Jesus speaks about John after they leave. Isaiah 35 and 61 are thematic echoes, not verbatim quotations. The Herod comparison in Luke 9 concerns the reports he heard. Luke does not stage the birthday banquet there.
+
+Local checks covered all 31,102 verses in 4,834 sections and 68 navigation directions for 34 new links. Cast keys and approvals are unchanged.
