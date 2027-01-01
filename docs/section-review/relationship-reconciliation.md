@@ -1,6 +1,6 @@
 # Relationship reconciliation · January 1, 2027
 
-Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source fb7d01fd](https://github.com/bentlema/terraform/tree/fb7d01fdd01ddc9b53c3ac17a12f4ca7a1a33a51/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
+Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source f4a50d60](https://github.com/bentlema/terraform/tree/f4a50d6057632946f663a6b0ef462a259f4dca76/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
 
 Of 175 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 105 depends on at least one of 61 IDs missing from the private roster. All 61 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
 

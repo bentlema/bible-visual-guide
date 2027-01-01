@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Review thirteen 1 Chronicles questions and reconcile the Gibeon scenes · January 1, 2027
+
+[1 Chronicles review](../section-review/1-chronicles-review.md) records thirteen findings and checks 1,091 intake anchors and all 942 verses. Reuse existing Jehiel, Maachah and Abdon draft IDs across the Gibeon scenes. Keep chapter 8’s unnamed wording, both Kish positions and the unresolved Ner comparison. Terraform PR 73 adds parallel evidence for 17 existing links. No new likeness, private roster edit or approval. Continue with 2 Chronicles.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review nine 2 Kings questions and preserve anonymous cast continuity · January 1, 2027
 
 [2 Kings review](../section-review/2-kings-review.md) verifies 719 verses in order and records six conditional studies and eight proposed links. The reader now has six additional royal links via Terraform PR 72. The proposed register contains 123 studies and 175 links. A fresh private check found 105 links depend on 61 IDs absent from the roster. Keep them outside automatic ancestry. The four men of Samaria remain a group with anonymous visual slots. No deployment or approval changes.

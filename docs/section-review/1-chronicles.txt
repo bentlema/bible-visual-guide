@@ -9,7 +9,7 @@
 2:6-8 ZimriJudah EthanJudah HemanJudah CalcolC DaraJudah | Set the five sons of Zerah together, then isolate Carmi’s troubled line and Ethan’s son. Avoid matching the musicians by name.
 2:9-17 Jesse David Joab Asahel Abishai | Move through Ram to Jesse’s sons in recorded order. Use separate generation panels for the sisters and their children.
 2:18-24 - | Distinguish Caleb’s households, Hur’s line of craftsmen and Hezron’s later marriage. Shift to a distant view for Jair’s towns.
-2:25-33 - | Branch Jerahmeel’s household around Atarah and Onam. Stop the lines of Seled and Jether at the explicit notices of childlessness.
+2:25-33 - | Branch Jerahmeel’s household around Atarah and Onam. Stop the lines of Seled and Jether at the explicit notices of childlessness. Keep Ahlai at the Sheshan branch without reusing the bride from the next section.
 2:34-41 JarhaC SheshanDaughter AttaiC | Place the Egyptian servant and Sheshan’s unnamed daughter at the marriage, then follow Attai’s line in successive generations to Elishama.
 2:42-49 - | Separate the two Gazez positions and the households of Ephah and Maachah. Use landscape inserts for names that may denote settlements.
 2:50-55 - | Track the families around Kirjathjearim, Bethlehem and the scribes at Jabez. Close on tools of scribal work as an illustrative detail.
@@ -39,20 +39,20 @@
 6:71-81 - | Follow Gershom’s allocations from Bashan to Galilee and Merari’s across Jordan, ending with Heshbon and Jazer.
 7:1-5 - | Set Tola’s household heads beside successive military counts. Distinguish the total for Issachar from individual bands.
 7:6-13 - | Compare Benjamin’s three named branches and their companies. Let Naphtali’s four sons close the sequence separately.
-7:14-19 MachirC | Track Machir, Maachah and Peresh, retaining the ambiguity around the following sons. Break for Hammoleketh’s children.
+7:14-19 MachirC | Track Machir, Maachah and Peresh, retaining the ambiguity around the following sons. Show the notice of Zelophehad’s daughters without assuming a second wife. Break for Hammoleketh’s children.
 7:20-24 EphraimC SherahC | Keep the deaths near Gath outside the frame. Move from mourning to Beriah’s naming and a separate view of Sherah’s building work.
 7:25-29 Joshua | Follow the register down to Jehoshua, then cross the towns and borders of Joseph’s children.
 7:30-40 AsherC | Branch from Asher to Beriah and Heber. End on the numbered heads of houses ready for service.
 8:1-7 BenjaminC | Keep the five sons named here in order. Follow Bela’s house, then Ehud’s families moving from Geba toward Manahath.
 8:8-13 - | Separate Shaharaim’s households in Moab and the builders of Ono and Lod. Follow the Aijalon leaders toward Gath.
 8:14-28 - | Group the long lists by their closing family headings. End with the chief fathers dwelling in Jerusalem.
-8:29-34 SaulKing Jonathan | Open at Gibeon. Keep both Kish positions separate before following Saul’s family through Jonathan to Micah.
+8:29-34 JehielGibeon MaachahGibeon AbdonGibeon SaulKing Jonathan | Open on the household at Gibeon, leaving the father unnamed in this telling. Show Maachah and the firstborn Abdon before the family branches. Keep both Kish positions separate before following Saul’s family through Jonathan to Micah.
 8:35-40 - | Follow the line from Micah to Azel. Close with Ulam’s numerous descendants using bows.
 9:1-9 - | Cut from the written genealogies and captivity to households occupying Jerusalem, separating Judah and Benjamin.
 9:10-16 - | Present the priests at their work and Levite families arriving from villages. Resist merging generations on repeated priestly names.
 9:17-27 GateShallum | Track the east gate, four quarters and seven-day rotations. At morning watch the keepers open the house.
 9:28-34 GateShallum PanMattithiah | Follow counted vessels in and out, spice preparation and the pans. Move to the singers available day and night.
-9:35-44 SaulKing Jonathan | Return to Gibeon with Jehiel named and compare the sequence through Azel against chapter 8, preserving spelling differences.
+9:35-44 JehielGibeon MaachahGibeon AbdonGibeon SaulKing Jonathan | Return to the same Gibeon household, now naming Jehiel. Place Ner between Baal and Nadab in this list. Follow the later sequence to Azel and his six sons without conflating the two Kish positions.
 10:1-7 SaulKing Jonathan SaulBearer | From distant Gilboa follow the flight and the armourbearer’s refusal. Cut to abandoned towns without depicting the deaths close up.
 10:8-12 - | Contrast the Philistine announcement with the men of Jabesh carrying the remains home covered for burial and fasting.
 10:13-14 - | Close the account on the empty royal station and the announced transfer to David. Leave the narrator’s judgment in narration.
