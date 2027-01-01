@@ -310,7 +310,19 @@ For [Zelophehad’s daughters](https://github.com/bentlema/terraform/pull/129), 
 
 Compare 2:3–5 with 4:1 and 4:21. Genesis 38:6–11 records the death of Judah’s son Er while Shelah was still young. The son of Shelah called Er belongs with Laadah. Keep the second Er in lettering. In 4:24 use the Simeon heading to distinguish Zerah from Judah’s son. Retain Jarib as written.
 
-Compare Genesis 46:13, 21, 24 and Numbers 26:23–24, 35, 48–49 with 1 Chronicles 7:1–13. Keep Becher of Benjamin separate from Becher of Ephraim. Leave Job and Jashub, Jahzeel and Jahziel, Shillem and Shallum open for variant-name review. Preserve the written five in 7:3 without inventing a fifth named son.
+Compare Genesis 46:13, 21, 24 and Numbers 26:23–24, 35, 48–49 with 1 Chronicles 7:1–13. Keep Becher of Benjamin separate from Becher of Ephraim. The [Issachar review](https://github.com/bentlema/terraform/pull/146) distinguishes parallel list positions from personal identification.
+
+| House and position | Genesis 46 | Numbers 26 | 1 Chronicles 7 | Treatment |
+|---|---|---|---|---|
+| Issachar 1 and 4 | Tola, Shimron | Tola, Shimron | Tola, Shimron | Reuse the two portraits. |
+| Issachar 2 | Phuvah | Pua | Puah | The same father, order and flanking names support a correspondence. Preserve local lettering in the later lists. |
+| Issachar 3 | Job | Jashub | Jashub | The later lists agree. The third position alone does not settle whether Job is Jashub. |
+| Naphtali 1 and 4 | Jahzeel, Shillem | Jahzeel, Shillem | Jahziel, Shallum | Match Genesis and Numbers. Preserve the Chronicles forms as lettering pending review. |
+| Naphtali 2 and 3 | Guni, Jezer | Guni, Jezer | Guni, Jezer | Reuse both portraits in all three registers. |
+
+Judges 10:1 gives the judge Tola a different father, Puah son of Dodo. Keep that household distinct from Issachar’s sons. Neither the midwife of Exodus 1:15 nor Jashub of Ezra 10:29 supplies a likeness here.
+
+In 1 Chronicles 7:2–5, retain the six named sons of Tola and four named sons of Izrahiah. Leave open whether the written five includes Izrahiah. The 22,600, 36,000 and 87,000 figures describe differently scoped groups. Display them separately without summing them.
 
 [Merari’s household](https://github.com/bentlema/terraform/pull/131) uses the Mahali of Exodus 6:19 as Merari’s son Mahli in Numbers 3:20 and 1 Chronicles 6:19, 23:21 and 24:26. Mushi’s son in 23:23 belongs one generation lower. Keep the parallels at 6:47 and 24:30 visible for identity review. The marriages in 23:22 identify households only. The older David study remains required at 23:6.
 
@@ -478,7 +490,7 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
 
-[Dashboard source at merge](https://github.com/bentlema/terraform/commit/e826102dd76b9fbb87e97fb840f7f4e96cbc7eab) projects 4,799 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 4,818 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
+[Dashboard source at merge](https://github.com/bentlema/terraform/commit/163c268b8cb00cd85e75db4f0223b353db52d17c) projects 4,826 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 4,845 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
 
 | Proposed role | Additional links | Cast sections | Editorial decision |
 |---|---:|---:|---|

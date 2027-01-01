@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Preserve Issachar and Naphtali name variants across five register scenes · January 1, 2027
+
+[Household comparison](../section-review/portrait-audit.md#first-chronicles-household-registers) records local spellings in Genesis 46, Numbers 26 and 1 Chronicles 7. Keep unresolved variants in lettering and separate the judge Tola. Verified 78 Guide tests and 79 dashboard tests. Terraform #146 adds 27 sibling links. No approvals, render requests or deployments.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reuse approved family portraits across four census and genealogy panels · January 1, 2027
 
 [Census family comparisons](../section-review/portrait-audit.md#census-family-comparisons) add 25 references to 17 approved portraits in Exodus, Numbers and 1 Chronicles. Preserve distinct Hezrons and local wording. Verified 77 Guide tests and 78 dashboard relationship tests. Terraform #144 and #145 add 32 sibling links. Local projection shows 4,799 visible and 22 held. No new approvals, renders or deployments.

@@ -638,6 +638,23 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.nu["27:1-11"][5:7], ["exodus/moses", "exodus/eleazar"])
         self.assertEqual(self.jos["17:1-6"][5:7], ["exodus/joshua", "exodus/eleazar"])
 
+    def test_parallel_names_do_not_import_unresolved_portraits(self):
+        early = self.gen["46:8-25"]
+        for names, census_ref, later_ref, shared in [
+            ("tola phuvah job-son-of-issachar shimron", "26:12-27", "7:1-5", "tola shimron"),
+            ("jahzeel guni jezer shillem", "26:42-51", "7:6-13", "guni jezer"),
+        ]:
+            family = ["genesis/" + n for n in names.split()]
+            common = ["genesis/" + n for n in shared.split()]
+            self.assertEqual([key for key in early if key in family], family)
+            self.assertEqual([key for key in self.nu[census_ref] if key in family],
+                             family if later_ref == "7:6-13" else common)
+            self.assertEqual([key for key in self.chr[later_ref] if key in family], common)
+        self.assertIn("judges/tola-son-of-puah", self.jdg["10:1-5"])
+        for unrelated in ("judges/tola-son-of-puah", "judges/puah-son-of-dodo",
+                          "exodus/puah", "ezra/jashub"):
+            self.assertNotIn(unrelated, self.chr["7:1-5"] + self.nu["26:12-27"])
+
     def test_second_census_register_totals(self):
         import re
         from portrait_audit import HERE
