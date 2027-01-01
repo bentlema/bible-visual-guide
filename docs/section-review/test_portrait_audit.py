@@ -93,6 +93,33 @@ class ParallelRegisters(unittest.TestCase):
         self.gen = read("genesis")
         self.chr = read("1-chronicles")
         self.ex = read("exodus")
+        self.nu = read("numbers")
+        self.jos = read("joshua")
+        self.jdg = read("judges")
+
+    def test_scouts_and_land_register(self):
+        names = self.nu["13:1-16"]
+        scouts, fathers = names[1:13], names[13:]
+        self.assertEqual(len(set(scouts)), 12)
+        self.assertEqual(len(set(fathers)), 12)
+        self.assertTrue(set(scouts).isdisjoint(fathers))
+        self.assertEqual(scouts, self.nu["13:26-33"][2:])
+        self.assertEqual(scouts, self.nu["14:26-38"][2:])
+        self.assertEqual(scouts[4], "exodus/joshua")
+        self.assertEqual(fathers[4], "exodus/nun-father-of-joshua")
+        land = self.nu["34:16-29"]
+        self.assertEqual(len(set(land)), 22)
+        self.assertEqual(land[2], scouts[2])
+        self.assertEqual(land[12], fathers[2])
+        self.assertEqual(land[13], "numbers/ammihud-father-of-shemuel")
+        self.assertEqual(land[-1], "numbers/ammihud-father-of-pedahel")
+
+    def test_hebron_order(self):
+        a, s, t, father = self.nu["13:17-25"]
+        self.assertEqual(father, "numbers/anak")
+        self.assertEqual([s, a, t], self.jos["15:13-19"][1:4])
+        self.assertEqual([s, a, t], self.jdg["1:8-15"][:3])
+        self.assertEqual(self.gen["46:8-25"][-1], "genesis/shaul-mother")
 
     def test_household_panels(self):
         princes = self.gen["25:12-18"][1:]
@@ -110,9 +137,11 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.ex["1:1-7"][-1], "genesis/joseph")
 
     def test_two_hadads_and_same_order(self):
-        kings = self.gen["36:31-39"]
+        kings = self.gen["36:31-39"][:8]
         self.assertEqual(kings, self.chr["1:43-54"][:8])
-        self.assertEqual(self.gen["36:40-43"][1:], self.chr["1:43-54"][8:])
+        self.assertEqual(self.gen["36:40-43"][1:], self.chr["1:43-54"][8:15])
+        self.assertEqual(self.gen["36:31-39"][8:], self.chr["1:43-54"][15:])
+        self.assertNotIn("genesis/mezahab", self.gen["36:31-39"])
         self.assertEqual(len(set(kings)), 8)
         self.assertEqual(kings[3], "genesis/hadad-son-of-bedad")
         self.assertEqual(kings[7], "genesis/hadar-king-of-edom")
