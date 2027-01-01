@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,824 reviewed section anchors with 2,196 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,838 reviewed section anchors with 2,223 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -471,3 +471,11 @@ Matthew 3:14–17 gives John’s question and Jesus’s answer before the third-
 Matthew 4 moves from stones to the pinnacle and then the mountain. Luke 4 names one stone and puts the kingdoms before Jerusalem. Mark 1 keeps its brief account with wild beasts and angels. Read Psalm 91 in the context of the tempter’s speech and Deuteronomy 6 and 8 alongside Jesus’s replies.
 
 Seven briefs revised. The register check verified 42 new pairs in both directions, all 31,102 ordered references and unchanged cast keys. Reader simulation remains pending for the 97 links added since the last local check.
+
+## The first disciples and Capernaum
+
+Read John 1:35–51 as two successive days. Preserve the unnamed hearer with Andrew and Cephas in Jesus’s address to Simon. Compare the naming notices in Mark and Luke without making one composite scene. Compare the Galilean calls while keeping the hired servants in Mark and the two laden ships in Luke. Luke 5:6 records a broken net. John 21:11 explicitly keeps the later net intact. Keep those catches separate.
+
+Compare the accounts of Simon’s wife’s mother. Matthew describes a touch, Mark describes Jesus lifting her up by the hand, and Luke records the rebuke of the fever. [Graph #226](https://github.com/bentlema/terraform/pull/226) adds evidence for Simon’s name and reply and records Nathanael’s exchange. Live deployment remains unverified.
+
+Seven descriptions revised. The register check verified all 27 new pairs in both directions, all 31,102 verse references and unchanged cast keys. Reader simulation remains pending for the 124 links since the last local check.
