@@ -1,5 +1,14 @@
 # Section review through Revelation
 
+## Luke · Editorial checkpoint
+
+[144 drafts](luke.txt) span all 24 chapters. The private projection has no selected approved primary among 127 local Luke records. Give priority to the ancestral studies in 3:34–35 and 3:37–38. Cumulative figures are 196 matches, 1,657 holds and 1,537 without assigned portraits. The [study register](family-review.json) separates infant Jesus from the twelve-year-old within the same chapter and includes John’s naming, the additional Cainan and a conditional Judas study.
+
+* Keep the qualification concerning Joseph in Luke 3:23. Matthew 1:16 names Jacob while Luke lists Heli. Do not insert Mary into Luke’s written sequence or decide legal mechanisms. Retain the Nathan and Solomon branches and compare Luke 3:27 with Matthew 1:12, Ezra 3:2 and 1 Chronicles 3:17–19. Leave the convergence as stated order rather than using it to assign competing fathers.
+* Luke 3:35–36 places Cainan between Sala and Arphaxad. Genesis 10:24 and 11:12 and 1 Chronicles 1:18 give the shorter sequence. Neither overwrite that record nor reuse the Cainan between Mahalaleel and Enos in Luke 3:37–38. Two proposed ordering links preserve the difference outside automatic ancestry. Keep the final reference to God in narration.
+* Luke 5:27–32 reinforces the Levi comparison in Mark 2:14–17 and Matthew 9:9–13. Retain the alias hold. Luke 6:16 distinguishes two Judases. Compare Acts 1:13 before resolving Thaddaeus. Distinguish Simon the Pharisee in 7:36–50 and the unnamed woman from the Bethany anointing. Keep the centurion’s messengers, seventy sent in pairs, approach to Jericho, two men at the tomb and unnamed companion of Cleopas in their own settings.
+* Reader PR 55 adds 176 links. Theophilus remains selectable without inferring a named narrator from the dedication alone. Check Acts 1:1 for continuation. Preserve separate households in the parables and distinguish Lazarus of Luke 16 from John 11.
+
 ## Mark · Editorial checkpoint
 
 [89 drafts](mark.txt) cover 16 chapters through 16:20. All 25 local inventory entries lack a selected approved primary. Cumulative snapshot counts are 194 matches, 1,515 tracked holds and 1,537 without assigned portraits. See the [review register](family-review.json) for conditional studies and the proposed father link.
