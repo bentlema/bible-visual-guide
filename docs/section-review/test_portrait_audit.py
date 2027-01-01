@@ -92,6 +92,22 @@ class ParallelRegisters(unittest.TestCase):
             return result
         self.gen = read("genesis")
         self.chr = read("1-chronicles")
+        self.ex = read("exodus")
+
+    def test_household_panels(self):
+        princes = self.gen["25:12-18"][1:]
+        self.assertEqual(len(set(princes)), 12)
+        self.assertEqual(princes, self.chr["1:28-33"][2:14])
+        self.assertEqual(princes[7], "genesis/hadar-son-of-ishmael")
+        self.assertEqual(self.gen["25:1-6"][1:-1], self.chr["1:28-33"][14:])
+        roll = self.gen["46:8-25"]
+        self.assertEqual(len(roll), len(set(roll)))
+        self.assertTrue(set(self.chr["2:1-5"][:12]) <= set(roll))
+        self.assertIn("genesis/hezron-son-of-reuben", roll)
+        self.assertIn("genesis/hezron-son-of-pharez", roll)
+        self.assertNotIn("genesis/hezron-son-of-reuben", self.chr["2:1-5"])
+        self.assertEqual(set(self.gen["35:21-26"][1:]), set(self.ex["1:1-7"]))
+        self.assertEqual(self.ex["1:1-7"][-1], "genesis/joseph")
 
     def test_two_hadads_and_same_order(self):
         kings = self.gen["36:31-39"]
