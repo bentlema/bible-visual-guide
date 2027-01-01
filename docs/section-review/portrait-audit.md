@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 628 have matching tracked cast, 2,172 have holds and 2,034 lack individual tokens. Among held drafts, 1,055 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 629 have matching tracked cast, 2,176 have holds and 2,029 lack individual tokens. Among held drafts, 1,057 have just one outstanding identity. In 670 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 670 sections involve 142 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,034 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,029 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -170,7 +170,7 @@ The [poetry review](scene-treatments.md) adds six casts with outstanding require
 
 ## Reader stage detail
 
-The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 856 sections have 933 held person appearances and 935 stage labels. These counts overlap the broader portrait holds.
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 857 sections have 934 held person appearances and 936 stage labels. These counts overlap the broader portrait holds.
 
 In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
 
@@ -311,3 +311,15 @@ In Numbers 35:1–8 Moses receives the command in Moab. Keep the two measurement
 Keep Hebron the city distinct from Kohath’s son. Joshua 21:11–13 and 1 Chronicles 6:55–56 distinguish the priests’ city and pasture from Caleb’s fields and villages. Retain Beeshterah at Joshua 21:27 and Ashtaroth at 1 Chronicles 6:71. Leave exact site equivalence and reconciliation of the lists for map review.
 
 The Gershom heading in 1 Chronicles 6:16–17, 62, 71 belongs to Levi’s son, called Gershon in Genesis 46:11 and Joshua 21:6. In 1 Chronicles 23:14–17 Gershom belongs to Moses with Eliezer as in Exodus 18:2–4. Follow [the three sibling groups](https://github.com/bentlema/terraform/pull/132) at 1 Chronicles 23:6, 12, 19. Compare the ordered four in 24:23 and preserve the supplied wording there.
+
+## Musicians, gatekeepers and treasury custody
+
+First Chronicles 16:37–43 distinguishes service before the ark from service at Gibeon. Keep Heman and Jeduthun together at the latter. The two mentions of Obededom in verse 38 need no identity decision for this scene.
+
+First Chronicles 25:3 states six but lists five names. Preserve both observations. Verse 17 assigns the tenth lot to Shimei without naming his father there. Leave his placement open. The 288 instructed singers in verse 7 agree with 24 groups of twelve, but verse 9 passes from Joseph to Gedaliah before giving a count. Preserve the wording of each lot.
+
+The [gatekeeper groups](https://github.com/bentlema/terraform/pull/133) distinguish the firstborn sons in 26:2–5 from Simri’s appointment in verse 10. Keep the four direct names and the additional brethren in verse 7 distinct. Avoid choosing a firstborn for Hosah or assigning Elihu and Semachiah a father. The directional diagram follows verses 14–18 without reconstructing an exact floor plan.
+
+Compare 23:7–8 with 26:21–22. The former groups Jehiel, Zetham and Joel under Laadan. The latter places Zetham and Joel under Jehieli. Retain both readings for review before linking the generations. Use 23:15–17 and 26:24–25 to identify the two branches of Moses. Keep the treasurer Shebuel distinct from Heman’s son in 25:4. Keep Shelomith son of Zichri distinct from the Izharite in 23:18. Verse 28 names earlier donors without placing them together in the treasury.
+
+At Josiah’s Passover in 2 Chronicles 35:10–19, verse 15 attributes the order to earlier leaders. Compare 2 Chronicles 5:12 and 1 Chronicles 25:1–8. Reuse the three music portraits in a historical inset. The descendants of Asaph and the porters keep their stations while others bring their portions. The adult Josiah study remains on hold.

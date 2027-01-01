@@ -133,6 +133,7 @@ class ParallelRegisters(unittest.TestCase):
             return result
         self.gen = read("genesis")
         self.chr = read("1-chronicles")
+        self.chr2 = read("2-chronicles")
         self.ru = read("ruth")
         self.ex = read("exodus")
         self.lev = read("leviticus")
@@ -287,6 +288,19 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:5-9"], [samson, father, "judges/wife-of-manoah", bride])
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
+
+    def test_music_gates_and_treasures(self):
+        leaders = self.chr["25:6-8"]
+        self.assertEqual(self.chr2["35:10-15"], self.chr2["5:11-14"])
+        self.assertCountEqual(leaders, self.chr2["35:10-15"])
+        self.assertEqual(self.chr2["35:16-19"], self.chr2["35:1-6"])
+        self.assertCountEqual(leaders, self.chr["25:1-5"][1:])
+        self.assertTrue(set(leaders) <= set(self.chr["16:37-43"]))
+        self.assertEqual(self.chr["25:9-31"], ["1-chronicles/asaph-1-chronicles-6-39"])
+        self.assertEqual(self.chr["26:1-11"], ["1-chronicles/hosah", "genesis/merari"])
+        self.assertEqual(self.chr["26:12-19"], ["1-chronicles/hosah"])
+        self.assertEqual(self.chr["26:20-28"],
+                         ["exodus/moses", "exodus/gershom", "exodus/eliezer-son-of-moses"])
 
     def test_levite_allotment_keys(self):
         self.assertEqual(self.nu["35:1-8"], ["exodus/moses"])
