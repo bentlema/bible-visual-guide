@@ -419,6 +419,13 @@ class CanonTests(unittest.TestCase):
         }.items():
             for target in targets:
                 self.assertIn([source, "parallel", target], links)
+        ruth = ["Ruth 1:1-2","Ruth 1:3-5","Ruth 1:6-10","Ruth 1:11-14","Ruth 1:15-18","Ruth 1:19-22","Ruth 2:1-3","Ruth 2:4-7","Ruth 2:8-13","Ruth 2:14-16","Ruth 2:17-20","Ruth 2:21-23","Ruth 3:1-5","Ruth 3:6-9","Ruth 3:10-13","Ruth 3:14-18","Ruth 4:1-4","Ruth 4:5-8","Ruth 4:9-12","Ruth 4:13-17","Ruth 4:18-22"]
+        for earlier, later in zip(ruth, ruth[1:]):
+            self.assertIn([later, "continues", earlier], links)
+        for target in ("Genesis 29:31-35", "Genesis 30:22-24", "Genesis 38:27-30", "Ruth 1:3-5"):
+            self.assertIn(["Ruth 4:9-12", "recalls", target], links)
+        for target in ("1 Chronicles 2:1-5", "1 Chronicles 2:9-17", "Matthew 1:1-6"):
+            self.assertIn(["Ruth 4:18-22", "parallel", target], links)
         for section in ("Joshua 2:8-14", "Joshua 2:15-21"):
             self.assertIn(["Joshua 6:22-25", "fulfills_oath", section], links)
         chapters = {int(a.split()[1].split(":")[0]) for a, kind, _ in links
