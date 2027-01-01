@@ -135,6 +135,9 @@ class ParallelRegisters(unittest.TestCase):
         self.chr = read("1-chronicles")
         self.chr2 = read("2-chronicles")
         self.luke = read("luke")
+        self.matthew = read("matthew")
+        self.mark = read("mark")
+        self.john = read("john")
         self.daniel = read("daniel")
         self.ru = read("ruth")
         self.ex = read("exodus")
@@ -290,6 +293,20 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:5-9"], [samson, father, "judges/wife-of-manoah", bride])
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
+
+    def test_jordan_accounts_and_wilderness_insets(self):
+        jesus = "matthew/jesus-christ"
+        baptist = "matthew/john-the-baptist"
+        self.assertEqual(self.matthew["3:13-17"], [baptist, jesus])
+        self.assertEqual(self.mark["1:9-13"], [jesus, baptist])
+        self.assertEqual(self.luke["3:21-22"], [jesus])
+        self.assertEqual(self.john["1:29-34"], [baptist, jesus])
+        self.assertEqual(self.john["3:22-30"], [baptist, jesus])
+        self.assertIn("john/second-hearer-with-andrew", self.john["1:35-42"])
+        self.assertIn("matthew/andrew-brother-of-simon-peter", self.john["1:35-42"])
+        self.assertIn("luke/zacharias-father-of-john-the-baptist", self.luke["3:1-6"])
+        self.assertEqual(self.nu["21:10-20"], ["exodus/moses"])
+        self.assertIn(self.nu["21:4-9"][0], self.john["3:9-15"])
 
     def test_temple_visits_and_child_studies(self):
         import json
