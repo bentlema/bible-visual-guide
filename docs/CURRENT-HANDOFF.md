@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Joel and Peter at Pentecost · January 1, 2027
+
+Follow all ten sections of Joel in order. Compare the crop losses and interrupted offerings with the restored years in 2:18–27. Read the ripe harvest and full press of 3:13 alongside both harvest scenes in Revelation 14. These links do not impose a shared date.
+
+Joel 2:28 begins with afterward and places the old men’s dreams before the young men’s visions. Acts 2:17 uses the last days and reverses that order. Retain the existing Peter quotation link and keep the signs within his quotation. Preserve delivered in Joel 2:32 and saved in Acts 2:21.
+
+Nine scene descriptions revised. The reference check covered 31,102 verses in sequence and 1,903 distinct links, including 13 additions. Cast lists remain unchanged. The offline workspace prevented local reader simulation for this change. No live deployment or rendering.
+
 ## Hosea’s household and recollections · January 1, 2027
 
 Read the 35 sections of Hosea in book order. [Graph #220](https://github.com/bentlema/terraform/pull/220) distinguishes instructions to name the three children from parentage. Preserve the explicit paternal link in 1:3 without inferring or denying paternity from silence in 1:6–9. Keep Ammi and Ruhamah as forms of address in 2:1 and the woman of chapter 3 unnamed. Live deployment remains unverified.

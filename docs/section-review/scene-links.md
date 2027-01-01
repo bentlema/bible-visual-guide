@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,638 reviewed section anchors with 1,890 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,646 reviewed section anchors with 1,903 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -393,3 +393,11 @@ Read the 35 sections of Hosea in book order. [Graph #220](https://github.com/ben
 Compare Achor with Joshua 7, Gibeah with Judges 19–20 and Admah and Zeboim with Deuteronomy 29. The two Bethel links in 12:1–6 provide comparisons without choosing a single encounter. Keep Shalman distinct from any proposed historical identification. Leave the king in 13:11 unnamed.
 
 Nine descriptions revised. The 34 transitions and 25 recalls passed simulated focus and scroll tests in all 118 directions. No casting or approval changes.
+
+## Joel and Peter at Pentecost
+
+Follow all ten sections of Joel in order. Compare the crop losses and interrupted offerings with the restored years in 2:18–27. Read the ripe harvest and full press of 3:13 alongside both harvest scenes in Revelation 14. These links do not impose a shared date.
+
+Joel 2:28 begins with afterward and places the old men’s dreams before the young men’s visions. Acts 2:17 uses the last days and reverses that order. Retain the existing Peter quotation link and keep the signs within his quotation. Preserve delivered in Joel 2:32 and saved in Acts 2:21.
+
+Nine scene descriptions revised. The reference check covered 31,102 verses in sequence and 1,903 distinct links, including 13 additions. Cast lists remain unchanged. The offline workspace prevented local reader simulation for this change. No live deployment or rendering.
