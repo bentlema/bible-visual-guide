@@ -1259,19 +1259,40 @@
     {
       "id": "genesis/joseph",
       "stage": "youth",
-      "name": "Joseph before Egypt",
+      "name": "Joseph at seventeen and in early service",
       "evidence": [
+        "Genesis 37:2",
+        "Genesis 39:1-6",
+        "Psalms 105:17",
         "Acts 7:9"
       ],
-      "decision": "Continuity proposal for a separate period of the existing person. Check for a compatible approved design before rendering. Clothing and facial details are illustrative.",
-      "prompt": "Preserve the adult Joseph study’s brows and gaze in a youthful face with softer jaw, no beard and a woven tunic. Omit Egyptian court insignia. Fully clothed, one head-and-shoulders portrait in rich transparent watercolor with fine engraved pen contours on warm ivory paper. No text or props."
+      "decision": "Use seventeen at the opening with his brothers. Retain the younger likeness for his arrival and early service without assigning the same age to the whole interval.",
+      "prompt": "Preserve the adult Joseph study’s brows and gaze in a seventeen-year-old face with softer jaw, no beard and a woven tunic. Omit Egyptian court insignia. Fully clothed, direct gaze at eye level, one frontal head-and-shoulders portrait in rich transparent watercolor with fine engraved pen contours on warm ivory paper. No text or props."
+    },
+    {
+      "id": "genesis/joseph",
+      "stage": "young-adult",
+      "name": "Joseph serving the prisoners",
+      "evidence": [
+        "Genesis 39:21-23",
+        "Genesis 40:3-8",
+        "Genesis 41:1",
+        "Genesis 41:12-14",
+        "Genesis 41:46",
+        "Psalms 105:18-21"
+      ],
+      "decision": "Use a young adult between the sale and the court audience. The two full years in Genesis 41:1 follow the officers’ dreams. They do not date the start of confinement. Compare the primary likeness before requesting another portrait.",
+      "prompt": "Carry Joseph’s brow, eye spacing and cheekbones forward from the youth study. Give the young adult a firmer jaw, dark curls and light beard growth, with a patient, attentive gaze. Plain woven tunic with a softened edge at the neck. Single fully clothed frontal head-and-shoulders portrait at eye level. Rich transparent watercolor over fine engraved pen lines on warm ivory paper. No court chain, signet, restraints, scenery or lettering. Grooming and dress are illustrative choices."
     },
     {
       "id": "genesis/jacob",
       "stage": "older-adult",
       "name": "Jacob at the migration",
       "evidence": [
-        "Acts 7:14-16"
+        "Acts 7:14-16",
+        "Genesis 46:29",
+        "Genesis 47:9",
+        "Psalms 105:23"
       ],
       "decision": "Continuity proposal for a separate period of the existing person. Check for a compatible approved design before rendering. Clothing and facial details are illustrative.",
       "prompt": "Keep Jacob’s adult brow, eye spacing and nose. Age the face with fine lines, silver hair and a full white beard. Muted wool mantle and an intent listening expression. Fully clothed, one head-and-shoulders portrait in rich transparent watercolor with fine engraved pen contours on warm ivory paper. No text or props."
@@ -4513,7 +4534,8 @@
     "GogMagogEz": "ezekiel/gog-of-magog-oracle",
     "SisterRiverEx": "exodus/sister-watching-the-ark",
     "GershomNewbornEx": "exodus/gershom",
-    "AhimelechSonOfAbiathar": "2-samuel/ahimelech"
+    "AhimelechSonOfAbiathar": "2-samuel/ahimelech",
+    "JosephWard": "genesis/joseph"
   },
   "columns": [
     "subject",
@@ -6227,6 +6249,15 @@
       },
       "SamuelAdult": {
         "99": "adult"
+      },
+      "JosephYoungAc": {
+        "105": "youth"
+      },
+      "JosephWard": {
+        "105": "young-adult"
+      },
+      "JacobElderAc": {
+        "105": "older-adult"
       }
     },
     "isaiah": {
@@ -6495,8 +6526,7 @@
       },
       "JosephGe215Young": {
         "37": "youth",
-        "39": "youth",
-        "40": "youth"
+        "39": "youth"
       },
       "JacobGe189Elder": {
         "42": "older-adult",
@@ -6537,6 +6567,9 @@
       },
       "SarahGe351": {
         "18-21": "age-90"
+      },
+      "JosephWard": {
+        "39-40": "young-adult"
       }
     },
     "exodus": {

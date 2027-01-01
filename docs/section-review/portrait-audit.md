@@ -52,7 +52,7 @@ The parallel lettering check verifies eight matching names and one local variant
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 646 have matching tracked cast, 2,212 have holds and 1,976 lack individual tokens. Among held drafts, 1,084 have just one outstanding identity. In 670 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 670 sections involve 142 distinct people.
+Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,084 have just one outstanding identity. In 670 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 670 sections involve 142 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -185,7 +185,7 @@ The [poetry review](scene-treatments.md) adds six casts with outstanding require
 
 ## Reader stage detail
 
-The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 891 sections have 975 held person appearances and 977 stage labels. These counts overlap the broader portrait holds.
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 892 sections have 977 held person appearances and 980 stage labels. These counts overlap the broader portrait holds.
 
 In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
 
@@ -704,7 +704,7 @@ Refresh from the `sections_by_book` counts in the private portrait audit. This t
 | Nehemiah | 74 | 3 | 49 | 22 |
 | Esther | 39 | 0 | 38 | 1 |
 | Job | 136 | 0 | 118 | 18 |
-| Psalms | 410 | 14 | 27 | 369 |
+| Psalms | 410 | 13 | 28 | 369 |
 | Proverbs | 118 | 0 | 10 | 108 |
 | Ecclesiastes | 44 | 0 | 6 | 38 |
 | Song of Solomon | 25 | 0 | 3 | 22 |
@@ -752,5 +752,5 @@ Refresh from the `sections_by_book` counts in the private portrait audit. This t
 | 3 John | 5 | 0 | 5 | 0 |
 | Jude | 10 | 2 | 0 | 8 |
 | Revelation | 115 | 1 | 10 | 104 |
-| Total | 4834 | 646 | 2212 | 1976 |
+| Total | 4834 | 645 | 2213 | 1976 |
 

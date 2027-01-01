@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Joseph life stages](stage-question-review.md) distinguish seventeen, prison service, the audience at thirty and the later oath concerning his bones.
+
 [Abraham and Sarah](stage-question-review.md) connects the promise scenes to Romans 9 and distinguishes Abraham’s later years. The private inventory snapshot is unchanged.
 
 [Royal readings and life stages](stage-question-review.md) keep passage-specific ages and dates while preserving a single identity for each king.

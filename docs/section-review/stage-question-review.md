@@ -2,6 +2,14 @@
 
 The review covers the five most frequent single-person portrait gaps in the December 31 snapshot. The [portrait audit](portrait-audit.md) reports the resulting priorities. The roster remains unchanged.
 
+## Joseph from sale to authority
+
+Genesis 37:2 gives seventeen at the opening. Genesis 39:21–23 describes increasing responsibility in prison. The shift to a young adult study here is an artistic transition. Genesis 40:4 gives a season in custody for the two officers. The two full years in 41:1 follow the butler’s restoration and forgetfulness. They do not measure Joseph’s entire imprisonment.
+
+The butler remembers a young Hebrew in 41:12. Keep the summons, shaving and change of clothes in 41:14 separate from the signet and chain in 41:42. Genesis 41:46 gives thirty when Joseph stood before Pharaoh. The prison study remains conditional on comparison with the existing likeness. Retain the primary for the court audience.
+
+Psalms 105:16–23 includes the irons and release. Acts 7:9–10 passes from sale to authority without a separate prison portrait. Match Jacob’s arrival to Genesis 46:29 and his statement of age in 47:9. Reserve Joseph’s older study for Genesis 50:22–26 and Hebrews 11:22.
+
 ## Abraham and Sarah
 
 Genesis 17:1 gives Abram’s age as ninety-nine. Use Abraham following the change in 17:5. The question in 17:17 anticipates a father of one hundred and a mother of ninety. Genesis 18:10–12 places Sarah at the tent door, and 21:5 states Abraham’s age at Isaac’s birth. The same promise appears in Romans 9:9. Use the existing near-hundred and ninety studies across this sequence without dating the weaning feast to the birth year.
@@ -25,7 +33,7 @@ Judah anoints David in 2 Samuel 2:4. The age of thirty in 5:4 marks the beginnin
 
 ## One person in multiple stages
 
-The eight sections below each use two cast tokens for one identity. The reader export lists the person once and retains all pending studies. The primary portrait has no stage label in that list. Read the scene text for the order of shots, especially in Paul’s recollection.
+The nine sections below each use multiple cast tokens for one identity. The reader export lists the person once and retains all pending studies. The primary portrait has no stage label in that list. Read the scene text for the order of shots, especially in Paul’s recollection.
 
 | Section | Treatment |
 |---|---|
@@ -33,6 +41,7 @@ The eight sections below each use two cast tokens for one identity. The reader e
 | 2 Kings 21:1–9 and 2 Chronicles 33:1–9 | Manasseh begins at twelve. Show the adult across the longer reign. |
 | 2 Chronicles 24:1–3 | Joash begins at seven. Allow time to pass before the household notice. |
 | 2 Chronicles 34:1–7 | Josiah begins at eight. Distinguish his age from years eight and twelve of his reign. |
+| Psalms 105:16–23 | Joseph moves through sale, confinement and authority before the arrival of the older Jacob. |
 | Acts 7:9–16 | Joseph passes from youth to the governor’s office. |
 | Acts 7:17–29 | The infant Moses and Moses at forty require two studies. |
 | Acts 22:1–5 | The mature speaker recalls his education under Gamaliel. Return to the speaker after the recollection. |
@@ -49,7 +58,7 @@ The eight sections below each use two cast tokens for one identity. The reader e
 
 The new studies cover 154 mature Paul appearances, 14 later prisoner appearances, ten mature Solomon appearances, ten later Ezekiel appearances and three vision sections in Revelation. They are relative visual treatments. The prisoner choice does not equate two imprisonments. Speaker and recollection can require separate ages even when the reader lists one identity. In Acts 22 and 26 keep the younger Saul inside recollections and the mature speaker at the hearing.
 
-The original stage review removed 90 of 740 sections from the single-primary shortlist. Later cast changes brought that shortlist to 670. The current snapshot contains 646 matched, 2,212 held and 1,976 unassigned drafts. Of those held, 891 have one or more stage or identity studies. None of these counts grants permission to generate.
+The original stage review removed 90 of 740 sections from the single-primary shortlist. Later cast changes brought that shortlist to 670. The current snapshot contains 645 matched, 2,213 held and 1,976 unassigned drafts. Of those held, 892 have one or more stage or identity studies. None of these counts grants permission to generate.
 
 ## Question register
 
