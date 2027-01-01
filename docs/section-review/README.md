@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Identity cast review](identity-cast.md) covers the 35 explicit identity holds. Keep John 21:7 within the seven disciples.
+
 [Repeated cast audit](portrait-audit.md) checks 13 sections with multiple portrayals of the same person against the reader export.
 
 [Revelation review](scene-links.md) covers all 22 chapters with 81 additional paths. Keep the two witnesses unnamed and the victors on the sea of glass.

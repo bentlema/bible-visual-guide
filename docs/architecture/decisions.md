@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Reconcile all 35 explicit identity holds with scene cards · January 1, 2027
+
+[Identity cast review](../section-review/identity-cast.md) records decisions for 22 roles in 33 scenes and checks all 35 appearances against the export. [Reader fix](https://github.com/bentlema/terraform/pull/184) preserves explicit identity labels on proposed entries. No approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Preserve portrait reviews across thirteen changes of age or condition · January 1, 2027
 
 [Cast audit](../section-review/portrait-audit.md) extends the Paul regression to all 13 sections with repeated identities. Verify one reader entry and ordered pending stages for each. [Dashboard tests](https://github.com/bentlema/terraform/pull/183) now run in CI, including the synthetic Samson round trip. No approval, rendering or live deployment.
