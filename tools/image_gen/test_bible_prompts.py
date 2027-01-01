@@ -56,6 +56,25 @@ class ResearchTests(unittest.TestCase):
         draft = bible.brief(row, row, row, books)
         self.assertEqual(set(draft["parents"]), {"father", "mother"})
 
+    def test_jeshua_keeps_jozadak_evidence_without_assuming_jehozadak(self):
+        row = {
+            "id": "ezra/jeshua-the-high-priest",
+            "name": "Jeshua",
+            "kind": "named",
+            "stage": "adult",
+            "ref": "Ezr 3:2",
+            "detail": "A narrow chin and straight eyebrows.",
+            "family": {"father": ["1-chronicles/jehozadak-father-of-jeshua", "Ezr 3:2"]},
+        }
+        original = deepcopy(row)
+        draft = bible.brief(row, row, row, {"Ezr": {"name": "Ezra"}})
+        self.assertEqual(row, original)
+        self.assertFalse(draft["parents"])
+        self.assertFalse(draft["artistic_weights"])
+        self.assertIn("Jozadak", draft["family_question"])
+        self.assertIn("Jehozadak", draft["family_question"])
+        self.assertNotIn("family_references", draft)
+
     def test_distinct_birth_references_for_bathshebas_children(self):
         books = {"2Sa": {"name": "2 Samuel"}}
         for slug, verse in (

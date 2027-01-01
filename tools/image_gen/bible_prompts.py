@@ -221,6 +221,10 @@ def direction(key, links):
 
 # Keep parallel identifications in the research record, outside visual inheritance.
 PATERNITY_REVIEW = {
+    "ezra/jeshua-the-high-priest": (
+        "Ezra 3:2 and 5:2 name Jozadak. Compare Josedech in Haggai 1:1 "
+        "and verify the match to Jehozadak in 1 Chronicles 6:14-15."
+    ),
     "2-samuel/hanun-2-samuel-10-1": (
         "Hanun is son of Nahash (2 Samuel 10:2, 1 Chronicles 19:1-2). "
         "Verify the match to the king in 1 Samuel 12:12 before using his image."
