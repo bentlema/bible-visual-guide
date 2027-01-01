@@ -1,10 +1,27 @@
 """Synthetic cases for the private roster audit."""
 import unittest
 from unittest.mock import Mock
-from portrait_audit import psalm_headings, check_treatments, check_guidance, review_candidates, check_findings, check_routes, summarize
+from portrait_audit import reviewed_rows, psalm_headings, check_treatments, check_guidance, review_candidates, check_findings, check_routes, summarize
 
 
 class PortraitAuditTests(unittest.TestCase):
+    def test_lookup_projection_is_idempotent(self):
+        books = {"Psalms": [(83, 1, 18, "", [], "")]}
+        rows = [dict(id="a", anchors=["Psalms 83:9", "Psalms 83:10"],
+                     registry_anchors=["Psalms 83:9"]), dict(id="b", anchors=[])]
+        changes = {"a": dict(remove=["Psalms 83:9"], add=[]),
+                   "b": dict(remove=[], add=["Psalms 83:9"])}
+        result = reviewed_rows(rows, changes, books)
+        self.assertEqual(result, reviewed_rows(result, changes, books))
+        self.assertEqual(result[0]["anchors"], ["Psalms 83:10"])
+        self.assertEqual(result[0]["registry_anchors"], ["Psalms 83:9"])
+        self.assertEqual(result[1]["anchors"], ["Psalms 83:9"])
+        self.assertEqual(len(rows[0]["anchors"]), 2)
+        self.assertEqual(rows[1]["anchors"], [])
+        changes["b"]["add"] = ["Psalms 83:19"]
+        with self.assertRaises(ValueError):
+            reviewed_rows(rows, changes, books)
+
     def test_guidance_does_not_supply_a_prompt(self):
         pce = Mock()
         pce.read_bytes.return_value = b"Ge 10:4 Kittim, and Dodanim.\n1Ch 1:7 Kittim, and Dodanim.\n"

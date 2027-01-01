@@ -1,0 +1,68 @@
+{
+  "joshua/jabin-king-of-hazor-in-joshua": {
+    "remove": [
+      "Psalms 83:9"
+    ],
+    "add": []
+  },
+  "genesis/king-of-bela": {
+    "remove": [
+      "Isaiah 6:5",
+      "Jeremiah 46:18",
+      "John 19:14",
+      "Luke 23:2",
+      "Matthew 25:34",
+      "Psalms 5:2",
+      "Zechariah 14:16"
+    ],
+    "add": []
+  },
+  "judges/jabin-king-of-hazor-in-judges": {
+    "remove": [],
+    "add": [
+      "Psalms 83:9"
+    ]
+  },
+  "2-samuel/ahitub-2-samuel-8-17": {
+    "remove": [
+      "Ezra 7:2"
+    ],
+    "add": []
+  },
+  "1-chronicles/amariah-1-chronicles-6-7": {
+    "remove": [
+      "Ezra 7:3"
+    ],
+    "add": []
+  },
+  "1-chronicles/azariah-son-of-johanan": {
+    "remove": [],
+    "add": [
+      "Ezra 7:3"
+    ]
+  },
+  "1-chronicles/amariah-1-chronicles-6-11": {
+    "remove": [],
+    "add": [
+      "Ezra 7:3"
+    ]
+  },
+  "1-chronicles/ahitub-1-chronicles-6-11": {
+    "remove": [],
+    "add": [
+      "Ezra 7:2"
+    ]
+  },
+  "1-chronicles/mattaniah-1-chronicles-9-15": {
+    "remove": [
+      "2 Chronicles 20:14"
+    ],
+    "add": []
+  },
+  "1-chronicles/hashabiah-1-chronicles-25-3": {
+    "remove": [
+      "Nehemiah 11:15"
+    ],
+    "add": []
+  }
+}

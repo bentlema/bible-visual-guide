@@ -421,7 +421,15 @@ All 23 previously unassigned sections were checked. Four now match selected port
 
 ### False title matches found during review
 
-The king of Bela belongs at Genesis 14:2, 8, where the city is also called Zoar. Exclude Psalms 5:2, Isaiah 6:5, Jeremiah 46:18, Zechariah 14:16, Matthew 25:34, Luke 23:2 and John 19:14 from his cast suggestions. The shared title King cannot identify the speaker or subject as the ruler of Bela. The raw overlap figures above still include the original inventory references. Track correction in the reference generator separately and retain the underlying source history.
+The king of Bela belongs at Genesis 14:2, 8, where the city is also called Zoar. Exclude Psalms 5:2, Isaiah 6:5, Jeremiah 46:18, Zechariah 14:16, Matthew 25:34, Luke 23:2 and John 19:14 from his cast suggestions. The shared title King cannot identify the speaker or subject as the ruler of Bela. The raw overlap figures above still include the original inventory references. The compiler already corrects these references. The local inventory predates that correction.
+
+### Reconciled scene suggestions
+
+The offline audit keeps `unassigned_reference_overlap` for comparison. Use `reviewed_reference_overlap` for triage. Among 1,976 sections without individual cast assignments, 78 have only selected portraits in the reference matches, seven have mixed matches, 53 have only unselected matches and 1,838 have no match. A reference alone never establishes presence.
+
+[Lookup corrections](lookup-review.json) record the set differences between the older catalog and the reviewed compiler output for ten identities. Besides Bela, Psalm 83:9 moves to the Jabin in Judges. Ezra 7:2–3 follows the later priestly line. The Mattaniah and Hashabiah exclusions prevent unsupported identifications in 2 Chronicles 20:14 and Nehemiah 11:15. Registry evidence remains separate.
+
+To refresh, verify the six intake shards against SOURCE_SHA in tools/image_gen/bible_prompts.py. Compare catalog anchors by ID with the cited output of reviewed_references after reviewed_returns, skipping question rows. Check additions and removals against this file before reuse. The pass covered 3,099 source rows and 2,950 reviewed identities. Reapplying these corrections is idempotent. Expect stale_lookup_rows to fall from ten to zero after a verified inventory refresh. This audit does not publish a catalog or establish the live dashboard version.
 
 ## Judges and the unnamed priest
 

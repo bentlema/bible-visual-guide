@@ -112,6 +112,27 @@ def check_routes(questions, studies, register):
     return dict(routes)
 
 
+def reviewed_rows(rows, changes, books):
+    """Project reviewed canon lookups without editing registry evidence or decisions."""
+    require(changes.keys() <= {row["id"] for row in rows}, "unknown lookup identity")
+    result = []
+    for row in rows:
+        patch = changes.get(row["id"])
+        if patch is None:
+            result.append(row)
+            continue
+        remove, add = set(patch["remove"]), set(patch["add"])
+        require(not remove & add, "conflicting lookup corrections")
+        for ref in remove | add:
+            book, address = ref.rsplit(" ", 1)
+            ch, verse = map(int, address.split(":"))
+            require(any(c == ch and lo <= verse <= hi for c, lo, hi, *_ in books.get(book, ())),
+                    "unknown lookup verse")
+        anchors = (set(row.get("anchors", [])) - remove) | add
+        result.append(dict(row, anchors=sorted(anchors)))
+    return result
+
+
 def review_candidates(rows, selected, books):
     """Count reference overlaps only. Mentions never assign a cast."""
     index = {}
@@ -250,6 +271,12 @@ def run(pce, inventory, snapshot):
         overlaps = review_candidates(rows, selected, books)
         require(sum(overlaps.values()) == totals["unassigned"], "reference count mismatch")
         summary["unassigned_reference_overlap"] = overlaps
+        changes = json.loads((HERE / "lookup-review.json").read_text(encoding="utf-8"))
+        projected = reviewed_rows(rows, changes, books)
+        summary["reviewed_reference_overlap"] = review_candidates(projected, selected, books)
+        summary["stale_lookup_rows"] = sum(
+            set(a.get("anchors", [])) != set(b.get("anchors", []))
+            for a, b in zip(rows, projected))
         for key, category in (("matched", "cast_match"), ("held", "flagged"), ("unassigned", "unassigned")):
             require(summary["sections"].get(key, 0) == totals[category], "coverage mismatch")
     print(json.dumps(summary, indent=2, sort_keys=True))
