@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,381 reviewed section anchors with 1,504 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,413 reviewed section anchors with 1,540 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -299,8 +299,17 @@ Hebrews 11:32 leads back to four judges. Keep the reading order and KJV spelling
 
 Compare the ships hearing news of Tyre in Isaiah 23 with the ship representing Tyrus in Ezekiel 27. The silence of the coast in Isaiah 23:2 differs from the cries and hissing in Ezekiel 27:28–36. Keep the two portrayals distinct. Jeremiah 47:4 and Amos 9:7 connect the Philistines with Caphtor. The shared place does not assign a face to an ancestor.
 
+## David and Absalom
+
+Read 2 Samuel 13–19 alongside the heading of Psalm 3. The heading identifies the flight without assigning every line of the psalm to a stop along the road.
+
+- In 13:34–36 the watchman sees a company. Jonadab identifies the returning princes. Keep this lookout separate from the watchman who distinguishes two runners in 18:24–27.
+- Give David a separate mourning frame in 13:37–39. Absalom’s three years in Geshur precede two years in Jerusalem without seeing the king (14:28). Keep the two intervals separate.
+- The sister in 13:1 and the daughter in 14:27 are different women named Tamar. Retain the three unnamed sons in 14:27 and the reason given for the pillar in 18:18 without inventing deaths or dating the monument.
+- Return from chapter 19 to Shimei’s words, Ziba’s accusation and Barzillai’s provisions. Preserve the distinction between what Ziba says in 16:3 and what Mephibosheth reports in 19:26–27.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 3,008 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 3,080 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
