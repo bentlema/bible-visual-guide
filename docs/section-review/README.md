@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[1 Timothy through Revelation](timothy-revelation-review.md) completes the initial book review and identifies remaining age, vision and identity holds.
+
 [Romans and Corinthians](romans-corinthians-review.md) and [Galatians through 2 Thessalonians](galatians-thessalonians-review.md) cover age continuity, similar names, messengers and reported roles.
 
 [John and Acts](john-acts-review.md) address ten questions about witnesses, offices and kinship, and separate the Damascus accounts from the later hearings.

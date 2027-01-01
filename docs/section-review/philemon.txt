@@ -2,5 +2,5 @@
 1:4-7 PaulOfTarsusAc21 PhilemonFellowLabourerPhm0 | Paul remembers Philemon in prayer as the reader recalls the refreshment given to the saints.
 1:8-11 PaulOfTarsusAc21 OnesimusCommendedToCol1 | Let the older prisoner’s posture change from authority to entreaty. Introduce Onesimus as the son of his bonds without implying biological descent.
 1:12-16 PaulOfTarsusAc21 OnesimusCommendedToCol1 PhilemonFellowLabourerPhm0 | Frame the sending back from Paul’s side. Let Philemon hear the appeal for a welcome beyond servitude and leave his response open.
-1:17-21 PaulOfTarsusAc21 PhilemonFellowLabourerPhm0 | A hand writes the offer of repayment beside an unfilled account. Keep any wrong or debt conditional and the appeal for willing action audible.
+1:17-21 PaulOfTarsusAc21 PhilemonFellowLabourerPhm0 | Stay on Paul’s own hand as he offers repayment. Leave the account blank instead of supplying an amount. Keep any wrong or debt conditional and the appeal for willing action audible.
 1:22-25 EpaphrasOfColosseCol0 AristarchusOfThessalonicaAc81 DemasCompanionOfCol4 | Distinguish the hoped-for lodging from an achieved release. Introduce Epaphras, Aristarchus and Demas in the greetings, leaving Marcus and Lucas without assigned portraits.
