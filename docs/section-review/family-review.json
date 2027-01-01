@@ -1265,6 +1265,67 @@
       ],
       "decision": "Tentative personal reading only. Review the scope and meaning of the sons formula before creating a person or assigning any parent or clan relationship.",
       "prompt": "If the personal reading is retained, depict a mature adult with a broad brow, deep brown eyes, a full beard greying at the sides and a warm umber mantle over unbleached linen. Rest the mouth in a thoughtful, unforced expression. Single fully clothed subject, frontal head and shoulders at eye level, looking into the camera. Rich watercolor with fine engraved ink on warm ivory paper. Quiet background, no lettering, insignia or props. Age, appearance and clothing are artistic choices."
+    },
+    {
+      "id": "2-kings/other-son-of-the-prophets-widow",
+      "name": "Other son of the widow who borrowed vessels",
+      "stage": "youth",
+      "evidence": [
+        "2 Kings 4:1",
+        "2 Kings 4:5-6"
+      ],
+      "decision": "Both sons bring vessels. Only one answers. Assign neither seniority nor an additional line of dialogue.",
+      "prompt": "A youth with a rounded chin, gently arched brows and close dark curls. Give him a simple long-sleeved flax tunic edged with a thin rust stripe and an attentive expression. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
+    },
+    {
+      "id": "2-kings/benhadad-at-damascus",
+      "name": "Benhadad visited by Hazael in Damascus",
+      "stage": "adult",
+      "evidence": [
+        "2 Kings 8:7-15"
+      ],
+      "decision": "An occurrence for comparison with the earlier Benhadads. Distinct from Hazael’s son who succeeds him in 13:24. No independent identity admitted.",
+      "prompt": "A Syrian king with swept-back hair, a neatly combed beard, long cheeks and tired eyes. Layer a muted blue mantle over a fine ivory tunic, with a narrow patterned band at the collar. Show quiet concern. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
+    },
+    {
+      "id": "2-kings/samaria-gate-man-a",
+      "name": "Man at Samaria’s gate · study A",
+      "stage": "adult",
+      "evidence": [
+        "2 Kings 7:3-10"
+      ],
+      "decision": "One of four anonymous group studies. Keep the group together. No assigned speaker, ranking, diagnosis beyond the wording, or individual biography.",
+      "prompt": "A broad brow and short black beard, with a faded olive wrap secured at one shoulder. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
+    },
+    {
+      "id": "2-kings/samaria-gate-man-b",
+      "name": "Man at Samaria’s gate · study B",
+      "stage": "adult",
+      "evidence": [
+        "2 Kings 7:3-10"
+      ],
+      "decision": "One of four anonymous group studies. Keep the group together. No assigned speaker, ranking, diagnosis beyond the wording, or individual biography.",
+      "prompt": "An angular jaw, soft brown eyes and grey curls under a sand-coloured headcloth. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
+    },
+    {
+      "id": "2-kings/samaria-gate-man-c",
+      "name": "Man at Samaria’s gate · study C",
+      "stage": "adult",
+      "evidence": [
+        "2 Kings 7:3-10"
+      ],
+      "decision": "One of four anonymous group studies. Keep the group together. No assigned speaker, ranking, diagnosis beyond the wording, or individual biography.",
+      "prompt": "A narrow nose and long beard streaked with silver. A patched ochre mantle over a linen tunic. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
+    },
+    {
+      "id": "2-kings/samaria-gate-man-d",
+      "name": "Man at Samaria’s gate · study D",
+      "stage": "adult",
+      "evidence": [
+        "2 Kings 7:3-10"
+      ],
+      "decision": "One of four anonymous group studies. Keep the group together. No assigned speaker, ranking, diagnosis beyond the wording, or individual biography.",
+      "prompt": "A rounded face, deep-set eyes and a closely trimmed beard above a weathered slate-blue collar. Portray an adult man with quiet dignity and fatigue. Avoid graphic symptoms or exaggerated features. One fully clothed subject. Frontal head and shoulders at eye level, direct gaze. Rich watercolor over delicate engraved ink on warm ivory paper. Plain background without lettering. Age, complexion, clothing and features are artistic choices."
     }
   ],
   "people": {
@@ -2627,7 +2688,13 @@
     "AholiabEx": "exodus/aholiab",
     "ChalcolWise": "1-kings/chalcol",
     "MaholKings": "1-kings/mahol",
-    "DardaWise": "1-kings/darda"
+    "DardaWise": "1-kings/darda",
+    "OilOther": "2-kings/other-son-of-the-prophets-widow",
+    "BenDamascus": "2-kings/benhadad-at-damascus",
+    "GateManA": "2-kings/samaria-gate-man-a",
+    "GateManB": "2-kings/samaria-gate-man-b",
+    "GateManC": "2-kings/samaria-gate-man-c",
+    "GateManD": "2-kings/samaria-gate-man-d"
   },
   "columns": [
     "subject",
@@ -3637,6 +3704,54 @@
       "compared_in_wisdom_to",
       "ChalcolWise",
       "1 Kings 4:31"
+    ],
+    [
+      "OilWidow",
+      "parent_of",
+      "OilOther",
+      "2 Kings 4:1"
+    ],
+    [
+      "OilSon",
+      "sibling_of",
+      "OilOther",
+      "2 Kings 4:1-6"
+    ],
+    [
+      "BenDamascus",
+      "sent",
+      "Hazael",
+      "2 Kings 8:7-8"
+    ],
+    [
+      "Hazael",
+      "succeeded",
+      "BenDamascus",
+      "2 Kings 8:14-15"
+    ],
+    [
+      "GateManA",
+      "reported_to",
+      "GatePorter",
+      "2 Kings 7:9-10"
+    ],
+    [
+      "GateManB",
+      "reported_to",
+      "GatePorter",
+      "2 Kings 7:9-10"
+    ],
+    [
+      "GateManC",
+      "reported_to",
+      "GatePorter",
+      "2 Kings 7:9-10"
+    ],
+    [
+      "GateManD",
+      "reported_to",
+      "GatePorter",
+      "2 Kings 7:9-10"
     ]
   ],
   "scene_reviews": {
@@ -3783,6 +3898,24 @@
       },
       "AhaziahSouth": {
         "8-9": "age-22"
+      },
+      "OilOther": {
+        "4": "youth"
+      },
+      "BenDamascus": {
+        "8": "adult"
+      },
+      "GateManA": {
+        "7": "adult"
+      },
+      "GateManB": {
+        "7": "adult"
+      },
+      "GateManC": {
+        "7": "adult"
+      },
+      "GateManD": {
+        "7": "adult"
       }
     },
     "1-chronicles": {
@@ -4397,6 +4530,19 @@
       ],
       "action": "hold",
       "reason": "The sequence of names suggests a parallel. Retain the KJV spellings and separate anchors until the references to Mahol and Zerah are reconciled."
+    },
+    {
+      "person": "BenAsa",
+      "keep": [
+        "1 Kings 15:18"
+      ],
+      "review": [
+        "2 Kings 6:24",
+        "2 Kings 8:7"
+      ],
+      "candidate": "BenDamascus",
+      "action": "hold",
+      "reason": "Royal title and name alone cannot bind the king in Asa’s account to the siege or Damascus. Compare the reigns independently before sharing any facial reference."
     }
   ]
 }
