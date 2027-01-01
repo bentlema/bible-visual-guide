@@ -133,7 +133,7 @@ def reviewed_rows(rows, changes, books):
     return result
 
 
-def review_candidates(rows, selected, books):
+def review_candidates(rows, selected, books, matched_sections=None):
     """Count reference overlaps only. Mentions never assign a cast."""
     index = {}
     for row in rows:
@@ -148,6 +148,8 @@ def review_candidates(rows, selected, books):
             found = set()
             for verse in range(start, end + 1):
                 found.update(index.get(f"{book} {chapter}:{verse}", ()))
+            if found and matched_sections is not None:
+                matched_sections.add(f"{book} {chapter}:{start}-{end}")
             if not found:
                 counts["no_reference"] += 1
             elif found <= selected:
@@ -273,7 +275,16 @@ def run(pce, inventory, snapshot):
         summary["unassigned_reference_overlap"] = overlaps
         changes = json.loads((HERE / "lookup-review.json").read_text(encoding="utf-8"))
         projected = reviewed_rows(rows, changes, books)
-        summary["reviewed_reference_overlap"] = review_candidates(projected, selected, books)
+        matched_sections = set()
+        summary["reviewed_reference_overlap"] = review_candidates(
+            projected, selected, books, matched_sections)
+        decisions = {line.split("|")[1].strip() for line in
+                     (HERE / "cast-review.md").read_text(encoding="utf8").splitlines()
+                     if line.startswith("| ") and not line.startswith("| KJV ")}
+        summary["reference_review_changes"] = {
+            "new_matches": len(matched_sections - decisions),
+            "retired_matches": len(decisions - matched_sections),
+        }
         summary["stale_lookup_rows"] = sum(
             set(a.get("anchors", [])) != set(b.get("anchors", []))
             for a, b in zip(rows, projected))

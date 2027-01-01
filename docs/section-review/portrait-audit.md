@@ -425,7 +425,7 @@ The king of Bela belongs at Genesis 14:2, 8, where the city is also called Zoar.
 
 ### Reconciled scene suggestions
 
-The offline audit keeps `unassigned_reference_overlap` for comparison. Use `reviewed_reference_overlap` for triage. Among 1,976 sections without individual cast assignments, 78 have only selected portraits in the reference matches, seven have mixed matches, 53 have only unselected matches and 1,838 have no match. A reference alone never establishes presence.
+The offline audit keeps `unassigned_reference_overlap` for comparison. Use `reviewed_reference_overlap` for triage. Among 1,976 sections without individual cast assignments, 78 have only selected portraits in the reference matches, seven have mixed matches, 53 have only unselected matches and 1,838 have no match. A reference alone never establishes presence. The [138 casting decisions](cast-review.md) retain the existing compositions, including the offscreen burial in Deuteronomy 34 and the distant household in Galatians 4.
 
 [Lookup corrections](lookup-review.json) record the set differences between the older catalog and the reviewed compiler output for ten identities. Besides Bela, Psalm 83:9 moves to the Jabin in Judges. Ezra 7:2–3 follows the later priestly line. The Mattaniah and Hashabiah exclusions prevent unsupported identifications in 2 Chronicles 20:14 and Nehemiah 11:15. Registry evidence remains separate.
 

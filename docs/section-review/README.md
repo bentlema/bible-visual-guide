@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Casting decisions](cast-review.md) cover 138 unassigned sections with exact matches. Check reference_review_changes when refreshing the roster and review changes to identities within existing ranges separately.
+
 [Reference audit](portrait-audit.md) reconciles ten stale local identities. The compiler already corrects Bela. Use 78 reviewed candidates instead of 80 raw matches. Verify the private inventory refresh separately before claiming dashboard parity.
 
 [Judges review](portrait-audit.md#judges-and-the-unnamed-priest) — Keep Jonathan’s name separate from the proposed Levite study. Verify the book table against the section drafts.

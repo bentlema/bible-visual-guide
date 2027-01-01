@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Record 138 passage-specific casting decisions and check reference coverage · January 1, 2027
+
+[Casting review](section-review/cast-review.md) covers all 78 selected-only, seven mixed and 53 unselected-only reference matches in unassigned sections. The private audit reports zero new or retired matching ranges. Identity changes within a range still require manual review. All 72 local tests passed. No portrait approvals, deployments or changes to production casts.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile scene suggestions with reviewed canon references · January 1, 2027
 
 [Reference audit](section-review/portrait-audit.md) preserves original evidence and reports reviewed suggestions separately. Verified 71 tests and all 66 books. No publication or approval changes.

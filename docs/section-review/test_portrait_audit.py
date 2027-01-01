@@ -22,6 +22,20 @@ class PortraitAuditTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             reviewed_rows(rows, changes, books)
 
+    def test_reviewed_compositions_remain_unassigned(self):
+        import json
+        from portrait_audit import HERE
+        register = json.loads((HERE / "scene-treatments.json").read_text(encoding="utf8"))
+        unassigned = {f"{book} {ref}" for book, groups in register.items()
+                      for refs in groups.values() for ref in refs}
+        rows = (HERE / "cast-review.md").read_text(encoding="utf8").splitlines()
+        decisions = [line.split("|")[1:3] for line in rows if line.startswith("| ") and not line.startswith("| KJV ")]
+        self.assertEqual(len(decisions), 138)
+        self.assertEqual(len({ref.strip() for ref, _ in decisions}), len(decisions))
+        for ref, reason in decisions:
+            self.assertIn(ref.strip(), unassigned)
+            self.assertTrue(reason.strip())
+
     def test_guidance_does_not_supply_a_prompt(self):
         pce = Mock()
         pce.read_bytes.return_value = b"Ge 10:4 Kittim, and Dodanim.\n1Ch 1:7 Kittim, and Dodanim.\n"
