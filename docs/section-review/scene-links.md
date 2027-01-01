@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 243 reviewed section anchors with 311 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 296 reviewed section anchors with 369 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -73,8 +73,24 @@ Matthew 24, Mark 13 and Luke 21 share the temple prediction, warnings, testimony
 - Acts 1:13–14 names Peter, James, John, Andrew, Philip, Thomas, Bartholomew, Matthew, James of Alphaeus, Simon Zelotes and Judas associated with James. Luke 6:16 distinguishes the latter from Iscariot. Retain the KJV supplied word “brother” without selecting a James. Matthew 10:3 and Mark 3:18 include Thaddaeus. The list comparison alone does not establish the proposed identification. Keep Matthias’s selection in the following section. [Prayer links](https://github.com/bentlema/terraform/pull/170) use the Acts roster.
 - In 1 Corinthians 15:5–8 preserve “the twelve” as Paul’s wording without assigning twelve portraits. Leave James unspecified. Acts 9:1–9 provides the Damascus encounter, identified as an appearance in Acts 9:17.
 
+## Pentecost through Philip’s journey
+
+| Passage | Compare | Editorial direction |
+| --- | --- | --- |
+| Acts 2:1–21 | Acts 1:4–5 and Joel 2:28–32 | Preserve the promise, the house and Peter’s interpretation. Keep Joel’s signs in the speech. Do not specify the building. |
+| Acts 2:22–36 | Psalms 16:8–11, 132:11 and 110:1 | Distinguish the first quotation, the oath and the second quotation. David is the cited speaker. Keep Peter addressing the hearers. |
+| Acts 2:41 and 4:4 | The two count notices | About three thousand souls added that day and about five thousand men are different measures. Leave the combined total open. |
+| Acts 3:17–26 and 7:37 | Deuteronomy 18:15–19 | Peter and Stephen both quote Moses. Compare the blessing in Acts 3:25 with Genesis 12:3 and 22:18. |
+| Acts 4:11 and 4:25–27 | Psalms 118:22 and 2:1–2 | Distinguish Peter’s reply from the company’s prayer. The man healed at the gate remains the same witness through 4:22. |
+| Acts 7:1–38 | Genesis 12, 15, 17, 37 and 41, Exodus 1–3 and 14 | Follow Stephen’s retelling. Preserve the distinct age studies for Joseph and Moses. |
+| Acts 7:39–50 | Exodus 32:1–6, Amos 5:25–27, Joshua 18:1, 2 Samuel 7:1–3, 1 Kings 6:38 and Isaiah 66:1–2 | Preserve Babylon in Acts and Damascus in Amos. Joshua at Shiloh illustrates the tabernacle in the land. Keep the KJV name in Acts 7:45. |
+| Acts 7:58–8:4 | Acts 22:20 | The later speaker recalls his younger self keeping the witnesses’ clothing. |
+| Acts 8:26–40 | Isaiah 53:7–8 and Acts 21:8 | The treasurer reads and Philip explains. The later household scene identifies Philip as one of the seven chosen in Acts 6:5. Keep him distinct from the apostle. |
+
+[Relationship evidence](https://github.com/bentlema/terraform/pull/171) distinguishes quoting someone from speaking about that person. A quotation alone does not put the quoted speaker in the room.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 622 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 738 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
