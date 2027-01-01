@@ -2,6 +2,7 @@
 import json
 import sys
 from collections import Counter
+from itertools import combinations
 from pathlib import Path
 from contextlib import redirect_stdout
 from io import StringIO
@@ -12,12 +13,14 @@ def sibling_review(edges):
     """Flag pairs for review without inferring kinship or changing ancestry."""
     parents = {}
     pairs = Counter()
+    children = {}
     for edge in edges:
         if edge.get("certainty") != "recorded":
             continue
         a, b = edge["source"]["id"], edge["target"]["id"]
         if edge["type"] == "parent_of":
             parents.setdefault(b, set()).add(a)
+            children.setdefault(a, {})[b] = edge.get("evidence")
         elif edge["type"] in ("sibling_of", "twin_of"):
             pairs[tuple(sorted((a, b)))] += 1
 
@@ -33,7 +36,18 @@ def sibling_review(edges):
                 todo.extend(parents.get(current, ()))
         return False
 
-    return dict(pairs=len(pairs), repeated_pairs=sum(n > 1 for n in pairs.values()),
+    # Either parent may supply a shared citation. Count an unordered pair once.
+    candidates, same = set(), set()
+    for family in children.values():
+        for a, b in combinations(sorted(family), 2):
+            if (a, b) in pairs:
+                continue
+            candidates.add((a, b))
+            if family[a] and family[a] == family[b]:
+                same.add((a, b))
+
+    return dict(shared_parent_candidates=len(candidates), same_evidence=len(same),
+                pairs=len(pairs), repeated_pairs=sum(n > 1 for n in pairs.values()),
                 parent_chain_overlap=sum(reaches(a, b) or reaches(b, a) for a, b in pairs))
 
 

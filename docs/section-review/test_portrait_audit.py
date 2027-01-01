@@ -32,8 +32,21 @@ class PortraitAuditTests(unittest.TestCase):
                 edge("a", "sibling_of", "c"), edge("c", "sibling_of", "a"),
                 edge("x", "twin_of", "y"), edge("x", "parent_of", "y", "possible"),
                 edge("b", "sibling_of", "x", "possible")]
-        self.assertEqual(sibling_review(rows), dict(pairs=2, repeated_pairs=1,
+        self.assertEqual(sibling_review(rows), dict(shared_parent_candidates=0, same_evidence=0,
+                                                  pairs=2, repeated_pairs=1,
                                                   parent_chain_overlap=1))
+
+    def test_shared_parent_candidates_are_unique_and_exclude_known_pairs(self):
+        from projection_audit import sibling_review
+        def link(a, b, ref, kind="parent_of", certainty="recorded"):
+            return dict(source=dict(id=a), target=dict(id=b), evidence=ref,
+                        type=kind, certainty=certainty)
+        rows = [link("p", "a", "r"), link("p", "b", "r"), link("p", "c", "s"),
+                link("q", "a", "t"), link("q", "b", "t"),
+                link("p", "d", "r", certainty="possible"), link("c", "a", "s", "twin_of")]
+        result = sibling_review(rows)
+        self.assertEqual(result["shared_parent_candidates"], 2)
+        self.assertEqual(result["same_evidence"], 1)
 
     def test_lookup_projection_is_idempotent(self):
         books = {"Psalms": [(83, 1, 18, "", [], "")]}
@@ -252,6 +265,7 @@ class ParallelRegisters(unittest.TestCase):
         self.jer = read("jeremiah")
         self.jos = read("joshua")
         self.jdg = read("judges")
+        self.esther = read("esther")
         self.psalms = read("psalms")
 
     def test_samson_stage_holds_survive_export(self):
@@ -681,6 +695,12 @@ class ParallelRegisters(unittest.TestCase):
             self.assertNotIn(key, self.nu["26:28-41"] + self.chr["8:1-7"])
         self.assertNotIn(becher, self.nu["26:28-41"])
         self.assertNotIn(ashbel, self.chr["7:6-13"])
+
+    def test_haman_report_follows_the_three_verses(self):
+        names = ("parshandatha dalphon aspatha poratha adalia aridatha "
+                 "parmashta arisai aridai vajezatha").split()
+        self.assertEqual(self.esther["9:6-10"], ["esther/" + name for name in names])
+        self.assertEqual(self.chr["8:14-28"], [])
 
     def test_second_census_register_totals(self):
         import re

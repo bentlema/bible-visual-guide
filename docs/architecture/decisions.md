@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Review Asherite and Benjaminite households, Heman’s sons and the Esther register · January 1, 2027
+
+[Household review](../section-review/portrait-audit.md) revises six scenes. Terraform #148 and #149 add 364 sibling links. The projection audit checks 732 sibling and twin pairs and identifies 1,384 additional pairs for editorial review, including 650 with identical parent evidence. Verified 82 Guide tests and 82 dashboard tests. No new portrait approvals, charges or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile Benjamin’s registers and audit sibling links against parent chains · January 1, 2027
 
 [Benjamin’s registers](../section-review/portrait-audit.md) preserve local names and household counts across four drafts. Keep Ard and Naaman unresolved across generations. The offline audit found 368 recorded sibling or twin pairs, zero repeats and zero parent-chain overlaps. All 80 Guide and 80 dashboard relationship tests passed. No approvals, renders or deployment.
