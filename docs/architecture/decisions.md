@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Complete the first Gospel scene pass with 105 John sections · December 31, 2026
+
+The [section register](../section-review/README.md) now covers 41 books from Leviticus through John, 928 chapters, 24,178 verses and 3,495 drafts. All four Gospels have first-pass descriptions across 89 chapters and 3,779 verses. Verified 879 John references in order in memory. Two conditional identity studies and six proposed links remain under review. [Reader PR 56](https://github.com/bentlema/terraform/pull/56) merged after all checks. Live deployment and a local Python rerun remain pending. No new renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Luke in 144 sections and review the two Cainan entries · December 31, 2026
 
 The [section register](../section-review/README.md) now covers 40 books from Leviticus through Luke, 907 chapters, 23,299 verses and 3,390 drafts. Checked 1,151 Luke verses in exact order in memory. Two drafts match the approved projection and 142 have tracked holds. Four proposed studies and four evidence links await review. [Reader PR 55](https://github.com/bentlema/terraform/pull/55) merged after checks, including explicit tests for 23 Genesis parallels. Local Python and browser reruns and live deployment remain pending. No renders or approvals.
