@@ -29,6 +29,10 @@ See [stage and question review](stage-question-review.md) for the reason 90 sect
 
 The [study register](family-review.json) now covers the eight held people used in eleven drafts. The eldest servant spans Genesis 24. Abimelech, Phichol, Judith and Bashemath daughter of Elon occur in chapter 26. Mahalath appears in 28:6–9 and the interpreter in 42:18–24. Keep the Hebrew struck in Exodus 2:11 distinct in staging from the next day’s dispute. An identity study cannot authorize a new face.
 
+The eight cast studies account for 13 appearances in 11 drafts. Keep the steward’s silver beard and umber mantle consistent through all five sections of Genesis 24 without naming him Eliezer. Abimelech appears twice. At the meeting in Genesis 26:26–33 reserve distinct positions for the ruler, Ahuzzath and Phichol. The two women in 26:34–35 each retain a separate study. Keep the possible name correspondences with chapter 36 open. The interpreter remains distinct from Joseph. Leave the Hebrew in Exodus 2:11 separate from both roles in verse 13.
+
+The private audit checks every occurrence of each conditional study against its identity hold. A hold for age alone cannot satisfy this check. The other 15 study prompts remain outside the cast. All 23 remain editorial drafts.
+
 Each of the 23 identity studies has short wording cues in [portrait guidance](portrait-guidance.json). The audit checks every cue against its cited KJV passage before comparing the study decision. A wording match locates the role without deciding whether two listings share one face.
 
 The other fifteen conditional roles cover the man in Lamech’s speech, Esau’s wife names, the repeated Anah and Dishon listings, Timna, the duke names, Zerah of Bozrah, Hur in Bezaleel’s lineage and Zur of Midian. Compare the proposed alternatives before choosing any individual reference.

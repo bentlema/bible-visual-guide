@@ -39,6 +39,26 @@ def offscreen_review(register, selected, books):
                 no_longer_selected=len(tracked - selected))
 
 
+def conditional_cast(guidance, books, stages):
+    """An unrelated age study cannot substitute for an identity decision."""
+    identities = {row["id"] for row in guidance if row["treatment"] == "Identity review"}
+    seen = set()
+    sections = appearances = 0
+    for book, scenes in books.items():
+        for chapter, first, last, _, people, _ in scenes:
+            affected = identities.intersection(people)
+            if not affected:
+                continue
+            labels = stages[book].get(f"{chapter}:{first}-{last}", {})
+            require(all("identity-review" in labels.get(key, []) for key in affected),
+                    "conditional portrait lacks identity hold")
+            seen.update(affected)
+            sections += 1
+            appearances += len(affected)
+    return dict(in_cast=len(seen), outside_cast=len(identities - seen),
+                sections=sections, appearances=appearances)
+
+
 def check_stages(books, stages, studies):
     known = {(item["id"], item["stage"]) for item in studies}
     require(set(books) == set(stages), "stage book mismatch")
@@ -304,6 +324,7 @@ def run(pce, inventory, snapshot):
         summary["question_routes"] = check_routes(data["questions"], studies, register)
         summary["verified_finding_anchors"] = check_findings(register, pce)
         guidance = json.loads((HERE / "portrait-guidance.json").read_text(encoding="utf-8"))
+        summary["conditional_cast"] = conditional_cast(guidance, books, payload["stages"])
         summary["portrait_guidance"] = check_guidance(guidance, rows, studies, books, pce)
         headings = psalm_headings(pce.read_bytes().decode("cp1252").splitlines())
         require(headings == json.loads((HERE / "psalm-headings.json").read_text(encoding="utf-8")),

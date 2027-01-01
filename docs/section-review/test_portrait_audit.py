@@ -823,6 +823,20 @@ class ParallelRegisters(unittest.TestCase):
                 totals = [a + b for a, b in zip(totals, counts)]
         self.assertEqual(totals, [int(cell) for cell in rows[-1][1:]])
 
+    def test_conditional_cast_checks_every_identity_on_each_appearance(self):
+        from portrait_audit import conditional_cast
+        guidance = [dict(id=key, treatment="Identity review") for key in "abc"]
+        books = {"Genesis": [[26, 7, 11, "", ["a"], ["a"]],
+                             [26, 26, 33, "", ["a", "b"], ["a", "b"]]]}
+        stages = {"Genesis": {"26:7-11": {"a": ["identity-review"]},
+                              "26:26-33": {"a": ["identity-review"], "b": ["identity-review"]}}}
+        self.assertEqual(conditional_cast(guidance, books, stages),
+                         dict(in_cast=2, outside_cast=1, sections=2, appearances=3))
+        for labels in ([], ["older-adult"]):
+            stages["Genesis"]["26:26-33"]["a"] = labels
+            with self.assertRaises(ValueError):
+                conditional_cast(guidance, books, stages)
+
     def test_offscreen_anchors_match_current_drafts(self):
         import json
         from portrait_audit import HERE, offscreen_review, review

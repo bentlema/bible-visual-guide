@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Refine eight held portrait studies and verify every scene appearance · January 1, 2027
+
+[Conditional cast review](../section-review/portrait-audit.md) covers eight identity studies across 13 appearances in eleven drafts. Added an independent check for missing or substituted identity holds. Verified all 13 against the chapter rules in memory. Five scene refinements retain cast and ranges. Only eight prompt fields changed in the family register. No production prompt promotion, approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Track approved identities kept outside scene casts · January 1, 2027
 
 [Offscreen review](../section-review/portrait-audit.md) accounts for 14 of 612 selected identities absent from the current cast. The other 598 have scene references. Checked 20 anchors in memory and preserved all cast IDs and verse ranges across six refinements in four books. The private audit flags selection and casting changes. CI covers synthetic changes and register anchors. No rendering, approvals or deployment.
