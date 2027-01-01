@@ -88,6 +88,21 @@ def check_routes(questions, studies, register):
     return dict(routes)
 
 
+def check_findings(register, pce):
+    verses = {tuple(line.split(" ", 2)[:2])
+              for line in pce.read_bytes().decode("cp1252").splitlines() if line.strip()}
+    seen = set()
+    for item in register:
+        key = item["id"]
+        require(key.startswith("question/") and key not in seen, "invalid question ID")
+        seen.add(key)
+        finding = item.get("finding")
+        require(isinstance(finding, str) and finding.strip(), "missing finding")
+        book, location = item["anchor"].rsplit(" ", 1)
+        require((review.CODES.get(book), location) in verses, item["anchor"])
+    return len(seen)
+
+
 def run(pce, inventory, snapshot):
     with TemporaryDirectory() as temp, redirect_stdout(StringIO()):
         export = Path(temp) / "sections.json"
@@ -100,6 +115,7 @@ def run(pce, inventory, snapshot):
                             json.loads(export.read_text(encoding="utf-8"))["books"])
         register = json.loads((HERE / "question-review.json").read_text(encoding="utf-8"))
         summary["question_routes"] = check_routes(data["questions"], studies, register)
+        summary["verified_finding_anchors"] = check_findings(register, pce)
         for key, category in (("matched", "cast_match"), ("held", "flagged"), ("unassigned", "unassigned")):
             require(summary["sections"].get(key, 0) == totals[category], "coverage mismatch")
     print(json.dumps(summary, indent=2, sort_keys=True))
