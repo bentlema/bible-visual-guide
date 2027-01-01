@@ -1,0 +1,90 @@
+"""Run beside coverage.py with the same three private inputs. Print aggregate counts only."""
+import json
+import sys
+from collections import Counter
+from contextlib import redirect_stdout
+from io import StringIO
+from pathlib import Path
+from tempfile import TemporaryDirectory
+
+from importlib.util import module_from_spec, spec_from_file_location
+
+spec = spec_from_file_location("section_review", Path(__file__).with_name("coverage.py"))
+review = module_from_spec(spec)
+spec.loader.exec_module(review)
+HERE = review.HERE
+approved_people = review.approved_people
+audit = review.audit
+require = review.require
+
+
+def summarize(rows, questions, studies, selected, books):
+    roster = {r["id"] for r in rows}
+    require(len(roster) == len(rows), "duplicate roster ID")
+    require(selected <= roster, "selected ID outside roster")
+    intake = {q["id"] for q in questions}
+    require(len(intake) == len(questions), "duplicate question ID")
+    prompts = [r["frontal"]["prompt_sha256"] for r in rows if r.get("frontal")]
+    missing = {r["id"] for r in rows if not r.get("frontal")}
+    referenced = {q for study in studies for q in study.get("reconciles", [])}
+    proposals = {study["id"] for study in studies}
+    cast, holds = Counter(), Counter()
+    blocked = Counter()
+    single = Counter()
+    for scenes in books.values():
+        for _, _, _, _, people, pending in scenes:
+            people, pending = set(people), set(pending)
+            require(pending <= people, "study outside cast")
+            require(people <= roster | proposals, "unregistered cast")
+            require(people - roster <= pending, "unheld proposal")
+            cast.update(people)
+            holds.update(pending)
+            needs = people - selected | pending
+            if not people:
+                blocked["unassigned"] += 1
+            elif not needs:
+                blocked["matched"] += 1
+            else:
+                blocked["held"] += 1
+                if needs & missing:
+                    blocked["includes_missing_prompt"] += 1
+                if len(needs) == 1:
+                    blocked["one_outstanding_identity"] += 1
+                    if not pending and not needs & missing:
+                        blocked["one_existing_prompt_no_study"] += 1
+                        single.update(needs)
+    return {
+        "roster": len(roster), "checked_prompts": len(prompts),
+        "distinct_prompt_digests": len(set(prompts)),
+        "missing_prompts": len(missing), "missing_in_cast": len(missing & cast.keys()),
+        "missing_with_study": len(missing & proposals),
+        "selected": len(selected), "selected_in_cast": len(selected & cast.keys()),
+        "roster_in_cast": len(roster & cast.keys()),
+        "roster_without_cast_token": len(roster - cast.keys()),
+        "proposed_ids_in_cast_outside_roster": len(cast.keys() - roster),
+        "unique_pending_study_ids_in_cast": len(holds),
+        "questions": len(intake), "questions_with_study_reference": len(intake & referenced),
+        "questions_without_study_reference": len(intake - referenced),
+        "sections": dict(blocked),
+        "unique_single_prompt_candidates": len(single),
+        "top_five_section_counts": sorted(single.values(), reverse=True)[:5],
+    }
+
+
+def run(pce, inventory, snapshot):
+    with TemporaryDirectory() as temp, redirect_stdout(StringIO()):
+        export = Path(temp) / "sections.json"
+        totals = audit(pce, inventory, snapshot, export)
+        data = json.loads(inventory.read_text(encoding="utf-8"))
+        rows = data["characters"]
+        selected = approved_people({r["id"]: r for r in rows}, snapshot)
+        studies = json.loads((HERE / "family-review.json").read_text(encoding="utf-8"))["proposals"]
+        summary = summarize(rows, data["questions"], studies, selected,
+                            json.loads(export.read_text(encoding="utf-8"))["books"])
+        for key, category in (("matched", "cast_match"), ("held", "flagged"), ("unassigned", "unassigned")):
+            require(summary["sections"].get(key, 0) == totals[category], "coverage mismatch")
+    print(json.dumps(summary, indent=2, sort_keys=True))
+
+
+if __name__ == "__main__":
+    run(*map(Path, sys.argv[1:]))

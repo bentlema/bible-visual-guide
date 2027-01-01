@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Audit all portrait prompts and reconcile missing cast references · January 1, 2027
+
+[Portrait audit](../section-review/portrait-audit.md) verifies 3,387 distinct digests. Of 35 holds, 23 now have review-only studies and 12 remain group or individual questions. Added Ahuzzath to Genesis 26. Across the 740 scenes with one outstanding prompted person and no tracked study, 141 distinct people need review. Next check stage consistency and cross-reference the 180 inventory questions. No new approvals, submissions or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review 1 Timothy through Revelation and flag remaining portrait gaps · January 1, 2027
 
 [1 Timothy through Revelation](../section-review/timothy-revelation-review.md) covers 370 drafts and 1,405 verses. All 66 books have an initial editorial pass. Four age holds and four newly tracked vision or teacher roles bring the section counts to 565 matching, 2,133 held and 2,136 unassigned. The graph source has 4,503 links. Next reconcile the complete prompt and cast inventory against the private roster, beginning with the 35 held people and 180 questions. Keep studies outside the render feed. No deployment or new approvals.
