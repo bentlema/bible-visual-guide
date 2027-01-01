@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## Judges revision deployment checkpoint · January 1, 2027
+
+All six Judges sheets remained decided on January 1. Live readback matched 29 owner revision requests to their original jobs, claims and final hashes. None had successor job, attempt or decision evidence at preflight. Of those, 21 were independent and eight had parent references. No paid replacement was sent. Keep Samson’s approved v002.
+
+The Terraform repository contains [purchase guards](https://github.com/bentlema/terraform/pull/209), [unsent admission](https://github.com/bentlema/terraform/pull/210), [replacement comparison](https://github.com/bentlema/terraform/pull/211) and [transaction permissions](https://github.com/bentlema/terraform/pull/212). The three independent groups contain six, seven and eight requests. Only after verifying exact plans, enable the opt-in checks for the 69 original and successor ledger keys. Confirm service access, monthly headroom and review routes before any release.
+
+Both existing render state keys were found. No dashboard-named state key appeared under the checked aws/ prefixes. Check ownership before import. The connected execution workspace lacked a production Terraform runner. The live incoming role still has its original checks and the previously verified first-portrait package remains the deployment baseline. Do not infer deployment from passing mocked plans. A guarded send step and separate family-reference work remain open.
+
+Diagram review — The proposed admission and purchase transactions are documented in the [worker diagrams](https://github.com/bentlema/terraform/blob/92f3801f3baba0f8c2f42a657f22eef13ae878d3/aws/render/STATES.md). Existing queue order, private storage and owner-only review boundaries are unchanged.
+
 ## Standing portrait authorization · January 1, 2027
 
 Mark authorized continued Visual Bible Guide portrait generation and necessary revisions across all books on January 1, 2027. Preserve originals, prompts and approval history. Allow up to three paid replacement attempts per portrait in total, separate from the initial generation. Count earlier attempts and unresolved charges. Never infer approval from a retry. Scene rendering requires separate budget authorization.
