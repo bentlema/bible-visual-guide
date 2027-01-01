@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Dashboard deployment · January 1, 2027
+
+The owner authorized a one-time CloudFormation update for the dashboard only. The stack reached UPDATE_COMPLETE. Both Lambda packages match SHA-256 52a7183318a69adf9267d75e56e5b584c59f5b3062c3d811de17b497e3d9e3d4. The [dashboard](https://nziu4b0vd3.execute-api.us-west-2.amazonaws.com/) served Review portraits. Anonymous inventory, portrait and both review methods returned 401. Live owner sign-in and first decision remain unverified. Start with Judges 05 and 07. No votes or generation grants were issued by deployment.
+
+Terraform follow-up in bentlema/terraform is still open. Import the existing stack once with reviews.yaml and review_release pinned to the live CodeKey and CodeVersion. Require one import and zero mutations, then a clean plan. Never apply the older viewer-only baseline to production.
+
+Diagram review — The dashboard Mermaid flow covers the protected owner transaction. The rendering pipeline and queues in infrastructure.svg, overview.svg, production.svg, PRODUCTION.md and STATES.md are unchanged.
+
 ## Dashboard owner review · January 1, 2027
 
 Mark chose direct dashboard review. [The implementation](https://github.com/bentlema/terraform/pull/203) separates the owner transaction from inventory reads. Begin with Judges 05 and 07. All 15 underlying final versions on those sheets matched their recorded bytes and SHA-256 values during the January 1 S3 check. Six delegated decisions on these sheets need owner review. No vote was inferred from the checksum check.
