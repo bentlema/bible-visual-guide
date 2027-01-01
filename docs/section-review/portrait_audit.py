@@ -49,7 +49,9 @@ def summarize(rows, questions, studies, selected, books):
     cast, holds = Counter(), Counter()
     blocked = Counter()
     single = Counter()
-    for scenes in books.values():
+    by_book = {}
+    for title, scenes in books.items():
+        counts = Counter(matched=0, held=0, unassigned=0)
         for _, _, _, _, people, pending in scenes:
             people, pending = set(people), set(pending)
             require(pending <= people, "study outside cast")
@@ -59,11 +61,11 @@ def summarize(rows, questions, studies, selected, books):
             holds.update(pending)
             needs = people - selected | pending
             if not people:
-                blocked["unassigned"] += 1
+                counts["unassigned"] += 1
             elif not needs:
-                blocked["matched"] += 1
+                counts["matched"] += 1
             else:
-                blocked["held"] += 1
+                counts["held"] += 1
                 if needs & missing:
                     blocked["includes_missing_prompt"] += 1
                 if len(needs) == 1:
@@ -71,7 +73,11 @@ def summarize(rows, questions, studies, selected, books):
                     if not pending and not needs & missing:
                         blocked["one_existing_prompt_no_study"] += 1
                         single.update(needs)
+        require(sum(counts.values()) == len(scenes), "book section count mismatch")
+        by_book[title] = dict(counts)
+        blocked.update(counts)
     return {
+        "sections_by_book": by_book,
         "roster": len(roster), "checked_prompts": len(prompts),
         "distinct_prompt_digests": len(set(prompts)),
         "missing_prompts": len(missing), "missing_in_cast": len(missing & cast.keys()),

@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Review Joshua’s maps and memorials and report cast coverage by book · January 1, 2027
+
+[Joshua review and book totals](../section-review/portrait-audit.md) covers all 23 previously unassigned Joshua sections. Four match, two require Joshua age studies and 17 retain group or map treatments. [Nine evidence updates](https://github.com/bentlema/terraform/pull/139) merged. All 68 local tests passed and the reader audit agrees with the table for all 66 books. Of 4,834 drafts, 674 match tracked cast, 2,179 have holds and 1,981 lack individual assignments. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review 39 instructions and recollections from Exodus through Joshua · January 1, 2027
 
 [Instruction review](../section-review/portrait-audit.md) adds 38 matches using selected portraits and retains the older Joshua hold. Direct KJV review found 18 of the 39 outside the exact inventory references. All 66 local coverage and portrait tests passed. The full local reader audit verified 670 matching drafts, 2,177 held and 1,987 without individual assignments. All remaining treatments reconcile. No new approvals or deployment.

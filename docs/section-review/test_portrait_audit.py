@@ -66,6 +66,13 @@ class PortraitAuditTests(unittest.TestCase):
             with self.subTest(changes=changes), self.assertRaises(ValueError):
                 check_findings([row, dict(other, **changes)], pce)
 
+    def test_book_totals_keep_study_holds(self):
+        stats = self.run_counts([(["a"], []), (["a"], ["a"]), (["b"], []), ([], [])])
+        self.assertEqual(stats["sections_by_book"], {
+            "Book": {"matched": 1, "held": 2, "unassigned": 1}})
+        for key, count in stats["sections_by_book"]["Book"].items():
+            self.assertEqual(stats["sections"][key], count)
+
     def run_counts(self, scenes):
         rows = [{"id": k, "frontal": {"prompt_sha256": k}} for k in ("a", "b")]
         rows.append({"id": "c", "frontal": None})
@@ -293,6 +300,23 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:5-9"], [samson, father, "judges/wife-of-manoah", bride])
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
+
+    def test_joshua_maps_and_memorials(self):
+        self.assertEqual(self.jos["11:16-23"], ["exodus/joshua", "exodus/moses"])
+        self.assertEqual(self.jos["13:8-14"], self.jos["12:1-6"])
+        self.assertEqual(self.jos["13:24-33"][-2:], ["genesis/manasseh", "genesis/machir"])
+        self.assertEqual(self.jos["16:1-4"], ["genesis/joseph", "genesis/manasseh", "genesis/ephraim"])
+        self.assertEqual(self.jos["19:40-48"], ["genesis/dan"])
+        for ref in ("3:14-17", "5:10-12", "9:16-21", "15:20-32", "15:33-47", "15:48-63",
+                    "21:41-45", "15:1-12", "16:5-10", "17:7-13", "18:11-20", "18:21-28",
+                    "19:1-9", "19:10-23", "19:24-39", "20:7-9", "22:21-29"):
+            self.assertEqual(self.jos[ref], [])
+        memorials = self.jos["24:29-33"]
+        self.assertEqual(memorials[:2], ["exodus/joshua", "exodus/nun-father-of-joshua"])
+        self.assertEqual(memorials[2:6], ["genesis/joseph", "genesis/jacob",
+                                          "genesis/hamor", "genesis/shechem"])
+        self.assertEqual(memorials[6:], ["exodus/eleazar", "exodus/aaron",
+                                         "exodus/phinehas-son-of-eleazar"])
 
     def test_commands_outside_exact_inventory_matches(self):
         for book, refs in (
