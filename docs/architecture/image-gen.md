@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Reconcile the sea crossing and wilderness witnesses · January 1, 2027
+
+[Crossing review](../section-review/portrait-audit.md) places Pharaoh in the approach and Psalm 136:15, and follows the distinct accounts in Exodus 14–17 and Psalm 77. [Reader citations](https://github.com/bentlema/terraform/pull/118) separate the instructions to Aaron and Joshua. Checked all 4,834 ranges and every treatment in memory. There are 593 matching casts, 2,171 holds and 2,070 sections without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Restore the plague audiences and preserve the order of each psalm · January 1, 2027
 
 [Plague review](../section-review/portrait-audit.md) restores eight omitted cast appearances across Exodus 7–10. Separate the warning from the midnight summons, keep the magicians unnamed and preserve the local order of Psalms 78 and 105. [Reader evidence](https://github.com/bentlema/terraform/pull/117) records Pharaoh’s calls and Moses’ intercession. In-memory checks retained all 4,834 ranges and 592 cast matches. Local Python tests await workspace recovery. No approval or deployment changes.

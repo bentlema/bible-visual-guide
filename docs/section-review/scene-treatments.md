@@ -22,7 +22,7 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | Nehemiah | 23 |
 | Esther | 1 |
 | Job | 18 |
-| Psalms | 370 |
+| Psalms | 369 |
 | Proverbs | 108 |
 | Ecclesiastes | 38 |
 | Song of Solomon | 22 |
@@ -70,7 +70,7 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | 3 John | 0 |
 | Jude | 8 |
 | Revelation | 104 |
-| Total | 2,071 |
+| Total | 2,070 |
 
 | Treatment | Count | Direction |
 |---|---:|---|
@@ -83,7 +83,7 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | ritual | 70 | Show the sequence, materials and roles of an observance. |
 | instruction | 305 | Illustrate the law or address through a representative example or diagram. |
 | route | 13 | Follow the sequence of movement or stations. |
-| poetry | 452 | Keep figures of speech within the song or blessing. |
+| poetry | 451 | Keep figures of speech within the song or blessing. |
 | objects | 76 | Emphasize construction, measurements, materials or furnishings. |
 | oracle | 407 | Follow the announced warning, promise or restoration. Keep the addressee separate from the speaker. |
 | vision | 99 | Preserve the reported sequence of images. Avoid identifying a figure from a visual similarity alone. |
