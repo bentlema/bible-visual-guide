@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Reconcile scene suggestions with reviewed canon references · January 1, 2027
+
+[Reference audit](../section-review/portrait-audit.md) preserves original evidence and reports reviewed suggestions separately. Verified 71 tests and all 66 books. No publication or approval changes.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review the Judges scenes and preserve the unresolved priest identity · January 1, 2027
 
 [Judges review](../section-review/portrait-audit.md) checks all fifteen unassigned passages and three related scenes. Ten retain group or landscape treatments. The audit flags seven unrelated King references against the ruler of Bela for source correction. [Ten interactions](https://github.com/bentlema/terraform/pull/140) merged. All 70 local tests passed and 66 book totals match the private snapshot. Of 4,834 drafts, 674 match tracked cast, 2,184 have holds and 1,976 lack individual assignments. No approvals or deployment.

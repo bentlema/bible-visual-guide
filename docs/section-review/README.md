@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Reference audit](portrait-audit.md) reconciles ten stale local identities. The compiler already corrects Bela. Use 78 reviewed candidates instead of 80 raw matches. Verify the private inventory refresh separately before claiming dashboard parity.
+
 [Judges review](portrait-audit.md#judges-and-the-unnamed-priest) — Keep Jonathan’s name separate from the proposed Levite study. Verify the book table against the section drafts.
 
 [Cast coverage by book](portrait-audit.md#cast-coverage-by-book) — Check all 66 book totals against the aggregate counts from the private portrait audit.
