@@ -1,5 +1,14 @@
 # Section review through Revelation
 
+## John · Editorial checkpoint
+
+[105 drafts](john.txt) cover 21 chapters. The private projection has no selected approved primary among the 25 local John records. All 99 assigned sections carry holds. Six have no assigned portrait. Combined totals are 196 matches, 1,756 holds and 1,543 without assigned portraits. The four Gospels account for 480 drafts. Check parallel passages as separate narrations before staging.
+
+* John 1:40 names Andrew, leaving his companion unassigned. Preserve Philip’s report in 1:45 alongside Matthew 1:18–25. Hold Nathanael and Bartholomew apart. John 4:18 excludes a marriage link to the present man. Keep the Cana nobleman distinct from the centurion in Matthew 8.
+* John 5:4 and 7:53–8:11 remain in KJV order. Leave the writing in the dust unspecified. Do not identify the woman with Mary Magdalene. John 11:1–2 and 12:1–8 support the Bethany family and Mary’s anointing of the feet. Keep Luke 7 and the head anointing in Matthew 26 and Mark 14 distinct pending review.
+* The [review register](family-review.json) tracks the disciple of 13:23–25 across 19:26–27, 20:2–8 and 21:7,20–24. The exchange at the cross supports care within a household. It does not establish a biological parent edge. Do not assign the unnamed disciple of 18:15 by association alone. The fishing party in 21:2 has seven members including the beloved disciple. Review Judas of 14:22 with Luke 6:16 and Acts 1:13.
+* Retain Annas first in 18:13 and the wording of 18:24. Preserve the preparation and hour in 19:14 alongside Mark 15:25. Keep Mary of Cleophas distinct pending review of the sister in 19:25. John 20:27–29 gives the invitation to examine and the confession. Do not supply a touch. Reader PR 56 connects 46 records with 77 new links.
+
 ## Luke · Editorial checkpoint
 
 [144 drafts](luke.txt) span all 24 chapters. The private projection has no selected approved primary among 127 local Luke records. Give priority to the ancestral studies in 3:34–35 and 3:37–38. Cumulative figures are 196 matches, 1,657 holds and 1,537 without assigned portraits. The [study register](family-review.json) separates infant Jesus from the twelve-year-old within the same chapter and includes John’s naming, the additional Cainan and a conditional Judas study.

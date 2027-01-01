@@ -1136,6 +1136,33 @@
       ],
       "decision": "Distinct from Judas Iscariot. Compare Thaddaeus in the parallel lists and Acts 1:13 before creating another likeness. Retain the KJV supplied relationship word.",
       "prompt": "Use the Thaddaeus study for a conditional comparison only. Preserve that face and dress when evaluating continuity. A listening adult disciple, warm linen mantle and unobtrusive background. No bag, coins or invented attribute. Single fully clothed subject, frontal head and shoulders, fine engraved ink beneath transparent watercolor on warm ivory paper. No inscription or props."
+    },
+    {
+      "id": "john/disciple-whom-jesus-loved",
+      "name": "The disciple whom Jesus loved",
+      "stage": "identity-review",
+      "evidence": [
+        "John 13:23-25",
+        "John 19:26-27",
+        "John 20:2-8",
+        "John 21:7",
+        "John 21:20-24"
+      ],
+      "decision": "Continuity role only. John 21 recalls the supper but does not name the witness. Compare the existing John son of Zebedee design in review without committing to an identity or creating an extra person in 21:2.",
+      "prompt": "An attentive adult disciple seen in three-quarter rear view. Restrained brown mantle with a narrow unbleached border. Use posture and cloth for continuity while the face remains obscured. One fully clothed adult, head and shoulders, transparent rich watercolor on warm ivory paper with fine engraved contours. No lettering. Hold for identity review before rendering."
+    },
+    {
+      "id": "john/judas-not-iscariot",
+      "name": "Judas distinguished from Iscariot",
+      "stage": "identity-review",
+      "evidence": [
+        "John 14:22",
+        "Luke 6:16",
+        "Matthew 10:3",
+        "Mark 3:18"
+      ],
+      "decision": "Conditional alias study. Compare the Judas in Luke and Thaddaeus. Do not add another disciple to the table or reuse the Iscariot portrait.",
+      "prompt": "For comparison use the existing Thaddaeus composition with a questioning expression and a slight forward inclination. Keep ordinary woven clothing, natural evening light and a plain background. No identifying object. One fully clothed adult, head and shoulders, transparent rich watercolor on warm ivory paper with fine engraved contours. No lettering. Hold for identity review before rendering."
     }
   ],
   "people": {
@@ -2155,7 +2182,31 @@
     "JesusInfantLu": "matthew/jesus-christ",
     "JesusTwelveLu": "matthew/jesus-christ",
     "CainanAfterFloodLu": "luke/cainan-between-sala-and-arphaxad",
-    "JudasJamesLu": "luke/judas-of-james"
+    "JudasJamesLu": "luke/judas-of-james",
+    "NathanaelJoh": "john/nathanael-of-cana",
+    "GovernorJoh": "john/ruler-of-the-feast-at-cana",
+    "BridegroomJoh": "john/bridegroom-at-cana",
+    "NicodemusJoh": "john/nicodemus-ruler-of-the-jews",
+    "SamaritanJoh": "john/samaritan-woman-at-jacobs-well",
+    "NoblemanJoh": "john/nobleman-who-came-to-cana",
+    "SonJoh": "john/noblemans-son-at-capernaum",
+    "BethesdaManJoh": "john/man-healed-at-bethesda",
+    "LadJoh": "john/lad-with-barley-loaves-and-fishes",
+    "WomanJoh": "john/woman-brought-before-jesus-in-the-temple",
+    "BornBlindJoh": "john/man-born-blind-who-washed-at-siloam",
+    "FatherJoh": "john/father-of-the-man-born-blind",
+    "MotherJoh": "john/mother-of-the-man-born-blind",
+    "LazarusJoh": "john/lazarus-of-bethany",
+    "BelovedJoh": "john/disciple-whom-jesus-loved",
+    "OtherJudasJoh": "john/judas-not-iscariot",
+    "MalchusJoh": "john/malchus-servant-of-the-high-priest",
+    "CaptainJoh": "john/captain-at-the-arrest",
+    "AnnasJoh": "luke/annas-father-in-law-of-caiaphas",
+    "DoorKeeperJoh": "john/damsel-keeping-the-door-at-the-high-priests-house",
+    "OfficerJoh": "john/officer-who-struck-jesus-during-questioning",
+    "KinsmanJoh": "john/servant-related-to-malchus",
+    "MaryCleophasJoh": "john/mary-wife-of-cleophas",
+    "SoldierJoh": "john/soldier-who-pierced-jesus-side"
   },
   "columns": [
     "subject",
@@ -3123,6 +3174,42 @@
       "addressed",
       "MaryMt",
       "Luke 1:26-28"
+    ],
+    [
+      "JesusChristMt",
+      "loved",
+      "BelovedJoh",
+      "John 13:23"
+    ],
+    [
+      "PeterMt",
+      "signalled_to",
+      "BelovedJoh",
+      "John 13:24"
+    ],
+    [
+      "BelovedJoh",
+      "received_into_home",
+      "MaryMt",
+      "John 19:27"
+    ],
+    [
+      "MagdaleneMt",
+      "reported_to",
+      "BelovedJoh",
+      "John 20:2"
+    ],
+    [
+      "BelovedJoh",
+      "identified_jesus_to",
+      "PeterMt",
+      "John 21:7"
+    ],
+    [
+      "OtherJudasJoh",
+      "questioned",
+      "JesusChristMt",
+      "John 14:22"
     ]
   ],
   "scene_reviews": {
@@ -3564,6 +3651,17 @@
       },
       "JairusDaughterMr": {
         "8": "age-12"
+      }
+    },
+    "john": {
+      "BelovedJoh": {
+        "13": "identity-review",
+        "19": "identity-review",
+        "20": "identity-review",
+        "21": "identity-review"
+      },
+      "OtherJudasJoh": {
+        "14": "identity-review"
       }
     }
   },
