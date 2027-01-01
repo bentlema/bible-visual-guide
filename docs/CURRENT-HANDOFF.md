@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Reconcile Stephen’s account and the royal age transitions · January 1, 2027
+
+[Cast evidence](section-review/portrait-audit.md) restores the approved Egyptian rescuer in Acts 7:21 and adds Joshua’s entry-period study in 7:45. Preserve the KJV wording. Clarify the two periods for Joseph, Moses, Paul, Joash, Manasseh and Josiah. [Reader evidence](https://github.com/bentlema/terraform/pull/114) distinguishes adoption from biological ancestry. In-memory verification found 931 labels across 929 held appearances in 855 sections. Scene totals remain 592 matched, 2,171 held and 2,071 without individual assignments. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Preserve each pending portrait study in the private scene export · January 1, 2027
 
 The [reader stage audit](section-review/portrait-audit.md) checks 930 labels for 928 held appearances across 855 sections. Preserve both pending studies in Acts 7:17–29 and 22:1–5 while keeping each person linked once. Pair the optional index with [reader support](https://github.com/bentlema/terraform/pull/113). Verified every label against its person and study in memory. Local Python and private build tests await workspace recovery. No approval or deployment changes.

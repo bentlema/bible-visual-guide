@@ -88,7 +88,7 @@
 23:8-11 Jehoiada JoashChild | David’s stored shields and spears pass to the guards. Hold at the crown and testimony as the boy is anointed.
 23:12-15 Athaliah JoashChild | From the sound of running turn toward the king at his pillar. Follow Athaliah out by the horses’ entrance before the execution.
 23:16-21 Jehoiada JoashChild | Move from covenant and destruction of Baal’s house to restored watches, then escort the king through the high gate.
-24:1-3 JoashChild Jehoiada JoashAdult | Separate accession at seven from the later arrangements for marriage and children by a clear change in age.
+24:1-3 JoashChild Jehoiada JoashAdult | Establish Joash at seven with Jehoiada the priest. Keep Zibiah of Beersheba in the family notice. Signal the passage of years before the arrangements Jehoiada makes for two wives. End with the report of sons and daughters. Leave the marriage dates unspecified.
 24:4-11 JoashAdult Jehoiada RepairScribe ChestOfficer | Contrast delayed collections with the chest at the gate. Repeat the scribe and officer emptying and returning it.
 24:12-16 JoashAdult Jehoiada | Follow payments to the workmen and the remaining silver into service vessels. End with Jehoiada buried among the kings.
 24:17-22 JoashAdult ZechariahPriest | After the princes bow to the king, place Jehoiada’s son above the people in the court. Cut away from the stoning to his final appeal.
@@ -128,12 +128,12 @@
 32:20-23 Hezekiah Isaiah | Frame the two at prayer, then the defeated force returning home. Cut from the temple attack abroad to gifts arriving in Jerusalem.
 32:24-26 Hezekiah | Move from illness and the sign to the king and inhabitants humbling themselves before the threatened wrath.
 32:27-33 Hezekiah | Survey stores, flocks and the redirected waters of Gihon. End with the visitors from Babylon and the later honours at burial.
-33:1-9 ManassehChild ManassehAdult | Open at twelve, then shift to the adult ruler and the altars in the courts. Keep forbidden practices in narration.
+33:1-9 ManassehChild ManassehAdult | Match the twelve-year-old Manasseh and the two courts in 2 Kings 21. Move into his longer reign before showing the adult king and the carved image. Keep the valley of the son of Hinnom distant and the forbidden practices in narration. End with Judah and Jerusalem led astray.
 33:10-13 ManassehAdult | Follow the chained king to Babylon and hold on his prayer in distress. Return to Jerusalem for his restoration.
 33:14-17 ManassehAdult | Trace the outer wall, removal of foreign gods and repaired altar. Leave the continuing high places visible.
 33:18-20 ManassehAdult AmonKing | Mark the records of Manasseh’s prayer and the seers. Keep the burial at his house separate from Amon taking the throne.
 33:21-25 AmonKing JosiahChild | Contrast Amon’s refusal to humble himself with his father’s change. Cut from the palace conspiracy to the people installing Josiah.
-34:1-7 JosiahChild JosiahYouth | Separate accession at eight from seeking God in the eighth year and the later purge. Follow the journey into northern towns.
+34:1-7 JosiahChild JosiahYouth | Begin with Josiah aged eight. Distinguish his eighth regnal year, when he seeks the God of David, from his twelfth, when the purge begins. Show altars broken in his presence. Follow the work into the northern cities and return to Jerusalem.
 34:8-13 JosiahAdult Shaphan MaaseiahCity JoahRecorder HilkiahPriest | Dispatch three officers in the eighteenth year. Follow the silver through the overseers to timber and hewn stone.
 34:14-21 HilkiahPriest Shaphan JosiahAdult AbdonDelegate | Move from discovery of the book among the funds to the reading before Josiah and the order to seek an answer.
 34:22-28 Huldah | At the college in Jerusalem hold on Huldah addressing the delegation. Distinguish the coming national judgment from the personal answer.
