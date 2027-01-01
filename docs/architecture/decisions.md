@@ -1,5 +1,13 @@
 # Architecture decision register
 
+## Forgiveness and the lost sheep · January 1, 2027
+
+Matthew 18 contrasts a forgiven debt of ten thousand talents with a demand for a hundred pence. In Luke 7 one creditor forgives both debts of five hundred and fifty pence respectively. Keep the casts separate. Compare the teaching on repeated forgiveness in Luke 17 without equating the counts. The witness instruction recalls Deuteronomy 19:15.
+
+Reuse the shepherd role in Matthew 18 while preserving the conditional finding there and the homecoming in Luke 15. Separate the younger son’s rehearsal from the words spoken on his return. Leave the elder son’s response open.
+
+[Graph #233](https://github.com/bentlema/terraform/pull/233) merged. Live deployment remains unverified. Local checks covered 31,102 verses in 4,834 sections and 34 navigation directions for 17 new links. No approval or rendering changes.
+
 ## Peter’s confession and the descent from the mountain · January 1, 2027
 
 Compare Peter’s three answers and keep the two rebukes in Matthew and Mark distinct. Preserve the six days in Matthew and Mark and the approximate eight days in Luke. Luke specifies the subject of the conversation with Moses and Elias and describes the restored boy as an only child. Mark records his father’s tearful request. The prediction of betrayal in Luke 9:44 parallels part of the following sections in Matthew and Mark.
