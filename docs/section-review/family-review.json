@@ -876,6 +876,36 @@
       ],
       "decision": "Compare Harbona among the seven chamberlains. The similar spelling, office and court favour continuity. Hold this alternate study for reconciliation before commissioning any separate portrait.",
       "prompt": "Study the chamberlain in a fully clothed frontal head-and-shoulders view. Preserve the existing Harbona design if confirmed. A measured direct gaze, dark brows, softly rounded cheeks and tightly curled hair beneath a low Persian cap. Plain muted indigo mantle with a narrow ochre seam. Restrained rich watercolor over fine engraved ink on warm ivory. No text or execution imagery. Costume and features are interpretive."
+    },
+    {
+      "id": "job/job-of-uz",
+      "name": "Job among the ashes",
+      "stage": "affliction",
+      "evidence": [
+        "Job 2:7-13"
+      ],
+      "decision": "Same identity as the pre-trial portrait. Stage study only. Retain the original design and compare against the eventual approved primary before rendering. The palette and clothing details are artistic choices.",
+      "prompt": "Retain the broad forehead, warm chestnut complexion and grey-threaded beard of Job of Uz. Show the shorn head of 1:20, a little ash at the temple, tired eyes and the weight of grief. Coarse cloth high around the shoulders, discreet signs of illness without open wounds or caricature. Fully clothed single subject. Frontal head and shoulders, warm ivory paper, rich transparent watercolor over fine engraved pen contours. Plain background, no writing or props."
+    },
+    {
+      "id": "job/job-of-uz",
+      "name": "Job receiving his kin",
+      "stage": "restoration",
+      "evidence": [
+        "Job 42:10-15"
+      ],
+      "decision": "Same identity as the pre-trial portrait. Stage study only. Retain the original design and compare against the eventual approved primary before rendering. The palette and clothing details are artistic choices.",
+      "prompt": "Recognizably the same broad brow, chestnut skin and greying full beard. Ease the strain around the eyes and return to walnut-coloured wool. Use gentle recognition in his gaze, allowing room for the memory of loss. Avoid inventing a precise age or recovery interval. Fully clothed single subject. Frontal head and shoulders, warm ivory paper, rich transparent watercolor over fine engraved pen contours. Plain background, no writing or props."
+    },
+    {
+      "id": "job/job-of-uz",
+      "name": "Job at the end of his days",
+      "stage": "old-age",
+      "evidence": [
+        "Job 42:16-17"
+      ],
+      "decision": "Same identity as the pre-trial portrait. Stage study only. Retain the original design and compare against the eventual approved primary before rendering. The palette and clothing details are artistic choices.",
+      "prompt": "Keep the wide forehead and familiar cheek structure beneath a silver-white beard. Fine creases around calm eyes, aged chestnut complexion, a softer jaw and worn walnut wool. Show an elder who has seen four generations without assigning his age at death. Fully clothed single subject. Frontal head and shoulders, warm ivory paper, rich transparent watercolor over fine engraved pen contours. Plain background, no writing or props."
     }
   ],
   "people": {
@@ -1531,7 +1561,24 @@
     "HamanE": "esther/haman-the-agagite",
     "HatachE": "esther/hatach",
     "ZereshE": "esther/zeresh",
-    "HarbonahE": "esther/harbonah-at-the-second-banquet"
+    "HarbonahE": "esther/harbonah-at-the-second-banquet",
+    "JobUz": "job/job-of-uz",
+    "JobAsh": "job/job-of-uz",
+    "JobRestored": "job/job-of-uz",
+    "JobOld": "job/job-of-uz",
+    "EldestUz": "job/jobs-eldest-son-whose-house-hosted-the-feast",
+    "OxNews": "job/the-survivor-who-reported-the-loss-of-jobs-oxen-and-asses",
+    "FireNews": "job/the-survivor-who-reported-the-fire-among-jobs-sheep",
+    "CamelNews": "job/the-survivor-who-reported-the-raid-on-jobs-camels",
+    "HouseNews": "job/the-survivor-who-reported-the-collapse-of-the-house",
+    "WifeUz": "job/jobs-wife",
+    "EliphazUz": "job/eliphaz-job-2-11",
+    "BildadUz": "job/bildad",
+    "ZopharUz": "job/zophar",
+    "ElihuUz": "job/elihu-son-of-barachel",
+    "JemimaUz": "job/jemima",
+    "KeziaUz": "job/kezia",
+    "KerenUz": "job/kerenhappuch"
   },
   "columns": [
     "subject",
@@ -2717,6 +2764,17 @@
     "esther": {
       "HarbonahE": {
         "7": "adult"
+      }
+    },
+    "job": {
+      "JobAsh": {
+        "2-42": "affliction"
+      },
+      "JobRestored": {
+        "42": "restoration"
+      },
+      "JobOld": {
+        "42": "old-age"
       }
     }
   },
