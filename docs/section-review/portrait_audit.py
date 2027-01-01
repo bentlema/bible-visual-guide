@@ -1,5 +1,6 @@
 """Run beside coverage.py with the same three private inputs. Print aggregate counts only."""
 import json
+import re
 import sys
 from collections import Counter
 from contextlib import redirect_stdout
@@ -202,10 +203,32 @@ def check_guidance(register, rows, studies, books, pce):
                 book, loc = ref.rsplit(" ", 1)
                 require((review.CODES.get(book), loc) in verses, "unknown register reference")
             book, loc = primary.rsplit(" ", 1)
-            words = verses[review.CODES[book], loc].lower().replace(",", " ").replace(".", " ").split()
-            require(key.split("/")[-1] in words, "name absent from primary verse")
+            name = key.split("/")[-1]
+            words = re.findall(r"[a-z]+", verses[review.CODES[book], loc].lower())
+            require(name in words, "name absent from primary verse")
+            other_book, other_loc = parallel.rsplit(" ", 1)
+            other = re.findall(r"[a-z]+", verses[review.CODES[other_book], other_loc].lower())
+            if name in {"asshurim", "letushim", "leummim"}:
+                require(parallel == "1 Chronicles 1:32" and other[-1:] == ["dedan"]
+                        and name not in other, "unexpected Dedan continuation")
+            else:
+                spelling = "caphthorim" if name == "caphtorim" else name
+                require(other_book == "1 Chronicles" and spelling in other,
+                        "parallel lettering mismatch")
         else:
             require(mode == "Identity review" and key in identities, "missing identity study")
+            book, address = item["reference"].rsplit(" ", 1)
+            chapter, interval = address.split(":")
+            ends = interval.split("-")
+            locations = [(review.CODES.get(book), f"{chapter}:{v}")
+                         for v in range(int(ends[0]), int(ends[-1]) + 1)]
+            require(locations and all(loc in verses for loc in locations),
+                    "unknown identity passage")
+            passage = " ".join(verses[loc] for loc in locations)
+            cues = item.get("cues", [])
+            require(isinstance(cues, list) and cues and all(
+                cue.strip() and re.search(r"\b" + re.escape(cue) + r"\b", passage, re.I)
+                for cue in cues), "identity cue absent from passage")
             study = identities[key]
             require(item["reference"] in study["evidence"] and item["note"] == study["decision"],
                     "guidance differs from study")

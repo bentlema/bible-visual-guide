@@ -29,6 +29,8 @@ See [stage and question review](stage-question-review.md) for the reason 90 sect
 
 The [study register](family-review.json) now covers the eight held people used in eleven drafts. The eldest servant spans Genesis 24. Abimelech, Phichol, Judith and Bashemath daughter of Elon occur in chapter 26. Mahalath appears in 28:6–9 and the interpreter in 42:18–24. Keep the Hebrew struck in Exodus 2:11 distinct in staging from the next day’s dispute. An identity study cannot authorize a new face.
 
+Each of the 23 identity studies has short wording cues in [portrait guidance](portrait-guidance.json). The audit checks every cue against its cited KJV passage before comparing the study decision. A wording match locates the role without deciding whether two listings share one face.
+
 The other fifteen conditional roles cover the man in Lamech’s speech, Esau’s wife names, the repeated Anah and Dishon listings, Timna, the duke names, Zerah of Bozrah, Hur in Bezaleel’s lineage and Zur of Midian. Compare the proposed alternatives before choosing any individual reference.
 
 Keep these twelve readings in genealogy lettering or group narration until their treatment is settled. No individual portrait is presumed.
@@ -36,6 +38,8 @@ Keep these twelve readings in genealogy lettering or group narration until their
 - Genesis 10:4 — Kittim, Dodanim.
 - Genesis 10:13–14 — Ludim, Anamim, Lehabim, Naphtuhim, Pathrusim, Casluhim, Caphtorim.
 - Genesis 25:3 — Asshurim, Letushim, Leummim.
+
+The parallel lettering check verifies eight matching names and one local variant in 1 Chronicles 1:7, 11–12. Keep Genesis Caphtorim and Chronicles Caphthorim. Both lists place the parenthesis after Casluhim. The three names under Dedan appear in Genesis 25:3. In 1 Chronicles 1:32 the branch stops at Dedan, and verse 33 takes up Midian. These checks concern the wording of the lists and leave portrait eligibility open.
 
 ## Which actions could help the most scenes?
 

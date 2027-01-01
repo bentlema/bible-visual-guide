@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Portrait guidance](portrait-audit.md) now verifies 23 conditional roles and 12 lettering entries against the pinned text. Preserve the spelling difference in Mizraim’s line and the shorter Dedan branch in Chronicles. All 35 production prompt gaps remain open.
+
 [Casting decisions](cast-review.md) cover 138 unassigned sections with exact matches. Check reference_review_changes when refreshing the roster and review changes to identities within existing ranges separately.
 
 [Reference audit](portrait-audit.md) reconciles ten stale local identities. The compiler already corrects Bela. Use 78 reviewed candidates instead of 80 raw matches. Verify the private inventory refresh separately before claiming dashboard parity.

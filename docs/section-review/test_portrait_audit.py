@@ -36,6 +36,41 @@ class PortraitAuditTests(unittest.TestCase):
             self.assertIn(ref.strip(), unassigned)
             self.assertTrue(reason.strip())
 
+    def test_parallel_lettering_and_shorter_branch(self):
+        pce = Mock()
+        def check(name, primary, parallel, wording):
+            pce.read_bytes.return_value = (
+                f"Ge {primary} {name}.\n1Ch {parallel} {wording}.\n".encode())
+            key = "genesis/" + name.lower()
+            entry = dict(id=key, treatment="Lettering only", note="List",
+                         reference=f"Genesis {primary} and 1 Chronicles {parallel}")
+            check_guidance([entry], [dict(id=key)], [], {}, pce)
+
+        check("Caphtorim", "10:14", "1:12", "Caphthorim")
+        check("Leummim", "25:3", "1:32", "Sheba, and Dedan")
+        with self.assertRaises(ValueError):
+            check("Caphtorim", "10:14", "1:12", "Caphtorim")
+        with self.assertRaises(ValueError):
+            check("Leummim", "25:3", "1:32", "Leummim and Dedan")
+        with self.assertRaises(ValueError):
+            check("Kittim", "10:4", "1:7", "Dodanim")
+
+    def test_identity_cues_require_the_whole_name(self):
+        pce = Mock()
+        pce.read_bytes.return_value = b"Ge 36:20 Seir.\nGe 36:21 Dishan.\n"
+        key = "genesis/dishon-son-of-seir"
+        ref = "Genesis 36:20-21"
+        study = dict(id=key, stage="identity-review", evidence=[ref], decision="Hold.")
+        item = dict(id=key, treatment="Identity review", reference=ref,
+                    note="Hold.", cues=["Seir", "Dishon"])
+        with self.assertRaisesRegex(ValueError, "identity cue"):
+            check_guidance([item], [dict(id=key)], [study], {}, pce)
+        with self.assertRaisesRegex(ValueError, "unknown identity passage"):
+            check_guidance([dict(item, reference="Genesis 36:20-22")],
+                           [dict(id=key)], [study], {}, pce)
+        pce.read_bytes.return_value = b"Ge 36:20 Seir.\nGe 36:21 Dishon, and Ezer, and Dishan.\n"
+        check_guidance([item], [dict(id=key)], [study], {}, pce)
+
     def test_guidance_does_not_supply_a_prompt(self):
         pce = Mock()
         pce.read_bytes.return_value = b"Ge 10:4 Kittim, and Dodanim.\n1Ch 1:7 Kittim, and Dodanim.\n"
