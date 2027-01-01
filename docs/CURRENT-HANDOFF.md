@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Compare Galatians through Colossians and distinguish the messengers · January 1, 2027
+
+[Four-letter review](section-review/galatians-colossians.md) documents 39 links and eight revised briefs. [Identity review 44](https://github.com/bentlema/terraform/pull/178) keeps Marcus provisional. All 1,346 directions passed simulated checks. Cast holds unchanged. No approval, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Compare the Corinthian letters and trace Titus’s journey · January 1, 2027
 
 [Corinthian comparisons](section-review/corinthian-comparisons.md) add 47 links and refine nine briefs without changing cast assignments. [Graph evidence](https://github.com/bentlema/terraform/pull/177) keeps the two local identities provisional. All 1,268 directions passed simulated navigation. No approvals, rendering or deployment.

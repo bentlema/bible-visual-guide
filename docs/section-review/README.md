@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Galatians through Colossians](galatians-colossians.md) brings the register to 673 links across 596 sections.
+
 [Corinthian comparisons](corinthian-comparisons.md) bring the register to 634 links across 556 sections.
 
 [Romans comparisons](romans-comparisons.md) add verse anchors and review four unresolved senders. The scene register now contains 587 links.
