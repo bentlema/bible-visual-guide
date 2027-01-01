@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## The crossing and Jairus’s household · January 1, 2027
+
+Compare the centurion’s words in Matthew 8 with the two delegations in Luke 7. Follow the order of the storm and the question about fear in each Gospel. Preserve Matthew’s two men and the individual testimony in Mark and Luke. Matthew’s unnamed ruler reports death at the outset. In Mark and Luke news reaches Jairus after the woman comes forward. Keep all cast keys unchanged.
+
+[Graph #228](https://github.com/bentlema/terraform/pull/228) merged. Live deployment remains unverified. Local checks covered all 31,102 verses in 4,834 sections, link integrity and 64 navigation directions for the 32 additions. No rendering or approval changes.
+
 ## The mountain and the plain · January 1, 2027
 
 Read Matthew 5–7 in sequence. Jesus sits on the mountain in Matthew and stands on the plain in Luke 6. Preserve Matthew’s poor in spirit and hunger and thirst for righteousness. Keep Luke’s four blessings before his four woes. The comparison leaves the question of occasion open.
