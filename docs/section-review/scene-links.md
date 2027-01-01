@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 913 reviewed section anchors with 942 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 926 reviewed section anchors with 952 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -190,8 +190,14 @@ Follow Joshua 2 from the scouts’ departure through the report. Joshua 6:22–2
 
 The vineyard sequence in 1 Kings 21 separates the instructions sent in letters from the accusation at the fast. The same four men who discover the empty camp in 2 Kings 7 deliver one report together. The two witnesses of Revelation 11 remain distinct through prophecy, death and ascent. Letters used to distinguish figures in the register are not personal names.
 
+## Court messages
+
+Jeroboam identifies Ahijah by his earlier prophecy in 1 Kings 14:2. Follow that reference back to the torn garment in chapter 11. In chapter 20 follow the two campaigns through the covenant and the later confrontation. Do not assume the messenger at Aphek is the earlier counsellor or the disguised prophet.
+
+Jeremiah 36 separates Baruch’s public reading and his reading to the princes from Jehudi’s reading before the king. Preserve the roll’s destruction and the additional words on its replacement. Elnathan is among the princes who hear Baruch and among the three who appeal to Jehoiakim.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,884 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,904 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.

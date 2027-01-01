@@ -30,6 +30,25 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_benhadad_retreat_keeps_review_and_separate_damascus_record(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        holds = review.stage_holds(data, ids, {(p["id"], p["stage"]) for p in data["proposals"]})
+        opponent = "1-kings/benhadad-opponent-of-ahab"
+        damascus = "2-kings/benhadad-at-damascus"
+        for book, span in (("1-kings", "20:26-30"), ("1-kings", "20:31-34"),
+                           ("2-kings", "8:7-15")):
+            lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            row, = [line for line in lines if line.startswith(span + " ")]
+            names = row.split(" | ")[0].split()[1:]
+            cast, pending = review.export_cast(book, int(span.split(":")[0]), names, ids, holds)
+            if book == "1-kings":
+                self.assertEqual(pending[opponent], ["adult"])
+                self.assertNotIn(damascus, cast)
+            else:
+                self.assertIn(damascus, cast)
+                self.assertNotIn(opponent, cast)
+
     def test_unnamed_groups_keep_their_members(self):
         for book, spans, tokens in (
             ("joshua", "2:1-7 2:8-14 2:15-21 2:22-24 6:22-25", "SpyA SpyB"),
