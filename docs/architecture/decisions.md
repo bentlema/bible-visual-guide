@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Follow Hezekiah through the siege, illness and recovery · January 1, 2027
+
+[Hezekiah across three accounts](../section-review/scene-links.md#hezekiah-across-three-accounts) connects Kings, Chronicles and Isaiah with 80 additional links. Correct Isaiah’s return and separate the recovered writer from the illness he recalls. All 2,684 navigation directions passed in simulation. Existing cast and approvals remain unchanged. No rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile Solomon at Millo and in the tribute accounts · January 1, 2027
 
 [Compare Solomon’s reign](../section-review/scene-links.md) across 1 Kings and 2 Chronicles. Added 61 links and verified 2,524 directions in simulation. Corrected the sequence of the cloud and priestly exit. Two existing holds now use the mature treatment. All 6,916 cast assignments checked. No rendering, approvals or deployment.
