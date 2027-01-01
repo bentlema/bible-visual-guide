@@ -603,6 +603,24 @@ The audit reports a hold as stale if the pair no longer matches the recorded par
 | Adam | Genesis 4:1-2,25 | 2 |
 | Lamech | Genesis 4:19-22 | 2 |
 
+## Children named in separate accounts
+
+[Eleven household comparisons](https://github.com/bentlema/terraform/pull/160) add 21 sibling pairs. Gomer connects all three children through their mother. The succession notice alone does not identify the northern Jehoram’s father. Use 2 Kings 3:1 to distinguish him from the king of Judah. Baruch and Seraiah share two named generations. Hold Kish and Ner. In 1 Samuel 9:1 Kish is called the son of Abiel, and 14:50–51 names Ner, father of Abner, as a son of Abiel. In 1 Chronicles 8:33 and 9:39 Ner begets Kish and Kish begets Saul. The shared name alone cannot settle whether the two Ner references designate the same man or whether a generation is compressed.
+
+| Parent | KJV evidence | Added pairs |
+| --- | --- | ---: |
+| Caleb son of Jephunneh | Joshua 15:13-17; 1 Chronicles 4:15 | 3 |
+| Gideon | Judges 8:20,29-31; 9:5 | 3 |
+| Solomon | 1 Kings 4:11,15; 11:43 | 3 |
+| Gomer | Hosea 1:3-9 | 3 |
+| Levi | Genesis 46:11; Numbers 26:59 | 2 |
+| Abinadab of Kirjathjearim | 1 Samuel 7:1; 2 Samuel 6:3 | 2 |
+| Phinehas son of Eli | 1 Samuel 14:3 | 1 |
+| Jeroboam son of Nebat | 1 Kings 14:1,20 | 1 |
+| Ahab | 1 Kings 22:40; 2 Kings 1:17; 3:1 | 1 |
+| Isaiah | Isaiah 7:3; 8:1-4 | 1 |
+| Neriah | Jeremiah 32:12; 51:59 | 1 |
+
 ## Dashboard relationship visibility
 
 Run the optional [projection audit](projection_audit.py) with the same three private inputs as the portrait audit. Set PYTHONPATH to the trusted Terraform checkout’s aws/portrait-dashboard directory. This executes that checkout’s relationships module locally. Use a clean shell and keep all three inputs outside Git. Only aggregate counts are printed.
@@ -611,7 +629,7 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
 
-[Dashboard source at merge](https://github.com/bentlema/terraform/commit/07202cf8a1c4a6154a15b2f2020c37bce8b2ef30) projects 6,391 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 6,410 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
+[Dashboard source at merge](https://github.com/bentlema/terraform/commit/3d722e514ca79f57e9fbec069b18f6cd84f8bf21) projects 6,412 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 6,431 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
 
 | Proposed role | Additional links | Cast sections | Editorial decision |
 |---|---:|---:|---|
@@ -620,9 +638,9 @@ PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/
 | Second hearer | 4 | 1 | John 1:35–40 names Andrew. Keep the companion separate from the beloved-disciple proposal unless stronger evidence emerges. |
 | Michael | 1 | 1 | Daniel 12:1 supplies the cast section. The possible link concerns the dispute over Moses’ body in Jude 9. Keep Daniel 10:13,21 as reported help and the body outside the frame. |
 
-The optional audit counts 1,860 distinct recorded sibling or twin pairs in the expanded projection. No repeated pairs or overlaps with recorded parent chains appeared. It ignores possible links and indirect descent labels. Treat any future overlap as a review question, never an automatic change to kinship.
+The optional audit counts 1,881 distinct recorded sibling or twin pairs in the expanded projection. No repeated pairs or overlaps with recorded parent chains appeared. It ignores possible links and indirect descent labels. Treat any future overlap as a review question, never an automatic change to kinship.
 
-The shared-parent comparison finds 256 distinct pairs without a recorded sibling or twin link. Of these, 55 have identical evidence strings on both parent links for at least one shared parent. All 55 have documented holds. The remaining 201 have differing or missing citation strings. The comparison counts each pair once across both parents and ignores possible parent links. Inspect the cited text for direct kinship, generation, group labels and namesakes before adding any link. These counts measure review work. They do not establish sibling relationships.
+The shared-parent comparison finds 235 distinct pairs without a recorded sibling or twin link. Of these, 55 have identical evidence strings on both parent links for at least one shared parent. All 55 have documented holds. The remaining 180 have differing or missing citation strings. The comparison counts each pair once across both parents and ignores possible parent links. Inspect the cited text for direct kinship, generation, group labels and namesakes before adding any link. These counts measure review work. They do not establish sibling relationships.
 
 The 13 cast appearances are independent of link counts. A conversation can support several links and a report can support a link without a visible participant. Count each held link once even when both endpoints are absent. Never use this expanded diagnostic roster for publication, portrait selection or ancestry.
 

@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Household evidence](portrait-audit.md) connects 21 pairs and explains the Kish and Ner question. Ten scene descriptions across eight books retain their cast IDs and verse ranges.
+
 [Nine family registers](portrait-audit.md) reconcile 96 sibling pairs and preserve the separate readings Tarea and Tahrea.
 
 [Editorial holds](portrait-audit.md#shared-citations-and-editorial-holds) cover 55 pairs. Review 297 further shared-parent candidates with differing evidence. Terraform #158 brings the graph to 6,317 links. Rerun the private projection on reconnection.
