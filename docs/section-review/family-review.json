@@ -865,6 +865,17 @@
       ],
       "decision": "Compare the priest with the high priest in chapters 3 and 12. Hold separate commissioning while the two roster faces conflict.",
       "prompt": "Study the broad jaw and honey-brown eyes of the builder record alongside the high cheekbones of the priestly register. Mature the temples with silver. White linen headcloth and plain warm flax robe. Keep a composed face without suggesting guilt. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "esther/harbonah-at-the-second-banquet",
+      "name": "Harbonah at the second banquet",
+      "stage": "adult",
+      "evidence": [
+        "Esther 7:9",
+        "Esther 1:10"
+      ],
+      "decision": "Compare Harbona among the seven chamberlains. The similar spelling, office and court favour continuity. Hold this alternate study for reconciliation before commissioning any separate portrait.",
+      "prompt": "Study the chamberlain in a fully clothed frontal head-and-shoulders view. Preserve the existing Harbona design if confirmed. A measured direct gaze, dark brows, softly rounded cheeks and tightly curled hair beneath a low Persian cap. Plain muted indigo mantle with a narrow ochre seam. Restrained rich watercolor over fine engraved ink on warm ivory. No text or execution imagery. Costume and features are interpretive."
     }
   ],
   "people": {
@@ -1507,7 +1518,20 @@
     "JoiadaFatherN": "nehemiah/joiada-nehemiah-13-28",
     "ArtaxCourt": "nehemiah/artaxerxes-court-of-nehemiah",
     "TrumpetN": "nehemiah/trumpeter-beside-nehemiah",
-    "EliashibChamberN": "nehemiah/eliashib-over-the-chamber"
+    "EliashibChamberN": "nehemiah/eliashib-over-the-chamber",
+    "AhasE": "esther/ahasuerus-in-the-days-of-esther",
+    "VashtiE": "esther/vashti-the-queen",
+    "HarbonaFirst": "esther/harbona",
+    "MemucanE": "esther/memucan",
+    "MordE": "esther/mordecai-of-shushan",
+    "EstherE": "esther/esther-also-called-hadassah",
+    "HegaiE": "esther/hegai",
+    "BigthanE": "esther/bigthan",
+    "TereshE": "esther/teresh",
+    "HamanE": "esther/haman-the-agagite",
+    "HatachE": "esther/hatach",
+    "ZereshE": "esther/zeresh",
+    "HarbonahE": "esther/harbonah-at-the-second-banquet"
   },
   "columns": [
     "subject",
@@ -2403,6 +2427,12 @@
       "prepared_chamber_for",
       "TobiahN",
       "Nehemiah 13:5"
+    ],
+    [
+      "HarbonahE",
+      "reported_to",
+      "AhasE",
+      "Esther 7:9"
     ]
   ],
   "scene_reviews": {
@@ -2683,6 +2713,11 @@
       "EliashibChamberN": {
         "13": "adult"
       }
+    },
+    "esther": {
+      "HarbonahE": {
+        "7": "adult"
+      }
     }
   },
   "anchor_reviews": [
@@ -2883,6 +2918,18 @@
       ],
       "action": "hold",
       "reason": "Compare the teacher, Levite leader and Ezra 8 returnee. No visual transfer by name alone."
+    },
+    {
+      "person": "HarbonaFirst",
+      "candidate": "HarbonahE",
+      "keep": [
+        "Esther 1:10"
+      ],
+      "review": [
+        "Esther 7:9"
+      ],
+      "action": "hold",
+      "reason": "Common office and close name favour reuse. No explicit reidentification among the seven."
     }
   ]
 }
