@@ -165,12 +165,21 @@ class ParallelRegisters(unittest.TestCase):
             "numbers/ocran-father-of-pagiel", "numbers/deuel-father-of-eliasaph",
             "numbers/enan-father-of-ahira"])
 
+    def test_letter_and_quotation_have_disjoint_ranges(self):
+        books = {"Romans": [[9, 25, 29, "", [], ""], [12, 1, 2, "", [], ""]]}
+        groups = {"quotation": ["9:25-29"], "letter": ["12:1-2"]}
+        self.assertEqual(check_treatments({"Romans": groups}, books),
+                         {"quotation": 1, "letter": 1})
+
     def test_registered_treatments_and_scouts(self):
         import json
         from pathlib import Path
         root = Path(__file__).parent
         register = json.loads((root / "scene-treatments.json").read_text(encoding="utf8"))
-        self.assertTrue({"Genesis", "Deuteronomy", "Joshua", "Ruth", "Esther", "Job", "Song of Solomon", "Isaiah", "Malachi"} <= register.keys())
+        from portrait_audit import review
+        self.assertEqual(set(register), set(review.CODES))
+        self.assertIn("7:4-8", register["Revelation"]["register"])
+        self.assertIn("15:13-21", register["Acts"]["unresolved"])
         for book in register:
             lines = (root / (book.lower().replace(" ", "-") + ".txt")).read_text(encoding="utf8").splitlines()
             empty = [line.split()[0] for line in lines if " - | " in line]

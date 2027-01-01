@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Scene treatments](scene-treatments.md) cover all 2,071 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
+
 [Prophetic review](scene-treatments.md) covers the Old Testament. Keep the three Ezekiel studies conditional.
 
 [Poetry and wisdom review](scene-treatments.md) records 556 additional treatments. Keep the [Psalm heading index](psalm-headings.json) separate from portrait assignments.

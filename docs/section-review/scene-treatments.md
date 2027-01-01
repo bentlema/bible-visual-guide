@@ -1,6 +1,6 @@
 # Scenes without individual portrait assignments
 
-The [treatment register](scene-treatments.json) covers every draft without an individual cast in Genesis through Malachi. It records a proposed visual approach. It does not establish rendering readiness or approve a scene. The original verse ranges and scene descriptions remain authoritative.
+The [treatment register](scene-treatments.json) covers every draft without an individual cast in Genesis through Revelation. It records a proposed visual approach. It does not establish rendering readiness or approve a scene. The original verse ranges and scene descriptions remain authoritative.
 
 | Book | Sections |
 |---|---:|
@@ -43,23 +43,52 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | Haggai | 1 |
 | Zechariah | 18 |
 | Malachi | 7 |
-| Total | 1,568 |
+| Matthew | 1 |
+| Mark | 0 |
+| Luke | 0 |
+| John | 6 |
+| Acts | 5 |
+| Romans | 59 |
+| 1 Corinthians | 50 |
+| 2 Corinthians | 30 |
+| Galatians | 17 |
+| Ephesians | 25 |
+| Philippians | 8 |
+| Colossians | 13 |
+| 1 Thessalonians | 14 |
+| 2 Thessalonians | 11 |
+| 1 Timothy | 15 |
+| 2 Timothy | 4 |
+| Titus | 5 |
+| Philemon | 0 |
+| Hebrews | 43 |
+| James | 25 |
+| 1 Peter | 21 |
+| 2 Peter | 11 |
+| 1 John | 23 |
+| 2 John | 5 |
+| 3 John | 0 |
+| Jude | 8 |
+| Revelation | 104 |
+| Total | 2,071 |
 
 | Treatment | Count | Direction |
 |---|---:|---|
 | landscape | 35 | Frame the environment and its change over time. |
 | map | 50 | Trace divisions, borders or spatial arrangements. Mark uncertain geography. |
-| sign | 23 | Keep the focus on the stated image, object or creature. |
-| unresolved | 28 | Leave individual casting open pending identification. |
-| register | 42 | Use names and counts, preserving distinctions among households and totals. |
-| community | 66 | Show people collectively, with no invented focal identity. |
-| ritual | 68 | Show the sequence, materials and roles of an observance. |
-| instruction | 304 | Illustrate the law or address through a representative example or diagram. |
-| route | 12 | Follow the sequence of movement or stations. |
+| sign | 24 | Keep the focus on the stated image, object or creature. |
+| unresolved | 31 | Leave individual casting open pending identification. |
+| register | 43 | Use names and counts, preserving distinctions among households and totals. |
+| community | 71 | Show people collectively, with no invented focal identity. |
+| ritual | 70 | Show the sequence, materials and roles of an observance. |
+| instruction | 305 | Illustrate the law or address through a representative example or diagram. |
+| route | 13 | Follow the sequence of movement or stations. |
 | poetry | 452 | Keep figures of speech within the song or blessing. |
-| objects | 74 | Emphasize construction, measurements, materials or furnishings. |
+| objects | 76 | Emphasize construction, measurements, materials or furnishings. |
 | oracle | 407 | Follow the announced warning, promise or restoration. Keep the addressee separate from the speaker. |
-| vision | 7 | Preserve the reported sequence of images. Avoid identifying a figure from a visual similarity alone. |
+| vision | 99 | Preserve the reported sequence of images. Avoid identifying a figure from a visual similarity alone. |
+| letter | 379 | Anchor the passage in the written message, its hearers or a stated example. Keep absent correspondents off screen. |
+| quotation | 16 | Show the cited words or their imagery. A cited writer need not appear beside the reader. |
 
 Genesis 6:1–4 remains open. Keep the population and marriages distant, avoiding a choice about the identity of the sons of God. A named participant in the text does not require an individual likeness in every illustration. For instance, Numbers 33:38–49 marks Aaron’s death on the route, and Deuteronomy 34:5–8 holds on the unmarked valley and the mourning community.
 
@@ -101,4 +130,12 @@ Of 549 previously unassigned sections, 17 receive cast references with outstandi
 
 ## Maintenance
 
-The [portrait audit](portrait-audit.md) checks every registered book for duplicate, stale or missing ranges. When a section gains a cast, remove its previous treatment in the same change. Keep unreviewed books outside the register. The review leaves 503 sections outside the thirty-nine books without tracked cast. A treatment is local editorial metadata. The six-field reader export remains unchanged.
+The [portrait audit](portrait-audit.md) checks every registered book for duplicate, stale or missing ranges. When a section gains a cast, remove its previous treatment in the same change. Include all 66 books, even those with no remaining entries. A treatment is local editorial metadata. The six-field reader export remains unchanged.
+
+
+## New Testament casting notes
+
+- In Matthew 28:11–15 follow the guards’ report and the exchange of money. In John 11:55–57 let the pilgrims search the temple without showing the person they seek. Leave the speaker transition in John 3:16–21 and 31–36 open.
+- In Acts 2 move from the gathered company to the multilingual crowd, then to shared meals. Avoid assigning every voice to a known apostle. Acts 15:13–21 identifies James by name. Leave the portrait match open and keep Simeon’s report distinct from James’s reply.
+- In 1 Corinthians 3 show the divisions among hearers. References to Paul, Apollos and Cephas do not place all three in the room. In Hebrews 9:1–10 move from the sanctuary layout to the priests’ movements. In Jude 8–10 convey Michael’s restraint without displaying Moses’ body.
+- In Revelation 1:9–11 keep the view from Patmos with the voice behind the witness. Return to John’s viewpoint in 22:6–9. Neither shot requires choosing an apostolic portrait. Distinguish the numbered tribes in 7:4–8 from the multitude in 7:9–12. Keep Michael’s conflict in 12:7–9 within the vision. Gog and Magog in 20:7–10 designate nations here, so avoid reusing a genealogical portrait.
