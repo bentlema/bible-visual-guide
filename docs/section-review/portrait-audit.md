@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 630 have matching tracked cast, 2,176 have holds and 2,028 lack individual tokens. Among held drafts, 1,057 have just one outstanding identity. In 670 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 670 sections involve 142 distinct people.
+Of 4,834 drafts, 631 have matching tracked cast, 2,176 have holds and 2,027 lack individual tokens. Among held drafts, 1,057 have just one outstanding identity. In 670 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 670 sections involve 142 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,028 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,027 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -346,3 +346,13 @@ Use this lettering order from 1 Chronicles 24:7–18. Verse 19 supplies the ance
 Compare Abijah in 24:10 with Abia in Luke 1:5. Keep the local spelling in each register. The course identifies Zacharias’s service. Luke 1:8–10 describes a separate drawing for incense duty. Leave the calendar date open. Elisabeth’s descent from Aaron is explicit. No intermediate generations are supplied. See [reader evidence](https://github.com/bentlema/terraform/pull/134).
 
 Daniel 8:16–18 and 9:21–23 link Gabriel’s two appearances. Luke 1:19 and 26 name the messenger in both announcements. Reuse the identity without extending it to the unnamed voice by Ulai or the unnamed angel in Matthew 1:20. Preserve the difference between the earlier questions and Gabriel’s responses. At Luke 1:57–66 retain the newborn hold, Elisabeth’s spoken choice and Zacharias’s written confirmation in that order.
+
+## The presentation and the Passover visit
+
+In Luke 2:21–24 mark the eighth day separately from the presentation after purification. Compare Exodus 13:1–2, 12 for the firstborn and Leviticus 12:1–8 for the timing and offerings. Luke allows either pair of birds. Do not show four birds or add a lamb. Use Matthew 1:21, 25 for Joseph’s naming role.
+
+Luke 2:25–35 distinguishes Simeon blessing God, blessing Joseph and Mary, and speaking directly to Mary. At 2:36–38 Anna’s father is Phanuel. Aser identifies the tribe. Use the [Asher link](https://github.com/bentlema/terraform/pull/135) only for a register inset. Retain the KJV wording on widowhood without calculating an exact age. Keep Anna’s late husband offstage.
+
+The shepherds find a babe in a manger in Luke 2:16. Matthew 2:11 shows the visitors entering a house. Keep separate studies and leave elapsed time open. Luke 2:39 summarizes the return to Nazareth. Preserve Matthew 2:13–23 in its own sequence without inserting extra encounters in Luke.
+
+Luke 2:41–52 requires the twelve-year-old study. Keep the day’s journey and the finding after three days as reported. Avoid adding the intervals into a new total. Preserve Mary’s question and the reply to both adults. The household language and submission in verse 51 do not alter Luke 3:23.

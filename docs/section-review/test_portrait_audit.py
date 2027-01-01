@@ -291,6 +291,26 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
 
+    def test_temple_visits_and_child_studies(self):
+        import json
+        from portrait_audit import review
+        stages = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))["scene_reviews"]
+        self.assertEqual(self.lev["12:1-5"], ["exodus/moses"])
+        self.assertEqual(self.lev["12:6-8"], [])
+        self.assertIn("genesis/asher", self.luke["2:36-40"])
+        self.assertNotIn("luke/annas-late-husband", self.luke["2:36-40"])
+        self.assertEqual(stages["matthew"]["JesusChristMt"]["1"], "newborn")
+        self.assertEqual(stages["matthew"]["JesusChristMt"]["2"], "young-child")
+        chapter = (review.HERE / "luke.txt").read_text(encoding="utf8").splitlines()
+        for ref, token, stage in (("2:21-24", "JesusInfantLu", "newborn"),
+                                  ("2:25-35", "JesusInfantLu", "newborn"),
+                                  ("2:36-40", "JesusInfantLu", "newborn"),
+                                  ("2:41-50", "JesusTwelveLu", "age-12"),
+                                  ("2:51-52", "JesusTwelveLu", "age-12")):
+            line = next(row for row in chapter if row.startswith(ref + " "))
+            self.assertIn(token, line.split(" | ")[0].split())
+            self.assertEqual(stages["luke"][token]["2"], stage)
+
     def test_priestly_service_and_announcements(self):
         self.assertEqual(self.chr["24:7-19"], ["exodus/aaron"])
         self.assertIn("exodus/aaron", self.luke["1:5-17"])

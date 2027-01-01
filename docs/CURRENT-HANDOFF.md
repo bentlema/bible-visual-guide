@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Separate the presentation from the Passover visit at twelve · January 1, 2027
+
+[Temple visits](section-review/portrait-audit.md) reviews eleven scenes in Leviticus, Matthew and Luke with age-specific tests. [Eight reader links](https://github.com/bentlema/terraform/pull/135) merged. Verified 4,834 ranges, cast tokens and treatment membership. 631 drafts match tracked cast, 2,176 have holds and 2,027 lack individual assignments. Python verification runs in CI while the workspace is offline. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Separate the priestly divisions from the incense lot in Luke · January 1, 2027
 
 [Priestly divisions](section-review/portrait-audit.md) records all 24 names in KJV order and reviews eight scenes in Chronicles, Daniel and Luke. [Eleven reader links](https://github.com/bentlema/terraform/pull/134) merged. Verified 4,834 ranges, cast tokens and treatment membership. 630 drafts match tracked cast, 2,176 have holds and 2,028 lack individual assignments. Python verification runs in CI while the workspace is offline. No approvals or deployment.
