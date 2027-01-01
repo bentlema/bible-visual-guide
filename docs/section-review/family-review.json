@@ -29,7 +29,7 @@
         "2 Samuel 2:4",
         "2 Samuel 5:4-5"
       ],
-      "decision": "Compare with existing adult studies before adding an age version. Keep the youth proposal. Use thirty for accession at Hebron and avoid assigning that exact age to earlier scenes.",
+      "decision": "Compare with existing adult studies before adding an age version. Keep the youth proposal. Use thirty for accession at Hebron and avoid assigning that exact age to earlier scenes. Treat the portrait as a continuity reference in 2 Samuel 3–4. Leave the precise year of each event open.",
       "prompt": "Paint David at thirty at the beginning of his reign in Hebron. Preserve the youth study’s ruddy complexion, clear brown eyes, gently rounded lids, full lower lip, rounded chin and dark wavy hair. Mature the cheeks and jaw subtly, with a short dark beard that leaves the chin shape legible. Give the face a listening expression, direct eye contact and a level head. A plain linen neck and restrained earth-red mantle suggest the change in responsibility. No ornate crown, harp, armour, inscription or landscape. Head and shoulders at eye level in rich transparent watercolor with fine engraved pen lines, warm ivory ground and a quiet pale earth wash. Beard and mantle are proposed design choices."
     },
     {
@@ -215,11 +215,13 @@
       "name": "David at the beginning of the Jerusalem reign",
       "stage": "early-jerusalem",
       "evidence": [
-        "2 Samuel 5:3-5",
         "2 Samuel 5:9-12",
-        "1 Chronicles 3:4"
+        "1 Chronicles 3:4",
+        "2 Samuel 5:1-5",
+        "1 Chronicles 11:1-3",
+        "1 Chronicles 12:38-40"
       ],
-      "decision": "Use a later stage than accession at thirty. Compare the existing proposed adult sequence before admitting another version. Do not assign the exact same age to every event in this chapter.",
+      "decision": "Use a later stage than accession at thirty. Compare the existing proposed adult sequence before admitting another version. Do not assign the exact same age to every event in this chapter. At Hebron use this study for the covenant with all Israel after the reign over Judah. Keep the setting at Hebron.",
       "prompt": "Use the mature Hebron likeness as the starting point. Retain the ruddy skin, rounded chin, full lower lip, brown eyes with rounded upper lids and dark wavy hair. Show the passage of several years through a fuller neatly tended beard and light creases beside the eyes. A woven deep blue mantle over a fine ivory tunic, no crown or weapon. Calm direct gaze in a frontal head-and-shoulders portrait. Rich watercolor with fine engraved pen lines and warm paper texture, no text. Costume and grooming are proposed design choices."
     },
     {
@@ -956,7 +958,9 @@
         "Psalms 132:1-5",
         "Psalms 142:1",
         "Psalms 63:1",
-        "Psalms 89:19-20"
+        "Psalms 89:19-20",
+        "1 Chronicles 2:15",
+        "1 Chronicles 3:1-9"
       ],
       "decision": "Continuity study for undated adult portrayals only. Do not infer a reign or exact age from a heading. Reuse a compatible approved study after review.",
       "prompt": "Preserve the established David face, ruddy complexion and eye shape, with a natural adult beard and an attentive, prayerful expression. Plain undyed wool mantle, no crown, weapon, inscription or location cues. Fully clothed frontal head and shoulders in rich translucent watercolor and fine engraved ink on warm ivory paper."
@@ -6037,8 +6041,7 @@
     },
     "1-chronicles": {
       "David": {
-        "2-3": "age-30",
-        "11-12": "age-30"
+        "2-3": "adult-undated"
       },
       "DavidFugitive": {
         "11-12": "young-adult"
