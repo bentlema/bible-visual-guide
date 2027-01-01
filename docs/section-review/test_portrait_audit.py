@@ -321,14 +321,14 @@ class ParallelRegisters(unittest.TestCase):
         studies = {(x["id"], x["stage"]) for x in family["proposals"]}
         holds = review.stage_holds(family, ids, studies)
         expected = {
-            ("judges", "16:15-22", "judges/samson"): ["primary", captivity"],
-            ("2-kings", "21:1-9", "2-kings/manasseh-son-of-hezekiah"): ["primary", adult"],
-            ("2-chronicles", "24:1-3", "2-kings/joash-son-of-ahaziah"): ["primary", adult"],
-            ("2-chronicles", "33:1-9", "2-kings/manasseh-son-of-hezekiah"): ["primary", adult"],
-            ("2-chronicles", "34:1-7", "1-kings/josiah-king-of-judah"): ["primary", youth"],
-            ("acts", "7:9-16", "genesis/joseph"): ["youth", primary"],
-            ("acts", "7:17-29", "exodus/moses"): ["infant", age-40"],
-            ("acts", "22:1-5", "acts/paul-of-tarsus"): ["student", mature-ministry"],
+            ("judges", "16:15-22", "judges/samson"): ["primary", "captivity"],
+            ("2-kings", "21:1-9", "2-kings/manasseh-son-of-hezekiah"): ["primary", "adult"],
+            ("2-chronicles", "24:1-3", "2-kings/joash-son-of-ahaziah"): ["primary", "adult"],
+            ("2-chronicles", "33:1-9", "2-kings/manasseh-son-of-hezekiah"): ["primary", "adult"],
+            ("2-chronicles", "34:1-7", "1-kings/josiah-king-of-judah"): ["primary", "youth"],
+            ("acts", "7:9-16", "genesis/joseph"): ["youth", "primary"],
+            ("acts", "7:17-29", "exodus/moses"): ["infant", "age-40"],
+            ("acts", "22:1-5", "acts/paul-of-tarsus"): ["student", "mature-ministry"],
         }
         parallels = {
             ("2-kings", "8:25-29"): ("AhaziahSouth", "age-22"),
