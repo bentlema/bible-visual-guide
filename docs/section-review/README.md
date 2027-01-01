@@ -1,5 +1,14 @@
 # Section review through Revelation
 
+## 1–3 John and Jude · Editorial checkpoint
+
+[1 John](1-john.txt) has 26 drafts covering 105 verses. [2 John](2-john.txt) has five covering 13. [3 John](3-john.txt) has five covering 14. [Jude](jude.txt) has ten covering 25. Three selected cast matches, seven tracked holds and thirty-six unassigned illustrations. Review 1 John 3:11–15, Jude 1:11 and Jude 1:14–16 first.
+
+* Genesis 4:8 identifies Abel in 1 John 3:12. Keep both lists of witnesses in the pinned KJV text at 5:6–8. No proposed human portraits for the Father or Spirit.
+* Keep the elder and addressees in 2 John unnamed. Record the address to the lady and her children in verse 1 and the greeting from her sister’s children in verse 13 without forcing a literal family tree or a congregational interpretation. The picker uses Christ in 1:3,7 directly. Keep the Gospel distinct from the numbered letters.
+* Retain Gaius and Demetrius in 3 John separately from namesakes. The letter reports Diotrephes’ conduct and commends Demetrius without establishing a meeting or completed visit.
+* Cases 33 and 34 distinguish the stated brotherhood from its possible mapping to Matthew 13:55 and the probable link of Michael to Daniel 10:13,21 and 12:1. No automatic ancestry. Jude 1:11 recalls Core of Numbers 16. Genesis 5:1–24 gives the inclusive count to Jared’s son Enoch. Compare Cain’s son in Genesis 4:17 before any identity change.
+
 ## James and Peter · Editorial checkpoint
 
 [James](james.txt) has 29 drafts covering 108 verses. [1 Peter](1-peter.txt) has 26 covering 105. [2 Peter](2-peter.txt) has 18 covering 61. Seven selected cast matches, nine tracked holds and fifty-seven unassigned illustrations. Review James 2:21–24 and 2:25–26, 1 Peter 3:1–6 and 3:18–22, and 2 Peter 2:4–5, 2:6–9 and 2:15–16 first.
