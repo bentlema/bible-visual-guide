@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Align eight Genesis and Chronicles scenes with the reviewed family registers · January 1, 2027
+
+[Branch review](../section-review/portrait-audit.md#genesis-and-chronicles-branch-review) preserves variant spellings and the Timna and Korah holds. Terraform #151 and #152 add 210 links. In-memory comparison with the saved roster found 5,738 visible links, 22 held and 1,207 recorded sibling or twin pairs without duplicates or parent-chain overlap. GitHub CI provides test validation while the local executor is offline. No approvals, deployment or rendering.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile nine Genesis sibling groups and six scene drafts · January 1, 2027
 
 [Genesis sibling review](../section-review/portrait-audit.md#genesis-sibling-review) preserves separate maternal branches and adds four approved portrait references. Terraform #150 records 265 sibling pairs. The offline projection found 997 sibling or twin pairs without duplicates or parent-chain conflicts. Verified 82 Guide tests and 83 relationship tests. No approvals, renders or deployment.
