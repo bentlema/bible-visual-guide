@@ -2621,5 +2621,20 @@
   ["John 12:1-8", "recalls", "John 11:1-6"],
   ["Matthew 26:17-25", "recalls", "Exodus 12:1-14"],
   ["Mark 14:10-16", "recalls", "Exodus 12:1-14"],
-  ["Luke 22:7-13", "recalls", "Exodus 12:1-14"]
+  ["Luke 22:7-13", "recalls", "Exodus 12:1-14"],
+  ["Matthew 26:26-30", "continues", "Matthew 26:17-25"],
+  ["Matthew 26:31-35", "continues", "Matthew 26:26-30"],
+  ["Matthew 26:36-46", "continues", "Matthew 26:31-35"],
+  ["Mark 14:27-31", "continues", "Mark 14:17-26"],
+  ["Mark 14:32-42", "continues", "Mark 14:27-31"],
+  ["Luke 22:24-30", "continues", "Luke 22:14-23"],
+  ["Luke 22:31-38", "continues", "Luke 22:24-30"],
+  ["Luke 22:39-46", "continues", "Luke 22:31-38"],
+  ["John 13:1-11", "continues", "John 12:44-50"],
+  ["John 13:12-20", "continues", "John 13:1-11"],
+  ["John 13:21-30", "continues", "John 13:12-20"],
+  ["John 13:31-38", "continues", "John 13:21-30"],
+  ["John 14:1-7", "continues", "John 13:31-38"],
+  ["Luke 22:31-38", "recalls", "Luke 9:1-9"],
+  ["Luke 22:31-38", "recalls", "Luke 10:1-12"]
 ]
