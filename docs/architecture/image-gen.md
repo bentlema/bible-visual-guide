@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review John and Acts across parallel testimony and reported events · January 1, 2027
+
+[John and Acts](../section-review/john-acts-review.md) cover 243 drafts and 1,886 verses. Prioritize the three matching recollections in Acts 7. Eight conditional studies and nine proposals remain outside production. Dashboard #90 and #91 add five links. Continue in Romans and check the age-specific need in 4:19. No deployment or new approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Mark and Luke’s parallel witnesses and genealogy · January 1, 2027
 
 [Mark and Luke](../section-review/mark-luke-review.md) cover 233 drafts and 1,829 verses. Prioritize Luke 3:34–35 and 3:37–38. Five conditional studies and eight proposed links await review. Dashboard #88 and #89 expand Gospel citations without changing the link count. Continue with John. No approval or deployment.

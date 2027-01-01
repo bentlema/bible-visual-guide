@@ -1783,6 +1783,110 @@
       ],
       "decision": "Compare Matthew 9:32–34 and 12:22–24. Hold for identity review and do not add blindness to Luke.",
       "prompt": "Adult man with dark hair, a narrow face and an earth-brown tunic. Quiet amazement, lips just parted. Single fully clothed frontal subject at eye level with direct gaze. Rich watercolor over fine engraved ink on ivory paper. No text or props. Appearance is an artistic choice."
+    },
+    {
+      "id": "john/second-hearer-with-andrew",
+      "name": "Other disciple of John who followed Jesus with Andrew",
+      "stage": "identity-review",
+      "evidence": [
+        "John 1:35-40"
+      ],
+      "reconciles": [
+        "question/john-other-disciple-of-john-who-followed-jesus-with-andrew"
+      ],
+      "decision": "Unidentified companion role only. No cross-scene reuse as a named apostle.",
+      "prompt": "Young adult man with dark waves of hair and an attentive expression. Sun-faded olive mantle and natural flax tunic. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor over fine engraved ink on ivory paper, no lettering. Age and appearance are artistic choices."
+    },
+    {
+      "id": "john/daughter-implied-by-in-law-term",
+      "name": "Daughter of Annas implied by the relationship to Caiaphas",
+      "stage": "identity-review",
+      "evidence": [
+        "John 18:13"
+      ],
+      "reconciles": [
+        "question/john-daughter-of-annas-implied-by-the-relationship-to-caiaphas"
+      ],
+      "decision": "Inferred relationship placeholder only. No appearance, no automatic ancestry and no production portrait request.",
+      "prompt": "Adult woman with a muted plum head covering, dark brows and a plain pale mantle. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor over fine engraved ink on ivory paper, no lettering. Age and appearance are artistic choices."
+    },
+    {
+      "id": "john/disciple-at-palace-door",
+      "name": "Disciple known to the high priest",
+      "stage": "identity-review",
+      "evidence": [
+        "John 18:15-16"
+      ],
+      "reconciles": [
+        "question/john-disciple-known-to-the-high-priest"
+      ],
+      "decision": "Do not assign the face of John son of Zebedee or the beloved disciple. Use the doorway to obscure the face pending review.",
+      "prompt": "Adult man with a narrow jaw, dark eyes and a close beard, wearing an ochre mantle folded over one shoulder. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor over fine engraved ink on ivory paper, no lettering. Age and appearance are artistic choices."
+    },
+    {
+      "id": "john/sister-reference-at-cross",
+      "name": "Sister of the mother of Jesus",
+      "stage": "identity-review",
+      "evidence": [
+        "John 19:25"
+      ],
+      "reconciles": [
+        "question/john-sister-of-the-mother-of-jesus"
+      ],
+      "decision": "Role reference only. Do not infer another visible woman, identify her as Salome or decide the apposition to Mary of Cleophas.",
+      "prompt": "Mature woman with a dark blue linen veil and warm grey cloak. Restrained grief, softly lit face. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor over fine engraved ink on ivory paper, no lettering. Age and appearance are artistic choices."
+    },
+    {
+      "id": "acts/high-priest-at-apostles-hearing",
+      "name": "High priest who confronted the apostles",
+      "stage": "identity-review",
+      "evidence": [
+        "Acts 5:17-28"
+      ],
+      "reconciles": [
+        "question/acts-high-priest-who-confronted-the-apostles"
+      ],
+      "decision": "Check the office before binding an earlier priest. The title alone cannot establish all holders.",
+      "prompt": "Mature man with a broad silver beard, dark eyes and restrained indignation. Fine pale linen and a simple head covering. Single fully clothed frontal portrait with direct gaze, eye level, rich watercolor over fine engraved ink on warm ivory paper. No lettering. All unspecified features are artistic proposals."
+    },
+    {
+      "id": "acts/james-to-be-told",
+      "name": "James receiving the report of Peter’s escape",
+      "stage": "identity-review",
+      "evidence": [
+        "Acts 12:17"
+      ],
+      "reconciles": [
+        "question/acts-james-receiving-the-report-of-peters-escape"
+      ],
+      "decision": "Keep distinct from the James killed earlier in the chapter. Reconcile with James in the Gospel and epistle records.",
+      "prompt": "Adult man with a narrow beard, dark brows and a warm brown wool mantle. Single fully clothed frontal portrait with direct gaze, eye level, rich watercolor over fine engraved ink on warm ivory paper. No lettering. All unspecified features are artistic proposals."
+    },
+    {
+      "id": "acts/macedonian-in-night-vision",
+      "name": "Man of Macedonia in Paul’s vision",
+      "stage": "vision",
+      "evidence": [
+        "Acts 16:9"
+      ],
+      "reconciles": [
+        "question/acts-man-of-macedonia-in-pauls-vision"
+      ],
+      "decision": "A vision in the night. Resolve treatment separately from the historical figures.",
+      "prompt": "Adult man leaning slightly toward the viewer with an earnest appeal. Plain grey travelling cloak. Cool reflected night light. No national emblems. Single fully clothed frontal portrait with direct gaze, eye level, rich watercolor over fine engraved ink on warm ivory paper. No lettering. All unspecified features are artistic proposals."
+    },
+    {
+      "id": "acts/high-priest-before-festus",
+      "name": "High priest at the beginning of Festus’s governorship",
+      "stage": "identity-review",
+      "evidence": [
+        "Acts 25:2"
+      ],
+      "reconciles": [
+        "question/acts-high-priest-at-the-beginning-of-festuss-governorship"
+      ],
+      "decision": "Do not assume the same priest across proceedings.",
+      "prompt": "Older man with a long greying beard, close-set eyes and ivory linen edged in dark blue. Single fully clothed frontal portrait with direct gaze, eye level, rich watercolor over fine engraved ink on warm ivory paper. No lettering. All unspecified features are artistic proposals."
     }
   ],
   "people": {
@@ -3226,7 +3330,15 @@
     "JosesMaryMr": "mark/joses-son-of-mary",
     "TombYouthMr": "mark/young-man-in-white-at-sepulchre",
     "JamesOfJudasLu": "luke/james-in-judas-designation",
-    "SpeakerLu": "luke/man-speaking-after-deliverance"
+    "SpeakerLu": "luke/man-speaking-after-deliverance",
+    "HearerJoh": "john/second-hearer-with-andrew",
+    "DaughterAnnasJoh": "john/daughter-implied-by-in-law-term",
+    "KnownJoh": "john/disciple-at-palace-door",
+    "SisterMaryJoh": "john/sister-reference-at-cross",
+    "PriestCouncilAc": "acts/high-priest-at-apostles-hearing",
+    "JamesReportAc": "acts/james-to-be-told",
+    "VisionManAc": "acts/macedonian-in-night-vision",
+    "PriestFestusAc": "acts/high-priest-before-festus"
   },
   "columns": [
     "subject",
@@ -4452,6 +4564,60 @@
       "delivered",
       "SpeakerLu",
       "Luke 11:14"
+    ],
+    [
+      "HearerJoh",
+      "heard",
+      "BaptistMt",
+      "John 1:35-40"
+    ],
+    [
+      "HearerJoh",
+      "followed",
+      "JesusChristMt",
+      "John 1:37-40"
+    ],
+    [
+      "KnownJoh",
+      "followed",
+      "JesusChristMt",
+      "John 18:15"
+    ],
+    [
+      "KnownJoh",
+      "addressed",
+      "DoorKeeperJoh",
+      "John 18:16"
+    ],
+    [
+      "KnownJoh",
+      "brought_inside",
+      "PeterMt",
+      "John 18:16"
+    ],
+    [
+      "SisterMaryJoh",
+      "sibling_of",
+      "MaryMt",
+      "John 19:25"
+    ],
+    [
+      "VisionManAc",
+      "addressed",
+      "PaulOfTarsusAc21",
+      "Acts 16:9"
+    ],
+    [
+      "PriestFestusAc",
+      "accused",
+      "PaulOfTarsusAc21",
+      "Acts 25:2"
+    ],
+    [
+      "PriestFestusAc",
+      "addressed",
+      "PorciusFestusGovernorAc109",
+      "Acts 25:2-3"
     ]
   ],
   "scene_reviews": {
@@ -4972,6 +5138,12 @@
       },
       "OtherJudasJoh": {
         "14": "identity-review"
+      },
+      "HearerJoh": {
+        "1": "identity-review"
+      },
+      "KnownJoh": {
+        "18": "identity-review"
       }
     },
     "acts": {
@@ -4995,6 +5167,15 @@
       },
       "SaulStudentAc": {
         "22": "student"
+      },
+      "PriestCouncilAc": {
+        "5": "identity-review"
+      },
+      "VisionManAc": {
+        "16": "vision"
+      },
+      "PriestFestusAc": {
+        "25": "identity-review"
       }
     },
     "hebrews": {

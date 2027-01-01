@@ -1,8 +1,8 @@
 # Relationship reconciliation · January 1, 2027
 
-Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 11216a53](https://github.com/bentlema/terraform/tree/11216a531e67dcda9ce8a9bdf806664421b67f6b/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
+Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 5a0f831b](https://github.com/bentlema/terraform/tree/5a0f831be8b92e4db477fa8cdea64bf89cbdfc20/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
 
-Of 203 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 133 depends on at least one of 85 IDs missing from the private roster. All 85 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
+Of 212 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 142 depends on at least one of 90 IDs missing from the private roster. All 90 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
 
 Match by fully qualified IDs after expanding the book prefix. Accept reversed direction only for spouse and sibling pairs. Compare the type separately from the uncertainty marker. Evidence may come from an earlier book. A matching type does not independently confirm a claim. The last column gives the reader citation or missing endpoint IDs.
 
@@ -211,3 +211,12 @@ Match by fully qualified IDs after expanding the book prefix. Accept reversed di
 | Mark 2:14 | JesusChristMt | called_to_follow | LeviCallMr | `mark/levi-at-receipt-of-custom` |
 | Luke 6:16 | JudasJamesLu | sibling_of | JamesOfJudasLu | `luke/judas-of-james`, `luke/james-in-judas-designation` |
 | Luke 11:14 | JesusChristMt | delivered | SpeakerLu | `luke/man-speaking-after-deliverance` |
+| John 1:35-40 | HearerJoh | heard | BaptistMt | `john/second-hearer-with-andrew` |
+| John 1:37-40 | HearerJoh | followed | JesusChristMt | `john/second-hearer-with-andrew` |
+| John 18:15 | KnownJoh | followed | JesusChristMt | `john/disciple-at-palace-door` |
+| John 18:16 | KnownJoh | addressed | DoorKeeperJoh | `john/disciple-at-palace-door` |
+| John 18:16 | KnownJoh | brought_inside | PeterMt | `john/disciple-at-palace-door` |
+| John 19:25 | SisterMaryJoh | sibling_of | MaryMt | `john/sister-reference-at-cross` |
+| Acts 16:9 | VisionManAc | addressed | PaulOfTarsusAc21 | `acts/macedonian-in-night-vision` |
+| Acts 25:2 | PriestFestusAc | accused | PaulOfTarsusAc21 | `acts/high-priest-before-festus` |
+| Acts 25:2-3 | PriestFestusAc | addressed | PorciusFestusGovernorAc109 | `acts/high-priest-before-festus` |
