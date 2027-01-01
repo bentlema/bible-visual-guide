@@ -1,5 +1,34 @@
 # A queue for each step of image production
 
+## Portrait comparisons · December 31, 2026
+
+The owner dashboard compares versions within each character, life stage and portrait slot. Two independent selectors default to the earliest available and preferred versions. Expand Revision history for the decision and authority, or filter the archive to Multiple versions. The reader checks the current catalog for every image request. A historical version never grants approval.
+
+Both inventories yielded 624 versions across 611 approved base portraits, nine imported historical entries, one escalated predecessor linked by verified digest and three approved revisions. Samson’s v001 stays escalated. All three v002 portraits remain preferred. Verified the six family PNG digests by replay and tested selection and filtering. Keep held entries out of the viewer.
+
+Diagram review — Traced the two new read paths from the authenticated reader to individual originals and ledger-pinned final images. The existing production, overview and worker diagrams remain accurate for rendering. No queue, approval writer or release flow changed.
+
+```mermaid
+flowchart TD
+  A[Owner session] --> B[Verified inventory]
+  B --> C[Individual archive]
+  B --> D[Job and hold checks]
+  D --> E[Versioned final]
+  B --> F[Approved revisions]
+  C --> G[Verify digest]
+  E --> G
+  F --> G
+  G --> H[Comparison and history]
+```
+
+[Private viewer implementation](https://github.com/bentlema/terraform/tree/a0142dc2a2b8f46b31f3176fa6e1ae7e7841c6f7/aws/portrait-dashboard)
+
+### Navigation roadmap
+
+- Build a family tree with clickable portrait thumbnails linked to stable character IDs. Distinguish attested relationships from uncertain ones and handle missing portraits. Pilot with Samson and his parents.
+- When scene generation begins, index character appearances by scene ID, role and exact portrait revision. Link a character to every rendered scene and each scene back to its cast. Preserve historical scene references when the preferred portrait changes.
+
+Track both in [dashboard issue #73](https://github.com/bentlema/bible-visual-guide/issues/73).
 ## Private portrait dashboard · December 31, 2026
 
 The read-only viewer opens to Samson and his parents. Switch inventories, search entries or enlarge an approved revision. While visible the page checks for new snapshots every minute and on return. Changes still depend on the existing inventory refresh worker. Only approved revisions have previews. Historical entries remain searchable.
