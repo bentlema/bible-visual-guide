@@ -52,11 +52,11 @@ The parallel lettering check verifies eight matching names and one local variant
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,083 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 142 distinct people.
+Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,082 have just one outstanding identity. In 668 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 668 sections involve 142 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
-| Jesus Christ | 207 | Owner review only. Preserve separate newborn and childhood studies. |
+| Jesus Christ | 205 | Owner review only. Preserve separate newborn and childhood studies. |
 | Ezekiel | 35 | Check prophetic signs and appearances within visions. |
 | Solomon | 30 | Separate accession from mature reign. |
 | Jeremiah | 29 | Check undated scenes before assigning the call or later ministry. |
@@ -684,7 +684,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 85 scene connections separately from the 6,530 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 151 scene connections separately from the 6,530 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 

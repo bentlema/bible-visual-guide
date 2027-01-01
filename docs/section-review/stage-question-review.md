@@ -62,7 +62,7 @@ The nine sections below each use multiple cast tokens for one identity. The read
 
 The new studies cover 154 mature Paul appearances, 14 later prisoner appearances, ten mature Solomon appearances, ten later Ezekiel appearances and three vision sections in Revelation. They are relative visual treatments. The prisoner choice does not equate two imprisonments. Speaker and recollection can require separate ages even when the reader lists one identity. In Acts 22 and 26 keep the younger Saul inside recollections and the mature speaker at the hearing.
 
-The original stage review removed 90 of 740 sections from the single-primary shortlist. Later cast changes brought that shortlist to 670. Restoring the father and son in Matthew 17:14–21 alongside Jesus reduces it to 669. The current snapshot contains 645 matched, 2,213 held and 1,976 unassigned drafts. Of those held, 892 have one or more stage or identity studies. None of these counts grants permission to generate.
+The original stage review removed 90 of 740 sections from the single-primary shortlist. Later cast changes brought that shortlist to 670. Restoring the father and son in Matthew 17:14–21 alongside Jesus reduces it to 669. Adding the owner and heir in Luke 20:9–19 brings it to 668, including 205 awaiting Jesus alone. The current snapshot contains 645 matched, 2,213 held and 1,976 unassigned drafts. Of those held, 892 have one or more stage or identity studies. None of these counts grants permission to generate.
 
 ## Question register
 

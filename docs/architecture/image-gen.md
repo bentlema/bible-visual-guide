@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace the Jerusalem accounts and distinguish vineyard roles · January 1, 2027
+
+[Jerusalem comparisons](../section-review/scene-links.md) add 66 links. Luke 20 shares the owner and heir while keeping servant identities open. Regression checks cover the vineyard and Jericho. Recounted 668 single-person candidates including 205 awaiting Jesus alone. All 302 directions passed simulated button checks. No render, approval or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Compare Gospel accounts and restore the father and son in Matthew 17 · January 1, 2027
 
 [Gospel parallels](../section-review/scene-links.md) add 41 connections. Separate the meals and retain account-specific details. Matthew 17 now shares the unnamed father and son with Mark and Luke. This reduces single-person prompt candidates from 670 to 669. All 170 related-scene buttons passed a simulated DOM test. No approvals, rendering or deployment.
