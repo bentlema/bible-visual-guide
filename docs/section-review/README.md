@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Instruction review](portrait-audit.md) — Keep illustrative roles separate from the named recipients. Preserve the two covenant sequences in their own order.
+
 [Bread and witnesses](portrait-audit.md) — Distinguish twelve baskets from seven and preserve the unnamed witness across John’s account.
 
 [Fishing accounts](portrait-audit.md) — Keep unnamed companions unresolved. Preserve the seven disciples at Tiberias and distinguish the two requests for places of honour.
@@ -56,7 +58,7 @@
 
 [Private reader export](scene-treatments.md) includes treatment labels. Use the compatible [packaging script](https://github.com/bentlema/terraform/pull/111) for new exports.
 
-[Scene treatments](scene-treatments.md) cover all 2,026 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
+[Scene treatments](scene-treatments.md) cover all 1,987 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
 
 [Prophetic review](scene-treatments.md) covers the Old Testament. Keep the three Ezekiel studies conditional.
 
