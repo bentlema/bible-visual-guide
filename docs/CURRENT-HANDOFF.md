@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Trace 187 sections from Proverbs through Song of Solomon · December 31, 2026
+
+The [section register](section-review/README.md) covers 20 books from Leviticus through Song of Solomon, 589 chapters, 14,909 verses and 2,165 scene drafts. The new ranges matched every pinned KJV reference in order in memory. Fourteen sections carry provisional cast and 173 have no assigned portrait. Full Python and browser reruns remain pending. [Reader PR 47](https://github.com/bentlema/terraform/pull/47) merged with 13 new links and review 17 after correcting duplicate ancestry. Deployment awaits Terraform adoption. No new renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Add 408 Psalms scene drafts and hold undated David studies for review · December 31, 2026
 
 The [section register](section-review/README.md) now covers 17 books from Leviticus through Psalms, 538 chapters, 13,655 verses and 1,978 drafts. In-memory checks confirmed exact ordered coverage of 2,461 Psalm verses and all 22 Psalm 119 stanza labels and ranges. Rechecked cast against the private 612-approval projection. Full Python and browser reruns remain pending. [Reader PR 46](https://github.com/bentlema/terraform/pull/46) merged with contextual links. Deployment awaits Terraform adoption. No renders or approvals.
