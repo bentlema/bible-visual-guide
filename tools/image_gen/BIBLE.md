@@ -102,7 +102,7 @@ The [remaining rosters](../../art-direction/character-registry/intake/README.md#
 
 ## Frontal reference portraits
 
-The [current art direction](../../docs/architecture/decisions.md#frontal-reference-portraits) applies to new Guide portraits. The request builder sets `metadata.portrait_view` to `front-direct-v1`. It replaces the old composition so a profile or a lowered gaze cannot compete with the frontal direction. Include expression and identifying features in the subject brief. Keep pose and gaze out of the other fields. Use `replay_frozen=True` only to reconstruct Kenaz and the original Judges rosters for verification.
+The [current art direction](../../docs/architecture/decisions.md#frontal-reference-portraits) applies to new Guide portraits. The request builder sets `metadata.portrait_view` to `front-direct-v1`. It replaces the old composition so a profile or a lowered gaze cannot compete with the frontal direction. Include identifying features in the subject brief. Mark limited reference portraits to a slight smirk, subtle grin, gentle smile or focused intensity. Use a closed mouth with relaxed lips and no teeth. Verify head alignment, direct eye contact and expression independently at full size. Revise open or hanging jaws, large smiles, anger, scowls and exaggerated expressions. Escalate uncertain readings. Apply to new work and corrections. Retain existing decisions and historical versions. Narrative scenes may show speech and emotion appropriate to the passage. Keep pose and gaze out of the other fields. Use `replay_frozen=True` only to reconstruct Kenaz and the original Judges rosters for verification.
 
 To inspect the six deferred Judges drafts offline, choose an unused output directory under the private work area.
 

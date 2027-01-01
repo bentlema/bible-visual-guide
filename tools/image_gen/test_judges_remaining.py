@@ -53,9 +53,13 @@ class RemainingJudges(unittest.TestCase):
             self.assertEqual(item["metadata"]["portrait_view"], "front-direct-v1")
             self.assertIn("face straight toward the viewer", item["prompt"])
             self.assertIn("Both eyes look directly at the viewer", item["prompt"])
+            for cue in ("slight smirk", "subtle grin", "gentle smile", "focused, intense look",
+                        "mouth closed", "no visible teeth", "broad smiles", "anger"):
+                self.assertIn(cue, item["prompt"])
             self.assertNotIn(b["composition"], item["prompt"])
             self.assertEqual(b, saved)
             replay = r.portrait(*args, replay_frozen=True)
+            self.assertNotIn(r.j.guide.FRONT_VIEW, replay["prompt"])
             self.assertIn(b["composition"], replay["prompt"])
             self.assertNotIn("portrait_view", replay["metadata"])
             self.assertEqual(

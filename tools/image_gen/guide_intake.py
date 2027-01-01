@@ -28,8 +28,12 @@ FRONT_VIEW = (
     "At eye level, center the whole face straight toward the viewer. "
     "Keep the head upright, chin level and nose centered, with both cheeks and "
     "both eyes clearly visible. Both eyes look directly at the viewer with natural "
-    "eye contact. Preserve individual asymmetry and expression. Let the shoulders "
-    "relax while the face stays square to the viewer."
+    "eye contact. Preserve individual asymmetry. Relax the shoulders. "
+    "For this reference portrait override any other expression cues, including "
+    "those in family images. Choose exactly one restrained expression: a slight "
+    "smirk, a subtle grin, a gentle smile, or a focused, intense look with a "
+    "relaxed brow. Keep the mouth closed, lips lightly together, no visible teeth. "
+    "Avoid broad smiles, laughter, anger, scowls and exaggerated expressions."
 )
 
 
@@ -73,7 +77,7 @@ def family_direction(identity, version, cues):
 
 
 def front_subject(text):
-    """Preserve the emotion in older briefs while removing directional cues."""
+    """Remove directional conflicts before applying the reference expression rule."""
     text = text.replace("Her lowered eyes are bright", "Her eyes are bright")
     text = text.replace("as she watches for a returning chariot", "as she awaits a returning chariot")
     text = text.replace("small dark eyes and slightly lifted chin", "small dark eyes and firm mouth")

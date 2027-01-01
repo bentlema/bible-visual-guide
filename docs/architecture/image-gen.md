@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Reference portrait expressions · January 1, 2027
+
+Mark limited reference portraits to a slight smirk, subtle grin, gentle smile or focused intensity. Use a closed mouth with relaxed lips and no teeth. Verify head alignment, direct eye contact and expression independently at full size. Revise open or hanging jaws, large smiles, anger, scowls and exaggerated expressions. Escalate uncertain readings. Apply to new work and corrections. Retain existing decisions and historical versions. Narrative scenes may show speech and emotion appropriate to the passage.
+
+All 16 pinned requests on Judges 04 and 05 lacked the newer frontal marker. Rebuild future requests from source and refresh digests before release. Never replay a historical job as a correction. The nine open gaze corrections also require this expression check.
+
+Diagram review — The existing intake and review steps in the image generation diagrams carry the new direction. No routing or approval changes.
+
 ## Judges owner readback · January 1, 2027
 
 A consistent DynamoDB read verified all 16 owner decisions on Judges 04 and 05 against the batch rosters, job final versions, image hashes, attestation, timestamp and sheet proof fields. Six approvals and ten revision requests supersede delegated findings for those versions. The other four sheets were pending at this checkpoint. No production promotion or rendering occurred. The first live owner save is confirmed.
