@@ -12,6 +12,43 @@ import bible_prompts as bible
 
 
 class ResearchTests(unittest.TestCase):
+    def test_disputed_fathers_do_not_shape_second_samuel_portraits(self):
+        def person(slug):
+            return {
+                "id": "2-samuel/" + slug,
+                "name": slug.title(),
+                "stage": "adult",
+                "kind": "named",
+                "ref": "2Sa 3:2",
+                "detail": "A narrow chin and straight eyebrows.",
+                "note": "Preserve this editorial note.",
+                "family": {"father": ["book/parent", "2Sa 3:2"]},
+            }
+
+        books = {"2Sa": {"name": "2 Samuel"}, "1Ch": {"name": "1 Chronicles"}}
+        for slug in ("ittai", "adino", "paarai", "bani-2-samuel-23-36"):
+            with self.subTest(slug=slug):
+                row = person(slug)
+                original = deepcopy(row)
+                self.assertIn("father", row["family"])
+                draft = bible.brief(row, row, row, books)
+                bible.suggest_stages({"frontal": draft}, {})
+                self.assertEqual(row, original)
+                self.assertFalse(draft["parents"])
+                self.assertFalse(draft["artistic_weights"])
+                self.assertNotIn("family_references", draft)
+                self.assertNotIn("reference_stages", draft)
+                self.assertIn("1 Chronicles", draft["family_question"])
+                self.assertIn(row.get("note", ""), draft["editorial_note"])
+                neutral = bible.brief(row, dict(row, family={}), row, books)
+                self.assertEqual(draft["prompt"], neutral["prompt"])
+                digest = sha256(draft["prompt"].encode()).hexdigest()
+                self.assertEqual(digest, draft["prompt_sha256"])
+        row = person("amnon-davids-firstborn")
+        row["family"]["mother"] = ["book/mother", "2Sa 3:2"]
+        draft = bible.brief(row, row, row, books)
+        self.assertEqual(set(draft["parents"]), {"father", "mother"})
+
     def test_word_boundaries_and_unsupported_anchors(self):
         ref = {"Re 2:13": "even in those days wherein Antipas was my faithful martyr"}
         row = {

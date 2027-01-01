@@ -219,6 +219,25 @@ def direction(key, links):
     return guide.family_direction(key, 1, cues)
 
 
+# Keep parallel identifications in the research record, outside visual inheritance.
+PATERNITY_REVIEW = {
+    "2-samuel/ittai": (
+        "Distinguish the Gittite (2 Samuel 15:19) from Ribai's Benjamite son "
+        "(2 Samuel 23:29, 1 Chronicles 11:31)."
+    ),
+    "2-samuel/adino": (
+        "Compare 2 Samuel 23:8 with 1 Chronicles 11:11. "
+        "1 Chronicles 27:2 names Jashobeam as Zabdiel's son."
+    ),
+    "2-samuel/paarai": (
+        "2 Samuel 23:35 names Paarai. 1 Chronicles 11:37 names Naarai son of Ezbai."
+    ),
+    "2-samuel/bani-2-samuel-23-36": (
+        "2 Samuel 23:36 names Bani. 1 Chronicles 11:38 names Mibhar son of Haggeri."
+    ),
+}
+
+
 def brief(p, row, study, books, after=None):
     age = study["stage"]
     check(
@@ -231,7 +250,10 @@ def brief(p, row, study, books, after=None):
     )
     key = p["id"]
     # A second age uses the same person, never a second roll of likeness weights.
-    links = {} if after else row.get("family", {})
+    links = {} if after else dict(row.get("family", {}))
+    review = PATERNITY_REVIEW.get(key) if "father" in links else None
+    if review:
+        del links["father"]
     traits, weights = direction(key, links)
     label = p["name"].split(" · ")[0]
     subject = f"Paint one portrait of {label} as {AGES[age]}."
@@ -267,6 +289,9 @@ def brief(p, row, study, books, after=None):
         weights=weights,
     )
     result = target["frontal"]
+    if review:
+        result["family_question"] = review
+        result["note"] = "Hold paternal reference for identity review. No release is authorized."
     if links:
         result["family_references"] = {
             role: cite(v[1], books) for role, v in links.items()

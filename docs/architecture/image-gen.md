@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Exclude four disputed paternal references from new portrait drafts · January 1, 2027
+
+The compiler keeps the original 2 Samuel intake and editorial notes intact. For Ittai, Adino, Paarai and Bani it now records the disputed identification and removes the proposed father before deriving traits, weights and stage references. The regression test compares all four to independent prompts and checks Amnon retains both parents. Historical prompts and approved media are unchanged. Regenerate and reconcile private drafts separately before release. Continue with the remaining 2 Samuel passages and parallel genealogy checks.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile proposed reader links and 2 Samuel family evidence · January 1, 2027
 
 [Relationship comparison](../section-review/relationship-reconciliation.md) maps 70 of 166 proposals to reader source. The other 96 depend on 54 proposed IDs absent from the private roster. [2 Samuel review](../section-review/2-samuel-review.md) covers chapters 1–4 and checks 179 intake anchors and 41 proposed family references across the book. Next guard the portrait compiler against unresolved paternal references for Ittai, Adino, Paarai and Bani, then continue 5–24. Do not promote these matches to production. No prompt, media, ledger or deployment changes.
