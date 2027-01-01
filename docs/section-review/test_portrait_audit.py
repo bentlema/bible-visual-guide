@@ -186,6 +186,19 @@ class ParallelRegisters(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_stages(books, index, studies)
 
+    def test_stephens_account_reuses_exodus_cast(self):
+        import json
+        from portrait_audit import review
+        family = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        lines = (review.HERE / "acts.txt").read_text(encoding="utf8").splitlines()
+        def tokens(ref):
+            line = next(line for line in lines if line.startswith(ref + " "))
+            return line.split(" | ")[0].split()[1:]
+        self.assertEqual(tokens("7:17-29"),
+                         ["MosesInfantAc", "PharaohDaughterRescuerEx", "MosesFortyAc"])
+        self.assertEqual(tokens("7:44-50"), ["Joshua", "DavidLater", "Solomon"])
+        self.assertEqual(family["scene_reviews"]["acts"]["Joshua"]["7"], "mature-adult")
+
     def test_timnath_visits(self):
         samson = "judges/samson"
         father = "judges/manoah"

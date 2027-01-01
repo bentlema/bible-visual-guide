@@ -170,6 +170,12 @@ The [poetry review](scene-treatments.md) adds six casts with outstanding require
 
 ## Reader stage detail
 
-The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 855 sections have 928 held person appearances and 930 stage labels. These counts overlap the broader portrait holds.
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 855 sections have 929 held person appearances and 931 stage labels. These counts overlap the broader portrait holds.
 
 In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
+
+## Stephen’s account and the royal parallels
+
+- Acts 7:21 recalls the rescue and adoption in Exodus 2:5–10. Reuse the approved daughter of Pharaoh from that passage. Hebrews 11:24 recalls the family designation Moses declined. Keep adoption distinct from birth parentage.
+- The KJV reads “Jesus” in Acts 7:45. Stephen moves from Moses through entry into the land to David and Solomon. Joshua 1:1–2 places Joshua at the crossing and Joshua 18:1–3 connects him to the tabernacle at Shiloh. Retain the KJV wording and use Joshua’s entry-period study for the illustration. See [relationship evidence](https://github.com/bentlema/terraform/pull/114).
+- Compare the twelve-year-old Manasseh and the two courts in 2 Kings 21:1,5 and 2 Chronicles 33:1,5. The adult framing is an illustration choice. Neither account dates every act. In 2 Chronicles 34:1–3 distinguish Josiah’s age at accession from his eighth and twelfth years of rule. In 24:1–3 avoid collapsing Joash’s accession and later household into a single moment.
