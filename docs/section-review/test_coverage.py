@@ -11,6 +11,26 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_scene_links_use_real_sections_and_distinct_pairs(self):
+        books = {}
+        for book in review.CODES:
+            path = review.HERE / (book.lower().replace(" ", "-") + ".txt")
+            books[book] = []
+            for line in path.read_text(encoding="utf8").splitlines():
+                if " | " not in line:
+                    continue
+                chapter, span = line.split()[0].split(":")
+                bounds = span.split("-")
+                books[book].append((int(chapter), int(bounds[0]), int(bounds[-1])))
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertEqual(review.scene_links(books, links), links)
+        self.assertIn(["Judges 16:15-22", "recalls", "Judges 13:1-7"], links)
+        a, kind, b = links[0]
+        for bad in (None, [a], [[a, kind, a]], [links[0], [b, kind, a]],
+                    [[a, kind, "Exodus 12:1-99"]], [[a, "unknown", b]], [[a, kind, {}]]):
+            with self.subTest(bad=bad), self.assertRaises(ValueError):
+                review.scene_links(books, bad)
+
     def test_complete_citation_index(self):
         self.assertEqual(len(review.CODES), 66)
         self.assertEqual(len(set(review.CODES.values())), 66)

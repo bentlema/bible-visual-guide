@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Related passages](scene-links.md) documents the first 44 connections, evidence and compatible dashboard reader.
+
 [Petition and intercession review](portrait-audit.md) tracks the brothers’ requests, the locust warning and Pharaoh’s requests for prayer across Exodus 5–10.
 
 [Exodus review](portrait-audit.md) separates the midwives’ audiences, the maid and the sister at the river. [Moses’ life stages](stage-question-review.md) compare Exodus with Acts and Hebrews.
