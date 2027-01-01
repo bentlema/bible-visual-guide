@@ -75,6 +75,42 @@ class RouteTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_routes(self.questions, [{"reconciles": ["other"]}], self.register)
 
+class ParallelRegisters(unittest.TestCase):
+    def setUp(self):
+        import json
+        from pathlib import Path
+        from portrait_audit import review
+        root = Path(__file__).parent
+        names = {**review.CAST, **json.loads((root / "family-review.json").read_text(encoding="utf8"))["people"]}
+
+        def read(slug):
+            result = {}
+            for line in (root / (slug + ".txt")).read_text(encoding="utf8").splitlines():
+                if " | " in line:
+                    ref, *cast = line.split(" | ")[0].split()
+                    result[ref] = [names[key] for key in cast if key != "-"]
+            return result
+        self.gen = read("genesis")
+        self.chr = read("1-chronicles")
+
+    def test_two_hadads_and_same_order(self):
+        kings = self.gen["36:31-39"]
+        self.assertEqual(kings, self.chr["1:43-54"])
+        self.assertEqual(len(set(kings)), 8)
+        self.assertEqual(kings[3], "genesis/hadad-son-of-bedad")
+        self.assertEqual(kings[7], "genesis/hadar-king-of-edom")
+
+    def test_branches(self):
+        self.assertEqual(self.gen["10:1-5"], self.chr["1:5-7"])
+        self.assertEqual(self.gen["10:6-14"] + self.gen["10:15-20"][1:], self.chr["1:8-16"])
+        self.assertFalse({"genesis/kittim", "genesis/dodanim"} & set(self.chr["1:5-7"]))
+        shem = self.chr["1:17-27"]
+        self.assertFalse({"genesis/mash", "genesis/meshech", "genesis/obal",
+                          "genesis/nahor-brother-of-abraham"} & set(shem))
+        self.assertTrue(set(self.gen["11:10-26"]) <= set(shem))
+        self.assertEqual(shem.count("genesis/abraham"), 1)
+
+
 class NumbersContinuityTests(unittest.TestCase):
     def test_leaders_by_day_and_company(self):
         import json

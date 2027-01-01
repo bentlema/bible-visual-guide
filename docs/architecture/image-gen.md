@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Align Genesis and Chronicles portrait registers · January 1, 2027
+
+[Parallel registers](../section-review/portrait-audit.md) connect 52 additional selected identities across ten revised drafts. Reviewed against Genesis 10–11 and 36 and 1 Chronicles 1. Keep disputed spellings in lettering where identity remains open. Matched 576, held 2,134, unassigned 2,124. All 23 local tests passed. Reader evidence merged in bentlema/terraform#99 and #100. No production approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Follow the twelve princes through census, offerings and march · January 1, 2027
 
 [Portrait audit](../section-review/portrait-audit.md) compares inventory references to unassigned drafts. Ten revised sections include all twelve leaders, Joshua, the singers in Judges and two separate promise studies in Romans. 573 matched, 2,134 held, 2,127 unassigned. All 21 local tests passed. See bentlema/terraform#98 for the corresponding evidence. No rendering, approval changes or deployment.

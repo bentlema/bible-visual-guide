@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Parallel registers](portrait-audit.md) distinguish the two Edomite rulers, the elder Nahor and the unresolved Meshech and Ebal entries.
+
 [Cast audit](portrait-audit.md) now checks verse overlaps. Verify visible roles separately. Keep Sarah’s later years on hold in Romans 9.
 
 [Question findings](question-findings.md) covers all 180 cases. Primary verse checks do not settle disputed identifications.

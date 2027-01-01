@@ -15,15 +15,15 @@ From this directory run `python portrait_audit.py "$PCE" "$INVENTORY" "$READER_S
 | Of those, conditional editorial studies | 23 |
 | Of those, unresolved group or person readings without a study | 12 |
 | People with selected approved primaries | 612 |
-| Roster people in tracked cast | 1,263 |
-| Selected people in tracked cast | 224 |
-| Roster people without a cast token | 2,159 |
+| Roster people in tracked cast | 1,315 |
+| Selected people in tracked cast | 276 |
+| Roster people without a cast token | 2,107 |
 | Proposed cast IDs outside the roster | 78 |
 | Open inventory questions | 180 |
 | Questions explicitly referenced by a study | 73 |
 | Questions without that structured reference | 107 |
 
-See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 2,159 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
+See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 2,107 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
 
 ## All 35 missing prompts
 
@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 573 have matching tracked cast, 2,134 have holds and 2,127 lack individual tokens. Among held drafts, 1,025 have just one outstanding identity. In 650 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 650 sections involve 141 distinct people.
+Of 4,834 drafts, 576 have matching tracked cast, 2,134 have holds and 2,124 lack individual tokens. Among held drafts, 1,025 have just one outstanding identity. In 650 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 650 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -53,8 +53,21 @@ The section counts identify where to review first. Untracked cast, age, framing 
 
 ## Reference overlap in uncatalogued casts
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. Of 2,127 sections, 151 have selected primaries for all referenced IDs, 14 for some and 67 for none. Another 1,895 lack an exact anchor. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. Of 2,124 sections, 148 have selected primaries for all referenced IDs, 14 for some and 67 for none. Another 1,895 lack an exact anchor. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
 - Romans 9:6–13 uses separate recollections of Sara and Rebecca. Keep the age study for Sarah open. In Galatians 4:28–31 the youthful figures remain distant. In Jude 8–10 the reference to Moses does not call for a visible face.
+
+## Parallel portrait registers
+
+Ten draft sections use separate portrait plates for people from different generations. These are references for layout, never a single gathering. The revision brings 52 more selected identities into tracked casts.
+
+| Genesis | 1 Chronicles | Treatment |
+|---|---|---|
+| 10:1–5 | 1:5–7 | Match Gomer’s first son by father and surrounding names. Retain Ashkenaz and Ashchenaz locally. Keep Kittim and Dodanim in lettering. |
+| 10:6–20 | 1:8–16 | Preserve Phut/Put, Sabtah/Sabta and Sidon/Zidon in their respective accounts. Keep Raamah’s sons distinct from names elsewhere. |
+| 10:21–31 and 11:10–26 | 1:17–27 | Genesis supplies the explicit Aram heading. Leave Meshech in verse 17 without a face. Do not borrow Japheth’s son from verse 5 or force a match with Mash. Leave Ebal in verse 22 as text pending review alongside Obal. Match Salah/Shelah by Arphaxad and Eber. The Nahor before Terah is his father. |
+| 36:31–39 | 1:43–54 | Rehoboth identifies Saul/Shaul. The final ruler follows Baalhanan and shares Mehetabel and her family details across Pau/Pai. Retain Hadar/Hadad locally. Hadad son of Bedad is fourth. No paternal inference from succession. |
+
+The [family and succession update](https://github.com/bentlema/terraform/pull/99) and [Shem register update](https://github.com/bentlema/terraform/pull/100) preserve the existing endpoints and provisional links. Production publication remains separate.
