@@ -1,8 +1,8 @@
 # Relationship reconciliation · January 1, 2027
 
-Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source cefd6e1c](https://github.com/bentlema/terraform/tree/cefd6e1cf304ed8db5dab621718bf653d0d73f9a/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
+Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 377be867](https://github.com/bentlema/terraform/tree/377be867c6cdae5bf2118997c092736bfe9d089b/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
 
-Of 218 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 148 depends on at least one of 96 IDs missing from the private roster. All 96 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
+Of 220 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 150 depends on at least one of 99 IDs missing from the private roster. All 99 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
 
 Match by fully qualified IDs after expanding the book prefix. Accept reversed direction only for spouse and sibling pairs. Compare the type separately from the uncertainty marker. Evidence may come from an earlier book. A matching type does not independently confirm a claim. The last column gives the reader citation or missing endpoint IDs.
 
@@ -226,3 +226,5 @@ Match by fully qualified IDs after expanding the book prefix. Accept reversed di
 | Romans 16:23 | ErastusRo | sends_greeting_in_letter_of | PaulOfTarsusAc21 | `romans/erastus-city-chamberlain` |
 | 1 Corinthians 1:1 | SosthenesCor | joins_salutation_of | PaulOfTarsusAc21 | `1-corinthians/sosthenes-in-salutation` |
 | 1 Corinthians 1:14 | PaulOfTarsusAc21 | baptized | GaiusCor | `1-corinthians/gaius-baptized-by-paul` |
+| 1 Timothy 1:20 | PaulOfTarsusAc21 | delivered_to_satan | AlexanderTi | `1-timothy/alexander-with-hymenaeus` |
+| Revelation 11:3-6 | WitnessARev | prophesied_with | WitnessBRev | `revelation/witness-a`, `revelation/witness-b` |

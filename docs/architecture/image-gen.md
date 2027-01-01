@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review 1 Timothy through Revelation and flag remaining portrait gaps · January 1, 2027
+
+[1 Timothy through Revelation](../section-review/timothy-revelation-review.md) covers 370 drafts and 1,405 verses. All 66 books have an initial editorial pass. Four age holds and four newly tracked vision or teacher roles bring the section counts to 565 matching, 2,133 held and 2,136 unassigned. The graph source has 4,503 links. Next reconcile the complete prompt and cast inventory against the private roster, beginning with the 35 held people and 180 questions. Keep studies outside the render feed. No deployment or new approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Romans through 2 Thessalonians and hold the age-specific promise scene · January 1, 2027
 
 [Romans and Corinthians](../section-review/romans-corinthians-review.md) and [Galatians through 2 Thessalonians](../section-review/galatians-thessalonians-review.md) cover 340 drafts and 1,766 verses. Romans 4:18–22 needs older Abraham and Sarah studies. Existing primary selections remain intact. The register now shows 569 matching sections and 2,125 holds. Dashboard #93 and #94 add five links. Continue with 1 Timothy. No approval or deployment.

@@ -1895,10 +1895,12 @@
       "evidence": [
         "Romans 4:18-22",
         "Genesis 17:17",
-        "Genesis 21:5"
+        "Genesis 21:5",
+        "Genesis 18:12",
+        "1 Peter 3:6"
       ],
       "reconciles": [],
-      "decision": "Life-stage proposal for Romans 4:18–22 only. Preserve the existing primary and identity. Require a separate review of age and continuity.",
+      "decision": "Use for the late promise recollections in Romans 4 and 1 Peter 3. Keep primary identity intact and review continuity separately.",
       "prompt": "Age the approved Abraham to about one hundred. Silver-white beard with fine flyaway strands, deepened cheek and forehead lines, alert eyes and a calm, expectant gaze. Maintain the reference face proportions, complexion, eye colour and clothing palette. One fully clothed frontal head-and-shoulders portrait, direct gaze, rich watercolor over engraved ink on ivory paper. No lettering. Age cues are artistic choices."
     },
     {
@@ -1908,10 +1910,13 @@
       "evidence": [
         "Romans 4:18-22",
         "Genesis 17:17",
-        "Genesis 21:5"
+        "Genesis 21:5",
+        "Genesis 18:12",
+        "1 Peter 3:6",
+        "Hebrews 11:11"
       ],
       "reconciles": [],
-      "decision": "Life-stage proposal for Romans 4:18–22 only. Preserve the existing primary and identity. Require a separate review of age and continuity.",
+      "decision": "Use for the late promise recollections in Romans 4 and 1 Peter 3 and Sarah in Hebrews 11. Keep primary identity intact and review continuity separately.",
       "prompt": "Age the approved Sarah to ninety. Silver hair visible at the temples beneath her familiar covering, fine lines at the eyes, natural changes to the jawline and a thoughtful, steady gaze. Maintain the reference face proportions, complexion, eye colour and clothing palette. One fully clothed frontal head-and-shoulders portrait, direct gaze, rich watercolor over engraved ink on ivory paper. No lettering. Age cues are artistic choices."
     },
     {
@@ -1991,6 +1996,85 @@
       ],
       "decision": "Reconcile with the host in Romans and the other men of this name before binding a likeness. Keep offscreen until compared with existing references.",
       "prompt": "Adult man with dark eyes, a rounded jaw and a faded blue tunic. Calm expression. Single fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Age, dress and features are provisional design choices."
+    },
+    {
+      "id": "genesis/abraham",
+      "name": "Abraham at the trial",
+      "stage": "after-100",
+      "evidence": [
+        "Genesis 21:5",
+        "Genesis 22:1-13",
+        "Hebrews 11:17-19",
+        "James 2:21"
+      ],
+      "reconciles": [],
+      "decision": "Isaac was born when Abraham was one hundred. Preserve the later relative stage without a precise age for either at the trial.",
+      "prompt": "Use the selected Abraham as the identity anchor and keep continuity with the near-hundred study. Older face with silver beard, lined forehead and alert eyes, solemn concentration. Same complexion and mantle palette. Single fully clothed subject, frontal direct gaze, head and shoulders, rich watercolor with fine engraved ink on ivory paper. No knife or lettering. Age details are interpretive."
+    },
+    {
+      "id": "1-timothy/alexander-with-hymenaeus",
+      "name": "Alexander named with Hymenaeus",
+      "stage": "identity-review",
+      "evidence": [
+        "1 Timothy 1:20"
+      ],
+      "reconciles": [
+        "question/1-timothy-alexander-named-alongside-hymenaeus"
+      ],
+      "decision": "Keep in narration pending comparison with Acts 19:33 and 2 Timothy 4:14. No occupation inferred.",
+      "prompt": "Adult man with dark curls, a squared beard and an olive mantle. One fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory. No writing or props. All unspecified features and ages are design proposals."
+    },
+    {
+      "id": "revelation/john-on-patmos",
+      "name": "John on Patmos",
+      "stage": "identity-review",
+      "evidence": [
+        "Revelation 1:9-11"
+      ],
+      "reconciles": [
+        "question/revelation-john-on-patmos"
+      ],
+      "decision": "No automatic equation with the apostle or beloved disciple. Keep the opening view subjective.",
+      "prompt": "Adult witness with a weathered brow, short greying beard and sand-coloured mantle. One fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory. No writing or props. All unspecified features and ages are design proposals."
+    },
+    {
+      "id": "revelation/teacher-at-thyatira",
+      "name": "Teacher called Jezebel at Thyatira",
+      "stage": "identity-review",
+      "evidence": [
+        "Revelation 2:20"
+      ],
+      "reconciles": [
+        "question/revelation-jezebel-at-thyatira"
+      ],
+      "decision": "Avoid the queen’s portrait and avoid identifying a modern individual.",
+      "prompt": "Adult woman with a composed expression, dark hair under a muted teal wrap, plain wool tunic. No royal insignia. One fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory. No writing or props. All unspecified features and ages are design proposals."
+    },
+    {
+      "id": "revelation/witness-a",
+      "name": "First visual reference for the two witnesses",
+      "stage": "vision",
+      "evidence": [
+        "Revelation 11:3-12"
+      ],
+      "reconciles": [
+        "question/revelation-the-two-witnesses"
+      ],
+      "decision": "Design distinction only. Do not assign an earlier prophet.",
+      "prompt": "Adult figure with a narrow face, short dark beard, rough brown sackcloth with a high fold at the left shoulder. One fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory. No writing or props. All unspecified features and ages are design proposals."
+    },
+    {
+      "id": "revelation/witness-b",
+      "name": "Second visual reference for the two witnesses",
+      "stage": "vision",
+      "evidence": [
+        "Revelation 11:3-12"
+      ],
+      "reconciles": [
+        "question/revelation-the-two-witnesses"
+      ],
+      "decision": "Design distinction only. Preserve equal prominence and avoid naming either witness.",
+      "prompt": "Adult figure with a broad brow, grey beard and coarse flax sackcloth gathered loosely at the collar. One fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory. No writing or props. All unspecified features and ages are design proposals."
     }
   ],
   "people": {
@@ -3450,7 +3534,13 @@
     "SosipaterRo": "romans/sosipater-in-greetings",
     "ErastusRo": "romans/erastus-city-chamberlain",
     "SosthenesCor": "1-corinthians/sosthenes-in-salutation",
-    "GaiusCor": "1-corinthians/gaius-baptized-by-paul"
+    "GaiusCor": "1-corinthians/gaius-baptized-by-paul",
+    "AbrahamTrialHeb": "genesis/abraham",
+    "AlexanderTi": "1-timothy/alexander-with-hymenaeus",
+    "PatmosRev": "revelation/john-on-patmos",
+    "TeacherRev": "revelation/teacher-at-thyatira",
+    "WitnessARev": "revelation/witness-a",
+    "WitnessBRev": "revelation/witness-b"
   },
   "columns": [
     "subject",
@@ -4766,6 +4856,18 @@
       "baptized",
       "GaiusCor",
       "1 Corinthians 1:14"
+    ],
+    [
+      "PaulOfTarsusAc21",
+      "delivered_to_satan",
+      "AlexanderTi",
+      "1 Timothy 1:20"
+    ],
+    [
+      "WitnessARev",
+      "prophesied_with",
+      "WitnessBRev",
+      "Revelation 11:3-6"
     ]
   ],
   "scene_reviews": {
@@ -5341,6 +5443,12 @@
       },
       "JosephElderHeb": {
         "11": "older-adult"
+      },
+      "SarahPromiseRo": {
+        "11": "age-90"
+      },
+      "AbrahamTrialHeb": {
+        "11": "after-100"
       }
     },
     "genesis": {
@@ -5400,6 +5508,30 @@
       },
       "SarahPromiseRo": {
         "4": "age-90"
+      }
+    },
+    "james": {
+      "AbrahamTrialHeb": {
+        "2": "after-100"
+      }
+    },
+    "1-peter": {
+      "SarahPromiseRo": {
+        "3": "age-90"
+      },
+      "AbrahamPromiseRo": {
+        "3": "about-100"
+      }
+    },
+    "revelation": {
+      "TeacherRev": {
+        "2": "identity-review"
+      },
+      "WitnessARev": {
+        "11": "vision"
+      },
+      "WitnessBRev": {
+        "11": "vision"
       }
     }
   },
