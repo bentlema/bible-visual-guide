@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 594 have matching tracked cast, 2,169 have holds and 2,071 lack individual tokens. Among held drafts, 1,055 have just one outstanding identity. In 667 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 667 sections involve 141 distinct people.
+Of 4,834 drafts, 592 have matching tracked cast, 2,171 have holds and 2,071 lack individual tokens. Among held drafts, 1,057 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -52,6 +52,8 @@ Of 4,834 drafts, 594 have matching tracked cast, 2,169 have holds and 2,071 lack
 The section counts identify where to review first. Untracked cast, age, framing or approval requirements can still prevent use. Do not submit jobs, promote studies or change approvals from this report.
 
 ## Reference overlap in uncatalogued casts
+
+Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 his father goes down to her before the feast. Judges 16:31 identifies his father as Manoah. In contrast, her father bars Samson’s visit in 15:1 and the Timnite is explicitly identified by marriage in 15:6. The two earlier drafts now require the Timnite woman’s portrait. Keep her younger sister offscreen in 15:2 because the father proposes a match without recording her presence. See [Judges relationship evidence](https://github.com/bentlema/terraform/pull/112).
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
