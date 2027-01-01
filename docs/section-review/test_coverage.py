@@ -11,6 +11,17 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_hebrews_blessing_reuses_genesis_sons(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        holds = review.stage_holds(data, ids, {(p["id"], p["stage"]) for p in data["proposals"]})
+        for book, chapter, span in (("genesis", 48, "48:8-14"), ("hebrews", 11, "11:21-21")):
+            lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            line, = [row for row in lines if row.startswith(span + " ")]
+            cast, pending = review.export_cast(book, chapter, line.split(" | ")[0].split()[1:], ids, holds)
+            self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
+            self.assertEqual(pending["genesis/jacob"], ["older-adult"])
+
     def test_paul_recollection_preserves_both_studies(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}
