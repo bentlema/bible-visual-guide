@@ -308,6 +308,25 @@ def index_treatments(register, books):
     return index
 
 
+def scene_links(books, links):
+    """Validate editorial cross-references without inferring identity or chronology."""
+    refs = {f"{book} {chapter}:{first}-{last}" for book, scenes in books.items()
+            for chapter, first, last, *_ in scenes}
+    require(isinstance(links, list), "invalid scene links")
+    seen = set()
+    for edge in links:
+        require(isinstance(edge, list) and len(edge) == 3 and
+                all(isinstance(x, str) for x in edge), "invalid scene link")
+        source, kind, target = edge
+        pair = frozenset((source, target))
+        require(source in refs and target in refs and len(pair) == 2 and pair not in seen,
+                "unknown, repeated or circular scene link")
+        require(kind in {"parallel", "recalls", "continues", "fulfills_oath", "route"},
+                "unknown scene link type")
+        seen.add(pair)
+    return links
+
+
 def audit(pce, inventory, snapshot=None, export=None):
     books = {}
     stage_index = {}
@@ -421,7 +440,9 @@ def audit(pce, inventory, snapshot=None, export=None):
         treatments = index_treatments(source, books)
         with export.open('x', encoding='utf8') as out:
             json.dump({'schema': 1, 'books': books, 'treatments': treatments,
-                       'stages': stage_index}, out,
+                       'stages': stage_index,
+                       'links': scene_links(books, json.loads(
+                           (HERE / 'scene-links.json').read_text(encoding='utf8')))}, out,
                       ensure_ascii=False, separators=(',', ':'))
     return totals
 
