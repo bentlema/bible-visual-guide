@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Midian and Kison · January 1, 2027
+
+Five KJV briefs distinguish memories from present action. Samuel’s address, Psalm 83 and Isaiah 9–10 add 21 recall links. Keep Bedan distinct from Barak and preserve Kison in the psalm. The reader indexed 3,122 directions and the simulated browser verified all 42 new buttons with focus and scrolling. No cast, approval or deployment changes.
+
+Diagram review — The existing reader and draft export carry these links. No queue or infrastructure changes.
+
 ## Judges working prompts · January 1, 2027
 
 The offline compiler prepares 41 front-facing working prompts from the sealed rosters. Explicit positive decisions protect the 11 approved originals. Preserve Samson v002 and the three matching preferred family selections. The other 29 are correction studies. The 24 without a known parent revision still need current evidence, identity and spending checks. Five have a direct parent hold.
