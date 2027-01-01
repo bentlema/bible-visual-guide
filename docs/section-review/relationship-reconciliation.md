@@ -1,8 +1,8 @@
 # Relationship reconciliation · January 1, 2027
 
-Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 377be867](https://github.com/bentlema/terraform/tree/377be867c6cdae5bf2118997c092736bfe9d089b/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
+Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 869d7290](https://github.com/bentlema/terraform/tree/869d72909b15f7460471788486ea96e10a90343d/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
 
-Of 220 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 150 depends on at least one of 99 IDs missing from the private roster. All 99 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
+Of 225 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 155 depends on at least one of 105 IDs missing from the private roster. All 105 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
 
 Match by fully qualified IDs after expanding the book prefix. Accept reversed direction only for spouse and sibling pairs. Compare the type separately from the uncertainty marker. Evidence may come from an earlier book. A matching type does not independently confirm a claim. The last column gives the reader citation or missing endpoint IDs.
 
@@ -137,7 +137,7 @@ Match by fully qualified IDs after expanding the book prefix. Accept reversed di
 | 1 Chronicles 2:6 | ZerahJudahC | parent_of | EthanJudah | `1-chronicles/ethan-son-of-zerah` |
 | 1 Chronicles 2:6 | ZerahJudahC | parent_of | HemanJudah | `1-chronicles/heman-son-of-zerah` |
 | 1 Chronicles 2:6 | ZerahJudahC | parent_of | DaraJudah | `1-chronicles/dara-son-of-zerah` |
-| Ezra 3:2 | ShealtielC | named_father_of | ZerubbabelC | Ezra 3:2 |
+| Ezra 3:2 | ShealtielC | named_father_of | ZerubbabelC | Ezra 3:2; 5:2; Haggai 1:1,12; 2:2,23 |
 | 2 Chronicles 17:7-9 | JehoshaphatKing | commissioned | ObadiahTeacher | `2-chronicles/obadiah-teaching-prince` |
 | 2 Chronicles 19:11 | AmariahChief | served_beside | ZebadiahJudge | `2-chronicles/amariah-chief-priest-under-jehoshaphat` |
 | 2 Chronicles 25:15-16 | EdomRebuke | confronted | Amaziah | `2-chronicles/prophet-rebuking-amaziah-after-edom` |
@@ -228,3 +228,8 @@ Match by fully qualified IDs after expanding the book prefix. Accept reversed di
 | 1 Corinthians 1:14 | PaulOfTarsusAc21 | baptized | GaiusCor | `1-corinthians/gaius-baptized-by-paul` |
 | 1 Timothy 1:20 | PaulOfTarsusAc21 | delivered_to_satan | AlexanderTi | `1-timothy/alexander-with-hymenaeus` |
 | Revelation 11:3-6 | WitnessARev | prophesied_with | WitnessBRev | `revelation/witness-a`, `revelation/witness-b` |
+| 2 Samuel 17:25 | NahashFamily | parent_of | SisterAbigail | `2-samuel/nahash-in-abigails-line` |
+| 1 Chronicles 4:18 | BithiahFather | parent_of | BithiahC | `1-chronicles/pharaoh-father-of-bithiah` |
+| Judges 18:30 | ManassehDan | parent_of | GershomDan | `judges/manasseh-in-jonathans-line`, `judges/gershom-father-of-jonathan` |
+| Judges 18:30 | GershomDan | parent_of | JonathanDan | `judges/gershom-father-of-jonathan`, `judges/jonathan-of-dan` |
+| Ruth 1:8 | OrpahMother | parent_of | Orpah | `ruth/mother-of-orpah` |

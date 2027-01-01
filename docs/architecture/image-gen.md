@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Document 28 lineage and 27 identity findings with KJV parallels · January 1, 2027
+
+[Lineage decisions](../section-review/lineage-decisions.md) and [identity decisions](../section-review/identity-decisions.md) preserve 55 findings in the question register. Six conditional studies support five proposed parent links. Dashboard #97 expands Achsah and Shealtiel citations. Continue with the remaining 125 questions lacking a structured finding. No new approval, automatic ancestry or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Check life stages and reconcile all 180 inventory questions · January 1, 2027
 
 [Stage and question review](../section-review/stage-question-review.md) assigns a review route to all 180 questions. Sixty-seven have linked studies. Six new studies and Jeremiah’s chronology reduce the single existing prompt shortlist to 650 sections. All 18 local tests pass. Continue with the 28 lineage questions. No identity promotion, production approval or deployment.

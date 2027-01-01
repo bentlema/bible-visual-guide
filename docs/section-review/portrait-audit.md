@@ -20,8 +20,8 @@ From this directory run `python portrait_audit.py "$PCE" "$INVENTORY" "$READER_S
 | Roster people without a cast token | 2,170 |
 | Proposed cast IDs outside the roster | 78 |
 | Open inventory questions | 180 |
-| Questions explicitly referenced by a study | 67 |
-| Questions without that structured reference | 113 |
+| Questions explicitly referenced by a study | 73 |
+| Questions without that structured reference | 107 |
 
 See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 2,170 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
 
