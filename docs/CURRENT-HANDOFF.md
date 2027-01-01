@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Review 363 parent citations and isolate the Jeshua identification · January 1, 2027
+
+[Parent citation findings](section-review/parent-citations.md) record 45 contextual reviews, including two punctuation differences. All proposed parent citations in six intake files resolve. Wording alone does not prove identity. Keep Jeshua’s proposed Jehozadak reference outside new visual inheritance pending review of Ezra 3:2, 5:2, Haggai 1:1 and 1 Chronicles 6:14–15. A synthetic regression checks preserved evidence and absent weights. Continue with the normalized matches and missing graph relationships. No change to historic drafts or live approval state.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Separate the births in 2 Samuel 12 and review Nahash references · January 1, 2027
 
 New first-child drafts now cite 2 Samuel 12:15 for both parents. Solomon retains 12:24. Preserve the two named Nahash relationships in intake while withholding the unresolved earlier portrait from Hanun and Shobi. Tests cover both births, later stages and the six excluded father references. See [the selected chapter comparisons](section-review/2-samuel-review.md). Keep the verified checkpoint at 1 Samuel pending the omission audit. No private asset revisions or new approvals.
