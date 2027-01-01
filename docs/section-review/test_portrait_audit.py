@@ -186,6 +186,15 @@ class ParallelRegisters(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_stages(books, index, studies)
 
+    def test_exodus_river_roles_and_gershom(self):
+        sister = "exodus/sister-watching-the-ark"
+        self.assertIn(sister, self.ex["2:1-4"])
+        self.assertIn(sister, self.ex["2:5-10"])
+        self.assertIn("exodus/pharaoh-daughter-maid", self.ex["2:5-10"])
+        self.assertNotIn("exodus/miriam", self.ex["2:5-10"])
+        for ref in ("2:16-22", "18:1-6"):
+            self.assertIn("exodus/gershom", self.ex[ref])
+
     def test_stephens_account_reuses_exodus_cast(self):
         import json
         from portrait_audit import review

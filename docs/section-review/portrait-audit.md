@@ -18,7 +18,7 @@ From this directory run `python portrait_audit.py "$PCE" "$INVENTORY" "$READER_S
 | Roster people in tracked cast | 1,637 |
 | Selected people in tracked cast | 598 |
 | Roster people without a cast token | 1,785 |
-| Proposed cast IDs outside the roster | 81 |
+| Proposed cast IDs outside the roster | 82 |
 | Open inventory questions | 180 |
 | Questions explicitly referenced by a study | 76 |
 | Questions without that structured reference | 104 |
@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 592 have matching tracked cast, 2,171 have holds and 2,071 lack individual tokens. Among held drafts, 1,057 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 592 have matching tracked cast, 2,171 have holds and 2,071 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -170,7 +170,7 @@ The [poetry review](scene-treatments.md) adds six casts with outstanding require
 
 ## Reader stage detail
 
-The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 855 sections have 929 held person appearances and 931 stage labels. These counts overlap the broader portrait holds.
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 855 sections have 932 held person appearances and 934 stage labels. These counts overlap the broader portrait holds.
 
 In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
 
@@ -179,3 +179,9 @@ In Judges 16:15–22 the adult and captive resolve to a single Samson entry with
 - Acts 7:21 recalls the rescue and adoption in Exodus 2:5–10. Reuse the approved daughter of Pharaoh from that passage. Hebrews 11:24 recalls the family designation Moses declined. Keep adoption distinct from birth parentage.
 - The KJV reads “Jesus” in Acts 7:45. Stephen moves from Moses through entry into the land to David and Solomon. Joshua 1:1–2 places Joshua at the crossing and Joshua 18:1–3 connects him to the tabernacle at Shiloh. Retain the KJV wording and use Joshua’s entry-period study for the illustration. See [relationship evidence](https://github.com/bentlema/terraform/pull/114).
 - Compare the twelve-year-old Manasseh and the two courts in 2 Kings 21:1,5 and 2 Chronicles 33:1,5. The adult framing is an illustration choice. Neither account dates every act. In 2 Chronicles 34:1–3 distinguish Josiah’s age at accession from his eighth and twelfth years of rule. In 24:1–3 avoid collapsing Joash’s accession and later household into a single moment.
+
+## Exodus 2 continuity
+
+Exodus 6:20 names Aaron and Moses. Numbers 26:59 adds Miriam as their sister and names both parents. First Chronicles 6:3 confirms the children of Amram. Use those [sibling links](https://github.com/bentlema/terraform/pull/115) in the family tree. The watcher in Exodus 2:4 and speaker in 2:7 represent one unnamed sister. Keep her provisional study outside automatic ancestry. Miriam is the leading candidate. The role does not establish another daughter.
+
+The sister calls the mother. Pharaoh’s maid fetches the ark. Use separate tokens for the two actions. Keep the infant portrait before the interval in 2:10. The second newborn in 2:22 is Gershom, the son of Moses and Zipporah. His birth study does not replace the later portrait in 18:1–6. These changes add three pending appearances in sections already on hold.

@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Distinguish the river witnesses and Gershom’s birth in Exodus 2 · January 1, 2027
+
+[Exodus continuity](../section-review/portrait-audit.md) separates the sister who fetches the mother from the maid who fetches the ark. Keep the unnamed sister provisional while preserving [Miriam’s explicit sibling links](https://github.com/bentlema/terraform/pull/115). Add a newborn study for Gershom under his existing ID. The 222 editorial studies include these two pending prompts. Three more held appearances bring the total to 932, with 934 labels in 855 sections. All 4,834 ranges and 592 cast matches remain intact in memory. Local Python tests await workspace recovery. No approvals, inventory changes or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile Stephen’s account and the royal age transitions · January 1, 2027
 
 [Cast evidence](../section-review/portrait-audit.md) restores the approved Egyptian rescuer in Acts 7:21 and adds Joshua’s entry-period study in 7:45. Preserve the KJV wording. Clarify the two periods for Joseph, Moses, Paul, Joash, Manasseh and Josiah. [Reader evidence](https://github.com/bentlema/terraform/pull/114) distinguishes adoption from biological ancestry. In-memory verification found 931 labels across 929 held appearances in 855 sections. Scene totals remain 592 matched, 2,171 held and 2,071 without individual assignments. Local Python tests await workspace recovery. No approvals or deployment.
