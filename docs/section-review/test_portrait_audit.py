@@ -287,6 +287,15 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
 
+    def test_levite_charges_and_redemption(self):
+        self.assertIn("numbers/eliasaph-son-of-lael", self.nu["3:14-26"])
+        self.assertNotIn("numbers/eliasaph-son-of-deuel", self.nu["3:14-26"])
+        family = ["exodus/" + name for name in ("moses", "aaron", "eleazar", "ithamar")]
+        for ref in ("3:40-51", "4:1-20", "4:21-33"):
+            self.assertCountEqual(self.nu[ref], family)
+        self.assertEqual(self.nu["8:23-26"], family[:1])
+        self.assertEqual(self.nu["18:21-32"], family[:2])
+
     def test_levite_registers_and_petitions(self):
         levy = self.ex["6:14-25"][:12]
         self.assertEqual(levy, self.nu["3:14-26"][:12])

@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 607 have matching tracked cast, 2,171 have holds and 2,056 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 609 have matching tracked cast, 2,171 have holds and 2,054 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,056 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,054 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -244,3 +244,16 @@ Numbers 1:5–15 names the representatives. The tally in 1:20–46 moves Gad to 
 | All four | Levites excluded from this count | 603,550 |
 
 [Camp evidence](https://github.com/bentlema/terraform/pull/123) supports the Gad captain by name, tribe and position. Preserve Reuel in Numbers 2:14 and Deuel in 1:14, 7:42 and 10:20. Leave the father’s variation open. Do not use 2:14 to establish Deuel’s name or to connect this captain to the Midianite household. Numbers 3:24 names a different Eliasaph, son of Lael.
+
+## Levite households and the two counts
+
+| House | Position and chief | Males from one month | Service count, ages 30–50 |
+|---|---|---:|---:|
+| Gershon | West · Eliasaph son of Lael | 7,500 | 2,630 |
+| Kohath | South · Elizaphan son of Uzziel | 8,600 | 2,750 |
+| Merari | North · Zuriel son of Abihail | 6,200 | 3,200 |
+| Arithmetic sum | | 22,300 | 8,580 |
+
+**Open question.** Numbers 3:22,28,34 sum to 22,300. Verse 39 states 22,000. Preserve both readings. The text here gives no explicit reason for the difference of 300. Use the stated total in the redemption comparison. The 22,273 firstborn less 22,000 leaves 273. Five shekels each gives 1,365, matching verses 43,46–51. Show a collective handover without individual shares.
+
+Numbers 3:32 places Eleazar over the chiefs. Numbers 4:16 describes his charge of sanctuary materials. Ithamar directs the Gershonite and Merarite loads in 4:28,33. Compare the [oversight and payment links](https://github.com/bentlema/terraform/pull/124). Keep the service counts in 4:36,40,44,48 distinct from the age twenty-five instruction in 8:24. The latter passage describes a change in duties at fifty. Leave any proposed explanation of the starting ages open.
