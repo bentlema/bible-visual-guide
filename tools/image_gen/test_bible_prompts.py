@@ -1,5 +1,6 @@
 """Offline checks for the preliminary cross-book prompt register."""
 
+import json
 import sys
 import unittest
 from collections import Counter
@@ -12,6 +13,32 @@ import bible_prompts as bible
 
 
 class ResearchTests(unittest.TestCase):
+    def test_disputed_fathers_do_not_shape_second_samuel_portraits(self):
+        raw = (bible.ROOT / bible.DIR / "kingdoms.json").read_text(encoding="utf-8")
+        rows = {row["id"]: row for row in json.loads(raw)}
+        books = {"2Sa": {"name": "2 Samuel"}, "1Ch": {"name": "1 Chronicles"}}
+        for slug in ("ittai", "adino", "paarai", "bani-2-samuel-23-36"):
+            with self.subTest(slug=slug):
+                row = rows["2-samuel/" + slug]
+                original = deepcopy(row)
+                self.assertIn("father", row["family"])
+                draft = bible.brief(row, row, row, books)
+                bible.suggest_stages({"frontal": draft}, {})
+                self.assertEqual(row, original)
+                self.assertFalse(draft["parents"])
+                self.assertFalse(draft["artistic_weights"])
+                self.assertNotIn("family_references", draft)
+                self.assertNotIn("reference_stages", draft)
+                self.assertIn("1 Chronicles", draft["family_question"])
+                self.assertIn(row.get("note", ""), draft["editorial_note"])
+                neutral = bible.brief(row, dict(row, family={}), row, books)
+                self.assertEqual(draft["prompt"], neutral["prompt"])
+                digest = sha256(draft["prompt"].encode()).hexdigest()
+                self.assertEqual(digest, draft["prompt_sha256"])
+        row = rows["2-samuel/amnon-davids-firstborn"]
+        draft = bible.brief(row, row, row, books)
+        self.assertEqual(set(draft["parents"]), {"father", "mother"})
+
     def test_word_boundaries_and_unsupported_anchors(self):
         ref = {"Re 2:13": "even in those days wherein Antipas was my faithful martyr"}
         row = {

@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+The 2 Samuel compiler review isolates four disputed father links. See PATERNITY_REVIEW in tools/image_gen/bible_prompts.py for the individual KJV parallels.
+
 ## 2 Samuel · Opening review and graph comparison
 
 [Opening chapters and family references](2-samuel-review.md) · [166 proposed links compared with reader source](relationship-reconciliation.md). No approval or release changes. Keep the verified registry checkpoint at 1 Samuel until the remaining chapters and omissions have been reviewed.
