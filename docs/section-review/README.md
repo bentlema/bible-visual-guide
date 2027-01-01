@@ -1,5 +1,21 @@
 # Section review through Revelation
 
+## Proverbs through Song of Solomon · Editorial checkpoint
+
+| Book | Chapters | Verses | Drafts | Tracked holds | No assigned portrait |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| [Proverbs](proverbs.txt) | 31 | 915 | 118 | 9 | 109 |
+| [Ecclesiastes](ecclesiastes.txt) | 12 | 222 | 44 | 3 | 41 |
+| [Song of Solomon](song-of-solomon.txt) | 8 | 117 | 25 | 2 | 23 |
+
+The cumulative projection gives 185 portrait matches, 1,003 tracked holds and 977 drafts without assigned portraits. A match still needs editorial review. Reconcile Genesis and Exodus separately.
+
+Keep the teaching examples in Proverbs as vignettes. Proverbs 1:1 confirms the existing David–Solomon edge. Compare 2 Samuel 12:24. Keep Jakeh, Agur and his hearers distinct in 30:1. Do not equate Lemuel with Solomon or merge the two women of chapter 31. Preserve the attribution and copying periods in 25:1.
+
+Ecclesiastes 1:1,12 supports a royal son of David. Leave the Preacher’s portrait unassigned pending review of the identification. Keep the contrast of 4:13 separate from a documented succession and avoid inventing how the city in 9:15 was saved.
+
+In Song of Solomon 1:6, 3:4 and 8:2 the mother remains a reference without an on-screen role. Reader review 17 excludes the possible identification of the vineyard speaker with the Shulamite of 6:13 from automatic ancestry. The royal mother in 3:11 is a separate cross-reference to 2 Samuel 12:24. Leave the beloved’s identity open. Preserve poetic comparisons through landscapes, plants and objects.
+
 ## Psalms · Editorial checkpoint
 
 [408 drafts](psalms.txt) cover Psalms 1–150. Twelve match the approved portrait projection, 23 carry cast or stage holds and 373 specify no individual cast. Across Leviticus through Psalms the corresponding snapshot counts are 185, 989 and 804. Recheck before rendering. Genesis and Exodus still need separate reconciliation.

@@ -185,7 +185,7 @@ def audit(pce, inventory, snapshot=None):
     totals = Counter()
     covered = set()
     seen_books = set()
-    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 24), ('1Ki', '1-kings', 22), ('2Ki', '2-kings', 25), ('1Ch', '1-chronicles', 29), ('2Ch', '2-chronicles', 36), ('Ezr', 'ezra', 10), ('Ne', 'nehemiah', 13), ('Es', 'esther', 10), ('Job', 'job', 42), ('Ps', 'psalms', 150)]:
+    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 24), ('1Ki', '1-kings', 22), ('2Ki', '2-kings', 25), ('1Ch', '1-chronicles', 29), ('2Ch', '2-chronicles', 36), ('Ezr', 'ezra', 10), ('Ne', 'nehemiah', 13), ('Es', 'esther', 10), ('Job', 'job', 42), ('Ps', 'psalms', 150), ('Pr', 'proverbs', 31), ('Ec', 'ecclesiastes', 12), ('Song', 'song-of-solomon', 8)]:
         require(book not in seen_books, book)
         seen_books.add(book)
         require((book, end) in chapters, (book, end))
