@@ -288,6 +288,16 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
 
+    def test_chronicles_household_registers(self):
+        self.assertEqual(self.chr["4:21-23"], ["genesis/judah", "genesis/shelah"])
+        self.assertIn("genesis/hezron-son-of-pharez", self.chr["4:1-8"])
+        self.assertNotIn("genesis/zerah-son-of-judah", self.chr["4:24-33"])
+        self.assertIn("genesis/becher", self.chr["7:6-13"])
+        self.assertNotIn("numbers/becher-son-of-ephraim", self.chr["7:6-13"])
+        self.assertEqual(self.chr["23:6-11"][1:], self.chr["6:1-15"][:4])
+        self.assertEqual(self.chr["23:21-23"],
+                         ["genesis/merari", "exodus/mahali", "exodus/mushi"])
+
     def test_balaam_recollections(self):
         balaam = "numbers/balaam-son-of-beor"
         balak = "numbers/balak-son-of-zippor"

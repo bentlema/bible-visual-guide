@@ -17,12 +17,12 @@
 3:10-16 Solomon JosiahAdult | Follow the royal line to Josiah, then show his sons as parallel branches. Leave the two Zedekiah entries visibly distinct.
 3:17-20 PedaiahC | Preserve the order from Jeconiah to the named household of Pedaiah. Set Zerubbabel’s children alongside their sister without harmonizing his patronymic.
 3:21-24 - | Pause at the repeated sons-of headings. Follow Neariah through Elioenai without inventing a sixth named child in verse 22.
-4:1-8 - | Survey Judah’s families and the two wives of Ashur. Keep the father-of designations beside the places or groups they may represent.
+4:1-8 JudahC PharezLu223 HezronSonOfPharezLu206 | Open with Judah’s heading and a small inset from 2:4–5 placing Hezron beneath Pharez. Keep Carmi, Hur and Shobal in the written sequence without drawing five direct sons. Expand Reaiah’s line, then separate Ashur’s two households.
 4:9-10 JabezC | Isolate Jabez at prayer after his mother’s explanation of the name. Convey the petition through posture without assigning land boundaries.
 4:11-15 Caleb | Move from Chelub’s descendants to a valley of craftsmen. Reserve the likeness of Jephunneh’s son for the closing family.
 4:16-20 BithiahC | Separate Mered’s household from its neighbours. Place Bithiah beside the notice of marriage without assigning disputed children by costume.
-4:21-23 - | Shift from linen workers to potters among plants and hedges, showing the work done for the king.
-4:24-33 - | Follow Simeon through Shaul to Shimei’s numerous household, then track their towns and surrounding villages.
+4:21-23 JudahC ShelahGeRoll | Place Shelah beneath Judah. Keep his sons Er and Laadah in lettering and leave the earlier Er out of the scene. Follow the linen workers with a separate study of potters among plants and hedges in royal service.
+4:24-33 SimeonGe383 JaminGeRoll ShaulGeRoll | Open Simeon’s roll with portraits for Jamin and Shaul. Preserve Nemuel, Jarib and Zerah as written. Trace the line from Shaul through Mishma to Shimei. Mark sixteen sons and six daughters before moving to the towns and villages.
 4:34-43 - | Gather the named princes, widen to pasture sought near Gedor and follow the separate five hundred toward Seir.
 5:1-3 JacobC JosephC JudahC | Use three family panels to distinguish Reuben’s birth order, Joseph’s birthright and Judah’s leadership.
 5:4-10 BeerahC | Follow the line to Beerah’s captivity. Return to the earlier eastern pastures and mark the war in Saul’s days as retrospective.
@@ -37,8 +37,8 @@
 6:54-60 Caleb | Distinguish the city and surrounding lands granted to priests from the fields and villages assigned to Caleb.
 6:61-70 - | Survey the remaining lots and close on the Kohathite cities including Shechem, keeping towns and pasture attached.
 6:71-81 - | Follow Gershom’s allocations from Bashan to Galilee and Merari’s across Jordan, ending with Heshbon and Jazer.
-7:1-5 - | Set Tola’s household heads beside successive military counts. Distinguish the total for Issachar from individual bands.
-7:6-13 - | Compare Benjamin’s three named branches and their companies. Let Naphtali’s four sons close the sequence separately.
+7:1-5 IssacharGeRoll TolaGeRoll ShimronGeRoll | Set Tola and Shimron at the ends of Issachar’s four names. Expand Tola’s six heads of houses. Keep the tally from David’s days separate from the bands of the next generations and the total for Issachar.
+7:6-13 BenjaminC BecherGeRoll NaphtaliGeRoll GuniGeRoll JezerGeRoll BilhahGe65 | Give Bela, Becher and Jediael separate columns under Benjamin. Label Becher by his father. Keep Bilhan’s son Benjamin in the lower register. Start a separate leaf for Naphtali’s four sons with Bilhah above Naphtali. Retain Jahziel and Shallum in lettering.
 7:14-19 MachirC | Track Machir, Maachah and Peresh, retaining the ambiguity around the following sons. Show the notice of Zelophehad’s daughters without assuming a second wife. Break for Hammoleketh’s children.
 7:20-24 EphraimC SherahC | Keep the deaths near Gath outside the frame. Move from mourning to Beriah’s naming and a separate view of Sherah’s building work.
 7:25-29 Joshua | Follow the register down to Jehoshua, then cross the towns and borders of Joseph’s children.
@@ -104,9 +104,9 @@
 22:11-16 DavidLater Solomon | Move from the charge to keep the law to the prepared materials and skilled workers awaiting action.
 22:17-19 DavidLater | Turn from the private charge to the princes called to help. The transfer of the sacred vessels remains prospective.
 23:1-5 DavidLast Solomon | Begin with the older king naming Solomon and assembling the leaders. Divide the numbered Levites thirty and upward by duty.
-23:6-11 - | Follow Gershon’s two lines. Show Jeush and Beriah reckoned together as one household because their sons were few.
+23:6-11 DavidLast LeviGe243 GershonGeRoll KohathGeRoll MerariGeRoll | Show the older David arranging courses. In a separate ancestral register divide Levi’s house into Gershon, Kohath and Merari. Expand the Gershonites. Bracket Jeush and Beriah as one house for the reckoning while retaining both names.
 23:12-20 Aaron Moses | Introduce the Kohathite branches with separate ancestral studies. Follow Moses’ sons apart from Aaron’s priestly service.
-23:21-23 - | For Merari distinguish Eleazar’s daughters and their marriages to the sons of Kish from Mushi’s three sons.
+23:21-23 MerariGeRoll ExodusMahaliRoster ExodusMushiRoster | Under Merari place Mahli and Mushi side by side. Branch Eleazar and Kish from the first Mahli. Connect the daughters and sons at household level only. Put a second Mahli under Mushi with Eder and Jeremoth, using lettering for that younger generation.
 23:24-27 DavidLast | Compare the later count from twenty upward with the earlier threshold. The tabernacle no longer needs to be carried.
 23:28-32 - | Follow a day of service from cleansing chambers and preparing measures to morning and evening praise and appointed offerings.
 24:1-6 Aaron Nadab Abihu Eleazar Ithamar DavidLast Zadok AhimelechSonOfAbiathar CourseScribe | Open with a separate register of Aaron and his four sons. Close the two childless branches before moving to David’s time. Align Zadok with Eleazar’s sixteen heads and Ahimelech with Ithamar’s eight. Show Shemaiah recording the lots before the king and witnesses.
