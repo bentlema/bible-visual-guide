@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Distinguish the Jordan accounts and John’s two hearers · January 1, 2027
+
+[Jordan review](section-review/portrait-audit.md) compares thirteen scenes across Numbers and all four Gospels. [Eleven reader links](https://github.com/bentlema/terraform/pull/136) merged. Verified 4,834 ranges, cast tokens and treatment membership. 632 drafts match tracked cast, 2,176 have holds and 2,026 lack individual assignments. Python verification runs in CI while the workspace is offline. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Separate the presentation from the Passover visit at twelve · January 1, 2027
 
 [Temple visits](section-review/portrait-audit.md) reviews eleven scenes in Leviticus, Matthew and Luke with age-specific tests. [Eight reader links](https://github.com/bentlema/terraform/pull/135) merged. Verified 4,834 ranges, cast tokens and treatment membership. 631 drafts match tracked cast, 2,176 have holds and 2,027 lack individual assignments. Python verification runs in CI while the workspace is offline. No approvals or deployment.

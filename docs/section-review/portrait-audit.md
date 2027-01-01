@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 631 have matching tracked cast, 2,176 have holds and 2,027 lack individual tokens. Among held drafts, 1,057 have just one outstanding identity. In 670 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 670 sections involve 142 distinct people.
+Of 4,834 drafts, 632 have matching tracked cast, 2,176 have holds and 2,026 lack individual tokens. Among held drafts, 1,055 have just one outstanding identity. In 668 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 668 sections involve 142 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,027 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,026 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -356,3 +356,18 @@ Luke 2:25–35 distinguishes Simeon blessing God, blessing Joseph and Mary, and 
 The shepherds find a babe in a manger in Luke 2:16. Matthew 2:11 shows the visitors entering a house. Keep separate studies and leave elapsed time open. Luke 2:39 summarizes the return to Nazareth. Preserve Matthew 2:13–23 in its own sequence without inserting extra encounters in Luke.
 
 Luke 2:41–52 requires the twelve-year-old study. Keep the day’s journey and the finding after three days as reported. Avoid adding the intervals into a new total. Preserve Mary’s question and the reply to both adults. The household language and submission in verse 51 do not alter Luke 3:23.
+
+## John at Jordan and the two hearers
+
+Matthew 3:3 identifies the wilderness voice with John. John 1:23 gives his own use of Isaiah 40:3. Preserve Esaias in the Gospel lettering. Luke 3:2 names Zacharias as father. Use the father in a register margin without placing him beside the adult preacher.
+
+| Passage | Scene direction |
+|---|---|
+| Matthew 3:13–17 | Preserve the objection and answer, then the declaration about the Son. |
+| Mark 1:9–13 | Retain Nazareth, the direct address and immediate transition to the wilderness. |
+| Luke 3:19–22 | Close the account of Herod’s actions separately. Show Jesus praying at the opening of heaven. Avoid inferring an imprisonment date from the order of these verses. |
+| John 1:28–42 | Keep the testimony retrospective. Separate the next day in verse 29 from the following day in verse 35. Only Andrew is named among the two hearers. |
+
+[Reader links](https://github.com/bentlema/terraform/pull/136) distinguish the two hearers from Simon, whom Andrew brings later. Mark 6:17 describes Herod’s marriage to Herodias. Matthew 14:3–4 and Luke 3:19–20 preserve the rebuke and imprisonment. Keep Philip the husband and Philip the tetrarch separate pending evidence.
+
+John 3:14 looks back to Numbers 21:4–9. The well at Beer in Numbers 21:16–18 is a separate episode. John 3:22–30 places the work near Salim before John was imprisoned. Follow John 4:1–2 when showing who performed baptisms in Jesus’s company.
