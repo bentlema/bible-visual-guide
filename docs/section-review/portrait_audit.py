@@ -88,6 +88,32 @@ def check_routes(questions, studies, register):
     return dict(routes)
 
 
+def review_candidates(rows, selected, books):
+    """Count reference overlaps only. Mentions never assign a cast."""
+    index = {}
+    for row in rows:
+        for field in ("anchors", "registry_anchors"):
+            for ref in row.get(field, []):
+                index.setdefault(ref, set()).add(row["id"])
+    counts = Counter()
+    for book, scenes in books.items():
+        for chapter, start, end, _, people, _ in scenes:
+            if people:
+                continue
+            found = set()
+            for verse in range(start, end + 1):
+                found.update(index.get(f"{book} {chapter}:{verse}", ()))
+            if not found:
+                counts["no_reference"] += 1
+            elif found <= selected:
+                counts["all_selected"] += 1
+            elif found & selected:
+                counts["some_selected"] += 1
+            else:
+                counts["none_selected"] += 1
+    return dict(counts)
+
+
 def check_findings(register, pce):
     verses = {tuple(line.split(" ", 2)[:2])
               for line in pce.read_bytes().decode("cp1252").splitlines() if line.strip()}
@@ -111,11 +137,15 @@ def run(pce, inventory, snapshot):
         rows = data["characters"]
         selected = approved_people({r["id"]: r for r in rows}, snapshot)
         studies = json.loads((HERE / "family-review.json").read_text(encoding="utf-8"))["proposals"]
+        books = json.loads(export.read_text(encoding="utf-8"))["books"]
         summary = summarize(rows, data["questions"], studies, selected,
-                            json.loads(export.read_text(encoding="utf-8"))["books"])
+                            books)
         register = json.loads((HERE / "question-review.json").read_text(encoding="utf-8"))
         summary["question_routes"] = check_routes(data["questions"], studies, register)
         summary["verified_finding_anchors"] = check_findings(register, pce)
+        overlaps = review_candidates(rows, selected, books)
+        require(sum(overlaps.values()) == totals["unassigned"], "reference count mismatch")
+        summary["unassigned_reference_overlap"] = overlaps
         for key, category in (("matched", "cast_match"), ("held", "flagged"), ("unassigned", "unassigned")):
             require(summary["sections"].get(key, 0) == totals[category], "coverage mismatch")
     print(json.dumps(summary, indent=2, sort_keys=True))
