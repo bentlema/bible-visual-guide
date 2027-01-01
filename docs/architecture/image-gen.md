@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Reconcile the census, camps, gifts and march in Numbers · January 1, 2027
+
+[Camp review](../section-review/portrait-audit.md) follows twelve approved captains through the census, camp plan, dedication and march. Preserve Reuel in Numbers 2:14 without creating another father or merging identities. [Graph citations](https://github.com/bentlema/terraform/pull/123) separate the tribal and parental evidence. Checked 603,550 across four camps, all Numbers selections and 4,834 scene ranges in memory. There are 607 matching casts, 2,171 holds and 2,056 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Distinguish Leviticus speakers from illustrative cases · January 1, 2027
 
 [Leviticus review](../section-review/portrait-audit.md) restores six sections with selected cast and separates the Day of Atonement, priestly listeners and the family panel for Shelomith’s son. [Reader evidence](https://github.com/bentlema/terraform/pull/122) identifies the surviving priests. Checked all ranges, treatment assignments and selected Leviticus cast in memory. The 4,834 drafts include 602 matching casts, 2,171 holds and 2,061 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.

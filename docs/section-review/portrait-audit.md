@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 602 have matching tracked cast, 2,171 have holds and 2,061 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 607 have matching tracked cast, 2,171 have holds and 2,056 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,061 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,056 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -230,3 +230,17 @@ The [anointing and service links](https://github.com/bentlema/terraform/pull/121
 Use Moses and Aaron for the joint addresses in 11:1, 13:1, 14:33 and 15:1. Separate them from the people in illustrative cases. In 16:1–2 Moses receives the instructions for Aaron. In 16:17 the priest is alone. Keep the successor in 16:32 unnamed.
 
 Leviticus 21:24 and 23:44 explicitly describe Moses communicating the instructions. Compare the [surviving sons](https://github.com/bentlema/terraform/pull/122) in 10:12 and the bread provision in 24:9. The inset for 24:10–12 identifies the accused through Shelomith, daughter of Dibri, and his unnamed Egyptian father. No family link to his opponent is stated. Keep the family inset separate from the later judgment.
+
+## Numbers camp and census order
+
+Numbers 1:5–15 names the representatives. The tally in 1:20–46 moves Gad to third. Use the order of the four standards in chapter 2 for the twelve offering days of chapter 7 and the march in chapter 10. At the collective gift in 7:1–9 leave wagon partners unspecified. Keep the two transport groups distinct from the Kohathites.
+
+| Side and sequence | Tribal counts in order | Total |
+|---|---|---:|
+| East, first | Judah 74,600 · Issachar 54,400 · Zebulun 57,400 | 186,400 |
+| South, second | Reuben 46,500 · Simeon 59,300 · Gad 45,650 | 151,450 |
+| West, third | Ephraim 40,500 · Manasseh 32,200 · Benjamin 35,400 | 108,100 |
+| North, fourth | Dan 62,700 · Asher 41,500 · Naphtali 53,400 | 157,600 |
+| All four | Levites excluded from this count | 603,550 |
+
+[Camp evidence](https://github.com/bentlema/terraform/pull/123) supports the Gad captain by name, tribe and position. Preserve Reuel in Numbers 2:14 and Deuel in 1:14, 7:42 and 10:20. Leave the father’s variation open. Do not use 2:14 to establish Deuel’s name or to connect this captain to the Midianite household. Numbers 3:24 names a different Eliasaph, son of Lael.
