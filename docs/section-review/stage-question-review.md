@@ -2,6 +2,10 @@
 
 The review covers the five most frequent single-person portrait gaps in the December 31 snapshot. The [portrait audit](portrait-audit.md) reports the resulting priorities. The roster remains unchanged.
 
+## Moses in Exodus, Acts and Hebrews
+
+Exodus 2:2, Acts 7:20 and Hebrews 11:23 agree on three months in the household. Preserve both parents in Hebrews. Distinguish the infant at the river from the later naming in Exodus 2:10. Acts 7:23 gives forty at the visit to his brethren and 7:30 measures another forty years before the burning bush. Exodus 7:7 names Moses at eighty and Aaron at eighty-three. Hebrews 11:24–27 recalls an adult decision without fixing a birthday or identifying the departure by date.
+
 ## Joseph from sale to authority
 
 Genesis 37:2 gives seventeen at the opening. Genesis 39:21–23 describes increasing responsibility in prison. The shift to a young adult study here is an artistic transition. Genesis 40:4 gives a season in custody for the two officers. The two full years in 41:1 follow the butler’s restoration and forgetfulness. They do not measure Joseph’s entire imprisonment.

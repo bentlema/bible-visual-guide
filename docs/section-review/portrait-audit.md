@@ -598,6 +598,10 @@ The latest graph totals below use an in-memory comparison of the merged relation
 
 Do not turn shared register positions into automatic individual matches. Keep the Mizraim and Dedan lettering entries, the Benjamin generation question and the repeated names around Seir in review. The shared-parent comparison also includes Lot’s household where an individual may occupy more than one kinship role. Inspect the narrative before adding any link.
 
+## The midwives and Moses’ household
+
+[Exodus role links](https://github.com/bentlema/terraform/pull/165) distinguish the command to Shiphrah and Puah in 1:15–17 from the subsequent summons in 1:18–19. The order in 1:22 addresses all the people. In 2:5 the royal maid fetches the ark. In 2:7–9 the sister offers to call a nurse, calls the mother and Pharaoh’s daughter promises wages. Numbers 26:59 supplies Jochebed’s name. The adoption in Exodus 2:10 follows the child’s growth.
+
 ## Genesis and Exodus family insets
 
 Genesis 10:21 recalls Japheth in the margin of Shem’s branch. Genesis 22:20 directly names Abraham as the recipient of the report. Reuse his preceding reference before cutting to Nahor’s family register. The speaker remains unidentified.
@@ -688,13 +692,14 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
 
-[Dashboard source at merge](https://github.com/bentlema/terraform/commit/ca25fb3b74714b6ef17e295c0ed6c9f6e28443af) projects 6,494 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 6,513 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
+[Dashboard source at merge](https://github.com/bentlema/terraform/commit/76732ba0c9f49c0a793abd0190dfe9c32a7715b5) projects 6,500 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 24 additional links, including one possible link. Together the passes account for 6,521 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
 
 | Proposed role | Additional links | Cast sections | Editorial decision |
 |---|---:|---:|---|
 | Beloved disciple | 9 | 4 | John 13:23–26, 19:26–27, 20:2–8 and 21:20–24 follow the unnamed witness. In 21:7 keep him among the seven already counted. Avoid adding an eighth or assigning a name. |
 | Gabriel | 8 | 7 | Daniel 8:15–19 and 9:20–23 connect the appearances. Luke 1:19,26 names Gabriel. Preserve the review of visual continuity. Keep Daniel 10’s speaker unnamed. |
 | Second hearer | 4 | 1 | John 1:35–40 names Andrew. Keep the companion separate from the beloved-disciple proposal unless stronger evidence emerges. |
+| Sister at the river | 2 | 2 | In Exodus 2:7–8 the sister speaks to Pharaoh’s daughter and calls the child’s mother. Keep her distinct from the maid who fetched the ark. Leave identification with Miriam open. |
 | Michael | 1 | 1 | Daniel 12:1 supplies the cast section. The possible link concerns the dispute over Moses’ body in Jude 9. Keep Daniel 10:13,21 as reported help and the body outside the frame. |
 
 The optional audit counts 1,939 distinct recorded sibling or twin pairs in the expanded projection. No repeated pairs or overlaps with recorded parent chains appeared. It ignores possible links and indirect descent labels. Treat any future overlap as a review question, never an automatic change to kinship.

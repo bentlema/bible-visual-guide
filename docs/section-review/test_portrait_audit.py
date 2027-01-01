@@ -577,6 +577,12 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.deut["1:9-18"], ["exodus/moses"])
 
     def test_exodus_river_roles_and_gershom(self):
+        for ref in ("1:15-19", "1:20-22"):
+            self.assertCountEqual(self.ex[ref], ["exodus/shiphrah", "exodus/puah",
+                                                 "exodus/pharaoh-oppression"])
+        self.assertCountEqual(self.ex["2:5-10"], ["exodus/pharaoh-daughter-rescuer",
+                                                  "exodus/pharaoh-daughter-maid", "exodus/moses",
+                                                  "exodus/sister-watching-the-ark", "exodus/jochebed"])
         sister = "exodus/sister-watching-the-ark"
         self.assertIn(sister, self.ex["2:1-4"])
         self.assertIn(sister, self.ex["2:5-10"])

@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Exodus review](portrait-audit.md) separates the midwives’ audiences, the maid and the sister at the river. [Moses’ life stages](stage-question-review.md) compare Exodus with Acts and Hebrews.
+
 [Migration review](portrait-audit.md) compares the travel and household totals and records the order of Jacob’s blessings. The family remains in the same inventory.
 
 [Genesis travel groups](portrait-audit.md) distinguish the ten who leave, the nine who return and the eleven reunited after Simeon’s release. Benjamin’s precise age remains open.
