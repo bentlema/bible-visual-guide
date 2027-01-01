@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 937 reviewed section anchors with 962 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 957 reviewed section anchors with 989 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -202,8 +202,20 @@ Read the Gilboa accounts alongside both Gibeon registers. The registers name Jon
 
 At Nob distinguish the priest’s gifts from Doeg’s later report. At the gate distinguish the order of departure from the order of arrival. Cushi leaves first and Ahimaaz arrives first. Compare 2 Samuel 21:18 with 1 Chronicles 20:4 without replacing Gob and Saph with Gezer and Sippai.
 
+## Luke’s register and the call at the receipt of custom
+
+Follow Luke 3:23–38 in reading order across six sections. At the break between verses 35 and 36 compare Genesis 11:12 and 1 Chronicles 1:18. Retain Sala, Salah and Shelah as printed locally. Only Luke places Cainan between Sala and Arphaxad here. Compare the separate Cainan in verse 37 with Genesis 5:9.
+
+| Account | Man with palsy | Call and meal | Fasting |
+|---|---|---|---|
+| Matthew 9:1–17 | Bed brought to Jesus | Matthew and the appeal to mercy | John’s disciples ask |
+| Mark 2:1–22 | Four carriers open the roof | Levi son of Alphaeus | New cloth and old garment |
+| Luke 5:17–39 | Couch lowered through tiling | Levi gives a feast in his own house | Preference for old wine closes the comparison |
+
+Parallel buttons compare accounts without assigning the same face. Matthew 9:13 and 12:7 both lead back to Hosea 6:6. Keep the meal and the sabbath grain separate.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,924 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,978 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.

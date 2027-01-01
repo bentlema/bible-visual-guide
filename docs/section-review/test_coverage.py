@@ -30,6 +30,29 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_luke_preserves_both_cainans_and_levi_review(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        holds = review.stage_holds(data, ids, {(p["id"], p["stage"]) for p in data["proposals"]})
+
+        def scene(book, span):
+            lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            row, = [line for line in lines if line.startswith(span + " ")]
+            names = row.split(" | ")[0].split()[1:]
+            return review.export_cast(book, int(span.split(":")[0]), names, ids, holds)
+
+        proposed = "luke/cainan-between-sala-and-arphaxad"
+        cast, pending = scene("luke", "3:36-36")
+        self.assertEqual(cast[:2], [proposed, "genesis/arphaxad"])
+        self.assertEqual(pending[proposed], ["genealogy"])
+        self.assertNotIn("genesis/cainan", cast)
+        earlier, _ = scene("luke", "3:37-38")
+        self.assertIn("genesis/cainan", earlier)
+        self.assertNotIn(proposed, earlier)
+        for book, span in (("mark", "2:13-17"), ("luke", "5:27-32")):
+            _, pending = scene(book, span)
+            self.assertEqual(pending["mark/levi-at-receipt-of-custom"], ["identity-review"])
+
     def test_saul_sons_in_register_and_battle_order(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}
