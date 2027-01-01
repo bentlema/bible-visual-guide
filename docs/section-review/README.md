@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Royal readings and life stages](stage-question-review.md) keep passage-specific ages and dates while preserving a single identity for each king.
+
 [David at Hebron](stage-question-review.md) separates the beginning of the reign over Judah from the later covenant with all Israel. The two family registers retain an undated study.
 
 [Portrait guidance](portrait-audit.md) compares 23 conditional portrait drafts with 27 additional KJV references. All 15 studies outside the cast remain on hold.

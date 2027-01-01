@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Preserve parallel royal readings and verify scenes with multiple life stages · January 1, 2027
+
+[Life-stage review](section-review/stage-question-review.md) compares the accessions of Ahaziah, Joash and Jehoiachin and the two release dates. Eight scene refinements keep all IDs and verse ranges. Scanned 4,834 drafts in memory. Added regression coverage for all eight scenes with repeated identities, including Samson, and for four parallel accession scenes. The David test now exercises the same stage rules as the export. No production approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Distinguish David’s two anointings at Hebron · January 1, 2027
 
 [Life-stage review](section-review/stage-question-review.md) aligns the later Hebron gathering with 2 Samuel 5 and reserves an undated likeness for the two Chronicles registers. Updated the question route totals from the 180 entries. Rechecked 4,834 drafts in memory. Four stage assignments changed without changing any outstanding identity set. Added six regression cases. No new portrait, production decision, rendering or deployment.

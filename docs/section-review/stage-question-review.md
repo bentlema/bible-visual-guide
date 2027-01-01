@@ -6,6 +6,29 @@ The review covers the five most frequent single-person portrait gaps in the Dece
 
 Judah anoints David in 2 Samuel 2:4. The age of thirty in 5:4 marks the beginning of his reign. The account gives seven years and six months over Judah in Hebron (2:11 and 5:5). The elders of Israel later make a covenant with him there (5:1–3). Match this gathering to 1 Chronicles 11:1–3 and 12:38–40. The early Jerusalem portrait describes David’s life stage while the scene remains in Hebron. The registers in 1 Chronicles 2:9–17 and 3:1–9 use an undated inset. Neither fixes a single age for the entire family.
 
+## Royal accession and release
+
+| Subject | Kings | Parallel | Direction |
+|---|---|---|---|
+| Ahaziah of Judah | 2 Kings 8:26 gives twenty-two | 2 Chronicles 22:2 gives forty-two | Retain each reading in its own portrait study. Both notices name Athaliah. |
+| Joash of Judah | 2 Kings 11:2–3,21 names Jehosheba and gives six years hidden and accession at seven | 2 Chronicles 22:11–12 and 24:1 name Jehoshabeath and preserve those intervals | The nurse and chronology support the infant study as an illustration. The rescue verse gives no exact age. Distinguish the northern king of 2 Kings 13:10. |
+| Jehoiachin | 2 Kings 24:8 gives eighteen years and a reign of three months | 2 Chronicles 36:9 gives eight years and three months and ten days of rule | Use the youth study in Kings and the child study in Chronicles. Keep one inventory identity. |
+| Jehoiachin’s release | 2 Kings 25:27 gives day 27 | Jeremiah 52:31 gives day 25 | Preserve both dates in month twelve of captivity year 37. Reuse the older likeness. Neither passage specifies a sequence of two releases. |
+
+## One person in multiple stages
+
+The eight sections below each use two cast tokens for one identity. The reader export lists the person once and retains all pending studies. The primary portrait has no stage label in that list. Read the scene text for the order of shots, especially in Paul’s recollection.
+
+| Section | Treatment |
+|---|---|
+| Judges 16:15–22 | Samson’s primary likeness gives way to the captive after the shaving. |
+| 2 Kings 21:1–9 and 2 Chronicles 33:1–9 | Manasseh begins at twelve. Show the adult across the longer reign. |
+| 2 Chronicles 24:1–3 | Joash begins at seven. Allow time to pass before the household notice. |
+| 2 Chronicles 34:1–7 | Josiah begins at eight. Distinguish his age from years eight and twelve of his reign. |
+| Acts 7:9–16 | Joseph passes from youth to the governor’s office. |
+| Acts 7:17–29 | The infant Moses and Moses at forty require two studies. |
+| Acts 22:1–5 | The mature speaker recalls his education under Gamaliel. Return to the speaker after the recollection. |
+
 ## Life stages
 
 | Person | Direction | KJV basis |

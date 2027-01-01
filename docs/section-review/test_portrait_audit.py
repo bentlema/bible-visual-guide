@@ -312,11 +312,64 @@ class ParallelRegisters(unittest.TestCase):
         self.esther = read("esther")
         self.psalms = read("psalms")
 
+    def test_multiple_stages_and_parallel_accessions(self):
+        import json
+        from collections import Counter
+        from portrait_audit import review
+        family = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **family["people"]}
+        studies = {(x["id"], x["stage"]) for x in family["proposals"]}
+        holds = review.stage_holds(family, ids, studies)
+        expected = {
+            ("judges", "16:15-22", "judges/samson"): ["primary", captivity"],
+            ("2-kings", "21:1-9", "2-kings/manasseh-son-of-hezekiah"): ["primary", adult"],
+            ("2-chronicles", "24:1-3", "2-kings/joash-son-of-ahaziah"): ["primary", adult"],
+            ("2-chronicles", "33:1-9", "2-kings/manasseh-son-of-hezekiah"): ["primary", adult"],
+            ("2-chronicles", "34:1-7", "1-kings/josiah-king-of-judah"): ["primary", youth"],
+            ("acts", "7:9-16", "genesis/joseph"): ["youth", primary"],
+            ("acts", "7:17-29", "exodus/moses"): ["infant", age-40"],
+            ("acts", "22:1-5", "acts/paul-of-tarsus"): ["student", mature-ministry"],
+        }
+        parallels = {
+            ("2-kings", "8:25-29"): ("AhaziahSouth", "age-22"),
+            ("2-chronicles", "22:1-6"): ("AhaziahChron", "age-42"),
+            ("2-kings", "24:8-17"): ("JehoiachinYoung", "youth"),
+            ("2-chronicles", "36:9-10"): ("JehoiachinChron", "age-8"),
+        }
+        self.assertEqual(ids["AhaziahSouth"], ids["AhaziahChron"])
+        self.assertEqual(ids["JehoiachinYoung"], ids["JehoiachinChron"])
+        self.assertNotEqual(ids["JoashNorth"], ids["JoashChild"])
+        actual = {}
+        for title in review.CODES:
+            slug = title.lower().replace(" ", "-")
+            for line in (review.HERE / (slug + ".txt")).read_text(encoding="utf8").splitlines():
+                if not line.strip() or line.startswith("#"):
+                    continue
+                ref, *names = line.split(" | ")[0].split()
+                chapter = int(ref.split(":")[0])
+                cast, pending = review.export_cast(slug, chapter, names, ids, holds)
+                if (slug, ref) in parallels:
+                    token, stage = parallels.pop((slug, ref))
+                    self.assertIn(token, names)
+                    self.assertEqual(pending[ids[token]], [stage])
+                for key, count in Counter(ids[n] for n in names if n != "-").items():
+                    if count < 2:
+                        continue
+                    labels = [holds.get((slug, chapter, n), "primary")
+                              for n in names if ids[n] == key]
+                    self.assertEqual(cast.count(key), 1)
+                    self.assertEqual(pending[key], [v for v in labels if v != "primary"])
+                    actual[slug, ref, key] = labels
+        self.assertFalse(parallels)
+        self.assertEqual(actual, expected)
+
     def test_david_at_hebron_and_in_undated_registers(self):
         import json
         from portrait_audit import review
         family = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **family["people"]}
+        studies = {(x["id"], x["stage"]) for x in family["proposals"]}
+        holds = review.stage_holds(family, ids, studies)
         for book, ref, stage in [
                 ("2-samuel", "2:1-4", "age-30"),
                 ("2-samuel", "5:1-5", "early-jerusalem"),
@@ -328,14 +381,9 @@ class ParallelRegisters(unittest.TestCase):
             lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
             line = next(row for row in lines if row.startswith(ref + " "))
             cast = line.split(" | ")[0].split()[1:]
-            active = []
-            for name in cast:
-                if ids[name] == "ruth/david":
-                    for span, label in family["scene_reviews"][book][name].items():
-                        bounds = span.split("-")
-                        if int(bounds[0]) <= chapter <= int(bounds[-1]):
-                            active.append(label)
-            self.assertEqual(active, [stage], (book, ref))
+            assigned, pending = review.export_cast(book, chapter, cast, ids, holds)
+            self.assertEqual(assigned.count("ruth/david"), 1)
+            self.assertEqual(pending["ruth/david"], [stage], (book, ref))
 
     def test_samson_stage_holds_survive_export(self):
         import json
