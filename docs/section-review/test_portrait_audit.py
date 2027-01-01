@@ -359,8 +359,10 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(len(set(scouts)), 12)
         self.assertEqual(len(set(fathers)), 12)
         self.assertTrue(set(scouts).isdisjoint(fathers))
+        self.assertEqual(self.nu["13:17-25"][4:], ["exodus/moses"] + scouts)
         self.assertEqual(scouts, self.nu["13:26-33"][2:])
         self.assertEqual(scouts, self.nu["14:26-38"][2:])
+        self.assertEqual(self.deut["1:41-46"], ["exodus/moses"])
         self.assertEqual(scouts[4], "exodus/joshua")
         self.assertEqual(fathers[4], "exodus/nun-father-of-joshua")
         land = self.nu["34:16-29"]
@@ -404,7 +406,7 @@ class ParallelRegisters(unittest.TestCase):
             self.assertIn("2-kings/nebuzaradan", self.jer[ref])
 
     def test_hebron_order(self):
-        a, s, t, father = self.nu["13:17-25"]
+        a, s, t, father = self.nu["13:17-25"][:4]
         self.assertEqual(father, "numbers/anak")
         self.assertEqual([s, a, t], self.jos["15:13-19"][1:4])
         self.assertEqual([s, a, t], self.jdg["1:8-15"][:3])

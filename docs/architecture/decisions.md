@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Trace the scouts from the camp to Eshcol and Hormah · January 1, 2027
+
+[Camp and scout review](../section-review/portrait-audit.md) restores Moses and the twelve scouts in Numbers 13:17–25. Preserve unnamed bearers and distinguish the joint report from the adverse verdict. Restore Moses in Deuteronomy 1:37,42–43. [Reader links](https://github.com/bentlema/terraform/pull/125) include both recipients of the report. Checked all 4,834 ranges and the treatment register in memory. There are 610 matching casts, 2,171 holds and 2,053 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace the Levite households, service assignments and redemption count · January 1, 2027
 
 [Levite review](../section-review/portrait-audit.md) preserves the 300-person difference in Numbers 3, checks the 1,365 shekels and 8,580 service total, and leaves the differing entry ages open. [Reader relations](https://github.com/bentlema/terraform/pull/124) add six non-genealogical links. Checked the Numbers cast and 4,834 ranges in memory. There are 609 matching casts, 2,171 holds and 2,054 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
