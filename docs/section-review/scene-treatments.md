@@ -5,7 +5,7 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | Book | Sections |
 |---|---:|
 | Genesis | 20 |
-| Exodus | 87 |
+| Exodus | 86 |
 | Leviticus | 76 |
 | Numbers | 35 |
 | Deuteronomy | 91 |
@@ -16,7 +16,7 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | 2 Samuel | 11 |
 | 1 Kings | 12 |
 | 2 Kings | 7 |
-| 1 Chronicles | 35 |
+| 1 Chronicles | 34 |
 | 2 Chronicles | 19 |
 | Ezra | 15 |
 | Nehemiah | 23 |
@@ -70,7 +70,7 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | 3 John | 0 |
 | Jude | 8 |
 | Revelation | 104 |
-| Total | 2,070 |
+| Total | 2,068 |
 
 | Treatment | Count | Direction |
 |---|---:|---|
@@ -78,13 +78,13 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | map | 50 | Trace divisions, borders or spatial arrangements. Mark uncertain geography. |
 | sign | 24 | Keep the focus on the stated image, object or creature. |
 | unresolved | 31 | Leave individual casting open pending identification. |
-| register | 43 | Use names and counts, preserving distinctions among households and totals. |
+| register | 42 | Use names and counts, preserving distinctions among households and totals. |
 | community | 71 | Show people collectively, with no invented focal identity. |
 | ritual | 70 | Show the sequence, materials and roles of an observance. |
 | instruction | 305 | Illustrate the law or address through a representative example or diagram. |
 | route | 13 | Follow the sequence of movement or stations. |
 | poetry | 451 | Keep figures of speech within the song or blessing. |
-| objects | 76 | Emphasize construction, measurements, materials or furnishings. |
+| objects | 75 | Emphasize construction, measurements, materials or furnishings. |
 | oracle | 407 | Follow the announced warning, promise or restoration. Keep the addressee separate from the speaker. |
 | vision | 99 | Preserve the reported sequence of images. Avoid identifying a figure from a visual similarity alone. |
 | letter | 379 | Anchor the passage in the written message, its hearers or a stated example. Keep absent correspondents off screen. |

@@ -187,6 +187,14 @@ class ParallelRegisters(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_stages(books, index, studies)
 
+    def test_tabernacle_workers_and_washing(self):
+        maker, partner = "exodus/bezaleel", "exodus/aholiab"
+        self.assertEqual(self.chr["2:18-24"], ["exodus/uri-father-of-bezaleel", maker])
+        self.assertEqual(self.ex["38:1-7"], [maker])
+        self.assertCountEqual(self.ex["36:1-7"], [maker, partner, "exodus/moses"])
+        self.assertCountEqual(self.ex["40:29-33"],
+                              ["exodus/" + n for n in ("moses", "aaron", "nadab", "abihu", "eleazar", "ithamar")])
+
     def test_sinai_and_priestly_registers(self):
         self.assertEqual(self.ex["24:15-18"], ["exodus/moses"])
         self.assertEqual(self.ex["24:9-11"], ["exodus/" + n for n in ("moses", "aaron", "nadab", "abihu")])
