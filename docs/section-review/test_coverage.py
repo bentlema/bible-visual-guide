@@ -11,6 +11,16 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_philip_of_the_seven(self):
+        rows = (review.HERE / "acts.txt").read_text(encoding="utf8").splitlines()
+        for span in ("6:1-7", "8:5-13", "8:26-35", "8:36-40", "21:7-16"):
+            row, = [line for line in rows if line.startswith(span + " ")]
+            cast, description = row.split(" | ")
+            self.assertIn("PhilipTheEvangelistAc15", cast.split())
+            self.assertNotIn("PhilipMt", cast.split())
+            if span == "8:36-40":
+                self.assertIn("Jesus Christ is the Son of God", description)
+
     def test_matthias_selection_and_gate_witness(self):
         rows = (review.HERE / "acts.txt").read_text(encoding="utf8").splitlines()
         def cast(span):
@@ -1568,6 +1578,19 @@ class CanonTests(unittest.TestCase):
             ["Acts 4:32-37","recalls","Acts 2:42-47"],
             ["Acts 5:27-32","recalls","Acts 4:13-22"],
             ["Acts 5:12-16","recalls","Acts 3:11-16"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["Acts 8:26-35","continues","Acts 8:14-25"],
+            ["Acts 9:1-9","continues","Acts 8:1-4"],
+            ["Acts 7:9-16","recalls","Genesis 23:17-20"],
+            ["Acts 7:9-16","recalls","Genesis 33:17-20"],
+            ["Acts 7:9-16","recalls","Genesis 50:4-14"],
+            ["Acts 7:9-16","recalls","Joshua 24:29-33"],
+            ["Acts 22:17-21","recalls","Acts 8:1-4"],
+            ["Acts 11:19-26","recalls","Acts 7:51-60"],
+            ["Acts 8:5-13","recalls","Acts 6:1-7"],
+            ["Acts 8:14-25","recalls","Acts 1:6-11"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]

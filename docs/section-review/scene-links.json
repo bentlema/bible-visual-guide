@@ -2750,5 +2750,15 @@
   ["Acts 4:13-22", "recalls", "Acts 3:1-10"],
   ["Acts 4:32-37", "recalls", "Acts 2:42-47"],
   ["Acts 5:27-32", "recalls", "Acts 4:13-22"],
-  ["Acts 5:12-16", "recalls", "Acts 3:11-16"]
+  ["Acts 5:12-16", "recalls", "Acts 3:11-16"],
+  ["Acts 8:26-35", "continues", "Acts 8:14-25"],
+  ["Acts 9:1-9", "continues", "Acts 8:1-4"],
+  ["Acts 7:9-16", "recalls", "Genesis 23:17-20"],
+  ["Acts 7:9-16", "recalls", "Genesis 33:17-20"],
+  ["Acts 7:9-16", "recalls", "Genesis 50:4-14"],
+  ["Acts 7:9-16", "recalls", "Joshua 24:29-33"],
+  ["Acts 22:17-21", "recalls", "Acts 8:1-4"],
+  ["Acts 11:19-26", "recalls", "Acts 7:51-60"],
+  ["Acts 8:5-13", "recalls", "Acts 6:1-7"],
+  ["Acts 8:14-25", "recalls", "Acts 1:6-11"]
 ]

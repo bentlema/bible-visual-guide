@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Stephen, Samaria and the road to Gaza · January 1, 2027
+
+Compare Acts 7:16 with Abraham’s purchase at Machpelah, Jacob’s field at Shechem, Jacob’s burial and Joseph’s burial. These reading links leave the differences in buyers, locations and subjects for review. Do not assign a common tomb. The age register already selects young Saul in Acts 7–8. Philip of the seven remains distinct from the apostle. Keep the treasurer’s confession in Acts 8:37.
+
+[Graph #246](https://github.com/bentlema/terraform/pull/246) merged. Live deployment remains unverified. Local checks covered 31,102 verse addresses across 4,834 sections, 2,762 link pairs, Philip’s cast assignments and 20 navigation directions for 10 new links. No approval or rendering changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Jerusalem from the ascension through Gamaliel’s counsel · January 1, 2027
 
 Follow the selection of Matthias after the eleven gather. Leave the house at Pentecost unidentified. Peter cites Joel and the Psalms. The man who asks Peter and John for alms stands with them at the hearing. Keep the two examples in Gamaliel’s address in reported speech.
