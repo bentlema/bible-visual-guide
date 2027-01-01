@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,027 reviewed section anchors with 2,736 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,027 reviewed section anchors with 2,752 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -611,3 +611,9 @@ Joseph requests the body in all four accounts. Mark describes Pilate checking wi
 Mary Magdalene’s initial report to Peter and the other disciple concerns the missing body. Her later testimony concerns seeing Jesus. Preserve the messengers and timing each account gives. Only Luke names Cleopas. Thomas is absent at the first gathering in John. The invitation to examine Jesus’ hands and side does not establish physical contact.
 
 [Graph #244](https://github.com/bentlema/terraform/pull/244) merged. Live deployment remains unverified. Local tests covered 31,102 verse addresses across 4,834 sections, 2,736 link pairs, resurrection cast checks and 26 navigation directions for 13 new links. No approval or rendering changes.
+
+## Jerusalem from the ascension through Gamaliel’s counsel
+
+Follow the selection of Matthias after the eleven gather. Leave the house at Pentecost unidentified. Peter cites Joel and the Psalms. The man who asks Peter and John for alms stands with them at the hearing. Keep the two examples in Gamaliel’s address in reported speech.
+
+[Graph #245](https://github.com/bentlema/terraform/pull/245) merged. Live deployment remains unverified. Local checks covered 31,102 verse addresses across 4,834 sections, 2,752 link pairs, the selection and gate cast tests and 32 navigation directions for 16 new links. No approval or rendering changes.
