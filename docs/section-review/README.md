@@ -1,5 +1,19 @@
 # Section review through Revelation
 
+## 1 Kings · Editorial checkpoint
+
+[120 section drafts](1-kings.txt) cover chapters 1–22 exactly once in KJV verse order. Of these, 107 have a tracked cast or stage hold, including 18 with pending portrait studies. A clear cast check alone cannot authorize artwork. The nine-book audit now covers 859 drafts across 6,788 verses. Another 966 chapters remain outside this register. The [review file](family-review.json) now holds 44 studies and 119 proposed links, subject to reconciliation with the reader.
+
+### Identity decisions
+
+- Case 16 keeps the parent_of link from 1-kings/abishalom to 1-kings/maachah-1-kings-15-2 possible only. Read 1 Kings 15:2,10,13 and 2 Chronicles 11:20, 13:2, 15:16 together. Preserve Abishalom, Absalom and Uriel as written. No automatic intervening generation or direct biological link from the queen mother to Asa. Even probable preview excludes this father.
+- In 3:16–28 both speakers claim the living infant. The compassionate plea identifies the mother without fixing her original speaking order. In 19:16 use 2 Kings 9:2 to retain Jehoshaphat between Nimshi and Jehu. Keep Jehu son of Hanani distinct.
+- Keep the artisan of 7:13–14 separate from King Hiram. Revisit Naphtali and Dan alongside 2 Chronicles 2:14 before adding tribal descent. Do not assign the officers’ Nathan in 4:5 from name alone. Compare Chalcol and Mahol in 4:31 with 1 Chronicles 2:6 before merging any profile.
+
+### Review queue
+
+Compare the older Solomon study with his accession likeness. Reuse the two pending Shilonite stages, separate from the priest. Check whether Hadad’s host, Elijah’s servant at Beersheba, the speaker at Aphek and Benhadad in chapter 20 should reuse existing identities. The two witnesses in 21:13 need distinct faces without an invented speaking order. Hold all new studies for review. Next trace the parallel reigns into 2 Kings.
+
 ## 2 Samuel 7–24 and reader reconciliation
 
 [Full chapter range](2-samuel.txt) now covers 695 verses exactly once, with 100 of 112 sections carrying tracked portrait holds. This is draft scene coverage. The source registry remains separate. [Reader data](https://github.com/bentlema/terraform/blob/f004ed3ffdfbfcab07bbcbcd03287315f73231b4/aws/portrait-dashboard/2-samuel.txt) touches 153 of 155 current entries. The watchman in 13:34 observes the returning princes without a recorded conversation. Preserve that scene association. Hold Ribai until the correct son is distinguished. Both browser fixtures passed, including both Mephibosheth lines. Whole-graph tests check missing book projections, duplicates and cycles in both ancestry modes. Existing 1 Samuel links are reused.
