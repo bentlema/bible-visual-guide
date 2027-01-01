@@ -4501,7 +4501,8 @@
     "RiverPharaohEz": "ezekiel/pharaoh-river-oracle",
     "GogMagogEz": "ezekiel/gog-of-magog-oracle",
     "SisterRiverEx": "exodus/sister-watching-the-ark",
-    "GershomNewbornEx": "exodus/gershom"
+    "GershomNewbornEx": "exodus/gershom",
+    "AhimelechSonOfAbiathar": "2-samuel/ahimelech"
   },
   "columns": [
     "subject",

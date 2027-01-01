@@ -15,15 +15,15 @@ From this directory run `python portrait_audit.py "$PCE" "$INVENTORY" "$READER_S
 | Of those, conditional editorial studies | 23 |
 | Of those, unresolved group or person readings without a study | 12 |
 | People with selected approved primaries | 612 |
-| Roster people in tracked cast | 1,637 |
+| Roster people in tracked cast | 1,638 |
 | Selected people in tracked cast | 598 |
-| Roster people without a cast token | 1,785 |
+| Roster people without a cast token | 1,784 |
 | Proposed cast IDs outside the roster | 82 |
 | Open inventory questions | 180 |
 | Questions explicitly referenced by a study | 76 |
 | Questions without that structured reference | 104 |
 
-See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 1,785 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
+See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 1,784 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
 
 ## All 35 missing prompts
 
@@ -204,3 +204,11 @@ Exodus 4:20 says Moses took his wife and sons. Reuse the two sons identified in 
 Exodus 14:8–10 places Pharaoh in the pursuit. Psalm 136:15 explicitly names him with his host in the overthrow. Reuse his selected portrait for the approach, without inventing a close view of his last moments. Remove the previous poetry-only treatment for Psalm 136:10–16. Psalm 77:20 names Moses and Aaron as leaders. Exodus 15:20 identifies Miriam by her relationship to Aaron without requiring him in the timbrel scene.
 
 [Wilderness evidence](https://github.com/bentlema/terraform/pull/118) distinguishes Aaron’s charge to preserve the manna from Joshua’s orders at Rephidim. Keep Hur on the hill with Aaron. Deuteronomy 25:17–19 recalls the attack on the weary rear of the company. That recollection does not require a portrait of the ancestor Amalek.
+
+## Sinai and the priestly houses
+
+Exodus 19:24–25 anticipates Aaron’s ascent. Exodus 24:1–2 gives the limits of approach and 24:9–11 shows the company ascending. Joshua rises with Moses in 24:13. Leave his stopping point open, with Aaron and Hur available to the elders. Only Moses is described entering the cloud. Joshua speaks again on the descent in 32:17.
+
+Exodus 6:23 identifies both parents of the four sons. Compare Numbers 3:2–4 and 26:60–61 with 1 Chronicles 6:3 and 24:1–2. Use the earlier register for Nadab and Abihu. Neither lived to participate in the later division by lot. The sixteen and eight in 1 Chronicles 24:4 count heads of houses. Keep [descent distinct from direct parentage](https://github.com/bentlema/terraform/pull/119).
+
+The father, office and colleague of Ahimelech agree in 2 Samuel 8:17 and 1 Chronicles 24:3,6. Keep him distinct from the father of Abiathar in 1 Samuel 22:20 and the Hittite in 26:6. The parallel list in 1 Chronicles 18:16 reads Abimelech. Preserve that spelling and defer assigning a likeness in that verse.

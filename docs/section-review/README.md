@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Sinai witnesses and priestly houses](portrait-audit.md) distinguishes the sons of Aaron and the two generations of priests named Ahimelech.
+
 [Crossing witnesses](portrait-audit.md) connects Exodus 14 with Psalms 77 and 136. The updated treatment register excludes the newly cast Psalm 136 passage.
 
 [Exodus and the psalms](portrait-audit.md) distinguishes the audience, speaker and intercessor in the plague narratives and keeps each song in its own order.
