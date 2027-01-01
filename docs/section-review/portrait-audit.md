@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 596 have matching tracked cast, 2,171 have holds and 2,067 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 602 have matching tracked cast, 2,171 have holds and 2,061 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,067 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,061 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -224,3 +224,9 @@ Second Chronicles 1:5 names the maker of the altar in Exodus 38:1–7. Show Beza
 Exodus 29 gives the instructions. Leviticus 8 recounts the ceremony. Use the sons named in Exodus 28:1 and Numbers 3:2–3 for the collective references to Aaron’s sons. At the first ram in Exodus 29:15–18 all five lay hands on the animal. The matching ceremony appears in Leviticus 8:18–21. Preserve the local order of each account, including where the sprinkling appears in Exodus 29:21 and Leviticus 8:30.
 
 The [anointing and service links](https://github.com/bentlema/terraform/pull/121) distinguish oil poured on Aaron’s head from the sprinkling of the priests and garments. All four sons are called on the eighth day. Leviticus 9:9,12–13,18 describes their assistance collectively. Leave the division of work among them open. After the deaths in chapter 10, only Eleazar and Ithamar join Aaron in the instructions of 10:12–15.
+
+## Leviticus speakers and witnesses
+
+Use Moses and Aaron for the joint addresses in 11:1, 13:1, 14:33 and 15:1. Separate them from the people in illustrative cases. In 16:1–2 Moses receives the instructions for Aaron. In 16:17 the priest is alone. Keep the successor in 16:32 unnamed.
+
+Leviticus 21:24 and 23:44 explicitly describe Moses communicating the instructions. Compare the [surviving sons](https://github.com/bentlema/terraform/pull/122) in 10:12 and the bread provision in 24:9. The inset for 24:10–12 identifies the accused through Shelomith, daughter of Dibri, and his unnamed Egyptian father. No family link to his opponent is stated. Keep the family inset separate from the later judgment.

@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Leviticus speakers](portrait-audit.md) separates named recipients from representative examples and retains a single priest within the veil.
+
 [Ordination and the eighth day](portrait-audit.md) compares the instructions with the ceremony. The register now tracks the first ram with the full family cast.
 
 [Tabernacle craftsmen](portrait-audit.md) separates construction from the later use at Gibeon and records two more scenes with selected cast.
@@ -24,7 +26,7 @@
 
 [Private reader export](scene-treatments.md) includes treatment labels. Use the compatible [packaging script](https://github.com/bentlema/terraform/pull/111) for new exports.
 
-[Scene treatments](scene-treatments.md) cover all 2,067 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
+[Scene treatments](scene-treatments.md) cover all 2,061 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
 
 [Prophetic review](scene-treatments.md) covers the Old Testament. Keep the three Ezekiel studies conditional.
 
