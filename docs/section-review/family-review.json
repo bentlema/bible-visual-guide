@@ -2584,7 +2584,27 @@
     "JosephsStewardGe217": "genesis/josephs-steward",
     "EphraimGe117": "genesis/ephraim",
     "ManassehGe264": "genesis/manasseh",
-    "JosephGe215Elder": "genesis/joseph"
+    "JosephGe215Elder": "genesis/joseph",
+    "PharaohOppressionEx": "exodus/pharaoh-oppression",
+    "ShiphrahEx": "exodus/shiphrah",
+    "PuahEx": "exodus/puah",
+    "JochebedEx": "exodus/jochebed",
+    "PharaohDaughterRescuerEx": "exodus/pharaoh-daughter-rescuer",
+    "PharaohDaughterMaidEx": "exodus/pharaoh-daughter-maid",
+    "EgyptianWhoSmoteHebrewEx": "exodus/egyptian-who-smote-hebrew",
+    "HebrewStruckByEgyptianEx": "exodus/hebrew-struck-by-egyptian",
+    "HebrewStrikingFellowEx": "exodus/hebrew-striking-fellow",
+    "HebrewStruckByFellowEx": "exodus/hebrew-struck-by-fellow",
+    "ZipporahEx": "exodus/zipporah",
+    "JethroEx": "exodus/jethro",
+    "PharaohExodusEx": "exodus/pharaoh-exodus",
+    "AmramEx": "exodus/amram",
+    "ElishebaEx": "exodus/elisheba",
+    "HurEx": "exodus/hur",
+    "GershomEx": "exodus/gershom",
+    "EliezerSonOfMosesEx": "exodus/eliezer-son-of-moses",
+    "BezaleelEx": "exodus/bezaleel",
+    "AholiabEx": "exodus/aholiab"
   },
   "columns": [
     "subject",
@@ -4103,6 +4123,14 @@
       },
       "JosephGe215Elder": {
         "50": "older-adult"
+      }
+    },
+    "exodus": {
+      "MosesInfantAc": {
+        "2": "infant"
+      },
+      "MosesFortyAc": {
+        "2": "age-40"
       }
     }
   },

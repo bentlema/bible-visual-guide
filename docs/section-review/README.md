@@ -1,5 +1,13 @@
 # Section review through Revelation
 
+## All 66 books · First complete draft register
+
+[Canonical audit by book](canonical-audit.md) · [Exodus drafts](exodus.txt) · [Opening artwork crosswalk](exodus-crosswalk.md)
+
+Exodus has 136 cast matches, four held sections and 88 without individual assignments. Exodus 2:1–22 needs the infant and forty-year Moses studies and review of the unnamed Hebrew in 2:11. Keep the sister’s young likeness open. Preserve the different kings of chapters 1 and 5 and distinguish Hur supporting Moses from the separate grandfather record. Leave the pronouns of 4:24–26 and precise son ages for review. Use the metal ledger and the distinction between command, manufacture and assembly when reviewing 25–40.
+
+The forty inherited chapter openings and book opening remain intact. The crosswalk matches ranges, not exact compositions. No new production IDs. Prior entries below record earlier snapshots. Full verse coverage does not establish exhaustive casting or final approval.
+
 ## Genesis · Existing reading map reconciled
 
 [261 drafts](genesis.txt) follow the [preservation crosswalk](genesis-crosswalk.md) exactly. All 1,533 KJV verses occur once. 190 sections have selected cast matches, 48 have tracked holds and 23 have no individual assignments. Start review of unqueued compositions with the meeting in 14:17–20 and Hagar at the fountain in 16:7–14. Check earlier portraits against age and continuity before release.
