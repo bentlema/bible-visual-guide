@@ -2406,7 +2406,14 @@
     "OlympasOfRomeRo26": "romans/olympas-of-rome",
     "TertiusWriterOfRo27": "romans/tertius-writer-of-the-epistle",
     "GaiusHostOfRo28": "romans/gaius-host-of-paul-and-the-church",
-    "QuartusBrotherWhoRo29": "romans/quartus-brother-who-sends-greetings"
+    "QuartusBrotherWhoRo29": "romans/quartus-brother-who-sends-greetings",
+    "ChloeNamedInCor0": "1-corinthians/chloe-named-in-the-report-from-corinth",
+    "StephanasOfAchaiaCor1": "1-corinthians/stephanas-of-achaia",
+    "ManRebukedOverCor2": "1-corinthians/man-rebuked-over-his-fathers-wife-at-corinth",
+    "FatherInTheCor3": "1-corinthians/father-in-the-corinthian-report",
+    "TheFathersWifeCor4": "1-corinthians/the-fathers-wife-mentioned-at-corinth",
+    "FortunatusOfTheCor5": "1-corinthians/fortunatus-of-the-corinthian-delegation",
+    "AchaicusOfTheCor6": "1-corinthians/achaicus-of-the-corinthian-delegation"
   },
   "columns": [
     "subject",

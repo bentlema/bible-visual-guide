@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## First Corinthians section review and cast decisions · December 31, 2026
+
+1 Corinthians adds 71 drafts across 16 chapters and 437 ordered KJV verses. The [section register](../section-review/README.md) spans Leviticus through 1 Corinthians, 44 books, 988 chapters, 26,055 verses and 3,784 drafts. 207 have matching selected portraits, 1,919 have tracked holds and 1,658 have no assigned portraits. [Reader PR 59](https://github.com/bentlema/terraform/pull/59) merged 17 links across 16 people. Local Python and browser reruns and deployment pending. No new approvals or renders.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Romans greetings and section review · December 31, 2026
 
 Romans adds 80 drafts across 16 chapters and 433 ordered KJV verses. The [section register](../section-review/README.md) now spans Leviticus through Romans, 43 books, 972 chapters, 25,618 verses and 3,713 drafts. Of these 205 have matching selected portraits, 1,900 have tracked holds and 1,608 have no assigned portrait. Matches require scene review. [Reader PR 58](https://github.com/bentlema/terraform/pull/58) merged 44 links across 34 entries. Browser and local Python checks and live rollout pending. No portrait approvals or rendering changes.
