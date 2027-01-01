@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Branch review](portrait-audit.md#genesis-and-chronicles-branch-review) covers eight scenes. Recheck the Python projection when the workspace reconnects. Of 909 remaining shared-parent candidate pairs, 409 have matching evidence strings.
+
 [Genesis sibling review](portrait-audit.md#genesis-sibling-review) documents nine groups and six revised scenes. Local visibility is 5,528 of 5,550 after Terraform #150. Review the 534 remaining shared-citation candidates before adding links.
 
 [Household review](portrait-audit.md) covers six drafts. Local visibility is 5,263 of 5,285 after Terraform #148 and #149. Review the 650 shared-citation candidates first, preserving unresolved group and individual distinctions.

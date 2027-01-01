@@ -702,6 +702,16 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.esther["9:6-10"], ["esther/" + name for name in names])
         self.assertEqual(self.chr["8:14-28"], [])
 
+    def test_edom_family_branches_keep_the_two_korah_positions_separate(self):
+        sons = ["genesis/" + name for name in
+                "eliphaz reuel-son-of-esau jeush jaalam korah-son-of-esau".split()]
+        self.assertEqual(self.gen["36:1-8"][1:], sons)
+        self.assertEqual(self.chr["1:34-42"][3:8], sons)
+        for register in (self.gen["36:9-14"], self.gen["36:15-19"], self.chr["1:34-42"]):
+            self.assertNotIn("genesis/korah-eliphaz-list", register)
+            self.assertNotIn("genesis/timna", register)
+            self.assertIn("genesis/amalek", register)
+
     def test_second_census_register_totals(self):
         import re
         from portrait_audit import HERE
