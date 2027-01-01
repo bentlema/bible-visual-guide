@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Genesis travel groups](portrait-audit.md) distinguish the ten who leave, the nine who return and the eleven reunited after Simeon’s release. Benjamin’s precise age remains open.
+
 [Joseph life stages](stage-question-review.md) distinguish seventeen, prison service, the audience at thirty and the later oath concerning his bones.
 
 [Abraham and Sarah](stage-question-review.md) connects the promise scenes to Romans 9 and distinguishes Abraham’s later years. The private inventory snapshot is unchanged.
