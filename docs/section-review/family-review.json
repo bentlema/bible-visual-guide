@@ -2694,7 +2694,10 @@
     "GateManA": "2-kings/samaria-gate-man-a",
     "GateManB": "2-kings/samaria-gate-man-b",
     "GateManC": "2-kings/samaria-gate-man-c",
-    "GateManD": "2-kings/samaria-gate-man-d"
+    "GateManD": "2-kings/samaria-gate-man-d",
+    "JehielGibeon": "1-chronicles/jehiel-1-chronicles-9-35",
+    "MaachahGibeon": "1-chronicles/maachah-1-chronicles-9-35",
+    "AbdonGibeon": "1-chronicles/abdon-1-chronicles-8-30"
   },
   "columns": [
     "subject",
@@ -4543,6 +4546,17 @@
       "candidate": "BenDamascus",
       "action": "hold",
       "reason": "Royal title and name alone cannot bind the king in Asa’s account to the siege or Damascus. Compare the reigns independently before sharing any facial reference."
+    },
+    {
+      "person": "JehielGibeon",
+      "keep": [
+        "1 Chronicles 9:35-37"
+      ],
+      "review": [
+        "1 Chronicles 8:29-31"
+      ],
+      "action": "hold",
+      "reason": "Keep the raw question pending registry admission. The same town, title, wife, firstborn and sequence support using the existing Jehiel study for the parallel scene. No second portrait."
     }
   ]
 }

@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[1 Chronicles review](1-chronicles-review.md) covers the thirteen questions, parallel Gibeon accounts and the census. The two Gibeon scenes retain the same family references without merging the two Kish positions.
+
 [2 Kings review](2-kings-review.md) accounts for the nine questions and distinguishes the Benhadad before Hazael from his son. See the [updated comparison](relationship-reconciliation.md).
 
 [1 Kings review](1-kings-review.md) covers all five open questions and adds two conditional study prompts. [Relationship comparison](relationship-reconciliation.md) now covers 167 proposals.
