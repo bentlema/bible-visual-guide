@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Miletus to Rome](scene-links.md) brings the register to 532 links across 419 sections.
+
 [Philippi to Miletus](scene-links.md) extends the register to 486 links across 388 sections.
 
 [Antioch and Jerusalem](scene-links.md) brings the register to 446 links across 354 sections.
