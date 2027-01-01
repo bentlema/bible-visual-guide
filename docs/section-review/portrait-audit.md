@@ -450,6 +450,20 @@ All 15 previously unassigned Judges sections were reviewed. Ten retain group, ma
 - Judges 17:5 distinguishes Micah’s son from the Levite hired in 17:7–12. The young man’s voice and employment in 18:3–4 link him to that household. Verses 18–20 and 27 follow the departing priest. The sequence suggests Jonathan in 18:30, but the earlier account supplies no name. Keep Jonathan, Gershom and Manasseh as KJV lettering. Do not assign the proposed portrait to Jonathan, identify his ancestors with another household, or reuse the traveller from 19:1. The historical caption for Dan in 18:29 does not equate Laish and Leshem automatically.
 - Judges 20:28 identifies Phinehas through Eleazar and Aaron. Keep both ancestors in the margin. Verse 35 reports 25,100 and verses 44–46 give 18,000 plus 5,000 plus 2,000 and a total of 25,000. Retain the difference for review without adding the accounts together or supplying a cause. Verse 47 gives 600 survivors. Judges 21:12–14 records 400 brought to Shiloh. Use no invented personal pairings.
 
+## Census family comparisons
+
+Four revised panels reuse 17 approved portraits across 25 additional appearances. Their placement follows the family registers. No new render or identity decision is implied.
+
+| Family | KJV evidence | Portrait direction |
+|---|---|---|
+| Reuben | Genesis 46:9, Exodus 6:14, Numbers 26:5–6, 1 Chronicles 5:3 | Match Hanoch, Phallu or Pallu, Hezron and Carmi by father and order. Preserve Phallu in Genesis and Pallu elsewhere. Keep Pharez’s Hezron with Hamul in Genesis 46:12, Numbers 26:21 and 1 Chronicles 2:5. |
+| Simeon | Genesis 46:10, Exodus 6:15 | Use the same six sons. Place the unnamed mother only beside Shaul. Keep Nemuel, Jarib and Zerah in 1 Chronicles 4:24 in lettering. The partial parallels in Numbers 26:12–13 do not establish all six identities. |
+| Zebulun | Genesis 46:14, Numbers 26:26 | Keep Sered, Elon and Jahleel together under Zebulun. |
+| Asher | Genesis 46:17, Numbers 26:44–46, 1 Chronicles 7:30–32 | Preserve Serah’s local spelling. Keep Beriah’s sons Heber and Malchiel distinct. Birzavith follows Malchiel. Retain Imnah, Isuah and Ishuai as local lettering. |
+| Naphtali | Genesis 46:24, Numbers 26:48–49, 1 Chronicles 7:13 | The first two lists agree on all four names. Use Guni and Jezer in Chronicles while leaving Jahziel and Shallum as written pending identity review. |
+
+[Five family groups](https://github.com/bentlema/terraform/pull/144) and [Simeon’s sons](https://github.com/bentlema/terraform/pull/145) add 32 sibling pairs. Shared fatherhood alone supplies no additional maternal identification.
+
 ## Genesis and Exodus family insets
 
 Genesis 10:21 recalls Japheth in the margin of Shem’s branch. Genesis 22:20 directly names Abraham as the recipient of the report. Reuse his preceding reference before cutting to Nahor’s family register. The speaker remains unidentified.
@@ -464,7 +478,7 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
 
-[Dashboard source at merge](https://github.com/bentlema/terraform/commit/6c531085f4291b7574786ee199197c623e12ec29) projects 4,767 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 4,786 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
+[Dashboard source at merge](https://github.com/bentlema/terraform/commit/e826102dd76b9fbb87e97fb840f7f4e96cbc7eab) projects 4,799 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 4,818 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
 
 | Proposed role | Additional links | Cast sections | Editorial decision |
 |---|---:|---:|---|
