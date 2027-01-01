@@ -1223,6 +1223,28 @@
       ],
       "decision": "Continuity proposal for a separate period of the existing person. Check for a compatible approved design before rendering. Clothing and facial details are illustrative.",
       "prompt": "Preserve the same facial structure as the young Saul study. An attentive learner in plain woven clothing, eyes inclined toward a teacher outside the frame. No exact age implied. Fully clothed, one head-and-shoulders portrait in rich transparent watercolor with fine engraved pen contours on warm ivory paper. No text or props."
+    },
+    {
+      "id": "genesis/isaac",
+      "stage": "older-adult",
+      "name": "Isaac blessing his sons",
+      "evidence": [
+        "Genesis 27:1-4",
+        "Hebrews 11:20"
+      ],
+      "decision": "Separate age study for the existing person. Check approved variants before rendering. Features and dress are illustrative.",
+      "prompt": "Retain Isaac’s established brow, long nose and facial proportions. Show age through silver hair, a softened jaw and deep lines around the mouth. His dim eyes rest slightly off focus as he listens for a familiar voice. Drape a plain wool mantle over a woven tunic. Fully clothed single head-and-shoulders portrait, rich transparent watercolor and fine engraved pen contours on warm ivory paper. No text or props."
+    },
+    {
+      "id": "genesis/joseph",
+      "stage": "older-adult",
+      "name": "Joseph near death at 110",
+      "evidence": [
+        "Genesis 50:22-26",
+        "Hebrews 11:22"
+      ],
+      "decision": "Separate age study for the existing person. Check approved variants before rendering. Features and dress are illustrative.",
+      "prompt": "Keep Joseph’s approved eye spacing and cheekbones recognizable at a hundred and ten. Model a gaunt face with fine folds at the temples, sparse pale hair and a steady, deliberate gaze. Use a simple linen shoulder wrap in muted ivory against a warm grey shadow. Fully clothed single head-and-shoulders portrait, rich transparent watercolor and fine engraved pen contours on warm ivory paper. No text or props."
     }
   ],
   "people": {
@@ -2454,7 +2476,14 @@
     "ArtemasNamedWithTit1": "titus/artemas-named-with-tychicus",
     "ZenasTheLawyerTit2": "titus/zenas-the-lawyer",
     "PhilemonFellowLabourerPhm0": "philemon/philemon-fellow-labourer-of-paul",
-    "ApphiaGreetedWithPhm1": "philemon/apphia-greeted-with-philemon"
+    "ApphiaGreetedWithPhm1": "philemon/apphia-greeted-with-philemon",
+    "MelchizedekHeb": "genesis/melchizedek",
+    "AbelHeb": "genesis/abel",
+    "CainHeb": "genesis/cain",
+    "AmramHeb": "exodus/amram",
+    "JochebedHeb": "exodus/jochebed",
+    "IsaacElderHeb": "genesis/isaac",
+    "JosephElderHeb": "genesis/joseph"
   },
   "columns": [
     "subject",
@@ -3933,6 +3962,23 @@
       },
       "SaulStudentAc": {
         "22": "student"
+      }
+    },
+    "hebrews": {
+      "JacobElderAc": {
+        "11": "older-adult"
+      },
+      "MosesInfantAc": {
+        "11": "infant"
+      },
+      "MosesFortyAc": {
+        "11": "age-40"
+      },
+      "IsaacElderHeb": {
+        "11": "older-adult"
+      },
+      "JosephElderHeb": {
+        "11": "older-adult"
       }
     }
   },

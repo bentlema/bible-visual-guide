@@ -1,5 +1,13 @@
 # Section review through Revelation
 
+## Hebrews · Editorial checkpoint
+
+[73 drafts](hebrews.txt) cover 303 verses. Eighteen selected cast matches, twelve tracked holds and forty-three unassigned sections. Begin with 7:1–3, 11:4–7 and 11:30–31. See the [study register](family-review.json) for older Isaac and Joseph, older Jacob and infant and adult Moses. Hebrews 11:32 has selected portraits for Barak and Samson but awaits Gideon, Jephthah, David and Samuel.
+
+* Preserve the KJV “Jesus” at 4:8. The land rest of Joshua 21:44 followed by the appeal in David at Hebrews 4:7 and the parallel use in Acts 7:45 support Joshua in this scene. Do not merge the two identities.
+* Compare Genesis 14:18–20 with Hebrews 7:1–10. Melchisedec blesses Abraham and receives his tenth. Do not supply a genealogy from silence, merge him with Christ or depict Levi as a participant. The priestly order and tribal references are not parent links.
+* Genesis 5:18–24 distinguishes Jared’s Enoch from Cain’s son. Genesis 48 names the sons in Hebrews 11:21. Exodus 6:20 supplies the parents in 11:23. Verse 32 is a list, not a shared event. Keep the compressed examples in 11:33–38 unattributed unless separately supported. Timothy’s release in 13:23 does not identify the writer or establish a completed visit.
+
 ## Timothy, Titus and Philemon · Editorial checkpoint
 
 [1 Timothy](1-timothy.txt) has 26 drafts covering 113 verses. [2 Timothy](2-timothy.txt) has 21 covering 83. [Titus](titus.txt) has 10 covering 46. [Philemon](philemon.txt) has six covering 25. Review Adam and Eve in 1 Timothy 2:11–15 first using existing Genesis studies. Thirty-eight sections await cast and twenty-four have no assigned portraits.
