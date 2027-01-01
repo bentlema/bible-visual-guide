@@ -113,7 +113,9 @@ flowchart TD
 - Build a family tree with clickable portrait thumbnails linked to stable character IDs. Distinguish attested relationships from uncertain ones and handle missing portraits. Pilot with Samson and his parents.
 - When scene generation begins, index character appearances by scene ID, role and exact portrait revision. Link a character to every rendered scene and each scene back to its cast. Preserve historical scene references when the preferred portrait changes.
 
-Track both in [dashboard issue #73](https://github.com/bentlema/bible-visual-guide/issues/73).
+Before choosing a style for the first scene, review the [126-style illustration atlas](https://github.com/bentlema/public-domain-book-republishing/tree/main/research/illustration-atlas) in the private publishing repository. Compare the book reproduction prompts using the same scene brief and approved portrait references. Record any shortlisted style IDs with the brief for later review. The atlas is experimental.
+
+Track both navigation items in [dashboard issue #73](https://github.com/bentlema/bible-visual-guide/issues/73).
 ## Private portrait dashboard · December 31, 2026
 
 The read-only viewer opens to Samson and his parents. Switch inventories, search entries or enlarge an approved revision. While visible the page checks for new snapshots every minute and on return. Changes still depend on the existing inventory refresh worker. Only approved revisions have previews. Historical entries remain searchable.

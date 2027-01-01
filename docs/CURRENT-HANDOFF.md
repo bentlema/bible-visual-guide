@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Scene style reference · December 31, 2026
+
+At scene planning, revisit the [126-style illustration atlas](https://github.com/bentlema/public-domain-book-republishing/tree/main/research/illustration-atlas) via the [scene roadmap](architecture/image-gen.md#navigation-roadmap). Keep approved portrait references and review gates in place.
+
 ## Exodus in the family tree · December 31, 2026
 
 Use Jump to Exodus or a Moses, Aaron or Miriam shortcut. Follow View tree across book boundaries and Previous person to go back. The two catalogs each include 54 Exodus entries and the same 82 additional relationships. All are reachable from Adam when narrative and family links are traversed in either direction without possible links. Reachability does not imply descent.
