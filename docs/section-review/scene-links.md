@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,482 reviewed section anchors with 1,672 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,507 reviewed section anchors with 1,699 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -347,3 +347,11 @@ The seven drafts in Psalms 135 and 136 keep the sequence of each song. Psalm 135
 In Psalm 136:15 the verse names Pharaoh and his host. The repeated answer concerns mercy. Keep the view distant and leave the enemies of verse 24 unnamed. Compare the two eastern kingdoms with Numbers 32:33 and Joshua 12:1–6. Psalm 135 also names the kingdoms of Canaan.
 
 The 22 recalls and nine parallels add 62 directions. All 62 buttons passed simulated focus and scroll checks. No cast changes or scene generation.
+
+## Ruth from Moab to Bethlehem
+
+Follow all 21 sections of Ruth through the gate, the birth of Obed and the closing genealogy. Compare the blessing of the witnesses with Leah, Rachel and Tamar in Genesis. Ruth 4:10 names Mahlon. Ruth 1:15 names the affinity between the women without specifying Orpah’s husband. Keep the proposed Chilion pairing uncertain. [Dashboard graph #215](https://github.com/bentlema/terraform/pull/215) records fourteen additional relationships in source. Live dashboard deployment remains unverified.
+
+Ruth 2:17 gives about an ephah. Ruth 3:15–17 gives six measures without identifying a unit. Keep the portions separate. Compare Ruth 4:18–22 with 1 Chronicles 2 and Matthew 1 without normalizing names or treating every generation as present at the birth.
+
+Five descriptions revised. The reader indexed 3,398 directions and passed all 54 new simulated button checks. No changes to portrait approvals or casting.

@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Ruth from Moab to Bethlehem · January 1, 2027
+
+Follow all 21 sections of Ruth through the gate, the birth of Obed and the closing genealogy. Compare the blessing of the witnesses with Leah, Rachel and Tamar in Genesis. Ruth 4:10 names Mahlon. Ruth 1:15 names the affinity between the women without specifying Orpah’s husband. Keep the proposed Chilion pairing uncertain. [Dashboard graph #215](https://github.com/bentlema/terraform/pull/215) records fourteen additional relationships in source. Live dashboard deployment remains unverified.
+
+Ruth 2:17 gives about an ephah. Ruth 3:15–17 gives six measures without identifying a unit. Keep the portions separate. Compare Ruth 4:18–22 with 1 Chronicles 2 and Matthew 1 without normalizing names or treating every generation as present at the birth.
+
+Five descriptions revised. The reader indexed 3,398 directions and passed all 54 new simulated button checks. No changes to portrait approvals or casting.
+
 ## Thanksgiving and inheritance · January 1, 2027
 
 The seven drafts in Psalms 135 and 136 keep the sequence of each song. Psalm 135:8–9 names the firstborn before looking back to the signs. Compare the weather language of verse 7 with Jeremiah 10:13 and 51:16, the judgment in verse 14 with Deuteronomy 32:36 and the idols in verses 15–18 with Psalm 115:4–8. These parallels establish no direction of borrowing.
