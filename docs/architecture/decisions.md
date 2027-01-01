@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Distinguish the speakers and actions in Exodus 5–10 · January 1, 2027
+
+[Petition and intercession review](../section-review/portrait-audit.md) records six additional links in Terraform #166. Refined fifteen Exodus sections, keeping the same cast and boundaries. Extended audience checks for the brothers, Pharaoh and witnesses. The expanded projection has 6,530 links and 6,506 project against the roster snapshot. No rendering, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Separate the midwives, the two river errands and Moses’ life stages · January 1, 2027
 
 [Exodus review](../section-review/portrait-audit.md) records eight action links from Terraform #165, including two visible only when the proposed sister is included. Checked all 4,834 casts in memory. Eight refined drafts and two revised study decisions retain the same ranges, roles and holds. The expanded source projection has 6,524 links, with 6,500 in the snapshot roster. No rendering, production approval or deployment.
