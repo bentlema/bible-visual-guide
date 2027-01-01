@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## James and the two letters of Peter section review · January 1, 2027
+
+Three letters add 73 drafts across 13 chapters and 274 ordered KJV verses. The [section register](../section-review/README.md) now spans Leviticus through 2 Peter, 59 books, 1,069 chapters, 27,795 verses and 4,182 drafts. 239 have selected cast matches, 2,043 have tracked holds and 1,900 have no assigned portraits. [Reader PR 65](https://github.com/bentlema/terraform/pull/65) merged eleven cited links with three Genesis parallels tested. No new primary identities, renders or approvals. Browser and local Python reruns and live rollout pending.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Hebrews section review and patriarch age studies · January 1, 2027
 
 Hebrews adds 73 drafts across 13 chapters and 303 ordered KJV verses. The [section register](../section-review/README.md) now spans Leviticus through Hebrews, 56 books, 1,056 chapters, 27,521 verses and 4,109 drafts. 232 have selected cast matches, 2,034 have tracked holds and 1,843 have no assigned portraits. [Reader PR 64](https://github.com/bentlema/terraform/pull/64) merged 23 cited links with eleven Genesis parallels tested. Added two older-age proposals, no new primary identities, renders or approvals. Browser and local Python reruns and live rollout pending.

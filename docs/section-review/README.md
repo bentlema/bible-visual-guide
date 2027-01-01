@@ -1,5 +1,13 @@
 # Section review through Revelation
 
+## James and Peter · Editorial checkpoint
+
+[James](james.txt) has 29 drafts covering 108 verses. [1 Peter](1-peter.txt) has 26 covering 105. [2 Peter](2-peter.txt) has 18 covering 61. Seven selected cast matches, nine tracked holds and fifty-seven unassigned illustrations. Review James 2:21–24 and 2:25–26, 1 Peter 3:1–6 and 3:18–22, and 2 Peter 2:4–5, 2:6–9 and 2:15–16 first.
+
+* James 1:1 gives no patronymic. Do not assign a portrait based on the given name alone. Compare Genesis 22 and Joshua 2 with James 2:21–26. Keep the sacrifice interrupted and avoid placing Abraham and Rahab together. Elias maps to Elijah through the drought and rain in 1 Kings 17–18.
+* Genesis 18:12 supports Sara’s address in 1 Peter 3:6. Do not turn the passage’s daughters into a biological genealogy. Keep 3:19 within the reading without inventing identities for the spirits. Cases 31–32 leave Silvanus and Marcus provisional. No fatherhood edge from 5:13.
+* Compare 2 Peter 2:15–16 with Numbers 22:5,28–30. The named prophet and speaking animal anchor the Bosor reference to the existing Beor family without a second parent. Leave the specific Pauline letter in 3:15–16 open.
+
 ## Hebrews · Editorial checkpoint
 
 [73 drafts](hebrews.txt) cover 303 verses. Eighteen selected cast matches, twelve tracked holds and forty-three unassigned sections. Begin with 7:1–3, 11:4–7 and 11:30–31. See the [study register](family-review.json) for older Isaac and Joseph, older Jacob and infant and adult Moses. Hebrews 11:32 has selected portraits for Barak and Samson but awaits Gideon, Jephthah, David and Samuel.
