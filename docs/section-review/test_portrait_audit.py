@@ -312,6 +312,31 @@ class ParallelRegisters(unittest.TestCase):
         self.esther = read("esther")
         self.psalms = read("psalms")
 
+    def test_david_at_hebron_and_in_undated_registers(self):
+        import json
+        from portrait_audit import review
+        family = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **family["people"]}
+        for book, ref, stage in [
+                ("2-samuel", "2:1-4", "age-30"),
+                ("2-samuel", "5:1-5", "early-jerusalem"),
+                ("1-chronicles", "2:9-17", "adult-undated"),
+                ("1-chronicles", "3:1-9", "adult-undated"),
+                ("1-chronicles", "11:1-3", "early-jerusalem"),
+                ("1-chronicles", "12:38-40", "early-jerusalem")]:
+            chapter = int(ref.split(":")[0])
+            lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            line = next(row for row in lines if row.startswith(ref + " "))
+            cast = line.split(" | ")[0].split()[1:]
+            active = []
+            for name in cast:
+                if ids[name] == "ruth/david":
+                    for span, label in family["scene_reviews"][book][name].items():
+                        bounds = span.split("-")
+                        if int(bounds[0]) <= chapter <= int(bounds[-1]):
+                            active.append(label)
+            self.assertEqual(active, [stage], (book, ref))
+
     def test_samson_stage_holds_survive_export(self):
         import json
         from portrait_audit import review

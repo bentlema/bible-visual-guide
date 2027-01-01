@@ -2,6 +2,10 @@
 
 The review covers the five most frequent single-person portrait gaps in the December 31 snapshot. The [portrait audit](portrait-audit.md) reports the resulting priorities. The roster remains unchanged.
 
+## David at Hebron
+
+Judah anoints David in 2 Samuel 2:4. The age of thirty in 5:4 marks the beginning of his reign. The account gives seven years and six months over Judah in Hebron (2:11 and 5:5). The elders of Israel later make a covenant with him there (5:1–3). Match this gathering to 1 Chronicles 11:1–3 and 12:38–40. The early Jerusalem portrait describes David’s life stage while the scene remains in Hebron. The registers in 1 Chronicles 2:9–17 and 3:1–9 use an undated inset. Neither fixes a single age for the entire family.
+
 ## Life stages
 
 | Person | Direction | KJV basis |
@@ -14,7 +18,7 @@ The review covers the five most frequent single-person portrait gaps in the Dece
 
 The new studies cover 154 mature Paul appearances, 14 later prisoner appearances, ten mature Solomon appearances, ten later Ezekiel appearances and three vision sections in Revelation. They are relative visual treatments. The prisoner choice does not equate two imprisonments. Speaker and recollection can require separate ages even when the reader lists one identity. In Acts 22 and 26 keep the younger Saul inside recollections and the mature speaker at the hearing.
 
-These rules affect scenes already on hold. They leave 565 matched, 2,133 held and 2,136 unassigned. Ninety sections formerly counted as needing only an existing primary now explicitly need study review. Do not interpret the 650 remaining candidates as permission to generate.
+The original stage review removed 90 of 740 sections from the single-primary shortlist. Later cast changes brought that shortlist to 670. The current snapshot contains 674 matched, 2,184 held and 1,976 unassigned drafts. Of those held, 863 have one or more stage or identity studies. None of these counts grants permission to generate.
 
 ## Question register
 
@@ -22,9 +26,9 @@ These rules affect scenes already on hold. They leave 565 matched, 2,133 held an
 
 | Route | Count | Next decision |
 |---|---:|---|
-| study | 73 | Compare the linked proposal with the existing roster. One question can have multiple studies. |
+| study | 76 | Compare the linked proposal with the existing roster. One question can have multiple studies. |
 | lineage | 22 | Check descent, relational wording and duplicate names against parallel accounts. |
-| identity | 27 | Test candidate matches without transferring a likeness by default. |
+| identity | 24 | Test candidate matches without transferring a likeness by default. |
 | role_only | 23 | Preserve the role in narration or staging until a separate face is justified. |
 | vision_or_symbol | 16 | Decide how to depict the passage without creating a historical identity. |
 | group | 12 | Preserve numbers and collective action. Do not invent names. |
@@ -33,4 +37,4 @@ These rules affect scenes already on hold. They leave 565 matched, 2,133 held an
 
 Twenty-five previously unlinked questions now refer to existing studies. For example, both witnesses against Naboth share one question and the four men outside Samaria share another. No new people were added to the reader. All 28 original lineage items now have a finding. Six moved to the study route with a lineage review marker and 22 retain the lineage route. See [lineage decisions](lineage-decisions.md).
 
-[Identity decisions](identity-decisions.md) cover the 27 identity comparisons. The findings do not change the original question status.
+[Identity decisions](identity-decisions.md) cover the original 27 identity comparisons. The current register routes 24 questions to identity review. The findings do not change the original question status.

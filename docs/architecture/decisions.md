@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Distinguish David’s two anointings at Hebron · January 1, 2027
+
+[Life-stage review](../section-review/stage-question-review.md) aligns the later Hebron gathering with 2 Samuel 5 and reserves an undated likeness for the two Chronicles registers. Updated the question route totals from the 180 entries. Rechecked 4,834 drafts in memory. Four stage assignments changed without changing any outstanding identity set. Added six regression cases. No new portrait, production decision, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Check comparison passages for all 23 conditional portrait drafts · January 1, 2027
 
 [Portrait guidance](../section-review/portrait-audit.md) adds 27 verified comparison cues across 23 studies. Refined the 15 prompts outside scene casts and five scene descriptions without changing any cast, section range, identity decision or production approval. Checked every comparison cue in memory against the pinned KJV. Added regression cases for missing, repeated, misplaced and partial cues. No rendering or deployment.
