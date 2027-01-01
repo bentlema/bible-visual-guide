@@ -1,5 +1,21 @@
 # Section review through Revelation
 
+## 2 Chronicles · Editorial checkpoint
+
+[152 section drafts](2-chronicles.txt) cover the entire book once in KJV order. Of these, 127 carry tracked holds including 30 involving pending studies. For 2 Kings the new Ahaziah comparison raises study holds from 16 to 18 without changing the 114 total held sections. Across twelve books, 876 chapters remain outside the register including the earlier Genesis and Exodus work. The [review file](family-review.json) contains 70 portrait studies and 137 proposed links pending reconciliation.
+
+### Family and identity decisions
+
+- Follow Mahalath through Jerimoth to David. In 11:18–19 preserve Abihail daughter of Eliab and the three sons of Rehoboam without deciding maternity from the pronoun alone. Keep the existing review of Abijah’s mother open across 11:20, 13:2, 15:16 and 1 Kings 15.
+- In 21:2 two Azariah positions occur within the same register. In 23:1 distinguish Azariah son of Jeroham from Azariah son of Obed. Neither captain inherits a royal identity. Preserve Jehoiada’s covenant and the separate priestly anointing.
+- For Ahaziah, keep the forty-two reading of 22:2 and the twenty-two of 2 Kings 8:26 as separate studies. His father’s chronology in 21:20 remains a difficulty. Preserve the eight and eighteen readings of 36:9 and 2 Kings 24:8 for Jehoiachin. Do not infer direct sibling ancestry from 36:10 without accounting for 2 Kings 24:17 and 1 Chronicles 3:15.
+- Compare the teaching prince Obadiah, Amariah the chief priest, the prophet after Edom, Oded at Samaria and Cononiah over the stores with their respective namesakes or earlier episodes. Preserve the two delegation names Abdon son of Micah and Achbor son of Michaiah in 34:20 and 2 Kings 22:12. Review before reusing any face.
+- Preserve the artisan’s Dan wording at 2:14 and Naphtali wording at 1 Kings 7:14. In 8:2 Huram restores towns to Solomon. In 1 Kings 9:11 Solomon gives cities to Hiram. Keep the directions and passages distinct. Review the tribute officer Hadoram independently of Adoram and Adoniram.
+
+### Transition to Ezra
+
+Use the same Cyrus entry across the closing proclamation and Ezra 1. Check which returnees are individuals, which are ancestral household headings and which are place names. Reconcile the registers without fabricating a person for each place or deriving immediate parentage from a count. Compare the governor’s patronymic with 1 Chronicles 3:19. The new studies and relationship proposals carry no production approval.
+
 ## 1 Chronicles · Editorial checkpoint
 
 [135 sections](1-chronicles.txt) cover chapters 1–29 once in KJV order. Eighty have a tracked cast or stage hold, including 59 involving pending portrait studies. The audit checks boundaries and tracked identities only. Illustrative register panels separate generations and do not imply simultaneous meetings. The [review file](family-review.json) now holds 58 studies and 130 proposed links. Another 912 chapters remain outside this register, including legacy Genesis and Exodus material.

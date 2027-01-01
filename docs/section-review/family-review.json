@@ -643,6 +643,127 @@
       ],
       "decision": "Hold comparison with Zabdi of Joshua 7:1. Avoid assigning later kings or Simeonite leaders.",
       "prompt": "A mature man with wide cheekbones and a softly cleft chin, dark almond-shaped eyes and a salt and pepper beard. Olive linen scarf gathered at one shoulder, plain brown wool beneath. Composed direct gaze. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-kings/ahaziah-2-kings-8-24",
+      "name": "Ahaziah of Judah in Chronicles",
+      "stage": "age-42",
+      "evidence": [
+        "2 Chronicles 22:1-3"
+      ],
+      "decision": "Retain forty-two here and twenty-two in 2 Kings 8:26. Compare 2 Chronicles 21:20. Neither study resolves the tension.",
+      "prompt": "For the forty-two reading only, mature the heart-shaped face, high cheeks, strong bridge and dark almond eyes. Introduce restrained grey at the temples and a dense, cropped beard over russet linen. Keep the same brow and mouth as the younger study. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-kings/ahaziah-2-kings-8-24",
+      "name": "Ahaziah of Judah in Kings",
+      "stage": "age-22",
+      "evidence": [
+        "2 Kings 8:26",
+        "2 Chronicles 22:1-3"
+      ],
+      "decision": "Kings-specific comparison. The general adult inventory study must be checked before creating another likeness.",
+      "prompt": "For the twenty-two reading, retain high cheeks, strong bridge and dark almond eyes set in a heart-shaped face. Early short beard, black waves, clean brow and russet linen under a narrow royal band. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-kings/asa-1-kings-15-8",
+      "name": "Asa in the closing years",
+      "stage": "older-adult",
+      "evidence": [
+        "2 Chronicles 16:12-14"
+      ],
+      "decision": "Limit to the late illness and burial account.",
+      "prompt": "Silver the hair and beard around Asa’s long face and prominent chin. Keep low level brows, narrow chestnut eyes and a low straight bridge. Light creases and relaxed shoulders under muted blue wool. No medical signs inferred from the narrative. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-kings/josiah-king-of-judah",
+      "name": "Josiah seeking God",
+      "stage": "youth",
+      "evidence": [
+        "2 Chronicles 34:1-3"
+      ],
+      "decision": "Interpolate between the accession and temple repair studies. Recheck progression for the subsequent purge.",
+      "prompt": "An adolescent with a tapering jaw still soft at the cheeks, large thoughtful brown eyes and dark wavy hair. Retain the narrow woven band, plain muted russet collar and a direct earnest gaze. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-chronicles/jeremiah-son-of-hilkiah",
+      "name": "Jeremiah at Josiah’s death",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 35:25"
+      ],
+      "decision": "Show a later point than the young call of Jeremiah. No exact age supplied.",
+      "prompt": "Mature the lean oval face with the same prominent brows and a fuller dark beard. Soft tension around downcast lids, with eyes meeting the viewer. Unbleached linen beneath a smoke-blue wrap. No inscribed scroll. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-chronicles/jeremiah-son-of-hilkiah",
+      "name": "Jeremiah under Zedekiah",
+      "stage": "later-ministry",
+      "evidence": [
+        "2 Chronicles 36:11-12"
+      ],
+      "decision": "Retain the same identity through the final reign.",
+      "prompt": "Preserve the lean oval face and pronounced brows. Add silver through the dark beard, deeper cheek lines and a weathered blue-grey wrap over flax. Steady, patient eyes without theatrical anguish. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-chronicles/obadiah-teaching-prince",
+      "name": "Obadiah among the teaching princes",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 17:7-9"
+      ],
+      "decision": "Do not equate this prince with Ahab’s steward or the prophet from the name alone.",
+      "prompt": "A mature Judahite official with a rounded jaw, dark eyes beneath a slightly uneven brow, thick curls and carefully trimmed beard. Indigo-edged tunic and light ochre mantle, attentive expression. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-chronicles/amariah-chief-priest-under-jehoshaphat",
+      "name": "Amariah the chief priest under Jehoshaphat",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 19:11"
+      ],
+      "decision": "Compare the priestly lists in 1 Chronicles 6 before assigning parents. Keep apart from the distributor in 31:15.",
+      "prompt": "An older adult with a narrow face, prominent cheekbones, greying curls at the temples and a full square beard. Plain folded linen head covering and white linen shoulder folds. No speculative inscriptions. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-chronicles/prophet-rebuking-amaziah-after-edom",
+      "name": "Prophet sent after Amaziah returned from Edom",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 25:14-16"
+      ],
+      "decision": "Keep a scene-specific identity pending comparison with the man of God in 25:7.",
+      "prompt": "A sturdy adult with deep-set brown eyes, a broad forehead and coarse dark beard touched by grey. Undyed rough wool over a flax tunic. Composed gaze, lips just closed. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-chronicles/oded-before-the-host-of-samaria",
+      "name": "Oded before the returning host",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 28:9-11"
+      ],
+      "decision": "Keep separate from the Oded of Asa’s day in 15:1,8.",
+      "prompt": "A mature speaker from the northern kingdom with a long slightly angular nose, dark brown eyes, close curls and a rounded beard greying beneath the chin. Faded olive wrap with ochre edging. Firm compassionate gaze. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-chronicles/cononiah-over-offerings",
+      "name": "Cononiah in charge of the offerings",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 31:11-13"
+      ],
+      "decision": "Do not transfer Josiah’s Conaniah in 35:9 to this earlier setting.",
+      "prompt": "An adult Levite with a broad oval face, straight brows, dark curls and a short rounded beard. Subdued cream linen and a narrow blue selvedge. Calm alert expression. Check resemblance to Shimei before commissioning. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-chronicles/abdon-son-of-micah",
+      "name": "Abdon son of Micah",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 34:20-22"
+      ],
+      "decision": "Compare Achbor son of Michaiah in 2 Kings 22:12. Use one delegate position pending identity review.",
+      "prompt": "A mature royal messenger with an angular jaw and a thin line of grey at the temples. Straight nose, hazel eyes and a neatly combed beard above a muted red mantle. Compare the earlier Achbor study before rendering. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
     }
   ],
   "people": {
@@ -1123,7 +1244,59 @@
     "EthanWiseC": "1-kings/ethan-1-kings-4-31",
     "HemanWiseC": "1-kings/heman-1-kings-4-31",
     "ZerubbabelC": "ezra/zerubbabel-the-governor",
-    "ShealtielC": "ezra/shealtiel"
+    "ShealtielC": "ezra/shealtiel",
+    "IddoSeer": "2-chronicles/iddo-2-chronicles-9-29",
+    "MahalathC": "2-chronicles/mahalath-2-chronicles-11-18",
+    "AbihailC": "2-chronicles/abihail-2-chronicles-11-18",
+    "ZerahEthiopia": "2-chronicles/zerah-2-chronicles-14-9",
+    "AzariahOded": "2-chronicles/azariah-2-chronicles-15-1",
+    "BenhailC": "2-chronicles/benhail",
+    "AdnahC": "2-chronicles/adnah-2-chronicles-17-14",
+    "AmasiahC": "2-chronicles/amasiah",
+    "ZebadiahJudge": "2-chronicles/zebadiah-2-chronicles-19-11",
+    "JahazielC": "2-chronicles/jahaziel-2-chronicles-20-14",
+    "EliezerShips": "2-chronicles/eliezer-2-chronicles-20-37",
+    "AzariahJeroham": "2-chronicles/azariah-2-chronicles-23-1-mention-1",
+    "AzariahObed": "2-chronicles/azariah-2-chronicles-23-1-mention-2",
+    "ChestOfficer": "2-chronicles/the-high-priests-officer-who-helped-empty-the-repair-chest",
+    "ZechariahPriest": "2-chronicles/zechariah-2-chronicles-24-20",
+    "AmaziahMessenger": "2-chronicles/the-man-of-god-who-warned-amaziah-about-the-hired-army",
+    "ZechariahVision": "2-chronicles/zechariah-in-the-days-of-uzziah",
+    "JeielScribe": "2-chronicles/jeiel-2-chronicles-26-11",
+    "MaaseiahOfficer": "2-chronicles/maaseiah-2-chronicles-26-11",
+    "HananiahCaptain": "2-chronicles/hananiah-2-chronicles-26-11",
+    "AzariahIncense": "2-chronicles/azariah-priest-in-the-days-of-uzziah",
+    "AmmonJotham": "2-chronicles/king-of-the-ammonites-2-chronicles-27-5",
+    "ZichriWarrior": "2-chronicles/zichri-2-chronicles-28-7",
+    "AzariahRescue": "2-chronicles/azariah-2-chronicles-28-12",
+    "BerechiahRescue": "2-chronicles/berechiah-2-chronicles-28-12",
+    "JehizkiahRescue": "2-chronicles/jehizkiah",
+    "AmasaRescue": "2-chronicles/amasa-2-chronicles-28-12",
+    "JoelCleanse": "2-chronicles/joel-2-chronicles-29-12",
+    "EdenCleanse": "2-chronicles/eden",
+    "AzariahStores": "2-chronicles/azariah-2-chronicles-31-10",
+    "ShimeiStores": "2-chronicles/shimei-2-chronicles-31-12",
+    "KoreStores": "2-chronicles/kore-2-chronicles-31-14",
+    "MaaseiahCity": "2-chronicles/maaseiah-2-chronicles-34-8",
+    "JoahRecorder": "2-chronicles/joah-2-chronicles-34-8",
+    "ConaniahGifts": "2-chronicles/conaniah",
+    "NethaneelGifts": "2-chronicles/nethaneel-2-chronicles-35-9",
+    "JeremiahMourning": "2-chronicles/jeremiah-son-of-hilkiah",
+    "JeremiahLater": "2-chronicles/jeremiah-son-of-hilkiah",
+    "CyrusC": "2-chronicles/cyrus",
+    "OdedFather": "2-chronicles/oded",
+    "MicahDelegate": "2-chronicles/micah-2-chronicles-34-20",
+    "HananiSeer": "1-kings/hanani-1-kings-16-1",
+    "AhaziahChron": "2-kings/ahaziah-2-kings-8-24",
+    "JehoiachinChron": "2-kings/jehoiachin-king-of-judah-in-captivity",
+    "JosiahYouth": "1-kings/josiah-king-of-judah",
+    "AsaLast": "1-kings/asa-1-kings-15-8",
+    "ObadiahTeacher": "2-chronicles/obadiah-teaching-prince",
+    "AmariahChief": "2-chronicles/amariah-chief-priest-under-jehoshaphat",
+    "EdomRebuke": "2-chronicles/prophet-rebuking-amaziah-after-edom",
+    "OdedSamaria": "2-chronicles/oded-before-the-host-of-samaria",
+    "CononiahStores": "2-chronicles/cononiah-over-offerings",
+    "AbdonDelegate": "2-chronicles/abdon-son-of-micah"
   },
   "columns": [
     "subject",
@@ -1911,6 +2084,48 @@
       "named_father_of",
       "ZerubbabelC",
       "Ezra 3:2"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "ObadiahTeacher",
+      "2 Chronicles 17:7-9"
+    ],
+    [
+      "AmariahChief",
+      "served_beside",
+      "ZebadiahJudge",
+      "2 Chronicles 19:11"
+    ],
+    [
+      "EdomRebuke",
+      "confronted",
+      "Amaziah",
+      "2 Chronicles 25:15-16"
+    ],
+    [
+      "CononiahStores",
+      "sibling_of",
+      "ShimeiStores",
+      "2 Chronicles 31:12"
+    ],
+    [
+      "MicahDelegate",
+      "parent_of",
+      "AbdonDelegate",
+      "2 Chronicles 34:20"
+    ],
+    [
+      "JosiahAdult",
+      "sent",
+      "AbdonDelegate",
+      "2 Chronicles 34:20-22"
+    ],
+    [
+      "AbdonDelegate",
+      "consulted",
+      "Huldah",
+      "2 Chronicles 34:22"
     ]
   ],
   "scene_reviews": {
@@ -2054,6 +2269,9 @@
       },
       "JehoiachinYoung": {
         "24": "youth"
+      },
+      "AhaziahSouth": {
+        "8-9": "age-22"
       }
     },
     "1-chronicles": {
@@ -2094,6 +2312,62 @@
       },
       "ZimriJudah": {
         "2": "adult"
+      }
+    },
+    "2-chronicles": {
+      "SolomonOld": {
+        "9": "older-adult"
+      },
+      "JoashAdult": {
+        "24": "adult"
+      },
+      "JoashInfant": {
+        "22": "infant"
+      },
+      "UzziahAdult": {
+        "26": "later-reign"
+      },
+      "ManassehAdult": {
+        "33": "adult"
+      },
+      "JosiahAdult": {
+        "34-35": "adult"
+      },
+      "JehoiachinChron": {
+        "36": "age-8"
+      },
+      "AhaziahChron": {
+        "22": "age-42"
+      },
+      "AsaLast": {
+        "16": "older-adult"
+      },
+      "JosiahYouth": {
+        "34": "youth"
+      },
+      "JeremiahMourning": {
+        "35": "adult"
+      },
+      "JeremiahLater": {
+        "36": "later-ministry"
+      },
+      "ObadiahTeacher": {
+        "17": "adult"
+      },
+      "AmariahChief": {
+        "19": "adult"
+      },
+      "EdomRebuke": {
+        "25": "adult"
+      },
+      "OdedSamaria": {
+        "28": "adult"
+      },
+      "CononiahStores": {
+        "31": "adult"
+      },
+      "AbdonDelegate": {
+        "34": "adult"
       }
     }
   },
@@ -2234,6 +2508,18 @@
       ],
       "action": "hold",
       "reason": "Compare the sons of Zerah and the wisdom comparison involving Mahol before deciding whether to share the likeness."
+    },
+    {
+      "person": "Achbor",
+      "candidate": "AbdonDelegate",
+      "keep": [
+        "2 Kings 22:12"
+      ],
+      "review": [
+        "2 Chronicles 34:20"
+      ],
+      "action": "hold",
+      "reason": "Compare parallel delegation slots and patronymics before sharing the face."
     }
   ]
 }
