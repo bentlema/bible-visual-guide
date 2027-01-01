@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Trace Luke in 144 sections and review the two Cainan entries · December 31, 2026
+
+The [section register](../section-review/README.md) now covers 40 books from Leviticus through Luke, 907 chapters, 23,299 verses and 3,390 drafts. Checked 1,151 Luke verses in exact order in memory. Two drafts match the approved projection and 142 have tracked holds. Four proposed studies and four evidence links await review. [Reader PR 55](https://github.com/bentlema/terraform/pull/55) merged after checks, including explicit tests for 23 Genesis parallels. Local Python and browser reruns and live deployment remain pending. No renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Mark through 89 sections and separate parallel Gospel evidence · December 31, 2026
 
 The [section register](../section-review/README.md) now covers 39 books from Leviticus through Mark with 3,246 drafts across 883 chapters and 22,148 verses. Checked all 678 Mark verses in order in memory. All 89 drafts carry holds. [Reader PR 54](https://github.com/bentlema/terraform/pull/54) merged with 53 links after all checks. Live deployment and local Python rerun pending. No new renders or approvals.

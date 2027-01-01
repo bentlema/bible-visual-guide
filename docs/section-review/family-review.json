@@ -1091,6 +1091,51 @@
       ],
       "decision": "Compare the inventory primary with the age given explicitly. No new render if the existing design fits. Keep the girl’s age distinct from the woman’s years of illness.",
       "prompt": "A twelve-year-old girl with dark, neatly gathered hair and an alert, gently curious expression. Plain high-necked linen tunic. Show her well, with age-appropriate features and family resemblance to both parents. Fully clothed single subject, frontal head and shoulders, rich transparent watercolor over finely engraved pen contours on ivory paper. No text or objects."
+    },
+    {
+      "id": "matthew/jesus-christ",
+      "name": "Jesus among the doctors",
+      "stage": "age-12",
+      "evidence": [
+        "Luke 2:41-52"
+      ],
+      "decision": "Age stated in verse 42. Use the same character identity as the infant and adult. Approve the age study before use.",
+      "prompt": "A fully clothed twelve-year-old boy from Nazareth in a plain woven tunic. Thoughtful eyes turned slightly upward to listen, relaxed mouth, soft youthful jaw, dark hair and a brow consistent with the earlier study. No adult beard or symbols of office. Single fully clothed subject, frontal head and shoulders, fine engraved ink beneath transparent watercolor on warm ivory paper. No inscription or props."
+    },
+    {
+      "id": "matthew/john-the-baptist",
+      "name": "John at the naming",
+      "stage": "newborn",
+      "evidence": [
+        "Luke 1:57-66"
+      ],
+      "decision": "Eighth-day scene. Match the family of Zacharias and Elisabeth. No wilderness costume at this stage.",
+      "prompt": "A newborn boy with head supported by folds of unbleached linen, securely swaddled, dark fine hair and gently closed eyes. Quiet expression and natural proportions. Single fully clothed subject, frontal head and shoulders, fine engraved ink beneath transparent watercolor on warm ivory paper. No inscription or props."
+    },
+    {
+      "id": "luke/cainan-between-sala-and-arphaxad",
+      "name": "Cainan between Sala and Arphaxad",
+      "stage": "genealogy",
+      "evidence": [
+        "Luke 3:35-36",
+        "Genesis 10:24",
+        "Genesis 11:12",
+        "1 Chronicles 1:18"
+      ],
+      "decision": "Preserve the additional name in Luke without replacing the recorded Genesis sequence. Do not reuse the Cainan of Luke 3:37. The portrait is an editorial placeholder awaiting identity review.",
+      "prompt": "An adult man with close dark curls, a narrow beard and a steady gaze. Plain sand-coloured draped cloth. Keep a distinct facial structure from the Cainan linked to Enos. No geographical, occupational or age claims. Single fully clothed subject, frontal head and shoulders, fine engraved ink beneath transparent watercolor on warm ivory paper. No inscription or props."
+    },
+    {
+      "id": "luke/judas-of-james",
+      "name": "Judas associated with James",
+      "stage": "identity-review",
+      "evidence": [
+        "Luke 6:16",
+        "Matthew 10:3",
+        "Mark 3:18"
+      ],
+      "decision": "Distinct from Judas Iscariot. Compare Thaddaeus in the parallel lists and Acts 1:13 before creating another likeness. Retain the KJV supplied relationship word.",
+      "prompt": "Use the Thaddaeus study for a conditional comparison only. Preserve that face and dress when evaluating continuity. A listening adult disciple, warm linen mantle and unobtrusive background. No bag, coins or invented attribute. Single fully clothed subject, frontal head and shoulders, fine engraved ink beneath transparent watercolor on warm ivory paper. No inscription or props."
     }
   ],
   "people": {
@@ -1999,7 +2044,118 @@
     "YoungManMr": "mark/young-man-who-fled-at-the-arrest",
     "SalomeMr": "mark/salome-at-the-sepulchre",
     "AlphaeusLeviMr": "mark/alphaeus-father-of-levi",
-    "LeviCallMr": "mark/levi-at-receipt-of-custom"
+    "LeviCallMr": "mark/levi-at-receipt-of-custom",
+    "TheophilusAddresseeOfLukeLu0": "luke/theophilus-addressee-of-luke",
+    "ZachariasFatherOfJohnLu1": "luke/zacharias-father-of-john-the-baptist",
+    "ElisabethMotherOfJohnLu2": "luke/elisabeth-mother-of-john-the-baptist",
+    "CaesarAugustusLu3": "luke/caesar-augustus",
+    "SimeonOfJerusalemLu5": "luke/simeon-of-jerusalem",
+    "AnnaTheProphetessLu6": "luke/anna-the-prophetess",
+    "HeliInLukesGenealogyLu14": "luke/heli-in-lukes-genealogy-following-joseph",
+    "RhesaInLukesGenealogyLu31": "luke/rhesa-in-lukes-genealogy-following-joanna",
+    "NeriInLukesGenealogyLu32": "luke/neri-in-lukes-genealogy-following-salathiel",
+    "MelchiInLukesGenealogyLu33": "luke/melchi-in-lukes-genealogy-following-neri",
+    "MatthatInLukesGenealogyLu41": "luke/matthat-in-lukes-genealogy-following-jorim",
+    "LeviInLukesGenealogyLu42": "luke/levi-in-lukes-genealogy-before-simeon",
+    "MattathaInLukesGenealogyLu50": "luke/mattatha-in-lukes-genealogy-between-menan-and-nathan",
+    "SalmonFatherOfBoazLu234": "ruth/salmon-father-of-boaz",
+    "NaashonLu217": "exodus/naashon",
+    "AmminadabLu199": "exodus/amminadab",
+    "RamSonOfHezronLu233": "ruth/ram-son-of-hezron",
+    "HezronSonOfPharezLu206": "genesis/hezron-son-of-pharez",
+    "PharezLu223": "genesis/pharez",
+    "TerahLu229": "genesis/terah",
+    "NahorFatherOfTerahLu219": "genesis/nahor-father-of-terah",
+    "SerugLu226": "genesis/serug",
+    "ReuLu224": "genesis/reu",
+    "PelegLu222": "genesis/peleg",
+    "EberLu202": "genesis/eber",
+    "SalahLu225": "genesis/salah",
+    "ArphaxadLu200": "genesis/arphaxad",
+    "ShemLu228": "genesis/shem",
+    "LamechFatherOfNoahLu212": "genesis/lamech-father-of-noah",
+    "MethuselahLu216": "genesis/methuselah",
+    "EnochSonOfJaredLu204": "genesis/enoch-son-of-jared",
+    "JaredLu210": "genesis/jared",
+    "MahalaleelLu215": "genesis/mahalaleel",
+    "CainanLu201": "genesis/cainan",
+    "EnosLu205": "genesis/enos",
+    "SethLu227": "genesis/seth",
+    "MinisterWhoReceivesTheLu51": "luke/minister-who-receives-the-book-at-nazareth",
+    "WidowOfNainLu52": "luke/widow-of-nain",
+    "WidowsOnlySonAtLu53": "luke/widows-only-son-at-nain",
+    "WomanWhoAnointedJesusLu54": "luke/woman-who-anointed-jesus-feet-at-the-pharisees-house",
+    "SimonThePhariseeLu55": "luke/simon-the-pharisee",
+    "CreditorWhoForgaveTwoLu56": "luke/creditor-who-forgave-two-debtors",
+    "DebtorWhoOwedFiveLu57": "luke/debtor-who-owed-five-hundred-pence",
+    "DebtorWhoOwedFiftyLu58": "luke/debtor-who-owed-fifty-pence",
+    "JoannaWifeOfChuzaLu60": "luke/joanna-wife-of-chuza",
+    "SusannaWhoMinisteredToLu62": "luke/susanna-who-ministered-to-jesus",
+    "WouldBeFollowerAskingLu63": "luke/would-be-follower-asking-to-say-farewell",
+    "LawyerWhoAskedWhoLu64": "luke/lawyer-who-asked-who-his-neighbour-was",
+    "TravellerAttackedOnTheLu65": "luke/traveller-attacked-on-the-jericho-road",
+    "PriestOnTheJerichoLu66": "luke/priest-on-the-jericho-road",
+    "LeviteOnTheJerichoLu67": "luke/levite-on-the-jericho-road",
+    "SamaritanWhoCaredForLu68": "luke/samaritan-who-cared-for-the-injured-traveller",
+    "InnkeeperEntrustedWithTheLu69": "luke/innkeeper-entrusted-with-the-injured-traveller",
+    "MarthaOfBethanyLu70": "luke/martha-of-bethany",
+    "MaryOfBethanyLu71": "luke/mary-of-bethany",
+    "ManRequestingLoavesAtLu72": "luke/man-requesting-loaves-at-midnight",
+    "TravellerArrivingAtMidnightLu73": "luke/traveller-arriving-at-midnight",
+    "FriendAwakenedAtMidnightLu74": "luke/friend-awakened-at-midnight",
+    "WomanWhoSpokeALu75": "luke/woman-who-spoke-a-blessing-from-the-crowd",
+    "PhariseeWhoInvitedJesusLu76": "luke/pharisee-who-invited-jesus-to-dine-in-luke-11",
+    "LawyerWhoProtestedAtLu77": "luke/lawyer-who-protested-at-the-meal",
+    "ManWhoRequestedDivisionLu78": "luke/man-who-requested-division-of-an-inheritance",
+    "RichFarmerPlanningLargerLu80": "luke/rich-farmer-planning-larger-barns",
+    "OwnerOfTheBarrenLu81": "luke/owner-of-the-barren-fig-tree",
+    "DresserOfTheVineyardLu82": "luke/dresser-of-the-vineyard",
+    "WomanMadeStraightAfterLu83": "luke/woman-made-straight-after-eighteen-years",
+    "RulerOfTheSynagogueLu84": "luke/ruler-of-the-synagogue-who-objected-to-healing",
+    "QuestionerAskingHowManyLu85": "luke/questioner-asking-how-many-are-saved",
+    "HostAtTheSabbathLu86": "luke/host-at-the-sabbath-meal-in-luke-14",
+    "ManHealedOfDropsyLu87": "luke/man-healed-of-dropsy",
+    "GuestSpeakingOfBreadLu88": "luke/guest-speaking-of-bread-in-the-kingdom-of-god",
+    "HostOfTheGreatLu89": "luke/host-of-the-great-supper",
+    "ServantCarryingTheSupperLu90": "luke/servant-carrying-the-supper-invitation",
+    "InviteeWhoBoughtLandLu91": "luke/invitee-who-bought-land",
+    "InviteeWhoBoughtOxenLu92": "luke/invitee-who-bought-oxen",
+    "InviteeWhoHadJustLu93": "luke/invitee-who-had-just-married",
+    "BuilderUnableToFinishLu95": "luke/builder-unable-to-finish-the-tower",
+    "KingCountingTheCostLu96": "luke/king-counting-the-cost-of-battle",
+    "OpposingKingWithTheLu97": "luke/opposing-king-with-the-larger-army",
+    "ShepherdSeekingTheLostLu98": "luke/shepherd-seeking-the-lost-sheep",
+    "WomanSearchingForALu99": "luke/woman-searching-for-a-lost-piece-of-silver",
+    "FatherWelcomingTheReturningLu100": "luke/father-welcoming-the-returning-son",
+    "YoungerSonReturningHomeLu101": "luke/younger-son-returning-home",
+    "CitizenWhoSentTheLu102": "luke/citizen-who-sent-the-younger-son-to-feed-swine",
+    "ElderSonReturningFromLu103": "luke/elder-son-returning-from-the-field",
+    "ServantTellingTheElderLu104": "luke/servant-telling-the-elder-son-the-news",
+    "OwnerQuestioningHisStewardLu105": "luke/owner-questioning-his-steward",
+    "StewardAccusedOfWastingLu106": "luke/steward-accused-of-wasting-goods",
+    "DebtorOwingAHundredLu107": "luke/debtor-owing-a-hundred-measures-of-oil",
+    "DebtorOwingAHundredLu108": "luke/debtor-owing-a-hundred-measures-of-wheat",
+    "RichManAtWhoseLu109": "luke/rich-man-at-whose-gate-lazarus-was-laid",
+    "LazarusTheBeggarAtLu110": "luke/lazarus-the-beggar-at-the-rich-mans-gate",
+    "ServantReturningFromFieldLu111": "luke/servant-returning-from-field-work",
+    "SamaritanWhoReturnedToLu112": "luke/samaritan-who-returned-to-give-thanks",
+    "UnjustJudgeLu113": "luke/unjust-judge",
+    "WidowPersistingBeforeTheLu114": "luke/widow-persisting-before-the-judge",
+    "PhariseeInTheParableLu116": "luke/pharisee-in-the-parable-of-the-two-prayers",
+    "PublicanInTheParableLu117": "luke/publican-in-the-parable-of-the-two-prayers",
+    "ZacchaeusOfJerichoLu118": "luke/zacchaeus-of-jericho",
+    "NoblemanJourneyingToReceiveLu119": "luke/nobleman-journeying-to-receive-a-kingdom",
+    "ServantReportingTenPoundsLu120": "luke/servant-reporting-ten-pounds-gained",
+    "ServantReportingFivePoundsLu121": "luke/servant-reporting-five-pounds-gained",
+    "ServantWhoKeptHisLu122": "luke/servant-who-kept-his-pound-in-a-napkin",
+    "MalefactorWhoMockedJesusLu123": "luke/malefactor-who-mocked-jesus",
+    "MalefactorWhoAskedToLu124": "luke/malefactor-who-asked-to-be-remembered",
+    "CompanionOfCleopasOnLu125": "luke/companion-of-cleopas-on-the-road-to-emmaus",
+    "CleopasOnTheEmmausLu126": "luke/cleopas-on-the-emmaus-road",
+    "JesusInfantLu": "matthew/jesus-christ",
+    "JesusTwelveLu": "matthew/jesus-christ",
+    "CainanAfterFloodLu": "luke/cainan-between-sala-and-arphaxad",
+    "JudasJamesLu": "luke/judas-of-james"
   },
   "columns": [
     "subject",
@@ -2943,6 +3099,30 @@
       "parent_of",
       "LeviCallMr",
       "Mark 2:14"
+    ],
+    [
+      "CainanAfterFloodLu",
+      "listed_ancestor_in_luke_of",
+      "SalahLu225",
+      "Luke 3:35-36"
+    ],
+    [
+      "ArphaxadLu200",
+      "listed_ancestor_in_luke_of",
+      "CainanAfterFloodLu",
+      "Luke 3:36"
+    ],
+    [
+      "GabrielDan",
+      "addressed",
+      "ZachariasFatherOfJohnLu1",
+      "Luke 1:19"
+    ],
+    [
+      "GabrielDan",
+      "addressed",
+      "MaryMt",
+      "Luke 1:26-28"
     ]
   ],
   "scene_reviews": {
@@ -3355,6 +3535,35 @@
       },
       "LeviCallMr": {
         "2": "identity-review"
+      }
+    },
+    "luke": {
+      "JesusInfantLu": {
+        "2": "newborn"
+      },
+      "JesusTwelveLu": {
+        "2": "age-12"
+      },
+      "BaptistMt": {
+        "1": "newborn"
+      },
+      "GabrielDan": {
+        "1": "vision"
+      },
+      "DavidJerusalem": {
+        "3": "early-jerusalem"
+      },
+      "CainanAfterFloodLu": {
+        "3": "genealogy"
+      },
+      "LeviCallMr": {
+        "5": "identity-review"
+      },
+      "JudasJamesLu": {
+        "6": "identity-review"
+      },
+      "JairusDaughterMr": {
+        "8": "age-12"
       }
     }
   },

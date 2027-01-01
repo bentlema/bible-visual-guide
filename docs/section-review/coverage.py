@@ -73,7 +73,7 @@ def require(condition, detail):
 
 def check_family(chapters, people):
     review = json.loads((HERE / 'family-review.json').read_text(encoding='utf8'))
-    codes = {'1 Kings': '1Ki', '2 Kings': '2Ki', 'Ezra': 'Ezr', 'Nehemiah': 'Ne', 'Esther': 'Es', 'Job': 'Job', 'Psalms': 'Ps', 'Isaiah': 'Isa', 'Jeremiah': 'Jer', 'Ezekiel': 'Eze', 'Daniel': 'Da', 'Hosea': 'Ho', 'Matthew': 'Mt', 'Mark': 'Mr', '2 Chronicles': '2Ch', 'Ruth': 'Ru', 'Judges': 'Jg', 'Joshua': 'Jos', 'Exodus': 'Ex', '1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
+    codes = {'1 Kings': '1Ki', '2 Kings': '2Ki', 'Ezra': 'Ezr', 'Nehemiah': 'Ne', 'Esther': 'Es', 'Job': 'Job', 'Psalms': 'Ps', 'Isaiah': 'Isa', 'Jeremiah': 'Jer', 'Ezekiel': 'Eze', 'Daniel': 'Da', 'Hosea': 'Ho', 'Matthew': 'Mt', 'Mark': 'Mr', 'Luke': 'Lu', 'Genesis': 'Ge', '2 Chronicles': '2Ch', 'Ruth': 'Ru', 'Judges': 'Jg', 'Joshua': 'Jos', 'Exodus': 'Ex', '1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
 
     def citation(ref):
         book, loc = ref.rsplit(' ', 1)
@@ -185,7 +185,7 @@ def audit(pce, inventory, snapshot=None):
     totals = Counter()
     covered = set()
     seen_books = set()
-    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 24), ('1Ki', '1-kings', 22), ('2Ki', '2-kings', 25), ('1Ch', '1-chronicles', 29), ('2Ch', '2-chronicles', 36), ('Ezr', 'ezra', 10), ('Ne', 'nehemiah', 13), ('Es', 'esther', 10), ('Job', 'job', 42), ('Ps', 'psalms', 150), ('Pr', 'proverbs', 31), ('Ec', 'ecclesiastes', 12), ('Song', 'song-of-solomon', 8), ('Isa', 'isaiah', 66), ('Jer', 'jeremiah', 52), ('La', 'lamentations', 5), ('Eze', 'ezekiel', 48), ('Da', 'daniel', 12), ('Ho', 'hosea', 14), ('Joe', 'joel', 3), ('Am', 'amos', 9), ('Ob', 'obadiah', 1), ('Jon', 'jonah', 4), ('Mic', 'micah', 7), ('Na', 'nahum', 3), ('Hab', 'habakkuk', 3), ('Zep', 'zephaniah', 3), ('Hag', 'haggai', 2), ('Zec', 'zechariah', 14), ('Mal', 'malachi', 4), ('Mt', 'matthew', 28), ('Mr', 'mark', 16)]:
+    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 24), ('1Ki', '1-kings', 22), ('2Ki', '2-kings', 25), ('1Ch', '1-chronicles', 29), ('2Ch', '2-chronicles', 36), ('Ezr', 'ezra', 10), ('Ne', 'nehemiah', 13), ('Es', 'esther', 10), ('Job', 'job', 42), ('Ps', 'psalms', 150), ('Pr', 'proverbs', 31), ('Ec', 'ecclesiastes', 12), ('Song', 'song-of-solomon', 8), ('Isa', 'isaiah', 66), ('Jer', 'jeremiah', 52), ('La', 'lamentations', 5), ('Eze', 'ezekiel', 48), ('Da', 'daniel', 12), ('Ho', 'hosea', 14), ('Joe', 'joel', 3), ('Am', 'amos', 9), ('Ob', 'obadiah', 1), ('Jon', 'jonah', 4), ('Mic', 'micah', 7), ('Na', 'nahum', 3), ('Hab', 'habakkuk', 3), ('Zep', 'zephaniah', 3), ('Hag', 'haggai', 2), ('Zec', 'zechariah', 14), ('Mal', 'malachi', 4), ('Mt', 'matthew', 28), ('Mr', 'mark', 16), ('Lu', 'luke', 24)]:
         require(book not in seen_books, book)
         seen_books.add(book)
         require((book, end) in chapters, (book, end))
