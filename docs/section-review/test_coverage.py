@@ -454,6 +454,22 @@ class RevisionTests(unittest.TestCase):
         source.read_text.return_value = json.dumps(dict(rows=[self.row]))
         return review.approved_people(self.people, source)
 
+    def test_owner_revision_overrides_older_approval_only_for_that_version(self):
+        for asset in review.REVISION_HOLDS:
+            key, suffix = asset.split('/portraits/')
+            stage, slot, version = suffix.split('/')
+            self.assertEqual((slot, version), ('primary', 'v001'))
+            old = dict(id=asset, stage=stage, slot=slot, current=True, status='approved')
+            self.people = {key: dict(state='approved', portraits=[
+                dict(asset_id=asset, decision='approved')])}
+            self.row = dict(id=key, images=[asset], history=[old])
+            self.assertEqual(self.selected(), set())
+            self.assertEqual(review.approved_people(self.people, None), set())
+            new = dict(old, id=asset[:-1] + '2')
+            old['current'] = False
+            self.row.update(images=[new['id']], history=[old, new])
+            self.assertEqual(self.selected(), {key})
+
     def test_superseded_hold(self):
         self.assertEqual(self.selected(), {self.key})
         self.assertEqual(self.people[self.key]['state'], 'escalated')

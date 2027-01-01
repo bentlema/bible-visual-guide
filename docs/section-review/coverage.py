@@ -200,12 +200,18 @@ def stage_holds(review, ids, studies):
     return holds
 
 
+# Owner review overrides an older delegated approval for this exact asset only.
+REVISION_HOLDS = frozenset(json.loads(
+    (HERE / 'owner-revisions.json').read_text(encoding='utf8')))
+
+
 def approved_people(people, snapshot):
     """Use the authenticated reader's projection when supplied, never a stale row label."""
     if snapshot is None:
         print('Historical inventory only. Preferred revisions have not been checked.')
         return {key for key, row in people.items() if row['state'] == 'approved'
-                and any(p['decision'] == 'approved' for p in row['portraits'])}
+                and any(p['decision'] == 'approved' and p['asset_id'] not in REVISION_HOLDS
+                        for p in row['portraits'])}
     rows = json.loads(snapshot.read_text(encoding='utf8'))['rows']
     require(len(rows) == len(people) and {r['id'] for r in rows} == set(people), 'roster mismatch')
     selected = set()
@@ -219,9 +225,9 @@ def approved_people(people, snapshot):
             require(item['status'] == 'approved' and item['id'].startswith(key + '/portraits/')
                     and item['id'] in row['images'] and slot not in slots, (key, slot))
             slots.add(slot)
-            if item['slot'] == 'primary':
+            if item['slot'] == 'primary' and item['id'] not in REVISION_HOLDS:
                 selected.add(key)
-    print(len(selected), 'people with a current approved primary portrait')
+    print(len(selected), 'people with a current approved primary portrait after owner holds')
     return selected
 
 
