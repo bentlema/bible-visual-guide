@@ -2615,6 +2615,30 @@
       ],
       "decision": "Keep Gog of Magog distinct from the descendant of Joel in 1 Chronicles 5:4. Do not infer a modern identity. Facial design and dress are illustrative choices only. Retain the identity hold.",
       "prompt": "A mature commander with a broad forehead, slightly uneven brows, weathered cheeks and short beard threaded with grey. Use a dark ochre mantle fastened at one shoulder with an undecorated clasp. Concentrated expression. No modern uniform, flag, heraldry or supernatural features. One fully clothed frontal head-and-shoulders study, direct eye contact. Rich transparent watercolor over engraved ink, warm ivory paper, no lettering."
+    },
+    {
+      "id": "exodus/sister-watching-the-ark",
+      "name": "The sister watching the ark",
+      "stage": "identity-review",
+      "evidence": [
+        "Exodus 2:4-8",
+        "Numbers 26:59",
+        "1 Chronicles 6:3"
+      ],
+      "decision": "A temporary role for the same sister in both shots. Miriam is a strong candidate, but Exodus does not name this speaker or specify her age. Compare the family before rendering. Do not register an additional daughter or approve an identity merge.",
+      "prompt": "Study a fully clothed young Hebrew girl with an attentive gaze, softly arched brows and dark hair gathered back. A plain woven tunic frames the face. Suggest the family resemblance of Amram and Jochebed without copying the adult prophetess. Frontal head and shoulders, transparent watercolor and fine engraved contours on warm ivory. No lettering, props or border. Age and facial features are illustrative."
+    },
+    {
+      "id": "exodus/gershom",
+      "name": "Gershom at his naming in Midian",
+      "stage": "newborn",
+      "evidence": [
+        "Exodus 2:21-22",
+        "Exodus 18:2-4",
+        "1 Chronicles 23:14-15"
+      ],
+      "decision": "Preserve the later Gershom selection. Use the newborn study for the birth and naming only. Keep the unrelated Judges 18 question separate.",
+      "prompt": "Paint a single newborn resting in a securely folded plain linen swaddle, head supported, face turned gently forward. Soft dark hair, rounded cheeks and a small relaxed mouth. Suggest the brows of Moses and the nose of Zipporah without adult proportions. Rich transparent watercolor over delicate engraved pen on warm ivory. No text, border or objects. Features and cloth are illustrative."
     }
   ],
   "people": {
@@ -4475,7 +4499,9 @@
     "NumbersRebaKingOfMidianRoster": "numbers/reba-king-of-midian",
     "TyrusPrinceEz": "ezekiel/prince-of-tyrus-oracle",
     "RiverPharaohEz": "ezekiel/pharaoh-river-oracle",
-    "GogMagogEz": "ezekiel/gog-of-magog-oracle"
+    "GogMagogEz": "ezekiel/gog-of-magog-oracle",
+    "SisterRiverEx": "exodus/sister-watching-the-ark",
+    "GershomNewbornEx": "exodus/gershom"
   },
   "columns": [
     "subject",
@@ -5833,6 +5859,12 @@
       "parent_of",
       "Orpah",
       "Ruth 1:8"
+    ],
+    [
+      "SisterRiverEx",
+      "sibling_of",
+      "Moses",
+      "Exodus 2:4"
     ]
   ],
   "scene_reviews": {
@@ -6498,6 +6530,12 @@
       },
       "HebrewStruckByEgyptianEx": {
         "2": "identity-review"
+      },
+      "SisterRiverEx": {
+        "2": "identity-review"
+      },
+      "GershomNewbornEx": {
+        "2": "newborn"
       }
     },
     "ecclesiastes": {
