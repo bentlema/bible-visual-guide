@@ -122,9 +122,9 @@
 24:28-49 LabanGe235 RebekahGe339 AbrahamsEldestServantGe10 | Show Laban receiving the traveller and the meal waiting while the servant recounts his mission.
 24:50-61 LabanGe235 BethuelGe63 RebekahGe339 AbrahamsEldestServantGe10 | From the family’s answer turn to Rebekah’s own consent, the blessing and the departing camels.
 24:62-67 IsaacGe175 RebekahGe339 AbrahamsEldestServantGe10 | Isaac walks in the field at evening. Rebekah descends and veils herself before the servant reports.
-25:1-6 AbrahamGe9 KeturahGe228 IsaacGe175 | Set Keturah’s branches beside the distribution of gifts and Isaac’s inheritance.
+25:1-6 AbrahamGe9 KeturahGe228 ZimranGeRoll JokshanGeRoll MedanGeRoll MidianGeRoll IshbakGeRoll ShuahSonOfKeturahGeRoll ShebaSonOfJokshanGeRoll DedanSonOfJokshanGeRoll EphahGeRoll EpherGeRoll HanochSonOfMidianGeRoll AbidaGeRoll EldaahGeRoll IsaacGe175 | Keep Keturah’s six sons in order under the designation wife. Expand Jokshan and Midian separately. Leave Asshurim, Letushim and Leummim in lettering. Turn to Isaac’s inheritance and the gifts sent east.
 25:7-11 IsaacGe175 IshmaelGe178 | Isaac and Ishmael stand together at Machpelah before Isaac’s settlement by the well.
-25:12-18 IshmaelGe178 | Arrange twelve princes by name around Ishmael’s line. End with the bounds of their dwellings.
+25:12-18 IshmaelGe178 NebajothGeRoll KedarGeRoll AdbeelGeRoll MibsamGeRoll MishmaGeRoll DumahGeRoll MassaGeRoll HadarSonOfIshmaelGeRoll TemaGeRoll JeturGeRoll NaphishGeRoll KedemahGeRoll | Arrange Ishmael’s twelve princes by towns and castles. Put Nebajoth first and Hadar between Massa and Tema. Close with the limits of their dwellings.
 25:19-26 IsaacGe175 RebekahGe339 | Isaac entreats for Rebekah. Shift to her inquiry about the struggle before the twins’ birth.
 25:27-34 EsauGe121 JacobGe189 | A tired hunter comes in to Jacob’s pottage and gives his oath before eating.
 26:1-6 IsaacGe175 | Show Isaac on the road to Gerar receiving the command to remain in the land.
@@ -175,7 +175,7 @@
 35:8-8 DeborahRebekahsNurseGe83 | Remember Deborah in a separate study before the burial under the oak of weeping.
 35:9-15 JacobGe189 | A stone pillar receives drink offering and oil after the renewal of Israel’s name and the land promise.
 35:16-20 RachelGe337 RachelsMidwifeGe338 | The midwife speaks to Rachel. Move from the two names of the child to the roadside pillar.
-35:21-26 ReubenGe342 BilhahGe65 | Keep the offence in the report heard by Israel. Follow with the twelve sons grouped by mother.
+35:21-26 BilhahGe65 ReubenGe342 SimeonGe383 LeviGe243 JudahC IssacharGeRoll ZebulunGeRoll JosephC BenjaminC DanGeRoll NaphtaliGeRoll GadGeRoll AsherC | Keep the offence in the report heard by Israel. Turn to a family register with six sons under Leah, two under Rachel, two under Bilhah and two under Zilpah. Use individual lifetime studies.
 35:27-29 JacobGe189 EsauGe121 | Esau and Jacob return to bury their father after the record of his years.
 36:1-8 EsauGe121 | Show livestock filling the land before Esau moves to Seir. Preserve the local wife names.
 36:9-14 EsauGe121 EliphazGe105 | Distinguish Eliphaz’s branch and the line through Reuel from the sons of Aholibamah.
@@ -232,7 +232,7 @@
 45:25-28 JacobGe189Elder | The sight of the wagons revives Jacob after the astonishing report that Joseph lives.
 46:1-4 JacobGe189Elder | Sacrifices at Beersheba give way to the night vision and assurance concerning Egypt.
 46:5-7 JacobGe189Elder | Frame the wagons carrying Israel and the families among flocks and possessions.
-46:8-25 - | Arrange the migration roll by Leah, Zilpah, Rachel and Bilhah. Keep deaths and Egyptian births distinct from travellers.
+46:8-25 ReubenGe342 HanochSonOfReubenGeRoll PhalluGeRoll HezronSonOfReubenGeRoll CarmiGeRoll SimeonGe383 JemuelGeRoll JaminGeRoll OhadGeRoll JachinGeRoll ZoharSonOfSimeonGeRoll ShaulGeRoll LeviGe243 GershonGeRoll KohathGeRoll MerariGeRoll JudahC ErGe119 OnanGe310 ShelahGeRoll PharezLu223 ZerahJudahC HezronSonOfPharezLu206 HamulGeRoll IssacharGeRoll TolaGeRoll PhuvahGeRoll JobSonOfIssacharGeRoll ShimronGeRoll ZebulunGeRoll SeredGeRoll ElonSonOfZebulunGeRoll JahleelGeRoll DinahGe87 GadGeRoll ZiphionGeRoll HaggiGeRoll ShuniGeRoll EzbonGeRoll EriGeRoll ArodiGeRoll AreliGeRoll AsherC JimnahGeRoll IshuahGeRoll IsuiGeRoll BeriahGeRoll SerahGeRoll HeberSonOfBeriahGeRoll MalchielGeRoll JosephC ManassehGe264 EphraimC BenjaminC BelahGeRoll BecherGeRoll AshbelGeRoll GeraGeRoll NaamanGeRoll EhiGeRoll RoshGeRoll MuppimGeRoll HuppimGeRoll ArdGeRoll DanGeRoll HushimGeRoll NaphtaliGeRoll JahzeelGeRoll GuniGeRoll JezerGeRoll ShillemGeRoll | Divide the register into four leaves headed Leah, Zilpah, Rachel and Bilhah. Mark Er and Onan as deceased in Canaan. Place Dinah and Serah in their own positions. Set Joseph and his Egyptian-born sons apart. Use individual lifetime studies throughout.
 46:26-27 - | Show sixty-six and seventy as counts with different scopes, leaving the Egyptian household in its own panel.
 46:28-30 JudahGe220 JosephGe215 JacobGe189Elder | Judah goes ahead. A chariot reaches Goshen and Joseph weeps on his father’s neck.
 46:31-34 JosephGe215 | Joseph prepares his brothers to answer about their lifelong care of livestock.

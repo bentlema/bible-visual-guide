@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Household review](portrait-audit.md) separates register membership from the journey to Egypt. Keep the two Hezrons and Ishmael’s eighth son distinct.
+
 [Parallel registers](portrait-audit.md) distinguish the two Edomite rulers, the elder Nahor and the unresolved Meshech and Ebal entries.
 
 [Cast audit](portrait-audit.md) now checks verse overlaps. Verify visible roles separately. Keep Sarah’s later years on hold in Romans 9.

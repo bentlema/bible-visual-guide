@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Separate household portraits from travellers in the Egypt register · January 1, 2027
+
+[Household review](../section-review/portrait-audit.md) connects 82 more selected identities in seven sections. The independent verse and token check across 66 books reproduces the preceding totals before edits and gives 578 matched, 2,134 held, 2,122 without assigned cast afterward. All seven casts use selected primary IDs. Local Python execution was unavailable during the workspace disconnect. Recheck the expanded test suite when available. Reader evidence merged in bentlema/terraform#101. No production publication or new approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Align Genesis and Chronicles portrait registers · January 1, 2027
 
 [Parallel registers](../section-review/portrait-audit.md) connect 52 additional selected identities across ten revised drafts. Reviewed against Genesis 10–11 and 36 and 1 Chronicles 1. Keep disputed spellings in lettering where identity remains open. Matched 576, held 2,134, unassigned 2,124. All 23 local tests passed. Reader evidence merged in bentlema/terraform#99 and #100. No production approvals or deployment.
