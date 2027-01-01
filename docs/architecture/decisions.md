@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Check comparison passages for all 23 conditional portrait drafts · January 1, 2027
+
+[Portrait guidance](../section-review/portrait-audit.md) adds 27 verified comparison cues across 23 studies. Refined the 15 prompts outside scene casts and five scene descriptions without changing any cast, section range, identity decision or production approval. Checked every comparison cue in memory against the pinned KJV. Added regression cases for missing, repeated, misplaced and partial cues. No rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Refine eight held portrait studies and verify every scene appearance · January 1, 2027
 
 [Conditional cast review](../section-review/portrait-audit.md) covers eight identity studies across 13 appearances in eleven drafts. Added an independent check for missing or substituted identity holds. Verified all 13 against the chapter rules in memory. Five scene refinements retain cast and ranges. Only eight prompt fields changed in the family register. No production prompt promotion, approvals, rendering or deployment.

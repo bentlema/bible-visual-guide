@@ -78,6 +78,12 @@
     "note": "Keep one face throughout the journey. Genesis 15:2 names Eliezer but chapter 24 does not.",
     "cues": [
       "eldest servant of his house"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 15:2",
+        "cue": "Eliezer of Damascus"
+      }
     ]
   },
   {
@@ -87,6 +93,12 @@
     "note": "Compare the earlier ruler in Genesis 21:22 before any separate admission.",
     "cues": [
       "Abimelech king of the Philistines"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 21:22",
+        "cue": "Abimelech and Phichol"
+      }
     ]
   },
   {
@@ -96,6 +108,12 @@
     "note": "Compare the earlier captain in Genesis 21:22 without assuming either continuity or succession.",
     "cues": [
       "Phichol the chief captain"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 21:22",
+        "cue": "Phichol the chief captain of his host"
+      }
     ]
   },
   {
@@ -105,6 +123,12 @@
     "note": "Keep the father wording from Genesis 26. Do not assign the name Aholibamah by elimination.",
     "cues": [
       "Judith the daughter of Beeri"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 36:2",
+        "cue": "Aholibamah the daughter of Anah"
+      }
     ]
   },
   {
@@ -114,6 +138,12 @@
     "note": "Compare Adah daughter of Elon in Genesis 36:2. Keep distinct from the reading naming Ishmael.",
     "cues": [
       "Bashemath the daughter of Elon"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 36:2",
+        "cue": "Adah the daughter of Elon"
+      }
     ]
   },
   {
@@ -123,6 +153,12 @@
     "note": "Compare Genesis 36:3 where Bashemath shares both father and brother. Hold the alias question before creating a separate face.",
     "cues": [
       "Mahalath the daughter of Ishmael"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 36:3",
+        "cue": "sister of Nebajoth"
+      }
     ]
   },
   {
@@ -132,6 +168,12 @@
     "note": "Keep the unnamed intermediary distinct from Joseph. No inferred personal name, birthplace or household link.",
     "cues": [
       "by an interpreter"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 42:24",
+        "cue": "he turned himself about from them"
+      }
     ]
   },
   {
@@ -141,6 +183,12 @@
     "note": "Exodus 2:13 is a second day with two Hebrews. Do not reuse a face from that dispute without independent support.",
     "cues": [
       "an Egyptian smiting an Hebrew"
+    ],
+    "comparisons": [
+      {
+        "reference": "Exodus 2:13",
+        "cue": "two men of the Hebrews"
+      }
     ]
   },
   {
@@ -150,6 +198,12 @@
     "note": "Compare Bashemath daughter of Elon in 26:34 before choosing a face.",
     "cues": [
       "Adah the daughter of Elon"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 26:34",
+        "cue": "Bashemath the daughter of Elon"
+      }
     ]
   },
   {
@@ -159,6 +213,12 @@
     "note": "Keep the Anah and Zibeon wording. Do not assign the duke by name or merge with Judith.",
     "cues": [
       "Aholibamah the daughter of Anah"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 36:14",
+        "cue": "Jeush, and Jaalam, and Korah"
+      }
     ]
   },
   {
@@ -168,6 +228,12 @@
     "note": "Keep the wilderness notice with this listing. Do not collapse it into the son of Seir.",
     "cues": [
       "Anah that found the mules"
+    ],
+    "comparisons": [
+      {
+        "reference": "1 Chronicles 1:40",
+        "cue": "the sons of Zibeon"
+      }
     ]
   },
   {
@@ -178,6 +244,12 @@
     "cues": [
       "sons of Seir the Horite",
       "Zibeon, and Anah"
+    ],
+    "comparisons": [
+      {
+        "reference": "1 Chronicles 1:38",
+        "cue": "the sons of Seir"
+      }
     ]
   },
   {
@@ -187,6 +259,12 @@
     "note": "Compare Mahalath in 28:9 using the same design cues. Keep unresolved until identity review.",
     "cues": [
       "Bashemath Ishmael’s daughter"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 28:9",
+        "cue": "the sister of Nebajoth"
+      }
     ]
   },
   {
@@ -197,6 +275,12 @@
     "cues": [
       "children of Anah",
       "Dishon"
+    ],
+    "comparisons": [
+      {
+        "reference": "1 Chronicles 1:41",
+        "cue": "The sons of Anah"
+      }
     ]
   },
   {
@@ -207,6 +291,12 @@
     "cues": [
       "Dishon, and Ezer, and Dishan",
       "children of Seir"
+    ],
+    "comparisons": [
+      {
+        "reference": "1 Chronicles 1:38",
+        "cue": "Dishon, and Ezer, and Dishan"
+      }
     ]
   },
   {
@@ -216,6 +306,12 @@
     "note": "Use only if the family and place list warrants an individual portrait. Do not equate with Esau’s wife.",
     "cues": [
       "duke Aholibamah"
+    ],
+    "comparisons": [
+      {
+        "reference": "1 Chronicles 1:52",
+        "cue": "Duke Aholibamah"
+      }
     ]
   },
   {
@@ -225,6 +321,12 @@
     "note": "Hold for assessment of a family or territorial label. Do not assume Timna of verse 12.",
     "cues": [
       "duke Timnah"
+    ],
+    "comparisons": [
+      {
+        "reference": "1 Chronicles 1:51",
+        "cue": "duke Timnah"
+      }
     ]
   },
   {
@@ -235,6 +337,16 @@
     "cues": [
       "Duke Korah",
       "of Eliphaz"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 36:18",
+        "cue": "duke Jeush, duke Jaalam, duke Korah"
+      },
+      {
+        "reference": "1 Chronicles 1:35",
+        "cue": "Jeush, and Jaalam, and Korah"
+      }
     ]
   },
   {
@@ -245,6 +357,12 @@
     "cues": [
       "I have slain a man",
       "a young man"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 4:24",
+        "cue": "Lamech seventy and sevenfold"
+      }
     ]
   },
   {
@@ -254,6 +372,16 @@
     "note": "Compare Lotan’s sister before extending the likeness across verse 22.",
     "cues": [
       "Timna was concubine to Eliphaz"
+    ],
+    "comparisons": [
+      {
+        "reference": "Genesis 36:22",
+        "cue": "sister [was] Timna"
+      },
+      {
+        "reference": "1 Chronicles 1:39",
+        "cue": "Timna [was] Lotan’s sister"
+      }
     ]
   },
   {
@@ -263,6 +391,12 @@
     "note": "Father of Jobab. Do not assign the kingship to the father or identify another Zerah.",
     "cues": [
       "Jobab the son of Zerah of Bozrah"
+    ],
+    "comparisons": [
+      {
+        "reference": "1 Chronicles 1:44",
+        "cue": "Jobab the son of Zerah of Bozrah"
+      }
     ]
   },
   {
@@ -272,6 +406,16 @@
     "note": "Keep Uri in the chain. Compare Exodus 17:12 without assuming the same Hur.",
     "cues": [
       "Bezaleel the son of Uri, the son of Hur"
+    ],
+    "comparisons": [
+      {
+        "reference": "1 Chronicles 2:20",
+        "cue": "Hur begat Uri"
+      },
+      {
+        "reference": "Exodus 17:12",
+        "cue": "Aaron and Hur"
+      }
     ]
   },
   {
@@ -282,6 +426,16 @@
     "cues": [
       "Rekem, and Zur, and Hur",
       "five kings of Midian"
+    ],
+    "comparisons": [
+      {
+        "reference": "Joshua 13:21",
+        "cue": "Evi, and Rekem, and Zur, and Hur, and Reba"
+      },
+      {
+        "reference": "Numbers 25:15",
+        "cue": "Cozbi, the daughter of Zur"
+      }
     ]
   }
 ]

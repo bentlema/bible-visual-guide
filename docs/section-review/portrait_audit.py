@@ -269,6 +269,18 @@ def check_guidance(register, rows, studies, books, pce):
             require(isinstance(cues, list) and cues and all(
                 cue.strip() and re.search(r"\b" + re.escape(cue) + r"\b", passage, re.I)
                 for cue in cues), "identity cue absent from passage")
+            checks = item.get("comparisons", [])
+            require(isinstance(checks, list) and checks, "missing comparison passage")
+            checked = set()
+            for check in checks:
+                other_book, loc = check["reference"].rsplit(" ", 1)
+                target = (review.CODES.get(other_book), loc)
+                require(target in verses and target not in locations and target not in checked,
+                        "invalid comparison passage")
+                checked.add(target)
+                cue = check["cue"].strip()
+                require(cue and re.search(r"(?<!\w)" + re.escape(cue) + r"(?!\w)",
+                                          verses[target], re.I), "comparison cue absent")
             study = identities[key]
             require(item["reference"] in study["evidence"] and item["note"] == study["decision"],
                     "guidance differs from study")

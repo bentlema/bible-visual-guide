@@ -147,8 +147,15 @@ class PortraitAuditTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "unknown identity passage"):
             check_guidance([dict(item, reference="Genesis 36:20-22")],
                            [dict(id=key)], [study], {}, pce)
-        pce.read_bytes.return_value = b"Ge 36:20 Seir.\nGe 36:21 Dishon, and Ezer, and Dishan.\n"
-        check_guidance([item], [dict(id=key)], [study], {}, pce)
+        pce.read_bytes.return_value = (b"Ge 36:20 Seir.\nGe 36:21 Dishon, and Ezer, and Dishan.\n"
+                                       b"1Ch 1:38 Dishon, and Ezer, and Dishan.\n")
+        comparison = dict(reference="1 Chronicles 1:38", cue="Dishon")
+        for checks in ([], [comparison, comparison], [dict(comparison, reference="Genesis 36:21")],
+                       [dict(comparison, reference="1 Chronicles 1:39")],
+                       [dict(comparison, cue="Dish")]):
+            with self.assertRaisesRegex(ValueError, "comparison"):
+                check_guidance([dict(item, comparisons=checks)], [dict(id=key)], [study], {}, pce)
+        check_guidance([dict(item, comparisons=[comparison])], [dict(id=key)], [study], {}, pce)
 
     def test_guidance_does_not_supply_a_prompt(self):
         pce = Mock()
