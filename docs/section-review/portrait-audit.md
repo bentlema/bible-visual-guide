@@ -285,7 +285,7 @@ The [poetry review](scene-treatments.md) adds six casts with outstanding require
 
 ## Reader stage detail
 
-The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 902 sections have 993 held person appearances and 997 stage labels. These counts overlap the broader portrait holds.
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 904 sections have 995 held person appearances and 999 stage labels. These counts overlap the broader portrait holds.
 
 In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
 
@@ -761,7 +761,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 1,504 scene connections separately from the 6,796 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 1,540 scene connections separately from the 6,796 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 

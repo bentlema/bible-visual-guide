@@ -11,6 +11,18 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_david_mourning_and_jordan_crossing(self):
+        lines = (review.HERE / "2-samuel.txt").read_text(encoding="utf8").splitlines()
+        cast = {head[0]: head[1:] for line in lines if line.strip()
+                for head in [line.split(" | ")[0].split()]}
+        for span in ("13:37-39", "17:15-22"):
+            self.assertIn("DavidLater", cast[span])
+            self.assertIn("Absalom", cast[span])
+        self.assertTrue({"Newswoman", "WellWoman", "BahurimLad", "RunnerJonathan",
+                         "Ahimaaz"}.issubset(cast["17:15-22"]))
+        self.assertNotIn("TamarDaughter", cast["13:15-22"])
+        self.assertNotIn("TamarSister", cast["14:21-27"])
+
     def test_revelation_witnesses_remain_distinct_and_unnamed(self):
         lines = (review.HERE / "revelation.txt").read_text(encoding="utf8").splitlines()
         cast = {head[0]: head[1:] for line in lines if line.strip()

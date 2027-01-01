@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[David and Absalom](scene-links.md#david-and-absalom) covers 2 Samuel 13–19 and Psalm 3. Keep the two women delivering and protecting the warning distinct.
+
 [Coast and trade](scene-links.md#coast-and-trade) separates the geography from the genealogy labels. Preserve the merchants’ hissing in Ezekiel 27:36.
 
 [Judges and Hebrews 11](scene-links.md#judges-and-hebrews-11) connects all 15 Samson sections, including the Lehi and Gaza scenes. Use separate ropes for the two episodes.
