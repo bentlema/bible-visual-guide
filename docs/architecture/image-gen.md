@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Track approved identities kept outside scene casts · January 1, 2027
+
+[Offscreen review](../section-review/portrait-audit.md) accounts for 14 of 612 selected identities absent from the current cast. The other 598 have scene references. Checked 20 anchors in memory and preserved all cast IDs and verse ranges across six refinements in four books. The private audit flags selection and casting changes. CI covers synthetic changes and register anchors. No rendering, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Document open casting decisions across fifteen books · January 1, 2027
 
 [Open casting decisions](../section-review/open-casting.md) cover all 30 unresolved sections. The audit prose previously said 31. Rechecked 4,834 nonempty drafts in memory against all 31,102 ordered KJV verses across 66 books and matched 1,976 sections without cast tokens to the treatment register. Added tests for missing, duplicate or stale table entries and summary counts. Coverage does not establish casting completeness or release readiness. No approvals, renders or deployment.
