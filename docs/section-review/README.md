@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Ezekiel](ezekiel-review.md), [Daniel](daniel-review.md) and [Hosea through Amos](hosea-joel-amos-review.md) address vision roles, family wording and reported speech.
+
 [Jeremiah](jeremiah-review.md) and [Lamentations](lamentations-review.md) record five identification questions, the mission and scroll hearing, and the distinct voices of the poems.
 
 [Isaiah review](isaiah-review.md) records five questions, the court parallels and the portrait choices for two recollections.
