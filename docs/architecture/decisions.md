@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Galatians and Ephesians section review · December 31, 2026
+
+Galatians and Ephesians add 59 drafts across 12 chapters and 304 ordered KJV verses. The [section register](../section-review/README.md) spans Leviticus through Ephesians, 47 books, 1,013 chapters, 26,616 verses and 3,898 drafts. 213 have selected cast matches, 1,955 have tracked holds and 1,730 have no assigned portraits. [Reader PR 61](https://github.com/bentlema/terraform/pull/61) merged fourteen links including four provisional fellowship links excluded from ancestry. Browser and local Python reruns and deployment pending. No new renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Second Corinthians section review and messenger evidence · December 31, 2026
 
 2 Corinthians adds 55 drafts across 13 chapters and 257 ordered KJV verses. The [section register](../section-review/README.md) spans Leviticus through 2 Corinthians, 45 books, 1,001 chapters, 26,312 verses and 3,839 drafts. 210 have matching selected portraits, 1,941 have tracked holds and 1,688 have no assigned portraits. [Reader PR 60](https://github.com/bentlema/terraform/pull/60) merged eleven links across eight people. Browser and local Python reruns and deployment pending. No new renders or approvals.
