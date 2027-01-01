@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Trace the households of Philippi and the route to Miletus · January 1, 2027
+
+[Acts 16–20 comparisons](section-review/scene-links.md) add 40 links and refine eight briefs. [Hospitality evidence](https://github.com/bentlema/terraform/pull/174) distinguishes hosts from teachers and fellow workers. Keep Silvanus in the reading pending identification. All 972 directions passed simulated checks. No approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace the first missionary journey and Antioch quotations · January 1, 2027
 
 [Antioch comparisons](section-review/scene-links.md) add 36 connections and refine eight briefs. [Tribal evidence](https://github.com/bentlema/terraform/pull/173) keeps the speaker and King Saul distinct. All 892 directions passed simulated navigation. Cast holds unchanged. No rendering, approvals or deployment.
