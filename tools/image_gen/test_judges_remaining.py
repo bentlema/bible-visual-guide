@@ -157,6 +157,29 @@ class RemainingJudges(unittest.TestCase):
         prior = r.j.compile_rosters(editorial["rosters"], rep)
         return r.sheets(r.j.ROOT), prior, rep
 
+    def test_reviewed_working_copies_are_offline_only(self):
+        self.load_rosters()
+        import judges_working as w
+        from hashlib import sha256
+        from unittest.mock import patch
+        rows = w.working(r.j.ROOT)
+        self.assertEqual(r.j.digest(rows), "cbd7a9bc4d63217cb77f85099b3a847b4150e6e96fed42dce162c61511140960")
+        self.assertEqual(len({v["prompt_sha256"] for v in rows}), 41)
+        self.assertEqual(sum(bool(v["held_parents"]) for v in rows), 5)
+        self.assertEqual(sum(v["disposition"] == "correction-study" for v in rows), 29)
+        for row in rows:
+            self.assertNotIn("job", row)
+            self.assertNotIn("references", row)
+            self.assertEqual(row["prompt_sha256"], sha256(row["prompt"].encode()).hexdigest())
+            self.assertTrue(row["prompt"].endswith(w.r.j.guide.FRONT_VIEW))
+            self.assertNotRegex(row["prompt"], "mid-sentence|parted lips|lowered eyes|lips are parted")
+        with patch.object(w, "APPROVED", set()):
+            with self.assertRaises(ValueError):
+                w.working(r.j.ROOT)
+        with patch.object(w, "APPROVED", w.APPROVED | {"samson"}):
+            with self.assertRaises(ValueError):
+                w.working(r.j.ROOT)
+
     def test_all_nine_rosters(self):
         sheets, prior, rep = self.load_rosters()
         groups = r.compile_waves(sheets, prior, rep)

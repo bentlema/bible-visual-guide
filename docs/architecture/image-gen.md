@@ -1,5 +1,23 @@
 # A queue for each step of image production
 
+## Judges working prompts · January 1, 2027
+
+The offline compiler prepares 41 front-facing working prompts from the sealed rosters. Explicit positive decisions protect the 11 approved originals. Preserve Samson v002 and the three matching preferred family selections. The other 29 are correction studies. The 24 without a known parent revision still need current evidence, identity and spending checks. Five have a direct parent hold.
+
+| Parent to correct first | Dependent study |
+|---|---|
+| Joash | Gideon |
+| Father of Abimelech’s mother | Abimelech’s mother |
+| Dodo | Puah |
+| Father of Samson’s Timnite wife | Samson’s Timnite wife |
+| Micah of mount Ephraim | Micah’s son |
+
+Verify the exact replacement before using a relative. Preserve historical prompts and votes. No new grant, queued work, billed call, asset version or distribution. The six deferred first portraits remain separate.
+
+Dashboard checkpoint — The January 1 dashboard release preserves the owner session across same-tab reloads until the original expiration. It excludes the exact 30 held IDs from current selection while retaining eligible history. Both deployed packages matched the verified release digest in the deployment check. See [dashboard source](https://github.com/bentlema/terraform/pull/205). Terraform adoption remains open.
+
+Diagram review — These offline working copies precede intake. They have no job, parent image binding or release authority. The existing queue and approval diagrams remain accurate.
+
 ## Judges 04–09 owner review complete · January 1, 2027
 
 All 41 decisions are recorded. Eleven approvals and 30 revision requests match the six batch rosters and pinned finals. Judges 08 approves Jair and the founder of Micah’s images. Correct direct gaze for Abimelech’s armourbearer, Gilead’s wife, Samson’s companion, the woman of Gaza, the man called by Delilah and the Levite at Gibeah. Square the companion’s shoulders to the camera. Judges 09 requires direct gaze for Samson’s young guide and the Levite’s servant. Preserve age and use restrained closed-mouth expressions.
