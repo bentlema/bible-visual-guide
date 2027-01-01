@@ -1,8 +1,8 @@
 # Relationship reconciliation · January 1, 2027
 
-Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source c2ca5862](https://github.com/bentlema/terraform/tree/c2ca58628b1a1d8cf867156a72a1a91e1d0d015d/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
+Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 698afb2e](https://github.com/bentlema/terraform/tree/698afb2e85c0adca616e9faab644daa017d917e2/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
 
-Of 178 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 108 depends on at least one of 64 IDs missing from the private roster. All 64 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
+Of 184 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 114 depends on at least one of 67 IDs missing from the private roster. All 67 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
 
 Match by fully qualified IDs after expanding the book prefix. Accept reversed direction only for spouse and sibling pairs. Compare the type separately from the uncertainty marker. Evidence may come from an earlier book. A matching type does not independently confirm a claim. The last column gives the reader citation or missing endpoint IDs.
 
@@ -186,3 +186,9 @@ Match by fully qualified IDs after expanding the book prefix. Accept reversed di
 | 2 Chronicles 20:14 | MattaniahAsaph | parent_of | JeielLine | `2-chronicles/mattaniah-in-jahaziels-line` |
 | 2 Chronicles 13:2 | UrielGibeah | parent_of | MichaiahGibeah | `2-chronicles/uriel-of-gibeah`, `2-chronicles/michaiah-daughter-of-uriel` |
 | 2 Chronicles 13:2 | MichaiahGibeah | reported_parent_of | Abijam | `2-chronicles/michaiah-daughter-of-uriel` |
+| Nehemiah 11:5 | HazaiahLine | parent_of | ColhozehLine | `nehemiah/colhozeh-in-maaseiahs-line` |
+| Nehemiah 11:5 | ColhozehLine | parent_of | BaruchLine | `nehemiah/colhozeh-in-maaseiahs-line` |
+| Nehemiah 11:15 | BunniLine | parent_of | HashabiahLine | `nehemiah/hashabiah-son-of-bunni` |
+| Nehemiah 11:15 | HashabiahLine | parent_of | AzrikamLine | `nehemiah/hashabiah-son-of-bunni` |
+| Nehemiah 13:13 | MattaniahTreasury | parent_of | ZaccurTreasury | `nehemiah/zaccur-son-of-mattaniah` |
+| Nehemiah 13:13 | ZaccurTreasury | parent_of | HananTreasury | `nehemiah/zaccur-son-of-mattaniah` |

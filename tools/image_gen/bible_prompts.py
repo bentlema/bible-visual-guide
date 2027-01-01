@@ -177,6 +177,7 @@ def references(r):
 # Keep raw research citations available for validation. Use the reviewed
 # generation in book lookups (Ezra 7:1-5 alongside 1 Chronicles 6:4-14).
 EXCLUDED_ANCHORS = {
+    "1-chronicles/hashabiah-1-chronicles-25-3": "Ne 11:15",
     "2-samuel/ahitub-2-samuel-8-17": "Ezr 7:2",
     "1-chronicles/amariah-1-chronicles-6-7": "Ezr 7:3",
     "1-chronicles/mattaniah-1-chronicles-9-15": "2Ch 20:14",

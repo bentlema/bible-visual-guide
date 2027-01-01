@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Nehemiah’s Jerusalem register and separate the two Hashabiah contexts · January 1, 2027
+
+[Nehemiah review](../section-review/nehemiah-review.md) covers the three questions and all 406 verses. Add three conditional portrait studies and six proposed links. Exclude Nehemiah 11:15 from the musician’s generated lookup while retaining his intake. Private reconciliation confirms 114 of 184 proposed links depend on 67 absent IDs. Terraform PRs 76 and 77 add seven reader links and two parallel citations. No deployment or approval change. Continue in Esther.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Align Ezra’s priestly lookups with the longer Chronicles genealogy · January 1, 2027
 
 [Ezra review](../section-review/ezra-review.md) checks all 270 anchor phrases and 280 verses. Use the later Amariah and Ahitub for Ezra 7, add Azariah son of Johanan, and remove the disputed Mattaniah secondary reference from generated lookups. Preserve source validation. Reader PR 75 adds thirteen descent links and six parallel citations. Keep the unnamed Mahli occurrence open. No asset release. Continue with Nehemiah.
