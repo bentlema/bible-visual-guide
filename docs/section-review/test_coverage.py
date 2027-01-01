@@ -11,6 +11,13 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_john_fourteen_speakers(self):
+        rows = (review.HERE / "john.txt").read_text(encoding="utf8").splitlines()
+        for span, speaker in (("14:1-7", "ThomasMt"), ("14:8-14", "PhilipMt"),
+                              ("14:15-24", "OtherJudasJoh")):
+            line, = [row for row in rows if row.startswith(span + " ")]
+            self.assertEqual(line.split(" | ")[0].split()[1:], ["JesusChristMt", speaker])
+
     def test_anointing_witnesses(self):
         for book, span, token, part in (
             ("matthew", "26:6-13", "AnointMt", "head"),
@@ -1378,6 +1385,34 @@ class CanonTests(unittest.TestCase):
         ):
             self.assertIn(expected, links)
         self.assertIn(["Luke 22:31-38", "recalls", "Luke 10:1-12"], links)
+        for expected in (
+            ["John 14:8-14","continues","John 14:1-7"],
+            ["John 14:15-24","continues","John 14:8-14"],
+            ["John 14:25-31","continues","John 14:15-24"],
+            ["John 15:1-8","continues","John 14:25-31"],
+            ["John 15:9-17","continues","John 15:1-8"],
+            ["John 15:18-27","continues","John 15:9-17"],
+            ["John 16:1-4","continues","John 15:18-27"],
+            ["John 16:5-15","continues","John 16:1-4"],
+            ["John 16:16-24","continues","John 16:5-15"],
+            ["John 16:25-33","continues","John 16:16-24"],
+            ["John 17:1-5","continues","John 16:25-33"],
+            ["John 17:6-12","continues","John 17:1-5"],
+            ["John 17:13-19","continues","John 17:6-12"],
+            ["John 17:20-26","continues","John 17:13-19"],
+            ["John 18:1-11","continues","John 17:20-26"],
+            ["John 15:9-17","recalls","John 13:31-38"],
+            ["John 15:18-27","recalls","John 13:12-20"],
+            ["John 15:18-27","recalls","Psalms 35:19-28"],
+            ["John 15:18-27","recalls","Psalms 69:1-4"],
+            ["John 15:18-27","recalls","John 14:15-24"],
+            ["John 16:5-15","recalls","John 14:25-31"],
+            ["John 17:6-12","recalls","John 6:35-40"],
+            ["John 17:6-12","recalls","John 10:19-30"],
+            ["John 20:19-23","recalls","John 14:25-31"],
+            ["John 20:19-23","recalls","John 16:16-24"],
+        ):
+            self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
         for earlier, later in zip(esther, esther[1:]):
             self.assertIn([later, "continues", earlier], links)

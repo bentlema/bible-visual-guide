@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## The farewell discourse and prayer in John · January 1, 2027
+
+Follow the questions from Thomas, Philip and Judas distinguished from Iscariot. John 14:31 records a call to rise. John 18:1 records the crossing of Cedron. Leave the location of the intervening discourse unspecified. Compare the wording about hatred without cause in both Psalms 35 and 69 without selecting an exclusive source.
+
+[Graph #240](https://github.com/bentlema/terraform/pull/240) merged. Live deployment remains unverified. Checked 31,102 verse addresses across 4,834 sections and all 2,663 link pairs for duplicates and missing endpoints. Added 25 links. Three speaker checks passed in memory. Local reader interaction tests unavailable during executor outage. No approval or rendering changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Preparing the room and sharing the supper · January 1, 2027
 
 Only Luke names Peter and John as the disciples sent ahead. Preserve the cup divided among the apostles before the bread and the cup after supper in Luke. Mark specifies two cockcrows in the warning to Peter. John distinguishes Peter’s signal from the question asked by the disciple Jesus loved.
