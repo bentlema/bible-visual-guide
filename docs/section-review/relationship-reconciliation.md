@@ -1,8 +1,8 @@
 # Relationship reconciliation · January 1, 2027
 
-Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 536c54e9](https://github.com/bentlema/terraform/tree/536c54e9d15bcf009a77f9767f4e687b20e72073/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
+Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 78188aad](https://github.com/bentlema/terraform/tree/78188aade2e5a3add1e45554a38e7a8e3f128ad3/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
 
-Of 190 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 120 depends on at least one of 73 IDs missing from the private roster. All 73 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
+Of 195 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 125 depends on at least one of 79 IDs missing from the private roster. All 79 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
 
 Match by fully qualified IDs after expanding the book prefix. Accept reversed direction only for spouse and sibling pairs. Compare the type separately from the uncertainty marker. Evidence may come from an earlier book. A matching type does not independently confirm a claim. The last column gives the reader citation or missing endpoint IDs.
 
@@ -198,3 +198,8 @@ Match by fully qualified IDs after expanding the book prefix. Accept reversed di
 | Jeremiah 36:25 | ElnathanJer | interceded_with | Jehoiakim | `jeremiah/elnathan-son-of-achbor` |
 | Daniel 11:6 | SouthDan | parent_of | DaughterDan | `daniel/southern-king-of-11-6`, `daniel/daughter-of-southern-king` |
 | Daniel 11:6 | DaughterDan | approached_for_agreement | NorthDan | `daniel/daughter-of-southern-king`, `daniel/northern-king-of-11-6` |
+| Zechariah 6:14 | FatherHenZ | parent_of | HenZ | `zechariah/zephaniah-in-memorial`, `zechariah/hen-memorial` |
+| Matthew 8:14 | PeterMt | spouse_of | PeterWifeMt | `matthew/wife-of-simon-peter` |
+| Matthew 8:14 | PeterMotherInLawMt | parent_of | PeterWifeMt | `matthew/wife-of-simon-peter` |
+| Matthew 23:35 | BarachiasMt | parent_of | ZachTempleMt | `matthew/barachias-in-23-35`, `matthew/zacharias-son-of-barachias` |
+| Matthew 26:7 | AnointMt | anointed | JesusChristMt | `matthew/woman-at-simons-house` |

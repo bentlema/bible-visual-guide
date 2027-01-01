@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Review Obadiah through Malachi and Matthew’s parallel accounts · January 1, 2027
+
+[Obadiah through Malachi](../section-review/obadiah-malachi-review.md) and [Matthew](../section-review/matthew-review.md) cover 254 drafts and 1,705 verses. Prioritize the four matching sections of Micah and Malachi. Eight conditional studies and five proposed links await review. Dashboard source #86 and #87 add ten links. Continue with Mark. No deployment or new approval.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Ezekiel through Amos and distinguish named people from prophetic roles · January 1, 2027
 
 [Ezekiel](../section-review/ezekiel-review.md), [Daniel](../section-review/daniel-review.md) and [Hosea through Amos](../section-review/hosea-joel-amos-review.md) cover 297 drafts and 2,046 verses. Ten conditional portrait studies and two proposed relationships remain outside production. Prioritize Abraham in Ezekiel 33 and Jacob in Hosea 12. Dashboard source #84 and #85 add evidence and three links. Continue with Obadiah. No deployment or new approvals.

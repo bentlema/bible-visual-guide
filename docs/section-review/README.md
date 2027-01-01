@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Obadiah through Malachi](obadiah-malachi-review.md) and [Matthew](matthew-review.md) cover the memorial names, prophetic references and Gospel parallels.
+
 [Ezekiel](ezekiel-review.md), [Daniel](daniel-review.md) and [Hosea through Amos](hosea-joel-amos-review.md) address vision roles, family wording and reported speech.
 
 [Jeremiah](jeremiah-review.md) and [Lamentations](lamentations-review.md) record five identification questions, the mission and scroll hearing, and the distinct voices of the poems.

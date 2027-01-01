@@ -1616,6 +1616,104 @@
       ],
       "decision": "Scene-specific role only. No historical name, dynastic continuity or automatic ancestry. Do not propagate this likeness to later occurrences of the title.",
       "prompt": "Adult court figure with carefully arranged dark curls, smooth jaw and a restrained welcoming expression. Fine violet wool over a pale tunic. Single fully clothed figure, frontal waist-up portrait with direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering or national symbols. Unspecified details are artistic choices."
+    },
+    {
+      "id": "zechariah/measuring-man",
+      "name": "The man measuring Jerusalem",
+      "stage": "vision",
+      "evidence": [
+        "Zechariah 2:1-4"
+      ],
+      "reconciles": [
+        "question/zechariah-the-measuring-figure-in-zechariahs-vision"
+      ],
+      "decision": "Vision only. Keep the young man addressed in verse 4 unassigned.",
+      "prompt": "Adult surveyor with close dark curls and an attentive gaze, wearing a light flax mantle and holding a loop of measuring line. No reed, wings or writing case. One fully clothed figure, frontal waist-up view with direct gaze. Rich watercolor over engraved ink on warm ivory paper, no lettering. Age and features are artistic choices."
+    },
+    {
+      "id": "zechariah/helem-memorial",
+      "name": "Helem in the memorial list",
+      "stage": "adult",
+      "evidence": [
+        "Zechariah 6:14"
+      ],
+      "reconciles": [],
+      "decision": "Possible alternate name of Heldai. Hold for comparison before creating any separate individual.",
+      "prompt": "Adult man with thoughtful dark eyes, a broad brow and a short beard. Sun-faded indigo cloak over natural linen. One fully clothed figure, frontal waist-up view with direct gaze. Rich watercolor over engraved ink on warm ivory paper, no lettering. Age and features are artistic choices."
+    },
+    {
+      "id": "zechariah/hen-memorial",
+      "name": "Hen son of Zephaniah",
+      "stage": "adult",
+      "evidence": [
+        "Zechariah 6:14"
+      ],
+      "reconciles": [],
+      "decision": "Compare Josiah in verse 10. Retain the patronymic without assuming two sons or identifying the two names.",
+      "prompt": "Adult man with a long face, fine dark eyebrows and a trimmed beard. A muted copper wrap over grey linen. One fully clothed figure, frontal waist-up view with direct gaze. Rich watercolor over engraved ink on warm ivory paper, no lettering. Age and features are artistic choices."
+    },
+    {
+      "id": "zechariah/zephaniah-in-memorial",
+      "name": "Zephaniah named with Hen",
+      "stage": "adult",
+      "evidence": [
+        "Zechariah 6:14"
+      ],
+      "reconciles": [],
+      "decision": "Unresolved reference. Compare the father of Josiah in verse 10 before any new roster admission.",
+      "prompt": "Mature man with deep brown eyes, a silver beard and a plain earth-red mantle. One fully clothed figure, frontal waist-up view with direct gaze. Rich watercolor over engraved ink on warm ivory paper, no lettering. Age and features are artistic choices."
+    },
+    {
+      "id": "matthew/wife-of-simon-peter",
+      "name": "Simon Peter’s wife",
+      "stage": "adult",
+      "evidence": [
+        "Matthew 8:14"
+      ],
+      "reconciles": [
+        "question/matthew-wife-of-simon-peter"
+      ],
+      "decision": "Kinship only. No presence inferred at the healing.",
+      "prompt": "Adult woman with dark almond eyes and a soft square chin, dark hair under a simple indigo veil and undyed mantle. Single fully clothed frontal portrait at eye level with direct gaze, rich watercolor over fine engraved ink on ivory. No lettering or props. All appearance details are proposed."
+    },
+    {
+      "id": "matthew/zacharias-son-of-barachias",
+      "name": "Zacharias son of Barachias",
+      "stage": "adult",
+      "evidence": [
+        "Matthew 23:35"
+      ],
+      "reconciles": [
+        "question/matthew-zacharias-son-of-barachias"
+      ],
+      "decision": "Role in the saying only. Resolve overlaps before any new roster admission. No historical reenactment.",
+      "prompt": "Adult man with a long dark beard, prominent cheekbones and a plain clay-coloured wool cloak. No priestly badge. Single fully clothed frontal portrait at eye level with direct gaze, rich watercolor over fine engraved ink on ivory. No lettering or props. All appearance details are proposed."
+    },
+    {
+      "id": "matthew/barachias-in-23-35",
+      "name": "Barachias named in the temple saying",
+      "stage": "adult",
+      "evidence": [
+        "Matthew 23:35"
+      ],
+      "reconciles": [
+        "question/matthew-barachias-father-of-zacharias"
+      ],
+      "decision": "Role in the saying only. Resolve overlaps before any new roster admission. No historical reenactment.",
+      "prompt": "Older adult man with silver curls, a strong nose and a weathered grey mantle. No insignia. Single fully clothed frontal portrait at eye level with direct gaze, rich watercolor over fine engraved ink on ivory. No lettering or props. All appearance details are proposed."
+    },
+    {
+      "id": "matthew/woman-at-simons-house",
+      "name": "Woman at Simon’s house in Bethany",
+      "stage": "adult",
+      "evidence": [
+        "Matthew 26:7"
+      ],
+      "reconciles": [
+        "question/matthew-woman-with-ointment-at-simons-house"
+      ],
+      "decision": "Conditional role pending comparison with John 12. Use hands and vessel in draft. Do not create a duplicate of Mary.",
+      "prompt": "Adult woman with a calm steady expression, narrow dark eyebrows and a muted saffron head covering over a warm brown tunic. Single fully clothed frontal portrait at eye level with direct gaze, rich watercolor over fine engraved ink on ivory. No lettering or props. All appearance details are proposed."
     }
   ],
   "people": {
@@ -3046,7 +3144,15 @@
     "DaughterLaterDan": "daniel/daughter-of-women",
     "PrinceDan": "daniel/prince-of-11-18",
     "TaxesDan": "daniel/raiser-of-taxes",
-    "FlatteryDan": "daniel/successor-of-11-21"
+    "FlatteryDan": "daniel/successor-of-11-21",
+    "LineZ": "zechariah/measuring-man",
+    "HelemZ": "zechariah/helem-memorial",
+    "HenZ": "zechariah/hen-memorial",
+    "FatherHenZ": "zechariah/zephaniah-in-memorial",
+    "PeterWifeMt": "matthew/wife-of-simon-peter",
+    "ZachTempleMt": "matthew/zacharias-son-of-barachias",
+    "BarachiasMt": "matthew/barachias-in-23-35",
+    "AnointMt": "matthew/woman-at-simons-house"
   },
   "columns": [
     "subject",
@@ -4194,6 +4300,36 @@
       "approached_for_agreement",
       "NorthDan",
       "Daniel 11:6"
+    ],
+    [
+      "FatherHenZ",
+      "parent_of",
+      "HenZ",
+      "Zechariah 6:14"
+    ],
+    [
+      "PeterMt",
+      "spouse_of",
+      "PeterWifeMt",
+      "Matthew 8:14"
+    ],
+    [
+      "PeterMotherInLawMt",
+      "parent_of",
+      "PeterWifeMt",
+      "Matthew 8:14"
+    ],
+    [
+      "BarachiasMt",
+      "parent_of",
+      "ZachTempleMt",
+      "Matthew 23:35"
+    ],
+    [
+      "AnointMt",
+      "anointed",
+      "JesusChristMt",
+      "Matthew 26:7"
     ]
   ],
   "scene_reviews": {
@@ -4651,6 +4787,9 @@
       "JesusChristMt": {
         "1": "newborn",
         "2": "young-child"
+      },
+      "AnointMt": {
+        "26": "adult"
       }
     },
     "mark": {
@@ -4788,6 +4927,11 @@
     "lamentations": {
       "LamentVoice": {
         "3": "adult"
+      }
+    },
+    "zechariah": {
+      "LineZ": {
+        "2": "vision"
       }
     }
   },
