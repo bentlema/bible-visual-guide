@@ -906,6 +906,19 @@
       ],
       "decision": "Same identity as the pre-trial portrait. Stage study only. Retain the original design and compare against the eventual approved primary before rendering. The palette and clothing details are artistic choices.",
       "prompt": "Keep the wide forehead and familiar cheek structure beneath a silver-white beard. Fine creases around calm eyes, aged chestnut complexion, a softer jaw and worn walnut wool. Show an elder who has seen four generations without assigning his age at death. Fully clothed single subject. Frontal head and shoulders, warm ivory paper, rich transparent watercolor over fine engraved pen contours. Plain background, no writing or props."
+    },
+    {
+      "id": "ruth/david",
+      "name": "David in undated psalm settings",
+      "stage": "adult-undated",
+      "evidence": [
+        "Psalms 7:1",
+        "Psalms 18:1",
+        "Psalms 132:1-5",
+        "Psalms 142:1"
+      ],
+      "decision": "Continuity study for undated adult portrayals only. Do not infer a reign or exact age from a heading. Reuse a compatible approved study after review.",
+      "prompt": "Preserve the established David face, ruddy complexion and eye shape, with a natural adult beard and an attentive, prayerful expression. Plain undyed wool mantle, no crown, weapon, inscription or location cues. Fully clothed frontal head and shoulders in rich translucent watercolor and fine engraved ink on warm ivory paper."
     }
   ],
   "people": {
@@ -1578,7 +1591,9 @@
     "ElihuUz": "job/elihu-son-of-barachel",
     "JemimaUz": "job/jemima",
     "KeziaUz": "job/kezia",
-    "KerenUz": "job/kerenhappuch"
+    "KerenUz": "job/kerenhappuch",
+    "CushBen": "psalms/cush-psalms-7-1",
+    "DavidPsalm": "ruth/david"
   },
   "columns": [
     "subject",
@@ -2775,6 +2790,36 @@
       },
       "JobOld": {
         "42": "old-age"
+      }
+    },
+    "psalms": {
+      "DavidLater": {
+        "3": "later-reign"
+      },
+      "DavidPsalm": {
+        "7": "adult-undated",
+        "18": "adult-undated",
+        "132": "adult-undated",
+        "142": "adult-undated"
+      },
+      "SaulKing": {
+        "18": "adult",
+        "52": "adult",
+        "54": "adult",
+        "59": "adult"
+      },
+      "DavidFugitive": {
+        "34": "young-adult",
+        "54": "young-adult",
+        "56": "young-adult",
+        "57": "young-adult",
+        "59": "young-adult"
+      },
+      "DavidJerusalem": {
+        "51": "early-jerusalem"
+      },
+      "SamuelAdult": {
+        "99": "adult"
       }
     }
   },
