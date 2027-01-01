@@ -97,6 +97,29 @@ class ParallelRegisters(unittest.TestCase):
         self.jos = read("joshua")
         self.jdg = read("judges")
 
+    def test_levite_registers_and_petitions(self):
+        levy = self.ex["6:14-25"][:12]
+        self.assertEqual(levy, self.nu["3:14-26"][:12])
+        self.assertEqual(levy, self.chr["6:16-30"])
+        self.assertIn("exodus/elzaphan", self.nu["3:27-39"])
+        sisters = self.nu["26:28-41"][4:9]
+        self.assertEqual(sisters, self.nu["27:1-11"][:5])
+        self.assertEqual(sisters, self.jos["17:1-6"][:5])
+        self.assertEqual([sisters[i] for i in (0, 4, 2, 3, 1)], self.nu["36:10-13"])
+        self.assertEqual(self.nu["27:1-11"][5:7], ["exodus/moses", "exodus/eleazar"])
+        self.assertEqual(self.jos["17:1-6"][5:7], ["exodus/joshua", "exodus/eleazar"])
+
+    def test_census_fathers(self):
+        roster = self.nu["1:1-19"]
+        self.assertEqual(len(set(roster)), 26)
+        self.assertEqual(roster[14:], [
+            "numbers/shedeur-father-of-elizur", "numbers/zurishaddai-father-of-shelumiel",
+            "exodus/amminadab", "numbers/zuar-father-of-nethaneel", "numbers/helon-father-of-eliab",
+            "numbers/ammihud-father-of-elishama", "numbers/pedahzur-father-of-gamaliel",
+            "numbers/gideoni-father-of-abidan", "numbers/ammishaddai-father-of-ahiezer",
+            "numbers/ocran-father-of-pagiel", "numbers/deuel-father-of-eliasaph",
+            "numbers/enan-father-of-ahira"])
+
     def test_scouts_and_land_register(self):
         names = self.nu["13:1-16"]
         scouts, fathers = names[1:13], names[13:]
@@ -202,7 +225,7 @@ class NumbersContinuityTests(unittest.TestCase):
             "gamaliel-son-of-pedahzur", "abidan-son-of-gideoni", "ahiezer-son-of-ammishaddai",
             "pagiel-son-of-ocran", "ahira-son-of-enan")])
         self.assertEqual([tokens[k] for k in sections["10:11-28"]], days)
-        self.assertEqual([tokens[k] for k in sections["1:1-19"][2:]],
+        self.assertEqual([tokens[k] for k in sections["1:1-19"][2:14]],
                          [days[i] for i in (3, 4, 0, 1, 2, 6, 7, 8, 9, 10, 5, 11)])
 
 

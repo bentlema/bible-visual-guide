@@ -15,15 +15,15 @@ From this directory run `python portrait_audit.py "$PCE" "$INVENTORY" "$READER_S
 | Of those, conditional editorial studies | 23 |
 | Of those, unresolved group or person readings without a study | 12 |
 | People with selected approved primaries | 612 |
-| Roster people in tracked cast | 1,543 |
-| Selected people in tracked cast | 504 |
-| Roster people without a cast token | 1,879 |
+| Roster people in tracked cast | 1,594 |
+| Selected people in tracked cast | 555 |
+| Roster people without a cast token | 1,828 |
 | Proposed cast IDs outside the roster | 78 |
 | Open inventory questions | 180 |
 | Questions explicitly referenced by a study | 73 |
 | Questions without that structured reference | 107 |
 
-See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 1,879 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
+See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 1,828 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
 
 ## All 35 missing prompts
 
@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 580 have matching tracked cast, 2,134 have holds and 2,120 lack individual tokens. Among held drafts, 1,025 have just one outstanding identity. In 650 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 650 sections involve 141 distinct people.
+Of 4,834 drafts, 583 have matching tracked cast, 2,134 have holds and 2,117 lack individual tokens. Among held drafts, 1,025 have just one outstanding identity. In 650 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 650 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -53,7 +53,7 @@ The section counts identify where to review first. Untracked cast, age, framing 
 
 ## Reference overlap in uncatalogued casts
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. Of 2,120 sections, 144 have selected primaries for all referenced IDs, 14 for some and 67 for none. Another 1,895 lack an exact anchor. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,117 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -117,3 +117,13 @@ Thirteen revisions add 55 selected identities. Two more drafts have matching tra
 - Genesis 36:31–39 and 1 Chronicles 1:43–54 add five relatives outside the royal sequence. Genesis 38:2,11 identifies the fathers of Judah’s wife and Tamar. Genesis 46:10 identifies Shaul’s mother outside the count.
 
 Seven selected Genesis identities remain outside casts. Genesis 20:12 distinguishes the mothers without identifying them by name. Keep them in the speaker’s account. Retain the four names in Genesis 36:26 as text pending the Dishon review. Leave Mezahab in lettering pending a decision on the two daughter clauses in Genesis 36:39.
+
+## Levite households and inheritance
+
+Fourteen revisions bring 51 more selected people into the registers. [Dashboard evidence](https://github.com/bentlema/terraform/pull/104) supplements 25 links.
+
+- Exodus 6:16–25, Numbers 3:17–20 and 1 Chronicles 6:1–3,16–19 align Levi’s three branches. Keep Gershon/Gershom, Shimi/Shimei, Izhar/Izehar and Mahali/Mahli local. The shared father Uzziel supports Elzaphan/Elizaphan in Numbers 3:30. Distinguish the son of Parnach in Numbers 34:25.
+- Numbers 1:5–15 supplies the twelve fathers in census order. Numbers 3:24 names Eliasaph son of Lael, distinct from Eliasaph son of Deuel. Leave the separate Amminadab question in 1 Chronicles 6:22 open.
+- Numbers 16:1 and 26:8–11 place Dathan and Abiram under Eliab, alongside Nemuel in the later register. Do not include the fathers in the confrontation. The later account expressly preserves Korah’s children.
+- Numbers 26:29–33, 27:1–4 and Joshua 17:1–4 trace the claim from Machir through Gilead, Hepher and Zelophehad. Only Eleazar appears at both hearings. Preserve the different order of the sisters in Numbers 36:11. Do not resolve Jeezer and Abiezer from list position alone.
+- Exodus 35:30–35 and Leviticus 24:10–12 use family insets for relatives who identify the participants. In Numbers 26:59 keep Jochebed’s mother unnamed.

@@ -1,12 +1,12 @@
-1:1-19 Moses Aaron ElizurNu7 ShelumielNu7 NahshonNu7 NethaneelNu7 EliabNu7 ElishamaNu7 GamalielNu7 AbidanNu7 AhiezerNu7 PagielNu7 EliasaphNu7 AhiraNu7 | Begin at the tabernacle in the second year. Twelve leaders assemble as men aged twenty and upward declare their households. Use the roster as a separate reference plate.
+1:1-19 Moses Aaron ElizurNu7 ShelumielNu7 NahshonNu7 NethaneelNu7 EliabNu7 ElishamaNu7 GamalielNu7 AbidanNu7 AhiezerNu7 PagielNu7 EliasaphNu7 AhiraNu7 NumbersShedeurFatherOfElizurRoster NumbersZurishaddaiFatherOfShelumielRoster AmminadabLu199 NumbersZuarFatherOfNethaneelRoster NumbersHelonFatherOfEliabRoster NumbersAmmihudFatherOfElishamaRoster NumbersPedahzurFatherOfGamalielRoster NumbersGideoniFatherOfAbidanRoster NumbersAmmishaddaiFatherOfAhiezerRoster NumbersOcranFatherOfPagielRoster NumbersDeuelFatherOfEliasaphRoster NumbersEnanFatherOfAhiraRoster | At the tabernacle Moses and Aaron gather the named leaders. Pair the twelve representatives with their fathers in a separate family key in census order. Show households declaring their descent from twenty years old and upward.
 1:20-46 - | Follow the count from Reuben to Naphtali in twelve aligned columns. Divide Joseph into Ephraim and Manasseh and reserve the aggregate for the final panel.
 1:47-54 - | Pull out to show the Levites camped between the tabernacle and the other tribes. Leave them outside the military tally.
 2:1-9 - | Look west from Judah's eastern camp at sunrise. Place Issachar and Zebulun alongside and leave banner emblems unspecified.
 2:10-17 - | Turn south to Reuben, Simeon and Gad. Follow the tent in the middle of the marching order.
 2:18-34 - | Complete the plan with Ephraim's company west and Dan's north. Separate compass positions from the sequence of departure.
 3:1-13 Aaron Eleazar Ithamar | Frame Aaron with the two surviving sons. Place the Levites before him for service, avoiding a second enactment of the deaths.
-3:14-26 - | Begin the count at one month. Place Gershon's families west with curtains, coverings and cords laid out.
-3:27-39 Moses Aaron | Show Kohath south with sanctuary furniture indicated in a plan, Merari north with structural pieces, and the priestly household east. Preserve the stated total separately from the clan figures.
+3:14-26 LeviGe243 GershonGeRoll KohathGeRoll MerariGeRoll ExodusLibniRoster ExodusShimiRoster AmramEx ExodusIzharRoster ExodusHebronSonOfKohathRoster ExodusUzzielRoster ExodusMahaliRoster ExodusMushiRoster NumbersEliasaphSonOfLaelRoster NumbersLaelRoster | Begin the count at one month. Arrange the three branches in order with the local spellings Shimei, Izehar and Mahli. Show Eliasaph son of Lael west of the tent with the Gershonite curtains and cords.
+3:27-39 Moses Aaron Eleazar Elzaphan ExodusUzzielRoster NumbersZurielSonOfAbihailRoster NumbersAbihailFatherOfZurielRoster | Show Elizaphan son of Uzziel in the south and Zuriel son of Abihail in the north, with fathers confined to the key. Give Eleazar oversight. Mark the eastern station of Moses and the priestly household.
 3:40-51 Moses Aaron | Set the two counts beside one another. Show the silver for 273 additional firstborn passing from Moses to Aaron and his sons.
 4:1-20 Aaron Eleazar Ithamar | Inside the tent the priests cover the sacred articles before the bearers enter. Show the poles and coverings from the bearers' viewpoint without exposing the holy things.
 4:21-33 Ithamar | Contrast rolled curtains assigned to Gershon with Merari's boards, sockets and bars. Show the assignment of each load.
@@ -51,7 +51,7 @@
 15:17-31 - | A first cake is set apart. Contrast the assembly's offering for ignorance with the single person's goat and the warning about deliberate defiance.
 15:32-36 Gatherer Moses Aaron | Move from sticks on the ground to custody before the congregation. End beyond the camp with the sentence conveyed in text.
 15:37-41 - | A single blue ribband runs through a fringe at the garment border. Frame it against a hand pausing in ordinary work.
-16:1-11 Korah Dathan Abiram On Moses Aaron | Arrange the challengers before the assembly and Moses on his face. Focus next on the censers proposed for the following day.
+16:1-11 Korah Dathan Abiram On Moses Aaron ExodusIzharRoster NumbersEliabFatherOfDathanRoster NumbersPelethFatherOfOnRoster | Identify Korah, Dathan and Abiram, and On with paternal insets. Keep the fathers outside the confrontation. Show Moses falling on his face before the instructions about censers.
 16:12-19 Dathan Abiram Moses Korah Aaron | Separate the refusal to come up from the next morning's gathering at the tent. Do not add On to later actions.
 16:20-35 Moses Aaron Dathan Abiram | Widen the space as families withdraw from the tents. Distinguish the opening earth from fire among the incense bearers. Avoid placing Korah's surviving sons among the dead.
 16:36-40 Eleazar | Tongs lift censers from the burning. Follow the hammered metal into broad plates covering the altar.
@@ -85,12 +85,12 @@
 25:1-5 Moses | Contrast the feast at Shittim with Moses addressing the judges. Keep worship and judgment distinct without depicting sexual conduct.
 25:6-9 Zimri Cozbi Phinehas | Frame the weeping congregation at the entrance. Follow Phinehas taking the javelin and cut outside the tent before the killing.
 25:10-18 - | Set the priestly line of Phinehas beside the named households of the dead. Keep Zur the father distinct from the later royal listing.
-26:1-11 Moses Eleazar | Open on the plains by Jordan after the plague. Begin with Reuben and distinguish the surviving sons of Korah from the rebels.
+26:1-11 Moses Eleazar NumbersEliabFatherOfDathanRoster NumbersNemuelSonOfEliabRoster Dathan Abiram Korah | Begin the census on the plains of Moab. In the Reuben register separate Nemuel from Dathan and Abiram. Keep the rebellion in a retrospective panel. Close on the notice that Korah’s children survived.
 26:12-27 - | Continue the clan register through Simeon, Gad, Judah, Issachar and Zebulun. Mark Er and Onan as deaths in Canaan.
-26:28-41 - | Divide Joseph's branches and enlarge the line from Machir to Zelophehad's five daughters. Place Benjamin in a separate column.
+26:28-41 MachirC NumbersGileadSonOfMachirRoster NumbersHepherSonOfGileadRoster NumbersZelophehadRoster Mahlah Noah Hoglah Milcah Tirzah NumbersJeezerRoster NumbersHelekRoster NumbersAsrielRoster NumbersShechemSonOfGileadRoster NumbersShemidaRoster NumbersShuthelahRoster NumbersBecherSonOfEphraimRoster NumbersTahanRoster NumbersEranRoster | Divide Joseph’s branches. Expand the six sons of Gilead and the line through Hepher to Zelophehad’s daughters. Under Ephraim place Eran below Shuthelah. Label Becher under Ephraim. Start a new panel for Benjamin at verse 38.
 26:42-51 - | Complete Dan, Asher and Naphtali, distinguishing Serah's recorded name from the military count. Display the stated total.
-26:52-65 Moses Eleazar | Combine proportional inheritances with the lot. Separate Levi's count from the land allocation and mark Caleb and Joshua as survivors of the earlier census.
-27:1-11 Mahlah Noah Hoglah Milcah Tirzah Moses Eleazar | Five sisters stand together at the doorway. Carry their appeal into an inheritance diagram without assigning unidentified husbands.
+26:52-65 Moses Eleazar AmramEx JochebedEx NumbersMotherOfJochebedRoster Aaron Miriam | Pair proportional inheritance with the lot. In the separate Levite count show Jochebed and her unnamed mother in the Egypt register, then Amram’s children. End with the two exceptions to the passing of the earlier census generation.
+27:1-11 Mahlah Noah Hoglah Milcah Tirzah Moses Eleazar MachirC NumbersGileadSonOfMachirRoster NumbersHepherSonOfGileadRoster NumbersZelophehadRoster | Place the five sisters before Moses and Eleazar. Trace the written claim back through Hepher and Gilead to Machir in a separate lineage panel. Keep their deceased father out of the hearing.
 27:12-17 Moses | Set the mountain in the distance as Moses hears the command. Show the shepherdless flock comparison in a separate margin.
 27:18-23 Joshua Moses Eleazar | Frame Moses' hands on Joshua before Eleazar and the congregation. Keep the priest's role in inquiry distinct from Joshua's leadership.
 28:1-15 - | Layer morning and evening lambs, the sabbath addition and new moon offerings in three calendar rows.
