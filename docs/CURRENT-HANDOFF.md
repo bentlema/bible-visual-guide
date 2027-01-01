@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Review the wisdom books and validate citations across all 66 books · January 1, 2027
+
+[Wisdom review](section-review/wisdom-review.md) checks 187 sections across Proverbs, Ecclesiastes and Song of Solomon. Add two held literary studies and derive the citation index from the full book list. Eleven local tests passed, including two negative Job cases. The full PCE audit with the private reader snapshot counts 570 matching, 2,114 held and 2,150 unassigned drafts. Reader PR 81 adds one speech link and four citation extensions. Keep production assets unchanged. Continue in Isaiah.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Correct the king of Bela and Jabin lookups in Psalms · January 1, 2027
 
 [Psalms review](section-review/psalms-review.md) covers 116 headings, 2,461 verses and two identity decisions. Remove seven unrelated title matches from the king of Bela and assign Psalm 83:9 to the Judges Jabin. Preserve pinned research and all approved portraits. The private snapshot still needs reconciliation. Three scenes now cover the former 83:9–18 span. The register contains 4,834 drafts, 570 with matching cast. Terraform PR 80 adds five links. Continue in Proverbs.
