@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Exodus and the psalms](portrait-audit.md) distinguishes the audience, speaker and intercessor in the plague narratives and keeps each song in its own order.
+
 [Midian and the judges](portrait-audit.md) records cast decisions for Exodus 4 and 18 alongside the recollection in Deuteronomy 1.
 
 [Exodus 2 review](portrait-audit.md) keeps the sister’s identity open and separates Gershom’s birth from his later appearance. Preserve existing approvals.
