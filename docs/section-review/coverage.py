@@ -149,6 +149,12 @@ def approved_people(people, snapshot):
     return selected
 
 
+def review_group(names, held):
+    if held:
+        return 'flagged'
+    return 'unassigned' if names == ['-'] else 'cast_match'
+
+
 def audit(pce, inventory, snapshot=None):
     raw = pce.read_bytes()
     require(hashlib.sha256(raw).hexdigest() ==
@@ -179,7 +185,7 @@ def audit(pce, inventory, snapshot=None):
     totals = Counter()
     covered = set()
     seen_books = set()
-    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 24), ('1Ki', '1-kings', 22), ('2Ki', '2-kings', 25), ('1Ch', '1-chronicles', 29), ('2Ch', '2-chronicles', 36), ('Ezr', 'ezra', 10)]:
+    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 24), ('1Ki', '1-kings', 22), ('2Ki', '2-kings', 25), ('1Ch', '1-chronicles', 29), ('2Ch', '2-chronicles', 36), ('Ezr', 'ezra', 10), ('Ne', 'nehemiah', 13)]:
         require(book not in seen_books, book)
         seen_books.add(book)
         require((book, end) in chapters, (book, end))
@@ -189,6 +195,7 @@ def audit(pce, inventory, snapshot=None):
         stage_review = set()
         scenes = (HERE / (slug + '.txt')).read_text(encoding='utf8').splitlines()
         review_required = set()
+        matches = []
         for line in scenes:
             head, brief = line.split(' | ', 1)
             ref, *names = head.split()
@@ -210,10 +217,15 @@ def audit(pce, inventory, snapshot=None):
                     review_required.add(ref)
                 if book in ('Le', 'Nu', 'De', 'Jos'):
                     require(ids[name] in approved, name)
+            group = review_group(names, ref in stage_review or ref in review_required)
+            totals[group] += 1
+            if group == 'cast_match':
+                matches.append(ref)
         require(actual == expected, slug)
+        if matches and snapshot is not None:
+            print(slug, 'prioritize for editorial review', ' '.join(matches))
         covered.update((book, ch) for ch in range(1, end + 1))
-        totals.update(drafts=len(scenes), verses=len(actual),
-                      flagged=len(review_required | stage_review))
+        totals.update(drafts=len(scenes), verses=len(actual))
         print(slug, len(scenes), 'drafts', len(actual), 'verses',
               len(stage_review), 'sections with portrait studies pending',
               len(review_required | stage_review), 'sections with any tracked cast hold',
@@ -226,6 +238,11 @@ def audit(pce, inventory, snapshot=None):
     print('Section drafts only:', totals['drafts'], 'drafts covering', totals['verses'],
           'verses in', len(covered), 'chapters,', len(complete_ranges), 'whole books.')
     print(totals['flagged'], 'drafts with tracked portrait holds. All drafts need editorial review.')
+    require(totals['cast_match'] + totals['unassigned'] + totals['flagged'] == totals['drafts'],
+            'draft accounting')
+    print(totals['cast_match'], 'drafts with matching tracked cast in',
+          'historical inventory' if snapshot is None else 'reader snapshot',
+          'and', totals['unassigned'], 'without individual cast tokens.')
     print('Outside this register:', len(chapters) - len(covered), 'chapters,', remaining, 'verses.')
     return totals
 
