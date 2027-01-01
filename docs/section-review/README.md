@@ -1,5 +1,13 @@
 # Section review through Revelation
 
+## Genesis · Existing reading map reconciled
+
+[261 drafts](genesis.txt) follow the [preservation crosswalk](genesis-crosswalk.md) exactly. All 1,533 KJV verses occur once. 190 sections have selected cast matches, 48 have tracked holds and 23 have no individual assignments. Start review of unqueued compositions with the meeting in 14:17–20 and Hagar at the fountain in 16:7–14. Check earlier portraits against age and continuity before release.
+
+* Genesis 1–4 retain 26 recovery holds. Preserve both earlier candidates in 5:1–17. All twenty briefs in the queue snapshot contained the matching ID. Eleven accepted, five pending, one validation rejection, one cancelled claim, one revision request and one retired dispatch. Leave the disabled queue unchanged. The six historical map rows marked queued do not describe current production status.
+* Keep Enoch and Lamech in Cain’s line separate from Jared’s son and Noah’s father. Preserve the names Abram and Sarai before the renaming while sharing identity anchors. Do not automatically assign Eliezer to the eldest servant in chapter 24 or harmonize the marriage lists of chapters 26, 28 and 36. Keep the two Abimelech and Phichol pairs distinct.
+* Reuse existing studies for elderly Isaac, elderly Jacob, young Joseph and elderly Joseph. Check ages for Noah, Isaac on Moriah, Ishmael at departure and the sons in chapter 48 separately. Keep the 66 travellers and the 70 of the household in their respective scopes. The descriptions are editorial companions to existing work. They do not replace production briefs.
+
 ## Revelation · Editorial checkpoint
 
 [115 drafts](revelation.txt) cover all 404 verses through the blessing at 22:21. Start with Balaam and Balac in 2:14–17. Verify Numbers 22:5, 25:1–3 and 31:16. The reader has selected primaries for both. Five sections with Christ and one with Antipas are held. The other 108 have no individual portrait assignment. Symbolic figures, crowds, locations and objects still require design review.
