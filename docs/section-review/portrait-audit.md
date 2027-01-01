@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 674 have matching tracked cast, 2,179 have holds and 1,981 lack individual tokens. Among held drafts, 1,058 have just one outstanding identity. In 668 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 668 sections involve 142 distinct people.
+Of 4,834 drafts, 674 have matching tracked cast, 2,184 have holds and 1,976 lack individual tokens. Among held drafts, 1,063 have just one outstanding identity. In 670 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 670 sections involve 142 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 1,981 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. The local reader snapshot gives 84 with all exact matches selected, 7 with some, 54 with none and 1,836 without a reference. Refresh after any inventory or cast change. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 1,976 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. The local reader snapshot gives 80 with all exact matches selected, 7 with some, 53 with none and 1,836 without a reference. Refresh after any inventory or cast change. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -170,7 +170,7 @@ The [poetry review](scene-treatments.md) adds six casts with outstanding require
 
 ## Reader stage detail
 
-The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 860 sections have 937 held person appearances and 939 stage labels. These counts overlap the broader portrait holds.
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 863 sections have 940 held person appearances and 942 stage labels. These counts overlap the broader portrait holds.
 
 In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
 
@@ -419,6 +419,19 @@ All 23 previously unassigned sections were checked. Four now match selected port
 - The stone of Bohan is approached upward in 15:6 and downward in 18:17. Keep the landmark consistent without promoting the uncertain parent link. Preserve the stated totals in chapter 15 and leave exact reconciliation of the southern names open. In 19:47 Dan’s name explains the city’s renaming. Use the ancestor only beside that explanation.
 - Compare Joshua 24:29–31 with Judges 2:6–10. Preserve Timnathserah and Timnathheres locally, both north of Gaash. In 24:32 distinguish the town of Shechem from Hamor’s son and the sons who sold the ground. Genesis 33:19 says money and Joshua says silver. Preserve both readings. Verse 33 identifies the hill with Phinehas without placing him at either earlier burial.
 
+### False title matches found during review
+
+The king of Bela belongs at Genesis 14:2, 8, where the city is also called Zoar. Exclude Psalms 5:2, Isaiah 6:5, Jeremiah 46:18, Zechariah 14:16, Matthew 25:34, Luke 23:2 and John 19:14 from his cast suggestions. The shared title King cannot identify the speaker or subject as the ruler of Bela. The raw overlap figures above still include the original inventory references. Track correction in the reference generator separately and retain the underlying source history.
+
+## Judges and the unnamed priest
+
+All 15 previously unassigned Judges sections were reviewed. Ten retain group, map or object treatments. Judges 3:1–6 can use Moses in a historical inset. Caleb at 85 and the older Joshua remain held in chapters 1 and 2. Two song sections need Sisera, including the previously matched Jael scene. This offsets the newly matched Moses scene. The young Levite in 18:27 remains a proposal. See [reader evidence](https://github.com/bentlema/terraform/pull/140).
+
+- Judges 1:10 names the three sons in the account of Judah. Verse 20 and Joshua 15:14 describe Caleb driving them out. Use one family register and retain both accounts without adding a second confrontation.
+- Keep the identity of the angel in Judges 2:1–5 open. Use Sisera in the recollection of 5:20. Judges 4:19 and 5:25 distinguish water requested from milk given. Keep the dish in the poem and the tent covering in the narrative.
+- Judges 17:5 distinguishes Micah’s son from the Levite hired in 17:7–12. The young man’s voice and employment in 18:3–4 link him to that household. Verses 18–20 and 27 follow the departing priest. The sequence suggests Jonathan in 18:30, but the earlier account supplies no name. Keep Jonathan, Gershom and Manasseh as KJV lettering. Do not assign the proposed portrait to Jonathan, identify his ancestors with another household, or reuse the traveller from 19:1. The historical caption for Dan in 18:29 does not equate Laish and Leshem automatically.
+- Judges 20:28 identifies Phinehas through Eleazar and Aaron. Keep both ancestors in the margin. Verse 35 reports 25,100 and verses 44–46 give 18,000 plus 5,000 plus 2,000 and a total of 25,000. Retain the difference for review without adding the accounts together or supplying a cause. Verse 47 gives 600 survivors. Judges 21:12–14 records 400 brought to Shiloh. Use no invented personal pairings.
+
 ## Cast coverage by book
 
 Refresh from the `sections_by_book` counts in the private portrait audit. This table uses the private reader snapshot checked against all 31,102 KJV verses. A match means every assigned portrait is selected and no age or identity study is pending. A hold means at least one required study or portrait is outstanding. The final column includes intentional maps and group scenes. Every scene still requires editorial review.
@@ -431,7 +444,7 @@ Refresh from the `sections_by_book` counts in the private portrait audit. This t
 | Numbers | 121 | 110 | 0 | 11 |
 | Deuteronomy | 123 | 35 | 0 | 88 |
 | Joshua | 81 | 11 | 53 | 17 |
-| Judges | 83 | 28 | 40 | 15 |
+| Judges | 83 | 28 | 45 | 10 |
 | Ruth | 21 | 0 | 21 | 0 |
 | 1 Samuel | 100 | 0 | 93 | 7 |
 | 2 Samuel | 112 | 0 | 101 | 11 |
@@ -491,4 +504,4 @@ Refresh from the `sections_by_book` counts in the private portrait audit. This t
 | 3 John | 5 | 0 | 5 | 0 |
 | Jude | 10 | 2 | 0 | 8 |
 | Revelation | 115 | 1 | 10 | 104 |
-| Total | 4834 | 674 | 2179 | 1981 |
+| Total | 4834 | 674 | 2184 | 1976 |

@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review the Judges scenes and preserve the unresolved priest identity · January 1, 2027
+
+[Judges review](../section-review/portrait-audit.md) checks all fifteen unassigned passages and three related scenes. Ten retain group or landscape treatments. The audit flags seven unrelated King references against the ruler of Bela for source correction. [Ten interactions](https://github.com/bentlema/terraform/pull/140) merged. All 70 local tests passed and 66 book totals match the private snapshot. Of 4,834 drafts, 674 match tracked cast, 2,184 have holds and 1,976 lack individual assignments. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Joshua’s maps and memorials and report cast coverage by book · January 1, 2027
 
 [Joshua review and book totals](../section-review/portrait-audit.md) covers all 23 previously unassigned Joshua sections. Four match, two require Joshua age studies and 17 retain group or map treatments. [Nine evidence updates](https://github.com/bentlema/terraform/pull/139) merged. All 68 local tests passed and the reader audit agrees with the table for all 66 books. Of 4,834 drafts, 674 match tracked cast, 2,179 have holds and 1,981 lack individual assignments. No approvals or deployment.
