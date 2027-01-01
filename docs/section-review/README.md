@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[2 Kings review](2-kings-review.md) accounts for the nine questions and distinguishes the Benhadad before Hazael from his son. See the [updated comparison](relationship-reconciliation.md).
+
 [1 Kings review](1-kings-review.md) covers all five open questions and adds two conditional study prompts. [Relationship comparison](relationship-reconciliation.md) now covers 167 proposals.
 
 [Reconciled parent links](parent-graph.md) account for all 363 proposed references after reader PR 71. Nine unmatched pairs remain deliberately separate.

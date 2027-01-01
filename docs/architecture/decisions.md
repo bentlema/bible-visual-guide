@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Review nine 2 Kings questions and preserve anonymous cast continuity · January 1, 2027
+
+[2 Kings review](../section-review/2-kings-review.md) verifies 719 verses in order and records six conditional studies and eight proposed links. The reader now has six additional royal links via Terraform PR 72. The proposed register contains 123 studies and 175 links. A fresh private check found 105 links depend on 61 IDs absent from the roster. Keep them outside automatic ancestry. The four men of Samaria remain a group with anonymous visual slots. No deployment or approval changes.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review 1 Kings and preserve Chalcol and Mahol as held studies · January 1, 2027
 
 [Court and wisdom review](../section-review/1-kings-review.md) checks 145 anchors, twelve officers and five identity questions. Preserve separate KJV spellings across 1 Kings 4:31 and 1 Chronicles 2:6. The proposal register now contains 117 studies and 167 links. Of those links, 70 match reader source and 97 depend on 55 proposed IDs. Mahol is a conditional study only. No live roster, media or approval changes.
