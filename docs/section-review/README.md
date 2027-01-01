@@ -24,4 +24,14 @@ Record the messenger's testimony to David (vv. 3–10), his stated father (v. 13
 
 ## Continue
 
-Next graph pass is Numbers. Next detailed character work is 2 Samuel 2 after reconciling chapter 1 to the private registry. Reconcile earlier Genesis and Exodus proposals before assigning new scene IDs. Track unreviewed ranges separately, including non-narrative passages. Record unresolved design and identification questions here for morning review.
+Next graph pass is Deuteronomy. Next detailed character work is 2 Samuel 2 after reconciling chapter 1 to the private registry. Reconcile earlier Genesis and Exodus proposals before assigning new scene IDs. Track unreviewed ranges separately, including non-narrative passages. Record unresolved design and identification questions here for morning review.
+
+## Numbers
+
+[Numbers studies](numbers.txt) add 121 sections spanning all 1,288 verses. Combined coverage is 226 drafts across 2,174 verses, including Leviticus and 2 Samuel 1. All listed Numbers cast tokens resolved to approved inventory rows. No new artwork approvals. [Numbers reader change](https://github.com/bentlema/terraform/pull/30) merged with 138 connections following 16 for Leviticus. Deployment is pending Terraform management. Continue Deuteronomy, older proposal reconciliation and 2 Samuel inventory review.
+
+Before illustration bind the full roster in Numbers 13, review the angel treatment in chapter 22 and resolve any additional foreground individuals in group studies. Tokens cover selected figures, not every mention. Keep the chapter 3 clan counts and stated aggregate distinct. Preserve the service ages in 4 and 8 in their own contexts. Do not force a modern location for every camp.
+
+The reader links 120 of 123 Numbers entries. Arad's king, the dead man of 9:6 and Nobah await appropriate collective, event or location targets. The two Zur records stay separate. Keep the royal entry on hold. See [cross-book evidence and open readings](https://github.com/bentlema/terraform/blob/fe1980fc762711a97f5b30608bf60276a156a3ce/docs/ARCHITECTURE.md) for Reuel/Deuel, the three Ammihuds, Moses' wife, Raguel, Jair, Nahshon and Pallu. Preserve Numbers 3:30 as a spelling question beside Exodus 6:22 and Leviticus 10:4. The son of Parnach in 34:25 has a different father.
+
+Overnight operations check, December 31 Mountain time. Queues and dead letters were empty. The shared budget had zero remaining and the Guide feed had expired December 30 at 19:50 Mountain time. No new feed, purchases or votes. Record future batches separately. The existing reader runbook still describes CloudFormation. Keep deployment pending Terraform ownership and a reviewed plan.
