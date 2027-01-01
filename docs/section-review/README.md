@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Levite households](portrait-audit.md) records both census totals, the roles of Eleazar and Ithamar and open questions about the counts and ages.
+
 [Camp and census order](portrait-audit.md) records the four totals and the Reuel reading in Numbers 2:14. Keep offering days and marching order aligned.
 
 [Leviticus speakers](portrait-audit.md) separates named recipients from representative examples and retains a single priest within the veil.
@@ -28,7 +30,7 @@
 
 [Private reader export](scene-treatments.md) includes treatment labels. Use the compatible [packaging script](https://github.com/bentlema/terraform/pull/111) for new exports.
 
-[Scene treatments](scene-treatments.md) cover all 2,056 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
+[Scene treatments](scene-treatments.md) cover all 2,054 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
 
 [Prophetic review](scene-treatments.md) covers the Old Testament. Keep the three Ezekiel studies conditional.
 

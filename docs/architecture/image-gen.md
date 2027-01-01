@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace the Levite households, service assignments and redemption count · January 1, 2027
+
+[Levite review](../section-review/portrait-audit.md) preserves the 300-person difference in Numbers 3, checks the 1,365 shekels and 8,580 service total, and leaves the differing entry ages open. [Reader relations](https://github.com/bentlema/terraform/pull/124) add six non-genealogical links. Checked the Numbers cast and 4,834 ranges in memory. There are 609 matching casts, 2,171 holds and 2,054 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile the census, camps, gifts and march in Numbers · January 1, 2027
 
 [Camp review](../section-review/portrait-audit.md) follows twelve approved captains through the census, camp plan, dedication and march. Preserve Reuel in Numbers 2:14 without creating another father or merging identities. [Graph citations](https://github.com/bentlema/terraform/pull/123) separate the tribal and parental evidence. Checked 603,550 across four camps, all Numbers selections and 4,834 scene ranges in memory. There are 607 matching casts, 2,171 holds and 2,056 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
