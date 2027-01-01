@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Timothy, Titus and Philemon section and family review · December 31, 2026
+
+Four letters add 63 drafts across 14 chapters and 267 ordered KJV verses. The [section register](../section-review/README.md) spans Leviticus through Philemon, 55 books, 1,043 chapters, 27,218 verses and 4,036 drafts. 214 have selected cast matches, 2,022 have tracked holds and 1,800 have no assigned portraits. [Reader PR 63](https://github.com/bentlema/terraform/pull/63) merged 50 links after correcting the two Philemon review targets. All 37 linked entries were found in the private inventory. Only Moses had a selected primary among those 37. Browser and local Python reruns and deployment pending. No new renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Philippians through Second Thessalonians section review · December 31, 2026
 
 Four letters add 75 drafts across 16 chapters and 335 ordered KJV verses. The [section register](../section-review/README.md) spans Leviticus through 2 Thessalonians, 51 books, 1,029 chapters, 26,951 verses and 3,973 drafts. 213 have selected cast matches, 1,984 have tracked holds and 1,776 have no assigned portraits. [Reader PR 62](https://github.com/bentlema/terraform/pull/62) merged 28 links with four provisional associations. Private inventory check found all 19 linked people and no selected primaries for them. Browser and local Python reruns and deployment pending. No new renders or approvals.

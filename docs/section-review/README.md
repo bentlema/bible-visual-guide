@@ -1,5 +1,13 @@
 # Section review through Revelation
 
+## Timothy, Titus and Philemon · Editorial checkpoint
+
+[1 Timothy](1-timothy.txt) has 26 drafts covering 113 verses. [2 Timothy](2-timothy.txt) has 21 covering 83. [Titus](titus.txt) has 10 covering 46. [Philemon](philemon.txt) has six covering 25. Review Adam and Eve in 1 Timothy 2:11–15 first using existing Genesis studies. Thirty-eight sections await cast and twenty-four have no assigned portraits.
+
+* Acts 16:1 describes Timothy’s parents. 2 Timothy 1:5 supplies his mother Eunice and grandmother Lois without naming the intervening parent. No inferred Lois to Eunice parentage. Keep the sonship of Timothy, Titus and Onesimus in the context of faith.
+* Do not identify the Alexander of 1 Timothy 1:20 with the coppersmith in 2 Timothy 4:14 or the speaker in Acts 19:33 on the name alone. Leave Erastus at Corinth open for comparison. In 2 Timothy 3:8 Moses has an approved study but Jannes and Jambres do not. Avoid assigning specific acts from Exodus 7 to either man.
+* Preserve the alternatives in Titus 3:12. Cases 28–30 review Prisca in 2 Timothy 4:19 and Marcus and Lucas in Philemon 1:24. Do not infer kinship for Apphia or Archippus from the address, or theft, repayment, legal release or a completed reconciliation from Paul’s appeal.
+
 ## Philippians through 2 Thessalonians · Editorial checkpoint
 
 [Philippians](philippians.txt) has 20 drafts covering 104 verses. [Colossians](colossians.txt) has 23 covering 95. [1 Thessalonians](1-thessalonians.txt) has 19 covering 89. [2 Thessalonians](2-thessalonians.txt) has 13 covering 47. Twenty-nine sections await cast and forty-six have no assigned portraits.
