@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Review Romans through 2 Thessalonians and hold the age-specific promise scene · January 1, 2027
+
+[Romans and Corinthians](../section-review/romans-corinthians-review.md) and [Galatians through 2 Thessalonians](../section-review/galatians-thessalonians-review.md) cover 340 drafts and 1,766 verses. Romans 4:18–22 needs older Abraham and Sarah studies. Existing primary selections remain intact. The register now shows 569 matching sections and 2,125 holds. Dashboard #93 and #94 add five links. Continue with 1 Timothy. No approval or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review John and Acts across parallel testimony and reported events · January 1, 2027
 
 [John and Acts](../section-review/john-acts-review.md) cover 243 drafts and 1,886 verses. Prioritize the three matching recollections in Acts 7. Eight conditional studies and nine proposals remain outside production. Dashboard #90 and #91 add five links. Continue in Romans and check the age-specific need in 4:19. No deployment or new approvals.
