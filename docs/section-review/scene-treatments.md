@@ -1,6 +1,6 @@
 # Scenes without individual portrait assignments
 
-The [treatment register](scene-treatments.json) covers every draft without an individual cast in Genesis through Deuteronomy. It records a proposed visual approach. It does not establish rendering readiness or approve a scene. The original verse ranges and scene descriptions remain authoritative.
+The [treatment register](scene-treatments.json) covers every draft without an individual cast in Genesis through Esther. It records a proposed visual approach. It does not establish rendering readiness or approve a scene. The original verse ranges and scene descriptions remain authoritative.
 
 | Book | Sections |
 |---|---:|
@@ -9,21 +9,33 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | Leviticus | 76 |
 | Numbers | 35 |
 | Deuteronomy | 91 |
-| Total | 309 |
+| Joshua | 26 |
+| Judges | 15 |
+| Ruth | 0 |
+| 1 Samuel | 7 |
+| 2 Samuel | 11 |
+| 1 Kings | 12 |
+| 2 Kings | 7 |
+| 1 Chronicles | 35 |
+| 2 Chronicles | 19 |
+| Ezra | 15 |
+| Nehemiah | 23 |
+| Esther | 1 |
+| Total | 480 |
 
 | Treatment | Count | Direction |
 |---|---:|---|
-| landscape | 12 | Frame the environment and its change over time. |
-| map | 8 | Trace divisions, borders or spatial arrangements. Mark uncertain geography. |
-| sign | 3 | Keep the focus on the stated image, object or creature. |
-| unresolved | 1 | Leave individual casting open pending identification. |
-| register | 5 | Use names and counts, preserving distinctions among households and totals. |
-| community | 18 | Show people collectively, with no invented focal identity. |
-| ritual | 49 | Show the sequence, materials and roles of an observance. |
-| instruction | 152 | Illustrate the law or address through a representative example or diagram. |
-| route | 9 | Follow the sequence of movement or stations. |
-| poetry | 10 | Keep figures of speech within the song or blessing. |
-| objects | 42 | Emphasize construction, measurements, materials or furnishings. |
+| landscape | 14 | Frame the environment and its change over time. |
+| map | 40 | Trace divisions, borders or spatial arrangements. Mark uncertain geography. |
+| sign | 4 | Keep the focus on the stated image, object or creature. |
+| unresolved | 5 | Leave individual casting open pending identification. |
+| register | 42 | Use names and counts, preserving distinctions among households and totals. |
+| community | 66 | Show people collectively, with no invented focal identity. |
+| ritual | 61 | Show the sequence, materials and roles of an observance. |
+| instruction | 156 | Illustrate the law or address through a representative example or diagram. |
+| route | 12 | Follow the sequence of movement or stations. |
+| poetry | 18 | Keep figures of speech within the song or blessing. |
+| objects | 62 | Emphasize construction, measurements, materials or furnishings. |
 
 Genesis 6:1–4 remains open. Keep the population and marriages distant, avoiding a choice about the identity of the sons of God. A named participant in the text does not require an individual likeness in every illustration. For instance, Numbers 33:38–49 marks Aaron’s death on the route, and Deuteronomy 34:5–8 holds on the unmarked valley and the mourning community.
 
@@ -34,6 +46,16 @@ Genesis 6:1–4 remains open. Keep the population and marriages distant, avoidin
 - Deuteronomy 1:19–25 recalls the twelve scouts. Use the Numbers 13:4–16 roster without assigning the fruit bearers by name.
 - Deuteronomy 11:6 names Dathan and Abiram. Keep the memory of their tents separate from the sea crossing.
 
+## Historical books
+
+Of 183 sections previously without individual assignments, 12 now have cast references and 171 retain the treatments above. The added casts require portrait review. A zero for Ruth means all sections now have cast references, including the register. It does not imply portrait readiness.
+
+- In Joshua 24:29–33 use three locations and burial notices. Preserve the order of the notice about Joseph’s bones without showing him alive.
+- Keep the messenger in Judges 2:1–5 and the identity of Jonathan in Judges 18:27–31 open. Leave Samuel’s age in 1 Samuel 3:19–21 and the timing of David’s water episode in 2 Samuel 23:13–17 unresolved. Keep the three unnamed bearers anonymous.
+- Ruth 4:18–22 carries ten successive studies. Compare Pharez/Phares, Hezron/Esrom, Ram/Aram, Amminadab/Aminadab, Nahshon/Naasson, Salmon/Salma and Boaz/Booz in 1 Chronicles 2:5,9–15 and Matthew 1:3–6. Preserve the wording of each register. The [reader evidence](https://github.com/bentlema/terraform/pull/109) supports all nine links.
+- Keep the anointed king visible at the Jordan dispute in 2 Samuel 19:41–43. In 1 Kings 18:25–29 return to Elijah at noon. In 2 Kings 18:9–12 name Shalmaneser at the beginning of the siege and leave the final captor unspecified.
+- In 2 Kings 21:18 and 2 Chronicles 33:20 reuse Manasseh and Amon on separate succession panels. Follow the named rulers at the ark, the pursuit toward Gerar, the return from Berachah, the valley of salt and the distributions in 2 Chronicles 5, 14, 20, 25 and 31. Return to Nehemiah for his night-watch instructions in Nehemiah 4:21–23.
+
 ## Maintenance
 
-The [portrait audit](portrait-audit.md) checks every registered book for duplicate, stale or missing ranges. When a section gains a cast, remove its previous treatment in the same change. Keep unreviewed books outside the register. The initial review leaves 1,797 sections outside the five books without tracked cast. A treatment is local editorial metadata. The six-field reader export remains unchanged.
+The [portrait audit](portrait-audit.md) checks every registered book for duplicate, stale or missing ranges. When a section gains a cast, remove its previous treatment in the same change. Keep unreviewed books outside the register. The review leaves 1,614 sections outside the seventeen books without tracked cast. A treatment is local editorial metadata. The six-field reader export remains unchanged.
