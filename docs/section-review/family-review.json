@@ -929,6 +929,17 @@
       ],
       "decision": "The naming follows the birth and precedes the child calling for either parent. Keep the newborn study distinct from any later childhood portrait. Appearance and wrapping are design choices.",
       "prompt": "A fully swaddled newborn resting securely in a plain linen wrap. Soft rounded cheeks, a tiny chin, dark fine hair and gently closed eyes. Natural newborn proportions, head supported by the folded fabric. Warm paper, rich transparent watercolor and fine engraved contours. One subject, no writing or objects."
+    },
+    {
+      "id": "jeremiah/hilkiah-father-of-jeremiah",
+      "name": "Hilkiah of the Anathoth priestly family",
+      "stage": "adult",
+      "evidence": [
+        "Jeremiah 1:1",
+        "Jeremiah 20:15"
+      ],
+      "decision": "Proposed local identity for the named father. Compare 2 Kings 22:4 and 1 Chronicles 6:13 without assuming an identification. Family resemblance and design are artistic proposals. Do not confer high priestly insignia.",
+      "prompt": "Single adult father from a priestly family of Benjamin, shown hearing welcome news. Slightly lifted brows, warm brown eyes, dark curling beard with a few grey strands. Compare his brow and nose with the Jeremiah study before finalizing. Plain linen tunic with a muted clay-coloured mantle. Frontal, fully clothed head and shoulders on ivory paper, transparent rich watercolor over fine engraved ink. No ceremonial regalia, props or lettering."
     }
   ],
   "people": {
@@ -1631,7 +1642,46 @@
     "AdramIsa": "2-kings/adrammelech",
     "ShareIsa": "2-kings/sharezer",
     "MerodachIsa": "2-kings/berodachbaladan",
-    "SarahIsa": "genesis/sarah"
+    "SarahIsa": "genesis/sarah",
+    "JerProphet": "2-chronicles/jeremiah-son-of-hilkiah",
+    "PotterJer": "jeremiah/the-potter-whom-jeremiah-watched-at-the-wheels",
+    "PashurImmer": "jeremiah/pashur-son-of-immer",
+    "BirthHerald": "jeremiah/the-man-who-told-jeremiahs-father-of-his-birth",
+    "ZephJer": "jeremiah/zephaniah-jeremiah-21-1",
+    "ConiahJer": "2-kings/jehoiachin-king-of-judah-in-captivity",
+    "PharaohCup": "jeremiah/pharaoh-jeremiah-25-19",
+    "MicahJer": "jeremiah/micah-the-morasthite",
+    "UrijahJer": "jeremiah/urijah-jeremiah-26-23",
+    "HananiahJer": "jeremiah/hananiah-son-of-azur",
+    "ElasahJer": "jeremiah/elasah-jeremiah-29-3",
+    "GemEnvoy": "jeremiah/gemariah-jeremiah-29-3",
+    "AhabJer": "jeremiah/ahab",
+    "ZedFalse": "jeremiah/zedekiah-jeremiah-29-21",
+    "ShemLetter": "jeremiah/shemaiah-jeremiah-29-24",
+    "HanameelJer": "jeremiah/hanameel",
+    "BaruchJer": "jeremiah/baruch-son-of-neriah",
+    "JaazJer": "jeremiah/jaazaniah-jeremiah-35-3",
+    "DoorJer": "jeremiah/maaseiah-keeper-of-the-door",
+    "MichaiahJer": "jeremiah/michaiah-jeremiah-36-13",
+    "GemScribe": "jeremiah/gemariah-jeremiah-36-10",
+    "ElishamaJer": "jeremiah/elishama-jeremiah-36-12",
+    "JehudiJer": "jeremiah/jehudi",
+    "DelaiahJer": "jeremiah/delaiah-jeremiah-36-12",
+    "JehucalJer": "jeremiah/jehucal",
+    "IrijahJer": "jeremiah/irijah",
+    "ShephJer": "jeremiah/shephatiah-jeremiah-38-1",
+    "GedAccuser": "jeremiah/gedaliah-jeremiah-38-1",
+    "PashurMal": "jeremiah/pashur-son-of-malchiah",
+    "EbedJer": "jeremiah/ebedmelech",
+    "NergalA": "jeremiah/nergalsharezer-jeremiah-39-3-mention-1",
+    "NergalB": "jeremiah/nergalsharezer-jeremiah-39-3-mention-2",
+    "SamgarJer": "jeremiah/samgarnebo",
+    "SarsechimJer": "jeremiah/sarsechim",
+    "NebushJer": "jeremiah/nebushasban",
+    "JonathanJer": "jeremiah/jonathan-jeremiah-40-8",
+    "AzariahJer": "jeremiah/azariah-jeremiah-43-2",
+    "SeraiahQuiet": "jeremiah/seraiah-jeremiah-51-59",
+    "HilkiahAnathoth": "jeremiah/hilkiah-father-of-jeremiah"
   },
   "columns": [
     "subject",
@@ -2533,6 +2583,18 @@
       "reported_to",
       "AhasE",
       "Esther 7:9"
+    ],
+    [
+      "HilkiahAnathoth",
+      "parent_of",
+      "JerProphet",
+      "Jeremiah 1:1"
+    ],
+    [
+      "BirthHerald",
+      "reported_to",
+      "HilkiahAnathoth",
+      "Jeremiah 20:15"
     ]
   ],
   "scene_reviews": {
@@ -2863,6 +2925,27 @@
     "isaiah": {
       "MaherIsa": {
         "8": "newborn"
+      }
+    },
+    "jeremiah": {
+      "JerProphet": {
+        "21": "later-ministry",
+        "25": "adult",
+        "26": "adult",
+        "28": "later-ministry",
+        "29": "later-ministry",
+        "45": "adult",
+        "51": "later-ministry",
+        "32-34": "later-ministry",
+        "35-36": "adult",
+        "37-40": "later-ministry",
+        "42-44": "later-ministry"
+      },
+      "ConiahJer": {
+        "22": "youth"
+      },
+      "HilkiahAnathoth": {
+        "20": "adult"
       }
     }
   },

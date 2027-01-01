@@ -1,5 +1,14 @@
 # Section review through Revelation
 
+## Jeremiah · Editorial checkpoint
+
+[197 section drafts](jeremiah.txt) cover 52 chapters. The 612 approved identities do not intersect this cast. The [review register](family-review.json) adds a proposed Hilkiah of Anathoth and two links. Totals across the section review are 187 matches, 1,127 tracked holds and 1,265 drafts with no assigned portrait. Check every match before rendering.
+
+* Jeremiah 1:1 names Hilkiah. Jeremiah 20:15 identifies the recipient of the birth report as the father. Neither verse equates him with the high priest in 2 Kings 22:4. Compare 1 Chronicles 6:13. Review the proposed identity before creating a production entry. Do not confuse Jeremiah son of Hilkiah with Jaazaniah’s father in 35:3.
+* Use the earlier adult study during Jehoiakim’s reign, including 35–36 and 45. Reserve later ministry for dated final reign and aftermath scenes. Retain the KJV wording of 27:1 alongside 27:3,12 and 28:1 without silently redating the opening. Undated passages need individual staging review.
+* Keep Pashur son of Immer, Pashur father of Gedaliah and Pashur son of Malchiah separate. Review Melchiah in 21:1 against 38:1 and Jehucal in 37:3 against Jucal in 38:1 before merging. Leave both Nergalsharezer mentions in 39:3 under review against 39:13. Keep Jezaniah in 42:1 and Azariah in 43:2 open. Reports in 29:26 and 40:14 retain their speakers.
+* Compare 39–40 and 52 with 2 Kings 25. Preserve both release settings and the stated deportation figures in 52:28–30. Retain the twenty-fifth day of 52:31 alongside the twenty-seventh of 2 Kings 25:27 without conflating the dates. The merged reader change adds 115 links. Further work includes unresolved family endpoints and scene associations.
+
 ## Isaiah · Editorial checkpoint
 
 [217 drafts](isaiah.txt) account for 66 chapters. Review 51:1–3 with adult Abraham and Sarah and 63:7–14 with Moses at the Exodus first. The private projection still contains 612 approved identities. None of the eight local Isaiah entries has a selected primary. Combined snapshot figures are 187 matches, 1,035 tracked holds and 1,160 drafts with no assigned portrait. Check staging even for matches.

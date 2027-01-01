@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace Jeremiah in 197 sections and distinguish the Anathoth family · December 31, 2026
+
+The [section register](../section-review/README.md) now includes 22 books from Leviticus through Jeremiah. Checked all 1,364 verses in order across 52 chapters. The combined review covers 707 chapters, 17,565 verses and 2,579 drafts. Of the new drafts, 92 carry holds and 105 have no assigned portrait. The proposed father study stays in review. [Reader PR 49](https://github.com/bentlema/terraform/pull/49) merged after all checks. Private dashboard deployment and a local Python rerun remain pending. No approval or rendering action.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Cover Isaiah with 217 section drafts and a newborn portrait study · December 31, 2026
 
 The [section register](../section-review/README.md) now covers 21 books from Leviticus through Isaiah. Checked 1,292 Isaiah verse references in exact KJV order in memory. Combined totals are 655 chapters, 16,201 verses and 2,382 drafts. Two new drafts match approved portraits, 32 carry holds and 183 have no assigned portrait. [Reader PR 48](https://github.com/bentlema/terraform/pull/48) merged after all checks. Deployment and full local Python and browser reruns remain pending. No renders or approvals.
