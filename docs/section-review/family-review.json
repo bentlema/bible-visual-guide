@@ -109,6 +109,83 @@
       ],
       "decision": "Owner review only. Preserve the title and encounter. No alias, divine identification, cross-book merge or parental inference.",
       "prompt": "A single man standing opposite Joshua near Jericho, shown alone with his sword drawn in his hand. Keep the blade clearly separate from his face and the distant ground. Give him a composed direct gaze and an unadorned pale linen mantle. Natural watercolor with restrained engraved pen, eye-level full-length study on warm ivory. Do not add wings, halo, national insignia, a familiar sacred likeness or lettering. Garment and facial choices are illustrative. Hold for owner review."
+    },
+    {
+      "id": "judges/samson",
+      "name": "Samson at naming",
+      "stage": "newborn",
+      "evidence": [
+        "Judges 13:24-25"
+      ],
+      "decision": "Use preferred parent references for family continuity and preserve the approved adult. No haircut or invented age for the later movement of the Spirit.",
+      "prompt": "Paint a newborn wrapped securely in a plain undyed linen swaddle, head supported in the folds. Soft rounded cheeks, a small relaxed mouth, fine dark hair and gently resting eyelids. Let brow and nose suggest the approved family without imposing adult features or forced eye contact. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
+    },
+    {
+      "id": "judges/samson",
+      "name": "Samson after captivity",
+      "stage": "captivity",
+      "evidence": [
+        "Judges 16:21-30"
+      ],
+      "decision": "Use the owner-approved adult revision. Preserve blindness, short regrowth and the passage of time. Hold for owner review.",
+      "prompt": "Paint the same adult Samson with the approved jaw, nose and shoulders, closely cropped dark hair beginning to regrow and lowered closed eyelids. Use a weathered plain work tunic and a quiet, concentrated expression. No graphic injury, theatrical mask, long restored locks or scene props. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
+    },
+    {
+      "id": "judges/young-levite-of-bethlehemjudah",
+      "name": "Young Levite from Bethlehemjudah",
+      "stage": "young-adult",
+      "evidence": [
+        "Judges 17:7-13",
+        "Judges 18:3-6",
+        "Judges 18:18-20",
+        "Judges 18:27-31"
+      ],
+      "decision": "Hold against question/earlier-levite-hired-by-micah. This is one proposed design for the departing priest. Do not equate him automatically to Jonathan or the Gibeah traveller.",
+      "prompt": "Show a young adult Levite with dark close curls, softly angled cheeks, high temple line and deep brown eyes. Give him a short beard and a narrow russet hem on everyday woven clothing. Alert frontal gaze. Avoid high-priestly insignia or a visual claim about ancestry. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
+    },
+    {
+      "id": "judges/gera-father-of-ehud",
+      "name": "Gera named with Ehud",
+      "stage": "adult",
+      "evidence": [
+        "Judges 3:15",
+        "1 Chronicles 8:3-7"
+      ],
+      "decision": "Do not bind to a Genesis or Chronicles Gera merely by tribe and name. Preserve the patronymic as a proposed separate identity pending comparison.",
+      "prompt": "Depict a Benjamite adult with long cheek planes, straight nose, deep-set eyes and an iron-grey beard cut short. A plain ochre mantle rests on one shoulder. Keep a calm frontal gaze. Avoid a weapon or any implied handedness. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
+    },
+    {
+      "id": "judges/younger-sister-of-timnite-wife",
+      "name": "Younger sister of Samson’s Timnite wife",
+      "stage": "adult-study",
+      "evidence": [
+        "Judges 15:2"
+      ],
+      "decision": "Age unspecified. Adult study only. The father suggests a marriage, which is not narrated as taking place.",
+      "prompt": "Paint an adult woman in frontal head and shoulders with soft dark brows, an oval jaw, wavy hair beneath an indigo head wrap and a modest woven tunic. Give her a composed expression. No bridal symbols or comparative beauty cues. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
+    },
+    {
+      "id": "judges/daughter-of-old-man-of-gibeah",
+      "name": "Daughter of the old man at Gibeah",
+      "stage": "age-unspecified",
+      "evidence": [
+        "Judges 19:24"
+      ],
+      "decision": "The verse mentions her but does not assign her a personal name or exact age. No coercive scene or inferred parent beyond her father.",
+      "prompt": "A quiet head-and-shoulders portrait in a fully covering homespun garment with a pale flax scarf and a muted moss edge. Broad dark eyes, straight brows and a small rounded chin, natural neutral expression. Plain daylight background without figures or narrative action. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
+    },
+    {
+      "id": "2-samuel/mephibosheth-son-of-jonathan",
+      "name": "Mephibosheth at the news from Jezreel",
+      "stage": "age-5",
+      "evidence": [
+        "2 Samuel 4:4",
+        "2 Samuel 9:12",
+        "1 Chronicles 8:34",
+        "1 Chronicles 9:40"
+      ],
+      "decision": "Preserve the adult study separately. Five dates the earlier incident, not Ishbosheth’s death. Do not confuse him with Rizpah’s son in 2 Samuel 21:8.",
+      "prompt": "Show a five-year-old boy in a simple cream tunic with a blue-grey shoulder wrap. Retain soft hazel-brown eyes, fine lashes and subtly uneven eyebrows from the adult design, with shorter child proportions and rounded cheeks. Frontal attentive expression, no distress, no injury or exaggerated disability. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
     }
   ],
   "people": {
@@ -135,7 +212,76 @@
     "AsahelFather": "2-samuel/father-of-asahel",
     "SpyA": "joshua/unnamed-jericho-scout-a",
     "SpyB": "joshua/unnamed-jericho-scout-b",
-    "Captain": "joshua/captain-of-the-host"
+    "Captain": "joshua/captain-of-the-host",
+    "Adonibezek": "judges/adonibezek",
+    "LuzMan": "judges/man-of-luz",
+    "Chushan": "judges/chushanrishathaim",
+    "Eglon": "judges/eglon-king-of-moab",
+    "Ehud": "judges/ehud-son-of-gera",
+    "Shamgar": "judges/shamgar-son-of-anath",
+    "Deborah": "judges/deborah-prophetess",
+    "Jael": "judges/jael-wife-of-heber",
+    "AmmonKing": "judges/king-of-ammon-in-jephthahs-day",
+    "Ibzan": "judges/ibzan",
+    "Elon": "judges/elon-the-judge",
+    "Manoah": "judges/manoah",
+    "SamsonMother": "judges/wife-of-manoah",
+    "Delilah": "judges/delilah",
+    "MicahMother": "judges/mother-of-micah",
+    "Barak": "judges/barak-son-of-abinoam",
+    "SiseraMother": "judges/mother-of-sisera",
+    "Prophet": "judges/prophet-during-midianite-oppression",
+    "Phurah": "judges/phurah-servant-of-gideon",
+    "Oreb": "judges/oreb-prince-of-midian",
+    "Zebah": "judges/zebah-king-of-midian",
+    "Zebul": "judges/zebul-ruler-of-shechem",
+    "ThebezWoman": "judges/woman-of-thebez",
+    "Samson": "judges/samson",
+    "SamsonCaptive": "judges/samson",
+    "Sisera": "judges/sisera",
+    "Abdon": "judges/abdon-the-pirathonite",
+    "Micah": "judges/micah-of-mount-ephraim",
+    "Joash": "judges/joash-the-abiezrite",
+    "TimniteFather": "judges/timnite-father-in-law-of-samson",
+    "BethlehemFather": "judges/father-of-concubine-from-bethlehemjudah",
+    "Host": "judges/old-man-of-gibeah",
+    "Heber": "judges/heber-the-kenite",
+    "Dreamer": "judges/midianite-camp-dreamer",
+    "Interpreter": "judges/midianite-camp-interpreter",
+    "Zeeb": "judges/zeeb-prince-of-midian",
+    "Zalmunna": "judges/zalmunna-king-of-midian",
+    "SuccothYouth": "judges/young-man-of-succoth",
+    "Gideon": "judges/gideon-son-of-joash",
+    "AbimelechMother": "judges/mother-of-abimelech-at-shechem",
+    "Gaal": "judges/gaal-son-of-ebed",
+    "Jephthah": "judges/jephthah",
+    "Timnite": "judges/timnite-wife-of-samson",
+    "MicahSon": "judges/son-of-micah-consecrated-as-priest",
+    "Concubine": "judges/concubine-from-bethlehemjudah",
+    "Armourbearer": "judges/armourbearer-of-abimelech",
+    "Jair": "judges/jair-the-gileadite-judge",
+    "Companion": "judges/companion-of-samson",
+    "GazaWoman": "judges/woman-of-gaza",
+    "Shaver": "judges/man-called-by-delilah",
+    "Founder": "judges/founder-of-micahs-images",
+    "Levite": "judges/levite-at-gibeah",
+    "Jether": "judges/jether-firstborn-of-gideon",
+    "Abimelech": "judges/abimelech-son-of-gideon",
+    "Jotham": "judges/jotham-son-of-jerubbaal",
+    "Tola": "judges/tola-son-of-puah",
+    "Daughter": "judges/daughter-of-jephthah",
+    "GuideLad": "judges/lad-guiding-samson",
+    "LeviteServant": "judges/servant-of-levite-at-gibeah",
+    "Baanah": "2-samuel/baanah-2-samuel-4-2",
+    "Rechab": "2-samuel/rechab-2-samuel-4-2",
+    "Rimmon": "2-samuel/rimmon",
+    "Nurse": "2-samuel/the-nurse-who-carried-jonathans-son-from-danger",
+    "MephiboshethChild": "2-samuel/mephibosheth-son-of-jonathan",
+    "SamsonBaby": "judges/samson",
+    "YoungLevite": "judges/young-levite-of-bethlehemjudah",
+    "GeraEhud": "judges/gera-father-of-ehud",
+    "TimniteSister": "judges/younger-sister-of-timnite-wife",
+    "HostDaughter": "judges/daughter-of-old-man-of-gibeah"
   },
   "columns": [
     "subject",
@@ -527,6 +673,90 @@
       "encountered",
       "Captain",
       "Joshua 5:13-15"
+    ],
+    [
+      "GeraEhud",
+      "parent_of",
+      "Ehud",
+      "Judges 3:15"
+    ],
+    [
+      "TimniteSister",
+      "sibling_of",
+      "Timnite",
+      "Judges 15:2"
+    ],
+    [
+      "Host",
+      "parent_of",
+      "HostDaughter",
+      "Judges 19:24"
+    ],
+    [
+      "Micah",
+      "hired",
+      "YoungLevite",
+      "Judges 17:7-12"
+    ],
+    [
+      "Micah",
+      "consecrated",
+      "YoungLevite",
+      "Judges 17:12"
+    ],
+    [
+      "Rimmon",
+      "parent_of",
+      "Baanah",
+      "2 Samuel 4:2"
+    ],
+    [
+      "Rimmon",
+      "parent_of",
+      "Rechab",
+      "2 Samuel 4:2"
+    ],
+    [
+      "Baanah",
+      "sibling_of",
+      "Rechab",
+      "2 Samuel 4:9"
+    ],
+    [
+      "Baanah",
+      "served",
+      "Ishbosheth",
+      "2 Samuel 4:2-8"
+    ],
+    [
+      "Rechab",
+      "served",
+      "Ishbosheth",
+      "2 Samuel 4:2-8"
+    ],
+    [
+      "Jonathan",
+      "parent_of",
+      "MephiboshethChild",
+      "2 Samuel 4:4"
+    ],
+    [
+      "Nurse",
+      "nurse_of",
+      "MephiboshethChild",
+      "2 Samuel 4:4"
+    ],
+    [
+      "Baanah",
+      "killed",
+      "Ishbosheth",
+      "2 Samuel 4:5-8"
+    ],
+    [
+      "Rechab",
+      "killed",
+      "Ishbosheth",
+      "2 Samuel 4:5-8"
     ]
   ],
   "scene_reviews": {
@@ -546,6 +776,31 @@
       },
       "Captain": {
         "5": "appearance-only"
+      }
+    },
+    "judges": {
+      "SamsonBaby": {
+        "13": "newborn"
+      },
+      "SamsonCaptive": {
+        "16": "captivity"
+      },
+      "YoungLevite": {
+        "17-18": "young-adult"
+      },
+      "Caleb": {
+        "1": "age-85"
+      },
+      "Joshua": {
+        "2": "older-adult"
+      }
+    },
+    "2-samuel": {
+      "MephiboshethChild": {
+        "4": "age-5"
+      },
+      "David": {
+        "2-4": "age-30"
       }
     }
   }
