@@ -1,5 +1,14 @@
 # Section review through Revelation
 
+## Daniel · Editorial checkpoint
+
+[55 drafts](daniel.txt) cover 12 chapters and 357 verses. Forty-four have tracked holds and 11 have no assigned portraits. Cumulative counts are 188 matches, 1,231 tracked holds and 1,415 without an assigned portrait. None of the eleven Daniel inventory records has a selected approved primary. The [review register](family-review.json) adds two Daniel stages and provisional studies for Gabriel, Michael and the father named in 9:1.
+
+* Reader review 18 rates the Daniel reference in Ezekiel 14:14,20 probable. Compare Ezekiel 28:3 with Daniel 1:17–20, 2:19–23,47 and 6:4–5. The name, knowledge of secrets and integrity fit. Ezekiel supplies neither court name nor patronymic. Keep the citation provisional and the Ezekiel 14 likeness on hold.
+* Keep Belteshazzar and Belshazzar distinct. Preserve father and son in 5:11,18,22 as a named relationship outside automatic ancestry pending review of the immediate generation. Do not identify the queen by kinship from 5:10. Record Darius the Median separately from the Darius of Ezra and avoid equating his father with Esther’s Ahasuerus.
+* Chapters 7–8 return to Belshazzar’s reign. Preserve the named explanation of 8:20–22. Compare 9:2 with Jeremiah 25:11–12 and 29:10. Distinguish seventy years from the seventy weeks of 9:24–27. Leave exact calendar alignment for review. Retain both day counts in 12:11–12.
+* Daniel 9:21 refers back to Gabriel. Keep the unnamed figure of 10:5 distinct pending further evidence. Revisit Michael with Jude 9 and Revelation 12:7. Hold angelic designs for editorial review. The dashboard change adds 37 Daniel links and the Ezekiel citation. Production deployment awaits Terraform adoption.
+
 ## Lamentations and Ezekiel · Editorial checkpoint
 
 [Lamentations](lamentations.txt) has 27 drafts for 154 verses. [Ezekiel](ezekiel.txt) has 173 for 1,273 verses. One new section matches the private portrait projection, 60 carry tracked holds and 139 have no assigned portrait. Combined counts are 188 matches, 1,187 holds and 1,404 without assigned portraits. Prioritize Abraham in Ezekiel 33:23–29. The voice is the inhabitants’ argument, not an appearance in exile. Noah has an approved portrait but the shared brief in 14:12–20 still needs Job and review of the Daniel identification.

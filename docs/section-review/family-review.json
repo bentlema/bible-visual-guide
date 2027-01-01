@@ -951,6 +951,63 @@
       ],
       "decision": "Vision continuity study. The KJV describes appearance like brass and gives no personal name. Do not infer a historical identity or merge with the linen-clad man of chapter 9. Garment and facial design are artistic choices.",
       "prompt": "A single adult male figure seen in a prophetic vision, upright and attentive, with a brass-like radiance modelled in transparent ochre, amber and olive washes. Calm eyes, a level brow and a simple unpatterned mantle. Frontal head and shoulders, fully clothed, fine engraved contours on warm ivory paper. Keep the metallic quality luminous without armour, wings, crown, inscriptions or props. Reserve the flax line and reed for full scenes."
+    },
+    {
+      "id": "daniel/gabriel",
+      "name": "Gabriel interpreting the vision",
+      "stage": "vision",
+      "evidence": [
+        "Daniel 8:15-19",
+        "Daniel 9:21-23"
+      ],
+      "decision": "Daniel 9 explicitly recalls the earlier appearance. Do not assign this face to the unnamed speaker of chapter 10. Compare Luke 1 before rendering.",
+      "prompt": "An adult messenger with a long, composed face, dark alert eyes and gently raised brows. Soft reflected light at the edges of an unadorned ivory mantle. Suggest the quiet urgency of an explanation to a distressed listener. Leave wings and other attributes outside the composition. Fully clothed, one frontal head-and-shoulders study. Rich transparent watercolor over fine engraved ink on warm ivory paper. No lettering, props or scenery."
+    },
+    {
+      "id": "daniel/michael-one-of-the-chief-princes",
+      "name": "Michael the great prince",
+      "stage": "vision",
+      "evidence": [
+        "Daniel 10:13",
+        "Daniel 10:21",
+        "Daniel 12:1"
+      ],
+      "decision": "Distinct from human namesakes. Compare Jude and Revelation before production. Appearance is a proposed design only.",
+      "prompt": "A resolute adult figure with broad cheekbones, level eyes and a firm, closed mouth. Use restrained indigo folds over a pale tunic and a narrow band of warm light on the shoulders. Convey readiness to defend without a weapon, crown or armour. Fully clothed, one frontal head-and-shoulders study. Rich transparent watercolor over fine engraved ink on warm ivory paper. No lettering, props or scenery."
+    },
+    {
+      "id": "daniel/ahasuerus-father-of-darius-the-mede",
+      "name": "Ahasuerus named as father of Darius the Mede",
+      "stage": "adult",
+      "evidence": [
+        "Daniel 9:1"
+      ],
+      "decision": "Genealogical study only. Do not infer a royal office or use the likeness from Esther. Compare Darius before rendering.",
+      "prompt": "A mature man with deep-set brown eyes and a short wavy beard touched with grey. A plain woven wool mantle edged with muted madder over an unbleached tunic. Use a reserved expression and no insignia. Fully clothed, one frontal head-and-shoulders study. Rich transparent watercolor over fine engraved ink on warm ivory paper. No lettering, props or scenery."
+    },
+    {
+      "id": "daniel/daniel-called-belteshazzar",
+      "name": "Daniel at the palace school",
+      "stage": "training",
+      "evidence": [
+        "Daniel 1:4-7",
+        "Daniel 1:17-20"
+      ],
+      "decision": "Continuity proposal for the younger Daniel. Check the primary study before use and assign no exact age.",
+      "prompt": "Preserve the established face, brow and spacing of the eyes with a softer jaw and smooth cheeks. Alert but measured expression. A modest, simply trimmed tunic appropriate to a young court trainee. Fully clothed, one frontal head-and-shoulders study. Rich transparent watercolor over fine engraved ink on warm ivory paper. No lettering, props or scenery."
+    },
+    {
+      "id": "daniel/daniel-called-belteshazzar",
+      "name": "Daniel in later service",
+      "stage": "later-service",
+      "evidence": [
+        "Daniel 5:11-13",
+        "Daniel 6:28",
+        "Daniel 7:1",
+        "Daniel 10:1"
+      ],
+      "decision": "Carry the same identity through the later courts and the earlier Belshazzar visions. Age cues are artistic estimates.",
+      "prompt": "Retain the younger study’s nose, eye spacing and brow line. Silver threads in hair and a neatly kept beard, creases beside the eyes, an attentive gaze and a plain high-quality dark blue mantle. Omit the feast’s temporary gold chain. Fully clothed, one frontal head-and-shoulders study. Rich transparent watercolor over fine engraved ink on warm ivory paper. No lettering, props or scenery."
     }
   ],
   "people": {
@@ -1706,7 +1763,21 @@
     "GrandEz": "ezekiel/the-grandson-who-chose-differently-in-ezekiels-example",
     "WifeEz": "ezekiel/the-wife-of-ezekiel",
     "SurvivorEz": "ezekiel/the-survivor-who-reported-jerusalems-fall-to-ezekiel",
-    "ReedGuideEz": "ezekiel/guide-with-measuring-reed"
+    "ReedGuideEz": "ezekiel/guide-with-measuring-reed",
+    "AshDan": "daniel/ashpenaz",
+    "DanielP": "daniel/daniel-called-belteshazzar",
+    "HanDan": "daniel/hananiah-called-shadrach",
+    "MishDan": "daniel/mishael-called-meshach",
+    "AzaDan": "daniel/azariah-called-abednego",
+    "MelDan": "daniel/melzar-overseer-of-the-four-youths",
+    "AriochDan": "daniel/arioch-daniel-2-14",
+    "HeraldDan": "daniel/the-herald-at-the-dedication-of-nebuchadnezzars-image",
+    "BelKing": "daniel/belshazzar",
+    "QueenDan": "daniel/the-queen-who-advised-belshazzar-to-call-daniel",
+    "DariusMed": "daniel/darius-the-median",
+    "GabrielDan": "daniel/gabriel",
+    "MichaelDan": "daniel/michael-one-of-the-chief-princes",
+    "AhasDan": "daniel/ahasuerus-father-of-darius-the-mede"
   },
   "columns": [
     "subject",
@@ -2626,6 +2697,24 @@
       "guided",
       "Ezekiel",
       "Ezekiel 40:3-4"
+    ],
+    [
+      "AhasDan",
+      "parent_of",
+      "DariusMed",
+      "Daniel 9:1"
+    ],
+    [
+      "GabrielDan",
+      "instructed",
+      "DanielP",
+      "Daniel 8:16-19"
+    ],
+    [
+      "GabrielDan",
+      "visited",
+      "DanielP",
+      "Daniel 9:21-23"
     ]
   ],
   "scene_reviews": {
@@ -2985,6 +3074,19 @@
         "42": "vision",
         "46": "vision",
         "47": "vision"
+      }
+    },
+    "daniel": {
+      "GabrielDan": {
+        "8-9": "vision"
+      },
+      "MichaelDan": {
+        "12": "vision"
+      },
+      "DanielP": {
+        "1": "training",
+        "12": "later-service",
+        "5-10": "later-service"
       }
     }
   },

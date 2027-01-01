@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Trace Daniel in 55 sections and review the Ezekiel references · December 31, 2026
+
+The [section register](section-review/README.md) now covers 25 books from Leviticus through Daniel. Checked 357 ordered Daniel verses in memory. Totals are 772 chapters, 19,349 verses and 2,834 drafts. Five portrait studies and three proposed links await review. [Reader PR 51](https://github.com/bentlema/terraform/pull/51) merged after all checks, including a regression test for 38 corrected relationship labels. Deployment and local Python rerun pending. No rendering or approval action.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Lamentations and Ezekiel through 200 sections · December 31, 2026
 
 The [section register](section-review/README.md) covers 24 books from Leviticus through Ezekiel with 2,779 drafts across 760 chapters and 18,992 verses. Checked all 1,427 new KJV verse references in exact order in memory. Added a proposed study for the guide in the temple vision. [Reader PR 50](https://github.com/bentlema/terraform/pull/50) merged after all checks. Live deployment and local Python and browser reruns remain pending. No new renders or approvals.
