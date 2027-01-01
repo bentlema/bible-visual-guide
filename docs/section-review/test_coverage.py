@@ -691,6 +691,42 @@ class CanonTests(unittest.TestCase):
             ["Zechariah 3:6-10","parallel","Micah 4:1-5"],
         ):
             self.assertIn(expected, links)
+        for expected in (
+            ["Matthew 1:7-11","continues","Matthew 1:1-6"],
+            ["Matthew 1:12-17","continues","Matthew 1:7-11"],
+            ["Matthew 1:18-25","continues","Matthew 1:12-17"],
+            ["Matthew 1:1-6","parallel","Genesis 21:1-8"],
+            ["Matthew 1:1-6","parallel","Genesis 25:19-26"],
+            ["Matthew 1:1-6","parallel","Genesis 29:31-35"],
+            ["Matthew 1:1-6","parallel","Genesis 38:27-30"],
+            ["Matthew 1:1-6","parallel","1 Chronicles 2:1-5"],
+            ["Matthew 1:1-6","parallel","1 Chronicles 2:9-17"],
+            ["Matthew 1:1-6","parallel","1 Chronicles 3:1-9"],
+            ["Matthew 1:1-6","parallel","2 Samuel 12:24-25"],
+            ["Matthew 1:1-6","parallel","Luke 3:32-33"],
+            ["Matthew 1:1-6","parallel","Luke 3:34-35"],
+            ["Matthew 1:7-11","parallel","1 Chronicles 3:10-16"],
+            ["Matthew 1:7-11","parallel","2 Chronicles 22:1-6"],
+            ["Matthew 1:7-11","parallel","2 Chronicles 22:10-12"],
+            ["Matthew 1:7-11","parallel","2 Chronicles 24:1-3"],
+            ["Matthew 1:7-11","parallel","2 Chronicles 24:23-27"],
+            ["Matthew 1:7-11","parallel","2 Chronicles 25:1-4"],
+            ["Matthew 1:7-11","parallel","2 Chronicles 26:1-5"],
+            ["Matthew 1:7-11","parallel","2 Kings 23:31-35"],
+            ["Matthew 1:7-11","parallel","2 Kings 24:1-7"],
+            ["Matthew 1:7-11","parallel","2 Kings 24:8-17"],
+            ["Matthew 1:7-11","parallel","2 Chronicles 36:5-8"],
+            ["Matthew 1:12-17","parallel","1 Chronicles 3:17-20"],
+            ["Matthew 1:12-17","parallel","Ezra 3:1-3"],
+            ["Matthew 1:12-17","parallel","Haggai 1:1-6"],
+            ["Matthew 1:12-17","parallel","Luke 3:23-27"],
+            ["Luke 3:28-31","parallel","1 Chronicles 3:1-9"],
+            ["Luke 3:32-33","parallel","Ruth 4:18-22"],
+            ["Luke 3:32-33","parallel","1 Chronicles 2:9-17"],
+            ["Luke 3:34-35","parallel","Genesis 21:1-8"],
+            ["Luke 3:34-35","parallel","Genesis 25:19-26"],
+        ):
+            self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
         for earlier, later in zip(esther, esther[1:]):
             self.assertIn([later, "continues", earlier], links)
