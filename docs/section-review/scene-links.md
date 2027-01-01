@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,031 reviewed section anchors with 2,789 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,031 reviewed section anchors with 2,793 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -641,3 +641,9 @@ Follow the three messengers from Caesarea to Joppa and distinguish the six breth
 Trace the return through Iconium and Pisidian Antioch, then Perga and the sending church in Antioch. Distinguish the threatened stoning at Iconium from the later attack at Lystra. Connect the letter with the question raised in Antioch and preserve Silas’s decision in Acts 15:34.
 
 [Graph #249](https://github.com/bentlema/terraform/pull/249) merged. Live deployment remains unverified. Local checks covered 31,102 verse addresses across 4,834 sections, 2,789 link pairs and 14 navigation directions for seven new links. No approval or rendering changes.
+
+## Follow Paul from Philippi to Athens and trace the companions to Corinth
+
+Acts 16:40 names Lydia’s house. Keep her portrait at the river without requiring her presence at the farewell. Paul calls to the keeper before both prisoners teach. Jason and other brethren are taken before the rulers when the search fails. The escort carries instructions for Silas and Timothy from Athens. Show their arrival from Macedonia at Corinth in Acts 18:5.
+
+[Graph #250](https://github.com/bentlema/terraform/pull/250) merged. Live deployment remains unverified. Local cast and section-link tests passed with 2,793 pairs across 2,031 anchors. No rendering or approval changes.
