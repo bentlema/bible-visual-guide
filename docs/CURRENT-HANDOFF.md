@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Jordan and the wilderness · January 1, 2027
+
+Matthew 3:14–17 gives John’s question and Jesus’s answer before the third-person declaration. Mark 1:11 and Luke 3:22 address Jesus directly. Luke shows him praying. John 1:29–34 recalls the sign as testimony. [Graph #225](https://github.com/bentlema/terraform/pull/225) records Jesus’s reply. Live deployment remains unverified.
+
+Matthew 4 moves from stones to the pinnacle and then the mountain. Luke 4 names one stone and puts the kingdoms before Jerusalem. Mark 1 keeps its brief account with wild beasts and angels. Read Psalm 91 in the context of the tempter’s speech and Deuteronomy 6 and 8 alongside Jesus’s replies.
+
+Seven briefs revised. The register check verified 42 new pairs in both directions, all 31,102 ordered references and unchanged cast keys. Reader simulation remains pending for the 97 links added since the last local check.
+
 ## The birth narratives · January 1, 2027
 
 Read Matthew 1–2 and Luke 1–2 as separate accounts. Luke gives the shepherds a manger sign. Matthew brings the wise men into a house and gives no count of visitors. Herod’s order does not establish the child’s exact age. Compare the Nazareth endpoints without inserting a travel interval or treating them as identical journeys. Keep the eighth day separate from the later presentation. The two bird offerings are alternatives.
