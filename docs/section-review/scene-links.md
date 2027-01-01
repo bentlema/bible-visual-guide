@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,917 reviewed section anchors with 2,387 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,935 reviewed section anchors with 2,421 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -507,3 +507,11 @@ Compare Matthew’s instruction about what to provide, Mark’s staff and sandal
 Follow the news from Nain to John’s two messengers. Jesus speaks about John after they leave. Isaiah 35 and 61 are thematic echoes, not verbatim quotations. The Herod comparison in Luke 9 concerns the reports he heard. Luke does not stage the birthday banquet there.
 
 Local checks covered all 31,102 verses in 4,834 sections and 68 navigation directions for 34 new links. Cast keys and approvals are unchanged.
+
+## Sowing and leaven
+
+Matthew gives the yield in descending order, Mark in ascending order and Luke as a hundredfold. Compare Isaiah 6 with the explanations of hearing and Psalm 78 with Matthew’s introduction to parables. Follow the tares from the field to the disciples’ question inside the house.
+
+Luke 8 now includes the sower. Luke 13 includes the mustard planter and the woman hiding leaven. Mark 4:30–34 describes growth without specifying a planter, so omit the planter there. The separate growing-seed parable retains its own actor. [Graph #230](https://github.com/bentlema/terraform/pull/230) merged. Live deployment remains unverified.
+
+Local checks covered 31,102 verses in 4,834 sections, the four cast assignments and 68 navigation directions for 34 new links. No approval or rendering changes.

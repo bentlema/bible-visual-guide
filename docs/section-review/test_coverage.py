@@ -11,6 +11,16 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_parable_cast_tracks_explicit_actors(self):
+        def cast(book, ref):
+            line, = [row for row in (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+                     if row.startswith(ref + " ")]
+            return line.split(" | ")[0].split()[1:]
+        self.assertEqual(cast("luke", "8:4-15"), ["JesusChristMt", "SowerMt"])
+        self.assertEqual(cast("luke", "13:18-21"), ["JesusChristMt", "MustardPlanterMt", "BakerMt"])
+        self.assertEqual(cast("mark", "4:30-34"), ["JesusChristMt"])
+        self.assertEqual(cast("mark", "4:26-29"), ["JesusChristMt", "SeedScattererMr"])
+
     def test_david_mourning_and_jordan_crossing(self):
         lines = (review.HERE / "2-samuel.txt").read_text(encoding="utf8").splitlines()
         cast = {head[0]: head[1:] for line in lines if line.strip()
@@ -1001,6 +1011,43 @@ class CanonTests(unittest.TestCase):
             ["Matthew 14:1-12","parallel","Mark 6:21-29"],
             ["Matthew 14:1-12","parallel","Luke 9:1-9"],
             ["Mark 6:14-20","parallel","Luke 9:1-9"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["Matthew 13:1-9","continues","Matthew 12:46-50"],
+            ["Matthew 13:10-23","continues","Matthew 13:1-9"],
+            ["Matthew 13:24-30","continues","Matthew 13:10-23"],
+            ["Matthew 13:31-35","continues","Matthew 13:24-30"],
+            ["Matthew 13:36-43","continues","Matthew 13:31-35"],
+            ["Matthew 13:44-52","continues","Matthew 13:36-43"],
+            ["Matthew 13:53-58","continues","Matthew 13:44-52"],
+            ["Mark 4:1-9","continues","Mark 3:31-35"],
+            ["Mark 4:10-20","continues","Mark 4:1-9"],
+            ["Mark 4:21-25","continues","Mark 4:10-20"],
+            ["Mark 4:26-29","continues","Mark 4:21-25"],
+            ["Mark 4:30-34","continues","Mark 4:26-29"],
+            ["Mark 4:35-41","continues","Mark 4:30-34"],
+            ["Luke 8:4-15","continues","Luke 8:1-3"],
+            ["Luke 8:16-21","continues","Luke 8:4-15"],
+            ["Luke 8:22-25","continues","Luke 8:16-21"],
+            ["Matthew 13:1-9","parallel","Mark 4:1-9"],
+            ["Matthew 13:1-9","parallel","Luke 8:4-15"],
+            ["Matthew 13:10-23","parallel","Mark 4:10-20"],
+            ["Matthew 13:10-23","parallel","Luke 8:4-15"],
+            ["Mark 4:1-9","parallel","Luke 8:4-15"],
+            ["Mark 4:10-20","parallel","Luke 8:4-15"],
+            ["Mark 4:21-25","parallel","Luke 8:16-21"],
+            ["Matthew 12:46-50","parallel","Mark 3:31-35"],
+            ["Matthew 12:46-50","parallel","Luke 8:16-21"],
+            ["Mark 3:31-35","parallel","Luke 8:16-21"],
+            ["Matthew 13:31-35","parallel","Mark 4:30-34"],
+            ["Matthew 13:31-35","parallel","Luke 13:18-21"],
+            ["Mark 4:30-34","parallel","Luke 13:18-21"],
+            ["Matthew 13:36-43","recalls","Matthew 13:24-30"],
+            ["Matthew 13:31-35","recalls","Psalms 78:1-8"],
+            ["Matthew 13:10-23","recalls","Isaiah 6:9-13"],
+            ["Mark 4:10-20","recalls","Isaiah 6:9-13"],
+            ["Luke 8:4-15","recalls","Isaiah 6:9-13"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]

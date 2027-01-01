@@ -1,5 +1,15 @@
 # A queue for each step of image production
 
+## Sowing and leaven · January 1, 2027
+
+Matthew gives the yield in descending order, Mark in ascending order and Luke as a hundredfold. Compare Isaiah 6 with the explanations of hearing and Psalm 78 with Matthew’s introduction to parables. Follow the tares from the field to the disciples’ question inside the house.
+
+Luke 8 now includes the sower. Luke 13 includes the mustard planter and the woman hiding leaven. Mark 4:30–34 describes growth without specifying a planter, so omit the planter there. The separate growing-seed parable retains its own actor. [Graph #230](https://github.com/bentlema/terraform/pull/230) merged. Live deployment remains unverified.
+
+Local checks covered 31,102 verses in 4,834 sections, the four cast assignments and 68 navigation directions for 34 new links. No approval or rendering changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## The Twelve and John’s messengers · January 1, 2027
 
 Compare Matthew’s instruction about what to provide, Mark’s staff and sandals, and Luke’s instruction to take no staves. The lists do not assign travel partners. [Graph #229](https://github.com/bentlema/terraform/pull/229) preserves the unresolved identification of Judas of James by withholding Luke 9 as personal evidence for Thaddaeus. Deployment remains unverified.
