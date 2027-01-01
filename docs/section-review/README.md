@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Jeremiah](jeremiah-review.md) and [Lamentations](lamentations-review.md) record five identification questions, the mission and scroll hearing, and the distinct voices of the poems.
+
 [Isaiah review](isaiah-review.md) records five questions, the court parallels and the portrait choices for two recollections.
 
 [Wisdom review](wisdom-review.md) covers Proverbs, Ecclesiastes and Song of Solomon. The 66-book citation checker and updated cast assignments passed a local full-text audit.

@@ -1,8 +1,8 @@
 # Relationship reconciliation · January 1, 2027
 
-Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source a251b453](https://github.com/bentlema/terraform/tree/a251b45320fa4c6bd82f634bc43063e30f2c31a0/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
+Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source d47eab3b](https://github.com/bentlema/terraform/tree/d47eab3b089f101f0643b5da6b39db7c6f289220/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
 
-Of 185 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 115 depends on at least one of 68 IDs missing from the private roster. All 68 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
+Of 188 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 118 depends on at least one of 70 IDs missing from the private roster. All 70 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
 
 Match by fully qualified IDs after expanding the book prefix. Accept reversed direction only for spouse and sibling pairs. Compare the type separately from the uncertainty marker. Evidence may come from an earlier book. A matching type does not independently confirm a claim. The last column gives the reader citation or missing endpoint IDs.
 
@@ -193,3 +193,6 @@ Match by fully qualified IDs after expanding the book prefix. Accept reversed di
 | Nehemiah 13:13 | MattaniahTreasury | parent_of | ZaccurTreasury | `nehemiah/zaccur-son-of-mattaniah` |
 | Nehemiah 13:13 | ZaccurTreasury | parent_of | HananTreasury | `nehemiah/zaccur-son-of-mattaniah` |
 | Job 19:16 | ServantUz | served | JobUz | `job/servant-in-jobs-lament` |
+| Jeremiah 26:22 | AchborJer | parent_of | ElnathanJer | `jeremiah/achbor-father-of-elnathan`, `jeremiah/elnathan-son-of-achbor` |
+| Jeremiah 26:22 | Jehoiakim | sent | ElnathanJer | `jeremiah/elnathan-son-of-achbor` |
+| Jeremiah 36:25 | ElnathanJer | interceded_with | Jehoiakim | `jeremiah/elnathan-son-of-achbor` |

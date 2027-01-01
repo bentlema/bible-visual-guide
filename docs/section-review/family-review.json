@@ -1447,6 +1447,43 @@
       ],
       "decision": "Optional study of a speaking role only. Keep the question off screen in the current draft. No assigned ethnicity, historical name or automatic relationship to the previous watchman.",
       "prompt": "An adult traveller with dark eyes, tired brow and a coarse brown cloak gathered high at the shoulders. Restrained questioning expression. No badge, weapon or invented tribal symbol. One fully clothed subject in a frontal eye-level head-and-shoulders portrait with direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. Plain background without text. All unspecified features, dress and age are artistic proposals."
+    },
+    {
+      "id": "jeremiah/achbor-father-of-elnathan",
+      "name": "Achbor, father of Elnathan",
+      "stage": "adult",
+      "evidence": [
+        "Jeremiah 26:22",
+        "Jeremiah 36:12"
+      ],
+      "reconciles": [],
+      "decision": "Do not equate with Michaiah’s son in 2 Kings 22:12 solely by name. Father is cited, never staged at court.",
+      "prompt": "Older Judean man with broad cheekbones, deep brown eyes, a short greying beard and a plain walnut wool mantle. Frontal, eye-level head and shoulders, fully clothed, direct gaze. Rich watercolor and fine engraved ink on ivory paper. No lettering or props. Appearance and age are design choices."
+    },
+    {
+      "id": "jeremiah/elnathan-son-of-achbor",
+      "name": "Elnathan son of Achbor",
+      "stage": "adult",
+      "evidence": [
+        "Jeremiah 26:22",
+        "Jeremiah 36:12",
+        "Jeremiah 36:25"
+      ],
+      "reconciles": [],
+      "decision": "Reuse across the mission and the roll hearing. No assumed link to Nehushta in 2 Kings 24:8.",
+      "prompt": "Judean court official with angular cheeks, dark watchful eyes and a close black beard. Narrow woven madder border over a cream tunic. Hold a restrained expression of concern. Frontal, eye-level head and shoulders, fully clothed, direct gaze. Rich watercolor and fine engraved ink on ivory paper. No lettering or props. Appearance and age are design choices."
+    },
+    {
+      "id": "lamentations/man-who-has-seen-affliction",
+      "name": "The man who has seen affliction",
+      "stage": "adult",
+      "evidence": [
+        "Lamentations 3:1",
+        "Lamentations 3:48-55"
+      ],
+      "reconciles": [],
+      "decision": "Conditional visual continuity for the first-person speaker within chapter 3. No author attribution, family connection or historical identification.",
+      "prompt": "Fully clothed adult man, frontal eye-level head and shoulders. Hollow cheeks, wide dark eyes meeting the viewer, short uneven beard, coarse flax tunic and a faded brown wrap. A narrow cool shadow under the brow, warm reflected light at the jaw. Restrained grief. Rich watercolor over engraved ink on warm ivory paper. No lettering, chains or wounds. Appearance is an artistic proposal."
     }
   ],
   "people": {
@@ -2864,7 +2901,10 @@
     "PreacherEc": "ecclesiastes/preacher-royal-voice",
     "BelovedSong": "song-of-solomon/beloved-in-the-description",
     "WatchIsa": "isaiah/watchman-in-babylon-oracle",
-    "SeirIsa": "isaiah/caller-from-seir"
+    "SeirIsa": "isaiah/caller-from-seir",
+    "AchborJer": "jeremiah/achbor-father-of-elnathan",
+    "ElnathanJer": "jeremiah/elnathan-son-of-achbor",
+    "LamentVoice": "lamentations/man-who-has-seen-affliction"
   },
   "columns": [
     "subject",
@@ -3982,6 +4022,24 @@
       "served",
       "JobUz",
       "Job 19:16"
+    ],
+    [
+      "AchborJer",
+      "parent_of",
+      "ElnathanJer",
+      "Jeremiah 26:22"
+    ],
+    [
+      "Jehoiakim",
+      "sent",
+      "ElnathanJer",
+      "Jeremiah 26:22"
+    ],
+    [
+      "ElnathanJer",
+      "interceded_with",
+      "Jehoiakim",
+      "Jeremiah 36:25"
     ]
   ],
   "scene_reviews": {
@@ -4354,6 +4412,10 @@
       },
       "HilkiahAnathoth": {
         "20": "adult"
+      },
+      "ElnathanJer": {
+        "26": "adult",
+        "36": "adult"
       }
     },
     "ezekiel": {
@@ -4536,6 +4598,11 @@
     "song-of-solomon": {
       "BelovedSong": {
         "5": "adult"
+      }
+    },
+    "lamentations": {
+      "LamentVoice": {
+        "3": "adult"
       }
     }
   },

@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Jeremiah’s court witnesses and the voices of Lamentations · January 1, 2027
+
+[Jeremiah](../section-review/jeremiah-review.md) and [Lamentations](../section-review/lamentations-review.md) cover 224 drafts and 1,518 verses. Checked 79 intake phrases and added conditional studies for Elnathan, Achbor and the unnamed man. Three proposed court links remain outside production pending identity review. Dashboard source #83 adds 20 parallel citations. Continue with Ezekiel. No deployment or new approval.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Isaiah’s prophetic roles and historical court accounts · January 1, 2027
 
 [Isaiah review](../section-review/isaiah-review.md) covers 14 intake entries, five interpretive questions and 217 drafts. Two conditional studies distinguish the lookout and caller. Prioritize Abraham and Sarah in 51:1–3 and Moses in 63:7–14. Dashboard source #82 adds 31 parallel citations and retains the possible priest identification outside ancestry. Continue in Jeremiah. No deployment or new approvals.
