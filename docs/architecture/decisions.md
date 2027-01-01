@@ -1,5 +1,13 @@
 # Architecture decision register
 
+## The two royal writings in Esther · January 1, 2027
+
+Read all 39 sections in sequence. Compare the two calls for scribes on 13 Nisan and 23 Sivan with the common date of 13 Adar (Esther 3:7,12–13 and 8:8–12). The second writing authorizes defence while the first remains sealed. Compare the record read in chapter 6 with 2:19–23. Retain Bigthan and Bigthana in their respective passages.
+
+[Dashboard graph #216](https://github.com/bentlema/terraform/pull/216) separates the two grants of the ring from Esther’s appointment of Mordecai. Keep Abihail as father, Mordecai as cousin and adoptive caregiver, and Hadassah and Esther as one person. Graph changes are merged in source. Live deployment remains unverified.
+
+Seven descriptions revised, 29 transitions and 14 recalls added. All 86 new directions passed simulated focus and scroll checks. Cast assignments and approval history are unchanged.
+
 ## Ruth from Moab to Bethlehem · January 1, 2027
 
 Follow all 21 sections of Ruth through the gate, the birth of Obed and the closing genealogy. Compare the blessing of the witnesses with Leah, Rachel and Tamar in Genesis. Ruth 4:10 names Mahlon. Ruth 1:15 names the affinity between the women without specifying Orpah’s husband. Keep the proposed Chilion pairing uncertain. [Dashboard graph #215](https://github.com/bentlema/terraform/pull/215) records fourteen additional relationships in source. Live dashboard deployment remains unverified.

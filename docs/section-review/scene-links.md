@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,507 reviewed section anchors with 1,699 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,536 reviewed section anchors with 1,742 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -355,3 +355,11 @@ Follow all 21 sections of Ruth through the gate, the birth of Obed and the closi
 Ruth 2:17 gives about an ephah. Ruth 3:15–17 gives six measures without identifying a unit. Keep the portions separate. Compare Ruth 4:18–22 with 1 Chronicles 2 and Matthew 1 without normalizing names or treating every generation as present at the birth.
 
 Five descriptions revised. The reader indexed 3,398 directions and passed all 54 new simulated button checks. No changes to portrait approvals or casting.
+
+## The two royal writings in Esther
+
+Read all 39 sections in sequence. Compare the two calls for scribes on 13 Nisan and 23 Sivan with the common date of 13 Adar (Esther 3:7,12–13 and 8:8–12). The second writing authorizes defence while the first remains sealed. Compare the record read in chapter 6 with 2:19–23. Retain Bigthan and Bigthana in their respective passages.
+
+[Dashboard graph #216](https://github.com/bentlema/terraform/pull/216) separates the two grants of the ring from Esther’s appointment of Mordecai. Keep Abihail as father, Mordecai as cousin and adoptive caregiver, and Hadassah and Esther as one person. Graph changes are merged in source. Live deployment remains unverified.
+
+Seven descriptions revised, 29 transitions and 14 recalls added. All 86 new directions passed simulated focus and scroll checks. Cast assignments and approval history are unchanged.
