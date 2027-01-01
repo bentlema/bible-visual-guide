@@ -11,6 +11,22 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_debtors_and_lost_sheep(self):
+        def section(book, ref):
+            row, = [line for line in (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+                    if line.startswith(ref + " ")]
+            cast, description = row.split(" | ")
+            return set(cast.split()[1:]) - {"JesusChristMt"}, description.lower()
+        servants, account = section("matthew", "18:21-35")
+        debtors, dinner = section("luke", "7:36-43")
+        self.assertTrue(servants.isdisjoint(debtors))
+        self.assertIn("ten thousand talents", account)
+        self.assertIn("a hundred pence", account)
+        self.assertIn("five hundred pence", dinner)
+        self.assertIn("fifty", dinner)
+        for book, span in (("matthew", "18:10-14"), ("luke", "15:1-7")):
+            self.assertIn("ShepherdSeekingTheLostLu98", section(book, span)[0])
+
     def test_feedings_keep_distinct_provisions_and_witnesses(self):
         def section(book, ref):
             row, = [line for line in (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
@@ -1127,6 +1143,26 @@ class CanonTests(unittest.TestCase):
             ["Mark 9:30-37","parallel","Luke 9:37-45"],
             ["Matthew 18:1-9","parallel","Mark 9:42-50"],
             ["Matthew 17:9-13","recalls","Matthew 11:7-15"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["Matthew 18:10-14","continues","Matthew 18:1-9"],
+            ["Matthew 18:15-20","continues","Matthew 18:10-14"],
+            ["Matthew 18:21-35","continues","Matthew 18:15-20"],
+            ["Matthew 19:1-9","continues","Matthew 18:21-35"],
+            ["Luke 7:36-43","continues","Luke 7:24-35"],
+            ["Luke 7:44-50","continues","Luke 7:36-43"],
+            ["Luke 8:1-3","continues","Luke 7:44-50"],
+            ["Luke 15:8-10","continues","Luke 15:1-7"],
+            ["Luke 15:11-19","continues","Luke 15:8-10"],
+            ["Luke 15:20-24","continues","Luke 15:11-19"],
+            ["Luke 15:25-32","continues","Luke 15:20-24"],
+            ["Luke 16:1-8","continues","Luke 15:25-32"],
+            ["Matthew 18:15-20","recalls","Deuteronomy 19:14-21"],
+            ["Matthew 18:10-14","parallel","Luke 15:1-7"],
+            ["Matthew 18:21-35","parallel","Luke 17:1-10"],
+            ["Matthew 18:1-9","parallel","Luke 17:1-10"],
+            ["Mark 9:42-50","parallel","Luke 17:1-10"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
