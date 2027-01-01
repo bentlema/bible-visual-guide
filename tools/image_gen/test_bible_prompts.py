@@ -420,6 +420,52 @@ class CompleteEditionTests(unittest.TestCase):
                 hashes.add(digest)
         self.assertEqual(3426, len(hashes))
 
+    def test_reviewed_parent_exclusions_against_reader_snapshot(self):
+        # Snapshot at Terraform PR 71. Reconcile these sets when a case changes.
+        excluded = {
+            # Possible father identities
+            "2-samuel/hanun-2-samuel-10-1",
+            "2-samuel/shobi",
+            "2-kings/the-widows-son-who-reported-that-the-vessels-had-run-out",
+            "1-chronicles/reaiah-1-chronicles-4-2",
+            "1-chronicles/omri-1-chronicles-27-18",
+            "1-chronicles/jaasiel",
+            "ezra/jeshua-the-high-priest",
+            # Father-of-record formulas
+            "1-chronicles/hebron",
+            "1-chronicles/madmannah",
+            "1-chronicles/machbenah",
+            "1-chronicles/gedor-1-chronicles-4-4",
+            "1-chronicles/hushah",
+            "1-chronicles/gedor-1-chronicles-4-18",
+            "1-chronicles/socho",
+            "1-chronicles/zanoah",
+            "1-chronicles/lecah",
+            "1-chronicles/mareshah-1-chronicles-4-21",
+            # No defensible match to the proposed parent ID
+            "2-samuel/ittai",
+            "2-samuel/adino",
+            "2-samuel/paarai",
+            "2-samuel/bani-2-samuel-23-36",
+            "1-chronicles/azmaveth-1-chronicles-27-25",
+            "1-chronicles/jehonathan-1-chronicles-27-25",
+            "1-chronicles/ezri",
+            "ezra/zechariah-ezra-8-11",
+            "nehemiah/hanan-nehemiah-13-13",
+        }
+        self.assertEqual(excluded, set(bible.PATERNITY_REVIEW))
+        for key in excluded:
+            with self.subTest(key=key):
+                brief = self.people[key]["frontal"]
+                self.assertIn(bible.PATERNITY_REVIEW[key], brief["family_question"])
+                for field in ("parents", "family_references", "reference_stages"):
+                    self.assertNotIn("father", brief.get(field, {}))
+        for anchor in ("10", "26"):
+            key = "nehemiah/joiakim-nehemiah-12-" + anchor
+            brief = self.people[key]["frontal"]
+            self.assertEqual(brief["parents"]["father"], "ezra/jeshua-the-high-priest")
+            self.assertEqual(brief["family_references"]["father"], "Nehemiah 12:26")
+
     def test_dependencies_and_cross_book_age_continuity(self):
         solomon = self.people["2-samuel/solomon-son-of-david"]["frontal"]
         self.assertEqual(
