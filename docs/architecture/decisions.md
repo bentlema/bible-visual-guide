@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Document open casting decisions across fifteen books · January 1, 2027
+
+[Open casting decisions](../section-review/open-casting.md) cover all 30 unresolved sections. The audit prose previously said 31. Rechecked 4,834 nonempty drafts in memory against all 31,102 ordered KJV verses across 66 books and matched 1,976 sections without cast tokens to the treatment register. Added tests for missing, duplicate or stale table entries and summary counts. Coverage does not establish casting completeness or release readiness. No approvals, renders or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Track both parent citations for every unresolved sibling comparison · January 1, 2027
 
 [Review register](../section-review/portrait-audit.md) records nine additional sibling pairs from Terraform #163 and three Chronicles scene refinements. In memory, all 177 unresolved comparisons matched their parent and both citations. The expanded projection has 1,939 sibling or twin pairs without duplicates or parent-chain overlaps. The new tests check citation changes and reversed order. Recheck the full Python projection with production inputs when available. No deployment, rendering or approval.

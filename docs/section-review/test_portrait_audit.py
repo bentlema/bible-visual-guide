@@ -823,6 +823,26 @@ class ParallelRegisters(unittest.TestCase):
                 totals = [a + b for a, b in zip(totals, counts)]
         self.assertEqual(totals, [int(cell) for cell in rows[-1][1:]])
 
+    def test_open_casting_matches_unresolved_treatments(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).parent
+        register = json.loads((root / "scene-treatments.json").read_text(encoding="utf8"))
+        expected = [(book, ref) for book, groups in register.items()
+                    for ref in groups.get("unresolved", [])]
+        rows = []
+        for line in (root / "open-casting.md").read_text(encoding="utf8").splitlines():
+            if not line.startswith("|") or line.startswith(("| Book |", "|---")):
+                continue
+            book, ref, staging, question = (part.strip() for part in line.strip("|").split("|"))
+            self.assertTrue(staging and question, (book, ref))
+            rows.append((book, ref))
+        self.assertCountEqual(rows, expected)
+        summary = (root / "portrait-audit.md").read_text(encoding="utf8")
+        self.assertIn(f"covers all {len(expected)} unresolved sections.", summary)
+        treatments = (root / "scene-treatments.md").read_text(encoding="utf8")
+        self.assertIn(f"| unresolved | {len(expected)} |", treatments)
+
     def test_registered_treatments_and_scouts(self):
         import json
         from pathlib import Path
