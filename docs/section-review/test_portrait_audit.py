@@ -48,6 +48,24 @@ class PortraitAuditTests(unittest.TestCase):
         self.assertEqual(result["shared_parent_candidates"], 2)
         self.assertEqual(result["same_evidence"], 1)
 
+    def test_sibling_holds_require_matching_parent_and_evidence(self):
+        import json
+        from portrait_audit import HERE
+        from projection_audit import hold_index, sibling_review
+        groups = json.loads((HERE / "sibling-holds.json").read_text(encoding="utf8"))
+        self.assertEqual(len(hold_index(groups)), 55)
+        group = dict(parent="p", evidence="v", reason="review", pairs=[["b", "a"]])
+        holds = hold_index([group])
+        with self.assertRaises(ValueError):
+            hold_index([group, dict(group, pairs=[["a", "b"]])])
+        for parent, ref, expected in [("p", "v", 1), ("q", "v", 0), ("p", "w", 0)]:
+            rows = [dict(source=dict(id=parent), target=dict(id=child), type="parent_of",
+                         certainty="recorded", evidence=ref) for child in ("a", "b")]
+            report = sibling_review(rows, holds)
+            self.assertEqual(report["reviewed_holds"], expected)
+            self.assertEqual(report["new_same_evidence"], 1 - expected)
+            self.assertEqual(report["stale_holds"], 1 - expected)
+
     def test_lookup_projection_is_idempotent(self):
         books = {"Psalms": [(83, 1, 18, "", [], "")]}
         rows = [dict(id="a", anchors=["Psalms 83:9", "Psalms 83:10"],
