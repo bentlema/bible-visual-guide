@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Trace the first missionary journey and Antioch quotations · January 1, 2027
+
+[Antioch comparisons](../section-review/scene-links.md) add 36 connections and refine eight briefs. [Tribal evidence](https://github.com/bentlema/terraform/pull/173) keeps the speaker and King Saul distinct. All 892 directions passed simulated navigation. Cast holds unchanged. No rendering, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Preserve Paul’s flashbacks and compare the Damascus accounts · January 1, 2027
 
 [Damascus comparisons](../section-review/scene-links.md) add 41 connections. Four recollections now distinguish stages of the same person. Acts 22:17–21 holds both young and mature Paul. [Graph evidence](https://github.com/bentlema/terraform/pull/172) distinguishes instruction from commission. All 820 directions passed simulated navigation. No approval, rendering or deployment.

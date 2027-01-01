@@ -684,7 +684,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 410 scene connections separately from the 6,551 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 446 scene connections separately from the 6,556 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 
@@ -693,6 +693,8 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 ```sh
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
+
+[Two Benjamites](https://github.com/bentlema/terraform/pull/173) brings the source to 6,553 file-based links plus three built-in family links. Acts 13:21 calls King Saul the son of Cis. Compare Kish in 1 Samuel 9:1–2, 1 Chronicles 8:33 and 9:39. Retain the existing father record and leave the separate Gibeon namesake unresolved. Paul identifies his own tribe in Romans 11:1 and Philippians 3:5. No line of descent between Paul and the king follows from that shared tribe.
 
 [Damascus and Caesarea](https://github.com/bentlema/terraform/pull/172) brings the total to 6,548 file-based links plus three built-in links. Distinguish the disciple’s instructions to Saul from Jesus’s commission. Peter’s address to Cornelius is explicit. Acts 10:26 leaves the means of lifting him unspecified.
 
