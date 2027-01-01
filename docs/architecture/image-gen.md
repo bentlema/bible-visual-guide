@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace Levite households and Zelophehad’s daughters across the registers · January 1, 2027
+
+[Cast review](../section-review/portrait-audit.md) adds 51 selected people across 14 sections. Independent checks verified the 66-book verse sequence, all changed casts, census father pairings and both orders of the sisters. 583 matched, 2,134 held and 2,117 unassigned. See bentlema/terraform#104 for 25 corroborated links. Rerun Python tests and private reference overlap counts when the workspace reconnects. No rendering, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Follow the twelve scouts and distinguish family insets from participants · January 1, 2027
 
 [Cast review](../section-review/portrait-audit.md) adds 55 selected identities across thirteen drafts. Independent checks against the pinned text and approval snapshot verified all 66 books, both roster orders, chapter ranges and the Hebron sequence. 580 matched, 2,134 held, 2,120 unassigned. Dashboard links merged in bentlema/terraform#103. Local Python tests await workspace recovery. No deployment or approval changes.
