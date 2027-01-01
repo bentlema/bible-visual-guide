@@ -1,5 +1,28 @@
 # A queue for each step of image production
 
+## Family tree and typed asset relationships · December 31, 2026
+
+The authenticated viewer starts with Samson’s family in Judges 13:2, 24. Each thumbnail opens the stable character entry with its version selectors and history. Back to family tree restores focus. Compare family keeps the previous three-entry view. Only this family has curated kinship links so far.
+
+Use a relationship with a typed source ID, relationship type, typed target ID and evidence. Store each fact once and traverse it in either direction. Keep identity independent of a preferred portrait. A spouse link is symmetric. Parent links run from parent to child. Project depicts from each visible portrait to its character and revision_of from a newer version to its adjacent predecessor within the same series. No links grant access or change approval.
+
+For future asset classes, define the allowed endpoints and evidence before ingestion. Reserve appears_in for person to scene and uses_portrait for scene to exact portrait version. Index both directions when scenes arrive. Preserve historical pins on regeneration. Leave unknown connections absent and record disputed relationships separately.
+
+Diagram review — Traced the owner session through the same protected inventory and portrait routes. Lambda projects the relationships and makes thumbnails after digest verification. The existing renderer, archive and operations SVGs remain accurate because no services, IAM grants, queue flows or publication paths changed.
+
+```mermaid
+flowchart TD
+  I[Verified inventory] --> L[Typed relationships]
+  J[Judges 13] --> L
+  L --> T[Family tree]
+  P[Verified preferred image] --> H[Private thumbnail]
+  H --> T
+  T --> E[Character entry]
+  E --> V[Revision history]
+```
+
+[Private viewer implementation](https://github.com/bentlema/terraform/tree/d7e0a87b666d557cc927ca98e80627cf9dea20c7/aws/portrait-dashboard) · [Dashboard roadmap](https://github.com/bentlema/bible-visual-guide/issues/73)
+
 ## Portrait comparisons · December 31, 2026
 
 The owner dashboard compares versions within each character, life stage and portrait slot. Two independent selectors default to the earliest available and preferred versions. Expand Revision history for the decision and authority, or filter the archive to Multiple versions. The reader checks the current catalog for every image request. A historical version never grants approval.
