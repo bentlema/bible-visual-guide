@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,943 reviewed section anchors with 2,446 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,947 reviewed section anchors with 2,475 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -523,3 +523,9 @@ The first feeding leaves twelve baskets and the second seven. Keep the lad and b
 Compare the teaching about honouring parents with Exodus 20 and 21 and Isaiah 29. Preserve Peter’s request in Matthew and the group question in Mark. The daughter’s bed belongs to Mark’s account. [Graph #231](https://github.com/bentlema/terraform/pull/231) merged. Live deployment remains unverified.
 
 Local checks covered 31,102 verses in 4,834 sections and 50 navigation directions for 25 new links. No cast, approval or rendering changes.
+
+## Peter’s confession and the descent from the mountain
+
+Compare Peter’s three answers and keep the two rebukes in Matthew and Mark distinct. Preserve the six days in Matthew and Mark and the approximate eight days in Luke. Luke specifies the subject of the conversation with Moses and Elias and describes the restored boy as an only child. Mark records his father’s tearful request. The prediction of betrayal in Luke 9:44 parallels part of the following sections in Matthew and Mark.
+
+[Graph #232](https://github.com/bentlema/terraform/pull/232) merged. Live deployment remains unverified. Local checks covered 31,102 verses in 4,834 sections and 58 navigation directions for 29 new links. No cast, approval or rendering changes.
