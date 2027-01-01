@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Separate Esther’s adoption and descent in the Shushan accounts · December 31, 2026
+
+The [section register](../section-review/README.md) adds 39 drafts across all 167 verses of Esther. Adding these to the previous audited register gives 1,434 drafts, 346 chapters and 10,124 verses across Leviticus through Esther. [Reader PR 44](https://github.com/bentlema/terraform/pull/44) merged 84 cited links covering 41 people. The executor disconnected. Verified the exact KJV PCE digest, the versioned inventory digest, ordered verse coverage, cast identifiers and graph endpoints in memory. Local Python audit and private browser fixture reruns remain outstanding. No production writes, renders or approvals. Continue with Job.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Nehemiah and prioritize sections with matching portraits · December 31, 2026
 
 The [section register](../section-review/README.md) adds 74 drafts across 406 verses and thirteen chapters, four portrait studies and five proposed links. From Leviticus through Nehemiah, 1,395 drafts cover 336 chapters and 9,957 verses. The reader snapshot yields 173 drafts with matching named cast, 410 with no individual tokens and 812 with tracked holds. Eight coverage tests and four numeral tests passed. The Ezra comparison reproduced exactly. [Reader PR 43](https://github.com/bentlema/terraform/pull/43) merged 223 cited links and 270 selectable entries. Deployment awaits Terraform adoption. No renders, approvals or production writes. Continue with Esther.

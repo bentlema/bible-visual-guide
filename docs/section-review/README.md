@@ -1,5 +1,15 @@
 # Section review through Revelation
 
+## Esther · Editorial checkpoint
+
+[39 drafts](esther.txt) cover chapters 1–10. Thirty-six have tracked holds and three have no individual cast. No current reader approval is inferred. The versioned roster contained 41 provisional Esther entries. The [review file](family-review.json) adds one alternate study, one identity hold and one proposal. Rerun the full offline audit with the reader snapshot on reconnection. The earlier 173 review candidates remain a prior snapshot count.
+
+- In 2:5–7,15 preserve the Shushan line from Kish to Shimei to Jair to Mordecai without joining it to Saul’s family. Leave the antecedent of 2:6 open. Do not merge the man of Ezra 2:2 and Nehemiah 7:7 by name alone.
+- Esther and Hadassah share one identity. Abihail is her father and Mordecai’s uncle. The mother is unnamed. Keep Mordecai’s cousin and adoptive roles apart from immediate parenthood. The text does not specify which of Mordecai’s parents was related to Abihail.
+- Treat Bigthan and Bigthana as the same conspirator alongside Teresh in 2:21–23 and 6:2. Keep Bigtha in 1:10 separate. Hold Harbona and Harbonah for comparison before commissioning any second likeness. Keep Ahasuerus distinct from unverified Persian court parallels.
+- Preserve the ten sons in 9:7–10 under Haman. Zeresh is his wife. No stated maternal link or automatic ancestry from Agag is added. Preserve the distinction between the report at Shushan and the provincial account, the two dates of rest, and the confirmation by Esther and Mordecai.
+- Next treat the descriptions in Job’s speeches as the respective speakers’ words. Keep example figures and metaphors separate from narrative participants.
+
 ## Nehemiah · Editorial checkpoint
 
 [74 drafts](nehemiah.txt) cover all 406 verses once, including 48 sections with tracked holds and ten involving pending portrait studies. The [review file](family-review.json) has 80 studies and 148 proposed links. Another 853 chapters remain outside the register including Genesis and Exodus.
