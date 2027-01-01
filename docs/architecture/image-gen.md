@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Witnesses at the cross and burial · January 1, 2027
+
+Joseph requests the body in all four accounts. Mark describes Pilate checking with the centurion. John describes Nicodemus bringing spices and recalls his visit by night. Luke leaves the women unnamed at the burial. Matthew’s other Mary remains unnamed beyond that wording. Preserve the uncertain identification of Salome with the mother of Zebedee’s sons.
+
+[Graph #243](https://github.com/bentlema/terraform/pull/243) merged. Live deployment remains unverified. Checked 31,102 verse addresses across 4,834 sections and all 2,723 link pairs for duplicates and missing endpoints. Added 19 links. Four burial cast checks passed in memory. Local reader interaction tests unavailable during executor outage. No approval or rendering changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Pilate, Herod and the request for Barabbas · January 1, 2027
 
 Keep Pilate’s wife and her warning in Matthew and the referral to Herod in Luke. Jesus answers Pilate but remains silent before Herod. John names Barabbas in the request and calls him a robber. The other three accounts narrate his release. Preserve the hearing as recollection in Acts 3 and Acts 13. Compare Acts 1 and Matthew 27 on the field without adding a sequence to reconcile them.
