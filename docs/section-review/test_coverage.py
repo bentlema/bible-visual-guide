@@ -1360,6 +1360,24 @@ class CanonTests(unittest.TestCase):
             ["Luke 22:7-13","recalls","Exodus 12:1-14"],
         ):
             self.assertIn(expected, links)
+        for expected in (
+            ["Matthew 26:26-30","continues","Matthew 26:17-25"],
+            ["Matthew 26:31-35","continues","Matthew 26:26-30"],
+            ["Matthew 26:36-46","continues","Matthew 26:31-35"],
+            ["Mark 14:27-31","continues","Mark 14:17-26"],
+            ["Mark 14:32-42","continues","Mark 14:27-31"],
+            ["Luke 22:24-30","continues","Luke 22:14-23"],
+            ["Luke 22:31-38","continues","Luke 22:24-30"],
+            ["Luke 22:39-46","continues","Luke 22:31-38"],
+            ["John 13:1-11","continues","John 12:44-50"],
+            ["John 13:12-20","continues","John 13:1-11"],
+            ["John 13:21-30","continues","John 13:12-20"],
+            ["John 13:31-38","continues","John 13:21-30"],
+            ["John 14:1-7","continues","John 13:31-38"],
+            ["Luke 22:31-38","recalls","Luke 9:1-9"],
+        ):
+            self.assertIn(expected, links)
+        self.assertIn(["Luke 22:31-38", "recalls", "Luke 10:1-12"], links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
         for earlier, later in zip(esther, esther[1:]):
             self.assertIn([later, "continues", earlier], links)

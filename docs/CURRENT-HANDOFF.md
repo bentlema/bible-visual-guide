@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Preparing the room and sharing the supper · January 1, 2027
+
+Only Luke names Peter and John as the disciples sent ahead. Preserve the cup divided among the apostles before the bread and the cup after supper in Luke. Mark specifies two cockcrows in the warning to Peter. John distinguishes Peter’s signal from the question asked by the disciple Jesus loved.
+
+Compare Luke 22:35 with the mission of the Twelve in Luke 9 and the wording about purse, scrip and shoes in Luke 10. These links do not identify the Twelve with the seventy.
+
+[Graph #239](https://github.com/bentlema/terraform/pull/239) merged. Live deployment remains unverified. Checked 31,102 verse addresses across 4,834 sections and all 2,638 link pairs for duplicates and missing endpoints. Added 15 links. Local reader interaction tests unavailable during executor outage. No approval or rendering changes.
+
 ## The talents, Bethany and Passover preparations · January 1, 2027
 
 Keep the three reports of talents separate from Luke’s pounds. Preserve the unnamed woman in Matthew and Mark, Mary in John and the unnamed woman at the Pharisee’s table in Luke. John gives three hundred pence and Mark more than three hundred. The comparisons with Deuteronomy 15 concern the poor and establish no personal identity. Only Luke names Peter and John as the two sent to prepare the meal.
