@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Royal household review](portrait-audit.md#royal-households-and-public-offices) covers eleven scene drafts. Recorded links total 6,129 after Terraform #154. Review 204 matching-citation pairs within the 540 remaining candidates. Repeat the Python projection on reconnection.
+
 [Household register review](portrait-audit.md#first-chronicles-household-registers) updates ten scene drafts. Terraform #153 brings the recorded total to 5,922. Of 747 shared-parent candidates, 247 carry identical evidence. Repeat the Python projection when the executor reconnects.
 
 [Branch review](portrait-audit.md#genesis-and-chronicles-branch-review) covers eight scenes. Recheck the Python projection when the workspace reconnects. Of 909 remaining shared-parent candidate pairs, 409 have matching evidence strings.
