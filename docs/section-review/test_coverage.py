@@ -30,6 +30,24 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_saul_sons_in_register_and_battle_order(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        holds = review.stage_holds(data, ids, {(p["id"], p["stage"]) for p in data["proposals"]})
+        jonathan, abinadab, malchishua = [
+            "1-samuel/" + name + "-son-of-saul" for name in ("jonathan", "abinadab", "melchishua")]
+        for book, span in (("1-samuel", "31:1-7"), ("1-chronicles", "10:1-7"),
+                           ("1-chronicles", "8:29-34"), ("1-chronicles", "9:35-44")):
+            lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            row, = [line for line in lines if line.startswith(span + " ")]
+            chapter = int(span.split(":")[0])
+            names = row.split(" | ")[0].split()[1:]
+            cast, pending = review.export_cast(book, chapter, names, ids, holds)
+            order = ([jonathan, malchishua, abinadab] if chapter in (8, 9)
+                     else [jonathan, abinadab, malchishua])
+            self.assertEqual([person for person in cast if person in order], order)
+            self.assertEqual(pending[abinadab], ["adult"])
+
     def test_benhadad_retreat_keeps_review_and_separate_damascus_record(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}
