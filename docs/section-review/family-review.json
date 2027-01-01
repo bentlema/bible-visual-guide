@@ -1245,6 +1245,26 @@
       ],
       "decision": "Separate age study for the existing person. Check approved variants before rendering. Features and dress are illustrative.",
       "prompt": "Keep Joseph’s approved eye spacing and cheekbones recognizable at a hundred and ten. Model a gaunt face with fine folds at the temples, sparse pale hair and a steady, deliberate gaze. Use a simple linen shoulder wrap in muted ivory against a warm grey shadow. Fully clothed single head-and-shoulders portrait, rich transparent watercolor and fine engraved pen contours on warm ivory paper. No text or props."
+    },
+    {
+      "id": "1-kings/chalcol",
+      "name": "Chalcol in the wisdom comparison",
+      "stage": "adult",
+      "evidence": [
+        "1 Kings 4:31"
+      ],
+      "decision": "Compare Calcol in 1 Chronicles 2:6. Hold separately as a Kings occurrence pending the identity review.",
+      "prompt": "An adult man with a gently tapering face, softly squared chin and a short, dense beard. Dark wavy hair recedes slightly at the temples. Give him an attentive, relaxed expression, a sand-coloured linen tunic and a narrow madder-red woven border. Single fully clothed subject, frontal head and shoulders at eye level, looking into the camera. Rich watercolor with fine engraved ink on warm ivory paper. Quiet background, no lettering, insignia or props. Age, appearance and clothing are artistic choices."
+    },
+    {
+      "id": "1-kings/mahol",
+      "name": "Mahol in the wisdom comparison",
+      "stage": "adult",
+      "evidence": [
+        "1 Kings 4:31"
+      ],
+      "decision": "Tentative personal reading only. Review the scope and meaning of the sons formula before creating a person or assigning any parent or clan relationship.",
+      "prompt": "If the personal reading is retained, depict a mature adult with a broad brow, deep brown eyes, a full beard greying at the sides and a warm umber mantle over unbleached linen. Rest the mouth in a thoughtful, unforced expression. Single fully clothed subject, frontal head and shoulders at eye level, looking into the camera. Rich watercolor with fine engraved ink on warm ivory paper. Quiet background, no lettering, insignia or props. Age, appearance and clothing are artistic choices."
     }
   ],
   "people": {
@@ -2604,7 +2624,10 @@
     "GershomEx": "exodus/gershom",
     "EliezerSonOfMosesEx": "exodus/eliezer-son-of-moses",
     "BezaleelEx": "exodus/bezaleel",
-    "AholiabEx": "exodus/aholiab"
+    "AholiabEx": "exodus/aholiab",
+    "ChalcolWise": "1-kings/chalcol",
+    "MaholKings": "1-kings/mahol",
+    "DardaWise": "1-kings/darda"
   },
   "columns": [
     "subject",
@@ -3608,6 +3631,12 @@
       "questioned",
       "JesusChristMt",
       "John 14:22"
+    ],
+    [
+      "Solomon",
+      "compared_in_wisdom_to",
+      "ChalcolWise",
+      "1 Kings 4:31"
     ]
   ],
   "scene_reviews": {
@@ -4344,6 +4373,30 @@
       ],
       "action": "hold",
       "reason": "Common office and close name favour reuse. No explicit reidentification among the seven."
+    },
+    {
+      "person": "ChalcolWise",
+      "candidate": "CalcolC",
+      "keep": [
+        "1 Kings 4:31"
+      ],
+      "review": [
+        "1 Chronicles 2:6"
+      ],
+      "action": "hold",
+      "reason": "The sequence of names suggests a parallel. Retain the KJV spellings and separate anchors until the references to Mahol and Zerah are reconciled."
+    },
+    {
+      "person": "DardaWise",
+      "candidate": "DaraJudah",
+      "keep": [
+        "1 Kings 4:31"
+      ],
+      "review": [
+        "1 Chronicles 2:6"
+      ],
+      "action": "hold",
+      "reason": "The sequence of names suggests a parallel. Retain the KJV spellings and separate anchors until the references to Mahol and Zerah are reconciled."
     }
   ]
 }

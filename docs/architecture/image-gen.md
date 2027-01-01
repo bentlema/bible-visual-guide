@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review 1 Kings and preserve Chalcol and Mahol as held studies · January 1, 2027
+
+[Court and wisdom review](../section-review/1-kings-review.md) checks 145 anchors, twelve officers and five identity questions. Preserve separate KJV spellings across 1 Kings 4:31 and 1 Chronicles 2:6. The proposal register now contains 117 studies and 167 links. Of those links, 70 match reader source and 97 depend on 55 proposed IDs. Mahol is a conditional study only. No live roster, media or approval changes.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Verify all 26 paternal exclusions against the full portrait register · January 1, 2027
 
 [Reconciled parent comparison](../section-review/parent-graph.md) applies reader PRs 70 and 71 and the corrected Joiakim reference. Seven uncertain identifications, ten father formulas and nine unsupported matches remain outside paternal inheritance. Full edition regression checks the 26 IDs, review reasons, omitted parent and stage references, and both priestly Joiakim anchors. Preserve all original records. Continue contextual review in 1 Kings.
