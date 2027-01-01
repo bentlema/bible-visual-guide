@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Romans greetings and section review · December 31, 2026
+
+Romans adds 80 drafts across 16 chapters and 433 ordered KJV verses. The [section register](../section-review/README.md) now spans Leviticus through Romans, 43 books, 972 chapters, 25,618 verses and 3,713 drafts. Of these 205 have matching selected portraits, 1,900 have tracked holds and 1,608 have no assigned portrait. Matches require scene review. [Reader PR 58](https://github.com/bentlema/terraform/pull/58) merged 44 links across 34 entries. Browser and local Python checks and live rollout pending. No portrait approvals or rendering changes.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Acts in 138 sections and preserve character continuity across retellings · December 31, 2026
 
 The [section register](../section-review/README.md) covers 42 books from Leviticus through Acts with 3,633 drafts, 956 chapters and 25,185 verses. Verified all 1,007 Acts references in order in memory. Three drafts match the approved portrait projection, 130 carry holds and five have no assigned portrait. Six stage studies remain proposals. [Reader PR 57](https://github.com/bentlema/terraform/pull/57) merged after all checks. Deployment and a local Python rerun remain pending. No new renders or approvals.
