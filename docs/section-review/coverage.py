@@ -73,7 +73,7 @@ def require(condition, detail):
 
 def check_family(chapters, people):
     review = json.loads((HERE / 'family-review.json').read_text(encoding='utf8'))
-    codes = {'Joshua': 'Jos', 'Exodus': 'Ex', '1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
+    codes = {'Judges': 'Jg', 'Joshua': 'Jos', 'Exodus': 'Ex', '1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
 
     def citation(ref):
         book, loc = ref.rsplit(' ', 1)
@@ -113,7 +113,32 @@ def check_family(chapters, people):
     return ids, holds
 
 
-def audit(pce, inventory):
+def approved_people(people, snapshot):
+    """Use the authenticated reader's projection when supplied, never a stale row label."""
+    if snapshot is None:
+        print('Historical inventory only. Preferred revisions have not been checked.')
+        return {key for key, row in people.items() if row['state'] == 'approved'
+                and any(p['decision'] == 'approved' for p in row['portraits'])}
+    rows = json.loads(snapshot.read_text(encoding='utf8'))['rows']
+    require(len(rows) == len(people) and {r['id'] for r in rows} == set(people), 'roster mismatch')
+    selected = set()
+    for row in rows:
+        key = row['id']
+        slots = set()
+        for item in row['history']:
+            if not item['current']:
+                continue
+            slot = item['stage'], item['slot']
+            require(item['status'] == 'approved' and item['id'].startswith(key + '/portraits/')
+                    and item['id'] in row['images'] and slot not in slots, (key, slot))
+            slots.add(slot)
+            if item['slot'] == 'primary':
+                selected.add(key)
+    print(len(selected), 'people with a current approved primary portrait')
+    return selected
+
+
+def audit(pce, inventory, snapshot=None):
     raw = pce.read_bytes()
     require(hashlib.sha256(raw).hexdigest() ==
             'ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5', 'PCE')
@@ -137,9 +162,10 @@ def audit(pce, inventory):
             require(front['prompt'].strip() and hashlib.sha256(front['prompt'].encode()).hexdigest()
                     == front['prompt_sha256'], key)
             prompts += 1
+    approved = approved_people(people, snapshot)
     ids, holds = check_family(chapters, people)
     print(len(people), 'people', prompts, 'frontal checksums', dict(states))
-    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('2Sa', '2-samuel', 3)]:
+    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('2Sa', '2-samuel', 4)]:
         expected = [(ch, v) for ch in range(1, end+1) for v in chapters[book, ch]]
         actual = []
         cast = set()
@@ -159,16 +185,15 @@ def audit(pce, inventory):
                     stage_review.add(ref)
                     if ids[name] not in people:
                         continue
-                person = people[ids[name]]
+                require(ids[name] in people, name)
                 cast.add(name)
-                if book != '2Sa':
-                    require(person['state'] == 'approved' and any(
-                        p['decision'] == 'approved' for p in person['portraits']), name)
+                if book in ('Le', 'Nu', 'De', 'Jos'):
+                    require(ids[name] in approved, name)
         require(actual == expected, slug)
         print(slug, len(scenes), 'drafts', len(actual), 'verses',
               len(stage_review), 'sections with portrait studies pending',
-              sorted(n for n in cast if people[ids[n]]['state'] != 'approved'), 'awaiting approval')
+              sorted(n for n in cast if ids[n] not in approved), 'awaiting approval')
 
 
 if __name__ == '__main__':
-    audit(Path(sys.argv[1]), Path(sys.argv[2]))
+    audit(*map(Path, sys.argv[1:]))

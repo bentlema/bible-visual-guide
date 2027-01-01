@@ -1,5 +1,19 @@
 # Section review through Revelation
 
+## Judges and 2 Samuel 4
+
+[Judges](judges.txt) covers all 618 verses in 83 drafts. [2 Samuel](2-samuel.txt) now covers 110 verses in 26 drafts. Run `python3 docs/section-review/coverage.py source/data/TEXT-PCE.txt /path/to/private/bible.json /path/to/private/bible-review.json` with the full reader projection for the matching roster. Run `python3 docs/section-review/test_coverage.py` for six synthetic tests. Without the third path only historical decisions are evaluated. Keep both private inputs out of Git. The count is a snapshot and does not prove current object availability.
+
+612 people have at least one current approved primary in this snapshot. Samson's adult v002 has owner approval even though his original is escalated. All three family thumbnails use v002. Do not use that likeness as an infant or assume the same hair and eyes after capture. Keep newborn and captivity studies separate. Eight Judges sections have explicit study holds. Twelve other named cast tokens lack a preferred primary. These categories can overlap. Do not release scenes on the basis of a count.
+
+[Judges graph](https://github.com/bentlema/terraform/blob/2ba2f44c64f91528a64e629a643760391dbc7e5e/aws/portrait-dashboard/judges.txt) and the three existing family edges cover 68 of 71 Judges rows. Adonibezek, the man of Luz and the prophet in 6:8–10 need group or scene links. Preserve the man of Luz in 1:22–26, the prophet in 6:1–10 and Adonibezek in 1:1–7. Retain the Joshua readings for Caleb's brother. Judges 7:1 makes Jerubbaal explicit. 4:11 states descent without specifying one generation. Do not collapse the two Jabins, the two Jairs, or Gilead father of Jephthah with an earlier namesake. Separate the blow of the woman of Thebez from the armourbearer's later act. Preserve the uncertainty over Jephthah's vow without inventing a depicted outcome.
+
+The [proposal register](family-review.json) keeps Gera named with Ehud distinct from possible namesakes in Genesis 46:21 and 1 Chronicles 8:3–7. The unnamed Levite goes with Dan in Judges 18:18–27 and Jonathan's priestly line immediately follows in 18:30–31. Continuity supports a possible identification, but no explicit naming of the traveller resolves it. Retain the question. Do not import Moses as grandfather in place of the KJV Manasseh or equate this man to the Levite in 19:1. The Timnite wife's younger sister and the host's daughter receive separate proposed profiles. No marriage of the younger sister to Samson is recorded. Avoid visualising abuse in chapters 19–21.
+
+2 Samuel 4:2–9 names Baanah and Rechab as brothers and sons of Rimmon. Mephibosheth was five at the earlier news from Jezreel, so the study is separate from his adult likeness. Jonathan and the next generation Micha in 2 Samuel 9:12 support comparison with Meribbaal and Micah in 1 Chronicles 8:34 and 9:40. Retain the alias for review, excluding any automatic merge with Rizpah's son in 2 Samuel 21:8.
+
+Next are Ruth and 2 Samuel 5. No funding, votes, deployment or production publication occurred.
+
 ## Joshua and 2 Samuel 3
 
 [Joshua](joshua.txt) covers chapters 1–24. The [supplement](family-review.json) distinguishes approved people from the likeness needed at the time depicted. The reader contains young Joshua from Exodus and adult Caleb from Numbers. Joshua 13:1 and 23:1 call Joshua old. His age at death in 24:29 does not determine his age at the crossing. Caleb gives his own ages of forty and eighty-five in 14:7–11. Compare his adult study for the earlier recollection. The new scene rules flag 49 sections. No automatic release of any other section follows. The two unnamed young scouts recur in 2:1–24 and 6:22–23. A and B are continuity labels only. The captain in 5:13–15 remains owner review only. Preserve his title without selecting a theological identification.

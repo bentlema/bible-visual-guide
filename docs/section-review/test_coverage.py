@@ -1,0 +1,54 @@
+"""Synthetic revision checks. No credentials or private records required."""
+from importlib.util import module_from_spec, spec_from_file_location
+import json
+from pathlib import Path
+import unittest
+from unittest.mock import Mock
+
+spec = spec_from_file_location('section_review', Path(__file__).with_name('coverage.py'))
+review = module_from_spec(spec)
+spec.loader.exec_module(review)
+
+
+class RevisionTests(unittest.TestCase):
+    def setUp(self):
+        self.key = 'judges/samson'
+        self.people = {self.key: {'state': 'escalated', 'portraits': []}}
+        self.v2 = dict(id=self.key + '/portraits/adult/primary/v002',
+                       stage='adult', slot='primary', current=True, status='approved')
+        self.row = dict(id=self.key, images=[self.v2['id']], history=[
+            dict(self.v2, current=False, status='escalated', id=self.v2['id'][:-1] + '1'), self.v2])
+
+    def selected(self):
+        source = Mock()
+        source.read_text.return_value = json.dumps(dict(rows=[self.row]))
+        return review.approved_people(self.people, source)
+
+    def test_superseded_hold(self):
+        self.assertEqual(self.selected(), {self.key})
+        self.assertEqual(self.people[self.key]['state'], 'escalated')
+
+    def test_current_must_be_approved(self):
+        self.v2['status'] = 'escalated'
+        self.assertRaises(ValueError, self.selected)
+
+    def test_two_current_in_same_slot(self):
+        self.row['history'].append(self.v2.copy())
+        self.assertRaises(ValueError, self.selected)
+
+    def test_wrong_person(self):
+        self.v2['id'] = 'judges/manoah/portraits/adult/primary/v002'
+        self.row['images'] = [self.v2['id']]
+        self.assertRaises(ValueError, self.selected)
+
+    def test_missing_image(self):
+        self.row['images'] = []
+        self.assertRaises(ValueError, self.selected)
+
+    def test_roster_mismatch(self):
+        self.people['judges/manoah'] = {}
+        self.assertRaises(ValueError, self.selected)
+
+
+if __name__ == '__main__':
+    unittest.main()
