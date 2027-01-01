@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Household review](portrait-audit.md) tracks separate citations for 122 additional holds alongside 55 shared-citation holds. Review all 177 before promoting uncertain links.
+
 [Family comparison](portrait-audit.md) separates Job’s households in time and preserves the readings Mahalath and Bashemath.
 
 [Household evidence](portrait-audit.md) connects 21 pairs and explains the Kish and Ner question. Ten scene descriptions across eight books retain their cast IDs and verse ranges.

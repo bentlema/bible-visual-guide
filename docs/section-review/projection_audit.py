@@ -18,7 +18,11 @@ def hold_index(register):
             pair = tuple(sorted((a, b)))
             if a == b or pair in index:
                 raise ValueError("invalid or repeated sibling hold")
-            index[pair] = (group["parent"], group["evidence"])
+            evidence = group["evidence"]
+            refs = tuple(evidence.get(k) for k in pair) if isinstance(evidence, dict) else (evidence, evidence)
+            if not all(isinstance(ref, str) and ref.strip() for ref in refs):
+                raise ValueError("missing sibling hold evidence")
+            index[pair] = (group["parent"], *refs)
     return index
 
 
@@ -59,14 +63,14 @@ def sibling_review(edges, holds=None):
             candidates.add((a, b))
             if family[a] and family[a] == family[b]:
                 same.add((a, b))
-                if holds is not None and holds.get((a, b)) == (parent, family[a]):
-                    reviewed.add((a, b))
+            if holds is not None and holds.get((a, b)) == (parent, family[a], family[b]):
+                reviewed.add((a, b))
 
     result = dict(shared_parent_candidates=len(candidates), same_evidence=len(same),
                 pairs=len(pairs), repeated_pairs=sum(n > 1 for n in pairs.values()),
                 parent_chain_overlap=sum(reaches(a, b) or reaches(b, a) for a, b in pairs))
     if holds is not None:
-        result.update(reviewed_holds=len(reviewed), new_same_evidence=len(same - reviewed),
+        result.update(reviewed_holds=len(reviewed), unreviewed_pairs=len(candidates - reviewed), new_same_evidence=len(same - reviewed),
                       stale_holds=len(holds.keys() - reviewed))
     return result
 
