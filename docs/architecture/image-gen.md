@@ -1,5 +1,15 @@
 # A queue for each step of image production
 
+## Jonah and the sign of Jonas · January 1, 2027
+
+Read all nine Jonah sections in order. Keep the sailors’ sacrifice and vows before the great fish in Jonah 1:15–17. The people proclaim a fast before the king rises in 3:5–6. Leave the closing question unanswered.
+
+Matthew 12:40 uses whale where Jonah 1:17 uses great fish. Preserve each reading. Matthew puts Nineveh before the queen and follows the swept house with the return of the spirit and seven others. Luke 11:31–32 puts the queen first. Compare the queen’s visit with Kings and Chronicles without staging her in the crowd. Matthew 16:4 names the sign without retelling it.
+
+[Dashboard graph #217](https://github.com/bentlema/terraform/pull/217) records Solomon answering the queen and Jesus answering the woman in the crowd. Live deployment remains unverified. Seven scene drafts revised, 20 links added and all 40 new directions tested in the reader simulation. No casting or approval changes.
+
+Diagram review — Existing links and reader controls support the changes. No production services, queues or permissions changed.
+
 ## The two royal writings in Esther · January 1, 2027
 
 Read all 39 sections in sequence. Compare the two calls for scribes on 13 Nisan and 23 Sivan with the common date of 13 Adar (Esther 3:7,12–13 and 8:8–12). The second writing authorizes defence while the first remains sealed. Compare the record read in chapter 6 with 2:19–23. Retain Bigthan and Bigthana in their respective passages.
