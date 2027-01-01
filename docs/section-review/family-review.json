@@ -2483,7 +2483,8 @@
     "AmramHeb": "exodus/amram",
     "JochebedHeb": "exodus/jochebed",
     "IsaacElderHeb": "genesis/isaac",
-    "JosephElderHeb": "genesis/joseph"
+    "JosephElderHeb": "genesis/joseph",
+    "LotPet": "genesis/lot"
   },
   "columns": [
     "subject",
