@@ -166,7 +166,8 @@ def check_genesis_ranges(scenes):
         require(scene['id'] == f'genesis-{chapter:03d}-v{start:03d}-v{end:03d}', scene['id'])
 
 
-def audit(pce, inventory, snapshot=None):
+def audit(pce, inventory, snapshot=None, export=None):
+    books = {}
     raw = pce.read_bytes()
     require(hashlib.sha256(raw).hexdigest() ==
             'ff6be20054adb077ab4e3ba27268a81ad9bf17fed02009393f5ce237f9c424e5', 'PCE')
@@ -209,6 +210,8 @@ def audit(pce, inventory, snapshot=None):
             check_genesis_ranges(scenes)
         review_required = set()
         matches = []
+        title = slug.replace('-', ' ').title().replace('Of Solomon', 'of Solomon')
+        books[title] = []
         for line in scenes:
             head, brief = line.split(' | ', 1)
             ref, *names = head.split()
@@ -230,6 +233,11 @@ def audit(pce, inventory, snapshot=None):
                     review_required.add(ref)
                 if book in ('Le', 'Nu', 'De', 'Jos'):
                     require(ids[name] in approved, name)
+            if export is not None:
+                assigned = [] if names == ['-'] else names
+                books[title].append([int(chapter), int(first), int(last or first), brief,
+                                     list(dict.fromkeys(ids[n] for n in assigned)),
+                                     [ids[n] for n in assigned if (slug, int(chapter), n) in holds]])
             group = review_group(names, ref in stage_review or ref in review_required)
             totals[group] += 1
             if group == 'cast_match':
@@ -259,6 +267,10 @@ def audit(pce, inventory, snapshot=None):
           'historical inventory' if snapshot is None else 'reader snapshot',
           'and', totals['unassigned'], 'without individual cast tokens.')
     print('Outside this register:', len(chapters) - len(covered), 'chapters,', remaining, 'verses.')
+    if export is not None:
+        require(snapshot is not None and len(books) == 66, 'export requires full audit')
+        with export.open('x', encoding='utf8') as out:
+            json.dump({'schema': 1, 'books': books}, out, ensure_ascii=False, separators=(',', ':'))
     return totals
 
 

@@ -1,5 +1,11 @@
 # Section review through Revelation
 
+## Private reader export
+
+Run `python docs/section-review/coverage.py PCE INVENTORY SNAPSHOT /private/path/scene-register.json` with the pinned PCE, Bible inventory, authenticated reader snapshot and a new output path outside the repository. The optional fourth argument creates the export only after validation. Existing files are protected by exclusive creation. Keep the export private and out of Git. Pass its path to the reader build in [Terraform PR 68](https://github.com/bentlema/terraform/pull/68).
+
+Each book contains ordered rows of chapter, first and last verse, draft, assigned character IDs and the subset requiring stage review. No stage approval or release is implied. Verify Whole Bible → Scene drafts → Judges → 13 → Samson, then Scenes with this character. Expect four chapter drafts and thirteen current Samson assignments across all books, including Hebrews 11:32. Distinguish the infant study from the current adult primary. Verify that a signed-out inventory request cannot retrieve the register.
+
 ## All 66 books · First complete draft register
 
 [Canonical audit by book](canonical-audit.md) · [Exodus drafts](exodus.txt) · [Opening artwork crosswalk](exodus-crosswalk.md)
