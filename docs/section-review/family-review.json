@@ -2676,6 +2676,40 @@
       ],
       "decision": "Preserve the later Gershom selection. Use the newborn study for the birth and naming only. Keep the unrelated Judges 18 question separate.",
       "prompt": "Paint a single newborn resting in a securely folded plain linen swaddle, head supported, face turned gently forward. Soft dark hair, rounded cheeks and a small relaxed mouth. Suggest the brows of Moses and the nose of Zipporah without adult proportions. Rich transparent watercolor over delicate engraved pen on warm ivory. No text, border or objects. Features and cloth are illustrative."
+    },
+    {
+      "id": "nehemiah/ziha-at-ophel",
+      "name": "Ziha overseeing the Nethinims at Ophel",
+      "stage": "adult",
+      "evidence": [
+        "Nehemiah 11:21",
+        "Ezra 2:43",
+        "Nehemiah 7:46"
+      ],
+      "decision": "The return lists give children of Ziha. Keep their heading separate from the man serving with Gispa.",
+      "prompt": "An adult supervisor in Jerusalem with a broad forehead, wide-set dark eyes and a short squared beard. A faded madder mantle folds over a plain linen tunic. Give him an attentive expression and a slight asymmetry to the brows. Single fully clothed adult, frontal head and shoulders at eye level, rich watercolor over fine engraved ink on warm ivory, plain background, no lettering. Age, features and clothing are editorial design choices."
+    },
+    {
+      "id": "isaiah/tartan-at-ashdod",
+      "name": "Tartan sent to Ashdod",
+      "stage": "adult",
+      "evidence": [
+        "Isaiah 20:1",
+        "2 Kings 18:17"
+      ],
+      "decision": "Use the Ashdod assignment under Sargon. The Jerusalem account names a different sender and destination. Do not assume the same individual or assert two different men.",
+      "prompt": "An adult Assyrian officer with an angular jaw, deep-set eyes and a layered curled beard. Dark curls lie under a simple cloth band. A narrow geometric border trims a deep blue wool shoulder wrap. Keep his gaze steady and omit royal insignia. Single fully clothed adult, frontal head and shoulders at eye level, rich watercolor over fine engraved ink on warm ivory, plain background, no lettering. Age, features and clothing are editorial design choices."
+    },
+    {
+      "id": "2-chronicles/jehiel-overseer-of-offerings",
+      "name": "Jehiel under Cononiah and Shimei",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 31:12-13",
+        "2 Chronicles 29:14"
+      ],
+      "decision": "Retain the first of the ten overseers. Do not transfer the likeness of the son of Heman in the cleansing account on the name alone.",
+      "prompt": "An adult Levite with a long oval face, softly arched brows and a neat dark beard touched with grey at the chin. A muted olive outer cloth lies over an undyed tunic. Quiet, concentrated expression. Omit musical instruments and high-priestly ornaments. Single fully clothed adult, frontal head and shoulders at eye level, rich watercolor over fine engraved ink on warm ivory, plain background, no lettering. Age, features and clothing are editorial design choices."
     }
   ],
   "people": {
@@ -4542,7 +4576,10 @@
     "SisterRiverEx": "exodus/sister-watching-the-ark",
     "GershomNewbornEx": "exodus/gershom",
     "AhimelechSonOfAbiathar": "2-samuel/ahimelech",
-    "JosephWard": "genesis/joseph"
+    "JosephWard": "genesis/joseph",
+    "ZihaOphel": "nehemiah/ziha-at-ophel",
+    "TartanAshdod": "isaiah/tartan-at-ashdod",
+    "JehielStores": "2-chronicles/jehiel-overseer-of-offerings"
   },
   "columns": [
     "subject",
@@ -6174,6 +6211,9 @@
       },
       "Solomon": {
         "8-9": "mature-reign"
+      },
+      "JehielStores": {
+        "31": "adult"
       }
     },
     "ezra": {
@@ -6211,6 +6251,9 @@
       },
       "EliashibChamberN": {
         "13": "adult"
+      },
+      "ZihaOphel": {
+        "11": "adult"
       }
     },
     "esther": {
@@ -6276,6 +6319,9 @@
       },
       "WatchIsa": {
         "21": "adult"
+      },
+      "TartanAshdod": {
+        "20": "adult"
       }
     },
     "jeremiah": {

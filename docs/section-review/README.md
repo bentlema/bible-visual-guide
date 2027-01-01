@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Local assignments](portrait-audit.md) adds three proposed portrait studies. Keep Ophel, Ashdod and storehouse roles separate from similar names elsewhere.
+
 [Cast review](scene-only-roles.md) lists 23 roles without person links. The reader can filter their scenes even without a profile.
 
 [Households and public service](scene-links.md) compares Huldah’s visitors, Zerah’s sons and the service of the Levite in Judges 17.

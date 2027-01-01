@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Add separate portrait studies for Ziha at Ophel, Tartan at Ashdod and Jehiel · January 1, 2027
+
+[Local assignments](../section-review/portrait-audit.md) add three editorial portrait studies with explicit holds. [Relationship update](https://github.com/bentlema/terraform/pull/195) adds six source links. The [index](../section-review/scene-only-roles.md) now covers 21 roles in 32 assignments. All 6,916 chapter returns passed simulation. No production prompts changed, no approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Account for roles with scenes but no person-to-person link · January 1, 2027
 
 [Cast review](../section-review/scene-only-roles.md) covers 23 roles in 34 assignments and tests the index. [Reader](https://github.com/bentlema/terraform/pull/193) supports proposed roles without profiles. All 6,913 returns to chapter context passed an empty-profile simulation. [Graph](https://github.com/bentlema/terraform/pull/194) adds three links. No approvals, rendering or live deployment.
