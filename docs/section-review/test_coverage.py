@@ -605,6 +605,34 @@ class CanonTests(unittest.TestCase):
             ["Hebrews 10:35-39","recalls","Habakkuk 2:1-4"],
         ):
             self.assertIn(expected, links)
+        for expected in (
+            ["Zephaniah 1:7-13","continues","Zephaniah 1:1-6"],
+            ["Zephaniah 1:14-18","continues","Zephaniah 1:7-13"],
+            ["Zephaniah 2:1-3","continues","Zephaniah 1:14-18"],
+            ["Zephaniah 2:4-7","continues","Zephaniah 2:1-3"],
+            ["Zephaniah 2:8-11","continues","Zephaniah 2:4-7"],
+            ["Zephaniah 2:12-15","continues","Zephaniah 2:8-11"],
+            ["Zephaniah 3:1-7","continues","Zephaniah 2:12-15"],
+            ["Zephaniah 3:8-13","continues","Zephaniah 3:1-7"],
+            ["Zephaniah 3:14-20","continues","Zephaniah 3:8-13"],
+            ["Haggai 1:7-11","continues","Haggai 1:1-6"],
+            ["Haggai 1:12-15","continues","Haggai 1:7-11"],
+            ["Haggai 2:1-9","continues","Haggai 1:12-15"],
+            ["Haggai 2:10-19","continues","Haggai 2:1-9"],
+            ["Haggai 2:20-23","continues","Haggai 2:10-19"],
+            ["Zephaniah 2:8-11","recalls","Genesis 19:23-29"],
+            ["Haggai 2:1-9","recalls","Exodus 19:3-6"],
+            ["Ezra 6:13-15","recalls","Ezra 5:1-2"],
+            ["Zephaniah 1:1-6","parallel","2 Kings 23:4-9"],
+            ["Zephaniah 3:14-20","parallel","Micah 4:6-10"],
+            ["Haggai 1:12-15","parallel","Ezra 5:1-2"],
+            ["Haggai 2:1-9","parallel","Ezra 3:10-13"],
+            ["Haggai 2:10-19","parallel","Zechariah 8:9-17"],
+            ["Haggai 2:10-19","parallel","Zechariah 4:8-14"],
+            ["Ezra 6:13-15","parallel","Zechariah 4:8-14"],
+            ["Hebrews 12:25-29","recalls","Haggai 2:1-9"],
+        ):
+            self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
         for earlier, later in zip(esther, esther[1:]):
             self.assertIn([later, "continues", earlier], links)

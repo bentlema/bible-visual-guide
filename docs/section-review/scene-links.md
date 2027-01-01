@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,731 reviewed section anchors with 2,020 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,749 reviewed section anchors with 2,044 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -431,3 +431,11 @@ Follow the seven sections of Nahum and ten of Habakkuk in book order. Keep Ninev
 Habakkuk 1:11 credits the conqueror’s god in his account. Compare the warning in Acts 13 with Habakkuk 1:5. Keep the wording of the vision’s appointed time and the just living by his faith distinct from Hebrews 10:37–38. The comparisons with Joshua and the song at the sea in Habakkuk 3 are reading aids without a claim that the whole prayer narrates either event.
 
 Eleven descriptions revised. Fifteen transitions and nine parallels bring the register to 2,020 links. Simulated focus and scroll passed in all 48 new directions. Cast assignments and approvals are unchanged.
+
+## Zephaniah and Haggai
+
+Trace Zephaniah’s ancestry without a royal title for Hizkiah. Compare the worship of the host of heaven with 2 Kings 23:5 without assigning the prophecy a date within Josiah’s reforms. Keep noon specific to Ashdod and evening to the remnant in Ashkelon.
+
+In Darius’s second year distinguish the first and twenty-fourth days of the sixth month. The next message comes on day twenty-one of month seven. Both messages of the ninth month fall on day twenty-four. Preserve Joshua in Haggai and Jeshua in Ezra. Compare the foundation notices without equating them with completion on the third of Adar in year six. [Graph #222](https://github.com/bentlema/terraform/pull/222) adds evidence to the existing work relationships. Live deployment remains unverified.
+
+Twelve descriptions revised. The reader indexed 4,088 directions and passed all 48 new simulated navigation checks. Cast assignments and approvals are unchanged.

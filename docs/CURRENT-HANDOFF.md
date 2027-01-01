@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Zephaniah and Haggai · January 1, 2027
+
+Trace Zephaniah’s ancestry without a royal title for Hizkiah. Compare the worship of the host of heaven with 2 Kings 23:5 without assigning the prophecy a date within Josiah’s reforms. Keep noon specific to Ashdod and evening to the remnant in Ashkelon.
+
+In Darius’s second year distinguish the first and twenty-fourth days of the sixth month. The next message comes on day twenty-one of month seven. Both messages of the ninth month fall on day twenty-four. Preserve Joshua in Haggai and Jeshua in Ezra. Compare the foundation notices without equating them with completion on the third of Adar in year six. [Graph #222](https://github.com/bentlema/terraform/pull/222) adds evidence to the existing work relationships. Live deployment remains unverified.
+
+Twelve descriptions revised. The reader indexed 4,088 directions and passed all 48 new simulated navigation checks. Cast assignments and approvals are unchanged.
+
 ## Nahum and Habakkuk · January 1, 2027
 
 Follow the seven sections of Nahum and ten of Habakkuk in book order. Keep Nineveh’s pool in 2:8 a comparison. Do not infer a breached reservoir. Preserve Huzzab in narration at Nahum 2:7 and leave the identity and title open. Compare No in 3:8 with Jeremiah 46:25 without assuming a single siege.
