@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Account for roles with scenes but no person-to-person link · January 1, 2027
+
+[Cast review](section-review/scene-only-roles.md) covers 23 roles in 34 assignments and tests the index. [Reader](https://github.com/bentlema/terraform/pull/193) supports proposed roles without profiles. All 6,913 returns to chapter context passed an empty-profile simulation. [Graph](https://github.com/bentlema/terraform/pull/194) adds three links. No approvals, rendering or live deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Zerah’s household and distinguish service from parentage · January 1, 2027
 
 [Reading paths](section-review/scene-links.md) add 45 connections and revise ten briefs. [Chronicles](https://github.com/bentlema/terraform/pull/191) and [household roles](https://github.com/bentlema/terraform/pull/192) add 45 relationships. Test distinct cast IDs for Zerah’s sons, Jarha’s household and the widow’s sons. All 2,254 directions passed simulation. No approvals, rendering or deployment.

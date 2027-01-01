@@ -30,6 +30,29 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_scene_only_role_index_matches_cast(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        expected = []
+        for row in (review.HERE / "scene-only-roles.md").read_text(encoding="utf8").splitlines():
+            if row.startswith("| `"):
+                _, person, refs, decision, _ = row.split("|")
+                self.assertTrue(decision.strip())
+                for ref in refs.strip().split(", "):
+                    book, span = ref.rsplit(" ", 1)
+                    expected.append((person.strip(" `"), book.lower().replace(" ", "-"), span))
+        subjects = {person for person, _, _ in expected}
+        self.assertTrue(subjects)
+        actual = []
+        for _, slug, _ in review.BOOKS:
+            for line in (review.HERE / (slug + ".txt")).read_text(encoding="utf8").splitlines():
+                if " | " not in line:
+                    continue
+                span, *tokens = line.split(" | ")[0].split()
+                for person in subjects.intersection(ids.get(token) for token in tokens):
+                    actual.append((person, slug, span))
+        self.assertCountEqual(actual, expected)
+
     def test_zerah_register_and_widow_keep_separate_roles(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}
