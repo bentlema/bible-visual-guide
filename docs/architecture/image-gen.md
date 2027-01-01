@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Distinguish repeated names in seven First Chronicles registers · January 1, 2027
+
+[Household review](../section-review/portrait-audit.md) adds six drafts with matching cast and one requiring older David. [Reader evidence](https://github.com/bentlema/terraform/pull/131) merged after checking the added Exodus link. Verified 4,834 ranges, cast references and treatment membership. 623 drafts match tracked cast, 2,172 have holds and 2,039 lack individual assignments. Python checks run in CI while the workspace is offline. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace census families and the inheritance of Zelophehad’s daughters · January 1, 2027
 
 [Census review](../section-review/portrait-audit.md) uses approved portraits in two additional registers and distinguishes the speakers in Numbers 27, Numbers 36 and Joshua 17. [Five sisters](https://github.com/bentlema/terraform/pull/129) and [Serah](https://github.com/bentlema/terraform/pull/130) links merged. Verified all 4,834 verse ranges and treatment membership. 617 drafts match tracked cast, 2,171 have holds and 2,046 lack individual assignments. Python checks run in CI while the workspace is offline. No approvals or deployment.
