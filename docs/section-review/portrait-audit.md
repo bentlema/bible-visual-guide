@@ -25,6 +25,28 @@ From this directory run `python portrait_audit.py "$PCE" "$INVENTORY" "$READER_S
 
 See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 1,784 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
 
+## Multiple stages in one section
+
+Thirteen sections use multiple tokens for one person. Keep one entry in the reader and retain every pending stage in first appearance order. The export test checks all thirteen against the actual briefs. The selected primary alone cannot clear a change of age or condition.
+
+| Section | Person | Pending stages |
+|---|---|---|
+| Judges 16:15-22 | Samson | captivity |
+| 2 Kings 21:1-9 | Manasseh | adult |
+| 2 Chronicles 24:1-3 | Joash | adult |
+| 2 Chronicles 33:1-9 | Manasseh | adult |
+| 2 Chronicles 34:1-7 | Josiah | youth |
+| Psalms 105:16-23 | Joseph | youth, young-adult |
+| Acts 7:9-16 | Joseph | youth |
+| Acts 7:17-29 | Moses | infant, age-40 |
+| Acts 22:1-5 | Paul | student, mature-ministry |
+| Acts 22:6-16 | Paul | mature-ministry |
+| Acts 22:17-21 | Paul | mature-ministry, young-adult |
+| Acts 26:9-18 | Paul | mature-ministry |
+| 2 Corinthians 11:30-33 | Paul | mature-ministry |
+
+The [reader test](https://github.com/bentlema/terraform/pull/182) uses a synthetic Samson filter to exercise both directions of a link, including a single verse among several cards. The [CI check](https://github.com/bentlema/terraform/pull/183) runs it with Node. The fixture tests navigation only. For the actual birth scene in Judges 13:24–25 retain the newborn review and mother’s portrait. Verify real focus and scrolling in the authenticated browser after release.
+
 ## All 35 missing prompts
 
 The [study register](family-review.json) now covers the eight held people used in eleven drafts. The eldest servant spans Genesis 24. Abimelech, Phichol, Judith and Bashemath daughter of Elon occur in chapter 26. Mahalath appears in 28:6–9 and the interpreter in 42:18–24. Keep the Hebrew struck in Exodus 2:11 distinct in staging from the next day’s dispute. An identity study cannot authorize a new face.

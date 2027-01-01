@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Preserve portrait reviews across thirteen changes of age or condition · January 1, 2027
+
+[Cast audit](section-review/portrait-audit.md) extends the Paul regression to all 13 sections with repeated identities. Verify one reader entry and ordered pending stages for each. [Dashboard tests](https://github.com/bentlema/terraform/pull/183) now run in CI, including the synthetic Samson round trip. No approval, rendering or live deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Revelation imagery and connect all 22 chapters · January 1, 2027
 
 [Revelation comparisons](section-review/scene-links.md) add 81 reading paths and refine nine scene briefs. Tests cover every Revelation chapter, both unnamed witnesses and the singers. All 1,860 directions passed simulated reader navigation. Reviewed nine open questions without changing identities. No rendering, approvals or deployment.

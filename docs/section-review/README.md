@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Repeated cast audit](portrait-audit.md) checks 13 sections with multiple portrayals of the same person against the reader export.
+
 [Revelation review](scene-links.md) covers all 22 chapters with 81 additional paths. Keep the two witnesses unnamed and the victors on the sea of glass.
 
 [James through Jude](scene-links.md) adds 68 reading paths and eight revised briefs. Keep the figures in Jude’s warning separate and the two hoped-for visits conditional.
