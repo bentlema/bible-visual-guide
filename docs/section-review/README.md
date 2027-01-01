@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Portrait audit](portrait-audit.md) gives the current aggregate counts, all 35 prompt holds, and a reproducible private comparison. Earlier book totals below are historical checkpoints.
+
 [1 Timothy through Revelation](timothy-revelation-review.md) completes the initial book review and identifies remaining age, vision and identity holds.
 
 [Romans and Corinthians](romans-corinthians-review.md) and [Galatians through 2 Thessalonians](galatians-thessalonians-review.md) cover age continuity, similar names, messengers and reported roles.
