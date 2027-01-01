@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Trace census families and the inheritance of Zelophehad’s daughters · January 1, 2027
+
+[Census review](section-review/portrait-audit.md) uses approved portraits in two additional registers and distinguishes the speakers in Numbers 27, Numbers 36 and Joshua 17. [Five sisters](https://github.com/bentlema/terraform/pull/129) and [Serah](https://github.com/bentlema/terraform/pull/130) links merged. Verified all 4,834 verse ranges and treatment membership. 617 drafts match tracked cast, 2,171 have holds and 2,046 lack individual assignments. Python checks run in CI while the workspace is offline. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Separate Balaam’s journey from later recollections · January 1, 2027
 
 [Balaam review](section-review/portrait-audit.md) covers 15 scenes in five books. Keep the competing accounts of Balak’s opposition available for review. [Reader evidence](https://github.com/bentlema/terraform/pull/128) is merged. Verified verse ranges and treatment membership across 4,834 drafts. 615 match tracked cast, 2,171 have holds and 2,048 use no individual tokens. Python verification relies on CI while the workspace is offline. No approvals or deployment.

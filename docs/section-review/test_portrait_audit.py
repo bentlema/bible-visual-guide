@@ -334,7 +334,12 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(levy, self.nu["3:14-26"][:12])
         self.assertEqual(levy, self.chr["6:16-30"])
         self.assertIn("exodus/elzaphan", self.nu["3:27-39"])
+        self.assertIn("genesis/serah", self.nu["26:42-51"])
+        self.assertNotIn("genesis/sarah", self.nu["26:42-51"])
+        self.assertIn("genesis/hezron-son-of-pharez", self.nu["26:12-27"])
+        self.assertNotIn("genesis/hezron-son-of-reuben", self.nu["26:12-27"])
         sisters = self.nu["26:28-41"][4:9]
+        self.assertEqual(sisters, self.nu["36:1-9"][-5:])
         self.assertEqual(sisters, self.nu["27:1-11"][:5])
         self.assertEqual(sisters, self.jos["17:1-6"][:5])
         self.assertEqual([sisters[i] for i in (0, 4, 2, 3, 1)], self.nu["36:10-13"])
