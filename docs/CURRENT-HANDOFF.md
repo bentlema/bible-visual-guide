@@ -1,8 +1,43 @@
 # Current handoff — Visual Bible Guide
 
+## Judges owner readback · January 1, 2027
+
+A consistent DynamoDB read verified all 16 owner decisions on Judges 04 and 05 against the batch rosters, job final versions, image hashes, attestation, timestamp and sheet proof fields. Six approvals and ten revision requests supersede delegated findings for those versions. The other four sheets were pending at this checkpoint. No production promotion or rendering occurred. The first live owner save is confirmed.
+
+Samson 04 v001 matches the previous image digest in the approved v002 manifest record. The checksum-verified Bible inventory selects adult primary v002 for Samson and both parents, each matching the approval index. Keep the historical vote and all three selections. Suppress redundant work for Samson. Check preferred revisions before acting on any historical packet. Label older versions and show the current family selection alongside pinned evidence in a future viewer update.
+
+Joash and Jephthah’s mother require correction. Do not bind their old versions as approved parents for Gideon or Jephthah. Recheck descendants and existing comparison packets against current owner decisions before release.
+
+Diagram review — Existing owner transaction and review flows apply. This editorial checkpoint adds no workers, permissions or queue transitions.
+
+## Judges 04 and 05 · Frontal correction briefs
+
+Use each original subject prompt and its pinned v001 as identity reference only. Preserve age, facial proportions, complexion, hairstyle, dress, framing, watercolor and engraved linework. Keep the camera at eye level. Center the face with both eyes equally visible and the nose aligned over the chin. Both pupils must look directly into the lens. Inspect gaze independently of head direction at full size. Reject sideways gaze even on an otherwise frontal face. No text or added props.
+
+| Sheet | Subject and stage | Direction |
+|---|---|---|
+| 04 | samson-adult | Retain approved v002. |
+| 04 | sisera-adult | Turn head and face squarely toward camera, then align gaze. |
+| 04 | abdon-the-pirathonite-older-adult | Approved v001. Preserve. |
+| 04 | micah-of-mount-ephraim-adult | Correct gaze toward camera. Retain identity and expression. |
+| 04 | anath-father-of-shamgar-older-adult | Approved v001. Preserve. |
+| 04 | abinoam-father-of-barak-older-adult | Correct gaze toward camera. Retain identity and expression. |
+| 04 | joash-the-abiezrite-older-adult | Correct gaze toward camera. Retain identity and expression. |
+| 04 | mother-of-gideon-older-adult | Approved v001. Preserve. |
+| 05 | maternal-grandfather-of-abimelech-older-adult | Correct gaze toward camera. Retain identity and expression. |
+| 05 | ebed-father-of-gaal-older-adult | Approved v001. Preserve. |
+| 05 | dodo-grandfather-of-tola-older-adult | Correct gaze toward camera. Retain identity and expression. |
+| 05 | mother-of-jephthah-adult | Correct gaze toward camera. Retain identity and expression. |
+| 05 | gilead-father-of-jephthah-older-adult | Approved v001. Preserve. |
+| 05 | timnite-father-in-law-of-samson-older-adult | Correct gaze toward camera. Retain identity and expression. |
+| 05 | father-of-concubine-from-bethlehemjudah-older-adult | Approved v001. Preserve. |
+| 05 | old-man-of-gibeah-older-adult | Correct gaze toward camera. Retain identity and expression. |
+
+These are edit instructions only. Recheck newer revisions and authorization before commissioning. Preserve the original sheet and record any replacement as a separate version.
+
 ## Dashboard deployment · January 1, 2027
 
-The owner authorized a one-time CloudFormation update for the dashboard only. The stack reached UPDATE_COMPLETE. Both Lambda packages match SHA-256 52a7183318a69adf9267d75e56e5b584c59f5b3062c3d811de17b497e3d9e3d4. The [dashboard](https://nziu4b0vd3.execute-api.us-west-2.amazonaws.com/) served Review portraits. Anonymous inventory, portrait and both review methods returned 401. Live owner sign-in and first decision remain unverified. Start with Judges 05 and 07. No votes or generation grants were issued by deployment.
+The owner authorized a one-time CloudFormation update for the dashboard only. The stack reached UPDATE_COMPLETE. Both Lambda packages match SHA-256 52a7183318a69adf9267d75e56e5b584c59f5b3062c3d811de17b497e3d9e3d4. The [dashboard](https://nziu4b0vd3.execute-api.us-west-2.amazonaws.com/) served Review portraits. Anonymous inventory, portrait and both review methods returned 401. The later Judges readback confirms saved owner decisions. Start with Judges 05 and 07. No votes or generation grants were issued by deployment.
 
 Terraform follow-up in bentlema/terraform is still open. Import the existing stack once with reviews.yaml and review_release pinned to the live CodeKey and CodeVersion. Require one import and zero mutations, then a clean plan. Never apply the older viewer-only baseline to production.
 
@@ -14,7 +49,7 @@ Mark chose direct dashboard review. [The implementation](https://github.com/bent
 
 The proposed screen shows the exact version, review findings, available approved parent references and a choice plus notes per portrait. Confirm a complete sheet only after inspecting all entries. A saved owner decision does not authorize publication or dispatch. Keep the two bounded batches subject to fresh parent and hold checks.
 
-The deployed viewer still exposes only GET routes. The local gallery is read-only. Use the [private comparison workflow](https://github.com/bentlema/terraform/blob/main/aws/render/README.md) until the Terraform import, reviewed upgrade and live owner qualification finish.
+At the design checkpoint the viewer exposed only GET routes. The local gallery is read-only. Use the [private comparison workflow](https://github.com/bentlema/terraform/blob/main/aws/render/README.md) until the Terraform import, reviewed upgrade and live owner qualification finish.
 
 Diagram review — Updated the proposed review flow in the Terraform dashboard documentation. Existing image-generation SVG and Mermaid diagrams retain the same renderer, processing queues and conditional decision records. No changes to media storage or approvals in this documentation update.
 
