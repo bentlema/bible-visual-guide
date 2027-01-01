@@ -853,7 +853,13 @@ class ParallelRegisters(unittest.TestCase):
         self.assertIn("genesis/hezron-son-of-reuben", roll)
         self.assertIn("genesis/hezron-son-of-pharez", roll)
         self.assertNotIn("genesis/hezron-son-of-reuben", self.chr["2:1-5"])
-        self.assertEqual(set(self.gen["35:21-26"][1:]), set(self.ex["1:1-7"]))
+        register = self.gen["35:21-26"]
+        self.assertEqual(register[:5], ["genesis/" + n for n in
+                                       "jacob leah rachel bilhah zilpah".split()])
+        sons = "reuben simeon levi judah issachar zebulun joseph benjamin dan naphtali gad asher"
+        self.assertEqual(register[5:], ["genesis/" + n for n in sons.split()])
+        self.assertCountEqual(register[5:], self.ex["1:1-7"])
+        self.assertIn("genesis/dinah", self.gen["46:8-25"])
         self.assertEqual(self.ex["1:1-7"][-1], "genesis/joseph")
 
     def test_two_hadads_and_same_order(self):
