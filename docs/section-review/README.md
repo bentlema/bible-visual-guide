@@ -1,5 +1,15 @@
 # Section review through Revelation
 
+## Job · Editorial checkpoint
+
+[136 section drafts](job.txt) account for all 42 chapters in KJV order. Of these, 118 have provisional cast and 18 use no individual cast. Seventy-eight include a pending Job stage. The [review file](family-review.json) retains the baseline design and adds affliction, restoration and old age. The combined figures use the last audited snapshot for the earlier books and in-memory validation of Esther and Job. A fresh projection is required to refresh the review order.
+
+- Keep the eldest son hosting the feast in 1:13 distinct from the later household in 42:13–15. Do not give the earlier daughters the names of the later three. Record Job as father and donor of the inheritance. The text calls the woman in 2:9 his wife without specifying maternity for either household.
+- Retain all four messengers. Do not turn the kinship imagery at 17:14 into genealogy. Keep Eliphaz the Temanite distinct from Esau’s son absent corroboration. In 32:2 Barachel is Elihu’s father. Ram is a kindred reference, with no automatic attachment to Judah’s line.
+- Preserve speech attribution. For example, 22:5–9 is an accusation by Eliphaz. Compare Job’s answer in 31:13–23 and the closing judgment in 42:7–9. The three friends are named in the intercession and Elihu is not added. Maintain the text’s imagery in chapters 38–41 without assigning a modern species to behemoth, leviathan or the unicorn.
+- Keep the pre-trial likeness available for the recollections in chapter 29. The number in 42:16 describes years lived afterward. Do not infer a precise age at death. Hold all three additional studies for visual review.
+- For Psalms, verify the source’s heading and verse treatment before dividing the book. Keep speakers, musical directions, historical references and poetic figures distinct.
+
 ## Esther · Editorial checkpoint
 
 [39 drafts](esther.txt) cover chapters 1–10. Thirty-six have tracked holds and three have no individual cast. No current reader approval is inferred. The versioned roster contained 41 provisional Esther entries. The [review file](family-review.json) adds one alternate study, one identity hold and one proposal. Rerun the full offline audit with the reader snapshot on reconnection. The earlier 173 review candidates remain a prior snapshot count.

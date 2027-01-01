@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Distinguish Job’s trials, speeches and restoration · December 31, 2026
+
+The [section register](../section-review/README.md) adds 136 drafts covering all 1,070 verses of Job and three proposed likeness stages. Combined with previous results the register reaches 1,570 drafts, 388 chapters and 11,194 verses across Leviticus through Job. [Reader PR 45](https://github.com/bentlema/terraform/pull/45) merged 35 cited links across 17 entries. Verified KJV ranges and provisional roster references in memory while the executor remained offline. The full Python audit and private fixture reruns are pending. No rendering, approval or deployment. Continue with Psalms.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Separate Esther’s adoption and descent in the Shushan accounts · December 31, 2026
 
 The [section register](../section-review/README.md) adds 39 drafts across all 167 verses of Esther. Adding these to the previous audited register gives 1,434 drafts, 346 chapters and 10,124 verses across Leviticus through Esther. [Reader PR 44](https://github.com/bentlema/terraform/pull/44) merged 84 cited links covering 41 people. The executor disconnected. Verified the exact KJV PCE digest, the versioned inventory digest, ordered verse coverage, cast identifiers and graph endpoints in memory. Local Python audit and private browser fixture reruns remain outstanding. No production writes, renders or approvals. Continue with Job.
