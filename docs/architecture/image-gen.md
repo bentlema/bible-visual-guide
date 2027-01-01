@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Clarify royal household names and service roles in eleven scenes · January 1, 2027
+
+[Royal households and public offices](../section-review/portrait-audit.md#royal-households-and-public-offices) compares the Samuel, Kings and Chronicles registers. Checked all eleven edits in memory against prior cast and verse fields. Terraform #154 adds 207 sibling links. Saved roster comparison gives 6,107 visible and 22 held. GitHub CI provides Python validation while the executor remains offline. No approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Clarify ten Chronicles scene drafts across twelve household registers · January 1, 2027
 
 [Household register review](../section-review/portrait-audit.md#first-chronicles-household-registers) preserves maternal branches, the five named sons beside the written six, and the repeated Azel register. Checked the ten edits in memory against the prior range and cast fields. Terraform #153 adds 162 links. Saved roster comparison shows 5,900 visible links and 22 held. Python verification remains with GitHub CI while the executor is offline. No rendering, approval or deployment.
