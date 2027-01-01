@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Obadiah and Edom · January 1, 2027
+
+Follow Obadiah’s four sections. Compare the night thieves and grape gatherers in verse 5 with the reverse order in Jeremiah 49:9. The common images and the summons to the nations do not determine which account came first. Read Psalm 137:7 alongside the accusation in Obadiah 10–14 without supplying the invaders’ names or a siege date. Use Genesis for brotherhood and Edom’s name. Keep the houses of Jacob, Joseph and Esau collective. Leave Sepharad unlocated.
+
+Six descriptions revised. The reader indexed 3,904 directions and passed simulated focus and scroll checks for all 28 new directions. No new personal identities, casting or approval changes.
+
+Diagram review — Existing reader links and section records require no service, queue or permission changes.
+
 ## Amos and the report from Bethel · January 1, 2027
 
 Follow all 24 Amos sections in order. Compare the pledges and false balances with Exodus 22, Leviticus 19 and Deuteronomy 24–25. The reference to Uzziah’s earthquake in Zechariah 14:5 looks back to the landmark used for dating in Amos 1:1. Preserve the distinction between the warning against Jeroboam’s house and Amaziah’s report about the king himself. [Graph #221](https://github.com/bentlema/terraform/pull/221) adds the report and the reply in source. Live deployment remains unverified.

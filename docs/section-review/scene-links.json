@@ -1936,5 +1936,19 @@
   ["Amos 8:1-6", "recalls", "Leviticus 19:29-37"],
   ["Amos 8:1-6", "recalls", "Deuteronomy 25:11-19"],
   ["Amos 9:7-10", "recalls", "Exodus 12:37-42"],
-  ["Zechariah 14:1-5", "recalls", "Amos 1:1-5"]
+  ["Zechariah 14:1-5", "recalls", "Amos 1:1-5"],
+  ["Obadiah 1:10-14", "continues", "Obadiah 1:1-9"],
+  ["Obadiah 1:15-18", "continues", "Obadiah 1:10-14"],
+  ["Obadiah 1:19-21", "continues", "Obadiah 1:15-18"],
+  ["Obadiah 1:1-9", "recalls", "Genesis 36:1-8"],
+  ["Obadiah 1:10-14", "recalls", "Genesis 25:19-26"],
+  ["Obadiah 1:1-9", "parallel", "Jeremiah 49:7-16"],
+  ["Obadiah 1:10-14", "parallel", "Amos 1:11-15"],
+  ["Obadiah 1:10-14", "parallel", "Psalms 137:5-9"],
+  ["Obadiah 1:10-14", "parallel", "Ezekiel 35:1-9"],
+  ["Obadiah 1:10-14", "parallel", "Ezekiel 35:10-15"],
+  ["Obadiah 1:10-14", "parallel", "Joel 3:17-21"],
+  ["Obadiah 1:15-18", "parallel", "Lamentations 4:21-22"],
+  ["Obadiah 1:15-18", "parallel", "Jeremiah 49:7-16"],
+  ["Obadiah 1:15-18", "parallel", "Joel 2:28-32"]
 ]
