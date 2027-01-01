@@ -1,5 +1,15 @@
 # A queue for each step of image production
 
+## Amos and the report from Bethel · January 1, 2027
+
+Follow all 24 Amos sections in order. Compare the pledges and false balances with Exodus 22, Leviticus 19 and Deuteronomy 24–25. The reference to Uzziah’s earthquake in Zechariah 14:5 looks back to the landmark used for dating in Amos 1:1. Preserve the distinction between the warning against Jeroboam’s house and Amaziah’s report about the king himself. [Graph #221](https://github.com/bentlema/terraform/pull/221) adds the report and the reply in source. Live deployment remains unverified.
+
+Keep Chiun and Damascus in Amos 5 and Remphan and Babylon in Acts 7. Preserve the remnant of Edom in Amos 9 and the residue of men in Acts 15. Retain the two existing comparison links without assigning James a new identity.
+
+Ten descriptions revised and 35 links added. After the workspace reconnected, all 214 navigation directions added across Hosea, Joel and Amos passed simulated focus and scroll checks. All 128 local graph tests passed. No casting or approval changes.
+
+Diagram review — Existing reader and person graph interfaces support these links. No production services, queues or permissions changed.
+
 ## Joel and Peter at Pentecost · January 1, 2027
 
 Follow all ten sections of Joel in order. Compare the crop losses and interrupted offerings with the restored years in 2:18–27. Read the ripe harvest and full press of 3:13 alongside both harvest scenes in Revelation 14. These links do not impose a shared date.
