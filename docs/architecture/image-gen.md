@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Compare Gospel accounts and restore the father and son in Matthew 17 · January 1, 2027
+
+[Gospel parallels](../section-review/scene-links.md) add 41 connections. Separate the meals and retain account-specific details. Matthew 17 now shares the unnamed father and son with Mark and Luke. This reduces single-person prompt candidates from 670 to 669. All 170 related-scene buttons passed a simulated DOM test. No approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Connect Samson and Exodus scenes with related KJV passages · January 1, 2027
 
 [Scene links](../section-review/scene-links.md) add 44 connections across 49 sections and refine 17 briefs without changing ranges. All 88 directions passed simulated navigation. Package with Terraform reader #167 or newer. No approvals, rendering or deployment.

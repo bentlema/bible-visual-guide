@@ -25,6 +25,15 @@ class CanonTests(unittest.TestCase):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         self.assertEqual(review.scene_links(books, links), links)
         self.assertIn(["Judges 16:15-22", "recalls", "Judges 13:1-7"], links)
+        meals = (("Matthew 16:5-12", "Matthew 14:13-21", "Matthew 15:29-39"),
+                 ("Mark 8:10-21", "Mark 6:35-44", "Mark 8:1-9"))
+        for recall, first, second in meals:
+            for target in (first, second):
+                self.assertIn([recall, "recalls", target], links)
+        for _, first, _ in meals:
+            for _, _, second in meals:
+                self.assertFalse(any(kind == "parallel" and {a, b} == {first, second}
+                                     for a, kind, b in links))
         a, kind, b = links[0]
         for bad in (None, [a], [[a, kind, a]], [links[0], [b, kind, a]],
                     [[a, kind, "Exodus 12:1-99"]], [[a, "unknown", b]], [[a, kind, {}]]):
