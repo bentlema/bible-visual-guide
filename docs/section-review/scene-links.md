@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 990 reviewed section anchors with 1,021 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,047 reviewed section anchors with 1,082 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -220,8 +220,16 @@ Follow Ezra 7–8 from the commission to its delivery. Compare Ezra 8:22 with Ne
 
 Follow Esther 5–7 through both banquets. Return from the second banquet to Esther’s invitation and from Harbonah’s report to the original plan for Mordecai. Keep the king’s insomnia and the reading of the chronicles between those events.
 
+## Prophetic sequences
+
+The 61 new transitions follow the text through Ezekiel 9–10, 38–39 and 40–48, Daniel 10–12 and Zechariah 2. Reading order alone does not establish historical dates or the identity of a speaker.
+
+* In Ezekiel 9–10 follow the inkhorn and the transfer of fire. Start the later tour at the gate with the line of flax and reed. At 41:3 the guide goes inward. At 47:3–6 he leads the prophet through three depths, measures again and returns him to the bank.
+* In Daniel 10:7 the companions flee without seeing the vision. The linen garment does not identify the figure with Ezekiel’s attendant. Leave the speaker transitions open. Keep the two daughters of 11:6 and 11:17 in separate studies.
+* Zechariah asks about the destination of the man with the line. Keep the conversation distinct from the two angels meeting in 2:3.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,042 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,164 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.

@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Follow the prophetic sequences and restore the guide in Ezekiel 41 · January 1, 2027
+
+[Prophetic sequences](../section-review/scene-links.md) adds 61 reading transitions and revises ten briefs. Test both the guide and prophet holds at the gate, temple and river. [Graph](https://github.com/bentlema/terraform/pull/190) adds 14 relationships without equating figures by attribute. All 2,164 directions passed simulation. No approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Ezra’s envoys, Nehemiah’s letters and Esther’s two banquets · January 1, 2027
 
 [Royal letters and reports](../section-review/scene-links.md) adds 32 connections and revises eight briefs. Preserve Zechariah and Harbonah reviews. Ahasuerus answers Harbonah and Nehemiah delivers the letters himself. [Graph](https://github.com/bentlema/terraform/pull/189) adds 25 source links. All 2,042 directions passed simulation. No approvals, rendering or deployment.

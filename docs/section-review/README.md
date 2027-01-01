@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Prophetic sequences](scene-links.md) follows Daniel 10–12, Ezekiel 9–10 and 38–48, and Zechariah 2. The temple guide retains his vision review.
+
 [Royal letters and reports](scene-links.md) follows Ezra’s delegation, Nehemiah’s court and the events between Esther’s banquets.
 
 [Luke and Gospel comparisons](scene-links.md) preserve both Cainans, Levi’s review and the local details in each account.

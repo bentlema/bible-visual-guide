@@ -30,6 +30,20 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_ezekiel_inner_measure_keeps_both_reviews(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        holds = review.stage_holds(data, ids, {(p["id"], p["stage"]) for p in data["proposals"]})
+        lines = (review.HERE / "ezekiel.txt").read_text(encoding="utf8").splitlines()
+        for span in ("40:1-4", "41:1-4", "47:1-6"):
+            row, = [line for line in lines if line.startswith(span + " ")]
+            names = row.split(" | ")[0].split()[1:]
+            _, pending = review.export_cast("ezekiel", int(span.split(":")[0]), names, ids, holds)
+            self.assertEqual(pending, {
+                "ezekiel/ezekiel-son-of-buzi": ["later-vision"],
+                "ezekiel/guide-with-measuring-reed": ["vision"],
+            })
+
     def test_casiphia_and_banquet_roles(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}

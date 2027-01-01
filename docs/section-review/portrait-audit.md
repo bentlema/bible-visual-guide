@@ -37,6 +37,8 @@ The [identity cast review](identity-cast.md) checks each explicit identity hold 
 
 [Casiphia and the royal courts](https://github.com/bentlema/terraform/pull/189) adds 25 links. Distinguish the eleven positions in Ezra 8:16 from Iddo, the recipient. The three Elnathan mentions keep their positions without deciding identity by repetition. Keep Zechariah’s study under review. In Esther 7:9 Harbonah reports and Ahasuerus orders. Retain the chamberlain’s study separately from Harbona in 1:10. The alliance in Nehemiah 13:4 does not specify a family line.
 
+[Prophetic roles](https://github.com/bentlema/terraform/pull/190) adds 14 relationships. Ezekiel 41:1–4 now carries both the prophet’s later vision review and the guide’s vision review. The second hold changes the number of single-person gaps by one. Do not substitute the measuring figure in Zechariah 2. The father in Daniel 11:6 is the southern king in the passage. No parent has been supplied for the daughter of women in 11:17.
+
 ## Multiple stages in one section
 
 Thirteen sections use multiple tokens for one person. Keep one entry in the reader and retain every pending stage in first appearance order. The export test checks all thirteen against the actual briefs. The selected primary alone cannot clear a change of age or condition.
@@ -86,7 +88,7 @@ The parallel lettering check verifies eight matching names and one local variant
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,080 have just one outstanding identity. In 667 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 667 sections involve 142 distinct people.
+Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,079 have just one outstanding identity. In 667 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 667 sections involve 142 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -242,7 +244,7 @@ The [poetry review](scene-treatments.md) adds six casts with outstanding require
 
 ## Reader stage detail
 
-The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 893 sections have 982 held person appearances and 986 stage labels. These counts overlap the broader portrait holds.
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 893 sections have 983 held person appearances and 987 stage labels. These counts overlap the broader portrait holds.
 
 In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
 
@@ -718,7 +720,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 1,021 scene connections separately from the 6,709 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 1,082 scene connections separately from the 6,723 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 
