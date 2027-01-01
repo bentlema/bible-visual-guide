@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,047 reviewed section anchors with 1,082 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,098 reviewed section anchors with 1,127 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -228,8 +228,14 @@ The 61 new transitions follow the text through Ezekiel 9–10, 38–39 and 40–
 * In Daniel 10:7 the companions flee without seeing the vision. The linen garment does not identify the figure with Ezekiel’s attendant. Leave the speaker transitions open. Keep the two daughters of 11:6 and 11:17 in separate studies.
 * Zechariah asks about the destination of the man with the line. Keep the conversation distinct from the two angels meeting in 2:3.
 
+## Households and public service
+
+Follow the Judah register in 1 Chronicles 2 and the movements of David’s supporters in chapter 12. In Judges 17–18 distinguish the priest in 17:5 from the Levite in 17:12. Compare the command about holy ground in Joshua 5:15 with Exodus 3:5 without transferring a portrait.
+
+Compare the book discovery and delegation in 2 Kings 22 with 2 Chronicles 34. Preserve Achbor son of Michaiah and Asahiah in Kings, Abdon son of Micah and Asaiah in Chronicles. Follow Huldah’s reply in both. A parallel link does not settle a name variant.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,164 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,254 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
