@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,809 reviewed section anchors with 2,154 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,824 reviewed section anchors with 2,196 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -463,3 +463,11 @@ Read Matthew 1–2 and Luke 1–2 as separate accounts. Luke gives the shepherds
 Compare Mary’s praise with Hannah’s prayer and the oath in Zacharias’s prophecy with Genesis 22. [Graph #224](https://github.com/bentlema/terraform/pull/224) adds Gabriel’s replies, Mary’s greeting, Elisabeth’s blessing and Zacharias’s address to John. Live deployment remains unverified.
 
 Eight descriptions revised. The register check verified 22 new pairs in both directions and unchanged cast keys. Browser simulation remains pending for this batch and the preceding Gospel genealogies.
+
+## Jordan and the wilderness
+
+Matthew 3:14–17 gives John’s question and Jesus’s answer before the third-person declaration. Mark 1:11 and Luke 3:22 address Jesus directly. Luke shows him praying. John 1:29–34 recalls the sign as testimony. [Graph #225](https://github.com/bentlema/terraform/pull/225) records Jesus’s reply. Live deployment remains unverified.
+
+Matthew 4 moves from stones to the pinnacle and then the mountain. Luke 4 names one stone and puts the kingdoms before Jerusalem. Mark 1 keeps its brief account with wild beasts and angels. Read Psalm 91 in the context of the tempter’s speech and Deuteronomy 6 and 8 alongside Jesus’s replies.
+
+Seven briefs revised. The register check verified 42 new pairs in both directions, all 31,102 ordered references and unchanged cast keys. Reader simulation remains pending for the 97 links added since the last local check.
