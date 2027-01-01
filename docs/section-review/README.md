@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Samuel and Chronicles](scene-links.md) compares the two registers and both Gilboa accounts, preserving Abinadab’s adult review.
+
 [Court messages](scene-links.md) follows Ahijah, Ahab’s campaigns and Jeremiah’s roll. The Aphek retreat retains Benhadad’s adult review.
 
 [Unnamed participants](scene-links.md) follows the same scouts through five drafts and links the rescue to the oath and its conditions.

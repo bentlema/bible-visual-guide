@@ -31,6 +31,8 @@ The [identity cast review](identity-cast.md) checks each explicit identity hold 
 
 [Kings and Jeremiah](https://github.com/bentlema/terraform/pull/186) records 19 additional links. Benhadad’s retreat in 1 Kings 20:30 restores one adult review within an already held section. Ahab’s use of brother in 20:32–33 does not establish descent. Keep the sick king in 2 Kings 8 in a separate study without claiming that the two names prove distinct people. Jeremiah 1:1 supports the father link to Hilkiah without assigning the high priest’s likeness.
 
+[Samuel review](https://github.com/bentlema/terraform/pull/187) restores Saul’s son Abinadab and seven sibling links through Saul. Keep Ishui unresolved. Do not substitute Jesse’s son or the ark custodian. Reuse the adult study in 1 Chronicles 8–10 with the same review requirement as 1 Samuel 31. The reader ID for Malchishua retains the spelling Melchishua from 1 Samuel 14:49. At Nob, 1 Samuel 22:20 places Ahimelech one generation above Abiathar. The Ahimelech in 1 Chronicles 24:6 is one generation below him.
+
 ## Multiple stages in one section
 
 Thirteen sections use multiple tokens for one person. Keep one entry in the reader and retain every pending stage in first appearance order. The export test checks all thirteen against the actual briefs. The selected primary alone cannot clear a change of age or condition.
@@ -236,7 +238,7 @@ The [poetry review](scene-treatments.md) adds six casts with outstanding require
 
 ## Reader stage detail
 
-The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 893 sections have 979 held person appearances and 983 stage labels. These counts overlap the broader portrait holds.
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 893 sections have 982 held person appearances and 986 stage labels. These counts overlap the broader portrait holds.
 
 In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
 
@@ -712,7 +714,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 952 scene connections separately from the 6,646 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 962 scene connections separately from the 6,665 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 

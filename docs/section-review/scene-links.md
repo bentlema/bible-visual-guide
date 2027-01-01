@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 926 reviewed section anchors with 952 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 937 reviewed section anchors with 962 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -196,8 +196,14 @@ Jeroboam identifies Ahijah by his earlier prophecy in 1 Kings 14:2. Follow that 
 
 Jeremiah 36 separates Baruch’s public reading and his reading to the princes from Jehudi’s reading before the king. Preserve the roll’s destruction and the additional words on its replacement. Elnathan is among the princes who hear Baruch and among the three who appeal to Jehoiakim.
 
+## Samuel and Chronicles
+
+Read the Gilboa accounts alongside both Gibeon registers. The registers name Jonathan, Malchishua, Abinadab and Eshbaal. The pursuit names Jonathan, Abinadab and Malchishua. Preserve that order in each context. Keep the wall of Bethshan in 1 Samuel 31:10 and the temple of Dagon in 1 Chronicles 10:10.
+
+At Nob distinguish the priest’s gifts from Doeg’s later report. At the gate distinguish the order of departure from the order of arrival. Cushi leaves first and Ahimaaz arrives first. Compare 2 Samuel 21:18 with 1 Chronicles 20:4 without replacing Gob and Saph with Gezer and Sippai.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,904 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,924 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.

@@ -950,5 +950,15 @@
   ["Jeremiah 36:9-19", "continues", "Jeremiah 36:1-8"],
   ["Jeremiah 36:20-26", "continues", "Jeremiah 36:9-19"],
   ["Jeremiah 36:27-32", "continues", "Jeremiah 36:20-26"],
-  ["1 Kings 14:1-6", "recalls", "1 Kings 11:29-39"]
+  ["1 Kings 14:1-6", "recalls", "1 Kings 11:29-39"],
+  ["1 Samuel 31:1-7", "parallel", "1 Chronicles 10:1-7"],
+  ["1 Samuel 31:8-13", "parallel", "1 Chronicles 10:8-12"],
+  ["2 Samuel 21:18-22", "parallel", "1 Chronicles 20:4-8"],
+  ["1 Samuel 22:6-15", "recalls", "1 Samuel 21:1-9"],
+  ["1 Chronicles 10:1-7", "recalls", "1 Chronicles 8:29-34"],
+  ["1 Chronicles 10:1-7", "recalls", "1 Chronicles 9:35-44"],
+  ["1 Samuel 22:16-23", "continues", "1 Samuel 22:6-15"],
+  ["2 Samuel 18:24-33", "continues", "2 Samuel 18:19-23"],
+  ["1 Chronicles 10:8-12", "continues", "1 Chronicles 10:1-7"],
+  ["1 Samuel 31:8-13", "continues", "1 Samuel 31:1-7"]
 ]
