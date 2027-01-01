@@ -11,6 +11,17 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_arrest_named_participants(self):
+        for book, span in (("matthew", "26:47-56"), ("mark", "14:43-52"),
+                           ("luke", "22:47-53"), ("john", "18:1-11")):
+            rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            line, = [row for row in rows if row.startswith(span + " ")]
+            cast = line.split(" | ")[0].split()[1:]
+            self.assertIn("JudasMt", cast)
+            self.assertEqual("PeterMt" in cast, book == "john")
+            self.assertEqual("MalchusJoh" in cast, book == "john")
+            self.assertEqual("YoungManMr" in cast, book == "mark")
+
     def test_john_fourteen_speakers(self):
         rows = (review.HERE / "john.txt").read_text(encoding="utf8").splitlines()
         for span, speaker in (("14:1-7", "ThomasMt"), ("14:8-14", "PhilipMt"),
@@ -1411,6 +1422,32 @@ class CanonTests(unittest.TestCase):
             ["John 17:6-12","recalls","John 10:19-30"],
             ["John 20:19-23","recalls","John 14:25-31"],
             ["John 20:19-23","recalls","John 16:16-24"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["Matthew 26:47-56","continues","Matthew 26:36-46"],
+            ["Matthew 26:57-68","continues","Matthew 26:47-56"],
+            ["Matthew 26:69-75","continues","Matthew 26:57-68"],
+            ["Matthew 27:1-2","continues","Matthew 26:69-75"],
+            ["Mark 14:43-52","continues","Mark 14:32-42"],
+            ["Mark 14:53-65","continues","Mark 14:43-52"],
+            ["Mark 14:66-72","continues","Mark 14:53-65"],
+            ["Mark 15:1-5","continues","Mark 14:66-72"],
+            ["Luke 22:47-53","continues","Luke 22:39-46"],
+            ["Luke 22:54-62","continues","Luke 22:47-53"],
+            ["Luke 22:63-71","continues","Luke 22:54-62"],
+            ["Luke 23:1-12","continues","Luke 22:63-71"],
+            ["John 18:12-18","continues","John 18:1-11"],
+            ["John 18:28-38","continues","John 18:19-27"],
+            ["John 18:39-40","continues","John 18:28-38"],
+            ["Matthew 26:57-68","recalls","Psalms 110:1-4"],
+            ["Matthew 26:57-68","recalls","Daniel 7:9-14"],
+            ["Matthew 26:57-68","recalls","John 2:18-25"],
+            ["Mark 14:53-65","recalls","Psalms 110:1-4"],
+            ["Mark 14:53-65","recalls","Daniel 7:9-14"],
+            ["Mark 14:53-65","recalls","John 2:18-25"],
+            ["Luke 22:63-71","recalls","Psalms 110:1-4"],
+            ["John 18:12-18","recalls","John 13:31-38"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]

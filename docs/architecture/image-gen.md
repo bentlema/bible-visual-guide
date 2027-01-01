@@ -1,5 +1,15 @@
 # A queue for each step of image production
 
+## The arrest, hearings and Peter’s denials · January 1, 2027
+
+John identifies Peter and Malchus at the arrest. Luke records the healing without naming either. Keep Mark’s young man and John’s disciple at the door unidentified. Matthew reports another maid at the porch. Mark records two cockcrows and Luke records the Lord’s look. John ties the last challenge to the garden through a relative of Malchus.
+
+Compare the witnesses’ temple claims with John 2:18–25 as disputed testimony. John explains the reference to Jesus’ body. The witnesses’ statements are not direct quotations of John 2.
+
+[Graph #241](https://github.com/bentlema/terraform/pull/241) merged. Live deployment remains unverified. Checked 31,102 verse addresses across 4,834 sections and all 2,686 link pairs for duplicates and missing endpoints. Added 23 links. Four arrest cast checks passed in memory. Local reader interaction tests unavailable during executor outage. No approval or rendering changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## The farewell discourse and prayer in John · January 1, 2027
 
 Follow the questions from Thomas, Philip and Judas distinguished from Iscariot. John 14:31 records a call to rise. John 18:1 records the crossing of Cedron. Leave the location of the intervening discourse unspecified. Compare the wording about hatred without cause in both Psalms 35 and 69 without selecting an exclusive source.
