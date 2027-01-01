@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Peter’s confession and the descent from the mountain · January 1, 2027
+
+Compare Peter’s three answers and keep the two rebukes in Matthew and Mark distinct. Preserve the six days in Matthew and Mark and the approximate eight days in Luke. Luke specifies the subject of the conversation with Moses and Elias and describes the restored boy as an only child. Mark records his father’s tearful request. The prediction of betrayal in Luke 9:44 parallels part of the following sections in Matthew and Mark.
+
+[Graph #232](https://github.com/bentlema/terraform/pull/232) merged. Live deployment remains unverified. Local checks covered 31,102 verses in 4,834 sections and 58 navigation directions for 29 new links. No cast, approval or rendering changes.
+
 ## Two feedings and the journey to Tyre · January 1, 2027
 
 The first feeding leaves twelve baskets and the second seven. Keep the lad and barley in John. Matthew 16 asks about the baskets while Mark 8 records the answers. A regression test checks the six accounts.

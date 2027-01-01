@@ -1097,6 +1097,38 @@ class CanonTests(unittest.TestCase):
             ["Mark 7:1-13","recalls","Isaiah 29:9-16"],
         ):
             self.assertIn(expected, links)
+        for expected in (
+            ["Matthew 16:13-20","continues","Matthew 16:5-12"],
+            ["Matthew 16:21-28","continues","Matthew 16:13-20"],
+            ["Matthew 17:1-8","continues","Matthew 16:21-28"],
+            ["Matthew 17:9-13","continues","Matthew 17:1-8"],
+            ["Matthew 17:14-21","continues","Matthew 17:9-13"],
+            ["Matthew 17:22-27","continues","Matthew 17:14-21"],
+            ["Matthew 18:1-9","continues","Matthew 17:22-27"],
+            ["Mark 8:22-26","continues","Mark 8:10-21"],
+            ["Mark 8:27-33","continues","Mark 8:22-26"],
+            ["Mark 8:34-38","continues","Mark 8:27-33"],
+            ["Mark 9:1-1","continues","Mark 8:34-38"],
+            ["Mark 9:2-13","continues","Mark 9:1-1"],
+            ["Mark 9:14-29","continues","Mark 9:2-13"],
+            ["Mark 9:30-37","continues","Mark 9:14-29"],
+            ["Mark 9:38-41","continues","Mark 9:30-37"],
+            ["Mark 9:42-50","continues","Mark 9:38-41"],
+            ["Luke 9:18-27","continues","Luke 9:10-17"],
+            ["Luke 9:28-36","continues","Luke 9:18-27"],
+            ["Luke 9:37-45","continues","Luke 9:28-36"],
+            ["Luke 9:46-50","continues","Luke 9:37-45"],
+            ["Luke 9:51-56","continues","Luke 9:46-50"],
+            ["Luke 9:57-62","continues","Luke 9:51-56"],
+            ["Mark 9:1-1","parallel","Matthew 16:21-28"],
+            ["Mark 9:1-1","parallel","Luke 9:18-27"],
+            ["Matthew 17:22-27","parallel","Mark 9:30-37"],
+            ["Matthew 17:22-27","parallel","Luke 9:37-45"],
+            ["Mark 9:30-37","parallel","Luke 9:37-45"],
+            ["Matthew 18:1-9","parallel","Mark 9:42-50"],
+            ["Matthew 17:9-13","recalls","Matthew 11:7-15"],
+        ):
+            self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
         for earlier, later in zip(esther, esther[1:]):
             self.assertIn([later, "continues", earlier], links)
