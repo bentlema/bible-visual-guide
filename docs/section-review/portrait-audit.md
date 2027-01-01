@@ -587,6 +587,22 @@ The [hold register](sibling-holds.json) keeps these 55 remaining pairs visible. 
 
 The audit reports a hold as stale if the pair no longer matches the recorded parent and evidence. Check new matches and stale holds together after an inventory refresh. Recheck the offline Python projection when the executor reconnects.
 
+## Comparing separate family lists
+
+[Dashboard source review](https://github.com/bentlema/terraform/pull/159) adds 96 sibling pairs. A common parent supports a sibling link without specifying both parents. Keep the maternal lines of Adah and Zillah separate. For David’s household, retain both Eliphelet positions and leave Jerimoth and the unnamed child outside this comparison. Micah’s third position has two spellings in parallel lists. Preserve both readings in the scenes.
+
+| Parent | KJV evidence | Added pairs |
+| --- | --- | ---: |
+| David | 1 Chronicles 3:1-9; 2 Samuel 3:2-5; 5:13-16; 13:1,20 | 34 |
+| Elpaal | 1 Chronicles 8:12,17-18 | 21 |
+| Shaharaim | 1 Chronicles 8:8-11 | 14 |
+| Abraham | Genesis 16:15; 21:2-3; 25:1-2; 1 Chronicles 1:28,32 | 12 |
+| Jerahmeel | 1 Chronicles 2:25-26 | 5 |
+| Terah | Genesis 11:26-27 | 2 |
+| Micah | 1 Chronicles 8:35; 9:41 | 4 |
+| Adam | Genesis 4:1-2,25 | 2 |
+| Lamech | Genesis 4:19-22 | 2 |
+
 ## Dashboard relationship visibility
 
 Run the optional [projection audit](projection_audit.py) with the same three private inputs as the portrait audit. Set PYTHONPATH to the trusted Terraform checkout’s aws/portrait-dashboard directory. This executes that checkout’s relationships module locally. Use a clean shell and keep all three inputs outside Git. Only aggregate counts are printed.
@@ -595,7 +611,7 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
 
-[Dashboard source at merge](https://github.com/bentlema/terraform/commit/8f2df52df2c5bf7c2fa4c28ee3877834a6af7c88) projects 6,295 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 6,314 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
+[Dashboard source at merge](https://github.com/bentlema/terraform/commit/07202cf8a1c4a6154a15b2f2020c37bce8b2ef30) projects 6,391 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 6,410 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
 
 | Proposed role | Additional links | Cast sections | Editorial decision |
 |---|---:|---:|---|
@@ -604,9 +620,9 @@ PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/
 | Second hearer | 4 | 1 | John 1:35–40 names Andrew. Keep the companion separate from the beloved-disciple proposal unless stronger evidence emerges. |
 | Michael | 1 | 1 | Daniel 12:1 supplies the cast section. The possible link concerns the dispute over Moses’ body in Jude 9. Keep Daniel 10:13,21 as reported help and the body outside the frame. |
 
-The optional audit counts 1,764 distinct recorded sibling or twin pairs in the expanded projection. No repeated pairs or overlaps with recorded parent chains appeared. It ignores possible links and indirect descent labels. Treat any future overlap as a review question, never an automatic change to kinship.
+The optional audit counts 1,860 distinct recorded sibling or twin pairs in the expanded projection. No repeated pairs or overlaps with recorded parent chains appeared. It ignores possible links and indirect descent labels. Treat any future overlap as a review question, never an automatic change to kinship.
 
-The shared-parent comparison finds 352 distinct pairs without a recorded sibling or twin link. Of these, 55 have identical evidence strings on both parent links for at least one shared parent. All 55 have documented holds. The remaining 297 have differing or missing citation strings. The comparison counts each pair once across both parents and ignores possible parent links. Inspect the cited text for direct kinship, generation, group labels and namesakes before adding any link. These counts measure review work. They do not establish sibling relationships.
+The shared-parent comparison finds 256 distinct pairs without a recorded sibling or twin link. Of these, 55 have identical evidence strings on both parent links for at least one shared parent. All 55 have documented holds. The remaining 201 have differing or missing citation strings. The comparison counts each pair once across both parents and ignores possible parent links. Inspect the cited text for direct kinship, generation, group labels and namesakes before adding any link. These counts measure review work. They do not establish sibling relationships.
 
 The 13 cast appearances are independent of link counts. A conversation can support several links and a report can support a link without a visible participant. Count each held link once even when both endpoints are absent. Never use this expanded diagnostic roster for publication, portrait selection or ancestry.
 

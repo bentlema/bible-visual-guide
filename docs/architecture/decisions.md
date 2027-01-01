@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Reconcile nine family registers across Genesis and Chronicles · January 1, 2027
+
+[Family review](../section-review/portrait-audit.md) records 96 added sibling pairs in Terraform #159. The expanded source projection has 1,860 sibling or twin pairs with no duplicates or parent-chain overlaps. 256 candidate pairs remain, including 55 holds. Verified unchanged section ranges and cast IDs in memory. Production visibility awaits deployment verification. No renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Track 55 shared-citation holds and clarify three Chronicles registers · January 1, 2027
 
 [Editorial holds](../section-review/portrait-audit.md#shared-citations-and-editorial-holds) cover all 55 remaining candidates with identical parent evidence. Verify both IDs, parent and citation on refresh. In-memory checks confirmed 55 unique pairs and the saved graph projects 6,295 of 6,317 links after Terraform #158. Three Chronicles scene drafts retain existing casts. GitHub CI supplies Python tests while the executor is offline. No approval, rendering or deployment.
