@@ -330,6 +330,10 @@ class ParallelRegisters(unittest.TestCase):
             ("acts", "7:9-16", "genesis/joseph"): ["youth", "primary"],
             ("acts", "7:17-29", "exodus/moses"): ["infant", "age-40"],
             ("acts", "22:1-5", "acts/paul-of-tarsus"): ["student", "mature-ministry"],
+            ("acts", "22:6-16", "acts/paul-of-tarsus"): ["mature-ministry", "primary"],
+            ("acts", "22:17-21", "acts/paul-of-tarsus"): ["mature-ministry", "young-adult"],
+            ("acts", "26:9-18", "acts/paul-of-tarsus"): ["mature-ministry", "primary"],
+            ("2-corinthians", "11:30-33", "acts/paul-of-tarsus"): ["mature-ministry", "primary"],
         }
         parallels = {
             ("2-kings", "8:25-29"): ("AhaziahSouth", "age-22"),
