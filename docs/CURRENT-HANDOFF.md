@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Daniel’s visions and prayer · January 1, 2027
+
+Read Daniel 7–12 in book order. The visions in Belshazzar’s first and third years precede his death in chapter 5. Keep the change from Darius’s first year to Cyrus’s third year explicit. Compare Jeremiah 25:11–12 and 29:10 with 2 Chronicles 36:21 and Daniel 9:2. The references compare the seventy years without identifying an exact scroll in Daniel’s hands. Keep the seventy weeks in 9:24–27 separate. The links to the law illustrate the curse and confession. The comparison of 11:31 with 12:11 supplies no calendar date.
+
+[Dashboard graph #219](https://github.com/bentlema/terraform/pull/219) adds five relationships in source. Preserve the proposed father of Darius independently of the king in Esther. Do not name the speaker at Hiddekel based on Gabriel’s earlier visit. Live deployment remains unverified.
+
+Eight descriptions revised. Retain 12 transitions already recorded. Add 13 transitions, 16 recalls and one parallel. Simulated focus and scroll passed in all 60 new directions. Cast assignments and approvals are unchanged.
+
 ## Daniel at court · January 1, 2027
 
 Follow the 29 sections of Daniel 1–6 in narrative order. Use the Hebrew and Babylonian names for the same four youths. Preserve the distinction between Daniel called Belteshazzar and king Belshazzar. The king describes the fourth figure in 3:25 and speaks of his angel in 3:28. Retain both statements without adding an identity link. Keep the first year of Belshazzar in 7:1 as a chronological reset.
