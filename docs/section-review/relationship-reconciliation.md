@@ -1,8 +1,8 @@
 # Relationship reconciliation · January 1, 2027
 
-Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 78050319](https://github.com/bentlema/terraform/tree/7805031912c6883613d3f65f97640129ff4a8713/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
+Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source 2b1c8ccc](https://github.com/bentlema/terraform/tree/2b1c8ccc6e45850ebb916a04b6bb2e5c50352bd8/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
 
-Of 166 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 96 depends on at least one of 54 IDs missing from the private roster. All 54 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
+Of 167 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 97 depends on at least one of 55 IDs missing from the private roster. All 55 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
 
 Match by fully qualified IDs after expanding the book prefix. Accept reversed direction only for spouse and sibling pairs. Compare the type separately from the uncertainty marker. Evidence may come from an earlier book. A matching type does not independently confirm a claim. The last column gives the reader citation or missing endpoint IDs.
 
@@ -174,3 +174,4 @@ Match by fully qualified IDs after expanding the book prefix. Accept reversed di
 | John 20:2 | MagdaleneMt | reported_to | BelovedJoh | `john/disciple-whom-jesus-loved` |
 | John 21:7 | BelovedJoh | identified_jesus_to | PeterMt | `john/disciple-whom-jesus-loved` |
 | John 14:22 | OtherJudasJoh | questioned | JesusChristMt | `john/judas-not-iscariot` |
+| 1 Kings 4:31 | Solomon | compared_in_wisdom_to | ChalcolWise | `1-kings/chalcol` |

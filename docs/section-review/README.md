@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[1 Kings review](1-kings-review.md) covers all five open questions and adds two conditional study prompts. [Relationship comparison](relationship-reconciliation.md) now covers 167 proposals.
+
 [Reconciled parent links](parent-graph.md) account for all 363 proposed references after reader PR 71. Nine unmatched pairs remain deliberately separate.
 
 [Parent graph comparison](parent-graph.md) records the 19 unmatched pairs and distinguishes 26 excluded father references from primary identity holds.
