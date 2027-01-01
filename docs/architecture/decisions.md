@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Preserve chronology and passage names across six households · January 1, 2027
+
+[Family comparison](../section-review/portrait-audit.md) records 49 sibling links in Terraform #161 and #162. The expanded projection contains 1,930 sibling or twin pairs with no duplicates or parent-chain overlaps. 186 candidates remain including 55 matching-citation holds. Preserve the Ishui question and the two passage names for Ishmael’s daughter. Eight scene edits across four books retain cast and range identifiers. No rendering, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Distinguish eleven households in the KJV scene register · January 1, 2027
 
 [Household evidence](../section-review/portrait-audit.md) records 21 sibling links from Terraform #160. The expanded projection has 1,881 sibling or twin pairs without duplicates or parent-chain overlaps. The 235 outstanding candidates include 55 matching-citation holds. Preserve the Kish and Ner question. Checked ranges and cast IDs for eight books in memory. No renders, approvals or deployment.
