@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 615 have matching tracked cast, 2,171 have holds and 2,048 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 617 have matching tracked cast, 2,171 have holds and 2,046 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,048 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,046 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -129,7 +129,7 @@ Fourteen revisions bring 51 more selected people into the registers. [Dashboard 
 - Exodus 6:16–25, Numbers 3:17–20 and 1 Chronicles 6:1–3,16–19 align Levi’s three branches. Keep Gershon/Gershom, Shimi/Shimei, Izhar/Izehar and Mahali/Mahli local. The shared father Uzziel supports Elzaphan/Elizaphan in Numbers 3:30. Distinguish the son of Parnach in Numbers 34:25.
 - Numbers 1:5–15 supplies the twelve fathers in census order. Numbers 3:24 names Eliasaph son of Lael, distinct from Eliasaph son of Deuel. Leave the separate Amminadab question in 1 Chronicles 6:22 open.
 - Numbers 16:1 and 26:8–11 place Dathan and Abiram under Eliab, alongside Nemuel in the later register. Do not include the fathers in the confrontation. The later account expressly preserves Korah’s children.
-- Numbers 26:29–33, 27:1–4 and Joshua 17:1–4 trace the claim from Machir through Gilead, Hepher and Zelophehad. Only Eleazar appears at both hearings. Preserve the different order of the sisters in Numbers 36:11. Do not resolve Jeezer and Abiezer from list position alone.
+- Numbers 26:29–33, 27:1–4 and Joshua 17:1–4 trace the claim from Machir through Gilead, Hepher and Zelophehad. The sisters and Eleazar appear at both hearings. Moses hears the original claim and Joshua participates in the allotment. Preserve the different order of the sisters in Numbers 36:11. Do not resolve Jeezer and Abiezer from list position alone.
 - Exodus 35:30–35 and Leviticus 24:10–12 use family insets for relatives who identify the participants. In Numbers 26:59 keep Jochebed’s mother unnamed.
 
 ## Royal lists and remaining selected portraits
@@ -287,3 +287,11 @@ Numbers 22–24 separates the summons by envoys, the road encounter and the meet
 Deuteronomy 23:4–5, Joshua 24:9–10 and Nehemiah 13:1–3 recall the attempted curse and blessing. Use inset portraits during recitation. Keep the assembly in its own period. Compare Micah 6:5, 2 Peter 2:15–16 (Bosor), Jude 11 and Revelation 2:14 (Balac). Retain the KJV forms in lettering and reuse the existing identities.
 
 Open for review — Joshua 24:9 describes war while Jephthah asks whether Balak ever fought Israel in Judges 11:25. Hostile action through hiring Balaam could differ from direct combat. Preserve each speaker’s wording and leave a battlefield encounter unillustrated. See [reader evidence](https://github.com/bentlema/terraform/pull/128).
+
+## Census portraits and inheritance
+
+Use Genesis 46:10–17, 24 alongside Numbers 26:12–27, 42–51 as family registers. Those likenesses identify ancestral branches. They do not place the ancestors among the men being counted. Distinguish Judah’s Zerah from the Simeonite name and keep Hezron under Pharez here. Preserve uncertain spelling correspondences in lettering.
+
+Genesis 46:17 and 1 Chronicles 7:30 name Serah as sister in Asher’s family. Numbers 26:46 places Sarah under that same father alongside the same Beriah branch. Use [Asher’s daughter](https://github.com/bentlema/terraform/pull/130) and retain Sarah on this leaf. Never substitute Abraham’s wife.
+
+For [Zelophehad’s daughters](https://github.com/bentlema/terraform/pull/129), distinguish the sisters’ petition in Numbers 27 from the family heads’ concern in Numbers 36. Keep the five individual marriages unpaired. Joshua 17:1–6 reports ten portions for Manasseh without assigning ten to the sisters. First Chronicles 7:15 confirms daughters but leaves the wording about the second open. Do not infer a new parent from that phrase.
