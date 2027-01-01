@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,671 reviewed section anchors with 1,938 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,679 reviewed section anchors with 1,952 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -409,3 +409,9 @@ Follow all 24 Amos sections in order. Compare the pledges and false balances wit
 Keep Chiun and Damascus in Amos 5 and Remphan and Babylon in Acts 7. Preserve the remnant of Edom in Amos 9 and the residue of men in Acts 15. Retain the two existing comparison links without assigning James a new identity.
 
 Ten descriptions revised and 35 links added. After the workspace reconnected, all 214 navigation directions added across Hosea, Joel and Amos passed simulated focus and scroll checks. All 128 local graph tests passed. No casting or approval changes.
+
+## Obadiah and Edom
+
+Follow Obadiah’s four sections. Compare the night thieves and grape gatherers in verse 5 with the reverse order in Jeremiah 49:9. The common images and the summons to the nations do not determine which account came first. Read Psalm 137:7 alongside the accusation in Obadiah 10–14 without supplying the invaders’ names or a siege date. Use Genesis for brotherhood and Edom’s name. Keep the houses of Jacob, Joseph and Esau collective. Leave Sepharad unlocated.
+
+Six descriptions revised. The reader indexed 3,904 directions and passed simulated focus and scroll checks for all 28 new directions. No new personal identities, casting or approval changes.
