@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace Lamentations and Ezekiel through 200 sections · December 31, 2026
+
+The [section register](../section-review/README.md) covers 24 books from Leviticus through Ezekiel with 2,779 drafts across 760 chapters and 18,992 verses. Checked all 1,427 new KJV verse references in exact order in memory. Added a proposed study for the guide in the temple vision. [Reader PR 50](https://github.com/bentlema/terraform/pull/50) merged after all checks. Live deployment and local Python and browser reruns remain pending. No new renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Jeremiah in 197 sections and distinguish the Anathoth family · December 31, 2026
 
 The [section register](../section-review/README.md) now includes 22 books from Leviticus through Jeremiah. Checked all 1,364 verses in order across 52 chapters. The combined review covers 707 chapters, 17,565 verses and 2,579 drafts. Of the new drafts, 92 carry holds and 105 have no assigned portrait. The proposed father study stays in review. [Reader PR 49](https://github.com/bentlema/terraform/pull/49) merged after all checks. Private dashboard deployment and a local Python rerun remain pending. No approval or rendering action.

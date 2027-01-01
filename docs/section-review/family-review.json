@@ -940,6 +940,17 @@
       ],
       "decision": "Proposed local identity for the named father. Compare 2 Kings 22:4 and 1 Chronicles 6:13 without assuming an identification. Family resemblance and design are artistic proposals. Do not confer high priestly insignia.",
       "prompt": "Single adult father from a priestly family of Benjamin, shown hearing welcome news. Slightly lifted brows, warm brown eyes, dark curling beard with a few grey strands. Compare his brow and nose with the Jeremiah study before finalizing. Plain linen tunic with a muted clay-coloured mantle. Frontal, fully clothed head and shoulders on ivory paper, transparent rich watercolor over fine engraved ink. No ceremonial regalia, props or lettering."
+    },
+    {
+      "id": "ezekiel/guide-with-measuring-reed",
+      "name": "The guide with the measuring reed",
+      "stage": "vision",
+      "evidence": [
+        "Ezekiel 40:3-5",
+        "Ezekiel 47:3-6"
+      ],
+      "decision": "Vision continuity study. The KJV describes appearance like brass and gives no personal name. Do not infer a historical identity or merge with the linen-clad man of chapter 9. Garment and facial design are artistic choices.",
+      "prompt": "A single adult male figure seen in a prophetic vision, upright and attentive, with a brass-like radiance modelled in transparent ochre, amber and olive washes. Calm eyes, a level brow and a simple unpatterned mantle. Frontal head and shoulders, fully clothed, fine engraved contours on warm ivory paper. Keep the metallic quality luminous without armour, wings, crown, inscriptions or props. Reserve the flax line and reed for full scenes."
     }
   ],
   "people": {
@@ -1681,7 +1692,21 @@
     "JonathanJer": "jeremiah/jonathan-jeremiah-40-8",
     "AzariahJer": "jeremiah/azariah-jeremiah-43-2",
     "SeraiahQuiet": "jeremiah/seraiah-jeremiah-51-59",
-    "HilkiahAnathoth": "jeremiah/hilkiah-father-of-jeremiah"
+    "HilkiahAnathoth": "jeremiah/hilkiah-father-of-jeremiah",
+    "Ezekiel": "ezekiel/ezekiel-son-of-buzi",
+    "BuziEz": "ezekiel/buzi",
+    "JaazShaphan": "ezekiel/jaazaniah-ezekiel-8-11",
+    "ShaphanEz": "ezekiel/shaphan-ezekiel-8-11",
+    "JaazAzur": "ezekiel/jaazaniah-ezekiel-11-1",
+    "AzurEz": "ezekiel/azur-ezekiel-11-1",
+    "PelatiahEz": "ezekiel/pelatiah-ezekiel-11-1",
+    "BenaiahEz": "ezekiel/benaiah-ezekiel-11-1",
+    "JustEz": "ezekiel/the-just-father-in-ezekiels-example-of-three-generations",
+    "ViolentEz": "ezekiel/the-violent-son-in-ezekiels-teaching-example",
+    "GrandEz": "ezekiel/the-grandson-who-chose-differently-in-ezekiels-example",
+    "WifeEz": "ezekiel/the-wife-of-ezekiel",
+    "SurvivorEz": "ezekiel/the-survivor-who-reported-jerusalems-fall-to-ezekiel",
+    "ReedGuideEz": "ezekiel/guide-with-measuring-reed"
   },
   "columns": [
     "subject",
@@ -2595,6 +2620,12 @@
       "reported_to",
       "HilkiahAnathoth",
       "Jeremiah 20:15"
+    ],
+    [
+      "ReedGuideEz",
+      "guided",
+      "Ezekiel",
+      "Ezekiel 40:3-4"
     ]
   ],
   "scene_reviews": {
@@ -2946,6 +2977,14 @@
       },
       "HilkiahAnathoth": {
         "20": "adult"
+      }
+    },
+    "ezekiel": {
+      "ReedGuideEz": {
+        "40": "vision",
+        "42": "vision",
+        "46": "vision",
+        "47": "vision"
       }
     }
   },
