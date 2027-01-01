@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Separate the midwives, the two river errands and Moses’ life stages · January 1, 2027
+
+[Exodus review](../section-review/portrait-audit.md) records eight action links from Terraform #165, including two visible only when the proposed sister is included. Checked all 4,834 casts in memory. Eight refined drafts and two revised study decisions retain the same ranges, roles and holds. The expanded source projection has 6,524 links, with 6,500 in the snapshot roster. No rendering, production approval or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Follow Jacob’s household through migration, blessing and burial · January 1, 2027
 
 [Migration review](../section-review/portrait-audit.md) adds 90 selected cast appearances across a revision of 16 drafts. Preserve the five unnamed brothers before Pharaoh, the placement of Joseph’s sons and each passage’s headcount. Verified unchanged verse boundaries and outstanding identities in memory. Terraform #164 adds 24 action links. The expanded projection contains 6,516 records. No approval, rendering or deployment.
