@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 325 reviewed section anchors with 410 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 354 reviewed section anchors with 446 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -97,8 +97,25 @@ Matthew 24, Mark 13 and Luke 21 share the temple prediction, warnings, testimony
 - In Acts 9:43 Peter stays with Simon the tanner. Cornelius sends two servants and one soldier in 10:7–8. The six brethren of 11:12 accompany Peter from Joppa. Keep the groups separate. Peter recalls the earlier outpouring and the promise in 11:15–16. Compare Acts 2:1–4 and 1:5.
 - Acts 11:19 returns to scattering after Stephen’s death. Follow Barnabas to Tarsus and back with Saul. Compare the relief in 11:29–30 with the return in 12:25.
 
+## From Antioch to the Jerusalem council
+
+| Section | Route and continuity |
+| --- | --- |
+| Acts 13:1–12 | From the sending church at Antioch descend to Seleucia, then cross to Salamis and Paphos on Cyprus. Keep Saul and Paul one person. Sergius Paulus is the deputy. Barjesus and Elymas name the same opponent. |
+| Acts 13:13–52 | From Paphos sail to Perga. John returns to Jerusalem. The speakers continue to Antioch in Pisidia. Distinguish John the helper from the Baptist in the address. |
+| Acts 14:1–23 | Iconium, Lystra and Derbe precede the return through Lystra, Iconium and Antioch in Pisidia. Compare 2 Timothy 3:11 for the persecutions. Leave Timothy’s location at each incident open. |
+| Acts 14:24–28 | Continue through Pamphylia to Perga, then Attalia and the sending church at Antioch. Avoid assigning coordinates or an exact maritime track. |
+| Acts 15:1–35 | Follow the delegation through Phenice and Samaria to Jerusalem. Peter’s speech recalls Acts 10:34–48. Compare Acts 15:16–17 with Amos 9:11–12. Preserve the wording about the residue of men in Acts and the remnant of Edom in Amos. Leave James’s identity under review. |
+| Acts 15:36–41 | John’s departure in Acts 13:13 informs the disagreement. Send Barnabas and Mark toward Cyprus and Paul and Silas through Syria and Cilicia. |
+
+### Speech and sources
+
+Acts 13:20–23 moves from Samuel to Saul son of Cis and David. The [tribal and family evidence](https://github.com/bentlema/terraform/pull/173) separates the two Sauls and the two Kish positions. Compare Paul’s own tribal testimony in Romans 11:1 and Philippians 3:5. The recollection of Elijah in Romans 11:2–4 draws on 1 Kings 19:9–18.
+
+Trace Acts 13:33–35 through Psalm 2:7, Isaiah 55:3 and Psalm 16:10 in that order. Compare the warning in verse 41 with Habakkuk 1:5 and the commission in verse 47 with Isaiah 49:6. Keep the cited people and passages in Paul’s speech without adding speakers to the synagogue cast.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 820 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 892 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
