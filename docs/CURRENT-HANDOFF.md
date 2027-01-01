@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Olivet and the days of Noah and Lot · January 1, 2027
+
+Mark names four private questioners opposite the temple. Matthew includes the sabbath in the prayer about flight. Luke 21 describes Jerusalem surrounded by armies. Keep each description in its own setting and leave the timing undated. Luke 17 supplies a separate comparison with Noah, Lot and Lot’s wife.
+
+[Graph #237](https://github.com/bentlema/terraform/pull/237) merged. Live deployment remains unverified. Checked 31,102 verse addresses in 4,834 sections and all 2,606 link pairs for valid endpoints and duplicates. All cast keys are unchanged. Added 25 links. Local reader interaction tests unavailable during executor outage. No approval or rendering changes.
+
 ## The vineyard, the temple debates and the treasury · January 1, 2027
 
 Matthew and Luke place the heir’s expulsion before his death. Mark reverses that order. Keep the third servant’s death in Mark separate from the wound in Luke. Compare the vineyard imagery with Isaiah 5 and the Sadducees’ premise with Deuteronomy 25. The widow at the treasury has no identity link to the hypothetical wife in their question.
