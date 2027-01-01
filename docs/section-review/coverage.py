@@ -191,6 +191,11 @@ def audit(pce, inventory, snapshot=None, export=None):
             require(front['prompt'].strip() and hashlib.sha256(front['prompt'].encode()).hexdigest()
                     == front['prompt_sha256'], key)
             prompts += 1
+    missing_fronts = {key for key, row in people.items() if not row.get('frontal')}
+    held_fronts = {key for key in missing_fronts if people[key]['state'] == 'held'}
+    print(len(held_fronts), 'held without frontal prompt')
+    print('Missing frontal prompt outside holds:', sorted(missing_fronts - held_fronts))
+    affected = defaultdict(set)
     approved = approved_people(people, snapshot)
     ids, holds = check_family(chapters, people)
     print(len(people), 'people', prompts, 'frontal checksums', dict(states))
@@ -223,6 +228,8 @@ def audit(pce, inventory, snapshot=None, export=None):
             actual.extend((int(chapter), i) for i in range(int(first), int(last or first)+1))
             for name in ([] if names == ['-'] else names):
                 key = slug, int(chapter), name
+                if ids[name] in missing_fronts:
+                    affected[ids[name]].add((slug, ref))
                 if key in holds:
                     stage_review.add(ref)
                     if ids[name] not in people:
@@ -266,6 +273,11 @@ def audit(pce, inventory, snapshot=None, export=None):
     print(totals['cast_match'], 'drafts with matching tracked cast in',
           'historical inventory' if snapshot is None else 'reader snapshot',
           'and', totals['unassigned'], 'without individual cast tokens.')
+    touched = {section for sections in affected.values() for section in sections}
+    print(len(affected), 'identities without frontal prompts assigned across',
+          len(touched), 'distinct sections')
+    for key in sorted(affected, key=lambda k: (-len(affected[k]), k)):
+        print(key, sorted(affected[key]))
     print('Outside this register:', len(chapters) - len(covered), 'chapters,', remaining, 'verses.')
     if export is not None:
         require(snapshot is not None and len(books) == 66, 'export requires full audit')
