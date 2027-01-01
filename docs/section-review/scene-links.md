@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,149 reviewed section anchors with 1,173 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,172 reviewed section anchors with 1,201 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -250,8 +250,14 @@ Read Matthew 1:18 through 2:23 and Luke 1–2 in each book’s own sequence. The
 
 Matthew 17 and Mark 9 say after six days. Luke 9 says about eight days after the sayings. Keep each caption local. Matthew emphasizes the face, Mark the whiteness of the clothing, and Luke prayer and the conversation about Jerusalem. Peter recalls the voice and majesty. Use the [reader validator](https://github.com/bentlema/terraform/pull/197) with support for the transfiguration label before packaging this register.
 
+## Ezekiel’s signs and the report from Jerusalem
+
+Follow the opening vision into the watchman’s commission and the tile, measured rations and divided hair in chapters 1–5. Return from 5:1–4 to the model of Jerusalem in 4:1–3. Compare the date in 24:1–2 with 2 Kings 25:1 and Jeremiah 52:4. The siege begins on that date. Keep it separate from the later report of the city’s fall.
+
+The renewed watchman commission in 33:1–9 recalls 3:16–21. Follow 33:21–22 back to both the promise in 24:25–27 and the earlier speech restriction in 3:26–27. The restriction allowed speech at the LORD’s direction. The report arrives in the morning after the LORD’s hand was upon the prophet in the evening.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,346 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,402 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.

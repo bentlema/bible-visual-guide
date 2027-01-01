@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Keep Ezekiel’s visible signs specific to their passages · January 1, 2027
+
+[Portrait review](section-review/portrait-audit.md) adds two studies covering three sections. [Reading links](section-review/scene-links.md) adds 28 paths, including the siege date and later report. All 2,402 directions and 6,916 chapter returns passed simulation. Use [validator 198](https://github.com/bentlema/terraform/pull/198) or later. No rendering, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Separate the Transfiguration study from ordinary ministry scenes · January 1, 2027
 
 [Appearance review](section-review/portrait-audit.md) adds an owner-review study in four passages and checks 18 appearances across six treatments. [Reading paths](section-review/scene-links.md) adds 27 connections. All 2,346 directions passed simulation. Use [validator #197](https://github.com/bentlema/terraform/pull/197) before packaging. No rendering, approval or deployment.

@@ -2723,6 +2723,28 @@
       ],
       "decision": "Owner review only. Use one identity across the mountain accounts. Treat the shining face and white garment as a distinct appearance. Preserve the differences in the witnesses’ accounts and keep the Father unseen.",
       "prompt": "After owner selection of the adult reference, preserve the same face, hair and adult proportions. Single frontal head and shoulders of Jesus Christ, eyes open, face shining as the sun, garment white as light. Use reserved ivory paper and delicate golden washes to carry the radiance while fine engraved lines retain the facial structure. No crown, lettering, additional figures or scenic background. The rendering technique is an artistic choice."
+    },
+    {
+      "id": "ezekiel/ezekiel-son-of-buzi",
+      "name": "Ezekiel after the shaving sign",
+      "stage": "shorn",
+      "evidence": [
+        "Ezekiel 5:1-4",
+        "Ezekiel 4:1-3"
+      ],
+      "decision": "Reserve the shorn appearance for the weighing and division. Keep the tile from the earlier sign. Do not assume a permanent change of appearance.",
+      "prompt": "Preserve the adult priest’s face, brow line, ears and nose from the selected reference. Newly shaved scalp and beard area, no wounds, no head covering. Restrained expression, pale linen at the shoulders. Diffuse light reveals the contours formerly framed by hair. Leave the razor, balance and divided hair for the scene. One clothed adult facing forward at eye level, head and shoulders, rich watercolor over fine engraved ink on warm ivory with no lettering. Colour and unspecified design details are editorial choices."
+    },
+    {
+      "id": "ezekiel/ezekiel-son-of-buzi",
+      "name": "Ezekiel on the morning after his wife’s death",
+      "stage": "bereavement-sign",
+      "evidence": [
+        "Ezekiel 24:15-18",
+        "Ezekiel 24:19-24"
+      ],
+      "decision": "Use after the evening loss and during the explanation. Keep the earlier pot scene separate. Shoes belong in the full scene, outside the portrait crop.",
+      "prompt": "Keep the adult Ezekiel reference recognizable under a bound linen headdress. Leave his lips uncovered. Quiet eyes without visible tears, slight tension in the cheeks and jaw, subdued earth tones. Preserve dignity and grief without exaggeration. No funeral props or additional figures. One clothed adult facing forward at eye level, head and shoulders, rich watercolor over fine engraved ink on warm ivory with no lettering. Colour and unspecified design details are editorial choices."
     }
   ],
   "people": {
@@ -4593,7 +4615,9 @@
     "ZihaOphel": "nehemiah/ziha-at-ophel",
     "TartanAshdod": "isaiah/tartan-at-ashdod",
     "JehielStores": "2-chronicles/jehiel-overseer-of-offerings",
-    "JesusMount": "matthew/jesus-christ"
+    "JesusMount": "matthew/jesus-christ",
+    "EzekielShorn": "ezekiel/ezekiel-son-of-buzi",
+    "EzekielGrief": "ezekiel/ezekiel-son-of-buzi"
   },
   "columns": [
     "subject",
@@ -6391,6 +6415,12 @@
       },
       "GogMagogEz": {
         "38-39": "identity-review"
+      },
+      "EzekielShorn": {
+        "5": "shorn"
+      },
+      "EzekielGrief": {
+        "24": "bereavement-sign"
       }
     },
     "daniel": {

@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Ezekiel’s signs](portrait-audit.md) distinguishes the shorn and bereavement studies. Package the updated validator first.
+
 [Appearance review](portrait-audit.md) preserves one identity across six treatments. Package the reader with Transfiguration stage support.
 
 [Portrait guidance](scene-links.md) links comparison passages without assigning reference-only entries to the cast.
