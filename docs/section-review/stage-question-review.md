@@ -37,7 +37,7 @@ Judah anoints David in 2 Samuel 2:4. The age of thirty in 5:4 marks the beginnin
 
 ## One person in multiple stages
 
-The nine sections below each use multiple cast tokens for one identity. The reader export lists the person once and retains all pending studies. The primary portrait has no stage label in that list. Read the scene text for the order of shots, especially in Paul’s recollection.
+The thirteen sections below each use multiple cast tokens for one identity. The reader export lists the person once and retains all pending studies. The primary portrait has no stage label in that list. Read the scene text for the order of shots, especially in Paul’s recollection.
 
 | Section | Treatment |
 |---|---|
@@ -49,6 +49,9 @@ The nine sections below each use multiple cast tokens for one identity. The read
 | Acts 7:9–16 | Joseph passes from youth to the governor’s office. |
 | Acts 7:17–29 | The infant Moses and Moses at forty require two studies. |
 | Acts 22:1–5 | The mature speaker recalls his education under Gamaliel. Return to the speaker after the recollection. |
+| Acts 22:6–16 and 26:9–18 | The mature speaker recalls the Damascus period. Use the same primary design as Acts 9 for that period, subject to approval. |
+| Acts 22:17–21 | The mature speaker recalls the temple vision and, within it, young Saul guarding the clothes in Acts 7:58. Hold both studies. |
+| 2 Corinthians 11:30–33 | Distinguish the mature narrator from the Damascus escape, matching Acts 9:25. |
 
 ## Life stages
 

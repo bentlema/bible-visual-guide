@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 296 reviewed section anchors with 369 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 325 reviewed section anchors with 410 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -89,8 +89,16 @@ Matthew 24, Mark 13 and Luke 21 share the temple prediction, warnings, testimony
 
 [Relationship evidence](https://github.com/bentlema/terraform/pull/171) distinguishes quoting someone from speaking about that person. A quotation alone does not put the quoted speaker in the room.
 
+## Damascus, Joppa and Caesarea
+
+- Read Acts 9:1–19 alongside 22:6–16 and 26:9–18. The narrator describes companions standing speechless, hearing a voice and seeing no man. Before the Jerusalem crowd Paul reports their sight of the light and that they did not hear the voice of the speaker. Before Agrippa he reports all falling to earth and the Hebrew address. Preserve the separate accounts. Leave the precise sequence of postures and the hearing question open.
+- Acts 9:12 anticipates the visit in a vision. Verse 17 records Ananias laying hands on Saul. Acts 22:14–16 gives his instructions. Keep the direct commission in Acts 26:16–18 in the Lord’s speech. Acts 22:21 concerns the temple vision.
+- Compare Acts 9:23–25 with 2 Corinthians 11:32–33. Preserve the watch at the gates and the window in the wall. Keep Aretas separate from his governor. Preserve the trip to Arabia in Galatians 1:17 without imposing a date within Acts 9.
+- In Acts 9:43 Peter stays with Simon the tanner. Cornelius sends two servants and one soldier in 10:7–8. The six brethren of 11:12 accompany Peter from Joppa. Keep the groups separate. Peter recalls the earlier outpouring and the promise in 11:15–16. Compare Acts 2:1–4 and 1:5.
+- Acts 11:19 returns to scattering after Stephen’s death. Follow Barnabas to Tarsus and back with Saul. Compare the relief in 11:29–30 with the return in 12:25.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 738 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 820 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.

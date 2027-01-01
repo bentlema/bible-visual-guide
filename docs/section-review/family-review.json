@@ -3829,6 +3829,8 @@
     "MosesFortyAc": "exodus/moses",
     "JosephYoungAc": "genesis/joseph",
     "JacobElderAc": "genesis/jacob",
+    "SaulYoungAc": "acts/paul-of-tarsus",
+    "SaulDamascusAc": "acts/paul-of-tarsus",
     "SaulStudentAc": "acts/paul-of-tarsus",
     "PhebeOfCenchreaRo0": "romans/phebe-of-cenchrea",
     "EpaenetusOfAchaiaRo1": "romans/epaenetus-of-achaia",
@@ -6487,6 +6489,9 @@
       },
       "JacobElderAc": {
         "7": "older-adult"
+      },
+      "SaulYoungAc": {
+        "22": "young-adult"
       },
       "SaulStudentAc": {
         "22": "student"
