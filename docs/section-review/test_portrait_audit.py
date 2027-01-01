@@ -1,7 +1,7 @@
 """Synthetic cases for the private roster audit."""
 import unittest
 from unittest.mock import Mock
-from portrait_audit import check_guidance, review_candidates, check_findings, check_routes, summarize
+from portrait_audit import check_treatments, check_guidance, review_candidates, check_findings, check_routes, summarize
 
 
 class PortraitAuditTests(unittest.TestCase):
@@ -23,6 +23,15 @@ class PortraitAuditTests(unittest.TestCase):
             check_guidance([dict(entry, id="genesis/other")], rows, [], {}, pce)
         rows[0]["frontal"] = {"prompt_sha256": "sample"}
         self.assertEqual(check_guidance([entry], rows, [], {}, pce)["guided_with_prompt"], 1)
+
+    def test_scene_treatments(self):
+        books = {"Genesis": [[1, 1, 2, "waters", [], []], [1, 3, 5, "cast", ["a"], []]]}
+        self.assertEqual(check_treatments({"Genesis": {"landscape": ["1:1-2"]}}, books),
+                         {"landscape": 1})
+        for groups in ({}, {"map": ["1:1-2", "1:1-2"]}, {"map": ["1:3-5"]},
+                       {"unknown": ["1:1-2"]}, {"map": ["1:1-2"], "sign": ["1:1-2"]}):
+            with self.subTest(groups=groups), self.assertRaises(ValueError):
+                check_treatments({"Genesis": groups}, books)
 
     def test_reference_overlap(self):
         rows = [{"id": "a", "anchors": ["John 1:2", "John 1:3"],
@@ -113,6 +122,7 @@ class ParallelRegisters(unittest.TestCase):
         self.chr = read("1-chronicles")
         self.ex = read("exodus")
         self.nu = read("numbers")
+        self.deut = read("deuteronomy")
         self.jos = read("joshua")
         self.jdg = read("judges")
 
@@ -138,6 +148,17 @@ class ParallelRegisters(unittest.TestCase):
             "numbers/gideoni-father-of-abidan", "numbers/ammishaddai-father-of-ahiezer",
             "numbers/ocran-father-of-pagiel", "numbers/deuel-father-of-eliasaph",
             "numbers/enan-father-of-ahira"])
+
+    def test_torah_treatments_and_scouts(self):
+        import json
+        from pathlib import Path
+        root = Path(__file__).parent
+        register = json.loads((root / "scene-treatments.json").read_text(encoding="utf8"))
+        for book in ("Genesis", "Exodus", "Leviticus", "Numbers", "Deuteronomy"):
+            lines = (root / (book.lower() + ".txt")).read_text(encoding="utf8").splitlines()
+            empty = [line.split()[0] for line in lines if " - | " in line]
+            self.assertCountEqual(empty, [ref for refs in register[book].values() for ref in refs])
+        self.assertEqual(self.deut["1:19-25"][1:], self.nu["13:1-16"][1:13])
 
     def test_scouts_and_land_register(self):
         names = self.nu["13:1-16"]

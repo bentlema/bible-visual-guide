@@ -167,7 +167,7 @@
 33:17-20 JacobGe189 | Show booths for cattle at Succoth, then the purchased field and altar near Shechem.
 34:1-7 DinahGe87 JacobGe189 | Preserve Dinah’s privacy. Move from her departure to Jacob hearing the report and her brothers returning.
 34:8-12 HamorGe144 ShechemGe366 | Hamor offers settlement and trade while Shechem asks what gift is required.
-34:13-17 - | Keep the brothers together as they make their deceitful condition for intermarriage.
+34:13-17 ShechemGe366 HamorGe144 | Show Shechem and his father Hamor listening to the deceitful condition for intermarriage. Keep the sons of Jacob together without choosing one spokesman.
 34:18-24 HamorGe144 ShechemGe366 | Hear the proposal at the city gate. Keep the procedure outside the frame.
 34:25-29 SimeonGe383 LeviGe243 DinahGe87 | Follow Simeon and Levi bringing Dinah out. Show the emptied streets and plunder from a distance.
 34:30-31 JacobGe189 SimeonGe383 LeviGe243 | Face Jacob toward his sons as fear of retaliation meets their answer about Dinah.
@@ -212,7 +212,7 @@
 42:1-5 JacobGe189Elder BenjaminGe59 | Ten brothers depart for grain. Keep Benjamin at home beside Jacob.
 42:6-17 JosephGe215 | The brothers bow before a governor they fail to recognize. Stay on Joseph as he recalls the dreams.
 42:18-24 JosephGe215 ReubenGe342 SimeonGe383 JosephsInterpreterGe216 | Keep the interpreter visible during the brothers’ admission. Joseph turns away to weep before Simeon is bound.
-42:25-28 - | At the lodging place a hand reaches for provender and finds money at the sack’s mouth.
+42:25-28 JosephGe215 | Begin with Joseph ordering grain, returned money and provisions for the journey. At the inn a hand reaches for provender and finds money at the sack’s mouth. Leave that brother unnamed.
 42:29-38 JacobGe189Elder ReubenGe342 BenjaminGe59 | The bags are emptied before Jacob. End on his refusal after Reuben’s offer.
 43:1-10 JudahGe220 JacobGe189Elder | Judah makes himself surety as diminishing food forces another journey.
 43:11-14 JacobGe189Elder | Set balm, honey, spices, myrrh, nuts and almonds beside double money as Israel prays for mercy.

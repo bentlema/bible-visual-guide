@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Review all Torah scenes without assigned portraits · January 1, 2027
+
+[Scene treatments](../section-review/scene-treatments.md) cover 309 sections in five books. Four more drafts have matching cast. Independent verse and register checks passed for the pinned text and saved approvals. Of 4,834 drafts, 594 have matching cast, 2,134 carry holds and 2,106 lack individual tokens. Continue with Joshua through the histories. See bentlema/terraform#108 for archive filters. Local Python tests await workspace recovery. No new approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Record KJV guidance for the 35 portrait gaps · January 1, 2027
 
 [Lettering review](../section-review/lettering-review.md) and the audit distinguish twelve register entries from 23 conditional identity studies. All 35 IDs are distinct, eight occur in casts and no lettering entry occurs in a cast. Checked primary wording and study decisions against pinned sources. Dashboard source merged in bentlema/terraform#107. Python tests and a fresh private audit await workspace recovery. No new approvals, production prompts or deployment.
