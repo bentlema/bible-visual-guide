@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,646 reviewed section anchors with 1,903 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,671 reviewed section anchors with 1,938 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -401,3 +401,11 @@ Follow all ten sections of Joel in order. Compare the crop losses and interrupte
 Joel 2:28 begins with afterward and places the old men’s dreams before the young men’s visions. Acts 2:17 uses the last days and reverses that order. Retain the existing Peter quotation link and keep the signs within his quotation. Preserve delivered in Joel 2:32 and saved in Acts 2:21.
 
 Nine scene descriptions revised. The reference check covered 31,102 verses in sequence and 1,903 distinct links, including 13 additions. Cast lists remain unchanged. The offline workspace prevented local reader simulation for this change. No live deployment or rendering.
+
+## Amos and the report from Bethel
+
+Follow all 24 Amos sections in order. Compare the pledges and false balances with Exodus 22, Leviticus 19 and Deuteronomy 24–25. The reference to Uzziah’s earthquake in Zechariah 14:5 looks back to the landmark used for dating in Amos 1:1. Preserve the distinction between the warning against Jeroboam’s house and Amaziah’s report about the king himself. [Graph #221](https://github.com/bentlema/terraform/pull/221) adds the report and the reply in source. Live deployment remains unverified.
+
+Keep Chiun and Damascus in Amos 5 and Remphan and Babylon in Acts 7. Preserve the remnant of Edom in Amos 9 and the residue of men in Acts 15. Retain the two existing comparison links without assigning James a new identity.
+
+Ten descriptions revised and 35 links added. After the workspace reconnected, all 214 navigation directions added across Hosea, Joel and Amos passed simulated focus and scroll checks. All 128 local graph tests passed. No casting or approval changes.
