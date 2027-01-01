@@ -73,7 +73,7 @@ def require(condition, detail):
 
 def check_family(chapters, people):
     review = json.loads((HERE / 'family-review.json').read_text(encoding='utf8'))
-    codes = {'Judges': 'Jg', 'Joshua': 'Jos', 'Exodus': 'Ex', '1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
+    codes = {'Ruth': 'Ru', 'Judges': 'Jg', 'Joshua': 'Jos', 'Exodus': 'Ex', '1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
 
     def citation(ref):
         book, loc = ref.rsplit(' ', 1)
@@ -165,16 +165,24 @@ def audit(pce, inventory, snapshot=None):
     approved = approved_people(people, snapshot)
     ids, holds = check_family(chapters, people)
     print(len(people), 'people', prompts, 'frontal checksums', dict(states))
-    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('2Sa', '2-samuel', 4)]:
+    totals = Counter()
+    covered = set()
+    seen_books = set()
+    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('2Sa', '2-samuel', 5)]:
+        require(book not in seen_books, book)
+        seen_books.add(book)
+        require((book, end) in chapters, (book, end))
         expected = [(ch, v) for ch in range(1, end+1) for v in chapters[book, ch]]
         actual = []
         cast = set()
         stage_review = set()
         scenes = (HERE / (slug + '.txt')).read_text(encoding='utf8').splitlines()
+        review_required = set()
         for line in scenes:
             head, brief = line.split(' | ', 1)
             ref, *names = head.split()
             require(brief.strip() and names, line)
+            require(len(set(names)) == len(names) and ('-' not in names or names == ['-']), line)
             chapter, bounds = ref.split(':')
             first, _, last = bounds.partition('-')
             require(int(first) <= int(last or first), ref)
@@ -187,12 +195,28 @@ def audit(pce, inventory, snapshot=None):
                         continue
                 require(ids[name] in people, name)
                 cast.add(name)
+                if ids[name] not in approved:
+                    review_required.add(ref)
                 if book in ('Le', 'Nu', 'De', 'Jos'):
                     require(ids[name] in approved, name)
         require(actual == expected, slug)
+        covered.update((book, ch) for ch in range(1, end + 1))
+        totals.update(drafts=len(scenes), verses=len(actual),
+                      flagged=len(review_required | stage_review))
         print(slug, len(scenes), 'drafts', len(actual), 'verses',
               len(stage_review), 'sections with portrait studies pending',
+              len(review_required | stage_review), 'sections with any tracked cast hold',
               sorted(n for n in cast if ids[n] not in approved), 'awaiting approval')
+
+    remaining = sum(len(v) for key, v in chapters.items() if key not in covered)
+    require(totals['verses'] + remaining == 31102, 'verse accounting')
+    complete_ranges = {book for book in seen_books
+                       if all(key in covered for key in chapters if key[0] == book)}
+    print('Section drafts only:', totals['drafts'], 'drafts covering', totals['verses'],
+          'verses in', len(covered), 'chapters,', len(complete_ranges), 'whole books.')
+    print(totals['flagged'], 'drafts with tracked portrait holds. All drafts need editorial review.')
+    print('Outside this register:', len(chapters) - len(covered), 'chapters,', remaining, 'verses.')
+    return totals
 
 
 if __name__ == '__main__':

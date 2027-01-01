@@ -186,6 +186,29 @@
       ],
       "decision": "Preserve the adult study separately. Five dates the earlier incident, not Ishbosheth’s death. Do not confuse him with Rizpah’s son in 2 Samuel 21:8.",
       "prompt": "Show a five-year-old boy in a simple cream tunic with a blue-grey shoulder wrap. Retain soft hazel-brown eyes, fine lashes and subtly uneven eyebrows from the adult design, with shorter child proportions and rounded cheeks. Frontal attentive expression, no distress, no injury or exaggerated disability. Use naturalistic watercolor and delicate engraved pen on warm ivory. One clothed subject, eye-level view, no lettering or border. Features and clothing beyond the cited text are proposed design choices."
+    },
+    {
+      "id": "ruth/naomi",
+      "name": "Naomi at the departure for Moab",
+      "stage": "before-bereavement",
+      "evidence": [
+        "Ruth 1:1-5",
+        "Ruth 1:19-22"
+      ],
+      "decision": "Earlier study for the journey only. The ten-year interval does not give her an exact age. Naomi and Mara remain one identity.",
+      "prompt": "Paint Naomi as a mature woman at departure, before the losses in Moab. Preserve the later design’s warm olive-brown complexion, broad brow, gently arched brows and spacing of the eyes. Soften the lines at the corners and darken a few strands beneath her plain linen covering. A dusty blue mantle falls over a travel tunic. Direct, watchful gaze, frontal head and shoulders, restrained engraved pen lines beneath rich natural watercolor on ivory. No lettering, mourning symbols or background figures. Fabric and age effects are artistic choices."
+    },
+    {
+      "id": "ruth/david",
+      "name": "David at the beginning of the Jerusalem reign",
+      "stage": "early-jerusalem",
+      "evidence": [
+        "2 Samuel 5:3-5",
+        "2 Samuel 5:9-12",
+        "1 Chronicles 3:4"
+      ],
+      "decision": "Use a later stage than accession at thirty. Compare the existing proposed adult sequence before admitting another version. Do not assign the exact same age to every event in this chapter.",
+      "prompt": "Use the mature Hebron likeness as the starting point. Retain the ruddy skin, rounded chin, full lower lip, brown eyes with rounded upper lids and dark wavy hair. Show the passage of several years through a fuller neatly tended beard and light creases beside the eyes. A woven deep blue mantle over a fine ivory tunic, no crown or weapon. Calm direct gaze in a frontal head-and-shoulders portrait. Rich watercolor with fine engraved pen lines and warm paper texture, no text. Costume and grooming are proposed design choices."
     }
   ],
   "people": {
@@ -281,7 +304,31 @@
     "YoungLevite": "judges/young-levite-of-bethlehemjudah",
     "GeraEhud": "judges/gera-father-of-ehud",
     "TimniteSister": "judges/younger-sister-of-timnite-wife",
-    "HostDaughter": "judges/daughter-of-old-man-of-gibeah"
+    "HostDaughter": "judges/daughter-of-old-man-of-gibeah",
+    "Elimelech": "ruth/elimelech",
+    "NaomiDeparture": "ruth/naomi",
+    "Naomi": "ruth/naomi",
+    "Mahlon": "ruth/mahlon",
+    "Chilion": "ruth/chilion",
+    "Orpah": "ruth/orpah",
+    "Ruth": "ruth/ruth",
+    "Boaz": "ruth/boaz",
+    "Overseer": "ruth/overseer-of-boaz-reapers",
+    "Nearer": "ruth/nearer-kinsman-of-elimelech",
+    "Obed": "ruth/obed-son-of-boaz",
+    "DavidJerusalem": "ruth/david",
+    "Hiram": "2-samuel/hiram-king-of-tyre",
+    "Eliphalet": "1-chronicles/eliphelet-1-chronicles-3-8",
+    "Shammua": "2-samuel/shammua-2-samuel-5-14",
+    "Shobab": "2-samuel/shobab-2-samuel-5-14",
+    "Nathan": "2-samuel/nathan-2-samuel-5-14",
+    "Solomon": "2-samuel/solomon-son-of-david",
+    "Ibhar": "2-samuel/ibhar",
+    "Elishua": "2-samuel/elishua",
+    "Nepheg": "2-samuel/nepheg-2-samuel-5-15",
+    "JaphiaSonOfDavid": "2-samuel/japhia-2-samuel-5-15",
+    "Elishama": "2-samuel/elishama-2-samuel-5-16",
+    "Eliada": "2-samuel/eliada-2-samuel-5-16"
   },
   "columns": [
     "subject",
@@ -757,6 +804,78 @@
       "killed",
       "Ishbosheth",
       "2 Samuel 4:5-8"
+    ],
+    [
+      "Hiram",
+      "sent_messengers_to",
+      "David",
+      "2 Samuel 5:11"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Shammua",
+      "2 Samuel 5:13-14"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Shobab",
+      "2 Samuel 5:13-14"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Nathan",
+      "2 Samuel 5:13-14"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Solomon",
+      "2 Samuel 5:13-14"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Ibhar",
+      "2 Samuel 5:13-15"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Elishua",
+      "2 Samuel 5:13-15"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Nepheg",
+      "2 Samuel 5:13-15"
+    ],
+    [
+      "David",
+      "parent_of",
+      "JaphiaSonOfDavid",
+      "2 Samuel 5:13-15"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Elishama",
+      "2 Samuel 5:13-16"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Eliada",
+      "2 Samuel 5:13-16"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Eliphalet",
+      "2 Samuel 5:13-16"
     ]
   ],
   "scene_reviews": {
@@ -801,6 +920,14 @@
       },
       "David": {
         "2-4": "age-30"
+      },
+      "DavidJerusalem": {
+        "5": "early-jerusalem"
+      }
+    },
+    "ruth": {
+      "NaomiDeparture": {
+        "1": "before-bereavement"
       }
     }
   }

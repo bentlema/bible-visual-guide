@@ -1,5 +1,22 @@
 # Section review through Revelation
 
+## Ruth and 2 Samuel 5
+
+[Ruth](ruth.txt) adds 21 sections covering all 85 verses. [2 Samuel](2-samuel.txt) reaches 135 verses across 32 sections. The offline audit now counts each section with a tracked missing portrait or age proposal once even when both apply. Its totals are scoped to this register. Older proposals elsewhere require reconciliation. A section without a tracked hold still requires review.
+
+[Reader evidence](https://github.com/bentlema/terraform/blob/caa95c269a02baa0c48d3d549c29a490f51fa14e/aws/portrait-dashboard/ruth.txt) connects the household to David. Ruth 4:18–22 and 1 Chronicles 2:5,9–15 place Salmon or Salma between Nahshon and Boaz. The earlier Exodus registry supplies the Ram and Amminadab links. Both reader tests traverse David to Judah. Naomi is Obed’s nurse, Ruth his mother. Mara is Naomi. Preserve the earlier hold on Orpah's mother. The nearer kinsman stays unnamed. Avoid inventing his degree of kinship or treating Ruth 4:3 as a complete sibling genealogy.
+
+| Review | Proposed edge | Evidence and treatment |
+| --- | --- | --- |
+| 13 | ruth/chilion spouse_of ruth/orpah | Probable. Ruth 1:2–5,8,14 gives two sons and two wives. Ruth 4:9–10 identifies Mahlon’s wife as Ruth, leaving Orpah paired to Chilion by elimination. The list order would give the wrong pairs. No automatic kinship. |
+| 14 | joshua/rahab-of-jericho parent_of ruth/boaz | Probable. Matthew 1:4–5 names Rachab. Joshua 6:25 records Rahab settling among Israel. Hebrews 11:31 and James 2:25 recall the spies but do not mention Salmon. Ruth 4:20–21 and 1 Chronicles 2:10–12 corroborate the paternal line only. A namesake remains possible. Preview only with a dagger, no implied co-parent, marriage or family likeness binding. |
+
+[Profile and link proposals](family-review.json) distinguish Naomi before her losses and David entering the Jerusalem period. His accession at thirty predates the second anointing by the Hebron reign of seven years and six months. Compare 2 Samuel 5:3–5 and 1 Chronicles 3:4. Keep the stated reign totals without imposing a precise date on every scene. Hiram sends craftsmen in 2 Samuel 5:11 and 1 Chronicles 14:1.
+
+For the eleven Jerusalem sons compare 2 Samuel 5:13–16 with 1 Chronicles 3:5–8 and 14:4–7. The last Eliphalet matches the terminal Eliphelet after Eliada in 3:8, distinct from the earlier 3:6 entry. Preserve the additional names in Chronicles. Keep the spelling comparisons Shimea/Shammua, Eliada/Beeliada and Bathshua/Bathsheba for reconciliation before assigning further maternal links. Japhia the son of David uses a distinct token from the king of Lachish. No production identity merge.
+
+Continue with 1 Samuel and 2 Samuel 6. Existing age studies and individual approvals remain separate.
+
 ## Judges and 2 Samuel 4
 
 [Judges](judges.txt) covers all 618 verses in 83 drafts. [2 Samuel](2-samuel.txt) now covers 110 verses in 26 drafts. Run `python3 docs/section-review/coverage.py source/data/TEXT-PCE.txt /path/to/private/bible.json /path/to/private/bible-review.json` with the full reader projection for the matching roster. Run `python3 docs/section-review/test_coverage.py` for six synthetic tests. Without the third path only historical decisions are evaluated. Keep both private inputs out of Git. The count is a snapshot and does not prove current object availability.
