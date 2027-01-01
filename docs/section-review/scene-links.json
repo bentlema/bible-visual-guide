@@ -2734,5 +2734,21 @@
   ["John 21:9-14", "recalls", "John 20:24-29"],
   ["Luke 24:44-49", "recalls", "Luke 18:31-34"],
   ["Matthew 28:16-20", "recalls", "Matthew 26:31-35"],
-  ["John 20:11-18", "recalls", "John 19:25-27"]
+  ["John 20:11-18", "recalls", "John 19:25-27"],
+  ["Acts 2:1-4", "continues", "Acts 1:15-26"],
+  ["Acts 3:1-10", "continues", "Acts 2:42-47"],
+  ["Acts 4:32-37", "continues", "Acts 4:23-31"],
+  ["Acts 5:12-16", "continues", "Acts 5:7-11"],
+  ["Acts 6:1-7", "continues", "Acts 5:33-42"],
+  ["Acts 1:1-5", "recalls", "Luke 1:1-4"],
+  ["Acts 1:1-5", "recalls", "John 14:25-31"],
+  ["Acts 1:15-26", "recalls", "Luke 3:21-22"],
+  ["Acts 1:15-26", "recalls", "Acts 1:6-11"],
+  ["Acts 1:15-26", "recalls", "John 18:1-11"],
+  ["Acts 2:1-4", "recalls", "Acts 1:6-11"],
+  ["Acts 2:22-36", "recalls", "Acts 2:1-4"],
+  ["Acts 4:13-22", "recalls", "Acts 3:1-10"],
+  ["Acts 4:32-37", "recalls", "Acts 2:42-47"],
+  ["Acts 5:27-32", "recalls", "Acts 4:13-22"],
+  ["Acts 5:12-16", "recalls", "Acts 3:11-16"]
 ]

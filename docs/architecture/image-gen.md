@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Jerusalem from the ascension through Gamaliel’s counsel · January 1, 2027
+
+Follow the selection of Matthias after the eleven gather. Leave the house at Pentecost unidentified. Peter cites Joel and the Psalms. The man who asks Peter and John for alms stands with them at the hearing. Keep the two examples in Gamaliel’s address in reported speech.
+
+[Graph #245](https://github.com/bentlema/terraform/pull/245) merged. Live deployment remains unverified. Local checks covered 31,102 verse addresses across 4,834 sections, 2,752 link pairs, the selection and gate cast tests and 32 navigation directions for 16 new links. No approval or rendering changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## The empty tomb and resurrection witnesses · January 1, 2027
 
 Mary Magdalene’s initial report to Peter and the other disciple concerns the missing body. Her later testimony concerns seeing Jesus. Preserve the messengers and timing each account gives. Only Luke names Cleopas. Thomas is absent at the first gathering in John. The invitation to examine Jesus’ hands and side does not establish physical contact.
