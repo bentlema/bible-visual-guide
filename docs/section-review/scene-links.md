@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,838 reviewed section anchors with 2,223 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,855 reviewed section anchors with 2,269 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -479,3 +479,9 @@ Read John 1:35–51 as two successive days. Preserve the unnamed hearer with And
 Compare the accounts of Simon’s wife’s mother. Matthew describes a touch, Mark describes Jesus lifting her up by the hand, and Luke records the rebuke of the fever. [Graph #226](https://github.com/bentlema/terraform/pull/226) adds evidence for Simon’s name and reply and records Nathanael’s exchange. Live deployment remains unverified.
 
 Seven descriptions revised. The register check verified all 27 new pairs in both directions, all 31,102 verse references and unchanged cast keys. Reader simulation remains pending for the 124 links since the last local check.
+
+## Healing and sabbath comparisons
+
+Keep Mark’s four bearers and Luke’s tiling in their respective scenes. Matthew gives neither detail. Compare all three cleansing accounts with the priestly examination and the alternative offerings of Leviticus 14 without deciding which offering was brought. Compare the grain passages with the law on hand plucking and the sabbath separately. Keep Abiathar in Mark 2:26 and Ahimelech at Nob in 1 Samuel 21:1 without an inferred face or harmonization. Only Luke specifies the right hand.
+
+[Graph #227](https://github.com/bentlema/terraform/pull/227) expands four existing records and distinguishes Matthew’s response from Levi’s. Live deployment remains unverified. Ten descriptions revised. All 134 local relationship tests passed. The reader simulation verified the preceding 248 directions through the Capernaum review and all 92 new directions in this batch. No changes to casting or approval history.

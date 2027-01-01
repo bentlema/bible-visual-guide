@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Healing and sabbath comparisons · January 1, 2027
+
+Keep Mark’s four bearers and Luke’s tiling in their respective scenes. Matthew gives neither detail. Compare all three cleansing accounts with the priestly examination and the alternative offerings of Leviticus 14 without deciding which offering was brought. Compare the grain passages with the law on hand plucking and the sabbath separately. Keep Abiathar in Mark 2:26 and Ahimelech at Nob in 1 Samuel 21:1 without an inferred face or harmonization. Only Luke specifies the right hand.
+
+[Graph #227](https://github.com/bentlema/terraform/pull/227) expands four existing records and distinguishes Matthew’s response from Levi’s. Live deployment remains unverified. Ten descriptions revised. All 134 local relationship tests passed. The reader simulation verified the preceding 248 directions through the Capernaum review and all 92 new directions in this batch. No changes to casting or approval history.
+
+Diagram review — Existing reader links and person records support this evidence. No queue, service or permission changes.
+
 ## The first disciples and Capernaum · January 1, 2027
 
 Read John 1:35–51 as two successive days. Preserve the unnamed hearer with Andrew and Cephas in Jesus’s address to Simon. Compare the naming notices in Mark and Luke without making one composite scene. Compare the Galilean calls while keeping the hired servants in Mark and the two laden ships in Luke. Luke 5:6 records a broken net. John 21:11 explicitly keeps the later net intact. Keep those catches separate.
