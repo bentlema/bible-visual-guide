@@ -1,5 +1,15 @@
 # A queue for each step of image production
 
+## The Twelve and John’s messengers · January 1, 2027
+
+Compare Matthew’s instruction about what to provide, Mark’s staff and sandals, and Luke’s instruction to take no staves. The lists do not assign travel partners. [Graph #229](https://github.com/bentlema/terraform/pull/229) preserves the unresolved identification of Judas of James by withholding Luke 9 as personal evidence for Thaddaeus. Deployment remains unverified.
+
+Follow the news from Nain to John’s two messengers. Jesus speaks about John after they leave. Isaiah 35 and 61 are thematic echoes, not verbatim quotations. The Herod comparison in Luke 9 concerns the reports he heard. Luke does not stage the birthday banquet there.
+
+Local checks covered all 31,102 verses in 4,834 sections and 68 navigation directions for 34 new links. Cast keys and approvals are unchanged.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## The crossing and Jairus’s household · January 1, 2027
 
 Compare the centurion’s words in Matthew 8 with the two delegations in Luke 7. Follow the order of the storm and the question about fear in each Gospel. Preserve Matthew’s two men and the individual testimony in Mark and Luke. Matthew’s unnamed ruler reports death at the outset. In Mark and Luke news reaches Jairus after the woman comes forward. Keep all cast keys unchanged.
