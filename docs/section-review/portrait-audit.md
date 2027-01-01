@@ -43,6 +43,8 @@ The [identity cast review](identity-cast.md) checks each explicit identity hold 
 
 [Household roles](https://github.com/bentlema/terraform/pull/192) adds ten links. Both sons in 2 Kings 4 help their mother and one reports the supply exhausted. The father question remains open. In Judges 17 the Levite’s service in the household does not make him Micah’s child.
 
+[Scene-only roles](scene-only-roles.md) records 23 cast IDs with 34 assignments outside the person graph. [Three additional links](https://github.com/bentlema/terraform/pull/194) retain Davidic descent without assigning Solomon’s face, the visit in Daniel 11:6 without a marriage and the warning in Revelation 2:18–21 without using the earlier queen’s portrait.
+
 ## Multiple stages in one section
 
 Thirteen sections use multiple tokens for one person. Keep one entry in the reader and retain every pending stage in first appearance order. The export test checks all thirteen against the actual briefs. The selected primary alone cannot clear a change of age or condition.
@@ -724,7 +726,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 1,127 scene connections separately from the 6,768 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 1,127 scene connections separately from the 6,771 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 
