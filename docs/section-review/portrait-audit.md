@@ -77,6 +77,8 @@ The [reader test](https://github.com/bentlema/terraform/pull/182) uses a synthet
 
 ## All 35 missing prompts
 
+The [reader comparison paths](scene-links.md) now cover every primary guidance passage and its listed comparisons. The 12 lettering entries have two reference results each and no assigned cast. The 23 identity studies have 13 assigned appearances and 15 reference-only results. These counts are per entry and can overlap in a section.
+
 The [study register](family-review.json) now covers the eight held people used in eleven drafts. The eldest servant spans Genesis 24. Abimelech, Phichol, Judith and Bashemath daughter of Elon occur in chapter 26. Mahalath appears in 28:6–9 and the interpreter in 42:18–24. Keep the Hebrew struck in Exodus 2:11 distinct in staging from the next day’s dispute. An identity study cannot authorize a new face.
 
 The eight cast studies account for 13 appearances in 11 drafts. Keep the steward’s silver beard and umber mantle consistent through all five sections of Genesis 24 without naming him Eliezer. Abimelech appears twice. At the meeting in Genesis 26:26–33 reserve distinct positions for the ruler, Ahuzzath and Phichol. The two women in 26:34–35 each retain a separate study. Keep the possible name correspondences with chapter 36 open. The interpreter remains distinct from Joseph. Leave the Hebrew in Exodus 2:11 separate from both roles in verse 13.
@@ -734,7 +736,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 1,127 scene connections separately from the 6,777 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 1,146 scene connections separately from the 6,777 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 

@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,098 reviewed section anchors with 1,127 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,123 reviewed section anchors with 1,146 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -234,8 +234,18 @@ Follow the Judah register in 1 Chronicles 2 and the movements of David’s suppo
 
 Compare the book discovery and delegation in 2 Kings 22 with 2 Chronicles 34. Preserve Achbor son of Michaiah and Asahiah in Kings, Abdon son of Micah and Asaiah in Chronicles. Follow Huldah’s reply in both. A parallel link does not settle a name variant.
 
+## Portrait guidance passages
+
+[Scenes and cited passages](https://github.com/bentlema/terraform/pull/196) combines cast assignments with the sections intersecting the displayed guidance reference. A section appears once for each entry being reviewed. A reference alone never assigns a face. An additional 19 pairs connect the starting section of each reference to its comparison passages when the verses occupy different sections.
+
+* Genesis 24:2–10 spans the first two drafts. Both already have the steward in the cast. His other three assigned scenes remain accessible. Compare Genesis 15:2 without naming the steward.
+* Genesis 25:3 and 1 Chronicles 1:32 open the two Dedan lists. The second stops at Dedan. Its inclusion documents the comparison even though it omits the three names.
+* In Genesis 36 compare the repeated positions of Anah and Dishon before using 1 Chronicles 1. Keep the two Timna contexts distinct. Parallel reading does not authorize a portrait merger.
+
+The simulated reader used all 35 guidance entries and returned 52 results across those filters. Thirteen were cast appearances and 39 were references only. All 52 returned to the expected chapter card.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,254 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,292 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
