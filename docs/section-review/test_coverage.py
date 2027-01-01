@@ -419,6 +419,29 @@ class CanonTests(unittest.TestCase):
         }.items():
             for target in targets:
                 self.assertIn([source, "parallel", target], links)
+        for expected in (
+            ["Jonah 1:7-12","continues","Jonah 1:1-6"],
+            ["Jonah 1:13-17","continues","Jonah 1:7-12"],
+            ["Jonah 2:1-6","continues","Jonah 1:13-17"],
+            ["Jonah 2:7-10","continues","Jonah 2:1-6"],
+            ["Jonah 3:1-4","continues","Jonah 2:7-10"],
+            ["Jonah 3:5-10","continues","Jonah 3:1-4"],
+            ["Jonah 4:1-5","continues","Jonah 3:5-10"],
+            ["Jonah 4:6-11","continues","Jonah 4:1-5"],
+            ["Matthew 12:38-45","parallel","Luke 11:27-36"],
+            ["Matthew 12:38-45","recalls","Jonah 1:13-17"],
+            ["Matthew 16:1-4","recalls","Jonah 1:13-17"],
+            ["Jonah 3:1-4","recalls","Jonah 1:1-6"],
+            ["Matthew 12:38-45","recalls","Jonah 3:1-4"],
+            ["Matthew 12:38-45","recalls","Jonah 3:5-10"],
+            ["Matthew 12:38-45","recalls","1 Kings 10:1-5"],
+            ["Matthew 12:38-45","recalls","2 Chronicles 9:1-4"],
+            ["Luke 11:27-36","recalls","Jonah 3:1-4"],
+            ["Luke 11:27-36","recalls","Jonah 3:5-10"],
+            ["Luke 11:27-36","recalls","1 Kings 10:1-5"],
+            ["Luke 11:27-36","recalls","2 Chronicles 9:1-4"],
+        ):
+            self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
         for earlier, later in zip(esther, esther[1:]):
             self.assertIn([later, "continues", earlier], links)

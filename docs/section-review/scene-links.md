@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,536 reviewed section anchors with 1,742 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,548 reviewed section anchors with 1,762 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -363,3 +363,11 @@ Read all 39 sections in sequence. Compare the two calls for scribes on 13 Nisan 
 [Dashboard graph #216](https://github.com/bentlema/terraform/pull/216) separates the two grants of the ring from Esther’s appointment of Mordecai. Keep Abihail as father, Mordecai as cousin and adoptive caregiver, and Hadassah and Esther as one person. Graph changes are merged in source. Live deployment remains unverified.
 
 Seven descriptions revised, 29 transitions and 14 recalls added. All 86 new directions passed simulated focus and scroll checks. Cast assignments and approval history are unchanged.
+
+## Jonah and the sign of Jonas
+
+Read all nine Jonah sections in order. Keep the sailors’ sacrifice and vows before the great fish in Jonah 1:15–17. The people proclaim a fast before the king rises in 3:5–6. Leave the closing question unanswered.
+
+Matthew 12:40 uses whale where Jonah 1:17 uses great fish. Preserve each reading. Matthew puts Nineveh before the queen and follows the swept house with the return of the spirit and seven others. Luke 11:31–32 puts the queen first. Compare the queen’s visit with Kings and Chronicles without staging her in the crowd. Matthew 16:4 names the sign without retelling it.
+
+[Dashboard graph #217](https://github.com/bentlema/terraform/pull/217) records Solomon answering the queen and Jesus answering the woman in the crowd. Live deployment remains unverified. Seven scene drafts revised, 20 links added and all 40 new directions tested in the reader simulation. No casting or approval changes.
