@@ -2799,5 +2799,15 @@
   ["Acts 20:1-6", "route", "Acts 19:21-27"],
   ["Acts 20:1-6", "route", "Acts 19:28-34"],
   ["Acts 27:1-8", "route", "Acts 19:28-34"],
-  ["Acts 23:6-11", "recalls", "Acts 19:21-27"]
+  ["Acts 23:6-11", "recalls", "Acts 19:21-27"],
+  ["Acts 21:7-16", "recalls", "Acts 11:27-30"],
+  ["Acts 21:7-16", "route", "Acts 8:36-40"],
+  ["Acts 21:7-16", "recalls", "Acts 20:17-27"],
+  ["Acts 21:27-36", "recalls", "Acts 21:7-16"],
+  ["Acts 21:27-36", "route", "Acts 20:1-6"],
+  ["Acts 21:17-26", "recalls", "Acts 15:13-21"],
+  ["Acts 22:22-30", "parallel", "Acts 16:35-40"],
+  ["Acts 23:23-30", "recalls", "Acts 23:6-11"],
+  ["Acts 23:31-35", "recalls", "Acts 21:37-40"],
+  ["Acts 23:31-35", "route", "Acts 21:7-16"]
 ]

@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Trace the Jerusalem warnings, arrest and transfer to Caesarea in Acts 20–23 · January 1, 2027
+
+Keep the report of Eutychus taken up dead and the closing comfort when brought alive. Follow the warnings from Miletus through Tyre and Caesarea, where Agabus binds his own limbs. Trophimus is seen in the city. His entry into the temple is a supposition. Compare the two Roman citizenship exchanges at Philippi and Jerusalem as distinct incidents. Keep the two Ananias portraits separate and distinguish Lysias’s letter from the narrated sequence.
+
+[Graph #252](https://github.com/bentlema/terraform/pull/252) merged. Live deployment remains unverified. All 143 relationship and 40 section CanonTests passed locally. Ten links bring the register to 2,811 pairs across 2,031 anchors. The historical inventory audit accounted for 4,834 drafts across 66 books, 1,189 chapters and 31,102 verses. It does not establish current approvals. No rendering or approval changes.
+
 ## Trace Apollos and Paul between Corinth and Ephesus in Acts 18–19 · January 1, 2027
 
 Place Apollos at Corinth while Paul speaks to the disciples at Ephesus. Keep the vow in narration and avoid assigning a face to the haircut. Paul stays outside the theatre. Keep Gaius of Macedonia distinct from Gaius of Derbe and follow Aristarchus from the theatre to the voyage in Acts 27.
