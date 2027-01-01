@@ -2791,5 +2791,13 @@
   ["Acts 16:1-5", "route", "Acts 14:19-23"],
   ["Acts 16:35-40", "recalls", "Acts 16:16-24"],
   ["Acts 16:35-40", "route", "Acts 16:11-15"],
-  ["Acts 18:1-8", "route", "Acts 17:10-15"]
+  ["Acts 18:1-8", "route", "Acts 17:10-15"],
+  ["Acts 19:1-7", "route", "Acts 18:18-23"],
+  ["Acts 19:1-7", "recalls", "Mark 1:1-8"],
+  ["Acts 19:1-7", "recalls", "Matthew 3:7-12"],
+  ["Acts 19:35-41", "recalls", "Acts 19:21-27"],
+  ["Acts 20:1-6", "route", "Acts 19:21-27"],
+  ["Acts 20:1-6", "route", "Acts 19:28-34"],
+  ["Acts 27:1-8", "route", "Acts 19:28-34"],
+  ["Acts 23:6-11", "recalls", "Acts 19:21-27"]
 ]
