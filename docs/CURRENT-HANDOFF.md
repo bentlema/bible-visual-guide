@@ -1,5 +1,12 @@
 # Current handoff — Visual Bible Guide
 
+## Genesis identity review · December 31, 2026
+
+Reviewed nine existing links against the checksum-verified KJV PCE. Cases 2 and 4–8 are probable. Cases 1, 3 and 9 remain unresolved. These are editorial judgments about mapping passages to IDs. No person was merged or added. Keep all nine out of default ancestry. The optional preview uses the six probable links only in generation lists and marks paths that depend on them with †. Keep sibling and co-parent inference unchanged.
+
+
+[Full KJV review and evidence](architecture/genesis-identity-review.md). Retain both Anahs and Dishons. Continue the cross-book inventory with Leviticus.
+
 ## Scene style reference · December 31, 2026
 
 At scene planning, revisit the [126-style illustration atlas](https://github.com/bentlema/public-domain-book-republishing/tree/main/research/illustration-atlas) via the [scene roadmap](architecture/image-gen.md#navigation-roadmap). Keep approved portrait references and review gates in place.

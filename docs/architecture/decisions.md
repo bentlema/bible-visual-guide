@@ -1,5 +1,12 @@
 # Architecture decision register
 
+## Genesis identity review · December 31, 2026
+
+Reviewed nine existing links against the checksum-verified KJV PCE. Cases 2 and 4–8 are probable. Cases 1, 3 and 9 remain unresolved. These are editorial judgments about mapping passages to IDs. No person was merged or added. Keep all nine out of default ancestry. The optional preview uses the six probable links only in generation lists and marks paths that depend on them with †. Keep sibling and co-parent inference unchanged.
+
+
+[Full KJV review and evidence](genesis-identity-review.md). Retain both Anahs and Dishons. Continue the cross-book inventory with Leviticus.
+
 ## Scene style reference · December 31, 2026
 
 Mark requested a reminder to review the [126-style illustration atlas](https://github.com/bentlema/public-domain-book-republishing/tree/main/research/illustration-atlas) when scene generation begins. The publishing repository maintains the collection. No style change or generation run is approved by this reference.
