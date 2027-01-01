@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Bread and witnesses](portrait-audit.md) — Distinguish twelve baskets from seven and preserve the unnamed witness across John’s account.
+
 [Fishing accounts](portrait-audit.md) — Keep unnamed companions unresolved. Preserve the seven disciples at Tiberias and distinguish the two requests for places of honour.
 
 [Jordan accounts](portrait-audit.md) — Keep the second hearer unnamed and distinguish John’s recollection from the baptism itself.

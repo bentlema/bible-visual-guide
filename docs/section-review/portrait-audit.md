@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,026 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,026 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. The local reader snapshot gives 111 with all exact matches selected, 7 with some, 54 with none and 1,854 without a reference. Refresh after any inventory or cast change. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -386,3 +386,17 @@ Keep the [parallel evidence](https://github.com/bentlema/terraform/pull/137) att
 Matthew 20:20–24 gives the opening request to the mother with her sons present. Mark 10:35–41 gives the request to James and John. Preserve the speakers in each account without inventing a private conversation or identifying their mother as Salome. Both accounts turn to service and ransom.
 
 John 1:42 gives Jona and John 21:15–17 uses Jonas in the address to Simon. Preserve the local forms for the father of Simon. Leave Andrew’s paternal link open. The renewed call in John 21:19, 22 belongs after breakfast. Verse 23 expressly corrects the rumour about the other disciple.
+
+## Bread, witnesses and the supper
+
+| Passage | Provisions and people | Remains |
+|---|---|---|
+| 2 Kings 4:42–44 | Twenty barley loaves and ears in the husk for a hundred men. Keep the bearer and the questioning servitor distinct in the narration. | Unnumbered |
+| Matthew 14:13–21, Mark 6:35–44, Luke 9:10–17, John 6:1–15 | Five loaves and two fishes for about five thousand men. Matthew also mentions women and children. John supplies the barley, lad, Philip and Andrew. | Twelve baskets |
+| Matthew 15:29–39 and Mark 8:1–9 | Seven loaves and a few small fishes for four thousand after three days. Retain Mark’s approximation and Matthew’s additional women and children. | Seven baskets |
+
+Matthew 16:9–12 and Mark 8:19–20 recall both events separately. Preserve the answers in Mark. Mark 6:40 gives hundreds and fifties while Luke 9:14 specifies fifties. Keep the two hundred pennyworth as a proposed expense in Mark 6:37 and an estimate of insufficiency in John 6:7. Avoid staging a purchase.
+
+In John 6:31–32 show Moses in the recalled wilderness scene from Exodus 16:14–18. Moses identifies the giver. Distinguish ordinary spoiled leftovers from the sabbath provision of Exodus 16:22–24.
+
+The [reader evidence](https://github.com/bentlema/terraform/pull/138) traces the disciple at supper through John 13:23–26, 19:26–27, 20:2–8 and 21:7, 20. Keep the name unresolved. The home arrangement with Mary supplies no biological link. Compare John 6:71, 12:4 and 13:2, 26 for the father of Judas. Do not substitute Simon Peter.
