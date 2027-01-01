@@ -1,5 +1,13 @@
 # Architecture decision register
 
+## Nahum and Habakkuk · January 1, 2027
+
+Follow the seven sections of Nahum and ten of Habakkuk in book order. Keep Nineveh’s pool in 2:8 a comparison. Do not infer a breached reservoir. Preserve Huzzab in narration at Nahum 2:7 and leave the identity and title open. Compare No in 3:8 with Jeremiah 46:25 without assuming a single siege.
+
+Habakkuk 1:11 credits the conqueror’s god in his account. Compare the warning in Acts 13 with Habakkuk 1:5. Keep the wording of the vision’s appointed time and the just living by his faith distinct from Hebrews 10:37–38. The comparisons with Joshua and the song at the sea in Habakkuk 3 are reading aids without a claim that the whole prayer narrates either event.
+
+Eleven descriptions revised. Fifteen transitions and nine parallels bring the register to 2,020 links. Simulated focus and scroll passed in all 48 new directions. Cast assignments and approvals are unchanged.
+
 ## Micah’s message and its later readers · January 1, 2027
 
 Follow all 22 sections of Micah. Jeremiah 26:16–19 places the elders’ quotation of Micah 3:12 inside the debate over Jeremiah. Compare Micah 4:1–5 with Isaiah 2:1–5. Keep Bethlehem Ephratah and the thousands of Judah in Micah 5:2 alongside Matthew 2:6 and its princes of Juda. Preserve both passages’ wording.
