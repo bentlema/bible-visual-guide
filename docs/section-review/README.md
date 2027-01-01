@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Luke and Gospel comparisons](scene-links.md) preserve both Cainans, Levi’s review and the local details in each account.
+
 [Samuel and Chronicles](scene-links.md) compares the two registers and both Gilboa accounts, preserving Abinadab’s adult review.
 
 [Court messages](scene-links.md) follows Ahijah, Ahab’s campaigns and Jeremiah’s roll. The Aphek retreat retains Benhadad’s adult review.

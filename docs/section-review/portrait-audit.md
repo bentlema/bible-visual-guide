@@ -33,6 +33,8 @@ The [identity cast review](identity-cast.md) checks each explicit identity hold 
 
 [Samuel review](https://github.com/bentlema/terraform/pull/187) restores Saul’s son Abinadab and seven sibling links through Saul. Keep Ishui unresolved. Do not substitute Jesse’s son or the ark custodian. Reuse the adult study in 1 Chronicles 8–10 with the same review requirement as 1 Samuel 31. The reader ID for Malchishua retains the spelling Melchishua from 1 Samuel 14:49. At Nob, 1 Samuel 22:20 places Ahimelech one generation above Abiathar. The Ahimelech in 1 Chronicles 24:6 is one generation below him.
 
+[Luke and the Gospel encounters](https://github.com/bentlema/terraform/pull/188) adds 19 records. The two Luke-only links through the proposed Cainan in 3:36 do not supply parent links. Preserve his genealogy review. Retain Levi’s identity hold in both Mark and Luke. Neither the high priests of Acts 5 and 25 nor the unnamed women of different anointing accounts should share portraits by role alone.
+
 ## Multiple stages in one section
 
 Thirteen sections use multiple tokens for one person. Keep one entry in the reader and retain every pending stage in first appearance order. The export test checks all thirteen against the actual briefs. The selected primary alone cannot clear a change of age or condition.
@@ -714,7 +716,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 962 scene connections separately from the 6,665 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 989 scene connections separately from the 6,684 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 

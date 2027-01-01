@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Distinguish the two Cainans and compare the call at the receipt of custom · January 1, 2027
+
+[Luke and Gospel comparisons](section-review/scene-links.md) add 27 links and revise six briefs. Test both Cainans and Levi’s identity review across two accounts. [Graph](https://github.com/bentlema/terraform/pull/188) adds 19 relationships. All 1,978 directions passed simulation. No rendering, approval or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Restore Saul’s sons in Chronicles and compare the Gilboa accounts · January 1, 2027
 
 [Samuel comparisons](section-review/scene-links.md) add ten paths and revise seven briefs. Test distinct register and battle order with Abinadab’s adult hold in all four sections. [Graph review](https://github.com/bentlema/terraform/pull/187) adds 19 source relationships without resolving Ishui. All 1,924 directions passed simulated navigation. No approvals, rendering or deployment.
