@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Hebrews review](hebrews-comparisons.md) extends the register to 781 links across 723 sections.
+
 [Thessalonian letters through Philemon](scene-links.md) brings the register to 714 links across 635 sections.
 
 [Galatians through Colossians](galatians-colossians.md) brings the register to 673 links across 596 sections.

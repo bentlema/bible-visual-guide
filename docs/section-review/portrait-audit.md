@@ -684,7 +684,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 714 scene connections separately from the 6,594 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 781 scene connections separately from the 6,605 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 
@@ -693,6 +693,8 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 ```sh
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
+
+[Hebrews 11](https://github.com/bentlema/terraform/pull/180) brings the graph to 6,602 file-based links and three built-in links. The added shared-promise and co-listing links are outside ancestry. Hebrews 11:21 now uses both selected sons from Genesis 48 alongside the existing older Jacob hold. No selection or stage was promoted.
 
 [Letters and requested visits](https://github.com/bentlema/terraform/pull/179) brings the graph to 6,591 file-based links plus three built-in links. Keep the provisional Alexander of 1 Timothy 1:20 distinct from the named coppersmith of 2 Timothy 4:14–15. The requests to Timothy and Titus do not establish completed journeys.
 
