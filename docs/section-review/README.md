@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Crossing witnesses](portrait-audit.md) connects Exodus 14 with Psalms 77 and 136. The updated treatment register excludes the newly cast Psalm 136 passage.
+
 [Exodus and the psalms](portrait-audit.md) distinguishes the audience, speaker and intercessor in the plague narratives and keeps each song in its own order.
 
 [Midian and the judges](portrait-audit.md) records cast decisions for Exodus 4 and 18 alongside the recollection in Deuteronomy 1.
@@ -16,7 +18,7 @@
 
 [Private reader export](scene-treatments.md) includes treatment labels. Use the compatible [packaging script](https://github.com/bentlema/terraform/pull/111) for new exports.
 
-[Scene treatments](scene-treatments.md) cover all 2,071 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
+[Scene treatments](scene-treatments.md) cover all 2,070 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
 
 [Prophetic review](scene-treatments.md) covers the Old Testament. Keep the three Ezekiel studies conditional.
 

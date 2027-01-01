@@ -141,6 +141,7 @@ class ParallelRegisters(unittest.TestCase):
         self.jer = read("jeremiah")
         self.jos = read("joshua")
         self.jdg = read("judges")
+        self.psalms = read("psalms")
 
     def test_samson_stage_holds_survive_export(self):
         import json
@@ -185,6 +186,14 @@ class ParallelRegisters(unittest.TestCase):
         index["Acts"]["7:17-29"]["m"] = ["student"]
         with self.assertRaises(ValueError):
             check_stages(books, index, studies)
+
+    def test_crossing_and_poetic_recollections(self):
+        king = "exodus/pharaoh-exodus"
+        self.assertEqual(self.ex["14:5-9"], [king])
+        self.assertCountEqual(self.ex["14:10-14"], [king, "exodus/moses"])
+        self.assertEqual(self.psalms["136:10-16"], [king])
+        self.assertCountEqual(self.psalms["77:16-20"], ["exodus/moses", "exodus/aaron"])
+        self.assertEqual(self.ex["15:19-21"], ["exodus/miriam"])
 
     def test_plague_audiences_and_summonses(self):
         king, moses, aaron = "exodus/pharaoh-exodus", "exodus/moses", "exodus/aaron"

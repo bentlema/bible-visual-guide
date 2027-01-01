@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 592 have matching tracked cast, 2,171 have holds and 2,071 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 593 have matching tracked cast, 2,171 have holds and 2,070 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,071 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,070 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -198,3 +198,9 @@ Exodus 4:20 says Moses took his wife and sons. Reuse the two sons identified in 
 - Exodus 8:8,25, 9:27, 10:16 and 12:31 name both brothers. The call in 10:24 names Moses. Distinguish these [summonses and the prayers](https://github.com/bentlema/terraform/pull/117). In 12:21 Moses calls the elders. The reference to both men in 12:28 recalls the command and does not require Aaron in the foreground.
 - Preserve the warning in 10:28–29 and the night summons in 12:31. Leave the means of communication open. Keep the household response in 12:29–30 without assigning an age or staging the death of Pharaoh’s firstborn. Second Timothy 3:8 names opponents of Moses without assigning a particular action to either man in these scenes.
 - Preserve the order of each song. Psalm 78:44–45 puts flies before frogs. Psalm 105:28–31 puts darkness before blood and frogs before flies. Exodus 7–10 supplies narrative context without rearranging either poem.
+
+## Crossing and wilderness witnesses
+
+Exodus 14:8–10 places Pharaoh in the pursuit. Psalm 136:15 explicitly names him with his host in the overthrow. Reuse his selected portrait for the approach, without inventing a close view of his last moments. Remove the previous poetry-only treatment for Psalm 136:10–16. Psalm 77:20 names Moses and Aaron as leaders. Exodus 15:20 identifies Miriam by her relationship to Aaron without requiring him in the timbrel scene.
+
+[Wilderness evidence](https://github.com/bentlema/terraform/pull/118) distinguishes Aaron’s charge to preserve the manna from Joshua’s orders at Rephidim. Keep Hur on the hill with Aaron. Deuteronomy 25:17–19 recalls the attack on the weary rear of the company. That recollection does not require a portrait of the ancestor Amalek.
