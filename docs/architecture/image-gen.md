@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## The talents, Bethany and Passover preparations · January 1, 2027
+
+Keep the three reports of talents separate from Luke’s pounds. Preserve the unnamed woman in Matthew and Mark, Mary in John and the unnamed woman at the Pharisee’s table in Luke. John gives three hundred pence and Mark more than three hundred. The comparisons with Deuteronomy 15 concern the poor and establish no personal identity. Only Luke names Peter and John as the two sent to prepare the meal.
+
+[Graph #238](https://github.com/bentlema/terraform/pull/238) merged. Live deployment remains unverified. Checked 31,102 verse addresses across 4,834 sections and all 2,623 link pairs for duplicates and missing endpoints. Four anointing cast checks passed in memory. Local reader interaction tests unavailable during executor outage. No approval or rendering changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Olivet and the days of Noah and Lot · January 1, 2027
 
 Mark names four private questioners opposite the temple. Matthew includes the sabbath in the prayer about flight. Luke 21 describes Jerusalem surrounded by armies. Keep each description in its own setting and leave the timing undated. Luke 17 supplies a separate comparison with Noah, Lot and Lot’s wife.
