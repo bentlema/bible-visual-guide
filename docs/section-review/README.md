@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Paran and allotment review](portrait-audit.md) tracks both registers, Hebron and the remaining Genesis questions.
+
 [Genesis register review](portrait-audit.md) records which figures belong in lineage insets, the two orders of the nine kings and the outstanding Genesis cases.
 
 [Household review](portrait-audit.md) separates register membership from the journey to Egypt. Keep the two Hezrons and Ishmael’s eighth son distinct.

@@ -15,15 +15,15 @@ From this directory run `python portrait_audit.py "$PCE" "$INVENTORY" "$READER_S
 | Of those, conditional editorial studies | 23 |
 | Of those, unresolved group or person readings without a study | 12 |
 | People with selected approved primaries | 612 |
-| Roster people in tracked cast | 1,488 |
-| Selected people in tracked cast | 449 |
-| Roster people without a cast token | 1,934 |
+| Roster people in tracked cast | 1,543 |
+| Selected people in tracked cast | 504 |
+| Roster people without a cast token | 1,879 |
 | Proposed cast IDs outside the roster | 78 |
 | Open inventory questions | 180 |
 | Questions explicitly referenced by a study | 73 |
 | Questions without that structured reference | 107 |
 
-See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 1,934 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
+See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 1,879 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
 
 ## All 35 missing prompts
 
@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 578 have matching tracked cast, 2,134 have holds and 2,122 lack individual tokens. Among held drafts, 1,025 have just one outstanding identity. In 650 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 650 sections involve 141 distinct people.
+Of 4,834 drafts, 580 have matching tracked cast, 2,134 have holds and 2,120 lack individual tokens. Among held drafts, 1,025 have just one outstanding identity. In 650 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 650 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -53,7 +53,7 @@ The section counts identify where to review first. Untracked cast, age, framing 
 
 ## Reference overlap in uncatalogued casts
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. Of 2,122 sections, 146 have selected primaries for all referenced IDs, 14 for some and 67 for none. Another 1,895 lack an exact anchor. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. Of 2,120 sections, 144 have selected primaries for all referenced IDs, 14 for some and 67 for none. Another 1,895 lack an exact anchor. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -79,7 +79,7 @@ Seven more sections bring 82 additional selected identities into the draft regis
 - Genesis 25:1–6 and 1 Chronicles 1:32–33 place Hanoch/Henoch under Midian between Epher and Abida. Preserve each account’s designation of Keturah. Leave the three names under Dedan as lettering.
 - Genesis 25:12–18 and 1 Chronicles 1:29–31 place Nebajoth/Nebaioth first and Hadar/Hadad eighth under Ishmael. The latter belongs to neither Edomite reign.
 - Genesis 35:21–26 groups twelve sons by mother. Exodus 1:1–7 names eleven arriving households and sets Joseph apart. In 1 Chronicles 2:1–5 follow the local order and expand Judah. Keep the two Hezrons in their respective branches.
-- Genesis 46:8–25 uses 71 individual reference studies across four family leaves. This count includes Er and Onan, who died in Canaan, and Joseph and his two sons in Egypt. Removing those five leaves 66. Adding Jacob and the three already in Egypt gives 70 in the household comparison of verses 26–27. Preserve the text’s explicit exclusion of the sons’ wives. Do not stage the full register as people travelling together or infer ages from primary portraits.
+- Genesis 46:8–25 uses 71 register studies plus a separate inset for Shaul’s mother across four family leaves. This count includes Er and Onan, who died in Canaan, and Joseph and his two sons in Egypt. Removing those five leaves 66. Adding Jacob and the three already in Egypt gives 70 in the household comparison of verses 26–27. Preserve the text’s explicit exclusion of the sons’ wives. Do not stage the full register as people travelling together or infer ages from primary portraits.
 
 ## Esau and Seir
 
@@ -97,7 +97,7 @@ These comparisons guide draft layouts. They do not change the production identit
 
 ## Genesis narrative review
 
-Nineteen further revisions add 52 selected identities. Across both passes 449 selected people now have draft references. These additions develop existing scenes without releasing any portrait holds.
+Nineteen further revisions add 52 selected identities. Those two passes brought the count to 449 selected people. These additions develop existing scenes without releasing any portrait holds.
 
 - Genesis 4:17–22 and 7:13 distinguish Cain’s family from Seth’s line and track all eight people entering the ark.
 - Genesis 11:27–30 and 22:20–24 distinguish both Nahors. Keep Iscah separate from Sarai. Place Aram below Kemuel and Rebekah below Bethuel.
@@ -105,4 +105,15 @@ Nineteen further revisions add 52 selected identities. Across both passes 449 se
 - Genesis 15:2 and 24:50–61 keep Eliezer and the unnamed servant separate. Genesis 18:7 and 37:15–17 give the young man and the man at Shechem their explicit tasks. Joseph’s youth study remains open.
 - Genesis 19:30–38, 20:14–18 and 21:15–21 use later family studies and time changes. Genesis 23:8, 26:34 and 41:45 use lineage insets for fathers named in the account. Genesis 32:16–20 stages the servants separately.
 
-Fifteen selected Genesis identities still lack a cast reference. Review the parents and wife in the Edomite royal notices separately from the succession, revisit the four names under Dishon, and check the unnamed mothers and fathers for purely relational references. Do not stage people as present solely because their names occur.
+At that point fifteen selected Genesis identities lacked a cast reference. Review the parents and wife in the Edomite royal notices separately from the succession, revisit the four names under Dishon, and check the unnamed mothers and fathers for purely relational references. Do not stage people as present solely because their names occur.
+
+## From Paran to the allotments
+
+Thirteen revisions add 55 selected identities. Two more drafts have matching tracked cast. [Dashboard evidence](https://github.com/bentlema/terraform/pull/103) records twelve people sent by Moses.
+
+- Numbers 13:3–17 names twelve scouts. The paternal register is a separate reference plate. Reuse Joshua for Oshea and Jehoshua. Follow the same group through the report and the outcome in Numbers 14:36–38. The two grape bearers remain unnamed.
+- Numbers 13:22 puts Ahiman before Sheshai. Joshua 15:14 and Judges 1:10 reverse them and retain Talmai third. Preserve the different accounts of expulsion and death. The Arba and Anak studies identify the family.
+- Numbers 32:41–42 distinguishes Jair and Nobah. Numbers 34:17–29 places Eleazar and Joshua above ten representatives. Keep the fathers of Shemuel and Pedahel separate despite their shared name Ammihud.
+- Genesis 36:31–39 and 1 Chronicles 1:43–54 add five relatives outside the royal sequence. Genesis 38:2,11 identifies the fathers of Judah’s wife and Tamar. Genesis 46:10 identifies Shaul’s mother outside the count.
+
+Seven selected Genesis identities remain outside casts. Genesis 20:12 distinguishes the mothers without identifying them by name. Keep them in the speaker’s account. Retain the four names in Genesis 36:26 as text pending the Dishon review. Leave Mezahab in lettering pending a decision on the two daughter clauses in Genesis 36:39.
