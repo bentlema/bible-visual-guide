@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Through Revelation · December 31, 2026
+
+[Section review](../section-review/README.md) adds 105 draft studies with complete ordered coverage of 886 verses in Leviticus and 2 Samuel 1. Verified 3,387 frontal prompt digests. Terraform PR 29 merged with 16 Leviticus links. Live rollout pending. Continue Numbers relationships and reconcile 2 Samuel 1 before advancing the private inventory. Preserve owner decisions and prior scene IDs.
+
+Diagram review — Checked the private inventory reader and queue flows against the offline audit. It reads the pinned PCE and a local snapshot, fails on coverage or cast errors and writes no production state. Existing Mermaid and SVG paths, triggers, grants and failure handling remain unchanged.
+
 ## Permanent relationship editorial standard · December 31, 2026
 
 Apply the [relationship editorial standard](relationship-editorial-standard.md) to every book and every new or revised relationship, including cross-book identifications. Verify the pinned KJV PCE and check relevant parallel passages. For each uncertain link, record stable endpoints, relationship type, exact Scripture references, competing readings where applicable, confidence and rationale. Keep probable and unresolved links out of automatic ancestry and inferred kinship. Only probable parent links may appear in the explicitly enabled, marked generation preview. Preserve prior decisions and evidence when revising a judgment.
