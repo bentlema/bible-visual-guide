@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,172 reviewed section anchors with 1,201 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,217 reviewed section anchors with 1,262 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -256,8 +256,12 @@ Follow the opening vision into the watchman’s commission and the tile, measure
 
 The renewed watchman commission in 33:1–9 recalls 3:16–21. Follow 33:21–22 back to both the promise in 24:25–27 and the earlier speech restriction in 3:26–27. The restriction allowed speech at the LORD’s direction. The report arrives in the morning after the LORD’s hand was upon the prophet in the evening.
 
+## Solomon’s court
+
+Read 1 Kings 7–10 alongside 2 Chronicles 5–9. The priests emerge before the cloud fills the house (1 Kings 8:10–11). Chronicles supplies the musicians and the prayer platform. Keep the distinct prayer endings and the direction of each town transfer intact. Follow the annual gifts across both accounts and return from Jeroboam’s appointment to the earlier Millo work.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,402 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,524 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
