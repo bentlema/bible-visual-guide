@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,217 reviewed section anchors with 1,262 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,262 reviewed section anchors with 1,342 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -260,8 +260,17 @@ The renewed watchman commission in 33:1–9 recalls 3:16–21. Follow 33:21–22
 
 Read 1 Kings 7–10 alongside 2 Chronicles 5–9. The priests emerge before the cloud fills the house (1 Kings 8:10–11). Chronicles supplies the musicians and the prayer platform. Keep the distinct prayer endings and the direction of each town transfer intact. Follow the annual gifts across both accounts and return from Jeroboam’s appointment to the earlier Millo work.
 
+## Hezekiah across three accounts
+
+Read 2 Kings 18–20, Isaiah 36–39 and 2 Chronicles 29–32 in their own order. Parallel links indicate shared material, sometimes only part of a section. The three accounts do not give a common date for every event.
+
+- In 2 Chronicles 32:20 both men pray. Use separate views to avoid presuming a shared location. Compare the letter spread before the LORD in 2 Kings 19:14 and Isaiah 37:14.
+- At the wall in the sickroom, retain the king’s established features. Show distress through posture and tears. Isaiah turns back before entering the middle court (2 Kings 20:4). Keep the choice of sign in Kings. Isaiah 38:21–22 looks back to the plaster and the question.
+- Isaiah 38:9 identifies the writer as recovered. Keep the sickbed within his recollection. The father teaching children in verse 19 illustrates the song without assigning a named son.
+- Keep Berodachbaladan (2 Kings 20:12) and Merodachbaladan (Isaiah 39:1) in their respective texts. Both send letters and a present. Chronicles gives the ambassadors’ inquiry (32:31). Keep the sending king out of the treasury.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,524 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,684 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
