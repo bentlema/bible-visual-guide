@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,855 reviewed section anchors with 2,269 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,881 reviewed section anchors with 2,321 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -485,3 +485,11 @@ Seven descriptions revised. The register check verified all 27 new pairs in both
 Keep Mark’s four bearers and Luke’s tiling in their respective scenes. Matthew gives neither detail. Compare all three cleansing accounts with the priestly examination and the alternative offerings of Leviticus 14 without deciding which offering was brought. Compare the grain passages with the law on hand plucking and the sabbath separately. Keep Abiathar in Mark 2:26 and Ahimelech at Nob in 1 Samuel 21:1 without an inferred face or harmonization. Only Luke specifies the right hand.
 
 [Graph #227](https://github.com/bentlema/terraform/pull/227) expands four existing records and distinguishes Matthew’s response from Levi’s. Live deployment remains unverified. Ten descriptions revised. All 134 local relationship tests passed. The reader simulation verified the preceding 248 directions through the Capernaum review and all 92 new directions in this batch. No changes to casting or approval history.
+
+## The mountain and the plain
+
+Read Matthew 5–7 in sequence. Jesus sits on the mountain in Matthew and stands on the plain in Luke 6. Preserve Matthew’s poor in spirit and hunger and thirst for righteousness. Keep Luke’s four blessings before his four woes. The comparison leaves the question of occasion open.
+
+Leviticus 19:18 supports love of neighbour. Do not attribute the phrase about hating an enemy to that verse. Compare debts in Matthew 6 with sins in Luke 11. Keep good things in Matthew 7:11 and the Holy Spirit in Luke 11:13. Preserve sand in Matthew’s second foundation scene and earth without a foundation in Luke. No additional builder identities are inferred.
+
+Ten descriptions revised. The reader indexed 4,642 directions. All 104 new simulated navigation checks passed. Cast keys and approvals remain unchanged.
