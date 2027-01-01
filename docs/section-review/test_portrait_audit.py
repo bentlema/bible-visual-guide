@@ -135,6 +135,7 @@ class ParallelRegisters(unittest.TestCase):
         self.chr = read("1-chronicles")
         self.ru = read("ruth")
         self.ex = read("exodus")
+        self.lev = read("leviticus")
         self.nu = read("numbers")
         self.deut = read("deuteronomy")
         self.ezekiel = read("ezekiel")
@@ -186,6 +187,18 @@ class ParallelRegisters(unittest.TestCase):
         index["Acts"]["7:17-29"]["m"] = ["student"]
         with self.assertRaises(ValueError):
             check_stages(books, index, studies)
+
+    def test_ordination_and_eighth_day(self):
+        family = ["exodus/" + n for n in ("aaron", "nadab", "abihu", "eleazar", "ithamar")]
+        leader = ["exodus/moses"]
+        for ref in ("29:1-9", "29:10-14", "29:15-18", "29:19-28"):
+            self.assertEqual(self.ex[ref], leader + family)
+        self.assertEqual(self.ex["29:31-37"], family)
+        for ref in ("8:1-9", "8:10-13", "8:14-21", "8:22-30", "8:31-36", "9:1-7"):
+            self.assertEqual(self.lev[ref], leader + family)
+        self.assertEqual(self.lev["9:8-21"], family)
+        self.assertEqual(self.lev["9:22-24"], leader + family[:1])
+        self.assertEqual(self.lev["10:12-15"], leader + [family[0], *family[3:]])
 
     def test_tabernacle_workers_and_washing(self):
         maker, partner = "exodus/bezaleel", "exodus/aholiab"
