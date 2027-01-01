@@ -182,6 +182,11 @@ def check_family(chapters, people):
     print(len(seen), 'proposed links', len(review['proposals']), 'portrait studies')
     studies = {(r['id'], r['stage']) for r in review['proposals']}
     require(len(studies) == len(review['proposals']), 'duplicate study')
+    return ids, stage_holds(review, ids, studies)
+
+
+def stage_holds(review, ids, studies):
+    """Expand chapter ranges once for both the audit and export regression tests."""
     holds = {}
     for slug, rules in review['scene_reviews'].items():
         for name, ranges in rules.items():
@@ -192,7 +197,7 @@ def check_family(chapters, people):
                     key = slug, chapter, name
                     require(key not in holds, key)
                     holds[key] = stage
-    return ids, holds
+    return holds
 
 
 def approved_people(people, snapshot):
