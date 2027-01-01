@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Distinguish Meribah and the two successions · January 1, 2027
+
+[Meribah and succession review](../section-review/portrait-audit.md) preserves the Mount Hor and Mosera readings, records Aaron’s age and date and distinguishes the priestly garments from the charge to Joshua. [Graph evidence](https://github.com/bentlema/terraform/pull/127) traces the allotment partners. Verified all 4,834 ranges, treatment entries and selected Numbers and Deuteronomy cast in memory. There are 613 matching casts, 2,171 holds and 2,050 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Distinguish the rebellion from the surviving family registers · January 1, 2027
 
 [Household review](../section-review/portrait-audit.md) traces Eliab through Pallu, keeps Nemuel outside the summons, and identifies Korah’s surviving sons in the register. Preserve the distinct events in Numbers 16–17 and the retellings in Numbers 26, Deuteronomy 11 and Psalm 106. [Reader evidence](https://github.com/bentlema/terraform/pull/126) adds nine links. Verified selected Numbers and Deuteronomy cast and all 4,834 ranges in memory. Totals remain 610 matches, 2,171 holds and 2,053 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.

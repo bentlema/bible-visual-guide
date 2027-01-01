@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 610 have matching tracked cast, 2,171 have holds and 2,053 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 613 have matching tracked cast, 2,171 have holds and 2,050 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,053 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,050 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -271,3 +271,11 @@ Deuteronomy 1:37 and 42–43 retain Moses as the speaker. Keep the Amorites and 
 Keep [the two family registers](https://github.com/bentlema/terraform/pull/126) distinct. Genesis 46:9 reads Phallu. Numbers 26:5–9 and 1 Chronicles 5:3 read Pallu. Retain that generation between Reuben and Eliab when reading the shorter wording in Deuteronomy 11:6. Nemuel appears in the register but is not included in the summons of Numbers 16:12. On appears in 16:1 without an explicit later fate.
 
 Numbers 16:27 places Dathan and Abiram at their tent doors. Numbers 26:10 includes Korah in the swallowing but does not specify his position at the tents. Verse 11 preserves his children. Use Exodus 6:24 for their names in the register only. Do not add these sons to the incense bearers. Keep the 250 in 16:35 distinct from the 14,700 in 16:49. Psalm 106:16–23 moves from the rebellion to the earlier calf episode in its own sequence.
+
+## Meribah and the two successions
+
+Exodus 17:5–7 directs a stroke at Horeb. Numbers 20:7–13 directs speech to the rock at Kadesh and records two strokes. Keep these accounts distinct. Compare Numbers 27:12–14, Deuteronomy 32:48–52 and Psalm 106:32–33.
+
+**Open geography question.** Numbers 20:22–29, 33:37–39 and Deuteronomy 32:50 name Mount Hor. Deuteronomy 10:6 names Mosera. Retain each passage’s language. Do not assign a common coordinate or silently reorder Moseroth and Benejaakan in Numbers 33:30–33. Reuse the southern Canaanite ruler from Numbers 21:1 in the parallel notice of 33:40. Keep Joshua 12’s title separate.
+
+The [two successions](https://github.com/bentlema/terraform/pull/127) involve different actions. Moses transfers Aaron’s garments to Eleazar on Mount Hor. Moses later lays hands on Joshua before Eleazar. Numbers 34:16–18 assigns the two men a joint responsibility fulfilled in Joshua 14:1 and 19:51.

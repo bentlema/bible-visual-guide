@@ -287,6 +287,15 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
 
+    def test_mountain_and_successions(self):
+        moses, aaron = "exodus/moses", "exodus/aaron"
+        joshua, priest = "exodus/joshua", "exodus/eleazar"
+        self.assertEqual(self.nu["20:22-29"], [moses, aaron, priest])
+        self.assertEqual(self.nu["27:18-23"], [joshua, moses, priest])
+        self.assertEqual(self.nu["33:38-49"], self.nu["21:1-3"])
+        self.assertEqual(self.deut["10:6-11"], [priest, moses])
+        self.assertEqual(self.deut["34:9-12"], [joshua, moses])
+
     def test_rebellion_and_surviving_households(self):
         on = "numbers/on-son-of-peleth"
         survivors = {"exodus/assir", "exodus/elkanah-son-of-korah", "exodus/abiasaph"}
