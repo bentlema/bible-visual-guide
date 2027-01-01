@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Reconcile the ordination instructions and the eighth day · January 1, 2027
+
+[Ordination review](../section-review/portrait-audit.md) restores Aaron’s sons in seven sections, preserves the sequence in Exodus 29 and Leviticus 8–10, and distinguishes the surviving sons. [Reader evidence](https://github.com/bentlema/terraform/pull/121) adds thirteen links. All 4,834 ranges and the treatment register checked in memory. There are 596 matching casts, 2,171 holds and 2,067 sections without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace the tabernacle craftsmen from Sinai to the altar at Gibeon · January 1, 2027
 
 [Craftsmen review](../section-review/portrait-audit.md) pairs Uri and Bezaleel in 1 Chronicles 2, identifies the altar maker from 2 Chronicles 1:5, and restores Aaron’s sons at the laver. [Graph evidence](https://github.com/bentlema/terraform/pull/120) links both workers to Moses’ summons. Checked all 4,834 ranges, 66 book counts and treatment totals in memory. There are 595 matching casts, 2,171 holds and 2,068 without individual assignments. Local Python tests await workspace recovery. No approvals or deployment.
