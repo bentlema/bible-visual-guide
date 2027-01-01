@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Editorial holds](portrait-audit.md#shared-citations-and-editorial-holds) cover 55 pairs. Review 297 further shared-parent candidates with differing evidence. Terraform #158 brings the graph to 6,317 links. Rerun the private projection on reconnection.
+
 [Family review](portrait-audit.md#unnamed-groups-and-repeated-names) covers eleven scene edits. Of 395 shared-parent candidates, 83 have identical evidence. Terraform #155–157 bring the graph to 6,274 links. Verify against refreshed private inputs when the executor reconnects.
 
 [Royal household review](portrait-audit.md#royal-households-and-public-offices) covers eleven scene drafts. Recorded links total 6,129 after Terraform #154. Review 204 matching-citation pairs within the 540 remaining candidates. Repeat the Python projection on reconnection.

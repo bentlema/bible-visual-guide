@@ -1,0 +1,264 @@
+[
+  {
+    "parent": "genesis/mizraim",
+    "evidence": "Genesis 10:13-14; 1 Chronicles 1:11-12",
+    "reason": "Genesis 10:20 groups descendants by families and nations. Retain the Mizraim list as lettering.",
+    "pairs": [
+      [
+        "genesis/ludim",
+        "genesis/anamim"
+      ],
+      [
+        "genesis/ludim",
+        "genesis/lehabim"
+      ],
+      [
+        "genesis/ludim",
+        "genesis/naphtuhim"
+      ],
+      [
+        "genesis/ludim",
+        "genesis/pathrusim"
+      ],
+      [
+        "genesis/ludim",
+        "genesis/casluhim"
+      ],
+      [
+        "genesis/ludim",
+        "genesis/caphtorim"
+      ],
+      [
+        "genesis/anamim",
+        "genesis/lehabim"
+      ],
+      [
+        "genesis/anamim",
+        "genesis/naphtuhim"
+      ],
+      [
+        "genesis/anamim",
+        "genesis/pathrusim"
+      ],
+      [
+        "genesis/anamim",
+        "genesis/casluhim"
+      ],
+      [
+        "genesis/anamim",
+        "genesis/caphtorim"
+      ],
+      [
+        "genesis/lehabim",
+        "genesis/naphtuhim"
+      ],
+      [
+        "genesis/lehabim",
+        "genesis/pathrusim"
+      ],
+      [
+        "genesis/lehabim",
+        "genesis/casluhim"
+      ],
+      [
+        "genesis/lehabim",
+        "genesis/caphtorim"
+      ],
+      [
+        "genesis/naphtuhim",
+        "genesis/pathrusim"
+      ],
+      [
+        "genesis/naphtuhim",
+        "genesis/casluhim"
+      ],
+      [
+        "genesis/naphtuhim",
+        "genesis/caphtorim"
+      ],
+      [
+        "genesis/pathrusim",
+        "genesis/casluhim"
+      ],
+      [
+        "genesis/pathrusim",
+        "genesis/caphtorim"
+      ],
+      [
+        "genesis/casluhim",
+        "genesis/caphtorim"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/benjamin",
+    "evidence": "Genesis 46:21",
+    "reason": "Genesis 46:21 and Numbers 26:38–40 differ in genealogical level. Keep these remaining positions in the local register pending individual review.",
+    "pairs": [
+      [
+        "genesis/gera",
+        "genesis/naaman"
+      ],
+      [
+        "genesis/gera",
+        "genesis/ehi"
+      ],
+      [
+        "genesis/gera",
+        "genesis/rosh"
+      ],
+      [
+        "genesis/gera",
+        "genesis/muppim"
+      ],
+      [
+        "genesis/gera",
+        "genesis/huppim"
+      ],
+      [
+        "genesis/gera",
+        "genesis/ard"
+      ],
+      [
+        "genesis/naaman",
+        "genesis/ehi"
+      ],
+      [
+        "genesis/naaman",
+        "genesis/rosh"
+      ],
+      [
+        "genesis/naaman",
+        "genesis/muppim"
+      ],
+      [
+        "genesis/naaman",
+        "genesis/huppim"
+      ],
+      [
+        "genesis/naaman",
+        "genesis/ard"
+      ],
+      [
+        "genesis/ehi",
+        "genesis/rosh"
+      ],
+      [
+        "genesis/ehi",
+        "genesis/muppim"
+      ],
+      [
+        "genesis/ehi",
+        "genesis/huppim"
+      ],
+      [
+        "genesis/ehi",
+        "genesis/ard"
+      ],
+      [
+        "genesis/rosh",
+        "genesis/muppim"
+      ],
+      [
+        "genesis/rosh",
+        "genesis/huppim"
+      ],
+      [
+        "genesis/rosh",
+        "genesis/ard"
+      ],
+      [
+        "genesis/muppim",
+        "genesis/huppim"
+      ],
+      [
+        "genesis/muppim",
+        "genesis/ard"
+      ],
+      [
+        "genesis/huppim",
+        "genesis/ard"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/javan",
+    "evidence": "Genesis 10:4; 1 Chronicles 1:7",
+    "reason": "Kittim and Dodanim remain lettering entries. Do not infer individual sibling portraits from their list positions.",
+    "pairs": [
+      [
+        "genesis/elishah",
+        "genesis/kittim"
+      ],
+      [
+        "genesis/elishah",
+        "genesis/dodanim"
+      ],
+      [
+        "genesis/tarshish",
+        "genesis/kittim"
+      ],
+      [
+        "genesis/tarshish",
+        "genesis/dodanim"
+      ],
+      [
+        "genesis/kittim",
+        "genesis/dodanim"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/lot",
+    "evidence": "Genesis 19:30-38",
+    "reason": "The cross-generation pairs involve overlapping kinship roles. Preserve the parent links and the separate daughter and son pairs.",
+    "pairs": [
+      [
+        "genesis/lots-elder-daughter",
+        "genesis/moab"
+      ],
+      [
+        "genesis/lots-elder-daughter",
+        "genesis/benammi"
+      ],
+      [
+        "genesis/lots-younger-daughter",
+        "genesis/moab"
+      ],
+      [
+        "genesis/lots-younger-daughter",
+        "genesis/benammi"
+      ]
+    ]
+  },
+  {
+    "parent": "genesis/dedan-son-of-jokshan",
+    "evidence": "Genesis 25:3",
+    "reason": "Genesis lists three names beneath Dedan. The parallel in 1 Chronicles 1:32 stops at Dedan. Keep these as lettering.",
+    "pairs": [
+      [
+        "genesis/asshurim",
+        "genesis/letushim"
+      ],
+      [
+        "genesis/asshurim",
+        "genesis/leummim"
+      ],
+      [
+        "genesis/letushim",
+        "genesis/leummim"
+      ]
+    ]
+  },
+  {
+    "parent": "1-kings/jehoshaphat-1-kings-15-24",
+    "evidence": "2 Chronicles 21:2",
+    "reason": "The two Azariah positions do not establish two distinct identities.",
+    "pairs": [
+      [
+        "2-chronicles/azariah-2-chronicles-21-2-mention-1",
+        "2-chronicles/azariah-2-chronicles-21-2-mention-2"
+      ]
+    ]
+  }
+]

@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Track 55 shared-citation holds and clarify three Chronicles registers · January 1, 2027
+
+[Editorial holds](section-review/portrait-audit.md#shared-citations-and-editorial-holds) cover all 55 remaining candidates with identical parent evidence. Verify both IDs, parent and citation on refresh. In-memory checks confirmed 55 unique pairs and the saved graph projects 6,295 of 6,317 links after Terraform #158. Three Chronicles scene drafts retain existing casts. GitHub CI supplies Python tests while the executor is offline. No approval, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review unnamed Acts households and parallel Chronicles registers · January 1, 2027
 
 [Family review](section-review/portrait-audit.md#unnamed-groups-and-repeated-names) preserves study numbering and keeps repeated names under review. Checked eleven scene edits against the corrected #224 branch with no cast or range changes. Terraform #155–157 add 145 sibling links. In-memory verification shows 6,252 visible and 22 held links. GitHub CI provides Python validation while the executor is offline. No approvals, rendering or deployment.
