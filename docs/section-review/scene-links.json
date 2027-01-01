@@ -2760,5 +2760,14 @@
   ["Acts 22:17-21", "recalls", "Acts 8:1-4"],
   ["Acts 11:19-26", "recalls", "Acts 7:51-60"],
   ["Acts 8:5-13", "recalls", "Acts 6:1-7"],
-  ["Acts 8:14-25", "recalls", "Acts 1:6-11"]
+  ["Acts 8:14-25", "recalls", "Acts 1:6-11"],
+  ["Acts 9:32-35", "continues", "Acts 9:26-31"],
+  ["Acts 26:9-18", "parallel", "Acts 22:6-16"],
+  ["Acts 10:17-23", "recalls", "Acts 9:36-43"],
+  ["Acts 10:24-33", "recalls", "Acts 9:36-43"],
+  ["Galatians 1:11-17", "recalls", "Acts 9:1-9"],
+  ["Galatians 1:11-17", "recalls", "Acts 9:20-25"],
+  ["Galatians 1:18-24", "recalls", "Acts 9:26-31"],
+  ["1 Corinthians 9:1-6", "recalls", "Acts 9:1-9"],
+  ["Acts 9:26-31", "recalls", "Acts 9:1-9"]
 ]
