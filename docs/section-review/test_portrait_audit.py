@@ -482,6 +482,12 @@ class NumbersContinuityTests(unittest.TestCase):
             "gamaliel-son-of-pedahzur", "abidan-son-of-gideoni", "ahiezer-son-of-ammishaddai",
             "pagiel-son-of-ocran", "ahira-son-of-enan")])
         self.assertEqual([tokens[k] for k in sections["10:11-28"]], days)
+        camps = sections["2:1-9"][2:] + sections["2:10-17"] + sections["2:18-34"]
+        self.assertEqual([tokens[k] for k in camps], days)
+        self.assertEqual(sections["7:1-9"][:2], ["Moses", "Ithamar"])
+        self.assertEqual(sections["7:1-9"][2:], camps)
+        self.assertEqual([tokens[k] for k in sections["1:20-46"][2:]],
+                         days[3:6] + days[:3] + days[6:])
         self.assertEqual([tokens[k] for k in sections["1:1-19"][2:14]],
                          [days[i] for i in (3, 4, 0, 1, 2, 6, 7, 8, 9, 10, 5, 11)])
 
