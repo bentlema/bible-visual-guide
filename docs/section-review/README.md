@@ -1,5 +1,29 @@
 # Section review through Revelation
 
+## Hosea through Malachi · Editorial checkpoint
+
+| Book | Chapters | Verses | Drafts |
+| --- | ---: | ---: | ---: |
+| [Hosea](hosea.txt) | 14 | 197 | 35 |
+| [Joel](joel.txt) | 3 | 73 | 10 |
+| [Amos](amos.txt) | 9 | 146 | 24 |
+| [Obadiah](obadiah.txt) | 1 | 21 | 4 |
+| [Jonah](jonah.txt) | 4 | 48 | 9 |
+| [Micah](micah.txt) | 7 | 105 | 22 |
+| [Nahum](nahum.txt) | 3 | 47 | 7 |
+| [Habakkuk](habakkuk.txt) | 3 | 56 | 10 |
+| [Zephaniah](zephaniah.txt) | 3 | 53 | 10 |
+| [Haggai](haggai.txt) | 2 | 38 | 6 |
+| [Zechariah](zechariah.txt) | 14 | 211 | 34 |
+| [Malachi](malachi.txt) | 4 | 55 | 10 |
+
+Across Leviticus through Malachi the snapshot gives 194 cast matches, 1,285 tracked holds and 1,536 drafts with no assigned portrait. For the six new matches review Micah 6:4 and 6:5 separately, then Malachi 1:1–5 and 4:4, and Hosea 12:1–6 and 12:7–14. Reserve Jacob’s adult portrait for the adult recollections. Keep his birth a detail shot. A cast match still needs scene review.
+
+* Hosea 1:3–4 identifies Jezreel’s parents. Record Gomer as mother in 1:6,8–9. Leave paternal attribution open for the other two children. The [review register](family-review.json) holds three newborn studies. Leave the woman in 3:1 unnamed. Keep Jareb separate from speculative royal identifications.
+* Keep Jeroboam son of Joash distinct from Jeroboam son of Nebat. Compare Jonah 1:1 with 2 Kings 14:25 and Micah 1:1 and 3:12 with Jeremiah 26:18. Retain the existing prophet entries. Do not infer a royal ancestor from Hizkiah in Zephaniah 1:1. Obadiah, Nahum and Habakkuk remain selectable without an invented named contact.
+* Haggai 1:1 and Ezra 3:2 and 5:1–2 support reusing the governor and high priest. Preserve the Ezra 5:1 and Zechariah 1:1 chain through Berechiah. Review Heldai and Helem, Josiah and Hen in Zechariah 6:10–14 before assigning additional names. Distinguish Joshua’s crowning from the Branch oracle.
+* Reader PR 52 adds 52 typed links. Revisit Joel 2 alongside Acts 2, Micah 5 alongside Matthew 2 and Malachi 4 alongside Luke 1. Keep prophetic and later narrative settings distinct. Reconcile Genesis and Exodus before reporting complete Old Testament coverage.
+
 ## Daniel · Editorial checkpoint
 
 [55 drafts](daniel.txt) cover 12 chapters and 357 verses. Forty-four have tracked holds and 11 have no assigned portraits. Cumulative counts are 188 matches, 1,231 tracked holds and 1,415 without an assigned portrait. None of the eleven Daniel inventory records has a selected approved primary. The [review register](family-review.json) adds two Daniel stages and provisional studies for Gabriel, Michael and the father named in 9:1.
