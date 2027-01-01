@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Reconcile Solomon at Millo and in the tribute accounts · January 1, 2027
+
+[Compare Solomon’s reign](../section-review/scene-links.md) across 1 Kings and 2 Chronicles. Added 61 links and verified 2,524 directions in simulation. Corrected the sequence of the cloud and priestly exit. Two existing holds now use the mature treatment. All 6,916 cast assignments checked. No rendering, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Keep Ezekiel’s visible signs specific to their passages · January 1, 2027
 
 [Portrait review](../section-review/portrait-audit.md) adds two studies covering three sections. [Reading links](../section-review/scene-links.md) adds 28 paths, including the siege date and later report. All 2,402 directions and 6,916 chapter returns passed simulation. Use [validator 198](https://github.com/bentlema/terraform/pull/198) or later. No rendering, approvals or deployment.

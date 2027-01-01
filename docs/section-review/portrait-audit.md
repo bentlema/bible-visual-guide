@@ -748,7 +748,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 1,201 scene connections separately from the 6,777 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 1,262 scene connections separately from the 6,777 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 

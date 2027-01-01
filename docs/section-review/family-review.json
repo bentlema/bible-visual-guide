@@ -462,7 +462,7 @@
         "1 Kings 11:4",
         "1 Kings 11:42"
       ],
-      "decision": "Keep the young king available for Gibeon. Review the timing of the levy retrospectively.",
+      "decision": "Reserve this treatment for the king in 1 Kings 11:1–13. The account of Jeroboam returns to the work at Millo.",
       "prompt": "Preserve the broad cheekbones, fine upper lids and hollow above the upper lip. Streak thick curls and a fuller beard with grey. Relax the lower cheeks, set a woven band above the brows and repeat muted blue and madder in a weightier mantle. Direct thoughtful gaze. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
     },
     {
@@ -2490,10 +2490,14 @@
       "evidence": [
         "1 Kings 9:10",
         "2 Chronicles 8:1",
-        "1 Kings 10:1-3"
+        "1 Kings 10:1-3",
+        "1 Kings 9:24",
+        "1 Kings 10:23-29",
+        "2 Chronicles 9:22-28",
+        "1 Kings 11:26-28"
       ],
       "reconciles": [],
-      "decision": "Use after the twenty-year building marker. Reserve the older study for the late reign. The visit date is not fixed by this choice.",
+      "decision": "Match the annual tribute in both accounts. Use the building-period likeness for the retrospective at Millo. Neither the appointment nor the queen’s visit has a fixed date here.",
       "prompt": "Use the accession likeness with the same face geometry and hair texture. A mature king with a shaped dark beard, subtle lines at the brow and an indigo mantle with narrow gold edging. Single fully clothed frontal portrait at eye level with direct gaze. Rich watercolor and fine engraved ink on warm ivory paper. No lettering. Unspecified features are artistic choices."
     },
     {
@@ -6103,7 +6107,7 @@
         "21": "adult"
       },
       "Solomon": {
-        "9-10": "mature-reign"
+        "9-11": "mature-reign"
       }
     },
     "2-kings": {
@@ -6193,9 +6197,6 @@
       }
     },
     "2-chronicles": {
-      "SolomonOld": {
-        "9": "older-adult"
-      },
       "JoashAdult": {
         "24": "adult"
       },
