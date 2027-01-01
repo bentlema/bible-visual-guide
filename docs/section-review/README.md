@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Corinthian comparisons](corinthian-comparisons.md) bring the register to 634 links across 556 sections.
+
 [Romans comparisons](romans-comparisons.md) add verse anchors and review four unresolved senders. The scene register now contains 587 links.
 
 [Miletus to Rome](scene-links.md) brings the register to 532 links across 419 sections.

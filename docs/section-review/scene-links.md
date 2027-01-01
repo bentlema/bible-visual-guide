@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 493 reviewed section anchors with 587 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 556 reviewed section anchors with 634 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -142,8 +142,12 @@ A continuous reading path runs from Acts 20:28–38 to the end of Acts. Consecut
 
 [Verse comparisons](romans-comparisons.md) identify the anchors for 55 reading links. Romans 4 distinguishes the reckoning before circumcision from the later covenant sign. Romans 9 keeps the birth oracle separate from Malachi’s later words. The four provisional senders in Romans 16 remain offscreen.
 
+## Corinthian letters
+
+[Corinthian comparisons](corinthian-comparisons.md) give the anchors for 39 scriptural comparisons and the basis for eight narrative links concerning Titus and the collection. Preserve the one-day count in 1 Corinthians 10:8 separately from the total in Numbers 25:9.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,174 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,268 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
