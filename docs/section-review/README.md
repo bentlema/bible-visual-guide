@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Census family comparisons](portrait-audit.md#census-family-comparisons) document 25 approved reference additions in four panels. The local roster shows 4,799 of 4,821 person links after Terraform #144 and #145. Keep variant names under review.
+
 [Census review](portrait-audit.md#census-portraits-and-inheritance) covers Numbers 26 and the Chronicles parallels. Terraform #143 adds 19 sibling links. Local visibility is 4,767 of 4,789 person links. Keep Ard, Addar and the Naaman entries under editorial review.
 
 [Family insets](portrait-audit.md#genesis-and-exodus-family-insets) add three existing references across Genesis 22 and Exodus 6. Terraform #142 adds seven sibling links. Local visibility is 4,748 of 4,770 person links.

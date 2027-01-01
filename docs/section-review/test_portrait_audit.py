@@ -607,7 +607,15 @@ class ParallelRegisters(unittest.TestCase):
         self.assertIn("exodus/amminadab", self.nu["1:1-19"])
 
     def test_levite_registers_and_petitions(self):
-        levy = self.ex["6:14-25"][:12]
+        register = self.ex["6:14-25"]
+        self.assertEqual(register[:12], self.gen["46:8-25"][:12])
+        self.assertEqual(register[12], "genesis/shaul-mother")
+        self.assertEqual(self.chr["5:1-3"][-5:], register[:5])
+        census = self.nu["26:1-11"]
+        start = census.index("genesis/hanoch-son-of-reuben")
+        self.assertEqual(census[start:start + 4], register[1:5])
+        self.assertCountEqual(self.chr["7:30-40"][1:], self.nu["26:42-51"][:4])
+        levy = register[13:25]
         self.assertEqual(levy, self.nu["3:14-26"][:12])
         self.assertEqual(levy, self.chr["6:16-30"])
         self.assertIn("exodus/elzaphan", self.nu["3:27-39"])
