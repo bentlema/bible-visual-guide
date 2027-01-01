@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Follow the scouts from Rahab’s rooftop to the rescue of her household · January 1, 2027
+
+[Reader paths](../section-review/scene-links.md) add 12 links, including the two parts of the oath. Check continuity of the scouts, Naboth’s accusers and the four men at Samaria. [Graph records](https://github.com/bentlema/terraform/pull/185) require visible endpoints. All 1,884 navigation directions passed simulation. No approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile all 35 explicit identity holds with scene cards · January 1, 2027
 
 [Identity cast review](../section-review/identity-cast.md) records decisions for 22 roles in 33 scenes and checks all 35 appearances against the export. [Reader fix](https://github.com/bentlema/terraform/pull/184) preserves explicit identity labels on proposed entries. No approvals, rendering or deployment.
