@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[2 Samuel 5–24](2-samuel-review.md) extends the selected comparisons through the census. Six disputed paternal likenesses are now excluded in new drafts. The first child and Solomon have distinct maternal citations.
+
 The 2 Samuel compiler review isolates four disputed father links. See PATERNITY_REVIEW in tools/image_gen/bible_prompts.py for the individual KJV parallels.
 
 ## 2 Samuel · Opening review and graph comparison
