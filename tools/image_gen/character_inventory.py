@@ -128,6 +128,7 @@ def proposal(
         prompt.endswith(guide.FRONT_VIEW) and prompt.count(guide.FRONT_VIEW) == 1,
         "Missing or repeated frontal instruction",
     )
+    prompt = guide.portrait_expression(prompt)
     check(guide.front_subject(prompt) == prompt, "Resolve competing gaze")
     if based_on:
         prompt = (

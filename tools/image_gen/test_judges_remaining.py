@@ -92,6 +92,16 @@ class RemainingJudges(unittest.TestCase):
         self.assertIn("first image shows the father", item["prompt"])
         self.assertIn("second shows the mother", item["prompt"])
 
+    def test_expression_preserves_smile_lines(self):
+        normalize = r.j.guide.portrait_expression
+        for old, new in (("slightly parted lips", "closed lips"),
+                         ("a slightly open mouth", "a closed mouth"),
+                         ("a broad smile", "a gentle smile"),
+                         ("wide smile lines", "wide smile lines"),
+                         ("a broad smile line", "a broad smile line")):
+            self.assertEqual(normalize(old), new)
+            self.assertEqual(normalize(new), new)
+
     def test_single_parent_and_no_parent(self):
         b = brief()
         del b["parents"]["father"], b["traits"]["father"]

@@ -29,8 +29,7 @@ FRONT_VIEW = (
     "Keep the head upright, chin level and nose centered, with both cheeks and "
     "both eyes clearly visible. Both eyes look directly at the viewer with natural "
     "eye contact. Preserve individual asymmetry. Relax the shoulders. "
-    "For this reference portrait override any other expression cues, including "
-    "those in family images. Choose exactly one restrained expression: a slight "
+    "Override other expression cues. Choose exactly one restrained expression: a slight "
     "smirk, a subtle grin, a gentle smile, or a focused, intense look with a "
     "relaxed brow. Keep the mouth closed, lips lightly together, no visible teeth. "
     "Avoid broad smiles, laughter, anger, scowls and exaggerated expressions."
@@ -76,6 +75,14 @@ def family_direction(identity, version, cues):
     return "Suggest the family resemblance subtly through " + " and ".join(traits) + ".", {}
 
 
+def portrait_expression(text):
+    """Correct incompatible mouth cues only in new reference drafts."""
+    text = re.sub(r"\b(?:(?:slightly|softly|faintly) )?parted lips\b",
+                  "closed lips", text, flags=re.I)
+    text = re.sub(r"\b(?:slightly )?open mouth\b", "closed mouth", text, flags=re.I)
+    return re.sub(r"\b(?:broad|wide) smile\b(?! lines?\b)", "gentle smile", text, flags=re.I)
+
+
 def front_subject(text):
     """Remove directional conflicts before applying the reference expression rule."""
     text = text.replace("Her lowered eyes are bright", "Her eyes are bright")
@@ -101,9 +108,9 @@ def request(brief, person, report, records, *, roster_sha, replay_frozen=False):
     subject = brief["subject_direction"]
     setting = brief["setting_direction"]
     if not replay_frozen:
-        subject = front_subject(subject)
-        family = front_subject(family)
-        setting = front_subject(setting)
+        subject = portrait_expression(front_subject(subject))
+        family = portrait_expression(front_subject(family))
+        setting = portrait_expression(front_subject(setting))
     parts = [
         subject,
         family,
