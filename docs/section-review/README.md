@@ -1,5 +1,13 @@
 # Section review through Revelation
 
+## Galatians and Ephesians · Editorial checkpoint
+
+[Galatians](galatians.txt) has 28 drafts covering 149 verses. [Ephesians](ephesians.txt) has 31 covering 155. Review Galatians 3:6–9, 3:15–18 and 4:21–27 first. Abraham, Hagar and Sarah have selected primaries. Leave the young sons in 4:28–31 unassigned pending age review. Fourteen sections await cast and forty-two have no assigned portraits.
+
+* Galatians 1:18–19 and 2:1 distinguish visits. Leave the alignment of chapter 2 with Acts 11 or 15 open. John 1:42 supports Cephas as Peter. Cases 20–23 treat the exact James and John in 2:9 as probable. Do not attribute Peter’s withdrawal to an order from James.
+* Compare Genesis 16 and 21 for Agar and the freewoman. The covenant allegory and the promised seed in Galatians 3:16 do not add direct parentage.
+* Ephesians 3:1 and 6:20 establish captivity without naming a prison here. Ephesians 6:21–22 names Tychicus as messenger. Keep the armour illustrative and avoid turning the spiritual conflict into a human battle.
+
 ## 2 Corinthians · Editorial checkpoint
 
 [55 drafts](2-corinthians.txt) cover 257 verses. Review Moses in 3:7–11 and 3:12–18 against Exodus 34:29–35 and Eve in 11:1–4 against Genesis 3 first. Twenty-two sections await cast and thirty have no assigned portraits. None of the five local entries has a selected primary.
