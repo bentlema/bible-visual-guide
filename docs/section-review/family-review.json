@@ -2421,7 +2421,18 @@
     "GovernorAtDamascusSecCor3": "2-corinthians/governor-at-damascus-under-aretas",
     "AretasTheKingSecCor4": "2-corinthians/aretas-the-king",
     "JamesBrotherOfGal2": "matthew/james-brother-of-jesus",
-    "HagarGal8": "genesis/hagar"
+    "HagarGal8": "genesis/hagar",
+    "EpaphroditusMessengerFromPhp0": "philippians/epaphroditus-messenger-from-philippi",
+    "EuodiasOfPhilippiPhp1": "philippians/euodias-of-philippi",
+    "SyntycheOfPhilippiPhp2": "philippians/syntyche-of-philippi",
+    "ClementOfPhilippiPhp3": "philippians/clement-of-philippi",
+    "EpaphrasOfColosseCol0": "colossians/epaphras-of-colosse",
+    "OnesimusCommendedToCol1": "colossians/onesimus-commended-to-philemon",
+    "JesusCalledJustusCol2": "colossians/jesus-called-justus-fellow-worker-of-paul",
+    "LukeTheBelovedCol3": "colossians/luke-the-beloved-physician",
+    "DemasCompanionOfCol4": "colossians/demas-companion-of-paul",
+    "NymphasHostOfCol5": "colossians/nymphas-host-of-the-church",
+    "ArchippusFellowSoldierCol6": "colossians/archippus-fellow-soldier-of-paul"
   },
   "columns": [
     "subject",

@@ -1,5 +1,13 @@
 # Section review through Revelation
 
+## Philippians through 2 Thessalonians · Editorial checkpoint
+
+[Philippians](philippians.txt) has 20 drafts covering 104 verses. [Colossians](colossians.txt) has 23 covering 95. [1 Thessalonians](1-thessalonians.txt) has 19 covering 89. [2 Thessalonians](2-thessalonians.txt) has 13 covering 47. Twenty-nine sections await cast and forty-six have no assigned portraits.
+
+* Keep Epaphroditus in Philippians 2:25–30 and 4:18 distinct from Epaphras in Colossians 1:7–8 and 4:12. Leave the yokefellow in Philippians 4:3 unnamed. The comparison in 2:22 supplies no biological father.
+* Colossians 4:10 calls Marcus the sister’s son of Barnabas. Case 24 applies uncertainty to mapping Marcus to John Mark, not to the wording. Compare Acts 12:12 and 15:37–39 with Philemon 1:24. Do not infer a sibling edge for Mary. Distinguish Jesus called Justus from Christ. The letter from Laodicea remains unassigned.
+* Cases 25–27 compare the Silvanus salutations with Acts 17:1–15, 18:5 and 2 Corinthians 1:19. No automatic ancestry. Keep the sequence in 1 Thessalonians 4:13–18 distinct from the warning in 2 Thessalonians 2:1–12. No modern identifications or dates.
+
 ## Galatians and Ephesians · Editorial checkpoint
 
 [Galatians](galatians.txt) has 28 drafts covering 149 verses. [Ephesians](ephesians.txt) has 31 covering 155. Review Galatians 3:6–9, 3:15–18 and 4:21–27 first. Abraham, Hagar and Sarah have selected primaries. Leave the young sons in 4:28–31 unassigned pending age review. Fourteen sections await cast and forty-two have no assigned portraits.
