@@ -186,6 +186,15 @@ class ParallelRegisters(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_stages(books, index, studies)
 
+    def test_midian_family_and_counsel(self):
+        family = {"exodus/moses", "exodus/zipporah", "exodus/jethro",
+                  "exodus/gershom", "exodus/eliezer-son-of-moses"}
+        for ref in ("4:18-23", "18:1-6"):
+            self.assertCountEqual(self.ex[ref], family)
+        self.assertEqual(self.ex["4:24-26"], ["exodus/zipporah"])
+        self.assertCountEqual(self.ex["18:19-23"], ["exodus/moses", "exodus/jethro"])
+        self.assertEqual(self.deut["1:9-18"], ["exodus/moses"])
+
     def test_exodus_river_roles_and_gershom(self):
         sister = "exodus/sister-watching-the-ark"
         self.assertIn(sister, self.ex["2:1-4"])

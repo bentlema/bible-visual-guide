@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Midian and the judges](portrait-audit.md) records cast decisions for Exodus 4 and 18 alongside the recollection in Deuteronomy 1.
+
 [Exodus 2 review](portrait-audit.md) keeps the sister’s identity open and separates Gershom’s birth from his later appearance. Preserve existing approvals.
 
 [Cross-book continuity](portrait-audit.md) covers the Acts 7 identifications and royal accession ages. Rebuild the private export before release.
