@@ -137,6 +137,24 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(land[13], "numbers/ammihud-father-of-shemuel")
         self.assertEqual(land[-1], "numbers/ammihud-father-of-pedahel")
 
+    def test_royal_registers(self):
+        east = self.jos["12:1-6"]
+        west = self.jos["12:7-24"]
+        self.assertEqual(east, ["exodus/moses", "numbers/sihon-king-of-the-amorites",
+                                "numbers/og-king-of-bashan"])
+        self.assertEqual(len(west), 28)
+        self.assertEqual(len(set(west)), 28)
+        self.assertEqual(west[5], "joshua/debir-king-of-eglon")
+        self.assertEqual(west[7], "joshua/king-of-debir")
+        self.assertEqual(west[-1], "joshua/king-of-tirzah")
+        self.assertFalse(set(west) & {"numbers/king-arad-the-canaanite",
+                                      "joshua/king-of-shimron", "joshua/hoham-king-of-hebron"})
+        self.assertIn("joshua/king-of-shimron", self.jos["11:1-9"])
+        self.assertIn("numbers/king-arad-the-canaanite", self.nu["21:1-3"])
+        self.assertEqual(self.nu["31:1-12"][2:], self.jos["13:15-23"][:-1])
+        self.assertNotIn("numbers/zur-father-of-cozbi", self.nu["31:1-12"])
+        self.assertIn("numbers/zur-father-of-cozbi", self.nu["25:10-18"])
+
     def test_hebron_order(self):
         a, s, t, father = self.nu["13:17-25"]
         self.assertEqual(father, "numbers/anak")

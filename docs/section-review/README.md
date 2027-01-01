@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Royal lists and portrait exceptions](portrait-audit.md) records the remaining 14 selected studies outside drafts and preserves the existing review holds.
+
 [Levite and inheritance review](portrait-audit.md) aligns family registers, census order and both inheritance petitions.
 
 [Paran and allotment review](portrait-audit.md) tracks both registers, Hebron and the remaining Genesis questions.

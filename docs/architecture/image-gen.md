@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review the royal lists and account for all selected portrait references · January 1, 2027
+
+[Royal lists and portrait exceptions](../section-review/portrait-audit.md) tracks 598 selected primary IDs in drafts and documents the remaining 14. Independent checks covered all verse ranges, the two Debir entries and Midian order. The 22 revised sections include existing holds for Tola and Jephthah. Overall 590 matched, 2,134 held and 2,110 unassigned. See bentlema/terraform#105 and #106 for seven new links. Python tests await workspace recovery. No new approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Levite households and Zelophehad’s daughters across the registers · January 1, 2027
 
 [Cast review](../section-review/portrait-audit.md) adds 51 selected people across 14 sections. Independent checks verified the 66-book verse sequence, all changed casts, census father pairings and both orders of the sisters. 583 matched, 2,134 held and 2,117 unassigned. See bentlema/terraform#104 for 25 corroborated links. Rerun Python tests and private reference overlap counts when the workspace reconnects. No rendering, approvals or deployment.

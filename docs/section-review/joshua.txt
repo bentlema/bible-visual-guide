@@ -20,7 +20,7 @@
 6:26-27 Joshua | At the ruins let Joshua's warning about rebuilding stand in speech. Leave the future builder and sons out of the present scene.
 7:1-5 Achan Joshua | Introduce the concealed taking before the march to Ai. Contrast the confident report with the rout down the slope and the loss of about thirty-six men.
 7:6-15 Joshua | Joshua and the elders lie before the ark until evening. Dust on their heads gives way to preparations for the morning inquiry.
-7:16-21 Joshua Achan | Narrow the assembly from tribe to household. Stay on Achan confessing before cutting to the garment, silver and gold beneath his tent.
+7:16-21 Joshua Achan JoshuaZabdiFatherOfCarmiRoster JoshuaCarmiFatherOfAchanRoster ZerahJudahC | Narrow the assembly from Judah to Zabdi’s household. Trace Zerah, Zabdi, Carmi and Achan in a family inset before the confession and the account of the hidden goods.
 7:22-26 Joshua Achan | Follow messengers uncovering the goods and spreading them before the LORD. End on the heap in the valley of Achor without staging the deaths.
 8:1-13 Joshua | Lay out the night deployment west of Ai, the northern camp and intervening valley. Mention the thirty thousand and about five thousand at their respective points without assuming how the forces overlap.
 8:14-23 Joshua AiKing | Track the apparent retreat away from the city. Use Joshua's extended spear to cue the ambush, then smoke and the capture of the king.
@@ -32,21 +32,21 @@
 10:1-7 Adonizedek Hoham Piram Japhia DebirEglon Joshua | Trace the appeal from Jerusalem to four kings and their convergence on Gibeon. Follow a different messenger to Joshua at Gilgal.
 10:8-15 Joshua | After the night march, turn down Bethhoron beneath great stones of hail. Hold sun over Gibeon and moon over Ajalon as the account describes, without proposing a mechanism.
 10:16-27 Joshua Adonizedek Hoham Piram Japhia DebirEglon | Seal the cave at Makkedah while pursuit continues. Show the five brought out to the captains and close after sunset on the stones at the entrance.
-10:28-35 Joshua Horam | Follow Makkedah, Libnah, Lachish and Eglon on a campaign map. Draw Horam's relief force from Gezer separately from Lachish's defenders.
-10:36-43 Joshua | Trace Hebron and the city Debir before the return to Gilgal. Avoid reusing the slain king of Eglon as the ruler of Debir.
-11:1-9 JabinHazor JobabMadon Joshua | Jabin's summons draws chariots and horses to the waters of Merom. Show the sudden approach and scattered lines of retreat.
+10:28-35 Joshua Horam JoshuaKingOfMakkedahRoster JoshuaKingOfLibnahRoster | Use separate ruler studies at Makkedah and Libnah. Trace the advance to Lachish and Horam’s relief force from Gezer. Close at Eglon without restaging the five kings.
+10:36-43 Joshua JoshuaKingOfDebirRoster | Advance from Hebron to Debir. Leave the king at Hebron unnamed. Show the ruler of Debir on the city panel, separate from Debir of Eglon. End at Gilgal.
+11:1-9 JabinHazor JobabMadon Joshua JoshuaKingOfShimronRoster JoshuaKingOfAchshaphRoster | Show Jabin summoning Jobab and the kings of Shimron and Achshaph. Follow the gathering at Merom and the sudden advance of Joshua. Keep the fate of the horses in narration.
 11:10-15 Joshua | Let smoke distinguish Hazor from other cities standing on their mounds. Keep the scene wide as the spoil is collected.
 11:16-23 - | A regional survey marks the long duration of war, Gibeon's exception and the remaining Anakims in Gaza, Gath and Ashdod. End on land at rest.
-12:1-6 - | Use the river as a dividing line. Show the former territories of Sihon and Og and the eastern inheritances under Moses.
-12:7-24 - | Read westward through the thirty-one royal entries on a keyed place register. Keep Arad and Shimronmeron as written without assigning uncertain likenesses.
+12:1-6 Moses Sihon Og | East of Jordan mark Sihon at Heshbon and Og in Bashan. Give Moses a separate study beside the grant to Reuben, Gad and half Manasseh.
+12:7-24 JerichoKing AiKing Adonizedek Piram Japhia DebirEglon Horam JoshuaKingOfDebirRoster JoshuaKingOfGederRoster JoshuaKingOfHormahRoster JoshuaKingOfLibnahRoster JoshuaKingOfAdullamRoster JoshuaKingOfMakkedahRoster JoshuaKingOfBethelRoster JoshuaKingOfTappuahRoster JoshuaKingOfHepherRoster JoshuaKingOfAphekRoster JoshuaKingOfLasharonRoster JobabMadon JabinHazor JoshuaKingOfAchshaphRoster JoshuaKingOfTaanachRoster JoshuaKingOfMegiddoRoster JoshuaKingOfKedeshRoster JoshuaKingOfJokneamOfCarmelRoster JoshuaKingOfDorRoster JoshuaKingOfTheNationsOfGilgalRoster JoshuaKingOfTirzahRoster | Number all thirty-one western titles in order. Use campaign portraits as references beside the places. Keep Hebron, Arad and Shimronmeron in lettering. Distinguish Debir of Eglon from the king of Debir. End at Tirzah.
 13:1-7 Joshua | Show the older Joshua hearing the extent of land still remaining. Shade areas to be allotted separately from areas already held.
 13:8-14 - | Return east of Jordan. Keep Geshur and Maachath visible within the survey and explain Levi's different inheritance.
-13:15-23 - | Bound Reuben's portion around the plateau and Jordan. Set the Midianite princes and Balaam in a retrospective caption.
+13:15-23 NumbersEviKingOfMidianRoster NumbersRekemKingOfMidianRoster NumbersHurKingOfMidianRoster NumbersRebaKingOfMidianRoster Balaam Sihon | Map Reuben’s portion and the kingdom of Sihon. In the retrospective register retain Evi, Rekem, Zur, Hur and Reba in order. Letter Zur pending identification. List Balaam separately below the five princes.
 13:24-33 - | Trace Gad along the valley and half Manasseh into Bashan. Close at the plains of Moab with Levi still outside the territorial division.
 14:1-5 Eleazar Joshua | Gather the priest, Joshua and family heads around the lots. Show Joseph's two portions and the cities for Levites on a separate layer.
 14:6-15 Caleb Joshua | At Gilgal the eighty-five-year-old Caleb recalls his mission at forty. Match the two ages across the same brow and chin, then return to Joshua blessing him with Hebron.
 15:1-12 - | Draw Judah's boundary south from the salt sea, east along the water, north past the stone of Bohan and west to the great sea.
-15:13-19 Caleb NumbersSheshaiChildOfAnakRoster NumbersAhimanChildOfAnakRoster NumbersTalmaiChildOfAnakRoster Othniel Achsah JoshuaArbaFatherOfAnakRoster NumbersAnakRoster | Open on Hebron with an inset tracing Arba to Anak. Show Caleb driving out Sheshai, Ahiman and Talmai. Follow Othniel to Kirjathsepher and end on Achsah asking for the springs.
+15:13-19 Caleb NumbersSheshaiChildOfAnakRoster NumbersAhimanChildOfAnakRoster NumbersTalmaiChildOfAnakRoster Othniel Achsah JoshuaArbaFatherOfAnakRoster NumbersAnakRoster JoshuaKenazFatherOfOthnielRoster | Open on Hebron with an inset tracing Arba to Anak. Show Caleb driving out Sheshai, Ahiman and Talmai. Follow Othniel to Kirjathsepher and end on Achsah asking for the springs. Identify Kenaz as Othniel’s father without choosing the disputed brother link.
 15:20-32 - | Group Judah's southern towns toward Edom on an inset. Keep the closing total in the text alongside the transmitted place names.
 15:33-47 - | Move across the low country in the listed clusters toward the coast. Distinguish towns and their dependent villages.
 15:48-63 - | Carry the survey from the hill country into the wilderness. Close at Jerusalem with the continued presence of the Jebusites.
