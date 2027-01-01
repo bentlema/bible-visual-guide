@@ -1386,6 +1386,19 @@
       ],
       "decision": "The seal list does not name Zaccur’s father. Keep this as a treasury genealogy study pending adjudication, without merging the signatory.",
       "prompt": "An adult man with prominent cheekbones, an even brow, closely curled hair and a rounded beard. An olive wool wrap at the shoulders. No official seal or treasury props. A single fully clothed subject with a calm expression, looking directly into the camera in an eye-level frontal head-and-shoulders study. Rich watercolor over delicate engraved ink, warm ivory background, no text. All unstated features, clothing and age are artistic choices."
+    },
+    {
+      "id": "job/servant-in-jobs-lament",
+      "name": "The servant Job recalls calling",
+      "stage": "adult",
+      "reconciles": [
+        "question/job-jobs-unresponsive-servant"
+      ],
+      "evidence": [
+        "Job 19:15-16"
+      ],
+      "decision": "A role in Job’s account. No evidence identifies this person with any individual survivor in Job 1. Hold the study outside the active cast while the speaker describes the unanswered appeal.",
+      "prompt": "An adult household servant with a broad nose, brown eyes beneath softly curved brows and short dark curls. A plain undyed tunic under a faded grey-brown wrap. Relaxed mouth and neutral expression, with no implication of contempt. One fully clothed subject, eye-level frontal head and shoulders, direct gaze. Rich watercolor over engraved ink on warm ivory paper, simple background, no text. Age, appearance and clothing are artistic decisions."
     }
   ],
   "people": {
@@ -2797,7 +2810,8 @@
     "ParmashtaEsther": "esther/parmashta",
     "ArisaiEsther": "esther/arisai",
     "AridaiEsther": "esther/aridai",
-    "VajezathaEsther": "esther/vajezatha"
+    "VajezathaEsther": "esther/vajezatha",
+    "ServantUz": "job/servant-in-jobs-lament"
   },
   "columns": [
     "subject",
@@ -3909,6 +3923,12 @@
       "parent_of",
       "HananTreasury",
       "Nehemiah 13:13"
+    ],
+    [
+      "ServantUz",
+      "served",
+      "JobUz",
+      "Job 19:16"
     ]
   ],
   "scene_reviews": {

@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Job review](job-review.md) follows the speakers and keeps both households distinct. The coverage audit checks participants in the messenger reports and closing intercession.
+
 [Esther review](esther-review.md) distinguishes adoption, parentage and office. The ten sons appear as register entries only.
 
 [Nehemiah review](nehemiah-review.md) covers the wall crew, census and treasury, with the two Hashabiah occurrences kept apart.

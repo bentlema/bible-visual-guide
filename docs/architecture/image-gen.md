@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Job’s two households and check dialogue continuity · January 1, 2027
+
+[Job review](../section-review/job-review.md) accounts for three identity questions, 20 intake anchors and 1,070 verses in 136 drafts. Add cast checks for the messengers, friends, Elihu and restored household. Keep Job’s unnamed servant in the editorial register only. Private reconciliation finds 115 of 185 links depend on 68 absent IDs. Reader PR 79 adds nine relationships and four citation extensions. No private write or approval. Continue in Psalms.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Complete Esther’s court rosters and review adoption and ancestry · January 1, 2027
 
 [Esther review](../section-review/esther-review.md) checks all 41 roster IDs, 39 scenes and 167 verses. Add both court groups, Shaashgaz and the ten-son register to the draft cast. Keep six genealogical references outside contemporary scenes. Terraform PR 78 adds seven relationships and four parallel citations. Across the register 569 drafts have matching cast, 2,111 have holds and 2,152 remain unassigned. No private write or approval. Continue in Job.
