@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Review Ruth and David’s move to Jerusalem · December 31, 2026
+
+[Section review](section-review/README.md) now counts 559 drafts across 4,602 verses in 151 chapters. Six complete book ranges plus 2 Samuel 1–5. 136 drafts have a tracked cast or age hold. No scene release. [Reader PR 34](https://github.com/bentlema/terraform/pull/34) merged 28 links with two probable judgments. All 16 Ruth rows connect through existing and new evidence. Terraform rollout pending. The offline proposals total 18 studies and 90 links. Next are 1 Samuel and 2 Samuel 6.
+
+Diagram review — Checked the offline audit against the pinned text and private inventory and traced the existing authenticated reader projection. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Judges and 2 Samuel 4 with preferred portrait checks · December 31, 2026
 
 The [section ledger](section-review/README.md) covers 532 drafts and 4,492 verses. [Reader PR 33](https://github.com/bentlema/terraform/pull/33) merged 76 Judges links in addition to the Samson family. Both snapshots passed browser navigation. Terraform rollout pending. The private Bible reader snapshot shows 612 people with current approved primary portraits including Samson v002. Preserve the 611 historical approvals and escalated v001. Keep 16 profile proposals and 78 link proposals apart from production. Continue Ruth and 2 Samuel 5.
