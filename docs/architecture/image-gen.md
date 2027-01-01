@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Preserve each pending portrait study in the private scene export · January 1, 2027
+
+The [reader stage audit](../section-review/portrait-audit.md) checks 930 labels for 928 held appearances across 855 sections. Preserve both pending studies in Acts 7:17–29 and 22:1–5 while keeping each person linked once. Pair the optional index with [reader support](https://github.com/bentlema/terraform/pull/113). Verified every label against its person and study in memory. Local Python and private build tests await workspace recovery. No approval or deployment changes.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Samson from the birth announcement to the family burial place · January 1, 2027
 
 Revise all 15 [Judges 13–16 drafts](../section-review/judges.txt) against the pinned KJV. Separate the parents’ knowledge from the narrator’s explanation, the three tests from the true disclosure and the approved adult from newborn and captivity studies. Preserve one reader entry for Samson through the transition in 16:15–22 with its stage hold intact. Add regression coverage for the real scene tokens. In-memory checks preserve all 4,834 ranges and cast totals. Local Python tests await workspace recovery. No approval, asset or deployment changes.

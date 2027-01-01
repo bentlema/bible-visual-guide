@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Stage detail](portrait-audit.md) preserves the study labels behind each held person in the private reader. Use the compatible package builder from Terraform PR 113.
+
 [Samson continuity](judges.txt) follows the family across 15 passages. Keep the newborn and captivity studies on hold even when the primary portrait is selected.
 
 [Judges cast review](portrait-audit.md) distinguishes the two fathers at Timnath and restores the woman to both visits. Rebuild private exports before release.

@@ -161,9 +161,30 @@ class ParallelRegisters(unittest.TestCase):
             chapter = int(ref.split(":")[0])
             cast, pending = review.export_cast("judges", chapter, tokens, ids, holds)
             self.assertEqual(cast.count("judges/samson"), 1)
-            self.assertEqual(pending, ["judges/samson"] if held else [])
+            stage = "newborn" if chapter == 13 else "captivity"
+            self.assertEqual(pending, {"judges/samson": [stage]} if held else {})
             if ref == "16:15-22":
                 self.assertLess(tokens.index("Samson"), tokens.index("SamsonCaptive"))
+
+    def test_two_pending_stages_one_character(self):
+        from portrait_audit import review
+        names = ["infant", "adult"]
+        ids = dict.fromkeys(names, "exodus/moses")
+        holds = {("acts", 7, "infant"): "infant", ("acts", 7, "adult"): "age-40"}
+        cast, pending = review.export_cast("acts", 7, names, ids, holds)
+        self.assertEqual(cast, ["exodus/moses"])
+        self.assertEqual(pending, {"exodus/moses": ["infant", "age-40"]})
+        self.assertEqual(review.export_cast("acts", 7, ["-"], ids, holds), ([], {}))
+
+    def test_stage_labels_must_belong_to_held_subject(self):
+        from portrait_audit import check_stages
+        books = {"Acts": [[7, 17, 29, "Moses", ["m"], ["m"]]]}
+        studies = [{"id": "m", "stage": "infant"}, {"id": "p", "stage": "student"}]
+        index = {"Acts": {"7:17-29": {"m": ["infant"]}}}
+        self.assertEqual(check_stages(books, index, studies)["labels"], 1)
+        index["Acts"]["7:17-29"]["m"] = ["student"]
+        with self.assertRaises(ValueError):
+            check_stages(books, index, studies)
 
     def test_timnath_visits(self):
         samson = "judges/samson"

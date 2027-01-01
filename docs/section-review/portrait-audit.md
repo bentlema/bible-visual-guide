@@ -167,3 +167,9 @@ The [historical review](scene-treatments.md) adds twelve casts with pending requ
 The [poetry review](scene-treatments.md) adds six casts with outstanding requirements. The audit compares the marked Psalm headings to the pinned text independently of the cast. A name in the heading alone does not grant a portrait assignment.
 
 [The prophets](scene-treatments.md) add 17 newly assigned sections and one expanded prisoner scene. Three conditional Ezekiel studies bring the study count to 220. Their five appearances remain held and do not change the production roster.
+
+## Reader stage detail
+
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 855 sections have 928 held person appearances and 930 stage labels. These counts overlap the broader portrait holds.
+
+In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
