@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Cornelius, Antioch and Peter’s release · January 1, 2027
+
+Follow the three messengers from Caesarea to Joppa and distinguish the six brethren in Peter’s recollection. Keep the Jerusalem hearing separate from the original visit. Link the Antioch relief to the return from Jerusalem. James of Acts 12:17 is mentioned offscreen without assigning the portrait of the slain son of Zebedee.
+
+[Graph #248](https://github.com/bentlema/terraform/pull/248) merged. Live deployment remains unverified. Local checks covered 31,102 verse addresses across 4,834 sections, 2,782 link pairs, the messenger and prison casts and 22 navigation directions for 11 new links. No approval or rendering changes.
+
 ## Saul on the road and Peter in Joppa · January 1, 2027
 
 Keep the companions’ hearing and sight in the words of each account. Acts 26 describes the company falling and the Hebrew address. Acts 22 and 26 distinguish the mature speaker from his Damascus recollection. The baptizer remains unnamed. Compare Galatians without filling the interval in Acts with an invented itinerary. At Joppa Tabitha sits up before Peter gives her his hand.

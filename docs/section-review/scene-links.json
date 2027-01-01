@@ -2769,5 +2769,16 @@
   ["Galatians 1:11-17", "recalls", "Acts 9:20-25"],
   ["Galatians 1:18-24", "recalls", "Acts 9:26-31"],
   ["1 Corinthians 9:1-6", "recalls", "Acts 9:1-9"],
-  ["Acts 9:26-31", "recalls", "Acts 9:1-9"]
+  ["Acts 9:26-31", "recalls", "Acts 9:1-9"],
+  ["Acts 11:1-10", "continues", "Acts 10:44-48"],
+  ["Acts 11:19-26", "continues", "Acts 11:11-18"],
+  ["Acts 12:1-5", "continues", "Acts 11:27-30"],
+  ["Acts 12:24-25", "continues", "Acts 12:18-23"],
+  ["Acts 11:19-26", "recalls", "Acts 9:26-31"],
+  ["Acts 12:12-17", "recalls", "Acts 12:1-5"],
+  ["Acts 12:24-25", "recalls", "Acts 12:12-17"],
+  ["Acts 15:6-12", "recalls", "Acts 11:11-18"],
+  ["Acts 10:34-43", "recalls", "Luke 24:36-43"],
+  ["Acts 10:34-43", "recalls", "Acts 1:6-11"],
+  ["Acts 11:11-18", "recalls", "Acts 10:34-43"]
 ]
