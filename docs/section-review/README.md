@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Revelation review](scene-links.md) covers all 22 chapters with 81 additional paths. Keep the two witnesses unnamed and the victors on the sea of glass.
+
 [James through Jude](scene-links.md) adds 68 reading paths and eight revised briefs. Keep the figures in Jude’s warning separate and the two hoped-for visits conditional.
 
 [Hebrews review](hebrews-comparisons.md) extends the register to 781 links across 723 sections.

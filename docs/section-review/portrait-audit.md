@@ -684,7 +684,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 849 scene connections separately from the 6,606 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 930 scene connections separately from the 6,606 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 
@@ -693,6 +693,10 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 ```sh
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
+
+Checked all nine Revelation findings in the [question register](question-review.json) against the scene briefs. John’s patronymic remains unspecified. Keep the teacher in Thyatira separate from the earlier queen, Death separate from ordinary ancestry and the two names of the angelic king together. Retain the woman and child in chapter 12 as vision roles, the woman of chapter 17 as the great city and the false prophet distinct from the beast. No inventory questions closed.
+
+Revelation 11 retains two unnamed witness records. Links to Elijah and Moses compare powers only. Neither portrait substitutes for a witness. Revelation 15 retains the victors as singers without adding Moses to the cast.
 
 [Jude 11](https://github.com/bentlema/terraform/pull/181) now connects all three pairs in the warning. The three characters remain in separate studies. No cast or approval changes.
 

@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 802 reviewed section anchors with 849 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 902 reviewed section anchors with 930 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -170,8 +170,22 @@ The 68 new paths include verbal echoes and illustrations. A comparison does not 
 
 Compare love and walking in truth across John’s letters without identifying the elect lady or combining the recipients. The two closings express hopes of visiting. Jude 9 shares rebuke language with Zechariah 3 and concerns the body of Moses, whose burial is recorded in Deuteronomy 34. Neither earlier passage narrates Michael’s dispute. Genesis 5 supplies Enoch’s position in the line, not the wording of Jude’s prophecy.
 
+## Revelation
+
+The 81 connections span all 22 chapters. Use the local passage for the visible details.
+
+| Passage | Comparison | Drawing decision |
+|---|---|---|
+| 4:6–8 | Ezekiel 1:10 and Isaiah 6:2–3 | Four distinct likenesses, six wings each. Do not give each beast four faces. |
+| 9:3–12 | Exodus 10:12–15 and Joel 2:4 | Spare the plants. Compare Joel’s horses with the shapes in verse 7. |
+| 11:3–6 | Zechariah 4, 1 Kings 17 and Exodus 7 | Two candlesticks here. Similar powers leave both witnesses unnamed. |
+| 12:3 and 13:1 | Daniel 7:1–8 | The dragon has seven crowns on heads. The sea beast has ten on horns. Keep its features together in one figure. |
+| 15:2–4 | Exodus 15 and Deuteronomy 32 | The victors stand on the sea. Use Revelation’s own words for their song. |
+| 21:12–14 | Ezekiel 48:30–35 | Three gates per side. Leave tribal order unspecified here. |
+| 22:1–2 | Genesis 2:9, Ezekiel 47:12 and Revelation 2:7 | Keep the throne as the river’s source and preserve the monthly fruit and healing leaves. |
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,698 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,860 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
