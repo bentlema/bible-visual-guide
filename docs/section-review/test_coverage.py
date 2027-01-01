@@ -482,6 +482,12 @@ class CanonTests(unittest.TestCase):
             ["Daniel 9:1-3","parallel","2 Chronicles 36:17-21"],
         ):
             self.assertIn(expected, links)
+        hosea = ["Hosea 1:1-5","Hosea 1:6-9","Hosea 1:10-11","Hosea 2:1-5","Hosea 2:6-13","Hosea 2:14-20","Hosea 2:21-23","Hosea 3:1-5","Hosea 4:1-5","Hosea 4:6-10","Hosea 4:11-15","Hosea 4:16-19","Hosea 5:1-7","Hosea 5:8-15","Hosea 6:1-3","Hosea 6:4-11","Hosea 7:1-7","Hosea 7:8-16","Hosea 8:1-6","Hosea 8:7-14","Hosea 9:1-6","Hosea 9:7-10","Hosea 9:11-17","Hosea 10:1-8","Hosea 10:9-15","Hosea 11:1-4","Hosea 11:5-7","Hosea 11:8-12","Hosea 12:1-6","Hosea 12:7-14","Hosea 13:1-4","Hosea 13:5-11","Hosea 13:12-16","Hosea 14:1-3","Hosea 14:4-9"]
+        for earlier, later in zip(hosea, hosea[1:]):
+            self.assertIn([later, "continues", earlier], links)
+        for source, targets in {"2:1-5":["Hosea 1:6-9"],"2:14-20":["Joshua 7:22-26","Exodus 15:1-12","Exodus 15:19-21"],"2:21-23":["Hosea 1:1-5","Hosea 1:6-9"],"9:7-10":["Judges 19:22-30","Numbers 25:1-5"],"10:9-15":["Judges 20:12-28","Judges 20:29-41"],"11:1-4":["Exodus 4:18-23","Exodus 12:37-42"],"11:8-12":["Deuteronomy 29:22-29"],"12:1-6":["Genesis 25:19-26","Genesis 32:24-32","Genesis 28:16-19","Genesis 35:9-15"],"12:7-14":["Genesis 27:41-46","Genesis 28:1-5","Genesis 29:15-20","Genesis 29:21-30","Genesis 31:25-42","Exodus 12:37-42"],"13:5-11":["1 Samuel 8:1-9","1 Samuel 8:19-22"]}.items():
+            for target in targets:
+                self.assertIn(["Hosea " + source, "recalls", target], links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
         for earlier, later in zip(esther, esther[1:]):
             self.assertIn([later, "continues", earlier], links)

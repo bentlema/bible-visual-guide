@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,593 reviewed section anchors with 1,831 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,638 reviewed section anchors with 1,890 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -385,3 +385,11 @@ Read Daniel 7–12 in book order. The visions in Belshazzar’s first and third 
 [Dashboard graph #219](https://github.com/bentlema/terraform/pull/219) adds five relationships in source. Preserve the proposed father of Darius independently of the king in Esther. Do not name the speaker at Hiddekel based on Gabriel’s earlier visit. Live deployment remains unverified.
 
 Eight descriptions revised. Retain 12 transitions already recorded. Add 13 transitions, 16 recalls and one parallel. Simulated focus and scroll passed in all 60 new directions. Cast assignments and approvals are unchanged.
+
+## Hosea’s household and recollections
+
+Read the 35 sections of Hosea in book order. [Graph #220](https://github.com/bentlema/terraform/pull/220) distinguishes instructions to name the three children from parentage. Preserve the explicit paternal link in 1:3 without inferring or denying paternity from silence in 1:6–9. Keep Ammi and Ruhamah as forms of address in 2:1 and the woman of chapter 3 unnamed. Live deployment remains unverified.
+
+Compare Achor with Joshua 7, Gibeah with Judges 19–20 and Admah and Zeboim with Deuteronomy 29. The two Bethel links in 12:1–6 provide comparisons without choosing a single encounter. Keep Shalman distinct from any proposed historical identification. Leave the king in 13:11 unnamed.
+
+Nine descriptions revised. The 34 transitions and 25 recalls passed simulated focus and scroll tests in all 118 directions. No casting or approval changes.
