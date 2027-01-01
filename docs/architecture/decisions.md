@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Numbers review · December 31, 2026
+
+[Numbers studies](../section-review/numbers.txt) add 121 sections spanning all 1,288 verses. Combined coverage is 226 drafts across 2,174 verses, including Leviticus and 2 Samuel 1. All listed Numbers cast tokens resolved to approved inventory rows. No new artwork approvals. [Numbers reader change](https://github.com/bentlema/terraform/pull/30) merged with 138 connections following 16 for Leviticus. Deployment is pending Terraform management. Continue Deuteronomy, older proposal reconciliation and 2 Samuel inventory review.
+
+Diagram review — Checked both inventory fixtures, typed graph projection and local coverage validation. A private snapshot feeds the offline audit only. No writes, permissions, queue triggers or service failure paths changed. Existing SVG and Mermaid views remain applicable.
+
 ## Through Revelation · December 31, 2026
 
 [Section review](../section-review/README.md) adds 105 draft studies with complete ordered coverage of 886 verses in Leviticus and 2 Samuel 1. Verified 3,387 frontal prompt digests. Terraform PR 29 merged with 16 Leviticus links. Live rollout pending. Continue Numbers relationships and reconcile 2 Samuel 1 before advancing the private inventory. Preserve owner decisions and prior scene IDs.

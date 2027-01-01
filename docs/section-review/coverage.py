@@ -11,6 +11,29 @@ CAST = {name: 'exodus/' + name.lower() for name in
 CAST.update(
     Son='leviticus/son-of-shelomith',
     Israelite='leviticus/israelite-who-strove-with-shelomiths-son',
+    Abiram='numbers/abiram-son-of-eliab',
+    Balaam='numbers/balaam-son-of-beor',
+    Balak='numbers/balak-son-of-zippor',
+    Caleb='numbers/caleb-son-of-jephunneh',
+    Cozbi='numbers/cozbi-daughter-of-zur',
+    Dathan='numbers/dathan-son-of-eliab',
+    Eldad='numbers/eldad',
+    Gatherer='numbers/sabbath-stick-gatherer',
+    Hoglah='numbers/hoglah-daughter-of-zelophehad',
+    Joshua='exodus/joshua',
+    Korah='exodus/korah-son-of-izhar',
+    Mahlah='numbers/mahlah-daughter-of-zelophehad',
+    Medad='numbers/medad',
+    Milcah='numbers/milcah-daughter-of-zelophehad',
+    Miriam='exodus/miriam',
+    Noah='numbers/noah-daughter-of-zelophehad',
+    Og='numbers/og-king-of-bashan',
+    On='numbers/on-son-of-peleth',
+    Phinehas='exodus/phinehas-son-of-eleazar',
+    Reporter='numbers/young-man-who-reported-prophesying',
+    Tirzah='numbers/tirzah-daughter-of-zelophehad',
+    Zimri='numbers/zimri-son-of-salu',
+    Hobab='numbers/hobab-son-of-raguel',
     David='ruth/david',
     Messenger='2-samuel/the-young-amalekite-who-brought-sauls-insignia-to-david',
     Attendant='2-samuel/davids-attendant-who-struck-the-amalekite',
@@ -47,7 +70,7 @@ def audit(pce, inventory):
                     == front['prompt_sha256'], key)
             prompts += 1
     print(len(people), 'people', prompts, 'frontal checksums', dict(states))
-    for book, slug, end in [('Le', 'leviticus', 27), ('2Sa', '2-samuel', 1)]:
+    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('2Sa', '2-samuel', 1)]:
         expected = [(ch, v) for ch in range(1, end+1) for v in chapters[book, ch]]
         actual = []
         cast = set()
@@ -63,7 +86,7 @@ def audit(pce, inventory):
             for name in ([] if names == ['-'] else names):
                 person = people[CAST[name]]
                 cast.add(name)
-                if book == 'Le':
+                if book in ('Le', 'Nu'):
                     require(person['state'] == 'approved' and any(
                         p['decision'] == 'approved' for p in person['portraits']), name)
         require(actual == expected, slug)
