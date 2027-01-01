@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 131 reviewed section anchors with 151 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 167 reviewed section anchors with 208 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -45,8 +45,17 @@ A parallel connects the overlapping episode within each section. Read the cited 
 
 Matthew 24, Mark 13 and Luke 21 share the temple prediction, warnings, testimony, signs, tree illustration and watchfulness. Mark 13:3 names the four questioners. Keep those names local. Matthew 24:15 and Mark 13:14 name Daniel. Daniel 12:11 is a verbal comparison without an exclusive verse identification. Leave Luke 21:20–24 separate so the link does not equate Jerusalem surrounded by armies with the sign named in the other accounts. Matthew 24:38 recalls Noah’s entry in Genesis 7:11–16. The link does not transfer Noah’s household into the disciples’ cast.
 
+## Passover, arrest and denials
+
+- Matthew 26:6–13 and Mark 14:3–9 place an unnamed woman in Simon’s house. Keep Mary’s named appearance in John 12:1–8 separate for casting. Matthew 26:14–16 specifies the thirty pieces. Only Luke 22:8 identifies the two sent to prepare as Peter and John.
+- Matthew 26:17–30 and Mark 14:17–26 describe betrayal at table before the bread and cup. Luke 22:14–23 places the warning after the cup following supper. Preserve each sequence. Compare the bread and cup in 1 Corinthians 11:23–26. John 13:18 recalls Psalm 41:9. John 13:21–30 follows the sop and Judas’s departure into night.
+- Matthew 26:31 and Mark 14:27 cite the shepherd and scattered sheep of Zechariah 13:7. Connect each denial account to its own prediction. Keep Mark’s two cockcrows, Luke’s look and John’s two scenes at the door and fire. John 18:26 connects the last challenge with the garden through a relative of Malchus.
+- Compare the prayers in Matthew 26:36–46, Mark 14:32–42 and Luke 22:39–46. Matthew describes falling on his face, Luke kneeling. Matthew 26:53 poses a question about angels. Luke 22:43 describes an angel present. John 18:8–9 recalls the keeping of those given to Jesus in John 17:12.
+- Compare the arrest across all four accounts. John 18:10 names Peter and Malchus. Luke 22:50–51 records the right ear and healing. Keep Mark’s young man anonymous. Leave the unidentified striker and servant unnamed within the Synoptic briefs.
+- John 18:13–16 establishes the order of arrival, the in-law connection and the other disciple’s role at the door. Verse 14 recalls John 11:49–52. Preserve the notice in 18:24 without deciding the questioner’s identity from the title alone. [Graph evidence](https://github.com/bentlema/terraform/pull/168) retains the provisional disciple separately from the beloved disciple and John son of Zebedee.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 302 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 416 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
