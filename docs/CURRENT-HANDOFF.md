@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Verify evidence for 35 portrait holds and preserve local genealogy wording · January 1, 2027
+
+[Portrait audit](section-review/portrait-audit.md) checks the 23 conditional roles against KJV wording and the 12 lettering decisions against Genesis and 1 Chronicles. Three scene descriptions preserve local names and branch endings. All 74 local tests and the offline roster audit passed. No new approvals, identity merges, renders or dashboard deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Record 138 passage-specific casting decisions and check reference coverage · January 1, 2027
 
 [Casting review](section-review/cast-review.md) covers all 78 selected-only, seven mixed and 53 unselected-only reference matches in unassigned sections. The private audit reports zero new or retired matching ranges. Identity changes within a range still require manual review. All 72 local tests passed. No portrait approvals, deployments or changes to production casts.
