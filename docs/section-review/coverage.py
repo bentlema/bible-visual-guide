@@ -92,11 +92,12 @@ def check_family(chapters, people):
     known = set(people) | {p['id'] for p in review['proposals']}
     require(set(ids.values()) <= known, 'unknown identity')
     for item in review.get('anchor_reviews', []):
-        require(ids[item['person']] in people and item['reason'].strip(), item)
+        require(ids[item['person']] in known and item['reason'].strip(), item)
         require(item['keep'] and item['review'] and not set(item['keep']) & set(item['review']), item)
         for ref in item['keep'] + item['review']:
             citation(ref)
-        if item['action'] == 'propose_reassignment':
+        require(item['action'] in {'propose_reassignment', 'hold', 'reuse_existing'}, item)
+        if item['action'] != 'hold' or 'candidate' in item:
             require(ids[item['candidate']] in known and
                     ids[item['candidate']] != ids[item['person']], item)
         else:
@@ -178,7 +179,7 @@ def audit(pce, inventory, snapshot=None):
     totals = Counter()
     covered = set()
     seen_books = set()
-    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 6)]:
+    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 24)]:
         require(book not in seen_books, book)
         seen_books.add(book)
         require((book, end) in chapters, (book, end))
