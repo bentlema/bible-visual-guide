@@ -5,8 +5,17 @@
     {
       "id": "1-samuel/zeruiah",
       "name": "Zeruiah, mother of Abishai, Joab and Asahel",
-      "reconciles": ["question/earlier-zeruiah-parent-of-abishai", "question/1-chronicles-zeruiah-sister-named-with-abigail"],
-      "evidence": ["1 Samuel 26:6", "2 Samuel 2:13", "2 Samuel 2:18", "2 Samuel 17:25", "1 Chronicles 2:13-17"],
+      "reconciles": [
+        "question/earlier-zeruiah-parent-of-abishai",
+        "question/1-chronicles-zeruiah-sister-named-with-abigail"
+      ],
+      "evidence": [
+        "1 Samuel 26:6",
+        "2 Samuel 2:13",
+        "2 Samuel 2:18",
+        "2 Samuel 17:25",
+        "1 Chronicles 2:13-17"
+      ],
       "decision": "The first passage associates Abishai and Joab. The three sons agree by name in both lists, and 2 Samuel 17:25 explicitly calls Zeruiah Joab’s mother. Use one maternal identity. Leave her parents and the sons’ father unassigned. The sibling references do not identify a shared pair of parents.",
       "stage": "adult",
       "prompt": "Paint a single frontal portrait of Zeruiah as a mature adult. Give her a long oval face, broad brow with a slight arch to the left eyebrow, steady dark eyes and an angular chin. A loose undyed linen covering frames dark hair lightly streaked at the temples. A muted madder edge breaks the warm grey of the mantle. Keep her gaze level and direct, lips relaxed and shoulders nearly square. Rich natural watercolor over delicate engraved pen lines on warm ivory, a pale stone wash behind the head and shoulders. No jewellery of office, weapons, children, text or border. These physical features and colours are artistic choices. Use no speculative parental resemblance."
@@ -15,9 +24,91 @@
       "id": "ruth/david",
       "name": "David at Hebron",
       "stage": "age-30",
-      "evidence": ["1 Samuel 16:12", "2 Samuel 2:4", "2 Samuel 5:4-5"],
+      "evidence": [
+        "1 Samuel 16:12",
+        "2 Samuel 2:4",
+        "2 Samuel 5:4-5"
+      ],
       "decision": "Compare with existing adult studies before adding an age version. Keep the youth proposal. Use thirty for accession at Hebron and avoid assigning that exact age to earlier scenes.",
       "prompt": "Paint David at thirty at the beginning of his reign in Hebron. Preserve the youth study’s ruddy complexion, clear brown eyes, gently rounded lids, full lower lip, rounded chin and dark wavy hair. Mature the cheeks and jaw subtly, with a short dark beard that leaves the chin shape legible. Give the face a listening expression, direct eye contact and a level head. A plain linen neck and restrained earth-red mantle suggest the change in responsibility. No ornate crown, harp, armour, inscription or landscape. Head and shoulders at eye level in rich transparent watercolor with fine engraved pen lines, warm ivory ground and a quiet pale earth wash. Beard and mantle are proposed design choices."
+    },
+    {
+      "id": "2-samuel/father-of-asahel",
+      "name": "Asahel’s unnamed father",
+      "stage": "adult",
+      "evidence": [
+        "2 Samuel 2:32"
+      ],
+      "decision": "Only the burial reference identifies this man. Do not name him, depict him at the burial or assume fatherhood of the brothers from the shared maternal line.",
+      "prompt": "Paint a solitary adult man of the Bethlehem household, with a narrow forehead, prominent curved nose, close dark beard and deep-set brown eyes. Use a soft olive-brown wool mantle over an undyed tunic. Head and shoulders, direct gaze, quiet expression, fine engraved ink beneath warm watercolor on ivory. No tomb, inscriptions, emblems of rank or family group. These details are proposed for visual distinction and supply no inferred genealogy."
+    },
+    {
+      "id": "exodus/joshua",
+      "name": "Joshua leading the crossing",
+      "stage": "mature-adult",
+      "evidence": [
+        "Exodus 33:11",
+        "Joshua 1:1-9",
+        "Joshua 3:7-13"
+      ],
+      "decision": "Preserve the approved young adult reference. The age at the crossing is not specified here.",
+      "prompt": "Use the approved young Joshua as the likeness reference. Retain the broad flat nose bridge, sharp angles of the jaw, straight dark brows, deep upper eyelid folds, golden brown eyes and warm umber skin. Show a mature campaign leader with lightly silvered temples, a close salt-and-pepper beard, stronger folds beside the nose and an attentive level gaze. Simple field mantle at the shoulder, no crown or weapon. Frontal head and shoulders in rich transparent watercolor with fine engraved ink on warm ivory. Age effects are design choices."
+    },
+    {
+      "id": "exodus/joshua",
+      "name": "Joshua at the closing assembly",
+      "stage": "older-adult",
+      "evidence": [
+        "Joshua 13:1",
+        "Joshua 23:1-2",
+        "Joshua 24:29"
+      ],
+      "decision": "Use an older appearance during the division and especially the farewell. Death at 110 does not date every earlier address.",
+      "prompt": "Age the approved Joshua without changing his broad flat nose bridge, angular jaw, deep eyelid folds or golden brown irises. Keep his straight eyebrows legible through the grey. Silver hair and a close white beard frame thinner cheeks, a lined brow and a steady direct gaze. Seat the shoulders squarely under a faded earth-coloured mantle. Naturalistic watercolor, crisp engraved lines and restrained paper texture, frontal head and shoulders on warm ivory. No numerals, crown or staff."
+    },
+    {
+      "id": "numbers/caleb-son-of-jephunneh",
+      "name": "Caleb requesting Hebron",
+      "stage": "age-85",
+      "evidence": [
+        "Joshua 14:7-12"
+      ],
+      "decision": "Caleb states both ages. Compare the approved adult with the earlier age forty context before assigning a separate study for the recollection.",
+      "prompt": "Show Caleb at eighty-five with the same rounded chin, gently angled brows, brown eyes and warm brown skin as the approved adult. Preserve the wave of his hair in thick silver strands. Model weathered cheeks and lines around lively eyes. His upright neck and direct confident gaze should convey the strength he describes, without exaggerated musculature. Plain woven mantle, frontal head and shoulders, rich watercolor over fine engraved pen on a pale ivory ground. No other people or lettering."
+    },
+    {
+      "id": "joshua/unnamed-jericho-scout-a",
+      "name": "Unnamed scout at Jericho, continuity slot A",
+      "stage": "young-adult",
+      "evidence": [
+        "Joshua 2:1",
+        "Joshua 2:23",
+        "Joshua 6:22-23"
+      ],
+      "decision": "Two young men recur. The letter is solely an art continuity label. No personal name, tribe, birth order or individual action assigned.",
+      "prompt": "Paint a young adult Israelite scout, with a high oval forehead, short tight curls, a narrow jaw, dark amber eyes and a plain ochre shoulder cloth. Give him a direct attentive gaze and a relaxed closed mouth. Frontal head and shoulders, naturalistic watercolor over fine engraved lines on warm ivory paper. No emblem, text, weapons or invented badge of rank. All identifying visual details are design choices."
+    },
+    {
+      "id": "joshua/unnamed-jericho-scout-b",
+      "name": "Unnamed scout at Jericho, continuity slot B",
+      "stage": "young-adult",
+      "evidence": [
+        "Joshua 2:1",
+        "Joshua 2:23",
+        "Joshua 6:22-23"
+      ],
+      "decision": "Two young men recur. The letter is solely an art continuity label. No personal name, tribe, birth order or individual action assigned.",
+      "prompt": "Paint a young adult Israelite scout, with a square brow, thick wavy hair, broad cheekbones, deep brown eyes and a muted blue-grey mantle. Give him a direct attentive gaze and a relaxed closed mouth. Frontal head and shoulders, naturalistic watercolor over fine engraved lines on warm ivory paper. No emblem, text, weapons or invented badge of rank. All identifying visual details are design choices."
+    },
+    {
+      "id": "joshua/captain-of-the-host",
+      "name": "Captain of the host of the LORD",
+      "stage": "appearance-only",
+      "evidence": [
+        "Joshua 5:13-15"
+      ],
+      "decision": "Owner review only. Preserve the title and encounter. No alias, divine identification, cross-book merge or parental inference.",
+      "prompt": "A single man standing opposite Joshua near Jericho, shown alone with his sword drawn in his hand. Keep the blade clearly separate from his face and the distant ground. Give him a composed direct gaze and an unadorned pale linen mantle. Natural watercolor with restrained engraved pen, eye-level full-length study on warm ivory. Do not add wings, halo, national insignia, a familiar sacred likeness or lettering. Garment and facial choices are illustrative. Hold for owner review."
     }
   ],
   "people": {
@@ -26,32 +117,436 @@
     "Saul": "1-samuel/saul-son-of-kish",
     "Jonathan": "1-samuel/jonathan-son-of-saul",
     "Ner": "1-samuel/ner-father-of-abner",
-    "MessengerFather": "2-samuel/the-amalekite-stranger-named-as-the-messengers-father"
+    "MessengerFather": "2-samuel/the-amalekite-stranger-named-as-the-messengers-father",
+    "Amnon": "2-samuel/amnon-davids-firstborn",
+    "Chileab": "2-samuel/chileab-son-of-david-and-abigail",
+    "Absalom": "2-samuel/absalom-son-of-david",
+    "Maacah": "2-samuel/maacah",
+    "Talmai": "2-samuel/talmai-2-samuel-3-3",
+    "Adonijah": "2-samuel/adonijah-son-of-haggith",
+    "Haggith": "2-samuel/haggith",
+    "Shephatiah": "2-samuel/shephatiah-2-samuel-3-4",
+    "Abital": "2-samuel/abital",
+    "Ithream": "2-samuel/ithream",
+    "Eglah": "2-samuel/eglah",
+    "Rizpah": "2-samuel/rizpah-daughter-of-aiah",
+    "Aiah": "2-samuel/aiah",
+    "Laish": "1-samuel/laish-father-of-phalti",
+    "AsahelFather": "2-samuel/father-of-asahel",
+    "SpyA": "joshua/unnamed-jericho-scout-a",
+    "SpyB": "joshua/unnamed-jericho-scout-b",
+    "Captain": "joshua/captain-of-the-host"
   },
-  "columns": ["subject", "relationship", "object", "evidence"],
+  "columns": [
+    "subject",
+    "relationship",
+    "object",
+    "evidence"
+  ],
   "links": [
-    ["MessengerFather", "reported_parent_of", "Messenger", "2 Samuel 1:13"],
-    ["Messenger", "reported_to", "David", "2 Samuel 1:3-10"],
-    ["David", "instructed", "Attendant", "2 Samuel 1:15"],
-    ["Attendant", "killed", "Messenger", "2 Samuel 1:15-16"],
-    ["Saul", "parent_of", "Jonathan", "2 Samuel 1:17"],
-    ["David", "lamented", "Saul", "2 Samuel 1:17-24"],
-    ["David", "lamented", "Jonathan", "2 Samuel 1:17-27"],
-    ["David", "spouse_of", "Ahinoam", "2 Samuel 2:2"],
-    ["David", "spouse_of", "Abigail", "2 Samuel 2:2"],
-    ["Ner", "parent_of", "Abner", "2 Samuel 2:8"],
-    ["Abner", "served", "Saul", "2 Samuel 2:8"],
-    ["Saul", "parent_of", "Ishbosheth", "2 Samuel 2:8-10"],
-    ["Abner", "installed_as_king", "Ishbosheth", "2 Samuel 2:8-9"],
-    ["Joab", "opposed", "Abner", "2 Samuel 2:12-17"],
-    ["Zeruiah", "parent_of", "Joab", "2 Samuel 2:13-18"],
-    ["Zeruiah", "parent_of", "Abishai", "2 Samuel 2:18"],
-    ["Zeruiah", "parent_of", "Asahel", "2 Samuel 2:18"],
-    ["Zeruiah", "sibling_of", "SisterAbigail", "2 Samuel 17:25"],
-    ["Zeruiah", "sibling_of", "David", "1 Chronicles 2:13-16"],
-    ["Asahel", "pursued", "Abner", "2 Samuel 2:19-23"],
-    ["Abner", "killed", "Asahel", "2 Samuel 2:23"],
-    ["Joab", "pursued", "Abner", "2 Samuel 2:24"],
-    ["Abishai", "pursued", "Abner", "2 Samuel 2:24"]
-  ]
+    [
+      "MessengerFather",
+      "reported_parent_of",
+      "Messenger",
+      "2 Samuel 1:13"
+    ],
+    [
+      "Messenger",
+      "reported_to",
+      "David",
+      "2 Samuel 1:3-10"
+    ],
+    [
+      "David",
+      "instructed",
+      "Attendant",
+      "2 Samuel 1:15"
+    ],
+    [
+      "Attendant",
+      "killed",
+      "Messenger",
+      "2 Samuel 1:15-16"
+    ],
+    [
+      "Saul",
+      "parent_of",
+      "Jonathan",
+      "2 Samuel 1:17"
+    ],
+    [
+      "David",
+      "lamented",
+      "Saul",
+      "2 Samuel 1:17-24"
+    ],
+    [
+      "David",
+      "lamented",
+      "Jonathan",
+      "2 Samuel 1:17-27"
+    ],
+    [
+      "David",
+      "spouse_of",
+      "Ahinoam",
+      "2 Samuel 2:2"
+    ],
+    [
+      "David",
+      "spouse_of",
+      "Abigail",
+      "2 Samuel 2:2"
+    ],
+    [
+      "Ner",
+      "parent_of",
+      "Abner",
+      "2 Samuel 2:8"
+    ],
+    [
+      "Abner",
+      "served",
+      "Saul",
+      "2 Samuel 2:8"
+    ],
+    [
+      "Saul",
+      "parent_of",
+      "Ishbosheth",
+      "2 Samuel 2:8-10"
+    ],
+    [
+      "Abner",
+      "installed_as_king",
+      "Ishbosheth",
+      "2 Samuel 2:8-9"
+    ],
+    [
+      "Joab",
+      "opposed",
+      "Abner",
+      "2 Samuel 2:12-17"
+    ],
+    [
+      "Zeruiah",
+      "parent_of",
+      "Joab",
+      "2 Samuel 2:13-18"
+    ],
+    [
+      "Zeruiah",
+      "parent_of",
+      "Abishai",
+      "2 Samuel 2:18"
+    ],
+    [
+      "Zeruiah",
+      "parent_of",
+      "Asahel",
+      "2 Samuel 2:18"
+    ],
+    [
+      "Zeruiah",
+      "sibling_of",
+      "SisterAbigail",
+      "2 Samuel 17:25"
+    ],
+    [
+      "Zeruiah",
+      "sibling_of",
+      "David",
+      "1 Chronicles 2:13-16"
+    ],
+    [
+      "Asahel",
+      "pursued",
+      "Abner",
+      "2 Samuel 2:19-23"
+    ],
+    [
+      "Abner",
+      "killed",
+      "Asahel",
+      "2 Samuel 2:23"
+    ],
+    [
+      "Joab",
+      "pursued",
+      "Abner",
+      "2 Samuel 2:24"
+    ],
+    [
+      "Abishai",
+      "pursued",
+      "Abner",
+      "2 Samuel 2:24"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Amnon",
+      "2 Samuel 3:2"
+    ],
+    [
+      "Ahinoam",
+      "parent_of",
+      "Amnon",
+      "2 Samuel 3:2"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Chileab",
+      "2 Samuel 3:2-3"
+    ],
+    [
+      "Abigail",
+      "parent_of",
+      "Chileab",
+      "2 Samuel 3:2-3"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Absalom",
+      "2 Samuel 3:2-3"
+    ],
+    [
+      "Maacah",
+      "parent_of",
+      "Absalom",
+      "2 Samuel 3:2-3"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Adonijah",
+      "2 Samuel 3:2-4"
+    ],
+    [
+      "Haggith",
+      "parent_of",
+      "Adonijah",
+      "2 Samuel 3:2-4"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Shephatiah",
+      "2 Samuel 3:2-4"
+    ],
+    [
+      "Abital",
+      "parent_of",
+      "Shephatiah",
+      "2 Samuel 3:2-4"
+    ],
+    [
+      "David",
+      "parent_of",
+      "Ithream",
+      "2 Samuel 3:2-5"
+    ],
+    [
+      "Eglah",
+      "parent_of",
+      "Ithream",
+      "2 Samuel 3:2-5"
+    ],
+    [
+      "Talmai",
+      "parent_of",
+      "Maacah",
+      "2 Samuel 3:3"
+    ],
+    [
+      "David",
+      "spouse_of",
+      "Eglah",
+      "2 Samuel 3:5"
+    ],
+    [
+      "Aiah",
+      "parent_of",
+      "Rizpah",
+      "2 Samuel 3:7"
+    ],
+    [
+      "Rizpah",
+      "concubine_of",
+      "Saul",
+      "2 Samuel 3:7"
+    ],
+    [
+      "Ishbosheth",
+      "accused",
+      "Abner",
+      "2 Samuel 3:7-11"
+    ],
+    [
+      "David",
+      "sent_messengers_to",
+      "Ishbosheth",
+      "2 Samuel 3:14"
+    ],
+    [
+      "David",
+      "spouse_of",
+      "Michal",
+      "2 Samuel 3:14"
+    ],
+    [
+      "Laish",
+      "parent_of",
+      "Phalti",
+      "2 Samuel 3:15"
+    ],
+    [
+      "Phalti",
+      "spouse_of",
+      "Michal",
+      "2 Samuel 3:15-16"
+    ],
+    [
+      "Abner",
+      "instructed",
+      "Phalti",
+      "2 Samuel 3:16"
+    ],
+    [
+      "David",
+      "hosted",
+      "Abner",
+      "2 Samuel 3:20"
+    ],
+    [
+      "Joab",
+      "killed",
+      "Abner",
+      "2 Samuel 3:27"
+    ],
+    [
+      "Abishai",
+      "shared_responsibility_for_death_of",
+      "Abner",
+      "2 Samuel 3:30"
+    ],
+    [
+      "David",
+      "lamented",
+      "Abner",
+      "2 Samuel 3:32-34"
+    ],
+    [
+      "AsahelFather",
+      "parent_of",
+      "Asahel",
+      "2 Samuel 2:32"
+    ],
+    [
+      "Joshua",
+      "sent",
+      "SpyA",
+      "Joshua 2:1"
+    ],
+    [
+      "Rahab",
+      "hid",
+      "SpyA",
+      "Joshua 2:4-6"
+    ],
+    [
+      "SpyA",
+      "reported_to",
+      "Joshua",
+      "Joshua 2:23-24"
+    ],
+    [
+      "SpyA",
+      "rescued",
+      "Rahab",
+      "Joshua 6:22-23"
+    ],
+    [
+      "SpyA",
+      "rescued",
+      "RahabFather",
+      "Joshua 6:23"
+    ],
+    [
+      "SpyA",
+      "rescued",
+      "RahabMother",
+      "Joshua 6:23"
+    ],
+    [
+      "Joshua",
+      "sent",
+      "SpyB",
+      "Joshua 2:1"
+    ],
+    [
+      "Rahab",
+      "hid",
+      "SpyB",
+      "Joshua 2:4-6"
+    ],
+    [
+      "SpyB",
+      "reported_to",
+      "Joshua",
+      "Joshua 2:23-24"
+    ],
+    [
+      "SpyB",
+      "rescued",
+      "Rahab",
+      "Joshua 6:22-23"
+    ],
+    [
+      "SpyB",
+      "rescued",
+      "RahabFather",
+      "Joshua 6:23"
+    ],
+    [
+      "SpyB",
+      "rescued",
+      "RahabMother",
+      "Joshua 6:23"
+    ],
+    [
+      "SpyA",
+      "worked_with",
+      "SpyB",
+      "Joshua 2:1"
+    ],
+    [
+      "Joshua",
+      "encountered",
+      "Captain",
+      "Joshua 5:13-15"
+    ]
+  ],
+  "scene_reviews": {
+    "joshua": {
+      "Joshua": {
+        "1-12": "mature-adult",
+        "13-24": "older-adult"
+      },
+      "Caleb": {
+        "14-15": "age-85"
+      },
+      "SpyA": {
+        "2-6": "young-adult"
+      },
+      "SpyB": {
+        "2-6": "young-adult"
+      },
+      "Captain": {
+        "5": "appearance-only"
+      }
+    }
+  }
 }

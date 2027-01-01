@@ -1,5 +1,23 @@
 # Section review through Revelation
 
+## Joshua and 2 Samuel 3
+
+[Joshua](joshua.txt) covers chapters 1–24. The [supplement](family-review.json) distinguishes approved people from the likeness needed at the time depicted. The reader contains young Joshua from Exodus and adult Caleb from Numbers. Joshua 13:1 and 23:1 call Joshua old. His age at death in 24:29 does not determine his age at the crossing. Caleb gives his own ages of forty and eighty-five in 14:7–11. Compare his adult study for the earlier recollection. The new scene rules flag 49 sections. No automatic release of any other section follows. The two unnamed young scouts recur in 2:1–24 and 6:22–23. A and B are continuity labels only. The captain in 5:13–15 remains owner review only. Preserve his title without selecting a theological identification.
+
+[Reader evidence](https://github.com/bentlema/terraform/blob/ced13b938dbd1f305c9230025e337c5c3dd64060/aws/portrait-dashboard/joshua.txt) connects all 41 current Joshua entries. 64 of 67 edges are recorded. The six earlier probable links remain the only ones eligible for preview. The three additional unresolved links are as follows.
+
+| Review | Candidate | Judgment |
+| --- | --- | --- |
+| 10 | Reuben as Bohan’s immediate father | Joshua 15:6 and 18:17 repeat a boundary landmark. Genesis 46:9 and 1 Chronicles 5:3 omit Bohan. Retain direct son and broader descent as possibilities. |
+| 11 | Kenaz as Caleb’s brother | In Joshua 15:17 the phrase can modify Kenaz. Judges 1:13 and 3:9 repeat the construction with younger brother. 1 Chronicles 4:13 confirms Kenaz as Othniel’s father. Verse 15 names another Kenaz in a different generation and does not establish this attachment. |
+| 12 | Othniel as Caleb’s brother | The same expression can refer to the principal subject Othniel. The parallels leave the attachment unresolved. Keep the two alternatives separate. Neither supplies automatic kinship. |
+
+Joshua 7:1,17–18 and Numbers 26:20 support Achan → Carmi → Zabdi → Zerah → Judah. The shorter description in 7:24 does not skip Carmi in the tree. Preserve Zabdi without equating him to Zimri of 1 Chronicles 2:6. The transgression in 2:7 supports comparison of Achar with Achan. Keep the Arad office in Joshua 12:14 separate from the earlier Numbers king pending evidence. Do not assume a second named Hoham from Joshua 10:37 after 10:23–26, or equate every occurrence of a royal title. Preserve Shimronmeron and Shimron in their own passages. Debir of Eglon and the ruler of the city Debir are distinct.
+
+[2 Samuel](2-samuel.txt) covers chapters 1–3. The six births in 3:2–5 match 1 Chronicles 3:1–4 by place, order and mothers. Chileab and Daniel share second place, father and mother. Maacah and Maachah share father, royal origin and son. Retain the same IDs. Reconcile missing parent fields for Chileab, Shephatiah and Ithream against the proposed links. Phalti and Phaltiel share Laish and Michal in 1 Samuel 25:44 and 2 Samuel 3:15. Record both marriages in historical order. Treat 3:7 as an accusation only. Distinguish Joab’s act at the gate in 3:27 from shared responsibility in 3:30. Asahel’s father is identified by burial reference in 2:32. Hold any wider paternal assignments.
+
+Next are Judges and 2 Samuel 4. Keep the original approved inventory and all prior editorial records unchanged until reconciliation.
+
 ## Deuteronomy and 2 Samuel 2
 
 [123 Deuteronomy studies](deuteronomy.txt) cover 34 chapters. The 13 entries in the [reader](https://github.com/bentlema/terraform/pull/31) derive from relationship evidence. The inventory has no Deuteronomy-prefixed identities. Keep Hoshea son of Nun with Joshua per Numbers 13:8,16 and Deuteronomy 31:14–19 and 32:44. Preserve Pallu between Reuben and Eliab despite the abbreviated wording of Deuteronomy 11:6, comparing Numbers 26:5–9 and 1 Chronicles 5:3. Show the succession in Deuteronomy 10:6 without conflating the geography with Numbers 20. Verify Moses' age-specific likeness before rendering any scene from his last address.

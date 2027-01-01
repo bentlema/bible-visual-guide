@@ -10,6 +10,22 @@ CAST = {name: 'exodus/' + name.lower() for name in
         'Moses Aaron Nadab Abihu Eleazar Ithamar Mishael Elzaphan'.split()}
 CAST.update(
     Sihon='numbers/sihon-king-of-the-amorites',
+    Achan='joshua/achan-son-of-carmi',
+    Achsah='joshua/achsah-daughter-of-caleb',
+    Adonizedek='joshua/adonizedek-king-of-jerusalem',
+    AiKing='joshua/king-of-ai',
+    DebirEglon='joshua/debir-king-of-eglon',
+    Hoham='joshua/hoham-king-of-hebron',
+    Horam='joshua/horam-king-of-gezer',
+    JabinHazor='joshua/jabin-king-of-hazor-in-joshua',
+    Japhia='joshua/japhia-king-of-lachish',
+    JerichoKing='joshua/king-of-jericho',
+    JobabMadon='joshua/jobab-king-of-madon',
+    Othniel='joshua/othniel-son-of-kenaz',
+    Piram='joshua/piram-king-of-jarmuth',
+    Rahab='joshua/rahab-of-jericho',
+    RahabFather='joshua/father-of-rahab',
+    RahabMother='joshua/mother-of-rahab',
     Son='leviticus/son-of-shelomith',
     Israelite='leviticus/israelite-who-strove-with-shelomiths-son',
     Abiram='numbers/abiram-son-of-eliab',
@@ -42,6 +58,8 @@ CAST.update(
     Joab='1-samuel/joab-brother-of-abishai',
     Asahel='2-samuel/asahel-brother-of-joab',
     Abishai='1-samuel/abishai-son-of-zeruiah',
+    Michal='1-samuel/michal',
+    Phalti='1-samuel/phalti-son-of-laish',
     David='ruth/david',
     Messenger='2-samuel/the-young-amalekite-who-brought-sauls-insignia-to-david',
     Attendant='2-samuel/davids-attendant-who-struck-the-amalekite',
@@ -55,7 +73,7 @@ def require(condition, detail):
 
 def check_family(chapters, people):
     review = json.loads((HERE / 'family-review.json').read_text(encoding='utf8'))
-    codes = {'1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
+    codes = {'Joshua': 'Jos', 'Exodus': 'Ex', '1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
 
     def citation(ref):
         book, loc = ref.rsplit(' ', 1)
@@ -80,6 +98,19 @@ def check_family(chapters, people):
         require(kind and key not in seen and ids[src] != ids[dst], key)
         seen.add(key)
     print(len(seen), 'proposed links', len(review['proposals']), 'portrait studies')
+    studies = {(r['id'], r['stage']) for r in review['proposals']}
+    require(len(studies) == len(review['proposals']), 'duplicate study')
+    holds = {}
+    for slug, rules in review['scene_reviews'].items():
+        for name, ranges in rules.items():
+            for span, stage in ranges.items():
+                start, _, end = span.partition('-')
+                require((ids[name], stage) in studies, (name, stage))
+                for chapter in range(int(start), int(end or start) + 1):
+                    key = slug, chapter, name
+                    require(key not in holds, key)
+                    holds[key] = stage
+    return ids, holds
 
 
 def audit(pce, inventory):
@@ -106,12 +137,13 @@ def audit(pce, inventory):
             require(front['prompt'].strip() and hashlib.sha256(front['prompt'].encode()).hexdigest()
                     == front['prompt_sha256'], key)
             prompts += 1
-    check_family(chapters, people)
+    ids, holds = check_family(chapters, people)
     print(len(people), 'people', prompts, 'frontal checksums', dict(states))
-    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('2Sa', '2-samuel', 2)]:
+    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('2Sa', '2-samuel', 3)]:
         expected = [(ch, v) for ch in range(1, end+1) for v in chapters[book, ch]]
         actual = []
         cast = set()
+        stage_review = set()
         scenes = (HERE / (slug + '.txt')).read_text(encoding='utf8').splitlines()
         for line in scenes:
             head, brief = line.split(' | ', 1)
@@ -122,14 +154,20 @@ def audit(pce, inventory):
             require(int(first) <= int(last or first), ref)
             actual.extend((int(chapter), i) for i in range(int(first), int(last or first)+1))
             for name in ([] if names == ['-'] else names):
-                person = people[CAST[name]]
+                key = slug, int(chapter), name
+                if key in holds:
+                    stage_review.add(ref)
+                    if ids[name] not in people:
+                        continue
+                person = people[ids[name]]
                 cast.add(name)
                 if book != '2Sa':
                     require(person['state'] == 'approved' and any(
                         p['decision'] == 'approved' for p in person['portraits']), name)
         require(actual == expected, slug)
         print(slug, len(scenes), 'drafts', len(actual), 'verses',
-              sorted(n for n in cast if people[CAST[n]]['state'] != 'approved'), 'awaiting approval')
+              len(stage_review), 'sections with portrait studies pending',
+              sorted(n for n in cast if people[ids[n]]['state'] != 'approved'), 'awaiting approval')
 
 
 if __name__ == '__main__':
