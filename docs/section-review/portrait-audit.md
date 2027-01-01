@@ -294,6 +294,12 @@ Open for review — Joshua 24:9 describes war while Jephthah asks whether Balak 
 
 ## Census portraits and inheritance
 
+The twelve counts follow the register order in Numbers 26:7, 14, 18, 22, 25, 27, 34, 37, 41, 43, 47 and 50. Their sum is 601,730 (verse 51). Keep the 23,000 in verse 62 separate because the Levite count begins at one month and excludes them from the inheritance tally.
+
+Use [Joseph’s sons](https://github.com/bentlema/terraform/pull/143) as portrait headings (Genesis 41:50–52, Numbers 26:28). The six sons of Gilead in 26:30–32 and the three sons of Ephraim in 26:35 form separate sibling groups. Keep Eran beneath Shuthelah. First Chronicles 7:20–21 repeats Shuthelah after Zabad, with two Tahath positions earlier. Retain the sequence in lettering. Do not equate Tahan in 7:25 with the census entry on name alone.
+
+Open question — Genesis 46:21 lists Ard and Naaman among Benjamin’s sons. Numbers 26:40 places them under Bela. First Chronicles 8:1–5 names Addar and Naaman under Bela, while 8:7 has a further Naaman entry. Broader descent wording could explain a difference of level. Keep the local groupings without equating Addar with Ard or merging the Naaman entries.
+
 Use Genesis 46:10–17, 24 alongside Numbers 26:12–27, 42–51 as family registers. Those likenesses identify ancestral branches. They do not place the ancestors among the men being counted. Distinguish Judah’s Zerah from the Simeonite name and keep Hezron under Pharez here. Preserve uncertain spelling correspondences in lettering.
 
 Genesis 46:17 and 1 Chronicles 7:30 name Serah as sister in Asher’s family. Numbers 26:46 places Sarah under that same father alongside the same Beriah branch. Use [Asher’s daughter](https://github.com/bentlema/terraform/pull/130) and retain Sarah on this leaf. Never substitute Abraham’s wife.
@@ -458,7 +464,7 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
 
-[Dashboard source at merge](https://github.com/bentlema/terraform/commit/0af09b0d12c27a9163bd6f4b89dbd7d09e4b5532) projects 4,748 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 4,767 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
+[Dashboard source at merge](https://github.com/bentlema/terraform/commit/6c531085f4291b7574786ee199197c623e12ec29) projects 4,767 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 4,786 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
 
 | Proposed role | Additional links | Cast sections | Editorial decision |
 |---|---:|---:|---|
