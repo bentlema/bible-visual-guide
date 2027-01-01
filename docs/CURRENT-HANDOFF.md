@@ -1,5 +1,15 @@
 # Current handoff — Visual Bible Guide
 
+## Standing portrait authorization · January 1, 2027
+
+Mark authorized continued Visual Bible Guide portrait generation and necessary revisions across all books on January 1, 2027. Preserve originals, prompts and approval history. Allow up to three paid replacement attempts per portrait in total, separate from the initial generation. Count earlier attempts and unresolved charges. Never infer approval from a retry. Scene rendering requires separate budget authorization.
+
+Current generation and review limits remain $250 and $25 per month. Increase only when needed, up to $500 generation and $50 automated review per month. Notify Mark at 80% of each effective limit ($200 and $20 currently, $400 and $40 at maximum). Require fresh approval above either ceiling or the attempt limit. Increase rendering concurrency from two to at most five only after successful testing at the proposed setting. Keep Terraform management for infrastructure changes.
+
+The hourly alert watch was scheduled. Verify actual spend and outstanding reservations before releasing work. The planning checks are separate from runtime enforcement. The first replacement cohort remains pinned for one attempt each. Additional attempts require fresh versioned plans within the standing limits. No new live grants, key edits, concurrency changes or rendering in this update.
+
+Diagram review — The offline replacement preview verifies the previous job, exact decision, source and proposed successor without queue writes. The current worker remains first-portrait only. No new services, infrastructure or permissions.
+
 ## Midian and Kison · January 1, 2027
 
 Five KJV briefs distinguish memories from present action. Samuel’s address, Psalm 83 and Isaiah 9–10 add 21 recall links. Keep Bedan distinct from Barak and preserve Kison in the psalm. The reader indexed 3,122 directions and the simulated browser verified all 42 new buttons with focus and scrolling. No cast, approval or deployment changes.
