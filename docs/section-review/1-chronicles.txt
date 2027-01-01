@@ -34,9 +34,9 @@
 6:31-38 DavidJerusalem HemanSinger | Place the appointed singer at the tent and trace his ancestry back through Samuel to Kohath and Israel.
 6:39-47 HemanSinger AsaphSinger EthanSinger | Use Heman’s right for Asaph and his left for Ethan. Follow the two family sequences separately back to Levi.
 6:48-53 Aaron Eleazar | Distinguish general sanctuary duties from altar service. Return to the shorter priestly line ending at Ahimaaz.
-6:54-60 Caleb | Distinguish the city and surrounding lands granted to priests from the fields and villages assigned to Caleb.
-6:61-70 - | Survey the remaining lots and close on the Kohathite cities including Shechem, keeping towns and pasture attached.
-6:71-81 - | Follow Gershom’s allocations from Bashan to Galilee and Merari’s across Jordan, ending with Heshbon and Jazer.
+6:54-60 KohathGeRoll Aaron Caleb | Nest Aaron’s family under Kohath in the map legend. Distinguish Hebron and its pasture from Caleb’s fields and villages. Retain the stated thirteen cities and the names supplied here without importing missing labels from Joshua.
+6:61-70 KohathGeRoll GershonGeRoll MerariGeRoll | Place the three ancestors beside the remaining ten, thirteen and twelve cities respectively. Use Gershom in the caption for Levi’s son. Return to the Kohathite map and mark Shechem in mount Ephraim with its pasture.
+6:71-81 GershonGeRoll MerariGeRoll | Under Gershom’s heading follow Golan and Ashtaroth through to Kedesh in Galilee. Change to Merari at verse 77. Cross east of Jordan at verse 78 and end with Heshbon and Jazer.
 7:1-5 IssacharGeRoll TolaGeRoll ShimronGeRoll | Set Tola and Shimron at the ends of Issachar’s four names. Expand Tola’s six heads of houses. Keep the tally from David’s days separate from the bands of the next generations and the total for Issachar.
 7:6-13 BenjaminC BecherGeRoll NaphtaliGeRoll GuniGeRoll JezerGeRoll BilhahGe65 | Give Bela, Becher and Jediael separate columns under Benjamin. Label Becher by his father. Keep Bilhan’s son Benjamin in the lower register. Start a separate leaf for Naphtali’s four sons with Bilhah above Naphtali. Retain Jahziel and Shallum in lettering.
 7:14-19 MachirC | Track Machir, Maachah and Peresh, retaining the ambiguity around the following sons. Show the notice of Zelophehad’s daughters without assuming a second wife. Break for Hammoleketh’s children.
@@ -105,7 +105,7 @@
 22:17-19 DavidLater | Turn from the private charge to the princes called to help. The transfer of the sacred vessels remains prospective.
 23:1-5 DavidLast Solomon | Begin with the older king naming Solomon and assembling the leaders. Divide the numbered Levites thirty and upward by duty.
 23:6-11 DavidLast LeviGe243 GershonGeRoll KohathGeRoll MerariGeRoll | Show the older David arranging courses. In a separate ancestral register divide Levi’s house into Gershon, Kohath and Merari. Expand the Gershonites. Bracket Jeush and Beriah as one house for the reckoning while retaining both names.
-23:12-20 Aaron Moses | Introduce the Kohathite branches with separate ancestral studies. Follow Moses’ sons apart from Aaron’s priestly service.
+23:12-20 KohathGeRoll AmramEx ExodusIzharRoster ExodusHebronSonOfKohathRoster ExodusUzzielRoster Aaron Moses GershomEx EliezerSonOfMosesEx | Open four branches beneath Kohath. Under Amram separate Aaron’s priestly charge from Moses’ sons Gershom and Eliezer. Place Shebuel under Gershom and Rehabiah alone under Eliezer, then fan out Rehabiah’s numerous sons. Return to Izhar, Hebron’s four in order and Uzziel’s two.
 23:21-23 MerariGeRoll ExodusMahaliRoster ExodusMushiRoster | Under Merari place Mahli and Mushi side by side. Branch Eleazar and Kish from the first Mahli. Connect the daughters and sons at household level only. Put a second Mahli under Mushi with Eder and Jeremoth, using lettering for that younger generation.
 23:24-27 DavidLast | Compare the later count from twenty upward with the earlier threshold. The tabernacle no longer needs to be carried.
 23:28-32 - | Follow a day of service from cleansing chambers and preparing measures to morning and evening praise and appointed offerings.

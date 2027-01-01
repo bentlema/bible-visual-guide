@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Levite allotments](portrait-audit.md) — Keep ancestral portraits in the legend, distinguish the two Gershoms and retain the local city names.
+
 [First Chronicles households](portrait-audit.md) — Distinguish the two Ers and the two generations of Mahli. Keep older David on hold.
 
 [Census families](portrait-audit.md) — Preserve the local spelling Sarah for Asher’s daughter and distinguish the two inheritance petitions.
@@ -42,7 +44,7 @@
 
 [Private reader export](scene-treatments.md) includes treatment labels. Use the compatible [packaging script](https://github.com/bentlema/terraform/pull/111) for new exports.
 
-[Scene treatments](scene-treatments.md) cover all 2,039 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
+[Scene treatments](scene-treatments.md) cover all 2,034 sections without individual cast across 66 books. Keep the register synchronized with cast changes. Review remains separate from release.
 
 [Prophetic review](scene-treatments.md) covers the Old Testament. Keep the three Ezekiel studies conditional.
 
