@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Complete the reading path from Miletus to Rome · January 1, 2027
+
+[Acts 21–28](section-review/scene-links.md) adds 46 links and refines nine briefs. Lysias now appears in Acts 23:10. [Custody evidence](https://github.com/bentlema/terraform/pull/175) separates hearings and guards. All 1,064 directions passed simulated checks. No approval, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace the households of Philippi and the route to Miletus · January 1, 2027
 
 [Acts 16–20 comparisons](section-review/scene-links.md) add 40 links and refine eight briefs. [Hospitality evidence](https://github.com/bentlema/terraform/pull/174) distinguishes hosts from teachers and fellow workers. Keep Silvanus in the reading pending identification. All 972 directions passed simulated checks. No approvals, rendering or deployment.

@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 388 reviewed section anchors with 486 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 419 reviewed section anchors with 532 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -123,8 +123,23 @@ Trace Acts 13:33–35 through Psalm 2:7, Isaiah 55:3 and Psalm 16:10 in that ord
 - Compare the planting and watering image of 1 Corinthians 3:5–9 with Paul at Corinth and Apollos proceeding to Achaia. Acts 19:1 places Apollos at Corinth. Keep the image figurative.
 - Acts 19:29 identifies Gaius of Macedonia and Aristarchus as companions. Keep Gaius of Derbe in 20:4 distinct. Compare Acts 19:8–10 with the Miletus address in 20:17–38. Preserve the three months in the synagogue, two years in the school and Paul’s recollection of three years without imposing a more precise calendar.
 
+## Miletus to Rome
+
+A continuous reading path runs from Acts 20:28–38 to the end of Acts. Consecutive links follow narrative order, including speeches and recollections. They do not imply immediate travel or an uninterrupted timeline.
+
+| Sections | Review direction |
+| --- | --- |
+| Acts 21:1–26 | Follow Coos, Rhodes and Patara, then change ships for Tyre. Preserve the stop at Ptolemais before Caesarea. Compare the notice to Gentile believers with Acts 15:22–35. |
+| Acts 21:27–23:11 | The sighting of Trophimus in the city is distinct from the temple accusation. Compare Acts 23:5 with Exodus 22:28. The chief captain orders Paul’s removal in 23:10. |
+| Acts 23:12–35 | The unnamed nephew warns Paul. Keep his escort distinct from the two centurions subsequently ordered to prepare the force. Read Lysias’s account in 23:27 beside 21:31–33 and 22:25–29. Preserve the differing presentation of when he knew Paul was Roman. |
+| Acts 24–26 | Separate the hearing before Felix, Festus’s proposal and the appeal, and the audience with Agrippa. Compare Acts 24:21 with 23:6. Acts 28:17–19 recalls the case. Its link to Acts 26:24–32 compares the findings without claiming Paul overheard the private discussion. |
+| Acts 27 | Keep the ship of Adramyttium separate from the Alexandrian ship at Myra. Preserve the warning before departure and the later assurance of lives saved. Compare 27:24 with 23:11. Paul warns Julius in 27:31. Julius prevents the prisoners’ deaths in 27:43. All 276 reach land. |
+| Acts 28 | After three months the party leaves on a different Alexandrian ship. Preserve the centurion’s handover separately from the soldier guarding Paul. Compare 28:25–27 with Isaiah 6:9–10. End with the two years of teaching. Leave any subsequent imperial hearing outside Acts. |
+
+[Graph evidence](https://github.com/bentlema/terraform/pull/175) records the hearings, the guard in Caesarea and the direction of each intervention.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 972 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,064 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.

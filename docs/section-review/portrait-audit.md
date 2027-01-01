@@ -52,7 +52,7 @@ The parallel lettering check verifies eight matching names and one local variant
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,081 have just one outstanding identity. In 667 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 667 sections involve 142 distinct people.
+Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,080 have just one outstanding identity. In 667 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 667 sections involve 142 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -684,7 +684,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 486 scene connections separately from the 6,563 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 532 scene connections separately from the 6,570 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 
@@ -693,6 +693,8 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 ```sh
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
+
+[Custody and hearings](https://github.com/bentlema/terraform/pull/175) brings the graph to 6,567 file-based links plus three built-in links. Adding Lysias to Acts 23:6–11 makes two outstanding people in that section. Paul’s mature-ministry hold already excluded it from the single-primary shortlist.
 
 [Philippi and Corinth](https://github.com/bentlema/terraform/pull/174) brings the graph to 6,560 file-based links and three built-in links. Acts 16:29–34 records the jailor listening to both visitors and serving them food. Verse 40 places both in Lydia’s house. Aquila and Priscilla provide lodging and share work with Paul in Acts 18:2–3.
 
