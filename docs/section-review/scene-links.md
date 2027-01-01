@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,711 reviewed section anchors with 1,996 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,731 reviewed section anchors with 2,020 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -423,3 +423,11 @@ Follow all 22 sections of Micah. Jeremiah 26:16–19 places the elders’ quotat
 Micah 6:4–5 uses existing portrait matches. Separate Moses and Aaron’s nighttime summons from Miriam at the sea. Leave Balak and Balaam behind before tracing Israel from Shittim through Jordan to Gilgal. Compare the closing oath with Genesis 22, 28 and 35. No new casting or approval decisions.
 
 Nine descriptions revised. The reader indexed 3,992 directions across 1,996 links. All 88 new directions passed simulated navigation, focus and scroll checks.
+
+## Nahum and Habakkuk
+
+Follow the seven sections of Nahum and ten of Habakkuk in book order. Keep Nineveh’s pool in 2:8 a comparison. Do not infer a breached reservoir. Preserve Huzzab in narration at Nahum 2:7 and leave the identity and title open. Compare No in 3:8 with Jeremiah 46:25 without assuming a single siege.
+
+Habakkuk 1:11 credits the conqueror’s god in his account. Compare the warning in Acts 13 with Habakkuk 1:5. Keep the wording of the vision’s appointed time and the just living by his faith distinct from Hebrews 10:37–38. The comparisons with Joshua and the song at the sea in Habakkuk 3 are reading aids without a claim that the whole prayer narrates either event.
+
+Eleven descriptions revised. Fifteen transitions and nine parallels bring the register to 2,020 links. Simulated focus and scroll passed in all 48 new directions. Cast assignments and approvals are unchanged.
