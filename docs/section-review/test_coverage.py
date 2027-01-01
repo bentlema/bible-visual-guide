@@ -11,6 +11,17 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_paul_recollection_preserves_both_studies(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        lines = (review.HERE / "acts.txt").read_text(encoding="utf8").splitlines()
+        line, = [row for row in lines if row.startswith("22:17-21 ")]
+        names = line.split(" | ")[0].split()[1:]
+        holds = review.stage_holds(data, ids, {(p["id"], p["stage"]) for p in data["proposals"]})
+        cast, stages = review.export_cast("acts", 22, names, ids, holds)
+        self.assertEqual(cast.count("acts/paul-of-tarsus"), 1)
+        self.assertEqual(stages["acts/paul-of-tarsus"], ["mature-ministry", "young-adult"])
+
     def test_acts_upper_room_and_identity_hold(self):
         lines = (review.HERE / "acts.txt").read_text(encoding="utf8").splitlines()
         line, = [row for row in lines if row.startswith("1:12-14 ")]

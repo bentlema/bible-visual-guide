@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Damascus comparisons](scene-links.md) expand the register to 410 links. See [stage review](stage-question-review.md) for Paul’s recollections.
+
 [Pentecost through Philip’s journey](scene-links.md) brings the register to 369 links across 296 sections.
 
 [Resurrection and upper room](scene-links.md) expands the register to 311 links. The Acts roster retains the Judas identity hold.

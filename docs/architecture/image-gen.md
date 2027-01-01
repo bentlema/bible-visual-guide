@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Preserve Paul’s flashbacks and compare the Damascus accounts · January 1, 2027
+
+[Damascus comparisons](../section-review/scene-links.md) add 41 connections. Four recollections now distinguish stages of the same person. Acts 22:17–21 holds both young and mature Paul. [Graph evidence](https://github.com/bentlema/terraform/pull/172) distinguishes instruction from commission. All 820 directions passed simulated navigation. No approval, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Pentecost, Stephen’s testimony and Philip’s journey · January 1, 2027
 
 [Acts 2–8](../section-review/scene-links.md) adds 58 links and refines seven briefs with unchanged cast holds. [Speaker evidence](https://github.com/bentlema/terraform/pull/171) distinguishes quotation from testimony. All 738 directions passed simulated button checks. No approvals, rendering or deployment.
