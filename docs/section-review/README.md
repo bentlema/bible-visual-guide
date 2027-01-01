@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Conditional cast review](portrait-audit.md) keeps identity holds on every occurrence of eight portrait studies across Genesis and Exodus.
+
 [Offscreen review](portrait-audit.md) records 14 deliberate exclusions with 20 verse anchors. Run the private audit after a selection or cast change.
 
 [Open casting decisions](open-casting.md) pair staging with the outstanding question for each of 30 sections across 15 books. The 4,834 drafts cover all 31,102 KJV verses in order.
