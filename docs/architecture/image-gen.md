@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Revelation through the closing blessing · January 1, 2027
+
+Revelation adds 115 drafts across 22 chapters and all 404 ordered KJV verses. The [section register](../section-review/README.md) spans Leviticus through Revelation, 64 books, 1,099 chapters, 28,356 verses and 4,343 drafts. 243 have selected cast matches, 2,056 have tracked holds and 2,044 have no assigned portraits. [Reader PR 67](https://github.com/bentlema/terraform/pull/67) merged five cited links. Reconcile Genesis and Exodus next, 90 chapters and 2,746 verses outside the register. Do not count draft coverage as final editorial or production approval. Browser and local Python reruns and deployment pending. No new renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## John’s three letters and Jude section review · January 1, 2027
 
 Four letters add 46 drafts across eight chapters and 157 ordered KJV verses. The [section register](../section-review/README.md) now spans Leviticus through Jude, 63 books, 1,077 chapters, 27,952 verses and 4,228 drafts. 242 have selected cast matches, 2,050 have tracked holds and 1,936 have no assigned portraits. [Reader PR 66](https://github.com/bentlema/terraform/pull/66) merged eight links, two Genesis parallel checks and four picker paths. Browser and local Python reruns and deployment pending. No new primary identities, renders or approvals.

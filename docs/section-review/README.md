@@ -1,5 +1,13 @@
 # Section review through Revelation
 
+## Revelation · Editorial checkpoint
+
+[115 drafts](revelation.txt) cover all 404 verses through the blessing at 22:21. Start with Balaam and Balac in 2:14–17. Verify Numbers 22:5, 25:1–3 and 31:16. The reader has selected primaries for both. Five sections with Christ and one with Antipas are held. The other 108 have no individual portrait assignment. Symbolic figures, crowds, locations and objects still require design review.
+
+* Case 35 leaves the identification of John on Patmos with Zebedee’s son open. Keep the woman named Jezebel at Thyatira separate from the queen in Kings. Do not supply names for the two witnesses or equate the first seal rider with the rider of 19:11 solely on horse colour.
+* Preserve the KJV order of the tribes at 7:5–8 and the distinction between the heard count and the multitude in 7:9. Leave the seven thunders sealed. Check placement of crowns in 12:3 and 13:1 separately. Do not add present-day names or dates.
+* Distinguish the marriage supper and the summons to birds, the thousand years and release, the first resurrection and the later throne judgment. Review 21:12–21 as a measured design before illustration. No synthetic lettering for the unknown name or the text of Scripture. Treat the file terminator after 22:21 as metadata.
+
 ## 1–3 John and Jude · Editorial checkpoint
 
 [1 John](1-john.txt) has 26 drafts covering 105 verses. [2 John](2-john.txt) has five covering 13. [3 John](3-john.txt) has five covering 14. [Jude](jude.txt) has ten covering 25. Three selected cast matches, seven tracked holds and thirty-six unassigned illustrations. Review 1 John 3:11–15, Jude 1:11 and Jude 1:14–16 first.
