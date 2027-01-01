@@ -1638,6 +1638,16 @@ class CanonTests(unittest.TestCase):
             ["Acts 11:11-18","recalls","Acts 10:34-43"],
         ):
             self.assertIn(expected, links)
+        for expected in (
+            ["Acts 14:19-23","route","Acts 14:1-7"],
+            ["Acts 14:19-23","route","Acts 13:44-52"],
+            ["Acts 14:24-28","route","Acts 13:13-25"],
+            ["Acts 14:24-28","route","Acts 13:1-3"],
+            ["Acts 15:22-35","recalls","Acts 15:1-5"],
+            ["Acts 15:36-41","recalls","Acts 14:19-23"],
+            ["Acts 15:36-41","recalls","Acts 13:4-12"],
+        ):
+            self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
         for earlier, later in zip(esther, esther[1:]):
             self.assertIn([later, "continues", earlier], links)
