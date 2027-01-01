@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Joshua’s address at Shechem · January 1, 2027
+
+Joshua 24 now has 25 additional reading links. Trace the two branches from Isaac, the sea crossing and the blessings of Balaam before returning to Shechem. Keep the hornet in narration. Compare the field purchase in Genesis 33:19 with Joshua 24:32 without rewriting either passage’s wording.
+
+An independent check expanded all 4,834 section ranges, including four single verses written without a hyphen. All 31,102 references matched the KJV PCE in order across 1,189 chapters and 66 books. This verifies boundaries only. The reader indexed 3,282 directions and passed all 50 new simulated navigation checks. No cast or approval changes.
+
+Diagram review — Existing register and reader interfaces are unchanged. This editorial update changes no queues, services or permissions.
+
 ## Wilderness memories in prayer and song · January 1, 2027
 
 Nehemiah 9 and Psalms 78 and 106 now have 55 more recall links. Seven scene descriptions keep remembered events separate from the present speakers. Preserve the psalms’ order, leave the captain unnamed, and read Heshbon alongside Numbers 21:26. No identity merges or changes to approved cast.
