@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace temple service from David’s appointments to Josiah’s Passover · January 1, 2027
+
+[Chronicles review](../section-review/portrait-audit.md) distinguishes earlier musicians and donors from later service in eight scenes. [51 reader links](https://github.com/bentlema/terraform/pull/133) merged. Verified 4,834 ranges, cast tokens and treatment membership. 629 drafts match tracked cast, 2,176 have holds and 2,029 lack individual assignments. Python verification runs in CI while the workspace is offline. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace the forty-eight Levite cities from Moab to Shiloh · January 1, 2027
 
 [Levite allotments](../section-review/portrait-audit.md) reconcile four household totals across eight scenes. Five additional drafts match approved cast. [Fifteen sibling links](https://github.com/bentlema/terraform/pull/132) merged. Verified all 4,834 ranges, cast tokens and treatment membership. 628 drafts match tracked cast, 2,172 have holds and 2,034 lack individual assignments. Python verification runs in CI while the workspace is offline. No approvals or deployment.
