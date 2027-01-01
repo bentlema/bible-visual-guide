@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Record KJV guidance for the 35 portrait gaps · January 1, 2027
+
+[Lettering review](../section-review/lettering-review.md) and the audit distinguish twelve register entries from 23 conditional identity studies. All 35 IDs are distinct, eight occur in casts and no lettering entry occurs in a cast. Checked primary wording and study decisions against pinned sources. Dashboard source merged in bentlema/terraform#107. Python tests and a fresh private audit await workspace recovery. No new approvals, production prompts or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review the royal lists and account for all selected portrait references · January 1, 2027
 
 [Royal lists and portrait exceptions](../section-review/portrait-audit.md) tracks 598 selected primary IDs in drafts and documents the remaining 14. Independent checks covered all verse ranges, the two Debir entries and Midian order. The 22 revised sections include existing holds for Tola and Jephthah. Overall 590 matched, 2,134 held and 2,110 unassigned. See bentlema/terraform#105 and #106 for seven new links. Python tests await workspace recovery. No new approvals or deployment.

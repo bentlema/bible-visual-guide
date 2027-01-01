@@ -1,0 +1,212 @@
+[
+  {
+    "id": "genesis/kittim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 10:4 and 1 Chronicles 1:7",
+    "note": "Keep the two names in the list. Genesis 10:5 broadens the account to families and nations."
+  },
+  {
+    "id": "genesis/dodanim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 10:4 and 1 Chronicles 1:7",
+    "note": "Keep the two names in the list. Genesis 10:5 broadens the account to families and nations."
+  },
+  {
+    "id": "genesis/ludim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 10:13 and 1 Chronicles 1:11",
+    "note": "Keep the names together under Mizraim. Genesis 10:20 describes families, tongues, countries and nations."
+  },
+  {
+    "id": "genesis/anamim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 10:13 and 1 Chronicles 1:11",
+    "note": "Keep the names together under Mizraim. Genesis 10:20 describes families, tongues, countries and nations."
+  },
+  {
+    "id": "genesis/lehabim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 10:13 and 1 Chronicles 1:11",
+    "note": "Keep the names together under Mizraim. Genesis 10:20 describes families, tongues, countries and nations."
+  },
+  {
+    "id": "genesis/naphtuhim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 10:13 and 1 Chronicles 1:11",
+    "note": "Keep the names together under Mizraim. Genesis 10:20 describes families, tongues, countries and nations."
+  },
+  {
+    "id": "genesis/pathrusim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 10:14 and 1 Chronicles 1:12",
+    "note": "Retain the Philistine parenthesis after Casluhim. Preserve Caphtorim in Genesis and Caphthorim in Chronicles."
+  },
+  {
+    "id": "genesis/casluhim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 10:14 and 1 Chronicles 1:12",
+    "note": "Retain the Philistine parenthesis after Casluhim. Preserve Caphtorim in Genesis and Caphthorim in Chronicles."
+  },
+  {
+    "id": "genesis/caphtorim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 10:14 and 1 Chronicles 1:12",
+    "note": "Retain the Philistine parenthesis after Casluhim. Preserve Caphtorim in Genesis and Caphthorim in Chronicles."
+  },
+  {
+    "id": "genesis/asshurim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 25:3 and 1 Chronicles 1:32",
+    "note": "Genesis gives three names under Dedan. The parallel stops at Dedan without listing these three."
+  },
+  {
+    "id": "genesis/letushim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 25:3 and 1 Chronicles 1:32",
+    "note": "Genesis gives three names under Dedan. The parallel stops at Dedan without listing these three."
+  },
+  {
+    "id": "genesis/leummim",
+    "treatment": "Lettering only",
+    "reference": "Genesis 25:3 and 1 Chronicles 1:32",
+    "note": "Genesis gives three names under Dedan. The parallel stops at Dedan without listing these three."
+  },
+  {
+    "id": "genesis/abrahams-eldest-servant",
+    "treatment": "Identity review",
+    "reference": "Genesis 24:2-10",
+    "note": "Keep one face throughout the journey. Genesis 15:2 names Eliezer but chapter 24 does not."
+  },
+  {
+    "id": "genesis/abimelech-isaac",
+    "treatment": "Identity review",
+    "reference": "Genesis 26:8-11",
+    "note": "Compare the earlier ruler in Genesis 21:22 before any separate admission."
+  },
+  {
+    "id": "genesis/phichol-isaac",
+    "treatment": "Identity review",
+    "reference": "Genesis 26:26",
+    "note": "Compare the earlier captain in Genesis 21:22 without assuming either continuity or succession."
+  },
+  {
+    "id": "genesis/judith",
+    "treatment": "Identity review",
+    "reference": "Genesis 26:34",
+    "note": "Keep the father wording from Genesis 26. Do not assign the name Aholibamah by elimination."
+  },
+  {
+    "id": "genesis/bashemath-daughter-of-elon",
+    "treatment": "Identity review",
+    "reference": "Genesis 26:34",
+    "note": "Compare Adah daughter of Elon in Genesis 36:2. Keep distinct from the reading naming Ishmael."
+  },
+  {
+    "id": "genesis/mahalath-daughter-of-ishmael",
+    "treatment": "Identity review",
+    "reference": "Genesis 28:9",
+    "note": "Compare Genesis 36:3 where Bashemath shares both father and brother. Hold the alias question before creating a separate face."
+  },
+  {
+    "id": "genesis/josephs-interpreter",
+    "treatment": "Identity review",
+    "reference": "Genesis 42:23",
+    "note": "Keep the unnamed intermediary distinct from Joseph. No inferred personal name, birthplace or household link."
+  },
+  {
+    "id": "exodus/hebrew-struck-by-egyptian",
+    "treatment": "Identity review",
+    "reference": "Exodus 2:11",
+    "note": "Exodus 2:13 is a second day with two Hebrews. Do not reuse a face from that dispute without independent support."
+  },
+  {
+    "id": "genesis/adah-daughter-of-elon",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:2",
+    "note": "Compare Bashemath daughter of Elon in 26:34 before choosing a face."
+  },
+  {
+    "id": "genesis/aholibamah-wife-of-esau",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:2",
+    "note": "Keep the Anah and Zibeon wording. Do not assign the duke by name or merge with Judith."
+  },
+  {
+    "id": "genesis/anah-child-of-zibeon",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:24",
+    "note": "Keep the wilderness notice with this listing. Do not collapse it into the son of Seir."
+  },
+  {
+    "id": "genesis/anah-son-of-seir",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:20",
+    "note": "Compare the second Anah in verse 24. Do not infer a second individual from list position alone."
+  },
+  {
+    "id": "genesis/bashemath-daughter-of-ishmael",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:3",
+    "note": "Compare Mahalath in 28:9 using the same design cues. Keep unresolved until identity review."
+  },
+  {
+    "id": "genesis/dishon-child-of-anah",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:25",
+    "note": "Keep the child listing separate from the Seir listing pending review."
+  },
+  {
+    "id": "genesis/dishon-son-of-seir",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:21",
+    "note": "Do not substitute Dishan or merge with the child of Anah by spelling alone."
+  },
+  {
+    "id": "genesis/duke-aholibamah",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:40-41",
+    "note": "Use only if the family and place list warrants an individual portrait. Do not equate with Esau’s wife."
+  },
+  {
+    "id": "genesis/duke-timnah",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:40",
+    "note": "Hold for assessment of a family or territorial label. Do not assume Timna of verse 12."
+  },
+  {
+    "id": "genesis/korah-eliphaz-list",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:16",
+    "note": "Compare verses 14 and 18. Do not derive a new direct father link from the duke list."
+  },
+  {
+    "id": "genesis/lamech-victim",
+    "treatment": "Identity review",
+    "reference": "Genesis 4:23",
+    "note": "Conditional figure from reported speech only. Parallel wording does not establish a second victim."
+  },
+  {
+    "id": "genesis/timna",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:12",
+    "note": "Compare Lotan’s sister before extending the likeness across verse 22."
+  },
+  {
+    "id": "genesis/zerah-of-bozrah",
+    "treatment": "Identity review",
+    "reference": "Genesis 36:33",
+    "note": "Father of Jobab. Do not assign the kingship to the father or identify another Zerah."
+  },
+  {
+    "id": "exodus/hur-grandfather-of-bezaleel",
+    "treatment": "Identity review",
+    "reference": "Exodus 31:2",
+    "note": "Keep Uri in the chain. Compare Exodus 17:12 without assuming the same Hur."
+  },
+  {
+    "id": "numbers/zur-king-of-midian",
+    "treatment": "Identity review",
+    "reference": "Numbers 31:8",
+    "note": "Compare Joshua 13:21 and Cozbi’s father in Numbers 25:15. Do not promote a possible match."
+  }
+]

@@ -129,6 +129,45 @@ def check_findings(register, pce):
     return len(seen)
 
 
+def check_guidance(register, rows, studies, books, pce):
+    """Separate presentation choices from actual production prompt availability."""
+    verses = {}
+    for line in pce.read_bytes().decode("cp1252").splitlines():
+        if line.strip():
+            code, loc, body = line.split(" ", 2)
+            verses[code, loc] = body
+    roster = {r["id"] for r in rows}
+    missing = {r["id"] for r in rows if not r.get("frontal")}
+    identities = {s["id"]: s for s in studies if s["stage"] == "identity-review"}
+    cast = {key for scenes in books.values() for scene in scenes for key in scene[4]}
+    seen = set()
+    counts = Counter()
+    for item in register:
+        key = item["id"]
+        require(key in roster and key not in seen, "unknown or repeated guidance ID")
+        seen.add(key)
+        mode = item["treatment"]
+        require(item["note"].strip(), "empty guidance")
+        if mode == "Lettering only":
+            require(key not in cast and key not in identities, "lettering conflicts with portrait")
+            primary, parallel = item["reference"].split(" and ")
+            for ref in (primary, parallel):
+                book, loc = ref.rsplit(" ", 1)
+                require((review.CODES.get(book), loc) in verses, "unknown register reference")
+            book, loc = primary.rsplit(" ", 1)
+            words = verses[review.CODES[book], loc].lower().replace(",", " ").replace(".", " ").split()
+            require(key.split("/")[-1] in words, "name absent from primary verse")
+        else:
+            require(mode == "Identity review" and key in identities, "missing identity study")
+            study = identities[key]
+            require(item["reference"] in study["evidence"] and item["note"] == study["decision"],
+                    "guidance differs from study")
+        if key in missing:
+            counts[mode] += 1
+    return {"missing_by_treatment": dict(counts), "missing_without_guidance": len(missing - seen),
+            "guided_with_prompt": len(seen - missing)}
+
+
 def run(pce, inventory, snapshot):
     with TemporaryDirectory() as temp, redirect_stdout(StringIO()):
         export = Path(temp) / "sections.json"
@@ -143,6 +182,8 @@ def run(pce, inventory, snapshot):
         register = json.loads((HERE / "question-review.json").read_text(encoding="utf-8"))
         summary["question_routes"] = check_routes(data["questions"], studies, register)
         summary["verified_finding_anchors"] = check_findings(register, pce)
+        guidance = json.loads((HERE / "portrait-guidance.json").read_text(encoding="utf-8"))
+        summary["portrait_guidance"] = check_guidance(guidance, rows, studies, books, pce)
         overlaps = review_candidates(rows, selected, books)
         require(sum(overlaps.values()) == totals["unassigned"], "reference count mismatch")
         summary["unassigned_reference_overlap"] = overlaps
