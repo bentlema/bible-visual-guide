@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Trace Samson from the birth announcement to the family burial place · January 1, 2027
+
+Revise all 15 [Judges 13–16 drafts](../section-review/judges.txt) against the pinned KJV. Separate the parents’ knowledge from the narrator’s explanation, the three tests from the true disclosure and the approved adult from newborn and captivity studies. Preserve one reader entry for Samson through the transition in 16:15–22 with its stage hold intact. Add regression coverage for the real scene tokens. In-memory checks preserve all 4,834 ranges and cast totals. Local Python tests await workspace recovery. No approval, asset or deployment changes.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Correct the two fathers and the visits to Timnath · January 1, 2027
 
 [Cast audit](../section-review/portrait-audit.md) distinguishes Manoah in Judges 14:10 from the Timnite father in 15:1–6. Restore the woman in 14:7,10. Two drafts move to portrait holds. Of 4,834 drafts, 592 match, 2,171 have holds and 2,071 have treatment entries. The 669 single-prompt opportunities involve 141 people. [Reader links](https://github.com/bentlema/terraform/pull/112) preserve the distinction between parentage and marriage. In-memory range and cast checks passed. Local Python tests await workspace recovery. No approvals or deployment.

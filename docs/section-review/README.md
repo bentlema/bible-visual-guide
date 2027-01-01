@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Samson continuity](judges.txt) follows the family across 15 passages. Keep the newborn and captivity studies on hold even when the primary portrait is selected.
+
 [Judges cast review](portrait-audit.md) distinguishes the two fathers at Timnath and restores the woman to both visits. Rebuild private exports before release.
 
 [Private reader export](scene-treatments.md) includes treatment labels. Use the compatible [packaging script](https://github.com/bentlema/terraform/pull/111) for new exports.
