@@ -1,5 +1,15 @@
 # Section review through Revelation
 
+## Deuteronomy and 2 Samuel 2
+
+[123 Deuteronomy studies](deuteronomy.txt) cover 34 chapters. The 13 entries in the [reader](https://github.com/bentlema/terraform/pull/31) derive from relationship evidence. The inventory has no Deuteronomy-prefixed identities. Keep Hoshea son of Nun with Joshua per Numbers 13:8,16 and Deuteronomy 31:14–19 and 32:44. Preserve Pallu between Reuben and Eliab despite the abbreviated wording of Deuteronomy 11:6, comparing Numbers 26:5–9 and 1 Chronicles 5:3. Show the succession in Deuteronomy 10:6 without conflating the geography with Numbers 20. Verify Moses' age-specific likeness before rendering any scene from his last address.
+
+[2 Samuel](2-samuel.txt) now covers 59 verses in 14 studies. The [family supplement](family-review.json) is pending inventory reconciliation. Resolve tokens with coverage.py CAST plus the JSON people map. It proposes one Zeruiah identity for two questions. The maternal role is explicit in 2 Samuel 17:25 and the three sons match 1 Chronicles 2:16. Preserve the separate Nahash question. The woman travelling with David is Abigail the Carmelitess, distinct from his sister. Use Ahinoam of Jezreel per 1 Samuel 25:42–43. Keep the adult David proposal separate from his youth and check for existing age versions. Ishbosheth is forty at accession. Asahel's speed is explicit, his precise age is unknown.
+
+The inventory lists Eshbaal as an alias of Ishbosheth. Saul's lists in 1 Chronicles 8:33 and 9:39 support the comparison but do not directly equate the names. Retain the original alias as a review item and do not derive another automatic family link from it. Reported parentage stays outside automatic ancestry. No profile, historical record or approval has been overwritten.
+
+The audit checks verse coverage, cast tokens, profile evidence bounds and link endpoints. Negative tests rejected an unknown person, a self-link and 2 Samuel 2:33. Next work is Joshua and 2 Samuel 3. Earlier checkpoints below describe their respective snapshots.
+
 Working register for [Guide issue 96](https://github.com/bentlema/bible-visual-guide/issues/96). Preserve existing proposals and IDs. These text studies are additive. They grant no rendering, approval or release. A verse may call for a sequence of panels. The ranges are editorial divisions, subject to refinement. Each line contains the passage, visible individual cast tokens and a staging brief. A dash means there is no individually identified foreground likeness in that treatment. Unnamed legal examples are illustrative. Keep the difference between prescriptions, reported speech and narrated events visible.
 
 Run `python3 docs/section-review/coverage.py source/data/TEXT-PCE.txt /path/to/private/bible.json` against the private full inventory. Keep that inventory outside Git. The script checks the source digest, canonical totals, unique IDs, present frontal prompt hashes, ordered verse coverage and visible cast. Refresh approved revision pins from production before any render. This does not establish historical accuracy, completeness of identification or owner approval.
