@@ -1,5 +1,13 @@
 # Architecture decision register
 
+## Portrait comparisons · December 31, 2026
+
+The owner dashboard compares versions within each character, life stage and portrait slot. Two independent selectors default to the earliest available and preferred versions. Expand Revision history for the decision and authority, or filter the archive to Multiple versions. The reader checks the current catalog for every image request. A historical version never grants approval.
+
+Both inventories yielded 624 versions across 611 approved base portraits, nine imported historical entries, one escalated predecessor linked by verified digest and three approved revisions. Samson’s v001 stays escalated. All three v002 portraits remain preferred. Verified the six family PNG digests by replay and tested selection and filtering. Keep held entries out of the viewer.
+
+See the [comparison flow and roadmap](image-gen.md). This supersedes the earlier revision-only viewer.
+
 ## Private portrait dashboard · December 31, 2026
 
 The read-only viewer opens to Samson and his parents. Switch inventories, search entries or enlarge an approved revision. While visible the page checks for new snapshots every minute and on return. Changes still depend on the existing inventory refresh worker. Only approved revisions have previews. Historical entries remain searchable.
