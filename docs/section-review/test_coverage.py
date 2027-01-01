@@ -30,6 +30,37 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_portrait_guidance_comparisons_are_reachable(self):
+        guide = json.loads((review.HERE / "portrait-guidance.json").read_text(encoding="utf8"))
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        pairs = {frozenset((a, b)) for a, _, b in links}
+
+        def anchor(ref):
+            book, loc = ref.rsplit(" ", 1)
+            chapter, verse = loc.split(":")
+            first = int(verse.split("-")[0])
+            path = review.HERE / (book.lower().replace(" ", "-") + ".txt")
+            matches = []
+            for line in path.read_text(encoding="utf8").splitlines():
+                if " | " not in line:
+                    continue
+                ch, span = line.split()[0].split(":")
+                bounds = span.split("-")
+                if ch == chapter and int(bounds[0]) <= first <= int(bounds[-1]):
+                    matches.append(f"{book} {ch}:{bounds[0]}-{bounds[-1]}")
+            self.assertEqual(len(matches), 1, ref)
+            return matches[0]
+
+        for item in guide:
+            primary, *others = item["reference"].split(" and ")
+            others.extend(c["reference"] for c in item.get("comparisons", []))
+            self.assertTrue(others, item["id"])
+            source = anchor(primary)
+            for ref in others:
+                target = anchor(ref)
+                if target != source:
+                    self.assertIn(frozenset((source, target)), pairs, item["id"])
+
     def test_local_office_studies_keep_their_own_evidence_and_holds(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}

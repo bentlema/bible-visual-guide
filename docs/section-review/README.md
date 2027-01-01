@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Portrait guidance](scene-links.md) links comparison passages without assigning reference-only entries to the cast.
+
 [Local assignments](portrait-audit.md) adds three proposed portrait studies. Keep Ophel, Ashdod and storehouse roles separate from similar names elsewhere.
 
 [Cast review](scene-only-roles.md) lists 23 roles without person links. The reader can filter their scenes even without a profile.
