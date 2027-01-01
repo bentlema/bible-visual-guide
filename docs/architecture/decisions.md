@@ -1,5 +1,13 @@
 # Architecture decision register
 
+## Hosea’s household and recollections · January 1, 2027
+
+Read the 35 sections of Hosea in book order. [Graph #220](https://github.com/bentlema/terraform/pull/220) distinguishes instructions to name the three children from parentage. Preserve the explicit paternal link in 1:3 without inferring or denying paternity from silence in 1:6–9. Keep Ammi and Ruhamah as forms of address in 2:1 and the woman of chapter 3 unnamed. Live deployment remains unverified.
+
+Compare Achor with Joshua 7, Gibeah with Judges 19–20 and Admah and Zeboim with Deuteronomy 29. The two Bethel links in 12:1–6 provide comparisons without choosing a single encounter. Keep Shalman distinct from any proposed historical identification. Leave the king in 13:11 unnamed.
+
+Nine descriptions revised. The 34 transitions and 25 recalls passed simulated focus and scroll tests in all 118 directions. No casting or approval changes.
+
 ## Daniel’s visions and prayer · January 1, 2027
 
 Read Daniel 7–12 in book order. The visions in Belshazzar’s first and third years precede his death in chapter 5. Keep the change from Darius’s first year to Cyrus’s third year explicit. Compare Jeremiah 25:11–12 and 29:10 with 2 Chronicles 36:21 and Daniel 9:2. The references compare the seventy years without identifying an exact scroll in Daniel’s hands. Keep the seventy weeks in 9:24–27 separate. The links to the law illustrate the curse and confession. The comparison of 11:31 with 12:11 supplies no calendar date.
