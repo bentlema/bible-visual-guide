@@ -98,6 +98,12 @@ class RemainingJudges(unittest.TestCase):
                          ("a slightly open mouth", "a closed mouth"),
                          ("a broad smile", "a gentle smile"),
                          ("wide smile lines", "wide smile lines"),
+                         ("small laugh lines", "small laugh lines"),
+                         ("lips are parted to catch breath", "lips are gently closed"),
+                         ("lips are parted in a quiet appeal", "lips are gently closed"),
+                         ("lips slightly parted in the quiet certainty of speech",
+                          "lips gently closed in quiet confidence"),
+                         ("calling out from mount Gerizim", "on mount Gerizim"),
                          ("a broad smile line", "a broad smile line")):
             self.assertEqual(normalize(old), new)
             self.assertEqual(normalize(new), new)

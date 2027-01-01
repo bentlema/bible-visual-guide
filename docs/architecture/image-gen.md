@@ -14,7 +14,7 @@ All six unbound briefs now use restrained expressions and preserve age, family c
 
 The offline drafts still name historical v001 jobs. Resolve and verify replacement versions before binding. No release, spend or inferred approval. Judges 08 and 09 remained pending at this check.
 
-Diagram review — Reference edits precede roster hashing. The existing diagrams retain the same approval, parent verification and dispatch sequence.
+Diagram review — Normalize speech and breathing cues only for new portrait drafts before hashing. The existing diagrams retain the same approval, parent verification and dispatch sequence.
 
 ## Reference portrait expressions · January 1, 2027
 
