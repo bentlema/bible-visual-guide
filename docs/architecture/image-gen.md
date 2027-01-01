@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Mark and Luke’s parallel witnesses and genealogy · January 1, 2027
+
+[Mark and Luke](../section-review/mark-luke-review.md) cover 233 drafts and 1,829 verses. Prioritize Luke 3:34–35 and 3:37–38. Five conditional studies and eight proposed links await review. Dashboard #88 and #89 expand Gospel citations without changing the link count. Continue with John. No approval or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Obadiah through Malachi and Matthew’s parallel accounts · January 1, 2027
 
 [Obadiah through Malachi](../section-review/obadiah-malachi-review.md) and [Matthew](../section-review/matthew-review.md) cover 254 drafts and 1,705 verses. Prioritize the four matching sections of Micah and Malachi. Eight conditional studies and five proposed links await review. Dashboard source #86 and #87 add ten links. Continue with Mark. No deployment or new approval.
