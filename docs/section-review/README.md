@@ -1,5 +1,13 @@
 # Section review through Revelation
 
+## 2 Corinthians · Editorial checkpoint
+
+[55 drafts](2-corinthians.txt) cover 257 verses. Review Moses in 3:7–11 and 3:12–18 against Exodus 34:29–35 and Eve in 11:1–4 against Genesis 3 first. Twenty-two sections await cast and thirty have no assigned portraits. None of the five local entries has a selected primary.
+
+* Compare 1:19 with Acts 18:5 before resolving Silvanus. Keep the offender of 2:5–11 and parties in 7:12 anonymous. Do not reconstruct the contents of the earlier letter.
+* Keep the companions in 8:18–22 distinct. Neither is expressly named in 12:18. Avoid naming the advance party in 9:3–5. Compare 11:32–33 with Acts 9:23–25 without placing Aretas at the wall or inserting the governor into the basket party.
+* Keep the vision in 12:1–6 within the narrative limits and leave the thorn undiagnosed. The third visit in 13:1 is announced, not depicted as completed.
+
 ## 1 Corinthians · Editorial checkpoint
 
 [71 drafts](1-corinthians.txt) cover 437 verses. Review Moses in 10:1–5 and Adam in 15:42–49 first. Nineteen sections await cast and fifty have no assigned portraits. The private selection has no primary for any of the sixteen people in the new reader links.

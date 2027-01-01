@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Second Corinthians section review and messenger evidence · December 31, 2026
+
+2 Corinthians adds 55 drafts across 13 chapters and 257 ordered KJV verses. The [section register](section-review/README.md) spans Leviticus through 2 Corinthians, 45 books, 1,001 chapters, 26,312 verses and 3,839 drafts. 210 have matching selected portraits, 1,941 have tracked holds and 1,688 have no assigned portraits. [Reader PR 60](https://github.com/bentlema/terraform/pull/60) merged eleven links across eight people. Browser and local Python reruns and deployment pending. No new renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## First Corinthians section review and cast decisions · December 31, 2026
 
 1 Corinthians adds 71 drafts across 16 chapters and 437 ordered KJV verses. The [section register](section-review/README.md) spans Leviticus through 1 Corinthians, 44 books, 988 chapters, 26,055 verses and 3,784 drafts. 207 have matching selected portraits, 1,919 have tracked holds and 1,658 have no assigned portraits. [Reader PR 59](https://github.com/bentlema/terraform/pull/59) merged 17 links across 16 people. Local Python and browser reruns and deployment pending. No new approvals or renders.
