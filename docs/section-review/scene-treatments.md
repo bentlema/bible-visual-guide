@@ -1,6 +1,6 @@
 # Scenes without individual portrait assignments
 
-The [treatment register](scene-treatments.json) covers every draft without an individual cast in Genesis through Esther. It records a proposed visual approach. It does not establish rendering readiness or approve a scene. The original verse ranges and scene descriptions remain authoritative.
+The [treatment register](scene-treatments.json) covers every draft without an individual cast in Genesis through Song of Solomon. It records a proposed visual approach. It does not establish rendering readiness or approve a scene. The original verse ranges and scene descriptions remain authoritative.
 
 | Book | Sections |
 |---|---:|
@@ -21,21 +21,26 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | Ezra | 15 |
 | Nehemiah | 23 |
 | Esther | 1 |
-| Total | 480 |
+| Job | 18 |
+| Psalms | 370 |
+| Proverbs | 108 |
+| Ecclesiastes | 38 |
+| Song of Solomon | 22 |
+| Total | 1,036 |
 
 | Treatment | Count | Direction |
 |---|---:|---|
-| landscape | 14 | Frame the environment and its change over time. |
+| landscape | 35 | Frame the environment and its change over time. |
 | map | 40 | Trace divisions, borders or spatial arrangements. Mark uncertain geography. |
 | sign | 4 | Keep the focus on the stated image, object or creature. |
-| unresolved | 5 | Leave individual casting open pending identification. |
+| unresolved | 10 | Leave individual casting open pending identification. |
 | register | 42 | Use names and counts, preserving distinctions among households and totals. |
 | community | 66 | Show people collectively, with no invented focal identity. |
 | ritual | 61 | Show the sequence, materials and roles of an observance. |
-| instruction | 156 | Illustrate the law or address through a representative example or diagram. |
+| instruction | 299 | Illustrate the law or address through a representative example or diagram. |
 | route | 12 | Follow the sequence of movement or stations. |
-| poetry | 18 | Keep figures of speech within the song or blessing. |
-| objects | 62 | Emphasize construction, measurements, materials or furnishings. |
+| poetry | 404 | Keep figures of speech within the song or blessing. |
+| objects | 63 | Emphasize construction, measurements, materials or furnishings. |
 
 Genesis 6:1–4 remains open. Keep the population and marriages distant, avoiding a choice about the identity of the sons of God. A named participant in the text does not require an individual likeness in every illustration. For instance, Numbers 33:38–49 marks Aaron’s death on the route, and Deuteronomy 34:5–8 holds on the unmarked valley and the mourning community.
 
@@ -56,6 +61,16 @@ Of 183 sections previously without individual assignments, 12 now have cast refe
 - Keep the anointed king visible at the Jordan dispute in 2 Samuel 19:41–43. In 1 Kings 18:25–29 return to Elijah at noon. In 2 Kings 18:9–12 name Shalmaneser at the beginning of the siege and leave the final captor unspecified.
 - In 2 Kings 21:18 and 2 Chronicles 33:20 reuse Manasseh and Amon on separate succession panels. Follow the named rulers at the ark, the pursuit toward Gerar, the return from Berachah, the valley of salt and the distributions in 2 Chronicles 5, 14, 20, 25 and 31. Return to Nehemiah for his night-watch instructions in Nehemiah 4:21–23.
 
+## Poetry and wisdom
+
+Of 562 previously unassigned sections, six receive cast references with outstanding reviews. The other 556 retain their visual directions.
+
+- Job 1:6–12 and 2:1–6 keep the heavenly hearings distinct from the scenes on earth. Leave their casting open. In Job 28 the mining sequence and scales carry the question of wisdom. The closing animal studies do not settle modern species identifications.
+- The [Psalm heading index](psalm-headings.json) records 116 marked headings and 34 psalms without one in the pinned KJV. Its eight name categories overlap. Psalm 77 names Jeduthun and Asaph. Psalm 88 names the sons of Korah and Heman. The other-heading category contains 16 headings without any of the eight labels. The index does not assign authors or automatically add portraits.
+- Psalm 63 locates David in the wilderness of Judah without specifying which flight. Psalm 78:70–72 recalls the shepherd. Psalm 89:20 names David in the verse even though the heading names Ethan. Preserve the undated study requirement for Psalms 63 and 89.
+- Proverbs 25:1 distinguishes Solomon’s sayings from the work of Hezekiah’s men. Ecclesiastes 1:1, 1:12 and 12:9–10 support a consistent study of the Preacher. Keep the face withheld pending identification.
+- Song of Solomon 1:1–8 and 8:11–12 leave casting open. Attribution, comparison and ownership of a vineyard cannot by themselves identify the beloved. Keep the Shulamite designation in its local setting.
+
 ## Maintenance
 
-The [portrait audit](portrait-audit.md) checks every registered book for duplicate, stale or missing ranges. When a section gains a cast, remove its previous treatment in the same change. Keep unreviewed books outside the register. The review leaves 1,614 sections outside the seventeen books without tracked cast. A treatment is local editorial metadata. The six-field reader export remains unchanged.
+The [portrait audit](portrait-audit.md) checks every registered book for duplicate, stale or missing ranges. When a section gains a cast, remove its previous treatment in the same change. Keep unreviewed books outside the register. The review leaves 1,052 sections outside the twenty-two books without tracked cast. A treatment is local editorial metadata. The six-field reader export remains unchanged.

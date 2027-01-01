@@ -1,7 +1,7 @@
 """Synthetic cases for the private roster audit."""
 import unittest
 from unittest.mock import Mock
-from portrait_audit import check_treatments, check_guidance, review_candidates, check_findings, check_routes, summarize
+from portrait_audit import psalm_headings, check_treatments, check_guidance, review_candidates, check_findings, check_routes, summarize
 
 
 class PortraitAuditTests(unittest.TestCase):
@@ -32,6 +32,19 @@ class PortraitAuditTests(unittest.TestCase):
                        {"unknown": ["1:1-2"]}, {"map": ["1:1-2"], "sign": ["1:1-2"]}):
             with self.subTest(groups=groups), self.assertRaises(ValueError):
                 check_treatments({"Genesis": groups}, books)
+
+    def test_psalm_heading_boundaries(self):
+        index = psalm_headings(["Ps 77:1 <<to Jeduthun, A Psalm of Asaph.>> David",
+                                 "Ps 77:2 Moses", "Ps 132:1 <<A Song of degrees.>> David",
+                                 "Ps 1:1 opening", "Pr 1:1 Solomon"])
+        self.assertEqual(index["Asaph"], [77])
+        self.assertEqual(index["Jeduthun"], [77])
+        self.assertEqual(index["David"], [])
+        self.assertEqual(index["Moses"], [])
+        self.assertEqual(index["other heading"], [132])
+        self.assertEqual(index["no heading"], [1])
+        with self.assertRaises(ValueError):
+            psalm_headings(["Ps 1:1 <<missing delimiter"])
 
     def test_reference_overlap(self):
         rows = [{"id": "a", "anchors": ["John 1:2", "John 1:3"],
@@ -155,7 +168,7 @@ class ParallelRegisters(unittest.TestCase):
         from pathlib import Path
         root = Path(__file__).parent
         register = json.loads((root / "scene-treatments.json").read_text(encoding="utf8"))
-        self.assertTrue({"Genesis", "Deuteronomy", "Joshua", "Ruth", "Esther"} <= register.keys())
+        self.assertTrue({"Genesis", "Deuteronomy", "Joshua", "Ruth", "Esther", "Job", "Song of Solomon"} <= register.keys())
         for book in register:
             lines = (root / (book.lower().replace(" ", "-") + ".txt")).read_text(encoding="utf8").splitlines()
             empty = [line.split()[0] for line in lines if " - | " in line]

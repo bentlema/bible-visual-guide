@@ -954,7 +954,9 @@
         "Psalms 7:1",
         "Psalms 18:1",
         "Psalms 132:1-5",
-        "Psalms 142:1"
+        "Psalms 142:1",
+        "Psalms 63:1",
+        "Psalms 89:19-20"
       ],
       "decision": "Continuity study for undated adult portrayals only. Do not infer a reign or exact age from a heading. Reuse a compatible approved study after review.",
       "prompt": "Preserve the established David face, ruddy complexion and eye shape, with a natural adult beard and an attentive, prayerful expression. Plain undyed wool mantle, no crown, weapon, inscription or location cues. Fully clothed frontal head and shoulders in rich translucent watercolor and fine engraved ink on warm ivory paper."
@@ -6112,6 +6114,8 @@
       "DavidPsalm": {
         "7": "adult-undated",
         "18": "adult-undated",
+        "63": "adult-undated",
+        "89": "adult-undated",
         "132": "adult-undated",
         "142": "adult-undated"
       },
@@ -6439,7 +6443,8 @@
     },
     "ecclesiastes": {
       "PreacherEc": {
-        "1": "adult"
+        "1": "adult",
+        "12": "adult"
       }
     },
     "song-of-solomon": {

@@ -188,6 +188,28 @@ def check_treatments(register, books):
     return dict(counts)
 
 
+def psalm_headings(lines):
+    """Index names in the heading only. This makes no authorship claim."""
+    names = ("David", "Solomon", "Moses", "sons of Korah", "Asaph", "Jeduthun", "Heman", "Ethan")
+    result = {label: [] for label in (*names, "other heading", "no heading")}
+    for line in lines:
+        if not line.startswith("Ps "):
+            continue
+        _, location, text = line.split(" ", 2)
+        chapter, verse = map(int, location.split(":"))
+        if verse != 1:
+            continue
+        if not text.startswith("<<"):
+            result["no heading"].append(chapter)
+            continue
+        heading, end, _ = text.partition(">>")
+        require(end, "unclosed psalm heading")
+        matches = [name for name in names if name in heading]
+        for label in matches or ["other heading"]:
+            result[label].append(chapter)
+    return result
+
+
 def run(pce, inventory, snapshot):
     with TemporaryDirectory() as temp, redirect_stdout(StringIO()):
         export = Path(temp) / "sections.json"
@@ -204,6 +226,10 @@ def run(pce, inventory, snapshot):
         summary["verified_finding_anchors"] = check_findings(register, pce)
         guidance = json.loads((HERE / "portrait-guidance.json").read_text(encoding="utf-8"))
         summary["portrait_guidance"] = check_guidance(guidance, rows, studies, books, pce)
+        headings = psalm_headings(pce.read_bytes().decode("cp1252").splitlines())
+        require(headings == json.loads((HERE / "psalm-headings.json").read_text(encoding="utf-8")),
+                "Psalm heading index differs from pinned text")
+        summary["psalm_heading_counts"] = {k: len(v) for k, v in headings.items()}
         treatments = json.loads((HERE / "scene-treatments.json").read_text(encoding="utf-8"))
         summary["scene_treatments"] = check_treatments(treatments, books)
         summary["unassigned_outside_treatment_review"] = (
