@@ -165,6 +165,19 @@ class ParallelRegisters(unittest.TestCase):
             "numbers/ocran-father-of-pagiel", "numbers/deuel-father-of-eliasaph",
             "numbers/enan-father-of-ahira"])
 
+    def test_reader_index_requires_empty_books_and_exact_single_verse_keys(self):
+        from portrait_audit import review
+        books = {"Genesis": [[1, 3, 3, "Light", [], []]], "Ruth": []}
+        register = {"Genesis": {"sign": ["1:3-3"]}}
+        with self.assertRaises(ValueError):
+            review.index_treatments(register, books)
+        register["Ruth"] = {}
+        self.assertEqual(review.index_treatments(register, books),
+                         {"Genesis": {"1:3-3": "sign"}, "Ruth": {}})
+        books["Genesis"][0][4] = ["tracked"]
+        with self.assertRaises(ValueError):
+            review.index_treatments(register, books)
+
     def test_letter_and_quotation_have_disjoint_ranges(self):
         books = {"Romans": [[9, 25, 29, "", [], ""], [12, 1, 2, "", [], ""]]}
         groups = {"quotation": ["9:25-29"], "letter": ["12:1-2"]}

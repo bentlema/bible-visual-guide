@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Include visual treatments in the private scene export · January 1, 2027
+
+[Guide export](../section-review/scene-treatments.md) retains six fields per scene and adds an exact range index. Validate all 2,071 uncast sections against 66 books and compare the private export with the source during audit. Pair [reader labels](https://github.com/bentlema/terraform/pull/110) with [package validation](https://github.com/bentlema/terraform/pull/111) before rebuilding. Legacy exports remain readable. In-memory checks passed. Local Python and private package tests await workspace recovery. No live release.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review New Testament scene treatments through Revelation · January 1, 2027
 
 [Scene treatments](../section-review/scene-treatments.md) now cover the remaining 503 New Testament drafts without individual portrait assignments. All 66 books are represented. The range comparison found 2,071 distinct unassigned sections, including 31 explicitly unresolved. The other 2,763 drafts include 594 tracked cast matches and 2,169 holds. No changes to cast, approvals, reader export or deployment. In-memory range and cast checks passed. Local Python tests await workspace recovery.
