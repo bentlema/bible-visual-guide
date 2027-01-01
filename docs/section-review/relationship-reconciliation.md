@@ -1,8 +1,8 @@
 # Relationship reconciliation · January 1, 2027
 
-Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source aea75855](https://github.com/bentlema/terraform/tree/aea7585520d54d8109e7fe16e6fc498df421ef02/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
+Compared [the Guide proposals](family-review.json) with 61 book data files at [reader source db30716c](https://github.com/bentlema/terraform/tree/db30716c85a3085ef881fb6849171c9b12459b78/aws/portrait-dashboard) and the private inventory. This compares source records. It does not attest to live deployment.
 
-Of 184 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 114 depends on at least one of 67 IDs missing from the private roster. All 67 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
+Of 185 proposals, 70 have a matching relationship type and endpoints in the reader. Each of the other 115 depends on at least one of 68 IDs missing from the private roster. All 68 have study proposals. Review them against existing names and alternate spellings before admitting any as new people. Missing IDs are not a count of missing biblical people. Keep unresolved records outside production ancestry.
 
 Match by fully qualified IDs after expanding the book prefix. Accept reversed direction only for spouse and sibling pairs. Compare the type separately from the uncertainty marker. Evidence may come from an earlier book. A matching type does not independently confirm a claim. The last column gives the reader citation or missing endpoint IDs.
 
@@ -192,3 +192,4 @@ Match by fully qualified IDs after expanding the book prefix. Accept reversed di
 | Nehemiah 11:15 | HashabiahLine | parent_of | AzrikamLine | `nehemiah/hashabiah-son-of-bunni` |
 | Nehemiah 13:13 | MattaniahTreasury | parent_of | ZaccurTreasury | `nehemiah/zaccur-son-of-mattaniah` |
 | Nehemiah 13:13 | ZaccurTreasury | parent_of | HananTreasury | `nehemiah/zaccur-son-of-mattaniah` |
+| Job 19:16 | ServantUz | served | JobUz | `job/servant-in-jobs-lament` |

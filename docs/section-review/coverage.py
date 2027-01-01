@@ -166,6 +166,39 @@ def check_genesis_ranges(scenes):
         require(scene['id'] == f'genesis-{chapter:03d}-v{start:03d}-v{end:03d}', scene['id'])
 
 
+def check_job_cast(scenes):
+    """Check the named dialogue and household roles independently of verse counts."""
+    speakers = {
+        'EliphazUz': (4, 5, 15, 22),
+        'BildadUz': (8, 18, 25),
+        'ZopharUz': (11, 20),
+        'ElihuUz': (32, 33, 34, 35, 36, 37),
+    }
+    required = {
+        '1:13-19': {'OxNews', 'FireNews', 'CamelNews', 'HouseNews'},
+        '2:11-13': {'EliphazUz', 'BildadUz', 'ZopharUz'},
+        '42:7-9': {'EliphazUz', 'BildadUz', 'ZopharUz', 'JobAsh'},
+        '42:13-15': {'JobRestored', 'JemimaUz', 'KeziaUz', 'KerenUz'},
+    }
+    for line in scenes:
+        ref, *names = line.split(' | ', 1)[0].split()
+        chapter = int(ref.split(':')[0])
+        cast = set(names)
+        for token, chapters in speakers.items():
+            if chapter in chapters:
+                require(token in cast, ('Job speaker', ref, token))
+        if ref in required:
+            require(required.pop(ref) <= cast, ('Job participants', ref))
+        if ref in ('2:11-13', '42:7-9'):
+            require('ElihuUz' not in cast, ('Job three friends', ref))
+        if chapter < 42:
+            require(cast.isdisjoint({'JemimaUz', 'KeziaUz', 'KerenUz'}),
+                    ('Job later household', ref))
+        if chapter == 42:
+            require('EldestUz' not in cast, ('Job earlier household', ref))
+    require(not required, ('Job scene references', sorted(required)))
+
+
 def audit(pce, inventory, snapshot=None, export=None):
     books = {}
     raw = pce.read_bytes()
@@ -208,6 +241,8 @@ def audit(pce, inventory, snapshot=None, export=None):
         scenes = (HERE / (slug + '.txt')).read_text(encoding='utf8').splitlines()
         if slug == 'genesis':
             check_genesis_ranges(scenes)
+        if slug == 'job':
+            check_job_cast(scenes)
         review_required = set()
         matches = []
         title = slug.replace('-', ' ').title().replace('Of Solomon', 'of Solomon')
