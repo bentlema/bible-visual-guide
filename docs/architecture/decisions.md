@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Trace Zerah’s household and distinguish service from parentage · January 1, 2027
+
+[Reading paths](../section-review/scene-links.md) add 45 connections and revise ten briefs. [Chronicles](https://github.com/bentlema/terraform/pull/191) and [household roles](https://github.com/bentlema/terraform/pull/192) add 45 relationships. Test distinct cast IDs for Zerah’s sons, Jarha’s household and the widow’s sons. All 2,254 directions passed simulation. No approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Follow the prophetic sequences and restore the guide in Ezekiel 41 · January 1, 2027
 
 [Prophetic sequences](../section-review/scene-links.md) adds 61 reading transitions and revises ten briefs. Test both the guide and prophet holds at the gate, temple and river. [Graph](https://github.com/bentlema/terraform/pull/190) adds 14 relationships without equating figures by attribute. All 2,164 directions passed simulation. No approvals, rendering or deployment.

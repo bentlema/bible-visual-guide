@@ -39,6 +39,10 @@ The [identity cast review](identity-cast.md) checks each explicit identity hold 
 
 [Prophetic roles](https://github.com/bentlema/terraform/pull/190) adds 14 relationships. Ezekiel 41:1–4 now carries both the prophet’s later vision review and the guide’s vision review. The second hold changes the number of single-person gaps by one. Do not substitute the measuring figure in Zechariah 2. The father in Daniel 11:6 is the southern king in the passage. No parent has been supplied for the daughter of women in 11:17.
 
+[Chronicles](https://github.com/bentlema/terraform/pull/191) adds 35 links. The five sons in 1 Chronicles 2:6 supply ten sibling pairs. Keep Zimri distinct from Zabdi pending review and do not assign the later musicians’ likenesses to Ethan and Heman. Do not assign Ahlai to Jarha’s wife. In 2 Chronicles 31:13 ten overseers serve under both brothers. Nine have mapped identities. Keep Jehiel first in lettering without borrowing the singer in 29:14.
+
+[Household roles](https://github.com/bentlema/terraform/pull/192) adds ten links. Both sons in 2 Kings 4 help their mother and one reports the supply exhausted. The father question remains open. In Judges 17 the Levite’s service in the household does not make him Micah’s child.
+
 ## Multiple stages in one section
 
 Thirteen sections use multiple tokens for one person. Keep one entry in the reader and retain every pending stage in first appearance order. The export test checks all thirteen against the actual briefs. The selected primary alone cannot clear a change of age or condition.
@@ -720,7 +724,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 1,082 scene connections separately from the 6,723 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 1,127 scene connections separately from the 6,768 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 
