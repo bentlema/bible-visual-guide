@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Jericho and the entry into Jerusalem · January 1, 2027
+
+Keep Zacchaeus’s restitution in his declaration. Distinguish the three narrated reports in Luke 19 from the ten servants entrusted with money. A cast test separates the pounds from Matthew’s talents.
+
+Compare the two animals in Matthew, the colt at the meeting of two ways in Mark, the owners in Luke and the palm branches in John. Mark separates the evening temple visit from the next day’s expulsion. The temple sayings recall Isaiah 56 and Jeremiah 7. Compare the wording of Psalm 8 with Matthew 21 without making the KJV phrases identical.
+
+[Graph #235](https://github.com/bentlema/terraform/pull/235) merged. Live deployment remains unverified. Local checks covered 31,102 verses in 4,834 sections and 46 navigation directions for 23 new links. No cast, approval or rendering changes.
+
 ## The rich ruler and the road through Jericho · January 1, 2027
 
 Matthew calls the questioner young and Luke calls him a ruler. Mark describes him running and kneeling. Matthew and Mark describe his departure. Luke records his sorrow. An invitation to follow does not establish a decision to follow.
