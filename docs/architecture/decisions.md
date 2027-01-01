@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Review 2 Chronicles from Gibeon to the decree of Cyrus · December 31, 2026
+
+The [section register](../section-review/README.md) adds 152 drafts across 822 verses and 36 chapters, twelve portrait studies and seven proposed links. Twelve books from Leviticus through 2 Chronicles now cover 1,270 drafts, 313 chapters and 9,271 verses. Of these drafts 728 carry tracked holds. All six tests passed. [Reader PR 41](https://github.com/bentlema/terraform/pull/41) merged 192 cited relationships for the reader with 128 local entries. Deployment remains pending Terraform adoption. No generation, approvals or inventory writes. Continue with the return in Ezra and the parallel registers in Nehemiah.
+
+Diagram review — Checked the offline audit against the pinned text and private inventory and traced the existing authenticated reader projection. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review genealogies and David’s reign in 1 Chronicles · December 31, 2026
 
 The [section register](../section-review/README.md) adds 135 drafts across all 942 verses in 29 chapters, six portrait studies, four identity holds and eleven proposed links. Across Leviticus through 1 Chronicles the audit covers 1,118 drafts, 277 chapters, 8,449 verses and 601 drafts with tracked holds. Six tests passed. [Reader PR 40](https://github.com/bentlema/terraform/pull/40) merged 824 cited records with 866 selectable inventory entries. Production deployment awaits Terraform adoption. No renders, approvals or inventory writes. Continue with 2 Chronicles, comparing the temple and royal succession with Kings.
