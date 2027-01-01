@@ -384,6 +384,21 @@ class CanonTests(unittest.TestCase):
         }.items():
             for target in targets:
                 self.assertIn([source, "recalls", target], links)
+        for source, targets in {
+            "Nehemiah 9:6-8": ["Genesis 1:14-19","Genesis 1:20-23","Genesis 11:31-32","Genesis 15:2-6","Genesis 15:7-11","Genesis 15:17-21","Genesis 17:1-8"],
+            "Nehemiah 9:9-15": ["Exodus 2:23-25","Exodus 3:7-10","Exodus 14:21-25","Exodus 14:26-31","Exodus 13:20-22","Exodus 19:16-20","Exodus 20:8-11","Exodus 16:13-21","Exodus 17:5-7"],
+            "Nehemiah 9:16-21": ["Numbers 14:1-10","Exodus 32:1-6","Exodus 13:20-22","Exodus 16:31-36","Deuteronomy 8:1-6","Deuteronomy 29:1-9"],
+            "Nehemiah 9:22-25": ["Numbers 21:21-32","Numbers 21:33-35","Deuteronomy 6:10-19","Joshua 24:1-13"],
+            "Psalms 78:1-8": ["Deuteronomy 6:1-9","Deuteronomy 6:20-25"],
+            "Psalms 78:9-16": ["Exodus 14:21-25","Exodus 13:20-22","Exodus 17:5-7","Numbers 20:7-13"],
+            "Psalms 78:17-31": ["Exodus 16:13-21","Numbers 11:4-15","Numbers 11:31-35"],
+            "Psalms 78:40-55": ["Exodus 7:19-25","Exodus 8:20-24","Exodus 8:1-7","Exodus 10:12-20","Exodus 9:22-26","Exodus 12:29-36","Exodus 14:26-31","Joshua 24:1-13"],
+            "Psalms 106:6-15": ["Numbers 11:4-15","Numbers 11:31-35"],
+            "Psalms 106:16-23": ["Numbers 16:1-11","Numbers 16:20-35","Exodus 32:1-6","Exodus 32:11-14"],
+            "Psalms 106:24-33": ["Numbers 14:1-10","Numbers 14:26-38","Numbers 25:1-5","Numbers 25:6-9","Numbers 25:10-18","Numbers 20:7-13"],
+        }.items():
+            for target in targets:
+                self.assertIn([source, "recalls", target], links)
         for section in ("Joshua 2:8-14", "Joshua 2:15-21"):
             self.assertIn(["Joshua 6:22-25", "fulfills_oath", section], links)
         chapters = {int(a.split()[1].split(":")[0]) for a, kind, _ in links

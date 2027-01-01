@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,422 reviewed section anchors with 1,561 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,452 reviewed section anchors with 1,616 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -323,3 +323,13 @@ Isaiah 9:4 compares a broken burden to the day of Midian. Read Judges 6:1–6 fo
 In 1 Samuel 12:6–15 the earlier history is spoken. Trace Jacob’s arrival, the call of Moses, Aaron’s meeting with him, the captain at Hazor, the naming of Jerubbaal, Jephthah’s victory, Samuel at Mizpeh and the threat from Nahash. The king of Moab is unnamed in verse 9. Retain Bedan in verse 11 without assigning Barak’s face. Do not infer a connection between the captain and the returning families in Ezra 2:53 or Nehemiah 7:55.
 
 The reader indexed 3,122 directions in the January 1 simulation. All 42 new directions passed button, focus and scroll checks with empty cast fixtures.
+
+## The wilderness remembered
+
+Nehemiah 9:6–25 is a prayer spoken after the return. Keep the assembly as the frame. Verse 17 speaks of appointing a captain. Numbers 14:4 reports a proposal to make one. Neither supplies a name. Use a crowd rather than inventing a leader. Compare the feet and clothing in Nehemiah 9:21 with Deuteronomy 8:4 and the shoes in 29:5. Read the place title in Nehemiah 9:22 beside Numbers 21:26, where Sihon is identified as king of the Amorites at Heshbon. No extra royal portrait follows from the wording.
+
+Psalm 78:15–16 speaks of rocks and streams. The links to Horeb and Kadesh offer two comparisons without assigning every line to a particular occasion. Psalm 78:44–51 places flies before frogs and crop loss before hail. Retain its order within the psalm. Follow the Exodus sequence within Exodus.
+
+Psalm 106 moves from Dathan and Abiram back to the calf, then from Baalpeor to the waters of strife. Numbers 20 and 25 retain their own narrative sequence. The comparison links neither rearrange the chapters nor imply the speakers attended each event.
+
+The reader simulation indexed 3,232 directions and checked all 110 new related-passage buttons with section boundaries and empty cast fixtures.
