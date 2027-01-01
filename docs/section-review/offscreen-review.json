@@ -1,0 +1,106 @@
+[
+  {
+    "id": "genesis/abrahams-mother",
+    "anchors": [
+      "Genesis 20:12"
+    ],
+    "treatment": "speech"
+  },
+  {
+    "id": "numbers/agag-in-balaams-parable",
+    "anchors": [
+      "Numbers 24:7"
+    ],
+    "treatment": "comparison"
+  },
+  {
+    "id": "joshua/bohan-son-of-reuben",
+    "anchors": [
+      "Joshua 15:6",
+      "Joshua 18:17"
+    ],
+    "treatment": "landmark"
+  },
+  {
+    "id": "genesis/cheran",
+    "anchors": [
+      "Genesis 36:26",
+      "1 Chronicles 1:41"
+    ],
+    "treatment": "lettering"
+  },
+  {
+    "id": "genesis/eshban",
+    "anchors": [
+      "Genesis 36:26",
+      "1 Chronicles 1:41"
+    ],
+    "treatment": "lettering"
+  },
+  {
+    "id": "genesis/hemdan",
+    "anchors": [
+      "Genesis 36:26",
+      "1 Chronicles 1:41"
+    ],
+    "treatment": "lettering"
+  },
+  {
+    "id": "genesis/ithran",
+    "anchors": [
+      "Genesis 36:26",
+      "1 Chronicles 1:41"
+    ],
+    "treatment": "lettering"
+  },
+  {
+    "id": "genesis/mezahab",
+    "anchors": [
+      "Genesis 36:39",
+      "1 Chronicles 1:50"
+    ],
+    "treatment": "lettering"
+  },
+  {
+    "id": "exodus/pharaoh-firstborn",
+    "anchors": [
+      "Exodus 12:29"
+    ],
+    "treatment": "offscreen"
+  },
+  {
+    "id": "genesis/sarahs-mother",
+    "anchors": [
+      "Genesis 20:12"
+    ],
+    "treatment": "speech"
+  },
+  {
+    "id": "numbers/sheth-in-balaams-parable",
+    "anchors": [
+      "Numbers 24:17"
+    ],
+    "treatment": "oracle"
+  },
+  {
+    "id": "numbers/unnamed-deceased-man-passover",
+    "anchors": [
+      "Numbers 9:6"
+    ],
+    "treatment": "offscreen"
+  },
+  {
+    "id": "judges/mother-of-gideon",
+    "anchors": [
+      "Judges 8:19"
+    ],
+    "treatment": "speech"
+  },
+  {
+    "id": "judges/maternal-grandfather-of-abimelech",
+    "anchors": [
+      "Judges 9:1"
+    ],
+    "treatment": "household"
+  }
+]

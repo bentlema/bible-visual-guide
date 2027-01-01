@@ -147,13 +147,15 @@ Twenty-two revisions add 43 selected identities. Seven previously unassigned sec
 
 ### Fourteen selected studies outside the current cast
 
+The [offscreen register](offscreen-review.json) accounts for all 14 selected identities outside the cast in this snapshot. The private audit checks that each anchor lands in exactly one section. It reports newly unreviewed selections, entries now in the cast and entries no longer selected. These last two categories can overlap. Check the inventory and the passage before changing a scene.
+
 These are editorial choices for the snapshot. They do not revoke approvals or prevent later use.
 
 | Reference | People | Treatment |
 |---|---|---|
 | Genesis 20:12 | Abraham’s and Sarah’s mothers | Retain the distinction in Abraham’s words. |
 | Genesis 36:26 and 1 Chronicles 1:41 | Hemdan, Eshban, Ithran, Cheran | Preserve the group in lettering while the Dishon assignment remains open. |
-| Genesis 36:39 | Mezahab | Keep the disputed parent line out of the portrait layout. |
+| Genesis 36:39 and 1 Chronicles 1:50 | Mezahab | Keep the disputed parent line out of the portrait layout. |
 | Exodus 12:29 | Pharaoh’s firstborn | Keep the night scene on the household’s response. |
 | Numbers 9:6 | Unnamed deceased man | Follow the petitioners and their question. |
 | Numbers 24:7,17 | Agag and Sheth | Preserve the comparison and oracle without identifying a particular visible person. |

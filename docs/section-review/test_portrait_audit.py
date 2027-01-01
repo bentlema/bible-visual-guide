@@ -823,6 +823,37 @@ class ParallelRegisters(unittest.TestCase):
                 totals = [a + b for a, b in zip(totals, counts)]
         self.assertEqual(totals, [int(cell) for cell in rows[-1][1:]])
 
+    def test_offscreen_anchors_match_current_drafts(self):
+        import json
+        from portrait_audit import HERE, offscreen_review, review
+        register = json.loads((HERE / "offscreen-review.json").read_text(encoding="utf8"))
+        books = {}
+        for book in {a.rsplit(" ", 1)[0] for row in register for a in row["anchors"]}:
+            self.assertIn(book, review.CODES)
+            path = HERE / (book.lower().replace(" ", "-") + ".txt")
+            books[book] = []
+            for line in path.read_text(encoding="utf8").splitlines():
+                if not line.strip() or line.startswith("#"):
+                    continue
+                chapter, span = line.split()[0].split(":")
+                bounds = span.split("-")
+                books[book].append([int(chapter), int(bounds[0]), int(bounds[-1]), "", []])
+        result = offscreen_review(register, {row["id"] for row in register}, books)
+        self.assertEqual(result["documented"], 14)
+
+    def test_offscreen_review_reports_changed_cast_and_selection(self):
+        from portrait_audit import offscreen_review
+        books = {"1 Chronicles": [[1, 34, 42, "Register", ["a"], {}]]}
+        entry = dict(id="a", treatment="lettering", anchors=["1 Chronicles 1:41"])
+        records = [entry, dict(entry, id="b"), dict(entry, id="c")]
+        self.assertEqual(offscreen_review(records, {"a", "b", "d"}, books),
+                         dict(outside_cast=2, documented=1, unreviewed=1,
+                              now_cast=1, no_longer_selected=1))
+        for invalid in ([entry, entry], [dict(entry, anchors=[])],
+                        [dict(entry, anchors=["1 Chronicles 1:43"])]):
+            with self.assertRaises(ValueError):
+                offscreen_review(invalid, set(), books)
+
     def test_open_casting_matches_unresolved_treatments(self):
         import json
         from pathlib import Path

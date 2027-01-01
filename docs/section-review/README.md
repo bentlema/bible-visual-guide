@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Offscreen review](portrait-audit.md) records 14 deliberate exclusions with 20 verse anchors. Run the private audit after a selection or cast change.
+
 [Open casting decisions](open-casting.md) pair staging with the outstanding question for each of 30 sections across 15 books. The 4,834 drafts cover all 31,102 KJV verses in order.
 
 [Household review](portrait-audit.md) tracks separate citations for 122 additional holds alongside 55 shared-citation holds. Review all 177 before promoting uncertain links.

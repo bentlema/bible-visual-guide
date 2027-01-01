@@ -19,6 +19,26 @@ audit = review.audit
 require = review.require
 
 
+def offscreen_review(register, selected, books):
+    """Report inventory drift without adding cast or changing approval state."""
+    cast = {key for scenes in books.values() for scene in scenes for key in scene[4]}
+    tracked = set()
+    for item in register:
+        key = item["id"]
+        require(key and key not in tracked, "invalid or repeated offscreen ID")
+        tracked.add(key)
+        require(item["treatment"].strip() and item["anchors"], "missing offscreen decision")
+        for anchor in item["anchors"]:
+            book, ref = anchor.rsplit(" ", 1)
+            chapter, verse = map(int, ref.split(":"))
+            require(sum(scene[0] == chapter and scene[1] <= verse <= scene[2]
+                        for scene in books.get(book, [])) == 1, "unmatched offscreen anchor")
+    outside = selected - cast
+    return dict(outside_cast=len(outside), documented=len(outside & tracked),
+                unreviewed=len(outside - tracked), now_cast=len(tracked & cast),
+                no_longer_selected=len(tracked - selected))
+
+
 def check_stages(books, stages, studies):
     known = {(item["id"], item["stage"]) for item in studies}
     require(set(books) == set(stages), "stage book mismatch")
@@ -277,6 +297,8 @@ def run(pce, inventory, snapshot):
         books = payload["books"]
         summary = summarize(rows, data["questions"], studies, selected,
                             books)
+        offscreen = json.loads((HERE / "offscreen-review.json").read_text(encoding="utf8"))
+        summary["offscreen_review"] = offscreen_review(offscreen, selected, books)
         summary["stage_detail"] = check_stages(books, payload["stages"], studies)
         register = json.loads((HERE / "question-review.json").read_text(encoding="utf-8"))
         summary["question_routes"] = check_routes(data["questions"], studies, register)
