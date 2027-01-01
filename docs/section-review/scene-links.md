@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 354 reviewed section anchors with 446 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 388 reviewed section anchors with 486 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -114,8 +114,17 @@ Acts 13:20–23 moves from Samuel to Saul son of Cis and David. The [tribal and 
 
 Trace Acts 13:33–35 through Psalm 2:7, Isaiah 55:3 and Psalm 16:10 in that order. Compare the warning in verse 41 with Habakkuk 1:5 and the commission in verse 47 with Isaiah 49:6. Keep the cited people and passages in Paul’s speech without adding speakers to the synagogue cast.
 
+## Philippi to Miletus
+
+- Acts 16:1–5 recalls the Jerusalem decisions of 15:22–35. Compare the family notice with 2 Timothy 1:5. Eunice is Timothy’s mother and Lois his grandmother. The verses leave the side of the family open.
+- Separate Lydia’s invitation, the prison, the keeper’s meal and the return to Lydia’s house. Both visitors teach the keeper and his household. Acts 16:33 leaves the baptizer unnamed. [Household evidence](https://github.com/bentlema/terraform/pull/174) records hospitality separately from teaching and custody.
+- Compare 1 Thessalonians 2:2 with the treatment at Philippi and preaching at Thessalonica. Philippians 4:16 recalls support sent to Thessalonica. Leave the donors out of the synagogue scene. In Acts 17:14–15 preserve the direction toward the sea without inventing a vessel.
+- Acts 18:1–8 places Paul with Aquila and Priscilla. Romans 16:3–5 and 1 Corinthians 16:19 describe a church in their house. Do not assume the same building. Compare Crispus with 1 Corinthians 1:14. Preserve Silvanus in the reading of 2 Corinthians 1:19 without automatically assigning Silas’s face.
+- Compare the planting and watering image of 1 Corinthians 3:5–9 with Paul at Corinth and Apollos proceeding to Achaia. Acts 19:1 places Apollos at Corinth. Keep the image figurative.
+- Acts 19:29 identifies Gaius of Macedonia and Aristarchus as companions. Keep Gaius of Derbe in 20:4 distinct. Compare Acts 19:8–10 with the Miletus address in 20:17–38. Preserve the three months in the synagogue, two years in the school and Paul’s recollection of three years without imposing a more precise calendar.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 892 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 972 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.

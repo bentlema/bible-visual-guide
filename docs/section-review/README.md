@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Philippi to Miletus](scene-links.md) extends the register to 486 links across 388 sections.
+
 [Antioch and Jerusalem](scene-links.md) brings the register to 446 links across 354 sections.
 
 [Damascus comparisons](scene-links.md) expand the register to 410 links. See [stage review](stage-question-review.md) for Paul’s recollections.
