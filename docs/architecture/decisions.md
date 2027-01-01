@@ -1,5 +1,13 @@
 # Architecture decision register
 
+## Additional Judges batches · January 1, 2027
+
+Mark authorized additional bounded portrait batches under revised monthly limits. The two restricted keys were verified separately on January 1. See the [private authorization and limits](https://github.com/bentlema/terraform/pull/202). The first two groups use the [deferred frontal roster](https://github.com/bentlema/bible-visual-guide/blob/4840738a1753eb1692112f3f625fc5ed39178bcb/tools/image_gen/BIBLE.md#frontal-reference-portraits). This does not renew the completed waves.
+
+A consistent read found no subject claims for these six. Gideon and Puah on sheet 07 and Jephthah’s mother on sheet 05 still have escalations and no owner decisions. Use complete sheet decisions for the exact versions. Check every required parent before binding. Jephthah’s daughter follows her father’s approval. No active slots were issued. No charged retry, approval change or publication.
+
+Diagram review — The current operator, release, review and storage paths are unchanged. Existing SVG and Mermaid diagrams apply. No service or infrastructure changes.
+
 ## Track David in mourning and at the Jordan crossing · January 1, 2027
 
 [David and Absalom](../section-review/scene-links.md#david-and-absalom) connects 36 additional passages. Restore David’s later treatment in two held scenes and Absalom in the report from Bahurim. Verify the two women and separate Tamar roles. All 3,080 navigation directions passed in simulation, with 6,921 cast assignments checked. No rendering, approvals or deployment.
