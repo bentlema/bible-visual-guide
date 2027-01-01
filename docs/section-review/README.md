@@ -1,5 +1,14 @@
 # Section review through Revelation
 
+## Mark · Editorial checkpoint
+
+[89 drafts](mark.txt) cover 16 chapters through 16:20. All 25 local inventory entries lack a selected approved primary. Cumulative snapshot counts are 194 matches, 1,515 tracked holds and 1,537 without assigned portraits. See the [review register](family-review.json) for conditional studies and the proposed father link.
+
+* Compare Mark 2:14–17, Matthew 9:9–13 and Luke 5:27–32. The call at the receipt of custom and following meal favor Levi and Matthew as the same person. No passage here explicitly supplies both names. Hold the alias and never infer brotherhood with James from Alphaeus alone. Compare Mark 2:26 with 1 Samuel 21:1–6 and 22:20. Retain the wording about Abiathar and the earlier fugitive stage of David without replacing Ahimelech in the Samuel scene.
+* Keep four carriers and roof access in Mark 2:3–4. Mark 5 follows one restored man while Matthew 8:28 mentions two. Preserve the initial illness report and later death report in Mark 5:23,35. Separate twelve years of illness in 5:25 from the girl’s age in 5:42. Keep Bartimaeus named in Mark 10:46 alongside the two men of Matthew 20:30. Avoid assigning either unnamed man by position.
+* Keep Mark 14:13’s pair unnamed, the young man in 14:51–52 unidentified and both cockcrows in 14:68,72. Simon’s sons identify him without establishing their presence. Reader review 19 keeps Salome and the mother of Zebedee’s children as a probable parallel only. Do not merge the two records. Mark 15:40–47 and 16:1 support the named women here.
+* Preserve the KJV account through Mark 16:20. Keep the two travellers unnamed and the signs within the commission. Revisit the resurrection accounts alongside Luke and John before harmonizing any staging.
+
 ## Matthew · Editorial checkpoint
 
 [142 drafts](matthew.txt) span 28 chapters. None of 100 local entries has a selected primary in the checked projection. 141 sections carry holds. The report of the watch in 28:11–15 uses no individual cast. Combined totals are 194 matches, 1,426 holds and 1,537 without assigned portraits. The [stage register](family-review.json) separates the birth and young child from the ministry portrait. Do not date the visit by the limit in Herod’s order.

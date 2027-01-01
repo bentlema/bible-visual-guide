@@ -1060,6 +1060,37 @@
       ],
       "decision": "Same identity as the ministry record. Review for family continuity with Mary. Appearance and clothing are illustrative. Matthew 2:16 does not establish the child’s exact age. Obtain likeness approval separately.",
       "prompt": "A young child in a simple cream tunic with a softly rounded face, dark hair and attentive brown eyes. Carry the brow curve and facial proportions forward naturally from the newborn study. Avoid precise age cues. One fully clothed subject in a close portrait against warm ivory paper. Rich transparent watercolor and delicate engraved contours. No lettering, props, architecture or additional figures."
+    },
+    {
+      "id": "mark/levi-at-receipt-of-custom",
+      "name": "Levi at the receipt of custom",
+      "stage": "identity-review",
+      "evidence": [
+        "Mark 2:14",
+        "Matthew 9:9"
+      ],
+      "decision": "Conditional alias study only. Matching occupation, call and narrative sequence favor Matthew. Compare Luke 5:27–29. Reuse the Matthew likeness if confirmed. Do not render a second actor on this evidence.",
+      "prompt": "Preserve the brow, eyes, nose and beard of the Matthew study. Attentive adult face at the moment of looking up from work. Muted blue-green mantle with a plain woven edge. Fully clothed single subject, frontal head and shoulders, rich transparent watercolor over finely engraved pen contours on ivory paper. No text or objects."
+    },
+    {
+      "id": "mark/alphaeus-father-of-levi",
+      "name": "Alphaeus named as father of Levi",
+      "stage": "adult",
+      "evidence": [
+        "Mark 2:14"
+      ],
+      "decision": "The father is named but not present in the scene. Compare Mark 3:18 without assuming James and Levi are brothers. Identity study only.",
+      "prompt": "A mature man with a broad brow and a short salt-and-pepper beard, attentive gaze and an unadorned earth-coloured wool mantle. Treat resemblance to Levi as provisional. Fully clothed single subject, frontal head and shoulders, rich transparent watercolor over finely engraved pen contours on ivory paper. No text or objects."
+    },
+    {
+      "id": "mark/daughter-of-jairus",
+      "name": "Daughter of Jairus at twelve",
+      "stage": "age-12",
+      "evidence": [
+        "Mark 5:40-43"
+      ],
+      "decision": "Compare the inventory primary with the age given explicitly. No new render if the existing design fits. Keep the girl’s age distinct from the woman’s years of illness.",
+      "prompt": "A twelve-year-old girl with dark, neatly gathered hair and an alert, gently curious expression. Plain high-necked linen tunic. Show her well, with age-appropriate features and family resemblance to both parents. Fully clothed single subject, frontal head and shoulders, rich transparent watercolor over finely engraved pen contours on ivory paper. No text or objects."
     }
   ],
   "people": {
@@ -1944,7 +1975,31 @@
     "CrossCenturionMt": "matthew/centurion-at-the-cross",
     "MagdaleneMt": "luke/mary-magdalene",
     "MaryJosesMt": "matthew/mary-mother-of-james-the-less-and-joses",
-    "ArimathaeaMt": "matthew/joseph-of-arimathaea"
+    "ArimathaeaMt": "matthew/joseph-of-arimathaea",
+    "SynagogueManMr": "mark/man-delivered-in-the-synagogue-at-capernaum",
+    "SeedScattererMr": "mark/man-scattering-seed-in-the-growing-seed-parable",
+    "TombsManMr": "mark/restored-man-among-the-tombs",
+    "JairusMr": "mark/jairus-ruler-of-the-synagogue",
+    "GirlMotherMr": "mark/mother-of-jairuss-daughter",
+    "JairusDaughterMr": "mark/daughter-of-jairus",
+    "ExecutionerMr": "mark/executioner-sent-by-herod",
+    "DeafManMr": "mark/man-healed-of-deafness-and-a-speech-impediment",
+    "BethsaidaManMr": "mark/man-given-sight-at-bethsaida",
+    "FatherMr": "mark/father-who-asked-help-for-his-unbelief",
+    "SonMr": "mark/only-son-restored-after-the-descent-from-the-mountain",
+    "OtherWorkerMr": "mark/man-casting-out-devils-whom-john-sought-to-stop",
+    "BartimaeusMr": "mark/bartimaeus-of-jericho",
+    "FirstServantMr": "mark/first-servant-sent-to-the-tenants",
+    "SecondServantMr": "mark/second-servant-sent-to-the-tenants",
+    "ThirdServantMr": "mark/third-servant-sent-to-the-tenants",
+    "WidowMr": "mark/widow-who-gave-two-mites",
+    "PorterMr": "mark/porter-charged-to-watch",
+    "WaterCarrierMr": "mark/man-carrying-the-pitcher-of-water",
+    "HouseholderMr": "mark/goodman-of-the-house-with-the-upper-room",
+    "YoungManMr": "mark/young-man-who-fled-at-the-arrest",
+    "SalomeMr": "mark/salome-at-the-sepulchre",
+    "AlphaeusLeviMr": "mark/alphaeus-father-of-levi",
+    "LeviCallMr": "mark/levi-at-receipt-of-custom"
   },
   "columns": [
     "subject",
@@ -2882,6 +2937,12 @@
       "visited",
       "DanielP",
       "Daniel 9:21-23"
+    ],
+    [
+      "AlphaeusLeviMr",
+      "parent_of",
+      "LeviCallMr",
+      "Mark 2:14"
     ]
   ],
   "scene_reviews": {
@@ -3283,6 +3344,17 @@
       "JesusChristMt": {
         "1": "newborn",
         "2": "young-child"
+      }
+    },
+    "mark": {
+      "DavidFugitive": {
+        "2": "young-adult"
+      },
+      "JairusDaughterMr": {
+        "5": "age-12"
+      },
+      "LeviCallMr": {
+        "2": "identity-review"
       }
     }
   },
