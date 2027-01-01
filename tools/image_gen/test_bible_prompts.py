@@ -26,7 +26,14 @@ class ResearchTests(unittest.TestCase):
             }
 
         books = {"2Sa": {"name": "2 Samuel"}, "1Ch": {"name": "1 Chronicles"}}
-        for slug in ("ittai", "adino", "paarai", "bani-2-samuel-23-36"):
+        for slug in (
+            "ittai",
+            "adino",
+            "paarai",
+            "bani-2-samuel-23-36",
+            "hanun-2-samuel-10-1",
+            "shobi",
+        ):
             with self.subTest(slug=slug):
                 row = person(slug)
                 original = deepcopy(row)
@@ -48,6 +55,32 @@ class ResearchTests(unittest.TestCase):
         row["family"]["mother"] = ["book/mother", "2Sa 3:2"]
         draft = bible.brief(row, row, row, books)
         self.assertEqual(set(draft["parents"]), {"father", "mother"})
+
+    def test_distinct_birth_references_for_bathshebas_children(self):
+        books = {"2Sa": {"name": "2 Samuel"}}
+        for slug, verse in (
+            ("the-first-child-of-david-and-bathsheba", "12:15"),
+            ("solomon-son-of-david", "12:24"),
+        ):
+            row = {
+                "id": "2-samuel/" + slug,
+                "name": slug.title(),
+                "stage": "infant",
+                "kind": "named",
+                "ref": "2Sa " + verse,
+                "detail": "A narrow chin and straight eyebrows.",
+                "family": {
+                    "mother": ["2-samuel/bathsheba-daughter-of-eliam", "2Sa 12:24"],
+                    "father": ["ruth/david", "2Sa " + verse],
+                },
+            }
+            original = deepcopy(row)
+            draft = bible.brief(row, row, row, books)
+            self.assertEqual(row, original)
+            for role in ("mother", "father"):
+                self.assertEqual(draft["family_references"][role], "2 Samuel " + verse)
+            later = bible.brief(row, row, row, books, after="infant")
+            self.assertNotIn("family_references", later)
 
     def test_word_boundaries_and_unsupported_anchors(self):
         ref = {"Re 2:13": "even in those days wherein Antipas was my faithful martyr"}

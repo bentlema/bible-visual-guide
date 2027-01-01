@@ -221,6 +221,14 @@ def direction(key, links):
 
 # Keep parallel identifications in the research record, outside visual inheritance.
 PATERNITY_REVIEW = {
+    "2-samuel/hanun-2-samuel-10-1": (
+        "Hanun is son of Nahash (2 Samuel 10:2, 1 Chronicles 19:1-2). "
+        "Verify the match to the king in 1 Samuel 12:12 before using his image."
+    ),
+    "2-samuel/shobi": (
+        "Shobi is son of Nahash of Rabbah (2 Samuel 17:27). Verify the match "
+        "to 1 Samuel 12:12 independently of Hanun (1 Chronicles 19:1-2)."
+    ),
     "2-samuel/ittai": (
         "Distinguish the Gittite (2 Samuel 15:19) from Ribai's Benjamite son "
         "(2 Samuel 23:29, 1 Chronicles 11:31)."
@@ -251,6 +259,11 @@ def brief(p, row, study, books, after=None):
     key = p["id"]
     # A second age uses the same person, never a second roll of likeness weights.
     links = {} if after else dict(row.get("family", {}))
+    # The next birth in 12:24 is Solomon's. Preserve the pinned intake verbatim.
+    if key == "2-samuel/the-first-child-of-david-and-bathsheba" and links.get(
+        "mother"
+    ) == ["2-samuel/bathsheba-daughter-of-eliam", "2Sa 12:24"]:
+        links["mother"] = [links["mother"][0], "2Sa 12:15"]
     review = PATERNITY_REVIEW.get(key) if "father" in links else None
     if review:
         del links["father"]

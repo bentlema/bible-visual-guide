@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Separate the births in 2 Samuel 12 and review Nahash references · January 1, 2027
+
+New first-child drafts now cite 2 Samuel 12:15 for both parents. Solomon retains 12:24. Preserve the two named Nahash relationships in intake while withholding the unresolved earlier portrait from Hanun and Shobi. Tests cover both births, later stages and the six excluded father references. See [the selected chapter comparisons](../section-review/2-samuel-review.md). Keep the verified checkpoint at 1 Samuel pending the omission audit. No private asset revisions or new approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Exclude four disputed paternal references from new portrait drafts · January 1, 2027
 
 The compiler keeps the original 2 Samuel intake and editorial notes intact. For Ittai, Adino, Paarai and Bani it now records the disputed identification and removes the proposed father before deriving traits, weights and stage references. The regression test compares all four to independent prompts and checks Amnon retains both parents. Historical prompts and approved media are unchanged. Regenerate and reconcile private drafts separately before release. Continue with the remaining 2 Samuel passages and parallel genealogy checks.

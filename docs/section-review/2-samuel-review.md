@@ -34,4 +34,34 @@ The intake proposes 41 parent references across 36 rows. Thirty have direct matc
 | 1 | Ittai | 15:19 identifies the Gittite as a stranger and exile. 23:29 and 1 Chronicles 11:31 give Ribai’s son from Gibeah of Benjamin. Withhold Ribai from the Gittite’s portrait. Use the existing separate Ittai study for review. |
 | 3 | Adino, Paarai and Bani | 1 Chronicles 27:2 names Jashobeam, 11:37 names Naarai, and 11:38 names Mibhar. Neither list position nor similar roles establish those men as the three in 2 Samuel 23:8,35–36. Withhold Zabdiel, Ezbai and Haggeri as portrait references pending individual review. |
 
-Preserve all five research questions at 11:3, 14:27, 17:25, 21:8 and 23:20. In particular, keep the KJV wording concerning the children Michal brought up distinct from an assertion of maternity. Compare 1 Samuel 18:19. Chapters 5–24 still require full contextual review beyond this anchor and family comparison.
+Preserve all five research questions at 11:3, 14:27, 17:25, 21:8 and 23:20. In particular, keep the KJV wording concerning the children Michal brought up distinct from an assertion of maternity. Compare 1 Samuel 18:19. The selected comparisons below leave the completeness review open.
+
+## Chapters 5–10 · The royal household and the court
+
+In 5:13–16 the Jerusalem list establishes children born to David. Compare 1 Chronicles 3:5–9 before assigning mothers. The list alone does not assign each child to a particular wife. Michal is Saul’s daughter in 6:16 and David’s wife in 3:14. Keep the negative statement in 6:23 in the notes. It does not supply a child node. The promised seed in 7:12–16 is a covenant passage. Use 12:24 for the named Solomon portrait.
+
+At 8:17 distinguish the father Ahitub from Zadok. Compare 1 Chronicles 6:7–8 and 18:16. Preserve Ahimelech son of Abiathar in the Samuel wording and Abimelech in the Chronicles wording. Also distinguish the older Ahimelech whose son escaped in 1 Samuel 22:20. Reversing the younger pair to fit the older pair would silently lose a generation.
+
+In 9:6,12 Micha belongs to Jonathan’s son Mephibosheth. Check the sequence in 1 Chronicles 8:34–35 and 9:40–41 before joining Meribbaal and Micah. Do not transfer Micha to Rizpah’s son in 2 Samuel 21:8.
+
+Hanun’s father is explicitly Nahash (10:1–2, 1 Chronicles 19:1–2). Shobi’s father is Nahash of Rabbah (17:27). The shared name and Ammonite context invite comparison with 1 Samuel 12:12. Keep the identification of all three father mentions and the resulting brother inference open. New drafts omit both proposed portrait references to the earlier king pending independent review.
+
+## Chapters 11–14 · Distinguish the children
+
+Bathsheba is Eliam’s daughter in 11:3. The Eliam in 23:34 is Ahithophel’s son. Withhold the inferred grandparent until the two Eliam occurrences are reconciled. Uriah’s wife bears David a son in 11:27. The child falls sick in 12:15 and dies in 12:18. The compiler uses 12:15 for the first child’s maternal citation. The current intake points to 12:24, the birth of Solomon. Keep the birth and mourning scenes separate from Solomon’s birth.
+
+Tamar in 13:1 is Absalom’s sister. Read 13:18 alongside 1 Chronicles 3:9 for David’s daughter. Record David as parent without inferring her mother from Absalom’s. The Tamar of 14:27 is Absalom’s daughter. The surviving and slain sons in 14:5–7 belong to the woman’s account within the dialogue. Preserve their narrative scope outside the historical genealogy.
+
+## Chapters 15–20 · Names and testimony
+
+Ittai joins David as the king leaves Jerusalem in 15:19–22 and takes command in 18:2 as the Gittite. Do not borrow Ribai from the Benjaminite entry in 23:29. Ziba’s statement about Mephibosheth in 16:3 and Mephibosheth’s reply in 19:24–30 are competing accounts. Keep accusations attributed to their speakers. The shortened descent formula in 19:24 does not erase Jonathan in 9:6. Check the estate, servant and disability in 9:9–13 against the return passage.
+
+In 17:25 record that Abigail is Amasa’s mother and Zeruiah’s sister. Compare 1 Chronicles 2:16–17. Preserve Ithra the Israelite and Jether the Ishmeelite as written. Withhold a single paternal likeness and any identification of Abigail’s father Nahash with Jesse or an Ammonite king. Keep this Abigail separate from David’s wife in 3:3. Joab’s killing of Amasa in 20:9–10 is a separate event from his attack on Absalom in 18:14.
+
+## Chapters 21–24 · Namesakes and parallel accounts
+
+21:7 explicitly spares Jonathan’s son. Rizpah’s son of the same name occurs in the next verse. For the five brought up by Michal retain the care relationship and the explicit father Adriel. Do not silently substitute Merab in the KJV text. The four conflicts in 21:15–22 need separate participants. Compare 1 Chronicles 20:4–8 before resolving Elhanan’s opponent.
+
+Keep the song in chapter 22 and the last words in 23:1–7 distinct from the warriors’ register. A shared position in a list does not justify transferring fathers across names. See the earlier four portrait exclusions. In 24:1–9 and 1 Chronicles 21:1–6 preserve both accounts of the census with their own wording and totals. Keep the threshing floor and oxen in 24:24 distinct in scope from the place in 1 Chronicles 21:25. Do not collapse payment amounts or currencies.
+
+These are targeted editorial checks. The reader still needs a coverage pass for omitted people and typed links. No historical portrait or production approval changes here.
