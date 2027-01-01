@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Poetry and wisdom review](scene-treatments.md) records 556 additional treatments. Keep the [Psalm heading index](psalm-headings.json) separate from portrait assignments.
+
 [Historical scene review](scene-treatments.md) brings the treatment register through Esther. Twelve additional drafts have pending casts.
 
 [Scene treatments](scene-treatments.md) records the five-book review and keeps unreviewed sections separate.

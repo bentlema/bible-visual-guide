@@ -169,7 +169,7 @@
 61:5-8 - | Shift from prayer for the king’s years to daily fulfilment of vows.
 62:1-4 - | Set the stillness of a rock against a leaning wall under assault.
 62:5-12 - | Show both ranks of society rising light on a balance while the company is warned about riches.
-63:1-5 - | Open on dry ground in Judah and recall the sanctuary. Lift hands in praise without assigning the wilderness to a particular flight.
+63:1-5 DavidPsalm | Open with David in the wilderness of Judah, recalling the sanctuary. Frame raised hands against the dry ground. Leave the date and circumstances of the journey open.
 63:6-11 - | From a night watch beneath wings turn toward the king’s rejoicing.
 64:1-6 - | Follow hidden snares and arrows as images of secret accusations.
 64:7-10 - | Reverse the direction of the attack when the speakers’ own words undo them.
@@ -217,7 +217,7 @@
 78:32-39 - | Repeat the pattern of seeking help and flattering speech before the image of fleeting wind.
 78:40-55 - | Revisit Egypt’s signs, then follow the flock brought through danger to the mountain.
 78:56-64 - | Show a slack bow, provocation on the heights and the abandonment of Shiloh.
-78:65-72 - | Turn from Joseph’s tents to Judah and Zion. Follow the shepherd from ewes to care of the people without ageing him into a single moment.
+78:65-72 David | Turn from the tents of Joseph toward Judah and Zion. Follow David behind the ewes at the sheepfolds. Move to the people he guides without assuming one age for both settings.
 79:1-5 - | Hold on ruined Jerusalem and the appeal over the unburied dead, keeping losses distant.
 79:6-13 - | Let the prisoner’s sigh and plea for forgiveness give way to the flock’s pledge of praise.
 80:1-7 - | Repeat the appeal for restoration around a table of bread and tears.
@@ -245,7 +245,7 @@
 88:10-18 - | Let questions about praise in the grave return to morning prayer. End with companions lost in darkness without an invented reversal.
 89:1-4 - | Establish the song of enduring mercies and the covenant oath concerning David.
 89:5-18 - | Move from the heavenly assembly and the stilled sea to Tabor, Hermon and a rejoicing people.
-89:19-37 - | Follow the remembered anointing, the warning concerning descendants and the oath compared with sun and moon.
+89:19-37 DavidPsalm | Use an undated study of David beside the covenant promise. Place the oil in a separate inset without reconstructing a specific anointing. End with the oath compared to sun and moon.
 89:38-45 - | Reverse to a fallen crown, broken hedges and a shortened season of youth.
 89:46-52 - | Ask how long life lasts and where the former mercies are. Give the closing blessing its own pause.
 90:1-6 Moses | From the prayer attributed to Moses move behind the mountains to the contrast of a thousand years and grass fading by evening.
