@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Review Joshua and the Hebron household in 2 Samuel 3 · December 31, 2026
+
+[Section review](section-review/README.md) covers 445 studies and 3,862 verses through the current batches. Joshua adds 81 draft sections across 658 verses. 49 sections have a specific portrait study pending. [Reader PR 32](https://github.com/bentlema/terraform/pull/32) merged 67 links covering all 41 existing Joshua rows. Keep three new disputed links outside automatic ancestry. Terraform rollout is pending. The proposal file now totals nine portrait studies and 64 typed links. Reconcile it with production before import. Continue Judges and 2 Samuel 4.
+
+Diagram review — Checked the offline audit against the pinned text and private inventory and traced the existing authenticated reader projection. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Deuteronomy and reconcile Zeruiah’s family · December 31, 2026
 
 [Section review](section-review/README.md) now covers 356 draft scenes across 3,165 verses, including all 959 verses of Deuteronomy and the first two chapters of 2 Samuel. [Reader PR 31](https://github.com/bentlema/terraform/pull/31) merged nine links and expanded three citations, tested in both catalogs. Live Terraform rollout pending. The family supplement proposes 23 links and two portrait studies. Keep proposals separate from production. Next graph and scenes are Joshua, next Samuel chapter is 3. Reconcile existing proposals before generating additional versions.
