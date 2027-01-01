@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Follow Joseph’s brothers through the two grain journeys · January 1, 2027
+
+[Genesis travel groups](../section-review/portrait-audit.md) connect 160 additional portrait appearances across 17 drafts in Genesis 42–45. All use existing selected identities. Verified the twelve sons, 66 sibling pairs, unchanged section boundaries and unchanged outstanding sets across 4,834 drafts in memory. Added cast checks for the departures, Simeon’s detention and return, Judah’s appeal and the reunion. No new approvals, renders or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Joseph from sale through imprisonment to Pharaoh’s court · January 1, 2027
 
 [Joseph life stages](../section-review/stage-question-review.md) add a conditional young adult study for confinement and carry the older Jacob into Psalm 105. All section ranges remain intact. In-memory comparison gives 645 matched, 2,213 held and 1,976 unassigned. The previous change repaired eight malformed expectations and added direct CI execution of both section review test modules. Regression cases now include the three Joseph treatments in one psalm. No rendering, approval or deployment.

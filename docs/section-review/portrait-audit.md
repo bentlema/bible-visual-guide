@@ -112,6 +112,21 @@ Seven revisions add 39 selected people to existing casts. The number of matched 
 
 These comparisons guide draft layouts. They do not change the production identity register or clear a pending study.
 
+## Joseph’s brothers on the grain journeys
+
+Use the twelve sons in Genesis 35:22–26 as the family register. The brothers’ travel groups are reconstructed from the explicit numbers, detention and release. A cast entry applies to the whole section, including separate locations. It does not imply that everyone shares a single frame.
+
+| Passage | Visible group and transition |
+|---|---|
+| Genesis 42:1–24 | Ten go down. Benjamin stays with Jacob. Joseph receives the ten, uses an interpreter and binds Simeon. |
+| Genesis 42:25–38 | Nine travel home. Joseph gives orders in Egypt. Keep the traveller in 42:27 anonymous even though all nine are in the cast. |
+| Genesis 43:15–25 | Nine return with Benjamin. Joseph’s steward brings Simeon out, restoring the eleven. |
+| Genesis 43:31–34 and 44:6–13 | Use Reuben and Benjamin at the ends of the order. The meal and the search follow birth order. The cast token order is not a seating plan. |
+| Genesis 44:30–34 and 45:1–15 | Keep Joseph in Judah’s appeal. After the attendants leave, retain Joseph and all eleven brothers. |
+| Genesis 45:21–28 | Eleven return to Jacob. Joseph remains in Egypt. |
+
+“Lad” in Genesis 43:8 and 44:33 describes Benjamin in his family context. Genesis 46:21 records his sons without giving his age on this journey. Keep the existing selected likeness and leave the exact age open.
+
 ## Genesis narrative review
 
 Nineteen further revisions add 52 selected identities. Those two passes brought the count to 449 selected people. These additions develop existing scenes without releasing any portrait holds.

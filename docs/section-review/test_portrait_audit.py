@@ -364,6 +364,37 @@ class ParallelRegisters(unittest.TestCase):
         self.assertFalse(parallels)
         self.assertEqual(actual, expected)
 
+    def test_joseph_brothers_depart_detention_and_reunion(self):
+        import json
+        from portrait_audit import review
+        family = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **family["people"]}
+        ten = {"genesis/" + n for n in
+               "reuben simeon levi judah dan naphtali gad asher issachar zebulun".split()}
+        nine = ten - {"genesis/simeon"}
+        eleven = ten | {"genesis/benjamin"}
+        twelve = eleven | {"genesis/joseph"}
+        scenes = {}
+        for line in (review.HERE / "genesis.txt").read_text(encoding="utf8").splitlines():
+            if not line.strip() or line.startswith("#"):
+                continue
+            ref, *tokens = line.split(" | ")[0].split()
+            scenes[ref] = [ids[t] for t in tokens if t != "-"]
+        for refs, expected in [
+                ("42:1-5 45:25-28", eleven),
+                ("42:6-17 42:18-24", ten | {"genesis/joseph"}),
+                ("42:25-28", nine | {"genesis/joseph"}),
+                ("42:29-38", nine | {"genesis/benjamin"}),
+                ("43:15-25 43:26-30 43:31-34 44:1-5 44:14-17 "
+                 "45:1-4 45:5-8 45:9-15 45:21-24", twelve),
+                ("44:6-13", eleven),
+                ("44:30-34", {"genesis/judah", "genesis/joseph", "genesis/benjamin"})]:
+            for ref in refs.split():
+                self.assertCountEqual([k for k in scenes[ref] if k in twelve], expected, ref)
+        self.assertIn("genesis/josephs-interpreter", scenes["42:18-24"])
+        self.assertIn("genesis/josephs-steward", scenes["43:15-25"])
+        self.assertIn("genesis/jacob", scenes["45:25-28"])
+
     def test_joseph_from_sale_to_court_and_old_age(self):
         import json
         from portrait_audit import review
