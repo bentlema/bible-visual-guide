@@ -112,6 +112,14 @@ Seven revisions add 39 selected people to existing casts. The number of matched 
 
 These comparisons guide draft layouts. They do not change the production identity register or clear a pending study.
 
+## Migration, blessing and burial
+
+[Dashboard links](https://github.com/bentlema/terraform/pull/164) record the blessing of each son in Genesis 49:28 and the sons’ shared burial of their father in 50:12–13. Keep Joseph’s blessing in 48:15 alongside his later blessing. The two notices of Jacob blessing Pharaoh in 47:7,10 share one link.
+
+Genesis 46:5–7 places Jacob in the travelling household. Eleven sons travel while Joseph is in Egypt. Genesis 46:26 excludes the sons’ wives from its count of 66 descendants. Verse 27 gives 70 for the whole house. Keep the count apart from the larger family register. Exodus 1:1–5 explicitly sets Joseph apart and gives 70. Stephen’s account in Acts 7:14 gives 75. The KJV passage does not supply five additional names to illustrate.
+
+After Joseph’s briefing in Genesis 46:31–34, show the five brothers of 47:2 without identifying a subset by face. At the blessing in 48:13–20 retain the positions of the sons as Jacob crosses his hands. His right rests on Ephraim. Return to all twelve sons for chapter 49, using the sequence of the blessings rather than a reconstructed seating plan. In chapter 50 the little ones and livestock stay in Goshen during the burial journey. Keep the messenger of 50:16 unnamed.
+
 ## Joseph’s brothers on the grain journeys
 
 Use the twelve sons in Genesis 35:22–26 as the family register. The brothers’ travel groups are reconstructed from the explicit numbers, detention and release. A cast entry applies to the whole section, including separate locations. It does not imply that everyone shares a single frame.
@@ -680,7 +688,7 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
 
-[Dashboard source at merge](https://github.com/bentlema/terraform/commit/f666e06fe5f3032a3f3a4688a4fb21a385272c56) projects 6,470 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 6,489 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
+[Dashboard source at merge](https://github.com/bentlema/terraform/commit/ca25fb3b74714b6ef17e295c0ed6c9f6e28443af) projects 6,494 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 6,513 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
 
 | Proposed role | Additional links | Cast sections | Editorial decision |
 |---|---:|---:|---|

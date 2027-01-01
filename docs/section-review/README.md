@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Migration review](portrait-audit.md) compares the travel and household totals and records the order of Jacob’s blessings. The family remains in the same inventory.
+
 [Genesis travel groups](portrait-audit.md) distinguish the ten who leave, the nine who return and the eleven reunited after Simeon’s release. Benjamin’s precise age remains open.
 
 [Joseph life stages](stage-question-review.md) distinguish seventeen, prison service, the audience at thirty and the later oath concerning his bones.
