@@ -1,5 +1,14 @@
 # Section review through Revelation
 
+## Acts · Editorial checkpoint
+
+[138 drafts](acts.txt) cover 28 chapters. All 119 Acts entries lack a selected approved primary. First review Acts 7:1–8 using adult patriarch studies, 7:30–38 using Moses at eighty and 7:39–43 using Aaron at eighty-three. These are recalled views within Stephen’s address. The [study register](family-review.json) holds younger Moses, Joseph, elderly Jacob and Saul’s early appearances. Combined snapshot totals are 199 matches, 1,886 tracked holds and 1,548 drafts without assigned portraits.
+
+* Compare Luke 1:1–4 with Acts 1:1–3. Keep Theophilus as addressee and the first-person travel voice unassigned. Distinguish Joseph Barsabas in 1:23 from Judas Barsabas in 15:22. Keep the Philip of 1:13 separate from the evangelist of 6:5 and 21:8. Compare 7:14–16 with Genesis 46:26–27, 49:29–32 and Joshua 24:32 before illustrating the family totals or assigning burials. Retain the KJV form Jesus in 7:45 for the entry under Joshua.
+* Use a single Saul and Paul identity from 7:58 through 13:9 and the later defences. Keep Acts 9, 22 and 26 in their own voices. Compare 9:7 with 22:9 before staging the companions’ perception. Keep the Ananias records of chapters 5, 9 and 23 separate. Hold the James references in 12:17, 15:13 and 21:18 for comparison with Galatians 1–2. Do not reuse the apostle slain in 12:2.
+* Timothy’s mother is unnamed in 16:1. Compare 2 Timothy 1:5 in the epistle review. Preserve the two Gaius records of 19:29 and 20:4. The four daughters in 21:9 have individual study numbers only. Keep the accusation about Trophimus distinct from a sighting in the city and the question in 21:38 distinct from identity.
+* Preserve the passenger count of 276 in 27:37 and the two years in 28:30. No later death scene belongs to the Acts ending. Reader PR 57 carries 198 links across 141 records. Additional review includes the epistle parallels and dated portrait stages.
+
 ## John · Editorial checkpoint
 
 [105 drafts](john.txt) cover 21 chapters. The private projection has no selected approved primary among the 25 local John records. All 99 assigned sections carry holds. Six have no assigned portrait. Combined totals are 196 matches, 1,756 holds and 1,543 without assigned portraits. The four Gospels account for 480 drafts. Check parallel passages as separate narrations before staging.

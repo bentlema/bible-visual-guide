@@ -1163,6 +1163,66 @@
       ],
       "decision": "Conditional alias study. Compare the Judas in Luke and Thaddaeus. Do not add another disciple to the table or reuse the Iscariot portrait.",
       "prompt": "For comparison use the existing Thaddaeus composition with a questioning expression and a slight forward inclination. Keep ordinary woven clothing, natural evening light and a plain background. No identifying object. One fully clothed adult, head and shoulders, transparent rich watercolor on warm ivory paper with fine engraved contours. No lettering. Hold for identity review before rendering."
+    },
+    {
+      "id": "exodus/moses",
+      "stage": "infant",
+      "name": "Moses in his first months",
+      "evidence": [
+        "Acts 7:20-21"
+      ],
+      "decision": "Continuity proposal for a separate period of the existing person. Check for a compatible approved design before rendering. Clothing and facial details are illustrative.",
+      "prompt": "A small infant with head supported, wrapped securely in cream linen. Quiet dark eyes and soft fine hair. No adult facial hair or royal insignia. Fully clothed, one head-and-shoulders portrait in rich transparent watercolor with fine engraved pen contours on warm ivory paper. No text or props."
+    },
+    {
+      "id": "exodus/moses",
+      "stage": "age-40",
+      "name": "Moses at forty",
+      "evidence": [
+        "Acts 7:22-29"
+      ],
+      "decision": "Continuity proposal for a separate period of the existing person. Check for a compatible approved design before rendering. Clothing and facial details are illustrative.",
+      "prompt": "Carry the established elderly face back to middle adulthood, matching eye spacing and the bridge of the nose. Dark hair and trimmed beard, a plain fine linen mantle and a concerned expression. No wilderness staff. Fully clothed, one head-and-shoulders portrait in rich transparent watercolor with fine engraved pen contours on warm ivory paper. No text or props."
+    },
+    {
+      "id": "genesis/joseph",
+      "stage": "youth",
+      "name": "Joseph before Egypt",
+      "evidence": [
+        "Acts 7:9"
+      ],
+      "decision": "Continuity proposal for a separate period of the existing person. Check for a compatible approved design before rendering. Clothing and facial details are illustrative.",
+      "prompt": "Preserve the adult Joseph study’s brows and gaze in a youthful face with softer jaw, no beard and a woven tunic. Omit Egyptian court insignia. Fully clothed, one head-and-shoulders portrait in rich transparent watercolor with fine engraved pen contours on warm ivory paper. No text or props."
+    },
+    {
+      "id": "genesis/jacob",
+      "stage": "older-adult",
+      "name": "Jacob at the migration",
+      "evidence": [
+        "Acts 7:14-16"
+      ],
+      "decision": "Continuity proposal for a separate period of the existing person. Check for a compatible approved design before rendering. Clothing and facial details are illustrative.",
+      "prompt": "Keep Jacob’s adult brow, eye spacing and nose. Age the face with fine lines, silver hair and a full white beard. Muted wool mantle and an intent listening expression. Fully clothed, one head-and-shoulders portrait in rich transparent watercolor with fine engraved pen contours on warm ivory paper. No text or props."
+    },
+    {
+      "id": "acts/paul-of-tarsus",
+      "stage": "young-adult",
+      "name": "Saul at Stephen’s death",
+      "evidence": [
+        "Acts 7:58"
+      ],
+      "decision": "Continuity proposal for a separate period of the existing person. Check for a compatible approved design before rendering. Clothing and facial details are illustrative.",
+      "prompt": "A young adult with alert eyes and a firm jaw. Match the adult Paul design’s brow and facial structure with fewer lines. A plain layered tunic, no emblem or inscription. Fully clothed, one head-and-shoulders portrait in rich transparent watercolor with fine engraved pen contours on warm ivory paper. No text or props."
+    },
+    {
+      "id": "acts/paul-of-tarsus",
+      "stage": "student",
+      "name": "Paul recalling study under Gamaliel",
+      "evidence": [
+        "Acts 22:3"
+      ],
+      "decision": "Continuity proposal for a separate period of the existing person. Check for a compatible approved design before rendering. Clothing and facial details are illustrative.",
+      "prompt": "Preserve the same facial structure as the young Saul study. An attentive learner in plain woven clothing, eyes inclined toward a teacher outside the frame. No exact age implied. Fully clothed, one head-and-shoulders portrait in rich transparent watercolor with fine engraved pen contours on warm ivory paper. No text or props."
     }
   ],
   "people": {
@@ -2206,7 +2266,117 @@
     "OfficerJoh": "john/officer-who-struck-jesus-during-questioning",
     "KinsmanJoh": "john/servant-related-to-malchus",
     "MaryCleophasJoh": "john/mary-wife-of-cleophas",
-    "SoldierJoh": "john/soldier-who-pierced-jesus-side"
+    "SoldierJoh": "john/soldier-who-pierced-jesus-side",
+    "JosephCalledBarsabasAc0": "acts/joseph-called-barsabas",
+    "MatthiasChosenWithAc1": "acts/matthias-chosen-with-the-eleven",
+    "TheManHealedAc2": "acts/the-man-healed-at-the-beautiful-gate",
+    "CaptainOfTheAc4": "acts/captain-of-the-temple-in-jerusalem",
+    "JohnOfTheAc5": "acts/john-of-the-high-priests-kindred",
+    "AlexanderOfTheAc6": "acts/alexander-of-the-high-priests-kindred",
+    "BarnabasTheLeviteAc7": "acts/barnabas-the-levite-of-cyprus",
+    "AnaniasHusbandOfAc8": "acts/ananias-husband-of-sapphira",
+    "SapphiraWifeOfAc9": "acts/sapphira-wife-of-ananias",
+    "MessengerReportingTheAc10": "acts/messenger-reporting-the-apostles-in-the-temple",
+    "GamalielTeacherOfAc11": "acts/gamaliel-teacher-of-the-law",
+    "StephenOneOfAc14": "acts/stephen-one-of-the-seven",
+    "PhilipTheEvangelistAc15": "acts/philip-the-evangelist",
+    "ProchorusOneOfAc16": "acts/prochorus-one-of-the-seven",
+    "NicanorOneOfAc17": "acts/nicanor-one-of-the-seven",
+    "TimonOneOfAc18": "acts/timon-one-of-the-seven",
+    "ParmenasOneOfAc19": "acts/parmenas-one-of-the-seven",
+    "NicolasProselyteOfAc20": "acts/nicolas-proselyte-of-antioch",
+    "PaulOfTarsusAc21": "acts/paul-of-tarsus",
+    "SimonOfSamariaAc22": "acts/simon-of-samaria-the-sorcerer",
+    "EthiopianTreasurerServingAc23": "acts/ethiopian-treasurer-serving-candace",
+    "AnaniasDiscipleAtAc25": "acts/ananias-disciple-at-damascus",
+    "AeneasOfLyddaAc27": "acts/aeneas-of-lydda",
+    "TabithaOfJoppaAc28": "acts/tabitha-of-joppa",
+    "SimonTheTannerAc29": "acts/simon-the-tanner-of-joppa",
+    "CorneliusCenturionAtAc30": "acts/cornelius-centurion-at-caesarea",
+    "HouseholdServantSentAc31": "acts/household-servant-sent-to-joppa-study-1",
+    "HouseholdServantSentAc32": "acts/household-servant-sent-to-joppa-study-2",
+    "DevoutSoldierSentAc33": "acts/devout-soldier-sent-by-cornelius",
+    "AgabusTheProphetAc34": "acts/agabus-the-prophet",
+    "HerodTheKingAc36": "acts/herod-the-king-who-killed-james",
+    "SoldierBesidePeterAc37": "acts/soldier-beside-peter-in-prison-study-1",
+    "SoldierBesidePeterAc38": "acts/soldier-beside-peter-in-prison-study-2",
+    "RhodaWhoAnsweredAc41": "acts/rhoda-who-answered-the-gate",
+    "BlastusTheKingsAc42": "acts/blastus-the-kings-chamberlain",
+    "JohnMarkSonAc40": "acts/john-mark-son-of-mary",
+    "SimeonCalledNigerAc43": "acts/simeon-called-niger",
+    "LuciusOfCyreneAc44": "acts/lucius-of-cyrene",
+    "ManaenBroughtUpAc45": "acts/manaen-brought-up-with-herod-the-tetrarch",
+    "BarjesusAlsoCalledAc46": "acts/barjesus-also-called-elymas",
+    "SergiusPaulusDeputyAc47": "acts/sergius-paulus-deputy-of-cyprus",
+    "TheManHealedAc48": "acts/the-man-healed-at-lystra",
+    "PriestOfJupiterAc50": "acts/priest-of-jupiter-at-lystra",
+    "JudasSurnamedBarsabasAc51": "acts/judas-surnamed-barsabas",
+    "SilasCompanionOfAc52": "acts/silas-companion-of-paul",
+    "TimothyOfLystraAc53": "acts/timothy-of-lystra",
+    "LydiaSellerOfAc55": "acts/lydia-seller-of-purple",
+    "TheDamselDeliveredAc56": "acts/the-damsel-delivered-at-philippi",
+    "TheJailorAtAc57": "acts/the-jailor-at-philippi",
+    "JasonOfThessalonicaAc58": "acts/jason-of-thessalonica",
+    "DionysiusTheAreopagiteAc59": "acts/dionysius-the-areopagite",
+    "DamarisOfAthensAc60": "acts/damaris-of-athens",
+    "AquilaOfPontusAc61": "acts/aquila-of-pontus",
+    "PriscillaWifeOfAc62": "acts/priscilla-wife-of-aquila",
+    "JustusHostBesideAc63": "acts/justus-host-beside-the-corinthian-synagogue",
+    "CrispusSynagogueRulerAc64": "acts/crispus-synagogue-ruler-at-corinth",
+    "GallioDeputyOfAc65": "acts/gallio-deputy-of-achaia",
+    "SosthenesChiefRulerAc66": "acts/sosthenes-chief-ruler-of-the-synagogue",
+    "ApollosOfAlexandriaAc67": "acts/apollos-of-alexandria",
+    "SonOfScevaAc69": "acts/son-of-sceva-study-1",
+    "SonOfScevaAc70": "acts/son-of-sceva-study-2",
+    "SonOfScevaAc71": "acts/son-of-sceva-study-3",
+    "SonOfScevaAc72": "acts/son-of-sceva-study-4",
+    "SonOfScevaAc73": "acts/son-of-sceva-study-5",
+    "SonOfScevaAc74": "acts/son-of-sceva-study-6",
+    "SonOfScevaAc75": "acts/son-of-sceva-study-7",
+    "TheManEncounteredAc77": "acts/the-man-encountered-by-the-sons-of-sceva",
+    "ErastusSentToAc78": "acts/erastus-sent-to-macedonia-with-timothy",
+    "DemetriusTheSilversmithAc79": "acts/demetrius-the-silversmith",
+    "GaiusOfMacedoniaAc80": "acts/gaius-of-macedonia",
+    "AristarchusOfThessalonicaAc81": "acts/aristarchus-of-thessalonica",
+    "AlexanderPutForwardAc82": "acts/alexander-put-forward-at-ephesus",
+    "TownclerkOfEphesusAc83": "acts/townclerk-of-ephesus",
+    "SopaterOfBereaAc84": "acts/sopater-of-berea",
+    "SecundusOfThessalonicaAc85": "acts/secundus-of-thessalonica",
+    "GaiusOfDerbeAc86": "acts/gaius-of-derbe",
+    "TychicusOfAsiaAc87": "acts/tychicus-of-asia",
+    "TrophimusOfEphesusAc88": "acts/trophimus-of-ephesus",
+    "EutychusOfTroasAc89": "acts/eutychus-of-troas",
+    "DaughterOfPhilipAc90": "acts/daughter-of-philip-the-evangelist-study-1",
+    "DaughterOfPhilipAc91": "acts/daughter-of-philip-the-evangelist-study-2",
+    "DaughterOfPhilipAc92": "acts/daughter-of-philip-the-evangelist-study-3",
+    "DaughterOfPhilipAc93": "acts/daughter-of-philip-the-evangelist-study-4",
+    "MnasonOfCyprusAc94": "acts/mnason-of-cyprus",
+    "ClaudiusLysiasChiefAc104": "acts/claudius-lysias-chief-captain",
+    "CenturionBesidePaulAc96": "acts/centurion-beside-paul-in-jerusalem",
+    "AnaniasTheHighAc97": "acts/ananias-the-high-priest",
+    "PaulsNephewAc100": "acts/pauls-nephew",
+    "CenturionEscortingPaulsAc101": "acts/centurion-escorting-pauls-nephew",
+    "CenturionOrderedToAc102": "acts/centurion-ordered-to-prepare-the-escort-study-1",
+    "CenturionOrderedToAc103": "acts/centurion-ordered-to-prepare-the-escort-study-2",
+    "FelixGovernorAtAc105": "acts/felix-governor-at-caesarea",
+    "TertullusTheOratorAc106": "acts/tertullus-the-orator",
+    "CenturionEntrustedWithAc107": "acts/centurion-entrusted-with-paul-by-felix",
+    "DrusillaWifeOfAc108": "acts/drusilla-wife-of-felix",
+    "PorciusFestusGovernorAc109": "acts/porcius-festus-governor",
+    "AgrippaKingAtAc110": "acts/agrippa-king-at-pauls-hearing",
+    "BerniceWithAgrippaAc111": "acts/bernice-with-agrippa",
+    "JuliusCenturionOfAc112": "acts/julius-centurion-of-augustus-band",
+    "MasterOfTheAc113": "acts/master-of-the-ship-bound-for-italy",
+    "OwnerOfTheAc114": "acts/owner-of-the-alexandrian-ship",
+    "PubliusOfMelitaAc115": "acts/publius-of-melita",
+    "FatherOfPubliusAc116": "acts/father-of-publius",
+    "CaptainReceivingTheAc117": "acts/captain-receiving-the-prisoners-at-rome",
+    "SoldierGuardingPaulAc118": "acts/soldier-guarding-paul-at-rome",
+    "MosesInfantAc": "exodus/moses",
+    "MosesFortyAc": "exodus/moses",
+    "JosephYoungAc": "genesis/joseph",
+    "JacobElderAc": "genesis/jacob",
+    "SaulStudentAc": "acts/paul-of-tarsus"
   },
   "columns": [
     "subject",
@@ -3662,6 +3832,29 @@
       },
       "OtherJudasJoh": {
         "14": "identity-review"
+      }
+    },
+    "acts": {
+      "DavidLater": {
+        "7": "later-reign"
+      },
+      "PaulOfTarsusAc21": {
+        "7-8": "young-adult"
+      },
+      "MosesInfantAc": {
+        "7": "infant"
+      },
+      "MosesFortyAc": {
+        "7": "age-40"
+      },
+      "JosephYoungAc": {
+        "7": "youth"
+      },
+      "JacobElderAc": {
+        "7": "older-adult"
+      },
+      "SaulStudentAc": {
+        "22": "student"
       }
     }
   },
