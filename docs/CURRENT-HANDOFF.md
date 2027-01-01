@@ -1,5 +1,23 @@
 # Current handoff — Visual Bible Guide
 
+## Exodus in the family tree · December 31, 2026
+
+Use Jump to Exodus or a Moses, Aaron or Miriam shortcut. Follow View tree across book boundaries and Previous person to go back. The two catalogs each include 54 Exodus entries and the same 82 additional relationships. All are reachable from Adam when narrative and family links are traversed in either direction without possible links. Reachability does not imply descent.
+
+Reuse the Genesis IDs for Levi and his sons. Trace Jacob → Levi → Kohath → Amram → Moses and Levi → Jochebed → Miriam using Genesis 46:11, Exodus 6:16–20 and Numbers 26:59. Use Ruth 4:18–20 to follow Hezron son of Pharez through Ram to Amminadab, then Exodus 6:23 to Elisheba. Keep Hur who supported Moses distinct from Bezaleel’s grandfather. Display adoption and tribal affiliation separately. Neither creates parentage. Joshua’s Ephraim connection is tribal, as are Bezaleel’s Judah and Aholiab’s Dan links.
+
+### Reviewing possible links
+
+The nine Genesis flags are relationship records, not nine distinct people. Seven potential parent links are excluded from ancestry. The other two are a sibling and a service association. Expand Possible links in the tree to visit either endpoint. No confidence flags changed.
+
+- Genesis 36:12, 22 names Timna in two roles. The link to Lotan is tentative for the existing Timna record.
+- Genesis 36:2, 20, 24–25 leaves the mapping of Anah to Aholibamah and Dishon under review.
+- Genesis 36:21, 25–26 lists two Dishon records. Four possible links assign Hemdan, Eshban, Ithran and Cheran to Seir’s son.
+- Genesis 36:39 leaves the precise attachment of the second daughter phrase under review for Mezahab and Matred.
+- Genesis 37:36 and 39:1 identify Potiphar as Pharaoh’s officer. Attribution to the ruler in Joseph’s later court account is tentative.
+
+See [Exodus graph](architecture/image-gen.md). Next, reconcile Leviticus against existing IDs and retain the evidence boundaries.
+
 ## Genesis relationship graph · December 31, 2026
 
 The viewer starts with Adam. Jump to a Genesis entry or use the Samson shortcut. View tree moves the focus and Previous person retraces it. Portrait buttons open revision history. Ancestors and Descendants group people by the shortest recorded parent path. Tree access works even without artwork.
