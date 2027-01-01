@@ -1,5 +1,19 @@
 # Current handoff — Visual Bible Guide
 
+## Reference portrait expressions · January 1, 2027
+
+Mark limited reference portraits to a slight smirk, subtle grin, gentle smile or focused intensity. Use a closed mouth with relaxed lips and no teeth. Verify head alignment, direct eye contact and expression independently at full size. Revise open or hanging jaws, large smiles, anger, scowls and exaggerated expressions. Escalate uncertain readings. Apply to new work and corrections. Retain existing decisions and historical versions. Narrative scenes may show speech and emotion appropriate to the passage.
+
+All 41 pinned requests on Judges 04 through 09 lacked the newer frontal marker. Rebuild future requests from source and refresh digests before release. Never replay a historical job as a correction. Apply this check to all open corrections.
+
+## Judges 06 and 07 · Owner review
+
+Verified both sheets against job versions and owner records. Judges 06 approves Jabin and Zeeb. Correct the gaze of Lapidoth, Heber, Zalmunna and the young man of Succoth. For the Midianite dreamer and interpreter, correct both gaze and mouth closure.
+
+Judges 07 approves the concubine from Bethlehemjudah. Correct the gaze of Gideon, Abimelech’s mother, Puah, Samson’s Timnite wife and Micah’s son. For Gaal lift the chin to level and reduce the smile to a small closed-mouth smirk or grin. Recheck exact parent versions before producing dependents. No release is implied.
+
+Diagram review — The prompt compiler normalizes conflicting mouth cues before the existing digest step. Owner feedback uses the existing review transaction. Queue order and permissions remain unchanged.
+
 ## Judges owner readback · January 1, 2027
 
 A consistent DynamoDB read verified all 16 owner decisions on Judges 04 and 05 against the batch rosters, job final versions, image hashes, attestation, timestamp and sheet proof fields. Six approvals and ten revision requests supersede delegated findings for those versions. The other four sheets were pending at this checkpoint. No production promotion or rendering occurred. The first live owner save is confirmed.
@@ -19,7 +33,7 @@ Use each original subject prompt and its pinned v001 as identity reference only.
 | 04 | samson-adult | Retain approved v002. |
 | 04 | sisera-adult | Turn head and face squarely toward camera, then align gaze. |
 | 04 | abdon-the-pirathonite-older-adult | Approved v001. Preserve. |
-| 04 | micah-of-mount-ephraim-adult | Correct gaze toward camera. Retain identity and expression. |
+| 04 | micah-of-mount-ephraim-adult | Correct gaze toward camera. Retain identity within the expression standard. |
 | 04 | anath-father-of-shamgar-older-adult | Approved v001. Preserve. |
 | 04 | abinoam-father-of-barak-older-adult | Correct gaze toward camera. Retain identity and expression. |
 | 04 | joash-the-abiezrite-older-adult | Correct gaze toward camera. Retain identity and expression. |

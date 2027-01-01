@@ -1,5 +1,19 @@
 # Architecture decision register
 
+## Reference portrait expressions · January 1, 2027
+
+Mark limited reference portraits to a slight smirk, subtle grin, gentle smile or focused intensity. Use a closed mouth with relaxed lips and no teeth. Verify head alignment, direct eye contact and expression independently at full size. Revise open or hanging jaws, large smiles, anger, scowls and exaggerated expressions. Escalate uncertain readings. Apply to new work and corrections. Retain existing decisions and historical versions. Narrative scenes may show speech and emotion appropriate to the passage.
+
+All 41 pinned requests on Judges 04 through 09 lacked the newer frontal marker. Rebuild future requests from source and refresh digests before release. Never replay a historical job as a correction. Apply this check to all open corrections.
+
+## Judges 06 and 07 · Owner review
+
+Verified both sheets against job versions and owner records. Judges 06 approves Jabin and Zeeb. Correct the gaze of Lapidoth, Heber, Zalmunna and the young man of Succoth. For the Midianite dreamer and interpreter, correct both gaze and mouth closure.
+
+Judges 07 approves the concubine from Bethlehemjudah. Correct the gaze of Gideon, Abimelech’s mother, Puah, Samson’s Timnite wife and Micah’s son. For Gaal lift the chin to level and reduce the smile to a small closed-mouth smirk or grin. Recheck exact parent versions before producing dependents. No release is implied.
+
+Diagram review — The prompt compiler normalizes conflicting mouth cues before the existing digest step. Owner feedback uses the existing review transaction. Queue order and permissions remain unchanged.
+
 ## Judges owner readback · January 1, 2027
 
 A consistent DynamoDB read verified all 16 owner decisions on Judges 04 and 05 against the batch rosters, job final versions, image hashes, attestation, timestamp and sheet proof fields. Six approvals and ten revision requests supersede delegated findings for those versions. The other four sheets were pending at this checkpoint. No production promotion or rendering occurred. The first live owner save is confirmed.
@@ -1313,7 +1327,7 @@ The first [implementation](image-gen.md#delegated-likeness-review) runs on the o
 
 ## Frontal reference portraits
 
-Mark chose a direct gaze for new Visual Bible reference portraits on December 30, 2026. Use one approved painting for each requested person and age stage. The whole face should be square to the viewer at eye level, with an upright head and level chin. Check the eyes separately. Both should look back at the viewer. Keep natural asymmetry, individual expressions, age, hair, clothing, setting and the established watercolor and engraved pen treatment. Unequal resemblance to the parents is welcome. A parent's pose and gaze should have no influence on the child's pose and gaze.
+Mark chose a direct gaze for new Visual Bible reference portraits on December 30, 2026. Use one approved painting for each requested person and age stage. The whole face should be square to the viewer at eye level, with an upright head and level chin. Check the eyes separately. Both should look back at the viewer. Keep natural asymmetry, restrained expressions, age, hair, clothing, setting and the established watercolor and engraved pen treatment. Unequal resemblance to the parents is welcome. A parent's pose and gaze should have no influence on the child's pose and gaze.
 
 For a later scene or age change, start from the closest suitable approved painting of that person. Pin its exact version and digest and supply it with the written appearance, age and scene directions. Words describe distinctive features, while the painting shows their precise shapes and spacing. Let the scene determine the head turn and eye line. Use a separate three-quarter view (about 45 degrees) or profile only when a scene needs it or likeness continuity proves difficult. Keep any such study linked to the original and separately authorized. Generating a second portrait for everyone would double the number of reference paintings to buy and review.
 

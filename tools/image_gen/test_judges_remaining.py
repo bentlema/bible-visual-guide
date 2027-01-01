@@ -53,9 +53,13 @@ class RemainingJudges(unittest.TestCase):
             self.assertEqual(item["metadata"]["portrait_view"], "front-direct-v1")
             self.assertIn("face straight toward the viewer", item["prompt"])
             self.assertIn("Both eyes look directly at the viewer", item["prompt"])
+            for cue in ("slight smirk", "subtle grin", "gentle smile", "focused, intense look",
+                        "mouth closed", "no visible teeth", "broad smiles", "anger"):
+                self.assertIn(cue, item["prompt"])
             self.assertNotIn(b["composition"], item["prompt"])
             self.assertEqual(b, saved)
             replay = r.portrait(*args, replay_frozen=True)
+            self.assertNotIn(r.j.guide.FRONT_VIEW, replay["prompt"])
             self.assertIn(b["composition"], replay["prompt"])
             self.assertNotIn("portrait_view", replay["metadata"])
             self.assertEqual(
@@ -87,6 +91,16 @@ class RemainingJudges(unittest.TestCase):
         self.assertEqual(item["references"], [])
         self.assertIn("first image shows the father", item["prompt"])
         self.assertIn("second shows the mother", item["prompt"])
+
+    def test_expression_preserves_smile_lines(self):
+        normalize = r.j.guide.portrait_expression
+        for old, new in (("slightly parted lips", "closed lips"),
+                         ("a slightly open mouth", "a closed mouth"),
+                         ("a broad smile", "a gentle smile"),
+                         ("wide smile lines", "wide smile lines"),
+                         ("a broad smile line", "a broad smile line")):
+            self.assertEqual(normalize(old), new)
+            self.assertEqual(normalize(new), new)
 
     def test_single_parent_and_no_parent(self):
         b = brief()
