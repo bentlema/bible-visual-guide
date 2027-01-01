@@ -1,5 +1,13 @@
 # Architecture decision register
 
+## Wilderness memories in prayer and song · January 1, 2027
+
+Nehemiah 9 and Psalms 78 and 106 now have 55 more recall links. Seven scene descriptions keep remembered events separate from the present speakers. Preserve the psalms’ order, leave the captain unnamed, and read Heshbon alongside Numbers 21:26. No identity merges or changes to approved cast.
+
+The register now has 1,616 links among 1,452 sections. The reader indexed 3,232 directions. Simulated button navigation, focus and scroll passed in all 110 new directions. The private live scene register has not been deployed.
+
+Diagram review — The existing reader and export consume the same three-field links. No production services, permissions, budgets or queues changed.
+
 ## Judges revision deployment checkpoint · January 1, 2027
 
 All six Judges sheets remained decided on January 1. Live readback matched 29 owner revision requests to their original jobs, claims and final hashes. None had successor job, attempt or decision evidence at preflight. Of those, 21 were independent and eight had parent references. No paid replacement was sent. Keep Samson’s approved v002.
