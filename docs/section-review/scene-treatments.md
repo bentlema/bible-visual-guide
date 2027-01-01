@@ -130,7 +130,7 @@ Of 549 previously unassigned sections, 17 receive cast references with outstandi
 
 ## Maintenance
 
-The [portrait audit](portrait-audit.md) checks every registered book for duplicate, stale or missing ranges. When a section gains a cast, remove its previous treatment in the same change. Include all 66 books, even those with no remaining entries. A treatment is local editorial metadata. The six-field reader export remains unchanged.
+The [portrait audit](portrait-audit.md) checks every registered book for duplicate, stale or missing ranges. When a section gains a cast, remove its previous treatment in the same change. Include all 66 books, even those with no remaining entries. The private schema 1 export retains six fields per scene. Its optional top-level `treatments` object maps each book and exact range to a visual approach. Single verses repeat the endpoint, as in `8:7-7`. The authenticated dashboard can display these labels beside the brief. An older export without this index still shows the unassigned cast message. Regenerate the private export and package it with the reader before expecting a live change.
 
 
 ## New Testament casting notes

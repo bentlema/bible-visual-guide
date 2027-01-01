@@ -270,6 +270,26 @@ def check_job_cast(scenes):
     require(not required, ('Job scene references', sorted(required)))
 
 
+def index_treatments(register, books):
+    """Validate and index one treatment per uncast range for the private reader."""
+    allowed = {"landscape", "map", "sign", "unresolved", "register", "community",
+               "instruction", "ritual", "route", "objects", "poetry", "oracle", "vision", "letter", "quotation"}
+    require(set(register) == set(books), "treatment book coverage mismatch")
+    index = {}
+    for book, groups in register.items():
+        index[book] = {}
+        expected = {f"{chapter}:{start}-{end}" for chapter, start, end, _, cast, _ in books[book]
+                    if not cast}
+        seen = index[book]
+        for group, refs in groups.items():
+            require(group in allowed and isinstance(refs, list) and refs, "invalid treatment")
+            for ref in refs:
+                require(ref in expected and ref not in seen, f"{book} {ref} treatment conflict")
+                seen[ref] = group
+        require(set(seen) == expected, f"{book} missing treatment")
+    return index
+
+
 def audit(pce, inventory, snapshot=None, export=None):
     books = {}
     raw = pce.read_bytes()
@@ -375,8 +395,11 @@ def audit(pce, inventory, snapshot=None, export=None):
     print('Outside this register:', len(chapters) - len(covered), 'chapters,', remaining, 'verses.')
     if export is not None:
         require(snapshot is not None and len(books) == 66, 'export requires full audit')
+        source = json.loads((HERE / 'scene-treatments.json').read_text(encoding='utf8'))
+        treatments = index_treatments(source, books)
         with export.open('x', encoding='utf8') as out:
-            json.dump({'schema': 1, 'books': books}, out, ensure_ascii=False, separators=(',', ':'))
+            json.dump({'schema': 1, 'books': books, 'treatments': treatments}, out,
+                      ensure_ascii=False, separators=(',', ':'))
     return totals
 
 

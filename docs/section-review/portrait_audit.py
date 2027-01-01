@@ -169,23 +169,8 @@ def check_guidance(register, rows, studies, books, pce):
 
 
 def check_treatments(register, books):
-    """Check the explicit review scope without classifying unreviewed books."""
-    allowed = {"landscape", "map", "sign", "unresolved", "register", "community",
-               "instruction", "ritual", "route", "objects", "poetry", "oracle", "vision", "letter", "quotation"}
-    counts = Counter()
-    for book, groups in register.items():
-        require(book in books, "unknown treatment book")
-        expected = {f"{chapter}:{start}-{end}" for chapter, start, end, _, cast, _ in books[book]
-                    if not cast}
-        seen = set()
-        for group, refs in groups.items():
-            require(group in allowed and isinstance(refs, list) and refs, "invalid treatment")
-            for ref in refs:
-                require(ref in expected and ref not in seen, f"{book} {ref} treatment conflict")
-                seen.add(ref)
-            counts[group] += len(refs)
-        require(seen == expected, f"{book} missing treatment")
-    return dict(counts)
+    index = review.index_treatments(register, books)
+    return dict(Counter(mode for ranges in index.values() for mode in ranges.values()))
 
 
 def psalm_headings(lines):
@@ -218,7 +203,8 @@ def run(pce, inventory, snapshot):
         rows = data["characters"]
         selected = approved_people({r["id"]: r for r in rows}, snapshot)
         studies = json.loads((HERE / "family-review.json").read_text(encoding="utf-8"))["proposals"]
-        books = json.loads(export.read_text(encoding="utf-8"))["books"]
+        payload = json.loads(export.read_text(encoding="utf-8"))
+        books = payload["books"]
         summary = summarize(rows, data["questions"], studies, selected,
                             books)
         register = json.loads((HERE / "question-review.json").read_text(encoding="utf-8"))
@@ -231,7 +217,8 @@ def run(pce, inventory, snapshot):
                 "Psalm heading index differs from pinned text")
         summary["psalm_heading_counts"] = {k: len(v) for k, v in headings.items()}
         treatments = json.loads((HERE / "scene-treatments.json").read_text(encoding="utf-8"))
-        require(set(treatments) == set(books), "treatment book coverage mismatch")
+        require(payload.get("treatments") == review.index_treatments(treatments, books),
+                "reader treatment export mismatch")
         summary["scene_treatments"] = check_treatments(treatments, books)
         summary["unassigned_outside_treatment_review"] = (
             totals["unassigned"] - sum(summary["scene_treatments"].values()))
