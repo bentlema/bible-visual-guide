@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Align four Genesis, Exodus and Leviticus drafts with family links · January 1, 2027
+
+[Family insets](section-review/portrait-audit.md#genesis-and-exodus-family-insets) reuse Abraham, Amminadab and Naashon. Distinguish Shem’s brother from his descendants and Uzziel’s three sons from the two carriers. Verified 76 local Guide tests and the Terraform #142 projection with 4,748 visible and 22 held links. No production writes, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Audit visibility of proposed character relationships across dashboard and scene drafts · January 1, 2027
 
 [Dashboard relationship visibility](section-review/portrait-audit.md#dashboard-relationship-visibility) compares the trusted Terraform #141 projection with a local proposal-only expansion. Verified 4,741 visible and 22 held links, one possible, affecting four proposed roles with 13 cast appearances. All 75 Guide tests passed. No roster changes, publication or deployment.
