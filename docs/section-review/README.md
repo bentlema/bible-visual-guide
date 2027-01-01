@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Resurrection and upper room](scene-links.md) expands the register to 311 links. The Acts roster retains the Judas identity hold.
+
 [Hearing and burial comparisons](scene-links.md) expand the register to 270 links across 210 sections.
 
 [Passover and arrest](scene-links.md) brings the register to 208 connections and preserves the distinct accounts of Peter’s denials.

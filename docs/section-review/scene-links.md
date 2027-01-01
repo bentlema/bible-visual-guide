@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 210 reviewed section anchors with 270 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 243 reviewed section anchors with 311 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -64,8 +64,17 @@ Matthew 24, Mark 13 and Luke 21 share the temple prediction, warnings, testimony
 - John 19:36 invites comparison with Exodus 12:46, Numbers 9:12 and Psalm 34:20. Keep these as possible textual connections without choosing an exclusive source. John 19:37 recalls Zechariah 12:10.
 - All four burial accounts name Joseph of Arimathaea. Keep the centurion’s confirmation in Mark and Nicodemus’s spices in John. Compare Matthew 27:63–64 with 17:23 for the third-day expectation without assuming the deputation witnessed that private teaching.
 
+## Resurrection witnesses and the upper room
+
+- Compare Matthew 28:1–7, Mark 16:1–8, Luke 24:1–12 and John 20:1–10 for the discovery of the open tomb. Keep each list of witnesses and messengers local. Mark 16:9–11 and John 20:11–18 describe Mary Magdalene reporting her encounter. Preserve Matthew’s plural encounter separately.
+- Mark 16:12 supplies neither the place nor the names of the two travellers. Leave the comparison with Luke 24:13–35 open. In Luke the two hear the report about Simon on returning to Jerusalem. That report connects to Cephas in 1 Corinthians 15:5. Avoid illustrating an invented meeting between Simon and the two on the road.
+- Luke 24:36–43 and John 20:19–23 describe the evening appearance. Preserve Thomas’s absence in John and his later encounter. Count seven disciples in John 21:2, including the two unnamed companions. Verse 20 recalls the supper question in John 13:21–30.
+- Compare the command to wait in Luke 24:49 and Acts 1:4. Retain the forty days of Acts 1:3 before the ascension. Mark 16:19, Luke 24:50–53 and Acts 1:6–11 offer distinct views. The two men in white belong to Acts. Acts 1:20 draws on Psalms 69:25 and 109:8.
+- Acts 1:13–14 names Peter, James, John, Andrew, Philip, Thomas, Bartholomew, Matthew, James of Alphaeus, Simon Zelotes and Judas associated with James. Luke 6:16 distinguishes the latter from Iscariot. Retain the KJV supplied word “brother” without selecting a James. Matthew 10:3 and Mark 3:18 include Thaddaeus. The list comparison alone does not establish the proposed identification. Keep Matthias’s selection in the following section. [Prayer links](https://github.com/bentlema/terraform/pull/170) use the Acts roster.
+- In 1 Corinthians 15:5–8 preserve “the twelve” as Paul’s wording without assigning twelve portraits. Leave James unspecified. Acts 9:1–9 provides the Damascus encounter, identified as an appearance in Acts 9:17.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 540 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 622 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.

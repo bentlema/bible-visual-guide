@@ -11,6 +11,15 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_acts_upper_room_and_identity_hold(self):
+        lines = (review.HERE / "acts.txt").read_text(encoding="utf8").splitlines()
+        line, = [row for row in lines if row.startswith("1:12-14 ")]
+        self.assertEqual(line.split(" | ")[0].split()[1:], [
+            "PeterMt", "JamesZMt", "JohnZMt", "AndrewMt", "PhilipMt", "ThomasMt",
+            "BartholomewMt", "MatthewMt", "JamesAMt", "SimonMt", "JudasJamesLu", "MaryMt"])
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertEqual(data["scene_reviews"]["acts"]["JudasJamesLu"]["1"], "identity-review")
+
     def test_parallel_cast_keeps_account_specific_identities(self):
         def cast(book, span):
             lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
