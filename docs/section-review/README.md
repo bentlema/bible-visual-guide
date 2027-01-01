@@ -1,5 +1,14 @@
 # Section review through Revelation
 
+## Lamentations and Ezekiel · Editorial checkpoint
+
+[Lamentations](lamentations.txt) has 27 drafts for 154 verses. [Ezekiel](ezekiel.txt) has 173 for 1,273 verses. One new section matches the private portrait projection, 60 carry tracked holds and 139 have no assigned portrait. Combined counts are 188 matches, 1,187 holds and 1,404 without assigned portraits. Prioritize Abraham in Ezekiel 33:23–29. The voice is the inhabitants’ argument, not an appearance in exile. Noah has an approved portrait but the shared brief in 14:12–20 still needs Job and review of the Daniel identification.
+
+* Preserve the changing speakers in Lamentations. Chapter 3 follows groups of three verses. Compare 2 Chronicles 35:25 without assuming that the lament over Josiah identifies the speaker in every poem. Hold the unnamed royal captive in 4:20.
+* Keep the two Jaazaniahs separate in Ezekiel 8:11 and 11:1. Chapter 18 uses illustrative relationships only. Aholah and Aholibah are cities in 23:4. Retain the name David in 34:23–24 and 37:24–25 without automatically selecting the historical portrait. Compare Daniel in Ezekiel 14:14,20 and 28:3 during the Daniel review.
+* Use the [proposed guide study](family-review.json) for continuity in five temple survey drafts after review. Preserve the longer cubit in 40:5, reeds in 42:16–20, the closed outer east gate in 44:1–3 and the inner gate schedule in 46:1–2. Check the four sets of gate names in 48:30–35 separately from the land allocations. These briefs require a measured plan before architectural rendering.
+* The merged dashboard change adds 17 links including all 13 Ezekiel inventory records. No Lamentations-specific portrait was found. Reconcile the proposed guide with the inventory before any production change.
+
 ## Jeremiah · Editorial checkpoint
 
 [197 section drafts](jeremiah.txt) cover 52 chapters. The 612 approved identities do not intersect this cast. The [review register](family-review.json) adds a proposed Hilkiah of Anathoth and two links. Totals across the section review are 187 matches, 1,127 tracked holds and 1,265 drafts with no assigned portrait. Check every match before rendering.
