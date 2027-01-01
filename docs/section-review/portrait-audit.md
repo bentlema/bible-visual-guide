@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 609 have matching tracked cast, 2,171 have holds and 2,054 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 610 have matching tracked cast, 2,171 have holds and 2,053 lack individual tokens. Among held drafts, 1,054 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,054 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,053 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -257,3 +257,11 @@ Numbers 1:5–15 names the representatives. The tally in 1:20–46 moves Gad to 
 **Open question.** Numbers 3:22,28,34 sum to 22,300. Verse 39 states 22,000. Preserve both readings. The text here gives no explicit reason for the difference of 300. Use the stated total in the redemption comparison. The 22,273 firstborn less 22,000 leaves 273. Five shekels each gives 1,365, matching verses 43,46–51. Show a collective handover without individual shares.
 
 Numbers 3:32 places Eleazar over the chiefs. Numbers 4:16 describes his charge of sanctuary materials. Ithamar directs the Gershonite and Merarite loads in 4:28,33. Compare the [oversight and payment links](https://github.com/bentlema/terraform/pull/124). Keep the service counts in 4:36,40,44,48 distinct from the age twenty-five instruction in 8:24. The latter passage describes a change in duties at fifty. Leave any proposed explanation of the starting ages open.
+
+## From the camp to Eshcol
+
+Numbers 11:24–30 places Eldad and Medad in the camp. Avoid adding two extra elders to the stated seventy. The young man reports to Moses and Joshua objects afterward. In 12:11–13 Aaron pleads for Miriam and Moses prays for her. The comparison in 12:14 does not place their father at the tent.
+
+[Delegation links](https://github.com/bentlema/terraform/pull/125) trace the twelve sent in 13:3–17 to the report before Moses and Aaron in 13:25–27. The father studies stay in the introductory register. The two bearers in 13:23 remain unnamed. Keep Caleb’s individual appeal in 13:30 distinct from Joshua and Caleb’s joint appeal in 14:6–9. A reporting link does not assign the adverse verdict to either man. Compare the outcome in 14:36–38.
+
+Deuteronomy 1:37 and 42–43 retain Moses as the speaker. Keep the Amorites and the comparison with bees in 1:44. Numbers 14:45 names Amalekites and Canaanites. Preserve both descriptions at Hormah without merging the groups.
