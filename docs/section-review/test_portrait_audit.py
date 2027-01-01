@@ -829,6 +829,27 @@ class ParallelRegisters(unittest.TestCase):
         self.assertIn("exodus/naashon", self.nu["1:1-19"])
         self.assertIn("exodus/amminadab", self.nu["1:1-19"])
 
+    def test_migration_and_blessing_groups(self):
+        sons = ["genesis/" + n for n in
+                "reuben simeon levi judah zebulun issachar dan gad asher naphtali joseph benjamin".split()]
+        father = ["genesis/jacob"]
+        travellers = [k for k in sons if k != "genesis/joseph"]
+        self.assertCountEqual(self.gen["46:5-7"], father + travellers)
+        self.assertEqual(self.gen["46:26-27"], [])
+        self.assertCountEqual(self.gen["46:31-34"], sons)
+        self.assertFalse(set(travellers).intersection(self.gen["47:1-6"]))
+        self.assertCountEqual(self.ex["1:1-7"][:-1], travellers)
+        self.assertEqual(self.ex["1:1-7"][-1], "genesis/joseph")
+        family = father + ["genesis/joseph", "genesis/manasseh", "genesis/ephraim"]
+        for ref in ("48:1-7", "48:8-14", "48:15-16", "48:17-20"):
+            self.assertCountEqual(self.gen[ref], family, ref)
+        self.assertEqual(self.gen["49:1-2"], father + sons)
+        self.assertEqual(self.gen["49:13-21"], father + sons[4:10])
+        self.assertCountEqual(self.gen["49:27-28"], sons)
+        self.assertCountEqual(self.gen["49:29-33"], father + sons)
+        for ref in ("50:4-14", "50:15-21"):
+            self.assertCountEqual(self.gen[ref], sons, ref)
+
     def test_levite_registers_and_petitions(self):
         register = self.ex["6:14-25"]
         self.assertEqual(register[:12], self.gen["46:8-25"][:12])

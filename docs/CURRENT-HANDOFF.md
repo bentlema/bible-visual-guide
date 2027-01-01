@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Follow Jacob’s household through migration, blessing and burial · January 1, 2027
+
+[Migration review](section-review/portrait-audit.md) adds 90 selected cast appearances across a revision of 16 drafts. Preserve the five unnamed brothers before Pharaoh, the placement of Joseph’s sons and each passage’s headcount. Verified unchanged verse boundaries and outstanding identities in memory. Terraform #164 adds 24 action links. The expanded projection contains 6,516 records. No approval, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Follow Joseph’s brothers through the two grain journeys · January 1, 2027
 
 [Genesis travel groups](section-review/portrait-audit.md) connect 160 additional portrait appearances across 17 drafts in Genesis 42–45. All use existing selected identities. Verified the twelve sons, 66 sibling pairs, unchanged section boundaries and unchanged outstanding sets across 4,834 drafts in memory. Added cast checks for the departures, Simeon’s detention and return, Judah’s appeal and the reunion. No new approvals, renders or deployment.
