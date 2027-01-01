@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace Jeremiah from the first roll to Ramah and Mizpah · January 1, 2027
+
+[Review the dated scenes and parallel accounts](../section-review/scene-links.md#jeremiah-and-the-fall-of-jerusalem). Add Nebuzaradan to two held scenes following [the relationship review](https://github.com/bentlema/terraform/pull/199). Preserve both accounts’ dates and counts. Added 58 links and tested all 2,800 directions in simulation. Checked 6,918 assignments. No approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Follow Hezekiah through the siege, illness and recovery · January 1, 2027
 
 [Hezekiah across three accounts](../section-review/scene-links.md#hezekiah-across-three-accounts) connects Kings, Chronicles and Isaiah with 80 additional links. Correct Isaiah’s return and separate the recovered writer from the illness he recalls. All 2,684 navigation directions passed in simulation. Existing cast and approvals remain unchanged. No rendering or deployment.

@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,262 reviewed section anchors with 1,342 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,300 reviewed section anchors with 1,400 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -269,8 +269,24 @@ Read 2 Kings 18–20, Isaiah 36–39 and 2 Chronicles 29–32 in their own order
 - Isaiah 38:9 identifies the writer as recovered. Keep the sickbed within his recollection. The father teaching children in verse 19 illustrates the song without assigning a named son.
 - Keep Berodachbaladan (2 Kings 20:12) and Merodachbaladan (Isaiah 39:1) in their respective texts. Both send letters and a present. Chronicles gives the ambassadors’ inquiry (32:31). Keep the sending king out of the treasury.
 
+## Jeremiah and the fall of Jerusalem
+
+Follow the sections in reading order. The sequence of chapters does not settle the dates of the scenes.
+
+- Match Jeremiah 45:1 to the fourth-year dictation in 36:1–4. The public fast in 36:9 falls in the fifth year. Keep the adult Jeremiah study for the roll and Baruch’s earlier distress.
+- Use the later ministry study for the imprisonment under Zedekiah. Jeremiah 39:15 returns to confinement after the transfer has been narrated. Connect Ebedmelech’s reassurance to the rescue in 38:7–13 without staging another rescue.
+- [Nebuzaradan’s orders and release of Jeremiah](https://github.com/bentlema/terraform/pull/199) distinguish the court transfer in 39:11–14 from Ramah in 40:1–6. Leave the route between them open. Gedaliah receives Jeremiah at Mizpah. He does not remove the chains.
+
+| Detail | 2 Kings 25 | Jeremiah 52 |
+|---|---|---|
+| Nebuzaradan arrives, fifth month | Seventh day (v. 8) | Tenth day (v. 12) |
+| Men in or near the king’s presence | Five (v. 19) | Seven (v. 25) |
+| Jehoiachin released, twelfth month | Twenty-seventh day (v. 27) | Twenty-fifth day (v. 31) |
+
+Preserve each account’s details in its own scene. These differences alone do not justify duplicate people or an invented timetable.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,684 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,800 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
