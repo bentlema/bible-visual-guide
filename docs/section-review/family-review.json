@@ -2571,6 +2571,50 @@
       ],
       "decision": "Naomi directs each woman to her mother’s house. Keep Orpah’s mother distinct as an unnamed reference, without staging her arrival.",
       "prompt": "Mature woman with dark eyes, a grey-streaked braid beneath a brown veil and a sand-coloured tunic. Single fully clothed reference, frontal eye-level head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Features and age are illustrative."
+    },
+    {
+      "id": "ezekiel/prince-of-tyrus-oracle",
+      "name": "Prince of Tyrus in the oracle",
+      "stage": "identity-review",
+      "evidence": [
+        "Ezekiel 28:2-10",
+        "Ezekiel 28:11-19"
+      ],
+      "reconciles": [
+        "question/ezekiel-the-prince-of-tyrus"
+      ],
+      "decision": "Keep the prince in 28:2–10 distinct in staging from the lament in 28:11–19. Do not transfer the cherub imagery to a named ruler. Facial design and dress are illustrative choices only. Retain the identity hold.",
+      "prompt": "An adult maritime ruler with a long narrow face, strong brows, a straight nose and a closely trimmed dark beard. A finely woven blue mantle with a narrow bronze border signals the wealth of trade. Raised chin and a level gaze. No wings, precious-stone covering or divine attributes. One fully clothed frontal head-and-shoulders study, direct eye contact. Rich transparent watercolor over engraved ink, warm ivory paper, no lettering."
+    },
+    {
+      "id": "ezekiel/pharaoh-river-oracle",
+      "name": "Pharaoh in the river oracle",
+      "stage": "identity-review",
+      "evidence": [
+        "Ezekiel 29:1-7",
+        "Jeremiah 44:30"
+      ],
+      "reconciles": [
+        "question/ezekiel-the-pharaoh-addressed-in-ezekiels-oracle-against-egypt"
+      ],
+      "decision": "Jeremiah 44:30 names Pharaohhophra. The dated oracle does not name him. Retain the title. Facial design and dress are illustrative choices only. Retain the identity hold.",
+      "prompt": "An unnamed adult Egyptian king, broad cheekbones, dark watchful eyes and clean-shaven jaw. White linen over both shoulders with a restrained faience collar. Hold his gaze steady and self-assured. No cartouche, animal features, named royal likeness or modern symbols. One fully clothed frontal head-and-shoulders study, direct eye contact. Rich transparent watercolor over engraved ink, warm ivory paper, no lettering."
+    },
+    {
+      "id": "ezekiel/gog-of-magog-oracle",
+      "name": "Gog of the land of Magog",
+      "stage": "identity-review",
+      "evidence": [
+        "Ezekiel 38:2-4",
+        "Ezekiel 38:10-16",
+        "Ezekiel 39:1-5",
+        "1 Chronicles 5:4"
+      ],
+      "reconciles": [
+        "question/ezekiel-gog-of-the-land-of-magog"
+      ],
+      "decision": "Keep Gog of Magog distinct from the descendant of Joel in 1 Chronicles 5:4. Do not infer a modern identity. Facial design and dress are illustrative choices only. Retain the identity hold.",
+      "prompt": "A mature commander with a broad forehead, slightly uneven brows, weathered cheeks and short beard threaded with grey. Use a dark ochre mantle fastened at one shoulder with an undecorated clasp. Concentrated expression. No modern uniform, flag, heraldry or supernatural features. One fully clothed frontal head-and-shoulders study, direct eye contact. Rich transparent watercolor over engraved ink, warm ivory paper, no lettering."
     }
   ],
   "people": {
@@ -4428,7 +4472,10 @@
     "NumbersEviKingOfMidianRoster": "numbers/evi-king-of-midian",
     "NumbersRekemKingOfMidianRoster": "numbers/rekem-king-of-midian",
     "NumbersHurKingOfMidianRoster": "numbers/hur-king-of-midian",
-    "NumbersRebaKingOfMidianRoster": "numbers/reba-king-of-midian"
+    "NumbersRebaKingOfMidianRoster": "numbers/reba-king-of-midian",
+    "TyrusPrinceEz": "ezekiel/prince-of-tyrus-oracle",
+    "RiverPharaohEz": "ezekiel/pharaoh-river-oracle",
+    "GogMagogEz": "ezekiel/gog-of-magog-oracle"
   },
   "columns": [
     "subject",
@@ -6190,6 +6237,15 @@
       },
       "Ezekiel": {
         "40-48": "later-vision"
+      },
+      "TyrusPrinceEz": {
+        "28": "identity-review"
+      },
+      "RiverPharaohEz": {
+        "29": "identity-review"
+      },
+      "GogMagogEz": {
+        "38-39": "identity-review"
       }
     },
     "daniel": {

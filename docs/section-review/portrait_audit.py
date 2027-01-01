@@ -171,7 +171,7 @@ def check_guidance(register, rows, studies, books, pce):
 def check_treatments(register, books):
     """Check the explicit review scope without classifying unreviewed books."""
     allowed = {"landscape", "map", "sign", "unresolved", "register", "community",
-               "instruction", "ritual", "route", "objects", "poetry"}
+               "instruction", "ritual", "route", "objects", "poetry", "oracle", "vision"}
     counts = Counter()
     for book, groups in register.items():
         require(book in books, "unknown treatment book")
