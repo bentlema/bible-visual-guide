@@ -684,7 +684,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 532 scene connections separately from the 6,570 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 587 scene connections separately from the 6,579 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 
@@ -693,6 +693,8 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 ```sh
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
+
+[Romans greetings](https://github.com/bentlema/terraform/pull/176) brings the graph to 6,576 file-based and three built-in links. Seven of the nine additions use proposal endpoints. They remain outside the visible roster until the corresponding entries exist. Leave the four studies offscreen. The two other links concern Paul quoting Moses and speaking about Elijah.
 
 [Custody and hearings](https://github.com/bentlema/terraform/pull/175) brings the graph to 6,567 file-based links plus three built-in links. Adding Lysias to Acts 23:6–11 makes two outstanding people in that section. Paul’s mature-ministry hold already excluded it from the single-primary shortlist.
 

@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace Romans quotations and preserve four unresolved greetings · January 1, 2027
+
+[Romans comparisons](../section-review/romans-comparisons.md) document 55 additional links and the identity decisions. Nine briefs revised with unchanged cast holds. [Graph evidence](https://github.com/bentlema/terraform/pull/176) keeps the four local roles provisional. All 1,174 directions passed simulated navigation. No approval, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Complete the reading path from Miletus to Rome · January 1, 2027
 
 [Acts 21–28](../section-review/scene-links.md) adds 46 links and refines nine briefs. Lysias now appears in Acts 23:10. [Custody evidence](https://github.com/bentlema/terraform/pull/175) separates hearings and guards. All 1,064 directions passed simulated checks. No approval, rendering or deployment.
