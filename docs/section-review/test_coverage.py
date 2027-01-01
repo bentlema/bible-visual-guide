@@ -11,6 +11,26 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_parallel_cast_keeps_account_specific_identities(self):
+        def cast(book, span):
+            lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            matches = [line.split(" | ")[0].split()[1:] for line in lines
+                       if line.startswith(span + " ")]
+            self.assertEqual(len(matches), 1)
+            return set(matches[0])
+
+        servants = {"FirstServantMr", "SecondServantMr", "ThirdServantMr"}
+        for book, span in (("matthew", "21:33-46"), ("mark", "12:1-12"), ("luke", "20:9-19")):
+            roles = cast(book, span)
+            self.assertTrue({"VineyardOwnerMt", "HeirMt"} <= roles)
+            if book == "mark":
+                self.assertTrue(servants <= roles)
+            else:
+                self.assertTrue(servants.isdisjoint(roles))
+        self.assertIn("BartimaeusMr", cast("mark", "10:46-52"))
+        self.assertNotIn("BartimaeusMr", cast("matthew", "20:29-34"))
+        self.assertNotIn("BartimaeusMr", cast("luke", "18:35-43"))
+
     def test_scene_links_use_real_sections_and_distinct_pairs(self):
         books = {}
         for book in review.CODES:

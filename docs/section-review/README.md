@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Jerusalem and the temple](scene-links.md) extends the register to 151 connections and documents cross-account casting limits.
+
 [Gospel comparisons](scene-links.md) expand the register to 85 connections and record the casting evidence for Matthew 17.
 
 [Related passages](scene-links.md) documents the first 44 connections, evidence and compatible dashboard reader.
