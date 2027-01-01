@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review unnamed Acts households and parallel Chronicles registers · January 1, 2027
+
+[Family review](../section-review/portrait-audit.md#unnamed-groups-and-repeated-names) preserves study numbering and keeps repeated names under review. Checked eleven scene edits against the corrected #224 branch with no cast or range changes. Terraform #155–157 add 145 sibling links. In-memory verification shows 6,252 visible and 22 held links. GitHub CI provides Python validation while the executor is offline. No approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Clarify royal household names and service roles in eleven scenes · January 1, 2027
 
 [Royal households and public offices](../section-review/portrait-audit.md#royal-households-and-public-offices) compares the Samuel, Kings and Chronicles registers. Checked all eleven edits in memory against prior cast and verse fields. Terraform #154 adds 207 sibling links. Saved roster comparison gives 6,107 visible and 22 held. GitHub CI provides Python validation while the executor remains offline. No approvals, rendering or deployment.

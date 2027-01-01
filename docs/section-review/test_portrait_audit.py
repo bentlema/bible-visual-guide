@@ -253,6 +253,7 @@ class ParallelRegisters(unittest.TestCase):
         self.luke = read("luke")
         self.matthew = read("matthew")
         self.mark = read("mark")
+        self.acts = read("acts")
         self.john = read("john")
         self.daniel = read("daniel")
         self.ru = read("ruth")
@@ -711,6 +712,15 @@ class ParallelRegisters(unittest.TestCase):
             self.assertNotIn("genesis/korah-eliphaz-list", register)
             self.assertNotIn("genesis/timna", register)
             self.assertIn("genesis/amalek", register)
+
+    def test_numbered_acts_roles_and_offscreen_sons(self):
+        for ref, prefix, count in [("19:13-20", "acts/son-of-sceva-study-", 7),
+                                   ("21:7-16", "acts/daughter-of-philip-the-evangelist-study-", 4)]:
+            roles = [key for key in self.acts[ref] if key.startswith(prefix)]
+            self.assertCountEqual(roles, [prefix + str(i + 1) for i in range(count)])
+        self.assertNotIn("acts/sceva-father-of-seven-sons", self.acts["19:13-20"])
+        for name in ("alexander", "rufus"):
+            self.assertNotIn("mark/" + name + "-son-of-simon-of-cyrene", self.mark["15:16-21"])
 
     def test_second_census_register_totals(self):
         import re
