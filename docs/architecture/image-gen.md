@@ -1,5 +1,17 @@
 # A queue for each step of image production
 
+## Reconcile proposed reader links and 2 Samuel family evidence · January 1, 2027
+
+[Relationship comparison](../section-review/relationship-reconciliation.md) maps 70 of 166 proposals to reader source. The other 96 depend on 54 proposed IDs absent from the private roster. [2 Samuel review](../section-review/2-samuel-review.md) covers chapters 1–4 and checks 179 intake anchors and 41 proposed family references across the book. Next guard the portrait compiler against unresolved paternal references for Ittai, Adino, Paarai and Bani, then continue 5–24. Do not promote these matches to production. No prompt, media, ledger or deployment changes.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
+## Review all 35 held portrait identities against KJV parallels · January 1, 2027
+
+[Identity review](../section-review/identity-holds.md) reconciles 35 absent frontal prompts to 35 held inventory rows. Verified the other 3,387 SHA-256 digests in the private snapshot. Eight held identities affect eleven distinct cast assignments by section. The eldest servant alone touches five. Twelve records may represent peoples. Keep the alternatives open, preserve existing IDs and do not invent likenesses. Added repeatable reporting for held and unheld gaps and deduplicated section impact. All review citations checked for valid verse bounds. The private export and dashboard code merged, live rollout and Python/browser verification pending. No production changes.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Export validated scene metadata for the private reader · January 1, 2027
 
 The complete 66-book draft register merged in PR 136. [Reader PR 68](https://github.com/bentlema/terraform/pull/68) adds an owner-only scene browser on the existing inventory endpoint. The optional Guide export includes book, verse ranges, editorial text, assigned IDs and age holds. It excludes raw inventory, media, credentials, prompt text and storage locations. Rebuild the private package for editorial changes. Primary availability comes from live inventory when deployed. In-memory check found 13 Samson assignments across the canon, including his infant hold. Python execution, browser checks and live release pending. No production or approval changes.
