@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Compare Passover, Gethsemane and the palace courtyard · January 1, 2027
+
+[Passover comparisons](../section-review/scene-links.md) add 57 links across the accounts and refine eight briefs. All 416 navigation directions passed simulated checks. [John 18 graph evidence](https://github.com/bentlema/terraform/pull/168) adds four person links without assigning the anonymous disciple a name. Cast holds unchanged. No approval, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace the Jerusalem accounts and distinguish vineyard roles · January 1, 2027
 
 [Jerusalem comparisons](../section-review/scene-links.md) add 66 links. Luke 20 shares the owner and heir while keeping servant identities open. Regression checks cover the vineyard and Jericho. Recounted 668 single-person candidates including 205 awaiting Jesus alone. All 302 directions passed simulated button checks. No render, approval or deployment.
