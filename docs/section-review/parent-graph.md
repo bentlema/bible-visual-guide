@@ -13,7 +13,24 @@ For each of 363 proposed references in the six intake files, compare the exact p
 | Possible parent | 2 | Withhold both proposed likenesses, for Jeshua and Jaasiel. |
 | No exact pair | 19 | Review below. Alias and narrative cases do not require an additional historical parent. |
 
-## Exact pairs absent from the source
+## Reconciliation after reader PRs [70](https://github.com/bentlema/terraform/pull/70) and [71](https://github.com/bentlema/terraform/pull/71)
+
+This second comparison applies the corrected Jeshua ID for Nehemiah 12:10 and follows the recorded Joiakim alias from 12:26 to 12:10. It counts proposed references, including both Joiakim anchors. It does not merge people or change the first snapshot.
+
+| Relationship after reconciliation | Input references | Editorial handling |
+|---|---:|---|
+| Recorded parent | 324 | Includes the explicit Jerubbesheth wording and the two Joiakim anchors. |
+| Reported parent | 3 | Preserve attribution. |
+| Father in an example | 10 | The two Tekoah sons remain in the narrated account. |
+| Possible parent | 7 | Cases 36–42. Exclude the proposed likeness. |
+| Father of record | 10 | Preserve the formula without inheriting physical features. |
+| No corresponding edge | 9 | Withhold the proposed father. |
+
+The seven possible matches, ten formulas and nine unmatched references account for all 26 paternal exclusions. The nine unmatched pairs are deliberate. Four involve disputed warrior identities in 2 Samuel 23. For Azmaveth, Jehonathan and Ezri, 1 Chronicles 27:25–26 names fathers without connecting them to the earlier genealogies. Ezra 8:11 repeats Bebai in a group designation and a father formula. Nehemiah 13:13 names Zaccur’s father Mattaniah, while 10:12 provides no such identifier. Keep those names in the evidence without joining the proposed endpoints.
+
+The reader now contains 4,417 expanded passage links, including 42 review cases. These figures describe the repository source before inventory filtering. Deployment and private prompt reconciliation remain separate.
+
+## Exact pairs absent from the original snapshot
 
 | Child | Proposed parent | Verse | Finding |
 |---|---|---|---|

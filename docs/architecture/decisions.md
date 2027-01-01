@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Verify all 26 paternal exclusions against the full portrait register · January 1, 2027
+
+[Reconciled parent comparison](../section-review/parent-graph.md) applies reader PRs 70 and 71 and the corrected Joiakim reference. Seven uncertain identifications, ten father formulas and nine unsupported matches remain outside paternal inheritance. Full edition regression checks the 26 IDs, review reasons, omitted parent and stage references, and both priestly Joiakim anchors. Preserve all original records. Continue contextual review in 1 Kings.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile proposed portrait parents with the reader graph · January 1, 2027
 
 [Exact parent comparison](../section-review/parent-graph.md) accounts for all 363 intake pairs against Terraform PR 69. Withhold 19 additional paternal references, including ten father-of-record entries and Jaasiel’s proposed link to the commander. Correct Joiakim’s father reference using Nehemiah 12:26. Check both raw and corrected graphs, retain independent maternal references and preserve concurrent review questions. Keep the private inventory unchanged pending separate reconciliation.
