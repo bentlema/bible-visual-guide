@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Question findings](question-findings.md) covers all 180 cases. Primary verse checks do not settle disputed identifications.
+
 [Lineage decisions](lineage-decisions.md) and [identity decisions](identity-decisions.md) cover 55 questions. The updated register has 73 questions linked to studies.
 
 [Stage and question review](stage-question-review.md) records six additional treatments, the revised 650-section shortlist and all 180 question routes.

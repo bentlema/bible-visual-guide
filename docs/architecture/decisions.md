@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Complete written findings for all 180 inventory questions · January 1, 2027
+
+[Question findings](../section-review/question-findings.md) adds 125 findings. All 180 primary anchors passed the pinned KJV audit and 19 local tests passed. Keep conditional studies separate from confirmed identities. No new portrait approvals or deployment. Next compare roster references with unassigned sections.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Document 28 lineage and 27 identity findings with KJV parallels · January 1, 2027
 
 [Lineage decisions](../section-review/lineage-decisions.md) and [identity decisions](../section-review/identity-decisions.md) preserve 55 findings in the question register. Six conditional studies support five proposed parent links. Dashboard #97 expands Achsah and Shealtiel citations. Continue with the remaining 125 questions lacking a structured finding. No new approval, automatic ancestry or deployment.

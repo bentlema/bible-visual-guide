@@ -1,9 +1,20 @@
 """Synthetic cases for the private roster audit."""
 import unittest
-from portrait_audit import check_routes, summarize
+from unittest.mock import Mock
+from portrait_audit import check_findings, check_routes, summarize
 
 
 class PortraitAuditTests(unittest.TestCase):
+    def test_findings(self):
+        pce = Mock()
+        pce.read_bytes.return_value = b"Ge 1:1 text\n"
+        row = dict(id="question/a", anchor="Genesis 1:1", finding="Keep distinct.")
+        self.assertEqual(check_findings([row, dict(row, id="question/b")], pce), 2)
+        for changes in ({}, {"finding": "  "}, {"anchor": "Genesis 1:2"}, {"finding": None}):
+            other = dict(row, id="question/b") if changes else row
+            with self.subTest(changes=changes), self.assertRaises(ValueError):
+                check_findings([row, dict(other, **changes)], pce)
+
     def run_counts(self, scenes):
         rows = [{"id": k, "frontal": {"prompt_sha256": k}} for k in ("a", "b")]
         rows.append({"id": "c", "frontal": None})
