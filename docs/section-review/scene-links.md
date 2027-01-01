@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,300 reviewed section anchors with 1,400 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,344 reviewed section anchors with 1,466 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -285,8 +285,18 @@ Follow the sections in reading order. The sequence of chapters does not settle t
 
 Preserve each account’s details in its own scene. These differences alone do not justify duplicate people or an invented timetable.
 
+## Judges and Hebrews 11
+
+Follow all 15 sections from Judges 13 through 16. The family’s opening landscape between Zorah and Eshtaol returns at the burial. The twenty years in Judges 15:20 and 16:31 describe the same judgeship. Avoid doubling the span.
+
+- Compare the uncut hair in Numbers 6:5 with Judges 13:5. Keep Samson’s calling from the womb distinct from the general vow and its conclusion. Keep the mother’s instructions in her own scenes.
+- The cords in Judges 15:13–14 give way at Lehi. Delilah uses new ropes in 16:11–12. The two scenes need different props. Her three tests precede the disclosure about the razor.
+- The December snapshot matches the tracked cast in eight sections. The newborn study holds one, the Timnite wife holds four and the captive treatment holds two. Check the messenger separately before illustrating chapter 13. A cast match alone does not authorize production.
+
+Hebrews 11:32 leads back to four judges. Keep the reading order and KJV spellings. Judges 5 retells the conflict in song. Judges 7:1 identifies Jerubbaal as Gideon. Leave the examples following the names in Hebrews without individual labels. [Nine interactions](https://github.com/bentlema/terraform/pull/200) include Phurah accompanying Gideon, Jether receiving a command he does not carry out, and the request for two months by Jephthah’s daughter.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,800 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,932 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
