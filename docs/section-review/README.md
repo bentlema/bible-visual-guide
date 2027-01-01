@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Genesis sibling review](portrait-audit.md#genesis-sibling-review) documents nine groups and six revised scenes. Local visibility is 5,528 of 5,550 after Terraform #150. Review the 534 remaining shared-citation candidates before adding links.
+
 [Household review](portrait-audit.md) covers six drafts. Local visibility is 5,263 of 5,285 after Terraform #148 and #149. Review the 650 shared-citation candidates first, preserving unresolved group and individual distinctions.
 
 [Benjamin’s registers](portrait-audit.md) compare the family lists without assigning disputed faces. Terraform #147 adds 73 links. Local visibility is 4,899 of 4,921. Repeat the sibling review after changes to the relationship graph.

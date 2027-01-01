@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Reconcile nine Genesis sibling groups and six scene drafts · January 1, 2027
+
+[Genesis sibling review](../section-review/portrait-audit.md#genesis-sibling-review) preserves separate maternal branches and adds four approved portrait references. Terraform #150 records 265 sibling pairs. The offline projection found 997 sibling or twin pairs without duplicates or parent-chain conflicts. Verified 82 Guide tests and 83 relationship tests. No approvals, renders or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Asherite and Benjaminite households, Heman’s sons and the Esther register · January 1, 2027
 
 [Household review](../section-review/portrait-audit.md) revises six scenes. Terraform #148 and #149 add 364 sibling links. The projection audit checks 732 sibling and twin pairs and identifies 1,384 additional pairs for editorial review, including 650 with identical parent evidence. Verified 82 Guide tests and 82 dashboard tests. No new portrait approvals, charges or deployment.
