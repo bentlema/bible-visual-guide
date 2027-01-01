@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Nehemiah review](nehemiah-review.md) covers the wall crew, census and treasury, with the two Hashabiah occurrences kept apart.
+
 [Ezra review](ezra-review.md) maps sixteen ancestors, compares the return lists and retains the Ahava identity question.
 
 [2 Chronicles review](2-chronicles-review.md) separates the Tyrian roles, compares the two prophetic missions and records the Mattaniah, Michaiah and Uriel proposals.

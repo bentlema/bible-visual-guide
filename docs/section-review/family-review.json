@@ -1356,6 +1356,36 @@
       ],
       "decision": "A comparison study only. Retain Maachah as a candidate for the same woman. No second mother, independent production identity or biological inference.",
       "prompt": "An adult woman with brown eyes, a softly squared jaw and a loosely draped ochre veil over dark hair. Muted indigo mantle above a high linen neckline. A composed expression without royal insignia. One fully clothed subject in an eye-level frontal head-and-shoulders portrait with direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. Plain background without text. Age, features and dress are artistic choices."
+    },
+    {
+      "id": "nehemiah/colhozeh-in-maaseiahs-line",
+      "name": "Colhozeh in the family of Maaseiah",
+      "stage": "adult",
+      "evidence": [
+        "Nehemiah 11:5"
+      ],
+      "decision": "The fountain gate account names Shallun’s father. The census gives Baruch and Hazaiah on either side of Colhozeh. Keep the comparison open without inferring that Shallun and Baruch are brothers.",
+      "prompt": "An adult man with a compact face, dark curls thinning above the temples, grey in a short beard and a rust-brown mantle over cream linen. A single fully clothed subject with a calm expression, looking directly into the camera in an eye-level frontal head-and-shoulders study. Rich watercolor over delicate engraved ink, warm ivory background, no text. All unstated features, clothing and age are artistic choices."
+    },
+    {
+      "id": "nehemiah/hashabiah-son-of-bunni",
+      "name": "Hashabiah son of Bunni",
+      "stage": "adult",
+      "evidence": [
+        "Nehemiah 11:15"
+      ],
+      "decision": "Bunni is named in Nehemiah. Compare Azrikam and Hasshub in 1 Chronicles 9:14. Do not inherit the face of the son of Jeduthun.",
+      "prompt": "A mature man with an elongated jaw, arched brows and a softly greying beard. Plain flax tunic with muted blue woven trim. No instrument or insignia. A single fully clothed subject with a calm expression, looking directly into the camera in an eye-level frontal head-and-shoulders study. Rich watercolor over delicate engraved ink, warm ivory background, no text. All unstated features, clothing and age are artistic choices."
+    },
+    {
+      "id": "nehemiah/zaccur-son-of-mattaniah",
+      "name": "Zaccur son of Mattaniah",
+      "stage": "adult",
+      "evidence": [
+        "Nehemiah 13:13"
+      ],
+      "decision": "The seal list does not name Zaccur’s father. Keep this as a treasury genealogy study pending adjudication, without merging the signatory.",
+      "prompt": "An adult man with prominent cheekbones, an even brow, closely curled hair and a rounded beard. An olive wool wrap at the shoulders. No official seal or treasury props. A single fully clothed subject with a calm expression, looking directly into the camera in an eye-level frontal head-and-shoulders study. Rich watercolor over delicate engraved ink, warm ivory background, no text. All unstated features, clothing and age are artistic choices."
     }
   ],
   "people": {
@@ -2733,7 +2763,18 @@
     "ShomerKings": "2-kings/shomer-2-kings-12-21",
     "MattaniahAsaph": "2-chronicles/mattaniah-in-jahaziels-line",
     "UrielGibeah": "2-chronicles/uriel-of-gibeah",
-    "MichaiahGibeah": "2-chronicles/michaiah-daughter-of-uriel"
+    "MichaiahGibeah": "2-chronicles/michaiah-daughter-of-uriel",
+    "ColhozehGate": "nehemiah/colhozeh",
+    "BaruchLine": "nehemiah/baruch-nehemiah-11-5",
+    "HazaiahLine": "nehemiah/hazaiah",
+    "BunniLine": "nehemiah/bunni-nehemiah-11-15",
+    "HashabiahMusic": "1-chronicles/hashabiah-1-chronicles-25-3",
+    "AzrikamLine": "1-chronicles/azrikam-1-chronicles-9-14",
+    "ZaccurSeal": "nehemiah/zaccur-nehemiah-10-12",
+    "MattaniahTreasury": "nehemiah/mattaniah-nehemiah-13-13",
+    "ColhozehLine": "nehemiah/colhozeh-in-maaseiahs-line",
+    "HashabiahLine": "nehemiah/hashabiah-son-of-bunni",
+    "ZaccurTreasury": "nehemiah/zaccur-son-of-mattaniah"
   },
   "columns": [
     "subject",
@@ -3809,6 +3850,42 @@
       "reported_parent_of",
       "Abijam",
       "2 Chronicles 13:2"
+    ],
+    [
+      "HazaiahLine",
+      "parent_of",
+      "ColhozehLine",
+      "Nehemiah 11:5"
+    ],
+    [
+      "ColhozehLine",
+      "parent_of",
+      "BaruchLine",
+      "Nehemiah 11:5"
+    ],
+    [
+      "BunniLine",
+      "parent_of",
+      "HashabiahLine",
+      "Nehemiah 11:15"
+    ],
+    [
+      "HashabiahLine",
+      "parent_of",
+      "AzrikamLine",
+      "Nehemiah 11:15"
+    ],
+    [
+      "MattaniahTreasury",
+      "parent_of",
+      "ZaccurTreasury",
+      "Nehemiah 13:13"
+    ],
+    [
+      "ZaccurTreasury",
+      "parent_of",
+      "HananTreasury",
+      "Nehemiah 13:13"
     ]
   ],
   "scene_reviews": {
@@ -4646,6 +4723,42 @@
       ],
       "action": "hold",
       "reason": "The same king, paired conspirators and Jehozabad support comparing Shomer with Shimrith. Preserve both names without adding a second parent or a new face."
+    },
+    {
+      "person": "ColhozehGate",
+      "candidate": "ColhozehLine",
+      "keep": [
+        "Nehemiah 3:15"
+      ],
+      "review": [
+        "Nehemiah 11:5"
+      ],
+      "action": "hold",
+      "reason": "The fountain gate account names Shallun’s father. The census gives Baruch and Hazaiah on either side of Colhozeh. Keep the comparison open without inferring that Shallun and Baruch are brothers."
+    },
+    {
+      "person": "HashabiahMusic",
+      "candidate": "HashabiahLine",
+      "keep": [
+        "1 Chronicles 25:3"
+      ],
+      "review": [
+        "Nehemiah 11:15"
+      ],
+      "action": "hold",
+      "reason": "Bunni is named in Nehemiah. Compare Azrikam and Hasshub in 1 Chronicles 9:14. Do not inherit the face of the son of Jeduthun."
+    },
+    {
+      "person": "ZaccurSeal",
+      "candidate": "ZaccurTreasury",
+      "keep": [
+        "Nehemiah 10:12"
+      ],
+      "review": [
+        "Nehemiah 13:13"
+      ],
+      "action": "hold",
+      "reason": "The seal list does not name Zaccur’s father. Keep this as a treasury genealogy study pending adjudication, without merging the signatory."
     }
   ]
 }

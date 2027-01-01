@@ -489,7 +489,14 @@ class CompleteEditionTests(unittest.TestCase):
             self.assertIn("ezra", self.people[key]["lookup_books"])
         for key, ref in bible.EXCLUDED_ANCHORS.items():
             name = ref.replace("Ezr ", "Ezra ").replace("2Ch ", "2 Chronicles ")
+            name = name.replace("Ne ", "Nehemiah ")
             self.assertNotIn(name, self.people[key]["anchors"])
+
+    def test_hashabiah_not_assigned_to_bunnis_household(self):
+        musician = self.people["1-chronicles/hashabiah-1-chronicles-25-3"]
+        self.assertIn("1 Chronicles 25:3", musician["anchors"])
+        self.assertNotIn("Nehemiah 11:15", musician["anchors"])
+        self.assertNotIn("nehemiah", musician["lookup_books"])
 
     def test_dependencies_and_cross_book_age_continuity(self):
         solomon = self.people["2-samuel/solomon-son-of-david"]["frontal"]
