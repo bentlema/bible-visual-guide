@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,005 reviewed section anchors with 2,638 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,021 reviewed section anchors with 2,663 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -579,3 +579,9 @@ Only Luke names Peter and John as the disciples sent ahead. Preserve the cup div
 Compare Luke 22:35 with the mission of the Twelve in Luke 9 and the wording about purse, scrip and shoes in Luke 10. These links do not identify the Twelve with the seventy.
 
 [Graph #239](https://github.com/bentlema/terraform/pull/239) merged. Live deployment remains unverified. Checked 31,102 verse addresses across 4,834 sections and all 2,638 link pairs for duplicates and missing endpoints. Added 15 links. Local reader interaction tests unavailable during executor outage. No approval or rendering changes.
+
+## The farewell discourse and prayer in John
+
+Follow the questions from Thomas, Philip and Judas distinguished from Iscariot. John 14:31 records a call to rise. John 18:1 records the crossing of Cedron. Leave the location of the intervening discourse unspecified. Compare the wording about hatred without cause in both Psalms 35 and 69 without selecting an exclusive source.
+
+[Graph #240](https://github.com/bentlema/terraform/pull/240) merged. Live deployment remains unverified. Checked 31,102 verse addresses across 4,834 sections and all 2,663 link pairs for duplicates and missing endpoints. Added 25 links. Three speaker checks passed in memory. Local reader interaction tests unavailable during executor outage. No approval or rendering changes.
