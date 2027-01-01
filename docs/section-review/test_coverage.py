@@ -419,6 +419,12 @@ class CanonTests(unittest.TestCase):
         }.items():
             for target in targets:
                 self.assertIn([source, "parallel", target], links)
+        esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
+        for earlier, later in zip(esther, esther[1:]):
+            self.assertIn([later, "continues", earlier], links)
+        for source, targets in {"2:15-18":["1:9-12","2:5-7"],"4:5-9":["3:12-15"],"6:1-3":["2:19-23"],"7:9-10":["2:19-23"],"8:1-2":["3:7-11","2:5-7"],"8:3-8":["3:12-15"],"9:1-5":["8:9-14","3:12-15"],"9:20-28":["3:7-11","7:9-10","9:11-15"],"9:29-32":["2:15-18"]}.items():
+            for target in targets:
+                self.assertIn(["Esther " + source, "recalls", "Esther " + target], links)
         ruth = ["Ruth 1:1-2","Ruth 1:3-5","Ruth 1:6-10","Ruth 1:11-14","Ruth 1:15-18","Ruth 1:19-22","Ruth 2:1-3","Ruth 2:4-7","Ruth 2:8-13","Ruth 2:14-16","Ruth 2:17-20","Ruth 2:21-23","Ruth 3:1-5","Ruth 3:6-9","Ruth 3:10-13","Ruth 3:14-18","Ruth 4:1-4","Ruth 4:5-8","Ruth 4:9-12","Ruth 4:13-17","Ruth 4:18-22"]
         for earlier, later in zip(ruth, ruth[1:]):
             self.assertIn([later, "continues", earlier], links)
