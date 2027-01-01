@@ -444,6 +444,25 @@ All 15 previously unassigned Judges sections were reviewed. Ten retain group, ma
 - Judges 17:5 distinguishes Micah’s son from the Levite hired in 17:7–12. The young man’s voice and employment in 18:3–4 link him to that household. Verses 18–20 and 27 follow the departing priest. The sequence suggests Jonathan in 18:30, but the earlier account supplies no name. Keep Jonathan, Gershom and Manasseh as KJV lettering. Do not assign the proposed portrait to Jonathan, identify his ancestors with another household, or reuse the traveller from 19:1. The historical caption for Dan in 18:29 does not equate Laish and Leshem automatically.
 - Judges 20:28 identifies Phinehas through Eleazar and Aaron. Keep both ancestors in the margin. Verse 35 reports 25,100 and verses 44–46 give 18,000 plus 5,000 plus 2,000 and a total of 25,000. Retain the difference for review without adding the accounts together or supplying a cause. Verse 47 gives 600 survivors. Judges 21:12–14 records 400 brought to Shiloh. Use no invented personal pairings.
 
+## Dashboard relationship visibility
+
+Run the optional [projection audit](projection_audit.py) with the same three private inputs as the portrait audit. Set PYTHONPATH to the trusted Terraform checkout’s aws/portrait-dashboard directory. This executes that checkout’s relationships module locally. Use a clean shell and keep all three inputs outside Git. Only aggregate counts are printed.
+
+```sh
+PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
+```
+
+[Dashboard source at merge](https://github.com/bentlema/terraform/commit/1066da6aee98a1cf0e5e1f8960c1ff352cf9a064) projects 4,741 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 4,760 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
+
+| Proposed role | Additional links | Cast sections | Editorial decision |
+|---|---:|---:|---|
+| Beloved disciple | 9 | 4 | John 13:23–26, 19:26–27, 20:2–8 and 21:20–24 follow the unnamed witness. In 21:7 keep him among the seven already counted. Avoid adding an eighth or assigning a name. |
+| Gabriel | 8 | 7 | Daniel 8:15–19 and 9:20–23 connect the appearances. Luke 1:19,26 names Gabriel. Preserve the review of visual continuity. Keep Daniel 10’s speaker unnamed. |
+| Second hearer | 4 | 1 | John 1:35–40 names Andrew. Keep the companion separate from the beloved-disciple proposal unless stronger evidence emerges. |
+| Michael | 1 | 1 | Daniel 12:1 supplies the cast section. The possible link concerns the dispute over Moses’ body in Jude 9. Keep Daniel 10:13,21 as reported help and the body outside the frame. |
+
+The 13 cast appearances are independent of link counts. A conversation can support several links and a report can support a link without a visible participant. Count each held link once even when both endpoints are absent. Never use this expanded diagnostic roster for publication, portrait selection or ancestry.
+
 ## Cast coverage by book
 
 Refresh from the `sections_by_book` counts in the private portrait audit. This table uses the private reader snapshot checked against all 31,102 KJV verses. A match means every assigned portrait is selected and no age or identity study is pending. A hold means at least one required study or portrait is outstanding. The final column includes intentional maps and group scenes. Every scene still requires editorial review.
@@ -517,3 +536,4 @@ Refresh from the `sections_by_book` counts in the private portrait audit. This t
 | Jude | 10 | 2 | 0 | 8 |
 | Revelation | 115 | 1 | 10 | 104 |
 | Total | 4834 | 674 | 2184 | 1976 |
+

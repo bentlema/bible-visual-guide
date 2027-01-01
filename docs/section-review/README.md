@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Dashboard relationship visibility](portrait-audit.md#dashboard-relationship-visibility) tracks four roles absent from the local inventory. Recheck with the private inputs and trusted Terraform reader before deployment. The expanded roster is diagnostic only.
+
 [Portrait guidance](portrait-audit.md) now verifies 23 conditional roles and 12 lettering entries against the pinned text. Preserve the spelling difference in Mizraim’s line and the shorter Dedan branch in Chronicles. All 35 production prompt gaps remain open.
 
 [Casting decisions](cast-review.md) cover 138 unassigned sections with exact matches. Check reference_review_changes when refreshing the roster and review changes to identities within existing ranges separately.
