@@ -583,6 +583,66 @@
       ],
       "decision": "KJV 2 Kings 24:8 reads eighteen and 2 Chronicles 36:9 reads eight. Hold both accession studies and preserve the later prison-release likeness. Do not choose a single accession age across books.",
       "prompt": "For the eight-year reading in Chronicles only, show a fully clothed child with large attentive eyes under dark curls. Follow the adult portrait’s brow line with soft round cheeks and a small chin. Plain cream linen and a narrow woven band. Frontal head and shoulders on warm ivory with rich watercolor over fine engraved ink, no lettering. Design details are interpretive."
+    },
+    {
+      "id": "1-chronicles/daughter-of-sheshan-wife-of-jarha",
+      "name": "Daughter of Sheshan who married Jarha",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 2:34-35"
+      ],
+      "decision": "Preserve the unnamed daughter. No automatic equation with Ahlai in 2:31.",
+      "prompt": "An adult woman of Judah with a long oval face, a small rounded chin, thick gently arched brows and dark hair gathered beneath a soft sand-coloured linen wrap. A madder border at the shoulder. Calm direct gaze. Reconcile family traits with Sheshan and Attai after review. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-chronicles/amasai-chief-at-the-hold",
+      "name": "Amasai who answered David",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 12:16-18"
+      ],
+      "decision": "Distinguish this encounter from the Levite record in 6:25 and the trumpeter in 15:24. Compare Amasa and Abishai before any merger.",
+      "prompt": "Compact adult captain with a high forehead, deep brown eyes and a closely trimmed dark beard broken by a small streak of silver. A weathered warm brown mantle fastened over a linen tunic. Open confident expression, no weapon or modern insignia. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-chronicles/ethan-son-of-zerah",
+      "name": "Ethan of the line of Zerah",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 2:6-8"
+      ],
+      "decision": "Do not transfer the wise man of 1 Kings 4:31 or the Merarite in 6:44 on the name alone.",
+      "prompt": "A mature man with broad cheekbones, thick straight eyebrows, a softly squared jaw and curls at the temples. Wear a muted olive woven mantle over ochre linen. Steady attentive gaze. No instrument or scribal prop. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-chronicles/heman-son-of-zerah",
+      "name": "Heman of the line of Zerah",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 2:6"
+      ],
+      "decision": "Review the Kings parallel separately from the singer descended from Kohath.",
+      "prompt": "An adult with broad cheekbones echoing Ethan, a straighter nose, closely cropped curls and a rounded chestnut beard. Warm ivory linen with a faded red fold and a reserved gaze. No instrument. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-chronicles/dara-son-of-zerah",
+      "name": "Dara of the line of Zerah",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 2:6"
+      ],
+      "decision": "Compare Darda in 1 Kings 4:31. Similar company and spelling do not resolve descent.",
+      "prompt": "Adult male with a high cheek line echoing the proposed family, a narrow chin, a full upper lip and dark brown eyes under curved brows. Dark wavy hair held by a sand coloured cloth. Quiet blue-grey mantle. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-chronicles/zimri-son-of-zerah",
+      "name": "Zimri of the line of Zerah",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 2:6"
+      ],
+      "decision": "Hold comparison with Zabdi of Joshua 7:1. Avoid assigning later kings or Simeonite leaders.",
+      "prompt": "A mature man with wide cheekbones and a softly cleft chin, dark almond-shaped eyes and a salt and pepper beard. Olive linen scarf gathered at one shoulder, plain brown wool beneath. Composed direct gaze. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
     }
   ],
   "people": {
@@ -1011,7 +1071,59 @@
     "JosiahAdult": "1-kings/josiah-king-of-judah",
     "ElishaLast": "1-kings/elisha-son-of-shaphat",
     "Jozachar": "2-chronicles/zabad-2-chronicles-24-26",
-    "Asahiah": "2-chronicles/asaiah-2-chronicles-34-20"
+    "Asahiah": "2-chronicles/asaiah-2-chronicles-34-20",
+    "JarhaC": "1-chronicles/jarha",
+    "AttaiC": "1-chronicles/attai-1-chronicles-2-35",
+    "SheshanC": "1-chronicles/sheshan",
+    "PedaiahC": "1-chronicles/pedaiah-1-chronicles-3-18",
+    "JabezC": "1-chronicles/jabez",
+    "BithiahC": "1-chronicles/bithiah",
+    "BeerahC": "1-chronicles/beerah",
+    "HemanSinger": "1-chronicles/heman-1-chronicles-6-33",
+    "AsaphSinger": "1-chronicles/asaph-1-chronicles-6-39",
+    "EthanSinger": "1-chronicles/ethan-1-chronicles-6-44",
+    "SherahC": "1-chronicles/sherah",
+    "GateShallum": "1-chronicles/shallum-1-chronicles-9-17",
+    "PanMattithiah": "1-chronicles/mattithiah-1-chronicles-9-31",
+    "ChenaniahC": "1-chronicles/chenaniah",
+    "LahmiC": "1-chronicles/lahmi",
+    "CourseScribe": "1-chronicles/shemaiah-1-chronicles-24-6",
+    "JeduthunC": "1-chronicles/jeduthun",
+    "HosahC": "1-chronicles/hosah",
+    "AmasaiLevi": "1-chronicles/amasai",
+    "ObedGate": "1-chronicles/obededom-1-chronicles-15-18",
+    "CalcolC": "1-chronicles/calcol",
+    "GazezFirst": "1-chronicles/gazez-1-chronicles-2-46-mention-1",
+    "GazezSecond": "1-chronicles/gazez-1-chronicles-2-46-mention-2",
+    "ElipheletFirst": "1-chronicles/eliphelet-1-chronicles-3-6",
+    "ElipheletSecond": "1-chronicles/eliphelet-1-chronicles-3-8",
+    "AdamC": "genesis/adam",
+    "NoahC": "genesis/noah",
+    "AbrahamC": "genesis/abraham",
+    "IsaacC": "genesis/isaac",
+    "IshmaelC": "genesis/ishmael",
+    "KeturahC": "genesis/keturah",
+    "EsauC": "genesis/esau",
+    "JacobC": "genesis/jacob",
+    "JudahC": "genesis/judah",
+    "TamarC": "genesis/tamar",
+    "JosephC": "genesis/joseph",
+    "MachirC": "genesis/machir",
+    "EphraimC": "genesis/ephraim",
+    "AsherC": "genesis/asher",
+    "BenjaminC": "genesis/benjamin",
+    "SheshanDaughter": "1-chronicles/daughter-of-sheshan-wife-of-jarha",
+    "AmasaiChief": "1-chronicles/amasai-chief-at-the-hold",
+    "EthanJudah": "1-chronicles/ethan-son-of-zerah",
+    "HemanJudah": "1-chronicles/heman-son-of-zerah",
+    "DaraJudah": "1-chronicles/dara-son-of-zerah",
+    "ZimriJudah": "1-chronicles/zimri-son-of-zerah",
+    "ZerahJudahC": "genesis/zerah-son-of-judah",
+    "AzariahEthan": "1-chronicles/azariah-1-chronicles-2-8",
+    "EthanWiseC": "1-kings/ethan-1-kings-4-31",
+    "HemanWiseC": "1-kings/heman-1-kings-4-31",
+    "ZerubbabelC": "ezra/zerubbabel-the-governor",
+    "ShealtielC": "ezra/shealtiel"
   },
   "columns": [
     "subject",
@@ -1733,6 +1845,72 @@
       "falsely_accused",
       "Naboth",
       "1 Kings 21:13"
+    ],
+    [
+      "SheshanC",
+      "parent_of",
+      "SheshanDaughter",
+      "1 Chronicles 2:34-35"
+    ],
+    [
+      "SheshanDaughter",
+      "spouse_of",
+      "JarhaC",
+      "1 Chronicles 2:35"
+    ],
+    [
+      "SheshanDaughter",
+      "parent_of",
+      "AttaiC",
+      "1 Chronicles 2:35"
+    ],
+    [
+      "AmasaiChief",
+      "assisted",
+      "David",
+      "1 Chronicles 12:18"
+    ],
+    [
+      "David",
+      "appointed",
+      "AmasaiChief",
+      "1 Chronicles 12:18"
+    ],
+    [
+      "EthanJudah",
+      "parent_of",
+      "AzariahEthan",
+      "1 Chronicles 2:6-8"
+    ],
+    [
+      "ZerahJudahC",
+      "parent_of",
+      "ZimriJudah",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "ZerahJudahC",
+      "parent_of",
+      "EthanJudah",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "ZerahJudahC",
+      "parent_of",
+      "HemanJudah",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "ZerahJudahC",
+      "parent_of",
+      "DaraJudah",
+      "1 Chronicles 2:6"
+    ],
+    [
+      "ShealtielC",
+      "named_father_of",
+      "ZerubbabelC",
+      "Ezra 3:2"
     ]
   ],
   "scene_reviews": {
@@ -1877,6 +2055,46 @@
       "JehoiachinYoung": {
         "24": "youth"
       }
+    },
+    "1-chronicles": {
+      "David": {
+        "2-3": "age-30",
+        "11-12": "age-30"
+      },
+      "DavidFugitive": {
+        "11-12": "young-adult"
+      },
+      "DavidJerusalem": {
+        "6": "early-jerusalem",
+        "11-20": "early-jerusalem"
+      },
+      "DavidLater": {
+        "21-22": "later-reign"
+      },
+      "DavidLast": {
+        "23-29": "older-adult"
+      },
+      "SaulKing": {
+        "8-10": "adult"
+      },
+      "SheshanDaughter": {
+        "2": "adult"
+      },
+      "AmasaiChief": {
+        "12": "adult"
+      },
+      "EthanJudah": {
+        "2": "adult"
+      },
+      "HemanJudah": {
+        "2": "adult"
+      },
+      "DaraJudah": {
+        "2": "adult"
+      },
+      "ZimriJudah": {
+        "2": "adult"
+      }
     }
   },
   "anchor_reviews": [
@@ -1970,6 +2188,52 @@
       "action": "hold",
       "candidate": "ShammahJesse",
       "reason": "Compare the variants and the sons of Jesse before choosing the earlier Shammah record."
+    },
+    {
+      "person": "AmasaiLevi",
+      "keep": [
+        "1 Chronicles 6:25"
+      ],
+      "review": [
+        "2 Chronicles 29:12"
+      ],
+      "action": "hold",
+      "reason": "Amasai in the Levitical list and the father of Mahath under Hezekiah require generation checks."
+    },
+    {
+      "person": "ObedGate",
+      "keep": [
+        "1 Chronicles 15:18"
+      ],
+      "review": [
+        "2 Chronicles 25:24"
+      ],
+      "action": "hold",
+      "reason": "Review personal versus household reference across the reigns of David and Amaziah."
+    },
+    {
+      "person": "EthanWiseC",
+      "candidate": "EthanJudah",
+      "keep": [
+        "1 Kings 4:31"
+      ],
+      "review": [
+        "1 Chronicles 2:6"
+      ],
+      "action": "hold",
+      "reason": "Compare the sons of Zerah and the wisdom comparison involving Mahol before deciding whether to share the likeness."
+    },
+    {
+      "person": "HemanWiseC",
+      "candidate": "HemanJudah",
+      "keep": [
+        "1 Kings 4:31"
+      ],
+      "review": [
+        "1 Chronicles 2:6"
+      ],
+      "action": "hold",
+      "reason": "Compare the sons of Zerah and the wisdom comparison involving Mahol before deciding whether to share the likeness."
     }
   ]
 }

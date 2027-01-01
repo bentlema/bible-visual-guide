@@ -1,5 +1,23 @@
 # Section review through Revelation
 
+## 1 Chronicles · Editorial checkpoint
+
+[135 sections](1-chronicles.txt) cover chapters 1–29 once in KJV order. Eighty have a tracked cast or stage hold, including 59 involving pending portrait studies. The audit checks boundaries and tracked identities only. Illustrative register panels separate generations and do not imply simultaneous meetings. The [review file](family-review.json) now holds 58 studies and 130 proposed links. Another 912 chapters remain outside this register, including legacy Genesis and Exodus material.
+
+### Genealogy decisions
+
+- Retain both descriptions of Keturah in Genesis 25:1 and 1 Chronicles 1:32. Keep Edomite kings in succession order without inferring parentage. Check Timna and Timnah by context.
+- In 2:6–8 record the five sons of Zerah. Stage Zimri, Ethan, Heman and Dara around the existing Calcol record. Hold the shared Ethan and Heman anchors with 1 Kings 4:31. Compare Zabdi and Achar with Joshua 7:1 before extending the line.
+- Keep Caleb son of Hezron apart from Caleb son of Jephunneh. Leave Chelubai’s identification open. In 2:34–35 retain an unnamed daughter between Sheshan and Attai. Do not assume Ahlai’s identity from 2:31 or 11:41. Keep Gazez and Eliphelet occurrences distinct. Review town and clan references separately from biological fathers.
+- In 3:19 Pedaiah is named as father of Zerubbabel. Ezra 3:2 names Shealtiel. Record the first as a non-traversing textual link and stage the second under the same type. Hold the identification across accounts open. Neither a legal arrangement nor an intervening generation is supplied. Retain the count and named list at 3:22 independently.
+- Check Ner and Kish against 1 Samuel 9:1 and 14:50–51 before joining the branches in 8:33 and 9:36–39. Leave adjacent names and unassigned fathers open. Five local IDs have no new endpoint in this batch. The later Eliphelet already links to David. Review Azariah son of Ethan, Hushim, Meraioth and Zabdiel separately.
+
+### Repeated offices and scenes
+
+- Separate the captain in 12:18 from Amasai in 6:25. Review 2 Chronicles 29:12, the trumpeters in 15:24 and the Obededom household reference in 2 Chronicles 25:24 before assigning likenesses. Do not supply the missing sixth name under Jeduthun in 25:3 from a later lot without review.
+- Preserve Lahmi as Goliath’s brother in 20:5 alongside the wording in 2 Samuel 21:19. At Ornan’s floor preserve six hundred shekels of gold for the place in 21:25 and fifty shekels of silver for the floor and oxen in 2 Samuel 24:24. Leave the transaction sequence open.
+- For the next book compare the temple musicians and recurrent service roles with chapters 15–16 and 23–26, then check each king against the parallel reign and age records. Keep the approved media inventory unchanged until review.
+
 ## 2 Kings · Editorial checkpoint
 
 [124 section drafts](2-kings.txt) cover chapters 1–25 without gaps or overlaps. Of these, 114 have tracked holds including 16 involving new age studies. Across Leviticus through 2 Kings the audit covers 983 drafts. The remaining 941 chapters include earlier Genesis and Exodus material requiring reconciliation. The [review file](family-review.json) holds 52 portrait studies and 119 proposed links. Reader records overlap with proposals and should be reconciled by identity and relationship before import.

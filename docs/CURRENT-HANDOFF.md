@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Review genealogies and David’s reign in 1 Chronicles · December 31, 2026
+
+The [section register](section-review/README.md) adds 135 drafts across all 942 verses in 29 chapters, six portrait studies, four identity holds and eleven proposed links. Across Leviticus through 1 Chronicles the audit covers 1,118 drafts, 277 chapters, 8,449 verses and 601 drafts with tracked holds. Six tests passed. [Reader PR 40](https://github.com/bentlema/terraform/pull/40) merged 824 cited records with 866 selectable inventory entries. Production deployment awaits Terraform adoption. No renders, approvals or inventory writes. Continue with 2 Chronicles, comparing the temple and royal succession with Kings.
+
+Diagram review — Checked the offline audit against the pinned text and private inventory and traced the existing authenticated reader projection. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace 2 Kings through the release of Jehoiachin · December 31, 2026
 
 The [section register](section-review/README.md) adds 124 drafts across 719 verses in 25 chapters and eight age studies. The audit now covers 983 drafts in 248 chapters, 7,507 verses and 521 sections with tracked holds. Six tests passed. [Reader PR 38](https://github.com/bentlema/terraform/pull/38) and [PR 39](https://github.com/bentlema/terraform/pull/39) merged 280 cited records in total. Deployment awaits Terraform adoption. No renders, approvals or production inventory writes. Continue with 1 Chronicles, comparing genealogy lists against existing people.
