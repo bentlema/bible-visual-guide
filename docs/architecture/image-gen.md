@@ -1,5 +1,15 @@
 # A queue for each step of image production
 
+## Two feedings and the journey to Tyre · January 1, 2027
+
+The first feeding leaves twelve baskets and the second seven. Keep the lad and barley in John. Matthew 16 asks about the baskets while Mark 8 records the answers. A regression test checks the six accounts.
+
+Compare the teaching about honouring parents with Exodus 20 and 21 and Isaiah 29. Preserve Peter’s request in Matthew and the group question in Mark. The daughter’s bed belongs to Mark’s account. [Graph #231](https://github.com/bentlema/terraform/pull/231) merged. Live deployment remains unverified.
+
+Local checks covered 31,102 verses in 4,834 sections and 50 navigation directions for 25 new links. No cast, approval or rendering changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Sowing and leaven · January 1, 2027
 
 Matthew gives the yield in descending order, Mark in ascending order and Luke as a hundredfold. Compare Isaiah 6 with the explanations of hearing and Psalm 78 with Matthew’s introduction to parables. Follow the tares from the field to the disciples’ question inside the house.

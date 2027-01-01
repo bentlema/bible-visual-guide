@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,935 reviewed section anchors with 2,421 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,943 reviewed section anchors with 2,446 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -515,3 +515,11 @@ Matthew gives the yield in descending order, Mark in ascending order and Luke as
 Luke 8 now includes the sower. Luke 13 includes the mustard planter and the woman hiding leaven. Mark 4:30–34 describes growth without specifying a planter, so omit the planter there. The separate growing-seed parable retains its own actor. [Graph #230](https://github.com/bentlema/terraform/pull/230) merged. Live deployment remains unverified.
 
 Local checks covered 31,102 verses in 4,834 sections, the four cast assignments and 68 navigation directions for 34 new links. No approval or rendering changes.
+
+## Two feedings and the journey to Tyre
+
+The first feeding leaves twelve baskets and the second seven. Keep the lad and barley in John. Matthew 16 asks about the baskets while Mark 8 records the answers. A regression test checks the six accounts.
+
+Compare the teaching about honouring parents with Exodus 20 and 21 and Isaiah 29. Preserve Peter’s request in Matthew and the group question in Mark. The daughter’s bed belongs to Mark’s account. [Graph #231](https://github.com/bentlema/terraform/pull/231) merged. Live deployment remains unverified.
+
+Local checks covered 31,102 verses in 4,834 sections and 50 navigation directions for 25 new links. No cast, approval or rendering changes.
