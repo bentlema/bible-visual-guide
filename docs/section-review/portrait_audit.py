@@ -168,6 +168,26 @@ def check_guidance(register, rows, studies, books, pce):
             "guided_with_prompt": len(seen - missing)}
 
 
+def check_treatments(register, books):
+    """Check the explicit review scope without classifying unreviewed books."""
+    allowed = {"landscape", "map", "sign", "unresolved", "register", "community",
+               "instruction", "ritual", "route", "objects", "poetry"}
+    counts = Counter()
+    for book, groups in register.items():
+        require(book in books, "unknown treatment book")
+        expected = {f"{chapter}:{start}-{end}" for chapter, start, end, _, cast, _ in books[book]
+                    if not cast}
+        seen = set()
+        for group, refs in groups.items():
+            require(group in allowed and isinstance(refs, list) and refs, "invalid treatment")
+            for ref in refs:
+                require(ref in expected and ref not in seen, f"{book} {ref} treatment conflict")
+                seen.add(ref)
+            counts[group] += len(refs)
+        require(seen == expected, f"{book} missing treatment")
+    return dict(counts)
+
+
 def run(pce, inventory, snapshot):
     with TemporaryDirectory() as temp, redirect_stdout(StringIO()):
         export = Path(temp) / "sections.json"
@@ -184,6 +204,10 @@ def run(pce, inventory, snapshot):
         summary["verified_finding_anchors"] = check_findings(register, pce)
         guidance = json.loads((HERE / "portrait-guidance.json").read_text(encoding="utf-8"))
         summary["portrait_guidance"] = check_guidance(guidance, rows, studies, books, pce)
+        treatments = json.loads((HERE / "scene-treatments.json").read_text(encoding="utf-8"))
+        summary["scene_treatments"] = check_treatments(treatments, books)
+        summary["unassigned_outside_treatment_review"] = (
+            totals["unassigned"] - sum(summary["scene_treatments"].values()))
         overlaps = review_candidates(rows, selected, books)
         require(sum(overlaps.values()) == totals["unassigned"], "reference count mismatch")
         summary["unassigned_reference_overlap"] = overlaps

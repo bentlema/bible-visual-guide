@@ -27,8 +27,6 @@ See [stage and question review](stage-question-review.md) for the reason 90 sect
 
 ## All 35 missing prompts
 
-The [guidance register](portrait-guidance.json) pairs the snapshot gaps with the [dashboard guidance](https://github.com/bentlema/terraform/pull/107). See the [KJV findings](lettering-review.md) before changing a lettering treatment. No note supplies a portrait, authorizes a render or removes a production hold.
-
 The [study register](family-review.json) now covers the eight held people used in eleven drafts. The eldest servant spans Genesis 24. Abimelech, Phichol, Judith and Bashemath daughter of Elon occur in chapter 26. Mahalath appears in 28:6–9 and the interpreter in 42:18–24. Keep the Hebrew struck in Exodus 2:11 distinct in staging from the next day’s dispute. An identity study cannot authorize a new face.
 
 The other fifteen conditional roles cover the man in Lamech’s speech, Esau’s wife names, the repeated Anah and Dishon listings, Timna, the duke names, Zerah of Bozrah, Hur in Bezaleel’s lineage and Zur of Midian. Compare the proposed alternatives before choosing any individual reference.
@@ -41,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 590 have matching tracked cast, 2,134 have holds and 2,110 lack individual tokens. Among held drafts, 1,025 have just one outstanding identity. In 650 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 650 sections involve 141 distinct people.
+Of 4,834 drafts, 594 have matching tracked cast, 2,134 have holds and 2,106 lack individual tokens. Among held drafts, 1,025 have just one outstanding identity. In 650 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 650 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -55,7 +53,7 @@ The section counts identify where to review first. Untracked cast, age, framing 
 
 ## Reference overlap in uncatalogued casts
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,110 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,106 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -155,3 +153,7 @@ These are editorial choices for the snapshot. They do not revoke approvals or pr
 | Judges 8:19 and 9:1 | Gideon’s mother and Abimelech’s maternal grandfather | Keep the kinship statements in speech and household labels. |
 
 Judges 10:1–5 and 11:1–11 retain the existing holds for Tola and Jephthah. Family references cannot clear those holds.
+
+## Treatment review
+
+[The first five books](scene-treatments.md) account for 309 drafts without tracked cast. The audit reports these separately from the 1,797 outside the current review. Four revised scenes gained approved references. The [reader filters](https://github.com/bentlema/terraform/pull/108) show the two editorial treatments for portrait gaps in the Whole Bible archive. These filters change neither family links nor ancestry calculations.
