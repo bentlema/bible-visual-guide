@@ -621,6 +621,23 @@ The audit reports a hold as stale if the pair no longer matches the recorded par
 | Isaiah | Isaiah 7:3; 8:1-4 | 1 |
 | Neriah | Jeremiah 32:12; 51:59 | 1 |
 
+## Kinship across different periods
+
+[Four household comparisons](https://github.com/bentlema/terraform/pull/161) add 25 sibling pairs. A shared father does not establish that two people lived at the same time.
+
+| Household | KJV evidence | Added pairs | Scene decision |
+| --- | --- | ---: | --- |
+| David | 2 Samuel 3:2–5, 11:27, 12:14–18,24 | 7 | The earlier review left the unnamed son outside the list comparison. Six sons were already born in Hebron. Solomon was born after the child died. Keep the child unnamed and separate from all seven. |
+| Hezron | Ruth 4:19 and 1 Chronicles 2:9,21,24 | 9 | Follow Ram’s line in Ruth. Show Ashur’s birth after Hezron’s death. |
+| Saul | 1 Samuel 14:49 and 2 Samuel 2:8–10, 21:8 | 6 | Link Ishbosheth with Jonathan, Melchishua, Merab, Michal, Armoni and Saul’s son Mephibosheth. Hold the Ishui comparison pending identification. |
+| Job | Job 1:2,4,18–19 and 42:13–15 | 3 | The eldest son belongs to the earlier feast account. Do not put him in the inheritance scene with Jemima, Kezia and Kerenhappuch. |
+
+## Different labels and generations
+
+[Genesis and Chronicles comparison](https://github.com/bentlema/terraform/pull/162) adds 24 links. Genesis 28:9 calls Mahalath the daughter of Ishmael and sister of Nebajoth. Genesis 36:3 gives Bashemath those same relationships. Each passage label links to the other eleven sons in Genesis 25:13–16 and 1 Chronicles 1:29–31. These 22 links do not establish that there were two women. Leave the labels separate without a sibling edge between them.
+
+The other two links place Nohah with Bela and Ashbel in the ordered list of 1 Chronicles 8:1–2. Avoid reading every entry in Genesis 46:21 as a sibling of Nohah. Numbers 26:40 places Ard and Naaman under Bela.
+
 ## Dashboard relationship visibility
 
 Run the optional [projection audit](projection_audit.py) with the same three private inputs as the portrait audit. Set PYTHONPATH to the trusted Terraform checkout’s aws/portrait-dashboard directory. This executes that checkout’s relationships module locally. Use a clean shell and keep all three inputs outside Git. Only aggregate counts are printed.
@@ -629,7 +646,7 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
 
-[Dashboard source at merge](https://github.com/bentlema/terraform/commit/3d722e514ca79f57e9fbec069b18f6cd84f8bf21) projects 6,412 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 6,431 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
+[Dashboard source at merge](https://github.com/bentlema/terraform/commit/e821a7487d183edb4c45a58369b801714f846018) projects 6,461 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 22 additional links, including one possible link. Together the passes account for 6,480 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
 
 | Proposed role | Additional links | Cast sections | Editorial decision |
 |---|---:|---:|---|
@@ -638,9 +655,9 @@ PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/
 | Second hearer | 4 | 1 | John 1:35–40 names Andrew. Keep the companion separate from the beloved-disciple proposal unless stronger evidence emerges. |
 | Michael | 1 | 1 | Daniel 12:1 supplies the cast section. The possible link concerns the dispute over Moses’ body in Jude 9. Keep Daniel 10:13,21 as reported help and the body outside the frame. |
 
-The optional audit counts 1,881 distinct recorded sibling or twin pairs in the expanded projection. No repeated pairs or overlaps with recorded parent chains appeared. It ignores possible links and indirect descent labels. Treat any future overlap as a review question, never an automatic change to kinship.
+The optional audit counts 1,930 distinct recorded sibling or twin pairs in the expanded projection. No repeated pairs or overlaps with recorded parent chains appeared. It ignores possible links and indirect descent labels. Treat any future overlap as a review question, never an automatic change to kinship.
 
-The shared-parent comparison finds 235 distinct pairs without a recorded sibling or twin link. Of these, 55 have identical evidence strings on both parent links for at least one shared parent. All 55 have documented holds. The remaining 180 have differing or missing citation strings. The comparison counts each pair once across both parents and ignores possible parent links. Inspect the cited text for direct kinship, generation, group labels and namesakes before adding any link. These counts measure review work. They do not establish sibling relationships.
+The shared-parent comparison finds 186 distinct pairs without a recorded sibling or twin link. Of these, 55 have identical evidence strings on both parent links for at least one shared parent. All 55 have documented holds. The remaining 131 have differing or missing citation strings. The comparison counts each pair once across both parents and ignores possible parent links. Inspect the cited text for direct kinship, generation, group labels and namesakes before adding any link. These counts measure review work. They do not establish sibling relationships.
 
 The 13 cast appearances are independent of link counts. A conversation can support several links and a report can support a link without a visible participant. Count each held link once even when both endpoints are absent. Never use this expanded diagnostic roster for publication, portrait selection or ancestry.
 

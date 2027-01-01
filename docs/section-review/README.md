@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Family comparison](portrait-audit.md) separates Job’s households in time and preserves the readings Mahalath and Bashemath.
+
 [Household evidence](portrait-audit.md) connects 21 pairs and explains the Kish and Ner question. Ten scene descriptions across eight books retain their cast IDs and verse ranges.
 
 [Nine family registers](portrait-audit.md) reconcile 96 sibling pairs and preserve the separate readings Tarea and Tahrea.
