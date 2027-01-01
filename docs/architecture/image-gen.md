@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Compare the Corinthian letters and trace Titus’s journey · January 1, 2027
+
+[Corinthian comparisons](../section-review/corinthian-comparisons.md) add 47 links and refine nine briefs without changing cast assignments. [Graph evidence](https://github.com/bentlema/terraform/pull/177) keeps the two local identities provisional. All 1,268 directions passed simulated navigation. No approvals, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Romans quotations and preserve four unresolved greetings · January 1, 2027
 
 [Romans comparisons](../section-review/romans-comparisons.md) document 55 additional links and the identity decisions. Nine briefs revised with unchanged cast holds. [Graph evidence](https://github.com/bentlema/terraform/pull/176) keeps the four local roles provisional. All 1,174 directions passed simulated navigation. No approval, rendering or deployment.
