@@ -73,7 +73,7 @@ def require(condition, detail):
 
 def check_family(chapters, people):
     review = json.loads((HERE / 'family-review.json').read_text(encoding='utf8'))
-    codes = {'1 Kings': '1Ki', '2 Kings': '2Ki', '2 Chronicles': '2Ch', 'Ruth': 'Ru', 'Judges': 'Jg', 'Joshua': 'Jos', 'Exodus': 'Ex', '1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
+    codes = {'1 Kings': '1Ki', '2 Kings': '2Ki', 'Ezra': 'Ezr', '2 Chronicles': '2Ch', 'Ruth': 'Ru', 'Judges': 'Jg', 'Joshua': 'Jos', 'Exodus': 'Ex', '1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
 
     def citation(ref):
         book, loc = ref.rsplit(' ', 1)
@@ -179,7 +179,7 @@ def audit(pce, inventory, snapshot=None):
     totals = Counter()
     covered = set()
     seen_books = set()
-    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 24), ('1Ki', '1-kings', 22), ('2Ki', '2-kings', 25)]:
+    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 24), ('1Ki', '1-kings', 22), ('2Ki', '2-kings', 25), ('1Ch', '1-chronicles', 29)]:
         require(book not in seen_books, book)
         seen_books.add(book)
         require((book, end) in chapters, (book, end))
