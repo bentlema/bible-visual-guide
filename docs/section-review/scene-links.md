@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,986 reviewed section anchors with 2,557 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,990 reviewed section anchors with 2,581 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -553,3 +553,9 @@ Keep Zacchaeus’s restitution in his declaration. Distinguish the three narrate
 Compare the two animals in Matthew, the colt at the meeting of two ways in Mark, the owners in Luke and the palm branches in John. Mark separates the evening temple visit from the next day’s expulsion. The temple sayings recall Isaiah 56 and Jeremiah 7. Compare the wording of Psalm 8 with Matthew 21 without making the KJV phrases identical.
 
 [Graph #235](https://github.com/bentlema/terraform/pull/235) merged. Live deployment remains unverified. Local checks covered 31,102 verses in 4,834 sections and 46 navigation directions for 23 new links. No cast, approval or rendering changes.
+
+## The vineyard, the temple debates and the treasury
+
+Matthew and Luke place the heir’s expulsion before his death. Mark reverses that order. Keep the third servant’s death in Mark separate from the wound in Luke. Compare the vineyard imagery with Isaiah 5 and the Sadducees’ premise with Deuteronomy 25. The widow at the treasury has no identity link to the hypothetical wife in their question.
+
+[Graph #236](https://github.com/bentlema/terraform/pull/236) merged. Live deployment remains unverified. Checks covered 31,102 verses in 4,834 sections and 48 navigation directions for 24 new links. Five cast assertions passed in memory. The executor disconnected before the new Python cast test could be confirmed locally. No approval or rendering changes.

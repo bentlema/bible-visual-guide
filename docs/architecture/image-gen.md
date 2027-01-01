@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## The vineyard, the temple debates and the treasury · January 1, 2027
+
+Matthew and Luke place the heir’s expulsion before his death. Mark reverses that order. Keep the third servant’s death in Mark separate from the wound in Luke. Compare the vineyard imagery with Isaiah 5 and the Sadducees’ premise with Deuteronomy 25. The widow at the treasury has no identity link to the hypothetical wife in their question.
+
+[Graph #236](https://github.com/bentlema/terraform/pull/236) merged. Live deployment remains unverified. Checks covered 31,102 verses in 4,834 sections and 48 navigation directions for 24 new links. Five cast assertions passed in memory. The executor disconnected before the new Python cast test could be confirmed locally. No approval or rendering changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Jericho and the entry into Jerusalem · January 1, 2027
 
 Keep Zacchaeus’s restitution in his declaration. Distinguish the three narrated reports in Luke 19 from the ten servants entrusted with money. A cast test separates the pounds from Matthew’s talents.
