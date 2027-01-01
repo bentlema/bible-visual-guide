@@ -1,5 +1,13 @@
 # Section review through Revelation
 
+## 2 Samuel · Opening review and graph comparison
+
+[Opening chapters and family references](2-samuel-review.md) · [166 proposed links compared with reader source](relationship-reconciliation.md). No approval or release changes. Keep the verified registry checkpoint at 1 Samuel until the remaining chapters and omissions have been reviewed.
+
+## Portrait identity audit
+
+[Review all 35 holds](identity-holds.md) against the KJV and parallel genealogies. The 3,387 existing frontal digests passed a fresh read-only check. The inventory contained no missing primary prompt outside a hold. Eight held IDs occur across eleven distinct drafts. Genesis 26:26–33 and 26:34–35 each involve two held IDs. Count each section once. Keep identity decisions, age studies and owner approvals separate. The coverage command now reports future gaps by ID and range.
+
 ## Private reader export
 
 Run `python docs/section-review/coverage.py PCE INVENTORY SNAPSHOT /private/path/scene-register.json` with the pinned PCE, Bible inventory, authenticated reader snapshot and a new output path outside the repository. The optional fourth argument creates the export only after validation. Existing files are protected by exclusive creation. Keep the export private and out of Git. Pass its path to the reader build in [Terraform PR 68](https://github.com/bentlema/terraform/pull/68).
