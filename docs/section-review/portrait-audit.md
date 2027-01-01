@@ -185,3 +185,9 @@ In Judges 16:15–22 the adult and captive resolve to a single Samson entry with
 Exodus 6:20 names Aaron and Moses. Numbers 26:59 adds Miriam as their sister and names both parents. First Chronicles 6:3 confirms the children of Amram. Use those [sibling links](https://github.com/bentlema/terraform/pull/115) in the family tree. The watcher in Exodus 2:4 and speaker in 2:7 represent one unnamed sister. Keep her provisional study outside automatic ancestry. Miriam is the leading candidate. The role does not establish another daughter.
 
 The sister calls the mother. Pharaoh’s maid fetches the ark. Use separate tokens for the two actions. Keep the infant portrait before the interval in 2:10. The second newborn in 2:22 is Gershom, the son of Moses and Zipporah. His birth study does not replace the later portrait in 18:1–6. These changes add three pending appearances in sections already on hold.
+
+## Midian and the appointment of judges
+
+Exodus 4:20 says Moses took his wife and sons. Reuse the two sons identified in Exodus 18:2–6 and 1 Chronicles 23:14–15. Keep the date of Zipporah’s return to her father open. The singular son in Exodus 4:25 remains unnamed. Show only Zipporah in that passage. In 18:1–6 Moses receives the announcement before the greeting in verse 7. The shared cast for these sequences does not put Jethro on the road to Egypt.
+
+[Family and counsel links](https://github.com/bentlema/terraform/pull/116) distinguish Jethro’s advice in Exodus 18:17–24 from Moses’ appointment of judges in verses 25–26. Deuteronomy 1:9–18 recalls the tribal selection, the four levels and the referral of hard cases. Keep Moses as the speaker there without adding Jethro to the scene.

@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Follow the Midian family and the appointment of judges · January 1, 2027
+
+[Midian review](../section-review/portrait-audit.md) covers eleven sections in Exodus 4, Exodus 18 and Deuteronomy 1. Restore both sons on the journey and Moses at the arrival announcement. Keep the unnamed son in 4:25 unresolved. Compare the counsel, appointments and later recollection with [reader links](https://github.com/bentlema/terraform/pull/116). In-memory verification preserved all 4,834 ranges and 592 matching casts. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Distinguish the river witnesses and Gershom’s birth in Exodus 2 · January 1, 2027
 
 [Exodus continuity](../section-review/portrait-audit.md) separates the sister who fetches the mother from the maid who fetches the ark. Keep the unnamed sister provisional while preserving [Miriam’s explicit sibling links](https://github.com/bentlema/terraform/pull/115). Add a newborn study for Gershom under his existing ID. The 222 editorial studies include these two pending prompts. Three more held appearances bring the total to 932, with 934 labels in 855 sections. All 4,834 ranges and 592 cast matches remain intact in memory. Local Python tests await workspace recovery. No approvals, inventory changes or deployment.
