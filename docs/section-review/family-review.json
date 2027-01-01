@@ -2710,6 +2710,19 @@
       ],
       "decision": "Retain the first of the ten overseers. Do not transfer the likeness of the son of Heman in the cleansing account on the name alone.",
       "prompt": "An adult Levite with a long oval face, softly arched brows and a neat dark beard touched with grey at the chin. A muted olive outer cloth lies over an undyed tunic. Quiet, concentrated expression. Omit musical instruments and high-priestly ornaments. Single fully clothed adult, frontal head and shoulders at eye level, rich watercolor over fine engraved ink on warm ivory, plain background, no lettering. Age, features and clothing are editorial design choices."
+    },
+    {
+      "id": "matthew/jesus-christ",
+      "name": "Jesus Christ on the mount",
+      "stage": "transfiguration",
+      "evidence": [
+        "Matthew 17:1-8",
+        "Mark 9:2-13",
+        "Luke 9:28-36",
+        "2 Peter 1:16-18"
+      ],
+      "decision": "Owner review only. Use one identity across the mountain accounts. Treat the shining face and white garment as a distinct appearance. Preserve the differences in the witnesses’ accounts and keep the Father unseen.",
+      "prompt": "After owner selection of the adult reference, preserve the same face, hair and adult proportions. Single frontal head and shoulders of Jesus Christ, eyes open, face shining as the sun, garment white as light. Use reserved ivory paper and delicate golden washes to carry the radiance while fine engraved lines retain the facial structure. No crown, lettering, additional figures or scenic background. The rendering technique is an artistic choice."
     }
   ],
   "people": {
@@ -4579,7 +4592,8 @@
     "JosephWard": "genesis/joseph",
     "ZihaOphel": "nehemiah/ziha-at-ophel",
     "TartanAshdod": "isaiah/tartan-at-ashdod",
-    "JehielStores": "2-chronicles/jehiel-overseer-of-offerings"
+    "JehielStores": "2-chronicles/jehiel-overseer-of-offerings",
+    "JesusMount": "matthew/jesus-christ"
   },
   "columns": [
     "subject",
@@ -6449,6 +6463,9 @@
       },
       "AnointMt": {
         "26": "adult"
+      },
+      "JesusMount": {
+        "17": "transfiguration"
       }
     },
     "mark": {
@@ -6466,6 +6483,9 @@
       },
       "AnointMt": {
         "14": "adult"
+      },
+      "JesusMount": {
+        "9": "transfiguration"
       }
     },
     "luke": {
@@ -6498,6 +6518,9 @@
       },
       "SpeakerLu": {
         "11": "identity-review"
+      },
+      "JesusMount": {
+        "9": "transfiguration"
       }
     },
     "john": {
@@ -6776,6 +6799,9 @@
     "2-peter": {
       "PaulOfTarsusAc21": {
         "3": "mature-ministry"
+      },
+      "JesusMount": {
+        "1": "transfiguration"
       }
     }
   },
