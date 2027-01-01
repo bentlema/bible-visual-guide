@@ -187,6 +187,17 @@ class ParallelRegisters(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_stages(books, index, studies)
 
+    def test_sinai_and_priestly_registers(self):
+        self.assertEqual(self.ex["24:15-18"], ["exodus/moses"])
+        self.assertEqual(self.ex["24:9-11"], ["exodus/" + n for n in ("moses", "aaron", "nadab", "abihu")])
+        house = ["exodus/" + n for n in ("aaron", "nadab", "abihu", "eleazar", "ithamar")]
+        self.assertEqual(self.nu["3:1-13"], house)
+        self.assertTrue(set(house) <= set(self.nu["26:52-65"]))
+        self.assertEqual(self.chr["24:1-6"][:5], house)
+        for ref in ("24:1-6", "24:20-31"):
+            self.assertIn("2-samuel/ahimelech", self.chr[ref])
+            self.assertNotIn("1-samuel/ahimelech-priest-of-nob", self.chr[ref])
+
     def test_crossing_and_poetic_recollections(self):
         king = "exodus/pharaoh-exodus"
         self.assertEqual(self.ex["14:5-9"], [king])

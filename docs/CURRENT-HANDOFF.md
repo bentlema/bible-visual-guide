@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Separate the Sinai witnesses from the later priestly houses · January 1, 2027
+
+[Priestly review](section-review/portrait-audit.md) distinguishes the ascent, the elders and the later priestly divisions. Reuse the four sons in historical registers and Abiathar’s son in 2 Samuel 8 and 1 Chronicles 24. Preserve the Abimelech question in 1 Chronicles 18. [Graph evidence](https://github.com/bentlema/terraform/pull/119) adds eight links. Verified all 4,834 ranges and approved Numbers cast in memory. Totals remain 593 matches, 2,171 holds and 2,070 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile the sea crossing and wilderness witnesses · January 1, 2027
 
 [Crossing review](section-review/portrait-audit.md) places Pharaoh in the approach and Psalm 136:15, and follows the distinct accounts in Exodus 14–17 and Psalm 77. [Reader citations](https://github.com/bentlema/terraform/pull/118) separate the instructions to Aaron and Joshua. Checked all 4,834 ranges and every treatment in memory. There are 593 matching casts, 2,171 holds and 2,070 sections without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
