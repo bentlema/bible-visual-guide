@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace Mark through 89 sections and separate parallel Gospel evidence · December 31, 2026
+
+The [section register](../section-review/README.md) now covers 39 books from Leviticus through Mark with 3,246 drafts across 883 chapters and 22,148 verses. Checked all 678 Mark verses in order in memory. All 89 drafts carry holds. [Reader PR 54](https://github.com/bentlema/terraform/pull/54) merged with 53 links after all checks. Live deployment and local Python rerun pending. No new renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Open New Testament review with 142 Matthew sections · December 31, 2026
 
 The [section register](../section-review/README.md) now covers 38 books from Leviticus through Matthew, 867 chapters, 21,470 verses and 3,157 drafts. All 1,071 Matthew references matched the pinned KJV in order in memory. Added two proposed childhood studies. [Reader PR 53](https://github.com/bentlema/terraform/pull/53) merged with 158 links after all checks. Local Python and browser reruns and live deployment remain pending. No renders or approvals.
