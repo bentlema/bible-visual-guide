@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Align Abraham and Sarah across Genesis and Romans · January 1, 2027
+
+[Life-stage review](section-review/stage-question-review.md) applies the existing late-promise studies and later Abraham treatment. Added Isaac and Rebekah to their response in Genesis 26:35. Rechecked 4,834 drafts in memory. Stage review now includes 28 previously matched sections, leaving 646 primary matches, 2,212 held and 1,976 without individual tokens. All 670 single-person candidates with verified prompts and no stage study remain. Six export cases cover the change. No new approvals, renders or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Preserve parallel royal readings and verify scenes with multiple life stages · January 1, 2027
 
 [Life-stage review](section-review/stage-question-review.md) compares the accessions of Ahaziah, Joash and Jehoiachin and the two release dates. Eight scene refinements keep all IDs and verse ranges. Scanned 4,834 drafts in memory. Added regression coverage for all eight scenes with repeated identities, including Samson, and for four parallel accession scenes. The David test now exercises the same stage rules as the export. No production approvals, rendering or deployment.

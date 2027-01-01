@@ -321,14 +321,14 @@ class ParallelRegisters(unittest.TestCase):
         studies = {(x["id"], x["stage"]) for x in family["proposals"]}
         holds = review.stage_holds(family, ids, studies)
         expected = {
-            ("judges", "16:15-22", "judges/samson"): ["primary", captivity"],
-            ("2-kings", "21:1-9", "2-kings/manasseh-son-of-hezekiah"): ["primary", adult"],
-            ("2-chronicles", "24:1-3", "2-kings/joash-son-of-ahaziah"): ["primary", adult"],
-            ("2-chronicles", "33:1-9", "2-kings/manasseh-son-of-hezekiah"): ["primary", adult"],
-            ("2-chronicles", "34:1-7", "1-kings/josiah-king-of-judah"): ["primary", youth"],
-            ("acts", "7:9-16", "genesis/joseph"): ["youth", primary"],
-            ("acts", "7:17-29", "exodus/moses"): ["infant", age-40"],
-            ("acts", "22:1-5", "acts/paul-of-tarsus"): ["student", mature-ministry"],
+            ("judges", "16:15-22", "judges/samson"): ["primary", "captivity"],
+            ("2-kings", "21:1-9", "2-kings/manasseh-son-of-hezekiah"): ["primary", "adult"],
+            ("2-chronicles", "24:1-3", "2-kings/joash-son-of-ahaziah"): ["primary", "adult"],
+            ("2-chronicles", "33:1-9", "2-kings/manasseh-son-of-hezekiah"): ["primary", "adult"],
+            ("2-chronicles", "34:1-7", "1-kings/josiah-king-of-judah"): ["primary", "youth"],
+            ("acts", "7:9-16", "genesis/joseph"): ["youth", "primary"],
+            ("acts", "7:17-29", "exodus/moses"): ["infant", "age-40"],
+            ("acts", "22:1-5", "acts/paul-of-tarsus"): ["student", "mature-ministry"],
         }
         parallels = {
             ("2-kings", "8:25-29"): ("AhaziahSouth", "age-22"),
@@ -362,6 +362,27 @@ class ParallelRegisters(unittest.TestCase):
                     actual[slug, ref, key] = labels
         self.assertFalse(parallels)
         self.assertEqual(actual, expected)
+
+    def test_promise_and_later_household_stages(self):
+        import json
+        from portrait_audit import review
+        family = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **family["people"]}
+        studies = {(x["id"], x["stage"]) for x in family["proposals"]}
+        holds = review.stage_holds(family, ids, studies)
+        for slug, ref, expected in [
+                ("genesis", "17:1-8", {"abraham": ["about-100"]}),
+                ("genesis", "18:9-15", {"abraham": ["about-100"], "sarah": ["age-90"]}),
+                ("genesis", "21:1-8", {"abraham": ["about-100"], "sarah": ["age-90"]}),
+                ("genesis", "22:3-8", {"abraham": ["after-100"]}),
+                ("genesis", "24:1-9", {"abraham": ["after-100"]}),
+                ("romans", "9:6-13", {"sarah": ["age-90"]})]:
+            lines = (review.HERE / (slug + ".txt")).read_text(encoding="utf8").splitlines()
+            line = next(row for row in lines if row.startswith(ref + " "))
+            tokens = line.split(" | ")[0].split()[1:]
+            _, pending = review.export_cast(slug, int(ref.split(":")[0]), tokens, ids, holds)
+            for person, stages in expected.items():
+                self.assertEqual(pending["genesis/" + person], stages, (slug, ref))
 
     def test_david_at_hebron_and_in_undated_registers(self):
         import json

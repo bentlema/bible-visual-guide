@@ -2,6 +2,14 @@
 
 The review covers the five most frequent single-person portrait gaps in the December 31 snapshot. The [portrait audit](portrait-audit.md) reports the resulting priorities. The roster remains unchanged.
 
+## Abraham and Sarah
+
+Genesis 17:1 gives Abram’s age as ninety-nine. Use Abraham following the change in 17:5. The question in 17:17 anticipates a father of one hundred and a mother of ninety. Genesis 18:10–12 places Sarah at the tent door, and 21:5 states Abraham’s age at Isaac’s birth. The same promise appears in Romans 9:9. Use the existing near-hundred and ninety studies across this sequence without dating the weaning feast to the birth year.
+
+For Genesis 22–25 use the later Abraham study. The account gives Sarah’s age at death in 23:1 and describes Abraham as old in 24:1. Leave Isaac’s age at the trial and the timing of Keturah’s marriage open. In Genesis 26:34–35 show Isaac and Rebekah reacting to Esau’s marriages. Their portraits do not settle the names of Esau’s wives.
+
+Applying these existing studies moved 27 Genesis drafts and one Romans draft from a primary cast match to stage review. The 670 single-person candidates with a checked prompt and no pending study remain unchanged.
+
 ## David at Hebron
 
 Judah anoints David in 2 Samuel 2:4. The age of thirty in 5:4 marks the beginning of his reign. The account gives seven years and six months over Judah in Hebron (2:11 and 5:5). The elders of Israel later make a covenant with him there (5:1–3). Match this gathering to 1 Chronicles 11:1–3 and 12:38–40. The early Jerusalem portrait describes David’s life stage while the scene remains in Hebron. The registers in 1 Chronicles 2:9–17 and 3:1–9 use an undated inset. Neither fixes a single age for the entire family.
@@ -41,7 +49,7 @@ The eight sections below each use two cast tokens for one identity. The reader e
 
 The new studies cover 154 mature Paul appearances, 14 later prisoner appearances, ten mature Solomon appearances, ten later Ezekiel appearances and three vision sections in Revelation. They are relative visual treatments. The prisoner choice does not equate two imprisonments. Speaker and recollection can require separate ages even when the reader lists one identity. In Acts 22 and 26 keep the younger Saul inside recollections and the mature speaker at the hearing.
 
-The original stage review removed 90 of 740 sections from the single-primary shortlist. Later cast changes brought that shortlist to 670. The current snapshot contains 674 matched, 2,184 held and 1,976 unassigned drafts. Of those held, 863 have one or more stage or identity studies. None of these counts grants permission to generate.
+The original stage review removed 90 of 740 sections from the single-primary shortlist. Later cast changes brought that shortlist to 670. The current snapshot contains 646 matched, 2,212 held and 1,976 unassigned drafts. Of those held, 891 have one or more stage or identity studies. None of these counts grants permission to generate.
 
 ## Question register
 

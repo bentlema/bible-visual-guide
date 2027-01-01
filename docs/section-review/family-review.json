@@ -1989,10 +1989,12 @@
         "Genesis 17:17",
         "Genesis 21:5",
         "Genesis 18:12",
-        "1 Peter 3:6"
+        "1 Peter 3:6",
+        "Genesis 17:1",
+        "Genesis 18:11"
       ],
       "reconciles": [],
-      "decision": "Use for the late promise recollections in Romans 4 and 1 Peter 3. Keep primary identity intact and review continuity separately.",
+      "decision": "Use the same late-promise study for Genesis 17–21 and the recollections in Romans 4 and 1 Peter 3. Abraham is ninety-nine at the opening in Genesis 17 and one hundred at Isaac’s birth. The label is approximate across the interval.",
       "prompt": "Age the approved Abraham to about one hundred. Silver-white beard with fine flyaway strands, deepened cheek and forehead lines, alert eyes and a calm, expectant gaze. Maintain the reference face proportions, complexion, eye colour and clothing palette. One fully clothed frontal head-and-shoulders portrait, direct gaze, rich watercolor over engraved ink on ivory paper. No lettering. Age cues are artistic choices."
     },
     {
@@ -2006,10 +2008,12 @@
         "Genesis 18:12",
         "1 Peter 3:6",
         "Hebrews 11:11",
-        "Romans 9:9"
+        "Romans 9:9",
+        "Genesis 18:10-11",
+        "Genesis 21:1-8"
       ],
       "reconciles": [],
-      "decision": "Use for the late promise recollections in Romans 4 and 9, 1 Peter 3 and Hebrews 11. Keep primary identity intact and review continuity separately.",
+      "decision": "Use for the late promise recollections in Romans 4 and 9, 1 Peter 3 and Hebrews 11. Keep primary identity intact and review continuity separately. Use the same study in Genesis 18–21. Ninety is the age in the promise, not an exact age for every scene through weaning.",
       "prompt": "Age the approved Sarah to ninety. Silver hair visible at the temples beneath her familiar covering, fine lines at the eyes, natural changes to the jawline and a thoughtful, steady gaze. Maintain the reference face proportions, complexion, eye colour and clothing palette. One fully clothed frontal head-and-shoulders portrait, direct gaze, rich watercolor over engraved ink on ivory paper. No lettering. Age cues are artistic choices."
     },
     {
@@ -2098,10 +2102,13 @@
         "Genesis 21:5",
         "Genesis 22:1-13",
         "Hebrews 11:17-19",
-        "James 2:21"
+        "James 2:21",
+        "Genesis 23:1-2",
+        "Genesis 24:1",
+        "Genesis 25:5-6"
       ],
       "reconciles": [],
-      "decision": "Isaac was born when Abraham was one hundred. Preserve the later relative stage without a precise age for either at the trial.",
+      "decision": "Isaac was born when Abraham was one hundred. Preserve the later relative stage without a precise age for either at the trial. Carry this study forward for the late household scenes and inheritance panel in Genesis 22–25. Do not infer a marriage date from the order of the genealogy.",
       "prompt": "Use the selected Abraham as the identity anchor and keep continuity with the near-hundred study. Older face with silver beard, lined forehead and alert eyes, solemn concentration. Same complexion and mantle palette. Single fully clothed subject, frontal direct gaze, head and shoulders, rich watercolor with fine engraved ink on ivory paper. No knife or lettering. Age details are interpretive."
     },
     {
@@ -6523,6 +6530,13 @@
       },
       "JosephsInterpreterGe216": {
         "42": "identity-review"
+      },
+      "AbrahamGe9": {
+        "17-21": "about-100",
+        "22-25": "after-100"
+      },
+      "SarahGe351": {
+        "18-21": "age-90"
       }
     },
     "exodus": {
@@ -6568,7 +6582,8 @@
         "4": "about-100"
       },
       "SarahPromiseRo": {
-        "4": "age-90"
+        "4": "age-90",
+        "9": "age-90"
       },
       "PaulOfTarsusAc21": {
         "1-16": "mature-ministry"

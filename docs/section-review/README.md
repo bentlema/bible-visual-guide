@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Abraham and Sarah](stage-question-review.md) connects the promise scenes to Romans 9 and distinguishes Abraham’s later years. The private inventory snapshot is unchanged.
+
 [Royal readings and life stages](stage-question-review.md) keep passage-specific ages and dates while preserving a single identity for each king.
 
 [David at Hebron](stage-question-review.md) separates the beginning of the reign over Judah from the later covenant with all Israel. The two family registers retain an undated study.
