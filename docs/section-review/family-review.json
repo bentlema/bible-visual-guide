@@ -2413,7 +2413,13 @@
     "FatherInTheCor3": "1-corinthians/father-in-the-corinthian-report",
     "TheFathersWifeCor4": "1-corinthians/the-fathers-wife-mentioned-at-corinth",
     "FortunatusOfTheCor5": "1-corinthians/fortunatus-of-the-corinthian-delegation",
-    "AchaicusOfTheCor6": "1-corinthians/achaicus-of-the-corinthian-delegation"
+    "AchaicusOfTheCor6": "1-corinthians/achaicus-of-the-corinthian-delegation",
+    "TitusFellowLabourerSecCor0": "2-corinthians/titus-fellow-labourer-of-paul",
+    "BrotherPraisedAmongSecCor1": "2-corinthians/brother-praised-among-the-churches",
+    "DiligentBrotherSentSecCor2": "2-corinthians/diligent-brother-sent-with-titus-and-another",
+    "EveSecCor8": "genesis/eve",
+    "GovernorAtDamascusSecCor3": "2-corinthians/governor-at-damascus-under-aretas",
+    "AretasTheKingSecCor4": "2-corinthians/aretas-the-king"
   },
   "columns": [
     "subject",
