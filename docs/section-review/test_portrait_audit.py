@@ -294,6 +294,19 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
 
+    def test_feedings_and_supper_witness(self):
+        jesus = "matthew/jesus-christ"
+        for group in (self.matthew["14:13-21"], self.matthew["15:29-39"],
+                      self.mark["6:35-44"], self.mark["8:1-9"], self.luke["9:10-17"]):
+            self.assertEqual(group, [jesus])
+        self.assertEqual(self.john["6:1-15"], [
+            jesus, "matthew/philip-of-bethsaida-apostle",
+            "matthew/andrew-brother-of-simon-peter", "john/lad-with-barley-loaves-and-fishes"])
+        self.assertEqual(self.john["6:22-34"], [jesus, "exodus/moses"])
+        for ref in ("13:21-30", "19:25-27", "20:1-10", "21:20-25"):
+            self.assertIn("john/disciple-whom-jesus-loved", self.john[ref])
+            self.assertNotIn("matthew/john-son-of-zebedee", self.john[ref])
+
     def test_fishing_partners_and_requests(self):
         coast = self.matthew["4:18-22"]
         self.assertEqual(coast, self.mark["1:14-20"])

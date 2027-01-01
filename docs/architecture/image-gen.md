@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Check the two feedings and the witness at supper · January 1, 2027
+
+[Bread and witnesses](../section-review/portrait-audit.md) reviews sixteen scenes across six books. [Twelve reader links](https://github.com/bentlema/terraform/pull/138) merged. All 53 local portrait tests passed. The pinned KJV audit and local reader snapshot confirm 3,387 prompt digests and 612 selected primary identities. Of 4,834 drafts, 632 match tracked cast, 2,176 have holds and 2,026 lack individual assignments. The 111 unassigned sections with all exact matches selected need editorial review. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Distinguish the fishing partners and the two catches · January 1, 2027
 
 [Fishing accounts](../section-review/portrait-audit.md) compares eleven Gospel scenes, retaining the speakers in each Zebedee petition and distinguishing Luke’s breaking net from John’s intact net. [Eleven reader links](https://github.com/bentlema/terraform/pull/137) merged. Verified 4,834 ranges and unchanged cast assignments. 632 drafts match tracked cast, 2,176 have holds and 2,026 lack individual assignments. Python verification runs in CI while the workspace is offline. No approvals or deployment.
