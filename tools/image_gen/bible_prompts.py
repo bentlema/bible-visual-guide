@@ -174,6 +174,31 @@ def references(r):
     )
 
 
+# Keep raw research citations available for validation. Use the reviewed
+# generation in book lookups (Ezra 7:1-5 alongside 1 Chronicles 6:4-14).
+EXCLUDED_ANCHORS = {
+    "2-samuel/ahitub-2-samuel-8-17": "Ezr 7:2",
+    "1-chronicles/amariah-1-chronicles-6-7": "Ezr 7:3",
+    "1-chronicles/mattaniah-1-chronicles-9-15": "2Ch 20:14",
+}
+PRIESTLY_ANCHORS = {
+    "1-chronicles/ahitub-1-chronicles-6-11": "Ezr 7:2",
+    "1-chronicles/amariah-1-chronicles-6-11": "Ezr 7:3",
+    "1-chronicles/azariah-son-of-johanan": "Ezr 7:3",
+}
+
+
+def reviewed_references(row, refs):
+    key = row["id"]
+    result = [v for v in references(row) if v != EXCLUDED_ANCHORS.get(key)]
+    extra = PRIESTLY_ANCHORS.get(key)
+    if extra:
+        check(extra in refs and row["wording"] in refs[extra], "Check priestly parallel")
+        if extra not in result:
+            result.append(extra)
+    return result
+
+
 def check_family(rows, people):
     graph = {
         p["id"]: set((p.get("frontal") or {}).get("parents", {}).values())
@@ -552,11 +577,12 @@ def extend(catalog, rows, refs, books, earlier, style):
             else:
                 people[key] = p
         p["role"] = kind
-        p["anchors"] = [cite(q, books) for q in references(r)]
+        passages = reviewed_references(r, refs)
+        p["anchors"] = [cite(q, books) for q in passages]
         p["wording"] = r["wording"]
         p["passage"] = refs[r["ref"]]
         p["lookup_books"] = list(
-            dict.fromkeys(books[q.split()[0]]["slug"] for q in references(r))
+            dict.fromkeys(books[q.split()[0]]["slug"] for q in passages)
         )
         if r.get("src"):
             p["index_key"] = r["src"]

@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Align Ezra’s priestly lookups with the longer Chronicles genealogy · January 1, 2027
+
+[Ezra review](section-review/ezra-review.md) checks all 270 anchor phrases and 280 verses. Use the later Amariah and Ahitub for Ezra 7, add Azariah son of Johanan, and remove the disputed Mattaniah secondary reference from generated lookups. Preserve source validation. Reader PR 75 adds thirteen descent links and six parallel citations. Keep the unnamed Mahli occurrence open. No asset release. Continue with Nehemiah.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review 2 Chronicles namesakes and Jahaziel’s ancestry · January 1, 2027
 
 [2 Chronicles review](section-review/2-chronicles-review.md) covers both intake questions, all 131 wording anchors and the ordered 822-verse register. Preserve three additional held studies and three proposed links. The updated comparison finds 70 matching links and 108 waiting on 64 proposed IDs in a private roster check. Terraform PR 74 pairs fourteen existing relationships with further evidence. Continue in Ezra. No deployment or approval changes.
