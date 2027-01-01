@@ -220,6 +220,13 @@ def approved_people(people, snapshot):
     return selected
 
 
+def export_cast(slug, chapter, names, ids, holds):
+    """Resolve stage holds before combining tokens for the same person."""
+    assigned = [] if names == ['-'] else names
+    pending = [ids[n] for n in assigned if (slug, chapter, n) in holds]
+    return list(dict.fromkeys(ids[n] for n in assigned)), list(dict.fromkeys(pending))
+
+
 def review_group(names, held):
     if held:
         return 'flagged'
@@ -360,10 +367,9 @@ def audit(pce, inventory, snapshot=None, export=None):
                 if book in ('Le', 'Nu', 'De', 'Jos'):
                     require(ids[name] in approved, name)
             if export is not None:
-                assigned = [] if names == ['-'] else names
+                assigned, pending = export_cast(slug, int(chapter), names, ids, holds)
                 books[title].append([int(chapter), int(first), int(last or first), brief,
-                                     list(dict.fromkeys(ids[n] for n in assigned)),
-                                     [ids[n] for n in assigned if (slug, int(chapter), n) in holds]])
+                                     assigned, pending])
             group = review_group(names, ref in stage_review or ref in review_required)
             totals[group] += 1
             if group == 'cast_match':

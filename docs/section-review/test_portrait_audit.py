@@ -142,6 +142,29 @@ class ParallelRegisters(unittest.TestCase):
         self.jos = read("joshua")
         self.jdg = read("judges")
 
+    def test_samson_stage_holds_survive_export(self):
+        import json
+        from portrait_audit import review
+        family = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **family["people"]}
+        rules = family["scene_reviews"]["judges"]
+        self.assertEqual(rules["SamsonBaby"], {"13": "newborn"})
+        self.assertEqual(rules["SamsonCaptive"], {"16": "captivity"})
+        holds = {("judges", int(ch), name): stage
+                 for name in ("SamsonBaby", "SamsonCaptive")
+                 for ch, stage in rules[name].items()}
+        expected = {"13:24-25": True, "16:4-14": False, "16:15-22": True, "16:23-31": True}
+        lines = (review.HERE / "judges.txt").read_text(encoding="utf8").splitlines()
+        for ref, held in expected.items():
+            line = next(line for line in lines if line.startswith(ref + " "))
+            tokens = line.split(" | ")[0].split()[1:]
+            chapter = int(ref.split(":")[0])
+            cast, pending = review.export_cast("judges", chapter, tokens, ids, holds)
+            self.assertEqual(cast.count("judges/samson"), 1)
+            self.assertEqual(pending, ["judges/samson"] if held else [])
+            if ref == "16:15-22":
+                self.assertLess(tokens.index("Samson"), tokens.index("SamsonCaptive"))
+
     def test_timnath_visits(self):
         samson = "judges/samson"
         father = "judges/manoah"
