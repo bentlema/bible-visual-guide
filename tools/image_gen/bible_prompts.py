@@ -533,6 +533,20 @@ def registry_anchors(root, refs, books):
     return index
 
 
+def reviewed_returns(rows):
+    """Apply reviewed identity decisions without changing the pinned input."""
+    for row in rows:
+        if row["kind"] == "returning":
+            if row["id"] == "genesis/king-of-bela" and row["ref"] == "Ps 5:2":
+                # These seven uses of King are titles without a connection to Bela.
+                continue
+            if row["id"] == "joshua/jabin-king-of-hazor-in-joshua" and row["ref"] == "Ps 83:9":
+                # Sisera and the brook distinguish the account in Judges 4:2,7.
+                row = dict(row, id="judges/jabin-king-of-hazor-in-judges",
+                           name="Jabin, king of Canaan at Hazor")
+        yield row
+
+
 def extend(catalog, rows, refs, books, earlier, style):
     check(
         catalog["through_book"] == "1 Samuel"
@@ -546,6 +560,9 @@ def extend(catalog, rows, refs, books, earlier, style):
     indexed = set()
     for r in rows:
         check_anchor(r, refs)
+    rows = list(reviewed_returns(rows))
+    check(len({r["id"] for r in rows}) == len(rows), "Duplicate reviewed identity")
+    for r in rows:
         key = r["id"]
         kind = r["kind"]
         if kind == "returning":

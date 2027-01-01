@@ -154,6 +154,19 @@ class ResearchTests(unittest.TestCase):
         refs = {"Ezr 7:3": "The son of Amariah"}
         self.assertEqual(bible.reviewed_references(later, refs), ["1Ch 6:11", "Ezr 7:3"])
 
+    def test_title_and_namesake_review_preserves_intake(self):
+        rows = [
+            {"kind": "returning", "id": "genesis/king-of-bela", "ref": "Ps 5:2"},
+            {"kind": "returning", "id": "joshua/jabin-king-of-hazor-in-joshua",
+             "ref": "Ps 83:9", "name": "Jabin"},
+            {"kind": "returning", "id": "judges/sisera", "ref": "Ps 83:9"},
+        ]
+        original = deepcopy(rows)
+        result = list(bible.reviewed_returns(rows))
+        self.assertEqual(rows, original)
+        self.assertEqual([r["id"] for r in result],
+                         ["judges/jabin-king-of-hazor-in-judges", "judges/sisera"])
+
     def test_word_boundaries_and_unsupported_anchors(self):
         ref = {"Re 2:13": "even in those days wherein Antipas was my faithful martyr"}
         row = {
@@ -497,6 +510,16 @@ class CompleteEditionTests(unittest.TestCase):
         self.assertIn("1 Chronicles 25:3", musician["anchors"])
         self.assertNotIn("Nehemiah 11:15", musician["anchors"])
         self.assertNotIn("nehemiah", musician["lookup_books"])
+
+    def test_psalm_titles_and_jabin_lookups(self):
+        bela = self.people["genesis/king-of-bela"]
+        self.assertFalse(bela.get("anchors"))
+        self.assertIn("genesis", bela["lookup_books"])
+        early = self.people["joshua/jabin-king-of-hazor-in-joshua"]
+        later = self.people["judges/jabin-king-of-hazor-in-judges"]
+        self.assertNotIn("psalms", early["lookup_books"])
+        self.assertIn("Psalms 83:9", later["anchors"])
+        self.assertIn("psalms", later["lookup_books"])
 
     def test_dependencies_and_cross_book_age_continuity(self):
         solomon = self.people["2-samuel/solomon-son-of-david"]["frontal"]

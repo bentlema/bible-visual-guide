@@ -2811,7 +2811,8 @@
     "ArisaiEsther": "esther/arisai",
     "AridaiEsther": "esther/aridai",
     "VajezathaEsther": "esther/vajezatha",
-    "ServantUz": "job/servant-in-jobs-lament"
+    "ServantUz": "job/servant-in-jobs-lament",
+    "JabinJudgesPs": "judges/jabin-king-of-hazor-in-judges"
   },
   "columns": [
     "subject",
