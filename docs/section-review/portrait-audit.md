@@ -265,3 +265,9 @@ Numbers 11:24–30 places Eldad and Medad in the camp. Avoid adding two extra el
 [Delegation links](https://github.com/bentlema/terraform/pull/125) trace the twelve sent in 13:3–17 to the report before Moses and Aaron in 13:25–27. The father studies stay in the introductory register. The two bearers in 13:23 remain unnamed. Keep Caleb’s individual appeal in 13:30 distinct from Joshua and Caleb’s joint appeal in 14:6–9. A reporting link does not assign the adverse verdict to either man. Compare the outcome in 14:36–38.
 
 Deuteronomy 1:37 and 42–43 retain Moses as the speaker. Keep the Amorites and the comparison with bees in 1:44. Numbers 14:45 names Amalekites and Canaanites. Preserve both descriptions at Hormah without merging the groups.
+
+## Korah and the Reubenite households
+
+Keep [the two family registers](https://github.com/bentlema/terraform/pull/126) distinct. Genesis 46:9 reads Phallu. Numbers 26:5–9 and 1 Chronicles 5:3 read Pallu. Retain that generation between Reuben and Eliab when reading the shorter wording in Deuteronomy 11:6. Nemuel appears in the register but is not included in the summons of Numbers 16:12. On appears in 16:1 without an explicit later fate.
+
+Numbers 16:27 places Dathan and Abiram at their tent doors. Numbers 26:10 includes Korah in the swallowing but does not specify his position at the tents. Verse 11 preserves his children. Use Exodus 6:24 for their names in the register only. Do not add these sons to the incense bearers. Keep the 250 in 16:35 distinct from the 14,700 in 16:49. Psalm 106:16–23 moves from the rebellion to the earlier calf episode in its own sequence.

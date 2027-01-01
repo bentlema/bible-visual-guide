@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Distinguish the rebellion from the surviving family registers · January 1, 2027
+
+[Household review](../section-review/portrait-audit.md) traces Eliab through Pallu, keeps Nemuel outside the summons, and identifies Korah’s surviving sons in the register. Preserve the distinct events in Numbers 16–17 and the retellings in Numbers 26, Deuteronomy 11 and Psalm 106. [Reader evidence](https://github.com/bentlema/terraform/pull/126) adds nine links. Verified selected Numbers and Deuteronomy cast and all 4,834 ranges in memory. Totals remain 610 matches, 2,171 holds and 2,053 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace the scouts from the camp to Eshcol and Hormah · January 1, 2027
 
 [Camp and scout review](../section-review/portrait-audit.md) restores Moses and the twelve scouts in Numbers 13:17–25. Preserve unnamed bearers and distinguish the joint report from the adverse verdict. Restore Moses in Deuteronomy 1:37,42–43. [Reader links](https://github.com/bentlema/terraform/pull/125) include both recipients of the report. Checked all 4,834 ranges and the treatment register in memory. There are 610 matching casts, 2,171 holds and 2,053 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
