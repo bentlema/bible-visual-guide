@@ -30,6 +30,32 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_documented_identity_holds_survive_export(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        holds = review.stage_holds(data, ids, {(p["id"], p["stage"]) for p in data["proposals"]})
+        expected = []
+        for line in (review.HERE / "identity-cast.md").read_text(encoding="utf8").splitlines():
+            if line.startswith("| `"):
+                _, person, refs, decision, _ = line.split("|")
+                self.assertTrue(decision.strip())
+                for ref in refs.strip().split(", "):
+                    book, span = ref.rsplit(" ", 1)
+                    expected.append((book.lower().replace(" ", "-"), span, person.strip(" `")))
+        self.assertTrue(expected)
+        actual = []
+        for book in data["scene_reviews"]:
+            lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            for line in lines:
+                if not line.strip():
+                    continue
+                span, *names = line.split(" | ")[0].split()
+                _, pending = review.export_cast(book, int(span.split(":")[0]), names, ids, holds)
+                for person, stages in pending.items():
+                    if "identity-review" in stages:
+                        actual.append((book, span, person))
+        self.assertCountEqual(actual, expected)
+
     def test_repeated_cast_preserves_each_stage_once(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}
