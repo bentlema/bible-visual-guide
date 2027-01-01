@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,787 reviewed section anchors with 2,099 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,803 reviewed section anchors with 2,132 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -447,3 +447,11 @@ Read Zechariah and Malachi in their respective book order. Preserve the eighth m
 In Malachi 2:14 the LORD witnesses between the husband and the wife of his youth. Compare Malachi 3:1 with the messenger passages and 4:5–6 with Luke 1:17. Keep Matthew’s conditional wording and John’s answer in John 1:21. [Graph #223](https://github.com/bentlema/terraform/pull/223) compares callings and preserves distinct people. Live deployment remains unverified.
 
 Eleven descriptions revised. The reader indexed 4,198 directions and passed all 110 new simulated navigation checks. No changes to casting or approvals.
+
+## Comparing the Gospel genealogies
+
+Read Matthew 1 downward and Luke 3 upward. In Matthew 1:8 keep Joram and Ozias adjacent. Show Ahaziah, Joash and Amaziah only in a comparison margin (1 Chronicles 3:11–12 and 2 Chronicles 22:1,11, 24:27 and 26:1). In Matthew 1:11 compare Josias and Jechonias with Jehoiakim between them in 1 Chronicles 3:15–16 and 2 Kings 23:34 and 24:6. Keep the existing descent relationships and Matthew’s stated groups of fourteen.
+
+Compare Nathan and Solomon in 1 Chronicles 3:5. Preserve the order of Salathiel and Zorobabel in each Gospel and Pedaiah’s wording in 1 Chronicles 3:19. Keep the change of phrasing at Mary and the qualification about Joseph in Luke 3:23. Do not infer a legal explanation or create new parent links.
+
+Six descriptions revised. All 31,102 verse references remained in order. The register check verified 33 additional pairs in both directions and unchanged cast keys. Browser simulation remains pending for this batch after the workspace disconnected.

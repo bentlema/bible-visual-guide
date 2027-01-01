@@ -1,5 +1,13 @@
 # Architecture decision register
 
+## Comparing the Gospel genealogies · January 1, 2027
+
+Read Matthew 1 downward and Luke 3 upward. In Matthew 1:8 keep Joram and Ozias adjacent. Show Ahaziah, Joash and Amaziah only in a comparison margin (1 Chronicles 3:11–12 and 2 Chronicles 22:1,11, 24:27 and 26:1). In Matthew 1:11 compare Josias and Jechonias with Jehoiakim between them in 1 Chronicles 3:15–16 and 2 Kings 23:34 and 24:6. Keep the existing descent relationships and Matthew’s stated groups of fourteen.
+
+Compare Nathan and Solomon in 1 Chronicles 3:5. Preserve the order of Salathiel and Zorobabel in each Gospel and Pedaiah’s wording in 1 Chronicles 3:19. Keep the change of phrasing at Mary and the qualification about Joseph in Luke 3:23. Do not infer a legal explanation or create new parent links.
+
+Six descriptions revised. All 31,102 verse references remained in order. The register check verified 33 additional pairs in both directions and unchanged cast keys. Browser simulation remains pending for this batch after the workspace disconnected.
+
 ## Zechariah and Malachi · January 1, 2027
 
 Read Zechariah and Malachi in their respective book order. Preserve the eighth month and Sebat in Darius’s second year, then Chisleu in his fourth. Distinguish the fifth-month question in Zechariah 7 from the two fasts in the reply and the four in 8:19. Keep Heldai and Josiah in 6:10 and Helem and Hen in 6:14 without a new identity decision.
