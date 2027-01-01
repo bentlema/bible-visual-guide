@@ -170,6 +170,30 @@ def compile_waves(rosters, prior, report):
     return waves
 
 
+# Keep the sealed narrative directions intact for historical replay.
+REFERENCE_EDITS = {
+    "jephthah": ("One corner of the mouth tightens with a guarded question.",
+                 "Give him a focused, intense look with relaxed brows and closed lips."),
+    "jether-firstborn-of-gideon": ("Convey his hesitation through uncertain eyes and a lightly pressed mouth.",
+                                   "Give him a gentle closed-mouth smile."),
+    "abimelech-son-of-gideon": ("His lips purse slightly before he speaks.",
+                                "Give him a slight closed-mouth smirk."),
+    "jotham-son-of-jerubbaal": ("calling out from mount Gerizim. Give him a slender face, wavy dark brown hair lifted at one temple, light stubble, a fine high nose and a resolute expression. Part his lips naturally as if projecting his voice.",
+                                 "on mount Gerizim. Give him a slender face, wavy dark brown hair lifted at one temple, light stubble, a fine high nose and a focused, intense look with closed lips."),
+    "tola-son-of-puah": ("Let his expression convey patience as he listens.",
+                          "Give him a gentle closed-mouth smile."),
+    "daughter-of-jephthah": ("Her smile is spontaneous.",
+                              "Give her a gentle closed-mouth smile."),
+}
+
+
+def reference_brief(source, pid):
+    old, new = REFERENCE_EDITS[pid]
+    text = source["subject_direction"]
+    check(text.count(old) == 1, "Recheck the expression for " + pid)
+    return dict(source, subject_direction=text.replace(old, new), composition=j.guide.FRONT_VIEW)
+
+
 def deferred_drafts(rosters, report):
     """Prepare unbound drafts. Dependency order never proves a live parent approval."""
     source = {b["identity"]: b for sheet in rosters.values() for b in sheet}
@@ -178,7 +202,7 @@ def deferred_drafts(rosters, report):
     drafts = []
     for group in DEFERRED:
         roster = [
-            dict(source["judges/" + pid], composition=j.guide.FRONT_VIEW)
+            reference_brief(source["judges/" + pid], pid)
             for pid in group
         ]
         pin = j.digest(roster)
