@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace earlier passages across James through Jude · January 1, 2027
+
+[Reader review](../section-review/scene-links.md) adds 68 links and revises eight briefs. All 1,698 navigation directions passed in simulation. [Jude graph](https://github.com/bentlema/terraform/pull/181) completes the three warning pairs. No changes to casting, approval, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Connect Hebrews to the earlier accounts and restore both sons in Jacob’s blessing · January 1, 2027
 
 [Hebrews review](../section-review/hebrews-comparisons.md) adds 67 links and revises nine briefs. Reuse the selected Ephraim and Manasseh identities and retain Jacob’s older-adult hold. [Graph review](https://github.com/bentlema/terraform/pull/180) completes the shared-promise and witness pairs. All 1,562 directions passed simulated checks. No approval, rendering or deployment.
