@@ -598,6 +598,12 @@ The latest graph totals below use an in-memory comparison of the merged relation
 
 Do not turn shared register positions into automatic individual matches. Keep the Mizraim and Dedan lettering entries, the Benjamin generation question and the repeated names around Seir in review. The shared-parent comparison also includes Lot’s household where an individual may occupy more than one kinship role. Inspect the narrative before adding any link.
 
+## Petition, warning and intercession
+
+[Six dashboard links](https://github.com/bentlema/terraform/pull/166) distinguish the brothers’ petition to Pharaoh in Exodus 5:1–3, their locust warning in 10:3–6 and Pharaoh’s requests for prayer addressed to both in 8:8 and 9:27–28. The direction changes with the speaker. Pharaoh requests prayer. Moses and Aaron receive the request. Exodus 8:12,30 and 9:33 name Moses in the response. Do not assign an additional intercessor from the joint summons or supply a name for the singular pronoun in 10:18.
+
+At the river in 7:19–20 keep both brothers in view. The wording moves from a command concerning Aaron to both men acting and then a singular pronoun. In 8:6,17 Aaron is named at the waters and the dust. In 9:10,23 Moses scatters ashes and raises the rod toward heaven. Keep the witnesses and the person performing the action distinct.
+
 ## The midwives and Moses’ household
 
 [Exodus role links](https://github.com/bentlema/terraform/pull/165) distinguish the command to Shiphrah and Puah in 1:15–17 from the subsequent summons in 1:18–19. The order in 1:22 addresses all the people. In 2:5 the royal maid fetches the ark. In 2:7–9 the sister offers to call a nurse, calls the mother and Pharaoh’s daughter promises wages. Numbers 26:59 supplies Jochebed’s name. The adoption in Exodus 2:10 follows the child’s growth.
@@ -692,7 +698,7 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
 
-[Dashboard source at merge](https://github.com/bentlema/terraform/commit/76732ba0c9f49c0a793abd0190dfe9c32a7715b5) projects 6,500 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 24 additional links, including one possible link. Together the passes account for 6,521 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
+[Dashboard source at merge](https://github.com/bentlema/terraform/commit/be327641aa4b9d4c145a6afb156189170a86b488) projects 6,506 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 24 additional links, including one possible link. Together the passes account for 6,527 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
 
 | Proposed role | Additional links | Cast sections | Editorial decision |
 |---|---:|---:|---|

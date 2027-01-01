@@ -560,11 +560,18 @@ class ParallelRegisters(unittest.TestCase):
 
     def test_plague_audiences_and_summonses(self):
         king, moses, aaron = "exodus/pharaoh-exodus", "exodus/moses", "exodus/aaron"
-        for ref in ("7:8-13", "7:19-25", "8:8-15", "8:16-19", "8:25-32",
-                    "9:8-12", "9:27-35", "10:12-20", "12:29-36"):
+        for ref in ("5:1-5", "7:8-13", "7:19-25", "8:1-7", "8:8-15", "8:16-19",
+                    "8:25-32", "9:8-12", "9:27-35", "10:1-6", "10:7-11",
+                    "10:12-20", "12:29-36"):
             with self.subTest(ref=ref):
                 self.assertCountEqual(self.ex[ref], [king, moses, aaron])
-        self.assertCountEqual(self.ex["10:24-29"], [king, moses])
+        for ref in ("7:14-18", "8:20-24", "9:1-7", "9:13-21", "10:24-29"):
+            self.assertCountEqual(self.ex[ref], [king, moses], ref)
+        for ref in ("5:20-21", "6:9-13", "6:26-30", "7:1-7"):
+            self.assertCountEqual(self.ex[ref], [moses, aaron], ref)
+        self.assertEqual(self.ex["5:6-14"], [])
+        self.assertEqual(self.ex["5:15-19"], [king])
+        self.assertEqual(self.ex["9:22-26"], [moses])
         self.assertEqual(self.ex["12:21-28"], [moses])
 
     def test_midian_family_and_counsel(self):
