@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Correct the king of Bela and Jabin lookups in Psalms · January 1, 2027
+
+[Psalms review](../section-review/psalms-review.md) covers 116 headings, 2,461 verses and two identity decisions. Remove seven unrelated title matches from the king of Bela and assign Psalm 83:9 to the Judges Jabin. Preserve pinned research and all approved portraits. The private snapshot still needs reconciliation. Three scenes now cover the former 83:9–18 span. The register contains 4,834 drafts, 570 with matching cast. Terraform PR 80 adds five links. Continue in Proverbs.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Job’s two households and check dialogue continuity · January 1, 2027
 
 [Job review](../section-review/job-review.md) accounts for three identity questions, 20 intake anchors and 1,070 verses in 136 drafts. Add cast checks for the messengers, friends, Elihu and restored household. Keep Job’s unnamed servant in the editorial register only. Private reconciliation finds 115 of 185 links depend on 68 absent IDs. Reader PR 79 adds nine relationships and four citation extensions. No private write or approval. Continue in Psalms.
