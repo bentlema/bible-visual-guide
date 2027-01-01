@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Scene style reference · December 31, 2026
+
+Mark requested a reminder to review the [126-style illustration atlas](https://github.com/bentlema/public-domain-book-republishing/tree/main/research/illustration-atlas) when scene generation begins. The publishing repository maintains the collection. No style change or generation run is approved by this reference.
+
 ## Exodus in the family tree · December 31, 2026
 
 Use Jump to Exodus or a Moses, Aaron or Miriam shortcut. Follow View tree across book boundaries and Previous person to go back. The two catalogs each include 54 Exodus entries and the same 82 additional relationships. All are reachable from Adam when narrative and family links are traversed in either direction without possible links. Reachability does not imply descent.
