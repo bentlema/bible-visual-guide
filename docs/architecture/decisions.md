@@ -1,5 +1,12 @@
 # Architecture decision register
 
+## Genesis identity review · December 31, 2026
+
+Reviewed nine existing links against the checksum-verified KJV PCE. Cases 2 and 4–8 are probable. Cases 1, 3 and 9 remain unresolved. These are editorial judgments about mapping passages to IDs. No person was merged or added. Keep all nine out of default ancestry. The optional preview uses the six probable links only in generation lists and marks paths that depend on them with †. Keep sibling and co-parent inference unchanged.
+
+
+[Full KJV review and evidence](genesis-identity-review.md). Retain both Anahs and Dishons. Continue the cross-book inventory with Leviticus.
+
 ## Exodus in the family tree · December 31, 2026
 
 Use Jump to Exodus or a Moses, Aaron or Miriam shortcut. Follow View tree across book boundaries and Previous person to go back. The two catalogs each include 54 Exodus entries and the same 82 additional relationships. All are reachable from Adam when narrative and family links are traversed in either direction without possible links. Reachability does not imply descent.
