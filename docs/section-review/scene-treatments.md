@@ -6,7 +6,7 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 |---|---:|
 | Genesis | 20 |
 | Exodus | 85 |
-| Leviticus | 76 |
+| Leviticus | 70 |
 | Numbers | 35 |
 | Deuteronomy | 91 |
 | Joshua | 26 |
@@ -70,7 +70,7 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | 3 John | 0 |
 | Jude | 8 |
 | Revelation | 104 |
-| Total | 2,067 |
+| Total | 2,061 |
 
 | Treatment | Count | Direction |
 |---|---:|---|
@@ -80,8 +80,8 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | unresolved | 31 | Leave individual casting open pending identification. |
 | register | 42 | Use names and counts, preserving distinctions among households and totals. |
 | community | 71 | Show people collectively, with no invented focal identity. |
-| ritual | 69 | Show the sequence, materials and roles of an observance. |
-| instruction | 305 | Illustrate the law or address through a representative example or diagram. |
+| ritual | 68 | Show the sequence, materials and roles of an observance. |
+| instruction | 300 | Illustrate the law or address through a representative example or diagram. |
 | route | 13 | Follow the sequence of movement or stations. |
 | poetry | 451 | Keep figures of speech within the song or blessing. |
 | objects | 75 | Emphasize construction, measurements, materials or furnishings. |

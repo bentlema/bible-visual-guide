@@ -188,6 +188,18 @@ class ParallelRegisters(unittest.TestCase):
         with self.assertRaises(ValueError):
             check_stages(books, index, studies)
 
+    def test_leviticus_speakers_and_sanctuary(self):
+        brothers = ["exodus/moses", "exodus/aaron"]
+        for ref in ("11:1-23", "13:1-17", "14:33-47", "15:1-15", "16:1-10"):
+            self.assertEqual(self.lev[ref], brothers)
+        self.assertEqual(self.lev["16:11-19"], ["exodus/aaron"])
+        self.assertEqual(self.lev["16:29-34"], [])
+        for ref in ("21:16-24", "24:1-9"):
+            self.assertEqual(self.lev[ref], brothers + ["exodus/eleazar", "exodus/ithamar"])
+        self.assertEqual(self.lev["23:33-44"], ["exodus/moses"])
+        self.assertIn("leviticus/dibri", self.lev["24:10-12"])
+        self.assertNotIn("leviticus/dibri", self.lev["24:23"])
+
     def test_ordination_and_eighth_day(self):
         family = ["exodus/" + n for n in ("aaron", "nadab", "abihu", "eleazar", "ithamar")]
         leader = ["exodus/moses"]

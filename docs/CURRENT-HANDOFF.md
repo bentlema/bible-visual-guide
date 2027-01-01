@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Distinguish Leviticus speakers from illustrative cases · January 1, 2027
+
+[Leviticus review](section-review/portrait-audit.md) restores six sections with selected cast and separates the Day of Atonement, priestly listeners and the family panel for Shelomith’s son. [Reader evidence](https://github.com/bentlema/terraform/pull/122) identifies the surviving priests. Checked all ranges, treatment assignments and selected Leviticus cast in memory. The 4,834 drafts include 602 matching casts, 2,171 holds and 2,061 without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile the ordination instructions and the eighth day · January 1, 2027
 
 [Ordination review](section-review/portrait-audit.md) restores Aaron’s sons in seven sections, preserves the sequence in Exodus 29 and Leviticus 8–10, and distinguishes the surviving sons. [Reader evidence](https://github.com/bentlema/terraform/pull/121) adds thirteen links. All 4,834 ranges and the treatment register checked in memory. There are 596 matching casts, 2,171 holds and 2,067 sections without individual cast. Local Python tests await workspace recovery. No approvals or deployment.
