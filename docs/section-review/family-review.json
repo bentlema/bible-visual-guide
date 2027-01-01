@@ -2487,7 +2487,8 @@
     "LotPet": "genesis/lot",
     "GaiusRecipientOfThreeJo0": "3-john/gaius-recipient-of-3-john",
     "DiotrephesOf3ThreeJo1": "3-john/diotrephes-of-3-john",
-    "DemetriusCommendedInThreeJo2": "3-john/demetrius-commended-in-3-john"
+    "DemetriusCommendedInThreeJo2": "3-john/demetrius-commended-in-3-john",
+    "AntipasRev": "revelation/antipas-faithful-martyr-at-pergamos"
   },
   "columns": [
     "subject",
