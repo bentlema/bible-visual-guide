@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,344 reviewed section anchors with 1,466 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,381 reviewed section anchors with 1,504 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -295,8 +295,12 @@ Follow all 15 sections from Judges 13 through 16. The family’s opening landsca
 
 Hebrews 11:32 leads back to four judges. Keep the reading order and KJV spellings. Judges 5 retells the conflict in song. Judges 7:1 identifies Jerubbaal as Gideon. Leave the examples following the names in Hebrews without individual labels. [Nine interactions](https://github.com/bentlema/terraform/pull/200) include Phurah accompanying Gideon, Jether receiving a command he does not carry out, and the request for two months by Jephthah’s daughter.
 
+## Coast and trade
+
+Compare the ships hearing news of Tyre in Isaiah 23 with the ship representing Tyrus in Ezekiel 27. The silence of the coast in Isaiah 23:2 differs from the cries and hissing in Ezekiel 27:28–36. Keep the two portrayals distinct. Jeremiah 47:4 and Amos 9:7 connect the Philistines with Caphtor. The shared place does not assign a face to an ancestor.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,932 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 3,008 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.

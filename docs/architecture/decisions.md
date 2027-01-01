@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Distinguish genealogy lettering from coast and trade scenes · January 1, 2027
+
+[Review the coast and trade passages](../section-review/scene-links.md#coast-and-trade). Twelve exact names have 20 verse matches across the pinned text, all in genealogy lists. Retain lettering pending identity decisions. Revise seven sections and add 38 links. Tested 3,008 navigation directions in simulation. No rendering, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Connect Samson’s full sequence and the judges recalled in Hebrews · January 1, 2027
 
 [Judges and Hebrews 11](../section-review/scene-links.md#judges-and-hebrews-11) adds 66 links and revises eight briefs alongside [nine interactions](https://github.com/bentlema/terraform/pull/200). Verified all 14 steps between Samson’s 15 sections and tested 2,932 navigation directions in simulation. Eight Samson sections have matched cast in the snapshot. Preserve the seven holds. No rendering, approvals or deployment.
