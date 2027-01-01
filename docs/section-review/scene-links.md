@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 596 reviewed section anchors with 673 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 635 reviewed section anchors with 714 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -150,8 +150,18 @@ A continuous reading path runs from Acts 20:28–38 to the end of Acts. Consecut
 
 [Four-letter review](galatians-colossians.md) lists 26 Old Testament comparisons and explains 13 links within and between letters. Use the same messenger records across the reviewed readings. Preserve the open identification of Marcus.
 
+## Thessalonian letters through Philemon
+
+- **Thessalonica.** Both greetings name Paul, Silvanus and Timotheus. Acts 17:1–9 and 18:5 place Silas in the relevant company. Compare 2 Corinthians 1:19. The shared company supports a probable identification without an explicit alias. Preserve the existing provisional links. Keep Timothy’s departure and return in order in 1 Thessalonians 3.
+- **Resurrection and watchfulness.** Compare 1 Thessalonians 4:16–17 with 1 Corinthians 15:51–52 without adding a name for the archangel. Compare the armour in 1 Thessalonians 5:8 with Isaiah 59:17 and Ephesians 6:14–17. The breastplate in the Thessalonian passage represents faith and love. Preserve the distinct wording in each account.
+- **Timothy.** Compare 1 Timothy 2:13–14 with Genesis 2:7, 2:22 and 3:6. The studies for Adam and Eve remain assigned. For 1 Timothy 5:18–19 compare Deuteronomy 25:4, Luke 10:7 and Deuteronomy 19:15. Keep the labourer’s reward separate from the standard of evidence for an accusation. Compare 2 Timothy 2:19 with Numbers 16:5 as a verbal echo. The magicians in Exodus 7:11 remain unnamed there. The comparison does not assign Jannes and Jambres to a specific demonstration.
+- **Names and journeys.** Keep the Alexander of 1 Timothy 1:20 separate from the coppersmith. Do not transfer the motive reported for Demas to Crescens or Titus. Prisca beside Aquila in 2 Timothy 4:19 favours comparison with Priscilla in Romans 16:3. Keep the identity conditional. Tychicus’s dispatch to Ephesus in 2 Timothy 4:12 does not settle the choice between him and Artemas in Titus 3:12.
+- **Philemon.** Read all six sections in order. Distinguish the household greeting, appeal, conditional debt and desired lodging. Compare the greetings with Colossians 4:10–14. Keep the proposed Marcus and Lucas identifications open. Paul’s comparison of Onesimus to a son does not supply biological ancestry.
+
+[Graph evidence](https://github.com/bentlema/terraform/pull/179) separates letter recipients, greetings, warnings and requested visits. Reading links between letters compare testimony without establishing a shared prison term or a completed trip.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,346 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,428 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
