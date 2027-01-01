@@ -53,6 +53,8 @@ The section counts identify where to review first. Untracked cast, age, framing 
 
 ## Reference overlap in uncatalogued casts
 
+The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
+
 The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,071 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.

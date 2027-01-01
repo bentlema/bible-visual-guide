@@ -171,7 +171,7 @@ def check_guidance(register, rows, studies, books, pce):
 def check_treatments(register, books):
     """Check the explicit review scope without classifying unreviewed books."""
     allowed = {"landscape", "map", "sign", "unresolved", "register", "community",
-               "instruction", "ritual", "route", "objects", "poetry", "oracle", "vision"}
+               "instruction", "ritual", "route", "objects", "poetry", "oracle", "vision", "letter", "quotation"}
     counts = Counter()
     for book, groups in register.items():
         require(book in books, "unknown treatment book")
@@ -231,6 +231,7 @@ def run(pce, inventory, snapshot):
                 "Psalm heading index differs from pinned text")
         summary["psalm_heading_counts"] = {k: len(v) for k, v in headings.items()}
         treatments = json.loads((HERE / "scene-treatments.json").read_text(encoding="utf-8"))
+        require(set(treatments) == set(books), "treatment book coverage mismatch")
         summary["scene_treatments"] = check_treatments(treatments, books)
         summary["unassigned_outside_treatment_review"] = (
             totals["unassigned"] - sum(summary["scene_treatments"].values()))
