@@ -375,6 +375,15 @@ class CanonTests(unittest.TestCase):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         self.assertEqual(review.scene_links(books, links), links)
         self.assertIn(["Judges 16:15-22", "recalls", "Judges 13:1-7"], links)
+        for source, targets in {
+            "Psalms 83:9-10": ["Judges 7:16-22","Judges 4:1-5","Judges 4:11-16","Judges 4:17-24","Judges 5:19-23"],
+            "Psalms 83:11-12": ["Judges 7:23-25","Judges 8:18-21"],
+            "Isaiah 9:1-7": ["Judges 6:1-10","Judges 7:16-22"],
+            "Isaiah 10:24-34": ["Judges 7:23-25","Exodus 14:15-20","Exodus 14:21-25","Exodus 14:26-31"],
+            "1 Samuel 12:6-15": ["Genesis 46:28-30","Exodus 3:7-10","Exodus 4:27-31","Judges 4:1-5","Judges 6:25-32","Judges 11:29-33","1 Samuel 7:5-12","1 Samuel 11:1-5"],
+        }.items():
+            for target in targets:
+                self.assertIn([source, "recalls", target], links)
         for section in ("Joshua 2:8-14", "Joshua 2:15-21"):
             self.assertIn(["Joshua 6:22-25", "fulfills_oath", section], links)
         chapters = {int(a.split()[1].split(":")[0]) for a, kind, _ in links

@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,413 reviewed section anchors with 1,540 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,422 reviewed section anchors with 1,561 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -313,3 +313,13 @@ Read 2 Samuel 13–19 alongside the heading of Psalm 3. The heading identifies t
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
 An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 3,080 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+
+## Midian and the brook of Kison
+
+Psalm 83:9–12 draws several victories into one petition. Judges 4:2 identifies the king and captain. Follow the chariots to Kishon in 4:13 and the river in the song at 5:21. Keep the KJV spelling Kison in the psalm. Sisera reaches a tent on foot and the account of Jabin’s destruction follows in 4:23–24. Do not place either death at a reconstructed Endor battlefield. The rock and winepress belong to Oreb and Zeeb in 7:25. Zebah and Zalmunna are a separate pair in 8:21.
+
+Isaiah 9:4 compares a broken burden to the day of Midian. Read Judges 6:1–6 for the burden and 7:16–22 for the rout. Isaiah 10:26 names the rock of Oreb and then turns to Egypt. Exodus 14:16 gives the command about the rod. Verses 21 and 27 describe Moses stretching out his hand. Separate these visual cues.
+
+In 1 Samuel 12:6–15 the earlier history is spoken. Trace Jacob’s arrival, the call of Moses, Aaron’s meeting with him, the captain at Hazor, the naming of Jerubbaal, Jephthah’s victory, Samuel at Mizpeh and the threat from Nahash. The king of Moab is unnamed in verse 9. Retain Bedan in verse 11 without assigning Barak’s face. Do not infer a connection between the captain and the returning families in Ezra 2:53 or Nehemiah 7:55.
+
+The reader indexed 3,122 directions in the January 1 simulation. All 42 new directions passed button, focus and scroll checks with empty cast fixtures.
