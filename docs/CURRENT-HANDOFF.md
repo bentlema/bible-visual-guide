@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Compare the hearings, crucifixion and burial across the Gospels · January 1, 2027
+
+[Passion accounts](section-review/scene-links.md) add 62 connections and refine six briefs. Pilate answers about the inscription in John 19:22, reducing single-person candidates to 667. The [hearing graph](https://github.com/bentlema/terraform/pull/169) records both transfers. All 540 directions passed simulated navigation. No approval, rendering or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Compare Passover, Gethsemane and the palace courtyard · January 1, 2027
 
 [Passover comparisons](section-review/scene-links.md) add 57 links across the accounts and refine eight briefs. All 416 navigation directions passed simulated checks. [John 18 graph evidence](https://github.com/bentlema/terraform/pull/168) adds four person links without assigning the anonymous disciple a name. Cast holds unchanged. No approval, rendering or deployment.

@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 167 reviewed section anchors with 208 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 210 reviewed section anchors with 270 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -54,8 +54,18 @@ Matthew 24, Mark 13 and Luke 21 share the temple prediction, warnings, testimony
 - Compare the arrest across all four accounts. John 18:10 names Peter and Malchus. Luke 22:50–51 records the right ear and healing. Keep Mark’s young man anonymous. Leave the unidentified striker and servant unnamed within the Synoptic briefs.
 - John 18:13–16 establishes the order of arrival, the in-law connection and the other disciple’s role at the door. Verse 14 recalls John 11:49–52. Preserve the notice in 18:24 without deciding the questioner’s identity from the title alone. [Graph evidence](https://github.com/bentlema/terraform/pull/168) retains the provisional disciple separately from the beloved disciple and John son of Zebedee.
 
+## Judgment, crucifixion and burial
+
+- Matthew 27:9 names Jeremy. Preserve that attribution. Zechariah 11:12–13 supplies a comparison for silver and the potter. Leave the attribution question open.
+- Compare the kingship question in Matthew 27:11, Mark 15:2, Luke 23:3 and John 18:33. Luke 23:7–12 distinguishes referral to Herod from return to Pilate. Acts 4:27 pairs the rulers. Acts 3:13 and 13:28 recall the release dispute and demand for death. Compare 1 Timothy 6:13 with the testimony before Pilate. [Hearing evidence](https://github.com/bentlema/terraform/pull/169) preserves the directed transfers.
+- Keep the wife’s message and hand washing in Matthew. John 18:40 describes Barabbas as a robber. Compare Mark 15:7 and Luke 23:19 for the insurrection and murder. Follow each account’s robe description and scene order. Retain John 19:14’s approximate sixth hour at judgment and Mark 15:25’s third hour at crucifixion. Leave clock reconciliation open.
+- Matthew 27:32, Mark 15:21 and Luke 23:26 name Simon. John 19:17 shows Jesus bearing his cross. Avoid inventing a handover in John. John 19:19–22 gives Pilate a reply about the title without specifying where the exchange took place. Keep the dialogue separate from the distant view of the crosses.
+- Compare the lots in Matthew 27:35 and John 19:24 with Psalm 22:18. Mark 15:28 and Luke 22:37 recall Isaiah 53:12. Compare the cries in Matthew 27:46 and Mark 15:34 with Psalm 22:1, Luke 23:46 with Psalm 31:5, and John 19:28–30 with Psalm 69:21.
+- John 19:36 invites comparison with Exodus 12:46, Numbers 9:12 and Psalm 34:20. Keep these as possible textual connections without choosing an exclusive source. John 19:37 recalls Zechariah 12:10.
+- All four burial accounts name Joseph of Arimathaea. Keep the centurion’s confirmation in Mark and Nicodemus’s spices in John. Compare Matthew 27:63–64 with 17:23 for the third-day expectation without assuming the deputation witnessed that private teaching.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 416 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 540 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.

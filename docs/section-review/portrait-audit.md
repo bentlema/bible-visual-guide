@@ -52,11 +52,11 @@ The parallel lettering check verifies eight matching names and one local variant
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,082 have just one outstanding identity. In 668 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 668 sections involve 142 distinct people.
+Of 4,834 drafts, 645 have matching tracked cast, 2,213 have holds and 1,976 lack individual tokens. Among held drafts, 1,081 have just one outstanding identity. In 667 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 667 sections involve 142 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
-| Jesus Christ | 205 | Owner review only. Preserve separate newborn and childhood studies. |
+| Jesus Christ | 204 | Owner review only. Preserve separate newborn and childhood studies. |
 | Ezekiel | 35 | Check prophetic signs and appearances within visions. |
 | Solomon | 30 | Separate accession from mature reign. |
 | Jeremiah | 29 | Check undated scenes before assigning the call or later ministry. |
@@ -684,7 +684,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 208 scene connections separately from the 6,534 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 270 scene connections separately from the 6,536 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 
@@ -694,7 +694,9 @@ Run the optional [projection audit](projection_audit.py) with the same three pri
 PYTHONPATH="$TERRAFORM_ROOT/aws/portrait-dashboard" python3 docs/section-review/projection_audit.py "$PCE" "$INVENTORY" "$SNAPSHOT"
 ```
 
-[John 18 additions](https://github.com/bentlema/terraform/pull/168) bring the current source to 6,531 file-based links plus the three built-in Samson links. Jesus is led to Annas first. Keep the unnamed disciple’s three actions attached to the provisional palace-door role. Visible counts below describe the earlier audit snapshot. Refresh them with the private inputs before release.
+[Pilate and Herod](https://github.com/bentlema/terraform/pull/169) adds the appearance before Herod and the return to Pilate, bringing the source to 6,533 file-based links and three built-in family links. The two transfers are distinct directed actions in Luke 23:7 and 23:11. The other Gospel citations extend existing records.
+
+[John 18 additions](https://github.com/bentlema/terraform/pull/168) brought the source to 6,531 file-based links plus the three built-in Samson links. Jesus is led to Annas first. Keep the unnamed disciple’s three actions attached to the provisional palace-door role. Visible counts below describe the earlier audit snapshot. Refresh them with the private inputs before release.
 
 [Dashboard source at merge](https://github.com/bentlema/terraform/commit/76732ba0c9f49c0a793abd0190dfe9c32a7715b5) projects 6,500 person links for the local 3,422-ID roster. The second pass supplies IDs from the proposal register in memory with empty portrait histories. It exposes 24 additional links, including one possible link. Together the passes account for 6,521 file-based links and three built-in Samson family links. This comparison cannot detect a role absent from both inputs. Repeat against a refreshed inventory before reporting production visibility.
 
