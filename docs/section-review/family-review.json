@@ -1484,6 +1484,138 @@
       "reconciles": [],
       "decision": "Conditional visual continuity for the first-person speaker within chapter 3. No author attribution, family connection or historical identification.",
       "prompt": "Fully clothed adult man, frontal eye-level head and shoulders. Hollow cheeks, wide dark eyes meeting the viewer, short uneven beard, coarse flax tunic and a faded brown wrap. A narrow cool shadow under the brow, warm reflected light at the jaw. Restrained grief. Rich watercolor over engraved ink on warm ivory paper. No lettering, chains or wounds. Appearance is an artistic proposal."
+    },
+    {
+      "id": "ezekiel/linen-clad-man-with-inkhorn",
+      "name": "The man with the writer’s inkhorn",
+      "stage": "vision",
+      "evidence": [
+        "Ezekiel 9:2-4",
+        "Ezekiel 9:11",
+        "Ezekiel 10:2-7"
+      ],
+      "reconciles": [
+        "question/ezekiel-the-man-with-the-writers-inkhorn"
+      ],
+      "decision": "Keep a continuous linen-clad figure within the vision. Neither an ordinary genealogy entry nor an identification with the measuring guide.",
+      "prompt": "Adult male figure clothed in pale linen, direct steady gaze beneath straight brows, narrow face and short dark curls. Frontal waist-up study with a small writer’s inkhorn visible at his side. Cool shadows on folds edged by reflected amber light. Rich watercolor over fine engraved ink on ivory paper. No wings, measuring reed, halo or lettering. Facial details are interpretive."
+    },
+    {
+      "id": "daniel/man-in-linen-at-hiddekel",
+      "name": "The man clothed in linen by the river",
+      "stage": "vision",
+      "evidence": [
+        "Daniel 10:5-6"
+      ],
+      "reconciles": [
+        "question/daniel-the-man-clothed-in-linen-by-the-river"
+      ],
+      "decision": "Limit to the appearance in 10:5–6. Do not identify the subsequent speaker or assume the same person in chapter 12.",
+      "prompt": "A man clothed in linen with a girdle of fine gold. Suggest beryl in the body’s reflected light, lightning across the face, eyes like lamps of fire and forearms like polished brass. No wings or inkhorn. Single fully clothed figure, frontal waist-up portrait with direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering or national symbols. Unspecified details are artistic choices."
+    },
+    {
+      "id": "daniel/mighty-king-of-11-3",
+      "name": "The mighty king whose kingdom is divided",
+      "stage": "prophetic-role",
+      "evidence": [
+        "Daniel 11:3"
+      ],
+      "reconciles": [
+        "question/daniel-the-mighty-king-whose-kingdom-is-divided"
+      ],
+      "decision": "Scene-specific role only. No historical name, dynastic continuity or automatic ancestry. Do not propagate this likeness to later occurrences of the title.",
+      "prompt": "An alert adult ruler with a high forehead, short wavy dark hair and a plain ivory band. Deep indigo mantle fastened at one shoulder. Single fully clothed figure, frontal waist-up portrait with direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering or national symbols. Unspecified details are artistic choices."
+    },
+    {
+      "id": "daniel/southern-king-of-11-6",
+      "name": "Southern king in the agreement of Daniel 11:6",
+      "stage": "prophetic-role",
+      "evidence": [
+        "Daniel 11:6"
+      ],
+      "reconciles": [
+        "question/daniel-the-southern-rulers-in-daniels-prophecy"
+      ],
+      "decision": "Scene-specific role only. No historical name, dynastic continuity or automatic ancestry. Do not propagate this likeness to later occurrences of the title.",
+      "prompt": "Older man with a broad jaw, close silver beard and rust-red mantle. A small bronze clasp and a reserved diplomatic expression. Single fully clothed figure, frontal waist-up portrait with direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering or national symbols. Unspecified details are artistic choices."
+    },
+    {
+      "id": "daniel/daughter-of-southern-king",
+      "name": "The king’s daughter sent to make an agreement",
+      "stage": "prophetic-role",
+      "evidence": [
+        "Daniel 11:6"
+      ],
+      "reconciles": [
+        "question/daniel-the-kings-daughter-sent-to-make-an-agreement"
+      ],
+      "decision": "Scene-specific role only. No historical name, dynastic continuity or automatic ancestry. Do not propagate this likeness to later occurrences of the title.",
+      "prompt": "Adult royal envoy with steady brown eyes and dark hair beneath a light linen veil. Muted rust edging on a cream mantle recalls the southern court. Single fully clothed figure, frontal waist-up portrait with direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering or national symbols. Unspecified details are artistic choices."
+    },
+    {
+      "id": "daniel/northern-king-of-11-6",
+      "name": "Northern king in the agreement of Daniel 11:6",
+      "stage": "prophetic-role",
+      "evidence": [
+        "Daniel 11:6"
+      ],
+      "reconciles": [
+        "question/daniel-the-northern-rulers-in-daniels-prophecy"
+      ],
+      "decision": "Scene-specific role only. No historical name, dynastic continuity or automatic ancestry. Do not propagate this likeness to later occurrences of the title.",
+      "prompt": "An adult ruler with a long narrow nose, heavy brows, a black curled beard and a slate-blue cloak with a plain pewter fastening. Single fully clothed figure, frontal waist-up portrait with direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering or national symbols. Unspecified details are artistic choices."
+    },
+    {
+      "id": "daniel/daughter-of-women",
+      "name": "The daughter of women in Daniel’s prophecy",
+      "stage": "prophetic-role",
+      "evidence": [
+        "Daniel 11:17"
+      ],
+      "reconciles": [
+        "question/daniel-the-daughter-of-women-in-daniels-prophecy"
+      ],
+      "decision": "Scene-specific role only. No historical name, dynastic continuity or automatic ancestry. Do not propagate this likeness to later occurrences of the title.",
+      "prompt": "Adult woman with a rounded face and level, resolute gaze. Dark auburn braid beneath an olive head covering, charcoal outer wrap. Distinct from the earlier envoy. Single fully clothed figure, frontal waist-up portrait with direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering or national symbols. Unspecified details are artistic choices."
+    },
+    {
+      "id": "daniel/prince-of-11-18",
+      "name": "The prince who ends the reproach in Daniel’s prophecy",
+      "stage": "prophetic-role",
+      "evidence": [
+        "Daniel 11:18"
+      ],
+      "reconciles": [
+        "question/daniel-the-prince-who-ends-the-reproach-in-daniels-prophecy"
+      ],
+      "decision": "Scene-specific role only. No historical name, dynastic continuity or automatic ancestry. Do not propagate this likeness to later occurrences of the title.",
+      "prompt": "Mature man with a square greying beard and a weathered brow, wearing a short dark sea-green mantle over undyed linen. Composed expression. Single fully clothed figure, frontal waist-up portrait with direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering or national symbols. Unspecified details are artistic choices."
+    },
+    {
+      "id": "daniel/raiser-of-taxes",
+      "name": "The ruler described as a raiser of taxes",
+      "stage": "prophetic-role",
+      "evidence": [
+        "Daniel 11:20"
+      ],
+      "reconciles": [
+        "question/daniel-the-ruler-described-as-a-raiser-of-taxes"
+      ],
+      "decision": "Scene-specific role only. No historical name, dynastic continuity or automatic ancestry. Do not propagate this likeness to later occurrences of the title.",
+      "prompt": "A lean middle-aged ruler with thinning brown hair, a neatly clipped beard and a narrow ochre border along his dark tunic. Cool, attentive expression. Single fully clothed figure, frontal waist-up portrait with direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering or national symbols. Unspecified details are artistic choices."
+    },
+    {
+      "id": "daniel/successor-of-11-21",
+      "name": "The person who obtains the kingdom by flatteries",
+      "stage": "prophetic-role",
+      "evidence": [
+        "Daniel 11:21"
+      ],
+      "reconciles": [
+        "question/daniel-the-person-who-obtains-the-kingdom-by-flatteries"
+      ],
+      "decision": "Scene-specific role only. No historical name, dynastic continuity or automatic ancestry. Do not propagate this likeness to later occurrences of the title.",
+      "prompt": "Adult court figure with carefully arranged dark curls, smooth jaw and a restrained welcoming expression. Fine violet wool over a pale tunic. Single fully clothed figure, frontal waist-up portrait with direct gaze. Rich watercolor over engraved ink on warm ivory paper. No lettering or national symbols. Unspecified details are artistic choices."
     }
   ],
   "people": {
@@ -2904,7 +3036,17 @@
     "SeirIsa": "isaiah/caller-from-seir",
     "AchborJer": "jeremiah/achbor-father-of-elnathan",
     "ElnathanJer": "jeremiah/elnathan-son-of-achbor",
-    "LamentVoice": "lamentations/man-who-has-seen-affliction"
+    "LamentVoice": "lamentations/man-who-has-seen-affliction",
+    "InkhornEz": "ezekiel/linen-clad-man-with-inkhorn",
+    "LinenDan": "daniel/man-in-linen-at-hiddekel",
+    "MightyDan": "daniel/mighty-king-of-11-3",
+    "SouthDan": "daniel/southern-king-of-11-6",
+    "DaughterDan": "daniel/daughter-of-southern-king",
+    "NorthDan": "daniel/northern-king-of-11-6",
+    "DaughterLaterDan": "daniel/daughter-of-women",
+    "PrinceDan": "daniel/prince-of-11-18",
+    "TaxesDan": "daniel/raiser-of-taxes",
+    "FlatteryDan": "daniel/successor-of-11-21"
   },
   "columns": [
     "subject",
@@ -4040,6 +4182,18 @@
       "interceded_with",
       "Jehoiakim",
       "Jeremiah 36:25"
+    ],
+    [
+      "SouthDan",
+      "parent_of",
+      "DaughterDan",
+      "Daniel 11:6"
+    ],
+    [
+      "DaughterDan",
+      "approached_for_agreement",
+      "NorthDan",
+      "Daniel 11:6"
     ]
   ],
   "scene_reviews": {
@@ -4422,8 +4576,12 @@
       "ReedGuideEz": {
         "40": "vision",
         "42": "vision",
+        "43": "vision",
         "46": "vision",
         "47": "vision"
+      },
+      "InkhornEz": {
+        "9-10": "vision"
       }
     },
     "daniel": {
@@ -4437,6 +4595,33 @@
         "1": "training",
         "12": "later-service",
         "5-10": "later-service"
+      },
+      "LinenDan": {
+        "10": "vision"
+      },
+      "MightyDan": {
+        "11": "prophetic-role"
+      },
+      "SouthDan": {
+        "11": "prophetic-role"
+      },
+      "DaughterDan": {
+        "11": "prophetic-role"
+      },
+      "NorthDan": {
+        "11": "prophetic-role"
+      },
+      "DaughterLaterDan": {
+        "11": "prophetic-role"
+      },
+      "PrinceDan": {
+        "11": "prophetic-role"
+      },
+      "TaxesDan": {
+        "11": "prophetic-role"
+      },
+      "FlatteryDan": {
+        "11": "prophetic-role"
       }
     },
     "hosea": {
