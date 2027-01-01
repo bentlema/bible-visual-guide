@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review 2 Chronicles namesakes and Jahaziel’s ancestry · January 1, 2027
+
+[2 Chronicles review](../section-review/2-chronicles-review.md) covers both intake questions, all 131 wording anchors and the ordered 822-verse register. Preserve three additional held studies and three proposed links. The updated comparison finds 70 matching links and 108 waiting on 64 proposed IDs in a private roster check. Terraform PR 74 pairs fourteen existing relationships with further evidence. Continue in Ezra. No deployment or approval changes.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review thirteen 1 Chronicles questions and reconcile the Gibeon scenes · January 1, 2027
 
 [1 Chronicles review](../section-review/1-chronicles-review.md) records thirteen findings and checks 1,091 intake anchors and all 942 verses. Reuse existing Jehiel, Maachah and Abdon draft IDs across the Gibeon scenes. Keep chapter 8’s unnamed wording, both Kish positions and the unresolved Ner comparison. Terraform PR 73 adds parallel evidence for 17 existing links. No new likeness, private roster edit or approval. Continue with 2 Chronicles.
