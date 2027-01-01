@@ -544,6 +544,36 @@ class CanonTests(unittest.TestCase):
             ["Obadiah 1:15-18","parallel","Joel 2:28-32"],
         ):
             self.assertIn(expected, links)
+        micah = ["Micah 1:1-7","Micah 1:8-16","Micah 2:1-5","Micah 2:6-11","Micah 2:12-13","Micah 3:1-4","Micah 3:5-8","Micah 3:9-12","Micah 4:1-5","Micah 4:6-10","Micah 4:11-13","Micah 5:1-5","Micah 5:6-9","Micah 5:10-15","Micah 6:1-3","Micah 6:4-4","Micah 6:5-5","Micah 6:6-8","Micah 6:9-16","Micah 7:1-6","Micah 7:7-13","Micah 7:14-20"]
+        for earlier, later in zip(micah, micah[1:]):
+            self.assertIn([later, "continues", earlier], links)
+        for expected in (
+            ["Micah 6:4-4","recalls","Exodus 12:29-36"],
+            ["Micah 6:4-4","recalls","Exodus 12:37-42"],
+            ["Micah 6:4-4","recalls","Exodus 15:19-21"],
+            ["Micah 6:5-5","recalls","Numbers 22:1-14"],
+            ["Micah 6:5-5","recalls","Numbers 23:1-12"],
+            ["Micah 6:5-5","recalls","Numbers 23:13-26"],
+            ["Micah 6:5-5","recalls","Numbers 24:1-9"],
+            ["Micah 6:5-5","recalls","Numbers 24:10-14"],
+            ["Micah 6:5-5","recalls","Joshua 3:1-6"],
+            ["Micah 6:5-5","recalls","Joshua 3:14-17"],
+            ["Micah 6:5-5","recalls","Joshua 4:19-24"],
+            ["Micah 6:9-16","recalls","Leviticus 19:29-37"],
+            ["Micah 6:9-16","recalls","Deuteronomy 25:11-19"],
+            ["Micah 6:9-16","recalls","1 Kings 16:21-28"],
+            ["Micah 6:9-16","recalls","1 Kings 16:29-33"],
+            ["Micah 7:14-20","recalls","Exodus 14:26-31"],
+            ["Micah 7:14-20","recalls","Genesis 22:15-19"],
+            ["Micah 7:14-20","recalls","Genesis 28:10-15"],
+            ["Micah 7:14-20","recalls","Genesis 35:9-15"],
+            ["Jeremiah 26:16-19","recalls","Micah 3:9-12"],
+            ["Micah 4:1-5","parallel","Isaiah 2:1-5"],
+            ["Matthew 10:34-42","recalls","Micah 7:1-6"],
+            ["Luke 12:49-59","parallel","Micah 7:1-6"],
+            ["Matthew 2:1-8","recalls","Micah 5:1-5"],
+        ):
+            self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
         for earlier, later in zip(esther, esther[1:]):
             self.assertIn([later, "continues", earlier], links)

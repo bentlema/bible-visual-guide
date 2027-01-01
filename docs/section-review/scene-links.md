@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,679 reviewed section anchors with 1,952 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,711 reviewed section anchors with 1,996 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -415,3 +415,11 @@ Ten descriptions revised and 35 links added. After the workspace reconnected, al
 Follow Obadiah’s four sections. Compare the night thieves and grape gatherers in verse 5 with the reverse order in Jeremiah 49:9. The common images and the summons to the nations do not determine which account came first. Read Psalm 137:7 alongside the accusation in Obadiah 10–14 without supplying the invaders’ names or a siege date. Use Genesis for brotherhood and Edom’s name. Keep the houses of Jacob, Joseph and Esau collective. Leave Sepharad unlocated.
 
 Six descriptions revised. The reader indexed 3,904 directions and passed simulated focus and scroll checks for all 28 new directions. No new personal identities, casting or approval changes.
+
+## Micah’s message and its later readers
+
+Follow all 22 sections of Micah. Jeremiah 26:16–19 places the elders’ quotation of Micah 3:12 inside the debate over Jeremiah. Compare Micah 4:1–5 with Isaiah 2:1–5. Keep Bethlehem Ephratah and the thousands of Judah in Micah 5:2 alongside Matthew 2:6 and its princes of Juda. Preserve both passages’ wording.
+
+Micah 6:4–5 uses existing portrait matches. Separate Moses and Aaron’s nighttime summons from Miriam at the sea. Leave Balak and Balaam behind before tracing Israel from Shittim through Jordan to Gilgal. Compare the closing oath with Genesis 22, 28 and 35. No new casting or approval decisions.
+
+Nine descriptions revised. The reader indexed 3,992 directions across 1,996 links. All 88 new directions passed simulated navigation, focus and scroll checks.
