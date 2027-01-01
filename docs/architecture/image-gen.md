@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace the forty-eight Levite cities from Moab to Shiloh · January 1, 2027
+
+[Levite allotments](../section-review/portrait-audit.md) reconcile four household totals across eight scenes. Five additional drafts match approved cast. [Fifteen sibling links](https://github.com/bentlema/terraform/pull/132) merged. Verified all 4,834 ranges, cast tokens and treatment membership. 628 drafts match tracked cast, 2,172 have holds and 2,034 lack individual assignments. Python verification runs in CI while the workspace is offline. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Distinguish repeated names in seven First Chronicles registers · January 1, 2027
 
 [Household review](../section-review/portrait-audit.md) adds six drafts with matching cast and one requiring older David. [Reader evidence](https://github.com/bentlema/terraform/pull/131) merged after checking the added Exodus link. Verified 4,834 ranges, cast references and treatment membership. 623 drafts match tracked cast, 2,172 have holds and 2,039 lack individual assignments. Python checks run in CI while the workspace is offline. No approvals or deployment.

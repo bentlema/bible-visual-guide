@@ -288,6 +288,17 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
 
+    def test_levite_allotment_keys(self):
+        self.assertEqual(self.nu["35:1-8"], ["exodus/moses"])
+        self.assertNotIn("exodus/moses", self.jos["21:1-8"])
+        self.assertEqual(self.jos["21:9-26"], self.chr["6:54-60"])
+        self.assertEqual(self.jos["21:27-40"], self.chr["6:71-81"])
+        self.assertEqual(self.jos["21:1-8"][-3:], self.chr["6:61-70"])
+        self.assertEqual(self.chr["6:71-81"], ["genesis/gershon", "genesis/merari"])
+        self.assertEqual(self.chr["23:12-20"][-2:],
+                         ["exodus/gershom", "exodus/eliezer-son-of-moses"])
+        self.assertNotIn("genesis/gershon", self.chr["23:12-20"])
+
     def test_chronicles_household_registers(self):
         self.assertEqual(self.chr["4:21-23"], ["genesis/judah", "genesis/shelah"])
         self.assertIn("genesis/hezron-son-of-pharez", self.chr["4:1-8"])

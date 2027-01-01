@@ -39,7 +39,7 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 623 have matching tracked cast, 2,172 have holds and 2,039 lack individual tokens. Among held drafts, 1,055 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
+Of 4,834 drafts, 628 have matching tracked cast, 2,172 have holds and 2,034 lack individual tokens. Among held drafts, 1,055 have just one outstanding identity. In 669 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 669 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
@@ -57,7 +57,7 @@ Judges 14:7 makes the woman a participant in Samson’s conversation. In 14:10 h
 
 The [treatment register](scene-treatments.md) assigns one visual approach to every section without individual tokens across all 66 books. Thirty-one sections explicitly leave casting unresolved. Other treatment choices can still require editorial review.
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,039 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,034 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -303,3 +303,11 @@ Compare 2:3–5 with 4:1 and 4:21. Genesis 38:6–11 records the death of Judah�
 Compare Genesis 46:13, 21, 24 and Numbers 26:23–24, 35, 48–49 with 1 Chronicles 7:1–13. Keep Becher of Benjamin separate from Becher of Ephraim. Leave Job and Jashub, Jahzeel and Jahziel, Shillem and Shallum open for variant-name review. Preserve the written five in 7:3 without inventing a fifth named son.
 
 [Merari’s household](https://github.com/bentlema/terraform/pull/131) uses the Mahali of Exodus 6:19 as Merari’s son Mahli in Numbers 3:20 and 1 Chronicles 6:19, 23:21 and 24:26. Mushi’s son in 23:23 belongs one generation lower. Keep the parallels at 6:47 and 24:30 visible for identity review. The marriages in 23:22 identify households only. The older David study remains required at 23:6.
+
+## Levite cities and family headings
+
+In Numbers 35:1–8 Moses receives the command in Moab. Keep the two measurements separate and show six refuge cities within the total. Joshua 21:4–8, 19, 26, 33, 40–41 gives 13 cities to Aaron’s branch, 10 to the rest of Kohath, 13 to Gershon and 12 to Merari. Check the sum of 48 against Numbers 35:6–7 and compare 1 Chronicles 6:54–63. Use ancestral portraits in the legend. At Shiloh the request goes to Eleazar, Joshua and the tribal heads.
+
+Keep Hebron the city distinct from Kohath’s son. Joshua 21:11–13 and 1 Chronicles 6:55–56 distinguish the priests’ city and pasture from Caleb’s fields and villages. Retain Beeshterah at Joshua 21:27 and Ashtaroth at 1 Chronicles 6:71. Leave exact site equivalence and reconciliation of the lists for map review.
+
+The Gershom heading in 1 Chronicles 6:16–17, 62, 71 belongs to Levi’s son, called Gershon in Genesis 46:11 and Joshua 21:6. In 1 Chronicles 23:14–17 Gershom belongs to Moses with Eliezer as in Exodus 18:2–4. Follow [the three sibling groups](https://github.com/bentlema/terraform/pull/132) at 1 Chronicles 23:6, 12, 19. Compare the ordered four in 24:23 and preserve the supplied wording there.

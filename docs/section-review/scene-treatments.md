@@ -7,16 +7,16 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | Genesis | 20 |
 | Exodus | 85 |
 | Leviticus | 70 |
-| Numbers | 23 |
+| Numbers | 22 |
 | Deuteronomy | 89 |
-| Joshua | 26 |
+| Joshua | 24 |
 | Judges | 15 |
 | Ruth | 0 |
 | 1 Samuel | 7 |
 | 2 Samuel | 11 |
 | 1 Kings | 12 |
 | 2 Kings | 7 |
-| 1 Chronicles | 27 |
+| 1 Chronicles | 25 |
 | 2 Chronicles | 19 |
 | Ezra | 15 |
 | Nehemiah | 22 |
@@ -70,12 +70,12 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | 3 John | 0 |
 | Jude | 8 |
 | Revelation | 104 |
-| Total | 2,039 |
+| Total | 2,034 |
 
 | Treatment | Count | Direction |
 |---|---:|---|
 | landscape | 35 | Frame the environment and its change over time. |
-| map | 46 | Trace divisions, borders or spatial arrangements. Mark uncertain geography. |
+| map | 41 | Trace divisions, borders or spatial arrangements. Mark uncertain geography. |
 | sign | 24 | Keep the focus on the stated image, object or creature. |
 | unresolved | 31 | Leave individual casting open pending identification. |
 | register | 33 | Use names and counts, preserving distinctions among households and totals. |
