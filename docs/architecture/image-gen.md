@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Philippians through Second Thessalonians section review · December 31, 2026
+
+Four letters add 75 drafts across 16 chapters and 335 ordered KJV verses. The [section register](../section-review/README.md) spans Leviticus through 2 Thessalonians, 51 books, 1,029 chapters, 26,951 verses and 3,973 drafts. 213 have selected cast matches, 1,984 have tracked holds and 1,776 have no assigned portraits. [Reader PR 62](https://github.com/bentlema/terraform/pull/62) merged 28 links with four provisional associations. Private inventory check found all 19 linked people and no selected primaries for them. Browser and local Python reruns and deployment pending. No new renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Galatians and Ephesians section review · December 31, 2026
 
 Galatians and Ephesians add 59 drafts across 12 chapters and 304 ordered KJV verses. The [section register](../section-review/README.md) spans Leviticus through Ephesians, 47 books, 1,013 chapters, 26,616 verses and 3,898 drafts. 213 have selected cast matches, 1,955 have tracked holds and 1,730 have no assigned portraits. [Reader PR 61](https://github.com/bentlema/terraform/pull/61) merged fourteen links including four provisional fellowship links excluded from ancestry. Browser and local Python reruns and deployment pending. No new renders or approvals.
