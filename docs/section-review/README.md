@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Romans and Corinthians](romans-corinthians-review.md) and [Galatians through 2 Thessalonians](galatians-thessalonians-review.md) cover age continuity, similar names, messengers and reported roles.
+
 [John and Acts](john-acts-review.md) address ten questions about witnesses, offices and kinship, and separate the Damascus accounts from the later hearings.
 
 [Mark and Luke](mark-luke-review.md) document ten intake questions, the tomb speaker, and two genealogy compositions with selected portrait references.

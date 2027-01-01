@@ -1887,6 +1887,110 @@
       ],
       "decision": "Do not assume the same priest across proceedings.",
       "prompt": "Older man with a long greying beard, close-set eyes and ivory linen edged in dark blue. Single fully clothed frontal portrait with direct gaze, eye level, rich watercolor over fine engraved ink on warm ivory paper. No lettering. All unspecified features are artistic proposals."
+    },
+    {
+      "id": "genesis/abraham",
+      "stage": "about-100",
+      "name": "Abraham near one hundred",
+      "evidence": [
+        "Romans 4:18-22",
+        "Genesis 17:17",
+        "Genesis 21:5"
+      ],
+      "reconciles": [],
+      "decision": "Life-stage proposal for Romans 4:18–22 only. Preserve the existing primary and identity. Require a separate review of age and continuity.",
+      "prompt": "Age the approved Abraham to about one hundred. Silver-white beard with fine flyaway strands, deepened cheek and forehead lines, alert eyes and a calm, expectant gaze. Maintain the reference face proportions, complexion, eye colour and clothing palette. One fully clothed frontal head-and-shoulders portrait, direct gaze, rich watercolor over engraved ink on ivory paper. No lettering. Age cues are artistic choices."
+    },
+    {
+      "id": "genesis/sarah",
+      "stage": "age-90",
+      "name": "Sarah at ninety",
+      "evidence": [
+        "Romans 4:18-22",
+        "Genesis 17:17",
+        "Genesis 21:5"
+      ],
+      "reconciles": [],
+      "decision": "Life-stage proposal for Romans 4:18–22 only. Preserve the existing primary and identity. Require a separate review of age and continuity.",
+      "prompt": "Age the approved Sarah to ninety. Silver hair visible at the temples beneath her familiar covering, fine lines at the eyes, natural changes to the jawline and a thoughtful, steady gaze. Maintain the reference face proportions, complexion, eye colour and clothing palette. One fully clothed frontal head-and-shoulders portrait, direct gaze, rich watercolor over engraved ink on ivory paper. No lettering. Age cues are artistic choices."
+    },
+    {
+      "id": "romans/lucius-in-greetings",
+      "name": "Lucius sending greetings to Rome",
+      "stage": "identity-review",
+      "evidence": [
+        "Romans 16:21"
+      ],
+      "reconciles": [
+        "question/romans-lucius-sending-greetings-to-rome"
+      ],
+      "decision": "Check possible continuity with Lucius of Cyrene before a second study. Keep offscreen until compared with existing references.",
+      "prompt": "Mature man with high temples, tightly curled dark hair and an unbleached wool wrap. Single fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Age, dress and features are provisional design choices."
+    },
+    {
+      "id": "romans/jason-in-greetings",
+      "name": "Jason sending greetings to Rome",
+      "stage": "identity-review",
+      "evidence": [
+        "Romans 16:21"
+      ],
+      "reconciles": [
+        "question/romans-jason-sending-greetings-to-rome"
+      ],
+      "decision": "Check possible continuity with Jason of Thessalonica. Keep offscreen until compared with existing references.",
+      "prompt": "Adult man with a short square beard, broad brow and a muted indigo mantle. Single fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Age, dress and features are provisional design choices."
+    },
+    {
+      "id": "romans/sosipater-in-greetings",
+      "name": "Sosipater, kinsman of Paul",
+      "stage": "identity-review",
+      "evidence": [
+        "Romans 16:21"
+      ],
+      "reconciles": [
+        "question/romans-sosipater-kinsman-of-paul"
+      ],
+      "decision": "Check possible continuity with Sopater of Berea. Keep offscreen until compared with existing references.",
+      "prompt": "Adult man with a long nose and a wavy brown beard, wearing a narrow rust border on his tunic. Single fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Age, dress and features are provisional design choices."
+    },
+    {
+      "id": "romans/erastus-city-chamberlain",
+      "name": "Erastus the chamberlain",
+      "stage": "identity-review",
+      "evidence": [
+        "Romans 16:23"
+      ],
+      "reconciles": [
+        "question/romans-erastus-the-chamberlain"
+      ],
+      "decision": "Check the Erastus of Acts and 2 Timothy against this city office. Keep offscreen until compared with existing references.",
+      "prompt": "Middle-aged man with close grey curls, a reserved expression and finely woven brown mantle. No office insignia. Single fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Age, dress and features are provisional design choices."
+    },
+    {
+      "id": "1-corinthians/sosthenes-in-salutation",
+      "name": "Sosthenes, named with Paul in the greeting",
+      "stage": "identity-review",
+      "evidence": [
+        "1 Corinthians 1:1"
+      ],
+      "reconciles": [
+        "question/1-corinthians-sosthenes-named-with-paul-in-the-greeting"
+      ],
+      "decision": "Check possible continuity with the synagogue ruler. Keep offscreen until compared with existing references.",
+      "prompt": "Older man with prominent brows and a greying beard, muted green wool over plain linen. Single fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Age, dress and features are provisional design choices."
+    },
+    {
+      "id": "1-corinthians/gaius-baptized-by-paul",
+      "name": "Gaius baptized by Paul",
+      "stage": "identity-review",
+      "evidence": [
+        "1 Corinthians 1:14"
+      ],
+      "reconciles": [
+        "question/1-corinthians-gaius-baptized-by-paul"
+      ],
+      "decision": "Reconcile with the host in Romans and the other men of this name before binding a likeness. Keep offscreen until compared with existing references.",
+      "prompt": "Adult man with dark eyes, a rounded jaw and a faded blue tunic. Calm expression. Single fully clothed subject, frontal head and shoulders, direct gaze. Rich watercolor over fine engraved ink on warm ivory paper. No lettering. Age, dress and features are provisional design choices."
     }
   ],
   "people": {
@@ -3338,7 +3442,15 @@
     "PriestCouncilAc": "acts/high-priest-at-apostles-hearing",
     "JamesReportAc": "acts/james-to-be-told",
     "VisionManAc": "acts/macedonian-in-night-vision",
-    "PriestFestusAc": "acts/high-priest-before-festus"
+    "PriestFestusAc": "acts/high-priest-before-festus",
+    "AbrahamPromiseRo": "genesis/abraham",
+    "SarahPromiseRo": "genesis/sarah",
+    "LuciusRo": "romans/lucius-in-greetings",
+    "JasonRo": "romans/jason-in-greetings",
+    "SosipaterRo": "romans/sosipater-in-greetings",
+    "ErastusRo": "romans/erastus-city-chamberlain",
+    "SosthenesCor": "1-corinthians/sosthenes-in-salutation",
+    "GaiusCor": "1-corinthians/gaius-baptized-by-paul"
   },
   "columns": [
     "subject",
@@ -4618,6 +4730,42 @@
       "addressed",
       "PorciusFestusGovernorAc109",
       "Acts 25:2-3"
+    ],
+    [
+      "LuciusRo",
+      "sends_greeting_in_letter_of",
+      "PaulOfTarsusAc21",
+      "Romans 16:21"
+    ],
+    [
+      "JasonRo",
+      "sends_greeting_in_letter_of",
+      "PaulOfTarsusAc21",
+      "Romans 16:21"
+    ],
+    [
+      "SosipaterRo",
+      "sends_greeting_in_letter_of",
+      "PaulOfTarsusAc21",
+      "Romans 16:21"
+    ],
+    [
+      "ErastusRo",
+      "sends_greeting_in_letter_of",
+      "PaulOfTarsusAc21",
+      "Romans 16:23"
+    ],
+    [
+      "SosthenesCor",
+      "joins_salutation_of",
+      "PaulOfTarsusAc21",
+      "1 Corinthians 1:1"
+    ],
+    [
+      "PaulOfTarsusAc21",
+      "baptized",
+      "GaiusCor",
+      "1 Corinthians 1:14"
     ]
   ],
   "scene_reviews": {
@@ -5244,6 +5392,14 @@
     "zechariah": {
       "LineZ": {
         "2": "vision"
+      }
+    },
+    "romans": {
+      "AbrahamPromiseRo": {
+        "4": "about-100"
+      },
+      "SarahPromiseRo": {
+        "4": "age-90"
       }
     }
   },
