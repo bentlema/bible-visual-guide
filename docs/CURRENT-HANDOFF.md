@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Complete the 2 Samuel section draft and distinguish the royal households · December 31, 2026
+
+[Section review](section-review/README.md) now tracks 739 drafts across 201 chapters, 5,972 verses and eight whole books. 300 drafts carry a cast or stage hold. The 2 Samuel range is 112 sections over 695 verses. [Reader PR 36](https://github.com/bentlema/terraform/pull/36) merged 238 links including the Jashen review. All 238 have visible endpoints in the whole Bible fixture. Terraform rollout pending. The [supplement](section-review/family-review.json) contains 37 proposed studies and 109 links, some now cross-referenced by the reader. Do not add counts together or promote provisional profiles. Continue 1 Kings and preserve legacy Genesis and Exodus studies for reconciliation.
+
+Diagram review — Checked the offline audit against the pinned text and private inventory and traced the existing authenticated reader projection. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace Samuel’s household, Saul’s line and the ark in Jerusalem · December 31, 2026
 
 The [section register](section-review/README.md) now covers 664 draft studies, 183 chapters and 5,435 verses. 234 studies have explicit cast or stage holds. [Reader PR 35](https://github.com/bentlema/terraform/pull/35) merged 113 links. Terraform rollout pending. The [supplement](section-review/family-review.json) contains 28 portrait studies, 99 proposed links and three anchor reviews. Keep Ahiah separate from Ahijah. Continue 2 Samuel 7 and reconcile existing David household proposals with the reader, preserving history and the 1 Samuel intake questions.

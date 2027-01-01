@@ -1,5 +1,22 @@
 # Section review through Revelation
 
+## 2 Samuel 7–24 and reader reconciliation
+
+[Full chapter range](2-samuel.txt) now covers 695 verses exactly once, with 100 of 112 sections carrying tracked portrait holds. This is draft scene coverage. The source registry remains separate. [Reader data](https://github.com/bentlema/terraform/blob/f004ed3ffdfbfcab07bbcbcd03287315f73231b4/aws/portrait-dashboard/2-samuel.txt) touches 153 of 155 current entries. The watchman in 13:34 observes the returning princes without a recorded conversation. Preserve that scene association. Hold Ribai until the correct son is distinguished. Both browser fixtures passed, including both Mephibosheth lines. Whole-graph tests check missing book projections, duplicates and cycles in both ancestry modes. Existing 1 Samuel links are reused.
+
+**Review 15.** Keep 2-samuel/jashen → parent_of → 2-samuel/jonathan-2-samuel-23-32 unresolved. Jonathan can be read with the sons of Jashen in 23:32 or as the next entry. The parallel in 1 Chronicles 11:34 gives Jonathan son of Shage after the sons of Hashem. Do not resolve the discrepancy by adjacency. Exclude the link from both ancestry modes.
+
+**Names and relationships**
+
+- Keep Nathan the prophet separate from David's son and Nathan of Zobah. Compare the Zobah campaign and the mission from Hamath in 8:3–10 with 1 Chronicles 18:3–10. Preserve Toi/Tou, Joram/Hadoram and Hadadezer/Hadarezer spellings in their passages.
+- Jonathan's son at David's table has a son Micha (9:12). In 21:7–8 Jonathan's son is spared and Rizpah's son of Saul is separately named. The shorter designation in 19:24 does not change the table guest's father. Do not infer that Michal bore the five sons brought up for Adriel. Preserve 6:23, 21:8 and 1 Samuel 18:19 together for review.
+- Reuse Judges identities for Abimelech and his father in the recalled Thebez episode of 11:21. Compare Judges 7:1, 9:1–5 and 9:53–54. Keep original IDs and cite the parallel without adding a second ancestry branch or commissioning duplicates.
+- Separate Tamar in 13:1 from the daughter in 14:27. Preserve the three unnamed sons in 14:27 and the statement at the pillar in 18:18 without inventing deaths or dates. Do not infer a method of entanglement beyond the head in 18:9. Preserve the two Eliam entries in 11:3 and 23:34 pending stronger evidence. Keep Ithra's wording in 17:25 alongside Jether in 1 Chronicles 2:17. The parent relation to Amasa is explicit even while the differing designations remain under review.
+- Hold the proposed Ribai reference on the current Gittite profile. 15:19 and 18:2 describe the Gittite. 23:29 and 1 Chronicles 11:31 give the warrior's father and Gibeah affiliation. The [supplement](family-review.json) proposes a separate study. Preserve the two Elhanans, their respective paternal lines and the wording of 21:19 with 1 Chronicles 20:5. Do not merge the two Dodos merely by name.
+- Keep census framing and numbers passage-specific in 24 and 1 Chronicles 21. Compare fifty shekels of silver for the floor and oxen in 24:24 with six hundred shekels of gold for the place in 1 Chronicles 21:25. Do not invent a second transaction or convert the amounts into a single figure.
+
+The supplement's link history overlaps the newly projected graph. Deduplicate by canonical endpoints and type before import. Preserve all five earlier book questions. Profile proposals, including Cushi, infant Solomon and later David, remain subject to reconciliation and individual owner review. Next is 1 Kings.
+
 ## 1 Samuel and 2 Samuel 6
 
 [1 Samuel](1-samuel.txt) covers 810 verses in 100 draft sections. [2 Samuel](2-samuel.txt) reaches 158 verses in 37 sections. The new scenes include the ark leaving Abinadab's house in 2 Samuel 6:3 and the parallel transport account in 1 Chronicles 13:7. Both Uzzah and Ahio are called sons. Preserve Eleazar from 1 Samuel 7:1. Distinguish the cart from the later bearers in 2 Samuel 6:13 and 1 Chronicles 15:15. Preserve Nachon and Chidon in their respective accounts without asserting a modern site. Obededom the Gittite is the host here. Hold further identities for the Chronicles review. Michal's childlessness in 6:23 matters when interpreting 21:8.

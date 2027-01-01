@@ -327,6 +327,109 @@
       ],
       "decision": "Separate from Ahiah son of Ahitub. Hold both studies for cross-book reconciliation before import.",
       "prompt": "Age the same narrow face with fine creases above the cheeks, white hair at the temples and a silver beard. Show blindness through a gentle unfocused gaze, his head inclined toward the sound of approaching feet, without exaggerating the eyes. Solitary frontal head and shoulders on warm ivory, transparent earth pigments with fine engraved pen lines, neutral background and no lettering. The chosen facial structure and colours are artistic proposals."
+    },
+    {
+      "id": "ruth/david",
+      "name": "David during the later reign",
+      "stage": "later-reign",
+      "evidence": [
+        "2 Samuel 14:28",
+        "2 Samuel 15:30",
+        "2 Samuel 19:8",
+        "2 Samuel 21:15"
+      ],
+      "decision": "Use for the period of adult sons and the flight from Jerusalem. The retrospective chapters do not fix the king’s age. Reconcile against existing studies before import.",
+      "prompt": "Mature the Hebron likeness into a seasoned father and king. Retain his rounded chin, clear brown eyes with gently curved lids, full lower lip and dark waves. Deepen the creases at his eyes, thread silver through the beard and soften the neck. A plain woven mantle over the tunic. No crown. Keep grief and fatigue for individual scenes. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "ruth/david",
+      "name": "David in the closing testimony",
+      "stage": "older-adult",
+      "evidence": [
+        "2 Samuel 23:1-7",
+        "1 Kings 1:1"
+      ],
+      "decision": "An interpretive portrait for the introduction to the last words. No date for composition inferred. Compare the Kings portrait before commissioning.",
+      "prompt": "Use the same brown eyes, softly rounded chin and distinctive lower lip of David in Jerusalem. Narrow the cheeks with age and turn most of the wavy hair and beard silver. Slightly lowered shoulders beneath a warm linen wrap, with an attentive expression and direct gaze. No throne or deathbed. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-samuel/solomon-son-of-david",
+      "name": "Solomon at his naming",
+      "stage": "infant",
+      "evidence": [
+        "2 Samuel 12:24-25",
+        "1 Chronicles 3:5"
+      ],
+      "decision": "One child, also named Jedidiah. Preserve the young king study for later passages. Refer to approved parents only when available.",
+      "prompt": "Portray a swaddled infant with soft cheeks, a slight curl at the brow and brown eyes just opening. Support the head in cream linen folds with a fine muted-blue selvage. Use infant proportions and a relaxed natural gaze. No royal insignia or adult facial structure. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-samuel/cushi-messenger-of-joab",
+      "name": "Cushi, messenger sent by Joab",
+      "stage": "adult",
+      "evidence": [
+        "2 Samuel 18:21-23",
+        "2 Samuel 18:31-32"
+      ],
+      "decision": "Use the KJV designation. Do not equate him with unrelated later names or infer a specific ancestry from the designation.",
+      "prompt": "An adult runner with a long oval face, short dark curls, deep-set warm brown eyes and a neatly trimmed beard. A dusty undyed linen tunic with a dark woven edge. Alert direct gaze, breathing just settled after a long run. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-samuel/ittai-son-of-ribai",
+      "name": "Ittai of Gibeah, son of Ribai",
+      "stage": "adult",
+      "evidence": [
+        "2 Samuel 23:29",
+        "1 Chronicles 11:31"
+      ],
+      "decision": "Match Ithai by father, town and tribe. Keep separate from Ittai the Gittite in the flight from Jerusalem.",
+      "prompt": "A Benjamite warrior with a lean triangular face, gently sloped brows and a dark beard tapering at the jaw. A slate-blue mantle pinned at the shoulder over plain wool. Quiet steady gaze and no military emblem. Do not borrow the Gittite design. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-samuel/hezrai-the-carmelite",
+      "name": "Hezrai the Carmelite",
+      "stage": "adult",
+      "evidence": [
+        "2 Samuel 23:35",
+        "1 Chronicles 11:37"
+      ],
+      "decision": "Compare Hezro the Carmelite. Retain one design pending final alignment of the two lists.",
+      "prompt": "An adult man with a broad sun-weathered forehead, softly hooded eyes, dark wavy hair and a beard streaked at the sides. A narrow ochre binding on a coarse brown tunic. Direct gaze, relaxed brow and an unadorned collar. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-samuel/sibbechai-the-hushathite",
+      "name": "Sibbechai the Hushathite",
+      "stage": "adult",
+      "evidence": [
+        "2 Samuel 21:18",
+        "1 Chronicles 20:4",
+        "1 Chronicles 27:11"
+      ],
+      "decision": "Compare Sibbecai in 1 Chronicles 11:29. Do not silently collapse Mebunnai into this record.",
+      "prompt": "Adult warrior with a squared jaw, strong nose, gently arched brows, light brown eyes and closely cropped dark beard. Undyed wool with a rust-coloured shoulder edge. Direct and composed gaze without weapons or victory trophies. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-samuel/dodo-of-bethlehem",
+      "name": "Dodo of Bethlehem, father of Elhanan",
+      "stage": "adult",
+      "evidence": [
+        "2 Samuel 23:24",
+        "1 Chronicles 11:26"
+      ],
+      "decision": "Do not reuse the Ahohite father of Eleazar from 2 Samuel 23:9. The lists do not establish that the two fathers were one person.",
+      "prompt": "An adult man with rounded temples, broad cheeks, a softly forked dark beard and a fine grey band at the hairline. Plain earth-red woven mantle. Calm expression, level shoulders and no military office implied. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-samuel/shimeah-brother-of-david",
+      "name": "Shimeah, brother of David",
+      "stage": "adult",
+      "evidence": [
+        "2 Samuel 13:3",
+        "2 Samuel 21:21",
+        "1 Chronicles 20:7"
+      ],
+      "decision": "One provisional study for Shimeah and Shimea as David’s brother. Hold against Shammah and Shimma in 1 Samuel 17:13 and 1 Chronicles 2:13. No independent rendering while reconciliation is open.",
+      "prompt": "Study an adult family resemblance through curved upper eyelids and a softly rounded chin. Give him a broader cheek line and deeper brown eyes than David, a close wavy beard and a plain flax mantle. Use no royal symbols. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
     }
   ],
   "people": {
@@ -512,7 +615,78 @@
     "AhimelechNob": "1-samuel/ahimelech-priest-of-nob",
     "AbinadabSaul": "1-samuel/abinadab-son-of-saul",
     "AhitubNob": "1-samuel/ahitub-father-of-ahimelech",
-    "AhijahShilonite": "1-kings/ahijah-the-shilonite"
+    "AhijahShilonite": "1-kings/ahijah-the-shilonite",
+    "AbelWoman": "2-samuel/the-wise-woman-of-abel-who-negotiated-with-joab",
+    "Adino": "2-samuel/adino",
+    "Ahimaaz": "2-samuel/ahimaaz-2-samuel-15-27",
+    "Ahithophel": "2-samuel/ahithophel-the-counsellor",
+    "Amasa": "2-samuel/amasa-2-samuel-17-25",
+    "Araunah": "2-samuel/araunah",
+    "AttendantAmnon": "2-samuel/amnons-attendant-at-the-door",
+    "BahurimLad": "2-samuel/the-lad-who-reported-the-messengers-to-absalom",
+    "Barzillai": "2-samuel/barzillai-the-gileadite",
+    "Bathsheba": "2-samuel/bathsheba-daughter-of-eliam",
+    "Benaiah": "2-samuel/benaiah-son-of-jehoiada",
+    "Chimham": "2-samuel/chimham",
+    "EgyptianWarrior": "2-samuel/the-tall-egyptian-opposed-by-benaiah",
+    "EleazarWarrior": "2-samuel/eleazar-2-samuel-23-9",
+    "ElhananGob": "2-samuel/elhanan-son-of-jaareoregim",
+    "FirstChild": "2-samuel/the-first-child-of-david-and-bathsheba",
+    "GateWatch": "2-samuel/davids-watchman-who-distinguished-the-two-runners",
+    "GathWarrior": "2-samuel/the-tall-man-of-gath-with-twenty-four-digits",
+    "Hadadezer": "2-samuel/hadadezer",
+    "Hanun": "2-samuel/hanun-2-samuel-10-1",
+    "Hushai": "2-samuel/hushai-the-archite",
+    "Ishbibenob": "2-samuel/ishbibenob",
+    "IttaiGittite": "2-samuel/ittai",
+    "JoabFollower": "2-samuel/joabs-follower-who-rallied-the-men-by-amasa",
+    "Jonadab": "2-samuel/jonadab",
+    "JoramHamath": "2-samuel/joram-2-samuel-8-10",
+    "Machir": "2-samuel/machir-2-samuel-9-4",
+    "MephJonathan": "2-samuel/mephibosheth-son-of-jonathan",
+    "Micha": "2-samuel/micha-2-samuel-9-12",
+    "NathanProphet": "2-samuel/nathan-the-prophet",
+    "Newswoman": "2-samuel/the-young-woman-who-carried-news-to-enrogel",
+    "OakWitness": "2-samuel/the-man-who-refused-to-strike-absalom",
+    "PoorMan": "2-samuel/the-poor-man-of-nathans-ewe-lamb-parable",
+    "Porter": "2-samuel/the-porter-called-by-davids-watchman",
+    "PrinceWatchman": "2-samuel/the-young-watchman-who-saw-the-returning-princes",
+    "RichMan": "2-samuel/the-rich-man-of-nathans-ewe-lamb-parable",
+    "RunnerJonathan": "2-samuel/jonathan-2-samuel-15-27",
+    "Saph": "2-samuel/saph",
+    "ShammahLentils": "2-samuel/shammah-2-samuel-23-11",
+    "Sheba": "2-samuel/sheba-2-samuel-20-1",
+    "Shimei": "2-samuel/shimei-2-samuel-16-5",
+    "Shobach": "2-samuel/shobach",
+    "Shobi": "2-samuel/shobi",
+    "SolomonBaby": "2-samuel/solomon-son-of-david",
+    "TamarDaughter": "2-samuel/tamar-daughter-of-absalom",
+    "TamarSister": "2-samuel/tamar-sister-of-absalom",
+    "TekoaWoman": "2-samuel/the-wise-woman-of-tekoah",
+    "Toi": "2-samuel/toi",
+    "Traveller": "2-samuel/the-traveller-in-nathans-ewe-lamb-parable",
+    "Uriah": "2-samuel/uriah-the-hittite",
+    "UriahMessenger": "2-samuel/joabs-messenger-with-the-report-about-uriah",
+    "WarningMessenger": "2-samuel/the-messenger-who-warned-david-about-absalom",
+    "WarriorJonathan": "2-samuel/jonathan-2-samuel-21-21",
+    "WellWoman": "2-samuel/the-woman-who-covered-the-well-at-bahurim",
+    "Zadok": "2-samuel/zadok-the-priest",
+    "Ziba": "2-samuel/ziba",
+    "Ribai": "2-samuel/ribai",
+    "AbimelechRecall": "2-samuel/abimelech",
+    "Jerubbesheth": "2-samuel/jerubbesheth",
+    "GideonSource": "judges/gideon-son-of-joash",
+    "DavidLater": "ruth/david",
+    "DavidLast": "ruth/david",
+    "AbimelechSource": "judges/abimelech-son-of-gideon",
+    "Cushi": "2-samuel/cushi-messenger-of-joab",
+    "IttaiBenjamin": "2-samuel/ittai-son-of-ribai",
+    "Hezrai": "2-samuel/hezrai-the-carmelite",
+    "Sibbechai": "2-samuel/sibbechai-the-hushathite",
+    "DodoBethlehem": "2-samuel/dodo-of-bethlehem",
+    "Shimeah": "2-samuel/shimeah-brother-of-david",
+    "ElhananBethlehem": "2-samuel/elhanan-son-of-dodo",
+    "ShammahJesse": "1-samuel/shammah-son-of-jesse"
   },
   "columns": [
     "subject",
@@ -1114,6 +1288,66 @@
       "confronted",
       "David",
       "2 Samuel 6:20-22"
+    ],
+    [
+      "Joab",
+      "sent",
+      "Cushi",
+      "2 Samuel 18:21"
+    ],
+    [
+      "Cushi",
+      "reported_to",
+      "David",
+      "2 Samuel 18:31-32"
+    ],
+    [
+      "Ribai",
+      "parent_of",
+      "IttaiBenjamin",
+      "2 Samuel 23:29"
+    ],
+    [
+      "IttaiBenjamin",
+      "served",
+      "David",
+      "2 Samuel 23:29"
+    ],
+    [
+      "Hezrai",
+      "served",
+      "David",
+      "2 Samuel 23:35"
+    ],
+    [
+      "Sibbechai",
+      "killed",
+      "Saph",
+      "2 Samuel 21:18"
+    ],
+    [
+      "DodoBethlehem",
+      "parent_of",
+      "ElhananBethlehem",
+      "2 Samuel 23:24"
+    ],
+    [
+      "Shimeah",
+      "sibling_of",
+      "David",
+      "2 Samuel 13:3"
+    ],
+    [
+      "Shimeah",
+      "parent_of",
+      "Jonadab",
+      "2 Samuel 13:3"
+    ],
+    [
+      "Shimeah",
+      "parent_of",
+      "WarriorJonathan",
+      "2 Samuel 21:21"
     ]
   ],
   "scene_reviews": {
@@ -1160,7 +1394,22 @@
         "2-4": "age-30"
       },
       "DavidJerusalem": {
-        "5-6": "early-jerusalem"
+        "5-12": "early-jerusalem"
+      },
+      "DavidLater": {
+        "13-24": "later-reign"
+      },
+      "DavidLast": {
+        "23": "older-adult"
+      },
+      "SolomonBaby": {
+        "12": "infant"
+      },
+      "Cushi": {
+        "18": "adult"
+      },
+      "Sibbechai": {
+        "21": "adult"
       }
     },
     "ruth": {
@@ -1231,6 +1480,58 @@
       ],
       "action": "hold",
       "reason": "Same royal name and city. Maoch versus Maachah and the later reign leave continuity versus a later ruler open."
+    },
+    {
+      "person": "IttaiGittite",
+      "keep": [
+        "2 Samuel 15:19-22",
+        "2 Samuel 18:2"
+      ],
+      "review": [
+        "2 Samuel 23:29",
+        "1 Chronicles 11:31"
+      ],
+      "action": "propose_reassignment",
+      "candidate": "IttaiBenjamin",
+      "reason": "Reserve the Gibeah patronymic for the Benjamite roster. Remove the proposed Ribai reference from the Gittite at reconciliation."
+    },
+    {
+      "person": "AbimelechRecall",
+      "keep": [
+        "2 Samuel 11:21"
+      ],
+      "review": [
+        "Judges 9:50-54"
+      ],
+      "action": "reuse_existing",
+      "candidate": "AbimelechSource",
+      "reason": "Same ruler and distinctive Thebez millstone episode. Preserve the citation under the earlier likeness and suppress any duplicate portrait."
+    },
+    {
+      "person": "Jerubbesheth",
+      "keep": [
+        "2 Samuel 11:21"
+      ],
+      "review": [
+        "Judges 7:1",
+        "Judges 9:1-5"
+      ],
+      "action": "reuse_existing",
+      "candidate": "GideonSource",
+      "reason": "Retain the spelling in the quotation. Abimelech’s father is identified through Jerubbaal in Judges. Reuse Gideon."
+    },
+    {
+      "person": "Shimeah",
+      "keep": [
+        "2 Samuel 13:3"
+      ],
+      "review": [
+        "1 Samuel 17:13",
+        "1 Chronicles 2:13"
+      ],
+      "action": "hold",
+      "candidate": "ShammahJesse",
+      "reason": "Compare the variants and the sons of Jesse before choosing the earlier Shammah record."
     }
   ]
 }
