@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Separate the Transfiguration study from ordinary ministry scenes · January 1, 2027
+
+[Appearance review](../section-review/portrait-audit.md) adds an owner-review study in four passages and checks 18 appearances across six treatments. [Reading paths](../section-review/scene-links.md) adds 27 connections. All 2,346 directions passed simulation. Use [validator #197](https://github.com/bentlema/terraform/pull/197) before packaging. No rendering, approval or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Connect all 35 portrait guidance entries to their comparison passages · January 1, 2027
 
 [Passage review](../section-review/scene-links.md) adds 19 pairs and tests every comparison. The [reader](https://github.com/bentlema/terraform/pull/196) distinguishes 13 cast appearances from 39 reference-only results in simulation. All 2,292 link directions passed simulation. No production prompt, approval, rendering or deployment change.

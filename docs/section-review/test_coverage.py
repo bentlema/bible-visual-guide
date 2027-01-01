@@ -30,6 +30,33 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_jesus_appearance_holds_keep_one_identity(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = {**review.CAST, **data["people"]}
+        studies = {(p["id"], p["stage"]) for p in data["proposals"]}
+        holds = review.stage_holds(data, ids, studies)
+        person = "matthew/jesus-christ"
+        for book, spans, stage in (
+            ("matthew", "1:18-25", "newborn"),
+            ("matthew", "2:9-12 2:13-18 2:19-23", "young-child"),
+            ("luke", "2:1-7 2:8-20 2:21-24 2:25-35 2:36-40", "newborn"),
+            ("luke", "2:41-50 2:51-52", "age-12"),
+            ("matthew", "17:1-8", "transfiguration"),
+            ("mark", "9:2-13", "transfiguration"),
+            ("luke", "9:28-36", "transfiguration"),
+            ("2-peter", "1:16-18", "transfiguration"),
+            ("revelation", "1:12-16 1:17-20", "candlesticks"),
+            ("revelation", "19:11-16", "rider"),
+        ):
+            lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            for span in spans.split():
+                with self.subTest(book=book, span=span):
+                    row, = [line for line in lines if line.startswith(span + " ")]
+                    names = row.split(" | ")[0].split()[1:]
+                    cast, pending = review.export_cast(book, int(span.split(":")[0]), names, ids, holds)
+                    self.assertEqual(cast.count(person), 1)
+                    self.assertEqual(pending[person], [stage])
+
     def test_portrait_guidance_comparisons_are_reachable(self):
         guide = json.loads((review.HERE / "portrait-guidance.json").read_text(encoding="utf8"))
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))

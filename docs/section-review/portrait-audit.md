@@ -53,6 +53,12 @@ The [identity cast review](identity-cast.md) checks each explicit identity hold 
 | Isaiah 20:1 | Tartan sent by Sargon | The envoy at Jerusalem in 2 Kings 18:17 has a different commission. Reserve the comparison. Adding the Ashdod role moves this draft out of the single-person shortlist. |
 | 2 Chronicles 31:12–13 | Jehiel under Cononiah and Shimei | Keep him first among the ten overseers. Avoid transferring the Heman family relationship from 29:14. |
 
+## Jesus Christ and the mountain accounts
+
+The 227th editorial study preserves one identity and adds a separate transfiguration hold in Matthew 17:1–8, Mark 9:2–13, Luke 9:28–36 and 2 Peter 1:16–18. All four sections already had multiple outstanding people. The single-person shortlist is unchanged. Owner review remains required.
+
+Keep the newborn in Matthew 1 and Luke 2 distinct from the young child in Matthew 2 and the twelve-year-old in Luke 2:41–52. Luke 2:40 and 2:52 use narration for growth. Keep the figure among the candlesticks and the rider in Revelation separate from the mountain treatment. These six treatments share one character record.
+
 ## Multiple stages in one section
 
 Thirteen sections use multiple tokens for one person. Keep one entry in the reader and retain every pending stage in first appearance order. The export test checks all thirteen against the actual briefs. The selected primary alone cannot clear a change of age or condition.
@@ -260,7 +266,7 @@ The [poetry review](scene-treatments.md) adds six casts with outstanding require
 
 ## Reader stage detail
 
-The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 895 sections have 986 held person appearances and 990 stage labels. These counts overlap the broader portrait holds.
+The optional schema 1 `stages` index uses book, chapter and inclusive range (repeat a single verse), then held person ID. Each ordered list preserves the study labels for that person. The six-field scene rows keep one link per person. In this snapshot 899 sections have 990 held person appearances and 994 stage labels. These counts overlap the broader portrait holds.
 
 In Judges 16:15–22 the adult and captive resolve to a single Samson entry with captivity pending. In Acts 7:17–29 keep both infant and age forty for Moses. In Acts 22:1–5 retain student and mature ministry for Paul. A study label describes the pending illustration, without establishing a disputed identity or granting approval. Rebuild with the [compatible reader](https://github.com/bentlema/terraform/pull/113).
 
@@ -736,7 +742,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 1,146 scene connections separately from the 6,777 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 1,173 scene connections separately from the 6,777 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 

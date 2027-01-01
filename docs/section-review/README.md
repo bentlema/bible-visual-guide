@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Appearance review](portrait-audit.md) preserves one identity across six treatments. Package the reader with Transfiguration stage support.
+
 [Portrait guidance](scene-links.md) links comparison passages without assigning reference-only entries to the cast.
 
 [Local assignments](portrait-audit.md) adds three proposed portrait studies. Keep Ophel, Ashdod and storehouse roles separate from similar names elsewhere.

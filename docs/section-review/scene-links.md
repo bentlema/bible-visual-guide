@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,123 reviewed section anchors with 1,146 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,149 reviewed section anchors with 1,173 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -244,8 +244,14 @@ Compare the book discovery and delegation in 2 Kings 22 with 2 Chronicles 34. Pr
 
 The simulated reader used all 35 guidance entries and returned 52 results across those filters. Thirteen were cast appearances and 39 were references only. All 52 returned to the expected chapter card.
 
+## Birth, childhood and the mountain
+
+Read Matthew 1:18 through 2:23 and Luke 1–2 in each book’s own sequence. The birth accounts share a comparison. Keep the shepherds at the manger and the visitors from the east at the house. Do not infer the child’s exact age from Herod’s order. Follow Luke 2:21–24 back to the naming instruction, dedication of the firstborn and purification offering separately.
+
+Matthew 17 and Mark 9 say after six days. Luke 9 says about eight days after the sayings. Keep each caption local. Matthew emphasizes the face, Mark the whiteness of the clothing, and Luke prayer and the conversation about Jerusalem. Peter recalls the voice and majesty. Use the [reader validator](https://github.com/bentlema/terraform/pull/197) with support for the transfiguration label before packaging this register.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,292 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 2,346 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
