@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Trace 2 Kings through the release of Jehoiachin · December 31, 2026
+
+The [section register](../section-review/README.md) adds 124 drafts across 719 verses in 25 chapters and eight age studies. The audit now covers 983 drafts in 248 chapters, 7,507 verses and 521 sections with tracked holds. Six tests passed. [Reader PR 38](https://github.com/bentlema/terraform/pull/38) and [PR 39](https://github.com/bentlema/terraform/pull/39) merged 280 cited records in total. Deployment awaits Terraform adoption. No renders, approvals or production inventory writes. Continue with 1 Chronicles, comparing genealogy lists against existing people.
+
+Diagram review — Checked the offline audit against the pinned text and private inventory and traced the existing authenticated reader projection. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review Solomon and the divided kingdom in 1 Kings · December 31, 2026
 
 The [section register](../section-review/README.md) adds 120 drafts covering all 816 verses in 22 chapters, seven portrait studies and ten proposed links. Totals across Leviticus through 1 Kings are 859 drafts, 223 chapters, 6,788 verses and 407 sections with tracked portrait holds. Six regression tests passed. [Reader PR 37](https://github.com/bentlema/terraform/pull/37) merged 202 evidence records with an unresolved parent in case 16. Live deployment awaits Terraform adoption. No rendering, approvals or inventory writes. Continue with 2 Kings and reconcile the earlier Genesis and Exodus material separately.

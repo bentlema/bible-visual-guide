@@ -501,6 +501,88 @@
       ],
       "decision": "Letters distinguish two actors only. No assertion about their speaking order.",
       "prompt": "Adult townsman of Jezreel. Long cheeks, receding wavy hair, narrow grey beard and a brown shoulder cloth over muted blue linen. Neutral forward gaze without caricature or signs of guilt. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-kings/joash-son-of-ahaziah",
+      "name": "Joash hidden by Jehosheba",
+      "stage": "infant",
+      "evidence": [
+        "2 Kings 11:2-3"
+      ],
+      "decision": "Retain the existing portrait. Review this age interpretation against the same identity before rendering.",
+      "prompt": "An infant in unbleached swaddling folds with rounded brow, full cheeks, slight chin and soft loose curls beginning above the ears. Show an awake gaze. No diadem or adult regalia. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-kings/joash-son-of-ahaziah",
+      "name": "Joash supervising repairs",
+      "stage": "adult",
+      "evidence": [
+        "2 Kings 12:6-8"
+      ],
+      "decision": "Retain the existing portrait. Review this age interpretation against the same identity before rendering.",
+      "prompt": "Mature the seven-year-old’s round brow, short chin and thick loose curls into a king around thirty with a neat beard, focused eyes and cream linen under a woven ochre mantle. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-kings/elisha-son-of-shaphat",
+      "name": "Elisha at his last counsel",
+      "stage": "older-adult",
+      "evidence": [
+        "2 Kings 13:14-19"
+      ],
+      "decision": "Retain the existing portrait. Review this age interpretation against the same identity before rendering.",
+      "prompt": "Retain his compact face, observant dark eyes and bald crown. Turn the fringe and rounded beard silver. Show weariness in lowered shoulders beneath plain wool, with steady attention in the eyes. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-kings/azariah-also-called-uzziah",
+      "name": "Azariah living separately",
+      "stage": "later-reign",
+      "evidence": [
+        "2 Kings 15:5-7"
+      ],
+      "decision": "Retain the existing portrait. Review this age interpretation against the same identity before rendering.",
+      "prompt": "Age the long chin, straight brow and large brown eyes into late maturity. Grey curls beneath a narrow band, linen collar and simple mantle. Avoid invented medical details and use dignified stillness. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-kings/manasseh-son-of-hezekiah",
+      "name": "Manasseh in Jerusalem",
+      "stage": "adult",
+      "evidence": [
+        "2 Kings 21:3-9"
+      ],
+      "decision": "Retain the existing portrait. Review this age interpretation against the same identity before rendering.",
+      "prompt": "Keep the rising forehead, high bridge, short upper lip and fine dark hair of the young king. Add a mature jaw, trimmed beard and deep blue wool with restrained edging. Avoid villain caricature. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "1-kings/josiah-king-of-judah",
+      "name": "Josiah at the reading of the law",
+      "stage": "adult",
+      "evidence": [
+        "2 Kings 22:3-11"
+      ],
+      "decision": "Retain the existing portrait. Review this age interpretation against the same identity before rendering.",
+      "prompt": "A young adult with the tapering cheeks, thoughtful large brown eyes and dark waves of the accession portrait. A close beard, narrow royal band and soft russet linen mantle. Reserve torn clothing for the narrative. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-kings/jehoiachin-king-of-judah-in-captivity",
+      "name": "Jehoiachin leaving Jerusalem",
+      "stage": "youth",
+      "evidence": [
+        "2 Kings 24:8-12",
+        "2 Chronicles 36:9"
+      ],
+      "decision": "KJV 2 Kings 24:8 reads eighteen and 2 Chronicles 36:9 reads eight. Hold both accession studies and preserve the later prison-release likeness. Do not choose a single accession age across books.",
+      "prompt": "Use the eighteen-year reading in Kings for this study. Reverse the prison portrait’s greying and deep creases while retaining curling dark hair and an attentive expression. Light first beard and undyed tunic beneath a narrow patterned mantle. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified features and colours are artistic decisions."
+    },
+    {
+      "id": "2-kings/jehoiachin-king-of-judah-in-captivity",
+      "name": "Jehoiachin at accession in the Chronicles account",
+      "stage": "age-8",
+      "evidence": [
+        "2 Kings 24:8-12",
+        "2 Chronicles 36:9"
+      ],
+      "decision": "KJV 2 Kings 24:8 reads eighteen and 2 Chronicles 36:9 reads eight. Hold both accession studies and preserve the later prison-release likeness. Do not choose a single accession age across books.",
+      "prompt": "For the eight-year reading in Chronicles only, show a fully clothed child with large attentive eyes under dark curls. Follow the adult portrait’s brow line with soft round cheeks and a small chin. Plain cream linen and a narrow woven band. Frontal head and shoulders on warm ivory with rich watercolor over fine engraved ink, no lettering. Design details are interpretive."
     }
   ],
   "people": {
@@ -818,7 +900,118 @@
     "BeershebaServant": "1-kings/servant-left-at-beersheba",
     "PlainMessenger": "1-kings/man-of-god-at-aphek",
     "WitnessOne": "1-kings/naboth-witness-a",
-    "WitnessTwo": "1-kings/naboth-witness-b"
+    "WitnessTwo": "1-kings/naboth-witness-b",
+    "CaptainFirst": "2-kings/the-first-captain-of-fifty-sent-to-elijah",
+    "CaptainSecond": "2-kings/the-second-captain-of-fifty-sent-to-elijah",
+    "CaptainThird": "2-kings/the-third-captain-of-fifty-sent-to-elijah",
+    "JoramNorth": "2-kings/jehoram-2-kings-1-17",
+    "Mesha": "2-kings/mesha-2-kings-3-4",
+    "EdomKing": "2-kings/king-of-edom-2-kings-3-9",
+    "KingsServant": "2-kings/the-kings-servant-who-directed-jehoshaphat-to-elisha",
+    "Minstrel": "2-kings/the-minstrel-who-played-for-elisha",
+    "OilWidow": "2-kings/the-prophets-widow-who-borrowed-vessels",
+    "OilSon": "2-kings/the-widows-son-who-reported-that-the-vessels-had-run-out",
+    "ShunemWoman": "2-kings/the-woman-of-shunem-who-hosted-elisha",
+    "Gehazi": "2-kings/gehazi-servant-of-elisha",
+    "ShunemHusband": "2-kings/the-husband-of-the-woman-of-shunem",
+    "ShunemBoy": "2-kings/the-son-restored-to-the-woman-of-shunem",
+    "Carrier": "2-kings/the-lad-who-carried-the-shunammites-son",
+    "GourdGatherer": "2-kings/the-gatherer-of-wild-gourds-at-gilgal",
+    "BreadBearer": "2-kings/the-man-of-baalshalisha-who-brought-firstfruits",
+    "Naaman": "2-kings/naaman-captain-of-the-syrian-host",
+    "CaptiveGirl": "2-kings/the-captive-israelite-girl-in-naamans-household",
+    "NaamanWife": "2-kings/naamans-wife",
+    "AxeBorrower": "2-kings/the-disciple-who-lost-the-borrowed-axe-head",
+    "SyrianInformant": "2-kings/the-syrian-servant-who-explained-elishas-knowledge",
+    "DothanServant": "2-kings/the-young-servant-at-dothan",
+    "SiegeMother": "2-kings/the-mother-who-appealed-to-the-king-during-the-siege-of-samaria",
+    "SiegeMessenger": "2-kings/the-messenger-sent-to-elisha-during-the-famine",
+    "GateLord": "2-kings/the-lord-on-whose-hand-the-king-leaned-at-samaria",
+    "GatePorter": "2-kings/the-porter-who-heard-the-news-of-the-abandoned-camp",
+    "ScoutAdviser": "2-kings/the-servant-who-proposed-sending-horses-from-samaria",
+    "Restorer": "2-kings/the-officer-charged-with-restoring-the-shunammites-property",
+    "AhaziahSouth": "2-kings/ahaziah-2-kings-8-24",
+    "Athaliah": "2-kings/athaliah-mother-of-ahaziah",
+    "Anointer": "2-kings/the-young-prophet-who-anointed-jehu",
+    "JehuCompanion": "2-kings/the-companion-of-jehu-who-asked-about-the-young-prophet",
+    "JezreelWatch": "2-kings/the-watchman-in-the-tower-of-jezreel",
+    "RiderOne": "2-kings/the-first-horseman-sent-to-meet-jehu",
+    "RiderTwo": "2-kings/the-second-horseman-sent-to-meet-jehu",
+    "Bidkar": "2-kings/bidkar",
+    "SamariaSteward": "2-kings/the-steward-over-the-house-in-samaria-who-answered-jehu",
+    "SamariaOfficial": "2-kings/the-official-over-samaria-who-answered-jehu",
+    "GateCourier": "2-kings/the-messenger-who-reported-the-arrival-of-the-baskets",
+    "Jehonadab": "2-kings/jehonadab",
+    "VestmentKeeper": "2-kings/the-keeper-of-the-vestments-at-the-house-of-baal",
+    "JehoahazNorth": "2-kings/jehoahaz-2-kings-10-35",
+    "Jehosheba": "2-kings/jehosheba-sister-of-ahaziah",
+    "JoashChild": "2-kings/joash-son-of-ahaziah",
+    "JoashAdult": "2-kings/joash-son-of-ahaziah",
+    "JoashInfant": "2-kings/joash-son-of-ahaziah",
+    "RoyalNurse": "2-kings/the-nurse-who-was-hidden-with-joash",
+    "Jehoiada": "2-kings/jehoiada-the-priest",
+    "RepairScribe": "2-kings/the-kings-scribe-who-counted-the-repairs-money",
+    "JehozabadKing": "2-kings/jehozabad-2-kings-12-21",
+    "Amaziah": "2-kings/amaziah-2-kings-12-21",
+    "BenSon": "2-kings/benhadad-2-kings-13-3",
+    "JoashNorth": "2-kings/joash-2-kings-13-9",
+    "JeroboamSecond": "2-kings/jeroboam",
+    "RevivedMan": "2-kings/the-man-revived-at-elishas-sepulchre",
+    "UzziahYoung": "2-kings/azariah-also-called-uzziah",
+    "UzziahAdult": "2-kings/azariah-also-called-uzziah",
+    "JothamKing": "2-kings/jotham-2-kings-15-5",
+    "ZachariahKing": "2-kings/zachariah-king-of-israel",
+    "ShallumKing": "2-kings/shallum-2-kings-15-10",
+    "Pul": "2-kings/pul",
+    "Pekahiah": "2-kings/pekahiah",
+    "Menahem": "2-kings/menahem",
+    "Pekah": "2-kings/pekah",
+    "Tiglath": "2-kings/tiglathpileser",
+    "Hoshea": "2-kings/hoshea-2-kings-15-30",
+    "Rezin": "2-kings/rezin-2-kings-15-37",
+    "Ahaz": "2-kings/ahaz-2-kings-15-38",
+    "Urijah": "2-kings/urijah-2-kings-16-10",
+    "Hezekiah": "2-kings/hezekiah-king-of-judah",
+    "Shalmaneser": "2-kings/shalmaneser",
+    "BethelPriest": "2-kings/the-priest-returned-to-teach-in-bethel",
+    "Sennacherib": "2-kings/sennacherib-of-assyria",
+    "Rabshakeh": "2-kings/rabshakeh",
+    "EliakimHouse": "2-kings/eliakim-2-kings-18-18",
+    "Joah": "2-kings/joah-2-kings-18-18",
+    "Shebna": "2-kings/shebna",
+    "Isaiah": "2-kings/isaiah-son-of-amoz",
+    "Esarhaddon": "2-kings/esarhaddon",
+    "ManassehAdult": "2-kings/manasseh-son-of-hezekiah",
+    "ManassehChild": "2-kings/manasseh-son-of-hezekiah",
+    "AmonKing": "2-kings/amon-2-kings-21-18",
+    "Shaphan": "2-kings/shaphan-the-scribe",
+    "HilkiahPriest": "2-kings/hilkiah-the-high-priest",
+    "Ahikam": "2-kings/ahikam",
+    "Achbor": "2-kings/achbor-2-kings-22-12",
+    "Huldah": "2-kings/huldah-the-prophetess",
+    "Necho": "2-kings/pharaohnechoh-of-egypt",
+    "JehoahazSouth": "2-kings/jehoahaz-2-kings-23-30",
+    "Jehoiakim": "2-kings/jehoiakim-also-called-eliakim",
+    "Nebuchadnezzar": "2-kings/nebuchadnezzar-of-babylon",
+    "JehoiachinOld": "2-kings/jehoiachin-king-of-judah-in-captivity",
+    "JehoiachinYoung": "2-kings/jehoiachin-king-of-judah-in-captivity",
+    "Nehushta": "2-kings/nehushta",
+    "ZedekiahKing": "2-kings/zedekiah-formerly-mattaniah",
+    "Nebuzaradan": "2-kings/nebuzaradan",
+    "SeraiahPriest": "2-kings/seraiah-2-kings-25-18",
+    "ZephaniahPriest": "2-kings/zephaniah-2-kings-25-18",
+    "Gedaliah": "2-kings/gedaliah-2-kings-25-22",
+    "IshmaelCaptain": "2-kings/ishmael-2-kings-25-23",
+    "JohananCaptain": "2-kings/johanan-2-kings-25-23",
+    "Evilmerodach": "2-kings/evilmerodach",
+    "Hazael": "1-kings/hazael",
+    "JehuKing": "1-kings/jehu-son-of-jehoshaphat",
+    "JoramJudah": "1-kings/jehoram-1-kings-22-50",
+    "JosiahChild": "1-kings/josiah-king-of-judah",
+    "JosiahAdult": "1-kings/josiah-king-of-judah",
+    "ElishaLast": "1-kings/elisha-son-of-shaphat",
+    "Jozachar": "2-chronicles/zabad-2-chronicles-24-26",
+    "Asahiah": "2-chronicles/asaiah-2-chronicles-34-20"
   },
   "columns": [
     "subject",
@@ -1660,6 +1853,29 @@
       },
       "WitnessTwo": {
         "21": "adult"
+      }
+    },
+    "2-kings": {
+      "JoashInfant": {
+        "11": "infant"
+      },
+      "JoashAdult": {
+        "12": "adult"
+      },
+      "ElishaLast": {
+        "13": "older-adult"
+      },
+      "UzziahAdult": {
+        "15": "later-reign"
+      },
+      "ManassehAdult": {
+        "21": "adult"
+      },
+      "JosiahAdult": {
+        "22-23": "adult"
+      },
+      "JehoiachinYoung": {
+        "24": "youth"
       }
     }
   },
