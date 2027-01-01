@@ -27,6 +27,8 @@ See [stage and question review](stage-question-review.md) for the reason 90 sect
 
 The [identity cast review](identity-cast.md) checks each explicit identity hold against the reader export, including proposed records without profiles.
 
+[Unnamed participants](https://github.com/bentlema/terraform/pull/185) adds 21 source relationships involving ten proposed people. The reader projects a relationship only when both records are present. Do not count these as 21 new live links or ten approved portraits. The four Samaria reports represent four participants in one report.
+
 ## Multiple stages in one section
 
 Thirteen sections use multiple tokens for one person. Keep one entry in the reader and retain every pending stage in first appearance order. The export test checks all thirteen against the actual briefs. The selected primary alone cannot clear a change of age or condition.
@@ -708,7 +710,7 @@ In 1 Chronicles 3:15 Shallum shares Josiah’s register with Jehoiakim and Zedek
 
 The [register](sibling-holds.json) now also tracks 122 pairs with separate citations across 16 households. Each citation follows its child ID even when the order changes. David’s household accounts for 52, Benjamin’s for 29, Bela’s for 15 and Zerubbabel’s for eight. The other 18 span twelve households. These are unresolved comparisons, not confirmed siblings. A changed reference, a different shared parent or a newly recorded sibling link triggers review. Check both `unreviewed_pairs` and `stale_holds` after refreshing the projection.
 
-[Related passages](scene-links.md) add 930 scene connections separately from the 6,606 recorded character relationships. Navigation does not resolve casting holds.
+[Related passages](scene-links.md) add 942 scene connections separately from the 6,627 recorded character relationships. Navigation does not resolve casting holds.
 
 ## Dashboard relationship visibility
 

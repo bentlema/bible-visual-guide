@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Unnamed participants](scene-links.md) follows the same scouts through five drafts and links the rescue to the oath and its conditions.
+
 [Identity cast review](identity-cast.md) covers the 35 explicit identity holds. Keep John 21:7 within the seven disciples.
 
 [Repeated cast audit](portrait-audit.md) checks 13 sections with multiple portrayals of the same person against the reader export.

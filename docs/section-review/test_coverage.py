@@ -30,6 +30,18 @@ class CanonTests(unittest.TestCase):
             self.assertTrue({"genesis/ephraim", "genesis/manasseh"} <= set(cast))
             self.assertEqual(pending["genesis/jacob"], ["older-adult"])
 
+    def test_unnamed_groups_keep_their_members(self):
+        for book, spans, tokens in (
+            ("joshua", "2:1-7 2:8-14 2:15-21 2:22-24 6:22-25", "SpyA SpyB"),
+            ("1-kings", "21:11-16", "WitnessOne WitnessTwo"),
+            ("2-kings", "7:3-8 7:9-15", "GateManA GateManB GateManC GateManD"),
+        ):
+            lines = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            for span in spans.split():
+                row, = [line for line in lines if line.startswith(span + " ")]
+                names = row.split(" | ")[0].split()[1:]
+                self.assertEqual([n for n in names if n in tokens.split()], tokens.split())
+
     def test_documented_identity_holds_survive_export(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = {**review.CAST, **data["people"]}
@@ -129,6 +141,8 @@ class CanonTests(unittest.TestCase):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         self.assertEqual(review.scene_links(books, links), links)
         self.assertIn(["Judges 16:15-22", "recalls", "Judges 13:1-7"], links)
+        for section in ("Joshua 2:8-14", "Joshua 2:15-21"):
+            self.assertIn(["Joshua 6:22-25", "fulfills_oath", section], links)
         chapters = {int(a.split()[1].split(":")[0]) for a, kind, _ in links
                     if a.startswith("Revelation ") and kind == "recalls"}
         self.assertEqual(chapters, set(range(1, 23)))

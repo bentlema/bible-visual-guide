@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 902 reviewed section anchors with 930 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 913 reviewed section anchors with 942 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -184,8 +184,14 @@ The 81 connections span all 22 chapters. Use the local passage for the visible d
 | 21:12–14 | Ezekiel 48:30–35 | Three gates per side. Leave tribal order unspecified here. |
 | 22:1–2 | Genesis 2:9, Ezekiel 47:12 and Revelation 2:7 | Keep the throne as the river’s source and preserve the monthly fruit and healing leaves. |
 
+## Unnamed participants
+
+Follow Joshua 2 from the scouts’ departure through the report. Joshua 6:22–25 returns to both the promise in 2:12–14 and the conditions in 2:17–20. The men Rahab let down are the men who later bring her family out. Keep the direction of rescue clear in each chapter.
+
+The vineyard sequence in 1 Kings 21 separates the instructions sent in letters from the accusation at the fast. The same four men who discover the empty camp in 2 Kings 7 deliver one report together. The two witnesses of Revelation 11 remain distinct through prophecy, death and ascent. Letters used to distinguish figures in the register are not personal names.
+
 ## Release check
 
 Use [dashboard reader #167](https://github.com/bentlema/terraform/pull/167) or newer for exports with links. The updated reader accepts earlier exports. Older validators reject the extra field. Package the authenticated reader and register together after infrastructure adoption.
 
-An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,860 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
+An in-memory simulation used the reader’s index and navigation functions with simulated DOM elements. A second pass ran drawScenes with actual section ranges and empty cast fixtures, clicking each rendered related-scene button. All 1,884 directions reached the expected section, requested focus and scrolling, and loading an older register cleared the index. Verify real browser focus and private inventory access after deployment.
