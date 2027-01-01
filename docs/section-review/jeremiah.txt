@@ -93,7 +93,7 @@
 26:1-6 JerProphet | In Jehoiakim’s early reign Jeremiah stands in the temple court and repeats the warning about Shiloh without diminishing a word.
 26:7-15 JerProphet | Priests and prophets surround him. Princes sit at the new gate and hear his defence and appeal for amendment.
 26:16-19 MicahJer Hezekiah | A remembered scene places Micah before Judah in Hezekiah’s reign. Return to the elders asking how that king responded.
-26:20-24 UrijahJer Jehoiakim Ahikam JerProphet | Urijah flees to Egypt, is brought back and dies at the king’s order. Keep the execution offscreen. Show Ahikam protecting Jeremiah in a separate frame.
+26:20-24 UrijahJer Jehoiakim ElnathanJer Ahikam JerProphet | Urijah flees to Egypt. Jehoiakim sends Elnathan and companions there. They bring Urijah back to the king. Keep the execution offscreen. Show Ahikam protecting Jeremiah in a separate frame.
 27:1-11 JerProphet | Make bonds and yokes for the envoys of five courts. Retain the opening Jehoiakim wording separately from the audience before Zedekiah.
 27:12-15 JerProphet ZedekiahKing | A direct appeal to the king sets service and survival against the assurances of rival prophets.
 27:16-22 JerProphet | Priests hear the challenge to intercede for the vessels still present. Show pillars, sea and bases before the announcement of removal and eventual return.
@@ -117,7 +117,7 @@
 31:35-40 - | Sun, moon and the measured heavens accompany the promise of continuity. Survey a rebuilt city out to the valley and eastern gate.
 32:1-5 JerProphet ZedekiahKing | Locate the prophet under guard during the siege. The king questions him over the announced capture and meeting with Babylon’s ruler.
 32:6-15 JerProphet HanameelJer BaruchJer | The cousin offers the Anathoth field. Weigh seventeen shekels of silver, show witnesses and place sealed and open evidence in Baruch’s care for an earthen vessel.
-32:16-25 JerProphet | The prophet prays after delivering the deeds. Cut from the remembered Exodus to siege mounts within sight of the purchase.
+32:16-25 JerProphet | After the deeds pass to Baruch, stay with Jeremiah in the prison court. Let his prayer recall the Exodus, then return to the siege mounts as he asks about buying the field.
 32:26-35 - | The answer names the city’s provocations. Use abandoned rooftops and an empty valley for condemned worship without depicting child sacrifice.
 32:36-44 - | Bring families back in safety. Close with fields bought and witnessed again throughout the land.
 33:1-9 JerProphet | A second word comes under guard. Houses pulled down for defence give way to health, cleansing and the astonishment of nations.
@@ -131,8 +131,8 @@
 35:6-11 JaazJer | The household refuses wine and recalls its ancestor’s command to dwell in tents. An approaching army explains their presence in Jerusalem.
 35:12-19 JerProphet JaazJer | Contrast a family’s attention to inherited instructions with Judah’s refusal of repeated messengers. Hear the closing promise to the house of Jonadab.
 36:1-8 JerProphet BaruchJer | Jeremiah dictates to Baruch. The scribe prepares to read publicly on a fast day because the prophet cannot enter.
-36:9-19 BaruchJer MichaiahJer GemScribe ElishamaJer JehudiJer | Read from the chamber by the new gate. Follow Michaiah to the princes, then Jehudi to Baruch. A second reading brings fear and advice to hide.
-36:20-26 Jehoiakim JehudiJer DelaiahJer GemScribe | In the winterhouse the roll is cut and burned a few leaves at a time despite pleas. Orders to seize both men go unfulfilled.
+36:9-19 BaruchJer MichaiahJer GemScribe ElishamaJer ElnathanJer JehudiJer | Read from the chamber by the new gate. Follow Michaiah to the princes, then Jehudi to Baruch. A second reading brings fear and advice to hide.
+36:20-26 Jehoiakim JehudiJer DelaiahJer GemScribe ElnathanJer | Hold on the winter hearth as Jehudi reads three or four leaves at a time. Despite appeals by Elnathan, Delaiah and Gemariah, the roll is cut and burned until nothing remains. Orders to seize both men go unfulfilled.
 36:27-32 JerProphet BaruchJer | A fresh roll passes to Baruch. Recover the earlier words by dictation and allow additional space for many like them.
 37:1-10 ZedekiahKing JehucalJer ZephJer JerProphet | A new delegation asks for prayer. Egypt’s movement interrupts the siege, but the answer warns that the Chaldeans will return.
 37:11-16 JerProphet IrijahJer | At Benjamin’s gate the guard accuses Jeremiah of desertion. Follow the denial and transfer into confinement at Jonathan’s house.
@@ -149,12 +149,12 @@
 40:7-12 Gedaliah IshmaelCaptain JohananCaptain JonathanJer | Field leaders gather. Refugees return from neighbouring lands to collect wine and summer fruit under Gedaliah’s assurance.
 40:13-16 JohananCaptain Gedaliah | A report accuses Baalis of sending Ishmael. In private Gedaliah rejects the proposed killing and challenges the report.
 41:1-3 IshmaelCaptain Gedaliah | A shared meal in the seventh month gives way to betrayal. Use overturned vessels and an abandoned table for the killings.
-41:4-10 IshmaelCaptain | Mourners approach with offerings. Keep violence out of frame and show ten appealing to hidden supplies before captives leave toward Ammon.
+41:4-10 IshmaelCaptain | Mourners approach with offerings. Keep violence out of frame and show ten appealing to hidden supplies before Ishmael leads the captives, including the king’s daughters, toward Ammon.
 41:11-18 JohananCaptain IshmaelCaptain | At the great waters of Gibeon captives turn joyfully to Johanan. Ishmael escapes with eight. The rescued company stops near Bethlehem fearing reprisals.
 42:1-6 JohananCaptain JerProphet | Captains and people of every rank ask the prophet to seek direction. Hold their promise to obey even an unwelcome answer.
 42:7-12 JerProphet | Ten days later the speaker calls the company together. A field planted in place illustrates the offer to remain under protection.
 42:13-22 JerProphet | The alternative road to Egypt promises escape from war and hunger in the people’s imagination. The warning sends both dangers down the same road.
-43:1-7 AzariahJer JohananCaptain JerProphet BaruchJer | Leaders dispute the message and accuse Baruch of influencing it. Follow the remnant, including both men, into Tahpanhes.
+43:1-7 AzariahJer JohananCaptain JerProphet BaruchJer | Leaders dispute the message and accuse Baruch of influencing it. Follow the remnant, including the king’s daughters, Jeremiah and Baruch, into Tahpanhes.
 43:8-13 JerProphet | At the entry of Pharaoh’s house hide great stones in the brickwork before witnesses. Show the throne above them only as a predicted conquest.
 44:1-10 JerProphet | Address the scattered Judeans in Egypt. Recall the silent towns of Judah and the refusal of earlier warnings.
 44:11-14 - | The threat of loss in Egypt leaves only an escape for a small remnant. Keep the people’s longing for home in view.
