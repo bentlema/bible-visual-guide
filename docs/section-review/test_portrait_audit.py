@@ -137,6 +137,8 @@ class ParallelRegisters(unittest.TestCase):
         self.ex = read("exodus")
         self.nu = read("numbers")
         self.deut = read("deuteronomy")
+        self.ezekiel = read("ezekiel")
+        self.jer = read("jeremiah")
         self.jos = read("joshua")
         self.jdg = read("judges")
 
@@ -168,7 +170,7 @@ class ParallelRegisters(unittest.TestCase):
         from pathlib import Path
         root = Path(__file__).parent
         register = json.loads((root / "scene-treatments.json").read_text(encoding="utf8"))
-        self.assertTrue({"Genesis", "Deuteronomy", "Joshua", "Ruth", "Esther", "Job", "Song of Solomon"} <= register.keys())
+        self.assertTrue({"Genesis", "Deuteronomy", "Joshua", "Ruth", "Esther", "Job", "Song of Solomon", "Isaiah", "Malachi"} <= register.keys())
         for book in register:
             lines = (root / (book.lower().replace(" ", "-") + ".txt")).read_text(encoding="utf8").splitlines()
             empty = [line.split()[0] for line in lines if " - | " in line]
@@ -215,6 +217,15 @@ class ParallelRegisters(unittest.TestCase):
             "genesis/pharez", "genesis/hezron-son-of-pharez", "ruth/ram-son-of-hezron",
             "exodus/amminadab", "exodus/naashon", "ruth/salmon-father-of-boaz",
             "ruth/boaz", "ruth/obed-son-of-boaz", "ruth/jesse-father-of-david", "ruth/david"])
+
+    def test_oracle_identities(self):
+        self.assertEqual(self.ezekiel["28:1-10"], ["ezekiel/prince-of-tyrus-oracle"])
+        self.assertFalse(self.ezekiel["28:11-19"])
+        self.assertEqual(self.ezekiel["29:1-7"], ["ezekiel/pharaoh-river-oracle"])
+        for ref in ("38:1-9", "38:10-16", "39:1-8"):
+            self.assertEqual(self.ezekiel[ref], ["ezekiel/gog-of-magog-oracle"])
+        for ref in ("52:12-16", "52:24-27", "52:28-30"):
+            self.assertIn("2-kings/nebuzaradan", self.jer[ref])
 
     def test_hebron_order(self):
         a, s, t, father = self.nu["13:17-25"]

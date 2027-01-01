@@ -49,7 +49,7 @@ The portrait audit checks unique IDs, findings, inventory agreement and the exis
 | Matthew 26:60 | `matthew-two-witnesses-against-jesus` | Distinguish the final two witnesses from those who came earlier. Keep their report as testimony and compare Mark 14:55–59. |
 | 1 Samuel 16:10 | `earlier-four-unnamed-sons-of-jesse` | Seven sons pass before Samuel before David is called. Do not fill the unnamed positions by forcing agreement with the seven-name sequence including David in 1 Chronicles 2:13–15. |
 
-## study (73)
+## study (76)
 
 | KJV | Question ID without prefix | Finding |
 |---|---|---|
@@ -126,8 +126,11 @@ The portrait audit checks unique IDs, findings, inventory agreement and the exis
 | 1 Samuel 22:9 | `earlier-ahitub-father-of-ahimelech` | Ahitub is the father named for Ahimelech. Compare 1 Samuel 14:3 without equating Ahiah and Ahimelech solely by the father’s name. |
 | 1 Samuel 26:6 | `earlier-zeruiah-parent-of-abishai` | The maternal designation of Abishai is supported by 2 Samuel 2:18 and 1 Chronicles 2:16. Keep Zeruiah distinct from her sister Abigail. |
 | 1 Samuel 31:2 | `earlier-abinadab-son-of-saul` | Abinadab is named among Saul’s sons in 1 Chronicles 8:33 and among the fallen at Gilboa. No automatic equation with Ishui in 1 Samuel 14:49. |
+| Ezekiel 28:2 | `ezekiel-the-prince-of-tyrus` | Keep the prince in 28:2–10 distinct in staging from the lament in 28:11–19. Do not transfer the cherub imagery to a named ruler. |
+| Ezekiel 29:3 | `ezekiel-the-pharaoh-addressed-in-ezekiels-oracle-against-egypt` | Jeremiah 44:30 names Pharaohhophra. The dated oracle does not name him. Retain the title. |
+| Ezekiel 38:2 | `ezekiel-gog-of-the-land-of-magog` | Keep Gog of Magog distinct from the descendant of Joel in 1 Chronicles 5:4. Do not infer a modern identity. |
 
-## identity (27)
+## identity (24)
 
 | KJV | Question ID without prefix | Finding |
 |---|---|---|
@@ -140,9 +143,6 @@ The portrait audit checks unique IDs, findings, inventory agreement and the exis
 | Jeremiah 29:2 | `jeremiah-the-queen-deported-with-jeconiah` | Compare 22:26 with 2 Kings 24:8,12,15. Nehushta fits the exile account, but queen and mother are different designations. Hold the face. |
 | Lamentations 4:20 | `lamentations-the-captured-anointed-ruler-in-the-lament` | Compare Jeremiah 52:7–11 for the pursuit and capture. Leave the anointed unnamed in the poem. |
 | Ezekiel 12:12 | `ezekiel-the-prince-who-goes-out-at-twilight` | The fate in Ezekiel 12:12–13 fits Zedekiah in 2 Kings 25:4–7. Preserve the covered face in the sign. |
-| Ezekiel 28:2 | `ezekiel-the-prince-of-tyrus` | Keep the prince in 28:2–10 distinct in staging from the lament in 28:11–19. Do not transfer the cherub imagery to a named ruler. |
-| Ezekiel 29:3 | `ezekiel-the-pharaoh-addressed-in-ezekiels-oracle-against-egypt` | Jeremiah 44:30 names Pharaohhophra. The dated oracle does not name him. Retain the title. |
-| Ezekiel 38:2 | `ezekiel-gog-of-the-land-of-magog` | Keep Gog of Magog distinct from the descendant of Joel in 1 Chronicles 5:4. Do not infer a modern identity. |
 | Hosea 3:1 | `hosea-the-woman-whom-hosea-was-told-to-love` | The command in 3:1 leaves the woman unnamed. Do not create another wife or certify Gomer from the wording alone. |
 | Micah 5:1 | `micah-the-judge-of-israel-in-the-siege-passage` | The judge at the siege is unnamed. Do not infer one continuous face through the Bethlehem promise in 5:2. |
 | Malachi 3:1 | `malachi-the-messenger-sent-to-prepare-the-way` | Matthew 11:7–10 identifies the preparatory role with John. Keep the messenger of the covenant distinct. |

@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Review prophetic scenes through Malachi and retain three Ezekiel identity holds · January 1, 2027
+
+[Prophetic scene review](../section-review/scene-treatments.md) records 532 treatments, 17 newly assigned drafts and one expanded scene. Three conditional studies address Tyrus, Pharaoh and Gog. Verified the complete verse sequence, all 1,568 treatment references and 180 question routes against saved sources. Snapshot totals are 594 matched, 2,169 held and 2,071 without individual assignments. Next review 503 New Testament sections without cast. Python tests await workspace recovery. No approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review poetry and wisdom scenes and index all Psalm headings · January 1, 2027
 
 [Scene treatments](../section-review/scene-treatments.md) now covers 1,036 sections through Song of Solomon. Six newly assigned drafts remain held. The independent check verified all 150 Psalm opening verses and heading labels, 66-book verse coverage and exact treatment membership. Current snapshot totals are 594 matched, 2,152 held, 2,088 without cast. Continue with Isaiah through Malachi. Python tests await workspace recovery. No new approvals or deployment.

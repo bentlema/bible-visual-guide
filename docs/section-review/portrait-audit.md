@@ -18,10 +18,10 @@ From this directory run `python portrait_audit.py "$PCE" "$INVENTORY" "$READER_S
 | Roster people in tracked cast | 1,637 |
 | Selected people in tracked cast | 598 |
 | Roster people without a cast token | 1,785 |
-| Proposed cast IDs outside the roster | 78 |
+| Proposed cast IDs outside the roster | 81 |
 | Open inventory questions | 180 |
-| Questions explicitly referenced by a study | 73 |
-| Questions without that structured reference | 107 |
+| Questions explicitly referenced by a study | 76 |
+| Questions without that structured reference | 104 |
 
 See [stage and question review](stage-question-review.md) for the reason 90 sections left the initial 740-section shortlist. A matching digest establishes integrity, not suitability. A question reference is not a resolution. Some questions are reviewed in prose only. Do not add all 1,785 people to scenes automatically. The register includes genealogy, people named in speech and other roles that need no visible appearance. Review missing cast before commissioning. Genesis 26:26–33 now includes the approved Ahuzzath beside Abimelech and Phichol. That draft still has two holds.
 
@@ -39,21 +39,21 @@ Keep these twelve readings in genealogy lettering or group narration until their
 
 ## Which actions could help the most scenes?
 
-Of 4,834 drafts, 594 have matching tracked cast, 2,152 have holds and 2,088 lack individual tokens. Among held drafts, 1,038 have just one outstanding identity. In 658 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 658 sections involve 141 distinct people.
+Of 4,834 drafts, 594 have matching tracked cast, 2,169 have holds and 2,071 lack individual tokens. Among held drafts, 1,055 have just one outstanding identity. In 667 of those drafts the sole outstanding person has a checked production prompt and no cast member has a pending stage study. Those 667 sections involve 141 distinct people.
 
 | First review candidates | Sections | Check before use |
 |---|---:|---|
 | Jesus Christ | 207 | Owner review only. Preserve separate newborn and childhood studies. |
 | Ezekiel | 35 | Check prophetic signs and appearances within visions. |
 | Solomon | 30 | Separate accession from mature reign. |
-| Jeremiah | 24 | Check undated scenes before assigning the call or later ministry. |
+| Jeremiah | 29 | Check undated scenes before assigning the call or later ministry. |
 | Hezekiah | 18 | Distinguish the reign, illness and recovery. |
 
 The section counts identify where to review first. Untracked cast, age, framing or approval requirements can still prevent use. Do not submit jobs, promote studies or change approvals from this report.
 
 ## Reference overlap in uncatalogued casts
 
-The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,088 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
+The audit joins exact inventory and registry verse anchors to unassigned sections, counting each section once. For the 2,071 sections, the private audit partitions exact matches into all, some or no selected IDs, and reports sections lacking an exact anchor separately. Refresh these subcounts with the private inputs before relying on them. This index is sparse. It cannot determine who appears on screen.
 
 - Numbers 1:5–19 supplies the census leaders. Numbers 7:12–83 identifies each offerer by day. Numbers 10:14–27 repeats their order in the march. Match the twelve by tribe and father, retaining Nahshon under the existing Naashon ID. Keep the tribal ancestors and the fathers in the labels. The headings in Numbers 2 remain a camp plan.
 - Joshua 6:8–14 shows Joshua commanding silence and rising early. Judges 5:12–18 returns to both singers from 5:1. Tribal references within the song do not require portraits of their ancestors.
@@ -156,8 +156,10 @@ Judges 10:1–5 and 11:1–11 retain the existing holds for Tola and Jephthah. F
 
 ## Treatment review
 
-[The first five books](scene-treatments.md) account for 309 drafts without tracked cast. The next twelve books account for another 171. The audit separates these 480 treatments and 556 in poetry and wisdom from 1,052 sections outside the current review. Four revised scenes gained approved references. The [reader filters](https://github.com/bentlema/terraform/pull/108) show the two editorial treatments for portrait gaps in the Whole Bible archive. These filters change neither family links nor ancestry calculations.
+[The first five books](scene-treatments.md) account for 309 drafts without tracked cast. The next twelve books account for another 171. The audit separates these 480 treatments and 556 in poetry and wisdom plus 532 in the prophets from 503 sections outside the current review. Four revised scenes gained approved references. The [reader filters](https://github.com/bentlema/terraform/pull/108) show the two editorial treatments for portrait gaps in the Whole Bible archive. These filters change neither family links nor ancestry calculations.
 
 The [historical review](scene-treatments.md) adds twelve casts with pending requirements. Seven additional sections need just one existing prompt without a separate stage hold. Counts reflect the saved snapshot. No approvals have changed.
 
 The [poetry review](scene-treatments.md) adds six casts with outstanding requirements. The audit compares the marked Psalm headings to the pinned text independently of the cast. A name in the heading alone does not grant a portrait assignment.
+
+[The prophets](scene-treatments.md) add 17 newly assigned sections and one expanded prisoner scene. Three conditional Ezekiel studies bring the study count to 220. Their five appearances remain held and do not change the production roster.

@@ -1,6 +1,6 @@
 # Scenes without individual portrait assignments
 
-The [treatment register](scene-treatments.json) covers every draft without an individual cast in Genesis through Song of Solomon. It records a proposed visual approach. It does not establish rendering readiness or approve a scene. The original verse ranges and scene descriptions remain authoritative.
+The [treatment register](scene-treatments.json) covers every draft without an individual cast in Genesis through Malachi. It records a proposed visual approach. It does not establish rendering readiness or approve a scene. The original verse ranges and scene descriptions remain authoritative.
 
 | Book | Sections |
 |---|---:|
@@ -26,21 +26,40 @@ The [treatment register](scene-treatments.json) covers every draft without an in
 | Proverbs | 108 |
 | Ecclesiastes | 38 |
 | Song of Solomon | 22 |
-| Total | 1,036 |
+| Isaiah | 182 |
+| Jeremiah | 95 |
+| Lamentations | 21 |
+| Ezekiel | 107 |
+| Daniel | 7 |
+| Hosea | 29 |
+| Joel | 7 |
+| Amos | 18 |
+| Obadiah | 3 |
+| Jonah | 0 |
+| Micah | 17 |
+| Nahum | 6 |
+| Habakkuk | 5 |
+| Zephaniah | 9 |
+| Haggai | 1 |
+| Zechariah | 18 |
+| Malachi | 7 |
+| Total | 1,568 |
 
 | Treatment | Count | Direction |
 |---|---:|---|
 | landscape | 35 | Frame the environment and its change over time. |
-| map | 40 | Trace divisions, borders or spatial arrangements. Mark uncertain geography. |
-| sign | 4 | Keep the focus on the stated image, object or creature. |
-| unresolved | 10 | Leave individual casting open pending identification. |
+| map | 50 | Trace divisions, borders or spatial arrangements. Mark uncertain geography. |
+| sign | 23 | Keep the focus on the stated image, object or creature. |
+| unresolved | 28 | Leave individual casting open pending identification. |
 | register | 42 | Use names and counts, preserving distinctions among households and totals. |
 | community | 66 | Show people collectively, with no invented focal identity. |
-| ritual | 61 | Show the sequence, materials and roles of an observance. |
-| instruction | 299 | Illustrate the law or address through a representative example or diagram. |
+| ritual | 68 | Show the sequence, materials and roles of an observance. |
+| instruction | 304 | Illustrate the law or address through a representative example or diagram. |
 | route | 12 | Follow the sequence of movement or stations. |
-| poetry | 404 | Keep figures of speech within the song or blessing. |
-| objects | 63 | Emphasize construction, measurements, materials or furnishings. |
+| poetry | 452 | Keep figures of speech within the song or blessing. |
+| objects | 74 | Emphasize construction, measurements, materials or furnishings. |
+| oracle | 407 | Follow the announced warning, promise or restoration. Keep the addressee separate from the speaker. |
+| vision | 7 | Preserve the reported sequence of images. Avoid identifying a figure from a visual similarity alone. |
 
 Genesis 6:1–4 remains open. Keep the population and marriages distant, avoiding a choice about the identity of the sons of God. A named participant in the text does not require an individual likeness in every illustration. For instance, Numbers 33:38–49 marks Aaron’s death on the route, and Deuteronomy 34:5–8 holds on the unmarked valley and the mourning community.
 
@@ -71,6 +90,15 @@ Of 562 previously unassigned sections, six receive cast references with outstand
 - Proverbs 25:1 distinguishes Solomon’s sayings from the work of Hezekiah’s men. Ecclesiastes 1:1, 1:12 and 12:9–10 support a consistent study of the Preacher. Keep the face withheld pending identification.
 - Song of Solomon 1:1–8 and 8:11–12 leave casting open. Attribution, comparison and ownership of a vineyard cannot by themselves identify the beloved. Keep the Shulamite designation in its local setting.
 
+## Prophets
+
+Of 549 previously unassigned sections, 17 receive cast references with outstanding reviews. Another 532 retain their scene directions. Jonah already had cast references throughout. Assigning a treatment does not settle the interpretation.
+
+- Isaiah 2:1 identifies the recipient of the word. In Isaiah 52:13–53:12 preserve the continuity of the servant passage. Acts 8:32–35 connects the reading to Jesus. Leave the likeness for owner review. Isaiah 61:1–3 retains the prophetic setting.
+- Jeremiah 44:15–19 shows the Pathros assembly answering the prophet. For Jeremiah 52:12–16,24–27,28–30 distinguish Nebuzaradan from Nebuchadrezzar. Only the last deportation entry explicitly names the captain. Preserve the tenth day in Jeremiah 52:12 and the seventh in 2 Kings 25:8.
+- Ezekiel 28:2 calls the prince a man. Keep his study separate from the lament beginning at verse 11. In Ezekiel 29:3 distinguish the unnamed Pharaoh from the river creature comparison. Jeremiah 44:30 does not supply an automatic identity. In Ezekiel 38–39 reuse the same conditional commander study and avoid modern insignia or a link to the Gog of 1 Chronicles 5:4.
+- Daniel 7:9–14 retains the court imagery. Keep the ruler transitions in Daniel 11:29–45 open. Zechariah 7:8 names the prophet receiving the instruction and calls for a short opening study before the illustrations of mercy.
+
 ## Maintenance
 
-The [portrait audit](portrait-audit.md) checks every registered book for duplicate, stale or missing ranges. When a section gains a cast, remove its previous treatment in the same change. Keep unreviewed books outside the register. The review leaves 1,052 sections outside the twenty-two books without tracked cast. A treatment is local editorial metadata. The six-field reader export remains unchanged.
+The [portrait audit](portrait-audit.md) checks every registered book for duplicate, stale or missing ranges. When a section gains a cast, remove its previous treatment in the same change. Keep unreviewed books outside the register. The review leaves 503 sections outside the thirty-nine books without tracked cast. A treatment is local editorial metadata. The six-field reader export remains unchanged.
