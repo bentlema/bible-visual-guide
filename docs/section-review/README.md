@@ -1,5 +1,12 @@
 # Section review through Revelation
 
+## Romans · Editorial checkpoint
+
+[80 drafts](romans.txt) cover all 433 verses. Review 4:1–8, 4:9–12, 4:13–17, 4:18–22, 5:12–14 and 9:14–18 first. Check elderly likenesses against the promise in 4:18–22. Six selected cast matches, fourteen holds and sixty unassigned illustrations. Keep rhetorical pictures distinct from events witnessed at Rome.
+
+* Romans 16:7,11,13,15 distinguishes kinship of unspecified degree, maternal address, a mother and a sister. Do not derive a shared mother for Rufus and Paul or a marriage for Andronicus and Junia. Compare Mark 15:21 before considering any Rufus merge.
+* Review Lucius, Jason, Sosipater and Erastus in 16:21–23 against Acts 13:1, 17:5–9, 20:4 and 19:22. Compare the host Gaius with 1 Corinthians 1:14 separately. Keep household names distinct from actual recipients in 16:10–11. Tertius writes at 16:22 while Paul identifies himself at 1:1.
+
 ## Acts · Editorial checkpoint
 
 [138 drafts](acts.txt) cover 28 chapters. All 119 Acts entries lack a selected approved primary. First review Acts 7:1–8 using adult patriarch studies, 7:30–38 using Moses at eighty and 7:39–43 using Aaron at eighty-three. These are recalled views within Stephen’s address. The [study register](family-review.json) holds younger Moses, Joseph, elderly Jacob and Saul’s early appearances. Combined snapshot totals are 199 matches, 1,886 tracked holds and 1,548 drafts without assigned portraits.
