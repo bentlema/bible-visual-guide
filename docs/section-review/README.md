@@ -1,5 +1,13 @@
 # Section review through Revelation
 
+## 1 Corinthians · Editorial checkpoint
+
+[71 drafts](1-corinthians.txt) cover 437 verses. Review Moses in 10:1–5 and Adam in 15:42–49 first. Nineteen sections await cast and fifty have no assigned portraits. The private selection has no primary for any of the sixteen people in the new reader links.
+
+* Test Sosthenes against Acts 18:17, Gaius against Romans 16:23 and Acts 19:29 and 20:4, and James in 15:7 against the possible namesakes. Keep them unassigned pending evidence. Crispus has both the Corinth setting and the baptism account in Acts 18:8 and 1 Corinthians 1:14.
+* Preserve the distinction between Chloe and her informants in 1:11. Timothy’s sonship in 4:17 is pastoral. In 5:1 only the father is identified as a parent. Neither motherhood nor a second marriage follows from the reported conduct. Do not assume the subject of 2 Corinthians 2:5–11 is this same man.
+* Preserve the hypothetical argument of 15:12–19 and avoid constructing a baptism ritual or a literal arena encounter from 15:29–32.
+
 ## Romans · Editorial checkpoint
 
 [80 drafts](romans.txt) cover all 433 verses. Review 4:1–8, 4:9–12, 4:13–17, 4:18–22, 5:12–14 and 9:14–18 first. Check elderly likenesses against the promise in 4:18–22. Six selected cast matches, fourteen holds and sixty unassigned illustrations. Keep rhetorical pictures distinct from events witnessed at Rome.
