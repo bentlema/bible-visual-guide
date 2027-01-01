@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Ezra review](ezra-review.md) maps sixteen ancestors, compares the return lists and retains the Ahava identity question.
+
 [2 Chronicles review](2-chronicles-review.md) separates the Tyrian roles, compares the two prophetic missions and records the Mattaniah, Michaiah and Uriel proposals.
 
 [1 Chronicles review](1-chronicles-review.md) covers the thirteen questions, parallel Gibeon accounts and the census. The two Gibeon scenes retain the same family references without merging the two Kish positions.

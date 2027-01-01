@@ -137,6 +137,23 @@ class ResearchTests(unittest.TestCase):
             later = bible.brief(row, row, row, books, after="infant")
             self.assertNotIn("family_references", later)
 
+    def test_reviewed_anchors_do_not_rewrite_research(self):
+        row = {
+            "ref": "1Ch 6:7",
+            "id": "1-chronicles/amariah-1-chronicles-6-7",
+            "wording": "Amariah",
+            "other": ["Ezr 7:3"],
+        }
+        original = deepcopy(row)
+        self.assertEqual(bible.reviewed_references(row, {}), ["1Ch 6:7"])
+        self.assertEqual(row, original)
+        self.assertIn("Ezr 7:3", bible.references(row))
+        later = dict(row, id="1-chronicles/amariah-1-chronicles-6-11", ref="1Ch 6:11", other=[])
+        with self.assertRaises(ValueError):
+            bible.reviewed_references(later, {})
+        refs = {"Ezr 7:3": "The son of Amariah"}
+        self.assertEqual(bible.reviewed_references(later, refs), ["1Ch 6:11", "Ezr 7:3"])
+
     def test_word_boundaries_and_unsupported_anchors(self):
         ref = {"Re 2:13": "even in those days wherein Antipas was my faithful martyr"}
         row = {
@@ -465,6 +482,14 @@ class CompleteEditionTests(unittest.TestCase):
             brief = self.people[key]["frontal"]
             self.assertEqual(brief["parents"]["father"], "ezra/jeshua-the-high-priest")
             self.assertEqual(brief["family_references"]["father"], "Nehemiah 12:26")
+
+    def test_priestly_lookup_generations(self):
+        for key, ref in bible.PRIESTLY_ANCHORS.items():
+            self.assertIn(ref.replace("Ezr ", "Ezra "), self.people[key]["anchors"])
+            self.assertIn("ezra", self.people[key]["lookup_books"])
+        for key, ref in bible.EXCLUDED_ANCHORS.items():
+            name = ref.replace("Ezr ", "Ezra ").replace("2Ch ", "2 Chronicles ")
+            self.assertNotIn(name, self.people[key]["anchors"])
 
     def test_dependencies_and_cross_book_age_continuity(self):
         solomon = self.people["2-samuel/solomon-son-of-david"]["frontal"]
