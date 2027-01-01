@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Pilate, Herod and the request for Barabbas · January 1, 2027
+
+Keep Pilate’s wife and her warning in Matthew and the referral to Herod in Luke. Jesus answers Pilate but remains silent before Herod. John names Barabbas in the request and calls him a robber. The other three accounts narrate his release. Preserve the hearing as recollection in Acts 3 and Acts 13. Compare Acts 1 and Matthew 27 on the field without adding a sequence to reconcile them.
+
+[Graph #242](https://github.com/bentlema/terraform/pull/242) merged. Live deployment remains unverified. Checked 31,102 verse addresses across 4,834 sections and all 2,704 link pairs for duplicates and missing endpoints. Added 18 links. Four cast checks passed in memory. Local reader interaction tests unavailable during executor outage. No approval or rendering changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## The arrest, hearings and Peter’s denials · January 1, 2027
 
 John identifies Peter and Malchus at the arrest. Luke records the healing without naming either. Keep Mark’s young man and John’s disciple at the door unidentified. Matthew reports another maid at the porch. Mark records two cockcrows and Luke records the Lord’s look. John ties the last challenge to the garden through a relative of Malchus.
