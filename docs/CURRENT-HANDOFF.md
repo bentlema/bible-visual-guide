@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Zechariah and Malachi · January 1, 2027
+
+Read Zechariah and Malachi in their respective book order. Preserve the eighth month and Sebat in Darius’s second year, then Chisleu in his fourth. Distinguish the fifth-month question in Zechariah 7 from the two fasts in the reply and the four in 8:19. Keep Heldai and Josiah in 6:10 and Helem and Hen in 6:14 without a new identity decision.
+
+In Malachi 2:14 the LORD witnesses between the husband and the wife of his youth. Compare Malachi 3:1 with the messenger passages and 4:5–6 with Luke 1:17. Keep Matthew’s conditional wording and John’s answer in John 1:21. [Graph #223](https://github.com/bentlema/terraform/pull/223) compares callings and preserves distinct people. Live deployment remains unverified.
+
+Eleven descriptions revised. The reader indexed 4,198 directions and passed all 110 new simulated navigation checks. No changes to casting or approvals.
+
 ## Zephaniah and Haggai · January 1, 2027
 
 Trace Zephaniah’s ancestry without a royal title for Hizkiah. Compare the worship of the host of heaven with 2 Kings 23:5 without assigning the prophecy a date within Josiah’s reforms. Keep noon specific to Ashdod and evening to the remnant in Ashkelon.
