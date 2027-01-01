@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Restore the plague audiences and preserve the order of each psalm · January 1, 2027
+
+[Plague review](../section-review/portrait-audit.md) restores eight omitted cast appearances across Exodus 7–10. Separate the warning from the midnight summons, keep the magicians unnamed and preserve the local order of Psalms 78 and 105. [Reader evidence](https://github.com/bentlema/terraform/pull/117) records Pharaoh’s calls and Moses’ intercession. In-memory checks retained all 4,834 ranges and 592 cast matches. Local Python tests await workspace recovery. No approval or deployment changes.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Follow the Midian family and the appointment of judges · January 1, 2027
 
 [Midian review](../section-review/portrait-audit.md) covers eleven sections in Exodus 4, Exodus 18 and Deuteronomy 1. Restore both sons on the journey and Moses at the arrival announcement. Keep the unnamed son in 4:25 unresolved. Compare the counsel, appointments and later recollection with [reader links](https://github.com/bentlema/terraform/pull/116). In-memory verification preserved all 4,834 ranges and 592 matching casts. Local Python tests await workspace recovery. No approvals or deployment.

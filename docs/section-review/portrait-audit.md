@@ -191,3 +191,10 @@ The sister calls the mother. Pharaoh’s maid fetches the ark. Use separate toke
 Exodus 4:20 says Moses took his wife and sons. Reuse the two sons identified in Exodus 18:2–6 and 1 Chronicles 23:14–15. Keep the date of Zipporah’s return to her father open. The singular son in Exodus 4:25 remains unnamed. Show only Zipporah in that passage. In 18:1–6 Moses receives the announcement before the greeting in verse 7. The shared cast for these sequences does not put Jethro on the road to Egypt.
 
 [Family and counsel links](https://github.com/bentlema/terraform/pull/116) distinguish Jethro’s advice in Exodus 18:17–24 from Moses’ appointment of judges in verses 25–26. Deuteronomy 1:9–18 recalls the tribal selection, the four levels and the referral of hard cases. Keep Moses as the speaker there without adding Jethro to the scene.
+
+## Pharaoh’s summonses
+
+- Exodus 7:10,20 places both brothers before Pharaoh. In 8:16–19 the instruction to Moses and Aaron’s stroke precede the magicians’ admission to Pharaoh. In 9:10 both stand before Pharaoh, with Moses scattering the ashes. A shared section does not put everyone in the same shot.
+- Exodus 8:8,25, 9:27, 10:16 and 12:31 name both brothers. The call in 10:24 names Moses. Distinguish these [summonses and the prayers](https://github.com/bentlema/terraform/pull/117). In 12:21 Moses calls the elders. The reference to both men in 12:28 recalls the command and does not require Aaron in the foreground.
+- Preserve the warning in 10:28–29 and the night summons in 12:31. Leave the means of communication open. Keep the household response in 12:29–30 without assigning an age or staging the death of Pharaoh’s firstborn. Second Timothy 3:8 names opponents of Moses without assigning a particular action to either man in these scenes.
+- Preserve the order of each song. Psalm 78:44–45 puts flies before frogs. Psalm 105:28–31 puts darkness before blood and frogs before flies. Exodus 7–10 supplies narrative context without rearranging either poem.
