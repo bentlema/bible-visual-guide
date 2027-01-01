@@ -209,6 +209,124 @@
       ],
       "decision": "Use a later stage than accession at thirty. Compare the existing proposed adult sequence before admitting another version. Do not assign the exact same age to every event in this chapter.",
       "prompt": "Use the mature Hebron likeness as the starting point. Retain the ruddy skin, rounded chin, full lower lip, brown eyes with rounded upper lids and dark wavy hair. Show the passage of several years through a fuller neatly tended beard and light creases beside the eyes. A woven deep blue mantle over a fine ivory tunic, no crown or weapon. Calm direct gaze in a frontal head-and-shoulders portrait. Rich watercolor with fine engraved pen lines and warm paper texture, no text. Costume and grooming are proposed design choices."
+    },
+    {
+      "id": "1-samuel/samuel",
+      "name": "Samuel before weaning",
+      "stage": "infant",
+      "evidence": [
+        "1 Samuel 1:20-23"
+      ],
+      "decision": "Do not use the older child serving at Shiloh for the scene at home.",
+      "prompt": "An infant wrapped in warm undyed linen with a safely supported head, rounded cheeks, a little dark wavy hair and widely spaced brown eyes. Keep a natural resting expression and infant proportions. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals."
+    },
+    {
+      "id": "1-samuel/samuel",
+      "name": "Samuel at Mizpeh",
+      "stage": "adult",
+      "evidence": [
+        "1 Samuel 3:19-21",
+        "1 Samuel 7:2-17"
+      ],
+      "decision": "The intervening years and circuit belong to a different life stage from the child. Compare any existing adult study before creating an asset.",
+      "prompt": "Carry forward the wide-set brown eyes and curved brows of the childhood design into a mature face. Retain the dark wavy hair, now longer, with a full dark beard and a soft rounded jaw beneath. A russet outer mantle frames a simple flax collar. Level gaze, composed and attentive. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals."
+    },
+    {
+      "id": "1-samuel/samuel",
+      "name": "Samuel in his later judgeship",
+      "stage": "older-adult",
+      "evidence": [
+        "1 Samuel 8:1-5",
+        "1 Samuel 12:2",
+        "1 Samuel 15:35"
+      ],
+      "decision": "Old age and grey hair are explicit. Preserve the adult identity. Do not reuse this as a definitive view of the Endor encounter.",
+      "prompt": "Age Samuel with long grey waves, silvered beard, fine folds at the outer eyes and slightly thinner cheeks. Preserve his rounded facial contours, wide-set brown eyes and gently curved brow line. A mended wool mantle sits high against the neck. Direct gaze and quiet attention. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals."
+    },
+    {
+      "id": "1-samuel/saul-son-of-kish",
+      "name": "Saul in the later campaigns",
+      "stage": "adult",
+      "evidence": [
+        "1 Samuel 9:2",
+        "1 Samuel 13:2",
+        "1 Samuel 14:49-52"
+      ],
+      "decision": "Use the earlier design for his search and accession. The later campaign boundary is editorial, not an exact age marker.",
+      "prompt": "Preserve Saul’s square brow, long straight nose, dark tightly curled beard and exceptional breadth of shoulder. Give the mature king a fuller jaw, a few silver strands at the temples and fine furrows above the nose. Plain deep red woven mantle over flax. Direct, resting gaze without theatrical anger or ornate crown. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals."
+    },
+    {
+      "id": "ruth/david",
+      "name": "David during the flight from Saul",
+      "stage": "young-adult",
+      "evidence": [
+        "1 Samuel 21:10",
+        "1 Samuel 25:42-43",
+        "1 Samuel 27:2-7",
+        "2 Samuel 5:4"
+      ],
+      "decision": "Intermediate continuity between shepherd and accession. No exact year is claimed. Compare the existing age proposals first.",
+      "prompt": "Keep David’s ruddy complexion, dark waves, rounded chin, curved lids, full lower lip and clear brown eyes. A leaner cheek than the shepherd and short new beard bridge the youth and Hebron studies. Weathered ochre cloak over pale linen. Keep the gaze steady without showing court insignia. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals."
+    },
+    {
+      "id": "1-samuel/ahimelech-priest-of-nob",
+      "name": "Ahimelech the priest of Nob",
+      "stage": "adult",
+      "evidence": [
+        "1 Samuel 21:1-9",
+        "1 Samuel 22:9-11",
+        "1 Samuel 22:20",
+        "2 Samuel 8:17"
+      ],
+      "decision": "Hold with question/earlier-ahimelech-priest-of-nob. The Hittite at 26:6 is distinct. Do not equate the father of Abiathar with the son of Abiathar or with Ahiah without resolving the evidence.",
+      "prompt": "Depict a mature priest at Nob with a long tapered face, close grey-flecked beard, deep brown eyes and a quiet, questioning look. A plain light linen garment with a narrow woven band. No borrowed likeness or distinctive jewels of office. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals."
+    },
+    {
+      "id": "1-samuel/ahitub-father-of-ahimelech",
+      "name": "Ahitub named as father of the priest of Nob",
+      "stage": "adult",
+      "evidence": [
+        "1 Samuel 14:3",
+        "1 Samuel 22:9-11",
+        "1 Samuel 22:20"
+      ],
+      "decision": "Hold against question/earlier-ahitub-father-of-ahimelech. Compare the father of Ahiah before issuing a separate likeness or extending ancestry.",
+      "prompt": "An adult man with a strong bridge to the nose, broad cheek planes and a trimmed black beard with silver near the chin. Soft umber wool over a natural linen collar. Direct expression, no invented regalia or visual dependence on a disputed parent. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals."
+    },
+    {
+      "id": "1-samuel/abinadab-son-of-saul",
+      "name": "Abinadab son of Saul at Gilboa",
+      "stage": "adult",
+      "evidence": [
+        "1 Samuel 14:49",
+        "1 Samuel 31:2",
+        "1 Chronicles 8:33",
+        "1 Chronicles 9:39",
+        "1 Chronicles 10:2"
+      ],
+      "decision": "Retain question/earlier-abinadab-son-of-saul. The name and father are explicit. Do not decide whether Ishui is an alias by list order alone. Keep separate from Jesse’s son and the ark custodian.",
+      "prompt": "An adult royal son with a strong level brow, narrow dark eyes, a straight nose and a close beard above a russet collar. Suggest the established Saul family through the forehead, leaving the mother unspecified. No battle wound, royal crown or armour. One clothed subject, eye-level frontal head and shoulders, natural watercolor over fine engraved pen lines on warm ivory, quiet earth wash without text or props. Garment colour and unspecified features are artistic proposals."
+    },
+    {
+      "id": "1-kings/ahijah-the-shilonite",
+      "name": "Ahijah the Shilonite",
+      "stage": "adult",
+      "evidence": [
+        "1 Kings 11:29-31",
+        "2 Chronicles 9:29"
+      ],
+      "decision": "Separate from Ahiah son of Ahitub. Hold both studies for cross-book reconciliation before import.",
+      "prompt": "Show a mature man with a long, narrow oval face, high cheekbones, strong brows above deep brown eyes and a full dark beard. A simple flax collar beside the textured edge of a mantle. Keep the new garment and the tearing of twelve pieces for the encounter scene. Solitary frontal head and shoulders on warm ivory, transparent earth pigments with fine engraved pen lines, neutral background and no lettering. The chosen facial structure and colours are artistic proposals."
+    },
+    {
+      "id": "1-kings/ahijah-the-shilonite",
+      "name": "Ahijah the Shilonite",
+      "stage": "older-adult",
+      "evidence": [
+        "1 Kings 14:2-6"
+      ],
+      "decision": "Separate from Ahiah son of Ahitub. Hold both studies for cross-book reconciliation before import.",
+      "prompt": "Age the same narrow face with fine creases above the cheeks, white hair at the temples and a silver beard. Show blindness through a gentle unfocused gaze, his head inclined toward the sound of approaching feet, without exaggerating the eyes. Solitary frontal head and shoulders on warm ivory, transparent earth pigments with fine engraved pen lines, neutral background and no lettering. The chosen facial structure and colours are artistic proposals."
     }
   ],
   "people": {
@@ -328,7 +446,73 @@
     "Nepheg": "2-samuel/nepheg-2-samuel-5-15",
     "JaphiaSonOfDavid": "2-samuel/japhia-2-samuel-5-15",
     "Elishama": "2-samuel/elishama-2-samuel-5-16",
-    "Eliada": "2-samuel/eliada-2-samuel-5-16"
+    "Eliada": "2-samuel/eliada-2-samuel-5-16",
+    "Elkanah": "1-samuel/elkanah-father-of-samuel",
+    "Hannah": "1-samuel/hannah",
+    "Peninnah": "1-samuel/peninnah",
+    "Eli": "1-samuel/eli",
+    "Hophni": "1-samuel/hophni",
+    "PhinehasEli": "1-samuel/phinehas-son-of-eli",
+    "SamuelChild": "1-samuel/samuel",
+    "SamuelInfant": "1-samuel/samuel",
+    "SamuelAdult": "1-samuel/samuel",
+    "SamuelOld": "1-samuel/samuel",
+    "ManOfGod": "1-samuel/man-of-god-at-shiloh",
+    "Benjamite": "1-samuel/benjamite-messenger-at-shiloh",
+    "PhinehasWife": "1-samuel/wife-of-phinehas-son-of-eli",
+    "Ichabod": "1-samuel/ichabod",
+    "AbinadabArk": "1-samuel/abinadab-of-kirjathjearim",
+    "EleazarArk": "1-samuel/eleazar-son-of-abinadab",
+    "Joel": "1-samuel/joel-son-of-samuel",
+    "Abiah": "1-samuel/abiah-son-of-samuel",
+    "Kish": "1-samuel/kish-father-of-saul",
+    "SaulYoung": "1-samuel/saul-son-of-kish",
+    "SaulKing": "1-samuel/saul-son-of-kish",
+    "SaulServant": "1-samuel/servant-of-saul-seeking-asses",
+    "Cook": "1-samuel/cook-at-samuels-feast",
+    "KidsTraveller": "1-samuel/traveler-carrying-three-kids",
+    "LoavesTraveller": "1-samuel/traveler-carrying-three-loaves",
+    "WineTraveller": "1-samuel/traveler-carrying-wine",
+    "LocalSpeaker": "1-samuel/local-speaker-among-prophets",
+    "Nahash": "1-samuel/nahash-the-ammonite",
+    "JonathanBearer": "1-samuel/armourbearer-of-jonathan",
+    "Ahiah": "1-samuel/ahiah-son-of-ahitub",
+    "OathSpeaker": "1-samuel/speaker-who-told-jonathan-of-the-oath",
+    "Melchishua": "1-samuel/melchishua-son-of-saul",
+    "Merab": "1-samuel/merab",
+    "Agag": "1-samuel/agag-king-of-amalek",
+    "EliabJ": "1-samuel/eliab-son-of-jesse",
+    "AbinadabJ": "1-samuel/abinadab-son-of-jesse",
+    "Shammah": "1-samuel/shammah-son-of-jesse",
+    "CourtServant": "1-samuel/servant-who-commends-david",
+    "Goliath": "1-samuel/goliath-of-gath",
+    "ShieldBearer": "1-samuel/shield-bearer-of-goliath",
+    "SheepKeeper": "1-samuel/sheep-keeper-in-davids-absence",
+    "BaggageKeeper": "1-samuel/keeper-of-the-carriage",
+    "Adriel": "1-samuel/adriel-the-meholathite",
+    "ArrowLad": "1-samuel/lad-who-gathered-arrows",
+    "Doeg": "1-samuel/doeg-the-edomite",
+    "Achish": "1-samuel/achish-king-of-gath",
+    "MoabKing": "1-samuel/king-of-moab-in-davids-exile",
+    "DavidMother": "1-samuel/mother-of-david",
+    "Gad": "1-samuel/gad-the-prophet",
+    "Abiathar": "1-samuel/abiathar-son-of-ahimelech",
+    "MaonMessenger": "1-samuel/messenger-to-saul-at-maon",
+    "Nabal": "1-samuel/nabal-the-carmelite",
+    "AbigailServant": "1-samuel/young-man-who-warned-abigail",
+    "Hittite": "1-samuel/ahimelech-the-hittite",
+    "EndorWoman": "1-samuel/woman-at-endor",
+    "Egyptian": "1-samuel/egyptian-servant-at-ziklag",
+    "SaulBearer": "1-samuel/armourbearer-of-saul-at-gilboa",
+    "Jesse": "ruth/jesse-father-of-david",
+    "DavidFugitive": "ruth/david",
+    "Uzzah": "2-samuel/uzzah",
+    "Ahio": "2-samuel/ahio-2-samuel-6-3",
+    "Obededom": "2-samuel/obededom-2-samuel-6-10",
+    "AhimelechNob": "1-samuel/ahimelech-priest-of-nob",
+    "AbinadabSaul": "1-samuel/abinadab-son-of-saul",
+    "AhitubNob": "1-samuel/ahitub-father-of-ahimelech",
+    "AhijahShilonite": "1-kings/ahijah-the-shilonite"
   },
   "columns": [
     "subject",
@@ -876,6 +1060,60 @@
       "parent_of",
       "Eliphalet",
       "2 Samuel 5:13-16"
+    ],
+    [
+      "AhitubNob",
+      "parent_of",
+      "AhimelechNob",
+      "1 Samuel 22:9-11"
+    ],
+    [
+      "AhimelechNob",
+      "parent_of",
+      "Abiathar",
+      "1 Samuel 22:20"
+    ],
+    [
+      "AhimelechNob",
+      "assisted",
+      "David",
+      "1 Samuel 21:1-9"
+    ],
+    [
+      "Doeg",
+      "killed",
+      "AhimelechNob",
+      "1 Samuel 22:16-19"
+    ],
+    [
+      "Saul",
+      "parent_of",
+      "AbinadabSaul",
+      "1 Samuel 31:2"
+    ],
+    [
+      "AbinadabArk",
+      "parent_of",
+      "Uzzah",
+      "2 Samuel 6:3"
+    ],
+    [
+      "AbinadabArk",
+      "parent_of",
+      "Ahio",
+      "2 Samuel 6:3"
+    ],
+    [
+      "Uzzah",
+      "worked_with",
+      "Ahio",
+      "2 Samuel 6:3-4"
+    ],
+    [
+      "Michal",
+      "confronted",
+      "David",
+      "2 Samuel 6:20-22"
     ]
   ],
   "scene_reviews": {
@@ -922,13 +1160,77 @@
         "2-4": "age-30"
       },
       "DavidJerusalem": {
-        "5": "early-jerusalem"
+        "5-6": "early-jerusalem"
       }
     },
     "ruth": {
       "NaomiDeparture": {
         "1": "before-bereavement"
       }
+    },
+    "1-samuel": {
+      "SamuelInfant": {
+        "1": "infant"
+      },
+      "SamuelAdult": {
+        "7": "adult"
+      },
+      "SamuelOld": {
+        "8-25": "older-adult"
+      },
+      "SaulKing": {
+        "13-31": "adult"
+      },
+      "DavidFugitive": {
+        "21-31": "young-adult"
+      },
+      "AhimelechNob": {
+        "21-22": "adult"
+      },
+      "AbinadabSaul": {
+        "31": "adult"
+      }
     }
-  }
+  },
+  "anchor_reviews": [
+    {
+      "person": "Ahiah",
+      "keep": [
+        "1 Samuel 14:3",
+        "1 Samuel 14:18"
+      ],
+      "review": [
+        "1 Kings 11:29",
+        "2 Chronicles 9:29"
+      ],
+      "action": "propose_reassignment",
+      "candidate": "AhijahShilonite",
+      "reason": "The priest serving Saul and the Shilonite prophet addressing Jeroboam have different offices, settings and generations. The later passages identify the prophet independently."
+    },
+    {
+      "person": "Ner",
+      "keep": [
+        "1 Samuel 14:50-51",
+        "2 Samuel 2:8",
+        "1 Kings 2:5"
+      ],
+      "review": [
+        "1 Chronicles 8:33",
+        "1 Chronicles 9:39"
+      ],
+      "action": "hold",
+      "reason": "Ner as father of Abner in Samuel is not explicitly identified as the Ner who begat Kish in Chronicles. Do not replace the Abiel path or add an alternative parent without adjudicating the generations."
+    },
+    {
+      "person": "Achish",
+      "keep": [
+        "1 Samuel 27:2"
+      ],
+      "review": [
+        "1 Kings 2:39"
+      ],
+      "action": "hold",
+      "reason": "Same royal name and city. Maoch versus Maachah and the later reign leave continuity versus a later ruler open."
+    }
+  ]
 }

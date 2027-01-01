@@ -1,5 +1,19 @@
 # Section review through Revelation
 
+## 1 Samuel and 2 Samuel 6
+
+[1 Samuel](1-samuel.txt) covers 810 verses in 100 draft sections. [2 Samuel](2-samuel.txt) reaches 158 verses in 37 sections. The new scenes include the ark leaving Abinadab's house in 2 Samuel 6:3 and the parallel transport account in 1 Chronicles 13:7. Both Uzzah and Ahio are called sons. Preserve Eleazar from 1 Samuel 7:1. Distinguish the cart from the later bearers in 2 Samuel 6:13 and 1 Chronicles 15:15. Preserve Nachon and Chidon in their respective accounts without asserting a modern site. Obededom the Gittite is the host here. Hold further identities for the Chronicles review. Michal's childlessness in 6:23 matters when interpreting 21:8.
+
+[Reader changes](https://github.com/bentlema/terraform/pull/35) cover 79 of 80 1 Samuel entries in the whole inventory. Keep Joshua the Bethshemite connected to the field account in 6:14–18 without inferring his presence. Only Jesse and David are available via 1 Samuel 17:17–18 in the shorter catalog. Both browser fixtures and 15 reader tests passed. The preferred-portrait audit and six revision tests passed. No changes to original inventories, approvals or deployments.
+
+- Preserve Elkanah’s lineage as written in 1 Samuel 1:1. Compare the Zuph to Jeroham chain in 1 Chronicles 6:26–28,33–35 before aligning variant names. Joel and Abiah are named in 1 Samuel 8:2. Keep the firstborn wording Vashni in 1 Chronicles 6:28 for review against 6:33.
+- Keep Abiel’s links to Kish and Ner from 1 Samuel 9:1 and 14:50–51. The Ner above Kish in 1 Chronicles 8:33 and 9:39 is not automatically the father of Abner. Do not assign Saul’s wife Ahinoam as mother merely by proximity to the list in 14:49–50. Her identity differs from David’s wife from Jezreel.
+- Abinadab at Gilboa is corroborated by 1 Chronicles 10:2. Keep the relationship to Ishui in 1 Samuel 14:49 open. Distinguish Ahimelech at Nob, father of Abiathar in 22:20, from the Hittite at 26:6 and the son of Abiathar in 2 Samuel 8:17. Do not fix the Ahiah and Ahitub identifications through portrait resemblance.
+- In the [supplement](family-review.json), anchor_reviews proposes moving 1 Kings 11:29 and 2 Chronicles 9:29 from Ahiah son of Ahitub to Ahijah the Shilonite. Preserve the priest's anchors at 1 Samuel 14:3,18. Compare the prophet's blindness in 1 Kings 14:4–6 with the earlier meeting. Hold the Achish reference in 1 Kings 2:39 against the different patronymic in 1 Samuel 27:2. These proposed corrections have no production effect until reconciliation.
+- Keep the 18 prior 1 Samuel questions. The proposed studies cover additional ages of Samuel, Saul and David, plus unresolved profiles for the priest of Nob, his father and Saul’s son Abinadab. The child Samuel and adult judge must have distinct reviewed stages. No new scene or portrait is approved.
+
+Next work is 2 Samuel 7 onward and the corresponding dashboard relationships. Check for edges already stored under 1 Samuel and earlier books before adding them.
+
 ## Ruth and 2 Samuel 5
 
 [Ruth](ruth.txt) adds 21 sections covering all 85 verses. [2 Samuel](2-samuel.txt) reaches 135 verses across 32 sections. The offline audit now counts each section with a tracked missing portrait or age proposal once even when both apply. Its totals are scoped to this register. Older proposals elsewhere require reconciliation. A section without a tracked hold still requires review.

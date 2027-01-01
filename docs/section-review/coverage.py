@@ -73,7 +73,7 @@ def require(condition, detail):
 
 def check_family(chapters, people):
     review = json.loads((HERE / 'family-review.json').read_text(encoding='utf8'))
-    codes = {'Ruth': 'Ru', 'Judges': 'Jg', 'Joshua': 'Jos', 'Exodus': 'Ex', '1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
+    codes = {'1 Kings': '1Ki', '2 Chronicles': '2Ch', 'Ruth': 'Ru', 'Judges': 'Jg', 'Joshua': 'Jos', 'Exodus': 'Ex', '1 Samuel': '1Sa', '2 Samuel': '2Sa', '1 Chronicles': '1Ch'}
 
     def citation(ref):
         book, loc = ref.rsplit(' ', 1)
@@ -91,6 +91,16 @@ def check_family(chapters, people):
             citation(ref)
     known = set(people) | {p['id'] for p in review['proposals']}
     require(set(ids.values()) <= known, 'unknown identity')
+    for item in review.get('anchor_reviews', []):
+        require(ids[item['person']] in people and item['reason'].strip(), item)
+        require(item['keep'] and item['review'] and not set(item['keep']) & set(item['review']), item)
+        for ref in item['keep'] + item['review']:
+            citation(ref)
+        if item['action'] == 'propose_reassignment':
+            require(ids[item['candidate']] in known and
+                    ids[item['candidate']] != ids[item['person']], item)
+        else:
+            require(item['action'] == 'hold', item)
     seen = set()
     for src, kind, dst, evidence in review['links']:
         citation(evidence)
@@ -168,7 +178,7 @@ def audit(pce, inventory, snapshot=None):
     totals = Counter()
     covered = set()
     seen_books = set()
-    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('2Sa', '2-samuel', 5)]:
+    for book, slug, end in [('Le', 'leviticus', 27), ('Nu', 'numbers', 36), ('De', 'deuteronomy', 34), ('Jos', 'joshua', 24), ('Jg', 'judges', 21), ('Ru', 'ruth', 4), ('1Sa', '1-samuel', 31), ('2Sa', '2-samuel', 6)]:
         require(book not in seen_books, book)
         seen_books.add(book)
         require((book, end) in chapters, (book, end))
