@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Household review](portrait-audit.md) covers six drafts. Local visibility is 5,263 of 5,285 after Terraform #148 and #149. Review the 650 shared-citation candidates first, preserving unresolved group and individual distinctions.
+
 [Benjamin’s registers](portrait-audit.md) compare the family lists without assigning disputed faces. Terraform #147 adds 73 links. Local visibility is 4,899 of 4,921. Repeat the sibling review after changes to the relationship graph.
 
 [Household comparison](portrait-audit.md#first-chronicles-household-registers) updates five register scenes. Terraform #146 projects 4,826 of 4,848 person links locally. Preserve four named sons of Izrahiah and leave the written five open for review.
