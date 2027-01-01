@@ -395,6 +395,8 @@ class CanonTests(unittest.TestCase):
             "Psalms 78:40-55": ["Exodus 7:19-25","Exodus 8:20-24","Exodus 8:1-7","Exodus 10:12-20","Exodus 9:22-26","Exodus 12:29-36","Exodus 14:26-31","Joshua 24:1-13"],
             "Psalms 106:6-15": ["Numbers 11:4-15","Numbers 11:31-35"],
             "Psalms 106:16-23": ["Numbers 16:1-11","Numbers 16:20-35","Exodus 32:1-6","Exodus 32:11-14"],
+            "Joshua 24:1-13": ["Genesis 11:27-30","Genesis 12:4-5","Genesis 12:6-9","Genesis 21:1-8","Genesis 25:19-26","Genesis 36:1-8","Genesis 46:5-7","Exodus 7:1-7","Exodus 12:29-36","Exodus 12:37-42","Exodus 14:5-9","Exodus 14:15-20","Exodus 14:26-31","Numbers 21:21-32","Numbers 21:33-35","Numbers 22:1-14","Numbers 23:1-12","Numbers 24:10-14","Joshua 3:14-17","Joshua 6:15-21","Exodus 23:27-30","Deuteronomy 7:17-26","Deuteronomy 6:10-19"],
+            "Joshua 24:29-33": ["Genesis 33:17-20","Genesis 50:24-26"],
             "Psalms 106:24-33": ["Numbers 14:1-10","Numbers 14:26-38","Numbers 25:1-5","Numbers 25:6-9","Numbers 25:10-18","Numbers 20:7-13"],
         }.items():
             for target in targets:

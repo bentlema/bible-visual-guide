@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,452 reviewed section anchors with 1,616 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,463 reviewed section anchors with 1,641 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -333,3 +333,9 @@ Psalm 78:15–16 speaks of rocks and streams. The links to Horeb and Kadesh offe
 Psalm 106 moves from Dathan and Abiram back to the calf, then from Baalpeor to the waters of strife. Numbers 20 and 25 retain their own narrative sequence. The comparison links neither rearrange the chapters nor imply the speakers attended each event.
 
 The reader simulation indexed 3,232 directions and checked all 110 new related-passage buttons with section boundaries and empty cast fixtures.
+
+## Joshua’s address at Shechem
+
+Joshua 24 now has 25 additional reading links. Trace the two branches from Isaac, the sea crossing and the blessings of Balaam before returning to Shechem. Keep the hornet in narration. Compare the field purchase in Genesis 33:19 with Joshua 24:32 without rewriting either passage’s wording.
+
+An independent check expanded all 4,834 section ranges, including four single verses written without a hyphen. All 31,102 references matched the KJV PCE in order across 1,189 chapters and 66 books. This verifies boundaries only. The reader indexed 3,282 directions and passed all 50 new simulated navigation checks. No cast or approval changes.
