@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Gospel comparisons](scene-links.md) expand the register to 85 connections and record the casting evidence for Matthew 17.
+
 [Related passages](scene-links.md) documents the first 44 connections, evidence and compatible dashboard reader.
 
 [Petition and intercession review](portrait-audit.md) tracks the brothers’ requests, the locust warning and Pharaoh’s requests for prayer across Exodus 5–10.
