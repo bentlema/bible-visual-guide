@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Distinguish eleven households in the KJV scene register · January 1, 2027
+
+[Household evidence](../section-review/portrait-audit.md) records 21 sibling links from Terraform #160. The expanded projection has 1,881 sibling or twin pairs without duplicates or parent-chain overlaps. The 235 outstanding candidates include 55 matching-citation holds. Preserve the Kish and Ner question. Checked ranges and cast IDs for eight books in memory. No renders, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Reconcile nine family registers across Genesis and Chronicles · January 1, 2027
 
 [Family review](../section-review/portrait-audit.md) records 96 added sibling pairs in Terraform #159. The expanded source projection has 1,860 sibling or twin pairs with no duplicates or parent-chain overlaps. 256 candidate pairs remain, including 55 holds. Verified unchanged section ranges and cast IDs in memory. Production visibility awaits deployment verification. No renders or approvals.
