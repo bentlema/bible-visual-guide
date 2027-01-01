@@ -1,5 +1,13 @@
 # Current handoff — Visual Bible Guide
 
+## Owner holds in scene selection · January 1, 2027
+
+Judges 04 through 07 supplied 22 exact revision holds. The pinned jobs match 22 inventory source IDs. Fourteen still carried earlier approvals and eight were escalated. The [scene audit](section-review/coverage.py) excludes the exact [held versions](section-review/owner-revisions.json) even when a reader snapshot still marks them approved. Keep these entries after replacement. Samson v002 remains eligible. An owner approval alone does not promote an asset.
+
+Applying these holds to the December 31 snapshot gives 598 eligible people, 639 cast matches, 2,219 held sections and 1,976 sections without individual cast. Six former matches need attention in Judges 4:1–5, 4:6–10, 9:22–29, 15:1–8, 18:21–26 and Psalms 83:11–12. Another twelve sections already had other holds. These are offline projections. Refresh this list after subsequent reviews. The live dashboard still uses its own inventory selection.
+
+Diagram review — The existing scene audit filters the input to its draft export. No inventory edits, release grants, publication, rendering, infrastructure or queue changes.
+
 ## Six deferred Judges portraits · January 1, 2027
 
 All six unbound briefs now use restrained expressions and preserve age, family cues and identity. Rebuild with the [deferred command](../tools/image_gen/BIBLE.md#frontal-reference-portraits) from the repository root. The historical digest remains valid only for the earlier compiler. The full checkout now runs the roster tests skipped by sparse CI.
