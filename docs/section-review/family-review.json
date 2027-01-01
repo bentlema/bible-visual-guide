@@ -1038,6 +1038,28 @@
       ],
       "decision": "Review against the current primary before producing another version. Preserve maternal resemblance to Gomer. Design cues are illustrative and establish no paternal identity.",
       "prompt": "One fully swaddled newborn, head gently supported by folded linen, calm expression and natural infant proportions. Fine hair, a broad brow and a quiet blue-grey edge to the swaddle. Compare the brow and nose to Gomer’s approved design when available. Rich transparent watercolor over fine engraved pen work, warm ivory paper, no lettering or objects."
+    },
+    {
+      "id": "matthew/jesus-christ",
+      "name": "Jesus in Matthew’s opening chapters",
+      "stage": "newborn",
+      "evidence": [
+        "Matthew 1:18-25"
+      ],
+      "decision": "Same identity as the ministry record. Review for family continuity with Mary. Appearance and clothing are illustrative. Matthew 2:16 does not establish the child’s exact age. Obtain likeness approval separately.",
+      "prompt": "A newborn boy held securely within folded unbleached linen, head supported, fine dark hair and relaxed cheeks. Natural infant proportions, eyes at rest. Use a subtle brow curve that can carry into later studies. One fully clothed subject in a close portrait against warm ivory paper. Rich transparent watercolor and delicate engraved contours. No lettering, props, architecture or additional figures."
+    },
+    {
+      "id": "matthew/jesus-christ",
+      "name": "Jesus in Matthew’s opening chapters",
+      "stage": "young-child",
+      "evidence": [
+        "Matthew 2:11",
+        "Matthew 2:13-14",
+        "Matthew 2:20-21"
+      ],
+      "decision": "Same identity as the ministry record. Review for family continuity with Mary. Appearance and clothing are illustrative. Matthew 2:16 does not establish the child’s exact age. Obtain likeness approval separately.",
+      "prompt": "A young child in a simple cream tunic with a softly rounded face, dark hair and attentive brown eyes. Carry the brow curve and facial proportions forward naturally from the newborn study. Avoid precise age cues. One fully clothed subject in a close portrait against warm ivory paper. Rich transparent watercolor and delicate engraved contours. No lettering, props, architecture or additional figures."
     }
   ],
   "people": {
@@ -1828,7 +1850,101 @@
     "TobijahZ": "zechariah/tobijah-zechariah-6-10",
     "JedaiahZ": "zechariah/jedaiah-zechariah-6-10",
     "SherezerZ": "zechariah/sherezer",
-    "RegemZ": "zechariah/regemmelech"
+    "RegemZ": "zechariah/regemmelech",
+    "AbiudMt": "matthew/abiud-in-matthews-genealogy-after-zorobabel",
+    "EliakimMt": "matthew/eliakim-in-matthews-genealogy-after-abiud",
+    "AzorMt": "matthew/azor-in-matthews-genealogy-after-eliakim",
+    "SadocMt": "matthew/sadoc-in-matthews-genealogy-after-azor",
+    "AchimMt": "matthew/achim-in-matthews-genealogy-after-sadoc",
+    "EliudMt": "matthew/eliud-in-matthews-genealogy-after-achim",
+    "EleazarMt": "matthew/eleazar-in-matthews-genealogy-after-eliud",
+    "MatthanMt": "matthew/matthan-in-matthews-genealogy-after-eleazar",
+    "JacobJosephMt": "matthew/jacob-in-matthews-genealogy-before-joseph",
+    "JosephMt": "matthew/joseph-husband-of-mary",
+    "MaryMt": "matthew/mary-mother-of-jesus",
+    "JesusChristMt": "matthew/jesus-christ",
+    "HerodMt": "matthew/herod-king-at-the-birth-of-jesus",
+    "BaptistMt": "matthew/john-the-baptist",
+    "PeterMt": "matthew/simon-peter",
+    "AndrewMt": "matthew/andrew-brother-of-simon-peter",
+    "JamesZMt": "matthew/james-son-of-zebedee",
+    "JohnZMt": "matthew/john-son-of-zebedee",
+    "ZebedeeMt": "matthew/zebedee-the-fisherman",
+    "RockBuilderMt": "matthew/builder-on-rock",
+    "SandBuilderMt": "matthew/builder-on-sand",
+    "CleansedManMt": "matthew/man-cleansed-when-jesus-touched-him",
+    "CenturionMt": "matthew/centurion-of-capernaum",
+    "ServantMt": "matthew/centurions-servant-in-capernaum",
+    "PeterMotherInLawMt": "matthew/simon-peters-mother-in-law",
+    "ScribeMt": "matthew/scribe-offering-to-follow-jesus",
+    "DiscipleMt": "matthew/disciple-asking-to-bury-his-father",
+    "TombCompanionMt": "matthew/companion-among-the-tombs-in-matthew",
+    "ParalyticMt": "matthew/man-carried-by-four-and-lowered-through-the-roof",
+    "MatthewMt": "matthew/matthew-the-publican",
+    "HealedWomanMt": "matthew/woman-healed-after-twelve-years-of-bleeding",
+    "RestoredSpeakerMt": "matthew/man-who-spoke-after-deliverance-in-matthew-9",
+    "PhilipMt": "matthew/philip-of-bethsaida-apostle",
+    "BartholomewMt": "matthew/bartholomew",
+    "ThomasMt": "matthew/thomas-called-didymus",
+    "JamesAMt": "matthew/james-son-of-alphaeus",
+    "ThaddaeusMt": "matthew/lebbaeus-surnamed-thaddaeus",
+    "SimonMt": "matthew/simon-the-canaanite-called-zelotes",
+    "JudasMt": "matthew/judas-iscariot",
+    "WitheredHandMt": "matthew/man-whose-withered-hand-was-restored",
+    "SightSpeechMt": "matthew/man-who-regained-sight-and-speech-in-matthew-12",
+    "SowerMt": "matthew/sower-in-the-parable-of-the-soils",
+    "WheatOwnerMt": "matthew/householder-in-the-parable-of-the-tares",
+    "EnemyMt": "matthew/enemy-who-sowed-tares",
+    "MustardPlanterMt": "matthew/planter-of-the-mustard-seed",
+    "BakerMt": "matthew/woman-mixing-leaven-with-meal",
+    "TreasureFinderMt": "matthew/finder-of-hidden-treasure",
+    "MerchantMt": "matthew/merchant-seeking-goodly-pearls",
+    "TetrarchMt": "matthew/herod-tetrarch-of-galilee",
+    "HerodiasMt": "matthew/herodias",
+    "HerodiasDaughterMt": "matthew/daughter-of-herodias",
+    "CanaanMotherMt": "matthew/woman-of-canaan-syrophenician-by-nation",
+    "CanaanDaughterMt": "matthew/daughter-of-the-syrophenician-woman",
+    "ChildMt": "matthew/child-set-among-the-disciples",
+    "DebtKingMt": "matthew/king-settling-accounts",
+    "DebtorWifeMt": "matthew/wife-of-the-debtor-who-owed-ten-thousand-talents",
+    "DebtorMt": "matthew/unforgiving-servant",
+    "FellowServantMt": "matthew/fellow-servant-who-owed-a-hundred-pence",
+    "RichYouthMt": "matthew/rich-young-ruler",
+    "EmployerMt": "matthew/householder-hiring-vineyard-labourers",
+    "StewardMt": "matthew/steward-paying-the-labourers",
+    "WorkerMt": "matthew/labourer-addressed-by-the-householder",
+    "ZebedeeMotherMt": "matthew/mother-of-james-and-john-sons-of-zebedee",
+    "FatherMt": "matthew/father-sending-two-sons-to-the-vineyard",
+    "FirstSonMt": "matthew/first-son-who-later-went-to-the-vineyard",
+    "SecondSonMt": "matthew/second-son-who-promised-to-go",
+    "VineyardOwnerMt": "matthew/owner-in-the-parable-of-the-vineyard-tenants",
+    "HeirMt": "matthew/son-and-heir-sent-to-the-tenants",
+    "FeastKingMt": "matthew/king-who-gave-the-marriage-feast",
+    "FeastSonMt": "matthew/son-at-the-kings-marriage-feast",
+    "FarmerMt": "matthew/guest-who-went-to-his-farm",
+    "TraderMt": "matthew/guest-who-went-to-his-merchandise",
+    "GuestMt": "matthew/guest-without-a-wedding-garment",
+    "LawyerMt": "matthew/lawyer-asking-the-great-commandment",
+    "FaithfulServantMt": "matthew/faithful-household-servant",
+    "MasterMt": "matthew/returning-lord-of-the-household",
+    "EvilServantMt": "matthew/servant-who-takes-advantage-of-delay",
+    "BridegroomMt": "matthew/bridegroom-in-the-parable-of-the-ten-virgins",
+    "TravellerMt": "matthew/traveller-who-entrusted-talents-to-servants",
+    "FiveTalentsMt": "matthew/servant-entrusted-with-five-talents",
+    "TwoTalentsMt": "matthew/servant-entrusted-with-two-talents",
+    "OneTalentMt": "matthew/servant-entrusted-with-one-talent",
+    "SimonBethanyMt": "matthew/simon-the-leper-of-bethany",
+    "CaiaphasMt": "matthew/caiaphas-the-high-priest",
+    "SecondMaidMt": "matthew/second-maid-who-challenged-peter-in-matthew",
+    "PilateMt": "luke/pontius-pilate",
+    "BarabbasMt": "matthew/barabbas",
+    "PilateWifeMt": "matthew/wife-of-pontius-pilate",
+    "SimonCyreneMt": "matthew/simon-of-cyrene",
+    "SpongeBearerMt": "matthew/man-who-offered-the-sponge-at-the-cross",
+    "CrossCenturionMt": "matthew/centurion-at-the-cross",
+    "MagdaleneMt": "luke/mary-magdalene",
+    "MaryJosesMt": "matthew/mary-mother-of-james-the-less-and-joses",
+    "ArimathaeaMt": "matthew/joseph-of-arimathaea"
   },
   "columns": [
     "subject",
@@ -3149,6 +3265,24 @@
       },
       "LoAmP": {
         "1": "newborn"
+      }
+    },
+    "matthew": {
+      "DavidJerusalem": {
+        "1": "early-jerusalem"
+      },
+      "UzziahAdult": {
+        "1": "later-reign"
+      },
+      "JosiahAdult": {
+        "1": "adult"
+      },
+      "JehoiachinYoung": {
+        "1": "youth"
+      },
+      "JesusChristMt": {
+        "1": "newborn",
+        "2": "young-child"
       }
     }
   },

@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Open New Testament review with 142 Matthew sections · December 31, 2026
+
+The [section register](../section-review/README.md) now covers 38 books from Leviticus through Matthew, 867 chapters, 21,470 verses and 3,157 drafts. All 1,071 Matthew references matched the pinned KJV in order in memory. Added two proposed childhood studies. [Reader PR 53](https://github.com/bentlema/terraform/pull/53) merged with 158 links after all checks. Local Python and browser reruns and live deployment remain pending. No renders or approvals.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Trace all twelve Minor Prophets in 181 sections through Malachi · December 31, 2026
 
 The [section register](../section-review/README.md) covers the 37 books from Leviticus through Malachi. All 1,050 new verse references matched the pinned KJV in order in memory. Totals are 839 chapters, 20,399 verses and 3,015 drafts. Six additions match approved cast, 54 have tracked holds and 121 have no assigned portrait. Three proposed newborn studies await review. [Reader PR 52](https://github.com/bentlema/terraform/pull/52) merged after all checks. Genesis and Exodus reconciliation, New Testament coverage, local Python and browser reruns and live deployment remain open. No render or approval action.
