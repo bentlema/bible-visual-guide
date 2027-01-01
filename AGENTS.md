@@ -10,6 +10,10 @@ All artwork, including temporary originals, keys, previews and exports, stays ou
 
 Read the [engineering guide](docs/architecture/README.md), [current handoff](docs/CURRENT-HANDOFF.md) and [series procedure](docs/S3-SERIES.md). For released S3 portraits these supersede earlier serial, scene-worker and pilot instructions below. Sheth–Helek is approved and closed. Preserve independent owner review, existing holds, one Coordinator and the aggregate 24-call ceiling. Only the regional connectivity probe has the [bounded retry rule](docs/architecture/operations.md#run-budget-and-preflight).
 
+## Permanent relationship reviews
+
+Apply the [relationship editorial standard](docs/architecture/relationship-editorial-standard.md) to every book and every new or revised relationship, including cross-book identifications. Verify the pinned KJV PCE and check relevant parallel passages. For each uncertain link, record stable endpoints, relationship type, exact Scripture references, competing readings where applicable, confidence and rationale. Keep probable and unresolved links out of automatic ancestry and inferred kinship. Only probable parent links may appear in the explicitly enabled, marked generation preview. Preserve prior decisions and evidence when revising a judgment.
+
 ## Working rules
 
 - Read `README.md`, `production/queue.json`, `docs/WORKER.md`, and the assigned scene brief before production. GitHub's current `main` is authoritative; preserve newer changes.

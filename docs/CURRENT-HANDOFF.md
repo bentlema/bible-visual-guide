@@ -1,5 +1,12 @@
 # Current handoff — Visual Bible Guide
 
+## Permanent relationship editorial standard · December 31, 2026
+
+Apply the [relationship editorial standard](architecture/relationship-editorial-standard.md) to every book and every new or revised relationship, including cross-book identifications. Verify the pinned KJV PCE and check relevant parallel passages. For each uncertain link, record stable endpoints, relationship type, exact Scripture references, competing readings where applicable, confidence and rationale. Keep probable and unresolved links out of automatic ancestry and inferred kinship. Only probable parent links may appear in the explicitly enabled, marked generation preview. Preserve prior decisions and evidence when revising a judgment.
+
+
+Carry this forward beginning with Leviticus. The nine Genesis decisions remain unchanged.
+
 ## Genesis identity review · December 31, 2026
 
 Reviewed nine existing links against the checksum-verified KJV PCE. Cases 2 and 4–8 are probable. Cases 1, 3 and 9 remain unresolved. These are editorial judgments about mapping passages to IDs. No person was merged or added. Keep all nine out of default ancestry. The optional preview uses the six probable links only in generation lists and marks paths that depend on them with †. Keep sibling and co-parent inference unchanged.
