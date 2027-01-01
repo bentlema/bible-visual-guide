@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Fishing accounts](portrait-audit.md) — Keep unnamed companions unresolved. Preserve the seven disciples at Tiberias and distinguish the two requests for places of honour.
+
 [Jordan accounts](portrait-audit.md) — Keep the second hearer unnamed and distinguish John’s recollection from the baptism itself.
 
 [Temple visits](portrait-audit.md) — Distinguish the presentation and the Passover visit. Keep Aser as a tribal heading and Phanuel as Anna’s father.

@@ -294,6 +294,21 @@ class ParallelRegisters(unittest.TestCase):
         self.assertEqual(self.jdg["14:10-14"], [samson, father, bride])
         self.assertEqual(self.jdg["15:1-8"], [samson, "judges/timnite-father-in-law-of-samson"])
 
+    def test_fishing_partners_and_requests(self):
+        coast = self.matthew["4:18-22"]
+        self.assertEqual(coast, self.mark["1:14-20"])
+        self.assertIn("matthew/andrew-brother-of-simon-peter", coast)
+        self.assertIn("matthew/zebedee-the-fisherman", coast)
+        james = "matthew/james-son-of-zebedee"
+        john = "matthew/john-son-of-zebedee"
+        partners = ["matthew/jesus-christ", "matthew/simon-peter", james, john]
+        self.assertEqual(self.luke["5:1-11"], partners)
+        self.assertCountEqual(self.john["21:1-8"], partners + [
+            "matthew/thomas-called-didymus", "john/nathanael-of-cana"])
+        mother = "matthew/mother-of-james-and-john-sons-of-zebedee"
+        self.assertEqual(self.mark["10:32-45"], [partners[0], james, john])
+        self.assertCountEqual(self.matthew["20:20-28"], self.mark["10:32-45"] + [mother])
+
     def test_jordan_accounts_and_wilderness_insets(self):
         jesus = "matthew/jesus-christ"
         baptist = "matthew/john-the-baptist"

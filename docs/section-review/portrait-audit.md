@@ -371,3 +371,18 @@ Matthew 3:3 identifies the wilderness voice with John. John 1:23 gives his own u
 [Reader links](https://github.com/bentlema/terraform/pull/136) distinguish the two hearers from Simon, whom Andrew brings later. Mark 6:17 describes Herod’s marriage to Herodias. Matthew 14:3–4 and Luke 3:19–20 preserve the rebuke and imprisonment. Keep Philip the husband and Philip the tetrarch separate pending evidence.
 
 John 3:14 looks back to Numbers 21:4–9. The well at Beer in Numbers 21:16–18 is a separate episode. John 3:22–30 places the work near Salim before John was imprisoned. Follow John 4:1–2 when showing who performed baptisms in Jesus’s company.
+
+## Fishing partners and the Zebedee household
+
+Keep the [parallel evidence](https://github.com/bentlema/terraform/pull/137) attached to the specific action in each passage. Andrew’s earlier encounter in John 1:35–42 does not put him in the named cast of Luke 5. The identity of the second hearer remains open.
+
+| Passage | Visual distinction |
+|---|---|
+| Matthew 4:18–22 and Mark 1:16–20 | Simon and Andrew cast. James and John mend. Mark includes hired servants remaining with Zebedee. |
+| Luke 5:1–11 | Jesus teaches from Simon’s ship. The net breaks, both ships begin to sink and the partners return to land. |
+| Matthew 13:47–52 | The sorting on shore is a comparison. Leave the workers anonymous. |
+| John 21:1–14 | Jesus stands ashore. The net remains intact. Five disciples are identifiable by name or family and two are unnamed. The beloved disciple is one of the seven. Leave his exact identity open. |
+
+Matthew 20:20–24 gives the opening request to the mother with her sons present. Mark 10:35–41 gives the request to James and John. Preserve the speakers in each account without inventing a private conversation or identifying their mother as Salome. Both accounts turn to service and ransom.
+
+John 1:42 gives Jona and John 21:15–17 uses Jonas in the address to Simon. Preserve the local forms for the father of Simon. Leave Andrew’s paternal link open. The renewed call in John 21:19, 22 belongs after breakfast. Verse 23 expressly corrects the rumour about the other disciple.
