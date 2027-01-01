@@ -221,6 +221,49 @@ def direction(key, links):
 
 # Keep parallel identifications in the research record, outside visual inheritance.
 PATERNITY_REVIEW = {
+    "2-kings/the-widows-son-who-reported-that-the-vessels-had-run-out": (
+        "2 Kings 4:1 calls the boys her sons. The late husband's paternity is inferred."
+    ),
+    "1-chronicles/reaiah-1-chronicles-4-2": (
+        "Compare 1 Chronicles 4:1-2 with 2:50-52 before equating the two Shobals."
+    ),
+    "1-chronicles/omri-1-chronicles-27-18": (
+        "1 Chronicles 27:18 does not give Michael's father. Compare 7:3 before linking him to Izrahiah."
+    ),
+    "1-chronicles/azmaveth-1-chronicles-27-25": (
+        "1 Chronicles 27:25 does not establish that Adiel is the man in 9:12."
+    ),
+    "1-chronicles/jehonathan-1-chronicles-27-25": (
+        "1 Chronicles 27:25 does not identify Uzziah with the line in 6:24."
+    ),
+    "1-chronicles/ezri": (
+        "1 Chronicles 27:26 does not call Chelub the brother of Shuah as in 4:11."
+    ),
+    "ezra/zechariah-ezra-8-11": (
+        "Ezra 8:11 uses Bebai for both a group and a father. Compare the group in Ezra 2:11."
+    ),
+    "nehemiah/hanan-nehemiah-13-13": (
+        "Nehemiah 13:13 names Mattaniah as Zaccur's father. Nehemiah 10:12 gives no father."
+    ),
+    "1-chronicles/jaasiel": (
+        "1 Chronicles 27:21 names Abner without Ner. Compare 1 Samuel 14:50-51."
+    ),
+    **dict.fromkeys(
+        (
+            "1-chronicles/hebron",
+            "1-chronicles/madmannah",
+            "1-chronicles/machbenah",
+            "1-chronicles/gedor-1-chronicles-4-4",
+            "1-chronicles/hushah",
+            "1-chronicles/gedor-1-chronicles-4-18",
+            "1-chronicles/socho",
+            "1-chronicles/zanoah",
+            "1-chronicles/lecah",
+            "1-chronicles/mareshah-1-chronicles-4-21",
+        ),
+        "The father formula in 1 Chronicles 2 or 4 may describe a settlement or "
+        "clan. Verify personal descent before selecting a paternal likeness.",
+    ),
     "ezra/jeshua-the-high-priest": (
         "Ezra 3:2 and 5:2 name Jozadak. Compare Josedech in Haggai 1:1 "
         "and verify the match to Jehozadak in 1 Chronicles 6:14-15."
@@ -250,6 +293,18 @@ PATERNITY_REVIEW = {
 }
 
 
+def corrected_family(row):
+    links = dict(row.get("family", {}))
+    key = row["id"]
+    # Nehemiah 12:26 supplies the priestly line for the list in 12:10.
+    if key == "nehemiah/joiakim-nehemiah-12-10" and links.get("father") == [
+        "nehemiah/jeshua-nehemiah-8-7",
+        "Ne 12:10",
+    ]:
+        links["father"] = ["ezra/jeshua-the-high-priest", "Ne 12:26"]
+    return links
+
+
 def brief(p, row, study, books, after=None):
     age = study["stage"]
     check(
@@ -262,7 +317,7 @@ def brief(p, row, study, books, after=None):
     )
     key = p["id"]
     # A second age uses the same person, never a second roll of likeness weights.
-    links = {} if after else dict(row.get("family", {}))
+    links = {} if after else corrected_family(row)
     # The next birth in 12:24 is Solomon's. Preserve the pinned intake verbatim.
     if key == "2-samuel/the-first-child-of-david-and-bathsheba" and links.get(
         "mother"
@@ -400,7 +455,8 @@ def suggest_stages(p, people):
         if stage:
             f.setdefault("reference_stages", {})[role] = stage
         else:
-            f["family_question"] = "Check the life stage of " + parent["name"]
+            question = "Check the life stage of " + parent["name"]
+            f["family_question"] = " ".join(filter(None, (f.get("family_question"), question)))
             f["note"] = (
                 "Wait for a suitable adult family reference. No release is authorized."
             )
@@ -523,6 +579,7 @@ def extend(catalog, rows, refs, books, earlier, style):
     indexed.update(slug for p in people.values() for slug in p.get("lookup_books", []))
     check(indexed == {b["slug"] for b in books.values()}, "Unindexed book")
     check_family(rows, people)
+    check_family([dict(r, family=corrected_family(r)) for r in rows], people)
     for r in rows:
         if r["kind"] != "question":
             add_studies(people[r["id"]], r, books, style)

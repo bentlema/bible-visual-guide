@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Reconcile proposed portrait parents with the reader graph · January 1, 2027
+
+[Exact parent comparison](../section-review/parent-graph.md) accounts for all 363 intake pairs against Terraform PR 69. Withhold 19 additional paternal references, including ten father-of-record entries and Jaasiel’s proposed link to the commander. Correct Joiakim’s father reference using Nehemiah 12:26. Check both raw and corrected graphs, retain independent maternal references and preserve concurrent review questions. Keep the private inventory unchanged pending separate reconciliation.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Review 363 parent citations and isolate the Jeshua identification · January 1, 2027
 
 [Parent citation findings](../section-review/parent-citations.md) record 45 contextual reviews, including two punctuation differences. All proposed parent citations in six intake files resolve. Wording alone does not prove identity. Keep Jeshua’s proposed Jehozadak reference outside new visual inheritance pending review of Ezra 3:2, 5:2, Haggai 1:1 and 1 Chronicles 6:14–15. A synthetic regression checks preserved evidence and absent weights. Continue with the normalized matches and missing graph relationships. No change to historic drafts or live approval state.

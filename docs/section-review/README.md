@@ -1,5 +1,7 @@
 # Section review through Revelation
 
+[Parent graph comparison](parent-graph.md) records the 19 unmatched pairs and distinguishes 26 excluded father references from primary identity holds.
+
 [Cross-book parent citation review](parent-citations.md) covers the six research files. The 45 contextual notes include a seventh visual inheritance hold, for Jeshua’s proposed father reference.
 
 [2 Samuel 5–24](2-samuel-review.md) extends the selected comparisons through the census. Six disputed paternal likenesses are now excluded in new drafts. The first child and Solomon have distinct maternal citations.
