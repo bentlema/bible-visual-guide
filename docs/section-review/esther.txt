@@ -1,12 +1,12 @@
 1:1-4 AhasE | Establish Shushan with the king seated in the palace. Show the gathering of provincial rulers and the prolonged display of wealth before the shorter feast.
 1:5-8 AhasE | Follow silver rings and cords from coloured hangings down to couches on patterned pavement. Guests receive different gold cups without compulsion to drink.
-1:9-12 VashtiE AhasE | Cut between Vashti’s separate feast and the king’s seven chamberlains returning with her refusal. Keep her motive unstated.
-1:13-20 AhasE MemucanE | Arrange seven counsellors near the throne. Hold on Memucan as he turns a royal dispute into a proposal for the provinces.
+1:9-12 VashtiE AhasE MehumanEsther BizthaEsther HarbonaFirst BigthaEsther AbagthaEsther ZetharEsther CarcasEsther | Cut between Vashti’s separate feast and the king’s seven chamberlains returning with her refusal. Keep her motive unstated.
+1:13-20 AhasE CarshenaEsther ShetharEsther AdmathaEsther TarshishEsther MeresEsther MarsenaEsther MemucanE | Arrange seven counsellors near the throne. Hold on Memucan as he turns a royal dispute into a proposal for the provinces.
 1:21-22 AhasE | Follow the dispatch of letters in the scripts and languages of different peoples. Treat the household order as a royal decree.
 2:1-4 AhasE | After anger subsides, frame the king listening to his servants’ proposal and officials receiving assignments.
 2:5-7 MordE EstherE | Introduce the Benjaminite genealogy in a separate register. Show Hadassah, also called Esther, in the care of her cousin after losing her parents.
 2:8-11 EstherE HegaiE MordE | Within the women’s house show Esther receiving provisions and attendants. Outside, Mordecai walks past the court each day for news.
-2:12-14 - | Mark the two periods of preparation with oil of myrrh and spices. Use closed doors and changing custody to convey the court routine.
+2:12-14 ShaashgazEsther | Mark the two periods of preparation with oil of myrrh and spices. Use closed doors and Shaashgaz receiving responsibility for the second house to convey the court routine.
 2:15-18 EstherE HegaiE AhasE | Follow Hegai’s advice into the royal audience and the placing of the crown. Then open the view onto Esther’s feast.
 2:19-23 MordE EstherE BigthanE TereshE | At the gate Mordecai learns of the plot. Follow his report through Esther to the investigation and the entry in the chronicles.
 3:1-6 HamanE MordE | Contrast the promotion at court with the one figure remaining upright at the gate. Keep Haman’s growing plan in the reported account.
@@ -14,12 +14,12 @@
 3:12-15 HamanE AhasE | Move from the scribes to messengers. Contrast the two men sitting down to drink with confusion in Shushan.
 4:1-4 MordE EstherE | Stop Mordecai in sackcloth before the gate. Let the rejected clothing carry the news back to the troubled queen.
 4:5-9 HatachE MordE EstherE | Follow Hatach out to the open street and back with a copy of the decree and Mordecai’s request.
-4:10-14 EstherE MordE | Exchange the messages across separate spaces. Keep the danger of the inner court and the question about this hour in the dialogue.
+4:10-14 EstherE MordE HatachE | Esther gives Hatach her reply. Keep the later plural messengers unnamed and the correspondents in separate spaces. Keep the danger of the inner court and the question about this hour in the dialogue.
 4:15-17 EstherE MordE | The queen sends instructions for a three-day fast. Close on Mordecai going to gather the Jews in Shushan.
 5:1-5 EstherE AhasE HamanE | On the third day frame the queen across the inner court from the throne. Follow her hand to the extended sceptre and the invitation.
 5:6-8 EstherE AhasE HamanE | At the wine banquet Esther defers her petition until a second meal. Keep the three places clear.
 5:9-14 HamanE MordE ZereshE | Follow Haman’s change of expression at the gate, then his account at home. End on the order for the high gallows.
-6:1-3 AhasE | Keep a lamp beside the sleepless king while the record of the conspiracy is read. Pause over the discovery that no honour was given.
+6:1-3 AhasE | Keep a lamp beside the sleepless king. The reader names Bigthana and Teresh in the record of the earlier plot. Pause over the discovery that no honour was given.
 6:4-9 HamanE AhasE | Haman enters to make his own request but hears the king’s question first. Show robe and horse as elements of his proposed honour.
 6:10-11 HamanE MordE | At the king’s order Haman dresses Mordecai and leads him on horseback through the city, proclaiming the honour.
 6:12-14 MordE HamanE ZereshE | Return Mordecai to the gate and Haman home with covered head. Interrupt the warning from his household with the chamberlains’ arrival.
@@ -31,7 +31,7 @@
 8:9-14 MordE | Set the scribes in the third month. Follow copies authorizing assembly and defence to couriers leaving in haste on mules and camels for the provinces.
 8:15-17 MordE | Let the blue and white apparel and great gold crown mark the change at Shushan. Carry the rejoicing outward to other cities.
 9:1-5 MordE | Establish the thirteenth of Adar with gathered defenders and provincial officers assisting. Keep the fighting distant.
-9:6-10 - | Present the ten sons of Haman as a register within the report from Shushan. Leave possessions untouched and avoid staging the deaths.
+9:6-10 ParshandathaEsther DalphonEsther AspathaEsther PorathaEsther AdaliaEsther AridathaEsther ParmashtaEsther ArisaiEsther AridaiEsther VajezathaEsther | Present the ten sons of Haman in the report from Shushan as three names, three names and four names in verse order. Leave possessions untouched and avoid staging the deaths.
 9:11-15 EstherE AhasE | Bring the first day’s count to the king and hear Esther’s further request. Distinguish the second day in Shushan without depicting bodies.
 9:16-19 - | Separate rest on the fourteenth in the provinces from the fifteenth in Shushan. Show portions sent between neighbours.
 9:20-28 MordE | Follow the letters establishing annual remembrance and the sending of gifts to the poor. Recall the lot as the explanation of the name Purim.
