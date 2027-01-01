@@ -1198,7 +1198,8 @@
       "evidence": [
         "Luke 6:16",
         "Matthew 10:3",
-        "Mark 3:18"
+        "Mark 3:18",
+        "Acts 1:13-14"
       ],
       "decision": "Distinct from Judas Iscariot. Compare Thaddaeus in the parallel lists and Acts 1:13 before creating another likeness. Retain the KJV supplied relationship word.",
       "prompt": "Use the Thaddaeus study for a conditional comparison only. Preserve that face and dress when evaluating continuity. A listening adult disciple, warm linen mantle and unobtrusive background. No bag, coins or invented attribute. Single fully clothed subject, frontal head and shoulders, fine engraved ink beneath transparent watercolor on warm ivory paper. No inscription or props.",
@@ -6465,6 +6466,9 @@
       }
     },
     "acts": {
+      "JudasJamesLu": {
+        "1": "identity-review"
+      },
       "DavidLater": {
         "7": "later-reign"
       },

@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Complete the Acts 1 cast and connect resurrection witnesses · January 1, 2027
+
+[Resurrection witnesses](../section-review/scene-links.md) adds 41 connections. The eleven named apostles in Acts 1 match the [prayer links](https://github.com/bentlema/terraform/pull/170). Keep Judas associated with James under identity review. All 622 navigation directions passed simulation. No rendering, approvals or deployment.
+
+Diagram review — Checked the additions against the pinned text and private inventory in memory. The existing authenticated reader projection remains the source for selected portraits. No change to services, permissions, storage writes, queues or failure paths. Current SVG and Mermaid views still apply.
+
 ## Compare the hearings, crucifixion and burial across the Gospels · January 1, 2027
 
 [Passion accounts](../section-review/scene-links.md) add 62 connections and refine six briefs. Pilate answers about the inscription in John 19:22, reducing single-person candidates to 667. The [hearing graph](https://github.com/bentlema/terraform/pull/169) records both transfers. All 540 directions passed simulated navigation. No approval, rendering or deployment.
