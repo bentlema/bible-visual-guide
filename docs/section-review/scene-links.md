@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 1,803 reviewed section anchors with 2,132 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 1,809 reviewed section anchors with 2,154 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -455,3 +455,11 @@ Read Matthew 1 downward and Luke 3 upward. In Matthew 1:8 keep Joram and Ozias a
 Compare Nathan and Solomon in 1 Chronicles 3:5. Preserve the order of Salathiel and Zorobabel in each Gospel and Pedaiah’s wording in 1 Chronicles 3:19. Keep the change of phrasing at Mary and the qualification about Joseph in Luke 3:23. Do not infer a legal explanation or create new parent links.
 
 Six descriptions revised. All 31,102 verse references remained in order. The register check verified 33 additional pairs in both directions and unchanged cast keys. Browser simulation remains pending for this batch after the workspace disconnected.
+
+## The birth narratives
+
+Read Matthew 1–2 and Luke 1–2 as separate accounts. Luke gives the shepherds a manger sign. Matthew brings the wise men into a house and gives no count of visitors. Herod’s order does not establish the child’s exact age. Compare the Nazareth endpoints without inserting a travel interval or treating them as identical journeys. Keep the eighth day separate from the later presentation. The two bird offerings are alternatives.
+
+Compare Mary’s praise with Hannah’s prayer and the oath in Zacharias’s prophecy with Genesis 22. [Graph #224](https://github.com/bentlema/terraform/pull/224) adds Gabriel’s replies, Mary’s greeting, Elisabeth’s blessing and Zacharias’s address to John. Live deployment remains unverified.
+
+Eight descriptions revised. The register check verified 22 new pairs in both directions and unchanged cast keys. Browser simulation remains pending for this batch and the preceding Gospel genealogies.
