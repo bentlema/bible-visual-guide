@@ -4816,6 +4816,16 @@
       ],
       "decision": "Keep one buyer across the two moments of speech. No goods, price, trade or dishonest weights are attributed to him. No automatic casting or rendering.",
       "prompt": "One fully clothed adult man with dark brown eyes, a broad brow, short wavy black hair and a beard flecked with grey. Pale linen head wrap and warm brown mantle over a muted blue tunic. Head and shoulders at eye level. Face the camera squarely with direct gaze, a slight smirk, a closed mouth and no visible teeth. Rich watercolor with fine engraved pen lines on ivory paper. No props or lettering. Dress, age and features are artistic choices."
+    },
+    {
+      "id": "proverbs/vineyard-observer-24",
+      "name": "The observer of the neglected vineyard",
+      "stage": "adult",
+      "evidence": [
+        "Proverbs 24:30-32"
+      ],
+      "decision": "Representative narrator study. The observer learns from the field and vineyard. Leave the observer unnamed and distinct from the owner. No automatic casting or rendering.",
+      "prompt": "One fully clothed adult with warm brown eyes, an oval face, dark curls under an unbleached linen head wrap and a muted green wool mantle over a plain tunic. Head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth and no visible teeth. Rich watercolor and delicate engraved ink on warm ivory paper. No text or props. Age, appearance and dress are artistic choices."
     }
   ],
   "people": {

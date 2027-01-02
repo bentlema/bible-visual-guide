@@ -145,4 +145,25 @@ Read all 29, 30 and 31 verses respectively. The repeated false witness warning c
 | 21:17–23 | Distinguish the wilderness comparison from the rooftop in verse 9. |
 | 21:24–31 | Keep the battle prospective. Compare the limits of the horse’s strength in Psalm 33. |
 
-Verified 615 verses across 78 sections through Proverbs 21. Next review Proverbs 22. Formal inventory intake remains at 2 Samuel 1.
+Verified 615 verses across 78 sections through Proverbs 21.
+
+## Proverbs 22–24 · Words of the wise and the neglected vineyard
+
+Read all 29, 35 and 34 verses respectively. Mark the invitation to hear the words of the wise in 22:17 and the additional sayings introduced at 24:23. Neither passage supplies a personal name for the observer who later describes the vineyard. Keep that representative study provisional.
+
+| Section | Decision |
+|---|---|
+| 22:1–9 | Keep the borrower and recipient of bread independent. |
+| 22:10–16 | Leave the lion in the speaker’s claim. Compare 26:13. |
+| 22:17–21 | Keep the first person teacher and those sending for an answer unnamed. |
+| 22:22–29 | The worker’s business and the kings are unspecified. |
+| 23:1–8 | Keep the appetite warning verbal. Distinguish the ruler from the grudging host. |
+| 23:9–18 | The field warning provides no named guardian or family. |
+| 23:19–28 | Old age is explicit for the mother. Avoid assigning an age to the father. |
+| 23:29–35 | The sea and mast illustrate disorientation. The return to drink is anticipated. |
+| 24:1–10 | The gate belongs to the silent fool’s saying. The advisers have no stated location. |
+| 24:11–22 | Verse 16 counts seven falls. The enemy in verse 17 is a separate example. |
+| 24:23–29 | The text supplies no court location. Retain the break at verse 23. |
+| 24:30–34 | The observer reports the condition of the land. The sleeper belongs to the lesson drawn from it. |
+
+Verified 713 verses across 90 sections through Proverbs 24. Next review Proverbs 25. Formal inventory intake remains at 2 Samuel 1.
