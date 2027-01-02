@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,835 reviewed section anchors with 4,147 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,837 reviewed section anchors with 4,169 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -835,3 +835,7 @@ Compare the opening of chapter 13 with the household register in chapter 11 and 
 ## Jehoshaphat
 
 Trace the rebuke in Jerusalem to the alliance and the return from battle. Compare the prayer before the new court with Solomon’s petitions. Read the reign summary alongside the earlier reforms and the separate notice about ships in 1 Kings 22.
+
+## From Jehoram to Joash
+
+Follow the warning back to the brothers and the high places. Compare the six years of concealment with the coronation and accession. Return from Zechariah’s death to Jehoiada’s earlier protection of the king. Keep the age readings in each source.

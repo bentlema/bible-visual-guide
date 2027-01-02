@@ -228,4 +228,48 @@ Read all 37 verses against the dedication prayer and 1 Kings 22:41–50.
 | 26–30 | Mark day four at Berachah and the return to Jerusalem with the king leading. |
 | 31–37 | Retain age 35, reign of 25 years and Azubah daughter of Shilhi. Chronicles records joint construction for Tarshish. Kings names Ophir as destination and records a refused offer of sailors. Preserve both without asserting a second fleet. Eliezer son of Dodavah warns the king. |
 
-Next review 2 Chronicles 21, distinguishing the two royal houses and the names Jehoram and Joram.
+## Chapter 21 · Jehoram of Judah
+
+Read all 20 verses alongside 2 Kings 8.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Keep both Azariah entries as mentions without inferring two independent portrait identities. Link the four unambiguous names to Jehoshaphat. Retain the king of Israel wording in verse 2 without moving the family to the northern succession. |
+| 8–11 | Separate Edom’s new king and the night fighting from Libnah’s revolt. |
+| 12–15 | Record Elijah’s writing to Jehoram. No delivery date, messenger or personal meeting is specified. |
+| 16–20 | Keep Jehoahaz as the youngest son’s local name. The king begins at 32 and reigns eight years. Preserve the lack of a burning and burial outside the royal sepulchres. |
+
+## Chapter 22 · Ahaziah and the rescue
+
+Read all 12 verses against 2 Kings 8–11.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | The youngest survivor and succession connect Jehoahaz with Ahaziah. Verse 6 uses Azariah for the visitor. Compare 2 Kings 8:29. Ahaziah is 42 here and 22 in 2 Kings 8:26. The former exceeds his father’s implied age at death. Keep both readings, hold age reconciliation and do not create a second king. Distinguish the wounded northern king from the visitor’s father. |
+| 7–9 | Preserve the Samaria hiding and capture account alongside the pursuit near Ibleam and death at Megiddo in 2 Kings 9:27. Avoid constructing an unsupported itinerary. The reference to Jehoshaphat does not replace Jehoram as immediate father. |
+| 10–12 | Jehoshabeath corresponds to Jehosheba in 2 Kings 11:2 by family and rescue. Retain the explicit marriage to Jehoiada and the nurse’s separate role. |
+
+## Chapter 23 · Jehoiada and the coronation
+
+Read all 21 verses against 2 Kings 11.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | The five captains are Azariah son of Jeroham, Ishmael son of Jehohanan, Azariah son of Obed, Maaseiah son of Adaiah and Elishaphat son of Zichri. The patronymics distinguish the two Azariahs. |
+| 8–11 | Both shifts stay. David’s weapons are stored objects. Jehoiada and his sons anoint the child. |
+| 12–15 | Retain the pillar and the removal from the temple before execution at the horse gate. |
+| 16–21 | Distinguish the destruction of Baal’s house, restoration of service and procession to the throne. |
+
+## Chapter 24 · Joash and the repair
+
+Read all 27 verses alongside 2 Kings 12.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | Preserve accession at seven and a forty-year reign. Separate the later household notice from the accession portrait. |
+| 4–11 | Use the gate location here. Distinguish the high priest’s officer from the priest himself and retain the daily collection cycle. |
+| 12–16 | Chronicles specifies money left after completion for vessels. Preserve the restriction on repair money in 2 Kings 12:13–14. Jehoiada is buried among the kings. |
+| 17–22 | Zechariah is Jehoiada’s son. Record Joash’s command without assuming an identification with other slain prophets of the same name. |
+| 23–27 | Contrast Joash’s burial with Jehoiada’s. Compare Zabad with Jozachar through Shimeath and the conspiracy. Record Shimrith the Moabitess as the reported parent of Jehozabad alongside Shomer in 2 Kings 12:21. Do not infer two parents or a second face from the variant. |
+
+Next review 2 Chronicles 25, comparing Amaziah’s reign with 2 Kings 14.
