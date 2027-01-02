@@ -581,4 +581,54 @@ Read all 16 verses.
 | 6–10 | Retain the KJV pots in verse 6. Both Exodus 17:7 and Numbers 20:13 name Meribah. Keep both comparisons and leave the occasion open. Compare the prohibition of strange gods in Exodus 20. |
 | 11–16 | Keep the final provision conditional on listening. Compare the honey from the rock in Deuteronomy 32:13. |
 
-Verified all 1,294 verses in 228 sections through Psalm 81. Next review Psalm 82. Formal inventory intake remains at 2 Samuel 1.
+Verified all 1,294 verses in 228 sections through Psalm 81.
+
+## Psalms 82–83 · Judgment and remembered conflicts
+
+Read all 8 and 18 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 82:1–4 | Keep the charge to defend the vulnerable central. Leave the identity of the assembly open. |
+| 82:5–8 | Compare the use of verse 6 in John 10:34. No biological parent links follow from the address. |
+| 83:1–8 | Distinguish the named groups from their ancestors. No individual commander is supplied. |
+| 83:9–10 | Judges 4:2 distinguishes Jabin from his captain Sisera. Keep the flight, death and later defeat of Jabin separate. Leave the scope of Endor open. |
+| 83:11–12 | Compare Judges 7:25 with 8:21. The deaths of Oreb and Zeeb precede those of Zebah and Zalmunna. |
+| 83:13–18 | Preserve both the plea for shame leading to seeking and the closing KJV name JEHOVAH. |
+
+## Psalms 84–87 · Courts, renewal and Zion
+
+Read all 12, 13, 17 and 7 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 84:1–4 | The birds find shelter while the singer longs for the courts. Compare 42:1–5. |
+| 84:5–8 | Keep Baca as named. No route coordinates are given. |
+| 84:9–12 | The doorkeeper is a stated preference. Leave the anointed figure unnamed. |
+| 85:1–7 | The movement from recalled favour to renewed petition does not date the captivity. |
+| 85:8–13 | Treat mercy, truth, righteousness and peace as personification without new character records. |
+| 86:1–7 | The heading identifies David. Compare the lifting of the soul in 25:1. |
+| 86:8–13 | The universal worship scene leads into the prayer for a united heart. |
+| 86:14–17 | Keep the handmaid reference without supplying a maternal name. The token is requested. |
+| 87:1–7 | Rahab appears with names of peoples and places. Do not assign the Jericho woman’s portrait here or in 89:10. |
+
+## Psalms 88–89 · The Ezrahite headings
+
+Read all 18 and 52 verses respectively. Compare 1 Kings 4:31, 1 Chronicles 2:6, 6:33 and 6:44.
+
+| Heading | Evidence and decision |
+|---|---|
+| Heman the Ezrahite | Psalm 88 is for the sons of Korah and attributed to Heman. In 1 Kings 4:31 the title directly follows Ethan. The context of music invites comparison with Heman son of Joel, but the heading gives no father. Keep the wise man, singer and son of Zerah distinct pending evidence. |
+| Ethan the Ezrahite | The name and title match 1 Kings 4:31 exactly. This is stronger evidence than Heman’s name alone. Keep the comparison available without extending it to the family of Zerah or to Ethan son of Kishi. Hold portrait reuse pending review. |
+
+| Section | Decision |
+|---|---|
+| 88:1–9 | Verse 9 explicitly describes hands stretched out. Compare the distinct KJV wording at 77:2. |
+| 88:10–18 | Keep the grave questions and final darkness. No recovery is reported. |
+| 89:1–4 | Distinguish Ethan’s song from the oath concerning David. Compare 2 Samuel 7:16 and Luke 1:32. |
+| 89:5–18 | Preserve the sea, Rahab, Tabor and Hermon in the account of divine power. |
+| 89:19–37 | Keep David’s undated study. The firstborn language concerns standing above kings and does not revise the sibling order in 1 Chronicles 2:13–15. |
+| 89:38–45 | Leave the fallen crown undated. Compare the breached hedge in 80:12. |
+| 89:46–52 | Distinguish the lament from the blessing at verse 52, which closes Book III. |
+
+Verified all 1,439 verses in 250 sections through Psalm 89. Next review Psalm 90. Formal inventory intake remains at 2 Samuel 1.
