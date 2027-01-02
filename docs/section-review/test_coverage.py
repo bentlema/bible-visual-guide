@@ -11,6 +11,19 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_hebrews_james_shared_studies(self):
+        def cast(book, span):
+            rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            row, = [line for line in rows if line.startswith(span + " ")]
+            return set(row.split(" | ")[0].split()[1:])
+        for book, trial, rescue in (("hebrews", "11:17-19", "11:30-31"),
+                                    ("james", "2:21-24", "2:25-26")):
+            self.assertEqual(cast(book, trial), {"AbrahamTrialHeb"})
+            self.assertEqual(cast(book, rescue), {"Rahab"})
+        self.assertEqual(cast("hebrews", "7:4-10"), {"MelchizedekHeb", "AbrahamC"})
+        self.assertEqual(cast("hebrews", "13:22-25"), {"TimothyOfLystraAc53"})
+
+
     def test_pastoral_letters_cast(self):
         def cast(book, span):
             rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
@@ -2265,6 +2278,80 @@ class CanonTests(unittest.TestCase):
             ["Titus 3:9-11","continues","Titus 3:4-8"],
             ["2 Timothy 1:3-7","parallel","1 Timothy 4:11-16"],
             ["Titus 3:9-11","parallel","1 Timothy 1:3-7"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["Hebrews 1:5-14","continues","Hebrews 1:1-4"],
+            ["Hebrews 2:1-4","continues","Hebrews 1:5-14"],
+            ["Hebrews 2:5-9","continues","Hebrews 2:1-4"],
+            ["Hebrews 2:10-13","continues","Hebrews 2:5-9"],
+            ["Hebrews 2:14-18","continues","Hebrews 2:10-13"],
+            ["Hebrews 3:1-6","continues","Hebrews 2:14-18"],
+            ["Hebrews 3:7-11","continues","Hebrews 3:1-6"],
+            ["Hebrews 3:12-15","continues","Hebrews 3:7-11"],
+            ["Hebrews 3:16-19","continues","Hebrews 3:12-15"],
+            ["Hebrews 4:1-5","continues","Hebrews 3:16-19"],
+            ["Hebrews 4:6-10","continues","Hebrews 4:1-5"],
+            ["Hebrews 4:11-13","continues","Hebrews 4:6-10"],
+            ["Hebrews 4:14-16","continues","Hebrews 4:11-13"],
+            ["Hebrews 5:1-4","continues","Hebrews 4:14-16"],
+            ["Hebrews 5:5-10","continues","Hebrews 5:1-4"],
+            ["Hebrews 6:1-3","continues","Hebrews 5:11-14"],
+            ["Hebrews 6:4-8","continues","Hebrews 6:1-3"],
+            ["Hebrews 6:9-12","continues","Hebrews 6:4-8"],
+            ["Hebrews 6:13-15","continues","Hebrews 6:9-12"],
+            ["Hebrews 6:16-20","continues","Hebrews 6:13-15"],
+            ["Hebrews 7:1-3","continues","Hebrews 6:16-20"],
+            ["Hebrews 7:4-10","continues","Hebrews 7:1-3"],
+            ["Hebrews 7:11-19","continues","Hebrews 7:4-10"],
+            ["Hebrews 7:20-22","continues","Hebrews 7:11-19"],
+            ["Hebrews 7:23-28","continues","Hebrews 7:20-22"],
+            ["Hebrews 8:1-5","continues","Hebrews 7:23-28"],
+            ["Hebrews 8:6-13","continues","Hebrews 8:1-5"],
+            ["Hebrews 9:1-5","continues","Hebrews 8:6-13"],
+            ["Hebrews 9:6-10","continues","Hebrews 9:1-5"],
+            ["Hebrews 9:11-15","continues","Hebrews 9:6-10"],
+            ["Hebrews 9:16-22","continues","Hebrews 9:11-15"],
+            ["Hebrews 9:23-28","continues","Hebrews 9:16-22"],
+            ["Hebrews 10:1-4","continues","Hebrews 9:23-28"],
+            ["Hebrews 10:5-10","continues","Hebrews 10:1-4"],
+            ["Hebrews 10:11-18","continues","Hebrews 10:5-10"],
+            ["Hebrews 10:19-25","continues","Hebrews 10:11-18"],
+            ["Hebrews 10:26-31","continues","Hebrews 10:19-25"],
+            ["Hebrews 10:35-39","continues","Hebrews 10:32-34"],
+            ["Hebrews 11:1-3","continues","Hebrews 10:35-39"],
+            ["Hebrews 12:1-3","continues","Hebrews 11:36-40"],
+            ["Hebrews 12:4-11","continues","Hebrews 12:1-3"],
+            ["Hebrews 12:12-15","continues","Hebrews 12:4-11"],
+            ["Hebrews 12:16-17","continues","Hebrews 12:12-15"],
+            ["Hebrews 12:18-21","continues","Hebrews 12:16-17"],
+            ["Hebrews 12:22-24","continues","Hebrews 12:18-21"],
+            ["Hebrews 12:25-29","continues","Hebrews 12:22-24"],
+            ["Hebrews 13:10-14","continues","Hebrews 13:7-9"],
+            ["Hebrews 13:15-17","continues","Hebrews 13:10-14"],
+            ["Hebrews 13:22-25","continues","Hebrews 13:18-21"],
+            ["James 1:5-8","continues","James 1:1-4"],
+            ["James 1:12-15","continues","James 1:9-11"],
+            ["James 1:16-18","continues","James 1:12-15"],
+            ["James 1:22-25","continues","James 1:19-21"],
+            ["James 1:26-27","continues","James 1:22-25"],
+            ["James 2:5-7","continues","James 2:1-4"],
+            ["James 2:8-13","continues","James 2:5-7"],
+            ["James 2:18-20","continues","James 2:14-17"],
+            ["James 2:21-24","continues","James 2:18-20"],
+            ["James 2:25-26","continues","James 2:21-24"],
+            ["James 3:3-6","continues","James 3:1-2"],
+            ["James 3:7-12","continues","James 3:3-6"],
+            ["James 3:13-18","continues","James 3:7-12"],
+            ["James 4:1-3","continues","James 3:13-18"],
+            ["James 4:4-10","continues","James 4:1-3"],
+            ["James 4:11-12","continues","James 4:4-10"],
+            ["James 5:1-6","continues","James 4:13-17"],
+            ["James 5:7-11","continues","James 5:1-6"],
+            ["James 5:17-18","continues","James 5:13-16"],
+            ["Hebrews 11:22-22","parallel","Exodus 13:17-19"],
+            ["James 2:21-24","parallel","Hebrews 11:17-19"],
+            ["James 2:25-26","parallel","Hebrews 11:30-31"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]

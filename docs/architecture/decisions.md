@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Connect Hebrews and James through Abraham and Rahab · January 1, 2027
+
+Revised 25 section descriptions. Both accounts of Abraham’s trial retain the same father study and keep Isaac off camera pending age review. Compare James 2:25 with Joshua 2:15–21 for the escape route and Hebrews 11:31 for the welcome. Keep Levi outside Abraham’s meeting with Melchisedec. Hebrews 10:34 preserves the writer’s first-person testimony without assigning an identity.
+
+All 60 local coverage tests passed. The 71 added links bring the register to 3,296 pairs across 2,322 anchors. The historical audit still covers 4,834 drafts and 31,102 verses. Continue with Peter’s letters. [Graph PR #259](https://github.com/bentlema/terraform/pull/259) still lacks passing remote checks. No deployment, rendering or approval changes.
+
 ## Trace Timothy’s family, the mission in Crete and the appeal for Onesimus · January 1, 2027
 
 Revised 23 descriptions across 1–2 Timothy, Titus and Philemon. Compare 2 Timothy 1:5 with Acts 16:1 and distinguish Lois and Eunice from Paul’s addresses to sons in faith. Keep the two Alexander references separate. Read Titus 3:12 as alternatives and Philemon 12–16 as an appeal whose outcome remains open. No kinship is inferred from the house church greeting.
