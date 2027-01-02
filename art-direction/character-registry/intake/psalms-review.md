@@ -265,4 +265,47 @@ Read all 40 verses.
 | 27–34 | Compare 34:14. The law carried in the heart precedes the account of threatened steps. |
 | 35–40 | Keep the green bay tree distinct from the fruitful tree of Psalm 1. Return to the empty place of 37:10. |
 
-Verified all 551 verses in 113 sections through Psalm 37. Next review Psalm 38. Formal inventory intake remains at 2 Samuel 1.
+Verified all 551 verses in 113 sections through Psalm 37.
+
+## Psalm 38 · Silence before adversaries
+
+Read all 22 verses.
+
+| Section | Decision |
+|---|---|
+| 1–8 | Compare the opening plea with 6:1. Preserve David’s language of guilt and physical distress without diagnosing a disease or specifying an offense. |
+| 9–14 | Keep the distant kin separate from the people laying snares. The comparisons in verses 13–14 establish no permanent disability. |
+| 15–22 | Compare evil returned for good in 35:12. Retain the urgency of the closing appeal without inventing a rescue. |
+
+## Psalm 39 · Guarded speech and short days
+
+Read all 13 verses. Compare the headings at 62:1 and 77:1 with 1 Chronicles 25:1–3.
+
+| Section | Decision |
+|---|---|
+| 1–6 | The heading identifies David’s psalm and names Jeduthun as chief musician. Link to the existing musician by name and service. Keep David as speaker. The same recipient appears with a different attribution in Psalm 77. Neither a performance nor a face-to-face handoff is described. |
+| 7–13 | Compare the measure of life with Job 14:1–6. The stranger and sojourner language gives no location or named forebears. |
+
+## Psalm 40 · A song and a renewed plea
+
+Read all 17 verses and compare all five verses of Psalm 70.
+
+| Section | Decision |
+|---|---|
+| 1–5 | Compare the firm footing in 31:8 and the new song in 33:3. Leave the pit unlocated. |
+| 6–10 | Retain opened ears in 40:6 and the body prepared in Hebrews 10:5. Compare the volume of the book and the will of God in 40:7–8 and Hebrews 10:7. Preserve each KJV reading in its own scene. |
+| 11–17 | The plea in 40:13–17 parallels 70:1–5. Compare the Lord thinking upon the speaker in 40:17 with the plea for haste in 70:5. Keep the two endings distinct. |
+
+## Psalm 41 · A trusted friend and the close of Book I
+
+Read all 13 verses.
+
+| Section | Decision |
+|---|---|
+| 1–4 | The general blessing precedes the first-person petition in verse 4. Avoid adding an identified beneficiary. |
+| 5–9 | The visitor, whisperers and trusted friend need not be the same person. Record friendship, trust and shared bread from verse 9. The prediction of death comes from enemies. |
+| 10–13 | David asks to rise and requite them. Leave the outcome unstaged. Preserve the double Amen. |
+
+**Identity question.** Psalm 41:9 gives no personal name. John 13:18 explicitly invokes the bread and lifted heel. Follow the quotation into the Gospel while retaining a provisional anonymous friend in the psalm. Avoid assigning Judas or another named figure to the earlier scene. The prompt remains an unrendered study.
+
+Verified all 616 verses in 124 sections through Psalm 41. Next review Psalm 42. Formal inventory intake remains at 2 Samuel 1.

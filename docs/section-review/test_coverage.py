@@ -11,6 +11,15 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalm_39_and_41_roles(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertIn(["DavidPsalm", "directed_psalm_to", "JeduthunC", "Psalms 39:1"], data["links"])
+        self.assertIn(["DavidPsalm", "trusted", "FriendPsalm41", "Psalms 41:9"], data["links"])
+        self.assertEqual(data["people"]["FriendPsalm41"], "psalms/familiar-friend-41")
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["John 13:12-20", "recalls", "Psalms 41:5-9"], links)
+        self.assertIn(["Psalms 70:1-5", "parallel", "Psalms 40:11-17"], links)
+
     def test_psalm_34_identity_hold(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         self.assertNotEqual(data["people"]["AbimelechPsalm"], data["people"]["Achish"])
