@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Align Psalm 18 with 2 Samuel 22 and review Psalms 19–24 · January 1, 2027
+
+Reviewed 133 verses in 25 sections and added 44 scene links. Verified all 312 verses through Psalm 24. Saul’s pursuit of David is documented in 1 Samuel 23:25–28. Psalm 18 does not specify Maon. All 218 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 25. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Psalms 9–17 and connect parallel prayers · January 1, 2027
 
 Verified 97 additional verses in 23 sections and added 36 scene links. Coverage through Psalm 17 totals 179 verses in 46 sections. Preserve the unnamed speaker of Psalm 10 and distinguish feared outcomes from events. All 217 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 18 alongside 2 Samuel 22. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
