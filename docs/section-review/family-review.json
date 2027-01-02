@@ -8156,7 +8156,13 @@
     "NehEzer12v42": "nehemiah/ezer-nehemiah-12-42",
     "SanballatDaughterN": "nehemiah/the-daughter-of-sanballat-implied-by-the-marriage-to-joiadas-son",
     "ZadokTreasury": "nehemiah/zadok-nehemiah-13-13",
-    "PedaiahTreasury": "nehemiah/pedaiah-nehemiah-13-13"
+    "PedaiahTreasury": "nehemiah/pedaiah-nehemiah-13-13",
+    "KishEsther": "esther/kish-esther-2-5",
+    "ShimeiEsther": "esther/shimei-esther-2-5",
+    "JairEsther": "esther/jair-esther-2-5",
+    "AbihailEsther": "esther/abihail-esther-2-15",
+    "EstherMother": "esther/the-mother-of-esther",
+    "HammedathaE": "esther/hammedatha"
   },
   "columns": [
     "subject",
@@ -29470,6 +29476,336 @@
       "drove_away",
       "JoiadaSon",
       "Nehemiah 13:28"
+    ],
+    [
+      "MehumanEsther",
+      "served",
+      "AhasE",
+      "Esther 1:10"
+    ],
+    [
+      "AhasE",
+      "commanded",
+      "MehumanEsther",
+      "Esther 1:10-11"
+    ],
+    [
+      "BizthaEsther",
+      "served",
+      "AhasE",
+      "Esther 1:10"
+    ],
+    [
+      "AhasE",
+      "commanded",
+      "BizthaEsther",
+      "Esther 1:10-11"
+    ],
+    [
+      "HarbonaFirst",
+      "served",
+      "AhasE",
+      "Esther 1:10"
+    ],
+    [
+      "AhasE",
+      "commanded",
+      "HarbonaFirst",
+      "Esther 1:10-11"
+    ],
+    [
+      "BigthaEsther",
+      "served",
+      "AhasE",
+      "Esther 1:10"
+    ],
+    [
+      "AhasE",
+      "commanded",
+      "BigthaEsther",
+      "Esther 1:10-11"
+    ],
+    [
+      "AbagthaEsther",
+      "served",
+      "AhasE",
+      "Esther 1:10"
+    ],
+    [
+      "AhasE",
+      "commanded",
+      "AbagthaEsther",
+      "Esther 1:10-11"
+    ],
+    [
+      "ZetharEsther",
+      "served",
+      "AhasE",
+      "Esther 1:10"
+    ],
+    [
+      "AhasE",
+      "commanded",
+      "ZetharEsther",
+      "Esther 1:10-11"
+    ],
+    [
+      "CarcasEsther",
+      "served",
+      "AhasE",
+      "Esther 1:10"
+    ],
+    [
+      "AhasE",
+      "commanded",
+      "CarcasEsther",
+      "Esther 1:10-11"
+    ],
+    [
+      "AhasE",
+      "consulted",
+      "CarshenaEsther",
+      "Esther 1:13-15"
+    ],
+    [
+      "AhasE",
+      "consulted",
+      "ShetharEsther",
+      "Esther 1:13-15"
+    ],
+    [
+      "AhasE",
+      "consulted",
+      "AdmathaEsther",
+      "Esther 1:13-15"
+    ],
+    [
+      "AhasE",
+      "consulted",
+      "TarshishEsther",
+      "Esther 1:13-15"
+    ],
+    [
+      "AhasE",
+      "consulted",
+      "MeresEsther",
+      "Esther 1:13-15"
+    ],
+    [
+      "AhasE",
+      "consulted",
+      "MarsenaEsther",
+      "Esther 1:13-15"
+    ],
+    [
+      "AhasE",
+      "consulted",
+      "MemucanE",
+      "Esther 1:13-15"
+    ],
+    [
+      "VashtiE",
+      "spouse_of",
+      "AhasE",
+      "Esther 1:9-12"
+    ],
+    [
+      "MemucanE",
+      "advised",
+      "AhasE",
+      "Esther 1:16-21"
+    ],
+    [
+      "HegaiE",
+      "served",
+      "AhasE",
+      "Esther 2:3-8"
+    ],
+    [
+      "KishEsther",
+      "parent_of",
+      "ShimeiEsther",
+      "Esther 2:5"
+    ],
+    [
+      "ShimeiEsther",
+      "parent_of",
+      "JairEsther",
+      "Esther 2:5"
+    ],
+    [
+      "JairEsther",
+      "parent_of",
+      "MordE",
+      "Esther 2:5"
+    ],
+    [
+      "MordE",
+      "descended_from",
+      "BenjaminC",
+      "Esther 2:5"
+    ],
+    [
+      "AbihailEsther",
+      "parent_of",
+      "EstherE",
+      "Esther 2:15"
+    ],
+    [
+      "EstherMother",
+      "parent_of",
+      "EstherE",
+      "Esther 2:7"
+    ],
+    [
+      "AbihailEsther",
+      "uncle_of",
+      "MordE",
+      "Esther 2:15"
+    ],
+    [
+      "MordE",
+      "cousin_of",
+      "EstherE",
+      "Esther 2:7"
+    ],
+    [
+      "MordE",
+      "raised_as_daughter",
+      "EstherE",
+      "Esther 2:7"
+    ],
+    [
+      "HegaiE",
+      "cared_for",
+      "EstherE",
+      "Esther 2:8-9"
+    ],
+    [
+      "MordE",
+      "instructed",
+      "EstherE",
+      "Esther 2:10"
+    ],
+    [
+      "ShaashgazEsther",
+      "served",
+      "AhasE",
+      "Esther 2:14"
+    ],
+    [
+      "HegaiE",
+      "advised",
+      "EstherE",
+      "Esther 2:15"
+    ],
+    [
+      "AhasE",
+      "crowned",
+      "EstherE",
+      "Esther 2:17"
+    ],
+    [
+      "EstherE",
+      "succeeded",
+      "VashtiE",
+      "Esther 2:17"
+    ],
+    [
+      "BigthanE",
+      "conspired_with",
+      "TereshE",
+      "Esther 2:21"
+    ],
+    [
+      "BigthanE",
+      "plotted_against",
+      "AhasE",
+      "Esther 2:21"
+    ],
+    [
+      "TereshE",
+      "plotted_against",
+      "AhasE",
+      "Esther 2:21"
+    ],
+    [
+      "MordE",
+      "reported_to",
+      "EstherE",
+      "Esther 2:22"
+    ],
+    [
+      "EstherE",
+      "reported_to",
+      "AhasE",
+      "Esther 2:22"
+    ],
+    [
+      "HammedathaE",
+      "parent_of",
+      "HamanE",
+      "Esther 3:1"
+    ],
+    [
+      "AhasE",
+      "promoted",
+      "HamanE",
+      "Esther 3:1"
+    ],
+    [
+      "HamanE",
+      "opposed",
+      "MordE",
+      "Esther 3:5-6"
+    ],
+    [
+      "HamanE",
+      "petitioned",
+      "AhasE",
+      "Esther 3:8-9"
+    ],
+    [
+      "AhasE",
+      "entrusted_ring_to",
+      "HamanE",
+      "Esther 3:10"
+    ],
+    [
+      "AhasE",
+      "appointed",
+      "HatachE",
+      "Esther 4:5"
+    ],
+    [
+      "HatachE",
+      "served",
+      "EstherE",
+      "Esther 4:5"
+    ],
+    [
+      "EstherE",
+      "sent",
+      "HatachE",
+      "Esther 4:5-6"
+    ],
+    [
+      "MordE",
+      "entrusted_decree_to",
+      "HatachE",
+      "Esther 4:8"
+    ],
+    [
+      "HatachE",
+      "reported_to",
+      "EstherE",
+      "Esther 4:9"
+    ],
+    [
+      "EstherE",
+      "instructed",
+      "MordE",
+      "Esther 4:15-17"
     ]
   ],
   "scene_reviews": {

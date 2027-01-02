@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Trace the court, kinship and first decree in Esther 1–4 · January 1, 2027
+
+Reviewed 77 verses across 18 sections. Added 55 relationships and 14 scene links for 3,606 relationships and 4,480 links across 2,948 sections. Preserved Mordecai’s distinct kinship and caregiving roles. All 208 coverage and nine portrait tests passed locally with historical inventory. Continue at Esther 5. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Complete Nehemiah with the chamber, gate and priesthood reforms · January 1, 2027
 
 Reviewed the last 31 verses in seven sections, completing the supplemental reading of 406 verses in 74 sections. Added two provisional treasury prompts, 12 relationships and 14 scene links for 3,551 relationships and 4,466 links across 2,948 sections. Separated the royal identity reviews and preserved the unnamed marriage. All 207 coverage and nine portrait tests passed locally with historical inventory. Continue at Esther 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
