@@ -738,4 +738,45 @@ Read all 48 verses. The first and final sections parallel 1 Chronicles 16:34–3
 | 34–46 | Compare the adoption of neighbouring worship in Judges 3:6 and the pattern of deliverance in Judges 2:18. Keep the sacrifice of children in the lament alone. |
 | 47–48 | The petition asks to be gathered from among the nations. Leave the occasion open. Retain the congregational Amen and final praise at the close of Book IV. |
 
-Verified all 1,760 verses in 295 sections through Psalm 106. Next review Psalm 107. Formal inventory intake remains at 2 Samuel 1.
+Verified all 1,760 verses in 295 sections through Psalm 106.
+
+## Psalm 107 · Four cries for help
+
+Read all 43 verses. Follow the four cries in verses 6, 13, 19 and 28 and the calls to praise in verses 8, 15, 21 and 31. Keep the groups distinct.
+
+| Section | Decision |
+|---|---|
+| 1–9 | Compare gathering from the four directions with the petition in 106:47. Leave the city unnamed. |
+| 10–16 | The bands, gates and bars are broken. Compare the prisoner’s groaning in 102:20. |
+| 17–22 | The sick turn away from food. Keep the stated connection to transgression within this example. |
+| 23–32 | The sailors conduct business at sea. Compare the calm in Matthew 8:26, Mark 4:39 and Luke 8:24 without importing the Gospel passengers. |
+| 33–43 | Show both changes in the land and the later reversal between wandering princes and families raised from poverty. |
+
+## Psalms 108–110 · David’s songs and the priestly oath
+
+Read all 13, 31 and 7 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 108:1–5 | Compare 57:7–11. Keep “above the heavens” in 108:4 beside “unto the heavens” in 57:10. |
+| 108:6–13 | Compare 60:5–12. Preserve the shift from the address to Philistia in 60:8 to the declaration of triumph in 108:9. Neither the cave nor the valley of salt heading carries over. |
+| 109:1–5 | A plurality of accusers surrounds the speaker. Compare evil returned for good in 35:12. |
+| 109:6–20 | Acts 1:20 pairs the office language of 109:8 with the habitation language of 69:25. The petition supplies no personal names for the wife or children. Avoid constructing a family for Judas from these verses. |
+| 109:21–31 | Compare the different figures at the right hand in verses 6 and 31. The second stands to save the poor. |
+| 110:1–4 | Preserve the distinction between LORD and Lord. Compare Melchizedek in Genesis 14:18 and Melchisedec in Hebrews 7:1. The oath describes an order of priesthood. Keep the encounter with Abraham in its own scene. |
+| 110:5–7 | Retain the right-hand wording in verse 5. Keep the brook unnamed. |
+
+## Psalms 111–113 · Praise, generosity and reversal
+
+Read all 10, 10 and 9 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 111:1–5 | The assembly remembers provision and covenant. Compare 105:1–6. |
+| 111:6–10 | The last verse connects reverence with wisdom and obedience. Follow that theme into 112:1. |
+| 112:1–5 | Keep the upright household representative. No named lender or borrower is supplied. |
+| 112:6–10 | Compare the distribution to the poor in verse 9 with 2 Corinthians 9:9. |
+| 113:1–5 | Keep the question open through the section boundary. |
+| 113:6–9 | Compare 1 Samuel 2:5,8. Preserve an anonymous mother study without identifying her as Hannah or attaching a specific number of children. |
+
+Verified all 1,883 verses in 313 sections through Psalm 113. Next review Psalm 114. Formal inventory intake remains at 2 Samuel 1.
