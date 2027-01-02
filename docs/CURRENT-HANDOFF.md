@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Isaiah 1–4 · Four reigns, judgment and the survivors in Zion · January 1, 2027
+
+Reviewed 85 verses in twelve sections, added 26 reading links, six relationship records and two provisional portrait studies. Verified verse order, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Isaiah 5. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Song of Solomon 5–8 · The garden response, the Shulamite and the vineyard accounts · January 1, 2027
 
 Reviewed 56 verses in fourteen sections and added 23 reading links, one lease relationship and a provisional tenant study. Verified all 117 verses across 25 described and linked sections, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Isaiah 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
