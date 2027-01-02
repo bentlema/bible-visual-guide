@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Follow Romans 9–16 through the household greetings and closing blessing · January 1, 2027
+
+Revised 36 descriptions. Paul’s descent from Abraham and affiliation with Benjamin have separate evidence. Hold the planned visit to Spain as a proposal. Remove the portrait assignments of Aristobulus and Narcissus from their household greetings while retaining the records and relationships. Preserve the distinction between Rufus’s parent and Paul’s address to her. Keep the KJV subscription separate from the doxology. The comparison with Acts 18:24–28 concerns the same helpers and does not identify the incident in which they risked their lives.
+
+[Graph #256](https://github.com/bentlema/terraform/pull/256) and [#257](https://github.com/bentlema/terraform/pull/257) merged. Live deployment remains unverified. All 147 relationship and 54 coverage tests passed locally. Adding 41 reading links brings the register to 2,904 pairs across 2,081 anchors. Historical coverage remains 4,834 drafts across 31,102 verses. No changes to rendering, assets or approvals.
+
 ## Trace the argument in Romans 1–8 and distinguish the planned journey from arrival · January 1, 2027
 
 Revised 34 of 38 descriptions. Romans 1:3 and 2 Timothy 2:8 connect Davidic descent and resurrection. Keep the proposed visit separate from the actual arrival in Acts 28. Preserve distinct Abraham studies for the reckoning of faith and the later promise. The marriage and adoption illustrations do not create historical households. Keep the full walking clause at Romans 8:1 and its recurrence in 8:4.
