@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Proverbs 16–18 · Judgment, friendship and the first account · January 1, 2027
+
+Reviewed 85 verses across eleven sections. Added 29 reading links and a provisional wise servant study. Verified 525 verses through Proverbs 18, link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 19. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Proverbs 13–15 · A fountain of life, a seeming right way and a timely answer · January 1, 2027
 
 Reviewed 93 verses across twelve sections and added 29 reading links and a provisional widow portrait prompt. Verified all 440 verses through Proverbs 15, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 16. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
