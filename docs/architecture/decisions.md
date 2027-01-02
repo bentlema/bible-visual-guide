@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Trace the promise to David and the campaigns in 1 Chronicles 17–20 · January 1, 2027
+
+Reviewed 71 verses across 12 sections. Added 21 scene links, six relationships and three portrait studies for totals of 3,958 links across 2,762 sections, 2,406 relationships and 241 studies. Local checks passed with 182 coverage tests and nine portrait checks using historical inventory. Continue at 1 Chronicles 21. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace the ark journeys and thanksgiving in 1 Chronicles 13–16 · January 1, 2027
 
 Reviewed 103 verses in 15 sections and revised 14 drafts. Added 34 proposed relationships (2,400 total), two portrait studies (238 total) and 34 reader links (3,937 across 2,743 anchors). Distinguish the six chiefs and two priests and retain separate host and porter studies. Graph and endpoint checks passed. Continue at 1 Chronicles 17. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

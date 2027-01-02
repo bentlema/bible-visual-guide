@@ -169,4 +169,44 @@ Read all 43 verses.
 | 34–36 | Compare Psalm 106:1,47–48. Keep the plea for gathering and the reported response of the congregation in Chronicles. |
 | 37–43 | Distinguish Asaph before the ark from Zadok at Gibeon. Keep both Obededom positions and the notice of Jeduthun’s sons without merging by name. Compare the return home in 2 Samuel 6:20. Keep Michal’s subsequent exchange in Samuel. |
 
-Next review 1 Chronicles 17, comparing Nathan’s message and David’s prayer with 2 Samuel 7.
+## Chapter 17 · Two houses
+
+Read all 27 verses against 2 Samuel 7.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Nathan’s initial assent precedes the night correction. Retain judges here and tribes in 2 Samuel 7:7. |
+| 7–15 | The shepherd becomes ruler. The LORD establishes David’s house and his seed builds the sanctuary. Leave the son unnamed here. Covenant fatherhood supplies no biological edge. Keep the discipline provision in 2 Samuel 7:14 in that account. |
+| 16–22 | David sits and prays. Egypt belongs to the remembered redemption of Israel. |
+| 23–27 | Continue the same prayer through the petition for lasting blessing. |
+
+## Chapter 18 · Conquests and offices
+
+Read all 17 verses against 2 Samuel 8.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Keep Gath and its towns alongside Samuel’s Methegammah. Hadarezer corresponds to Hadadezer by kingdom and campaign. Retain 7,000 horsemen here against 700 in Samuel. The shields go to Jerusalem. Solomon’s use of brass is retrospective. |
+| 9–13 | Hamath, the enemy and the embassy support comparing Tou and Hadoram with Toi and Joram. Keep the local names and avoid a second son record. Retain Abishai and 18,000 Edomites here alongside David and 18,000 Syrians in 2 Samuel 8:13. |
+| 14–17 | Jehoshaphat son of Ahilud is recorder. Keep local studies for Abimelech son of Abiathar and Shavsha, comparing Ahimelech and Seraiah in Samuel. Hold a second parent edge pending chapter 24. |
+
+## Chapter 19 · The embassy and the war
+
+Read all 19 verses against 2 Samuel 10.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | David remembers kindness from Nahash. The princes allege espionage. Keep the men covered and omit Samuel’s more specific half-beard detail. |
+| 6–15 | Preserve the thousand talents and 32,000 chariots here alongside Samuel’s separately enumerated troops. Reuse Joab’s encouragement of Abishai. |
+| 16–19 | Compare Shophach with Shobach by command and encounter. Retain 7,000 chariot fighters and 40,000 footmen here against 700 chariots and 40,000 horsemen in Samuel. |
+
+## Chapter 20 · Rabbah and three encounters
+
+Read all eight verses against 2 Samuel 12:26–31 and 21:18–22.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | Joab strikes Rabbah while David has stayed in Jerusalem. Preserve Samuel’s additional summons in its own sequence. Acknowledge the violence against the captives without displaying wounds. |
+| 4–8 | Hold Sippai at Gezer apart from Saph at Gob. Record Lahmi as Goliath’s brother on verse 5, where he is named explicitly. Preserve Jair alongside Samuel’s Jaareoregim. Jonathan son of Shimea faces the unnamed man of twenty-four digits in a separate encounter. |
+
+Next review 1 Chronicles 21, comparing the census, plague and altar with 2 Samuel 24.

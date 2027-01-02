@@ -2843,6 +2843,36 @@
       ],
       "decision": "Keep this chief separate from the name in 1 Chronicles 6 until identity is established. Tribal descent does not establish a direct father.",
       "prompt": "A mature man with a rounded face, a neat salt-and-pepper beard and a dark blue mantle over unbleached linen. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/shavsha",
+      "name": "Shavsha the scribe",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 18:16"
+      ],
+      "decision": "Compare Seraiah in 2 Samuel 8:17. Office alone does not settle identity.",
+      "prompt": "A lean man with wavy brown hair, a close beard and a slate blue linen mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/abimelech-son-of-abiathar",
+      "name": "Abimelech son of Abiathar",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 18:16"
+      ],
+      "decision": "Keep the local reading distinct pending comparison with Ahimelech in 2 Samuel 8:17 and 1 Chronicles 24:6. Do not count two sons on this basis.",
+      "prompt": "A broad-faced man with dark curls and a short black beard in an undyed linen tunic. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/sippai",
+      "name": "Sippai at Gezer",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 20:4"
+      ],
+      "decision": "Compare Saph at Gob in 2 Samuel 21:18 without equating names or places.",
+      "prompt": "A mature man with a square jaw, chestnut beard and a russet wool cloak. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -5575,7 +5605,10 @@
     "ChrEliezer1Chronicles1524": "1-chronicles/eliezer-1-chronicles-15-24",
     "ChrJehiah": "1-chronicles/jehiah",
     "UrielChief": "1-chronicles/uriel-chief-of-kohath",
-    "AsaiahChief": "1-chronicles/asaiah-chief-of-merari"
+    "AsaiahChief": "1-chronicles/asaiah-chief-of-merari",
+    "ShavshaC": "1-chronicles/shavsha",
+    "AbimelechPriestC": "1-chronicles/abimelech-son-of-abiathar",
+    "SippaiC": "1-chronicles/sippai"
   },
   "columns": [
     "subject",
@@ -19983,6 +20016,42 @@
       "entrusted_psalm_to",
       "AsaphSinger",
       "1 Chronicles 16:7"
+    ],
+    [
+      "LahmiC",
+      "sibling_of",
+      "Goliath",
+      "1 Chronicles 20:5"
+    ],
+    [
+      "Hadadezer",
+      "fought_against",
+      "Toi",
+      "1 Chronicles 18:9-10"
+    ],
+    [
+      "ShavshaC",
+      "served",
+      "David",
+      "1 Chronicles 18:14-16"
+    ],
+    [
+      "AbimelechPriestC",
+      "served_beside",
+      "Zadok",
+      "1 Chronicles 18:16"
+    ],
+    [
+      "Sibbechai",
+      "killed",
+      "SippaiC",
+      "1 Chronicles 20:4"
+    ],
+    [
+      "Nahash",
+      "showed_kindness_to",
+      "David",
+      "1 Chronicles 19:2"
     ]
   ],
   "scene_reviews": {
