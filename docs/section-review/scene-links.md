@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,971 reviewed section anchors with 4,538 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,996 reviewed section anchors with 4,584 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -911,3 +911,7 @@ Follow the honour in the street back to the record of service. Compare the two d
 ## Job 1–7
 
 Follow the four reports through the two hearings, the friends' silence and the opening exchange. Compare the two uses of the hedge in 1:10 and 3:23. The links to chapter 42 distinguish the households and let readers revisit Eliphaz's reasoning in light of the closing rebuke.
+
+## Job 8–14
+
+Compare the counsel of the three friends with the closing rebuke. Follow Job’s request for a hearing from chapter 9 through chapter 13 and the later invitation to answer in chapter 40. The star names recur in the questions of chapter 38.
