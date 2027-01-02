@@ -11,6 +11,13 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalm_99_separate_intercessors(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for scene in ("Exodus 33:7-11", "Numbers 12:1-8", "1 Samuel 7:5-12"):
+            self.assertIn(["Psalms 99:6-9", "parallel", scene], links)
+        for scene in ("Psalms 102:23-28", "Psalms 104:1-9"):
+            self.assertIn(["Hebrews 1:5-14", "recalls", scene], links)
+
     def test_psalm_95_quotation_crosses_scene_boundary(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for quote in ("Hebrews 3:7-11", "Hebrews 3:12-15", "Hebrews 4:6-10"):
