@@ -506,4 +506,41 @@ Read all 20 verses.
 | 8–14 | Keep Sheba and Seba distinct. The kings are unnamed. The account of dominion turns to the rescue of the needy. |
 | 15–20 | Compare the gold with 1 Kings 10:10 without inserting the queen’s visit into the psalm. Separate the blessing and double Amen in verses 18–19 from the closing notice in verse 20. Compare Jesse and David with Ruth 4:22 using their existing relationship. |
 
-Verified all 1081 verses in 199 sections through Psalm 72. Next review Psalm 73. Formal inventory intake remains at 2 Samuel 1.
+Verified all 1081 verses in 199 sections through Psalm 72.
+
+## Psalms 73–74 · The sanctuary and its desolation
+
+Read all 28 and 23 verses respectively. Both headings name Asaph. Leave the historical occasion of the destruction in Psalm 74 open.
+
+| Section | Decision |
+|---|---|
+| 73:1–3 | The speaker nearly slips. Preserve the opening admission of envy alongside 37:1. |
+| 73:4–14 | Keep the complaint about washing in vain in the speaker’s voice. Compare the washed hands in 26:6. |
+| 73:15–20 | The sanctuary changes the speaker’s understanding. Slippery ground now belongs to those he envied. |
+| 73:21–28 | Answer the unsteady feet with the supported right hand. Compare the portion in 16:5. |
+| 74:1–8 | The enemy sets up signs and destroys carved work. Keep the KJV reference to synagogues without specifying a later architectural style or identifying an invading army. |
+| 74:9–17 | The people lack their own signs. Keep dragons and leviathan in the recollection without fixing species or naming a human enemy. |
+| 74:18–23 | The turtledove accompanies the appeal for the poor. The rising tumult leaves the petition unresolved. |
+
+## Psalms 75–76 · Judgment and stillness
+
+Read all 10 and 12 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 75:1–5 | Preserve the shift from plural thanks to the singular declaration. Leave the voice without a new human portrait. |
+| 75:6–10 | The cup expresses judgment. The closing reversal answers the raised horn of verses 4–5. |
+| 76:1–6 | Retain Salem and Zion. Keep the broken weapons beside 46:9 without assigning the victory to a named siege. |
+| 76:7–12 | The earth grows still as the meek are saved. The gifts follow a call to fulfil vows. No individual princes are identified. |
+
+## Psalm 77 · Night questions and remembered deliverance
+
+Read all 20 verses. Compare the headings in Psalms 39 and 62 and the music service in 1 Chronicles 25:6.
+
+| Section | Decision |
+|---|---|
+| 77:1–9 | Retain the direction to Jeduthun and the attribution to Asaph. The KJV describes a running sore at night in verse 2 and waking eyes in verse 4. Remove the earlier outstretched hand cue. Keep questions about mercy as questions. |
+| 77:10–15 | The singer turns from searching his heart to remembering works of deliverance. The sons of Jacob and Joseph refer to the redeemed people. |
+| 77:16–20 | Compare the sea crossing in Exodus 14:21–25. Moses and Aaron are named here. Micah 6:4 also names Miriam. Preserve each passage’s cast and leave the footsteps unseen. |
+
+Verified all 1174 verses in 213 sections through Psalm 77. Next review Psalm 78. Formal inventory intake remains at 2 Samuel 1.
