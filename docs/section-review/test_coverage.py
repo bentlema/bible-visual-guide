@@ -11,6 +11,17 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_ezra_delegation_and_custody(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, r, b) for a, r, b, _ in data["links"]}
+        envoys = {a for a, r, b in edges if r == "sent_to" and b == "IddoCasiphia"}
+        self.assertEqual(11, len(envoys))
+        self.assertTrue({"ElnathanA", "ElnathanB", "ElnathanC"} <= envoys)
+        self.assertTrue(all(("EzraScribe", "summoned", a) in edges for a in envoys))
+        self.assertIn(("PhinehasWeigh", "parent_of", "EleazarE"), edges)
+        self.assertNotIn(("Phinehas", "parent_of", "EleazarE"), edges)
+        self.assertNotIn(("ChrMeraioth1Chronicles66", "parent_of", "ChrAzariahSonOfJohanan"), edges)
+
     def test_ezra_letters_and_prophet_line(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, r, b) for a, r, b, _ in data["links"]}

@@ -4290,5 +4290,17 @@
   ["Ezra 6:13-15", "continues", "Ezra 6:6-12"],
   ["Ezra 6:16-18", "continues", "Ezra 6:13-15"],
   ["Ezra 6:19-22", "continues", "Ezra 6:16-18"],
-  ["Ezra 6:19-22", "parallel", "2 Chronicles 35:1-6"]
+  ["Ezra 6:19-22", "parallel", "2 Chronicles 35:1-6"],
+  ["Ezra 7:1-6", "continues", "Ezra 6:19-22"],
+  ["Ezra 7:11-20", "recalls", "Ezra 1:1-4"],
+  ["Ezra 7:21-24", "recalls", "Ezra 6:6-12"],
+  ["Ezra 8:1-5", "parallel", "Ezra 2:3-20"],
+  ["Ezra 8:6-14", "parallel", "Ezra 2:3-20"],
+  ["Ezra 8:15-17", "recalls", "Ezra 7:7-10"],
+  ["Ezra 8:18-20", "recalls", "Ezra 2:43-58"],
+  ["Ezra 8:21-23", "recalls", "Ezra 7:7-10"],
+  ["Ezra 8:24-30", "recalls", "Ezra 7:11-20"],
+  ["Ezra 8:24-30", "recalls", "Ezra 1:7-11"],
+  ["Ezra 8:31-36", "recalls", "Ezra 7:7-10"],
+  ["Ezra 8:31-36", "recalls", "Ezra 6:16-18"]
 ]

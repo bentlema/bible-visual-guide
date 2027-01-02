@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Trace Ezra’s delegation and the temple gifts in Ezra 7–8 · January 1, 2027
+
+Reviewed 64 verses across 12 sections. Added three portrait proposals, 62 relationships and 12 scene links for 3,084 relationships and 4,304 links across 2,879 sections. Verified all eleven envoys and kept the longer priestly genealogy intact. All 199 coverage and nine portrait tests passed locally with historical inventory. Continue at Ezra 9. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Distinguish the city and temple correspondence in Ezra 4–6 · January 1, 2027
 
 Reviewed 63 verses across 14 sections. Added 23 scene links and 21 relationships for 4,292 links across 2,879 sections and 3,022 relationships. Preserved Berechiah between Iddo and Zechariah. All 198 coverage and nine portrait tests passed locally with historical inventory. Continue at Ezra 7. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
