@@ -2873,6 +2873,56 @@
       ],
       "decision": "Compare Saph at Gob in 2 Samuel 21:18 without equating names or places.",
       "prompt": "A mature man with a square jaw, chestnut beard and a russet wool cloak. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/laadan-gershonite",
+      "name": "Laadan the Gershonite",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 23:7-8"
+      ],
+      "decision": "The Gershonite context distinguishes this house from the Ephraimite line in 7:26.",
+      "prompt": "A mature man with a high forehead, dark brown eyes, a greying beard and a muted ochre mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/jehiel-son-of-laadan",
+      "name": "Jehiel chief of Laadan’s sons",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 23:8"
+      ],
+      "decision": "Retain the first place in this list. Do not merge the musician in 15:18 on name alone.",
+      "prompt": "A man with thick brows, a tapered black beard and a moss green wool wrap. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/joel-son-of-laadan",
+      "name": "Joel son of Laadan",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 23:8"
+      ],
+      "decision": "Keep this Gershonite separate from Joel of the sons of Gershom in 15:7 pending further evidence.",
+      "prompt": "A man with a broad brow, short chestnut curls, a rounded beard and a blue linen tunic. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/shimei-four-sons",
+      "name": "Shimei of the four sons",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 23:10-11"
+      ],
+      "decision": "Preserve the four-name register independently of the three linked to Laadan in verse 9. Identity remains open.",
+      "prompt": "An older man with deep-set eyes, a silver beard and a clay red mantle over linen. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/nethaneel-father-of-shemaiah",
+      "name": "Nethaneel father of Shemaiah",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 24:6"
+      ],
+      "decision": "Use the patronymic without transferring the writing action from Shemaiah or identifying another Nethaneel.",
+      "prompt": "A mature man with a narrow face, dark wavy hair, a short greying beard and a charcoal wool cloak. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -5608,7 +5658,70 @@
     "AsaiahChief": "1-chronicles/asaiah-chief-of-merari",
     "ShavshaC": "1-chronicles/shavsha",
     "AbimelechPriestC": "1-chronicles/abimelech-son-of-abiathar",
-    "SippaiC": "1-chronicles/sippai"
+    "SippaiC": "1-chronicles/sippai",
+    "ChrZetham": "1-chronicles/zetham",
+    "ChrShimei1Chronicles239": "1-chronicles/shimei-1-chronicles-23-9",
+    "ChrShelomith1Chronicles239": "1-chronicles/shelomith-1-chronicles-23-9",
+    "ChrHaziel": "1-chronicles/haziel",
+    "ChrHaran1Chronicles239": "1-chronicles/haran-1-chronicles-23-9",
+    "ChrJahath1Chronicles2310": "1-chronicles/jahath-1-chronicles-23-10",
+    "ChrZina": "1-chronicles/zina",
+    "ChrJeush1Chronicles2310": "1-chronicles/jeush-1-chronicles-23-10",
+    "ChrBeriah1Chronicles2310": "1-chronicles/beriah-1-chronicles-23-10",
+    "ChrShebuel1Chronicles2316": "1-chronicles/shebuel-1-chronicles-23-16",
+    "ChrRehabiah": "1-chronicles/rehabiah",
+    "ChrShelomith1Chronicles2318": "1-chronicles/shelomith-1-chronicles-23-18",
+    "ChrJeriah": "1-chronicles/jeriah",
+    "ChrAmariah1Chronicles2319": "1-chronicles/amariah-1-chronicles-23-19",
+    "ChrJahaziel1Chronicles2319": "1-chronicles/jahaziel-1-chronicles-23-19",
+    "ChrJekameam": "1-chronicles/jekameam",
+    "ChrEleazar1Chronicles2321": "1-chronicles/eleazar-1-chronicles-23-21",
+    "ChrKish1Chronicles2321": "1-chronicles/kish-1-chronicles-23-21",
+    "ChrMahli1Chronicles2323": "1-chronicles/mahli-1-chronicles-23-23",
+    "ChrEder": "1-chronicles/eder",
+    "ChrJeremoth1Chronicles2323": "1-chronicles/jeremoth-1-chronicles-23-23",
+    "ChrJehoiarib1Chronicles247": "1-chronicles/jehoiarib-1-chronicles-24-7",
+    "ChrJedaiah1Chronicles247": "1-chronicles/jedaiah-1-chronicles-24-7",
+    "ChrHarim1Chronicles248": "1-chronicles/harim-1-chronicles-24-8",
+    "ChrSeorim": "1-chronicles/seorim",
+    "ChrMalchijah1Chronicles249": "1-chronicles/malchijah-1-chronicles-24-9",
+    "ChrMijamin1Chronicles249": "1-chronicles/mijamin-1-chronicles-24-9",
+    "ChrHakkoz": "1-chronicles/hakkoz",
+    "ChrAbijah1Chronicles2410": "1-chronicles/abijah-1-chronicles-24-10",
+    "ChrJeshua1Chronicles2411": "1-chronicles/jeshua-1-chronicles-24-11",
+    "ChrShecaniah1Chronicles2411": "1-chronicles/shecaniah-1-chronicles-24-11",
+    "ChrEliashib1Chronicles2412": "1-chronicles/eliashib-1-chronicles-24-12",
+    "ChrJakim1Chronicles2412": "1-chronicles/jakim-1-chronicles-24-12",
+    "ChrHuppah": "1-chronicles/huppah",
+    "ChrJeshebeab": "1-chronicles/jeshebeab",
+    "ChrBilgah1Chronicles2414": "1-chronicles/bilgah-1-chronicles-24-14",
+    "ChrImmer1Chronicles2414": "1-chronicles/immer-1-chronicles-24-14",
+    "ChrHezir1Chronicles2415": "1-chronicles/hezir-1-chronicles-24-15",
+    "ChrAphses": "1-chronicles/aphses",
+    "ChrPethahiah1Chronicles2416": "1-chronicles/pethahiah-1-chronicles-24-16",
+    "ChrJehezekel": "1-chronicles/jehezekel",
+    "ChrJachin1Chronicles2417": "1-chronicles/jachin-1-chronicles-24-17",
+    "ChrGamul": "1-chronicles/gamul",
+    "ChrDelaiah1Chronicles2418": "1-chronicles/delaiah-1-chronicles-24-18",
+    "ChrMaaziah1Chronicles2418": "1-chronicles/maaziah-1-chronicles-24-18",
+    "ChrJehdeiah1Chronicles2420": "1-chronicles/jehdeiah-1-chronicles-24-20",
+    "ChrIsshiah1Chronicles2421": "1-chronicles/isshiah-1-chronicles-24-21",
+    "ChrJahath1Chronicles2422": "1-chronicles/jahath-1-chronicles-24-22",
+    "ChrShamir": "1-chronicles/shamir",
+    "ChrMichah": "1-chronicles/michah",
+    "ChrIsshiah1Chronicles2425": "1-chronicles/isshiah-1-chronicles-24-25",
+    "ChrZechariah1Chronicles2425": "1-chronicles/zechariah-1-chronicles-24-25",
+    "ChrJaaziah": "1-chronicles/jaaziah",
+    "ChrBeno": "1-chronicles/beno",
+    "ChrShoham": "1-chronicles/shoham",
+    "ChrZaccur1Chronicles2427": "1-chronicles/zaccur-1-chronicles-24-27",
+    "ChrIbri": "1-chronicles/ibri",
+    "ChrJerahmeel1Chronicles2429": "1-chronicles/jerahmeel-1-chronicles-24-29",
+    "LaadanLev": "1-chronicles/laadan-gershonite",
+    "JehielLaadan": "1-chronicles/jehiel-son-of-laadan",
+    "JoelLaadan": "1-chronicles/joel-son-of-laadan",
+    "ShimeiFour": "1-chronicles/shimei-four-sons",
+    "NethaneelScribeFather": "1-chronicles/nethaneel-father-of-shemaiah"
   },
   "columns": [
     "subject",
@@ -20076,6 +20189,528 @@
       "offered_supplies_to",
       "David",
       "1 Chronicles 21:21-23"
+    ],
+    [
+      "ChrZetham",
+      "descended_from",
+      "GershonGeRoll",
+      "1 Chronicles 23:7-8"
+    ],
+    [
+      "ChrShimei1Chronicles239",
+      "parent_of",
+      "ChrShelomith1Chronicles239",
+      "1 Chronicles 23:9"
+    ],
+    [
+      "ChrShimei1Chronicles239",
+      "parent_of",
+      "ChrHaziel",
+      "1 Chronicles 23:9"
+    ],
+    [
+      "ChrShimei1Chronicles239",
+      "parent_of",
+      "ChrHaran1Chronicles239",
+      "1 Chronicles 23:9"
+    ],
+    [
+      "ChrJahath1Chronicles2310",
+      "listed_with",
+      "ChrZina",
+      "1 Chronicles 23:10-11"
+    ],
+    [
+      "ChrJahath1Chronicles2310",
+      "listed_with",
+      "ChrJeush1Chronicles2310",
+      "1 Chronicles 23:10-11"
+    ],
+    [
+      "ChrJahath1Chronicles2310",
+      "listed_with",
+      "ChrBeriah1Chronicles2310",
+      "1 Chronicles 23:10-11"
+    ],
+    [
+      "GershomEx",
+      "parent_of",
+      "ChrShebuel1Chronicles2316",
+      "1 Chronicles 23:16"
+    ],
+    [
+      "EliezerSonOfMosesEx",
+      "parent_of",
+      "ChrRehabiah",
+      "1 Chronicles 23:17"
+    ],
+    [
+      "ChrShelomith1Chronicles2318",
+      "descended_from",
+      "ExodusIzharRoster",
+      "1 Chronicles 23:18"
+    ],
+    [
+      "ExodusHebronSonOfKohathRoster",
+      "parent_of",
+      "ChrJeriah",
+      "1 Chronicles 23:19"
+    ],
+    [
+      "ExodusHebronSonOfKohathRoster",
+      "parent_of",
+      "ChrAmariah1Chronicles2319",
+      "1 Chronicles 23:19"
+    ],
+    [
+      "ExodusHebronSonOfKohathRoster",
+      "parent_of",
+      "ChrJahaziel1Chronicles2319",
+      "1 Chronicles 23:19"
+    ],
+    [
+      "ExodusHebronSonOfKohathRoster",
+      "parent_of",
+      "ChrJekameam",
+      "1 Chronicles 23:19"
+    ],
+    [
+      "ChrJeriah",
+      "sibling_of",
+      "ChrAmariah1Chronicles2319",
+      "1 Chronicles 23:19"
+    ],
+    [
+      "ChrJeriah",
+      "sibling_of",
+      "ChrJahaziel1Chronicles2319",
+      "1 Chronicles 23:19"
+    ],
+    [
+      "ChrJeriah",
+      "sibling_of",
+      "ChrJekameam",
+      "1 Chronicles 23:19"
+    ],
+    [
+      "ChrAmariah1Chronicles2319",
+      "sibling_of",
+      "ChrJahaziel1Chronicles2319",
+      "1 Chronicles 23:19"
+    ],
+    [
+      "ChrAmariah1Chronicles2319",
+      "sibling_of",
+      "ChrJekameam",
+      "1 Chronicles 23:19"
+    ],
+    [
+      "ChrJahaziel1Chronicles2319",
+      "sibling_of",
+      "ChrJekameam",
+      "1 Chronicles 23:19"
+    ],
+    [
+      "ExodusMahaliRoster",
+      "parent_of",
+      "ChrEleazar1Chronicles2321",
+      "1 Chronicles 23:21"
+    ],
+    [
+      "ExodusMahaliRoster",
+      "parent_of",
+      "ChrKish1Chronicles2321",
+      "1 Chronicles 23:21"
+    ],
+    [
+      "ExodusMushiRoster",
+      "parent_of",
+      "ChrMahli1Chronicles2323",
+      "1 Chronicles 23:23"
+    ],
+    [
+      "ChrEleazar1Chronicles2321",
+      "sibling_of",
+      "ChrKish1Chronicles2321",
+      "1 Chronicles 23:21-22"
+    ],
+    [
+      "ChrMahli1Chronicles2323",
+      "sibling_of",
+      "ChrEder",
+      "1 Chronicles 23:23"
+    ],
+    [
+      "ChrMahli1Chronicles2323",
+      "sibling_of",
+      "ChrJeremoth1Chronicles2323",
+      "1 Chronicles 23:23"
+    ],
+    [
+      "ChrEder",
+      "sibling_of",
+      "ChrJeremoth1Chronicles2323",
+      "1 Chronicles 23:23"
+    ],
+    [
+      "ExodusMushiRoster",
+      "parent_of",
+      "ChrEder",
+      "1 Chronicles 23:23"
+    ],
+    [
+      "ExodusMushiRoster",
+      "parent_of",
+      "ChrJeremoth1Chronicles2323",
+      "1 Chronicles 23:23"
+    ],
+    [
+      "CourseScribe",
+      "served",
+      "David",
+      "1 Chronicles 24:6"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrJedaiah1Chronicles247",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrHarim1Chronicles248",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrSeorim",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrMalchijah1Chronicles249",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrMijamin1Chronicles249",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrHakkoz",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrAbijah1Chronicles2410",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrJeshua1Chronicles2411",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrShecaniah1Chronicles2411",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrEliashib1Chronicles2412",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrJakim1Chronicles2412",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrHuppah",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrJeshebeab",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrBilgah1Chronicles2414",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrImmer1Chronicles2414",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrHezir1Chronicles2415",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrAphses",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrPethahiah1Chronicles2416",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrJehezekel",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrJachin1Chronicles2417",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrGamul",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrDelaiah1Chronicles2418",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehoiarib1Chronicles247",
+      "listed_with",
+      "ChrMaaziah1Chronicles2418",
+      "1 Chronicles 24:7-18"
+    ],
+    [
+      "ChrJehdeiah1Chronicles2420",
+      "descended_from",
+      "ChrShebuel1Chronicles2316",
+      "1 Chronicles 24:20"
+    ],
+    [
+      "ChrIsshiah1Chronicles2421",
+      "descended_from",
+      "ChrRehabiah",
+      "1 Chronicles 24:21"
+    ],
+    [
+      "ChrJahath1Chronicles2422",
+      "descended_from",
+      "ChrShelomith1Chronicles2318",
+      "1 Chronicles 24:22"
+    ],
+    [
+      "ChrShamir",
+      "descended_from",
+      "ChrMichah",
+      "1 Chronicles 24:24"
+    ],
+    [
+      "ChrMichah",
+      "sibling_of",
+      "ChrIsshiah1Chronicles2425",
+      "1 Chronicles 24:25"
+    ],
+    [
+      "ChrZechariah1Chronicles2425",
+      "descended_from",
+      "ChrIsshiah1Chronicles2425",
+      "1 Chronicles 24:25"
+    ],
+    [
+      "ChrJaaziah",
+      "parent_of",
+      "ChrBeno",
+      "1 Chronicles 24:26-27"
+    ],
+    [
+      "ChrJaaziah",
+      "parent_of",
+      "ChrShoham",
+      "1 Chronicles 24:26-27"
+    ],
+    [
+      "ChrJaaziah",
+      "parent_of",
+      "ChrZaccur1Chronicles2427",
+      "1 Chronicles 24:26-27"
+    ],
+    [
+      "ChrJaaziah",
+      "parent_of",
+      "ChrIbri",
+      "1 Chronicles 24:26-27"
+    ],
+    [
+      "ChrKish1Chronicles2321",
+      "parent_of",
+      "ChrJerahmeel1Chronicles2429",
+      "1 Chronicles 24:29"
+    ],
+    [
+      "Zadok",
+      "descended_from",
+      "Eleazar",
+      "1 Chronicles 24:3-6"
+    ],
+    [
+      "AhimelechSonOfAbiathar",
+      "descended_from",
+      "Ithamar",
+      "1 Chronicles 24:3-6"
+    ],
+    [
+      "ChrShelomith1Chronicles239",
+      "sibling_of",
+      "ChrHaziel",
+      "1 Chronicles 23:9"
+    ],
+    [
+      "ChrShelomith1Chronicles239",
+      "sibling_of",
+      "ChrHaran1Chronicles239",
+      "1 Chronicles 23:9"
+    ],
+    [
+      "ChrHaziel",
+      "sibling_of",
+      "ChrHaran1Chronicles239",
+      "1 Chronicles 23:9"
+    ],
+    [
+      "ChrBeno",
+      "sibling_of",
+      "ChrShoham",
+      "1 Chronicles 24:26-27"
+    ],
+    [
+      "ChrBeno",
+      "sibling_of",
+      "ChrZaccur1Chronicles2427",
+      "1 Chronicles 24:26-27"
+    ],
+    [
+      "ChrBeno",
+      "sibling_of",
+      "ChrIbri",
+      "1 Chronicles 24:26-27"
+    ],
+    [
+      "ChrShoham",
+      "sibling_of",
+      "ChrZaccur1Chronicles2427",
+      "1 Chronicles 24:26-27"
+    ],
+    [
+      "ChrShoham",
+      "sibling_of",
+      "ChrIbri",
+      "1 Chronicles 24:26-27"
+    ],
+    [
+      "ChrZaccur1Chronicles2427",
+      "sibling_of",
+      "ChrIbri",
+      "1 Chronicles 24:26-27"
+    ],
+    [
+      "LaadanLev",
+      "parent_of",
+      "JehielLaadan",
+      "1 Chronicles 23:8"
+    ],
+    [
+      "ChrZetham",
+      "descended_from",
+      "LaadanLev",
+      "1 Chronicles 23:8"
+    ],
+    [
+      "JoelLaadan",
+      "descended_from",
+      "LaadanLev",
+      "1 Chronicles 23:8"
+    ],
+    [
+      "ShimeiFour",
+      "parent_of",
+      "ChrJahath1Chronicles2310",
+      "1 Chronicles 23:10"
+    ],
+    [
+      "ShimeiFour",
+      "parent_of",
+      "ChrZina",
+      "1 Chronicles 23:10"
+    ],
+    [
+      "ShimeiFour",
+      "parent_of",
+      "ChrJeush1Chronicles2310",
+      "1 Chronicles 23:10"
+    ],
+    [
+      "ShimeiFour",
+      "parent_of",
+      "ChrBeriah1Chronicles2310",
+      "1 Chronicles 23:10"
+    ],
+    [
+      "LaadanLev",
+      "descended_from",
+      "GershonGeRoll",
+      "1 Chronicles 23:6-8"
+    ],
+    [
+      "NethaneelScribeFather",
+      "parent_of",
+      "CourseScribe",
+      "1 Chronicles 24:6"
+    ],
+    [
+      "Abiathar",
+      "parent_of",
+      "AhimelechSonOfAbiathar",
+      "1 Chronicles 24:6"
+    ],
+    [
+      "ChrMichah",
+      "descended_from",
+      "ExodusUzzielRoster",
+      "1 Chronicles 23:20"
+    ],
+    [
+      "ChrJeush1Chronicles2310",
+      "counted_with",
+      "ChrBeriah1Chronicles2310",
+      "1 Chronicles 23:11"
     ]
   ],
   "scene_reviews": {
