@@ -4712,7 +4712,16 @@
     "CourtElah1Kings418": "1-kings/elah-1-kings-4-18",
     "CourtUri1Kings419": "1-kings/uri-1-kings-4-19",
     "HiramMother": "1-kings/the-widowed-mother-of-hiram-the-brass-worker",
-    "HiramFather": "1-kings/the-tyrian-metalworker-who-fathered-hiram"
+    "HiramFather": "1-kings/the-tyrian-metalworker-who-fathered-hiram",
+    "CourtTheSisterOfTahpenesWhoMarriedHadad": "1-kings/the-sister-of-tahpenes-who-married-hadad",
+    "CourtEliadah": "1-kings/eliadah",
+    "CourtNebat": "1-kings/nebat",
+    "CourtZeruah": "1-kings/zeruah",
+    "CourtAbijah1Kings141": "1-kings/abijah-1-kings-14-1",
+    "CourtNaamahTheAmmonitess": "1-kings/naamah-the-ammonitess",
+    "CourtHezion": "1-kings/hezion",
+    "CourtTabrimon": "1-kings/tabrimon",
+    "CourtAhijah1Kings1527": "1-kings/ahijah-1-kings-15-27"
   },
   "columns": [
     "subject",
@@ -8038,6 +8047,366 @@
       "gave_gifts_to",
       "ShebaQueen",
       "1 Kings 10:13"
+    ],
+    [
+      "HadadEdom",
+      "opposed",
+      "Solomon",
+      "1 Kings 11:14"
+    ],
+    [
+      "HadadEdom",
+      "spouse_of",
+      "CourtTheSisterOfTahpenesWhoMarriedHadad",
+      "1 Kings 11:19"
+    ],
+    [
+      "CourtTheSisterOfTahpenesWhoMarriedHadad",
+      "sibling_of",
+      "Tahpenes",
+      "1 Kings 11:19"
+    ],
+    [
+      "HadadEdom",
+      "parent_of",
+      "Genubath",
+      "1 Kings 11:20"
+    ],
+    [
+      "CourtTheSisterOfTahpenesWhoMarriedHadad",
+      "parent_of",
+      "Genubath",
+      "1 Kings 11:20"
+    ],
+    [
+      "Tahpenes",
+      "weaned",
+      "Genubath",
+      "1 Kings 11:20"
+    ],
+    [
+      "CourtEliadah",
+      "parent_of",
+      "Rezon",
+      "1 Kings 11:23"
+    ],
+    [
+      "Rezon",
+      "opposed",
+      "Solomon",
+      "1 Kings 11:23-25"
+    ],
+    [
+      "CourtNebat",
+      "parent_of",
+      "Jeroboam",
+      "1 Kings 11:26"
+    ],
+    [
+      "CourtZeruah",
+      "parent_of",
+      "Jeroboam",
+      "1 Kings 11:26"
+    ],
+    [
+      "Jeroboam",
+      "served",
+      "Solomon",
+      "1 Kings 11:26"
+    ],
+    [
+      "Solomon",
+      "appointed",
+      "Jeroboam",
+      "1 Kings 11:28"
+    ],
+    [
+      "Solomon",
+      "sought_to_kill",
+      "Jeroboam",
+      "1 Kings 11:40"
+    ],
+    [
+      "Shishak",
+      "sheltered",
+      "Jeroboam",
+      "1 Kings 11:40"
+    ],
+    [
+      "Solomon",
+      "parent_of",
+      "Rehoboam",
+      "1 Kings 11:43"
+    ],
+    [
+      "Rehoboam",
+      "succeeded",
+      "Solomon",
+      "1 Kings 11:43"
+    ],
+    [
+      "Jeroboam",
+      "petitioned",
+      "Rehoboam",
+      "1 Kings 12:3-5"
+    ],
+    [
+      "ShemaiahKing",
+      "instructed",
+      "Rehoboam",
+      "1 Kings 12:22-24"
+    ],
+    [
+      "JudahMan",
+      "foretold_by_name",
+      "JosiahAdult",
+      "1 Kings 13:1-2"
+    ],
+    [
+      "JudahMan",
+      "prayed_for",
+      "Jeroboam",
+      "1 Kings 13:4-6"
+    ],
+    [
+      "OldBethel",
+      "hosted",
+      "JudahMan",
+      "1 Kings 13:15-19"
+    ],
+    [
+      "OldBethel",
+      "deceived",
+      "JudahMan",
+      "1 Kings 13:18"
+    ],
+    [
+      "OldBethel",
+      "lamented",
+      "JudahMan",
+      "1 Kings 13:29-30"
+    ],
+    [
+      "Jeroboam",
+      "parent_of",
+      "CourtAbijah1Kings141",
+      "1 Kings 14:1"
+    ],
+    [
+      "Jeroboam",
+      "spouse_of",
+      "JeroboamWife",
+      "1 Kings 14:2"
+    ],
+    [
+      "Jeroboam",
+      "instructed",
+      "JeroboamWife",
+      "1 Kings 14:2-4"
+    ],
+    [
+      "Jeroboam",
+      "parent_of",
+      "NadabKing",
+      "1 Kings 14:20"
+    ],
+    [
+      "NadabKing",
+      "succeeded",
+      "Jeroboam",
+      "1 Kings 14:20"
+    ],
+    [
+      "CourtNaamahTheAmmonitess",
+      "parent_of",
+      "Rehoboam",
+      "1 Kings 14:21"
+    ],
+    [
+      "Shishak",
+      "opposed",
+      "Rehoboam",
+      "1 Kings 14:25-26"
+    ],
+    [
+      "Rehoboam",
+      "parent_of",
+      "Abijam",
+      "1 Kings 14:31"
+    ],
+    [
+      "Abijam",
+      "succeeded",
+      "Rehoboam",
+      "1 Kings 14:31"
+    ],
+    [
+      "HostEgypt",
+      "hosted",
+      "Genubath",
+      "1 Kings 11:20"
+    ],
+    [
+      "HadadEdom",
+      "petitioned",
+      "HostEgypt",
+      "1 Kings 11:21-22"
+    ],
+    [
+      "JeroboamWife",
+      "parent_of",
+      "CourtAbijah1Kings141",
+      "1 Kings 14:5"
+    ],
+    [
+      "CourtAbijah1Kings141",
+      "sibling_of",
+      "NadabKing",
+      "1 Kings 14:1-20"
+    ],
+    [
+      "AhijahShilonite",
+      "prophesied_concerning",
+      "CourtAbijah1Kings141",
+      "1 Kings 14:12-13"
+    ],
+    [
+      "Rehoboam",
+      "fought_against",
+      "Jeroboam",
+      "1 Kings 14:30"
+    ],
+    [
+      "Jeroboam",
+      "petitioned",
+      "JudahMan",
+      "1 Kings 13:6"
+    ],
+    [
+      "Jeroboam",
+      "invited",
+      "JudahMan",
+      "1 Kings 13:7"
+    ],
+    [
+      "OldBethel",
+      "questioned",
+      "JudahMan",
+      "1 Kings 13:14"
+    ],
+    [
+      "OldBethel",
+      "prophesied_to",
+      "JudahMan",
+      "1 Kings 13:20-22"
+    ],
+    [
+      "OldBethel",
+      "buried",
+      "JudahMan",
+      "1 Kings 13:29-30"
+    ],
+    [
+      "Jeroboam",
+      "rebelled_against",
+      "Solomon",
+      "1 Kings 11:26"
+    ],
+    [
+      "MaachahQueen",
+      "parent_of",
+      "Abijam",
+      "1 Kings 15:2"
+    ],
+    [
+      "Abijam",
+      "fought_against",
+      "Jeroboam",
+      "1 Kings 15:7"
+    ],
+    [
+      "Abijam",
+      "parent_of",
+      "Asa",
+      "1 Kings 15:8"
+    ],
+    [
+      "Asa",
+      "succeeded",
+      "Abijam",
+      "1 Kings 15:8"
+    ],
+    [
+      "Asa",
+      "removed_from_office",
+      "MaachahQueen",
+      "1 Kings 15:13"
+    ],
+    [
+      "Asa",
+      "fought_against",
+      "Baasha",
+      "1 Kings 15:16-17"
+    ],
+    [
+      "CourtHezion",
+      "parent_of",
+      "CourtTabrimon",
+      "1 Kings 15:18"
+    ],
+    [
+      "CourtTabrimon",
+      "parent_of",
+      "BenAsa",
+      "1 Kings 15:18"
+    ],
+    [
+      "Asa",
+      "allied_with",
+      "BenAsa",
+      "1 Kings 15:18-20"
+    ],
+    [
+      "Asa",
+      "parent_of",
+      "JehoshaphatKing",
+      "1 Kings 15:24"
+    ],
+    [
+      "JehoshaphatKing",
+      "succeeded",
+      "Asa",
+      "1 Kings 15:24"
+    ],
+    [
+      "CourtAhijah1Kings1527",
+      "parent_of",
+      "Baasha",
+      "1 Kings 15:27"
+    ],
+    [
+      "Baasha",
+      "tribe_of",
+      "IssacharGeRoll",
+      "1 Kings 15:27"
+    ],
+    [
+      "Baasha",
+      "killed",
+      "NadabKing",
+      "1 Kings 15:27-28"
+    ],
+    [
+      "Baasha",
+      "succeeded",
+      "NadabKing",
+      "1 Kings 15:28"
+    ],
+    [
+      "Asa",
+      "described_as_child_of",
+      "MaachahQueen",
+      "1 Kings 15:10"
     ]
   ],
   "scene_reviews": {

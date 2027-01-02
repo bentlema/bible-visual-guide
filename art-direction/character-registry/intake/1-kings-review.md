@@ -124,4 +124,68 @@ Read all 29 verses.
 | 14–22 | The 666 talents are one year’s gold, with other sources mentioned separately. Keep two lions beside the stays distinct from twelve on the steps. Distinguish the three-year fleet cycle from annual receipts. Compare 2 Chronicles 9:13,20–21. |
 | 23–29 | Distinguish 1,400 chariots and 12,000 horsemen from stall counts. Compare 2 Chronicles 9:25,28. Keep the Egyptian trade and separate silver prices in view. |
 
-Next review 1 Kings 11, including the adversaries and the prophetic sign of the torn garment.
+## Chapter 11 · Solomon’s adversaries
+
+Read all 43 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Keep the collective counts without inventing individual wives. Retain the hill before Jerusalem. Compare the removal of high places in 2 Kings 23:13. |
+| 9–13 | Recall the two appearances in 3:5–15 and 9:1–9. Preserve the deferral to the next reign and the one tribe retained for David and Jerusalem. |
+| 14–22 | Keep Hadad’s childhood flight separate from his later marriage. Genubath’s mother is the unnamed sister of Tahpenes. The queen weans him. Living among Pharaoh’s sons does not establish adoption. Do not identify this Pharaoh with Shishak by proximity. |
+| 23–25 | Rezon is Eliadah’s son and fled Hadadezer. His band settles in Damascus. Preserve the separate Edomite and Syrian adversaries. |
+| 26–28 | Record Nebat and the widow Zeruah as Jeroboam’s parents. Distinguish the earlier appointment from the rebellion. |
+| 29–39 | Keep twelve pieces, the offer of ten, the one tribe wording and the conditional promise of a sure house. Avoid assigning individual pieces to named tribes. |
+| 40–43 | Jeroboam flees to Shishak. Compare Solomon’s forty years, burial and succession with 2 Chronicles 9:29–31 and 1 Chronicles 3:10. |
+
+## Chapter 12 · Two kingdoms
+
+Read all 33 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Jeroboam returns at the summons. Keep the collective offer to serve in exchange for relief. Compare 2 Chronicles 10:1–5. |
+| 6–15 | Separate the two consultations from the third-day answer. Preserve the narrator’s connection to Ahijah’s words and compare 2 Chronicles 10:15. |
+| 16–20 | Distinguish the departure, Adoram’s death and the subsequent enthronement. Retain Hadoram in 2 Chronicles 10:18. Avoid merging other tribute officers solely by title. |
+| 21–24 | Judah alone in v. 20 and Judah with Benjamin in the muster are different statements. Compare the 180,000 and the cancelled expedition in 2 Chronicles 11:1–4. |
+| 25–33 | Mark the anticipated return to Jerusalem as Jeroboam’s fear. Separate the two sites and retain the date at Bethel. Compare 2 Chronicles 11:14–15 for the priests. |
+
+## Chapter 13 · Bethel
+
+Read all 34 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–10 | The proclamation names Josiah. The immediate sign concerns the altar and ashes. Keep the future king out of the present cast. Compare 2 Kings 23:15–18. |
+| 11–19 | The sons report the encounter. The old prophet’s angel claim is expressly called a lie. No appearance or messenger identity follows from it. |
+| 20–25 | Distinguish the actual word at the table from the earlier lie. Use the passersby’s report and the stationary animals without depicting the attack. |
+| 26–32 | The old prophet buries the visitor and requests burial beside him. The lament “my brother” supplies no genealogy. Link both the proclamation and burial to Josiah’s later encounter with the grave. |
+| 33–34 | Preserve the continuing appointments and the judgment on Jeroboam’s house. |
+
+## Chapter 14 · Separate royal households
+
+Read all 31 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Abijah is Jeroboam’s son in v. 1 and the wife’s son in v. 5. The checked dashboard source lacks her maternal edge. Carry the proposal forward for graph reconciliation. Keep Ahijah’s prior warning distinct from the sound of footsteps. |
+| 7–18 | Distinguish the city wording of v. 12 from the threshold in v. 17. Preserve the child’s exceptional burial. Keep the returning mother as the visual focus. |
+| 19–20 | Nadab succeeds Jeroboam after twenty-two years. His father is stated. Do not infer his mother from Abijah’s. |
+| 21–24 | Naamah the Ammonitess is Rehoboam’s mother. Compare his age of forty-one and seventeen-year reign in 2 Chronicles 12:13. |
+| 25–28 | Compare the fifth-year invasion and movement of the shields in 2 Chronicles 12:2,9–11. Link the gold shields to Solomon’s inventory in 10:14–22. |
+| 29–31 | Rehoboam’s successor Abijam corresponds to Abijah in 2 Chronicles 12:16 and Abia in 1 Chronicles 3:10 through the named succession. Keep Jeroboam’s deceased son separate. |
+
+## Chapter 15 · Maachah and the two successions
+
+Read all 34 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Maachah is named as Abijam’s mother. Compare 2 Chronicles 11:20–22, which explicitly says she bore Abijah. Preserve Abishalom and Absalom as written. Keep the Michaiah daughter of Uriel report in 2 Chronicles 13:2 distinct. Do not supply an intermediate marriage or merge the two women. |
+| 9–15 | Kings calls Maachah Asa’s mother as does 2 Chronicles 15:16. Abijam is Asa’s father (v. 8 and 1 Chronicles 3:10). The same Maachah through Abijam would be a grandmother. Record the maternal wording separately from direct parentage. Her removal as queen and destruction of the idol are explicit. |
+| 16–22 | Preserve Hezion, Tabrimon and Benhadad in that order. Compare 2 Chronicles 16:1–6. Leave the chronology open. Chronicles dates Ramah to Asa’s thirty-sixth year while 1 Kings 15:33 and 16:8 place Baasha’s accession in Asa’s third year and Elah’s in his twenty-sixth. Do not invent a revised date. |
+| 23–24 | Use Asa’s late-life study for the diseased feet. Compare 2 Chronicles 16:12–13. Jehoshaphat succeeds his father. |
+| 25–31 | Nadab is killed at Gibbethon. Keep Baasha’s father Ahijah distinct from the Shilonite in v. 29. Link the destruction of the house back to 14:7–18. |
+| 32–34 | Preserve Baasha’s twenty-four years in Tirzah and the conflict with Asa. Keep the northern succession separate from the Judah chronology. |
+
+Next review 1 Kings 16, tracking the short reigns and the parallel claims of Tibni and Omri.
