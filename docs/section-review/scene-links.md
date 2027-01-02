@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,492 reviewed section anchors with 3,569 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,509 reviewed section anchors with 3,596 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -733,3 +733,7 @@ Eight consecutive links lead from the timber request in 1 Kings 5 through the ro
 ## The division of the kingdom and Bethel
 
 Follow the petition at Shechem into separate northern and southern accounts. Rehoboam’s muster continues into the Judah record in 14:21–24. The northern path follows Jeroboam to Bethel and the visit to Shiloh. From 2 Kings 23:15–20 compare both the naming of Josiah and the burial request. These connections do not place Josiah in the earlier scenes. See the [chapter readings](../../art-direction/character-registry/intake/1-kings-review.md).
+
+## Jericho and the ministry of Elijah
+
+Follow 1 Kings 16:34 back to Joshua 6:26–27. Luke 4:23–30 now opens both the drought announcement and the encounter with the widow. Compare the existing James 5 and Romans 11 links. From the commission in 1 Kings 19:15–18 follow the separate accounts of Hazael and Jehu in 2 Kings 8–9. The links preserve the difference between instructions, a prophetic announcement and an anointing by an envoy.

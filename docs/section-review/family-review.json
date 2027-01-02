@@ -4721,7 +4721,19 @@
     "CourtNaamahTheAmmonitess": "1-kings/naamah-the-ammonitess",
     "CourtHezion": "1-kings/hezion",
     "CourtTabrimon": "1-kings/tabrimon",
-    "CourtAhijah1Kings1527": "1-kings/ahijah-1-kings-15-27"
+    "CourtAhijah1Kings1527": "1-kings/ahijah-1-kings-15-27",
+    "CourtGinath": "1-kings/ginath",
+    "CourtEthbaal": "1-kings/ethbaal",
+    "CourtAbiram1Kings1634": "1-kings/abiram-1-kings-16-34",
+    "CourtSegub1Kings1634": "1-kings/segub-1-kings-16-34",
+    "CourtShaphat1Kings1916": "1-kings/shaphat-1-kings-19-16",
+    "CourtElishasMother": "1-kings/elishas-mother",
+    "JehoshaphatNimshi": "2-kings/jehoshaphat-2-kings-9-2",
+    "Nimshi": "1-kings/nimshi",
+    "CourtTheNeighbourWhoRefusedTheProphetsRequest": "1-kings/the-neighbour-who-refused-the-prophets-request",
+    "CourtTheManWhoCompliedWithTheProphetsRequest": "1-kings/the-man-who-complied-with-the-prophets-request",
+    "CourtTheManWhoEntrustedAPrisonerInTheProphetsStory": "1-kings/the-man-who-entrusted-a-prisoner-in-the-prophets-story",
+    "CourtThePrisonerInTheProphetsStoryToAhab": "1-kings/the-prisoner-in-the-prophets-story-to-ahab"
   },
   "columns": [
     "subject",
@@ -8407,6 +8419,342 @@
       "described_as_child_of",
       "MaachahQueen",
       "1 Kings 15:10"
+    ],
+    [
+      "HananiSeer",
+      "parent_of",
+      "JehuProphet",
+      "1 Kings 16:1"
+    ],
+    [
+      "JehuProphet",
+      "prophesied_against",
+      "Baasha",
+      "1 Kings 16:1-7"
+    ],
+    [
+      "Baasha",
+      "parent_of",
+      "ElahKing",
+      "1 Kings 16:6"
+    ],
+    [
+      "ElahKing",
+      "succeeded",
+      "Baasha",
+      "1 Kings 16:6"
+    ],
+    [
+      "ZimriKing",
+      "served",
+      "ElahKing",
+      "1 Kings 16:9"
+    ],
+    [
+      "Arza",
+      "served",
+      "ElahKing",
+      "1 Kings 16:9"
+    ],
+    [
+      "ZimriKing",
+      "killed",
+      "ElahKing",
+      "1 Kings 16:9-10"
+    ],
+    [
+      "ZimriKing",
+      "succeeded",
+      "ElahKing",
+      "1 Kings 16:10"
+    ],
+    [
+      "Omri",
+      "opposed",
+      "ZimriKing",
+      "1 Kings 16:16-19"
+    ],
+    [
+      "CourtGinath",
+      "parent_of",
+      "Tibni",
+      "1 Kings 16:21"
+    ],
+    [
+      "Omri",
+      "opposed",
+      "Tibni",
+      "1 Kings 16:21-22"
+    ],
+    [
+      "Omri",
+      "bought_from",
+      "Shemer",
+      "1 Kings 16:24"
+    ],
+    [
+      "Omri",
+      "parent_of",
+      "Ahab",
+      "1 Kings 16:28"
+    ],
+    [
+      "Ahab",
+      "succeeded",
+      "Omri",
+      "1 Kings 16:28"
+    ],
+    [
+      "Ahab",
+      "spouse_of",
+      "Jezebel",
+      "1 Kings 16:31"
+    ],
+    [
+      "CourtEthbaal",
+      "parent_of",
+      "Jezebel",
+      "1 Kings 16:31"
+    ],
+    [
+      "Hiel",
+      "parent_of",
+      "CourtAbiram1Kings1634",
+      "1 Kings 16:34"
+    ],
+    [
+      "Hiel",
+      "parent_of",
+      "CourtSegub1Kings1634",
+      "1 Kings 16:34"
+    ],
+    [
+      "Elijah",
+      "warned",
+      "Ahab",
+      "1 Kings 17:1"
+    ],
+    [
+      "WidowZ",
+      "hosted",
+      "Elijah",
+      "1 Kings 17:9-16"
+    ],
+    [
+      "WidowZ",
+      "parent_of",
+      "WidowSon",
+      "1 Kings 17:17-23"
+    ],
+    [
+      "Elijah",
+      "prayed_for",
+      "WidowSon",
+      "1 Kings 17:20-22"
+    ],
+    [
+      "ObadiahHouse",
+      "served",
+      "Ahab",
+      "1 Kings 18:3"
+    ],
+    [
+      "ObadiahHouse",
+      "encountered",
+      "Elijah",
+      "1 Kings 18:7"
+    ],
+    [
+      "ObadiahHouse",
+      "reported_to",
+      "Ahab",
+      "1 Kings 18:16"
+    ],
+    [
+      "Elijah",
+      "instructed",
+      "CarmelServant",
+      "1 Kings 18:43-44"
+    ],
+    [
+      "Jezebel",
+      "sent",
+      "MessengerJ",
+      "1 Kings 19:2"
+    ],
+    [
+      "Jezebel",
+      "threatened",
+      "Elijah",
+      "1 Kings 19:2"
+    ],
+    [
+      "Elijah",
+      "commissioned_to_anoint",
+      "Hazael",
+      "1 Kings 19:15-16"
+    ],
+    [
+      "Elijah",
+      "commissioned_to_anoint",
+      "JehuKing",
+      "1 Kings 19:15-16"
+    ],
+    [
+      "Elijah",
+      "commissioned_to_anoint",
+      "Elisha",
+      "1 Kings 19:15-16"
+    ],
+    [
+      "CourtShaphat1Kings1916",
+      "parent_of",
+      "Elisha",
+      "1 Kings 19:16"
+    ],
+    [
+      "CourtElishasMother",
+      "parent_of",
+      "Elisha",
+      "1 Kings 19:20"
+    ],
+    [
+      "Elisha",
+      "served",
+      "Elijah",
+      "1 Kings 19:19-21"
+    ],
+    [
+      "CourtAbiram1Kings1634",
+      "sibling_of",
+      "CourtSegub1Kings1634",
+      "1 Kings 16:34"
+    ],
+    [
+      "Nimshi",
+      "parent_of",
+      "JehoshaphatNimshi",
+      "2 Kings 9:2"
+    ],
+    [
+      "JehoshaphatNimshi",
+      "parent_of",
+      "JehuKing",
+      "2 Kings 9:2"
+    ],
+    [
+      "Elijah",
+      "requested_food_from",
+      "WidowZ",
+      "1 Kings 17:10-11"
+    ],
+    [
+      "Elijah",
+      "returned_child_to",
+      "WidowZ",
+      "1 Kings 17:23"
+    ],
+    [
+      "Ahab",
+      "instructed",
+      "ObadiahHouse",
+      "1 Kings 18:5"
+    ],
+    [
+      "Elijah",
+      "instructed",
+      "ObadiahHouse",
+      "1 Kings 18:8"
+    ],
+    [
+      "Ahab",
+      "questioned",
+      "Elijah",
+      "1 Kings 18:17"
+    ],
+    [
+      "Elijah",
+      "rebuked",
+      "Ahab",
+      "1 Kings 18:18"
+    ],
+    [
+      "Elijah",
+      "instructed",
+      "Ahab",
+      "1 Kings 18:41"
+    ],
+    [
+      "Ahab",
+      "reported_to",
+      "Jezebel",
+      "1 Kings 19:1"
+    ],
+    [
+      "MessengerJ",
+      "delivered_threat_to",
+      "Elijah",
+      "1 Kings 19:2"
+    ],
+    [
+      "Elijah",
+      "cast_mantle_on",
+      "Elisha",
+      "1 Kings 19:19"
+    ],
+    [
+      "ProphetFirst",
+      "advised",
+      "Ahab",
+      "1 Kings 20:13-14"
+    ],
+    [
+      "DisguisedProphet",
+      "instructed",
+      "CourtTheNeighbourWhoRefusedTheProphetsRequest",
+      "1 Kings 20:35-36"
+    ],
+    [
+      "CourtTheManWhoCompliedWithTheProphetsRequest",
+      "struck",
+      "DisguisedProphet",
+      "1 Kings 20:37"
+    ],
+    [
+      "DisguisedProphet",
+      "described_in_story",
+      "CourtTheManWhoEntrustedAPrisonerInTheProphetsStory",
+      "1 Kings 20:38-40"
+    ],
+    [
+      "DisguisedProphet",
+      "described_in_story",
+      "CourtThePrisonerInTheProphetsStoryToAhab",
+      "1 Kings 20:38-40"
+    ],
+    [
+      "DisguisedProphet",
+      "confronted",
+      "Ahab",
+      "1 Kings 20:41-43"
+    ],
+    [
+      "BenAhab",
+      "sent_messengers_to",
+      "Ahab",
+      "1 Kings 20:2-6"
+    ],
+    [
+      "ProphetFirst",
+      "warned",
+      "Ahab",
+      "1 Kings 20:22"
+    ],
+    [
+      "Ahab",
+      "released",
+      "BenAhab",
+      "1 Kings 20:34"
     ]
   ],
   "scene_reviews": {

@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace the northern succession and Elijah in 1 Kings 16–20 · January 1, 2027
+
+Reviewed 168 verses and revised 24 drafts. Added 56 proposed relationships (669 total) and 27 reading links (3,596 across 2,509 anchors). Keep the two Jehus distinct and follow the explicit intervening generation in 2 Kings 9:2. All 75 local tests passed, with 637 cast matches in the snapshot. Continue at 1 Kings 21. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Follow the divided kingdom in 1 Kings 11–15 · January 1, 2027
 
 Reviewed 175 verses and revised 27 drafts. Added 60 proposed relationships (613 total) and 50 reading links (3,569 across 2,492 anchors). Reconcile Jeroboam’s wife as Abijah’s mother from 14:5 in a future dashboard graph update. Keep Maachah’s maternal title for Asa separate from direct parentage. All 74 local tests passed, with 637 cast matches in the snapshot. Continue at 1 Kings 16. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

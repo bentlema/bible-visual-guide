@@ -188,4 +188,65 @@ Read all 34 verses.
 | 25–31 | Nadab is killed at Gibbethon. Keep Baasha’s father Ahijah distinct from the Shilonite in v. 29. Link the destruction of the house back to 14:7–18. |
 | 32–34 | Preserve Baasha’s twenty-four years in Tirzah and the conflict with Asa. Keep the northern succession separate from the Judah chronology. |
 
-Next review 1 Kings 16, tracking the short reigns and the parallel claims of Tibni and Omri.
+## Chapter 16 · The northern throne
+
+Read all 34 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Jehu son of Hanani is the prophet. Keep him separate from the future king. Preserve the comparison of Baasha’s house with Jeroboam’s and Elah’s accession. |
+| 8–14 | Elah reigns two years. Arza is the steward whose house provides the setting. Zimri commands half the chariots. Do not assign Arza a role in the conspiracy. |
+| 15–20 | Zimri’s seven days in Tirzah and the camp’s proclamation of Omri belong to Asa’s twenty-seventh year. Keep the fire outside the viewer’s immediate field of action. |
+| 21–28 | Tibni son of Ginath leads a rival following. The cause of his death is unstated. Preserve the separate thirty-first-year notice and Omri’s twelve years, six in Tirzah. Shemer is the seller of the hill, not an ancestor inferred from the city’s name. |
+| 29–33 | Start Ahab in Asa’s thirty-eighth year. Retain Ethbaal’s relationship to Jezebel, her marriage to Ahab and the location of the altar in Samaria. |
+| 34 | Compare Joshua 6:26. Abiram is Hiel’s firstborn and Segub his youngest. Retain the connection to foundation and gates without inventing the manner of their deaths. |
+
+## Chapter 17 · Cherith and Zarephath
+
+Read all 24 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | The announcement concerns dew and rain. Keep the twice-daily food and the drying brook. Compare James 5:17–18 and Luke 4:25 for the duration. Leave the exact course of Cherith open. |
+| 8–16 | Compare Zarephath of Zidon with Sarepta of Sidon in Luke 4:26. Keep the widow unnamed. The meal and oil do not fail. Avoid depicting overflowing containers. |
+| 17–24 | The widow’s son loses his breath. Preserve Elijah’s prayer, the threefold action, the LORD’s answer and the child’s return alive to his mother. Keep her recognition of the word of the LORD at the close. |
+
+## Chapter 18 · Carmel
+
+Read all 46 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Preserve the third-year instruction without manufacturing a start date. Obadiah governs Ahab’s house. He hid a hundred prophets by fifties. Avoid identifying him as the author of Obadiah. |
+| 7–16 | Obadiah fears Elijah will be carried away. This remains his concern. Elijah promises to appear that day and Obadiah reports to Ahab. |
+| 17–24 | Keep the 450 prophets of Baal and the 400 prophets of the groves in the summons. Only the former are numbered in the test. The people’s silence precedes agreement. |
+| 25–29 | Keep the timeline from morning through noon to the evening offering. The absence of an answer carries the scene. Leave self-injury in narration. |
+| 30–40 | Twelve stones correspond to Jacob’s sons. Four barrels are poured three times. Preserve the filling of the trench, prayer, fire, confession and subsequent movement to Kishon. |
+| 41–46 | The small cloud appears on the seventh look. Keep Ahab’s ride and Elijah’s run to the entrance of Jezreel distinct. Compare James 5:18. |
+
+## Chapter 19 · Horeb and the mantle
+
+Read all 21 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Ahab reports to Jezebel and she sends a messenger. Leave the servant at Beersheba separate from the Carmel lookout pending identification. Preserve the lone day’s journey and prayer beneath the juniper. |
+| 5–8 | Two visits precede forty days and nights to Horeb. Retain the cake and water without inventing an angelic appearance. |
+| 9–14 | The question and answer recur. Preserve the sequence of wind, earthquake, fire and still small voice. Keep the mantle over Elijah’s face as he stands at the entrance. |
+| 15–18 | Record a commission concerning Hazael, Jehu and Elisha. Compare 2 Kings 8:13 and 9:1–6 for Elisha’s announcement and the envoy’s anointing. Jehoshaphat intervenes between Nimshi and Jehu in 2 Kings 9:2. Keep him separate from Judah’s king. Romans 11:2–4 pairs Elijah’s complaint with the answer about seven thousand. |
+| 19–21 | Shaphat is Elisha’s father. The mother is unnamed. Record the request to say farewell without depicting an unreported meeting. Retain the twelfth yoke, mantle, shared meal and service. |
+
+## Chapter 20 · Two campaigns
+
+Read all 43 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–12 | Keep the first demand distinct from the proposed search. The two kings exchange messages through intermediaries. Preserve the thirty-two kings with Benhadad. |
+| 13–21 | Ahab orders the battle. Keep the 232 and the seven thousand distinct. Do not equate the latter with the remnant in 19:18 by number. |
+| 22–25 | Retain the earlier prophet’s warning. The claim about the hills belongs to the Syrian advisers. The replacement of kings by captains precedes the next campaign. |
+| 26–30 | Keep the man of God at Aphek as a distinct role pending identification. The two flocks are a comparison. Retain the seventh day and separate the battle losses from the fallen wall. |
+| 31–34 | Ahab’s “brother” supplies no genealogy. Record the covenant and release. Leave the promised restoration in speech and the identification of the two kings’ fathers open. |
+| 35–43 | Separate the refusing neighbour from the man who complies. The custodian and prisoner belong to the prophet’s story. The KJV gives ashes as the disguise. Keep the verdict before the disclosure. |
+
+Next review 1 Kings 21, distinguishing Ahab’s request, Jezebel’s letters and the testimony against Naboth.
