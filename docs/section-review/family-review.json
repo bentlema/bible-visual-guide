@@ -2761,6 +2761,26 @@
       ],
       "decision": "Father named in the commission, not a sixth delegate. Compare Micah in 2 Chronicles 34:20 before any identity merge or likeness reuse.",
       "prompt": "An older man with a narrow brow, brown eyes, a short grey beard and a plain ochre wool mantle over a linen tunic. Single fully clothed subject. Frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/michael-son-of-jeshishai",
+      "name": "Michael son of Jeshishai",
+      "stage": "older-adult",
+      "evidence": [
+        "1 Chronicles 5:14"
+      ],
+      "decision": "Father of Gilead in the Gadite register. Keep separate from Michael among Abihail’s children in verse 13.",
+      "prompt": "An older man with a high brow, close grey curls, warm brown eyes and a short silver beard. Dull green wool mantle over an undyed linen tunic. Fully clothed single subject, frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified age and features are artistic choices. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/ishi-father-of-the-four-captains",
+      "name": "Ishi, father of the four captains",
+      "stage": "older-adult",
+      "evidence": [
+        "1 Chronicles 4:42"
+      ],
+      "decision": "Simeonite family context. Do not borrow the portraits of Ishi in Judah or the half tribe of Manasseh. No appearance on the expedition is assumed.",
+      "prompt": "An older man with a broad jaw, dark almond-shaped eyes, a salt-and-pepper beard and a rust wool mantle over a pale linen tunic. Fully clothed single subject, frontal head and shoulders, rich watercolor over delicate engraved ink on warm ivory, plain background, no text. Unspecified age and features are artistic choices. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -4933,7 +4953,164 @@
     "ChrShenazar": "1-chronicles/shenazar",
     "ChrJecamiah": "1-chronicles/jecamiah",
     "ChrHoshama": "1-chronicles/hoshama",
-    "ChrNedabiah": "1-chronicles/nedabiah"
+    "ChrNedabiah": "1-chronicles/nedabiah",
+    "ChrReaiah1Chronicles42": "1-chronicles/reaiah-1-chronicles-4-2",
+    "ChrJahath1Chronicles42": "1-chronicles/jahath-1-chronicles-4-2",
+    "ChrAhumai": "1-chronicles/ahumai",
+    "ChrLahad": "1-chronicles/lahad",
+    "ChrHazelelponi": "1-chronicles/hazelelponi",
+    "ChrJezreel": "1-chronicles/jezreel",
+    "ChrIshma": "1-chronicles/ishma",
+    "ChrIdbash": "1-chronicles/idbash",
+    "ChrPenuel1Chronicles44": "1-chronicles/penuel-1-chronicles-4-4",
+    "ChrGedor1Chronicles44": "1-chronicles/gedor-1-chronicles-4-4",
+    "ChrEzer1Chronicles44": "1-chronicles/ezer-1-chronicles-4-4",
+    "ChrHushah": "1-chronicles/hushah",
+    "ChrHelah": "1-chronicles/helah",
+    "ChrNaarah": "1-chronicles/naarah",
+    "ChrAhuzam": "1-chronicles/ahuzam",
+    "ChrHepher1Chronicles46": "1-chronicles/hepher-1-chronicles-4-6",
+    "ChrTemeni": "1-chronicles/temeni",
+    "ChrHaahashtari": "1-chronicles/haahashtari",
+    "ChrZereth": "1-chronicles/zereth",
+    "ChrJezoar": "1-chronicles/jezoar",
+    "ChrEthnan": "1-chronicles/ethnan",
+    "ChrCoz": "1-chronicles/coz",
+    "ChrAnub": "1-chronicles/anub",
+    "ChrZobebah": "1-chronicles/zobebah",
+    "ChrHarum": "1-chronicles/harum",
+    "ChrAharhel": "1-chronicles/aharhel",
+    "ChrTheMotherOfJabez": "1-chronicles/the-mother-of-jabez",
+    "ChrChelub": "1-chronicles/chelub",
+    "ChrShuah1Chronicles411": "1-chronicles/shuah-1-chronicles-4-11",
+    "ChrMehir": "1-chronicles/mehir",
+    "ChrEshton": "1-chronicles/eshton",
+    "ChrBethrapha": "1-chronicles/bethrapha",
+    "ChrPaseah1Chronicles412": "1-chronicles/paseah-1-chronicles-4-12",
+    "ChrTehinnah": "1-chronicles/tehinnah",
+    "ChrSeraiah1Chronicles413": "1-chronicles/seraiah-1-chronicles-4-13",
+    "ChrHathath": "1-chronicles/hathath",
+    "ChrMeonothai": "1-chronicles/meonothai",
+    "ChrOphrah": "1-chronicles/ophrah",
+    "ChrJoab1Chronicles414": "1-chronicles/joab-1-chronicles-4-14",
+    "ChrIru": "1-chronicles/iru",
+    "ChrElah1Chronicles415": "1-chronicles/elah-1-chronicles-4-15",
+    "ChrNaam": "1-chronicles/naam",
+    "ChrKenaz1Chronicles415": "1-chronicles/kenaz-1-chronicles-4-15",
+    "ChrJehaleleel": "1-chronicles/jehaleleel",
+    "ChrZiph1Chronicles416": "1-chronicles/ziph-1-chronicles-4-16",
+    "ChrZiphah": "1-chronicles/ziphah",
+    "ChrTiria": "1-chronicles/tiria",
+    "ChrAsareel": "1-chronicles/asareel",
+    "ChrEzra": "1-chronicles/ezra",
+    "ChrJether1Chronicles417": "1-chronicles/jether-1-chronicles-4-17",
+    "ChrMered": "1-chronicles/mered",
+    "ChrEpher1Chronicles417": "1-chronicles/epher-1-chronicles-4-17",
+    "ChrJalon": "1-chronicles/jalon",
+    "ChrMiriam1Chronicles417": "1-chronicles/miriam-1-chronicles-4-17",
+    "ChrShammai1Chronicles417": "1-chronicles/shammai-1-chronicles-4-17",
+    "ChrIshbah": "1-chronicles/ishbah",
+    "ChrEshtemoa1Chronicles417": "1-chronicles/eshtemoa-1-chronicles-4-17",
+    "ChrJered": "1-chronicles/jered",
+    "ChrGedor1Chronicles418": "1-chronicles/gedor-1-chronicles-4-18",
+    "ChrHeber1Chronicles418": "1-chronicles/heber-1-chronicles-4-18",
+    "ChrSocho": "1-chronicles/socho",
+    "ChrJekuthiel": "1-chronicles/jekuthiel",
+    "ChrZanoah": "1-chronicles/zanoah",
+    "ChrNaham": "1-chronicles/naham",
+    "ChrKeilah": "1-chronicles/keilah",
+    "ChrEshtemoa1Chronicles419": "1-chronicles/eshtemoa-1-chronicles-4-19",
+    "ChrShimon": "1-chronicles/shimon",
+    "ChrAmnon": "1-chronicles/amnon",
+    "ChrRinnah": "1-chronicles/rinnah",
+    "ChrBenhanan": "1-chronicles/benhanan",
+    "ChrTilon": "1-chronicles/tilon",
+    "ChrIshi1Chronicles420": "1-chronicles/ishi-1-chronicles-4-20",
+    "ChrZoheth": "1-chronicles/zoheth",
+    "ChrBenzoheth": "1-chronicles/benzoheth",
+    "ChrEr1Chronicles421": "1-chronicles/er-1-chronicles-4-21",
+    "ChrLaadah": "1-chronicles/laadah",
+    "ChrLecah": "1-chronicles/lecah",
+    "ChrMareshah1Chronicles421": "1-chronicles/mareshah-1-chronicles-4-21",
+    "ChrJokim": "1-chronicles/jokim",
+    "ChrJoash1Chronicles422": "1-chronicles/joash-1-chronicles-4-22",
+    "ChrSaraph": "1-chronicles/saraph",
+    "ChrJashubilehem": "1-chronicles/jashubilehem",
+    "ChrShallum1Chronicles425": "1-chronicles/shallum-1-chronicles-4-25",
+    "ChrMibsam1Chronicles425": "1-chronicles/mibsam-1-chronicles-4-25",
+    "ChrMishma1Chronicles425": "1-chronicles/mishma-1-chronicles-4-25",
+    "ChrHamuel": "1-chronicles/hamuel",
+    "ChrZacchur": "1-chronicles/zacchur",
+    "ChrShimei1Chronicles426": "1-chronicles/shimei-1-chronicles-4-26",
+    "ChrMeshobab": "1-chronicles/meshobab",
+    "ChrJamlech": "1-chronicles/jamlech",
+    "ChrJoshah": "1-chronicles/joshah",
+    "ChrAmaziah1Chronicles434": "1-chronicles/amaziah-1-chronicles-4-34",
+    "ChrJoel1Chronicles435": "1-chronicles/joel-1-chronicles-4-35",
+    "ChrJehu1Chronicles435": "1-chronicles/jehu-1-chronicles-4-35",
+    "ChrAsiel": "1-chronicles/asiel",
+    "ChrSeraiah1Chronicles435": "1-chronicles/seraiah-1-chronicles-4-35",
+    "ChrJosibiah": "1-chronicles/josibiah",
+    "ChrElioenai1Chronicles436": "1-chronicles/elioenai-1-chronicles-4-36",
+    "ChrJaakobah": "1-chronicles/jaakobah",
+    "ChrJeshohaiah": "1-chronicles/jeshohaiah",
+    "ChrAsaiah1Chronicles436": "1-chronicles/asaiah-1-chronicles-4-36",
+    "ChrAdiel1Chronicles436": "1-chronicles/adiel-1-chronicles-4-36",
+    "ChrJesimiel": "1-chronicles/jesimiel",
+    "ChrBenaiah1Chronicles436": "1-chronicles/benaiah-1-chronicles-4-36",
+    "ChrShemaiah1Chronicles437": "1-chronicles/shemaiah-1-chronicles-4-37",
+    "ChrShimri1Chronicles437": "1-chronicles/shimri-1-chronicles-4-37",
+    "ChrJedaiah1Chronicles437": "1-chronicles/jedaiah-1-chronicles-4-37",
+    "ChrAllon": "1-chronicles/allon",
+    "ChrShiphi": "1-chronicles/shiphi",
+    "ChrZiza1Chronicles437": "1-chronicles/ziza-1-chronicles-4-37",
+    "ChrPelatiah1Chronicles442": "1-chronicles/pelatiah-1-chronicles-4-42",
+    "ChrNeariah1Chronicles442": "1-chronicles/neariah-1-chronicles-4-42",
+    "ChrRephaiah1Chronicles442": "1-chronicles/rephaiah-1-chronicles-4-42",
+    "ChrUzziel1Chronicles442": "1-chronicles/uzziel-1-chronicles-4-42",
+    "ChrJoel1Chronicles54": "1-chronicles/joel-1-chronicles-5-4",
+    "ChrShemaiah1Chronicles54": "1-chronicles/shemaiah-1-chronicles-5-4",
+    "ChrGog": "1-chronicles/gog",
+    "ChrShimei1Chronicles54": "1-chronicles/shimei-1-chronicles-5-4",
+    "ChrMicah1Chronicles55": "1-chronicles/micah-1-chronicles-5-5",
+    "ChrReaia": "1-chronicles/reaia",
+    "ChrBaal1Chronicles55": "1-chronicles/baal-1-chronicles-5-5",
+    "ChrJeiel1Chronicles57": "1-chronicles/jeiel-1-chronicles-5-7",
+    "ChrZechariah1Chronicles57": "1-chronicles/zechariah-1-chronicles-5-7",
+    "ChrShema1Chronicles58": "1-chronicles/shema-1-chronicles-5-8",
+    "ChrAzaz": "1-chronicles/azaz",
+    "ChrBela1Chronicles58": "1-chronicles/bela-1-chronicles-5-8",
+    "ChrJoel1Chronicles512": "1-chronicles/joel-1-chronicles-5-12",
+    "ChrShapham": "1-chronicles/shapham",
+    "ChrJaanai": "1-chronicles/jaanai",
+    "ChrShaphat1Chronicles512": "1-chronicles/shaphat-1-chronicles-5-12",
+    "ChrAbihail1Chronicles514": "1-chronicles/abihail-1-chronicles-5-14",
+    "ChrMichael1Chronicles513": "1-chronicles/michael-1-chronicles-5-13",
+    "ChrMeshullam1Chronicles513": "1-chronicles/meshullam-1-chronicles-5-13",
+    "ChrSheba1Chronicles513": "1-chronicles/sheba-1-chronicles-5-13",
+    "ChrJorai": "1-chronicles/jorai",
+    "ChrJachan": "1-chronicles/jachan",
+    "ChrZia": "1-chronicles/zia",
+    "ChrHeber1Chronicles513": "1-chronicles/heber-1-chronicles-5-13",
+    "ChrBuz1Chronicles514": "1-chronicles/buz-1-chronicles-5-14",
+    "ChrJahdo": "1-chronicles/jahdo",
+    "ChrJeshishai": "1-chronicles/jeshishai",
+    "ChrGilead1Chronicles514": "1-chronicles/gilead-1-chronicles-5-14",
+    "ChrJaroah": "1-chronicles/jaroah",
+    "ChrHuri": "1-chronicles/huri",
+    "ChrGuni1Chronicles515": "1-chronicles/guni-1-chronicles-5-15",
+    "ChrAbdiel": "1-chronicles/abdiel",
+    "ChrAhi1Chronicles515": "1-chronicles/ahi-1-chronicles-5-15",
+    "ChrEpher1Chronicles524": "1-chronicles/epher-1-chronicles-5-24",
+    "ChrIshi1Chronicles524": "1-chronicles/ishi-1-chronicles-5-24",
+    "ChrEliel1Chronicles524": "1-chronicles/eliel-1-chronicles-5-24",
+    "ChrAzriel1Chronicles524": "1-chronicles/azriel-1-chronicles-5-24",
+    "ChrJeremiah1Chronicles524": "1-chronicles/jeremiah-1-chronicles-5-24",
+    "ChrHodaviah1Chronicles524": "1-chronicles/hodaviah-1-chronicles-5-24",
+    "ChrJahdiel": "1-chronicles/jahdiel",
+    "ChrEtam": "1-chronicles/etam",
+    "MichaelJeshishai": "1-chronicles/michael-son-of-jeshishai",
+    "IshiSeir": "1-chronicles/ishi-father-of-the-four-captains"
   },
   "columns": [
     "subject",
@@ -12783,6 +12960,1296 @@
       "sibling_of",
       "ChrShallum1Chronicles315",
       "1 Chronicles 3:15"
+    ],
+    [
+      "ChrReaiah1Chronicles42",
+      "parent_of",
+      "ChrJahath1Chronicles42",
+      "1 Chronicles 4:2"
+    ],
+    [
+      "ChrJahath1Chronicles42",
+      "parent_of",
+      "ChrAhumai",
+      "1 Chronicles 4:2"
+    ],
+    [
+      "ChrJahath1Chronicles42",
+      "parent_of",
+      "ChrLahad",
+      "1 Chronicles 4:2"
+    ],
+    [
+      "ChrHazelelponi",
+      "sibling_of",
+      "ChrJezreel",
+      "1 Chronicles 4:3"
+    ],
+    [
+      "ChrHazelelponi",
+      "sibling_of",
+      "ChrIshma",
+      "1 Chronicles 4:3"
+    ],
+    [
+      "ChrHazelelponi",
+      "sibling_of",
+      "ChrIdbash",
+      "1 Chronicles 4:3"
+    ],
+    [
+      "ChrPenuel1Chronicles44",
+      "father_of_record",
+      "ChrGedor1Chronicles44",
+      "1 Chronicles 4:4"
+    ],
+    [
+      "ChrEzer1Chronicles44",
+      "father_of_record",
+      "ChrHushah",
+      "1 Chronicles 4:4"
+    ],
+    [
+      "ChrAshur",
+      "spouse_of",
+      "ChrHelah",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAshur",
+      "spouse_of",
+      "ChrNaarah",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAshur",
+      "parent_of",
+      "ChrAhuzam",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrNaarah",
+      "parent_of",
+      "ChrAhuzam",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAshur",
+      "parent_of",
+      "ChrHepher1Chronicles46",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrNaarah",
+      "parent_of",
+      "ChrHepher1Chronicles46",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAshur",
+      "parent_of",
+      "ChrTemeni",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrNaarah",
+      "parent_of",
+      "ChrTemeni",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAshur",
+      "parent_of",
+      "ChrHaahashtari",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrNaarah",
+      "parent_of",
+      "ChrHaahashtari",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAshur",
+      "parent_of",
+      "ChrZereth",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrHelah",
+      "parent_of",
+      "ChrZereth",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAshur",
+      "parent_of",
+      "ChrJezoar",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrHelah",
+      "parent_of",
+      "ChrJezoar",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAshur",
+      "parent_of",
+      "ChrEthnan",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrHelah",
+      "parent_of",
+      "ChrEthnan",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrCoz",
+      "parent_of",
+      "ChrAnub",
+      "1 Chronicles 4:8"
+    ],
+    [
+      "ChrCoz",
+      "parent_of",
+      "ChrZobebah",
+      "1 Chronicles 4:8"
+    ],
+    [
+      "ChrHarum",
+      "parent_of",
+      "ChrAharhel",
+      "1 Chronicles 4:8"
+    ],
+    [
+      "ChrTheMotherOfJabez",
+      "parent_of",
+      "JabezC",
+      "1 Chronicles 4:9"
+    ],
+    [
+      "ChrChelub",
+      "sibling_of",
+      "ChrShuah1Chronicles411",
+      "1 Chronicles 4:11"
+    ],
+    [
+      "ChrChelub",
+      "parent_of",
+      "ChrMehir",
+      "1 Chronicles 4:11"
+    ],
+    [
+      "ChrMehir",
+      "parent_of",
+      "ChrEshton",
+      "1 Chronicles 4:11"
+    ],
+    [
+      "ChrEshton",
+      "parent_of",
+      "ChrBethrapha",
+      "1 Chronicles 4:12"
+    ],
+    [
+      "ChrEshton",
+      "parent_of",
+      "ChrPaseah1Chronicles412",
+      "1 Chronicles 4:12"
+    ],
+    [
+      "ChrEshton",
+      "parent_of",
+      "ChrTehinnah",
+      "1 Chronicles 4:12"
+    ],
+    [
+      "JoshuaKenazFatherOfOthnielRoster",
+      "parent_of",
+      "ChrSeraiah1Chronicles413",
+      "1 Chronicles 4:13"
+    ],
+    [
+      "Othniel",
+      "parent_of",
+      "ChrHathath",
+      "1 Chronicles 4:13"
+    ],
+    [
+      "ChrMeonothai",
+      "parent_of",
+      "ChrOphrah",
+      "1 Chronicles 4:14"
+    ],
+    [
+      "ChrSeraiah1Chronicles413",
+      "parent_of",
+      "ChrJoab1Chronicles414",
+      "1 Chronicles 4:14"
+    ],
+    [
+      "Caleb",
+      "parent_of",
+      "ChrIru",
+      "1 Chronicles 4:15"
+    ],
+    [
+      "Caleb",
+      "parent_of",
+      "ChrElah1Chronicles415",
+      "1 Chronicles 4:15"
+    ],
+    [
+      "Caleb",
+      "parent_of",
+      "ChrNaam",
+      "1 Chronicles 4:15"
+    ],
+    [
+      "ChrElah1Chronicles415",
+      "parent_of",
+      "ChrKenaz1Chronicles415",
+      "1 Chronicles 4:15"
+    ],
+    [
+      "ChrJehaleleel",
+      "parent_of",
+      "ChrZiph1Chronicles416",
+      "1 Chronicles 4:16"
+    ],
+    [
+      "ChrJehaleleel",
+      "parent_of",
+      "ChrZiphah",
+      "1 Chronicles 4:16"
+    ],
+    [
+      "ChrJehaleleel",
+      "parent_of",
+      "ChrTiria",
+      "1 Chronicles 4:16"
+    ],
+    [
+      "ChrJehaleleel",
+      "parent_of",
+      "ChrAsareel",
+      "1 Chronicles 4:16"
+    ],
+    [
+      "ChrEzra",
+      "parent_of",
+      "ChrJether1Chronicles417",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrEzra",
+      "parent_of",
+      "ChrMered",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrEzra",
+      "parent_of",
+      "ChrEpher1Chronicles417",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrEzra",
+      "parent_of",
+      "ChrJalon",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrMiriam1Chronicles417",
+      "listed_with",
+      "ChrShammai1Chronicles417",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrMiriam1Chronicles417",
+      "listed_with",
+      "ChrIshbah",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrIshbah",
+      "father_of_record",
+      "ChrEshtemoa1Chronicles417",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrMered",
+      "spouse_of",
+      "BithiahC",
+      "1 Chronicles 4:18"
+    ],
+    [
+      "ChrJered",
+      "father_of_record",
+      "ChrGedor1Chronicles418",
+      "1 Chronicles 4:18"
+    ],
+    [
+      "ChrHeber1Chronicles418",
+      "father_of_record",
+      "ChrSocho",
+      "1 Chronicles 4:18"
+    ],
+    [
+      "ChrJekuthiel",
+      "father_of_record",
+      "ChrZanoah",
+      "1 Chronicles 4:18"
+    ],
+    [
+      "ChrNaham",
+      "listed_with",
+      "ChrKeilah",
+      "1 Chronicles 4:19"
+    ],
+    [
+      "ChrNaham",
+      "listed_with",
+      "ChrEshtemoa1Chronicles419",
+      "1 Chronicles 4:19"
+    ],
+    [
+      "ChrShimon",
+      "parent_of",
+      "ChrAmnon",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrShimon",
+      "parent_of",
+      "ChrRinnah",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrShimon",
+      "parent_of",
+      "ChrBenhanan",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrShimon",
+      "parent_of",
+      "ChrTilon",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrIshi1Chronicles420",
+      "parent_of",
+      "ChrZoheth",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrIshi1Chronicles420",
+      "parent_of",
+      "ChrBenzoheth",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ShelahGeRoll",
+      "parent_of",
+      "ChrEr1Chronicles421",
+      "1 Chronicles 4:21"
+    ],
+    [
+      "ShelahGeRoll",
+      "parent_of",
+      "ChrLaadah",
+      "1 Chronicles 4:21"
+    ],
+    [
+      "ChrEr1Chronicles421",
+      "sibling_of",
+      "ChrLaadah",
+      "1 Chronicles 4:21"
+    ],
+    [
+      "ChrEr1Chronicles421",
+      "father_of_record",
+      "ChrLecah",
+      "1 Chronicles 4:21"
+    ],
+    [
+      "ChrLaadah",
+      "father_of_record",
+      "ChrMareshah1Chronicles421",
+      "1 Chronicles 4:21"
+    ],
+    [
+      "ChrJokim",
+      "listed_with",
+      "ChrJoash1Chronicles422",
+      "1 Chronicles 4:22"
+    ],
+    [
+      "ChrJokim",
+      "listed_with",
+      "ChrSaraph",
+      "1 Chronicles 4:22"
+    ],
+    [
+      "ChrJokim",
+      "listed_with",
+      "ChrJashubilehem",
+      "1 Chronicles 4:22"
+    ],
+    [
+      "ShaulGeRoll",
+      "parent_of",
+      "ChrShallum1Chronicles425",
+      "1 Chronicles 4:24-26"
+    ],
+    [
+      "ChrShallum1Chronicles425",
+      "parent_of",
+      "ChrMibsam1Chronicles425",
+      "1 Chronicles 4:24-26"
+    ],
+    [
+      "ChrMibsam1Chronicles425",
+      "parent_of",
+      "ChrMishma1Chronicles425",
+      "1 Chronicles 4:24-26"
+    ],
+    [
+      "ChrMishma1Chronicles425",
+      "parent_of",
+      "ChrHamuel",
+      "1 Chronicles 4:24-26"
+    ],
+    [
+      "ChrHamuel",
+      "parent_of",
+      "ChrZacchur",
+      "1 Chronicles 4:24-26"
+    ],
+    [
+      "ChrZacchur",
+      "parent_of",
+      "ChrShimei1Chronicles426",
+      "1 Chronicles 4:24-26"
+    ],
+    [
+      "ChrMeshobab",
+      "listed_with",
+      "ChrJamlech",
+      "1 Chronicles 4:34"
+    ],
+    [
+      "ChrMeshobab",
+      "listed_with",
+      "ChrJoshah",
+      "1 Chronicles 4:34"
+    ],
+    [
+      "ChrAmaziah1Chronicles434",
+      "parent_of",
+      "ChrJoshah",
+      "1 Chronicles 4:34"
+    ],
+    [
+      "ChrJoel1Chronicles435",
+      "listed_with",
+      "ChrJehu1Chronicles435",
+      "1 Chronicles 4:35"
+    ],
+    [
+      "ChrAsiel",
+      "parent_of",
+      "ChrSeraiah1Chronicles435",
+      "1 Chronicles 4:35"
+    ],
+    [
+      "ChrSeraiah1Chronicles435",
+      "parent_of",
+      "ChrJosibiah",
+      "1 Chronicles 4:35"
+    ],
+    [
+      "ChrJosibiah",
+      "parent_of",
+      "ChrJehu1Chronicles435",
+      "1 Chronicles 4:35"
+    ],
+    [
+      "ChrElioenai1Chronicles436",
+      "listed_with",
+      "ChrJaakobah",
+      "1 Chronicles 4:36"
+    ],
+    [
+      "ChrElioenai1Chronicles436",
+      "listed_with",
+      "ChrJeshohaiah",
+      "1 Chronicles 4:36"
+    ],
+    [
+      "ChrElioenai1Chronicles436",
+      "listed_with",
+      "ChrAsaiah1Chronicles436",
+      "1 Chronicles 4:36"
+    ],
+    [
+      "ChrElioenai1Chronicles436",
+      "listed_with",
+      "ChrAdiel1Chronicles436",
+      "1 Chronicles 4:36"
+    ],
+    [
+      "ChrElioenai1Chronicles436",
+      "listed_with",
+      "ChrJesimiel",
+      "1 Chronicles 4:36"
+    ],
+    [
+      "ChrElioenai1Chronicles436",
+      "listed_with",
+      "ChrBenaiah1Chronicles436",
+      "1 Chronicles 4:36"
+    ],
+    [
+      "ChrShemaiah1Chronicles437",
+      "parent_of",
+      "ChrShimri1Chronicles437",
+      "1 Chronicles 4:37"
+    ],
+    [
+      "ChrShimri1Chronicles437",
+      "parent_of",
+      "ChrJedaiah1Chronicles437",
+      "1 Chronicles 4:37"
+    ],
+    [
+      "ChrJedaiah1Chronicles437",
+      "parent_of",
+      "ChrAllon",
+      "1 Chronicles 4:37"
+    ],
+    [
+      "ChrAllon",
+      "parent_of",
+      "ChrShiphi",
+      "1 Chronicles 4:37"
+    ],
+    [
+      "ChrShiphi",
+      "parent_of",
+      "ChrZiza1Chronicles437",
+      "1 Chronicles 4:37"
+    ],
+    [
+      "ChrPelatiah1Chronicles442",
+      "sibling_of",
+      "ChrNeariah1Chronicles442",
+      "1 Chronicles 4:42"
+    ],
+    [
+      "ChrPelatiah1Chronicles442",
+      "sibling_of",
+      "ChrRephaiah1Chronicles442",
+      "1 Chronicles 4:42"
+    ],
+    [
+      "ChrPelatiah1Chronicles442",
+      "sibling_of",
+      "ChrUzziel1Chronicles442",
+      "1 Chronicles 4:42"
+    ],
+    [
+      "ChrJoel1Chronicles54",
+      "parent_of",
+      "ChrShemaiah1Chronicles54",
+      "1 Chronicles 5:4-6"
+    ],
+    [
+      "ChrShemaiah1Chronicles54",
+      "parent_of",
+      "ChrGog",
+      "1 Chronicles 5:4-6"
+    ],
+    [
+      "ChrGog",
+      "parent_of",
+      "ChrShimei1Chronicles54",
+      "1 Chronicles 5:4-6"
+    ],
+    [
+      "ChrShimei1Chronicles54",
+      "parent_of",
+      "ChrMicah1Chronicles55",
+      "1 Chronicles 5:4-6"
+    ],
+    [
+      "ChrMicah1Chronicles55",
+      "parent_of",
+      "ChrReaia",
+      "1 Chronicles 5:4-6"
+    ],
+    [
+      "ChrReaia",
+      "parent_of",
+      "ChrBaal1Chronicles55",
+      "1 Chronicles 5:4-6"
+    ],
+    [
+      "ChrBaal1Chronicles55",
+      "parent_of",
+      "BeerahC",
+      "1 Chronicles 5:4-6"
+    ],
+    [
+      "Tiglath",
+      "captured",
+      "BeerahC",
+      "1 Chronicles 5:6"
+    ],
+    [
+      "ChrJeiel1Chronicles57",
+      "listed_with",
+      "ChrZechariah1Chronicles57",
+      "1 Chronicles 5:7"
+    ],
+    [
+      "ChrShema1Chronicles58",
+      "parent_of",
+      "ChrAzaz",
+      "1 Chronicles 5:8"
+    ],
+    [
+      "ChrAzaz",
+      "parent_of",
+      "ChrBela1Chronicles58",
+      "1 Chronicles 5:8"
+    ],
+    [
+      "ChrJoel1Chronicles512",
+      "listed_with",
+      "ChrShapham",
+      "1 Chronicles 5:12"
+    ],
+    [
+      "ChrJoel1Chronicles512",
+      "listed_with",
+      "ChrJaanai",
+      "1 Chronicles 5:12"
+    ],
+    [
+      "ChrJoel1Chronicles512",
+      "listed_with",
+      "ChrShaphat1Chronicles512",
+      "1 Chronicles 5:12"
+    ],
+    [
+      "ChrAbihail1Chronicles514",
+      "parent_of",
+      "ChrMichael1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrAbihail1Chronicles514",
+      "parent_of",
+      "ChrMeshullam1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrAbihail1Chronicles514",
+      "parent_of",
+      "ChrSheba1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrAbihail1Chronicles514",
+      "parent_of",
+      "ChrJorai",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrAbihail1Chronicles514",
+      "parent_of",
+      "ChrJachan",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrAbihail1Chronicles514",
+      "parent_of",
+      "ChrZia",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrAbihail1Chronicles514",
+      "parent_of",
+      "ChrHeber1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrBuz1Chronicles514",
+      "parent_of",
+      "ChrJahdo",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrJahdo",
+      "parent_of",
+      "ChrJeshishai",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrGilead1Chronicles514",
+      "parent_of",
+      "ChrJaroah",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrJaroah",
+      "parent_of",
+      "ChrHuri",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrHuri",
+      "parent_of",
+      "ChrAbihail1Chronicles514",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrGuni1Chronicles515",
+      "parent_of",
+      "ChrAbdiel",
+      "1 Chronicles 5:15"
+    ],
+    [
+      "ChrAbdiel",
+      "parent_of",
+      "ChrAhi1Chronicles515",
+      "1 Chronicles 5:15"
+    ],
+    [
+      "ChrEpher1Chronicles524",
+      "listed_with",
+      "ChrIshi1Chronicles524",
+      "1 Chronicles 5:24"
+    ],
+    [
+      "ChrEpher1Chronicles524",
+      "listed_with",
+      "ChrEliel1Chronicles524",
+      "1 Chronicles 5:24"
+    ],
+    [
+      "ChrEpher1Chronicles524",
+      "listed_with",
+      "ChrAzriel1Chronicles524",
+      "1 Chronicles 5:24"
+    ],
+    [
+      "ChrEpher1Chronicles524",
+      "listed_with",
+      "ChrJeremiah1Chronicles524",
+      "1 Chronicles 5:24"
+    ],
+    [
+      "ChrEpher1Chronicles524",
+      "listed_with",
+      "ChrHodaviah1Chronicles524",
+      "1 Chronicles 5:24"
+    ],
+    [
+      "ChrEpher1Chronicles524",
+      "listed_with",
+      "ChrJahdiel",
+      "1 Chronicles 5:24"
+    ],
+    [
+      "ChrEtam",
+      "listed_with",
+      "ChrJezreel",
+      "1 Chronicles 4:3"
+    ],
+    [
+      "ChrEtam",
+      "listed_with",
+      "ChrIshma",
+      "1 Chronicles 4:3"
+    ],
+    [
+      "ChrEtam",
+      "listed_with",
+      "ChrIdbash",
+      "1 Chronicles 4:3"
+    ],
+    [
+      "ChrAhuzam",
+      "sibling_of",
+      "ChrHepher1Chronicles46",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAhuzam",
+      "sibling_of",
+      "ChrTemeni",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAhuzam",
+      "sibling_of",
+      "ChrHaahashtari",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAhuzam",
+      "sibling_of",
+      "ChrZereth",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAhuzam",
+      "sibling_of",
+      "ChrJezoar",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrAhuzam",
+      "sibling_of",
+      "ChrEthnan",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrHepher1Chronicles46",
+      "sibling_of",
+      "ChrTemeni",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrHepher1Chronicles46",
+      "sibling_of",
+      "ChrHaahashtari",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrHepher1Chronicles46",
+      "sibling_of",
+      "ChrZereth",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrHepher1Chronicles46",
+      "sibling_of",
+      "ChrJezoar",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrHepher1Chronicles46",
+      "sibling_of",
+      "ChrEthnan",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrTemeni",
+      "sibling_of",
+      "ChrHaahashtari",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrTemeni",
+      "sibling_of",
+      "ChrZereth",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrTemeni",
+      "sibling_of",
+      "ChrJezoar",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrTemeni",
+      "sibling_of",
+      "ChrEthnan",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrHaahashtari",
+      "sibling_of",
+      "ChrZereth",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrHaahashtari",
+      "sibling_of",
+      "ChrJezoar",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrHaahashtari",
+      "sibling_of",
+      "ChrEthnan",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrZereth",
+      "sibling_of",
+      "ChrJezoar",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrZereth",
+      "sibling_of",
+      "ChrEthnan",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrJezoar",
+      "sibling_of",
+      "ChrEthnan",
+      "1 Chronicles 4:5-7"
+    ],
+    [
+      "ChrMichael1Chronicles513",
+      "sibling_of",
+      "ChrMeshullam1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrMichael1Chronicles513",
+      "sibling_of",
+      "ChrSheba1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrMichael1Chronicles513",
+      "sibling_of",
+      "ChrJorai",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrMichael1Chronicles513",
+      "sibling_of",
+      "ChrJachan",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrMichael1Chronicles513",
+      "sibling_of",
+      "ChrZia",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrMichael1Chronicles513",
+      "sibling_of",
+      "ChrHeber1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrMeshullam1Chronicles513",
+      "sibling_of",
+      "ChrSheba1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrMeshullam1Chronicles513",
+      "sibling_of",
+      "ChrJorai",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrMeshullam1Chronicles513",
+      "sibling_of",
+      "ChrJachan",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrMeshullam1Chronicles513",
+      "sibling_of",
+      "ChrZia",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrMeshullam1Chronicles513",
+      "sibling_of",
+      "ChrHeber1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrSheba1Chronicles513",
+      "sibling_of",
+      "ChrJorai",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrSheba1Chronicles513",
+      "sibling_of",
+      "ChrJachan",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrSheba1Chronicles513",
+      "sibling_of",
+      "ChrZia",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrSheba1Chronicles513",
+      "sibling_of",
+      "ChrHeber1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrJorai",
+      "sibling_of",
+      "ChrJachan",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrJorai",
+      "sibling_of",
+      "ChrZia",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrJorai",
+      "sibling_of",
+      "ChrHeber1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrJachan",
+      "sibling_of",
+      "ChrZia",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrJachan",
+      "sibling_of",
+      "ChrHeber1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrZia",
+      "sibling_of",
+      "ChrHeber1Chronicles513",
+      "1 Chronicles 5:13-14"
+    ],
+    [
+      "ChrZiph1Chronicles416",
+      "sibling_of",
+      "ChrZiphah",
+      "1 Chronicles 4:16"
+    ],
+    [
+      "ChrZiph1Chronicles416",
+      "sibling_of",
+      "ChrTiria",
+      "1 Chronicles 4:16"
+    ],
+    [
+      "ChrZiph1Chronicles416",
+      "sibling_of",
+      "ChrAsareel",
+      "1 Chronicles 4:16"
+    ],
+    [
+      "ChrZiphah",
+      "sibling_of",
+      "ChrTiria",
+      "1 Chronicles 4:16"
+    ],
+    [
+      "ChrZiphah",
+      "sibling_of",
+      "ChrAsareel",
+      "1 Chronicles 4:16"
+    ],
+    [
+      "ChrTiria",
+      "sibling_of",
+      "ChrAsareel",
+      "1 Chronicles 4:16"
+    ],
+    [
+      "ChrAmnon",
+      "sibling_of",
+      "ChrRinnah",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrAmnon",
+      "sibling_of",
+      "ChrBenhanan",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrAmnon",
+      "sibling_of",
+      "ChrTilon",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrRinnah",
+      "sibling_of",
+      "ChrBenhanan",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrRinnah",
+      "sibling_of",
+      "ChrTilon",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrBenhanan",
+      "sibling_of",
+      "ChrTilon",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrJether1Chronicles417",
+      "sibling_of",
+      "ChrMered",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrJether1Chronicles417",
+      "sibling_of",
+      "ChrEpher1Chronicles417",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrJether1Chronicles417",
+      "sibling_of",
+      "ChrJalon",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrMered",
+      "sibling_of",
+      "ChrEpher1Chronicles417",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrMered",
+      "sibling_of",
+      "ChrJalon",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrEpher1Chronicles417",
+      "sibling_of",
+      "ChrJalon",
+      "1 Chronicles 4:17"
+    ],
+    [
+      "ChrBethrapha",
+      "sibling_of",
+      "ChrPaseah1Chronicles412",
+      "1 Chronicles 4:12"
+    ],
+    [
+      "ChrBethrapha",
+      "sibling_of",
+      "ChrTehinnah",
+      "1 Chronicles 4:12"
+    ],
+    [
+      "ChrPaseah1Chronicles412",
+      "sibling_of",
+      "ChrTehinnah",
+      "1 Chronicles 4:12"
+    ],
+    [
+      "ChrIru",
+      "sibling_of",
+      "ChrElah1Chronicles415",
+      "1 Chronicles 4:15"
+    ],
+    [
+      "ChrIru",
+      "sibling_of",
+      "ChrNaam",
+      "1 Chronicles 4:15"
+    ],
+    [
+      "ChrElah1Chronicles415",
+      "sibling_of",
+      "ChrNaam",
+      "1 Chronicles 4:15"
+    ],
+    [
+      "ChrAhumai",
+      "sibling_of",
+      "ChrLahad",
+      "1 Chronicles 4:2"
+    ],
+    [
+      "ChrAnub",
+      "sibling_of",
+      "ChrZobebah",
+      "1 Chronicles 4:8"
+    ],
+    [
+      "ChrZoheth",
+      "sibling_of",
+      "ChrBenzoheth",
+      "1 Chronicles 4:20"
+    ],
+    [
+      "ChrJeshishai",
+      "parent_of",
+      "MichaelJeshishai",
+      "1 Chronicles 5:14"
+    ],
+    [
+      "MichaelJeshishai",
+      "parent_of",
+      "ChrGilead1Chronicles514",
+      "1 Chronicles 5:14"
+    ],
+    [
+      "IshiSeir",
+      "parent_of",
+      "ChrPelatiah1Chronicles442",
+      "1 Chronicles 4:42"
+    ],
+    [
+      "IshiSeir",
+      "parent_of",
+      "ChrNeariah1Chronicles442",
+      "1 Chronicles 4:42"
+    ],
+    [
+      "IshiSeir",
+      "parent_of",
+      "ChrRephaiah1Chronicles442",
+      "1 Chronicles 4:42"
+    ],
+    [
+      "IshiSeir",
+      "parent_of",
+      "ChrUzziel1Chronicles442",
+      "1 Chronicles 4:42"
+    ],
+    [
+      "ChrNeariah1Chronicles442",
+      "sibling_of",
+      "ChrRephaiah1Chronicles442",
+      "1 Chronicles 4:42"
+    ],
+    [
+      "ChrNeariah1Chronicles442",
+      "sibling_of",
+      "ChrUzziel1Chronicles442",
+      "1 Chronicles 4:42"
+    ],
+    [
+      "ChrRephaiah1Chronicles442",
+      "sibling_of",
+      "ChrUzziel1Chronicles442",
+      "1 Chronicles 4:42"
     ]
   ],
   "scene_reviews": {

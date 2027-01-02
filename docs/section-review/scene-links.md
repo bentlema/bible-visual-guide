@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,648 reviewed section anchors with 3,828 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,663 reviewed section anchors with 3,844 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -773,3 +773,7 @@ Follow the surrender in chapter 24 to the later release, and distinguish both fr
 ## Opening genealogies of 1 Chronicles
 
 Compare the compressed lines with Genesis 5, 10, 11, 25 and 36. The Edomite sequence records succession. Follow David’s family to Samuel and compare Zerubbabel’s patronymic across Chronicles, Ezra and Haggai. Reading links do not resolve the two father references.
+
+## Judah, Simeon and the eastern tribes
+
+Compare Simeon’s list in Genesis, Exodus and Numbers. Follow the opening of chapter 5 to the birthright accounts. Michael in the list of seven and Michael in Abihail’s ancestry occupy different generations. The captains at Seir have their own paternal record for Ishi.

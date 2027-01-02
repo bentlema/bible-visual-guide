@@ -11,6 +11,18 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_gadite_michaels_and_seir_captains(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertNotEqual(data["people"]["MichaelJeshishai"], data["people"]["ChrMichael1Chronicles513"])
+        line = ["ChrJeshishai", "MichaelJeshishai", "ChrGilead1Chronicles514",
+                "ChrJaroah", "ChrHuri", "ChrAbihail1Chronicles514", "ChrMichael1Chronicles513"]
+        for parent, child in zip(line, line[1:]):
+            self.assertIn((parent, "parent_of", child), edges)
+        self.assertEqual({b for a, rel, b in edges if a == "IshiSeir" and rel == "parent_of"},
+                         {"ChrPelatiah1Chronicles442", "ChrNeariah1Chronicles442",
+                          "ChrRephaiah1Chronicles442", "ChrUzziel1Chronicles442"})
+
     def test_zerubbabel_preserves_both_patronymics(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         links = {(a, rel, ref) for a, rel, b, ref in data["links"] if b == "ZerubbabelC"}
