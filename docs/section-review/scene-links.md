@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,495 reviewed section anchors with 5,640 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,511 reviewed section anchors with 5,669 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1039,3 +1039,7 @@ Compare the sea’s appointed boundary with Job 38 and the gathering of waters i
 ## Proverbs 10–12
 
 Compare the wise son in 10:1 with 15:20 and the fortified city in 10:15 with 18:11. Read the scales of 11:1 alongside Leviticus 19:36, Proverbs 16:11 and 20:23. The LORD’s delight and abomination recur in 11:20. Trace the worker tilling for bread from 12:11 to 28:19.
+
+## Proverbs 13–15
+
+Compare the fountain and snares in 13:14 and 14:27. The road that seems right recurs in 14:12 and 16:25. Pair the two meals of 15:17 with the quiet morsel of 17:1. Read the closing words about humility in 15:33 beside 18:12.

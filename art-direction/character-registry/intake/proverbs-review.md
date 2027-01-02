@@ -83,4 +83,25 @@ Read all 32, 31 and 28 verses respectively. Use separate illustrations for adjac
 | 12:15–22 | The sword is a simile. No physical attack is described. |
 | 12:23–28 | Keep the hunter and the discouraged hearer separate. |
 
-Verified 347 verses across 43 sections through Proverbs 12. Next review Proverbs 13. Formal inventory intake remains at 2 Samuel 1.
+Verified 347 verses across 43 sections through Proverbs 12.
+
+## Proverbs 13–15 · A fountain of life, a seeming right way and a timely answer
+
+Read all 25, 35 and 33 verses respectively. Link the shared images while preserving each saying’s subject. The widow in 15:25 receives a representative portrait study without a named family or location.
+
+| Section | Decision |
+|---|---|
+| 13:1–6 | Keep the hearers and workers in separate comparisons. |
+| 13:7–12 | Separate the lamp of verse 9 from deferred hope in verse 12. |
+| 13:13–18 | The fountain here represents wise teaching. Compare the fear of the LORD in 14:27. |
+| 13:19–25 | No named descendants or cause for the loss beyond the wording of verse 23. |
+| 14:1–8 | The empty crib illustrates the cost of having no oxen. Leave the women unnamed. |
+| 14:9–18 | Keep the distinction between outward mirth and inward heaviness. Revisit the road in 16:25. |
+| 14:19–27 | Keep the observation of social rejection beside the rebuke of contempt in verse 21. |
+| 14:28–35 | The patient person of verse 29 need not be the king of verses 28 and 35. |
+| 15:1–7 | Preserve the two possible replies without inventing a dispute. |
+| 15:8–17 | The continual feast of verse 15 is figurative. The dinner comparison follows in verse 17. |
+| 15:18–24 | Compare 10:1. The second half of 15:20 describes contempt toward the mother. |
+| 15:25–33 | Keep the widow distinct from the fatherless in 23:10 and the greedy household in 15:27. |
+
+Verified 440 verses across 55 sections through Proverbs 15. Next review Proverbs 16. Formal inventory intake remains at 2 Samuel 1.
