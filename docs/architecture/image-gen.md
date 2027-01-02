@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Psalms 90–95 and connect the full warning quoted in Hebrews · January 1, 2027
+
+Reviewed 87 verses across 13 sections and added 32 scene links. Verified 1,526 verses through Psalm 95, new link targets, duplicate pairs and unchanged cast tokens using retained KJV and GitHub data. The offline executor prevented local Python tests. GitHub validation pending. Continue at Psalm 96. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Complete Psalms Book III and review the Ezrahite headings · January 1, 2027
 
 Reviewed 145 verses in 22 sections with 40 new scene links and two identity holds. Verified 1,439 verses through Psalm 89, new link targets, duplicate pairs and unchanged cast tokens using retained KJV and GitHub data. Local Python tests unavailable while the executor is offline. GitHub validation pending. Continue at Psalm 90. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
