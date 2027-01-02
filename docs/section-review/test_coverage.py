@@ -11,6 +11,31 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_maachah_and_baasha_patronymic(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertIn(("MaachahQueen", "parent_of", "Abijam"), edges)
+        self.assertIn(("Abijam", "parent_of", "Asa"), edges)
+        self.assertIn(("Asa", "described_as_child_of", "MaachahQueen"), edges)
+        self.assertNotIn(("MaachahQueen", "parent_of", "Asa"), edges)
+        self.assertIn(("CourtAhijah1Kings1527", "parent_of", "Baasha"), edges)
+        self.assertNotIn(("AhijahShilonite", "parent_of", "Baasha"), edges)
+
+    def test_divided_kingdom_and_egyptian_household(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertIn(("Tahpenes", "weaned", "Genubath"), edges)
+        self.assertNotIn(("Tahpenes", "parent_of", "Genubath"), edges)
+        self.assertIn(("CourtTheSisterOfTahpenesWhoMarriedHadad", "parent_of", "Genubath"), edges)
+        self.assertIn(("JeroboamWife", "parent_of", "CourtAbijah1Kings141"), edges)
+        self.assertIn(("Rehoboam", "parent_of", "Abijam"), edges)
+        self.assertNotEqual(data["people"]["CourtAbijah1Kings141"], data["people"]["Abijam"])
+        self.assertIn(("OldBethel", "deceived", "JudahMan"), edges)
+        self.assertNotIn(("OldBethel", "sibling_of", "JudahMan"), edges)
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for passage in ("1 Kings 13:1-10", "1 Kings 13:26-32"):
+            self.assertIn(["2 Kings 23:15-20", "recalls", passage], links)
+
     def test_tyre_and_temple_parallels(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}

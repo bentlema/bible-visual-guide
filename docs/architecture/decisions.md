@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Follow the divided kingdom in 1 Kings 11–15 · January 1, 2027
+
+Reviewed 175 verses and revised 27 drafts. Added 60 proposed relationships (613 total) and 50 reading links (3,569 across 2,492 anchors). Reconcile Jeroboam’s wife as Abijah’s mother from 14:5 in a future dashboard graph update. Keep Maachah’s maternal title for Asa separate from direct parentage. All 74 local tests passed, with 637 cast matches in the snapshot. Continue at 1 Kings 16. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace the temple and royal accounts in 1 Kings 6–10 · January 1, 2027
 
 Reviewed 212 verses and revised 27 drafts. Added 13 proposed relationships (553 total) and 26 reading links (3,519 across 2,451 anchors). Distinguish Hiram the craftsman from the king of Tyre and retain source-specific measurements. All 72 local tests passed. The snapshot matches 637 drafts. Continue at 1 Kings 11. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

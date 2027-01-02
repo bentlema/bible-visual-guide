@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,451 reviewed section anchors with 3,519 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,492 reviewed section anchors with 3,569 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -729,3 +729,7 @@ All 62 local coverage tests passed. The 112 added links bring the register to 3,
 ## Solomon’s building works and dedication
 
 Eight consecutive links lead from the timber request in 1 Kings 5 through the royal buildings in 7:1–12. Eighteen parallel links connect Kings with 2 Chronicles 2–4 and 8. Use the [verse review](../../art-direction/character-registry/intake/1-kings-review.md) for differences involving the craftsman’s family, pillar dimensions, the sea, chief officers and gold from Ophir. The paired passages do not resolve those differences automatically.
+
+## The division of the kingdom and Bethel
+
+Follow the petition at Shechem into separate northern and southern accounts. Rehoboam’s muster continues into the Judah record in 14:21–24. The northern path follows Jeroboam to Bethel and the visit to Shiloh. From 2 Kings 23:15–20 compare both the naming of Josiah and the burial request. These connections do not place Josiah in the earlier scenes. See the [chapter readings](../../art-direction/character-registry/intake/1-kings-review.md).
