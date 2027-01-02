@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,345 reviewed section anchors with 5,311 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,356 reviewed section anchors with 5,358 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -995,3 +995,7 @@ Read both Psalm 95 sections from Hebrews 3:7–11, 3:12–15 and 4:6–10. The s
 ## Psalms 96–104
 
 Compare Psalm 96 with the song in 1 Chronicles 16 and Psalm 98 with the closing judgment in Psalm 96. Psalm 99 connects the cloudy pillar and Samuel’s later prayer through separate historical scenes. Hebrews 1 draws on both Psalm 102 and Psalm 104.
+
+## Psalms 105–106
+
+Psalm 105 opens the famine account by looking back to Joseph’s sale. Compare the sequence of signs with Exodus and Psalm 78. Psalm 106 returns from Numbers 16 to Exodus 32 and from Numbers 25 to Numbers 20. Continuation links follow the song’s order, while the historical links open the corresponding narrative scenes.
