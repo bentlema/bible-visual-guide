@@ -11,6 +11,15 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_corinthian_households_and_hearers(self):
+        rows = (review.HERE / "1-corinthians.txt").read_text(encoding="utf8").splitlines()
+        casts = {row.split()[0]: set(row.split(" | ")[0].split()[1:])
+                 for row in rows if row.strip()}
+        self.assertEqual(casts["1:10-17"], {"PaulOfTarsusAc21", "CrispusSynagogueRulerAc64"})
+        self.assertIn("StephanasOfAchaiaCor1", casts["16:13-18"])
+        self.assertEqual(casts["15:1-11"], {"PaulOfTarsusAc21", "JesusChristMt", "PeterMt"})
+        self.assertEqual(casts["16:21-24"], {"PaulOfTarsusAc21"})
+
     def test_romans_households_and_greetings(self):
         rows = (review.HERE / "romans.txt").read_text(encoding="utf8").splitlines()
         casts = {row.split()[0]: set(row.split(" | ")[0].split()[1:])
@@ -1852,6 +1861,87 @@ class CanonTests(unittest.TestCase):
             ["Romans 16:17-20","continues","Romans 16:14-16"],
             ["Romans 16:21-24","continues","Romans 16:17-20"],
             ["Romans 16:25-27","continues","Romans 16:21-24"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["1 Corinthians 1:10-17","continues","1 Corinthians 1:1-9"],
+            ["1 Corinthians 1:18-25","continues","1 Corinthians 1:10-17"],
+            ["1 Corinthians 1:26-31","continues","1 Corinthians 1:18-25"],
+            ["1 Corinthians 2:1-5","continues","1 Corinthians 1:26-31"],
+            ["1 Corinthians 2:6-9","continues","1 Corinthians 2:1-5"],
+            ["1 Corinthians 2:10-16","continues","1 Corinthians 2:6-9"],
+            ["1 Corinthians 3:1-4","continues","1 Corinthians 2:10-16"],
+            ["1 Corinthians 3:5-9","continues","1 Corinthians 3:1-4"],
+            ["1 Corinthians 3:10-15","continues","1 Corinthians 3:5-9"],
+            ["1 Corinthians 3:16-17","continues","1 Corinthians 3:10-15"],
+            ["1 Corinthians 3:18-23","continues","1 Corinthians 3:16-17"],
+            ["1 Corinthians 4:1-5","continues","1 Corinthians 3:18-23"],
+            ["1 Corinthians 4:6-13","continues","1 Corinthians 4:1-5"],
+            ["1 Corinthians 4:14-17","continues","1 Corinthians 4:6-13"],
+            ["1 Corinthians 4:18-21","continues","1 Corinthians 4:14-17"],
+            ["1 Corinthians 5:6-8","continues","1 Corinthians 5:1-5"],
+            ["1 Corinthians 5:9-13","continues","1 Corinthians 5:6-8"],
+            ["1 Corinthians 6:9-11","continues","1 Corinthians 6:1-8"],
+            ["1 Corinthians 6:12-20","continues","1 Corinthians 6:9-11"],
+            ["1 Corinthians 7:8-16","continues","1 Corinthians 7:1-7"],
+            ["1 Corinthians 7:17-24","continues","1 Corinthians 7:8-16"],
+            ["1 Corinthians 7:25-31","continues","1 Corinthians 7:17-24"],
+            ["1 Corinthians 7:32-35","continues","1 Corinthians 7:25-31"],
+            ["1 Corinthians 7:36-40","continues","1 Corinthians 7:32-35"],
+            ["1 Corinthians 8:7-13","continues","1 Corinthians 8:1-6"],
+            ["1 Corinthians 9:1-6","continues","1 Corinthians 8:7-13"],
+            ["1 Corinthians 9:7-14","continues","1 Corinthians 9:1-6"],
+            ["1 Corinthians 9:15-18","continues","1 Corinthians 9:7-14"],
+            ["1 Corinthians 9:19-23","continues","1 Corinthians 9:15-18"],
+            ["1 Corinthians 9:24-27","continues","1 Corinthians 9:19-23"],
+            ["1 Corinthians 10:1-5","continues","1 Corinthians 9:24-27"],
+            ["1 Corinthians 10:6-13","continues","1 Corinthians 10:1-5"],
+            ["1 Corinthians 10:14-22","continues","1 Corinthians 10:6-13"],
+            ["1 Corinthians 10:23-33","continues","1 Corinthians 10:14-22"],
+            ["1 Corinthians 11:1-1","continues","1 Corinthians 10:23-33"],
+            ["1 Corinthians 11:17-22","continues","1 Corinthians 11:2-16"],
+            ["1 Corinthians 11:23-26","continues","1 Corinthians 11:17-22"],
+            ["1 Corinthians 11:27-34","continues","1 Corinthians 11:23-26"],
+            ["1 Corinthians 12:4-11","continues","1 Corinthians 12:1-3"],
+            ["1 Corinthians 12:12-20","continues","1 Corinthians 12:4-11"],
+            ["1 Corinthians 12:21-27","continues","1 Corinthians 12:12-20"],
+            ["1 Corinthians 12:28-31","continues","1 Corinthians 12:21-27"],
+            ["1 Corinthians 13:1-3","continues","1 Corinthians 12:28-31"],
+            ["1 Corinthians 13:4-7","continues","1 Corinthians 13:1-3"],
+            ["1 Corinthians 13:8-13","continues","1 Corinthians 13:4-7"],
+            ["1 Corinthians 14:1-5","continues","1 Corinthians 13:8-13"],
+            ["1 Corinthians 14:6-12","continues","1 Corinthians 14:1-5"],
+            ["1 Corinthians 14:13-19","continues","1 Corinthians 14:6-12"],
+            ["1 Corinthians 14:20-25","continues","1 Corinthians 14:13-19"],
+            ["1 Corinthians 14:26-33","continues","1 Corinthians 14:20-25"],
+            ["1 Corinthians 14:34-40","continues","1 Corinthians 14:26-33"],
+            ["1 Corinthians 15:12-19","continues","1 Corinthians 15:1-11"],
+            ["1 Corinthians 15:20-28","continues","1 Corinthians 15:12-19"],
+            ["1 Corinthians 15:29-34","continues","1 Corinthians 15:20-28"],
+            ["1 Corinthians 15:35-41","continues","1 Corinthians 15:29-34"],
+            ["1 Corinthians 15:42-49","continues","1 Corinthians 15:35-41"],
+            ["1 Corinthians 15:50-58","continues","1 Corinthians 15:42-49"],
+            ["1 Corinthians 16:5-9","continues","1 Corinthians 16:1-4"],
+            ["1 Corinthians 16:13-18","continues","1 Corinthians 16:10-12"],
+            ["1 Corinthians 16:21-24","continues","1 Corinthians 16:19-20"],
+            ["1 Corinthians 3:1-4","recalls","1 Corinthians 1:10-17"],
+            ["1 Corinthians 3:18-23","recalls","1 Corinthians 1:10-17"],
+            ["1 Corinthians 4:6-13","recalls","1 Corinthians 3:5-9"],
+            ["1 Corinthians 10:14-22","continues","1 Corinthians 8:1-6"],
+            ["1 Corinthians 10:23-33","continues","1 Corinthians 8:7-13"],
+            ["1 Corinthians 11:23-26","parallel","1 Corinthians 10:14-22"],
+            ["1 Corinthians 12:21-27","parallel","1 Corinthians 3:16-17"],
+            ["1 Corinthians 14:1-5","continues","1 Corinthians 12:4-11"],
+            ["1 Corinthians 16:10-12","recalls","1 Corinthians 4:14-17"],
+            ["1 Corinthians 16:13-18","recalls","1 Corinthians 1:10-17"],
+            ["1 Corinthians 2:1-5","recalls","Acts 18:1-8"],
+            ["1 Corinthians 7:36-40","parallel","Romans 7:1-6"],
+            ["1 Corinthians 8:7-13","parallel","Romans 14:14-18"],
+            ["1 Corinthians 10:23-33","parallel","Romans 14:19-23"],
+            ["1 Corinthians 12:12-20","parallel","Romans 12:3-8"],
+            ["1 Corinthians 16:1-4","parallel","Romans 15:22-29"],
+            ["1 Corinthians 16:1-4","parallel","2 Corinthians 9:1-5"],
+            ["1 Corinthians 16:5-9","route","Acts 19:21-27"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]

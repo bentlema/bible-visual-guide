@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Follow the Corinthian households, testimony and collection through 1 Corinthians · January 1, 2027
+
+Revised 67 of 71 descriptions. The report from Chloe’s people and baptism of Stephanas’s household do not require portraits of those two namesakes in 1:10–17. Stephanas remains in the named delegation in 16:17. Keep 23,000 in one day in 10:8 and the plague count of 24,000 in Numbers 25:9 without inventing a chronology. Keep James unassigned in the appearance list. Distinguish Paul’s handwritten salutation from the bracketed subscription.
+
+[Graph #258](https://github.com/bentlema/terraform/pull/258) merged. Deployment remains unverified. All 148 relationship and 55 coverage tests passed locally. The 78 new reading links bring the register to 2,982 pairs across 2,129 anchors. All 31,102 verse addresses remain covered by 4,834 drafts. No changes to rendering, assets or approval history.
+
 ## Follow Romans 9–16 through the household greetings and closing blessing · January 1, 2027
 
 Revised 36 descriptions. Paul’s descent from Abraham and affiliation with Benjamin have separate evidence. Hold the planned visit to Spain as a proposal. Remove the portrait assignments of Aristobulus and Narcissus from their household greetings while retaining the records and relationships. Preserve the distinction between Rufus’s parent and Paul’s address to her. Keep the KJV subscription separate from the doxology. The comparison with Acts 18:24–28 concerns the same helpers and does not identify the incident in which they risked their lives.
