@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,809 reviewed section anchors with 4,027 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,814 reviewed section anchors with 4,053 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -815,3 +815,7 @@ Follow the three musical houses back to 1 Chronicles 16 and their service alloca
 ## Closing chapters of 1 Chronicles
 
 Follow the monthly courses to the mighty men and the unfinished tally to the census. Read the pattern and gifts alongside the earlier preparations. Compare the second making of Solomon king with the earlier accession accounts, then use the final reign summary to return to Hebron or continue into 1 Kings 2.
+
+## Gibeon and the temple works
+
+Follow the altar to Exodus 38 and the ark to David’s tent in 1 Chronicles 16. Compare Solomon’s request with 1 Kings 3 and the trade register with 1 Kings 10. Existing links from Kings lead to the Tyrian correspondence and construction details. Use the additional links to compare the written pattern with the completed work.

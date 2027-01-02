@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Compare Gibeon and the temple works in 2 Chronicles 1–4 · January 1, 2027
+
+Reviewed 74 verses across 14 sections. Added 26 scene links and five relationships for 4,053 links across 2,814 sections and 2,784 relationships. Corrected the greater house to fir and preserved differences in the accounts of the artisan, workforce, pillars and sea. All 187 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 5. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Complete the 1 Chronicles section review and check all 29 chapters · January 1, 2027
 
 Reviewed the last 85 verses across 14 sections and restored missing review notes for chapters 13–15. Verified all 135 section ranges against the ledger and all 942 verses in sequence. Added 24 scene links, 47 relationships, nine portrait studies and an identity hold for the Adino anchor at 27:2. Totals are 4,027 links across 2,809 sections, 2,779 relationships and 265 studies. Local tests passed with 186 coverage and nine portrait checks using historical inventory. Continue at 2 Chronicles 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
