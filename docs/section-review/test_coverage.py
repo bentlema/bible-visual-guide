@@ -11,6 +11,17 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_romans_households_and_greetings(self):
+        rows = (review.HERE / "romans.txt").read_text(encoding="utf8").splitlines()
+        casts = {row.split()[0]: set(row.split(" | ")[0].split()[1:])
+                 for row in rows if row.strip()}
+        self.assertNotIn("AristobulusOfTheRo9", casts["16:6-10"])
+        self.assertNotIn("NarcissusOfTheRo11", casts["16:11-13"])
+        self.assertTrue({"RufusGreetedInRo15", "MotherOfRufusRo16"} <= casts["16:11-13"])
+        self.assertTrue({"NereusOfRomeRo24", "SisterOfNereusRo25"} <= casts["16:14-16"])
+        self.assertEqual(casts["16:21-24"], {"TimothyOfLystraAc53", "TertiusWriterOfRo27",
+                                            "GaiusHostOfRo28", "QuartusBrotherWhoRo29"})
+
     def test_romans_argument_and_age_studies(self):
         rows = (review.HERE / "romans.txt").read_text(encoding="utf8").splitlines()
         casts = {row.split()[0]: set(row.split(" | ")[0].split()[1:])
@@ -1797,6 +1808,50 @@ class CanonTests(unittest.TestCase):
             ["Romans 8:26-30","continues","Romans 8:18-25"],
             ["Romans 8:31-34","continues","Romans 8:26-30"],
             ["Romans 8:35-39","continues","Romans 8:31-34"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["Romans 11:1-6","parallel","2 Corinthians 11:22-29"],
+            ["Romans 13:8-10","recalls","Deuteronomy 5:16-21"],
+            ["Romans 16:3-5","recalls","Acts 18:24-28"],
+            ["Romans 15:22-29","route","Acts 28:11-16"],
+            ["Romans 16:25-27","recalls","Romans 1:1-7"],
+            ["Romans 9:6-13","continues","Romans 9:1-5"],
+            ["Romans 9:14-18","continues","Romans 9:6-13"],
+            ["Romans 9:19-24","continues","Romans 9:14-18"],
+            ["Romans 9:25-29","continues","Romans 9:19-24"],
+            ["Romans 9:30-33","continues","Romans 9:25-29"],
+            ["Romans 10:1-4","continues","Romans 9:30-33"],
+            ["Romans 10:5-13","continues","Romans 10:1-4"],
+            ["Romans 10:14-17","continues","Romans 10:5-13"],
+            ["Romans 10:18-21","continues","Romans 10:14-17"],
+            ["Romans 11:1-6","continues","Romans 10:18-21"],
+            ["Romans 11:7-10","continues","Romans 11:1-6"],
+            ["Romans 11:11-15","continues","Romans 11:7-10"],
+            ["Romans 11:16-24","continues","Romans 11:11-15"],
+            ["Romans 11:25-32","continues","Romans 11:16-24"],
+            ["Romans 11:33-36","continues","Romans 11:25-32"],
+            ["Romans 12:3-8","continues","Romans 12:1-2"],
+            ["Romans 12:9-13","continues","Romans 12:3-8"],
+            ["Romans 12:14-16","continues","Romans 12:9-13"],
+            ["Romans 12:17-21","continues","Romans 12:14-16"],
+            ["Romans 13:8-10","continues","Romans 13:1-7"],
+            ["Romans 13:11-14","continues","Romans 13:8-10"],
+            ["Romans 14:5-9","continues","Romans 14:1-4"],
+            ["Romans 14:10-13","continues","Romans 14:5-9"],
+            ["Romans 14:14-18","continues","Romans 14:10-13"],
+            ["Romans 14:19-23","continues","Romans 14:14-18"],
+            ["Romans 15:1-6","continues","Romans 14:19-23"],
+            ["Romans 15:7-13","continues","Romans 15:1-6"],
+            ["Romans 15:22-29","continues","Romans 15:14-21"],
+            ["Romans 15:30-33","continues","Romans 15:22-29"],
+            ["Romans 16:3-5","continues","Romans 16:1-2"],
+            ["Romans 16:6-10","continues","Romans 16:3-5"],
+            ["Romans 16:11-13","continues","Romans 16:6-10"],
+            ["Romans 16:14-16","continues","Romans 16:11-13"],
+            ["Romans 16:17-20","continues","Romans 16:14-16"],
+            ["Romans 16:21-24","continues","Romans 16:17-20"],
+            ["Romans 16:25-27","continues","Romans 16:21-24"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
