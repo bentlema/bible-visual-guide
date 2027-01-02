@@ -11,6 +11,26 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_letter_messengers_and_uncertain_names(self):
+        def cast(book, span):
+            rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
+            row, = [line for line in rows if line.startswith(span + " ")]
+            return set(row.split(" | ")[0].split()[1:])
+        paul = "PaulOfTarsusAc21"
+        timothy = "TimothyOfLystraAc53"
+        for ref in ("2:25-30", "4:14-20"):
+            self.assertEqual(cast("philippians", ref), {paul, "EpaphroditusMessengerFromPhp0"})
+        self.assertEqual(cast("philippians", "2:19-24"), {paul, timothy})
+        for ref in ("1:3-8", "4:12-14"):
+            self.assertIn("EpaphrasOfColosseCol0", cast("colossians", ref))
+            self.assertNotIn("EpaphroditusMessengerFromPhp0", cast("colossians", ref))
+        self.assertEqual(cast("colossians", "4:7-9"), {"TychicusOfAsiaAc87", "OnesimusCommendedToCol1"})
+        self.assertEqual(cast("colossians", "4:10-11"),
+                         {"AristarchusOfThessalonicaAc81", "JesusCalledJustusCol2"})
+        for book, ref in (("1-thessalonians", "1:1-1"), ("2-thessalonians", "1:1-2")):
+            self.assertEqual(cast(book, ref), {paul, timothy})
+        self.assertEqual(cast("2-thessalonians", "2:6-12"), {"-"})
+
     def test_galatia_pillars_and_ephesus_messenger(self):
         def casts(book):
             rows = (review.HERE / (book + ".txt")).read_text(encoding="utf8").splitlines()
@@ -2101,6 +2121,85 @@ class CanonTests(unittest.TestCase):
             ["Ephesians 4:29-32","recalls","Ephesians 1:13-14"],
             ["Ephesians 5:8-14","parallel","Romans 13:11-14"],
             ["Ephesians 6:18-20","parallel","Colossians 4:2-6"],
+        ):
+            self.assertIn(expected, links)
+        for expected in (
+            ["Philippians 1:3-11","continues","Philippians 1:1-2"],
+            ["Philippians 1:12-18","continues","Philippians 1:3-11"],
+            ["Philippians 1:19-26","continues","Philippians 1:12-18"],
+            ["Philippians 1:27-30","continues","Philippians 1:19-26"],
+            ["Philippians 2:1-4","continues","Philippians 1:27-30"],
+            ["Philippians 2:5-11","continues","Philippians 2:1-4"],
+            ["Philippians 2:12-18","continues","Philippians 2:5-11"],
+            ["Philippians 2:19-24","continues","Philippians 2:12-18"],
+            ["Philippians 2:25-30","continues","Philippians 2:19-24"],
+            ["Philippians 3:4-11","continues","Philippians 3:1-3"],
+            ["Philippians 3:12-16","continues","Philippians 3:4-11"],
+            ["Philippians 3:17-21","continues","Philippians 3:12-16"],
+            ["Philippians 4:1-3","continues","Philippians 3:17-21"],
+            ["Philippians 4:4-7","continues","Philippians 4:1-3"],
+            ["Philippians 4:8-9","continues","Philippians 4:4-7"],
+            ["Philippians 4:14-20","continues","Philippians 4:10-13"],
+            ["Philippians 4:21-23","continues","Philippians 4:14-20"],
+            ["Colossians 1:3-8","continues","Colossians 1:1-2"],
+            ["Colossians 1:9-14","continues","Colossians 1:3-8"],
+            ["Colossians 1:15-20","continues","Colossians 1:9-14"],
+            ["Colossians 1:21-23","continues","Colossians 1:15-20"],
+            ["Colossians 1:24-29","continues","Colossians 1:21-23"],
+            ["Colossians 2:1-5","continues","Colossians 1:24-29"],
+            ["Colossians 2:6-10","continues","Colossians 2:1-5"],
+            ["Colossians 2:11-15","continues","Colossians 2:6-10"],
+            ["Colossians 2:16-19","continues","Colossians 2:11-15"],
+            ["Colossians 2:20-23","continues","Colossians 2:16-19"],
+            ["Colossians 3:1-4","continues","Colossians 2:20-23"],
+            ["Colossians 3:5-11","continues","Colossians 3:1-4"],
+            ["Colossians 3:12-17","continues","Colossians 3:5-11"],
+            ["Colossians 3:22-25","continues","Colossians 3:18-21"],
+            ["Colossians 4:1-1","continues","Colossians 3:22-25"],
+            ["Colossians 4:2-6","continues","Colossians 4:1-1"],
+            ["Colossians 4:10-11","continues","Colossians 4:7-9"],
+            ["Colossians 4:12-14","continues","Colossians 4:10-11"],
+            ["Colossians 4:15-16","continues","Colossians 4:12-14"],
+            ["Colossians 4:17-18","continues","Colossians 4:15-16"],
+            ["1 Thessalonians 1:2-5","continues","1 Thessalonians 1:1-1"],
+            ["1 Thessalonians 1:6-10","continues","1 Thessalonians 1:2-5"],
+            ["1 Thessalonians 2:1-4","continues","1 Thessalonians 1:6-10"],
+            ["1 Thessalonians 2:5-8","continues","1 Thessalonians 2:1-4"],
+            ["1 Thessalonians 2:9-12","continues","1 Thessalonians 2:5-8"],
+            ["1 Thessalonians 2:13-16","continues","1 Thessalonians 2:9-12"],
+            ["1 Thessalonians 2:17-20","continues","1 Thessalonians 2:13-16"],
+            ["1 Thessalonians 4:9-12","continues","1 Thessalonians 4:1-8"],
+            ["1 Thessalonians 5:1-3","continues","1 Thessalonians 4:13-18"],
+            ["1 Thessalonians 5:4-11","continues","1 Thessalonians 5:1-3"],
+            ["1 Thessalonians 5:12-15","continues","1 Thessalonians 5:4-11"],
+            ["1 Thessalonians 5:16-22","continues","1 Thessalonians 5:12-15"],
+            ["1 Thessalonians 5:23-28","continues","1 Thessalonians 5:16-22"],
+            ["2 Thessalonians 1:3-5","continues","2 Thessalonians 1:1-2"],
+            ["2 Thessalonians 1:6-10","continues","2 Thessalonians 1:3-5"],
+            ["2 Thessalonians 1:11-12","continues","2 Thessalonians 1:6-10"],
+            ["2 Thessalonians 2:3-5","continues","2 Thessalonians 2:1-2"],
+            ["2 Thessalonians 2:6-12","continues","2 Thessalonians 2:3-5"],
+            ["2 Thessalonians 2:13-17","continues","2 Thessalonians 2:6-12"],
+            ["2 Thessalonians 3:1-5","continues","2 Thessalonians 2:13-17"],
+            ["Philippians 1:1-2","parallel","Colossians 1:1-2"],
+            ["Philippians 2:19-24","parallel","1 Corinthians 4:14-17"],
+            ["Philippians 3:4-11","parallel","2 Corinthians 11:22-29"],
+            ["Philippians 3:12-16","parallel","1 Corinthians 9:24-27"],
+            ["Philippians 3:17-21","parallel","1 Corinthians 15:50-58"],
+            ["Colossians 1:9-14","parallel","Ephesians 1:7-12"],
+            ["Colossians 1:15-20","parallel","Ephesians 1:15-23"],
+            ["Colossians 1:24-29","parallel","Ephesians 3:1-6"],
+            ["Colossians 2:11-15","parallel","Romans 6:1-11"],
+            ["Colossians 2:16-19","parallel","Romans 14:5-9"],
+            ["Colossians 3:5-11","parallel","Ephesians 4:17-24"],
+            ["Colossians 4:17-18","parallel","1 Corinthians 16:21-24"],
+            ["1 Thessalonians 4:9-12","parallel","2 Thessalonians 3:11-13"],
+            ["2 Thessalonians 1:3-5","parallel","1 Thessalonians 1:2-5"],
+            ["2 Thessalonians 2:1-2","parallel","1 Thessalonians 4:13-18"],
+            ["2 Thessalonians 2:1-2","parallel","1 Thessalonians 5:1-3"],
+            ["2 Thessalonians 3:16-18","parallel","Colossians 4:17-18"],
+            ["Colossians 4:12-14","recalls","Colossians 1:3-8"],
+            ["1 Thessalonians 3:1-5","route","Acts 17:10-15"],
         ):
             self.assertIn(expected, links)
         esther = ["Esther 1:1-4","Esther 1:5-8","Esther 1:9-12","Esther 1:13-20","Esther 1:21-22","Esther 2:1-4","Esther 2:5-7","Esther 2:8-11","Esther 2:12-14","Esther 2:15-18","Esther 2:19-23","Esther 3:1-6","Esther 3:7-11","Esther 3:12-15","Esther 4:1-4","Esther 4:5-9","Esther 4:10-14","Esther 4:15-17","Esther 5:1-5","Esther 5:6-8","Esther 5:9-14","Esther 6:1-3","Esther 6:4-9","Esther 6:10-11","Esther 6:12-14","Esther 7:1-6","Esther 7:7-8","Esther 7:9-10","Esther 8:1-2","Esther 8:3-8","Esther 8:9-14","Esther 8:15-17","Esther 9:1-5","Esther 9:6-10","Esther 9:11-15","Esther 9:16-19","Esther 9:20-28","Esther 9:29-32","Esther 10:1-3"]
