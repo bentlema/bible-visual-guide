@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Trace Elihu’s replies in Job 32–37 · January 1, 2027
+
+Reviewed 165 verses in 19 sections. Added nine relationships and 40 scene links. Only Barachel receives a direct paternal link to Elihu. Ram is kindred. Keep Elihu’s charges distinct from Job’s own words. All 214 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 38. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace the accusations, wisdom poem and closing oath in Job 22–31 · January 1, 2027
 
 Reviewed 239 verses in 30 sections. Verified 759 verses in order across 96 sections through Job 31. Added five relationships and 63 scene links for 3,674 relationships and 4,692 links across 3,048 sections. All 213 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 32. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
