@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Ecclesiastes 5–8 · Vows, possessions and the limits of human judgment · January 1, 2027
+
+Reviewed 78 verses across fourteen sections and added 32 reading links and one provisional labourer study. Verified 160 verses through Ecclesiastes 8, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Ecclesiastes 9. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Ecclesiastes 1–4 · The royal voice, appointed times and companionship · January 1, 2027
 
 Reviewed 82 verses across sixteen sections and added 32 reading links. Verified verse order, unique pairs, new targets and unchanged cast. Local Python execution unavailable while offline. Continue at Ecclesiastes 5. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

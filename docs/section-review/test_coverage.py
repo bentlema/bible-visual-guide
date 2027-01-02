@@ -11,6 +11,14 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_ecclesiastes_vows_enjoyment_and_judgment(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for source, target in (("5:1-7", "Deuteronomy 23:15-25"),
+                               ("6:1-6", "Ecclesiastes 5:18-20"),
+                               ("7:15-22", "1 Kings 8:41-53"),
+                               ("8:10-14", "Ecclesiastes 7:15-22")):
+            self.assertIn(["Ecclesiastes " + source, "parallel", target], links)
+
     def test_ecclesiastes_royal_comparison_and_mortality(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for target in ("1 Kings 3:5-15", "1 Kings 11:40-43"):

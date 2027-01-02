@@ -25,4 +25,27 @@ Read all 18, 26, 22 and 16 verses respectively. Solomon is a strong candidate fo
 | 4:9–12 | The companions have no specified kinship. The cord is a comparison. |
 | 4:13–16 | Keep the antecedents in verses 14–15 open. No named dynasty, succession or parentage is inferred. |
 
-Verified 82 verses across 16 sections through Ecclesiastes 4. Next review Ecclesiastes 5. Formal inventory intake remains at 2 Samuel 1.
+Verified 82 verses across 16 sections through Ecclesiastes 4.
+
+## Ecclesiastes 5–8 · Vows, possessions and the limits of human judgment
+
+Read all 20, 12, 29 and 17 verses respectively. Retain the Preacher’s first-person observations and the questions about what follows a life. The labourer in 5:12 receives a representative portrait study. His circumstances give no basis to identify him with the person alone in 4:8.
+
+| Section | Decision |
+|---|---|
+| 5:1–7 | Leave the angel unnamed and the vow’s content unspecified. |
+| 5:8–12 | Preserve the labourer’s rest whether he ate little or much. The passage gives no named officials. |
+| 5:13–17 | No particular investment or cause of loss is supplied. |
+| 5:18–20 | Prepare for the reversal in 6:2. |
+| 6:1–6 | Keep the hypothetical family size and lifespan out of the genealogy. Leave the untimely birth in the reading. |
+| 6:7–12 | Preserve the questions about the wise, the fool and the poor. |
+| 7:1–6 | Keep the lesson with those who visit the mourners. |
+| 7:7–14 | Preserve the additional claim that wisdom gives life. |
+| 7:15–22 | Verse 20 includes the speaker and listener in the warning about sin. The servant is unnamed. |
+| 7:23–29 | Keep the limited search and the final statement about humankind distinct. No named woman is identified. |
+| 8:1–5 | Neither the king nor the person receiving counsel is named. |
+| 8:6–9 | Keep the KJV spirit in verse 8. No messenger or second ruler is supplied. |
+| 8:10–14 | Keep the speaker’s assurance beside the injustice he reports. |
+| 8:15–17 | Leave the sleepless person unnamed and the work of God beyond the observer’s grasp. |
+
+Verified 160 verses across 30 sections through Ecclesiastes 8. Next review Ecclesiastes 9. Formal inventory intake remains at 2 Samuel 1.
