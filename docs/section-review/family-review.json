@@ -5110,7 +5110,69 @@
     "ChrJahdiel": "1-chronicles/jahdiel",
     "ChrEtam": "1-chronicles/etam",
     "MichaelJeshishai": "1-chronicles/michael-son-of-jeshishai",
-    "IshiSeir": "1-chronicles/ishi-father-of-the-four-captains"
+    "IshiSeir": "1-chronicles/ishi-father-of-the-four-captains",
+    "ChrAbishua1Chronicles64": "1-chronicles/abishua-1-chronicles-6-4",
+    "ChrBukki1Chronicles65": "1-chronicles/bukki-1-chronicles-6-5",
+    "ChrUzzi1Chronicles65": "1-chronicles/uzzi-1-chronicles-6-5",
+    "ChrZerahiah1Chronicles66": "1-chronicles/zerahiah-1-chronicles-6-6",
+    "ChrMeraioth1Chronicles66": "1-chronicles/meraioth-1-chronicles-6-6",
+    "ChrAmariah1Chronicles67": "1-chronicles/amariah-1-chronicles-6-7",
+    "Chr2SamuelAhitub2Samuel817": "2-samuel/ahitub-2-samuel-8-17",
+    "ChrAzariah1Chronicles69": "1-chronicles/azariah-1-chronicles-6-9",
+    "ChrJohanan1Chronicles69": "1-chronicles/johanan-1-chronicles-6-9",
+    "ChrAzariahSonOfJohanan": "1-chronicles/azariah-son-of-johanan",
+    "ChrAmariah1Chronicles611": "1-chronicles/amariah-1-chronicles-6-11",
+    "ChrAhitub1Chronicles611": "1-chronicles/ahitub-1-chronicles-6-11",
+    "ChrZadok1Chronicles612": "1-chronicles/zadok-1-chronicles-6-12",
+    "ChrShallum1Chronicles612": "1-chronicles/shallum-1-chronicles-6-12",
+    "ChrHilkiah1Chronicles613": "1-chronicles/hilkiah-1-chronicles-6-13",
+    "ChrAzariah1Chronicles613": "1-chronicles/azariah-1-chronicles-6-13",
+    "ChrJehozadakFatherOfJeshua": "1-chronicles/jehozadak-father-of-jeshua",
+    "ChrJahath1Chronicles620": "1-chronicles/jahath-1-chronicles-6-20",
+    "ChrZimmah1Chronicles620": "1-chronicles/zimmah-1-chronicles-6-20",
+    "ChrJoah1Chronicles621": "1-chronicles/joah-1-chronicles-6-21",
+    "ChrIddo1Chronicles621": "1-chronicles/iddo-1-chronicles-6-21",
+    "ChrZerah1Chronicles621": "1-chronicles/zerah-1-chronicles-6-21",
+    "ChrJeaterai": "1-chronicles/jeaterai",
+    "ChrElkanah1Chronicles623": "1-chronicles/elkanah-1-chronicles-6-23",
+    "ChrEbiasaph": "1-chronicles/ebiasaph",
+    "ChrAssir1Chronicles623": "1-chronicles/assir-1-chronicles-6-23",
+    "ChrTahath1Chronicles624": "1-chronicles/tahath-1-chronicles-6-24",
+    "ChrUriel": "1-chronicles/uriel",
+    "ChrUzziah1Chronicles624": "1-chronicles/uzziah-1-chronicles-6-24",
+    "ChrShaul1Chronicles624": "1-chronicles/shaul-1-chronicles-6-24",
+    "ChrElkanah1Chronicles625": "1-chronicles/elkanah-1-chronicles-6-25",
+    "ChrAhimoth": "1-chronicles/ahimoth",
+    "ChrElkanah1Chronicles626": "1-chronicles/elkanah-1-chronicles-6-26",
+    "ChrLibni1Chronicles629": "1-chronicles/libni-1-chronicles-6-29",
+    "ChrShimei1Chronicles629": "1-chronicles/shimei-1-chronicles-6-29",
+    "ChrUzza1Chronicles629": "1-chronicles/uzza-1-chronicles-6-29",
+    "ChrShimea1Chronicles630": "1-chronicles/shimea-1-chronicles-6-30",
+    "ChrHaggiah": "1-chronicles/haggiah",
+    "ChrAsaiah1Chronicles630": "1-chronicles/asaiah-1-chronicles-6-30",
+    "ChrMahath1Chronicles635": "1-chronicles/mahath-1-chronicles-6-35",
+    "ChrJahath1Chronicles643": "1-chronicles/jahath-1-chronicles-6-43",
+    "ChrShimei1Chronicles642": "1-chronicles/shimei-1-chronicles-6-42",
+    "ChrZimmah1Chronicles642": "1-chronicles/zimmah-1-chronicles-6-42",
+    "ChrEthan1Chronicles642": "1-chronicles/ethan-1-chronicles-6-42",
+    "ChrAdaiah1Chronicles641": "1-chronicles/adaiah-1-chronicles-6-41",
+    "ChrZerah1Chronicles641": "1-chronicles/zerah-1-chronicles-6-41",
+    "ChrEthni": "1-chronicles/ethni",
+    "ChrMalchiah1Chronicles640": "1-chronicles/malchiah-1-chronicles-6-40",
+    "ChrBaaseiah": "1-chronicles/baaseiah",
+    "ChrMichael1Chronicles640": "1-chronicles/michael-1-chronicles-6-40",
+    "ChrShimea1Chronicles639": "1-chronicles/shimea-1-chronicles-6-39",
+    "ChrBerachiah": "1-chronicles/berachiah",
+    "ChrMahli1Chronicles647": "1-chronicles/mahli-1-chronicles-6-47",
+    "ChrShamer": "1-chronicles/shamer",
+    "ChrBani1Chronicles646": "1-chronicles/bani-1-chronicles-6-46",
+    "ChrAmzi1Chronicles646": "1-chronicles/amzi-1-chronicles-6-46",
+    "ChrHilkiah1Chronicles645": "1-chronicles/hilkiah-1-chronicles-6-45",
+    "ChrAmaziah1Chronicles645": "1-chronicles/amaziah-1-chronicles-6-45",
+    "ChrHashabiah1Chronicles645": "1-chronicles/hashabiah-1-chronicles-6-45",
+    "ChrMalluch1Chronicles644": "1-chronicles/malluch-1-chronicles-6-44",
+    "ChrAbdi1Chronicles644": "1-chronicles/abdi-1-chronicles-6-44",
+    "ChrKishi": "1-chronicles/kishi"
   },
   "columns": [
     "subject",
@@ -14250,6 +14312,450 @@
       "sibling_of",
       "ChrUzziel1Chronicles442",
       "1 Chronicles 4:42"
+    ],
+    [
+      "Phinehas",
+      "parent_of",
+      "ChrAbishua1Chronicles64",
+      "1 Chronicles 6:4-7"
+    ],
+    [
+      "ChrAbishua1Chronicles64",
+      "parent_of",
+      "ChrBukki1Chronicles65",
+      "1 Chronicles 6:4-7"
+    ],
+    [
+      "ChrBukki1Chronicles65",
+      "parent_of",
+      "ChrUzzi1Chronicles65",
+      "1 Chronicles 6:4-7"
+    ],
+    [
+      "ChrUzzi1Chronicles65",
+      "parent_of",
+      "ChrZerahiah1Chronicles66",
+      "1 Chronicles 6:4-7"
+    ],
+    [
+      "ChrZerahiah1Chronicles66",
+      "parent_of",
+      "ChrMeraioth1Chronicles66",
+      "1 Chronicles 6:4-7"
+    ],
+    [
+      "ChrMeraioth1Chronicles66",
+      "parent_of",
+      "ChrAmariah1Chronicles67",
+      "1 Chronicles 6:4-7"
+    ],
+    [
+      "ChrAmariah1Chronicles67",
+      "parent_of",
+      "Chr2SamuelAhitub2Samuel817",
+      "1 Chronicles 6:4-7"
+    ],
+    [
+      "Ahimaaz",
+      "parent_of",
+      "ChrAzariah1Chronicles69",
+      "1 Chronicles 6:9-14"
+    ],
+    [
+      "ChrAzariah1Chronicles69",
+      "parent_of",
+      "ChrJohanan1Chronicles69",
+      "1 Chronicles 6:9-14"
+    ],
+    [
+      "ChrJohanan1Chronicles69",
+      "parent_of",
+      "ChrAzariahSonOfJohanan",
+      "1 Chronicles 6:9-14"
+    ],
+    [
+      "ChrAzariahSonOfJohanan",
+      "parent_of",
+      "ChrAmariah1Chronicles611",
+      "1 Chronicles 6:9-14"
+    ],
+    [
+      "ChrAmariah1Chronicles611",
+      "parent_of",
+      "ChrAhitub1Chronicles611",
+      "1 Chronicles 6:9-14"
+    ],
+    [
+      "ChrAhitub1Chronicles611",
+      "parent_of",
+      "ChrZadok1Chronicles612",
+      "1 Chronicles 6:9-14"
+    ],
+    [
+      "ChrZadok1Chronicles612",
+      "parent_of",
+      "ChrShallum1Chronicles612",
+      "1 Chronicles 6:9-14"
+    ],
+    [
+      "ChrShallum1Chronicles612",
+      "parent_of",
+      "ChrHilkiah1Chronicles613",
+      "1 Chronicles 6:9-14"
+    ],
+    [
+      "ChrHilkiah1Chronicles613",
+      "parent_of",
+      "ChrAzariah1Chronicles613",
+      "1 Chronicles 6:9-14"
+    ],
+    [
+      "ChrAzariah1Chronicles613",
+      "parent_of",
+      "SeraiahPriest",
+      "1 Chronicles 6:9-14"
+    ],
+    [
+      "SeraiahPriest",
+      "parent_of",
+      "ChrJehozadakFatherOfJeshua",
+      "1 Chronicles 6:9-14"
+    ],
+    [
+      "ChrJehozadakFatherOfJeshua",
+      "exiled_under",
+      "Nebuchadnezzar",
+      "1 Chronicles 6:15"
+    ],
+    [
+      "ExodusLibniRoster",
+      "parent_of",
+      "ChrJahath1Chronicles620",
+      "1 Chronicles 6:20-21"
+    ],
+    [
+      "ChrJahath1Chronicles620",
+      "parent_of",
+      "ChrZimmah1Chronicles620",
+      "1 Chronicles 6:20-21"
+    ],
+    [
+      "ChrZimmah1Chronicles620",
+      "parent_of",
+      "ChrJoah1Chronicles621",
+      "1 Chronicles 6:20-21"
+    ],
+    [
+      "ChrJoah1Chronicles621",
+      "parent_of",
+      "ChrIddo1Chronicles621",
+      "1 Chronicles 6:20-21"
+    ],
+    [
+      "ChrIddo1Chronicles621",
+      "parent_of",
+      "ChrZerah1Chronicles621",
+      "1 Chronicles 6:20-21"
+    ],
+    [
+      "ChrZerah1Chronicles621",
+      "parent_of",
+      "ChrJeaterai",
+      "1 Chronicles 6:20-21"
+    ],
+    [
+      "ChrElkanah1Chronicles623",
+      "named_father_of",
+      "ChrEbiasaph",
+      "1 Chronicles 6:23-24"
+    ],
+    [
+      "ChrEbiasaph",
+      "parent_of",
+      "ChrAssir1Chronicles623",
+      "1 Chronicles 6:23-24"
+    ],
+    [
+      "ChrAssir1Chronicles623",
+      "parent_of",
+      "ChrTahath1Chronicles624",
+      "1 Chronicles 6:23-24"
+    ],
+    [
+      "ChrTahath1Chronicles624",
+      "parent_of",
+      "ChrUriel",
+      "1 Chronicles 6:23-24"
+    ],
+    [
+      "ChrUriel",
+      "parent_of",
+      "ChrUzziah1Chronicles624",
+      "1 Chronicles 6:23-24"
+    ],
+    [
+      "ChrUzziah1Chronicles624",
+      "parent_of",
+      "ChrShaul1Chronicles624",
+      "1 Chronicles 6:23-24"
+    ],
+    [
+      "ChrElkanah1Chronicles625",
+      "parent_of",
+      "AmasaiLevi",
+      "1 Chronicles 6:25"
+    ],
+    [
+      "ChrElkanah1Chronicles625",
+      "parent_of",
+      "ChrAhimoth",
+      "1 Chronicles 6:25"
+    ],
+    [
+      "ChrElkanah1Chronicles626",
+      "listed_with",
+      "ChrElkanah1Chronicles625",
+      "1 Chronicles 6:25-26"
+    ],
+    [
+      "ExodusMahaliRoster",
+      "parent_of",
+      "ChrLibni1Chronicles629",
+      "1 Chronicles 6:29-30"
+    ],
+    [
+      "ChrLibni1Chronicles629",
+      "parent_of",
+      "ChrShimei1Chronicles629",
+      "1 Chronicles 6:29-30"
+    ],
+    [
+      "ChrShimei1Chronicles629",
+      "parent_of",
+      "ChrUzza1Chronicles629",
+      "1 Chronicles 6:29-30"
+    ],
+    [
+      "ChrUzza1Chronicles629",
+      "parent_of",
+      "ChrShimea1Chronicles630",
+      "1 Chronicles 6:29-30"
+    ],
+    [
+      "ChrShimea1Chronicles630",
+      "parent_of",
+      "ChrHaggiah",
+      "1 Chronicles 6:29-30"
+    ],
+    [
+      "ChrHaggiah",
+      "parent_of",
+      "ChrAsaiah1Chronicles630",
+      "1 Chronicles 6:29-30"
+    ],
+    [
+      "David",
+      "appointed",
+      "HemanSinger",
+      "1 Chronicles 6:31-33"
+    ],
+    [
+      "Joel",
+      "parent_of",
+      "HemanSinger",
+      "1 Chronicles 6:33"
+    ],
+    [
+      "ChrMahath1Chronicles635",
+      "descended_from",
+      "KohathGeRoll",
+      "1 Chronicles 6:33-38"
+    ],
+    [
+      "GershonGeRoll",
+      "parent_of",
+      "ChrJahath1Chronicles643",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrJahath1Chronicles643",
+      "parent_of",
+      "ChrShimei1Chronicles642",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrShimei1Chronicles642",
+      "parent_of",
+      "ChrZimmah1Chronicles642",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrZimmah1Chronicles642",
+      "parent_of",
+      "ChrEthan1Chronicles642",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrEthan1Chronicles642",
+      "parent_of",
+      "ChrAdaiah1Chronicles641",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrAdaiah1Chronicles641",
+      "parent_of",
+      "ChrZerah1Chronicles641",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrZerah1Chronicles641",
+      "parent_of",
+      "ChrEthni",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrEthni",
+      "parent_of",
+      "ChrMalchiah1Chronicles640",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrMalchiah1Chronicles640",
+      "parent_of",
+      "ChrBaaseiah",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrBaaseiah",
+      "parent_of",
+      "ChrMichael1Chronicles640",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrMichael1Chronicles640",
+      "parent_of",
+      "ChrShimea1Chronicles639",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrShimea1Chronicles639",
+      "parent_of",
+      "ChrBerachiah",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ChrBerachiah",
+      "parent_of",
+      "AsaphSinger",
+      "1 Chronicles 6:39-43"
+    ],
+    [
+      "ExodusMushiRoster",
+      "parent_of",
+      "ChrMahli1Chronicles647",
+      "1 Chronicles 6:44-47"
+    ],
+    [
+      "ChrMahli1Chronicles647",
+      "parent_of",
+      "ChrShamer",
+      "1 Chronicles 6:44-47"
+    ],
+    [
+      "ChrShamer",
+      "parent_of",
+      "ChrBani1Chronicles646",
+      "1 Chronicles 6:44-47"
+    ],
+    [
+      "ChrBani1Chronicles646",
+      "parent_of",
+      "ChrAmzi1Chronicles646",
+      "1 Chronicles 6:44-47"
+    ],
+    [
+      "ChrAmzi1Chronicles646",
+      "parent_of",
+      "ChrHilkiah1Chronicles645",
+      "1 Chronicles 6:44-47"
+    ],
+    [
+      "ChrHilkiah1Chronicles645",
+      "parent_of",
+      "ChrAmaziah1Chronicles645",
+      "1 Chronicles 6:44-47"
+    ],
+    [
+      "ChrAmaziah1Chronicles645",
+      "parent_of",
+      "ChrHashabiah1Chronicles645",
+      "1 Chronicles 6:44-47"
+    ],
+    [
+      "ChrHashabiah1Chronicles645",
+      "parent_of",
+      "ChrMalluch1Chronicles644",
+      "1 Chronicles 6:44-47"
+    ],
+    [
+      "ChrMalluch1Chronicles644",
+      "parent_of",
+      "ChrAbdi1Chronicles644",
+      "1 Chronicles 6:44-47"
+    ],
+    [
+      "ChrAbdi1Chronicles644",
+      "parent_of",
+      "ChrKishi",
+      "1 Chronicles 6:44-47"
+    ],
+    [
+      "ChrKishi",
+      "parent_of",
+      "EthanSinger",
+      "1 Chronicles 6:44-47"
+    ],
+    [
+      "AsaphSinger",
+      "served_beside",
+      "HemanSinger",
+      "1 Chronicles 6:39"
+    ],
+    [
+      "EthanSinger",
+      "served_beside",
+      "HemanSinger",
+      "1 Chronicles 6:44"
+    ],
+    [
+      "AmasaiLevi",
+      "sibling_of",
+      "ChrAhimoth",
+      "1 Chronicles 6:25"
+    ],
+    [
+      "Chr2SamuelAhitub2Samuel817",
+      "parent_of",
+      "Zadok",
+      "1 Chronicles 6:8"
+    ],
+    [
+      "Korah",
+      "named_father_of",
+      "ChrEbiasaph",
+      "1 Chronicles 6:37"
+    ],
+    [
+      "David",
+      "appointed",
+      "AsaphSinger",
+      "1 Chronicles 6:31-39"
+    ],
+    [
+      "David",
+      "appointed",
+      "EthanSinger",
+      "1 Chronicles 6:31-44"
     ]
   ],
   "scene_reviews": {

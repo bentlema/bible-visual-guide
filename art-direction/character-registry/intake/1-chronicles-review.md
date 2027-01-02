@@ -68,4 +68,19 @@ Read all 26 verses.
 | 18–22 | Preserve 44,760 men of war. The account distinguishes 50,000 camels, 250,000 sheep, 2,000 asses and 100,000 people. Leave the named opponents collective and keep the appeal to God central. |
 | 23–26 | Keep the seven heads of the half tribe separate from the earlier Gadite household. Retain Pul and Tilgathpilneser as written without resolving the identity question from the singular verb. Keep Hara in this destination list. |
 
-Next review 1 Chronicles 6, beginning with the Levites and priestly line.
+## Chapter 6 · Priests, singers and cities
+
+Read all 81 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–15 | Compare Exodus 6:16–25 and Ezra 7:1–5 without imposing the shorter list on the longer. Distinguish the Zadok who fathered Ahimaaz from the one who fathered Shallum. Keep the Azariahs of verses 9, 10 and 13 separate. The office notice in verse 10 names the temple Solomon built without dating the priest to Solomon’s reign. |
+| 16–30 | Keep Gershom for Levi’s son here and Gershon in verse 1. Preserve Amminadab in verse 22 beside Izhar in verse 38. Keep both Assir positions. Record Elkanah in verse 23 and Korah in verse 37 as separate source readings for Ebiasaph without computing direct ancestry from either. Compare Exodus 6:24. Keep Vashni in verse 28 alongside Joel in 1 Samuel 8:2. |
+| 31–38 | The service starts after the ark rests and continues through the change from tent to temple. Heman is son of Joel son of Shemuel. Keep the repeated Elkanah positions and do not resolve the shorter list by overwriting names. |
+| 39–47 | Asaph stands to Heman’s right and the Merarites to his left. Preserve service alongside each other. The lines reach Gershom, Kohath and Merari respectively for Asaph, Heman and Ethan. Do not infer shared parents from “brother” in this setting. |
+| 48–53 | Keep general Levite service distinct from the altar duties of Aaron’s house. The abbreviated register ends with Ahimaaz. It repeats the first line without creating an additional Zadok. |
+| 54–60 | Compare Joshua 21:4,11–13,19. Hebron and its suburbs go to Aaron’s family. Caleb receives the fields and villages. Preserve eleven city names alongside the stated thirteen. |
+| 61–70 | Compare Joshua 21:5–7,26. Preserve the stated ten for the remaining Kohathites and eight names in verses 67–70. Do not import omitted map labels from the parallel. |
+| 71–81 | Distinguish the two Kedesh locations. Compare Joshua 21:33,40. Thirteen cities are named for Gershom. Ten are named here for Merari against twelve stated in verse 63. The names of ancestors label families rather than contemporary participants. |
+
+Next review 1 Chronicles 7, beginning with Issachar and the household counts.
