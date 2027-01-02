@@ -44,4 +44,22 @@ Read all 27, 23, 35 and 27 verses respectively. Use the existing young man, woma
 | 7:10–20 | The householder is a reported participant. The narrator does not see his departure or return. |
 | 7:21–27 | The comparisons describe peril. Leave the young man’s eventual fate unresolved. |
 
-Verified 202 verses across 24 sections through Proverbs 7. Next review Proverbs 8. Formal inventory intake remains at 2 Samuel 1.
+Verified 202 verses across 24 sections through Proverbs 7.
+
+## Proverbs 8–9 · Wisdom and the two invitations
+
+Read all 36 and 18 verses respectively. In 9:4 and 9:16 the opening “Whoso is simple, let him turn in hither” is identical. Repeat the framing as each invitation begins. The first speaker offers her own bread and mingled wine. The second commends stolen waters and secrecy. Preserve the teaching on correction between them.
+
+**Optional study for the foolish woman (9:13–16).** One fully clothed adult woman with a broad oval face, brown eyes, dark curls beneath a russet linen wrap and a muted green wool mantle. Head and shoulders at eye level. Face the camera squarely with direct gaze, a slight smirk, a closed mouth and no visible teeth. Rich watercolor with fine engraved pen lines on warm ivory paper. No lettering or props. Physical details are artistic choices. Convey the warning through the words and outcome of the invitation. Keep this literary study outside genealogy and automatic rendering.
+
+| Section | Decision |
+|---|---|
+| 8:1–11 | Reuse the public voice from 1:20–33. Compare the price of wisdom in Job 28. |
+| 8:12–21 | Keep the rulers unnamed. Prudence supplies no household relationship. |
+| 8:22–31 | Preserve the KJV wording possessed and brought forth in the reading. Assign no birth record or additional divine portrait. |
+| 8:32–36 | Daily watching supplies no specific hour. |
+| 9:1–6 | Show the maidens as messengers. Keep the number seven attached to the pillars alone. |
+| 9:7–12 | Preserve the intervening teaching and compare the beginning of knowledge in 1:7. |
+| 9:13–18 | The final warning belongs to the narrator. Leave the guests unnamed and preserve the distinction from the woman in chapter 7. |
+
+Verified 256 verses across 31 sections through Proverbs 9. Next review Proverbs 10. Formal inventory intake remains at 2 Samuel 1.

@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Review Proverbs 8–9 · Wisdom and the two invitations · January 1, 2027
+
+Reviewed 54 verses across seven sections and added 18 reading links and one optional portrait study. Verified 256 verses through Proverbs 9, new link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 10. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Proverbs 4–7 · Instruction across generations and the view from the casement · January 1, 2027
 
 Reviewed 112 verses in 14 sections and added 26 reading links and three evidenced relationships. Verified all 202 verses through Proverbs 7, link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 8. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
