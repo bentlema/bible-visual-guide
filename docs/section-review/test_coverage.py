@@ -11,6 +11,15 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_job_restoration(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, r, b) for a, r, b, _ in data["links"]}
+        for daughter in ("JemimaUz", "KeziaUz", "KerenUz"):
+            self.assertIn(("JobRestored", "parent_of", daughter), edges)
+            self.assertIn(("JobRestored", "gave_inheritance_to", daughter), edges)
+        self.assertEqual({b for a, r, b in edges if a == "JobAsh" and r == "prayed_for"},
+                         {"EliphazUz", "BildadUz", "ZopharUz"})
+
     def test_job_elihu(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, r, b) for a, r, b, _ in data["links"]}
