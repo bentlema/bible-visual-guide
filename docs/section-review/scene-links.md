@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,535 reviewed section anchors with 3,629 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,559 reviewed section anchors with 3,654 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -741,3 +741,7 @@ Follow 1 Kings 16:34 back to Joshua 6:26–27. Luke 4:23–30 now opens both the
 ## The vineyard, Ramothgilead and Elijah’s departure
 
 Use the recalls from 2 Kings 9 to compare Jehu’s account with the vineyard and Jezebel judgments. Compare the two royal interviews and the battle with 2 Chronicles 18. Follow the northern succession to 2 Kings 1 and Elisha’s service to 2 Kings 2 on separate paths. Luke 9:51–56 recalls the fire during the confrontation with the captains.
+
+## Elisha and the two households
+
+The Shunammite’s return in 2 Kings 8:1–6 recalls the restoration of her son in 4:32–37. The widow’s oil remains a separate household account. Luke 4:23–30 leads to Naaman at the Jordan alongside the widow of Zarephath in 1 Kings. The closing market scene at Samaria links directly to the officer’s objection in 2 Kings 7:1–2.

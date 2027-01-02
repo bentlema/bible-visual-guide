@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Follow Elisha from the Moab campaign to Samaria in 2 Kings 3–7 · January 1, 2027
+
+Reviewed 151 verses and revised 25 drafts. Added 62 proposed relationships (774 total) and 25 reader links (3,654 across 2,559 anchors). Keep the siege testimony outside confirmed descent. All 163 local coverage and portrait audit tests passed. The snapshot matches 637 drafts. Continue at 2 Kings 8. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Complete the 1 Kings reading and trace the transition to 2 Kings · January 1, 2027
 
 Reviewed 125 verses in 1 Kings 21–22 and 2 Kings 1–2. Revised 22 drafts and added 43 proposed relationships (712 total) and 33 reader links (3,629 across 2,535 anchors). Keep Jehoram of Israel distinct from Jehoram of Judah. All 162 local coverage and portrait audit tests passed. The snapshot matches 637 drafts. Continue at 2 Kings 3. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

@@ -11,6 +11,23 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_elisha_households_and_siege(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        for son in ("OilSon", "OilOther"):
+            self.assertIn(("OilWidow", "parent_of", son), edges)
+            self.assertIn((son, "assisted", "OilWidow"), edges)
+            self.assertNotIn(("KingsTheHusbandOfTheWidowWithTheOil", "parent_of", son), edges)
+        for parent in ("ShunemWoman", "ShunemHusband"):
+            self.assertIn((parent, "parent_of", "ShunemBoy"), edges)
+        self.assertIn(("Elisha", "restored_to_life", "ShunemBoy"), edges)
+        self.assertIn(("Gehazi", "deceived", "Naaman"), edges)
+        self.assertIn(("SiegeMother", "reported_parent_of", "KingsTheFirstMothersSonInTheSiegeAccount"), edges)
+        self.assertNotIn(("SiegeMother", "parent_of", "KingsTheFirstMothersSonInTheSiegeAccount"), edges)
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["Luke 4:23-30", "recalls", "2 Kings 5:8-14"], links)
+        self.assertIn(["2 Kings 8:1-6", "recalls", "2 Kings 4:32-37"], links)
+
     def test_kings_transition_and_mantle(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
