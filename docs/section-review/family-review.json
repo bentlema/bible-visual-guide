@@ -6521,7 +6521,15 @@
     "Wallmelatiah7": "nehemiah/melatiah",
     "Walljadon7": "nehemiah/jadon",
     "WallBenjamin23": "nehemiah/benjamin-nehemiah-3-23",
-    "WallHashub23": "nehemiah/hashub-nehemiah-3-23"
+    "WallHashub23": "nehemiah/hashub-nehemiah-3-23",
+    "DelaiahTrap": "nehemiah/delaiah-nehemiah-6-10",
+    "MehetabeelN": "nehemiah/mehetabeel",
+    "NoadiahProphet": "nehemiah/noadiah-nehemiah-6-14",
+    "ShechaniahDaughterN": "nehemiah/the-daughter-of-shechaniah-connected-by-marriage-to-tobiah",
+    "ShechaniahInLaw": "nehemiah/shechaniah-nehemiah-6-18",
+    "ArahN": "nehemiah/arah-nehemiah-6-18",
+    "JohananTobiah": "nehemiah/johanan-nehemiah-6-18",
+    "MeshullamDaughterN": "nehemiah/the-daughter-of-meshullam-who-married-johanan"
   },
   "columns": [
     "subject",
@@ -25933,6 +25941,126 @@
       "worked_with",
       "WallHanun30",
       "Nehemiah 3:30"
+    ],
+    [
+      "SanballatN",
+      "conspired_with",
+      "TobiahN",
+      "Nehemiah 4:7-8"
+    ],
+    [
+      "SanballatN",
+      "sent_messengers_to",
+      "NehemiahGov",
+      "Nehemiah 6:2-4"
+    ],
+    [
+      "GeshemN",
+      "sent_messengers_to",
+      "NehemiahGov",
+      "Nehemiah 6:2-4"
+    ],
+    [
+      "NehemiahGov",
+      "sent_messengers_to",
+      "SanballatN",
+      "Nehemiah 6:3"
+    ],
+    [
+      "NehemiahGov",
+      "sent_messengers_to",
+      "GeshemN",
+      "Nehemiah 6:3"
+    ],
+    [
+      "SanballatN",
+      "sent",
+      "LetterBearerN",
+      "Nehemiah 6:5"
+    ],
+    [
+      "SanballatN",
+      "sent_letter_to",
+      "NehemiahGov",
+      "Nehemiah 6:5-7"
+    ],
+    [
+      "MehetabeelN",
+      "parent_of",
+      "DelaiahTrap",
+      "Nehemiah 6:10"
+    ],
+    [
+      "DelaiahTrap",
+      "parent_of",
+      "ShemaiahTrap",
+      "Nehemiah 6:10"
+    ],
+    [
+      "ShemaiahTrap",
+      "addressed",
+      "NehemiahGov",
+      "Nehemiah 6:10"
+    ],
+    [
+      "TobiahN",
+      "hired",
+      "ShemaiahTrap",
+      "Nehemiah 6:12"
+    ],
+    [
+      "SanballatN",
+      "hired",
+      "ShemaiahTrap",
+      "Nehemiah 6:12"
+    ],
+    [
+      "NoadiahProphet",
+      "opposed",
+      "NehemiahGov",
+      "Nehemiah 6:14"
+    ],
+    [
+      "ArahN",
+      "parent_of",
+      "ShechaniahInLaw",
+      "Nehemiah 6:18"
+    ],
+    [
+      "ShechaniahInLaw",
+      "parent_of",
+      "ShechaniahDaughterN",
+      "Nehemiah 6:18"
+    ],
+    [
+      "TobiahN",
+      "spouse_of",
+      "ShechaniahDaughterN",
+      "Nehemiah 6:18"
+    ],
+    [
+      "TobiahN",
+      "parent_of",
+      "JohananTobiah",
+      "Nehemiah 6:18"
+    ],
+    [
+      "MeshullamBuilder",
+      "parent_of",
+      "MeshullamDaughterN",
+      "Nehemiah 6:18"
+    ],
+    [
+      "JohananTobiah",
+      "spouse_of",
+      "MeshullamDaughterN",
+      "Nehemiah 6:18"
+    ],
+    [
+      "TobiahN",
+      "sent_letter_to",
+      "NehemiahGov",
+      "Nehemiah 6:19"
     ]
   ],
   "scene_reviews": {
