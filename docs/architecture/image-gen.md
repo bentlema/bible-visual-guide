@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Complete the Job scene review through chapter 42 · January 1, 2027
+
+Reviewed the final 146 verses in 21 sections. All 1,070 verses match the KJV sequence across 136 sections. Added 12 relationships and 36 scene links, including Job’s intercession and the daughters’ inheritance. All 215 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Trace Elihu’s replies in Job 32–37 · January 1, 2027
 
 Reviewed 165 verses in 19 sections. Added nine relationships and 40 scene links. Only Barachel receives a direct paternal link to Elihu. Ram is kindred. Keep Elihu’s charges distinct from Job’s own words. All 214 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 38. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

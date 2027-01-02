@@ -30282,6 +30282,78 @@
       "addressed",
       "ZopharUz",
       "Job 32:6-14"
+    ],
+    [
+      "JobRestored",
+      "parent_of",
+      "JemimaUz",
+      "Job 42:13-15"
+    ],
+    [
+      "JobRestored",
+      "gave_inheritance_to",
+      "JemimaUz",
+      "Job 42:15"
+    ],
+    [
+      "JemimaUz",
+      "sibling_of",
+      "KeziaUz",
+      "Job 42:13-15"
+    ],
+    [
+      "JemimaUz",
+      "sibling_of",
+      "KerenUz",
+      "Job 42:13-15"
+    ],
+    [
+      "JobRestored",
+      "parent_of",
+      "KeziaUz",
+      "Job 42:13-15"
+    ],
+    [
+      "JobRestored",
+      "gave_inheritance_to",
+      "KeziaUz",
+      "Job 42:15"
+    ],
+    [
+      "KeziaUz",
+      "sibling_of",
+      "KerenUz",
+      "Job 42:13-15"
+    ],
+    [
+      "JobRestored",
+      "parent_of",
+      "KerenUz",
+      "Job 42:13-15"
+    ],
+    [
+      "JobRestored",
+      "gave_inheritance_to",
+      "KerenUz",
+      "Job 42:15"
+    ],
+    [
+      "JobAsh",
+      "prayed_for",
+      "EliphazUz",
+      "Job 42:7-10"
+    ],
+    [
+      "JobAsh",
+      "prayed_for",
+      "BildadUz",
+      "Job 42:7-10"
+    ],
+    [
+      "JobAsh",
+      "prayed_for",
+      "ZopharUz",
+      "Job 42:7-10"
     ]
   ],
   "scene_reviews": {

@@ -378,4 +378,62 @@ Read all 24 verses.
 | 14–20 | Questions about clouds anticipate chapter 38. Preserve the looking glass as a comparison. |
 | 21–24 | End with Elihu. The LORD answers Job in 38:1. |
 
-Verified all 924 verses through chapter 37 in 115 sections. Next review Job 38 and the answer from the whirlwind.
+Verified all 924 verses through chapter 37 in 115 sections.
+
+## Chapter 38 · The answer from the whirlwind
+
+Read all 41 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–11 | The LORD answers Job. Keep the voice distinct from Elihu. Echo the unanswered demand in 31:35. The sea receives the swaddling imagery. |
+| 12–21 | Dawn and the seal illustrate the questions. Job does not tour the gates of death. |
+| 22–30 | Keep the wilderness uninhabited as the tender herb appears. |
+| 31–38 | Retain the KJV celestial names. Leave the identification of Mazzaroth open. Compare 9:9. |
+| 39–41 | The shift to feeding lions and ravens begins the animal sequence. |
+
+## Chapter 39 · Wild creatures and the horse
+
+Read all 30 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Separate the departing young from the free wild ass. Compare the figure in 24:5. |
+| 9–12 | Retain unicorn and defer species selection. The farm tasks are questions. |
+| 13–18 | Distinguish peacock plumage from the exposed ostrich eggs. |
+| 19–25 | Follow the horse through the sounds of battle without identifying an army. |
+| 26–30 | Southward flight belongs to the hawk and the crag to the eagle. |
+
+## Chapter 40 · A brief reply
+
+Read all 24 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Change speakers at verse 3. Keep the hand at the mouth distinct from the repentance of chapter 42. |
+| 6–14 | Compare 38:3. The invitation to subdue the proud remains a challenge. |
+| 15–24 | Preserve behemoth, its diet, habitat and comparisons. Leave species open. Jordan in verse 23 does not locate Job’s home. |
+
+## Chapter 41 · Leviathan
+
+Read all 34 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–11 | No successful capture or covenant. Follow the argument to ownership in verse 11. |
+| 12–24 | Keep the creature’s KJV name and the fire imagery. Defer anatomical reconstruction. |
+| 25–34 | Weapons fail. The white wake and final reference to pride close the speech. Compare 40:11–12. |
+
+## Chapter 42 · Prayer and the later household
+
+Read all 17 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Compare 38:2–3 and 40:7 with Job’s answer. Keep the hearing and seeing testimony in his voice. |
+| 7–9 | Eliphaz receives the address. Verse 9 names the three who comply. Link Job’s prayer across verses 7–10 to those three alone. |
+| 10–12 | Compare the estrangement in 19:13–14. Against 1:3 the four holdings double to 14,000 sheep, 6,000 camels, 1,000 yoke of oxen and 1,000 she asses. |
+| 13–15 | Seven sons and three daughters. Link the sisters to each other and their father. Record inheritance among their brothers with no inferred shares, named mother or continuity with the earlier children. |
+| 16–17 | The 140 years follow the restoration. Total lifespan remains unspecified. Compare 5:26 and 29:18. |
+
+Verified all 1,070 verses in 136 sections across 42 chapters against the KJV text. Continue at Psalm 1. Formal inventory intake remains at 2 Samuel 1.

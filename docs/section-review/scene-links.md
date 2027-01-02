@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,067 reviewed section anchors with 4,732 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,081 reviewed section anchors with 4,768 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -927,3 +927,7 @@ Compare Eliphaz’s charges with Job’s account of service at the gate and his 
 ## Job 32–37
 
 Follow Elihu’s account of Job’s protest back to chapters 10, 13 and 19. Compare 34:9 with 21:14–16 as a parallel because Job there reports the wicked’s words. The weather questions lead into chapter 38 with a change of speaker.
+
+## Job 38–42
+
+Trace the repeated challenge in 38:3 and 40:7 to Job’s response in 42:3–4. Compare the estranged relatives of 19:13–14 with the meal in 42:11. Distinguish the later household from the earlier losses. The closing years invite comparison with Job’s former expectations in 29:18.
