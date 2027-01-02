@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Finish the 2 Samuel editorial reading through chapter 24 · January 1, 2027
+
+Reviewed the final 137 verses, revised 14 scene drafts and added 59 proposed links (445 total). Keep the two Mephibosheths distinct and preserve source-specific warrior and census readings. All 70 local tests passed. The snapshot matches 637 drafts. Continue the editorial reading at 1 Kings 1. The formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+A consistent DynamoDB read of the 29 replacements returned all 29 owner-attested revision decisions and zero v002 jobs or attempts, with no unprocessed keys. The paired IAM and regional Terraform plans remain outstanding. Separately, the four checks on [Titus graph PR 259](https://github.com/bentlema/terraform/pull/259) still show failure. Keep those changes out of the live graph pending validation.
+
 ## Trace the warning and return in 2 Samuel 17–20 · January 1, 2027
 
 Reviewed 131 verses and revised 12 scene drafts. Added 63 proposed links (386 total). Preserve the differing paternal descriptions in 2 Samuel 17:25 and 1 Chronicles 2:17. Leave Chimham’s parentage open. All 69 local tests passed, with 637 cast matches in the portrait snapshot. Continue at 2 Samuel 21. No deployments, approvals or paid renders.

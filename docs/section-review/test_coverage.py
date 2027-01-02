@@ -11,6 +11,19 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_samuel_muster_and_oath(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertIn(("David", "spared", "MephJonathan"), edges)
+        self.assertNotIn(("David", "spared", "MephRizpah"), edges)
+        for father, child in (("BarzillaiMeholathite", "Adriel"), ("MusterDodo", "EleazarWarrior"),
+                              ("DodoBethlehem", "ElhananBethlehem"), ("Jaareoregim", "ElhananGob"),
+                              ("Ahithophel", "MusterEliam2Samuel2334")):
+            self.assertIn((father, "parent_of", child), edges)
+        for a, b in (("MusterDodo", "DodoBethlehem"), ("Barzillai", "BarzillaiMeholathite"),
+                     ("MusterEliam2Samuel2334", "EliamFather"), ("Benaiah", "MusterBenaiah2Samuel2330")):
+            self.assertNotEqual(data["people"][a], data["people"][b])
+
     def test_warning_and_return(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
