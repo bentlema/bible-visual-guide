@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Proverbs 10–12 · Paired sayings about work, speech and justice · January 1, 2027
+
+Reviewed 91 verses in twelve sections, added 28 reading links and drafted one representative portrait prompt. Verified 347 verses through Proverbs 12, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 13. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Proverbs 8–9 · Wisdom and the two invitations · January 1, 2027
 
 Reviewed 54 verses across seven sections and added 18 reading links and one optional portrait study. Verified 256 verses through Proverbs 9, new link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 10. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
