@@ -11,6 +11,16 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_song_complete_links_and_keeper(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        linked = {ref for a, _, b in links for ref in (a, b)}
+        for row in (review.HERE / "song-of-solomon.txt").read_text(encoding="utf8").splitlines():
+            self.assertIn("Song of Solomon " + row.split()[0], linked)
+        self.assertIn(["Song of Solomon 5:1-1", "continues", "Song of Solomon 4:12-16"], links)
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertNotEqual(data["people"]["TenantSong"], data["people"]["KeeperSong"])
+        self.assertIn(["TenantSong", "leased_vineyard_from", "Solomon", "Song of Solomon 8:11"], data["links"])
+
     def test_song_roles_and_maternal_evidence(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         self.assertNotEqual(data["people"]["KeeperSong"], data["people"]["Shulamite"])

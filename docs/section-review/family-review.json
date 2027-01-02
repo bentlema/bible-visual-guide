@@ -4856,6 +4856,16 @@
       ],
       "decision": "Provisional speaker study for the vineyard passage. The maternal relationship is explicit. Hold any match to the Shulamite or other speaking parts for review before casting. No automatic rendering.",
       "prompt": "One fully clothed adult woman with a dark sun-browned complexion, dark brown eyes and black curls tucked into a plain linen head covering. Earth-red mantle over a high-necked cream tunic. Head and shoulders at eye level. Face the camera squarely with direct gaze, a gentle smile, a closed mouth and no visible teeth. Rich watercolor and fine engraved pen lines on warm ivory. No text or props. Adult age, hairstyle, eyes and dress are artistic choices."
+    },
+    {
+      "id": "song-of-solomon/keeper-at-baalhamon",
+      "name": "One of the keepers at Baalhamon",
+      "stage": "adult",
+      "evidence": [
+        "Song of Solomon 8:11"
+      ],
+      "decision": "A representative of the keepers to whom Solomon let the vineyard. Leave the keeper distinct from the first-person vineyard voices and other unnamed companions. No automatic casting or rendering.",
+      "prompt": "One fully clothed adult man with warm brown skin, dark eyes, short wavy hair and a close beard. A plain flax head wrap and faded indigo tunic under an ochre wool mantle. Head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, relaxed brows, a closed mouth and no visible teeth. Rich watercolor and fine engraved pen lines on warm ivory paper. No props or lettering. Age, appearance and clothing are artistic choices."
     }
   ],
   "people": {
@@ -8364,7 +8374,8 @@
     "QueenPsalm45": "psalms/queen-45",
     "GuidePsalm55": "psalms/guide-55",
     "CopyistPr": "proverbs/one-of-hezekiahs-copyists",
-    "KeeperSong": "song-of-solomon/vineyard-keeper-voice-1"
+    "KeeperSong": "song-of-solomon/vineyard-keeper-voice-1",
+    "TenantSong": "song-of-solomon/keeper-at-baalhamon"
   },
   "columns": [
     "subject",
@@ -30746,6 +30757,12 @@
       "crowned",
       "Solomon",
       "Song of Solomon 3:11"
+    ],
+    [
+      "TenantSong",
+      "leased_vineyard_from",
+      "Solomon",
+      "Song of Solomon 8:11"
     ]
   ],
   "scene_reviews": {
