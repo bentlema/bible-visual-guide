@@ -4665,6 +4665,16 @@
       ],
       "decision": "Treasury office identifies this role. No patronymic links this man to a builder or earlier register entry.",
       "prompt": "A mature man with a broad brow, a close brown beard, silver temples and a warm ochre mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "job/jobs-father",
+      "name": "Job’s unnamed father",
+      "stage": "adult",
+      "evidence": [
+        "Job 15:10"
+      ],
+      "decision": "Eliphaz compares ages without naming Job’s father or placing him at the debate. Retain as a family study outside the speaking cast.",
+      "prompt": "A mature man with deep brown eyes, a wide brow, dark curls touched with grey and a short full beard. A muted ochre mantle over an undyed linen tunic. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -8163,7 +8173,8 @@
     "AbihailEsther": "esther/abihail-esther-2-15",
     "EstherMother": "esther/the-mother-of-esther",
     "HammedathaE": "esther/hammedatha",
-    "MotherUz": "job/jobs-mother"
+    "MotherUz": "job/jobs-mother",
+    "FatherUz": "job/jobs-father"
   },
   "columns": [
     "subject",
@@ -30131,6 +30142,60 @@
       "addressed",
       "ZopharUz",
       "Job 13:1-12"
+    ],
+    [
+      "FatherUz",
+      "parent_of",
+      "JobUz",
+      "Job 15:10"
+    ],
+    [
+      "EliphazUz",
+      "answered",
+      "JobAsh",
+      "Job 15:1-6"
+    ],
+    [
+      "BildadUz",
+      "answered",
+      "JobAsh",
+      "Job 18:1-4"
+    ],
+    [
+      "ZopharUz",
+      "answered",
+      "JobAsh",
+      "Job 20:1-3"
+    ],
+    [
+      "JobAsh",
+      "called_to",
+      "ServantUz",
+      "Job 19:16"
+    ],
+    [
+      "JobAsh",
+      "entreated",
+      "WifeUz",
+      "Job 19:17"
+    ],
+    [
+      "JobAsh",
+      "requested_pity_from",
+      "EliphazUz",
+      "Job 19:21"
+    ],
+    [
+      "JobAsh",
+      "requested_pity_from",
+      "BildadUz",
+      "Job 19:21"
+    ],
+    [
+      "JobAsh",
+      "requested_pity_from",
+      "ZopharUz",
+      "Job 19:21"
     ]
   ],
   "scene_reviews": {

@@ -11,6 +11,18 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_job_second_round(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertIn(["FatherUz", "parent_of", "JobUz", "Job 15:10"], data["links"])
+        self.assertFalse(any(r == "parent_of" and v.startswith("Job 17:")
+                             for _, r, _, v in data["links"]))
+        self.assertEqual({"EliphazUz", "BildadUz", "ZopharUz"},
+                         {b for a, r, b, v in data["links"]
+                          if a == "JobAsh" and r == "requested_pity_from" and v == "Job 19:21"})
+        paths = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for source in ("19:1-12", "21:17-26"):
+            self.assertIn(["Job " + source, "parallel", "Job 18:5-14"], paths)
+
     def test_job_first_round(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         friends = {"EliphazUz", "BildadUz", "ZopharUz"}

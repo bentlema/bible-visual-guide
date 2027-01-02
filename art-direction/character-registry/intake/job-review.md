@@ -145,4 +145,74 @@ Read all 22 verses.
 | 13–17 | Retain the question, waiting and anticipated answer together. Compare 19:25–27 without replacing the question with the later declaration. |
 | 18–22 | Erosion closes the argument. The sons in verse 21 belong to the general example and receive no links to Job's household. |
 
-Next review Job 15 and the second round of speeches.
+## Chapter 15 · Eliphaz answers again
+
+Read all 35 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–16 | Verse 10 supplies a reference to Job’s father without a name, precise age or indication of his presence. Keep the provisional portrait outside the debate. Compare the purity question with 4:17. |
+| 17–24 | Eliphaz appeals to personal observation and inherited teaching. Do not identify his example of an oppressor with Job. |
+| 25–35 | The ruined houses, grapes and blossom illustrate the speaker’s argument. The final birth language describes deceit. |
+
+## Chapter 16 · Comfort and testimony
+
+Read all 22 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Address all three companions. The exchange of places is hypothetical. Compare the original intention to comfort in 2:11. |
+| 6–17 | Keep the archers in Job’s imagery. His claim about prayer answers the charge in 15:4. |
+| 18–22 | Compare the witness on high and desired advocate with the absent daysman in 9:33. Leave the witness without a separate portrait. |
+
+## Chapter 17 · Job asks for a pledge
+
+Read all 16 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–10 | The request for surety supplies no named guarantor. Retain the challenge to the companions at the close. |
+| 11–16 | Corruption and the worm take family titles in the lament. No genealogical links arise from verse 14. |
+
+## Chapter 18 · Bildad’s warning
+
+Read all 21 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Compare the rock in verse 4 with 14:18. Keep the challenge a question. |
+| 5–14 | The walker enters a net by his own feet. Preserve the distinction from Job’s description of being surrounded in 19:6. Leave the king of terrors in speech. |
+| 15–21 | The loss of descendants belongs to Bildad’s example. Do not use the faces of Job’s children. |
+
+## Chapter 19 · Job’s plea and declaration
+
+Read all 29 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–12 | Preserve ten reproaches as Job’s wording without inventing ten separate encounters. Compare the uprooted tree with the budding tree in 14:7–9. |
+| 13–22 | Keep the unanswered servant apart from the four survivors. Record the entreaty to Job’s wife. Verse 17 does not identify particular children. The repeated appeal for pity addresses the friends. |
+| 23–29 | The inscription is a wish. Keep the KJV declaration of the living redeemer and Job’s expectation of seeing God in his own flesh in the reading. The closing warning turns back to the listeners. |
+
+## Chapter 20 · Zophar’s reply
+
+Read all 29 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–11 | Zophar describes brief triumph. Compare Job’s question about longevity in 21:7. |
+| 12–22 | Sweetness turning to poison illustrates oppression and restitution. Keep the dispossessed household anonymous. |
+| 23–29 | The judgment belongs to Zophar’s argument. Do not replay the opening losses as proof of guilt. |
+
+## Chapter 21 · Job challenges the pattern
+
+Read all 34 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Job asks to be heard before the others mock. Do not stage their compliance as an event. |
+| 7–16 | Job describes prosperous people rejecting God and distances himself from their counsel. Keep the children and herds within the example. |
+| 17–26 | The candle echoes 18:5–6. Preserve the contrast between ease and bitterness before the shared end in dust. |
+| 27–34 | The appeal to travellers supplies no named visitors. Close with the question of false comfort, echoing 16:2. |
+
+Verified all 520 verses through chapter 21 in 66 sections. Next review Job 22 and Eliphaz’s third speech.
