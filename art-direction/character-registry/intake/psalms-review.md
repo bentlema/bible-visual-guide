@@ -308,4 +308,52 @@ Read all 13 verses.
 
 **Identity question.** Psalm 41:9 gives no personal name. John 13:18 explicitly invokes the bread and lifted heel. Follow the quotation into the Gospel while retaining a provisional anonymous friend in the psalm. Avoid assigning Judas or another named figure to the earlier scene. The prompt remains an unrendered study.
 
-Verified all 616 verses in 124 sections through Psalm 41. Next review Psalm 42. Formal inventory intake remains at 2 Samuel 1.
+Verified all 616 verses in 124 sections through Psalm 41.
+
+## Psalms 42–43 · The repeated question
+
+Read all 11 and 5 verses respectively. Psalms 42 and 44–49 say “for the sons of Korah” in their headings. Numbers 26:11 records the survival of Korah’s children and 2 Chronicles 20:19 describes Korhites praising the LORD. These parallels supply context without naming individual singers or assigning direct parentage.
+
+| Section | Decision |
+|---|---|
+| 42:1–5 | The holiday gathering is remembered. The first refrain ends with help from his countenance. |
+| 42:6–11 | Keep Jordan, the Hermonites and Mizar in the recollection. Verse 11 changes the ending to the health of my countenance and my God. |
+| 43:1–5 | Compare verse 2 with 42:9 and verse 5 with both refrains. Preserve the KJV difference between “hope thou” and “hope”. Leave the psalm separate and unattributed. |
+
+## Psalms 44–45 · A people’s appeal and a royal song
+
+Read all 26 and 17 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 44:1–8 | Compare Joshua 24:12 on the bow and sword. The fathers pass down the account without naming individual witnesses. |
+| 44:9–16 | Preserve the turn from victory to humiliation. Leave the defeat undated. |
+| 44:17–26 | Keep the appeal to the searcher of hearts. Romans 8:36 quotes verse 22 in its own setting of suffering. |
+| 45:1–9 | Hebrews 1:8–9 addresses the Son with the throne and anointing language of verses 6–7. Record the queen at the king’s right hand in verse 9. Keep both portrait studies provisional without assigning an earthly dynasty. |
+| 45:10–17 | Distinguish the gift from Tyre, the procession and the future princes. Leave open whether the queen and the daughter in the procession should share one portrait. Avoid adding a third portrait or a named line of descent from these titles alone. |
+
+## Psalms 46–48 · Refuge, kingship and Zion
+
+Read all 11, 9 and 14 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 46:1–3 | The upheaval is conditional. No disaster date follows. |
+| 46:4–7 | Keep the river distinct from the roaring sea. The city remains steady as kingdoms move. |
+| 46:8–11 | Verse 11 repeats verse 7 after the weapons are destroyed and the call to stillness is heard. |
+| 47:1–4 | Jacob belongs to the language of inheritance. No new appearance by the patriarch. |
+| 47:5–9 | Preserve the trumpet and assembly. The God of Abraham reference supplies no additional participant. |
+| 48:1–8 | Keep the kings unnamed and the ships separate from the city view. The text does not place the ships at Zion. |
+| 48:9–14 | The walk and count support testimony to another generation. Leave the number of towers open. |
+
+## Psalm 49 · Wealth and redemption
+
+Read all 20 verses.
+
+| Section | Decision |
+|---|---|
+| 1–4 | The invitation crosses rank and wealth. Keep the harp with the speaker. |
+| 5–12 | The brother illustrates the limits of a human ransom. Compare accumulated wealth in 39:6. No named sibling relationship. |
+| 13–20 | Verse 15 answers the inability to redeem in verse 7. Preserve the added qualification about understanding in verse 20 compared with verse 12. |
+
+Verified all 729 verses in 142 sections through Psalm 49. Next review Psalm 50. Formal inventory intake remains at 2 Samuel 1.

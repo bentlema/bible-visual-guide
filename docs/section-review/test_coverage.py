@@ -11,6 +11,14 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalms_korah_and_royal_roles(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for section in ("1-5", "6-11"):
+            self.assertIn(["Psalms 43:1-5", "parallel", "Psalms 42:" + section], links)
+        self.assertIn(["Hebrews 1:5-14", "recalls", "Psalms 45:1-9"], links)
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertIn(["QueenPsalm45", "stood_at_right_hand_of", "KingPsalm45", "Psalms 45:9"], data["links"])
+
     def test_psalm_39_and_41_roles(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         self.assertIn(["DavidPsalm", "directed_psalm_to", "JeduthunC", "Psalms 39:1"], data["links"])
