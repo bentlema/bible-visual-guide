@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Open Psalms Book V and review Psalms 107–113 · January 1, 2027
+
+Reviewed 123 verses in 18 sections. Added 34 scene links and one provisional anonymous portrait study. Verified 1,883 verses through Psalm 113, new link targets, duplicate pairs and unchanged cast tokens against retained KJV and GitHub data. The offline executor prevented local Python tests. GitHub validation pending. Continue at Psalm 114. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Complete Psalms Book IV and trace the histories in Psalms 105–106 · January 1, 2027
 
 Reviewed 93 verses in 11 sections. Added 47 scene links and retained the existing character and age assignments. Verified 1,760 verses through Psalm 106, new link targets, duplicate pairs and unchanged cast tokens with retained KJV and GitHub data. The offline executor prevented local Python tests. GitHub validation pending. Continue at Psalm 107. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
