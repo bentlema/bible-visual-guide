@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,634 reviewed section anchors with 3,802 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,648 reviewed section anchors with 3,828 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -769,3 +769,7 @@ Compare accession and later temple repairs by age. Follow the private reading to
 ## The last two chapters of 2 Kings
 
 Follow the surrender in chapter 24 to the later release, and distinguish both from the final siege. The Jeremiah parallels preserve different dates, measurements and counts. The genealogy in 1 Chronicles 3:15 supports the uncle relationship in 2 Kings 24:17. Do not merge the next verse’s Zedekiah by name alone.
+
+## Opening genealogies of 1 Chronicles
+
+Compare the compressed lines with Genesis 5, 10, 11, 25 and 36. The Edomite sequence records succession. Follow David’s family to Samuel and compare Zerubbabel’s patronymic across Chronicles, Ezra and Haggai. Reading links do not resolve the two father references.
