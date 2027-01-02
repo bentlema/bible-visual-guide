@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Align stage studies with frontal portrait standards while preserving age and sight · January 1, 2027
+
+Revised 204 editorial prompts. Across the 229 proposals, 213 now specify direct gaze and a square frontal pose, including the previous 24 corrections. Twelve newborn and infant studies retain supported heads and natural resting expressions. Captive Samson, aged Isaac and older Ahijah face forward without a forced sighted gaze. The concealed disciple remains a continuity study only. Keep upward glances, grief and speaking poses in the appropriate narrative scenes.
+
+Checked all 229 study texts against the pose categories and confirmed the only data differences were prompt strings. Added a Python regression test for CI because the executor is offline. These proposals remain separate from production portraits. No approval, deployment, spending or identity changes.
+
 ## Correct reference expressions in 24 conditional portrait studies · January 1, 2027
 
 All 35 missing frontal entries in the verified snapshot match the guidance register. Twelve remain lettering only. The 23 conditional studies and the Luke 11:14 comparison now specify direct frontal gaze, a closed mouth and a gentle smile or focused intensity. Removed parted lips from Abraham’s eldest servant, Joseph’s interpreter and the man who speaks after deliverance. Keep speech in the narrative scene. All identity and admission holds remain in force.
