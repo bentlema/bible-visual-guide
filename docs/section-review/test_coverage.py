@@ -11,6 +11,20 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_nehemiah_water_gate(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        def group(kind, ref):
+            return {a for a, r, b, v in data["links"]
+                    if r == kind and b == "EzraScribe" and v == ref}
+        right = group("stood_on_right_of", "Nehemiah 8:4")
+        left = group("stood_on_left_of", "Nehemiah 8:4")
+        teachers = group("taught_with", "Nehemiah 8:7-9")
+        self.assertEqual((6, 7, 13), (len(right), len(left), len(teachers)))
+        self.assertEqual(26, len(right | left | teachers))
+        self.assertIn("HilkiahPlatform", right)
+        self.assertNotIn("ChrHilkiah1Chronicles613", right)
+        self.assertNotEqual(data["people"]["MaaseiahPlatform"], data["people"]["MaaseiahTeacher"])
+
     def test_nehemiah_marriages_and_letters(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, r, b) for a, r, b, _ in data["links"]}

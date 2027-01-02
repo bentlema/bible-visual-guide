@@ -4367,5 +4367,21 @@
   ["Nehemiah 6:17-19", "recalls", "Nehemiah 3:28-32"],
   ["Nehemiah 7:1-4", "continues", "Nehemiah 6:15-16"],
   ["Nehemiah 13:4-9", "recalls", "Nehemiah 5:14-19"],
-  ["Nehemiah 13:4-9", "recalls", "Nehemiah 6:17-19"]
+  ["Nehemiah 13:4-9", "recalls", "Nehemiah 6:17-19"],
+  ["Nehemiah 7:5-7", "continues", "Nehemiah 7:1-4"],
+  ["Nehemiah 7:8-25", "continues", "Nehemiah 7:5-7"],
+  ["Nehemiah 7:26-38", "continues", "Nehemiah 7:8-25"],
+  ["Nehemiah 7:39-45", "continues", "Nehemiah 7:26-38"],
+  ["Nehemiah 7:46-60", "continues", "Nehemiah 7:39-45"],
+  ["Nehemiah 7:61-65", "continues", "Nehemiah 7:46-60"],
+  ["Nehemiah 7:66-69", "continues", "Nehemiah 7:61-65"],
+  ["Nehemiah 7:70-73", "continues", "Nehemiah 7:66-69"],
+  ["Nehemiah 8:1-6", "continues", "Nehemiah 7:70-73"],
+  ["Nehemiah 8:1-6", "recalls", "Ezra 7:7-10"],
+  ["Nehemiah 8:1-6", "recalls", "Nehemiah 3:22-27"],
+  ["Nehemiah 8:7-8", "continues", "Nehemiah 8:1-6"],
+  ["Nehemiah 8:9-12", "continues", "Nehemiah 8:7-8"],
+  ["Nehemiah 8:13-18", "continues", "Nehemiah 8:9-12"],
+  ["Nehemiah 8:13-18", "recalls", "Leviticus 23:33-44"],
+  ["Nehemiah 8:13-18", "parallel", "Ezra 3:4-7"]
 ]
