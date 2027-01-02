@@ -11,6 +11,17 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_isaiah_children_and_king_title(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        parents = {(a, b) for a, rel, b, _ in data["links"] if rel == "parent_of"}
+        for pair in (("Isaiah", "ShearIsa"), ("Isaiah", "MaherIsa"), ("ProphetessIsa", "MaherIsa")):
+            self.assertIn(pair, parents)
+        self.assertNotIn(("ProphetessIsa", "ShearIsa"), parents)
+        self.assertTrue(any(x["person"] == "KingOfBelaGeRoll" and x["action"] == "hold"
+                            and "Isaiah 6:5" in x["review"] for x in data["anchor_reviews"]))
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["Matthew 1:18-25", "recalls", "Isaiah 7:10-16"], links)
+
     def test_isaiah_opening_reigns_and_brothers(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         kings = {b for a, rel, b, ref in data["links"] if a == "Isaiah"

@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,642 reviewed section anchors with 5,980 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,653 reviewed section anchors with 6,004 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1087,3 +1087,7 @@ Follow the garden invitation directly into 5:1 and the daughters’ question int
 ## Isaiah 1–4
 
 Compare the opening reigns with 2 Chronicles 26–29. The nations in Isaiah 2:2–4 and Micah 4:1–3 turn weapons into tools. Joel 3:10 reverses the direction. Follow the vineyard charge into Isaiah 5 and compare the shelter over Zion with the cloud and fire in Exodus 13.
+
+## Isaiah 5–8
+
+Compare Uzziah’s death with 2 Chronicles 26:23 and the vision and commission with John 12:37–43. Read the Immanuel sign with Matthew 1 and distinguish the naming of Mahershalalhashbaz. The upper pool conduit appears again in Isaiah 36 in a different reign.
