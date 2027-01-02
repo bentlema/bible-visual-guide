@@ -3874,5 +3874,13 @@
   ["1 Chronicles 8:14-28", "continues", "1 Chronicles 8:8-13"],
   ["1 Chronicles 8:29-34", "parallel", "1 Samuel 9:1-10"],
   ["1 Chronicles 8:35-40", "continues", "1 Chronicles 8:29-34"],
-  ["1 Chronicles 8:35-40", "parallel", "1 Chronicles 9:35-44"]
+  ["1 Chronicles 8:35-40", "parallel", "1 Chronicles 9:35-44"],
+  ["1 Chronicles 9:1-9", "parallel", "Nehemiah 11:3-9"],
+  ["1 Chronicles 9:10-16", "parallel", "Nehemiah 11:10-14"],
+  ["1 Chronicles 9:10-16", "parallel", "Nehemiah 11:15-19"],
+  ["1 Chronicles 9:17-27", "parallel", "Nehemiah 11:15-19"],
+  ["1 Chronicles 9:10-16", "continues", "1 Chronicles 9:1-9"],
+  ["1 Chronicles 9:17-27", "continues", "1 Chronicles 9:10-16"],
+  ["1 Chronicles 9:28-34", "continues", "1 Chronicles 9:17-27"],
+  ["1 Chronicles 9:28-34", "recalls", "1 Chronicles 6:31-38"]
 ]

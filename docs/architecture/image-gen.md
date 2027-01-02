@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Preserve Pashur and Micah in the Jerusalem genealogies · January 1, 2027
+
+Reviewed all 44 verses of 1 Chronicles 9 and revised five drafts. Added 82 proposed relationships (2,283 total), two studies (234 total) and eight reader links (3,884 across 2,694 anchors). Malchijah to Jeroham and Zichri to Mattaniah each skip a named generation. [Dashboard PR 260](https://github.com/bentlema/terraform/pull/260) corrects both. Terraform checks failed and the relationship retry failed. Cause unconfirmed. Graph and endpoint checks passed here. Local Python validation unavailable. Continue at 1 Chronicles 10. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review the tribal registers and Benjaminite households in 1 Chronicles 7–8 · January 1, 2027
 
 Reviewed 80 verses in eleven sections and revised seven drafts. Added 605 proposed relationships including 436 sibling pairs (2,201 links total) and 18 reader links (3,876 across 2,687 anchors). Kept the repeated Jerimoth, Tahath and Zebadiah positions distinct. Checked graph references, uniqueness, parent cycles and new reader endpoints. Local Python validation unavailable at submission. Continue at 1 Chronicles 9. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
