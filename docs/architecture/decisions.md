@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Review Hezekiah’s siege through Josiah’s covenant in 2 Chronicles 32–34 · January 1, 2027
+
+Reviewed 91 verses in 15 sections. Added 19 scene links and 13 relationships for 4,217 links across 2,841 sections and 2,972 relationships. Compared the Assyrian campaign with Kings and Isaiah and retained the Abdon and Achbor identity hold. All 195 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 35. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Hezekiah’s cleansing, Passover and distributions in 2 Chronicles 29–31 · January 1, 2027
 
 Reviewed 84 verses in 13 sections. Added 14 scene links, 49 relationships and six comparison studies for 4,198 links across 2,839 sections, 2,959 relationships and 272 studies. Preserved generation holds and checked the ten overseers under both supervisors. All 194 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 32. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
