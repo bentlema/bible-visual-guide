@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace Amaziah through Ahaz in 2 Chronicles 25–28 · January 1, 2027
+
+Reviewed 87 verses in 17 sections. Added 15 scene links and 21 relationships for 4,184 links across 2,839 sections and 2,910 relationships. Checked the two Joash lines and the four Ephraimite leaders. All 193 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 29. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Judah’s succession and Joash in 2 Chronicles 21–24 · January 1, 2027
 
 Reviewed 80 verses in 16 sections. Added 22 scene links, 31 relationships and one comparison study for totals of 4,169 links across 2,837 sections, 2,889 relationships and 266 studies. Preserved the accession age conflict and the Shimrith and Shomer readings. All 192 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 25. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

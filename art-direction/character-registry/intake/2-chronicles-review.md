@@ -272,4 +272,49 @@ Read all 27 verses alongside 2 Kings 12.
 | 17–22 | Zechariah is Jehoiada’s son. Record Joash’s command without assuming an identification with other slain prophets of the same name. |
 | 23–27 | Contrast Joash’s burial with Jehoiada’s. Compare Zabad with Jozachar through Shimeath and the conspiracy. Record Shimrith the Moabitess as the reported parent of Jehozabad alongside Shomer in 2 Kings 12:21. Do not infer two parents or a second face from the variant. |
 
-Next review 2 Chronicles 25, comparing Amaziah’s reign with 2 Kings 14.
+## Chapter 25 · Amaziah
+
+Read all 28 verses against 2 Kings 14.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Link the spared children to Deuteronomy 24:16 and the judgment to the murder of Joash of Judah. |
+| 5–10 | Keep the hired Ephraimites separate from Judah and Benjamin. The messenger promises no specific repayment date. |
+| 11–13 | Distinguish the two groups of ten thousand from the three thousand struck by the dismissed soldiers. |
+| 14–16 | The prophet questioning the imported gods is unnamed. Keep identity with the earlier messenger open. |
+| 17–24 | The northern Joash is son of Jehoahaz and grandson of Jehu. Amaziah’s father is Joash of Judah. Retain Jehoahaz in verse 23 alongside Ahaziah in 2 Kings 14:13. Do not connect the two paternal lines. The thistle’s marriage proposal is figurative. Keep the Obededom household identification on hold. |
+| 25–28 | The fifteen years are measured from the northern king’s death. Preserve the city of Judah wording in verse 28. |
+
+## Chapter 26 · Uzziah
+
+Read all 23 verses alongside 2 Kings 14:21–22 and 15:1–7.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Father, accession at sixteen, 52 years and the maternal notice support the Uzziah and Azariah comparison. Retain Jecoliah alongside Jecholiah. |
+| 6–10 | Separate the Philistine breaches, Jerusalem towers and agricultural work. Ammonite gifts belong to this reign. |
+| 11–15 | Jeiel and Maaseiah serve under Hananiah. No precise mechanical design is given for the engines. |
+| 16–21 | Keep Azariah the chief priest distinct from the king named Azariah in Kings. The eighty priests accompany him. Jotham administers the household before succession. |
+| 22–23 | Isaiah records the reign. Preserve the burial field without assuming a particular tomb. |
+
+## Chapter 27 · Jotham
+
+Read all nine verses alongside 2 Kings 15:32–38.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Keep Jerushah alongside Jerusha daughter of Zadok. The high gate work does not imply entry into the temple. |
+| 5–9 | The payment in each of three years is 100 talents of silver and 10,000 measures each of wheat and barley. The Ammonite king remains unnamed. |
+
+## Chapter 28 · Ahaz
+
+Read all 27 verses alongside 2 Kings 16.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Keep the Syrian and northern campaigns distinct. Separate Pekah’s 120,000 slain from the 200,000 captives. Preserve Maaseiah’s royal designation without identifying him with the earlier officer. |
+| 9–15 | Distinguish Oded at Samaria from Azariah’s father in 15:1. The four leaders are Azariah son of Johanan, Berechiah son of Meshillemoth, Jehizkiah son of Shallum and Amasa son of Hadlai. Jericho is the handover point. |
+| 16–21 | Preserve the local reading Tilgathpilneser. Kings describes action against Damascus. Chronicles evaluates the result for Ahaz as distress rather than help. Do not move Ahaz to the northern line on the wording in verse 19. |
+| 22–27 | Keep the broken vessels and closed doors in view for the reopening in chapter 29. Preserve the distinction between burial in Jerusalem and burial in the royal sepulchres. |
+
+Next review 2 Chronicles 29, beginning with Hezekiah’s reopening of the temple and the Levite households.
