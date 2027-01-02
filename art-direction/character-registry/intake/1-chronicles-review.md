@@ -232,4 +232,27 @@ Read all 19 verses with 1 Chronicles 17:7–15 and 2 Chronicles 3:1 and 5:1–5.
 | 11–16 | Keep the appeal for wisdom together with obedience to the law. Record 100,000 talents of gold and 1,000,000 of silver in narration without inventing a modern value. |
 | 17–19 | The princes receive a charge to help. Link the intended transfer to the later movement of the ark and vessels in 2 Chronicles 5. |
 
-Next review 1 Chronicles 23, tracking the Levite divisions and age thresholds.
+## Chapter 23 · Levite service
+
+Read all 32 verses. Compare the household registers with chapters 24 and 26:21–22.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | The four allocations total 38,000. Keep the threshold of thirty with this count. Do not carry the total forward into the later count. |
+| 6–11 | Keep the Gershonite Laadan distinct from 7:26. Record Zetham and Joel as descendants because 26:22 names them as sons of Jehieli. Compare Jehiel with Jehieli before assigning immediate fathers. Keep Shimei’s three-name and four-name lists separate pending identity review. Zina and Zizah occupy second position. Jeush and Beriah share one reckoning without losing either person. |
+| 12–20 | Distinguish Gershom son of Moses from Gershon son of Levi. Rehabiah is Eliezer’s only son. Preserve Hebron’s four names in order against 24:23. Separate Shelomith of Izhar from the name in verse 9. |
+| 21–23 | Distinguish Mahli son of Merari from Mahli son of Mushi. Retain Eleazar’s daughters despite the absence of sons. No individual marriage pair is named. |
+| 24–27 | David’s last words count from twenty. Keep the earlier count and the cessation of transport duties visible for comparison with Numbers 4. |
+| 28–32 | Separate daily service and praise from appointed offerings. Preserve the Levites’ assistance to Aaron’s sons. |
+
+## Chapter 24 · Priestly courses and Levite households
+
+Read all 31 verses. Compare 1 Chronicles 18:16, 23 and 2 Samuel 8:17.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Nadab and Abihu died childless. Sixteen heads from Eleazar plus eight from Ithamar account for the courses. Zadok and Ahimelech belong to those lines by descent. Verse 6 and 2 Samuel 8:17 support Ahimelech son of Abiathar, distinct from Abiathar’s father. Retain Abimelech in 18:16 as a local reading without adding another child. Shemaiah records the lots. |
+| 7–19 | Record the 24 courses as a list. The eighth is Abijah. Retain the existing Luke 1:5–17 comparison without inferring biological descent from course membership. |
+| 20–31 | Compare Shubael with Shebuel and Shelomoth with Shelomith by branch and order. Retain descent rather than direct paternity for the following heads. Distinguish both Isshiahs. Keep Beno once in the graph. Mahli’s son Eleazar with no sons matches 23:21–22, so suppress a second genealogy here and flag the two inventory IDs for reconciliation. Preserve Jerimoth alongside Jeremoth in 23:23. |
+
+Next review 1 Chronicles 25, checking the musicians and all twenty-four lots.

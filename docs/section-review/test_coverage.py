@@ -11,6 +11,17 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_levite_register_and_priestly_lots(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, r, b) for a, r, b, _ in data["links"]}
+        for child in ("ChrZetham", "JoelLaadan"):
+            self.assertIn((child, "descended_from", "LaadanLev"), edges)
+            self.assertNotIn(("LaadanLev", "parent_of", child), edges)
+        self.assertIn(("Abiathar", "parent_of", "AhimelechSonOfAbiathar"), edges)
+        self.assertNotIn(("Abiathar", "parent_of", "AbimelechPriestC"), edges)
+        self.assertEqual(23, sum(a == "ChrJehoiarib1Chronicles247" and r == "listed_with"
+                                 for a, r, b in edges))
+
     def test_census_and_temple_charge(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         self.assertIn(["Joab", "objected_to", "David", "1 Chronicles 21:2-4"], data["links"])

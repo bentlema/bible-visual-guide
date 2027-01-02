@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Levite households and priestly courses in 1 Chronicles 23–24 · January 1, 2027
+
+Reviewed 63 verses in nine sections. Added 16 scene links, 87 relationships and five portrait studies for totals of 3,990 links across 2,786 sections, 2,497 relationships and 246 studies. Held immediate parentage of Zetham and Joel for comparison with 26:21–22. All 184 coverage and nine portrait tests passed locally against historical inventory. Continue at 1 Chronicles 25. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Compare the census and sanctuary preparations in 1 Chronicles 21–22 · January 1, 2027
 
 Reviewed 49 verses in nine sections. Added 16 scene links and four relationships for 3,974 links across 2,774 sections and 2,410 relationships. Preserved both KJV accounts of the census and purchase. All 183 coverage and nine portrait tests passed locally using historical inventory. Continue at 1 Chronicles 23. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

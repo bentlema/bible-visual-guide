@@ -3972,5 +3972,21 @@
   ["1 Chronicles 22:11-16", "continues", "1 Chronicles 22:6-10"],
   ["1 Chronicles 22:17-19", "continues", "1 Chronicles 22:11-16"],
   ["2 Chronicles 3:1-7", "recalls", "1 Chronicles 22:1-5"],
-  ["2 Chronicles 5:1-5", "recalls", "1 Chronicles 22:17-19"]
+  ["2 Chronicles 5:1-5", "recalls", "1 Chronicles 22:17-19"],
+  ["1 Chronicles 23:1-5", "continues", "1 Chronicles 22:17-19"],
+  ["1 Chronicles 23:6-11", "continues", "1 Chronicles 23:1-5"],
+  ["1 Chronicles 23:6-11", "recalls", "Numbers 3:14-26"],
+  ["1 Chronicles 23:12-20", "continues", "1 Chronicles 23:6-11"],
+  ["1 Chronicles 23:12-20", "recalls", "Numbers 3:27-39"],
+  ["1 Chronicles 23:21-23", "continues", "1 Chronicles 23:12-20"],
+  ["1 Chronicles 23:24-27", "recalls", "1 Chronicles 23:1-5"],
+  ["1 Chronicles 23:24-27", "recalls", "Numbers 4:34-49"],
+  ["1 Chronicles 23:28-32", "continues", "1 Chronicles 23:24-27"],
+  ["1 Chronicles 24:1-6", "recalls", "Numbers 3:1-13"],
+  ["1 Chronicles 24:1-6", "continues", "1 Chronicles 23:28-32"],
+  ["1 Chronicles 24:1-6", "recalls", "1 Chronicles 18:14-17"],
+  ["1 Chronicles 24:7-19", "continues", "1 Chronicles 24:1-6"],
+  ["1 Chronicles 24:20-31", "continues", "1 Chronicles 24:7-19"],
+  ["1 Chronicles 24:20-31", "recalls", "1 Chronicles 23:12-20"],
+  ["1 Chronicles 24:20-31", "recalls", "1 Chronicles 23:21-23"]
 ]
