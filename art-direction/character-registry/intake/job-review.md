@@ -74,4 +74,75 @@ Read all 21 verses.
 | 11–16 | The watch over the sea and whale is a question. Keep the troubling dreams and wish for death within Job's words. |
 | 17–21 | Follow the turn toward direct address. End with the question about pardon without inventing an immediate answer. |
 
-Next review Job 8 and Bildad's first reply.
+## Chapter 8 · Bildad’s first reply
+
+Read all 22 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | The claim about the children is conditional. Compare the narrator's report in chapter 1 and leave their guilt unasserted. |
+| 8–19 | The rush, web and rooted plant illustrate the appeal to ancestral wisdom. Leave the ancestors unnamed. |
+| 20–22 | Bildad anticipates vindication. Keep laughter prospective and compare Eliphaz's counsel in 5:17–27. |
+
+## Chapter 9 · Job’s appeal for a hearing
+
+Read all 35 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–13 | Job replies to Bildad. Compare the three named star groups with 38:31–32 without assigning modern coordinates. |
+| 14–24 | Distinguish Job's complaint about wounds without cause from the LORD's earlier statement in 2:3. Job does not describe hearing that exchange. |
+| 25–35 | The daysman is absent. Preserve the longing for mediation without assigning a portrait or staging a hearing. |
+
+## Chapter 10 · Direct address
+
+Read all 22 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Keep Job's questions about condemnation and human sight in his voice. |
+| 8–12 | Clay, curds and bodily formation belong to Job's language of creation and care. |
+| 13–22 | The witnesses and warfare are images within the complaint. Compare the earlier birth questions in 3:11–19. |
+
+## Chapter 11 · Zophar’s first speech
+
+Read all 20 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Verse 4 gives Zophar's characterization of Job's claim. His assessment of guilt is his own. |
+| 7–12 | Preserve the questions about the reach of wisdom and the order of the comparisons. |
+| 13–20 | Keep the safety Zophar predicts conditional. Compare Bildad's anticipated change in 8:20–22. |
+
+## Chapter 12 · Job addresses all three
+
+Read all 25 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | The reply follows Zophar but uses plural address. Preserve the irony and the contrast with secure robbers. |
+| 7–12 | Treat the creatures as examples. The appeal to age answers the earlier appeal to the fathers. |
+| 13–25 | Keep the reversal of rulers and nations within the argument without importing named kingdoms. |
+
+## Chapter 13 · The ordered cause
+
+Read all 28 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–12 | The physicians are the three companions in Job's rebuke. Do not introduce a separate medical party. |
+| 13–19 | Preserve both trust and the resolve to maintain his ways in the KJV reading of verse 15. |
+| 20–28 | Distinguish the two requests in verse 21 from the two possible orders of speaking in verse 22. Compare 9:34–35. |
+
+## Chapter 14 · The question of renewal
+
+Read all 22 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | The woman and hireling express the condition of mankind. Compare 7:1–2. |
+| 7–12 | Preserve the tree's renewal and the qualification concerning the heavens in verse 12. |
+| 13–17 | Retain the question, waiting and anticipated answer together. Compare 19:25–27 without replacing the question with the later declaration. |
+| 18–22 | Erosion closes the argument. The sons in verse 21 belong to the general example and receive no links to Job's household. |
+
+Next review Job 15 and the second round of speeches.

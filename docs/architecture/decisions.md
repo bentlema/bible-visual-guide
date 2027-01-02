@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Follow Bildad, Zophar and Job through the first round in Job 8–14 · January 1, 2027
+
+Reviewed 174 verses across 22 sections. Added nine relationships and 46 scene links for 3,660 relationships and 4,584 links across 2,996 sections. All 211 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 15. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace Job’s household, the four reports and the first exchange in Job 1–7 · January 1, 2027
 
 Reviewed 160 verses across 23 sections. Added 15 relationships and 36 scene links for 3,651 relationships and 4,538 links across 2,971 sections. All 210 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 8. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
