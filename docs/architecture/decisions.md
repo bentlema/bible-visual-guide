@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Review Psalms 96–104 and distinguish the intercessors in Psalm 99 · January 1, 2027
+
+Reviewed 141 verses in 21 sections. Added 43 scene links and a provisional anonymous study for Psalm 102. Verified 1,667 verses through Psalm 104, new link targets, duplicate pairs and unchanged cast tokens against retained KJV and GitHub data. Local Python tests unavailable while the executor is offline. GitHub validation pending. Continue at Psalm 105. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Psalms 90–95 and connect the full warning quoted in Hebrews · January 1, 2027
 
 Reviewed 87 verses across 13 sections and added 32 scene links. Verified 1,526 verses through Psalm 95, new link targets, duplicate pairs and unchanged cast tokens using retained KJV and GitHub data. The offline executor prevented local Python tests. GitHub validation pending. Continue at Psalm 96. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

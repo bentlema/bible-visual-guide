@@ -667,4 +667,48 @@ Read all 11 verses. The KJV psalm has no heading. Hebrews 4:7 explicitly introdu
 | 95:1–7 | The invitation to hear starts at the end of verse 7. Keep it attached to the appeal to worship while also linking the quotation into the next scene. |
 | 95:8–11 | Compare the testing at Exodus 17:7 and the forty years in Numbers 14:26–38. Hebrews 3:7–11 spans both scenes, as do 3:15 and 4:7. Hebrews 3:16–19 and 4:1–5 revisit the generation and the oath about rest. |
 
-Verified all 1,526 verses in 263 sections through Psalm 95. Next review Psalm 96. Formal inventory intake remains at 2 Samuel 1.
+Verified all 1,526 verses in 263 sections through Psalm 95.
+
+## Psalms 96–98 · The new song and the coming judge
+
+Read all 13, 12 and 9 verses respectively. Compare 1 Chronicles 16:23–33 with both sections of Psalm 96.
+
+| Section | Decision |
+|---|---|
+| 96:1–6 | Keep the opening call for a new song. Verse 6 pairs strength and beauty in the sanctuary while 1 Chronicles 16:27 pairs strength and gladness in his place. |
+| 96:7–13 | The invitation to enter the courts leads to the rejoicing fields and trees. Preserve the repeated announcement of coming judgment. |
+| 97:1–6 | Follow lightning and melting hills without assigning a named eruption or battle. |
+| 97:7–12 | Compare the daughters of Judah in 48:11. Keep the sowing of light as imagery. |
+| 98:1–3 | The heading gives no personal name. The shared call for a new song does not establish common authorship. |
+| 98:4–9 | Keep the cornet and the clapping floods. Compare the closing equity with truth in 96:13. |
+
+## Psalms 99–101 · Intercession, thanksgiving and conduct
+
+Read all 9, 5 and 8 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 99:1–5 | Preserve the KJV position between the cherubims. Compare Exodus 25:22 and the shepherd address in 80:1. |
+| 99:6–9 | Moses and Aaron appear among the priests, Samuel among those calling on the LORD. Compare Exodus 33:9, Numbers 12:5 and 16:22 with Samuel’s cry in 1 Samuel 7:9. Jeremiah 15:1 joins Moses and Samuel in a hypothetical appeal. Keep the two historical settings separate. |
+| 100:1–5 | Keep the praise heading without assigning a singer. Compare the flock in 95:7 and the thanksgiving in 1 Chronicles 16:34. |
+| 101:1–4 | David expresses a household resolve. No occasion or named offender is given. |
+| 101:5–8 | Compare the refusal of slander in 15:3. Keep the pledges prospective without inventing an appointment or execution. |
+
+## Psalms 102–104 · Passing days, mercy and creation
+
+Read all 28, 22 and 35 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 102:1–11 | The heading identifies an afflicted petitioner. Keep the provisional study anonymous. Distinguish the pelican, owl and solitary sparrow comparisons. |
+| 102:12–22 | The stones and dust belong to Zion. Preserve the written account for a people yet to come. |
+| 102:23–28 | Compare 102:25–27 with Hebrews 1:10–12. Keep the psalm’s changing of a garment distinct from the folding in Hebrews. |
+| 103:1–5 | The heading names David. Keep the eagle as a comparison for renewed youth. |
+| 103:6–14 | Recall Moses asking to know the way in Exodus 33:13 and the proclamation in 34:6. The father and children illustrate compassion. |
+| 103:15–22 | Let the final address to the singer’s soul echo the opening. Compare the short life of grass in 90:5–6. |
+| 104:1–9 | The blessing echoes Psalm 103 without a new attribution. Compare the ministers and fire in Hebrews 1:7. |
+| 104:10–18 | Preserve the stork’s fir tree and the conies’ rocky refuge as separate details. |
+| 104:19–26 | Night hunting yields to daytime labour. Compare the different treatment of leviathan in 74:14 without fixing a species. |
+| 104:27–35 | Follow provision, death and renewal before the closing praise. Keep the appeal against sinners within the prayer. |
+
+Verified all 1,667 verses in 284 sections through Psalm 104. Next review Psalm 105. Formal inventory intake remains at 2 Samuel 1.

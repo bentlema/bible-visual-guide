@@ -4746,6 +4746,16 @@
       ],
       "decision": "Keep this unnamed witness distinct from David. The psalm supplies age and grey hair. Other physical features are illustrative. No automatic casting or rendering.",
       "prompt": "One fully clothed older man with silver-grey hair, a close grey beard, fine lines at the eyes and dark brown irises. A faded blue wool mantle over a plain cream tunic. Frontal head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth. Rich watercolor over fine engraved ink on warm ivory, no lettering or props."
+    },
+    {
+      "id": "psalms/afflicted-speaker-102",
+      "name": "The afflicted petitioner of Psalm 102",
+      "stage": "adult",
+      "evidence": [
+        "Psalms 102:1-7"
+      ],
+      "decision": "The heading names a condition without giving a personal name. Keep this illustrative study outside the cast and leave age and diagnosis open. No automatic rendering.",
+      "prompt": "One fully clothed adult man with a narrow face, dark brown eyes, a short dark beard and softly curling hair. A plain ochre wool mantle over undyed linen. Frontal head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth. Rich watercolor with fine engraved pen lines on warm ivory. No text or props. Features and age are artistic choices."
     }
   ],
   "people": {
