@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Isaiah 5–8 · The vineyard, the commission and the signs to David’s house · January 1, 2027
+
+Reviewed 90 verses in fifteen sections. Added 24 reading links, seven relationships, one proposed portrait and an editorial hold on seven misleading King references. Verified verse order through Isaiah 8, link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Isaiah 9. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Isaiah 1–4 · Four reigns, judgment and the survivors in Zion · January 1, 2027
 
 Reviewed 85 verses in twelve sections, added 26 reading links, six relationship records and two provisional portrait studies. Verified verse order, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Isaiah 5. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

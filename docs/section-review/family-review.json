@@ -4886,6 +4886,16 @@
       ],
       "decision": "Unnamed role within the prophetic exchange. No named historical identification, automatic casting or rendering.",
       "prompt": "One fully clothed adult man with a broad jaw, dark brown eyes, thick curls and a dark beard touched with grey. Faded olive cloak over an undyed linen tunic. Head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, relaxed brows, a closed mouth and no visible teeth. Rich watercolor with fine engraved pen lines on warm ivory paper. No text or props. Age, appearance and dress are artistic choices."
+    },
+    {
+      "id": "isaiah/proposed-king-son-of-tabeal",
+      "name": "The son of Tabeal proposed as king",
+      "stage": "adult",
+      "evidence": [
+        "Isaiah 7:6-7"
+      ],
+      "decision": "Unnamed candidate in the allies’ rejected plan. Keep off the throne. No accession, automatic casting or rendering.",
+      "prompt": "One fully clothed adult man with brown eyes, angular cheeks, a narrow dark beard and wavy black hair. Pale olive wool over a plain flax tunic. Head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, relaxed brows, a closed mouth and no visible teeth. Rich watercolor with fine engraved pen lines on ivory paper. No crown, lettering or insignia. Age, dress and features are artistic choices."
     }
   ],
   "people": {
@@ -8397,7 +8407,10 @@
     "KeeperSong": "song-of-solomon/vineyard-keeper-voice-1",
     "TenantSong": "song-of-solomon/keeper-at-baalhamon",
     "PetitionerIsa": "isaiah/brother-seeking-a-ruler",
-    "RefuserIsa": "isaiah/brother-refusing-rule"
+    "RefuserIsa": "isaiah/brother-refusing-rule",
+    "TabealIsa": "isaiah/tabeal",
+    "JeberechiahIsa": "isaiah/jeberechiah",
+    "SonTabealIsa": "isaiah/proposed-king-son-of-tabeal"
   },
   "columns": [
     "subject",
@@ -30821,6 +30834,48 @@
       "saw_vision_during_reign_of",
       "Hezekiah",
       "Isaiah 1:1"
+    ],
+    [
+      "Rezin",
+      "allied_with",
+      "Pekah",
+      "Isaiah 7:1-2"
+    ],
+    [
+      "Isaiah",
+      "parent_of",
+      "ShearIsa",
+      "Isaiah 7:3"
+    ],
+    [
+      "TabealIsa",
+      "parent_of",
+      "SonTabealIsa",
+      "Isaiah 7:6"
+    ],
+    [
+      "JeberechiahIsa",
+      "parent_of",
+      "ZechIsa",
+      "Isaiah 8:2"
+    ],
+    [
+      "Isaiah",
+      "parent_of",
+      "MaherIsa",
+      "Isaiah 8:3"
+    ],
+    [
+      "ProphetessIsa",
+      "parent_of",
+      "MaherIsa",
+      "Isaiah 8:3"
+    ],
+    [
+      "Isaiah",
+      "took_as_witness",
+      "ZechIsa",
+      "Isaiah 8:2"
     ]
   ],
   "scene_reviews": {
@@ -32241,6 +32296,23 @@
       ],
       "action": "hold",
       "reason": "The exact name Ethan the Ezrahite supports comparison with 1 Kings 4:31. The heading gives no father. Leave portrait reuse open and do not transfer family links from the son of Zerah or the singer descended through Kishi."
+    },
+    {
+      "person": "KingOfBelaGeRoll",
+      "keep": [
+        "Genesis 14:2"
+      ],
+      "review": [
+        "Psalms 5:2",
+        "Isaiah 6:5",
+        "Jeremiah 46:18",
+        "Zechariah 14:16",
+        "Matthew 25:34",
+        "Luke 23:2",
+        "John 19:14"
+      ],
+      "action": "hold",
+      "reason": "The imported title King is not evidence for the ruler of Bela. The first four passages address God or name the LORD of hosts. Matthew 25:31 introduces the Son of man, and the trial passages concern Jesus. Exclude these references from reuse of the Genesis portrait."
     }
   ]
 }
