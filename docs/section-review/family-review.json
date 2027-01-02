@@ -6249,7 +6249,16 @@
     "ShemaiahPassover": "2-chronicles/shemaiah-passover",
     "HashabiahPassover": "2-chronicles/hashabiah-passover",
     "JeielPassover": "2-chronicles/jeiel-passover",
-    "JozabadPassover": "2-chronicles/jozabad-passover"
+    "JozabadPassover": "2-chronicles/jozabad-passover",
+    "SeraiahReturn": "ezra/seraiah-ezra-2-2",
+    "ReelaiahReturn": "ezra/reelaiah",
+    "BilshanReturn": "ezra/bilshan",
+    "MisparReturn": "ezra/mispar",
+    "BigvaiReturn": "ezra/bigvai",
+    "RehumReturn": "ezra/rehum-ezra-2-2",
+    "BaanahReturn": "ezra/baanah-ezra-2-2",
+    "BarzillaiPriest": "ezra/barzillai-ezra-2-61",
+    "BarzillaiDaughter": "ezra/the-daughter-of-barzillai-whose-husband-took-the-family-name"
   },
   "columns": [
     "subject",
@@ -24167,6 +24176,102 @@
       "required_oath_of",
       "ZedekiahKing",
       "2 Chronicles 36:13"
+    ],
+    [
+      "ZerubbabelC",
+      "listed_with",
+      "JeshuaHigh",
+      "Ezra 2:2"
+    ],
+    [
+      "ZerubbabelC",
+      "listed_with",
+      "NehemiahReturn",
+      "Ezra 2:2"
+    ],
+    [
+      "ZerubbabelC",
+      "listed_with",
+      "SeraiahReturn",
+      "Ezra 2:2"
+    ],
+    [
+      "ZerubbabelC",
+      "listed_with",
+      "ReelaiahReturn",
+      "Ezra 2:2"
+    ],
+    [
+      "ZerubbabelC",
+      "listed_with",
+      "MordecaiReturn",
+      "Ezra 2:2"
+    ],
+    [
+      "ZerubbabelC",
+      "listed_with",
+      "BilshanReturn",
+      "Ezra 2:2"
+    ],
+    [
+      "ZerubbabelC",
+      "listed_with",
+      "MisparReturn",
+      "Ezra 2:2"
+    ],
+    [
+      "ZerubbabelC",
+      "listed_with",
+      "BigvaiReturn",
+      "Ezra 2:2"
+    ],
+    [
+      "ZerubbabelC",
+      "listed_with",
+      "RehumReturn",
+      "Ezra 2:2"
+    ],
+    [
+      "ZerubbabelC",
+      "listed_with",
+      "BaanahReturn",
+      "Ezra 2:2"
+    ],
+    [
+      "MithredathTreasury",
+      "served",
+      "CyrusC",
+      "Ezra 1:7-8"
+    ],
+    [
+      "MithredathTreasury",
+      "entrusted_vessels_to",
+      "SheshbazzarE",
+      "Ezra 1:8"
+    ],
+    [
+      "BarzillaiPriest",
+      "spouse_of",
+      "BarzillaiDaughter",
+      "Ezra 2:61"
+    ],
+    [
+      "BarzillaiDaughter",
+      "descended_from",
+      "Barzillai",
+      "Ezra 2:61"
+    ],
+    [
+      "ChrJehozadakFatherOfJeshua",
+      "parent_of",
+      "JeshuaHigh",
+      "Ezra 3:2"
+    ],
+    [
+      "JeshuaHigh",
+      "worked_with",
+      "ZerubbabelC",
+      "Ezra 3:2-3"
     ]
   ],
   "scene_reviews": {

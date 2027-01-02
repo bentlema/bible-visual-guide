@@ -11,6 +11,17 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_ezra_return_register(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        companions = {b for a, r, b, ref in data["links"]
+                      if a == "ZerubbabelC" and r == "listed_with" and ref == "Ezra 2:2"}
+        self.assertEqual(10, len(companions))
+        self.assertIn("NehemiahReturn", companions)
+        self.assertNotIn("NehemiahGov", companions)
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertEqual(8, sum(a.startswith("Ezra 2:") and r == "parallel"
+                                and b.startswith("Nehemiah 7:") for a, r, b in links))
+
     def test_last_chronicles_reigns(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, r, b) for a, r, b, _ in data["links"]}
