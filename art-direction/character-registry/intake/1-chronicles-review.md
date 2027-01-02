@@ -156,3 +156,17 @@ Read all 40 verses.
 | 38–40 | Return to the purpose of making David king over all Israel. Keep the three days of hospitality, prepared provisions and arriving supplies together. |
 
 Next review 1 Chronicles 13, beginning with the consultation and the journey of the ark.
+## Chapter 16 · The thanksgiving and continuing service
+
+Read all 43 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | The ark is set in the tent. Do not assume the location of the altar from the location of the ark. Compare 2 Samuel 6:17–19. Retain the two Jeiel positions and distinguish Benaiah in the instrumental list from the priestly trumpet notice without assuming identical faces. |
+| 7–13 | David entrusts the thanksgiving to Asaph and his brethren. Compare Psalm 105:1–6. Preserve Israel here and Abraham in the psalm. |
+| 14–22 | Compare Psalm 105:7–15. Keep the call to remember the covenant here alongside the statement that God remembered it in the psalm. The patriarchs appear in recollection only. |
+| 23–33 | Compare Psalm 96:1–13. Preserve the local order of the call to the nations and creation’s rejoicing. Do not add a second historical procession. |
+| 34–36 | Compare Psalm 106:1,47–48. Keep the plea for gathering and the reported response of the congregation in Chronicles. |
+| 37–43 | Distinguish Asaph before the ark from Zadok at Gibeon. Keep both Obededom positions and the notice of Jeduthun’s sons without merging by name. Compare the return home in 2 Samuel 6:20. Keep Michal’s subsequent exchange in Samuel. |
+
+Next review 1 Chronicles 17, comparing Nathan’s message and David’s prayer with 2 Samuel 7.
