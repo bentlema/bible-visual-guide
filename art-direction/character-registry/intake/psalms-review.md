@@ -471,4 +471,39 @@ Read all 35 verses.
 | 24–27 | Singers lead, players follow and the timbrels sound among them. Treat Benjamin, Judah, Zebulun and Naphtali as tribal references. No named ruler or individual prince is supplied. |
 | 28–35 | Retain the future language about gifts, Egyptian princes and Ethiopia. Leave particular embassies and reigns open. |
 
-Verified all 996 verses in 187 sections through Psalm 68. Next review Psalm 69. Formal inventory intake remains at 2 Samuel 1.
+Verified all 996 verses in 187 sections through Psalm 68.
+
+## Psalm 69 · Reproach, thirst and thanksgiving
+
+Read all 36 verses. Keep each New Testament use attached to the part of the psalm it draws on.
+
+| Section | Decision |
+|---|---|
+| 1–4 | Compare hatred without cause in John 15:25 and Psalm 35:19. Do not infer a theft from verse 4. |
+| 5–12 | Verse 9 has two distinct uses. John 2:17 recalls zeal for the house. Romans 15:3 takes up the reproaches. Leave the estranged siblings unnamed. |
+| 13–21 | Verse 21 distinguishes gall for food and vinegar for thirst. Matthew 27:34 describes vinegar mingled with gall, tasted and refused. John 19:29–30 describes vinegar on a sponge. Preserve the order and wording of each Gospel. |
+| 22–28 | Romans 11:9–10 uses the table and darkened eyes. Acts 1:20 draws on the desolate habitation in verse 25. Avoid assigning the entire prayer to one named adversary. |
+| 29–36 | Follow thanksgiving into the hope for Zion and the cities of Judah. Keep the building of the cities prospective. |
+
+## Psalms 70–71 · Urgent help and lifelong trust
+
+Read all 5 and 24 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 70:1–5 | Keep David’s heading and the existing comparison with 40:13–17. The appeal to hasten frames the whole psalm. |
+| 71:1–8 | No heading supplies a name. Compare the opening refuge language with 31:1–3 and the remembrance of birth with 22:9–10. |
+| 71:9–18 | Verse 18 supplies old age and grey hair. Retain a provisional anonymous study. Do not borrow David’s portrait based on the similar testimony at 37:25. The abandonment claim belongs to the enemies. |
+| 71:19–24 | Keep the promised renewal and the resolve to praise with psaltery and harp in the speaker’s voice. |
+
+## Psalm 72 · A prayer for Solomon
+
+Read all 20 verses.
+
+| Section | Decision |
+|---|---|
+| 1–7 | The heading reads “for Solomon”. Compare David’s prayer in 1 Chronicles 29:19 and Solomon’s own request for judgment in 1 Kings 3:9. Preserve the distinction between recipient and author. |
+| 8–14 | Keep Sheba and Seba distinct. The kings are unnamed. The account of dominion turns to the rescue of the needy. |
+| 15–20 | Compare the gold with 1 Kings 10:10 without inserting the queen’s visit into the psalm. Separate the blessing and double Amen in verses 18–19 from the closing notice in verse 20. Compare Jesse and David with Ruth 4:22 using their existing relationship. |
+
+Verified all 1081 verses in 199 sections through Psalm 72. Next review Psalm 73. Formal inventory intake remains at 2 Samuel 1.

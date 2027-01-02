@@ -4735,6 +4735,17 @@
       ],
       "decision": "Representative study for the woman who tarried at home. Leave household and historical identity unspecified. No automatic cast assignment or rendering.",
       "prompt": "One fully clothed adult woman with dark brown eyes, a broad brow, rounded cheeks and dark curls under an undyed linen head covering. Russet mantle over a high-necked woven tunic. Frontal head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth. Rich watercolor and fine engraved ink on warm ivory. No lettering or props. Age, clothing and features are artistic choices."
+    },
+    {
+      "id": "psalms/older-speaker-71",
+      "name": "The unnamed older speaker in Psalm 71",
+      "stage": "older-adult",
+      "evidence": [
+        "Psalms 71:9",
+        "Psalms 71:17-18"
+      ],
+      "decision": "Keep this unnamed witness distinct from David. The psalm supplies age and grey hair. Other physical features are illustrative. No automatic casting or rendering.",
+      "prompt": "One fully clothed older man with silver-grey hair, a close grey beard, fine lines at the eyes and dark brown irises. A faded blue wool mantle over a plain cream tunic. Frontal head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth. Rich watercolor over fine engraved ink on warm ivory, no lettering or props."
     }
   ],
   "people": {
