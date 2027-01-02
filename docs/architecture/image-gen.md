@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review all 22 stanzas of Psalm 119 · January 1, 2027
+
+Reviewed 176 verses and verified the KJV headings in order. Added 21 transitions and 15 parallels. Verified 2,135 verses in 346 sections through Psalm 119, link targets, unique pairs and unchanged cast. Added a stanza regression test. Local Python execution unavailable while offline. Continue at Psalm 120. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Psalms 114–118 and restore the altar scene · January 1, 2027
 
 Reviewed 76 verses in 11 sections and added 19 links. Verified 1,959 verses in 324 sections through Psalm 118, new targets, duplicate pairs and unchanged cast against retained KJV and GitHub data. Local Python tests unavailable while the executor is offline. Continue at Psalm 119. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

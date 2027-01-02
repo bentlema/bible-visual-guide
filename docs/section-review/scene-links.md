@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,373 reviewed section anchors with 5,411 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,395 reviewed section anchors with 5,447 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1007,3 +1007,7 @@ Read the four rescue scenes of Psalm 107 separately. The three Gospel storm acco
 ## Psalms 114–118
 
 The two crossings remain distinct. Compare the rock passages without collapsing their locations. The repeated trust responses, walking among the living, public vows and enduring mercy connect the songs. Matthew 21:9 and 21:42 point to separate sections of Psalm 118.
+
+## Psalms 119–119
+
+Follow all 22 stanzas in order. Compare gold and honey with Psalm 19, the night watches with Psalm 63 and the last appeal with the shepherd of Psalm 23. Shared motifs do not identify the speaker. Within Psalm 119 compare princes, gold and directed steps across stanzas.

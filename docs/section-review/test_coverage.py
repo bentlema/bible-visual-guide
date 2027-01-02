@@ -11,6 +11,18 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalm_119_stanzas_in_order(self):
+        lines = (review.HERE / "psalms.txt").read_text(encoding="utf8").splitlines()
+        rows = [line.split(" | ") for line in lines if line.startswith("119:")]
+        refs = [f"119:{v}-{v + 7}" for v in range(1, 177, 8)]
+        self.assertEqual([r[0].split()[0] for r in rows], refs)
+        labels = ("ALEPH BETH GIMEL DALETH HE VAU ZAIN CHETH TETH JOD CAPH "
+                  "LAMED MEM NUN SAMECH AIN PE TZADDI KOPH RESH SCHIN TAU")
+        self.assertEqual([r[1].split(".")[0] for r in rows], labels.split())
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for prior, current in zip(refs, refs[1:]):
+            self.assertIn(["Psalms " + current, "continues", "Psalms " + prior], links)
+
     def test_psalms_114_to_118_distinct_crossings_and_citations(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for target in ("Exodus 14:21-25", "Joshua 3:14-17"):
