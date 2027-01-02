@@ -8162,7 +8162,8 @@
     "JairEsther": "esther/jair-esther-2-5",
     "AbihailEsther": "esther/abihail-esther-2-15",
     "EstherMother": "esther/the-mother-of-esther",
-    "HammedathaE": "esther/hammedatha"
+    "HammedathaE": "esther/hammedatha",
+    "MotherUz": "job/jobs-mother"
   },
   "columns": [
     "subject",
@@ -29986,6 +29987,96 @@
       "parent_of",
       "VajezathaEsther",
       "Esther 9:9-10"
+    ],
+    [
+      "JobUz",
+      "parent_of",
+      "EldestUz",
+      "Job 1:2-4"
+    ],
+    [
+      "MotherUz",
+      "parent_of",
+      "JobUz",
+      "Job 1:21"
+    ],
+    [
+      "OxNews",
+      "reported_to",
+      "JobUz",
+      "Job 1:14-15"
+    ],
+    [
+      "FireNews",
+      "reported_to",
+      "JobUz",
+      "Job 1:16"
+    ],
+    [
+      "CamelNews",
+      "reported_to",
+      "JobUz",
+      "Job 1:17"
+    ],
+    [
+      "HouseNews",
+      "reported_to",
+      "JobUz",
+      "Job 1:18-19"
+    ],
+    [
+      "WifeUz",
+      "spouse_of",
+      "JobAsh",
+      "Job 2:9-10"
+    ],
+    [
+      "WifeUz",
+      "addressed",
+      "JobAsh",
+      "Job 2:9"
+    ],
+    [
+      "JobAsh",
+      "answered",
+      "WifeUz",
+      "Job 2:10"
+    ],
+    [
+      "EliphazUz",
+      "friend_of",
+      "JobAsh",
+      "Job 2:11"
+    ],
+    [
+      "BildadUz",
+      "friend_of",
+      "JobAsh",
+      "Job 2:11"
+    ],
+    [
+      "ZopharUz",
+      "friend_of",
+      "JobAsh",
+      "Job 2:11"
+    ],
+    [
+      "EliphazUz",
+      "addressed",
+      "JobAsh",
+      "Job 4:1-6"
+    ],
+    [
+      "EliphazUz",
+      "advised",
+      "JobAsh",
+      "Job 5:8-17"
+    ],
+    [
+      "JobAsh",
+      "answered",
+      "EliphazUz",
+      "Job 6:1-7"
     ]
   ],
   "scene_reviews": {

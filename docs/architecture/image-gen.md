@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace Job’s household, the four reports and the first exchange in Job 1–7 · January 1, 2027
+
+Reviewed 160 verses across 23 sections. Added 15 relationships and 36 scene links for 3,651 relationships and 4,538 links across 2,971 sections. All 210 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 8. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Complete Esther from the first banquet to Mordecai’s office · January 1, 2027
 
 Reviewed the remaining 90 verses across 21 sections. Verified all 167 verses in 39 sections in KJV order. Added 30 relationships and 22 scene links for 3,636 relationships and 4,502 links across 2,948 sections. All 209 coverage and nine portrait tests passed locally with historical inventory. Continue at Job 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
