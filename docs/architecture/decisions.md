@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Trace the return register and foundation in Ezra 1–3 · January 1, 2027
+
+Reviewed 94 verses across 15 sections. Added 29 scene links and 16 relationships for 4,269 links across 2,867 sections and 3,001 relationships. Compared all eight register sections with Nehemiah 7. All 197 coverage and nine portrait tests passed locally using historical inventory. Continue at Ezra 4. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Complete the 2 Chronicles section review and link Cyrus’s proclamation to Ezra · January 1, 2027
 
 Reviewed the final 50 verses in 12 sections. Checked all 36 chapters, 152 review rows and 822 verses in sequence. Added 23 scene links, 13 relationships and six portrait studies for 4,240 links across 2,847 sections, 2,985 relationships and 278 studies. Preserved local age and kinship readings and held the Hashabiah match. All 196 coverage and nine portrait tests passed locally using historical inventory. Continue at Ezra 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
