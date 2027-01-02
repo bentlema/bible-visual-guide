@@ -249,4 +249,31 @@ Read all 43 verses.
 | 31–34 | Ahab’s “brother” supplies no genealogy. Record the covenant and release. Leave the promised restoration in speech and the identification of the two kings’ fathers open. |
 | 35–43 | Separate the refusing neighbour from the man who complies. The custodian and prisoner belong to the prophet’s story. The KJV gives ashes as the disguise. Keep the verdict before the disclosure. |
 
-Next review 1 Kings 21, distinguishing Ahab’s request, Jezebel’s letters and the testimony against Naboth.
+## Chapter 21 · Naboth’s vineyard
+
+Read all 29 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Locate the vineyard in Jezreel. Keep both forms of compensation and Naboth’s reason for refusing. Ahab wants the ground for herbs. |
+| 5–10 | Ahab’s retelling omits the inheritance language. Attribute authorship of the letters to Jezebel and the name and seal to Ahab. Keep the instructions distinct from their execution. |
+| 11–16 | Elders and nobles act. Two men testify falsely. Preserve the report back to Jezebel, then her instruction to Ahab. The sons mentioned in 2 Kings 9:26 are unnamed. Avoid inserting them into the public hearing. |
+| 17–24 | Preserve the charge to Ahab and the comparison to the houses of Jeroboam and Baasha. Compare 22:38 at Samaria and 2 Kings 9:25–26 on Naboth’s ground. Keep the separate judgment on Jezebel alongside 2 Kings 9:36–37. |
+| 25–29 | Distinguish the narrator’s assessment from the LORD’s response to Ahab’s humiliation. The judgment on his house is deferred to his son’s days. |
+
+## Chapter 22 · Ramothgilead and two successions
+
+Read all 53 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–12 | After three years of peace Jehoshaphat joins Ahab. Keep the request for further inquiry distinct from the response of about four hundred prophets. Compare the robes and iron horns in 2 Chronicles 18:9–10. |
+| 13–18 | Keep the messenger’s pressure, Micaiah’s pledge, the first reply and the scattered sheep in order. Avoid prescribing a tone for the first reply. Compare 2 Chronicles 18:12–17. |
+| 19–23 | Keep the council in Micaiah’s reported vision. Leave the spirit unnamed. Compare 2 Chronicles 18:18–22. |
+| 24–28 | Separate Zedekiah son of Chenaanah from later kings. Record Amon’s office and the phrase “Joash the king’s son” without merging other bearers of those names. The prison order is conditional on a peaceful return. |
+| 29–36 | Thirty-two captains seek Israel’s king. Preserve the mistaken pursuit of Jehoshaphat, the cry and the shot at a venture. Compare divine help and the sunset notice in 2 Chronicles 18:31–34. |
+| 37–40 | The burial and washing of the chariot are at Samaria. Ahaziah succeeds Ahab in Israel. |
+| 41–50 | Retain Azubah daughter of Shilhi as Jehoshaphat’s mother. Compare 2 Chronicles 20:31–37. Kings names Ophir as the intended destination and records the refusal of sailors. Chronicles describes joint shipbuilding for Tarshish. Preserve both accounts without inventing a second fleet. Jehoram succeeds in Judah (2 Chronicles 21:1). |
+| 51–53 | Keep Ahaziah’s two years in Samaria on the northern timeline. His mother is referenced without a personal name here. |
+
+All 22 chapters have an editorial reading. Continue with [2 Kings](2-kings-review.md). Formal intake and portrait approvals remain separate.

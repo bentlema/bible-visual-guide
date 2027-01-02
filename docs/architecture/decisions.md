@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Complete the 1 Kings reading and trace the transition to 2 Kings · January 1, 2027
+
+Reviewed 125 verses in 1 Kings 21–22 and 2 Kings 1–2. Revised 22 drafts and added 43 proposed relationships (712 total) and 33 reader links (3,629 across 2,535 anchors). Keep Jehoram of Israel distinct from Jehoram of Judah. All 162 local coverage and portrait audit tests passed. The snapshot matches 637 drafts. Continue at 2 Kings 3. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace the northern succession and Elijah in 1 Kings 16–20 · January 1, 2027
 
 Reviewed 168 verses and revised 24 drafts. Added 56 proposed relationships (669 total) and 27 reading links (3,596 across 2,509 anchors). Keep the two Jehus distinct and follow the explicit intervening generation in 2 Kings 9:2. All 75 local tests passed, with 637 cast matches in the snapshot. Continue at 1 Kings 21. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
