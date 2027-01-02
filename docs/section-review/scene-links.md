@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,583 reviewed section anchors with 5,847 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,594 reviewed section anchors with 5,879 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1067,3 +1067,7 @@ Compare the confession in 28:13 with Psalm 32:5 and the poor person’s cause in
 ## Ecclesiastes 1–4
 
 Read the opening question about profit again at 3:9. Psalm 49:10 connects the mortality of wise and foolish with the transfer of wealth. Compare dust in 3:20 with Genesis 3:19 and the closing words in Ecclesiastes 12:7. The solitary worker in 4:8 leaves unasked a question raised by the preceding reflection on inheritance.
+
+## Ecclesiastes 5–8
+
+Compare the vow in 5:4–5 with Deuteronomy 23:21 and the empty hand of 5:15 with Job 1:21. Read the reversal from 5:19 to 6:2 across the chapter boundary. Compare 7:20 with Solomon’s prayer in 1 Kings 8:46. The reversal of earthly outcomes in 8:14 returns to the problem in 7:15.
