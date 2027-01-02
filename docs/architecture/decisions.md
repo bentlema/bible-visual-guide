@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Review Proverbs 19–21 · Witnesses, trade and the cry of the poor · January 1, 2027
+
+Reviewed 90 verses across twelve sections. Added 28 reading links and a provisional buyer study. Verified 615 verses through Proverbs 21, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 22. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Proverbs 16–18 · Judgment, friendship and the first account · January 1, 2027
 
 Reviewed 85 verses across eleven sections. Added 29 reading links and a provisional wise servant study. Verified 525 verses through Proverbs 18, link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 19. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

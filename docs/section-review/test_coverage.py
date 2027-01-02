@@ -11,6 +11,14 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_proverbs_19_to_21_repeated_images(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for source, target in (("19:24-29", "Proverbs 26:13-16"),
+                               ("20:16-23", "Proverbs 27:7-16"),
+                               ("21:9-16", "Proverbs 25:23-28"),
+                               ("21:24-31", "Psalms 33:13-19")):
+            self.assertIn(["Proverbs " + source, "parallel", target], links)
+
     def test_proverbs_plans_furnace_and_speech(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for source, target in (("16:1-9", "21:1-8"), ("17:1-8", "27:17-22"),
