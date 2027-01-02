@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,473 reviewed section anchors with 5,594 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,478 reviewed section anchors with 5,612 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1031,3 +1031,7 @@ Read the opening beside 1 Kings 4 and Psalm 111. Compare Wisdom’s invitations 
 ## Proverbs 4–7
 
 Compare the pledge with 11:15 and the ant with 30:25. Follow the repeated language about folded hands from 6:10–11 to 24:33–34. Compare the lamp in 6:23 with Psalm 119:105. The door avoided in chapter 5 and approached in chapter 7 links two warnings without merging their characters.
+
+## Proverbs 8–9
+
+Compare the sea’s appointed boundary with Job 38 and the gathering of waters in Genesis 1. Follow the invitations in Proverbs 9 both in reading order and directly across the intervening counsel. The road toward death at the end of chapter 7 is a thematic parallel only.
