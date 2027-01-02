@@ -428,4 +428,47 @@ Read all 12 verses against 2 Samuel 8:13–14 and 1 Chronicles 18:12–13. Compa
 | 60:1–5 | Keep Joab’s action in the heading. The shaking earth and raised banner belong to the prayer. Verse 5 parallels 108:6. |
 | 60:6–12 | Compare 108:7–13. Preserve the address to Philistia in 60:8 beside the declaration of triumph over Philistia in 108:9. Leave the strong city unnamed. |
 
-Verified all 880 verses in 167 sections through Psalm 60. Next review Psalm 61. Formal inventory intake remains at 2 Samuel 1.
+Verified all 880 verses in 167 sections through Psalm 60.
+
+## Psalms 61–64 · Shelter, thirst and speech
+
+Read all 8, 12, 11 and 10 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 61:1–4 | The distant cry supplies no coordinates. Compare the sheltering wings in 57:1. |
+| 61:5–8 | Keep the request for the king’s years and the singer’s daily vows together without assigning a successor. |
+| 62:1–4 | The heading repeats the direction to Jeduthun already recorded at 39:1. The unstable wall describes the attackers in the KJV. |
+| 62:5–12 | Preserve the change from “not be greatly moved” in verse 2 to “not be moved” in verse 6. Weigh both ranks together. |
+| 63:1–5 | The heading places David in the wilderness of Judah. Leave the date, route and occasion open. The sanctuary is remembered. |
+| 63:6–11 | Distinguish night meditation from the early seeking in verse 1. Avoid adding another royal portrait from verse 11. |
+| 64:1–6 | Verse 3 identifies the arrows as bitter words. No named accusers appear. |
+| 64:7–10 | Preserve the sudden reversal of the shot and the role of the attackers’ own speech. |
+
+## Psalms 65–67 · Water, vows and blessing
+
+Read all 13, 20 and 7 verses respectively. The headings of Psalms 66 and 67 give no personal name.
+
+| Section | Decision |
+|---|---|
+| 65:1–5 | Retain Sion in the psalm. Follow the pronoun change from personal iniquity to shared transgressions. |
+| 65:6–13 | Keep the order of the agricultural details, from watered ridges and settled furrows to pasture and grain. |
+| 66:1–7 | Compare the sea and dry land with Exodus 14:22. Joshua 3:17 offers a second crossing parallel. The psalm does not name the Jordan. |
+| 66:8–12 | Silver illustrates testing of the community. Compare the different subject of the refining image in 12:6. |
+| 66:13–20 | A single voice takes up the vows. Pair “come and hear” in verse 16 with “come and see” in verse 5. |
+| 67:1–3 | Compare the shining face with Numbers 6:25. No priest is named in the song. |
+| 67:4–7 | Keep the repeated line in verses 3 and 5 around the appeal for the nations. Compare the harvest with 65:13. |
+
+## Psalm 68 · Wilderness march and sanctuary procession
+
+Read all 35 verses.
+
+| Section | Decision |
+|---|---|
+| 1–6 | Compare the opening appeal with Moses’ words in Numbers 10:35. Retain JAH in verse 4. Care for the solitary supplies no named adoption. |
+| 7–14 | Compare Sinai in Exodus 19:18 and the march, trembling earth and rain in Judges 5:4–5. Keep a provisional study of the unnamed woman dividing spoil at home, without a family assignment. |
+| 15–23 | Preserve “received gifts for men” in 68:18 and “gave gifts unto men” in Ephesians 4:8. The existing link permits comparison of the two KJV readings. |
+| 24–27 | Singers lead, players follow and the timbrels sound among them. Treat Benjamin, Judah, Zebulun and Naphtali as tribal references. No named ruler or individual prince is supplied. |
+| 28–35 | Retain the future language about gifts, Egyptian princes and Ethiopia. Leave particular embassies and reigns open. |
+
+Verified all 996 verses in 187 sections through Psalm 68. Next review Psalm 69. Formal inventory intake remains at 2 Samuel 1.

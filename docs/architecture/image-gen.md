@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Psalms 61–68 and trace the crossing and sanctuary procession · January 1, 2027
+
+Reviewed 116 verses in 20 sections. Added 35 scene links and one provisional prompt for the woman dividing spoil. Verified 996 verses through Psalm 68. Keep the wilderness occasion open and distinguish tribal names from individual portraits. All 225 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 69. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Psalms 55–60 and distinguish the valley of salt accounts · January 1, 2027
 
 Reviewed 87 verses in 14 sections. Added 31 scene links, five relationships and one provisional portrait prompt. Verified 880 verses through Psalm 60. Leave the cave location and the relationship between the valley of salt reports open. All 224 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 61. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
