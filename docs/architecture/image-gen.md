@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Trace Jehoshaphat’s teachers, judges and alliances in 2 Chronicles 17–20 · January 1, 2027
+
+Reviewed 101 verses in 18 sections. Added 22 scene links and 38 relationships for 4,147 links across 2,835 sections and 2,858 relationships. Checked all sixteen teachers and the line of Jahaziel. All 191 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 21. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review Abijah’s maternal notices and Asa’s reign in 2 Chronicles 13–16 · January 1, 2027
 
 Reviewed all 70 verses in 13 sections. Added 25 scene links and 11 relationships for totals of 4,125 links across 2,830 sections and 2,820 relationships. Preserved the maternal identity hold and flagged Baasha’s chronology. All 190 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 17. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

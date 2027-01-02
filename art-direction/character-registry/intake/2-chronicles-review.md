@@ -182,4 +182,50 @@ Read all 14 verses against 1 Kings 15–16.
 | 7–10 | Hanani contrasts reliance on Syria with the earlier deliverance. Preserve the mention of the Lubims in his speech without adding them to chapter 14’s muster. Record both rebuke and imprisonment. |
 | 11–14 | Retain the account of seeking physicians and the narrator’s spiritual assessment. Avoid an inferred diagnosis or depicting cremation from the burning alone. |
 
-Next review 2 Chronicles 17, tracing Jehoshaphat’s teaching delegation and commanders.
+## Chapter 17 · Teaching and defence
+
+Read all 19 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Asa is the immediate father. The reference to David is ancestral. Retain the removal of high places here alongside the later qualification in 20:33. |
+| 7–9 | Five princes, nine Levites and two priests travel with the book of the law. Keep the teaching prince Obadiah separate from the return register and Zebadiah the Levite separate from the ruler in 19:11. |
+| 10–13 | The Arabians bring 7,700 rams and as many he goats. The Philistines bring presents and tribute silver. |
+| 14–19 | Keep the companies in order. Judah has 300,000, 280,000 and 200,000. Benjamin has 200,000 and 180,000. The garrisons are additional. Zichri is Amasiah’s father. |
+
+## Chapter 18 · Ramothgilead
+
+Read all 34 verses alongside 1 Kings 22.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | The affinity precedes the visit by years. Avoid inventing a wedding scene here. |
+| 4–11 | Jehoshaphat asks for further inquiry. Keep Imla here alongside Imlah in Kings. The four hundred and Zedekiah’s iron horns belong at Samaria. |
+| 12–17 | Keep the messenger’s request and the king’s demand before the sheep vision. |
+| 18–27 | The heavenly council is reported by Micaiah. Do not give the unnamed spirit a personal identity. Preserve the orders to Amon and Joash. |
+| 28–34 | The captains mistake the robed king. The archer is unnamed and shoots at a venture. Ahab dies near sunset. |
+
+## Chapter 19 · Judges
+
+Read all 11 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | Jehu son of Hanani rebukes Jehoshaphat. Distinguish the father’s encounter with Asa in 16:7–10. |
+| 4–7 | Retain the journey and local appointments with the instruction against gifts and partiality. |
+| 8–11 | Amariah heads matters of the LORD and Zebadiah son of Ishmael heads royal matters. Neither office establishes kinship. |
+
+## Chapter 20 · Deliverance and the ships
+
+Read all 37 verses against the dedication prayer and 1 Kings 22:41–50.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Keep the initial report at Engedi and the gathering for a fast. The later prayer names mount Seir explicitly. |
+| 5–13 | The prayer recalls the sanctuary petitions in chapter 6. The children stand with the households. Abraham belongs to the recollection. |
+| 14–19 | Trace Mattaniah, Jeiel, Benaiah, Zechariah and Jahaziel. Keep descent from Asaph distinct from direct paternity. Retain the hold against importing the returned Mattaniah of 1 Chronicles 9:15. |
+| 20–25 | The singers precede Judah. The opposing forces turn on each other. Do not assign the ambush to Judah. Allow three days for gathering spoil. |
+| 26–30 | Mark day four at Berachah and the return to Jerusalem with the king leading. |
+| 31–37 | Retain age 35, reign of 25 years and Azubah daughter of Shilhi. Chronicles records joint construction for Tarshish. Kings names Ophir as destination and records a refused offer of sailors. Preserve both without asserting a second fleet. Eliezer son of Dodavah warns the king. |
+
+Next review 2 Chronicles 21, distinguishing the two royal houses and the names Jehoram and Joram.

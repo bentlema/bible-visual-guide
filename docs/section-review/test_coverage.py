@@ -11,6 +11,19 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_jehoshaphat_delegation_and_jahaziel(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        team = {b for a, r, b, ref in data["links"] if a == "JehoshaphatKing"
+                and r == "commissioned" and ref.startswith("2 Chronicles 17:")}
+        self.assertEqual(16, len(team))
+        self.assertIn("TeacherZebadiah", team)
+        self.assertNotIn("ZebadiahJudge", team)
+        edges = {(a, r, b) for a, r, b, _ in data["links"]}
+        line = ["MattaniahAsaph", "JeielLine", "BenaiahJeiel", "ZechariahJahaziel", "JahazielC"]
+        for father, son in zip(line, line[1:]):
+            self.assertIn((father, "parent_of", son), edges)
+        self.assertNotIn(("MattaniahReturn", "parent_of", "JeielLine"), edges)
+
     def test_abijah_maternal_reports_and_asa_seers(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, r, b) for a, r, b, _ in data["links"]}

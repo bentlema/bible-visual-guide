@@ -6033,7 +6033,29 @@
     "ZahamRoyal": "2-chronicles/zaham",
     "AttaiRoyal": "2-chronicles/attai-2-chronicles-11-20",
     "ZizaRoyal": "2-chronicles/ziza-2-chronicles-11-20",
-    "ShelomithRoyal": "2-chronicles/shelomith-2-chronicles-11-20"
+    "ShelomithRoyal": "2-chronicles/shelomith-2-chronicles-11-20",
+    "TeacherZechariah": "2-chronicles/zechariah-2-chronicles-17-7",
+    "TeacherNethaneel": "2-chronicles/nethaneel-2-chronicles-17-7",
+    "TeacherMichaiah": "2-chronicles/michaiah-2-chronicles-17-7",
+    "TeacherShemaiah": "2-chronicles/shemaiah-2-chronicles-17-8",
+    "TeacherNethaniah": "2-chronicles/nethaniah-2-chronicles-17-8",
+    "TeacherZebadiah": "2-chronicles/zebadiah-2-chronicles-17-8",
+    "TeacherAsahel": "2-chronicles/asahel-2-chronicles-17-8",
+    "TeacherShemiramoth": "2-chronicles/shemiramoth-2-chronicles-17-8",
+    "TeacherJehonathan": "2-chronicles/jehonathan-2-chronicles-17-8",
+    "TeacherAdonijah": "2-chronicles/adonijah-2-chronicles-17-8",
+    "TeacherTobijah": "2-chronicles/tobijah-2-chronicles-17-8",
+    "TeacherTobadonijah": "2-chronicles/tobadonijah",
+    "TeacherElishama": "2-chronicles/elishama-2-chronicles-17-8",
+    "TeacherJehoram": "2-chronicles/jehoram-2-chronicles-17-8",
+    "JehohananArmy": "2-chronicles/jehohanan-2-chronicles-17-15",
+    "ZichriArmy": "2-chronicles/zichri-2-chronicles-17-16",
+    "EliadaArmy": "2-chronicles/eliada-2-chronicles-17-17",
+    "JehozabadArmy": "2-chronicles/jehozabad-2-chronicles-17-18",
+    "IshmaelJudge": "2-chronicles/ishmael-2-chronicles-19-11",
+    "ZechariahJahaziel": "2-chronicles/zechariah-2-chronicles-20-14",
+    "BenaiahJeiel": "2-chronicles/benaiah-2-chronicles-20-14",
+    "DodavahFather": "2-chronicles/dodavah"
   },
   "columns": [
     "subject",
@@ -22961,6 +22983,234 @@
       "imprisoned",
       "HananiSeer",
       "2 Chronicles 16:10"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherZechariah",
+      "2 Chronicles 17:7-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherNethaneel",
+      "2 Chronicles 17:7-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherMichaiah",
+      "2 Chronicles 17:7-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherShemaiah",
+      "2 Chronicles 17:8-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherNethaniah",
+      "2 Chronicles 17:8-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherZebadiah",
+      "2 Chronicles 17:8-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherAsahel",
+      "2 Chronicles 17:8-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherShemiramoth",
+      "2 Chronicles 17:8-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherJehonathan",
+      "2 Chronicles 17:8-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherAdonijah",
+      "2 Chronicles 17:8-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherTobijah",
+      "2 Chronicles 17:8-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherTobadonijah",
+      "2 Chronicles 17:8-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherElishama",
+      "2 Chronicles 17:8-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "TeacherJehoram",
+      "2 Chronicles 17:8-9"
+    ],
+    [
+      "JehoshaphatKing",
+      "commissioned",
+      "BenhailC",
+      "2 Chronicles 17:7-9"
+    ],
+    [
+      "AdnahC",
+      "served",
+      "JehoshaphatKing",
+      "2 Chronicles 17:14-19"
+    ],
+    [
+      "JehohananArmy",
+      "served",
+      "JehoshaphatKing",
+      "2 Chronicles 17:14-19"
+    ],
+    [
+      "AmasiahC",
+      "served",
+      "JehoshaphatKing",
+      "2 Chronicles 17:14-19"
+    ],
+    [
+      "EliadaArmy",
+      "served",
+      "JehoshaphatKing",
+      "2 Chronicles 17:14-19"
+    ],
+    [
+      "JehozabadArmy",
+      "served",
+      "JehoshaphatKing",
+      "2 Chronicles 17:14-19"
+    ],
+    [
+      "ZichriArmy",
+      "parent_of",
+      "AmasiahC",
+      "2 Chronicles 17:16"
+    ],
+    [
+      "Ahab",
+      "persuaded",
+      "JehoshaphatKing",
+      "2 Chronicles 18:2-3"
+    ],
+    [
+      "JehoshaphatKing",
+      "urged_inquiry_by",
+      "Ahab",
+      "2 Chronicles 18:4-6"
+    ],
+    [
+      "Ahab",
+      "instructed",
+      "CourtAmon1Kings2226",
+      "2 Chronicles 18:25-26"
+    ],
+    [
+      "Ahab",
+      "instructed",
+      "CourtJoash1Kings2226",
+      "2 Chronicles 18:25-26"
+    ],
+    [
+      "JehuProphet",
+      "rebuked",
+      "JehoshaphatKing",
+      "2 Chronicles 19:2-3"
+    ],
+    [
+      "IshmaelJudge",
+      "parent_of",
+      "ZebadiahJudge",
+      "2 Chronicles 19:11"
+    ],
+    [
+      "JehoshaphatKing",
+      "charged",
+      "AmariahChief",
+      "2 Chronicles 19:8-11"
+    ],
+    [
+      "JehoshaphatKing",
+      "charged",
+      "ZebadiahJudge",
+      "2 Chronicles 19:8-11"
+    ],
+    [
+      "MattaniahAsaph",
+      "descended_from",
+      "AsaphSinger",
+      "2 Chronicles 20:14"
+    ],
+    [
+      "JeielLine",
+      "parent_of",
+      "BenaiahJeiel",
+      "2 Chronicles 20:14"
+    ],
+    [
+      "BenaiahJeiel",
+      "parent_of",
+      "ZechariahJahaziel",
+      "2 Chronicles 20:14"
+    ],
+    [
+      "ZechariahJahaziel",
+      "parent_of",
+      "JahazielC",
+      "2 Chronicles 20:14"
+    ],
+    [
+      "JahazielC",
+      "encouraged",
+      "JehoshaphatKing",
+      "2 Chronicles 20:15-17"
+    ],
+    [
+      "JehuProphet",
+      "recorded_acts_of",
+      "JehoshaphatKing",
+      "2 Chronicles 20:34"
+    ],
+    [
+      "JehoshaphatKing",
+      "allied_with",
+      "AhaziahKing",
+      "2 Chronicles 20:35-36"
+    ],
+    [
+      "DodavahFather",
+      "parent_of",
+      "EliezerShips",
+      "2 Chronicles 20:37"
+    ],
+    [
+      "EliezerShips",
+      "warned",
+      "JehoshaphatKing",
+      "2 Chronicles 20:37"
     ]
   ],
   "scene_reviews": {
