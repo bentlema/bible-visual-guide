@@ -6258,7 +6258,9 @@
     "RehumReturn": "ezra/rehum-ezra-2-2",
     "BaanahReturn": "ezra/baanah-ezra-2-2",
     "BarzillaiPriest": "ezra/barzillai-ezra-2-61",
-    "BarzillaiDaughter": "ezra/the-daughter-of-barzillai-whose-husband-took-the-family-name"
+    "BarzillaiDaughter": "ezra/the-daughter-of-barzillai-whose-husband-took-the-family-name",
+    "IddoProphetLine": "ezra/iddo-ezra-5-1",
+    "BerechiahProphetLine": "zechariah/berechiah-zechariah-1-1"
   },
   "columns": [
     "subject",
@@ -24272,6 +24274,132 @@
       "worked_with",
       "ZerubbabelC",
       "Ezra 3:2-3"
+    ],
+    [
+      "BishlamE",
+      "wrote_to",
+      "ArtaxLetter",
+      "Ezra 4:7"
+    ],
+    [
+      "MithredathLetter",
+      "wrote_to",
+      "ArtaxLetter",
+      "Ezra 4:7"
+    ],
+    [
+      "TabeelE",
+      "wrote_to",
+      "ArtaxLetter",
+      "Ezra 4:7"
+    ],
+    [
+      "RehumChancellor",
+      "worked_with",
+      "ShimshaiE",
+      "Ezra 4:8"
+    ],
+    [
+      "RehumChancellor",
+      "wrote_to",
+      "ArtaxLetter",
+      "Ezra 4:8-11"
+    ],
+    [
+      "ShimshaiE",
+      "wrote_to",
+      "ArtaxLetter",
+      "Ezra 4:8-11"
+    ],
+    [
+      "ArtaxLetter",
+      "commanded",
+      "RehumChancellor",
+      "Ezra 4:17-22"
+    ],
+    [
+      "ArtaxLetter",
+      "commanded",
+      "ShimshaiE",
+      "Ezra 4:17-22"
+    ],
+    [
+      "IddoProphetLine",
+      "parent_of",
+      "BerechiahProphetLine",
+      "Zechariah 1:1"
+    ],
+    [
+      "BerechiahProphetLine",
+      "parent_of",
+      "ZechariahProphet",
+      "Zechariah 1:1"
+    ],
+    [
+      "ZechariahProphet",
+      "descended_from",
+      "IddoProphetLine",
+      "Ezra 5:1"
+    ],
+    [
+      "HaggaiE",
+      "worked_with",
+      "ZerubbabelC",
+      "Ezra 5:1-2"
+    ],
+    [
+      "HaggaiE",
+      "worked_with",
+      "JeshuaHigh",
+      "Ezra 5:1-2"
+    ],
+    [
+      "ZechariahProphet",
+      "worked_with",
+      "ZerubbabelC",
+      "Ezra 5:1-2"
+    ],
+    [
+      "ZechariahProphet",
+      "worked_with",
+      "JeshuaHigh",
+      "Ezra 5:1-2"
+    ],
+    [
+      "TatnaiE",
+      "worked_with",
+      "ShetharE",
+      "Ezra 5:3"
+    ],
+    [
+      "TatnaiE",
+      "wrote_to",
+      "DariusE",
+      "Ezra 5:6-7"
+    ],
+    [
+      "ShetharE",
+      "wrote_to",
+      "DariusE",
+      "Ezra 5:6-7"
+    ],
+    [
+      "CyrusC",
+      "appointed",
+      "SheshbazzarE",
+      "Ezra 5:13-15"
+    ],
+    [
+      "DariusE",
+      "commanded",
+      "TatnaiE",
+      "Ezra 6:6-12"
+    ],
+    [
+      "DariusE",
+      "commanded",
+      "ShetharE",
+      "Ezra 6:6-12"
     ]
   ],
   "scene_reviews": {

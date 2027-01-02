@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,867 reviewed section anchors with 4,269 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,879 reviewed section anchors with 4,292 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -859,3 +859,7 @@ Compare the first-month Passover with Hezekiah’s delayed observance and follow
 ## Ezra 1–3
 
 Follow Cyrus's proclamation from the close of Chronicles into the return. Eight paired sections connect Ezra 2 with Nehemiah 7. Each register retains its own names and counts. The altar and foundation have separate scenes so the reader can follow the interval between them.
+
+## Ezra 4–6
+
+Follow the city correspondence through the enforcement order, then the temple inquiry from the site to the archives and back. Compare the two foundation accounts and use Zechariah 1:1 for the prophet's fuller descent.

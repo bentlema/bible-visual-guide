@@ -11,6 +11,16 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_ezra_letters_and_prophet_line(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, r, b) for a, r, b, _ in data["links"]}
+        self.assertIn(("IddoProphetLine", "parent_of", "BerechiahProphetLine"), edges)
+        self.assertIn(("BerechiahProphetLine", "parent_of", "ZechariahProphet"), edges)
+        self.assertNotIn(("IddoProphetLine", "parent_of", "ZechariahProphet"), edges)
+        self.assertNotEqual(data["people"]["IddoProphetLine"], "ezra/iddo-ezra-8-17")
+        self.assertIn(("RehumChancellor", "wrote_to", "ArtaxLetter"), edges)
+        self.assertIn(("TatnaiE", "wrote_to", "DariusE"), edges)
+
     def test_ezra_return_register(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         companions = {b for a, r, b, ref in data["links"]

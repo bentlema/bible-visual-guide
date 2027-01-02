@@ -38,4 +38,39 @@ Read all 13 verses.
 | 8–9 | In year two, month two, Levites aged twenty and above supervise. Leave the identity of the supervising Jeshua in verse 9 open. |
 | 10–13 | Give the older witnesses who remember the first house equal prominence with those shouting for joy. The crowd cannot distinguish the two sounds. |
 
-Next review Ezra 4 and distinguish the reigns named in the opposition accounts.
+## Chapter 4 · Opposition and the city correspondence
+
+Read all 24 verses. Follow the narrative order without assigning modern regnal dates.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Visitors cite Esarhaddon. The leaders cite Cyrus. The narrator traces obstruction through the reign of Darius. |
+| 6–7 | Separate the accusation under Ahasuerus from the writing to Artaxerxes. Keep this Mithredath distinct from the treasurer of 1:8 until corroborated. |
+| 8–16 | The chancellor and scribe predict revenue losses. Attribute this prediction to the senders. Rehum's office alone cannot identify him with the returnee of 2:2. |
+| 17–22 | The royal reply concerns the city and allows for a further command. |
+| 23–24 | Show enforcement, then mark the shift back to temple work. Avoid treating the letter as an explicit revocation of Cyrus's temple decree. |
+
+## Chapter 5 · The builders and the inquiry
+
+Read all 17 verses with Zechariah 1:1.
+
+| Verses | Decision |
+|---|---|
+| 1–2 | Ezra gives Iddo as Zechariah's ancestor. Zechariah 1:1 supplies Iddo → Berechiah → Zechariah. Keep the Casiphia leader in 8:17 separate. Both prophets help both leaders. |
+| 3–5 | The elders continue building pending the royal response. Avoid assigning the first person in verse 4 to a named speaker. |
+| 6–10 | Tatnai and Shetharboznai report to Darius. The letter repeats the inquiry from the officials' perspective. |
+| 11–17 | Preserve the elders' account of Cyrus appointing Sheshbazzar and of the governor laying the foundation alongside chapter 3. Leave the identification with Zerubbabel open. |
+
+## Chapter 6 · Search, decree and dedication
+
+Read all 22 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Search begins at Babylon. The roll turns up at Achmetha. The sixty cubits each for height and breadth belong to the recorded directions. |
+| 6–12 | Darius orders payment from tribute and daily supplies. The penalty remains a warning. |
+| 13–15 | Keep Cyrus, Darius and Artaxerxes in the command summary. Date completion to Adar 3 in Darius's sixth year. |
+| 16–18 | Record 100 bullocks, 200 rams, 400 lambs and twelve goats for the twelve tribes. |
+| 19–22 | Passover falls on day fourteen of month one. Preserve the seven days of celebration and the title king of Assyria without inferring a new personal identity. |
+
+Next review Ezra 7 and compare the priestly descent with 1 Chronicles 6.
