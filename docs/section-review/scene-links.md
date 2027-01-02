@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,674 reviewed section anchors with 3,858 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,687 reviewed section anchors with 3,876 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -781,3 +781,7 @@ Compare Simeon’s list in Genesis, Exodus and Numbers. Follow the opening of ch
 ## Levi’s register in 1 Chronicles 6
 
 Compare the two priestly registers with Exodus and Ezra. Follow Vashni to the parallel notice in Samuel without changing the displayed names. The city links to Joshua distinguish the summary totals from the place names actually supplied in Chronicles.
+
+## Issachar through Benjamin in 1 Chronicles 7–8
+
+Use the Genesis and Numbers links to compare names and households without treating census totals as additive. Follow the two Benjaminite registers separately. The second Gibeon link extends the comparison from Saul’s family to Azel’s descendants.
