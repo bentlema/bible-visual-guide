@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Psalms 25–32 and trace refuge and forgiveness · January 1, 2027
+
+Reviewed 115 verses in 24 sections and added 44 scene links. Verified all 427 verses through Psalm 32. The Sirion comparison follows Deuteronomy 3:9. Psalm 27:10 supplies no specific abandonment event. All 219 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 33. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Align Psalm 18 with 2 Samuel 22 and review Psalms 19–24 · January 1, 2027
 
 Reviewed 133 verses in 25 sections and added 44 scene links. Verified all 312 verses through Psalm 24. Saul’s pursuit of David is documented in 1 Samuel 23:25–28. Psalm 18 does not specify Maon. All 218 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 25. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
