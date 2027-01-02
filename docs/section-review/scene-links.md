@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,793 reviewed section anchors with 4,003 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,809 reviewed section anchors with 4,027 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -811,3 +811,7 @@ Compare the two counts within 1 Chronicles 23 and the transport duties in Number
 ## Musicians, gates and treasures
 
 Follow the three musical houses back to 1 Chronicles 16 and their service allocation in chapter 23. Compare the gatekeepers with chapter 9. The treasury section links back to both Levite registers in chapter 23 and the dedication of spoil in chapter 18. These paths support comparison without granting identity matches.
+
+## Closing chapters of 1 Chronicles
+
+Follow the monthly courses to the mighty men and the unfinished tally to the census. Read the pattern and gifts alongside the earlier preparations. Compare the second making of Solomon king with the earlier accession accounts, then use the final reign summary to return to Hebron or continue into 1 Kings 2.

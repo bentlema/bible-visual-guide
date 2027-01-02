@@ -3023,6 +3023,96 @@
       ],
       "decision": "Compare Jeriah of 23:19 without collapsing generations based solely on office and spelling.",
       "prompt": "A mature man with deep-set eyes, swept-back curls, a steel-grey beard and a green mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/jashobeam-course",
+      "name": "Jashobeam son of Zabdiel",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 27:2"
+      ],
+      "decision": "Use the explicit father. Hold equivalence to Adino, the Hachmonite and the Korhite for separate review.",
+      "prompt": "A broad-faced man with a short dark beard and a blue wool mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/michael-omri",
+      "name": "Michael father of Omri",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 27:18"
+      ],
+      "decision": "The Issachar appointment identifies his son. Keep other Michaels separate.",
+      "prompt": "An older man with swept grey hair, a narrow beard and a sage tunic. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/adiel-treasurer-father",
+      "name": "Adiel father of Azmaveth",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 27:25"
+      ],
+      "decision": "Do not infer identity with the earlier Adiel lists from the name alone.",
+      "prompt": "A mature man with thick brown brows, a rounded beard and an ochre wrap. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/uzziah-store-father",
+      "name": "Uzziah father of Jehonathan",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 27:25"
+      ],
+      "decision": "Keep the steward’s father distinct from the later king.",
+      "prompt": "A man with a long nose, wavy iron-grey hair and a rust linen mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/chelub-ezri",
+      "name": "Chelub father of Ezri",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 27:26"
+      ],
+      "decision": "The field supervisor’s father has no stated connection to the Judah register here.",
+      "prompt": "A man with an angular jaw, grey curls and an olive cloak. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/jonathan-uncle",
+      "name": "Jonathan uncle of David",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 27:32"
+      ],
+      "decision": "Retain the KJV kinship without assigning a parental branch or borrowing the face of Saul’s son.",
+      "prompt": "An elderly man with fine white hair, a trimmed beard and a muted purple mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/jehoiada-counsel",
+      "name": "Jehoiada son of Benaiah",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 27:34"
+      ],
+      "decision": "Keep the counsellor distinct from the father of the third captain.",
+      "prompt": "A man with a squared jaw, a black beard and a dark teal cloak. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/benaiah-counsel-father",
+      "name": "Benaiah father of Jehoiada",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 27:34"
+      ],
+      "decision": "Do not select either monthly captain as the father without corroboration.",
+      "prompt": "A mature man with silver temples, a full beard and a warm brown tunic. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/jehiel-gifts",
+      "name": "Jehiel the Gershonite receiving stones",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 29:8"
+      ],
+      "decision": "Compare Jehiel in 23:8 and Jehieli in 26:21 without assigning a father from office alone.",
+      "prompt": "A man with brown eyes, wavy black hair, a close beard and a slate blue mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -5884,7 +5974,59 @@
     "JeshaiahTreasury": "1-chronicles/jeshaiah-treasury",
     "ChenaniahJudge": "1-chronicles/chenaniah-judge",
     "HashabiahWest": "1-chronicles/hashabiah-west",
-    "JerijahChief": "1-chronicles/jerijah-chief"
+    "JerijahChief": "1-chronicles/jerijah-chief",
+    "ChrAmmizabad": "1-chronicles/ammizabad",
+    "ChrZebadiah1Chronicles277": "1-chronicles/zebadiah-1-chronicles-27-7",
+    "ChrShamhuth": "1-chronicles/shamhuth",
+    "ChrHeldai1Chronicles2715": "1-chronicles/heldai-1-chronicles-27-15",
+    "ChrZichri1Chronicles2716": "1-chronicles/zichri-1-chronicles-27-16",
+    "ChrEliezer1Chronicles2716": "1-chronicles/eliezer-1-chronicles-27-16",
+    "ChrMaachah1Chronicles2716": "1-chronicles/maachah-1-chronicles-27-16",
+    "ChrShephatiah1Chronicles2716": "1-chronicles/shephatiah-1-chronicles-27-16",
+    "ChrKemuel1Chronicles2717": "1-chronicles/kemuel-1-chronicles-27-17",
+    "ChrHashabiah1Chronicles2717": "1-chronicles/hashabiah-1-chronicles-27-17",
+    "ChrElihu1Chronicles2718": "1-chronicles/elihu-1-chronicles-27-18",
+    "ChrOmri1Chronicles2718": "1-chronicles/omri-1-chronicles-27-18",
+    "ChrObadiah1Chronicles2719": "1-chronicles/obadiah-1-chronicles-27-19",
+    "ChrIshmaiah": "1-chronicles/ishmaiah",
+    "ChrAzriel1Chronicles2719": "1-chronicles/azriel-1-chronicles-27-19",
+    "ChrJerimoth1Chronicles2719": "1-chronicles/jerimoth-1-chronicles-27-19",
+    "ChrAzaziah1Chronicles2720": "1-chronicles/azaziah-1-chronicles-27-20",
+    "ChrHoshea1Chronicles2720": "1-chronicles/hoshea-1-chronicles-27-20",
+    "ChrPedaiah1Chronicles2720": "1-chronicles/pedaiah-1-chronicles-27-20",
+    "ChrJoel1Chronicles2720": "1-chronicles/joel-1-chronicles-27-20",
+    "ChrZechariah1Chronicles2721": "1-chronicles/zechariah-1-chronicles-27-21",
+    "ChrIddo1Chronicles2721": "1-chronicles/iddo-1-chronicles-27-21",
+    "ChrJeroham1Chronicles2722": "1-chronicles/jeroham-1-chronicles-27-22",
+    "ChrAzareel1Chronicles2722": "1-chronicles/azareel-1-chronicles-27-22",
+    "ChrAzmaveth1Chronicles2725": "1-chronicles/azmaveth-1-chronicles-27-25",
+    "ChrJehonathan1Chronicles2725": "1-chronicles/jehonathan-1-chronicles-27-25",
+    "ChrEzri": "1-chronicles/ezri",
+    "ChrShimei1Chronicles2727": "1-chronicles/shimei-1-chronicles-27-27",
+    "ChrZabdi1Chronicles2727": "1-chronicles/zabdi-1-chronicles-27-27",
+    "ChrBaalhanan1Chronicles2728": "1-chronicles/baalhanan-1-chronicles-27-28",
+    "ChrJoash1Chronicles2728": "1-chronicles/joash-1-chronicles-27-28",
+    "ChrShitrai": "1-chronicles/shitrai",
+    "ChrShaphat1Chronicles2729": "1-chronicles/shaphat-1-chronicles-27-29",
+    "ChrObil": "1-chronicles/obil",
+    "ChrJehdeiah1Chronicles2730": "1-chronicles/jehdeiah-1-chronicles-27-30",
+    "ChrJaziz": "1-chronicles/jaziz",
+    "ChrAdlai": "1-chronicles/adlai",
+    "ChrHachmoni": "1-chronicles/hachmoni",
+    "ChrJehiel1Chronicles2732": "1-chronicles/jehiel-1-chronicles-27-32",
+    "ChrDodai": "1-chronicles/dodai",
+    "ChrMikloth1Chronicles274": "1-chronicles/mikloth-1-chronicles-27-4",
+    "JashobeamCourse": "1-chronicles/jashobeam-course",
+    "MichaelOmri": "1-chronicles/michael-omri",
+    "AdielTreasurerFather": "1-chronicles/adiel-treasurer-father",
+    "UzziahStoreFather": "1-chronicles/uzziah-store-father",
+    "ChelubEzri": "1-chronicles/chelub-ezri",
+    "JonathanUncle": "1-chronicles/jonathan-uncle",
+    "JehoiadaCounsel": "1-chronicles/jehoiada-counsel",
+    "BenaiahCounselFather": "1-chronicles/benaiah-counsel-father",
+    "JehielGifts": "1-chronicles/jehiel-gifts",
+    "ZabdielCourse": "1-chronicles/zabdiel-1-chronicles-27-2",
+    "JaasielBenjamin": "1-chronicles/jaasiel"
   },
   "columns": [
     "subject",
@@ -22284,6 +22426,288 @@
       "sibling_of",
       "ChrNethaniah1Chronicles252",
       "1 Chronicles 25:2"
+    ],
+    [
+      "Benaiah",
+      "parent_of",
+      "ChrAmmizabad",
+      "1 Chronicles 27:6"
+    ],
+    [
+      "Asahel",
+      "parent_of",
+      "ChrZebadiah1Chronicles277",
+      "1 Chronicles 27:7"
+    ],
+    [
+      "ChrZebadiah1Chronicles277",
+      "succeeded",
+      "Asahel",
+      "1 Chronicles 27:7"
+    ],
+    [
+      "ChrShamhuth",
+      "listed_with",
+      "ChrHeldai1Chronicles2715",
+      "1 Chronicles 27:8-15"
+    ],
+    [
+      "ChrZichri1Chronicles2716",
+      "parent_of",
+      "ChrEliezer1Chronicles2716",
+      "1 Chronicles 27:16"
+    ],
+    [
+      "ChrMaachah1Chronicles2716",
+      "parent_of",
+      "ChrShephatiah1Chronicles2716",
+      "1 Chronicles 27:16"
+    ],
+    [
+      "ChrKemuel1Chronicles2717",
+      "parent_of",
+      "ChrHashabiah1Chronicles2717",
+      "1 Chronicles 27:17"
+    ],
+    [
+      "ChrElihu1Chronicles2718",
+      "sibling_of",
+      "David",
+      "1 Chronicles 27:18"
+    ],
+    [
+      "ChrElihu1Chronicles2718",
+      "listed_with",
+      "ChrOmri1Chronicles2718",
+      "1 Chronicles 27:18"
+    ],
+    [
+      "ChrObadiah1Chronicles2719",
+      "parent_of",
+      "ChrIshmaiah",
+      "1 Chronicles 27:19"
+    ],
+    [
+      "ChrAzriel1Chronicles2719",
+      "parent_of",
+      "ChrJerimoth1Chronicles2719",
+      "1 Chronicles 27:19"
+    ],
+    [
+      "ChrAzaziah1Chronicles2720",
+      "parent_of",
+      "ChrHoshea1Chronicles2720",
+      "1 Chronicles 27:20"
+    ],
+    [
+      "ChrPedaiah1Chronicles2720",
+      "parent_of",
+      "ChrJoel1Chronicles2720",
+      "1 Chronicles 27:20"
+    ],
+    [
+      "ChrZechariah1Chronicles2721",
+      "parent_of",
+      "ChrIddo1Chronicles2721",
+      "1 Chronicles 27:21"
+    ],
+    [
+      "ChrJeroham1Chronicles2722",
+      "parent_of",
+      "ChrAzareel1Chronicles2722",
+      "1 Chronicles 27:22"
+    ],
+    [
+      "ChrAzmaveth1Chronicles2725",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrJehonathan1Chronicles2725",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrEzri",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrShimei1Chronicles2727",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrZabdi1Chronicles2727",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrBaalhanan1Chronicles2728",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrJoash1Chronicles2728",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrShitrai",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrShaphat1Chronicles2729",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrObil",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrJehdeiah1Chronicles2730",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrJaziz",
+      "served",
+      "David",
+      "1 Chronicles 27:25-31"
+    ],
+    [
+      "ChrAdlai",
+      "parent_of",
+      "ChrShaphat1Chronicles2729",
+      "1 Chronicles 27:29"
+    ],
+    [
+      "ChrHachmoni",
+      "parent_of",
+      "ChrJehiel1Chronicles2732",
+      "1 Chronicles 27:32"
+    ],
+    [
+      "ChrJehiel1Chronicles2732",
+      "served",
+      "David",
+      "1 Chronicles 27:32"
+    ],
+    [
+      "David",
+      "gave_pattern_to",
+      "Solomon",
+      "1 Chronicles 28:11-19"
+    ],
+    [
+      "Solomon",
+      "listed_with",
+      "Zadok",
+      "1 Chronicles 29:22"
+    ],
+    [
+      "ChrDodai",
+      "worked_with",
+      "ChrMikloth1Chronicles274",
+      "1 Chronicles 27:4"
+    ],
+    [
+      "ZabdielCourse",
+      "parent_of",
+      "JashobeamCourse",
+      "1 Chronicles 27:2"
+    ],
+    [
+      "MichaelOmri",
+      "parent_of",
+      "ChrOmri1Chronicles2718",
+      "1 Chronicles 27:18"
+    ],
+    [
+      "Abner",
+      "parent_of",
+      "JaasielBenjamin",
+      "1 Chronicles 27:21"
+    ],
+    [
+      "AdielTreasurerFather",
+      "parent_of",
+      "ChrAzmaveth1Chronicles2725",
+      "1 Chronicles 27:25"
+    ],
+    [
+      "UzziahStoreFather",
+      "parent_of",
+      "ChrJehonathan1Chronicles2725",
+      "1 Chronicles 27:25"
+    ],
+    [
+      "ChelubEzri",
+      "parent_of",
+      "ChrEzri",
+      "1 Chronicles 27:26"
+    ],
+    [
+      "JonathanUncle",
+      "uncle_of",
+      "David",
+      "1 Chronicles 27:32"
+    ],
+    [
+      "JonathanUncle",
+      "advised",
+      "David",
+      "1 Chronicles 27:32"
+    ],
+    [
+      "BenaiahCounselFather",
+      "parent_of",
+      "JehoiadaCounsel",
+      "1 Chronicles 27:34"
+    ],
+    [
+      "JehoiadaCounsel",
+      "succeeded",
+      "Ahithophel",
+      "1 Chronicles 27:34"
+    ],
+    [
+      "Abiathar",
+      "succeeded",
+      "Ahithophel",
+      "1 Chronicles 27:34"
+    ],
+    [
+      "David",
+      "encouraged",
+      "Solomon",
+      "1 Chronicles 28:20-21"
+    ],
+    [
+      "David",
+      "prayed_for",
+      "Solomon",
+      "1 Chronicles 29:19"
+    ],
+    [
+      "JehielGifts",
+      "descended_from",
+      "GershonGeRoll",
+      "1 Chronicles 29:8"
     ]
   ],
   "scene_reviews": {
@@ -23465,6 +23889,18 @@
       ],
       "action": "hold",
       "reason": "The seal list does not name Zaccur’s father. Keep this as a treasury genealogy study pending adjudication, without merging the signatory."
+    },
+    {
+      "person": "Adino",
+      "keep": [
+        "2 Samuel 23:8"
+      ],
+      "review": [
+        "1 Chronicles 27:2"
+      ],
+      "action": "hold",
+      "candidate": "JashobeamCourse",
+      "reason": "The monthly register names Jashobeam son of Zabdiel. The ranking of Adino among the mighty men does not establish the same father or identity."
     }
   ]
 }

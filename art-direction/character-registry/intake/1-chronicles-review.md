@@ -155,7 +155,36 @@ Read all 40 verses.
 | 23–37 | Keep the tribal figures separate. Distinguish leaders from those with them, particularly the two hundred heads of Issachar and the thousand captains of Naphtali. The eastern 120,000 are a joint figure. Do not equate the young Zadok with a priest solely by name. |
 | 38–40 | Return to the purpose of making David king over all Israel. Keep the three days of hospitality, prepared provisions and arriving supplies together. |
 
-Next review 1 Chronicles 13, beginning with the consultation and the journey of the ark.
+## Chapter 13 · The first journey of the ark
+
+Read all 14 verses. Compare 2 Samuel 6.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | David consults the leaders before gathering Israel. Keep the local spelling Uzza and show the new cart leaving Abinadab’s house with Ahio. |
+| 9–14 | Preserve Chidon here and Nachon in 2 Samuel 6:6. Distinguish David’s displeasure from his fear and mark the three months at the Gittite’s house. Do not infer identity with every later porter named Obededom. |
+
+## Chapter 14 · Jerusalem and the valley of Rephaim
+
+Read all 17 verses. Compare 2 Samuel 5.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Keep Hiram’s house-building mission separate from the birth register. Retain all thirteen entries, including Elpalet and Eliphalet, and the local reading Beeliada. |
+| 8–12 | The first inquiry precedes the direct advance. Place the burning of the abandoned gods after the victory at Baalperazim. |
+| 13–17 | A second inquiry changes the approach. Wait for the sound in the mulberry trees. Keep Gibeon to Gazer here and Geba to Gazer in 2 Samuel 5:25. |
+
+## Chapter 15 · The Levites carry the ark
+
+Read all 29 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–10 | Keep each company with its chief. Uriel has 120, Asaiah 220, Joel 130, Shemaiah 200, Eliel 80 and Amminadab 112. |
+| 11–15 | The two priests and six chiefs hear David recall the breach. Show sanctification before the Levites bear the ark on their shoulders with staves. |
+| 16–24 | Distinguish cymbals, psalteries and harps. Keep Chenaniah’s instruction, the gatekeepers and the seven priests with trumpets separate. |
+| 25–29 | Preserve the seven bullocks and seven rams. Keep Michal at the window while David dances. Leave the later dialogue in Samuel’s account. |
+
 ## Chapter 16 · The thanksgiving and continuing service
 
 Read all 43 verses.
@@ -287,4 +316,39 @@ Read all 32 verses alongside 9:19–21, 16:38 and 23:6–20.
 | 20–28 | Jehieli is explicitly father of Zetham and Joel. Retain descent from Laadan without automatically equating Jehieli and Jehiel. Keep Shebuel of Gershom separate from Heman’s son. Follow Eliezer through Rehabiah, Jeshaiah, Joram and Zichri to Shelomith. Earlier donors are remembered, not assembled together. |
 | 29–32 | Keep Chenaniah’s outward duties separate from the singer study. Distinguish Hashabiah’s western 1,700 from the 2,700 appointed over the eastern tribes. Hold the Jerijah and Jeriah identification for further evidence. |
 
-Next review 1 Chronicles 27, comparing the monthly divisions, tribal officers and royal stewards.
+## Chapter 27 · Royal administration
+
+Read all 34 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–15 | Twelve monthly courses of 24,000 rotate. Do not show them all on duty together. Hold the Adino anchor at 27:2 for review. Zabdiel is named as father of Jashobeam here. Distinguish Benaiah son of Jehoiada in month three from the Pirathonite in month eleven. Asahel precedes Zebadiah. |
+| 16–24 | Keep the two Manasseh entries. Retain Elihu as David’s brother without substituting Eliab. Joab’s unfinished census omitted those twenty and under. Compare 21:1–6 without deriving a new total. |
+| 25–31 | Twelve managers serve David. Keep the royal treasury separate from the sanctuary stores in chapter 26. Distinguish the vineyard from the cellar and the two herds by location. |
+| 32–34 | Jonathan is the king’s uncle. Leave the connecting parent unspecified. Hold the father of Jehoiada apart from both captains named Benaiah. Do not reverse the patronymic in verse 5. |
+
+## Chapter 28 · The pattern
+
+Read all 21 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | The royal offices lead into the assembly. Keep David’s wars, Solomon’s selection and the condition of obedience together. Covenant language adds no biological edge. |
+| 9–10 | Shift from the national charge to Solomon. Preserve both the invitation to seek and the warning against forsaking. |
+| 11–19 | Record the transfer of the pattern. Keep distinct treasuries, priestly courses and metal allocations in view. The passage specifies weighing without providing individual numerical weights. |
+| 20–21 | David encourages Solomon. The priests, Levites, skilled workers and princes are available to assist. |
+
+## Chapter 29 · Gifts, prayer and succession
+
+Read all 30 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Distinguish David’s own 3,000 talents of Ophir gold and 7,000 of refined silver from previous preparations. |
+| 6–9 | The leaders give 5,000 talents and 10,000 drams of gold, 10,000 talents of silver, 18,000 of brass and 100,000 of iron. Keep Jehiel the Gershonite distinct from Hachmoni’s son pending evidence. |
+| 10–19 | David attributes the gifts to God and prays for the people and Solomon. The patriarchs are invoked in prayer, not present in the assembly. |
+| 20–22 | The feast follows the next day’s offerings. Preserve the second making of Solomon king and Zadok’s priestly anointing. Compare 23:1 and 1 Kings 1:38–40 without treating the latter as an identical ceremony. |
+| 23–25 | Show the submission of the princes, mighty men and royal sons without inventing an individual attendance list. |
+| 26–30 | Keep the seven and thirty-three years given here and in 1 Kings 2:11. Preserve the additional six months in 2 Samuel 5:5 in that account. Cite the three records without staging a joint meeting of the seers. |
+
+Next review 2 Chronicles 1, comparing the assembly at Gibeon and Solomon’s request with 1 Kings 3.

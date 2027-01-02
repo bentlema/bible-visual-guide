@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Complete the 1 Chronicles section review and check all 29 chapters · January 1, 2027
+
+Reviewed the last 85 verses across 14 sections and restored missing review notes for chapters 13–15. Verified all 135 section ranges against the ledger and all 942 verses in sequence. Added 24 scene links, 47 relationships, nine portrait studies and an identity hold for the Adino anchor at 27:2. Totals are 4,027 links across 2,809 sections, 2,779 relationships and 265 studies. Local tests passed with 186 coverage and nine portrait checks using historical inventory. Continue at 2 Chronicles 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace musicians, gatekeepers and treasury families in 1 Chronicles 25–26 · January 1, 2027
 
 Reviewed 63 verses in seven sections and recorded all 24 musical lots. Added 13 scene links, 235 relationships and ten portrait studies for totals of 4,003 links across 2,793 sections, 2,732 relationships and 256 studies. Recorded Jehieli as father of Zetham and Joel while keeping Shimei’s parentage open. All 185 coverage and nine portrait tests passed locally using historical inventory. Continue at 1 Chronicles 27. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
