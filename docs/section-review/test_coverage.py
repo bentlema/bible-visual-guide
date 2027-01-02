@@ -11,6 +11,13 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalms_135_136_kings_and_refrain(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for song in ("Psalms 135:8-14", "Psalms 136:17-22"):
+            for target in ("Numbers 21:21-32", "Numbers 21:33-35", "Joshua 12:1-6"):
+                self.assertIn([song, "recalls", target], links)
+        self.assertIn(["Psalms 136:23-26", "continues", "Psalms 136:17-22"], links)
+
     def test_songs_of_degrees_vows_and_anointing(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         self.assertIn(["Psalms 132:1-5", "parallel", "2 Samuel 7:1-3"], links)
