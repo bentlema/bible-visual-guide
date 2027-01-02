@@ -4715,6 +4715,16 @@
       ],
       "decision": "The queen stands at the right hand in gold of Ophir. Leave her identity relative to the daughter in the procession open. Provisional visual study only. No automatic casting or rendering.",
       "prompt": "One fully clothed adult woman with dark almond-shaped eyes, softly arched brows and dark braided hair beneath a fine linen veil. Gold ornaments and gold-thread edging on a high-necked crimson mantle. Frontal head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth. Rich watercolor over fine engraved ink on warm ivory, no lettering. Features and palette are artistic choices."
+    },
+    {
+      "id": "psalms/guide-55",
+      "name": "David’s former guide in Psalm 55",
+      "stage": "adult",
+      "evidence": [
+        "Psalms 55:12-14"
+      ],
+      "decision": "Unnamed companion study. Compare Psalm 41:9 without assuming the same friend. No automatic casting or rendering.",
+      "prompt": "One fully clothed adult man with a long oval face, brown eyes, heavy brows, loose dark curls touched with grey and a rounded beard. Plain sand linen tunic and a slate blue wool mantle. Frontal head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth. Rich watercolor over fine engraved ink on warm ivory, no lettering or props. Age and features are artistic choices."
     }
   ],
   "people": {
@@ -8220,7 +8230,8 @@
     "AbimelechPsalm": "psalms/abimelech-heading-34",
     "FriendPsalm41": "psalms/familiar-friend-41",
     "KingPsalm45": "psalms/king-45",
-    "QueenPsalm45": "psalms/queen-45"
+    "QueenPsalm45": "psalms/queen-45",
+    "GuidePsalm55": "psalms/guide-55"
   },
   "columns": [
     "subject",
@@ -30470,6 +30481,36 @@
       "reported_whereabouts_of",
       "DavidFugitive",
       "1 Samuel 22:9-10"
+    ],
+    [
+      "GuidePsalm55",
+      "guide_of",
+      "DavidPsalm",
+      "Psalms 55:13"
+    ],
+    [
+      "GuidePsalm55",
+      "took_counsel_with",
+      "DavidPsalm",
+      "Psalms 55:14"
+    ],
+    [
+      "DavidFugitive",
+      "fled_from",
+      "SaulKing",
+      "Psalms 57:1"
+    ],
+    [
+      "SaulKing",
+      "sent_watchers_against",
+      "DavidFugitive",
+      "1 Samuel 19:11"
+    ],
+    [
+      "Michal",
+      "warned",
+      "DavidFugitive",
+      "1 Samuel 19:11"
     ]
   ],
   "scene_reviews": {

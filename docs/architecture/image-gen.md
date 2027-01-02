@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Psalms 55–60 and distinguish the valley of salt accounts · January 1, 2027
+
+Reviewed 87 verses in 14 sections. Added 31 scene links, five relationships and one provisional portrait prompt. Verified 880 verses through Psalm 60. Leave the cave location and the relationship between the valley of salt reports open. All 224 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 61. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Trace the Samuel accounts behind Psalms 50–54 · January 1, 2027
 
 Reviewed 64 verses in 11 sections with 25 scene links and three relationships. Verified all 793 verses through Psalm 54. Reused David’s unnamed mother and distinguished Doeg’s report from the two reports by the Ziphites. All 223 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 55. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

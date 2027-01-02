@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,222 reviewed section anchors with 5,037 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,240 reviewed section anchors with 5,068 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -963,3 +963,7 @@ Compare both refrains of Psalm 42 with Psalm 43:5. Numbers 26:11 and 2 Chronicle
 ## Psalms 50–54
 
 Compare the headings of Psalms 51 and 52 with the accounts of Nathan and Doeg. The mother in Psalm 51:5 links to the family scene at 1 Samuel 22:3. Psalm 54’s wording is closer to 1 Samuel 23:19 than to 26:1. Both reports remain accessible.
+
+## Psalms 55–60
+
+Psalm 57 links to both cave accounts as comparisons. Psalm 59 links to the watch on David’s house in 1 Samuel 19. Keep the three valley of salt reports distinct in the [reading notes](../../art-direction/character-registry/intake/psalms-review.md). Psalm 108:1–5 parallels 57:7–11 and 108:6–13 spans the break between the two Psalm 60 scenes.
