@@ -215,4 +215,54 @@ Read all 24 and 11 verses respectively.
 | 32:6–7 | Pair the refuge with 31:20. The flood illustrates protection. |
 | 32:8–11 | Leave the teaching voice without a new portrait. Preserve the bit and bridle comparison and the final communal appeal. |
 
-Verified all 427 verses in 95 sections through Psalm 32. Next review Psalm 33. Formal inventory intake remains at 2 Samuel 1.
+Verified all 427 verses in 95 sections through Psalm 32.
+
+## Psalm 33 · A community waits
+
+Read all 22 verses.
+
+| Section | Decision |
+|---|---|
+| 1–5 | No heading names the singer. Keep the call to the upright beside 32:11 without transferring authorship. |
+| 6–12 | Compare the gathered waters with Genesis 1:9–10 and the nations’ counsel with Psalm 2:1–3. |
+| 13–19 | Leave the king anonymous. Compare military confidence in 20:7 and the famine theme in 37:19. |
+| 20–22 | The first person plural frames the final appeal for mercy. |
+
+## Psalm 34 · David’s departure
+
+Read all 22 verses and compare 1 Samuel 21:10–15.
+
+| Section | Decision |
+|---|---|
+| 1–7 | The heading names Abimelech as the one who drove David away. David changes his behaviour in both accounts. The narrative names Achish king of Gath and gives the details at the gate. Keep these details in Samuel. |
+| 8–14 | Children are addressed as learners. No parentage follows. Compare 1 Peter 2:3 and 3:10–11. |
+| 15–22 | Extend the comparison to 1 Peter 3:12 for eyes, ears and face. Keep the unbroken bones link to John 19:36. |
+
+**Identity question.** Does Abimelech designate Achish here? The matching action supports comparison. Neither passage explicitly supplies the other name as a title or alias. Keep the heading’s dismissal relationship and a provisional adult prompt under its own review ID. Hold the possible match, leave David alone in the cast and defer any separate render. This preserves both readings without asserting that two historical men were present.
+
+## Psalms 35–36 · Witnesses and deceit
+
+Read all 28 and 12 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 35:1–10 | The chase and reversed trap are requests. Compare chaff in 1:4 and the net in 9:15. |
+| 35:11–18 | The language of friend, brother and mother describes the depth of mourning. No new family links. |
+| 35:19–28 | Compare the hatred without cause in 69:4 and John 15:25. Keep both psalm parallels available without asserting an exclusive source. |
+| 36:1–4 | Preserve David’s reflection and the wicked man’s self-flattery. Compare Romans 3:18 and the contrasting use of the bed in 4:4. |
+| 36:5–9 | Move from landscape to shelter and light. Compare the wings with 17:8. |
+| 36:10–12 | Keep the appeal for protection distinct from the closing description of the fallen. |
+
+## Psalm 37 · Patience and inheritance
+
+Read all 40 verses.
+
+| Section | Decision |
+|---|---|
+| 1–9 | Compare envy in 73:3. The cut grass illustrates the brevity of apparent prosperity. |
+| 10–17 | Keep the inheritance of the meek linked to Matthew 5:5. Contrast the weapons turned back on their owners with the request in 35:8. |
+| 18–26 | David speaks from old age in verse 25. Preserve his testimony without assigning an age, child or named debtor. |
+| 27–34 | Compare 34:14. The law carried in the heart precedes the account of threatened steps. |
+| 35–40 | Keep the green bay tree distinct from the fruitful tree of Psalm 1. Return to the empty place of 37:10. |
+
+Verified all 551 verses in 113 sections through Psalm 37. Next review Psalm 38. Formal inventory intake remains at 2 Samuel 1.

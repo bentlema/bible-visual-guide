@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,163 reviewed section anchors with 4,921 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,178 reviewed section anchors with 4,955 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -947,3 +947,7 @@ Eight links align six Psalm 18 scenes with five sections of 2 Samuel 22. The sce
 ## Psalms 25–32
 
 The link from Psalm 29 to Deuteronomy 3:9 identifies Sirion with Hermon. It makes no claim that the storm accompanied the battle with Og. Compare the hidden net in Psalms 25 and 31, the calls to courage in Psalms 27 and 31, and the questions about praise in death in Psalms 6 and 30. Luke 23:46 and Romans 4:6–8 retain their own narrative and teaching contexts.
+
+## Psalms 33–37
+
+Psalm 34 and 1 Samuel 21 share David’s change of behaviour. Compare the scenes while holding the Abimelech and Achish identification open. The 1 Peter 3 comparison spans Psalm 34:8–14 and 15–22. Compare hatred without cause at Psalms 35:19 and 69:4 alongside John 15:25.
