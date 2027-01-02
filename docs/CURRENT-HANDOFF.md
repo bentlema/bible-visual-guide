@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Proverbs 1–3 · Solomon, parental instruction and Wisdom’s public call · January 1, 2027
+
+Verified 90 verses in ten sections, 19 new reading links, unique pairs and unchanged cast. Added a text study for Wisdom outside the historical register. Local Python execution unavailable while offline. Continue at Proverbs 4. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Complete the Psalms scene review and verify every section has a reading link · January 1, 2027
 
 Reviewed the final 80 verses in 14 sections and added 28 reading links. Verified all 2,461 verses in order across 410 sections, each described and linked. Checked new targets, duplicate pairs and unchanged cast. Local Python execution unavailable while offline. Next review Proverbs 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

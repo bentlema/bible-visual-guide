@@ -11,6 +11,13 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_proverbs_opening_attribution_and_counsel(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["Proverbs 1:1-7", "parallel", "1 Kings 4:29-34"], links)
+        self.assertIn(["Proverbs 1:20-33", "parallel", "Proverbs 8:1-11"], links)
+        self.assertIn(["Hebrews 12:4-11", "recalls", "Proverbs 3:1-12"], links)
+        self.assertIn(["James 4:4-10", "recalls", "Proverbs 3:27-35"], links)
+
     def test_all_psalter_sections_have_scene_links(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         linked = {ref for a, _, b in links for ref in (a, b)}
