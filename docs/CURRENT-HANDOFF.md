@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Complete Nehemiah with the chamber, gate and priesthood reforms · January 1, 2027
+
+Reviewed the last 31 verses in seven sections, completing the supplemental reading of 406 verses in 74 sections. Added two provisional treasury prompts, 12 relationships and 14 scene links for 3,551 relationships and 4,466 links across 2,948 sections. Separated the royal identity reviews and preserved the unnamed marriage. All 207 coverage and nine portrait tests passed locally with historical inventory. Continue at Esther 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace the priestly succession and both wall processions in Nehemiah 12 · January 1, 2027
 
 Reviewed 47 verses across eight sections. Added 62 provisional portrait prompts, five identity holds, 98 relationships and 25 scene links for 3,539 relationships and 4,452 links across 2,945 sections. All 206 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 13. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

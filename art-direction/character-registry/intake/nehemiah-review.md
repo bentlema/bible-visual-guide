@@ -155,4 +155,18 @@ Read all 47 verses. Register entries are provisional portrait roles. Shared head
 | 38–43 | The second company passes the broad wall and reaches the prison gate. Both stand at the house of God. Preserve the seven trumpet priests and the following eight names separately. Jezrahiah oversees the singers. Include the rejoicing wives and children. |
 | 44–47 | Distinguish the historical reference to David and Asaph from the daily portions under Zerubbabel and Nehemiah. Compare the later interruption in 13:10–14. |
 
-Next review Nehemiah 13 alongside the earlier covenant obligations.
+## Chapter 13 · The return and the reforms
+
+Read all 31 verses against the pledges in chapter 10.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | Compare Deuteronomy 23:3–6 with Numbers 22–23. Keep Balaam in the recollection within the reading. |
+| 4–9 | Preserve the backward turn in verse 4. The chamber oversight does not settle Eliashib's identity with the high priest. Compare year thirty-two in 5:14 and the royal court of chapter 2. Keep the Ezra 4 and Ezra 7 matches on hold. The text leaves the interval before leave unspecified. |
+| 10–14 | Compare 10:37–39 and 12:44–47. Record three appointments with Hanan beside them. Keep Zadok the scribe and Pedaiah the Levite distinct from namesakes pending evidence. Preserve Hanan's descent through Zaccur and Mattaniah. |
+| 15–18 | Compare the pledge in 10:31. Distinguish the producers, traders from Tyre, buyers and nobles addressed. |
+| 19–22 | The governor's servants guard first. The Levites are ordered to cleanse themselves and keep the gates. Preserve the warning without inventing an arrest. |
+| 23–27 | Compare 1 Kings 11:1–8. Keep the language report collective. The account does not assign an individual mother, language or outcome to each child. |
+| 28–31 | Compare Eliashib and Joiada with 12:10 without merging roster records. The son-in-law is unnamed. Sanballat's daughter is implied by the marriage. Do not identify the son with Jonathan or assert a public expulsion beyond the narrator's wording. Compare the wood and firstfruits obligations in 10:34–35. |
+
+All 406 verses in 74 sections have received this supplemental reading. Continue at Esther 1.
