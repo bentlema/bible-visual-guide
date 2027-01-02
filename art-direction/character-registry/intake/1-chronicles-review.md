@@ -255,4 +255,36 @@ Read all 31 verses. Compare 1 Chronicles 18:16, 23 and 2 Samuel 8:17.
 | 7–19 | Record the 24 courses as a list. The eighth is Abijah. Retain the existing Luke 1:5–17 comparison without inferring biological descent from course membership. |
 | 20–31 | Compare Shubael with Shebuel and Shelomoth with Shelomith by branch and order. Retain descent rather than direct paternity for the following heads. Distinguish both Isshiahs. Keep Beno once in the graph. Mahli’s son Eleazar with no sons matches 23:21–22, so suppress a second genealogy here and flag the two inventory IDs for reconciliation. Preserve Jerimoth alongside Jeremoth in 23:23. |
 
-Next review 1 Chronicles 25, checking the musicians and all twenty-four lots.
+## Chapter 25 · Musicians
+
+Read all 31 verses. Compare the named households with the lots without using the sequence to create additional parentage.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Asaph has four named sons. The KJV says six for Jeduthun but names five. Keep Shimei at lot ten without identifying him as the sixth. Heman’s fourteen sons and three unnamed daughters remain distinct. |
+| 6–8 | Preserve the 288 trained singers and the participation of teachers and scholars. The total is consistent with 24 groups of twelve. Verse 9 does not independently state the size of Joseph’s group. |
+| 9–31 | Read two lots in verse 9 and one per verse thereafter. Compare Asarelah and Jesharelah, Zeri and Izri, Uzziel and Azareel, Shebuel and Shubael, Jerimoth and Jeremoth. Retain the readings below without automatically merging faces. |
+
+| Lot | Name | Lot | Name | Lot | Name |
+|---|---|---|---|---|---|
+| 1 | Joseph | 9 | Mattaniah | 17 | Joshbekashah |
+| 2 | Gedaliah | 10 | Shimei | 18 | Hanani |
+| 3 | Zaccur | 11 | Azareel | 19 | Mallothi |
+| 4 | Izri | 12 | Hashabiah | 20 | Eliathah |
+| 5 | Nethaniah | 13 | Shubael | 21 | Hothir |
+| 6 | Bukkiah | 14 | Mattithiah | 22 | Giddalti |
+| 7 | Jesharelah | 15 | Jeremoth | 23 | Mahazioth |
+| 8 | Jeshaiah | 16 | Hananiah | 24 | Romamtiezer |
+
+## Chapter 26 · Gates, treasures and officers
+
+Read all 32 verses alongside 9:19–21, 16:38 and 23:6–20.
+
+| Verses | Decision |
+|---|---|
+| 1–11 | The office and father support reusing Zechariah of 9:21. Keep Kore’s line independent of the singer Asaph. Hold the Obededom household apart from automatic identification with the ark host or earlier porter. Preserve the brethren wording for Elihu and Semachiah. Hosah appointed Simri chief despite his birth order. |
+| 12–19 | Compare Shelemiah and Meshelemiah by office and son. Keep the gate assignments distinct from birth order. The posts total 24 with two pairs at Asuppim and six in the west. |
+| 20–28 | Jehieli is explicitly father of Zetham and Joel. Retain descent from Laadan without automatically equating Jehieli and Jehiel. Keep Shebuel of Gershom separate from Heman’s son. Follow Eliezer through Rehabiah, Jeshaiah, Joram and Zichri to Shelomith. Earlier donors are remembered, not assembled together. |
+| 29–32 | Keep Chenaniah’s outward duties separate from the singer study. Distinguish Hashabiah’s western 1,700 from the 2,700 appointed over the eastern tribes. Hold the Jerijah and Jeriah identification for further evidence. |
+
+Next review 1 Chronicles 27, comparing the monthly divisions, tribal officers and royal stewards.
