@@ -11,6 +11,14 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalms_114_to_118_distinct_crossings_and_citations(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for target in ("Exodus 14:21-25", "Joshua 3:14-17"):
+            self.assertIn(["Psalms 114:1-4", "recalls", target], links)
+        self.assertIn(["Matthew 21:33-46", "recalls", "Psalms 118:19-24"], links)
+        self.assertIn(["Matthew 21:1-11", "recalls", "Psalms 118:25-29"], links)
+        self.assertIn(["Psalms 118:10-18", "parallel", "Exodus 15:1-12"], links)
+
     def test_psalm_107_and_113_comparisons(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for scene in ("Matthew 8:23-27", "Mark 4:35-41", "Luke 8:22-25"):

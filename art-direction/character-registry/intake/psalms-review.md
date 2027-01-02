@@ -779,4 +779,31 @@ Read all 10, 10 and 9 verses respectively.
 | 113:1–5 | Keep the question open through the section boundary. |
 | 113:6–9 | Compare 1 Samuel 2:5,8. Preserve an anonymous mother study without identifying her as Hannah or attaching a specific number of children. |
 
-Verified all 1,883 verses in 313 sections through Psalm 113. Next review Psalm 114. Formal inventory intake remains at 2 Samuel 1.
+Verified all 1,883 verses in 313 sections through Psalm 113.
+
+## Psalms 114–115 · Waters and witnesses
+
+Read all 8 and 18 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 114:1–4 | Separate the sea and Jordan. The leaping hills echo the movement of the flocks in the comparison. |
+| 114:5–8 | Let the questions precede the answer. Compare Horeb and Kadesh without assigning the flint to a single site. |
+| 115:1–8 | Contrast the maker’s working hands with the idol’s helpless hands. Include those who trust the work. |
+| 115:9–18 | Follow three calls to trust into blessings across generations. Aaron’s house is a collective address. |
+
+## Psalms 116–118 · Testimony and response
+
+Read all 19, 2 and 29 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 116:1–9 | Follow the shift from petition to speaking to one’s own soul and walking again. |
+| 116:10–19 | Keep the two vows around the servant’s testimony. The shared handmaid language in 86:16 and 116:16 cannot identify a mother or establish a shared lineage. |
+| 117:1–2 | Keep call and grounds together. Retain the Romans 15 citation. |
+| 118:1–9 | Revisit the three groups in Psalm 115 and retain the Hebrews 13 connection. |
+| 118:10–18 | Treat bees and thorns as similes. The song echoes Exodus 15:2 without identifying the singer as Moses. |
+| 118:19–24 | Keep the gate and rejected stone together. Trace the stone through the vineyard sayings, Acts 4 and 1 Peter 2. |
+| 118:25–29 | The entry narratives recall verse 26. Restore the sacrifice, cords and altar horns of verse 27. Keep procession branches in the Gospel settings. |
+
+Verified all 1,959 verses in 324 sections through Psalm 118. Next review Psalm 119. Formal inventory intake remains at 2 Samuel 1.

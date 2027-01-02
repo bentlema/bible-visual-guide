@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Review Psalms 114–118 and restore the altar scene · January 1, 2027
+
+Reviewed 76 verses in 11 sections and added 19 links. Verified 1,959 verses in 324 sections through Psalm 118, new targets, duplicate pairs and unchanged cast against retained KJV and GitHub data. Local Python tests unavailable while the executor is offline. Continue at Psalm 119. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Open Psalms Book V and review Psalms 107–113 · January 1, 2027
 
 Reviewed 123 verses in 18 sections. Added 34 scene links and one provisional anonymous portrait study. Verified 1,883 verses through Psalm 113, new link targets, duplicate pairs and unchanged cast tokens against retained KJV and GitHub data. The offline executor prevented local Python tests. GitHub validation pending. Continue at Psalm 114. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
