@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,279 reviewed section anchors with 5,159 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,295 reviewed section anchors with 5,196 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -979,3 +979,7 @@ John 2:17 and Romans 15:3 draw on different halves of Psalm 69:9. Matthew 27:34 
 ## Psalms 73–77
 
 Trace the shift of slippery ground in Psalm 73 from the speaker’s near fall to the fate of those he envied. Compare the music headings in Psalms 39, 62 and 77 with 1 Chronicles 25:6. Keep the leaders named in Psalm 77 distinct from the longer list at Micah 6:4.
+
+## Psalms 78–81
+
+Psalm 78 connects Shiloh with 1 Samuel 4 and David’s shepherding with 1 Samuel 16 and 2 Samuel 5 and 7. Preserve the order of the plagues in the song. Follow the flock from Psalm 79 into Psalm 80. The Meribah links from Psalm 81 retain both named accounts.
