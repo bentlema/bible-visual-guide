@@ -11,6 +11,15 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_song_roles_and_maternal_evidence(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        self.assertNotEqual(data["people"]["KeeperSong"], data["people"]["Shulamite"])
+        self.assertIn(["VineMother", "parent_of", "KeeperSong", "Song of Solomon 1:6"], data["links"])
+        self.assertIn(["Bathsheba", "crowned", "Solomon", "Song of Solomon 3:11"], data["links"])
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for ref in ("2 Samuel 12:24-25", "1 Kings 2:19-25"):
+            self.assertIn(["Song of Solomon 3:6-11", "parallel", ref], links)
+
     def test_ecclesiastes_complete_reading_and_siege(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         linked = {ref for a, _, b in links for ref in (a, b)}

@@ -4846,6 +4846,16 @@
       ],
       "decision": "Representative portrait for the comparison about sleep. Keep distinct from the solitary labourer in 4:8. No automatic casting or rendering.",
       "prompt": "One fully clothed adult man with dark brown eyes, short curly hair, a wide brow and a close beard. Plain flax tunic under a faded blue wool mantle. Head and shoulders at eye level. Face the camera squarely with direct gaze, a gentle smile, a closed mouth and no visible teeth. Rich watercolor with delicate engraved pen lines on warm ivory paper. No tools or lettering. Age, features and dress are artistic choices."
+    },
+    {
+      "id": "song-of-solomon/vineyard-keeper-voice-1",
+      "name": "The vineyard keeper speaking to the daughters of Jerusalem",
+      "stage": "adult",
+      "evidence": [
+        "Song of Solomon 1:5-6"
+      ],
+      "decision": "Provisional speaker study for the vineyard passage. The maternal relationship is explicit. Hold any match to the Shulamite or other speaking parts for review before casting. No automatic rendering.",
+      "prompt": "One fully clothed adult woman with a dark sun-browned complexion, dark brown eyes and black curls tucked into a plain linen head covering. Earth-red mantle over a high-necked cream tunic. Head and shoulders at eye level. Face the camera squarely with direct gaze, a gentle smile, a closed mouth and no visible teeth. Rich watercolor and fine engraved pen lines on warm ivory. No text or props. Adult age, hairstyle, eyes and dress are artistic choices."
     }
   ],
   "people": {
@@ -8353,7 +8363,8 @@
     "KingPsalm45": "psalms/king-45",
     "QueenPsalm45": "psalms/queen-45",
     "GuidePsalm55": "psalms/guide-55",
-    "CopyistPr": "proverbs/one-of-hezekiahs-copyists"
+    "CopyistPr": "proverbs/one-of-hezekiahs-copyists",
+    "KeeperSong": "song-of-solomon/vineyard-keeper-voice-1"
   },
   "columns": [
     "subject",
@@ -30723,6 +30734,18 @@
       "delivered_city_besieged_by",
       "SiegeEc",
       "Ecclesiastes 9:14-15"
+    ],
+    [
+      "VineMother",
+      "parent_of",
+      "KeeperSong",
+      "Song of Solomon 1:6"
+    ],
+    [
+      "Bathsheba",
+      "crowned",
+      "Solomon",
+      "Song of Solomon 3:11"
     ]
   ],
   "scene_reviews": {
