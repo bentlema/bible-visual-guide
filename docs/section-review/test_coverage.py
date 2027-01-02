@@ -11,6 +11,12 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_proverbs_fountain_road_and_meal_parallels(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for source, target in (("14:19-27", "13:13-18"), ("14:9-18", "16:25-33"),
+                               ("15:8-17", "17:1-8"), ("15:25-33", "18:9-15")):
+            self.assertIn(["Proverbs " + source, "parallel", "Proverbs " + target], links)
+
     def test_proverbs_balances_and_tillage(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for ref in ("Leviticus 19:29-37", "Proverbs 16:10-15", "Proverbs 20:16-23"):

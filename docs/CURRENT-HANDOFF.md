@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Proverbs 13–15 · A fountain of life, a seeming right way and a timely answer · January 1, 2027
+
+Reviewed 93 verses across twelve sections and added 29 reading links and a provisional widow portrait prompt. Verified all 440 verses through Proverbs 15, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 16. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Proverbs 10–12 · Paired sayings about work, speech and justice · January 1, 2027
 
 Reviewed 91 verses in twelve sections, added 28 reading links and drafted one representative portrait prompt. Verified 347 verses through Proverbs 12, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 13. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
