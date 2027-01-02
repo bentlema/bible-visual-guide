@@ -11,6 +11,17 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_rehoboam_children(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        parents = {(a, b) for a, rel, b, ref in data["links"] if rel == "parent_of"}
+        for child in ("JeushRoyal", "ShamariahRoyal", "ZahamRoyal"):
+            self.assertIn(("Rehoboam", child), parents)
+            for mother in ("MahalathC", "AbihailC", "MaachahQueen"):
+                self.assertNotIn((mother, child), parents)
+        for child in ("Abijam", "AttaiRoyal", "ZizaRoyal", "ShelomithRoyal"):
+            self.assertIn(("MaachahQueen", child), parents)
+            self.assertIn(("Rehoboam", child), parents)
+
     def test_dedication_prayer_and_response(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for petition in ("6:22-31", "6:40-42"):

@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Review Solomon’s later reign and Rehoboam in 2 Chronicles 8–12 · January 1, 2027
+
+Reviewed 107 verses across 21 sections. Added 26 scene links and 23 relationships for 4,100 links across 2,821 sections and 2,809 relationships. Kept three maternal assignments open in 11:18–19. All 189 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 13. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace the temple dedication and prayer in 2 Chronicles 5–7 · January 1, 2027
 
 Reviewed all 78 verses in 13 sections. Added 21 scene links and two relationships for totals of 4,074 links across 2,817 sections and 2,786 relationships. Distinguished the cloud from the later fire and linked the closing prayer to Psalm 132. All 188 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 8. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

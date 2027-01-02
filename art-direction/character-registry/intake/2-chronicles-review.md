@@ -78,4 +78,60 @@ Read all 22 verses alongside 1 Kings 8:62–66 and 9:1–9.
 | 11–16 | Both buildings are complete. Leave the interval after the feast unspecified. Compare Gibeon and the petitions about drought, blight and attentive hearing. Preserve the call to turn from wicked ways within the answer to Solomon. |
 | 17–22 | Distinguish the charge to Solomon from the plural warning against idolatry. The travellers’ exchange is prospective. Do not depict a ruined temple as the present setting. |
 
-Next review 2 Chronicles 8, comparing Solomon’s cities, service arrangements and fleet with 1 Kings 9.
+## Chapter 8 · Cities and service
+
+Read all 18 verses against 1 Kings 9.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Huram restores cities to Solomon here. Kings records Solomon giving Hiram twenty cities. Preserve both directions without assuming the same inventory. |
+| 7–11 | Keep 250 chief officers here and 550 in 1 Kings 9:23. Distinguish tribute, military command and the separate move of Pharaoh’s daughter because of the holy places. |
+| 12–16 | Preserve daily and festival service. Compare David’s orders for priests, Levites and porters in 1 Chronicles 23–26. |
+| 17–18 | The joint voyage returns 450 talents here against 420 in 1 Kings 9:28. Do not infer a fee or loss. |
+
+## Chapter 9 · Sheba and the close of Solomon’s reign
+
+Read all 31 verses against 1 Kings 4 and 10–11.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Keep the queen’s questions unspecified. Her observations include the attendants and the ascent to the house. |
+| 5–12 | Distinguish her 120 talents, spices and stones from the Ophir cargo. Keep algum and terraces here alongside almug and pillars in 1 Kings 10:12. |
+| 13–21 | Separate the annual 666 talents from merchant contributions. Use 600 shekels per target and 300 per shield here. Keep the two lions by the stays distinct from the twelve on the steps. |
+| 22–28 | Preserve 4,000 stalls for horses and chariots here alongside 40,000 stalls of horses for chariots in 1 Kings 4:26. Both name 12,000 horsemen. |
+| 29–31 | Distinguish the three sources named. Iddo’s visions concern Jeroboam. Rehoboam succeeds his father after forty years. |
+
+## Chapter 10 · Shechem
+
+Read all 19 verses against 1 Kings 11–12.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Retain the return from Egypt and the collective petition. The assembly is at Shechem. |
+| 6–11 | Keep the two consultations separate. The threats are proposed speech. |
+| 12–15 | The king answers on day three. Link to Ahijah’s word to Jeroboam without bringing him into the scene. |
+| 16–19 | Office, sender and death support the Hadoram and Adoram comparison at 1 Kings 12:18. No new identification with Adoniram follows from the shared office. |
+
+## Chapter 11 · Defence and household
+
+Read all 23 verses alongside 1 Kings 12 and 15.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Shemaiah turns the 180,000 home. Do not stage a battle. |
+| 5–12 | The fifteen towns are listed as defences, not an itinerary. |
+| 13–17 | Distinguish the displaced Levites from the later arrivals. Preserve three years of strengthening. |
+| 18–23 | The supplied conjunction in verse 18 complicates Abihail’s role. Retain the named fathers of Mahalath and Abihail. Leave the mother of Jeush, Shamariah and Zaham open. Preserve Maachah’s four children and Abijah’s appointment. Compare Abijam in 1 Kings 15:1–2. Hold the Absalom, Abishalom and Uriel ancestry question for 2 Chronicles 13:2. Do not infer that the seven named children exhaust the 28 sons and 60 daughters. |
+
+## Chapter 12 · Shishak and the succession
+
+Read all 16 verses against 1 Kings 14.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | In year five distinguish 1,200 chariots and 60,000 horsemen from the unnumbered accompanying people. |
+| 5–8 | Humbling brings partial deliverance. Service to Shishak remains. |
+| 9–12 | Trace the lost gold shields back to chapter 9 and show the guard returning the brass replacements after use. |
+| 13–16 | Naamah is Rehoboam’s mother. Retain age 41 at accession, seventeen years in Jerusalem and the conflict with Jeroboam before Abijah succeeds. |
+
+Next review 2 Chronicles 13, comparing Michaiah daughter of Uriel with the maternal evidence in chapter 11 and 1 Kings 15.

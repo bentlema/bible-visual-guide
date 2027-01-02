@@ -6026,7 +6026,14 @@
     "BenaiahCounselFather": "1-chronicles/benaiah-counsel-father",
     "JehielGifts": "1-chronicles/jehiel-gifts",
     "ZabdielCourse": "1-chronicles/zabdiel-1-chronicles-27-2",
-    "JaasielBenjamin": "1-chronicles/jaasiel"
+    "JaasielBenjamin": "1-chronicles/jaasiel",
+    "JerimothDavid": "2-chronicles/jerimoth-2-chronicles-11-18",
+    "JeushRoyal": "2-chronicles/jeush-2-chronicles-11-19",
+    "ShamariahRoyal": "2-chronicles/shamariah",
+    "ZahamRoyal": "2-chronicles/zaham",
+    "AttaiRoyal": "2-chronicles/attai-2-chronicles-11-20",
+    "ZizaRoyal": "2-chronicles/ziza-2-chronicles-11-20",
+    "ShelomithRoyal": "2-chronicles/shelomith-2-chronicles-11-20"
   },
   "columns": [
     "subject",
@@ -22750,6 +22757,144 @@
       "recalled",
       "David",
       "2 Chronicles 6:4-10"
+    ],
+    [
+      "Hiram",
+      "restored_cities_to",
+      "Solomon",
+      "2 Chronicles 8:2"
+    ],
+    [
+      "Solomon",
+      "relocated",
+      "EgyptBride",
+      "2 Chronicles 8:11"
+    ],
+    [
+      "Hiram",
+      "provided_ships_to",
+      "Solomon",
+      "2 Chronicles 8:18"
+    ],
+    [
+      "IddoSeer",
+      "recorded_visions_against",
+      "Jeroboam",
+      "2 Chronicles 9:29"
+    ],
+    [
+      "Rehoboam",
+      "answered",
+      "Jeroboam",
+      "2 Chronicles 10:12-15"
+    ],
+    [
+      "Rehoboam",
+      "sent",
+      "AdoramTribute",
+      "2 Chronicles 10:18"
+    ],
+    [
+      "David",
+      "parent_of",
+      "JerimothDavid",
+      "2 Chronicles 11:18"
+    ],
+    [
+      "JerimothDavid",
+      "parent_of",
+      "MahalathC",
+      "2 Chronicles 11:18"
+    ],
+    [
+      "EliabJ",
+      "parent_of",
+      "AbihailC",
+      "2 Chronicles 11:18"
+    ],
+    [
+      "Rehoboam",
+      "spouse_of",
+      "MahalathC",
+      "2 Chronicles 11:18"
+    ],
+    [
+      "Rehoboam",
+      "parent_of",
+      "JeushRoyal",
+      "2 Chronicles 11:18-19"
+    ],
+    [
+      "Rehoboam",
+      "parent_of",
+      "ShamariahRoyal",
+      "2 Chronicles 11:18-19"
+    ],
+    [
+      "Rehoboam",
+      "parent_of",
+      "ZahamRoyal",
+      "2 Chronicles 11:18-19"
+    ],
+    [
+      "Rehoboam",
+      "spouse_of",
+      "MaachahQueen",
+      "2 Chronicles 11:20-21"
+    ],
+    [
+      "Rehoboam",
+      "parent_of",
+      "AttaiRoyal",
+      "2 Chronicles 11:20"
+    ],
+    [
+      "Rehoboam",
+      "parent_of",
+      "ZizaRoyal",
+      "2 Chronicles 11:20"
+    ],
+    [
+      "Rehoboam",
+      "parent_of",
+      "ShelomithRoyal",
+      "2 Chronicles 11:20"
+    ],
+    [
+      "MaachahQueen",
+      "parent_of",
+      "AttaiRoyal",
+      "2 Chronicles 11:20"
+    ],
+    [
+      "MaachahQueen",
+      "parent_of",
+      "ZizaRoyal",
+      "2 Chronicles 11:20"
+    ],
+    [
+      "MaachahQueen",
+      "parent_of",
+      "ShelomithRoyal",
+      "2 Chronicles 11:20"
+    ],
+    [
+      "Rehoboam",
+      "appointed",
+      "Abijam",
+      "2 Chronicles 11:22"
+    ],
+    [
+      "ShemaiahKing",
+      "warned",
+      "Rehoboam",
+      "2 Chronicles 12:5"
+    ],
+    [
+      "ShemaiahKing",
+      "listed_with",
+      "IddoSeer",
+      "2 Chronicles 12:15"
     ]
   ],
   "scene_reviews": {
