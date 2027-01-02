@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Psalms 9–17 and connect parallel prayers · January 1, 2027
+
+Verified 97 additional verses in 23 sections and added 36 scene links. Coverage through Psalm 17 totals 179 verses in 46 sections. Preserve the unnamed speaker of Psalm 10 and distinguish feared outcomes from events. All 217 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 18 alongside 2 Samuel 22. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Psalms 1–8 and distinguish headings from prayers · January 1, 2027
 
 Verified 82 verses in 23 sections. Added 29 scene links and two relationships from the headings of Psalms 3 and 7. David fled from Absalom and sang concerning the words of Cush the Benjamite. All 216 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 9. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
