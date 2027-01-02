@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Preserve the Jerusalem family lines in Nehemiah 11 · January 1, 2027
+
+Reviewed 36 verses across six sections alongside 1 Chronicles 9. Added 12 provisional portrait prompts, one Jozabad identity hold, 54 relationships and 15 scene links for 3,441 relationships and 4,427 links across 2,937 sections. All 205 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 12. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace the prayer and 84 covenant entries in Nehemiah 9–10 · January 1, 2027
 
 Reviewed 77 verses across 13 sections. Added 47 provisional portrait prompts, four identity holds, 99 relationships and 27 scene links for 3,387 relationships and 4,412 links across 2,931 sections. Register positions remain distinct pending identity review. All 204 coverage and nine portrait tests passed locally with historical inventory. Continue at Nehemiah 11. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

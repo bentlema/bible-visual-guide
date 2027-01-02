@@ -125,4 +125,19 @@ Read all 39 verses. The register has 84 positions. The 83 sealed_with links conn
 | 32–34 | Keep the annual third of a shekel and the household wood lots distinct. |
 | 35–39 | Compare Numbers 18:8–32 for firstborn redemption and the tithe of tithes. Keep the priest's presence at collection distinct from the later delivery to the chambers. |
 
-Next review Nehemiah 11 and compare the Jerusalem residents with 1 Chronicles 9.
+## Chapter 11 · Jerusalem and the provincial towns
+
+Read all 36 verses alongside 1 Chronicles 9:1–22.
+
+| Verses | Decision |
+|---|---|
+| 1–2 | Rulers already live in the city. Preserve the one-in-ten lot and the blessing of willing settlers. The text does not give a separate volunteer count. |
+| 3–9 | Keep 468 sons of Perez and 928 in the Benjamin account distinct from the figures 690 and 956 in Chronicles. Both registers name Sallu son of Meshullam. Compare Joed here with Hodaviah there before combining either line. Leave Shiloni in the reading pending clarification of the designation. |
+| 10–14 | Seraiah occupies the position held by Azariah in 1 Chronicles 9:11. Keep both readings. Nehemiah gives Pashur → Zechariah → Amzi → Pelaliah → Jeroham → Adaiah. The shorter Chronicles list supplies no basis for removing the middle three. Keep Amashai and Maasiai under comparison. Preserve 822, 242 and 128 under their respective headings. |
+| 15–19 | Compare Hashub and Hasshub in the shared Shemaiah line. Keep Hashabiah son of Bunni distinct from Jeduthun's son. Retain Zabdi and Micha here alongside Zichri and Micah in Chronicles. Preserve Abda son of Shammua separately from Obadiah son of Shemaiah. The 172 city gatekeepers and 212 chosen porters in 1 Chronicles 9:22 have different descriptions. |
+| 20–24 | Ziha and Gispa supervise the Nethinims. Keep the Mattaniah and Micha pair in Uzzi's line separate from the prayer leader pending corroboration. Pethahiah descends from Zerah through Meshezabeel. Leave the king unnamed. |
+| 25–36 | Jeshua in verse 26 is a settlement. Compare Joshua 15 and 18 for place names without equating the earlier allotments with this later settlement list. |
+
+Hold the Jozabad match with Ezra 8:33. Both passages concern Levites, but only Ezra supplies Jeshua as father. The new portrait study is provisional.
+
+Next review Nehemiah 12 and distinguish the priestly generations from the dedication processions.

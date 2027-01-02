@@ -11,6 +11,18 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_nehemiah_resident_lines(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        parents = {(a, b) for a, r, b, _ in data["links"] if r == "parent_of"}
+        chain = ["Resident" + n + "12" for n in (
+            "Pashur", "Zechariah", "Amzi", "Pelaliah", "Jeroham", "Adaiah")]
+        self.assertTrue(set(zip(chain, chain[1:])) <= parents)
+        self.assertNotIn((chain[0], chain[4]), parents)
+        self.assertIn(("ResidentJoed7", "ResidentMeshullam7"), parents)
+        self.assertIn(("ResidentMeshullam7", "SalluN"), parents)
+        self.assertNotIn(("ChrHodaviah1Chronicles97", "ResidentMeshullam7"), parents)
+        self.assertIn(("ResidentHilkiah11", "SeraiahResident"), parents)
+
     def test_nehemiah_seals_and_repeated_names(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         seals = [b for a, r, b, v in data["links"] if a == "NehemiahGov"
