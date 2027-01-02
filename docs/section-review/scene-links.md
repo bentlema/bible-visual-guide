@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,511 reviewed section anchors with 5,669 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,523 reviewed section anchors with 5,698 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1043,3 +1043,7 @@ Compare the wise son in 10:1 with 15:20 and the fortified city in 10:15 with 18:
 ## Proverbs 13–15
 
 Compare the fountain and snares in 13:14 and 14:27. The road that seems right recurs in 14:12 and 16:25. Pair the two meals of 15:17 with the quiet morsel of 17:1. Read the closing words about humility in 15:33 beside 18:12.
+
+## Proverbs 16–18
+
+Compare the weighing of spirits in 16:2 with hearts in 21:2. Follow the fining pot and furnace from 17:3 to 27:21 and the talebearer’s wounds from 18:8 to 26:22. Compare friendship in adversity in 17:17 with the friend closer than a brother in 18:24.

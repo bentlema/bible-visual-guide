@@ -104,4 +104,24 @@ Read all 25, 35 and 33 verses respectively. Link the shared images while preserv
 | 15:18–24 | Compare 10:1. The second half of 15:20 describes contempt toward the mother. |
 | 15:25–33 | Keep the widow distinct from the fatherless in 23:10 and the greedy household in 15:27. |
 
-Verified 440 verses across 55 sections through Proverbs 15. Next review Proverbs 16. Formal inventory intake remains at 2 Samuel 1.
+Verified 440 verses across 55 sections through Proverbs 15.
+
+## Proverbs 16–18 · Judgment, friendship and the first account
+
+Read all 33, 28 and 24 verses respectively. Keep the proverbs about gifts separate. The holder values a gift in 17:8, a wicked person takes one to corrupt judgment in 17:23 and a gift opens access in 18:16. Only the middle passage specifies the corrupt purpose. The servant of 17:2 receives a representative portrait study.
+
+| Section | Decision |
+|---|---|
+| 16:1–9 | Give the weighing of spirits to the LORD. The human subject devises the way. |
+| 16:10–15 | Keep the king unnamed and the cloud a comparison for favour. |
+| 16:16–24 | Keep the wellspring of understanding and honeycomb of pleasant words distinct. |
+| 16:25–33 | Retain the condition in verse 31 and the LORD’s disposal of the lot in verse 33. |
+| 17:1–8 | The servant’s place in the inheritance gives no genealogy. The gift is seen through its holder’s eyes. |
+| 17:9–17 | Keep the bear and escaping water as separate comparisons. |
+| 17:18–22 | The pledge supplies no cause for the father’s grief. |
+| 17:23–28 | Keep the corrupt purpose explicit here. Silence can affect reputation without proving understanding. |
+| 18:1–8 | Verse 1 supplies no interruption of a council. Keep its seeker separate from the fool of verse 2. |
+| 18:9–15 | Brother in verse 9 is a comparison. Keep the wealthy man’s imagined wall distinct from the tower. |
+| 18:16–24 | The neighbour examines the claim in verse 17. No second witness or verdict is specified. |
+
+Verified 525 verses across 66 sections through Proverbs 18. Next review Proverbs 19. Formal inventory intake remains at 2 Samuel 1.
