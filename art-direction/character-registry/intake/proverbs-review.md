@@ -21,4 +21,27 @@ Read all 33, 22 and 35 verses respectively. The heading establishes Solomon’s 
 | 3:21–26 | Keep the promise of confidence distinct from a staged disaster. |
 | 3:27–35 | The warning against delay concerns goods already available. Compare James 4 and 1 Peter 5. |
 
-Verified 90 verses across 10 sections through Proverbs 3. Next review Proverbs 4. Formal inventory intake remains at 2 Samuel 1.
+Verified 90 verses across 10 sections through Proverbs 3.
+
+## Proverbs 4–7 · Instruction across generations and the view from the casement
+
+Read all 27, 23, 35 and 27 verses respectively. Use the existing young man, woman and absent householder records for chapter 7. Record the woman addressing the young man (7:13–15), her report about the householder (7:19–20) and the young man following her (7:22). The last action is confined to the episode. Keep the absent role available for reference without showing the journey as observed history.
+
+| Section | Decision |
+|---|---|
+| 4:1–9 | Keep the two generations of instruction clear. Only beloved supplies no unique birth order. |
+| 4:10–19 | Keep the bread and wine of violence in the warning. |
+| 4:20–27 | Preserve the sequence from listening to conduct. |
+| 5:1–6 | The woman has no supplied name or link to the later street encounter. |
+| 5:7–14 | The lament is a consequence to avoid. |
+| 5:15–23 | The wife of youth is unnamed. Keep the couple apart from the final image of entanglement. |
+| 6:1–5 | Keep the parties to the pledge distinct without assigning an amount. |
+| 6:6–11 | Compare the repeated warning in 24:33–34 and the ants in 30:25. |
+| 6:12–19 | Keep the six then seven construction as one list of seven. |
+| 6:20–35 | Keep theft and adultery as separate examples with different outcomes. |
+| 7:1–5 | Figurative kinship creates no ancestry links. |
+| 7:6–9 | Do not equate the observed young man with the son addressed earlier. |
+| 7:10–20 | The householder is a reported participant. The narrator does not see his departure or return. |
+| 7:21–27 | The comparisons describe peril. Leave the young man’s eventual fate unresolved. |
+
+Verified 202 verses across 24 sections through Proverbs 7. Next review Proverbs 8. Formal inventory intake remains at 2 Samuel 1.

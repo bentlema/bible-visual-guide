@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Review Proverbs 4–7 · Instruction across generations and the view from the casement · January 1, 2027
+
+Reviewed 112 verses in 14 sections and added 26 reading links and three evidenced relationships. Verified all 202 verses through Proverbs 7, link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Proverbs 8. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Proverbs 1–3 · Solomon, parental instruction and Wisdom’s public call · January 1, 2027
 
 Verified 90 verses in ten sections, 19 new reading links, unique pairs and unchanged cast. Added a text study for Wisdom outside the historical register. Local Python execution unavailable while offline. Continue at Proverbs 4. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

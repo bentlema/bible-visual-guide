@@ -30568,6 +30568,24 @@
       "directed_psalm_to",
       "JeduthunC",
       "Psalms 77:1"
+    ],
+    [
+      "WomanPr",
+      "addressed",
+      "SimplePr",
+      "Proverbs 7:13-15"
+    ],
+    [
+      "WomanPr",
+      "reported_whereabouts_of",
+      "AbsentPr",
+      "Proverbs 7:19-20"
+    ],
+    [
+      "SimplePr",
+      "followed",
+      "WomanPr",
+      "Proverbs 7:22"
     ]
   ],
   "scene_reviews": {
