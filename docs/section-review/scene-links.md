@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,630 reviewed section anchors with 3,786 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,634 reviewed section anchors with 3,802 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -765,3 +765,7 @@ The paired dates in 18:9–12 return to the fall reported in 17:1–6. Follow th
 ## Josiah’s household and reforms in 2 Kings 21–23
 
 Compare accession and later temple repairs by age. Follow the private reading to the inquiry and then the public covenant. Keep the delegation lists source-specific while Achbor and Abdon remain under review. Compare the burial promise and the accounts of Megiddo without recasting them as a single journey.
+
+## The last two chapters of 2 Kings
+
+Follow the surrender in chapter 24 to the later release, and distinguish both from the final siege. The Jeremiah parallels preserve different dates, measurements and counts. The genealogy in 1 Chronicles 3:15 supports the uncle relationship in 2 Kings 24:17. Do not merge the next verse’s Zedekiah by name alone.

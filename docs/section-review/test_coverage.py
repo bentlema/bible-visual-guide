@@ -11,6 +11,16 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_exile_generation_and_release(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertIn(("Jehoiakim", "parent_of", "JehoiachinYoung"), edges)
+        self.assertIn(("ZedekiahKing", "uncle_of", "JehoiachinYoung"), edges)
+        self.assertNotIn(("ZedekiahKing", "sibling_of", "JehoiachinYoung"), edges)
+        self.assertIn(("Evilmerodach", "released", "JehoiachinOld"), edges)
+        self.assertEqual(data["people"]["JehoiachinYoung"], data["people"]["JehoiachinOld"])
+        self.assertNotEqual(data["people"]["SeraiahPriest"], data["people"]["KingsSeraiah2Kings2523"])
+
     def test_josiah_sons_have_distinct_mothers(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
