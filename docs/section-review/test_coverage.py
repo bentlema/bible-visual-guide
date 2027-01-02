@@ -11,6 +11,18 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_davids_roster_keeps_patronymics_and_repeated_names(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        for father, son in (("ChrEzbai", "Naarai"), ("ChrHaggeri", "Mibhar")):
+            self.assertIn((father, "parent_of", son), edges)
+            self.assertIn((son, "served", "David"), edges)
+        for first, second in (("ChrJeremiah1Chronicles1210", "ChrJeremiah1Chronicles1213"),
+                              ("ChrJozabad1Chronicles1220Mention1", "ChrJozabad1Chronicles1220Mention2")):
+            self.assertNotEqual(data["people"][first], data["people"][second])
+            for name in (first, second):
+                self.assertIn((name, "assisted", "David"), edges)
+
     def test_chronicles_preserves_intervening_names(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}

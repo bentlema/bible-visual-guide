@@ -2801,6 +2801,26 @@
       ],
       "decision": "Compare Micha and Zabdi in Nehemiah 11:17. Do not share a likeness across these readings pending review.",
       "prompt": "A mature man with hazel eyes, a broad forehead, close black curls and a short beard above a slate blue mantle. Single fully clothed subject. Frontal head and shoulders, rich watercolor over fine engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/naarai-son-of-ezbai",
+      "name": "Naarai son of Ezbai",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 11:37"
+      ],
+      "decision": "Keep the Chronicles name and father. Do not assign a corresponding likeness from 2 Samuel 23 by roster position.",
+      "prompt": "A long face with a high brow, dark brown eyes, close curls and a short squared beard. Muted olive wool over cream linen. Fully clothed single adult, frontal head and shoulders, rich watercolor over fine engraved ink on plain warm ivory, no text. Age, features and colours are artistic choices. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/mibhar-son-of-haggeri",
+      "name": "Mibhar son of Haggeri",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 11:38"
+      ],
+      "decision": "Keep the Chronicles name and father. Do not assign a corresponding likeness from 2 Samuel 23 by roster position.",
+      "prompt": "A broad cheek line, deep brown eyes, wavy black hair and a neat full beard. Faded red wool mantle over a sand-coloured tunic. Fully clothed single adult, frontal head and shoulders, rich watercolor over fine engraved ink on plain warm ivory, no text. Age, features and colours are artistic choices. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -5438,7 +5458,76 @@
     "ChrKore1Chronicles919": "1-chronicles/kore-1-chronicles-9-19",
     "ChrZechariah1Chronicles937": "1-chronicles/zechariah-1-chronicles-9-37",
     "PashurChron": "1-chronicles/pashur-father-of-jeroham",
-    "MicahChron": "1-chronicles/micah-father-of-mattaniah"
+    "MicahChron": "1-chronicles/micah-father-of-mattaniah",
+    "ChrAhijah1Chronicles1136": "1-chronicles/ahijah-1-chronicles-11-36",
+    "ChrHezro": "1-chronicles/hezro",
+    "ChrZabad1Chronicles1141": "1-chronicles/zabad-1-chronicles-11-41",
+    "ChrAdina": "1-chronicles/adina",
+    "ChrHanan1Chronicles1143": "1-chronicles/hanan-1-chronicles-11-43",
+    "ChrJoshaphat": "1-chronicles/joshaphat",
+    "ChrUzzia": "1-chronicles/uzzia",
+    "ChrShama": "1-chronicles/shama",
+    "ChrJehiel1Chronicles1144": "1-chronicles/jehiel-1-chronicles-11-44",
+    "ChrJediael1Chronicles1145": "1-chronicles/jediael-1-chronicles-11-45",
+    "ChrJoha1Chronicles1145": "1-chronicles/joha-1-chronicles-11-45",
+    "ChrEliel1Chronicles1146": "1-chronicles/eliel-1-chronicles-11-46",
+    "ChrJeribai": "1-chronicles/jeribai",
+    "ChrJoshaviah": "1-chronicles/joshaviah",
+    "ChrIthmah": "1-chronicles/ithmah",
+    "ChrEliel1Chronicles1147": "1-chronicles/eliel-1-chronicles-11-47",
+    "ChrObed1Chronicles1147": "1-chronicles/obed-1-chronicles-11-47",
+    "ChrJasiel": "1-chronicles/jasiel",
+    "ChrEzbai": "1-chronicles/ezbai",
+    "ChrHaggeri": "1-chronicles/haggeri",
+    "ChrAhlai": "1-chronicles/ahlai",
+    "ChrShiza": "1-chronicles/shiza",
+    "ChrMaachah1Chronicles1143": "1-chronicles/maachah-1-chronicles-11-43",
+    "ChrHothan": "1-chronicles/hothan",
+    "ChrShimri1Chronicles1145": "1-chronicles/shimri-1-chronicles-11-45",
+    "ChrElnaam": "1-chronicles/elnaam",
+    "ChrAhiezer1Chronicles123": "1-chronicles/ahiezer-1-chronicles-12-3",
+    "ChrJoash1Chronicles123": "1-chronicles/joash-1-chronicles-12-3",
+    "ChrJeziel": "1-chronicles/jeziel",
+    "ChrPelet1Chronicles123": "1-chronicles/pelet-1-chronicles-12-3",
+    "ChrBerachah": "1-chronicles/berachah",
+    "ChrJehu1Chronicles123": "1-chronicles/jehu-1-chronicles-12-3",
+    "ChrJeremiah1Chronicles124": "1-chronicles/jeremiah-1-chronicles-12-4",
+    "ChrJahaziel1Chronicles124": "1-chronicles/jahaziel-1-chronicles-12-4",
+    "ChrJohanan1Chronicles124": "1-chronicles/johanan-1-chronicles-12-4",
+    "ChrJosabad": "1-chronicles/josabad",
+    "ChrEluzai": "1-chronicles/eluzai",
+    "ChrJerimoth1Chronicles125": "1-chronicles/jerimoth-1-chronicles-12-5",
+    "ChrBealiah": "1-chronicles/bealiah",
+    "ChrShemariah1Chronicles125": "1-chronicles/shemariah-1-chronicles-12-5",
+    "ChrShephatiah1Chronicles125": "1-chronicles/shephatiah-1-chronicles-12-5",
+    "ChrElkanah1Chronicles126": "1-chronicles/elkanah-1-chronicles-12-6",
+    "ChrJesiah": "1-chronicles/jesiah",
+    "ChrJoezer": "1-chronicles/joezer",
+    "ChrJashobeam": "1-chronicles/jashobeam",
+    "ChrJoelah": "1-chronicles/joelah",
+    "ChrZebadiah1Chronicles127": "1-chronicles/zebadiah-1-chronicles-12-7",
+    "ChrShemaah": "1-chronicles/shemaah",
+    "ChrJeroham1Chronicles127": "1-chronicles/jeroham-1-chronicles-12-7",
+    "ChrEzer1Chronicles129": "1-chronicles/ezer-1-chronicles-12-9",
+    "ChrObadiah1Chronicles129": "1-chronicles/obadiah-1-chronicles-12-9",
+    "ChrEliab1Chronicles129": "1-chronicles/eliab-1-chronicles-12-9",
+    "ChrMishmannah": "1-chronicles/mishmannah",
+    "ChrJeremiah1Chronicles1210": "1-chronicles/jeremiah-1-chronicles-12-10",
+    "ChrAttai1Chronicles1211": "1-chronicles/attai-1-chronicles-12-11",
+    "ChrEliel1Chronicles1211": "1-chronicles/eliel-1-chronicles-12-11",
+    "ChrJohanan1Chronicles1212": "1-chronicles/johanan-1-chronicles-12-12",
+    "ChrElzabad1Chronicles1212": "1-chronicles/elzabad-1-chronicles-12-12",
+    "ChrJeremiah1Chronicles1213": "1-chronicles/jeremiah-1-chronicles-12-13",
+    "ChrMachbanai": "1-chronicles/machbanai",
+    "ChrAdnah1Chronicles1220": "1-chronicles/adnah-1-chronicles-12-20",
+    "ChrJozabad1Chronicles1220Mention1": "1-chronicles/jozabad-1-chronicles-12-20-mention-1",
+    "ChrJozabad1Chronicles1220Mention2": "1-chronicles/jozabad-1-chronicles-12-20-mention-2",
+    "ChrJediael1Chronicles1220": "1-chronicles/jediael-1-chronicles-12-20",
+    "ChrMichael1Chronicles1220": "1-chronicles/michael-1-chronicles-12-20",
+    "ChrElihu1Chronicles1220": "1-chronicles/elihu-1-chronicles-12-20",
+    "ChrZilthai1Chronicles1220": "1-chronicles/zilthai-1-chronicles-12-20",
+    "Naarai": "1-chronicles/naarai-son-of-ezbai",
+    "Mibhar": "1-chronicles/mibhar-son-of-haggeri"
   },
   "columns": [
     "subject",
@@ -19144,6 +19233,504 @@
       "named_father_of",
       "MattaniahReturn",
       "1 Chronicles 9:15"
+    ],
+    [
+      "ChrAhijah1Chronicles1136",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrHezro",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrZabad1Chronicles1141",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrAdina",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrHanan1Chronicles1143",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrJoshaphat",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrUzzia",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrShama",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrJehiel1Chronicles1144",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrJediael1Chronicles1145",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrJoha1Chronicles1145",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrEliel1Chronicles1146",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrJeribai",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrJoshaviah",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrIthmah",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrEliel1Chronicles1147",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrObed1Chronicles1147",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrJasiel",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrHezro",
+      "listed_with",
+      "ChrEzbai",
+      "1 Chronicles 11:37-38"
+    ],
+    [
+      "ChrHezro",
+      "listed_with",
+      "ChrHaggeri",
+      "1 Chronicles 11:37-38"
+    ],
+    [
+      "ChrAhlai",
+      "parent_of",
+      "ChrZabad1Chronicles1141",
+      "1 Chronicles 11:41"
+    ],
+    [
+      "ChrShiza",
+      "parent_of",
+      "ChrAdina",
+      "1 Chronicles 11:42"
+    ],
+    [
+      "ChrMaachah1Chronicles1143",
+      "parent_of",
+      "ChrHanan1Chronicles1143",
+      "1 Chronicles 11:43"
+    ],
+    [
+      "ChrHothan",
+      "parent_of",
+      "ChrShama",
+      "1 Chronicles 11:44"
+    ],
+    [
+      "ChrHothan",
+      "parent_of",
+      "ChrJehiel1Chronicles1144",
+      "1 Chronicles 11:44"
+    ],
+    [
+      "ChrShimri1Chronicles1145",
+      "parent_of",
+      "ChrJediael1Chronicles1145",
+      "1 Chronicles 11:45"
+    ],
+    [
+      "ChrJediael1Chronicles1145",
+      "sibling_of",
+      "ChrJoha1Chronicles1145",
+      "1 Chronicles 11:45"
+    ],
+    [
+      "ChrElnaam",
+      "parent_of",
+      "ChrJeribai",
+      "1 Chronicles 11:46"
+    ],
+    [
+      "ChrElnaam",
+      "parent_of",
+      "ChrJoshaviah",
+      "1 Chronicles 11:46"
+    ],
+    [
+      "ChrAhiezer1Chronicles123",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJoash1Chronicles123",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJeziel",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrPelet1Chronicles123",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrBerachah",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJehu1Chronicles123",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJeremiah1Chronicles124",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJahaziel1Chronicles124",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJohanan1Chronicles124",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJosabad",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrEluzai",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJerimoth1Chronicles125",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrBealiah",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrShemariah1Chronicles125",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrShephatiah1Chronicles125",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrElkanah1Chronicles126",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJesiah",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJoezer",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJashobeam",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrJoelah",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrZebadiah1Chronicles127",
+      "assisted",
+      "David",
+      "1 Chronicles 12:1-7"
+    ],
+    [
+      "ChrShemaah",
+      "parent_of",
+      "ChrAhiezer1Chronicles123",
+      "1 Chronicles 12:3"
+    ],
+    [
+      "ChrShemaah",
+      "parent_of",
+      "ChrJoash1Chronicles123",
+      "1 Chronicles 12:3"
+    ],
+    [
+      "ChrJeziel",
+      "sibling_of",
+      "ChrPelet1Chronicles123",
+      "1 Chronicles 12:3"
+    ],
+    [
+      "ChrJeroham1Chronicles127",
+      "parent_of",
+      "ChrJoelah",
+      "1 Chronicles 12:7"
+    ],
+    [
+      "ChrJeroham1Chronicles127",
+      "parent_of",
+      "ChrZebadiah1Chronicles127",
+      "1 Chronicles 12:7"
+    ],
+    [
+      "ChrEzer1Chronicles129",
+      "assisted",
+      "David",
+      "1 Chronicles 12:8-15"
+    ],
+    [
+      "ChrObadiah1Chronicles129",
+      "assisted",
+      "David",
+      "1 Chronicles 12:8-15"
+    ],
+    [
+      "ChrEliab1Chronicles129",
+      "assisted",
+      "David",
+      "1 Chronicles 12:8-15"
+    ],
+    [
+      "ChrMishmannah",
+      "assisted",
+      "David",
+      "1 Chronicles 12:8-15"
+    ],
+    [
+      "ChrJeremiah1Chronicles1210",
+      "assisted",
+      "David",
+      "1 Chronicles 12:8-15"
+    ],
+    [
+      "ChrAttai1Chronicles1211",
+      "assisted",
+      "David",
+      "1 Chronicles 12:8-15"
+    ],
+    [
+      "ChrEliel1Chronicles1211",
+      "assisted",
+      "David",
+      "1 Chronicles 12:8-15"
+    ],
+    [
+      "ChrJohanan1Chronicles1212",
+      "assisted",
+      "David",
+      "1 Chronicles 12:8-15"
+    ],
+    [
+      "ChrElzabad1Chronicles1212",
+      "assisted",
+      "David",
+      "1 Chronicles 12:8-15"
+    ],
+    [
+      "ChrJeremiah1Chronicles1213",
+      "assisted",
+      "David",
+      "1 Chronicles 12:8-15"
+    ],
+    [
+      "ChrMachbanai",
+      "assisted",
+      "David",
+      "1 Chronicles 12:8-15"
+    ],
+    [
+      "ChrAdnah1Chronicles1220",
+      "assisted",
+      "David",
+      "1 Chronicles 12:19-21"
+    ],
+    [
+      "ChrJozabad1Chronicles1220Mention1",
+      "assisted",
+      "David",
+      "1 Chronicles 12:19-21"
+    ],
+    [
+      "ChrJozabad1Chronicles1220Mention2",
+      "assisted",
+      "David",
+      "1 Chronicles 12:19-21"
+    ],
+    [
+      "ChrJediael1Chronicles1220",
+      "assisted",
+      "David",
+      "1 Chronicles 12:19-21"
+    ],
+    [
+      "ChrMichael1Chronicles1220",
+      "assisted",
+      "David",
+      "1 Chronicles 12:19-21"
+    ],
+    [
+      "ChrElihu1Chronicles1220",
+      "assisted",
+      "David",
+      "1 Chronicles 12:19-21"
+    ],
+    [
+      "ChrZilthai1Chronicles1220",
+      "assisted",
+      "David",
+      "1 Chronicles 12:19-21"
+    ],
+    [
+      "Saul",
+      "commanded",
+      "SaulBearer",
+      "1 Chronicles 10:4"
+    ],
+    [
+      "ChrShama",
+      "sibling_of",
+      "ChrJehiel1Chronicles1144",
+      "1 Chronicles 11:44"
+    ],
+    [
+      "ChrJeribai",
+      "sibling_of",
+      "ChrJoshaviah",
+      "1 Chronicles 11:46"
+    ],
+    [
+      "ChrAhiezer1Chronicles123",
+      "sibling_of",
+      "ChrJoash1Chronicles123",
+      "1 Chronicles 12:3"
+    ],
+    [
+      "ChrJoelah",
+      "sibling_of",
+      "ChrZebadiah1Chronicles127",
+      "1 Chronicles 12:7"
+    ],
+    [
+      "AmasaiChief",
+      "addressed",
+      "David",
+      "1 Chronicles 12:18"
+    ],
+    [
+      "ChrEzbai",
+      "parent_of",
+      "Naarai",
+      "1 Chronicles 11:37"
+    ],
+    [
+      "Naarai",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
+    ],
+    [
+      "ChrHaggeri",
+      "parent_of",
+      "Mibhar",
+      "1 Chronicles 11:38"
+    ],
+    [
+      "Mibhar",
+      "served",
+      "David",
+      "1 Chronicles 11:26-47"
     ]
   ],
   "scene_reviews": {

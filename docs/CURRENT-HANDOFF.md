@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Trace the transfer from Saul to David in 1 Chronicles 10–12 · January 1, 2027
+
+Reviewed 101 verses in 14 sections and revised ten drafts. Added 83 proposed relationships (2,366 total), two portrait studies (236 total) and 19 reader links (3,903 across 2,712 anchors). Preserve the repeated roster positions and the longer list after Uriah. Graph and endpoint checks passed. Continue at 1 Chronicles 13. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Preserve Pashur and Micah in the Jerusalem genealogies · January 1, 2027
 
 Reviewed all 44 verses of 1 Chronicles 9 and revised five drafts. Added 82 proposed relationships (2,283 total), two studies (234 total) and eight reader links (3,884 across 2,694 anchors). Malchijah to Jeroham and Zichri to Mattaniah each skip a named generation. [Dashboard PR 260](https://github.com/bentlema/terraform/pull/260) corrects both. Terraform checks failed and the relationship retry failed. Cause unconfirmed. Graph and endpoint checks passed here. Local Python validation unavailable. Continue at 1 Chronicles 10. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
