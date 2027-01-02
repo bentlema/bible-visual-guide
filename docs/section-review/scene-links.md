@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,119 reviewed section anchors with 4,833 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,141 reviewed section anchors with 4,877 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -939,3 +939,7 @@ Use continuation within each psalm and parallels between separate prayers. Compa
 ## Psalms 9–17
 
 Compare the oppressor’s net in 10:9 with the reversed trap in 9:15. Follow both sections of Psalm 14 to Psalm 53 and the holy hill question in Psalm 15 to Psalm 24. The Acts 2 quotation crosses the scene boundary at Psalm 16:8–9. Acts 13 takes up verse 10.
+
+## Psalms 18–24
+
+Eight links align six Psalm 18 scenes with five sections of 2 Samuel 22. The scenes beginning at Psalm 18:16 and 18:25 each span two sections in Samuel. See the [verse comparison](../../art-direction/character-registry/intake/psalms-review.md). The Maon pursuit is an example of Saul pursuing David. Matthew 27:33–44 now points to both the mockery and the division of garments in Psalm 22.
