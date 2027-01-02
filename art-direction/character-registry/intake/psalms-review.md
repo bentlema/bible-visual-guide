@@ -870,4 +870,39 @@ Read 101 verses in all fifteen songs, including each heading. Four name David an
 | 133:1–3 | David heading. Aaron illustrates unity without a shared historical meeting. |
 | 134:1–3 | The text leaves the servants’ specific offices open. |
 
-Verified all 2,236 verses in 370 sections through Psalm 134. Next review Psalm 135. Formal inventory intake remains at 2 Samuel 1.
+Verified all 2,236 verses in 370 sections through Psalm 134.
+
+## Psalms 135–144 · Memory, exile and prayer
+
+Read all 145 verses. Checked the refrain in each verse of Psalm 136. Psalms 138–144 name David in the headings. Keep the existing cast and distinguish prayers, comparisons and recollections.
+
+| Section | Decision |
+|---|---|
+| 135:1–7 | Israel is the chosen people in the song. |
+| 135:8–14 | Numbers 21 distinguishes Sihon at Jahaz from Og at Edrei. Joshua 12 distinguishes their territories. |
+| 135:15–21 | Keep Levi’s house in this fourfold call. |
+| 136:1–9 | Maintain a response per verse throughout the psalm. |
+| 136:10–16 | No personal name for Pharaoh or invented close view of his death. |
+| 136:17–22 | Retain the earlier Numbers and Deuteronomy links. |
+| 136:23–26 | Leave the enemies of verse 24 unnamed. |
+| 137:1–4 | Keep the captors’ demand distinct from the singers’ response. |
+| 137:5–9 | Keep violence in the lament without staging harm to children. |
+| 138:1–5 | Leave the gods unidentified and the temple architecture unspecified. |
+| 138:6–8 | Preserve the final petition after the assurance. |
+| 139:1–6 | Everyday movements establish the scope of the opening claim. |
+| 139:7–12 | Keep these journeys hypothetical. |
+| 139:13–18 | Retain the existing unnamed mother and leave the book’s contents unlettered. |
+| 139:19–24 | Return to the opening search with the speaker now requesting it. |
+| 140:1–5 | Preserve both Selah divisions. |
+| 140:6–13 | Distinguish requested judgment from remembered protection. |
+| 141:1–5 | The incense and sacrifice are comparisons. |
+| 141:6–10 | Leave the judges and circumstances unresolved. |
+| 142:1–4 | The heading supplies a cave without a location or named pursuer. |
+| 142:5–7 | Avoid adding a separate prison episode. |
+| 143:1–6 | Keep thirst a comparison for the soul. |
+| 143:7–12 | Retain the KJV land of uprightness and the ending plea. |
+| 144:1–4 | The shadow answers the change in scale. |
+| 144:5–11 | Preserve the repeated appeal around verses 9–10. |
+| 144:12–15 | Keep the household and civic blessings prospective. |
+
+Verified all 2,381 verses in 396 sections through Psalm 144. Next review Psalm 145. Formal inventory intake remains at 2 Samuel 1.

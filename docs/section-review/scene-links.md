@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,417 reviewed section anchors with 5,480 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,432 reviewed section anchors with 5,521 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -1015,3 +1015,7 @@ Follow all 22 stanzas in order. Compare gold and honey with Psalm 19, the night 
 ## Psalms 120–134
 
 Compare the maker of heaven and earth in Psalms 121, 124 and 134. Set the full sheaves in 126 beside the empty hands in 129. Trace David’s concern for a dwelling separately from the LORD’s oath about his throne in 2 Samuel 7. Compare Aaron’s anointing in Leviticus 8 with the figure of unity in Psalm 133.
+
+## Psalms 135–144
+
+Keep the Numbers 21 accounts for each king linked separately to both songs. Compare the suspended harps in exile with the songs of restoration in Psalm 126. Follow the search of the heart from the opening to the close of Psalm 139. The training, storm and rescue in Psalm 144 each have distinct parallels in Psalm 18.

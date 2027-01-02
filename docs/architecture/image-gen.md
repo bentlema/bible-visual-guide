@@ -1,5 +1,11 @@
 # A queue for each step of image production
 
+## Review Psalms 135–144 and trace the two kings in Numbers 21 · January 1, 2027
+
+Reviewed 145 verses in 26 sections and added 41 links. Verified 2,381 verses in 396 sections through Psalm 144, link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Psalm 145. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Review the fifteen Songs of degrees and distinguish the vows in Psalm 132 · January 1, 2027
 
 Reviewed 101 verses in 24 sections and added 33 links and a provisional city watchman prompt. Verified 2,236 verses in 370 sections through Psalm 134, link targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Psalm 135. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
