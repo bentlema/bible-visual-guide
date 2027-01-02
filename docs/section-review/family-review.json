@@ -4766,6 +4766,16 @@
       ],
       "decision": "Anonymous representative study. Compare Hannah’s prayer in 1 Samuel 2 without assuming the same woman or allocating named children. No automatic casting or rendering.",
       "prompt": "One fully clothed adult woman with warm brown eyes, dark curls beneath a pale linen head covering and gently rounded cheeks. A muted green mantle over a high-necked cream tunic. Frontal head and shoulders at eye level. Face the camera squarely with direct gaze, a gentle smile, a closed mouth and no visible teeth. Rich watercolor with delicate engraved pen lines on warm ivory, no lettering or props. Features and clothing are artistic choices."
+    },
+    {
+      "id": "psalms/city-watchman-127",
+      "name": "The city watchman of Psalm 127",
+      "stage": "adult",
+      "evidence": [
+        "Psalms 127:1"
+      ],
+      "decision": "Representative study of an unnamed role. Keep distinct from Solomon, the watchers of Psalm 130 and the sanctuary servants of Psalm 134. No automatic casting or rendering.",
+      "prompt": "One fully clothed adult man with deep brown eyes, a narrow face and close dark beard flecked with grey. Ochre linen head wrap and indigo wool mantle over a plain tunic. Head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth and no visible teeth. Rich watercolor and fine engraved pen lines on warm ivory paper, no lettering or insignia. Age, features and dress are artistic choices."
     }
   ],
   "people": {
