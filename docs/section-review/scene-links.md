@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,879 reviewed section anchors with 4,304 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,891 reviewed section anchors with 4,321 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -867,3 +867,7 @@ Follow the city correspondence through the enforcement order, then the temple in
 ## Ezra 7–8
 
 Compare the household lists without counting the two journeys as one. Follow the commission to the first weighing at Ahava and then to the written account in Jerusalem. The treasury ceilings and the goods in custody answer different questions.
+
+## Ezra 9–10
+
+Follow the report into Ezra's prayer, then distinguish the proposed covenant, public assembly, examination and register. Compare Nehemiah 13 for a separate episode. Keep the wives and children in the collective account where the register provides no individual names.
