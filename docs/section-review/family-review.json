@@ -5999,6 +5999,90 @@
       "appealed_to",
       "Joab",
       "2 Samuel 2:26"
+    ],
+    [
+      "Abner",
+      "sent_messengers_to",
+      "David",
+      "2 Samuel 3:12"
+    ],
+    [
+      "Joab",
+      "questioned",
+      "David",
+      "2 Samuel 3:24-25"
+    ],
+    [
+      "Joab",
+      "sent_messengers_to",
+      "Abner",
+      "2 Samuel 3:26"
+    ],
+    [
+      "David",
+      "instructed",
+      "Joab",
+      "2 Samuel 3:31"
+    ],
+    [
+      "Baanah",
+      "reported_to",
+      "David",
+      "2 Samuel 4:8"
+    ],
+    [
+      "Rechab",
+      "reported_to",
+      "David",
+      "2 Samuel 4:8"
+    ],
+    [
+      "David",
+      "answered",
+      "Baanah",
+      "2 Samuel 4:9-11"
+    ],
+    [
+      "David",
+      "answered",
+      "Rechab",
+      "2 Samuel 4:9-11"
+    ],
+    [
+      "Michal",
+      "watched",
+      "David",
+      "2 Samuel 6:16"
+    ],
+    [
+      "David",
+      "consulted",
+      "NathanProphet",
+      "2 Samuel 7:2-3"
+    ],
+    [
+      "NathanProphet",
+      "delivered_message_to",
+      "David",
+      "2 Samuel 7:4-17"
+    ],
+    [
+      "Toi",
+      "sent",
+      "JoramHamath",
+      "2 Samuel 8:10"
+    ],
+    [
+      "JoramHamath",
+      "greeted",
+      "David",
+      "2 Samuel 8:10"
+    ],
+    [
+      "David",
+      "defeated",
+      "Hadadezer",
+      "2 Samuel 8:3-4"
     ]
   ],
   "scene_reviews": {

@@ -11,6 +11,30 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_hebron_and_jerusalem_roles(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        people = data["people"]
+        self.assertNotEqual(people["Nathan"], people["NathanProphet"])
+        links = {tuple(row[:3]) for row in data["links"]}
+        for subject, relation, target in (
+            ("David", "parent_of", "Nathan"),
+            ("NathanProphet", "delivered_message_to", "David"),
+            ("Joab", "killed", "Abner"),
+            ("Abishai", "shared_responsibility_for_death_of", "Abner"),
+            ("Ishbosheth", "accused", "Abner"),
+            ("Baanah", "killed", "Ishbosheth"),
+            ("Rechab", "killed", "Ishbosheth"),
+        ):
+            self.assertIn((subject, relation, target), links)
+        self.assertNotIn(("David", "parent_of", "NathanProphet"), links)
+        self.assertNotIn(("Abishai", "killed", "Abner"), links)
+        rows = (review.HERE / "2-samuel.txt").read_text(encoding="utf8").splitlines()
+        cast = {line.split()[0]: line.split(" | ")[0].split()[1:] for line in rows}
+        self.assertNotIn("Rizpah", cast["3:6-11"])
+        self.assertNotIn("Abishai", cast["3:22-27"])
+        self.assertEqual(cast["4:4"], ["MephiboshethChild", "Nurse"])
+        self.assertEqual(cast["7:4-17"], ["NathanProphet", "DavidJerusalem"])
+
     def test_david_at_ziklag_before_hebron(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         ids = dict(review.CAST, **data["people"])
