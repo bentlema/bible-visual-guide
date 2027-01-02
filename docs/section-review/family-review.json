@@ -4744,7 +4744,10 @@
     "KingsTheHusbandOfTheWidowWithTheOil": "2-kings/the-husband-of-the-widow-with-the-oil",
     "KingsTheFirstMothersSonInTheSiegeAccount": "2-kings/the-first-mothers-son-in-the-siege-account",
     "KingsTheMotherWhoHidHerSonDuringTheSiegeOfSamaria": "2-kings/the-mother-who-hid-her-son-during-the-siege-of-samaria",
-    "KingsTheSecondMothersSonInTheSiegeAccount": "2-kings/the-second-mothers-son-in-the-siege-account"
+    "KingsTheSecondMothersSonInTheSiegeAccount": "2-kings/the-second-mothers-son-in-the-siege-account",
+    "KingsRechab2Kings1015": "2-kings/rechab-2-kings-10-15",
+    "KingsShimeath": "2-kings/shimeath",
+    "ZibiahJoash": "2-kings/zibiah"
   },
   "columns": [
     "subject",
@@ -9396,6 +9399,408 @@
       "warned",
       "GateLord",
       "2 Kings 7:2"
+    ],
+    [
+      "Elisha",
+      "warned",
+      "ShunemWoman",
+      "2 Kings 8:1"
+    ],
+    [
+      "Gehazi",
+      "spoke_about",
+      "Elisha",
+      "2 Kings 8:4-5"
+    ],
+    [
+      "Gehazi",
+      "spoke_about",
+      "ShunemWoman",
+      "2 Kings 8:4-5"
+    ],
+    [
+      "Gehazi",
+      "spoke_about",
+      "ShunemBoy",
+      "2 Kings 8:4-5"
+    ],
+    [
+      "Restorer",
+      "charged_to_restore_for",
+      "ShunemWoman",
+      "2 Kings 8:6"
+    ],
+    [
+      "Hazael",
+      "consulted",
+      "Elisha",
+      "2 Kings 8:8-13"
+    ],
+    [
+      "JoramJudah",
+      "parent_of",
+      "AhaziahSouth",
+      "2 Kings 8:24-25"
+    ],
+    [
+      "AhaziahSouth",
+      "succeeded",
+      "JoramJudah",
+      "2 Kings 8:24"
+    ],
+    [
+      "Athaliah",
+      "parent_of",
+      "AhaziahSouth",
+      "2 Kings 8:26"
+    ],
+    [
+      "Athaliah",
+      "descended_from",
+      "Omri",
+      "2 Kings 8:26"
+    ],
+    [
+      "AhaziahSouth",
+      "allied_with",
+      "JoramNorth",
+      "2 Kings 8:28"
+    ],
+    [
+      "AhaziahSouth",
+      "fought_against",
+      "Hazael",
+      "2 Kings 8:28"
+    ],
+    [
+      "JoramNorth",
+      "fought_against",
+      "Hazael",
+      "2 Kings 8:28"
+    ],
+    [
+      "AhaziahSouth",
+      "visited",
+      "JoramNorth",
+      "2 Kings 8:29"
+    ],
+    [
+      "Elisha",
+      "sent",
+      "Anointer",
+      "2 Kings 9:1-3"
+    ],
+    [
+      "Anointer",
+      "anointed",
+      "JehuKing",
+      "2 Kings 9:6"
+    ],
+    [
+      "JehuCompanion",
+      "questioned",
+      "JehuKing",
+      "2 Kings 9:11"
+    ],
+    [
+      "JezreelWatch",
+      "reported_to",
+      "JoramNorth",
+      "2 Kings 9:17-20"
+    ],
+    [
+      "JoramNorth",
+      "sent",
+      "RiderOne",
+      "2 Kings 9:17-20"
+    ],
+    [
+      "JoramNorth",
+      "sent",
+      "RiderTwo",
+      "2 Kings 9:17-20"
+    ],
+    [
+      "JehuKing",
+      "instructed",
+      "RiderOne",
+      "2 Kings 9:18-19"
+    ],
+    [
+      "JehuKing",
+      "instructed",
+      "RiderTwo",
+      "2 Kings 9:18-19"
+    ],
+    [
+      "Jezebel",
+      "parent_of",
+      "JoramNorth",
+      "2 Kings 9:22"
+    ],
+    [
+      "JehuKing",
+      "killed",
+      "JoramNorth",
+      "2 Kings 9:24"
+    ],
+    [
+      "JehuKing",
+      "instructed",
+      "Bidkar",
+      "2 Kings 9:25"
+    ],
+    [
+      "JehuKing",
+      "recalled_riding_with",
+      "Bidkar",
+      "2 Kings 9:25"
+    ],
+    [
+      "JehuKing",
+      "ordered_death_of",
+      "AhaziahSouth",
+      "2 Kings 9:27"
+    ],
+    [
+      "Jezebel",
+      "confronted",
+      "JehuKing",
+      "2 Kings 9:30-33"
+    ],
+    [
+      "JehuKing",
+      "ordered_death_of",
+      "Jezebel",
+      "2 Kings 9:33"
+    ],
+    [
+      "SamariaSteward",
+      "reported_to",
+      "JehuKing",
+      "2 Kings 10:5"
+    ],
+    [
+      "SamariaOfficial",
+      "reported_to",
+      "JehuKing",
+      "2 Kings 10:5"
+    ],
+    [
+      "GateCourier",
+      "reported_to",
+      "JehuKing",
+      "2 Kings 10:8"
+    ],
+    [
+      "KingsRechab2Kings1015",
+      "parent_of",
+      "Jehonadab",
+      "2 Kings 10:15"
+    ],
+    [
+      "Jehonadab",
+      "accompanied",
+      "JehuKing",
+      "2 Kings 10:15-16"
+    ],
+    [
+      "JehuKing",
+      "instructed",
+      "VestmentKeeper",
+      "2 Kings 10:22"
+    ],
+    [
+      "Hazael",
+      "opposed",
+      "JehuKing",
+      "2 Kings 10:32"
+    ],
+    [
+      "JehuKing",
+      "parent_of",
+      "JehoahazNorth",
+      "2 Kings 10:35"
+    ],
+    [
+      "JehoahazNorth",
+      "succeeded",
+      "JehuKing",
+      "2 Kings 10:35"
+    ],
+    [
+      "Athaliah",
+      "succeeded",
+      "AhaziahSouth",
+      "2 Kings 11:1-3"
+    ],
+    [
+      "JoramJudah",
+      "parent_of",
+      "Jehosheba",
+      "2 Kings 11:2"
+    ],
+    [
+      "Jehosheba",
+      "sibling_of",
+      "AhaziahSouth",
+      "2 Kings 11:2"
+    ],
+    [
+      "AhaziahSouth",
+      "parent_of",
+      "JoashInfant",
+      "2 Kings 11:2"
+    ],
+    [
+      "Jehosheba",
+      "rescued",
+      "JoashInfant",
+      "2 Kings 11:2"
+    ],
+    [
+      "Jehosheba",
+      "rescued",
+      "RoyalNurse",
+      "2 Kings 11:2"
+    ],
+    [
+      "RoyalNurse",
+      "nurse_of",
+      "JoashInfant",
+      "2 Kings 11:2"
+    ],
+    [
+      "Jehosheba",
+      "concealed",
+      "JoashInfant",
+      "2 Kings 11:2-3"
+    ],
+    [
+      "Jehoiada",
+      "installed_as_king",
+      "JoashChild",
+      "2 Kings 11:12"
+    ],
+    [
+      "Hazael",
+      "reported_to",
+      "BenDamascus",
+      "2 Kings 8:14"
+    ],
+    [
+      "JehuKing",
+      "conspired_against",
+      "JoramNorth",
+      "2 Kings 9:14"
+    ],
+    [
+      "JehuKing",
+      "succeeded",
+      "JoramNorth",
+      "2 Kings 9:13-24"
+    ],
+    [
+      "JoramNorth",
+      "questioned",
+      "JehuKing",
+      "2 Kings 9:22"
+    ],
+    [
+      "JehuKing",
+      "questioned",
+      "Jehonadab",
+      "2 Kings 10:15"
+    ],
+    [
+      "Jehoiada",
+      "ordered_removal_of",
+      "Athaliah",
+      "2 Kings 11:15"
+    ],
+    [
+      "JoashChild",
+      "succeeded",
+      "Athaliah",
+      "2 Kings 11:19-21"
+    ],
+    [
+      "Jehosheba",
+      "spouse_of",
+      "Jehoiada",
+      "2 Chronicles 22:11"
+    ],
+    [
+      "Jehoiada",
+      "instructed",
+      "JoashAdult",
+      "2 Kings 12:2"
+    ],
+    [
+      "JoashAdult",
+      "summoned",
+      "Jehoiada",
+      "2 Kings 12:7"
+    ],
+    [
+      "RepairScribe",
+      "worked_with",
+      "Jehoiada",
+      "2 Kings 12:10"
+    ],
+    [
+      "Hazael",
+      "threatened",
+      "JoashAdult",
+      "2 Kings 12:17-18"
+    ],
+    [
+      "JoashAdult",
+      "gave_gifts_to",
+      "Hazael",
+      "2 Kings 12:18"
+    ],
+    [
+      "ShomerKings",
+      "parent_of",
+      "JehozabadKing",
+      "2 Kings 12:21"
+    ],
+    [
+      "JehozabadKing",
+      "killed",
+      "JoashAdult",
+      "2 Kings 12:21"
+    ],
+    [
+      "JoashAdult",
+      "parent_of",
+      "Amaziah",
+      "2 Kings 12:21"
+    ],
+    [
+      "Amaziah",
+      "succeeded",
+      "JoashAdult",
+      "2 Kings 12:21"
+    ],
+    [
+      "KingsShimeath",
+      "parent_of",
+      "Jozachar",
+      "2 Kings 12:21"
+    ],
+    [
+      "ZibiahJoash",
+      "parent_of",
+      "JoashChild",
+      "2 Kings 12:1"
+    ],
+    [
+      "Jozachar",
+      "killed",
+      "JoashAdult",
+      "2 Kings 12:21"
     ]
   ],
   "scene_reviews": {

@@ -11,6 +11,22 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_jehu_and_joash_households(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertIn(("Athaliah", "descended_from", "Omri"), edges)
+        self.assertNotIn(("Omri", "parent_of", "Athaliah"), edges)
+        self.assertIn(("Jezebel", "parent_of", "JoramNorth"), edges)
+        self.assertIn(("JoramJudah", "parent_of", "Jehosheba"), edges)
+        self.assertIn(("Jehosheba", "spouse_of", "Jehoiada"), edges)
+        self.assertIn(("Jehosheba", "rescued", "JoashInfant"), edges)
+        self.assertIn(("ZibiahJoash", "parent_of", "JoashChild"), edges)
+        self.assertIn(("JoashAdult", "parent_of", "Amaziah"), edges)
+        self.assertEqual(len({data["people"][name] for name in
+                              ("JoashInfant", "JoashChild", "JoashAdult")}), 1)
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["2 Kings 15:8-12", "recalls", "2 Kings 10:29-36"], links)
+
     def test_elisha_households_and_siege(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}

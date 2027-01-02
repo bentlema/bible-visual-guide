@@ -87,4 +87,62 @@ Read all 20 verses.
 | 9–15 | Preserve the porter’s relay, the king’s suspicion and the proposed five horses against two chariot horses taken. Trace the discarded goods to Jordan. |
 | 16–20 | Fulfilment of the prices and the death at the gate occur once. The closing verses repeat the prediction and outcome. |
 
-Next review 2 Kings 8, including the Shunammite’s return and the parallel royal houses.
+## Chapter 8 · The return, Damascus and two royal houses
+
+Read all 29 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Keep the seven-year sojourn in Philistine territory and the timing of the appeal as Gehazi speaks. His identification includes the son. Do not silently reuse the younger likeness from chapter 4. The order includes the fruits of the field. No precise date relative to chapter 5 is supplied. |
+| 7–15 | Hazael brings forty camels’ burden. Keep “Thy son Benhadad” as address without genealogy. Elisha’s answer distinguishes recovery from the disease and the certainty of death. Preserve the omission in Hazael’s report. Keep the foretold violence and the king’s death off screen. |
+| 16–24 | Separate Jehoram of Judah, son of Jehoshaphat, from Joram son of Ahab. Retain thirty-two years at accession and eight years reigning. Compare 2 Chronicles 21:5–6,20 for marriage and burial. The wife is called Ahab’s daughter without being named in this verse. |
+| 25–29 | Preserve twenty-two here and forty-two in 2 Chronicles 22:2, with one year reigning in both. Keep the two age treatments separate. Athaliah is mother of Ahaziah of Judah. Preserve “daughter of Omri” without deciding the number of generations. Compare the wounded northern king and the visitor named Azariah in 2 Chronicles 22:6. Do not create a new visitor solely from this difference. |
+
+
+## Chapter 9 · Jehu and the two kings
+
+Read all 37 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–10 | Elisha sends an unnamed young prophet to anoint Jehu privately at Ramothgilead. Use the full descent through Jehoshaphat to Nimshi in verses 2 and 14 to interpret the shorter designation in verse 20. |
+| 11–13 | The officers insist on hearing the message. Keep their garments on the stairs and the trumpet proclamation distinct from the private anointing. |
+| 14–20 | Recall Joram’s wound in 8:28–29. Both riders turn behind Jehu before the watchman identifies his driving. |
+| 21–26 | Two kings ride separately to Naboth’s ground. Jehu identifies Jezebel as the northern king’s mother. Keep the shooting off screen. The order to Bidkar recalls Naboth and his unnamed sons. Compare 1 Kings 21:11–24 without inventing names. |
+| 27–29 | Follow Ahaziah’s flight by the garden house, Gur near Ibleam, death at Megiddo and burial at Jerusalem. Preserve the search and capture in 2 Chronicles 22:7–9 without forcing a single itinerary. Retain the eleventh year here and the twelfth in 8:25. |
+| 30–37 | Jezebel invokes Zimri (1 Kings 16:15–20). Keep “two or three” at the window. Convey the death through the burial order, report and prophetic recollection. |
+
+## Chapter 10 · The house of Ahab and Baal worship
+
+Read all 36 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–11 | Distinguish the challenge to choose a king from the second letter after submission. Keep the seventy sons collective and the contents of the baskets unseen. |
+| 12–17 | The forty-two brethren at the shearing house need no individual sibling edges. Compare the sons of brethren in 2 Chronicles 22:8. Jehonadab son of Rechab joins Jehu by the hand into the chariot before Samaria. |
+| 18–28 | Jehu’s professed devotion is a deception. Keep Jehonadab present, distinguish vestments and inspection from the eighty guards outside, and leave deaths to narration. |
+| 29–36 | Recall the calves at Bethel and Dan in 1 Kings 12. Compare the fourth-generation promise with 2 Kings 15:12. Locate Hazael’s gains east of Jordan in Gilead and Bashan. Jehoahaz follows Jehu’s twenty-eight years. |
+
+## Chapter 11 · The hidden heir
+
+Read all 21 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | Athaliah takes power after her son Ahaziah dies. Jehosheba is Joram’s daughter and Ahaziah’s sister. Leave her mother unspecified. Distinguish the bedchamber rescue with the nurse from six years in the temple. Compare Jehoshabeath, Jehoiada’s wife, by the shared rescue and kinship in 2 Chronicles 22:10–12. |
+| 4–12 | In year seven distinguish entering and departing sabbath watches, the oath, David’s weapons, crown and testimony. Compare 2 Chronicles 23:1–11. Use the seven-year-old king of verse 21. |
+| 13–16 | The pillar and trumpets precede Athaliah’s cry of treason. Jehoiada orders removal from the temple before her death by the horse entrance. Compare 2 Chronicles 23:12–15. |
+| 17–21 | Follow covenant, demolition, Mattan’s death off screen and procession to the throne. The recap records one death of Athaliah. Joash and Jehoash designate the same child. |
+
+## Chapter 12 · Repair of the house
+
+Read all 21 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–8 | Zibiah of Beersheba is the king’s mother. He begins in Jehu’s seventh year and reigns forty years. Change to an adult for the twenty-third-year inquiry. |
+| 9–16 | Keep the pierced chest beside the altar on the right and the royal scribe with the high priest. Compare the outer gate and the priest’s officer in 2 Chronicles 24:8,11. Verse 13 excludes vessels from repair spending. Chronicles 24:14 describes funds left after completion. Trespass and sin money remain with the priests. |
+| 17–18 | Hazael takes Gath. Jehoash sends dedicated things of Jehoshaphat, Jehoram, Ahaziah and his own, plus gold. Do not assume the Syrian action in 2 Chronicles 24:23–24 is this same encounter. |
+| 19–21 | Locate the conspiracy at Millo on the descent to Silla. Compare 2 Chronicles 24:25–27. Retain Jozachar and Zabad as variant readings for the son of Shimeath. Keep Shomer and Shimrith distinct pending review of Jehozabad’s parentage. Burial in David’s city does not imply the royal sepulchres. Amaziah succeeds. |
+
+Next review 2 Kings 13, distinguishing the northern Joash from Jehoash of Judah.
