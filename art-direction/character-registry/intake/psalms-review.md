@@ -543,4 +543,42 @@ Read all 20 verses. Compare the headings in Psalms 39 and 62 and the music servi
 | 77:10–15 | The singer turns from searching his heart to remembering works of deliverance. The sons of Jacob and Joseph refer to the redeemed people. |
 | 77:16–20 | Compare the sea crossing in Exodus 14:21–25. Moses and Aaron are named here. Micah 6:4 also names Miriam. Preserve each passage’s cast and leave the footsteps unseen. |
 
-Verified all 1174 verses in 213 sections through Psalm 77. Next review Psalm 78. Formal inventory intake remains at 2 Samuel 1.
+Verified all 1174 verses in 213 sections through Psalm 77.
+
+## Psalm 78 · Testimony across generations
+
+Read all 72 verses. Use the song’s sequence when following its scenes. The linked histories retain their own chronology.
+
+| Section | Decision |
+|---|---|
+| 1–8 | Compare the teaching charge in Deuteronomy 6 with the opening parable in Matthew 13:35. The future children supply no individual genealogical identities. |
+| 9–16 | Leave the battle of Ephraim’s bowmen unidentified. The song moves back to Zoan, the sea, cloud and fire and streams from the rocks. |
+| 17–31 | Compare manna in Exodus 16 and the meat still in the mouths of the people in Numbers 11:33. John 6:31 recalls the bread from heaven. |
+| 32–39 | Keep remembered rescue and flattering speech together. The passing wind describes human frailty. |
+| 40–55 | Follow flies before frogs and crop damage before hail in the song. The Exodus links allow comparison without reordering the KJV psalm. |
+| 56–64 | Compare the bow with verse 9. Read the captivity and loss of glory alongside 1 Samuel 4:11 and 22. The psalm does not name the priests. |
+| 65–72 | Keep David’s identity across two ages. Compare the sheep in 1 Samuel 16:11, the charge to feed Israel in 2 Samuel 5:2 and the sheepcote in 2 Samuel 7:8. |
+
+## Psalms 79–80 · Jerusalem and the vine
+
+Read all 13 and 19 verses respectively.
+
+| Section | Decision |
+|---|---|
+| 79:1–5 | Compare the sanctuary lament in Psalm 74. No commander or date is supplied. |
+| 79:6–13 | Leave the prisoner unnamed. Follow the flock into the shepherd imagery of 80:1. |
+| 80:1–7 | Preserve the widening address from “O God” in verse 3 to “O God of hosts” in verse 7. Keep the tribal references collective. |
+| 80:8–13 | The transplanted vine recalls the people brought from Egypt. Compare the planting in 44:2 and the inheritance in 78:55. |
+| 80:14–19 | Preserve the move from the vine to the man of the right hand without imposing a named portrait. Verse 19 addresses “O LORD God of hosts”. |
+
+## Psalm 81 · A feast and a warning
+
+Read all 16 verses.
+
+| Section | Decision |
+|---|---|
+| 1–5 | Compare Numbers 10:10. The appointed feast and new moon do not specify a month. |
+| 6–10 | Retain the KJV pots in verse 6. Both Exodus 17:7 and Numbers 20:13 name Meribah. Keep both comparisons and leave the occasion open. Compare the prohibition of strange gods in Exodus 20. |
+| 11–16 | Keep the final provision conditional on listening. Compare the honey from the rock in Deuteronomy 32:13. |
+
+Verified all 1,294 verses in 228 sections through Psalm 81. Next review Psalm 82. Formal inventory intake remains at 2 Samuel 1.

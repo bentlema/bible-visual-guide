@@ -11,6 +11,13 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalm_78_shepherd_and_meribah(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["Psalms 78:65-72", "recalls", "1 Samuel 16:6-13"], links)
+        self.assertIn(["Psalms 78:65-72", "parallel", "2 Samuel 7:4-17"], links)
+        for passage in ("Exodus 17:5-7", "Numbers 20:7-13"):
+            self.assertIn(["Psalms 81:6-10", "parallel", passage], links)
+
     def test_psalm_77_heading_and_leaders(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         self.assertIn(["AsaphSinger", "directed_psalm_to", "JeduthunC", "Psalms 77:1"], data["links"])

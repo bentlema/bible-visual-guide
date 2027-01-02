@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Trace Psalm 78 from Zoan to David and review Psalms 79–81 · January 1, 2027
+
+Reviewed 120 verses in 15 sections. Added 37 scene links. Verified 1,294 verses through Psalm 81, new targets, duplicate pairs and unchanged cast tokens using retained KJV and GitHub data. The offline executor prevented local Python tests. GitHub validation pending. Continue at Psalm 82. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Psalms 73–77 and trace Asaph’s recollection of deliverance · January 1, 2027
 
 Reviewed 93 verses in 14 sections. Added 28 scene links and the direction of Asaph’s psalm to Jeduthun. Verified 1,174 verses through Psalm 77, new link targets, duplicate pairs and unchanged cast tokens against retained and GitHub data. The executor was offline for the Python suite. GitHub validation pending. Continue at Psalm 78. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
