@@ -317,4 +317,45 @@ Read all 27 verses alongside 2 Kings 16.
 | 16–21 | Preserve the local reading Tilgathpilneser. Kings describes action against Damascus. Chronicles evaluates the result for Ahaz as distress rather than help. Do not move Ahaz to the northern line on the wording in verse 19. |
 | 22–27 | Keep the broken vessels and closed doors in view for the reopening in chapter 29. Preserve the distinction between burial in Jerusalem and burial in the royal sepulchres. |
 
-Next review 2 Chronicles 29, beginning with Hezekiah’s reopening of the temple and the Levite households.
+## Chapter 29 · Reopening the house
+
+Read all 36 verses against the closing of the doors in 28:24 and the accession in 2 Kings 18:2.
+
+| Verses | Decision |
+|---|---|
+| 1–11 | Abijah daughter of Zechariah corresponds to Abi daughter of Zachariah by son, reign and patronymic. David is ancestral. The address to the Levites as sons does not create parentage. |
+| 12–19 | Preserve seven pairs of Levites. Priests carry material to the court and Levites take it to Kidron. Mark days one, eight and sixteen. The reported vessels recall Ahaz. |
+| 20–24 | Seven each of bullocks, rams, lambs and he goats. Keep the laying on of hands with the goats and the scope of atonement with all Israel. |
+| 25–30 | David, Gad and Nathan belong to the earlier command. David and Asaph supply the words of praise. Keep these names outside the contemporary assembly. |
+| 31–36 | Separate the 70 bullocks, 100 rams and 200 lambs from the 600 oxen and 3,000 sheep. Levites assist while more priests sanctify themselves. |
+
+### Household comparisons
+
+- Mahath son of Amasai and Joel son of Azariah are Kohathites. Keep Amasai and Mahath separate from the earlier genealogical entries pending generation evidence.
+- Kish son of Abdi and Azariah son of Jehalelel are Merarites. Keep this Azariah separate from Joel’s father. Do not infer that Kish is Kishi in 1 Chronicles 6:44.
+- Joah son of Zimmah and Eden son of Joah are Gershonites. The repeated names in 1 Chronicles 6:20–21 leave the identification open.
+- Shimri and Jeiel belong to the Elizaphan line. Compare Exodus 6:22, Numbers 3:30 and 1 Chronicles 15:8. Record household descent for this pair and the Asaph, Heman and Jeduthun pairs without inferring immediate fathers.
+
+## Chapter 30 · Passover in the second month
+
+Read all 27 verses alongside Numbers 9:1–14.
+
+| Verses | Decision |
+|---|---|
+| 1–9 | Preserve both reasons for delay, insufficient priestly preparation and incomplete gathering. Compare the second-month date with Numbers without treating the circumstances as identical. |
+| 10–12 | Keep the route of the couriers distinct from the tribes named among those who respond. |
+| 13–20 | Preserve day fourteen and the admission that some had eaten otherwise than written. The prayer and healing belong to this episode. |
+| 21–27 | Seven days are extended by another seven. Both king and princes give a thousand bullocks each. Their sheep number 7,000 and 10,000 respectively. Compare the joy in Solomon’s time without merging the two feasts. |
+
+## Chapter 31 · Courses and portions
+
+Read all 21 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Preserve the four territories. Separate the king’s provision for offerings from the people’s provision for priests and Levites. |
+| 5–10 | Heaps accumulate from month three through seven. Azariah is of the house of Zadok. Do not infer direct paternity. |
+| 11–15 | Ten overseers serve under both Cononiah and Shimei. Kore son of Imnah handles freewill offerings with six named distributors. Hold identity of Eden, Mahath, Jehiel and Shimei across the cleansing and distribution lists. |
+| 16–21 | Keep the three-year register distinct from the twenty-year Levite threshold. Do not depict toddlers serving in priestly office. Retain the household and outlying field distributions. |
+
+Next review 2 Chronicles 32, comparing Sennacherib’s campaign and Hezekiah’s illness with 2 Kings and Isaiah.

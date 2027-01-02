@@ -4182,5 +4182,19 @@
   ["2 Chronicles 27:5-9", "continues", "2 Chronicles 27:1-4"],
   ["2 Chronicles 28:1-8", "continues", "2 Chronicles 27:5-9"],
   ["2 Chronicles 28:16-21", "recalls", "2 Chronicles 28:1-8"],
-  ["2 Chronicles 28:22-27", "recalls", "2 Chronicles 4:19-22"]
+  ["2 Chronicles 28:22-27", "recalls", "2 Chronicles 4:19-22"],
+  ["2 Chronicles 29:1-11", "continues", "2 Chronicles 28:22-27"],
+  ["2 Chronicles 29:12-19", "recalls", "2 Chronicles 28:22-27"],
+  ["2 Chronicles 29:12-19", "recalls", "1 Chronicles 15:1-10"],
+  ["2 Chronicles 29:25-30", "recalls", "1 Chronicles 25:1-5"],
+  ["2 Chronicles 29:25-30", "recalls", "1 Chronicles 16:7-13"],
+  ["2 Chronicles 29:25-30", "recalls", "2 Chronicles 5:11-14"],
+  ["2 Chronicles 30:1-9", "recalls", "Numbers 9:1-14"],
+  ["2 Chronicles 30:13-20", "recalls", "Numbers 9:1-14"],
+  ["2 Chronicles 30:13-20", "recalls", "2 Chronicles 29:12-19"],
+  ["2 Chronicles 30:21-27", "recalls", "2 Chronicles 7:4-10"],
+  ["2 Chronicles 31:1-4", "recalls", "2 Chronicles 8:12-16"],
+  ["2 Chronicles 31:1-4", "recalls", "2 Chronicles 28:22-27"],
+  ["2 Chronicles 31:11-15", "recalls", "1 Chronicles 26:20-28"],
+  ["2 Chronicles 31:16-21", "recalls", "1 Chronicles 23:24-27"]
 ]

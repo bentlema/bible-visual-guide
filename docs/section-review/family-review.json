@@ -3123,6 +3123,66 @@
       ],
       "decision": "Preserve the named mother in this account. Hold comparison with Shomer in 2 Kings 12:21 without assigning an additional biological parent or commissioning a second portrait.",
       "prompt": "An adult woman with a broad brow, dark brown eyes and a muted blue veil over a high linen neckline. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/amasai-clean",
+      "name": "Amasai father of Mahath",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 29:12"
+      ],
+      "decision": "Keep distinct from the earlier Kohathite list pending generation review.",
+      "prompt": "A high brow, dark wavy hair, a grey beard and a russet cloak. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/mahath-clean",
+      "name": "Mahath son of Amasai",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 29:12"
+      ],
+      "decision": "Compare the overseer in 31:13 without imposing a shared identity or borrowing Heman’s ancestor.",
+      "prompt": "A square jaw, short brown curls, neat beard and blue linen mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/abdi-clean",
+      "name": "Abdi father of Kish",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 29:12"
+      ],
+      "decision": "Do not import the ancestor of Ethan from 1 Chronicles 6:44.",
+      "prompt": "A man with a narrow face, silver hair and a dark olive mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/kish-clean",
+      "name": "Kish son of Abdi",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 29:12"
+      ],
+      "decision": "Keep this Merarite separate from Kishi in the singer genealogy.",
+      "prompt": "A mature man with a dark beard, wide brow and a wheat-coloured tunic. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/zimmah-clean",
+      "name": "Zimmah father of Joah under Hezekiah",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 29:12"
+      ],
+      "decision": "The repeated pair in 1 Chronicles 6:20–21 does not prove a shared generation.",
+      "prompt": "An older man with a rounded face, brown eyes, grey curls and a slate cloak. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "2-chronicles/eden-portions",
+      "name": "Eden distributing portions",
+      "stage": "adult",
+      "evidence": [
+        "2 Chronicles 31:15"
+      ],
+      "decision": "Compare Eden son of Joah in 29:12. No father is supplied in the distribution list.",
+      "prompt": "A man with deep-set eyes, a neat black beard and a clay red mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -6085,7 +6145,40 @@
     "JohananRescue": "2-chronicles/johanan-2-chronicles-28-12",
     "MeshillemothRescue": "2-chronicles/meshillemoth",
     "ShallumRescue": "2-chronicles/shallum-2-chronicles-28-12",
-    "HadlaiRescue": "2-chronicles/hadlai"
+    "HadlaiRescue": "2-chronicles/hadlai",
+    "AmasaiClean": "2-chronicles/amasai-clean",
+    "MahathClean": "2-chronicles/mahath-clean",
+    "AbdiClean": "2-chronicles/abdi-clean",
+    "KishClean": "2-chronicles/kish-clean",
+    "ZimmahClean": "2-chronicles/zimmah-clean",
+    "EdenPortions": "2-chronicles/eden-portions",
+    "AzariahJoel": "2-chronicles/azariah-2-chronicles-29-12-mention-1",
+    "AzariahMerari": "2-chronicles/azariah-2-chronicles-29-12-mention-2",
+    "JehalelelClean": "2-chronicles/jehalelel",
+    "JoahClean": "2-chronicles/joah-father-of-eden",
+    "ImnahStore": "2-chronicles/imnah",
+    "ShimriClean": "2-chronicles/shimri-2-chronicles-29-13",
+    "JeielClean": "2-chronicles/jeiel-2-chronicles-29-13",
+    "ZechariahClean": "2-chronicles/zechariah-2-chronicles-29-13",
+    "MattaniahClean": "2-chronicles/mattaniah-2-chronicles-29-13",
+    "JehielClean": "2-chronicles/jehiel-2-chronicles-29-14",
+    "ShimeiClean": "2-chronicles/shimei-2-chronicles-29-14",
+    "ShemaiahClean": "2-chronicles/shemaiah-2-chronicles-29-14",
+    "UzzielClean": "2-chronicles/uzziel-2-chronicles-29-14",
+    "AzaziahStores": "2-chronicles/azaziah-2-chronicles-31-13",
+    "NahathStores": "2-chronicles/nahath-2-chronicles-31-13",
+    "AsahelStores": "2-chronicles/asahel-2-chronicles-31-13",
+    "JerimothStores": "2-chronicles/jerimoth-2-chronicles-31-13",
+    "JozabadStores": "2-chronicles/jozabad-2-chronicles-31-13",
+    "ElielStores": "2-chronicles/eliel-2-chronicles-31-13",
+    "IsmachiahStores": "2-chronicles/ismachiah",
+    "MahathStores": "2-chronicles/mahath-2-chronicles-31-13",
+    "BenaiahStores": "2-chronicles/benaiah-2-chronicles-31-13",
+    "MiniaminPortions": "2-chronicles/miniamin-2-chronicles-31-15",
+    "JeshuaPortions": "2-chronicles/jeshua-2-chronicles-31-15",
+    "ShemaiahPortions": "2-chronicles/shemaiah-2-chronicles-31-15",
+    "AmariahPortions": "2-chronicles/amariah-2-chronicles-31-15",
+    "ShecaniahPortions": "2-chronicles/shecaniah-2-chronicles-31-15"
   },
   "columns": [
     "subject",
@@ -23553,6 +23646,300 @@
       "distressed",
       "Ahaz",
       "2 Chronicles 28:20"
+    ],
+    [
+      "AmasaiClean",
+      "parent_of",
+      "MahathClean",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "AzariahJoel",
+      "parent_of",
+      "JoelCleanse",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "AbdiClean",
+      "parent_of",
+      "KishClean",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "JehalelelClean",
+      "parent_of",
+      "AzariahMerari",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "ZimmahClean",
+      "parent_of",
+      "JoahClean",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "JoahClean",
+      "parent_of",
+      "EdenCleanse",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "MahathClean",
+      "descended_from",
+      "KohathGeRoll",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "JoelCleanse",
+      "descended_from",
+      "KohathGeRoll",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "KishClean",
+      "descended_from",
+      "MerariGeRoll",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "AzariahMerari",
+      "descended_from",
+      "MerariGeRoll",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "JoahClean",
+      "descended_from",
+      "GershonGeRoll",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "EdenCleanse",
+      "descended_from",
+      "GershonGeRoll",
+      "2 Chronicles 29:12"
+    ],
+    [
+      "ShimriClean",
+      "descended_from",
+      "Elzaphan",
+      "2 Chronicles 29:13"
+    ],
+    [
+      "JeielClean",
+      "descended_from",
+      "Elzaphan",
+      "2 Chronicles 29:13"
+    ],
+    [
+      "ZechariahClean",
+      "descended_from",
+      "AsaphSinger",
+      "2 Chronicles 29:13"
+    ],
+    [
+      "MattaniahClean",
+      "descended_from",
+      "AsaphSinger",
+      "2 Chronicles 29:13"
+    ],
+    [
+      "JehielClean",
+      "descended_from",
+      "HemanSinger",
+      "2 Chronicles 29:14"
+    ],
+    [
+      "ShimeiClean",
+      "descended_from",
+      "HemanSinger",
+      "2 Chronicles 29:14"
+    ],
+    [
+      "ShemaiahClean",
+      "descended_from",
+      "JeduthunC",
+      "2 Chronicles 29:14"
+    ],
+    [
+      "UzzielClean",
+      "descended_from",
+      "JeduthunC",
+      "2 Chronicles 29:14"
+    ],
+    [
+      "JehielStores",
+      "served_under",
+      "CononiahStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "JehielStores",
+      "served_under",
+      "ShimeiStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "AzaziahStores",
+      "served_under",
+      "CononiahStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "AzaziahStores",
+      "served_under",
+      "ShimeiStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "NahathStores",
+      "served_under",
+      "CononiahStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "NahathStores",
+      "served_under",
+      "ShimeiStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "AsahelStores",
+      "served_under",
+      "CononiahStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "AsahelStores",
+      "served_under",
+      "ShimeiStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "JerimothStores",
+      "served_under",
+      "CononiahStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "JerimothStores",
+      "served_under",
+      "ShimeiStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "JozabadStores",
+      "served_under",
+      "CononiahStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "JozabadStores",
+      "served_under",
+      "ShimeiStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "ElielStores",
+      "served_under",
+      "CononiahStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "ElielStores",
+      "served_under",
+      "ShimeiStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "IsmachiahStores",
+      "served_under",
+      "CononiahStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "IsmachiahStores",
+      "served_under",
+      "ShimeiStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "MahathStores",
+      "served_under",
+      "CononiahStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "MahathStores",
+      "served_under",
+      "ShimeiStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "BenaiahStores",
+      "served_under",
+      "CononiahStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "BenaiahStores",
+      "served_under",
+      "ShimeiStores",
+      "2 Chronicles 31:13"
+    ],
+    [
+      "EdenPortions",
+      "worked_with",
+      "KoreStores",
+      "2 Chronicles 31:14-15"
+    ],
+    [
+      "MiniaminPortions",
+      "worked_with",
+      "KoreStores",
+      "2 Chronicles 31:14-15"
+    ],
+    [
+      "JeshuaPortions",
+      "worked_with",
+      "KoreStores",
+      "2 Chronicles 31:14-15"
+    ],
+    [
+      "ShemaiahPortions",
+      "worked_with",
+      "KoreStores",
+      "2 Chronicles 31:14-15"
+    ],
+    [
+      "AmariahPortions",
+      "worked_with",
+      "KoreStores",
+      "2 Chronicles 31:14-15"
+    ],
+    [
+      "ShecaniahPortions",
+      "worked_with",
+      "KoreStores",
+      "2 Chronicles 31:14-15"
+    ],
+    [
+      "ImnahStore",
+      "parent_of",
+      "KoreStores",
+      "2 Chronicles 31:14"
+    ],
+    [
+      "AzariahStores",
+      "answered",
+      "Hezekiah",
+      "2 Chronicles 31:9-10"
+    ],
+    [
+      "AzariahStores",
+      "descended_from",
+      "Zadok",
+      "2 Chronicles 31:10"
     ]
   ],
   "scene_reviews": {
@@ -24506,7 +24893,8 @@
         "2 Chronicles 29:12"
       ],
       "action": "hold",
-      "reason": "Amasai in the Levitical list and the father of Mahath under Hezekiah require generation checks."
+      "reason": "Amasai in the Levitical list and the father of Mahath under Hezekiah require generation checks.",
+      "candidate": "AmasaiClean"
     },
     {
       "person": "ObedGate",
@@ -24746,6 +25134,42 @@
       "action": "hold",
       "candidate": "JashobeamCourse",
       "reason": "The monthly register names Jashobeam son of Zabdiel. The ranking of Adino among the mighty men does not establish the same father or identity."
+    },
+    {
+      "person": "ChrMahath1Chronicles635",
+      "keep": [
+        "1 Chronicles 6:35"
+      ],
+      "review": [
+        "2 Chronicles 29:12"
+      ],
+      "candidate": "MahathClean",
+      "action": "hold",
+      "reason": "Compare the overseer in 31:13 without imposing a shared identity or borrowing Heman’s ancestor."
+    },
+    {
+      "person": "ChrAbdi1Chronicles644",
+      "keep": [
+        "1 Chronicles 6:44"
+      ],
+      "review": [
+        "2 Chronicles 29:12"
+      ],
+      "candidate": "AbdiClean",
+      "action": "hold",
+      "reason": "Do not import the ancestor of Ethan from 1 Chronicles 6:44."
+    },
+    {
+      "person": "ChrZimmah1Chronicles620",
+      "keep": [
+        "1 Chronicles 6:20"
+      ],
+      "review": [
+        "2 Chronicles 29:12"
+      ],
+      "candidate": "ZimmahClean",
+      "action": "hold",
+      "reason": "The repeated pair in 1 Chronicles 6:20–21 does not prove a shared generation."
     }
   ]
 }
