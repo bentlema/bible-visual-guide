@@ -1,5 +1,11 @@
 # Architecture decision register
 
+## Trace Timothy’s family, the mission in Crete and the appeal for Onesimus · January 1, 2027
+
+Revised 23 descriptions across 1–2 Timothy, Titus and Philemon. Compare 2 Timothy 1:5 with Acts 16:1 and distinguish Lois and Eunice from Paul’s addresses to sons in faith. Keep the two Alexander references separate. Read Titus 3:12 as alternatives and Philemon 12–16 as an appeal whose outcome remains open. No kinship is inferred from the house church greeting.
+
+All 59 local coverage tests passed. The 41 additional links bring the register to 3,225 pairs across 2,283 anchors. Historical coverage remains 4,834 drafts and 31,102 verses. Continue with Hebrews and James. [Graph PR #259](https://github.com/bentlema/terraform/pull/259) still lacks passing remote checks. No deployment, rendering or approval changes.
+
 ## Follow the messengers and greetings in Philippians, Colossians and Thessalonians · January 1, 2027
 
 Revised 68 descriptions. Distinguish the intended dispatch of Timothy from the return of Epaphroditus. Keep Epaphras’s report at Colosse separate from the gift from Philippi. Tychicus and Onesimus share a mission. Leave the Marcus and Silvanus portrait matches unresolved. The reading paths between 1 Thessalonians 4–5 and 2 Thessalonians 2 compare passages without supplying dates, resolving the restrainer’s identity or erasing the KJV wording in each letter.
