@@ -1,5 +1,13 @@
 # A queue for each step of image production
 
+## Trace the argument in Romans 1–8 and distinguish the planned journey from arrival · January 1, 2027
+
+Revised 34 of 38 descriptions. Romans 1:3 and 2 Timothy 2:8 connect Davidic descent and resurrection. Keep the proposed visit separate from the actual arrival in Acts 28. Preserve distinct Abraham studies for the reckoning of faith and the later promise. The marriage and adoption illustrations do not create historical households. Keep the full walking clause at Romans 8:1 and its recurrence in 8:4.
+
+[Graph #255](https://github.com/bentlema/terraform/pull/255) merged. Deployment remains unverified. All 145 local relationship and 53 coverage tests passed. The historical audit covered 4,834 drafts and 31,102 verses across 66 books. The 38 additional reading links bring the register to 2,863 pairs across 2,058 anchors. No rendering or approval changes.
+
+Diagram review — These comparisons use existing reader and graph interfaces. No changes to services, permissions or queues.
+
 ## Follow the Caesarea hearings and voyage to Rome through Acts 28 · January 1, 2027
 
 The unnamed priest before Festus keeps a separate study. Paul is discussed before his appearance. Keep the earlier warning at Crete distinct from the later assurance of survival and the warning about the sailors. Name Melita only after landing. The closing scene stops with two years in the hired house.

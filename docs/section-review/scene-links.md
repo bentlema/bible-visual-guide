@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,031 reviewed section anchors with 2,825 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,058 reviewed section anchors with 2,863 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -665,3 +665,9 @@ Keep the report of Eutychus taken up dead and the closing comfort when brought a
 The unnamed priest before Festus keeps a separate study. Paul is discussed before his appearance. Keep the earlier warning at Crete distinct from the later assurance of survival and the warning about the sailors. Name Melita only after landing. The closing scene stops with two years in the hired house.
 
 [Graph #253](https://github.com/bentlema/terraform/pull/253) and [#254](https://github.com/bentlema/terraform/pull/254) merged. All 144 local relationship and 41 section CanonTests passed. Fourteen reading links bring the total to 2,825 pairs across 2,031 anchors. Historical audit accounts for 4,834 drafts and 31,102 verses, without certifying production approvals. Live graph deployment is unverified. All four Lambda workers still report the earlier a03ca030 build. No paid jobs, approvals or infrastructure changes in this update.
+
+## Trace the argument in Romans 1–8 and distinguish the planned journey from arrival
+
+Revised 34 of 38 descriptions. Romans 1:3 and 2 Timothy 2:8 connect Davidic descent and resurrection. Keep the proposed visit separate from the actual arrival in Acts 28. Preserve distinct Abraham studies for the reckoning of faith and the later promise. The marriage and adoption illustrations do not create historical households. Keep the full walking clause at Romans 8:1 and its recurrence in 8:4.
+
+[Graph #255](https://github.com/bentlema/terraform/pull/255) merged. Deployment remains unverified. All 145 local relationship and 53 coverage tests passed. The historical audit covered 4,834 drafts and 31,102 verses across 66 books. The 38 additional reading links bring the register to 2,863 pairs across 2,058 anchors. No rendering or approval changes.
