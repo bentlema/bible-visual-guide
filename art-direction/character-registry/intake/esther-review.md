@@ -48,4 +48,67 @@ Read all 17 verses.
 | 10–14 | Preserve the thirty days without a summons, the exception for the sceptre and the plural messengers in verse 12. Keep Mordecai's final question open. |
 | 15–17 | The instruction concerns the Jews in Shushan, Esther and her maidens. Compare the third-day approach in 5:1 without imposing a clock time. |
 
-Next review Esther 5 and follow the invitations through the two banquets.
+## Chapter 5 · The invitation
+
+Read all 14 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | On the third day Esther approaches after the king extends the sceptre. Both men attend that day. |
+| 6–8 | Keep the repeated offer in dialogue. The second invitation is for tomorrow. |
+| 9–14 | At the gate Mordecai remains seated. Haman reports his children without a count. Zeresh and the friends propose the gallows of fifty cubits. |
+
+## Chapter 6 · Honour in the street
+
+Read all 14 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | Compare Bigthana with Bigthan in 2:21. The shared office, partner, plot and explicit reading of the earlier record support the same person. Keep Bigtha distinct. |
+| 4–9 | Distinguish the outer court from Esther's earlier approach. Keep the crown in the proposal without deciding the pronoun's referent visually. |
+| 10–11 | The king names Mordecai. Haman clothes him and makes the proclamation. |
+| 12–14 | Return Mordecai to the gate. Keep Haman's covered head distinct from the later covering of his face. Preserve the conditional warning. |
+
+## Chapter 7 · The second banquet
+
+Read all 10 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–6 | Esther asks for her own life and her people before naming Haman. |
+| 7–8 | Haman pleads for his life. The king's question on returning from the garden does not establish an assault. |
+| 9–10 | Harbonah recalls both the gallows and Mordecai's service. Leave his possible identity with Harbona of 1:10 under review. |
+
+## Chapter 8 · The second writing
+
+Read all 17 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–2 | The king grants Esther the house and gives Mordecai the ring. Esther appoints Mordecai over the house. Preserve all three actions. |
+| 3–8 | Distinguish Esther's request for reversal from authorization for a new writing. The earlier sealed order remains in force. |
+| 9–14 | Compare 13 Nisan with 23 Sivan. Both orders concern 13 Adar. Preserve the Jews' own writing and language among the recipients. |
+| 15–17 | The gold crown belongs here. Compare the earlier street honour and the city's confusion after the first decree. |
+
+## Chapter 9 · The two days of Purim
+
+Read all 32 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Mark 13 Adar. The narrator attributes the officials' help to fear of Mordecai. |
+| 6–10 | Keep the report of 500 and the ten named sons as given. Record Haman as father. The text names Zeresh as wife without identifying the sons' mother. |
+| 11–15 | The sons are already dead before the later hanging. Preserve the additional day in Shushan and its count of 300. |
+| 16–19 | The provincial figure is 75,000. Keep the three notices of untouched spoil in verses 10, 15 and 16 distinct from permission in 8:11. Rest falls on 14 Adar outside Shushan and 15 Adar in Shushan. |
+| 20–28 | Mordecai's letters establish annual remembrance. Preserve portions for neighbours and gifts to the poor. Connect Purim to the lot. |
+| 29–32 | Esther and Mordecai confirm the second letter of Purim. Distinguish it from the royal writing of chapter 8. |
+
+## Chapter 10 · Mordecai's office
+
+Read all three verses.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | Preserve the tribute, the reference to the royal chronicles and Mordecai's rank next to the king. Close with his work for his people. |
+
+Verified all 167 verses in 39 sections against the KJV verse sequence. Continue at Job 1.
