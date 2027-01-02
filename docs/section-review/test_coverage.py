@@ -11,6 +11,13 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalms_crossing_and_procession(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        self.assertIn(["Psalms 66:1-7", "recalls", "Exodus 14:21-25"], links)
+        self.assertIn(["Psalms 66:1-7", "parallel", "Joshua 3:14-17"], links)
+        self.assertIn(["Psalms 68:7-14", "parallel", "Judges 5:1-11"], links)
+        self.assertIn(["Ephesians 4:7-10", "recalls", "Psalms 68:15-23"], links)
+
     def test_psalm_cave_and_valley_comparisons(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for cave in ("1 Samuel 22:1-5", "1 Samuel 24:1-7"):
