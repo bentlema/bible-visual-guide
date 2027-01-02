@@ -1,5 +1,11 @@
 # Portrait matches for section review
 
+## Separate Judges family dependencies and trace 40 affected sections · January 1, 2027
+
+The working compiler reports 21 independent corrections, three requiring family verification and five awaiting replacement parents. Its serialized output remains unchanged. The portrait-matches register now maps all 40 affected sections. Eleven would retain another dependency even after all 29 corrections pass.
+
+Judges 07 reconciliation found an owner-approved v001 still escalated in the older snapshot. The exact version of the final image for the concubine from Bethlehemjudah matched the recorded length and both decision and final digests. Preserve the original and verify the review packet before dashboard reconciliation. No new decision, render or deployment. Added regression checks for CI. The local executor remains offline.
+
 January 1, 2027 · Editorial planning only
 
 Start with the **637 passages** listed below. Each named cast token resolves to a person with a selected approved primary portrait, and no chapter-specific study hold was found for the assigned tokens. This does not verify the completeness of the cast, suitability of a particular age or costume, final scene approval or permission to render. The 1,976 drafts without individual cast tokens need a separate reading for omitted people, crowds, objects and symbolic imagery.
@@ -174,3 +180,79 @@ The dashboard’s private Bible snapshot dated 2026-12-31 01:52:36 UTC passed le
 * Selected primary IDs SHA-256 `4552efd5094f358ed221d0996b3690270cf18573ffaf895c0ffe9b3dba15066a` over the sorted list serialized with Python’s default json.dumps and encoded as UTF-8.
 
 For a refresh, use the version pinned by the private inventory pointer. Recheck the approval manifest, current selections and owner holds. Resolve each section header through CAST in [coverage.py](coverage.py) and the additional people in [family-review.json](family-review.json). Look up each token by book and chapter in scene_reviews before deduplicating identities. Count the two conditions independently and assign one column per section. Check the totals against the full coverage audit using the authenticated reader projection. Refresh this dated list whenever the source register or approval snapshot changes.
+
+## Judges replacement dependencies
+
+The [working copy report](../../tools/image_gen/judges_working.py) counts the 29 corrections separately from the 11 retained approvals and Samson’s retained v002. It leaves the sealed output untouched. See the [exact cohort](https://github.com/bentlema/terraform/blob/fc7dc8d743691cc0da645184a3e27c356b1072c3/aws/render/judges-replacements.json). None of these counts authorizes queue submission.
+
+* **21 independent** — Six, seven and eight in the first three groups. No parent inputs.
+* **3 requiring family verification** — Micah, Sisera and Gaal have a selected parent in the dated projection. Verify the exact image and current reference permission separately for each. Micah’s son still depends on Micah’s replacement.
+* **5 awaiting parent replacements** — Gideon needs Joash, Abimelech’s mother needs her father, Puah needs Dodo, the Timnite wife needs her father and Micah’s son needs Micah. Gideon’s mother also needs verification. Do not drop a reference to fit an input limit.
+
+### Owner decision missing from the snapshot
+
+The Judges 07 adult v001 for the concubine from Bethlehemjudah is one of the eleven retained approvals. The older inventory row has delegated status **escalated**, a matching source ID, no checksum and no selected primary. The live version-one decision says **approve** with owner attestation. A read of the exact S3 final version matched the recorded length and both SHA-256 values in the decision and final pointer. Preserve the delegated record and reconcile the later vote through the verified review packet before changing the dashboard projection. Do not re-render or solicit a duplicate vote. Judges 19:1–9 and 19:10–21 also depend on other portraits.
+
+### How to read the passage counts
+
+Each affected section appears once, under its last outstanding category. Review the earlier categories too. Six sections have only independent replacements outstanding. Seven more also require family verification, and sixteen further sections need parent replacements. The other eleven still have a separate dependency even if all 29 corrections pass. These are conditional estimates based on the dated snapshot and recorded cast. They do not change the 637 current matches.
+
+### Independent studies (6)
+
+| Passage | Requested replacements | Other unmatched identities or studies |
+|---|---|---|
+| [Judges 4:1-5](judges.txt) | lapidoth-husband-of-deborah | — |
+| [Judges 4:6-10](judges.txt) | abinoam-father-of-barak | — |
+| [Judges 15:1-8](judges.txt) | timnite-father-in-law-of-samson | — |
+| [Judges 16:1-3](judges.txt) | woman-of-gaza | — |
+| [Judges 20:1-11](judges.txt) | levite-at-gibeah | — |
+| [Psalms 83:11-12](psalms.txt) | zalmunna-king-of-midian | — |
+
+### Family references to verify (7)
+
+| Passage | Requested replacements | Other unmatched identities or studies |
+|---|---|---|
+| [Judges 4:11-16](judges.txt) | heber-the-kenite, sisera | — |
+| [Judges 4:17-24](judges.txt) | sisera | — |
+| [Judges 5:19-23](judges.txt) | sisera | — |
+| [Judges 5:24-27](judges.txt) | sisera, heber-the-kenite | — |
+| [Judges 9:22-29](judges.txt) | gaal-son-of-ebed | — |
+| [Judges 18:21-26](judges.txt) | micah-of-mount-ephraim | — |
+| [Psalms 83:9-10](psalms.txt) | sisera | — |
+
+### Parent replacement required (16)
+
+| Passage | Requested replacements | Other unmatched identities or studies |
+|---|---|---|
+| [Judges 6:11-24](judges.txt) | gideon-son-of-joash | — |
+| [Judges 6:25-32](judges.txt) | gideon-son-of-joash, joash-the-abiezrite | — |
+| [Judges 6:33-40](judges.txt) | gideon-son-of-joash | — |
+| [Judges 7:1-8](judges.txt) | gideon-son-of-joash | — |
+| [Judges 7:9-15](judges.txt) | gideon-son-of-joash, midianite-camp-dreamer, midianite-camp-interpreter | — |
+| [Judges 7:16-22](judges.txt) | gideon-son-of-joash | — |
+| [Judges 8:1-3](judges.txt) | gideon-son-of-joash | — |
+| [Judges 8:4-12](judges.txt) | gideon-son-of-joash, zalmunna-king-of-midian | — |
+| [Judges 8:13-17](judges.txt) | gideon-son-of-joash, young-man-of-succoth | — |
+| [Judges 8:22-28](judges.txt) | gideon-son-of-joash | — |
+| [Judges 8:29-35](judges.txt) | gideon-son-of-joash, mother-of-abimelech-at-shechem | — |
+| [Judges 14:1-4](judges.txt) | timnite-wife-of-samson | — |
+| [Judges 14:5-9](judges.txt) | timnite-wife-of-samson | — |
+| [Judges 14:10-14](judges.txt) | timnite-wife-of-samson | — |
+| [Judges 14:15-20](judges.txt) | timnite-wife-of-samson, companion-of-samson | — |
+| [Judges 17:1-6](judges.txt) | micah-of-mount-ephraim, son-of-micah-consecrated-as-priest | — |
+
+### Additional evidence or stage studies required (11)
+
+| Passage | Requested replacements | Other unmatched identities or studies |
+|---|---|---|
+| [Judges 8:18-21](judges.txt) | gideon-son-of-joash, zalmunna-king-of-midian | judges/jether-firstborn-of-gideon |
+| [Judges 9:30-41](judges.txt) | gaal-son-of-ebed | judges/abimelech-son-of-gideon |
+| [Judges 9:50-57](judges.txt) | armourbearer-of-abimelech | judges/abimelech-son-of-gideon |
+| [Judges 10:1-5](judges.txt) | dodo-grandfather-of-tola | judges/tola-son-of-puah |
+| [Judges 11:1-11](judges.txt) | wife-of-gilead | judges/jephthah |
+| [Judges 16:15-22](judges.txt) | man-called-by-delilah | judges/samson @ captivity |
+| [Judges 16:23-31](judges.txt) | lad-guiding-samson | judges/samson @ captivity |
+| [Judges 17:7-13](judges.txt) | micah-of-mount-ephraim | judges/young-levite-of-bethlehemjudah, judges/young-levite-of-bethlehemjudah @ young-adult |
+| [Judges 19:1-9](judges.txt) | levite-at-gibeah, servant-of-levite-at-gibeah | judges/concubine-from-bethlehemjudah |
+| [Judges 19:10-21](judges.txt) | levite-at-gibeah, servant-of-levite-at-gibeah, old-man-of-gibeah | judges/concubine-from-bethlehemjudah |
+| [Hebrews 11:32-32](hebrews.txt) | gideon-son-of-joash | judges/jephthah, ruth/david, 1-samuel/samuel |
