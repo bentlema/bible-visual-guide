@@ -4695,6 +4695,26 @@
       ],
       "decision": "Anonymous role study for the shared bread. Keep separate from the Gospel cast and any proposed historical identification. No automatic casting or rendering.",
       "prompt": "One fully clothed adult man, dark hazel eyes, gently arched brows, narrow cheekbones, short dark curls and a close beard. Muted olive mantle over a natural linen tunic. Frontal head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth. Rich watercolor and fine engraved pen lines on warm ivory, no lettering or props. Age and features are artistic choices."
+    },
+    {
+      "id": "psalms/king-45",
+      "name": "The king in Psalm 45",
+      "stage": "adult",
+      "evidence": [
+        "Psalms 45:1-9"
+      ],
+      "decision": "Keep the royal role separate from any proposed historical king. Preserve the application of verses 6–7 to the Son in Hebrews 1:8–9. Provisional visual study only. No automatic casting or rendering.",
+      "prompt": "One fully clothed adult man with dark brown eyes, a strong straight brow, wavy black hair and a neatly shaped beard. A finely woven ivory robe with a narrow embroidered border and a deep blue mantle. Frontal head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth. Rich watercolor over fine engraved ink on warm ivory, no lettering. Features and palette are artistic choices."
+    },
+    {
+      "id": "psalms/queen-45",
+      "name": "The queen in Psalm 45",
+      "stage": "adult",
+      "evidence": [
+        "Psalms 45:9"
+      ],
+      "decision": "The queen stands at the right hand in gold of Ophir. Leave her identity relative to the daughter in the procession open. Provisional visual study only. No automatic casting or rendering.",
+      "prompt": "One fully clothed adult woman with dark almond-shaped eyes, softly arched brows and dark braided hair beneath a fine linen veil. Gold ornaments and gold-thread edging on a high-necked crimson mantle. Frontal head and shoulders at eye level. Face the camera squarely with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth. Rich watercolor over fine engraved ink on warm ivory, no lettering. Features and palette are artistic choices."
     }
   ],
   "people": {
@@ -8198,7 +8218,9 @@
     "BarachelUz": "job/barachel",
     "RamUz": "job/ram-job-32-2",
     "AbimelechPsalm": "psalms/abimelech-heading-34",
-    "FriendPsalm41": "psalms/familiar-friend-41"
+    "FriendPsalm41": "psalms/familiar-friend-41",
+    "KingPsalm45": "psalms/king-45",
+    "QueenPsalm45": "psalms/queen-45"
   },
   "columns": [
     "subject",
@@ -30424,6 +30446,12 @@
       "ate_bread_with",
       "DavidPsalm",
       "Psalms 41:9"
+    ],
+    [
+      "QueenPsalm45",
+      "stood_at_right_hand_of",
+      "KingPsalm45",
+      "Psalms 45:9"
     ]
   ],
   "scene_reviews": {

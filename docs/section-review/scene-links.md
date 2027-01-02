@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 3,190 reviewed section anchors with 4,981 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 3,208 reviewed section anchors with 5,012 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -955,3 +955,7 @@ Psalm 34 and 1 Samuel 21 share David’s change of behaviour. Compare the scenes
 ## Psalms 38–41
 
 Compare the role of Jeduthun in 1 Chronicles 25 with the headings of Psalms 39, 62 and 77. Follow Psalm 40:13–17 into Psalm 70 and compare the separate wording at the close. The John 13 link carries the quotation from Psalm 41 without merging the anonymous friend with a Gospel character.
+
+## Psalms 42–49
+
+Compare both refrains of Psalm 42 with Psalm 43:5. Numbers 26:11 and 2 Chronicles 20:19 provide context for the sons of Korah headings. Keep Psalm 43 unattributed. Follow the sheep imagery in Psalm 44 to Romans 8:36 and the royal address in Psalm 45 to Hebrews 1:8–9. Compare the city in Psalm 46 with the walk around Zion in Psalm 48.

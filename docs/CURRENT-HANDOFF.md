@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Psalms 42–49 and compare the sons of Korah headings · January 1, 2027
+
+Reviewed 113 verses in 18 sections and added 31 scene links. Verified all 729 verses through Psalm 49. Psalm 43 shares the refrain without a heading. Two provisional Psalm 45 portrait studies preserve the royal roles without assigning an earthly dynasty. All 222 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 50. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Complete Psalms Book I and trace the Jeduthun headings · January 1, 2027
 
 Reviewed 65 verses in 11 sections and added 26 scene links and four relationships. Verified all 616 verses through Psalm 41. The friend in 41:9 has a provisional anonymous prompt. All 221 coverage and nine portrait tests passed locally with historical inventory. Continue at Psalm 42. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
