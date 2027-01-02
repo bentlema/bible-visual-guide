@@ -1,5 +1,11 @@
 # Current handoff — Visual Bible Guide
 
+## Review David’s household and kingdom in 2 Samuel 3–8 · January 1, 2027
+
+Reviewed all 146 verses in chapters 3–8 and updated eleven scene descriptions. Added fourteen proposed links for messages, counsel, reactions and reports. Keep accusations in dialogue, distinguish Joab’s act from Abishai’s shared responsibility and preserve the different names in the parallel birth lists. The prophet Nathan and David’s son remain separate. Continue at chapter 9 with 1 Chronicles 8–9.
+
+All 66 local section tests passed. The full audit still accounts for 4,834 drafts and 31,102 verses. No deployment, rendering or approval changes.
+
 ## Review 2 Samuel 1–2 from Ziklag to Gibeon · January 1, 2027
 
 The 2 Samuel editorial ledger covers all 59 verses of chapters 1–2. Distinguish the messenger’s testimony from the narrator’s account in 1 Samuel 31 and 1 Chronicles 10. Keep the reported father, the messenger and David’s attendant separate. Six scenes now carry David’s young-adult study through Ziklag. Reserve the age-30 study for Hebron. Added Abner’s warning to Asahel and his appeal to Joab to the proposed links. Continue editorial review at 2 Samuel 3 without advancing the frozen production checkpoint.
