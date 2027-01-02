@@ -4710,7 +4710,9 @@
     "CourtHushai": "1-kings/hushai",
     "CourtParuah": "1-kings/paruah",
     "CourtElah1Kings418": "1-kings/elah-1-kings-4-18",
-    "CourtUri1Kings419": "1-kings/uri-1-kings-4-19"
+    "CourtUri1Kings419": "1-kings/uri-1-kings-4-19",
+    "HiramMother": "1-kings/the-widowed-mother-of-hiram-the-brass-worker",
+    "HiramFather": "1-kings/the-tyrian-metalworker-who-fathered-hiram"
   },
   "columns": [
     "subject",
@@ -7958,6 +7960,84 @@
       "appointed",
       "Adoniram",
       "1 Kings 5:13-14"
+    ],
+    [
+      "HiramMother",
+      "parent_of",
+      "HiramSmith",
+      "1 Kings 7:13-14"
+    ],
+    [
+      "HiramFather",
+      "parent_of",
+      "HiramSmith",
+      "1 Kings 7:13-14"
+    ],
+    [
+      "Solomon",
+      "summoned",
+      "HiramSmith",
+      "1 Kings 7:13-14"
+    ],
+    [
+      "HiramSmith",
+      "served",
+      "Solomon",
+      "1 Kings 7:40-45"
+    ],
+    [
+      "Solomon",
+      "built_house_for",
+      "EgyptBride",
+      "1 Kings 7:8"
+    ],
+    [
+      "Solomon",
+      "granted_town_to",
+      "Hiram",
+      "1 Kings 9:10-14"
+    ],
+    [
+      "Hiram",
+      "sent_gold_to",
+      "Solomon",
+      "1 Kings 9:14"
+    ],
+    [
+      "CourtThePharaohWhoGaveGezerToSolomonsWife",
+      "gave_gezer_to",
+      "EgyptBride",
+      "1 Kings 9:16"
+    ],
+    [
+      "Hiram",
+      "provided_sailors_to",
+      "Solomon",
+      "1 Kings 9:27"
+    ],
+    [
+      "ShebaQueen",
+      "questioned",
+      "Solomon",
+      "1 Kings 10:1-3"
+    ],
+    [
+      "Solomon",
+      "answered",
+      "ShebaQueen",
+      "1 Kings 10:3"
+    ],
+    [
+      "ShebaQueen",
+      "gave_gifts_to",
+      "Solomon",
+      "1 Kings 10:10"
+    ],
+    [
+      "Solomon",
+      "gave_gifts_to",
+      "ShebaQueen",
+      "1 Kings 10:13"
     ]
   ],
   "scene_reviews": {

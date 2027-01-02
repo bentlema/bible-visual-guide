@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Trace the temple and royal accounts in 1 Kings 6–10 · January 1, 2027
+
+Reviewed 212 verses and revised 27 drafts. Added 13 proposed relationships (553 total) and 26 reading links (3,519 across 2,451 anchors). Distinguish Hiram the craftsman from the king of Tyre and retain source-specific measurements. All 72 local tests passed. The snapshot matches 637 drafts. Continue at 1 Kings 11. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review 1 Kings 1–5 from the succession to the timber agreement · January 1, 2027
 
 Reviewed 179 verses, revised 21 scene drafts and added 95 proposed links (540 total). Keep the two infant claims separate from the verdict. Flag direct paternity for Azariah in the dashboard source pending comparison with 1 Chronicles 6:8–10. All 71 local tests passed, including twelve district officers. The snapshot matches 637 drafts. Continue at 1 Kings 6. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

@@ -11,6 +11,19 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_tyre_and_temple_parallels(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, rel, b) for a, rel, b, _ in data["links"]}
+        self.assertNotEqual(data["people"]["HiramSmith"], data["people"]["Hiram"])
+        for parent in ("HiramMother", "HiramFather"):
+            self.assertIn((parent, "parent_of", "HiramSmith"), edges)
+            self.assertNotIn((parent, "parent_of", "Hiram"), edges)
+        self.assertIn(("Hiram", "provided_sailors_to", "Solomon"), edges)
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for kings, chronicles in (("6:23-30", "3:8-14"), ("7:13-22", "2:11-16"),
+                                  ("7:23-26", "4:1-6"), ("9:26-28", "8:17-18")):
+            self.assertIn(["1 Kings " + kings, "parallel", "2 Chronicles " + chronicles], links)
+
     def test_solomon_claims_and_officers(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         edges = {(a, rel, b) for a, rel, b, _ in data["links"]}

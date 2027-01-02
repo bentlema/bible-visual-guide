@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,433 reviewed section anchors with 3,493 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,451 reviewed section anchors with 3,519 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -725,3 +725,7 @@ All 61 local coverage tests passed. The 85 added links bring the register to 3,3
 Revised ten descriptions in Revelation. Preserve the order of the twelve tribes in Revelation 7:4–8 and the distinct multitude that follows. Retain both unnamed witnesses across Revelation 11:3–14 and keep Thyatira’s teacher separate from the queen in Kings. Compare the two angelic corrections in 19:10 and 22:8–9.
 
 All 62 local coverage tests passed. The 112 added links bring the register to 3,493 pairs across 2,433 anchors. The historical audit covers 4,834 drafts and 31,102 verses in all 1,189 chapters. This establishes draft coverage only. Next reconcile outstanding portrait studies, graph evidence and section readiness with current inventories. [Graph PR #259](https://github.com/bentlema/terraform/pull/259) still lacks passing remote checks. No deployment, rendering or approval changes.
+
+## Solomon’s building works and dedication
+
+Eight consecutive links lead from the timber request in 1 Kings 5 through the royal buildings in 7:1–12. Eighteen parallel links connect Kings with 2 Chronicles 2–4 and 8. Use the [verse review](../../art-direction/character-registry/intake/1-kings-review.md) for differences involving the craftsman’s family, pillar dimensions, the sea, chief officers and gold from Ophir. The paired passages do not resolve those differences automatically.
