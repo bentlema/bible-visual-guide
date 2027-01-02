@@ -2809,5 +2809,19 @@
   ["Acts 22:22-30", "parallel", "Acts 16:35-40"],
   ["Acts 23:23-30", "recalls", "Acts 23:6-11"],
   ["Acts 23:31-35", "recalls", "Acts 21:37-40"],
-  ["Acts 23:31-35", "route", "Acts 21:7-16"]
+  ["Acts 23:31-35", "route", "Acts 21:7-16"],
+  ["Acts 24:1-9", "recalls", "Acts 23:23-30"],
+  ["Acts 24:22-27", "recalls", "Acts 23:31-35"],
+  ["Acts 25:13-22", "recalls", "Acts 25:1-5"],
+  ["Acts 25:23-27", "recalls", "Acts 25:6-12"],
+  ["Acts 26:1-8", "recalls", "Acts 23:6-11"],
+  ["Acts 26:19-23", "recalls", "Acts 21:27-36"],
+  ["Acts 27:1-8", "continues", "Acts 25:6-12"],
+  ["Acts 27:21-26", "recalls", "Acts 27:9-12"],
+  ["Acts 27:39-44", "continues", "Acts 27:21-26"],
+  ["Acts 28:1-6", "continues", "Acts 27:21-26"],
+  ["Acts 28:11-16", "route", "Acts 27:1-8"],
+  ["Acts 28:11-16", "continues", "Acts 23:6-11"],
+  ["Acts 28:17-22", "recalls", "Acts 21:27-36"],
+  ["Acts 28:17-22", "recalls", "Acts 26:1-8"]
 ]
