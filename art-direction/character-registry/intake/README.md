@@ -2,7 +2,7 @@
 
 ## Portrait drafts through Revelation
 
-Mark requested a text-only pass to the end of the Bible. This extends research beyond the older series scope. It changes neither the reviewed register through 1 Samuel nor any production scope. The [2 Samuel review](2-samuel-review.md) records a separate editorial pass through chapters 1–8. Continue that pass at 2 Samuel 9. The frozen inventory validator still resumes at 2 Samuel 1.
+Mark requested a text-only pass to the end of the Bible. This extends research beyond the older series scope. It changes neither the reviewed register through 1 Samuel nor any production scope. The [2 Samuel review](2-samuel-review.md) records a separate editorial pass through chapters 1–12. Continue that pass at 2 Samuel 13. The frozen inventory validator still resumes at 2 Samuel 1.
 
 The [six source files](canon/) supplement the prior register. They contain 2,665 proposed characters or roles, 286 returns under prior IDs and 148 additional open questions. The first anchor of each row has an exact matching phrase in the pinned KJV Pure Cambridge Edition. The [compiler](../../../tools/image_gen/bible_prompts.py) checks all 31,102 verse positions in 1,189 chapters, verifies the existence of supplemental anchors and keeps family references and alternate age studies linked to stable keys. A primary anchor may introduce a person before the age pictured. Look at the study reference separately. No check claims to identify every person mentioned, or to resolve every shared name or indirect descent.
 

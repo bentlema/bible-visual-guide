@@ -4623,7 +4623,11 @@
     "JehielStores": "2-chronicles/jehiel-overseer-of-offerings",
     "JesusMount": "matthew/jesus-christ",
     "EzekielShorn": "ezekiel/ezekiel-son-of-buzi",
-    "EzekielGrief": "ezekiel/ezekiel-son-of-buzi"
+    "EzekielGrief": "ezekiel/ezekiel-son-of-buzi",
+    "AmmielLodebar": "2-samuel/ammiel-2-samuel-9-4",
+    "EliamFather": "2-samuel/eliam-2-samuel-11-3",
+    "KingMaacah": "2-samuel/king-maacah",
+    "MephRizpah": "2-samuel/mephibosheth-son-of-saul"
   },
   "columns": [
     "subject",
@@ -6083,6 +6087,228 @@
       "defeated",
       "Hadadezer",
       "2 Samuel 8:3-4"
+    ],
+    [
+      "Ziba",
+      "served",
+      "Saul",
+      "2 Samuel 9:2"
+    ],
+    [
+      "Ziba",
+      "reported_to",
+      "David",
+      "2 Samuel 9:3-4"
+    ],
+    [
+      "AmmielLodebar",
+      "parent_of",
+      "Machir",
+      "2 Samuel 9:4"
+    ],
+    [
+      "Machir",
+      "hosted",
+      "MephJonathan",
+      "2 Samuel 9:4-5"
+    ],
+    [
+      "David",
+      "hosted",
+      "MephJonathan",
+      "2 Samuel 9:7-13"
+    ],
+    [
+      "David",
+      "instructed",
+      "Ziba",
+      "2 Samuel 9:9-10"
+    ],
+    [
+      "Ziba",
+      "served",
+      "MephJonathan",
+      "2 Samuel 9:9-12"
+    ],
+    [
+      "MephJonathan",
+      "parent_of",
+      "Micha",
+      "2 Samuel 9:12"
+    ],
+    [
+      "David",
+      "sent_messengers_to",
+      "Hanun",
+      "2 Samuel 10:2-4"
+    ],
+    [
+      "Hanun",
+      "allied_with",
+      "KingMaacah",
+      "2 Samuel 10:6-8"
+    ],
+    [
+      "Joab",
+      "worked_with",
+      "Abishai",
+      "2 Samuel 10:9-12"
+    ],
+    [
+      "Joab",
+      "encouraged",
+      "Abishai",
+      "2 Samuel 10:11-12"
+    ],
+    [
+      "Shobach",
+      "served",
+      "Hadadezer",
+      "2 Samuel 10:16"
+    ],
+    [
+      "David",
+      "sent",
+      "Joab",
+      "2 Samuel 11:1"
+    ],
+    [
+      "EliamFather",
+      "parent_of",
+      "Bathsheba",
+      "2 Samuel 11:3"
+    ],
+    [
+      "Uriah",
+      "spouse_of",
+      "Bathsheba",
+      "2 Samuel 11:3"
+    ],
+    [
+      "Bathsheba",
+      "reported_to",
+      "David",
+      "2 Samuel 11:5"
+    ],
+    [
+      "David",
+      "summoned",
+      "Uriah",
+      "2 Samuel 11:6"
+    ],
+    [
+      "Joab",
+      "sent",
+      "Uriah",
+      "2 Samuel 11:6"
+    ],
+    [
+      "David",
+      "questioned",
+      "Uriah",
+      "2 Samuel 11:7-10"
+    ],
+    [
+      "David",
+      "sent_letter_to",
+      "Joab",
+      "2 Samuel 11:14-15"
+    ],
+    [
+      "Joab",
+      "sent",
+      "UriahMessenger",
+      "2 Samuel 11:18-25"
+    ],
+    [
+      "UriahMessenger",
+      "reported_to",
+      "David",
+      "2 Samuel 11:22-24"
+    ],
+    [
+      "David",
+      "instructed",
+      "UriahMessenger",
+      "2 Samuel 11:25"
+    ],
+    [
+      "David",
+      "spouse_of",
+      "Bathsheba",
+      "2 Samuel 11:27"
+    ],
+    [
+      "David",
+      "parent_of",
+      "FirstChild",
+      "2 Samuel 11:27"
+    ],
+    [
+      "Bathsheba",
+      "parent_of",
+      "FirstChild",
+      "2 Samuel 11:27"
+    ],
+    [
+      "NathanProphet",
+      "mentioned_in_parable",
+      "RichMan",
+      "2 Samuel 12:1-4"
+    ],
+    [
+      "NathanProphet",
+      "mentioned_in_parable",
+      "PoorMan",
+      "2 Samuel 12:1-4"
+    ],
+    [
+      "NathanProphet",
+      "mentioned_in_parable",
+      "Traveller",
+      "2 Samuel 12:4"
+    ],
+    [
+      "NathanProphet",
+      "confronted",
+      "David",
+      "2 Samuel 12:7-13"
+    ],
+    [
+      "David",
+      "ordered_death_of",
+      "Uriah",
+      "2 Samuel 11:14-15"
+    ],
+    [
+      "David",
+      "comforted",
+      "Bathsheba",
+      "2 Samuel 12:24"
+    ],
+    [
+      "Bathsheba",
+      "parent_of",
+      "SolomonBaby",
+      "2 Samuel 12:24"
+    ],
+    [
+      "Joab",
+      "sent_messengers_to",
+      "David",
+      "2 Samuel 12:27-28"
+    ],
+    [
+      "Saul",
+      "parent_of",
+      "MephRizpah",
+      "2 Samuel 21:8"
+    ],
+    [
+      "Rizpah",
+      "parent_of",
+      "MephRizpah",
+      "2 Samuel 21:8"
     ]
   ],
   "scene_reviews": {

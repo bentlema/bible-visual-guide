@@ -11,6 +11,22 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_jonathans_household_and_davids_children(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        ids = dict(review.CAST, **data["people"])
+        self.assertEqual(ids["MephJonathan"], ids["MephiboshethChild"])
+        self.assertNotEqual(ids["MephJonathan"], ids["MephRizpah"])
+        self.assertNotEqual(ids["SolomonBaby"], ids["FirstChild"])
+        self.assertEqual(ids["SolomonBaby"], ids["Solomon"])
+        edges = {(ids[a], rel, ids[b]) for a, rel, b, _ in data["links"]}
+        for parent, child in (("Jonathan", "MephJonathan"), ("MephJonathan", "Micha"),
+                              ("Rizpah", "MephRizpah"), ("Saul", "MephRizpah"),
+                              ("Bathsheba", "FirstChild"), ("Bathsheba", "Solomon")):
+            self.assertIn((ids[parent], "parent_of", ids[child]), edges)
+        for parent in ("Saul", "David", "Rizpah"):
+            self.assertNotIn((ids[parent], "parent_of", ids["MephJonathan"]), edges)
+        self.assertIn((ids["David"], "ordered_death_of", ids["Uriah"]), edges)
+
     def test_hebron_and_jerusalem_roles(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         people = data["people"]

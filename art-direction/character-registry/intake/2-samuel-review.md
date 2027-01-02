@@ -132,4 +132,65 @@ Read all 18 verses alongside all 17 verses of 1 Chronicles 18. Preserve each tex
 | 13–14 | 12–13 | Preserve David, Syrians and eighteen thousand in Samuel and Abishai, Edomites and eighteen thousand in Chronicles. Keep the accounts side by side. Shared number and location alone do not warrant combining the casualties or inventing two campaigns. Both accounts mention garrisons in Edom. |
 | 15–18 | 14–17 | Separate Jehoshaphat the recorder from the scribe called Seraiah here and Shavsha in Chronicles. Compare Ahimelech and Abimelech son of Abiathar with 1 Chronicles 24:6. Keep this generation distinct from Abiathar’s father in 1 Samuel 22:20. Joab commands the host and Benaiah the Cherethites and Pelethites. Leave David’s chief sons unnamed. |
 
-Next review 2 Samuel 9 and compare Jonathan’s line in 1 Chronicles 8–9.
+## Chapter 9 · Kindness to Jonathan’s house
+
+Read all 13 verses. The reader should be able to follow the child of 4:4 to the king’s table without changing his identity or conflating him with his uncle.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | Compare Jonathan’s request in 1 Samuel 20:14–15 and the oath recalled in 2 Samuel 21:7. Ziba, a servant of Saul’s household, identifies a living son of Jonathan. David’s inquiry is about the household, not a complete census. |
+| 4–5 | Ziba locates him with Machir son of Ammiel at Lodebar. Keep the host separate from his guest. No parentage follows from residence. David sends for him without a reported royal visit. |
+| 6–8 | Verse 6 supplies the immediate line Saul → Jonathan → Mephibosheth. Read the two uses of “father” in verse 7 in that context. Restoring Saul’s land does not make the recipient another son of Saul. |
+| 9–11 | Ziba is responsible for the estate with fifteen sons and twenty servants. Their numbers do not license individual names. Eating as one of the king’s sons is a comparison, not evidence of descent from David. |
+| 12–13 | Give Micha a child study, distinct from his father. Jonathan’s son now lives in Jerusalem and eats regularly at the royal table. Retain the account of both feet without turning his disability into the focus of the scene. |
+
+### Names and generations
+
+| Witness | Father | Son | Next generation |
+|---|---|---|---|
+| 2 Samuel 4:4, 9:6 and 9:12 | Jonathan | Mephibosheth | Micha |
+| 1 Chronicles 8:33–34 and 9:39–40 | Jonathan | Meribbaal | Micah |
+| 2 Samuel 21:7–8 | Saul, with Rizpah | Mephibosheth | Unspecified here |
+
+The first two lines agree across three generations in Saul’s house and strongly support a parallel identification. Preserve the names of each witness. The last line is a different man. Verse 7 explicitly spares Jonathan’s son before verse 8 identifies the sons of Rizpah. Keep those two people distinct across the registry, portrait references and genealogy. The two chapter 21 parent links in this pass are a focused cross-check only.
+
+## Chapter 10 · Hanun and the two battles
+
+Read all 19 verses. Compare 1 Chronicles 19:1–7 and 16–19.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Hanun succeeds his father Nahash. Keep the possible match to the earlier Ammonite king under review. David recalls kindness but gives no account of the earlier act here. Spying is the princes’ suspicion. Follow the envoys to Jericho and convey their humiliation without exposing their bodies. |
+| 6–8 | King Maacah is distinct from Absalom’s mother. Preserve the hired forces in Samuel as listed. Chronicles supplies a payment, a chariot count and Medeba. Do not add the two rosters together. |
+| 9–12 | Joab chooses men against the Syrians. Abishai commands the remaining men against Ammon. Keep the mutual promise of help conditional. |
+| 13–14 | First the Syrians flee, then the Ammonites withdraw into the city. End this movement with Joab’s return to Jerusalem. |
+| 15–19 | Shobach leads the reinforcements. Compare Shophach in Chronicles. David crosses Jordan for the later fight at Helam. Samuel names seven hundred chariots and forty thousand horsemen. Chronicles names seven thousand men fighting in chariots and forty thousand footmen. Preserve the different units and totals. End with peace and the cessation of Syrian aid. |
+
+## Chapter 11 · Uriah’s letter and Joab’s report
+
+Read all 27 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–5 | Compare 1 Chronicles 20:1. Joab goes to Rabbah while David stays at Jerusalem. Bathsheba is identified as Eliam’s daughter and Uriah’s wife. Retain the question about Eliam son of Ahithophel in 23:34. Do not infer a grandfather from the shared name. Keep the private encounter outside the scene. Bathsheba sends word of her pregnancy. |
+| 6–13 | Distinguish David’s summons from Joab sending Uriah. Uriah twice remains with the servants instead of going home. His explanation names the ark, the people in tents and the army in the field. Do not supply an unrecorded conversation with Bathsheba. |
+| 14–17 | David writes the order, Uriah carries it, Joab assigns the position and men from the city attack. Several servants die. Record David’s order for Uriah’s death and compare Nathan’s attribution of responsibility in 12:9. Do not assign an individual archer or show David on the battlefield. |
+| 18–21 | Joab rehearses a possible royal objection. Compare the woman’s millstone and the armourbearer’s action in Judges 9:53–54, and Jerubbaal’s identification in Judges 7:1. Preserve Jerubbesheth in Samuel. The recalled incident belongs to Thebez. |
+| 22–25 | The messenger reports the fighting and Uriah’s death. David sends encouragement back through him. Leave the hypothetical royal objection in the instructions, separate from the delivered report. |
+| 26–27 | Keep mourning, marriage to David and the birth in order. The narrator identifies the LORD’s displeasure. No personal name is supplied for this child. |
+
+## Chapter 12 · Nathan’s parable, two births and Rabbah
+
+Read all 31 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–4 | Keep the rich man, poor man and traveller within Nathan’s parable. The lamb grew up with the poor man’s children and was like a daughter. Neither the comparison nor the figures in the parable create historical descendants. |
+| 5–7 | David pronounces judgment and fourfold restitution before Nathan identifies him. Keep the connection interpretive, without reusing David’s portrait as the rich man. |
+| 8–12 | The indictment speaks of Uriah’s death by the sword of Ammon. Retain the contrast between secret action and public consequences in speech. Avoid converting the warning into a completed event here. |
+| 13–15 | Separate David’s confession and Nathan’s assurance from the announced death of the child. Nathan leaves before the illness. |
+| 16–23 | The servants whisper on the seventh day. The text does not give a birth date from which to calculate an exact age. Show David verifying the death, worshipping and eating. Keep his explanation in his own voice. |
+| 24–25 | Solomon is a subsequent son of David and Bathsheba. Jedidiah refers to this same child through Nathan’s message. Compare Bathshua and Ammiel in 1 Chronicles 3:5 without assigning the father of Machir by name alone. |
+| 26–31 | Distinguish Joab’s message from the city of waters and David’s arrival with the remaining people. Compare the abbreviated report in 1 Chronicles 20:1–3. Keep the crown transfer in view, the treatment of captives in narration and the return to Jerusalem at the end. |
+
+Next review 2 Samuel 13, keeping Tamar the sister of Absalom distinct from his daughter in 14:27.
