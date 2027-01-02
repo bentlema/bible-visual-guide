@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Review Hezekiah’s cleansing, Passover and distributions in 2 Chronicles 29–31 · January 1, 2027
+
+Reviewed 84 verses in 13 sections. Added 14 scene links, 49 relationships and six comparison studies for 4,198 links across 2,839 sections, 2,959 relationships and 272 studies. Preserved generation holds and checked the ten overseers under both supervisors. All 194 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 32. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Trace Amaziah through Ahaz in 2 Chronicles 25–28 · January 1, 2027
 
 Reviewed 87 verses in 17 sections. Added 15 scene links and 21 relationships for 4,184 links across 2,839 sections and 2,910 relationships. Checked the two Joash lines and the four Ephraimite leaders. All 193 coverage and nine portrait tests passed locally using historical inventory. Continue at 2 Chronicles 29. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
