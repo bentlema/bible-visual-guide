@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,322 reviewed section anchors with 3,296 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,375 reviewed section anchors with 3,381 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -713,3 +713,9 @@ All 59 local coverage tests passed. The 41 additional links bring the register t
 Revised 25 section descriptions. Both accounts of Abraham’s trial retain the same father study and keep Isaac off camera pending age review. Compare James 2:25 with Joshua 2:15–21 for the escape route and Hebrews 11:31 for the welcome. Keep Levi outside Abraham’s meeting with Melchisedec. Hebrews 10:34 preserves the writer’s first-person testimony without assigning an identity.
 
 All 60 local coverage tests passed. The 71 added links bring the register to 3,296 pairs across 2,322 anchors. The historical audit still covers 4,834 drafts and 31,102 verses. Continue with Peter’s letters. [Graph PR #259](https://github.com/bentlema/terraform/pull/259) still lacks passing remote checks. No deployment, rendering or approval changes.
+
+## Review Peter, John and Jude on witnesses, hospitality and namesakes
+
+Revised 21 descriptions across six letters. Preserve the greeting by Silvanus and from Marcus without resolving their identities or assigning biological descent. Jude names James as brother while the portrait matches remain uncertain. Compare 2 John 10–11 with 3 John 5–8 for distinct instructions concerning teachers and travellers. Keep the two lists in 1 John 5:6–8 intact in the KJV reading.
+
+All 61 local coverage tests passed. The 85 added links bring the register to 3,381 pairs across 2,375 anchors. The historical audit covers 4,834 drafts and 31,102 verses. Continue with Revelation. [Graph PR #259](https://github.com/bentlema/terraform/pull/259) still lacks passing remote checks. No deployment, rendering or approval changes.
