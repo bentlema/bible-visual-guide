@@ -1,5 +1,9 @@
 # Architecture decision register
 
+## Trace musicians, gatekeepers and treasury families in 1 Chronicles 25–26 · January 1, 2027
+
+Reviewed 63 verses in seven sections and recorded all 24 musical lots. Added 13 scene links, 235 relationships and ten portrait studies for totals of 4,003 links across 2,793 sections, 2,732 relationships and 256 studies. Recorded Jehieli as father of Zetham and Joel while keeping Shimei’s parentage open. All 185 coverage and nine portrait tests passed locally using historical inventory. Continue at 1 Chronicles 27. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Levite households and priestly courses in 1 Chronicles 23–24 · January 1, 2027
 
 Reviewed 63 verses in nine sections. Added 16 scene links, 87 relationships and five portrait studies for totals of 3,990 links across 2,786 sections, 2,497 relationships and 246 studies. Held immediate parentage of Zetham and Joel for comparison with 26:21–22. All 184 coverage and nine portrait tests passed locally against historical inventory. Continue at 1 Chronicles 25. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.

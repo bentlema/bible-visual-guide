@@ -3988,5 +3988,18 @@
   ["1 Chronicles 24:7-19", "continues", "1 Chronicles 24:1-6"],
   ["1 Chronicles 24:20-31", "continues", "1 Chronicles 24:7-19"],
   ["1 Chronicles 24:20-31", "recalls", "1 Chronicles 23:12-20"],
-  ["1 Chronicles 24:20-31", "recalls", "1 Chronicles 23:21-23"]
+  ["1 Chronicles 24:20-31", "recalls", "1 Chronicles 23:21-23"],
+  ["1 Chronicles 25:1-5", "continues", "1 Chronicles 24:20-31"],
+  ["1 Chronicles 25:1-5", "recalls", "1 Chronicles 16:37-43"],
+  ["1 Chronicles 25:6-8", "continues", "1 Chronicles 25:1-5"],
+  ["1 Chronicles 25:6-8", "recalls", "1 Chronicles 23:1-5"],
+  ["1 Chronicles 25:9-31", "continues", "1 Chronicles 25:6-8"],
+  ["1 Chronicles 26:1-11", "recalls", "1 Chronicles 9:17-27"],
+  ["1 Chronicles 26:1-11", "recalls", "1 Chronicles 16:37-43"],
+  ["1 Chronicles 26:12-19", "continues", "1 Chronicles 26:1-11"],
+  ["1 Chronicles 26:20-28", "recalls", "1 Chronicles 23:6-11"],
+  ["1 Chronicles 26:20-28", "recalls", "1 Chronicles 23:12-20"],
+  ["1 Chronicles 26:20-28", "recalls", "1 Chronicles 18:9-13"],
+  ["1 Chronicles 26:29-32", "recalls", "1 Chronicles 23:1-5"],
+  ["1 Chronicles 26:29-32", "recalls", "1 Chronicles 23:12-20"]
 ]

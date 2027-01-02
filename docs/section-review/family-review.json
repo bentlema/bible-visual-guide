@@ -2923,6 +2923,106 @@
       ],
       "decision": "Use the patronymic without transferring the writing action from Shemaiah or identifying another Nethaneel.",
       "prompt": "A mature man with a narrow face, dark wavy hair, a short greying beard and a charcoal wool cloak. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/asarelah-music",
+      "name": "Asarelah son of Asaph",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 25:2"
+      ],
+      "decision": "Compare Jesharelah at lot seven without assigning a second lot or merging on spelling.",
+      "prompt": "A slender man with black curls, a neat beard and a blue-grey linen tunic. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/kore-gate26",
+      "name": "Kore father of Meshelemiah",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 26:1"
+      ],
+      "decision": "Hold comparison with Kore in 9:19. Do not equate the Korhite Asaph with the singer.",
+      "prompt": "An older man with a broad forehead, white beard and russet wool mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/meshelemiah-gate",
+      "name": "Meshelemiah son of Kore",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 26:1-3"
+      ],
+      "decision": "The firstborn and office match 9:21. Compare Shelemiah in verse 14.",
+      "prompt": "A mature man with thick brows, a square dark beard and a sand-coloured cloak. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/obed-house26",
+      "name": "Obededom of the southern gate",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 26:4-8"
+      ],
+      "decision": "Preserve a household study until the host and gatekeeper identifications are resolved. Do not generate a duplicate face.",
+      "prompt": "A man with a long face, brown curls, greying beard and dark olive wrap. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/ahijah-treasury",
+      "name": "Ahijah over the treasures",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 26:20"
+      ],
+      "decision": "Identify by charge alone. Do not borrow a prophetic identity.",
+      "prompt": "A man with a rounded face, auburn beard and charcoal mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/jehieli-treasury",
+      "name": "Jehieli of Laadan’s line",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 26:21-22"
+      ],
+      "decision": "Retain the explicit father of Zetham and Joel while holding equivalence with Jehiel in 23:8.",
+      "prompt": "A man with dark almond-shaped eyes, short grizzled beard and indigo tunic. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/jeshaiah-treasury",
+      "name": "Jeshaiah son of Rehabiah",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 26:25"
+      ],
+      "decision": "Preserve the chain through Joram separately from Jeduthun’s son.",
+      "prompt": "A man with a high brow, wavy brown hair, short beard and a clay red wrap. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/chenaniah-judge",
+      "name": "Chenaniah of the Izharites",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 26:29"
+      ],
+      "decision": "Compare the musical leader in 15:22 without assuming a shared identity.",
+      "prompt": "A mature man with a wide jaw, close silver beard and blue wool mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/hashabiah-west",
+      "name": "Hashabiah the Hebronite",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 26:30"
+      ],
+      "decision": "The western officer has no established identity with the musician of 25:3.",
+      "prompt": "A narrow-faced man with black hair, a full beard and tawny cloak. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
+    },
+    {
+      "id": "1-chronicles/jerijah-chief",
+      "name": "Jerijah chief of the Hebronites",
+      "stage": "adult",
+      "evidence": [
+        "1 Chronicles 26:31-32"
+      ],
+      "decision": "Compare Jeriah of 23:19 without collapsing generations based solely on office and spelling.",
+      "prompt": "A mature man with deep-set eyes, swept-back curls, a steel-grey beard and a green mantle. Single fully clothed adult. Frontal head and shoulders, rich watercolor over delicate engraved ink on plain warm ivory, no text. Age, features and colours are artistic decisions. Face the camera squarely at eye level with direct gaze, focused intensity, a closed mouth, relaxed lips and no visible teeth."
     }
   ],
   "people": {
@@ -5721,7 +5821,70 @@
     "JehielLaadan": "1-chronicles/jehiel-son-of-laadan",
     "JoelLaadan": "1-chronicles/joel-son-of-laadan",
     "ShimeiFour": "1-chronicles/shimei-four-sons",
-    "NethaneelScribeFather": "1-chronicles/nethaneel-father-of-shemaiah"
+    "NethaneelScribeFather": "1-chronicles/nethaneel-father-of-shemaiah",
+    "ChrZaccur1Chronicles252": "1-chronicles/zaccur-1-chronicles-25-2",
+    "ChrJoseph1Chronicles252": "1-chronicles/joseph-1-chronicles-25-2",
+    "ChrNethaniah1Chronicles252": "1-chronicles/nethaniah-1-chronicles-25-2",
+    "ChrGedaliah1Chronicles253": "1-chronicles/gedaliah-1-chronicles-25-3",
+    "ChrZeri": "1-chronicles/zeri",
+    "ChrJeshaiah1Chronicles253": "1-chronicles/jeshaiah-1-chronicles-25-3",
+    "ChrMattithiah1Chronicles253": "1-chronicles/mattithiah-1-chronicles-25-3",
+    "ChrBukkiah": "1-chronicles/bukkiah",
+    "ChrMattaniah1Chronicles254": "1-chronicles/mattaniah-1-chronicles-25-4",
+    "ChrUzziel1Chronicles254": "1-chronicles/uzziel-1-chronicles-25-4",
+    "ChrShebuel1Chronicles254": "1-chronicles/shebuel-1-chronicles-25-4",
+    "ChrJerimoth1Chronicles254": "1-chronicles/jerimoth-1-chronicles-25-4",
+    "ChrHananiah1Chronicles254": "1-chronicles/hananiah-1-chronicles-25-4",
+    "ChrHanani1Chronicles254": "1-chronicles/hanani-1-chronicles-25-4",
+    "ChrEliathah": "1-chronicles/eliathah",
+    "ChrGiddalti": "1-chronicles/giddalti",
+    "ChrRomamtiezer": "1-chronicles/romamtiezer",
+    "ChrJoshbekashah": "1-chronicles/joshbekashah",
+    "ChrMallothi": "1-chronicles/mallothi",
+    "ChrHothir": "1-chronicles/hothir",
+    "ChrMahazioth": "1-chronicles/mahazioth",
+    "ChrJesharelah": "1-chronicles/jesharelah",
+    "ChrShimei1Chronicles2517": "1-chronicles/shimei-1-chronicles-25-17",
+    "ChrAzareel1Chronicles2518": "1-chronicles/azareel-1-chronicles-25-18",
+    "ChrZechariah1Chronicles921": "1-chronicles/zechariah-1-chronicles-9-21",
+    "ChrJediael1Chronicles262": "1-chronicles/jediael-1-chronicles-26-2",
+    "ChrZebadiah1Chronicles262": "1-chronicles/zebadiah-1-chronicles-26-2",
+    "ChrJathniel": "1-chronicles/jathniel",
+    "ChrElam1Chronicles263": "1-chronicles/elam-1-chronicles-26-3",
+    "ChrJehohanan1Chronicles263": "1-chronicles/jehohanan-1-chronicles-26-3",
+    "ChrElioenai1Chronicles263": "1-chronicles/elioenai-1-chronicles-26-3",
+    "ChrShemaiah1Chronicles264": "1-chronicles/shemaiah-1-chronicles-26-4",
+    "ChrJehozabad1Chronicles264": "1-chronicles/jehozabad-1-chronicles-26-4",
+    "ChrJoah1Chronicles264": "1-chronicles/joah-1-chronicles-26-4",
+    "ChrSacar": "1-chronicles/sacar",
+    "ChrNethaneel1Chronicles264": "1-chronicles/nethaneel-1-chronicles-26-4",
+    "ChrAmmiel1Chronicles265": "1-chronicles/ammiel-1-chronicles-26-5",
+    "ChrIssachar1Chronicles265": "1-chronicles/issachar-1-chronicles-26-5",
+    "ChrPeulthai": "1-chronicles/peulthai",
+    "ChrOthni": "1-chronicles/othni",
+    "ChrRephael": "1-chronicles/rephael",
+    "ChrObed1Chronicles267": "1-chronicles/obed-1-chronicles-26-7",
+    "ChrElzabad1Chronicles267": "1-chronicles/elzabad-1-chronicles-26-7",
+    "ChrElihu1Chronicles267": "1-chronicles/elihu-1-chronicles-26-7",
+    "ChrSemachiah": "1-chronicles/semachiah",
+    "ChrSimri": "1-chronicles/simri",
+    "ChrHilkiah1Chronicles2611": "1-chronicles/hilkiah-1-chronicles-26-11",
+    "ChrTebaliah": "1-chronicles/tebaliah",
+    "ChrZechariah1Chronicles2611": "1-chronicles/zechariah-1-chronicles-26-11",
+    "ChrShuppim": "1-chronicles/shuppim",
+    "ChrJoram1Chronicles2625": "1-chronicles/joram-1-chronicles-26-25",
+    "ChrZichri1Chronicles2625": "1-chronicles/zichri-1-chronicles-26-25",
+    "ChrShelomith1Chronicles2628": "1-chronicles/shelomith-1-chronicles-26-28",
+    "AsarelahMusic": "1-chronicles/asarelah-music",
+    "KoreGate26": "1-chronicles/kore-gate26",
+    "MeshelemiahGate": "1-chronicles/meshelemiah-gate",
+    "ObedHouse26": "1-chronicles/obed-house26",
+    "AhijahTreasury": "1-chronicles/ahijah-treasury",
+    "JehieliTreasury": "1-chronicles/jehieli-treasury",
+    "JeshaiahTreasury": "1-chronicles/jeshaiah-treasury",
+    "ChenaniahJudge": "1-chronicles/chenaniah-judge",
+    "HashabiahWest": "1-chronicles/hashabiah-west",
+    "JerijahChief": "1-chronicles/jerijah-chief"
   },
   "columns": [
     "subject",
@@ -20711,6 +20874,1416 @@
       "counted_with",
       "ChrBeriah1Chronicles2310",
       "1 Chronicles 23:11"
+    ],
+    [
+      "David",
+      "appointed",
+      "JeduthunC",
+      "1 Chronicles 25:1"
+    ],
+    [
+      "AsaphSinger",
+      "parent_of",
+      "ChrZaccur1Chronicles252",
+      "1 Chronicles 25:2"
+    ],
+    [
+      "AsaphSinger",
+      "parent_of",
+      "ChrJoseph1Chronicles252",
+      "1 Chronicles 25:2"
+    ],
+    [
+      "AsaphSinger",
+      "parent_of",
+      "ChrNethaniah1Chronicles252",
+      "1 Chronicles 25:2"
+    ],
+    [
+      "JeduthunC",
+      "parent_of",
+      "ChrGedaliah1Chronicles253",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "JeduthunC",
+      "parent_of",
+      "ChrZeri",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "JeduthunC",
+      "parent_of",
+      "ChrJeshaiah1Chronicles253",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "JeduthunC",
+      "parent_of",
+      "HashabiahMusic",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "JeduthunC",
+      "parent_of",
+      "ChrMattithiah1Chronicles253",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrBukkiah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrMattaniah1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrUzziel1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrShebuel1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrJerimoth1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrHananiah1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrHanani1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrEliathah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrGiddalti",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrRomamtiezer",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrJoshbekashah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "HemanSinger",
+      "parent_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJesharelah",
+      "listed_with",
+      "ChrShimei1Chronicles2517",
+      "1 Chronicles 25:8-18"
+    ],
+    [
+      "ChrJesharelah",
+      "listed_with",
+      "ChrAzareel1Chronicles2518",
+      "1 Chronicles 25:8-18"
+    ],
+    [
+      "ChrZechariah1Chronicles921",
+      "sibling_of",
+      "ChrJediael1Chronicles262",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrZechariah1Chronicles921",
+      "sibling_of",
+      "ChrZebadiah1Chronicles262",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrZechariah1Chronicles921",
+      "sibling_of",
+      "ChrJathniel",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrZechariah1Chronicles921",
+      "sibling_of",
+      "ChrElam1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrZechariah1Chronicles921",
+      "sibling_of",
+      "ChrJehohanan1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrZechariah1Chronicles921",
+      "sibling_of",
+      "ChrElioenai1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrJediael1Chronicles262",
+      "sibling_of",
+      "ChrZebadiah1Chronicles262",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrJediael1Chronicles262",
+      "sibling_of",
+      "ChrJathniel",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrJediael1Chronicles262",
+      "sibling_of",
+      "ChrElam1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrJediael1Chronicles262",
+      "sibling_of",
+      "ChrJehohanan1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrJediael1Chronicles262",
+      "sibling_of",
+      "ChrElioenai1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrZebadiah1Chronicles262",
+      "sibling_of",
+      "ChrJathniel",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrZebadiah1Chronicles262",
+      "sibling_of",
+      "ChrElam1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrZebadiah1Chronicles262",
+      "sibling_of",
+      "ChrJehohanan1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrZebadiah1Chronicles262",
+      "sibling_of",
+      "ChrElioenai1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrJathniel",
+      "sibling_of",
+      "ChrElam1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrJathniel",
+      "sibling_of",
+      "ChrJehohanan1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrJathniel",
+      "sibling_of",
+      "ChrElioenai1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrElam1Chronicles263",
+      "sibling_of",
+      "ChrJehohanan1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrElam1Chronicles263",
+      "sibling_of",
+      "ChrElioenai1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrJehohanan1Chronicles263",
+      "sibling_of",
+      "ChrElioenai1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ChrShemaiah1Chronicles264",
+      "sibling_of",
+      "ChrJehozabad1Chronicles264",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrShemaiah1Chronicles264",
+      "sibling_of",
+      "ChrJoah1Chronicles264",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrShemaiah1Chronicles264",
+      "sibling_of",
+      "ChrSacar",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrShemaiah1Chronicles264",
+      "sibling_of",
+      "ChrNethaneel1Chronicles264",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrShemaiah1Chronicles264",
+      "sibling_of",
+      "ChrAmmiel1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrShemaiah1Chronicles264",
+      "sibling_of",
+      "ChrIssachar1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrShemaiah1Chronicles264",
+      "sibling_of",
+      "ChrPeulthai",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrJehozabad1Chronicles264",
+      "sibling_of",
+      "ChrJoah1Chronicles264",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrJehozabad1Chronicles264",
+      "sibling_of",
+      "ChrSacar",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrJehozabad1Chronicles264",
+      "sibling_of",
+      "ChrNethaneel1Chronicles264",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrJehozabad1Chronicles264",
+      "sibling_of",
+      "ChrAmmiel1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrJehozabad1Chronicles264",
+      "sibling_of",
+      "ChrIssachar1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrJehozabad1Chronicles264",
+      "sibling_of",
+      "ChrPeulthai",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrJoah1Chronicles264",
+      "sibling_of",
+      "ChrSacar",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrJoah1Chronicles264",
+      "sibling_of",
+      "ChrNethaneel1Chronicles264",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrJoah1Chronicles264",
+      "sibling_of",
+      "ChrAmmiel1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrJoah1Chronicles264",
+      "sibling_of",
+      "ChrIssachar1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrJoah1Chronicles264",
+      "sibling_of",
+      "ChrPeulthai",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrSacar",
+      "sibling_of",
+      "ChrNethaneel1Chronicles264",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrSacar",
+      "sibling_of",
+      "ChrAmmiel1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrSacar",
+      "sibling_of",
+      "ChrIssachar1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrSacar",
+      "sibling_of",
+      "ChrPeulthai",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrNethaneel1Chronicles264",
+      "sibling_of",
+      "ChrAmmiel1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrNethaneel1Chronicles264",
+      "sibling_of",
+      "ChrIssachar1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrNethaneel1Chronicles264",
+      "sibling_of",
+      "ChrPeulthai",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrAmmiel1Chronicles265",
+      "sibling_of",
+      "ChrIssachar1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrAmmiel1Chronicles265",
+      "sibling_of",
+      "ChrPeulthai",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrIssachar1Chronicles265",
+      "sibling_of",
+      "ChrPeulthai",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ChrShemaiah1Chronicles264",
+      "parent_of",
+      "ChrOthni",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "ChrShemaiah1Chronicles264",
+      "parent_of",
+      "ChrRephael",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "ChrShemaiah1Chronicles264",
+      "parent_of",
+      "ChrObed1Chronicles267",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "ChrShemaiah1Chronicles264",
+      "parent_of",
+      "ChrElzabad1Chronicles267",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "ChrOthni",
+      "sibling_of",
+      "ChrRephael",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "ChrOthni",
+      "sibling_of",
+      "ChrObed1Chronicles267",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "ChrOthni",
+      "sibling_of",
+      "ChrElzabad1Chronicles267",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "ChrRephael",
+      "sibling_of",
+      "ChrObed1Chronicles267",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "ChrRephael",
+      "sibling_of",
+      "ChrElzabad1Chronicles267",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "ChrObed1Chronicles267",
+      "sibling_of",
+      "ChrElzabad1Chronicles267",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "ChrElzabad1Chronicles267",
+      "sibling_of",
+      "ChrElihu1Chronicles267",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "ChrElzabad1Chronicles267",
+      "sibling_of",
+      "ChrSemachiah",
+      "1 Chronicles 26:6-7"
+    ],
+    [
+      "HosahC",
+      "descended_from",
+      "MerariGeRoll",
+      "1 Chronicles 26:10"
+    ],
+    [
+      "HosahC",
+      "parent_of",
+      "ChrSimri",
+      "1 Chronicles 26:10-11"
+    ],
+    [
+      "HosahC",
+      "parent_of",
+      "ChrHilkiah1Chronicles2611",
+      "1 Chronicles 26:10-11"
+    ],
+    [
+      "HosahC",
+      "parent_of",
+      "ChrTebaliah",
+      "1 Chronicles 26:10-11"
+    ],
+    [
+      "HosahC",
+      "parent_of",
+      "ChrZechariah1Chronicles2611",
+      "1 Chronicles 26:10-11"
+    ],
+    [
+      "ChrSimri",
+      "sibling_of",
+      "ChrHilkiah1Chronicles2611",
+      "1 Chronicles 26:10-11"
+    ],
+    [
+      "ChrSimri",
+      "sibling_of",
+      "ChrTebaliah",
+      "1 Chronicles 26:10-11"
+    ],
+    [
+      "ChrSimri",
+      "sibling_of",
+      "ChrZechariah1Chronicles2611",
+      "1 Chronicles 26:10-11"
+    ],
+    [
+      "ChrHilkiah1Chronicles2611",
+      "sibling_of",
+      "ChrTebaliah",
+      "1 Chronicles 26:10-11"
+    ],
+    [
+      "ChrHilkiah1Chronicles2611",
+      "sibling_of",
+      "ChrZechariah1Chronicles2611",
+      "1 Chronicles 26:10-11"
+    ],
+    [
+      "ChrTebaliah",
+      "sibling_of",
+      "ChrZechariah1Chronicles2611",
+      "1 Chronicles 26:10-11"
+    ],
+    [
+      "ChrShuppim",
+      "worked_with",
+      "HosahC",
+      "1 Chronicles 26:16"
+    ],
+    [
+      "ChrJoram1Chronicles2625",
+      "parent_of",
+      "ChrZichri1Chronicles2625",
+      "1 Chronicles 26:24-25"
+    ],
+    [
+      "ChrZichri1Chronicles2625",
+      "parent_of",
+      "ChrShelomith1Chronicles2628",
+      "1 Chronicles 26:25"
+    ],
+    [
+      "ChrShelomith1Chronicles2628",
+      "descended_from",
+      "EliezerSonOfMosesEx",
+      "1 Chronicles 26:25-28"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrMattaniah1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrUzziel1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrShebuel1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrJerimoth1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrHananiah1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrHanani1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrEliathah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrGiddalti",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrRomamtiezer",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrJoshbekashah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrBukkiah",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrUzziel1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrShebuel1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrJerimoth1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrHananiah1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrHanani1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrEliathah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrGiddalti",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrRomamtiezer",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrJoshbekashah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMattaniah1Chronicles254",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrUzziel1Chronicles254",
+      "sibling_of",
+      "ChrShebuel1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrUzziel1Chronicles254",
+      "sibling_of",
+      "ChrJerimoth1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrUzziel1Chronicles254",
+      "sibling_of",
+      "ChrHananiah1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrUzziel1Chronicles254",
+      "sibling_of",
+      "ChrHanani1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrUzziel1Chronicles254",
+      "sibling_of",
+      "ChrEliathah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrUzziel1Chronicles254",
+      "sibling_of",
+      "ChrGiddalti",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrUzziel1Chronicles254",
+      "sibling_of",
+      "ChrRomamtiezer",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrUzziel1Chronicles254",
+      "sibling_of",
+      "ChrJoshbekashah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrUzziel1Chronicles254",
+      "sibling_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrUzziel1Chronicles254",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrUzziel1Chronicles254",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrShebuel1Chronicles254",
+      "sibling_of",
+      "ChrJerimoth1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrShebuel1Chronicles254",
+      "sibling_of",
+      "ChrHananiah1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrShebuel1Chronicles254",
+      "sibling_of",
+      "ChrHanani1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrShebuel1Chronicles254",
+      "sibling_of",
+      "ChrEliathah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrShebuel1Chronicles254",
+      "sibling_of",
+      "ChrGiddalti",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrShebuel1Chronicles254",
+      "sibling_of",
+      "ChrRomamtiezer",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrShebuel1Chronicles254",
+      "sibling_of",
+      "ChrJoshbekashah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrShebuel1Chronicles254",
+      "sibling_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrShebuel1Chronicles254",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrShebuel1Chronicles254",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJerimoth1Chronicles254",
+      "sibling_of",
+      "ChrHananiah1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJerimoth1Chronicles254",
+      "sibling_of",
+      "ChrHanani1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJerimoth1Chronicles254",
+      "sibling_of",
+      "ChrEliathah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJerimoth1Chronicles254",
+      "sibling_of",
+      "ChrGiddalti",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJerimoth1Chronicles254",
+      "sibling_of",
+      "ChrRomamtiezer",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJerimoth1Chronicles254",
+      "sibling_of",
+      "ChrJoshbekashah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJerimoth1Chronicles254",
+      "sibling_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJerimoth1Chronicles254",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJerimoth1Chronicles254",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHananiah1Chronicles254",
+      "sibling_of",
+      "ChrHanani1Chronicles254",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHananiah1Chronicles254",
+      "sibling_of",
+      "ChrEliathah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHananiah1Chronicles254",
+      "sibling_of",
+      "ChrGiddalti",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHananiah1Chronicles254",
+      "sibling_of",
+      "ChrRomamtiezer",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHananiah1Chronicles254",
+      "sibling_of",
+      "ChrJoshbekashah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHananiah1Chronicles254",
+      "sibling_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHananiah1Chronicles254",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHananiah1Chronicles254",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHanani1Chronicles254",
+      "sibling_of",
+      "ChrEliathah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHanani1Chronicles254",
+      "sibling_of",
+      "ChrGiddalti",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHanani1Chronicles254",
+      "sibling_of",
+      "ChrRomamtiezer",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHanani1Chronicles254",
+      "sibling_of",
+      "ChrJoshbekashah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHanani1Chronicles254",
+      "sibling_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHanani1Chronicles254",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHanani1Chronicles254",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrEliathah",
+      "sibling_of",
+      "ChrGiddalti",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrEliathah",
+      "sibling_of",
+      "ChrRomamtiezer",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrEliathah",
+      "sibling_of",
+      "ChrJoshbekashah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrEliathah",
+      "sibling_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrEliathah",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrEliathah",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrGiddalti",
+      "sibling_of",
+      "ChrRomamtiezer",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrGiddalti",
+      "sibling_of",
+      "ChrJoshbekashah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrGiddalti",
+      "sibling_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrGiddalti",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrGiddalti",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrRomamtiezer",
+      "sibling_of",
+      "ChrJoshbekashah",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrRomamtiezer",
+      "sibling_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrRomamtiezer",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrRomamtiezer",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJoshbekashah",
+      "sibling_of",
+      "ChrMallothi",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJoshbekashah",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrJoshbekashah",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMallothi",
+      "sibling_of",
+      "ChrHothir",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrMallothi",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrHothir",
+      "sibling_of",
+      "ChrMahazioth",
+      "1 Chronicles 25:4-5"
+    ],
+    [
+      "ChrGedaliah1Chronicles253",
+      "sibling_of",
+      "ChrZeri",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "ChrGedaliah1Chronicles253",
+      "sibling_of",
+      "ChrJeshaiah1Chronicles253",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "ChrGedaliah1Chronicles253",
+      "sibling_of",
+      "HashabiahMusic",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "ChrGedaliah1Chronicles253",
+      "sibling_of",
+      "ChrMattithiah1Chronicles253",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "ChrZeri",
+      "sibling_of",
+      "ChrJeshaiah1Chronicles253",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "ChrZeri",
+      "sibling_of",
+      "HashabiahMusic",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "ChrZeri",
+      "sibling_of",
+      "ChrMattithiah1Chronicles253",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "ChrJeshaiah1Chronicles253",
+      "sibling_of",
+      "HashabiahMusic",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "ChrJeshaiah1Chronicles253",
+      "sibling_of",
+      "ChrMattithiah1Chronicles253",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "HashabiahMusic",
+      "sibling_of",
+      "ChrMattithiah1Chronicles253",
+      "1 Chronicles 25:3"
+    ],
+    [
+      "ChrZaccur1Chronicles252",
+      "sibling_of",
+      "ChrJoseph1Chronicles252",
+      "1 Chronicles 25:2"
+    ],
+    [
+      "ChrZaccur1Chronicles252",
+      "sibling_of",
+      "ChrNethaniah1Chronicles252",
+      "1 Chronicles 25:2"
+    ],
+    [
+      "ChrJoseph1Chronicles252",
+      "sibling_of",
+      "ChrNethaniah1Chronicles252",
+      "1 Chronicles 25:2"
+    ],
+    [
+      "AsaphSinger",
+      "parent_of",
+      "AsarelahMusic",
+      "1 Chronicles 25:2"
+    ],
+    [
+      "KoreGate26",
+      "parent_of",
+      "MeshelemiahGate",
+      "1 Chronicles 26:1"
+    ],
+    [
+      "MeshelemiahGate",
+      "parent_of",
+      "ChrZechariah1Chronicles921",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "MeshelemiahGate",
+      "parent_of",
+      "ChrJediael1Chronicles262",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "MeshelemiahGate",
+      "parent_of",
+      "ChrZebadiah1Chronicles262",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "MeshelemiahGate",
+      "parent_of",
+      "ChrJathniel",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "MeshelemiahGate",
+      "parent_of",
+      "ChrElam1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "MeshelemiahGate",
+      "parent_of",
+      "ChrJehohanan1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "MeshelemiahGate",
+      "parent_of",
+      "ChrElioenai1Chronicles263",
+      "1 Chronicles 26:2-3"
+    ],
+    [
+      "ObedHouse26",
+      "parent_of",
+      "ChrShemaiah1Chronicles264",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ObedHouse26",
+      "parent_of",
+      "ChrJehozabad1Chronicles264",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ObedHouse26",
+      "parent_of",
+      "ChrJoah1Chronicles264",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ObedHouse26",
+      "parent_of",
+      "ChrSacar",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ObedHouse26",
+      "parent_of",
+      "ChrNethaneel1Chronicles264",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ObedHouse26",
+      "parent_of",
+      "ChrAmmiel1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ObedHouse26",
+      "parent_of",
+      "ChrIssachar1Chronicles265",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "ObedHouse26",
+      "parent_of",
+      "ChrPeulthai",
+      "1 Chronicles 26:4-5"
+    ],
+    [
+      "HosahC",
+      "appointed",
+      "ChrSimri",
+      "1 Chronicles 26:10"
+    ],
+    [
+      "JehieliTreasury",
+      "descended_from",
+      "LaadanLev",
+      "1 Chronicles 26:21"
+    ],
+    [
+      "JehieliTreasury",
+      "parent_of",
+      "ChrZetham",
+      "1 Chronicles 26:22"
+    ],
+    [
+      "JehieliTreasury",
+      "parent_of",
+      "JoelLaadan",
+      "1 Chronicles 26:22"
+    ],
+    [
+      "ChrZetham",
+      "sibling_of",
+      "JoelLaadan",
+      "1 Chronicles 26:22"
+    ],
+    [
+      "ChrRehabiah",
+      "parent_of",
+      "JeshaiahTreasury",
+      "1 Chronicles 26:25"
+    ],
+    [
+      "JeshaiahTreasury",
+      "parent_of",
+      "ChrJoram1Chronicles2625",
+      "1 Chronicles 26:25"
+    ],
+    [
+      "ChenaniahJudge",
+      "descended_from",
+      "ExodusIzharRoster",
+      "1 Chronicles 26:29"
+    ],
+    [
+      "HashabiahWest",
+      "descended_from",
+      "ExodusHebronSonOfKohathRoster",
+      "1 Chronicles 26:30"
+    ],
+    [
+      "JerijahChief",
+      "descended_from",
+      "ExodusHebronSonOfKohathRoster",
+      "1 Chronicles 26:31"
+    ],
+    [
+      "AsarelahMusic",
+      "sibling_of",
+      "ChrZaccur1Chronicles252",
+      "1 Chronicles 25:2"
+    ],
+    [
+      "AsarelahMusic",
+      "sibling_of",
+      "ChrJoseph1Chronicles252",
+      "1 Chronicles 25:2"
+    ],
+    [
+      "AsarelahMusic",
+      "sibling_of",
+      "ChrNethaniah1Chronicles252",
+      "1 Chronicles 25:2"
     ]
   ],
   "scene_reviews": {
