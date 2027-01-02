@@ -711,4 +711,31 @@ Read all 28, 22 and 35 verses respectively.
 | 104:19–26 | Night hunting yields to daytime labour. Compare the different treatment of leviathan in 74:14 without fixing a species. |
 | 104:27–35 | Follow provision, death and renewal before the closing praise. Keep the appeal against sinners within the prayer. |
 
-Verified all 1,667 verses in 284 sections through Psalm 104. Next review Psalm 105. Formal inventory intake remains at 2 Samuel 1.
+Verified all 1,667 verses in 284 sections through Psalm 104.
+
+## Psalm 105 · Covenant and deliverance
+
+Read all 45 verses. Compare the opening with 1 Chronicles 16:7–22. Preserve the psalm’s own sequence and leave the singer unnamed.
+
+| Section | Decision |
+|---|---|
+| 1–6 | The descendants are addressed together. The named ancestors belong to separate recollections. |
+| 7–15 | Follow the land promise through Genesis 15:18, 26:3 and 28:13. Compare the warning to a king in Genesis 20:7 without limiting the plural kings to that encounter. |
+| 16–23 | Famine introduces a look back at Joseph’s sale. Compare Genesis 37:28, 39:20, 41:14 and 41:40. The fetters are explicit in Psalm 105:18. Keep one Joseph across youth, imprisonment and authority. Israel and Jacob in verse 23 refer to the same man. Compare Genesis 46:6 and Acts 7:9–11. |
+| 24–36 | Begin the signs with darkness, then blood, frogs, flies, lice, hail, locusts and the firstborn. Compare Exodus 10:22 and 8:17,24 for differences in order. Psalm 78 also selects and orders the signs differently. The land of Ham supplies no appearance by Ham. |
+| 37–45 | Retain quails before bread and return to the promise at verse 42. The closing purpose of the inheritance is obedience. |
+
+## Psalm 106 · Confession and remembrance
+
+Read all 48 verses. The first and final sections parallel 1 Chronicles 16:34–36. The prayer for gathering in verse 47 precedes the blessing and response in verse 48.
+
+| Section | Decision |
+|---|---|
+| 1–5 | The opening call to give thanks becomes a personal request to share the people’s joy. |
+| 6–15 | Follow the fathers’ protest, passage through the sea and song into forgetfulness. Read the request and leanness of soul alongside the provision in 105:40. |
+| 16–23 | Keep Dathan and Abiram’s company in the Numbers 16 episode. The song then returns to the earlier calf at Horeb and Moses’ intercession in Exodus 32. Compare Acts 7:41 and 1 Corinthians 10:7. |
+| 24–33 | Distinguish rejection of the land in Numbers 14, the intervention of Phinehas son of Eleazar in Numbers 25 and the earlier waters of strife in Numbers 20. Keep Moses’ speech with the water episode. |
+| 34–46 | Compare the adoption of neighbouring worship in Judges 3:6 and the pattern of deliverance in Judges 2:18. Keep the sacrifice of children in the lament alone. |
+| 47–48 | The petition asks to be gathered from among the nations. Leave the occasion open. Retain the congregational Amen and final praise at the close of Book IV. |
+
+Verified all 1,760 verses in 295 sections through Psalm 106. Next review Psalm 107. Formal inventory intake remains at 2 Samuel 1.

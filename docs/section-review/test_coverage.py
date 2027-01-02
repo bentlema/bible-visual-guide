@@ -11,6 +11,14 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_psalms_book_four_history(self):
+        links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
+        for episode in ("37:18-28", "39:13-20", "41:9-16", "41:37-45", "46:5-7"):
+            self.assertIn(["Psalms 105:16-23", "recalls", "Genesis " + episode], links)
+        for sign in ("10:21-23", "7:19-25", "8:20-24", "8:16-19", "12:29-36"):
+            self.assertIn(["Psalms 105:24-36", "recalls", "Exodus " + sign], links)
+        self.assertIn(["1 Chronicles 16:34-36", "parallel", "Psalms 106:47-48"], links)
+
     def test_psalm_99_separate_intercessors(self):
         links = json.loads((review.HERE / "scene-links.json").read_text(encoding="utf8"))
         for scene in ("Exodus 33:7-11", "Numbers 12:1-8", "1 Samuel 7:5-12"):
