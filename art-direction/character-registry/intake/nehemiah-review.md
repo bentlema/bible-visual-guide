@@ -140,4 +140,19 @@ Read all 36 verses alongside 1 Chronicles 9:1–22.
 
 Hold the Jozabad match with Ezra 8:33. Both passages concern Levites, but only Ezra supplies Jeshua as father. The new portrait study is provisional.
 
-Next review Nehemiah 12 and distinguish the priestly generations from the dedication processions.
+## Chapter 12 · Priests, Levites and the dedication
+
+Read all 47 verses. Register entries are provisional portrait roles. Shared headings do not by themselves establish immediate descent.
+
+| Verses | Decision |
+|---|---|
+| 1–9 | Preserve 22 priestly positions including both Jedaiahs and eight Levite entries. Keep Jeshua the Levite separate from the leader. Hold the Seraiah and Iddo matches with Ezra for comparison. |
+| 10–11 | Follow the explicit succession Jeshua → Joiakim → Eliashib → Joiada → Jonathan → Jaddua. Verse 26 confirms the Jeshua and Joiakim link through Jozadak. |
+| 12–21 | Twenty chiefs are named under 21 headings. Miniamin lacks an explicit chief. Pair Piltai with Moadiah alone. Retain both Jedaiah headings in sequence. The pairing describes representation of a house, without inferring paternity. Keep spelling variants such as Melicu and Malluch open. |
+| 22–26 | Preserve Johanan separately from Jonathan. Record Eliashib as named father in verse 23 with immediate descent unresolved. Hold the Ezra 10:6 identification. Leave Darius the Persian without a regnal number. Keep the threshold guards distinct from the answering companies. |
+| 27–30 | The singers gather from surrounding settlements. Preserve the sequence of purification of ministers, people, gates and wall. |
+| 31–37 | Follow the first company to the water gate. Keep the Ezra of verse 33 distinct provisionally from the scribe of verse 36. Compare Asaph and Zaccur with 1 Chronicles 25:2. Record the succeeding names in verse 35 without assuming the list exhausts the generations. Hold the Mattaniah and Shemaiah matches from 2 Chronicles 29:13 and Ezra 8:16. |
+| 38–43 | The second company passes the broad wall and reaches the prison gate. Both stand at the house of God. Preserve the seven trumpet priests and the following eight names separately. Jezrahiah oversees the singers. Include the rejoicing wives and children. |
+| 44–47 | Distinguish the historical reference to David and Asaph from the daily portions under Zerubbabel and Nehemiah. Compare the later interruption in 13:10–14. |
+
+Next review Nehemiah 13 alongside the earlier covenant obligations.

@@ -11,6 +11,23 @@ spec.loader.exec_module(review)
 
 
 class CanonTests(unittest.TestCase):
+    def test_nehemiah_priests_and_dedication(self):
+        data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
+        edges = {(a, r, b) for a, r, b, _ in data["links"]}
+        line = ["JeshuaHigh", "JoiakimLine", "EliashibLine", "JoiadaLine",
+                "JonathanLine", "JadduaLine"]
+        for a, b in zip(line, line[1:]):
+            self.assertIn((a, "parent_of", b), edges)
+        self.assertNotIn(("EliashibLine", "parent_of", "NehJohanan12v23"), edges)
+        houses = [(a, b) for a, r, b, v in data["links"]
+                  if r == "represented_house_of" and v.startswith("Nehemiah 12:")]
+        self.assertEqual(20, len(houses))
+        self.assertEqual(["NehMoadiah12v17"], [b for a, b in houses if a == "NehPiltai12v17"])
+        self.assertEqual(2, sum(b.startswith("NehJedaiah") for _, b in houses))
+        self.assertIn(("NehJonathan12v35", "named_father_of", "ZechariahTrumpet"), edges)
+        self.assertNotIn(("NehJonathan12v35", "parent_of", "ZechariahTrumpet"), edges)
+        self.assertNotIn(("MattaniahClean", "parent_of", "EzraShemaiah16"), edges)
+
     def test_nehemiah_resident_lines(self):
         data = json.loads((review.HERE / "family-review.json").read_text(encoding="utf8"))
         parents = {(a, b) for a, r, b, _ in data["links"] if r == "parent_of"}
