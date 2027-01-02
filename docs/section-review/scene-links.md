@@ -1,6 +1,6 @@
 # Related passages in the scene reader
 
-[The register](scene-links.json) connects 2,948 reviewed section anchors with 4,502 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
+[The register](scene-links.json) connects 2,971 reviewed section anchors with 4,538 editorial links. These are selective reading paths. They neither assign portraits nor change identity, ancestry, age holds or approvals.
 
 Each row gives a source, a type and a target. Use the complete KJV book name and exact section boundaries, repeating the verse for a single verse. Store a pair once. The reader supplies reverse navigation. Validation rejects unknown endpoints, self-links, unsupported types and repeated pairs in either direction.
 
@@ -907,3 +907,7 @@ The Shushan link marks a common setting. Follow the command concerning Vashti in
 ## Esther 5–10
 
 Follow the honour in the street back to the record of service. Compare the two dispatches and the later decisions about spoil. Keep the royal writing distinct from the Purim letters and return from Mordecai’s final office to the transfer of the ring.
+
+## Job 1–7
+
+Follow the four reports through the two hearings, the friends' silence and the opening exchange. Compare the two uses of the hedge in 1:10 and 3:23. The links to chapter 42 distinguish the households and let readers revisit Eliphaz's reasoning in light of the closing rebuke.
