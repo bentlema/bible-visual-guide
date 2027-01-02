@@ -120,4 +120,39 @@ Read all 44 verses.
 | 28–34 | Separate counting vessels, supplies, ointment, pans, sabbath shewbread and continuous singing. Mattithiah is Shallum’s firstborn. Do not assign every task to this pair. |
 | 35–44 | Compare 8:29–40. The father is named Jehiel here. Retain Ner in verse 36, Zechariah, Shimeam, Tahrea, Jarah and Rephaiah in this account. Retain the Ner identification hold from chapter 8. Do not import Eshek’s household into this shorter ending. |
 
-Next review 1 Chronicles 10 alongside 1 Samuel 31.
+## Chapter 10 · Gilboa and the transfer of the kingdom
+
+Read all 14 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Compare 1 Samuel 31:1–7. Keep the three named sons in pursuit order. Record the command to the armourbearer and his refusal. The summary about the house does not add Eshbaal to the battle. Keep the deaths off screen. |
+| 8–12 | Preserve the distinction between Saul’s head in Dagon’s temple and his body on the wall at Bethshan in 1 Samuel 31:10. Keep the oak in Chronicles and the seven days of fasting common to both. |
+| 13–14 | Retain the judgment that Saul did not inquire of the LORD alongside the unanswered inquiry in 1 Samuel 28:6 and the subsequent approach to the woman at Endor. Do not silently substitute one formulation for the other. The transfer is announced here and the covenant follows at Hebron. |
+
+## Chapter 11 · Hebron, Zion and David’s mighty men
+
+Read all 47 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–3 | Compare 2 Samuel 5:1–5. The elders anoint David over Israel. Keep the earlier leadership under Saul in their speech and Samuel’s word in recollection. |
+| 4–9 | Compare 2 Samuel 5:6–10. Chronicles names Joab as first up and distinguishes his repairs from David’s building around Millo. Do not supply an ascent route from the parallel as if described here. |
+| 10–19 | Preserve Jashobeam and three hundred alongside Adino and eight hundred in 2 Samuel 23:8. Keep Eleazar and the barley at Pasdammim distinct from Shammah’s lentiles in 2 Samuel 23:11–12. Do not assign names to the three who fetched water. David pours it out. |
+| 20–25 | Keep Abishai’s three hundred distinct from verse 11. Compare 2 Samuel 23:18–23. The five cubits describe the Egyptian. Distinguish Benaiah son of Jehoiada from the Pirathonite of verse 31. |
+| 26–47 | Compare 2 Samuel 23:24–39. A roster does not establish a simultaneous appearance. Add studies for Naarai son of Ezbai and Mibhar son of Haggeri. Preserve the names following Uriah, the two Eliel positions, and the sons of Hothan and Elnaam. Do not infer that all of Adina’s thirty were relatives. |
+
+## Chapter 12 · Supporters at Ziklag, the hold and Hebron
+
+Read all 40 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Compare 1 Samuel 27:6. Keep the Ziklag setting before the Hebron gathering. Saul’s brethren of Benjamin need no immediate sibling links to Saul. Keep the Korhite designation here without automatically identifying the Jashobeam of 11:11. |
+| 8–15 | Preserve the eleven positions, including Jeremiah fifth and tenth. The faces and speed are comparisons. Keep the first-month crossing separate from the muster at Hebron. |
+| 16–18 | Amasai speaks for the arrivals from Benjamin and Judah. David receives them and makes them captains. Do not transfer Amasa’s portrait on similarity of name. |
+| 19–22 | Compare the dismissal in 1 Samuel 29 and the return in 30:1. Keep Jozabad second and fifth. Preserve the explicit denial of assistance to the Philistines in the battle and the subsequent help against the band. |
+| 23–37 | Keep the tribal figures separate. Distinguish leaders from those with them, particularly the two hundred heads of Issachar and the thousand captains of Naphtali. The eastern 120,000 are a joint figure. Do not equate the young Zadok with a priest solely by name. |
+| 38–40 | Return to the purpose of making David king over all Israel. Keep the three days of hospitality, prepared provisions and arriving supplies together. |
+
+Next review 1 Chronicles 13, beginning with the consultation and the journey of the ark.
