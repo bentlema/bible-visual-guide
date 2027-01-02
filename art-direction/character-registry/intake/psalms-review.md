@@ -806,4 +806,35 @@ Read all 19, 2 and 29 verses respectively.
 | 118:19–24 | Keep the gate and rejected stone together. Trace the stone through the vineyard sayings, Acts 4 and 1 Peter 2. |
 | 118:25–29 | The entry narratives recall verse 26. Restore the sacrifice, cords and altar horns of verse 27. Keep procession branches in the Gospel settings. |
 
-Verified all 1,959 verses in 324 sections through Psalm 118. Next review Psalm 119. Formal inventory intake remains at 2 Samuel 1.
+Verified all 1,959 verses in 324 sections through Psalm 118.
+
+## Psalm 119 · The way and the word
+
+Read all 176 verses. Preserve the KJV headings and eight verses per stanza. Keep the speaker unnamed throughout. The repeated voice supplies continuity without assigning a historical biography.
+
+| Section | Decision |
+|---|---|
+| 119:1–8 ALEPH | Move from plural blessing to personal petition. |
+| 119:9–16 BETH | The question supplies no biographical age for the singer. |
+| 119:17–24 GIMEL | Keep princes anonymous and counsel in the testimonies. |
+| 119:25–32 DALETH | Reserve the run for the hope expressed in verse 32. |
+| 119:33–40 HE | Keep the requests for teaching and life audible. |
+| 119:41–48 VAU | Speaking before kings is a resolve without a named audience. |
+| 119:49–56 ZAIN | Leave the dwelling and route unspecified. |
+| 119:57–64 CHETH | Retain the robbery and the explicit hour. |
+| 119:65–72 TETH | Keep the judgment about affliction personal to the speaker. |
+| 119:73–80 JOD | Show anticipated fellowship as a hope. |
+| 119:81–88 CAPH | Preserve the bottle simile without specifying material or contents. |
+| 119:89–96 LAMED | Balance the cosmic frame with the personal plea in verse 94. |
+| 119:97–104 MEM | The comparisons need no staged contest with teachers. |
+| 119:105–112 NUN | The offering is spoken and the heritage is the testimonies. |
+| 119:113–120 SAMECH | Keep the dross image brief and the trembling personal. |
+| 119:121–128 AIN | Surety is requested without a described legal proceeding. |
+| 119:129–136 PE | Distinguish the light of understanding from the later plea for favour. |
+| 119:137–144 TZADDI | Smallness supplies no measured stature or age. |
+| 119:145–152 KOPH | Use two periods of wakefulness without inventing a pursuit itinerary. |
+| 119:153–160 RESH | Preserve the three appeals in verses 154, 156 and 159. |
+| 119:161–168 SCHIN | Awe belongs to the word. The spoil is a comparison. |
+| 119:169–176 TAU | Leave the request to be sought open at the final verse. |
+
+Verified all 2,135 verses in 346 sections through Psalm 119. Next review Psalm 120. Formal inventory intake remains at 2 Samuel 1.
