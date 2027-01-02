@@ -1,5 +1,9 @@
 # Current handoff — Visual Bible Guide
 
+## Review Ecclesiastes 1–4 · The royal voice, appointed times and companionship · January 1, 2027
+
+Reviewed 82 verses across sixteen sections and added 32 reading links. Verified verse order, unique pairs, new targets and unchanged cast. Local Python execution unavailable while offline. Continue at Ecclesiastes 5. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
+
 ## Review Proverbs 28–31 · Agur’s hearers, Lemuel’s instruction and the woman at work · January 1, 2027
 
 Reviewed the final 119 verses in 17 sections and added 33 reading links and eight evidenced relationships. Verified 915 verses across 118 described and linked sections, new targets, unique pairs and unchanged cast. Local Python execution unavailable while offline. Continue at Ecclesiastes 1. Formal intake remains at 2 Samuel 1. No deployment, approval or paid render.
