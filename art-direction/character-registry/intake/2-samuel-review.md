@@ -288,4 +288,49 @@ Read all 26 verses.
 | 14–22 | Distinguish the woman of Abel from the woman of Tekoah. She negotiates and speaks to the people. The people act against Sheba. Keep the death off screen. |
 | 23–26 | Preserve the written offices and both patronymics. Compare 8:16–18 without merging Sheva with Seraiah or importing the earlier roster wholesale. |
 
-Next review 2 Samuel 21, including the two Mephibosheths and the distinction between bearing and bringing up children.
+## Chapter 21 · Famine, vigil and four encounters
+
+Read all 22 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–9 | The LORD identifies the cause of the three-year famine. The Gibeonites request seven men. Jonathan’s son is spared under oath. Rizpah bore Armoni and the other Mephibosheth to Saul. Preserve “brought up” for Michal’s care of five for Adriel. Compare 2 Samuel 6:23 and Merab’s marriage in 1 Samuel 18:19. Neither supplies a direct statement of the five’s biological mother. |
+| 10–14 | Begin with barley harvest. Follow Rizpah on sackcloth through day and night until rain. Distinguish the gathering of the seven’s remains from the explicit burial of Saul and Jonathan in Kish’s sepulchre at Zelah. Keep the closing answer for the land. |
+| 15–17 | Abishai rescues the weary David from Ishbibenob. Retain the spear weight and the men’s oath concerning the light of Israel. |
+| 18–22 | Compare 1 Chronicles 20:4–8. Preserve Gob and Saph alongside Gezer and Sippai. Retain the supplied words “the brother of” in Samuel and the explicit Lahmi in Chronicles. Keep Jaareoregim and Jair source-specific. The warrior with twenty-four digits falls to Jonathan son of Shimea, David’s nephew. |
+
+## Chapter 22 · David’s song
+
+Read all 51 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Name the singer in narration. The heading recalls deliverance from Saul and all enemies. Treat the rock, fortress, waves and snares as poetry. |
+| 8–20 | Follow the movement from shaking foundations, cherub and storm to exposed channels, rescue from many waters and a large place. Avoid deriving a literal portrait from the figures of speech. |
+| 21–31 | Keep the claims of uprightness in David’s voice. Retain the contrast of afflicted and haughty, the lamp, wall and buckler. |
+| 32–46 | The steel bow breaks in v. 35. Use the shield, sure footing, dust and mire to carry the battle language. Avoid assigning unnamed enemies to particular campaigns. |
+| 47–51 | Return to rock and tower. Retain thanksgiving among the heathen and mercy to David and his seed without adding individual descendants. |
+
+## Chapter 23 · Last words and muster
+
+Read all 39 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–7 | Distinguish David’s introduction, the Spirit’s speech, just rule, the everlasting covenant and the thorns. |
+| 8–12 | Preserve Adino and eight hundred beside Jashobeam and three hundred in 1 Chronicles 11:11. Keep Shammah’s lentiles distinct from the barley in 1 Chronicles 11:12–14. Neither parallel alone authorizes an identity merge. |
+| 13–17 | Leave the three unnamed. Preserve the harvest setting, the well by the gate and the pouring out unto the LORD. |
+| 18–23 | Preserve the distinction from the first three. Separate Benaiah son of Jehoiada from the Pirathonite in v. 30. |
+| 24–39 | Preserve the stated thirty-seven. Distinguish the two Dodo references, the two Elhanans and the Iras by local evidence. Hold Jashen’s proposed paternity in v. 32. Keep Ahithophel’s son Eliam separate from the father in 11:3 pending stronger evidence. Record Naharai’s service to Joab as well as his place in David’s muster. |
+
+## Chapter 24 · Census and altar
+
+Read all 25 verses.
+
+| Verses | Decision |
+|---|---|
+| 1–9 | Retain the opening anger of the LORD and compare Satan’s provocation in 1 Chronicles 21:1. Samuel reports 800,000 in Israel and 500,000 in Judah. Chronicles 21:5–6 reports 1,100,000 and 470,000 and notes the omission of Levi and Benjamin. Preserve the wording of each count without inventing a reconciliation. |
+| 10–17 | Samuel offers seven years of famine against three in 1 Chronicles 21:12. Both accounts report seventy thousand deaths (compare 21:14). Retain David’s plea and keep the angel on visual hold. |
+| 18–25 | Araunah receives fifty shekels of silver for the floor and oxen. Compare Ornan and six hundred shekels of gold for the place in 1 Chronicles 21:25. Preserve both objects and currencies without inferring a sequence of payments. |
+
+The editorial reading covers all 24 chapters. Formal registry intake and visual approvals remain separate. Continue at 1 Kings 1.

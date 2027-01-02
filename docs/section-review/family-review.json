@@ -4640,7 +4640,43 @@
     "IraJairite": "2-samuel/ira-2-samuel-20-26",
     "AhiludRecorder": "2-samuel/ahilud-2-samuel-8-16",
     "JehoshaphatRecorder": "2-samuel/jehoshaphat-2-samuel-8-16",
-    "JehoiadaBenaiah": "2-samuel/jehoiada-2-samuel-8-18"
+    "JehoiadaBenaiah": "2-samuel/jehoiada-2-samuel-8-18",
+    "MusterDodo": "2-samuel/dodo",
+    "MusterAgee": "2-samuel/agee",
+    "MusterIkkesh": "2-samuel/ikkesh",
+    "MusterIra2Samuel2326": "2-samuel/ira-2-samuel-23-26",
+    "MusterBaanah2Samuel2329": "2-samuel/baanah-2-samuel-23-29",
+    "MusterHeleb": "2-samuel/heleb",
+    "MusterSharar": "2-samuel/sharar",
+    "MusterAhiam": "2-samuel/ahiam",
+    "MusterAhasbai": "2-samuel/ahasbai",
+    "MusterEliphelet2Samuel2334": "2-samuel/eliphelet-2-samuel-23-34",
+    "MusterEliam2Samuel2334": "2-samuel/eliam-2-samuel-23-34",
+    "MusterNathan2Samuel2336": "2-samuel/nathan-2-samuel-23-36",
+    "MusterIgal2Samuel2336": "2-samuel/igal-2-samuel-23-36",
+    "MusterNaharai": "2-samuel/naharai",
+    "MusterShammah2Samuel2325": "2-samuel/shammah-2-samuel-23-25",
+    "MusterElika": "2-samuel/elika",
+    "MusterHelez2Samuel2326": "2-samuel/helez-2-samuel-23-26",
+    "MusterAbiezer2Samuel2327": "2-samuel/abiezer-2-samuel-23-27",
+    "MusterMebunnai": "2-samuel/mebunnai",
+    "MusterZalmon": "2-samuel/zalmon",
+    "MusterMaharai": "2-samuel/maharai",
+    "MusterBenaiah2Samuel2330": "2-samuel/benaiah-2-samuel-23-30",
+    "MusterHiddai": "2-samuel/hiddai",
+    "MusterAbialbon": "2-samuel/abialbon",
+    "MusterAzmaveth2Samuel2331": "2-samuel/azmaveth-2-samuel-23-31",
+    "MusterEliahba": "2-samuel/eliahba",
+    "MusterJonathan2Samuel2332": "2-samuel/jonathan-2-samuel-23-32",
+    "MusterShammah2Samuel2333": "2-samuel/shammah-2-samuel-23-33",
+    "MusterPaarai": "2-samuel/paarai",
+    "MusterBani2Samuel2336": "2-samuel/bani-2-samuel-23-36",
+    "MusterZelek": "2-samuel/zelek",
+    "MusterIra2Samuel2338": "2-samuel/ira-2-samuel-23-38",
+    "MusterGareb": "2-samuel/gareb",
+    "Armoni": "2-samuel/armoni",
+    "BarzillaiMeholathite": "2-samuel/barzillai-2-samuel-21-8",
+    "Jaareoregim": "2-samuel/jaareoregim"
   },
   "columns": [
     "subject",
@@ -6964,6 +7000,360 @@
       "served",
       "David",
       "2 Samuel 20:26"
+    ],
+    [
+      "MusterDodo",
+      "parent_of",
+      "EleazarWarrior",
+      "2 Samuel 23:9"
+    ],
+    [
+      "MusterAgee",
+      "parent_of",
+      "ShammahLentils",
+      "2 Samuel 23:11"
+    ],
+    [
+      "Benaiah",
+      "killed",
+      "EgyptianWarrior",
+      "2 Samuel 23:21"
+    ],
+    [
+      "David",
+      "appointed",
+      "Benaiah",
+      "2 Samuel 23:23"
+    ],
+    [
+      "MusterIkkesh",
+      "parent_of",
+      "MusterIra2Samuel2326",
+      "2 Samuel 23:26"
+    ],
+    [
+      "MusterBaanah2Samuel2329",
+      "parent_of",
+      "MusterHeleb",
+      "2 Samuel 23:29"
+    ],
+    [
+      "MusterSharar",
+      "parent_of",
+      "MusterAhiam",
+      "2 Samuel 23:33"
+    ],
+    [
+      "MusterAhasbai",
+      "parent_of",
+      "MusterEliphelet2Samuel2334",
+      "2 Samuel 23:34"
+    ],
+    [
+      "Ahithophel",
+      "parent_of",
+      "MusterEliam2Samuel2334",
+      "2 Samuel 23:34"
+    ],
+    [
+      "MusterNathan2Samuel2336",
+      "parent_of",
+      "MusterIgal2Samuel2336",
+      "2 Samuel 23:36"
+    ],
+    [
+      "MusterNaharai",
+      "served",
+      "Joab",
+      "2 Samuel 23:37"
+    ],
+    [
+      "Adino",
+      "served",
+      "David",
+      "2 Samuel 23:8-12"
+    ],
+    [
+      "EleazarWarrior",
+      "served",
+      "David",
+      "2 Samuel 23:8-12"
+    ],
+    [
+      "ShammahLentils",
+      "served",
+      "David",
+      "2 Samuel 23:8-12"
+    ],
+    [
+      "Asahel",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "ElhananBethlehem",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterShammah2Samuel2325",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterElika",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterHelez2Samuel2326",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterIra2Samuel2326",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterAbiezer2Samuel2327",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterMebunnai",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterZalmon",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterMaharai",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterHeleb",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterBenaiah2Samuel2330",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterHiddai",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterAbialbon",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterAzmaveth2Samuel2331",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterEliahba",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterJonathan2Samuel2332",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterShammah2Samuel2333",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterAhiam",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterEliphelet2Samuel2334",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterEliam2Samuel2334",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterPaarai",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterIgal2Samuel2336",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterBani2Samuel2336",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterZelek",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterNaharai",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterIra2Samuel2338",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "MusterGareb",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "Uriah",
+      "served",
+      "David",
+      "2 Samuel 23:24-39"
+    ],
+    [
+      "David",
+      "spared",
+      "MephJonathan",
+      "2 Samuel 21:7"
+    ],
+    [
+      "Saul",
+      "parent_of",
+      "Armoni",
+      "2 Samuel 21:8"
+    ],
+    [
+      "Rizpah",
+      "parent_of",
+      "Armoni",
+      "2 Samuel 21:8"
+    ],
+    [
+      "Armoni",
+      "sibling_of",
+      "MephRizpah",
+      "2 Samuel 21:8"
+    ],
+    [
+      "BarzillaiMeholathite",
+      "parent_of",
+      "Adriel",
+      "2 Samuel 21:8"
+    ],
+    [
+      "Ishbibenob",
+      "threatened",
+      "David",
+      "2 Samuel 21:16"
+    ],
+    [
+      "Abishai",
+      "rescued",
+      "David",
+      "2 Samuel 21:17"
+    ],
+    [
+      "Abishai",
+      "killed",
+      "Ishbibenob",
+      "2 Samuel 21:17"
+    ],
+    [
+      "Jaareoregim",
+      "parent_of",
+      "ElhananGob",
+      "2 Samuel 21:19"
+    ],
+    [
+      "WarriorJonathan",
+      "killed",
+      "GathWarrior",
+      "2 Samuel 21:21"
+    ],
+    [
+      "David",
+      "ordered_census_by",
+      "Joab",
+      "2 Samuel 24:2"
+    ],
+    [
+      "Joab",
+      "reported_count_to",
+      "David",
+      "2 Samuel 24:9"
+    ],
+    [
+      "Gad",
+      "presented_choices_to",
+      "David",
+      "2 Samuel 24:11-13"
+    ],
+    [
+      "Gad",
+      "instructed",
+      "David",
+      "2 Samuel 24:18"
+    ],
+    [
+      "Araunah",
+      "bowed_to",
+      "David",
+      "2 Samuel 24:20"
+    ],
+    [
+      "David",
+      "purchased_from",
+      "Araunah",
+      "2 Samuel 24:24"
     ]
   ],
   "scene_reviews": {
